@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập | Doctor Blog</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <style>
+    body { display: flex; align-items: center; justify-content: center; min-height: 100vh; background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 50%, #059669 100%); }
+    .login-card { background: white; padding: 2.5rem; border-radius: 16px; box-shadow: 0 25px 50px rgba(0,0,0,0.25); width: 100%; max-width: 420px; }
+    .login-card .logo { text-align: center; margin-bottom: 2rem; }
+    .login-card .logo .icon { font-size: 3rem; margin-bottom: 0.5rem; }
+    .login-card .logo h1 { font-size: 1.5rem; color: var(--text); }
+    .login-card .logo p { color: var(--text-muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="login-card">
+    <div class="logo">
+      <div class="icon">🩺</div>
+      <h1>Doctor Blog</h1>
+      <p>Đăng nhập để quản trị blog</p>
+    </div>
+
+    <% if (error) { %>
+      <div class="alert alert-danger"><%= error %></div>
+    <% } %>
+
+    <form method="POST" action="/auth/login">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <div class="form-group">
+        <label>Tên đăng nhập</label>
+        <input type="text" name="username" required autofocus placeholder="admin">
+      </div>
+      <div class="form-group">
+        <label>Mật khẩu</label>
+        <input type="password" name="password" required placeholder="••••••••">
+      </div>
+      <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; padding: 0.75rem;">
+        Đăng nhập
+      </button>
+    </form>
+    <p style="text-align: center; margin-top: 1.5rem;"><a href="/" style="font-size: 0.875rem; color: var(--text-muted);">← Về trang chủ</a></p>
+  </div>
+</body>
+</html>

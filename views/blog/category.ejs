@@ -1,0 +1,56 @@
+<%- include('../partials/header') %>
+
+<div class="wrapper-page portal-main inner-page-main">
+  <div class="portal-grid">
+    <%- include('../partials/sidebar') %>
+
+    <main class="portal-content">
+      <div class="page-title" style="margin-bottom: 12px;">
+        <span><a href="/">Trang chủ</a> &rarr; <%= category.name %></span>
+      </div>
+
+      <div id="content-wrapper-box">
+        <h1 id="default-header"><%= category.name %></h1>
+        <% if (category.description) { %>
+          <p style="color: var(--text-light); font-size: 13px; margin-bottom: 12px;"><%= category.description %></p>
+        <% } %>
+
+        <% if (posts.length > 0) { %>
+          <% posts.forEach(post => { %>
+            <article class="category-detail">
+              <a href="/post/<%= post.slug %>">
+                <img src="<%= post.cover_image || '/images/cover-internal-med.jpg' %>" alt="<%= post.title %>" class="category-detail-thumb">
+              </a>
+              <div class="category-detail-body">
+                <h2>
+                  <% if (post.is_pinned) { %><span class="badge-pin">Ghim</span><% } %>
+                  <a href="/post/<%= post.slug %>"><%= post.title %></a>
+                </h2>
+                <div class="category-detail-meta">
+                  Cập nhật: <%= post.published_at ? new Date(post.published_at).toLocaleDateString('vi-VN') : '' %> · Lượt xem: <span class="icon-view"><%= post.view_count || 0 %></span> · Bình luận: <%= post.comment_count || 0 %>
+                </div>
+                <% if (post.excerpt) { %><p><%= post.excerpt %></p><% } %>
+                <a href="/post/<%= post.slug %>" class="read-more-link">► Xem chi tiết</a>
+              </div>
+            </article>
+          <% }) %>
+
+          <% if (totalPages > 1) { %>
+            <div class="pagination">
+              <% if (page > 1) { %><a href="/category/<%= category.slug %>?page=<%= page - 1 %>">« Trước</a><% } %>
+              <% for (let i = 1; i <= totalPages; i++) { %>
+                <% if (i === page) { %><span class="active"><%= i %></span>
+                <% } else { %><a href="/category/<%= category.slug %>?page=<%= i %>"><%= i %></a><% } %>
+              <% } %>
+              <% if (page < totalPages) { %><a href="/category/<%= category.slug %>?page=<%= page + 1 %>">Sau »</a><% } %>
+            </div>
+          <% } %>
+        <% } else { %>
+          <p style="color: var(--text-muted); padding: 2rem 0; text-align: center;">Chưa có bài viết nào trong chuyên mục này.</p>
+        <% } %>
+      </div>
+    </main>
+  </div>
+</div>
+
+<%- include('../partials/footer') %>

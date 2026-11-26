@@ -1,0 +1,11 @@
+node_modules/
+db/blog.db
+db/blog.db.tmp
+tools/
+public/uploads/images/*
+!public/uploads/images/.gitkeep
+public/uploads/documents/*
+!public/uploads/documents/.gitkeep
+!public/uploads/documents/so-tay-do-huyet-ap.txt
+!public/uploads/documents/cham-soc-da-khoa-hoc.txt
+.env

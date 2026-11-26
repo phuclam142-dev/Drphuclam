@@ -1,0 +1,108 @@
+<%- include('../partials/header') %>
+
+<div class="wrapper-page portal-main inner-page-main">
+  <div class="portal-grid">
+    <%- include('../partials/sidebar') %>
+
+    <main class="portal-content">
+      <div class="page-title" style="margin-bottom: 12px;">
+        <span><a href="/">Trang chủ</a> &rarr; Hỏi đáp Y khoa</span>
+      </div>
+
+      <div id="content-wrapper-box">
+        <h1 id="default-header">Hỏi đáp Y khoa &amp; Gửi câu hỏi cho Bác sĩ</h1>
+        <p style="color: var(--text-light); font-size: 13px; margin-bottom: 14px;">
+          Giải đáp các thắc mắc thường gặp về Nội khoa, Da liễu và Thẩm mỹ nội khoa bởi <%= author ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %>.
+        </p>
+
+        <% if (sent) { %>
+          <div class="alert alert-success">
+            Câu hỏi của bạn đã được gửi tới <%= author ? author.display_name : 'bác sĩ' %>! Bác sĩ sẽ xem xét và phản hồi trong thời gian sớm nhất.
+          </div>
+        <% } else if (error === 'missing') { %>
+          <div class="alert alert-danger">
+            Vui lòng điền đầy đủ họ tên và nội dung câu hỏi.
+          </div>
+        <% } else if (error === 'disabled') { %>
+          <div class="alert alert-danger">
+            Hộp thư gửi câu hỏi mới hiện đang tạm đóng.
+          </div>
+        <% } %>
+
+        <div class="care-card care-card-urgent" style="margin-top: 0;">
+          <strong>Lưu ý cấp cứu:</strong> Nếu bạn hoặc người thân có dấu hiệu nguy hiểm cấp tính (đau ngực, khó thở, yếu liệt đột ngột, sốc phản vệ, huyết áp tăng vọt &ge; 180/120 mmHg), hãy gọi <strong>115</strong> hoặc đến cơ sở y tế gần nhất ngay lập tức — không chờ phản hồi trực tuyến.
+        </div>
+
+        <!-- Specialty filter tabs -->
+        <div class="filter-tabs">
+          <a href="/hoi-dap" class="<%= currentSpecialty === 'all' ? 'active' : '' %>">Tất cả</a>
+          <% specialties.forEach(s => { %>
+            <a href="/hoi-dap?specialty=<%= encodeURIComponent(s.specialty) %>" class="<%= currentSpecialty === s.specialty ? 'active' : '' %>"><%= s.specialty %></a>
+          <% }) %>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <% if (faqs.length > 0) { %>
+          <div class="faq-list">
+            <% faqs.forEach((f, idx) => { %>
+              <div class="faq-item <%= idx === 0 ? 'open' : '' %>">
+                <button type="button" class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                  <span><%= f.question %></span>
+                  <span class="faq-spec-tag"><%= f.specialty %></span>
+                </button>
+                <div class="faq-answer">
+                  <p><%= f.answer %></p>
+                </div>
+              </div>
+            <% }) %>
+          </div>
+        <% } else { %>
+          <p style="color: var(--text-muted); padding: 1rem 0;">Chưa có câu hỏi công khai trong chuyên mục này.</p>
+        <% } %>
+
+        <!-- Ask the doctor form -->
+        <% if (typeof allowQuestions === 'undefined' || allowQuestions) { %>
+          <div class="comment-form" style="margin-top: 22px;">
+            <h3>Gửi câu hỏi tới <%= author ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %></h3>
+            <form action="/api/questions" method="POST">
+              <div style="position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden;" aria-hidden="true">
+                <label>Website</label>
+                <input type="text" name="website_url" tabindex="-1" autocomplete="off">
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Họ tên của bạn *</label>
+                  <input type="text" name="sender_name" required placeholder="Nhập tên của bạn...">
+                </div>
+                <div class="form-group">
+                  <label>Email hoặc SĐT (để bác sĩ phản hồi riêng nếu cần)</label>
+                  <input type="text" name="sender_contact" placeholder="email@example.com hoặc SĐT">
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Chuyên khoa liên quan</label>
+                <select name="specialty">
+                  <option value="Nội khoa">Nội khoa</option>
+                  <option value="Da liễu">Da liễu</option>
+                  <option value="Thẩm mỹ nội khoa">Thẩm mỹ nội khoa</option>
+                  <option value="Khác">Khác</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Nội dung câu hỏi *</label>
+                <textarea name="question" required rows="4" placeholder="Mô tả ngắn gọn triệu chứng, vấn đề sức khỏe hoặc câu hỏi của bạn..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Gửi câu hỏi</button>
+            </form>
+          </div>
+        <% } else { %>
+          <div class="care-card care-card-advice" style="margin-top: 22px;">
+            Hộp thư gửi câu hỏi mới hiện đang tạm đóng. Bạn đọc vui lòng tham khảo các câu hỏi thường gặp ở trên.
+          </div>
+        <% } %>
+      </div>
+    </main>
+  </div>
+</div>
+
+<%- include('../partials/footer') %>

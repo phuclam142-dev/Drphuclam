@@ -1,0 +1,680 @@
+const express = require('express');
+const crypto = require('crypto');
+const multer = require('multer');
+const path = require('path');
+const fs = require('fs');
+const slugify = require('slugify');
+const bcrypt = require('bcryptjs');
+const { marked } = require('marked');
+const { getDb } = require('../db/database');
+const db = getDb();
+const { requireAuth } = require('../middleware/auth');
+const {
+  ensureCsrfToken,
+  verifyCsrf,
+  isSafeResourceUrl,
+  sanitizeArticleHtml
+} = require('../middleware/security');
+const {
+  extractDriveInfo,
+  toDriveImageUrl,
+  getDriveConfig,
+  isDriveDirectUploadReady,
+  buildGoogleOAuthUrl,
+  exchangeCodeForTokens,
+  uploadFileToDrive,
+  deleteFileFromDrive
+} = require('../services/googleDrive');
+
+const router = express.Router();
+const asyncHandler = fn => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
+
+function getUploadSubdir(req, sub) {
+  const root = req.app.locals.uploadRoot || path.join(__dirname, '..', 'public', 'uploads');
+  const target = path.join(root, sub);
+  if (!fs.existsSync(target)) fs.mkdirSync(target, { recursive: true });
+  return target;
+}
+
+function resolveUploadFilePath(req, urlPath) {
+  const root = req.app.locals.uploadRoot || path.join(__dirname, '..', 'public', 'uploads');
+  const rel = String(urlPath || '').replace(/^\/uploads\/?/, '');
+  return path.join(root, rel);
+}
+
+async function cleanupOldUploadedFile(req, oldUrlPath) {
+  if (!oldUrlPath || !String(oldUrlPath).startsWith('/uploads/')) return;
+  try {
+    const filePath = resolveUploadFilePath(req, oldUrlPath);
+    if (fs.existsSync(filePath)) fs.unlinkSync(filePath);
+  } catch (e) { /* ignore */ }
+  await db.prepare('DELETE FROM media_files WHERE path = ?').run(oldUrlPath).catch(() => {});
+}
+
+// Persist uploaded file in DB media_files when running on Cloud Free Tier (max 4MB)
+async function persistMediaIfCloud(file, urlPath, originalName) {
+  if (!file || !db.isCloud) return;
+  if (file.size <= 4 * 1024 * 1024) {
+    const dataBase64 = fs.readFileSync(file.path).toString('base64');
+    await db.prepare(`
+      INSERT OR REPLACE INTO media_files (path, mime_type, original_name, size, data_base64)
+      VALUES (?, ?, ?, ?, ?)
+    `).run(urlPath, file.mimetype || 'application/octet-stream', originalName || file.originalname, file.size, dataBase64);
+  }
+}
+
+function safeAdminReferer(req, fallback) {
+  const ref = req.headers.referer;
+  if (!ref) return fallback;
+  try {
+    const u = new URL(ref);
+    if (u.pathname.startsWith('/admin')) return u.pathname + u.search;
+  } catch (e) { /* ignore */ }
+  return fallback;
+}
+
+// Multer config for images (SVG blocked to avoid active script XSS)
+const ALLOWED_IMAGE_EXT = /\.(jpe?g|png|gif|webp)$/i;
+const ALLOWED_IMAGE_MIME = /^image\/(jpeg|png|gif|webp)$/i;
+const imageStorage = multer.diskStorage({
+  destination: (req, file, cb) => cb(null, getUploadSubdir(req, 'images')),
+  filename: (req, file, cb) => {
+    const ext = path.extname(file.originalname).toLowerCase();
+    cb(null, Date.now() + '-' + Math.random().toString(36).slice(2, 11) + ext);
+  }
+});
+
+const uploadImage = multer({
+  storage: imageStorage,
+  limits: { fileSize: 10 * 1024 * 1024 },
+  fileFilter: (req, file, cb) => {
+    const okExt = ALLOWED_IMAGE_EXT.test(path.extname(file.originalname || ''));
+    const okMime = ALLOWED_IMAGE_MIME.test(file.mimetype || '');
+    if (okExt && okMime) return cb(null, true);
+    const err = new Error('Chỉ cho phép tải ảnh định dạng JPG, PNG, GIF hoặc WebP.');
+    err.status = 400;
+    cb(err);
+  }
+});
+
+// Multer config for documents (allowlist safe document/image/archive extensions)
+const ALLOWED_DOC_EXT = /\.(pdf|docx?|xlsx?|pptx?|txt|csv|zip|jpe?g|png|webp)$/i;
+const docStorage = multer.diskStorage({
+  destination: (req, file, cb) => cb(null, getUploadSubdir(req, 'documents')),
+  filename: (req, file, cb) => {
+    const ext = path.extname(file.originalname).toLowerCase();
+    cb(null, Date.now() + '-' + Math.random().toString(36).slice(2, 11) + ext);
+  }
+});
+
+const uploadDoc = multer({
+  storage: docStorage,
+  limits: { fileSize: 50 * 1024 * 1024 },
+  fileFilter: (req, file, cb) => {
+    const okExt = ALLOWED_DOC_EXT.test(path.extname(file.originalname || ''));
+    if (okExt) return cb(null, true);
+    const err = new Error('Định dạng tài liệu không được hỗ trợ vì lý do bảo mật.');
+    err.status = 400;
+    cb(err);
+  }
+});
+
+// All admin routes require auth + CSRF protection
+router.use(requireAuth);
+router.use(ensureCsrfToken);
+router.use(verifyCsrf);
+
+// Expose pending counts & quick control flags to admin sidebar/pages
+router.use(asyncHandler(async (req, res, next) => {
+  res.locals.pendingCommentsCount = (await db.prepare("SELECT COUNT(*) as c FROM comments WHERE status = 'pending'").get()).c;
+  res.locals.pendingQuestionsCount = (await db.prepare("SELECT COUNT(*) as c FROM questions WHERE status = 'pending'").get()).c;
+  next();
+}));
+
+// Dashboard
+router.get('/', asyncHandler(async (req, res) => {
+  const stats = {
+    posts: (await db.prepare('SELECT COUNT(*) as count FROM posts').get()).count,
+    published: (await db.prepare("SELECT COUNT(*) as count FROM posts WHERE status = 'published'").get()).count,
+    comments: (await db.prepare('SELECT COUNT(*) as count FROM comments').get()).count,
+    pendingComments: (await db.prepare("SELECT COUNT(*) as count FROM comments WHERE status = 'pending'").get()).count,
+    pendingQuestions: (await db.prepare("SELECT COUNT(*) as count FROM questions WHERE status = 'pending'").get()).count,
+    documents: (await db.prepare('SELECT COUNT(*) as count FROM documents').get()).count,
+    totalViews: (await db.prepare('SELECT COALESCE(SUM(view_count), 0) as total FROM posts').get()).total
+  };
+
+  const recentPosts = await db.prepare(`
+    SELECT p.*, c.name as category_name 
+    FROM posts p LEFT JOIN categories c ON p.category_id = c.id 
+    ORDER BY p.created_at DESC LIMIT 5
+  `).all();
+
+  const pendingComments = await db.prepare(`
+    SELECT cm.*, p.title as post_title, p.slug as post_slug
+    FROM comments cm JOIN posts p ON cm.post_id = p.id
+    WHERE cm.status = 'pending'
+    ORDER BY cm.created_at DESC LIMIT 10
+  `).all();
+
+  const rows = await db.prepare('SELECT * FROM settings').all();
+  const settings = {};
+  rows.forEach(r => { settings[r.key] = r.value; });
+
+  res.render('admin/dashboard', {
+    title: 'Bảng điều khiển',
+    stats,
+    recentPosts,
+    pendingComments,
+    settings,
+    driveReady: await isDriveDirectUploadReady(db),
+    controlSaved: req.query.saved === 'control'
+  });
+}));
+
+// === QUICK ACCESS & MODERATION SWITCHES ===
+
+router.post('/settings/quick-control', asyncHandler(async (req, res) => {
+  const upsert = (key, val) => db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(key, val);
+  await upsert('site_maintenance_mode', req.body.site_maintenance_mode ? '1' : '0');
+  await upsert('allow_comments', req.body.allow_comments ? '1' : '0');
+  await upsert('allow_questions', req.body.allow_questions ? '1' : '0');
+  await upsert('allow_social_sharing', req.body.allow_social_sharing ? '1' : '0');
+  if (req.body.maintenance_message !== undefined) {
+    await upsert('maintenance_message', String(req.body.maintenance_message).trim() || 'Cổng thông tin hiện đang tạm ngưng phục vụ. Vui lòng quay lại sau.');
+  }
+
+  const returnTo = req.body.return_to === 'settings' ? '/admin/settings?success=control_saved' : '/admin?saved=control';
+  res.redirect(returnTo);
+}));
+
+// === POSTS ===
+
+router.get('/posts', asyncHandler(async (req, res) => {
+  const allowedStatuses = ['published', 'draft'];
+  const status = allowedStatuses.includes(req.query.status) ? req.query.status : 'all';
+
+  let posts;
+  if (status !== 'all') {
+    posts = await db.prepare(`
+      SELECT p.*, c.name as category_name 
+      FROM posts p LEFT JOIN categories c ON p.category_id = c.id
+      WHERE p.status = ?
+      ORDER BY p.created_at DESC
+    `).all(status);
+  } else {
+    posts = await db.prepare(`
+      SELECT p.*, c.name as category_name 
+      FROM posts p LEFT JOIN categories c ON p.category_id = c.id
+      ORDER BY p.created_at DESC
+    `).all();
+  }
+
+  res.render('admin/posts', { title: 'Quản lý bài viết', posts, status });
+}));
+
+router.get('/posts/new', asyncHandler(async (req, res) => {
+  const categories = await db.prepare('SELECT * FROM categories ORDER BY sort_order').all();
+  res.render('admin/post-editor', {
+    title: 'Viết bài mới',
+    post: null,
+    categories,
+    error: null
+  });
+}));
+
+async function resolveCoverImageInput(req, existingCover = '') {
+  if (req.file) {
+    const driveCfg = await getDriveConfig(db);
+    if (driveCfg.uploadImages && (await isDriveDirectUploadReady(db))) {
+      const driveRes = await uploadFileToDrive(db, {
+        localFilePath: req.file.path,
+        fileName: req.file.originalname,
+        mimeType: req.file.mimetype
+      });
+      try { if (fs.existsSync(req.file.path)) fs.unlinkSync(req.file.path); } catch (e) { /* ignore */ }
+      return driveRes.imageUrl;
+    }
+    const urlPath = '/uploads/images/' + req.file.filename;
+    await persistMediaIfCloud(req.file, urlPath);
+    return urlPath;
+  }
+
+  const rawUrl = String(req.body.cover_image_url || '').trim();
+  if (rawUrl && isSafeResourceUrl(rawUrl)) {
+    return toDriveImageUrl(rawUrl);
+  }
+  return existingCover;
+}
+
+router.post('/posts', uploadImage.single('cover_image'), asyncHandler(async (req, res) => {
+  const { title, content, excerpt, key_takeaways, medical_references, category_id, status } = req.body;
+  let slug = slugify(title || '', { lower: true, strict: true, locale: 'vi' });
+  if (!slug) slug = 'post-' + Date.now();
+
+  const existing = await db.prepare('SELECT id FROM posts WHERE slug = ?').get(slug);
+  if (existing) slug += '-' + Date.now();
+
+  const coverImage = await resolveCoverImageInput(req, '');
+
+  const postStatus = status === 'published' ? 'published' : 'draft';
+  const nowIso = new Date().toISOString();
+  const publishedAt = postStatus === 'published' ? nowIso : null;
+  const reviewedAt = postStatus === 'published' ? nowIso : null;
+
+  await db.prepare(`
+    INSERT INTO posts (title, slug, content, excerpt, key_takeaways, medical_references, cover_image, category_id, status, published_at, reviewed_at, author_id)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  `).run(title, slug, content, excerpt || '', key_takeaways || '', medical_references || '', coverImage, category_id || null, postStatus, publishedAt, reviewedAt, req.session.user.id);
+
+  res.redirect('/admin/posts');
+}));
+
+router.get('/posts/:id/edit', asyncHandler(async (req, res) => {
+  const post = await db.prepare('SELECT * FROM posts WHERE id = ?').get(req.params.id);
+  if (!post) return res.redirect('/admin/posts');
+
+  const categories = await db.prepare('SELECT * FROM categories ORDER BY sort_order').all();
+  res.render('admin/post-editor', {
+    title: 'Chỉnh sửa bài viết',
+    post,
+    categories,
+    error: null
+  });
+}));
+
+router.post('/posts/:id', uploadImage.single('cover_image'), asyncHandler(async (req, res) => {
+  const { title, content, excerpt, key_takeaways, medical_references, category_id, status } = req.body;
+  const post = await db.prepare('SELECT * FROM posts WHERE id = ?').get(req.params.id);
+  if (!post) return res.redirect('/admin/posts');
+
+  const coverImage = await resolveCoverImageInput(req, post.cover_image);
+  if (coverImage !== post.cover_image) {
+    await cleanupOldUploadedFile(req, post.cover_image);
+  }
+
+  const postStatus = status === 'published' ? 'published' : 'draft';
+  const nowIso = new Date().toISOString();
+  const publishedAt = (postStatus === 'published' && !post.published_at)
+    ? nowIso
+    : post.published_at;
+  const reviewedAt = postStatus === 'published' ? nowIso : post.reviewed_at;
+
+  await db.prepare(`
+    UPDATE posts SET title=?, content=?, excerpt=?, key_takeaways=?, medical_references=?, cover_image=?, category_id=?, status=?, published_at=?, reviewed_at=?, updated_at=CURRENT_TIMESTAMP
+    WHERE id=?
+  `).run(title, content, excerpt || '', key_takeaways || '', medical_references || '', coverImage, category_id || null, postStatus, publishedAt, reviewedAt, req.params.id);
+
+  res.redirect('/admin/posts');
+}));
+
+router.post('/posts/:id/delete', asyncHandler(async (req, res) => {
+  const post = await db.prepare('SELECT cover_image FROM posts WHERE id = ?').get(req.params.id);
+  if (post) {
+    await cleanupOldUploadedFile(req, post.cover_image);
+  }
+  await db.prepare('DELETE FROM posts WHERE id = ?').run(req.params.id);
+  res.redirect('/admin/posts');
+}));
+
+router.post('/posts/:id/pin', asyncHandler(async (req, res) => {
+  const post = await db.prepare('SELECT is_pinned FROM posts WHERE id = ?').get(req.params.id);
+  if (post) {
+    await db.prepare('UPDATE posts SET is_pinned = ? WHERE id = ?').run(post.is_pinned ? 0 : 1, req.params.id);
+  }
+  res.redirect('/admin/posts');
+}));
+
+router.post('/preview', (req, res) => {
+  const content = req.body.content || '';
+  const html = sanitizeArticleHtml(marked(content, { breaks: true }));
+  res.json({ html });
+});
+
+// === COMMENTS ===
+
+router.get('/comments', asyncHandler(async (req, res) => {
+  const allowedStatuses = ['pending', 'approved', 'rejected', 'all'];
+  const status = allowedStatuses.includes(req.query.status) ? req.query.status : 'pending';
+
+  let comments;
+  if (status !== 'all') {
+    comments = await db.prepare(`
+      SELECT cm.*, p.title as post_title, p.slug as post_slug
+      FROM comments cm JOIN posts p ON cm.post_id = p.id
+      WHERE cm.status = ?
+      ORDER BY cm.created_at DESC
+    `).all(status);
+  } else {
+    comments = await db.prepare(`
+      SELECT cm.*, p.title as post_title, p.slug as post_slug
+      FROM comments cm JOIN posts p ON cm.post_id = p.id
+      ORDER BY cm.created_at DESC
+    `).all();
+  }
+
+  res.render('admin/comments', { title: 'Quản lý bình luận', comments, status });
+}));
+
+router.post('/comments/:id/approve', asyncHandler(async (req, res) => {
+  await db.prepare("UPDATE comments SET status = 'approved' WHERE id = ?").run(req.params.id);
+  res.redirect(safeAdminReferer(req, '/admin/comments'));
+}));
+
+router.post('/comments/:id/reject', asyncHandler(async (req, res) => {
+  await db.prepare("UPDATE comments SET status = 'rejected' WHERE id = ?").run(req.params.id);
+  res.redirect(safeAdminReferer(req, '/admin/comments'));
+}));
+
+router.post('/comments/:id/delete', asyncHandler(async (req, res) => {
+  await db.prepare('DELETE FROM comments WHERE id = ?').run(req.params.id);
+  res.redirect(safeAdminReferer(req, '/admin/comments'));
+}));
+
+// === QUESTIONS / FAQ INBOX ===
+
+router.get('/questions', asyncHandler(async (req, res) => {
+  const allowedStatuses = ['pending', 'answered', 'all'];
+  const status = allowedStatuses.includes(req.query.status) ? req.query.status : 'all';
+
+  let questions;
+  if (status !== 'all') {
+    questions = await db.prepare('SELECT * FROM questions WHERE status = ? ORDER BY created_at DESC').all(status);
+  } else {
+    questions = await db.prepare("SELECT * FROM questions ORDER BY CASE status WHEN 'pending' THEN 0 ELSE 1 END, created_at DESC").all();
+  }
+  res.render('admin/questions', { title: 'Hỏi đáp bạn đọc', questions, status });
+}));
+
+router.post('/questions/:id/answer', asyncHandler(async (req, res) => {
+  const { answer, is_public } = req.body;
+  await db.prepare(`
+    UPDATE questions SET answer = ?, is_public = ?, status = 'answered', answered_at = CURRENT_TIMESTAMP
+    WHERE id = ?
+  `).run((answer || '').trim(), is_public ? 1 : 0, req.params.id);
+  res.redirect('/admin/questions');
+}));
+
+router.post('/questions/:id/delete', asyncHandler(async (req, res) => {
+  await db.prepare('DELETE FROM questions WHERE id = ?').run(req.params.id);
+  res.redirect('/admin/questions');
+}));
+
+// === DOCUMENTS (Local + Turso + Google Drive) ===
+
+router.get('/documents', asyncHandler(async (req, res) => {
+  const documents = await db.prepare('SELECT * FROM documents ORDER BY created_at DESC').all();
+  const driveReady = await isDriveDirectUploadReady(db);
+  res.render('admin/documents', {
+    title: 'Quản lý tài liệu',
+    documents,
+    driveReady,
+    error: req.query.error || null
+  });
+}));
+
+router.post('/documents', uploadDoc.single('file'), asyncHandler(async (req, res) => {
+  const { title, description, category, external_url } = req.body;
+  const cleanUrl = (external_url || '').trim();
+
+  if (!req.file && !cleanUrl) {
+    return res.redirect('/admin/documents?error=missing_resource');
+  }
+
+  if (req.file) {
+    const originalName = Buffer.from(req.file.originalname, 'latin1').toString('utf8');
+    if (await isDriveDirectUploadReady(db)) {
+      const driveRes = await uploadFileToDrive(db, {
+        localFilePath: req.file.path,
+        fileName: originalName,
+        mimeType: req.file.mimetype
+      });
+      try { if (fs.existsSync(req.file.path)) fs.unlinkSync(req.file.path); } catch (e) { /* ignore */ }
+      await db.prepare(`
+        INSERT INTO documents (title, description, file_path, file_name, file_size, file_type, external_url, category, author_id)
+        VALUES (?, ?, '', ?, ?, 'gdrive', ?, ?, ?)
+      `).run(
+        title || originalName,
+        description || '',
+        originalName,
+        req.file.size,
+        driveRes.viewUrl,
+        category || 'general',
+        req.session.user.id
+      );
+    } else {
+      const urlPath = '/uploads/documents/' + req.file.filename;
+      await persistMediaIfCloud(req.file, urlPath, originalName);
+      await db.prepare(`
+        INSERT INTO documents (title, description, file_path, file_name, file_size, file_type, external_url, category, author_id)
+        VALUES (?, ?, ?, ?, ?, ?, '', ?, ?)
+      `).run(
+        title || originalName,
+        description || '',
+        urlPath,
+        originalName,
+        req.file.size,
+        req.file.mimetype,
+        category || 'general',
+        req.session.user.id
+      );
+    }
+  } else {
+    if (!isSafeResourceUrl(cleanUrl)) {
+      return res.redirect('/admin/documents?error=invalid_url');
+    }
+    const driveInfo = extractDriveInfo(cleanUrl);
+    await db.prepare(`
+      INSERT INTO documents (title, description, file_path, file_name, file_size, file_type, external_url, category, author_id)
+      VALUES (?, ?, '', '', 0, ?, ?, ?, ?)
+    `).run(
+      title || cleanUrl,
+      description || '',
+      driveInfo.isDrive ? 'gdrive' : 'link',
+      cleanUrl,
+      category || 'general',
+      req.session.user.id
+    );
+  }
+
+  res.redirect('/admin/documents');
+}));
+
+router.post('/documents/:id/delete', asyncHandler(async (req, res) => {
+  const doc = await db.prepare('SELECT file_path, external_url, file_type FROM documents WHERE id = ?').get(req.params.id);
+  if (doc) {
+    if (doc.file_path) {
+      await cleanupOldUploadedFile(req, doc.file_path);
+    }
+    if (doc.file_type === 'gdrive' && doc.external_url && (await isDriveDirectUploadReady(db))) {
+      const info = extractDriveInfo(doc.external_url);
+      if (info.isDrive) await deleteFileFromDrive(db, info.fileId);
+    }
+    await db.prepare('DELETE FROM documents WHERE id = ?').run(req.params.id);
+  }
+  res.redirect('/admin/documents');
+}));
+
+// === CATEGORIES ===
+
+router.get('/categories', asyncHandler(async (req, res) => {
+  const categories = await db.prepare(`
+    SELECT c.*, COUNT(p.id) as post_count 
+    FROM categories c LEFT JOIN posts p ON c.id = p.category_id 
+    GROUP BY c.id ORDER BY c.sort_order
+  `).all();
+  res.render('admin/categories', { title: 'Quản lý danh mục', categories });
+}));
+
+router.post('/categories', asyncHandler(async (req, res) => {
+  const { name, description, color } = req.body;
+  let slug = slugify(name || '', { lower: true, strict: true, locale: 'vi' });
+  if (!slug) slug = 'cat-' + Date.now();
+  const existing = await db.prepare('SELECT id FROM categories WHERE slug = ?').get(slug);
+  if (existing) slug += '-' + Date.now();
+
+  await db.prepare('INSERT INTO categories (name, slug, description, color) VALUES (?, ?, ?, ?)')
+    .run(name, slug, description || '', color || '#2563eb');
+  res.redirect('/admin/categories');
+}));
+
+router.post('/categories/:id/delete', asyncHandler(async (req, res) => {
+  await db.prepare('DELETE FROM categories WHERE id = ?').run(req.params.id);
+  res.redirect('/admin/categories');
+}));
+
+// === SETTINGS & GOOGLE DRIVE OAUTH ===
+
+router.get('/settings', asyncHandler(async (req, res) => {
+  const rows = await db.prepare('SELECT * FROM settings').all();
+  const settings = {};
+  rows.forEach(r => { settings[r.key] = r.value; });
+
+  const user = await db.prepare('SELECT * FROM users WHERE id = ?').get(req.session.user.id);
+  const driveCfg = await getDriveConfig(db);
+  const driveReady = Boolean(driveCfg.clientId && driveCfg.clientSecret && driveCfg.refreshToken);
+
+  res.render('admin/settings', {
+    title: 'Cài đặt',
+    settings,
+    profile: user,
+    driveCfg,
+    driveReady,
+    error: req.query.error || null,
+    success: req.query.success || null
+  });
+}));
+
+router.post('/settings', asyncHandler(async (req, res) => {
+  const { blog_name, blog_tagline, blog_description, posts_per_page, doctor_credentials, doctor_workplace, doctor_philosophy, contact_info } = req.body;
+  const upsert = (key, val) => db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(key, val);
+  await upsert('blog_name', blog_name);
+  await upsert('blog_tagline', blog_tagline);
+  await upsert('blog_description', blog_description);
+  await upsert('posts_per_page', posts_per_page || '8');
+  if (doctor_credentials !== undefined) await upsert('doctor_credentials', doctor_credentials);
+  if (doctor_workplace !== undefined) await upsert('doctor_workplace', doctor_workplace);
+  if (doctor_philosophy !== undefined) await upsert('doctor_philosophy', doctor_philosophy);
+  if (contact_info !== undefined) await upsert('contact_info', contact_info);
+  res.redirect('/admin/settings?success=settings_saved');
+}));
+
+router.post('/settings/gdrive', asyncHandler(async (req, res) => {
+  const upsert = (key, val) => db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(key, val);
+  await upsert('gdrive_client_id', String(req.body.gdrive_client_id || '').trim());
+  await upsert('gdrive_client_secret', String(req.body.gdrive_client_secret || '').trim());
+  await upsert('gdrive_folder_id', String(req.body.gdrive_folder_id || '').trim());
+  await upsert('gdrive_upload_images', req.body.gdrive_upload_images ? '1' : '0');
+  if (req.body.gdrive_refresh_token !== undefined && String(req.body.gdrive_refresh_token).trim() !== '') {
+    await upsert('gdrive_refresh_token', String(req.body.gdrive_refresh_token).trim());
+  }
+  res.redirect('/admin/settings?success=gdrive_saved');
+}));
+
+router.get('/gdrive/auth', asyncHandler(async (req, res) => {
+  const cfg = await getDriveConfig(db);
+  if (!cfg.clientId || !cfg.clientSecret) {
+    return res.redirect('/admin/settings?error=gdrive_missing_client');
+  }
+  const state = crypto.randomBytes(16).toString('hex');
+  req.session.gdriveOAuthState = state;
+  const redirectUri = `${res.locals.baseUrl}/admin/gdrive/callback`;
+  const authUrl = buildGoogleOAuthUrl({ clientId: cfg.clientId, redirectUri, state });
+  req.session.save(() => res.redirect(authUrl));
+}));
+
+router.get('/gdrive/callback', asyncHandler(async (req, res) => {
+  const { code, state, error } = req.query;
+  if (error || !code || !state || state !== req.session.gdriveOAuthState) {
+    return res.redirect('/admin/settings?error=gdrive_auth_failed');
+  }
+  delete req.session.gdriveOAuthState;
+
+  const cfg = await getDriveConfig(db);
+  const redirectUri = `${res.locals.baseUrl}/admin/gdrive/callback`;
+  const tokens = await exchangeCodeForTokens({
+    code: String(code),
+    clientId: cfg.clientId,
+    clientSecret: cfg.clientSecret,
+    redirectUri
+  });
+
+  if (tokens.refresh_token) {
+    await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)')
+      .run('gdrive_refresh_token', tokens.refresh_token);
+  }
+  res.redirect('/admin/settings?success=gdrive_connected');
+}));
+
+router.post('/gdrive/disconnect', asyncHandler(async (req, res) => {
+  await db.prepare("DELETE FROM settings WHERE key = 'gdrive_refresh_token'").run();
+  res.redirect('/admin/settings?success=gdrive_disconnected');
+}));
+
+router.post('/settings/password', asyncHandler(async (req, res) => {
+  const { current_password, new_password } = req.body;
+  if (!new_password || String(new_password).length < 8) {
+    return res.redirect('/admin/settings?error=weak_password');
+  }
+  const user = await db.prepare('SELECT * FROM users WHERE id = ?').get(req.session.user.id);
+
+  if (!bcrypt.compareSync(String(current_password || ''), user.password)) {
+    return res.redirect('/admin/settings?error=wrong_password');
+  }
+
+  const hash = bcrypt.hashSync(String(new_password), 10);
+  await db.prepare('UPDATE users SET password = ? WHERE id = ?').run(hash, req.session.user.id);
+  res.redirect('/admin/settings?success=password_changed');
+}));
+
+router.post('/settings/profile', uploadImage.single('avatar'), asyncHandler(async (req, res) => {
+  const { display_name, bio } = req.body;
+  const user = await db.prepare('SELECT avatar FROM users WHERE id = ?').get(req.session.user.id);
+  let avatar = null;
+  if (req.file) {
+    const driveCfg = await getDriveConfig(db);
+    if (driveCfg.uploadImages && (await isDriveDirectUploadReady(db))) {
+      const driveRes = await uploadFileToDrive(db, {
+        localFilePath: req.file.path,
+        fileName: req.file.originalname,
+        mimeType: req.file.mimetype
+      });
+      try { if (fs.existsSync(req.file.path)) fs.unlinkSync(req.file.path); } catch (e) { /* ignore */ }
+      avatar = driveRes.imageUrl;
+    } else {
+      avatar = '/uploads/images/' + req.file.filename;
+      await persistMediaIfCloud(req.file, avatar);
+    }
+    if (user && user.avatar) await cleanupOldUploadedFile(req, user.avatar);
+  }
+
+  if (avatar) {
+    await db.prepare('UPDATE users SET display_name = ?, bio = ?, avatar = ? WHERE id = ?')
+      .run(display_name, bio, avatar, req.session.user.id);
+  } else {
+    await db.prepare('UPDATE users SET display_name = ?, bio = ? WHERE id = ?')
+      .run(display_name, bio, req.session.user.id);
+  }
+
+  req.session.user.display_name = display_name;
+  res.redirect('/admin/settings?success=profile_saved');
+}));
+
+// Image upload API for editor
+router.post('/upload-image', uploadImage.single('image'), asyncHandler(async (req, res) => {
+  if (!req.file) return res.status(400).json({ error: 'No file uploaded' });
+  const driveCfg = await getDriveConfig(db);
+  if (driveCfg.uploadImages && (await isDriveDirectUploadReady(db))) {
+    const driveRes = await uploadFileToDrive(db, {
+      localFilePath: req.file.path,
+      fileName: req.file.originalname,
+      mimeType: req.file.mimetype
+    });
+    try { if (fs.existsSync(req.file.path)) fs.unlinkSync(req.file.path); } catch (e) { /* ignore */ }
+    return res.json({ url: driveRes.imageUrl });
+  }
+  const urlPath = '/uploads/images/' + req.file.filename;
+  await persistMediaIfCloud(req.file, urlPath);
+  res.json({ url: urlPath });
+}));
+
+module.exports = router;

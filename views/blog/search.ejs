@@ -1,0 +1,47 @@
+<%- include('../partials/header') %>
+
+<div class="wrapper-page portal-main inner-page-main">
+  <div class="portal-grid">
+    <%- include('../partials/sidebar') %>
+
+    <main class="portal-content">
+      <div class="page-title" style="margin-bottom: 12px;">
+        <span><a href="/">Trang chủ</a> &rarr; Tìm kiếm</span>
+      </div>
+
+      <div id="content-wrapper-box">
+        <h1 id="default-header">Kết quả tìm kiếm<% if (query) { %>: "<%= query %>"<% } %></h1>
+
+        <% if (posts.length > 0) { %>
+          <p style="color: var(--text-muted); font-size: 13px; margin-bottom: 10px;">Tìm thấy <%= posts.length %> bài viết</p>
+          <% posts.forEach(post => { %>
+            <article class="category-detail">
+              <a href="/post/<%= post.slug %>">
+                <img src="<%= post.cover_image || '/images/cover-internal-med.jpg' %>" alt="<%= post.title %>" class="category-detail-thumb">
+              </a>
+              <div class="category-detail-body">
+                <h2><a href="/post/<%= post.slug %>"><%= post.title %></a></h2>
+                <div class="category-detail-meta">
+                  <% if (post.category_name) { %><strong><%= post.category_name %></strong> · <% } %>
+                  Cập nhật: <%= post.published_at ? new Date(post.published_at).toLocaleDateString('vi-VN') : '' %> · Lượt xem: <span class="icon-view"><%= post.view_count || 0 %></span>
+                </div>
+                <% if (post.excerpt) { %><p><%= post.excerpt %></p><% } %>
+                <a href="/post/<%= post.slug %>" class="read-more-link">► Xem chi tiết</a>
+              </div>
+            </article>
+          <% }) %>
+        <% } else { %>
+          <div style="text-align:center; padding: 2.5rem; color: var(--text-muted);">
+            <% if (query) { %>
+              <p>Không tìm thấy kết quả nào cho "<%= query %>".</p>
+            <% } else { %>
+              <p>Nhập từ khóa ở khung Tìm kiếm để tra cứu bài viết.</p>
+            <% } %>
+          </div>
+        <% } %>
+      </div>
+    </main>
+  </div>
+</div>
+
+<%- include('../partials/footer') %>

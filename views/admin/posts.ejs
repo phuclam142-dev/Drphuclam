@@ -1,0 +1,66 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1>📝 Quản lý bài viết</h1>
+  <a href="/admin/posts/new" class="btn btn-primary">✏️ Viết bài mới</a>
+</div>
+
+<div class="filter-tabs">
+  <a href="/admin/posts" class="<%= status === 'all' ? 'active' : '' %>">Tất cả</a>
+  <a href="/admin/posts?status=published" class="<%= status === 'published' ? 'active' : '' %>">Đã đăng</a>
+  <a href="/admin/posts?status=draft" class="<%= status === 'draft' ? 'active' : '' %>">Nháp</a>
+</div>
+
+<% if (posts.length > 0) { %>
+  <table class="admin-table">
+    <thead>
+      <tr>
+        <th>Tiêu đề</th>
+        <th>Danh mục</th>
+        <th>Trạng thái</th>
+        <th>Lượt xem</th>
+        <th>Ngày tạo</th>
+        <th>Hành động</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% posts.forEach(p => { %>
+        <tr>
+          <td>
+            <% if (p.is_pinned) { %><span class="pinned-badge" style="font-size: 0.65rem; margin-right: 0.3rem;">📌</span><% } %>
+            <a href="/admin/posts/<%= p.id %>/edit" style="font-weight: 600;"><%= p.title %></a>
+          </td>
+          <td><%= p.category_name || '—' %></td>
+          <td><span class="status-badge <%= p.status %>"><%= p.status === 'published' ? 'Đã đăng' : 'Nháp' %></span></td>
+          <td><%= p.view_count %></td>
+          <td><%= new Date(p.created_at).toLocaleDateString('vi-VN') %></td>
+          <td>
+            <div class="actions-cell">
+              <a href="/admin/posts/<%= p.id %>/edit" class="btn btn-sm btn-outline">Sửa</a>
+              <form method="POST" action="/admin/posts/<%= p.id %>/pin" style="display:inline;">
+                <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                <button class="btn btn-sm btn-outline"><%= p.is_pinned ? 'Bỏ ghim' : 'Ghim' %></button>
+              </form>
+              <% if (p.status === 'published') { %>
+                <a href="/post/<%= p.slug %>" target="_blank" class="btn btn-sm btn-outline">Xem</a>
+              <% } %>
+              <form method="POST" action="/admin/posts/<%= p.id %>/delete" 
+                    onsubmit="return confirm('Bạn có chắc muốn xóa bài viết này?');" style="display:inline;">
+                <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                <button class="btn btn-sm btn-danger">Xóa</button>
+              </form>
+            </div>
+          </td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+<% } else { %>
+  <div class="admin-card" style="text-align: center; padding: 3rem;">
+    <p style="font-size: 2rem; margin-bottom: 0.5rem;">📝</p>
+    <p style="color: var(--text-muted);">Chưa có bài viết nào.</p>
+    <a href="/admin/posts/new" class="btn btn-primary" style="margin-top: 1rem;">Viết bài đầu tiên</a>
+  </div>
+<% } %>
+
+<%- include('partials/layout-bottom') %>

@@ -1,0 +1,86 @@
+<%- include('../partials/header') %>
+
+<div class="wrapper-page portal-main inner-page-main">
+  <div class="portal-grid">
+    <%- include('../partials/sidebar') %>
+
+    <main class="portal-content">
+      <div class="page-title" style="margin-bottom: 12px;">
+        <span><a href="/">Trang chủ</a> &rarr; Tài liệu &amp; Chia sẻ</span>
+      </div>
+
+      <div id="content-wrapper-box">
+        <h1 id="default-header">Kho Tài liệu &amp; Chia sẻ</h1>
+        <p style="color: var(--text-light); font-size: 13px; margin-bottom: 14px;">
+          Tài liệu chuyên môn Nội khoa, Da liễu, Thẩm mỹ nội khoa, bài giảng và các liên kết hữu ích do BS. Ngô Văn Phúc Lâm chia sẻ.
+        </p>
+
+        <% if (docCategories.length > 0) { %>
+          <div class="filter-tabs">
+            <a href="/documents" class="<%= currentCategory === 'all' ? 'active' : '' %>">Tất cả</a>
+            <% docCategories.forEach(cat => { %>
+              <a href="/documents?category=<%= cat.category %>" class="<%= currentCategory === cat.category ? 'active' : '' %>">
+                <%= cat.category === 'general' ? 'Chung' : cat.category === 'medical' ? 'Y khoa' : cat.category === 'lecture' ? 'Bài giảng' : cat.category === 'research' ? 'Nghiên cứu' : cat.category === 'other' ? 'Chia sẻ khác' : cat.category %>
+              </a>
+            <% }) %>
+          </div>
+        <% } %>
+
+        <% if (documents.length > 0) { %>
+          <div class="docs-grid">
+            <% documents.forEach(doc => { %>
+              <% 
+                const isDrive = Boolean(doc.drive && doc.drive.isDrive) || doc.file_type === 'gdrive';
+                const isLink = Boolean(doc.external_url);
+                const isLocalPdf = !isLink && (doc.file_type || '').includes('pdf');
+                let iconClass = '';
+                let icon = 'DOC';
+                if (isDrive) { iconClass = 'doc'; icon = 'DRIVE'; }
+                else if (isLink) { iconClass = 'doc'; icon = 'URL'; }
+                else if ((doc.file_type || '').includes('pdf')) { iconClass = 'pdf'; icon = 'PDF'; }
+                else if ((doc.file_type || '').includes('word') || (doc.file_type || '').includes('document')) { iconClass = 'doc'; icon = 'DOC'; }
+                else if ((doc.file_type || '').includes('image')) { iconClass = 'img'; icon = 'IMG'; }
+                else if ((doc.file_type || '').includes('presentation') || (doc.file_type || '').includes('powerpoint')) { iconClass = 'doc'; icon = 'PPT'; }
+                else if ((doc.file_type || '').includes('spreadsheet') || (doc.file_type || '').includes('excel')) { iconClass = 'doc'; icon = 'XLS'; }
+                else if ((doc.file_type || '').includes('text')) { iconClass = 'doc'; icon = 'TXT'; }
+              %>
+              <div class="doc-card">
+                <div class="doc-icon <%= iconClass %>" style="font-size: 10.5px; font-weight: 700;"><%= icon %></div>
+                <div class="doc-info">
+                  <h4><%= doc.title %></h4>
+                  <% if (doc.description) { %><p><%= doc.description %></p><% } %>
+                  <div class="doc-meta">
+                    <% if (isDrive) { %>
+                      <span>Google Drive</span>
+                      <span><%= doc.download_count %> lượt xem/tải</span>
+                    <% } else if (isLink) { %>
+                      <span>Liên kết chia sẻ</span>
+                      <span><%= doc.download_count %> lượt mở</span>
+                    <% } else { %>
+                      <span><%= Math.max(0.1, (doc.file_size / 1024 / 1024)).toFixed(1) %> MB</span>
+                      <span><%= doc.download_count %> lượt tải</span>
+                    <% } %>
+                  </div>
+                  <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">
+                    <% if (isDrive || isLocalPdf) { %>
+                      <a href="/documents/<%= doc.id %>/view" class="btn btn-sm btn-success">👁 Xem trực tiếp</a>
+                    <% } %>
+                    <a href="/documents/<%= doc.id %>/download<%= isDrive ? '?direct=1' : '' %>" <%= isLink ? 'target="_blank" rel="noopener"' : '' %> class="btn btn-sm btn-primary">
+                      <%= isDrive ? '⬇ Tải về' : (isLink ? 'Mở liên kết »' : 'Tải xuống') %>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            <% }) %>
+          </div>
+        <% } else { %>
+          <div style="text-align:center; padding: 2.5rem; color: var(--text-muted);">
+            <p>Chưa có tài liệu nào được chia sẻ.</p>
+          </div>
+        <% } %>
+      </div>
+    </main>
+  </div>
+</div>
+
+<%- include('../partials/footer') %>

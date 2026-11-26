@@ -1,0 +1,196 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1><%= post ? '✏️ Chỉnh sửa bài viết' : '✏️ Viết bài mới' %></h1>
+  <a href="/admin/posts" class="btn btn-outline">← Quay lại</a>
+</div>
+
+<form method="POST" action="<%= (post ? '/admin/posts/' + post.id : '/admin/posts') + '?_csrf=' + encodeURIComponent(csrfToken) %>" enctype="multipart/form-data">
+  <div class="admin-editor-grid">
+    <div>
+      <div class="admin-card">
+        <div class="form-group">
+          <label>Tiêu đề bài viết</label>
+          <input type="text" name="title" required value="<%= post ? post.title : '' %>" 
+                 placeholder="Nhập tiêu đề bài viết..." style="font-size: 1.15rem; font-weight: 600;">
+        </div>
+
+        <div class="form-group">
+          <label>Mô tả ngắn</label>
+          <textarea name="excerpt" rows="2" placeholder="Mô tả ngắn gọn nội dung bài viết..."><%= post ? post.excerpt : '' %></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>Điểm chính cần nhớ (mỗi dòng 1 ý — hiển thị khung tóm tắt chuẩn Mayo/Cleveland Clinic)</label>
+          <textarea name="key_takeaways" rows="3" placeholder="Ví dụ:&#10;Nghỉ ngơi 5 phút trước khi đo huyết áp.&#10;Đo 2 lần cách nhau 1-2 phút."><%= post ? (post.key_takeaways || '') : '' %></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>Nội dung (Markdown)</label>
+          <div class="editor-toolbar">
+            <button type="button" onclick="insertMd('**', '**')" title="In đậm"><b>B</b></button>
+            <button type="button" onclick="insertMd('*', '*')" title="In nghiêng"><i>I</i></button>
+            <button type="button" onclick="insertMd('~~', '~~')" title="Gạch ngang"><s>S</s></button>
+            <button type="button" onclick="insertMd('\n## ', '\n')" title="Heading 2">H2</button>
+            <button type="button" onclick="insertMd('\n### ', '\n')" title="Heading 3">H3</button>
+            <button type="button" onclick="insertMd('\n- ', '\n')" title="Danh sách">• List</button>
+            <button type="button" onclick="insertMd('\n1. ', '\n')" title="Danh sách đánh số">1. List</button>
+            <button type="button" onclick="insertMd('\n> **Lưu ý:** ', '\n')" title="Khung lưu ý y khoa">📋 Lưu ý</button>
+            <button type="button" onclick="insertMd('\n> **Cảnh báo đi khám ngay:** ', '\n')" title="Khung cảnh báo đỏ (NHS Care Card)">⚠️ Cảnh báo</button>
+            <button type="button" onclick="insertMd('\n```\n', '\n```\n')" title="Code block">Code</button>
+            <button type="button" onclick="insertMd('![Mô tả](', ')')" title="Chèn hình">🖼️ Ảnh</button>
+            <button type="button" onclick="insertMd('[', '](url)')" title="Chèn liên kết">🔗 Link</button>
+            <button type="button" onclick="insertMd('\n---\n', '')" title="Đường kẻ ngang">— HR</button>
+            <button type="button" onclick="uploadImageInline()" title="Upload ảnh">⬆️ Upload ảnh</button>
+            <button type="button" onclick="insertGdriveEmbed()" title="Nhúng tài liệu hoặc ảnh Google Drive">☁️ Chèn Drive</button>
+            <button type="button" id="previewToggleBtn" onclick="togglePreview()" style="margin-left:auto;">👁️ Xem trước</button>
+          </div>
+          <div class="editor-with-toolbar">
+            <textarea name="content" id="contentEditor" required style="min-height: 500px;" 
+                      placeholder="Viết nội dung bài viết bằng Markdown..."><%= post ? post.content : '' %></textarea>
+            <div id="markdownPreview" class="post-content" style="display:none; min-height: 500px; padding: 1.25rem; border: 1px solid var(--border); border-radius: 0 0 var(--radius-sm) var(--radius-sm); background: white;"></div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Nguồn tham khảo y khoa (mỗi dòng 1 tài liệu — ví dụ: AHA, ESC, AAD, Bộ Y tế)</label>
+          <textarea name="medical_references" rows="3" placeholder="Ví dụ:&#10;American Academy of Dermatology (AAD)&#10;Bộ Y tế Việt Nam"><%= post ? (post.medical_references || '') : '' %></textarea>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="admin-card">
+        <h2>Xuất bản</h2>
+        <div class="form-group">
+          <label>Trạng thái</label>
+          <select name="status">
+            <option value="draft" <%= post && post.status === 'draft' ? 'selected' : '' %>>Nháp</option>
+            <option value="published" <%= post && post.status === 'published' ? 'selected' : '' %>>Xuất bản</option>
+          </select>
+        </div>
+        <div style="display: flex; gap: 0.5rem;">
+          <button type="submit" class="btn btn-primary" style="flex: 1; justify-content: center;">
+            💾 <%= post ? 'Cập nhật' : 'Lưu bài viết' %>
+          </button>
+        </div>
+      </div>
+
+      <div class="admin-card">
+        <h2>Danh mục</h2>
+        <div class="form-group">
+          <select name="category_id">
+            <option value="">— Chọn danh mục —</option>
+            <% categories.forEach(cat => { %>
+              <option value="<%= cat.id %>" <%= post && post.category_id == cat.id ? 'selected' : '' %>><%= cat.name %></option>
+            <% }) %>
+          </select>
+        </div>
+      </div>
+
+      <div class="admin-card">
+        <h2>Ảnh bìa</h2>
+        <% if (post && post.cover_image) { %>
+          <img src="<%= post.cover_image %>" alt="Cover" style="width: 100%; border-radius: 8px; margin-bottom: 0.75rem;">
+        <% } %>
+        <div class="form-group">
+          <input type="file" name="cover_image" accept="image/jpeg,image/png,image/gif,image/webp">
+        </div>
+        <div class="form-group" style="margin-bottom:0;">
+          <label style="font-size:12px;">Hoặc dán link ảnh / Google Drive</label>
+          <input type="url" name="cover_image_url" placeholder="https://drive.google.com/file/d/..." value="<%= post && post.cover_image && post.cover_image.startsWith('http') ? post.cover_image : '' %>">
+        </div>
+      </div>
+    </div>
+  </div>
+</form>
+
+<!-- Hidden file input for inline image upload -->
+<input type="file" id="inlineImageUpload" accept="image/*" style="display:none;">
+
+<script>
+function insertMd(before, after) {
+  const ta = document.getElementById('contentEditor');
+  const start = ta.selectionStart;
+  const end = ta.selectionEnd;
+  const selected = ta.value.substring(start, end);
+  ta.value = ta.value.substring(0, start) + before + selected + after + ta.value.substring(end);
+  ta.selectionStart = start + before.length;
+  ta.selectionEnd = start + before.length + selected.length;
+  ta.focus();
+}
+
+function uploadImageInline() {
+  document.getElementById('inlineImageUpload').click();
+}
+
+const CSRF_TOKEN = <%- JSON.stringify(csrfToken) %>;
+
+function insertGdriveEmbed() {
+  const url = prompt('Dán link chia sẻ Google Drive (PDF, Slide, Docs hoặc Ảnh):');
+  if (!url) return;
+  const m = url.match(/\/file\/d\/([a-zA-Z0-9_-]{10,80})|[?&]id=([a-zA-Z0-9_-]{10,80})|\/(?:document|presentation|spreadsheets)\/d\/([a-zA-Z0-9_-]{10,80})/);
+  const id = m ? (m[1] || m[2] || m[3]) : null;
+  if (!id) {
+    alert('Không nhận diện được mã file Google Drive trong đường link.');
+    return;
+  }
+  const asImage = confirm('Nhấn OK để chèn dạng ẢNH, hoặc Cancel để chèn KHUNG XEM TÀI LIỆU (PDF/Slide).');
+  if (asImage) {
+    insertMd('![Hình ảnh](https://drive.google.com/thumbnail?id=' + id + '&sz=w1600)', '');
+  } else {
+    insertMd('\n[gdrive:' + id + ']\n', '');
+  }
+}
+
+document.getElementById('inlineImageUpload').addEventListener('change', async function(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  const formData = new FormData();
+  formData.append('image', file);
+  try {
+    const res = await fetch('/admin/upload-image', {
+      method: 'POST',
+      headers: { 'X-CSRF-Token': CSRF_TOKEN },
+      body: formData
+    });
+    const data = await res.json();
+    if (data.url) {
+      insertMd('![' + file.name + '](' + data.url + ')', '');
+    }
+  } catch(err) {
+    alert('Upload thất bại: ' + err.message);
+  }
+  e.target.value = '';
+});
+
+let previewMode = false;
+async function togglePreview() {
+  const editor = document.getElementById('contentEditor');
+  const preview = document.getElementById('markdownPreview');
+  const btn = document.getElementById('previewToggleBtn');
+  previewMode = !previewMode;
+  if (previewMode) {
+    try {
+      const res = await fetch('/admin/preview', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': CSRF_TOKEN },
+        body: JSON.stringify({ content: editor.value })
+      });
+      const data = await res.json();
+      preview.innerHTML = data.html || '<p style="color:var(--text-muted)">Chưa có nội dung...</p>';
+    } catch (err) {
+      preview.innerHTML = '<p style="color:var(--danger)">Không thể xem trước.</p>';
+    }
+    editor.style.display = 'none';
+    preview.style.display = 'block';
+    btn.textContent = '✏️ Soạn thảo';
+  } else {
+    editor.style.display = 'block';
+    preview.style.display = 'none';
+    btn.textContent = '👁️ Xem trước';
+  }
+}
+</script>
+
+<%- include('partials/layout-bottom') %>

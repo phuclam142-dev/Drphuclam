@@ -1,0 +1,202 @@
+<%- include('../partials/header') %>
+
+<div class="wrapper-page portal-main">
+  <!-- Top Showcase Row (#resultTop, like hahoangkiem.com) -->
+  <% const spotlight = pinnedPosts.length > 0 ? pinnedPosts[0] : (recentPosts.length > 0 ? recentPosts[0] : null); %>
+  <section id="resultTop">
+    <% if (spotlight) { %>
+      <a href="/post/<%= spotlight.slug %>" class="hero-spotlight">
+        <img src="<%= spotlight.cover_image || '/images/cover-internal-med.jpg' %>" alt="<%= spotlight.title %>">
+        <div class="hero-spotlight-caption">
+          <span class="hero-spotlight-label"><%= pinnedPosts.length > 0 ? 'Tiêu điểm y khoa' : 'Bài viết mới' %></span>
+          <h2><%= spotlight.title %></h2>
+          <% if (spotlight.excerpt) { %><p><%= spotlight.excerpt %></p><% } %>
+        </div>
+      </a>
+    <% } else { %>
+      <div class="hero-spotlight">
+        <img src="/images/cover-internal-med.jpg" alt="Doctor Blog">
+        <div class="hero-spotlight-caption">
+          <span class="hero-spotlight-label">Chuyên môn y khoa</span>
+          <h2><%= settings.blog_name || 'BS. Ngô Văn Phúc Lâm' %></h2>
+          <p><%= settings.blog_tagline || 'Chuyên khoa Nội khoa · Da liễu · Thẩm mỹ nội khoa' %></p>
+        </div>
+      </div>
+    <% } %>
+
+    <div class="hero-specialty-box">
+      <div class="page-title">
+        <span>Góc chuyên môn Bác sĩ</span>
+      </div>
+      <div class="hero-specialty-body">
+        <div class="hero-doctor-row">
+          <img src="<%= author && author.avatar ? author.avatar : '/images/doctor-avatar.jpg' %>" alt="<%= author ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %>">
+          <div>
+            <h3><%= author ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %></h3>
+            <span>Nội khoa · Da liễu · Thẩm mỹ nội khoa</span>
+          </div>
+        </div>
+
+        <ul class="hero-specialty-links">
+          <% categories.slice(0, 4).forEach(cat => { %>
+            <li>
+              <a href="/category/<%= cat.slug %>">
+                <span>▸ <%= cat.name %></span>
+                <span class="count-pill"><%= cat.post_count %> bài</span>
+              </a>
+            </li>
+          <% }) %>
+        </ul>
+
+        <div style="display: flex; gap: 8px;">
+          <a href="/gioi-thieu" class="btn btn-outline" style="flex: 1; justify-content: center;">
+            Hồ sơ Bác sĩ
+          </a>
+          <a href="/hoi-dap" class="btn btn-primary" style="flex: 1; justify-content: center;">
+            Hỏi đáp »
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main 2-Column Portal Layout -->
+  <div class="portal-grid">
+    <%- include('../partials/sidebar') %>
+
+    <main class="portal-content">
+      <% categorySections.forEach(sec => { %>
+        <% const leadPost = sec.posts[0]; const sidePosts = sec.posts.slice(1); %>
+        <section class="category-block">
+          <div class="page-title">
+            <a href="/category/<%= sec.category.slug %>"><%= sec.category.name %></a>
+            <a href="/category/<%= sec.category.slug %>" class="view-all-link">Xem tất cả »</a>
+          </div>
+          <div class="category-block-body">
+            <div class="category-split">
+              <div class="hot-news">
+                <a href="/post/<%= leadPost.slug %>">
+                  <img src="<%= leadPost.cover_image || '/images/cover-internal-med.jpg' %>" alt="<%= leadPost.title %>" class="hot-news-thumb">
+                </a>
+                <h3>
+                  <a href="/post/<%= leadPost.slug %>"><%= leadPost.title %></a>
+                  <% if (leadPost.is_pinned) { %><span class="badge-hot">HOT</span><% } %>
+                </h3>
+                <% if (leadPost.excerpt) { %><p><%= leadPost.excerpt %></p><% } %>
+              </div>
+
+              <ul class="item-news-list">
+                <% if (sidePosts.length > 0) { %>
+                  <% sidePosts.forEach(p => { %>
+                    <li>
+                      <a href="/post/<%= p.slug %>">
+                        <img src="<%= p.cover_image || '/images/cover-dermatology.jpg' %>" alt="<%= p.title %>" class="item-news-thumb">
+                      </a>
+                      <div class="item-news-text">
+                        <h4>
+                          <a href="/post/<%= p.slug %>"><%= p.title %></a>
+                          <% if (p.is_pinned) { %><span class="badge-hot">HOT</span><% } %>
+                        </h4>
+                        <% if (p.excerpt) { %><p><%= p.excerpt %></p><% } %>
+                      </div>
+                    </li>
+                  <% }) %>
+                <% } else { %>
+                  <li>
+                    <div class="item-news-text">
+                      <p style="color: var(--text-muted);">Đang cập nhật thêm bài viết trong chuyên mục <%= sec.category.name %>.</p>
+                    </div>
+                  </li>
+                <% } %>
+              </ul>
+            </div>
+          </div>
+        </section>
+      <% }) %>
+
+      <% if (uncategorizedPosts.length > 0) { %>
+        <section class="category-block">
+          <div class="page-title">
+            <span>Bài viết khác</span>
+          </div>
+          <div class="category-block-body">
+            <ul class="item-news-list">
+              <% uncategorizedPosts.forEach(p => { %>
+                <li>
+                  <a href="/post/<%= p.slug %>">
+                    <img src="<%= p.cover_image || '/images/cover-internal-med.jpg' %>" alt="<%= p.title %>" class="item-news-thumb">
+                  </a>
+                  <div class="item-news-text">
+                    <h4><a href="/post/<%= p.slug %>"><%= p.title %></a></h4>
+                    <% if (p.excerpt) { %><p><%= p.excerpt %></p><% } %>
+                  </div>
+                </li>
+              <% }) %>
+            </ul>
+          </div>
+        </section>
+      <% } %>
+
+      <% if (categorySections.length === 0 && uncategorizedPosts.length === 0) { %>
+        <div id="content-wrapper-box" style="text-align: center; padding: 2.5rem 1.5rem;">
+          <h2 style="font-size: 16px; color: var(--teal-dark); margin-bottom: 8px;">Chào mừng đến với Cổng thông tin Y khoa</h2>
+          <p style="color: var(--text-light); margin-bottom: 1.25rem; font-size: 13.5px;">
+            Các bài viết chuyên môn Nội khoa · Da liễu · Thẩm mỹ nội khoa đang được BS. Ngô Văn Phúc Lâm biên soạn và cập nhật.
+          </p>
+          <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+            <a href="/gioi-thieu" class="btn btn-outline">Giới thiệu Bác sĩ</a>
+            <a href="/hoi-dap" class="btn btn-primary">Hỏi đáp Y khoa »</a>
+            <% if (user) { %><a href="/admin/posts/new" class="btn btn-success">✏️ Viết bài đầu tiên</a><% } %>
+          </div>
+        </div>
+      <% } %>
+    </main>
+  </div>
+
+  <!-- Full-Width Mint-Ribbon Bottom Showcase ("TÀI LIỆU & CHIA SẺ", matching "SÁCH CỦA TÔI") -->
+  <section class="ribbon-section">
+    <div class="background-title">
+      <h2>Tài liệu &amp; Chia sẻ</h2>
+    </div>
+    <div class="ribbon-box">
+      <% if (latestDocuments.length > 0) { %>
+        <div class="docs-showcase-grid">
+          <% latestDocuments.slice(0, 3).forEach(doc => { %>
+            <% const isLink = Boolean(doc.external_url); %>
+            <div class="doc-book-card">
+              <div class="doc-book-cover">
+                <span class="doc-book-type">
+                  <%= doc.category === 'medical' ? 'Y KHOA' : doc.category === 'lecture' ? 'BÀI GIẢNG' : doc.category === 'research' ? 'NGHIÊN CỨU' : 'TÀI LIỆU' %>
+                </span>
+                <h4><%= doc.title %></h4>
+              </div>
+              <div class="doc-book-body">
+                <p><%= doc.description || 'Tài liệu chia sẻ bởi BS. Ngô Văn Phúc Lâm.' %></p>
+                <div class="doc-book-footer">
+                  <span><%= isLink ? (doc.file_type === 'gdrive' ? 'Google Drive' : 'Liên kết') : Math.max(0.1, (doc.file_size / 1024 / 1024)).toFixed(1) + ' MB' %> · <%= doc.download_count %> lượt</span>
+                  <% if (doc.file_type === 'gdrive') { %>
+                    <a href="/documents/<%= doc.id %>/view" class="btn btn-sm btn-primary">Xem »</a>
+                  <% } else { %>
+                    <a href="/documents/<%= doc.id %>/download" <%= isLink ? 'target="_blank" rel="noopener"' : '' %> class="btn btn-sm btn-primary">
+                      <%= isLink ? 'Mở »' : 'Tải về' %>
+                    </a>
+                  <% } %>
+                </div>
+              </div>
+            </div>
+          <% }) %>
+        </div>
+        <div style="text-align: right; margin-top: 12px;">
+          <a href="/documents" style="font-weight: 700; font-size: 13px;">Xem tất cả tài liệu &amp; chia sẻ »</a>
+        </div>
+      <% } else { %>
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+          <span style="color: var(--text-light); font-size: 13.5px;">Kho tài liệu chuyên môn Nội khoa, Da liễu, Thẩm mỹ nội khoa và những chia sẻ hữu ích.</span>
+          <a href="/documents" class="btn btn-sm btn-primary">Mở Kho Tài liệu »</a>
+        </div>
+      <% } %>
+    </div>
+  </section>
+</div>
+
+<%- include('../partials/footer') %>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <%
+    const siteName = (typeof settings !== 'undefined' && settings.blog_name) ? settings.blog_name : 'BS. Ngô Văn Phúc Lâm';
+    const pageDesc = (typeof metaDescription !== 'undefined' && metaDescription)
+      ? metaDescription
+      : ((typeof settings !== 'undefined' && settings.blog_description) ? settings.blog_description : 'Kiến thức Nội khoa, Da liễu, Thẩm mỹ nội khoa và tản mạn cuộc sống.');
+    const pageTitle = `${title} | ${siteName}`;
+    const pageOgImage = (typeof ogImage !== 'undefined' && ogImage) ? ogImage : '';
+    const pageCanonical = (typeof canonicalUrl !== 'undefined' && canonicalUrl) ? canonicalUrl : '';
+    const pageOgType = (typeof ogType !== 'undefined' && ogType) ? ogType : 'website';
+    const physicianSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'Physician',
+      name: (typeof author !== 'undefined' && author && author.display_name) ? author.display_name : 'BS. Ngô Văn Phúc Lâm',
+      medicalSpecialty: ['InternalMedicine', 'Dermatology'],
+      description: pageDesc
+    };
+  %>
+  <title><%= pageTitle %></title>
+  <meta name="description" content="<%= pageDesc %>">
+  <% if (pageCanonical) { %><link rel="canonical" href="<%= pageCanonical %>"><% } %>
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:type" content="<%= pageOgType %>">
+  <meta property="og:site_name" content="<%= siteName %>">
+  <meta property="og:title" content="<%= pageTitle %>">
+  <meta property="og:description" content="<%= pageDesc %>">
+  <% if (pageCanonical) { %><meta property="og:url" content="<%= pageCanonical %>"><% } %>
+  <% if (pageOgImage) { %>
+    <meta property="og:image" content="<%= pageOgImage %>">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="<%= pageOgImage %>">
+  <% } %>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🩺</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json"><%- JSON.stringify(physicianSchema) %></script>
+</head>
+<body>
+  <% if (typeof maintenanceBanner !== 'undefined' && maintenanceBanner) { %>
+    <div style="background:#b91c1c;color:#fff;text-align:center;padding:6px 12px;font-size:12.5px;font-weight:600;">
+      🔒 Chế độ Tạm khóa website đang BẬT — Chỉ mình bác sĩ (đã đăng nhập) mới xem được trang này. <a href="/admin" style="color:#fef08a;text-decoration:underline;margin-left:6px;">Mở lại trong Quản trị</a>
+    </div>
+  <% } %>
+  <div class="banner-wrapper">
+    <div class="wrapper-page">
+      <div class="banner-top">
+        <div class="banner-overlay"></div>
+        <div class="doctor-avatar-box">
+          <img src="<%= (typeof author !== 'undefined' && author && author.avatar) ? author.avatar : '/images/doctor-avatar.jpg' %>" alt="<%= (typeof author !== 'undefined' && author) ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %>">
+        </div>
+        <div class="banner-brand">
+          <div class="brand-title"><%= siteName %></div>
+          <div class="brand-tagline"><%= typeof settings !== 'undefined' && settings.blog_tagline ? settings.blog_tagline : 'Chuyên khoa Nội khoa · Da liễu · Thẩm mỹ nội khoa' %></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header id="nav-top">
+    <div class="wrapper-page nav-inner">
+      <ul class="nav-links" id="mainNavLinks">
+        <li><a href="/" class="<%= currentPath === '/' ? 'active' : '' %>">Trang chủ</a></li>
+        <% if (typeof categories !== 'undefined' && categories.length > 0) { %>
+          <% categories.slice(0, 4).forEach(cat => { %>
+            <li><a href="/category/<%= cat.slug %>" class="<%= currentPath === '/category/' + cat.slug ? 'active' : '' %>"><%= cat.name %></a></li>
+          <% }) %>
+        <% } %>
+        <li><a href="/documents" class="<%= currentPath === '/documents' ? 'active' : '' %>">Tài liệu</a></li>
+        <li><a href="/hoi-dap" class="<%= currentPath === '/hoi-dap' ? 'active' : '' %>">Hỏi đáp</a></li>
+        <li><a href="/gioi-thieu" class="<%= currentPath === '/gioi-thieu' ? 'active' : '' %>">Giới thiệu</a></li>
+      </ul>
+
+      <% if (user) { %>
+        <div class="nav-admin-links">
+          <a href="/admin">Quản trị</a>
+          <form method="POST" action="/auth/logout" style="display:inline;margin:0;">
+            <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+            <button type="submit" class="nav-logout-btn">Thoát</button>
+          </form>
+        </div>
+      <% } %>
+
+      <button type="button" class="mobile-toggle" onclick="document.getElementById('mainNavLinks').classList.toggle('active')">☰</button>
+    </div>
+  </header>

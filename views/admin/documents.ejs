@@ -1,0 +1,112 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1>📚 Quản lý tài liệu & Chia sẻ</h1>
+</div>
+
+<% if (typeof error !== 'undefined' && error === 'invalid_url') { %>
+  <div class="alert alert-danger">Liên kết không hợp lệ. Chỉ chấp nhận đường dẫn bắt đầu bằng http://, https:// hoặc /.</div>
+<% } else if (typeof error !== 'undefined' && error === 'missing_resource') { %>
+  <div class="alert alert-danger">Vui lòng chọn file tải lên hoặc dán liên kết chia sẻ.</div>
+<% } %>
+
+<div class="alert" style="background:#f0f9fa;border:1px solid #cce3e6;color:#1c3f44;">
+  <% if (driveReady) { %>
+    ☁️ <strong>Google Drive đã kết nối:</strong> File bạn tải lên bên dưới sẽ tự động lưu thẳng vào Google Drive của bác sĩ (tiết kiệm 100% dung lượng server).
+  <% } else { %>
+    💡 <strong>Mẹo lưu trữ miễn phí 15GB:</strong> Bạn có thể dán thẳng link chia sẻ Google Drive / Google Docs / Slides vào ô bên phải để nhúng xem trực tiếp trên web, hoặc <a href="/admin/settings#gdrive" style="text-decoration:underline;font-weight:600;">kết nối API Google Drive</a> để tải file tự động.
+  <% } %>
+</div>
+
+<!-- Upload form -->
+<div class="admin-card">
+  <h2>⬆️ Tải lên tài liệu hoặc chia sẻ liên kết mới</h2>
+  <form method="POST" action="/admin/documents?_csrf=<%= encodeURIComponent(csrfToken) %>" enctype="multipart/form-data">
+    <div class="admin-form-grid">
+      <div class="form-group">
+        <label>Tiêu đề *</label>
+        <input type="text" name="title" required placeholder="Tên tài liệu / nội dung chia sẻ...">
+      </div>
+      <div class="form-group">
+        <label>Phân loại</label>
+        <select name="category">
+          <option value="general">Chung</option>
+          <option value="medical">Y khoa</option>
+          <option value="lecture">Bài giảng</option>
+          <option value="research">Nghiên cứu</option>
+          <option value="other">Chia sẻ khác</option>
+        </select>
+      </div>
+    </div>
+    <div class="admin-form-grid">
+      <div class="form-group">
+        <label>Tải file lên (PDF, Word, Excel, PowerPoint, Ảnh, ZIP — tối đa 50MB)</label>
+        <input type="file" name="file">
+      </div>
+      <div class="form-group">
+        <label>Hoặc dán liên kết Google Drive / Docs / YouTube / URL</label>
+        <input type="url" name="external_url" placeholder="https://drive.google.com/file/d/...">
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Mô tả (không bắt buộc)</label>
+      <input type="text" name="description" placeholder="Mô tả ngắn gọn nội dung chia sẻ...">
+    </div>
+    <button type="submit" class="btn btn-primary">⬆️ Lưu & Chia sẻ</button>
+  </form>
+</div>
+
+<!-- Document list -->
+<% if (documents.length > 0) { %>
+  <table class="admin-table">
+    <thead>
+      <tr>
+        <th>Tài liệu / Chia sẻ</th>
+        <th>Phân loại</th>
+        <th>Nguồn</th>
+        <th>Lượt xem/tải</th>
+        <th>Ngày tạo</th>
+        <th>Hành động</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% documents.forEach(doc => { %>
+        <tr>
+          <td>
+            <div>
+              <strong style="font-size: 0.9rem;"><%= doc.title %></strong>
+              <div style="font-size: 0.75rem; color: var(--text-muted);"><%= doc.external_url || doc.file_name %></div>
+            </div>
+          </td>
+          <td><%= doc.category %></td>
+          <td><%= doc.file_type === 'gdrive' ? '☁️ Google Drive' : (doc.external_url ? '🔗 Liên kết' : (doc.file_size / 1024 / 1024).toFixed(1) + ' MB') %></td>
+          <td><%= doc.download_count %></td>
+          <td><%= new Date(doc.created_at).toLocaleDateString('vi-VN') %></td>
+          <td>
+            <div class="actions-cell">
+              <% if (doc.file_type === 'gdrive') { %>
+                <a href="/documents/<%= doc.id %>/view" target="_blank" class="btn btn-sm btn-outline">👁 Xem</a>
+              <% } else if (doc.external_url) { %>
+                <a href="<%= doc.external_url %>" target="_blank" rel="noopener" class="btn btn-sm btn-outline">↗ Mở</a>
+              <% } else { %>
+                <a href="<%= doc.file_path %>" class="btn btn-sm btn-outline" download>⬇ Tải</a>
+              <% } %>
+              <form method="POST" action="/admin/documents/<%= doc.id %>/delete" 
+                    onsubmit="return confirm('Xóa mục này?');" style="display:inline;">
+                <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                <button class="btn btn-sm btn-danger">🗑 Xóa</button>
+              </form>
+            </div>
+          </td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+<% } else { %>
+  <div class="admin-card" style="text-align: center; padding: 3rem;">
+    <p style="font-size: 2rem; margin-bottom: 0.5rem;">📚</p>
+    <p style="color: var(--text-muted);">Chưa có tài liệu hay liên kết chia sẻ nào.</p>
+  </div>
+<% } %>
+
+<%- include('partials/layout-bottom') %>

@@ -1,0 +1,167 @@
+const express = require('express');
+const session = require('express-session');
+const path = require('path');
+const fs = require('fs');
+
+const UPLOAD_ROOT = process.env.UPLOAD_DIR
+  ? path.resolve(process.env.UPLOAD_DIR)
+  : path.join(__dirname, 'public', 'uploads');
+
+// Ensure upload directories exist
+['', 'images', 'documents'].forEach(sub => {
+  const p = sub ? path.join(UPLOAD_ROOT, sub) : UPLOAD_ROOT;
+  if (!fs.existsSync(p)) fs.mkdirSync(p, { recursive: true });
+});
+
+const { initDb } = require('./db/database');
+const SqliteSessionStore = require('./db/sessionStore');
+const { securityHeaders, ensureCsrfToken } = require('./middleware/security');
+
+async function startServer() {
+  const db = await initDb();
+
+  const authRoutes = require('./routes/auth');
+  const adminRoutes = require('./routes/admin');
+  const blogRoutes = require('./routes/blog');
+  const apiRoutes = require('./routes/api');
+
+  const app = express();
+  const PORT = process.env.PORT || 3000;
+
+  app.locals.uploadRoot = UPLOAD_ROOT;
+
+  // Needed behind Render / Koyeb / Cloudflare reverse proxies
+  app.set('trust proxy', 1);
+
+  // View engine
+  app.set('view engine', 'ejs');
+  app.set('views', path.join(__dirname, 'views'));
+
+  // Security headers & body parsers
+  app.use(securityHeaders);
+  app.use(express.json());
+  app.use(express.urlencoded({ extended: true }));
+
+  // Serve uploaded files safely (supports isolated UPLOAD_DIR and prevents active scripts)
+  app.use('/uploads', express.static(UPLOAD_ROOT, {
+    setHeaders: res => {
+      res.setHeader('X-Content-Type-Options', 'nosniff');
+      res.setHeader('Content-Security-Policy', "default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'unsafe-inline'");
+    }
+  }));
+
+  app.use(express.static(path.join(__dirname, 'public')));
+
+  // Fallback for uploaded images/files stored in Turso media_files (survives cloud container restarts)
+  app.get('/uploads/*', async (req, res, next) => {
+    try {
+      const row = await db.prepare('SELECT mime_type, data_base64 FROM media_files WHERE path = ?').get(req.path);
+      if (!row) return next();
+      const buf = Buffer.from(row.data_base64, 'base64');
+      res.set('Content-Type', row.mime_type || 'application/octet-stream');
+      res.set('X-Content-Type-Options', 'nosniff');
+      res.set('Content-Security-Policy', "default-src 'none'; img-src 'self' data:; media-src 'self'");
+      res.set('Cache-Control', 'public, max-age=86400');
+      res.send(buf);
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  app.use(session({
+    store: new SqliteSessionStore(db),
+    secret: process.env.SESSION_SECRET || 'doctor-blog-secret-key-change-in-production',
+    resave: false,
+    saveUninitialized: false,
+    cookie: {
+      maxAge: 7 * 24 * 60 * 60 * 1000,
+      httpOnly: true,
+      sameSite: 'lax',
+      secure: process.env.NODE_ENV === 'production' && process.env.COOKIE_SECURE === '1'
+    }
+  }));
+
+  // CSRF & session locals available in all templates
+  app.use(ensureCsrfToken);
+  app.use((req, res, next) => {
+    res.locals.user = req.session.user || null;
+    res.locals.currentPath = req.path;
+    res.locals.maintenanceBanner = false;
+    next();
+  });
+
+  // Healthcheck for Render / Koyeb
+  app.get('/health', (req, res) => {
+    res.json({ ok: true, mode: db.isCloud ? 'turso-cloud' : 'local-sqlite' });
+  });
+
+  // Load settings for maintenance mode & baseUrl
+  app.use(async (req, res, next) => {
+    try {
+      const rows = await db.prepare('SELECT * FROM settings').all();
+      const settings = {};
+      rows.forEach(r => { settings[r.key] = r.value; });
+      res.locals.settings = settings;
+      const host = req.get('host');
+      res.locals.baseUrl = (settings.public_base_url || (host ? `${req.protocol}://${host}` : `http://localhost:${PORT}`)).replace(/\/+$/, '');
+
+      const isMaintenance = settings.site_maintenance_mode === '1';
+      const isBypassRoute = req.path === '/health' || req.path.startsWith('/auth') || req.path.startsWith('/admin');
+
+      if (isMaintenance && !isBypassRoute) {
+        if (!req.session.user) {
+          if (req.path.startsWith('/api')) {
+            return res.status(503).json({ error: settings.maintenance_message || 'Website đang tạm khóa.' });
+          }
+          return res.status(503).render('blog/maintenance', {
+            title: 'Tạm ngưng phục vụ',
+            message: settings.maintenance_message || 'Cổng thông tin hiện đang tạm ngưng phục vụ để cập nhật nội dung chuyên môn. Vui lòng quay lại sau.'
+          });
+        }
+        res.locals.maintenanceBanner = true;
+      }
+      next();
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  // Routes
+  app.use('/', blogRoutes);
+  app.use('/auth', authRoutes);
+  app.use('/admin', adminRoutes);
+  app.use('/api', apiRoutes);
+
+  // 404
+  app.use((req, res) => {
+    res.status(404).render('error', {
+      title: 'Không tìm thấy trang',
+      message: 'Trang bạn tìm kiếm không tồn tại.'
+    });
+  });
+
+  // Error handler
+  app.use((err, req, res, next) => {
+    console.error(err.stack);
+    if (err && err.code === 'LIMIT_FILE_SIZE') {
+      return res.status(400).render('error', {
+        title: 'File quá lớn',
+        message: 'Dung lượng file vượt quá giới hạn cho phép.'
+      });
+    }
+    res.status(500).render('error', {
+      title: 'Lỗi hệ thống',
+      message: 'Đã có lỗi xảy ra. Vui lòng thử lại sau.'
+    });
+  });
+
+  app.listen(PORT, () => {
+    console.log(`\n🩺 Doctor Blog (${db.isCloud ? 'Turso Cloud' : 'Local SQLite'}) is running at http://localhost:${PORT}`);
+    console.log(`📝 Admin panel: http://localhost:${PORT}/admin\n`);
+  });
+}
+
+startServer().catch(err => {
+  console.error('Failed to start server:', err);
+  process.exit(1);
+});

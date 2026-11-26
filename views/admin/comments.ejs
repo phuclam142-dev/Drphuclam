@@ -1,0 +1,60 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1>💬 Quản lý bình luận</h1>
+</div>
+
+<div class="filter-tabs">
+  <a href="/admin/comments?status=pending" class="<%= status === 'pending' ? 'active' : '' %>">Chờ duyệt</a>
+  <a href="/admin/comments?status=approved" class="<%= status === 'approved' ? 'active' : '' %>">Đã duyệt</a>
+  <a href="/admin/comments?status=rejected" class="<%= status === 'rejected' ? 'active' : '' %>">Đã từ chối</a>
+  <a href="/admin/comments?status=all" class="<%= status === 'all' ? 'active' : '' %>">Tất cả</a>
+</div>
+
+<% if (comments.length > 0) { %>
+  <% comments.forEach(c => { %>
+    <div class="comment-card-admin <%= c.status %>">
+      <div class="comment-meta">
+        <div>
+          <strong><%= c.author_name %></strong>
+          <% if (c.author_email) { %><span style="color: var(--text-muted); font-size: 0.8rem;"> · <%= c.author_email %></span><% } %>
+        </div>
+        <small><%= new Date(c.created_at).toLocaleDateString('vi-VN', { year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' }) %></small>
+      </div>
+      <div class="comment-post">📄 <a href="/post/<%= c.post_slug %>"><%= c.post_title %></a></div>
+      <div class="comment-text"><%= c.content %></div>
+      <div class="comment-actions">
+        <% if (c.status !== 'approved') { %>
+          <form method="POST" action="/admin/comments/<%= c.id %>/approve" style="display:inline;">
+            <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+            <button class="btn btn-sm btn-success">✓ Duyệt</button>
+          </form>
+        <% } %>
+        <% if (c.status !== 'rejected') { %>
+          <form method="POST" action="/admin/comments/<%= c.id %>/reject" style="display:inline;">
+            <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+            <button class="btn btn-sm btn-outline">✗ Từ chối</button>
+          </form>
+        <% } %>
+        <form method="POST" action="/admin/comments/<%= c.id %>/delete" 
+              onsubmit="return confirm('Xóa bình luận này?');" style="display:inline;">
+          <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+          <button class="btn btn-sm btn-danger">🗑 Xóa</button>
+        </form>
+      </div>
+    </div>
+  <% }) %>
+<% } else { %>
+  <div class="admin-card" style="text-align: center; padding: 3rem;">
+    <p style="font-size: 2rem; margin-bottom: 0.5rem;">💬</p>
+    <p style="color: var(--text-muted);">
+      <% if (status === 'pending') { %>
+        ✅ Không có bình luận nào cần duyệt.
+      <% } else { %>
+        Không có bình luận nào.
+      <% } %>
+    </p>
+  </div>
+<% } %>
+
+<%- include('partials/layout-bottom') %>

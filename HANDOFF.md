@@ -1,0 +1,64 @@
+# HANDOFF — Tài liệu bàn giao dự án cho Antigravity khác
+
+## 1. Tổng quan dự án
+- **Tên dự án:** Blog Y khoa & Cổng thông tin cá nhân **BS. Ngô Văn Phúc Lâm** (*Chuyên khoa Nội khoa · Da liễu · Thẩm mỹ nội khoa*).
+- **Thư mục gốc:** `d:\web app`
+- **Ngân sách vận hành:** `0đ/tháng` (100% miễn phí).
+- **Phong cách UI:** Lấy cảm hứng từ cổng y khoa Việt Nam `https://hahoangkiem.com/` (tông `#23818b` + `#61bb95`, banner phong cảnh có ảnh bác sĩ lồng xuống navbar, layout 2 cột sidebar trái + chuyên mục phải, dải ruy-băng *Tài liệu & Chia sẻ*) kết hợp chuẩn trải nghiệm người bệnh Mỹ/Anh (Mayo Clinic, Cleveland Clinic, NHS.uk, Harvard Health).
+
+---
+
+## 2. Cấu trúc thư mục
+```text
+d:\web app\
+├── server.js                  # Entry point Express, session store, fallback /uploads/* từ Turso, /health
+├── package.json               # Dependencies (pure JS, không dùng native addon) & scripts (start, test)
+├── render.yaml                # Render Blueprint miễn phí cho Cách 2 (24/7)
+├── .env.example               # Mẫu biến môi trường (PORT, SESSION_SECRET, TURSO_*)
+├── .gitignore                 # Bỏ qua node_modules/, db/blog.db, tools/, .env, uploads tạm
+├── start-local.bat            # Chạy web nội bộ trên Windows (http://localhost:3000)
+├── start-online-tunnel.bat    # Chạy Cách 1: server + tools\cloudflared.exe mở link trycloudflare.com
+├── db\
+│   ├── database.js            # Dual-mode adapter: Local sql.js (db/blog.db) hoặc Turso Cloud HTTP v2 (fetch)
+│   ├── sessionStore.js        # SqliteSessionStore lưu session vào bảng sessions
+│   └── blog.db                # Dữ liệu hiện tại trên máy (CHÚ Ý: bác sĩ đã đổi mật khẩu admin!)
+├── middleware\
+│   └── auth.js                # requireAuth cho toàn bộ /admin
+├── routes\
+│   ├── blog.js                # Public: /, /category/:slug, /post/:slug (TOC, care cards, readingTime), /gioi-thieu, /hoi-dap, /documents, /search
+│   ├── admin.js               # Admin (/admin): CRUD bài viết, duyệt bình luận, trả lời hỏi đáp, upload tài liệu/link, danh mục, cài đặt
+│   ├── api.js                 # Public POST: /api/comments (trạng thái pending), /api/questions
+│   └── auth.js                # /auth/login, /auth/logout
+├── public\
+│   ├── css\style.css          # Stylesheet giao diện công khai + print CSS + responsive
+│   ├── css\admin.css          # Stylesheet trang quản trị
+│   ├── images\                # Bộ ảnh đã tạo sẵn (banner.jpg, doctor-avatar.jpg, cover-*.jpg)
+│   └── uploads\               # Ảnh upload & tài liệu (có 2 file .txt mẫu sẵn trong documents\)
+├── views\                     # EJS templates (partials/, blog/, admin/, auth/, error.ejs)
+├── tools\
+│   └── cloudflared.exe        # Binary chính thức Cloudflare Tunnel (bị .gitignore loại khỏi Git)
+└── tests\
+    ├── verify.js              # Kiểm thử E2E cô lập trên PORT=3199 + temp DB (không đụng db/blog.db)
+    └── test-turso.js          # Kiểm thử TursoHttpWrapper với mock Hrana v2 HTTP server
+```
+
+---
+
+## 3. Lưu ý quan trọng cho Agent tiếp nhận
+1. **KHÔNG xóa hoặc ghi đè `d:\web app\db\blog.db`:** Chủ sở hữu (**BS. Ngô Văn Phúc Lâm**) đã đổi mật khẩu admin trong database thật. Nếu cần chạy test, hãy luôn dùng `npm test` (tự tạo temp DB trong `os.tmpdir()` qua biến `DB_PATH`).
+2. **Không dùng thư viện cần biên dịch native (như `better-sqlite3`, `libsql` native):** Dự án cố tình dùng `sql.js` (WASM/JS) và `TursoHttpWrapper` (gọi `/v2/pipeline` bằng `fetch()` thuần) để cài đặt và chạy ổn định trên mọi máy Windows lẫn container cloud miễn phí.
+3. **Trên Windows PowerShell:** Nếu cần chạy `npm` hoặc chuỗi lệnh `&&`, hãy dùng `cmd /c "..."` vì `npm.ps1` bị chặn ExecutionPolicy trên máy người dùng.
+
+---
+
+## 4. Trạng thái hiện tại & Việc có thể làm tiếp
+- **Cách 1 (Local + Cloudflare Tunnel):** Đã hoàn chỉnh 100%, dùng `start-online-tunnel.bat`.
+- **Cách 2 (Cloud 24/7 trên Render + Turso, `0đ/tháng`):**
+  - Mã nguồn đã sẵn sàng hoàn toàn (`TursoHttpWrapper`, bảng `media_files` lưu dự phòng ảnh/tài liệu upload, `SqliteSessionStore`, `render.yaml`).
+  - **Bước còn lại nếu bác sĩ yêu cầu làm tiếp Cách 2:** Hướng dẫn hoặc hỗ trợ bác sĩ đẩy repo lên GitHub cá nhân, tạo database miễn phí trên `turso.tech`, rồi gắn `TURSO_DATABASE_URL` + `TURSO_AUTH_TOKEN` vào Render Blueprint (`render.yaml`).
+- **Lệnh kiểm tra sau khi sửa code:**
+  - `cmd /c "npm test"` (chạy `tests/verify.js`, `tests/test-turso.js`, và `tests/test-gdrive-security.js`).
+- **Tính năng bảo mật & Google Drive mới bổ sung:**
+  - `middleware/security.js`: CSRF token, khóa IP đăng nhập sai 5 lần/15 phút, rate-limit + honeypot chống spam, sanitize Markdown/HTML & lọc đuôi file upload.
+  - `services/googleDrive.js`: Hỗ trợ kép (nhúng/xem trực tiếp link Google Drive/Docs/Slides và OAuth2 upload trực tiếp quyền hẹp `drive.file`).
+  - Cầu dao kiểm soát nhanh (`site_maintenance_mode`, `allow_comments`, `allow_questions`), nút Chia sẻ Facebook/Zalo + Open Graph đầy đủ + `/sitemap.xml` & `/robots.txt`.

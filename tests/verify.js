@@ -1,0 +1,248 @@
+const assert = require('assert');
+const { spawn } = require('child_process');
+const path = require('path');
+const fs = require('fs');
+const os = require('os');
+
+const PROJECT_DIR = path.resolve(__dirname, '..');
+const TEST_PORT = 3199;
+const BASE = `http://127.0.0.1:${TEST_PORT}`;
+const TEMP_DB = path.join(os.tmpdir(), `doctor-blog-test-${Date.now()}.db`);
+const TEMP_UPLOAD_DIR = path.join(os.tmpdir(), `doctor-blog-uploads-${Date.now()}`);
+
+class CookieJar {
+  constructor() { this.cookies = {}; }
+  update(res) {
+    const setCookies = res.headers.getSetCookie ? res.headers.getSetCookie() : [];
+    for (const c of setCookies) {
+      const [pair] = c.split(';');
+      const idx = pair.indexOf('=');
+      if (idx > 0) {
+        this.cookies[pair.slice(0, idx).trim()] = pair.slice(idx + 1).trim();
+      }
+    }
+  }
+  header() {
+    return Object.entries(this.cookies).map(([k, v]) => `${k}=${v}`).join('; ');
+  }
+}
+
+async function req(jar, urlPath, opts = {}) {
+  const headers = { ...(opts.headers || {}) };
+  const cookie = jar.header();
+  if (cookie) headers['Cookie'] = cookie;
+  const res = await fetch(BASE + urlPath, { redirect: 'manual', ...opts, headers });
+  jar.update(res);
+  const text = await res.text();
+  return { status: res.status, headers: res.headers, text };
+}
+
+async function waitForServer() {
+  for (let i = 0; i < 40; i++) {
+    try {
+      const r = await fetch(`${BASE}/health`);
+      if (r.ok) return;
+    } catch (e) { /* wait */ }
+    await new Promise(r => setTimeout(r, 200));
+  }
+  throw new Error('Test server failed to start in time');
+}
+
+function extractCsrf(html) {
+  const m = html.match(/name="_csrf"\s+value="([^"]+)"/);
+  assert(m && m[1], 'Should find _csrf token in HTML');
+  return m[1];
+}
+
+async function run() {
+  const child = spawn(process.execPath, ['server.js'], {
+    cwd: PROJECT_DIR,
+    env: {
+      ...process.env,
+      PORT: String(TEST_PORT),
+      DB_PATH: TEMP_DB,
+      UPLOAD_DIR: TEMP_UPLOAD_DIR,
+      SESSION_SECRET: 'test-secret'
+    },
+    stdio: ['ignore', 'pipe', 'pipe']
+  });
+
+  let stderr = '';
+  child.stderr.on('data', d => { stderr += d.toString(); });
+
+  try {
+    await waitForServer();
+    const jar = new CookieJar();
+
+    // 1. Health, Public home, & 404
+    let r = await req(jar, '/health');
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('"mode":"local-sqlite"'));
+
+    r = await req(jar, '/');
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('BS. Ngô Văn Phúc Lâm'));
+
+    r = await req(jar, '/does-not-exist-404');
+    assert.strictEqual(r.status, 404);
+    assert(r.text.includes('Không tìm thấy trang'));
+
+    // 2. Unauthenticated /admin redirects to /auth/login
+    r = await req(jar, '/admin');
+    assert.strictEqual(r.status, 302);
+    assert(r.headers.get('location').includes('/auth/login'));
+
+    // 3. Login with seeded admin credentials on isolated temp DB (with CSRF)
+    r = await req(jar, '/auth/login');
+    assert.strictEqual(r.status, 200);
+    let csrf = extractCsrf(r.text);
+
+    r = await req(jar, '/auth/login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ _csrf: csrf, username: 'admin', password: 'admin123' }).toString()
+    });
+    assert.strictEqual(r.status, 302);
+    assert.strictEqual(r.headers.get('location'), '/admin');
+
+    // 4. All admin pages load
+    for (const p of ['/admin', '/admin/posts', '/admin/posts/new', '/admin/comments', '/admin/questions', '/admin/documents', '/admin/categories', '/admin/settings']) {
+      const res = await req(jar, p);
+      assert.strictEqual(res.status, 200, `${p} returned ${res.status}`);
+    }
+
+    // 5. Create published post with Key Takeaways & Medical References
+    const newPostPage = await req(jar, '/admin/posts/new');
+    csrf = extractCsrf(newPostPage.text);
+    const catMatch = newPostPage.text.match(/value="(\d+)"\s*>Nội khoa<\/option>/);
+    assert(catMatch, 'Should find Nội khoa category ID');
+
+    const form = new FormData();
+    form.append('title', 'Kiến thức phòng ngừa tăng huyết áp');
+    form.append('excerpt', 'Hướng dẫn theo dõi huyết áp tại nhà.');
+    form.append('key_takeaways', 'Nghỉ ngơi 5 phút trước khi đo.\nKhông uống cà phê trước 30 phút.');
+    form.append('medical_references', 'American Heart Association (AHA)\nBộ Y tế Việt Nam');
+    form.append('content', '## Nguyên tắc đo huyết áp\n\n- Nghỉ ngơi 5 phút.\n\n## Khi nào cần khám bác sĩ\n\n> **Cảnh báo đi khám ngay:** Huyết áp >= 180/120 mmHg kèm đau ngực.');
+    form.append('category_id', catMatch[1]);
+    form.append('status', 'published');
+    r = await req(jar, `/admin/posts?_csrf=${encodeURIComponent(csrf)}`, { method: 'POST', body: form });
+    assert.strictEqual(r.status, 302);
+
+    r = await req(jar, '/admin/posts');
+    const editMatch = r.text.match(/href="\/admin\/posts\/(\d+)\/edit"/);
+    const slugMatch = r.text.match(/href="\/post\/([^"]+)"/);
+    assert(editMatch && slugMatch);
+    const postId = editMatch[1];
+    const slug = slugMatch[1];
+
+    // 6. Verify US/UK clinical features on post, /gioi-thieu, /hoi-dap, /search, /category
+    const readerJar = new CookieJar();
+    r = await req(readerJar, `/post/${slug}`);
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('Điểm chính cần nhớ'));
+    assert(r.text.includes('Mục lục bài viết'));
+    assert(r.text.includes('Kiểm duyệt chuyên môn'));
+    assert(r.text.includes('Tài liệu tham khảo y khoa'));
+    assert(r.text.includes('care-card-urgent'));
+
+    r = await req(readerJar, '/gioi-thieu');
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('Chính sách biên tập'));
+
+    r = await req(readerJar, '/hoi-dap');
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('Hỏi đáp Y khoa'));
+
+    r = await req(readerJar, '/search?q=huy%E1%BA%BFt+%C3%A1p');
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('Kiến thức phòng ngừa tăng huyết áp'));
+
+    r = await req(readerJar, '/category/noi-khoa');
+    assert.strictEqual(r.status, 200);
+
+    // 7. Moderated comment flow
+    r = await req(readerJar, '/api/comments', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        post_id: postId,
+        author_name: 'Nguyễn Văn A',
+        author_email: 'a@example.com',
+        content: 'Bài viết rất hữu ích, cảm ơn bác sĩ!'
+      })
+    });
+    assert.strictEqual(r.status, 200);
+
+    r = await req(readerJar, `/post/${slug}`);
+    assert(!r.text.includes('Bài viết rất hữu ích, cảm ơn bác sĩ!'), 'Pending comment must stay hidden');
+
+    r = await req(jar, '/admin/comments?status=pending');
+    csrf = extractCsrf(r.text);
+    const approveMatch = r.text.match(/action="\/admin\/comments\/(\d+)\/approve"/);
+    assert(approveMatch);
+    await req(jar, `/admin/comments/${approveMatch[1]}/approve`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ _csrf: csrf }).toString()
+    });
+
+    r = await req(readerJar, `/post/${slug}`);
+    assert(r.text.includes('Bài viết rất hữu ích, cảm ơn bác sĩ!'), 'Approved comment must appear');
+
+    // 8. Reader question flow
+    await req(readerJar, '/api/questions', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        sender_name: 'Trần Văn B',
+        sender_contact: 'b@example.com',
+        specialty: 'Da liễu',
+        question: 'Câu hỏi kiểm thử tự động?'
+      })
+    });
+
+    r = await req(jar, '/admin/questions?status=pending');
+    csrf = extractCsrf(r.text);
+    const qMatch = r.text.match(/action="\/admin\/questions\/(\d+)\/answer"/);
+    assert(qMatch);
+    await req(jar, `/admin/questions/${qMatch[1]}/answer`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ _csrf: csrf, answer: 'Giải đáp kiểm thử.', is_public: '1' }).toString()
+    });
+    r = await req(readerJar, '/hoi-dap');
+    assert(r.text.includes('Câu hỏi kiểm thử tự động?'));
+
+    // 9. Document upload & external link sharing
+    r = await req(jar, '/admin/documents');
+    csrf = extractCsrf(r.text);
+
+    const docForm = new FormData();
+    docForm.append('title', 'Tài liệu hướng dẫn thử nghiệm');
+    docForm.append('category', 'medical');
+    docForm.append('file', new Blob(['Noi dung tai lieu'], { type: 'text/plain' }), 'huong-dan.txt');
+    await req(jar, `/admin/documents?_csrf=${encodeURIComponent(csrf)}`, { method: 'POST', body: docForm });
+
+    const linkForm = new FormData();
+    linkForm.append('title', 'Hướng dẫn ESC Tăng huyết áp');
+    linkForm.append('category', 'medical');
+    linkForm.append('external_url', 'https://example.com/esc-guideline');
+    await req(jar, `/admin/documents?_csrf=${encodeURIComponent(csrf)}`, { method: 'POST', body: linkForm });
+
+    r = await req(readerJar, '/documents');
+    assert(r.text.includes('Tài liệu hướng dẫn thử nghiệm'));
+    assert(r.text.includes('Hướng dẫn ESC Tăng huyết áp'));
+
+    console.log('ALL_TESTS_PASSED');
+  } catch (err) {
+    console.error('TEST_FAILED:', err);
+    if (stderr) console.error('SERVER_STDERR:', stderr);
+    process.exitCode = 1;
+  } finally {
+    child.kill();
+    try { if (fs.existsSync(TEMP_DB)) fs.unlinkSync(TEMP_DB); } catch (e) { /* ignore */ }
+    try { fs.rmSync(TEMP_UPLOAD_DIR, { recursive: true, force: true }); } catch (e) { /* ignore */ }
+  }
+}
+
+run();

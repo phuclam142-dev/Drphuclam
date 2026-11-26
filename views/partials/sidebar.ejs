@@ -1,0 +1,92 @@
+<aside class="portal-sidebar">
+  <!-- Search Box -->
+  <div id="box-search">
+    <label for="sidebarSearchInput">Tìm kiếm</label>
+    <form action="/search" method="GET" class="search-input-group">
+      <input id="sidebarSearchInput" type="text" name="q" placeholder="Nhập từ khóa" value="<%= typeof query !== 'undefined' ? query : '' %>">
+      <button type="submit" title="Tìm kiếm">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      </button>
+    </form>
+  </div>
+
+  <!-- Show Category Navigation on inner pages (like hahoangkiem.com inner sidebar) -->
+  <% if (currentPath !== '/' && typeof categories !== 'undefined' && categories.length > 0) { %>
+    <div class="sidebar-box">
+      <div class="page-title">
+        <span class="page-title-label">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+          Chuyên mục bài viết
+        </span>
+      </div>
+      <ul class="sidebar-cat-list">
+        <% categories.forEach(cat => { %>
+          <li>
+            <a href="/category/<%= cat.slug %>" class="<%= currentPath === '/category/' + cat.slug ? 'active-cat' : '' %>">
+              <span>▸ <%= cat.name %></span>
+              <span class="sidebar-cat-count"><%= cat.post_count %></span>
+            </a>
+          </li>
+        <% }) %>
+        <li>
+          <a href="/documents" class="<%= currentPath === '/documents' ? 'active-cat' : '' %>">
+            <span>▸ Tài liệu &amp; Chia sẻ</span>
+            <span class="sidebar-cat-count">»</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  <% } %>
+
+  <!-- Recent Posts -->
+  <% if (typeof recentPosts !== 'undefined' && recentPosts.length > 0) { %>
+    <div class="sidebar-box">
+      <div class="page-title">
+        <span class="page-title-label">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M4 6h2v2H4V6zm0 5h2v2H4v-2zm0 5h2v2H4v-2zm4-10h12v2H8V6zm0 5h12v2H8v-2zm0 5h12v2H8v-2z"/></svg>
+          Bài viết mới nhất
+        </span>
+      </div>
+      <ul class="sidebar-news-list">
+        <% recentPosts.forEach(rp => { %>
+          <li>
+            <a href="/post/<%= rp.slug %>">
+              <img src="<%= rp.cover_image || '/images/cover-internal-med.jpg' %>" alt="<%= rp.title %>" class="sidebar-thumb">
+            </a>
+            <div class="sidebar-news-info">
+              <a href="/post/<%= rp.slug %>"><%= rp.title %></a>
+            </div>
+          </li>
+        <% }) %>
+      </ul>
+    </div>
+  <% } %>
+
+  <!-- Most Viewed Posts -->
+  <% if (typeof popularPosts !== 'undefined' && popularPosts.length > 0) { %>
+    <div class="sidebar-box">
+      <div class="page-title page-title-color">
+        <span class="page-title-label">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          Bài viết xem nhiều nhất
+        </span>
+      </div>
+      <ul class="sidebar-news-list">
+        <% popularPosts.forEach(pp => { %>
+          <li>
+            <a href="/post/<%= pp.slug %>">
+              <img src="<%= pp.cover_image || '/images/cover-dermatology.jpg' %>" alt="<%= pp.title %>" class="sidebar-thumb">
+            </a>
+            <div class="sidebar-news-info">
+              <a href="/post/<%= pp.slug %>"><%= pp.title %></a>
+              <div class="sidebar-news-meta">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="#333"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+                <span class="icon-view">(<%= pp.view_count || 0 %>)</span>
+              </div>
+            </div>
+          </li>
+        <% }) %>
+      </ul>
+    </div>
+  <% } %>
+</aside>

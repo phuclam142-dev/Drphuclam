@@ -1,0 +1,19 @@
+  <footer id="footer">
+    <div class="wrapper-page footer-inner">
+      <div>
+        <div class="footer-copy">
+          COPYRIGHT &copy;<%= new Date().getFullYear() %> - <%= typeof settings !== 'undefined' && settings.blog_name ? settings.blog_name.toUpperCase() : 'BS. NGÔ VĂN PHÚC LÂM' %>. ALL RIGHTS RESERVED
+        </div>
+        <p class="footer-notice">
+          Lưu ý: Không tự ý áp dụng các can thiệp y học nếu không có ý kiến của bác sĩ, tác giả không chịu trách nhiệm về hậu quả.
+        </p>
+      </div>
+      <div class="footer-right">
+        <a href="/hoi-dap">Hỏi đáp Y khoa</a> · <a href="/gioi-thieu">Giới thiệu</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="back-top" title="Lên đầu trang" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">↑</button>
+</body>
+</html>

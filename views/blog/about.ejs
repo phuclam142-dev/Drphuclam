@@ -1,0 +1,64 @@
+<%- include('../partials/header') %>
+
+<div class="wrapper-page portal-main inner-page-main">
+  <div class="portal-grid">
+    <%- include('../partials/sidebar') %>
+
+    <main class="portal-content">
+      <div class="page-title" style="margin-bottom: 12px;">
+        <span><a href="/">Trang chủ</a> &rarr; Giới thiệu Bác sĩ</span>
+      </div>
+
+      <div id="content-wrapper-box">
+        <div style="display: flex; gap: 18px; align-items: flex-start; flex-wrap: wrap; padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 16px;">
+          <img src="<%= author && author.avatar ? author.avatar : '/images/doctor-avatar.jpg' %>" alt="<%= author ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %>" style="width: 130px; height: 158px; object-fit: cover; object-position: top center; border: 1px solid #ccc; padding: 3px; background: #fff;">
+          <div style="flex: 1; min-width: 240px;">
+            <h1 id="default-header" style="margin-bottom: 6px;"><%= author ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %></h1>
+            <p style="font-weight: 700; color: var(--teal); font-size: 13.5px; margin-bottom: 8px;">
+              <%= settings.doctor_credentials || 'Chuyên khoa Nội khoa · Da liễu · Thẩm mỹ nội khoa' %>
+            </p>
+            <p style="font-size: 13.5px; color: var(--text); line-height: 1.6; margin-bottom: 8px;">
+              <%= author && author.bio ? author.bio : '' %>
+            </p>
+            <% if (settings.doctor_workplace) { %>
+              <p style="font-size: 12.5px; color: var(--text-light);"><strong>Lĩnh vực công tác:</strong> <%= settings.doctor_workplace %></p>
+            <% } %>
+          </div>
+        </div>
+
+        <h2 style="font-size: 16px; color: var(--teal-dark); margin-bottom: 10px; text-transform: uppercase;">3 Trụ cột chuyên môn</h2>
+        <div class="credentials-grid">
+          <div class="credential-card">
+            <h3>Nội khoa</h3>
+            <p>Khám, theo dõi và tư vấn quản lý bệnh lý mạn tính (tăng huyết áp, rối loạn lipid máu, gan nhiễm mỡ, hội chứng chuyển hóa) dựa trên chứng cứ y học.</p>
+          </div>
+          <div class="credential-card">
+            <h3>Da liễu</h3>
+            <p>Điều trị các bệnh lý da liễu thường gặp, phục hồi hàng rào bảo vệ da chuẩn sinh lý học, hạn chế tái phát và lạm dụng corticoid bôi.</p>
+          </div>
+          <div class="credential-card">
+            <h3>Thẩm mỹ nội khoa</h3>
+            <p>Trẻ hóa da ít xâm lấn, chăm sóc da khoa học cá nhân hóa, luôn đặt an toàn Nội khoa và sức khỏe nền da lên hàng đầu.</p>
+          </div>
+        </div>
+
+        <% if (settings.doctor_philosophy) { %>
+          <div class="care-card care-card-advice">
+            <strong>Triết lý thực hành y khoa:</strong> <%= settings.doctor_philosophy %>
+          </div>
+        <% } %>
+
+        <div class="editorial-policy-panel open" style="margin-top: 14px;">
+          <strong>Chính sách biên tập &amp; minh bạch thông tin:</strong> Toàn bộ bài viết chuyên môn trên trang đều do <%= author ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %> trực tiếp biên soạn, rà soát định kỳ và dẫn nguồn từ các hướng dẫn thực hành y khoa uy tín (AHA, ESC, AAD, BAD, NHS, Bộ Y tế).
+        </div>
+
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px;">
+          <a href="/hoi-dap" class="btn btn-primary">Gửi câu hỏi cho bác sĩ »</a>
+          <a href="/documents" class="btn btn-outline">Xem Kho Tài liệu (<%= totalDocs %>)</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<%- include('../partials/footer') %>

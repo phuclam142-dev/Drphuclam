@@ -1,0 +1,136 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1>📊 Bảng điều khiển</h1>
+  <a href="/admin/posts/new" class="btn btn-primary">✏️ Viết bài mới</a>
+</div>
+
+<% if (typeof controlSaved !== 'undefined' && controlSaved) { %>
+  <div class="alert alert-success">Đã cập nhật trạng thái kiểm soát website!</div>
+<% } %>
+
+<div class="admin-card" style="border-left: 4px solid var(--teal);">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+    <h2 style="margin:0;padding:0;border:none;">🛡️ Cầu dao Kiểm soát Nhanh</h2>
+    <span style="font-size:12px;color:var(--text-muted);">
+      Google Drive Upload: <strong style="color:<%= driveReady ? '#059669' : '#64748b' %>;"><%= driveReady ? 'Đã kết nối' : 'Dùng link Drive' %></strong>
+    </span>
+  </div>
+  <form method="POST" action="/admin/settings/quick-control">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <div class="control-switch-grid">
+      <label class="control-switch-card <%= settings.site_maintenance_mode === '1' ? 'danger' : '' %>">
+        <input type="checkbox" name="site_maintenance_mode" value="1" <%= settings.site_maintenance_mode === '1' ? 'checked' : '' %>>
+        <div>
+          <strong>Tạm khóa toàn bộ web</strong>
+          <span><%= settings.site_maintenance_mode === '1' ? 'Đang KHÓA với người ngoài' : 'Đang MỞ công khai' %></span>
+        </div>
+      </label>
+      <label class="control-switch-card">
+        <input type="checkbox" name="allow_comments" value="1" <%= settings.allow_comments !== '0' ? 'checked' : '' %>>
+        <div>
+          <strong>Nhận bình luận mới</strong>
+          <span><%= settings.allow_comments !== '0' ? 'Đang BẬT (chờ duyệt trước khi hiện)' : 'Đang TẮT hoàn toàn' %></span>
+        </div>
+      </label>
+      <label class="control-switch-card">
+        <input type="checkbox" name="allow_questions" value="1" <%= settings.allow_questions !== '0' ? 'checked' : '' %>>
+        <div>
+          <strong>Nhận câu hỏi Hỏi đáp</strong>
+          <span><%= settings.allow_questions !== '0' ? 'Đang BẬT nhận câu hỏi' : 'Đang TẮT hộp thư' %></span>
+        </div>
+      </label>
+      <label class="control-switch-card">
+        <input type="checkbox" name="allow_social_sharing" value="1" <%= settings.allow_social_sharing === '1' ? 'checked' : '' %>>
+        <div>
+          <strong>Nút Chia sẻ FB / Zalo</strong>
+          <span><%= settings.allow_social_sharing === '1' ? 'Đang BẬT dưới bài viết' : 'Đang TẮT (tạm ẩn)' %></span>
+        </div>
+      </label>
+    </div>
+    <div style="margin-top:12px;text-align:right;">
+      <button type="submit" class="btn btn-primary btn-sm">💾 Áp dụng ngay</button>
+    </div>
+  </form>
+</div>
+
+<div class="stats-grid">
+  <div class="stat-card">
+    <div class="stat-icon" style="background: #eff6ff; color: var(--primary);">📝</div>
+    <div class="stat-value"><%= stats.posts %></div>
+    <div class="stat-label">Tổng bài viết (<%= stats.published %> đã đăng)</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-icon" style="background: #fff7ed; color: var(--warning);">💬</div>
+    <div class="stat-value"><%= stats.pendingComments %></div>
+    <div class="stat-label">Bình luận chờ duyệt</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-icon" style="background: #fef2f2; color: var(--danger);">❓</div>
+    <div class="stat-value"><%= stats.pendingQuestions || 0 %></div>
+    <div class="stat-label">Câu hỏi chờ trả lời</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-icon" style="background: #ecfdf5; color: var(--accent);">📚</div>
+    <div class="stat-value"><%= stats.documents %></div>
+    <div class="stat-label">Tài liệu đã tải lên</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-icon" style="background: #faf5ff; color: #7c3aed;">👁</div>
+    <div class="stat-value"><%= stats.totalViews.toLocaleString() %></div>
+    <div class="stat-label">Tổng lượt xem</div>
+  </div>
+</div>
+
+<div class="admin-grid-2">
+  <!-- Recent Posts -->
+  <div class="admin-card">
+    <h2>📝 Bài viết gần đây</h2>
+    <% if (recentPosts.length > 0) { %>
+      <% recentPosts.forEach(p => { %>
+        <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 0; border-bottom: 1px solid var(--border);">
+          <div>
+            <a href="/admin/posts/<%= p.id %>/edit" style="font-weight: 600; font-size: 0.9rem;"><%= p.title %></a>
+            <div style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.2rem;">
+              <%= p.category_name || 'Chưa phân loại' %> · <%= new Date(p.created_at).toLocaleDateString('vi-VN') %>
+            </div>
+          </div>
+          <span class="status-badge <%= p.status %>"><%= p.status === 'published' ? 'Đã đăng' : 'Nháp' %></span>
+        </div>
+      <% }) %>
+    <% } else { %>
+      <p style="color: var(--text-muted); padding: 1rem 0;">Chưa có bài viết nào.</p>
+    <% } %>
+  </div>
+
+  <!-- Pending Comments -->
+  <div class="admin-card">
+    <h2>💬 Bình luận chờ duyệt</h2>
+    <% if (pendingComments.length > 0) { %>
+      <% pendingComments.forEach(c => { %>
+        <div class="comment-card-admin" style="margin-bottom: 0.75rem;">
+          <div class="comment-meta">
+            <strong><%= c.author_name %></strong>
+            <small><%= new Date(c.created_at).toLocaleDateString('vi-VN') %></small>
+          </div>
+          <div class="comment-post">📄 <%= c.post_title %></div>
+          <div class="comment-text"><%= c.content.length > 100 ? c.content.substring(0, 100) + '...' : c.content %></div>
+          <div class="comment-actions">
+            <form method="POST" action="/admin/comments/<%= c.id %>/approve" style="display:inline;">
+              <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+              <button class="btn btn-sm btn-success">✓ Duyệt</button>
+            </form>
+            <form method="POST" action="/admin/comments/<%= c.id %>/reject" style="display:inline;">
+              <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+              <button class="btn btn-sm btn-danger">✗ Từ chối</button>
+            </form>
+          </div>
+        </div>
+      <% }) %>
+    <% } else { %>
+      <p style="color: var(--text-muted); padding: 1rem 0;">✅ Không có bình luận nào cần duyệt.</p>
+    <% } %>
+  </div>
+</div>
+
+<%- include('partials/layout-bottom') %>

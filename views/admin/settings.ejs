@@ -1,0 +1,221 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1>⚙️ Cài đặt &amp; Bảo mật</h1>
+</div>
+
+<% if (error === 'wrong_password') { %>
+  <div class="alert alert-danger">Mật khẩu hiện tại không đúng.</div>
+<% } else if (error === 'weak_password') { %>
+  <div class="alert alert-danger">Mật khẩu mới phải có ít nhất 8 ký tự.</div>
+<% } else if (error === 'gdrive_missing_client') { %>
+  <div class="alert alert-danger">Vui lòng nhập Client ID và Client Secret của Google trước khi bấm ủy quyền.</div>
+<% } else if (error === 'gdrive_auth_failed') { %>
+  <div class="alert alert-danger">Ủy quyền Google Drive không thành công hoặc bị hủy. Vui lòng thử lại.</div>
+<% } %>
+
+<% if (success === 'password_changed') { %>
+  <div class="alert alert-success">Đổi mật khẩu thành công!</div>
+<% } else if (success === 'settings_saved') { %>
+  <div class="alert alert-success">Đã lưu cài đặt blog!</div>
+<% } else if (success === 'profile_saved') { %>
+  <div class="alert alert-success">Đã cập nhật hồ sơ cá nhân!</div>
+<% } else if (success === 'control_saved') { %>
+  <div class="alert alert-success">Đã cập nhật cầu dao kiểm soát truy cập!</div>
+<% } else if (success === 'gdrive_saved') { %>
+  <div class="alert alert-success">Đã lưu cấu hình Google Drive!</div>
+<% } else if (success === 'gdrive_connected') { %>
+  <div class="alert alert-success">Kết nối Google Drive (quyền hẹp drive.file) thành công!</div>
+<% } else if (success === 'gdrive_disconnected') { %>
+  <div class="alert alert-success">Đã ngắt kết nối Google Drive.</div>
+<% } %>
+
+<div class="admin-grid-2">
+  <!-- Blog Settings -->
+  <div class="admin-card">
+    <h2>🌐 Cài đặt Blog</h2>
+    <form method="POST" action="/admin/settings">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <div class="form-group">
+        <label>Tên blog</label>
+        <input type="text" name="blog_name" value="<%= settings.blog_name || '' %>" placeholder="Doctor Blog">
+      </div>
+      <div class="form-group">
+        <label>Tagline</label>
+        <input type="text" name="blog_tagline" value="<%= settings.blog_tagline || '' %>" placeholder="Kiến thức Y khoa & Tản mạn Cuộc sống">
+      </div>
+      <div class="form-group">
+        <label>Mô tả</label>
+        <textarea name="blog_description" rows="3"><%= settings.blog_description || '' %></textarea>
+      </div>
+      <div class="form-group">
+        <label>Số bài viết mỗi trang</label>
+        <input type="number" name="posts_per_page" value="<%= settings.posts_per_page || 8 %>" min="1" max="20">
+      </div>
+      <div class="form-group">
+        <label>Chuyên môn / Bằng cấp (hiển thị ở trang Giới thiệu &amp; Kiểm duyệt)</label>
+        <input type="text" name="doctor_credentials" value="<%= settings.doctor_credentials || '' %>">
+      </div>
+      <div class="form-group">
+        <label>Nơi công tác / Lĩnh vực</label>
+        <input type="text" name="doctor_workplace" value="<%= settings.doctor_workplace || '' %>">
+      </div>
+      <div class="form-group">
+        <label>Triết lý điều trị</label>
+        <textarea name="doctor_philosophy" rows="3"><%= settings.doctor_philosophy || '' %></textarea>
+      </div>
+      <div class="form-group">
+        <label>Thông tin liên hệ</label>
+        <input type="text" name="contact_info" value="<%= settings.contact_info || '' %>">
+      </div>
+      <button type="submit" class="btn btn-primary">💾 Lưu cài đặt</button>
+    </form>
+  </div>
+
+  <div>
+    <!-- Access & Moderation Controls -->
+    <div class="admin-card" style="border-left: 4px solid var(--teal);">
+      <h2>🛡️ Kiểm soát Truy cập &amp; Chống Spam</h2>
+      <form method="POST" action="/admin/settings/quick-control">
+        <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+        <input type="hidden" name="return_to" value="settings">
+        <div class="form-group">
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+            <input type="checkbox" name="site_maintenance_mode" value="1" style="width:auto;" <%= settings.site_maintenance_mode === '1' ? 'checked' : '' %>>
+            <span>Tạm khóa toàn bộ website với người ngoài (Maintenance Mode)</span>
+          </label>
+        </div>
+        <div class="form-group">
+          <label>Lời nhắn khi website tạm khóa</label>
+          <textarea name="maintenance_message" rows="2"><%= settings.maintenance_message || '' %></textarea>
+        </div>
+        <div class="form-group">
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+            <input type="checkbox" name="allow_comments" value="1" style="width:auto;" <%= settings.allow_comments !== '0' ? 'checked' : '' %>>
+            <span>Cho phép bạn đọc gửi bình luận (vẫn phải chờ bác sĩ duyệt)</span>
+          </label>
+        </div>
+        <div class="form-group">
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+            <input type="checkbox" name="allow_questions" value="1" style="width:auto;" <%= settings.allow_questions !== '0' ? 'checked' : '' %>>
+            <span>Cho phép bạn đọc gửi câu hỏi ở mục Hỏi đáp</span>
+          </label>
+        </div>
+        <div class="form-group">
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+            <input type="checkbox" name="allow_social_sharing" value="1" style="width:auto;" <%= settings.allow_social_sharing === '1' ? 'checked' : '' %>>
+            <span>Hiện nút Chia sẻ Facebook / Zalo dưới bài viết</span>
+          </label>
+        </div>
+        <button type="submit" class="btn btn-primary">💾 Lưu kiểm soát</button>
+      </form>
+    </div>
+
+    <!-- Profile -->
+    <div class="admin-card">
+      <h2>👤 Hồ sơ cá nhân</h2>
+      <form method="POST" action="/admin/settings/profile?_csrf=<%= encodeURIComponent(csrfToken) %>" enctype="multipart/form-data">
+        <% if (profile.avatar) { %>
+          <img src="<%= profile.avatar %>" alt="Avatar" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; margin-bottom: 0.75rem;">
+        <% } %>
+        <div class="form-group">
+          <label>Ảnh đại diện</label>
+          <input type="file" name="avatar" accept="image/jpeg,image/png,image/gif,image/webp">
+        </div>
+        <div class="form-group">
+          <label>Tên hiển thị</label>
+          <input type="text" name="display_name" value="<%= profile.display_name %>" required>
+        </div>
+        <div class="form-group">
+          <label>Giới thiệu</label>
+          <textarea name="bio" rows="3"><%= profile.bio || '' %></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">💾 Cập nhật</button>
+      </form>
+    </div>
+
+    <!-- Change Password -->
+    <div class="admin-card">
+      <h2>🔒 Đổi mật khẩu</h2>
+      <form method="POST" action="/admin/settings/password">
+        <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+        <div class="form-group">
+          <label>Mật khẩu hiện tại</label>
+          <input type="password" name="current_password" required>
+        </div>
+        <div class="form-group">
+          <label>Mật khẩu mới (tối thiểu 8 ký tự)</label>
+          <input type="password" name="new_password" required minlength="8">
+        </div>
+        <button type="submit" class="btn btn-danger">🔒 Đổi mật khẩu</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Google Drive Integration -->
+<div class="admin-card" id="gdrive" style="border-left: 4px solid #2563eb;">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+    <h2 style="margin:0;padding:0;border:none;">☁️ Kết nối Google Drive (Lưu trữ 15GB Miễn phí)</h2>
+    <span class="status-badge <%= driveReady ? 'approved' : 'pending' %>">
+      <%= driveReady ? '✓ Đã kết nối (drive.file)' : 'Chưa bật upload tự động (vẫn dán link Drive bình thường)' %>
+    </span>
+  </div>
+  <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:14px;">
+    Ứng dụng chỉ xin quyền hẹp <code>https://www.googleapis.com/auth/drive.file</code> — tức chỉ nhìn thấy và quản lý đúng các file do website tự tải lên, <strong>tuyệt đối không đọc được các file cá nhân khác</strong> trong Google Drive của bạn.
+  </p>
+
+  <form method="POST" action="/admin/settings/gdrive">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <div class="admin-form-grid">
+      <div class="form-group">
+        <label>Google Client ID</label>
+        <input type="text" name="gdrive_client_id" value="<%= driveCfg.clientId %>" placeholder="xxxx.apps.googleusercontent.com">
+      </div>
+      <div class="form-group">
+        <label>Google Client Secret</label>
+        <input type="password" name="gdrive_client_secret" value="<%= driveCfg.clientSecret %>" placeholder="GOCSPX-...">
+      </div>
+    </div>
+    <div class="admin-form-grid">
+      <div class="form-group">
+        <label>Folder ID trên Google Drive (tùy chọn — để trống sẽ lưu vào thư mục gốc)</label>
+        <input type="text" name="gdrive_folder_id" value="<%= driveCfg.folderId %>" placeholder="Ví dụ: 1AbCdeFgHiJkLmNoPqRsTuVwXyZ">
+      </div>
+      <div class="form-group">
+        <label>Refresh Token (tự điền khi bấm nút Ủy quyền Google)</label>
+        <input type="password" name="gdrive_refresh_token" value="<%= driveCfg.refreshToken %>" placeholder="Tự động điền sau khi ủy quyền">
+      </div>
+    </div>
+    <div class="form-group">
+      <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+        <input type="checkbox" name="gdrive_upload_images" value="1" style="width:auto;" <%= driveCfg.uploadImages ? 'checked' : '' %>>
+        <span>Tự động đẩy cả ảnh bài viết &amp; ảnh bìa lên Google Drive khi upload</span>
+      </label>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+      <button type="submit" class="btn btn-primary">💾 Lưu cấu hình Drive</button>
+      <% if (driveCfg.clientId && driveCfg.clientSecret) { %>
+        <a href="/admin/gdrive/auth" class="btn btn-success">🔗 Ủy quyền Google Drive</a>
+      <% } %>
+    </div>
+  </form>
+
+  <% if (driveReady) { %>
+    <form method="POST" action="/admin/gdrive/disconnect" style="margin-top:10px;" onsubmit="return confirm('Ngắt kết nối upload tự động Google Drive?');">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <button type="submit" class="btn btn-sm btn-danger">Ngắt kết nối Google Drive</button>
+    </form>
+  <% } %>
+
+  <details style="margin-top:14px;font-size:0.82rem;color:var(--text-muted);">
+    <summary style="cursor:pointer;font-weight:600;color:var(--teal-dark);">Hướng dẫn nhanh 3 bước lấy Google Client ID &amp; Secret (miễn phí)</summary>
+    <ol style="margin:8px 0 0 18px;line-height:1.6;">
+      <li>Vào Google Cloud Console → Tạo Project mới → Bật API <strong>Google Drive API</strong>.</li>
+      <li>Vào <strong>OAuth consent screen</strong> (External, thêm email của bạn vào Test users) → Tạo <strong>OAuth Client ID</strong> (Web application) với Authorized redirect URI: <code><%= baseUrl %>/admin/gdrive/callback</code>.</li>
+      <li>Dán Client ID &amp; Client Secret lên trên → bấm <strong>Lưu cấu hình Drive</strong> → bấm <strong>Ủy quyền Google Drive</strong>.</li>
+    </ol>
+  </details>
+</div>
+
+<%- include('partials/layout-bottom') %>

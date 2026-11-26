@@ -1,0 +1,60 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1>❓ Hỏi đáp &amp; Câu hỏi bạn đọc</h1>
+  <a href="/hoi-dap" target="_blank" class="btn btn-outline">🌐 Xem trang Hỏi đáp</a>
+</div>
+
+<div class="filter-tabs">
+  <a href="/admin/questions" class="<%= status === 'all' ? 'active' : '' %>">Tất cả</a>
+  <a href="/admin/questions?status=pending" class="<%= status === 'pending' ? 'active' : '' %>">Chờ trả lời</a>
+  <a href="/admin/questions?status=answered" class="<%= status === 'answered' ? 'active' : '' %>">Đã trả lời</a>
+</div>
+
+<% if (questions.length > 0) { %>
+  <% questions.forEach(q => { %>
+    <div class="admin-card" style="border-left: 4px solid <%= q.status === 'pending' ? 'var(--warning)' : 'var(--accent)' %>;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.75rem;">
+        <div>
+          <strong><%= q.sender_name %></strong>
+          <% if (q.sender_contact) { %><span style="color: var(--text-muted); font-size: 0.85rem;"> · <%= q.sender_contact %></span><% } %>
+          <span class="status-badge <%= q.status === 'pending' ? 'pending' : 'approved' %>" style="margin-left: 0.5rem;">
+            <%= q.status === 'pending' ? 'Chờ trả lời' : (q.is_public ? 'Đã trả lời (Công khai FAQ)' : 'Đã trả lời (Riêng tư)') %>
+          </span>
+        </div>
+        <small style="color: var(--text-muted);"><%= q.specialty %> · <%= new Date(q.created_at).toLocaleDateString('vi-VN') %></small>
+      </div>
+
+      <p style="font-weight: 600; margin-bottom: 0.75rem; color: var(--text);">Câu hỏi: <%= q.question %></p>
+
+      <form method="POST" action="/admin/questions/<%= q.id %>/answer">
+        <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+        <div class="form-group">
+          <label>Câu trả lời của bác sĩ</label>
+          <textarea name="answer" rows="3" required placeholder="Nhập giải đáp chuyên môn..."><%= q.answer || '' %></textarea>
+        </div>
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem;">
+          <label style="display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.875rem; cursor: pointer;">
+            <input type="checkbox" name="is_public" value="1" <%= q.is_public ? 'checked' : '' %>>
+            Hiển thị công khai trong mục Hỏi đáp (/hoi-dap)
+          </label>
+          <div style="display: flex; gap: 0.5rem;">
+            <button type="submit" class="btn btn-sm btn-primary">💾 Lưu câu trả lời</button>
+          </div>
+        </div>
+      </form>
+
+      <form method="POST" action="/admin/questions/<%= q.id %>/delete" onsubmit="return confirm('Xóa câu hỏi này?');" style="margin-top: 0.5rem; text-align: right;">
+        <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+        <button type="submit" class="btn btn-sm btn-danger">🗑 Xóa</button>
+      </form>
+    </div>
+  <% }) %>
+<% } else { %>
+  <div class="admin-card" style="text-align: center; padding: 3rem;">
+    <p style="font-size: 2rem; margin-bottom: 0.5rem;">❓</p>
+    <p style="color: var(--text-muted);">Chưa có câu hỏi nào.</p>
+  </div>
+<% } %>
+
+<%- include('partials/layout-bottom') %>

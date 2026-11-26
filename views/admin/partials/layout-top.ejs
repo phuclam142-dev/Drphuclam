@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %> | Quản trị</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="admin-sidebar" id="adminSidebar">
+      <a href="/admin" class="admin-logo">
+        <span class="logo-icon">🩺</span>
+        <span>Doctor Blog</span>
+      </a>
+      <ul class="admin-nav">
+        <li><a href="/admin" class="<%= currentPath === '/admin' || currentPath === '/admin/' ? 'active' : '' %>">📊 Bảng điều khiển</a></li>
+        <li class="nav-divider"></li>
+        <li><a href="/admin/posts" class="<%= currentPath.startsWith('/admin/posts') ? 'active' : '' %>">📝 Bài viết</a></li>
+        <li><a href="/admin/comments" class="<%= currentPath.startsWith('/admin/comments') ? 'active' : '' %>">
+          💬 Bình luận
+          <% if (typeof pendingCommentsCount !== 'undefined' && pendingCommentsCount > 0) { %>
+            <span class="nav-badge"><%= pendingCommentsCount %></span>
+          <% } %>
+        </a></li>
+        <li><a href="/admin/questions" class="<%= currentPath.startsWith('/admin/questions') ? 'active' : '' %>">
+          ❓ Hỏi đáp
+          <% if (typeof pendingQuestionsCount !== 'undefined' && pendingQuestionsCount > 0) { %>
+            <span class="nav-badge"><%= pendingQuestionsCount %></span>
+          <% } %>
+        </a></li>
+        <li><a href="/admin/documents" class="<%= currentPath.startsWith('/admin/documents') ? 'active' : '' %>">📚 Tài liệu</a></li>
+        <li><a href="/admin/categories" class="<%= currentPath.startsWith('/admin/categories') ? 'active' : '' %>">📂 Danh mục</a></li>
+        <li class="nav-divider"></li>
+        <li><a href="/admin/settings" class="<%= currentPath.startsWith('/admin/settings') ? 'active' : '' %>">⚙️ Cài đặt</a></li>
+        <li class="nav-divider"></li>
+        <li><a href="/" target="_blank">🌐 Xem blog</a></li>
+        <li>
+          <form method="POST" action="/auth/logout" style="margin:0;">
+            <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+            <button type="submit" class="admin-logout-btn">🚪 Đăng xuất</button>
+          </form>
+        </li>
+      </ul>
+    </aside>
+    <main class="admin-main">
+      <button type="button" class="mobile-toggle" style="margin-bottom: 1rem;" onclick="document.getElementById('adminSidebar').classList.toggle('open')">☰ Menu</button>

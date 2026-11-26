@@ -1,0 +1,256 @@
+<%- include('../partials/header') %>
+
+<%
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'MedicalWebPage',
+    headline: post.title,
+    datePublished: post.published_at || post.created_at,
+    dateModified: post.reviewed_at || post.updated_at || post.published_at,
+    author: { '@type': 'Person', name: post.author_name },
+    reviewedBy: { '@type': 'Person', name: post.author_name }
+  };
+%>
+<script type="application/ld+json"><%- JSON.stringify(articleSchema) %></script>
+
+<div class="wrapper-page portal-main inner-page-main">
+  <div class="portal-grid">
+    <%- include('../partials/sidebar') %>
+
+    <main class="portal-content">
+      <div class="page-title" style="margin-bottom: 12px;">
+        <span>
+          <a href="/">Trang chủ</a>
+          <% if (post.category_name) { %>
+            &rarr; <a href="/category/<%= post.category_slug %>"><%= post.category_name %></a>
+          <% } %>
+        </span>
+      </div>
+
+      <article id="content-wrapper-box">
+        <h1 id="default-header"><%= post.title %></h1>
+
+        <div class="post-info-bar">
+          <span>Tác giả: <strong><%= post.author_name %></strong></span>
+          <span>Cập nhật: <%= (post.reviewed_at || post.published_at) ? new Date(post.reviewed_at || post.published_at).toLocaleDateString('vi-VN') : '' %></span>
+          <span>Thời gian đọc: ~<%= readingTime %> phút</span>
+          <span>Lượt xem: <strong class="icon-view"><%= post.view_count %></strong></span>
+        </div>
+
+        <!-- Mayo / Cleveland Clinic style Medical Review Bar & NHS Readability Tools -->
+        <div class="medical-review-bar">
+          <button type="button" class="review-badge-btn" onclick="document.getElementById('editorialPolicyPanel').classList.toggle('open')">
+            <span class="review-check-icon">✓</span>
+            <span>Kiểm duyệt chuyên môn bởi <%= post.author_name %> (Chính sách biên tập ▾)</span>
+          </button>
+
+          <div class="article-tools">
+            <span style="color: var(--text-muted); font-size: 11.5px;">Cỡ chữ:</span>
+            <button type="button" class="font-btn" onclick="setFontSize(13.5, this)">A-</button>
+            <button type="button" class="font-btn active" onclick="setFontSize(15, this)">A</button>
+            <button type="button" class="font-btn" onclick="setFontSize(17.5, this)">A+</button>
+            <button type="button" class="font-btn" onclick="window.print()" title="In hoặc lưu PDF bài viết">In bài</button>
+          </div>
+        </div>
+
+        <div id="editorialPolicyPanel" class="editorial-policy-panel">
+          <strong>Tiêu chuẩn kiểm duyệt nội dung y khoa:</strong> Bài viết được biên soạn và rà soát chuyên môn bởi <strong><%= post.author_name %></strong> (<%= settings.doctor_credentials || 'Nội khoa · Da liễu · Thẩm mỹ nội khoa' %>), dựa trên hướng dẫn thực hành lâm sàng cập nhật. Nội dung chỉ phục vụ mục đích giáo dục sức khỏe, không thay thế chẩn đoán và kê đơn trực tiếp.
+        </div>
+
+        <!-- Cleveland Clinic / Harvard Health style Key Takeaways Box -->
+        <% if (keyTakeaways && keyTakeaways.length > 0) { %>
+          <div class="key-takeaways-box">
+            <div class="key-takeaways-title">Điểm chính cần nhớ</div>
+            <ul>
+              <% keyTakeaways.forEach(item => { %>
+                <li><%= item %></li>
+              <% }) %>
+            </ul>
+          </div>
+        <% } %>
+
+        <!-- Automatic Table of Contents (Mayo Clinic style) -->
+        <% if (toc && toc.length >= 2) { %>
+          <div class="toc-box">
+            <button type="button" class="toc-header" onclick="document.getElementById('tocList').classList.toggle('collapsed')">
+              <span>Mục lục bài viết (<%= toc.length %> phần)</span>
+              <span>▾</span>
+            </button>
+            <ul class="toc-list" id="tocList">
+              <% toc.forEach(item => { %>
+                <li class="<%= item.level === 3 ? 'toc-h3' : '' %>">
+                  <a href="#<%= item.id %>">▸ <%= item.text %></a>
+                </li>
+              <% }) %>
+            </ul>
+          </div>
+        <% } %>
+
+        <% if (post.cover_image) { %>
+          <img class="post-cover" src="<%= post.cover_image %>" alt="<%= post.title %>">
+        <% } %>
+
+        <div class="post-content" id="articleBody">
+          <%- post.htmlContent %>
+        </div>
+
+        <!-- Evidence-Based Medical References -->
+        <% if (medicalReferences && medicalReferences.length > 0) { %>
+          <div class="references-box">
+            <h4>Tài liệu tham khảo y khoa</h4>
+            <ol>
+              <% medicalReferences.forEach(ref => { %>
+                <li><%= ref %></li>
+              <% }) %>
+            </ol>
+          </div>
+        <% } %>
+
+        <!-- Share & Patient Action / Inquiry CTA -->
+        <% if (typeof allowSocialSharing !== 'undefined' && allowSocialSharing) { %>
+          <div class="share-bar">
+            <span class="share-label">Chia sẻ bài viết hữu ích:</span>
+            <div class="share-buttons">
+              <a href="https://www.facebook.com/sharer/sharer.php?u=<%= encodeURIComponent(shareUrl) %>" target="_blank" rel="noopener" class="btn-share btn-share-fb" onclick="return checkShareHost(event)">
+                Chia sẻ Facebook
+              </a>
+              <button type="button" class="btn-share btn-share-copy" onclick="copyShareLink('<%= shareUrl %>', this)">
+                Sao chép link (Zalo / Messenger)
+              </button>
+            </div>
+            <span id="shareLocalHint" style="display:none;width:100%;font-size:11.5px;color:#9a3412;">
+              Lưu ý: Bạn đang xem trên máy cá nhân (localhost). Hãy mở bằng link Cloud/Tunnel để Facebook lấy được ảnh bìa và tiêu đề bài viết.
+            </span>
+          </div>
+        <% } %>
+
+        <div class="article-cta-box">
+          <div>
+            <strong style="color: var(--teal-dark); font-size: 14px; display: block;">Cần giải đáp thêm về tình trạng sức khỏe hoặc làn da?</strong>
+            <span style="font-size: 12.5px; color: var(--text-light);">Xem câu hỏi thường gặp hoặc gửi câu hỏi trực tiếp tới <%= post.author_name %>.</span>
+          </div>
+          <a href="/hoi-dap" class="btn btn-primary btn-sm">Gửi câu hỏi y khoa »</a>
+        </div>
+
+        <!-- Moderated Comments Section -->
+        <section class="comments-section">
+          <h2>Bình luận của bạn đọc (<%= comments.length %>)</h2>
+
+          <% if (commentSuccess) { %>
+            <div class="alert alert-success">
+              Bình luận của bạn đã được gửi thành công và đang chờ bác sĩ duyệt trước khi hiển thị công khai.
+            </div>
+          <% } else if (commentApproved) { %>
+            <div class="alert alert-success">
+              Bình luận của bác sĩ đã được đăng.
+            </div>
+          <% } %>
+
+          <% if (comments.length > 0) { %>
+            <% comments.forEach(c => { %>
+              <div class="comment" style="<%= c.is_author ? 'border-left: 3px solid var(--teal); background: #f2f9fa;' : '' %>">
+                <div class="comment-header">
+                  <span class="comment-author">
+                    <%= c.author_name %>
+                    <% if (c.is_author) { %>
+                      <span style="background: var(--teal); color: white; font-size: 10.5px; padding: 1px 6px; border-radius: 10px; margin-left: 5px;">Bác sĩ</span>
+                    <% } %>
+                  </span>
+                  <span class="comment-date"><%= new Date(c.created_at).toLocaleDateString('vi-VN', { year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' }) %></span>
+                </div>
+                <div class="comment-body"><%= c.content %></div>
+              </div>
+            <% }) %>
+          <% } else { %>
+            <p style="color: var(--text-muted); padding: 6px 0 10px;">Chưa có bình luận nào.</p>
+          <% } %>
+
+          <% if (typeof allowComments === 'undefined' || allowComments) { %>
+            <div class="comment-form">
+              <h3>Để lại bình luận</h3>
+              <form action="/api/comments" method="POST">
+                <input type="hidden" name="post_id" value="<%= post.id %>">
+                <div style="position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden;" aria-hidden="true">
+                  <label>Website</label>
+                  <input type="text" name="website_url" tabindex="-1" autocomplete="off">
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label>Tên của bạn *</label>
+                    <input type="text" name="author_name" required placeholder="Nhập tên..." value="<%= user ? user.display_name : '' %>">
+                  </div>
+                  <div class="form-group">
+                    <label>Email (không bắt buộc)</label>
+                    <input type="email" name="author_email" placeholder="email@example.com">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label>Nội dung bình luận *</label>
+                  <textarea name="content" required rows="4" placeholder="Viết bình luận..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Gửi bình luận</button>
+              </form>
+            </div>
+          <% } else { %>
+            <div class="care-card care-card-advice" style="margin-top:12px;">
+              Chức năng gửi bình luận mới hiện đang tạm đóng. Nếu cần trao đổi chuyên môn, bạn đọc vui lòng xem mục <a href="/hoi-dap">Hỏi đáp Y khoa</a>.
+            </div>
+          <% } %>
+        </section>
+      </article>
+
+      <% if (relatedPosts.length > 0) { %>
+        <section class="ribbon-section">
+          <div class="background-title">
+            <h2>Tin khác</h2>
+          </div>
+          <div class="ribbon-box">
+            <ul id="more-articles">
+              <% relatedPosts.forEach(rp => { %>
+                <li><a href="/post/<%= rp.slug %>"><%= rp.title %></a></li>
+              <% }) %>
+            </ul>
+          </div>
+        </section>
+      <% } %>
+    </main>
+  </div>
+</div>
+
+<script>
+function setFontSize(px, btn) {
+  const body = document.getElementById('articleBody');
+  if (body) body.style.fontSize = px + 'px';
+  document.querySelectorAll('.font-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+}
+
+function checkShareHost(e) {
+  if (/^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname)) {
+    const hint = document.getElementById('shareLocalHint');
+    if (hint) hint.style.display = 'block';
+  }
+  return true;
+}
+
+function copyShareLink(url, btn) {
+  const done = () => {
+    const orig = btn.textContent;
+    btn.textContent = '✓ Đã sao chép liên kết!';
+    setTimeout(() => { btn.textContent = orig; }, 2200);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(done).catch(done);
+  } else {
+    const ta = document.createElement('textarea');
+    ta.value = url;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    done();
+  }
+}
+</script>
+
+<%- include('../partials/footer') %>

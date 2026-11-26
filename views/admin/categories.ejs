@@ -1,0 +1,68 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1>📂 Quản lý danh mục</h1>
+</div>
+
+<div class="admin-card">
+  <h2>➕ Thêm danh mục mới</h2>
+  <form method="POST" action="/admin/categories">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <div style="display: grid; grid-template-columns: 1fr 1fr auto auto; gap: 1rem; align-items: end;">
+      <div class="form-group" style="margin-bottom: 0;">
+        <label>Tên danh mục</label>
+        <input type="text" name="name" required placeholder="Ví dụ: Kiến thức Y khoa">
+      </div>
+      <div class="form-group" style="margin-bottom: 0;">
+        <label>Mô tả</label>
+        <input type="text" name="description" placeholder="Mô tả ngắn...">
+      </div>
+      <div class="form-group" style="margin-bottom: 0;">
+        <label>Màu sắc</label>
+        <input type="color" name="color" value="#2563eb" style="height: 38px; padding: 2px;">
+      </div>
+      <button type="submit" class="btn btn-primary" style="margin-bottom: 0;">➕ Thêm</button>
+    </div>
+  </form>
+</div>
+
+<% if (categories.length > 0) { %>
+  <table class="admin-table">
+    <thead>
+      <tr>
+        <th>Danh mục</th>
+        <th>Slug</th>
+        <th>Mô tả</th>
+        <th>Số bài viết</th>
+        <th>Hành động</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% categories.forEach(cat => { %>
+        <tr>
+          <td>
+            <span style="display: inline-flex; align-items: center; gap: 0.5rem;">
+              <span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:<%= cat.color %>;"></span>
+              <strong><%= cat.name %></strong>
+            </span>
+          </td>
+          <td style="color: var(--text-muted); font-size: 0.85rem;"><%= cat.slug %></td>
+          <td style="font-size: 0.85rem;"><%= cat.description || '—' %></td>
+          <td><%= cat.post_count %></td>
+          <td>
+            <div class="actions-cell">
+              <a href="/category/<%= cat.slug %>" class="btn btn-sm btn-outline" target="_blank">Xem</a>
+              <form method="POST" action="/admin/categories/<%= cat.id %>/delete" 
+                    onsubmit="return confirm('Xóa danh mục này? Bài viết sẽ không bị xóa.');" style="display:inline;">
+                <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                <button class="btn btn-sm btn-danger">🗑 Xóa</button>
+              </form>
+            </div>
+          </td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+<% } %>
+
+<%- include('partials/layout-bottom') %>
