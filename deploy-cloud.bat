@@ -38,7 +38,7 @@ if not "%ORIGIN_URL%"=="" (
 )
 
 echo.
-echo [2/2] Dong bo du lieu & mat khau Admin tu db\blog.db len Turso Cloud...
+echo [2/2] Dong bo du lieu va mat khau Admin tu db\blog.db len Turso Cloud...
 if exist ".env" (
   echo Tim thay file .env, se tu dong doc TURSO_DATABASE_URL va TURSO_AUTH_TOKEN neu co.
 )
