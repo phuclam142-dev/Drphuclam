@@ -61,7 +61,7 @@ if /i "%RUN_SYNC%"=="y" (
 
 echo.
 echo Hoan tat! Tiep theo tren Render.com:
-echo   1. Chon New -> Blueprint -> chon repo GitHub vua day len.
+echo   1. Chon New -^> Blueprint -^> chon repo GitHub vua day len.
 echo   2. Dien 2 bien moi truong: TURSO_DATABASE_URL va TURSO_AUTH_TOKEN.
 echo   3. Bam Deploy de web chay 24/7 mien phi!
 echo.
