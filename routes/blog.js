@@ -1,11 +1,11 @@
 const express = require('express');
-const { marked } = require('marked');
 const path = require('path');
 const fs = require('fs');
 const { getDb } = require('../db/database');
 const db = getDb();
-const { sanitizeArticleHtml, isSafeResourceUrl } = require('../middleware/security');
+const { isSafeResourceUrl } = require('../middleware/security');
 const { extractDriveInfo } = require('../services/googleDrive');
+const { renderArticleMarkdown } = require('../services/markdownRenderer');
 const router = express.Router();
 
 const asyncHandler = fn => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
@@ -14,21 +14,6 @@ function resolveUploadFilePath(req, urlPath) {
   const uploadRoot = req.app.locals.uploadRoot || path.join(__dirname, '..', 'public', 'uploads');
   const rel = String(urlPath || '').replace(/^\/uploads\/?/, '');
   return path.join(uploadRoot, rel);
-}
-
-function injectDriveEmbeds(html) {
-  let out = html.replace(/<p>\s*\[gdrive:([a-zA-Z0-9_-]{10,80})\]\s*<\/p>|\[gdrive:([a-zA-Z0-9_-]{10,80})\]/gi, (m, id1, id2) => {
-    const id = id1 || id2;
-    return `<div class="gdrive-embed"><iframe src="https://drive.google.com/file/d/${id}/preview" loading="lazy" allow="autoplay" allowfullscreen title="Tài liệu Google Drive"></iframe></div>`;
-  });
-
-  out = out.replace(/<p>\s*<a[^>]*href="([^"]+)"[^>]*>\s*gdrive\s*<\/a>\s*<\/p>/gi, (m, href) => {
-    const info = extractDriveInfo(href);
-    if (!info.isDrive) return m;
-    return `<div class="gdrive-embed"><iframe src="${info.previewUrl}" loading="lazy" allow="autoplay" allowfullscreen title="Tài liệu Google Drive"></iframe></div>`;
-  });
-
-  return out;
 }
 
 function toAbsoluteUrl(baseUrl, target) {
@@ -236,31 +221,7 @@ router.get('/post/:slug', asyncHandler(async (req, res) => {
     `).all(post.id);
   }
 
-  let rawHtml = sanitizeArticleHtml(marked(post.content, { breaks: true }));
-
-  const toc = [];
-  let headingIdx = 0;
-  rawHtml = rawHtml.replace(/<(h[23])>([\s\S]*?)<\/\1>/gi, (match, tag, inner) => {
-    headingIdx += 1;
-    const id = `sec-${headingIdx}`;
-    const cleanText = inner.replace(/<[^>]+>/g, '').trim();
-    if (cleanText) {
-      toc.push({ id, text: cleanText, level: tag.toLowerCase() === 'h3' ? 3 : 2 });
-    }
-    return `<${tag} id="${id}">${inner}</${tag}>`;
-  });
-
-  rawHtml = rawHtml.replace(/<blockquote>([\s\S]*?)<\/blockquote>/gi, (match, inner) => {
-    if (/cảnh báo|cấp cứu|đi khám ngay|nguy hiểm|red flag/i.test(inner)) {
-      return `<div class="care-card care-card-urgent">${inner}</div>`;
-    }
-    if (/lưu ý|khuyến cáo|lời khuyên|ghi nhớ/i.test(inner)) {
-      return `<div class="care-card care-card-advice">${inner}</div>`;
-    }
-    return match;
-  });
-
-  rawHtml = injectDriveEmbeds(rawHtml);
+  const { html: rawHtml, toc } = renderArticleMarkdown(post.content, { withToc: true });
 
   post.htmlContent = rawHtml;
   const plainText = post.content.replace(/[#>*`_\[\]()-]/g, ' ');
@@ -329,9 +290,9 @@ router.get('/documents', asyncHandler(async (req, res) => {
 
   let documents;
   if (category !== 'all') {
-    documents = await db.prepare('SELECT * FROM documents WHERE category = ? ORDER BY created_at DESC').all(category);
+    documents = await db.prepare('SELECT * FROM documents WHERE category = ? ORDER BY created_at DESC, id DESC').all(category);
   } else {
-    documents = await db.prepare('SELECT * FROM documents ORDER BY created_at DESC').all();
+    documents = await db.prepare('SELECT * FROM documents ORDER BY created_at DESC, id DESC').all();
   }
 
   documents = documents.map(d => {

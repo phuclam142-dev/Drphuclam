@@ -5,16 +5,15 @@ const path = require('path');
 const fs = require('fs');
 const slugify = require('slugify');
 const bcrypt = require('bcryptjs');
-const { marked } = require('marked');
 const { getDb } = require('../db/database');
 const db = getDb();
 const { requireAuth } = require('../middleware/auth');
 const {
   ensureCsrfToken,
   verifyCsrf,
-  isSafeResourceUrl,
-  sanitizeArticleHtml
+  isSafeResourceUrl
 } = require('../middleware/security');
+const { renderArticleMarkdown } = require('../services/markdownRenderer');
 const {
   extractDriveInfo,
   toDriveImageUrl,
@@ -325,8 +324,7 @@ router.post('/posts/:id/pin', asyncHandler(async (req, res) => {
 }));
 
 router.post('/preview', (req, res) => {
-  const content = req.body.content || '';
-  const html = sanitizeArticleHtml(marked(content, { breaks: true }));
+  const { html } = renderArticleMarkdown(req.body.content || '', { withToc: false });
   res.json({ html });
 });
 
@@ -402,7 +400,7 @@ router.post('/questions/:id/delete', asyncHandler(async (req, res) => {
 // === DOCUMENTS (Local + Turso + Google Drive) ===
 
 router.get('/documents', asyncHandler(async (req, res) => {
-  const documents = await db.prepare('SELECT * FROM documents ORDER BY created_at DESC').all();
+  const documents = await db.prepare('SELECT * FROM documents ORDER BY created_at DESC, id DESC').all();
   const driveReady = await isDriveDirectUploadReady(db);
   res.render('admin/documents', {
     title: 'Quản lý tài liệu',
@@ -539,9 +537,55 @@ router.get('/settings', asyncHandler(async (req, res) => {
     profile: user,
     driveCfg,
     driveReady,
+    isCloud: Boolean(db.isCloud),
     error: req.query.error || null,
     success: req.query.success || null
   });
+}));
+
+// === BACKUP EXPORTS (JSON & SQLite) ===
+
+router.get('/backup/json', asyncHandler(async (req, res) => {
+  const [categories, posts, comments, documents, questions, settingRows] = await Promise.all([
+    db.prepare('SELECT * FROM categories ORDER BY sort_order, id').all(),
+    db.prepare('SELECT * FROM posts ORDER BY id').all(),
+    db.prepare('SELECT * FROM comments ORDER BY id').all(),
+    db.prepare('SELECT * FROM documents ORDER BY id').all(),
+    db.prepare('SELECT * FROM questions ORDER BY id').all(),
+    db.prepare("SELECT key, value FROM settings WHERE key NOT LIKE 'gdrive_%' ORDER BY key").all()
+  ]);
+
+  const settings = {};
+  settingRows.forEach(r => { settings[r.key] = r.value; });
+
+  const dateTag = new Date().toISOString().slice(0, 10);
+  res.setHeader('Content-Type', 'application/json; charset=utf-8');
+  res.setHeader('Content-Disposition', `attachment; filename="bs-lam-blog-backup-${dateTag}.json"`);
+  res.send(JSON.stringify({
+    exportedAt: new Date().toISOString(),
+    mode: db.isCloud ? 'turso-cloud' : 'local-sqlite',
+    settings,
+    categories,
+    posts,
+    comments,
+    documents,
+    questions
+  }, null, 2));
+}));
+
+router.get('/backup/sqlite', asyncHandler(async (req, res) => {
+  if (db.isCloud) {
+    return res.status(400).send('Đang chạy ở chế độ Turso Cloud. Vui lòng dùng tính năng tải bản sao lưu JSON.');
+  }
+  if (db.flushSync) db.flushSync();
+  const dbFile = process.env.DB_PATH
+    ? path.resolve(process.env.DB_PATH)
+    : path.join(__dirname, '..', 'db', 'blog.db');
+  if (!fs.existsSync(dbFile)) {
+    return res.status(404).send('Không tìm thấy tệp cơ sở dữ liệu SQLite.');
+  }
+  const dateTag = new Date().toISOString().slice(0, 10);
+  res.download(dbFile, `bs-lam-blog-${dateTag}.db`);
 }));
 
 router.post('/settings', asyncHandler(async (req, res) => {

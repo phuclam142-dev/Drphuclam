@@ -21,14 +21,15 @@ Phù hợp khi muốn web online liên tục 24/7 kể cả lúc tắt máy tín
 1. **Tạo database SQLite miễn phí trọn đời trên Turso:**
    - Vào [https://turso.tech](https://turso.tech) đăng ký tài khoản miễn phí (gói Starter miễn phí).
    - Tạo 1 database (ví dụ: `doctor-blog`), lấy **Database URL** (`libsql://...`) và **Auth Token**.
-2. **Đẩy mã nguồn lên GitHub:**
-   - Tạo repository mới trên GitHub và push toàn bộ thư mục `d:\web app` lên (`.gitignore` đã tự bỏ qua `node_modules/`, `tools/` và `db/blog.db`).
+2. **Đẩy mã nguồn lên GitHub & đồng bộ dữ liệu lên Turso:**
+   - Có thể bấm đúp file `deploy-cloud.bat` (hoặc tạo `.env` từ `.env.example`, điền `TURSO_DATABASE_URL` + `TURSO_AUTH_TOKEN`, rồi chạy `npm run sync-turso` để đẩy toàn bộ bài viết, bình luận, tệp đính kèm và mật khẩu Admin lên Turso).
+   - Tạo repository mới trên GitHub và push toàn bộ thư mục `d:\web app` lên (`.gitignore` đã tự bỏ qua `node_modules/`, `tools/`, `.env` và `db/blog.db`).
 3. **Deploy miễn phí lên Render:**
    - Vào [https://render.com](https://render.com) → **New** → **Blueprint** (hoặc **Web Service**) → chọn repository GitHub vừa tạo (Render sẽ tự đọc cấu hình trong `render.yaml`).
    - Thêm 2 biến môi trường:
      - `TURSO_DATABASE_URL`: dán URL từ Turso
      - `TURSO_AUTH_TOKEN`: dán Token từ Turso
-   - Nhấn **Deploy**. Khi chạy, ứng dụng tự động khởi tạo bảng, dữ liệu mẫu, lưu bài viết/bình luận/câu hỏi **và cả ảnh/tài liệu upload** bền vững trên Turso!
+   - Nhấn **Deploy**. Khi chạy, ứng dụng tự động khởi tạo bảng, lưu bài viết/bình luận/câu hỏi **và cả ảnh/tài liệu upload** bền vững trên Turso! Có thể tải bản sao lưu 1 chạm (JSON/SQLite) bất cứ lúc nào trong **Quản trị → Cài đặt**.
 
 ---
 

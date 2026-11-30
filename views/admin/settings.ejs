@@ -218,4 +218,23 @@
   </details>
 </div>
 
+<!-- Storage Mode & 1-Click Backup -->
+<div class="admin-card" style="border-left: 4px solid #059669;">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+    <h2 style="margin:0;padding:0;border:none;">💾 Sao lưu Dữ liệu &amp; Trạng thái Lưu trữ</h2>
+    <span class="status-badge <%= isCloud ? 'approved' : 'pending' %>">
+      <%= isCloud ? '☁️ Đang chạy trên Turso Cloud 24/7' : '💻 Đang chạy SQLite Nội bộ' %>
+    </span>
+  </div>
+  <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:14px;">
+    Tải bản sao lưu toàn bộ bài viết, chuyên mục, bình luận, hỏi đáp và tài liệu về máy tính để lưu trữ dự phòng bất cứ lúc nào.
+  </p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;">
+    <a href="/admin/backup/json" class="btn btn-primary">⬇️ Tải bản sao lưu JSON (Toàn bộ nội dung)</a>
+    <% if (!isCloud) { %>
+      <a href="/admin/backup/sqlite" class="btn btn-success">🗄️ Tải file SQLite (blog.db)</a>
+    <% } %>
+  </div>
+</div>
+
 <%- include('partials/layout-bottom') %>

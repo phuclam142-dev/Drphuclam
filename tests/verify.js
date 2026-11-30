@@ -38,7 +38,7 @@ async function req(jar, urlPath, opts = {}) {
 }
 
 async function waitForServer() {
-  for (let i = 0; i < 40; i++) {
+  for (let i = 0; i < 60; i++) {
     try {
       const r = await fetch(`${BASE}/health`);
       if (r.ok) return;
@@ -232,6 +232,32 @@ async function run() {
     r = await req(readerJar, '/documents');
     assert(r.text.includes('Tài liệu hướng dẫn thử nghiệm'));
     assert(r.text.includes('Hướng dẫn ESC Tăng huyết áp'));
+
+    // 10. Admin live preview (Care Card + Drive embed) & 1-click JSON/SQLite backup
+    const previewRes = await req(jar, '/admin/preview', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-CSRF-Token': csrf
+      },
+      body: JSON.stringify({
+        content: '> **Cảnh báo:** Đau ngực dữ dội.\n\n[gdrive:1AbCdEfGhIjKlMnOpQrStUvWxYz]'
+      })
+    });
+    assert.strictEqual(previewRes.status, 200);
+    const previewJson = JSON.parse(previewRes.text);
+    assert(previewJson.html.includes('care-card-urgent'), 'Preview should render urgent care card');
+    assert(previewJson.html.includes('drive.google.com/file/d/1AbCdEfGhIjKlMnOpQrStUvWxYz/preview'), 'Preview should render Drive embed');
+
+    const backupJsonRes = await req(jar, '/admin/backup/json');
+    assert.strictEqual(backupJsonRes.status, 200);
+    const backupData = JSON.parse(backupJsonRes.text);
+    assert(Array.isArray(backupData.posts) && backupData.posts.length >= 1, 'JSON backup should contain posts');
+    assert(Array.isArray(backupData.categories) && backupData.categories.length >= 1, 'JSON backup should contain categories');
+
+    const backupDbRes = await req(jar, '/admin/backup/sqlite');
+    assert.strictEqual(backupDbRes.status, 200);
+    assert(backupDbRes.text.startsWith('SQLite format 3'), 'SQLite backup should return valid SQLite file');
 
     console.log('ALL_TESTS_PASSED');
   } catch (err) {

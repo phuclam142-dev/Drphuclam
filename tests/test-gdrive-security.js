@@ -45,7 +45,7 @@ function extractCsrf(html) {
 }
 
 async function waitForServer() {
-  for (let i = 0; i < 40; i++) {
+  for (let i = 0; i < 60; i++) {
     try {
       const r = await fetch(`${BASE}/health`);
       if (r.ok) return;

@@ -58,7 +58,10 @@ d:\web app\
   - **Bước còn lại nếu bác sĩ yêu cầu làm tiếp Cách 2:** Hướng dẫn hoặc hỗ trợ bác sĩ đẩy repo lên GitHub cá nhân, tạo database miễn phí trên `turso.tech`, rồi gắn `TURSO_DATABASE_URL` + `TURSO_AUTH_TOKEN` vào Render Blueprint (`render.yaml`).
 - **Lệnh kiểm tra sau khi sửa code:**
   - `cmd /c "npm test"` (chạy `tests/verify.js`, `tests/test-turso.js`, và `tests/test-gdrive-security.js`).
-- **Tính năng bảo mật & Google Drive mới bổ sung:**
+- **Tính năng bảo mật, Google Drive & Cloud mới bổ sung:**
+  - `db/loadEnv.js`: Tự động nạp `.env` (zero-dependency) khi chạy `server.js` hoặc `scripts/sync-to-turso.js`.
+  - `services/markdownRenderer.js`: Bộ render Markdown dùng chung cho cả bài viết công khai và Xem trước trong Admin (Care Cards, Mục lục, Google Drive embed, chống XSS).
+  - `scripts/sync-to-turso.js`: Đồng bộ đầy đủ `users`, `categories`, `posts`, `comments`, `documents`, `questions`, `settings`, và `media_files` (kể cả file trong `public/uploads/*`) lên Turso Cloud.
   - `middleware/security.js`: CSRF token, khóa IP đăng nhập sai 5 lần/15 phút, rate-limit + honeypot chống spam, sanitize Markdown/HTML & lọc đuôi file upload.
   - `services/googleDrive.js`: Hỗ trợ kép (nhúng/xem trực tiếp link Google Drive/Docs/Slides và OAuth2 upload trực tiếp quyền hẹp `drive.file`).
-  - Cầu dao kiểm soát nhanh (`site_maintenance_mode`, `allow_comments`, `allow_questions`), nút Chia sẻ Facebook/Zalo + Open Graph đầy đủ + `/sitemap.xml` & `/robots.txt`.
+  - Cầu dao kiểm soát nhanh (`site_maintenance_mode`, `allow_comments`, `allow_questions`, `allow_social_sharing`), sao lưu 1 chạm `/admin/backup/json` & `/admin/backup/sqlite`, `deploy-cloud.bat`, Open Graph đầy đủ + `/sitemap.xml` & `/robots.txt`.
