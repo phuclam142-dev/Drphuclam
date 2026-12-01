@@ -18,6 +18,7 @@
             <% } %>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-sm" onclick="toggleReadingWide(this)">📖 Đọc toàn màn hình</button>
             <a href="/documents" class="btn btn-outline btn-sm">← Kho tài liệu</a>
             <a href="/documents/<%= doc.id %>/download?direct=1" target="_blank" rel="noopener" class="btn btn-primary btn-sm">⬇ Tải xuống</a>
           </div>
@@ -30,5 +31,16 @@
     </main>
   </div>
 </div>
+
+<script>
+function toggleReadingWide(btn) {
+  const grid = document.querySelector('.portal-grid');
+  if (!grid) return;
+  const isWide = grid.classList.toggle('reading-wide');
+  if (btn) {
+    btn.textContent = isWide ? '◧ Hiện thanh bên' : '📖 Đọc toàn màn hình';
+  }
+}
+</script>
 
 <%- include('../partials/footer') %>

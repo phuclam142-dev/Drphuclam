@@ -49,6 +49,7 @@
             <button type="button" class="font-btn" onclick="setFontSize(13.5, this)">A-</button>
             <button type="button" class="font-btn active" onclick="setFontSize(15, this)">A</button>
             <button type="button" class="font-btn" onclick="setFontSize(17.5, this)">A+</button>
+            <button type="button" class="font-btn" onclick="toggleReadingWide(this)" title="Mở rộng toàn màn hình để đọc sách / bài viết">📖 Đọc rộng</button>
             <button type="button" class="font-btn" onclick="window.print()" title="In hoặc lưu PDF bài viết">In bài</button>
           </div>
         </div>
@@ -218,6 +219,16 @@
 </div>
 
 <script>
+function toggleReadingWide(btn) {
+  const grid = document.querySelector('.portal-grid');
+  if (!grid) return;
+  const isWide = grid.classList.toggle('reading-wide');
+  if (btn) {
+    btn.classList.toggle('active', isWide);
+    btn.textContent = isWide ? '◧ Hiện thanh bên' : '📖 Đọc rộng';
+  }
+}
+
 function setFontSize(px, btn) {
   const body = document.getElementById('articleBody');
   if (body) body.style.fontSize = px + 'px';
