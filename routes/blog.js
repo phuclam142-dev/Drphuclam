@@ -85,7 +85,8 @@ router.get('/sitemap.xml', asyncHandler(async (req, res) => {
     { loc: `${baseUrl}/`, priority: '1.0' },
     { loc: `${baseUrl}/gioi-thieu`, priority: '0.8' },
     { loc: `${baseUrl}/hoi-dap`, priority: '0.8' },
-    { loc: `${baseUrl}/documents`, priority: '0.8' }
+    { loc: `${baseUrl}/documents`, priority: '0.8' },
+    { loc: `${baseUrl}/acls-trainer`, priority: '0.8' }
   ];
   cats.forEach(c => urls.push({ loc: `${baseUrl}/category/${c.slug}`, priority: '0.7' }));
   posts.forEach(p => urls.push({
@@ -365,6 +366,14 @@ router.get('/documents/:id/download', asyncHandler(async (req, res) => {
 
   res.status(404).send('File not found');
 }));
+
+// Standalone interactive ACLS trainer page
+router.get('/acls-trainer', (req, res) => {
+  res.render('blog/acls-trainer', {
+    title: 'Thực hành ACLS 2025–2026',
+    metaDescription: 'Phần mềm tương tác học cốt lõi ACLS 2025–2026, thực chiến 12 ca lâm sàng và sổ tay tự suy ngẫm.'
+  });
+});
 
 // Search
 router.get('/search', asyncHandler(async (req, res) => {
