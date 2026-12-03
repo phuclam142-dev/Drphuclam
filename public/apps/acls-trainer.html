@@ -1,0 +1,1884 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACLS Mastery & Clinical Trainer (2025–2026)</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --primary: #0f4c81;
+      --primary-light: #e0f2fe;
+      --accent: #0284c7;
+      --danger: #dc2626;
+      --danger-bg: #fef2f2;
+      --success: #15803d;
+      --success-bg: #f0fdf4;
+      --warning: #b45309;
+      --warning-bg: #fffbeb;
+      --monitor-bg: #0b1320;
+      --monitor-text: #e2e8f0;
+      --radius: 12px;
+      --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0b3960 0%, #0f4c81 60%, #0369a1 100%);
+      color: #fff;
+      padding: 20px 16px 14px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 20px rgba(11, 57, 96, 0.25);
+    }
+    .header-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.35rem;
+      letter-spacing: -0.01em;
+    }
+    .subtitle {
+      margin: 4px 0 0;
+      font-size: 0.88rem;
+      color: #bae6fd;
+    }
+    .progress-pill {
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    .nav-tabs {
+      display: flex;
+      gap: 8px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      background: rgba(255,255,255,0.12);
+      color: #e0f2fe;
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 9px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: all 0.18s ease;
+    }
+    .tab-btn:hover { background: rgba(255,255,255,0.22); color: #fff; }
+    .tab-btn.active {
+      background: #ffffff;
+      color: var(--primary);
+      border-color: #ffffff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    main {
+      max-width: 1180px;
+      margin: 22px auto 60px;
+      padding: 0 16px;
+    }
+    .tab-panel { display: none; animation: fadeIn 0.2s ease; }
+    .tab-panel.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.18rem;
+      color: var(--primary);
+      border-bottom: 2px solid var(--primary-light);
+      padding-bottom: 8px;
+    }
+    .card h3 {
+      margin: 14px 0 8px;
+      font-size: 1rem;
+      color: #1e293b;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+    .kpi-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .kpi-box.danger { border-left-color: var(--danger); background: var(--danger-bg); }
+    .kpi-box.success { border-left-color: var(--success); background: var(--success-bg); }
+    .kpi-box.warning { border-left-color: var(--warning); background: var(--warning-bg); }
+    .kpi-title { font-weight: 700; font-size: 0.92rem; margin-bottom: 4px; color: #0f172a; }
+    .kpi-val { font-size: 1.05rem; font-weight: 700; color: var(--primary); }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 9px 11px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #eff6ff;
+      color: var(--primary);
+      font-weight: 700;
+    }
+    tr:nth-child(even) td { background: #f8fafc; }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .badge-blue { background: #e0f2fe; color: #0369a1; }
+    .badge-red { background: #fee2e2; color: #b91c1c; }
+    .badge-green { background: #dcfce7; color: #15803d; }
+    .badge-amber { background: #fef3c7; color: #b45309; }
+
+    /* Flip / Toggle Cards for 5H-5T */
+    .ht-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+    }
+    .ht-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      background: var(--surface-alt);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .ht-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .ht-card.open { background: #eff6ff; border-color: var(--primary); }
+    .ht-head { font-weight: 700; color: var(--primary); display: flex; justify-content: space-between; align-items: center; }
+    .ht-body { display: none; margin-top: 8px; font-size: 0.86rem; color: #334155; border-top: 1px dashed #cbd5e1; padding-top: 8px; }
+    .ht-card.open .ht-body { display: block; }
+
+    /* Case Simulator */
+    .case-layout {
+      display: grid;
+      grid-template-columns: 290px 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+    @media (max-width: 860px) {
+      .case-layout { grid-template-columns: 1fr; }
+    }
+    .case-sidebar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      box-shadow: var(--shadow);
+      max-height: 82vh;
+      overflow-y: auto;
+    }
+    .case-item {
+      width: 100%;
+      text-align: left;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      transition: all 0.15s ease;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .case-item:hover { border-color: var(--accent); }
+    .case-item.active { background: #e0f2fe; border-color: var(--primary); font-weight: 700; }
+    .case-item.done { border-left: 4px solid var(--success); }
+
+    .monitor {
+      background: var(--monitor-bg);
+      color: var(--monitor-text);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      border: 2px solid #1e293b;
+    }
+    .monitor-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 10px;
+    }
+    .mon-cell { background: rgba(255,255,255,0.05); padding: 8px 10px; border-radius: 6px; }
+    .mon-label { font-size: 0.72rem; color: #94a3b8; text-transform: uppercase; }
+    .mon-val { font-size: 1.05rem; font-weight: 700; margin-top: 2px; }
+    .mon-hr { color: #4ade80; }
+    .mon-bp { color: #38bdf8; }
+    .mon-spo2 { color: #facc15; }
+    .mon-etco2 { color: #c084fc; }
+    .mon-rhythm { color: #f87171; grid-column: 1 / -1; }
+
+    .step-pills {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .step-pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: #e2e8f0;
+      color: #475569;
+    }
+    .step-pill.current { background: var(--primary); color: #fff; }
+    .step-pill.correct { background: var(--success); color: #fff; }
+    .step-pill.wrong { background: var(--danger); color: #fff; }
+
+    .scenario-box {
+      background: #f8fafc;
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 6px;
+      margin-bottom: 14px;
+      font-size: 0.96rem;
+    }
+    .question-text {
+      font-weight: 700;
+      font-size: 1.02rem;
+      margin-bottom: 12px;
+      color: #0f172a;
+    }
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .opt-btn {
+      text-align: left;
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      cursor: pointer;
+      font-size: 0.94rem;
+      line-height: 1.45;
+      transition: all 0.15s ease;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .opt-btn:hover:not(:disabled) { border-color: var(--accent); background: #f0f9ff; }
+    .opt-btn:disabled { cursor: default; }
+    .opt-btn.correct { background: var(--success-bg); border-color: var(--success); color: #14532d; font-weight: 600; }
+    .opt-btn.wrong { background: var(--danger-bg); border-color: var(--danger); color: #7f1d1d; }
+    .opt-key {
+      font-weight: 800;
+      min-width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: #e2e8f0;
+      color: #0f172a;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.82rem;
+    }
+    .opt-btn.correct .opt-key { background: var(--success); color: #fff; }
+    .opt-btn.wrong .opt-key { background: var(--danger); color: #fff; }
+
+    .feedback-box {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      display: none;
+    }
+    .feedback-box.show { display: block; }
+    .feedback-box.is-correct { background: var(--success-bg); border-color: #86efac; }
+    .feedback-box.is-wrong { background: var(--danger-bg); border-color: #fca5a5; }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn:hover { background: #0b3960; }
+    .btn-secondary {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+    .btn-secondary:hover { background: #cbd5e1; }
+    .btn-outline {
+      background: #fff;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+    }
+    .btn-outline:hover { background: #eff6ff; }
+
+    /* Reflection Part 3 */
+    textarea {
+      width: 100%;
+      min-height: 95px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      resize: vertical;
+      margin-top: 6px;
+    }
+    textarea:focus { outline: 2px solid var(--accent); border-color: transparent; }
+    .star-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--border);
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .stars { display: flex; gap: 4px; }
+    .star-btn {
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 4px 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+    .star-btn.active { background: #fef3c7; border-color: #f59e0b; color: #b45309; font-weight: 700; }
+
+    @media print {
+      header, .case-sidebar, .btn-row, .no-print { display: none !important; }
+      .tab-panel { display: block !important; }
+      body { background: #fff; }
+      .card { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-top">
+        <div>
+          <h1>ACLS Mastery &amp; Clinical Trainer (2025–2026)</h1>
+          <p class="subtitle">ILCOR CoSTR 2025 · AHA 2025 · ERC 2025 · Singapore ACLS 2026</p>
+        </div>
+        <div class="progress-pill">
+          <span id="hdr-cases">Ca hoàn thành: 0/12</span>
+          <span>|</span>
+          <span id="hdr-score">Điểm: 0/0</span>
+        </div>
+      </div>
+      <nav class="nav-tabs">
+        <button class="tab-btn active" data-tab="part1">Phần 1: Cốt lõi ACLS</button>
+        <button class="tab-btn" data-tab="part2">Phần 2: 12 Ca Lâm sàng Thực chiến</button>
+        <button class="tab-btn" data-tab="part3">Phần 3: Tự suy ngẫm &amp; Đúc kết</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== PHẦN 1: CỐT LÕI ACLS ==================== -->
+    <section id="part1" class="tab-panel active">
+      <div class="card">
+        <h2>1. Hai đích sinh lý sống còn &amp; Tư duy Thực chiến</h2>
+        <div class="grid-2">
+          <div class="kpi-box danger">
+            <div class="kpi-title">Đích 1: Áp lực tưới máu mạch vành (CPP)</div>
+            <div class="kpi-val">CPP = AoDP − RAP</div>
+            <p style="margin:6px 0 0;font-size:0.88rem;">Cơ tim thiếu máu cạn ATP sẽ không đáp ứng cú sốc điện. Ép tim chất lượng cao liên tục là điều kiện tiên quyết để duy trì áp lực tâm trương động mạch chủ (AoDP) và giữ áp lực nhĩ phải (RAP) thấp.</p>
+          </div>
+          <div class="kpi-box success">
+            <div class="kpi-title">Đích 2: Tưới máu não &amp; Kết cục thần kinh</div>
+            <div class="kpi-val">CPC 1–2 hoặc mRS ≤ 2</div>
+            <p style="margin:6px 0 0;font-size:0.88rem;">Mục tiêu tối hậu không chỉ là có mạch (ROSC) mà là sống sót ra viện với chức năng thần kinh tốt. AHA 2025 hợp nhất thành <strong>1 Chuỗi sống còn 6 mắt xích</strong> (mở rộng dự phòng/RRT đến phục hồi dài hạn).</p>
+          </div>
+        </div>
+        <div class="grid-3" style="margin-top:14px;">
+          <div class="kpi-box">
+            <div class="kpi-title">Quy tắc #1: Bệnh nhân &gt; Monitor</div>
+            <p style="margin:4px 0 0;font-size:0.86rem;">Luôn kiểm tra mạch và sinh hiệu song song với ECG. Không điều trị nhiễu màn hình.</p>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-title">Quy tắc #2: Bò trước khi đi</div>
+            <p style="margin:4px 0 0;font-size:0.86rem;">BLS chất lượng cao quyết định thành bại của ACLS. Giao tiếp vòng kín + vai trò <strong>CPR Coach</strong>.</p>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-title">Quy tắc #3: Trật tự bệnh nhân có mạch</div>
+            <p style="margin:4px 0 0;font-size:0.86rem;">Xử trí theo thứ tự: <strong>Tần số (Rate) → Nhịp (Rhythm) → Huyết áp (BP / MAP)</strong>.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>2. Năm thông số Ép tim chất lượng cao &amp; Chiến lược Phá rung (CCF ≥ 60%)</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Thông số</th>
+              <th>Chuẩn AHA 2025 / ERC 2025</th>
+              <th>Chuẩn Singapore 2026 &amp; Ghi chú thực chiến</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Tần số ép tim</strong></td>
+              <td>100–120 lần/phút (30 nhịp ≈ 15–18 giây)</td>
+              <td>Giống nhau. Đổi người ép mỗi 2 phút trong cửa sổ kiểm tra nhịp.</td>
+            </tr>
+            <tr>
+              <td><strong>Độ sâu ép tim</strong></td>
+              <td>5–6 cm (2–2,4 inch)</td>
+              <td>4–6 cm (phù hợp thể trạng châu Á). Tránh ép nông hoặc quá sâu &gt; 6 cm.</td>
+            </tr>
+            <tr>
+              <td><strong>Độ nảy &amp; Gián đoạn</strong></td>
+              <td>Nảy hoàn toàn (Full recoil); ngưng ≤ 10 giây</td>
+              <td>Mục tiêu thực chiến ≤ 5 giây; giữ Phân suất ép tim (CCF) ≥ 60% (PRIMED).</td>
+            </tr>
+            <tr>
+              <td><strong>Thông khí</strong></td>
+              <td>30:2 (chưa có ETT/SGA); 10 nhịp/phút (đã đặt)</td>
+              <td>Không ấn sụn nhẫn. Tránh tăng thông khí. Máy thở: VCV, Vt 6–7 mL/kg IBW, 10–12/phút, FiO₂ 100%, PEEP 0–5, tắt trigger.</td>
+            </tr>
+            <tr>
+              <td><strong>Phá rung điện</strong></td>
+              <td>1 cú sốc (Single-shock): 2 pha 120–200 J; 1 pha 360 J</td>
+              <td>Singapore: khởi đầu ≥ 150 J tăng dần. Không cởi áo ngực/trang sức (tránh tiếp xúc kim loại trực tiếp).</td>
+            </tr>
+            <tr>
+              <td><strong>4 mẹo giữ ngưng &lt; 5–10s</strong></td>
+              <td colspan="2">1) Nạp điện trước 15 giây (Pre-charging); 2) Tay lơ lửng sẵn (Hovering); 3) Chế độ thủ công (Manual mode) khi đọc được ECG; 4) Đổi người ép ngay trong cửa sổ 2 phút.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>3. Lưu đồ 2 nhánh Ngừng tim, Đường truyền &amp; EtCO₂</h2>
+        <div class="grid-2">
+          <div class="kpi-box danger">
+            <div class="kpi-title">Nhánh Sốc được: VF / pVT</div>
+            <ul style="margin:6px 0 0;padding-left:18px;font-size:0.88rem;">
+              <li><strong>Sốc ngay 1 lần</strong> → ép tim lại ngay 2 phút.</li>
+              <li><strong>Adrenaline 1 mg IV/IO</strong> (pha 1:10.000): tiêm <strong>sau sốc thứ 2</strong>, lặp mỗi 3–5 phút (khớp mỗi 2 chu kỳ CPR).</li>
+              <li><strong>Sau sốc thứ 3 (kháng trị):</strong> Amiodarone 300 mg IV/IO (liều 2: 150 mg) HOẶC Lidocaine 1–1,5 mg/kg (liều 2: 0,5–0,75 mg/kg, tối đa 3 mg/kg).</li>
+              <li><strong>Kháng trị ≥ 3 sốc:</strong> Cân nhắc đổi vị trí bản cực trước–sau (vector change). DSED chưa khuyến cáo thường quy (DOSE-VF).</li>
+            </ul>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-title">Nhánh Không sốc được: PEA / Asystole</div>
+            <ul style="margin:6px 0 0;padding-left:18px;font-size:0.88rem;">
+              <li><strong>Không sốc điện.</strong> Ép tim liên tục 2 phút/chu kỳ.</li>
+              <li><strong>Adrenaline 1 mg IV/IO càng sớm càng tốt</strong> (PARAMEDIC-2), lặp mỗi 3–5 phút.</li>
+              <li><strong>Đường truyền (IVIO &amp; PARAMEDIC-3, NEJM 2025):</strong> Ưu tiên IV ngoại biên cỡ lớn; chuyển IO (xương cánh tay gần, chày gần, đùi xa) nếu thất bại sau 2 lần IV. Tráng 20 mL NaCl 0,9%.</li>
+              <li><strong>EtCO₂:</strong> Phấn đấu &gt; 10 mmHg khi CPR; tăng vọt &gt; 35–40 mmHg báo hiệu ROSC sớm. Vô tâm thu &gt; 20 phút không nguyên nhân đảo ngược: cân nhắc ngừng hồi sức (trừ hạ thân nhiệt, đuối nước, ngộ độc, eCPR).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>4. Thẻ tương tác Tầm soát 5H – 5T (Bấm từng thẻ để xem xử trí)</h2>
+        <div class="ht-grid" id="ht-grid"></div>
+      </div>
+
+      <div class="card">
+        <h2>5. Năm đích Post-ROSC &amp; Quy tắc CASH cho Rối loạn nhịp có mạch</h2>
+        <div class="kpi-box success" style="margin-bottom:14px;">
+          <div class="kpi-title">5 Đích vàng sau ROSC</div>
+          <p style="margin:4px 0 0;font-size:0.88rem;">
+            <strong>1. Hô hấp:</strong> Chuẩn độ FiO₂ giữ SpO₂ 94–98% (90–98% AHA 2025), tránh thừa oxy; PaCO₂/EtCO₂ 35–45 mmHg.
+            <strong>2. Huyết động:</strong> MAP ≥ 65 mmHg (dịch 1–2 L + Norepinephrine/Epinephrine).
+            <strong>3. Mạch vành:</strong> ECG 12 chuyển đạo ngay; PCI cấp cứu nếu STEMI/sốc tim.
+            <strong>4. Thân nhiệt &amp; Não:</strong> 32–37,5°C tối thiểu 36 giờ (TTM2), nâng đầu 30°, EEG sớm, không truyền dịch lạnh ngoại viện.
+            <strong>5. Tiên lượng &amp; Hiến tạng:</strong> Đánh giá đa mô thức tối thiểu sau 72 giờ; xem xét hiến tạng nếu tiến triển chết não.
+          </p>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Rối loạn nhịp (Có mạch)</th>
+              <th>KHÔNG ỔN ĐỊNH (Có dấu hiệu CASH*)</th>
+              <th>ỔN ĐỊNH (Không có CASH)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>SVT</strong> (Hẹp đều)</td>
+              <td><strong>AHA 2025:</strong> Sốc đồng bộ 50–100 J.<br><strong>Singapore 2026:</strong> Thử Adenosine 6→12→18 mg nếu sẵn IV; thất bại sốc 50 J.</td>
+              <td>1) <strong>Modified Valsalva</strong> (REVERT: 43% vs 17%).<br>2) <strong>Adenosine</strong> 6 → 12 → 18 mg IV nhanh + tráng 20 mL NaCl 0,9%.<br>3) Verapamil / Diltiazem IV.</td>
+            </tr>
+            <tr>
+              <td><strong>AF / AFL</strong> (Đáp ứng thất nhanh)</td>
+              <td>Loại trừ nguyên nhân thứ phát. Nếu là nguyên nhân chính → Sốc đồng bộ: <strong>AF 200 J</strong>; <strong>AFL 100 J (Singapore) / 200 J (AHA)</strong>.</td>
+              <td>Kiểm soát tần số: Diltiazem / Chẹn beta (tránh khi WPW hoặc suy tim EF giảm → Amiodarone 300 mg/60 phút). Nếu &gt; 48 giờ: trì hoãn chuyển nhịp đến khi loại trừ huyết khối/kháng đông đủ.</td>
+            </tr>
+            <tr>
+              <td><strong>WCT / VT</strong> (Rộng)</td>
+              <td><strong>VT đơn hình:</strong> Sốc đồng bộ 100 J.<br><strong>VT đa hình / Xoắn đỉnh:</strong> <strong>TẮT nút Sync → Phá rung không đồng bộ</strong> + MgSO₄ 1–2 g IV.</td>
+              <td><strong>Amiodarone</strong> 150 mg/10–15 phút hoặc <strong>Lidocaine</strong> 1–1,5 mg/kg (hoặc Procainamide). Nếu QTc kéo dài (&gt; 440 ms nam / &gt; 460 ms nữ): tránh Amiodarone, dùng MgSO₄ + Lidocaine.</td>
+            </tr>
+            <tr>
+              <td><strong>Nhịp chậm</strong> (&lt; 50/phút)</td>
+              <td><strong>Atropine:</strong> AHA 1,0 mg/liều; Singapore 0,6 mg/liều (tối đa 3 mg). Thất bại hoặc Mobitz II / độ III QRS rộng → <strong>TCP 60/phút</strong>, Dopamine 5–20 mcg/kg/phút, Adrenaline 2–10 mcg/phút.</td>
+              <td>Theo dõi sát. Riêng <strong>Mobitz II hoặc Block độ III</strong>: dán sẵn bản cực TCP ở chế độ chờ (standby). Lưu ý Atropine có thể gây nhịp chậm nghịch lý ở bệnh nhân ghép tim.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="font-size:0.82rem;color:var(--muted);margin:6px 0 0;">*CASH: <strong>C</strong>hest pain (đau ngực thiếu máu), <strong>A</strong>ltered mental status (rối loạn tri giác), <strong>S</strong>OB/Acute heart failure (khó thở/phù phổi cấp), <strong>H</strong>ypotension/Shock (tụt huyết áp &lt; 90/60 mmHg hoặc sốc).</p>
+      </div>
+    </section>
+
+    <!-- ==================== PHẦN 2: 12 CA LÂM SÀNG ==================== -->
+    <section id="part2" class="tab-panel">
+      <div class="case-layout">
+        <aside class="case-sidebar">
+          <div style="font-weight:700;color:var(--primary);margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;">
+            <span>Danh sách 12 Ca lâm sàng</span>
+            <button class="btn btn-secondary" style="padding:4px 8px;font-size:0.75rem;" onclick="resetAllProgress()">Làm lại tất cả</button>
+          </div>
+          <div id="case-list"></div>
+        </aside>
+
+        <div class="card" style="margin-bottom:0;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+            <div>
+              <span class="badge badge-blue" id="case-category">Chủ đề</span>
+              <h2 id="case-title" style="border:none;padding:0;margin:6px 0 0;">Đang tải...</h2>
+            </div>
+            <button class="btn btn-outline" style="padding:6px 12px;font-size:0.82rem;" onclick="restartCurrentCase()">Làm lại ca này</button>
+          </div>
+
+          <div class="step-pills" id="step-pills"></div>
+
+          <div class="monitor">
+            <div class="monitor-grid">
+              <div class="mon-cell">
+                <div class="mon-label">HR (lần/phút)</div>
+                <div class="mon-val mon-hr" id="mon-hr">--</div>
+              </div>
+              <div class="mon-cell">
+                <div class="mon-label">BP / MAP</div>
+                <div class="mon-val mon-bp" id="mon-bp">--</div>
+              </div>
+              <div class="mon-cell">
+                <div class="mon-label">SpO₂ (%)</div>
+                <div class="mon-val mon-spo2" id="mon-spo2">--</div>
+              </div>
+              <div class="mon-cell">
+                <div class="mon-label">EtCO₂ (mmHg)</div>
+                <div class="mon-val mon-etco2" id="mon-etco2">--</div>
+              </div>
+              <div class="mon-cell mon-rhythm">
+                <div class="mon-label">Nhịp ECG / Ghi nhận hiện trường</div>
+                <div class="mon-val" id="mon-rhythm">--</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="scenario-box" id="scenario-text"></div>
+          <div class="question-text" id="question-text"></div>
+          <div class="options-list" id="options-list"></div>
+
+          <div class="feedback-box" id="feedback-box">
+            <div id="feedback-title" style="font-weight:700;margin-bottom:6px;"></div>
+            <div id="feedback-detail" style="font-size:0.92rem;"></div>
+            <div class="btn-row">
+              <button class="btn" id="next-step-btn" onclick="nextStep()">Bước tiếp theo →</button>
+              <button class="btn btn-outline" onclick="sendLessonToReflection()">+ Lưu bài học vào Phần 3 (Tự suy ngẫm)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PHẦN 3: TỰ SUY NGẪM ==================== -->
+    <section id="part3" class="tab-panel">
+      <div class="card">
+        <h2>1. Tổng kết Năng lực Thực chiến từ Phần 2</h2>
+        <div class="grid-3" id="reflection-stats"></div>
+        <div style="margin-top:14px;">
+          <h3>Các điểm từng chọn nhầm cần ôn lại</h3>
+          <div id="mistake-review" style="font-size:0.9rem;color:var(--muted);">Chưa có lỗi nào được ghi nhận — hãy hoàn thành các ca ở Phần 2.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>2. Sổ tay Tự suy ngẫm Lâm sàng (Tự động lưu trên trình duyệt)</h2>
+        <div style="margin-bottom:14px;">
+          <label for="ref-mindset"><strong>1. Thay đổi tư duy cốt lõi lớn nhất của bạn sau khi học ACLS 2025–2026 là gì?</strong> (Ví dụ: CPP trước thuốc/ống, CCF ≥ 60%, IV trước IO, MAP ≥ 65 mmHg thay cho SBP...)</label>
+          <textarea id="ref-mindset" placeholder="Viết suy ngẫm của bạn tại đây..."></textarea>
+        </div>
+        <div style="margin-bottom:14px;">
+          <label for="ref-pitfalls"><strong>2. Bẫy lâm sàng nào bạn dễ mắc nhất khi trực cấp cứu?</strong> (Ví dụ: ngưng ép tim quá 10 giây, bóp bóng quá nhanh, quên tắt Sync khi xoắn đỉnh, nhầm liều Atropine/Amiodarone...)</label>
+          <textarea id="ref-pitfalls" placeholder="Ghi lại các lỗi dễ gặp và cách bạn tự nhắc bản thân..."></textarea>
+        </div>
+        <div style="margin-bottom:14px;">
+          <label for="ref-team"><strong>3. Kế hoạch hành động khi bạn làm Trưởng nhóm (Team Leader) hoặc CPR Coach trong ca trực tới:</strong></label>
+          <textarea id="ref-team" placeholder="Cách bạn phân công 6 vị trí, giao tiếp vòng kín và kiểm soát khoảng ngưng..."></textarea>
+        </div>
+        <div style="margin-bottom:14px;">
+          <label for="ref-local"><strong>4. Đối chiếu thực tế tại khoa/bệnh viện của bạn:</strong> (Ống Adrenaline/Atropine hiện có, máy phá rung 1 pha hay 2 pha, có sẵn bộ IO, máy thán đồ EtCO₂, quy trình báo động PCI/eCPR hay mổ lấy thai tại giường không?)</label>
+          <textarea id="ref-local" placeholder="Ghi chú thực tế trang thiết bị và quy trình tại đơn vị công tác..."></textarea>
+        </div>
+        <div>
+          <label for="ref-notes"><strong>5. Ghi chú tự do &amp; Các bài học đã lưu từ 12 ca lâm sàng:</strong></label>
+          <textarea id="ref-notes" style="min-height:130px;" placeholder="Các điểm nhấn cá nhân hoặc bài học được gửi từ Phần 2 sẽ tự động thêm vào đây..."></textarea>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>3. Tự đánh giá Mức độ Tự tin (1–5 sao)</h2>
+        <div id="confidence-list"></div>
+        <div class="btn-row no-print" style="margin-top:16px;">
+          <button class="btn" onclick="copyReflectionMarkdown()">Sao chép toàn bộ ghi chú</button>
+          <button class="btn btn-outline" onclick="downloadReflectionMarkdown()">Tải file ghi chú (.md)</button>
+          <button class="btn btn-secondary" onclick="window.print()">In / Xuất PDF</button>
+        </div>
+        <div id="export-status" style="margin-top:8px;font-size:0.86rem;color:var(--success);font-weight:600;"></div>
+      </div>
+    </section>
+  </main>
+  <script>
+    // ==================== DATA: 5H - 5T ====================
+    const HT_DATA = [
+      { code: "H1", name: "Hypoxia (Thiếu oxy)", hint: "Tắc nghẽn đường thở, tím tái, SpO₂ tụt trước ngừng tim.", action: "Khai thông đường thở, oxy 100%, kiểm tra vị trí ETT (quy tắc DOPE)." },
+      { code: "H2", name: "Hypovolemia (Giảm thể tích)", hint: "Chấn thương, XHTH, vỡ phình ĐMC; POCUS thấy buồng thất xẹp, IVC xẹp.", action: "Truyền nhanh dịch tinh thể 1–2 L, cầm máu, truyền máu khối lượng lớn nếu xuất huyết." },
+      { code: "H3", name: "Hydrogen ion (Toan chuyển hóa)", hint: "DKA, suy thận, ngừng tim kéo dài; KMĐM pH < 7,35.", action: "Tối ưu thông khí & tưới máu; NaHCO₃ 1 mEq/kg IV không dùng thường quy (cân nhắc khi toan nặng sẵn có, tăng K⁺ nặng hoặc TCA)." },
+      { code: "H4", name: "Hyper/Hypokalemia (Rối loạn Kali)", hint: "Suy thận/lọc máu (tăng K⁺ > 6,5 mmol/L); nôn/tiêu chảy/lợi tiểu (hạ K⁺).", action: "Tăng K⁺: CaCl₂ 10% 10 mL (1 g) IV, NaHCO₃ 50 mEq, Glucose 25 g + Insulin 10 UI. Hạ K⁺: bù Kali + Magie." },
+      { code: "H5", name: "Hypothermia (Hạ thân nhiệt)", hint: "Ngâm nước lạnh, phơi nhiễm môi trường; thân nhiệt lõi < 30°C.", action: "Làm ấm lõi tích cực (dịch ấm, rửa khoang, ECMO); tạm hoãn thuốc chống loạn nhịp khi < 30°C." },
+      { code: "T1", name: "Tension pneumothorax (TKMP áp lực)", hint: "Mất rì rào phế nang 1 bên, tĩnh mạch cổ nổi, khí quản lệch; POCUS mất lung sliding.", action: "Chọc kim giải áp khoang liên sườn 2 đường trung đòn hoặc liên sườn 4–5 đường nách giữa/trước → dẫn lưu màng phổi." },
+      { code: "T2", name: "Tamponade (Chèn ép tim cấp)", hint: "Chấn thương ngực, sau mổ tim, vỡ tim; POCUS thấy dịch màng tim đè xẹp thất phải.", action: "Chọc hút dịch màng tim cấp cứu dưới hướng dẫn siêu âm hoặc mở ngực cấp cứu." },
+      { code: "T3", name: "Toxins (Ngộ độc cấp)", hint: "Bệnh sử dùng thuốc, đồng tử co/giãn, QRS giãn rộng.", action: "Thuốc giải độc đặc hiệu (Naloxone, ILE 20%, HIE, NaHCO₃, Glucagon, Digoxin-Fab, Hydroxocobalamin) song song ACLS." },
+      { code: "T4", name: "Thrombosis – Pulmonary (PE)", hint: "Yếu tố nguy cơ huyết khối, khởi phát PEA; POCUS giãn thất phải (RV > LV, D-sign).", action: "Tiêu sợi huyết toàn thân (duy trì CPR ≥ 60–90 phút), cân nhắc eCPR / lấy huyết khối cơ học." },
+      { code: "T5", name: "Thrombosis – Coronary (ACS)", hint: "Đau ngực trước ngừng tim, VF/pVT; ECG sau ROSC có STEMI.", action: "Can thiệp mạch vành qua da (PCI) cấp cứu ngay sau ROSC hoặc dưới hỗ trợ eCPR." }
+    ];
+
+    // ==================== DATA: 12 CLINICAL CASES ====================
+    const CASES = [
+      {
+            "id": 1,
+            "domain": "Ngừng tim & BLS/AED",
+            "title": "Ca 1: Ngưng tim ngoại viện (OHCA) — Thở ngáp cá & Tối ưu CCF",
+            "steps": [
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "--",
+                              "rhythm": "Chưa gắn monitor — Bệnh nhân nằm bất động tại sảnh tòa nhà"
+                        },
+                        "scenario": "Một người đàn ông 58 tuổi đột ngột ngã quỵ tại sảnh. Bạn tiếp cận thấy hiện trường an toàn, lay gọi không đáp ứng. Quan sát lồng ngực trong 8 giây thấy thỉnh thoảng bệnh nhân hít vào hắt hơi rời rạc (thở ngáp cá) và không sờ thấy mạch cảnh.",
+                        "question": "Hành động xử trí đầu tiên chính xác nhất của bạn là gì?",
+                        "options": [
+                              "Xác định đây là ngừng tim (thở ngáp cá = ngừng thở), chỉ định cụ thể người gọi 115 + lấy AED và ép tim ngay.",
+                              "Đặt bệnh nhân nằm nghiêng an toàn, cho thở oxy và theo dõi thêm 1 phút vì bệnh nhân còn tự thở.",
+                              "Chờ mang máy AED đến dán bản cực phân tích nhịp xong mới bắt đầu ép tim.",
+                              "Tìm đường truyền tĩnh mạch ngoại biên trước khi ép tim để chuẩn bị tiêm Adrenaline."
+                        ],
+                        "correct": 0,
+                        "explanation": "Thở ngáp cá (agonal gasps) xuất hiện phổ biến trong những phút đầu ngừng tim và phải xử trí như ngừng thở. Cần kích hoạt 115, gọi lấy AED ngay và bắt đầu ép tim chất lượng cao không trì hoãn (≤ 10 giây kiểm tra)."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "--",
+                              "rhythm": "Đang ép tim bằng tay tại hiện trường"
+                        },
+                        "scenario": "Một người hỗ trợ đã mang máy AED tới. Bệnh nhân mặc áo sơ mi và bên trong có đeo dây chuyền kim loại. Bạn muốn dán bản cực ngay để phân tích nhịp.",
+                        "question": "Kỹ thuật dán bản cực và phối hợp ép tim nào chuẩn xác theo AHA 2025 & Singapore 2026?",
+                        "options": [
+                              "Dừng ép tim hoàn toàn trong 20 giây để tháo hết dây chuyền, cởi bỏ áo ngực rồi mới dán bản cực.",
+                              "Vẫn tiếp tục ép tim trong lúc bộc lộ ngực vừa đủ và dán bản cực vị trí trước–bên (tránh tiếp xúc trực tiếp kim loại).",
+                              "Dán 2 bản cực chồng lên nhau ở giữa xương ức để tăng dòng điện qua tim.",
+                              "Chỉ dùng máy ép tim cơ học thay thế ép tim bằng tay vì máy cơ học cho tỷ lệ sống sót vượt trội."
+                        ],
+                        "correct": 1,
+                        "explanation": "Dán bản cực tự dính vị trí trước–bên (dưới xương đòn phải và dưới hố nách trái đường nách giữa) ngay khi có máy mà không dừng ép tim. AHA 2025 nhấn mạnh không mất thời gian cởi áo ngực hay tháo trang sức, chỉ điều chỉnh tránh tiếp xúc kim loại trực tiếp. Máy ép cơ học không vượt trội ép tay chuẩn nên không dùng thường quy."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "14",
+                              "rhythm": "Rung thất (VF) trên màn hình"
+                        },
+                        "scenario": "Sau cú sốc đầu tiên và 2 phút ép tim (tần số 110 lần/phút, sâu 5,5 cm, nảy hoàn toàn), nhóm cấp cứu chuyên nghiệp đã có mặt với máy phá rung thủ công.",
+                        "question": "Thao tác nào giúp giữ khoảng ngưng ép tim quanh cú sốc (peri-shock pause) ≤ 5–10 giây và đạt CCF ≥ 60%?",
+                        "options": [
+                              "Sốc chồng 3 lần liên tiếp (stacked shocks) ở mức 200 J trước khi kiểm tra lại mạch.",
+                              "Dừng ép tim hoàn toàn trước khi bấm nút nạp điện máy phá rung để đảm bảo an toàn tuyệt đối.",
+                              "Nạp điện máy phá rung trước 15 giây khi chu kỳ 2 phút sắp kết thúc (trong lúc vẫn ép tim), người ép giữ tay lơ lửng sẵn.",
+                              "Chuyển sang chế độ phân tích tự động của AED dù bác sĩ đã đọc thành thạo ECG trên màn hình."
+                        ],
+                        "correct": 2,
+                        "explanation": "Nghiên cứu PRIMED chứng minh khoảng ngưng quanh sốc > 10 giây làm giảm ROSC và sống sót, còn CCF ≥ 60% tăng tiên lượng sống. 4 thao tác thực chiến gồm: Pre-charging trước 15 giây khi vẫn ép tim, tay lơ lửng (Hovering), dùng Manual mode khi thành thạo ECG, và đổi người ép mỗi 2 phút. Không sốc chồng 3 lần."
+                  }
+            ]
+      },
+      {
+            "id": 2,
+            "domain": "Ngừng tim & BLS/AED",
+            "title": "Ca 2: Rung thất kháng trị (Refractory VF) & Đường truyền IV/IO",
+            "steps": [
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "15",
+                              "rhythm": "Rung thất (VF) — Đã sốc lần 1"
+                        },
+                        "scenario": "Bệnh nhân nam 62 tuổi ngừng tim tại khoa Cấp cứu với nhịp ban đầu là Rung thất (VF). Nhóm đã sốc điện 1 lần (2 pha 150 J) và ép tim 2 phút. Kiểm tra nhịp lần 2 vẫn còn VF.",
+                        "question": "Xử trí tiếp theo đúng trình tự lưu đồ VF/pVT là gì?",
+                        "options": [
+                              "Tiêm ngay Amiodarone 300 mg IV trước khi sốc lần 2.",
+                              "Tiêm ngay Adrenaline 1 mg IV ngay từ phút đầu tiên trước cả cú sốc đầu tiên.",
+                              "Ngừng ép tim 30 giây để đặt nội khí quản trước rồi mới sốc lần 2.",
+                              "Sốc điện lần 2, ép tim lại ngay 2 phút và tiêm Adrenaline 1 mg IV/IO (pha 1:10.000) trong lúc ép tim."
+                        ],
+                        "correct": 3,
+                        "explanation": "Trong nhánh sốc được (VF/pVT), Adrenaline 1 mg IV/IO được tiêm sau cú sốc thứ 2 (lặp lại mỗi 3–5 phút), song song với chu kỳ ép tim 2 phút không gián đoạn."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "16",
+                              "rhythm": "VF dai dẳng sau sốc lần 2"
+                        },
+                        "scenario": "Điều dưỡng báo cáo đã cố gắng lấy ven ngoại biên 2 lần tại tĩnh mạch khuỷu tay và mu bàn tay nhưng đều thất bại do bệnh nhân trụy mạch nặng.",
+                        "question": "Theo cập nhật thử nghiệm IVIO và PARAMEDIC-3 (NEJM 2025), lựa chọn đường truyền tiếp theo hợp lý nhất là gì?",
+                        "options": [
+                              "Chuyển ngay sang đường truyền trong xương (IO) tại đầu trên xương cánh tay, xương chày gần hoặc đầu dưới xương đùi.",
+                              "Tiếp tục thử lấy tĩnh mạch ngoại biên thêm 4–5 lần nữa vì IO không có tác dụng.",
+                              "Dừng ép tim 2 phút để bác sĩ đặt catheter tĩnh mạch trung tâm (CVC) cảnh trong.",
+                              "Bơm trực tiếp Adrenaline qua ống nội khí quản với liều gấp đôi."
+                        ],
+                        "correct": 0,
+                        "explanation": "IVIO và PARAMEDIC-3 (NEJM 2025) cho thấy IO đầu tay không vượt trội IV, nên IV ngoại biên vẫn là lựa chọn số 1. Tuy nhiên nếu thất bại sau 2 lần lấy ven ngoại biên, chuyển ngay sang IO và tráng mỗi liều thuốc bằng 20 mL NaCl 0,9%. Không đặt CVC mới khi đang CPR."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "18",
+                              "rhythm": "VF kháng trị sau sốc lần 3"
+                        },
+                        "scenario": "Đã thiết lập IO thành công, tiêm Adrenaline 1 mg và tráng 20 mL NaCl 0,9%. Sau cú sốc thứ 3 và 2 phút ép tim, monitor vẫn là VF.",
+                        "question": "Thuốc chống loạn nhịp và chiến lược điện học nào được khuyến cáo ở thời điểm này?",
+                        "options": [
+                              "Tiêm Amiodarone 150 mg IV ngay lập tức, sau đó 300 mg ở lần tiếp theo.",
+                              "Tiêm Amiodarone 300 mg IV/IO (hoặc Lidocaine 1–1,5 mg/kg); cân nhắc đổi vị trí bản cực sang trước–sau (vector change).",
+                              "Bắt buộc dùng Phá rung tuần tự kép (DSED) với 2 máy cho mọi ca VF kháng trị vì đã là chuẩn thường quy.",
+                              "Ngừng hồi sức ngay vì VF qua 3 cú sốc không có khả năng sống sót."
+                        ],
+                        "correct": 1,
+                        "explanation": "Sau cú sốc thứ 3, dùng Amiodarone liều 1 là 300 mg IV/IO (liều 2: 150 mg) hoặc Lidocaine liều 1 là 1–1,5 mg/kg (liều 2: 0,5–0,75 mg/kg, tối đa 3 mg/kg) theo kết quả phân nhóm có người chứng kiến của thử nghiệm ALPS. Với VF kháng trị ≥ 3 sốc, cân nhắc đổi vector trước–sau; DSED (DOSE-VF) chưa được đưa thành chuẩn thường quy."
+                  }
+            ]
+      },
+      {
+            "id": 3,
+            "domain": "Ngừng tim & Đường thở",
+            "title": "Ca 3: PEA / Vô tâm thu, Đường thở nâng cao, EtCO₂ & Tăng Kali máu",
+            "steps": [
+                  {
+                        "monitor": {
+                              "hr": "0 (ECG 42/phút)",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "8",
+                              "rhythm": "Phức bộ QRS giãn rộng, sóng T cao nhọn — Không mạch cảnh (PEA)"
+                        },
+                        "scenario": "Bệnh nhân nam 54 tuổi suy thận mạn lọc máu chu kỳ (trễ lịch lọc 2 ngày) đột ngột ngừng tim tại phòng khám. Monitor hiện nhịp có QRS rộng tần số 42/phút nhưng bắt mạch cảnh hoàn toàn không có (PEA). Đã có sẵn đường truyền IV ngoại biên.",
+                        "question": "Xử trí ưu tiên ngay lập tức trong chu kỳ đầu tiên là gì?",
+                        "options": [
+                              "Sốc điện không đồng bộ 200 J ngay vì trên monitor có hoạt động điện.",
+                              "Chờ đủ 2 chu kỳ CPR (4 phút) mới bắt đầu tiêm Adrenaline 1 mg IV.",
+                              "Ép tim chất lượng cao liên tục, tiêm ngay Adrenaline 1 mg IV càng sớm càng tốt và rà soát 5H–5T.",
+                              "Tiêm ngay Atropine 1 mg IV để tăng nhịp tim lên trên 60 lần/phút."
+                        ],
+                        "correct": 2,
+                        "explanation": "PEA và Asystole là nhịp KHÔNG sốc được. Thử nghiệm PARAMEDIC-2 nhấn mạnh phải tiêm Adrenaline 1 mg IV/IO càng sớm càng tốt ở nhánh không sốc được (lặp mỗi 3–5 phút), đồng thời ép tim liên tục và tìm nguyên nhân đảo ngược."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "7",
+                              "rhythm": "PEA — Đang ép tim liên tục"
+                        },
+                        "scenario": "Bác sĩ chuẩn bị đặt ống nội khí quản (ETT) bằng đèn soi thanh quản có camera (video laryngoscopy) trong lúc ép tim.",
+                        "question": "Nguyên tắc nào BẮT BUỘC tuân thủ khi đặt ETT và thông khí trong CPR?",
+                        "options": [
+                              "Dừng ép tim 30 giây để đặt ống cho chắc chắn và ấn sụn nhẫn (cricoid pressure) liên tục.",
+                              "Sau khi đặt ETT thành công, bóp bóng tốc độ 24–30 nhịp/phút để thải nhanh CO₂.",
+                              "Không cần dùng thán đồ EtCO₂ nếu đã nghe phổi thấy rì rào phế nang hai bên.",
+                              "Đặt ETT không làm gián đoạn ép tim, không ấn sụn nhẫn; sau đặt ống thông khí 10 nhịp/phút (1 nhịp/6 giây) và theo dõi EtCO₂ > 10 mmHg."
+                        ],
+                        "correct": 3,
+                        "explanation": "Không gián đoạn ép tim để đặt đường thở nâng cao; không ấn sụn nhẫn; ưu tiên video laryngoscopy. Sau khi đặt ETT/SGA, thông khí bất đồng bộ 10 nhịp/phút (1 nhịp/6 giây) để tránh tăng thông khí gây tụt cung lượng tim (Aufderheide 2004). Thán đồ sóng liên tục là tiêu chuẩn vàng xác nhận ETT và theo dõi chất lượng ép tim (mục tiêu EtCO₂ > 10 mmHg; hiện đang 7 mmHg → phải kiểm tra lại độ sâu/tần số ép tim!)."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "16",
+                              "rhythm": "PEA QRS rất rộng — Kali máu 7,6 mmol/L"
+                        },
+                        "scenario": "Kết quả khí máu tại giường cho thấy K⁺ = 7,6 mmol/L, pH = 7,12. POCUS thực hiện trong đúng 7 giây dừng ép tim không thấy tràn dịch màng tim hay giãn thất phải.",
+                        "question": "Thuốc đặc hiệu đầu tay cần tiêm ngay để bảo vệ màng tế bào cơ tim và hạ Kali máu song song ACLS là gì?",
+                        "options": [
+                              "Calcium chloride 10% 10 mL (1 g) IV, kết hợp Sodium bicarbonate 50 mEq IV và Glucose 25 g + Insulin 10 UI.",
+                              "Chỉ truyền Glucose 5% đơn thuần 500 mL tĩnh mạch chậm.",
+                              "Tiêm Furosemide 40 mg IV duy nhất và tiếp tục chờ lọc máu.",
+                              "Vì POCUS thấy cơ tim vô động hoàn toàn nên lập tức ngừng hồi sức ngay ở phút thứ 10."
+                        ],
+                        "correct": 0,
+                        "explanation": "Với tăng Kali máu nặng (> 6,5 mmol/L) gây ngừng tim, phải tiêm ngay Calcium chloride 10% (500 mg – 1 g) để ổn định màng cơ tim, kết hợp NaHCO₃ 50 mEq và Glucose 25 g + Insulin 10 UI để đẩy K⁺ vào tế bào. Lưu ý: Tuyệt đối không dùng hình ảnh vô động cơ tim đơn độc trên POCUS để ngừng hồi sức (Reynolds 2022). Chỉ cân nhắc ngừng khi vô tâm thu > 20 phút đã kiểm soát đường thở, đủ thuốc và không có nguyên nhân đảo ngược."
+                  }
+            ]
+      },
+      {
+            "id": 4,
+            "domain": "Chăm sóc sau ROSC",
+            "title": "Ca 4: Tái lập tuần hoàn tự nhiên (ROSC) & Can thiệp STEMI",
+            "steps": [
+                  {
+                        "monitor": {
+                              "hr": "108",
+                              "bp": "82/50 (MAP 61)",
+                              "spo2": "100%",
+                              "etco2": "42",
+                              "rhythm": "Nhịp xoang — EtCO₂ vừa tăng vọt từ 16 lên 42 mmHg"
+                        },
+                        "scenario": "Sau 3 chu kỳ hồi sức ca ngừng tim do VF, EtCO₂ đột ngột vọt lên 42 mmHg, bắt được mạch cảnh rõ tần số 108 lần/phút. Bệnh nhân vẫn hôn mê, đang thở qua ETT với FiO₂ 100% và SpO₂ đang báo 100%.",
+                        "question": "Điều chỉnh hô hấp và huyết động ngay sau ROSC nào đúng theo AHA 2025 & Singapore 2026?",
+                        "options": [
+                              "Giữ nguyên FiO₂ 100% trong 24 giờ đầu và bóp bóng 20 nhịp/phút để bảo vệ não.",
+                              "Chuẩn độ giảm FiO₂ giữ SpO₂ 94–98% (hoặc 90–98% AHA 2025), giữ PaCO₂/EtCO₂ 35–45 mmHg; bù dịch/vận mạch giữ MAP ≥ 65 mmHg.",
+                              "Chỉ cần giữ huyết áp tâm thu ≥ 90 mmHg là đủ, không cần quan tâm MAP hay SpO₂ quá cao.",
+                              "Truyền nhanh 2 lít nước muối lạnh 4°C ngay tại phòng cấp cứu để hạ thân nhiệt."
+                        ],
+                        "correct": 1,
+                        "explanation": "Tránh tăng oxy máu (hyperoxaemia) vì làm tăng gốc tự do gây độc thần kinh: chuẩn độ FiO₂ về SpO₂ 94–98% (90–98% theo AHA 2025), giữ thông khí bình thường (PaCO₂ 35–45 mmHg). Hướng dẫn 2025–2026 lấy đích MAP ≥ 65 mmHg (bù dịch 1–2 L + Norepinephrine 0,1–0,5 mcg/kg/phút hoặc Epinephrine 2–10 mcg/phút). Không truyền nhanh dịch lạnh ngoại viện."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "102",
+                              "bp": "96/64 (MAP 75)",
+                              "spo2": "96%",
+                              "etco2": "38",
+                              "rhythm": "ECG 12 chuyển đạo: ST chênh lên 4 mm ở V1–V4"
+                        },
+                        "scenario": "Huyết động ổn định với MAP 75 mmHg dưới truyền Norepinephrine liều thấp. ECG 12 chuyển đạo ngay sau ROSC cho thấy STEMI thành trước rộng (V1–V4).",
+                        "question": "Quyết định chẩn đoán và can thiệp căn nguyên tiếp theo là gì?",
+                        "options": [
+                              "Chỉ dùng Aspirin uống qua sonde dạ dày và theo dõi tại khoa nội.",
+                              "Chờ 72 giờ đánh giá thần kinh tỉnh táo hoàn toàn rồi mới xét chụp mạch vành.",
+                              "Chuyển ngay đến phòng thông tim để chụp và can thiệp mạch vành qua da (PCI) cấp cứu.",
+                              "Nếu nghi ngờ nguyên nhân ngoài tim thì cũng không bao giờ chụp CT đầu–chậu."
+                        ],
+                        "correct": 2,
+                        "explanation": "ECG 12 chuyển đạo phải làm ngay sau ROSC. Chỉ định chụp & PCI cấp cứu cho bệnh nhân có STEMI, sốc tim, nghi ngờ cao tắc mạch vành cấp hoặc cần hỗ trợ tuần hoàn cơ học. Nếu nghi ngờ nguyên nhân ngoài tim (XHN, PE, tách thành ĐMC), cân nhắc CT từ đầu đến chậu."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "92",
+                              "bp": "100/66 (MAP 77)",
+                              "spo2": "96%",
+                              "etco2": "37",
+                              "rhythm": "Sau PCI thành công — Bệnh nhân vẫn hôn mê (GCS 5)"
+                        },
+                        "scenario": "Sau khi tái thông nhánh LAD thành công, bệnh nhân chuyển về ICU vẫn không làm theo y lệnh, thân nhiệt đo được 37,9°C và xuất hiện vài cơn giật cơ nhẹ.",
+                        "question": "Chiến lược kiểm soát thân nhiệt, theo dõi não và tiên lượng thần kinh đúng chuẩn là gì?",
+                        "options": [
+                              "Bắt buộc hạ thân nhiệt xuống 33°C cho mọi ca, nếu không đạt 33°C sẽ tăng tử vong gấp đôi.",
+                              "Không cần làm EEG nếu không thấy co giật toàn thể rõ trên lâm sàng.",
+                              "Vì có giật cơ sau 12 giờ nên kết luận chết não và ngừng điều trị ngay ở giờ thứ 24.",
+                              "Duy trì kiểm soát thân nhiệt theo phác đồ 32–37,5°C tối thiểu 36 giờ (ngừa sốt), nâng đầu 30°, làm EEG sớm; tiên lượng thần kinh đa mô thức tối thiểu sau 72 giờ."
+                        ],
+                        "correct": 3,
+                        "explanation": "Thử nghiệm TTM2 (Dankiewicz 2021) chứng minh 33°C không vượt trội kiểm soát bình nhiệt tránh sốt. Do đó khuyến cáo 2025–2026 là kiểm soát thân nhiệt 32–37,5°C tối thiểu 36 giờ, nâng đầu 30°, làm EEG sớm phát hiện co giật/giật cơ. Tiên lượng thần kinh đa mô thức chỉ thực hiện tối thiểu sau 72 giờ khi đã loại trừ an thần/giãn cơ."
+                  }
+            ]
+      },
+      {
+            "id": 5,
+            "domain": "Rối loạn nhịp có mạch",
+            "title": "Ca 5: Nhịp nhanh kịch phát trên thất (SVT) — Từ Ổn định đến Mất ổn định",
+            "steps": [
+                  {
+                        "monitor": {
+                              "hr": "188",
+                              "bp": "118/76",
+                              "spo2": "98%",
+                              "etco2": "--",
+                              "rhythm": "Nhịp nhanh phức bộ hẹp đều (QRS 0,08 s), không rõ sóng P"
+                        },
+                        "scenario": "Nữ 34 tuổi vào viện vì hồi hộp trống ngực đột ngột 30 phút nay. Bệnh nhân tỉnh táo, không đau ngực, không khó thở, huyết áp 118/76 mmHg.",
+                        "question": "Phân loại huyết động và xử trí bước 1 tốt nhất cho bệnh nhân này là gì?",
+                        "options": [
+                              "Bệnh nhân ổn định (không có dấu hiệu CASH) → Thực hiện nghiệm pháp Modified Valsalva (ngồi 45° thổi ống tiêm 10 mL trong 15 giây, lập tức nằm ngửa nâng chân 45° trong 15 giây).",
+                              "Sốc điện đồng bộ ngay lập tức 100 J vì nhịp tim 188 lần/phút.",
+                              "Xoa xoang cảnh hai bên cùng lúc trong 30 giây.",
+                              "Truyền ngay Amiodarone 300 mg tĩnh mạch trong 60 phút."
+                        ],
+                        "correct": 0,
+                        "explanation": "Không có dấu hiệu CASH → Bệnh nhân ỔN ĐỊNH. Thử nghiệm REVERT chứng minh Modified Valsalva tăng tỷ lệ chuyển về nhịp xoang lên 43% so với 17% ở Valsalva chuẩn. Tuyệt đối không xoa xoang cảnh hai bên cùng lúc hoặc khi có tiếng thổi ĐM cảnh / tiền sử đột quỵ."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "186",
+                              "bp": "114/72",
+                              "spo2": "98%",
+                              "etco2": "--",
+                              "rhythm": "SVT vẫn còn sau Modified Valsalva"
+                        },
+                        "scenario": "Sau 2 lần Modified Valsalva, nhịp tim vẫn 186 lần/phút, bệnh nhân vẫn ổn định và đã có đường truyền tĩnh mạch lớn ở khuỷu tay.",
+                        "question": "Lựa chọn thuốc đầu tay và kỹ thuật tiêm đúng chuẩn là gì?",
+                        "options": [
+                              "Adenosine 6 mg tiêm tĩnh mạch chậm trong 5 phút qua tĩnh mạch mu chân.",
+                              "Adenosine 6 mg IV đẩy thật nhanh qua tĩnh mạch lớn gần trung tâm + tráng ngay 20 mL NaCl 0,9% qua chạc ba (có thể lặp 12 mg → 18 mg nếu cần).",
+                              "Adenosine liều khởi đầu 18 mg ngay lập tức.",
+                              "Tiêm Atropine 1 mg IV để cắt vòng vào lại nút nhĩ thất."
+                        ],
+                        "correct": 1,
+                        "explanation": "Adenosine có thời gian bán hủy < 10 giây nên phải đẩy nhanh (push-flush-fast) qua tĩnh mạch lớn gần trung tâm kèm tráng 20 mL NaCl 0,9%. Liều chuẩn: 6 mg → 12 mg (Singapore 2026 cho phép liều 3: 18 mg). Nếu vẫn thất bại ở bệnh nhân ổn định có thể dùng Verapamil 5–10 mg hoặc Diltiazem 0,25 mg/kg IV."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "194",
+                              "bp": "78/48",
+                              "spo2": "93%",
+                              "etco2": "--",
+                              "rhythm": "SVT nhanh hơn — Bệnh nhân lơ mơ, vã mồ hôi, đau ngực"
+                        },
+                        "scenario": "Trong lúc chuẩn bị thuốc tiếp theo, bệnh nhân đột ngột tụt huyết áp 78/48 mmHg, lơ mơ và kêu đau thắt ngực (CASH dương tính).",
+                        "question": "Thay đổi xử trí ngay lúc này theo AHA 2025 và Singapore 2026 là gì?",
+                        "options": [
+                              "Tiếp tục thử lại Modified Valsalva thêm 2 lần nữa.",
+                              "Phá rung KHÔNG đồng bộ ngay ở mức 360 J.",
+                              "Sốc điện ĐỒNG BỘ (Synchronized cardioversion) khởi đầu 50–100 J (tăng dần nếu chưa chuyển nhịp; Singapore cho phép thử nhanh Adenosine nếu đã sẵn đường truyền và chưa trụy mạch tức thì, nhưng sốc đồng bộ là chỉ định bắt buộc khi thất bại hoặc tụt áp nặng).",
+                              "Truyền Verapamil 10 mg IV bolus nhanh."
+                        ],
+                        "correct": 2,
+                        "explanation": "Khi xuất hiện dấu hiệu CASH (đau ngực, rối loạn tri giác, khó thở/suy tim cấp, tụt áp/sốc), phải sốc điện ĐỒNG BỘ (bật nút Sync) khởi đầu 50–100 J (an thần/giảm đau nếu kịp). Không dùng Verapamil ở bệnh nhân đang tụt huyết áp."
+                  }
+            ]
+      },
+      {
+            "id": 6,
+            "domain": "Rối loạn nhịp có mạch",
+            "title": "Ca 6: Rung nhĩ (AF) / Cuồng nhĩ (AFL) đáp ứng thất nhanh",
+            "steps": [
+                  {
+                        "monitor": {
+                              "hr": "152",
+                              "bp": "126/80",
+                              "spo2": "97%",
+                              "etco2": "--",
+                              "rhythm": "Nhịp không đều hoàn toàn, mất sóng P, QRS hẹp (AF)"
+                        },
+                        "scenario": "Bệnh nhân nam 68 tuổi vào viện vì sốt 39°C, tiểu buốt, nhịp tim 152 lần/phút (Rung nhĩ đáp ứng thất nhanh), huyết áp 126/80 mmHg, tỉnh táo.",
+                        "question": "Nguyên tắc tiếp cận đầu tiên đối với cơn rung nhĩ nhanh này là gì?",
+                        "options": [
+                              "Sốc điện đồng bộ 200 J ngay lập tức vì tần số tim > 150 lần/phút.",
+                              "Không cần hỏi thời gian khởi phát rung nhĩ trước khi chuyển nhịp.",
+                              "Tiêm Adenosine 6 mg IV để chuyển về nhịp xoang.",
+                              "Tìm và điều trị nguyên nhân thứ phát (nhiễm khuẩn huyết, mất nước, sốt), đồng thời kiểm soát tần số thất (Diltiazem hoặc Chẹn beta IV nếu không có WPW/suy tim EF giảm)."
+                        ],
+                        "correct": 3,
+                        "explanation": "Với AF/AFL đáp ứng thất nhanh, luôn loại trừ và điều trị nguyên nhân thứ phát (nhiễm khuẩn, mất nước, thiếu máu, cường giáp). Khi bệnh nhân ổn định và không có WPW/suy tim EF giảm, ưu tiên kiểm soát tần số bằng Diltiazem 0,25 mg/kg IV hoặc Chẹn beta (Esmolol, Metoprolol). Adenosine không chuyển nhịp được AF."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "148",
+                              "bp": "118/74",
+                              "spo2": "97%",
+                              "etco2": "--",
+                              "rhythm": "AF đáp ứng thất nhanh kéo dài đã 4 ngày"
+                        },
+                        "scenario": "Bệnh nhân khai cơn hồi hộp này đã xuất hiện liên tục 4 ngày nay (> 48 giờ) và chưa từng dùng thuốc kháng đông.",
+                        "question": "Thái độ xử trí đối với việc chuyển nhịp (điện hoặc thuốc) ở bệnh nhân này là gì?",
+                        "options": [
+                              "Trì hoãn chuyển nhịp cho đến khi siêu âm tim qua thực quản (TEE) loại trừ huyết khối tiểu nhĩ trái hoặc dùng kháng đông đủ 3–4 tuần.",
+                              "Chuyển nhịp ngay bằng Amiodarone 300 mg IV cho nhanh.",
+                              "Sốc điện đồng bộ 50 J ngay vì thuốc không hiệu quả.",
+                              "Dùng Digoxin liều cao để chuyển nhịp cấp cứu trong 10 phút."
+                        ],
+                        "correct": 0,
+                        "explanation": "Nếu AF khởi phát > 48 giờ (hoặc không rõ thời điểm) ở bệnh nhân ỔN ĐỊNH, phải trì hoãn chuyển nhịp đến khi TEE loại trừ huyết khối tiểu nhĩ trái hoặc kháng đông đầy đủ để tránh thuyên tắc mạch não (đột quỵ)."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "168",
+                              "bp": "76/46",
+                              "spo2": "91%",
+                              "etco2": "--",
+                              "rhythm": "Cuồng nhĩ (AFL) hoặc Rung nhĩ (AF) — Phổi nhiều rales ẩm, khó thở dữ dội"
+                        },
+                        "scenario": "Một bệnh nhân khác nhập viện với Cuồng nhĩ (AFL) đáp ứng thất nhanh 168 lần/phút kèm phù phổi cấp và tụt huyết áp 76/46 mmHg do chính cơn loạn nhịp gây ra.",
+                        "question": "Mức năng lượng sốc điện ĐỒNG BỘ khởi đầu chuẩn xác là bao nhiêu?",
+                        "options": [
+                              "Cả AF và AFL đều bắt buộc sốc KHÔNG đồng bộ ở mức 50 J.",
+                              "Với AF khởi đầu 200 J; với AFL khởi đầu 100 J (theo Singapore 2026) hoặc 200 J (theo AHA 2025); khởi động kháng đông sớm nhưng không làm trì hoãn sốc điện.",
+                              "Phải chờ uống đủ 3 tuần kháng đông rồi mới được sốc điện dù bệnh nhân đang phù phổi cấp.",
+                              "Chỉ dùng Diltiazem IV chậm thay vì sốc điện."
+                        ],
+                        "correct": 1,
+                        "explanation": "Khi AF/AFL là nguyên nhân trực tiếp gây mất ổn định (CASH), sốc điện đồng bộ ngay lập tức: AF khởi đầu 200 J; AFL khởi đầu 100 J (Singapore 2026) hoặc 200 J (AHA 2025). Khởi động kháng đông sớm nhưng tuyệt đối không trì hoãn sốc điện cấp cứu."
+                  }
+            ]
+      },
+      {
+            "id": 7,
+            "domain": "Rối loạn nhịp có mạch",
+            "title": "Ca 7: Nhịp nhanh phức bộ rộng (WCT) — VT đơn hình & Xoắn đỉnh",
+            "steps": [
+                  {
+                        "monitor": {
+                              "hr": "166",
+                              "bp": "116/74",
+                              "spo2": "97%",
+                              "etco2": "--",
+                              "rhythm": "Nhịp nhanh phức bộ rộng đều (QRS 0,16 s) — Bệnh nhân tỉnh táo"
+                        },
+                        "scenario": "Nam 66 tuổi tiền sử nhồi máu cơ tim cũ vào viện vì hồi hộp. Monitor hiện nhịp nhanh phức bộ rộng đều tần số 166/phút, huyết áp 116/74 mmHg, không đau ngực, không khó thở.",
+                        "question": "Nguyên tắc chẩn đoán và thuốc cắt cơn phù hợp nhất cho bệnh nhân ổn định này là gì?",
+                        "options": [
+                              "Mặc định là SVT dẫn truyền lệch hướng và tiêm ngay Verapamil 10 mg IV.",
+                              "Sốc điện không đồng bộ 360 J ngay lập tức.",
+                              "Mặc định xử trí như Nhịp nhanh thất (VT) nếu chưa chắc chắn; truyền Amiodarone 150 mg trong 10–15 phút (hoặc Lidocaine 1–1,5 mg/kg / Procainamide).",
+                              "Cho uống Metoprolol 50 mg và cho về theo dõi ngoại trú."
+                        ],
+                        "correct": 2,
+                        "explanation": "Phần lớn WCT đều (đặc biệt trên nền bệnh tim thiếu máu cục bộ) là VT; khi không chắc chắn luôn xử trí như VT. Tránh Verapamil/Diltiazem vì có thể gây trụy mạch nặng. Thuốc cho VT đơn hình ổn định: Amiodarone 150 mg pha 100 mL Glucose 5% truyền 10–15 phút, hoặc Lidocaine 1–1,5 mg/kg, hoặc Procainamide 20–50 mg/phút."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "78",
+                              "bp": "120/76",
+                              "spo2": "98%",
+                              "etco2": "--",
+                              "rhythm": "Đã chuyển về nhịp xoang sau Amiodarone 150 mg"
+                        },
+                        "scenario": "Sau truyền Amiodarone 150 mg, bệnh nhân chuyển về nhịp xoang 78 lần/phút (QTc bình thường).",
+                        "question": "Phác đồ truyền duy trì Amiodarone chuẩn sau chuyển nhịp là gì?",
+                        "options": [
+                              "Tiêm nhắc lại Amiodarone 300 mg bolus mỗi 1 giờ.",
+                              "Amiodarone 5 mg/phút × 24 giờ liên tục.",
+                              "Không cần truyền duy trì, ngừng thuốc ngay.",
+                              "Amiodarone 1 mg/phút × 6 giờ, sau đó 0,5 mg/phút × 18 giờ (tối đa 2,2 g/24 giờ)."
+                        ],
+                        "correct": 3,
+                        "explanation": "Phác đồ duy trì chuẩn sau chuyển nhịp VT: Amiodarone 1 mg/phút (60 mg/giờ) trong 6 giờ đầu, sau đó 0,5 mg/phút (30 mg/giờ) trong 18 giờ tiếp theo (tối đa 2,2 g/24 giờ); hoặc Lidocaine 1–2 mg/phút × 24 giờ."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "210",
+                              "bp": "64/40",
+                              "spo2": "88%",
+                              "etco2": "--",
+                              "rhythm": "VT đa hình xoắn quanh đường đẳng điện (Torsades de Pointes) — QTc nền 520 ms"
+                        },
+                        "scenario": "Một bệnh nhân nữ khác đang dùng thuốc kéo dài QT (QTc nền 520 ms) đột ngột xuất hiện cơn nhịp nhanh phức bộ rộng đa hình thay đổi biên độ liên tục (Xoắn đỉnh), huyết áp tụt 64/40 mmHg, lơ mơ.",
+                        "question": "Thao tác điện học và thuốc đặc hiệu BẮT BUỘC trong tình huống này là gì?",
+                        "options": [
+                              "TẮT nút đồng bộ (Sync) → Phá rung KHÔNG đồng bộ ngay lập tức, đồng thời tiêm Magnesium sulfate 1–2 g IV trong 15 phút và TRÁNH Amiodarone.",
+                              "Bật nút đồng bộ (Sync) sốc 100 J và truyền duy trì Amiodarone 1 mg/phút.",
+                              "Tiêm Adenosine 6 mg IV nhanh.",
+                              "Tiêm Calcium chloride 1 g IV vì nghi xoắn đỉnh do tăng canxi."
+                        ],
+                        "correct": 0,
+                        "explanation": "Ở VT đa hình / Xoắn đỉnh, máy không bắt được sóng R ổn định nên bật Sync sẽ làm chậm phóng điện → BẮT BUỘC TẮT Sync và phá rung KHÔNG đồng bộ ngay. Khi QTc kéo dài (> 440 ms nam; > 460 ms nữ theo Bazett), tiêm Magnesium sulfate 1–2 g IV và tránh Amiodarone (vì kéo dài QT thêm), duy trì bằng Lidocaine nếu cần."
+                  }
+            ]
+      },
+      {
+            "id": 8,
+            "domain": "Rối loạn nhịp có mạch",
+            "title": "Ca 8: Nhịp chậm có triệu chứng & Block nhĩ thất độ cao",
+            "steps": [
+                  {
+                        "monitor": {
+                              "hr": "38",
+                              "bp": "74/48",
+                              "spo2": "93%",
+                              "etco2": "--",
+                              "rhythm": "Nhịp chậm xoang 38 lần/phút — Bệnh nhân chóng mặt, vã mồ hôi lạnh"
+                        },
+                        "scenario": "Bệnh nhân nam 70 tuổi vào viện vì choáng váng, vã mồ hôi. Huyết áp 74/48 mmHg, nhịp tim 38 lần/phút (nhịp chậm xoang). Đã có đường truyền IV.",
+                        "question": "Liều thuốc đầu tay chuẩn theo AHA 2025 và Singapore 2026 là gì?",
+                        "options": [
+                              "Atropine 0,25 mg IV mỗi 10 phút, tối đa 1 mg.",
+                              "Atropine IV mỗi 3–5 phút (AHA 2025: 1,0 mg/liều; Singapore 2026: 0,6 mg/liều), tổng liều tối đa 3 mg.",
+                              "Adrenaline 1 mg IV bolus đẩy nhanh như trong ngừng tim.",
+                              "Amiodarone 150 mg IV truyền trong 10 phút."
+                        ],
+                        "correct": 1,
+                        "explanation": "Với nhịp chậm có triệu chứng (< 50 lần/phút kèm dấu hiệu giảm tưới máu/CASH), Atropine IV là thuốc đầu tay: AHA 2025 dùng 1,0 mg/liều, Singapore 2026 dùng 0,6 mg/liều, lặp mỗi 3–5 phút đến tối đa 3 mg. Lưu ý tránh liều quá thấp (< 0,5 mg) có thể gây nhịp chậm nghịch lý."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "34",
+                              "bp": "68/42",
+                              "spo2": "91%",
+                              "etco2": "--",
+                              "rhythm": "Block AV độ III hoàn toàn, phức bộ QRS giãn rộng 0,15 s"
+                        },
+                        "scenario": "Trên monitor xuất hiện phân ly nhĩ thất (Block AV độ III) với QRS giãn rộng 34 lần/phút. Tiêm Atropine tổng 3 mg không cải thiện (thậm chí không nên để Atropine làm chậm bước tiếp theo).",
+                        "question": "Can thiệp bước hai nào cần triển khai ngay lập tức?",
+                        "options": [
+                              "Tiếp tục tiêm thêm Atropine 2 mg nữa đến tổng 5 mg.",
+                              "Đặt bệnh nhân nằm đầu cao 45° và cho uống Salbutamol.",
+                              "Triển khai ngay Tạo nhịp qua da (TCP) tần số 60 lần/phút (kèm an thần/giảm đau) HOẶC truyền Dopamine (5–20 mcg/kg/phút) / Adrenaline (2–10 mcg/phút), đồng thời chuẩn bị tạo nhịp qua tĩnh mạch.",
+                              "Sốc điện đồng bộ 100 J."
+                        ],
+                        "correct": 2,
+                        "explanation": "Atropine tác động lên nút xoang/nút AV nên thường kém hiệu quả ở Block AV độ II Mobitz II hoặc độ III QRS rộng (tổn thương dưới nút) và có thể gây nhịp chậm nghịch lý ở người đã ghép tim. Cần chuyển ngay sang TCP (60 lần/phút) hoặc truyền Dopamine / Adrenaline và mời tim mạch đặt máy tạo nhịp qua tĩnh mạch."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "44",
+                              "bp": "122/76",
+                              "spo2": "98%",
+                              "etco2": "--",
+                              "rhythm": "Block AV độ II Mobitz II — Bệnh nhân hoàn toàn tỉnh táo, không đau ngực"
+                        },
+                        "scenario": "Một bệnh nhân khác nhập viện tình cờ phát hiện Block AV độ II Mobitz II nhịp 44 lần/phút nhưng huyết áp 122/76 mmHg, hoàn toàn không có triệu chứng giảm tưới máu.",
+                        "question": "Hướng xử trí đúng cho bệnh nhân Block AV độ II Mobitz II / độ III đang ổn định là gì?",
+                        "options": [
+                              "Cho xuất viện ngay vì không có triệu chứng.",
+                              "Truyền Verapamil 5 mg IV.",
+                              "Tiêm ngay Atropine 3 mg để dự phòng.",
+                              "Không tiêm thuốc/sốc điện cấp cứu nhưng bắt buộc theo dõi liên tục ECG–huyết động và dán sẵn bản cực TCP ở chế độ chờ (standby)."
+                        ],
+                        "correct": 3,
+                        "explanation": "Nhịp chậm ổn định không cần can thiệp cấp cứu ngay, nhưng riêng Block AV độ II Mobitz II hoặc độ III có nguy cơ tiến triển đột ngột sang vô tâm thu/trụy mạch nên phải theo dõi sát và dán sẵn bản cực TCP standby."
+                  }
+            ]
+      },
+      {
+            "id": 9,
+            "domain": "Tình huống đặc biệt",
+            "title": "Ca 9: Ngừng tim do Thuyên tắc phổi (PE) khối lớn & eCPR",
+            "steps": [
+                  {
+                        "monitor": {
+                              "hr": "0 (ECG 95/phút)",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "11",
+                              "rhythm": "PEA tần số 95/phút — Khó thở dữ dội, tụt áp trước ngừng tim"
+                        },
+                        "scenario": "Nữ 48 tuổi sau phẫu thuật thay khớp gối 7 ngày đột ngột khó thở dữ dội, đau ngực rồi ngừng tim tại khoa Ngoại với nhịp PEA. Trong 6 giây dừng ép tim kiểm tra nhịp, bác sĩ làm POCUS tim tại giường.",
+                        "question": "Hình ảnh POCUS nào gợi ý mạnh mẽ Thuyên tắc phổi (PE) khối lớn gây ngừng tim?",
+                        "options": [
+                              "Giãn thất phải rõ (RV > LV), vách liên thất bị đẩy dẹt tạo dấu hiệu D-sign.",
+                              "Thất trái tăng động mạnh và buồng tim xẹp hoàn toàn.",
+                              "Tràn dịch màng tim lượng nhiều đè xẹp thành tự do thất phải.",
+                              "Van động mạch chủ vôi hóa nặng không mở."
+                        ],
+                        "correct": 0,
+                        "explanation": "POCUS thực hiện gọn trong ≤ 10 giây dừng ép tim: giãn thất phải cấp (RV > LV) kèm D-sign trên bệnh nhân có yếu tố nguy cơ huyết khối tĩnh mạch sâu gợi ý rất mạnh PE khối lớn."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "12",
+                              "rhythm": "PEA kéo dài — Nghi ngờ cao PE khối lớn"
+                        },
+                        "scenario": "Nhóm đã tiêm Adrenaline 1 mg và duy trì ép tim chất lượng cao. Không có chống chỉ định tuyệt đối xuất huyết nội sọ.",
+                        "question": "Can thiệp đặc hiệu và kỷ luật thời gian hồi sức bắt buộc sau khi dùng thuốc là gì?",
+                        "options": [
+                              "Tiêu sợi huyết toàn thân và nếu chưa có mạch sau 15 phút thì ngừng hồi sức ngay.",
+                              "Cân nhắc tiêu sợi huyết toàn thân ngay (Javaudin 2019); một khi đã tiêm thuốc tiêu sợi huyết, BẮT BUỘC duy trì CPR tối thiểu 60–90 phút trước khi cân nhắc ngừng hồi sức.",
+                              "Không được dùng tiêu sợi huyết trong lúc đang ép tim vì chống chỉ định tuyệt đối.",
+                              "Chỉ dùng Heparin trọng lượng phân tử thấp tiêm dưới da."
+                        ],
+                        "correct": 1,
+                        "explanation": "Dữ liệu sổ bộ ngừng tim quốc gia Pháp (Javaudin 2019) cho thấy tiêu sợi huyết trong ngừng tim do PE giúp tăng sống sót 30 ngày. Nguyên tắc bắt buộc: sau khi tiêm tiêu sợi huyết, phải duy trì CPR ít nhất 60–90 phút để thuốc đủ thời gian làm tan huyết khối."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "14",
+                              "rhythm": "PEA dai dẳng tại trung tâm có sẵn tim mạch can thiệp & ECMO"
+                        },
+                        "scenario": "Bệnh nhân 48 tuổi (không bệnh nền nặng), ngừng tim có người chứng kiến, được CPR ngay lập tức, nghi ngờ nguyên nhân đảo ngược (PE) nhưng chưa ROSC sau tiêu sợi huyết.",
+                        "question": "Nhận định nào đúng về vai trò của eCPR (VA-ECMO) theo hướng dẫn 2025–2026?",
+                        "options": [
+                              "eCPR được khuyến cáo thường quy cho mọi ca ngừng tim ngoại viện ở mọi tuyến.",
+                              "Thử nghiệm INCEPTION chứng minh eCPR tốt hơn CPR chuẩn ở mọi bệnh viện ít kinh nghiệm.",
+                              "eCPR là liệu pháp cứu vãn tại các trung tâm chuyên sâu cho nhóm chọn lọc chặt chẽ (trẻ, không suy yếu, có người chứng kiến + CPR ngay, nguyên nhân đảo ngược, thiết lập sớm) làm cầu nối lấy huyết khối.",
+                              "Không bao giờ dùng eCPR cho bệnh nhân thuyên tắc phổi."
+                        ],
+                        "correct": 2,
+                        "explanation": "Ba RCT (ARREST, Prague OHCA, INCEPTION) cho kết quả khác nhau tùy năng lực tổ chức hệ thống. Do đó eCPR không dùng thường quy mà là liệu pháp cứu vãn tại trung tâm chuyên sâu cho ca chọn lọc chặt chẽ, có thể làm cầu nối lấy huyết khối cơ học hoặc phẫu thuật."
+                  }
+            ]
+      },
+      {
+            "id": 10,
+            "domain": "Tình huống đặc biệt",
+            "title": "Ca 10: Ngừng tim ở Phụ nữ mang thai 32 tuần",
+            "steps": [
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "13",
+                              "rhythm": "Vô tâm thu — Thai phụ 32 tuần đang truyền MgSO₄ điều trị tiền sản giật"
+                        },
+                        "scenario": "Sản phụ mang thai 32 tuần (đáy tử cung trên rốn) đang truyền Magnesium sulfate vì tiền sản giật nặng đột ngột ngừng thở, mất mạch. Nhóm sản–hồi sức lập tức có mặt.",
+                        "question": "Tư thế hồi sức và kỹ thuật giải phóng chèn ép tĩnh mạch chủ dưới chuẩn xác nhất là gì?",
+                        "options": [
+                              "Nằm nghiêng trái hoàn toàn 30° bằng đệm chêm lưng và đặt đường truyền ở tĩnh mạch bẹn.",
+                              "Ép tim ở vùng bụng dưới để tăng hồi lưu máu cho thai nhi.",
+                              "Đặt ngay đầu dò theo dõi tim thai liên tục trong lúc ép tim để quyết định hướng xử trí.",
+                              "Giữ lưng sản phụ nằm phẳng trên mặt cứng để ép tim tối đa, đồng thời một người thực hiện đẩy tử cung sang trái bằng tay liên tục (manual left uterine displacement); đặt đường truyền trên cơ hoành."
+                        ],
+                        "correct": 3,
+                        "explanation": "Từ tuần 20 trở đi, đẩy tử cung sang trái bằng tay liên tục được ưu tiên hơn nằm nghiêng trái toàn thân vì giữ được lưng phẳng trên mặt cứng giúp ép tim hiệu quả tối đa. Đường truyền phải đặt trên cơ hoành (tay/cảnh) để thuốc không bị ứ trệ dưới tử cung. Không mắc monitor tim thai trong lúc CPR."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "14",
+                              "rhythm": "Đang ép tim + đẩy tử cung sang trái — Tiền sử đang truyền MgSO₄"
+                        },
+                        "scenario": "Sản phụ trước đó đang truyền Magnesium sulfate và có dấu hiệu nghi ngờ ngộ độc Magie gây ức chế hô hấp–tuần hoàn.",
+                        "question": "Thuốc giải độc đặc hiệu cần tiêm ngay song song với phác đồ ACLS chuẩn là gì?",
+                        "options": [
+                              "Calcium chloride 10% 10 mL (1 g) IV (hoặc Calcium gluconate 10% 30 mL) và ngừng ngay truyền MgSO₄.",
+                              "Sodium bicarbonate 100 mEq IV.",
+                              "Atropine 3 mg IV.",
+                              "Amiodarone 300 mg IV."
+                        ],
+                        "correct": 0,
+                        "explanation": "Nếu sản phụ đang truyền MgSO₄ nghi ngộ độc Magie, phải ngừng ngay truyền MgSO₄ và tiêm Calcium chloride 10% (10 mL = 1 g) IV để đối kháng trực tiếp tác dụng ức chế dẫn truyền và co bóp cơ tim của Magie."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "15",
+                              "rhythm": "Phút thứ 4 của hồi sức — Vẫn chưa có ROSC"
+                        },
+                        "scenario": "Đã qua 4 phút hồi sức tích cực (ép tim chuẩn, đặt ETT bằng video laryngoscopy, đẩy tử cung sang trái, tiêm Adrenaline và Calcium) nhưng sản phụ vẫn chưa có ROSC.",
+                        "question": "Quyết định mang tính sống còn đối với cả mẹ và thai nhi ở mốc thời gian này là gì?",
+                        "options": [
+                              "Chờ đủ 20 phút hồi sức thất bại mới chuyển vào phòng mổ lấy thai.",
+                              "Tiến hành Mổ lấy thai cấp cứu tại giường (Perimortem Caesarean Delivery — PMCD) trong vòng 5 phút kể từ khi ngừng tim.",
+                              "Không mổ lấy thai vì mẹ chưa có mạch sẽ làm mất máu thêm.",
+                              "Chờ siêu âm xác định còn tim thai mới mổ, nếu mất tim thai thì không mổ."
+                        ],
+                        "correct": 1,
+                        "explanation": "Chuẩn bị ê-kíp sản–sơ sinh ngay từ phút đầu tiên; nếu không đạt ROSC, tiến hành PMCD trong vòng 5 phút kể từ khi ngừng tim ở sản phụ nửa sau thai kỳ nhằm giải phóng hoàn toàn chèn ép động–tĩnh mạch chủ, tăng hồi lưu tĩnh mạch cho mẹ và cải thiện tỷ lệ sống sót sơ sinh."
+                  }
+            ]
+      },
+      {
+            "id": 11,
+            "domain": "Tình huống đặc biệt",
+            "title": "Ca 11: Ngừng tim do Đuối nước & Hạ thân nhiệt lõi 28°C",
+            "steps": [
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "--",
+                              "rhythm": "Đưa nạn nhân đuối nước lên bờ — Ngừng thở, mất mạch"
+                        },
+                        "scenario": "Một thanh niên 22 tuổi trượt chân ngã xuống hồ nước lạnh (không có hành động nhảy chúi đầu) được vớt lên bờ trong tình trạng tím tái, ngừng thở, không có mạch.",
+                        "question": "Điểm khác biệt ưu tiên trong tiếp cận ban đầu ở nạn nhân đuối nước là gì?",
+                        "options": [
+                              "Bắt buộc cố định nẹp cổ cứng 15 phút trước khi thổi ngạt hoặc ép tim.",
+                              "Dốc ngược nạn nhân vác chạy vòng quanh để ép hết nước trong phổi ra trước.",
+                              "Ưu tiên thổi ngạt sớm ngay khi lên bờ (vì cơ chế chính là thiếu oxy máu và toan hô hấp), không cố định cột sống cổ thường quy nếu không có cơ chế chấn thương.",
+                              "Chỉ ép tim Hands-Only CPR, tuyệt đối không thổi ngạt cho nạn nhân đuối nước."
+                        ],
+                        "correct": 2,
+                        "explanation": "Đuối nước gây ngừng tim thứ phát do thiếu oxy máu, nên ưu tiên thổi ngạt sớm trước khi tiếp tục chu trình CPR chuẩn (30:2). Không cố định cột sống cổ thường quy nếu không nghi chấn thương (nhảy chúi đầu nước nông, lướt sóng) vì làm chậm thông khí và ép tim."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "10",
+                              "rhythm": "VF — Nhiệt độ lõi đo tại thực quản/trực tràng là 28°C"
+                        },
+                        "scenario": "Đưa vào cấp cứu, nhiệt độ lõi của nạn nhân là 28°C (< 30°C), monitor hiện Rung thất (VF).",
+                        "question": "Điều chỉnh phác đồ ACLS khi thân nhiệt lõi < 30°C nào là đúng?",
+                        "options": [
+                              "Tiêm Adrenaline 1 mg mỗi 1 phút và Amiodarone 300 mg liên tục ngay ở 28°C.",
+                              "Truyền dịch lạnh 4°C để giữ thân nhiệt 28°C bảo vệ não.",
+                              "Ngừng hồi sức ngay vì thân nhiệt 28°C không thể cứu được.",
+                              "Làm ấm lõi tích cực (dịch ấm, rửa khoang, ECMO); tạm hoãn thuốc chống loạn nhịp và hạn chế sốc điện lặp lại khi thân nhiệt < 30°C cho đến khi làm ấm lên > 30°C."
+                        ],
+                        "correct": 3,
+                        "explanation": "Ở hạ thân nhiệt nặng (< 30°C), cơ tim trơ với thuốc và dễ tích tụ gây ngộ độc khi làm ấm lại. Cần làm ấm lõi tích cực (tốt nhất VA-ECMO nếu sẵn có), tạm hoãn thuốc chống loạn nhịp khi < 30°C và không tuyên bố tử vong cho đến khi đã làm ấm gần bình thường."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "88",
+                              "bp": "110/70",
+                              "spo2": "95%",
+                              "etco2": "36",
+                              "rhythm": "Một nạn nhân đuối nước khác: ROSC ngay tại bãi biển sau 5 nhịp thổi ngạt"
+                        },
+                        "scenario": "Giả sử một nạn nhân đuối nước khác được cứu kịp, chỉ cần vài nhịp thổi ngạt tại bãi biển đã thở lại, tỉnh táo hoàn toàn (ROSC tại hiện trường).",
+                        "question": "Khuyến cáo theo dõi sau đó đối với nạn nhân đuối nước đã tỉnh tại hiện trường là gì?",
+                        "options": [
+                              "Bắt buộc chuyển viện theo dõi ít nhất 4–6 giờ để phát hiện sớm hội chứng suy hô hấp cấp muộn (ARDS).",
+                              "Cho về nhà ngay vì đã tỉnh táo hoàn toàn.",
+                              "Chỉ cần uống 1 liều kháng sinh dự phòng rồi về.",
+                              "Cho thở oxy 100% tại nhà trong 1 giờ."
+                        ],
+                        "correct": 0,
+                        "explanation": "Mọi nạn nhân đuối nước đạt ROSC tại hiện trường — kể cả khi chỉ cần vài nhịp thổi ngạt — bắt buộc chuyển viện theo dõi tối thiểu 4–6 giờ vì nguy cơ phù phổi/ARDS tiến triển muộn."
+                  }
+            ]
+      },
+      {
+            "id": 12,
+            "domain": "Tình huống đặc biệt",
+            "title": "Ca 12: Ngộ độc cấp (LAST, CCB/BB, TCA), Phản vệ & Hen/COPD",
+            "steps": [
+                  {
+                        "monitor": {
+                              "hr": "36",
+                              "bp": "62/38",
+                              "spo2": "92%",
+                              "etco2": "--",
+                              "rhythm": "Nhịp chậm nặng, QRS giãn rộng — Vừa gây tê đám rối bằng Bupivacaine"
+                        },
+                        "scenario": "Bệnh nhân 40 tuổi đang được gây tê vùng bằng Bupivacaine liều cao đột ngột co giật, tụt huyết áp 62/38 mmHg, QRS giãn rộng (Ngộ độc thuốc tê toàn thân — LAST).",
+                        "question": "Thuốc giải độc đặc hiệu cần truyền sớm song song với hồi sức chuẩn trong LAST là gì?",
+                        "options": [
+                              "Tiêm Lidocaine 1,5 mg/kg IV để chống loạn nhịp do Bupivacaine.",
+                              "Truyền sớm Nhũ dịch lipid 20% (ILE — bolus 1,5 mL/kg sau đó truyền duy trì 0,25 mL/kg/phút), Benzodiazepines cắt co giật và NaHCO₃ nếu QRS rộng; tránh Lidocaine.",
+                              "Tiêm Naloxone 2 mg IV.",
+                              "Không dùng nhũ dịch lipid vì ILE chỉ có hại trong mọi ngộ độc."
+                        ],
+                        "correct": 1,
+                        "explanation": "Trong LAST (Bupivacaine, Lidocaine), truyền sớm nhũ dịch lipid 20% (ILE) là liệu pháp cứu sống hàng đầu song song ACLS; cắt co giật bằng Benzodiazepines (tránh Propofol) và không dùng Lidocaine. Ngược lại, lưu ý cập nhật 2025: ILE KHÔNG còn được xem là hữu ích trong ngộ độc Chẹn kênh Canxi (CCB) và Chẹn Beta (BB) — hai loại này điều trị bằng Insulin liều cao (HIE) + vận mạch, Calcium (cho CCB) hoặc Glucagon 3–10 mg (cho BB)."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "136",
+                              "bp": "60/35",
+                              "spo2": "86%",
+                              "etco2": "--",
+                              "rhythm": "Nhịp nhanh xoang, phù thanh quản nhanh, nổi mề đay toàn thân sau tiêm kháng sinh"
+                        },
+                        "scenario": "Bệnh nhân nữ 29 tuổi sau tiêm kháng sinh 3 phút xuất hiện khó thở rít thanh quản, tụt huyết áp nặng 60/35 mmHg (cận ngừng tim) dù vẫn còn mạch cảnh yếu. Bệnh nhân có tiền sử đang dùng thuốc chẹn beta.",
+                        "question": "Liều Epinephrine và thuốc hỗ trợ khi kháng trị trên nền chẹn beta là gì?",
+                        "options": [
+                              "Chỉ tiêm dưới da 0,3 mg Epinephrine và chờ 15 phút.",
+                              "Truyền ngay Nhũ dịch lipid 20% và Atropine 3 mg.",
+                              "Tiêm Epinephrine IV 0,05–0,1 mg (thay vì tiêm bắp khi đã trụy mạch nặng còn mạch; nếu đã ngừng tim chuyển ngay 1 mg IV/IO), kiểm soát đường thở sớm, truyền dịch 1 L/lần (4–8 L), và dùng Glucagon 1–5 mg IV nếu kháng trị do chẹn beta.",
+                              "Chỉ dùng Corticoid và kháng Histamin đường uống."
+                        ],
+                        "correct": 2,
+                        "explanation": "Trong sốc phản vệ tiến triển tụt áp nặng/cận ngừng tim, dùng Epinephrine IV 0,05–0,1 mg (chuyển 1 mg IV/IO nếu đã ngừng tim), bảo vệ đường thở sớm vì phù thanh quản nhanh, bù dịch mạnh (từng bolus 1 L) và dùng Glucagon 1–5 mg IV nếu bệnh nhân đang dùng chẹn beta kháng trị Epinephrine."
+                  },
+                  {
+                        "monitor": {
+                              "hr": "0",
+                              "bp": "--/--",
+                              "spo2": "--",
+                              "etco2": "Mất sóng đột ngột",
+                              "rhythm": "Bệnh nhân hen phế quản nặng đã đặt ETT đột ngột tụt áp và mất sóng EtCO₂"
+                        },
+                        "scenario": "Bệnh nhân hen phế quản ác tính ngừng tim đã được đặt ETT. Đột nhiên áp lực đường thở tăng vọt, bóp bóng rất nặng tay, SpO₂ tụt và sóng EtCO₂ biến mất.",
+                        "question": "Quy trình rà soát 4 nguyên nhân cơ học tức thì và nguyên tắc thông khí cho hen/COPD là gì?",
+                        "options": [
+                              "Rút bỏ ống nội khí quản ngay lập tức trước khi kiểm tra gì khác.",
+                              "Tăng tần số bóp bóng lên 30 lần/phút và tăng PEEP lên 15 cmH₂O để ép phổi nở ra.",
+                              "Tiêm ngay Sodium bicarbonate 200 mEq mà không cần kiểm tra ống nội khí quản.",
+                              "Rà soát quy tắc DOPE (Dislodged tube – tuột ống, Obstructed tube – tắc ống, Pneumothorax – tràn khí màng phổi, Equipment failure – lỗi thiết bị); thông khí tần số chậm hơn và Vt nhỏ hơn (ngắt kết nối ngắn nếu auto-PEEP)."
+                        ],
+                        "correct": 3,
+                        "explanation": "Khi bệnh nhân đặt ống đột ngột xấu đi, lập tức rà soát quy tắc DOPE. Với hen/COPD nặng, tránh bẫy khí (auto-PEEP) và tràn khí màng phổi áp lực bằng cách thông khí tần số chậm hơn, thể tích lưu thông nhỏ hơn, có thể ép nhẹ thành ngực bên lúc thở ra hoặc ngắt kết nối máy thở ngắn để xả khí cạm."
+                  }
+            ]
+      }
+];
+
+    const CONFIDENCE_ITEMS = [
+      "Nhận diện sớm ngừng tim (≤ 10s, thở ngáp cá) & Ép tim chất lượng cao (CCF ≥ 60%)",
+      "Phá rung sớm, Pre-charging 15s & xử trí VF/pVT kháng trị",
+      "Quản lý đường thở nâng cao không ngắt ép tim & đọc sóng EtCO₂",
+      "Thiết lập đường truyền (IV đầu tay → IO sau 2 lần) & Tầm soát 5H–5T",
+      "Chăm sóc Post-ROSC (SpO₂, PaCO₂, MAP ≥ 65, PCI, TTM 32–37,5°C)",
+      "Xử trí SVT, AF/AFL theo tiêu chuẩn CASH (AHA 2025 vs Singapore 2026)",
+      "Xử trí VT đơn hình, Xoắn đỉnh (tắt Sync + MgSO₄) & Nhịp chậm (Atropine/TCP)",
+      "Tình huống đặc biệt (PE, Đuối nước, Thai kỳ ≥ 20 tuần, Ngộ độc, Phản vệ, DOPE)"
+    ];
+
+    // ==================== STATE MANAGEMENT ====================
+    const STORAGE_KEY = "acls_trainer_v1_state";
+    let state = loadState();
+    let currentCaseIdx = 0;
+    let currentStepIdx = 0;
+
+    function defaultState() {
+      return {
+        answers: {}, // key: "caseId_stepIdx" -> { selected, correct }
+        reflection: {
+          mindset: "",
+          pitfalls: "",
+          team: "",
+          local: "",
+          notes: ""
+        },
+        confidence: {}
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return defaultState();
+        const parsed = JSON.parse(raw);
+        return {
+          answers: parsed.answers || {},
+          reflection: Object.assign(defaultState().reflection, parsed.reflection || {}),
+          confidence: parsed.confidence || {}
+        };
+      } catch (e) {
+        return defaultState();
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    // ==================== TAB NAVIGATION ====================
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.dataset.tab).classList.add("active");
+        if (btn.dataset.tab === "part3") renderReflectionStats();
+      });
+    });
+
+    // ==================== RENDER PART 1: 5H-5T ====================
+    function renderHT() {
+      const grid = document.getElementById("ht-grid");
+      grid.innerHTML = HT_DATA.map((item, idx) => `
+        <div class="ht-card" onclick="this.classList.toggle('open')">
+          <div class="ht-head">
+            <span>${item.code}: ${item.name}</span>
+            <span style="font-size:0.8rem;color:var(--accent);">▼</span>
+          </div>
+          <div class="ht-body">
+            <div><strong>Gợi ý / POCUS:</strong> ${item.hint}</div>
+            <div style="margin-top:4px;"><strong>Xử trí:</strong> ${item.action}</div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    // ==================== RENDER PART 2: CASE SIMULATOR ====================
+    function isCaseCompleted(c) {
+      return c.steps.every((_, sIdx) => state.answers[`${c.id}_${sIdx}`]);
+    }
+
+    function updateHeaderProgress() {
+      const doneCases = CASES.filter(isCaseCompleted).length;
+      const allAns = Object.values(state.answers);
+      const correctCount = allAns.filter(a => a.correct).length;
+      document.getElementById("hdr-cases").textContent = `Ca hoàn thành: ${doneCases}/${CASES.length}`;
+      document.getElementById("hdr-score").textContent = `Điểm: ${correctCount}/${allAns.length}`;
+    }
+
+    function renderCaseList() {
+      const list = document.getElementById("case-list");
+      list.innerHTML = CASES.map((c, idx) => {
+        const done = isCaseCompleted(c);
+        const cls = ["case-item", idx === currentCaseIdx ? "active" : "", done ? "done" : ""].filter(Boolean).join(" ");
+        const cScore = c.steps.filter((_, sIdx) => state.answers[`${c.id}_${sIdx}`]?.correct).length;
+        return `
+          <button class="${cls}" onclick="selectCase(${idx})">
+            <span>${c.title}</span>
+            <span class="badge ${done ? "badge-green" : "badge-blue"}">${done ? `${cScore}/${c.steps.length}` : `${c.steps.length} bước`}</span>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectCase(idx) {
+      currentCaseIdx = idx;
+      currentStepIdx = 0;
+      renderCaseList();
+      renderCurrentStep();
+    }
+
+    function renderCurrentStep() {
+      const c = CASES[currentCaseIdx];
+      const step = c.steps[currentStepIdx];
+      const key = `${c.id}_${currentStepIdx}`;
+      const saved = state.answers[key];
+
+      document.getElementById("case-category").textContent = c.domain;
+      document.getElementById("case-title").textContent = c.title;
+
+      // Step pills
+      const pills = document.getElementById("step-pills");
+      pills.innerHTML = c.steps.map((_, sIdx) => {
+        const ans = state.answers[`${c.id}_${sIdx}`];
+        let cls = "step-pill";
+        if (sIdx === currentStepIdx) cls += " current";
+        else if (ans) cls += ans.correct ? " correct" : " wrong";
+        return `<span class="${cls}" style="cursor:pointer;" onclick="jumpToStep(${sIdx})">Bước ${sIdx + 1}</span>`;
+      }).join("");
+
+      // Monitor
+      document.getElementById("mon-hr").textContent = step.monitor.hr;
+      document.getElementById("mon-bp").textContent = step.monitor.bp;
+      document.getElementById("mon-spo2").textContent = step.monitor.spo2;
+      document.getElementById("mon-etco2").textContent = step.monitor.etco2;
+      document.getElementById("mon-rhythm").textContent = step.monitor.rhythm;
+
+      // Scenario & Question
+      document.getElementById("scenario-text").textContent = step.scenario;
+      document.getElementById("question-text").textContent = `Quyết định ${currentStepIdx + 1}/${c.steps.length}: ${step.question}`;
+
+      // Options
+      const keys = ["A", "B", "C", "D"];
+      const optList = document.getElementById("options-list");
+      optList.innerHTML = step.options.map((opt, oIdx) => {
+        let cls = "opt-btn";
+        if (saved) {
+          if (oIdx === step.correct) cls += " correct";
+          else if (oIdx === saved.selected) cls += " wrong";
+        }
+        return `
+          <button class="${cls}" ${saved ? "disabled" : ""} onclick="answerStep(${oIdx})">
+            <span class="opt-key">${keys[oIdx]}</span>
+            <span>${opt}</span>
+          </button>
+        `;
+      }).join("");
+
+      // Feedback
+      const fb = document.getElementById("feedback-box");
+      const fbTitle = document.getElementById("feedback-title");
+      const fbDetail = document.getElementById("feedback-detail");
+      const nextBtn = document.getElementById("next-step-btn");
+
+      if (saved) {
+        fb.className = "feedback-box show " + (saved.correct ? "is-correct" : "is-wrong");
+        fbTitle.textContent = saved.correct
+          ? `✓ Chính xác (Đáp án ${keys[step.correct]})`
+          : `✕ Chưa tối ưu — Đáp án đúng là ${keys[step.correct]}`;
+        fbDetail.textContent = step.explanation;
+        if (currentStepIdx < c.steps.length - 1) {
+          nextBtn.textContent = "Bước tiếp theo →";
+        } else if (currentCaseIdx < CASES.length - 1) {
+          nextBtn.textContent = "Chuyển sang Ca tiếp theo →";
+        } else {
+          nextBtn.textContent = "Sang Phần 3: Tự suy ngẫm →";
+        }
+      } else {
+        fb.className = "feedback-box";
+      }
+
+      updateHeaderProgress();
+    }
+
+    function jumpToStep(sIdx) {
+      currentStepIdx = sIdx;
+      renderCurrentStep();
+    }
+
+    function answerStep(oIdx) {
+      const c = CASES[currentCaseIdx];
+      const step = c.steps[currentStepIdx];
+      const key = `${c.id}_${currentStepIdx}`;
+      state.answers[key] = {
+        selected: oIdx,
+        correct: oIdx === step.correct
+      };
+      saveState();
+      renderCaseList();
+      renderCurrentStep();
+    }
+
+    function nextStep() {
+      const c = CASES[currentCaseIdx];
+      if (currentStepIdx < c.steps.length - 1) {
+        currentStepIdx++;
+        renderCurrentStep();
+      } else if (currentCaseIdx < CASES.length - 1) {
+        selectCase(currentCaseIdx + 1);
+      } else {
+        document.querySelector('[data-tab="part3"]').click();
+      }
+    }
+
+    function restartCurrentCase() {
+      const c = CASES[currentCaseIdx];
+      c.steps.forEach((_, sIdx) => delete state.answers[`${c.id}_${sIdx}`]);
+      saveState();
+      currentStepIdx = 0;
+      renderCaseList();
+      renderCurrentStep();
+    }
+
+    function resetAllProgress() {
+      if (!confirm("Bạn có chắc muốn xóa toàn bộ kết quả 12 ca để làm lại từ đầu?")) return;
+      state.answers = {};
+      saveState();
+      currentStepIdx = 0;
+      renderCaseList();
+      renderCurrentStep();
+      renderReflectionStats();
+    }
+
+    function sendLessonToReflection() {
+      const c = CASES[currentCaseIdx];
+      const step = c.steps[currentStepIdx];
+      const noteLine = `[${c.title} - Bước ${currentStepIdx + 1}]: ${step.explanation}`;
+      const cur = state.reflection.notes ? state.reflection.notes.trim() : "";
+      if (!cur.includes(noteLine)) {
+        state.reflection.notes = cur ? `${cur}\n\n${noteLine}` : noteLine;
+        saveState();
+        document.getElementById("ref-notes").value = state.reflection.notes;
+      }
+      alert("Đã lưu bài học từ bước này vào Mục 5 ở Phần 3 (Tự suy ngẫm).");
+    }
+
+    // ==================== RENDER PART 3: REFLECTION ====================
+    function initReflection() {
+      const fields = ["mindset", "pitfalls", "team", "local", "notes"];
+      fields.forEach(f => {
+        const el = document.getElementById(`ref-${f}`);
+        el.value = state.reflection[f] || "";
+        el.addEventListener("input", () => {
+          state.reflection[f] = el.value;
+          saveState();
+        });
+      });
+      renderConfidence();
+      renderReflectionStats();
+    }
+
+    function renderConfidence() {
+      const container = document.getElementById("confidence-list");
+      container.innerHTML = CONFIDENCE_ITEMS.map((label, idx) => {
+        const score = state.confidence[idx] || 0;
+        const stars = [1, 2, 3, 4, 5].map(n =>
+          `<button class="star-btn ${score >= n ? "active" : ""}" onclick="setConfidence(${idx}, ${n})">${n}★</button>`
+        ).join("");
+        return `
+          <div class="star-row">
+            <span style="font-size:0.9rem;">${idx + 1}. ${label}</span>
+            <div class="stars">${stars}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function setConfidence(idx, val) {
+      state.confidence[idx] = val;
+      saveState();
+      renderConfidence();
+    }
+
+    function renderReflectionStats() {
+      const domains = {};
+      const mistakes = [];
+      CASES.forEach(c => {
+        if (!domains[c.domain]) domains[c.domain] = { total: 0, answered: 0, correct: 0 };
+        c.steps.forEach((step, sIdx) => {
+          domains[c.domain].total++;
+          const ans = state.answers[`${c.id}_${sIdx}`];
+          if (ans) {
+            domains[c.domain].answered++;
+            if (ans.correct) domains[c.domain].correct++;
+            else {
+              mistakes.push({
+                caseTitle: c.title,
+                stepNum: sIdx + 1,
+                question: step.question,
+                explanation: step.explanation
+              });
+            }
+          }
+        });
+      });
+
+      const statsEl = document.getElementById("reflection-stats");
+      statsEl.innerHTML = Object.entries(domains).map(([name, d]) => {
+        const pct = d.answered ? Math.round((d.correct / d.answered) * 100) : 0;
+        const cls = d.answered === 0 ? "" : pct >= 80 ? "success" : pct >= 50 ? "warning" : "danger";
+        return `
+          <div class="kpi-box ${cls}">
+            <div class="kpi-title">${name}</div>
+            <div class="kpi-val">${d.correct}/${d.answered} đúng (${pct}%)</div>
+            <div style="font-size:0.8rem;color:var(--muted);">Đã làm ${d.answered}/${d.total} bước</div>
+          </div>
+        `;
+      }).join("");
+
+      const mistakeEl = document.getElementById("mistake-review");
+      if (mistakes.length === 0) {
+        const totalAns = Object.keys(state.answers).length;
+        mistakeEl.innerHTML = totalAns > 0
+          ? `<span style="color:var(--success);font-weight:600;">Tuyệt vời! Bạn chưa sai câu nào trong ${totalAns} bước đã làm.</span>`
+          : "Chưa có dữ liệu làm bài — hãy thực hành các ca ở Phần 2 để hệ thống tự tổng hợp điểm cần ôn.";
+      } else {
+        mistakeEl.innerHTML = mistakes.map(m => `
+          <div style="background:var(--danger-bg);border-left:3px solid var(--danger);padding:10px 12px;border-radius:6px;margin-bottom:8px;">
+            <div style="font-weight:700;color:#7f1d1d;">${m.caseTitle} — Bước ${m.stepNum}</div>
+            <div style="margin:2px 0;"><em>${m.question}</em></div>
+            <div style="font-size:0.86rem;color:#334155;">→ ${m.explanation}</div>
+          </div>
+        `).join("");
+      }
+    }
+
+    function buildReflectionMarkdown() {
+      const lines = [
+        "# SỔ TAY TỰ SUY NGẪM ACLS (2025–2026)",
+        `Ngày xuất: ${new Date().toLocaleString("vi-VN")}`,
+        "",
+        "## 1. Thay đổi tư duy cốt lõi",
+        state.reflection.mindset || "(Chưa ghi)",
+        "",
+        "## 2. Bẫy lâm sàng dễ mắc",
+        state.reflection.pitfalls || "(Chưa ghi)",
+        "",
+        "## 3. Kế hoạch hành động (Team Leader / CPR Coach)",
+        state.reflection.team || "(Chưa ghi)",
+        "",
+        "## 4. Đối chiếu thực tế tại đơn vị công tác",
+        state.reflection.local || "(Chưa ghi)",
+        "",
+        "## 5. Ghi chú tự do & Bài học từ các ca",
+        state.reflection.notes || "(Chưa ghi)",
+        "",
+        "## 6. Tự đánh giá mức độ tự tin",
+        ...CONFIDENCE_ITEMS.map((item, idx) => `- ${item}: ${state.confidence[idx] || 0}/5 sao`)
+      ];
+      return lines.join("\n");
+    }
+
+    function copyReflectionMarkdown() {
+      const md = buildReflectionMarkdown();
+      navigator.clipboard.writeText(md).then(() => {
+        document.getElementById("export-status").textContent = "Đã sao chép toàn bộ ghi chú Markdown vào bộ nhớ tạm.";
+      }).catch(() => {
+        document.getElementById("export-status").textContent = "Không thể truy cập clipboard tự động; hãy dùng nút Tải file (.md).";
+      });
+    }
+
+    function downloadReflectionMarkdown() {
+      const md = buildReflectionMarkdown();
+      const blob = new Blob([md], { type: "text/markdown;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "acls-tu-suy-ngam-2025-2026.md";
+      a.click();
+      URL.revokeObjectURL(url);
+      document.getElementById("export-status").textContent = "Đã tải xuống file acls-tu-suy-ngam-2025-2026.md.";
+    }
+
+    // ==================== BOOT ====================
+    renderHT();
+    renderCaseList();
+    renderCurrentStep();
+    initReflection();
+  </script>
+</body>
+</html>

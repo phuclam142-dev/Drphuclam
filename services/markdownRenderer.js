@@ -22,6 +22,16 @@ function injectDriveEmbeds(html) {
 }
 
 /**
+ * Replace [app:id] shortcodes with responsive same-origin interactive app iframes.
+ */
+function injectAppEmbeds(html) {
+  return html.replace(/<p>\s*\[app:([a-z0-9-]{2,60})\]\s*<\/p>|\[app:([a-z0-9-]{2,60})\]/gi, (m, id1, id2) => {
+    const id = (id1 || id2).toLowerCase();
+    return `<div class="app-embed-wrapper"><div class="app-embed-bar"><span>Ứng dụng học tập tương tác</span><a href="/apps/${id}.html" target="_blank" rel="noopener">Mở toàn màn hình ↗</a></div><div class="app-embed"><iframe src="/apps/${id}.html" loading="lazy" allowfullscreen title="Ứng dụng học tập tương tác"></iframe></div></div>`;
+  });
+}
+
+/**
  * Shared article Markdown renderer used by both public post pages and admin live preview.
  * Applies XSS sanitization, optional TOC extraction, clinical care-card styling, and Google Drive embeds.
  */
@@ -53,8 +63,9 @@ function renderArticleMarkdown(markdownText, { withToc = false } = {}) {
   });
 
   rawHtml = injectDriveEmbeds(rawHtml);
+  rawHtml = injectAppEmbeds(rawHtml);
 
   return { html: rawHtml, toc };
 }
 
-module.exports = { renderArticleMarkdown, injectDriveEmbeds };
+module.exports = { renderArticleMarkdown, injectDriveEmbeds, injectAppEmbeds };
