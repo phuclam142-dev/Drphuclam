@@ -68,6 +68,24 @@
         <label>Thông tin liên hệ</label>
         <input type="text" name="contact_info" value="<%= settings.contact_info || '' %>">
       </div>
+      <hr style="margin:16px 0;border:none;border-top:1px solid var(--border-light);">
+      <h3 style="margin:0 0 10px;font-size:14px;color:var(--teal-dark);">🔍 SEO Google &amp; Kết nối Mạng xã hội</h3>
+      <div class="form-group">
+        <label>Địa chỉ web chính thức (Canonical URL)</label>
+        <input type="url" name="public_base_url" value="<%= settings.public_base_url || '' %>" placeholder="https://bs-ngo-van-phuc-lam-blog-0crb.onrender.com">
+      </div>
+      <div class="form-group">
+        <label>Mã xác minh Google Search Console</label>
+        <input type="text" name="google_site_verification" value="<%= settings.google_site_verification || '' %>" placeholder='Dán mã xác minh hoặc cả thẻ <meta name="google-site-verification" ...>'>
+      </div>
+      <div class="form-group">
+        <label>Link Facebook Fanpage</label>
+        <input type="url" name="facebook_page_url" value="<%= settings.facebook_page_url || '' %>" placeholder="https://www.facebook.com/...">
+      </div>
+      <div class="form-group">
+        <label>Link Zalo (OA hoặc cá nhân)</label>
+        <input type="url" name="zalo_url" value="<%= settings.zalo_url || '' %>" placeholder="https://zalo.me/...">
+      </div>
       <button type="submit" class="btn btn-primary">💾 Lưu cài đặt</button>
     </form>
   </div>
@@ -103,7 +121,7 @@
         </div>
         <div class="form-group">
           <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
-            <input type="checkbox" name="allow_social_sharing" value="1" style="width:auto;" <%= settings.allow_social_sharing === '1' ? 'checked' : '' %>>
+            <input type="checkbox" name="allow_social_sharing" value="1" style="width:auto;" <%= settings.allow_social_sharing !== '0' ? 'checked' : '' %>>
             <span>Hiện nút Chia sẻ Facebook / Zalo dưới bài viết</span>
           </label>
         </div>

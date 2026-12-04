@@ -5,13 +5,46 @@
     '@context': 'https://schema.org',
     '@type': 'MedicalWebPage',
     headline: post.title,
+    description: metaDescription,
+    image: ogImage,
+    url: shareUrl,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': shareUrl },
     datePublished: post.published_at || post.created_at,
     dateModified: post.reviewed_at || post.updated_at || post.published_at,
-    author: { '@type': 'Person', name: post.author_name },
-    reviewedBy: { '@type': 'Person', name: post.author_name }
+    author: { '@type': 'Physician', name: post.author_name },
+    reviewedBy: { '@type': 'Person', name: post.author_name },
+    publisher: {
+      '@type': 'Organization',
+      name: (typeof settings !== 'undefined' && settings.blog_name) ? settings.blog_name : 'BS. Ngô Văn Phúc Lâm'
+    }
+  };
+  const breadcrumbItems = [
+    { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: (baseUrl || '') + '/' }
+  ];
+  if (post.category_name && post.category_slug) {
+    breadcrumbItems.push({
+      '@type': 'ListItem',
+      position: 2,
+      name: post.category_name,
+      item: (baseUrl || '') + '/category/' + post.category_slug
+    });
+  }
+  breadcrumbItems.push({
+    '@type': 'ListItem',
+    position: breadcrumbItems.length + 1,
+    name: post.title,
+    item: shareUrl
+  });
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: breadcrumbItems
   };
 %>
-<script type="application/ld+json"><%- JSON.stringify(articleSchema) %></script>
+<script type="application/ld+json"><%- JSON.stringify(articleSchema).replace(/<\//g, '<\\/') %></script>
+<script type="application/ld+json"><%- JSON.stringify(breadcrumbSchema).replace(/<\//g, '<\\/') %></script>
+
+<div id="readingProgressBar" aria-hidden="true"></div>
 
 <div class="wrapper-page portal-main inner-page-main">
   <div class="portal-grid">
@@ -118,6 +151,9 @@
               <button type="button" class="btn-share btn-share-copy" onclick="copyShareLink('<%= shareUrl %>', this)">
                 Sao chép link (Zalo / Messenger)
               </button>
+              <a href="#commentsSection" class="btn-share btn-share-comment">
+                💬 Bình luận (<%= comments.length %>)
+              </a>
             </div>
             <span id="shareLocalHint" style="display:none;width:100%;font-size:11.5px;color:#9a3412;">
               Lưu ý: Bạn đang xem trên máy cá nhân (localhost). Hãy mở bằng link Cloud/Tunnel để Facebook lấy được ảnh bìa và tiêu đề bài viết.
@@ -134,7 +170,7 @@
         </div>
 
         <!-- Moderated Comments Section -->
-        <section class="comments-section">
+        <section class="comments-section" id="commentsSection">
           <h2>Bình luận của bạn đọc (<%= comments.length %>)</h2>
 
           <% if (commentSuccess) { %>
@@ -262,6 +298,20 @@ function copyShareLink(url, btn) {
     done();
   }
 }
+
+(function initReadingProgress() {
+  const bar = document.getElementById('readingProgressBar');
+  const article = document.getElementById('content-wrapper-box');
+  if (!bar || !article) return;
+  const update = () => {
+    const rect = article.getBoundingClientRect();
+    const total = Math.max(1, article.offsetHeight - window.innerHeight * 0.6);
+    const passed = Math.min(total, Math.max(0, -rect.top + window.innerHeight * 0.15));
+    bar.style.width = Math.round((passed / total) * 100) + '%';
+  };
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();
 </script>
 
 <%- include('../partials/footer') %>

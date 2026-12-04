@@ -62,7 +62,9 @@ async function run() {
       PORT: String(TEST_PORT),
       DB_PATH: TEMP_DB,
       UPLOAD_DIR: TEMP_UPLOAD_DIR,
-      SESSION_SECRET: 'test-secret'
+      SESSION_SECRET: 'test-secret',
+      TURSO_DATABASE_URL: '',
+      TURSO_AUTH_TOKEN: ''
     },
     stdio: ['ignore', 'pipe', 'pipe']
   });
@@ -258,6 +260,55 @@ async function run() {
     const backupDbRes = await req(jar, '/admin/backup/sqlite');
     assert.strictEqual(backupDbRes.status, 200);
     assert(backupDbRes.text.startsWith('SQLite format 3'), 'SQLite backup should return valid SQLite file');
+
+    // 11. SEO & Engagement checks (title, WebSite/FAQPage/BreadcrumbList JSON-LD, robots, sitemap, noindex search, GSC meta)
+    r = await req(readerJar, '/');
+    assert.strictEqual(r.status, 200);
+    assert(!r.text.includes('<title>BS. Ngô Văn Phúc Lâm | BS. Ngô Văn Phúc Lâm</title>'), 'Homepage title should not duplicate siteName');
+    assert(r.text.includes('"@type":"WebSite"') || r.text.includes('"@type": "WebSite"'), 'Homepage should include WebSite JSON-LD');
+    assert(r.text.includes('Đặt câu hỏi cho Bác sĩ'), 'Sidebar should show engagement CTA');
+
+    r = await req(readerJar, '/robots.txt');
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('Sitemap:'));
+
+    r = await req(readerJar, '/sitemap.xml');
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('<urlset'));
+
+    r = await req(readerJar, '/search?q=huyet');
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('noindex, follow'), 'Search page should have noindex, follow');
+
+    r = await req(readerJar, '/hoi-dap');
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('FAQPage'), 'FAQ page with public answers should include FAQPage JSON-LD');
+
+    r = await req(readerJar, `/post/${slug}`);
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('BreadcrumbList'), 'Post page should include BreadcrumbList JSON-LD');
+    assert(r.text.includes('readingProgressBar'), 'Post page should include reading progress bar');
+
+    const settingsPage = await req(jar, '/admin/settings');
+    csrf = extractCsrf(settingsPage.text);
+    const settingsRes = await req(jar, '/admin/settings', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        _csrf: csrf,
+        blog_name: 'BS. Ngô Văn Phúc Lâm',
+        blog_tagline: 'Chuyên khoa Nội khoa · Da liễu · Thẩm mỹ nội khoa',
+        blog_description: 'Cổng thông tin y khoa',
+        posts_per_page: '8',
+        google_site_verification: '<meta name="google-site-verification" content="test-gsc-token-123" />',
+        facebook_page_url: 'https://www.facebook.com/bsngovanphuclam'
+      }).toString()
+    });
+    assert.strictEqual(settingsRes.status, 302);
+
+    r = await req(readerJar, '/');
+    assert(r.text.includes('<meta name="google-site-verification" content="test-gsc-token-123">'), 'GSC token should be extracted and rendered');
+    assert(r.text.includes('https://www.facebook.com/bsngovanphuclam'), 'Facebook Fanpage URL should render in sidebar/schema');
 
     console.log('ALL_TESTS_PASSED');
   } catch (err) {

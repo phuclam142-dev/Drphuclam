@@ -57,16 +57,17 @@ router.use(asyncHandler(async (req, res, next) => {
   res.locals.popularPosts = popularPosts;
   res.locals.allowComments = settings.allow_comments !== '0';
   res.locals.allowQuestions = settings.allow_questions !== '0';
-  res.locals.allowSocialSharing = settings.allow_social_sharing === '1';
+  res.locals.allowSocialSharing = settings.allow_social_sharing !== '0';
   res.locals.ogImage = toAbsoluteUrl(res.locals.baseUrl || '', '/images/banner.jpg');
   res.locals.ogType = 'website';
-  res.locals.canonicalUrl = (res.locals.baseUrl || '') + req.originalUrl;
+  res.locals.canonicalUrl = (res.locals.baseUrl || '') + req.path;
   next();
 }));
 
 // SEO: robots.txt & sitemap.xml
 router.get('/robots.txt', (req, res) => {
   const settings = res.locals.settings || {};
+  res.setHeader('Cache-Control', 'public, max-age=3600');
   res.type('text/plain');
   if (settings.site_maintenance_mode === '1') {
     return res.send('User-agent: *\nDisallow: /\n');
@@ -89,15 +90,20 @@ router.get('/sitemap.xml', asyncHandler(async (req, res) => {
     { loc: `${baseUrl}/acls-trainer`, priority: '0.8' }
   ];
   cats.forEach(c => urls.push({ loc: `${baseUrl}/category/${c.slug}`, priority: '0.7' }));
-  posts.forEach(p => urls.push({
-    loc: `${baseUrl}/post/${p.slug}`,
-    lastmod: (p.updated_at || p.published_at || '').slice(0, 10),
-    priority: '0.9'
-  }));
+  posts.forEach(p => {
+    const rawDate = String(p.updated_at || p.published_at || '').slice(0, 10);
+    const lastmod = /^\d{4}-\d{2}-\d{2}$/.test(rawDate) ? rawDate : '';
+    urls.push({
+      loc: `${baseUrl}/post/${p.slug}`,
+      lastmod,
+      priority: '0.9'
+    });
+  });
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
     urls.map(u => `  <url><loc>${u.loc.replace(/&/g, '&amp;')}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}<priority>${u.priority}</priority></url>`).join('\n') +
     `\n</urlset>`;
+  res.setHeader('Cache-Control', 'public, max-age=3600');
   res.type('application/xml').send(xml);
 }));
 
@@ -143,6 +149,7 @@ router.get('/', asyncHandler(async (req, res) => {
 
   res.render('blog/home', {
     title: settings.blog_name || 'BS. Ngô Văn Phúc Lâm',
+    isHomePage: true,
     pinnedPosts,
     categorySections,
     uncategorizedPosts,
@@ -393,7 +400,7 @@ router.get('/search', asyncHandler(async (req, res) => {
     `).all(`%${q}%`, `%${q}%`, `%${q}%`);
   }
 
-  res.render('blog/search', { title: 'Tìm kiếm', posts, query: q });
+  res.render('blog/search', { title: 'Tìm kiếm', metaRobots: 'noindex, follow', posts, query: q });
 }));
 
 module.exports = router;

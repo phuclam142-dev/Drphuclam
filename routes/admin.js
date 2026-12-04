@@ -5,6 +5,7 @@ const path = require('path');
 const fs = require('fs');
 const slugify = require('slugify');
 const bcrypt = require('bcryptjs');
+const initSqlJs = require('sql.js');
 const { getDb } = require('../db/database');
 const db = getDb();
 const { requireAuth } = require('../middleware/auth');
@@ -574,8 +575,40 @@ router.get('/backup/json', asyncHandler(async (req, res) => {
 }));
 
 router.get('/backup/sqlite', asyncHandler(async (req, res) => {
+  const dateTag = new Date().toISOString().slice(0, 10);
   if (db.isCloud) {
-    return res.status(400).send('Đang chạy ở chế độ Turso Cloud. Vui lòng dùng tính năng tải bản sao lưu JSON.');
+    const [categories, posts, comments, documents, questions, settingRows] = await Promise.all([
+      db.prepare('SELECT * FROM categories ORDER BY sort_order, id').all(),
+      db.prepare('SELECT * FROM posts ORDER BY id').all(),
+      db.prepare('SELECT * FROM comments ORDER BY id').all(),
+      db.prepare('SELECT * FROM documents ORDER BY id').all(),
+      db.prepare('SELECT * FROM questions ORDER BY id').all(),
+      db.prepare("SELECT key, value FROM settings WHERE key NOT LIKE 'gdrive_%' ORDER BY key").all()
+    ]);
+
+    const SQL = await initSqlJs();
+    const memDb = new SQL.Database();
+    memDb.exec(`
+      CREATE TABLE categories (id INTEGER PRIMARY KEY, name TEXT, slug TEXT, description TEXT, color TEXT, sort_order INTEGER);
+      CREATE TABLE posts (id INTEGER PRIMARY KEY, title TEXT, slug TEXT, content TEXT, excerpt TEXT, key_takeaways TEXT, medical_references TEXT, cover_image TEXT, category_id INTEGER, status TEXT, is_pinned INTEGER, view_count INTEGER, author_id INTEGER, reviewed_at DATETIME, published_at DATETIME, created_at DATETIME, updated_at DATETIME);
+      CREATE TABLE comments (id INTEGER PRIMARY KEY, post_id INTEGER, author_name TEXT, author_email TEXT, content TEXT, status TEXT, is_author INTEGER, created_at DATETIME);
+      CREATE TABLE documents (id INTEGER PRIMARY KEY, title TEXT, description TEXT, file_path TEXT, file_name TEXT, file_size INTEGER, file_type TEXT, external_url TEXT, category TEXT, download_count INTEGER, created_at DATETIME, author_id INTEGER);
+      CREATE TABLE questions (id INTEGER PRIMARY KEY, sender_name TEXT, sender_contact TEXT, specialty TEXT, question TEXT, answer TEXT, status TEXT, is_public INTEGER, created_at DATETIME, answered_at DATETIME);
+      CREATE TABLE settings (key TEXT PRIMARY KEY, value TEXT);
+    `);
+    const ins = (sql, params) => memDb.run(sql, params.map(v => (v === undefined ? null : v)));
+    for (const c of categories) ins('INSERT INTO categories VALUES (?, ?, ?, ?, ?, ?)', [c.id, c.name, c.slug, c.description || '', c.color || '#23818b', c.sort_order || 0]);
+    for (const p of posts) ins('INSERT INTO posts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [p.id, p.title, p.slug, p.content, p.excerpt || '', p.key_takeaways || '', p.medical_references || '', p.cover_image || '', p.category_id, p.status || 'draft', p.is_pinned || 0, p.view_count || 0, p.author_id, p.reviewed_at, p.published_at, p.created_at, p.updated_at]);
+    for (const cm of comments) ins('INSERT INTO comments VALUES (?, ?, ?, ?, ?, ?, ?, ?)', [cm.id, cm.post_id, cm.author_name, cm.author_email || '', cm.content, cm.status || 'pending', cm.is_author || 0, cm.created_at]);
+    for (const d of documents) ins('INSERT INTO documents VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [d.id, d.title, d.description || '', d.file_path || '', d.file_name || '', d.file_size || 0, d.file_type || '', d.external_url || '', d.category || 'general', d.download_count || 0, d.created_at, d.author_id]);
+    for (const q of questions) ins('INSERT INTO questions VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [q.id, q.sender_name, q.sender_contact || '', q.specialty || 'Nội khoa', q.question, q.answer || '', q.status || 'pending', q.is_public || 0, q.created_at, q.answered_at]);
+    for (const s of settingRows) ins('INSERT INTO settings VALUES (?, ?)', [s.key, s.value]);
+
+    const buf = Buffer.from(memDb.export());
+    memDb.close();
+    res.setHeader('Content-Type', 'application/x-sqlite3');
+    res.setHeader('Content-Disposition', `attachment; filename="bs-lam-blog-${dateTag}.db"`);
+    return res.send(buf);
   }
   if (db.flushSync) db.flushSync();
   const dbFile = process.env.DB_PATH
@@ -584,12 +617,28 @@ router.get('/backup/sqlite', asyncHandler(async (req, res) => {
   if (!fs.existsSync(dbFile)) {
     return res.status(404).send('Không tìm thấy tệp cơ sở dữ liệu SQLite.');
   }
-  const dateTag = new Date().toISOString().slice(0, 10);
   res.download(dbFile, `bs-lam-blog-${dateTag}.db`);
 }));
 
+function sanitizeHttpUrl(raw) {
+  const s = String(raw || '').trim().replace(/\/+$/, '');
+  if (!s) return '';
+  return /^https?:\/\//i.test(s) ? s : '';
+}
+
+function extractGscToken(raw) {
+  const s = String(raw || '').trim();
+  if (!s) return '';
+  const m = s.match(/content\s*=\s*["']([^"']+)["']/i);
+  return (m ? m[1] : s).trim();
+}
+
 router.post('/settings', asyncHandler(async (req, res) => {
-  const { blog_name, blog_tagline, blog_description, posts_per_page, doctor_credentials, doctor_workplace, doctor_philosophy, contact_info } = req.body;
+  const {
+    blog_name, blog_tagline, blog_description, posts_per_page,
+    doctor_credentials, doctor_workplace, doctor_philosophy, contact_info,
+    public_base_url, google_site_verification, facebook_page_url, zalo_url
+  } = req.body;
   const upsert = (key, val) => db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(key, val);
   await upsert('blog_name', blog_name);
   await upsert('blog_tagline', blog_tagline);
@@ -599,6 +648,10 @@ router.post('/settings', asyncHandler(async (req, res) => {
   if (doctor_workplace !== undefined) await upsert('doctor_workplace', doctor_workplace);
   if (doctor_philosophy !== undefined) await upsert('doctor_philosophy', doctor_philosophy);
   if (contact_info !== undefined) await upsert('contact_info', contact_info);
+  if (public_base_url !== undefined) await upsert('public_base_url', sanitizeHttpUrl(public_base_url));
+  if (google_site_verification !== undefined) await upsert('google_site_verification', extractGscToken(google_site_verification));
+  if (facebook_page_url !== undefined) await upsert('facebook_page_url', sanitizeHttpUrl(facebook_page_url));
+  if (zalo_url !== undefined) await upsert('zalo_url', sanitizeHttpUrl(zalo_url));
   res.redirect('/admin/settings?success=settings_saved');
 }));
 

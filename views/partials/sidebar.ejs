@@ -10,6 +10,30 @@
     </form>
   </div>
 
+  <!-- Engagement / Connect Box -->
+  <div class="sidebar-box sidebar-connect-box">
+    <div class="page-title">
+      <span class="page-title-label">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+        Kết nối &amp; Tư vấn
+      </span>
+    </div>
+    <div class="sidebar-connect-body">
+      <p>Có thắc mắc về da liễu, nội khoa hoặc thẩm mỹ nội khoa?</p>
+      <a href="/hoi-dap" class="btn btn-primary btn-sm sidebar-connect-cta">Đặt câu hỏi cho Bác sĩ »</a>
+      <% if (typeof settings !== 'undefined' && (settings.facebook_page_url || settings.zalo_url)) { %>
+        <div class="sidebar-social-links">
+          <% if (settings.facebook_page_url) { %>
+            <a href="<%= settings.facebook_page_url %>" target="_blank" rel="noopener" class="social-pill social-pill-fb">Facebook Fanpage</a>
+          <% } %>
+          <% if (settings.zalo_url) { %>
+            <a href="<%= settings.zalo_url %>" target="_blank" rel="noopener" class="social-pill social-pill-zalo">Zalo</a>
+          <% } %>
+        </div>
+      <% } %>
+    </div>
+  </div>
+
   <!-- Show Category Navigation on inner pages (like hahoangkiem.com inner sidebar) -->
   <% if (currentPath !== '/' && typeof categories !== 'undefined' && categories.length > 0) { %>
     <div class="sidebar-box">

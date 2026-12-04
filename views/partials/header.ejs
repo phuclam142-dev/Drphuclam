@@ -5,13 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <%
     const siteName = (typeof settings !== 'undefined' && settings.blog_name) ? settings.blog_name : 'BS. Ngô Văn Phúc Lâm';
+    const siteTagline = (typeof settings !== 'undefined' && settings.blog_tagline) ? settings.blog_tagline : 'Chuyên khoa Nội khoa · Da liễu · Thẩm mỹ nội khoa';
     const pageDesc = (typeof metaDescription !== 'undefined' && metaDescription)
       ? metaDescription
       : ((typeof settings !== 'undefined' && settings.blog_description) ? settings.blog_description : 'Kiến thức Nội khoa, Da liễu, Thẩm mỹ nội khoa và tản mạn cuộc sống.');
-    const pageTitle = `${title} | ${siteName}`;
+    const onHome = (typeof isHomePage !== 'undefined' && isHomePage) || title === siteName;
+    const pageTitle = onHome ? `${siteName} — ${siteTagline}` : `${title} | ${siteName}`;
     const pageOgImage = (typeof ogImage !== 'undefined' && ogImage) ? ogImage : '';
     const pageCanonical = (typeof canonicalUrl !== 'undefined' && canonicalUrl) ? canonicalUrl : '';
     const pageOgType = (typeof ogType !== 'undefined' && ogType) ? ogType : 'website';
+    const pageRobots = (typeof metaRobots !== 'undefined' && metaRobots) ? metaRobots : 'index, follow, max-image-preview:large, max-snippet:-1';
+    const gscCode = ((typeof settings !== 'undefined' && settings.google_site_verification) ? settings.google_site_verification : (process.env.GOOGLE_SITE_VERIFICATION || '')).trim();
+    const siteBaseUrl = (typeof baseUrl !== 'undefined' && baseUrl) ? baseUrl : '';
+    const avatarPath = (typeof author !== 'undefined' && author && author.avatar) ? author.avatar : '/images/doctor-avatar.jpg';
+    const physicianImg = /^https?:\/\//i.test(avatarPath) ? avatarPath : (siteBaseUrl ? siteBaseUrl + avatarPath : pageOgImage);
+    const sameAsLinks = [];
+    if (typeof settings !== 'undefined' && settings.facebook_page_url) sameAsLinks.push(settings.facebook_page_url);
+    if (typeof settings !== 'undefined' && settings.zalo_url) sameAsLinks.push(settings.zalo_url);
     const physicianSchema = {
       '@context': 'https://schema.org',
       '@type': 'Physician',
@@ -19,9 +29,25 @@
       medicalSpecialty: ['InternalMedicine', 'Dermatology'],
       description: pageDesc
     };
+    if (siteBaseUrl) physicianSchema.url = siteBaseUrl;
+    if (physicianImg) physicianSchema.image = physicianImg;
+    if (sameAsLinks.length > 0) physicianSchema.sameAs = sameAsLinks;
+    const websiteSchema = (onHome && siteBaseUrl) ? {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: siteName,
+      url: siteBaseUrl,
+      potentialAction: {
+        '@type': 'SearchAction',
+        target: `${siteBaseUrl}/search?q={search_term_string}`,
+        'query-input': 'required name=search_term_string'
+      }
+    } : null;
   %>
   <title><%= pageTitle %></title>
   <meta name="description" content="<%= pageDesc %>">
+  <meta name="robots" content="<%= pageRobots %>">
+  <% if (gscCode) { %><meta name="google-site-verification" content="<%= gscCode %>"><% } %>
   <% if (pageCanonical) { %><link rel="canonical" href="<%= pageCanonical %>"><% } %>
   <meta property="og:locale" content="vi_VN">
   <meta property="og:type" content="<%= pageOgType %>">
@@ -38,7 +64,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
-  <script type="application/ld+json"><%- JSON.stringify(physicianSchema) %></script>
+  <script type="application/ld+json"><%- JSON.stringify(physicianSchema).replace(/<\//g, '<\\/') %></script>
+  <% if (websiteSchema) { %><script type="application/ld+json"><%- JSON.stringify(websiteSchema).replace(/<\//g, '<\\/') %></script><% } %>
 </head>
 <body>
   <% if (typeof maintenanceBanner !== 'undefined' && maintenanceBanner) { %>
