@@ -8,6 +8,57 @@ const { extractDriveInfo } = require('../services/googleDrive');
 const { renderArticleMarkdown } = require('../services/markdownRenderer');
 const router = express.Router();
 
+const DERM_STUDY_BOOKS = [
+  {
+    slug: 'benh-ly-mong',
+    title: 'Tự học Bệnh Lý Móng (Baran 3e)',
+    shortTitle: 'Bệnh Lý Móng',
+    subtitle: "Baran's Textbook of Nail Disorders — Ấn bản 3",
+    badge: 'Móng · Baran 3e',
+    accent: '#0d7377',
+    stats: '13 chương · 74 slide · 130 MCQ · 45 Spot Test · 26 Tự luận · 250 Flashcards · 75 ảnh gốc',
+    appUrl: '/apps/tu-hoc/benh-ly-mong/index.html',
+    description: 'Ứng dụng tự học toàn diện 13 chương Bệnh lý Móng (Baran 3e): Giải phẫu đơn vị móng, dấu hiệu thực thể, nhiễm nấm/vi khuẩn/virus, bệnh da viêm, u móng, sinh thiết và phẫu thuật móng.',
+    highlights: [
+      'Đọc sách đủ ý kèm 75 hình ảnh lâm sàng gốc đối chiếu trực tiếp',
+      '130 câu MCQ có giải thích chi tiết & chế độ thi thử tính giờ',
+      '45 câu Spot Test hình ảnh OSCE ẩn chú thích gốc + 26 câu Tự luận Rubric 10đ'
+    ]
+  },
+  {
+    slug: 'benh-ly-toc-da-dau',
+    title: 'Tự học Bệnh Lý Tóc & Da Đầu (Dawber & Van Neste)',
+    shortTitle: 'Tóc & Da Đầu',
+    subtitle: 'Hair and Scalp Disorders — Dawber & Van Neste',
+    badge: 'Tóc & Da đầu · Dawber',
+    accent: '#1d4ed8',
+    stats: '8 chương · 63 slide · 96 MCQ · 40 Spot Test · 20 Tự luận · 183 Flashcards · 58 ảnh gốc',
+    appUrl: '/apps/tu-hoc/benh-ly-toc-da-dau/index.html',
+    description: 'Ứng dụng tự học 8 chương Bệnh lý Tóc & Da đầu: Chu kỳ nang tóc, rụng tóc androgenetic, rụng tóc từng mảng, rụng tóc có sẹo/không sẹo, rậm lông, nấm tóc và bệnh lý da đầu.',
+    highlights: [
+      '8 chương hệ thống hóa từ giải phẫu nang tóc đến điều trị chuyên sâu',
+      '96 câu MCQ + 63 Slide bài giảng tóm tắt trực quan',
+      '40 câu Spot Test hình ảnh OSCE + 20 câu Tự luận kèm 183 Flashcards'
+    ]
+  },
+  {
+    slug: 'nhiem-trung-da',
+    title: 'Tự học Nhiễm Trùng Da (Hall & Hall)',
+    shortTitle: 'Nhiễm Trùng Da',
+    subtitle: 'Skin Infections: Diagnosis and Treatment — Hall & Hall',
+    badge: 'Nhiễm trùng da · Hall',
+    accent: '#b45309',
+    stats: '27 đơn vị · 102 slide · 162 MCQ · 50 Spot Test · 27 Tự luận · 278 Flashcards · 110 ảnh gốc',
+    appUrl: '/apps/tu-hoc/nhiem-trung-da/index.html',
+    description: 'Ứng dụng tự học 27 đơn vị (Mở đầu A–B & Chương 1–25) Nhiễm trùng Da: Vi khuẩn, nấm nông/sâu, virus, ký sinh trùng, STI, nhiễm trùng bàn chân đái tháo đường và tiếp cận chẩn đoán phân biệt.',
+    highlights: [
+      'Phủ trọn 27 đơn vị kiến thức kèm 110 ảnh lâm sàng & vi sinh gốc',
+      '162 câu MCQ phân bổ đều đáp án + 102 Slide bài giảng',
+      '50 câu Spot Test OSCE + 27 câu Tự luận Rubric 10đ + 278 Flashcards'
+    ]
+  }
+];
+
 const asyncHandler = fn => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
 
 function resolveUploadFilePath(req, urlPath) {
@@ -87,7 +138,9 @@ router.get('/sitemap.xml', asyncHandler(async (req, res) => {
     { loc: `${baseUrl}/gioi-thieu`, priority: '0.8' },
     { loc: `${baseUrl}/hoi-dap`, priority: '0.8' },
     { loc: `${baseUrl}/documents`, priority: '0.8' },
-    { loc: `${baseUrl}/acls-trainer`, priority: '0.8' }
+    { loc: `${baseUrl}/acls-trainer`, priority: '0.8' },
+    { loc: `${baseUrl}/tu-hoc`, priority: '0.8' },
+    ...DERM_STUDY_BOOKS.map(b => ({ loc: `${baseUrl}/tu-hoc/${b.slug}`, priority: '0.8' }))
   ];
   cats.forEach(c => urls.push({ loc: `${baseUrl}/category/${c.slug}`, priority: '0.7' }));
   posts.forEach(p => {
@@ -379,6 +432,28 @@ router.get('/acls-trainer', (req, res) => {
   res.render('blog/acls-trainer', {
     title: 'Thực hành ACLS 2025–2026',
     metaDescription: 'Phần mềm tương tác học cốt lõi ACLS 2025–2026, thực chiến 12 ca lâm sàng và sổ tay tự suy ngẫm.'
+  });
+});
+
+// Public Dermatology self-study hub & viewer pages
+router.get('/tu-hoc', (req, res) => {
+  res.render('blog/tu-hoc', {
+    title: 'Trung tâm Tự học Da liễu',
+    metaDescription: 'Bộ 3 ứng dụng tự học Da liễu tương tác (Bệnh lý Móng, Tóc & Da đầu, Nhiễm trùng da): Sách kèm ảnh gốc, Slide 16:9, Trắc nghiệm MCQ, Spot Test hình ảnh OSCE, Tự luận kèm Rubric 10 điểm và Flashcards.',
+    books: DERM_STUDY_BOOKS
+  });
+});
+
+router.get('/tu-hoc/:slug', (req, res) => {
+  const book = DERM_STUDY_BOOKS.find(b => b.slug === req.params.slug);
+  if (!book) {
+    return res.status(404).render('error', { title: 'Không tìm thấy', message: 'Ứng dụng tự học không tồn tại.' });
+  }
+  res.render('blog/tu-hoc-viewer', {
+    title: book.title,
+    metaDescription: book.description,
+    book,
+    books: DERM_STUDY_BOOKS
   });
 });
 

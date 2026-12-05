@@ -1,0 +1,23 @@
+<%- include('../partials/header') %>
+
+<div class="wrapper-page" style="margin-top:16px;margin-bottom:28px;">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;padding:12px 16px;background:#f8fafc;border:1px solid #cfdce0;border-radius:6px;">
+    <div>
+      <h1 style="margin:0;font-size:1.25rem;color:#0f4c81;"><%= book.title %></h1>
+      <div style="font-size:0.85rem;color:#475569;margin-top:2px;"><%= book.stats %></div>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+      <% books.forEach(b => { %>
+        <a href="/tu-hoc/<%= b.slug %>" style="padding:6px 10px;border-radius:5px;font-size:0.82rem;font-weight:600;text-decoration:none;<%= b.slug === book.slug ? 'background:' + b.accent + ';color:#ffffff;border:1px solid ' + b.accent + ';' : 'background:#ffffff;color:#334155;border:1px solid #cbd5e1;' %>"><%= b.shortTitle %></a>
+      <% }) %>
+      <a href="/tu-hoc" style="padding:7px 12px;border:1px solid #0f4c81;border-radius:5px;color:#0f4c81;font-weight:600;text-decoration:none;font-size:0.85rem;">← Danh sách 3 sách</a>
+      <a href="<%= book.appUrl %>" target="_blank" rel="noopener" style="padding:7px 12px;background:#0f4c81;border-radius:5px;color:#ffffff;font-weight:600;text-decoration:none;font-size:0.85rem;">Mở toàn màn hình ↗</a>
+    </div>
+  </div>
+
+  <div style="border:1px solid #cfdce0;border-radius:6px;overflow:hidden;background:#f4f7fb;">
+    <iframe src="<%= book.appUrl %>" style="width:100%;height:calc(100vh - 140px);min-height:800px;border:none;display:block;" title="<%= book.title %>" allowfullscreen></iframe>
+  </div>
+</div>
+
+<%- include('../partials/footer') %>

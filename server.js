@@ -51,6 +51,10 @@ async function startServer() {
     }
   }));
 
+  app.use('/apps/tu-hoc', express.static(path.join(__dirname, 'public', 'apps', 'tu-hoc'), {
+    maxAge: '1d'
+  }));
+
   app.use(express.static(path.join(__dirname, 'public')));
 
   // Fallback for uploaded images/files stored in Turso media_files (survives cloud container restarts)
