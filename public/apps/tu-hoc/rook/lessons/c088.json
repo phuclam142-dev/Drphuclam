@@ -1,0 +1,403 @@
+{
+ "ch": 88,
+ "section": 8,
+ "title_vi": "Mụn trứng cá",
+ "title_en": "Acne",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-28",
+ "objectives": [
+  "Nêu định nghĩa, các yếu tố sinh bệnh then chốt và các loại tổn thương của mụn trứng cá thông thường (nhân, sẩn, mụn mủ, cục, sẹo).",
+  "Nhận biết mụn trứng cá nội tiết (PCOS, tăng sản thượng thận bẩm sinh khởi phát muộn) và các dấu hiệu cần thăm dò nội tiết.",
+  "Phân biệt mụn do thuốc, mụn nghề nghiệp (chloracne) và các bệnh dạng mụn trứng cá trong chẩn đoán phân biệt.",
+  "Trình bày nguyên tắc điều trị theo mức độ: thuốc bôi, kháng sinh, hormone, isotretinoin và các biện pháp an toàn.",
+  "Phân biệt trứng cá tối cấp, trứng cá cụm và mụn trứng cá trước tuổi dậy thì (kể cả đánh giá nội tiết)."
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa, dịch tễ và các bệnh phối hợp (Definition, epidemiology, associated diseases)"
+  },
+  {
+   "t": "Mụn trứng cá do thuốc (Drug-induced acne)"
+  },
+  {
+   "t": "Sinh lý bệnh: viêm, C. acnes, di truyền, chế độ ăn (Pathophysiology)"
+  },
+  {
+   "t": "Đặc điểm lâm sàng, biến thể và chẩn đoán phân biệt (Clinical features, differential diagnosis)"
+  },
+  {
+   "t": "Biến chứng: sẹo, tăng sắc tố, thăm dò nội tiết (Complications, investigations)"
+  },
+  {
+   "t": "Điều trị: thuốc bôi, kháng sinh, hormone, isotretinoin (Management)"
+  },
+  {
+   "t": "Trứng cá tối cấp (Acne fulminans)"
+  },
+  {
+   "t": "Trứng cá cụm (Acne conglobata)"
+  },
+  {
+   "t": "Mụn trứng cá nghề nghiệp - chloracne (Occupational acne)"
+  },
+  {
+   "t": "Mụn trứng cá trước tuổi dậy thì (Prepubertal acne)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Định nghĩa mụn trứng cá thông thường và các yếu tố sinh bệnh then chốt?",
+   "a": "Bệnh viêm mạn tính của đơn vị nang lông - tuyến bã. Sinh bệnh: tăng tiết bã nhờn, biệt hóa nang lông bất thường kèm tăng sừng hóa, tăng cư trú C. acnes và viêm (IL-1 tăng quanh nang lông chưa tổn thương có thể đi trước tăng sừng hóa)."
+  },
+  {
+   "q": "Phân biệt các loại nhân mụn và nhân mụn nào báo hiệu tiên lượng xấu?",
+   "a": "Nhân đóng ~1 mm; >1 mm là nhân lớn (macrocomedo); 'giấy ráp' = nhiều nhân đóng nhỏ ở trán; 'tàu ngầm' >0,5 cm, nằm sâu, đi cùng cục viêm tái phát. Nhân lớn và giấy ráp đáp ứng kém thuốc bôi. Nhân ở giữa mặt xuất hiện sớm = tiên lượng xấu."
+  },
+  {
+   "q": "Sẹo mụn: yếu tố nguy cơ và phân loại?",
+   "a": "Điều trị trì hoãn làm tăng sẹo nên cần điều trị sớm. Bệnh nhân dễ sẹo có đáp ứng miễn dịch thích ứng chiếm ưu thế, dai dẳng. Sẹo teo (mất collagen) hoặc phì đại/lồi (tăng collagen); sẹo lồi lan ra ngoài vùng viêm ban đầu. Tăng sắc tố dai dẳng thường gặp ở da sẫm màu."
+  },
+  {
+   "q": "Khi nào nghĩ đến mụn nội tiết và cần làm gì?",
+   "a": "Mụn nặng, kháng trị, tái phát nhanh, khởi phát đột ngột hoặc kèm rậm lông, rụng tóc androgen, rối loạn kinh nguyệt, gai đen. PCOS (Rotterdam: 2/3 tiêu chí - dư androgen, rối loạn phóng noãn, buồng trứng đa nang) là phổ biến nhất; nghi tăng sản thượng thận bẩm sinh khởi phát muộn (CYP21A2) thì đo 17-OHP đáy hoặc sau kích thích ACTH."
+  },
+  {
+   "q": "Đặc điểm của mụn trứng cá do thuốc và các thuốc điển hình?",
+   "a": "Tổn thương viêm đồng dạng, không có nhân, khởi phát cấp, thường ở vị trí không điển hình. Thuốc: corticosteroid, steroid đồng hóa, lithium, isoniazid, iodide/bromide, vitamin B12, ciclosporin; thuốc ức chế EGFR gây sẩn-mụn mủ nang lông ở >50% bệnh nhân, không nhân."
+  },
+  {
+   "q": "Chloracne (mụn trứng cá clo): nguyên nhân và đặc điểm?",
+   "a": "Do hợp chất thơm đa halogen hóa (dioxin/TCDD mạnh nhất, PCB). Nhiều nhân trứng cá, nang màu rơm đặc hiệu, tổn thương vùng thái dương, sau tai, gò má; mũi thường được miễn trừ; có triệu chứng toàn thân; mô học tuyến bã biến mất."
+  },
+  {
+   "q": "Chẩn đoán phân biệt mụn trứng cá trên mặt?",
+   "a": "Trứng cá đỏ (30-50 tuổi, đỏ bừng, không nhân, không sẹo); viêm da quanh miệng (sẩn mủ trên nền đỏ, chừa viền môi, ngứa, không nhân); viêm nang lông Gram âm sau kháng sinh kéo dài (ngừng kháng sinh, thay ampicillin/trimethoprim hoặc isotretinoin); viêm nang lông Malassezia (thân trên, đơn hình thái, ngứa, trị chống nấm)."
+  },
+  {
+   "q": "Các u tuyến bã/nang lông giống mụn và hội chứng đi kèm cần tầm soát?",
+   "a": "U tuyến bã (sebaceous adenoma) và ung thư tuyến bã gợi hội chứng Muir-Torré (MSH2/MLH1, ung thư đại trực tràng, tiết niệu sinh dục). Fibrofolliculoma 2-4 mm ở mặt gợi Birt-Hogg-Dubé (ung thư thận, đại tràng, tràn khí màng phổi). U tuyến bã dạng sáp giữa mặt (angiofibroma) gợi xơ cứng củ."
+  },
+  {
+   "q": "Nguyên tắc điều trị bôi trong mụn trứng cá nhẹ-trung bình?",
+   "a": "Retinoid bôi (adapalene, tazarotene) và BPO là nền tảng; ưu tiên phối hợp cố định (adapalene/BPO, clindamycin/BPO) mức khuyến cáo cao cho thể sẩn mụn mủ. Tránh đơn trị liệu kháng sinh (bôi hoặc uống) vì kháng thuốc. Bôi lên toàn bộ vùng da dễ mụn do có vi nhân mụn. Tác dụng phụ thường gặp là kích ứng."
+  },
+  {
+   "q": "Kháng sinh uống trong mụn trứng cá: lựa chọn và lưu ý?",
+   "a": "Nhóm cycline là hàng đầu (ưu tiên lymecycline, doxycycline hơn minocycline); chống chỉ định thai kỳ và trẻ <8 tuổi. Minocycline: hội chứng quá mẫn, phản ứng giống lupus. Dùng kèm BPO, giới hạn thời gian (~3 tháng đánh giá lại). Thai kỳ an toàn nhất: BPO và/hoặc erythromycin bôi; erythromycin ưu tiên ở trẻ nhỏ."
+  },
+  {
+   "q": "Vai trò liệu pháp hormone trong mụn ở nữ?",
+   "a": "Chỉ định ở phụ nữ trưởng thành cần tránh thai/kiểm soát kinh nguyệt. COC tăng SHBG, giảm testosterone tự do. Co-cyprindiol tăng nguy cơ huyết khối, nên chuyển sang COC khi đã kiểm soát. Spironolactone 50-100 mg/ngày: rối loạn kinh nguyệt (giảm khi dùng COC), tránh thai nhi nam bị dị tật, không bắt buộc theo dõi kali thường quy."
+  },
+  {
+   "q": "Chỉ định, liều và theo dõi isotretinoin đường uống?",
+   "a": "Liệu pháp hiệu quả nhất, dành cho mụn nặng (cục-nang, cụm) hoặc nguy cơ sẹo vĩnh viễn thất bại điều trị trước đó; không dùng <12 tuổi theo chỉ thị châu Âu. Bắt đầu 0,5 mg/kg/ngày, tăng đến 1 mg/kg/ngày, uống cùng thức ăn nhiều chất béo. Theo dõi lipid máu và men gan ban đầu, 1 tháng, sau đó mỗi 12 tuần."
+  },
+  {
+   "q": "An toàn khi dùng isotretinoin?",
+   "a": "Gây quái thai nặng: chương trình phòng ngừa thai (thử thai trước, trong, 5 tuần sau; tối đa 30 ngày thuốc mỗi lần). Có thể bùng phát mụn sớm (~6%), nguy cơ do nhân lớn và cục: đốt điện nhân lớn trước, prednisolone nếu bùng phát nặng. Không phối hợp tetracycline (tăng áp lực nội sọ lành tính) hay vitamin A. Sàng lọc sức khỏe tâm thần mỗi lần tái khám."
+  },
+  {
+   "q": "Phân biệt trứng cá tối cấp và trứng cá cụm, cách điều trị?",
+   "a": "Tối cấp: nam 13-22 tuổi, khởi phát đột ngột, loét phủ vảy tiết xuất huyết ở ngực/lưng, sốt, đau khớp, tăng bạch cầu, ESR, tiêu xương vô khuẩn, ít nhân; điều trị prednisolone 0,5-1 mg/kg/ngày trước rồi thêm isotretinoin liều thấp. Cụm: âm ỉ, nhiều nhân mọc chùm, đường xoang chảy dịch, không triệu chứng toàn thân; isotretinoin ± steroid."
+  },
+  {
+   "q": "Mụn trứng cá trước tuổi dậy thì: ý nghĩa và xử trí?",
+   "a": "Khởi phát cấp, dai dẳng/nặng hoặc có nam hóa ở 1-7 tuổi phải nghĩ đến bệnh nội tiết (tuổi xương, testosterone, DHEA, LH/FSH, prolactin, 17-OHP). Nhân ở giữa mặt báo hiệu bệnh nặng, có thể dấu hiệu sớm PCOS/hội chứng chuyển hóa. Điều trị: BPO/retinoid bôi; erythromycin uống kèm BPO; isotretinoin hiếm khi cần."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nghiên cứu gần đây về thứ tự các biến cố sinh bệnh của mụn trứng cá ủng hộ giả thuyết nào?",
+   "o": [
+    "Tăng sừng hóa ống nang lông xảy ra trước, sau đó mới thu hút tế bào viêm",
+    "C. acnes xâm nhập trước và trực tiếp gây tăng sừng hóa nang lông",
+    "Hoạt động IL-1 tăng quanh nang lông chưa tổn thương, kích hoạt tế bào sừng nang lông tăng sinh",
+    "Tăng tiết bã nhờn đơn độc gây viêm mà không cần cytokine"
+   ],
+   "a": 2,
+   "e": "Đáp án C đúng: IL-1 tăng quanh nang lông chưa tổn thương cho thấy viêm có thể đi trước tăng sừng hóa. A là giả thuyết cổ điển bị thách thức. B và D không được nghiên cứu mới ủng hộ.",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "Các nghiên cứu gần đây ủng hộ giả thuyết thứ hai bằng cách chứng minh rằng sự gia tăng hoạt động của IL-1 xảy ra xung quanh các nang lông chưa bị tổn thương"
+  },
+  {
+   "q": "Bé trai 14 tuổi có nhiều nhân mở ở vùng giữa mặt từ năm 9 tuổi, hiện thêm vài sẩn viêm. Nhận định nào về tiên lượng là phù hợp?",
+   "o": [
+    "Nhân mở giữa mặt xuất hiện sớm báo hiệu tiên lượng xấu",
+    "Đây là dạng nhẹ, thường tự khỏi khi qua tuổi dậy thì",
+    "Tiên lượng chỉ phụ thuộc số lượng sẩn viêm hiện tại",
+    "Tiên lượng tốt vì nhân mở ít khi để lại sẹo"
+   ],
+   "a": 0,
+   "e": "A đúng theo sách. B, D chủ quan sai vì nhân sớm ở giữa mặt là yếu tố xấu. C bỏ qua giá trị tiên lượng của nhân sớm.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "và khi xuất hiện sớm chúng báo hiệu tiên lượng xấu"
+  },
+  {
+   "q": "Bệnh nhân mụn trứng cá có cơ địa dễ tạo sẹo khác bệnh nhân không tạo sẹo ở điểm nào về đáp ứng miễn dịch trong tổn thương viêm?",
+   "o": [
+    "Phản ứng quá mẫn muộn typ IV điển hình với thoái lui hiệu quả",
+    "Đáp ứng miễn dịch thích ứng chiếm ưu thế, dai dẳng và tăng ở tổn thương đang thoái lui",
+    "Hoàn toàn thiếu đáp ứng miễn dịch tế bào",
+    "Chỉ có đáp ứng bẩm sinh không đặc hiệu"
+   ],
+   "a": 1,
+   "e": "B đúng. A mô tả nhóm không tạo sẹo. C, D không đúng: nhóm tạo sẹo có đáp ứng thích ứng kéo dài. Gợi ý kiểm soát viêm hiệu quả để hạn chế sẹo.",
+   "kp": 2,
+   "lvl": "hieu",
+   "ev": "Ở các tổn thương từ những bệnh nhân mụn trứng cá có cơ địa dễ tạo sẹo, một đáp ứng miễn dịch thích ứng chiếm ưu thế đã hiện diện, tồn tại dai dẳng và được điều hòa tăng lên ở các tổn thương đang thoái lui"
+  },
+  {
+   "q": "Nữ 16 tuổi, mụn nặng kháng trị với điều trị thông thường, kinh thưa, rậm lông nhẹ, tiền sử dậy thì sớm. Nghi tăng sản thượng thận bẩm sinh khởi phát muộn. Xét nghiệm hỗ trợ chẩn đoán là gì?",
+   "o": [
+    "Cortisol tự do trong nước tiểu 24 giờ",
+    "Prolactin huyết thanh",
+    "17-hydroxyprogesterone, mức đáy hoặc sau kích thích ACTH",
+    "TSH huyết thanh"
+   ],
+   "a": 2,
+   "e": "C đúng (thiếu 21-hydroxylase làm 17-OHP tăng). A tìm Cushing, B tìm tăng prolactin, D tìm bệnh tuyến giáp: không phải dấu ấn chẩn đoán CAH.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Nồng độ 17-OHP huyết thanh tăng, ở mức đáy hoặc sau nghiệm pháp kích thích bằng hormone vỏ thượng thận (ACTH), là một dấu ấn chẩn đoán"
+  },
+  {
+   "q": "Nam 58 tuổi ung thư đại tràng đang điều trị cetuximab. Hai tuần sau xuất hiện nhiều sẩn và mụn mủ vô khuẩn quanh nang lông ở mặt và thân trên, không có nhân trứng cá. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Mụn trứng cá thông thường khởi phát muộn",
+    "Viêm nang lông do Malassezia",
+    "Trứng cá đỏ",
+    "Phát ban dạng mụn trứng cá do thuốc ức chế EGFR"
+   ],
+   "a": 3,
+   "e": "D đúng: phát ban nang lông không nhân, xuất hiện trong vài tuần ở hơn 50% bệnh nhân dùng thuốc ức chế EGFR. A cần nhân mụn; B thường ngứa, đơn hình thái trên thân; C không liên quan thuốc, không giải thích thời gian khởi phát.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Các sẩn nang lông và mụn mủ vô khuẩn trên mặt và phần trên thân mình xuất hiện"
+  },
+  {
+   "q": "Công nhân nhà máy sản xuất thuốc diệt cỏ có nhiều nhân trứng cá, các nang màu rơm ở thái dương, sau tai và hàm dưới; mũi không bị. Chẩn đoán?",
+   "o": [
+    "Mụn trứng cá do mỹ phẩm",
+    "Mụn trứng cá clo (chloracne)",
+    "Mụn trứng cá nhiệt đới",
+    "Mụn trứng cá do hắc ín than đá"
+   ],
+   "a": 1,
+   "e": "B đúng: tiếp xúc hợp chất thơm đa halogen hóa, nang màu rơm, thái dương/sau tai, miễn trừ mũi. A: mặt, nhân đóng do mỹ phẩm; C: lưng, mông do nóng ẩm; D: nhân mở ở vùng tiếp xúc, gò má.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Mụn trứng cá clo là do một số hợp chất hữu cơ (thơm) đa halogen hóa"
+  },
+  {
+   "q": "Nữ 40 tuổi, sẩn và mụn mủ giữa mặt, đỏ bừng khi uống rượu hoặc ăn cay, không thấy nhân mụn và không có sẹo. Chẩn đoán nghiêng về?",
+   "o": [
+    "Mụn trứng cá thông thường khởi phát muộn",
+    "Viêm da quanh miệng",
+    "Trứng cá đỏ",
+    "Viêm nang lông do Malassezia"
+   ],
+   "a": 2,
+   "e": "C đúng: đỏ bừng và các yếu tố khởi phát (nóng, cay, rượu), không nhân, không sẹo. A cần nhân; B quanh miệng và chừa viền môi; D ở thân trên, đơn hình thái, ngứa.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Sự hiện diện của hiện tượng đỏ bừng mặt và các yếu tố khởi phát cụ thể, bao gồm nhiệt độ nóng, thức ăn cay hoặc rượu, phù hợp hơn với chẩn đoán trứng cá đỏ."
+  },
+  {
+   "q": "Nam 62 tuổi có nhiều u tuyến bã ở mặt, tiền sử ung thư đại tràng ở đoạn gần góc lách. Hội chứng nào cần nghĩ đến?",
+   "o": [
+    "Hội chứng Muir-Torré",
+    "Hội chứng Birt-Hogg-Dubé",
+    "Hội chứng Gorlin",
+    "Bệnh xơ cứng củ"
+   ],
+   "a": 0,
+   "e": "A đúng: tân sinh tuyến bã kèm ung thư nội tạng (HNPCC; có thể sàng lọc MSH2/MLH1 bằng hóa mô miễn dịch). B gồm fibrofolliculoma, ung thư thận; C, D không đặc trưng bởi u tuyến bã kèm ung thư đại tràng.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Sự kết hợp này được gọi là hội chứng Muir–Torré (MTS)"
+  },
+  {
+   "q": "Nữ 19 tuổi, mụn sẩn mủ mức độ nhẹ đến trung bình ở mặt, chưa điều trị. Lựa chọn hàng đầu phù hợp nhất là gì?",
+   "o": [
+    "Clindamycin bôi đơn trị liệu",
+    "Doxycycline uống đơn trị liệu",
+    "Isotretinoin uống",
+    "Phối hợp cố định adapalene/benzoyl peroxide bôi"
+   ],
+   "a": 3,
+   "e": "D đúng: phối hợp cố định có mức khuyến cáo cao. A và B là đơn trị liệu kháng sinh, bị khuyến cáo phủ định do kháng thuốc. C dành cho bệnh nặng hoặc có nguy cơ sẹo.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Các tác nhân này đã nhận được mức độ khuyến cáo cao cho mụn trứng cá sẩn mụn mủ nhẹ đến trung bình."
+  },
+  {
+   "q": "Nữ 25 tuổi, mang thai 10 tuần, mụn viêm mức độ trung bình ở mặt. Lựa chọn an toàn nhất là gì?",
+   "o": [
+    "Doxycycline uống",
+    "Isotretinoin uống",
+    "Benzoyl peroxide và/hoặc erythromycin bôi",
+    "Minocycline uống"
+   ],
+   "a": 2,
+   "e": "C đúng theo sách. A, D thuộc nhóm cycline chống chỉ định thai kỳ; B gây quái thai nặng.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Do đó, các liệu pháp an toàn nhất trong thai kỳ là BPO bôi tại chỗ và/hoặc erythromycin bôi tại chỗ [623]."
+  },
+  {
+   "q": "Nữ 28 tuổi dùng spironolactone 50 mg/ngày cho mụn nhưng bị rối loạn kinh nguyệt. Biện pháp hợp lý nhất?",
+   "o": [
+    "Phối hợp thuốc tránh thai kết hợp đường uống",
+    "Tăng liều lên 200 mg/ngày",
+    "Xét nghiệm kali hằng tuần bắt buộc",
+    "Thêm isotretinoin liều thấp"
+   ],
+   "a": 0,
+   "e": "A đúng: COC giảm rối loạn kinh nguyệt và giúp tránh thai (nguy cơ dị tật thai nam). B làm nặng thêm tác dụng phụ; C không bắt buộc theo dõi thường quy; D không giải quyết vấn đề.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Tần suất rối loạn kinh nguyệt có thể giảm đáng kể bằng cách dùng đồng thời một COC."
+  },
+  {
+   "q": "Nam 17 tuổi, mụn cục-nang nặng ở mặt và lưng, thất bại sau 3 tháng doxycycline phối hợp adapalene/BPO. Bước tiếp theo phù hợp?",
+   "o": [
+    "Kéo dài kháng sinh uống thêm 12 tháng",
+    "Isotretinoin uống 0,5 mg/kg/ngày, chuẩn liều theo dung nạp",
+    "Spironolactone uống",
+    "Lột da hóa học đơn thuần"
+   ],
+   "a": 1,
+   "e": "B đúng: mụn nặng thất bại điều trị đầy đủ, isotretinoin khởi đầu 0,5 mg/kg/ngày. A tăng nguy cơ kháng thuốc; C dùng cho nữ; D không đủ cho bệnh nặng.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Hướng dẫn hiện tại khuyến cáo nên bắt đầu dùng isotretinoin đường uống ở liều 0,5 mg/kg/ngày và chuẩn liều theo mức dung nạp lên đến 1 mg/kg/ngày."
+  },
+  {
+   "q": "Nam 18 tuổi có nhiều nhân lớn và cục viêm, chuẩn bị bắt đầu isotretinoin. Biện pháp nào giúp giảm nguy cơ bùng phát mụn đầu đợt điều trị?",
+   "o": [
+    "Khởi đầu ngay 1 mg/kg/ngày để đạt đáp ứng nhanh",
+    "Dùng doxycycline đồng thời",
+    "Bôi tretinoin hai lần mỗi ngày",
+    "Đốt điện cao tần các nhân mụn lớn trước khi dùng thuốc"
+   ],
+   "a": 3,
+   "e": "D đúng. A làm tăng nguy cơ bùng phát; B không được phối hợp vì cả hai gây tăng áp lực nội sọ lành tính; C kém hiệu quả hơn đốt điện với nhân lớn.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Nếu có các nhân mụn lớn, nên thực hiện đốt nhẹ hoặc đốt điện bằng dòng cao tần (hyfrecation) trước khi bắt đầu dùng isotretinoin."
+  },
+  {
+   "q": "Nam 15 tuổi có mụn nhẹ 2 năm, đột ngột xuất hiện cục đau và loét phủ vảy tiết xuất huyết ở ngực trên và lưng, kèm sốt, đau khớp, tăng bạch cầu và tăng ESR. Điều trị bước đầu phù hợp?",
+   "o": [
+    "Prednisolone đường uống 0,5-1,0 mg/kg/ngày, giảm liều dần",
+    "Isotretinoin đơn độc liều 1 mg/kg/ngày",
+    "Doxycycline liều cao đơn độc",
+    "Infliximab"
+   ],
+   "a": 0,
+   "e": "A đúng: trứng cá tối cấp, steroid toàn thân hàng đầu, isotretinoin liều thấp thêm thận trọng sau 3-4 tuần. B có thể làm bùng phát; C đáp ứng kém kháng sinh; D chỉ khi bệnh tự viêm/SAPHO.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Liệu pháp prednisolone đường uống nên được bắt đầu là lựa chọn hàng đầu (0,5–1,0 mg/kg/ngày) và giảm liều từ từ trong 2–3 tháng."
+  },
+  {
+   "q": "Bé gái 4 tuổi mụn viêm dai dẳng, có lông mu sớm và tăng trưởng nhanh. Xử trí phù hợp nhất?",
+   "o": [
+    "Chỉ bôi BPO và theo dõi, không xét nghiệm thêm",
+    "Thăm dò nội tiết (tuổi xương, androgen, 17-OHP) cùng nội tiết nhi",
+    "Kê doxycycline uống",
+    "Khởi đầu isotretinoin liều thấp"
+   ],
+   "a": 1,
+   "e": "B đúng: mụn dai dẳng kèm nam hóa ở 1-7 tuổi gợi bệnh nội tiết/khối u. A bỏ sót nguyên nhân; C chống chỉ định ở trẻ nhỏ; D chỉ dùng hiếm khi sau khi loại trừ.",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "Khởi phát cấp tính, mụn trứng cá dai dẳng hoặc nặng, đặc biệt là khi có biểu hiện nam hóa ở độ tuổi từ 1 đến 7 tuổi, phải luôn gợi lên khả năng có bệnh lý nội tiết tiềm ẩn."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c088_23",
+   "img": "c088_23",
+   "kind": "lamsang",
+   "q": "Hình cho thấy nhiều nhân đóng và vài sẩn ở trán và thái dương, mụn mủ rất hiếm, ở người dùng chế phẩm nhờn dính để làm mượt tóc xoăn. Biến thể nào phù hợp?",
+   "o": [
+    "Mụn trứng cá cơ học (acne mechanica)",
+    "Mụn trứng cá do pomade",
+    "Mụn trứng cá do chất tẩy rửa",
+    "Mụn trứng cá do cào gãi"
+   ],
+   "a": 1,
+   "e": "B đúng: pomade kích hoạt mụn nhân, ít mụn mủ. A do ma sát/tắc nghẽn cơ học; C do rửa mặt nhiều với tổn thương viêm nổi bật; D do cào nặn cưỡng bức.",
+   "cap": "Hình 88-23: Mụn trứng cá do pomade (Pomade acne), đặc trưng bởi nhiều nhân đóng và một số sẩn ở trán và thái dương. Lưu ý rằng mụn mủ rất hiếm gặp.",
+   "ev": "đặc trưng bởi nhiều nhân đóng và một số sẩn ở trán và thái dương"
+  },
+  {
+   "id": "c088_30",
+   "img": "c088_30",
+   "kind": "lamsang",
+   "q": "Hình cho thấy tổn thương nhân mụn phải căng da mới quan sát được. Loại nhân nào có đường kính lớn hơn 0,5 cm, nằm sâu và thường đi kèm cục viêm tái phát?",
+   "o": [
+    "Nhân dạng giấy ráp",
+    "Nhân lớn (macrocomedo)",
+    "Nhân dạng tàu ngầm",
+    "U nang kê (milia)"
+   ],
+   "a": 2,
+   "e": "C đúng. A là nhiều nhân đóng rất nhỏ ở trán; B là nhân đóng >1 mm; D là nang keratin thượng bì, không phải nhân mụn.",
+   "cap": "Hình 88-30: Nhân dạng tàu ngầm (Submarine comedones). Bệnh nhân này cần phải căng da để có thể quan sát thấy tổn thương.",
+   "ev": "Nhân dạng 'tàu ngầm' ('submarine' comedones) (Hình 88-30) là những cấu trúc nhân mụn lớn có đường kính lớn hơn 0,5 cm và nằm sâu hơn trong da"
+  },
+  {
+   "id": "c088_16",
+   "img": "c088_16",
+   "kind": "lamsang",
+   "q": "Hình ghi nhận phát ban đồng dạng ở bệnh nhân đang điều trị lithium. Đặc điểm nào là dấu hiệu kinh điển của phát ban dạng trứng cá do thuốc?",
+   "o": [
+    "Chỉ có nhân mở ở vùng giữa mặt",
+    "Tổn thương đa hình thái với nhân đóng chiếm ưu thế",
+    "Chỉ khởi phát ở tuổi dậy thì kèm tăng tiết bã nhờn",
+    "Tổn thương ở vị trí bất thường vượt ra ngoài vùng tiết bã nhờn"
+   ],
+   "a": 3,
+   "e": "D đúng theo chú thích. A, B, C là đặc điểm của mụn trứng cá thông thường.",
+   "cap": "Hình 88-16: Mụn trứng cá do lithium cho thấy vị trí bất thường của các tổn thương vượt ra ngoài các vùng tiết bã nhờn, một dấu hiệu kinh điển của phát ban dạng trứng cá do thuốc. Dạng tổn thương đồng dạng là một đặc điểm phổ biến khác. Nhờ sự hỗ trợ của TS. V. M. Yates, Bệnh viện Hoàng gia Bolton, Vương quốc Anh.",
+   "ev": "Mụn trứng cá do lithium cho thấy vị trí bất thường của các tổn thương vượt ra ngoài các vùng tiết bã nhờn, một dấu hiệu kinh điển"
+  },
+  {
+   "id": "c088_40",
+   "img": "c088_40",
+   "kind": "lamsang",
+   "q": "Hình cho thấy u xơ nang lông (sẩn hình vòm 2-4 mm) ở mặt. Hội chứng di truyền trội liên quan đòi hỏi tầm soát nào?",
+   "o": [
+    "Tầm soát ung thư thận, đại tràng và tràn khí màng phổi tự phát (nang phổi)",
+    "Tầm soát ung thư vú và buồng trứng",
+    "Tầm soát u não và u thần kinh đệm",
+    "Tầm soát bệnh tuyến giáp và u tuyến thượng thận"
+   ],
+   "a": 0,
+   "e": "A đúng (hội chứng Birt-Hogg-Dubé, gen folliculin). B, C, D không phải các nguy cơ của hội chứng này theo sách.",
+   "cap": "Hình 88-40: U xơ nang lông (Fibrofolliculomas): hội chứng Birt–Hogg–Dubé. Được sự cho phép của TS. J. Del Rosso, Phòng khám Da liễu & Ung thư Las Vegas, Las Vegas, Nevada, Hoa Kỳ.",
+   "ev": "Những người mắc hội chứng này có nguy cơ cao bị ung thư đại tràng hoặc thận cũng như tràn khí màng phổi tự phát do các nang phổi."
+  },
+  {
+   "id": "c088_72",
+   "img": "c088_72",
+   "kind": "lamsang",
+   "q": "Hình cho thấy tổn thương trợt đóng vảy tiết trên lưng của nam thanh niên khởi phát đột ngột, kèm sốt và đau khớp. Chẩn đoán phù hợp?",
+   "o": [
+    "Trứng cá cụm",
+    "Mụn trứng cá cơ học",
+    "Trứng cá tối cấp",
+    "Mụn trứng cá clo"
+   ],
+   "a": 2,
+   "e": "C đúng: khởi phát cấp, loét phủ vảy tiết xuất huyết ở ngực trên/lưng, triệu chứng toàn thân. A âm ỉ, không toàn thân; B do ma sát; D do phơi nhiễm hóa chất.",
+   "cap": "Hình 88-72: Các tổn thương trợt đóng vảy tiết trên lưng của một nam thanh niên mắc trứng cá tối cấp.",
+   "ev": "Bệnh nhân biểu hiện với nhiều cục viêm, đau và loét phủ vảy tiết xuất huyết"
+  }
+ ]
+}

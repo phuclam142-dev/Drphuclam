@@ -1,0 +1,387 @@
+{
+ "ch": 136,
+ "section": 12,
+ "title_vi": "Các khối u phần mềm và tình trạng dạng u",
+ "title_en": "Soft-tissue Tumours and Tumour-like Conditions",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-28",
+ "objectives": [
+  "Phân loại sinh học 3 nhóm khối u phần mềm và nguyên tắc sinh thiết sâu",
+  "Nhận biết DFSP, u mô bào sợi và AFX: mô học, di truyền, điều trị",
+  "Phân biệt các khối u mạch máu lành tính, trung gian và sarcoma mạch máu",
+  "Nhận biết các khối u thần kinh liên quan NF1/NF2 và MPNST",
+  "Nhận biết u cơ trơn (HLRCC) và các sarcoma ngọn chi (sarcoma dạng biểu mô, tế bào sáng)"
+ ],
+ "read": [
+  {
+   "t": "Giới thiệu và phân loại sinh học (Introduction)"
+  },
+  {
+   "t": "Khối u sợi và nguyên bào sợi cơ: viêm cân mạc dạng cục, bệnh u sợi (Fibrous and myofibroblastic tumours)"
+  },
+  {
+   "t": "Sarcoma sợi bì lồi (Dermatofibrosarcoma protuberans)"
+  },
+  {
+   "t": "Khối u mô bào sợi: u da sợi, AFX (Fibrohistiocytic tumours)"
+  },
+  {
+   "t": "Khối u mạch máu lành tính và phản ứng: u hạt sinh mủ, u mạch dạng biểu mô (Vascular tumours)"
+  },
+  {
+   "t": "Sarcoma mạch máu và tăng sinh mạch không điển hình sau xạ trị (Angiosarcoma, AVPR)"
+  },
+  {
+   "t": "Khối u tế bào quanh mạch và u cuộn mạch (Perivascular tumours)"
+  },
+  {
+   "t": "Khối u thần kinh: u Schwann, u sợi thần kinh, MPNST (Neural tumours)"
+  },
+  {
+   "t": "Khối u cơ và mỡ (Muscle and fat tumours)"
+  },
+  {
+   "t": "Khối u nguồn gốc chưa rõ: sarcoma dạng biểu mô, sarcoma tế bào sáng (Uncertain histogenesis)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Cách phân loại sinh học hữu ích nhất của khối u phần mềm là gì, và nguyên tắc sinh thiết?",
+   "a": "3 nhóm: hoàn toàn lành tính; có thể tái phát tại chỗ nhưng không/hầu như không di căn (vd DFSP); thực sự ác tính và có thể di căn. Phần lớn u ở trung bì/nông thuộc 2 nhóm đầu; u ác thật thường dưới cân sâu. Sinh thiết rạch mở đủ sâu để thấy bờ sâu nhất."
+  },
+  {
+   "q": "Viêm cân mạc dạng cục: lâm sàng, di truyền, xử trí?",
+   "a": "Khối dưới da to nhanh, đau, 1–3 cm, thường cẳng tay; mô học giống nuôi cấy mô, nhiều phân bào nhưng không bất thường, dễ nhầm sarcoma. Dung hợp MYH9-USP6; tự giới hạn, tái phát rất hiếm; cắt bỏ là đủ."
+  },
+  {
+   "q": "DFSP: bản chất, mô học và di truyền?",
+   "a": "U ác tính độ thấp xâm lấn tại chỗ, biệt hóa nguyên bào sợi; tế bào hình thoi đồng nhất dạng nan hoa, xâm nhập mỡ kiểu ren/tổ ong, CD34 dương. t(17;22) COL1A1–PDGFB (nhiễm sắc thể vòng) → kích thích PDGFRB."
+  },
+  {
+   "q": "DFSP: tiến triển, biến thể nguy hiểm và điều trị?",
+   "a": "Mảng cứng, có thể teo, đỏ ánh xanh, nhiều năm mới lồi; tái phát tại chỗ 15–60%. Vùng dạng sarcoma sợi (xương cá) làm tăng di căn (tới 13%). Cắt rộng (bờ 2–4 cm) hoặc Mohs (lát cắt parafin); imatinib cho u không cắt được/di căn."
+  },
+  {
+   "q": "U mô bào sợi (u da sợi): đặc điểm, biến thể cần lưu ý và phân biệt với DFSP?",
+   "a": "U mô thường gặp nhất ở da; sẩn nâu chắc, dấu hiệu lúm đồng tiền. Biến thể giàu tế bào (tái phát 25%), dạng phình mạch (19%), không điển hình (14%) cần cắt bỏ. Phân biệt DFSP: FH có FXIIIa và SMA dương khu trú; DFSP CD34 đồng nhất, FXIIIa âm."
+  },
+  {
+   "q": "U vàng sợi không điển hình (AFX): định nghĩa, chẩn đoán và ranh giới với PDS?",
+   "a": "Da tổn thương do nắng ở người cao tuổi (tai, da đầu hói, má), nốt loét; mô học ác tính cao nhưng hành vi độ thấp. Chẩn đoán loại trừ (S100, pankeratin, desmin/h-caldesmon). Xâm lấn sâu, hoại tử, xâm lấn mạch/thần kinh → sarcoma trung bì đa hình thái (tái phát 28%, di căn 10%)."
+  },
+  {
+   "q": "U hạt sinh mủ: lâm sàng, điều trị và chẩn đoán phân biệt?",
+   "a": "Nốt mạch máu đỏ, có cuống, viền biểu bì, dễ chảy máu, ngón tay/môi; hay sau chấn thương. Nạo đốt điện hay tái phát vì mạch ở gốc lan hình nón; ưu tiên cắt elip hẹp sâu. Phân biệt bệnh u mạch do trực khuẩn (Giemsa/Warthin–Starry)."
+  },
+  {
+   "q": "U mạch máu dạng biểu mô (ALHE) và phân biệt với bệnh Kimura?",
+   "a": "Cụm nốt đầu cổ (quanh tai, đường chân tóc), mô học tế bào nội mô dạng biểu mô + bạch cầu ái toan; tăng BC ái toan máu <10%. Kimura: trẻ hơn, sâu hơn, bệnh hạch, không tế bào dạng biểu mô, tăng BC ái toan rõ. Tái phát phổ biến."
+  },
+  {
+   "q": "Sarcoma mạch máu ở da: 3 bối cảnh, lâm sàng, mô học, tiên lượng?",
+   "a": "Vô căn mặt/da đầu/cổ người già; phù bạch huyết mạn (Stewart–Treves); sau xạ trị. Vùng bầm tím, nốt xanh xám, đa ổ; bóc tách collagen; CD31 và ERG. Tiên lượng xấu (sống 5 năm 12–33%); phẫu thuật rộng + xạ trị, taxane."
+  },
+  {
+   "q": "AVPR là gì và phân biệt với sarcoma mạch máu sau xạ trị?",
+   "a": "Tổn thương mạch (dát, sẩn, nốt đỏ-tím) vài tháng–năm sau xạ trị ung thư vú; mạch giống bạch huyết một lớp nội mô. MYC khuếch đại/quá biểu hiện chỉ có ở sarcoma mạch máu sau xạ trị. Có thể chuyển dạng → cắt rộng và theo dõi."
+  },
+  {
+   "q": "U cuộn mạch: lâm sàng và chẩn đoán phân biệt?",
+   "a": "Nốt hồng-tím 1–20 mm, đau rõ (chạm, lạnh), ngón tay, dưới móng (vệt đỏ hơi xanh); NF1 liên quan. Phân biệt u cơ trơn, u tuyến mồ hôi cuộn (spiradenoma). Tế bào cuộn mạch vuông, SMA dương, desmin âm; cắt bỏ chữa khỏi."
+  },
+  {
+   "q": "U tế bào Schwann: mô học, di truyền và liên quan hội chứng?",
+   "a": "Có vỏ bọc, dọc dây thần kinh; Antoni A/B, thể Verocay, S100 mạnh lan tỏa. Bất hoạt NF2. Schwann tiền đình hai bên và nhiều u Schwann dạng đám rối da → NF2 (không liên quan NF1)."
+  },
+  {
+   "q": "U sợi thần kinh dạng đám rối và MPNST?",
+   "a": "U sợi thần kinh dạng đám rối: dấu hiệu đặc trưng của NF1, 'túi giun'. Nghi MPNST khi khối tĩnh ở bệnh nhân NF1 to lên hoặc đau; mô học xương cá, mất H3K27me3; di căn phổi; cắt rộng/cắt cụt chi."
+  },
+  {
+   "q": "U cơ trơn lông và hội chứng liên quan?",
+   "a": "Nhiều nốt trung bì đỏ-nâu đau khi chạm/lạnh, co rút. Đột biến fumarate hydratase → MCUL (Reed) và ung thư biểu mô thận (HLRCC). Mất FH trên hóa mô miễn dịch giúp sàng lọc; điều trị đau: chẹn kênh calci, gabapentin."
+  },
+  {
+   "q": "Sarcoma dạng biểu mô: lâm sàng, hóa mô miễn dịch, tiên lượng?",
+   "a": "Nốt ở ngọn chi (ngón, lòng bàn tay), có thể loét, hoại tử bản đồ giống u hạt, phân bố sporotrichoid. Keratin, EMA, vimentin dương, CD34 50%; mất INI1/SMARCB1. Tái phát/di căn muộn; cắt bỏ hoàn toàn + xạ trị."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo phân loại sinh học các khối u phần mềm, sarcoma sợi bì lồi (DFSP) thuộc nhóm nào?",
+   "o": [
+    "Hoàn toàn lành tính, không bao giờ tái phát tại chỗ sau cắt bỏ",
+    "Độ ác tính trung gian: tái phát tại chỗ thường xuyên nhưng ít hoặc không di căn xa",
+    "Thực sự ác tính, di căn hạch và nội tạng sớm ở đa số trường hợp",
+    "Tổn thương phản ứng tự giới hạn, tự thoái lui sau sinh thiết"
+   ],
+   "a": 1,
+   "e": "DFSP là u ác tính độ thấp/trung gian: tái phát nhiều nhưng di căn rất hiếm. Không lành tính tuyệt đối vì tái phát 15–60%; không phải sarcoma di căn sớm; không phải tổn thương phản ứng.",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "có tiềm năng ác tính độ thấp (độ ác tính trung gian) với các tái phát tại chỗ thường xuyên nhưng ít hoặc không có khả năng di căn xa"
+  },
+  {
+   "q": "Nam 25 tuổi, khối dưới da cẳng tay xuất hiện trong 2 tuần, đau khi sờ, 2 cm. Mô học: bó nguyên bào sợi/nguyên bào sợi cơ, chất nhầy, nhiều phân bào không bất thường, hình ảnh giống nuôi cấy mô. Dung hợp gen nào thường gặp nhất?",
+   "o": [
+    "MYH9-USP6",
+    "COL1A1-PDGFB",
+    "EWSR1-ATF1",
+    "FUS-CREB3L2"
+   ],
+   "a": 0,
+   "e": "Viêm cân mạc dạng cục mang dung hợp MYH9-USP6, tự giới hạn, cắt bỏ đủ. COL1A1-PDGFB là DFSP; EWSR1-ATF1 là sarcoma tế bào sáng; FUS-CREB3L2 là sarcoma nhầy sợi độ thấp.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Gen dung hợp MYH9-USP6 đã được xác định nhất quán trong các tổn thương xác nhận bản chất tân sinh của khối u này"
+  },
+  {
+   "q": "Nữ 35 tuổi có mảng cứng hơi teo, đỏ ánh xanh ở thân mình nhiều năm, gần đây xuất hiện các nốt lồi. Sinh thiết: tế bào hình thoi đồng nhất dạng nan hoa, thâm nhiễm mỡ kiểu ren, CD34 dương. Bất thường di truyền đặc trưng?",
+   "o": [
+    "Chuyển đoạn t(12;22) EWSR1-ATF1",
+    "Chuyển đoạn t(7;16) FUS-CREB3L2",
+    "Chuyển đoạn t(17;22) COL1A1-PDGFB",
+    "Chuyển đoạn t(2;11) liên quan FOSL1"
+   ],
+   "a": 2,
+   "e": "DFSP mang t(17;22) COL1A1-PDGFB (nhiễm sắc thể vòng). t(12;22) là sarcoma tế bào sáng; t(7;16) là sarcoma nhầy sợi độ thấp; t(2;11) là u nguyên bào sợi xơ hóa sợi.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Chuyển đoạn nhiễm sắc thể này liên quan đến gen collagen loại I α1 (COL1A1) trên nhiễm sắc thể 17 và gen yếu tố tăng trưởng có nguồn gốc tiểu cầu B (PDGFB) trên nhiễm sắc thể 22."
+  },
+  {
+   "q": "Bệnh nhân DFSP có khối lớn tại chỗ không thể cắt bỏ và đã di căn. Thuốc nào được chứng minh đáp ứng lâm sàng tốt?",
+   "o": [
+    "Paclitaxel",
+    "Collagenase Clostridium histolyticum",
+    "Interferon α-2b",
+    "Imatinib mesylate"
+   ],
+   "a": 3,
+   "e": "Imatinib ức chế PDGFR nên hiệu quả với DFSP không cắt được/di căn. Paclitaxel dùng cho sarcoma mạch máu; collagenase cho Dupuytren/Peyronie; interferon α-2b tiêm tổn thương trong Peyronie.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "imatinib mesylate, một chất ức chế mạnh một số protein kinase bao gồm PDGFR, mang lại đáp ứng lâm sàng tốt ở những bệnh nhân có khối u lớn không thể cắt bỏ hoặc di căn"
+  },
+  {
+   "q": "Sinh thiết nhỏ một khối u hình thoi, cần phân biệt u mô bào sợi giàu tế bào với DFSP. Phát hiện nào ủng hộ u mô bào sợi?",
+   "o": [
+    "CD34 dương đồng nhất lan tỏa, FXIIIa âm, actin cơ trơn âm",
+    "FXIIIa dương ở một số tế bào nền và actin cơ trơn dương khu trú",
+    "Thâm nhiễm mỡ lan tỏa theo cấu trúc dạng ren",
+    "Nhiễm sắc thể vòng với t(17;22) COL1A1-PDGFB"
+   ],
+   "a": 1,
+   "e": "FH giàu tế bào có FXIIIa dương khu trú và SMA dương khu trú. Các đặc điểm còn lại (CD34 đồng nhất, mỡ dạng ren, t(17;22)) thuộc DFSP.",
+   "kp": 4,
+   "lvl": "hieu",
+   "ev": "Nhuộm FXIIIa dương tính ở một tỷ lệ phần trăm các tế bào nền trong FH và âm tính trong DFSP."
+  },
+  {
+   "q": "Nam 78 tuổi, nốt loét đỏ thịt 2 cm trên tai trong 4 tháng, da tổn thương do nắng. Mô học: tế bào đa hình thái lớn, phân bào không điển hình. Cách tiếp cận chẩn đoán đúng?",
+   "o": [
+    "Chẩn đoán AFX dựa vào H&E vì hình ảnh đa hình thái là đặc hiệu, không cần nhuộm thêm",
+    "Chỉ cần CD31 và ERG dương để chẩn đoán xác định AFX thay cho các dấu ấn khác",
+    "AFX là chẩn đoán loại trừ; làm S100, pankeratin, desmin/h-caldesmon để loại trừ u hắc tố, SCC dạng sarcoma, sarcoma cơ trơn",
+    "Xét nghiệm FISH t(17;22) là xét nghiệm bắt buộc để chẩn đoán AFX"
+   ],
+   "a": 2,
+   "e": "AFX là chẩn đoán loại trừ nhờ bộ dấu ấn cơ bản. Chỉ dựa H&E dễ nhầm; CD31/ERG dùng cho tổn thương mạch; t(17;22) là của DFSP.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Chẩn đoán AFX là một chẩn đoán loại trừ."
+  },
+  {
+   "q": "Nam 20 tuổi, sau chấn thương đâm xuyên, xuất hiện nốt đỏ tươi dễ chảy máu ở ngón tay, có cuống và viền biểu bì. Vì sao nạo kèm đốt điện thường tái phát?",
+   "o": [
+    "Mạch máu tăng sinh ở gốc lan hình nón vào trung bì sâu hơn",
+    "Tổn thương là u ác tính độ thấp xâm lấn dọc thần kinh",
+    "Nhiễm Bartonella dai dẳng sinh các tổn thương vệ tinh",
+    "Đột biến BRAF làm mô tổn thương kháng nhiệt"
+   ],
+   "a": 0,
+   "e": "U hạt sinh mủ có mạch tăng sinh ở gốc lan hình nón vào sâu nên nạo đơn thuần dễ tái phát; cắt elip hẹp sâu được ưu tiên. Các nhiễu còn lại không phải cơ chế tái phát được nêu.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Một tỷ lệ đáng kể các u hạt sinh mủ tái phát sau điều trị như vậy vì các mạch máu tăng sinh ở gốc lan rộng theo hình nón vào trung bì sâu hơn."
+  },
+  {
+   "q": "Nam 30 tuổi, cụm nốt trong mờ quanh tai; mô học: mao mạch lót tế bào nội mô dạng biểu mô, nhiều bạch cầu ái toan, không bệnh hạch. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Bệnh Kimura",
+    "U hạt sinh mủ",
+    "Sarcoma mạch máu dạng biểu mô",
+    "U mạch máu dạng biểu mô (ALHE)"
+   ],
+   "a": 3,
+   "e": "Tổn thương nông, tế bào nội mô dạng biểu mô, không hạch gợi ALHE. Kimura: sâu, có hạch, không tế bào dạng biểu mô; u hạt sinh mủ không có đặc điểm này; sarcoma mạch máu dạng biểu mô là ác tính hung hăng.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Trong bệnh Kimura, các tổn thương xảy ra ở những bệnh nhân trẻ tuổi hơn, nằm sâu hơn, có liên quan đến bệnh lý hạch, ban đầu không có tổn thương da phủ phía trên và không chứa các tế bào nội mô dạng biểu mô"
+  },
+  {
+   "q": "Nữ 62 tuổi, 10 năm sau đoạn nhũ, phù bạch huyết cánh tay, xuất hiện vùng bầm tím rồi nốt xanh xám. Bộ dấu ấn miễn dịch đáng tin cậy nhất để xác nhận?",
+   "o": [
+    "S100 và HMB45",
+    "CD31 (màng) và ERG (nhân)",
+    "Desmin và h-caldesmon",
+    "EMA và claudin-1"
+   ],
+   "a": 1,
+   "e": "Hội chứng Stewart–Treves là sarcoma mạch máu; CD31 và ERG là dấu ấn nội mô đáng tin nhất. S100/HMB45 cho hắc tố, desmin/h-caldesmon cho cơ trơn, EMA/claudin-1 cho u bao bó thần kinh.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "nhuộm màng với CD31 và nhuộm nhân với ERG là những dấu ấn đáng tin cậy nhất để sử dụng thường quy"
+  },
+  {
+   "q": "Nữ 55 tuổi, 4 năm sau xạ trị bảo tồn vú, có sẩn đỏ-tím đa ổ; mô học mạch giống bạch huyết một lớp nội mô. Phát hiện nào gợi sarcoma mạch máu sau xạ trị hơn AVPR?",
+   "o": [
+    "HHV8 dương tính trong nhân",
+    "Mất biểu hiện H3K27me3",
+    "Khuếch đại gen MYC / quá biểu hiện MYC",
+    "Dung hợp WWTR1-CAMTA1"
+   ],
+   "a": 2,
+   "e": "MYC khuếch đại có ở sarcoma mạch máu sau xạ trị nhưng không có trong AVPR. HHV8 là sarcoma Kaposi; mất H3K27me3 là MPNST; WWTR1-CAMTA1 là u nội mô mạch dạng biểu mô.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Sự khuếch đại gen MYC và biểu hiện quá mức trên hóa mô miễn dịch đã được chứng minh trong các sarcoma mạch máu sau xạ trị nhưng không có trong AVPR và đây là một trợ giúp quan trọng trong chẩn đoán phân biệt"
+  },
+  {
+   "q": "Nữ 40 tuổi, nốt nhỏ dưới móng tay gây đau nhói khi lạnh hoặc chạm, móng có vệt đỏ hơi xanh. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "U cuộn mạch",
+    "U tuyến mồ hôi cuộn (spiradenoma)",
+    "U hạt sinh mủ",
+    "U sừng sợi ở ngón mắc phải"
+   ],
+   "a": 0,
+   "e": "U cuộn mạch dưới móng rất đau, vệt đỏ hơi xanh. Spiradenoma là chẩn đoán phân biệt đau nhưng ít ở dưới móng; u hạt sinh mủ dễ chảy máu, không đau; u sừng sợi ở ngón không đau.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Các khối u dưới móng đặc biệt đau đớn, và bệnh nhân đến khám để điều trị trong khi các tổn thương vẫn còn rất nhỏ. Móng bị ảnh hưởng có vệt đỏ hơi xanh."
+  },
+  {
+   "q": "Nam 28 tuổi có u Schwann tiền đình hai bên và nhiều nốt trung bì đau, mô học nốt tế bào Schwann S100 dương (dạng đám rối). Bệnh nền?",
+   "o": [
+    "U xơ thần kinh loại 1",
+    "Hội chứng Cowden (đột biến PTEN)",
+    "Đa u tuyến nội tiết loại 2b",
+    "U xơ thần kinh loại 2"
+   ],
+   "a": 3,
+   "e": "U Schwann tiền đình hai bên và nhiều u Schwann dạng đám rối ở da là NF2, không liên quan NF1. Cowden và MEN2b có biểu hiện da khác (u collagen nan hoa, tăng thần kinh trung bì).",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "U tế bào Schwann tiền đình hai bên là đặc trưng của bệnh u xơ thần kinh loại 2. Một biểu hiện tiếp theo của bệnh u xơ thần kinh loại 2 là sự xuất hiện của nhiều u tế bào Schwann dạng đám rối ở da."
+  },
+  {
+   "q": "Nam 22 tuổi mắc NF1, có khối dạng 'túi giun' ở đùi nhiều năm, gần đây to lên và đau. Cần nghi ngờ nhất?",
+   "o": [
+    "U bao bó thần kinh (perineurioma)",
+    "Khối u ác tính của vỏ bọc dây thần kinh ngoại biên (MPNST)",
+    "U cơ trơn mạch máu",
+    "U tế bào hạt"
+   ],
+   "a": 1,
+   "e": "U sợi thần kinh dạng đám rối ở NF1 to lên/đau gợi MPNST. Perineurioma, u cơ trơn mạch máu, u tế bào hạt đều lành tính và không liên quan chuyển dạng này.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Chẩn đoán nên được nghi ngờ khi một khối u trước đây ở trạng thái tĩnh ở một bệnh nhân mắc NF1 bắt đầu to ra hoặc trở nên đau đớn."
+  },
+  {
+   "q": "Nữ 32 tuổi có nhiều nốt trung bì đỏ-nâu đau khi lạnh trên thân; mất biểu hiện fumarate hydratase trên sinh thiết. Cần tầm soát biến chứng nào?",
+   "o": [
+    "Ung thư biểu mô tuyến giáp thể tủy",
+    "U tủy thượng thận",
+    "Ung thư biểu mô thận",
+    "Sarcoma mạch máu"
+   ],
+   "a": 2,
+   "e": "Mất FH gợi bệnh u cơ trơn và ung thư biểu mô thận có tính gia đình (HLRCC), cần tầm soát thận (và u cơ trơn tử cung). Ung thư tuyến giáp thể tủy và u tủy thượng thận thuộc MEN2; sarcoma mạch máu không liên quan.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Mất biểu hiện hóa mô miễn dịch fumarate hydratase trong các u cơ trơn ở da có thể hữu ích trong việc sàng lọc bệnh u cơ trơn và ung thư biểu mô thận có tính gia đình"
+  },
+  {
+   "q": "Nam 25 tuổi, nhiều nốt loét ở mặt gấp ngón tay và lòng bàn tay theo phân bố sporotrichoid; mô học hoại tử bản đồ giống u hạt, keratin và EMA dương. Phát hiện miễn dịch hỗ trợ?",
+   "o": [
+    "Mất biểu hiện INI1 (SMARCB1) trong nhân",
+    "S100 và Sox10 dương lan tỏa",
+    "CD31 và ERG dương lan tỏa",
+    "Desmin và h-caldesmon dương lan tỏa"
+   ],
+   "a": 0,
+   "e": "Sarcoma dạng biểu mô thường mất INI1 trong nhân. S100/Sox10 gợi hắc tố hoặc u thần kinh; CD31/ERG gợi mạch máu; desmin/h-caldesmon gợi cơ trơn.",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "Hầu hết các ví dụ của cả hai biến thể của khối u đều cho thấy sự mất biểu hiện INI1 trong nhân"
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c136_06",
+   "img": "c136_06",
+   "kind": "giaiphaubenh",
+   "q": "Hình bệnh học cho thấy sự phân bố lan tỏa của các tế bào u hình thoi khá đồng nhất với sự thâm nhiễm mỡ kiểu 'tổ ong' đặc trưng. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "U mô bào sợi thông thường",
+    "U sợi thần kinh lan tỏa",
+    "Sarcoma sợi bì lồi",
+    "U sợi trung bì CD34 dương tính dạng mảng"
+   ],
+   "a": 2,
+   "e": "Thâm nhiễm mỡ kiểu tổ ong là hình ảnh đặc trưng của DFSP. U mô bào sợi thông thường không xâm lấn mỡ lan tỏa; hai nhiễu còn lại không có đặc điểm này.",
+   "cap": "Hình 136-6: Hình ảnh bệnh học của sarcoma sợi bì lồi cho thấy sự phân bố lan tỏa của các tế bào u hình thoi khá đồng nhất với sự thâm nhiễm mỡ kiểu \"tổ ong\" đặc trưng.",
+   "ev": "sự phân bố lan tỏa của các tế bào u hình thoi khá đồng nhất với sự thâm nhiễm mỡ kiểu \"tổ ong\" đặc"
+  },
+  {
+   "id": "c136_20",
+   "img": "c136_20",
+   "kind": "giaiphaubenh",
+   "q": "Hình mô học cho thấy các kênh mạch máu không đều, thành mỏng, lót bởi tế bào nội mô không điển hình. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Sarcoma mạch máu biệt hóa tốt",
+    "U mạch bạch huyết tiến triển mắc phải",
+    "U mạch máu đinh tán",
+    "U mạch máu vi tĩnh mạch"
+   ],
+   "a": 0,
+   "e": "Kênh mạch không đều lót tế bào nội mô không điển hình là sarcoma mạch máu. U mạch bạch huyết tiến triển, u mạch đinh tán và vi tĩnh mạch đều lành tính, không có không điển hình tế bào.",
+   "cap": "Hình 136-20: Sarcoma mạch máu biệt hóa tốt, với các kênh mạch máu không đều, thành mỏng được lót bởi các tế bào nội mô không điển hình. Lưu ý mô hình bóc tách collagen (dissection of collagen).",
+   "ev": "các kênh mạch máu không đều, thành mỏng được lót bởi các tế bào nội mô không điển hình"
+  },
+  {
+   "id": "c136_28",
+   "img": "c136_28",
+   "kind": "giaiphaubenh",
+   "q": "Hình mô học cho thấy nhân xếp hàng rào song song xen kẽ bào tương ưa eosin (thể Verocay). Khối u nào?",
+   "o": [
+    "U sợi thần kinh đơn độc",
+    "U tế bào Schwann",
+    "U bao bó thần kinh",
+    "U tế bào hạt"
+   ],
+   "a": 1,
+   "e": "Thể Verocay là hình ảnh điển hình của u tế bào Schwann. U sợi thần kinh không có vỏ bọc/Antoni; u bao bó thần kinh có xoáy cuộn; u tế bào hạt có hạt ưa eosin.",
+   "cap": "Hình 136-28: Thể Verocay điển hình trong một trường hợp u tế bào Schwann (schwannoma).",
+   "ev": "Thể Verocay điển hình trong một trường hợp u tế bào Schwann"
+  },
+  {
+   "id": "c136_07",
+   "img": "c136_07",
+   "kind": "lamsang",
+   "q": "Hình cho thấy một khối u tái phát ở bụng; sinh thiết: tế bào hình thoi dạng nan hoa, CD34 dương, t(17;22). Hướng xử trí triệt để phù hợp?",
+   "o": [
+    "Chỉ theo dõi vì tổn thương lành tính",
+    "Xạ trị đơn độc không phẫu thuật",
+    "Nạo kèm đốt điện tại chỗ",
+    "Cắt bỏ hoàn toàn với bờ rộng mô lành (hoặc Mohs)"
+   ],
+   "a": 3,
+   "e": "DFSP cần cắt bỏ hoàn toàn bờ rộng hoặc Mohs; tái phát luôn theo sau cắt bỏ không đầy đủ. Theo dõi, xạ trị đơn độc hay nạo đốt điện đều không đủ.",
+   "cap": "Hình 136-7: Sarcoma sợi bì lồi tái phát ở bụng.",
+   "ev": "Khối u nên được cắt bỏ hoàn toàn, với một bờ rộng mô lành"
+  }
+ ]
+}

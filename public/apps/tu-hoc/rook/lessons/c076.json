@@ -1,0 +1,382 @@
+{
+ "ch": 76,
+ "section": 6,
+ "title_vi": "Các rối loạn sửa chữa DNA kèm đặc điểm ngoài da",
+ "title_en": "DNA Repair Disorders with Cutaneous Features",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-30",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân biệt các con đường sửa chữa DNA chính và nhóm bệnh da di truyền tương ứng (NER, RecQ helicase, đứt gãy sợi đôi, liên kết chéo hai sợi, bắt cặp sai)",
+  "Trình bày sinh lý bệnh, phân nhóm bổ khuyết (XP-A đến XP-G và XP-V), biểu hiện da, mắt, thần kinh và quản lý xeroderma pigmentosum",
+  "Phân tích cơ chế khiếm khuyết TC-NER, đặc điểm lâm sàng, xét nghiệm chẩn đoán và chống chỉ định thuốc trong hội chứng Cockayne, COFS và UVSS",
+  "Giải thích sinh bệnh học phiên mã và các đặc điểm lâm sàng, cận lâm sàng đặc trưng của loạn dưỡng lưu huỳnh ở tóc (TTD)",
+  "Nhận biết biểu hiện da, tổn thương nội tạng và lưu ý quản lý của thất điều giãn mạch, thiếu máu Fanconi và hội chứng Muir–Torre"
+ ],
+ "read": [
+  {
+   "t": "Nhập môn và phân loại các rối loạn sửa chữa DNA kèm biểu hiện da (Bảng 76-1)"
+  },
+  {
+   "t": "Xeroderma pigmentosum: dịch tễ, sinh lý bệnh NER/TLS và 8 nhóm bổ khuyết"
+  },
+  {
+   "t": "Xeroderma pigmentosum: cháy nắng, ung thư da, biểu hiện mắt và thoái hóa thần kinh"
+  },
+  {
+   "t": "Xeroderma pigmentosum: chẩn đoán tế bào (UDS, caffeine) và quản lý đa chuyên khoa"
+  },
+  {
+   "t": "Hội chứng Cockayne, hội chứng não-mắt-mặt-xương (COFS) và hội chứng nhạy cảm UV (UVSS)"
+  },
+  {
+   "t": "Loạn dưỡng lưu huỳnh ở tóc (Trichothiodystrophy): sinh bệnh học, lâm sàng và tiên lượng"
+  },
+  {
+   "t": "Thất điều giãn mạch (Hội chứng Louis–Bar) và thiếu máu Fanconi"
+  },
+  {
+   "t": "Hội chứng Muir–Torre: khiếm khuyết sửa chữa bắt cặp sai và sàng lọc ung thư nội tạng"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phân loại các con đường sửa chữa DNA khiếm khuyết trong bệnh da di truyền?",
+   "a": "NER: xeroderma pigmentosum, hội chứng Cockayne, COFS, UVSS, trichothiodystrophy. RecQ helicase: Rothmund–Thomson, Bloom, Werner. Đứt gãy sợi đôi: thất điều giãn mạch. Liên kết chéo hai sợi: thiếu máu Fanconi. Ghép cặp sai (mismatch repair): hội chứng Muir–Torre."
+  },
+  {
+   "q": "Cơ chế NER gồm hai nhánh nào và sự khác biệt giữa các nhóm bổ khuyết XP là gì?",
+   "a": "GG-NER sửa vùng DNA không phiên mã (nhận diện bởi XPC, XPE); TC-NER sửa DNA đang phiên mã (RNA polymerase II đình trệ, tuyển mộ CSA, CSB). Hai nhánh hội tụ ở TFIIH (XPB, XPD), XPA, ERCC1/XPF và XPG. Đột biến XPC, XPE bảo tồn TC-NER; XP-V khiếm khuyết POLH (DNA polymerase η) trong tổng hợp vượt qua tổn thương (TLS)."
+  },
+  {
+   "q": "Nghịch lý nguy cơ ung thư da giữa các thể XP và nguy cơ u ác tính ngoài da?",
+   "a": "Đột biến 'dấu ấn UVB' (như ở gen p53) gây ung thư da sớm. Nhóm XP cháy nắng nghiêm trọng lại có tần số ung thư da thấp hơn nhóm cháy nắng bình thường nhờ được chẩn đoán và chống nắng sớm hơn. XP còn tăng nguy cơ ung thư não ~50 lần và ung thư phổi ở người hút thuốc (chất benzopyrene sửa chữa qua NER)."
+  },
+  {
+   "q": "Biểu hiện nhãn khoa và thoái hóa thần kinh trong xeroderma pigmentosum?",
+   "a": "Mắt: sợ ánh sáng thường sớm nhất, khô mắt, mộng mỡ, mộng thịt sớm, sẹo giác mạc, SCC bề mặt nhãn cầu. Thần kinh (~30%, chỉ ở XP-A, B, D, F, G; không gặp ở XP-C, E, V): không do UVR mà do tổn thương oxy hóa (8,5-cyclopurine-2-deoxynucleosides); biểu hiện <2 tuổi, thất điều, mất phản xạ, đầu nhỏ tiến triển, điếc tiếp nhận, tử vong trung vị 29 tuổi (so với 37 tuổi nếu không có bệnh thần kinh)."
+  },
+  {
+   "q": "Bệnh cảnh của XP biến thể (XP-V) và các phức hợp XP/CS, XP/TTD?",
+   "a": "XP-V (~20% ca XP) do đột biến gen POLH (DNA polymerase η), NER bình thường, thường chẩn đoán sau 30 tuổi khi đã có nhiều ung thư da, không có bệnh mắt hay bất thường thần kinh. XP/CS (ERCC3, ERCC2, ERCC4, ERCC5) kết hợp biểu hiện da XP với rối loạn myelin hóa và toàn thân của CS. XP/TTD (ERCC3, ERCC2) kết hợp đặc điểm XP và tóc 'đuôi hổ', vảy cá."
+  },
+  {
+   "q": "Cách lấy mẫu xét nghiệm tế bào xác nhận XP và lưu ý điều trị đặc biệt?",
+   "a": "Sinh thiết bấm 4 mm từ vùng da không tiếp xúc ánh sáng để nuôi cấy nguyên bào sợi đo tổng hợp DNA ngoài chu kỳ (UDS giảm ở XP-A..G; XP-V có UDS bình thường nhưng nhạy cảm UVR khi ủ caffeine). Quản lý: chống nắng nghiêm ngặt (bọc màng lọc UV cho đèn huỳnh quang), bổ sung vitamin D, cấm hút thuốc; theo dõi bằng soi da/RCM, phẫu thuật Mohs, bôi 5-FU/imiquimod, retinoid phòng ngừa. Chống chỉ định liệu pháp quang động học (PDT); có thể xạ trị tia X liều cao cho u não."
+  },
+  {
+   "q": "Sinh bệnh học và hai nhóm bổ trợ của hội chứng Cockayne (CS)?",
+   "a": "Di truyền lặn NST thường do đột biến ERCC8 (CSA, ~20%, kiểu hình nhẹ hơn) hoặc ERCC6 (CSB, ~80%, nặng hơn). Tế bào CS có GG-NER bình thường nhưng khiếm khuyết đặc hiệu TC-NER nên ức chế kéo dài tổng hợp RNA sau chiếu UVR."
+  },
+  {
+   "q": "Đặc điểm lâm sàng phân biệt hội chứng Cockayne với XP và biến chứng đặc trưng?",
+   "a": "CS có nhạy cảm ánh sáng từ khi sinh nhưng không tăng nguy cơ ung thư da. Đặc trưng: chậm phát triển sau sinh, vóc thấp, tật đầu nhỏ, vẻ mặt giống chim (mắt lõm sâu, mũi gầy nhô, hàm nhô, tai lớn, mất mỡ dưới da), suy mòn, lão hóa sớm, sâu răng, mất myelin lan tỏa, vôi hóa hạch nền, điếc tiếp nhận, thoái hóa võng mạc/đục thủy tinh thể; tuổi tử vong trung bình 12,5 tuổi."
+  },
+  {
+   "q": "Xét nghiệm khẳng định và chống chỉ định thuốc quan trọng trong hội chứng Cockayne?",
+   "a": "Xét nghiệm tế bào: chiếu UVR vào nguyên bào sợi nuôi cấy và đo sự phục hồi tổng hợp RNA 24 giờ sau (ở tế bào CS vẫn bị ức chế). Điều trị hỗ trợ đa chuyên khoa, chống nắng, bổ sung vitamin D. Chống chỉ định tuyệt đối metronidazole do nguy cơ gây độc gan nghiêm trọng."
+  },
+  {
+   "q": "Phân biệt hội chứng não-mắt-mặt-xương (COFS) và hội chứng nhạy cảm tia cực tím (UVSS)?",
+   "a": "COFS là thể trước sinh cực nặng của CS (ERCC6, ERCC2, ERCC5, ERCC1): tật đầu nhỏ bẩm sinh, đục thủy tinh thể/tật mắt nhỏ, co cứng đa khớp (arthrogryposis), tử vong sớm. UVSS (ERCC6, ERCC8, UVSSA) có đáp ứng tế bào TC-NER giống hệt CS nhưng kiểu hình nhẹ: chỉ nhạy cảm ánh sáng, không tăng ung thư da và không có bệnh thần kinh."
+  },
+  {
+   "q": "Cơ chế di truyền và lý do TTD không tăng nguy cơ ung thư da dù chung gen với XP?",
+   "a": "TTD di truyền lặn NST thường; thể nhạy cảm ánh sáng do đột biến ERCC2 (XPD - phổ biến nhất), ERCC3 (XPB) hoặc GTF2H5 (tiểu đơn vị phức hợp TFIIH trong NER); thể không nhạy cảm ánh sáng do đột biến MPLKIP (TTDN1). TTD không tăng ung thư da vì đột biến ở TTD chủ yếu ảnh hưởng phiên mã (gây rối loạn phát triển đa hệ thống, biến chứng thai kỳ ~30%), khác với XP chủ yếu ảnh hưởng sửa chữa DNA."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, cận lâm sàng và nguyên nhân tử vong chính trong TTD?",
+   "a": "Tóc ngắn, giòn, thiếu lưu huỳnh có dải sáng-tối xen kẽ 'đuôi hổ' dưới kính hiển vi ánh sáng phân cực; bệnh vảy cá/màng collodion; ~50% nhạy cảm ánh sáng; chậm phát triển/suy giảm trí tuệ (85%), vóc thấp (73%), xơ cứng xương trục, loãng xương đầu xa, thiếu máu ẩn β-thalassaemia; UDS giảm (ở thể nhạy cảm ánh sáng). Tuổi tử vong trung vị 3 tuổi, chủ yếu do viêm phổi/nhiễm trùng huyết (tử vong do nhiễm trùng cao gấp 20 lần)."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và lưu ý bức xạ trong thất điều giãn mạch (Hội chứng Louis–Bar)?",
+   "a": "Di truyền lặn NST thường, đột biến mất hoạt tính gen ATM (kiểm soát sửa chữa đứt gãy sợi đôi DNA, chu kỳ tế bào, telomere). Thoái hóa tiểu não tiến triển khởi phát ~1 tuổi; giãn mạch kết mạc rồi vùng mặt; tóc bạc sớm, dát cà phê sữa, poikiloderma; suy giảm miễn dịch, kháng insulin, khuynh hướng ung thư. Quá mẫn bức xạ ion hóa nên phải thận trọng khi chụp X-quang và xạ trị."
+  },
+  {
+   "q": "Đặc điểm da, dị tật bẩm sinh, xét nghiệm và biến chứng của thiếu máu Fanconi?",
+   "a": "Di truyền lặn NST thường (≥15 gen FANC sửa chữa liên kết chéo hai sợi DNA). Quá mẫn tác nhân liên kết chéo như mitomycin C (chẩn đoán bằng test đứt gãy NST). 2/3 có dị tật bẩm sinh (thận, tim, thiếu/bất thường ngón tay cái và xương quay); tăng/giảm sắc tố dạng mạng lưới hoặc từng mảng, dát cà phê sữa, nhiều mụn cóc virus; suy tủy xương thập kỷ đầu, AML (có thể kèm hội chứng Sweet), SCC đầu cổ/thực quản. Ghép tế bào gốc tạo máu chữa được huyết học nhưng làm tăng nguy cơ u đặc."
+  },
+  {
+   "q": "Kiểu di truyền, gen bệnh và biểu hiện lâm sàng của hội chứng Muir–Torre?",
+   "a": "Di truyền trội trên NST thường (khác đa số bệnh sửa chữa DNA khác là di truyền lặn) do đột biến gen sửa chữa bắt cặp sai DNA (MSH-2, MLH-1, MSH-6). Đặc trưng bởi u tuyến bã và/hoặc u gai giác mạc (keratoacanthomas) phối hợp một hoặc nhiều ung thư nội tạng (đặc biệt đường tiêu hóa hoặc niệu-sinh dục), thường đa ổ nhưng độ ác tính thấp/ít xâm lấn hơn."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khi đối chiếu cơ chế phân tử các bệnh da di truyền, rối loạn nào bắt nguồn từ khiếm khuyết con đường sửa chữa đứt gãy sợi đôi DNA thay vì sửa chữa cắt bỏ nucleotide (NER)?",
+   "o": [
+    "Thất điều giãn mạch",
+    "Hội chứng Cockayne",
+    "Loạn dưỡng lưu huỳnh ở tóc",
+    "Hội chứng nhạy cảm tia cực tím"
+   ],
+   "a": 0,
+   "e": "Thất điều giãn mạch do đột biến gen ATM, protein kinase giữ vai trò chủ chốt trong sửa chữa đứt gãy sợi đôi DNA. Hội chứng Cockayne, TTD và UVSS đều thuộc nhóm khiếm khuyết sửa chữa cắt bỏ nucleotide (NER).",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "AT là một rối loạn mất ổn định nhiễm sắc thể với các đột biến làm mất hoạt tính trong gen ATM. Protein kinase ATM đóng vai trò chủ chốt trong việc kiểm soát sửa chữa tổn thương đứt gãy sợi đôi DNA"
+  },
+  {
+   "q": "Bé gái 5 tuổi có nhiều tàn nhang dày đặc và dát giảm sắc tố ở vùng da phơi sáng nhưng hoàn toàn không có tiền sử cháy nắng kéo dài sau phơi nắng tối thiểu. Đột biến nhiều khả năng nằm ở cặp gen nào?",
+   "o": [
+    "XPA hoặc ERCC3 (XPB)",
+    "XPC hoặc DDB2 (XPE)",
+    "ERCC2 (XPD) hoặc ERCC5 (XPG)",
+    "ERCC4 (XPF) hoặc ERCC6 (CSB)"
+   ],
+   "a": 1,
+   "e": "Bệnh nhân XP-C, XP-E (và XP-V) có phản ứng cháy nắng bình thường so với loại da vì con đường TC-NER được bảo tồn. Các nhóm XP-A, XP-B, XP-D, XP-F, XP-G mất cả GG-NER và TC-NER nên cháy nắng nghiêm trọng kéo dài.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Bệnh nhân thuộc các nhóm bổ khuyết XP-A, XP-B, XP-D, XP-F và XP-G bị các phản ứng cháy nắng nghiêm trọng, trong khi những người thuộc các nhóm XP-C, XP-E và XP-V có các phản ứng cháy nắng bình thường so với loại da"
+  },
+  {
+   "q": "Hai bệnh nhi đều mắc xeroderma pigmentosum: bé A (XP-A) từng cháy nắng nghiêm trọng kéo dài từ nhũ nhi, còn bé B (XP-C) cháy nắng bình thường nhưng xuất hiện tàn nhang dày đặc ở mặt. Vì sao bé B thường có tần số ung thư da tích lũy cao hơn bé A?",
+   "o": [
+    "Đột biến XPC gây suy giảm miễn dịch tế bào T nặng hơn XPA",
+    "Con đường TC-NER còn nguyên vẹn ở XP-C làm tăng tạo dimer pyrimidine",
+    "Cháy nắng nặng ở XP-A thúc đẩy chẩn đoán và chống nắng sớm hơn",
+    "Tế bào XP-A nhạy cảm UVB đến mức chết theo chương trình trước khi đột biến"
+   ],
+   "a": 2,
+   "e": "Phản ứng cháy nắng nghiêm trọng giúp nhận diện bệnh sớm và bắt đầu bảo vệ chống ánh sáng nghiêm ngặt sớm hơn, giảm tiếp xúc tích lũy với UVR. XPC không gây suy giảm miễn dịch T nặng hơn, và TC-NER không làm tăng tạo dimer pyrimidine.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Bệnh nhân XP có phản ứng cháy nắng nghiêm trọng và quá mức nhìn chung có tần số ung thư da thấp hơn so với những bệnh nhân có phản ứng cháy nắng bình thường so với loại da. Điều này có thể do các phản ứng cháy nắng nghiêm trọng thúc đẩy việc chẩn đoán sớm hơn và độ tuổi bắt đầu thực hiện bảo vệ chống ánh sáng nghiêm ngặt sớm hơn, do đó dẫn đến mức tiếp xúc tích luỹ với UVR ít hơn"
+  },
+  {
+   "q": "Bé trai 6 tuổi mắc XP-A bắt đầu nói khó, đi loạng choạng, mất phản xạ gân xương và giảm thính lực tiến triển; MRI thấy teo vỏ não và dày xương sọ. Cơ chế nào giải thích phù hợp nhất cho thoái hóa thần kinh ở bệnh nhi này?",
+   "o": [
+    "Khiếm khuyết sửa chữa đứt gãy sợi đôi DNA ở nơron do mất hoạt tính protein kinase ATM",
+    "Rối loạn myelin hóa nguyên phát tương tự cơ chế của hội chứng Cockayne",
+    "Khiếm khuyết quá trình tổng hợp vượt qua tổn thương (TLS) bởi DNA polymerase η",
+    "Tích tụ tổn thương DNA oxy hóa nội sinh không được NER sửa chữa"
+   ],
+   "a": 3,
+   "e": "Thoái hóa thần kinh trong XP không liên quan UVR mà do tổn thương DNA oxy hóa tạo ra trong chuyển hóa bình thường ở hệ thần kinh trung ương (như 8,5-cyclopurine-2-deoxynucleosides) không được NER sửa chữa dẫn đến chết tế bào thần kinh. Mất ATM gây thất điều giãn mạch; khiếm khuyết polymerase η (XP-V) không gây bệnh thần kinh; rối loạn myelin hóa là đặc trưng của CS.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Nó không liên quan đến việc tiếp xúc với UVR. Các lý thuyết hiện tại gợi ý rằng tổn thương DNA do oxy hoá được tạo ra trong quá trình chuyển hoá bình thường ở hệ thần kinh trung ương, và một số tổn thương này, chẳng hạn như sự tạo thành 8,5-cyclopurine-2-deoxynucleosides, được sửa chữa bởi NER [45]. Khi không có sự sửa chữa chức năng, các tổn thương này tồn tại dai dẳng và dẫn đến chết tế bào thần kinh."
+  },
+  {
+   "q": "Nam 36 tuổi không có tiền sử cháy nắng bất thường hay rối loạn thần kinh, nay xuất hiện nhiều ung thư da ở vùng phơi sáng. Xét nghiệm tổng hợp DNA ngoài chu kỳ (UDS) ở nguyên bào sợi nuôi cấy bình thường. Xét nghiệm nào xác nhận chẩn đoán XP-V?",
+   "o": [
+    "Kiểm tra nhạy cảm đặc hiệu với UVR khi ủ nguyên bào sợi cùng caffeine",
+    "Đo mức phục hồi tổng hợp RNA 24 giờ sau chiếu UVR vào nguyên bào sợi",
+    "Đánh giá đứt gãy nhiễm sắc thể khi ủ tế bào với tác nhân alkyl hóa mitomycin C",
+    "Soi thân tóc dưới kính hiển vi ánh sáng phân cực tìm các dải sáng tối"
+   ],
+   "a": 0,
+   "e": "XP-V có UDS bình thường vì NER nguyên vẹn, nhưng tế bào tăng nhạy cảm đặc hiệu với UVR khi có mặt caffeine. Đo phục hồi RNA dùng cho CS; test mitomycin C dùng cho thiếu máu Fanconi; soi tóc phân cực dùng cho TTD.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Sự nhạy cảm đặc hiệu với UVR khi có mặt caffeine cùng với UDS bình thường xác nhận chẩn đoán XP-V"
+  },
+  {
+   "q": "Bệnh nhân XP 14 tuổi có nhiều mảng dày sừng ánh nắng và một tổn thương ung thư biểu mô tế bào đáy sớm ở vùng má. Can thiệp nào sau đây KHÔNG NÊN sử dụng vì nguy cơ gây tổn thương da thêm và sinh ung thư?",
+   "o": [
+    "Phẫu thuật vi thể Mohs cho tổn thương vùng mặt",
+    "Liệu pháp quang động học (photodynamic therapy)",
+    "Thuốc bôi tại chỗ 5-fluorouracil hoặc imiquimod",
+    "Bổ sung vitamin D kết hợp retinoid phòng ngừa ung thư"
+   ],
+   "a": 1,
+   "e": "Liệu pháp quang động học không nên sử dụng ở bệnh nhân XP vì việc chiếu xạ liên quan có khả năng gây tổn thương da thêm và sinh ung thư. Phẫu thuật Mohs, 5-FU/imiquimod bôi, bổ sung vitamin D và retinoid đều được sử dụng trong quản lý XP.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Liệu pháp quang động học không nên được sử dụng vì việc chiếu xạ liên quan có khả năng dẫn đến tổn thương da thêm và sinh ung thư"
+  },
+  {
+   "q": "Trong hội chứng Cockayne (CS), khoảng 80% bệnh nhân mang đột biến ở gen nào, gây khiếm khuyết đặc hiệu con đường NER kết cặp phiên mã (TC-NER)?",
+   "o": [
+    "ERCC8 (CSA)",
+    "UVSSA",
+    "ERCC6 (CSB)",
+    "ERCC2 (XPD)"
+   ],
+   "a": 2,
+   "e": "Khoảng 80% bệnh nhân hội chứng Cockayne mang đột biến gen ERCC6 (CSB), khoảng 20% mang đột biến ERCC8 (CSA). UVSSA gây UVSS3; ERCC2 gây XP-D, TTD hoặc COFS2.",
+   "kp": 6,
+   "lvl": "nho",
+   "ev": "Trong số các bệnh nhân mắc CS, khoảng 80% mang đột biến ở gen ERCC6"
+  },
+  {
+   "q": "Bé gái 4 tuổi nhạy cảm ánh sáng từ sơ sinh, vóc thấp, đầu nhỏ, vẻ mặt giống chim với mắt lõm sâu, mất mỡ dưới da, điếc tiếp nhận và MRI não có mất myelin lan tỏa kèm vôi hóa hạch nền. Tư vấn nào đúng về nguy cơ ung thư da ở bệnh nhi này?",
+   "o": [
+    "Nguy cơ ung thư da tăng gấp 10.000 lần ngay trong thập kỷ đầu đời",
+    "Thường xuất hiện nhiều ung thư biểu mô da từ thập kỷ thứ ba trở đi",
+    "Nguy cơ ung thư da chỉ tăng ở phân nhóm CS-B mang đột biến ERCC6",
+    "Không có sự gia tăng nguy cơ ung thư da so với quần thể bình thường"
+   ],
+   "a": 3,
+   "e": "Ngược lại với XP, bệnh nhân hội chứng Cockayne (dù thể CS-A hay CS-B) không bị tăng tỷ lệ ung thư da dù nhạy cảm ánh sáng rõ rệt. Tăng ung thư da gấp 10.000 lần gặp ở XP; nhiều ung thư da ở độ tuổi 30 gặp ở XP-E/XP-V.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Ngược lại với XP, bệnh nhân CS không bị tăng tỷ lệ ung thư da"
+  },
+  {
+   "q": "Bệnh nhi đã được xác định chẩn đoán hội chứng Cockayne nhập viện vì nhiễm khuẩn đường tiêu hóa cần dùng kháng sinh toàn thân. Thuốc nào sau đây là chống chỉ định tuyệt đối ở bệnh nhân này?",
+   "o": [
+    "Metronidazole",
+    "Ciprofloxacin",
+    "Azithromycin",
+    "Cefotaxime"
+   ],
+   "a": 0,
+   "e": "Sử dụng metronidazole ở bệnh nhân hội chứng Cockayne được coi là chống chỉ định tuyệt đối vì nguy cơ đáng kể gây độc gan nghiêm trọng. Các kháng sinh còn lại không có chống chỉ định đặc hiệu này.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Việc sử dụng metronidazole ở bệnh nhân CS được coi là một chống chỉ định tuyệt đối vì nguy cơ đáng kể gây độc gan nghiêm trọng"
+  },
+  {
+   "q": "Thai nhi trên siêu âm có tật đầu nhỏ, đục thủy tinh thể hai bên và co cứng đa khớp bẩm sinh (arthrogryposis); anh trai trước đó tử vong sớm do nhiễm trùng hô hấp và có khiếm khuyết TC-NER trên xét nghiệm tế bào. Chẩn đoán phù hợp nhất là:",
+   "o": [
+    "Hội chứng nhạy cảm tia cực tím (UVSS)",
+    "Hội chứng não-mắt-mặt-xương (COFS)",
+    "Xeroderma pigmentosum biến thể (XP-V)",
+    "Hội chứng Rothmund–Thomson"
+   ],
+   "a": 1,
+   "e": "COFS là thể trước sinh cực nặng của hội chứng Cockayne, đặc trưng bởi tật đầu nhỏ bẩm sinh, đục thủy tinh thể, co cứng đa khớp bẩm sinh và tử vong sớm thường do nhiễm trùng hô hấp. UVSS chỉ nhạy cảm ánh sáng nhẹ; XP-V khởi phát muộn; Rothmund–Thomson do khiếm khuyết RecQ helicase.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Hội chứng não-mắt-mặt-xương (Cerebro-oculo-facio-skeletal - COFS) là một rối loạn sửa chữa DNA di truyền lặn trên nhiễm sắc thể thường rất hiếm gặp và cấu thành thể trước sinh cực nặng của CS [20,21]. ... Chẩn đoán trước sinh có thể được nghi ngờ nhờ sự hiện diện của đục thủy tinh thể, cứng khớp bẩm sinh và tật đầu nhỏ"
+  },
+  {
+   "q": "Đột biến gen ERCC2 (XPD) có thể gây ra cả xeroderma pigmentosum lẫn loạn dưỡng lưu huỳnh ở tóc (TTD), nhưng bệnh nhân XP tăng nguy cơ ung thư da gấp 10.000 lần trong khi TTD không tăng nguy cơ ung thư. Lý giải phù hợp nhất là:",
+   "o": [
+    "Bệnh nhân TTD có cơ chế tự chết tế bào thượng bì mạnh gấp đôi khi tiếp xúc UVB",
+    "Protein XPD trong TTD chỉ tham gia con đường sửa chữa ghép cặp sai của DNA",
+    "Đột biến ERCC2 trong TTD chủ yếu ảnh hưởng phiên mã thay vì sửa chữa DNA",
+    "Tế bào TTD bảo tồn hoàn toàn GG-NER nên vẫn loại bỏ được dimer pyrimidine"
+   ],
+   "a": 2,
+   "e": "Ở XP, đột biến ERCC2/ERCC3 chủ yếu làm hỏng sửa chữa DNA nên sinh ung thư da mạnh; ở TTD, đột biến ở các gen tương tự chủ yếu ảnh hưởng quá trình phiên mã nên gây rối loạn phát triển đa hệ thống mà không tăng nguy cơ ung thư.",
+   "kp": 10,
+   "lvl": "hieu",
+   "ev": "Mặc dù các đột biến ở gen ERCC2 (XPD) và ERCC3 (XPB) cũng được tìm thấy trong XP, một rối loạn sửa chữa DNA liên quan đến việc tăng nguy cơ ung thư da gấp 10 000 lần (10 000-fold), bệnh nhân TTD chưa từng được báo cáo là có tăng nguy cơ ung thư. Điều này được cho là do các đột biến ở những gen này ở bệnh nhân XP chủ yếu ảnh hưởng đến sự sửa chữa DNA, trong khi đột biến ở các gen tương tự ở bệnh nhân TTD chủ yếu ảnh hưởng đến phiên mã"
+  },
+  {
+   "q": "Trẻ sơ sinh sinh non, nhẹ cân, lúc sinh có màng collodion tiến triển thành bệnh vảy cá kèm tóc thưa ngắn rất giòn. Soi thân tóc dưới kính hiển vi ánh sáng phân cực thấy các dải sáng tối xen kẽ 'đuôi hổ'. Trong năm đầu đời, vấn đề nào cần xử trí tích cực nhất để giảm tử vong?",
+   "o": [
+    "Phẫu thuật cắt bỏ sớm các ung thư da ở vùng phơi sáng",
+    "Sàng lọc định kỳ suy tủy xương và bệnh bạch cầu tủy cấp",
+    "Tránh tuyệt đối metronidazole để phòng độc gan cấp gây tử vong",
+    "Điều trị tích cực các nhiễm trùng nặng, nhất là hô hấp"
+   ],
+   "a": 3,
+   "e": "Trẻ TTD có tỷ lệ tử vong do nhiễm trùng cao hơn 20 lần dân số chung (viêm phổi và nhiễm trùng huyết là nguyên nhân tử vong chính, tuổi tử vong trung vị 3 tuổi), nên bất kỳ nhiễm trùng nào cũng phải điều trị tích cực. TTD không tăng nguy cơ ung thư da, không có chống chỉ định metronidazole như CS và không gây suy tủy/AML như thiếu máu Fanconi.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Bất kỳ tình trạng nhiễm trùng nào cũng nên được điều trị tích cực vì tỷ lệ tử vong do nhiễm trùng là đáng kể (cao hơn 20 lần [20-fold] so với dân số Hoa Kỳ [US population])"
+  },
+  {
+   "q": "Bé trai 5 tuổi đi lại loạng choạng từ 1 tuổi, khám thấy giãn mạch rõ ở kết mạc và vùng mặt, kèm dát cà phê sữa, tóc bạc sớm và viêm phổi tái diễn. Lưu ý an toàn đặc hiệu nào cần tuân thủ trong theo dõi và điều trị bệnh nhân này?",
+   "o": [
+    "Thận trọng khi chụp X-quang và xạ trị do tế bào nhạy cảm bức xạ ion hóa",
+    "Chống chỉ định tuyệt đối metronidazole vì nguy cơ gây độc gan nghiêm trọng",
+    "Chống chỉ định liệu pháp quang động học vì nguy cơ tổn thương da và sinh ung thư",
+    "Tránh hoàn toàn nguồn sáng huỳnh quang không bọc màng lọc do nguy cơ ung thư da"
+   ],
+   "a": 0,
+   "e": "Bệnh nhân thất điều giãn mạch (đột biến gen ATM) có khiếm khuyết sửa chữa đứt gãy sợi đôi DNA nên rất nhạy cảm với bức xạ ion hóa; chụp X-quang và xạ trị phải sử dụng thận trọng. Chống chỉ định metronidazole là của hội chứng Cockayne; tránh quang động học và bọc lọc đèn huỳnh quang là lưu ý ở XP.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Vì các tế bào của bệnh nhân AT nhạy cảm với bức xạ ion hóa, nên chụp X-quang và xạ trị phải được sử dụng một cách thận trọng."
+  },
+  {
+   "q": "Bé gái 7 tuổi có suy tủy xương, bất sản ngón tay cái phải, tăng sắc tố dạng mạng lưới ở thân mình, vài dát cà phê sữa và rất nhiều mụn cóc do virus. Xét nghiệm nào đặc hiệu giúp khẳng định chẩn đoán nguyên nhân di truyền ở bệnh nhi này?",
+   "o": [
+    "Đo tổng hợp DNA ngoài chu kỳ (UDS) sau chiếu UVR vào nguyên bào sợi",
+    "Đánh giá đứt gãy nhiễm sắc thể gây ra bởi tác nhân alkyl hóa mitomycin C",
+    "Đo phục hồi tổng hợp RNA 24 giờ sau khi chiếu tia cực tím vào nguyên bào sợi",
+    "Giải trình tự tìm đột biến gen sửa chữa bắt cặp sai MSH-2 và MLH-1"
+   ],
+   "a": 1,
+   "e": "Thiếu máu Fanconi (khiếm khuyết sửa chữa liên kết chéo hai sợi DNA) quá mẫn với tác nhân liên kết chéo như mitomycin C nên chẩn đoán bằng đánh giá đứt gãy nhiễm sắc thể do mitomycin C gây ra. UDS dùng cho XP/TTD; phục hồi RNA dùng cho CS; MMR dùng cho Muir–Torre.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Chẩn đoán dựa trên việc đánh giá sự đứt gãy nhiễm sắc thể do các tác nhân alkyl hóa như mitomycin C gây ra."
+  },
+  {
+   "q": "Bệnh nhân nam 54 tuổi có nhiều u tuyến bã và u gai giác mạc vùng mặt kèm tiền sử ung thư đại tràng, được chẩn đoán hội chứng Muir–Torre. Kiểu di truyền và nhóm gen khiếm khuyết đặc trưng của hội chứng này là:",
+   "o": [
+    "Di truyền lặn NST thường; các gen helicase nhóm RecQ (BLM, WRN)",
+    "Di truyền lặn NST thường; các gen sửa chữa cắt bỏ nucleotide (XPC, ERCC6)",
+    "Di truyền trội NST thường; các gen sửa chữa bắt cặp sai (MSH-2, MLH-1, MSH-6)",
+    "Di truyền trội NST thường; gen ATM điều hòa sửa chữa đứt gãy sợi đôi"
+   ],
+   "a": 2,
+   "e": "Hội chứng Muir–Torre là rối loạn di truyền trội trên nhiễm sắc thể thường hiếm gặp, xảy ra do đột biến ở một trong các gen sửa chữa bắt cặp sai DNA (MSH-2, MLH-1, MSH-6), liên kết u tuyến bã/keratoacanthoma với ung thư đường tiêu hóa hoặc niệu-sinh dục.",
+   "kp": 14,
+   "lvl": "nho",
+   "ev": "Hội chứng Muir–Torre là một rối loạn sửa chữa DNA di truyền trội trên nhiễm sắc thể thường hiếm gặp. ... Hội chứng Muir–Torre xảy ra do kết quả của một đột biến ở một trong các gen sửa chữa bắt cặp sai của DNA (MSH-2, MLH-1 và MSH-6)."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c076_01",
+   "img": "c076_01",
+   "kind": "sodo",
+   "q": "Theo sơ đồ cơ chế sửa chữa cắt bỏ nucleotide (NER), sau khi hai nhánh GG-NER và TC-NER hội tụ, vai trò nối tiếp nhau của phức hợp TFIIH (gồm XPB, XPD) và protein XPA là gì?",
+   "o": [
+    "TFIIH nhận diện sản phẩm quang hóa tự do, còn XPA tuyển mộ CSA và CSB",
+    "TFIIH mở xoắn DNA tại vùng tổn thương, còn XPA kiểm chứng vị trí đúng của các protein",
+    "TFIIH cắt sợi DNA ở đầu 5' đến 3', còn XPA tổng hợp DNA ngoài chu kỳ lấp khoảng trống",
+    "TFIIH gắn trực tiếp vào RNA polymerase II bị đình trệ, còn XPA nối đoạn DNA mới"
+   ],
+   "a": 1,
+   "e": "Sau khi hai con đường GG-NER và TC-NER hội tụ, phức hợp TFIIH (gồm các helicase XPB và XPD) mở xoắn DNA, tiếp theo XPA liên kết để kiểm chứng vị trí chính xác của tất cả các protein trước khi ERCC1/XPF và XPG cắt sợi tổn thương.",
+   "cap": "Hình 76-1: Trong cơ chế sửa chữa cắt bỏ nucleotide toàn bộ hệ gen (GG-NER), XPE (cùng với protein cộng sự DDB1) liên kết với sản phẩm quang hoá và tuyển mộ một protein khác là XPC, protein này nhận diện và liên kết với sợi đối diện sản phẩm quang hoá. Trong NER kết cặp phiên mã (TC-NER), RNA polymerase II bị đình trệ tại vị trí sản phẩm quang hoá. Điều này sau đó dẫn đến việc tuyển mộ protein CSA và CSB (bị khiếm khuyết trong hội chứng Cockayne chứ không phải xeroderma pigmentosum). Hai con đường sau đó hội tụ lại. TFIIH (một phức hợp chứa 10 peptide bao gồm các helicase XPB và XPD) sau đó mở xoắn DNA và tiếp theo XPA liên kết để kiểm chứng vị trí chính xác của tất cả các protein. Các nuclease dị nhị phân ERCC1/XPF và XPG sau đó cắt sợi DNA bị tổn thương tại các đầu 5' đến 3', ở cả hai phía của sản phẩm quang hoá. Khoảng trống được lấp đầy bằng cách sử dụng sợi DNA không bị tổn thương làm khuôn mẫu. Quá trình này được gọi là tổng hợp DNA ngoài chu kỳ. Phỏng theo Sethi et al. 2013 [26].",
+   "ev": "TFIIH (một phức hợp chứa 10 peptide bao gồm các helicase XPB và XPD) sau đó mở xoắn DNA và tiếp theo XPA liên kết để kiểm chứng vị trí chính xác của tất cả các protein."
+  },
+  {
+   "id": "c076_02",
+   "img": "c076_02",
+   "kind": "lamsang",
+   "q": "Ba ảnh lâm sàng cho thấy tiến triển từ cháy nắng nghiêm trọng khi tiếp xúc tối thiểu ánh nắng, sang xuất hiện tàn nhang và dát giảm sắc tố ở vùng phơi bày, đến biến đổi sắc tố kèm nhiều sẹo phẫu thuật ung thư da. Bệnh lý nào phù hợp nhất?",
+   "o": [
+    "Xeroderma pigmentosum",
+    "Hội chứng Cockayne",
+    "Loạn dưỡng lưu huỳnh ở tóc",
+    "Hội chứng nhạy cảm tia cực tím"
+   ],
+   "a": 0,
+   "e": "Cháy nắng quá mức khi tiếp xúc tối thiểu ánh nắng, tàn nhang kèm dát giảm sắc tố tại vùng phơi bày và nhiều sẹo phẫu thuật tại vị trí ung thư da trước đây là các biểu hiện kinh điển của xeroderma pigmentosum. Ba rối loạn còn lại không tăng nguy cơ ung thư da.",
+   "cap": "Hình 76-2: Xeroderma pigmentosum. A. Cháy nắng nghiêm trọng và quá mức khi tiếp xúc tối thiểu với ánh nắng mặt trời (a). B. Các vết tàn nhang và dát giảm sắc tố (thấy ở cẳng tay) tại các vị trí tiếp xúc với ánh nắng mặt trời (b). C. Biến đổi sắc tố và nhiều sẹo phẫu thuật tại các vị trí ung thư da trước đây (c).",
+   "ev": "Hình 76-2: Xeroderma pigmentosum. A. Cháy nắng nghiêm trọng và quá mức khi tiếp xúc tối thiểu với ánh nắng mặt trời (a). B. Các vết tàn nhang và dát giảm sắc tố (thấy ở cẳng tay) tại các vị trí tiếp xúc với ánh nắng mặt trời (b). C. Biến đổi sắc tố và nhiều sẹo phẫu thuật tại các vị trí ung thư da trước đây (c)."
+  },
+  {
+   "id": "c076_03",
+   "img": "c076_03",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng ghi nhận bệnh nhân có vẻ mặt giống chim đặc trưng kèm mắt lõm sâu rõ rệt. Rối loạn sửa chữa DNA nào phù hợp nhất với kiểu hình khuôn mặt này?",
+   "o": [
+    "Hội chứng Muir–Torre",
+    "Thất điều giãn mạch",
+    "Hội chứng Cockayne",
+    "Thiếu máu Fanconi"
+   ],
+   "a": 2,
+   "e": "Vẻ mặt giống chim đặc trưng với mắt lõm sâu rõ rệt là biểu hiện khuôn mặt điển hình của hội chứng Cockayne. Muir–Torre có u tuyến bã/keratoacanthoma; thất điều giãn mạch nổi bật giãn mạch kết mạc-mặt; thiếu máu Fanconi có đầu, mắt và miệng nhỏ.",
+   "cap": "Hình 76-3: Hội chứng Cockayne biểu hiện vẻ mặt giống chim đặc trưng với mắt lõm sâu rõ rệt.",
+   "ev": "Hình 76-3: Hội chứng Cockayne biểu hiện vẻ mặt giống chim đặc trưng với mắt lõm sâu rõ rệt."
+  },
+  {
+   "id": "c076_04",
+   "img": "c076_04",
+   "kind": "lamsang",
+   "q": "Tổ hợp hình ảnh cho thấy tóc ngắn giòn thiếu lưu huỳnh, các dải sáng tối xen kẽ kiểu 'đuôi hổ' dưới kính hiển vi ánh sáng phân cực và bệnh vảy cá ở thân mình. Chẩn đoán phù hợp nhất là:",
+   "o": [
+    "Hội chứng Cockayne",
+    "Xeroderma pigmentosum",
+    "Hội chứng Bloom",
+    "Loạn dưỡng lưu huỳnh ở tóc"
+   ],
+   "a": 3,
+   "e": "Tổ hợp đặc điểm tóc ngắn giòn thiếu lưu huỳnh, dải sáng tối xen kẽ 'đuôi hổ' dưới kính hiển vi ánh sáng phân cực và bệnh vảy cá ở thân mình là đặc trưng của loạn dưỡng lưu huỳnh ở tóc (Trichothiodystrophy).",
+   "cap": "Hình 76-4: Loạn dưỡng lưu huỳnh ở tóc (Trichothiodystrophy). A. Tóc ngắn, giòn, thiếu lưu huỳnh (a). B. Kiểu các dải sáng và tối xen kẽ 'đuôi hổ' ('tiger-tail') dưới kính hiển vi ánh sáng phân cực (b). C. Bệnh vảy cá ở thân mình (c).",
+   "ev": "Hình 76-4: Loạn dưỡng lưu huỳnh ở tóc (Trichothiodystrophy). A. Tóc ngắn, giòn, thiếu lưu huỳnh (a). B. Kiểu các dải sáng và tối xen kẽ 'đuôi hổ' ('tiger-tail') dưới kính hiển vi ánh sáng phân cực (b). C. Bệnh vảy cá ở thân mình (c)."
+  }
+ ]
+}

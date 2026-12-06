@@ -1,0 +1,383 @@
+{
+ "ch": 4,
+ "section": 1,
+ "title_vi": "Chẩn đoán bệnh da",
+ "title_en": "Diagnosis of Skin Disease",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Khai thác bệnh sử da liễu toàn diện gồm triệu chứng, diễn tiến, thuốc, nghề nghiệp, yếu tố văn hóa – xã hội và chất lượng cuộc sống",
+  "Thực hiện thăm khám toàn bộ da dưới ánh sáng phù hợp và nhận biết sự thay đổi dấu hiệu lâm sàng trên da màu",
+  "Phân tích được vị trí phân bố, mô hình sắp xếp và sử dụng chuẩn xác danh pháp mô tả tổn thương da cơ bản",
+  "Áp dụng đúng các thủ thuật thăm khám tại giường và cận lâm sàng tại chỗ như sờ khám, ấn kính, đèn Wood, soi da và RCM",
+  "Chỉ định, biện giải kết quả thử nghiệm da (áp da, lẩy da, trong da, pathergy) và hiểu vai trò của da liễu từ xa, AI"
+ ],
+ "read": [
+  {
+   "t": "Cơ sở chẩn đoán và định nghĩa bệnh (Fundamentals of diagnosis and disease definition)"
+  },
+  {
+   "t": "Khai thác bệnh sử, triệu chứng cơ năng và các yếu tố liên quan (History taking and symptoms)"
+  },
+  {
+   "t": "Chất lượng cuộc sống ở bệnh nhân da liễu (Quality of life in dermatology patients)"
+  },
+  {
+   "t": "Thăm khám da và thăm khám trên da màu (Examination of the skin and skin of colour)"
+  },
+  {
+   "t": "Phân bố, mô hình sắp xếp và danh pháp tổn thương da (Distribution, pattern and nomenclature)"
+  },
+  {
+   "t": "Sờ khám da và các thăm khám lâm sàng đơn giản bổ sung (Palpation and simple clinical examination)"
+  },
+  {
+   "t": "Ấn kính, ánh sáng Wood, soi da và kính hiển vi đồng tiêu phản xạ (Diascopy, Wood's light, dermoscopy and RCM)"
+  },
+  {
+   "t": "Soi kính hiển vi trực tiếp, FNA và chẩn đoán hình ảnh (Simple microscopy, FNA and imaging)"
+  },
+  {
+   "t": "Các kỹ thuật thử nghiệm da, da liễu từ xa và trí tuệ nhân tạo (Skin testing, teledermatology and AI)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Giá trị chẩn đoán của triệu chứng ngứa, đau và diễn tiến thời gian?",
+   "a": "Ngứa nặng khi ấm/ban đêm: ghẻ, chàm thể tạng; ngứa khu trú dưới xương bả vai: dị cảm vùng lưng. Đau đi trước ban: herpes, zona, viêm mô tế bào; đau về đêm khi tì đè: viêm da sụn nốt gờ luân; đau nhói khi ấn: u cuộn mạch; đau khi lạnh: u cơ trơn; đau trên dày sừng sau ghép tạng báo hiệu SCC. Mày đay < 24 h (lâu hơn gợi ý viêm mạch mày đay); ấu trùng di chuyển dài ra trong vài ngày còn larva currens vài phút."
+  },
+  {
+   "q": "Các cạm bẫy khi khai thác thuốc, nghề nghiệp, giải trí và yếu tố văn hóa?",
+   "a": "Người bệnh dễ quên thuốc sinh học tiêm mỗi vài tháng (ustekinumab, infliximab), mỹ phẩm và tiêm filler cũ. Chàm bàn tay đỡ khi nghỉ làm rồi tái phát gợi ý viêm da tiếp xúc nghề nghiệp (cromat trong xi măng, latex y tế). Yếu tố văn hóa: giác hơi, nốt cầu nguyện, viêm da sụn do khăn xếp, ochronosis do hydroquinone nồng độ cao, henna pha paraphenylene diamine."
+  },
+  {
+   "q": "Vai trò và hạn chế của công cụ đánh giá chất lượng cuộc sống (DLQI)?",
+   "a": "DLQI (và Children's DLQI, công cụ theo bệnh) mất vài phút hoàn thành, bổ trợ cho PASI đánh giá mức độ nặng và điều kiện dùng thuốc sinh học trong vảy nến; tuy nhiên DLQI không đánh giá rối loạn giấc ngủ và các mục về thể thao, công việc, tình dục ít phù hợp với người cao tuổi."
+  },
+  {
+   "q": "Nguyên tắc thăm khám da và đặc điểm nhận diện trên da màu?",
+   "a": "Ưu tiên khám toàn bộ da dưới ánh sáng ban ngày (ánh sáng nhân tạo làm biến đổi màu sắc, ví dụ sắc tím lichen phẳng). Trên da màu, hồng ban thường kín đáo hoặc chỉ trông như vùng sẫm màu; phù trung bì và sẩn phù trông nhợt nhạt; ban xuất huyết khó thấy; rối loạn sắc tố sau viêm phóng đại rõ hơn và có thể thấy đường phân định sắc tố Futcher–Voigt."
+  },
+  {
+   "q": "Phân biệt phân bố vùng phơi nhiễm ánh sáng và phân bố đường không khí?",
+   "a": "Cả hai đều ảnh hưởng mặt, cổ, mu bàn tay; nhưng bệnh da do ánh sáng (viêm da ánh sáng mạn tính) CHỪA LẠI mi mắt trên, tam giác Wilkinson (sau/dưới xoăn tai), dưới cằm, kẽ ngón tay và dưới dây đồng hồ; trong khi viêm da tiếp xúc đường không khí (nhựa epoxy, thực vật, bụi gỗ) ảnh hưởng cả các vùng khuất sáng này."
+  },
+  {
+   "q": "Phân bố theo đường Blaschko, khoanh da, dấu hiệu chừa lại và đỏ da toàn thân?",
+   "a": "Đường Blaschko không theo dây thần kinh hay mạch máu mà biểu hiện thể khảm di truyền (bớt thượng bì, incontinentia pigmenti, giảm sắc tố Ito, lichen dải). Khoanh da: herpes zoster, bệnh Darier/lichen phẳng dạng zoster. Dấu hiệu chừa lại: \"hòn đảo\" da lành trong vảy phấn đỏ nang lông; chừa nếp gấp trong đỏ da sẩn Ofuji. Đỏ da toàn thân ảnh hưởng ≥ 90% diện tích bề mặt da."
+  },
+  {
+   "q": "Phân biệt hiện tượng Koebner, đáp ứng đồng vị và hiện tượng pathergy?",
+   "a": "Koebner (đẳng hình): sang chấn nhẹ trên da lành kích phát tổn thương bệnh đang hoạt động tại chỗ chấn thương (vảy nến, lichen phẳng, bạch biến). Đáp ứng đồng vị (isotopic): một bệnh khác mọc tại vị trí tổn thương của bệnh da trước đó (u hạt hình vòng trên vị trí zona). Pathergy: tổn thương phát sinh tại chỗ châm kim/chấn thương (bệnh Behçet, viêm da mủ hoại thư, hội chứng Sweet)."
+  },
+  {
+   "q": "Danh pháp tổn thương cơ bản và hình dạng đặc trưng cần nắm?",
+   "a": "Dát (phẳng < 1 cm) vs mảng dát (> 1 cm); sẩn (gồ < 1 cm) vs mảng (gồ, phẳng > 1 cm) vs nốt (> 0,5–1 cm, sâu); mụn nước (< 1 cm) vs bọng nước (> 1 cm, một ngăn hoặc nhiều ngăn như chàm); chấm xuất huyết (1–2 mm) vs mảng bầm máu (> 2 mm); trợt (mất thượng bì, không sẹo) vs loét (mất cả trung bì). Viền vảy ở eccrine poroma; bia bắn ≥ 3 vòng ở hồng ban đa dạng; mạng xanh tím đứt đoạn ở viêm đa động mạch nút."
+  },
+  {
+   "q": "Ý nghĩa chẩn đoán của màu sắc tổn thương da?",
+   "a": "Tím lichen phẳng là sự kết hợp đỏ viêm và melanin ở trung bì; trắng bạc vảy nến do phản xạ ánh sáng tại ranh giới khí–keratin (giảm khi làm ướt). Lòng bàn tay cam: vảy phấn đỏ nang lông; vàng cam: tăng carotenoid máu; tím hoa cà: lichen phẳng, bờ morphoea, viêm da cơ; xanh lục: Pseudomonas (gạc), muối đồng; nâu đỏ: hemosiderin; xanh lam: melanin sâu hoặc giảm oxy Hb."
+  },
+  {
+   "q": "Các kỹ thuật sờ khám da và thăm khám lâm sàng đơn giản?",
+   "a": "Véo u sợi da làm tổn thương lún sâu vào trung bì (lõm lòng chén / dấu hiệu véo). Kéo căng da làm nhạt màu tổn thương mạch máu, làm rõ nhân trứng cá \"ngầm\" và bờ thủy tinh BCC nông. Chà xát u dưỡng bào gây sẩn phù đỏ da (dấu hiệu Darier); chà u nguyên bào thần kinh gây nhợt xung quanh. Cào vảy nến thấy chấm chảy máu (dấu hiệu Auspitz). Làm ướt da bằng nước/dầu giúp thấy rõ vân Wickham ở lichen phẳng."
+  },
+  {
+   "q": "Ứng dụng và cạm bẫy của ấn kính (diascopy) và ánh sáng Wood?",
+   "a": "Ấn kính giúp phân biệt hồng ban (mất màu) với ban xuất huyết (không mất màu), tìm nốt \"thạch táo\" của lupus vulgaris, và phân biệt bớt thiếu máu (da kế cận ấn kính giống hệt màu tổn thương) với bạch biến (tổn thương vẫn nhạt hơn). Đèn Wood làm rõ sắc tố thượng bì (bạch biến, dát lá bồ đề); Microsporum phát huỳnh quang xanh lục (âm tính không loại trừ nấm khác), erythrasma/trứng cá hồng san hô (mất nếu vừa rửa), lang ben màu vàng."
+  },
+  {
+   "q": "Vai trò của soi da, kính hiển vi đồng tiêu phản xạ (RCM) và soi trực tiếp?",
+   "a": "Soi da tăng độ chính xác chẩn đoán u hắc tố (ABCD, bảng kiểm 7 điểm) và soi lông tóc (trichoscopy) phân biệt rụng tóc có sẹo/không sẹo. RCM dùng diode laser 830 nm chụp trực diện không xâm lấn sâu ~250 μm (lentigo maligna, BCC, hoặc ex vivo trong phẫu thuật Mohs), nhưng sinh thiết bấm vẫn ưu thế hơn trong phân loại dưới nhóm BCC. Dầu khoáng giữ nguyên viên phân cái ghẻ (scybala), còn KOH 5% hòa tan chúng."
+  },
+  {
+   "q": "FNA, chẩn đoán hình ảnh và các nguyên tắc thử nghiệm da?",
+   "a": "FNA kim 25–27G đánh giá hạch vùng u hắc tố/SCC; siêu âm độ phân giải cao theo dõi u hắc tố Breslow > 1 mm; Doppler chi dưới bắt buộc trước khi băng ép loét tĩnh mạch; MRI hữu ích cho nang nhầy ngón và phân biệt viêm mô tế bào với viêm cân hoại tử. Thử nghiệm áp da đọc 48–72 h (bị ức chế bởi steroid liều vừa–cao); lẩy da đọc 15 min (bị ức chế bởi kháng histamine tới 3 tuần, tuyệt đối không tiêm trong da dung dịch lẩy da); huyết thanh tự thân đọc 30 min; pathergy đọc 48 h."
+  },
+  {
+   "q": "Giá trị và giới hạn của da liễu từ xa, ứng dụng di động và AI?",
+   "a": "Da liễu từ xa lưu trữ–chuyển tiếp rẻ hơn thời gian thực nhưng dễ dẫn đến hẹn khám trực tiếp hơn và có nhược điểm lớn là không khám được toàn bộ da (nguy cơ bỏ sót > 1/3 ca u hắc tố phát hiện tình cờ) cũng như không sờ nắn được tổn thương nhỏ như dày sừng ánh sáng. Mạng nơ-ron tích chập (AI) chủ yếu hỗ trợ phân loại nhị phân (lành/ác), cần thận trọng với ứng dụng di động chưa được kiểm định và đảm bảo đa dạng loại da."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nam 62 tuổi sau ghép thận nhiều năm có nhiều tổn thương dày sừng ánh sáng vùng da đầu hói. Gần đây một tổn thương bắt đầu trở nên đau tự nhiên và đau khi chạm vào. Triệu chứng đau mới xuất hiện này gợi ý điều gì?",
+   "o": [
+    "Tổn thương đang thoái triển tự nhiên thành dát sắc tố lành tính",
+    "Manh mối sớm cho sự biến đổi thành ung thư biểu mô tế bào vảy",
+    "Biến chứng lắng đọng amyloid khu trú thứ phát do cào gãi mạn tính",
+    "Tắc nghẽn lỗ ống tuyến mồ hôi ngoại tiết do lớp sừng dày lên"
+   ],
+   "a": 1,
+   "e": "Đau ở bệnh nhân có nhiều tổn thương dày sừng sau ghép tạng là manh mối sớm cho thấy tổn thương biến đổi và tiến triển thành ung thư biểu mô tế bào vảy (SCC). Thoái triển lành tính không gây đau; amyloid khu trú liên quan đến ngứa và cào gãi mạn tính.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Đau ở những bệnh nhân có nhiều tổn thương dày sừng sau ghép tạng là một manh mối sớm cho sự biến đổi tổn thương và tiến triển thành ung thư biểu mô tế bào vảy (squamous cell carcinoma)."
+  },
+  {
+   "q": "Nam 42 tuổi làm thợ xây dựng đến khám vì chàm bàn tay hai bên kéo dài nhiều tháng. Bệnh nhân cho biết ban cải thiện rõ khi nghỉ phép 2 tuần nhưng nhanh chóng tái phát sau khi quay lại công trường trộn vữa. Dị nguyên tiếp xúc nghề nghiệp nào cần nghĩ đến đầu tiên?",
+   "o": [
+    "Paraphenylene diamine trong thuốc nhuộm tóc",
+    "Chlorhexidine trong dung dịch sát khuẩn da",
+    "Muối cromat có trong xi măng xây dựng",
+    "Lanolin có trong các chế phẩm làm mềm da"
+   ],
+   "a": 2,
+   "e": "Viêm da tiếp xúc nghề nghiệp thường cải thiện khi nghỉ làm và tái phát khi đi làm lại; ở công nhân xây dựng, dị ứng tiếp xúc đặc biệt thường gặp với cromat trong xi măng, nhựa epoxy và nhựa formaldehyde. Các chất còn lại liên quan nghề làm tóc hoặc y tế.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "phát ban có nặng hơn tại nơi làm việc không, có cải thiện khi nghỉ làm không... Viêm da tiếp xúc dị ứng, đặc biệt là do cromat trong xi măng, nhựa epoxy, nhựa formaldehyde, colophony trong chất trợ hàn"
+  },
+  {
+   "q": "Khi sử dụng Chỉ số Chất lượng Cuộc sống Da liễu (DLQI) để đánh giá bệnh nhân vảy nến mạn tính trước khi xét điều trị thuốc sinh học, hạn chế nào của thang điểm này cần lưu ý?",
+   "o": [
+    "Không bao gồm rối loạn giấc ngủ và ít phù hợp một số mục ở người cao tuổi",
+    "Đòi hỏi ít nhất 30 phút phỏng vấn có bác sĩ chuyên khoa hướng dẫn trực tiếp",
+    "Chỉ áp dụng được cho bệnh nhân dưới 18 tuổi và không dùng kèm được với PASI",
+    "Bỏ qua hoàn toàn tác động của bệnh da lên sinh hoạt thể thao và công việc"
+   ],
+   "a": 0,
+   "e": "DLQI chỉ mất vài phút hoàn thành và hỗ trợ PASI, nhưng không bao gồm rối loạn giấc ngủ và các câu hỏi về thể thao, công việc, quan hệ tình dục có thể ít liên quan hơn đối với người cao tuổi. Trẻ em dùng Children's DLQI.",
+   "kp": 2,
+   "lvl": "hieu",
+   "ev": "Tuy nhiên, chúng có thể không bao quát hết phạm vi (DLQI không bao gồm rối loạn giấc ngủ), và có thể mang tính phân biệt đối xử đối với một số nhóm (ví dụ: các tác động đối với thể thao, công việc và quan hệ tình dục có thể ít liên quan hơn đối với người cao tuổi)"
+  },
+  {
+   "q": "Nam 32 tuổi có làn da rất sẫm màu đến khám vì ngứa kéo dài vùng cẳng chân kèm nhiều mảng da dày sậm màu. Nhận định nào đúng khi thăm khám bệnh nhân có da tăng sắc tố?",
+   "o": [
+    "Nên ưu tiên ánh sáng nhân tạo huỳnh quang để thấy rõ sắc đỏ viêm",
+    "Phù trung bì và sẩn phù sẽ trông đỏ rực hơn hẳn so với người da sáng",
+    "Tăng sắc tố và mất sắc tố sau viêm ít rõ rệt hơn so với làn da nhạt màu",
+    "Hồng ban thường kín đáo hoặc thấy như một vùng sẫm màu dạng dát hay lan tỏa"
+   ],
+   "a": 3,
+   "e": "Trên da màu, hồng ban thường tinh tế hoặc nhìn thấy như vùng sẫm màu, dạng dát hay lan tỏa; phù trung bì làm da sáng màu hơn (sẩn phù nhợt nhạt); biến đổi sắc tố sau viêm phóng đại rõ hơn; ánh sáng ban ngày luôn được ưu tiên.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Hồng ban thường tinh tế hoặc được nhìn thấy như một vùng sẫm màu, dạng dát hoặc lan tỏa."
+  },
+  {
+   "q": "Nam 64 tuổi làm vườn xuất hiện ban đỏ, dày da và ngứa nhiều ở toàn bộ vùng mặt, cổ, mu bàn tay kèm tổn thương rõ cả ở mi mắt trên, dưới cằm, các kẽ ngón tay và vùng ngay sau dưới loa tai. Phân bố này phù hợp nhất với kiểu nào?",
+   "o": [
+    "Phát ban đơn thuần theo vùng phơi nhiễm ánh nắng mặt trời",
+    "Viêm da tiếp xúc theo đường không khí (airborne contact dermatitis)",
+    "Phân bố đối xứng đặc trưng của bệnh vảy nến thông thường",
+    "Phát ban khu trú theo khoanh da thần kinh cảm giác"
+   ],
+   "a": 1,
+   "e": "Bệnh da do ánh sáng chừa lại các vùng khuất sáng như mi mắt trên, tam giác Wilkinson, dưới cằm và kẽ ngón tay; ngược lại, dị nguyên đường không khí tiếp cận được cả những vùng khuất ánh sáng này.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Phân bố theo đường không khí – vùng này bao gồm mặt và bàn tay, tương tự như phân bố do ánh sáng nhưng các vị trí khuất ánh sáng như mi mắt trên, tam giác Wilkinson và kẽ ngón tay cũng bị ảnh hưởng, do các dị nguyên trong không khí có thể tiếp cận các vị trí này."
+  },
+  {
+   "q": "Bé gái 4 tháng tuổi có các mảng tăng sắc tố dạng xoáy cuộn ở thân mình và chi, đi theo các đường không trùng với phân bố của dây thần kinh, mạch máu hay mạch bạch huyết. Kiểu phân bố này phản ánh cơ chế nào sau đây?",
+   "o": [
+    "Sự lan truyền theo đường bạch huyết giống dạng sporotrichum",
+    "Tình trạng nhạy cảm ánh sáng do thuốc toàn thân gây ra",
+    "Sự biểu hiện của thể khảm di truyền dọc theo các đường Blaschko",
+    "Đáp ứng đẳng hình sau chấn thương cơ học nhẹ trên da"
+   ],
+   "a": 2,
+   "e": "Các rối loạn đi theo đường Blaschko (như bớt thượng bì, incontinentia pigmenti, giảm sắc tố Ito) không tương ứng với dây thần kinh, mạch máu hay bạch huyết mà là biểu hiện của thể khảm di truyền (genetic mosaicism).",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Hầu hết được coi là biểu hiện của một bệnh lý thể hiện thể khảm di truyền (genetic mosaicism)."
+  },
+  {
+   "q": "Nữ 34 tuổi bị bệnh vảy nến đang tiến triển. Hai tuần sau một vết trầy xước nhẹ theo đường thẳng ở cẳng tay, bệnh nhân thấy xuất hiện các sẩn đỏ có vảy trắng bạc mọc dọc đúng theo đường vết trầy xước đó. Hiện tượng lâm sàng này là gì?",
+   "o": [
+    "Hiện tượng Koebner (hiện tượng đẳng hình)",
+    "Đáp ứng đồng vị (isotopic response)",
+    "Dấu hiệu Nikolsky dương tính",
+    "Phản ứng quá mẫn muộn kiểu Arthus"
+   ],
+   "a": 0,
+   "e": "Chấn thương nhẹ kích phát tổn thương mới của bệnh da đang hoạt động (như vảy nến, lichen phẳng, bạch biến) tại vị trí chấn thương gọi là hiện tượng Koebner (đẳng hình). Đáp ứng đồng vị là bệnh mới mọc trên vùng bệnh da khác trước đó.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Một nguyên nhân cụ thể gây tổn thương dạng đường là hiện tượng Koebner hay hiện tượng đẳng hình (isomorphic phenomenon)."
+  },
+  {
+   "q": "Theo danh pháp mô tả tổn thương da cơ bản trong sách Rook, điểm khác biệt giữa sẩn (papule), mảng (plaque) và mảng dát (patch) là gì?",
+   "o": [
+    "Sẩn chứa dịch thanh dịch, mảng chứa mủ, còn mảng dát là vết trợt mất thượng bì",
+    "Sẩn luôn lớn hơn 1 cm, mảng nhỏ hơn 0,5 cm, còn mảng dát là khối sẹo phì đại",
+    "Sẩn nằm sâu dưới hạ bì, mảng luôn có hình vòng, còn mảng dát là nang chứa sừng",
+    "Sẩn gồ < 1 cm, mảng gồ bề mặt phẳng > 1 cm, còn mảng dát là dát phẳng > 1 cm"
+   ],
+   "a": 3,
+   "e": "Dát là tổn thương phẳng không sờ thấy (< 1 cm ở Bắc Mỹ, lớn hơn gọi là mảng dát/patch); sẩn đặc gồ lên < 1 cm; mảng (plaque) gồ lên, ranh giới rõ, thường phẳng bề mặt, đường kính > 1 cm.",
+   "kp": 7,
+   "lvl": "nho",
+   "ev": "Ở Bắc Mỹ, một dát có đường kính dưới 1 cm, tổn thương lớn hơn là mảng dát (patch)... Papule (Sẩn): Một tổn thương đặc gồ lên có đường kính dưới 1 cm... Plaque (Mảng): Một tổn thương gồ lên, có ranh giới rõ, đường kính lớn hơn 1 cm; bề mặt của nó thường phẳng."
+  },
+  {
+   "q": "Vì sao vảy da trong bệnh vảy nến có màu trắng bạc đặc trưng trên lâm sàng và màu sắc này thay đổi khi bôi dầu khoáng hoặc làm ướt da?",
+   "o": [
+    "Do tích tụ hemosiderin trong lớp sừng và bị hòa tan khi tiếp xúc dầu khoáng",
+    "Do sự phản xạ ánh sáng tại nhiều bề mặt ranh giới khí – keratin trong lớp vảy á sừng",
+    "Do lắng đọng muối canxi tại trung bì nông bị hòa tan bởi nước bề mặt",
+    "Do sắc tố melanin nằm sâu trong trung bì gây hiện tượng tán xạ xanh trắng"
+   ],
+   "a": 1,
+   "e": "Vảy trắng bạc đặc trưng cho quá trình á sừng (nhất là vảy nến) do ánh sáng phản xạ tại nhiều bề mặt ranh giới khí – keratin; làm ướt bằng nước hoặc dầu khoáng lấp đầy các khoảng khí nên màu trắng bạc giảm đi và nền đỏ bên dưới lộ rõ hơn.",
+   "kp": 8,
+   "lvl": "hieu",
+   "ev": "Màu trắng bạc là do sự phản xạ ánh sáng tại nhiều bề mặt ranh giới khí – keratin và có thể bị thay đổi khi làm ướt da."
+  },
+  {
+   "q": "Bé trai 5 tuổi có một nốt mảng màu nâu vàng đơn độc trên thân mình. Khi bác sĩ dùng ngón tay chà xát nhẹ lên bề mặt tổn thương, tổn thương nhanh chóng phù nề gồ lên thành sẩn phù kèm đỏ da lan tỏa xung quanh. Dấu hiệu này và cơ chế của nó là gì?",
+   "o": [
+    "Dấu hiệu Auspitz, do làm đứt vỡ các mao mạch nhú bì bên dưới lớp vảy mỏng",
+    "Dấu hiệu Nikolsky, do ly gai giữa các tế bào sừng khi chịu lực trượt cắt",
+    "Dấu hiệu Darier, do giải phóng histamine từ u dưỡng bào (mastocytoma)",
+    "Dấu hiệu véo, do tổn thương dính ở trung bì lún sâu hơn khi bóp nhẹ"
+   ],
+   "a": 2,
+   "e": "Chà xát một u dưỡng bào (mastocytoma) gây giải phóng histamine tạo sẩn phù mày đay và đỏ da lan rộng, gọi là dấu hiệu Darier. Auspitz là chấm chảy máu sau cào vảy nến; Nikolsky là tách da khi trượt trong pemphigus; dấu hiệu véo gặp ở u sợi da.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "chà xát một u dưỡng bào (mastocytoma) gây ra sẩn phù mày đay và đỏ da lan rộng do giải phóng histamine (dấu hiệu Darier)"
+  },
+  {
+   "q": "Bé trai 7 tuổi có một mảng da nhạt màu bẩm sinh ở thân mình, cần phân biệt giữa bệnh bạch biến và bớt thiếu máu (naevus anaemicus). Khi thực hiện ấn kính (diascopy) vào vùng da bình thường kế cận tổn thương, dấu hiệu nào ủng hộ bớt thiếu máu?",
+   "o": [
+    "Vùng da kế cận trở nên có màu sắc giống hệt vùng tổn thương nhạt màu",
+    "Vùng tổn thương trở nên đỏ sẫm hơn hẳn trong khi da kế cận nhợt nhạt",
+    "Xuất hiện các nốt màu nâu trong mờ dạng thạch táo tại bờ tổn thương",
+    "Bề mặt tổn thương phát huỳnh quang màu xanh lục sáng ngay khi ấn kính"
+   ],
+   "a": 0,
+   "e": "Bớt thiếu máu do co mạch khu trú với lượng melanin thượng bì bình thường nên khi ấn kính làm rỗng mạch máu ở da kế cận, màu sắc da kế cận giống hệt tổn thương; trong bạch biến (mất melanin), tổn thương vẫn nhạt màu hơn da kế cận.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "do đó phương pháp ấn kính ở vùng da kế cận cho thấy màu sắc giống hệt với màu của vùng \"mất sắc tố\"."
+  },
+  {
+   "q": "Kính hiển vi đồng tiêu phản xạ (RCM) giúp khảo sát không xâm lấn cấu trúc da ở mức độ tế bào. Thiết bị này sử dụng nguồn sáng nào và khảo sát tới độ sâu khoảng bao nhiêu?",
+   "o": [
+    "Tia cực tím bước sóng 365 nm qua bộ lọc niken, khảo sát sâu khoảng 1 mm",
+    "Ánh sáng phân cực bước sóng 532 nm, khảo sát sâu đến tận lớp mỡ hạ bì",
+    "Sóng siêu âm tần số cao 20 MHz, khảo sát toàn bộ trung bì và cân cơ",
+    "Diode laser cận hồng ngoại 830 nm, khảo sát thượng bì và trung bì nông ~250 μm"
+   ],
+   "a": 3,
+   "e": "RCM sử dụng diode laser cận hồng ngoại bước sóng 830 nm chụp trực diện không xâm lấn tới độ sâu khoảng 250 μm (thượng bì và trung bì nông), nơi cấu trúc chiết suất cao như melanin hiện màu sáng.",
+   "kp": 11,
+   "lvl": "nho",
+   "ev": "Kính hiển vi đồng tiêu phản xạ (reflectance confocal microscopy - RCM) cho phép chẩn đoán hình ảnh không xâm lấn thượng bì và trung bì nông đến độ sâu khoảng 250 μm... Thiết bị sử dụng một diode laser có bước sóng cận hồng ngoại 830 nm thâm nhập vào da chiếu sáng một điểm nhỏ bên trong mô"
+  },
+  {
+   "q": "Nữ 28 tuổi bị mày đay mạn tính hàng ngày suốt 6 tháng, dự kiến làm thử nghiệm tiêm trong da huyết thanh tự thân (ASST) để tìm tự kháng thể chức năng. Lưu ý nào quan trọng khi chuẩn bị cho các thử nghiệm sẩn phù tức thì?",
+   "o": [
+    "Cần ngưng kem dưỡng ẩm thông thường 24 giờ trước thử nghiệm để tránh giả âm",
+    "Thuốc kháng histamine có thể ức chế mạnh các thử nghiệm sẩn phù tức thì",
+    "Cần dùng steroid đường uống liều cao trước đó để loại trừ phản ứng giả dương",
+    "Nên tiêm thẳng dung dịch thử nghiệm lẩy da vào trung bì cho độ nhạy cao hơn"
+   ],
+   "a": 1,
+   "e": "Thuốc kháng histamine ức chế mạnh các thử nghiệm sẩn phù tức thì (thuốc tác dụng rất kéo dài có thể ức chế tới 3 tuần), còn steroid không ức chế nhiều thử nghiệm tức thì; tuyệt đối không tiêm trong da dung dịch dùng cho thử nghiệm lẩy da vì nguy hiểm.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Thuốc kháng histamine có thể ức chế mạnh các thử nghiệm sẩn phù tức thì. Trong trường hợp các thuốc tác dụng rất kéo dài, hiệu ứng này có thể kéo dài tới 3 tuần."
+  },
+  {
+   "q": "Bác sĩ chăm sóc ban đầu gửi một ảnh chụp đơn độc của một tổn thương sắc tố nghi ngờ ở lưng bệnh nhân qua hệ thống da liễu từ xa lưu trữ và chuyển tiếp (store-and-forward) để bác sĩ da liễu đánh giá. Nhược điểm lâm sàng lớn nhất của hình thức này so với khám trực tiếp là gì?",
+   "o": [
+    "Chi phí vận hành của phương thức lưu trữ và chuyển tiếp đắt hơn thời gian thực",
+    "Bệnh nhân luôn có mức độ hài lòng thấp hơn hẳn so với khám trực tiếp",
+    "Không khám được toàn bộ da (dễ bỏ sót u hắc tố tình cờ) và không sờ nắn được da",
+    "Không thể kết hợp ảnh soi da từ xa (teledermoscopy) trên nền tảng chuyển tiếp"
+   ],
+   "a": 2,
+   "e": "Da liễu từ xa lưu trữ–chuyển tiếp rẻ hơn thời gian thực và vẫn kết hợp được soi da từ xa, nhưng nhược điểm lớn là không thăm khám được toàn bộ da (có thể bỏ sót > 1/3 ca u hắc tố phát hiện tình cờ) và không sờ nắn được các tổn thương nhỏ như dày sừng ánh sáng.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Một nhược điểm lớn của da liễu từ xa lưu trữ và chuyển tiếp là không có khả năng thực hiện thăm khám da toàn thân."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c004_02",
+   "img": "c004_02",
+   "kind": "lamsang",
+   "q": "Hình ảnh cho thấy vùng da không bị ảnh hưởng bên dưới xoăn tai ở bệnh nhân viêm da ánh sáng mạn tính. Tên gọi kinh điển của vùng được che chở ánh sáng này là gì?",
+   "o": [
+    "Tam giác Wilkinson",
+    "Đường Futcher–Voigt",
+    "Đường Wallace",
+    "Dấu hiệu Crowe"
+   ],
+   "a": 0,
+   "e": "Vùng bên dưới xoăn tai (sau và dưới tai) thường được che chở khỏi ánh sáng trong viêm da ánh sáng mạn tính và được gọi là tam giác Wilkinson. Đường Futcher–Voigt là đường phân định sắc tố; đường Wallace ở rìa bàn chân; dấu hiệu Crowe là tàn nhang nách trong u xơ thần kinh.",
+   "cap": "Hình 4.2: Vùng không bị ảnh hưởng bên dưới xoăn tai trong viêm da ánh sáng mạn tính – đôi khi được gọi là tam giác Wilkinson theo tên của cố Bác sĩ D. S. Wilkinson, một trong những chủ biên đầu tiên của sách Rook’s Textbook of Dermatology (Figure 4.2 Sparing underneath the concha of the ear in chronic actinic dermatitis – sometimes called Wilkinson triangle after the late Dr D. S. Wilkinson, one of the first editors of Rook’s Textbook of Dermatology)",
+   "ev": "Hình 4.2: Vùng không bị ảnh hưởng bên dưới xoăn tai trong viêm da ánh sáng mạn tính – đôi khi được gọi là tam giác Wilkinson theo tên của cố Bác sĩ D. S. Wilkinson, một trong những chủ biên đầu tiên của sách Rook’s Textbook of Dermatology (Figure 4.2 Sparing underneath the concha of the ear in chronic actinic dermatitis – sometimes called Wilkinson triangle after the late Dr D. S. Wilkinson, one of the first editors of Rook’s Textbook of Dermatology)"
+  },
+  {
+   "id": "c004_04",
+   "img": "c004_04",
+   "kind": "lamsang",
+   "q": "Hình (a) minh họa các bọng nước xếp thành hình nhẫn giống như một \"chuỗi hạt ngọc\". Kiểu sắp xếp đặc trưng này gặp trong bệnh lý nào?",
+   "o": [
+    "U tuyến mồ hôi mi mắt dưới",
+    "Bệnh da bọng nước do IgA dạng dải",
+    "Viêm da dạng herpes ở khuỷu tay",
+    "Herpes simplex vùng cổ"
+   ],
+   "a": 1,
+   "e": "Bọng nước xếp thành hình nhẫn giống \"chuỗi hạt ngọc\" là đặc trưng trong bệnh da bọng nước do IgA dạng dải. U tuyến mồ hôi là sẩn chùm ở mi mắt dưới; viêm da dạng herpes là tổn thương chùm ở khuỷu tay; herpes simplex là mụn nước - mụn mủ thành đám.",
+   "cap": "Hình 4.4: Sự tập hợp thành chùm đặc trưng của các tổn thương: (a) các bọng nước xếp thành hình nhẫn giống như một \"chuỗi hạt ngọc\" trong bệnh da bọng nước do immunoglobulin A (IgA) dạng dải; (b) các sẩn tập trung thành chùm ở mi mắt dưới trong u tuyến mồ hôi; (c) các mụn nước - mụn mủ tập trung thành đám trong herpes simplex ở cổ; (d) các sẩn tăng sắc tố trong bớt spilus; (e) các tổn thương tập trung thành chùm ở khuỷu tay trong viêm da dạng herpes (Figure 4.4 Characteristic grouping of lesions: (a) blisters in a ring like a ‘string of pearls’ in linear immunoglobulin A (IgA) bullous dermatosis; (b) grouped papules on the lower lid in syringomas; (c) grouped vesicopustules in herpes simplex on the neck; (d) pigmented papules in naevus spilus; (e) clustered lesions on the elbows in dermatitis herpetiformis)",
+   "ev": "Hình 4.4: Sự tập hợp thành chùm đặc trưng của các tổn thương: (a) các bọng nước xếp thành hình nhẫn giống như một \"chuỗi hạt ngọc\" trong bệnh da bọng nước do immunoglobulin A (IgA) dạng dải; (b) các sẩn tập trung thành chùm ở mi mắt dưới trong u tuyến mồ hôi; (c) các mụn nước - mụn mủ tập trung thành đám trong herpes simplex ở cổ; (d) các sẩn tăng sắc tố trong bớt spilus; (e) các tổn thương tập trung thành chùm ở khuỷu tay trong viêm da dạng herpes (Figure 4.4 Characteristic grouping of lesions: (a) blisters in a ring like a ‘string of pearls’ in linear immunoglobulin A (IgA) bullous dermatosis; (b) grouped papules on the lower lid in syringomas; (c) grouped vesicopustules in herpes simplex on the neck; (d) pigmented papules in naevus spilus; (e) clustered lesions on the elbows in dermatitis herpetiformis)"
+  },
+  {
+   "id": "c004_18",
+   "img": "c004_18",
+   "kind": "lamsang",
+   "q": "Trong hình (a), động tác véo tổn thương giữa các ngón tay làm tổn thương lún sâu hơn vào trung bì tạo ra 'dấu hiệu véo'. Đặc điểm này giúp nhận biết tổn thương nào?",
+   "o": [
+    "U vàng (xanthoma)",
+    "U dưỡng bào (mastocytoma)",
+    "U sợi da (dermatofibroma)",
+    "U lỗ tuyến mồ hôi ngoại tiết"
+   ],
+   "a": 2,
+   "e": "Véo u sợi da giữa các ngón tay làm tổn thương lún sâu vào trung bì tạo 'dấu hiệu véo' (lõm lòng chén). U dưỡng bào tạo dấu hiệu Darier khi chà xát; u lỗ tuyến mồ hôi có viền vảy.",
+   "cap": "Hình 4.18: Động tác véo và kéo căng da có thể khơi gợi các đặc điểm chẩn đoán ở một số tổn thương: (a) véo u sợi da giữa các ngón tay làm tổn thương lún sâu hơn vào trung bì tạo ra 'dấu hiệu véo'; (b,c) làm căng da trên cằm bằng cách nhăn mặt làm các nhân trứng cá 'ngầm' trong mụn trứng cá trở nên rõ ràng hơn.",
+   "ev": "Hình 4.18: Động tác véo và kéo căng da có thể khơi gợi các đặc điểm chẩn đoán ở một số tổn thương: (a) véo u sợi da giữa các ngón tay làm tổn thương lún sâu hơn vào trung bì tạo ra 'dấu hiệu véo'; (b,c) làm căng da trên cằm bằng cách nhăn mặt làm các nhân trứng cá 'ngầm' trong mụn trứng cá trở nên rõ ràng hơn."
+  },
+  {
+   "id": "c004_19",
+   "img": "c004_19",
+   "kind": "lamsang",
+   "q": "Khi chiếu ánh sáng Wood lên tổn thương erythrasma ở bẹn như trong hình, màu huỳnh quang đặc trưng quan sát được là gì?",
+   "o": [
+    "Màu xanh lục sáng",
+    "Màu vàng cam nhạt",
+    "Màu xanh dương sẫm",
+    "Màu hồng san hô"
+   ],
+   "a": 3,
+   "e": "Chiếu ánh sáng Wood lên tổn thương erythrasma ở bẹn cho huỳnh quang màu hồng san hô do porphyrin của Corynebacterium minutissimum. Xanh lục gặp ở nấm Microsporum; màu vàng gặp ở lang ben.",
+   "cap": "Hình 4.19: Chiếu ánh sáng Wood tổn thương erythrasma ở bẹn – huỳnh quang có màu hồng san hô.",
+   "ev": "Hình 4.19: Chiếu ánh sáng Wood tổn thương erythrasma ở bẹn – huỳnh quang có màu hồng san hô."
+  },
+  {
+   "id": "c004_23",
+   "img": "c004_23",
+   "kind": "lamsang",
+   "q": "Hình ảnh minh họa một thử nghiệm dương tính ở thời điểm 48 giờ sau khi châm kim qua da. Đây là thử nghiệm nào và thường dùng hỗ trợ chẩn đoán bệnh gì?",
+   "o": [
+    "Thử nghiệm lẩy da – dị ứng latex tức thì",
+    "Thử nghiệm pathergy – bệnh Behçet",
+    "Thử nghiệm áp da – viêm da tiếp xúc",
+    "Thử nghiệm huyết thanh tự thân – mày đay"
+   ],
+   "a": 1,
+   "e": "Thử nghiệm pathergy dương tính ở thời điểm 48 giờ sau khi châm kim qua da được dùng như một phần tiêu chuẩn chẩn đoán bệnh Behçet. Thử nghiệm lẩy da đọc ở 15 phút; huyết thanh tự thân đọc ở 30 phút.",
+   "cap": "Hình 4.23: Thử nghiệm pathergy dương tính trong bệnh Behçet ở thời điểm 48h sau khi châm kim qua da.",
+   "ev": "Hình 4.23: Thử nghiệm pathergy dương tính trong bệnh Behçet ở thời điểm 48h sau khi châm kim qua da."
+  }
+ ]
+}

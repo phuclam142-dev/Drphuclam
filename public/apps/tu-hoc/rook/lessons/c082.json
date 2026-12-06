@@ -1,0 +1,372 @@
+{
+ "ch": 82,
+ "section": 7,
+ "title_vi": "Các hội chứng đau niêm mạc - da",
+ "title_en": "Mucocutaneous Pain Syndromes",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân loại các hội chứng dị cảm dựa trên khiếm khuyết thần kinh chứng minh được và loại trừ các nguyên nhân thực thể tiềm ẩn",
+  "Chẩn đoán và áp dụng bậc thang xử trí hội chứng bỏng rát miệng (BMS), đau dây thần kinh sau herpes (PHN) và hội chứng đau thần kinh sinh ba",
+  "Nhận biết hội chứng dinh dưỡng thần kinh sinh ba (TTS, ATTS), hội chứng dinh dưỡng cổ (CTS) và hội chứng MiTES, phân biệt với viêm da tự tạo",
+  "Đánh giá toàn diện và quản lý đa chuyên khoa các hội chứng đau sinh dục mạn tính (đau âm hộ, đau dương vật - bìu) và đau da đầu mạn tính",
+  "Phân biệt đỏ đau đầu chi nguyên phát (đột biến SCN9A) và thứ phát, đồng thời nắm vững nguyên tắc điều trị và tránh yếu tố làm nặng bệnh"
+ ],
+ "read": [
+  {
+   "t": "Nhập môn và phân loại các hội chứng dị cảm (Introduction and classification)"
+  },
+  {
+   "t": "Hội chứng bỏng rát miệng (Burning mouth syndrome)"
+  },
+  {
+   "t": "Đau dây thần kinh sau herpes (Postherpetic neuralgia)"
+  },
+  {
+   "t": "Hội chứng đau thần kinh sinh ba (Trigeminal neuropathic pain syndrome)"
+  },
+  {
+   "t": "Hội chứng dinh dưỡng thần kinh sinh ba và thể không điển hình (TTS and ATTS)"
+  },
+  {
+   "t": "Hội chứng dinh dưỡng cổ và hội chứng MiTES (CTS and MiTES)"
+  },
+  {
+   "t": "Đau âm hộ (Vulvodynia)"
+  },
+  {
+   "t": "Đau dương vật - bìu (Penoscrotodynia)"
+  },
+  {
+   "t": "Đau và dị cảm da đầu mạn tính (Chronic scalp pain and dysaesthesia)"
+  },
+  {
+   "t": "Đỏ đau đầu chi (Erythromelalgia)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phân nhóm các hội chứng dị cảm và nguyên tắc tiếp cận chung?",
+   "a": "Chia thành nhóm có khiếm khuyết thần kinh thường chứng minh được (bệnh đơn dây thần kinh cảm giác, đau dây thần kinh sau herpes, TTS, ATTS, hội chứng đau thần kinh sinh ba, đỏ đau đầu chi) và nhóm không có khiếm khuyết thần kinh chứng minh được (dị cảm da đầu, đau âm hộ, đau dương vật/bìu, BMS). Phải loại trừ nguyên nhân thực thể trước khi chẩn đoán và ưu tiên quản lý đa chuyên khoa."
+  },
+  {
+   "q": "Dịch tễ học, lâm sàng và tiêu chuẩn định nghĩa hội chứng bỏng rát miệng (BMS)?",
+   "a": "Thường gặp ở phụ nữ quanh mãn kinh (tỷ lệ nữ:nam khoảng 20:1, đỉnh 50–60 tuổi, hiện mắc ~1%). Đau/dị cảm bỏng rát tái phát hàng ngày > 2 giờ, kéo dài >= 3 tháng mà không có tổn thương niêm mạc đại thể; thường kèm loạn vị giác (vị kim loại/đắng) và khô miệng chủ quan; đa số dịu tạm thời khi ăn hoặc uống."
+  },
+  {
+   "q": "Chẩn đoán phân biệt và bậc thang điều trị hội chứng bỏng rát miệng (BMS)?",
+   "a": "Loại trừ viêm miệng tiếp xúc dị ứng (eugenol, cinnamal), tác dụng phụ thuốc (ƯCMC, SSRI, HRT), Candida/herpes, lichen phẳng, Sjögren, đái tháo đường, tuyến giáp và thiếu sắt/folate/B12/kẽm. Hàng 1: giải thích, trấn an, kích thích tiết nước bọt, clonazepam 1 mg ngậm tan chậm không nuốt, gel lidocaine, benzydamine; Hàng 2: CBT; Hàng 3: alpha-lipoic acid, gabapentin, SSRI/SNRI, amitriptyline liều rất thấp."
+  },
+  {
+   "q": "Định nghĩa, yếu tố nguy cơ và biểu hiện lâm sàng đau dây thần kinh sau herpes (PHN)?",
+   "a": "PHN là đau thần kinh kéo dài trên 1 tháng sau khi phát ban herpes zoster đã lành (nguy cơ tới 20% sau zona, hay gặp tuổi > 50). Yếu tố nguy cơ: phát ban nặng/lan tỏa, tổn thương nhánh mắt dây V, tăng cảm đau (allodynia), tâm trạng kém và nhiễm virus huyết. Biểu hiện: đau bỏng rát/như dao đâm một bên theo khoanh da, có thể kèm mất cảm giác đau đớn (anaesthesia dolorosa) hoặc loạn cảm đau do xúc giác."
+  },
+  {
+   "q": "Điều trị và phòng ngừa đau dây thần kinh sau herpes (PHN)?",
+   "a": "Hàng 1: miếng dán lidocaine 5% (12–18 giờ/ngày trong 3–4 tuần) hoặc gel lidocaine, capsaicin tại chỗ; paracetamol ± codeine cho đau nhẹ–trung bình. Hàng 2: thuốc chống trầm cảm ba vòng (amitriptyline, nortriptyline), gabapentin/pregabalin, duloxetine, CBT. Hàng 3: opioid/tramadol ngắn hạn tại phòng khám đau chuyên khoa. Phòng ngừa: aciclovir trong 72 giờ giảm đau cấp và biến chứng mắt; vaccine zoster giảm cả tái hoạt và PHN; corticosteroid toàn thân không ngăn ngừa được PHN."
+  },
+  {
+   "q": "Hội chứng đau thần kinh sinh ba trong miệng: căn nguyên, biểu hiện và xử trí?",
+   "a": "Thường khởi phát sau thủ thuật nha khoa (3–6% răng hàn tủy, nhổ răng khôn, implant, gây tê tại chỗ). Đau liên tục >= 8 giờ/ngày, > 15 ngày/tháng, kéo dài 3 tháng quanh một chiếc răng kèm tăng cảm đau; cone beam CT giúp loại trừ nứt gãy răng. Hàng 1: trấn an, vệ sinh răng miệng, paracetamol/NSAID và tránh các can thiệp xâm lấn tiếp theo; Hàng 2: carbamazepine, amitriptyline, SSRI, gabapentin/pregabalin; Hàng 3: CBT đa chuyên khoa, botulinum toxin, lamotrigine."
+  },
+  {
+   "q": "Đặc điểm lâm sàng hội chứng dinh dưỡng thần kinh sinh ba (TTS) và phân biệt với viêm da tự tạo?",
+   "a": "TTS (nam:nữ = 2:1) có dị cảm/bỏng rát một bên vùng dây V kèm thôi thúc cào bới vùng da giảm cảm giác, gây loét cánh mũi đặc trưng nhưng đầu mũi được giữ nguyên (sẹo co kéo nâng môi trên); biến chứng nặng gồm viêm mô tế bào hốc mắt và loét giác mạc. Khác với viêm da tự tạo, bệnh nhân TTS thừa nhận tự cào bới, có dị cảm và có nguyên nhân thần kinh chứng minh được."
+  },
+  {
+   "q": "Căn nguyên và điều trị hội chứng dinh dưỡng thần kinh sinh ba (TTS)?",
+   "a": "Nguyên nhân phổ biến nhất là sau nhiễm herpes (HSV hoặc VZV) hoặc sau đột quỵ (nhồi máu thân não, tắc động mạch tiểu não sau dưới, u hố sau, rỗng hành tủy, can thiệp hạch Gasser). Hàng 1: chất làm mềm, băng bảo vệ (như băng nhựa nhiệt dẻo aquaplast khâu cố định 1–2 tuần), gabapentin/pregabalin hoặc amitriptyline liều thấp (10–30 mg tối); Hàng 2: CBT đảo ngược thói quen, SSRI, duloxetine, carbamazepine; Hàng 3: phẫu thuật vạt nhưng thất bại nếu còn cào bới."
+  },
+  {
+   "q": "Phân biệt hội chứng dinh dưỡng thần kinh sinh ba không điển hình (ATTS) và hội chứng dinh dưỡng cổ (CTS)?",
+   "a": "ATTS biểu hiện tương tự TTS nhưng phân bố bất thường (có thể ở hai bên hoặc liên quan cổ/hai vùng dây V), xét nghiệm sinh lý thần kinh thường bất thường trong khi MRI thường không thấy bệnh lý chứng minh được. CTS là vết loét ranh giới rõ một bên không vượt đường giữa thuộc khoanh da rễ cổ C2 hoặc C3 sau tổn thương thần kinh (thường sau herpes hoặc phẫu thuật)."
+  },
+  {
+   "q": "Nhận biết hội chứng cào xước tầng giữa mặt ở trẻ mới biết đi (MiTES) và phân biệt với HSAN 8?",
+   "a": "MiTES khởi phát từ thời kỳ sơ sinh hoặc nhũ nhi với các vết cào xước, loét, rối loạn sắc tố và lichen hóa tầng giữa mặt (ưu thế sống mũi), có thể liên quan đột biến gen PRDM12. Đột biến hai alen PRDM12 gây bệnh lý thần kinh cảm giác và tự chủ di truyền typ VIII (HSAN 8) kèm loét ở đầu ngón tay/chân, môi, lưỡi; MiTES giống HSAN 8 nhưng không có loét ở các phần đầu chi."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và chẩn đoán phân biệt đau âm hộ (Vulvodynia)?",
+   "a": "Đau/dị cảm bỏng rát mạn tính vùng âm hộ (~8% phụ nữ, hay gặp tuổi 30–40) không có bất thường thực thể rõ rệt, thường kèm tăng nhạy cảm đau tại điểm với đầu tăm bông và đồng mắc rối loạn tình dục, lo âu, trầm cảm, ruột kích thích, đau cơ xơ hóa. Dễ bị chẩn đoán nhầm ban đầu là nhiễm nấm Candida âm hộ - âm đạo; cần loại trừ bệnh da sinh dục, PHN, bệnh thần kinh thẹn và teo âm hộ - âm đạo sau mãn kinh."
+  },
+  {
+   "q": "Nguyên tắc xử trí đa chuyên khoa và bậc thang điều trị đau âm hộ?",
+   "a": "Áp dụng mô hình tâm lý - xã hội - sinh học, sàng lọc lo âu/trầm cảm bằng bảng câu hỏi xác thực và phối hợp đa chuyên khoa (da liễu, phụ khoa, tâm lý/tâm thần, vật lý trị liệu, chuyên gia đau). Hàng 1: trấn an, giáo dục tâm lý, gel/mỡ lidocaine tại chỗ, amitriptyline liều thấp (10 mg tối, tăng dần tới ~50 mg), CBT/ACT, chánh niệm, vật lý trị liệu sàn chậu; Hàng 2: SSRI, gabapentin/pregabalin; Hàng 3: phong bế thần kinh, botulinum toxin, cắt bỏ tiền đình âm hộ."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và chiến lược điều trị đau dương vật - bìu (PSD)?",
+   "a": "PSD (hay gặp nam 20–40 tuổi) gây bỏng rát, châm chích hoặc tăng cảm giác kéo dài ở mặt lưng quy đầu/vành quy đầu hoặc bìu; khám hoàn toàn bình thường (bệnh nhân hay lo lắng về đỏ thoáng qua quy đầu, màu sẫm tự nhiên bìu hoặc hạt/u mạch sừng hóa Fordyce). Đáp ứng kém thuốc đau thần kinh, liên quan chặt rối loạn triệu chứng cơ thể chức năng và lo âu/trầm cảm; xử trí gồm sàng lọc tâm thần, trấn an, SSRI liều thấp (sertraline, citalopram), liệu pháp tâm lý và tránh tra cứu internet."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và xử trí đau, dị cảm da đầu mạn tính (trichodynia)?",
+   "a": "Đau da đầu (trichodynia) hoặc loạn cảm đau da đầu (scalp allodynia) gây đau mạn tính không tương xứng với xúc giác hoặc áp lực bình thường (như chải tóc) khi không có bệnh da đầu thực thể; có thể liên quan rối loạn chức năng đồi thị và đồng mắc tâm lý rất phổ biến. Hàng 1: giáo dục, trấn an, dầu gội dịu nhẹ, tránh tạo kiểu/nhuộm tóc quá mức, amitriptyline liều thấp và CBT; Hàng 2: SSRI, pregabalin/gabapentin; Hàng 3: châm cứu."
+  },
+  {
+   "q": "Sinh lý bệnh, lâm sàng và nguyên tắc xử trí đỏ đau đầu chi (Erythromelalgia)?",
+   "a": "Đặc trưng bởi bỏng rát dữ dội, đỏ da dai dẳng và tăng nhiệt độ da (thường ở bàn chân), bùng phát về đêm khi gặp nhiệt cao/vận động, dịu khi làm mát (tránh lạm dụng túi chườm đá vì làm nặng bệnh). Thể nguyên phát khởi phát thời thơ ấu do đột biến trội NST thường gen SCN9A (kênh natri cổng điện thế, thử mexiletine/ranolazine); thể thứ phát (50–60 tuổi) liên quan bệnh tăng sinh tủy/huyết học (đáp ứng tốt aspirin), bệnh thần kinh ngoại biên, mô liên kết."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong tiếp cận chẩn đoán các hội chứng đau niêm mạc - da (MCP), nguyên tắc nào sau đây là cốt yếu trước khi xác lập chẩn đoán chắc chắn?",
+   "o": [
+    "Đánh giá đáp ứng hoàn toàn với thuốc giảm đau thông thường",
+    "Loại trừ các nguyên nhân thực thể tiềm ẩn gây ra triệu chứng",
+    "Chứng minh tổn thương mô bệnh học đặc hiệu trên sinh thiết da",
+    "Xác định tình trạng giảm cảm giác đau và nhiệt lan tỏa toàn thân"
+   ],
+   "a": 1,
+   "e": "Nhiều MCP là chẩn đoán loại trừ; điều cốt yếu là phải loại trừ các nguyên nhân thực thể tiềm ẩn trước khi xác lập chẩn đoán chắc chắn. Cơn đau thường không đáp ứng với thuốc giảm đau hàng đầu thông thường và thường không có tổn thương da đặc hiệu.",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "Điều cốt yếu là các nguyên nhân thực thể tiềm ẩn gây ra MCP phải được loại trừ trước khi xác lập một chẩn đoán chắc chắn."
+  },
+  {
+   "q": "Nữ 56 tuổi đến khám vì cảm giác bỏng rát lưỡi và môi hơn 4 tháng, kéo dài trên 3 giờ mỗi ngày, kèm vị đắng trong miệng và nặng hơn vào cuối ngày. Khám niêm mạc miệng hoàn toàn bình thường. Đặc điểm nào phù hợp nhất với hội chứng bỏng rát miệng (BMS)?",
+   "o": [
+    "Triệu chứng luôn tuân theo phân bố một nhánh dây thần kinh đơn độc",
+    "Thường có giảm tiết nước bọt khách quan rõ rệt khi thăm khám lâm sàng",
+    "Thức ăn hoặc đồ uống thường giúp làm dịu cơn đau, ít nhất là tạm thời",
+    "Tỷ lệ hiện mắc ở nam giới cao gấp nhiều lần so với nữ giới quanh mãn kinh"
+   ],
+   "a": 2,
+   "e": "Ở hầu hết bệnh nhân BMS, thức ăn hoặc đồ uống giúp làm dịu cơn đau ít nhất là tạm thời (dù thức ăn cay/acid có thể kích hoạt). Bệnh thường không theo phân bố một dây thần kinh đơn độc, không có bằng chứng khách quan khô miệng và tỷ lệ nữ:nam khoảng 20:1.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Tuy nhiên, ở hầu hết bệnh nhân, thức ăn hoặc đồ uống làm dịu cơn đau, ít nhất là tạm thời."
+  },
+  {
+   "q": "Nữ 58 tuổi được chẩn đoán hội chứng bỏng rát miệng sau khi đã loại trừ nhiễm Candida, lichen phẳng, thiếu hụt dinh dưỡng và dị ứng tiếp xúc. Ở bậc thang điều trị hàng một, thuốc nào sau đây được sử dụng theo cách ngậm tan chậm tại chỗ không nuốt?",
+   "o": [
+    "Gabapentin 300 mg",
+    "Amitriptyline 10 mg",
+    "Alpha-lipoic acid 600 mg",
+    "Clonazepam 1 mg"
+   ],
+   "a": 3,
+   "e": "Clonazepam 1 mg ngậm tan chậm, không nuốt là điều trị hàng một đã chứng minh hiệu quả trong thử nghiệm ngẫu nhiên ngắn hạn. Gabapentin, amitriptyline liều rất thấp và alpha-lipoic acid thuộc nhóm hàng ba đường toàn thân.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Clonazepam 1 mg ngậm tan chậm, không nuốt (Clonazepam 1 mg sucked slowly, without swallowing), đã được chứng minh là có hiệu quả trong một thử nghiệm ngẫu nhiên có đối chứng rất ngắn"
+  },
+  {
+   "q": "Nam 67 tuổi bị zona nặng vùng trán và quanh mắt trái kèm đau bỏng rát và tăng cảm đau khi chạm nhẹ quần áo. Hiện tại 6 tuần sau khi ban da đã lành, bệnh nhân vẫn đau dữ dội theo khoanh da một bên. Đặc điểm nào trong đợt zona cấp tính làm bệnh nhân này có nguy cơ cao tiến triển thành PHN?",
+   "o": [
+    "Tổn thương dây thần kinh sọ số VII kèm ù tai thoáng qua",
+    "Khởi phát phát ban ở người trẻ dưới 40 tuổi không bệnh nền",
+    "Phát ban nặng, tổn thương nhánh mắt dây sinh ba và tăng cảm đau",
+    "Thuyên giảm đau hoàn toàn ngay khi ấn ép nhẹ vùng da tổn thương"
+   ],
+   "a": 2,
+   "e": "Người cao tuổi có phát ban nặng/lan tỏa, tổn thương nhánh mắt dây thần kinh sinh ba, tăng cảm đau (allodynia), tâm trạng kém và nhiễm virus huyết trong đợt cấp có nguy cơ cao mắc PHN. Tổn thương dây VII gây hội chứng Ramsay Hunt; tuổi trẻ ít nguy cơ hơn.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Bệnh nhân có phát ban nặng hoặc lan tỏa, tổn thương nhánh mắt của dây thần kinh sinh ba, tăng cảm đau (allodynia), tâm trạng kém và tình trạng nhiễm virus huyết trong đợt herpes zoster cấp tính có nguy cơ cao mắc PHN."
+  },
+  {
+   "q": "Nam 72 tuổi mới khởi phát phát ban zona ở ngực được 36 giờ. Bên cạnh thuốc kháng virus đường uống, bệnh nhân hỏi liệu uống thêm corticosteroid toàn thân ngay từ đầu có giúp ngăn ngừa đau dây thần kinh sau herpes (PHN) về sau hay không. Tư vấn đúng nhất là:",
+   "o": [
+    "Corticosteroid toàn thân không hiệu quả ngăn ngừa PHN nên không khuyến cáo",
+    "Nên phối hợp prednisolone liều cao trong 2 tuần để giảm tỷ lệ mới mắc PHN",
+    "Corticosteroid toàn thân ngăn ngừa PHN hiệu quả hơn tiêm phòng vaccine",
+    "Chỉ cần dùng corticosteroid toàn thân đơn độc nếu khởi phát dưới 72 giờ"
+   ],
+   "a": 0,
+   "e": "Corticosteroid đường toàn thân dùng trong đợt herpes zoster cấp tính không có hiệu quả ngăn ngừa PHN nên không được khuyến cáo. Kháng virus trong 72 giờ giảm đau cấp và biến chứng mắt; vaccine giúp giảm cả tỷ lệ zona và PHN.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Corticosteroid đường toàn thân dùng trong đợt tái hoạt herpes zoster cấp tính không có hiệu quả trong việc ngăn ngừa PHN và do đó không thể được khuyến cáo"
+  },
+  {
+   "q": "Nữ 44 tuổi đau âm ỉ liên tục 10 giờ/ngày suốt 4 tháng quanh một răng hàm dưới đã điều trị tủy. X-quang và chụp CT chùm tia hình nón không thấy gãy nứt răng hay ổ nhiễm trùng tồn dư. Ở bậc thang điều trị hàng một của hội chứng đau thần kinh sinh ba, nguyên tắc nào cần được nhấn mạnh?",
+   "o": [
+    "Nhổ bỏ răng tổn thương sớm để cắt nguồn kích thích thần kinh",
+    "Tránh các phương pháp điều trị xâm lấn tiếp theo gây tổn thương mô",
+    "Tiêm độc tố botulinum ngay vào vùng niêm mạc quanh chân răng",
+    "Điều trị lại tủy răng kết hợp nạo ổ răng thường quy để kiểm chứng"
+   ],
+   "a": 1,
+   "e": "Xử trí hàng một gồm trấn an, cung cấp thông tin, vệ sinh răng miệng tốt, thuốc giảm đau đơn thuần và tránh các phương pháp điều trị xâm lấn tiếp theo có thể gây tổn thương nhiều hơn cho các mô. Tiêm botulinum thuộc hàng ba.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Tránh các phương pháp điều trị xâm lấn tiếp theo có thể gây tổn thương nhiều hơn cho các mô"
+  },
+  {
+   "q": "Nam 64 tuổi có tiền sử nhồi máu thân não 1 năm trước, nay xuất hiện vết loét một bên vùng cánh mũi phải; bệnh nhân thừa nhận thường xuyên dùng tay cào bới để giảm cảm giác ngứa rát khó chịu. Khám thấy đầu mũi nguyên vẹn, giảm cảm giác nhẹ cùng bên. Đặc điểm nào giúp phân biệt chẩn đoán này với viêm da do tự tạo (dermatitis artefacta)?",
+   "o": [
+    "Bệnh nhân phủ nhận hoàn toàn việc tự cào bới hoặc chạm vào tổn thương",
+    "Tổn thương luôn lan đối xứng hai bên cơ thể và không kèm theo dị cảm",
+    "Các thăm dò thần kinh và hình ảnh học sọ não luôn hoàn toàn bình thường",
+    "Bệnh nhân sẵn sàng thừa nhận tự cào bới để giảm dị cảm khó chịu"
+   ],
+   "a": 3,
+   "e": "Khác với viêm da do tự tạo, bệnh nhân mắc TTS sẵn sàng thừa nhận việc tự làm tổn thương vùng da bệnh nhằm giảm cảm giác dị cảm khó chịu, tổn thương một bên và thường tìm thấy khiếm khuyết thần kinh chứng minh được.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Bệnh nhân sẵn sàng thừa nhận việc tự làm tổn thương khu vực này nhằm cố gắng làm giảm bớt những cảm giác khó chịu."
+  },
+  {
+   "q": "Hai nguyên nhân phổ biến nhất dẫn đến hội chứng dinh dưỡng thần kinh sinh ba (TTS) là gì?",
+   "o": [
+    "Sau nhiễm herpes và sau đột quỵ",
+    "Sau bỏng hóa chất và sau xạ trị vùng cổ",
+    "Thiếu hụt vitamin B12 và suy giáp nặng",
+    "Đột biến gen SCN9A và đa hồng cầu nguyên phát"
+   ],
+   "a": 0,
+   "e": "Nguyên nhân phổ biến nhất của TTS là sau nhiễm herpes (cả herpes simplex và varicella-zoster) hoặc sau đột quỵ gây phá hủy các sợi dẫn truyền đau và nhiệt độ. Thiếu B12/suy giáp nằm trong nhóm sàng lọc đơn dây thần kinh; SCN9A gây đỏ đau đầu chi nguyên phát.",
+   "kp": 7,
+   "lvl": "nho",
+   "ev": "Nguyên nhân phổ biến nhất của TTS là sau nhiễm herpes (cả herpes simplex và varicella-zoster) hoặc sau đột quỵ."
+  },
+  {
+   "q": "Điểm khác biệt đặc trưng về kết quả thăm dò cận lâm sàng của hội chứng dinh dưỡng thần kinh sinh ba không điển hình (ATTS) so với TTS điển hình là gì?",
+   "o": [
+    "MRI sọ não luôn phát hiện nhồi máu thân não hoặc khối u hố sau",
+    "Sinh lý thần kinh thường bất thường trong khi MRI thường không thấy bệnh lý",
+    "Các xét nghiệm sinh lý thần kinh hoàn toàn bình thường ở mọi trường hợp",
+    "Chẩn đoán xác định dựa vào sinh thiết da tìm lắng đọng kháng thể IgA"
+   ],
+   "a": 1,
+   "e": "Ở ATTS, các xét nghiệm sinh lý thần kinh thường xác định bất thường dây thần kinh sinh ba, trong khi phim chụp MRI có xu hướng không cho thấy bệnh lý nào chứng minh được (khác với TTS điển hình thường thấy nguyên nhân trên MRI).",
+   "kp": 8,
+   "lvl": "hieu",
+   "ev": "Các bất thường của dây thần kinh sinh ba thường xuyên được xác định trên các xét nghiệm sinh lý thần kinh, trong khi các phim chụp MRI có xu hướng không cho thấy bệnh lý nào chứng minh được"
+  },
+  {
+   "q": "Bé trai 18 tháng tuổi xuất hiện các vết cào xước, trợt loét và dày da lichen hóa khu trú ở tầng giữa mặt, ưu thế vùng sống mũi từ thời kỳ nhũ nhi, không có tổn thương loét ở đầu ngón tay, đầu ngón chân, môi hay lưỡi. Xét nghiệm di truyền nghi ngờ liên quan gen PRDM12. Chẩn đoán phù hợp nhất là:",
+   "o": [
+    "Bệnh lý thần kinh cảm giác và tự chủ di truyền typ VIII (HSAN 8)",
+    "Hội chứng dinh dưỡng thần kinh sinh ba mắc phải sau đột quỵ",
+    "Hội chứng cào xước tầng giữa mặt ở trẻ mới biết đi (MiTES)",
+    "Hội chứng dinh dưỡng cổ liên quan rễ thần kinh C2–C3"
+   ],
+   "a": 2,
+   "e": "MiTES biểu hiện từ thời kỳ sơ sinh/nhũ nhi với cào xước và loét tầng giữa mặt (ưu thế sống mũi), có thể liên quan đột biến gen PRDM12, nhưng khác HSAN 8 ở chỗ không có hiện tượng loét ở các phần đầu chi.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "MiTES là một tình trạng mới được mô tả gần đây, có thể liên quan đến đột biến gen PRDM12. Bệnh nhân thường biểu hiện từ thời kỳ sơ sinh hoặc nhũ nhi với các vết cào xước, vết loét, rối loạn sắc tố, dày da lichen hóa và các vết trợt trên tầng giữa mặt, có khuynh hướng ưu thế ở sống mũi... MiTES giống với HSAN 8 về mặt lâm sàng và căn nguyên nhưng không có hiện tượng loét ở các phần đầu chi."
+  },
+  {
+   "q": "Nữ 34 tuổi than phiền đau bỏng rát vùng tiền đình âm hộ kéo dài 8 tháng, nặng lên khi tiếp xúc tình dục, từng điều trị nhiều đợt tại tuyến trước nhưng không đỡ. Khám chỉ thấy đỏ nhẹ trong giới hạn bình thường và tăng nhạy cảm đau tại điểm khi chạm đầu tăm bông. Chẩn đoán sai ban đầu thường gặp nhất ở bệnh nhân đau âm hộ là gì?",
+   "o": [
+    "Nhiễm nấm Candida âm hộ - âm đạo",
+    "Lichen xơ teo vùng âm hộ",
+    "Bệnh thần kinh thẹn do chèn ép mạn",
+    "Teo âm hộ - âm đạo sau mãn kinh"
+   ],
+   "a": 0,
+   "e": "Đau âm hộ là chẩn đoán loại trừ với đỏ niêm mạc nhẹ trong giới hạn bình thường và tăng nhạy cảm đau tại điểm với đầu tăm bông; chẩn đoán sai ban đầu thường gặp nhất của bác sĩ đa khoa là nhiễm nấm Candida âm hộ - âm đạo.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Thường thì chẩn đoán sai ban đầu của bác sĩ đa khoa là nhiễm nấm Candida âm hộ - âm đạo."
+  },
+  {
+   "q": "Trong xử trí đau âm hộ (vulvodynia), phác đồ kết hợp nào sau đây thuộc nhóm lựa chọn hàng một (bên cạnh giáo dục tâm lý và trấn an)?",
+   "o": [
+    "Phẫu thuật cắt bỏ tiền đình âm hộ và phong bế thần kinh",
+    "Tiêm độc tố botulinum và uống pregabalin liều cao ngay",
+    "Corticosteroid mạnh bôi tại chỗ kéo dài và thuốc kháng nấm",
+    "Lidocaine tại chỗ, amitriptyline liều thấp, CBT và vật lý trị liệu sàn chậu"
+   ],
+   "a": 3,
+   "e": "Điều trị hàng một đau âm hộ gồm trấn an, gel/mỡ lidocaine tại chỗ, amitriptyline liều thấp (10 mg ban đêm tăng dần), CBT/ACT, thư giãn chánh niệm và vật lý trị liệu sàn chậu. Gabapentin/pregabalin thuộc hàng hai; phong bế thần kinh, botulinum toxin và cắt tiền đình thuộc hàng ba.",
+   "kp": 11,
+   "lvl": "hieu",
+   "ev": "Gel hoặc thuốc mỡ lidocaine bôi tại chỗ... Amitriptyline (liều thấp, ví dụ: 10 mg vào ban đêm và tăng dần liều – liều tối đa thông thường dung nạp được là 50 mg)... Liệu pháp nhận thức hành vi (CBT)... Vật lý trị liệu sàn chậu (pelvic floor physiotherapy)"
+  },
+  {
+   "q": "Nam 32 tuổi đến khám vì cảm giác bỏng rát dai dẳng ở mặt lưng quy đầu và bìu suốt 6 tháng, lo âu quá mức, thường xuyên tự chụp ảnh kiểm tra và tra cứu internet nhiều giờ mỗi ngày. Khám vùng da sinh dục bình thường, chỉ có các u mạch sừng hóa Fordyce lành tính. Lựa chọn điều trị và tiếp cận phù hợp nhất là:",
+   "o": [
+    "Đốt laser loại bỏ toàn bộ u mạch sừng hóa Fordyce và dùng kháng sinh",
+    "Trấn an, giáo dục tâm lý, dùng SSRI liều thấp và liệu pháp tâm lý",
+    "Dùng thuốc giảm đau opioid đường uống kéo dài kèm gabapentin liều tối đa",
+    "Bôi corticosteroid hoạt lực rất mạnh vào quy đầu và bìu hàng ngày"
+   ],
+   "a": 1,
+   "e": "Đau dương vật - bìu (PSD) đáp ứng kém với thuốc đau thần kinh và gắn với rối loạn triệu chứng cơ thể chức năng cùng lo âu/trầm cảm. Xử trí gồm trấn an (kể cả về các hạt/u mạch Fordyce bình thường), giáo dục tâm lý, tránh tìm kiếm internet, SSRI liều thấp (sertraline, citalopram) và liệu pháp trò chuyện tâm lý.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Trấn an, xác nhận tính có thật của các triệu chứng, giáo dục tâm lý cơ bản... Các SSRI (ví dụ: sertraline, citalopram liều thấp)... Các liệu pháp trò chuyện tâm lý được điều chỉnh theo cấu trúc tâm lý của từng cá nhân"
+  },
+  {
+   "q": "Trong đau và dị cảm da đầu mạn tính (trichodynia), dấu hiệu lâm sàng nào sau đây rất gợi ý đến chẩn đoán khi khám da đầu không phát hiện bệnh da thực thể?",
+   "o": [
+    "Cảm giác đau giảm rõ rệt khi chải tóc mạnh hoặc đội mũ chật",
+    "Mất cảm giác xúc giác tinh tế kèm giảm tiết mồ hôi khu trú đỉnh đầu",
+    "Đau không tương xứng với xúc giác hoặc áp lực bình thường",
+    "Mất hoàn toàn cảm giác đau và nhiệt lan xuống rễ cổ C2–C3"
+   ],
+   "a": 2,
+   "e": "Khi không có bệnh da đầu thực thể, tình trạng đau không tương xứng với kích thích xúc giác hoặc áp lực bình thường (loạn cảm đau - allodynia, như khi chải tóc) rất gợi ý chẩn đoán đau da đầu mạn tính.",
+   "kp": 13,
+   "lvl": "nho",
+   "ev": "Đau không tương xứng với xúc giác hoặc áp lực bình thường (loạn cảm đau [allodynia]) rất gợi ý đến chẩn đoán này."
+  },
+  {
+   "q": "Nam 58 tuổi xuất hiện các cơn bỏng rát dữ dội kèm đỏ da và nóng ran hai bàn chân vào ban đêm, nặng lên khi vận động hoặc trời nóng và dịu đi khi làm mát. Công thức máu phát hiện tăng tiểu cầu nguyên phát. Thuốc toàn thân nào sau đây thường làm giảm triệu chứng ở nhóm bệnh nhân này?",
+   "o": [
+    "Aspirin",
+    "Mexiletine",
+    "Aripiprazole",
+    "Clonazepam"
+   ],
+   "a": 0,
+   "e": "Khi đỏ đau đầu chi thứ phát kết hợp rối loạn huyết học/tăng sinh tủy (tăng tiểu cầu, đa hồng cầu nguyên phát, bệnh bạch cầu), cơ chế liên quan hoạt hóa tiểu cầu và tắc mạch huyết khối nên aspirin thường làm giảm triệu chứng. Mexiletine nhắm đích kênh natri SCN9A trong thể nguyên phát.",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "Aspirin thường làm giảm các triệu chứng liên quan đến bệnh lý huyết học"
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c082_01",
+   "img": "c082_01",
+   "kind": "sodo",
+   "q": "Theo sơ đồ xử trí hội chứng bỏng rát miệng (Hình 82-1), khi đánh giá lâm sàng và các thăm dò (tự kháng thể, huyết học, glucose máu, test áp bì) đều âm tính, lựa chọn điều trị bậc một tại chỗ gồm các thuốc nào?",
+   "o": [
+    "Lidocaine, clonazepam và benzydamine",
+    "Gabapentin, alpha-lipoic acid và các SSRI",
+    "Amitriptyline, nortriptyline và duloxetine",
+    "Capsaicin, carbamazepine và aripiprazole"
+   ],
+   "a": 0,
+   "e": "Sơ đồ xử trí hội chứng bỏng rát miệng xếp lidocaine, clonazepam và benzydamine ở bậc 1 (thuốc bôi tại chỗ), liệu pháp nhận thức hành vi ở bậc 2 và các thuốc SSRI, alpha-lipoic acid, gabapentin ở bậc 3 (toàn thân).",
+   "cap": "Hình 82-1: Xử trí hội chứng bỏng rát miệng (Figure 82.1 Burning mouth syndrome management).",
+   "ev": "Bậc 1: Thuốc bôi tại chỗ (First line: topicals) — Lidocaine, Clonazepam, Benzydamine."
+  },
+  {
+   "id": "c082_02",
+   "img": "c082_02",
+   "kind": "sodo",
+   "q": "Theo sơ đồ xử trí đau thần kinh trong đau dây thần kinh sau herpes (Hình 82-2), bước xử trí nào được đặt ở bậc cuối cùng khi thuốc bôi, thuốc chống trầm cảm ba vòng, gabapentin/pregabalin, duloxetine và CBT đều không hiệu quả?",
+   "o": [
+    "Miếng dán lidocaine 5% hoặc capsaicin tại chỗ",
+    "Thuốc giảm đau opioid thông qua phòng khám đau chuyên khoa",
+    "Paracetamol đơn thuần hoặc phối hợp thêm codeine",
+    "Thuốc ức chế tái hấp thu chọn lọc serotonin liều thấp"
+   ],
+   "a": 1,
+   "e": "Theo sơ đồ Hình 82-2, nếu các bước trước (thuốc bôi/paracetamol và thuốc chống trầm cảm ba vòng, gabapentin, pregabalin, duloxetine, CBT) vẫn không hiệu quả, bước cuối cùng là thuốc giảm đau opioid thông qua phòng khám đau chuyên khoa.",
+   "cap": "Hình 82-2: Xử trí đau thần kinh (Figure 82.2 Managing neuropathic pain).",
+   "ev": "Nếu vẫn không hiệu quả (Not effective) → Thuốc giảm đau opioid thông qua phòng khám đau chuyên khoa (Opioid analgesics via specialist pain clinic)."
+  },
+  {
+   "id": "c082_03",
+   "img": "c082_03",
+   "kind": "lamsang",
+   "q": "Hình 82-3 minh họa bệnh nhân mắc hội chứng dinh dưỡng thần kinh sinh ba (TTS) trước (a) và sau (b) điều trị bằng pregabalin. Tổn thương loét đặc trưng trong hội chứng này thường gặp ở vị trí giải phẫu nào?",
+   "o": [
+    "Vùng nền lưỡi và niêm mạc má một bên",
+    "Vùng mặt lưng quy đầu và da bìu",
+    "Vùng cánh mũi nhưng giữ nguyên đầu mũi",
+    "Vùng khoanh da cổ thuộc rễ C2–C3"
+   ],
+   "a": 2,
+   "e": "Trong hội chứng dinh dưỡng thần kinh sinh ba (TTS), vết loét cánh mũi là biểu hiện thường gặp và đặc trưng là bờ cánh mũi bị tổn thương nhưng đầu mũi được giữ nguyên; điều trị dị cảm bằng pregabalin giúp thúc đẩy lành thương.",
+   "cap": "Hình 82-3: Hội chứng dinh dưỡng thần kinh sinh ba (TTS) trước (a) và sau (b) điều trị bằng pregabalin (Figure 82.3 Trigeminal trophic syndrome [TTS] before [a] and after [b] treatment with pregabalin).",
+   "ev": "Đặc trưng là bờ cánh mũi bị tổn thương nhưng đầu mũi được giữ nguyên."
+  }
+ ]
+}

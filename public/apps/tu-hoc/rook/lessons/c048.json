@@ -1,0 +1,299 @@
+{
+ "ch": 48,
+ "section": 4,
+ "title_vi": "Bệnh Adamantiades–Behçet",
+ "title_en": "Adamantiades–Behçet Disease",
+ "src": "Rook 8th ed (2010)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Trình bày được định nghĩa, đặc điểm dịch tễ học và các cơ chế bệnh sinh chính (HLA-B51, đáp ứng Th1/tế bào T γδ, yếu tố tăng đông) của bệnh Adamantiades–Behçet",
+  "Mô tả được các biểu hiện mô bệnh học đa dạng của bệnh Behçet và phân biệt tổn thương dạng hồng ban nút trong bệnh Behçet với hồng ban nút thông thường",
+  "Áp dụng được tiêu chuẩn chẩn đoán của Nhóm Nghiên cứu Quốc tế (ISG) và đánh giá các tổn thương da – niêm mạc đặc trưng bao gồm phản ứng pathergy",
+  "Nhận biết được các biến chứng nội tạng nặng (viêm màng bồ đào sau, phình động mạch phổi, huyết khối tĩnh mạch, neuro-Behçet) và các bẫy chẩn đoán phân biệt",
+  "Lựa chọn được phác đồ điều trị phù hợp theo mức độ bệnh (tại chỗ, colchicine/dapsone, ức chế miễn dịch, anti-TNF) và lưu ý độc tính thần kinh của ciclosporin"
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa, phân loại và dịch tễ học bệnh Behçet (Definition and epidemiology)"
+  },
+  {
+   "t": "Căn nguyên và cơ chế bệnh sinh: di truyền, miễn dịch và yếu tố nhiễm trùng (Aetiology and pathogenesis)"
+  },
+  {
+   "t": "Cơ chế tăng đông và tự kháng thể trong bệnh Behçet (Thrombotic mechanisms and autoantibodies)"
+  },
+  {
+   "t": "Mô bệnh học các tổn thương da, niêm mạc và mạch máu (Histopathology)"
+  },
+  {
+   "t": "Đặc điểm lâm sàng và tiêu chuẩn chẩn đoán của Nhóm Nghiên cứu Quốc tế (Clinical features and ISG criteria)"
+  },
+  {
+   "t": "Tổn thương mắt, mạch máu, thần kinh, khớp và tiêu hóa (Systemic involvement)"
+  },
+  {
+   "t": "Chẩn đoán phân biệt và các thể không điển hình (Diagnosis)"
+  },
+  {
+   "t": "Điều trị bệnh Behçet và giới thiệu nhóm bệnh da tăng bạch cầu trung tính (Treatment and Neutrophilic dermatoses)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Định nghĩa, phân loại và dịch tễ học bệnh Adamantiades–Behçet?",
+   "a": "Bệnh hệ thống đặc trưng bởi áp-tơ miệng kèm ít nhất hai biểu hiện: áp-tơ sinh dục, viêm màng hoạt dịch, viêm màng bồ đào sau, viêm mạch mủ da hoặc viêm não–màng não, không có bệnh ruột viêm (IBD) hay bệnh tự miễn khác. Tổn thương da và niêm mạc chủ yếu mang tính chất bệnh da tăng bạch cầu trung tính, tổn thương não thiên về bệnh mạch máu (vasculopathy), còn các tổn thương khác mang tính viêm mạch hoặc huyết khối; đây là viêm mạch nguyên phát hiếm hoi ưu thế tĩnh mạch. Thường gặp ở người trẻ vùng Trung Đông và Nhật Bản ('con đường tơ lụa'); ở người Ả Rập nam giới mắc nhiều gấp ~4 lần nữ giới."
+  },
+  {
+   "q": "Các yếu tố di truyền và miễn dịch chính trong cơ chế bệnh sinh bệnh Behçet?",
+   "a": "Liên quan mạnh nhất với HLA-B51 (nhưng chỉ giải thích phần nhỏ nguy cơ anh chị em ruột; ít nhất 16 locus gen đã được liên kết; tại vùng tần suất thấp có thể liên kết HLA-C*15, HLA-C*16). Đa hình gen eNOS, IL-10, IL-8, CD28 và alen TNF-α 1031C làm tăng tính cảm thụ. Trong đợt bùng phát có đáp ứng miễn dịch ưu thế Th1 với hoạt hóa tế bào T γδ (như Vγ9Vδ2 trong dịch nội nhãn). Nồng độ IL-12 huyết thanh tương quan hoạt độ bệnh (thúc đẩy Th1 và tăng sinh tế bào T γδ); IL-8 (qua CXCR-1/CXCR-2) thu hút bạch cầu trung tính và tạo môi trường tiền huyết khối; GCSF tăng giúp ức chế chết theo chương trình của bạch cầu trung tính."
+  },
+  {
+   "q": "Vai trò của vi sinh vật, tự kháng thể và yếu tố tiền huyết khối trong bệnh Behçet?",
+   "a": "TLR6 trên bạch cầu hạt/đơn nhân tăng biểu hiện mạnh sau kích thích bởi protein sốc nhiệt (HSP) hoặc chiết xuất liên cầu; kháng thể kháng HSP60 (trình tự 336–351 gây viêm màng bồ đào ở chuột) và kháng thể kháng α-enolase (IgM kháng tế bào nội mô AECA, có phân tử tương đồng ở vách liên cầu và nấm) làm tăng IL-8 và hoạt hóa bạch cầu trung tính. Kháng thể kháng Saccharomyces cerevisiae gặp nhiều hơn ở thể ruột. ANCA và kháng thể kháng cardiolipin không có vai trò gây bệnh rõ rệt. Tuy nhiên, đồng hợp tử alen T của MTHFR (tăng homocysteine), đột biến yếu tố V Leiden (G1691A) và prothrombin G20210A gặp với tỷ lệ cao ở nhóm bệnh nhân Behçet có huyết khối."
+  },
+  {
+   "q": "Đặc điểm mô bệnh học của bệnh Behçet và cách phân biệt tổn thương dạng hồng ban nút?",
+   "a": "Có thể ảnh hưởng mọi kích thước mạch máu: mạch lớn thường gây huyết khối hoặc phình mạch; tổn thương niêm mạc và da thường là phản ứng mạch máu tăng bạch cầu trung tính hơn là viêm mạch hủy bạch cầu thực sự (dù viêm mạch hủy bạch cầu vẫn có thể gặp). Tổn thương sẩn-mụn mủ vô khuẩn, không quanh nang lông có giá trị chẩn đoán (thường có viêm mạch hủy bạch cầu kèm DIF dương tính với IgM ở thành mạch). Tổn thương dạng hồng ban nút khác hồng ban nút thông thường ở chỗ thường có viêm mạch lympho hoặc trung tính khu trú, vi áp-xe, viêm tĩnh mạch hoặc tiểu động mạch, dễ hoại tử, loét, để lại sẹo hoặc tăng sắc tố."
+  },
+  {
+   "q": "Tiêu chuẩn chẩn đoán của Nhóm Nghiên cứu Quốc tế (ISG) và đặc điểm loét miệng, loét sinh dục?",
+   "a": "Tiêu chuẩn ISG yêu cầu loét miệng tái phát (áp-tơ nhỏ, lớn hoặc dạng herpes, ≥ 3 lần trong 12 tháng) CỘNG với ≥ 2 trong 4 tiêu chuẩn: (1) loét sinh dục tái phát hoặc sẹo; (2) tổn thương mắt (viêm màng bồ đào trước/sau, tế bào trong dịch kính, hoặc viêm mạch võng mạc); (3) tổn thương da (hồng ban nút, giả viêm nang lông, sẩn-mụn mủ, hoặc nốt dạng trứng cá ở người sau dậy thì không dùng corticosteroid); (4) test pathergy dương tính đọc sau 24–48 giờ (khi đã loại trừ nguyên nhân khác). Loét miệng có ở 100% ca theo định nghĩa nhưng không đặc hiệu; loét sinh dục gặp ở ~90% (thân dương vật/bìu ở nam, môi lớn/bé ở nữ) và thường để lại sẹo."
+  },
+  {
+   "q": "Tổn thương da nào có giá trị đáp ứng tiêu chuẩn chẩn đoán và cơ chế phản ứng pathergy?",
+   "a": "Trong các biểu hiện da đa dạng, chỉ viêm mạch mủ (pustular vasculitis, 55–83%, ưu thế nam) và nốt dạng hồng ban nút (44–62%, ưu thế nữ) được dùng để đáp ứng tiêu chuẩn chẩn đoán. Test pathergy (khởi phát phản ứng viêm mạnh sau chấn thương nhẹ như chọc kim/lấy máu tĩnh mạch) gặp ở ~40% (nam nhiều hơn nữ), thường xuất hiện trong vòng 48 giờ, liên quan đến tăng phản ứng quá mức của bạch cầu trung tính gắn với HLA-B51 và có thể tiến triển thành tổn thương giống viêm da mủ hoại thư (pyoderma gangrenosum). Hiện tượng này cũng có thể gặp ở các bệnh da tăng bạch cầu trung tính khác."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và tiên lượng của tổn thương mắt trong bệnh Behçet?",
+   "a": "Viêm màng bồ đào (thường là viêm màng bồ đào sau hoặc toàn bộ màng bồ đào) là biểu hiện mắt chính, gặp ở 30–45% bệnh nhân (ưu thế nam). Viêm màng bồ đào sau là hậu quả của viêm mạch võng mạc và có thể dẫn đến mù lòa. Viêm màng bồ đào có mủ tiền phòng (hypopyon uveitis) liên quan với viêm mạch võng mạc nặng và rất gợi ý bệnh Behçet dù hiếm gặp. Viêm thượng củng mạc có thể xảy ra nhưng không đặc hiệu."
+  },
+  {
+   "q": "Đặc điểm tổn thương mạch máu và sai lầm lâm sàng cần tránh khi bệnh nhân Behçet ho ra máu?",
+   "a": "Tần suất tổn thương mạch máu tăng từ ~30% lúc khởi phát lên gần 50% trong quá trình bệnh (ưu thế nam). Huyết khối tĩnh mạch phổ biến gấp 7 lần tắc động mạch (hay gặp huyết khối tĩnh mạch sâu chi dưới, viêm tĩnh mạch huyết khối nông, tĩnh mạch chủ, hội chứng Budd–Chiari, xoang tĩnh mạch não). Tổn thương động mạch gồm hẹp viêm, huyết khối và đặc biệt là phình mạch thật/giả ở động mạch chủ bụng, động mạch phổi hoặc ngoại biên (khác viêm mạch lớn khác hay ở quai động mạch chủ, động mạch thận/mạc treo). Cần cảnh giác phình động mạch phổi gây ho ra máu: phối hợp ho ra máu + huyết khối tĩnh mạch sâu dễ chẩn đoán nhầm thành thuyên tắc phổi (vốn hiếm gặp trong Behçet)."
+  },
+  {
+   "q": "Biểu hiện thần kinh, khớp, tiêu hóa và thận trong bệnh Behçet có gì đặc biệt?",
+   "a": "Neuro-Behçet (huyết khối xoang màng cứng, tổn thương nhu mô, viêm não–màng não, tổn thương thân não/tủy sống) chỉ gặp ở ~3% bệnh nhân; cần phân biệt với tổn thương TKTW trong hội chứng Sweet (neuro-Sweet); bệnh lý thần kinh ngoại biên hiếm gặp. Viêm đa/ít khớp không đối xứng, di chuyển, không bào mòn gặp ở 30–40%. Tổn thương tiêu hóa ít gặp (loét hồi tràng đoạn cuối hoặc đại tràng giống Crohn), nhưng hiếm tổn thương hậu môn và CRP chỉ tăng nhẹ so với Crohn hoạt động. Tổn thương thận rất hiếm gặp, là dấu hiệu hữu ích phân biệt với nhiều viêm mạch khác."
+  },
+  {
+   "q": "Những điểm mấu chốt khi chẩn đoán phân biệt bệnh Behçet và thể không điển hình?",
+   "a": "Phải loại trừ IBD và nhiễm herpes simplex trước khi chẩn đoán. Nghi ngờ Behçet ở nam trẻ có huyết khối tĩnh mạch sâu không rõ yếu tố nguy cơ, phình động mạch chủ/động mạch phổi/ngoại biên, huyết khối xoang màng cứng, hoặc viêm màng bồ đào tiền phòng kèm viêm mạch võng mạc nặng. Khi bệnh cảnh gợi ý viêm mạch vừa/lớn nhưng thiếu tổn thương thận/mạc treo, ANCA âm tính, không có bệnh thần kinh ngoại biên hay mô học u hạt thì cần nghĩ tới Behçet. Có thể gặp thể không điển hình (forme fruste) chỉ có loét miệng tái phát nặng hoặc loét sinh dục nặng đơn độc không có loét miệng."
+  },
+  {
+   "q": "Các lựa chọn điều trị tại chỗ cho vết loét và thuốc toàn thân cho thể da–niêm mạc?",
+   "a": "Loét miệng/sinh dục điều trị triệu chứng bằng corticosteroid bôi/tiêm nội tổn thương (nước súc miệng betamethasone khi nhiều vết loét), gel sucralfate bôi, tacrolimus bôi, lidocaine nhớt, miếng dán nicotine, GCSF bôi (đắt tiền) hoặc rebamipide. Colchicine (0,6 mg x 2–3 lần/ngày) điều trị các biểu hiện da–niêm mạc (áp-tơ, sẩn mủ, dạng hồng ban nút) nhưng giới hạn bởi không dung nạp tiêu hóa và cần theo dõi giảm bạch cầu trung tính. Dapsone đơn độc hoặc phối hợp colchicine có hiệu quả (dapsone ức chế phản ứng pathergy tốt hơn etanercept)."
+  },
+  {
+   "q": "Vai trò của corticosteroid toàn thân, thuốc ức chế miễn dịch và lưu ý độc tính đặc biệt?",
+   "a": "Corticosteroid toàn thân dùng khi có tổn thương ngoài da–niêm mạc nhưng có thể không kiểm soát được bệnh mắt, thần kinh nặng hoặc bệnh mạch máu không do viêm mạch. Thuốc ức chế miễn dịch gồm azathioprine, methotrexate, ciclosporin, cyclophosphamide, chlorambucil. Cần đặc biệt thận trọng với ciclosporin vì thuốc có thể gây độc tính thần kinh rất giống hoặc thậm chí kích phát neuro-Behçet (dù hữu ích cho viêm màng bồ đào). Thalidomide hiệu quả nhưng cần theo dõi chặt độc tính thần kinh."
+  },
+  {
+   "q": "Vai trò của thuốc kháng TNF, interferon-α và nhóm bệnh nhân có nguy cơ biến chứng nặng cao nhất?",
+   "a": "Interferon-α (đơn độc hoặc phối hợp azathioprine) và các thuốc kháng TNF (infliximab, etanercept) ngày càng được chứng minh hiệu quả, đặc biệt đối với viêm màng bồ đào hoặc loét miệng nặng. Điều trị sớm và tích cực ngày càng được nhấn mạnh ở nhóm nguy cơ cao: nguy cơ cao nhất mắc biến chứng nặng ở mắt, động mạch phổi hoặc thần kinh nằm ở bệnh nhân nam giới, đặc biệt khi khởi phát bệnh dưới 40 tuổi; nguy cơ biến chứng nhìn chung giảm dần theo tuổi."
+  },
+  {
+   "q": "Bốn đặc điểm chung của nhóm bệnh da tăng bạch cầu trung tính và bệnh viêm tuyến bã tăng bạch cầu trung tính?",
+   "a": "Bốn đặc điểm chung gồm: (1) mô học ưu thế phản ứng mạch máu tăng bạch cầu trung tính thường chưa tới mức viêm mạch thực sự; (2) tỷ lệ đáng kể có nguyên nhân phản ứng hoặc bệnh lý hệ thống phối hợp (chủ yếu bệnh huyết học, tiêu hóa hoặc do thuốc); (3) nhiều bệnh có thể đồng tồn tại hoặc xuất hiện nối tiếp ở cùng một người; (4) bản thân quá trình tăng bạch cầu trung tính có thể gây bệnh hệ thống. Viêm tuyến bã tăng bạch cầu trung tính rất hiếm gặp: mảng/sẩn hình vòng lan từ mặt ra thân giống hội chứng Sweet, mô học thâm nhiễm trung tính vô khuẩn quanh tiểu thùy bã kèm hoại tử tế bào bã, thường tự giới hạn hoặc đáp ứng corticosteroid bôi."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong các quần thể người Ả Rập mắc bệnh Adamantiades–Behçet, tỷ lệ giới tính mắc bệnh có đặc điểm nào sau đây?",
+   "o": [
+    "Nam giới mắc bệnh nhiều gấp khoảng bốn lần nữ giới",
+    "Nữ giới mắc bệnh nhiều gấp khoảng bốn lần nam giới",
+    "Nam và nữ mắc bệnh với tỷ lệ xấp xỉ ngang nhau (khoảng 1:1)",
+    "Nữ giới mắc bệnh nhiều hơn nhẹ với tỷ lệ khoảng 2:1 so với nam giới"
+   ],
+   "a": 0,
+   "e": "Dịch tễ học bệnh Behçet thay đổi theo vùng địa lý: bệnh phổ biến dọc 'con đường tơ lụa' (Trung Đông, Nhật Bản), và riêng trong quần thể người Ả Rập, nam giới mắc bệnh nhiều gấp khoảng 4 lần nữ giới, trong khi ở nhiều quần thể khác tỷ lệ nam:nữ gần bằng nhau.",
+   "kp": 0,
+   "lvl": "nho",
+   "ev": "It is uncommon in northern Europe and the USA, but is common in Middle Eastern and Japanese (i.e. ‘silk route’) populations [12]. In Arab populations, males are affected about four times as often as females, but in many other populations the sex ratio is approximately equal."
+  },
+  {
+   "q": "Ở bệnh nhân mắc bệnh Behçet sống tại các khu vực có tỷ lệ lưu hành bệnh thấp, mối liên kết HLA nào sau đây có thể thể hiện rõ nét hơn khi mối liên kết với HLA-B51 yếu đi?",
+   "o": [
+    "HLA-DR4 và HLA-DQB1",
+    "HLA-C*15 và HLA-C*16",
+    "HLA-B27 và HLA-Cw6",
+    "HLA-A29 và HLA-DR15"
+   ],
+   "a": 1,
+   "e": "Mặc dù HLA-B51 là yếu tố di truyền kinh điển liên quan đến bệnh Behçet, mối liên kết này yếu hơn ở các quần thể có tần suất bệnh thấp, nơi mối liên quan với HLA-C*15 và HLA-C*16 có thể thể hiện rõ hơn.",
+   "kp": 1,
+   "lvl": "hieu",
+   "ev": "The HLA-B51 association is less strong in populations with a lower frequency of Behçet’s disease, where a link with HLA-C*15 and HLA-C*16 may be more apparent."
+  },
+  {
+   "q": "Nam 28 tuổi mắc bệnh Behçet có biến chứng huyết khối tĩnh mạch sâu chi dưới tái phát dù kiểm soát tốt viêm niêm mạc. Yếu tố di truyền tiền huyết khối nào sau đây thường gặp ở tỷ lệ cao (khoảng một phần ba số ca có huyết khối) và góp phần làm tăng nguy cơ biến cố này?",
+   "o": [
+    "Đột biến mất đoạn gen tổng hợp protein C bẩm sinh",
+    "Đột biến thiếu hụt bẩm sinh yếu tố antithrombin III",
+    "Đột biến yếu tố V Leiden (G1691A) hoặc đột biến gen prothrombin G20210A",
+    "Đột biến đồng hợp tử gen tổng hợp protein S bẩm sinh"
+   ],
+   "a": 2,
+   "e": "Đột biến yếu tố V Leiden (G1691A) và đột biến gen prothrombin G20210A mỗi loại gặp ở khoảng 1/3 số bệnh nhân Behçet có huyết khối (hơn một nửa có một hoặc cả hai đột biến), cao hơn hẳn tỷ lệ nền 1–5% ở nhóm không có huyết khối.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "High prevalences of procoagulant mutations such as factor V Leiden (factor V gene mutation G1691A) [28] and prothrombin gene mutation G20210A [29] have been reported in patients with Behçet’s disease in whom thrombotic events occur; each was found in a third of patients with Behçet’s disease and thrombosis, compared with those without thrombosis in whom the expected background prevalence (each about 1–5%) is observed. In a study of 64 patients with Behçet’s disease (32 with thrombosis and 32 without), over half of those with thrombosis had one or both mutations [29]."
+  },
+  {
+   "q": "Nữ 32 tuổi có các cục đỏ đau ở cẳng chân nghi ngờ tổn thương dạng hồng ban nút của bệnh Behçet. Đặc điểm mô bệnh học và diễn tiến lâm sàng nào giúp phân biệt tổn thương này với hồng ban nút thông thường?",
+   "o": [
+    "Viêm mô mỡ vách mỡ kèm u hạt tế bào khổng lồ hướng tâm, ít loét và thường thoái triển không sẹo",
+    "Viêm mô mỡ tiểu thùy lan tỏa kèm lắng đọng canxi và hoại tử mỡ dạng bọt, không có viêm mạch",
+    "Lắng đọng mucin ở hạ bì sâu kèm thâm nhiễm lympho quanh phần phụ da, không gây loét hoại tử",
+    "Có viêm mạch lympho hoặc trung tính khu trú, dễ loét, hoại tử và để lại sẹo hoặc tăng sắc tố"
+   ],
+   "a": 3,
+   "e": "Khác với hồng ban nút thông thường, tổn thương dạng hồng ban nút trong bệnh Behçet thường có viêm mạch lympho hoặc trung tính khu trú (kèm vi áp-xe, viêm tĩnh mạch hoặc tiểu động mạch) và có xu hướng hoại tử, loét, lành để lại sẹo hoặc tăng sắc tố.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Erythema nodosum-like lesions usually contain at least focal lymphocytic or neutrophilic vasculitis, unlike erythema nodosum from other causes, and may have microabscesses, phlebitis or arteriolitis [10]. The tendency of erythema nodosum-like lesions to develop necrosis may reflect a component of thrombophlebitis, coexistence with small vessel vasculitis, or indicate that the panniculitis is occurring due to a medium-size vessel vasculitis; these lesions also tend to scar or heal with hyperpigmentation; neither ulceration, pigmentation nor scarring are typical of ‘ordinary’ erythema nodosum."
+  },
+  {
+   "q": "Nam 26 tuổi đến khám vì loét miệng tái phát 4 lần trong 10 tháng qua kèm sẹo loét ở bìu. Để xác lập chẩn đoán bệnh Behçet theo tiêu chuẩn của Nhóm Nghiên cứu Quốc tế (ISG), sau khi đã loại trừ các nguyên nhân khác, cần thêm tối thiểu bao nhiêu tiêu chuẩn phụ khác?",
+   "o": [
+    "Ít nhất một tiêu chuẩn nữa trong nhóm tổn thương mắt, da hoặc test pathergy dương tính",
+    "Ít nhất hai tiêu chuẩn nữa bao gồm bắt buộc phải có test pathergy dương tính",
+    "Không cần thêm tiêu chuẩn nào vì loét miệng kèm loét sinh dục đã đủ chẩn đoán xác định",
+    "Ít nhất ba tiêu chuẩn nữa bao gồm tổn thương mắt, tổn thương da và test pathergy dương tính"
+   ],
+   "a": 0,
+   "e": "Theo tiêu chuẩn ISG, cần có loét miệng tái phát (≥ 3 lần trong 12 tháng) CỘNG với 2 trong 4 tiêu chuẩn phụ: loét sinh dục tái phát/sẹo, tổn thương mắt, tổn thương da, hoặc test pathergy dương tính (đọc sau 24–48 giờ). Bệnh nhân đã có 1 tiêu chuẩn phụ (sẹo loét bìu), nên cần thêm ít nhất 1 tiêu chuẩn nữa trong 3 nhóm còn lại.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Minor aphthous, major aphthous, or herpetiform ulceration observed by physician or patient that recurred at least 3 times in one 12-month period Plus two of the following criteria: ... Recurrent genital Aphthous ulceration or scarring observed by physician ulceration or patient ... Eye lesions Anterior uveitis, posterior uveitis, or cells in vitreous on slit-lamp examination; or retinal vasculitis observed by ophthalmologist Skin lesions Erythema nodosum observed by physician or patient, pseudofolliculitis or papulopustular lesions; or acneiform nodules observed by physician in postadolescent patients not receiving corticosteroid treatment Positive pathergy test Read by physician at 24–48 h"
+  },
+  {
+   "q": "Nữ 29 tuổi nghi ngờ mắc bệnh Behçet có nhiều mụn mủ nhỏ không liên quan nang lông ở cánh tay và phát triển vết loét sâu lan rộng tại vị trí lấy máu tĩnh mạch sau 48 giờ. Nhận định nào sau đây phù hợp nhất về các biểu hiện da này?",
+   "o": [
+    "Chỉ có tổn thương dạng hồng ban nút mới được tính vào tiêu chuẩn chẩn đoán, còn mụn mủ không có giá trị",
+    "Phản ứng pathergy có thể tiến triển thành tổn thương giống viêm da mủ hoại thư và mụn mủ vô khuẩn giúp đáp ứng tiêu chuẩn chẩn đoán",
+    "Test pathergy dương tính đặc hiệu cho bệnh Behçet và không gặp trong các bệnh da tăng bạch cầu trung tính khác",
+    "Tổn thương mụn mủ ở cánh tay thường do bội nhiễm tụ cầu vàng và không được tính là tiêu chuẩn da"
+   ],
+   "a": 1,
+   "e": "Trong bệnh Behçet, chỉ viêm mạch mủ (mụn mủ vô khuẩn) và nốt dạng hồng ban nút được dùng để đáp ứng tiêu chuẩn chẩn đoán. Phản ứng pathergy (khởi phát trong vòng 48 giờ sau chọc kim/lấy máu) có thể tiến triển tạo tổn thương lớn không thể phân biệt với viêm da mủ hoại thư (pyoderma gangrenosum), và cũng có thể gặp ở các bệnh da tăng bạch cầu trung tính khác.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Pustular lesions are sterile ... Of the possible skin lesions, only pustular vasculitis ... and erythema nodosum-like nodules (44–62% of subjects, more common in females) should be used to satisfy diagnostic criteria when considering Behçet’s disease. ... however, it also occurs in several ... dermatoses, such as pyoderma gangrenosum. ... It typically develops within 48 h, either after specific provocation by needle-prick [6] or following venepuncture or other venous access, and may evolve to form larger lesions inseparable from pyoderma gangrenosum [10]."
+  },
+  {
+   "q": "Nam 24 tuổi mắc bệnh Behçet đột ngột nhìn mờ kèm đau mắt và xuất hiện ngấn mủ trắng ở tiền phòng (hypopyon). Ý nghĩa lâm sàng quan trọng nhất của dấu hiệu này là gì?",
+   "o": [
+    "Thường là phản ứng viêm mủ vô khuẩn đơn độc ở tiền phòng, ít liên quan đến tổn thương mạch máu võng mạc",
+    "Là biểu hiện đặc hiệu cho bội nhiễm vi khuẩn nội nhãn đòi hỏi ngừng ngay mọi thuốc ức chế miễn dịch",
+    "Viêm màng bồ đào có mủ tiền phòng liên quan với viêm mạch võng mạc nặng và rất gợi ý bệnh Behçet",
+    "Là biểu hiện mắt phổ biến nhất trong bệnh Behçet (>80% bệnh nhân) nhưng hiếm khi đe dọa thị lực"
+   ],
+   "a": 2,
+   "e": "Viêm màng bồ đào (thường là viêm màng bồ đào sau hoặc toàn bộ màng bồ đào) là hệ quả của viêm mạch võng mạc và có thể gây mù lòa. Dù hiếm gặp, viêm màng bồ đào có mủ tiền phòng (hypopyon uveitis) liên quan với viêm mạch võng mạc nặng và rất gợi ý bệnh Behçet.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Uveitis (usually posterior or pan-uveitis) is the main ocular feature of Behçet’s disease, occurring in about 30–45% of subjects, rather more common in males than in females. The posterior uveitis observed in Behçet’s disease is a consequence of retinal vasculitis and may result in blindness, a feared complication of Behçet’s disease. Hypopyon uveitis is associated with severe retinal vasculitis and is very suggestive of Behçet’s disease, although it is rare [6]."
+  },
+  {
+   "q": "Nam 31 tuổi có tiền sử bệnh Behçet và huyết khối tĩnh mạch sâu chi dưới nhập viện vì ho ra máu. Khi đánh giá nguyên nhân ho ra máu ở bệnh nhân này, nhận định nào sau đây là chính xác nhất?",
+   "o": [
+    "Nhiều khả năng nhất là thuyên tắc phổi từ huyết khối tĩnh mạch sâu, cần khởi trị tiêu sợi huyết ngay lập tức",
+    "Tổn thương động mạch trong bệnh Behçet chủ yếu khu trú ở động mạch thận và mạc treo nên ít khi gây ho ra máu",
+    "Huyết khối tĩnh mạch ít gặp hơn tắc động mạch gấp bảy lần trong bệnh Behçet nên cần tìm nguồn thuyên tắc từ tim",
+    "Cần ưu tiên loại trừ phình động mạch phổi gây ho ra máu vì thuyên tắc phổi tương đối hiếm gặp trong bệnh Behçet"
+   ],
+   "a": 3,
+   "e": "Ở bệnh nhân Behçet, huyết khối tĩnh mạch thường gặp gấp 7 lần tắc động mạch. Tuy nhiên, phối hợp ho ra máu và huyết khối tĩnh mạch sâu có thể gây chẩn đoán nhầm là thuyên tắc phổi (vốn tương đối hiếm trong Behçet), trong khi nguyên nhân thực sự nguy hiểm cần cảnh giác là phình động mạch phổi.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Venous thromboses are most frequent (seven times more common than arterial occlusion [13]) ... particularly pulmonary artery aneurysm as a cause of haemoptysis (the presence of haemoptysis and deep-vein thrombosis may erroneously suggest pulmonary embolism, which is relatively uncommon in Behçet’s disease)"
+  },
+  {
+   "q": "Nam 36 tuổi được chẩn đoán bệnh Behçet đến khám vì đau bụng hạ sườn phải và tiêu chảy; nội soi đại tràng thấy loét ở hồi tràng đoạn cuối và đại tràng. Đặc điểm nào giúp phân biệt tổn thương tiêu hóa trong bệnh Behçet với bệnh Crohn?",
+   "o": [
+    "Tổn thương vùng hậu môn hiếm gặp và các chỉ dấu viêm như CRP thường chỉ tăng ở mức độ vừa phải",
+    "Thường kèm theo rò hậu môn phức tạp và tăng rất cao nồng độ CRP so với bệnh Crohn hoạt động",
+    "Loét tiêu hóa thường khu trú ở tá tràng và dạ dày, ít khi ảnh hưởng hồi tràng đoạn cuối hoặc đại tràng",
+    "Sinh thiết niêm mạc ruột thường cho thấy u hạt hoại tử bã đậu rõ rệt kèm phản ứng CRP tăng vọt"
+   ],
+   "a": 0,
+   "e": "Tổn thương tiêu hóa trong bệnh Behçet hay gặp loét niêm mạc ở hồi tràng đoạn cuối hoặc đại tràng giống bệnh Crohn; tuy nhiên khác với Crohn, tổn thương hậu môn hiếm gặp và các chỉ dấu viêm như CRP thường chỉ tăng vừa phải so với Crohn hoạt động.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Gastrointestinal involvement is uncommon; when it occurs, it consists of mucosal ulceration, especially in the terminal ileum or colon, mimicking inflammatory bowel disease. In contrast with Crohn’s disease, which is the most frequent differential diagnosis, anal lesions are rare, and inflammatory markers such as CRP are usually modestly elevated in comparison with active Crohn’s disease."
+  },
+  {
+   "q": "Khi tiếp cận một bệnh nhân có bệnh cảnh lâm sàng gợi ý viêm mạch kích thước vừa hoặc lớn, tập hợp đặc điểm nào sau đây hướng bác sĩ nghĩ nhiều đến bệnh Behçet hơn các viêm mạch hệ thống khác?",
+   "o": [
+    "Có tổn thương cầu thận tiến triển nhanh, ANCA dương tính và mô học u hạt hoại tử",
+    "Không có tổn thương thận hay mạc treo, ANCA âm tính, không bệnh thần kinh ngoại biên và không có u hạt",
+    "Viêm đa dây thần kinh ngoại biên ưu thế vận động kèm hẹp động mạch thận hai bên",
+    "Hẹp quai động mạch chủ kèm thiếu máu mạc treo và viêm đa dây thần kinh cảm giác – vận động"
+   ],
+   "a": 1,
+   "e": "Một bệnh cảnh gợi ý viêm mạch cỡ vừa hoặc lớn nhưng thiếu các đặc điểm hỗ trợ như tổn thương thận hoặc mạc treo, ANCA dương tính, bệnh thần kinh ngoại biên hoặc mô học dạng u hạt sẽ gợi ý khả năng mắc bệnh Behçet.",
+   "kp": 9,
+   "lvl": "hieu",
+   "ev": "A clinical picture suggesting a medium or large vessel vasculitis, but lacking supporting features such as renal or mesenteric involvement, a positive ANCA, peripheral neuropathy or granulomatous histology, suggests the possibility of Behçet’s disease."
+  },
+  {
+   "q": "Nữ 27 tuổi mắc bệnh Behçet thể da–niêm mạc (áp-tơ miệng, sẩn-mụn mủ và tổn thương dạng hồng ban nút tái phát), không có tổn thương mắt hay mạch máu lớn, được chỉ định colchicine 0,6 mg x 2–3 lần/ngày. Những yếu tố nào cần lưu ý và theo dõi trong quá trình dùng thuốc này?",
+   "o": [
+    "Độc tính tích lũy trên võng mạc và tăng nhãn áp thứ phát cần soi đáy mắt mỗi tháng",
+    "Tăng huyết áp ác tính và suy thận cấp cần theo dõi creatinin hàng tuần",
+    "Không dung nạp đường tiêu hóa và nguy cơ giảm bạch cầu trung tính cần theo dõi công thức máu",
+    "Xơ phổi kẽ tiến triển và bệnh thần kinh ngoại biên không hồi phục"
+   ],
+   "a": 2,
+   "e": "Colchicine (0,6 mg x 2–3 lần/ngày) hiệu quả cho các biểu hiện da–niêm mạc (áp-tơ, sẩn-mụn mủ, hồng ban nút), nhưng bị hạn chế bởi tình trạng không dung nạp tiêu hóa và đòi hỏi phải theo dõi giảm bạch cầu trung tính.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Colchicine (0.6 mg two to three times daily) may also be used to treat mucocutaneous manifestations, including aphthae, papulopustules and erythema nodosum-like lesions, although this treatment option is limited by gastrointestinal intolerance and requires monitoring for neutropenia [6–8]."
+  },
+  {
+   "q": "Nam 29 tuổi mắc bệnh Behçet có viêm màng bồ đào nặng đe dọa thị lực. Khi cân nhắc sử dụng ciclosporin để kiểm soát tình trạng viêm mắt ở bệnh nhân này, bác sĩ cần đặc biệt thận trọng về tác dụng bất lợi nào?",
+   "o": [
+    "Ức chế tủy xương gây giảm bạch cầu hạt nặng và rụng tóc sớm",
+    "Viêm phổi kẽ cấp tính và xơ hóa gan tiến triển nhanh",
+    "Gây tan máu cấp nặng trên bệnh nhân có thiếu hụt men G6PD",
+    "Gây độc tính thần kinh rất giống hoặc thậm chí kích phát neuro-Behçet"
+   ],
+   "a": 3,
+   "e": "Mặc dù ciclosporin hữu ích trong điều trị viêm màng bồ đào ở bệnh nhân Behçet, có mối lo ngại đáng kể rằng thuốc có thể gây độc tính thần kinh biểu hiện rất giống neuro-Behçet (một số ý kiến cho rằng thuốc thực sự kích phát neuro-Behçet), nên cần thận trọng khi sử dụng.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "There is a potential concern that ciclosporin can cause neurotoxicity that appears very similar to neuro-Behçet’s disease (some feel that it actually provokes neuro-Behçet’s disease), so, although useful for treating uveitis, a degree of caution is warranted."
+  },
+  {
+   "q": "Bệnh nhân nào sau đây có nguy cơ cao nhất phát triển các biến chứng nội tạng nghiêm trọng (mắt, động mạch phổi hoặc thần kinh trung ương) và cần được cân nhắc điều trị tích cực sớm với thuốc ức chế miễn dịch hoặc anti-TNF?",
+   "o": [
+    "Nữ giới khởi phát bệnh ở tuổi 26 với loét miệng – sinh dục tái phát",
+    "Nam giới khởi phát bệnh ở tuổi 26 với loét miệng – sinh dục tái phát",
+    "Nam giới khởi phát bệnh ở tuổi 58 với loét miệng – sinh dục tái phát",
+    "Nữ giới khởi phát bệnh ở tuổi 58 với loét miệng – sinh dục tái phát"
+   ],
+   "a": 1,
+   "e": "Ngày càng có nhiều bằng chứng ủng hộ điều trị sớm và tích cực ở người có nguy cơ cao: nguy cơ cao nhất mắc tổn thương nặng ở mắt, động mạch phổi hoặc thần kinh nằm ở nam giới, đặc biệt khi khởi phát bệnh dưới 40 tuổi; nhìn chung nguy cơ biến chứng giảm dần theo tuổi.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "The highest risk of serious ocular, pulmonary artery or neurological involvement is in males, especially those with disease onset below age 40 years [19]. In general, the risk of complications gradually decreases with increasing age."
+  },
+  {
+   "q": "Một phụ nữ 38 tuổi xuất hiện các sẩn và mảng hồng ban hình vòng lan từ mặt ra thân mình giống hội chứng Sweet; sinh thiết cho thấy thâm nhiễm bạch cầu trung tính vô khuẩn quanh các tiểu thùy tuyến bã kèm hoại tử tế bào bã. Nhận định nào sau đây đúng nhất về bệnh lý hiếm gặp này?",
+   "o": [
+    "Đây là biến thể ác tính của u tuyến bã đòi hỏi phẫu thuật cắt rộng và xạ trị bổ trợ",
+    "Bệnh thường tiến triển mạn tính thành sẹo teo sâu tương tự lupus dạng đĩa và kém đáp ứng với corticosteroid bôi",
+    "Viêm tuyến bã tăng bạch cầu trung tính thường tự giới hạn ngắn ngày hoặc đáp ứng với corticosteroid bôi",
+    "Đây là biểu hiện đặc hiệu của bệnh bạch cầu dòng tủy cấp đòi hỏi hóa trị liệu toàn thân tích cực ngay"
+   ],
+   "a": 2,
+   "e": "Viêm tuyến bã tăng bạch cầu trung tính (neutrophilic sebaceous adenitis) rất hiếm gặp: lâm sàng có mảng/sẩn hình vòng lan từ mặt ra thân giống hội chứng Sweet, mô học thâm nhiễm trung tính (đôi khi tạo mủ) vô khuẩn quanh tiểu thùy bã kèm tế bào bã hoại tử, thường tự giới hạn ngắn hoặc đáp ứng corticosteroid bôi.",
+   "kp": 13,
+   "lvl": "hieu",
+   "ev": "Neutrophilic sebaceous adenitis [1,2] is very rare, and how to classify it is unclear. Clinically it presents as annular plaques and papules, spreading from the face to the body and having some resemblance to Sweet’s syndrome; histologically it is characterized by a sterile, neutrophilic and sometimes suppurative infiltrate around sebaceous lobules (although cases with a myelomonocytic [3] or granulomatous infiltrate are also reported [2]). It usually has a short, self-limiting course or responds to topical corticosteroids."
+  }
+ ],
+ "imgq": []
+}

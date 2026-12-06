@@ -1,0 +1,299 @@
+{
+ "ch": 44,
+ "section": 4,
+ "title_vi": "Viêm mạch mày đay",
+ "title_en": "Urticarial Vasculitis",
+ "src": "Rook 8th ed (2010)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Trình bày dịch tễ, định nghĩa và phân loại hai thể giảm bổ thể (HUV/HUVS) và bổ thể bình thường của viêm mạch mày đay",
+  "Phân biệt đặc điểm tổn thương da của viêm mạch mày đay với mày đay thông thường và nhận diện hội chứng giống bệnh huyết thanh",
+  "Giải thích cơ chế quá mẫn týp III, vai trò kháng thể anti-C1q, các bệnh lý kết hợp và đặc điểm mô bệnh học",
+  "Nhận biết biểu hiện toàn thân (khớp, tiêu hóa, phổi, thận, mắt), tiêu chuẩn phân biệt HUV với SLE và bộ xét nghiệm tầm soát",
+  "Lựa chọn chỉ định sinh thiết xác định và phác đồ điều trị toàn thân, thuốc tiết kiệm corticosteroid và điều trị hỗ trợ"
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa, phân loại và dịch tễ (Definition, classification and epidemiology)"
+  },
+  {
+   "t": "Bệnh huyết thanh và hội chứng giống bệnh huyết thanh (Serum sickness and serum sickness-like syndrome)"
+  },
+  {
+   "t": "Nguyên nhân, bệnh lý kết hợp và cơ chế bệnh sinh (Aetiology, associations and pathogenesis)"
+  },
+  {
+   "t": "Đặc điểm lâm sàng da (Cutaneous clinical features)"
+  },
+  {
+   "t": "Biểu hiện toàn thân và phân biệt với SLE (Systemic manifestations and differentiation from SLE)"
+  },
+  {
+   "t": "Mô bệnh học (Histopathology)"
+  },
+  {
+   "t": "Chẩn đoán và xét nghiệm cận lâm sàng (Diagnosis and investigations)"
+  },
+  {
+   "t": "Điều trị và tiên lượng (Treatment and prognosis)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Dịch tễ và hai phân nhóm chính của viêm mạch mày đay (UV)?",
+   "a": "Khoảng 5–10% bệnh nhân mày đay mạn tính thực chất mắc viêm mạch mày đay; tổn thương thường khu trú ở thân mình hoặc gốc chi và hay kèm phù mạch. Bệnh chia thành thể giảm bổ thể (HUV/HUVS, định nghĩa bởi kháng thể kháng C1q và/hoặc giảm C1, hầu như chỉ gặp ở nữ) và thể bổ thể bình thường (ưu thế nữ nhẹ); diễn tiến có thể là phổ liên tục tới SLE (hội chứng McDuffie)."
+  },
+  {
+   "q": "Dấu hiệu lâm sàng nào phân biệt viêm mạch mày đay với mày đay thông thường?",
+   "a": "Mỗi tổn thương đơn lẻ tồn tại trên 24 giờ (kiểm chứng bằng cách vẽ viền quanh tổn thương), thường gây cảm giác đau hoặc bỏng rát hơn là chỉ ngứa, kèm ban xuất huyết, vết bầm tím hoặc tăng sắc tố sau viêm khi thoái lui. Phù mạch gặp ở tới 40% bệnh nhân."
+  },
+  {
+   "q": "Các hình thái tổn thương da đa dạng có thể gặp trong viêm mạch mày đay?",
+   "a": "Ở cả thể giảm bổ thể và bổ thể bình thường, tổn thương điển hình là sẩn phù hồng ban thâm nhiễm có thể chứa ổ xuất huyết. Ngoài ra còn có phù mạch, hồng ban dạng dát, mạng lưới xanh tím (livedo reticularis), nốt và bọng nước cũng có thể kèm ổ xuất huyết."
+  },
+  {
+   "q": "Cơ chế bệnh sinh miễn dịch của viêm mạch mày đay và vai trò anti-C1q?",
+   "a": "UV được xem là phản ứng quá mẫn týp III: phức hợp miễn dịch tuần hoàn gặp ở tới 75% bệnh nhân, lắng đọng bổ thể và chất phản ứng miễn dịch ở thành mạch; lọc huyết tương giúp giảm triệu chứng tạm thời. Trong HUV, tự kháng thể hướng vào vùng giống collagen của C1q làm giảm nồng độ C1q huyết thanh và hoạt hóa dòng thác bổ thể."
+  },
+  {
+   "q": "Các nguyên nhân và bệnh lý kết hợp thường gặp với viêm mạch mày đay?",
+   "a": "Đa số vô căn, nhưng liên quan mạnh với bệnh mô liên kết (32% ở hội chứng Sjögren, 20% ở SLE). Các liên quan khác gồm nhiễm HBV, HCV, EBV, Borrelia burgdorferi; bệnh gamma đơn dòng IgM/IgA kể cả hội chứng Schnitzler (IgM đơn dòng + sốt + hạch to + đau xương); ung thư đại tràng; thuốc (cimetidine, diltiazem); bệnh huyết thanh; gắng sức, tia UV, lạnh."
+  },
+  {
+   "q": "Đặc điểm bệnh huyết thanh (serum sickness) và hội chứng giống bệnh huyết thanh?",
+   "a": "Đây là nguyên mẫu phản ứng quá mẫn týp III qua trung gian phức hợp miễn dịch kháng nguyên–IgG (thường dư kháng nguyên) hoạt hóa bổ thể và lắng đọng ở mô. Nguyên nhân gồm huyết thanh điều trị, penicillin, thuốc cản quang, viêm gan B, hiếm khi do thức ăn. Khởi phát sau 1–3 tuần (nhanh hơn nếu đã phơi nhiễm trước), sẩn phù kéo dài vài ngày kèm đau/bầm tím, sốt, bệnh khớp, hạch to, ho, rối loạn tiêu hóa, viêm thận; bệnh kéo dài 5–28 ngày."
+  },
+  {
+   "q": "Đặc điểm mô bệnh học kinh điển và tiêu chuẩn tối thiểu của viêm mạch mày đay?",
+   "a": "Thay đổi mô học điển hình gồm phù nề tế bào nội mô, thoát mạch hồng cầu, thâm nhiễm quanh tiểu tĩnh mạch giàu bạch cầu trung tính kèm vỡ mảnh nhân bạch cầu (leukocytoclasia) và lắng đọng fibrin trong và quanh thành mạch. Tiêu chuẩn tối thiểu để chẩn đoán viêm mạch là có bằng chứng tổn thương thành mạch và/hoặc hiện tượng vỡ mảnh nhân bạch cầu."
+  },
+  {
+   "q": "Sự khác biệt phổ mô bệnh học giữa HUV và thể bổ thể bình thường?",
+   "a": "HUV thường có lượng lớn bạch cầu trung tính ở mô kẽ thay vì bạch cầu ái toan, giúp phân biệt với thể bổ thể bình thường. Nghiên cứu tiến cứu trên 22 bệnh nhân cho thấy viêm mạch hủy bạch cầu chỉ gặp ở thiểu số, đa số (nhất là thể bổ thể bình thường) có thâm nhiễm ưu thế lympho kèm ái toan; nhóm ưu thế bạch cầu trung tính kháng trị hơn và liên quan thống kê với vỡ mảnh nhân, lắng đọng fibrin, giảm bổ thể và thiếu máu."
+  },
+  {
+   "q": "Các biểu hiện toàn thân thường gặp và hiếm gặp của viêm mạch mày đay?",
+   "a": "Đau khớp di chuyển là triệu chứng hay gặp nhất (>50%, nhưng viêm khớp thực sự hiếm). Rối loạn tiêu hóa (đau bụng, buồn nôn, nôn/tiêu chảy) và bệnh phổi gặp ở khoảng 20% mỗi loại; bệnh phổi đặc trưng là bệnh phổi tắc nghẽn (COPD) ở người hút thuốc, nhất là trong HUVS. Protein niệu và tiểu máu vi thể gặp ở 5–10% (ít tiến triển nặng nếu không có bệnh mô liên kết); hiếm gặp Raynaud, hạch to, gan lách to, phù thanh quản, viêm màng phổi/màng tim, giả u não, viêm cơ."
+  },
+  {
+   "q": "Dấu hiệu lâm sàng nào giúp phân biệt HUV với lupus ban đỏ hệ thống (SLE)?",
+   "a": "HUV và SLE có nhiều nét tương đồng về huyết thanh học (giảm bổ thể, tự kháng thể anti-C1q, ANA dương tính hiệu giá thấp), nhưng các biểu hiện như viêm mắt (viêm kết mạc, viêm màng bồ đào, viêm thượng củng mạc), phù mạch và bệnh phổi tắc nghẽn mạn tính (COPD) giúp phân biệt HUV với SLE."
+  },
+  {
+   "q": "Bất thường xét nghiệm hay gặp nhất và bộ xét nghiệm tầm soát cần làm?",
+   "a": "Tốc độ máu lắng (ESR) tăng là bất thường xét nghiệm phổ biến nhất; giảm bổ thể gặp ở dưới 50% trường hợp nhưng thường tương quan với mức độ nặng của tổn thương hệ thống. Bộ tầm soát gồm công thức máu, ESR, tổng phân tích nước tiểu, chức năng gan thận, C3/C4 và globulin miễn dịch huyết thanh, ANA, X-quang ngực để đánh giá mức độ bệnh và loại trừ nguyên nhân như viêm gan C hay SLE."
+  },
+  {
+   "q": "Quy trình chẩn đoán xác định và chẩn đoán phân biệt của viêm mạch mày đay?",
+   "a": "Đánh dấu viền tổn thương để xác định sẩn phù tồn tại > 24 giờ (theo định nghĩa không còn là mày đay thông thường); triệu chứng đau hơn ngứa hoặc có ban xuất huyết càng gợi ý UV. Sinh thiết da tại tổn thương là bắt buộc để xác nhận chẩn đoán viêm mạch và loại trừ các bệnh lý khác như hồng ban đa dạng không điển hình."
+  },
+  {
+   "q": "Nguyên tắc điều trị toàn thân và các thuốc tiết kiệm corticosteroid trong UV?",
+   "a": "Không có phác đồ đơn lẻ hiệu quả cho mọi ca; đa số đáp ứng corticosteroid toàn thân nhưng cần cân nhắc thuốc tiết kiệm steroid như dapsone (100–200 mg x 1 lần/ngày), colchicine (0,6 mg x 2–3 lần/ngày) hoặc hydroxychloroquine (200 mg x 1–2 lần/ngày). Có thể phối hợp dapsone với pentoxifylline (400 mg x 3 lần/ngày), hoặc dùng mycophenolate mofetil (2 g/ngày) để điều trị duy trì."
+  },
+  {
+   "q": "Vai trò của kháng histamin đường uống và tiên lượng lâu dài của bệnh?",
+   "a": "Một số bệnh nhân cần dùng thêm kháng histamin đường uống để kiểm soát phù mạch và các tổn thương dạng mày đay, phối hợp cùng các thuốc điều trị đặc hiệu cho viêm mạch. Nhìn chung bệnh diễn tiến tương đối lành tính với thời gian kéo dài trung bình 3 năm, dù có thể dai dẳng nhiều năm."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo ước tính dịch tễ, khoảng bao nhiêu phần trăm bệnh nhân mày đay mạn tính thực chất mắc viêm mạch mày đay?",
+   "o": [
+    "Khoảng 1–2% các trường hợp",
+    "Khoảng 5–10% các trường hợp",
+    "Khoảng 20–25% các trường hợp",
+    "Khoảng 35–40% các trường hợp"
+   ],
+   "a": 1,
+   "e": "Khoảng 5–10% bệnh nhân mày đay mạn tính mắc viêm mạch mày đay, thường biểu hiện sẩn phù ở thân mình hoặc gốc chi và hay kèm phù mạch.",
+   "kp": 0,
+   "lvl": "nho",
+   "ev": "Of patients with chronic urticaria, roughly 5–10% have urticarial vasculitis"
+  },
+  {
+   "q": "Nữ 38 tuổi đến khám vì các mảng sẩn phù ở thân mình, cảm giác hơi rát và đôi khi để lại vết sậm màu sau khi lặn. Bước thăm khám lâm sàng tại phòng khám phù hợp nhất để xác định đây không phải mày đay thông thường trước khi quyết định sinh thiết là:",
+   "o": [
+    "Khoanh viền quanh sẩn phù để theo dõi thời gian tồn tại trên 24 giờ",
+    "Thực hiện nghiệm pháp da vẽ nổi để đánh giá đáp ứng phóng thích histamin",
+    "Áp đá lạnh lên vùng da bình thường trong 5 phút để tìm mày đay do lạnh",
+    "Làm xét nghiệm lẩy da với dị nguyên thực phẩm và mủ cao su"
+   ],
+   "a": 0,
+   "e": "Vẽ viền quanh tổn thương giúp xác định sẩn phù tồn tại > 24 giờ; theo định nghĩa khi kéo dài > 24 giờ thì không còn là mày đay thông thường và cần sinh thiết da.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "If urticarial lesions last for longer than 24 h (which can be determined by drawing around their margin), then by definition they are not ordinary urticaria and a skin biopsy should be performed."
+  },
+  {
+   "q": "Nam 46 tuổi có các sẩn phù hồng ban thâm nhiễm ở đùi kèm phù mạch môi. Khi khám kỹ hơn, bác sĩ ghi nhận thêm các mảng lưới xanh tím (livedo reticularis) và một vài bọng nước có điểm xuất huyết trên nền hồng ban. Nhận định nào phù hợp nhất về hình thái tổn thương này?",
+   "o": [
+    "Livedo reticularis và bọng nước xuất huyết loại trừ chẩn đoán viêm mạch mày đay",
+    "Bọng nước chứa điểm xuất huyết chỉ gặp ở thể giảm bổ thể nặng có biến chứng thận",
+    "Livedo reticularis, nốt và bọng nước chứa ổ xuất huyết đều có thể gặp trong UV",
+    "Sự xuất hiện bọng nước xuất huyết hướng tới chẩn đoán hồng ban đa dạng thay vì UV"
+   ],
+   "a": 2,
+   "e": "Ngoài sẩn phù thâm nhiễm và phù mạch, bệnh nhân UV có thể có hồng ban dạng dát, livedo reticularis, nốt và bọng nước kèm ổ xuất huyết.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Angio-oedema and macular erythema may also occur; livedo reticularis, nodules and bullae may be evident, and may also contain purpuric foci."
+  },
+  {
+   "q": "Cơ chế miễn dịch trực tiếp gây giảm nồng độ C1q huyết thanh và hoạt hóa dòng thác bổ thể trong viêm mạch mày đay thể giảm bổ thể (HUV) là gì?",
+   "o": [
+    "Thiếu hụt bẩm sinh yếu tố tổng hợp C1q tại gan dẫn đến lắng đọng phức hợp IgA",
+    "Kháng thể IgE gắn thụ thể tế bào mast làm cạn kiệt nhanh thành phần C3 và C4",
+    "Ức chế tổng hợp C1-esterase inhibitor gây hoạt hóa quá mức hệ kinin–kallikrein",
+    "Tự kháng thể gắn vùng giống collagen của C1q làm giảm C1q và hoạt hóa bổ thể"
+   ],
+   "a": 3,
+   "e": "Trong HUV, tự kháng thể IgG hướng vào vùng giống collagen của C1q, làm giảm nồng độ C1q huyết thanh và hoạt hóa con đường bổ thể.",
+   "kp": 3,
+   "lvl": "hieu",
+   "ev": "In hypocomplementaemic UV, autoantibodies are directed against the collagen-like region of C1q, resulting in a reduction of C1q in the serum with subsequent activation of the complement pathway"
+  },
+  {
+   "q": "Nam 58 tuổi đến khám vì sẩn mày đay mạn tính dai dẳng, kèm sốt từng đợt, hạch to toàn thân, đau xương chi dưới và điện di miễn dịch phát hiện tăng gamma đơn dòng IgM. Hội chứng kết hợp nào cần nghĩ tới nhiều nhất ở bệnh nhân này?",
+   "o": [
+    "Hội chứng Schnitzler",
+    "Hội chứng McDuffie",
+    "Hội chứng Sjögren nguyên phát",
+    "Hội chứng Muckle–Wells"
+   ],
+   "a": 0,
+   "e": "Tăng gammaglobulin đơn dòng IgM kèm sốt, hạch to và đau xương trên nền sẩn mày đay mạn là đặc trưng của hội chứng Schnitzler.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "hypergammaglobulinaemia (including Schnitzler’s syndrome, where IgM gammopathy is associated with fever, lymphadenopathy and bone pain)."
+  },
+  {
+   "q": "Bệnh nhân nam 30 tuổi xuất hiện sốt, đau khớp, nổi hạch và các mảng sẩn phù đau, hơi bầm tím kéo dài 4 ngày, khởi phát 10 ngày sau khi tiêm penicillin. Cơ chế miễn dịch nền tảng của hội chứng giống bệnh huyết thanh này là gì?",
+   "o": [
+    "Phản ứng quá mẫn týp I qua trung gian IgE gây phóng hạt tế bào mast tức thì",
+    "Phản ứng quá mẫn týp III do phức hợp miễn dịch kháng nguyên–IgG dư kháng nguyên",
+    "Phản ứng quá mẫn týp IV qua trung gian tế bào T CD8+ gây ly giải tế bào nội mô",
+    "Phản ứng quá mẫn týp II qua trung gian kháng thể gắn trực tiếp tế bào nội mô"
+   ],
+   "a": 1,
+   "e": "Bệnh huyết thanh và hội chứng giống bệnh huyết thanh là nguyên mẫu phản ứng quá mẫn týp III, tạo phức hợp miễn dịch kháng nguyên–IgG (thường dư kháng nguyên) hoạt hóa bổ thể và lắng đọng tại mô.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Classically, serum sickness follows parenteral injections of therapeutic sera, the immune complexes consisting of antigen and IgG, usually with antigen excess (type III reaction)."
+  },
+  {
+   "q": "Trên mẫu sinh thiết da của một tổn thương nghi ngờ viêm mạch mày đay, tiêu chuẩn mô bệnh học tối thiểu để xác định có viêm mạch là gì?",
+   "o": [
+    "Thâm nhiễm tế bào mast quanh mạch kèm phù lớp bì nông",
+    "Lắng đọng mucin ở trung bì lưới kèm thoái hóa lớp đáy thượng bì",
+    "Bằng chứng tổn thương thành mạch và/hoặc vỡ mảnh nhân bạch cầu",
+    "Thâm nhiễm dày đặc bạch cầu ái toan ở mô kẽ không kèm thoát mạch hồng cầu"
+   ],
+   "a": 2,
+   "e": "Tiêu chuẩn mô học tối thiểu cho viêm mạch là bằng chứng tổn thương mạch máu và/hoặc hiện tượng vỡ mảnh nhân bạch cầu (leukocytoclasia).",
+   "kp": 6,
+   "lvl": "nho",
+   "ev": "The minimum criteria for vasculitis are evidence of vessel damage and/or leukocytoclasia."
+  },
+  {
+   "q": "Khi so sánh các phân nhóm mô bệnh học của viêm mạch mày đay trong nghiên cứu tiến cứu 22 bệnh nhân, nhóm có thâm nhiễm ưu thế bạch cầu trung tính khác biệt như thế nào so với nhóm ưu thế lympho?",
+   "o": [
+    "Đáp ứng hoàn toàn với kháng histamin đơn trị và ít khi để lại tăng sắc tố",
+    "Ít có hiện tượng vỡ mảnh nhân bạch cầu và hiếm gặp lắng đọng fibrin thành mạch",
+    "Liên quan chặt chẽ với thâm nhiễm bạch cầu ái toan và nồng độ bổ thể bình thường",
+    "Kháng trị hơn và liên quan thống kê với vỡ mảnh nhân, fibrin, giảm bổ thể, thiếu máu"
+   ],
+   "a": 3,
+   "e": "Nhóm ưu thế bạch cầu trung tính có diễn tiến kháng trị hơn và liên quan có ý nghĩa thống kê với vỡ mảnh nhân bạch cầu, lắng đọng fibrin, giảm bổ thể và thiếu máu.",
+   "kp": 7,
+   "lvl": "hieu",
+   "ev": "The neutrophilic group had more resistant disease, and had a statistical association with leukocytoclasis, fibrin deposition, hypocomplementaemia and anaemia."
+  },
+  {
+   "q": "Nữ 54 tuổi mắc hội chứng viêm mạch mày đay giảm bổ thể (HUVS) có tiền sử hút thuốc lá nhiều năm, gần đây khó thở khi gắng sức tăng dần. Biến chứng phổi đặc trưng nào thường liên quan đến nhóm bệnh nhân này?",
+   "o": [
+    "Bệnh phổi tắc nghẽn mạn tính (COPD)",
+    "Tăng áp động mạch phổi nguyên phát đơn độc",
+    "Xơ phổi kẽ lan tỏa ưu thế vùng đỉnh phổi",
+    "Hội chứng xuất huyết phế nang lan tỏa mạn tính"
+   ],
+   "a": 0,
+   "e": "Tổn thương phổi gặp ở khoảng 20% bệnh nhân UV, đặc trưng là bệnh phổi tắc nghẽn mạn tính ở người hút thuốc lá, đặc biệt trong thể HUVS.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "characteristically pulmonary obstructive disease found in smokers, especially in hypocomplementaemic urticarial vasculitis (HUVS)."
+  },
+  {
+   "q": "Nữ 42 tuổi có sẩn phù tồn tại > 24 giờ, giảm C3/C4, có tự kháng thể anti-C1q và ANA dương tính hiệu giá thấp. Tổ hợp biểu hiện lâm sàng nào đặc trưng gợi ý HUV hơn là lupus ban đỏ hệ thống (SLE)?",
+   "o": [
+    "Hồng ban cánh bướm, loét miệng không đau và rụng tóc không sẹo",
+    "Viêm mắt (viêm kết mạc, màng bồ đào, thượng củng mạc), phù mạch và COPD",
+    "Đau khớp nhỏ đối xứng, hiện tượng Raynaud và giảm bạch cầu lympho",
+    "Viêm cầu thận tăng sinh lan tỏa kèm kháng thể kháng dsDNA hiệu giá cao"
+   ],
+   "a": 1,
+   "e": "Dù HUV có nhiều đặc điểm giống SLE, các dấu hiệu như viêm mắt (viêm kết mạc, viêm màng bồ đào, viêm thượng củng mạc), phù mạch và COPD giúp phân biệt HUV với SLE.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Although hypocomplementaemic UV has features similar to SLE, signs such as ocular inflammation, angio-oedema and COPD distinguish the two processes."
+  },
+  {
+   "q": "Khi làm xét nghiệm ban đầu cho một bệnh nhân nghi viêm mạch mày đay có đau khớp và đau bụng, bất thường xét nghiệm nào thường gặp nhất và vai trò của giảm bổ thể huyết thanh là gì?",
+   "o": [
+    "Tăng bạch cầu ái toan hay gặp nhất; giảm bổ thể không liên quan độ nặng",
+    "Giảm tiểu cầu hay gặp nhất; giảm bổ thể chỉ gặp khi có suy thận cấp",
+    "Tăng tốc độ máu lắng (ESR) hay gặp nhất; giảm bổ thể tương quan độ nặng toàn thân",
+    "Tăng men gan hay gặp nhất; giảm bổ thể chứng tỏ nguyên nhân do thuốc"
+   ],
+   "a": 2,
+   "e": "Tăng ESR là bất thường xét nghiệm hay gặp nhất trong UV; giảm bổ thể gặp ở dưới 50% ca nhưng thường tương quan với mức độ nặng của tổn thương hệ thống.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Laboratory abnormalities are common, with a raised ESR being the most frequent. Hypocomplementaemia probably occurs in fewer than 50% of cases, but often correlates with the severity of systemic involvement."
+  },
+  {
+   "q": "Nam 50 tuổi xuất hiện nhiều mảng hồng ban phù nề sẫm màu ở thân mình tồn tại 36 giờ, dễ nhầm với hồng ban đa dạng không điển hình. Chỉ định nào là bắt buộc ở bước tiếp theo?",
+   "o": [
+    "Điều trị thử kháng histamin H1 liều gấp 4 lần trong 4 tuần trước khi làm thêm xét nghiệm",
+    "Định lượng IgE toàn phần và IgE đặc hiệu để loại trừ dị ứng thuốc muộn",
+    "Xét nghiệm huyết thanh tìm HSV và Mycoplasma trước khi làm thăm dò tại da",
+    "Sinh thiết da tại tổn thương để xác nhận chẩn đoán và loại trừ bệnh lý khác"
+   ],
+   "a": 3,
+   "e": "Cần thực hiện sinh thiết da tại tổn thương để khẳng định chẩn đoán viêm mạch mày đay và loại trừ các chẩn đoán phân biệt như hồng ban đa dạng không điển hình.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "A biopsy must be performed to confirm the diagnosis and to exclude other disorders such as atypical erythema multiforme."
+  },
+  {
+   "q": "Nữ 45 tuổi mắc viêm mạch mày đay đáp ứng tốt với prednisolone đường uống nhưng tái phát mỗi khi giảm liều. Nhóm thuốc nào dưới đây đều đã được chứng minh hiệu quả làm thuốc tiết kiệm corticosteroid trong điều trị UV?",
+   "o": [
+    "Dapsone (100–200 mg/ngày), colchicine và hydroxychloroquine",
+    "Isotretinoin, acitretin và alitretinoin đường uống kéo dài",
+    "Tranexamic acid, danazol và icatibant dự phòng dài hạn",
+    "Montelukast, ketotifen và cimetidine liều cao đơn trị"
+   ],
+   "a": 0,
+   "e": "Các thuốc được chứng minh hiệu quả giúp tiết kiệm corticosteroid trong điều trị UV bao gồm dapsone (100–200 mg x 1 lần/ngày), colchicine (0,6 mg x 2–3 lần/ngày) và hydroxychloroquine (200 mg x 1–2 lần/ngày).",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "dapsone (100–200 mg once daily)... colchicine (0.6 mg twice to three times daily) and hydroxychloroquine (200 mg once to twice daily)"
+  },
+  {
+   "q": "Trong chiến lược điều trị toàn diện viêm mạch mày đay, vai trò phù hợp của thuốc kháng histamin đường uống là gì?",
+   "o": [
+    "Thay thế hoàn toàn corticosteroid ở mọi thể bệnh có giảm bổ thể",
+    "Dùng phối hợp thêm để kiểm soát phù mạch và tổn thương dạng mày đay",
+    "Ngăn chặn trực tiếp lắng đọng phức hợp miễn dịch và tiêu hủy mạch máu",
+    "Chống chỉ định tuyệt đối vì làm nặng thêm hiện tượng vỡ mảnh nhân bạch cầu"
+   ],
+   "a": 1,
+   "e": "Một số bệnh nhân cần dùng thêm kháng histamin đường uống để kiểm soát phù mạch và các tổn thương dạng mày đay bên cạnh các thuốc điều trị đặc hiệu nhắm vào viêm mạch.",
+   "kp": 13,
+   "lvl": "hieu",
+   "ev": "Some patients require oral antihistamines for control of angio-oedema and urticaria-like lesions, in addition to the aforementioned therapies directed at the vasculitis."
+  }
+ ],
+ "imgq": []
+}

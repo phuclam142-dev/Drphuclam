@@ -35,6 +35,26 @@
     font-size: 0.8rem;
     font-weight: 600;
   }
+  .tuhoc-section-title {
+    margin: 22px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #d8e2e7;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .tuhoc-section-title h2 {
+    margin: 0;
+    font-size: 1.15rem;
+    color: #0f2942;
+  }
+  .tuhoc-section-title span {
+    font-size: 0.84rem;
+    color: #64748b;
+    font-weight: 600;
+  }
   .tuhoc-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
@@ -144,39 +164,76 @@
 <div class="wrapper-page">
   <div class="tuhoc-hero">
     <h1>Trung tâm Tự học Da liễu Chuyên sâu</h1>
-    <p>Bộ <%= books.length %> ứng dụng tự học tương tác thiết kế chuẩn Y khoa, tích hợp 6 phân hệ: <strong>Tổng quan tiến độ · Đọc sách kèm ảnh gốc · Slide bài giảng · Trắc nghiệm MCQ &amp; Thi thử · Spot Test hình ảnh OSCE · Tự luận Rubric 10 điểm &amp; Flashcards</strong>. Tiến độ học được tự động lưu trên trình duyệt của bạn.</p>
+    <p>Bộ <%= books.length %> ứng dụng tự học tương tác chuẩn Y khoa gồm <strong>Bộ 3 Đại giáo trình Bệnh học Da liễu nền tảng (Bolognia · Rook · Fitzpatrick)</strong> và <strong>4 Giáo trình Chuyên đề &amp; Ca lâm sàng</strong>. Tiến độ học, lịch ôn lặp lại ngắt quãng và sổ tay được tự động lưu trên trình duyệt của bạn.</p>
     <div class="tuhoc-pills">
-      <span class="tuhoc-pill"><%= books.length %> Giáo trình Kinh điển</span>
-      <span class="tuhoc-pill">58 Chương / Phần (148 Đơn vị &amp; Ca lâm sàng)</span>
-      <span class="tuhoc-pill">340 Slide</span>
-      <span class="tuhoc-pill">588 MCQ</span>
-      <span class="tuhoc-pill">235 Spot Test OSCE</span>
-      <span class="tuhoc-pill">93 Tự luận + Rubric</span>
-      <span class="tuhoc-pill">961 Flashcards</span>
-      <span class="tuhoc-pill">1.465 Ảnh lâm sàng gốc</span>
+      <span class="tuhoc-pill"><%= books.length %> Giáo trình &amp; Chuyên khảo Kinh điển</span>
+      <span class="tuhoc-pill">Bộ 3 Đại giáo trình: Bolognia · Rook · Fitzpatrick (537 chương)</span>
+      <span class="tuhoc-pill">4 Chuyên đề sâu &amp; 100 Ca lâm sàng</span>
+      <span class="tuhoc-pill">6.842 MCQ</span>
+      <span class="tuhoc-pill">6.641 Điểm cốt yếu &amp; 961 Flashcards</span>
+      <span class="tuhoc-pill">1.299 Câu nhìn hình &amp; Spot Test OSCE</span>
+      <span class="tuhoc-pill">Lặp lại ngắt quãng (Spaced Repetition)</span>
     </div>
   </div>
 
-  <div class="tuhoc-grid">
-    <% books.forEach(book => { %>
-      <article class="tuhoc-card" style="border-top: 4px solid <%= book.accent %>;">
-        <span class="tuhoc-badge" style="background: <%= book.accent %>;"><%= book.badge %></span>
-        <h2><%= book.shortTitle %></h2>
-        <div class="tuhoc-subtitle"><%= book.subtitle %></div>
-        <div class="tuhoc-stats"><%= book.stats %></div>
-        <p class="tuhoc-desc"><%= book.description %></p>
-        <ul class="tuhoc-list">
-          <% book.highlights.forEach(h => { %>
-            <li><%= h %></li>
-          <% }) %>
-        </ul>
-        <div class="tuhoc-actions">
-          <a href="/tu-hoc/<%= book.slug %>" class="tuhoc-btn-primary" style="background: <%= book.accent %>;">Vào học ngay →</a>
-          <a href="<%= book.appUrl %>" target="_blank" rel="noopener" class="tuhoc-btn-secondary">Toàn màn hình ↗</a>
-        </div>
-      </article>
-    <% }) %>
-  </div>
+  <%
+    const coreBooks = books.filter(b => b.group === 'core');
+    const specializedBooks = books.filter(b => b.group !== 'core');
+  %>
+
+  <% if (coreBooks.length > 0) { %>
+    <div class="tuhoc-section-title">
+      <h2>Bộ 3 Đại Giáo Trình Bệnh Học Da Liễu Nền Tảng (Bolognia · Rook · Fitzpatrick)</h2>
+      <span><%= coreBooks.length %> đại giáo trình · 537 chương · Lặp lại ngắt quãng</span>
+    </div>
+    <div class="tuhoc-grid">
+      <% coreBooks.forEach(book => { %>
+        <article class="tuhoc-card" style="border-top: 4px solid <%= book.accent %>;">
+          <span class="tuhoc-badge" style="background: <%= book.accent %>;"><%= book.badge %></span>
+          <h2><%= book.shortTitle %></h2>
+          <div class="tuhoc-subtitle"><%= book.subtitle %></div>
+          <div class="tuhoc-stats"><%= book.stats %></div>
+          <p class="tuhoc-desc"><%= book.description %></p>
+          <ul class="tuhoc-list">
+            <% book.highlights.forEach(h => { %>
+              <li><%= h %></li>
+            <% }) %>
+          </ul>
+          <div class="tuhoc-actions">
+            <a href="/tu-hoc/<%= book.slug %>" class="tuhoc-btn-primary" style="background: <%= book.accent %>;">Vào học ngay →</a>
+            <a href="<%= book.appUrl %>" target="_blank" rel="noopener" class="tuhoc-btn-secondary">Toàn màn hình ↗</a>
+          </div>
+        </article>
+      <% }) %>
+    </div>
+  <% } %>
+
+  <% if (specializedBooks.length > 0) { %>
+    <div class="tuhoc-section-title">
+      <h2>Giáo Trình Chuyên Đề Sâu &amp; Thực Hành Ca Lâm Sàng</h2>
+      <span><%= specializedBooks.length %> chuyên đề · Slide · Spot Test OSCE · Tự luận Rubric</span>
+    </div>
+    <div class="tuhoc-grid">
+      <% specializedBooks.forEach(book => { %>
+        <article class="tuhoc-card" style="border-top: 4px solid <%= book.accent %>;">
+          <span class="tuhoc-badge" style="background: <%= book.accent %>;"><%= book.badge %></span>
+          <h2><%= book.shortTitle %></h2>
+          <div class="tuhoc-subtitle"><%= book.subtitle %></div>
+          <div class="tuhoc-stats"><%= book.stats %></div>
+          <p class="tuhoc-desc"><%= book.description %></p>
+          <ul class="tuhoc-list">
+            <% book.highlights.forEach(h => { %>
+              <li><%= h %></li>
+            <% }) %>
+          </ul>
+          <div class="tuhoc-actions">
+            <a href="/tu-hoc/<%= book.slug %>" class="tuhoc-btn-primary" style="background: <%= book.accent %>;">Vào học ngay →</a>
+            <a href="<%= book.appUrl %>" target="_blank" rel="noopener" class="tuhoc-btn-secondary">Toàn màn hình ↗</a>
+          </div>
+        </article>
+      <% }) %>
+    </div>
+  <% } %>
 
   <div class="tuhoc-footer-note">
     <div>💡 <strong>Mẹo sử dụng:</strong> Trên điện thoại hoặc iPad, bạn có thể bấm <em>Toàn màn hình ↗</em> để có không gian đọc sách, xem ảnh lâm sàng và làm bài thi thử rộng rãi nhất.</div>

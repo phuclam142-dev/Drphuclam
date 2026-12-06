@@ -310,6 +310,49 @@ async function run() {
     assert(r.text.includes('<meta name="google-site-verification" content="test-gsc-token-123">'), 'GSC token should be extracted and rendered');
     assert(r.text.includes('https://www.facebook.com/bsngovanphuclam'), 'Facebook Fanpage URL should render in sidebar/schema');
 
+    // 12. Dermatology self-study hub & 3 foundation textbook apps (Bolognia, Rook, Fitzpatrick)
+    r = await req(readerJar, '/tu-hoc');
+    assert.strictEqual(r.status, 200);
+    for (const expected of ['Học Bolognia', 'Học Rook', 'Học Fitzpatrick', 'Bệnh Lý Móng', 'Tóc &amp; Da Đầu', 'Nhiễm Trùng Da', 'Dermatology Diaries']) {
+      assert(r.text.includes(expected), `/tu-hoc should list ${expected}`);
+    }
+
+    for (const slugItem of ['bolognia', 'rook', 'fitzpatrick']) {
+      r = await req(readerJar, `/tu-hoc/${slugItem}`);
+      assert.strictEqual(r.status, 200, `/tu-hoc/${slugItem} returned ${r.status}`);
+      assert(r.text.includes(`/apps/tu-hoc/${slugItem}/index.html`), `/tu-hoc/${slugItem} should embed its app iframe`);
+    }
+
+    for (const staticPath of [
+      '/apps/tu-hoc/bolognia/index.html',
+      '/apps/tu-hoc/bolognia/data/index.json',
+      '/apps/tu-hoc/bolognia/lessons/c001.json',
+      '/apps/tu-hoc/bolognia/imgp/c001.json',
+      '/apps/tu-hoc/rook/index.html',
+      '/apps/tu-hoc/rook/data/index.json',
+      '/apps/tu-hoc/rook/lessons/c001.json',
+      '/apps/tu-hoc/rook/figs/c001.json',
+      '/apps/tu-hoc/rook/text/c001.txt',
+      '/apps/tu-hoc/fitzpatrick/index.html',
+      '/apps/tu-hoc/fitzpatrick/data/lessons.json'
+    ]) {
+      r = await req(readerJar, staticPath);
+      assert.strictEqual(r.status, 200, `Static asset ${staticPath} returned ${r.status}`);
+      if (staticPath.endsWith('/index.html')) {
+        assert(!r.text.includes('window.__FRAME_PREAMBLE'), `${staticPath} must not contain __FRAME_PREAMBLE`);
+        assert(!r.text.includes('chưa đăng nhập Claude'), `${staticPath} must not show Claude login warning`);
+      }
+      if (staticPath.endsWith('.json')) {
+        JSON.parse(r.text);
+      }
+    }
+
+    r = await req(readerJar, '/sitemap.xml');
+    assert.strictEqual(r.status, 200);
+    for (const slugItem of ['bolognia', 'rook', 'fitzpatrick']) {
+      assert(r.text.includes(`/tu-hoc/${slugItem}`), `sitemap.xml should include /tu-hoc/${slugItem}`);
+    }
+
     console.log('ALL_TESTS_PASSED');
   } catch (err) {
     console.error('TEST_FAILED:', err);

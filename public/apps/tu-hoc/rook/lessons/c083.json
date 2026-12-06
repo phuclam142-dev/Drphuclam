@@ -1,0 +1,356 @@
+{
+ "ch": 83,
+ "section": 7,
+ "title_vi": "Các bệnh lý thần kinh ảnh hưởng đến da",
+ "title_en": "Neurological Conditions Affecting the Skin",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Trình bày giải phẫu, sinh lý phân bố thần kinh cảm giác - tự chủ ở da, cơ chế viêm thần kinh (SP, CGRP, PAR-2, TRPV1) và các thăm dò sinh lý thần kinh - sinh thiết da (PGP 9.5)",
+  "Phân biệt và xử trí các hội chứng chèn ép thần kinh da thường gặp (ngứa cánh tay quay, ngứa dị cảm vùng lưng, đau dị cảm đùi, đau dây thần kinh thẹn)",
+  "Nhận biết đặc điểm lâm sàng, tiêu chuẩn chẩn đoán và hướng điều trị bệnh thần kinh ngoại biên, bệnh thần kinh sợi nhỏ (SFN), hội chứng nóng rát bàn chân - chân không yên (RLS), các HSAN và MiTES",
+  "Đánh giá, phân tầng nguy cơ, phân loại (Wagner, SINBAD) và áp dụng nguyên tắc điều trị đa chuyên khoa cho loét thần kinh",
+  "Nhận diện biểu hiện ngoài da của bệnh rỗng tủy sống, tật nứt gai sống thể ẩn, tổn thương tủy sống, hội chứng đau vùng phức hợp (CRPS), hội chứng Horner và tăng tiết mồ hôi do vị giác"
+ ],
+ "read": [
+  {
+   "t": "Tổng quan về các rối loạn thần kinh - da di truyền (Genetic neurocutaneous disorders)"
+  },
+  {
+   "t": "Sự phân bố thần kinh da và hệ thần kinh tự chủ (Cutaneous innervation & Autonomic nervous system)"
+  },
+  {
+   "t": "Thăm dò sinh lý thần kinh và sinh thiết da trong chẩn đoán bệnh thần kinh (Neurophysiological testing & Skin biopsy)"
+  },
+  {
+   "t": "Ngứa và dị cảm do nguyên nhân thần kinh (Neuropathic pruritus and dysaesthesia)"
+  },
+  {
+   "t": "Các hội chứng chèn ép thần kinh (Nerve entrapment syndromes)"
+  },
+  {
+   "t": "Bệnh thần kinh ngoại biên và bệnh thần kinh sợi nhỏ (Peripheral neuropathy & Small fibre neuropathy)"
+  },
+  {
+   "t": "Các hội chứng nóng rát bàn chân và chân không yên (Burning feet and restless leg syndromes)"
+  },
+  {
+   "t": "Các bệnh thần kinh cảm giác - tự chủ di truyền (HSANs) và hội chứng MiTES"
+  },
+  {
+   "t": "Loét thần kinh, bệnh rỗng tủy sống và tật nứt gai sống (Neuropathic ulcer, Syringomyelia & Spinal dysraphism)"
+  },
+  {
+   "t": "Bệnh da sau tổn thương tủy sống, tổn thương giao cảm, CRPS, hội chứng Horner và tăng tiết mồ hôi do vị giác"
+  }
+ ],
+ "points": [
+  {
+   "q": "Cơ chế viêm thần kinh da và vai trò của PAR-2, CGRP, chất P (SP)?",
+   "a": "Tryptase từ dưỡng bào phân cắt thụ thể PAR-2 trên đầu tận cùng cảm giác, kích thích giải phóng CGRP và SP/NKA. CGRP gây giãn tiểu động mạch và sung huyết qua thụ thể CGRP-1; SP gây thoát mạch huyết tương ở tiểu tĩnh mạch sau mao mạch qua NKA-1 và kích thích dưỡng bào mất hạt (vòng phản hồi dương tính). NEP và ACE giúp chấm dứt tác dụng neuropeptide."
+  },
+  {
+   "q": "Kỹ thuật sinh thiết da chẩn đoán bệnh thần kinh sợi nhỏ và dấu ấn hóa mô miễn dịch chính?",
+   "a": "Sinh thiết bấm 3 mm, ngâm ngay vào chất cố định periodate-lysine-paraformaldehyde (PLP) không quá 24 giờ và vận chuyển ngay. Để khảo sát bệnh thần kinh phụ thuộc chiều dài, so sánh mẫu gần (20 cm dưới gai chậu) và mẫu xa (10 cm trên mắt cá ngoài). Dấu ấn toàn sợi trục phổ biến nhất là anti-PGP 9.5; đo mật độ sợi thần kinh trong thượng bì là tiêu chuẩn vàng chẩn đoán SFN."
+  },
+  {
+   "q": "Ý nghĩa đáp ứng giao cảm da (SSR) và phản ứng ba bước Lewis?",
+   "a": "SSR đánh giá chức năng vận mồ hôi qua kích thích điện và đo điện trở galvanic trên da không lông (ly tâm theo sợi cholinergic giao cảm; mất đáp ứng trong suy tự chủ). Phản ứng ba bước Lewis có sự tham gia của histamin (H1/H2) và neuropeptide SP, NKA, CGRP (phản xạ sợi trục/giãn mạch ngược dòng), không xảy ra ở da mất phân bố thần kinh mạn tính hoặc cạn kiệt neuropeptide do capsaicin."
+  },
+  {
+   "q": "Ngứa cánh tay quay (brachioradial pruritus): lâm sàng, dấu hiệu gợi ý và xử trí?",
+   "a": "Ngứa, bỏng rát vùng mu ngoài gần cẳng tay (không tổn thương da nguyên phát), hay gặp ở phụ nữ da sáng tiếp xúc UV tích lũy, nặng vào mùa hè; chèn ép rễ cổ C5–C8 thuận lợi và UV làm nặng (dị cảm ngứa/alloknesis). Áp đá lạnh làm dịu triệu chứng ('dấu hiệu túi đá'). Kháng histamin uống ít hiệu quả; bắt đầu bằng chống tia UV, bôi capsaicin/corticosteroid/gây tê, vật lý trị liệu cổ nếu có chèn ép rễ."
+  },
+  {
+   "q": "Ngứa dị cảm vùng lưng (notalgia paraesthetica) và biến đổi da thứ phát?",
+   "a": "Ngứa khu trú một bên vùng giữa–trên lưng, phía trong bờ xương bả vai, chủ yếu ở phụ nữ lớn tuổi, liên quan chèn ép nhánh sau các dây thần kinh gai sống T2–T6. Chà xát kéo dài gây dày da lichen hóa, tăng sắc tố sau viêm hoặc lắng đọng amyloid thứ phát. Điều trị gồm vật lý trị liệu, gabapentin (thành công nhất trong thuốc uống), UVB dải hẹp hoặc laser excimer 308 nm."
+  },
+  {
+   "q": "Đau dị cảm đùi (meralgia paraesthetica): thần kinh tổn thương, thăm khám và điều trị?",
+   "a": "Do chèn ép dây thần kinh bì đùi ngoài dưới dây chằng bẹn (béo phì, thai kỳ, đái tháo đường, thắt lưng chật, phẫu thuật vùng bẹn/chậu). Gây đau, tê bì vùng trước–ngoài đùi; khám thấy giảm cảm giác vùng trên ngoài đùi, dấu hiệu Tinel dương tính ở ngoài dây chằng bẹn, nghiệm pháp ép khung chậu làm giảm tạm thời triệu chứng, nâng thẳng chân âm tính. Điều trị: giảm áp vùng bẹn, giảm cân, bôi capsaicin/lignocaine, gabapentin, tiêm quanh dây thần kinh."
+  },
+  {
+   "q": "Đau dây thần kinh chậu bẹn, chậu hạ vị, sinh dục đùi và đau dây thần kinh thẹn (tiêu chuẩn Nantes)?",
+   "a": "Đau/dị cảm vùng sinh dục–bẹn nặng lên khi kéo căng thần kinh, ho/hắt hơi, nghiệm pháp Valsalva (chậu bẹn: điểm đau 2,5 cm vào trong và dưới gai chậu trước trên; sinh dục đùi: ưỡn thắt lưng gây đau). Đau dây thần kinh thẹn (S2–S4) chẩn đoán lâm sàng theo 5 tiêu chuẩn Nantes: đau vùng thẹn, tăng khi ngồi, không làm thức giấc, không mất cảm giác khi khám, hết đau khi phong bế dây thần kinh thẹn; điện cơ thường quy không khuyến cáo."
+  },
+  {
+   "q": "Phân biệt bệnh đa dây thần kinh sợi lớn và bệnh thần kinh sợi nhỏ (SFN), chỉ định chuyển tuyến thần kinh?",
+   "a": "Bệnh đa dây thần kinh sợi lớn (~8% người >55 tuổi) gây mất cảm giác đối xứng kiểu 'đi găng và đi tất', giảm/mất phản xạ gân xương, rối loạn cảm giác rung/vị thế khớp; đo dẫn truyền thần kinh và điện cơ đồ là công cụ ban đầu. SFN gây dị cảm đau đớn, tiêu chuẩn vàng là sinh thiết da đo mật độ sợi thần kinh trong thượng bì. Chuyển tuyến thần kinh khi khởi phát cấp, bất đối xứng, yếu cơ chiếm ưu thế hoặc viêm đa dây thần kinh không đối xứng."
+  },
+  {
+   "q": "Hội chứng chân không yên (RLS) và hội chứng nóng rát bàn chân (BFS): chẩn đoán và điều trị?",
+   "a": "RLS (bệnh Willis–Ekbom) gồm 4 tiêu chuẩn thiết yếu: thôi thúc cử động chân kèm khó chịu, nặng khi nghỉ ngơi, giảm khi cử động, nặng vào buổi tối/ban đêm (và không do bệnh lý khác). Liên quan rối loạn dopaminergic CNS và thiếu sắt (tới 30%). Điều trị bước 1: vệ sinh giấc ngủ, tắm nước ấm, bổ sung sắt, gabapentin/pregabalin; bước 2: levodopa, chủ vận dopamine (nguy cơ hiện tượng gia tăng triệu chứng); bước 3: opioid, benzodiazepine."
+  },
+  {
+   "q": "Bệnh thần kinh cảm giác - tự chủ di truyền (HSAN) và hội chứng MiTES?",
+   "a": "HSAN kết hợp rối loạn cảm giác đau–nhiệt và rối loạn tự chủ (trào ngược, hạ huyết áp tư thế, rối loạn tiết mồ hôi), 5 týp nguyên bản (I: Thévenard; II: Riley–Day; III: rối loạn tự chủ gia đình; IV kèm vô mồ hôi; V mất đau). MiTES gặp từ năm đầu đời với hành vi cào gãi giữa mặt gây vết thương sâu mạn tính và sẹo, do đột biến polyalanine gen PRDM12 (cùng gen liên kết HSAN8) nhưng ít hoặc không mất cảm giác đau toàn thân."
+  },
+  {
+   "q": "Loét thần kinh: phân biệt thiếu máu cục bộ, phân loại Wagner/SINBAD và chẩn đoán viêm tủy xương?",
+   "a": "Loét thần kinh hay gặp nhất ở đái tháo đường týp II, vị trí chịu lực (gót, chỏm xương bàn chân), không đau, viền dày sừng, đáy hồng dạng đột lỗ; chi thần kinh ấm, mạch rõ (ngược chi thiếu máu cục bộ lạnh, mất mạch, loét bờ bàn chân). Đánh giá theo phân loại Wagner (0–5) và SINBAD (6 điểm, IWGDF khuyến cáo). Khám cảm giác bảo vệ bằng monofilament 10 g; que thăm dò sờ thấy xương đáy vết loét là yếu tố dự báo tuyệt vời cho viêm tủy xương."
+  },
+  {
+   "q": "Nguyên tắc chăm sóc và giảm tải áp lực trong điều trị loét thần kinh?",
+   "a": "Tiếp cận đa chuyên khoa giảm tỷ lệ đoạn chi tới 70%. Cắt lọc sắc bén mô hoại tử thường xuyên là tiêu chuẩn vàng; băng gạc duy trì ẩm, thấm dịch; đo ABPI (<0,9 gợi ý bệnh động mạch ngoại biên). Loại bỏ áp lực, vết chai, nhiễm trùng quan trọng hơn thuốc bôi hỗ trợ: bó bột tiếp xúc hoàn toàn (như bốt Aircast Walker®) rất hiệu quả nhưng chống chỉ định khi loét nhiễm trùng hoặc thiếu máu cục bộ đáng kể; dụng cụ cố định không tháo rời hiệu quả hơn loại tháo rời."
+  },
+  {
+   "q": "Bệnh rỗng tủy sống (syringomyelia) và tật nứt gai sống thể ẩn (spina bifida occulta)?",
+   "a": "Rỗng tủy sống (hay kèm dị tật Chiari týp 1) gây mất cảm giác phân ly (mất đau–nhiệt sớm ở chi trên, bảo tồn cảm giác cột sau), biểu hiện đầu tiên là bỏng và đứt rách không đau ở bàn tay/cẳng tay, kèm rối loạn tiết mồ hôi (60%), hội chứng Morvan; chẩn đoán tốt nhất bằng MRI não sau–tủy sống trên. Tật nứt gai sống thể ẩn có dấu hiệu da đường giữa thắt lưng–cùng (nguy cơ cao: ≥2 tổn thương, u mỡ dưới da, xoang bì, 'đuôi thần nông'/rậm lông khu trú); dễ nhạy cảm latex."
+  },
+  {
+   "q": "Hội chứng đau vùng phức hợp (CRPS): phân týp, tiêu chuẩn Budapest và 4 trụ cột quản lý?",
+   "a": "CRPS týp I không tổn thương dây thần kinh lớn; týp II (đau bỏng buốt) có tổn thương dây thần kinh ngoại biên, thường khởi phát trong 1 tháng sau chấn thương nhẹ hoặc bất động chi (~50%). Tiêu chuẩn Budapest: đau liên tục không tương xứng; ≥1 triệu chứng trong 3/4 nhóm và ≥1 dấu hiệu trong ≥2/4 nhóm (cảm giác, vận mạch, tiết mồ hôi/phù nề, vận động/dinh dưỡng). Quản lý dựa trên 4 trụ cột bình đẳng: giáo dục, giảm đau, phục hồi chức năng thể chất và can thiệp tâm lý."
+  },
+  {
+   "q": "Hội chứng Horner, bệnh da do tổn thương tủy sống và tăng tiết mồ hôi do vị giác (hội chứng Frey)?",
+   "a": "Hội chứng Horner (gián đoạn đường giao cảm 3 nơ-ron) gồm sụp mi, co đồng tử, vô mồ hôi nửa mặt (hội chứng Raeder: vô mồ hôi chỉ phần trong trán); xác nhận bằng nhỏ mắt hydroxyamphetamine. Tổn thương tủy sống tại/trên T6 gây rối loạn phản xạ tự chủ; bệnh lý thần kinh trung ương (đột quỵ, Parkinson, sa sút trí tuệ) có thể khu trú pemphigoid bọng nước do mở rộng epitope BP180/BP230. Hội chứng Frey xảy ra 3–24 tháng sau phẫu thuật tuyến mang tai do sợi phó giao cảm mọc lại nhầm vào dây giao cảm; điều trị bằng botulinum toxin hoặc glycopyrronium bromide 0,5% bôi."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong cơ chế viêm thần kinh tại da, khi tryptase từ dưỡng bào hoạt hóa thụ thể PAR-2 trên các đầu tận cùng thần kinh cảm giác, cặp chất trung gian - tác dụng nào sau đây mô tả đúng nhất phản ứng mạch máu xảy ra sau đó?",
+   "o": [
+    "Chất P gắn thụ thể CGRP-1 gây co tiểu động mạch; CGRP gắn thụ thể NKA-1 gây thoát mạch huyết tương",
+    "PACAP ức chế dưỡng bào mất hạt; norepinephrine gắn thụ thể PAR-2 gây giãn tiểu tĩnh mạch sau mao mạch",
+    "CGRP gắn thụ thể CGRP-1 gây giãn tiểu động mạch; chất P gắn thụ thể NKA-1 gây thoát mạch huyết tương",
+    "Neurokinin A phân cắt thụ thể TRPV1 gây co mạch; endopeptidase trung tính kích thích dưỡng bào mất hạt"
+   ],
+   "a": 2,
+   "e": "Tryptase hoạt hóa PAR-2 kích thích giải phóng CGRP, SP và NKA: CGRP tương tác thụ thể CGRP-1 gây giãn tiểu động mạch và sung huyết, trong khi SP tương tác thụ thể NKA-1 trên tế bào nội mô tiểu tĩnh mạch sau mao mạch gây thoát mạch huyết tương.",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "Tryptase được giải phóng từ các dưỡng bào bị mất hạt sẽ phân cắt PAR-2 ở các đầu tận cùng thần kinh cảm giác. Điều này dẫn đến sự hoạt hóa của nó và kích thích giải phóng CGRP và các neurokinin SP và NKA từ các đầu tận cùng thần kinh cảm giác. CGRP tương tác với các thụ thể CGRP-1 để gây giãn tiểu động mạch và sung huyết, trong khi SP tương tác với các thụ thể NKA-1 trên các tế bào nội mô của tiểu tĩnh mạch sau mao mạch để gây thoát mạch huyết tương."
+  },
+  {
+   "q": "Nữ 54 tuổi đau rát đối xứng hai bàn chân nghi bệnh thần kinh sợi nhỏ phụ thuộc chiều dài. Bác sĩ da liễu dự kiến sinh thiết da gửi trung tâm bệnh học thần kinh. Quy trình lấy và cố định mẫu nào sau đây là phù hợp nhất?",
+   "o": [
+    "Sinh thiết bấm 3 mm ở các vị trí chuẩn, ngâm ngay trong periodate-lysine-paraformaldehyde không quá 24 giờ",
+    "Sinh thiết cạo thượng bì ở mu bàn chân, cố định ngay trong dung dịch formalin đệm trung tính 10% trong 48 giờ",
+    "Sinh thiết bấm 3 mm tại một điểm ở gan bàn chân, ngâm ngay vào dung dịch glutaraldehyde đệm trong 72 giờ",
+    "Sinh thiết rạch sâu tới mô mỡ dưới da, bảo quản trong môi trường vận chuyển Michel ở nhiệt độ phòng nhiều tuần"
+   ],
+   "a": 0,
+   "e": "Để khảo sát bệnh thần kinh ngoại biên bằng sinh thiết da, khuyến cáo sinh thiết bấm 3 mm, ngâm ngay vào chất cố định periodate-lysine-paraformaldehyde (PLP) không quá 24 giờ và vận chuyển ngay đến phòng xét nghiệm chuyên khoa.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Khuyến cáo nên sinh thiết bấm 3 mm (3 mm punch biopsy). Mẫu bệnh phẩm cần được ngâm ngay lập tức vào chất cố định periodate-lysine-paraformaldehyde, chất này có thể được nhận trước từ phòng xét nghiệm chuyên khoa. Mẫu không nên lưu lại trong chất cố định quá 24 giờ"
+  },
+  {
+   "q": "Khi làm nghiệm pháp vạch cơ học mạnh trên vùng da cẳng tay của bệnh nhân bị mất phân bố thần kinh cảm giác mạn tính hoặc đã bôi capsaicin kéo dài, hiện tượng nào giải thích đúng nhất sự thay đổi của phản ứng ba bước Lewis?",
+   "o": [
+    "Phản xạ sợi trục tăng mạnh do tăng nhạy cảm thụ thể H1 và giải phóng quá mức acetylcholine từ tuyến eccrine",
+    "Giãn mạch ngược dòng vẫn diễn ra bình thường vì đáp ứng này phụ thuộc hoàn toàn vào các sợi adrenergic co mạch",
+    "Đáp ứng giao cảm da tăng biên độ bù trừ, làm tăng tiết mồ hôi khu trú và hình thành quầng đỏ lan rộng",
+    "Phản xạ sợi trục (giãn mạch ngược dòng) không xảy ra do mất phân bố thần kinh hoặc cạn kiệt neuropeptide"
+   ],
+   "a": 3,
+   "e": "Phản xạ sợi trục (giãn mạch ngược dòng) trong phản ứng ba bước Lewis cần các sợi cảm giác nguyên vẹn và neuropeptide (SP, NKA, CGRP), nên không xảy ra ở vùng da mất phân bố thần kinh mạn tính hoặc bị capsaicin làm cạn kiệt neuropeptide.",
+   "kp": 2,
+   "lvl": "hieu",
+   "ev": "Phản xạ sợi trục, được gọi là \"giãn mạch ngược dòng\" (antidromic vasodilation), không xảy ra ở vùng da bị mất phân bố thần kinh mạn tính, hoặc ở vùng da mà các neuropeptide đã bị làm cạn kiệt bởi capsaicin."
+  },
+  {
+   "q": "Phụ nữ 56 tuổi, tuýp da sáng, làm vườn nhiều năm, khám vì ngứa và châm chích dữ dội vùng mặt ngoài gần cẳng tay hai bên, nặng vào mùa hè, không tổn thương da nguyên phát. Chườm túi đá lạnh làm dịu ngứa nhanh chóng. Bước điều trị ban đầu phù hợp nhất là:",
+   "o": [
+    "Kê đơn thuốc kháng histamin đường uống liều cao đơn độc và hướng dẫn tránh chườm lạnh lên cẳng tay",
+    "Bắt đầu bằng biện pháp chống tia UV, có thể phối hợp bôi tại chỗ capsaicin, corticosteroid hoặc thuốc gây tê",
+    "Chỉ định ngay quang trị liệu UVB dải hẹp liều tăng dần lên vùng mặt ngoài cẳng tay hai bên",
+    "Sinh thiết da tìm lắng đọng amyloid và khởi trị ngay thuốc giảm đau nhóm opioid đường uống"
+   ],
+   "a": 1,
+   "e": "Bệnh cảnh điển hình của ngứa cánh tay quay (dấu hiệu túi đá dương tính, nặng mùa hè, tiếp xúc UV tích lũy). Thuốc kháng histamin uống hiếm khi hiệu quả; điều trị nên bắt đầu bằng chống tia UV, có thể phối hợp bôi tại chỗ capsaicin, corticosteroid, thuốc gây tê.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Thuốc kháng histamin đường uống hiếm khi làm giảm ngứa [8]. Điều trị nên bắt đầu bằng biện pháp chống tia UV. Bôi tại chỗ capsaicin, corticosteroid, thuốc gây tê và thuốc kháng histamin có thể hữu ích."
+  },
+  {
+   "q": "Phụ nữ 65 tuổi khám vì ngứa dai dẳng nhiều tháng ở một vùng khu trú phía trong bờ xương bả vai trái. Khám thấy mảng tăng sắc tố nâu kèm dày da lichen hóa do gãi; sinh thiết ghi nhận lắng đọng chất thoái hóa tinh bột thứ phát. Cơ chế giải phẫu thần kinh nào giải thích phù hợp nhất?",
+   "o": [
+    "Chèn ép dây thần kinh bì đùi ngoài khi dây thần kinh đi dưới dây chằng bẹn",
+    "Tổn thương các rễ thần kinh cổ C5 đến C8 do tiếp xúc tia UV tích lũy lâu năm",
+    "Chèn ép các nhánh sau của các dây thần kinh gai sống bắt nguồn từ T2 đến T6",
+    "Hình thành nang rỗng trong tủy cổ gây mất cảm giác phân ly ở hai chi trên"
+   ],
+   "a": 2,
+   "e": "Đây là ngứa dị cảm vùng lưng (notalgia paraesthetica), chủ yếu gặp ở phụ nữ lớn tuổi, gây lichen hóa, tăng sắc tố hoặc lắng đọng amyloid thứ phát do chà xát, phát sinh từ chèn ép nhánh sau các dây thần kinh gai sống T2–T6.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Bệnh được cho là phát sinh từ sự chèn ép dây thần kinh của các nhánh sau của các dây thần kinh gai sống bắt nguồn từ T2 đến T6 và chủ yếu ảnh hưởng đến phụ nữ lớn tuổi [9]. Việc chà xát và cào gãi có thể dẫn đến các biến đổi da thứ phát như dày da lichen hóa, tăng sắc tố sau viêm hoặc lắng đọng chất thoái hóa tinh bột (amyloid)."
+  },
+  {
+   "q": "Nam 48 tuổi béo phì, hay thắt lưng quần chật, khám vì đau và tê bì vùng trước–ngoài đùi phải. Khám có mất cảm giác châm kim ở phần trên mặt ngoài đùi, dấu hiệu Tinel dương tính phía ngoài dây chằng bẹn, nghiệm pháp nâng thẳng chân âm tính. Nghiệm pháp nào sau đây hỗ trợ định hướng chẩn đoán?",
+   "o": [
+    "Nghiệm pháp ép khung chậu làm giảm tạm thời triệu chứng nhờ giải phóng áp lực lên dây thần kinh",
+    "Nghiệm pháp Valsalva làm biến mất cơn đau ngay lập tức khi gập cột sống thắt lưng quá mức",
+    "Ấn vào điểm 2,5 cm vào trong và xuống dưới gai chậu trước trên gây đau lan xuống bìu",
+    "Thử nghiệm tinh bột - iod Minor cho thấy tăng tiết mồ hôi khu trú ở mặt trước ngoài đùi"
+   ],
+   "a": 0,
+   "e": "Bệnh nhân mắc đau dị cảm đùi (meralgia paraesthetica) do chèn ép dây thần kinh bì đùi ngoài dưới dây chằng bẹn. Nghiệm pháp ép khung chậu giúp giải phóng áp lực lên dây thần kinh bì ngoài và làm giảm tạm thời triệu chứng, là chỉ dấu hướng tới chẩn đoán.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Nghiệm pháp ép khung chậu bằng cách giải phóng áp lực lên dây thần kinh bì ngoài có thể làm giảm tạm thời các triệu chứng và có thể được sử dụng như một chỉ dấu hướng tới chẩn đoán."
+  },
+  {
+   "q": "Nữ 42 tuổi sau phẫu thuật vùng chậu xuất hiện đau rát vùng âm hộ, tầng sinh môn và hậu môn. Đau tăng khi ngồi lâu nhưng không làm bệnh nhân thức giấc ban đêm; khám không ghi nhận mất cảm giác thực thể. Theo tiêu chuẩn Nantes, thăm dò nào giúp xác nhận chẩn đoán đau dây thần kinh thẹn?",
+   "o": [
+    "Đo điện cơ - tốc độ dẫn truyền thần kinh thường quy vùng tầng sinh môn",
+    "Sinh thiết bấm 3 mm da môi lớn để định lượng sợi trục PGP 9.5 trong biểu bì",
+    "Chụp cộng hưởng từ (MRI) khung chậu và cột sống thắt lưng - cùng",
+    "Đánh giá đáp ứng hết đau sau khi thực hiện phong bế dây thần kinh thẹn"
+   ],
+   "a": 3,
+   "e": "Theo tiêu chuẩn Nantes, đau dây thần kinh thẹn được chẩn đoán lâm sàng với 5 tiêu chuẩn, trong đó tiêu chuẩn thứ 5 là hết đau khi phong bế dây thần kinh thẹn (có thể thực hiện dưới hướng dẫn siêu âm, màn huỳnh quang hoặc CT); điện cơ thường quy không được khuyến cáo.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Đáp ứng với phong bế thần kinh dưới hướng dẫn của siêu âm, màn huỳnh quang tăng sáng hoặc chụp cắt lớp vi tính (CT) có thể xác nhận chẩn đoán."
+  },
+  {
+   "q": "Nam 62 tuổi bị đau bỏng rát đối xứng hai bàn chân kèm dị cảm đau khi chạm nhẹ. Đo dẫn truyền thần kinh và điện cơ đồ bình thường, sức cơ bình thường và phản xạ gân gót còn. Xét nghiệm nào là tiêu chuẩn vàng để xác định chẩn đoán bệnh thần kinh sợi nhỏ ở bệnh nhân này?",
+   "o": [
+    "Định lượng đáp ứng giao cảm da (SSR) tại lòng bàn tay và bàn chân hai bên",
+    "Sinh thiết da đánh giá mật độ sợi thần kinh trong thượng bì",
+    "Chụp cộng hưởng từ cột sống thắt lưng cùng có tiêm thuốc đối quang từ",
+    "Sinh thiết dây thần kinh hiển đánh giá thoái hóa các sợi có myelin lớn"
+   ],
+   "a": 1,
+   "e": "Đo dẫn truyền thần kinh và điện cơ đồ bình thường ở bệnh thần kinh sợi nhỏ (SFN) vì chỉ khảo sát được các sợi có myelin lớn. Sinh thiết da đánh giá mật độ sợi thần kinh trong thượng bì là xét nghiệm chẩn đoán tiêu chuẩn vàng cho SFN.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Sinh thiết da với đánh giá mật độ sợi thần kinh trong thượng bì (intraepidermal nerve fibre density) là xét nghiệm chẩn đoán tiêu chuẩn vàng."
+  },
+  {
+   "q": "Nữ 38 tuổi nhiều tháng nay cứ đến tối khi nằm nghỉ lại xuất hiện cảm giác khó chịu sâu ở hai cẳng chân kèm thôi thúc không cưỡng lại được phải cử động chân; đi lại giúp đỡ triệu chứng tạm thời, làm mất ngủ mạn tính. Bên cạnh loại trừ bệnh thần kinh ngoại biên, xét nghiệm máu quan trọng nhất cần làm là:",
+   "o": [
+    "Định lượng kháng thể kháng thụ thể FGFR3 và kênh natri cổng điện thế",
+    "Đo nồng độ α-fetoprotein huyết thanh và định lượng acid methylmalonic",
+    "Đánh giá dự trữ sắt gồm nồng độ ferritin và độ bão hòa transferrin",
+    "Điện di miễn dịch protein huyết thanh và định lượng hoạt độ α-galactosidase"
+   ],
+   "a": 2,
+   "e": "Bệnh nhân có đầy đủ triệu chứng đặc trưng của hội chứng chân không yên (RLS). Tới 30% bệnh nhân RLS có thiếu sắt và bổ sung sắt là lựa chọn bước một khi thiếu dự trữ sắt; khuyến cáo kiểm tra dự trữ sắt gồm ferritin và độ bão hòa transferrin.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Loại trừ bệnh thần kinh ngoại biên. Dự trữ sắt, bao gồm ferritin và độ bão hòa transferrin."
+  },
+  {
+   "q": "Bé trai 18 tháng tuổi khám vì các vết trợt, loét sâu đóng vảy ở nhiều giai đoạn lành thương và sẹo teo tăng sắc tố đối xứng ở trán, mũi, vùng quanh mũi và quanh miệng do thói quen tự cào gãi từ năm đầu đời. Trẻ không có vết thương biến dạng chi, môi hay lưỡi và không mất cảm giác đau toàn thân. Bất thường di truyền đặc trưng nhất liên quan đến hội chứng này là:",
+   "o": [
+    "Đột biến gen SPTLC1 gây bệnh thần kinh cảm giác di truyền týp IA",
+    "Đột biến mở rộng đoạn polyalanine gen PRDM12 gây hội chứng MiTES",
+    "Liên kết đột biến vùng nhiễm sắc thể 12q gây chân không yên gia đình",
+    "Đột biến gen SCN9A (Nav1.7) gây hội chứng đỏ đau đầu chi di truyền"
+   ],
+   "a": 1,
+   "e": "Bệnh cảnh điển hình cho hội chứng trợt da vùng giữa mặt ở trẻ mới biết đi (MiTES). MiTES liên quan đến đột biến mở rộng polyalanine đồng hợp tử hoặc dị hợp tử kép ở gen PRDM12 (cùng gen liên kết HSAN8 nhưng MiTES ít hoặc không mất cảm giác đau toàn thân).",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Đột biến mở rộng gây bệnh đồng hợp tử hoặc dị hợp tử kép của đoạn polyalanine gen PRDM12 đã được tìm thấy, một gen cũng liên kết với bệnh thần kinh cảm giác và tự chủ di truyền týp VIII (HSAN8) [3]."
+  },
+  {
+   "q": "Nam 64 tuổi đái tháo đường týp 2 khám vì vết loét không đau dưới chỏm xương bàn chân I, xung quanh có lớp dày sừng dày. Bàn chân ấm, mạch mu chân rõ, mất cảm giác với sợi monofilament 10 g. Khi dùng que thăm dò vô khuẩn kiểm tra đáy vết loét, đầu que chạm trực tiếp vào xương cứng. Nhận định nào sau đây là chính xác nhất?",
+   "o": [
+    "Vết loét thuộc độ 1 theo phân loại Wagner nên không cần thăm dò hình ảnh xương",
+    "Loét do thiếu máu cục bộ nguyên phát, cần ưu tiên băng gạc giữ khô hoàn toàn",
+    "Nếu bệnh nhân không sốt và bạch cầu bình thường thì có thể loại trừ nhiễm trùng sâu",
+    "Sờ thấy xương ở đáy vết loét khi thăm dò là yếu tố dự báo tuyệt vời cho viêm tủy xương"
+   ],
+   "a": 3,
+   "e": "Sờ thấy xương ở đáy vết loét khi dùng que thăm dò là yếu tố dự báo tuyệt vời cho viêm tủy xương. Ở bệnh nhân đái tháo đường, nhiễm trùng sâu có thể hiện diện dù không sốt hay tăng bạch cầu; vết loét sâu liên quan xương/khớp thuộc độ 3 Wagner.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Sờ thấy xương ở đáy vết loét khi dùng que thăm dò vết thương là một yếu tố dự báo tuyệt vời cho viêm tủy xương [15]"
+  },
+  {
+   "q": "Nam 60 tuổi đái tháo đường có vết loét thần kinh sạch, không nhiễm trùng dưới chỏm xương bàn chân III, mạch mu chân và chày sau đập rõ (ABPI = 1,05). Sau cắt lọc sắc bén và băng ẩm, biện pháp giảm tải áp lực nào giúp đạt hiệu quả lành thương cao nhất?",
+   "o": [
+    "Bó bột tiếp xúc hoàn toàn cố định không thể tháo rời",
+    "Dụng cụ giảm tải bàn chân có thể tháo rời để bệnh nhân tự tháo khi nghỉ ngơi",
+    "Giày dép thông thường lót đệm xốp kết hợp bôi yếu tố tăng trưởng becaplermin đơn độc",
+    "Băng ẩm thông thường kèm liệu pháp oxy cao áp đơn thuần không cần cố định bàn chân"
+   ],
+   "a": 0,
+   "e": "Bó bột tiếp xúc hoàn toàn rất hữu ích để làm lành loét dưới chỏm xương bàn chân (và dụng cụ cố định không tháo rời hiệu quả hơn loại tháo rời nhờ tăng tuân thủ), chỉ chống chỉ định khi loét nhiễm trùng hoặc thiếu máu cục bộ đáng kể (bệnh nhân này sạch và ABPI = 1,05).",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Bó bột tiếp xúc hoàn toàn (chẳng hạn như bốt bọt xốp Aircast Walker®; Hình 83.10) rất hữu ích để làm lành vết loét trên các chỏm xương bàn chân, nhưng đòi hỏi kỹ thuật áp dụng của chuyên gia và chống chỉ định với các vết loét bị nhiễm trùng hoặc nơi có thiếu máu cục bộ đáng kể [33]. Một loại bốt biến đổi gồm các lớp bọt xốp dính có thể giúp loại bỏ hoàn toàn các điểm tì đè [34]. Bốt thạch cao Paris (với đế cong hình thuyền) được áp dụng trong nhiều tuần hoặc nhiều tháng rất phổ biến ở một số trung tâm [35]. Các dụng cụ giảm tải cố định không thể tháo rời giúp vết loét lành tốt hơn so với các dụng cụ có thể tháo rời, có lẽ là do tăng sự tuân thủ của bệnh nhân [36]."
+  },
+  {
+   "q": "Nam 28 tuổi khám vì nhiều vết bỏng phồng rộp và vết cắt không đau ở các ngón tay hai bên xuất hiện khi nấu ăn nhiều tháng qua. Khám thấy mất cảm giác đau và nhiệt độ ở hai chi trên nhưng cảm giác xúc giác, rung âm thoa và vị thế khớp bình thường. Phương pháp chẩn đoán tốt nhất là:",
+   "o": [
+    "Siêu âm Doppler mạch máu chi trên và đo chỉ số huyết áp cổ chân - cánh tay",
+    "Chụp X-quang hai bàn tay đánh giá tình trạng tiêu xương đốt ngón xa",
+    "Chụp cộng hưởng từ (MRI) vùng não sau và phần trên tủy sống",
+    "Đo tốc độ dẫn truyền thần kinh giữa - trụ và đáp ứng giao cảm da"
+   ],
+   "a": 2,
+   "e": "Bệnh nhân có mất cảm giác phân ly (mất đau–nhiệt sớm ở chi trên, còn cảm giác cột sau) và dễ bỏng/đứt rách không đau ở tay – biểu hiện kinh điển của bệnh rỗng tủy sống. Chụp MRI não sau và phần trên tủy sống là phương pháp tốt nhất để mô tả nang rỗng tủy.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Chụp MRI vùng não sau và phần trên tủy sống là phương pháp tốt nhất để mô tả ranh giới của nang rỗng tủy [3,4,5,6,7,8]."
+  },
+  {
+   "q": "Theo tiêu chuẩn chẩn đoán lâm sàng Budapest cho hội chứng đau vùng phức hợp (CRPS), ngoài đau liên tục không tương xứng với sự kiện kích hoạt và không có chẩn đoán nào khác giải thích tốt hơn, bệnh nhân phải đáp ứng điều kiện tối thiểu nào trong 4 nhóm (cảm giác, vận mạch, tiết mồ hôi/phù nề, vận động/dinh dưỡng)?",
+   "o": [
+    "Ít nhất 1 triệu chứng trong 2 nhóm và ít nhất 1 dấu hiệu trong 1 nhóm",
+    "Ít nhất 1 triệu chứng trong 3 nhóm và ít nhất 1 dấu hiệu trong 2 nhóm",
+    "Ít nhất 2 triệu chứng trong cả 4 nhóm và ít nhất 1 dấu hiệu trong 3 nhóm",
+    "Ít nhất 1 triệu chứng trong 1 nhóm và ít nhất 1 dấu hiệu trong cả 4 nhóm"
+   ],
+   "a": 1,
+   "e": "Tiêu chuẩn Budapest đòi hỏi bệnh nhân báo cáo ít nhất 1 triệu chứng trong 3/4 nhóm và biểu hiện ít nhất 1 dấu hiệu tại thời điểm đánh giá trong 2 hoặc nhiều hơn 4 nhóm (cảm giác, vận mạch, tiết mồ hôi/phù nề, vận động/dinh dưỡng).",
+   "kp": 13,
+   "lvl": "nho",
+   "ev": "2. Phải báo cáo ít nhất một triệu chứng trong ba trong bốn nhóm sau:\n- Cảm giác: báo cáo về tăng cảm giác (hyperaesthesia) và/hoặc dị cảm đau (allodynia).\n- Vận mạch: báo cáo về bất đối xứng nhiệt độ và/hoặc biến đổi màu da và/hoặc bất đối xứng màu da.\n- Tiết mồ hôi/phù nề: báo cáo về phù nề và/hoặc biến đổi tiết mồ hôi và/hoặc bất đối xứng tiết mồ hôi.\n- Vận động/dinh dưỡng: báo cáo về giảm tầm vận động và/hoặc rối loạn chức năng vận động (yếu cơ, run, loạn trương lực cơ) và/hoặc các biến đổi dinh dưỡng (lông tóc, móng, da).\n3. Phải biểu hiện ít nhất một dấu hiệu tại thời điểm đánh giá trong hai hoặc nhiều hơn các nhóm sau:"
+  },
+  {
+   "q": "Cơ chế sinh lý bệnh nào giải thích hiện tượng đổ mồ hôi và đỏ bừng một bên má ngay sau khi ăn thức ăn cay nóng ở bệnh nhân mắc hội chứng Frey sau phẫu thuật tuyến mang tai?",
+   "o": [
+    "Rò nước bọt trực tiếp qua da từ nhu mô tuyến mang tai bị tổn thương khi ăn thức ăn cay nóng",
+    "Phản xạ sợi trục qua trung gian neuropeptide (SP, CGRP) từ các nhánh dây thần kinh sinh ba ở niêm mạc miệng",
+    "Thoái hóa hoàn toàn các sợi cholinergic sau hạch giao cảm vùng cổ gây tăng bù trừ",
+    "Các sợi phó giao cảm mọc lại nhầm vào các dây thần kinh giao cảm chi phối tuyến mồ hôi"
+   ],
+   "a": 3,
+   "e": "Trong hội chứng Frey (tổn thương dây thần kinh tai–thái dương sau phẫu thuật tuyến mang tai), tổn thương sợi phó giao cảm tiền hạch và giao cảm sau hạch lân cận dẫn đến các sợi phó giao cảm mọc lại vào các dây thần kinh giao cảm, kiểm soát trực tiếp tuyến mồ hôi và gây đỏ bừng/đổ mồ hôi khi ăn.",
+   "kp": 14,
+   "lvl": "nho",
+   "ev": "Tổn thương các sợi phó giao cảm tiền hạch và các sợi giao cảm sau hạch lân cận có thể dẫn đến việc các sợi phó giao cảm mọc lại vào các dây thần kinh giao cảm, do đó kiểm soát trực tiếp chức năng tuyến mồ hôi."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c083_02",
+   "img": "c083_02",
+   "kind": "giaiphaubenh",
+   "q": "Hình ảnh cho thấy các sợi thần kinh chứa chất P tận cùng trong các tiểu thể Meissner của da. Tiểu thể Meissner xuất hiện với mật độ cao nhất ở vị trí nào và đảm nhiệm chức năng cảm giác gì?",
+   "o": [
+    "Vùng thân mình và mặt lưng bàn tay; dẫn truyền cảm giác nhiệt lạnh",
+    "Vùng da đầu và quanh nang lông; điều hòa phản xạ co cơ dựng lông",
+    "Lòng bàn tay và lòng bàn chân; cảm nhận cơ học và xúc giác",
+    "Niêm mạc miệng và bờ môi; nhận biết kích thích hóa học gây đau"
+   ],
+   "a": 2,
+   "e": "Tiểu thể Meissner có mật độ cao nhất ở lòng bàn tay và lòng bàn chân, được chi phối bởi một hoặc nhiều đầu tận cùng thần kinh cảm giác, hoạt động như thụ thể cảm nhận cơ học và dẫn truyền cảm giác xúc giác.",
+   "cap": "Hình 83-2: Các sợi thần kinh chứa chất P tận cùng trong các tiểu thể Meissner của da (Figure 83.2 Substance P fibres ending in Meissner corpuscles of skin).",
+   "ev": "Tiểu thể Meissner cũng xuất hiện với mật độ cao nhất ở lòng bàn tay và lòng bàn chân; được chi phối bởi một hoặc nhiều đầu tận cùng thần kinh cảm giác, chúng cũng hoạt động như các thụ thể cảm nhận cơ học, và ngoài ra còn dẫn truyền cảm giác xúc giác."
+  },
+  {
+   "id": "c083_03",
+   "img": "c083_03",
+   "kind": "giaiphaubenh",
+   "q": "Ảnh hóa mô miễn dịch cho thấy các sợi phản ứng miễn dịch với peptide đường ruột hoạt mạch (VIP) bao quanh các tế bào chế tiết của tuyến mồ hôi eccrine. Chất dẫn truyền thần kinh chính nào đóng vai trò chủ đạo cùng VIP trong sản xuất mồ hôi và cơ chế hiệp đồng của VIP là gì?",
+   "o": [
+    "Catecholamine; kích thích co tế bào cơ biểu mô qua thụ thể alpha-adrenergic",
+    "Acetylcholine; khuếch đại hiệp đồng sự tích lũy cAMP do acetylcholine gây ra",
+    "Norepinephrine; ức chế dòng ion canxi đi vào tế bào chế tiết tuyến eccrine",
+    "Histamin; hoạt hóa thụ thể PAR-2 gây thoát mạch huyết tương quanh tuyến"
+   ],
+   "a": 1,
+   "e": "VIP cùng định vị với acetylcholine trong các sợi cholinergic hậu hạch chi phối tuyến mồ hôi eccrine và khuếch đại hiệp đồng sự tích lũy cAMP do acetylcholine gây ra – chất truyền tin thứ hai quan trọng nhất trong sản xuất mồ hôi.",
+   "cap": "Hình 83-3: Các sợi phản ứng miễn dịch với peptide đường ruột hoạt mạch bao quanh các tế bào chế tiết của tuyến mồ hôi eccrine (Figure 83.3 Vasoactive intestinal peptide immunoreactive fibres surround secretory cells of eccrine sweat glands).",
+   "ev": "Các neuropeptide chế tiết, chủ yếu là VIP và ANP, cùng với norepinephrine, không hiệu quả bằng acetylcholine trong việc sản xuất mồ hôi, và có lẽ khuếch đại hiệp đồng sự tích lũy adenosine 3′,5′-cyclic monophosphate (cAMP) do acetylcholine gây ra, vốn là chất truyền tin thứ hai quan trọng nhất trong quá trình sản xuất mồ hôi."
+  }
+ ]
+}

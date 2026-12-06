@@ -1,0 +1,317 @@
+{
+ "ch": 49,
+ "section": 4,
+ "title_vi": "Các bệnh da tăng bạch cầu trung tính",
+ "title_en": "Neutrophilic Dermatoses",
+ "src": "Rook 8th ed (2010)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Trình bày đặc điểm chung, cách phân loại các bệnh da tăng bạch cầu trung tính và phân biệt với viêm mạch nguyên phát",
+  "Chẩn đoán, phân biệt các thể lâm sàng của viêm da mủ hoại thư (PG) và lựa chọn điều trị phù hợp theo bệnh nền",
+  "Áp dụng tiêu chuẩn chẩn đoán hội chứng Sweet (kinh điển, liên quan ác tính, do thuốc) và bệnh da tăng bạch cầu trung tính mu bàn tay",
+  "Nhận diện đặc điểm lâm sàng, mô bệnh học (viêm mô mỡ vách, u hạt tỏa tia Miescher), tìm nguyên nhân và xử trí ban đỏ nút",
+  "Phân biệt các thể đặc biệt và chồng lấp như BADAS, biểu hiện ngoài da, pyoderma vegetans, viêm tuyến mồ hôi ngoại tiết tăng bạch cầu trung tính và viêm sụn tái phát"
+ ],
+ "read": [
+  {
+   "t": "Đại cương và phân loại các bệnh da tăng bạch cầu trung tính (Introduction and Classification)"
+  },
+  {
+   "t": "Viêm da mủ hoại thư: Bệnh sinh, mô bệnh học và các thể lâm sàng (Pyoderma Gangrenosum: Pathogenesis, Histopathology & Variants)"
+  },
+  {
+   "t": "Viêm da mủ hoại thư: Chẩn đoán phân biệt và điều trị (Pyoderma Gangrenosum: Diagnosis & Treatment)"
+  },
+  {
+   "t": "Hội chứng Sweet và bệnh da tăng bạch cầu trung tính mu bàn tay (Sweet's Syndrome & Neutrophilic Dermatosis of the Dorsal Hands)"
+  },
+  {
+   "t": "Biểu hiện ngoài da của các bệnh da tăng bạch cầu trung tính (Extracutaneous Neutrophilic Dermatoses)"
+  },
+  {
+   "t": "Ban đỏ nút: Nguyên nhân, mô bệnh học và điều trị (Erythema Nodosum)"
+  },
+  {
+   "t": "Hội chứng viêm da–viêm khớp liên quan ruột và các bệnh da mủ tăng bạch cầu trung tính (BADAS & Pustular Neutrophilic Dermatoses)"
+  },
+  {
+   "t": "Các thể chồng lấp: Hội chứng Sweet dưới da, viêm sụn tái phát, RND và viêm tuyến mồ hôi ngoại tiết tăng bạch cầu trung tính (Subcutaneous Sweet's, Relapsing Polychondritis, RND & NEH)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Đặc điểm chung và nguyên tắc phân loại các bệnh da tăng bạch cầu trung tính là gì?",
+   "a": "Nhóm bệnh có 4 nét chung: (1) mô bệnh học ưu thế phản ứng mạch máu tăng bạch cầu trung tính thường chưa đạt mức viêm mạch thực thụ; (2) tỷ lệ lớn có nguyên nhân phản ứng hoặc bệnh hệ thống đi kèm (huyết học, tiêu hóa, thuốc); (3) nhiều thể có thể đồng mắc hoặc xuất hiện nối tiếp ở cùng bệnh nhân; (4) quá trình tăng bạch cầu trung tính có thể gây bệnh lý nội tạng. Các viêm mạch thực sự và phản ứng mạch máu thứ phát sau tắc nghẽn vi mạch nguyên phát được xếp riêng."
+  },
+  {
+   "q": "Bệnh sinh và các bệnh nền chính liên quan đến viêm da mủ hoại thư (PG)?",
+   "a": "Khoảng 50–70% bệnh nhân PG có bệnh hệ thống đi kèm, chia khá đều giữa bệnh ruột viêm (IBD ~15–20%), viêm khớp và bệnh lý huyết học (lơxêmi dòng tủy, loạn sinh tủy, bệnh gammopathy đơn dòng thường gặp IgA). Hiện tượng pathergy gặp ở tới 50% ca chung (25% thể kinh điển). Cytokine hóa hướng động IL-8 (CXCL8) tăng cao rõ rệt. Hút thuốc lá bảo vệ đại tràng trong viêm loét đại tràng nhưng lại thúc đẩy PG/ban đỏ nút; PG có thể khởi phát tới 10 năm sau cắt toàn bộ đại trực tràng. Hội chứng PAPA (viêm khớp sinh mủ, PG, trứng cá) di truyền trội do đột biến PSTPIP1 (CD2BP1) tương tác với pyrin."
+  },
+  {
+   "q": "Tiêu chuẩn chẩn đoán và lưu ý sinh thiết, mô bệnh học của PG?",
+   "a": "Tiêu chuẩn chính (cần cả 2): (1) loét hoại tử đau tiến triển nhanh (>1 cm/ngày) với bờ tím không đều, đào hầm (thường khởi đầu từ sẩn, mụn mủ hoặc bọng nước) và đau vượt quá kích thước ổ loét; (2) loại trừ các nguyên nhân gây loét khác. Tiêu chuẩn phụ (cần ≥2/4): tiền sử pathergy hoặc sẹo rỗ hình sàng; có bệnh nền liên quan; mô bệnh học phù hợp (loại trừ nhiễm trùng); đáp ứng nhanh corticoid uống (giảm ≥50% với 1–2 mg/kg/ngày). Nên sinh thiết ở BỜ tổn thương; luôn nhuộm và nuôi cấy mô tìm nấm, mycobacteria và vi khuẩn, nhất là khi có u hạt mà không mắc IBD."
+  },
+  {
+   "q": "Các thể lâm sàng và vị trí đặc biệt của PG cần lưu ý gì?",
+   "a": "Thể kinh điển/loét: thường gặp nhất, 70% ở chân, lành để lại sẹo rỗ hình sàng (cribriform). Thể mụn mủ: hay xuất hiện khi IBD bùng phát, mặt duỗi chi. Thể bọng nước: bọng nước xuất huyết nông ở tay, gắn chặt rối loạn tăng sinh tủy và lành để lại sẹo. Thể nông tăng sinh (superficial granulomatous pyoderma): hay gặp ở thân mình hoặc vú, đáy không mủ, thiếu bờ tím đào hầm, tiến triển chậm, ít đau và thường không kèm bệnh hệ thống. PG quanh lỗ mở thông (~15%): gần như luôn liên quan IBD (cần đánh giá lại bệnh Crohn ở bệnh nhân viêm loét đại tràng). Thể đầu–cổ ('malignant pyoderma'): cần xét nghiệm C-ANCA và theo dõi phổi–thận để phân biệt với u hạt Wegener."
+  },
+  {
+   "q": "Bản chất của viêm miệng sùi (pyostomatitis vegetans) và cảnh báo chẩn đoán nhầm PG?",
+   "a": "Viêm miệng sùi biểu hiện dày niêm mạc miệng kèm nhiều mụn mủ và vết loét hình 'đường ốc sên' (snail track), gắn rất chặt với viêm loét đại tràng hoạt động; tuy nhiên tổn thương sớm/nông ưu thế bạch cầu ái toan và kèm tăng bạch cầu ái toan máu nên được xem là phát ban liên quan IBD hơn là một thể PG thực thụ. Khi loét nghi PG không đáp ứng với một đợt điều trị thử corticoid có thời hạn (hoặc nặng thêm), bắt buộc xem xét lại chẩn đoán để loại trừ tắc mạch, bệnh tĩnh mạch, viêm mạch, u ác tính, loét do hydroxycarbamide hoặc tổn thương giả tạo."
+  },
+  {
+   "q": "Nguyên tắc điều trị viêm da mủ hoại thư (PG) theo mức độ bệnh?",
+   "a": "Tổn thương sớm/nhẹ khu trú: đắp ẩm, băng giữ ẩm, corticoid bôi mạnh hoặc tiêm nội tổn thương, tacrolimus bôi. Thể vừa–nặng hoặc kháng điều trị tại chỗ: prednisolone uống (hoặc corticoid truyền tĩnh mạch dạng xung); thuốc tiết kiệm corticoid gồm dapsone, ciclosporin (tác dụng nhanh), mycophenolate mofetil. Infliximab là thuốc duy nhất có thử nghiệm đối chứng ngẫu nhiên mù đôi và rất hiệu quả khi kèm IBD hoặc viêm khớp hoạt động (cũng như adalimumab, etanercept; chống chỉ định nếu có nhiễm trùng hoặc ác tính). CHỐNG CHỈ ĐỊNH cắt lọc phẫu thuật tích cực vì kích hoạt pathergy; ghép da chỉ tiến hành khi đã kiểm soát pathergy bằng ức chế miễn dịch."
+  },
+  {
+   "q": "Phân nhóm nguyên nhân và đặc điểm bệnh sinh chính của hội chứng Sweet?",
+   "a": "Hội chứng Sweet (bệnh da tăng bạch cầu trung tính cấp có sốt / Gomm–Button) chia 3 nhóm: (1) kinh điển/vô căn (nữ 30–50 tuổi, liên quan nhiễm khuẩn hô hấp trên do liên cầu, nhiễm khuẩn tiêu hóa do Yersinia/Salmonella, IBD, thai kỳ); (2) liên quan ác tính (20–25%, nam nữ ngang nhau, chủ yếu AML và ~15% u đặc vùng tiết niệu–sinh dục, vú, tiêu hóa; thường có thể thiếu sốt và hay gặp tổn thương miệng hơn); (3) do thuốc (thường gặp nhất là G-CSF gồm cả pegfilgrastim có t1/2 33 giờ thải qua thụ thể bạch cầu trung tính, all-trans-retinoic acid, minocycline, TMP-SMX, carbamazepine, thuốc tránh thai). Cơ chế liên quan cytokine Th1 (IL-2, IFN-γ), tăng G-CSF làm giảm chết theo chương trình của bạch cầu trung tính, và có thể xảy ra ngay cả khi giảm bạch cầu hạt hoặc bệnh u hạt mạn tính."
+  },
+  {
+   "q": "Tiêu chuẩn chẩn đoán và hình ảnh mô bệnh học đặc trưng của hội chứng Sweet?",
+   "a": "Mô bệnh học: thâm nhiễm dày đặc ưu thế bạch cầu trung tính ở trung bì nông kèm phù nhú bì mạnh (gây hình ảnh giả mụn nước trên lâm sàng) và vỡ nhân (karyorrhexis); không phải viêm mạch nguyên phát dù tới 74% mẫu có thể thấy tổn thương mạch thứ phát. Ở thể 'dạng mô bào' (histiocytoid), tế bào thực chất là bạch cầu hạt trung tính chưa trưởng thành dạng nguyên tủy bào (MPO dương tính mạnh, FISH bcr/abl âm tính). Chẩn đoán cần 2 tiêu chuẩn chính (khởi phát cấp tổn thương da điển hình + mô bệnh học phù hợp) và ≥2/4 tiêu chuẩn phụ (sốt >38°C/mệt mỏi; liên quan ác tính/viêm/thai kỳ/nhiễm trùng; đáp ứng nhanh corticoid toàn thân hoặc KI; 3/4 bất thường xét nghiệm: máu lắng >20 mm, BC >8000, TT >70%, CRP dương). Thể do thuốc cần thêm liên hệ thời gian dùng và ngừng thuốc."
+  },
+  {
+   "q": "Điều trị hội chứng Sweet và đặc điểm của bệnh da tăng bạch cầu trung tính mu bàn tay (NDDH)?",
+   "a": "Hội chứng Sweet đáp ứng chuẩn với prednisone uống 4–6 tuần (kèm corticoid bôi/tiêm nội tổn thương cho sang thương khu trú); kali iodid (KI) và colchicine đường uống cho đáp ứng nhanh và là lựa chọn hàng đầu hợp lý ở bệnh nhẹ hơn, ngoài ra có dapsone, indometacin, clofazimine, ciclosporin. NDDH (trước gọi viêm mạch mủ mu bàn tay) nằm giữa hội chứng Sweet và PG không điển hình, gần nửa số ca có tổn thương Sweet ở vị trí khác, có thể lành để lại sẹo lưới và mang mối liên quan MẠNH HƠN với bệnh ác tính huyết học (loạn sinh tủy, lơxêmi, đa hồng cầu) so với Sweet thông thường."
+  },
+  {
+   "q": "Các biểu hiện ngoài da quan trọng của bệnh da tăng bạch cầu trung tính?",
+   "a": "Tổn thương phổi (thâm nhiễm, khối vô khuẩn, viêm tiểu phế quản tắc nghẽn tổ chức hóa) có ~50% liên quan ác tính huyết học và tỷ lệ tử vong ~25%, bắt buộc loại trừ nhiễm nấm/vi khuẩn. Neuro-Sweet's (chủ yếu viêm màng não–não) có số lượng bạch cầu trung tính dịch não tủy tương quan nồng độ IL-8, đáp ứng nhanh corticoid và phân biệt với neuro-Behçet nhờ HLA-Cw1 (và HLA-B54 ở người Nhật) thay vì HLA-B51. Áp xe vô khuẩn đa ổ (lách, hạch ổ bụng, gan, phổi) liên quan chặt chẽ với IBD. Viêm cơ trong hội chứng Sweet đặc biệt gắn với điều trị ATRA ở bệnh nhân lơxêmi tiền tủy bào cấp."
+  },
+  {
+   "q": "Dịch tễ, nguyên nhân và mô bệnh học của ban đỏ nút (erythema nodosum)?",
+   "a": "Tỷ lệ mắc 1–5/100.000/năm, ~80% gặp ở nữ giới 15–40 tuổi. Nguyên nhân: vô căn chiếm ~1/3 (25–50%); ở trẻ em hàng đầu là nhiễm khuẩn (liên cầu, Yersinia, lao); ở người lớn gồm nhiễm liên cầu tan máu β nhóm A (10–30%), sarcoidosis (10–35%, liên quan alen TNF AII), thuốc (5–15%: thuốc tránh thai uống, sulfonamid, penicillin, SSRI, imatinib, vaccin viêm gan B, quá mẫn azathioprine), IBD (2–3%), thai kỳ (2%). Mô bệnh học kinh điển là viêm mô mỡ VÁCH (septal panniculitis) không viêm mạch kèm u hạt tỏa tia Miescher (cụm đại thực bào quanh mạch nhỏ hoặc khe hở); tổn thương cũ có xơ hóa vách và tế bào bọt."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, thăm dò loại trừ và điều trị ban đỏ nút?",
+   "a": "Biểu hiện đột ngột các nốt đỏ nóng, ấn đau, đối xứng ở mặt trước cẳng chân, đầu gối, mắt cá (1–5 cm), sau vài ngày dẹt xuống và đổi màu tím bầm sang vàng xanh như vết bầm cũ ('erythema contusiformis'). Tổn thương kéo dài 3–6 tuần (thể mạn/di cư kéo dài nhiều tháng ở mặt ngoài cẳng chân) và KHÔNG BAO GIỜ loét, teo hay để lại sẹo. Ca không điển hình cần sinh thiết elip sâu. Tầm soát nguyên nhân bằng khai thác thuốc, X-quang ngực, test tuberculin và hiệu giá ASO để loại trừ sarcoidosis, lao, liên cầu. Điều trị chủ yếu nâng đỡ, NSAID, kali iodid 360–900 mg/ngày (giải phóng heparin từ dưỡng bào), dapsone, colchicine, hydroxychloroquine (thể mạn); tránh corticoid toàn thân và kháng TNF khi chưa loại trừ lao."
+  },
+  {
+   "q": "Hội chứng viêm da–viêm khớp liên quan ruột (BADAS) được chẩn đoán và điều trị như thế nào?",
+   "a": "BADAS gây các đợt mụn mủ 0,5–1,5 cm trên nền ban xuất huyết ở cánh tay và thân trên kèm sốt, viêm đa khớp không hủy khớp, viêm thượng củng mạc. Cơ chế do phức hợp miễn dịch hình thành với kháng nguyên peptidoglycan của hệ vi khuẩn ruột ở bệnh nhân có quai mù hoặc ứ trệ dịch ruột (sau phẫu thuật nối tắt hỗng–hồi tràng, Billroth II/Roux-en-Y, túi hồi–hậu môn, IBD, túi thừa, co thắt tâm vị). Cần thăm dò đường tiêu hóa (chụp đối quang/nội soi) và tổng phân tích nước tiểu tìm tiểu máu hoặc protein niệu (viêm cầu thận phức hợp miễn dịch, giúp phân biệt với Sweet kinh điển) và phân biệt với Behçet. Điều trị gồm sửa giải phẫu quai ruột nếu được hoặc kháng sinh toàn thân (tetracycline, metronidazole, ciprofloxacin, erythromycin)."
+  },
+  {
+   "q": "Phân biệt pyoderma vegetans và các bệnh da mủ dễ nhầm lẫn với PG?",
+   "a": "Pyoderma vegetans (blastomycosis-like pyoderma) tạo mảng sùi có mụn mủ, tăng sản giả biểu mô và vi áp xe bạch cầu trung tính, thậm chí xuất hiện tại chỗ tiêm giống pathergy; gợi ý chẩn đoán nhờ tăng IgE và tăng bạch cầu ái toan (50–90%), thực chất là đáp ứng bất thường với vi khuẩn (không phải nấm) nên điều trị ưu tiên KHÁNG SINH thay vì corticoid hay thuốc ức chế bạch cầu trung tính. Viêm da mủ trợt cẳng chân gặp ở người >65 tuổi trên nền da teo và thiếu kẽm. Bệnh mụn mủ vô khuẩn liên quan bệnh tự miễn (APAD) gặp chủ yếu ở SLE, phân bố mặt/da đầu/nếp gấp, DIF có dải lupus, đáp ứng corticoid, dapsone hoặc kẽm uống."
+  },
+  {
+   "q": "Đặc điểm cốt lõi của Sweet dưới da, viêm sụn tái phát, RND và viêm tuyến mồ hôi ngoại tiết tăng bạch cầu trung tính (NEH)?",
+   "a": "Hội chứng Sweet dưới da / viêm mô mỡ tăng bạch cầu trung tính ảnh hưởng nguyên phát mô mỡ không viêm mạch, gắn mạnh với hội chứng loạn sinh tủy. Viêm sụn tái phát liên quan kháng thể kháng collagen type II (viêm sụn tai chừa dái tai, mũi yên ngựa, đường thở), 10–25% gắn MDS (thường nam giới lớn tuổi kèm tổn thương da như Sweet, EN, viêm mạch). Bệnh da tăng bạch cầu trung tính dạng thấp (RND) gặp ở viêm khớp dạng thấp hoạt động nặng, mô học ít phù trung bì hơn Sweet và lẫn tương bào, lympho, ái toan. NEH ~90% xảy ra ở bệnh nhân AML đang hóa trị tấn công (cytarabine, anthracycline) trong giai đoạn giảm bạch cầu trung tính (~2 tuần sau khởi trị), thâm nhiễm bạch cầu trung tính và hoại tử quanh cuộn tuyến ngoại tiết, tự thoái lui sau 2–3 tuần."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đặc điểm mô bệnh học và phân loại cốt lõi nào giúp nhận diện nhóm các bệnh da tăng bạch cầu trung tính kinh điển (như hội chứng Sweet và viêm da mủ hoại thư) so với viêm mạch hệ thống thực thụ?",
+   "o": [
+    "Thâm nhiễm lympho bào quanh mạch kèm tắc nghẽn vi mạch nguyên phát",
+    "Phản ứng mạch máu tăng bạch cầu trung tính thường chưa tới mức viêm mạch",
+    "Viêm mạch hủy bạch cầu kèm lắng đọng IgA dạng hạt ở đỉnh các nhú bì",
+    "Viêm mạch hoại tử thành mạch xuyên suốt kèm u hạt tế bào khổng lồ"
+   ],
+   "a": 1,
+   "e": "Các bệnh da tăng bạch cầu trung tính có đặc điểm chung là mô bệnh học ưu thế bởi phản ứng mạch máu tăng bạch cầu trung tính nhưng thường chưa đạt mức viêm mạch thực thụ; viêm mạch thực sự và tắc nghẽn vi mạch nguyên phát được xếp tách biệt.",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "the histological features are dominated by a neutrophilic vascular reaction that typically (although variably) falls short of vasculitis"
+  },
+  {
+   "q": "Nam 19 tuổi có tiền sử viêm khớp sinh mủ vô khuẩn tái phát từ nhỏ, trứng cá nang nặng và xuất hiện vết loét hoại tử tiến triển nhanh với bờ tím đào hầm ở cẳng chân. Đột biến gen nào là nguyên nhân gây ra hội chứng tự viêm di truyền trội này?",
+   "o": [
+    "Đột biến gen NOD2 làm rối loạn nhận diện vi khuẩn đường ruột",
+    "Đột biến gen MEFV gây thiếu hụt trực tiếp sản xuất interleukin-10",
+    "Đột biến gen PSTPIP1 (CD2BP1) ảnh hưởng tương tác với protein pyrin",
+    "Đột biến gen COL7A1 gây mất liên kết sợi neo collagen type VII"
+   ],
+   "a": 2,
+   "e": "Hội chứng PAPA (viêm khớp sinh mủ, viêm da mủ hoại thư và trứng cá) là bệnh tự viêm di truyền trội do đột biến gen PSTPIP1 (CD2BP1), mã hóa protein tổ chức khung xương tế bào tương tác với pyrin.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "autosomal dominant autoinflammatory syndrome of pyogenic arthritis, pyoderma gangrenosum and acne (PAPA); the relevant mutations affect CD2-binding protein 1 (CD2BP1, also known as PSTPIP1), a protein that is involved in cytoskeletal organization and that also reacts with pyrin"
+  },
+  {
+   "q": "Nam 48 tuổi có vết loét đau dữ dội, lan nhanh ở cẳng chân nghi ngờ viêm da mủ hoại thư (PG), không có tiền sử bệnh ruột viêm. Sinh thiết ở bờ vết loét thấy thâm nhiễm bạch cầu trung tính kèm phản ứng u hạt. Bước xử trí nào là cần thiết nhất trước khi khởi trị ức chế miễn dịch?",
+   "o": [
+    "Nhuộm đặc biệt và nuôi cấy mô tìm nấm, trực khuẩn kháng acid và vi khuẩn",
+    "Cắt lọc phẫu thuật rộng mô hoại tử để làm giảm tải lượng vi khuẩn tại chỗ",
+    "Khởi trị ngay infliximab truyền tĩnh mạch phối hợp corticoid liều xung",
+    "Sinh thiết lặp lại ở trung tâm đáy vết loét để tìm hoại tử fibrin mạch máu"
+   ],
+   "a": 0,
+   "e": "PG là chẩn đoán loại trừ; cần nuôi cấy và nhuộm mô sinh thiết tìm nấm, mycobacteria và các vi sinh vật khác, đặc biệt khi có u hạt mà không mắc bệnh ruột viêm. Cắt lọc rộng gây nặng thêm do pathergy và sinh thiết trung tâm dễ gây nhiễu.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "culture and staining of biopsy tissue for fungi, mycobacteria and other organisms is advisable—especially if any granulomas are present in the absence of IBD"
+  },
+  {
+   "q": "Nữ 56 tuổi có vết loét hoại tử tiến triển nhanh vùng đầu, cổ và ngực trên kèm thủng vách ngăn mũi, ban đầu được chẩn đoán là 'mủ da ác tính' (malignant pyoderma). Xét nghiệm và theo dõi nào quan trọng nhất để phân biệt biến thể này với bệnh u hạt Wegener?",
+   "o": [
+    "Đo nồng độ kháng thể kháng desmoglein 3 bằng phương pháp ELISA",
+    "Xét nghiệm kháng thể kháng bào tương bạch cầu trung tính kiểu quanh nhân (P-ANCA)",
+    "Định lượng chuỗi nhẹ tự do IgA đơn dòng trong huyết thanh và nước tiểu",
+    "Xét nghiệm C-ANCA và theo dõi sát tổn thương phổi, thận tiến triển"
+   ],
+   "a": 3,
+   "e": "Tổn thương loét vùng đầu–cổ dễ chồng lấp với u hạt Wegener (WG). Xét nghiệm C-ANCA rất đặc hiệu để phân biệt WG với PG; tuy nhiên một số bệnh nhân WG có C-ANCA âm tính nên vẫn phải theo dõi sát tổn thương phổi hoặc thận.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "The presence of C-ANCA, which is highly specific for WG, should mean that it is now easier to distinguish PG from WG. However, some patients with WG may have negative C-ANCA test results, and thus close follow-up is warranted for possible pulmonary or renal lesions that may develop in WG"
+  },
+  {
+   "q": "Nữ 42 tuổi bị loét cẳng chân được chẩn đoán viêm da mủ hoại thư và điều trị corticoid toàn thân liều cao suốt 4 tháng nhưng vết loét không đáp ứng mà còn lan rộng hơn. Thái độ xử trí phù hợp nhất của bác sĩ da liễu lúc này là gì?",
+   "o": [
+    "Tăng liều corticoid tĩnh mạch dạng xung kết hợp cắt lọc mô hoại tử",
+    "Xem xét lại chẩn đoán để loại trừ tắc mạch, viêm mạch, u hoặc tổn thương giả tạo",
+    "Phối hợp thêm ngay ciclosporin và dapsone vì đây là thể PG kháng trị kinh điển",
+    "Chuyển sang kháng sinh phổ rộng đường uống theo hướng bệnh da mủ sùi"
+   ],
+   "a": 1,
+   "e": "Điều trị thử corticoid cho trường hợp nghi PG cần giới hạn thời gian; nếu đáp ứng kém hoặc xấu đi phải xem xét các chẩn đoán khác vì nhiều trường hợp thực chất là tắc mạch, bệnh tĩnh mạch, viêm mạch, u ác tính hoặc tổn thương tự gây (giả tạo).",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "However, this should be limited in duration and other diagnoses considered if response is poor. In one study of 95 patients with ulcers resembling PG, 64 had been treated on this basis for 3–180 (median 10) months, 23 (36%) without response and eight (12%) with deterioration; final diagnoses included vascular occlusion, venous disease, vasculitis, neoplasia, various forms of tissue injury (five had factitial disease) and other inflammatory disorders"
+  },
+  {
+   "q": "Nam 34 tuổi mắc bệnh Crohn hoạt động kèm vết loét viêm da mủ hoại thư lớn, đau nhiều ở cẳng chân, không đáp ứng với chăm sóc tại chỗ và prednisolone đường uống. Lựa chọn điều trị toàn thân nào vừa có bằng chứng thử nghiệm đối chứng ngẫu nhiên cho PG, vừa kiểm soát tốt bệnh Crohn đi kèm?",
+   "o": [
+    "Ciclosporin đường uống (thuốc ức chế calcineurin tác dụng nhanh)",
+    "Methotrexate xung hằng tuần phối hợp dapsone đường uống",
+    "Infliximab truyền tĩnh mạch (kháng thể đơn dòng kháng TNF-α)",
+    "Melphalan đường uống phối hợp thalidomide"
+   ],
+   "a": 2,
+   "e": "Infliximab là thuốc duy nhất có thử nghiệm đối chứng ngẫu nhiên cho PG và là lựa chọn phù hợp nhất cho PG nặng kèm bệnh ruột viêm hoạt động (sau khi loại trừ nhiễm trùng và ác tính). Các thuốc như ciclosporin, methotrexate hay dapsone mới chỉ có bằng chứng từ loạt ca hoặc báo cáo ca.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "These reports include one randomized, controlled trial of infliximab (with benefit unrelated to underlying disease) [25]... However, these agents are expensive, and are contraindicated in the presence of malignancy or infection, but may be the most appropriate choice for severe PG with associated active IBD"
+  },
+  {
+   "q": "Nam 62 tuổi mới được chẩn đoán bạch cầu cấp dòng tủy (AML), xuất hiện cấp tính các mảng đỏ tím ấn đau, phù nề giả mụn nước ở mặt và cánh tay kèm loét niêm mạc miệng, nhưng hoàn toàn không sốt. Nhận định nào phù hợp nhất về tình huống lâm sàng này?",
+   "o": [
+    "Không sốt giúp loại trừ chẩn đoán hội chứng Sweet và hướng tới viêm mạch",
+    "Loét miệng ở hội chứng Sweet hầu như chỉ gặp trong thể kinh điển sau nhiễm liên cầu",
+    "Thể liên quan ác tính của hội chứng Sweet có tỷ lệ mắc ở nữ giới cao vượt trội",
+    "Thiếu sốt và có tổn thương miệng thường gặp hơn ở hội chứng Sweet liên quan ác tính"
+   ],
+   "a": 3,
+   "e": "Ở hội chứng Sweet liên quan bệnh ác tính (chủ yếu AML, nam nữ mắc ngang nhau), sốt có thể vắng mặt và tổn thương niêm mạc miệng gắn liền chặt chẽ hơn với rối loạn huyết học nền so với thể kinh điển. Không sốt không loại trừ hội chứng Sweet.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "fever is the most common but may be absent, especially in malignancy-associated Sweet’s syndrome [9]. Ocular manifestations are often found, most commonly conjunctivitis or episcleritis. Oral lesions are uncommon in the classical pattern but are more strongly linked with underlying haematological disorders"
+  },
+  {
+   "q": "Sinh thiết mảng đỏ đau ở bệnh nhân nghi hội chứng Sweet thấy thâm nhiễm dày đặc ở trung bì nông gồm nhiều tế bào dạng mô bào (histiocytoid) bắt màu dấu ấn mô bào–mono nhưng cũng dương tính mạnh với myeloperoxidase (MPO), không có hợp nhất gen bcr/abl qua FISH. Bản chất các tế bào này là gì?",
+   "o": [
+    "Tế bào ung thư bạch cầu xâm nhập da (leukaemia cutis) giai đoạn sớm",
+    "Bạch cầu hạt trung tính chưa trưởng thành dạng nguyên tủy bào",
+    "Tế bào Langerhans tăng sản phản ứng tại trung bì do phù nề mạnh",
+    "Đại thực bào thực bào mảnh nhân vỡ tạo u hạt tỏa tia Miescher"
+   ],
+   "a": 1,
+   "e": "Nghiên cứu đã khẳng định các tế bào 'dạng mô bào' (histiocytoid) trong hội chứng Sweet thực chất là bạch cầu hạt trung tính chưa trưởng thành dạng nguyên tủy bào (MPO dương tính mạnh), không phải thâm nhiễm tế bào ác tính của leukaemia cutis (FISH bcr/abl âm tính).",
+   "kp": 7,
+   "lvl": "hieu",
+   "ev": "It has also now been clearly documented that ‘histiocytoid’ cells in the infiltrate actually represent myeloblast-like immature neutrophil granulocytes [12]; although the histiocytoid cells in 41 patients stained positively with monocytehistiocyte markers, they also stained strongly with myeloperoxidase, and a variety of measures, including fluorescent in situ hybridization studies in 14 patients to exclude bcr/abl gene fusion, confirmed that these cells did not represent a leukaemic infiltrate."
+  },
+  {
+   "q": "Nam 67 tuổi xuất hiện cấp tính các mảng phù nề, mụn mủ và bọng nước xuất huyết đau khu trú ở mu hai bàn tay; sinh thiết có thâm nhiễm dày đặc bạch cầu trung tính kèm ít hoại tử fibrin quanh mạch. Lưu ý lâm sàng quan trọng nhất đối với thể bệnh này so với hội chứng Sweet thông thường là gì?",
+   "o": [
+    "Tầm soát kỹ rối loạn sinh tủy và bệnh ác tính huyết học vì mối liên quan mạnh hơn",
+    "Chẩn đoán chắc chắn là viêm mạch nguyên phát do có dấu hiệu tổn thương thành mạch",
+    "Tổn thương thường tự thoái lui nhanh và hiếm khi để lại sẹo ở vùng mu bàn tay",
+    "Điều trị ưu tiên kháng sinh phổ rộng và tránh dùng dapsone hay corticoid toàn thân"
+   ],
+   "a": 0,
+   "e": "Bệnh da tăng bạch cầu trung tính mu bàn tay (NDDH) gần với hội chứng Sweet về phân loại học nhưng bao gồm cả tổn thương giống PG và có mối liên quan mạnh hơn với bệnh ác tính huyết học (loạn sinh tủy, lơxêmi, đa hồng cầu) so với Sweet thông thường.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "The term neutrophilic dermatosis of the dorsal hands thus lies closest to Sweet’s syndrome nosologically, but includes lesions indistinguishable from PG, and has a stronger link with haematological malignancy than does ‘ordinary’ Sweet’s syndrome, justifying retention of this terminology."
+  },
+  {
+   "q": "Nam 46 tuổi có các mảng da đặc trưng của hội chứng Sweet kèm đau đầu dữ dội, sốt và rối loạn ý thức; dịch não tủy tăng bạch cầu trung tính tương quan nồng độ IL-8, cấy vi sinh âm tính. Yếu tố nào giúp phân biệt hội chứng thần kinh–Sweet (neuro-Sweet) với bệnh thần kinh–Behçet (neuro-Behçet)?",
+   "o": [
+    "Sự hiện diện của alen HLA-B51 và tình trạng kháng với corticoid toàn thân",
+    "Có kháng thể kháng nhân (ANA) hiệu giá cao và đáp ứng chậm với corticoid",
+    "Hiện diện HLA-Cw1 (hoặc HLA-B54 ở người Nhật) thay vì HLA-B51 và đáp ứng nhanh corticoid",
+    "Thường kèm loét miệng–sinh dục tái phát, viêm màng bồ đào và test pathergy dương tính"
+   ],
+   "a": 2,
+   "e": "Chẩn đoán phân biệt khó nhất của neuro-Sweet là neuro-Behçet; sự hiện diện của HLA-Cw1 (và HLA-B54 ở bệnh nhân Nhật Bản) thay vì HLA-B51, vắng mặt các triệu chứng Behçet khác và đáp ứng nhanh với corticoid giúp phân biệt hai bệnh.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "One of the most difficult differential diagnoses is from neuro-Behçet’s disease; the presence of HLA-Cw1 (and HLA-B54 in Japanese patients) rather than HLA-B51 is helpful, as is the absence of other features of Behçet’s disease (p. 50.56). In the cerebrospinal fluid, neutrophil counts correlate well with levels of the chemoattractant IL-8 [12]. A prompt response to corticosteroids is expected"
+  },
+  {
+   "q": "Trên mô bệnh học của một tổn thương ban đỏ nút (erythema nodosum) giai đoạn sớm, đặc điểm nào sau đây là hình ảnh kinh điển nhất?",
+   "o": [
+    "Viêm mô mỡ tiểu thùy ưu thế kèm hoại tử mỡ dạng màng và không xâm nhập vách",
+    "Viêm động mạch cỡ vừa ở hạ bì kèm hoại tử fibrin toàn bộ thành mạch",
+    "Áp xe bạch cầu trung tính khu trú quanh ống tuyến mồ hôi ngoại tiết bị hoại tử",
+    "Viêm mô mỡ vách không viêm mạch kèm các u hạt tỏa tia Miescher quanh khe nhỏ"
+   ],
+   "a": 3,
+   "e": "Hình ảnh kinh điển của ban đỏ nút là viêm mô mỡ vách (septal panniculitis) không viêm mạch kèm các u hạt tỏa tia Miescher (tập hợp đại thực bào quanh mạch nhỏ hoặc khe hở). Viêm mô mỡ tiểu thùy hoặc viêm động mạch vừa gặp ở các thể viêm mô mỡ khác.",
+   "kp": 10,
+   "lvl": "nho",
+   "ev": "The classical picture is of a septal panniculitis without vasculitis [1–4]. Early lesions of EN demonstrate septal oedema and a lymphohistiocytic infiltrate, with an admixture of neutrophils and eosinophils... Miescher’s radial granulomata, which are clusters of macrophages around small vessels or a slit-like space, are also seen in these lesions"
+  },
+  {
+   "q": "Nữ 28 tuổi xuất hiện nhiều nốt đỏ đau đối xứng hai mặt trước cẳng chân 1 tuần nay, màu chuyển dần sang tím bầm. Trước khi cân nhắc dùng corticoid toàn thân hoặc thuốc kháng TNF-α cho ban đỏ nút kéo dài nặng, thăm dò nào là bắt buộc để tránh làm nặng bệnh nền nguy hiểm?",
+   "o": [
+    "Xét nghiệm ANCA, cryoglobulin huyết thanh và sinh thiết sâu tìm viêm mạch",
+    "Chụp X-quang ngực, thử phản ứng da tuberculin loại trừ lao và đo ASO",
+    "Đo điện di đạm miễn dịch tìm chuỗi đơn dòng IgA và chụp tủy đồ",
+    "Nội soi đại tràng toàn bộ tìm bệnh Crohn dù không có triệu chứng tiêu hóa"
+   ],
+   "a": 1,
+   "e": "Corticoid toàn thân ít khi cần trong ban đỏ nút và có thể làm nặng bệnh lao tiềm ẩn, còn thuốc kháng TNF chống chỉ định khi có lao; do đó phải chụp X-quang ngực, làm test tuberculin và hiệu giá ASO để loại trừ lao, sarcoidosis và nhiễm liên cầu.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "A chest X-ray, tuberculin skin test and antistreptolysin (ASO) titre may be obtained in such instances to exclude causes such as sarcoidosis, tuberculosis or streptococcal infection... Systemic corticosteroids are infrequently required for the treatment of EN and may worsen underlying disease such as tuberculosis"
+  },
+  {
+   "q": "Nữ 49 tuổi từng phẫu thuật nối tắt hỗng–hồi tràng 3 năm trước, nay xuất hiện từng đợt mụn mủ 1 cm trên nền ban xuất huyết ở cánh tay và thân trên kèm sốt, viêm đa khớp cổ tay không hủy khớp. Bên cạnh thăm dò đường ruột, xét nghiệm nào cần làm thêm để giúp phân biệt với hội chứng Sweet kinh điển?",
+   "o": [
+    "Định lượng HLA-B51 và HLA-Cw1 trong máu ngoại vi",
+    "Định lượng kháng thể kháng collagen type II huyết thanh",
+    "Tổng phân tích nước tiểu tìm tiểu máu và protein niệu",
+    "Đo hoạt độ enzyme alpha-1-antitrypsin và định lượng kẽm"
+   ],
+   "a": 2,
+   "e": "Ở bệnh nhân hội chứng viêm da–viêm khớp liên quan ruột (BADAS), nên làm tổng phân tích nước tiểu vì khác với hội chứng Sweet kinh điển, BADAS có thể có tiểu máu hoặc protein niệu phản ánh viêm cầu thận do phức hợp miễn dịch.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "It is advisable to perform urinalysis in patients with BADAS as, unlike classical Sweet’s syndrome, there may be haematuria or proteinuria, possibly representing an immune complex-initiated glomerulonephritis"
+  },
+  {
+   "q": "Nam 54 tuổi suy dinh dưỡng xuất hiện mảng sùi loét có nhiều mụn mủ ở cẳng chân, mô bệnh học có tăng sản giả biểu mô và vi áp xe bạch cầu trung tính; xét nghiệm thấy tăng IgE và bạch cầu ái toan máu, nuôi cấy mọc tụ cầu nhưng âm tính nấm. Hướng điều trị ưu tiên cho chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Dùng kháng sinh toàn thân thay vì corticoid hay thuốc ức chế bạch cầu trung tính",
+    "Khởi trị corticoid toàn thân liều cao vì đây là thể viêm da mủ hoại thư sùi",
+    "Điều trị thuốc kháng nấm toàn thân kéo dài theo hướng bệnh nấm blastomycosis",
+    "Bổ sung kẽm đường uống đơn độc kết hợp bôi thuốc ức chế calcineurin tại chỗ"
+   ],
+   "a": 0,
+   "e": "Pyoderma vegetans (blastomycosis-like pyoderma) có tăng IgE và bạch cầu ái toan (50–90%), phát sinh do đáp ứng bất thường với vi khuẩn (không phải nấm); vì vậy điều trị chỉ định là thuốc kháng sinh thay vì corticoid hoặc thuốc kháng bạch cầu trung tính.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Various bacteria (not fungi) have been reported as a cause, and the disorder may represent an abnormal response to such organisms. Antimicrobials, rather than corticosteroids or antineutrophil therapies, are indicated if the cause is uncertain"
+  },
+  {
+   "q": "Nam 45 tuổi đang điều trị hóa chất tấn công bạch cầu cấp dòng tủy (AML) bằng cytarabine và daunorubicin; đến ngày thứ 14 trong giai đoạn giảm bạch cầu trung tính xuất hiện sốt và các mảng đỏ đau quanh mắt và thân trên. Sinh thiết thấy thâm nhiễm bạch cầu trung tính quanh cuộn tuyến mồ hôi kèm thoái hóa không bào và hoại tử biểu mô tuyến ngoại tiết, không viêm mạch. Diễn tiến và xử trí điển hình là gì?",
+   "o": [
+    "Thường tiến triển loét hoại tử sâu do pathergy và đòi hỏi cắt lọc phẫu thuật sớm",
+    "Thường phản ánh thâm nhiễm ác tính leukaemia cutis nên cần đổi phác đồ hóa trị",
+    "Cần khởi trị kháng sinh phổ rộng kéo dài phối hợp truyền khối bạch cầu hạt cấp cứu",
+    "Thường tự thoái lui sau 2–3 tuần và có thể hỗ trợ bằng corticoid hoặc NSAID"
+   ],
+   "a": 3,
+   "e": "Viêm tuyến mồ hôi ngoại tiết tăng bạch cầu trung tính (NEH) thường xuất hiện khoảng 2 tuần sau bắt đầu hóa trị AML và tự thoái lui sau 2–3 tuần; nếu cần thiết có thể điều trị hỗ trợ bằng corticoid bôi/toàn thân hoặc thuốc kháng viêm không steroid.",
+   "kp": 14,
+   "lvl": "hieu",
+   "ev": "Most chemotherapy-related cases occur about 2 weeks after starting treatment, and resolve spontaneously after 2–3 weeks... Treatment options, if required, include topical or systemic corticosteroids and non-steroidal anti-inflammatory agents"
+  }
+ ],
+ "imgq": []
+}

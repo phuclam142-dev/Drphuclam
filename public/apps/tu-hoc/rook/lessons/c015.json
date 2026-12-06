@@ -1,0 +1,319 @@
+{
+ "ch": 15,
+ "section": 2,
+ "title_vi": "Tác động tâm lý và xã hội của các bệnh mạn tính và các nguyên tắc quản lý toàn diện",
+ "title_en": "Psychological and Social Impact of Long-Term Conditions and Principles of Holistic Management",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Hiểu mối liên hệ giữa ngoại hình, hình ảnh cơ thể, lòng tự trọng, kỳ thị xã hội và đau khổ tâm lý ở bệnh nhân da liễu mạn tính",
+  "Vận dụng mô hình nhận thức của Beck, trục não–da và các nét nhân cách (lạc quan, alexithymia) để lý giải hành vi không tuân thủ và bùng phát bệnh",
+  "Nhận diện suy giảm tích lũy trong tiến trình cuộc đời (CLCI) qua các lứa tuổi và đặc thù gánh nặng tâm lý của từng bệnh da cụ thể",
+  "Áp dụng nguyên tắc chăm sóc toàn diện (thể chất, tâm lý theo bậc, xã hội, tâm linh) và sử dụng đúng công cụ sàng lọc lo âu, trầm cảm",
+  "Thực hành giao tiếp lấy bệnh nhân làm trung tâm và quy trình ra quyết định chung 3 bước tại phòng khám bận rộn"
+ ],
+ "read": [
+  {
+   "t": "Giới thiệu và tác động tâm lý – xã hội của bệnh da mạn tính (Appearance, body image, self-esteem)"
+  },
+  {
+   "t": "Mối quan hệ giữa cảm xúc, hành vi, niềm tin và mô hình nhận thức Beck"
+  },
+  {
+   "t": "Căng thẳng, trục não–da, tuân thủ điều trị và nét nhân cách (Optimism, alexithymia)"
+  },
+  {
+   "t": "Suy giảm tích lũy trong tiến trình cuộc đời qua các lứa tuổi (Cumulative life course impairment)"
+  },
+  {
+   "t": "Yếu tố tâm lý ở từng bệnh da: trứng cá, viêm da cơ địa, mày đay, viêm tuyến mồ hôi mủ"
+  },
+  {
+   "t": "Yếu tố tâm lý ở vảy nến, bạch biến, rụng tóc và ung thư da"
+  },
+  {
+   "t": "Nguyên tắc quản lý toàn diện: thể chất, tâm lý theo bậc, xã hội và tâm linh"
+  },
+  {
+   "t": "Giao tiếp hiệu quả và các kỹ năng thực hành tại phòng khám bận rộn (Bảng 15.2)"
+  },
+  {
+   "t": "Quy trình ra quyết định chung (Hình 15.1) và tài nguyên hỗ trợ bệnh nhân"
+  }
+ ],
+ "points": [
+  {
+   "q": "Hiệu ứng hào quang, hình ảnh cơ thể và đáp ứng não trước khác biệt da nhìn thấy?",
+   "a": "Hiệu ứng hào quang gán nhầm cái đẹp với tính cách tốt. Khuôn mặt có khác biệt nhìn thấy rõ kích hoạt giảm hoạt động vùng não thấu cảm/hiểu biết và tăng vùng ghê tởm. Hình ảnh cơ thể tiêu cực dẫn đến lòng tự trọng thấp, xấu hổ, né tránh và cô lập xã hội."
+  },
+  {
+   "q": "Mô hình nhận thức của Aaron T. Beck trong da liễu?",
+   "a": "Niềm tin, hành vi và cảm xúc liên hệ mật thiết với nhau. Niềm tin sai lệch về thuốc hoặc tác dụng phụ gây lo sợ và dẫn đến không tuân thủ điều trị; giáo dục và khuyến nghị điều trị có thể thay đổi các chiến lược đối phó không hiệu quả."
+  },
+  {
+   "q": "Các biểu hiện đau khổ tâm lý và cách phân biệt lo âu với căng thẳng?",
+   "a": "Đau khổ tâm lý biểu hiện qua căng thẳng, lo âu, trầm cảm (triệu chứng then chốt là anhedonia – mất khả năng cảm nhận niềm vui), tức giận và xấu hổ. Căng thẳng và lo âu có triệu chứng tương tự nhưng căng thẳng hết khi không còn tác nhân kích hoạt, còn lo âu dai dẳng ngay cả khi không có tác nhân ngoài."
+  },
+  {
+   "q": "Ba con đường đáp ứng sinh lý với căng thẳng và trục não–da?",
+   "a": "Hoạt động qua: (1) dây thần kinh cảm giác ngoại biên giải phóng yếu tố thần kinh, (2) trục hạ đồi – tuyến yên – thượng thận (HPA; da cũng có trục HPA ngoại biên đầy đủ chức năng), và (3) hệ thần kinh giao cảm (SNS). Căng thẳng làm chậm lành vết thương và gián đoạn hàng rào bảo vệ da."
+  },
+  {
+   "q": "Phân biệt không tuân thủ có chủ ý vs không chủ ý và chiến lược cải thiện?",
+   "a": "Không tuân thủ có chủ ý là quyết định có cân nhắc không dùng hoặc đổi phác đồ, thường do niềm tin về bệnh, nhu cầu thuốc và tác dụng phụ. Không tuân thủ không chủ ý (quên thuốc) chịu ảnh hưởng bởi thói quen và khí sắc trầm uất. Cải thiện bằng ra quyết định chung, đơn giản hóa phác đồ, trao quyền và xây dựng thói quen."
+  },
+  {
+   "q": "Hai nét nhân cách then chốt: lạc quan và alexithymia?",
+   "a": "Sự lạc quan giúp chống chịu và có thể phát triển nhờ CBT. Alexithymia (khó nhận diện, mô tả, truyền đạt cảm xúc) gặp nhiều ở HS, mày đay, vảy nến, rụng tóc từng mảng, bạch biến; bệnh nhân khó trả lời \"Bạn cảm thấy thế nào?\" nhưng kể rất chi tiết chuyện đời thường. Điều trị vảy nến hiệu quả làm giảm alexithymia và cải thiện mạnh lo âu, trầm cảm, DLQI."
+  },
+  {
+   "q": "Suy giảm tích lũy trong tiến trình cuộc đời (CLCI) và đặc điểm theo lứa tuổi?",
+   "a": "CLCI mô tả tác động kéo dài theo thời gian và sự tích lũy nguy cơ suốt đời (khác với lát cắt ngang của DLQI). Trẻ nhận ra khác biệt thị giác khoảng 7 tuổi; thanh thiếu niên dễ tự ti và bị bắt nạt; đầu tuổi trưởng thành cần thảo luận kế hoạch hóa gia đình tương thích thuốc; tuổi già thường ưu tiên an toàn, độc lập nhưng cần hỏi riêng từng người."
+  },
+  {
+   "q": "Đặc điểm tâm lý nổi bật ở trứng cá, viêm da cơ địa, mày đay và HS?",
+   "a": "Mụn trứng cá liên quan nguy cơ tự sát bất thành tăng trước khi dùng isotretinoin; cần điều trị cả mụn và trầm cảm. Chàm trẻ em giảm chất lượng cuộc sống ngang xơ nang và bệnh thận; gần 1/4 người chàm bàn tay nặng mất việc trong năm qua. 80–90% mày đay mạn không rõ tác nhân kích hoạt; mày đay adrenergic xảy ra sau stress cấp. HS gây đau, mùi, chẩn đoán chậm và nguy cơ tự sát thành công cao gấp hai lần."
+  },
+  {
+   "q": "Đặc điểm tâm lý ở vảy nến, bạch biến, rụng tóc và ung thư da?",
+   "a": "Ở vảy nến, đạt PASI 90–100 cho tỷ lệ DLQI 0/1 cao hơn hẳn PASI 75–89; bệnh nhân dễ thay đổi bác sĩ liên tục. Bạch biến gây kỳ thị nặng, CBT giúp đối phó và có thể có lợi cho tiến triển bệnh. Rụng tóc (telogen effluvium, rụng tóc từng mảng) liên quan stress. Với melanoma, yếu tố bảo vệ lo lắng gồm nam có bạn đời, lớn tuổi, giai đoạn IB–IIC, có việc làm, được nhân viên y tế hỗ trợ; chánh niệm giảm sợ tái phát."
+  },
+  {
+   "q": "Công cụ sàng lọc tâm lý và mối liên hệ giữa khí sắc với điều trị?",
+   "a": "HADS, GAD-7 và PHQ-9 giúp sàng lọc lo âu, trầm cảm; 2 câu hỏi trầm cảm có độ đặc hiệu cao nhưng độ nhạy thấp. DLQI đo chất lượng cuộc sống, không phải thước đo đau khổ tâm lý. Lo lắng ảnh hưởng xấu đến kết quả quang hóa trị liệu ở vảy nến, trầm cảm làm giảm tuân thủ, stress kích hoạt đợt bùng phát."
+  },
+  {
+   "q": "Mô hình chăm sóc tâm lý theo 4 bậc (Bảng 15.1)?",
+   "a": "Bậc 0 Tự giúp đỡ: chỉ dẫn trang web/tổ chức bệnh nhân. Bậc 1 Chăm sóc ban đầu: tự giới thiệu hoặc GP chuyển chuyên viên sức khỏe tâm lý/nhà tâm lý (cộng đồng, trực tuyến). Bậc 2 Chăm sóc thứ cấp: bác sĩ da liễu giới thiệu hội chẩn đa chuyên khoa với nhà tâm lý học và bác sĩ tâm thần liên lạc. Bậc 3 Tuyến cuối: phòng khám da liễu tâm thần chuyên biệt."
+  },
+  {
+   "q": "Các cân nhắc thể chất, xã hội và tâm linh trong quản lý toàn diện?",
+   "a": "Thể chất: điều trị hiệu quả kết hợp phỏng vấn tạo động lực về lối sống (giảm cân trong HS, vảy nến). Xã hội: thuộc về mạng lưới xã hội và nhận hỗ trợ giúp giảm tử vong tương đương không hút thuốc và vận động. Tâm linh vượt ngoài tôn giáo, phản ánh điều nền tảng quan trọng với bệnh nhân (ví dụ thảo luận việc uống thuốc trong tháng Ramadan ở bệnh nhân Hồi giáo)."
+  },
+  {
+   "q": "Nguyên tắc giao tiếp hiệu quả và 5 kỹ năng phòng khám bận rộn (Bảng 15.2)?",
+   "a": "5 kỹ năng: lắng nghe chủ động (đừng ngắt lời – hầu hết bệnh nhân nói <2 phút, diễn giải lại), thể hiện sự quan tâm (câu hỏi Như thế nào/Khi nào/Cái gì/Ở đâu), mang lại sự lạc quan, thể hiện lòng trắc ẩn, chỉ dẫn nguồn hỗ trợ. Cần bảo tồn phẩm giá (xin phép và giải thích trước khi khám), giữ quyền riêng tư, trung thực và bao dung hành vi khó khăn do sợ hãi/tức giận."
+  },
+  {
+   "q": "Quy trình ra quyết định chung 3 bước (Hình 15.1)?",
+   "a": "Bước 1 Trò chuyện nhóm (Team talk): trao đổi trải nghiệm/giá trị của bệnh nhân và thông tin chẩn đoán, tiên lượng, lựa chọn từ bác sĩ. Bước 2 Trò chuyện về các lựa chọn (Option talk): thảo luận 2–3 phương án (kể cả không điều trị), rủi ro và kết quả tiềm năng. Bước 3 Trò chuyện đưa ra quyết định (Decision talk): chọn phương án theo sở thích, tính thực tế và thống nhất mục tiêu tự chăm sóc."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nữ 26 tuổi có mảng bạch biến rõ trên mặt, từ chối tham gia các buổi họp mặt bạn bè và luôn che kín mặt vì tin rằng mọi người nhìn mình bằng ánh mắt ghê tởm. Theo cơ chế tâm lý – xã hội của bệnh da, nhận định nào giải thích đúng nhất phản ứng từ người xung quanh khiến bệnh nhân dễ bị kỳ thị?",
+   "o": [
+    "Khuôn mặt khác biệt rõ làm tăng hoạt động vùng não thấu cảm và giảm vùng ghê tởm",
+    "Khuôn mặt khác biệt rõ làm giảm hoạt động vùng não thấu cảm và tăng vùng ghê tởm",
+    "Khuôn mặt khác biệt rõ làm tăng đồng thời hoạt động cả vùng não thấu cảm và vùng ghê tởm",
+    "Khuôn mặt khác biệt rõ không làm thay đổi vùng thấu cảm mà chỉ làm giảm vùng ghê tởm"
+   ],
+   "a": 1,
+   "e": "Các khuôn mặt có sự khác biệt rõ rệt nhìn thấy được kích hoạt sự giảm hoạt động ở vùng não liên quan thấu cảm và hiểu biết, đồng thời tăng hoạt động ở vùng liên quan sự ghê tởm.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "những khuôn mặt có sự khác biệt rõ rệt nhìn thấy được sẽ kích hoạt sự giảm hoạt động ở các vùng não liên quan đến sự thấu cảm và hiểu biết, đồng thời làm tăng hoạt động ở các vùng liên quan đến sự ghê tởm."
+  },
+  {
+   "q": "Nam 38 tuổi bị vảy nến mảng từ chối bôi calcipotriol/betamethasone vì tin rằng mọi thuốc bôi chứa corticosteroid đều gây hỏng gan thận và chắc chắn tái phát nặng hơn. Theo mô hình nhận thức của Beck, hướng tiếp cận ưu tiên tại phòng khám là:",
+   "o": [
+    "Tìm hiểu niềm tin về thuốc và giáo dục lại để điều chỉnh cảm xúc lo sợ cùng hành vi né tránh",
+    "Trấn an chung chung và hẹn tái khám dày hơn mà không cần bàn về niềm tin dùng thuốc",
+    "Chấp nhận quan điểm của bệnh nhân vì niềm tin và phản ứng cảm xúc là cố định, khó thay đổi",
+    "Tránh trao đổi về tác dụng phụ tiềm ẩn để không kích hoạt thêm nỗi lo âu trước khi kê đơn"
+   ],
+   "a": 0,
+   "e": "Theo mô hình nhận thức của Beck, niềm tin, cảm xúc và hành vi liên kết chặt chẽ và đều có thể thay đổi được; giáo dục và khuyến nghị phù hợp giúp thay đổi chiến lược đối phó không hiệu quả.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Mô hình nhận thức của Beck rất có giá trị trong việc tìm hiểu và quản lý bệnh nhân mắc các bệnh da. Việc quan sát niềm tin, hành vi và các phản ứng cảm xúc đem lại dấu hiệu về các vấn đề tiềm ẩn có thể có trong khả năng thích ứng và điều chỉnh. Điều quan trọng là các hành vi hoặc cảm xúc đều có thể thay đổi được. ... Giáo dục và các khuyến nghị điều trị có thể thay đổi các chiến lược đối phó không hiệu quả và làm giảm bớt đau khổ về mặt cảm xúc."
+  },
+  {
+   "q": "Trong đánh giá đau khổ tâm lý ở bệnh nhân da liễu mạn tính, đặc điểm lâm sàng nào giúp phân biệt giữa căng thẳng tâm lý (stress) và rối loạn lo âu?",
+   "o": [
+    "Căng thẳng chủ yếu gây triệu chứng thực thể cấp tính còn lo âu không gây biểu hiện thực thể",
+    "Căng thẳng đặc trưng bởi mất khả năng vui thú kéo dài còn lo âu chỉ xuất hiện khi có biến cố tương lai",
+    "Căng thẳng hết khi không còn tác nhân kích hoạt còn lo âu dai dẳng kể cả khi không có tác nhân ngoài",
+    "Lo âu tự thoái lui nhanh khi loại bỏ tác nhân kích hoạt còn căng thẳng tồn tại dai dẳng không phụ thuộc yếu tố ngoài"
+   ],
+   "a": 2,
+   "e": "Căng thẳng và lo âu có triệu chứng tương tự nhau nhưng căng thẳng sẽ hết khi hết tác nhân kích hoạt, trong khi lo âu dai dẳng và quá mức ngay cả khi không có tác nhân bên ngoài.",
+   "kp": 2,
+   "lvl": "hieu",
+   "ev": "Lo âu (anxiety) ... được đặc trưng bởi những lo lắng dai dẳng, quá mức không biến mất ngay cả khi không có tác nhân kích hoạt bên ngoài. ... Căng thẳng và lo âu có các triệu chứng tương tự nhau nhưng căng thẳng sẽ hết khi không còn tác nhân kích hoạt."
+  },
+  {
+   "q": "Bệnh nhân nữ 29 tuổi bị viêm da cơ địa tái phát nặng vào mùa thi cao học, vết trầy xước chậm lành hơn hẳn bình thường. Ngoài trục hạ đồi – tuyến yên – thượng thận (HPA) và hệ thần kinh giao cảm (SNS), con đường sinh lý chính thứ ba tham gia đáp ứng căng thẳng lên da là:",
+   "o": [
+    "Sự hoạt hóa trực tiếp phức hợp tấn công màng bổ thể tại lớp đáy",
+    "Sự tăng tiết globulin miễn dịch A qua tuyến mồ hôi ngoại tiết",
+    "Sự ức chế hoạt động tế bào mast và nguyên bào sợi ở trung bì nông",
+    "Sự giải phóng các yếu tố liên quan thần kinh từ dây thần kinh cảm giác ngoại biên"
+   ],
+   "a": 3,
+   "e": "Đáp ứng sinh lý đối với căng thẳng hoạt động qua ba con đường: dây thần kinh cảm giác ngoại biên giải phóng yếu tố thần kinh, trục HPA và hệ thần kinh giao cảm.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Đáp ứng sinh lý đối với căng thẳng hoạt động qua ba con đường chính: (i) sự giải phóng các yếu tố liên quan đến thần kinh từ các dây thần kinh cảm giác ngoại biên, (ii) trục hạ đồi – tuyến yên – thượng thận (hypothalamic–pituitary–adrenal - HPA) và (iii) hệ thần kinh giao cảm (sympathetic nervous system - SNS)."
+  },
+  {
+   "q": "Nam 45 tuổi bị vảy nến thừa nhận tự ý giảm số lần thoa thuốc xuống một phần ba so với đơn vì nghĩ thuốc mạnh có thể làm teo da vĩnh viễn dù bác sĩ chưa từng ghi nhận tác dụng phụ. Tình huống này thuộc dạng nào và can thiệp phù hợp nhất là:",
+   "o": [
+    "Không tuân thủ không chủ ý; cần can thiệp dựa trên thói quen và nhắc lịch bôi thuốc",
+    "Không tuân thủ có chủ ý; cần tìm hiểu niềm tin về bệnh, nhu cầu thuốc và tác dụng phụ",
+    "Không tuân thủ không chủ ý; cần đổi ngay sang thuốc uống vì phác đồ bôi quá phức tạp",
+    "Không tuân thủ có chủ ý; cần giữ nguyên đơn và tránh thảo luận tác dụng phụ để giảm lo âu"
+   ],
+   "a": 1,
+   "e": "Quyết định có cân nhắc nhằm thay đổi phác đồ dựa trên lo ngại về tác dụng phụ là không tuân thủ có chủ ý; tìm hiểu niềm tin về thuốc giúp cải thiện tình trạng này.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Không tuân thủ có chủ ý (intentional non-adherence) mô tả một quyết định có cân nhắc về việc không dùng thuốc hoặc thay đổi phác đồ của loại thuốc đã được kê đơn. Niềm tin của người bệnh về tình trạng bệnh của họ, nhu cầu dùng thuốc và các tác dụng phụ tiềm ẩn là những động lực phổ biến của việc không tuân thủ có chủ ý. Tuy nhiên, niềm tin có thể thay đổi được và việc tìm hiểu niềm tin về thuốc của bệnh nhân có thể cải thiện tình trạng không tuân thủ có chủ ý."
+  },
+  {
+   "q": "Nam 42 tuổi bị vảy nến nặng, khi bác sĩ hỏi \"Anh cảm thấy thế nào về đợt bùng phát lần này?\", bệnh nhân lúng túng không diễn tả được cảm xúc mà chỉ kể chi tiết lịch trình công việc và thực đơn ăn uống hằng ngày. Nhận định nào phù hợp nhất về nét nhân cách này?",
+   "o": [
+    "Đây là biểu hiện của alexithymia và bệnh nhân có thể cải thiện mạnh lo âu, DLQI khi trị vảy nến hiệu quả",
+    "Đây là biểu hiện của alexithymia nhưng thường dự báo đáp ứng kém với các thuốc điều trị vảy nến hiệu quả",
+    "Đây là dấu hiệu của sự lạc quan quá mức giúp bảo vệ bệnh nhân khỏi trầm cảm nhưng dễ gây quên thuốc",
+    "Đây là nét nhân cách né tránh đặc hiệu chỉ gặp ở vảy nến và hiếm thấy ở mày đay hay viêm tuyến mồ hôi mủ"
+   ],
+   "a": 0,
+   "e": "Người có alexithymia khó trả lời câu hỏi cảm xúc nhưng kể chi tiết chuyện đời thường; nghiên cứu cho thấy điều trị hiệu quả vảy nến giảm alexithymia và cải thiện lớn nhất về lo âu, trầm cảm, DLQI.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Trong bối cảnh phòng khám, bệnh nhân có alexithymia sẽ gặp khó khăn khi trả lời câu hỏi \"Bạn cảm thấy thế nào?\" nhưng lại có thể kể lại chi tiết những sự kiện đời thường tầm thường. ... Sampogna và cộng sự nhận thấy rằng việc điều trị hiệu quả bệnh vảy nến cũng làm giảm mức độ alexithymia. Những người tham gia có tình trạng alexithymia tại thời điểm ban đầu đã trải qua sự cải thiện lớn nhất về lo âu, trầm cảm và Chỉ số chất lượng cuộc sống da liễu (Dermatology Life Quality Index - DLQI)"
+  },
+  {
+   "q": "Khái niệm suy giảm tích lũy trong tiến trình cuộc đời (CLCI) khác biệt với Chỉ số chất lượng cuộc sống da liễu (DLQI) chủ yếu ở điểm nào?",
+   "o": [
+    "CLCI là phân tích cắt ngang tại một thời điểm còn DLQI theo dõi sự tích lũy nguy cơ suốt đời",
+    "CLCI tập trung đo lường gánh nặng triệu chứng cấp tính còn DLQI đánh giá tác động kinh tế – xã hội dài hạn",
+    "CLCI đánh giá tác động tích lũy kéo dài theo thời gian thay vì lát cắt ngang như DLQI",
+    "CLCI chủ yếu dựa vào mức độ nặng tổn thương da mà không tính đến yếu tố bảo vệ hay kỹ năng đối phó"
+   ],
+   "a": 2,
+   "e": "CLCI mô tả tác động kéo dài theo thời gian và sự tích lũy nguy cơ của bệnh da mạn tính, trái ngược với phân tích cắt ngang tại một thời điểm do DLQI cung cấp.",
+   "kp": 6,
+   "lvl": "hieu",
+   "ev": "Suy giảm tích lũy trong tiến trình cuộc đời (cumulative life course impairment - CLCI) mô tả tác động của một tình trạng sức khỏe kéo dài theo thời gian. Điều này trái ngược với phân tích cắt ngang do DLQI cung cấp."
+  },
+  {
+   "q": "Nữ 31 tuổi mắc viêm tuyến mồ hôi mủ (HS) mức độ nặng nhiều năm ở nách và bẹn, thường xuyên đau, tiết dịch có mùi và tránh né quan hệ thân mật. Khi đánh giá nguy cơ tâm thần cho bệnh nhân này, dữ kiện nào từ y văn cần đặc biệt cảnh giác?",
+   "o": [
+    "HS thường có tiên lượng tâm lý thuận lợi hơn các bệnh vùng mặt vì tổn thương dễ che bằng quần áo",
+    "HS ít khi bị trì hoãn chẩn đoán nên gánh nặng tâm thần chủ yếu chỉ xuất hiện ở giai đoạn sớm",
+    "HS chỉ làm tăng nhẹ lo âu nhưng không ghi nhận gia tăng nguy cơ tự sát thành công",
+    "HS liên quan bệnh tật tâm thần đáng kể và nguy cơ tự sát thành công cao gấp hai lần"
+   ],
+   "a": 3,
+   "e": "Viêm tuyến mồ hôi mủ chẩn đoán thường chậm, gây đau, mùi, sẹo ở vùng nhạy cảm và liên quan bệnh tật tâm thần đáng kể với nguy cơ tự sát thành công cao hơn gấp hai lần.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Không có gì đáng ngạc nhiên khi tình trạng bệnh này có ảnh hưởng sâu sắc đến đời sống cảm xúc, xã hội, công việc và kinh tế của người bệnh, đồng thời liên quan đến bệnh tật tâm thần đáng kể và nguy cơ tự sát thành công cao hơn gấp hai lần."
+  },
+  {
+   "q": "Nam 36 tuổi bị vảy nến thể mảng mức độ trung bình – nặng đang điều trị thuốc sinh học, hiện đạt cải thiện PASI 80% nhưng vẫn thấy chất lượng cuộc sống bị ảnh hưởng đáng kể. Theo dữ liệu quản lý vảy nến, mục tiêu điều trị nào gắn với tỷ lệ bệnh nhân đạt DLQI 0/1 cao hơn rõ rệt?",
+   "o": [
+    "Duy trì đáp ứng PASI 50–74 vì mục tiêu thực tế trong vảy nến mạn tính chỉ cần giảm một nửa tổn thương",
+    "Hướng tới làm sạch da hoàn toàn hoặc gần hoàn toàn với mức PASI 90–100",
+    "Giữ nguyên phác đồ ở mức PASI 75–89 vì cải thiện cao hơn không làm tăng thêm tỷ lệ DLQI 0/1",
+    "Tập trung cải thiện PASI vùng thân mình vì tổn thương da ở mức PASI 75 đã tương ứng DLQI bằng 0"
+   ],
+   "a": 1,
+   "e": "Ở bệnh nhân vảy nến, đạt PASI 90–100 liên quan đến tỷ lệ báo cáo chất lượng cuộc sống không bị ảnh hưởng (DLQI 0/1) cao hơn đáng kể so với mức PASI 75–89.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Trong điều trị bệnh vảy nến, việc đạt được làn da sạch hoàn toàn hoặc gần như sạch hoàn toàn (Chỉ số diện tích và mức độ nặng vảy nến - Psoriasis Area and Severity Index [PASI] 90–100) có liên quan đến tỷ lệ bệnh nhân báo cáo ... chất lượng cuộc sống của họ không bị ảnh hưởng (DLQI 0/1) bởi bệnh vảy nến cao hơn đáng kể so với những bệnh nhân có cải thiện 75% (PASI 75–89)."
+  },
+  {
+   "q": "Bác sĩ nội trú dự định dùng duy nhất thang điểm DLQI để sàng lọc lo âu và trầm cảm cho tất cả bệnh nhân vảy nến và viêm da cơ địa tại phòng khám. Nhận xét nào đúng nhất về lựa chọn công cụ này?",
+   "o": [
+    "Không phù hợp vì DLQI đo chất lượng cuộc sống chứ không đo đau khổ tâm lý; nên dùng HADS, GAD-7 hoặc PHQ-9",
+    "Hoàn toàn phù hợp vì DLQI đạt cả độ nhạy và độ đặc hiệu cao nhất cho sàng lọc trầm cảm nặng",
+    "Nên thay DLQI bằng hai câu hỏi sàng lọc trầm cảm vì hai câu hỏi này có độ nhạy rất cao và độ đặc hiệu thấp",
+    "Có thể dùng DLQI thay thế HADS hoặc GAD-7 vì cả hai đều cho kết quả đau khổ tâm lý tương đương"
+   ],
+   "a": 0,
+   "e": "DLQI là thước đo chất lượng cuộc sống, không phải thước đo đau khổ tâm lý; các công cụ hữu ích để sàng lọc lo âu, trầm cảm gồm HADS, GAD-7 và PHQ-9 kết hợp hỏi và quan sát hành vi.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Các bảng câu hỏi như Thang đánh giá Lo âu và Trầm cảm Bệnh viện (Hospital Anxiety Depression Scale - HADS), Đánh giá Rối loạn Lo âu Lan tỏa (Generalised Anxiety Disorder Assessment - GAD-7) và Bảng câu hỏi Sức khỏe Bệnh nhân (Patient Health Questionnaire - PHQ-9) là những công cụ sàng lọc hữu ích đối với lo âu và trầm cảm. ... DLQI là một thước đo chất lượng cuộc sống, không phải là thước đo sự đau khổ tâm lý."
+  },
+  {
+   "q": "Nữ 34 tuổi bị mày đay mạn tính kèm trầm cảm mức độ vừa – nặng kéo dài và ý nghĩ tự làm hại bản thân, không cải thiện dù đã được chỉ dẫn trang web hỗ trợ và tư vấn chăm sóc ban đầu. Theo mô hình chăm sóc tâm lý theo bậc (Bảng 15.1), bước xử trí phù hợp tiếp theo từ bác sĩ da liễu là:",
+   "o": [
+    "Chỉ dẫn thêm các trang web tự giúp đỡ ở Bậc 0 và giữ nguyên hướng dẫn chăm sóc hiện tại",
+    "Khuyên bệnh nhân tự liên hệ dịch vụ sức khỏe tâm thần trực tuyến thuộc Bậc 1 thay vì chuyển chuyên khoa",
+    "Giới thiệu lên Bậc 2–3 để hội chẩn đa chuyên khoa tâm lý/tâm thần hoặc phòng khám da liễu tâm thần",
+    "Tạm hoãn chuyển tuyến tâm thần cho đến khi kiểm soát sạch hoàn toàn tổn thương mày đay trên da"
+   ],
+   "a": 2,
+   "e": "Khi rối loạn tâm thần mức độ trung bình nặng không đáp ứng bậc thấp, bác sĩ da liễu giới thiệu lên Bậc 2 (họp đa chuyên khoa với nhà tâm lý, bác sĩ tâm thần liên lạc) hoặc Bậc 3 (phòng khám da liễu tâm thần chuyên biệt).",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Các cuộc họp đa chuyên khoa với bác sĩ lâm sàng da liễu, nhà tâm lý học và bác sĩ tâm thần ... Phòng khám da liễu tâm thần chuyên biệt ... Khi có rối loạn tâm thần mức độ trung bình nặng, có thể cần phải chuyển bệnh nhân đến các dịch vụ liên minh như tâm lý học, tâm thần học hoặc bác sĩ gia đình của họ để được hỗ trợ thêm."
+  },
+  {
+   "q": "Nam 55 tuổi mắc vảy nến và béo phì sống một mình, ít bạn bè và có thói quen hút thuốc lá. Khi tư vấn toàn diện yếu tố xã hội và lối sống, nhận định nào chính xác theo bằng chứng trong chương?",
+   "o": [
+    "Hỗ trợ xã hội chủ yếu cải thiện tâm trạng chủ quan nhưng không liên quan đến mức độ viêm hay thích ứng bệnh",
+    "Can thiệp giảm cân và cai thuốc lá chỉ cần bàn ở bệnh nhân vảy nến chưa từng điều trị thuốc toàn thân",
+    "Mạng lưới hỗ trợ xã hội không làm thay đổi nguy cơ tử vong mà chỉ giúp tăng nhẹ mức độ hài lòng điều trị",
+    "Thuộc về mạng lưới xã hội và nhận hỗ trợ giúp giảm tử vong tương đương không hút thuốc và vận động"
+   ],
+   "a": 3,
+   "e": "Thuộc về một mạng lưới xã hội và nhận thức về sự hỗ trợ bảo vệ sức khỏe tâm thần, liên hệ với mức độ viêm thấp hơn và giúp giảm tỷ lệ tử vong tương đương không hút thuốc và tham gia hoạt động thể chất.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Hỗ trợ xã hội có mối liên hệ với sự thích ứng tốt hơn đối với các tình trạng bệnh bao gồm vảy nến và bạch biến, cũng như mức độ viêm thấp hơn. Thuộc về một mạng lưới xã hội và nhận thức về sự hỗ trợ là yếu tố bảo vệ cho sức khỏe tâm thần, hạnh phúc và sự thích ứng với các tình trạng sức khỏe ảnh hưởng đến ngoại hình, đồng thời giúp giảm tỷ lệ tử vong tương đương với việc không hút thuốc lá và tham gia hoạt động thể chất."
+  },
+  {
+   "q": "Theo Bảng 15.2 về kỹ năng lắng nghe chủ động tại phòng khám da liễu bận rộn, nếu bác sĩ không ngắt lời khi bắt đầu buổi khám thì phần lớn bệnh nhân sẽ nói trong khoảng thời gian bao lâu?",
+   "o": [
+    "Khoảng 5 đến 10 phút",
+    "Dưới 2 phút",
+    "Khoảng 10 đến 15 phút",
+    "Trên 20 phút"
+   ],
+   "a": 1,
+   "e": "Bảng 15.2 nêu mẹo lắng nghe chủ động: đừng ngắt lời vì hầu hết bệnh nhân sẽ nói trong vòng dưới 2 phút, sau đó bác sĩ diễn giải lại và phản hồi hiểu biết của mình.",
+   "kp": 12,
+   "lvl": "nho",
+   "ev": "Đừng ngắt lời – hầu hết bệnh nhân sẽ nói trong vòng <2 phút"
+  },
+  {
+   "q": "Trong bước \"Trò chuyện về các lựa chọn\" (Option talk) của quy trình ra quyết định chung, bác sĩ da liễu cần thực hiện nội dung nào cùng bệnh nhân?",
+   "o": [
+    "Thảo luận hai hoặc ba lựa chọn phù hợp kèm rủi ro và kết quả, bao gồm cả phương án không điều trị",
+    "Chỉ trình bày hai phương án dùng thuốc mạnh nhất và loại trừ phương án không điều trị để tránh trì hoãn",
+    "Chốt kế hoạch tự chăm sóc cuối cùng và ghi nhận cam kết điều trị trước khi nêu các rủi ro tiềm ẩn",
+    "Tập trung hoàn toàn vào thông tin chẩn đoán, căn nguyên và tiên lượng mà chưa cần đề cập xác suất kết quả"
+   ],
+   "a": 0,
+   "e": "Option talk thảo luận các lựa chọn điều trị sẵn có (thường 2–3 lựa chọn, gồm cả không điều trị) cùng rủi ro và kết quả tiềm năng sau khi đã xem xét yếu tố người bệnh và bệnh tật.",
+   "kp": 13,
+   "lvl": "hieu",
+   "ev": "Điều này có thể chỉ bao gồm việc thảo luận về hai hoặc ba lựa chọn, bao gồm cả việc không điều trị một tình trạng bệnh."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c015_01",
+   "img": "c015_01",
+   "kind": "sodo",
+   "q": "Hình 15.1 minh họa mô hình ra quyết định chung ba bước giữa bác sĩ lâm sàng và bệnh nhân. Theo văn bản, nội dung trọng tâm của bước cuối cùng – Trò chuyện đưa ra quyết định (Decision talk) – là gì?",
+   "o": [
+    "Đưa ra quyết định theo sở thích, xem xét tính thực tế và thống nhất mục tiêu tự chăm sóc",
+    "Bệnh nhân chia sẻ trải nghiệm bệnh tật, hoàn cảnh xã hội và thái độ đối với rủi ro",
+    "Bác sĩ cung cấp thông tin về chẩn đoán, căn nguyên bệnh, tiên lượng và xác suất kết quả",
+    "Thảo luận hai đến ba lựa chọn điều trị sẵn có bao gồm cả phương án không điều trị"
+   ],
+   "a": 0,
+   "e": "Bước 3 (Decision talk) tập trung đưa ra quyết định dựa trên sở thích của bệnh nhân cùng tính thực tế của việc thực hiện, đồng thời thống nhất các mục tiêu quản lý và tự chăm sóc.",
+   "cap": "Hình 15.1: Ra quyết định chung (Shared decision making). Phỏng theo Elwyn và cộng sự 2017 [144].",
+   "ev": "3 Trò chuyện đưa ra quyết định (Decision talk) – đưa ra các quyết định dựa trên sở thích với bệnh nhân bao gồm cả tính thực tế của việc thực hiện. Việc thống nhất các mục tiêu quản lý, bao gồm cả các mục tiêu tự chăm sóc, là một phần của quá trình này."
+  }
+ ]
+}

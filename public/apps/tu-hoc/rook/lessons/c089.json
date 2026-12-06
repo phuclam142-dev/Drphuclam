@@ -1,0 +1,382 @@
+{
+ "ch": 89,
+ "section": 8,
+ "title_vi": "Trứng cá đỏ và các bệnh da mặt liên quan",
+ "title_en": "Rosacea",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-30",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Chẩn đoán và phân loại trứng cá đỏ theo cách tiếp cận kiểu hình (đặc điểm chẩn đoán, đặc điểm chính, đặc điểm phụ) trên nhiều typ da khác nhau",
+  "Trình bày cơ chế sinh bệnh học (miễn dịch bẩm sinh, thích ứng, thể viêm NLRP3, thần kinh, dưỡng bào) và vai trò của mạt Demodex",
+  "Nhận biết các đặc điểm lâm sàng tại da, biến thể (thể u hạt, phân bố ngoài trung tâm mặt) và tiêu chuẩn chẩn đoán trứng cá đỏ thể mắt",
+  "Phân biệt trứng cá đỏ theo từng kiểu hình lâm sàng và lựa chọn phác đồ chăm sóc da, thuốc tại chỗ, toàn thân, thủ thuật theo bậc thang điều trị",
+  "Chẩn đoán và xử trí các bệnh da mặt có liên hệ phân loại học bệnh chưa chắc chắn với trứng cá đỏ (IFAG, rosacea fulminans, bệnh Morbihan, dạng steroid, PD, CGPD, LMDF)"
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa, phân loại theo kiểu hình và dịch tễ học (Definition, phenotype classification & Epidemiology)"
+  },
+  {
+   "t": "Sinh bệnh học, yếu tố thuận lợi và vai trò của Demodex (Pathogenesis, predisposing factors & causative organisms)"
+  },
+  {
+   "t": "Đặc điểm lâm sàng tại da và các biến thể (Clinical features & variants)"
+  },
+  {
+   "t": "Trứng cá đỏ thể mắt (Ocular rosacea)"
+  },
+  {
+   "t": "Chẩn đoán phân biệt theo kiểu hình lâm sàng (Differential diagnosis)"
+  },
+  {
+   "t": "Chăm sóc da chung và bậc thang điều trị trứng cá đỏ (Skincare & treatment ladder)"
+  },
+  {
+   "t": "Quản lý trứng cá đỏ ở trẻ em, phụ nữ có thai và cho con bú (Paediatric, pregnancy & lactation)"
+  },
+  {
+   "t": "Các bệnh da mặt liên quan chưa chắc chắn về phân loại học (IFAG, rosacea fulminans, Morbihan, steroid-induced, PD, CGPD, LMDF)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Tiêu chuẩn chẩn đoán trứng cá đỏ theo cách tiếp cận kiểu hình hiện hành?",
+   "a": "Chẩn đoán khi có ít nhất 1 đặc điểm chẩn đoán (ban đỏ dai dẳng vùng trung tâm mặt tăng nặng từng đợt bởi yếu tố kích hoạt, HOẶC biến đổi phì đại) HOẶC ít nhất 2 đặc điểm chính (cơn đỏ bừng mặt trung tâm mặt, sẩn/mụn mủ viêm, giãn mạch không tính cánh mũi, hoặc biểu hiện ở mắt). Các đặc điểm phụ (bỏng rát, châm chích, phù nề, khô da) không có giá trị chẩn đoán."
+  },
+  {
+   "q": "Dịch tễ học trứng cá đỏ và thách thức chẩn đoán ở typ da tối màu?",
+   "a": "Khởi phát điển hình ở 30–50 tuổi, tỷ lệ hiện mắc toàn cầu ~5,5%, ảnh hưởng cả hai giới ngang nhau (nhưng mũi sư tử gặp nhiều hơn ở nam giới lớn tuổi). Ở người da tối màu, bệnh hay bị chẩn đoán muộn/bỏ sót vì ban đỏ trung tâm mặt và giãn mạch khó thấy; cần khai thác cảm giác ấm/bỏng rát thoáng qua, lưu ý tăng sắc tố sau viêm khi lành và dùng soi da (dermoscopy) để phát hiện giãn mạch."
+  },
+  {
+   "q": "Các con đường sinh bệnh học chính và yếu tố thuận lợi của trứng cá đỏ?",
+   "a": "Phối hợp miễn dịch bẩm sinh (tăng PAR-2, TLR-2, cathelicidin LL-37 gây ban đỏ/sinh mạch; hoạt hóa thể viêm NLRP3 giải phóng IL-1β, TNF-α, PGE2), miễn dịch thích ứng (Th1/Th17), cơ chế thần kinh (thụ thể TRP qua chất P, PACAP, CGRP) và dưỡng bào (histamine, tryptase, VEGF, FGF gây xơ hóa thể phì đại). Lẹo mắt thời thơ ấu tăng nguy cơ gấp 3,8 lần; hút thuốc hiện tại và caffein giảm nguy cơ, còn từng hút thuốc lá lại tăng nguy cơ."
+  },
+  {
+   "q": "Vai trò của mạt Demodex và hệ vi sinh vật trong trứng cá đỏ?",
+   "a": "Mật độ Demodex folliculorum cao kích thích giải phóng chất trung gian gây viêm; mô học sẩn/mụn mủ có tụ bạch cầu trung tính ở phễu nang lông tương ứng Demodex. Ivermectin 1% tại chỗ giảm đáng kể mật độ Demodex kèm giảm biểu hiện gen IL-8, LL-37, HBD3, TLR4 và TNF-α. Hội chứng quá phát vi khuẩn ruột non (SIBO) cũng liên quan và cải thiện khi loại trừ bằng rifaximin."
+  },
+  {
+   "q": "Biểu hiện, tiêu chuẩn tối thiểu và dấu hiệu cảnh báo trong trứng cá đỏ thể mắt?",
+   "a": "Gặp ở tới 3/4 bệnh nhân (ở trẻ em thường xuất hiện trước da ở 50% ca). Tiêu chuẩn chẩn đoán tối thiểu: giãn mạch bờ mi KÈM cương tụ kết mạc gian khe mi, HOẶC viêm củng mạc với bất thường giác mạc. Thường gặp nhất là viêm bờ mi-kết mạc và rối loạn chức năng tuyến meibomius. Loét giác mạc, đau đột ngột hoặc suy giảm thị lực đòi hỏi chuyển khám chuyên khoa mắt ngay lập tức."
+  },
+  {
+   "q": "Chẩn đoán phân biệt đỏ bừng mặt và ban đỏ dai dẳng vùng mặt?",
+   "a": "Đỏ bừng mặt trong trứng cá đỏ KHÔNG kèm đổ mồ hôi; cần loại trừ hội chứng carcinoid (sụt cân, tăng 5-HIAA niệu), u tủy thượng thận (tăng huyết áp, hồi hộp, đau đầu, đổ mồ hôi, tăng catecholamine/metanephrine), bệnh tăng dưỡng bào (tụt huyết áp, tăng histamine/tryptase). Ban đỏ dai dẳng cần phân biệt viêm da tiếp xúc không khí (ảnh hưởng cả quanh mắt không vùng chừa lại), viêm da tiết bã (cải thiện khi tiếp xúc nắng), lupus, viêm da cơ và xơ teo nang lông lông mày."
+  },
+  {
+   "q": "Chẩn đoán phân biệt sẩn/mụn mủ và biến đổi phì đại (mũi sư tử)?",
+   "a": "Sẩn/mụn mủ của trứng cá đỏ không có nhân mụn (khác mụn trứng cá); cần phân biệt nấm da mặt (vảy rìa lan rộng, ngứa, soi/cấy nấm), vảy phấn nang lông (dày sừng hình ngón, nhiều Demodex) và phát ban dạng trứng cá do thuốc (ức chế EGFR, tyrosine kinase, MEK). Mũi sư tử cần phân biệt lupus pernio/sarcoidosis (đỏ sẫm-tím, chắc nhiễm cộm, đè kính màu 'thạch táo', u hạt không bã đậu), lupus dạng đĩa (bít tắc nang lông, để lại sẹo) và u tân sinh."
+  },
+  {
+   "q": "Nguyên tắc chăm sóc da chung và tránh yếu tố kích hoạt?",
+   "a": "Ghi nhật ký tránh yếu tố kích hoạt (nắng, nhiệt, đồ ăn cay, rượu bia). Rửa mặt bằng sản phẩm không chứa xà phòng với nước ấm, vỗ khô; dưỡng ẩm dịu nhẹ không bít tắc; dùng kem chống nắng UVA/UVB SPF tối thiểu 30 hàng ngày (ưu tiên kem khoáng chất ZnO/TiO2 hoặc chứa dimethicone/cyclomethicone). Tránh trang điểm không thấm nước, toner chứa cồn/menthol/hương liệu/SLS/axit glycolic và tránh chà xát lột tẩy."
+  },
+  {
+   "q": "Điều trị ban đỏ dai dẳng, đỏ bừng mặt và giãn mạch theo bậc thang?",
+   "a": "Ban đỏ dai dẳng/thoáng qua bước 1: chủ vận α-adrenergic tại chỗ (brimonidine 0,33% hoặc oxymetazoline 1% bôi 1 lần/ngày, giảm đỏ tối đa 12 giờ, đôi khi gây tăng nặng ban đỏ). Bước 2: IPL hoặc laser mạch máu (PDL, Nd:YAG, KTP); riêng đỏ bừng mặt có thể dùng carvedilol, propranolol hoặc clonidine. Bước 3: phối hợp bôi + ánh sáng/laser hoặc tiêm độc tố botulinum trong da (lặp lại mỗi 3–6 tháng); giãn mạch lớn kháng trị có thể dùng liệu pháp gây xơ."
+  },
+  {
+   "q": "Điều trị sẩn/mụn mủ và điều trị duy trì trứng cá đỏ?",
+   "a": "Bước 1 (8–12 tuần, bôi trước kem dưỡng ẩm/chống nắng): ivermectin 1%, metronidazole 0,75%/1%, axit azelaic 15%/20%, sodium sulfacetamide 10%/lưu huỳnh 5%, bọt minocycline 1,5% hoặc BPO bọc vi nang 5% (CHÚ Ý: clindamycin bôi không hiệu quả). Bước 2: doxycycline 40 mg MR (thuốc toàn thân duy nhất được phê duyệt, phối hợp ivermectin tăng hiệu quả), doxycycline/minocycline 100 mg hoặc azithromycin. Bước 3: isotretinoin 0,25–0,3 mg/kg/ngày. Duy trì bằng ivermectin, metronidazole hoặc axit azelaic bôi."
+  },
+  {
+   "q": "Điều trị trứng cá đỏ thể phì đại và trứng cá đỏ thể mắt?",
+   "a": "Phì đại viêm nhẹ: tretinoin bôi hoặc isotretinoin 10 mg/ngày; bước 2: doxycycline 40 mg MR/100 mg; bước 3: isotretinoin 0,25–0,30 mg/kg/ngày. Phì đại không viêm: phẫu thuật cắt bỏ/gọt đẽo bằng dao mổ, phẫu thuật điện hoặc laser CO2. Thể mắt bước 1: gạc ấm, mát-xa và vệ sinh bờ mi bằng dầu gội trẻ em pha loãng, thuốc nhỏ mắt HP-guar (tốt hơn nước muối sinh lý vì phục hồi lipid màng phim nước mắt), omega-3; bước 2: nhũ dịch ciclosporin 0,05%, thuốc bôi bờ mi; bước 3: doxycycline, azithromycin, IPL/laser."
+  },
+  {
+   "q": "Quản lý trứng cá đỏ ở trẻ em và phụ nữ có thai/cho con bú?",
+   "a": "Trẻ em không có thể phì đại; tổn thương mắt có thể nổi trội và xuất hiện trước da. Bước 1 bôi: axit azelaic, metronidazole, permethrin 5%, ivermectin 1%; nặng dùng macrolide (azithromycin, erythromycin) hoặc metronidazole uống, KHÔNG dùng nhóm tetracycline cho trẻ < 8–9 tuổi. Phụ nữ mang thai/cho con bú: bước 1 bôi metronidazole hoặc axit azelaic; bước 2 uống azithromycin; thể mắt dùng vệ sinh bờ mi, nước mắt nhân tạo, gel axit fusidic hoặc nhỏ ciclosporin 0,05%. Chống chỉ định tuyệt đối tetracycline và isotretinoin."
+  },
+  {
+   "q": "Trứng cá đỏ tối cấp (Rosacea fulminans) và U hạt vô khuẩn ở mặt vô căn (IFAG)?",
+   "a": "Rosacea fulminans (trước gọi pyoderma faciale) gặp ở phụ nữ trẻ (kích hoạt bởi thai kỳ, stress, thuốc, IBD), khởi phát đột ngột ban đỏ rệt, sẩn, mụn mủ, cục, nang và mảng xuất huyết. Điều trị sớm tránh sẹo bằng isotretinoin uống + corticosteroid toàn thân; nếu mang thai dùng macrolide uống + corticosteroid uống hoặc bôi tại chỗ. IFAG chỉ gặp ở trẻ em, cục đỏ/tím không đau ở má hay kèm chắp mắt, tự thoái lui hoặc đáp ứng kháng sinh."
+  },
+  {
+   "q": "Phù mạch bạch huyết cứng chắc ở mặt (bệnh Morbihan) và bệnh da mặt do corticosteroid?",
+   "a": "Bệnh Morbihan gây phù nề chắc, không lõm, đối xứng kèm ban đỏ ở 2/3 trên mặt; mô học có giãn bạch huyết, u hạt, tụ dưỡng bào; điều trị 4–6 tháng (tetracycline, isotretinoin liều cực thấp + kháng histamine, steroid, phẫu thuật giảm khối). Thể do steroid do bôi steroid trung bình–cao kéo dài (≥ 2–6 tháng), ngừng gây bùng phát kịch phát; xử trí cốt yếu là ngừng steroid kết hợp pimecrolimus hoặc metronidazole bôi ± kháng sinh uống 4–8 tuần."
+  },
+  {
+   "q": "Viêm da quanh các lỗ tự nhiên (PD), CGPD và Lupus ban đỏ rải rác dạng hạt ở mặt (LMDF)?",
+   "a": "PD (nữ 16–45 tuổi, liên quan steroid bôi/hít/nhỏ mắt, mỹ phẩm, kem đánh răng fluor) có sẩn mụn mủ/mụn nước quanh miệng CHỪA LẠI viền quanh môi và rãnh má-môi; điều trị ngừng steroid, bôi metronidazole/azelaic/ivermectin/pimecrolimus (tránh tacrolimus vì có thể gây phát ban dạng trứng cá đỏ). CGPD (FACE) gặp ở trẻ trước dậy thì, tự giới hạn. LMDF gặp ở nam trẻ tuổi, sẩn cục màu đỏ/vàng-nâu ảnh hưởng mi mắt, đè kính màu 'thạch táo', mô học u hạt hoại tử bã đậu, dễ sẹo, không đỏ bừng mặt; ưu tiên corticosteroid uống hoặc dapsone hơn tetracycline."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nữ 42 tuổi đến khám vì các cơn đỏ bừng mặt thoáng qua ở vùng trung tâm mặt kèm cảm giác bỏng rát và châm chích khi uống rượu hoặc vào phòng ấm; thăm khám chưa thấy ban đỏ dai dẳng, sẩn mụn mủ, giãn mạch hay phì đại. Theo phân loại dựa trên kiểu hình hiện hành, đánh giá chẩn đoán nào là chính xác nhất?",
+   "o": [
+    "Đủ tiêu chuẩn chẩn đoán vì đỏ bừng mặt là một đặc điểm chẩn đoán độc lập",
+    "Đủ tiêu chuẩn vì có một đặc điểm chính kèm hai đặc điểm phụ là bỏng rát và châm chích",
+    "Chưa đủ tiêu chuẩn chẩn đoán xác định trứng cá đỏ vì mới chỉ có một đặc điểm chính",
+    "Chưa đủ tiêu chuẩn vì bệnh nhân chưa xuất hiện tổn thương sẩn hoặc mụn mủ đi kèm"
+   ],
+   "a": 2,
+   "e": "Theo tiếp cận theo kiểu hình, chẩn đoán xác định trứng cá đỏ cần ít nhất 1 đặc điểm chẩn đoán (ban đỏ dai dẳng trung tâm mặt hoặc biến đổi phì đại) hoặc ít nhất 2 đặc điểm chính. Đỏ bừng mặt là đặc điểm chính nên đứng một mình chưa đủ, còn bỏng rát và châm chích là đặc điểm phụ không có giá trị chẩn đoán.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Trứng cá đỏ có thể được chẩn đoán khi có ít nhất [2,3]: - Một đặc điểm chẩn đoán hoặc - Hai đặc điểm chính (Bảng 89-1). Các đặc điểm phụ hoặc thứ phát có thể xuất hiện cùng với một hoặc nhiều đặc điểm chẩn đoán hoặc đặc điểm chính, nhưng không có giá trị chẩn đoán"
+  },
+  {
+   "q": "Nam 46 tuổi có typ da tối màu (Fitzpatrick V) than phiền thường xuyên cảm thấy nóng rát thoáng qua ở hai má kèm các sẩn viêm tái diễn để lại vết thâm kéo dài, nhưng quan sát thông thường khó thấy rõ nền ban đỏ. Biện pháp nào giúp hạn chế bỏ sót chẩn đoán trứng cá đỏ ở bệnh nhân này?",
+   "o": [
+    "Chờ đến khi quan sát rõ ban đỏ dai dẳng vùng trung tâm mặt bằng mắt thường mới chẩn đoán trứng cá đỏ",
+    "Khai thác cảm giác ấm hoặc bỏng rát thoáng qua kết hợp soi da (dermoscopy) tìm giãn mạch",
+    "Sinh thiết da thường quy vùng má để tìm hình ảnh mô bệnh học đặc hiệu khẳng định chẩn đoán",
+    "Ưu tiên chẩn đoán mụn trứng cá thông thường vì tăng sắc tố sau viêm ít gặp trong trứng cá đỏ"
+   ],
+   "a": 1,
+   "e": "Ở các typ da tối màu, ban đỏ và giãn mạch khó nhận thấy bằng mắt thường nên dễ bị chẩn đoán dưới mức. Cần khai thác triệu chứng ấm/bỏng rát thoáng qua, lưu ý tăng sắc tố sau viêm khi tổn thương thoái lui và sử dụng soi da (dermoscopy) để phát hiện giãn mạch; mô bệnh học chỉ hỗ trợ chứ không khẳng định chắc chắn bệnh.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Ở người da màu, cơn đỏ bừng mặt có thể không nhìn thấy rõ nhưng có thể được mô tả về mặt triệu chứng như một cảm giác ấm hoặc bỏng rát thoáng qua ở mặt... Soi da (dermatoscopy) có thể hỗ trợ phát hiện giãn mạch ở các typ da tối màu hơn"
+  },
+  {
+   "q": "Trong cơ chế bệnh sinh của trứng cá đỏ, con đường miễn dịch bẩm sinh và thể viêm (inflammasome) góp phần hình thành ban đỏ, giãn mạch và sẩn mụn mủ. Chuỗi hoạt hóa nào sau đây mô tả đúng cơ chế này?",
+   "o": [
+    "Tăng điều hòa TLR-2 và PAR-2 kích hoạt thể viêm NLRP3, giải phóng IL-1β, TNF-α và prostaglandin E2",
+    "Hoạt hóa miễn dịch thích ứng ưu thế Th2 gây tăng tiết IL-4, IL-13 và huy động bạch cầu ái toan quanh nang lông",
+    "Tăng tiết bã nhờn phụ thuộc androgen và tăng sừng hóa phễu nang lông gây bít tắc hình thành nhân mụn",
+    "Lắng đọng phức hợp miễn dịch chứa IgA và hoạt hóa bổ thể C3 tại thành tiểu động mạch trung bì nông"
+   ],
+   "a": 0,
+   "e": "Trong trứng cá đỏ, các yếu tố kích hoạt kích thích miễn dịch bẩm sinh làm tăng điều hòa PAR-2 và TLR-2, cả hai đều kích hoạt thể viêm NLRP3 dẫn đến giải phóng IL-1β, TNF-α và prostaglandin E2, góp phần tạo sẩn/mụn mủ, đau và bệnh lý mạch máu. Miễn dịch thích ứng trong bệnh thuộc hồ sơ Th1/Th17 chứ không phải Th2, tăng tiết bã/nhân mụn là của mụn trứng cá, còn lắng đọng IgA là của viêm mạch.",
+   "kp": 2,
+   "lvl": "hieu",
+   "ev": "Những sự kiện khởi đầu này làm tăng điều hòa thụ thể hoạt hóa bởi proteinase 2 (PAR-2) và thụ thể dạng Toll 2 (TLR-2)... Cả TLR-2 và PAR-2 đều kích hoạt thể viêm NLRP3 dẫn đến sự giải phóng interleukin 1β (IL-1β), yếu tố hoại tử u α (TNF-α) và prostaglandin E2, góp phần tạo nên sẩn/mụn mủ, đau và bệnh lý mạch máu"
+  },
+  {
+   "q": "Một bệnh nhân trứng cá đỏ mức độ trung bình đến nặng được điều trị bằng kem ivermectin 1% dùng tại chỗ. Tác động điều hòa miễn dịch và vi sinh vật nào đã được chứng minh in vivo khi dùng thuốc này?",
+   "o": [
+    "Tăng biểu hiện gen cathelicidin LL-37 và TLR-2 nhằm tăng cường thực bào diệt mạt Demodex",
+    "Ức chế chọn lọc vi khuẩn Staphylococcus epidermidis nhưng không làm thay đổi mật độ mạt Demodex",
+    "Ức chế chọn lọc miễn dịch thích ứng Th17 nhưng không làm thay đổi mật độ quần thể Demodex",
+    "Giảm đáng kể mật độ Demodex kèm giảm biểu hiện gen IL-8, LL-37, HBD3, TLR4 và TNF-α"
+   ],
+   "a": 3,
+   "e": "Nghiên cứu in vivo chứng minh kem ivermectin 1% tại chỗ vừa làm giảm đáng kể mật độ mạt Demodex ở bệnh nhân trứng cá đỏ trung bình–nặng, vừa làm giảm điều hòa mức độ biểu hiện gen của IL-8, LL-37, HBD3, TLR4 và TNF-α.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "chứng minh sự giảm điều hòa mức độ biểu hiện gen của IL-8, LL-37, HBD3, TLR4 và TNF-α, cùng với sự giảm đáng kể mật độ Demodex ở những bệnh nhân mắc trứng cá đỏ mức độ trung bình đến nặng bằng ivermectin 1% dùng tại chỗ"
+  },
+  {
+   "q": "Nữ 38 tuổi đang điều trị trứng cá đỏ vùng trung tâm mặt xuất hiện đau mắt phải đột ngột, sợ ánh sáng và giảm thị lực; khám thấy ổ loét ở giác mạc. Thái độ xử trí ưu tiên nhất tại thời điểm này là:",
+   "o": [
+    "Chườm ấm, vệ sinh bờ mi và nhỏ nhũ dịch ciclosporin 0,05% hai lần/ngày, hẹn đánh giá lại sau 2 tuần",
+    "Khởi trị ngay doxycycline 100 mg/ngày đường uống và theo dõi tiến triển ổ loét tại phòng khám da liễu",
+    "Chuyển khám chuyên khoa mắt ngay lập tức để đánh giá và xử trí biến chứng giác mạc",
+    "Kê đơn thuốc nhỏ mắt chứa corticosteroid kết hợp nước mắt nhân tạo HP-guar để giảm viêm nhanh"
+   ],
+   "a": 2,
+   "e": "Loét giác mạc, đau đột ngột hoặc suy giảm thị lực ở bệnh nhân trứng cá đỏ thể mắt là tình huống đe dọa thị lực, đòi hỏi chuyển khám chuyên khoa mắt ngay lập tức thay vì tự điều trị bảo tồn, trì hoãn bằng kháng sinh uống hay tự ý nhỏ corticosteroid.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Chuyển khám chuyên khoa mắt ngay lập tức là cần thiết khi có loét giác mạc, đau đột ngột hoặc suy giảm thị lực và khi nghi ngờ trứng cá đỏ thể mắt ở trẻ em"
+  },
+  {
+   "q": "Nam 54 tuổi có các cơn đỏ bừng mặt kịch phát kèm hồi hộp đánh trống ngực, đau đầu, tăng huyết áp từng cơn và vã mồ hôi nhiều. Điểm lâm sàng và xét nghiệm nào giúp phân biệt tình trạng này với cơn đỏ bừng mặt của trứng cá đỏ?",
+   "o": [
+    "Đây là cơn đỏ bừng mặt điển hình của trứng cá đỏ kích hoạt bởi giao cảm; không cần thăm dò toàn thân chuyên sâu",
+    "Trứng cá đỏ không kèm đổ mồ hôi; bệnh cảnh này gợi ý u tủy thượng thận cần định lượng catecholamine/(nor)metanephrine",
+    "Bệnh cảnh này điển hình cho bệnh tăng dưỡng bào (mastocytosis); cần định lượng tryptase huyết tương và sinh thiết da",
+    "Bệnh cảnh này gợi ý hội chứng carcinoid; cần định lượng axit 5-hydroxyindole-acetic (5-HIAA) trong nước tiểu"
+   ],
+   "a": 1,
+   "e": "Đổ mồ hôi không phải đặc điểm của đỏ bừng mặt trong trứng cá đỏ. Tổ hợp tăng huyết áp, hồi hộp đánh trống ngực, đau đầu và đổ mồ hôi gợi ý u tủy thượng thận (cần định lượng catecholamine và (nor)metanephrine); sụt cân kèm tăng 5-HIAA niệu gặp ở hội chứng carcinoid, còn tụt huyết áp kèm tăng tryptase/histamine gặp ở bệnh tăng dưỡng bào.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Đổ mồ hôi không phải là một đặc điểm đi kèm của đỏ bừng mặt trong trứng cá đỏ... Tăng huyết áp, hồi hộp đánh trống ngực, đau đầu, đổ mồ hôi, dư thừa catecholamine và (nor)metanephrine"
+  },
+  {
+   "q": "Nam 62 tuổi có khối phì đại màu đỏ sẫm đến tím, mật độ chắc, nhiễm cộm ở vùng mũi; nghiệm pháp đè kính (diascopy) cho thấy màu 'thạch táo' và mô bệnh học có các u hạt không hoại tử bã đậu với rất ít phản ứng viêm xung quanh. Chẩn đoán phù hợp nhất là:",
+   "o": [
+    "Bệnh sarcoid (lupus pernio)",
+    "Mũi sư tử (rhinophyma) thể mạch máu",
+    "Lupus ban đỏ dạng đĩa (discoid lupus)",
+    "U hạt ở mặt (granuloma faciale)"
+   ],
+   "a": 0,
+   "e": "Lupus pernio (sarcoidosis) biểu hiện phì đại màu đỏ sẫm-tím, chắc, nhiễm cộm, đè kính cho màu 'thạch táo' và mô học có u hạt không hoại tử bã đậu ít viêm quanh. Mũi sư tử thường màu da/hồng với lỗ nang lông giãn lớn; lupus dạng đĩa có bít tắc nang lông và sẹo; u hạt ở mặt đặc trưng bởi nhiều bạch cầu ái toan.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Trong bệnh sarcoid (lupus pernio), mô bị ảnh hưởng cho thấy sự phì đại màu đỏ sẫm - tím với mật độ chắc, nhiễm cộm... nghiệm pháp đè kính (diascopy) cho thấy màu 'thạch táo' (apple-jelly) điển hình... Khám mô bệnh học cho thấy các u hạt không hoại tử bã đậu với rất ít hiện tượng viêm xung quanh"
+  },
+  {
+   "q": "Nữ 34 tuổi bị trứng cá đỏ thể ban đỏ dai dẳng có da mặt nhạy cảm, dễ bỏng rát khi dùng mỹ phẩm. Lời khuyên chăm sóc da hàng ngày nào sau đây là phù hợp nhất cho bệnh nhân?",
+   "o": [
+    "Dùng toner chứa menthol hoặc hoa oải hương sau rửa mặt để làm dịu cảm giác nóng rát",
+    "Chọn mỹ phẩm trang điểm không thấm nước để che phủ vết đỏ bền suốt cả ngày",
+    "Tẩy tế bào chết định kỳ bằng sản phẩm chứa axit glycolic để làm mịn bề mặt da",
+    "Rửa mặt bằng sản phẩm không chứa xà phòng, dùng kem chống nắng khoáng chất SPF tối thiểu 30"
+   ],
+   "a": 3,
+   "e": "Bệnh nhân trứng cá đỏ nên làm sạch da bằng sản phẩm không chứa xà phòng và dùng hàng ngày kem chống nắng phổ rộng UVA/UVB SPF ≥ 30 (kem khoáng chất ZnO/TiO2 thường dung nạp tốt hơn). Cần tránh trang điểm không thấm nước, toner chứa cồn/menthol/hoa oải hương và sản phẩm chứa axit glycolic.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Sử dụng hàng ngày kem chống nắng bảo vệ chống lại cả UVA và UVB, chỉ số chống nắng tối thiểu (SPF) 30... Kem chống nắng khoáng chất với kẽm oxit và/hoặc titan dioxide có xu hướng được dung nạp tốt hơn... Sử dụng các sản phẩm làm sạch da mặt không chứa xà phòng, rửa sạch bằng nước ấm và vỗ nhẹ cho khô"
+  },
+  {
+   "q": "Nữ 40 tuổi mắc trứng cá đỏ có ban đỏ dai dẳng vùng trung tâm mặt gây mặc cảm trong giao tiếp, không kèm sẩn hay mụn mủ. Thuốc bôi tại chỗ bước một nào giúp làm giảm tình trạng đỏ da kéo dài tới 12 giờ nhờ tác dụng co mạch?",
+   "o": [
+    "Kem ivermectin 1% bôi một lần mỗi ngày",
+    "Gel axit azelaic 15% bôi hai lần mỗi ngày",
+    "Gel brimonidine 0,33% bôi một lần mỗi ngày",
+    "Gel metronidazole 0,75% bôi hai lần mỗi ngày"
+   ],
+   "a": 2,
+   "e": "Các thuốc chủ vận thụ thể α-adrenergic tại chỗ như gel brimonidine 0,33% hoặc kem oxymetazoline hydrochloride 1% bôi một lần mỗi ngày có thể làm giảm ban đỏ dai dẳng trong tối đa 12 giờ. Ivermectin, metronidazole và axit azelaic nhắm vào tổn thương viêm sẩn/mụn mủ.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Các thuốc chủ vận thụ thể α-adrenergic tại chỗ như brimonidine hoặc oxymetazoline hydrochloride có thể làm giảm tình trạng đỏ da trong tối đa 12 giờ... Gel brimonidine 0.33% hoặc kem oxymetazoline hydrochloride 1% bôi tại chỗ một lần mỗi ngày"
+  },
+  {
+   "q": "Trong điều trị sẩn và mụn mủ của bệnh trứng cá đỏ, thuốc bôi tại chỗ nào sau đây được khẳng định là KHÔNG có hiệu quả?",
+   "o": [
+    "Kem ivermectin 1%",
+    "Clindamycin bôi tại chỗ",
+    "Gel metronidazole 0,75%",
+    "Bọt axit azelaic 15%"
+   ],
+   "a": 1,
+   "e": "Ivermectin 1%, metronidazole 0,75%/1% và axit azelaic 15%/20% là các lựa chọn bước một hiệu quả cho sẩn và mụn mủ trong trứng cá đỏ, trong khi clindamycin bôi tại chỗ không có hiệu quả đối với tổn thương này.",
+   "kp": 9,
+   "lvl": "hieu",
+   "ev": "Clindamycin bôi tại chỗ không hiệu quả trong điều trị sẩn và mụn mủ của trứng cá đỏ"
+  },
+  {
+   "q": "Nam 55 tuổi bị trứng cá đỏ thể mắt có khô mắt và rối loạn chức năng tuyến meibomius gây giảm tiết lipid màng phim nước mắt. Bên cạnh đắp gạc ấm và vệ sinh bờ mi, loại thuốc nhỏ mắt bước một nào hiệu quả hơn nước muối sinh lý để phục hồi màng phim nước mắt?",
+   "o": [
+    "Thuốc nhỏ mắt chứa hydroxypropyl-guar (HP-guar) nhỏ 4 lần mỗi ngày",
+    "Nhũ dịch nhỏ mắt ciclosporin 0,05% nhỏ một giọt hai lần mỗi ngày",
+    "Thuốc nhỏ mắt azithromycin 1,5% nhỏ một giọt hai lần mỗi ngày",
+    "Thuốc mỡ tacrolimus 0,03% bôi vào bờ mi hai lần mỗi ngày"
+   ],
+   "a": 0,
+   "e": "Vì nước muối sinh lý không thay thế được thành phần lipid cần thiết do rối loạn chức năng tuyến meibomius, thuốc nhỏ mắt chứa hydroxypropyl-guar (HP-guar) dùng 4 lần/ngày là lựa chọn bước một hiệu quả hơn, giúp phục hồi màng phim nước mắt và cải thiện chức năng tuyến meibomius. Ciclosporin 0,05%, azithromycin và tacrolimus bôi bờ mi là các lựa chọn bước hai.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Vì nước muối sinh lý không thay thế được thành phần lipid cần thiết, thuốc nhỏ mắt chứa hydroxypropyl-guar (HP-guar) bốn lần một ngày hiệu quả hơn và có thể phục hồi màng phim nước mắt cũng như cải thiện chức năng tuyến meibomius"
+  },
+  {
+   "q": "Một bé gái 6 tuổi được chẩn đoán trứng cá đỏ có tổn thương sẩn mụn mủ nặng không đáp ứng đầy đủ với thuốc bôi, cần phối hợp điều trị toàn thân. Kháng sinh đường uống nào dưới đây cần TRÁNH chỉ định do giới hạn độ tuổi của trẻ?",
+   "o": [
+    "Azithromycin 5–10 mg/kg một lần mỗi ngày",
+    "Erythromycin 30–50 mg/kg một lần mỗi ngày",
+    "Doxycycline 50–100 mg hai lần mỗi ngày",
+    "Metronidazole 20–30 mg/kg một lần mỗi ngày"
+   ],
+   "a": 2,
+   "e": "Trong bậc thang điều trị trứng cá đỏ ở trẻ em, các kháng sinh nhóm tetracycline (tetracycline, doxycycline, minocycline) không được dùng cho trẻ em dưới 8–9 tuổi; thay vào đó có thể cân nhắc azithromycin, erythromycin hoặc metronidazole đường uống.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Doxycycline 50–100 mg hai lần mỗi ngày*... Không dùng cho trẻ em dưới 8–9 tuổi"
+  },
+  {
+   "q": "Phụ nữ 27 tuổi mang thai tuần thứ 18 đột ngột bùng phát các mảng ban đỏ nhiễm cộm xuất huyết kèm nhiều sẩn, mụn mủ, cục và nang đau trên mặt (trứng cá đỏ tối cấp). Phác đồ toàn thân nào được gợi ý cho bệnh nhân trong thai kỳ để kiểm soát viêm và hạn chế sẹo?",
+   "o": [
+    "Đơn trị liệu bằng azithromycin đường uống giảm liều dần trong 12 tuần",
+    "Doxycycline 40 mg giải phóng biến đổi một lần mỗi ngày trong 12 tuần",
+    "Đơn trị liệu bằng clarithromycin đường uống kéo dài trong 12 tuần",
+    "Kháng sinh nhóm macrolide đường uống phối hợp corticosteroid đường uống"
+   ],
+   "a": 3,
+   "e": "Doxycycline chống chỉ định tuyệt đối trong thai kỳ, clarithromycin chưa có bằng chứng hiệu quả trong trứng cá đỏ, còn đơn trị liệu kháng sinh đường uống (kể cả azithromycin) có thể không đủ hiệu quả đối với trứng cá đỏ tối cấp. Do đó, trong thai kỳ được gợi ý phối hợp kháng sinh nhóm macrolide đường uống với corticosteroid đường uống (hoặc điều trị tại chỗ).",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Trong thời kỳ mang thai, sự kết hợp giữa kháng sinh đường uống như nhóm macrolide với corticosteroid đường uống hoặc điều trị tại chỗ được gợi ý, vì đơn trị liệu bằng kháng sinh đường uống có thể không đủ hiệu quả"
+  },
+  {
+   "q": "Nữ 32 tuổi tự ý bôi kem clobetasol propionate kéo dài 7 tháng lên mặt; hiện xuất hiện ban đỏ cố định, giãn mạch, teo da cùng sẩn mụn mủ và bùng phát kịch phát mỗi lần ngừng bôi. Hướng xử trí cốt yếu nhất cho bệnh nhân này là:",
+   "o": [
+    "Giảm dần sang corticosteroid hoạt lực yếu như hydrocortisone 1% và duy trì kéo dài để phòng tái phát",
+    "Ngừng corticosteroid tại chỗ kết hợp pimecrolimus hoặc metronidazole bôi, có thể thêm kháng sinh uống 4–8 tuần",
+    "Ngừng steroid và chỉ dùng kem dưỡng ẩm phục hồi hàng rào da, tránh hoàn toàn thuốc bôi hay kháng sinh toàn thân",
+    "Bôi thêm kem ivermectin 1% kết hợp brimonidine 0,33% trong khi vẫn tiếp tục bôi clobetasol tại vùng đỏ nhiều"
+   ],
+   "a": 1,
+   "e": "Điều trị bệnh da mặt dạng trứng cá đỏ do corticosteroid đòi hỏi phải ngừng thuốc steroid tại chỗ (ngừng nhanh hoặc giảm liều dần chứ không duy trì kéo dài), kết hợp pimecrolimus hoặc metronidazole tại chỗ và có thể bổ sung kháng sinh uống (doxycycline, tetracycline hoặc azithromycin) trong 4–8 tuần để giảm bùng phát do cai thuốc.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Quản lý điều trị bao gồm ngừng dùng steroid tại chỗ cùng với việc sử dụng pimecrolimus bôi tại chỗ, metronidazole hoặc các dạng phối hợp của chúng. Việc bổ sung kháng sinh đường uống như doxycycline, tetracycline hoặc azithromycin trong 4–8 tuần (4–8 weeks) có thể giúp tăng cường làm sạch thương tổn và giảm các đợt bùng phát do cai thuốc"
+  },
+  {
+   "q": "Đặc điểm nào giúp phân biệt lupus ban đỏ rải rác dạng hạt ở mặt (LMDF) với trứng cá đỏ thể u hạt?",
+   "o": [
+    "Thường gặp ở nam giới trẻ tuổi, không có đỏ bừng mặt hay ban đỏ nền, mô học có u hạt hoại tử bã đậu",
+    "Thường gặp ở người trung niên cả hai giới, tăng nặng rõ bởi yếu tố kích hoạt và hay kèm tổn thương mắt",
+    "Mô học đặc trưng bởi nhiều mạt Demodex trong nang lông kèm các u hạt nhỏ không hoại tử bã đậu",
+    "Phân bố chủ yếu quanh miệng có vùng chừa lại sát viền môi và đáp ứng tốt hơn với tetracycline so với steroid uống"
+   ],
+   "a": 0,
+   "e": "LMDF thường gặp ở nam giới trẻ tuổi, không có đỏ bừng mặt, ban đỏ nền, tăng nặng bởi các yếu tố kích hoạt hay thương tổn mắt của trứng cá đỏ; mô học có u hạt lớn có bã đậu/không bã đậu (trong khi thể u hạt có Demodex và u hạt nhỏ hơn không hoại tử bã đậu), dễ để lại sẹo và thường đáp ứng tốt hơn với corticosteroid uống hoặc dapsone so với tetracycline.",
+   "kp": 14,
+   "lvl": "nho",
+   "ev": "LMDF thường biểu hiện ở nam giới trẻ tuổi... Mô bệnh học cho thấy các u hạt lớn có bã đậu và không bã đậu... thể sau được phân biệt bởi sự hiện diện của Demodex và các u hạt nhỏ hơn không hoại tử bã đậu... không có các đặc điểm của trứng cá đỏ như đỏ bừng mặt, ban đỏ nền và sự tăng nặng do các yếu tố kích hoạt của trứng cá đỏ hoặc thương tổn ở mắt"
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c089_05",
+   "img": "c089_05",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng mũi cho thấy biến đổi phì đại nhẹ với bề mặt dạng da cam (peau d’orange) của các lỗ nang lông nổi rõ (a) và biến đổi phì đại nặng gây biến dạng mũi (b). Theo phân loại kiểu hình của trứng cá đỏ, biến đổi phì đại thuộc nhóm nào?",
+   "o": [
+    "Đặc điểm chẩn đoán (chỉ cần đơn độc đã đủ để chẩn đoán trứng cá đỏ)",
+    "Đặc điểm phụ (chỉ mang tính chất hỗ trợ, không có giá trị chẩn đoán)",
+    "Biến đổi thứ phát sau viêm (không được xếp vào nhóm tiêu chuẩn chẩn đoán kiểu hình)",
+    "Đặc điểm chính (cần phối hợp ít nhất hai đặc điểm mới đủ chẩn đoán)"
+   ],
+   "a": 0,
+   "e": "Theo Bảng 89-1, các biến đổi phì đại (như mũi sư tử) cùng với ban đỏ dai dẳng vùng trung tâm mặt là hai đặc điểm chẩn đoán — chỉ cần có ít nhất một đặc điểm này là đủ tiêu chuẩn chẩn đoán trứng cá đỏ. Thể phì đại không xảy ra ở trẻ em.",
+   "cap": "Hình 89-5: (a) Các biến đổi phì đại nhẹ cho thấy hình ảnh dạng da cam (peau d’orange) của các nang lông mũi nổi rõ. (b) Các biến đổi phì đại nặng cho thấy sự biến dạng mũi.",
+   "ev": "Trứng cá đỏ có thể được chẩn đoán khi có ít nhất [2,3]: - Một đặc điểm chẩn đoán... Các biến đổi phì đại"
+  },
+  {
+   "id": "c089_08",
+   "img": "c089_08",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng vùng mắt cho thấy vảy tiết và vảy dạng cổ áo quanh gốc lông mi kèm giãn mạch bờ mi và cương tụ kết mạc. Tiêu chuẩn chẩn đoán tối thiểu nào sau đây xác nhận trứng cá đỏ thể mắt?",
+   "o": [
+    "Cảm giác khô mắt kèm đóng vảy dạng cổ áo đơn độc ở một bên mi mắt",
+    "Sự kết hợp của giãn mạch bờ mi và cương tụ kết mạc vùng gian khe mi",
+    "Viêm bờ mi nhẹ kèm triệu chứng ngứa và chảy nước mắt khi ra ngoài nắng",
+    "Tắc nghẽn tuyến meibomius đơn thuần không kèm bất thường mạch máu"
+   ],
+   "a": 1,
+   "e": "Tiêu chuẩn chẩn đoán tối thiểu cho trứng cá đỏ thể mắt bao gồm hoặc là sự kết hợp của giãn mạch bờ mi và cương tụ kết mạc gian khe mi, hoặc là viêm củng mạc với các bất thường ở giác mạc.",
+   "cap": "Hình 89-8: Trứng cá đỏ thể mắt: (a) hình thành vảy tiết và vảy dạng cổ áo quanh gốc lông mi; và (b) giãn mạch bờ mi và cương tụ kết mạc.",
+   "ev": "Tiêu chuẩn chẩn đoán tối thiểu cho trứng cá đỏ thể mắt bao gồm hoặc là sự kết hợp của giãn mạch bờ mi và cương tụ kết mạc gian khe mi, hoặc là viêm củng mạc với các bất thường ở giác mạc"
+  },
+  {
+   "id": "c089_21",
+   "img": "c089_21",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng cho thấy các sẩn và mụn mủ quanh miệng kèm vùng chừa lại sát viền môi và trong các rãnh má-môi, đồng thời có tổn thương quanh ổ mắt. Yếu tố tiền sử nào thường gặp nhất trước khi khởi phát bệnh cảnh này?",
+   "o": [
+    "Tiếp xúc kéo dài với tia cực tím ngoài trời mà không dùng kem chống nắng",
+    "Uống trên 25 đơn vị rượu mỗi tuần kèm ăn nhiều thức ăn cay nóng",
+    "Sử dụng kéo dài corticosteroid dưới dạng bôi tại chỗ, đường hít hoặc nhỏ mắt",
+    "Dùng thuốc giãn mạch đường uống nhóm chẹn kênh canxi hoặc niacin kéo dài"
+   ],
+   "a": 2,
+   "e": "Đây là bệnh cảnh điển hình của viêm da quanh các lỗ tự nhiên ở mặt (PD). Trong hầu hết các trường hợp PD đều có tiền sử sử dụng kéo dài corticosteroid (tại chỗ, đường hít hoặc thuốc nhỏ mắt), ban đầu có thể đỡ nhưng sau đó làm bệnh kéo dài dai dẳng và bùng phát khi ngừng.",
+   "cap": "Hình 89-21: (a) Viêm da quanh miệng cho thấy các sẩn/mụn mủ quanh miệng. (b) Viêm da quanh miệng cho thấy các sẩn/mụn mủ với vùng chừa lại quanh môi và trong các rãnh má-môi cùng ở trên cằm. (c) Viêm da quanh ổ mắt (Dermatitis periorbitalis).",
+   "ev": "Trong hầu hết các trường hợp PD, có tiền sử sử dụng kéo dài corticosteroid (dùng tại chỗ, đường hít hoặc thuốc nhỏ mắt)."
+  },
+  {
+   "id": "c089_02",
+   "img": "c089_02",
+   "kind": "giaiphaubenh",
+   "q": "Mẫu sinh thiết da cho thấy tăng mật độ các tuyến bã nhờn, các cấu trúc mao mạch giãn rộng và tăng sinh cùng thâm nhiễm tế bào viêm dạng lympho – tương bào. Hình ảnh mô bệnh học này đặc trưng cho thể lâm sàng nào của trứng cá đỏ?",
+   "o": [
+    "Trứng cá đỏ thể ban đỏ giãn mạch",
+    "Trứng cá đỏ thể sẩn mụn mủ",
+    "Trứng cá đỏ thể u hạt",
+    "Trứng cá đỏ thể phì đại"
+   ],
+   "a": 3,
+   "e": "Mô bệnh học thể phì đại đặc trưng bởi xơ hóa, tăng mật độ/phì đại các tiểu thùy tuyến bã nhờn với cấu trúc tuyến bình thường, các mao mạch giãn rộng tăng sinh và thâm nhiễm viêm lympho – tương bào.",
+   "cap": "Hình 89-2: Sinh thiết cho thấy tăng mật độ tuyến bã nhờn, các cấu trúc mạch mao mạch giãn rộng và tăng sinh cũng như thâm nhiễm tế bào viêm dạng lympho - tương bào. Được sự cho phép của TS. S. Forchhammer, Eberhard Karls University Tübingen, Tübingen, Đức.",
+   "ev": "Thể phì đại được đặc trưng bởi hiện tượng xơ hóa và các tiểu thùy tuyến bã phì đại với cấu trúc tuyến bình thường"
+  }
+ ]
+}

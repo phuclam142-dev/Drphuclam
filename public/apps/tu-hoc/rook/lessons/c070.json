@@ -1,0 +1,317 @@
+{
+ "ch": 70,
+ "section": 6,
+ "title_vi": "Rối loạn di truyền của collagen, elastin và chất nền trung bì",
+ "title_en": "Genetic Disorders of Collagen, Elastin and Dermal Matrix",
+ "src": "Rook 8th ed (2010)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân biệt các thể bệnh da nhão (cutis laxa) di truyền và mắc phải cùng các hội chứng tiêu sợi đàn hồi khu trú, sụp mí (blepharochalasis, hội chứng Ascher)",
+  "Chẩn đoán, phát hiện biến chứng mắt – mạch máu và quản lý u giả vàng sợi đàn hồi (PXE) cùng các hội chứng giả PXE mắc phải và thoái hóa sợi đàn hồi do ánh nắng",
+  "Vận dụng tiêu chuẩn Ghent để chẩn đoán hội chứng Marfan, phân biệt với homocystinuria và hội chứng Loeys–Dietz, cũng như quản lý nguy cơ động mạch chủ",
+  "Phân loại các thể hội chứng Ehlers–Danlos (cổ điển, tăng động, mạch máu, gù vẹo cột sống, arthrochalasia, dermatosparaxis, nha chu, thiếu tenascin-X) dựa trên lâm sàng, siêu cấu trúc và gen bệnh",
+  "Nhận biết hội chứng sừng chẩm, thiếu hụt prolidase, tạo xương bất toàn (OI), dày da cốt hóa và viêm đa sụn tái phát (cùng hội chứng MAGIC)"
+ ],
+ "read": [
+  {
+   "t": "Sinh lý sợi đàn hồi, phân loại da lỏng lẻo và bệnh da nhão toàn thân (Generalized cutis laxa)"
+  },
+  {
+   "t": "Tiêu sợi đàn hồi dạng đốm (Anetoderma) và các thể tiêu sợi đàn hồi khu trú khác"
+  },
+  {
+   "t": "Viêm da mí nhão (Blepharochalasis) và hội chứng Ascher"
+  },
+  {
+   "t": "U giả vàng sợi đàn hồi (Pseudoxanthoma elasticum), các hội chứng giả PXE và hội chứng Williams–Beuren"
+  },
+  {
+   "t": "Thoái hóa sợi đàn hồi do ánh nắng (Actinic elastosis), u hạt ánh nắng và elastofibroma"
+  },
+  {
+   "t": "Hội chứng Marfan (Marfan's syndrome) và các bệnh lý liên quan đến fibrillin / TGF-β"
+  },
+  {
+   "t": "Hội chứng Ehlers–Danlos (Ehlers–Danlos syndrome): phân loại Villefranche, cơ chế phân tử và xử trí"
+  },
+  {
+   "t": "Hội chứng sừng chẩm, thiếu hụt prolidase, tạo xương bất toàn, dày da cốt hóa, viêm đa sụn tái phát và xơ hóa (Fibromatoses)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phân loại và cơ chế bệnh da nhão toàn thân (Generalized cutis laxa)?",
+   "a": "Đặc trưng bởi da nhão, chảy xệ (vẻ mặt 'chó săn' già trước tuổi) và mất sợi đàn hồi trung bì (thiếu elastin nhưng vi sợi bình thường). Di truyền trội NST thường (ELN, FBLN5: nhẹ hơn, khởi phát muộn); lặn typ I (FBLN4, FBLN5: nặng, khí phế thũng, tâm phế mạn, túi thừa, phình mạch); lặn typ II (ATP6V0A2: rối loạn glycosyl hóa, thóp rộng); lặn typ III (de Barsy: đục giác mạc, chậm tâm thần vận động). Thể mắc phải gặp sau mày đay/phù mạch, dị ứng thuốc, đa u tủy xương, SLE, bệnh coeliac, amyloidosis hoặc dùng D-penicillamine (kể cả qua nhau thai)."
+  },
+  {
+   "q": "Phân biệt da nhão (cutis laxa) với hội chứng Costello và hội chứng da nhăn nheo?",
+   "a": "Hội chứng Costello (đột biến HRAS) có da nhão rõ ở bàn tay và bàn chân, khớp duỗi quá mức, mặt thô, sụp mi hai bên, chậm phát triển và mụn cóc vùng mặt, nhưng sợi elastin hoàn toàn bình thường dưới kính hiển vi quang học và điện tử. Hội chứng da nhăn nheo (wrinkly skin) giống cutis laxa typ II nhưng da nhăn khu trú chủ yếu ở bụng, bàn tay, bàn chân và không có thóp rộng đóng muộn."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, xét nghiệm và mô học của bệnh tiêu sợi đàn hồi dạng đốm (Anetoderma)?",
+   "a": "Vùng da nhão khu trú do mất mô đệm trung bì (dát teo nhăn nheo ấn ngón tay hụt lún qua vòng da lành xung quanh). Phân chia Jadassohn–Pellizzari (có viêm trước) và Schweninger–Buzzi nay chỉ còn ý nghĩa lịch sử. Anetoderma nguyên phát liên quan mạnh với kháng thể kháng phospholipid (cần xét nghiệm hội chứng kháng phospholipid để điều trị phù hợp như aspirin). Mô học: tiêu sợi đàn hồi khu trú từ vùng dưới nhú bì, đại thực bào thực bào sợi đàn hồi."
+  },
+  {
+   "q": "Các thể tiêu sợi đàn hồi khu trú khác, blepharochalasis và hội chứng Ascher?",
+   "a": "Tiêu sợi đàn hồi trung bì vô căn gây da nhăn kiểu giấy nhàu ở nữ trẻ/trung niên. PECL (tiêu sợi đàn hồi sau viêm và da nhão) gặp ở trẻ gái da đen vùng nhiệt đới, nghi phản ứng với côn trùng đốt. Tiêu sợi đàn hồi quanh nang lông liên quan chủng Staphylococcus epidermidis tiết elastase hoặc sẹo mụn. Da nhão dạng u hạt (granulomatous slack skin) thực chất là u lympho da. Blepharochalasis: sưng mí trên tái diễn không đau quanh dậy thì rồi teo nhão; khi kết hợp phì đại môi trên (tuyến nước bọt môi) và có thể phì đại tuyến giáp gọi là hội chứng Ascher."
+  },
+  {
+   "q": "Cơ chế di truyền và chuyển hóa của u giả vàng sợi đàn hồi (PXE)?",
+   "a": "PXE (hội chứng Grönblad–Strandberg) di truyền lặn NST thường do đột biến gen ABCC6 (MRP6) trên NST 16p13.1, mã hóa protein vận chuyển xuyên màng thuộc họ ABC. ABCC6 biểu hiện chủ yếu (nếu không muốn nói duy nhất) ở gan và thận; thiếu ABCC6 gây tích tụ chất chuyển hóa dẫn đến vôi hóa tiến triển các sợi đàn hồi ở trung bì giữa, thành mạch máu và màng Bruch của mắt."
+  },
+  {
+   "q": "Lâm sàng, quản lý PXE và phân biệt với PXE đục thủng mắc phải?",
+   "a": "Sẩn vàng 1–3 mm dạng 'da gà'/'đá cuội' ở cổ, nách, nếp gấp; rãnh cằm sâu ở người dưới 30 tuổi; vệt dạng mạch võng mạc (angioid streaks) và đốm da báo; xơ vữa sớm, đau cách hồi, xuất huyết tiêu hóa. Quản lý: lưới Amsler phát hiện sớm giảm thị lực, laser quang đông ngừa xuất huyết võng mạc, kiểm soát huyết áp/lipid, tránh chấn thương mắt và gắng sức tăng áp lực đột ngột. PXE đục thủng mắc phải (gặp quanh rốn ở phụ nữ da đen béo phì sinh nhiều con) đào thải sợi đàn hồi ngắn, xoắn, vôi hóa ưa kiềm, khác với EPS có sợi lớn, không vôi hóa, ưa eosin và thẳng."
+  },
+  {
+   "q": "Thoái hóa sợi đàn hồi do ánh nắng (Actinic elastosis) và u hạt ánh nắng (Actinic granuloma)?",
+   "a": "Actinic elastosis do phơi nhiễm tích lũy UV/hồng ngoại: tăng phì đại sợi đàn hồi thoái hóa (bắt kháng thể kháng elastin HB8, tăng MMP-1), gây da cổ dày vàng chia rãnh hình thoi (cutis rhomboidalis nuchae), hội chứng Favre–Racouchot (mụn đầu đen quanh hốc mắt) và nốt sẩn vôi hóa ở rìa ngón tay (DPCE). Tretinoin bôi làm giảm MMP-1, phục hồi fibrillin-1 và collagen I/VII. U hạt ánh nắng (O'Brien) là mảng vòng trên da tổn thương nắng gồm 3 vùng (ngoài thoái hóa nắng, bờ đại thực bào/khổng lồ thực bào sợi thoái hóa, trong mất sạch sợi đàn hồi), mô bào có hoạt tính lysozyme rất thấp hoặc âm tính (trái ngược hoạt tính dồi dào ở u hạt vòng) và không xếp hàng rào gọn."
+  },
+  {
+   "q": "Chẩn đoán hội chứng Marfan và phân biệt với homocystinuria?",
+   "a": "Hội chứng Marfan di truyền trội NST thường do đột biến gen fibrillin-1 (FBN1, 15q21.1), làm tăng biểu hiện TGF-β gây hại. Chẩn đoán dựa trên tiêu chuẩn Ghent (tiêu chuẩn chính ở 2 cơ quan và có liên quan cơ quan thứ 3), khám dấu hiệu ngón cái, cổ tay. Lệch thủy tinh thể trong Marfan thường hướng lên trên; nếu kèm cận thị hoặc lệch thủy tinh thể hướng xuống dưới phải nghĩ tới homocystinuria. Vì xét nghiệm sàng lọc nước tiểu không đáng tin cậy, cần định lượng trực tiếp nồng độ methionine và homocysteine trong máu."
+  },
+  {
+   "q": "Quản lý biến chứng tim mạch và thai kỳ trong hội chứng Marfan?",
+   "a": "Bệnh nhân cần theo dõi định kỳ bởi bác sĩ tim mạch, mắt và chỉnh hình; tử vong sớm thường do tách hoặc vỡ động mạch chủ lên (tuổi trung bình khoảng 30). Dùng chẹn beta làm chậm giãn động mạch chủ và phẫu thuật thay thế trước khi đường kính vượt quá 5,5–6,0 cm. Losartan (đối kháng thụ thể angiotensin II typ I) có tác dụng kháng TGF-β và đã đảo ngược giãn gốc động mạch chủ ở chuột thiếu fibrillin. Không nên mang thai vì nguy cơ di truyền 50% cho thai và nguy cơ vỡ mạch máu."
+  },
+  {
+   "q": "Hội chứng Ehlers–Danlos thể cổ điển (I/II) và thể tăng động khớp (III)?",
+   "a": "Thể cổ điển (AD) phần lớn do đột biến COL5A1 hoặc COL5A2 (collagen V điều hòa đường kính sợi collagen I); kính hiển vi điện tử thấy bó sợi không đều với sợi hỗn hợp lớn hình 'bông cải'. Da mềm như nhung, giãn quá mức nhưng co hồi bình thường, vết thương tạo sẹo teo rộng kiểu 'giấy cuốn thuốc lá', giả u nhầy mềm (molluscoid pseudotumours) và nốt cầu vôi hóa (spheroids). Thể tăng động khớp (III, AD) đánh giá bằng thang điểm Beighton (≥ 4/9 là tăng động), có thể thiếu một phần tenascin-X ở 5–10% nữ giới và một số ca kháng thuốc tê tại chỗ."
+  },
+  {
+   "q": "Hội chứng Ehlers–Danlos thể mạch máu (IV) và hội chứng Loeys–Dietz?",
+   "a": "EDS thể mạch máu (AD, đột biến COL3A1) gây mỏng da (còn ~25% bình thường), trong mờ lộ tĩnh mạch, nét mặt già sớm (acrogeric), dễ bầm tím nhưng da KHÔNG giãn quá mức và chỉ tăng động khớp nhỏ bàn tay/chân. Nguy cơ cao vỡ tự phát động mạch lớn, đại tràng (thường sigma) và tử cung khi mang thai; trung vị sống còn 48 năm. Chống chỉ định chụp mạch xâm lấn, mang thai, thể thao va chạm và nghiệm pháp Valsalva. Khi lâm sàng giống EDS mạch máu nhưng collagen typ III bình thường, cần nghĩ tới hội chứng Loeys–Dietz (đột biến TGFBR1/TGFBR2)."
+  },
+  {
+   "q": "Các thể Ehlers–Danlos hiếm gặp khác (VI, VII, VIII, thiếu tenascin-X)?",
+   "a": "Thể gù vẹo cột sống (VI, AR): đột biến gen lysyl hydroxylase (PLOD) làm giảm tạo liên kết chéo hydroxylysine ở collagen I/III, tăng tỷ lệ pyridinoline bất thường trong nước tiểu, giòn nhãn cầu, giác mạc hình nón; một số ca đáp ứng vitamin C (ascorbic acid) uống. Thể arthrochalasia (VIIA/B, AD): mất exon 6 gen COL1A1/COL1A2, sợi collagen góc cạnh, trật khớp háng bẩm sinh hai bên. Thể dermatosparaxis (VIIC, AR): đột biến ADAMTS2, da cực kỳ giòn dễ rách, sợi hình 'chữ tượng hình'. Thể nha chu (VIII, AD): tụt lợi mất răng sớm + mảng sắc tố trước xương chày. Thiếu tenascin-X (AR, TNXB): da giãn, trật khớp nhưng không có sẹo teo."
+  },
+  {
+   "q": "Hội chứng sừng chẩm (Occipital horn syndrome) và Thiếu hụt prolidase?",
+   "a": "Hội chứng sừng chẩm (trước đây gọi là cutis laxa liên kết X hoặc EDS IX) là rối loạn lặn liên kết X cùng alen với bệnh Menkes do đột biến ATP7A vận chuyển đồng nội bào, làm giảm hoạt tính lysyl oxidase phụ thuộc đồng (đồng và ceruloplasmin huyết thanh thấp), gây túi thừa bàng quang, thoát vị bẹn, da hơi nhão và gai xương chẩm ở tuổi thiếu niên. Thiếu prolidase (AR, đột biến PEPD) làm suy giảm thoái hóa collagen: chậm phát triển trí tuệ, da xốp rỗ, loét chân mạn tính và thải ồ ạt imidodipeptide niệu; bôi proline tại chỗ giúp lành ổ loét."
+  },
+  {
+   "q": "Tạo xương bất toàn (Osteogenesis imperfecta) và Bệnh dày da cốt hóa (Pachydermoperiostosis)?",
+   "a": "Tạo xương bất toàn (OI) 80–90% do đột biến COL1A1/COL1A2 gây gãy xương giòn, củng mạc xanh, điếc, sinh ngà bất toàn. Typ IA (AD): phổ biến nhất, củng mạc xanh, điếc sớm, ít biến dạng; typ II: tử vong chu sinh; typ III: biến dạng tiến triển nặng, củng mạc xanh lúc nhỏ nhưng bình thường khi trưởng thành; typ IV (AD): nhẹ, củng mạc bình thường (không xanh), hay có sinh ngà bất toàn và hiếm điếc. Điều trị chuẩn bằng bisphosphonate. Bệnh dày da cốt hóa (hội chứng Touraine–Solente–Golé) gồm ngón tay dùi trống, dày trụ cẳng chân/cẳng tay, cốt hóa màng xương đối xứng, tăng tiết bã/viêm nang lông."
+  },
+  {
+   "q": "Viêm đa sụn tái phát (Relapsing polychondritis) và hội chứng MAGIC?",
+   "a": "Viêm hủy sụn không nhiễm trùng qua trung gian tự miễn (kháng thể kháng collagen typ II). Chẩn đoán khi có ≥ 3/6 tiêu chuẩn: viêm sụn vành tai (dấu hiệu phân biệt với viêm mô tế bào là CHỪA DÁI TAI), viêm sụn mũi (biến dạng mũi yên ngựa), viêm sụn thanh khí phế quản, viêm mắt (thượng củng mạc, mống mắt), tổn thương ốc tai–tiền đình, viêm khớp không bào mòn. Giai đoạn tái phát tăng thải mucopolysaccharide axit niệu; điều trị corticoid (prednisone 30 mg/ngày), dapsone, colchicine, methotrexate, kháng TNF. Hội chứng MAGIC là thể chồng lấp giữa viêm đa sụn tái phát và bệnh Behçet (loét miệng–sinh dục kèm viêm sụn)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bé trai 18 tháng tuổi có da nhão chảy xệ thành nếp lớn ở mặt ('bộ mặt chó săn'), cổ, bụng và đùi, kèm thoát vị bẹn, túi thừa bàng quang và khí phế thũng nặng tiến triển sớm; cha mẹ khỏe mạnh. Đột biến gen nào nhiều khả năng gây thể bệnh này nhất?",
+   "o": [
+    "ELN gây bệnh di truyền trội nhiễm sắc thể thường",
+    "FBLN4 hoặc FBLN5 gây thể lặn nhiễm sắc thể thường nặng",
+    "ATP7A gây rối loạn vận chuyển đồng nội bào",
+    "COL5A1 gây rối loạn lắp ráp sợi collagen typ I"
+   ],
+   "a": 1,
+   "e": "Thể cutis laxa di truyền lặn nhiễm sắc thể thường typ I thường nặng hơn thể trội, kèm khí phế thũng, túi thừa bàng quang/tiêu hóa và phình mạch sớm, do đột biến FBLN4 hoặc FBLN5. ELN gây thể trội thường nhẹ và khởi phát muộn hơn; ATP7A gây hội chứng sừng chẩm; COL5A1 gây hội chứng Ehlers–Danlos thể cổ điển.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Both fibulin-4 and some fibulin-5 mutations cause the more severe autosomal recessive phenotype"
+  },
+  {
+   "q": "Trẻ 2 tuổi chậm phát triển thể chất sau sinh, khó ăn nặng, khuôn mặt thô, sụp mi hai bên, mụn cóc vùng mặt, da nhão nổi bật ở bàn tay và bàn chân kèm khớp duỗi quá mức. Sinh thiết da cho thấy các sợi elastin bình thường dưới cả kính hiển vi quang học và điện tử. Chẩn đoán phù hợp nhất là:",
+   "o": [
+    "Cutis laxa di truyền lặn typ II (ATP6V0A2)",
+    "Hội chứng de Barsy (cutis laxa lặn typ III)",
+    "Hội chứng Costello (đột biến HRAS)",
+    "Cutis laxa mắc phải do D-penicillamine từ mẹ"
+   ],
+   "a": 2,
+   "e": "Hội chứng Costello đặc trưng bởi da nhão ở bàn tay và bàn chân, khớp duỗi quá mức, mặt thô, mụn cóc mặt và chậm phát triển nhưng sợi elastin bình thường dưới kính hiển vi quang học và điện tử. Cutis laxa thực sự (typ II, de Barsy, do penicillamine) đều có đứt đoạn hoặc thiếu hụt sợi đàn hồi trên mô học.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "In Costello’s syndrome there is skin laxity, especially on hands and feet, with joint hyperextensibility, but the elastin fibres are normal under both light and electron microscopy"
+  },
+  {
+   "q": "Nữ 28 tuổi xuất hiện nhiều dát hồng bầu dục 1–2 cm ở thân mình và cánh tay, dần phai màu thành các mảng teo nhăn nheo màu trắng xám, khi ấn ngón tay vào có cảm giác hụt lún qua vòng da bình thường xung quanh. Không ghi nhận bệnh lý da viêm hay nhiễm trùng trước đó. Xét nghiệm tầm soát quan trọng nhất cần chỉ định cho bệnh nhân này là:",
+   "o": [
+    "Bộ xét nghiệm hội chứng kháng phospholipid",
+    "Định lượng nồng độ α1-antitrypsin huyết thanh",
+    "Định lượng nồng độ đồng và ceruloplasmin huyết thanh",
+    "Đo tỷ lệ lysyl và hydroxylysyl pyridinoline trong nước tiểu"
+   ],
+   "a": 0,
+   "e": "Anetoderma nguyên phát có mối liên quan chặt chẽ với kháng thể kháng phospholipid (có hoặc không kèm tình trạng tăng đông), do đó cần tầm soát hội chứng kháng phospholipid để dự phòng huyết khối (như dùng aspirin). Các xét nghiệm còn lại dùng cho cutis laxa mắc phải, hội chứng sừng chẩm hoặc EDS thể gù vẹo cột sống.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "In patients with primary anetoderma it is important to test for antiphospholipid syndrome and treat appropriately, for example with aspirin."
+  },
+  {
+   "q": "Nam 16 tuổi từ tuổi dậy thì xuất hiện nhiều đợt sưng nề mí mắt trên không đau kéo dài 2–3 ngày, để lại da mí trên nhão, teo, nhăn nheo và giãn mạch; kèm môi trên phì đại mềm dạng thùy và tuyến giáp to. Chẩn đoán hội chứng phù hợp nhất là:",
+   "o": [
+    "Hội chứng Melkersson–Rosenthal",
+    "Hội chứng Grönblad–Strandberg",
+    "Hội chứng Williams–Beuren",
+    "Hội chứng Ascher"
+   ],
+   "a": 3,
+   "e": "Hội chứng Ascher là sự kết hợp giữa blepharochalasis (nhão da mí mắt sau các đợt phù mí tái diễn) với phì đại tiến triển môi trên do tăng sản và viêm tuyến nước bọt môi, đôi khi kèm phì đại tuyến giáp. Melkersson–Rosenthal gồm phù môi hạt, liệt mặt và lưỡi nứt nẻ; Grönblad–Strandberg là PXE; Williams–Beuren là hẹp ĐMC trên van và mặt elfin.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Ascher’s syndrome is the association of blepharochalasis with progressive enlargement of the upper lip due to hypertrophy and inflammation of the labial salivary glands"
+  },
+  {
+   "q": "U giả vàng sợi đàn hồi (PXE) di truyền lặn nhiễm sắc thể thường do đột biến gen ABCC6 (MRP6) mã hóa chất vận chuyển xuyên màng họ ABC. Protein ABCC6 bình thường được biểu hiện chủ yếu ở cơ quan nào sau đây?",
+   "o": [
+    "Nguyên bào sợi trung bì và tế bào cơ trơn mạch máu",
+    "Gan và thận",
+    "Biểu mô sắc tố võng mạc và màng Bruch",
+    "Tế bào nội mô mao mạch và tuyến mồ hôi"
+   ],
+   "a": 1,
+   "e": "ABCC6 được biểu hiện chủ yếu (nếu không nói là duy nhất) ở gan và thận; sự thiếu hụt ABCC6 làm tích tụ một số chất chuyển hóa trong tuần hoàn dẫn tới vôi hóa thứ phát sợi đàn hồi, cho thấy PXE thực chất là bệnh chuyển hóa nguyên phát.",
+   "kp": 4,
+   "lvl": "nho",
+   "ev": "ABCC6 is expressed primarily, if not exclusively, in the liver and kidneys and absence of normal ABCC6 may allow certain metabolic compounds to accumulate, resulting in progressive calcification of elastic fibres."
+  },
+  {
+   "q": "Nữ 46 tuổi người da đen, béo phì và sinh nhiều con, có mảng tăng sắc tố bờ rõ kèm các sẩn vàng bề mặt sùi nứt quanh rốn; ấn mép tổn thương rỉ ít dịch. Không có vệt dạng mạch võng mạc hay tiền sử gia đình PXE. Sinh thiết thấy đào thải qua thượng bì các sợi đàn hồi ngắn, đứt đoạn, xoắn và vôi hóa ưa kiềm ở trung bì giữa. Đặc điểm mô học nào giúp phân biệt tổn thương này với elastosis perforans serpiginosa (EPS)?",
+   "o": [
+    "Sợi đàn hồi trong EPS vôi hóa nặng hơn và tập trung ở hạ bì",
+    "PXE đục thủng luôn kèm lắng đọng amyloid quanh mạch máu nhú bì",
+    "Trong EPS, các sợi đàn hồi bất thường lớn, không vôi hóa, ưa eosin và thẳng",
+    "Trong PXE đục thủng chỉ có đào thải bó collagen thoái hóa ưa kiềm"
+   ],
+   "a": 2,
+   "e": "Trong PXE đục thủng mắc phải quanh rốn, có hiện tượng đào thải qua thượng bì các sợi đàn hồi ngắn, đứt đoạn, xoắn, vôi hóa và ưa kiềm ở trung bì giữa; ngược lại, trong EPS các sợi đàn hồi lại lớn bất thường, không vôi hóa, ưa eosin và thẳng.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "in perforating PXE there is TEE of altered basophilic, calcified, elastic fibres, which are short, fragmented, curled and predominantly in the mid-dermis, whereas in elastosis perforans serpiginosa the fibres are abnormally large, non-calcified, eosinophilic and straight."
+  },
+  {
+   "q": "Nam 66 tuổi làm nông ngoài trời nhiều năm có mảng hình vòng bờ gồ nhẹ đường kính 4 cm trên nền da cổ dày vàng do nắng. Sinh thiết cắt ngang bờ vòng thấy 3 vùng: ngoài cùng là thoái hóa sợi đàn hồi do nắng, vùng bờ có mô bào và tế bào khổng lồ ăn sợi thoái hóa, vùng trung tâm mất sạch sợi đàn hồi và không thấy xếp hàng rào (palisading). Đặc điểm hóa mô giúp phân biệt bệnh này với u hạt vòng (granuloma annulare) là:",
+   "o": [
+    "Hoạt tính lysozyme trong mô bào vùng viêm tối thiểu hoặc không có",
+    "Nhuộm Perls dương tính mạnh trong bào tương các tế bào khổng lồ",
+    "Lắng đọng mucin trung tâm tăng gấp nhiều lần so với u hạt vòng",
+    "Hoạt tính lysozyme trong mô bào vùng viêm tăng mạnh và dương tính lan tỏa"
+   ],
+   "a": 0,
+   "e": "U hạt ánh nắng (O'Brien's granuloma) khu trú ở vùng da thoái hóa do nắng, thâm nhiễm không xếp hàng rào gọn gàng và đặc biệt các mô bào có rất ít hoặc không có hoạt tính lysozyme, trái ngược với hoạt tính lysozyme dồi dào ở mô bào của u hạt vòng.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "There is minimal or no lysozyme activity in the histiocytes in the inflammatory area of actinic granuloma, in contrast with those of granuloma annulare, which exhibit abundant lysozyme activity"
+  },
+  {
+   "q": "Nam 24 tuổi có dáng người cao gầy kiểu Marfan, ngón tay dài, vòm khẩu cái cao, cận thị và lệch thủy tinh thể hướng xuống dưới. Xét nghiệm sàng lọc nước tiểu trước đó âm tính. Xét nghiệm đặc hiệu cần làm ngay để chẩn đoán phân biệt với bệnh lý chuyển hóa có nguy cơ huyết khối mạch vành và mạch não sớm là:",
+   "o": [
+    "Đo hoạt độ enzyme lysyl hydroxylase trong nguyên bào sợi nuôi cấy",
+    "Định lượng procollagen typ III aminopropeptide trong huyết thanh",
+    "Giải trình tự gen TGFBR1 và TGFBR2 tìm hội chứng Loeys–Dietz",
+    "Định lượng nồng độ methionine và homocysteine trong máu"
+   ],
+   "a": 3,
+   "e": "Cần nghĩ đến homocystinuria ở bệnh nhân có dáng Marfan kèm cận thị hoặc lệch thủy tinh thể hướng xuống dưới (trong khi Marfan kinh điển lệch hướng lên trên). Sàng lọc nước tiểu không đáng tin cậy nên phải đo nồng độ methionine và homocysteine máu để điều trị kịp thời, giảm nguy cơ huyết khối mạch vành/não.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Homocystinuria should be considered in marfanoid patients with myopia or downward ectopia lentis. Urine screening is unreliable; blood levels of methionine and homocysteine should be measured."
+  },
+  {
+   "q": "Trong nghiên cứu điều trị hội chứng Marfan, thuốc nào thuộc nhóm đối kháng thụ thể angiotensin II typ I có tác dụng kháng TGF-β và đã cho thấy khả năng đảo ngược tình trạng giãn gốc động mạch chủ ở mô hình chuột thiếu hụt fibrillin?",
+   "o": [
+    "Propranolol",
+    "Losartan",
+    "Amlodipine",
+    "Enalapril"
+   ],
+   "a": 1,
+   "e": "Losartan là thuốc đối kháng thụ thể angiotensin II typ I có tác dụng kháng TGF-β; khi dùng sau sinh cho chuột thiếu hụt fibrillin-1, thuốc giúp đảo ngược giãn gốc động mạch chủ (bên cạnh chẹn beta kinh điển làm chậm tiến triển giãn mạch).",
+   "kp": 8,
+   "lvl": "hieu",
+   "ev": "Losartan, an angiotensin II type I receptor antagonist has antiTGF-β effects and, if administered postnatally to fibrillin-deficient mice, reverses aortic root dilatation"
+  },
+  {
+   "q": "Bé gái 11 tuổi có da mịn như nhung, kéo giãn quá mức nhưng co hồi lại bình thường; vết rách nhỏ ở trán và khuỷu để lại sẹo teo mỏng rộng kiểu 'giấy cuốn thuốc lá' kèm các giả u mềm xanh xám trên vùng tì đè và trật khớp tái diễn. Tổn thương gen thường gặp nhất ở thể bệnh Ehlers–Danlos này là:",
+   "o": [
+    "Đột biến mất exon 6 gen COL1A1 hoặc COL1A2",
+    "Đột biến gen COL3A1 làm giảm tổng hợp collagen typ III",
+    "Đột biến gen COL5A1 hoặc COL5A2 mã hóa chuỗi α của collagen typ V",
+    "Đột biến gen ADAMTS2 gây thiếu procollagen N-proteinase"
+   ],
+   "a": 2,
+   "e": "Bệnh cảnh điển hình của hội chứng Ehlers–Danlos thể cổ điển (I/II), trong đó có tới một nửa số bệnh nhân mang đột biến COL5A1 hoặc COL5A2 mã hóa chuỗi α1 và α2 của collagen typ V (giúp điều hòa đường kính sợi collagen typ I) và tạo sợi hình 'bông cải' dưới kính hiển vi điện tử.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Up to half of all classical EDS patients have mutations in COL5A1 or COL5A2, which encode the α1 and α2 chains of type V collagen, respectively."
+  },
+  {
+   "q": "Nam 27 tuổi có da mỏng trong mờ, lộ rõ tĩnh mạch dưới da, dễ bầm tím, mũi nhọn và mắt trũng nhưng da KHÔNG giãn quá mức; nhập viện cấp cứu vì tách động mạch chủ bụng tự phát. Sinh thiết và nuôi cấy nguyên bào sợi cho thấy cấu trúc và tổng hợp collagen typ III hoàn toàn bình thường. Chẩn đoán cần nghĩ tới hàng đầu là:",
+   "o": [
+    "Hội chứng Loeys–Dietz",
+    "EDS thể gù vẹo cột sống (typ VI)",
+    "EDS thể thiếu hụt tenascin-X",
+    "Hội chứng sừng chẩm (EDS typ IX cũ)"
+   ],
+   "a": 0,
+   "e": "Hội chứng Loeys–Dietz (đột biến gen thụ thể TGF-β là TGFBR1 hoặc TGFBR2) có kiểu hình chồng lấp với Marfan (typ I) hoặc EDS thể mạch máu (typ II), do đó cần nghĩ tới Loeys–Dietz ở bất kỳ bệnh nhân nào có kiểu hình giống EDS mạch máu nhưng collagen typ III bình thường.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Therefore Loeys-Dietz syndrome should be considered in any vascular EDS phenotype with normal collagen III."
+  },
+  {
+   "q": "Bé trai 6 tuổi có gù vẹo cột sống nặng, khớp tăng động quá mức, da mềm giãn quá mức và tiền sử vỡ nhãn cầu sau chấn thương nhẹ. Xét nghiệm cho thấy đột biến gen PLOD gây thiếu hụt lysyl hydroxylase và bất thường tỷ lệ pyridinoline niệu. Thuốc uống bổ trợ nào có thể cải thiện phần nào biểu hiện ở một số bệnh nhân thuộc thể bệnh này?",
+   "o": [
+    "Kẽm sulfat uống liều cao",
+    "Axit ascorbic (vitamin C) đường uống",
+    "Proline đường uống liều cao",
+    "Pyridoxine (vitamin B6) đường uống"
+   ],
+   "a": 1,
+   "e": "EDS thể gù vẹo cột sống (typ VI, di truyền lặn NST thường) do thiếu hụt lysyl hydroxylase làm giảm hydroxyl hóa lysyl ở collagen I và III; một số bệnh nhân đáp ứng với điều trị axit ascorbic (vitamin C) nhờ tác dụng điều hòa sinh tổng hợp collagen.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Some patients respond to treatment with ascorbic acid, which regulates collagen biosynthesis"
+  },
+  {
+   "q": "Nữ 19 tuổi chậm phát triển trí tuệ, nhiễm trùng hô hấp tái diễn, da cẳng chân xốp rỗ có sẹo kèm nhiều ổ loét cẳng chân mạn tính kháng trị. Xét nghiệm phát hiện thải trừ ồ ạt imidodipeptide trong nước tiểu và thiếu hụt hoạt độ men prolidase trong hồng cầu. Điều trị tại chỗ nào đã cho thấy hiệu quả trên các ổ loét cẳng chân khó lành trong bệnh lý này?",
+   "o": [
+    "Tacrolimus 0,1% dạng mỡ bôi ngày 2 lần",
+    "Tretinoin 0,1% dạng kem bôi hàng ngày",
+    "Axit ascorbic (vitamin C) 10% bôi tại chỗ",
+    "Proline bôi tại chỗ lên ổ loét"
+   ],
+   "a": 3,
+   "e": "Thiếu hụt prolidase (đột biến PEPD) làm rối loạn tái sử dụng proline trong thoái hóa collagen. Dù uống proline không cải thiện lâm sàng, nhưng proline bôi tại chỗ đã được sử dụng thành công cho các ổ loét cẳng chân kháng trị ở bệnh nhân thiếu prolidase.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Topical proline has been successfully applied to the leg ulcers"
+  },
+  {
+   "q": "Trong phân loại bệnh tạo xương bất toàn (Osteogenesis imperfecta - OI), thể nào đặc trưng bởi di truyền trội nhiễm sắc thể thường, biểu hiện gãy xương nhẹ, củng mạc mắt BÌNH THƯỜNG (không xanh), thường kèm sinh ngà bất toàn (dentinogenesis imperfecta) và hiếm khi bị điếc?",
+   "o": [
+    "Typ IA",
+    "Typ IB",
+    "Typ IV",
+    "Typ III"
+   ],
+   "a": 2,
+   "e": "OI typ IV giống typ I về lâm sàng và di truyền trội NST thường, nhưng củng mạc không xanh (bình thường), sinh ngà bất toàn rất thường gặp và hiếm bị điếc. Typ IA và IB có củng mạc xanh và hay điếc sớm (IB có thêm sinh ngà bất toàn); typ III có củng mạc xanh khi nhỏ và biến dạng xương tiến triển nặng.",
+   "kp": 13,
+   "lvl": "nho",
+   "ev": "Type IV: Mild form with normal sclerae. This condition is similar to type I in clinical features and inheritance, but the sclerae are not blue, dentinogenesis imperfecta is frequent and deafness is rare."
+  },
+  {
+   "q": "Nam 42 tuổi nhiều lần nhập viện vì vành tai phải sưng đỏ, nóng, đau dữ dội dễ nhầm với viêm mô tế bào, kèm viêm thượng củng mạc mắt và đau khớp ngoại vi nhỏ. Dấu hiệu thực thể nào tại tai giúp bác sĩ da liễu phân biệt đặc trưng viêm đa sụn tái phát với viêm mô tế bào vành tai?",
+   "o": [
+    "Dái tai (ear lobe) hoàn toàn không bị viêm sưng",
+    "Dái tai sưng đỏ căng bóng lan nhanh xuống góc hàm",
+    "Có mụn nước thành chùm ở dái tai và ống tai ngoài",
+    "Sưng đỏ và đau khu trú rõ rệt ở vùng dái tai"
+   ],
+   "a": 0,
+   "e": "Trong viêm đa sụn tái phát giai đoạn cấp, phần sụn vành tai sưng đỏ đau rất giống viêm mô tế bào nhưng dái tai (không có sụn) hoàn toàn được chừa lại — đây là dấu hiệu phân biệt lâm sàng rất hữu ích.",
+   "kp": 14,
+   "lvl": "hieu",
+   "ev": "During the acute stage, the affected area is swollen, red and tender, and may be mistaken for cellulitis... Sparing of the ear lobe is a useful differentiating sign."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,380 @@
+{
+  "ch": 152,
+  "section": 13,
+  "title_vi": "Da và các rối loạn của hệ hô hấp",
+  "title_en": "The Skin and Disorders of the Respiratory System",
+  "src": "Rook 10th ed (bản dịch VN)",
+  "updated": "2026-11-29",
+  "objectives": [
+    "Trình bày được mối liên quan giữa bệnh da và bệnh phổi trong các bệnh tự miễn và viêm mạch",
+    "Nhận biết tổn thương phổi trong GPA, EGPA, MPA và bệnh Behçet",
+    "Nhận biết các biểu hiện hô hấp của bệnh Birt–Hogg–Dubé, Sweet, móng vàng và sarcoidosis",
+    "Nêu các biến chứng hô hấp đe dọa tính mạng trong pemphigus cận ung thư",
+    "Liên hệ thiếu hụt α1-antitrypsin và các hội chứng di truyền với bệnh phổi"
+  ],
+  "read": [
+    {
+      "t": "Các rối loạn dị ứng (Allergic disorders)"
+    },
+    {
+      "t": "Các rối loạn tự miễn (Autoimmune disorders)"
+    },
+    {
+      "t": "Viêm mạch (Vasculitis)"
+    },
+    {
+      "t": "Nhiễm trùng (Infections)"
+    },
+    {
+      "t": "Các rối loạn bẩm sinh và di truyền (Congenital and inherited disorders)"
+    },
+    {
+      "t": "Các bệnh da tăng bạch cầu trung tính (Neutrophilic dermatoses)"
+    },
+    {
+      "t": "Các bệnh hệ thống khác (Other systemic diseases)"
+    },
+    {
+      "t": "Các rối loạn khác (Miscellaneous disorders)"
+    }
+  ],
+  "points": [
+    {
+      "q": "Bệnh phổi gặp ở khoảng bao nhiêu bệnh nhân xơ cứng bì hệ thống?",
+      "a": "Khoảng 70% đến 90% bệnh nhân"
+    },
+    {
+      "q": "Viêm đa sụn tái phát có cơ chế bệnh sinh như thế nào?",
+      "a": "Tự kháng thể chống collagen type II; có khả năng gây tử vong"
+    },
+    {
+      "q": "Hội chứng kháng synthetase gồm những biểu hiện nào?",
+      "a": "Viêm da cơ/viêm đa cơ, bệnh phổi mô kẽ, viêm khớp, hiện tượng Raynaud"
+    },
+    {
+      "q": "Tổn thương da trong u hạt kèm viêm đa mạch (GPA) gặp ở tỷ lệ nào?",
+      "a": "Ở 30–60% bệnh nhân"
+    },
+    {
+      "q": "Hội chứng Churg–Strauss (EGPA) có đặc điểm gì?",
+      "a": "Hen, viêm mũi, tăng bạch cầu ái toan trên 10%, tổn thương da dạng nốt hoặc ban xuất huyết"
+    },
+    {
+      "q": "Xuất huyết phế nang trong viêm đa vi mạch (MPA) gặp ở mức nào?",
+      "a": "Có thể xảy ra ở tối đa một phần ba số bệnh nhân"
+    },
+    {
+      "q": "Viêm tắc tĩnh mạch trong Behçet báo hiệu nguy cơ gì về phổi?",
+      "a": "Phình động mạch phổi, vì khoảng 80% bệnh nhân có biến chứng này cũng bị viêm tắc tĩnh mạch"
+    },
+    {
+      "q": "Kén khí phổi và tràn khí màng phổi liên quan đến hội chứng nào?",
+      "a": "Hội chứng Birt–Hogg–Dubé"
+    },
+    {
+      "q": "Triệu chứng chính của tổn thương phổi trong hội chứng Sweet là gì?",
+      "a": "Khó thở, ho và mệt mỏi toàn thân"
+    },
+    {
+      "q": "Hội chứng móng vàng gây các biểu hiện hô hấp nào?",
+      "a": "Khó thở hoặc ho, tràn dịch màng phổi, giãn phế quản, nhiễm trùng phổi và xoang mạn tính"
+    },
+    {
+      "q": "Hạch rốn phổi to cùng hồng ban nút gợi ý bệnh nào?",
+      "a": "Sarcoidosis cấp tính (hội chứng Löfgren)"
+    },
+    {
+      "q": "Bệnh u hạt dạng u lympho có tổn thương da ở tỷ lệ nào?",
+      "a": "25–50% trường hợp, thường ở chi"
+    },
+    {
+      "q": "Suy hô hấp trong pemphigus cận ung thư có ý nghĩa gì?",
+      "a": "Có thể là nguyên nhân gây tử vong"
+    },
+    {
+      "q": "Thiếu hụt α1-antitrypsin kiểu ZZ liên quan đến những gì?",
+      "a": "Viêm mô mỡ dưới da với khí phế thũng và xơ gan"
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Nữ 48 tuổi mắc xơ cứng bì hệ thống lan tỏa, khó thở khi gắng sức tăng dần trong 1 năm. Nhận định đúng về bệnh phổi trong bệnh này là:",
+      "o": [
+        "Hiếm gặp, chỉ khoảng dưới 10% bệnh nhân",
+        "Gặp ở khoảng 30–40% bệnh nhân",
+        "Rất phổ biến, khoảng 70–90% bệnh nhân",
+        "Chỉ gặp ở thể khu trú, hầu như không có ở thể lan tỏa"
+      ],
+      "a": 2,
+      "e": "Bệnh hô hấp gặp với tỷ lệ 70–90% và gồm bệnh phổi mô kẽ cùng tăng áp lực động mạch phổi, nên khó thở ở người xơ cứng bì cần nghĩ tới tổn thương phổi.",
+      "kp": 0,
+      "lvl": "apdung",
+      "ev": "Bệnh hô hấp là biểu hiện lâm sàng phổ biến thứ hai của xơ cứng bì hệ thống (Chương 54), với tỷ lệ hiện mắc từ 70% đến 90% [1]."
+    },
+    {
+      "q": "Nam 40 tuổi bị viêm sụn vành tai tái phát, khó thở rít khi hít vào. Cơ chế bệnh gây tổn thương sụn là:",
+      "o": [
+        "Tự kháng thể chống lại collagen type II",
+        "Lắng đọng IgA ở thành mạch máu nhỏ",
+        "Tắc mạch do huyết khối tĩnh mạch sâu",
+        "Nhiễm trùng mạn tính với Mycobacterium trong sụn"
+      ],
+      "a": 0,
+      "e": "Viêm đa sụn tái phát do tự kháng thể chống collagen type II, và có khả năng gây tử vong nên cần theo dõi đường thở.",
+      "kp": 1,
+      "lvl": "apdung",
+      "ev": "Viêm đa sụn tái phát (Chương 155) [6] là do các tự kháng thể chống lại collagen type II và là một bệnh có khả năng gây tử vong."
+    },
+    {
+      "q": "Nữ 52 tuổi viêm da cơ, bệnh phổi mô kẽ, viêm khớp và hiện tượng Raynaud, xét nghiệm dương tính kháng thể kháng synthetase. Hội chứng phù hợp nhất là:",
+      "o": [
+        "Hội chứng Sjögren",
+        "Hội chứng kháng synthetase",
+        "Hội chứng Riley–Day",
+        "Hội chứng Birt–Hogg–Dubé"
+      ],
+      "a": 1,
+      "e": "Các biểu hiện khớp, phổi, Raynaud cùng viêm da cơ với kháng thể kháng synthetase là bộ ba đặc trưng của hội chứng kháng synthetase.",
+      "kp": 2,
+      "lvl": "apdung",
+      "ev": "Hội chứng kháng synthetase bao gồm viêm da cơ (hoặc viêm đa cơ) kèm theo bệnh phổi mô kẽ, viêm khớp và hiện tượng Raynaud [8]."
+    },
+    {
+      "q": "Nam 35 tuổi GPA có ban xuất huyết và nốt dưới da ở chân. Tỷ lệ bệnh nhân GPA có tổn thương da như vậy là:",
+      "o": [
+        "Khoảng 5–10% bệnh nhân",
+        "Khoảng 80–95% bệnh nhân",
+        "Gần như 100% bệnh nhân",
+        "Khoảng 30–60% bệnh nhân"
+      ],
+      "a": 3,
+      "e": "Tổn thương da gặp ở khoảng 30–60% bệnh nhân GPA, gồm ban xuất huyết, nốt dưới da và vết loét.",
+      "kp": 3,
+      "lvl": "apdung",
+      "ev": "Tổn thương da hiện diện ở 30–60% bệnh nhân, bao gồm viêm mạch có ban xuất huyết, các nốt dưới da và vết loét (Chương 100)."
+    },
+    {
+      "q": "Nữ 45 tuổi hen phế quản, viêm mũi, tăng bạch cầu ái toan trên 10%, sờ thấy ban xuất huyết và nốt dưới da. Hướng chẩn đoán nào phù hợp nhất?",
+      "o": [
+        "Viêm u hạt tăng bạch cầu ái toan kèm viêm đa mạch (EGPA)",
+        "Viêm đa vi mạch (MPA)",
+        "Bệnh Behçet có loét miệng và sinh dục",
+        "Hội chứng Sweet có ban đau và sốt"
+      ],
+      "a": 0,
+      "e": "Hen, viêm mũi, tăng bạch cầu ái toan và tổn thương da dạng nốt hoặc ban xuất huyết đặc trưng cho EGPA.",
+      "kp": 4,
+      "lvl": "apdung",
+      "ev": "Tình trạng hiếm gặp này bao gồm viêm mũi, hen phế quản, viêm phổi kẽ, sốt, mệt mỏi khó chịu, tăng bạch cầu ái toan (thường trên 10%) và viêm mạch lan tỏa, có thể gây ra các tổn thương da, bệnh thần kinh và bệnh tim hoặc ít phổ biến hơn là bệnh thận."
+    },
+    {
+      "q": "Nam 60 tuổi có MPA, ho ra máu và thâm nhiễm phổi lan tỏa trên X-quang. Biến chứng đe dọa tính mạng cần nghĩ tới là:",
+      "o": [
+        "Hẹp dưới thanh môn đơn thuần",
+        "Tràn khí màng phổi tự phát",
+        "Xuất huyết phế nang",
+        "Kén khí thùy trên bẩm sinh"
+      ],
+      "a": 2,
+      "e": "Xuất huyết phế nang có thể gặp ở tối đa một phần ba bệnh nhân MPA, và ho ra máu kèm thâm nhiễm lan tỏa gợi ý điều này.",
+      "kp": 5,
+      "lvl": "apdung",
+      "ev": "Xuất huyết phế nang có thể xảy ra ở tối đa một phần ba số bệnh nhân MPA [16]."
+    },
+    {
+      "q": "Nam 30 tuổi mắc Behçet, viêm tắc tĩnh mạch sâu tái phát và ho ra máu. Biến chứng phổi cần đặc biệt cảnh giác là:",
+      "o": [
+        "Hội chứng Löfgren",
+        "Hẹp thanh quản bẩm sinh",
+        "Kén khí lan tỏa hai phế trường",
+        "Phình động mạch phổi"
+      ],
+      "a": 3,
+      "e": "Viêm tắc tĩnh mạch là dấu chỉ điểm cho nguy cơ phình động mạch phổi trong Behçet, nên ho ra máu ở người này gợi ý điều đó.",
+      "kp": 6,
+      "lvl": "apdung",
+      "ev": "Viêm tắc tĩnh mạch có thể là một dấu chỉ điểm cho sự gia tăng nguy cơ phình động mạch phổi vì khoảng 80% bệnh nhân có biến chứng này cũng bị viêm tắc tĩnh mạch [20]."
+    },
+    {
+      "q": "Bệnh nhân có kén khí phổi và tràn khí màng phổi tái phát, cần nghĩ đến hội chứng nào trong các lựa chọn?",
+      "o": [
+        "Hội chứng Birt–Hogg–Dubé",
+        "Hội chứng Sjögren",
+        "Hội chứng Riley–Day",
+        "Hội chứng móng vàng"
+      ],
+      "a": 0,
+      "e": "Kén khí phổi và tràn khí màng phổi có thể xảy ra trong hội chứng Birt–Hogg–Dubé.",
+      "kp": 7,
+      "lvl": "hieu",
+      "ev": "Kén khí ở phổi và tràn khí màng phổi có thể xảy ra trong hội chứng Birt–Hogg–Dubé (Chương 78 và 154)."
+    },
+    {
+      "q": "Nữ 55 tuổi có tổn thương da tăng bạch cầu trung tính, nay khó thở, ho và mệt mỏi toàn thân, X-quang có thâm nhiễm. Hướng nghĩ đến hội chứng nào?",
+      "o": [
+        "Hội chứng Löfgren",
+        "Hội chứng móng vàng",
+        "Hội chứng Sweet",
+        "Hội chứng Riley–Day"
+      ],
+      "a": 2,
+      "e": "Trong hội chứng Sweet, khó thở, ho và mệt mỏi là triệu chứng phổi chính, phù hợp với bệnh nhân này.",
+      "kp": 8,
+      "lvl": "apdung",
+      "ev": "Trong hội chứng Sweet, các triệu chứng lâm sàng chính của tổn thương phổi là khó thở, ho và mệt mỏi toàn thân."
+    },
+    {
+      "q": "Người có móng vàng kèm tràn dịch màng phổi và giãn phế quản mạn tính. Hội chứng nào phù hợp nhất?",
+      "o": [
+        "Hội chứng Sjögren",
+        "Hội chứng móng vàng",
+        "Hội chứng Riley–Day",
+        "Hội chứng Löfgren"
+      ],
+      "a": 1,
+      "e": "Móng vàng kết hợp với tràn dịch màng phổi, giãn phế quản và nhiễm trùng phổi mạn tính.",
+      "kp": 9,
+      "lvl": "apdung",
+      "ev": "Hội chứng móng vàng (Hình 152-5) kết hợp với một loạt các bất thường về hô hấp đa dạng bao gồm khó thở hoặc ho, tràn dịch màng phổi, giãn phế quản cùng các nhiễm trùng phổi và xoang mạn tính [38]."
+    },
+    {
+      "q": "Nam 30 tuổi có hạch rốn phổi to và hồng ban nút ở cẳng chân, khởi phát cấp. Chẩn đoán phù hợp nhất là:",
+      "o": [
+        "Hội chứng Sweet",
+        "Hội chứng móng vàng",
+        "Viêm mạch IgA",
+        "Sarcoidosis cấp tính (hội chứng Löfgren)"
+      ],
+      "a": 3,
+      "e": "Hạch rốn phổi to cùng hồng ban nút là biểu hiện sarcoidosis cấp tính, tức hội chứng Löfgren.",
+      "kp": 10,
+      "lvl": "apdung",
+      "ev": "Hạch rốn phổi to xảy ra cùng với hồng ban nút trong sarcoidosis cấp tính (hội chứng Löfgren)."
+    },
+    {
+      "q": "Bệnh u hạt dạng u lympho (lymphomatoid granulomatosis) có tổn thương da ở tỷ lệ nào?",
+      "o": [
+        "25–50% trường hợp",
+        "Dưới 1% trường hợp",
+        "Trên 90% trường hợp",
+        "Không bao giờ xảy ra"
+      ],
+      "a": 0,
+      "e": "Tổn thương da gặp ở 25–50% trường hợp và thường ở các chi.",
+      "kp": 11,
+      "lvl": "hieu",
+      "ev": "Tổn thương da hiện diện trong 25–50% trường hợp, điển hình ở các chi, và bao gồm các tổn thương thâm nhiễm phẳng hoặc dạng nốt có thể trở nên hoại tử và loét."
+    },
+    {
+      "q": "Bệnh nhân pemphigus cận ung thư có tổn thương niêm mạc và viêm tiểu phế quản, nay suy hô hấp tiến triển. Điểm cần nhớ nhất là:",
+      "o": [
+        "Suy hô hấp có thể là nguyên nhân gây tử vong",
+        "Tổn thương phổi luôn lành tính và tự khỏi",
+        "Không liên quan đến tổn thương niêm mạc",
+        "Chỉ do nhiễm trùng thứ phát và không cần theo dõi"
+      ],
+      "a": 0,
+      "e": "Suy hô hấp trong PNP đặc biệt quan trọng vì có thể gây tử vong.",
+      "kp": 12,
+      "lvl": "apdung",
+      "ev": "Suy hô hấp trong pemphigus cận ung thư (PNP) đặc biệt quan trọng vì nó có thể là nguyên nhân gây tử vong ở những bệnh nhân mắc rối loạn này."
+    },
+    {
+      "q": "Người 40 tuổi kiểu gen ZZ có viêm mô mỡ dưới da và khó thở tiến triển. Cần nghĩ đến bệnh phổi nào?",
+      "o": [
+        "Khí phế thũng",
+        "Bệnh Darier",
+        "Hội chứng Sweet",
+        "Viêm đa sụn tái phát"
+      ],
+      "a": 0,
+      "e": "Thiếu hụt α1-antitrypsin kiểu ZZ liên kết viêm mô mỡ dưới da với khí phế thũng và xơ gan.",
+      "kp": 13,
+      "lvl": "apdung",
+      "ev": "Thiếu hụt α1-antitrypsin, đặc biệt là kiểu gen ZZ, liên kết viêm mô mỡ dưới da với khí phế thũng và xơ gan [25]."
+    }
+  ],
+  "imgq": [
+    {
+      "id": "c152_01",
+      "img": "c152_01",
+      "kind": "lamsang",
+      "q": "Hình 152-1 mô tả tình trạng nào?",
+      "o": [
+        "Phù mạch cấp tính và mày đay khổng lồ",
+        "Bọng nước căng trên nền ban đỏ",
+        "Loét niêm mạc miệng và sinh dục",
+        "Dày sừng lòng bàn tay"
+      ],
+      "a": 0,
+      "e": "Chú thích hình nêu phù mạch cấp tính và mày đay khổng lồ.",
+      "cap": "Hình 152-1: Phù mạch cấp tính và mày đay khổng lồ.",
+      "ev": "Hình 152-1: Phù mạch cấp tính và mày đay khổng lồ."
+    },
+    {
+      "id": "c152_02",
+      "img": "c152_02",
+      "kind": "giaiphaubenh",
+      "q": "Hình 152-2 minh họa bệnh nào?",
+      "o": [
+        "Viêm đa sụn tái phát kèm tổn thương sụn vành tai",
+        "Viêm u hạt tăng bạch cầu ái toan kèm viêm đa mạch (EGPA)",
+        "Hội chứng móng vàng kèm tràn dịch màng phổi",
+        "Bệnh Behçet kèm loét miệng và sinh dục tái phát"
+      ],
+      "a": 1,
+      "e": "Chú thích hình nêu EGPA (Churg–Strauss).",
+      "cap": "Hình 152-2: Viêm u hạt tăng bạch cầu ái toan kèm viêm đa mạch (EGPA / Churg–Strauss).",
+      "ev": "Hình 152-2: Viêm u hạt tăng bạch cầu ái toan kèm viêm đa mạch (EGPA / Churg–Strauss)."
+    },
+    {
+      "id": "c152_03",
+      "img": "c152_03",
+      "kind": "lamsang",
+      "q": "Hình 152-3 minh họa bệnh Behçet với loét ở đâu?",
+      "o": [
+        "Lòng bàn tay, gan bàn chân và các kẽ ngón",
+        "Mặt duỗi cẳng tay và vùng khuỷu tay hai bên",
+        "Khẩu cái cứng và bìu cùng vùng da quanh sinh dục",
+        "Mí mắt, kết mạc và thanh quản hai bên"
+      ],
+      "a": 2,
+      "e": "Chú thích nêu loét ở khẩu cái cứng và vùng bìu/sinh dục.",
+      "cap": "Hình 152-3: Bệnh Behçet kèm theo loét ở (a) khẩu cái cứng và (b) bìu cùng vùng da quanh sinh dục.",
+      "ev": "Hình 152-3: Bệnh Behçet kèm theo loét ở (a) khẩu cái cứng và (b) bìu cùng vùng da quanh sinh dục."
+    },
+    {
+      "id": "c152_04",
+      "img": "c152_04",
+      "kind": "lamsang",
+      "q": "Hình 152-4 cho thấy đặc điểm gì ở cổ?",
+      "o": [
+        "Vảy da dày màu vàng ở vùng cổ và gáy",
+        "Mảng mày đay hình tròn lan rộng ở cổ",
+        "Bọng nước căng trên nền ban đỏ ở vùng cổ",
+        "Các hàng sẩn trung bì dạng đường thẳng điển hình"
+      ],
+      "a": 3,
+      "e": "Chú thích nêu các hàng sẩn trung bì dạng đường thẳng ở cổ trong phù niêm xơ cứng.",
+      "cap": "Hình 152-4: Phù niêm xơ cứng (Scleromyxoedema) với các hàng sẩn trung bì dạng đường thẳng điển hình ở cổ.",
+      "ev": "Hình 152-4: Phù niêm xơ cứng (Scleromyxoedema) với các hàng sẩn trung bì dạng đường thẳng điển hình ở cổ."
+    },
+    {
+      "id": "c152_05",
+      "img": "c152_05",
+      "kind": "lamsang",
+      "q": "Hình 152-5 minh họa tổn thương móng ở đâu?",
+      "o": [
+        "Móng các ngón tay và các ngón chân",
+        "Niêm mạc miệng và lưỡi hai bên",
+        "Vùng nếp gấp bẹn và nách hai bên",
+        "Lòng bàn tay và lòng bàn chân"
+      ],
+      "a": 0,
+      "e": "Chú thích nêu móng các ngón tay và ngón chân.",
+      "cap": "Hình 152-5: Hội chứng móng vàng ảnh hưởng đến móng của (a) các ngón tay và (b) các ngón chân.",
+      "ev": "Hình 152-5: Hội chứng móng vàng ảnh hưởng đến móng của (a) các ngón tay và (b) các ngón chân."
+    }
+  ],
+  "gen": "claude-haiku+sonnet"
+}

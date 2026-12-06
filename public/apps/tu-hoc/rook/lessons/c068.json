@@ -1,0 +1,317 @@
+{
+ "ch": 68,
+ "section": 6,
+ "title_vi": "Các rối loạn sắc tố di truyền",
+ "title_en": "Genetic Disorders of Pigmentation",
+ "src": "Rook 8th ed (2010)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Giải thích cơ sở siêu cấu trúc của màu da thể chất giữa các chủng tộc và hai đáp ứng sắc tố với tia cực tím (IPD và sạm nắng muộn)",
+  "Chẩn đoán phân biệt các hội chứng tàn nhang và đa nốt ruồi son di truyền hoặc mắc phải (Peutz–Jeghers, LEOPARD, Carney, Cronkhite–Canada, Laugier–Hunziker)",
+  "Nhận diện đặc điểm lâm sàng, mô bệnh học và đột biến gen của sắc tố dầm dề, thiếu máu Fanconi, McCune–Albright, rối loạn sắc tố hình lưới và u xơ thần kinh",
+  "Phân biệt tăng sắc tố trong bệnh nội tiết, bệnh hệ thống, thiếu dinh dưỡng và do thuốc (Addison, Nelson, huyết sắc tố, thiếu B12, pellagra, thuốc chống sốt rét, chlorpromazine, arsenic)",
+  "Chẩn đoán phân biệt và xử trí các rối loạn giảm và mất sắc tố bẩm sinh lẫn mắc phải (bạch tạng, Chédiak–Higashi, Hermansky–Pudlak, piebaldism, Waardenburg, xơ cứng củ, Ito, bạch biến, nơ-vi quầng)"
+ ],
+ "read": [
+  {
+   "t": "Sắc tố da thể chất, siêu cấu trúc melanosome và đáp ứng với tia UV (Constitutive skin colour & photoprotection)"
+  },
+  {
+   "t": "Tàn nhang và các hội chứng đa nốt ruồi son (Ephelides, Lentiginosis: LEOPARD, Peutz–Jeghers, Carney, Cronkhite–Canada, Laugier–Hunziker)"
+  },
+  {
+   "t": "Sắc tố dầm dề (Incontinentia pigmenti), thiếu máu Fanconi và hội chứng McCune–Albright"
+  },
+  {
+   "t": "Các rối loạn tăng sắc tố hình lưới và bệnh di truyền hiếm (Dyskeratosis congenita, Naegeli, Kitamura, Dohi, Dowling–Degos, NF-1, XP)"
+  },
+  {
+   "t": "Tăng sắc tố trong bệnh nội tiết, chuyển hóa và bệnh hệ thống (Addison, Cushing/Nelson, suy thận mạn, huyết sắc tố, thiếu B12, pellagra)"
+  },
+  {
+   "t": "Tăng sắc tố do thuốc và sau viêm (Chlorpromazine, thuốc chống sốt rét, hydantoin, arsenic, busulfan, hồng ban nhiễm sắc cố định)"
+  },
+  {
+   "t": "Bạch tạng và các hội chứng pha loãng sắc tố bẩm sinh (OCA I–III, Chédiak–Higashi, Hermansky–Pudlak, Griscelli, Piebaldism, Waardenburg)"
+  },
+  {
+   "t": "Giảm sắc tố thần kinh–da và mất sắc tố mắc phải (Xơ cứng củ, giảm sắc tố Ito, Vogt–Koyanagi–Harada, bạch biến, nơ-vi quầng, mất sắc tố hóa chất)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Khác biệt siêu cấu trúc melanosome theo chủng tộc và hai đáp ứng sắc tố với tia UV?",
+   "a": "Mật độ tế bào hắc tố ít khác biệt giữa các chủng tộc ở cùng vị trí. Da trắng có melanosome nhỏ, tụ thành phức hợp ≥ 3 hạt trong màng bọc và bị enzyme lysosome phân hủy sớm từ lớp đáy; da đen có melanosome hình bầu dục lớn (~1 μm), phân bố đơn lẻ và còn nguyên vẹn tới lớp sừng. Hai đáp ứng với UV: sạm sắc tố tức thì (IPD / hiện tượng Meirowsky) thoáng qua, do UVA gây ra rõ nhất; và sạm nắng muộn thấy sau 48–72 giờ kèm phản ứng đỏ da."
+  },
+  {
+   "q": "Phân biệt tàn nhang (ephelides) với nốt ruồi son (lentigo) và hội chứng Peutz–Jeghers?",
+   "a": "Tàn nhang (liên quan gen thụ thể melanocortin ở người tóc đỏ/da sáng): không tăng số lượng tế bào hắc tố (chỉ tăng melanin thượng bì, melanosome dài hình que), đậm lên mùa hè và nhạt đi mùa đông, không tổn thương niêm mạc. Lentigo có tăng số lượng tế bào hắc tố. Peutz–Jeghers (gen trội NST thường, đột biến STK11/LKB1 trên 19q13.3): dát nâu–đen ở niêm mạc miệng (hằng định nhất), môi, quanh mũi–miệng, lòng bàn tay/chân kèm polyp hamartoma đường tiêu hóa (nhiều nhất ở hỗng–hồi tràng) và tăng nguy cơ ung thư (tụy, vú, tử cung, buồng trứng)."
+  },
+  {
+   "q": "Đặc điểm nhận diện hội chứng LEOPARD, phức hợp Carney, Cronkhite–Canada và Laugier–Hunziker?",
+   "a": "LEOPARD (gen trội): Lentigines, bất thường ECG (rối loạn dẫn truyền thường gặp, có thể tử vong sớm do bệnh cơ tim tắc nghẽn), hai mắt xa nhau, hẹp van ĐM phổi, bất thường sinh dục, chậm lớn, điếc thần kinh. Carney (gen trội, > 50% đột biến tiểu đơn vị R1-α của PKA trên 2p16; gồm NAME/LAMB): bệnh vỏ thượng thận nốt sắc tố nguyên phát, lentigines/nơ-vi xanh và u nhầy nhĩ. Cronkhite–Canada (không di truyền, tuổi trung bình 59): đa polyp tiêu hóa, tăng sắc tố dạng lentigo (thường chừa niêm mạc), rụng tóc toàn bộ, loạn dưỡng móng. Laugier–Hunziker: sắc tố môi–niêm mạc miệng kèm sọc đen dọc móng, lành tính hoàn toàn."
+  },
+  {
+   "q": "Di truyền, 4 giai đoạn lâm sàng và biến chứng ngoài da của sắc tố dầm dề (Incontinentia pigmenti)?",
+   "a": "Di truyền trội liên kết X (gây chết phôi nam bán hợp tử), > 80% do mất đoạn exon 4–10 gen NEMO (IKK-gamma) tại Xq28. Gồm 4 giai đoạn dọc đường Blaschko: (1) ban đỏ, sẩn, mụn nước–bọng nước thẳng hàng giàu bạch cầu ái toan (trong 2 tháng đầu); (2) sẩn/mảng dày sừng dạng sùi; (3) tăng sắc tố nâu–xám đá kiểu 'chữ Hán'; (4) dải teo da giảm/mất sắc tố, rụng lông và giảm tiết mồ hôi. Khoảng 25% có rụng tóc sẹo vùng đỉnh; bất thường nặng ở mắt (bắt buộc khám mắt sớm), răng (răng hình nón/thiếu răng) và thần kinh trung ương."
+  },
+  {
+   "q": "Đặc điểm sắc tố và huyết học/nội tiết của thiếu máu Fanconi và hội chứng McCune–Albright?",
+   "a": "Thiếu máu Fanconi (lặn NST thường, khiếm khuyết sửa chữa DNA): khởi phát 4–10 tuổi với tăng sắc tố lan tỏa nâu xám ở thân dưới/nếp gấp/cổ kèm các dát giảm sắc tố 'giọt mưa' (không tổn thương niêm mạc), kèm suy tủy tiến triển (giảm 3 dòng máu, chẩn đoán trước sinh bằng đứt gãy nhiễm sắc thể). McCune–Albright (đột biến thể khảm soma sớm của G(s)α hoạt hóa thường trực làm tăng cAMP): dát café-au-lait rộng, bờ răng cưa, bất đối xứng cùng bên loạn sản xơ đa xương nặng nhất, kèm dậy thì sớm độc lập gonadotropin (chủ yếu ở bé gái) và hiếm thấy hạt sắc tố khổng lồ."
+  },
+  {
+   "q": "Phân biệt các bệnh tăng sắc tố hình lưới (Dyskeratosis congenita, Naegeli, Kitamura, Dohi, Dowling–Degos) và NF-1?",
+   "a": "Dyskeratosis congenita (X-lặn DKC1, trội TERC — rối loạn telomerase): tăng sắc tố hình lưới–poikiloderma (cổ, ngực, đùi), loạn dưỡng móng, bạch sản niêm mạc (nguy cơ ác tính), kèm suy tủy (~50% tử vong). Naegeli–Franceschetti–Jadassohn (trội, 17q11.2-q21, cùng locus với DPR): sắc tố lưới, dày sừng lòng bàn tay chân, giảm tiết mồ hôi, men răng vàng. Kitamura: sắc tố lưới ở mu tay chân, lõm lòng bàn tay và gián đoạn vân da. Dohi (gen ADAR1/DSRAD): đốm tăng và giảm sắc tố đối xứng mu tay chân, chừa mặt. Dowling–Degos: sắc tố lưới nếp gấp, dải thượng bì kéo dài dạng sợi mảnh. NF-1 (17q, trội): ≥ 6 dát café-au-lait ≥ 5 mm, tàn nhang nách, nốt Lisch mống mắt (> 6 tuổi) và hạt sắc tố khổng lồ."
+  },
+  {
+   "q": "Kiểu hình và cơ chế tăng sắc tố trong bệnh Addison, hội chứng Nelson, cường giáp và nám má?",
+   "a": "Addison (tăng tiết β-MSH/ACTH tuyến yên): tăng sắc tố lan tỏa, đậm ở vùng phơi sáng, nếp gấp, vùng tì đè, chỉ tay chân, quầng vú, sinh dục và niêm mạc miệng; có thể kèm bạch biến. Hội chứng Nelson (~10% sau cắt thượng thận điều trị Cushing): tăng sắc tố rõ rệt kèm niêm mạc và sọc móng do u tuyến yên tiết nhiều β-MSH/ACTH (mức độ sạm tương quan nồng độ β-MSH huyết tương). Cường giáp (~10%): kiểu Addison nhưng ít tổn thương niêm mạc, sạm mí mắt (dấu hiệu Jellinek). Nám má (melasma) do thai kỳ hoặc thuốc tránh thai uống: mảng sạm mặt liên quan estrogen/progesterone và nắng, MSH huyết tương bình thường."
+  },
+  {
+   "q": "Đặc điểm tăng sắc tố ở suy thận mạn, bệnh huyết sắc tố, xơ cứng bì, thiếu B12 và pellagra?",
+   "a": "Suy thận mạn: nâu lan tỏa đậm ở tay và mặt, tăng β-MSH huyết tương do giảm thanh thải qua thận. Bệnh huyết sắc tố (haemochromatosis): da màu đồng hoặc xám (ban đầu vùng phơi sáng sau lan tỏa) kèm gan to, đái tháo đường ở nam trung niên; tăng sắt huyết thanh, đảo ngược được bằng trích máu (phlebotomy). Xơ cứng bì hệ thống: kiểu Addison lan tỏa nhưng không tổn thương niêm mạc (liên quan endothelin-1, SCF). Thiếu vitamin B12: tăng sắc tố lốm đốm vùng mặt, tay, chân/đầu ngón tay và móng, hồi phục khi bù B12. Pellagra (thiếu niacin): hồng ban rồi tăng sắc tố sẫm, da khô nứt ở vùng phơi sáng kèm tổn thương niêm mạc, điều trị niacin uống 300 mg/ngày."
+  },
+  {
+   "q": "Phân biệt tăng sắc tố do chlorpromazine, thuốc chống sốt rét, arsenic, hydantoin, busulfan và hồng ban nhiễm sắc cố định?",
+   "a": "Chlorpromazine liều cao kéo dài: xám xanh/tím ở vùng phơi sáng (phức hợp thuốc–melanin không chuyển hóa, thường vĩnh viễn), có thể kèm đục thủy tinh thể/giác mạc. Thuốc chống sốt rét (chloroquine/hydroxychloroquine, ~25% dùng nhiều năm): dát xanh xám–đen ở mặt, cổ, mặt trước cẳng chân, khẩu cái cứng, dải móng, kèm bạc màu tóc và biến đổi giác mạc/võng mạc; mepacrine gây da vàng. Arsenic vô cơ mạn tính: tăng sắc tố thân mình xen dát mất sắc tố 'giọt mưa' kèm dày sừng arsenic. Phenytoin (~10%): sạm mặt–cổ giống nám má, mờ dần khi ngừng thuốc. Busulfan: nâu lan tỏa giống Addison (kèm niêm mạc); hồng ban nhiễm sắc cố định: mảng nâu xám do melanophage ở trung bì nông."
+  },
+  {
+   "q": "Phân loại di truyền, lâm sàng, test hành tóc và tiên lượng của bạch tạng da–mắt (OCA)?",
+   "a": "Tế bào hắc tố bình thường về số lượng nhưng giảm/mất tổng hợp melanin; di truyền lặn NST thường (OCA I trên NST 11 mã hóa tyrosinase; OCA II trên 15q11.13; OCA III liên quan gen TRP-1). OCA âm tính tyrosinase (IA): nặng nhất, da hồng, tóc trắng, phản xạ đỏ rõ, rung giật nhãn cầu, giảm sản hoàng điểm; hành tóc không sẫm màu khi ủ tyrosine (melanosome dừng ở giai đoạn 1–2). OCA dương tính tyrosinase (II, thường gặp nhất): tạo ít sắc tố theo tuổi (tóc vàng lanh, tàn nhang vùng nắng), hành tóc sẫm màu khi ủ tyrosine. Bạch tạng mắt: chủ yếu chỉ tổn thương mắt. Ở vùng nhiệt đới, người bạch tạng dễ bị dày sừng ánh nắng và SCC sớm."
+  },
+  {
+   "q": "Phân biệt hội chứng Chédiak–Higashi, Hermansky–Pudlak và Griscelli type I/II?",
+   "a": "Chédiak–Higashi (lặn NST thường, đột biến gen điều hòa vận chuyển lysosome LYST): da sáng, tóc vàng sáng/xám bạc, hạt sắc tố khổng lồ trong tế bào hắc tố/bạch cầu, bạch cầu suy giảm diệt khuẩn gây nhiễm trùng hô hấp–da nặng (thường tử vong < 10 tuổi hoặc tiến triển u lympho). Hermansky–Pudlak (lặn NST thường): bạch tạng OCA dương tính tyrosinase kèm xuất huyết do khiếm khuyết kho dự trữ tiểu cầu (giảm hạt đặc, serotonin, ADP), lắng đọng sắc tố giống ceroid, xơ phổi và viêm đại tràng u hạt. Griscelli (lặn NST thường): giảm sắc tố tóc bạc–da; type I (myosin V) kèm khiếm khuyết thần kinh; type II (RAB27A) kèm suy giảm miễn dịch và thực bào máu."
+  },
+  {
+   "q": "Phân biệt Piebaldism với hội chứng Waardenburg và bạch biến?",
+   "a": "Piebaldism (trội NST thường, đột biến tiền gen ung thư c-kit mã hóa thụ thể tyrosine kinase của yếu tố tế bào gốc): mảng mất sắc tố ổn định có từ lúc sinh, điển hình là chỏm tóc trắng vùng trán (white forelock), thân trước–chi, nhưng chừa bàn tay, bàn chân và lưng; có các đảo da bình thường/tăng sắc tố bên trong vùng mất sắc tố (khác bạch biến mắc phải). Waardenburg (chủ yếu trội NST thường, rối loạn mào thần kinh): chỏm tóc trắng/giảm sắc tố kèm điếc thần kinh bẩm sinh, dị sắc mống mắt và lệch góc mắt trong (dystopia canthorum ở type I, III — PAX3; type II thiếu dystopia — IIA do MITF; type IV kèm phình đại tràng Hirschsprung — EDN3, EDNRB, SOX10)."
+  },
+  {
+   "q": "Phân biệt dát giảm sắc tố trong xơ cứng củ, naevus depigmentosus và giảm sắc tố Ito?",
+   "a": "Xơ cứng củ (trội NST thường, TSC1 9q34 và TSC2 16p13.3): dát giảm sắc tố hình 'lá tần bì' (50–100% trẻ bệnh, thường là dấu hiệu sớm nhất, quan trọng ở trẻ co giật/co thắt trẻ nhỏ), rõ dưới đèn Wood trên da sáng; melanosome ít và nhỏ hơn. Naevus depigmentosus: bẩm sinh, ổn định kích thước–màu sắc, thường đơn độc ở thân, số lượng tế bào hắc tố bình thường hoặc giảm. Giảm sắc tố Ito (incontinentia pigmenti achromians): vệt/vòng xoáy giảm sắc tố dọc đường Blaschko (tiêu chuẩn chẩn đoán), chủ yếu lẻ tẻ do khảm sau hợp tử, không có giai đoạn viêm trước đó, không tổn thương lớp đáy và không thoát sắc tố, hay kèm dị tật TKTW, mắt, răng, xương."
+  },
+  {
+   "q": "Sinh bệnh học, lâm sàng, chẩn đoán phân biệt và điều trị bạch biến; nhận diện Vogt–Koyanagi–Harada?",
+   "a": "Bạch biến (~0,38–1% dân số, 50% khởi phát < 20 tuổi, mất tế bào hắc tố đáy): giả thuyết tự miễn (kết hợp bệnh tuyến giáp, thiếu máu ác tính, Addison, ĐTĐ, rụng tóc từng vùng), thần kinh và tự hủy Lerner. Dát mất sắc tố ranh giới lồi, đối xứng vùng phơi sáng/tì đè/nếp gấp, có thể có hiện tượng Koebner, thể đoạn hoặc 'ba màu'. Phân biệt lang ben (vảy mịn, huỳnh quang vàng đèn Wood), vảy phấn trắng, phong (mất cảm giác), piebaldism. Điều trị: chống nắng, ngụy trang, corticoid mạnh tại chỗ, UVB dải hẹp, PUVA, tẩy trắng bằng monobenzylether hydroquinone 20% nếu lan rộng. Vogt–Koyanagi–Harada: viêm màng bồ đào hai bên, dấu hiệu màng não/ù tai/tăng tế bào DNT, bạch biến, bạc lông tóc (poliosis) và rụng tóc (không tiền sử chấn thương/phẫu thuật mắt)."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, mô bệnh học, xử trí nơ-vi quầng (Sutton) và mất sắc tố do hóa chất nghề nghiệp?",
+   "a": "Nơ-vi quầng (leukoderma acquisitum centrifugum): quầng mất sắc tố 0,5–1 cm quanh nốt ruồi sắc tố (thường là nơ-vi phức hợp ở thân mình người trẻ), nơ-vi trung tâm có thể phẳng và biến mất; có liên quan miễn dịch và hay đi kèm bạch biến. Quầng quanh nơ-vi lành khá phổ biến, quanh u hắc tố ác tính cực kỳ hiếm — không phẫu thuật cắt rộng biến dạng khi chưa có mô bệnh học. Mất sắc tố hóa chất (bạch biến nghề nghiệp): do tiếp xúc phenol thế (quan trọng nhất là p-tertiary-butylphenol, 4-tertiary-butylcatechol), monobenzylether hoặc monomethylether hydroquinone; hay gặp ở mu bàn tay nhưng có thể lan rộng và xuất hiện thêm tổn thương mới ngay cả sau khi ngừng tiếp xúc."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khi so sánh siêu cấu trúc thượng bì giữa người da trắng và người da đen ở cùng một vị trí giải phẫu, đặc điểm nào giúp giải thích sự khác biệt về màu da và khả năng bảo vệ trước tia cực tím?",
+   "o": [
+    "Mật độ tế bào hắc tố ở người da đen cao gấp 3–4 lần người da trắng",
+    "Melanosome ở người da đen xếp thành từng cụm ≥ 3 hạt trong màng bọc",
+    "Melanosome ở người da đen kích thước lớn (~1 μm), phân bố đơn lẻ và còn nguyên vẹn tới lớp sừng",
+    "Phức hợp melanosome ở người da trắng không bị enzyme lysosome giáng hóa cho tới lớp sừng"
+   ],
+   "a": 2,
+   "e": "Mật độ tế bào hắc tố ít khác biệt giữa các chủng tộc ở cùng vị trí. Ở da đen, melanosome hình bầu dục lớn khoảng 1 μm, phân bố đơn lẻ và có thể tồn tại nguyên vẹn ở lớp sừng; ngược lại ở da trắng, melanosome nhỏ, tụ thành phức hợp ≥ 3 hạt và bị giáng hóa sớm ngay từ lớp đáy.",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "The ellipsoidal melanosomes of aboriginals and black people are larger, about 1 μm in length, and tend to be distributed as singlets rather than being aggregated. These larger melanosomes can be found intact in the stratum corneum."
+  },
+  {
+   "q": "Nam 19 tuổi vào viện vì đau bụng cơn tái diễn do tắc ruột và thiếu máu. Khám thấy nhiều dát sắc tố nâu đen 1–5 mm ở niêm mạc má, khẩu cái cứng và môi dưới, kèm các dát nhỏ quanh mũi miệng từ nhỏ. Xét nghiệm di truyền nhiều khả năng phát hiện đột biến bất hoạt dòng mầm ở gen nào?",
+   "o": [
+    "STK11/LKB1 trên nhiễm sắc thể 19q13.3",
+    "Gen tiểu đơn vị điều hòa R1-α của PKA trên 2p16",
+    "ADAR1 (DSRAD) mã hóa adenosine deaminase",
+    "c-kit mã hóa thụ thể yếu tố tế bào gốc"
+   ],
+   "a": 0,
+   "e": "Bệnh cảnh điển hình của hội chứng Peutz–Jeghers (dát sắc tố niêm mạc miệng–quanh mũi miệng kèm polyp hamartoma đường tiêu hóa gây tắc ruột và thiếu máu), do đột biến dòng mầm bất hoạt gen serine–threonine kinase STK11/LKB1 tại 19q13.3. Đột biến tiểu đơn vị điều hòa R1-α của PKA trên 2p16 liên quan phức hợp Carney; ADAR1 liên quan bệnh Dohi; c-kit liên quan piebaldism.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "The disorder is due to inactivating germline mutations in the serine–threonine kinase gene LKB1 (STK11/LKB1 gene), mapping to 19q13.3"
+  },
+  {
+   "q": "Nam 62 tuổi đến khám vì tiêu chảy kéo dài, sụt cân và nổi nhiều dát tăng sắc tố màu nâu giống lentigo đường kính tới vài cm ở mặt và tứ chi, kèm rụng tóc lan tỏa và loạn dưỡng móng tay chân; niêm mạc miệng bình thường. Nội soi ghi nhận đa polyp toàn bộ đường tiêu hóa. Chẩn đoán phù hợp nhất là:",
+   "o": [
+    "Hội chứng Peutz–Jeghers",
+    "Hội chứng Laugier–Hunziker",
+    "Phức hợp Carney (NAME/LAMB)",
+    "Hội chứng Cronkhite–Canada"
+   ],
+   "a": 3,
+   "e": "Hội chứng Cronkhite–Canada là bệnh không di truyền khởi phát ở tuổi trung niên/lớn tuổi, đặc trưng bởi đa polyp đường tiêu hóa, tăng sắc tố da dạng lentigo (thường chừa niêm mạc), rụng tóc lan tỏa và teo/loạn dưỡng móng. Peutz–Jeghers có sắc tố niêm mạc miệng là dấu hiệu hằng định nhất (thường xuất hiện từ nhỏ) và không rụng tóc toàn bộ; Laugier–Hunziker không có polyp tiêu hóa hay rụng tóc; Carney kèm u nhầy nhĩ và bệnh vỏ thượng thận.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "The syndrome is rare, noninherited and is characterized by generalized gastrointestinal polyposis, cutaneous hyperpigmentation, hair loss and nail atrophy."
+  },
+  {
+   "q": "Trẻ gái 3 tuần tuổi xuất hiện các mụn nước và bọng nước căng xếp thành dải dọc theo đường Blaschko ở thân mình và chi dưới, kèm tăng bạch cầu ái toan máu. Sinh thiết da vùng bọng nước nhiều khả năng cho thấy đặc điểm mô học nào sau đây?",
+   "o": [
+    "Bọng nước dưới thượng bì với thâm nhiễm chủ yếu bạch cầu trung tính ở đỉnh nhú bì",
+    "Bọng nước trong thượng bì xốp bào chứa nhiều bạch cầu ái toan kèm tế bào sừng hóa bất thường",
+    "Bọng nước dưới thượng bì không hoại tử tế bào sừng kèm thâm nhiễm dày đặc tế bào mast ở trung bì",
+    "Bọng nước trong thượng bì do thoái hóa bóng tế bào sừng kèm tế bào khổng lồ đa nhân"
+   ],
+   "a": 1,
+   "e": "Đây là giai đoạn 1 của sắc tố dầm dề (incontinentia pigmenti) ở trẻ gái; mô bệnh học cho thấy bọng nước dưới lớp sừng hoặc trong thượng bì xốp bào chứa rất nhiều bạch cầu ái toan kèm các tế bào sừng hóa bất thường (dyskeratotic). Thâm nhiễm bạch cầu trung tính đỉnh nhú bì gợi ý viêm da dạng herpes/bệnh bọng nước IgA; thâm nhiễm tế bào mast gặp trong bệnh dưỡng bào; thoái hóa bóng kèm tế bào khổng lồ đa nhân gặp trong nhiễm herpes simplex.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Intraepidermal vesicle containing eosinophils. The spongiotic epidermis has been invaded by an inflammatory infiltrate that includes many eosinophils. Dyskeratotic cells are present."
+  },
+  {
+   "q": "Bé gái 4 tuổi được đưa đi khám vì ra máu âm đạo sớm và ngực phát triển. Khám thấy mảng tăng sắc tố màu nâu nhạt kích thước lớn, bờ răng cưa không đều ở mông và đùi phải, trùng bên với vùng xương đùi biến dạng đau nhức. Cơ chế bệnh sinh cốt lõi của hội chứng này là:",
+   "o": [
+    "Đột biến dòng mầm trội NST thường ở gen NF-1 làm mất kiểm soát đường truyền Ras",
+    "Đột biến lặn NST thường gây khiếm khuyết phức hợp sửa chữa DNA và đứt gãy nhiễm sắc thể",
+    "Đột biến thể khảm soma ở tiểu đơn vị G(s)α gây hoạt hóa thường trực làm tăng cAMP nội bào",
+    "Đột biến gen STK11/LKB1 gây rối loạn tín hiệu ức chế khối u đường tiêu hóa và nội tiết"
+   ],
+   "a": 2,
+   "e": "Tam chứng dát café-au-lait rộng bờ răng cưa bất đối xứng, loạn sản xơ đa xương và dậy thì sớm độc lập gonadotropin là hội chứng McCune–Albright, do đột biến thể khảm soma sớm mã hóa dạng hoạt hóa thường trực của G(s)α làm tăng sinh cAMP nội bào kéo dài. NF-1 có hạt sắc tố khổng lồ và nốt Lisch; khiếm khuyết sửa chữa DNA gặp trong thiếu máu Fanconi; STK11 gặp trong Peutz–Jeghers.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "McCune–Albright syndrome results from somatic mutations during early development, resulting in a widespread mosaic of normal and mutant-bearing cells. Thus, the clinical presentation of each patient is determined by the extent and distribution of abnormal cells. These mutations encode constitutively active forms of G(s)α, the ubiquitously expressed G protein αsubunit that links hormone receptors to intracellular cAMP generation."
+  },
+  {
+   "q": "Nam 18 tuổi khám vì móng tay chân loạn dưỡng teo dần, nhiều mảng trắng ở niêm mạc miệng và vùng da cổ–ngực có tăng sắc tố hình lưới kèm poikiloderma từ nhỏ. Những biến chứng nghiêm trọng nào đặc trưng xuất hiện vào thập niên thứ hai–ba ở bệnh nhân mắc hội chứng này?",
+   "o": [
+    "Suy tủy xương tiến triển và ung thư hóa tổn thương bạch sản niêm mạc",
+    "Bóc tách động mạch chủ và động mạch thận do thoái hóa mô liên kết",
+    "U nhầy tâm nhĩ trái gây tắc mạch hệ thống và đột tử sớm",
+    "Ung thư biểu mô tế bào vảy do nhạy cảm ánh sáng cực độ từ nhỏ"
+   ],
+   "a": 0,
+   "e": "Tam chứng tăng sắc tố hình lưới–poikiloderma ở cổ/ngực/đùi, loạn dưỡng móng và bạch sản niêm mạc là loạn sừng bẩm sinh (dyskeratosis congenita). Tổn thương da và niêm mạc xuất hiện từ nhỏ, theo sau vào thập niên thứ hai và thứ ba bởi suy tủy xương (gây tử vong khoảng một nửa số ca) và bệnh lý ác tính. Bóc tách ĐM gặp trong hội chứng bóc tách ĐM và lentiginosis; u nhầy nhĩ trong Carney; nhạy cảm ánh sáng nặng trong xeroderma pigmentosum.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Cutaneous and mucosal changes occur in childhood, followed in the second and third decade by marrow failure and malignancy."
+  },
+  {
+   "q": "Nữ 38 tuổi sau phẫu thuật cắt thượng thận hai bên điều trị hội chứng Cushing xuất hiện tăng sắc tố da lan tỏa sẫm màu nhanh chóng dù đang bù hormone thay thế đầy đủ, kèm sạm niêm mạc miệng và sọc sắc tố móng. Hiện tượng này phản ánh tình trạng nào sau đây?",
+   "o": [
+    "Ứ đọng thuốc thay thế glucocorticoid tạo phức hợp không chuyển hóa trong trung bì",
+    "Tăng sản xuất endothelin-1 từ tế bào sừng kích thích tế bào hắc tố tại chỗ",
+    "Giảm thanh thải các mảnh tiền chất MSH qua thận do tổn thương cầu thận thứ phát",
+    "Tăng tiết mạnh β-MSH và ACTH từ tuyến yên tương quan với mức độ sạm da"
+   ],
+   "a": 3,
+   "e": "Đây là hội chứng Nelson (~10% bệnh nhân sau cắt thượng thận điều trị Cushing): dù bù hormone đầy đủ, nồng độ cả β-MSH và ACTH huyết tương đều tăng rất cao do u tuyến yên, và mức độ tăng sắc tố lâm sàng tương quan chặt chẽ với lượng β-MSH trong huyết tương. Endothelin-1 liên quan xơ cứng bì; giảm thanh thải thận gặp trong suy thận mạn.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "High levels of both β-MSH and ACTH are found in the plasma, with degree of clinical hyperpigmentation correlating well with the quantity of β-MSH in the plasma"
+  },
+  {
+   "q": "Nam 54 tuổi có da sạm màu đồng xám lan tỏa, rõ nhất ở vùng phơi sáng ánh nắng, kèm gan to và đái tháo đường mới phát hiện. Xét nghiệm nào xác nhận chẩn đoán và biện pháp điều trị đặc hiệu nào giúp đảo ngược tình trạng tăng sắc tố da?",
+   "o": [
+    "Định lượng ceruloplasmin huyết thanh thấp và điều trị bằng D-penicillamine",
+    "Định lượng sắt huyết thanh tăng cao và điều trị bằng trích máu tĩnh mạch (phlebotomy)",
+    "Đo nồng độ β-MSH huyết tương tăng cao và điều chỉnh bằng corticoid thay thế",
+    "Sinh thiết da nhuộm đỏ Congo dương tính và ghép tế bào gốc tạo máu"
+   ],
+   "a": 1,
+   "e": "Tam chứng sạm da màu đồng/xám, gan to và đái tháo đường ở nam trung niên gợi ý bệnh nhiễm sắc tố sắt (haemochromatosis). Chẩn đoán được xác nhận bằng nồng độ sắt huyết thanh cao, và tình trạng tăng sắc tố có thể hồi phục khi điều trị trích máu tĩnh mạch (phlebotomy).",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "The diagnosis is confirmed by the high level of serum iron. Hyperpigmentation is reversible with phlebotomy"
+  },
+  {
+   "q": "Nữ 48 tuổi mắc lupus ban đỏ hệ thống được điều trị hydroxychloroquine nhiều năm. Khám thấy dát tăng sắc tố màu xanh xám–đen ở mặt trước hai cẳng chân, sắc tố xanh xám ở khẩu cái cứng và dải ngang trên nền móng, kèm tóc bạc màu dần. Nhận định lâm sàng quan trọng nhất tiếp theo đối với bệnh nhân này là:",
+   "o": [
+    "Định lượng ACTH và cortisol sáng để loại trừ bệnh Addison phối hợp trên nền lupus",
+    "Chuyển sang mepacrine để tránh hoàn toàn tác dụng phụ biến đổi sắc tố da",
+    "Khám chuyên khoa mắt đánh giá biến đổi giác mạc và võng mạc có thể đi kèm",
+    "Sinh thiết tìm lắng đọng amyloid ở trung bì nhú do biến chứng của lupus"
+   ],
+   "a": 2,
+   "e": "Khoảng 25% bệnh nhân dùng chloroquine hoặc hydroxychloroquine kéo dài có tăng sắc tố xanh xám ở mặt, cẳng chân, khẩu cái cứng, nền móng kèm bạc màu tóc. Biến đổi giác mạc và võng mạc có thể phát triển tiếp sau tình trạng tăng sắc tố da do thuốc chống sốt rét, do đó cần khám mắt tầm soát độc tính nhãn cầu. Mepacrine cũng thường gây vàng da (do phức hợp thuốc–melanin–haemosiderin–lưu huỳnh).",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Corneal and retinal changes may develop following pigmentation of the skin due to antimalarials"
+  },
+  {
+   "q": "Trong chẩn đoán phân biệt các thể bạch tạng da–mắt (OCA), đặc điểm nào của nghiệm pháp ủ hành tóc với tyrosine và siêu cấu trúc melanosome giúp xác định thể OCA âm tính tyrosinase (type IA)?",
+   "o": [
+    "Hành tóc nhổ lên không sẫm màu khi ủ với tyrosine; melanosome dừng ở giai đoạn 1 và 2",
+    "Hành tóc sẫm màu rõ khi ủ với tyrosine; melanosome đạt giai đoạn 3 nhưng thiếu chuyển giao",
+    "Hành tóc chuyển màu đỏ vàng khi ủ thêm cysteine; đột biến khu trú trên nhiễm sắc thể 15",
+    "Hành tóc không sẫm màu và kèm xuất huyết kéo dài do thiếu hạt đặc trong tiểu cầu"
+   ],
+   "a": 0,
+   "e": "Ở bạch tạng âm tính tyrosinase (OCA IA, đột biến gen tyrosinase trên NST 11), hành tóc sau khi nhổ và ủ với tyrosine không tạo sắc tố sẫm màu; melanosome chỉ ở giai đoạn 1 và 2 chưa melanin hóa. Hành tóc sẫm màu gặp trong OCA dương tính tyrosinase; ủ thêm cysteine tạo sắc tố vàng đỏ gặp trong biến thể đột biến vàng; thiếu hạt đặc tiểu cầu gặp trong Hermansky–Pudlak (vốn dương tính tyrosinase).",
+   "kp": 9,
+   "lvl": "nho",
+   "ev": "Tyrosinasenegative albinism is characterized by hair bulbs that, after plucking and incubation with tyrosine, fail to produce darkening. ... Ultrastructural studies of skin and hair show that in tyrosinase-negative albinos most of the melanosomes are stage 1 and stage 2 without any melanization."
+  },
+  {
+   "q": "Trẻ 3 tuổi người Puerto Rico có da trắng sáng, tóc vàng sáng, rung giật nhãn cầu (bạch tạng OCA dương tính tyrosinase), kèm tiền sử chảy máu cam và bầm tím kéo dài bất thường sau sang chấn nhẹ. Rối loạn nền tảng gây xuất huyết ở bệnh nhân này là:",
+   "o": [
+    "Giảm tổng hợp các yếu tố đông máu phụ thuộc vitamin K tại nhu mô gan",
+    "Khiếm khuyết kho dự trữ tiểu cầu với giảm số lượng hạt đặc, serotonin và ADP",
+    "Tiêu hủy tiểu cầu ngoại biên qua trung gian tự kháng thể kết hợp giảm bạch cầu",
+    "Khiếm khuyết protein điều hòa vận chuyển lysosome LYST gây vỡ tiểu cầu sớm"
+   ],
+   "a": 1,
+   "e": "Sự kết hợp bạch tạng da–mắt dương tính tyrosinase và xu hướng xuất huyết (tập trung nhiều ở Puerto Rico hoặc miền nam Hà Lan) là hội chứng Hermansky–Pudlak. Nguyên nhân chảy máu là khiếm khuyết kho dự trữ tiểu cầu (storage-pool platelet defect) với giảm số lượng hạt đặc, giảm nồng độ serotonin và ADP. Đột biến LYST gặp trong Chédiak–Higashi.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "The bleeding tendency is attributed to a storage-pool platelet defect. The platelets have decreased numbers of dense granules and reduced levels of serotonin and ADP"
+  },
+  {
+   "q": "Trẻ sơ sinh có chỏm tóc trắng vùng trán (white forelock) và nhiều mảng mất sắc tố đối xứng một phần ở ngực trước, bụng và cẳng chân; bàn tay, bàn chân và lưng hoàn toàn bình thường. Bên trong vùng da trắng có các đảo da sắc tố bình thường. Trẻ nghe bình thường và khoảng cách hai góc mắt trong không tăng. Đột biến nguyên nhân nhiều khả năng nằm ở gen nào?",
+   "o": [
+    "Gen PAX3 trên nhiễm sắc thể 2q35",
+    "Gen TYR mã hóa men tyrosinase trên nhiễm sắc thể 11",
+    "Gen RAB27A liên quan vận chuyển melanosome",
+    "Tiền gen ung thư c-kit mã hóa thụ thể tyrosine kinase"
+   ],
+   "a": 3,
+   "e": "Chỏm tóc trắng vùng trán kèm mảng mất sắc tố bẩm sinh ổn định ở mặt trước thân–chi (chừa bàn tay, bàn chân, lưng) có đảo sắc tố bình thường bên trong, không điếc và không lệch góc mắt trong là piebaldism, do đột biến sai nghĩa hoặc lệch khung ở tiền gen ung thư c-kit mã hóa thụ thể tyrosine kinase của yếu tố tế bào mast/tế bào gốc. PAX3 gây Waardenburg type I/III; RAB27A gây Griscelli type II.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Missense and frameshift mutations of the kit proto-oncogene, which encodes the cellular receptor tyrosine kinase for the mast cell/stem cell growth factor, are responsible for a range of phenotypes with piebaldism"
+  },
+  {
+   "q": "Khi phân biệt giảm sắc tố Ito (incontinentia pigmenti achromians) với giai đoạn muộn của sắc tố dầm dề (incontinentia pigmenti thực sự), đặc điểm mô bệnh học và diễn tiến nào có giá trị phân biệt quyết định nhất?",
+   "o": [
+    "Giảm sắc tố Ito không phân bố theo đường Blaschko mà tạo các mảng tròn bờ lồi đơn độc",
+    "Giảm sắc tố Ito có tổn thương lớp đáy và nhiều đại thực bào chứa melanin ở trung bì",
+    "Giảm sắc tố Ito đi dọc đường Blaschko nhưng không có giai đoạn viêm, tổn thương lớp đáy hay thoát sắc tố",
+    "Giảm sắc tố Ito là bệnh di truyền trội liên kết X gây chết phôi nam tương tự sắc tố dầm dề"
+   ],
+   "a": 2,
+   "e": "Dù các vệt/xoáy trắng dọc theo đường Blaschko trong giảm sắc tố Ito trông giống giai đoạn 4 của sắc tố dầm dề, đây là bệnh lý riêng biệt: không có các giai đoạn viêm/bọng nước trước đó, không di truyền liên kết X như sắc tố dầm dề, mô học không có tổn thương lớp đáy và không có hiện tượng thoát sắc tố (pigmentary incontinence).",
+   "kp": 12,
+   "lvl": "hieu",
+   "ev": "The appearances resemble the late stages of incontinentia pigmenti, but this is clearly a quite separate disease without the preceding inflammatory stages and without the sex-linked inheritance of incontinentia pigmenti. There is no basal layer damage and no pigmentary incontinence."
+  },
+  {
+   "q": "Nam 32 tuổi nhập viện vì đau đầu, ù tai và mờ mắt hai bên cấp tính; khám đáy mắt thấy viêm hắc mạc lan tỏa hai bên kèm tăng tế bào dịch não tủy. Vài tháng sau xuất hiện các dát mất sắc tố đối xứng vùng mặt, bạc lông mày–lông mi và rụng tóc. Bệnh nhân không có tiền sử chấn thương hay phẫu thuật mắt. Chẩn đoán phù hợp nhất là:",
+   "o": [
+    "Hội chứng Alezzandrini",
+    "Hội chứng Vogt–Koyanagi–Harada",
+    "Hội chứng Waardenburg type II",
+    "Bạch biến đoạn kết hợp bệnh tuyến giáp tự miễn"
+   ],
+   "a": 1,
+   "e": "Sự kết hợp viêm màng bồ đào hai bên (viêm hắc mạc lan tỏa), dấu hiệu màng não/thính giác (ù tai, tăng tế bào dịch não tủy) cùng bạch biến, mất sắc tố lông mày–lông mi (poliosis) và rụng tóc khi không có tiền sử chấn thương/phẫu thuật mắt là hội chứng Vogt–Koyanagi–Harada. Hội chứng Alezzandrini đặc trưng bởi tổn thương một bên (bạch biến mặt một bên kèm thoái hóa võng mạc cùng bên).",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "No history of ocular trauma or surgery preceding the initial onset of uveitis ... Bilateral ocular involvement: an early sign is diffuse choroiditis ... Neurological and auditory findings: meningismus, tinnitus, cerebrospinal fluid pleocytosis ... Skin and hair changes: alopecia, vitiligo, poliosis. ... The association of vitiligo with loss of pigment in brows and lashes and with the residual ocular defects should clearly differentiate this syndrome from any other."
+  },
+  {
+   "q": "Hóa chất tiếp xúc nghề nghiệp nào được xem là tác nhân quan trọng nhất thuộc nhóm phenol thế gây bệnh bạch biến nghề nghiệp (bắt đầu ở mu bàn tay và có thể lan sang vùng da khác ngay cả sau khi ngừng tiếp xúc)?",
+   "o": [
+    "p-tertiary-butylphenol",
+    "4-isopropylcatechol",
+    "4-tertiary-butylcatechol",
+    "Monomethylether hydroquinone"
+   ],
+   "a": 0,
+   "e": "Nhiều dẫn xuất phenol thế gây mất sắc tố nghề nghiệp (thường khởi phát ở mu bàn tay nhưng có thể mở rộng và xuất hiện tổn thương mới ngay cả sau khi ngừng tiếp xúc), trong đó quan trọng nhất là p-tertiary-butylphenol. 4-tertiary-butylcatechol và monomethylether hydroquinone cũng gây mất sắc tố nghề nghiệp nhưng không phải tác nhân phenol thế quan trọng nhất; 4-isopropylcatechol dễ gây kích ứng và nhạy cảm tiếp xúc.",
+   "kp": 14,
+   "lvl": "nho",
+   "ev": "Several substituted phenols produce an occupational leukoderma in workers coming in contact with them (see also Chapter 27). Of these, p-tertiary-butylphenol is the most important"
+  }
+ ],
+ "imgq": []
+}

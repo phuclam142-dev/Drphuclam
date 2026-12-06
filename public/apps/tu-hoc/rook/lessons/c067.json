@@ -1,0 +1,299 @@
+{
+ "ch": 67,
+ "section": 6,
+ "title_vi": "Các rối loạn móng di truyền",
+ "title_en": "Inherited Nail Disorders",
+ "src": "Rook 8th ed (2010)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân tích ý nghĩa lâm sàng và chỉ định sinh thiết đối với đỏ móng dọc khu trú và xuất huyết dăm dưới móng",
+  "Trình bày cơ chế di truyền (gen R-spondin 4, đường truyền tín hiệu Wnt) và biểu hiện lâm sàng của chứng không móng bẩm sinh và không móng kèm tật thiếu ngón",
+  "Chẩn đoán hội chứng móng–xương bánh chè (nail–patella syndrome) qua dấu hiệu móng–xương, đột biến LMX1B và lập kế hoạch tầm soát biến chứng thận, nhãn khoa",
+  "Phân biệt loạn sản móng ngón trỏ bẩm sinh (hội chứng Iso–Kikuchi) và hai thể chính của dày móng bẩm sinh (PC-1 và PC-2) về lâm sàng và di truyền",
+  "Xử trí đúng viêm quanh móng cấp do vi khuẩn và viêm quanh móng mạn tính, đồng thời nhận biết dấu hiệu cảnh báo ác tính quanh móng đơn độc"
+ ],
+ "read": [
+  {
+   "t": "Đỏ móng dọc khu trú và lan tỏa (Longitudinal erythronychia)"
+  },
+  {
+   "t": "Xuất huyết dăm dưới móng (Splinter haemorrhages)"
+  },
+  {
+   "t": "Chứng không móng bẩm sinh và không móng kèm tật thiếu ngón (Congenital anonychia)"
+  },
+  {
+   "t": "Hội chứng móng–xương bánh chè (Nail–patella syndrome)"
+  },
+  {
+   "t": "Loạn sản móng ngón trỏ bẩm sinh (Hội chứng Iso–Kikuchi)"
+  },
+  {
+   "t": "Dày móng bẩm sinh típ 1 và típ 2 (Pachyonychia congenita)"
+  },
+  {
+   "t": "Viêm quanh móng cấp do vi khuẩn (Acute bacterial paronychia)"
+  },
+  {
+   "t": "Viêm quanh móng mạn tính và chẩn đoán phân biệt (Chronic paronychia)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Khi nào đỏ móng dọc khu trú cần đánh giá cẩn thận và cân nhắc sinh thiết mầm móng?",
+   "a": "Dù thường gặp trong u nhú móng (onychopapilloma — sang thương lành tính dạng sùi ở giường móng xa thứ phát sau nguyên nhân tại mầm móng gần) hoặc thể khu trú của bệnh Darier, biểu hiện tương tự kèm xuất huyết dăm có thể ẩn chứa bệnh Bowen hoặc ung thư biểu mô tế bào đáy (BCC) tại mầm móng, nên cần sinh thiết nếu tổn thương tiến triển."
+  },
+  {
+   "q": "Phân biệt đỏ móng dọc nhiều dải liên quan bệnh da với đỏ móng dọc đơn độc?",
+   "a": "Nhiều dải đỏ móng dọc có thể thuộc đỏ móng dọc đa ngón vô căn hoặc xuất hiện cùng các bệnh da gây teo móng từng mảng như bệnh lý dạng lichen ở đơn vị móng, lupus ban đỏ dạng đĩa, vảy nến và bệnh mô bào tế bào Langerhans."
+  },
+  {
+   "q": "Ý nghĩa lâm sàng của xuất huyết dăm dưới móng dựa theo vị trí và phân bố?",
+   "a": "Xuất huyết dăm ở giường móng xa trên các ngón bàn tay thuận thường do chấn thương (hoặc bệnh da tại chỗ như vảy nến, viêm da, nấm móng, u mầm móng). Ngược lại, nhiều xuất huyết dăm ở vùng gần không rõ sang chấn gợi ý nguyên nhân toàn thân như viêm nội tâm mạc nhiễm khuẩn hoặc hội chứng kháng phospholipid; tổn thương một bên có thể gặp sau đặt catheter động mạch cùng bên."
+  },
+  {
+   "q": "Cơ chế phân tử của chứng không móng bẩm sinh đơn độc (congenital anonychia)?",
+   "a": "Nhiều phả hệ không móng kết hợp thiểu sản móng bẩm sinh mang đột biến gen mã hóa R-spondin 4 tham gia đường truyền tín hiệu Wnt; thiếu hụt tín hiệu này ở gờ lưng ngón xa trong phôi thai làm thất bại quá trình hình thành đơn vị móng."
+  },
+  {
+   "q": "Đặc điểm di truyền và phân bố tổn thương móng trong chứng không móng kèm tật thiếu ngón (anonychia with ectrodactylia)?",
+   "a": "Di truyền trội không liên kết giới tính: thường mất hoàn toàn móng ngón trỏ và ngón giữa; móng ngón cái nếu còn thường nằm ở góc bên gần; móng ngón áp út thường mất nửa quay kèm khuyết giường móng; một số ít có khuyết tật kỳ dị hoặc thiếu một hay nhiều ngón."
+  },
+  {
+   "q": "Nguyên nhân di truyền và quy luật tổn thương móng trong hội chứng móng–xương bánh chè (nail–patella syndrome)?",
+   "a": "Di truyền trội trên nhiễm sắc thể thường do đột biến gen LMX1B trên NST 9q34.1 (điều hòa tạo hình lưng–bụng chi). Móng ngón cái luôn bị nặng nhất (nhỏ bằng 1/3–1/2, không chạm bờ tự do hoặc khuyết nửa trụ), các ngón còn lại nhẹ dần từ ngón trỏ đến ngón út; dù mất hoàn toàn bản móng, giường móng vẫn hiện diện."
+  },
+  {
+   "q": "Các dấu hiệu đặc trưng tại ngón tay và biểu hiện xương trong hội chứng móng–xương bánh chè?",
+   "a": "Liềm móng hình tam giác với đỉnh hướng về phía xa ở đường giữa và mất nếp gấp mặt lưng các khớp gian đốt xa. Kèm theo xương bánh chè nhỏ hoặc thô sơ gây mất vững khớp gối và các gai xương mọc từ mặt sau xương chậu thấy trên phim X-quang."
+  },
+  {
+   "q": "Biến chứng nội tạng và phác đồ tầm soát định kỳ trong hội chứng móng–xương bánh chè?",
+   "a": "Bệnh gây bất thường thận (do LMX1B ảnh hưởng phiên mã gen collagen IV màng đáy cầu thận) và tăng nhãn áp góc mở. Sau khi chẩn đoán qua X-quang gối, hông và khuỷu, cần đánh giá thận và đo nhãn áp định kỳ hằng năm."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và hình ảnh X-quang điển hình của loạn sản móng ngón trỏ bẩm sinh (hội chứng Iso–Kikuchi)?",
+   "a": "Móng ngón trỏ vắng mặt, nhỏ hoặc chia thành hai móng kích thước không đều (có thể kèm tật dính ngón hoặc tổn thương ngón khác kể cả ngón chân). Chụp X-quang nghiêng đốt xa ngón tay thường phát hiện dấu hiệu chẻ đôi đốt xa."
+  },
+  {
+   "q": "Phân biệt đột biến keratin và biểu hiện ngoài móng giữa dày móng bẩm sinh típ 1 (PC-1) và típ 2 (PC-2)?",
+   "a": "PC-1 (Jadassohn–Lewandosky) do đột biến keratin 6a và 16: dày sừng lòng bàn tay–chân, tổn thương dạng mụn cóc ở gối/khuỷu/mông, bóng nước đầu chi gây tàn phế, tăng tiết mồ hôi nặng. PC-2 (Jackson–Lawler) do đột biến keratin 6b và 17: dày móng nhẹ hơn, có răng sơ sinh, nhiều nang thượng bì, u nang tuyến bã (sebocystomatosis), tóc khô xoăn mất độ bóng và lông mày mọc dựng."
+  },
+  {
+   "q": "Vị trí bệnh sinh chính và hình ảnh nhìn thẳng đầu móng trong dày móng bẩm sinh?",
+   "a": "Cả bốn keratin liên quan (K6a, K6b, K16, K17) đều định khu tại giường móng — vị trí bệnh học chính. Khi nhìn từ đầu ngón vào, bản móng có thể trông gần bình thường nhưng bên dưới có một khối nêm keratin dày đặc ở dưới móng."
+  },
+  {
+   "q": "Nguyên tắc xử trí viêm quanh móng cấp do vi khuẩn theo độ sâu tổn thương?",
+   "a": "Thường do tụ cầu sau chấn thương nhỏ hoặc biến chứng viêm quanh móng mạn. Nếu nông và chỉ điểm sát móng: rạch dẫn lưu dễ dàng bằng lưỡi dao số 11 không cần gây tê. Nếu sâu: khởi trị kháng sinh phổ rộng; nếu không cải thiện sau 2 ngày, rạch dẫn lưu dưới gây tê tại chỗ (đặc biệt ở trẻ em) hoặc cắt bỏ 1/3 gần bản móng."
+  },
+  {
+   "q": "Cơ chế bệnh sinh và vai trò của corticosteroid bôi trong viêm quanh móng mạn tính?",
+   "a": "Viêm da quanh móng mạn (liên quan tiếp xúc nước, chất tẩy rửa, thực phẩm ướt hoặc mút ngón ở trẻ) làm mất lớp biểu bì (cuticle), khiến chất tẩy rửa và dung môi lọt vào khe dưới nếp móng gần gây phản ứng kích ứng kéo dài, kết hợp vai trò kích thích của Candida albicans. Thành phần viêm không nhiễm khuẩn mạn tính này là lý do corticoid bôi hữu ích cùng thuốc kháng khuẩn/nấm."
+  },
+  {
+   "q": "Biểu hiện lâm sàng và dấu hiệu cảnh báo ác tính cần sinh thiết trong viêm quanh móng mạn tính?",
+   "a": "Biểu hiện sưng nhẹ nền móng (ít đau hơn thể cấp), mất lớp biểu bì, rãnh ngang bất thường và đổi màu bản móng (đậm màu do sắc tố Pseudomonas pyocyanea). Cần lưu ý pemphigus và ung thư biểu mô tế bào vảy (SCC) có thể giả viêm quanh móng mạn; SCC thường chỉ khu trú một ngón duy nhất nên bắt buộc sinh thiết tổn thương quanh móng đơn độc kéo dài."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nam 54 tuổi có một dải đỏ dọc đơn độc kèm xuất huyết dăm dưới bản móng ngón trỏ phải, gần đây dải rộng ra và có gờ sùi nhẹ ở đầu xa. Ngoài u nhú móng lành tính (có căn nguyên tại mầm móng gần), hai bệnh lý ác tính hoặc tiền ác tính đặc hiệu nào tại mầm móng có thể biểu hiện lâm sàng tương tự, đòi hỏi đánh giá cẩn thận và cân nhắc sinh thiết khi tổn thương tiến triển?",
+   "o": [
+    "U lympho tế bào B nguyên phát ở da và sarcom xơ bì lồi",
+    "Ung thư biểu mô tế bào Merkel và bệnh Paget ngoài vú",
+    "Bệnh Bowen và ung thư biểu mô tế bào đáy",
+    "Sarcom Kaposi và ung thư biểu mô tuyến bã"
+   ],
+   "a": 2,
+   "e": "Dù đỏ móng dọc đơn độc kèm xuất huyết dăm thường gặp ở u nhú móng lành tính, mô bệnh học mầm móng đôi khi phát hiện bệnh Bowen hoặc ung thư biểu mô tế bào đáy, nên cần đánh giá cẩn thận và sinh thiết nếu tổn thương tiến triển. Các u ác tính khác như u lympho tế bào B, ung thư biểu mô tế bào Merkel hay sarcom Kaposi không phải hai chẩn đoán mầm móng điển hình trong bối cảnh giả u nhú móng này.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "At other times, despite a similar clinical presentation with erythronychia and splinter haemorrhages, the matrix pathology may reveal a specific alternative diagnosis such as Bowen’s disease [6] or basal cell carcinoma [7]. This means that isolated longitudinal erythronychia needs careful assessment, and biopsy may be warranted if there is evolution."
+  },
+  {
+   "q": "Khi bệnh nhân xuất hiện nhiều dải đỏ dọc trên nhiều móng đi kèm bệnh da có teo móng từng mảng, nhóm bệnh lý nào sau đây là nguyên nhân phù hợp nhất?",
+   "o": [
+    "Bệnh lý dạng lichen của đơn vị móng, lupus ban đỏ dạng đĩa, vảy nến và bệnh mô bào tế bào Langerhans",
+    "Dày móng bẩm sinh típ 1, hội chứng móng–xương bánh chè và loạn sản móng ngón trỏ bẩm sinh",
+    "Viêm quanh móng cấp do tụ cầu, nhiễm nấm sợi tơ vùng bên và u cuộn mạch dưới móng",
+    "Bệnh da bọng nước IgA dải, pemphigoid bọng nước và viêm da dạng herpes"
+   ],
+   "a": 0,
+   "e": "Nhiều dải đỏ móng dọc kết hợp bệnh da và thay đổi móng khác là đặc điểm của bệnh lý dạng lichen ở đơn vị móng, lupus ban đỏ dạng đĩa, vảy nến, bệnh mô bào tế bào Langerhans và các bệnh gây teo móng từng mảng. Các bệnh bẩm sinh, nhiễm khuẩn cấp hay bệnh bọng nước tự miễn không gây kiểu hình nhiều dải đỏ này.",
+   "kp": 1,
+   "lvl": "hieu",
+   "ev": "This is particularly the case where there are multiple red streaks associated with a dermatosis and additional nail changes. It can be a feature of lichenoid diseases of the nail unit, discoid lupus erythematosus, psoriasis, Langerhans’ cell histiocytosis and a number of other diseases where there is patchy nail atrophy."
+  },
+  {
+   "q": "Nữ 34 tuổi đến khám vì xuất hiện nhiều xuất huyết dăm ở vùng gần của nhiều giường móng hai bàn tay, mới khởi phát và không có tiền sử chấn thương hay bệnh da tại chỗ. Hướng xử trí chẩn đoán ưu tiên nhất là:",
+   "o": [
+    "Chẩn đoán nấm móng và khởi trị kháng nấm đường uống theo kinh nghiệm",
+    "Đánh giá nguyên nhân toàn thân như viêm nội tâm mạc nhiễm khuẩn hoặc hội chứng kháng phospholipid",
+    "Trấn an bệnh nhân đây là chấn thương vi thể thường gặp ở bàn tay thuận",
+    "Lấy bệnh phẩm dưới móng soi nấm trực tiếp và theo dõi định kỳ vì xuất huyết dăm thường ít ý nghĩa đặc hiệu"
+   ],
+   "a": 1,
+   "e": "Xuất huyết dăm ở giường móng xa bàn tay thuận thường do chấn thương; ngược lại, số lượng lớn xuất huyết dăm ở vùng gần không rõ sang chấn gợi ý nguyên nhân toàn thân như viêm nội tâm mạc nhiễm khuẩn hoặc hội chứng kháng phospholipid.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Large numbers of proximal haemorrhages with no obvious traumatic origin may indicate a systemic cause [5], such as bacterial endocarditis or antiphospholipid syndrome [6]."
+  },
+  {
+   "q": "Đột biến gen nào thuộc đường truyền tín hiệu Wnt đã được xác định trong nhiều phả hệ mắc chứng không móng bẩm sinh (congenital anonychia)?",
+   "o": [
+    "Gen mã hóa yếu tố phiên mã LMX1B",
+    "Gen mã hóa keratin 6a và keratin 16",
+    "Gen mã hóa collagen type VII",
+    "Gen mã hóa protein R-spondin 4"
+   ],
+   "a": 3,
+   "e": "Trong nhiều phả hệ không móng/thiểu sản móng bẩm sinh, đột biến gen mã hóa R-spondin 4 (tham gia đường truyền tín hiệu Wnt ở gờ lưng ngón xa) làm thất bại hình thành đơn vị móng. LMX1B gây hội chứng móng–xương bánh chè; K6a/K16 gây dày móng bẩm sinh típ 1; collagen VII liên quan ly thượng bì bọng nước loạn dưỡng.",
+   "kp": 3,
+   "lvl": "nho",
+   "ev": "In several pedigrees, mutations in the gene for R-spondin 4 have been identified, which play a part in the Wnt signalling pathway [3]."
+  },
+  {
+   "q": "Một trẻ sơ sinh có di truyền trội không liên kết giới tính biểu hiện mất hoàn toàn móng ở ngón trỏ và ngón giữa hai tay, móng ngón cái chỉ còn ở góc bên gần và móng ngón áp út mất nửa quay kèm khuyết giường móng. Kiểu tổn thương này điển hình cho:",
+   "o": [
+    "Chứng không móng kèm tật thiếu ngón (anonychia with ectrodactylia)",
+    "Hội chứng móng–xương bánh chè (nail–patella syndrome)",
+    "Loạn sản móng ngón trỏ bẩm sinh (hội chứng Iso–Kikuchi)",
+    "Chứng không móng bẩm sinh đơn độc do đột biến R-spondin 4"
+   ],
+   "a": 0,
+   "e": "Trong không móng kèm tật thiếu ngón (di truyền trội không liên kết giới), thường mất hoàn toàn móng ngón trỏ và ngón giữa, móng ngón cái nếu có nằm ở góc bên gần, và ngón áp út mất nửa quay kèm khuyết giường móng. Hội chứng móng–xương bánh chè nặng nhất ở ngón cái và còn giường móng; Iso–Kikuchi khu trú ngón trỏ.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Anonychia with ectrodactylia [4] has been shown to be inherited as a dominant trait without sex linkage. In this condition, there is usually complete absence of the nails on the index and middle fingers, and when there is any nail on the thumb it is often present on the proximal lateral corners of the nail fold. On the ring fingers, the radial half of the nail is often absent, and the nail bed is also missing."
+  },
+  {
+   "q": "Bé trai 7 tuổi được khám vì bất thường móng bẩm sinh nghi hội chứng móng–xương bánh chè. Khi thăm khám bộ móng tay của trẻ, quy luật phân bố nào giúp củng cố chẩn đoán?",
+   "o": [
+    "Móng ngón út và ngón áp út luôn tổn thương nặng nhất, các ngón kia bình thường",
+    "Mất hoàn toàn cả bản móng lẫn giường móng ở mọi ngón trừ ngón cái",
+    "Móng ngón cái luôn bị nặng nhất, các ngón còn lại giảm dần mức độ từ ngón trỏ đến ngón út",
+    "Móng dày sừng màu vàng nâu nặng ở tất cả các ngón, bàn chân nặng hơn bàn tay"
+   ],
+   "a": 2,
+   "e": "Trong hội chứng móng–xương bánh chè, móng ngón cái luôn bị ảnh hưởng nặng nhất (hoặc chỉ riêng móng cái bị, hoặc khuyết nửa trụ) và các móng còn lại tổn thương nhẹ dần từ ngón trỏ sang ngón út; dù mất hoàn toàn bản móng, giường móng vẫn hiện diện.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "In every case, the thumbnails are most affected [6] and the remaining nails, if involved, are progressively less damaged from index to little finger."
+  },
+  {
+   "q": "Một thiếu niên có móng cái loạn sản nhỏ bằng một nửa bình thường, liềm móng hình tam giác đỉnh hướng ra xa và mất vững khớp gối do xương bánh chè nhỏ. Dấu hiệu lâm sàng bổ sung nào tại ngón tay là gợi ý chẩn đoán đặc trưng cho hội chứng này?",
+   "o": [
+    "Dày sừng hình nêm dưới móng kèm tăng sừng vùng dưới móng",
+    "Mất các nếp gấp da mặt lưng của các khớp gian đốt xa ngón tay",
+    "Phì đại bờ quanh móng kèm mất lớp biểu bì (cuticle) ở nhiều ngón",
+    "Tạo màng mộng lưng (dorsal pterygium) kèm sẹo teo giường móng"
+   ],
+   "a": 1,
+   "e": "Bên cạnh liềm móng hình tam giác, mất nếp gấp mặt lưng các khớp gian đốt xa ngón tay là một dấu hiệu gợi ý chẩn đoán của hội chứng móng–xương bánh chè. Dày sừng hình nêm dưới móng gặp trong dày móng bẩm sinh; mất cuticle gặp trong viêm quanh móng mạn; màng mộng lưng kèm sẹo teo giường móng gợi ý lichen phẳng móng.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "The lunulae may be triangular, with a distal peak (Fig. 65.16) in the midline [7]. Missing dorsal creases of distal finger joints is also a diagnostic clue of nail–patella syndrome [8]."
+  },
+  {
+   "q": "Bệnh nhân nữ 22 tuổi vừa được xác lập chẩn đoán hội chứng móng–xương bánh chè dựa trên lâm sàng và X-quang khớp gối, hông, khuỷu. Hai thăm khám tầm soát nào cần được theo dõi định kỳ hằng năm cho bệnh nhân?",
+   "o": [
+    "Nội soi tiêu hóa trên và chụp cộng hưởng từ cột sống thắt lưng",
+    "Đo chức năng hô hấp và siêu âm tuyến giáp định kỳ",
+    "Soi đáy mắt tìm u mô thừa võng mạc và điện não đồ",
+    "Đánh giá chức năng thận và đo nhãn áp tầm soát tăng nhãn áp"
+   ],
+   "a": 3,
+   "e": "LMX1B ảnh hưởng phiên mã gen collagen IV tại màng đáy cầu thận và bệnh còn kèm tăng nhãn áp góc mở. Vì vậy, sau khi chẩn đoán bằng X-quang gối, hông và khuỷu, bệnh nhân cần được đánh giá thận và đo nhãn áp hằng năm.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Screening entails examination of knee, hip and elbow X-rays for characteristic changes, renal assessment and measurement of intraocular pressures in case of glaucoma. Once the diagnosis is established, the last two aspects should be reviewed annually."
+  },
+  {
+   "q": "Bé gái 4 tuổi có móng ngón trỏ trái tách làm hai bản móng kích thước không đều từ lúc sinh, các ngón khác bình thường, không tiền sử gia đình rõ. Chụp X-quang nghiêng đốt xa ngón trỏ nhiều khả năng cho thấy bất thường nào?",
+   "o": [
+    "Chẻ đôi đốt xa ngón tay (bifurcation of the distal phalanx)",
+    "Tiêu xương đốt xa kèm vôi hóa mô mềm đầu ngón",
+    "Gai xương mọc từ mặt sau chỏm xương đốt gần",
+    "Dính khớp hoàn toàn các khớp gian đốt gần và xa"
+   ],
+   "a": 0,
+   "e": "Biểu hiện lâm sàng phù hợp với loạn sản móng ngón trỏ bẩm sinh (hội chứng Iso–Kikuchi), trong đó chụp X-quang nghiêng thường xuyên cho thấy hình ảnh chẻ đôi đốt xa ngón tay.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Underlying changes in the distal phalanx can usually be demonstrated by lateral radiography, where bifurcation of the distal phalanx is the norm [4]."
+  },
+  {
+   "q": "Bé trai 3 tuổi có dày móng bẩm sinh mức độ vừa kèm tiền sử mọc răng ngay lúc mới sinh, nhiều nang thượng bì, u nang tuyến bã (sebocystomatosis), tóc khô xoăn mất độ bóng và lông mày dựng đứng. Đột biến gen nào phù hợp nhất với thể bệnh này?",
+   "o": [
+    "Gen mã hóa keratin 6a và keratin 16",
+    "Gen mã hóa protein R-spondin 4",
+    "Gen mã hóa keratin 6b và keratin 17",
+    "Gen mã hóa yếu tố phiên mã LMX1B"
+   ],
+   "a": 2,
+   "e": "Răng sơ sinh, nhiều nang thượng bì, u nang tuyến bã, tóc xoăn khô xỉn và lông mày dựng đứng là các đặc điểm của dày móng bẩm sinh típ 2 (Jackson–Lawler), gây ra bởi đột biến gen mã hóa keratin 6b và 17 (típ 1 liên quan keratin 6a và 16).",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "The two variants of PC arise through mutations affecting the genes encoding keratins 6a and 16 in PC-1 [4,5] and 6b and 17 in PC-2 [6,7]. ... PC-2 (Jackson–Lawler type). In this type, with less severe nail thickening and keratoses than type 1, many associations have been described: teeth may be present at birth; multiple epidermal cysts; sebocystomatosis; dry, lustreless and kinky scalp hair; eyebrows that stand straight out; and hamartomas."
+  },
+  {
+   "q": "Trong bệnh dày móng bẩm sinh, cả bốn loại keratin gây bệnh đều định khu tại giường móng. Đặc điểm hình thái nào quan sát được khi nhìn thẳng từ đầu ngón vào phản ánh vị trí bệnh sinh chính này?",
+   "o": [
+    "Bản móng mỏng dẹt hình thìa kèm tách móng toàn bộ đến tận liềm móng",
+    "Bản móng trông gần như bình thường nhưng có một khối nêm keratin dày đặc dưới móng",
+    "Mặt lưng bản móng có nhiều hố rỗ sâu hình đê khâu xếp thành hàng dọc",
+    "Mất hoàn toàn bản móng và giường móng để lại sẹo teo tại đầu ngón"
+   ],
+   "a": 1,
+   "e": "Bốn keratin bệnh sinh (K6a, K6b, K16, K17) định khu ở giường móng là vị trí tổn thương chính; do đó khi nhìn thẳng từ đầu ngón vào, bản móng có thể trông gần bình thường nhưng lộ ra khối nêm keratin dày đặc ngay dưới móng.",
+   "kp": 10,
+   "lvl": "hieu",
+   "ev": "Affected nails viewed end-on can appear almost normal, but with a dense wedge of subungual keratin, representing the focus of nail bed disease."
+  },
+  {
+   "q": "Nam 28 tuổi đến khám vì sưng đau nếp móng bên ngón giữa sau khi bị dằm đâm 3 ngày trước. Khám thấy ổ mủ nông khu trú rõ, đang chỉ điểm sát bờ móng. Xử trí bước đầu thích hợp nhất là:",
+   "o": [
+    "Khởi trị kháng sinh phổ rộng đường uống đơn thuần và đánh giá lại sau 2 ngày",
+    "Cắt bỏ một phần ba gần bản móng dưới gây tê vùng ngón tay",
+    "Ngâm sát khuẩn kết hợp thuốc kháng nấm và corticosteroid bôi tại chỗ",
+    "Rạch dẫn lưu mủ trực tiếp bằng lưỡi dao số 11 không cần gây tê"
+   ],
+   "a": 3,
+   "e": "Trong viêm quanh móng cấp do vi khuẩn, nếu ổ mủ nông và chỉ điểm sát móng, có thể dễ dàng rạch dẫn lưu bằng lưỡi dao số 11 mà không cần gây tê. Tổn thương sâu hơn mới cần kháng sinh phổ rộng ban đầu (rạch dưới gây tê tại chỗ nếu không cải thiện sau 2 ngày) hoặc cân nhắc cắt bỏ 1/3 gần bản móng.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "If superficial it may point close to the nail and can easily be drained by incision with a size 11 scalpel, without anaesthesia [1]."
+  },
+  {
+   "q": "Vì sao corticosteroid bôi tại chỗ có vai trò hữu ích phối hợp cùng thuốc kháng khuẩn trong điều trị viêm quanh móng mạn tính?",
+   "o": [
+    "Vì corticoid ức chế tình trạng viêm mạch tăng sinh thứ phát tại đám rối mao mạch nếp móng gần",
+    "Vì mất lớp biểu bì làm chất tẩy rửa lọt vào khe nếp móng gây viêm kích ứng mạn tính không nhiễm khuẩn",
+    "Vì corticoid làm giảm tăng sinh mô hạt phản ứng do bản móng dày chọc vào nếp móng bên",
+    "Vì corticoid thúc đẩy tốc độ tăng trưởng của mầm móng để nhanh chóng thay thế bản móng biến dạng"
+   ],
+   "a": 1,
+   "e": "Mất lớp biểu bì (cuticle) khiến chất tẩy rửa và dung môi lọt vào khe hẹp dưới nếp móng gần, tác động như một test áp kích ứng kéo dài; thành phần viêm mạn tính không do nhiễm khuẩn này giải thích hiệu quả của corticosteroid bôi phối hợp.",
+   "kp": 12,
+   "lvl": "nho",
+   "ev": "The loss of the cuticle means that detergent and other solvents may gain access to this tight space and act like a prolonged irritant patch test. This chronic, non-infective, inflammatory component is why topical steroids are useful in addition to antimicrobials as part of the treatment [9]."
+  },
+  {
+   "q": "Nam 64 tuổi có tình trạng sưng đỏ, chảy dịch nếp móng gần chỉ khu trú ở một ngón trỏ duy nhất kéo dài hơn 8 tháng, không đáp ứng với phác đồ tránh ẩm ướt, kháng nấm và corticoid bôi. Bước xử trí tiếp theo quan trọng nhất là:",
+   "o": [
+    "Sinh thiết tổn thương quanh móng để loại trừ ung thư biểu mô tế bào vảy",
+    "Chuyển sang dùng kháng nấm đường uống kéo dài thêm 3–6 tháng",
+    "Cấy dịch tìm Pseudomonas hoặc tụ cầu kháng thuốc để đổi kháng sinh đường uống phù hợp",
+    "Tăng cường bôi corticoid siêu mạnh dưới băng kín trong 4 tuần"
+   ],
+   "a": 0,
+   "e": "Pemphigus và ung thư biểu mô tế bào vảy (SCC) có thể biểu hiện giả viêm quanh móng mạn tính; trong đó SCC thường chỉ ảnh hưởng một ngón duy nhất, nhấn mạnh tầm quan trọng của sinh thiết trong tổn thương quanh móng đơn độc kéo dài.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Pemphigus [11] and squamous cell carcinoma [12] can present as chronic paronychia. The latter usually involves a single digit, and underlines the need for biopsy in isolated periungual"
+  }
+ ],
+ "imgq": []
+}

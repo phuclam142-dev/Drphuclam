@@ -1,0 +1,387 @@
+{
+  "ch": 119,
+  "section": 11,
+  "title_vi": "Tác dụng phụ trên da của hóa trị và xạ trị",
+  "title_en": "Cutaneous Side Effects of Chemotherapy and Radiotherapy",
+  "src": "Rook 10th ed (bản dịch VN)",
+  "updated": "2026-11-29",
+  "objectives": [
+    "Nhận biết các phản ứng da do hóa trị và phân biệt với dị ứng thuốc",
+    "Xử trí đỏ da loạn cảm bàn tay bàn chân và phát ban sẩn mụn mủ do thuốc ức chế EGFR",
+    "Nêu được biến đổi tóc, móng và sắc tố do hóa trị và cách quản lý",
+    "Nhận diện viêm da do bức xạ cấp và phân độ mức độ nặng",
+    "Nhận biết tác dụng phụ muộn của xạ trị như loét mạn và ung thư thứ phát"
+  ],
+  "read": [
+    {
+      "t": "Đỏ da nhiễm độc do hóa trị (Toxic erythema of chemotherapy)"
+    },
+    {
+      "t": "Phát ban dạng sẩn mụn mủ (Papulopustular eruptions)"
+    },
+    {
+      "t": "Rụng tóc, rậm lông và biến đổi móng do hóa trị"
+    },
+    {
+      "t": "Tăng và giảm sắc tố, nhạy cảm ánh sáng do hóa trị"
+    },
+    {
+      "t": "Phản ứng nhớ lại do hóa trị và bức xạ"
+    },
+    {
+      "t": "Viêm da do bức xạ (Radiation dermatitis)"
+    },
+    {
+      "t": "Tác dụng phụ muộn của xạ trị: loét mạn, khối u da"
+    }
+  ],
+  "points": [
+    {
+      "q": "Đỏ da loạn cảm bàn tay bàn chân xuất hiện khi nào, liên quan thuốc nào?",
+      "a": "Thường 2 ngày đến 3 tuần sau hóa trị; taxane (đặc biệt docetaxel) phối capecitabine làm tăng tỷ lệ; giảm liều thuốc thủ phạm thường thuyên giảm."
+    },
+    {
+      "q": "Xử trí đỏ da do hóa trị (TEC)?",
+      "a": "Không có phác đồ chuẩn; chủ yếu điều trị triệu chứng vì tự thoái lui; ngừng thuốc khi phản ứng nặng."
+    },
+    {
+      "q": "Viêm tuyến mồ hôi eccrine tăng bạch cầu trung tính?",
+      "a": "Sốt đi trước, giảm bạch cầu trung tính, sẩn/mảng đỏ; cytarabine hay gặp; tự thoái lui trong 4 tuần sau ngừng thuốc."
+    },
+    {
+      "q": "Phát ban sẩn mụn mủ do thuốc ức chế EGFR?",
+      "a": "Sẩn mụn mủ vô trùng ở vùng tiết bã, thường trong 2 tuần đầu; tăng sắc tố sau viêm có thể nổi bật."
+    },
+    {
+      "q": "Dự phòng phát ban do thuốc ức chế EGFR?",
+      "a": "Bắt đầu 24 h trước thuốc: dưỡng ẩm, chống nắng, hydrocortisone 1%, doxycycline 100 mg 2 lần/ngày."
+    },
+    {
+      "q": "Isotretinoin trong phát ban do thuốc ức chế EGFR?",
+      "a": "Isotretinoin liều thấp 20–30 mg/ngày khi phát ban nặng không đáp ứng điều trị chuẩn."
+    },
+    {
+      "q": "Rụng tóc do hóa trị hồi phục thế nào?",
+      "a": "Thường hồi phục trong 1–3 tháng sau ngừng thuốc; hoàn toàn sau 6 tháng."
+    },
+    {
+      "q": "Quản lý rụng tóc do hóa trị?",
+      "a": "Giải thích cẩn thận, hỗ trợ tâm lý, tạo điều kiện dùng tóc giả."
+    },
+    {
+      "q": "TEC có phải là dị ứng thuốc không?",
+      "a": "Không; TEC là phản ứng không dị ứng nên tránh gán nhãn dị ứng sai."
+    },
+    {
+      "q": "Viêm da do bức xạ cấp xuất hiện khi nào?",
+      "a": "Vài ngày đến vài tuần sau khi bắt đầu xạ trị; giới hạn vùng chiếu xạ, ranh giới rõ."
+    },
+    {
+      "q": "Liều ngưỡng bức xạ gây các tổn thương da?",
+      "a": "Đỏ da 3–10 Gy; rụng lông vĩnh viễn 7–10 Gy; bong vảy ẩm 12–25 Gy; hoại tử 25 Gy."
+    },
+    {
+      "q": "Loét mạn sau xạ trị?",
+      "a": "Có thể xuất hiện sau nhiều năm; cần sinh thiết loại trừ ung thư thứ hai (ung thư biểu mô tế bào đáy hoặc vảy)."
+    },
+    {
+      "q": "Viêm da bức xạ độ 4?",
+      "a": "Tương đối hiếm; cần chăm sóc vết thương chuyên khoa và điều trị theo từng trường hợp."
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Nữ 58 tuổi đang điều trị docetaxel phối hợp capecitabine. Sau khoảng một tuần, bà có cảm giác châm chích, bỏng rát rồi đỏ da, phù nề đối xứng ở lòng bàn tay và bàn chân. Chẩn đoán phù hợp nhất là:",
+      "o": [
+        "Hồng ban đa dạng",
+        "Viêm da tiếp xúc dị ứng với thuốc",
+        "Đỏ da loạn cảm bàn tay bàn chân",
+        "Bệnh ghép chống chủ cấp"
+      ],
+      "a": 2,
+      "e": "Taxane (docetaxel) phối hợp capecitabine làm tăng nguy cơ đỏ da loạn cảm bàn tay bàn chân; đây là phản ứng không dị ứng.",
+      "kp": 0,
+      "lvl": "apdung",
+      "ev": "Sự kết hợp của một taxane (đặc biệt là docetaxel) với capecitabine có liên quan đến việc gia tăng tỷ lệ mắc đỏ da loạn cảm bàn tay bàn chân."
+    },
+    {
+      "q": "Nam 62 tuổi đang dùng cytarabine, có đỏ da và bong vảy ở bàn tay, không có dấu hiệu nhiễm trùng. Hướng xử trí chủ yếu là:",
+      "o": [
+        "Điều trị triệu chứng và theo dõi, vì phản ứng thường tự thoái lui",
+        "Truyền corticosteroid liều cao kéo dài 6 tuần",
+        "Ghép da dày toàn bộ ngay lập tức",
+        "Ngừng vĩnh viễn mọi thuốc chống ung thư"
+      ],
+      "a": 0,
+      "e": "Đỏ da do hóa trị không có phác đồ chuẩn; điều trị chủ yếu triệu chứng vì phản ứng thường tự thoái lui kèm bong vảy.",
+      "kp": 1,
+      "lvl": "apdung",
+      "ev": "Điều trị chủ yếu là điều trị triệu chứng vì phản ứng thường tự thoái lui kèm theo bong vảy dữ dội [1]."
+    },
+    {
+      "q": "Nữ 49 tuổi đang hóa trị, sốt trước, sau đó xuất hiện các sẩn và cục đỏ ở thân, chi và lòng bàn tay. Công thức máu cho thấy giảm bạch cầu trung tính. Chẩn đoán phù hợp nhất là:",
+      "o": [
+        "Viêm quầng (erysipelas)",
+        "Ban vùng kẽ do nấm Candida",
+        "Hồng ban nút",
+        "Viêm tuyến mồ hôi eccrine tăng bạch cầu trung tính"
+      ],
+      "a": 3,
+      "e": "Viêm tuyến mồ hôi eccrine tăng bạch cầu trung tính thường gặp với cytarabine, kèm giảm bạch cầu trung tính và tự thoái lui sau khi ngừng thuốc.",
+      "kp": 2,
+      "lvl": "apdung",
+      "ev": "Viêm tuyến mồ hôi eccrine tăng bạch cầu trung tính do nhiều loại thuốc hóa trị gây ra, đặc biệt là cytarabine, và thường tự thoái lui trong vòng 4 tuần sau khi ngừng thuốc thủ phạm."
+    },
+    {
+      "q": "Nam 60 tuổi bắt đầu dùng một thuốc nhắm trúng đích ức chế EGFR. Sau 9 ngày, ông có các sẩn mụn mủ vô trùng ở mặt và ngực, không có nhân trứng cá. Đây phù hợp nhất với:",
+      "o": [
+        "Mụn trứng cá do corticoid toàn thân",
+        "Phát ban dạng sẩn mụn mủ do thuốc ức chế EGFR",
+        "Viêm nang lông do tụ cầu sau nhổ lông",
+        "Phản ứng dị ứng thuốc type IV"
+      ],
+      "a": 1,
+      "e": "Phát ban sẩn mụn mủ là tác dụng phụ đã biết của thuốc ức chế EGFR và thường xuất hiện trong 2 tuần đầu điều trị.",
+      "kp": 3,
+      "lvl": "apdung",
+      "ev": "Phát ban dạng sẩn mụn mủ là một tác dụng phụ của nhiều liệu pháp nhắm trúng đích hiện nay được sử dụng trong điều trị ung thư, đặc biệt là các thuốc ức chế thụ thể yếu tố tăng trưởng biểu bì (EGFR) và ức chế protein kinase hoạt hóa phân bào (MEK)."
+    },
+    {
+      "q": "Nữ 67 tuổi sắp bắt đầu dùng thuốc ức chế EGFR. Thời điểm phù hợp nhất để bắt đầu dự phòng da là:",
+      "o": [
+        "Sau khi phát ban độ 2 xuất hiện",
+        "24 giờ trước khi khởi đầu thuốc",
+        "Sau 6 tuần điều trị khi đã có tổn thương",
+        "Cùng lúc với liều thuốc đầu tiên"
+      ],
+      "a": 1,
+      "e": "Dự phòng da bắt đầu 24 giờ trước thuốc, gồm dưỡng ẩm, chống nắng, hydrocortisone 1% và doxycycline, giúp giảm tỷ lệ phản ứng độ 2.",
+      "kp": 4,
+      "lvl": "apdung",
+      "ev": "Các phương pháp điều trị dự phòng da được bắt đầu 24 h trước khi khởi đầu thuốc ức chế EGFR (bao gồm kem dưỡng ẩm, kem chống nắng, hydrocortisone 1% và doxycycline uống 100 mg 2 lần/ngày [BD]) có lợi ích trong việc giảm 50% tỷ lệ mắc các phản ứng độ 2 tại thời điểm 6 tuần (Bảng 119-3) [8,11]."
+    },
+    {
+      "q": "Nam 55 tuổi dùng thuốc ức chế EGFR, phát ban sẩn mụn mủ nặng không đáp ứng với steroid bôi mạnh và tetracycline. Lựa chọn tiếp theo hợp lý là:",
+      "o": [
+        "Isotretinoin liều cao 1 mg/kg/ngày",
+        "Ngừng vĩnh viễn thuốc ức chế EGFR",
+        "Corticosteroid toàn thân liều cao kéo dài",
+        "Isotretinoin liều thấp 20–30 mg/ngày"
+      ],
+      "a": 3,
+      "e": "Isotretinoin liều thấp 20–30 mg/ngày là lựa chọn được khuyến cáo khi phát ban nặng không đáp ứng điều trị chuẩn.",
+      "kp": 5,
+      "lvl": "apdung",
+      "ev": "Isotretinoin liều thấp (20–30 mg/ngày) được khuyến cáo để kiểm soát các phát ban nặng do thuốc ức chế EGFR không đáp ứng với điều trị tiêu chuẩn [15]."
+    },
+    {
+      "q": "Nữ 45 tuổi rụng tóc lan tỏa sau ba tháng hóa trị và đã ngừng thuốc. Tiên lượng phù hợp nhất là:",
+      "o": [
+        "Tự hồi phục trong 1–3 tháng, hồi phục hoàn toàn sau 6 tháng",
+        "Rụng vĩnh viễn, cần ghép tóc",
+        "Hồi phục hoàn toàn trong một tuần",
+        "Chỉ hồi phục khi dùng thuốc kích thích mọc tóc kéo dài hai năm"
+      ],
+      "a": 0,
+      "e": "Rụng tóc do hóa trị thường tự hồi phục sau khi ngừng thuốc, hoàn toàn sau khoảng 6 tháng.",
+      "kp": 6,
+      "lvl": "apdung",
+      "ev": "Khi ngừng điều trị, tình trạng rụng tóc thường có thể hồi phục và tự hồi phục trong vòng 1–3 tháng và hồi phục hoàn toàn sau 6 tháng [1]."
+    },
+    {
+      "q": "Bệnh nhân nữ lo lắng về việc rụng tóc do hóa trị. Xử trí chính gồm:",
+      "o": [
+        "Corticosteroid toàn thân liều cao",
+        "Ghép nang tóc ngay khi bắt đầu rụng",
+        "Giải thích kỹ, hỗ trợ tâm lý và tạo điều kiện dùng tóc giả",
+        "Xạ trị da đầu liều thấp"
+      ],
+      "a": 2,
+      "e": "Quản lý rụng tóc do hóa trị gồm giải thích, hỗ trợ tâm lý và tóc giả, vì tóc thường tự hồi phục.",
+      "kp": 7,
+      "lvl": "hieu",
+      "ev": "Quản lý CIA bao gồm giải thích cẩn thận, hỗ trợ tâm lý và tạo điều kiện tiếp cận với tóc giả."
+    },
+    {
+      "q": "Nữ 52 tuổi có đỏ da lòng bàn tay sau đợt hóa trị. Khi ghi hồ sơ, điều nên làm là:",
+      "o": [
+        "Gán nhãn dị ứng thuốc hóa trị để tránh tái phát",
+        "Ghi nhãn dị ứng cho cả nhóm taxane",
+        "Không ghi gì vì không có ý nghĩa lâm sàng",
+        "Ghi nhận đây là phản ứng không dị ứng, không gán nhãn dị ứng thuốc"
+      ],
+      "a": 3,
+      "e": "Vì đỏ da do hóa trị là phản ứng không dị ứng, không nên gán nhãn dị ứng thuốc cho bệnh nhân.",
+      "kp": 8,
+      "lvl": "hieu",
+      "ev": "Điều quan trọng đối với các bác sĩ lâm sàng là phải nhận biết rằng TEC là một phản ứng không dị ứng."
+    },
+    {
+      "q": "Nữ 50 tuổi đang xạ trị ung thư vú. Sau hai tuần, da đỏ và phù nề giới hạn đúng vùng chiếu xạ, ranh giới rõ. Chẩn đoán phù hợp nhất là:",
+      "o": [
+        "Chàm tiếp xúc với kem dưỡng",
+        "Viêm da do bức xạ cấp tính",
+        "Đỏ da loạn cảm bàn tay bàn chân",
+        "Viêm mô tế bào vùng ngực"
+      ],
+      "a": 1,
+      "e": "Viêm da do bức xạ cấp xuất hiện vài ngày đến vài tuần sau khi bắt đầu xạ trị, giới hạn ở vùng chiếu xạ với ranh giới rõ.",
+      "kp": 9,
+      "lvl": "apdung",
+      "ev": "Viêm da do bức xạ thường biểu hiện trong vòng vài ngày đến vài tuần sau khi bắt đầu xạ trị."
+    },
+    {
+      "q": "Theo ngưỡng liều của xạ trị, liều gây rụng lông tóc vĩnh viễn khoảng bao nhiêu?",
+      "o": [
+        "7–10 Gy",
+        "3–10 Gy",
+        "12–25 Gy",
+        "25 Gy"
+      ],
+      "a": 0,
+      "e": "Đỏ da ở 3–10 Gy, rụng lông tóc vĩnh viễn ở 7–10 Gy, bong vảy ẩm ở 12–25 Gy và hoại tử ở 25 Gy.",
+      "kp": 10,
+      "lvl": "nho",
+      "ev": "Cụ thể, các liều ngưỡng cho sự phát triển của đỏ da, rụng lông tóc vĩnh viễn, bong vảy ẩm và hoại tử lần lượt là 3–10, 7–10, 12–25 và 25 Gy [2]."
+    },
+    {
+      "q": "Nam 70 tuổi có vết loét mạn tính ở vùng ngực, từng được xạ trị cách đây 20 năm, không lành. Việc cần làm để loại trừ bệnh ác tính thứ hai là:",
+      "o": [
+        "Điều trị kháng sinh 6 tuần rồi theo dõi",
+        "Cắt bỏ ngay mà không cần sinh thiết",
+        "Sinh thiết vết loét",
+        "Chỉ dùng steroid bôi mạnh"
+      ],
+      "a": 2,
+      "e": "Loét mạn sau xạ trị có thể là ung thư biểu mô tế bào đáy hoặc tế bào vảy, nên cần sinh thiết để loại trừ.",
+      "kp": 11,
+      "lvl": "apdung",
+      "ev": "Thường những vết loét này cần được sinh thiết để loại trừ bệnh ác tính thứ hai."
+    },
+    {
+      "q": "Nam 58 tuổi xạ trị ung thư biểu mô tế bào vảy vùng đầu cổ, sau năm tuần bị hoại tử da sâu do xạ trị (độ 4). Hướng xử trí phù hợp là:",
+      "o": [
+        "Chỉ dùng kem dưỡng ẩm như với độ 1",
+        "Chăm sóc vết thương chuyên khoa, điều trị theo từng trường hợp",
+        "Theo dõi không điều trị vì tổn thương sẽ tự lành",
+        "Cắt bỏ toàn bộ da vùng đầu cổ"
+      ],
+      "a": 1,
+      "e": "Viêm da bức xạ độ 4 hiếm, cần chăm sóc vết thương chuyên khoa và xử trí theo từng trường hợp, không như độ 1.",
+      "kp": 12,
+      "lvl": "apdung",
+      "ev": "Giai đoạn này của viêm da do bức xạ đòi hỏi chăm sóc vết thương chuyên khoa và nên được điều trị theo từng trường hợp cụ thể."
+    },
+    {
+      "q": "Nam 63 tuổi dùng thuốc ức chế EGFR, đau và sưng nếp gấp móng ngón cái, chảy mủ. Đặc điểm của tổn thương này là:",
+      "o": [
+        "Viêm quanh móng vô khuẩn, không bao giờ đau hay sinh mủ",
+        "Loạn dưỡng móng do vảy nến, ở các ngón út",
+        "Nhiễm nấm móng, thường ở các ngón giữa và không đau",
+        "Viêm quanh móng thường sinh mủ và đau, hay gặp ở ngón cái tay và chân"
+      ],
+      "a": 3,
+      "e": "Viêm quanh móng do thuốc ức chế EGFR thường sinh mủ, đau, hay gặp ở ngón cái tay và chân.",
+      "kp": 9,
+      "lvl": "apdung",
+      "ev": "Viêm quanh móng liên quan đến thuốc ức chế EGFR thường sinh mủ và đau đớn; bệnh thường ảnh hưởng đến ngón tay cái và ngón chân cái."
+    },
+    {
+      "q": "Nữ 55 tuổi dùng thuốc ức chế EGFR, viêm quanh móng đau, đóng mày. Bước cần làm để loại trừ biến chứng là:",
+      "o": [
+        "Chụp X-quang xương đốt ngón tay",
+        "Sinh thiết móng ngay để loại trừ u ác tính",
+        "Xét nghiệm kháng thể kháng nhân (ANA)",
+        "Lấy tăm bông quệt da để loại trừ bội nhiễm thứ phát"
+      ],
+      "a": 3,
+      "e": "Nên quệt da bằng tăm bông để loại trừ bội nhiễm thứ phát của viêm quanh móng do EGFR/MEK/mTOR.",
+      "kp": 8,
+      "lvl": "apdung",
+      "ev": "Nên lấy tăm bông quệt da để loại trừ tình trạng bội nhiễm thứ phát của viêm quanh móng do thuốc ức chế EGFR, MEK hoặc mTOR [10]."
+    }
+  ],
+  "imgq": [
+    {
+      "id": "c119_01",
+      "img": "c119_01",
+      "kind": "lamsang",
+      "q": "Hình cho thấy đỏ da, bong vảy và trợt loét ở bàn tay bàn chân sau điều trị bằng docetaxel. Chẩn đoán phù hợp nhất là:",
+      "o": [
+        "Viêm da tiếp xúc dị ứng với găng tay",
+        "Nhiễm nấm kẽ chân lan rộng",
+        "Bệnh bọng nước dạng pemphigoid",
+        "Đỏ da loạn cảm bàn tay bàn chân"
+      ],
+      "a": 3,
+      "e": "Hình mô tả đỏ da loạn cảm bàn tay bàn chân nặng do docetaxel, có bong vảy và trợt loét.",
+      "cap": "Hình 119-1: Đỏ da loạn cảm bàn tay bàn chân nặng thứ phát sau điều trị bằng docetaxel cho thấy tình trạng đỏ da, bong vảy và trợt loét.",
+      "ev": "Hình 119-1: Đỏ da loạn cảm bàn tay bàn chân nặng thứ phát sau điều trị bằng docetaxel cho thấy tình trạng đỏ da, bong vảy và trợt loét."
+    },
+    {
+      "id": "c119_04",
+      "img": "c119_04",
+      "kind": "lamsang",
+      "q": "Hình cho thấy viêm da tăng sắc tố dạng roi văng ở cẳng chân. Thuốc được nêu là nguyên nhân là:",
+      "o": [
+        "Bleomycin",
+        "Methotrexate",
+        "Erlotinib",
+        "Cyclophosphamide"
+      ],
+      "a": 0,
+      "e": "Chú thích nêu viêm da tăng sắc tố dạng roi văng ở cẳng chân do bleomycin gây ra.",
+      "cap": "Hình 119-4: Viêm da tăng sắc tố dạng roi văng ở cẳng chân của bệnh nhân do bleomycin gây ra.",
+      "ev": "Hình 119-4: Viêm da tăng sắc tố dạng roi văng ở cẳng chân của bệnh nhân do bleomycin gây ra."
+    },
+    {
+      "id": "c119_06",
+      "img": "c119_06",
+      "kind": "lamsang",
+      "q": "Hình cho thấy vết loét hoại tử trên xương đòn, xuất hiện 20 năm sau xạ trị. Chẩn đoán phù hợp nhất là:",
+      "o": [
+        "Hồng ban đa dạng",
+        "Viêm mô tế bào",
+        "Hoại tử do bức xạ muộn",
+        "Lupus ban đỏ hình đĩa"
+      ],
+      "a": 2,
+      "e": "Chú thích ghi hoại tử do bức xạ gây loét trên xương đòn xảy ra 20 năm sau điều trị bằng xạ trị.",
+      "cap": "Hình 119-6: Hoại tử do bức xạ gây loét trên xương đòn xảy ra 20 năm sau điều trị bằng xạ trị.",
+      "ev": "Hình 119-6: Hoại tử do bức xạ gây loét trên xương đòn xảy ra 20 năm sau điều trị bằng xạ trị."
+    },
+    {
+      "id": "c119_02",
+      "img": "c119_02",
+      "kind": "lamsang",
+      "q": "Hình cho thấy phát ban ở thân mình sau dùng thuốc nhắm trúng đích. Chẩn đoán phù hợp nhất là:",
+      "o": [
+        "Phát ban dạng sẩn mụn mủ do thuốc ức chế EGFR",
+        "Hồng ban đa dạng do thuốc",
+        "Viêm nang lông do Malassezia",
+        "Bệnh Darier"
+      ],
+      "a": 0,
+      "e": "Chú thích mô tả phát ban dạng sẩn mụn mủ thứ phát sau thuốc ức chế EGFR.",
+      "cap": "Hình 119-2: Phát ban dạng sẩn mụn mủ, thứ phát sau một thuốc ức chế thụ thể yếu tố tăng trưởng biểu bì, liên quan đến thân mình.",
+      "ev": "Hình 119-2: Phát ban dạng sẩn mụn mủ, thứ phát sau một thuốc ức chế thụ thể yếu tố tăng trưởng biểu bì, liên quan đến thân mình."
+    },
+    {
+      "id": "c119_05",
+      "img": "c119_05",
+      "kind": "lamsang",
+      "q": "Hình cho thấy ban đỏ chỉ giới hạn ở vùng từng xạ trị, xuất hiện sau thuốc vemurafenib. Hiện tượng này là:",
+      "o": [
+        "Phản ứng nhớ lại bức xạ",
+        "Viêm da do bức xạ cấp tính",
+        "Viêm da tiếp xúc dị ứng",
+        "Hoại tử do bức xạ muộn"
+      ],
+      "a": 0,
+      "e": "Chú thích: phản ứng nhớ lại bức xạ thứ phát sau vemurafenib, giới hạn ở vị trí đã chiếu xạ trước đó.",
+      "cap": "Hình 119-5: Phản ứng nhớ lại bức xạ thứ phát sau vemurafenib giới hạn ở vị trí đã chiếu xạ trước đó.",
+      "ev": "Hình 119-5: Phản ứng nhớ lại bức xạ thứ phát sau vemurafenib giới hạn ở vị trí đã chiếu xạ trước đó."
+    }
+  ],
+  "gen": "claude-haiku+sonnet"
+}

@@ -1,0 +1,323 @@
+{
+ "ch": 61,
+ "section": 5,
+ "title_vi": "Dinh dưỡng và da: Rối loạn dinh dưỡng ảnh hưởng đến da",
+ "title_en": "Nutritional Disorders Affecting the Skin",
+ "src": "Rook 8th ed (2010)",
+ "updated": "2026-11-29",
+ "gen": "sonnet5.5+review",
+ "objectives": [
+  "Nhận biết các nguyên nhân kém hấp thu và biểu hiện da không đặc hiệu",
+  "Mô tả biểu hiện da của thiếu và thừa các vitamin tan trong mỡ (A, D)",
+  "Chẩn đoán thiếu vitamin nhóm B, pellagra, biotin và scorbut",
+  "Phân biệt kwashiorkor, marasmus và pellagra",
+  "Hiểu vôi hóa da, rối loạn sắt và kẽm (acrodermatitis enteropathica)"
+ ],
+ "read": [
+  {
+   "t": "Kém hấp thu và biểu hiện da (Malabsorption)"
+  },
+  {
+   "t": "Vitamin A, caroten (Vitamin A, carotenoderma)"
+  },
+  {
+   "t": "Vitamin D và E"
+  },
+  {
+   "t": "Vitamin nhóm B: B1, B2, B6, B12, folate (B complex)"
+  },
+  {
+   "t": "Niacin, pellagra, kava, biotin"
+  },
+  {
+   "t": "Vitamin C và scorbut (Scurvy)"
+  },
+  {
+   "t": "Kwashiorkor và marasmus"
+  },
+  {
+   "t": "Vôi hóa và cốt hóa da (Calcification)"
+  },
+  {
+   "t": "Sắt, nhiễm sắt mô, lưu huỳnh (Iron, haemochromatosis, sulphur)"
+  },
+  {
+   "t": "Kẽm và acrodermatitis enteropathica (Zinc)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Kém hấp thu: định nghĩa và nguyên nhân",
+   "a": "Giảm hấp thu chất dinh dưỡng ở ruột kèm tăng thải mỡ qua phân (tiêu phân mỡ); nguyên nhân gồm bệnh tụy, tắc mật, bệnh celiac, cắt ruột, bệnh Crohn, acrodermatitis enteropathica."
+  },
+  {
+   "q": "Thiếu vitamin A",
+   "a": "Biểu hiện: khô mắt, tăng sừng nang lông (phrynoderma ở mặt duỗi/ngoài chi), khô da lan tỏa. Mô học: tăng sừng lớp lá quanh nang lông, nút sừng, teo tuyến bã. Thiếu kẽm có thể gây thiếu vitamin A."
+  },
+  {
+   "q": "Ngộ độc vitamin A",
+   "a": "Dùng >100 000 IU/ngày kéo dài: lờ đờ, chán ăn, sụt cân, rụng tóc lan tỏa, da ngứa khô tróc vảy, môi nứt; trẻ nhỏ sưng đau chi do thay đổi xương. Chỉ cần ngừng vitamin A."
+  },
+  {
+   "q": "Nhiễm caroten da (carotenoderma)",
+   "a": "Ăn nhiều caroten (cà rốt) gây da vàng cam ở lòng bàn tay, bàn chân, vùng nhiều tuyến bã; vô hại, hết khi điều chỉnh ăn uống; không bảo vệ khỏi ánh sáng."
+  },
+  {
+   "q": "Vitamin D",
+   "a": "Tổng hợp ở da từ 7-dehydrocholesterol nhờ UVB 290–320 nm (UVA không tham gia); thiếu gây còi xương ở trẻ, nhuyễn xương ở người lớn; ngộ độc gây tăng canxi máu."
+  },
+  {
+   "q": "Thiếu riboflavin (B2)",
+   "a": "Sợ ánh sáng do viêm kết mạc, viêm góc miệng, lưỡi đỏ tím nhẵn, ban kiểu viêm da tiết bã quanh mũi, mắt, tai, sinh dục (hội chứng miệng-mắt-sinh dục); điều trị 5–15 mg 2–3 lần/ngày."
+  },
+  {
+   "q": "Thiếu vitamin B12",
+   "a": "Gặp ở người ăn chay hoặc thiếu yếu tố nội tại (thiếu máu ác tính); tăng sắc tố nhất là nếp gấp, nếp lòng bàn tay, khớp ngón, vệt sắc tố móng, lưỡi to đỏ."
+  },
+  {
+   "q": "Pellagra (thiếu niacin)",
+   "a": "Tam chứng viêm da, tiêu chảy, sa sút trí tuệ; ban đỏ tróc vảy ở vùng hở, hình cánh bướm ở mặt, vòng cổ Casal; do isoniazid, 6-MP, 5-FU, carcinoid, Hartnup; điều trị niacinamid."
+  },
+  {
+   "q": "Thiếu biotin và rối loạn bẩm sinh",
+   "a": "Thiếu biotin do ăn lòng trắng trứng sống (avidin), nuôi dưỡng tĩnh mạch; thiếu biotinidase gây ban quanh lỗ tự nhiên giống acrodermatitis enteropathica, rụng tóc, co giật; điều trị biotin 10 mg/ngày."
+  },
+  {
+   "q": "Thiếu vitamin C (scorbut)",
+   "a": "Tăng sừng nang lông với lông xoăn, xuất huyết quanh nang lông, chảy máu nướu, thiếu máu; gặp ở người nghiện rượu, ăn kiêng; điều trị vitamin C 100 mg x 3 lần/ngày."
+  },
+  {
+   "q": "Kwashiorkor",
+   "a": "Thiếu đạm nặng với dư tương đối carbohydrate; phù, chậm lớn, da ban đỏ rồi tím nâu bong tróc kiểu sơn tróc, tóc muối tiêu; da chủ yếu do thiếu kẽm."
+  },
+  {
+   "q": "Marasmus",
+   "a": "Thiếu đạm-năng lượng kéo dài; da nhăn khô lỏng, mất mỡ dưới da, mặt khỉ, tóc thưa, móng nứt, không phù ngoại biên."
+  },
+  {
+   "q": "Vôi hóa và cốt hóa da",
+   "a": "Ba nhóm: loạn dưỡng (tổn thương mô), di căn (rối loạn canxi-phosphat, ví dụ calciphylaxis ở suy thận), và vô căn; cốt hóa da là tạo xương thật trong da."
+  },
+  {
+   "q": "Nhiễm sắt mô (haemochromatosis)",
+   "a": "Di truyền lặn NST thường; da sạm xám nâu ở mặt, nếp gấp, vùng hở; rụng lông, móng muỗng, da khô; đái tháo đường, xơ gan; điều trị rút máu tĩnh mạch."
+  },
+  {
+   "q": "Thiếu kẽm và acrodermatitis enteropathica",
+   "a": "Kẽm là kim loại của >300 enzym; thiếu do kém hấp thu đặc hiệu (AE, lặn NST thường) hoặc mắc phải (nuôi ăn tĩnh mạch không kẽm); viêm da bóng nước quanh lỗ tự nhiên, rụng tóc, tiêu chảy; kẽm uống 2–3 mg/kg/ngày."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đặc điểm nào định nghĩa hội chứng kém hấp thu?",
+   "o": [
+    "Tăng hấp thu mỡ ở ruột kèm giảm bài tiết mật",
+    "Giảm hấp thu chất dinh dưỡng ở ruột kèm tăng thải mỡ qua phân",
+    "Giảm tiết dịch vị đơn thuần kèm thiếu men lactase",
+    "Tăng thải protein qua thận kèm giảm albumin máu"
+   ],
+   "a": 1,
+   "e": "Kém hấp thu là giảm hấp thu ở ruột kèm tăng thải mỡ qua phân (tiêu phân mỡ).",
+   "kp": 0,
+   "lvl": "nho",
+   "ev": "Malabsorption is a condition characterized by a decreased intestinal uptake of nutrients associated with an increased faecal excretion of fat (steatorrhoea)."
+  },
+  {
+   "q": "Bệnh nhân kém hấp thu có khô mắt, sẩn nang lông ở mặt duỗi chi. Sinh thiết nang lông thấy gì phù hợp nhất với thiếu vitamin A?",
+   "o": [
+    "Tăng sừng nang lông kèm phì đại tuyến bã",
+    "Xuất huyết quanh nang lông kèm thoái hóa collagen",
+    "Viêm quanh nang lông với thâm nhiễm bạch cầu ái toan",
+    "Tăng sừng dạng lá quanh nang lông, nút sừng và teo tuyến bã"
+   ],
+   "a": 3,
+   "e": "Thiếu vitamin A: tăng sừng dạng lá quanh nang lông, nút sừng, teo tuyến bã.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Histologically, there is lamellated hyperkeratosis around the hair follicles\nwith keratinous plugs and atrophy of the sebaceous glands"
+  },
+  {
+   "q": "Một trẻ uống vitamin tổng hợp liều cao kéo dài, giờ lờ đờ, chán ăn, sụt cân, rụng tóc lan tỏa, môi nứt khô. Xử trí chính?",
+   "o": [
+    "Ngừng ngay vitamin A, không cần điều trị khác",
+    "Truyền canxi tĩnh mạch",
+    "Bổ sung kẽm uống liều cao",
+    "Dùng corticosteroid toàn thân kéo dài"
+   ],
+   "a": 0,
+   "e": "Ngộ độc vitamin A chỉ cần ngừng vitamin A.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "No treatment is needed except immediate discontinuation of the vitamin A."
+  },
+  {
+   "q": "Phụ nữ mang thai thèm ăn nhiều cà rốt, lòng bàn tay, bàn chân vàng cam, củng mạc bình thường. Nhận định đúng?",
+   "o": [
+    "Nên bổ sung kẽm liều cao để chuyển hóa caroten",
+    "Là dấu hiệu của ngộ độc vitamin A cần xét nghiệm retinol máu",
+    "Vô hại, tự hết khi điều chỉnh chế độ ăn",
+    "Cần điều trị chống ngộ độc vitamin A"
+   ],
+   "a": 2,
+   "e": "Carotenoderma vô hại, hết khi điều chỉnh ăn uống.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "The condition is quite harmless and subsides gradually when the dietary habits are regulated."
+  },
+  {
+   "q": "Vì sao giường tắm nắng (sunbed) không phải biện pháp hợp lý để tăng vitamin D?",
+   "o": [
+    "UVB trong giường tắm nắng làm bất hoạt 7-dehydrocholesterol",
+    "Vitamin D chỉ được tổng hợp ở gan chứ không phải ở da",
+    "UVA không tham gia tạo vitamin D ở da nhưng làm tăng nguy cơ ung thư da",
+    "Giường tắm nắng làm giảm 25-hydroxyvitamin D huyết thanh"
+   ],
+   "a": 2,
+   "e": "UVA không tham gia tạo vitamin D và tăng nguy cơ ung thư da, u hắc tố.",
+   "kp": 4,
+   "lvl": "hieu",
+   "ev": "since UVA does not participate in the production of vitamin D of\nthe skin, and UVA exposure increases the risk of skin cancer and\nmalignant melanoma"
+  },
+  {
+   "q": "Người nghiện rượu, xơ gan, có viêm góc miệng, lưỡi đỏ tím nhẵn, ban vảy kiểu tiết bã quanh mũi và sinh dục. Thiếu vitamin nào nghĩ tới nhất?",
+   "o": [
+    "Riboflavin (B2)",
+    "Thiamine (B1)",
+    "Pyridoxine (B6)",
+    "Vitamin C"
+   ],
+   "a": 0,
+   "e": "Hội chứng miệng-mắt-sinh dục là thiếu riboflavin.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "A scaly seborrhoeic dermatitis-like eruption may be seen\naround the nose, eyes, ears and genital area (oro-oculo-genital\nsyndrome)."
+  },
+  {
+   "q": "Người ăn chay trường, da sạm ở nếp lòng bàn tay, khớp ngón, có vệt sắc tố móng và lưỡi to đỏ. Chẩn đoán nghĩ tới?",
+   "o": [
+    "Thiếu niacin",
+    "Thiếu biotin",
+    "Nhiễm sắt mô",
+    "Thiếu vitamin B12"
+   ],
+   "a": 3,
+   "e": "Thiếu B12 gây tăng sắc tố nếp gấp, vệt sắc tố móng, lưỡi to đỏ.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Pigmented streaks of the nails may be seen. An enlarged, red\ntongue is a characteristic finding"
+  },
+  {
+   "q": "Bệnh nhân điều trị lao bằng isoniazid, ban đỏ tróc vảy ở cổ, mu tay sau nắng, kèm tiêu chảy và lơ mơ. Tam chứng nào là đặc trưng?",
+   "o": [
+    "Viêm da, phù, rụng tóc",
+    "Viêm da, tiêu chảy, sa sút trí tuệ",
+    "Viêm lưỡi, thiếu máu, bệnh thần kinh ngoại biên",
+    "Xuất huyết, chảy máu nướu, tiêu chảy"
+   ],
+   "a": 1,
+   "e": "Pellagra có tam chứng viêm da, tiêu chảy, sa sút trí tuệ.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "The classical triad of clinical features is dermatitis, diarrhoea and dementia"
+  },
+  {
+   "q": "Nuôi dưỡng tĩnh mạch kéo dài, rụng tóc, chàm quanh mũi miệng, loạn dưỡng móng, đã bổ sung đầy đủ kẽm. Cơ chế thiếu vitamin nào?",
+   "o": [
+    "Thiếu vitamin C do giảm hấp thu",
+    "Thiếu niacin do thiếu tryptophan",
+    "Thiếu biotin do hội chứng ruột ngắn",
+    "Thiếu vitamin B12 do thiếu yếu tố nội tại"
+   ],
+   "a": 2,
+   "e": "Hội chứng ruột ngắn kèm nuôi dưỡng tĩnh mạch gây thiếu biotin.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Short bowel syndrome in association with parenteral\nnutrition may cause biotin deficiency"
+  },
+  {
+   "q": "Người đàn ông lớn tuổi sống một mình, nghiện rượu, ít ăn rau quả, có sẩn nang lông lông xoăn, xuất huyết quanh nang lông. Điều trị đúng?",
+   "o": [
+    "Vitamin C uống 100 mg ba lần/ngày kèm thức ăn giàu đạm",
+    "Niacinamid 0,5 g/ngày",
+    "Kẽm uống 2–3 mg/kg/ngày",
+    "Vitamin A liều cao đường uống"
+   ],
+   "a": 0,
+   "e": "Scorbut điều trị vitamin C 100 mg x 3 lần/ngày.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "The scorbutic patient should be treated with oral\nvitamin C 100 mg three times daily in addition to protein-rich food"
+  },
+  {
+   "q": "Điểm nào đặc trưng cho kwashiorkor?",
+   "o": [
+    "Thiếu năng lượng đơn thuần, không phù",
+    "Thiếu đạm nặng với dư tương đối carbohydrate, có phù",
+    "Thiếu mỡ dưới da nặng với mặt khỉ",
+    "Thiếu vitamin C gây xuất huyết da"
+   ],
+   "a": 1,
+   "e": "Kwashiorkor: thiếu đạm nặng, dư carbohydrate, kèm phù.",
+   "kp": 10,
+   "lvl": "hieu",
+   "ev": "In children, there is retardation of skeletal and\nmental development, muscular wasting, fatty infiltration of the\nliver and oedema."
+  },
+  {
+   "q": "Bệnh nhân gầy mòn, da nhăn khô như quá rộng, mất mỡ dưới da, mặt khỉ, không phù. Chẩn đoán?",
+   "o": [
+    "Kwashiorkor",
+    "Pellagra",
+    "Scorbut",
+    "Marasmus"
+   ],
+   "a": 3,
+   "e": "Marasmus: mất mỡ dưới da, mặt khỉ, không phù ngoại biên.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "The combined finding of a severely reduced body\nweight, loss of subcutaneous fat, poor hair and nail growth and a\nloose, wrinkled, dry skin that appears too large is diagnostic.\nThere is no peripheral oedema."
+  },
+  {
+   "q": "Bệnh nhân lọc máu lâu năm có tích lũy canxi-phosphat ở da và động mạch nhỏ. Thuộc nhóm vôi hóa nào?",
+   "o": [
+    "Vôi hóa di căn (calciphylaxis)",
+    "Vôi hóa loạn dưỡng",
+    "Vôi hóa vô căn",
+    "Cốt hóa da nguyên phát"
+   ],
+   "a": 0,
+   "e": "Calciphylaxis là vôi hóa di căn do rối loạn canxi-phosphat.",
+   "kp": 12,
+   "lvl": "nho",
+   "ev": "of bone may all be associated with metastatic calcification. Calciphylaxis, now termed calcific uraemic arteriolopathy"
+  },
+  {
+   "q": "Nam 50 tuổi đái tháo đường, xơ gan, da sạm xám nâu ở mặt, nếp gấp, rụng lông nách, móng muỗng. Điều trị chủ yếu?",
+   "o": [
+    "Bổ sung sắt đường uống",
+    "Corticosteroid toàn thân",
+    "Rút máu tĩnh mạch lặp lại 1–2 năm",
+    "Bổ sung kẽm và biotin"
+   ],
+   "a": 2,
+   "e": "Nhiễm sắt mô điều trị bằng rút máu tĩnh mạch.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Organ damage may be reversed by reducing the excessive iron stores by repeated venesection for\n1–2 years."
+  },
+  {
+   "q": "Bệnh nhân cắt ruột rộng, nuôi ăn tĩnh mạch kéo dài không bổ sung kẽm, ban vảy quanh lỗ tự nhiên, tiêu chảy. Cơ chế?",
+   "o": [
+    "Thiếu hụt kẽm di truyền do khiếm khuyết hấp thu đặc hiệu",
+    "Hội chứng thiếu hụt kẽm mắc phải do mất kẽm tăng và không cung cấp",
+    "Thiếu holocarboxylase synthetase",
+    "Thiếu niacin do tryptophan"
+   ],
+   "a": 1,
+   "e": "Hội chứng thiếu hụt kẽm xuất hiện ở bệnh nhân nuôi ăn tĩnh mạch không kẽm.",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "Zinc depletion syndrome was originally identified in patients who received prolonged total parenteral nutrition\nwithout zinc"
+  }
+ ],
+ "imgq": []
+}

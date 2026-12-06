@@ -1,0 +1,257 @@
+{
+  "ch": 157,
+  "section": 14,
+  "title_vi": "Dược mỹ phẩm",
+  "title_en": "Cosmeceuticals",
+  "src": "Rook 10th ed (bản dịch VN)",
+  "updated": "2026-11-29",
+  "objectives": [
+    "Phân biệt dược mỹ phẩm với thuốc theo quy định và mức độ bằng chứng",
+    "Nêu cơ chế và hạn chế của các chất chống oxy hóa thường gặp",
+    "Nhận biết cơ chế chống lão hóa của retinoid và các dẫn xuất dược mỹ phẩm",
+    "Đánh giá các chất làm sáng da như hydroquinone, acid kojic, TXA và cysteamine",
+    "Nhận biết các rủi ro hoặc tác dụng phụ được ghi nhận của từng thành phần"
+  ],
+  "read": [
+    {
+      "t": "Giới thiệu: khái niệm dược mỹ phẩm và giới hạn bằng chứng"
+    },
+    {
+      "t": "Chất chống oxy hóa: acid alpha-lipoic, CoQ10, vitamin B, C, E"
+    },
+    {
+      "t": "Chống lão hóa làm sáng da: arbutin, cysteamine, hydroquinone, acid kojic, acid tranexamic"
+    },
+    {
+      "t": "Chống lão hóa giảm nếp nhăn: glycosaminoglycan, hydroxy acid, peptide"
+    },
+    {
+      "t": "Retinoid dược mỹ phẩm: retinaldehyde, retinol, este retinyl"
+    },
+    {
+      "t": "Thảo dược, hóa chất thực vật và chất chống viêm"
+    }
+  ],
+  "points": [
+    {
+      "q": "Vai trò chống oxy hóa của acid alpha-lipoic (ALA)?",
+      "a": "Dọn dẹp gốc oxy hóa phản ứng và tham gia tái tạo chất chống oxy hóa nội sinh"
+    },
+    {
+      "q": "Độ dung nạp của ALA tại chỗ theo các nghiên cứu lâm sàng?",
+      "a": "Kích ứng tối thiểu, dung nạp tốt, đôi khi có viêm da tiếp xúc"
+    },
+    {
+      "q": "Công thức nào hiệu quả hơn CoQ10 trong giảm tổn thương UV?",
+      "a": "Công thức vitamin C, E và acid ferulic"
+    },
+    {
+      "q": "Cơ chế chống lão hóa của retinoid được nêu liên quan đến?",
+      "a": "Ức chế collagenase và MMP, giảm phân hủy collagen và elastin"
+    },
+    {
+      "q": "Vì sao retinaldehyde dung nạp tốt hơn acid retinoic?",
+      "a": "Được chuyển hóa thành acid retinoic độc quyền bởi tế bào sừng"
+    },
+    {
+      "q": "Este retinyl thường được dùng thế nào trong dược mỹ phẩm?",
+      "a": "Kết hợp với hydroxy acid và kem chống nắng"
+    },
+    {
+      "q": "Nồng độ retinol thường gặp trong dược mỹ phẩm?",
+      "a": "Khoảng 0,08% hoặc thấp hơn"
+    },
+    {
+      "q": "Cơ chế làm sáng đầu tiên của hydroquinone?",
+      "a": "Can thiệp vào vị trí hoạt động của tyrosinase"
+    },
+    {
+      "q": "Vì sao hydroquinone bị hạn chế pháp lý ở nhiều nơi?",
+      "a": "Lo ngại an toàn dẫn đến giới hạn nồng độ và cấm ở một số nước"
+    },
+    {
+      "q": "Nồng độ acid kojic thường được coi là an toàn trong mỹ phẩm?",
+      "a": "2%"
+    },
+    {
+      "q": "Acid tranexamic được ghi nhận điều trị nám ban đầu theo đường nào?",
+      "a": "Đường uống, tình cờ phát hiện"
+    },
+    {
+      "q": "Kết quả của cysteamine 5% so với giả dược ở nám má thể thượng bì?",
+      "a": "Cải thiện đáng kể sau 2 tháng"
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Bệnh nhân muốn dùng sản phẩm có ALA để chống oxy hóa. Theo chương, ALA hoạt động chủ yếu như thế nào?",
+      "o": [
+        "Dọn gốc oxy hóa phản ứng và tái tạo các chất chống oxy hóa nội sinh",
+        "Hấp thụ trực tiếp tia UVB như một chất chống nắng hóa học",
+        "Chelat hóa ion kim loại để ngăn chặn tổng hợp melanin",
+        "Kích thích tăng sinh tế bào sừng ở lớp đáy thượng bì"
+      ],
+      "a": 0,
+      "e": "ALA dọn dẹp ROS và tham gia tái tạo vitamin C, E, glutathione và ubiquinol. Các lựa chọn khác không được nguồn mô tả cho ALA.",
+      "kp": 0,
+      "lvl": "apdung",
+      "ev": "Acid alpha-lipoic (ALA) là một chất dọn dẹp các gốc oxy hóa phản ứng (ROS) và là một nhân tố then chốt trong quá trình tái tạo các chất chống oxy hóa được sản xuất nội sinh"
+    },
+    {
+      "q": "Theo các nghiên cứu lâm sàng được nêu, ALA dùng tại chỗ thường có đặc điểm gì về dung nạp?",
+      "o": [
+        "Gây kích ứng rõ ở đa số người dùng, thường phải ngưng thuốc",
+        "Gây dị ứng toàn thân khi dùng kéo dài ở mọi nồng độ",
+        "Kích ứng tối thiểu, dung nạp tốt, dù có báo cáo viêm da tiếp xúc",
+        "Hầu như không gây phản ứng da trong bất kỳ báo cáo nào"
+      ],
+      "a": 2,
+      "e": "Nghiên cứu lâm sàng ghi nhận kích ứng tối thiểu, nhưng viêm da tiếp xúc vẫn được báo cáo ở một số trường hợp.",
+      "kp": 1,
+      "lvl": "hieu",
+      "ev": "Ngoài ra, các nghiên cứu lâm sàng đã chứng minh ALA chỉ gây kích ứng tối thiểu và dung nạp tốt, nhưng một số trường hợp viêm da tiếp xúc với ALA trong kem chống nhăn đã được báo cáo"
+    },
+    {
+      "q": "Bệnh nhân muốn bảo vệ da khỏi tổn thương UV và đang cân nhắc CoQ10 đơn độc hay công thức nhiều chất chống oxy hóa. Theo nghiên cứu in vivo được nêu, lựa chọn nào hiệu quả hơn?",
+      "o": [
+        "CoQ10 dùng đơn độc ở nồng độ cao",
+        "Vitamin E đơn độc ở nồng độ cao",
+        "Retinol phối hợp CoQ10",
+        "Công thức vitamin C, E và acid ferulic"
+      ],
+      "a": 3,
+      "e": "Nghiên cứu in vivo cho thấy công thức có vitamin C, E và acid ferulic giảm tổn thương da vùng phơi UV hiệu quả hơn CoQ10.",
+      "kp": 2,
+      "lvl": "apdung",
+      "ev": "Một nghiên cứu in vivo so sánh CoQ10 với một công thức chứa vitamin C, E và acid ferulic cho thấy công thức sau hiệu quả hơn trong việc giảm tổn thương da ở vùng da phơi nhiễm UV"
+    },
+    {
+      "q": "Theo chương, retinoid làm giảm nếp nhăn bằng cơ chế nào trong các cơ chế được mô tả?",
+      "o": [
+        "Tăng sản xuất collagenase để làm mềm sợi collagen",
+        "Ức chế collagenase và MMP, giảm phân hủy collagen và elastin",
+        "Làm bong lớp sừng bằng cách hòa tan keratin",
+        "Hấp thụ trực tiếp tia UV tại lớp sừng"
+      ],
+      "a": 1,
+      "e": "Retinoid ức chế collagenase và MMP, nên giảm phân hủy collagen và elastin.",
+      "kp": 3,
+      "lvl": "hieu",
+      "ev": "Retinoid cũng ức chế sản xuất collagenase và matrix metalloproteinase (MMP), dẫn đến giảm phân hủy collagen và elastin."
+    },
+    {
+      "q": "Bệnh nhân không chịu được acid retinoic vì khô da và bong vảy. Vì sao retinaldehyde được xem là lựa chọn dung nạp tốt hơn?",
+      "o": [
+        "Vì được chuyển hóa thành acid retinoic độc quyền bởi tế bào sừng",
+        "Vì được hấp thu toàn thân và chuyển hóa ở gan",
+        "Vì có hoạt tính mạnh gấp nhiều lần acid retinoic",
+        "Vì chỉ tác động ở lớp sừng mà không vào thượng bì sống"
+      ],
+      "a": 0,
+      "e": "Retinaldehyde được tế bào sừng chuyển thành acid retinoic độc quyền, nên phân phối có kiểm soát hơn.",
+      "kp": 4,
+      "lvl": "apdung",
+      "ev": "Nó được dung nạp tốt hơn acid retinoic vì nó được chuyển hóa thành acid retinoic độc quyền bởi các tế bào sừng"
+    },
+    {
+      "q": "Các este retinyl thường được cung cấp trong dược mỹ phẩm theo cách nào?",
+      "o": [
+        "Là hoạt chất chống lão hóa duy nhất có hiệu quả lâm sàng rõ",
+        "Chỉ được dùng đường uống thay vì bôi tại chỗ",
+        "Thường kết hợp với hydroxy acid và kem chống nắng, hiếm khi là hoạt chất duy nhất",
+        "Là dạng retinoid có hoạt tính mạnh nhất, vượt acid retinoic"
+      ],
+      "a": 2,
+      "e": "Các este retinyl khó được tìm thấy như thành phần chống lão hóa hoạt tính duy nhất, nên thường được kết hợp.",
+      "kp": 5,
+      "lvl": "hieu",
+      "ev": "Do đó, các este retinyl khó có khả năng được tìm thấy như là thành phần chống lão hóa hoạt tính duy nhất trong dược mỹ phẩm; thay vào đó, chúng thường được cung cấp kết hợp với các hợp chất khác, chẳng hạn như các hydroxy acid và kem chống nắng"
+    },
+    {
+      "q": "Bệnh nhân muốn dùng retinol trong mỹ phẩm và hỏi nồng độ thường gặp. Theo chương, nồng độ retinol trong dược mỹ phẩm thường ở mức nào?",
+      "o": [
+        "Khoảng 0,5% đến 1%",
+        "Khoảng 2% đến 5%",
+        "Khoảng 10% đến 20%",
+        "Khoảng 0,08% hoặc thấp hơn"
+      ],
+      "a": 3,
+      "e": "Retinol trong dược mỹ phẩm thường khoảng 0,08% hoặc thấp hơn, thấp hơn nhiều so với mức có lợi ích được nêu.",
+      "kp": 6,
+      "lvl": "apdung",
+      "ev": "nồng độ retinol được tìm thấy trong dược mỹ phẩm có xu hướng thấp hơn nhiều ở mức khoảng 0,08% hoặc ít hơn [75]"
+    },
+    {
+      "q": "Một bệnh nhân nám má hỏi về hydroquinone. Theo chương, cơ chế làm sáng đầu tiên được mô tả của hydroquinone là gì?",
+      "o": [
+        "Hấp thụ bức xạ UVB tại thượng bì",
+        "Can thiệp vào vị trí hoạt động của tyrosinase",
+        "Ức chế vận chuyển melanosome sang tế bào sừng",
+        "Ức chế tổng hợp collagen trung bì"
+      ],
+      "a": 1,
+      "e": "Cơ chế đầu tiên là hydroquinone can thiệp vào vị trí hoạt động của tyrosinase; cơ chế thứ hai là ức chế tổng hợp RNA và DNA.",
+      "kp": 7,
+      "lvl": "apdung",
+      "ev": "Đầu tiên, hydroquinone can thiệp vào vị trí hoạt động của tyrosinase, một enzyme then chốt của quá trình sinh hắc tố."
+    },
+    {
+      "q": "Một bệnh nhân hỏi vì sao hydroquinone không còn bán tự do ở một số nơi. Theo chương, lý do chính là gì?",
+      "o": [
+        "Lo ngại an toàn dẫn đến giới hạn nồng độ và cấm ở một số nước",
+        "Vì hydroquinone mất hoạt tính nhanh trong mọi công thức",
+        "Vì hydroquinone chỉ có hiệu quả khi tiêm trong da",
+        "Vì hydroquinone gây bỏng nắng nặng ở mọi nồng độ"
+      ],
+      "a": 0,
+      "e": "Lo ngại về an toàn đã dẫn đến giới hạn nồng độ tối đa và lệnh cấm ở một số quốc gia.",
+      "kp": 8,
+      "lvl": "apdung",
+      "ev": "Những lo ngại về tính an toàn đã dẫn đến việc phát triển các hạn chế pháp lý đối với nồng độ tối đa cho phép và ở một số quốc gia, các lệnh cấm đối với hydroquinone trong các sản phẩm."
+    },
+    {
+      "q": "Trong mỹ phẩm, acid kojic thường được coi là an toàn ở nồng độ nào?",
+      "o": [
+        "1%",
+        "5%",
+        "2%",
+        "10%"
+      ],
+      "a": 2,
+      "e": "Nguồn nêu 2% là nồng độ thường được coi là an toàn trong mỹ phẩm.",
+      "kp": 9,
+      "lvl": "hieu",
+      "ev": "Trong mỹ phẩm, acid kojic thường được coi là an toàn ở nồng độ 2%"
+    },
+    {
+      "q": "Bệnh nhân nám má hỏi về acid tranexamic (TXA). Theo chương, TXA được ghi nhận điều trị nám má ban đầu theo đường nào?",
+      "o": [
+        "Đường bôi tại chỗ",
+        "Đường tiêm trong da",
+        "Đường tiêm tĩnh mạch",
+        "Đường uống"
+      ],
+      "a": 3,
+      "e": "TXA là thuốc chống tiêu sợi huyết, tình cờ được ghi nhận điều trị nám má khi dùng đường uống.",
+      "kp": 10,
+      "lvl": "apdung",
+      "ev": "Acid tranexamic là một thuốc chống tiêu sợi huyết (antifibrinolytic) tình cờ được ghi nhận là điều trị được nám má ở dạng uống."
+    },
+    {
+      "q": "Trong thử nghiệm 50 người được nêu, kem cysteamine 5% dùng hàng ngày so với giả dược ra sao ở nám má thể thượng bì?",
+      "o": [
+        "Không khác giả dược sau 2 tháng",
+        "Cải thiện đáng kể diện mạo nám sau 2 tháng",
+        "Chỉ cải thiện ở nám thể hỗn hợp, không ở thể thượng bì",
+        "Cải thiện nhưng chỉ sau ít nhất 12 tháng điều trị"
+      ],
+      "a": 1,
+      "e": "Kem cysteamine 5% dùng hàng ngày cải thiện đáng kể diện mạo nám má thể thượng bì so với giả dược chỉ sau 2 tháng.",
+      "kp": 11,
+      "lvl": "apdung",
+      "ev": "Trong một thử nghiệm lâm sàng ngẫu nhiên có đối chứng trên 50 người, kem cysteamine 5% dùng hàng ngày đã cải thiện đáng kể diện mạo của nám má thể thượng bì so với giả dược chỉ sau 2 tháng điều trị"
+    }
+  ],
+  "imgq": [],
+  "gen": "claude-haiku+sonnet"
+}

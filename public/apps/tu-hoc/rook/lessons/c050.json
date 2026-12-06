@@ -1,0 +1,320 @@
+{
+ "ch": 50,
+ "section": 4,
+ "title_vi": "Các bệnh da bọng nước tự miễn",
+ "title_en": "Immunobullous Diseases",
+ "src": "Rook 8th ed (2010)",
+ "updated": "2026-11-29",
+ "gen": "sonnet5.5+review",
+ "objectives": [
+  "Giải thích phân bố các kháng nguyên desmoglein-1 và desmoglein-3 để lý giải vị trí tách lớp thượng bì và tổn thương niêm mạc trong các thể pemphigus",
+  "Chẩn đoán phân biệt nhóm pemphigus (thông thường, vảy lá, cận ung thư, IgA gian bào) và bệnh da mụn mủ dưới sừng dựa trên lâm sàng, mô bệnh học và miễn dịch huỳnh quang",
+  "Phân biệt các bệnh bọng nước dưới thượng bì (pemphigoid bọng nước, pemphigoid niêm mạc, EBA, bệnh da IgA dải) qua kháng nguyên đích vùng màng đáy và kỹ thuật da tách muối 1 mol/L NaCl",
+  "Nhận biết đặc điểm lâm sàng, tiên lượng thai nhi và quản lý pemphigoid thai kỳ cũng như bệnh da bọng nước IgA dải ở trẻ em và người lớn",
+  "Nắm vững cơ chế bệnh sinh liên quan bệnh ruột nhạy cảm gluten, kiểu hình DIF và phác đồ điều trị (dapsone, corticoid, thuốc ức chế miễn dịch, chế độ ăn không gluten) trong viêm da dạng herpes và các bệnh bọng nước tự miễn"
+ ],
+ "read": [
+  {
+   "t": "Liên kết gian bào thượng bì và cơ chế ly gai (Intercellular adhesion & acantholysis)"
+  },
+  {
+   "t": "Pemphigus thông thường và pemphigus sùi (Pemphigus vulgaris & pemphigus vegetans)"
+  },
+  {
+   "t": "Pemphigus vảy lá, pemphigus địa phương và pemphigus đỏ da (Pemphigus foliaceus & variants)"
+  },
+  {
+   "t": "Pemphigus do thuốc, bệnh da IgA gian bào và bệnh da mụn mủ dưới sừng (Induced pemphigus, IgA pemphigus & Sneddon–Wilkinson)"
+  },
+  {
+   "t": "Pemphigus cận ung thư (Paraneoplastic pemphigus)"
+  },
+  {
+   "t": "Cấu trúc vùng màng đáy bì–thượng bì (Structure of the dermoepidermal junction)"
+  },
+  {
+   "t": "Pemphigoid bọng nước và các biến thể (Bullous pemphigoid & variants)"
+  },
+  {
+   "t": "Pemphigoid niêm mạc và pemphigoid thai kỳ (Mucous membrane pemphigoid & pemphigoid gestationis)"
+  },
+  {
+   "t": "Bệnh da IgA dải, ly thượng bì bóng nước mắc phải, SLE bọng nước và viêm da dạng herpes (LAD, EBA, BSLE & DH)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Vì sao phân bố tổn thương da và niêm mạc khác nhau giữa pemphigus thông thường và pemphigus vảy lá?",
+   "a": "Dsg3 biểu hiện mạnh ở niêm mạc miệng và lớp đáy–trên đáy thượng bì, còn Dsg1 biểu hiện khắp thượng bì (mạnh ở lớp nông) nhưng rất yếu ở niêm mạc. Pemphigus thông thường chỉ có kháng thể kháng Dsg3 thường chỉ gây trợt niêm mạc; có cả kháng Dsg3 và Dsg1 gây bọng nước da–niêm mạc (tách trên đáy). Pemphigus vảy lá chỉ có kháng thể kháng Dsg1 nên tách lớp hạt/dưới sừng và thường không tổn thương niêm mạc."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, mô bệnh học và miễn dịch của pemphigus thông thường và biến thể pemphigus sùi?",
+   "a": "PV chiếm ~70% ca pemphigus, khởi phát trợt miệng ở 50–70% bệnh nhân, bọng nước da mềm dễ vỡ, dấu Nikolsky (+), lành không sẹo. Mô học: tách trên đáy với hàng tế bào đáy dạng 'hàng bia mộ' (row of tombstones); DIF cho IgG (± C3) gian bào dạng lưới toàn thượng bì; ELISA kháng Dsg3 (>95%) và Dsg1 (~50%). Pemphigus sùi (thể Neumann nặng, thể Hallopeau nhẹ hơn khởi đầu bằng mụn mủ) tạo mảng sùi nếp gấp."
+  },
+  {
+   "q": "Nguyên tắc điều trị toàn thân và thuốc phối hợp trong pemphigus thông thường?",
+   "a": "Prednisolone (1,0–1,5 mg/kg/ngày hoặc xung IV methylprednisolone/dexamethasone ở ca nặng) phối hợp thuốc tiết kiệm steroid là phác đồ ưu tiên. Azathioprine (2,5 mg/kg/ngày) là thuốc phối hợp hiệu quả nhất giúp giảm tử vong và tăng lui bệnh; các lựa chọn khác gồm mycophenolate mofetil (2 g/ngày), cyclophosphamide (đơn trị không hiệu quả, phải phối hợp steroid), rituximab (kháng CD20) hoặc IVIg cho ca kháng trị. Nhiễm trùng cơ hội là nguyên nhân tử vong hàng đầu."
+  },
+  {
+   "q": "Các biến thể của pemphigus vảy lá và đặc điểm riêng của từng biến thể?",
+   "a": "PF tách nông ở lớp hạt/dưới sừng tại vùng tiết bã (da đầu, mặt, ngực, lưng trên), đóng vảy tiết không rõ bọng nước, hiếm tổn thương niêm mạc, có thể tiến triển đỏ da toàn thân; mô học tổn thương cũ có tế bào sừng hóa bất thường ở lớp hạt. Pemphigus đỏ da (hội chứng Senear–Usher) có tổn thương cánh bướm mặt kèm lắng đọng IgG/C3 hạt ở màng đáy, ANA dương tính và lắng đọng gian bào. Fogo selvagem (Brazil) liên quan côn trùng đốt (ruồi đen Simuliidae) và hiếm gây pemphigus sơ sinh nhờ Dsg3 biểu hiện cao ở da trẻ sơ sinh."
+  },
+  {
+   "q": "Thuốc nào thường gây pemphigus và tiên lượng sau ngừng thuốc giữa nhóm thiol và không thiol?",
+   "a": "Thuốc chứa nhóm sulphydryl/thiol (penicillamine, captopril) và thuốc không chứa thiol (các ức chế men chuyển khác như enalapril, ramipril, nhóm chẹn thụ thể angiotensin, nifedipine, penicillin, cephalosporin, rifampicin) đều có thể khởi phát pemphigus, thường gặp nhất dạng pemphigus vảy lá hoặc pemphigus đỏ da. Sau khi ngừng thuốc, 40–50% ca do nhóm thiol tự hồi phục kèm giảm nhanh kháng thể kháng desmoglein, trong khi chỉ 15% ca do nhóm không thiol lui bệnh."
+  },
+  {
+   "q": "Phân biệt bệnh da IgA gian bào và bệnh da mụn mủ dưới sừng (Sneddon–Wilkinson)?",
+   "a": "Cả hai đều có mụn mủ mềm vùng nếp gấp xếp hình vòng/cung (trong bệnh Sneddon–Wilkinson, mủ lắng nửa dưới tạo mức dịch–mủ rõ), đáp ứng tốt với dapsone (50–150 mg/ngày) và kém đáp ứng corticosteroid, thường liên quan bệnh lý đơn dòng IgA (gammopathy đơn dòng IgA/đa u tủy IgA). Bệnh da IgA gian bào có IgA lắng đọng gian bào trên DIF (thể dưới sừng nhắm đích desmocollin-1), còn Sneddon–Wilkinson kinh điển có miễn dịch huỳnh quang âm tính và không có mụn mủ dạng xốp (khác vảy nến mủ)."
+  },
+  {
+   "q": "Chẩn đoán xác định, kháng nguyên đích và tiên lượng của pemphigus cận ung thư?",
+   "a": "PNP thường liên quan u tăng sinh lympho tế bào B, u tuyến ức (thymoma) hoặc bệnh Castleman; biểu hiện viêm niêm mạc nặng kháng trị và tổn thương da đa dạng giống hồng ban đa dạng (có tổn thương hình bia ở lòng bàn tay/chân) hoặc lichen phẳng. DIF cho lắng đọng ở cả gian bào thượng bì lẫn vùng màng đáy; IIF dương tính trên biểu mô đơn/chuyển tiếp (bàng quang chuột cống). Kháng nguyên đích là họ plakin (desmoplakin-1 250 kDa, envoplakin 210 kDa, periplakin 190 kDa, plectin, BP230) ± Dsg3/Dsg1. Tiên lượng rất xấu, đa số tử vong dù có thể lui một phần nếu cắt u lành như u tuyến ức/Castleman."
+  },
+  {
+   "q": "Các thành phần chính của phức hợp bám dính vùng màng đáy bì–thượng bì và vị trí kháng nguyên đích?",
+   "a": "Tế bào đáy gắn vào lá sáng (lamina lucida) qua thể bán liên kết (hemidesmosome). Bản đặc nội bào chứa BP230 (BPAG1, 230 kDa) và plectin nối với sợi keratin 5/14. Thành phần xuyên màng gồm BP180 (collagen XVII, 180 kDa, vùng ngoại bào NC16A là đích chính trong BP, PG, LAD) và integrin α6β4. Sợi neo (anchoring filaments) qua lá sáng chứa laminin-332 (laminin-5) nối với sợi neo sâu hơn (anchoring fibrils) bằng collagen type VII ở dưới lá đặc (lamina densa), là đích của EBA và SLE bọng nước."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, tiền triệu và cơ chế bệnh sinh của pemphigoid bọng nước?",
+   "a": "BP là bệnh bọng nước tự miễn thường gặp nhất ở người cao tuổi (>60 tuổi, trung bình 80 tuổi), liên quan bệnh thần kinh (đột quỵ, Parkinson, sa sút trí tuệ) và thuốc (furosemide, spironolactone, thuốc chống loạn thần). Khởi đầu thường có giai đoạn tiền triệu ngứa dữ dội, mảng mày đay hoặc dạng chàm nhiều tuần–tháng trước khi nổi bọng nước lớn căng, vòm chắc ở nếp gấp và bụng (thường ít/nhẹ ở niêm mạc). Kháng thể IgG1/IgG4 kháng BP180 (NC16A) và BP230 hoạt hóa bổ thể (C3, C5a) thu hút bạch cầu trung tính, dưỡng bào và bạch cầu ái toan giải phóng elastase, gelatinase B (MMP-9) cắt tách vùng màng đáy."
+  },
+  {
+   "q": "Xét nghiệm miễn dịch huỳnh quang và phác đồ điều trị chuẩn cho pemphigoid bọng nước?",
+   "a": "DIF da quanh tổn thương (trong vòng 2 cm, tránh lấy trên bọng nước vì mất chất miễn dịch) cho dải IgG và/hoặc C3 dọc BMZ; trên da tách muối 1 mol/L NaCl, kháng thể gắn phía thượng bì (mái vết tách). Điều trị ưu tiên corticosteroid tại chỗ cực mạnh (clobetasol propionate bôi toàn thân 2 lần/ngày kiểm soát tốt với ít tác dụng phụ hơn steroid uống liều cao) hoặc prednisolone khởi đầu theo mức độ (20 mg nhẹ, 40 mg vừa, 50–70 mg nặng), phối hợp tetracycline + nicotinamide ở ca nhẹ–vừa; azathioprine (nên đo hoạt độ TPMT trước) hoặc MMF dùng khi cần tiết kiệm steroid."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, biến chứng sẹo và liên quan ung thư ở pemphigoid niêm mạc?",
+   "a": "MMP gây bọng nước tái phát ở niêm mạc (miệng gây viêm lợi bong vảy, mắt, hầu, thanh quản, thực quản, sinh dục) với xu hướng để lại sẹo vĩnh viễn: dính mi–nhãn cầu (symblepharon), quặm mi dẫn đến mù lòa, hẹp thực quản, hẹp thanh quản gây tử vong, dính âm hộ. Kháng nguyên gồm BP180, BP230, integrin α6β4 và laminin-332 (laminin-5). Riêng thể kháng laminin-332 (gắn đáy trên da tách muối, hay tổn thương thanh quản) có liên quan tăng nguy cơ ung thư. Ca mắt nặng đe dọa thị lực cần phối hợp cyclophosphamide hoặc dapsone sớm."
+  },
+  {
+   "q": "Phân biệt pemphigoid thai kỳ với phát ban đa dạng thai kỳ (PEP) và quản lý mẹ–thai?",
+   "a": "PG khởi phát quanh rốn rồi lan toàn thân (hay gặp tam cá nguyệt 2–3, bùng phát mạnh ngay sau sinh), liên quan HLA-DR3/DR4 mẹ và bất đồng HLA với nhau thai; kháng thể IgG1 kháng vùng NC16A của BP180 cố định C3 mạnh nên DIF luôn có dải C3 dọc BMZ (IIF từng gọi là yếu tố HG). Khác với PEP (thường khởi phát ở vết rạn da, hầu như không bọng nước, DIF/ELISA âm tính), PG có bọng nước, làm tăng nguy cơ sinh non và nhẹ cân. Nhẹ bôi steroid mạnh; có bọng nước dùng prednisolone 20–80 mg/ngày; tránh thuốc tránh thai đường uống khi bệnh còn hoạt động."
+  },
+  {
+   "q": "Khác biệt giữa bệnh da IgA dải trẻ em (CBDC) và người lớn, tác nhân thuốc và điều trị?",
+   "a": "LAD đặc trưng bởi dải IgA1 dọc BMZ trên DIF, đích chính là ectodomain bị cắt của BP180 (LAD1 97/120 kDa) và LAD285, không liên quan bệnh ruột nhạy cảm gluten. Trẻ em (CBDC, <5 tuổi) tổn thương vùng quanh miệng, đáy chậu (dễ nhầm lạm dụng tình dục) và bọng nước xếp vòng kiểu 'chuỗi ngọc trai' (string of pearls); người lớn hay gặp sau 60 tuổi và ít hình vòng hơn. Vancomycin là thuốc gây LAD phổ biến nhất. Điều trị hàng đầu là dapsone (tăng liều từ từ, tầm soát thiếu G6PD) hoặc sulfapyridine; ở trẻ em có thể thử erythromycin trước."
+  },
+  {
+   "q": "Đặc điểm chẩn đoán EBA (bao gồm kiểu răng cưa, da tách muối) và phân biệt với BSLE?",
+   "a": "EBA và BSLE đều có tự kháng thể nhắm đích collagen type VII (vùng NC1, 290 kDa) ở sợi neo dưới lá đặc. Trên da tách muối 1 mol/L NaCl, kháng thể gắn phía trung bì (đáy vết tách); DIF có thể thấy kiểu răng cưa chữ U (U-serrated) đặc hiệu cho kháng collagen VII. EBA thể cơ học gây bọng nước vùng sang chấn (mu bàn tay, khuỷu, gối) lành để lại sẹo, hạt milia, loạn dưỡng móng (liên quan bệnh viêm ruột Crohn/viêm loét đại tràng) và rất kháng trị. BSLE chỉ gặp ở bệnh nhân SLE, không tương quan đợt bùng phát SLE, mô học giàu bạch cầu trung tính và đáp ứng rất nhanh với dapsone."
+  },
+  {
+   "q": "Bệnh sinh, xét nghiệm DIF và chiến lược điều trị dài hạn viêm da dạng herpes?",
+   "a": "DH liên quan chặt chẽ HLA-DR3/DQw2 và bệnh ruột nhạy cảm gluten (100% có tổn thương ruột non dù có thể không triệu chứng), với tự kháng thể IgA kháng transglutaminase biểu bì (TG3) tạo lắng đọng IgA dạng hạt ở đỉnh nhú bì (DIF sinh thiết da lành cẳng tay/mông luôn dương tính; mô học có vi áp xe bạch cầu trung tính đỉnh nhú bì). Lâm sàng sẩn mụn nước đối xứng rất ngứa ở khuỷu tay, gối, mông (dễ nhầm ghẻ); tránh chất chứa iod. Dapsone (100–200 mg/ngày) giảm ngứa nhanh, nhưng chế độ ăn không gluten nghiêm ngặt suốt đời là điều trị nền tảng giúp ngừng dapsone sau 2–3 năm và phòng ngừa u lympho ruột."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nữ 42 tuổi có nhiều vết trợt đau kéo dài ở niêm mạc miệng và hầu họng nhưng hoàn toàn không có bọng nước hay vết trợt trên da. Tự kháng thể nào nhiều khả năng nhất chỉ hiện diện đơn độc trong huyết thanh của bệnh nhân?",
+   "o": [
+    "Kháng thể kháng desmoglein-1",
+    "Kháng thể kháng desmoglein-3",
+    "Kháng thể kháng desmocollin-1",
+    "Kháng thể kháng envoplakin"
+   ],
+   "a": 1,
+   "e": "Niêm mạc biểu hiện mạnh desmoglein-3 nhưng rất yếu desmoglein-1, nên khi bệnh nhân pemphigus thông thường chỉ có kháng thể kháng desmoglein-3, tổn thương khu trú ở niêm mạc mà không có bọng nước da. Kháng Dsg1 đơn độc gây pemphigus vảy lá; kháng desmocollin-1 gặp trong bệnh da IgA gian bào dưới sừng; kháng envoplakin gặp trong pemphigus cận ung thư.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Pemphigus vulgaris patients who only have desmoglein-3 antibodies tend to have lesions limited to the mucous membranes"
+  },
+  {
+   "q": "Nam 48 tuổi có vết trợt miệng kèm nhiều bọng nước mềm, dễ vỡ trên nền da bình thường ở thân mình và nách; dấu Nikolsky dương tính. Sinh thiết bọng nước mới thấy tách lớp trên đáy và các tế bào đáy bám trên màng đáy tạo hình ảnh 'hàng bia mộ'. Kết quả miễn dịch huỳnh quang trực tiếp (DIF) nào phù hợp nhất?",
+   "o": [
+    "IgG lắng đọng gian bào bề mặt tế bào sừng khắp thượng bì",
+    "IgG và C3 lắng đọng thành dải dọc vùng màng đáy",
+    "IgA lắng đọng dạng hạt tập trung ở đỉnh các nhú bì",
+    "IgG lắng đọng ở cả gian bào thượng bì lẫn vùng màng đáy"
+   ],
+   "a": 0,
+   "e": "Pemphigus thông thường được xác định trên DIF bằng lắng đọng IgG (± C3) ở bề mặt gian bào tế bào sừng khắp thượng bì. Lắng đọng IgG/C3 dạng dải ở màng đáy gặp trong pemphigoid bọng nước; IgA dạng hạt ở nhú bì gặp trong viêm da dạng herpes; lắng đọng phối hợp cả gian bào và màng đáy gợi ý pemphigus cận ung thư.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "The diagnosis of pemphigus is confirmed by direct immunofluorescence which shows IgG deposited on the surface of keratinocytes throughout the epidermis, in and around lesions"
+  },
+  {
+   "q": "Nam 55 tuổi mới chẩn đoán pemphigus thông thường mức độ vừa–nặng đang khởi trị prednisolone 1,5 mg/kg/ngày. Để giảm liều steroid sớm và tăng tỷ lệ lui bệnh, thuốc phối hợp nào được chứng minh hiệu quả nhất làm chất tiết kiệm corticosteroid?",
+   "o": [
+    "Ciclosporin đơn trị liều 5 mg/kg/ngày",
+    "Cyclophosphamide uống đơn độc không kèm steroid",
+    "Azathioprine phối hợp với prednisolone",
+    "Methotrexate liều cao phối hợp dapsone"
+   ],
+   "a": 2,
+   "e": "Phối hợp prednisolone và azathioprine hiệu quả hơn prednisolone đơn thuần về cả giảm tử vong lẫn đạt lui bệnh, và thử nghiệm ngẫu nhiên có đối chứng cho thấy azathioprine là thuốc tiết kiệm steroid hiệu quả nhất. Cyclophosphamide đơn độc không hiệu quả trong pemphigus; ciclosporin đơn độc không giúp ích ở giai đoạn cấp; methotrexate ít được ưu tiên làm lựa chọn đầu tay.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "One randomized, controlled trial of pemphigus treatment found azathioprine to be the most effective steroid-sparing agent"
+  },
+  {
+   "q": "Nữ 56 tuổi có các mảng hồng ban có vảy tiết hình cánh bướm ở má–mũi và vảy trợt ở ngực–lưng trên, nặng lên khi ra nắng, không tổn thương niêm mạc miệng. DIF cho thấy IgG và C3 gian bào thượng bì kèm IgG và C3 dạng hạt ở vùng màng đáy; huyết thanh có ANA dương tính và kháng thể kháng desmoglein-1. Chẩn đoán phù hợp nhất là:",
+   "o": [
+    "Pemphigus thông thường thể khu trú ở da",
+    "Pemphigus dạng herpes giai đoạn sớm",
+    "Lupus ban đỏ hệ thống bọng nước",
+    "Pemphigus đỏ da (hội chứng Senear–Usher)"
+   ],
+   "a": 3,
+   "e": "Pemphigus đỏ da (hội chứng Senear–Usher) là biến thể của pemphigus vảy lá có đặc điểm miễn dịch giao thoa giữa pemphigus (IgG/C3 gian bào, kháng Dsg1) và lupus (IgG/C3 hạt ở vùng màng đáy, ANA dương tính), lâm sàng tổn thương cánh bướm vùng mặt nhạy cảm ánh nắng. Lupus ban đỏ hệ thống bọng nước tách dưới thượng bì và gắn đáy trên DIF dạng dải; pemphigus thông thường có kháng Dsg3 và tách trên đáy.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Patients have immunological features of both lupus erythematosus and pemphigus, that is granular IgG and C3 at the basement membrane zone, intercellular IgG and C3 in the epidermis and circulating antinuclear antibodies"
+  },
+  {
+   "q": "Một bệnh nhân khởi phát pemphigus vảy lá sau khi dùng thuốc tim mạch. Khi so sánh tiên lượng sau ngừng thuốc nghi ngờ giữa nhóm thuốc chứa nhóm thiol (như captopril, penicillamine) và nhóm không thiol (như enalapril), nhận định nào chính xác nhất?",
+   "o": [
+    "Cả hai nhóm đều tự hồi phục trên 80% trường hợp sau khi ngừng thuốc",
+    "Khoảng 40–50% ca do thuốc thiol tự hồi phục, so với chỉ 15% ở nhóm không thiol",
+    "Nhóm thuốc không thiol có tỷ lệ lui bệnh sau ngừng thuốc cao gấp đôi nhóm thiol",
+    "Ca do thuốc thiol không làm giảm nồng độ kháng thể kháng desmoglein sau ngừng thuốc"
+   ],
+   "a": 1,
+   "e": "Theo Rook, 40–50% bệnh nhân pemphigus do thuốc chứa nhóm thiol tự hồi phục kèm giảm nhanh nồng độ kháng thể kháng desmoglein khi ngừng thuốc, trong khi chỉ 15% trường hợp do thuốc không thiol lui bệnh sau ngừng thuốc.",
+   "kp": 4,
+   "lvl": "hieu",
+   "ev": "Forty to 50% of patients with thiol-drug-induced pemphigus recover spontaneously when the drug is withdrawn ... Only 15% of the cases induced by non-thiol drugs remit following drug withdrawal"
+  },
+  {
+   "q": "Nữ 46 tuổi có các mụn mủ mềm kích thước hạt đậu xếp thành hình vòng và cung ở nách, bẹn và thân mình; mủ lắng xuống nửa dưới của mụn mủ để lại dịch trong ở nửa trên. Cấy mủ vô khuẩn, sinh thiết thấy mụn mủ dưới sừng chứa bạch cầu trung tính không có mụn mủ xốp, và miễn dịch huỳnh quang âm tính. Điều trị lựa chọn hàng đầu là:",
+   "o": [
+    "Dapsone đường uống liều 50–150 mg/ngày",
+    "Prednisolone uống liều cao 1,0–1,5 mg/kg/ngày",
+    "Kháng sinh đường uống theo kháng sinh đồ tụ cầu",
+    "Isotretinoin đơn trị liều 0,5 mg/kg/ngày"
+   ],
+   "a": 0,
+   "e": "Bệnh cảnh kinh điển của bệnh da mụn mủ dưới sừng (bệnh Sneddon–Wilkinson), với dấu hiệu lắng mủ nửa dưới, DIF âm tính và không có mụn mủ xốp (loại vảy nến mủ). Dapsone 50–150 mg/ngày là điều trị lựa chọn hàng đầu. Corticosteroid toàn thân nói chung kém hiệu quả ngay cả ở liều cao; cấy mủ vô khuẩn nên không dùng kháng sinh trị chốc; isotretinoin 0,5 mg/kg/ngày không hiệu quả.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Dapsone 50 to 150 mg daily is the treatment of choice."
+  },
+  {
+   "q": "Nam 62 tuổi có tiền sử u lympho tế bào B, xuất hiện viêm loét niêm mạc miệng nặng kèm tổn thương da đa dạng và ban hình bia ở lòng bàn tay, bàn chân. DIF cho lắng đọng IgG ở cả gian bào thượng bì lẫn vùng màng đáy. Đặc điểm cơ chất nào trong miễn dịch huỳnh quang gián tiếp (IIF) giúp khẳng định chẩn đoán pemphigus cận ung thư?",
+   "o": [
+    "Chỉ dương tính trên biểu mô thực quản khỉ và âm tính trên biểu mô đơn",
+    "Âm tính trên da ếch nhưng gắn phía trung bì trên da người tách muối",
+    "Dương tính trên cả biểu mô không phân tầng (đơn, chuyển tiếp) và biểu mô phân tầng",
+    "Dương tính đặc hiệu với IgA đơn thuần ở vùng màng đáy thực quản người"
+   ],
+   "a": 2,
+   "e": "Kháng thể kháng plakin trong pemphigus cận ung thư bắt màu dương tính trên cả biểu mô không phân tầng (biểu mô đơn và chuyển tiếp như bàng quang chuột cống) lẫn biểu mô phân tầng, giúp phân biệt với pemphigus thông thường vốn chỉ dương tính trên biểu mô lát tầng. Da ếch và da tách muối dùng phân biệt BP với EBA; IgA dải gặp trong LAD.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Indirect immunofluorescence is positive in both non-stratifying (simple and transitional) epithelia and stratifying epithelia"
+  },
+  {
+   "q": "Trong cấu trúc phức hợp bám dính vùng màng đáy bì–thượng bì, thành phần phân tử nào cấu tạo nên các sợi neo (anchoring fibrils) nằm bên dưới lá đặc (lamina densa) và là đích tự kháng thể của ly thượng bì bóng nước mắc phải?",
+   "o": [
+    "Laminin-332 (laminin-5)",
+    "BP180 (collagen type XVII)",
+    "Integrin α6β4",
+    "Collagen type VII"
+   ],
+   "a": 3,
+   "e": "Bên dưới lá đặc (lamina densa), các sợi neo (anchoring fibrils) cắm vào trung bì nông được cấu tạo từ collagen type VII, gắn kết với laminin-332. Laminin-332 thuộc sợi neo (anchoring filaments) trong lá sáng; BP180 và integrin α6β4 là các phân tử xuyên màng của thể bán liên kết.",
+   "kp": 7,
+   "lvl": "nho",
+   "ev": "Beneath the lamina densa and appearing to embed in the upper dermis are curved structures, the anchoring fibrils, composed of type VII collagen"
+  },
+  {
+   "q": "Trong cơ chế bệnh sinh hình thành bọng nước của pemphigoid bọng nước, sau khi tự kháng thể gắn vào kháng nguyên BP180 và BP230, sự kiện nào đóng vai trò thiết yếu để tách rời lớp thượng bì khỏi trung bì?",
+   "o": [
+    "Gây cản trở không gian trực tiếp làm đứt cầu nối cadherin mà không cần bổ thể",
+    "Hoạt hóa bổ thể thu hút bạch cầu và dưỡng bào giải phóng protease cắt kháng nguyên đích",
+    "Hoạt hóa chuỗi chết theo chương trình Fas và ức chế bơm canxi nội bào tế bào sừng",
+    "Lắng đọng phức hợp IgA và transglutaminase-3 kích hoạt dòng thác đông máu ngoại sinh"
+   ],
+   "a": 1,
+   "e": "Mô hình thực nghiệm pemphigoid bọng nước chứng minh bổ thể và dòng thác viêm (thu hút bạch cầu trung tính, bạch cầu ái toan, hoạt hóa dưỡng bào giải phóng enzym ly thể và protease như elastase, MMP-9) cắt đứt kháng nguyên đích và phá vỡ thể bán liên kết để tạo bọng nước. Cản trở không gian và Fas thuộc giả thuyết ly gai ở pemphigus; IgA–TG3 gặp trong viêm da dạng herpes.",
+   "kp": 8,
+   "lvl": "hieu",
+   "ev": "Complement components set off an inflammatory cascade attracting leukocytes, degranulating mast cells and releasing inflammatory mediators. The activated inflammatory cells release lysosomal enzymes and proteases, cleaving the target antigens and disrupting the hemidesmosomes, resulting in blister formation."
+  },
+  {
+   "q": "Nam 82 tuổi suy kiệt, nhiều bệnh nền, mới xuất hiện nhiều bọng nước căng trên nền mảng hồng ban ở mặt gấp cẳng tay, đùi và bụng; DIF quanh tổn thương cho dải IgG và C3 ở vùng màng đáy, gắn phía thượng bì trên da tách muối. Chiến lược điều trị nào có hiệu quả kiểm soát tốt nhưng ít tác dụng phụ toàn thân hơn so với steroid uống liều cao?",
+   "o": [
+    "Bôi toàn thân corticosteroid cực mạnh clobetasol propionate hai lần mỗi ngày",
+    "Prednisolone uống liều cao 1,5 mg/kg/ngày phối hợp cyclophosphamide ngay",
+    "Dapsone đơn trị liều 200 mg/ngày kết hợp chế độ ăn không gluten",
+    "Xung methylprednisolone tĩnh mạch 1 g/ngày phối hợp rituximab đầu tay"
+   ],
+   "a": 0,
+   "e": "Pemphigoid bọng nước ở người cao tuổi có tỷ lệ tử vong 15–40% phần lớn liên quan điều trị steroid toàn thân liều cao. Điều trị tại chỗ tích cực bằng clobetasol propionate bôi toàn thân hai lần mỗi ngày kiểm soát bệnh tốt với ít tác dụng phụ hơn steroid toàn thân liều cao. Dapsone + ăn kiêng gluten dùng cho viêm da dạng herpes; phác đồ ức chế miễn dịch mạnh đầu tay quá độc cho người cao tuổi.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Intensive topical therapy with potent steroids, clobetasol propionate, applied all over twice daily, can give good control with fewer side effects than high-dose systemic steroids"
+  },
+  {
+   "q": "Nữ 68 tuổi có viêm lợi bong vảy kéo dài, khàn tiếng và viêm kết mạc mạn tính tiến triển dính mi–nhãn cầu (symblepharon), quặm mi đe dọa mù lòa. Thăm dò huyết thanh thấy tự kháng thể gắn phía trung bì (đáy) trên da tách muối và nhắm đích laminin-332 (laminin-5). Ngoài điều trị tích cực để bảo tồn thị lực và đường thở, cần đặc biệt tầm soát tình trạng nào đi kèm nhóm kháng thể này?",
+   "o": [
+    "Bệnh ruột nhạy cảm gluten tiềm ẩn",
+    "Bệnh lý tuyến giáp tự miễn (Graves)",
+    "Bệnh lý ác tính (ung thư) tiềm ẩn",
+    "Bệnh viêm ruột Crohn hoặc viêm loét đại tràng"
+   ],
+   "a": 2,
+   "e": "Trong pemphigoid niêm mạc, nhóm bệnh nhân có tự kháng thể kháng laminin-332 (pemphigoid niêm mạc kháng epiligrin, thường gắn đáy trên da tách muối và hay gây tổn thương thanh quản) có liên quan tăng nguy cơ bệnh lý ác tính, đòi hỏi tầm soát ung thư. Bệnh ruột nhạy cảm gluten liên quan DH; bệnh Graves hay đi kèm PG; bệnh viêm ruột liên quan EBA.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "However, there does seem to be an association of laminin 5 antibodies and malignancy (antiepiligrin mucous membrane pemphigoid)"
+  },
+  {
+   "q": "Sản phụ 28 tuổi mang thai lần đầu ở tuần 24 xuất hiện mảng mày đay rất ngứa khởi phát quanh rốn rồi lan ra thân mình, sau đó nổi bọng nước căng trên nền mảng đỏ; DIF thấy lắng đọng C3 thành dải dọc vùng màng đáy. Khi tư vấn tiên lượng cho sản phụ về pemphigoid thai kỳ (so với phát ban đa dạng thai kỳ), thông tin nào đúng nhất?",
+   "o": [
+    "Bệnh không làm tăng nguy cơ biến chứng cho thai nhi và hiếm khi tái phát ở thai kỳ sau",
+    "Bệnh luôn khỏi hẳn trong tuần đầu sau sinh và không chịu ảnh hưởng của chu kỳ kinh",
+    "Nên bắt đầu ngay thuốc tránh thai đường uống sau sinh để ổn định nội tiết tố",
+    "Bệnh tăng nguy cơ sinh non, trẻ nhẹ cân và thường bùng phát nặng ngay sau sinh"
+   ],
+   "a": 3,
+   "e": "Pemphigoid thai kỳ làm tăng nguy cơ sinh non và trẻ nhẹ cân (nhất là khi khởi phát sớm và có bọng nước), thường thuyên giảm nhẹ cuối thai kỳ rồi bùng phát dữ dội ngay sau sinh, có xu hướng tái phát ở các lần mang thai sau và bùng phát khi dùng thuốc tránh thai đường uống.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "In many cases, the disease becomes relatively quiescent in late pregnancy, only to flare severely immediately postpartum ... pemphigoid gestationis is associated with premature delivery and a risk of low birth weight"
+  },
+  {
+   "q": "Bé trai 4 tuổi đột ngột nổi nhiều bọng nước căng trên nền da bình thường và mảng hồng ban ở vùng đáy chậu và quanh miệng; các bọng nước mới mọc thành vòng xung quanh tổn thương cũ tạo hình ảnh 'chuỗi ngọc trai'. DIF da lành vùng lưng thấy dải IgA dọc vùng màng đáy. Đặc điểm diễn tiến và quản lý nào đúng với bệnh lý này?",
+   "o": [
+    "Tất cả bệnh nhi đều có teo nhung mao ruột non và phải ăn kiêng gluten suốt đời",
+    "Đa số tự lui bệnh sau trung bình khoảng 3–6 năm",
+    "Đa số tiến triển thành mù lòa do sẹo kết mạc như pemphigoid niêm mạc",
+    "Bắt buộc dùng prednisolone liều cao kéo dài ngay từ đầu vì bệnh không tự giới hạn"
+   ],
+   "a": 1,
+   "e": "Bệnh da bọng nước mạn tính ở trẻ em (thể trẻ em của bệnh da IgA dải - LAD) không liên quan bệnh ruột nhạy cảm gluten, đa số tự lui bệnh sau trung bình 3–6 năm nên cần tránh điều trị quá mức bằng steroid kéo dài; erythromycin có thể thử đầu tay ở trẻ nhỏ hoặc dùng dapsone liều thấp tăng dần. Chỉ ca hiếm có sẹo kết mạc mới xếp vào pemphigoid niêm mạc.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Spontaneous remission occurs in the majority of patients after an average of 3–6 years"
+  },
+  {
+   "q": "Nam 45 tuổi mắc bệnh Crohn xuất hiện bọng nước dễ vỡ ở vùng chịu sang chấn như mu bàn tay, khuỷu tay và đầu gối, lành để lại sẹo teo, nhiều hạt milia và loạn dưỡng móng. DIF thấy dải IgG kiểu răng cưa chữ U dọc màng đáy; IIF trên da tách muối 1 mol/L NaCl thấy kháng thể gắn ở đáy vết tách (phía trung bì). Kháng nguyên đích nhiều khả năng nhất là:",
+   "o": [
+    "Collagen type VII (chủ yếu tại vùng NC1 của sợi neo)",
+    "Vùng ngoại bào NC16A của BP180 (collagen XVII)",
+    "Đoạn C-tận nội bào của BP230 (BPAG1)",
+    "Tiểu đơn vị α6β4 của phân tử integrin"
+   ],
+   "a": 0,
+   "e": "Lâm sàng bọng nước cơ học vùng tỳ đè để lại sẹo, milia, loạn dưỡng móng kèm bệnh Crohn, da tách muối gắn đáy và kiểu răng cưa chữ U trên DIF là đặc trưng của ly thượng bì bóng nước mắc phải (EBA). Tự kháng thể trong EBA nhắm đích collagen type VII ở sợi neo dưới lá đặc, chủ yếu tại vùng giống fibronectin của miền NC1.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Collagen type VII, the major component of the anchoring fibrils, is the target antigen recognized by autoantibodies from patients with EBA ... The autoantibodies in EBA are directed at epitopes chiefly within the fibronectin-like region at the NC1 domain"
+  },
+  {
+   "q": "Ở bệnh nhân viêm da dạng herpes (bệnh Duhring–Brocq) đã kiểm soát tốt triệu chứng ngứa và mụn nước ngoài da bằng dapsone, vì sao vẫn cần khuyến cáo tuân thủ nghiêm ngặt chế độ ăn không gluten kéo dài?",
+   "o": [
+    "Dapsone không cải thiện mụn nước mà chỉ phục hồi nhung mao ruột non",
+    "Chế độ ăn không gluten giúp cắt ngay cơn ngứa cấp tính trong vòng 24–48 giờ",
+    "Cải thiện bệnh ruột, cho phép ngừng dapsone sau 2–3 năm và giảm nguy cơ u lympho",
+    "Ngăn ngừa lắng đọng collagen type VII và sẹo hẹp đường tiêu hóa trên"
+   ],
+   "a": 2,
+   "e": "Dapsone kiểm soát triệu chứng da nhanh nhưng không điều trị được bệnh ruột nhạy cảm gluten tiềm ẩn. Chế độ ăn không gluten nghiêm ngặt giúp cải thiện bệnh ruột, xóa dần lắng đọng IgA ở da để có thể ngừng dapsone sau 2–3 năm và bảo vệ bệnh nhân khỏi nguy cơ u lympho sau 5–10 năm.",
+   "kp": 14,
+   "lvl": "hieu",
+   "ev": "It has been shown not only to improve the enteropathy, but also to allow discontinuation of drug therapy. ... The gluten-free diet after 5–10 years protects patients from lymphoma"
+  }
+ ],
+ "imgq": []
+}

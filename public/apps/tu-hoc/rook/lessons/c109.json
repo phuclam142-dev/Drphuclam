@@ -1,0 +1,387 @@
+{
+ "ch": 109,
+ "section": 10,
+ "title_vi": "Các bệnh da cơ quan sinh dục nam",
+ "title_en": "Dermatoses of the Male Genitalia",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-28",
+ "objectives": [
+  "Nhận biết các biến thể bình thường và phân biệt với bệnh lý (sẩn ngọc dương vật, tuyến bã, u dày sừng mạch)",
+  "Chẩn đoán và điều trị xơ teo lichen dương vật cùng biến chứng niệu đạo và ung thư",
+  "Phân biệt các bệnh da viêm sinh dục: vảy nến, chàm/viêm da tiếp xúc, lichen phẳng, viêm quy đầu Zoon",
+  "Nhận biết PeIN, ung thư biểu mô tế bào vảy dương vật và bệnh Paget ngoài vú",
+  "Nhận diện cấp cứu và bệnh toàn thân: hoại thư Fournier, phù bạch huyết (Crohn), loét sinh dục"
+ ],
+ "read": [
+  {
+   "t": "Giới thiệu và thăm khám (Bệnh sử và thăm khám; hẹp/thắt nghẹt bao quy đầu, viêm quy đầu)"
+  },
+  {
+   "t": "Các biến thể bình thường (Normal variants) và cắt bao quy đầu"
+  },
+  {
+   "t": "Bệnh vảy nến (Psoriasis)"
+  },
+  {
+   "t": "Chàm: viêm da tiếp xúc kích ứng/dị ứng (Eczema)"
+  },
+  {
+   "t": "Viêm quy đầu - bao quy đầu Zoon (Zoon balanoposthitis)"
+  },
+  {
+   "t": "Xơ teo lichen (Lichen sclerosus)"
+  },
+  {
+   "t": "Lichen phẳng (Lichen planus) và phù dương vật mạn tính"
+  },
+  {
+   "t": "Loét, hoại tử dương vật; hoại thư Fournier"
+  },
+  {
+   "t": "Tân sinh nội biểu mô dương vật (PeIN) và ung thư biểu mô dương vật"
+  },
+  {
+   "t": "Bệnh Paget ngoài vú và các khối u ác tính khác (Extramammary Paget disease)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Nguyên nhân phổ biến nhất của hẹp bao quy đầu mắc phải ở người trưởng thành là gì?",
+   "a": "Xơ teo lichen (lichen sclerosus - LSc); ngoài ra lichen phẳng thể trợt, GVHD, pemphigoid tạo sẹo. Đái tháo đường có thể có ở tới 36% người lớn hẹp bao quy đầu mắc phải."
+  },
+  {
+   "q": "Vì sao cắt bao quy đầu thường chữa khỏi LSc dương vật và cơ chế bệnh sinh then chốt là gì?",
+   "a": "Phơi nhiễm bít tắc mạn tính của biểu mô nhạy cảm với nước tiểu dưới bao quy đầu; LSc rất hiếm ở người cắt bao quy đầu sơ sinh; có thêm rối loạn hệ vi sinh (Fusobacterium). Không phải bệnh nhiễm trùng/lây qua đường tình dục, HPV không đóng vai trò nguyên nhân."
+  },
+  {
+   "q": "Đặc điểm lâm sàng gợi ý LSc dương vật và biến chứng tiết niệu?",
+   "a": "Vùng teo trắng/nhợt nhạt, giãn mạch, ban xuất huyết, dính, mất rãnh quy đầu, hẹp bao quy đầu/'thắt eo' (đồng hồ cát), hẹp lỗ tiểu dạng lỗ kim. LSc là nguyên nhân phổ biến nhất gây hẹp niệu đạo dương vật ở người trẻ và trung niên."
+  },
+  {
+   "q": "Điều trị LSc dương vật?",
+   "a": "Tránh xà phòng, nước tiểu; chất làm mềm. Clobetasol propionate 0,05% (steroid siêu mạnh) theo đợt giới hạn (2 lần/ngày x 1 tháng). KHÔNG khuyến khích thuốc ức chế calcineurin. Cắt bao quy đầu khi thất bại nội khoa."
+  },
+  {
+   "q": "Biến chứng ác tính nghiêm trọng nhất của LSc dương vật và khi nào sinh thiết?",
+   "a": "Ung thư biểu mô tế bào vảy dương vật (PeIN thể biệt hóa); sinh thiết khi tổn thương trợt, loét, dạng sùi hoặc nghi ngờ; cần theo dõi lâu dài."
+  },
+  {
+   "q": "Viêm quy đầu - bao quy đầu Zoon: đặc điểm và điều cần nghĩ tới?",
+   "a": "Nam trung niên/lớn tuổi chưa cắt bao quy đầu; mảng bóng, ẩm, đỏ tươi hoặc nâu, đốm 'ớt cayenne', không triệu chứng. Thường che giấu LSc tiềm ẩn; sinh thiết khi không chắc; điều trị steroid mạnh/siêu mạnh, vệ sinh, cắt bao quy đầu nếu dai dẳng; tránh calcineurin."
+  },
+  {
+   "q": "Bệnh vảy nến sinh dục: đặc điểm và điều trị bước đầu?",
+   "a": "Đỏ da đối xứng, giới hạn rõ, ít hoặc không vảy (có thể dạng nhẫn ở quy đầu). Steroid bôi nhẹ-trung bình là bước đầu; calcineurin/vitamin D tốt; tránh hắc ín thô mạnh, dithranol; quang trị liệu không khuyến cáo; cắt bao quy đầu không có vai trò."
+  },
+  {
+   "q": "Viêm da tiếp xúc sinh dục: thể phổ biến nhất và cách nhận biết dị ứng?",
+   "a": "Viêm da tiếp xúc kích ứng phổ biến nhất; dị ứng cần patch test. Triệu chứng tức thì kèm đỏ, phù mạch gợi ý mày đay tiếp xúc (cao su/latex bao cao su)."
+  },
+  {
+   "q": "Lichen phẳng dương vật: đặc điểm và điều trị?",
+   "a": "Sẩn/mảng đỏ-tím ngứa, dạng nhẫn (dương vật là vị trí hay gặp nhất), vân Wickham; thể trợt đau, dính, sẹo. Sinh thiết thường cần; steroid mạnh/siêu mạnh; tránh calcineurin; trợt/loét/sùi kéo dài cần nghĩ SCC."
+  },
+  {
+   "q": "Phân loại PeIN và nguy cơ ác tính của các thể lâm sàng?",
+   "a": "PeIN chưa biệt hóa (HPV) và biệt hóa (LSc). Thể lâm sàng: sẩn dạng Bowen (BP) 1%, bệnh Bowen dương vật (BDP) 5%, hồng sản Queyrat 10-33% chuyển SCC. Sinh thiết bắt buộc."
+  },
+  {
+   "q": "Chẩn đoán và nguyên tắc xử trí ung thư biểu mô tế bào vảy dương vật?",
+   "a": "Hẹp bao quy đầu là dấu hiệu cảnh báo; chẩn đoán bằng sinh thiết rạch/cắt bỏ; 2 con đường (HPV: basaloid/warty; LSc: thông thường/verrucous); nguy cơ: chưa cắt bao quy đầu, hút thuốc, LSc; di căn sớm hạch bẹn; nên cắt bao quy đầu; điều trị đa chuyên khoa."
+  },
+  {
+   "q": "Bệnh Paget ngoài vú (EMPD) vùng sinh dục?",
+   "a": "Mảng/dát chàm đỏ dai dẳng, giới hạn rõ, thường một bên vùng hậu môn-sinh dục, người 60-70 tuổi, không đáp ứng điều trị chàm; sinh thiết thấy tế bào Paget (CK7+); tầm soát ung thư tiềm ẩn; cắt rộng/Mohs."
+  },
+  {
+   "q": "Hoại thư Fournier: biểu hiện và xử trí?",
+   "a": "Sưng đau đỏ da sinh dục/bìu, đốm sẫm hoặc đen, lạo xạo khi sờ, nhiễm độc, bí tiểu; yếu tố nguy cơ: đái tháo đường, nghiện rượu, HIV. Cắt lọc triệt để + kháng sinh phổ rộng; tử vong ~25% ở người lớn."
+  },
+  {
+   "q": "Phù bạch huyết dương vật mạn tính: nguyên nhân cần tầm soát và điều trị?",
+   "a": "Crohn có thể có ở tới 1/3 bệnh nhân (calprotectin phân), sarcoid, nhiễm trùng (liên cầu), STI, giun chỉ. Điều trị kháng sinh sớm/dự phòng kéo dài, phẫu thuật giảm thể tích, cắt bao quy đầu."
+  },
+  {
+   "q": "Sẩn ngọc dương vật: đặc điểm và xử trí?",
+   "a": "Sẩn 1-3 mm màu da/hồng quanh bờ vành quy đầu thành hàng, gặp tới 50% nam, mô học u xơ mạch; lành tính, trấn an là đủ; lưu ý mặc cảm ngoại hình (BDD)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nam 62 tuổi, béo phì, chưa cắt bao quy đầu, vài tháng nay bao quy đầu không kéo ra sau được. Quy đầu nhợt nhạt, xơ cứng, có giãn mao mạch và vài ban xuất huyết; ngứa và đau khi giao hợp. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Viêm quy đầu Zoon",
+    "Bệnh vảy nến sinh dục",
+    "Xơ teo lichen",
+    "Viêm da tiếp xúc kích ứng"
+   ],
+   "a": 2,
+   "e": "LSc là nguyên nhân hàng đầu gây hẹp bao quy đầu ở người lớn, với teo nhợt, giãn mạch, ban xuất huyết. Zoon là mảng ẩm đỏ bóng; vảy nến là đỏ da giới hạn rõ có vảy; kích ứng không gây xơ teo.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Ở người trưởng thành, hẹp bao quy đầu thường là hậu quả của xơ teo lichen (lichen sclerosus - LSc)"
+  },
+  {
+   "q": "Quan sát nào ủng hộ rõ nhất vai trò then chốt của sự bít tắc và nước tiểu trong cơ chế LSc dương vật?",
+   "o": [
+    "Bệnh cực hiếm ở người được cắt bao quy đầu lúc sơ sinh",
+    "Phát hiện HPV type 16 ở hầu hết tổn thương",
+    "Bệnh thường gặp đồng thời ở các bạn tình",
+    "Vùng da quanh hậu môn nam hay bị tổn thương"
+   ],
+   "a": 0,
+   "e": "LSc cực hiếm sau cắt bao quy đầu sơ sinh và cắt bao quy đầu thường chữa khỏi. HPV không đóng vai trò nguyên nhân; bệnh hiếm gặp ở bạn tình; da quanh hậu môn nam không bị tổn thương.",
+   "kp": 1,
+   "lvl": "hieu",
+   "ev": "MGLSc cực kỳ hiếm gặp ở những người được cắt bao quy đầu lúc mới sinh và việc cắt bao quy đầu thường giúp chữa khỏi bệnh"
+  },
+  {
+   "q": "Nam 45 tuổi, LSc dương vật nhiều năm, gần đây tia nước tiểu yếu, tiểu buốt; lỗ tiểu hẹp dạng lỗ kim. Biến chứng nào cần nghĩ tới nhất?",
+   "o": [
+    "Giãn tĩnh mạch thừng tinh",
+    "Xơ hóa thể hang (Peyronie)",
+    "Hẹp niệu đạo dương vật",
+    "Viêm mào tinh hoàn mạn tính"
+   ],
+   "a": 3,
+   "e": "LSc lan vào hố thuyền/niệu đạo gây hẹp niệu đạo dương vật, có thể gây bệnh thận tắc nghẽn. Các lựa chọn còn lại không phải biến chứng điển hình của LSc.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "LSc là nguyên nhân phổ biến nhất gây hẹp niệu đạo dương vật ở người trưởng thành trẻ tuổi và trung niên"
+  },
+  {
+   "q": "Nam 28 tuổi, LSc dương vật với hẹp bao quy đầu không hoàn toàn, chưa từng điều trị. Lựa chọn đầu tay phù hợp nhất?",
+   "o": [
+    "Corticosteroid siêu mạnh bôi theo đợt",
+    "Cắt bao quy đầu ngay lập tức",
+    "Tacrolimus bôi kéo dài",
+    "NB-UVB chiếu tại chỗ"
+   ],
+   "a": 1,
+   "e": "Steroid siêu mạnh (clobetasol 0,05%) theo đợt giới hạn là điều trị chuẩn và có thể tránh cắt bao quy đầu. Cắt bao quy đầu dành cho thất bại nội khoa; calcineurin không khuyến khích vì nguy cơ sinh ung thư; quang trị liệu không phải điều trị chuẩn.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Một corticosteroid bôi tại chỗ hoạt lực siêu mạnh (thường là clobetasol propionate 0,05% [0.05%]) được sử dụng dưới sự giám sát trong một đợt có giới hạn thời gian"
+  },
+  {
+   "q": "Nam 58 tuổi chưa cắt bao quy đầu, LSc nhiều năm, đang theo dõi dài hạn. Biến chứng ác tính nào cần cảnh giác nhất?",
+   "o": [
+    "Ung thư biểu mô tế bào vảy dương vật",
+    "Ung thư biểu mô tế bào đáy thân dương vật",
+    "U hắc tố ác tính quy đầu",
+    "Sarcoma Kaposi dương vật"
+   ],
+   "a": 0,
+   "e": "SCC dương vật là biến chứng tiềm tàng nghiêm trọng nhất của LSc. BCC, melanoma, Kaposi hiếm và không gắn với LSc.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Ung thư biểu mô tế bào vảy của dương vật là biến chứng tiềm tàng nghiêm trọng nhất của LSc"
+  },
+  {
+   "q": "Nam 60 tuổi chưa cắt bao quy đầu, mảng bóng, ẩm, đỏ tươi giới hạn rõ ở quy đầu và mặt trong bao quy đầu, vài đốm đỏ sẫm như ớt cayenne, không triệu chứng. Bệnh nền tiềm ẩn cần nghĩ tới nhất?",
+   "o": [
+    "Giang mai thời kỳ II",
+    "Xơ teo lichen",
+    "Bệnh vảy nến",
+    "Nhiễm nấm Histoplasma"
+   ],
+   "a": 2,
+   "e": "Phần lớn ca chẩn đoán viêm quy đầu Zoon có LSc tiềm ẩn tinh vi. Các lựa chọn khác là chẩn đoán phân biệt hiếm hơn, không phải bệnh nền thường gặp.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Hầu hết bệnh nhân được chẩn đoán mắc viêm quy đầu - bao quy đầu Zoon có lẽ có bệnh LSc tiềm ẩn tinh vi hơn trên lâm sàng."
+  },
+  {
+   "q": "Nam 40 tuổi, vảy nến da đầu và móng, nay có mảng đỏ đối xứng, giới hạn rõ ở quy đầu, ngứa rát. Điều trị bước đầu phù hợp nhất?",
+   "o": [
+    "Corticosteroid bôi hoạt lực nhẹ-trung bình",
+    "Chế phẩm hắc ín thô nồng độ cao",
+    "Dithranol bôi liều cao",
+    "Quang trị liệu chiếu tại chỗ"
+   ],
+   "a": 1,
+   "e": "Steroid bôi nhẹ-trung bình là bước đầu cho vảy nến sinh dục. Hắc ín thô mạnh, dithranol cần tránh (hấp thu tăng, nguy cơ ung thư); quang trị liệu không khuyến cáo do nguy cơ ung thư sinh dục.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Corticosteroid bôi tại chỗ có hoạt lực nhẹ đến trung bình đại diện cho phương pháp điều trị bước đầu trong bệnh vảy nến sinh dục"
+  },
+  {
+   "q": "Nam 30 tuổi, vài phút sau quan hệ có dùng bao cao su latex xuất hiện đỏ cấp, phù và ngứa dương vật, tự hết sau vài giờ. Chẩn đoán gợi ý nhất?",
+   "o": [
+    "Viêm da tiết bã",
+    "Viêm da tiếp xúc kích ứng mạn",
+    "Mày đay tiếp xúc",
+    "Lichen đơn mạn tính"
+   ],
+   "a": 3,
+   "e": "Triệu chứng tức thì, đỏ cấp và phù mạch gợi ý mày đay tiếp xúc với cao su. Viêm da tiếp xúc dị ứng chậm xuất hiện sau khoảng 1 tuần ở người chưa mẫn cảm; các lựa chọn còn lại là bệnh mạn tính.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Các triệu chứng tức thì hơn cùng tình trạng đỏ cấp tính và phù mạch gợi ý mày đay tiếp xúc, điều này có thể xảy ra với một số thành phần cao su của bao cao su và găng tay"
+  },
+  {
+   "q": "Nam 35 tuổi, sẩn đỏ-tím ngứa và tổn thương hình nhẫn ở quy đầu và thân dương vật, có các đường mạng lưới trắng mịn. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Lichen phẳng",
+    "Bệnh vảy nến",
+    "Xơ teo lichen",
+    "Sẩn dạng Bowen"
+   ],
+   "a": 0,
+   "e": "Sẩn đỏ-tím, dạng nhẫn và vân Wickham là lichen phẳng. Vảy nến có vảy đỏ không vân Wickham; LSc là teo trắng; sẩn dạng Bowen là sẩn nâu/đỏ thành đám.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "cơ quan sinh dục nam đại diện cho vị trí phổ biến nhất đối với phân nhóm hình nhẫn của lichen phẳng"
+  },
+  {
+   "q": "Nam 55 tuổi, mảng đỏ ẩm bóng ở quy đầu không đáp ứng steroid, sinh thiết xác nhận PeIN. Thể lâm sàng nào có nguy cơ chuyển SCC cao nhất?",
+   "o": [
+    "Bệnh Bowen dương vật",
+    "Hồng sản Queyrat",
+    "Sẩn dạng Bowen",
+    "Tăng sản vảy"
+   ],
+   "a": 2,
+   "e": "Nguy cơ chuyển SCC: BP 1%, BDP 5%, hồng sản Queyrat 10-33%. Tăng sản vảy không có tế bào không điển hình.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Nguy cơ chuyển dạng thành PSCC trong PeIN được ước tính là 1% đối với BP, 5% đối với BDP và 10–33% đối với hồng sản Queyrat"
+  },
+  {
+   "q": "Nam 65 tuổi hút thuốc, chưa cắt bao quy đầu, hẹp bao quy đầu mới xuất hiện kèm nốt loét có mùi ở quy đầu 6 tháng nay. Bước tiếp theo phù hợp nhất?",
+   "o": [
+    "Kháng sinh uống kéo dài",
+    "Sinh thiết rạch hoặc cắt bỏ lấy mô bệnh học",
+    "Steroid siêu mạnh bôi 4 tuần",
+    "Kháng nấm bôi và theo dõi"
+   ],
+   "a": 2,
+   "e": "Nghi SCC dương vật: chẩn đoán xác định bằng sinh thiết rạch/cắt bỏ đủ sâu. Steroid, kháng sinh, kháng nấm làm chậm chẩn đoán.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Chẩn đoán được xác định chắc chắn bằng mô bệnh học qua sinh thiết rạch một phần (incisional biopsy) hoặc sinh thiết cắt bỏ trọn khối (excisional biopsy)."
+  },
+  {
+   "q": "Nam 68 tuổi, mảng chàm đỏ ngứa, giới hạn rõ một bên vùng bẹn-bìu nhiều năm, không đáp ứng steroid và kháng nấm. Chẩn đoán gợi ý nhất?",
+   "o": [
+    "Lichen đơn mạn tính",
+    "Viêm da tiết bã",
+    "Bệnh Paget ngoài vú",
+    "Nấm bẹn"
+   ],
+   "a": 3,
+   "e": "EMPD biểu hiện mảng chàm đỏ dai dẳng, ranh giới rõ, một bên vùng hậu môn-sinh dục ở tuổi 60-70 và cần sinh thiết, tầm soát ung thư. Các lựa chọn khác sẽ đáp ứng điều trị tương ứng.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Về mặt lâm sàng, EMPD thường biểu hiện điển hình dưới dạng các mảng hoặc dát sẩn chàm đỏ, dai dẳng, ranh giới rõ ràng ở một bên vùng hậu môn - sinh dục."
+  },
+  {
+   "q": "Nam 58 tuổi đái tháo đường, nghiện rượu, bìu sưng đau đỏ có đốm sẫm, lạo xạo khi sờ, sốt và nhiễm độc. Xử trí phù hợp nhất?",
+   "o": [
+    "Cắt lọc triệt để và kháng sinh toàn thân phổ rộng",
+    "Kháng sinh uống phổ hẹp, theo dõi ngoại trú",
+    "Steroid siêu mạnh bôi tại chỗ vùng bìu",
+    "Ngâm thuốc tím và chăm sóc tại nhà"
+   ],
+   "a": 0,
+   "e": "Hoại thư Fournier cần cắt lọc triệt để các mô bị ảnh hưởng kèm kháng sinh phổ rộng; tử vong cao nếu chậm. Các lựa chọn còn lại là điều trị không đủ.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Nếu chẩn đoán hoại thư Fournier được xác định, phẫu thuật cắt lọc triệt để tất cả các mô bị ảnh hưởng được tiến hành và bắt đầu liệu pháp kháng sinh toàn thân phổ rộng."
+  },
+  {
+   "q": "Nam 45 tuổi, phù mạn dương vật-bìu không rõ nguyên nhân, tái phát viêm mô tế bào, có đau bụng và tiêu chảy từng đợt. Xét nghiệm tầm soát phù hợp?",
+   "o": [
+    "Calprotectin trong phân",
+    "Kháng thể kháng nhân",
+    "Định lượng IgE toàn phần",
+    "Kháng thể kháng cardiolipin"
+   ],
+   "a": 1,
+   "e": "Crohn có thể có ở tới 1/3 bệnh nhân phù bạch huyết sinh dục; calprotectin phân giúp sàng lọc. Các xét nghiệm kia không nằm trong quy trình đánh giá.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "bệnh Crohn có thể hiện diện ở tối đa một phần ba (1/3) bệnh nhân bị phù bạch huyết sinh dục"
+  },
+  {
+   "q": "Nam 19 tuổi lo lắng vì các sẩn 1-3 mm màu hồng, nhẵn, xếp thành hàng quanh bờ vành quy đầu, không triệu chứng, nghĩ là mụn cóc. Xử trí phù hợp nhất?",
+   "o": [
+    "Bôi podophyllotoxin",
+    "Trấn an",
+    "Áp lạnh nitơ lỏng ngay",
+    "Cắt bao quy đầu"
+   ],
+   "a": 2,
+   "e": "Đây là sẩn ngọc dương vật (biến thể bình thường, u xơ mạch); trấn an thường là đủ. Áp lạnh/podophyllotoxin dành cho mụn cóc; cắt bao quy đầu không cần.",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "Trấn an thường là đủ, nhưng liệu pháp áp lạnh và điều trị bằng laser có thể mang lại hiệu quả"
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c109_07",
+   "img": "c109_07",
+   "kind": "lamsang",
+   "q": "Hình mô tả tình trạng đỏ ẩm ướt đối xứng của quy đầu và bao quy đầu ở nam giới trung niên chưa cắt bao quy đầu. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Lichen đơn mạn tính",
+    "Viêm quy đầu Zoon",
+    "U dày sừng mạch Fordyce",
+    "Sẩn ngọc dương vật"
+   ],
+   "a": 1,
+   "e": "Đỏ ẩm ướt đối xứng quy đầu-bao quy đầu là viêm quy đầu Zoon. Lichen đơn là lichen hóa bìu; angiokeratoma là sẩn xanh tím ở bìu; sẩn ngọc là sẩn nhỏ quanh bờ vành.",
+   "cap": "Hình 109-7: Viêm quy đầu Zoon. Tình trạng đỏ ẩm ướt đối xứng của quy đầu và bao quy đầu. Được sự cung cấp của Giáo sư C.B. Bunker và với sự cho phép của Medical Illustration UK, Bệnh viện Chelsea & Westminster, London, Vương quốc Anh.",
+   "ev": "Tình trạng đỏ ẩm ướt đối xứng của quy đầu và bao quy đầu"
+  },
+  {
+   "id": "c109_10",
+   "img": "c109_10",
+   "kind": "lamsang",
+   "q": "Hình cho thấy dải xơ cứng của bao quy đầu gây viêm bao quy đầu co thắt dạng 'thắt eo'. Bệnh nền thường gặp nhất?",
+   "o": [
+    "Bệnh vảy nến",
+    "Viêm da tiếp xúc kích ứng",
+    "Xơ teo lichen",
+    "Viêm quy đầu Zoon"
+   ],
+   "a": 3,
+   "e": "Dải xơ và 'thắt eo' (đồng hồ cát) là dấu hiệu của xơ teo lichen. Các bệnh còn lại không gây dải xơ co thắt.",
+   "cap": "Hình 109-10: Xơ teo lichen. Dải xơ cứng của bao quy đầu gây viêm bao quy đầu co thắt dạng \"thắt eo\" (Lichen sclerosus. Sclerotic band of the prepuce causing a constrictive posthitis 'waisting'). Được sự cung cấp của Giáo sư C.B. Bunker và với sự cho phép của Medical Illustration UK, Bệnh viện Chelsea & Westminster, London, Vương quốc Anh.",
+   "ev": "Dải xơ cứng của bao quy đầu gây viêm bao quy đầu co thắt dạng"
+  },
+  {
+   "id": "c109_11",
+   "img": "c109_11",
+   "kind": "lamsang",
+   "q": "Hình cho thấy các sẩn và tổn thương hình nhẫn kèm vân Wickham trên quy đầu và thân dương vật. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Sùi mào gà",
+    "Lichen phẳng",
+    "Bệnh vảy nến",
+    "Xơ teo lichen"
+   ],
+   "a": 2,
+   "e": "Sẩn, tổn thương hình nhẫn và vân Wickham là lichen phẳng. Vảy nến không có vân Wickham; sùi mào gà là u nhú; LSc là teo trắng.",
+   "cap": "Hình 109-11: Lichen phẳng. Các sẩn và tổn thương hình nhẫn kèm theo các vân Wickham trên quy đầu và thân dương vật (Lichen planus. Papules and annular lesions with striae of Wickham on the glans and shaft). Được sự cung cấp của Giáo sư C.B. Bunker và với sự cho phép của Medical Illustration UK, Bệnh viện Chelsea & Westminster, London, Vương quốc Anh.",
+   "ev": "Các sẩn và tổn thương hình nhẫn kèm theo các vân Wickham trên quy đầu và thân dương vật"
+  },
+  {
+   "id": "c109_17",
+   "img": "c109_17",
+   "kind": "giaiphaubenh",
+   "q": "Hình nhuộm H&E (x10) cho thấy tế bào không điển hình toàn bộ bề dày biểu mô vảy với quần thể tế bào ưa kiềm đơn dạng. Phân nhóm mô học PeIN nào?",
+   "o": [
+    "Tăng sản vảy",
+    "Ung thư biểu mô dạng sùi",
+    "PeIN thể chưa biệt hóa (HPV) loại tế bào đáy",
+    "PeIN thể biệt hóa liên quan LSc"
+   ],
+   "a": 3,
+   "e": "Tế bào không điển hình toàn bề dày với tế bào ưa kiềm đơn dạng là PeIN chưa biệt hóa, loại basaloid, liên quan HPV. Thể biệt hóa có sự trưởng thành ở bề mặt; tăng sản vảy không có tế bào không điển hình.",
+   "cap": "Hình 109-17: (a) Bệnh sẩn dạng Bowen ảnh hưởng đến thân dương vật và bẹn. Được sự cung cấp của TS. A. Affleck, Dundee, Vương quốc Anh. (b) Nhuộm haematoxylin và eosin. Độ phóng đại × 10. PeIN thể chưa biệt hóa loại tế bào đáy (basaloid). Tế bào không điển hình toàn bộ bề dày của biểu mô vảy bề mặt với một quần thể tế bào ưa kiềm đơn dạng. Được sự cung cấp của TS. A. Haider, Bệnh viện Đại học College, London, Vương quốc Anh. (c) Nhuộm haematoxylin và eosin. Độ phóng đại × 10. PeIN thể biệt hóa (biến thể đa hình): đa hình rõ rệt của các tế bào sừng đáy và cận đáy. Có sự trưởng thành ở bề mặt. Được sự cung cấp của TS. A. Haider, Bệnh viện Đại học College, London, Vương quốc Anh.",
+   "ev": "Tế bào không điển hình toàn bộ bề dày của biểu mô vảy bề mặt với một quần thể tế bào ưa kiềm đơn dạng"
+  }
+ ]
+}

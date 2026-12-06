@@ -1,0 +1,398 @@
+{
+ "ch": 98,
+ "section": 8,
+ "title_vi": "Các Rối loạn Không do Viêm của Mô mỡ Dưới da",
+ "title_en": "Non-inflammatory Disorders of Subcutaneous Fat",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-30",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân biệt các thể loạn dưỡng mỡ mắc phải (toàn thể AGL, một phần APL, liên quan HIV và TBI/HSCT) về phân bố mất mỡ, biến chứng chuyển hóa/tự miễn và điều trị đặc hiệu",
+  "Chẩn đoán và xử trí các dạng teo mỡ khu trú (teo mỡ hình bán nguyệt, teo mỡ ly tâm, teo mỡ do tiêm insulin và corticosteroid) cùng phì đại mỡ do insulin",
+  "Nhận biết đặc điểm lâm sàng, cơ chế sinh học phân tử và biến chứng của các hội chứng đa u mỡ dưới da (bệnh Madelung, bệnh Dercum, IL-F và ECCL)",
+  "Phân biệt phù mỡ (lipoedema) với phù mạch bạch huyết, suy tĩnh mạch mạn và béo phì; nắm vững phù mỡ - phù mạch bạch huyết và phù mỡ da đầu",
+  "Hiểu sinh lý bệnh, phân độ hiện tượng sần vỏ cam (cellulite) và các biểu hiện da liễu, nhiễm trùng, nội tiết liên quan đến béo phì"
+ ],
+ "read": [
+  {
+   "t": "Loạn dưỡng mỡ toàn thể mắc phải (Acquired generalised lipodystrophy - AGL)"
+  },
+  {
+   "t": "Loạn dưỡng mỡ một phần mắc phải (Acquired partial lipodystrophy - APL)"
+  },
+  {
+   "t": "Loạn dưỡng mỡ liên quan HIV và sau xạ trị toàn thân/ghép tế bào gốc tạo máu"
+  },
+  {
+   "t": "Teo mỡ khu trú: bán nguyệt, ly tâm và do thuốc tiêm (insulin, corticosteroid)"
+  },
+  {
+   "t": "Phì đại mô mỡ khu trú do tiêm insulin (Insulin-induced localised fat hypertrophy)"
+  },
+  {
+   "t": "Đa u mỡ dưới da: bệnh Madelung (BSL), bệnh Dercum, u mỡ thâm nhiễm mặt và ECCL"
+  },
+  {
+   "t": "Phù mỡ chi dưới, phù mỡ - phù mạch bạch huyết và phù mỡ da đầu"
+  },
+  {
+   "t": "Hiện tượng sần vỏ cam (Cellulite) và các rối loạn da liên quan béo phì"
+  }
+ ],
+ "points": [
+  {
+   "q": "Đặc điểm, phân týp và điều trị loạn dưỡng mỡ toàn thể mắc phải (AGL)?",
+   "a": "Mất mỡ sau sinh ở mặt, thân, chi nhưng bảo tồn mỡ tủy xương và sau nhãn cầu; kèm kháng insulin nặng, tăng triglycerid, gan nhiễm mỡ, gai đen. Chia 3 týp: I (sau viêm mô mỡ, 25%), II (bệnh tự miễn như viêm da cơ thiếu niên, 25%), III (vô căn, phổ biến nhất); có thể gặp sau thuốc kháng PD-1. Metreleptin cải thiện HbA1c, triglycerid và gan nhiễm mỡ."
+  },
+  {
+   "q": "Loạn dưỡng mỡ một phần mắc phải (APL / hội chứng Barraquer–Simons) có đặc điểm và biến chứng gì?",
+   "a": "Mất mỡ đối xứng từ mặt, da đầu lan xuống cổ, vai, chi trên, ngực, bụng trên; chừa hông và chi dưới (nữ có thể tích tụ mỡ thừa chi dưới sau dậy thì). 80–90% có yếu tố viêm thận C3 và > 80% giảm C3 huyết thanh đơn độc (hoạt hóa bổ thể nhánh thay thế); ~1/3 phát triển viêm cầu thận gian mạch mao mạch (MCGN)."
+  },
+  {
+   "q": "Cơ chế và điều trị loạn dưỡng mỡ liên quan đến HIV?",
+   "a": "Xuất hiện sau ≥ 2 năm dùng HAART chứa PI hoặc NRTI: teo mỡ ngoại vi (mặt, chi) kèm tích tụ mỡ trung tâm (gù trâu, ngực, bụng). PI ức chế biệt hóa tế bào mỡ và GLUT-4 gây kháng insulin; NRTI (zidovudine, stavudine) ức chế polymerase γ gây độc tính ty thể. Ngừng NRTI giúp hồi phục nhẹ teo mỡ; tesamorelin (chất tương tự GHRH) giảm đáng kể mỡ nội tạng (VAT)."
+  },
+  {
+   "q": "Đặc điểm loạn dưỡng mỡ bán phần liên quan xạ trị toàn thân (TBI) và ghép tế bào gốc tạo máu (HSCT)?",
+   "a": "Thường biểu hiện ~10 năm sau ghép HSCT thời kỳ nhũ nhi/trẻ nhỏ với TBI và hóa trị tích cực. Đặc trưng bởi phì đại mỡ ở má/cổ và teo mỡ ở mông kèm gan nhiễm mỡ và/hoặc đái tháo đường kháng insulin dù BMI bình thường hoặc thấp; nguy cơ xơ vữa động mạch sớm và tăng triglycerid máu."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, căn nguyên và tiên lượng teo mỡ hình bán nguyệt (SL)?",
+   "a": "Vết lõm ngang hình bán nguyệt rộng 2–4 cm, thường đối xứng hai bên mặt trước-bên đùi ở nữ trẻ/trung niên, da phủ bình thường không viêm. Liên quan vi chấn thương/áp lực cơ học lặp đi lặp lại (tựa đùi vào mép bàn làm việc, quần jean/đai nịt bó). Tiên lượng tốt, tự thoái lui sau khi loại bỏ vi chấn thương."
+  },
+  {
+   "q": "Teo mỡ khu trú do tiêm insulin: biến chứng đường huyết và xử trí?",
+   "a": "Mảng lõm tại vị trí tiêm sau 6–24 tháng, giảm rõ rệt (< 10%) từ khi dùng insulin người tinh chế cao; liên quan phản ứng miễn dịch và tế bào mast thoái hạt. ~25% có phì đại mỡ đi kèm. Hấp thu insulin thất thường gây đường huyết dao động; cần luân chuyển vị trí tiêm và tuyệt đối tránh tiêm lại vào vùng teo mỡ."
+  },
+  {
+   "q": "Teo mỡ khu trú do tiêm corticosteroid: mô học và hướng điều trị?",
+   "a": "Xảy ra sau vài tuần đến 3 tháng tại vị trí tiêm chế phẩm tác dụng kéo dài ít tan (nhất là triamcinolone acetonide > 5 mg/cm3), nữ gặp nhiều hơn nam. Mô học: tế bào mỡ thu nhỏ ngăn cách bởi chất kính hyaline, chất dạng hạt ưa kiềm (tinh thể thuốc), không viêm mạch. Có thể tự hồi phục sau 1–2 năm hoặc tiêm ngấm nước muối sinh lý đẳng trương hàng tuần."
+  },
+  {
+   "q": "Đặc điểm nhận biết và diễn tiến của loạn dưỡng mỡ ly tâm (CLD)?",
+   "a": "Chủ yếu gặp ở trẻ em gốc Á (Nhật Bản), ~90% khởi phát trước 4 tuổi, nữ/nam ~2:1. Mảng lõm đơn độc ở bẹn (80%) hoặc nách (20%) có viền đỏ viêm ngoại vi lan rộng theo hướng ly tâm trong 3–8 năm kèm sưng hạch bạch huyết vùng (65% trường hợp), thường tự dừng tiến triển khi bước vào tuổi dậy thì."
+  },
+  {
+   "q": "Phì đại mỡ khu trú do tiêm insulin và chẩn đoán phân biệt cần lưu ý?",
+   "a": "Biến chứng da phổ biến nhất của liệu pháp insulin (~30% ĐTĐ type 1) do tác dụng đồng hóa và sinh mỡ tại chỗ; khối mềm, giảm cảm giác nên bệnh nhân thích tiêm lặp lại vào đó, gây hấp thu insulin kém. Cần phân biệt với thoái hóa bột ở da khu trú do insulin (cảm giác chắc hơn khi sờ và không cải thiện khi đổi vị trí tiêm)."
+  },
+  {
+   "q": "Bệnh đa u mỡ đối xứng lành tính (BSL / bệnh Madelung): đặc điểm và thách thức điều trị?",
+   "a": "Chủ yếu ở nam 30–60 tuổi (nam:nữ tới 31:1), gắn với lạm dụng rượu bia, bệnh gan mạn, rối loạn lipid máu, bệnh thần kinh ngoại biên/tự chủ. Khối mỡ không đau, không vỏ bọc, xâm lấn cân cơ quanh cổ–vai (type I) hoặc phần thấp cơ thể (type II), có đặc điểm mô mỡ nâu (UCP-1+). Nguy cơ chèn ép đường thở, đột tử và tái phát rất cao sau phẫu thuật/hút mỡ."
+  },
+  {
+   "q": "Bệnh Dercum (Adiposis dolorosa) có đặc điểm lâm sàng và phân loại nào?",
+   "a": "Phổ biến ở nữ gấp 5–30 lần nam (35–50 tuổi), liên quan thừa cân/béo phì. Đau nóng rát/nhức nhối kéo dài ở mô mỡ vùng chi, thân, mông (nhất là mặt trong chi; chừa đầu và cổ). Bốn thể Hansson: I (lan tỏa toàn thể), II (nốt toàn thể), III (nốt khu trú), IV (cạnh khớp). Điều trị triệu chứng đa chuyên khoa."
+  },
+  {
+   "q": "Phân biệt u mỡ thâm nhiễm ở mặt (IL-F) và u mỡ não sọ da (ECCL) về di truyền và lâm sàng?",
+   "a": "IL-F thuộc phổ PROS do đột biến soma PIK3CA: quá phát một bên 2/3 dưới mặt (mỡ + xương, lưỡi to, mọc răng sớm), tâm thần vận động bình thường; thường trì hoãn phẫu thuật giảm thể tích tới đầu tuổi trưởng thành để tránh tổn thương dây VII. ECCL do đột biến kích hoạt FGFR1: naevus psiloliparus da đầu, u mỡ thái dương-trán, u mô lạc chỗ mắt, u mỡ nội sọ/tủy sống, co giật và khuyết tật trí tuệ."
+  },
+  {
+   "q": "Chẩn đoán phân biệt phù mỡ chi dưới (lipoedema), phù mỡ - phù mạch bạch huyết và hướng điều trị?",
+   "a": "Phù mỡ gần như chỉ gặp ở nữ, khởi phát quanh tuổi dậy thì: to đối xứng hai chân từ mông đến mắt cá, chừa bàn chân ('dấu hiệu vòng bít'), đau khi sờ, dễ bầm tím, Stemmer âm tính, không đáp ứng nâng chân hay lợi tiểu. Kéo dài gây tắc mạch bạch huyết nhỏ thành phù mỡ - phù mạch bạch huyết (Stemmer dương tính). Điều trị bằng liệu pháp giảm ứ trệ phức hợp và hút mỡ kỹ thuật làm căng phồng."
+  },
+  {
+   "q": "Phù mỡ da đầu và rụng tóc do phù mỡ có đặc điểm gì nổi bật?",
+   "a": "Hiếm gặp, ưu thế nữ (5:1) ở tuổi trưởng thành: da đầu vùng đỉnh–chẩm dày xốp mềm như bông gòn (ấn lõm sát sọ rồi bật lại), độ dày da đầu tăng gấp đôi (8,5–16 mm trên siêu âm/MRI). Có thể kèm rụng tóc có hoặc không có sẹo; không có phù mỡ chân đi kèm. Mô học thấy lớp mỡ dưới da mở rộng vào lớp bì, giãn mạch bạch huyết, không viêm; minoxidil bôi không hiệu quả."
+  },
+  {
+   "q": "Sinh lý bệnh, phân độ cellulite và tác động của béo phì lên làn da?",
+   "a": "Cellulite gặp ở 85–98% nữ sau dậy thì do vách ngăn bì mỏng, định hướng vuông góc làm mô mỡ thoát vị vào lớp bì lưới; chia độ I (lõm khi véo da), II (lõm khi đứng), III (lõm cả đứng và nằm). Béo phì làm tăng đổ mồ hôi nhưng tăng mất nước qua biểu bì (TEWL) gây khô da; tăng viêm da cọ sát, nhiễm Candida/erythrasma, phù mạch bạch huyết, vảy nến và cường androgen (giảm SHBG)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bé gái 11 tuổi mất mỡ dưới da lan tỏa khởi phát từ năm 7 tuổi (lúc sinh phân bố mỡ bình thường), kèm gan to, gai đen ở nách cổ và tăng triglycerid máu nặng. Trên phim chụp cộng hưởng từ (MRI), dấu hiệu nào giúp phân biệt loạn dưỡng mỡ toàn thể mắc phải (AGL) với loạn dưỡng mỡ toàn thể bẩm sinh (CGL)?",
+   "o": [
+    "Mỡ tủy xương được bảo tồn ở bệnh nhân AGL",
+    "Mất hoàn toàn mỡ tủy xương và mỡ hốc mắt ở AGL",
+    "Tăng tích tụ mỡ hoạt động chuyển hóa trong lồng ngực ở CGL",
+    "Phì đại mô mỡ dưới da vùng bàn tay và bàn chân ở CGL"
+   ],
+   "a": 0,
+   "e": "Ở bệnh nhân CGL, MRI cho thấy vắng mặt mỡ ở trong ổ bụng, lồng ngực và tủy xương ngay từ nhỏ; ngược lại, mỡ tủy xương (và thường cả mỡ sau nhãn cầu) được bảo tồn ở bệnh nhân AGL.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Các nghiên cứu MRI ở bệnh nhân CGL cho thấy sự vắng mặt của mỡ \"hoạt động chuyển hóa\" ở các vùng trong ổ bụng và trong lồng ngực, cũng như trong tủy xương, trong khi mỡ tủy xương được bảo tồn ở bệnh nhân AGL"
+  },
+  {
+   "q": "Một phụ nữ 31 tuổi có tiền sử mất mỡ đối xứng bắt đầu từ mặt và lan dần xuống cổ, vai, cánh tay từ năm 10 tuổi, nhưng vùng hông và hai chân vẫn tích tụ mỡ bình thường. Gần đây bệnh nhân xuất hiện tăng huyết áp và tiểu đạm do viêm cầu thận gian mạch mao mạch. Xét nghiệm bổ thể huyết thanh nào phù hợp nhất với chẩn đoán này?",
+   "o": [
+    "Giảm đồng thời C1q, C4 và yếu tố B huyết thanh",
+    "Nồng độ C3 huyết thanh thấp đơn độc do tiêu thụ quá mức",
+    "Tăng cao C3 kèm giảm chọn lọc C1q và yếu tố P",
+    "C3, C4 bình thường và âm tính với yếu tố viêm thận C3"
+   ],
+   "a": 1,
+   "e": "Trong loạn dưỡng mỡ một phần mắc phải (APL), 80–90% bệnh nhân có yếu tố viêm thận C3 ngăn thoái hóa C3 convertase, gây tiêu thụ quá mức C3 (> 80% giảm C3 huyết thanh) trong khi C1q, C4, yếu tố B và P bình thường.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Chất này ngăn chặn sự thoái hóa của enzym C3 convertase, dẫn đến sự tiêu thụ quá mức C3. Kết quả là, nồng độ C3 trong huyết thanh thấp ở hơn 80% bệnh nhân APL ... Nồng độ C1q, C4, C5 và C6 cùng các yếu tố B và P thường bình thường, gợi ý sự hoạt hóa chọn lọc của con đường bổ thể nhánh thay thế"
+  },
+  {
+   "q": "Nam 46 tuổi nhiễm HIV điều trị HAART nhiều năm có tình trạng teo mỡ vùng mặt và tứ chi kèm tích tụ nhiều mỡ nội tạng (VAT) gây béo bụng và gù trâu. Lựa chọn thuốc nào dưới đây là chất tương tự hormone giải phóng hormone tăng trưởng (GHRH) đã chứng minh giúp giảm có ý nghĩa mô mỡ nội tạng?",
+   "o": [
+    "Metreleptin tiêm dưới da",
+    "Pioglitazone đường uống",
+    "Tesamorelin tiêm dưới da",
+    "Pravastatin đường uống"
+   ],
+   "a": 2,
+   "e": "Tesamorelin là chất tương tự GHRH đã chứng minh giảm 15,2% VAT so với giả dược sau 6 tháng trong thử nghiệm lớn có đối chứng. Metreleptin dùng cho CGL/AGL; thiazolidinedione và pravastatin nghiên cứu cho teo mỡ với kết quả còn hạn chế.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Điều trị bằng tesamorelin, một chất tương tự hormone giải phóng hormone tăng trưởng (GHRH) mô phỏng chặt chẽ liều lượng và chức năng sinh lý của đối tác sinh lý của nó, đã cho thấy mức giảm 15,2% VAT so với mức tăng 5% VAT ở nhóm dùng giả dược"
+  },
+  {
+   "q": "Thiếu niên 15 tuổi có tiền sử bệnh bạch cầu được xạ trị toàn thân (TBI) và ghép tế bào gốc tạo máu (HSCT) từ thời kỳ nhũ nhi. Hiện tại chỉ số khối cơ thể (BMI) ở mức thấp, nhưng trẻ có phì đại mỡ vùng má và cổ, teo mỡ vùng mông kèm tăng men gan. Tiêu chuẩn chẩn đoán đề xuất của thể loạn dưỡng mỡ này còn đòi hỏi bệnh lý đồng mắc nào sau đây?",
+   "o": [
+    "Viêm cầu thận gian mạch mao mạch và giảm C3 huyết thanh",
+    "Tổn thương tiêu xương đa ổ và bệnh cơ tim phì đại nặng",
+    "Hội chứng suy mòn tiến triển kèm giảm khối nạc cơ thể",
+    "Bệnh gan nhiễm mỡ và/hoặc đái tháo đường"
+   ],
+   "a": 3,
+   "e": "Tiêu chuẩn chẩn đoán đề xuất cho loạn dưỡng mỡ liên quan TBI và HSCT gồm phân bố mỡ bất thường (phì đại mỡ má/cổ và teo mỡ mông) kèm bệnh gan nhiễm mỡ và/hoặc đái tháo đường, trong khi BMI bình thường hoặc thấp.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Các tiêu chuẩn chẩn đoán đề xuất bao gồm sự hiện diện của phân bố mỡ bất thường thiên về phì đại mỡ ở má và/hoặc cổ và teo mỡ ở mông, cùng với sự hiện diện của bệnh gan nhiễm mỡ và/hoặc đái tháo đường."
+  },
+  {
+   "q": "Nữ nhân viên văn phòng 32 tuổi đến khám vì xuất hiện các vết lõm ngang hình bán nguyệt rộng khoảng 3 cm, đối xứng ở mặt trước-bên hai đùi, bề mặt da hoàn toàn bình thường và không có triệu chứng viêm. Chiều cao vết lõm từ sàn trùng với mép bàn làm việc nơi cô thường tựa đùi. Hướng xử trí ưu tiên và tiên lượng của tình trạng này là gì?",
+   "o": [
+    "Loại bỏ áp lực cơ học lặp đi lặp lại; tổn thương thường tự thoái triển",
+    "Tiêm ngấm dung dịch nước muối sinh lý hàng tuần trong 4–8 tuần",
+    "Sinh thiết cắt trọn tổn thương để loại trừ bệnh lý viêm mạch mô mỡ",
+    "Cấy ghép mô mỡ tự thân sớm vì tình trạng teo mỡ luôn tồn tại vĩnh viễn"
+   ],
+   "a": 0,
+   "e": "Teo mỡ hình bán nguyệt (SL) liên quan vi chấn thương/tì đè cơ học lặp đi lặp lại; tiên lượng rất tốt và thường tự thoái triển sau vài tháng đến vài năm khi loại bỏ tác nhân tì đè. Tiêm nước muối sinh lý áp dụng cho teo mỡ do corticosteroid.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Tuy nhiên, các tổn thương thường tự thoái triển tự phát sau khi loại bỏ vi chấn thương trong khoảng thời gian từ vài tháng đến kéo dài tới 8 năm"
+  },
+  {
+   "q": "Bé gái 13 tuổi mắc đái tháo đường type 1, tiêm insulin được 14 tháng, xuất hiện hai mảng lõm dưới da vùng hông tại các vị trí tiêm lặp lại kèm đường huyết gần đây dao động thất thường. Khuyến cáo quản lý thiết yếu nhất đối với việc tiêm insulin trên bệnh nhân này là:",
+   "o": [
+    "Tăng liều insulin tác dụng chậm tại chính vùng da lõm để bù trừ",
+    "Tuyệt đối tránh tiêm vào vùng teo mỡ và luân chuyển đều vị trí tiêm",
+    "Chuyển từ insulin người sang chế phẩm insulin nguồn gốc bò hoặc lợn",
+    "Tiêm phối hợp triamcinolone nồng độ cao vào trung tâm mảng lõm"
+   ],
+   "a": 1,
+   "e": "Sự hấp thu insulin từ mô teo mỡ diễn ra thất thường làm kiểm soát đường huyết kém; do đó cần tuyệt đối tránh tiếp tục tiêm vào vị trí teo mỡ và giải thích kỹ việc luân chuyển vị trí tiêm.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Tầm quan trọng của việc luân chuyển vị trí tiêm này cần phải được giải thích cặn kẽ cho tất cả bệnh nhân cần điều trị bằng insulin. Một khi tình trạng teo mỡ đã phát triển, cần tuyệt đối tránh tiếp tục tiêm vào vị trí teo mỡ đó do sự hấp thu insulin không ổn định."
+  },
+  {
+   "q": "Nữ 29 tuổi có một mảng lõm hình tròn không đau, không ban đỏ trên vùng hông phải xuất hiện 2 tháng sau mũi tiêm bắp corticosteroid tác dụng kéo dài (depot). Bệnh nhân muốn điều trị thúc đẩy phục hồi đường nét da thay vì chờ tự thoái lui sau 1–2 năm. Can thiệp nào được báo cáo mang lại hiệu quả nhờ giúp tái hòa tan và tái phân bố tinh thể thuốc?",
+   "o": [
+    "Bôi tại chỗ kem natri cromoglycate 4% ngày hai lần",
+    "Chiếu tia cực tím A phối hợp psoralen (PUVA) tại vùng da lõm",
+    "Tiêm ngấm dung dịch nước muối sinh lý đẳng trương hàng tuần",
+    "Tiêm acid deoxycholic vào viền xung quanh mảng lõm"
+   ],
+   "a": 2,
+   "e": "Tiêm ngấm nước muối sinh lý đẳng trương (5–20 cm3 hàng tuần trong 4–8 tuần) giúp phục hồi đường nét da nhờ tái hòa tan hỗn dịch và tái phân bố lại các tinh thể corticosteroid kém tan.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Trong một loạt ca bệnh nhỏ, bốn bệnh nhân đã được điều trị thành công bằng cách tiêm ngấm dung dịch nước muối sinh lý đẳng trương (normal saline) vào vùng mô bị ảnh hưởng. Cả bốn bệnh nhân đều cho thấy sự thoái lui hoàn toàn của tình trạng teo mỡ và phục hồi lại đường nét bề mặt da bình thường sau 4–8 mũi tiêm hàng tuần. ... Các tác giả suy đoán rằng hiệu quả điều trị này có thể là nhờ sự tái hòa tan hỗn dịch và tái phân bố lại các tinh thể corticosteroid kém tan nhờ dung dịch nước muối sinh lý"
+  },
+  {
+   "q": "Bé gái 3 tuổi gốc Nhật Bản xuất hiện mảng lõm đơn độc ở vùng bẹn phải với bờ viền ngoại vi hơi đỏ, lan rộng chậm ra xung quanh và kèm sưng hạch bẹn cùng bên. Trẻ khỏe mạnh, không sốt và xét nghiệm máu thường quy bình thường. Diễn tiến tự nhiên điển hình của bệnh lý này là gì?",
+   "o": [
+    "Nhanh chóng tiến triển thành mất mỡ toàn thân kèm gan nhiễm mỡ nặng",
+    "Gây viêm cầu thận tăng sinh màng và giảm bổ thể C3 sau 5–10 năm",
+    "Thường xuyên loét sâu và thoái hóa ác tính thành sarcom mỡ ở tuổi thiếu niên",
+    "Mở rộng chậm theo hướng ly tâm 3–8 năm rồi dừng lại khi đến tuổi dậy thì"
+   ],
+   "a": 3,
+   "e": "Loạn dưỡng mỡ ly tâm (CLD) chủ yếu gặp ở trẻ em gốc Á, khởi phát vùng bẹn/nách, lan ly tâm chậm trong 3–8 năm và thường tự dừng khi bước vào tuổi dậy thì kèm thoái lui viêm ngoại vi và hạch vùng.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Vùng teo mỡ mở rộng chậm theo hướng ly tâm trong khoảng từ 3 đến 8 năm, thường dừng lại khi bắt đầu bước vào tuổi dậy thì."
+  },
+  {
+   "q": "Nam 28 tuổi đái tháo đường type 1 đến khám vì các khối sưng dưới da vùng bụng quanh rốn tại nơi tiêm insulin lâu năm. Khối tổn thương sờ có cảm giác khá chắc và hầu như không thu nhỏ dù bệnh nhân đã ngừng tiêm vào vùng này suốt nhiều tháng. Chẩn đoán phân biệt nào cần được đặt ra hàng đầu ngoài phì đại mỡ do insulin?",
+   "o": [
+    "Thoái hóa bột ở da khu trú tại vị trí tiêm insulin",
+    "Bệnh đa u mỡ đối xứng lành tính (BSL) type II",
+    "Bệnh Dercum thể nốt khu trú vùng quanh rốn",
+    "U mỡ dưới da đơn phát hoặc u mỡ mạch (angiolipoma)"
+   ],
+   "a": 0,
+   "e": "Bản thân insulin có thể tạo sợi tơ amyloid gây thoái hóa bột ở da khu trú tại vị trí tiêm; tổn thương thường sờ chắc hơn phì đại mỡ do insulin và khó cải thiện sau khi thay đổi vị trí tiêm.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Vùng da bị tổn thương thoái hóa bột cho cảm giác chắc hơn khi sờ nắn so với vùng da phủ trên khối phì đại mỡ do insulin và thường khó có thể cải thiện sau khi thay đổi vị trí tiêm insulin"
+  },
+  {
+   "q": "Nam 54 tuổi nghiện rượu mạn tính có các khối mỡ lớn, mềm, không đau phát triển đối xứng quanh cổ, vai và hố thượng đòn trong nhiều năm, gần đây gây khó thở khi nằm ngửa. Nhận định nào sau đây ĐÚNG về đặc điểm tổn thương và phẫu thuật điều trị bệnh lý này?",
+   "o": [
+    "Khối mỡ có vỏ bao rõ và tỷ lệ tái phát dưới 5% sau hút mỡ đơn thuần",
+    "Khối mỡ không có vỏ bọc, dễ xâm lấn cấu trúc sâu và hay tái phát sau hút mỡ",
+    "Khối mỡ thoái triển nhanh khi điều trị bằng salbutamol đường uống",
+    "Đây là thể bệnh đặc trưng bởi mất hoàn toàn biểu hiện protein tách cặp UCP-1"
+   ],
+   "a": 1,
+   "e": "Trong bệnh đa u mỡ đối xứng lành tính (BSL), ổ lắng đọng mỡ không có vỏ bọc, thâm nhiễm lan tỏa vào cơ và mạch máu; tỷ lệ tái phát sau phẫu thuật rất cao (hút mỡ đơn thuần lên tới 95%). Salbutamol kém hiệu quả và mô mỡ BSL có tăng biểu hiện mRNA UCP-1.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "do các ổ lắng đọng mỡ không có vỏ bọc và thâm nhiễm lan tỏa vào các cơ và mạch máu mà không có ranh giới bóc tách rõ ràng ... Hút mỡ đơn thuần có tỷ lệ tái phát 95% trong cùng nghiên cứu đó."
+  },
+  {
+   "q": "Đặc điểm lâm sàng cốt lõi nào giúp phân biệt bệnh Dercum (Adiposis dolorosa) với bệnh đa u mỡ đối xứng lành tính (BSL / Madelung)?",
+   "o": [
+    "Bệnh Dercum chủ yếu gặp ở nam giới nghiện rượu và tập trung ở vùng cổ",
+    "Bệnh Dercum không bao giờ kèm thừa cân hoặc béo phì toàn thân",
+    "Mô mỡ trong bệnh Dercum gây đau rõ rệt và không ảnh hưởng vùng đầu cổ",
+    "Bệnh Dercum có mô bệnh học đặc trưng bởi viêm mạch hoại tử kèm tế bào bọt"
+   ],
+   "a": 2,
+   "e": "Trái ngược hoàn toàn với BSL (khối mỡ không đau, hay ở cổ–vai, chủ yếu nam giới), bệnh Dercum ưu thế ở nữ thừa cân/béo phì với mô mỡ đau nóng rát/nhức nhối ở chi, thân, mông và chừa vùng đầu cổ.",
+   "kp": 10,
+   "lvl": "hieu",
+   "ev": "Trái ngược hoàn toàn với bệnh Dercum, các khối phát triển mỡ trong BSL không đau và không nhạy cảm khi sờ nắn. ... Bệnh Dercum là một bệnh hiếm gặp đặc trưng bởi tình trạng thừa cân hoặc béo phì toàn thân và đau rõ rệt ở mô mỡ ... Vùng đầu và cổ không bị ảnh hưởng"
+  },
+  {
+   "q": "Hai bệnh lý quá phát mô mỡ hiếm gặp vùng sọ mặt là u mỡ thâm nhiễm ở mặt (IL-F) và bệnh u mỡ não sọ da (ECCL) liên quan đến đột biến gen nào tương ứng?",
+   "o": [
+    "Đột biến LMNB2 (IL-F) và đột biến gen Pit-1 (ECCL)",
+    "Đột biến PLIN1 (IL-F) và đột biến A8344 DNA ty thể (ECCL)",
+    "Đột biến soma FGFR1 (IL-F) và đột biến PIK3CA (ECCL)",
+    "Đột biến soma PIK3CA (IL-F) và đột biến kích hoạt FGFR1 (ECCL)"
+   ],
+   "a": 3,
+   "e": "U mỡ thâm nhiễm ở mặt (IL-F) thuộc phổ quá phát liên quan PIK3CA (PROS) do đột biến soma PIK3CA, còn ECCL gây ra bởi các đột biến kích hoạt gen FGFR1.",
+   "kp": 11,
+   "lvl": "nho",
+   "ev": "IL-F được gây ra bởi đột biến soma (somatic mutation) trong gen PIK3CA ... ECCL được gây ra bởi các đột biến kích hoạt trong gen FGFR1"
+  },
+  {
+   "q": "Phụ nữ 30 tuổi có hai chân to đối xứng từ mông xuống đến ngay trên mắt cá, đau nhức khi sờ, dễ bầm tím nhưng hai bàn chân hoàn toàn bình thường với dấu hiệu Stemmer âm tính và hầu như không có phù lõm. Dấu hiệu lâm sàng đặc trưng ở cổ chân và hướng điều trị phù hợp nhất là gì?",
+   "o": [
+    "Dấu hiệu vòng bít ở cổ chân; điều trị bằng giảm ứ trệ phức hợp và hút mỡ tumescent",
+    "Dấu hiệu phù ấn lõm sâu ở cổ chân; điều trị ưu tiên bằng lợi tiểu quai và kê cao chân",
+    "Dấu hiệu vòng bít ở cổ chân; điều trị đáp ứng tốt nhất với thuốc lợi tiểu thiazide",
+    "Dấu hiệu mất rãnh trước xương chày; chỉ cần ăn kiêng giảm cân tích cực là đủ hồi phục"
+   ],
+   "a": 0,
+   "e": "Phù mỡ (lipoedema) tạo ranh giới sắc nét ngay trên mắt cá chân chừa lại bàn chân gọi là 'dấu hiệu vòng bít' (cuff sign). Thuốc lợi tiểu và nâng cao chân không hiệu quả; điều trị gồm liệu pháp giảm ứ trệ phức hợp (dẫn lưu bạch huyết + băng ép) và hút mỡ tumescent.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Sự lắng đọng mỡ của phù mỡ bắt đầu đột ngột ngay phía trên các mắt cá chân, tạo ra một ranh giới sắc nét giữa mô bình thường và mô bất thường ở cổ chân, được gọi là \"dấu hiệu vòng bít\" (cuff sign). ... Thuốc lợi tiểu và nâng cao chân không giúp ích cho các bệnh nhân mắc phù mỡ ... Liệu pháp giảm ứ trệ thể chất phức hợp (complex physical decongestion therapy), kết hợp giữa dẫn lưu bạch huyết bằng tay và liệu pháp băng ép, được chấp nhận rộng rãi như một tiếp cận điều trị bảo tồn ... Hút mỡ bằng kỹ thuật làm căng phồng (tumescent liposuction) đã trở thành một phần không thể thiếu trong việc quản lý phù mỡ."
+  },
+  {
+   "q": "Phụ nữ 44 tuổi đến khám vì rụng tóc vùng đỉnh kéo dài; thăm khám ghi nhận da đầu vùng đỉnh dày xốp mềm như bông gòn, ấn lõm sát xương sọ rồi bật lại ngay, chụp MRI đo độ dày da đầu 12 mm. Nhận định nào sau đây ĐÚNG về bệnh lý này?",
+   "o": [
+    "Hầu hết các bệnh nhân đều có phù mỡ đối xứng hai cẳng chân kèm theo",
+    "Chưa ghi nhận đồng mắc phù mỡ ở chân và minoxidil bôi không giúp mọc tóc",
+    "Mô bệnh học đặc trưng bởi tăng sinh dày đặc bó sợi collagen và nang tóc xếp sát",
+    "Điều trị bằng dung dịch minoxidil 5% bôi tại chỗ giúp tóc mọc lại hoàn toàn"
+   ],
+   "a": 1,
+   "e": "Phù mỡ da đầu và rụng tóc do phù mỡ chưa từng được báo cáo đi kèm phù mỡ ở chân; minoxidil bôi tại chỗ không tỏ ra hữu ích trong việc kích thích mọc lại tóc. Dày đặc bó collagen gặp trong da đầu nếp gấp (cutis verticis gyrata).",
+   "kp": 13,
+   "lvl": "hieu",
+   "ev": "không có bệnh nhân phù mỡ da đầu và rụng tóc do phù mỡ nào được báo cáo cho đến nay có phù mỡ đồng thời ở chân. ... Dung dịch minoxidil bôi tại chỗ không tỏ ra hữu ích trong việc kích thích mọc lại tóc"
+  },
+  {
+   "q": "Cơ chế cấu trúc mô liên kết dưới da nào giải thích vì sao hiện tượng sần vỏ cam (cellulite) xuất hiện ở 85–98% phụ nữ sau dậy thì nhưng hiếm gặp ở nam giới?",
+   "o": [
+    "Phụ nữ có vách ngăn bì dày đan chéo giúp giữ chặt tiểu thùy mỡ sâu",
+    "Nam giới có ranh giới bì–dưới da gián đoạn và nhiều vách ngăn vuông góc",
+    "Phụ nữ có nhiều vách ngăn bì mỏng định hướng vuông góc dễ thoát vị mỡ",
+    "Tế bào mỡ vùng mông–đùi ở nữ tăng phân giải lipid mạnh hơn mô mỡ bụng"
+   ],
+   "a": 2,
+   "e": "Có sự dị hình giới tính về kiến trúc dưới da: phụ nữ có tỷ lệ cao các vách ngăn bì mỏng và định hướng vuông góc, tạo điều kiện cho mô mỡ thoát vị vào lớp bì lưới; tế bào mỡ vùng mông–đùi ở nữ cũng ổn định hơn và kháng phân giải lipid.",
+   "kp": 14,
+   "lvl": "hieu",
+   "ev": "Phụ nữ bị cellulite có tỷ lệ phần trăm cao hơn các vách ngăn bì mỏng hơn và định hướng vuông góc: điều này dường như tạo điều kiện thuận lợi cho sự thoát vị của mô mỡ chui vào lớp bì lưới"
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c098_02",
+   "img": "c098_02",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng ghi nhận mất mỡ mặt rõ rệt dẫn đến diện mạo già trước tuổi, nổi rõ tĩnh mạch cánh tay, mất mỡ nửa trên cơ thể nhưng bảo tồn mỡ dưới da ở nửa dưới cơ thể, kèm suy thận hoặc tăng huyết áp ác tính thứ phát sau viêm cầu thận. Chẩn đoán nào phù hợp nhất?",
+   "o": [
+    "Loạn dưỡng mỡ một phần mắc phải (APL)",
+    "Loạn dưỡng mỡ toàn thể mắc phải (AGL)",
+    "Bệnh đa u mỡ đối xứng lành tính (BSL)",
+    "Hội chứng suy mòn tiến triển do AIDS"
+   ],
+   "a": 0,
+   "e": "Mất mỡ nửa trên cơ thể từ mặt xuống ngực–cánh tay kèm bảo tồn mỡ nửa dưới cơ thể và biến chứng viêm cầu thận là hình ảnh kinh điển của loạn dưỡng mỡ một phần mắc phải (APL / Barraquer–Simons).",
+   "cap": "Hình 98-2: Loạn dưỡng mỡ một phần mắc phải (APL): (a–c) Mất mỡ mặt rõ rệt dẫn đến diện mạo già trước tuổi và (d) sự nổi rõ của các tĩnh mạch cánh tay, cơ ức đòn chũm và mô vú do mất mỡ dưới da ở một người đàn ông 31 tuổi mắc APL và suy thận; (e) lưu ý sự bảo tồn mỡ dưới da ở nửa dưới cơ thể tương phản với sự mất mỡ dưới da ấn tượng ở nửa trên cơ thể ở một người đàn ông 50 tuổi có APL kéo dài không được nhận biết cho đến khi ông biểu hiện tăng huyết áp ác tính thứ phát sau viêm cầu thận liên quan APL.",
+   "ev": "Hình 98-2: Loạn dưỡng mỡ một phần mắc phải (APL): (a–c) Mất mỡ mặt rõ rệt dẫn đến diện mạo già trước tuổi và (d) sự nổi rõ của các tĩnh mạch cánh tay, cơ ức đòn chũm và mô vú do mất mỡ dưới da ở một người đàn ông 31 tuổi mắc APL và suy thận; (e) lưu ý sự bảo tồn mỡ dưới da ở nửa dưới cơ thể tương phản với sự mất mỡ dưới da ấn tượng ở nửa trên cơ thể ở một người đàn ông 50 tuổi có APL kéo dài không được nhận biết cho đến khi ông biểu hiện tăng huyết áp ác tính thứ phát sau viêm cầu thận liên quan APL."
+  },
+  {
+   "id": "c098_06",
+   "img": "c098_06",
+   "kind": "giaiphaubenh",
+   "q": "Các lát cắt mô bệnh học (20× và 200×) cho thấy sự giảm kích thước tế bào mỡ ở các mức độ khác nhau mà không có hiện tượng viêm kèm theo. Hình ảnh giải phẫu bệnh này tương ứng với tình trạng nào?",
+   "o": [
+    "Phì đại mỡ khu trú do tiêm insulin",
+    "Teo mỡ khu trú thứ phát sau tiêm corticosteroid",
+    "Loạn dưỡng mỡ ly tâm giai đoạn viền đỏ tiến triển",
+    "U mỡ thâm nhiễm bẩm sinh ở vùng mặt"
+   ],
+   "a": 1,
+   "e": "Mô bệnh học teo mỡ khu trú sau tiêm corticosteroid cho thấy thoái triển các tiểu thùy mỡ với tế bào mỡ giảm kích thước các mức độ khác nhau mà không có phản ứng viêm nổi bật.",
+   "cap": "Hình 98-6 Mô bệnh học của teo mỡ khu trú thứ phát sau tiêm corticosteroid. Các lát cắt mô bệnh học cho thấy sự giảm kích thước tế bào mỡ ở các mức độ khác nhau mà không có hiện tượng viêm kèm theo. (a) 20 × (b) 200 ×. Được sự cho phép của Catherine Chung, MD, Đại học Tiểu bang Ohio, Hoa Kỳ.",
+   "ev": "Hình 98-6 Mô bệnh học của teo mỡ khu trú thứ phát sau tiêm corticosteroid. Các lát cắt mô bệnh học cho thấy sự giảm kích thước tế bào mỡ ở các mức độ khác nhau mà không có hiện tượng viêm kèm theo. (a) 20 × (b) 200 ×. Được sự cho phép của Catherine Chung, MD, Đại học Tiểu bang Ohio, Hoa Kỳ."
+  },
+  {
+   "id": "c098_08",
+   "img": "c098_08",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng cho thấy các khối lắng đọng mỡ không đau phân bố xung quanh cổ ở một bệnh nhân. Tổn thương này điển hình cho bệnh lý nào?",
+   "o": [
+    "Bệnh Dercum (Adiposis dolorosa)",
+    "Loạn dưỡng mỡ liên quan HIV với tích tụ mỡ vùng gáy",
+    "Bệnh đa u mỡ đối xứng lành tính",
+    "Bệnh đa u mỡ có tính gia đình"
+   ],
+   "a": 2,
+   "e": "Các khối lắng đọng mỡ đối xứng, không đau quanh cổ là biểu hiện kinh điển của bệnh đa u mỡ đối xứng lành tính (BSL / bệnh Madelung).",
+   "cap": "Hình 98-8 Các khối lắng đọng mỡ không đau xung quanh cổ ở một bệnh nhân mắc bệnh đa u mỡ đối xứng lành tính. Được sự cho phép của Giáo sư L. Requena, Universidad Autónoma de Madrid, Tây Ban Nha.",
+   "ev": "Hình 98-8 Các khối lắng đọng mỡ không đau xung quanh cổ ở một bệnh nhân mắc bệnh đa u mỡ đối xứng lành tính. Được sự cho phép của Giáo sư L. Requena, Universidad Autónoma de Madrid, Tây Ban Nha."
+  },
+  {
+   "id": "c098_10",
+   "img": "c098_10",
+   "kind": "lamsang",
+   "q": "Hình ảnh ghi nhận khối mỡ dưới da một bên trên vùng thái dương phải ở một trẻ sơ sinh. Tổn thương bẩm sinh một bên vùng thái dương này đặc trưng cho hội chứng nào?",
+   "o": [
+    "Bệnh u mỡ thâm nhiễm ở mặt (IL-F)",
+    "Hội chứng Proteus",
+    "Hội chứng mắt – não – da (oculocerebrocutaneous syndrome)",
+    "Bệnh u mỡ não sọ da (ECCL)"
+   ],
+   "a": 3,
+   "e": "Khối mỡ dưới da một bên trên vùng thái dương/trán–thái dương ở trẻ sơ sinh là đặc điểm ngoài da điển hình của bệnh u mỡ não sọ da (ECCL).",
+   "cap": "Hình 98-10 Khối mỡ dưới da một bên trên thái dương phải ở một trẻ sơ sinh mắc bệnh u mỡ não sọ da. Được sự cho phép của Megan Craddock, MD, Texas Children’s Hospital, Hoa Kỳ.",
+   "ev": "Hình 98-10 Khối mỡ dưới da một bên trên thái dương phải ở một trẻ sơ sinh mắc bệnh u mỡ não sọ da. Được sự cho phép của Megan Craddock, MD, Texas Children’s Hospital, Hoa Kỳ."
+  },
+  {
+   "id": "c098_11",
+   "img": "c098_11",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng ghi nhận tình trạng dày xốp mềm (boggy thickening) của da đầu trên vùng đỉnh. Đặc điểm này được quan sát thấy trong thực thể nào sau đây?",
+   "o": [
+    "Phù mỡ da đầu (lipoedematous scalp)",
+    "Da đầu nếp gấp (cutis verticis gyrata)",
+    "Bớt mỡ nông ở da đầu (naevus lipomatosus superficialis)",
+    "Bệnh u mỡ não sọ da (ECCL)"
+   ],
+   "a": 0,
+   "e": "Dày xốp mềm (boggy thickening) của da đầu trên vùng đỉnh là biểu hiện lâm sàng đặc trưng của phù mỡ da đầu.",
+   "cap": "Hình 98-11 Dày xốp mềm (boggy thickening) của da đầu trên vùng đỉnh da đầu được quan sát thấy trong phù mỡ da đầu. Được sự cho phép của Soo Jung Kim, MD, Baylor College of Medicine, Hoa Kỳ.",
+   "ev": "Hình 98-11 Dày xốp mềm (boggy thickening) của da đầu trên vùng đỉnh da đầu được quan sát thấy trong phù mỡ da đầu. Được sự cho phép của Soo Jung Kim, MD, Baylor College of Medicine, Hoa Kỳ."
+  }
+ ]
+}

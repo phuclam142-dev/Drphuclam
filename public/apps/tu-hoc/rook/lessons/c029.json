@@ -1,0 +1,401 @@
+{
+ "ch": 29,
+ "section": 3,
+ "title_vi": "Giang mai và giang mai bẩm sinh",
+ "title_en": "Syphilis and Congenital Syphilis",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Nắm vững đặc điểm vi sinh, sinh lý bệnh và giải phẫu bệnh của Treponema pallidum qua các giai đoạn bệnh",
+  "Nhận diện biểu hiện lâm sàng và chẩn đoán phân biệt giang mai thời kỳ I, II, kín và thời kỳ III",
+  "Chỉ định và phiên giải xét nghiệm nền đen, PCR, huyết thanh học, dương tính giả sinh học và dịch não tủy",
+  "Chọn đúng phác đồ điều trị giang mai (người lớn, thai kỳ, HIV), xử trí phản ứng Jarisch–Herxheimer và truy vết bạn tình",
+  "Chẩn đoán, đánh giá, điều trị và theo dõi giang mai bẩm sinh sớm, muộn cùng các di chứng đặc trưng"
+ ],
+ "read": [
+  {
+   "t": "Tổng quan toàn cầu về STI, định nghĩa và dịch tễ học bệnh giang mai (Epidemiology)"
+  },
+  {
+   "t": "Vi sinh vật gây bệnh, sinh lý bệnh và giải phẫu bệnh (Causative organisms & Pathology)"
+  },
+  {
+   "t": "Diễn tiến tự nhiên và biểu hiện giang mai thời kỳ I, II (Natural history, Primary & Secondary)"
+  },
+  {
+   "t": "Giang mai kín và giang mai thời kỳ III: da niêm mạc, tim mạch, thần kinh, mắt, tai (Latent & Tertiary)"
+  },
+  {
+   "t": "Chẩn đoán phân biệt các giai đoạn và đồng nhiễm HIV (Differential diagnosis & HIV)"
+  },
+  {
+   "t": "Thăm dò cận lâm sàng: nền đen, PCR, huyết thanh học, BFP và dịch não tủy (Investigations)"
+  },
+  {
+   "t": "Điều trị người lớn, thai kỳ, đồng nhiễm HIV, phản ứng thuốc và theo dõi/bạn tình (Management)"
+  },
+  {
+   "t": "Giang mai bẩm sinh sớm, muộn và các di chứng (Early, late congenital syphilis & Stigmata)"
+  },
+  {
+   "t": "Đánh giá trẻ sơ sinh, phác đồ điều trị và theo dõi giang mai bẩm sinh (Neonatal evaluation & Follow-up)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Đặc điểm vi sinh và hình thái của Treponema pallidum?",
+   "a": "Xoắn khuẩn vi hiếu khí, không nuôi cấy được trên môi trường hóa sinh nhân tạo, thời gian nhân đôi 30–36 giờ, tối ưu 33–35 °C. Dài 6–15 μm, có 8–20 vòng xoắn sít đều; trên kính hiển vi nền đen quay quanh trục dọc và gập góc nhọn/tù đặc trưng (phân biệt với Borrelia refringens và B. balanitidis dày hơn, ít vòng xoắn không đều, di động kiểu rắn/lươn)."
+  },
+  {
+   "q": "Thay đổi giải phẫu bệnh cơ bản trong bệnh giang mai?",
+   "a": "Giai đoạn sớm và muộn đều có thâm nhiễm tế bào lympho và tương bào quanh mạch kèm tăng sinh nội mạc (viêm nội mạc động mạch tắc nghẽn). Thời kỳ II thường có tăng sản dạng vảy nến thượng bì và nhiều xoắn khuẩn trong thượng bì. Thời kỳ III có gôm với mô hạt, hoại tử trung tâm, ít xoắn khuẩn; giang mai tim mạch/mạch máu não có viêm động mạch Heubner ở mạch nuôi mạch."
+  },
+  {
+   "q": "Diễn tiến tự nhiên và đặc điểm giang mai thời kỳ I?",
+   "a": "Ủ bệnh 9–90 ngày (tỷ lệ nghịch liều nhiễm); săng thường xuất hiện sau 3 tuần, tự lành sau 3–8 tuần. Điển hình là vết loét tròn đều, đáy sạch, cứng như cúc áo, ≤ 1 cm, không đau (trừ khi bội nhiễm), viền đỏ 1–2 mm chứa nhiều xoắn khuẩn nhất; kèm hạch bẹn chắc, rời rạc, không đau. Khoảng 50% không điển hình; có thể gặp săng ngoài sinh dục ở hậu môn, miệng, môi, amidan, ngón tay."
+  },
+  {
+   "q": "Đặc điểm lâm sàng điển hình của giang mai thời kỳ II?",
+   "a": "Xuất hiện khoảng 8 tuần sau nhiễm; huyết thanh học luôn dương tính ở người miễn dịch bình thường. Phát ban không ngứa, màu đỏ đồng, phân bố đối xứng: đào ban đi theo nếp căng da, có thể để lại bạch biến giang mai ở cổ ('chuỗi hạt thần Vệ nữ'); sẩn vảy ở lòng bàn tay/chân; sẩn ướt (condylomata lata) rất lây ở vùng ẩm; mảng niêm mạc/loét vết ốc sên bò; rụng tóc kiểu mối gặm; hạch toàn thân (50%)."
+  },
+  {
+   "q": "Tiêu chuẩn giang mai kín và đặc điểm giang mai thời kỳ III da niêm mạc?",
+   "a": "Giang mai kín không có triệu chứng lâm sàng, huyết thanh dương tính xác nhận trên mẫu thứ hai, dịch não tủy bình thường và X-quang ngực bình thường (tiềm ẩn sớm ≤ 2 năm còn có thể lây dọc). Thời kỳ III (sau 3–20 năm) gồm giang mai dạng nốt cung vòng lành trung tâm để sẹo 'giấy cuốn thuốc lá' và gôm xuất phát từ mô dưới da hoại tử loét bờ đứng đục lỗ, lành sẹo 'giấy lụa'; viêm lưỡi mô kẽ/bạch sản là tiền ung thư."
+  },
+  {
+   "q": "Biểu hiện giang mai tim mạch, thần kinh, mắt, tai và ảnh hưởng của HIV?",
+   "a": "Tim mạch (10–30 năm): viêm động mạch chủ lên, vôi hóa đường thẳng thành động mạch chủ, giãn/hở van động mạch chủ, phình mạch. Thần kinh: không triệu chứng (1/3), màng não (thời kỳ II), mạch máu–màng não (4–7 năm), liệt toàn thể (10–20 năm), tabes lưng (15–25 năm: đau chớp giật, thất điều, khớp Charcot). Giang mai mắt điều trị theo phác đồ giang mai thần kinh. Nhiễm HIV làm tăng giang mai ác tính và tổn thương thần kinh/mắt."
+  },
+  {
+   "q": "Chẩn đoán phân biệt chính theo từng giai đoạn giang mai?",
+   "a": "Thời kỳ I: herpes sinh dục, hạ cam mềm, hột xoài (hạch viêm dính bết vào da và hóa mủ phập phều), ghẻ, ung thư biểu mô tế bào vảy; săng miệng phân biệt loét aphthơ đau có quầng đỏ và tăng bạch cầu đơn nhân. Thời kỳ II: phát ban thuốc (ngứa, không hạch), vảy phấn hồng (mảng báo hiệu, viền vảy), vảy nến, sùi mào gà. Thời kỳ III: lupus thông thường (lan chậm hơn nhiều), loét tĩnh mạch, bệnh Bazin, mycosis fungoides."
+  },
+  {
+   "q": "Giá trị của kính hiển vi nền đen và xét nghiệm PCR?",
+   "a": "Kính hiển vi nền đen giúp chẩn đoán giang mai thời kỳ I trước khi có kháng thể và xác nhận nhanh thời kỳ II; nếu tổn thương sinh dục/miệng nghi ngờ cao mà soi âm tính, cần chọc hút hạch bạch huyết (bất kỳ xoắn khuẩn nào thấy tại hạch đều là T. pallidum). Kháng thể huỳnh quang trực tiếp hoặc nhuộm bạc Warthin–Starry hỗ trợ khi không có nền đen. PCR gen 47 kDa có giá trị lớn trong giang mai thần kinh và giang mai bẩm sinh."
+  },
+  {
+   "q": "Phân biệt xét nghiệm huyết thanh học và dương tính giả sinh học (BFP)?",
+   "a": "Không đặc hiệu xoắn khuẩn (VDRL, RPR) định lượng kháng thể lipid, dương sau 1–4 tuần có săng, dùng theo dõi đáp ứng điều trị; có thể âm tính giả vùng tiền đới (2%) do dư kháng thể. Đặc hiệu xoắn khuẩn (FTA-ABS, TPHA, TPPA, EIA/CIA) định tính, thường dương suốt đời. Lưu đồ đảo ngược sàng lọc bằng EIA/CIA rồi định lượng VDRL/RPR. BFP cấp (< 6 tháng) gặp trong nhiễm trùng, thai kỳ; BFP mạn (≥ 6 tháng) gợi ý bệnh tự miễn (lupus) hoặc rối loạn gammaglobulin máu."
+  },
+  {
+   "q": "Chỉ định và kết quả điển hình khi xét nghiệm dịch não tủy (CSF)?",
+   "a": "Chỉ định CSF: triệu chứng thần kinh/mắt/thính giác, dấu hiệu nhiễm hoạt động (viêm động mạch chủ, gôm, viêm mống mắt), thất bại điều trị, nhiễm HIV, hoặc hiệu giá không đặc hiệu > 32 khi mắc bệnh > 1 năm. Phát hiện điển hình: tăng bạch cầu đơn nhân (10–400 tế bào/mL), tăng protein toàn phần (0,46–2,0 g/L) và VDRL dịch não tủy dương tính (đặc hiệu cao nhưng âm tính không loại trừ được giang mai thần kinh)."
+  },
+  {
+   "q": "Phác đồ điều trị giang mai ở người lớn và phụ nữ mang thai?",
+   "a": "Penicillin G tiêm là lựa chọn hàng đầu mọi giai đoạn (chưa ghi nhận T. pallidum đề kháng). Giang mai sớm: benzathine penicillin G 2,4 MU IM liều duy nhất (hoặc ×2 ngày 1, 8). Tiềm ẩn muộn/tim mạch: 2,4 MU IM mỗi tuần ×3. Thần kinh/mắt: procaine penicillin + probenecid hoặc benzyl penicillin IV 14–20 ngày. Thai kỳ chỉ có penicillin được chứng minh hiệu quả (cần giải mẫn cảm nếu dị ứng, không dùng macrolide); tam cá nguyệt 3 giang mai sớm tiêm 2 liều ngày 1 và 8."
+  },
+  {
+   "q": "Phản ứng Jarisch–Herxheimer, theo dõi sau điều trị và xử trí bạn tình?",
+   "a": "Jarisch–Herxheimer là phản ứng sốt cấp qua trung gian cytokine trong 24 giờ đầu (hiếm khi > 8 giờ), xử trí hạ sốt; ở thai phụ có thể gây chuyển dạ sớm/suy thai; trong giang mai tim mạch/thần kinh cần dùng kèm prednisolone 30–60 mg/ngày × 3 ngày bắt đầu 1 ngày trước kháng sinh. Theo dõi giang mai sớm ở tháng 3, 6, 12; thất bại khi hiệu giá tăng 4 lần hoặc giảm < 4 lần sau 12–24 tháng (chọc CSF và trị gấp đôi). Truy vết bạn tình: 3 tháng + thời gian triệu chứng (I), 6 tháng + triệu chứng (II), 1 năm (tiềm ẩn sớm)."
+  },
+  {
+   "q": "Đặc điểm lâm sàng của giang mai bẩm sinh sớm?",
+   "a": "Lây qua nhau thai ở mọi giai đoạn (nguy cơ cao nhất khi mẹ mắc giai đoạn 1–2). Hầu hết trẻ không có triệu chứng lúc sinh, 2/3 khởi phát tuần 3–8 và hầu hết trong 3 tháng đầu (bệnh sớm < 2 tuổi). Biểu hiện chính: viêm mũi 'khụt khịt' dịch giàu T. pallidum, ban đỏ đồng lòng bàn tay/chân, pemphigus giang mai bọng nước, sẩn ướt hậu môn, gan lách to, viêm phổi trắng, viêm màng xương/viêm xương sụn gây giả liệt Parrot và dấu hiệu Wimberger."
+  },
+  {
+   "q": "Biểu hiện giang mai bẩm sinh muộn và các di chứng (stigmata)?",
+   "a": "Biểu hiện từ ≥ 3 tuổi (thường 5–16 tuổi): viêm giác mạc kẽ (phổ biến và nặng nhất, thường hai bên, không đáp ứng kháng sinh chống giang mai mà cần corticosteroid mắt), khớp Clutton (viêm màng hoạt dịch gối không đau, tự thoái lui, không đáp ứng kháng sinh), điếc dây VIII, xương chày hình lưỡi kiếm. Tam chứng Hutchinson gồm viêm giác mạc kẽ + răng cửa Hutchinson + điếc dây VIII. Di chứng khác: mũi yên ngựa, sẹo rhagades, răng hàm dâu tằm (Moon), đáy mắt tiêu và muối."
+  },
+  {
+   "q": "Đánh giá, điều trị và theo dõi trẻ nghi ngờ giang mai bẩm sinh?",
+   "a": "Chẩn đoán khó vì IgG mẹ truyền thụ động tồn tại tới 12 tháng; gợi ý nhiễm khi hiệu giá không đặc hiệu của trẻ cao gấp ≥ 4 lần mẹ hoặc IgM đặc hiệu dương tính. Đánh giá trẻ từ mẹ dương tính chưa điều trị đủ ≥ 4 tuần trước sinh gồm: khám di chứng, X-quang xương dài, CSF, nền đen/PCR. Điều trị ưu tiên aqueous crystalline penicillin G IV 10 ngày (hoặc procaine penicillin IM). Theo dõi huyết thanh mỗi 2–3 tháng đến khi âm tính lúc 6 tháng; nếu ổn định hoặc tăng sau 6–12 tháng cần xét nghiệm CSF và điều trị lại 10 ngày."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nam 25 tuổi có vết loét sạch, không đau ở rãnh quy đầu 5 ngày nay. Soi kính hiển vi nền đen thấy xoắn khuẩn dài mảnh, 10 vòng xoắn sít đều, quay quanh trục dọc và gập góc đặc trưng. Đặc điểm nào giúp phân biệt T. pallidum với các xoắn khuẩn Borrelia thường trú ở vùng sinh dục?",
+   "o": [
+    "Borrelia refringens và B. balanitidis dày hơn T. pallidum, ít vòng xoắn hơn và vòng xoắn không đều",
+    "Borrelia refringens và B. balanitidis mảnh hơn T. pallidum, nhiều vòng xoắn sát nhau hơn và bất động",
+    "Borrelia refringens và B. balanitidis dài gấp ba lần T. pallidum với các vòng xoắn rất sít và đều đặn",
+    "Borrelia refringens và B. balanitidis ngắn hơn T. pallidum, quay quanh trục dọc và gập góc nhọn hoặc tù"
+   ],
+   "a": 0,
+   "e": "T. pallidum dài 6–15 μm với 8–20 vòng xoắn sít đều, quay quanh trục và gập góc nhọn/tù; ngược lại Borrelia refringens và B. balanitidis ở vùng sinh dục dày hơn, ít vòng xoắn hơn, vòng xoắn không đều và chuyển động kiểu rắn, lươn.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Trong số các xoắn khuẩn được tìm thấy ở vùng sinh dục và cần phân biệt với T. pallidum, quan trọng nhất là Borrelia refringens và B. balanitidis. Cả hai đều dày hơn T. pallidum và có ít vòng xoắn hơn, các vòng xoắn này không đều."
+  },
+  {
+   "q": "Đặc điểm giải phẫu bệnh cơ bản gặp ở cả tổn thương giang mai giai đoạn sớm lẫn giai đoạn muộn là gì?",
+   "o": [
+    "Thâm nhiễm bạch cầu ái toan quanh nang lông kèm hoại tử bã đậu ở trung bì nông",
+    "Thâm nhiễm tế bào lympho, tương bào quanh mạch kèm tăng sinh nội mạc gây tắc mạch",
+    "Thâm nhiễm bạch cầu đa nhân trung tính tạo vi áp xe trong lớp sừng thượng bì",
+    "Tăng sinh mạch máu tân tạo kèm lắng đọng mucin lan tỏa giữa các bó sợi tạo keo"
+   ],
+   "a": 1,
+   "e": "Tổn thương bệnh học cơ bản của giang mai ở cả giai đoạn sớm và muộn là thâm nhiễm tế bào lympho và tương bào quanh mạch máu kèm tăng sinh lớp nội mạc ở động mạch và tĩnh mạch (viêm nội mạc động mạch tắc nghẽn).",
+   "kp": 1,
+   "lvl": "nho",
+   "ev": "Những thay đổi bệnh học cơ bản trong bệnh giang mai là giống nhau ở giai đoạn bệnh sớm và muộn. Chúng xảy ra trong và xung quanh các mạch máu dưới dạng thâm nhiễm tế bào lympho và tương bào quanh mạch, kèm theo sự tăng sinh lớp nội mạc ở cả động mạch và tĩnh mạch (viêm nội mạc động mạch tắc nghẽn - endarteritis obliterans)."
+  },
+  {
+   "q": "Nam 28 tuổi có một vết loét tròn đều 8 mm ở thân dương vật 3 tuần sau quan hệ không an toàn: đáy sạch, bờ cứng như cúc áo, không đau, viền đỏ hẹp bao quanh. Khi lấy dịch tiết soi nền đen, vị trí nào trên săng tập trung nhiều Treponema pallidum nhất?",
+   "o": [
+    "Lớp vảy tiết khô do dịch thanh dịch đóng lại trên bề mặt tổn thương",
+    "Trung tâm đáy vết loét nơi dịch tiết thanh dịch tích tụ nhiều nhất",
+    "Viền đỏ hẹp rộng 1–2 mm bao quanh rìa của vết loét",
+    "Vùng phù nề lan tỏa xung quanh bên ngoài bờ vết loét"
+   ],
+   "a": 2,
+   "e": "Viền đỏ hẹp rộng 1–2 mm quanh vết loét tiên phát đánh dấu giới hạn phản ứng viêm và là nơi chứa nhiều T. pallidum nhất. Khi lấy bệnh phẩm soi nền đen, vết loét được làm sạch bằng gạc thấm nước muối sinh lý, cọ nhẹ bằng gạc khô rồi bóp nhẹ bờ tổn thương để thu thập dịch tiết.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Vết loét thường được bao quanh bởi một viền đỏ hẹp, rộng 1–2 mm (Hình 29.8). Viền này đánh dấu giới hạn của phản ứng viêm và là nơi chứa nhiều T. pallidum nhất."
+  },
+  {
+   "q": "Nữ 24 tuổi đến khám vì phát ban dạng dát mờ nhạt ở thân mình, không ngứa, kèm mệt mỏi nhẹ. Bác sĩ nghi ngờ đào ban giang mai thời kỳ II giai đoạn sớm hoặc đang mờ dần. Lưu ý thăm khám lâm sàng nào sau đây giúp tránh bỏ sót tổn thương?",
+   "o": [
+    "Dùng phiến kính ấn (diascopy) lên từng dát đỏ để tìm dấu hiệu xuất huyết không mất màu",
+    "Thăm khám bằng đèn Wood trong phòng tối để quan sát phát quang màu vàng lục",
+    "Cạo nhẹ bề mặt dát bằng thìa nạo để tìm dấu hiệu giọt sương máu",
+    "Khám da dưới ánh sáng ban ngày vì ban có màu đỏ đồng và dễ mờ nhạt ở da tối màu"
+   ],
+   "a": 3,
+   "e": "Đào ban giang mai sớm hoặc đang mờ dần rất dễ bị bỏ sót, đặc biệt ở người có làn da sẫm màu, nên bệnh nhân cần được khám dưới ánh sáng ban ngày; các tổn thương thường tròn/bầu dục, màu đỏ đồng, đối xứng và đi theo nếp căng da ở lưng.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Đây là tổn thương giang mai toàn thân sớm nhất; nó dễ bị bỏ sót và hiếm khi được chẩn đoán ở những bệnh nhân có làn da ngăm đen đậm màu. Bệnh nhân nên được khám dưới ánh sáng ban ngày vì rất dễ bỏ sót phát ban sớm hoặc đang mờ dần."
+  },
+  {
+   "q": "Một bệnh nhân không có triệu chứng lâm sàng có xét nghiệm huyết thanh học chẩn đoán giang mai dương tính trên hai mẫu độc lập và chưa từng điều trị. Để xác lập chắc chắn chẩn đoán giang mai kín (tiềm ẩn), cặp thăm dò nào sau đây đều phải cho kết quả bình thường?",
+   "o": [
+    "Xét nghiệm dịch não tủy và phim X-quang ngực tư thế sau–trước và chếch trái",
+    "Siêu âm ổ bụng tổng quát và điện tâm đồ 12 chuyển đạo lúc nghỉ",
+    "Chụp cộng hưởng từ sọ não và siêu âm Doppler tĩnh mạch cửa",
+    "Chụp X-quang khớp gối hai bên và nội soi thanh quản gián tiếp"
+   ],
+   "a": 0,
+   "e": "Tiêu chuẩn chẩn đoán giang mai kín đòi hỏi không có bằng chứng lâm sàng của bệnh đang hoạt động, huyết thanh dương tính được xác nhận ở mẫu thứ hai, đồng thời dịch não tủy và phim X-quang ngực (tốt nhất là tư thế sau–trước và chếch trái để quan sát động mạch chủ) đều phải bình thường.",
+   "kp": 4,
+   "lvl": "hieu",
+   "ev": "Phải không có bằng chứng lâm sàng của giang mai đang hoạt động, giang mai sớm, giang mai muộn hoặc giang mai bẩm sinh; dịch não tủy phải bình thường và phim X-quang ngực (tốt nhất là tư thế sau – trước và chếch trái, để quan sát động mạch chủ ở một góc vuông) cũng phải bình thường."
+  },
+  {
+   "q": "Nam 37 tuổi nhiễm HIV có biểu hiện nhìn mờ tiến triển hai mắt; khám nhãn khoa chẩn đoán viêm toàn màng bồ đào do giang mai (giang mai mắt). Phác đồ kháng sinh nào cần được áp dụng cho bệnh nhân này?",
+   "o": [
+    "Benzathine penicillin G 2,4 mega units tiêm bắp một liều duy nhất",
+    "Điều trị theo phác đồ đầy đủ của giang mai thần kinh trong 14–20 ngày",
+    "Benzathine penicillin G 2,4 mega units tiêm bắp mỗi tuần trong 3 tuần",
+    "Doxycycline 100 mg uống hai lần mỗi ngày trong thời gian 14 ngày"
+   ],
+   "a": 1,
+   "e": "Giang mai mắt (thường gặp viêm màng bồ đào sau và viêm toàn màng bồ đào gây giảm thị lực, đặc biệt ở MSM dương tính HIV) được khuyến cáo điều trị theo phác đồ của giang mai thần kinh (procaine penicillin + probenecid hoặc benzyl penicillin IV 14–20 ngày).",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Viêm màng bồ đào sau và viêm toàn màng bồ đào kèm theo suy giảm thị lực là phổ biến nhất. Khuyến cáo điều trị thể này nên tuân theo phác đồ điều trị giang mai thần kinh."
+  },
+  {
+   "q": "Nam 30 tuổi có vết loét sinh dục thoáng qua trước đó, nay xuất hiện khối hạch bẹn sưng to một bên, các hạch dính bết vào nhau, dính vào vùng da viêm đỏ phía trên và có dấu hiệu hóa mủ phập phều ở trung tâm. Đặc điểm hạch vùng bẹn này điển hình nhất cho bệnh lý nào?",
+   "o": [
+    "Viêm hạch vùng điển hình của giang mai thời kỳ I",
+    "Bệnh u hạt bẹn (granuloma inguinale)",
+    "Hạch xoài viêm trong bệnh hột xoài (lymphogranuloma venereum)",
+    "Herpes sinh dục nguyên phát kèm sưng hạch vùng bẹn"
+   ],
+   "a": 2,
+   "e": "Trong giang mai, các hạch phì đại rời rạc, chắc như cao su và không dính vào da hay mô dưới; ngược lại, 'hạch xoài viêm' của bệnh hột xoài thường dính bết vào nhau, dính vào da viêm phía trên và hóa mủ phập phều ở trung tâm.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Tương tự như vậy, bệnh hột xoài (lymphogranuloma venereum) cổ điển cũng đã trở nên ít phổ biến hơn. 'Hạch xoài viêm' ('inflammatory bubo') có thể giống với viêm hạch một bên và hai bên của giang mai sớm. Không giống như giang mai, các hạch này thường dính bết vào nhau, dính vào vùng da bị viêm phía trên và có xu hướng hóa mủ phập phều ở trung tâm."
+  },
+  {
+   "q": "Nam 27 tuổi có vết loét không đau ở amidan trái và sưng hạch góc hàm cùng bên, nghi ngờ săng giang mai ngoài sinh dục nhưng mẫu quệt họng soi nền đen chưa khẳng định được do dễ nhầm với xoắn khuẩn vùng miệng. Cách tiếp cận trực tiếp nào cho giá trị khẳng định cao nhất?",
+   "o": [
+    "Nuôi cấy dịch quệt amidan trên môi trường thạch hóa sinh chuẩn trong 48 giờ",
+    "Làm xét nghiệm định lượng RPR ngay trong tuần đầu tiên từ khi có loét",
+    "Nhuộm Gram dịch tiết bờ vết loét amidan để định danh xoắn khuẩn",
+    "Chọc hút hạch bạch huyết vùng pha nước muối vô trùng để soi tìm xoắn khuẩn"
+   ],
+   "a": 3,
+   "e": "Ở tổn thương miệng hoặc sinh dục nghi ngờ cao nhưng không chứng minh được T. pallidum tại chỗ (và vùng miệng có xoắn khuẩn cộng sinh dễ gây nhầm lẫn), chọc hút hạch bạch huyết pha với 0,5 mL nước muối sinh lý vô trùng để soi rất hữu ích vì mọi xoắn khuẩn thấy tại hạch đều là T. pallidum.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Trong tất cả các tổn thương sinh dục và/hoặc miệng có độ nghi ngờ cao mà không thể chứng minh được sự hiện diện của T. pallidum, cần xét nghiệm bệnh phẩm chọc hút hạch bạch huyết được pha trộn với nước muối sinh lý vô trùng bơm vào (0,5 mL). Bất kỳ xoắn khuẩn nào tìm thấy được tại hạch sẽ luôn là T. pallidum."
+  },
+  {
+   "q": "Một bệnh nhân có sẩn vảy đỏ đồng toàn thân và sẩn ướt vùng quanh hậu môn rất điển hình của giang mai thời kỳ II, nhưng xét nghiệm RPR trên mẫu huyết thanh không pha loãng lại báo âm tính. Hiện tượng nào giải thích kết quả này?",
+   "o": [
+    "Hiện tượng vùng tiền đới (prozone) do dư thừa kháng thể hoặc có kháng thể chẹn",
+    "Hiện tượng 'bất động kháng thể reagin' ('reagin fast') ở bệnh nhân chưa điều trị",
+    "Kháng thể reagin suy giảm nhanh và tự nhiên trở thành âm tính ở thời kỳ II",
+    "Huyết thanh chưa được đun nóng bất hoạt làm mất hoạt tính kháng nguyên lipid"
+   ],
+   "a": 0,
+   "e": "Hiệu giá kháng thể cao nhất trong giang mai thời kỳ II; ở khoảng 2% mẫu huyết thanh, tình trạng dư thừa kháng thể hoặc kháng thể chẹn gây hiện tượng vùng tiền đới (prozone), làm mẫu không pha loãng cho kết quả âm tính giả.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Hiện tượng vùng tiền đới (prozone phenomenon) xảy ra ở 2% các mẫu huyết thanh; huyết thanh không pha loãng cho kết quả âm tính do dư thừa kháng thể, sự hiện diện của các kháng thể chẹn, hoặc cả hai."
+  },
+  {
+   "q": "Nam 40 tuổi, HIV âm tính, không có triệu chứng thần kinh hay nhãn khoa, được xác nhận mắc giang mai đã 18 tháng với hiệu giá xét nghiệm không đặc hiệu xoắn khuẩn là 1:64. Theo các chỉ định xét nghiệm dịch não tủy (CSF), nhận định nào phù hợp nhất?",
+   "o": [
+    "Không cần xét nghiệm CSF vì bệnh nhân HIV âm tính và không có triệu chứng thần kinh",
+    "Có chỉ định xét nghiệm CSF vì bệnh kéo dài trên 1 năm và hiệu giá lớn hơn 32",
+    "Chỉ xét nghiệm CSF nếu bệnh nhân xuất hiện thêm dấu hiệu ù tai hoặc nghe kém",
+    "Chỉ xét nghiệm CSF khi hiệu giá không đặc hiệu tăng vượt mức 1:128 trở lên"
+   ],
+   "a": 1,
+   "e": "Một trong các chỉ định xét nghiệm dịch não tủy ở bệnh nhân giang mai là hiệu giá huyết thanh không đặc hiệu xoắn khuẩn lớn hơn 32 nếu thời gian mắc bệnh trên 1 năm (bên cạnh triệu chứng thần kinh/mắt/tai, tổn thương hoạt động, thất bại điều trị hoặc nhiễm HIV).",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Hiệu giá huyết thanh không đặc hiệu xoắn khuẩn lớn hơn 32 nếu thời gian mắc bệnh giang mai trên 1 năm."
+  },
+  {
+   "q": "Thai phụ 26 tuần tuổi thai được chẩn đoán giang mai thời kỳ II, có tiền sử dị ứng nặng với penicillin. Hướng xử trí điều trị nào sau đây là chuẩn xác nhất để phòng ngừa giang mai bẩm sinh cho thai nhi?",
+   "o": [
+    "Chuyển sang azithromycin 2 g uống liều duy nhất để tránh nguy cơ phản vệ",
+    "Dùng doxycycline 100 mg uống hai lần mỗi ngày liên tục trong 14 ngày",
+    "Tiến hành giải mẫn cảm penicillin cho thai phụ rồi điều trị bằng penicillin",
+    "Dùng erythromycin 500 mg uống bốn lần mỗi ngày liên tục trong 14 ngày"
+   ],
+   "a": 2,
+   "e": "Ở phụ nữ mang thai, chỉ các phác đồ dựa trên penicillin mới có hiệu quả đã được chứng minh bằng tài liệu để ngăn lây truyền dọc; nhóm macrolide không còn là lựa chọn điều trị và bậc thang điều trị thai kỳ không dùng doxycycline, do đó cần cân nhắc giải mẫn cảm ở người dị ứng penicillin.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Chỉ các phác đồ dựa trên penicillin mới có hiệu quả đã được chứng minh bằng tài liệu, và cần cân nhắc giải mẫn cảm ở những người bị dị ứng."
+  },
+  {
+   "q": "Nam 54 tuổi được chẩn đoán giang mai tim mạch có giãn động mạch chủ lên, chuẩn bị tiêm penicillin G. Biện pháp nào giúp giảm nhẹ nguy cơ phản ứng Jarisch–Herxheimer đe dọa tính mạng ở bệnh nhân này?",
+   "o": [
+    "Tiêm thuốc kháng histamine H1 dự phòng trước mũi penicillin đầu tiên 30 phút",
+    "Giảm liều benzathine penicillin xuống còn 1/10 liều chuẩn trong tuần đầu tiên",
+    "Chỉ định uống thuốc hạ sốt paracetamol sau khi cơn sốt bắt đầu xuất hiện",
+    "Dùng kèm prednisolone 30–60 mg/ngày trong 3 ngày, bắt đầu trước kháng sinh 1 ngày"
+   ],
+   "a": 3,
+   "e": "Trong giang mai tim mạch và giang mai thần kinh, phản ứng Jarisch–Herxheimer có thể gây di chứng nặng đe dọa tính mạng; khuyến cáo dùng kèm steroid (prednisolone 30–60 mg mỗi ngày trong 3 ngày, bắt đầu 1 ngày trước liều kháng sinh đầu tiên).",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Steroid nên được dùng kèm với tất cả các kháng sinh diệt xoắn khuẩn đối với giang mai tim mạch và giang mai thần kinh: - Prednisolone 30–60 mg mỗi ngày trong 3 ngày, bắt đầu 1 ngày trước liều kháng sinh đầu tiên"
+  },
+  {
+   "q": "Trẻ sơ sinh 6 tuần tuổi xuất hiện chảy dịch mũi thanh dịch lẫn máu ('khụt khịt'), gan lách to, ban đỏ đồng ở lòng bàn tay và sưng đau vùng cổ chân khiến trẻ không cử động chân phải (giả liệt Parrot). Bất thường X-quang xương nào đặc trưng cần tìm ở trẻ này?",
+   "o": [
+    "Viêm màng xương, viêm xương sụn và dấu hiệu Wimberger ở hành xương gần xương chày",
+    "Khớp Charcot phá hủy mất trục thẳng hàng khớp gối kèm nhiều gai xương lớn",
+    "Xương chày cong ra trước–sau dạng hình lưỡi kiếm và dày đầu trong xương đòn",
+    "Hình ảnh gôm tiêu xương khu trú ở bản ngoài xương sọ kèm thủng vòm miệng cứng"
+   ],
+   "a": 0,
+   "e": "Giang mai bẩm sinh sớm thường gây bất thường xương đặc trưng bởi viêm màng xương thân xương, viêm xương sụn (gây giả liệt Parrot ở đầu xương dài) và dấu hiệu Wimberger dương tính (phá hủy hành xương gần xương chày). Xương chày hình lưỡi kiếm và dày xương đòn thuộc thể muộn.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Thường có các bất thường về xương, đặc trưng bởi viêm màng xương thân xương, viêm xương sụn và dấu hiệu Wimberger dương tính (Hình 29.31), có thể biểu hiện với giả liệt chi."
+  },
+  {
+   "q": "Tam chứng Hutchinson kinh điển trong chẩn đoán giang mai bẩm sinh muộn bao gồm bộ ba biểu hiện nào sau đây?",
+   "o": [
+    "Khụt khịt mũi, gan lách to và bọng nước lòng bàn tay chân",
+    "Viêm giác mạc kẽ, răng cửa Hutchinson và điếc dây thần kinh số tám",
+    "Khớp Clutton hai gối, xương chày lưỡi kiếm và thủng vòm miệng cứng",
+    "Viêm hắc võng mạc tiêu muối, u gôm da đầu và sẹo rãnh mép rhagades"
+   ],
+   "a": 1,
+   "e": "Tam chứng Hutchinson của giang mai bẩm sinh muộn gồm: viêm giác mạc kẽ (tổn thương muộn phổ biến và nặng nhất), răng Hutchinson (răng cửa giữa hàm trên hình nón/thùng rượu khuyết bờ tự do) và điếc dây thần kinh số tám (neurolabyrinthitis).",
+   "kp": 13,
+   "lvl": "nho",
+   "ev": "Viêm giác mạc kẽ, răng Hutchinson và điếc dây thần kinh số tám tạo thành tam chứng Hutchinson."
+  },
+  {
+   "q": "Một trẻ sơ sinh khám lâm sàng bình thường, sinh ra từ mẹ mắc giang mai, có hiệu giá RPR lúc sinh là 1:2 (mẹ 1:4) do kháng thể truyền thụ động qua nhau thai. Nếu trẻ không bị nhiễm bệnh (hoặc đã được điều trị thỏa đáng), xét nghiệm huyết thanh không đặc hiệu xoắn khuẩn sẽ trở về không phản ứng muộn nhất vào thời điểm nào?",
+   "o": [
+    "Trong vòng 2 tuần đầu sau sinh trước khi xuất viện",
+    "Vào lúc 3 tháng tuổi ngay khi hiệu giá kháng thể bắt đầu giảm",
+    "Vào lúc 6 tháng tuổi sau khi hiệu giá bắt đầu giảm từ tháng thứ 3",
+    "Vào lúc 12 tháng tuổi tương tự thời gian tồn tại của IgG đặc hiệu"
+   ],
+   "a": 2,
+   "e": "Kháng thể không đặc hiệu xoắn khuẩn truyền thụ động từ mẹ sẽ giảm khi trẻ được 3 tháng tuổi và trở nên không phản ứng vào lúc 6 tháng tuổi nếu trẻ không bị nhiễm hoặc đã được điều trị thỏa đáng (dù IgG đặc hiệu của mẹ có thể tồn tại tới 12 tháng).",
+   "kp": 14,
+   "lvl": "hieu",
+   "ev": "Hiệu giá kháng thể không đặc hiệu xoắn khuẩn sẽ giảm khi trẻ được 3 tháng tuổi và sẽ không phản ứng vào lúc 6 tháng tuổi nếu trẻ không bị nhiễm bệnh (nghĩa là nếu kết quả xét nghiệm phản ứng là do sự truyền thụ động kháng thể IgG của mẹ) hoặc đã bị nhiễm bệnh nhưng được điều trị thỏa đáng."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c029_03",
+   "img": "c029_03",
+   "kind": "giaiphaubenh",
+   "q": "Hình mô bệnh học da cho thấy sự tăng sản dạng vảy nến của thượng bì kèm xốp bào và biến đổi vùng ranh giới với nhiều tương bào. Hình ảnh này phù hợp nhất với giai đoạn nào của bệnh giang mai?",
+   "o": [
+    "Giang mai thời kỳ II (tổn thương dạng sẩn)",
+    "Gôm giang mai hoại tử mô dưới da thời kỳ III",
+    "Bạch biến giang mai sau khi đào ban thoái lui",
+    "Săng giang mai tiên phát đang tạo sẹo teo"
+   ],
+   "a": 0,
+   "e": "Các tổn thương da dạng sẩn của giang mai thời kỳ II điển hình cho thấy tăng sản dạng vảy nến của thượng bì với xốp bào, biến đổi vùng ranh giới đa ổ liên quan nhiều tế bào lympho và đặc biệt là tương bào.",
+   "cap": "Hình 29.3: Giang mai thời kỳ II cho thấy sự tăng sản dạng vảy nến của thượng bì với xốp bào và biến đổi vùng ranh giới kèm nhiều tương bào.",
+   "ev": "Hình 29.3: Giang mai thời kỳ II cho thấy sự tăng sản dạng vảy nến của thượng bì với xốp bào và biến đổi vùng ranh giới kèm nhiều tương bào."
+  },
+  {
+   "id": "c029_14",
+   "img": "c029_14",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng ghi nhận tình trạng mất sắc tố tại các vị trí tổn thương đã lành ở cổ và phần lưng trên. Biểu hiện này là dấu ấn đặc trưng của giai đoạn nào?",
+   "o": [
+    "Săng ngoài sinh dục thời kỳ I ở vùng cổ sau cắn",
+    "Tổn thương giang mai thời kỳ II đã lành (bạch biến giang mai)",
+    "Gôm loét giang mai thời kỳ III lành sẹo giấy lụa",
+    "Bọng nước pemphigus giang mai ở trẻ bẩm sinh sớm"
+   ],
+   "a": 1,
+   "e": "Khi đào ban giang mai thời kỳ II mờ dần, tổn thương đôi khi để lại mạng lưới đốm mất sắc tố trên nền tăng sắc tố gọi là bạch biến giang mai (leukoderma syphiliticum), thường ở cổ và phần lưng trên ('chuỗi hạt thần Vệ nữ').",
+   "cap": "Hình 29.14: Bạch biến giang mai cho thấy sự mất sắc tố tại các vị trí tổn thương thời kỳ II đã lành ở cổ và phần lưng trên.",
+   "ev": "Hình 29.14: Bạch biến giang mai cho thấy sự mất sắc tố tại các vị trí tổn thương thời kỳ II đã lành ở cổ và phần lưng trên."
+  },
+  {
+   "id": "c029_21",
+   "img": "c029_21",
+   "kind": "lamsang",
+   "q": "Các tổn thương loét ở cẳng chân (d) biểu hiện mảng hoại tử màu vàng ngà như da thuộc (wash-leather slough), trong khi các tổn thương lan rộng ở thành ngực (e) biểu hiện sự lành thương và tạo sẹo ở ngoại vi. Hình ảnh này mô tả loại tổn thương nào?",
+   "o": [
+    "Sẩn ướt phì đại (condylomata lata) của giang mai thời kỳ II",
+    "Bọng nước pemphigus giang mai ở trẻ nhũ nhi thời kỳ sớm",
+    "Các gôm giang mai của giang mai thời kỳ III",
+    "Săng tiên phát đa ổ kèm viêm mạch bạch huyết"
+   ],
+   "a": 2,
+   "e": "Gôm giang mai là tổn thương đặc trưng của giang mai thời kỳ III, thường xuất phát từ mô dưới da, hoại tử và loét bờ đứng đục lỗ với mảng hoại tử như da thuộc (wash-leather slough), đồng thời lành thương tạo sẹo mỏng như giấy lụa ở ngoại vi.",
+   "cap": "Hình 29.21: Tổn thương da trong giang mai thời kỳ III. (a) Các gôm dạng nốt ở cánh tay. (b) Các gôm dạng vảy nến ở cổ. (c) Các gôm dạng vảy nến ở cẳng chân trước (phải) và sau (trái) khi điều trị. (d) Các gôm loét ở cẳng chân biểu hiện mảng hoại tử màu vàng ngà như da thuộc (wash-leather slough). (e) Các gôm lan rộng ở thành ngực biểu hiện sự lành thương và tạo sẹo ở ngoại vi.",
+   "ev": "Hình 29.21: Tổn thương da trong giang mai thời kỳ III. (a) Các gôm dạng nốt ở cánh tay. (b) Các gôm dạng vảy nến ở cổ. (c) Các gôm dạng vảy nến ở cẳng chân trước (phải) và sau (trái) khi điều trị. (d) Các gôm loét ở cẳng chân biểu hiện mảng hoại tử màu vàng ngà như da thuộc (wash-leather slough). (e) Các gôm lan rộng ở thành ngực biểu hiện sự lành thương và tạo sẹo ở ngoại vi."
+  },
+  {
+   "id": "c029_27",
+   "img": "c029_27",
+   "kind": "sodo",
+   "q": "Theo sơ đồ diễn biến đáp ứng huyết thanh học ở các giai đoạn và sau điều trị giang mai, nhóm xét nghiệm nào phản ánh hoạt lực bệnh và thường trở nên âm tính theo thời gian sau khi điều trị thành công?",
+   "o": [
+    "Xét nghiệm kháng thể kháng xoắn khuẩn huỳnh quang (FTA)",
+    "Xét nghiệm ngưng kết hồng cầu T. pallidum (TPHA)",
+    "Xét nghiệm kháng thể IgG đặc hiệu xoắn khuẩn",
+    "Các xét nghiệm không đặc hiệu xoắn khuẩn (như VDRL)"
+   ],
+   "a": 3,
+   "e": "Hiệu giá các xét nghiệm không đặc hiệu xoắn khuẩn (VDRL) tương quan với hoạt lực bệnh và thường giảm dần trở thành âm tính sau điều trị thành công; ngược lại các xét nghiệm đặc hiệu xoắn khuẩn (FTA, TPHA) thường duy trì dương tính suốt đời.",
+   "cap": "Hình 29.27: Đáp ứng huyết thanh học điển hình ở các giai đoạn khác nhau và đáp ứng với điều trị bệnh giang mai. FTA, kháng thể kháng xoắn khuẩn huỳnh quang (fluorescent treponemal antibody); Ig, globulin miễn dịch (immunoglobulin); TPHA, xét nghiệm ngưng kết hồng cầu Treponema pallidum (Treponema pallidum haemagglutination assay); VDRL, Phòng thí nghiệm Nghiên cứu Bệnh Hoa liễu (Venereal Disease Research Laboratory). Được sự cho phép của Trung tâm Kiểm soát Dịch bệnh (Centers for Disease Control), Atlanta, GA, Hoa Kỳ.",
+   "ev": "Hiệu giá xét nghiệm không đặc hiệu xoắn khuẩn (non-treponemal test) tương quan với hoạt lực bệnh và thường sẽ trở nên âm tính theo thời gian sau khi điều trị thành công."
+  },
+  {
+   "id": "c029_37",
+   "img": "c029_37",
+   "kind": "lamsang",
+   "q": "Hình ảnh dị tật của bộ răng vĩnh viễn với hình dạng răng cửa bất thường (răng Hutchinson). Đây là di chứng đặc trưng của thể bệnh nào?",
+   "o": [
+    "Giang mai bẩm sinh muộn",
+    "Giang mai mắc phải thời kỳ I",
+    "Giang mai bẩm sinh sớm",
+    "Giang mai mắc phải thời kỳ II"
+   ],
+   "a": 0,
+   "e": "Răng Hutchinson là một trong những di chứng đặc trưng của giang mai bẩm sinh muộn (nằm trong tam chứng Hutchinson), do khiếm khuyết phát triển mầm răng vĩnh viễn, giúp phân biệt với giang mai mắc phải.",
+   "cap": "Hình 29.37: Các dị tật của bộ răng vĩnh viễn trong giang mai bẩm sinh muộn. (a) Răng Hutchinson. (b) Cận cảnh các răng cửa Hutchinson.",
+   "ev": "Hình 29.37: Các dị tật của bộ răng vĩnh viễn trong giang mai bẩm sinh muộn. (a) Răng Hutchinson. (b) Cận cảnh các răng cửa Hutchinson."
+  }
+ ]
+}

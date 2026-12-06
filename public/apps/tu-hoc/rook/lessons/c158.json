@@ -1,0 +1,257 @@
+{
+  "ch": 158,
+  "section": 14,
+  "title_vi": "Tăng thể tích mô mềm (Chất làm đầy)",
+  "title_en": "Soft-Tissue Augmentation (Fillers)",
+  "src": "Rook 10th ed (bản dịch VN)",
+  "updated": "2026-11-29",
+  "objectives": [
+    "Nêu các chỉ định của chất làm đầy trung bì",
+    "Chọn kim hoặc cannula và kỹ thuật tiêm phù hợp với từng loại chất làm đầy",
+    "Phân biệt chất làm đầy tự tiêu và không tự tiêu",
+    "Nhận diện ưu thế an toàn của chất làm đầy HA nhờ hyaluronidase",
+    "Tránh điều chỉnh quá mức khi tạo thể tích"
+  ],
+  "read": [
+    {
+      "t": "Chỉ định: nếp mũi - má, tạo thể tích, môi, cải thiện chất lượng da"
+    },
+    {
+      "t": "Kỹ thuật: kim, cannula, kỹ thuật tiêm điểm và tiêm rẽ quạt"
+    },
+    {
+      "t": "Chất làm đầy tự tiêu và chất làm đầy trơ"
+    },
+    {
+      "t": "Chất làm đầy gốc acid hyaluronic"
+    },
+    {
+      "t": "Chất làm đầy không dựa trên HA, kích thích collagen và không tự tiêu"
+    },
+    {
+      "t": "Lỗi tiêm, phản ứng bất lợi và cách xử trí"
+    }
+  ],
+  "points": [
+    {
+      "q": "Chỉ định ban đầu của chất làm đầy trung bì?",
+      "a": "Làm mờ và xóa nếp nhăn, nếp gấp trên da"
+    },
+    {
+      "q": "Chỉ định có nhiều bằng chứng nhất?",
+      "a": "Xóa nếp mũi - má"
+    },
+    {
+      "q": "Mục tiêu khi làm đầy vùng má cho người lớn tuổi?",
+      "a": "Bớt lõm, không căng phồng quá mức"
+    },
+    {
+      "q": "Vì sao có chỉ định dùng kim cho đường nhăn nông?",
+      "a": "Kim nhắm vào các lớp trong trung bì, cannula nhắm mặt phẳng dưới da"
+    },
+    {
+      "q": "Vì sao PLLA nên đưa vào bằng kim?",
+      "a": "Hỗn hợp PLLA và nước cất dễ làm tắc cannula"
+    },
+    {
+      "q": "Bằng chứng về an toàn của cannula?",
+      "a": "Còn khan hiếm"
+    },
+    {
+      "q": "Ưu thế an toàn của chất làm đầy HA?",
+      "a": "Có thể đảo ngược bằng hyaluronidase"
+    },
+    {
+      "q": "Nhóm chất làm đầy trơ nào có thuốc giải độc?",
+      "a": "Chất làm đầy HA"
+    },
+    {
+      "q": "Chất làm đầy tự tiêu hiện chủ yếu thuộc nhóm nào?",
+      "a": "Acid hyaluronic"
+    },
+    {
+      "q": "Vì sao tạo thể tích môi bị hạn chế ở người lớn tuổi?",
+      "a": "Thoái hóa sợi chun có thể hạn chế việc tạo thể tích"
+    },
+    {
+      "q": "Làm đầy thông minh nhằm vào đâu?",
+      "a": "Những vùng có tác động thị giác lớn nhất"
+    },
+    {
+      "q": "Các sản phẩm HA khác nhau ở những đặc tính nào?",
+      "a": "Nồng độ, kích thước hạt, liên kết chéo, độ đồng nhất gel, độ cứng"
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Chỉ định ban đầu của chất làm đầy trung bì là gì?",
+      "o": [
+        "Làm mờ và xóa nếp nhăn cùng nếp gấp trên da",
+        "Điều trị rụng tóc vùng thái dương",
+        "Làm sáng và đều màu da toàn thân",
+        "Giảm tiết bã nhờn và se khít lỗ chân lông"
+      ],
+      "a": 0,
+      "e": "Chỉ định ban đầu là làm mờ và xóa nếp nhăn, nếp gấp; về sau các chỉ định được mở rộng.",
+      "kp": 0,
+      "lvl": "hieu",
+      "ev": "Ban đầu, chỉ định sử dụng chất làm đầy trung bì là làm mờ và xóa các nếp nhăn cùng nếp gấp trên da"
+    },
+    {
+      "q": "Bác sĩ đang chọn chất làm đầy cho bệnh nhân cần giải quyết nếp mũi - má. Theo chương, chỉ định nào có nhiều bằng chứng nhất?",
+      "o": [
+        "Tăng thể tích môi",
+        "Làm đầy sẹo lõm sau trứng cá",
+        "Xóa nếp mũi - má",
+        "Làm đầy mu bàn tay"
+      ],
+      "a": 2,
+      "e": "Xóa nếp mũi - má có nhiều bằng chứng nhất vì FDA yêu cầu thử nghiệm cho chỉ định này.",
+      "kp": 1,
+      "lvl": "apdung",
+      "ev": "Việc xóa nếp mũi - má là chỉ định có nhiều bằng chứng nhất, do thực tế là US FDA đã yêu cầu mọi chất làm đầy dạng tiêm lớn đều phải được thử nghiệm cho chỉ định này"
+    },
+    {
+      "q": "Một bệnh nhân lớn tuổi muốn bớt lõm má nhưng không muốn khuôn mặt căng phồng. Mục tiêu nào được chương nêu?",
+      "o": [
+        "Làm đầy tối đa để bù toàn bộ thể tích trong một buổi",
+        "Tạo gò má cao rõ nét như khuôn mặt thời trẻ",
+        "Chia nhỏ liều để tránh phải tiêm lặp lại nhiều lần",
+        "Bớt lõm hơn, không để khuôn mặt căng phồng quá mức"
+      ],
+      "a": 3,
+      "e": "Chương nhấn mạnh làm đầy vừa đủ để bớt lõm, tránh điều chỉnh quá mức.",
+      "kp": 2,
+      "lvl": "apdung",
+      "ev": "Mục tiêu là bớt lõm hơn, chứ không phải một khuôn mặt căng phồng quá mức"
+    },
+    {
+      "q": "Bạn cần làm đầy các đường nhăn nông trên da. Theo chương, vì sao có chỉ định rõ ràng dùng kim thay vì cannula?",
+      "o": [
+        "Kim làm đầy được lớp dưới da sâu hơn so với cannula",
+        "Kim nhắm vào các lớp trong trung bì, cannula nhắm vào mặt phẳng dưới da",
+        "Cannula chỉ dùng được cho chất làm đầy PLLA",
+        "Kim ít gây bầm tím hơn cannula ở mọi vùng mặt"
+      ],
+      "a": 1,
+      "e": "Đường nhăn nông được điều trị bằng kim vì kim nhắm vào các lớp trong trung bì.",
+      "kp": 3,
+      "lvl": "apdung",
+      "ev": "vì phương pháp đưa thuốc này nhắm mục tiêu hiệu quả vào các lớp trong trung bì, trong khi kim đầu tù nhắm vào mặt phẳng dưới da"
+    },
+    {
+      "q": "Bạn định tiêm PLLA. Theo chương, nên dùng kim hay cannula và vì sao?",
+      "o": [
+        "Dùng kim, vì hỗn hợp PLLA và nước cất dễ làm tắc cannula",
+        "Dùng cannula, vì kim làm PLLA kết tinh tại đầu kim",
+        "Dùng kim, vì PLLA không cần pha loãng với nước cất",
+        "Dùng cannula, vì PLLA cần tiêm vào lớp cơ sâu"
+      ],
+      "a": 0,
+      "e": "PLLA được đưa vào tốt nhất bằng kim vì hỗn hợp với nước cất dễ làm tắc cannula.",
+      "kp": 4,
+      "lvl": "apdung",
+      "ev": "vì hỗn hợp PLLA và nước cất dễ làm tắc kim đầu tù, đôi khi cần phải rút ra khỏi bệnh nhân trước khi tiếp tục thủ thuật"
+    },
+    {
+      "q": "Bằng chứng về độ an toàn của kỹ thuật dùng cannula được mô tả là gì?",
+      "o": [
+        "Đã có nhiều thử nghiệm lớn khẳng định cannula an toàn hơn kim",
+        "Chỉ có bằng chứng cho thấy cannula kém an toàn hơn kim",
+        "Bằng chứng cannula an toàn hơn kim còn khan hiếm",
+        "Bằng chứng chỉ tập trung ở biến chứng mạch máu hiếm gặp"
+      ],
+      "a": 2,
+      "e": "Chương nói bằng chứng chứng minh cannula an toàn hơn còn khan hiếm.",
+      "kp": 5,
+      "lvl": "hieu",
+      "ev": "Bằng chứng chứng minh rằng kỹ thuật dùng kim đầu tù an toàn hơn việc sử dụng kim còn khan hiếm"
+    },
+    {
+      "q": "Một bệnh nhân có biến chứng tắc mạch sau khi tiêm chất làm đầy. Điểm đặc thù của nhóm HA được nêu là gì?",
+      "o": [
+        "Biến chứng tắc mạch không xảy ra với HA vì gel trơ",
+        "Chỉ lấy ra được bằng phẫu thuật cắt bỏ",
+        "Phải chờ tự tiêu trong vài năm, không có can thiệp",
+        "Có thể đảo ngược tác động bằng hyaluronidase"
+      ],
+      "a": 3,
+      "e": "Chất làm đầy HA có thể đảo ngược bằng hyaluronidase, điểm không có ở các chất trơ khác.",
+      "kp": 6,
+      "lvl": "apdung",
+      "ev": "có hồ sơ an toàn được cải thiện so với các chất làm đầy không phải HA nhờ khả năng đảo ngược các tác động bằng cách sử dụng hyaluronidase"
+    },
+    {
+      "q": "Bác sĩ muốn chọn chất làm đầy trơ có thể giải độc khi cần. Theo chương, nhóm nào có thuốc giải độc?",
+      "o": [
+        "Canxi hydroxylapatite",
+        "Chất làm đầy HA",
+        "Polycaprolactone",
+        "Polyacrylamide"
+      ],
+      "a": 1,
+      "e": "Chỉ nhóm chất làm đầy HA có thuốc giải độc.",
+      "kp": 7,
+      "lvl": "apdung",
+      "ev": "chỉ có một nhóm sản phẩm có thuốc giải độc – đó là các chất làm đầy HA"
+    },
+    {
+      "q": "Một bác sĩ chọn chất làm đầy tự tiêu cho bệnh nhân không muốn tác động vĩnh viễn. Theo chương, nhóm nào đang chi phối?",
+      "o": [
+        "Acid hyaluronic",
+        "Silicone",
+        "Polymethylmethacrylate",
+        "Polyalkylamide"
+      ],
+      "a": 0,
+      "e": "Chất làm đầy tự tiêu hiện do sản phẩm acid hyaluronic chi phối.",
+      "kp": 8,
+      "lvl": "apdung",
+      "ev": "Chất làm đầy tự tiêu là chất làm đầy không vĩnh viễn, và hiện đang bị chi phối bởi các sản phẩm acid hyaluronic (HA)"
+    },
+    {
+      "q": "Bệnh nhân lớn tuổi muốn tăng thể tích môi nhưng môi đã có nhiều dấu hiệu thoái hóa sợi chun. Theo chương, điều này ảnh hưởng thế nào đến việc tạo thể tích?",
+      "o": [
+        "Môi người lớn tuổi dễ tạo thể tích hơn môi người trẻ",
+        "Thoái hóa sợi chun không liên quan đến việc tạo thể tích",
+        "Thoái hóa sợi chun có thể hạn chế việc tạo thể tích",
+        "Chỉ cần tăng liều gấp đôi là đạt kết quả như người trẻ"
+      ],
+      "a": 2,
+      "e": "Môi người trẻ dễ điều chỉnh hơn, còn thoái hóa sợi chun ở người lớn tuổi có thể hạn chế việc tạo thể tích.",
+      "kp": 9,
+      "lvl": "apdung",
+      "ev": "Nhìn chung, môi của người trẻ tuổi dễ điều chỉnh hơn so với môi của người lớn tuổi nơi tình trạng thoái hóa sợi chun có thể hạn chế việc tạo thể tích."
+    },
+    {
+      "q": "Phương pháp làm đầy thông minh được hiểu là gì?",
+      "o": [
+        "Làm đầy đều mọi vùng mặt với lượng bằng nhau",
+        "Chỉ làm đầy vùng có nếp nhăn sâu nhất trên mặt",
+        "Làm đầy tối đa một lần để giảm số lần tái khám",
+        "Làm đầy những vùng sẽ có tác động thị giác lớn nhất"
+      ],
+      "a": 3,
+      "e": "Làm đầy thông minh tập trung vào những vùng có tác động thị giác lớn nhất.",
+      "kp": 10,
+      "lvl": "hieu",
+      "ev": "nghĩa là làm đầy những vùng sẽ có tác động thị giác lớn nhất"
+    },
+    {
+      "q": "Các sản phẩm acid hyaluronic khác nhau ở những đặc tính nào?",
+      "o": [
+        "Màu sắc của gel, mùi hương và kiểu đóng gói sản phẩm",
+        "Nồng độ HA, kích thước hạt, liên kết chéo, độ đồng nhất gel và độ cứng",
+        "Nhiệt độ bảo quản, hạn sử dụng và giá thành mỗi ống",
+        "Số lượng cannula đi kèm và kiểu kim đóng gói sẵn"
+      ],
+      "a": 1,
+      "e": "Các sản phẩm HA khác nhau về nồng độ, kích thước hạt, liên kết chéo, độ đồng nhất gel và độ cứng.",
+      "kp": 11,
+      "lvl": "hieu",
+      "ev": "Các sản phẩm khác nhau về nồng độ HA, kích thước hạt, mức độ liên kết chéo, độ đồng nhất của gel và độ cứng."
+    }
+  ],
+  "imgq": [],
+  "gen": "claude-haiku+sonnet"
+}

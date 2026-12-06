@@ -1,0 +1,387 @@
+{
+ "ch": 114,
+ "section": 10,
+ "title_vi": "Các bệnh da ở trẻ sơ sinh",
+ "title_en": "Dermatoses of the Neonate",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "objectives": [
+  "Nhận biết các đặc điểm da sinh lý và thoáng qua ở trẻ sơ sinh, phân biệt với bệnh lý",
+  "Phân biệt đỏ da nhiễm độc, rôm sảy tinh thể và các tổn thương mụn mủ sơ sinh",
+  "Nhận biết bệnh da do truyền kháng thể mẹ qua nhau thai như lupus ban đỏ và pemphigoid thai kỳ",
+  "Nhận diện các dấu hiệu gợi ý nhiễm HSV, tụ cầu và giang mai bẩm sinh ở da",
+  "Nhận biết hoại tử mỡ dưới da, xơ cứng bì sơ sinh và hội chứng blueberry muffin"
+ ],
+ "read": [
+  {
+   "t": "Chức năng hàng rào và đặc điểm da sinh lý (Chức năng da ở trẻ sơ sinh)"
+  },
+  {
+   "t": "Đỏ da nhiễm độc ở trẻ sơ sinh (Toxic erythema of the newborn)"
+  },
+  {
+   "t": "Rôm sảy và nhiễm hắc tố mụn mủ thoáng qua (Miliaria)"
+  },
+  {
+   "t": "Các rối loạn do truyền qua nhau thai và lupus ban đỏ sơ sinh (Neonatal lupus erythematosus)"
+  },
+  {
+   "t": "Hoại tử mỡ dưới da và xơ cứng bì sơ sinh (Subcutaneous fat necrosis, Sclerema neonatorum)"
+  },
+  {
+   "t": "Hội chứng blueberry muffin (Blueberry muffin baby)"
+  },
+  {
+   "t": "Nhiễm virus, nhiễm khuẩn và nhiễm nấm ở trẻ sơ sinh (Infections)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Đỏ da nhiễm độc ở trẻ sơ sinh cần xử trí thế nào?",
+   "a": "Không cần điều trị; phát ban tự hồi phục, thường trong vòng 3 ngày."
+  },
+  {
+   "q": "Tỷ lệ mắc đỏ da nhiễm độc và nhóm trẻ ít gặp?",
+   "a": "Gặp ở 30–50% trẻ đủ tháng; hầu như không gặp ở trẻ sinh non hoặc cân nặng dưới 2,5 kg."
+  },
+  {
+   "q": "Đặc điểm lâm sàng của rôm sảy tinh thể?",
+   "a": "Mụn nước nông, thành mỏng, trong suốt, 1–2 mm, không kèm đỏ da, thường vỡ trong 24 giờ."
+  },
+  {
+   "q": "Lupus ban đỏ sơ sinh: tổn thương nào cần theo dõi ngoài da?",
+   "a": "Tổn thương tim gặp ở khoảng 1%; khoảng 8% có cả tổn thương da lẫn tim."
+  },
+  {
+   "q": "Nhiễm HSV sơ sinh: mức độ nặng của bệnh?",
+   "a": "Bệnh cảnh nặng với tỷ lệ tử vong cao, đặc biệt khi nhiễm lan tỏa hoặc hệ thần kinh trung ương."
+  },
+  {
+   "q": "Cơ chế của hội chứng bong vảy da do tụ cầu?",
+   "a": "Độc tố ly thượng bì A và/hoặc B do một số chủng S. aureus sinh ra."
+  },
+  {
+   "q": "Điều trị hội chứng bong vảy da do tụ cầu?",
+   "a": "Kháng sinh nhóm penicillin kháng penicillinase (co-amoxiclav), cephalosporin hoặc natri fusidate."
+  },
+  {
+   "q": "Phát ban bánh xốp việt quất phản ánh điều gì?",
+   "a": "Sinh hồng cầu tại trung bì, gặp trong nhiễm trùng bẩm sinh, rối loạn huyết học và u sơ sinh."
+  },
+  {
+   "q": "Hoại tử mỡ dưới da ở trẻ sơ sinh liên quan yếu tố nào?",
+   "a": "Ngạt chu sinh, hạ thân nhiệt điều trị, hít phân su, chấn thương sản khoa; nốt cứng thường xuất hiện ngày 2–21."
+  },
+  {
+   "q": "Xơ cứng bì sơ sinh: đặc điểm thời gian và đối tượng?",
+   "a": "Rất hiếm, thường xuất hiện trong 1–2 tuần đầu, chủ yếu ở trẻ non tháng."
+  },
+  {
+   "q": "Pemphigus vulgaris truyền qua nhau thai: tỷ lệ trẻ không bị ảnh hưởng khi sinh?",
+   "a": "Khoảng một phần ba trẻ sinh ra từ mẹ bệnh không có tổn thương khi sinh."
+  },
+  {
+   "q": "Nhiễm Candida bẩm sinh: nguồn gốc thường gặp?",
+   "a": "Viêm màng ối - đệm do Candida ở người mẹ, lây ngược dòng từ đường sinh dục."
+  },
+  {
+   "q": "Giang mai bẩm sinh: tỷ lệ có biểu hiện da?",
+   "a": "Khoảng 40% trẻ mắc giang mai bẩm sinh có da bị ảnh hưởng trên lâm sàng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bé trai 2 ngày tuổi, khỏe mạnh, có các dát đỏ dạng mảng rải rác trên thân, vài sẩn có mụn mủ nhỏ và bạch cầu ái toan máu tăng. Xử trí phù hợp nhất là?",
+   "o": [
+    "Aciclovir tĩnh mạch ngay",
+    "Kháng sinh toàn thân 14 ngày",
+    "Theo dõi, không cần điều trị đặc hiệu",
+    "Corticosteroid toàn thân liều cao"
+   ],
+   "a": 2,
+   "e": "Đỏ da nhiễm độc tự hồi phục và trẻ thường khỏe mạnh, nên chỉ theo dõi. Vẫn phải loại trừ HSV, thủy đậu và chốc sơ sinh.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Hồi phục tự nhiên xảy ra nhanh chóng, thường trong vòng 3 ngày, nhưng đôi khi quan sát thấy tái phát và đã được báo cáo muộn nhất vào tuần thứ sáu của cuộc đời."
+  },
+  {
+   "q": "Trẻ sinh non 31 tuần, cân 1,4 kg, có phát ban dát đỏ thoáng qua. Nhận định nào hợp lý nhất?",
+   "o": [
+    "Chắc chắn là đỏ da nhiễm độc vì đây là phát ban thường gặp nhất",
+    "Ít nghĩ đến đỏ da nhiễm độc vì bệnh hầu như không gặp ở trẻ sinh non hoặc cân dưới 2,5 kg",
+    "Chắc chắn là chốc bóng nước do tụ cầu nên cần kháng sinh ngay",
+    "Chắc chắn là nhiễm HSV nên cần aciclovir ngay"
+   ],
+   "a": 1,
+   "e": "Đỏ da nhiễm độc hầu như không thấy ở trẻ sinh non hoặc cân dưới 2,5 kg, nên cần nghĩ đến chẩn đoán khác.",
+   "kp": 1,
+   "lvl": "hieu",
+   "ev": "Nó hầu như không bao giờ được nhìn thấy ở trẻ sinh non hoặc những trẻ có cân nặng dưới 2.5 kg."
+  },
+  {
+   "q": "Trẻ 7 ngày tuổi có nhiều mụn nước nông, thành mỏng, trong suốt, đường kính 1–2 mm ở vùng cánh tay trên, không kèm quầng đỏ. Chẩn đoán phù hợp nhất là?",
+   "o": [
+    "Herpes simplex sơ sinh",
+    "Rôm sảy tinh thể",
+    "Chốc bóng nước",
+    "Hội chứng bong vảy da do tụ cầu"
+   ],
+   "a": 1,
+   "e": "Rôm tinh thể là mụn nước nhỏ, trong, không có quầng đỏ, thường vỡ trong 24 giờ.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Rôm tinh thể biểu hiện như các đợt mụn nước nông, thành mỏng, trong suốt, đường kính 1–2 mm, không kèm theo đỏ da, trông giống như những giọt nước"
+  },
+  {
+   "q": "Mẹ có kháng thể Ro, trẻ sơ sinh có dát đỏ hình nhẫn ở mặt, trán và thái dương kèm bong vảy. Ngoài da, cơ quan cần theo dõi đặc biệt là?",
+   "o": [
+    "Thận",
+    "Ruột non",
+    "Xương",
+    "Tim"
+   ],
+   "a": 3,
+   "e": "Lupus ban đỏ sơ sinh có thể kèm tổn thương tim, nên cần theo dõi tim ngoài việc theo dõi da.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Hầu hết trẻ sơ sinh mắc LE sơ sinh có tổn thương ở da (90%) hoặc tổn thương ở tim (1%); khoảng 8% có cả hai"
+  },
+  {
+   "q": "Bé 10 ngày tuổi có vết loét bẩm sinh và mụn nước thành chùm trên da đầu và mặt, nghi nhiễm HSV. Nhận định nào đúng nhất?",
+   "o": [
+    "Thường tự lành trong 3 ngày, không cần điều trị",
+    "Nhiễm trùng nặng với tỷ lệ tử vong cao",
+    "Bệnh chỉ ở da, không cần đánh giá toàn thân",
+    "Chỉ gặp ở trẻ đủ tháng có mẹ biết rõ mình bị herpes sinh dục"
+   ],
+   "a": 1,
+   "e": "Nhiễm HSV sơ sinh nặng, tỷ lệ tử vong cao, nên cần điều trị và đánh giá sớm.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Nhiễm virus herpes simplex (HSV) ở trẻ sơ sinh nhìn chung là một bệnh cảnh nặng nề với tỷ lệ tử vong cao"
+  },
+  {
+   "q": "Bé 3 ngày tuổi sốt, quấy khóc, da đỏ lan nhanh và đau rát khi chạm, vài ngày sau bong tróc như bị bỏng nước sôi. Cơ chế gây bệnh chủ yếu là?",
+   "o": [
+    "Độc tố ly thượng bì do S. aureus",
+    "Nội độc tố của E. coli đường ruột",
+    "Phản ứng quá mẫn type IV với thuốc",
+    "Tự kháng thể IgE chống biểu bì"
+   ],
+   "a": 0,
+   "e": "Hội chứng bong vảy da do tụ cầu do độc tố ly thượng bì của một số chủng S. aureus gây ra.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Bệnh do các độc tố ly thượng bì (epidermolytic toxins) A và/hoặc B gây ra, được sản xuất bởi một số chủng S. aureus"
+  },
+  {
+   "q": "Bé 5 ngày tuổi được nghi hội chứng bong vảy da do tụ cầu. Lựa chọn kháng sinh hợp lý nhất?",
+   "o": [
+    "Fluconazole đường uống trong 14 ngày",
+    "Aciclovir đường tĩnh mạch liều cao",
+    "Co-amoxiclav (penicillin kháng penicillinase)",
+    "Corticosteroid toàn thân đơn thuần kéo dài"
+   ],
+   "a": 2,
+   "e": "Bệnh do tụ cầu, nên dùng kháng sinh phù hợp với tụ cầu như penicillin kháng penicillinase hoặc cephalosporin.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Điều trị bằng thuốc tương tự penicillin kháng penicillinase, chẳng hạn như co-amoxiclav, hoặc bằng cephalosporin hoặc natri fusidate"
+  },
+  {
+   "q": "Trẻ sơ sinh có phát ban dát, sẩn và nốt đỏ tím lan rộng ngay khi sinh, có chấm xuất huyết trên bề mặt tổn thương. Phát ban này phản ánh cơ chế nào?",
+   "o": [
+    "Lắng đọng IgA trong thành mạch",
+    "Thâm nhiễm bạch cầu đơn nhân ở thượng bì",
+    "Thoái hóa mỡ dưới da do lạnh",
+    "Sinh hồng cầu tại trung bì"
+   ],
+   "a": 3,
+   "e": "Phát ban bánh xốp việt quất phản ánh sinh hồng cầu tại trung bì, gặp trong một số nhiễm trùng và rối loạn huyết học bẩm sinh.",
+   "kp": 7,
+   "lvl": "hieu",
+   "ev": "phản ánh tình trạng sinh hồng cầu tại trung bì"
+  },
+  {
+   "q": "Bé trai đủ tháng có ngạt chu sinh, đến ngày thứ 6 có nốt cứng dưới da ở mông và đùi, da đỏ tím. Chẩn đoán phù hợp nhất là?",
+   "o": [
+    "Xơ cứng bì sơ sinh",
+    "Hoại tử mỡ dưới da ở trẻ sơ sinh",
+    "Nhiễm Candida bẩm sinh",
+    "Đỏ da nhiễm độc ở trẻ sơ sinh"
+   ],
+   "a": 1,
+   "e": "Hoại tử mỡ dưới da thường liên quan ngạt chu sinh và chấn thương sản khoa, nốt cứng hay xuất hiện từ ngày 2 đến ngày 21.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Tình trạng dày lên dạng cục của các mô dưới da thường được phát hiện lần đầu tiên giữa ngày thứ 2 và ngày thứ 21 của cuộc đời."
+  },
+  {
+   "q": "Trẻ non tháng 1 tuần tuổi có da cứng dạng gỗ toàn thân. Nhận định đúng nhất về bệnh này?",
+   "o": [
+    "Rất hiếm, thường xuất hiện trong 1–2 tuần đầu, chủ yếu ở trẻ non tháng",
+    "Thường gặp ở trẻ lớn, hiếm khi có ở trẻ sơ sinh",
+    "Luôn kèm sốt cao và ban xuất huyết toàn thân",
+    "Lành tính, tự khỏi trong 24 giờ không để lại dấu vết"
+   ],
+   "a": 0,
+   "e": "Xơ cứng bì sơ sinh rất hiếm, khởi phát trong 1–2 tuần đầu và chủ yếu gặp ở trẻ non tháng.",
+   "kp": 9,
+   "lvl": "hieu",
+   "ev": "Xơ cứng bì sơ sinh là một rối loạn rất hiếm gặp, hầu như luôn xuất hiện trong 1–2 tuần đầu đời"
+  },
+  {
+   "q": "Mẹ mắc pemphigus vulgaris, trẻ sơ sinh được sinh ra. Nhận định nào đúng?",
+   "o": [
+    "Tất cả trẻ đều có bọng nước khi sinh",
+    "Khoảng một phần ba trẻ không bị ảnh hưởng khi sinh",
+    "Trẻ không bao giờ bị ảnh hưởng vì IgG không qua nhau thai",
+    "Tổn thương chỉ xuất hiện sau 6 tháng tuổi"
+   ],
+   "a": 1,
+   "e": "Pemphigus truyền qua nhau thai không phải lúc nào cũng gây tổn thương khi sinh; khoảng một phần ba trẻ không bị ảnh hưởng.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Khoảng một phần ba trẻ sơ sinh sinh ra từ các bà mẹ mắc bệnh pemphigus không bị ảnh hưởng khi sinh"
+  },
+  {
+   "q": "Phát ban lan rộng ngay khi sinh ở trẻ sơ sinh, tiến triển thành mụn nước rồi mụn mủ. Nguyên nhân thường gợi ý là?",
+   "o": [
+    "Thiếu hụt IgE ở người mẹ",
+    "Tăng bạch cầu ái toan do thuốc ở mẹ",
+    "Viêm màng ối - đệm do Candida ở người mẹ",
+    "Phản ứng quang độc của liệu pháp ánh sáng"
+   ],
+   "a": 2,
+   "e": "Nhiễm Candida bẩm sinh thường phản ánh viêm màng ối - đệm do Candida ở người mẹ.",
+   "kp": 11,
+   "lvl": "hieu",
+   "ev": "nhìn chung được cho là phản ánh tình trạng viêm màng ối - đệm do Candida"
+  },
+  {
+   "q": "Trẻ 4 tuần tuổi có tổn thương hồng ban tróc vảy hình đồng xu. Cần nghĩ đến chẩn đoán nào?",
+   "o": [
+    "Giang mai bẩm sinh",
+    "Viêm da tã",
+    "Ghẻ",
+    "Nấm da đầu"
+   ],
+   "a": 0,
+   "e": "Hồng ban tróc vảy hình đồng xu ở trẻ sơ sinh gợi ý giang mai bẩm sinh, nên cần xét nghiệm tìm giang mai.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Da bị ảnh hưởng trên lâm sàng ở khoảng 40% trẻ sơ sinh mắc bệnh giang mai bẩm sinh"
+  },
+  {
+   "q": "Bé 12 ngày tuổi sinh ngạt, có các nốt cứng dưới da đỏ tím ở mông và vai, được chẩn đoán hoại tử mỡ dưới da. Xét nghiệm cần theo dõi định kỳ trong tối đa 3 tháng là?",
+   "o": [
+    "Canxi huyết thanh",
+    "Glucose máu",
+    "Bilirubin toàn phần",
+    "Kali huyết thanh"
+   ],
+   "a": 0,
+   "e": "Tăng canxi máu gặp khoảng 25% ca và có thể xuất hiện muộn nên cần đo canxi mỗi 2–3 tuần.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Tất cả trẻ sơ sinh từng bị hoại tử mỡ dưới da cần được đo nồng độ canxi huyết thanh khi đến khám và mỗi 2–3 tuần trong tối đa 3 tháng"
+  },
+  {
+   "q": "Mẹ bị thủy đậu 2 ngày trước khi sinh; trẻ sơ sinh chưa có triệu chứng. Biện pháp dự phòng được khuyến cáo là?",
+   "o": [
+    "VZIg cho trẻ sơ sinh",
+    "Corticosteroid toàn thân cho trẻ",
+    "Kháng sinh penicillin kháng penicillinase",
+    "Chỉ theo dõi, không can thiệp vì có kháng thể mẹ truyền"
+   ],
+   "a": 0,
+   "e": "Mẹ nhiễm trong vòng 4 ngày trước/sau sinh thì trẻ thiếu bảo vệ miễn dịch từ mẹ, tử vong tới 30%; khuyến cáo VZIg.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Khi người mẹ bị nhiễm trùng tại thời điểm này, VZIg được khuyến cáo sử dụng cho trẻ sơ sinh."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c114_01",
+   "img": "c114_01",
+   "kind": "lamsang",
+   "q": "Hình cho thấy phát ban trên thân mình của trẻ sơ sinh, kèm cận cảnh. Chẩn đoán phù hợp nhất là?",
+   "o": [
+    "Đỏ da nhiễm độc ở trẻ sơ sinh",
+    "Chốc bóng nước",
+    "Hội chứng bong vảy da do tụ cầu",
+    "Hoại tử mỡ dưới da"
+   ],
+   "a": 0,
+   "e": "Hình mô tả phát ban thân mình của đỏ da nhiễm độc ở trẻ sơ sinh.",
+   "cap": "Hình 114-1: (a) Phát ban trên thân mình của đỏ da nhiễm độc ở trẻ sơ sinh. (b) Cận cảnh phát ban trên thân mình.",
+   "ev": "Hình 114-1: (a) Phát ban trên thân mình của đỏ da nhiễm độc ở trẻ sơ sinh. (b) Cận cảnh phát ban trên thân mình."
+  },
+  {
+   "id": "c114_03",
+   "img": "c114_03",
+   "kind": "lamsang",
+   "q": "Trẻ 4 tháng tuổi có các tổn thương mờ dần quanh ổ mắt, kèm teo da còn sót lại như hình. Chẩn đoán phù hợp nhất là?",
+   "o": [
+    "Viêm da tiết bã",
+    "Bệnh Kawasaki",
+    "Lupus ban đỏ sơ sinh",
+    "Rôm sảy đỏ"
+   ],
+   "a": 2,
+   "e": "Hình mô tả lupus ban đỏ sơ sinh với tổn thương quanh ổ mắt và teo da còn lại.",
+   "cap": "Hình 114-3: Lupus ban đỏ sơ sinh cho thấy các tổn thương mờ dần ở mặt trong sự phân bố quanh ổ mắt đặc trưng, kèm teo da còn sót lại, ở một trẻ nhũ nhi 4 tháng tuổi.",
+   "ev": "Hình 114-3: Lupus ban đỏ sơ sinh cho thấy các tổn thương mờ dần ở mặt trong sự phân bố quanh ổ mắt đặc trưng, kèm teo da còn sót lại, ở một trẻ nhũ nhi 4 tháng tuổi."
+  },
+  {
+   "id": "c114_06",
+   "img": "c114_06",
+   "kind": "lamsang",
+   "q": "Trẻ 10 ngày tuổi có vết loét bẩm sinh và để lại sẹo, teo da như hình. Chẩn đoán phù hợp nhất là?",
+   "o": [
+    "Giang mai bẩm sinh",
+    "Nhiễm herpes simplex sơ sinh",
+    "Thủy đậu bẩm sinh",
+    "Chốc bóng nước"
+   ],
+   "a": 1,
+   "e": "Hình mô tả nhiễm herpes simplex sơ sinh với vết loét bẩm sinh và sẹo.",
+   "cap": "Hình 114-6: Nhiễm herpes simplex sơ sinh biểu hiện vết loét bẩm sinh và sẹo lúc 10 ngày tuổi. Trẻ sơ sinh này đã đáp ứng nhanh chóng với liệu pháp aciclovir và hiện hoàn toàn khỏe mạnh ngoại trừ tình trạng teo da còn lại.",
+   "ev": "Hình 114-6: Nhiễm herpes simplex sơ sinh biểu hiện vết loét bẩm sinh và sẹo lúc 10 ngày tuổi. Trẻ sơ sinh này đã đáp ứng nhanh chóng với liệu pháp aciclovir và hiện hoàn toàn khỏe mạnh ngoại trừ tình trạng teo da còn lại."
+  },
+  {
+   "id": "c114_07",
+   "img": "c114_07",
+   "kind": "lamsang",
+   "q": "Trẻ 4 tuần tuổi có hồng ban tróc vảy hình đồng xu như hình. Chẩn đoán phù hợp nhất là?",
+   "o": [
+    "Vảy nến ở trẻ nhũ nhi",
+    "Giang mai bẩm sinh",
+    "Nấm thân",
+    "Ghẻ"
+   ],
+   "a": 1,
+   "e": "Hình mô tả giang mai bẩm sinh với hồng ban tróc vảy hình đồng xu.",
+   "cap": "Hình 114-7: Giang mai bẩm sinh biểu hiện các tổn thương hồng ban tróc vảy hình đồng xu ở một trẻ sơ sinh 4 tuần tuổi.",
+   "ev": "Hình 114-7: Giang mai bẩm sinh biểu hiện các tổn thương hồng ban tróc vảy hình đồng xu ở một trẻ sơ sinh 4 tuần tuổi."
+  },
+  {
+   "id": "c114_04",
+   "img": "c114_04",
+   "kind": "lamsang",
+   "q": "Trẻ sơ sinh có các mảng đỏ và tím sẫm ở vai, cánh tay và mông như hình. Chẩn đoán phù hợp nhất là?",
+   "o": [
+    "Hoại tử mỡ dưới da ở trẻ sơ sinh",
+    "Xơ cứng bì sơ sinh",
+    "Viêm mô mỡ do lạnh ở má",
+    "Đỏ da nhiễm độc ở trẻ sơ sinh"
+   ],
+   "a": 0,
+   "e": "Hình mô tả hoại tử mỡ dưới da với các mảng đỏ và tím sẫm ở vai, cánh tay, mông.",
+   "cap": "Hình 114-4: Hoại tử mỡ dưới da ở trẻ sơ sinh biểu hiện các mảng màu đỏ và tím sẫm liên quan đến vai, cánh tay và mông. Ảnh do TS. Luis Requena cung cấp.",
+   "ev": "Hình 114-4: Hoại tử mỡ dưới da ở trẻ sơ sinh biểu hiện các mảng màu đỏ và tím sẫm liên quan đến vai, cánh tay và mông. Ảnh do TS. Luis Requena cung cấp."
+  }
+ ],
+ "gen": "claude-haiku+sonnet"
+}

@@ -1,0 +1,398 @@
+{
+  "ch": 140,
+  "section": 12,
+  "title_vi": "Ung thư biểu mô tế bào đáy (Basal cell carcinoma)",
+  "title_en": "Basal Cell Carcinoma",
+  "src": "Rook 10th ed (bản dịch VN)",
+  "updated": "2026-11-29",
+  "objectives": [
+    "Nêu tầm quan trọng dịch tễ của BCC và các yếu tố nguy cơ chính",
+    "Nhận biết các biểu hiện lâm sàng và các thể BCC đặc trưng",
+    "Nhận ra dấu hiệu tiến triển như xâm lấn quanh dây thần kinh và bỏ bê điều trị",
+    "Nêu vai trò của lâm sàng, soi da và sinh thiết trong chẩn đoán BCC",
+    "Chọn phương pháp điều trị phù hợp với nguy cơ, ưu tiên phẫu thuật và cryotherapy cho BCC nguy cơ thấp"
+  ],
+  "read": [
+    {
+      "t": "Định nghĩa và dịch tễ BCC"
+    },
+    {
+      "t": "Yếu tố nguy cơ và sinh bệnh học"
+    },
+    {
+      "t": "Giải phẫu bệnh và mô hình tăng trưởng"
+    },
+    {
+      "t": "Biểu hiện lâm sàng và các thể BCC"
+    },
+    {
+      "t": "Các dấu hiệu tiến triển và xâm lấn"
+    },
+    {
+      "t": "Chẩn đoán phân biệt và chẩn đoán"
+    },
+    {
+      "t": "Điều trị theo phân tầng nguy cơ"
+    },
+    {
+      "t": "Hội chứng BCC dạng bớt và các hội chứng di truyền"
+    }
+  ],
+  "points": [
+    {
+      "q": "BCC là gì trong các bệnh ác tính?",
+      "a": "Bệnh ác tính phổ biến nhất ở người."
+    },
+    {
+      "q": "Gánh nặng BCC so với ung thư khác?",
+      "a": "Gần bằng tổng các ung thư khác cộng lại."
+    },
+    {
+      "q": "Tuổi và BCC?",
+      "a": "80% xảy ra ở người từ 60 tuổi trở lên."
+    },
+    {
+      "q": "Nguy cơ BCC mới sau BCC đầu?",
+      "a": "29,2% sau 5 năm."
+    },
+    {
+      "q": "Yếu tố nguy cơ chính?",
+      "a": "Phơi nhiễm UV và khuynh hướng di truyền."
+    },
+    {
+      "q": "BCC và SCC ở ghép tạng?",
+      "a": "Tỷ lệ đảo ngược; SCC thường gặp hơn ở ức chế miễn dịch."
+    },
+    {
+      "q": "Tiền ác tính của BCC?",
+      "a": "Không có giai đoạn tiền ác tính được công nhận."
+    },
+    {
+      "q": "Vị trí BCC?",
+      "a": "Khoảng 80% ở đầu và cổ."
+    },
+    {
+      "q": "Các thể lâm sàng BCC?",
+      "a": "Thể nốt, thể nông, thể xơ cứng, thể loét."
+    },
+    {
+      "q": "Xâm lấn quanh dây thần kinh?",
+      "a": "Dấu hiệu tính hung hăng gia tăng."
+    },
+    {
+      "q": "Bỏ bê điều trị?",
+      "a": "Yếu tố nguy cơ bệnh tiến triển và di căn."
+    },
+    {
+      "q": "Chẩn đoán BCC?",
+      "a": "Chủ yếu dựa vào lâm sàng; sinh thiết khi thách thức."
+    },
+    {
+      "q": "Vai trò soi da?",
+      "a": "Bổ trợ lâm sàng không thể thiếu."
+    },
+    {
+      "q": "Điều trị tốt nhất BCC?",
+      "a": "Phẫu thuật; xạ trị là thay thế hoặc bổ trợ chọn lọc."
+    },
+    {
+      "q": "Phẫu thuật lạnh bằng nitơ?",
+      "a": "Thích hợp cho một số BCC nguyên phát nguy cơ thấp."
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Theo nguồn, ung thư nào được mô tả là bệnh ác tính phổ biến nhất ở người?",
+      "o": [
+        "Ung thư biểu mô tế bào vảy (SCC)",
+        "Melanoma ác tính",
+        "Ung thư biểu mô tế bào đáy (BCC)",
+        "U lympho tế bào T ở da"
+      ],
+      "a": 2,
+      "e": "BCC là bệnh ác tính phổ biến nhất ở người.",
+      "kp": 0,
+      "lvl": "hieu",
+      "ev": "Ung thư biểu mô tế bào đáy (BCC) là bệnh ác tính phổ biến nhất ở người."
+    },
+    {
+      "q": "Một bác sĩ muốn so sánh gánh nặng BCC với các ung thư khác. Theo nguồn, BCC phổ biến đến mức nào?",
+      "o": [
+        "Gần bằng mọi ung thư khác ở người cộng lại",
+        "Khoảng một phần mười tổng số ung thư",
+        "Ngang với ung thư vú ở nữ",
+        "Ít phổ biến hơn melanoma"
+      ],
+      "a": 0,
+      "e": "BCC phổ biến gần bằng tất cả các bệnh ung thư khác ở người cộng lại.",
+      "kp": 1,
+      "lvl": "apdung",
+      "ev": "Ung thư biểu mô tế bào đáy phổ biến gần bằng tất cả các bệnh ung thư khác ở người cộng lại"
+    },
+    {
+      "q": "Nam 72 tuổi vừa được chẩn đoán BCC đầu tiên. Theo nguồn, tuổi có liên quan thế nào?",
+      "o": [
+        "80% xảy ra ở người dưới 40 tuổi",
+        "Phân bố đều giữa các nhóm tuổi trưởng thành",
+        "Đa số xảy ra ở tuổi 40–50",
+        "80% xảy ra từ 60 tuổi trở lên"
+      ],
+      "a": 3,
+      "e": "Khoảng 80% các trường hợp BCC xảy ra ở người từ 60 tuổi trở lên.",
+      "kp": 2,
+      "lvl": "apdung",
+      "ev": "Thật vậy, 80% các trường hợp xảy ra ở những người từ 60 tuổi trở lên"
+    },
+    {
+      "q": "Bệnh nhân BCC hỏi nguy cơ có thêm tổn thương BCC mới. Theo nguồn, nguy cơ tích lũy sau 5 năm là bao nhiêu?",
+      "o": [
+        "8%",
+        "1,5%",
+        "29,2%",
+        "60%"
+      ],
+      "a": 2,
+      "e": "Nguy cơ tích lũy sau 5 năm phát triển một hoặc nhiều BCC tiếp theo là 29,2%.",
+      "kp": 3,
+      "lvl": "apdung",
+      "ev": "Nguy cơ tích lũy sau 5 năm phát triển một hoặc nhiều BCC tiếp theo là 29,2%"
+    },
+    {
+      "q": "Người da Fitzpatrick I sống nhiều nắng bị BCC. Theo nguồn, các yếu tố nguy cơ chính của BCC là gì?",
+      "o": [
+        "Hút thuốc lá và rượu",
+        "Phơi nhiễm UV và khuynh hướng di truyền",
+        "Nhiễm HPV mạn tính và hút thuốc lá",
+        "Chế độ ăn nhiều mỡ và béo phì"
+      ],
+      "a": 1,
+      "e": "Các yếu tố nguy cơ chính cho sự phát triển BCC là phơi nhiễm ánh sáng UV và khuynh hướng di truyền.",
+      "kp": 4,
+      "lvl": "apdung",
+      "ev": "Các yếu tố nguy cơ chính cho sự phát triển BCC là phơi nhiễm ánh sáng UV và khuynh hướng di truyền."
+    },
+    {
+      "q": "Bệnh nhân nhận ghép tạng đặc bị ung thư biểu mô da. Theo nguồn, loại nào thường gặp hơn ở nhóm ức chế miễn dịch?",
+      "o": [
+        "BCC vẫn thường gặp hơn SCC",
+        "BCC và SCC gặp tần suất ngang nhau",
+        "SCC thường gặp hơn BCC (tỷ lệ đảo ngược)",
+        "Melanoma thường gặp hơn cả BCC và SCC"
+      ],
+      "a": 2,
+      "e": "Tỷ lệ BCC so với SCC đảo ngược ở người ức chế miễn dịch, nơi SCC xảy ra thường xuyên hơn.",
+      "kp": 5,
+      "lvl": "apdung",
+      "ev": "Tỷ lệ này đảo ngược ở những bệnh nhân bị ức chế miễn dịch chẳng hạn như những người nhận ghép tạng đặc, nơi SCC xảy ra thường xuyên hơn"
+    },
+    {
+      "q": "Theo nguồn, BCC có giai đoạn tiền ác tính được công nhận hay không?",
+      "o": [
+        "Không có giai đoạn tiền ác tính được công nhận",
+        "Có, là dày sừng quang hóa",
+        "Có, là bớt tế bào hắc tố",
+        "Có, là tăng sản tuyến bã"
+      ],
+      "a": 0,
+      "e": "Không giống SCC, BCC không có giai đoạn tiền ác tính được công nhận.",
+      "kp": 6,
+      "lvl": "hieu",
+      "ev": "Không giống như SCC, không có giai đoạn tiền ác tính được công nhận của BCC."
+    },
+    {
+      "q": "Người 68 tuổi có một nốt nhỏ trong mờ ở má, bác sĩ muốn biết vị trí thường gặp của BCC. Theo nguồn, tỷ lệ BCC ở đầu và cổ là bao nhiêu?",
+      "o": [
+        "Khoảng 20%",
+        "Khoảng 80%",
+        "Khoảng 50%",
+        "Dưới 5%"
+      ],
+      "a": 1,
+      "e": "Khoảng 80% tất cả các BCC xảy ra ở đầu và cổ.",
+      "kp": 7,
+      "lvl": "apdung",
+      "ev": "Khoảng 80% tất cả các BCC xảy ra ở đầu và cổ, và chẩn đoán lâm sàng tương đối đơn giản"
+    },
+    {
+      "q": "Theo nguồn, các thể lâm sàng đặc trưng của BCC dễ phân loại gồm những thể nào?",
+      "o": [
+        "Thể sừng hóa, thể mụn cóc, thể sắc tố đen",
+        "Thể nang bã, thể tuyến mồ hôi, thể lông",
+        "Thể nốt, thể nông, thể xơ cứng (morphoeic) và thể loét",
+        "Thể mụn nước, thể sẩn, thể mảng vảy"
+      ],
+      "a": 2,
+      "e": "Các thể đặc trưng lâm sàng gồm thể nốt, thể nông, thể xơ cứng và thể loét.",
+      "kp": 8,
+      "lvl": "hieu",
+      "ev": "Chúng bao gồm các thể nốt, thể nông, thể xơ cứng (morphoeic) và thể loét"
+    },
+    {
+      "q": "Bệnh nhân BCC có xâm lấn quanh dây thần kinh (PNI). Theo nguồn, dấu hiệu này gợi ý điều gì?",
+      "o": [
+        "BCC thể nông, tiên lượng tốt",
+        "Tính hung hăng gia tăng của BCC",
+        "Dấu hiệu BCC sắp tự thoái triển",
+        "Có đồng thời SCC trong tổn thương"
+      ],
+      "a": 1,
+      "e": "Xâm lấn quanh dây thần kinh là dấu hiệu cho thấy tính hung hăng gia tăng của BCC.",
+      "kp": 9,
+      "lvl": "apdung",
+      "ev": "Xâm lấn quanh dây thần kinh (PNI) là một dấu hiệu cho thấy tính hung hăng gia tăng của BCC."
+    },
+    {
+      "q": "Bệnh nhân BCC lớn bỏ bê điều trị nhiều năm vì sợ thủ thuật. Theo nguồn, sự bỏ bê này thuộc nhóm nào?",
+      "o": [
+        "Yếu tố nguy cơ của bệnh tiến triển và di căn",
+        "Yếu tố bảo vệ làm giảm tái phát",
+        "Dấu hiệu chẩn đoán xác định",
+        "Chỉ định phẫu thuật Mohs bắt buộc"
+      ],
+      "a": 0,
+      "e": "Các yếu tố nguy cơ của bệnh tiến triển và di căn bao gồm sự bỏ bê kéo dài.",
+      "kp": 10,
+      "lvl": "apdung",
+      "ev": "Các yếu tố nguy cơ của bệnh tiến triển (Hình 140-8) và di căn bao gồm sự bỏ bê kéo dài"
+    },
+    {
+      "q": "Theo nguồn, chẩn đoán BCC chủ yếu dựa vào yếu tố nào?",
+      "o": [
+        "Xét nghiệm CEA trong máu",
+        "PET toàn thân bắt buộc",
+        "Kháng thể HPV trong huyết thanh",
+        "Lâm sàng"
+      ],
+      "a": 3,
+      "e": "Chẩn đoán BCC chủ yếu dựa vào lâm sàng; sinh thiết khi lâm sàng khó.",
+      "kp": 11,
+      "lvl": "hieu",
+      "ev": "Chẩn đoán BCC chủ yếu dựa vào lâm sàng."
+    },
+    {
+      "q": "Bác sĩ soi da một tổn thương nghi BCC. Theo nguồn, vai trò của soi da là gì?",
+      "o": [
+        "Thay thế hoàn toàn sinh thiết mô học",
+        "Phương tiện bổ trợ lâm sàng không thể thiếu trong chẩn đoán",
+        "Chỉ dùng để đo độ sâu tổn thương",
+        "Không có giá trị trong chẩn đoán"
+      ],
+      "a": 1,
+      "e": "Soi da là phương tiện bổ trợ lâm sàng không thể thiếu trong chẩn đoán BCC.",
+      "kp": 12,
+      "lvl": "apdung",
+      "ev": "Soi da sử dụng ánh sáng không phân cực hoặc phân cực chéo là một phương tiện bổ trợ lâm sàng không thể thiếu trong chẩn đoán BCC"
+    },
+    {
+      "q": "Một BCC cần điều trị. Theo nguồn, phương pháp nào cho kết quả tốt nhất dựa trên bằng chứng của y văn?",
+      "o": [
+        "Bôi imiquimod đơn thuần",
+        "Theo dõi không can thiệp",
+        "Phẫu thuật",
+        "Xạ trị là lựa chọn đầu tiên luôn luôn"
+      ],
+      "a": 2,
+      "e": "Các kết quả tốt nhất trong điều trị BCC đạt được bằng phẫu thuật; xạ trị là thay thế hoặc bổ trợ có chọn lọc.",
+      "kp": 13,
+      "lvl": "apdung",
+      "ev": "các kết quả tốt nhất trong điều trị BCC đạt được bằng phẫu thuật"
+    },
+    {
+      "q": "Bệnh nhân BCC nguy cơ thấp ở vùng mặt. Theo nguồn, phẫu thuật lạnh bằng nitơ lỏng thích hợp cho nhóm nào?",
+      "o": [
+        "Một số BCC nguyên phát nguy cơ thấp",
+        "BCC tái phát nhiều lần sau xạ trị",
+        "BCC xâm lấn xương sọ",
+        "BCC đã di căn hạch"
+      ],
+      "a": 0,
+      "e": "Phẫu thuật lạnh bằng nitơ lỏng được coi là thích hợp cho một số BCC nguyên phát nguy cơ thấp.",
+      "kp": 14,
+      "lvl": "apdung",
+      "ev": "phẫu thuật lạnh bằng nitơ lỏng được coi là thích hợp cho việc điều trị một số BCC nguyên phát nguy cơ thấp"
+    }
+  ],
+  "imgq": [
+    {
+      "id": "c140_02",
+      "img": "c140_02",
+      "kind": "sodo",
+      "q": "Hình 140-2 mô tả con đường truyền tín hiệu nào trong sinh bệnh học BCC?",
+      "o": [
+        "Con đường sonic hedgehog (SHH)",
+        "Con đường Wnt/β-catenin",
+        "Con đường Notch",
+        "Con đường TGF-β"
+      ],
+      "a": 0,
+      "e": "Chú thích: con đường SHH trong sinh bệnh học BCC.",
+      "cap": "Hình 140-2: Con đường sonic hedgehog (SHH) trong sinh bệnh học của ung thư biểu mô tế bào đáy",
+      "ev": "Hình 140-2: Con đường sonic hedgehog (SHH) trong sinh bệnh học của ung thư biểu mô tế bào đáy"
+    },
+    {
+      "id": "c140_04",
+      "img": "c140_04",
+      "kind": "lamsang",
+      "q": "Hình lâm sàng 140-4 là thể BCC nào?",
+      "o": [
+        "Thể nốt",
+        "Thể tăng sắc tố",
+        "Thể nông",
+        "Thể xơ cứng"
+      ],
+      "a": 1,
+      "e": "Chú thích: BCC thể tăng sắc tố.",
+      "cap": "Hình 140-4: Ung thư biểu mô tế bào đáy thể tăng sắc tố",
+      "ev": "Hình 140-4: Ung thư biểu mô tế bào đáy thể tăng sắc tố"
+    },
+    {
+      "id": "c140_07",
+      "img": "c140_07",
+      "kind": "lamsang",
+      "q": "Hình lâm sàng 140-7 là thể BCC nào?",
+      "o": [
+        "BCC bị loét",
+        "BCC thể nông",
+        "BCC thể xơ cứng",
+        "BCC thể tăng sắc tố"
+      ],
+      "a": 0,
+      "e": "Chú thích: BCC bị loét.",
+      "cap": "Hình 140-7: Ung thư biểu mô tế bào đáy bị loét",
+      "ev": "Hình 140-7: Ung thư biểu mô tế bào đáy bị loét"
+    },
+    {
+      "id": "c140_08",
+      "img": "c140_08",
+      "kind": "lamsang",
+      "q": "Hình 140-8 minh họa diễn tiến nào của BCC?",
+      "o": [
+        "BCC thể nông ở thân mình",
+        "BCC tăng sắc tố nhỏ ở má",
+        "BCC thể nốt chưa loét ở mũi",
+        "BCC tiến triển với xâm lấn hốc mắt"
+      ],
+      "a": 3,
+      "e": "Chú thích: BCC tiến triển với sự xâm lấn hốc mắt.",
+      "cap": "Hình 140-8: Ung thư biểu mô tế bào đáy tiến triển với sự xâm lấn hốc mắt",
+      "ev": "Hình 140-8: Ung thư biểu mô tế bào đáy tiến triển với sự xâm lấn hốc mắt"
+    },
+    {
+      "id": "c140_09",
+      "img": "c140_09",
+      "kind": "dermoscopy",
+      "q": "Hình 140-9 trình bày loại hình ảnh nào?",
+      "o": [
+        "Hình ảnh soi da của melanoma",
+        "Hình ảnh soi da của dày sừng tiết bã",
+        "Hình ảnh soi da của BCC",
+        "Hình ảnh soi da của SCC"
+      ],
+      "a": 2,
+      "e": "Chú thích: các hình ảnh soi da của BCC.",
+      "cap": "Hình 140-9: Các hình ảnh soi da của ung thư biểu mô tế bào đáy (BCC)",
+      "ev": "Hình 140-9: Các hình ảnh soi da của ung thư biểu mô tế bào đáy (BCC)"
+    }
+  ],
+  "gen": "claude-haiku+sonnet"
+}

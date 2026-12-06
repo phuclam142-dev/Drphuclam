@@ -1,0 +1,382 @@
+{
+ "ch": 8,
+ "section": 1,
+ "title_vi": "Di truyền học và Da",
+ "title_en": "Genetics and the Skin",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Hiểu vai trò của giải trình tự thế hệ mới, điểm nguy cơ đa gen (PRS), ngân hàng sinh học và cơ sở dữ liệu di truyền (OMIM, ENCODE, HCA) trong da liễu",
+  "Phân biệt các khái niệm có tính gia đình, di truyền, bẩm sinh và nắm vững bốn quy luật di truyền Mendel cùng khái niệm độ thâm nhập, biểu hiện và thể khảm tuyến sinh dục",
+  "Phân biệt các dạng đột biến gen (sai nghĩa, vô nghĩa, dịch khung, cắt nối), đa hình, di truyền biểu sinh (methyl hóa DNA) và ứng dụng dược lý di truyền của HLA (như HLA-B1502)",
+  "Giải thích cơ chế thể khảm soma/phân đoạn (loại I, loại II), các đường Blaschko, sự Lyon hoá và ý nghĩa điều trị của thể khảm đảo nghịch",
+  "Vận dụng nguyên lý lập bản đồ liên kết (chỉ số lod), tư vấn di truyền và các phương pháp chẩn đoán trước sinh/tiền làm tổ (gai nhau, chọc ối, PGD/PGH, DNA thai tự do)"
+ ],
+ "read": [
+  {
+   "t": "Những tiến bộ trong di truyền học: giải trình tự thế hệ mới, PRS, ngân hàng sinh học và cơ sở dữ liệu (Advances in genetics)"
+  },
+  {
+   "t": "Danh pháp di truyền y học: tính gia đình, di truyền, bẩm sinh và bệnh lý đơn gen – đa yếu tố (Nosology and principles)"
+  },
+  {
+   "t": "Bốn quy luật di truyền Mendel, biến thể số lượng bản sao (CNV), in vết hệ gen và DNA ty thể"
+  },
+  {
+   "t": "Đột biến nhiễm sắc thể, đột biến gen, đa hình và hiện tượng di truyền biểu sinh (Mutations and disease)"
+  },
+  {
+   "t": "Phức hợp HLA và ứng dụng dược lý di truyền trong da liễu (HLA-B1502)"
+  },
+  {
+   "t": "Thể khảm, sự Lyon hoá, các đường Blaschko và thể khảm đảo nghịch (Mosaicism, Lyonisation and Blaschko)"
+  },
+  {
+   "t": "Phân tích liên kết, giải trình tự bộ gen/exome, đa omics và tư vấn di truyền (Genome sequence and analysis)"
+  },
+  {
+   "t": "Chẩn đoán trước sinh xâm lấn, chẩn đoán tiền làm tổ (PGD/PGH) và xét nghiệm không xâm lấn (Prenatal diagnosis)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Điểm số nguy cơ đa gen (PRS) và các dự án, cơ sở dữ liệu hệ gen lớn?",
+   "a": "PRS ước tính khả năng mắc một tính trạng chỉ dựa trên tổng trọng số các alen di truyền, không tính yếu tố môi trường; kết hợp dược lý di truyền hướng tới y học P4. HGP (1990–2003), ENCODE (chú giải trình tự chức năng), HCA (Bản đồ Tế bào Người đơn bào), UK Biobank (500.000 người), gnomAD, HGMD, LOVD và OMIM (mã MIM 6 chữ số: 1 AD, 2 AR, 3 X, 4 Y, 5 ty thể, 6 NST thường sau 1994)."
+  },
+  {
+   "q": "Phân biệt 'có tính gia đình', 'di truyền' và 'bẩm sinh'?",
+   "a": "Có tính gia đình là tập trung cụm nhiều người thân hơn ngẫu nhiên. Di truyền đòi hỏi truyền biến thể gen qua các thế hệ. Bẩm sinh chỉ là hiện diện lúc sinh hoặc phát hiện trước sinh, có thể không do di truyền (như rubella, dải xơ ối). Nhiều bệnh di truyền khởi phát muộn do trưởng thành mô, phơi nhiễm ngoại sinh, tích tụ độc chất hoặc đột biến soma thứ hai (như NF2)."
+  },
+  {
+   "q": "Bốn quy luật di truyền Mendel, độ thâm nhập và thể khảm tuyến sinh dục?",
+   "a": "AD: biểu hiện ở dị hợp tử, 50% con mắc, có thể gặp độ thâm nhập giảm (người mang gen như II-2 không biểu hiện bệnh nhưng vẫn truyền gen). AR: đồng hợp tử/dị hợp tử kép, 1/4 con mắc, tăng khi hôn nhân cận huyết. XLR: nam bán hợp tử mắc, truyền cho 100% con gái mang gen, không truyền con trai. XLD: gây bệnh ở cả hai giới hoặc gây chết nam bán hợp tử. Nhiều anh chị em mắc bệnh AD khi bố mẹ bình thường gợi ý thể khảm tuyến sinh dục."
+  },
+  {
+   "q": "Biến thể số lượng bản sao (CNV) ở gen FLG, in vết hệ gen và DNA ty thể?",
+   "a": "CNV là sự thay đổi số bản sao gen; riêng trong gen FLG có 10, 11 hoặc 12 đơn vị lặp lại filaggrin (10 đoạn lặp liên quan da khô hơn). In vết hệ gen (genomic imprinting) khiến bản sao từ cha hoặc mẹ biểu hiện khác nhau nhờ methyl hóa cytosine làm giảm biểu hiện gen. DNA ty thể (16,6 kb, 37 gen) mã hóa enzym phosphoryl hóa oxy hóa, di truyền theo dòng mẹ."
+  },
+  {
+   "q": "Bất thường nhiễm sắc thể trong thực hành lâm sàng da liễu?",
+   "a": "Chiếm 7,5% lúc thụ thai (60% sảy thai sớm) và 0,6% lúc sinh; gồm lệch bội (thêm/mất NST) hoặc tái sắp xếp cấu trúc (cân bằng/không cân bằng). Hiếm khi biểu hiện đơn thuần ở da; trẻ có nhiều hơn một bất thường thể chất, đặc biệt kèm chậm phát triển, cần được phân tích nhiễm sắc thể."
+  },
+  {
+   "q": "Các loại đột biến gen phân tử và khái niệm đa hình (polymorphism)?",
+   "a": "Đột biến điểm trong exon gây sai nghĩa (đổi acid amin) hoặc vô nghĩa (tạo bộ ba kết thúc sớm); mất/thêm đoạn không chia hết cho 3 gây dịch khung (frameshift); đột biến còn ảnh hưởng cắt nối mRNA hoặc gây mất/tăng chức năng protein. Đa hình là biến đổi DNA ở người không cùng huyết thống (có thể phổ biến 50% hoặc hiếm <1%), thường không gây bệnh nhưng có thể điều biến biểu hiện bệnh."
+  },
+  {
+   "q": "Di truyền biểu sinh (epigenetics) là gì và ý nghĩa lâm sàng?",
+   "a": "Là những biến đổi hóa học trên DNA (như tăng methyl hóa DNA nhờ DNA methyltransferase và protein liên kết methyl-CpG) làm thay đổi xác suất phiên mã (thường bất hoạt gen) mà không làm thay đổi trình tự DNA. Giải thích sự khác biệt kiểu hình ở cặp sinh đôi cùng trứng và xảy ra thường xuyên hơn đột biến DNA."
+  },
+  {
+   "q": "Phức hợp HLA, ba cơ chế bệnh sinh và sàng lọc HLA-B1502?",
+   "a": "HLA nằm trên cánh ngắn NST 6 (MHC), thừa hưởng theo haplotype từ bố và mẹ. Liên quan bệnh qua 3 cơ chế: bắt chước phân tử, tác động thụ thể gắn thuốc/độc chất, và liên kết di truyền. Người mang alen HLA-B1502 (phổ biến ở Đông Nam Á) có nguy cơ hoại tử thượng bì nhiễm độc (TEN) khi dùng carbamazepine cao gấp 100 lần; sàng lọc trước kê đơn giúp giảm biến cố này."
+  },
+  {
+   "q": "Phân biệt thể khảm phân đoạn loại I và loại II ở bệnh trội NST thường?",
+   "a": "Thể khảm soma xuất hiện sau thụ tinh (càng sớm càng nhiều tế bào ảnh hưởng). Ở bệnh trội NST thường, thể khảm phân đoạn loại I là đột biến sau hợp tử khu trú theo phân đoạn trên nền DNA bộ gen bình thường. Loại II có đột biến bộ gen dị hợp tử ở mọi tế bào nhưng biểu hiện nặng vượt trội ở một phân đoạn hoặc dọc đường Blaschko do mất tính dị hợp tử hoặc đột biến thứ hai."
+  },
+  {
+   "q": "Các đường Blaschko và hiện tượng Lyon hoá?",
+   "a": "Đường Blaschko không tương ứng thần kinh, mạch máu hay bạch huyết mà phản ánh kiểu hình phát triển tăng trưởng của da. Sự Lyon hoá xảy ra ở phôi nữ ngày 12–16 sau thụ tinh, bất hoạt ngẫu nhiên một trong hai NST X (tạo thể Barr) và cố định cho mọi thế hệ tế bào con cháu, tạo nên kiểu hình khảm theo đường Blaschko ở người nữ dị hợp tử mang gen bệnh liên kết X."
+  },
+  {
+   "q": "Thể khảm đảo nghịch (revertant mosaicism) và tiềm năng điều trị?",
+   "a": "Còn gọi là 'liệu pháp gen tự nhiên': sửa chữa tự phát đột biến gây bệnh qua đột biến đảo ngược, trao đổi chéo trong gen, chuyển đổi gen nguyên phân hoặc đột biến vị trí thứ hai (gặp ở ly biểu bì bọng nước loạn dưỡng lặn, hội chứng Kindler). Đã thử nghiệm điều trị bằng ghép bấm sinh thiết hoặc nuôi cấy ghép tế bào sừng đảo nghịch và tạo tế bào gốc vạn năng cảm ứng."
+  },
+  {
+   "q": "Phân tích liên kết (chỉ số lod), lần dấu gen và mất cân bằng liên kết?",
+   "a": "Phân tích liên kết dùng chỉ điểm DNA (STR, SNP qua PCR) để xem chỉ điểm có di truyền cùng bệnh trong gia đình hay không. Chỉ số lod >= 3 xác nhận có ý nghĩa về sự liên kết; lod = -2 loại trừ liên kết. Lần dấu gen dự đoán kiểu gen bằng liên kết đã biết. Liên kết di truyền chứng minh trong gia đình, còn mất cân bằng liên kết chứng minh bằng so sánh quần thể bệnh với quần thể chứng."
+  },
+  {
+   "q": "Giải trình tự thế hệ mới (WGS/WES), đa omics và tư vấn di truyền?",
+   "a": "Chi phí giải trình tự DNA giảm 100.000 lần trong 20 năm; WGS/WES thay thế dần các xét nghiệm bệnh viện xâm lấn nhưng đặt ra vấn đề đạo đức về công bố dữ liệu, kế hoạch hóa gia đình và bảo hiểm. Tư vấn di truyền gồm: (i) giải thích tiền sử gia đình/y tế, (ii) giáo dục về di truyền và xét nghiệm, (iii) hỗ trợ lựa chọn có hiểu biết, (iv) trao đổi hạn chế dữ liệu; dễ áp dụng cho bệnh đơn gen hơn bệnh đa yếu tố (vảy nến, chàm thể tạng)."
+  },
+  {
+   "q": "Chẩn đoán trước sinh xâm lấn: gai nhau, chọc ối và sinh thiết da thai nhi?",
+   "a": "Sinh thiết da thai nhi (tuần 16–17 cho EB; tuần 20–22 cho vảy cá Harlequin) đã dần được thay bằng phân tích DNA từ gai nhau (tuần 10–12, tránh lấy trước tuần 10 vì nguy cơ bất thường chi) hoặc chọc ối (đầu tam cá nguyệt 2). Cần biết trước đột biến ở trẻ mắc bệnh và tình trạng mang gen của cả bố mẹ để loại trừ đột biến de novo, hiện tượng cùng nguồn một phía hoặc không cùng huyết thống cha con."
+  },
+  {
+   "q": "Chẩn đoán tiền làm tổ (PGD/PGH) và xét nghiệm trước sinh không xâm lấn?",
+   "a": "PGD/PGH sinh thiết tế bào đơn từ phôi 3 ngày tuổi; công nghệ PGH dùng các chỉ điểm đa hình quanh locus gen nên không cần sàng lọc trực tiếp đột biến đích. DNA thai tự do có trong máu mẹ từ tuần thứ 6 và thanh thải nhanh sau sinh; để chẩn đoán bệnh đơn gen trên nền DNA mẹ cần kết hợp xác định haplotype nhắm đích của bố mẹ với giải trình tự nhắm đích DNA tự do."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bác sĩ da liễu tìm hiểu về điểm số nguy cơ đa gen (PRS) để ước tính nguy cơ mắc vảy nến cho bệnh nhân. Phát biểu nào sau đây mô tả chính xác nhất bản chất của PRS?",
+   "o": [
+    "Đo lường mức độ methyl hóa DNA toàn bộ hệ gen ở tổn thương da viêm",
+    "Ước tính khả năng có tính trạng chỉ dựa trên di truyền, không tính yếu tố môi trường",
+    "Định lượng số lượng bản sao của các đoạn lặp filaggrin trong gen FLG",
+    "Xác định trực tiếp một đột biến đơn gen Mendel gây bệnh lý ở trẻ sơ sinh"
+   ],
+   "a": 1,
+   "e": "PRS là tổng có trọng số các alen liên quan, ước tính khả năng một cá thể có một tính trạng nhất định chỉ dựa trên yếu tố di truyền mà không tính đến yếu tố môi trường. Methyl hóa thuộc biểu sinh; số đoạn lặp filaggrin là CNV của gen FLG; đột biến đơn gen áp dụng cho bệnh Mendel.",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "PRS ước tính khả năng một cá thể có một tính trạng nhất định chỉ dựa trên yếu tố di truyền, mà không tính đến các yếu tố môi trường."
+  },
+  {
+   "q": "Trẻ sơ sinh có khuyết tật da khu trú vùng cẳng chân ngay lúc sinh do dải xơ ối trong tử cung; bố mẹ khỏe mạnh và không có tiền sử gia đình. Giải thích nào sau đây chính xác nhất về phân loại tình trạng này?",
+   "o": [
+    "Là tình trạng bẩm sinh vì có lúc sinh, nhưng có thể không do di truyền quyết định",
+    "Là bệnh di truyền Mendel lặn do xuất hiện ở con của bố mẹ khỏe mạnh",
+    "Là tình trạng có tính gia đình vì biểu hiện bất thường cấu trúc từ trong tử cung",
+    "Là rối loạn đa yếu tố đòi hỏi tương tác giữa nhiều gen bệnh và môi trường"
+   ],
+   "a": 0,
+   "e": "Thuật ngữ 'bẩm sinh' chỉ có nghĩa là hiện diện lúc sinh hoặc phát hiện trước sinh, có thể không do di truyền quyết định (như chấn thương thể chất từ dải xơ ối hoặc nhiễm rubella). Di truyền đòi hỏi truyền biến thể gen qua các thế hệ; có tính gia đình là tập trung cụm nhiều người thân hơn ngẫu nhiên.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Thuật ngữ bẩm sinh chỉ đơn giản có nghĩa là tính trạng đã hiện diện lúc sinh hoặc có thể phát hiện được trước khi sinh; các bất thường như vậy có thể không do di truyền quyết định và bao gồm các khuyết tật phát triển do các tác nhân nhiễm trùng từ môi trường (ví dụ: rubella) và các dị tật phát sinh từ chấn thương thể chất (ví dụ: dải xơ ối)."
+  },
+  {
+   "q": "Trong một gia đình mắc bệnh da di truyền trội trên nhiễm sắc thể thường (AD), người con trưởng thành II-2 mang alen bệnh nhưng hoàn toàn không có biểu hiện lâm sàng và muốn lập gia đình. Kết luận tư vấn nào phù hợp nhất?",
+   "o": [
+    "Do không có biểu hiện lâm sàng, cá thể II-2 không thể truyền alen bệnh cho đời con",
+    "Nguy cơ di truyền cho đời con giảm về mức tương đương quần thể chung vì không biểu hiện bệnh",
+    "Do độ thâm nhập giảm, cá thể II-2 vẫn có khả năng truyền bệnh cho con",
+    "Cá thể II-2 chỉ truyền bệnh nếu lấy vợ hoặc chồng cũng mang cùng alen bệnh"
+   ],
+   "a": 2,
+   "e": "Một số rối loạn AD có độ thâm nhập giảm khiến người thừa hưởng gen không phát triển biểu hiện lâm sàng (như cá thể II-2), nhưng họ vẫn mang alen bệnh nên không thể hoàn toàn yên tâm rằng sẽ không truyền bệnh cho con cái của họ.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Một số rối loạn AD biểu hiện độ thâm nhập giảm (reduced penetrance), nghĩa là một người thừa hưởng gen không phát triển rối loạn, ví dụ cá thể II-2. Trong tình huống này, một cá thể không bị bệnh không thể hoàn toàn yên tâm rằng họ sẽ không truyền bệnh cho con cái của họ."
+  },
+  {
+   "q": "Khi phân tích biến thể số lượng bản sao (CNV) trong gen mã hóa filaggrin (FLG), ý nghĩa lâm sàng nào sau đây đã được ghi nhận?",
+   "o": [
+    "Số lượng 12 đoạn lặp lại filaggrin liên quan đến kiểu hình da khô nặng hơn",
+    "Biến thể CNV trong gen FLG là đa hình trung tính, không ảnh hưởng độ khô da",
+    "Số lượng 10 đoạn lặp lại filaggrin liên quan đến giảm tình trạng khô da",
+    "Số lượng 10 đoạn lặp lại filaggrin liên quan đến kiểu hình da khô hơn"
+   ],
+   "a": 3,
+   "e": "Gen FLG có biến thể số lượng bản sao trong gen với 10, 11 hoặc 12 đơn vị lặp lại filaggrin; ý nghĩa lâm sàng của biến thể này là sự biến thiên về độ khô da, trong đó 10 đoạn lặp có liên quan đến kiểu hình da khô hơn.",
+   "kp": 3,
+   "lvl": "hieu",
+   "ev": "Ý nghĩa lâm sàng của biến thể số lượng bản sao trong gen này ở FLG là sự biến thiên về độ khô da (10 đoạn lặp có liên quan đến kiểu hình da khô hơn)."
+  },
+  {
+   "q": "Một trẻ 3 tuổi đến khám vì tổn thương da kèm nhiều bất thường thể chất phối hợp và chậm phát triển tâm thần vận động. Xét nghiệm nào cần được đưa vào quy trình thăm dò cho trẻ?",
+   "o": [
+    "Phân tích nhiễm sắc thể để tìm bất thường số lượng hoặc cấu trúc",
+    "Đo điểm số nguy cơ đa gen (PRS) cho các bệnh da viêm thông thường",
+    "Xét nghiệm đa hình phức hợp HLA trên cánh ngắn nhiễm sắc thể 6",
+    "Sinh thiết da quanh tổn thương làm miễn dịch huỳnh quang trực tiếp"
+   ],
+   "a": 0,
+   "e": "Các bất thường nhiễm sắc thể hiếm khi chỉ biểu hiện đơn thuần ở da mà thường gây nhiều dị tật bẩm sinh phối hợp; trẻ có nhiều hơn một bất thường thể chất, nhất là kèm chậm phát triển, cần được phân tích nhiễm sắc thể.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Trẻ em có nhiều hơn một bất thường về thể chất, đặc biệt nếu có chậm phát triển, cần được phân tích nhiễm sắc thể như một phần trong quy trình thăm dò của chúng."
+  },
+  {
+   "q": "Kết quả giải trình tự vùng mã hóa (exon) ở một bệnh nhân mắc bệnh da di truyền phát hiện mất 2 nucleotide trong trình tự mã hóa protein. Hậu quả phân tử trực tiếp nhất của biến đổi này là:",
+   "o": [
+    "Thay thế một acid amin đơn lẻ mà giữ nguyên chiều dài chuỗi polypeptide",
+    "Phá vỡ khung đọc dịch mã RNA, gây đột biến dịch khung và kết thúc sớm",
+    "Biến đổi trực tiếp một bộ ba mã sao đơn lẻ thành bộ ba kết thúc tại chỗ (vô nghĩa)",
+    "Chỉ tạo ra đột biến câm (silent) không làm thay đổi trình tự acid amin"
+   ],
+   "a": 1,
+   "e": "Đột biến mất đoạn hoặc thêm đoạn không phải bội số của 3 (như mất 2 nucleotide) làm phá vỡ khung đọc dịch mã RNA, gây đột biến dịch khung và kết thúc sớm protein. Thay thế 1 base gây đột biến sai nghĩa, vô nghĩa hoặc đột biến câm.",
+   "kp": 5,
+   "lvl": "hieu",
+   "ev": "Các đột biến mất đoạn và thêm đoạn, nếu không phải là bội số của ba, sẽ dẫn đến sự phá vỡ khung đọc cho quá trình dịch mã RNA, dẫn đến đột biến dịch khung (frameshift mutation) và kết thúc sớm"
+  },
+  {
+   "q": "Một cặp song sinh cùng trứng có bộ gen giống hệt nhau và sống trong cùng điều kiện môi trường nhưng lại có biểu hiện lâm sàng bệnh da khác biệt rõ rệt. Cơ chế nào giải thích phù hợp nhất hiện tượng này?",
+   "o": [
+    "Sự phân ly và trao đổi chéo khác nhau của nhiễm sắc thể trong giảm phân",
+    "Hiện tượng mất cân bằng liên kết do chọn lọc tự nhiên trong quần thể",
+    "Tác động di truyền biểu sinh như methyl hóa DNA làm đổi phiên mã gen",
+    "Tính không đồng nhất di truyền do các khiếm khuyết tại nhiều locus khác nhau"
+   ],
+   "a": 2,
+   "e": "Sự biến thiên kiểu hình ở cặp sinh đôi cùng trứng không quy được cho kiểu gen hay môi trường là hiện tượng di truyền biểu sinh: biến đổi hóa học (như methyl hóa DNA) làm thay đổi xác suất phiên mã gen mà không làm thay đổi trình tự DNA.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Các đặc điểm kiểu hình của một bệnh thường phản ánh kết quả của sự tương tác giữa một kiểu gen cụ thể và môi trường, nhưng đôi khi sự biến thiên không thể quy cho cả hai yếu tố này, như có thể xảy ra ở các cặp sinh đôi cùng trứng (monozygotic twins). Những khác biệt này được gọi là các hiện tượng di truyền biểu sinh (epigenetic phenomena) vì chúng xảy ra do những ảnh hưởng bổ sung ở các mức độ sinh hóa, tế bào, mô và cơ thể sinh vật. Các tác động biểu sinh liên quan đến những biến đổi hóa học đối với DNA mà không làm thay đổi trình tự DNA nhưng làm thay đổi xác suất phiên mã gen, ví dụ như bằng quá trình methyl hóa DNA"
+  },
+  {
+   "q": "Bệnh nhân người Đông Nam Á chuẩn bị được kê đơn carbamazepine để điều trị đau thần kinh sau zona. Việc sàng lọc alen HLA-B1502 trước khi kê đơn nhằm phòng ngừa nguy cơ tăng gấp 100 lần của phản ứng nào?",
+   "o": [
+    "Hoại tử thượng bì nhiễm độc (toxic epidermal necrolysis)",
+    "Mày đay cấp tính và phù mạch qua trung gian IgE sau liều đầu tiên",
+    "Hồng ban nút lan tỏa ở mặt trước cẳng chân kèm đau khớp",
+    "Viêm da dạng herpes kèm lắng đọng IgA ở đỉnh nhú bì"
+   ],
+   "a": 0,
+   "e": "Người mang alen HLA-B1502 (phổ biến ở các nước Đông Nam Á) có nguy cơ phát triển hoại tử thượng bì nhiễm độc sau điều trị carbamazepine cao gấp 100 lần; sàng lọc trước khi kê đơn giúp giảm tỷ lệ mắc phản ứng có hại do thuốc này.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "những cá thể mang alen HLA-B1502 có nguy cơ phát triển hoại tử thượng bì nhiễm độc (toxic epidermal necrolysis) sau khi điều trị bằng thuốc chống co giật carbamazepine cao gấp 100 lần. Alen này phổ biến ở các nước Đông Nam Á và việc sàng lọc trước khi kê đơn đối với HLA-B1502 đã dẫn đến việc giảm tỷ lệ mắc phản ứng có hại do thuốc này"
+  },
+  {
+   "q": "Một bệnh nhân mắc bệnh da di truyền trội trên nhiễm sắc thể thường biểu hiện tổn thương lan tỏa mức độ nhẹ toàn thân, nhưng lại có một dải tổn thương nặng vượt trội dọc theo đường Blaschko. Cơ chế nào giải thích tình huống này?",
+   "o": [
+    "Thể khảm phân đoạn loại I trên nền DNA bộ gen hoàn toàn bình thường",
+    "Thể khảm tuyến sinh dục chỉ khu trú duy nhất tại tế bào mầm sinh dục",
+    "Thể khảm chức năng do bất hoạt ngẫu nhiên một nhiễm sắc thể X",
+    "Thể khảm phân đoạn loại II do mất dị hợp tử hoặc đột biến thứ hai"
+   ],
+   "a": 3,
+   "e": "Thể khảm phân đoạn loại II xảy ra khi có sẵn đột biến bộ gen dị hợp tử ở tất cả tế bào (gây bệnh nền lan tỏa), sau đó bị trầm trọng thêm dọc một phân đoạn hoặc đường Blaschko do mất tính dị hợp tử hoặc đột biến thứ hai.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Trong thể khảm phân đoạn loại II, có một đột biến bộ gen dị hợp tử ở tất cả các tế bào, đột biến này sau đó bị trầm trọng thêm do mất tính dị hợp tử hoặc do một đột biến thứ hai bên trong một phân đoạn hoặc dọc theo các đường Blaschko."
+  },
+  {
+   "q": "Quá trình Lyon hoá (bất hoạt ngẫu nhiên một trong hai nhiễm sắc thể X tạo thể Barr ở phôi nữ giới bình thường) diễn ra vào thời điểm nào sau thụ tinh?",
+   "o": [
+    "Ngay tại thời điểm hợp tử phân chia lần đầu tiên (ngày 1–2)",
+    "Giai đoạn sớm của quá trình phát triển phôi thai (12–16 ngày)",
+    "Cuối tam cá nguyệt thứ nhất khi lấy mẫu gai nhau (10–12 tuần)",
+    "Giai đoạn giữa thai kỳ khi bắt đầu sinh thiết da thai nhi (16–17 tuần)"
+   ],
+   "a": 1,
+   "e": "Sự Lyon hoá diễn ra ở giai đoạn sớm của quá trình phát triển phôi thai (12–16 ngày sau khi thụ tinh) và cố định cho tất cả thế hệ tế bào con cháu tiếp theo, tạo thể Barr và giải thích kiểu hình khảm theo đường Blaschko ở nữ dị hợp tử bệnh liên kết X.",
+   "kp": 9,
+   "lvl": "nho",
+   "ev": "Một trong hai nhiễm sắc thể X trong các tế bào của nữ giới bình thường trải qua sự bất hoạt ở giai đoạn sớm của quá trình phát triển phôi thai (12–16 ngày sau khi thụ tinh), một quá trình được gọi là sự Lyon hoá (Lyonisation)"
+  },
+  {
+   "q": "Một bệnh nhân mắc ly biểu bì bọng nước di truyền xuất hiện các mảng da lành tự phát ổn định nhờ hiện tượng thể khảm đảo nghịch. Hướng ứng dụng điều trị thực tiễn nào đã được thử nghiệm từ các vùng da này?",
+   "o": [
+    "Chiếu tia cực tím dải hẹp (NB-UVB) lên mảng da lành để kích thích lan rộng tự nhiên",
+    "Bôi thuốc ức chế DNA methyltransferase tại chỗ lên vùng da bị tổn thương bọng nước",
+    "Ghép bấm sinh thiết hoặc nuôi cấy ghép tế bào sừng đã đảo nghịch",
+    "Điều trị toàn thân bằng kháng thể nhắm đích interleukin-36 để duy trì vùng da lành"
+   ],
+   "a": 2,
+   "e": "Thể khảm đảo nghịch ('liệu pháp gen tự nhiên') đã được thử nghiệm điều trị cho bệnh nhân bằng cách ghép bấm sinh thiết hoặc nuôi cấy và ghép các tế bào sừng đảo nghịch vào các vùng da chưa đảo nghịch.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Hiện tượng thể khảm đảo nghịch có tiềm năng ứng dụng thực tiễn trong việc điều trị bệnh da di truyền và đã được thử nghiệm trên bệnh nhân bằng cách sử dụng ghép bấm sinh thiết hoặc bằng cách nuôi cấy và ghép các tế bào sừng đảo nghịch vào các vùng chưa đảo nghịch"
+  },
+  {
+   "q": "Trong nghiên cứu phân tích liên kết (linkage analysis) để lập bản đồ gen bệnh trong các gia đình, ngưỡng chỉ số lod (logarithm of the odds) nào được chấp nhận là bằng chứng có ý nghĩa về sự liên kết?",
+   "o": [
+    "Chỉ số lod từ 3 trở lên",
+    "Chỉ số lod bằng đúng –2",
+    "Chỉ số lod từ 0 đến 1",
+    "Chỉ số lod dưới –3"
+   ],
+   "a": 0,
+   "e": "Trong xét nghiệm thống kê về sự liên kết di truyền, chỉ số lod từ 3 trở lên được chấp nhận là bằng chứng có ý nghĩa về sự liên kết, còn chỉ số –2 loại trừ sự liên kết tại vị trí đó.",
+   "kp": 11,
+   "lvl": "nho",
+   "ev": "Chỉ số lod từ 3 trở lên được chấp nhận là bằng chứng có ý nghĩa về sự liên kết, trong khi chỉ số –2 loại trừ sự liên kết tại vị trí đó."
+  },
+  {
+   "q": "Khi tư vấn di truyền về nguy cơ tái phát bệnh trong gia đình cho bệnh nhân vảy nến hoặc chàm thể tạng so với bệnh da di truyền đơn gen Mendel, nhận định nào sau đây đúng?",
+   "o": [
+    "Dễ tính toán chính xác bằng quy luật 50% hoặc 25% như bệnh đơn gen",
+    "Chỉ cần xác định một chỉ điểm HLA duy nhất là khẳng định chắc chắn",
+    "Có thể áp dụng nguyên lý chẩn đoán tiền làm tổ PGH như bệnh đơn gen",
+    "Tư vấn khó khăn hơn do bản chất đa yếu tố so với bệnh đơn gen"
+   ],
+   "a": 3,
+   "e": "Các nguyên lý tư vấn di truyền rất đơn giản để áp dụng cho bệnh đơn gen, nhưng việc tư vấn cho các rối loạn đa yếu tố (nhiều gen tương tác với yếu tố môi trường) như vảy nến hoặc chàm thể tạng thì khó khăn hơn.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Những nguyên lý này rất đơn giản để áp dụng cho các bệnh đơn gen, nhưng việc tư vấn cho các rối loạn đa yếu tố như vảy nến hoặc chàm thể tạng thì khó khăn hơn."
+  },
+  {
+   "q": "Một thai phụ có tiền sử sinh con mắc bệnh ly biểu bì bọng nước nặng đến khám ở tuần thứ 8 của thai kỳ để yêu cầu làm sinh thiết gai nhau chẩn đoán trước sinh dựa trên DNA. Xử trí phù hợp nhất là:",
+   "o": [
+    "Thực hiện sinh thiết gai nhau ngay ở tuần 8 để có kết quả sớm nhất",
+    "Hoãn lấy mẫu gai nhau tới tuần 10–12 để tránh nguy cơ bất thường chi",
+    "Chuyển sang sinh thiết da thai nhi vào tuần 16–17 thay cho xét nghiệm DNA",
+    "Chỉ định chọc hút dịch ối ngay ở tuần thứ 8 để tách tế bào thai nhi"
+   ],
+   "a": 1,
+   "e": "Gai nhau thường lấy mẫu ở tuần 10–12 (cuối tam cá nguyệt 1); tuy có thể lấy trước 10 tuần nhưng thường được hoãn đến sau thời điểm này do nguy cơ có thể gây ra các bất thường ở chi của thai nhi. Sinh thiết da thai nhi đã dần được thay bằng xét nghiệm DNA.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Gai nhau thường được lấy mẫu vào tuần thứ 10–12 của thai kỳ (tức là vào cuối tam cá nguyệt thứ nhất), trong khi chọc ối thường được thực hiện vào đầu tam cá nguyệt thứ hai. Gai nhau có thể được thu thập trước 10 tuần, nhưng việc lấy mẫu thường được hoãn lại cho đến sau thời điểm này do nguy cơ có thể gây ra các bất thường ở chi của thai nhi."
+  },
+  {
+   "q": "Một cặp vợ chồng đều mang gen lặn gây ly biểu bì bọng nước thể tiếp hợp nặng thực hiện thụ tinh trong ống nghiệm và muốn sàng lọc nhanh các phôi 3 ngày tuổi bằng các chỉ điểm đa hình bên trong và xung quanh locus gen. Phương pháp phù hợp nhất là:",
+   "o": [
+    "Lập nhiễm sắc thể đồ (karyotype) trên tế bào đơn lẻ để tìm bất thường số lượng",
+    "Chẩn đoán di truyền tiền làm tổ kinh điển (PGD) tìm trực tiếp đột biến điểm đích",
+    "Xác định haplotype di truyền tiền làm tổ (PGH) trên phôi nang",
+    "Phân tích biến đổi biểu sinh (methyl hóa DNA) trên tế bào đơn lẻ của phôi nang"
+   ],
+   "a": 2,
+   "e": "Công nghệ PGH cho phép sử dụng các chỉ điểm đa hình mang thông tin bên trong và xung quanh locus gen trên tế bào sinh thiết từ phôi 3 ngày tuổi mà không cần sàng lọc chính xác từng đột biến, giúp sàng lọc nhanh hơn cho nhiều cặp vợ chồng và đã được dùng cho EB thể tiếp hợp nặng.",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "Công nghệ PGH có nghĩa là không cần thiết phải sàng lọc các đột biến chính xác trong một gen cụ thể; thay vào đó, một sự lựa chọn các chỉ điểm đa hình mang thông tin ở bên trong và xung quanh locus gen đó sẽ là đủ. Ưu điểm của PGH có nghĩa là nhiều cặp vợ chồng có thể được sàng lọc nhanh chóng hơn và các xét nghiệm PGH cho các tình trạng bệnh lý như EB thể tiếp hợp nặng đã được phê duyệt, cấp phép và sử dụng trên lâm sàng."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c008_08",
+   "img": "c008_08",
+   "kind": "lamsang",
+   "q": "Vùng da nằm bên trong đường nét đứt ở bệnh nhân ly biểu bì bọng nước loạn dưỡng lặn (a) và bệnh ly biểu bì bọng nước Kindler (b) đã trải qua sự cải thiện tự phát. Cơ chế sinh học của vùng da này là gì?",
+   "o": [
+    "Các biến cố di truyền soma bổ sung tạo thể khảm đảo nghịch sửa chữa một phần chức năng",
+    "Sự tăng methyl hóa DNA làm bất hoạt chọn lọc alen lặn gây bệnh ở thượng bì",
+    "Quá trình Lyon hoá bất hoạt ngẫu nhiên nhiễm sắc thể X mang đột biến tại vùng da đó",
+    "Sự di cư của các tế bào sừng từ vùng da lành lân cận mà không có biến cố di truyền mới"
+   ],
+   "a": 0,
+   "e": "Vùng bên trong đường nét đứt biểu hiện thể khảm đảo nghịch: đã cải thiện tự phát với sự điều chỉnh một phần về mặt chức năng và hóa sinh nhờ các biến cố di truyền soma bổ sung (như đột biến đảo ngược, chuyển đổi gen nguyên phân).",
+   "cap": "Hình 8.8: Thể khảm đảo nghịch trong (a) bệnh ly biểu bì bọng nước loạn dưỡng lặn và (b) bệnh ly biểu bì bọng nước Kindler. Trong cả hai trường hợp, vùng bên trong đường nét đứt đã trải qua sự cải thiện tự phát với sự điều chỉnh một phần về mặt chức năng và hóa sinh do các biến cố di truyền soma bổ sung.",
+   "ev": "Trong cả hai trường hợp, vùng bên trong đường nét đứt đã trải qua sự cải thiện tự phát với sự điều chỉnh một phần về mặt chức năng và hóa sinh do các biến cố di truyền soma bổ sung."
+  },
+  {
+   "id": "c008_01",
+   "img": "c008_01",
+   "kind": "sodo",
+   "q": "Trong phả hệ di truyền trội trên nhiễm sắc thể thường (Hình 8.1), cá thể II-2 hoàn toàn không biểu hiện triệu chứng lâm sàng dù thừa hưởng gen bệnh (độ thâm nhập giảm). Kết luận tư vấn di truyền nào sau đây đúng?",
+   "o": [
+    "Cá thể II-2 không thể truyền alen gây bệnh cho đời con vì bản thân không có biểu hiện bệnh",
+    "Cá thể II-2 vẫn có thể truyền alen gây bệnh cho con cái dù bản thân không mắc bệnh",
+    "Bệnh chỉ có thể xuất hiện lại ở thế hệ III nếu cá thể II-2 kết hôn cận huyết",
+    "Chỉ có các con gái của cá thể II-2 mới có nguy cơ nhận alen đột biến từ mẹ/bố"
+   ],
+   "a": 1,
+   "e": "Khi rối loạn AD có độ thâm nhập giảm (như cá thể II-2), người thừa hưởng gen không phát triển rối loạn nhưng vẫn mang alen bất thường, nên không thể yên tâm hoàn toàn rằng họ sẽ không truyền bệnh cho con cái.",
+   "cap": "Hình 8.1: Di truyền trội trên nhiễm sắc thể thường (AD) (Autosomal dominant (AD) inheritance).",
+   "ev": "Một số rối loạn AD biểu hiện độ thâm nhập giảm (reduced penetrance), nghĩa là một người thừa hưởng gen không phát triển rối loạn, ví dụ cá thể II-2. Trong tình huống này, một cá thể không bị bệnh không thể hoàn toàn yên tâm rằng họ sẽ không truyền bệnh cho con cái của họ."
+  },
+  {
+   "id": "c008_03",
+   "img": "c008_03",
+   "kind": "sodo",
+   "q": "Dựa trên quy luật di truyền lặn liên kết nhiễm sắc thể X (Hình 8.3), khi một người nam mắc bệnh (như bệnh Fabry hoặc hội chứng Menkes), dự đoán di truyền nào đúng cho thế hệ con của ông?",
+   "o": [
+    "50% số con trai sẽ mắc bệnh và 50% số con gái sẽ là người mang gen",
+    "Tất cả các con trai và con gái đều mắc bệnh với mức độ nặng như nhau",
+    "Tất cả các con gái của ông đều sẽ là người dị hợp tử mang gen",
+    "Tất cả các con gái đều biểu hiện bệnh nặng tương đương người cha"
+   ],
+   "a": 2,
+   "e": "Trong di truyền XLR, người nam bị bệnh truyền nhiễm sắc thể X mang đột biến cho toàn bộ con gái (nên tất cả các con gái đều sẽ là người dị hợp tử mang gen) và truyền nhiễm sắc thể Y cho con trai (nên tính trạng không thể truyền từ cha sang con trai).",
+   "cap": "Hình 8.3: Di truyền lặn liên kết nhiễm sắc thể X (XLR) (X-linked recessive (XLR) inheritance).",
+   "ev": "Khi một người nam bị bệnh, tất cả các con gái của ông đều sẽ là người dị hợp tử mang gen."
+  },
+  {
+   "id": "c008_11",
+   "img": "c008_11",
+   "kind": "sodo",
+   "q": "Máu của phụ nữ mang thai chứa thành phần thai tự do không có tế bào (Hình 8.11). Vì sao xét nghiệm trước sinh không xâm lấn cho bệnh đơn gen ở da cần kết hợp xác định haplotype bố mẹ và giải trình tự nhắm đích?",
+   "o": [
+    "Vì DNA thai tự do chỉ xuất hiện từ tuần thứ 22 và tồn tại kéo dài sau khi sinh",
+    "Vì lượng DNA thai tự do không thể tách chiết nếu không có mẫu gai nhau kèm theo",
+    "Vì các rối loạn da di truyền đơn gen chỉ biểu hiện qua protein huyết thanh chứ không qua DNA",
+    "Vì sự hiện diện của nền DNA người mẹ gây thách thức khi phân tích bệnh đơn gen"
+   ],
+   "a": 3,
+   "e": "DNA thai tự do có trong tuần hoàn mẹ từ tuần thứ 6 và thanh thải nhanh sau sinh, nhưng thách thức lớn khi chẩn đoán bệnh đơn gen là sự hiện diện của DNA người mẹ; do đó cần kết hợp xác định haplotype nhắm đích của cả hai bố mẹ với giải trình tự nhắm đích DNA tự do.",
+   "cap": "Hình 8.11: Máu của một phụ nữ mang thai chứa các tế bào của người mẹ và bánh nhau cùng với các thành phần của thai tự do không có tế bào (DNA, RNA và protein) có tiềm năng được sử dụng làm các dấu ấn sinh học cho xét nghiệm và chẩn đoán trước sinh. Phỏng theo Pös và cộng sự 2019 [9].",
+   "ev": "Tuy nhiên, thách thức trong việc chẩn đoán các bệnh đơn gen là sự hiện diện của DNA người mẹ. Mặc dù xét nghiệm trước sinh không xâm lấn chưa trở thành thường quy đối với các bệnh da di truyền, việc kết hợp xác định haplotype nhắm đích của cả hai bố mẹ với giải trình tự nhắm đích của DNA tự do được tách chiết trong thai kỳ mang lại một hướng đi kỹ thuật mở đường cho việc ứng dụng trên lâm sàng."
+  }
+ ]
+}

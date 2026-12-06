@@ -1,0 +1,335 @@
+{
+ "ch": 7,
+ "section": 1,
+ "title_vi": "Da liễu sức khỏe toàn cầu",
+ "title_en": "Global Health Dermatology",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Trình bày khái niệm, lịch sử và 3 nguyên tắc tiếp cận trong da liễu sức khỏe toàn cầu",
+  "Đánh giá gánh nặng bệnh da toàn cầu (DALYs), bệnh nhiệt đới bị lãng quên ở da (skin NTDs) và tác động của biến đổi khí hậu",
+  "Xác định vai trò các tổ chức chủ chốt (WHO, ILDS, IFD, NNN, GLODERM) và mục tiêu SDG 3 / UHC",
+  "Vận dụng các mô hình đào tạo năng lực, da liễu cộng đồng, da liễu từ xa và can thiệp chuyên biệt (ghẻ, podoconiosis, bạch tạng, người di cư)",
+  "Áp dụng các nguyên tắc đạo đức trong tình nguyện y tế ngắn hạn và xây dựng đối tác chăm sóc sức khỏe bền vững"
+ ],
+ "read": [
+  {
+   "t": "Khái niệm, lịch sử và cách tiếp cận sức khỏe toàn cầu"
+  },
+  {
+   "t": "Gánh nặng bệnh tật toàn cầu và bệnh da nhiệt đới bị lãng quên (skin NTDs)"
+  },
+  {
+   "t": "Biến đổi khí hậu và khoảng trống nhân lực da liễu"
+  },
+  {
+   "t": "Các bên liên quan chính, SDG 3 và Lộ trình NTD của WHO (2021–2030)"
+  },
+  {
+   "t": "Phát triển năng lực đào tạo da liễu tại vùng thiếu nguồn lực (RDTC, Botswana, Campuchia, Ethiopia)"
+  },
+  {
+   "t": "Da liễu cộng đồng và da liễu từ xa (Teledermatology)"
+  },
+  {
+   "t": "Các sáng kiến kiểm soát bệnh chuyên biệt (IACS, Footwork, CCPWA, GAELF, ILEP, BSI)"
+  },
+  {
+   "t": "Công cụ giáo dục số, đánh giá nhu cầu và da liễu sức khỏe người di cư"
+  },
+  {
+   "t": "Đạo đức tình nguyện y tế ngắn hạn và quan hệ đối tác bền vững (THET, AAD, BAD)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Khái niệm, lịch sử và 3 chủ đề cách tiếp cận sức khỏe toàn cầu?",
+   "a": "Kết hợp chăm sóc lâm sàng từng cá nhân và can thiệp cấp quần thể (y tế công cộng), vượt qua ranh giới chính trị. Thuật ngữ xuất hiện thập niên 1990 thay 'Sức khỏe Quốc tế' (bắt nguồn từ y học thuộc địa/nhiệt đới thế kỷ 19). Gồm 3 chủ đề: đối tác công bằng (tôn trọng, lập kế hoạch và thực hiện chung với đầu ra đo lường được), mở rộng năng lực hệ thống y tế LMIC, và tính bền vững (kỹ năng/năng lực tiếp tục duy trì khi kết thúc hợp tác); cùng 4 lĩnh vực then chốt: nghiên cứu, giáo dục/đào tạo, can thiệp lâm sàng qua chuyển dịch thực tiễn, vận động chính sách và tài trợ."
+  },
+  {
+   "q": "Gánh nặng bệnh da toàn cầu và hạn chế của chỉ số DALYs?",
+   "a": "Nghiên cứu GBD 2013 xác định bệnh da là nguyên nhân phổ biến thứ 4 của tất cả các bệnh ở người (ảnh hưởng gần 1/3 dân số thế giới) và đứng thứ 18 về DALYs. DALYs đo tổng số năm mất do tử vong sớm và thời gian sống tàn tật nhưng bỏ sót tác động của sự kỳ thị và đánh giá kinh tế y tế. GBD 2017 ghi nhận NTDs ảnh hưởng >1 tỷ người (62,3 triệu DALYs). Viêm da cơ địa ảnh hưởng ~165 triệu trẻ em; ghẻ ảnh hưởng >160 triệu trẻ ở LMIC gây viêm da mủ, dẫn đến viêm cầu thận và tăng huyết áp suốt đời; bệnh da nghề nghiệp tiêu tốn €5 tỷ/năm."
+  },
+  {
+   "q": "Phân loại skin NTDs và Lộ trình NTD của WHO (2021–2030)?",
+   "a": "Skin NTDs gồm bệnh có biểu hiện da nguyên phát (loét Buruli, bệnh phong, bệnh ghẻ, u nấm/mycetoma) hoặc đặc điểm lâm sàng liên quan (ban mày đay trong sán máng, giun truyền qua đất, sán lá truyền qua thực phẩm; phù bạch huyết trong podoconiosis, giun chỉ bạch huyết, bệnh phong). Lộ trình NTD của WHO 2021–2030 cho 20 bệnh tập trung tiếp cận tích hợp liên ngành qua 3 trụ cột: (1) đẩy nhanh hành động theo chương trình, (2) tăng cường tiếp cận liên ngành, (3) thay đổi mô hình hoạt động và văn hóa để tạo quyền làm chủ quốc gia."
+  },
+  {
+   "q": "Khoảng trống nhân lực da liễu và tác động của biến đổi khí hậu?",
+   "a": "Trong khi Hoa Kỳ có ~20.000 bác sĩ da liễu trên 328 triệu dân, Lesotho và The Gambia không có bác sĩ da liễu nào, Eritrea và Liberia chỉ có 1 bác sĩ cho cả nước. Biến đổi khí hậu dự báo gây thêm ~250.000 ca tử vong/năm trong 30 năm tới (suy dinh dưỡng, sốt rét, tiêu chảy, sốc nhiệt), chi phí trực tiếp $2–4 tỷ/năm vào 2030. Khảo sát 158 bác sĩ da liễu (2019) ghi nhận biến đổi khí hậu làm thay đổi bệnh do nấm, bệnh lây qua véc-tơ, lây qua đường nước, ung thư da liên quan UV/nhiệt và bệnh da viêm; châu Phi là nơi dễ tổn thương nhất."
+  },
+  {
+   "q": "Các bên liên quan chủ chốt, khuôn khổ BEST và mục tiêu SDG 3 / UHC?",
+   "a": "WHO (194 nước thành viên, Chương trình Làm việc Chung 5 năm, Khuôn khổ hợp tác chủ thể phi nhà nước); ILDS (chủ thể phi nhà nước duy nhất về da liễu có quan hệ chính thức với WHO, >180 hội, >200.000 bác sĩ); IFD (thành lập 1987 bởi ILDS hỗ trợ vùng thiếu nguồn lực qua giáo dục/đào tạo, đối tác/mạng lưới, tác động chính sách); GLODERM (hỗ trợ đào tạo/mentorship); NNN phát triển khuôn khổ BEST (Behaviours, Environment, Social Inclusion, Treatment/care) chuyển từ chương trình đơn lẻ theo chiều dọc sang tích hợp liên ngành. SDG 3 hướng tới Bao phủ Chăm sóc Sức khỏe Toàn dân (UHC), khi ~100 triệu người nghèo cùng cực mỗi năm do tự chi trả y tế."
+  },
+  {
+   "q": "Các mô hình đào tạo xây dựng năng lực dài hạn tại LMIC?",
+   "a": "RDTC tại Moshi, Tanzania (lập 1992 bởi Bộ Y tế Tanzania, IFD, Good Samaritan Foundation tại KCMC) đã đào tạo >300 cán bộ da liễu cho 17 nước châu Phi và 42 bác sĩ nội trú 4 năm cho 8 nước (ECSA-HC). Botswana–UPENN Partnership (từ 2001, ~120 nhân viên) phát triển đào tạo sau ĐH và da liễu từ xa. Campuchia sau thời kỳ Khmer Đỏ mở khóa 20 tuần + 320 giờ thực tập (2005–2013) đào tạo ~50 bác sĩ lâm sàng cơ bản và bắt đầu đào tạo chuyên khoa từ 2013. Tại Ethiopia, hợp tác với Vương quốc Anh qua THET (từ 2006 ở Gondar và Viện ALERT Addis Ababa) giúp tăng từ 22 lên >100 bác sĩ da liễu với 3 trung tâm đào tạo mới."
+  },
+  {
+   "q": "Mô hình da liễu cộng đồng và đào tạo ngắn hạn tuyến cơ sở?",
+   "a": "Tại Mexico và Argentina, các đội ngũ da liễu khu vực tổ chức 'journadas' 2 ngày tại vùng nông thôn: giảng lý thuyết ngắn cho nhân viên y tế địa phương (LHCW) kết hợp khám miễn phí thực hành trực tiếp, khảo sát bệnh lưu hành và dự phòng. Tại Argentina, trẻ tiểu học <8 tuổi người Mapuche được giáo dục chống nắng bằng sân khấu kịch để phòng sẩn ngứa do ánh sáng (actinic prurigo). Tại Bamako (Mali), khóa đào tạo 1 ngày cho nhân viên y tế đa khoa giúp độ chính xác chẩn đoán tăng từ 42% lên 81%, giảm 25% chi phí kê đơn và duy trì hiệu quả ít nhất 18 tháng."
+  },
+  {
+   "q": "Ứng dụng da liễu từ xa (Teledermatology) trong sức khỏe toàn cầu?",
+   "a": "Sử dụng viễn thông truyền âm thanh, hình ảnh và dữ liệu để hỗ trợ chẩn đoán, điều trị và đào tạo từ xa. Tại Guerrero (Mexico), từ 2010 chuyển sang khóa học da liễu từ xa (4 khóa/năm, 22 trung tâm, tiếp cận 11.198 nhân viên y tế). Dự án Da liễu từ xa Châu Phi (ATP, từ 2007) hội chẩn lưu trữ-chuyển tiếp qua web bảo mật cho 12 nước châu Phi hợp tác với Mỹ và Áo. Tại nông thôn Kenya, AMPATH dùng iPad gửi ảnh cho bác sĩ da liễu địa phương Kenya, ước tính 65% bệnh nhân có thể được điều trị ngay tại tuyến chăm sóc ban đầu mà không cần đi xa tốn kém."
+  },
+  {
+   "q": "Liên minh Quốc tế Kiểm soát Bệnh Ghẻ (IACS) và nghiên cứu phân phối thuốc hàng loạt?",
+   "a": "Ra mắt năm 2012, IACS vận động đưa bệnh ghẻ vào danh mục NTD của WHO năm 2017 vì ghẻ gây biến chứng nặng như nhiễm trùng huyết, tổn thương thận và bệnh tim do thấp (đặc biệt ở trẻ nhỏ và người cao tuổi). Kiểm soát cấp quần thể dựa vào phân phối thuốc hàng loạt (MDA), đòi hỏi giải quyết các khoảng trống nghiên cứu: chuẩn hóa chẩn đoán và lập bản đồ gánh nặng bệnh, đánh giá độ an toàn của ivermectin và moxidectin ở trẻ nhỏ hơn, xác định ngưỡng tỷ lệ hiện mắc để can thiệp, liều lượng và tần suất. Chương trình Ghẻ Toàn cầu do Viện Nghiên cứu Trẻ em Murdoch (Úc) khởi xướng để chuyển dịch nghiên cứu vào thực tiễn."
+  },
+  {
+   "q": "Bệnh phù chân voi do khoáng chất (podoconiosis) và các liên minh bệnh NTD khác?",
+   "a": "Podoconiosis là phù bạch huyết không do giun chỉ do phản ứng bất thường với hạt khoáng chất kích ứng trong đất núi lửa, ảnh hưởng ~4 triệu người làm nông tự cung tự cấp ở vùng cao nhiệt đới châu Phi (>15 nước). Bệnh phòng ngừa được bằng mang giày dép (được ví như 'những chiếc màn ngủ tiếp theo') và tránh đất kích ứng, điều trị đơn giản bằng bảo vệ và vệ sinh bàn chân. Sáng kiến Footwork triển khai 3 mảng: vận động chính sách/nhận thức (giảm kỳ thị, đưa vào kế hoạch y tế quốc gia ở Ethiopia), nghiên cứu/lập bản đồ địa chất-khí hậu, và lồng ghép vào chăm sóc ban đầu. Ngoài ra có GAELF (thanh toán giun chỉ bạch huyết) và ILEP (13 NGO ở 62 nước chống bệnh phong)."
+  },
+  {
+   "q": "Chăm sóc người mắc bệnh bạch tạng (PWA) tại vùng nhiệt đới (CCPWA & BSI)?",
+   "a": "Bạch tạng mắt-da gặp 1/18.000 toàn cầu nhưng phổ biến gấp ~10 lần tại châu Phi cận Sahara (1/1.400); thiếu melanin gây khiếm khuyết thị giác và ung thư da tiến triển sớm, kèm nguy cơ kỳ thị và tấn công bạo lực. Chương trình CCPWA khởi phát từ RDTC (Moshi, Tanzania) hợp tác Standing Voice (và hỗ trợ từ Sổ tay Thực hành Tốt nhất 2019 với IFD, hội thảo phẫu thuật hàng năm của Viện Hàn lâm Da liễu Tây Ban Nha) cung cấp kem chống nắng miễn phí, giáo dục cộng đồng/giáo viên/người chăm sóc và phòng khám lưu động (sàng lọc, áp lạnh, sinh thiết, phẫu thuật tại chỗ); nhân rộng sang Malawi, Botswana, Fiji, Panama. Tại Myanmar có Sáng kiến Chăm sóc Da Burma (BSI, 2018)."
+  },
+  {
+   "q": "Các công cụ giáo dục mở và ứng dụng số hỗ trợ nhân viên y tế tuyến cơ sở?",
+   "a": "Tạp chí Sức khỏe Da Cộng đồng (CSH) của IFD xuất bản 2 số/năm, gửi miễn phí 10.000 bản giấy tới >180 nước kèm bản PDF/app bằng 4 ngôn ngữ (Anh, Pháp, Tây Ban Nha, Trung Quốc). Sổ tay 'Nhận biết các bệnh NTD thông qua biến đổi trên da' (WHO, 2018) và ứng dụng 'Skin NTDs Guide App' (4 ngôn ngữ) phân nhóm bệnh theo dấu hiệu ngoài da như cục/u, vết loét, phù chi và mảng dát. Ứng dụng NLR SkinApp hỗ trợ tuyến cơ sở nhận biết bệnh da thường gặp, bệnh liên quan NTD và HIV. Đại học Minnesota cung cấp khóa trực tuyến tiếp cận theo hội chứng cho bác sĩ ở nơi hạn chế nguồn lực."
+  },
+  {
+   "q": "Đánh giá nhu cầu đơn giản và da liễu trong sức khỏe người di cư?",
+   "a": "Đánh giá nhu cầu tại Campuchia cho thấy 10 bệnh chiếm gần 60% số ca khám (hàng đầu là trứng cá, chàm, ghẻ), thời gian mắc bệnh trung vị 12 tháng và >50% đã chi trung bình $10 thất bại → nhấn mạnh đào tạo LHCW xử trí đơn giản bằng thuốc sẵn có địa phương. Toàn cầu có ~80 triệu người tị nạn/di dời; Nhóm Công tác Da liễu Sức khỏe Người di cư của IFD xây dựng khung đào tạo DPC, danh mục thuốc thiết yếu da liễu và triển khai teledermatology AMPATH tại trại Kutupalong (Bangladesh) phục vụ 800.000 người Rohingya liên kết với ĐH Chittagong. Bảng 7.2 (457 bệnh nhân) cho thấy nhiễm nấm da (dermatophytosis) chiếm cao nhất (215 ca)."
+  },
+  {
+   "q": "Đạo đức tình nguyện y tế ngắn hạn và các đối tác bền vững (THET, AAD, BAD)?",
+   "a": "Chuyến đi ngắn hạn tiềm ẩn nguy cơ không theo dõi được người bệnh, học viên thực hành vượt quá năng lực, tiêu tốn tài nguyên/thời gian chủ nhà; WHO lưu ý quyên góp thuốc men không phải giải pháp lâu dài cho hệ thống thiếu kinh phí hay bệnh cần điều trị suốt đời. Cần tuân thủ 8 nguyên tắc đạo đức Stoff/DeCamp (Bảng 7.3): mục đích chung, lập mục tiêu hai phía từ trước, chọn địa điểm công bằng, lợi ích xã hội do địa phương xác định, giáo dục hai chiều, xây dựng năng lực trong giới hạn hạ tầng, đánh giá kết quả bền vững, rà soát đạo đức độc lập. Các mô hình bền vững gồm THET (>130 NHS trusts đồng phát triển hai chiều), AAD tài trợ 12 bác sĩ nội trú Mỹ/Canada/năm đi 4–6 tuần, và BAD (học bổng Roger Harman)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một nhóm bác sĩ da liễu từ quốc gia thu nhập cao dự kiến ký thỏa thuận hợp tác 3 năm với bệnh viện tuyến tỉnh ở một nước LMIC để xây dựng phòng khám da liễu. Theo 3 chủ đề cốt lõi của 'cách tiếp cận' sức khỏe toàn cầu, tiêu chí nào bảo đảm tính bền vững thực sự khi dự án kết thúc?",
+   "o": [
+    "Thiết lập cơ chế để chuyên gia nước ngoài định kỳ quay lại trực tiếp xử trí các ca phức tạp",
+    "Kỹ năng và năng lực địa phương tiếp tục vận hành sau khi thỏa thuận hợp tác kết thúc",
+    "Duy trì nguồn viện trợ thuốc men thường xuyên từ bệnh viện đối tác cho tuyến tỉnh",
+    "Hoàn tất bộ dữ liệu nghiên cứu dịch tễ học để bàn giao lại cho cơ quan quản lý"
+   ],
+   "a": 1,
+   "e": "Tính bền vững trong cách tiếp cận sức khỏe toàn cầu đòi hỏi các kỹ năng và năng lực được tạo ra vẫn tồn tại và tiếp tục vận hành sau khi thỏa thuận hợp tác kết thúc. Việc dựa vào chuyên gia ngoài làm thay, viện trợ thuốc men dài hạn hay chỉ dừng ở thu thập số liệu không bảo đảm năng lực tự chủ.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "đảm bảo rằng các kỹ năng và năng lực được tạo ra vẫn còn tồn tại và tiếp tục khi thỏa thuận hợp tác đã đi đến hồi kết."
+  },
+  {
+   "q": "Tại một vùng nông thôn thuộc nước có thu nhập thấp và trung bình, tỷ lệ trẻ em mắc ghẻ kèm bội nhiễm vi khuẩn (viêm da mủ) tái diễn rất cao. Ở cấp độ y tế công cộng toàn cầu, di chứng lâu dài nào từ chuỗi bệnh lý này góp phần đáng kể vào gánh nặng bệnh tật suốt đời?",
+   "o": [
+    "Xơ hóa gan mạn tính và tăng áp lực tĩnh mạch cửa",
+    "Phù bạch huyết mạn tính không hồi phục ở chi dưới",
+    "Viêm cầu thận dẫn đến đại dịch tăng huyết áp suốt đời",
+    "Tổn thương thần kinh ngoại biên và tàn tật bàn tay"
+   ],
+   "a": 2,
+   "e": "Bệnh ghẻ rất phổ biến ở trẻ em LMIC (>160 triệu trẻ) và là nguyên nhân hàng đầu gây viêm da mủ do vi khuẩn; di chứng lâu dài qua viêm cầu thận góp phần vào đại dịch tăng huyết áp suốt đời toàn cầu. Xơ gan gặp trong sán máng, phù bạch huyết chi dưới gặp trong giun chỉ/podoconiosis, còn tổn thương thần kinh–tàn tật chi điển hình cho bệnh phong.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Di chứng lâu dài của viêm da mủ thông qua viêm cầu thận góp phần vào đại dịch tăng huyết áp suốt đời trên toàn thế giới"
+  },
+  {
+   "q": "Chiến lược cốt lõi của Lộ trình Bệnh Nhiệt đới Bị lãng quên (NTD) của WHO giai đoạn 2021–2030 đối với nhóm các bệnh NTD ở da (skin NTDs) nhấn mạnh chuyển dịch nào sau đây?",
+   "o": [
+    "Cách tiếp cận tích hợp giữa nhiều bệnh thông qua hành động liên ngành và quyền làm chủ quốc gia",
+    "Duy trì các chương trình dọc tách biệt cho từng bệnh như phong, ghẻ và loét Buruli",
+    "Tập trung nguồn lực vào điều trị nội trú tuyến cuối thay cho giám sát cộng đồng",
+    "Chuyển giao hoàn toàn việc điều hành chương trình quốc gia cho các tổ chức từ thiện quốc tế"
+   ],
+   "a": 0,
+   "e": "Lộ trình NTD của WHO 2021–2030 bao gồm 20 bệnh và tập trung vào các cách tiếp cận tích hợp giao thoa giữa nhiều bệnh thông qua hành động liên ngành, đẩy nhanh chương trình và thay đổi mô hình hoạt động để tạo quyền làm chủ quốc gia, thay vì duy trì các chương trình dọc đơn lẻ.",
+   "kp": 2,
+   "lvl": "hieu",
+   "ev": "lộ trình mới này tập trung vào các cách tiếp cận tích hợp cần thiết để đạt được các mục tiêu đã công bố mang tính giao thoa giữa nhiều bệnh thông qua các hành động liên ngành. ... 3 Thay đổi các mô hình hoạt động và văn hóa để tạo điều kiện cho quyền làm chủ của quốc gia"
+  },
+  {
+   "q": "Theo khảo sát 158 bác sĩ da liễu năm 2019 và báo cáo của Ủy ban Biến đổi Khí hậu thuộc Hội Da liễu Quốc tế về ảnh hưởng của biến đổi khí hậu lên sức khỏe làn da, nhóm bệnh nào sau đây được ghi nhận thay đổi trong cộng đồng và quy cho biến đổi khí hậu?",
+   "o": [
+    "Rối loạn sắc tố bẩm sinh, bệnh mô liên kết di truyền và u máu trẻ em",
+    "Bệnh lý bọng nước tự miễn, rụng tóc từng mảng và rối loạn móng bẩm sinh",
+    "Viêm da tiếp xúc hóa chất công nghiệp, xơ cứng bì hệ thống và vảy cá",
+    "Nhiễm trùng thông thường/không điển hình, ung thư da do UV/nhiệt và bệnh da viêm"
+   ],
+   "a": 3,
+   "e": "Một phần ba bác sĩ da liễu khảo sát báo cáo các tình trạng bất thường quy cho biến đổi khí hậu gồm nhiễm trùng thông thường và không điển hình (như nấm, véc-tơ, đường nước), bệnh liên quan UV/nhiệt như ung thư da và các bệnh da viêm; châu Phi được đánh giá dễ tổn thương nhất.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Một phần ba báo cáo các tình trạng da bất thường đã được ghi nhận trong cộng đồng của họ mà họ quy cho biến đổi khí hậu bao gồm các bệnh nhiễm trùng thông thường và không điển hình, các bệnh liên quan đến tia cực tím hoặc nhiệt độ như ung thư da, và các bệnh da viêm"
+  },
+  {
+   "q": "Một tổ chức phi chính phủ muốn chuyển đổi dự án kiểm soát bệnh NTD ở da tại địa phương sang mô hình tích hợp liên ngành theo 'khuôn khổ BEST' của Mạng lưới NNN. Bốn thành phần cấu thành khuôn khổ BEST lần lượt là gì?",
+   "o": [
+    "Sinh học phân tử, Kinh tế y tế, Khảo sát dịch tễ và Đào tạo chuyên sâu",
+    "Hành vi, Môi trường, Hòa nhập xã hội và Điều trị/chăm sóc",
+    "Ngân sách tài trợ, Trang thiết bị, Sàng lọc sớm và Chuyển tuyến",
+    "Gánh nặng bệnh, Giáo dục cộng đồng, Giám sát và Điều phối chính phủ"
+   ],
+   "a": 1,
+   "e": "BEST là chữ viết tắt các thành phần: Hành vi (Behaviours), Môi trường (Environment), Hòa nhập xã hội (Social Inclusion) và Điều trị/chăm sóc (Treatment/care), giúp lồng ghép liên ngành thay cho chương trình dọc đơn lẻ.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "BEST là từ viết tắt từ các chữ cái đầu (anagram) của các thành phần trong khuôn khổ và bao gồm: các yếu tố Hành vi (Behaviours), Môi trường (Environment), Hòa nhập xã hội (Social Inclusion) và Điều trị/chăm sóc (Treatment/care)."
+  },
+  {
+   "q": "Để giải quyết tình trạng thiếu hụt nghiêm trọng bác sĩ da liễu tại châu Phi Hạ Sahara, một trung tâm thành lập năm 1992 đã đào tạo hơn 300 cán bộ lâm sàng da liễu trở về mở dịch vụ cho 17 quốc gia châu Phi cùng 42 bác sĩ chuyên khoa cho 8 nước. Đây là mô hình nào?",
+   "o": [
+    "Trung tâm Đào tạo Da liễu Khu vực (RDTC) tích hợp tại Bệnh viện KCMC",
+    "Quan hệ Đối tác Botswana–UPENN tập trung vào bệnh lý liên quan HIV",
+    "Chương trình Bác sĩ Nội trú Vương quốc Anh – Ethiopia tại Viện ALERT",
+    "Mạng lưới học thuật AMPATH liên kết giữa Đại học Moi và Đại học Indiana"
+   ],
+   "a": 0,
+   "e": "RDTC tại Moshi, Tanzania (lập 1992 bởi Bộ Y tế Tanzania, IFD và Good Samaritan Foundation trong KCMC) đã đào tạo >300 cán bộ da liễu Chứng chỉ Cao cấp cho 17 nước và 42 bác sĩ nội trú 4 năm cho 8 nước châu Phi. Các mô hình còn lại hoạt động chủ yếu tại Botswana, Ethiopia và Kenya.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "RDTC (Hình 7.6), tọa lạc trên sườn núi Kilimanjaro ở Tanzania, được thành lập vào năm 1992 ... Trung tâm được tích hợp bên trong KCMC ... hiện đã đào tạo hơn 300 cán bộ da liễu và đưa họ trở về để bắt đầu các dịch vụ da liễu tại 17 quốc gia châu Phi. Sau đó, một chương trình nội trú 4 năm đã được bắt đầu và đào tạo 42 bác sĩ chuyên khoa da liễu - hoa liễu cho 8 quốc gia châu Phi."
+  },
+  {
+   "q": "Sở y tế một tỉnh nghèo cân nhắc tổ chức khóa đào tạo ngắn hạn 1 ngày cho nhân viên y tế đa khoa về quản lý các bệnh da thường gặp, tương tự thử nghiệm tại Bamako (Mali). Kết quả nào đã được ghi nhận từ mô hình Mali và duy trì ít nhất 18 tháng?",
+   "o": [
+    "Tỷ lệ chuyển tuyến lên bệnh viện trung ương tăng gấp đôi do phát hiện nhiều ca nặng",
+    "Độ chính xác chẩn đoán tăng lên nhưng chi phí kê đơn tăng do dùng nhiều biệt dược",
+    "Độ chính xác chẩn đoán tăng từ 42% lên 81% và chi phí kê đơn giảm 25%",
+    "Chi phí kê đơn giảm 25% nhưng độ chính xác chẩn đoán không thay đổi đáng kể"
+   ],
+   "a": 2,
+   "e": "Tại Bamako (Mali), khóa đào tạo 1 ngày cho nhân viên y tế đa khoa giúp độ chính xác chẩn đoán tăng từ 42% lên 81%, chi phí kê đơn giảm 25% và những cải thiện về kiến thức, thực hành này kéo dài ít nhất 18 tháng sau đào tạo.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Độ chính xác trong chẩn đoán đã tăng từ 42% trước đào tạo lên 81% sau đào tạo. Chi phí kê đơn giảm 25% sau đào tạo. Những cải thiện này về kiến thức và thực hành đã được ghi nhận kéo dài ít nhất 18 tháng sau đào tạo"
+  },
+  {
+   "q": "Nhóm AMPATH triển khai dịch vụ da liễu từ xa tại vùng nông thôn Kenya, trong đó nhân viên phòng khám dùng iPad chụp ảnh tổn thương da gửi qua nền tảng bảo mật để bác sĩ da liễu Kenya hội chẩn. Ước tính bao nhiêu phần trăm bệnh nhân có thể được điều trị ngay tại tuyến ban đầu?",
+   "o": [
+    "15% bệnh nhân được điều trị tại chỗ",
+    "35% bệnh nhân được điều trị tại chỗ",
+    "95% bệnh nhân được điều trị tại chỗ",
+    "65% bệnh nhân được điều trị tại chỗ"
+   ],
+   "a": 3,
+   "e": "Theo nhóm AMPATH tại Kenya, ước tính 65% bệnh nhân có thể được điều trị bởi nhà cung cấp dịch vụ chăm sóc ban đầu của họ mà không phải thực hiện chuyến đi dài và tốn kém để trực tiếp gặp bác sĩ chuyên khoa.",
+   "kp": 7,
+   "lvl": "nho",
+   "ev": "Nhóm ước tính rằng 65% bệnh nhân có thể được điều trị bởi các nhà cung cấp dịch vụ chăm sóc ban đầu của họ mà không phải thực hiện một chuyến đi dài và có khả năng tốn kém để trực tiếp đến gặp bác sĩ chuyên khoa."
+  },
+  {
+   "q": "Một nhóm nghiên cứu y tế công cộng dự kiến triển khai phân phối thuốc hàng loạt (MDA) để kiểm soát bệnh ghẻ tại cộng đồng có nhiều trẻ nhỏ. Theo Liên minh Quốc tế về Kiểm soát Bệnh Ghẻ (IACS), câu hỏi nghiên cứu hoạt động nào sau đây cần ưu tiên giải quyết?",
+   "o": [
+    "Đánh giá hiệu quả albendazole đơn trị liệu, xét nghiệm huyết thanh học và thời gian cách ly",
+    "Độ an toàn của ivermectin/moxidectin ở trẻ nhỏ, chuẩn hóa lập bản đồ và ngưỡng can thiệp",
+    "Xây dựng phác đồ kháng sinh hàng loạt thay thế thuốc diệt ký sinh trùng và tầm soát tim mạch",
+    "Thử nghiệm bôi lindane hàng loạt cho trẻ sơ sinh, nuôi cấy dịch nốt ghẻ và điều trị vật nuôi"
+   ],
+   "a": 1,
+   "e": "IACS nêu rõ các khoảng trống nghiên cứu cần giải quyết để tối ưu MDA gồm: chuẩn hóa phương pháp chẩn đoán/lập bản đồ, độ an toàn của ivermectin và moxidectin cho trẻ nhỏ hơn, ngưỡng tỷ lệ hiện mắc để can thiệp cũng như liều lượng và tần suất.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Các cách tiếp cận chẩn đoán và lập bản đồ gánh nặng bệnh tật đòi hỏi các phương pháp chuẩn hóa. Tính an toàn của các phương pháp điều trị bằng ivermectin và moxidectin cho trẻ nhỏ hơn cần được điều tra. Các nghiên cứu để hỗ trợ việc thiết kế triển khai tối ưu điều trị hàng loạt bao gồm ngưỡng tỷ lệ hiện mắc để can thiệp, cũng như liều lượng và tần suất, cũng là cần thiết"
+  },
+  {
+   "q": "Trong chiến dịch phòng ngừa bệnh phù chân voi do khoáng chất (podoconiosis) của sáng kiến Footwork ở vùng cao nguyên đất núi lửa, biện pháp bảo vệ đơn giản nào được ví như 'những chiếc màn ngủ tiếp theo' vì giúp ngăn nhiều bệnh lý bàn chân đồng thời?",
+   "o": [
+    "Sử dụng giày dép bảo vệ bàn chân",
+    "Uống thuốc diệt giun chỉ bạch huyết hàng loạt mỗi năm",
+    "Băng ép đàn hồi cẳng chân và ngâm thuốc sát khuẩn",
+    "Phun hóa chất diệt ấu trùng muỗi quanh khu dân cư"
+   ],
+   "a": 0,
+   "e": "Footwork vận động sử dụng giày dép như 'những chiếc màn ngủ tiếp theo' để chống lại các bệnh liên quan bàn chân như podoconiosis (tránh đất núi lửa kích ứng), vết thương thông thường, giun ký sinh, uốn ván, madura foot, tungiasis và rắn cắn. Thuốc diệt giun chỉ hay diệt muỗi hướng tới giun chỉ bạch huyết chứ không ngăn được tiếp xúc đất núi lửa.",
+   "kp": 9,
+   "lvl": "nho",
+   "ev": "Vận động sử dụng giày dép như là 'những chiếc màn ngủ tiếp theo' để chống lại các tình trạng liên quan đến bàn chân bao gồm các vết thương thông thường, giun ký sinh, uốn ván, bệnh chân Madura (madura foot), bệnh bọ chét cát (tungiasis) và rắn cắn"
+  },
+  {
+   "q": "Tại châu Phi cận Sahara, bệnh bạch tạng mắt-da phổ biến hơn khoảng 10 lần so với mức trung bình toàn cầu (1/1.400 so với 1/18.000), gây nguy cơ ung thư da sớm ngay từ tuổi trẻ. Theo mô hình CCPWA (RDTC và Standing Voice), gói can thiệp phòng ngừa và xử trí ung thư da thực tế tại cộng đồng gồm hoạt động nào?",
+   "o": [
+    "Tập trung phẫu thuật cắt bỏ khối u lớn tại bệnh viện trung ương khi đã có biến chứng",
+    "Triển khai sàng lọc di truyền trước sinh và liệu pháp ánh sáng PUVA tăng sắc tố da",
+    "Cung cấp kem chống nắng miễn phí, giáo dục cộng đồng và phòng khám lưu động sàng lọc/áp lạnh/phẫu thuật",
+    "Đánh giá thị lực định kỳ và cấp kính thuốc mà không can thiệp tổn thương da tại chỗ"
+   ],
+   "a": 2,
+   "e": "CCPWA sản xuất/cung cấp kem chống nắng chuyên biệt miễn phí, giáo dục tránh nắng và trang phục cho người bệnh lẫn lãnh đạo cộng đồng, nhân viên y tế, giáo viên, kết hợp phòng khám lưu động thường kỳ để sàng lọc, áp lạnh (cryotherapy), sinh thiết hoặc phẫu thuật cắt bỏ tại chỗ.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Phòng ngừa ung thư da thông qua sản xuất và cung cấp kem chống nắng chuyên biệt, miễn phí đi kèm với giáo dục về việc tránh nắng và trang phục phù hợp để giảm thiểu tổn hại do ánh nắng và giảm sự phát triển của ung thư da đã được triển khai. ... Điều trị ung thư da được thực hiện thông qua các phòng khám lưu động thường kỳ nhằm sàng lọc người mắc bệnh bạch tạng và phát hiện các tổn thương hoặc ung thư da cần áp lạnh (cryotherapy), sinh thiết hoặc phẫu thuật cắt bỏ."
+  },
+  {
+   "q": "Một nhân viên y tế tuyến đầu tại khu vực nhiệt đới cần một ứng dụng di động hỗ trợ nhận diện nhanh các bệnh NTD ở da bằng cách phân nhóm rối loạn theo dấu hiệu ngoài da nhìn thấy được (cục/u, vết loét, phù chi, mảng dát). Công cụ nào đáp ứng đúng mô tả này?",
+   "o": [
+    "Ứng dụng tạp chí Community Skin Health Journal (CSH)",
+    "Ứng dụng NLR SkinApp của tổ chức phòng chống phong NLR",
+    "Nền tảng hội chẩn trực tuyến Africa Teledermatology Project",
+    "Ứng dụng tương tác 'Skin NTDs Guide App' của WHO"
+   ],
+   "a": 3,
+   "e": "Ứng dụng 'Skin NTDs Guide App' (bốn ngôn ngữ) của phòng bệnh NTD thuộc WHO bổ sung cho sổ tay 2018, phân nhóm rối loạn theo dấu hiệu ngoài da như cục/u (lump), vết loét, phù chi và mảng dát (patch). CSH là ứng dụng/tạp chí thực hành của IFD, NLR SkinApp hỗ trợ bệnh da thường gặp–NTD–HIV nói chung, còn ATP là mạng lưới hội chẩn lưu trữ–chuyển tiếp.",
+   "kp": 11,
+   "lvl": "nho",
+   "ev": "từ phòng bệnh NTD của WHO. Gần đây tài liệu đã được bổ sung thêm bởi việc ra mắt một ứng dụng tương tác, 'Skin NTDs Guide App' có sẵn bằng bốn ngôn ngữ ... vào việc phân nhóm các rối loạn theo các dấu hiệu ngoài da của chúng, ví dụ như cục/u (lump), vết loét, phù chi và mảng dát (patch)"
+  },
+  {
+   "q": "Nhóm Công tác Da liễu Sức khỏe Người di cư của IFD phối hợp với bác sĩ da liễu Đại học Chittagong thiết lập danh mục thuốc thiết yếu và hỗ trợ da liễu từ xa cho 800.000 người tị nạn Rohingya tại trại Kutupalong (Bangladesh). Dựa trên thống kê 457 ca khám da liễu thực tế tại trại (Bảng 7.2), nhóm bệnh nào chiếm số lượng cao nhất cần ưu tiên thuốc điều trị?",
+   "o": [
+    "Nhiễm nấm da (dermatophytosis)",
+    "Bệnh vảy nến và lichen phẳng",
+    "Bệnh ghẻ và nhiễm khuẩn da (chốc, viêm mô tế bào)",
+    "Viêm da tiết bã, viêm da tiếp xúc và chàm mất mỡ"
+   ],
+   "a": 0,
+   "e": "Theo Bảng 7.2 (457 bệnh nhân tại trại Kutupalong tháng 12/2019), nhiễm nấm da (dermatophytosis) chiếm cao nhất với 215 ca, vượt xa nhóm nhiễm khuẩn da (viêm mô tế bào 39, chốc 11, chốc loét 1), ghẻ (16 ca), các dạng viêm da/chàm (chàm mất mỡ 14, tiết bã 9, tiếp xúc 9, lichen đơn 14...) hay vảy nến (4 ca) và lichen phẳng (5 ca).",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "liên kết các nhân viên y tế tại các trại tị nạn với các bác sĩ da liễu ở Chittagong nhằm cung cấp dịch vụ chăm sóc da liễu cho 800 000 người tị nạn Rohingya cư trú tại trại tị nạn Kutupalong ... Nhiễm nấm da (Dermatophytosis) 215"
+  },
+  {
+   "q": "Một đoàn bác sĩ tình nguyện quốc tế lên kế hoạch công tác 10 ngày tại một quốc gia thu nhập thấp và dự định tự chi trả chi phí đi lại, đồng thời mang theo số lượng lớn thuốc quyên góp để phát cho bệnh nhân mắc bệnh da mạn tính suốt đời. Theo khuyến cáo của WHO và hướng dẫn đạo đức tình nguyện ngắn hạn, nhận định nào là đúng?",
+   "o": [
+    "Quyên góp thuốc số lượng lớn là giải pháp bền vững nếu thuốc còn hạn sử dụng dài",
+    "Việc tự chi trả toàn bộ chi phí đi lại giúp đoàn không làm tiêu tốn nguồn lực cộng đồng sở tại",
+    "Quyên góp thuốc men không phải giải pháp lâu dài cho hệ thống thiếu kinh phí hay bệnh suốt đời",
+    "Đánh giá hiệu quả chuyến đi chỉ cần đo lường số lượt bệnh nhân được phát thuốc trong 10 ngày"
+   ],
+   "a": 2,
+   "e": "WHO quy định quyên góp thuốc men không phải giải pháp lâu dài cho hệ thống y tế thiếu kinh phí hay thiếu tiếp cận thuốc ở nước nghèo, đặc biệt ở bệnh cần điều trị suốt đời. Ngoài ra, ngay cả khi tình nguyện viên tự chi trả đi lại và ăn ở, chuyến thăm vẫn tiêu tốn thời gian, hậu cần của địa phương và cần đánh giá đáp ứng bền vững thay vì chỉ đếm lượt phát thuốc.",
+   "kp": 13,
+   "lvl": "hieu",
+   "ev": "Ngay cả khi tình nguyện viên tự chi trả chi phí đi lại và ăn ở, các chuyến thăm tình nguyện thường tiêu tốn tài nguyên của cộng đồng sở tại về thời gian, hỗ trợ hậu cần và lòng hiếu khách theo quy chuẩn văn hóa. ... WHO quy định rằng 'quyên góp thuốc men không phải là giải pháp lâu dài cho các hệ thống y tế thiếu kinh phí cũng như không phải là giải pháp cho tình trạng thiếu tiếp cận thuốc men ở các nước nghèo – đặc biệt là đối với các bệnh đòi hỏi phải điều trị suốt đời hoặc số lượng đợt điều trị lớn'."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c007_02",
+   "img": "c007_02",
+   "kind": "lamsang",
+   "q": "Hình ảnh bàn chân thể nốt điển hình của bệnh phù chân voi không do giun chỉ (podoconiosis). Căn nguyên gây bệnh và biện pháp phòng ngừa cộng đồng cốt lõi phù hợp nhất là gì?",
+   "o": [
+    "Phản ứng với hạt khoáng chất đất núi lửa; phòng ngừa bằng mang giày dép và vệ sinh bàn chân",
+    "Nhiễm giun chỉ bạch huyết qua muỗi đốt; phòng ngừa bằng phân phối thuốc diệt giun chỉ hàng loạt",
+    "Nhiễm trực khuẩn phong xâm nhập qua da; phòng ngừa bằng phát hiện sớm và đa hóa trị liệu",
+    "Bệnh chân Madura (u nấm) do vi sinh vật xâm nhập qua vết thương; phòng ngừa bằng xử trí vết thương gai đâm"
+   ],
+   "a": 0,
+   "e": "Podoconiosis là phản ứng bất thường với hạt khoáng chất gây kích ứng trong đất nguồn gốc núi lửa ở nông dân vùng cao nhiệt đới; phòng ngừa và kiểm soát hiệu quả, ít tốn kém bằng tránh tiếp xúc đất kích ứng (mang giày dép) và bảo vệ, vệ sinh bàn chân, khác với phù voi do giun chỉ bạch huyết, bệnh phong hay u nấm.",
+   "cap": "Hình 7.2: Bệnh phù chân voi do khoáng chất (podoconiosis) – một bàn chân điển hình với thể nốt của bệnh phù chân voi không do giun chỉ.",
+   "ev": "Bệnh phù chân voi do khoáng chất (podoconiosis), một loại bệnh phù chân voi gặp ở các cộng đồng làm nông tự cung tự cấp ở vùng nhiệt đới, là một phản ứng bất thường đối với các hạt khoáng chất gây kích ứng có trong đất có nguồn gốc từ núi lửa. ... Mặc dù bệnh vừa có thể phòng ngừa được (bằng cách tránh tiếp xúc với các loại đất gây kích ứng) (Hình 7.8) vừa có thể điều trị được (thông qua các phương pháp bảo vệ và vệ sinh bàn chân đơn giản, ít tốn kém)"
+  },
+  {
+   "id": "c007_03",
+   "img": "c007_03",
+   "kind": "sodo",
+   "q": "Bản đồ phân bố dân số và số lượng bác sĩ da liễu tại châu Phi cho thấy một số quốc gia không có bác sĩ da liễu nào hoặc chỉ có một bác sĩ cho cả nước. Kết luận chiến lược nào phù hợp nhất cho hoạch định chính sách y tế da liễu khu vực?",
+   "o": [
+    "Phụ thuộc vào các đoàn tình nguyện ngắn hạn từ nước ngoài thay cho đào tạo tại chỗ",
+    "Cần kết hợp đào tạo nhân viên y tế địa phương, trung tâm đào tạo khu vực và da liễu từ xa",
+    "Tập trung nguồn lực vào phân phối thuốc quyên góp miễn phí tại các bệnh viện trung ương",
+    "Chỉ đào tạo bác sĩ chuyên khoa da liễu ở nước ngoài mà không mở rộng mạng lưới tuyến cơ sở"
+   ],
+   "a": 1,
+   "e": "Sự khan hiếm cực độ bác sĩ da liễu (Lesotho và The Gambia không có bác sĩ nào; Eritrea và Liberia chỉ có 1 bác sĩ) cho thấy không thể phụ thuộc vào chuyến đi ngắn hạn, quyên góp thuốc hay chỉ đào tạo ở nước ngoài, mà cần mở rộng năng lực bền vững qua đào tạo nhân viên y tế địa phương, trung tâm đào tạo khu vực và da liễu từ xa.",
+   "cap": "Hình 7.3: Bản đồ châu Phi cho thấy dân số các quốc gia và số lượng bác sĩ da liễu.",
+   "ev": "Lesotho và The Gambia không có bác sĩ da liễu nào và Eritrea cùng Liberia chỉ có một bác sĩ cho toàn bộ đất nước ... Các sáng kiến để giải quyết vấn đề này bao gồm việc thành lập các trung tâm đào tạo da liễu tại các bối cảnh hạn chế về tài nguyên ở cả châu Phi Hạ Sahara ... đào tạo cho cán bộ y tế và nhân viên y tế cộng đồng ... xây dựng năng lực da liễu tại địa phương và da liễu từ xa."
+  }
+ ]
+}

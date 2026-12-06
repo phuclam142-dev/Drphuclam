@@ -1,0 +1,364 @@
+{
+ "ch": 112,
+ "section": 10,
+ "title_vi": "Các biến chứng da của lỗ mở thông ra da và lỗ rò",
+ "title_en": "Cutaneous Complications of Stomas and Fistulae",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân biệt các loại lỗ mở thông (hồi tràng, đại tràng, niệu quản - hồi tràng, lỗ rò) và nguyên tắc đánh giá, chọn tá dược thuốc bôi quanh lỗ mở thông",
+  "Nhận biết và xử trí các phản ứng da kích ứng, phản ứng dạng sẩn (polyp hạt, dị sản ruột, CPD) và u hạt mạch máu do tăng áp lực tĩnh mạch cửa",
+  "Chẩn đoán phân biệt viêm da tiếp xúc dị ứng quanh lỗ mở thông bằng thử nghiệm áp da, thử nghiệm sử dụng và xử trí nhiễm trùng quanh lỗ mở thông",
+  "Nhận diện biểu hiện không điển hình và nguyên tắc điều trị bệnh vảy nến, xơ teo lichen, loét do nicorandil và pemphigoid khu trú quanh lỗ mở thông",
+  "Phân biệt và điều trị loét do bệnh Crohn ở da và viêm da mủ hoại thư (PG) quanh lỗ mở thông, lưu ý hiện tượng pathergy và vai trò của đế lồi"
+ ],
+ "read": [
+  {
+   "t": "Giới thiệu, các loại lỗ mở thông và dụng cụ chứa (Types of stoma and appliance)"
+  },
+  {
+   "t": "Đánh giá bệnh nhân và các khía cạnh điều trị chung quanh lỗ mở thông"
+  },
+  {
+   "t": "Các phản ứng da kích ứng và viêm da vô căn (Irritant skin reactions)"
+  },
+  {
+   "t": "Các phản ứng dạng sẩn: polyp tăng sinh hạt, dị sản ruột và viêm da dạng u nhú mạn tính (CPD)"
+  },
+  {
+   "t": "Viêm da tiếp xúc dị ứng quanh lỗ mở thông và thử nghiệm sử dụng (Allergic contact dermatitis)"
+  },
+  {
+   "t": "Nhiễm trùng da quanh lỗ mở thông (Candida, viêm nang lông, viêm mô tế bào, hoại thư phối hợp)"
+  },
+  {
+   "t": "Các tình trạng da khác gần lỗ mở thông: vảy nến, xơ teo lichen, loét do nicorandil, pemphigoid khu trú"
+  },
+  {
+   "t": "Các bệnh da liên quan đến bệnh ruột tiềm ẩn: bệnh Crohn ở da và viêm da mủ hoại thư (PG)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Dịch tễ học biến chứng da quanh lỗ mở thông và thứ tự phổ biến?",
+   "a": "Từ 1/3 đến 2/3 bệnh nhân mang lỗ mở thông gặp vấn đề da cản trở sử dụng dụng cụ. Thứ tự lưu hành từ cao đến thấp: phản ứng kích ứng (>50%), bệnh da viêm lan tỏa (như vảy nến, pemphigoid), rối loạn liên quan lý do phẫu thuật (nhất là bệnh Crohn), nhiễm trùng (~7%) và phản ứng dị ứng (<1%)."
+  },
+  {
+   "q": "Cấu tạo đế dính hydrocolloid và phụ kiện dụng cụ lỗ mở thông?",
+   "a": "Đế hydrocolloid thường gồm polyisobutylene (PIB, tạo độ dính khô) cùng hỗn hợp carboxymethylcellulose và pectin trái cây (duy trì pH acid của da và hấp thụ nước). Chất tăng độ dính tức thì truyền thống từ nhựa thông (pentaerythritol ester of rosin), nay ngày càng dùng hydrocarbon tổng hợp không gây dị ứng."
+  },
+  {
+   "q": "Nguyên tắc chọn corticosteroid tại chỗ và tá dược quanh lỗ mở thông?",
+   "a": "Tránh dung dịch chứa dầu vì cản trở độ bám dính; chế phẩm chứa propylene glycol và gel Dovobet™ cần để khô 10 phút trước khi lắp túi. Dung dịch cồn gây xót rát trên da trợt nên có thể bôi vào túi rồi để khô. Dưới bít tắc hoạt lực steroid tăng: dùng liên tục hàng ngày không quá 4 tuần, sau đó tối đa 3 lần/tuần."
+  },
+  {
+   "q": "Đặc điểm các loại lỗ mở thông và yếu tố gây viêm da kích ứng?",
+   "a": "Mở thông hồi tràng lý tưởng dài ≥ 2 cm (pH 6,5–7,5, phân lỏng ăn mòn); lỗ mở thông ngắn, tụt, nằm trong nếp gấp hoặc co bóp mạnh dễ rò rỉ. Nếu hồi tràng hoặc niệu quản co bóp từng cơn gây thụt ngắn, tiêm độc tố botulinum vào lớp cơ giúp liệt ưu thế cơ dọc và duy trì vòi dài (không hiệu quả với mở thông đại tràng). Khoảng 10% là viêm da vô căn toàn bộ vùng bít tắc."
+  },
+  {
+   "q": "Ba kiểu phản ứng dạng sẩn do tiếp xúc dịch tiết lỗ mở thông?",
+   "a": "1) Polyp tăng sinh hạt hoặc 'u hạt' đỏ quả anh đào tại chỗ nối da–niêm mạc (mở thông đại tràng) hoặc vùng phẳng đỏ chảy máu kèm dị sản ruột ở mở thông hồi tràng (rất hiếm tiến triển ung thư biểu mô tuyến). 2) Nhiều sẩn tăng sừng và tăng gai (hồi tràng ngắn, lỗ rò). 3) Viêm da dạng u nhú mạn tính (CPD): sẩn/mảng tăng sừng quanh lỗ mở thông niệu rò rỉ, có thể gây hẹp lỗ mở thông."
+  },
+  {
+   "q": "Xử trí CPD, tổn thương sẩn tăng sinh và phân biệt u hạt tăng áp lực tĩnh mạch cửa?",
+   "a": "CPD đáp ứng tốt khi ngăn rò rỉ nước tiểu và đắp gạc giấm gia dụng 50% trong 10 phút/ngày (giảm tác dụng ăn mòn của amoniac và giữ pH sinh lý). Sẩn kháng trị cắt/nạo và đốt điện dưới gây tê tại chỗ (hoặc laser, áp lạnh). Ngược lại, u hạt chảy máu ở bệnh nhân viêm loét đại tràng kèm bệnh gan có thể là tuần hoàn bàng hệ (caput medusae) do tăng áp lực tĩnh mạch cửa: để nguyên và chuyển gan mật vì phẫu thuật gây chảy máu dữ dội."
+  },
+  {
+   "q": "Viêm da tiếp xúc dị ứng (ACD) quanh lỗ mở thông và thử nghiệm sử dụng?",
+   "a": "ACD quanh lỗ mở thông hiếm gặp (<1%), thường do chất diệt khuẩn trong dung dịch làm sạch, hương liệu chất khử mùi hoặc nhựa Gantrez™ PMV/MA trong bột nhão/keo làm đầy. Ngoài thử nghiệm áp da (chuỗi chuẩn và chuỗi lỗ mở thông), thử nghiệm sử dụng dán túi cùng phụ kiện lên bên thành bụng không có lỗ mở thông trong 5–7 ngày giúp xác định thành phần gây phản ứng."
+  },
+  {
+   "q": "Nhiễm trùng da quanh lỗ mở thông và biện pháp phòng ngừa?",
+   "a": "Nhiễm trùng chiếm ~7%, phổ biến nhất là Candida (mụn mủ ngứa không ở nang lông, tổn thương vệ tinh) và viêm nang lông tụ cầu (do cạo/nhổ lông bởi chất dính). Luôn quệt lấy mẫu dịch mọi phát ban không giải thích được; không cạo lông bụng quá 1 lần/tuần và dùng xịt tẩy keo dính. Hoại thư phối hợp xảy ra vài tuần sau mổ (sau toác vết mổ), cần cắt lọc phẫu thuật và kháng sinh toàn thân."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và điều trị bệnh vảy nến quanh lỗ mở thông?",
+   "a": "Vảy nến phổ biến gấp >2 lần ở bệnh nhân IBD và là bệnh da lan tỏa thường gặp nhất quanh lỗ mở thông (do liên quan IBD và hiện tượng Koebner). Dưới dụng cụ, bệnh mang dạng vảy nến thể nếp kẽ. Chuyển sang đế hydrocolloid hoàn toàn có thể giúp sạch tổn thương; quang trị liệu UV dùng ống bìa cứng nhét gạc che lỗ mở thông. Thận trọng độc tính thận của ciclosporin khi có mở thông hồi tràng gây thay đổi huyết động."
+  },
+  {
+   "q": "Xơ teo lichen và pemphigoid bóng nước khu trú quanh lỗ mở thông?",
+   "a": "Xơ teo lichen hay gặp quanh lỗ mở thông niệu (có thể không kèm tổn thương sinh dục), biểu hiện mảng ban xuất huyết đau và loét; thể loét thường cần tiêm trong tổn thương triamcinolone acetonide 20 mg. Pemphigoid bóng nước khu trú quanh lỗ mở thông thường không thấy bọng nước điển hình vì chất dính đã làm mất trần, chỉ thấy vùng trợt tuột đau và ngứa."
+  },
+  {
+   "q": "Loét quanh lỗ mở thông do thuốc nicorandil?",
+   "a": "Thuốc nitrate chống đau thắt ngực nicorandil gây loét aphthous miệng, loét quanh hậu môn, loét quanh lỗ mở thông (tới 2% ca chuyển tuyến phòng khám lỗ mở thông/da liễu) và thủng ruột/tạo lỗ rò (đặc biệt ở bệnh viêm túi thừa). Loét lành hoàn toàn khi ngừng nicorandil (thường ngừng ngay và thay bằng tăng liều thuốc thay thế như isosorbide mononitrate)."
+  },
+  {
+   "q": "Phân biệt bệnh Crohn ở da và viêm da mủ hoại thư (PG) quanh lỗ mở thông?",
+   "a": "Crohn quanh lỗ mở thông hiếm gặp, thường liên tục với lỗ mở thông và hay tạo lỗ rò phá hủy lỗ mở thông; ngược lại PG chiếm 1–4% ca bệnh da quanh lỗ mở thông và hầu như không bao giờ liên quan đến niêm mạc lỗ mở thông. Cả hai có lâm sàng tương đồng nên cần sinh thiết để phân biệt nếu không có tổn thương niêm mạc hay đặc điểm Crohn khác."
+  },
+  {
+   "q": "Yếu tố khởi phát (pathergy, đế lồi) và đặc điểm lâm sàng của PG quanh lỗ mở thông?",
+   "a": "Pathergy do lột dính da và áp lực tì đè từ dụng cụ đế lồi liên quan chặt với PG (đế lồi gặp ở 30% ca PG lần đầu và 74% ca tái phát dù chỉ 14% bệnh nhân sử dụng). PG có bờ gồ nham nhở màu tím đục lỗ, thường rất đau, lành để lại sẹo dạng sàng cản trở bám dính. Khuyến nghị điều trị thử tại chỗ tối đa 2 tuần trước khi sinh thiết; cầu da chỉ cắt bỏ sau khi PG lành hoàn toàn."
+  },
+  {
+   "q": "Phác đồ điều trị viêm da mủ hoại thư (PG) quanh lỗ mở thông?",
+   "a": "Đa số đáp ứng điều trị tại chỗ đơn thuần với corticosteroid tại chỗ (Bảng 112-3). Nếu không hiệu quả hoặc không dung nạp trong vòng 14 ngày, chuyển sang tacrolimus 0,3% trong hồ Orabase™ bôi 1 lần/ngày tối đa 1 tháng, có thể dán thêm băng dính fludroxycortide lên trên để nhanh lành và giảm tăng sinh hạt quá mức. Trường hợp nặng/kháng trị: steroid toàn thân bước một hoặc anti-TNF (infliximab) nếu IBD đang hoạt động; PG không phải chỉ định cắt thêm ruột."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tại một phòng khám chuyên khoa phối hợp da liễu và chăm sóc lỗ mở thông, nhóm biến chứng ngoài da nào chiếm tỷ lệ phổ biến nhất (hơn 50% các vấn đề về da)?",
+   "o": [
+    "Bệnh da viêm lan tỏa (vảy nến, pemphigoid)",
+    "Nhiễm trùng da quanh lỗ mở thông (Candida, tụ cầu)",
+    "Các phản ứng da kích ứng",
+    "Viêm da tiếp xúc dị ứng với vật liệu dụng cụ"
+   ],
+   "a": 2,
+   "e": "Các phản ứng kích ứng chiếm hơn 50% các vấn đề về da quanh lỗ mở thông. Tiếp theo là bệnh da viêm lan tỏa, rối loạn liên quan bệnh nền (nhất là Crohn), nhiễm trùng (~7%) và dị ứng (<1%).",
+   "kp": 0,
+   "lvl": "nho",
+   "ev": "Các phản ứng kích ứng chiếm hơn 50% các vấn đề về da mà bệnh nhân có lỗ mở thông gặp phải"
+  },
+  {
+   "q": "Trong cấu tạo đế dính hydrocolloid của dụng cụ lỗ mở thông, thành phần nào giúp duy trì pH acid của da và hấp thụ nước để giữ độ bám dính?",
+   "o": [
+    "Hỗn hợp carboxymethylcellulose và pectin trái cây",
+    "Polyisobutylene (PIB)",
+    "Nhựa pentaerythritol ester của nhựa thông",
+    "Đồng trùng hợp Gantrez™ PMV/MA"
+   ],
+   "a": 0,
+   "e": "Carboxymethylcellulose cùng pectin trái cây giúp duy trì pH acid của da và hấp thụ nước. PIB tạo độ dính 'dính khô', nhựa thông là chất tăng dính tức thì bề mặt, còn Gantrez™ là nhựa trong bột nhão/keo làm đầy.",
+   "kp": 1,
+   "lvl": "nho",
+   "ev": "và một hỗn hợp carboxymethylcellulose cùng pectin trái cây, có tác dụng duy trì pH acid của da và hấp thụ nước, do đó duy trì độ dính vào da khô."
+  },
+  {
+   "q": "Bệnh nhân nam 54 tuổi có lỗ mở thông hồi tràng, bị vảy nến quanh lỗ mở thông gây trợt rách nhẹ; bạn dự kiến kê gel betamethasone kết hợp calcipotriol (Dovobet™) và dung dịch cồn steroid bôi da đầu. Hướng dẫn sử dụng nào sau đây phù hợp nhất?",
+   "o": [
+    "Bôi thêm thuốc mỡ giữ ẩm giàu dầu trước khi thoa gel Dovobet™ để bảo vệ da trợt",
+    "Để gel Dovobet™ khô 10 phút trước khi lắp túi; dung dịch cồn có thể bôi vào túi để khô trước",
+    "Dùng steroid tại chỗ liên tục hàng ngày trong 8 tuần rồi mới giảm liều",
+    "Thoa dung dịch cồn trực tiếp lên vùng da trợt rồi dán ngay túi chứa khi còn ướt"
+   ],
+   "a": 1,
+   "e": "Cần tránh tá dược chứa dầu vì cản trở bám dính; gel Dovobet™ và chế phẩm chứa propylene glycol phải để khô 10 phút trước khi lắp túi. Dung dịch cồn gây xót trên da trợt nên bôi vào túi để khô trước; steroid liên tục không quá 4 tuần để tránh teo da.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "bệnh nhân cần được cảnh báo rằng các chế phẩm chứa propylene glycol và gel Dovobet™ nên để khô trong 10 phút (10 min) trước khi lắp túi. Các dung dịch cồn bôi da đầu có thể gây xót rát khi bôi lên da bị tổn thương rách rời và có thể bôi trực tiếp vào túi rồi để khô trước khi lắp."
+  },
+  {
+   "q": "Nữ 42 tuổi có lỗ mở thông hồi tràng co bóp rất mạnh theo từng cơn làm vòi thụt ngắn bằng mặt da, gây rò rỉ phân và viêm da kích ứng tái diễn dù đã chỉnh dụng cụ. Biện pháp nào sau đây có thể giúp duy trì chiều dài vòi mở thông hiệu quả?",
+   "o": [
+    "Chuyển sang túi kín một mảnh thay hàng ngày",
+    "Bôi giấm gia dụng 50% trong 10 phút mỗi ngày",
+    "Tiêm triamcinolone acetonide 20 mg vào chân lỗ mở thông",
+    "Tiêm độc tố botulinum vào lớp cơ của lỗ mở thông"
+   ],
+   "a": 3,
+   "e": "Với lỗ mở thông hồi tràng hoặc niệu quản co bóp mạnh gây thụt ngắn theo cơn, tiêm độc tố botulinum vào lớp cơ ưu tiên làm liệt cơ dọc giúp duy trì vòi dài hơn (không hiệu quả ở mở thông đại tràng). Giấm 50% dùng cho CPD giai đoạn sớm; triamcinolone nội tổn thương dùng cho xơ teo lichen.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Trong tình huống này, tiêm độc tố botulinum vào lớp cơ của lỗ mở thông có thể mang lại hiệu quả cao vì nó ưu tiên làm liệt cơ dọc, do đó duy trì một vòi dài hơn."
+  },
+  {
+   "q": "Một bệnh nhân mở thông hồi tràng lâu năm xuất hiện mảng đỏ phẳng, dễ chảy máu quanh lỗ mở thông, sinh thiết cho thấy mô hạt kèm dị sản ruột của da. Nguy cơ ác tính hiếm gặp nào cần lưu ý theo dõi ở những tổn thương dị sản này?",
+   "o": [
+    "Ung thư biểu mô tế bào đáy",
+    "Ung thư biểu mô tuyến nguyên phát",
+    "U hắc tố ác tính không sắc tố",
+    "Sarcoma mạch máu Kaposi"
+   ],
+   "a": 1,
+   "e": "Các tổn thương dị sản ruột quanh lỗ mở thông hồi tràng (và ngoại lệ ở lỗ mở thông niệu) rất hiếm khi có thể phát triển thành ung thư biểu mô tuyến nguyên phát, do đó cần tái tạo bề mặt (đốt điện nhẹ/laser) và sinh thiết các tổn thương dai dẳng bất thường.",
+   "kp": 4,
+   "lvl": "hieu",
+   "ev": "Các tổn thương dị sản có thể rất hiếm khi phát triển ung thư biểu mô tuyến nguyên phát [7]."
+  },
+  {
+   "q": "Nam 58 tuổi có lỗ mở thông hồi tràng nhiều năm do viêm loét đại tràng kèm xơ gan cổ trướng. Khám thấy các nốt sẩn màu đỏ tím giống u hạt rất dễ chảy máu quanh lỗ mở thông. Bước xử trí nào là phù hợp nhất?",
+   "o": [
+    "Không can thiệp cắt/đốt tại chỗ và chuyển khám chuyên khoa gan mật",
+    "Nạo và đốt điện ngay dưới gây tê tại chỗ để cầm máu",
+    "Đắp gạc ngâm giấm gia dụng 50% trong 10 phút mỗi ngày",
+    "Áp lạnh bằng nitơ lỏng trực tiếp lên các nốt u hạt quanh lỗ mở thông"
+   ],
+   "a": 0,
+   "e": "Ở bệnh nhân viêm loét đại tràng kèm bệnh gan, 'u hạt' chảy máu quanh lỗ mở thông có thể là tổn thương mạch máu do tăng áp lực tĩnh mạch cửa (caput medusae). Không được cắt/đốt như u hạt kích ứng vì sẽ chảy máu dữ dội; cần để nguyên và chuyển chuyên khoa gan mật.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Những u hạt này sẽ chảy máu dữ dội nếu tiếp cận bằng phẫu thuật như đối với các u hạt kích ứng và nên để nguyên, đồng thời chuyển bệnh nhân đi khám chuyên khoa gan mật."
+  },
+  {
+   "q": "Nữ 49 tuổi có lỗ mở thông đại tràng, xuất hiện phát ban dạng chàm ngứa rát quanh đế dính và nghi ngờ dị ứng với dụng cụ. Bên cạnh thử nghiệm áp da, cách thực hiện thử nghiệm sử dụng (usage test) đúng nhất là:",
+   "o": [
+    "Bôi các chất nghi ngờ lên vùng da quanh lỗ mở thông và theo dõi trong 24 giờ",
+    "Dán bộ dụng cụ cùng phụ kiện lên mặt trước cẳng tay trong 48 giờ",
+    "Dán túi cùng phụ kiện lên bên thành bụng không có lỗ mở thông trong 5–7 ngày",
+    "Dán bộ dụng cụ lên vùng lưng trên trong 48 giờ rồi đọc kết quả sau 96 giờ"
+   ],
+   "a": 2,
+   "e": "Thử nghiệm sử dụng gồm dán túi lỗ mở thông và phụ kiện (vòng đệm, bột nhão) lên bên thành bụng không có lỗ mở thông, thay cùng lúc với túi đang dùng và duy trì 5–7 ngày (dừng sớm nếu phản ứng nặng trước 5 ngày).",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Điều này bao gồm việc dán một túi lỗ mở thông cùng với các phụ kiện như các vòng đệm hydrocolloid bổ sung hoặc bột nhão bôi da vào bên thành bụng không có lỗ mở thông. Dụng cụ được thay đổi cùng lúc với dụng cụ trên lỗ mở thông của họ và điều quan trọng là họ phải duy trì việc này trong 5–7 ngày (5–7 days)."
+  },
+  {
+   "q": "Nam 62 tuổi mang lỗ mở thông hồi tràng, đến khám vì phát ban mụn mủ rải rác, ngứa nhưng không nằm ở nang lông trên vùng da bị bít tắc dưới đế túi, kèm các tổn thương vệ tinh mất trần. Xử trí ban đầu hợp lý nhất là:",
+   "o": [
+    "Khởi trị ngay thuốc ức chế miễn dịch tacrolimus 0,3% trong hồ Orabase™",
+    "Chỉ định cắt lọc phẫu thuật cấp cứu kèm kháng sinh đường tĩnh mạch",
+    "Bôi đơn độc corticosteroid hiệu lực mạnh tại chỗ dưới bít tắc mà không cần lấy mẫu xét nghiệm",
+    "Quệt lấy mẫu dịch làm xét nghiệm vi nấm/vi khuẩn và cân nhắc nhiễm Candida"
+   ],
+   "a": 3,
+   "e": "Phát ban mụn mủ ngứa không ở nang lông với tổn thương vệ tinh dưới bít tắc gợi ý nhiễm Candida. Luôn quệt lấy mẫu dịch từ mọi phát ban không giải thích được trước khi điều trị; không bôi steroid hay thuốc ức chế miễn dịch đơn độc khi chưa loại trừ nhiễm trùng, còn cắt lọc chỉ dành cho hoại thư phối hợp.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Luôn quệt lấy mẫu dịch phát ban và cân nhắc nhiễm Candida."
+  },
+  {
+   "q": "Nam 38 tuổi mắc bệnh Crohn có lỗ mở thông hồi tràng lượng dịch thải mức vừa phải, bị vảy nến quanh lỗ mở thông không đáp ứng điều trị tại chỗ và dự kiến dùng thuốc toàn thân. Lưu ý đặc biệt nào sau đây đúng khi lựa chọn liệu pháp cho bệnh nhân này?",
+   "o": [
+    "Tránh hoàn toàn sử dụng đế bảo vệ bằng hydrocolloid vì làm nặng vảy nến",
+    "Cần lưu ý nguy cơ độc tính thận của ciclosporin tăng lên do thay đổi huyết động",
+    "Chống chỉ định tuyệt đối quang trị liệu tia UV ngay cả khi đã che lỗ mở thông",
+    "Không cần chuyển điều trị toàn thân sớm vì vảy nến không ảnh hưởng bám dính túi"
+   ],
+   "a": 1,
+   "e": "Bệnh nhân có mở thông hồi tràng (kể cả lượng dịch thải vừa phải) có thay đổi huyết động làm tăng nguy cơ độc tính thận của ciclosporin. Ngược lại, chuyển sang đế hydrocolloid hoàn toàn có thể giúp sạch vảy nến, và UV có thể dùng nếu che lỗ mở thông bằng ống bìa cứng nhét gạc.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Bác sĩ lâm sàng nên lưu ý rằng tác dụng gây độc cho thận của ... một số loại thuốc, đặc biệt là ciclosporin, có thể tăng lên do những thay đổi huyết động là kết quả của ngay cả những lỗ mở thông hồi tràng có lượng dịch thải ở mức vừa phải."
+  },
+  {
+   "q": "Cụ ông 88 tuổi có lỗ mở thông đại tràng lớn, đến khám vì các mảng trợt tuột đau và ngứa quanh lỗ mở thông nhưng hoàn toàn không thấy bọng nước nguyên vẹn; sinh thiết xác nhận pemphigoid bóng nước khu trú. Vì sao bệnh nhân này không thấy bọng nước điển hình?",
+   "o": [
+    "Thể khu trú quanh lỗ mở thông chỉ tạo sẩn tăng sừng mà không có bọng nước",
+    "Tác động ăn mòn hóa học của phân làm tiêu hủy nhanh trần bọng nước",
+    "Bọng nước đã bị mất trần do tác động cơ học của chất dính dụng cụ",
+    "Áp lực tì đè liên tục của khung dụng cụ ngăn hoàn toàn sự hình thành bọng nước ngay từ đầu"
+   ],
+   "a": 2,
+   "e": "Pemphigoid bóng nước khu trú quanh lỗ mở thông thường không thấy bọng nước điển hình do bọng nước đã bị mất trần bởi chất dính của dụng cụ chứa khi tháo/thay túi, khiến bệnh nhân chỉ có các vùng da trợt tuột đau ngứa.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Pemphigoid bóng nước khu trú thỉnh thoảng liên quan đến vùng da quanh lỗ mở thông (Hình 112-20) và có thể gây nhầm lẫn trong chẩn đoán vì các bọng nước điển hình không được nhìn thấy do đã bị mất trần bởi tác động của chất dính của dụng cụ [14]."
+  },
+  {
+   "q": "Nam 69 tuổi đang dùng nhiều thuốc tim mạch, xuất hiện vết loét sâu khó lành quanh lỗ mở thông hồi tràng không kèm dấu hiệu bệnh Crohn hoạt động. Nghi ngờ loét do nicorandil. Bước xử trí đặc hiệu nhất là:",
+   "o": [
+    "Ngừng nicorandil và thay thế tác dụng nitrate bằng tăng liều isosorbide mononitrate",
+    "Giảm một nửa liều nicorandil và bôi tacrolimus 0,3% trong hồ Orabase™",
+    "Tiêm trong tổn thương triamcinolone acetonide 20 mg hàng tháng",
+    "Giữ nguyên nicorandil để bảo vệ tim mạch và điều trị vết loét bằng corticosteroid toàn thân"
+   ],
+   "a": 0,
+   "e": "Loét quanh lỗ mở thông do nicorandil đáp ứng với việc ngừng thuốc; thường có thể ngừng ngay và thay tác dụng nitrate bằng tăng liều thuốc thay thế như isosorbide mononitrate. Tiêm triamcinolone 20 mg dùng cho xơ teo lichen loét; tacrolimus dùng cho PG.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Loét do nicorandil xung quanh các lỗ mở thông đáp ứng với việc ngừng dùng thuốc. Thuốc này thường có thể ngừng ngay lập tức và tác dụng nitrate được thay thế bằng việc tăng liều một thuốc thay thế chẳng hạn như isosorbide mononitrate."
+  },
+  {
+   "q": "Điểm lâm sàng quan trọng nhất giúp phân biệt loét do bệnh Crohn ở da quanh lỗ mở thông với viêm da mủ hoại thư (PG) quanh lỗ mở thông khi thăm khám tại chỗ là gì?",
+   "o": [
+    "PG quanh lỗ mở thông thường kèm nhiều lỗ rò phá hủy trực tiếp cấu trúc lỗ mở thông",
+    "Loét do Crohn thường tách biệt hoàn toàn với lỗ mở thông và hiếm khi tạo đường rò",
+    "Loét do Crohn có bờ gồ nham nhở màu tím đục lỗ, còn PG thường có bờ phẳng không đặc hiệu",
+    "PG hầu như không bao giờ ảnh hưởng đến niêm mạc lỗ mở thông, còn Crohn có thể liên tục với lỗ mở thông"
+   ],
+   "a": 3,
+   "e": "Bệnh Crohn quanh lỗ mở thông thường liên tục với chính lỗ mở thông và có thể kèm lỗ rò; ngược lại, PG hầu như không bao giờ liên quan đến niêm mạc lỗ mở thông và điển hình có bờ gồ nham nhở màu tím đục lỗ. Nếu không có đặc điểm Crohn khác hoặc tổn thương niêm mạc, cần sinh thiết để phân biệt.",
+   "kp": 11,
+   "lvl": "hieu",
+   "ev": "Khi nó xảy ra, nó thường liên tục với chính lỗ mở thông và có thể kết hợp với sự hình thành lỗ rò (Hình 112-21). ... Bản thân PG hầu như không bao giờ liên quan đến niêm mạc lỗ mở thông (Hình 112-22)."
+  },
+  {
+   "q": "Nữ 34 tuổi mắc bệnh Crohn có lỗ mở thông hồi tràng, xuất hiện vết loét bờ tím đục lỗ rất đau cạnh lỗ mở thông (nghi PG) khi đang sử dụng dụng cụ đế lồi. Trước khi quyết định sinh thiết vết loét, khuyến cáo hợp lý nhất của tác giả là:",
+   "o": [
+    "Sinh thiết sâu ngay cả rìa loét và đáy loét trước khi bôi bất kỳ thuốc gì",
+    "Thử điều trị tại chỗ tối đa 2 tuần để tránh làm nặng vết loét qua hiện tượng pathergy",
+    "Cắt bỏ ngay các cầu da quanh vết loét để tránh ngấm ướt mủn vùng da dưới",
+    "Chuyển ngay sang phẫu thuật cắt bỏ thêm đoạn ruột hồi tràng đang mang lỗ mở thông"
+   ],
+   "a": 1,
+   "e": "Do nguy cơ làm trầm trọng vết loét qua hiện tượng pathergy, nếu lâm sàng quanh lỗ mở thông điển hình và có bệnh ruột nền, nên điều trị thử tại chỗ tối đa 2 tuần trước khi cân nhắc sinh thiết. Tiểu phẫu cắt cầu da cũng phải trì hoãn đến khi PG lành hoàn toàn; PG không phải chỉ định cắt thêm ruột.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "nguy cơ làm vết loét trầm trọng hơn thông qua hiện tượng pathergy, hình ảnh lâm sàng quanh lỗ mở thông điển hình và sự kết hợp với bệnh ruột tiềm ẩn, tác giả này khuyến nghị một đợt điều trị thử nghiệm tại chỗ kéo dài tối đa 2 tuần (2 weeks) trước khi cân nhắc sinh thiết da."
+  },
+  {
+   "q": "Nam 41 tuổi bị viêm da mủ hoại thư (PG) quanh lỗ mở thông hồi tràng không đáp ứng tốt với corticosteroid tại chỗ mạnh sau 14 ngày bôi đúng kỹ thuật. Bước điều trị tại chỗ tiếp theo được khuyến cáo tại cơ sở chuyên khoa là:",
+   "o": [
+    "Chuyển sang gel betamethasone kết hợp calcipotriol (Dovobet™) bôi hàng ngày",
+    "Bôi thuốc mỡ giàu dầu chứa kháng sinh phối hợp lên đáy vết loét mỗi lần thay túi",
+    "Bôi tacrolimus 0,3% trong hồ Orabase™ mỗi ngày tối đa 1 tháng kèm băng fludroxycortide",
+    "Chỉ định cắt lọc ngoại khoa rìa loét và ghép da mỏng tự thân ngay tại chỗ"
+   ],
+   "a": 2,
+   "e": "Nếu corticosteroid tại chỗ không hiệu quả hoặc không dung nạp trong vòng 14 ngày, chuyển sang tacrolimus 0,3% trong hồ Orabase™ bôi 1 lần/ngày tối đa 1 tháng; dán thêm băng dính fludroxycortide lên trên giúp giảm thời gian lành và hạn chế tăng sinh hạt quá mức.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Nếu một trong các chế phẩm corticosteroid tại chỗ không hiệu quả hoặc không dung nạp tốt trong vòng 14 ngày (14 days), tại cơ sở của tác giả, chúng tôi chuyển sang dùng tacrolimus 0,3% (0.3%) trong hồ Orabase™ bôi một lần mỗi ngày trong tối đa 1 tháng (1 month). Việc dán thêm băng dính fludroxycortide lên trên lớp hồ làm giảm thời gian lành thương và dường như giảm thiểu sự tăng sinh hạt quá mức có thể xảy ra trong quá trình lành thương [10]."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c112_01",
+   "img": "c112_01",
+   "kind": "lamsang",
+   "q": "Quan sát kết quả thử nghiệm áp da 5 ngày ở hình (a): bệnh nhân phản ứng rõ với viền băng dính của dụng cụ hai mảnh (bên phải hình) nhưng không phản ứng với vùng trung tâm hay dụng cụ một mảnh bên trái. Thành phần vật liệu nào của dụng cụ bên trái giúp bệnh nhân dung nạp tốt?",
+   "o": [
+    "Viền băng dính acrylic có chất làm tăng độ dính nhựa thông",
+    "Vật liệu hydrocolloid toàn bộ của dụng cụ một mảnh",
+    "Bột nhão làm đầy chứa đồng trùng hợp Gantrez™ PMV/MA",
+    "Bột nhão karaya kết hợp chất tạo màng dính gốc acrylic"
+   ],
+   "a": 1,
+   "e": "Trong hình (a), bệnh nhân phản ứng với viền băng dính của dụng cụ hai mảnh nhưng không phản ứng với phần trung tâm hydrocolloid hoặc dụng cụ một mảnh toàn bộ bằng hydrocolloid ở bên trái.",
+   "cap": "Hình 112-1: (a) Bệnh nhân có lỗ mở thông niệu quản ra da (urostomy) do ung thư biểu mô bàng quang đã phản ứng với viền băng dính của dụng cụ hai mảnh trong thử nghiệm áp da 5 ngày (bên phải hình). Bệnh nhân không phản ứng với phần trung tâm hydrocolloid hoặc dụng cụ một mảnh toàn bộ bằng hydrocolloid ở bên trái. Sản phẩm bên trái là một túi mở thông niệu điển hình có thể xả dịch với một van khóa nylon ở đáy thiết bị. Các túi tương tự với hệ thống xả khác nhau được sử dụng cho bệnh nhân mở thông hồi tràng và một số bệnh nhân mở thông đại tràng lên. (b) Bệnh nhân có lỗ mở thông đại tràng đã phản ứng rõ ràng với một thành phần chất dính của dụng cụ vì vòng đệm hydrocolloid ở trung tâm ngăn ngừa phản ứng.",
+   "ev": "Bệnh nhân không phản ứng với phần trung tâm hydrocolloid hoặc dụng cụ một mảnh toàn bộ bằng hydrocolloid ở bên trái."
+  },
+  {
+   "id": "c112_12",
+   "img": "c112_12",
+   "kind": "lamsang",
+   "q": "Bệnh nhân có lỗ mở thông niệu bị rò rỉ phát triển các sẩn tăng sinh viêm da dạng u nhú mạn tính (CPD) đôi khi có màu xanh lam như hình (b). Cơ chế nào giải thích màu xanh lam này?",
+   "o": [
+    "Lắng đọng hemosiderin từ các u hạt giãn mạch tăng áp lực tĩnh mạch cửa",
+    "Sự xâm lấn biểu mô tuyến hồi tràng tiết chất nhầy quanh lỗ mở thông",
+    "Vi khuẩn trong nước tiểu thoái giáng tryptophan tạo chất giống chàm (indigo)",
+    "Phản ứng oxy hóa đồng hoặc bạc từ bột băng gạc chăm sóc lỗ mở thông"
+   ],
+   "a": 2,
+   "e": "Trong CPD ở lỗ mở thông niệu bị rò rỉ, các tổn thương tăng sinh thỉnh thoảng có màu xanh lam do vi khuẩn trong nước tiểu thoái giáng tryptophan tạo ra chất giống chàm (indigo).",
+   "cap": "Hình 112-12: (a) Viêm da dạng u nhú mạn tính (CPD) và viêm da kích ứng kết hợp với một lỗ mở thông niệu bị rò rỉ. Các sẩn là điển hình. (b) Những tổn thương này có thể tăng sinh và thỉnh thoảng có màu xanh lam do sự thoái giáng tryptophan của vi khuẩn trong nước tiểu để tạo ra một chất giống như chàm (indigo). (c) Những sẩn tăng sừng này có thể xâm lấn chèn ép vào lỗ mở thông niệu như ở người phụ nữ châu Á này có lỗ mở thông niệu do mất tự chủ thần kinh. Biểu mô vảy xâm lấn vào niêm mạc lỗ mở thông niệu được nhìn thấy trong các trường hợp nặng. Phẫu thuật cắt bỏ dưới gây tê tại chỗ có thể cần thiết, như trong trường hợp này, để ngăn ngừa hẹp lỗ mở thông.",
+   "ev": "Những tổn thương này có thể tăng sinh và thỉnh thoảng có màu xanh lam do sự thoái giáng tryptophan của vi khuẩn trong nước tiểu để tạo ra một chất giống như chàm (indigo)."
+  },
+  {
+   "id": "c112_18",
+   "img": "c112_18",
+   "kind": "lamsang",
+   "q": "Bệnh nhân nữ có tiền sử xơ teo lichen sinh dục xuất hiện tổn thương quanh lỗ mở thông niệu như hình (a) và đáp ứng ổn định nhanh sau 1 tháng như hình (b). Phương pháp điều trị nào đã giúp kiểm soát nhanh tình trạng này?",
+   "o": [
+    "Tiêm trong tổn thương triamcinolone acetonide 20 mg",
+    "Đắp gạc giấm gia dụng pha loãng 50% trong 10 phút mỗi ngày",
+    "Ngừng ngay thuốc nicorandil và thay bằng isosorbide mononitrate",
+    "Bôi tacrolimus 0,3% trong hồ Orabase™ mỗi ngày tối đa 1 tháng"
+   ],
+   "a": 0,
+   "e": "Xơ teo lichen quanh lỗ mở thông (nhất là thể loét/viêm nặng) thường cần tiêm corticosteroid trong tổn thương; ở bệnh nhân này tình trạng viêm ổn định nhanh trong vòng 1 tháng sau khi tiêm trong tổn thương triamcinolone acetonide 20 mg.",
+   "cap": "Hình 112-18: (a) Xơ teo lichen ảnh hưởng đến lỗ mở thông niệu ở một phụ nữ có tiền sử xơ teo lichen sinh dục xuất hiện vài năm trước khi tạo lỗ mở thông do ung thư biểu mô bàng quang. (b) Tình trạng viêm ổn định nhanh chóng trong vòng 1 tháng sau khi tiêm trong tổn thương triamcinolone acetonide 20 mg.",
+   "ev": "Tình trạng viêm ổn định nhanh chóng trong vòng 1 tháng sau khi tiêm trong tổn thương triamcinolone acetonide 20 mg."
+  },
+  {
+   "id": "c112_24",
+   "img": "c112_24",
+   "kind": "lamsang",
+   "q": "Ở bệnh nhân viêm da mủ hoại thư (PG) quanh lỗ mở thông có hình thành cầu da sau lành thương như hình (b–c), thời điểm thích hợp nhất để cắt bỏ cầu da dưới gây tê tại chỗ là khi nào?",
+   "o": [
+    "Ngay khi vết loét bắt đầu giảm đau dù bờ tím vẫn còn hoạt động",
+    "Ngay sau khi hoàn tất 14 ngày bôi corticosteroid tại chỗ dù tổn thương chưa lành hẳn",
+    "Thực hiện đồng thời ngay lúc sinh thiết rìa vết loét để tránh gây tê tại chỗ hai lần",
+    "Trì hoãn cho đến khi tổn thương PG đã lành hoàn toàn"
+   ],
+   "a": 3,
+   "e": "Cắt bỏ cầu da giúp tránh chấn thương và ngấm ướt mủn cho vùng da bên dưới, nhưng tiểu phẫu này phải trì hoãn cho đến khi PG đã lành hoàn toàn để giảm thiểu nguy cơ loét thêm qua hiện tượng pathergy.",
+   "cap": "Hình 112-24: (a) Viêm da mủ hoại thư (PG) ảnh hưởng đến một lỗ mở thông hồi tràng kiểu quai tạm thời ở một người đàn ông có tiền sử viêm loét đại tràng. Bờ đục lỗ, màu tím là điển hình và dẫn đến sẹo dạng sàng rất không đều trong các trường hợp nặng, có thể gây cản trở sự bám dính của dụng cụ. Lưu ý mô hạt phát triển quá mức ở vị trí 9 giờ (9 o’clock) nơi một vết loét PG gần đây đã được điều trị bằng tacrolimus tại chỗ. (b) Hình ảnh này cho thấy một ví dụ ở một phụ nữ 30 tuổi (30-year-old) mắc bệnh Crohn nơi mà PG đã lành. (c) Cầu da đã được cắt bỏ dưới gây tê tại chỗ để ngăn ngừa chấn thương và ngấm ướt mủn đối với vùng da bên dưới vốn có thể kích hoạt thêm PG. Tiểu phẫu này nên được trì hoãn cho đến khi PG đã lành hoàn toàn để giảm thiểu nguy cơ loét thêm qua hiện tượng pathergy.",
+   "ev": "Tiểu phẫu này nên được trì hoãn cho đến khi PG đã lành hoàn toàn để giảm thiểu nguy cơ loét thêm qua hiện tượng pathergy."
+  }
+ ]
+}

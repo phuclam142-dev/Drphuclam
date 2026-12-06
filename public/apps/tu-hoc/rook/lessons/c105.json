@@ -1,0 +1,385 @@
+{
+ "ch": 105,
+ "section": 10,
+ "title_vi": "Bệnh da vùng da đầu",
+ "title_en": "Dermatoses of the Scalp",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân biệt đặc điểm lâm sàng, soi da (dermoscopy) và chiến lược điều trị các rối loạn bong vảy da đầu thường gặp (viêm da tiết bã, vảy nến, vảy phấn amiăng, viêm da tiếp xúc, liken đơn mạn tính, viêm da xạ trị)",
+  "Nhận diện và xử trí các nguyên nhân gây rụng tóc có sẹo thứ phát (pemphigoid sẹo, viêm mô tế bào bóc tách, nhiễm mucin nang lông, xơ cứng bì dải, sarcoidosis) và bệnh da mụn mủ trợt loét da đầu (EPDS)",
+  "Phân loại và chẩn đoán phân biệt các rối loạn dày da đầu (da đầu gấp nếp gợn sóng, rụng tóc do phù mỡ) và các khối u thường gặp trên da đầu",
+  "Nhận biết biểu hiện vùng da đầu của các bệnh nhiễm trùng toàn thân (giang mai thời kỳ II, nhiễm HIV và tác dụng phụ thuốc kháng retrovirus)",
+  "Tiếp cận chẩn đoán, cơ chế sinh lý bệnh và điều trị ngứa da đầu mạn tính cũng như hội chứng loạn cảm giác da đầu"
+ ],
+ "read": [
+  {
+   "t": "Rối loạn bong vảy da đầu: Viêm da tiết bã và Vảy nến da đầu (Seborrhoeic dermatitis & Psoriasis)"
+  },
+  {
+   "t": "Vảy phấn amiăng, Viêm da tiếp xúc, Liken đơn mạn tính và Viêm da do xạ trị"
+  },
+  {
+   "t": "Rụng tóc có sẹo thứ phát: Pemphigoid sẹo và Viêm mô tế bào bóc tách da đầu"
+  },
+  {
+   "t": "Nhiễm mucin nang lông, Các tình trạng xơ cứng và U hạt vùng da đầu"
+  },
+  {
+   "t": "Các rối loạn dày da đầu: Da đầu gấp nếp gợn sóng (CVG) và Rụng tóc do phù mỡ"
+  },
+  {
+   "t": "U da đầu: Bớt tuyến bã, U phần phụ nang lông–tuyến mồ hôi và Di căn da đầu"
+  },
+  {
+   "t": "Nhiễm trùng da đầu: Giang mai thời kỳ II và biểu hiện ở người nhiễm HIV"
+  },
+  {
+   "t": "Các tình trạng mụn mủ da đầu và Bệnh da mụn mủ trợt loét da đầu (EPDS)"
+  },
+  {
+   "t": "Ngứa da đầu và Loạn cảm giác da đầu (Scalp pruritus & Scalp dysaesthesia)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Sinh lý bệnh, đặc điểm soi da phân biệt và nguyên tắc điều trị viêm da tiết bã da đầu?",
+   "a": "Do nấm Malassezia (M. restricta, M. globosa) thủy phân lipid bã nhờn tạo acid oleic gây viêm; liên quan HIV, Parkinson. Soi da thấy mạch máu phân nhánh (khác chấm đỏ/quai mạch xoắn vặn của vảy nến). Điều trị kiểm soát bằng dầu gội kháng nấm (ketoconazole, ciclopirox, kẽm pyrithione, selenium sulphide) ≥ 2 lần/tuần; trường hợp viêm nặng thêm corticosteroid bôi ngắn ngày."
+  },
+  {
+   "q": "Nguyên tắc loại bỏ vảy dày và điều trị bậc một/kháng trị trong vảy nến da đầu?",
+   "a": "Với mảng vảy dày cộm, bước đầu tiên thiết yếu là làm mềm vảy qua đêm (dầu lạc/ô liu, sáp acid salicylic/hắc ín/dầu cade) và chải nhẹ bằng lược răng tù, tránh chấn thương gây hiện tượng Koebner. Sau đó bôi phối hợp vitamin D + corticosteroid (hiệu quả hơn đơn trị liệu). Trường hợp kháng trị kèm rụng tóc nặng có thể dùng ciclosporin ngắn hạn, laser excimer vùng chân tóc hoặc thuốc sinh học (secukinumab)."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, mô bệnh học của vảy phấn amiăng và viêm da tiếp xúc vùng da đầu?",
+   "a": "Vảy phấn amiăng có lớp vảy xếp chồng như ngói lợp, dày sừng nang lông tạo bao sừng bọc quanh thân tóc; bóc vảy dễ làm rụng tóc theo; mô học có xốp bào, á sừng và di chuyển lympho vào biểu bì. Da đầu kháng tốt với viêm da tiếp xúc nên biểu hiện thường lộ ở đường chân tóc hoặc tay người bôi; dị nguyên phổ biến là p-phenylenediamine, hỗn hợp hương liệu 1, niken sulphate và nhựa thơm Peru."
+  },
+  {
+   "q": "Đặc điểm liken đơn mạn tính vùng gáy và biến chứng muộn của viêm da do xạ trị vùng da đầu?",
+   "a": "Liken đơn mạn tính hay gặp ở phụ nữ 30–50 tuổi tại vùng gáy (dễ nhầm vảy nến), ngứa dữ dội, dày da hằn nếp; điều trị cắt chu kỳ ngứa–gãi bằng steroid mạnh/tiêm trong tổn thương và liệu pháp nhận thức hành vi. Viêm da do xạ trị (từng dùng trị nấm trước khi có griseofulvin năm 1958) biểu hiện sau nhiều thập kỷ bằng da teo mỏng, giãn mao mạch, rụng tóc có sẹo và nguy cơ ung thư biểu mô tế bào đáy."
+  },
+  {
+   "q": "Đặc điểm tổn thương da đầu trong pemphigoid sẹo và biến thể Brunsting–Perry?",
+   "a": "Pemphigoid sẹo ưu tiên niêm mạc mắt/sinh dục, có tổn thương da ở 40–50% và da đầu ở khoảng 10% trường hợp (mảng đỏ, vết trợt, hạt kê và rụng tóc có sẹo). Biến thể Brunsting–Perry khu trú bọng nước ở đầu, cổ, da đầu và phần trên thân mình, ít hoặc không tổn thương niêm mạc. Điều trị nhẹ–trung bình dùng steroid cực mạnh tại chỗ; nặng cần steroid toàn thân, dapsone, MMF, azathioprine, cyclophosphamide, rituximab hoặc IVIG."
+  },
+  {
+   "q": "Lâm sàng, bệnh liên quan và phác đồ điều trị viêm mô tế bào bóc tách da đầu?",
+   "a": "Thường gặp ở nam 18–40 tuổi (tóc dạng gốc Phi), thuộc bộ ba/bộ bốn bít tắc nang lông (kèm mụn trứng cá cụm, viêm tuyến mồ hôi mủ ± xoang lông). Lâm sàng có nốt lùng nhùng, gờ dạng nếp não, xoang thông nối ấn trào mủ máu, mất tóc ở đỉnh tổn thương nhưng còn tóc ở rãnh. Là viêm vô khuẩn; isotretinoin (0,5–1 mg/kg/ngày) ± prednisolone và erythromycin giúp thuyên giảm và mọc tóc lại (trái ngược viêm nang lông làm rụng tóc)."
+  },
+  {
+   "q": "Phân biệt hai thể nhiễm mucin nang lông, đặc điểm mô bệnh học và lâm sàng?",
+   "a": "Thể nguyên phát (vô căn) lành tính, tự giới hạn ở trẻ em và người trẻ (10–40 tuổi); thể thứ phát liên quan u sùi dạng nấm (mycosis fungoides) ở người lớn tuổi. Lâm sàng có sẩn nang lông thành đám, mảng đỏ có vảy ở đầu/cổ, rụng tóc để lộ lỗ nang lông rộng toác (có thể không rụng tóc). Mô bệnh học đặc trưng bởi tích tụ mucin ở bao rễ ngoài và tuyến bã kèm thâm nhiễm lympho hướng nang lông."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, đánh giá thần kinh và điều trị xơ cứng bì dải vùng đầu (en coup de sabre)?",
+   "a": "Xơ cứng bì dải ở da đầu phía trước ('en coup de sabre') là biến thể phổ biến nhất của xơ cứng bì da đầu và hay gặp ở trẻ em: dải rụng tóc không viêm màu trắng, nhẵn bóng, tiến triển chậm, có thể kéo xuống má/mũi/môi. Có thể kèm triệu chứng thần kinh (co giật, đau đầu) và bất thường nội sọ trên CT/MRI ngay cả khi không triệu chứng. Điều trị toàn thân ngăn tiến triển thường dùng methotrexate ± corticosteroid uống."
+  },
+  {
+   "q": "Phân biệt CVG nguyên phát, thứ phát và chẩn đoán phân biệt với chứng dày cốt mạc màng xương?",
+   "a": "CVG đặc trưng bởi da đầu phì đại gấp nếp dạng cuộn não (hay gặp vùng đỉnh–chẩm theo hướng trước–sau). CVG nguyên phát (nam:nữ 5:1, sau dậy thì trước 30 tuổi) gồm thể vô căn và không vô căn (bất thường tâm thần, não, nhãn khoa). CVG thứ phát phổ biến hơn, thường nhất do bớt tế bào hắc tố bẩm sinh. Khác chứng dày cốt mạc màng xương vốn ảnh hưởng thêm mặt, bàn tay/chân và dày xương dài/đốt ngón."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, mô bệnh học và sinh lý bệnh của rụng tóc do phù mỡ?",
+   "a": "Là rụng tóc không sẹo hiếm gặp, chủ yếu ở nữ, đặc trưng bởi tăng độ dày lớp mô dưới da vùng da đầu (~gấp đôi) và không nuôi được tóc dài quá 2 cm. Mô bệnh học có phù nề khu trú, phá vỡ mô mỡ dưới da, giãn mạch bạch huyết và đứt gãy sợi chun, không thấy lắng đọng mucin. Hormon leptin được giả thuyết đóng vai trò phì đại mỡ; điều trị có thể cân nhắc phẫu thuật giảm thể tích hoặc mycophenolate mofetil."
+  },
+  {
+   "q": "Đặc điểm các khối u thường gặp ở da đầu (bớt tuyến bã, u phần phụ và di căn)?",
+   "a": "Bớt tuyến bã là hamartoma màu vàng cam không tóc, dày/sùi từ dậy thì; u hay gặp nhất bên trong là u mầm tóc (7,4%) và u tuyến mồ hôi nhú (5,2%), còn u ác tính chỉ 2,5% (BCC 1,1%, SCC 0,6%) và không gặp ở trẻ em nên có thể lên kế hoạch cắt bỏ vào tuổi thanh thiếu niên/trưởng thành. 90% nang chân tóc nằm ở da đầu. Da đầu chiếm 12% di căn da (từ phổi, dạ dày, đại tràng, thận), dễ nhầm nang lành tính."
+  },
+  {
+   "q": "Đặc điểm rụng tóc do giang mai thời kỳ II và các thay đổi tóc/da đầu liên quan HIV?",
+   "a": "Rụng tóc gặp ở 2,9–7% giang mai II, điển hình dạng 'nham nhở' (moth-eaten), không sẹo, có thể là dấu hiệu duy nhất; soi tóc thấy giảm tóc trưởng thành, chấm đen/vàng; mô học giống rụng tóc từng mảng nhưng có thêm tương bào và thâm nhiễm eo nang tóc; hồi phục trong 3 tháng sau điều trị. Ở bệnh nhân HIV, hay gặp rụng tóc telogen, tóc thẳng ra (người da đen) và rụng tóc do thuốc ARV (nhiều nhất indinavir, tiếp theo lamivudine)."
+  },
+  {
+   "q": "Sinh lý bệnh, lâm sàng, chẩn đoán phân biệt và điều trị bệnh da mụn mủ trợt loét da đầu (EPDS)?",
+   "a": "EPDS là rụng tóc có sẹo ở người cao tuổi trên nền da đầu hói/rụng tóc androgen và tổn thương ánh sáng, thường khởi phát sau chấn thương (phẫu thuật, áp lạnh, PDT, imiquimod, ức chế EGFR, herpes zoster). Lâm sàng có mài dày phủ hồ mủ vô trùng trên nền trợt loét ẩm ướt, dễ nhầm SCC hoặc dày sừng ánh sáng. Chẩn đoán loại trừ qua mô học, DIF và vi sinh. Điều trị steroid bôi mạnh/cực mạnh, duy trì bằng tacrolimus 0,1% (không gây teo da thêm)."
+  },
+  {
+   "q": "Đặc điểm sinh lý bệnh, quy tắc ghi nhớ SCALLP và phân loại lâm sàng ngứa da đầu?",
+   "a": "Da đầu có mạng lưới thần kinh dày đặc nhất cơ thể; các chất trung gian chính gồm histamine H1/H4, PAR-2, TRPV1, chất P/NK1R, CGRP, IL-31, cathepsin S (MOR kích thích ngứa; KOR, CB1/CB2 ức chế ngứa). Quy tắc SCALLP gợi nhớ: Seborrhoeic dermatitis, Contact dermatitis, Anxiety, Lichen planopilaris, Lice, Psoriasis. Ngứa mạn tính (≥ 6 tuần) chia 3 nhóm (da bình thường, da bệnh lý, kèm tổn thương cào gãi) để chọn thăm dò."
+  },
+  {
+   "q": "Căn nguyên giả thuyết và tiếp cận điều trị chứng loạn cảm giác da đầu (Scalp dysaesthesia)?",
+   "a": "Đau, bỏng rát, châm chích hoặc ngứa da đầu mạn tính dữ dội không có tổn thương thực thể khách quan. Ngoài liên quan tâm thần/đau mạn tính, nhiều ca có bệnh lý thoái hóa đĩa đệm cột sống cổ (đặc biệt đoạn C5/C6) gây căng cơ quanh sọ/cân mạc màng sọ hoặc chấn thương thần kinh sau phẫu thuật. Điều trị gồm bài tập vận động–kéo giãn cột sống cổ, thuốc chống trầm cảm liều thấp (amitriptyline, doxepin), pregabalin/gabapentin, naltrexone liều thấp (1–5 mg) hoặc kem TALK."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nam 42 tuổi bị gàu dai dẳng kèm các mảng vảy nhờn màu vàng ở vùng đỉnh đầu. Soi da (dermoscopy) thấy các mạch máu phân nhánh giúp chẩn đoán xác định viêm da tiết bã da đầu. Bác sĩ cần hướng dẫn tần suất sử dụng dầu gội thuốc (ketoconazole hoặc ciclopirox) như thế nào trong điều trị duy trì để hạn chế tái phát?",
+   "o": [
+    "Dùng mỗi ngày một lần trong tuần đầu rồi chuyển sang gội một lần mỗi tháng",
+    "Sử dụng ít nhất hai lần mỗi tuần trong điều trị duy trì để hạn chế tái phát",
+    "Chỉ gội một lần mỗi hai tuần khi xuất hiện vảy vàng dày hoặc ngứa nhiều",
+    "Ngừng hoàn toàn dầu gội kháng nấm sau khi hết gàu và chỉ dùng dầu gội dưỡng ẩm"
+   ],
+   "a": 1,
+   "e": "Viêm da tiết bã là bệnh lý mạn tính cần kiểm soát lâu dài; dầu gội thuốc (ketoconazole, ciclopirox, kẽm pyrithione, selenium sulphide) cần dùng ít nhất 2 lần/tuần để duy trì và hạn chế tái phát. Ketoconazole và ciclopirox có hiệu quả tương đương corticosteroid bôi nhưng ít tác dụng phụ hơn.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Dầu gội thuốc cần được sử dụng ít nhất hai lần mỗi tuần trong điều trị duy trì để hạn chế tái phát."
+  },
+  {
+   "q": "Nữ 38 tuổi mắc vảy nến da đầu mức độ nặng với nhiều mảng vảy trắng bạc dày cộm bết dính chặt vào thân tóc, lan rộng 1–2 cm ra ngoài đường chân tóc. Cách làm sạch lớp vảy ban đầu nào an toàn và phù hợp nhất trước khi chuyển sang thuốc chống viêm?",
+   "o": [
+    "Chiếu tia UVB toàn đầu ngay để giảm tăng sinh thượng bì trước khi bôi thuốc",
+    "Bôi ngay kem corticosteroid cực mạnh kết hợp calcipotriol lên bề mặt mảng vảy dày",
+    "Làm mềm vảy qua đêm rồi chải nhẹ nhàng bằng lược nhựa răng tù",
+    "Bóc gỡ trực tiếp từng mảng vảy khô bằng kẹp phẫu tích trước khi gội đầu"
+   ],
+   "a": 2,
+   "e": "Trong vảy nến da đầu có mảng vảy dày, bước đầu tiên thiết yếu là làm mềm vảy (bằng dầu lạc/ô liu hoặc pomade chứa acid salicylic, hắc ín, dầu cade) rồi nhẹ nhàng chải sạch bằng lược nhựa răng tù, tránh chấn thương da đầu gây nặng bệnh do hiện tượng Koebner.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Vảy có thể được làm mềm bằng cách sử dụng các loại dầu (ví dụ: dầu lạc hoặc dầu ô liu), chất làm mềm gốc dầu mỏ hoặc sáp pomade có chứa hắc ín than đá, acid salicylic hoặc dầu cade... Khi lớp vảy đã mềm, có thể nhẹ nhàng chải sạch bằng lược nhựa răng tù, tránh gây bất kỳ chấn thương nào cho vùng da đầu bên dưới, điều này có thể làm vảy nến trầm trọng hơn do hiện tượng Koebner."
+  },
+  {
+   "q": "Nữ 34 tuổi bị đỏ da, ngứa rát và mụn nước rải rác dọc theo đường chân tóc, trán và vành tai hai ngày sau khi nhuộm tóc vĩnh viễn tại tiệm, nghi ngờ viêm da tiếp xúc dị ứng. Theo dữ liệu của Nhóm Viêm da Tiếp xúc Bắc Mỹ, nhóm dị nguyên nào nằm trong số các nguyên nhân phổ biến nhất cần kiểm tra?",
+   "o": [
+    "p-Phenylenediamine, hỗn hợp hương liệu 1, niken sulphate và nhựa thơm Peru",
+    "Kẽm pyrithione, selenium sulphide, ketoconazole và ciclopirox olamine",
+    "Acid salicylic, hắc ín than đá, dầu cade và urê nồng độ cao",
+    "Minoxidil, calcipotriol, tacrolimus 0,1% và clobetasol propionate"
+   ],
+   "a": 0,
+   "e": "Trong viêm da tiếp xúc dị ứng vùng da đầu và vùng lân cận, các dị nguyên phổ biến nhất được ghi nhận là p-phenylenediamine (thường có trong thuốc nhuộm tóc vĩnh viễn), hỗn hợp hương liệu 1, niken sulphate và nhựa thơm Peru.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Các dị nguyên phổ biến nhất là p-phenylenediamine, hỗn hợp hương liệu 1 (fragrance mix 1), niken sulphate và nhựa thơm Peru (balsam of Peru)."
+  },
+  {
+   "q": "Nam 74 tuổi có vùng rụng tóc sẹo teo da, giãn mao mạch nông kèm một tổn thương nốt bờ gờ bóng nghi ác tính ở đỉnh đầu. Bệnh nhân kể hồi nhỏ vào thập niên 1950 từng được 'điều trị bằng ánh sáng' để chữa nấm da đầu. Khối u ác tính nào phổ biến nhất cần nghĩ đến tại vùng tổn thương này?",
+   "o": [
+    "Ung thư biểu mô tế bào Merkel",
+    "U hắc tố tăng sinh mô liên kết",
+    "U lympho tế bào T hướng nang lông",
+    "Ung thư biểu mô tế bào đáy"
+   ],
+   "a": 3,
+   "e": "Bệnh nhân từng điều trị nấm da đầu bằng tia X trước năm 1958 có thể đến khám sau nhiều thập kỷ với viêm da do xạ trị mạn tính (da teo, giãn mao mạch, rụng tóc). Biểu hiện phổ biến là phát triển ung thư biểu mô tế bào đáy hoặc vùng rụng tóc khu trú tại vị trí chiếu xạ.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Các biểu hiện phổ biến bao gồm sự phát triển của ung thư biểu mô tế bào đáy hoặc một vùng rụng tóc khu trú hoặc sợi tóc mảnh hơn tại vị trí chiếu xạ."
+  },
+  {
+   "q": "Nam 66 tuổi có các mảng hồng ban tái phát kèm bọng nước, vết trợt, nhiều hạt kê (milia) và rụng tóc có sẹo giới hạn ở da đầu, vùng đầu và cổ, trong khi khám mắt và niêm mạc miệng–sinh dục hoàn toàn bình thường. Biến thể lâm sàng nào phù hợp nhất?",
+   "o": [
+    "Pemphigus vảy lá khu trú vùng đầu cổ",
+    "Pemphigoid sẹo biến thể Brunsting–Perry",
+    "Bệnh da bọng nước IgA dải ở người lớn",
+    "Viêm da dạng herpes khu trú da đầu"
+   ],
+   "a": 1,
+   "e": "Thể Brunsting–Perry là biến thể hiếm gặp của pemphigoid sẹo đặc trưng bởi tổn thương bọng nước (kèm trợt, milia, rụng tóc có sẹo) giới hạn ở đầu, cổ, da đầu và phần trên thân mình với thương tổn niêm mạc nhẹ hoặc hoàn toàn không có.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Thể Brunsting–Perry ban đầu được Brunsting và Perry mô tả vào năm 1957 là một biến thể hiếm gặp của pemphigoid sẹo, đặc trưng bởi các tổn thương bọng nước giới hạn ở vùng đầu, cổ, da đầu và phần trên thân mình kèm theo thương tổn niêm mạc nhẹ hoặc không có thương tổn niêm mạc."
+  },
+  {
+   "q": "Nam 26 tuổi người gốc Phi có nhiều khối sưng mềm lùng nhùng hợp lưu thành gờ dạng nếp não ở đỉnh và chẩm đầu; ấn một khối thấy mủ loãng lẫn máu trào ra từ lỗ xoang lân cận, kèm viêm tuyến mồ hôi mủ ở nách. Phác đồ toàn thân nào có thể giúp bệnh thuyên giảm nhanh và mọc tóc lại đáng kể, trái ngược với sự xấu đi thường thấy ở viêm nang lông làm rụng tóc?",
+   "o": [
+    "Hydroxychloroquine phối hợp dapsone đường uống",
+    "Griseofulvin liều cao phối hợp terbinafine đường uống",
+    "Isotretinoin đường uống phối hợp prednisolone và erythromycin",
+    "Methotrexate tiêm dưới da phối hợp cyclosporin A"
+   ],
+   "a": 2,
+   "e": "Trong viêm mô tế bào bóc tách da đầu, isotretinoin (0,5–1 mg/kg/ngày) kết hợp prednisolone và erythromycin giúp thuyên giảm nhanh và mọc lại tóc đáng kể. Lợi ích của isotretinoin ở bệnh này trái ngược với tình trạng xấu đi thường gặp khi dùng isotretinoin trong viêm nang lông làm rụng tóc (folliculitis decalvans).",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Isotretinoin (0.5–1 mg/kg daily), kết hợp với prednisolone (0.5–1 mg/kg daily) và erythromycin (500 mg four times daily) (500 mg bốn lần mỗi ngày), có thể giúp thuyên giảm nhanh chóng... giúp tóc mọc lại đáng kể ở những vùng chưa bị tổn thương không hồi phục... Lợi ích của isotretinoin trong tình trạng này trái ngược với tình trạng xấu đi thường thấy khi dùng isotretinoin đường uống trong viêm nang lông làm rụng tóc (folliculitis decalvans)"
+  },
+  {
+   "q": "Nam 64 tuổi có mảng đỏ dày cộm có vảy, lỗ mở nang lông rộng toác kèm rụng tóc ở vùng đầu cổ. Sinh thiết thấy tích tụ chất nhầy mucin ở bao rễ ngoài sợi tóc và tuyến bã nhờn kèm hiện tượng hướng nang lông của các tế bào lympho. Bệnh lý ác tính nào liên quan mật thiết đến thể thứ phát ở người lớn tuổi?",
+   "o": [
+    "U sùi dạng nấm (mycosis fungoides)",
+    "Ung thư biểu mô tế bào đáy thể xơ cứng",
+    "U tuyến mồ hôi nhú ác tính hóa",
+    "Sarcom mạch máu vùng da đầu"
+   ],
+   "a": 0,
+   "e": "Nhiễm mucin nang lông có hai thể: thể nguyên phát vô căn lành tính tự giới hạn ở trẻ em và người trẻ (10–40 tuổi), và thể thứ phát ở người lớn tuổi có thể liên quan đến u sùi dạng nấm (mycosis fungoides).",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Trong khi thể nguyên phát là vô căn, thể thứ phát có thể liên quan đến u sùi dạng nấm (mycosis fungoides)."
+  },
+  {
+   "q": "Bé gái 10 tuổi được chẩn đoán xơ cứng bì dải vùng trán–đỉnh (en coup de sabre) tiến triển chậm, hiện hoàn toàn không có triệu chứng đau đầu hay co giật. Nhận định nào đúng về vai trò của chẩn đoán hình ảnh sọ não (CT/MRI) ở bệnh nhân này?",
+   "o": [
+    "Chỉ có giá trị ở người trưởng thành vì trẻ em hiếm khi có bất thường thần kinh kèm theo",
+    "Chỉ giúp đánh giá mức độ teo lớp mỡ dưới da mà không phát hiện tổn thương nhu mô não",
+    "Chỉ nên thực hiện khi bệnh nhân xuất hiện cơn co giật, đau đầu hoặc dấu hiệu thần kinh khu trú",
+    "Chụp CT và MRI có thể phát hiện các bất thường nội sọ ngay cả khi không triệu chứng"
+   ],
+   "a": 3,
+   "e": "Trong xơ cứng bì dải vùng đầu (en coup de sabre), ngoài các triệu chứng thần kinh như co giật và đau đầu, chụp CT và MRI có thể phát hiện các bất thường nội sọ ngay cả ở những bệnh nhân hoàn toàn chưa có triệu chứng lâm sàng.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Ngoài ra, chụp cắt lớp vi tính (CT) và chụp cộng hưởng từ (MRI) có thể phát hiện các bất thường nội sọ, ngay cả ở những bệnh nhân không có triệu chứng."
+  },
+  {
+   "q": "Nam 22 tuổi có các nếp gấp dày gợn sóng vùng đỉnh–chẩm da đầu tiến triển từ tuổi thiếu niên. Để phân biệt chứng dày cốt mạc màng xương (pachydermoperiostosis) với da đầu gấp nếp gợn sóng (CVG) đơn thuần, cần tìm thêm đặc điểm nào?",
+   "o": [
+    "Tổn thương chỉ khu trú ở vùng đỉnh–chẩm và tự thoái lui sau năm 30 tuổi",
+    "Ảnh hưởng thêm da mặt, bàn tay, bàn chân kèm dày xương đốt ngón và xương dài",
+    "Sinh thiết thấy tích tụ chất nhầy mucin ở bao rễ ngoài và teo tuyến bã nhờn",
+    "Khởi phát ngay từ lúc sinh trên nền một bớt tế bào hắc tố bẩm sinh khổng lồ"
+   ],
+   "a": 1,
+   "e": "Chứng dày cốt mạc màng xương khác với CVG ở chỗ: da mặt, bàn tay và bàn chân cũng bị ảnh hưởng; có sự dày lên của các xương đốt ngón và xương dài các chi; và tổn thương tiến triển trong 10–15 năm rồi cố định.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Bệnh khác với CVG ở một số điểm: (i) da đầu bị gấp nếp nhưng da mặt, bàn tay và bàn chân cũng bị ảnh hưởng; (ii) các thay đổi ở da đi kèm với sự dày lên của các xương đốt ngón và các xương dài của các chi; và (iii) tổn thương da tiến triển trong 10–15 năm, sau đó trở nên cố định."
+  },
+  {
+   "q": "Đặc điểm lâm sàng điển hình nhất của chứng rụng tóc do phù mỡ (lipoedematous alopecia) là gì?",
+   "o": [
+    "Mảng da đầu teo đét, mất hoàn toàn lỗ mở nang lông và nổi rõ mạch máu trung bì",
+    "Tạo các gờ hình ống lùng nhùng thông nối với nhau kèm chảy dịch mủ máu khi ấn",
+    "Tăng độ dày lớp mô dưới da vùng da đầu kèm không thể nuôi tóc dài hơn 2 cm",
+    "Các nếp gấp sâu xếp hướng trước–sau ở đỉnh đầu giống hình ảnh nếp cuộn não"
+   ],
+   "a": 2,
+   "e": "Rụng tóc do phù mỡ là một chứng rụng tóc không để lại sẹo hiếm gặp (phổ biến hơn ở nữ), đặc trưng bởi sự gia tăng độ dày lớp mô dưới da vùng da đầu và việc không có khả năng nuôi tóc dài hơn 2 cm.",
+   "kp": 9,
+   "lvl": "nho",
+   "ev": "Rụng tóc do phù mỡ là một chứng rụng tóc có triệu chứng không để lại sẹo hiếm gặp, đặc trưng bởi sự gia tăng độ dày của lớp mô dưới da vùng da đầu và việc không có khả năng nuôi tóc dài hơn 2 cm."
+  },
+  {
+   "q": "Bé trai 6 tuổi có mảng bẩm sinh không có tóc, bề mặt nhẵn màu vàng cam kích thước 2,5 cm ở đỉnh đầu (bớt tuyến bã). Cha mẹ hỏi về nguy cơ ung thư da và thời điểm phẫu thuật cắt bỏ phòng ngừa. Tư vấn nào phù hợp nhất?",
+   "o": [
+    "Tỷ lệ u ác tính thấp (khoảng 2,5%) và không xảy ra ở trẻ em nên có thể lên kế hoạch cắt bỏ vào tuổi thanh thiếu niên hoặc trưởng thành",
+    "Nguy cơ ung thư biểu mô tế bào đáy đạt khoảng 10–15% ngay trong thời thơ ấu nên cần cắt bỏ sớm trước 7 tuổi",
+    "Tổn thương thường teo nhỏ và mờ dần sau tuổi dậy thì nên không cần theo dõi hay lên kế hoạch cắt bỏ",
+    "Các khối u ác tính chiếm hơn một nửa trường hợp biến đổi thứ phát nên cần phẫu thuật cắt rộng ngay lập tức"
+   ],
+   "a": 0,
+   "e": "Nghiên cứu hồi cứu lớn (706 bệnh nhân) cho thấy khối u hay gặp nhất trong bớt tuyến bã là u lành tính (u mầm tóc 7,4%, u tuyến mồ hôi nhú 5,2%); u ác tính chỉ chiếm 2,5% (BCC 1,1%, SCC 0,6%) và không gặp ở thời thơ ấu, do đó phẫu thuật cắt bỏ có thể trì hoãn đến tuổi thanh thiếu niên hoặc trưởng thành.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Các khối u ác tính chỉ được tìm thấy trong 2.5% các trường hợp (ung thư biểu mô tế bào đáy 1.1% và ung thư biểu mô tế bào vảy 0.6%) và những khối u này không xảy ra ở thời thơ ấu, cho thấy rằng bất kỳ phẫu thuật cắt bỏ nào cũng có thể được lên kế hoạch vào tuổi thanh thiếu niên hoặc tuổi trưởng thành."
+  },
+  {
+   "q": "Nam 32 tuổi có rụng tóc từng mảng dạng 'nham nhở' (moth-eaten) không để lại sẹo. Sinh thiết da đầu cho thấy tăng tóc catagen/telogen và thâm nhiễm lympho quanh hành tóc tương tự rụng tóc từng mảng (alopecia areata). Dấu hiệu mô học bổ sung nào gợi ý rụng tóc do giang mai thời kỳ II?",
+   "o": [
+    "Sự tích tụ dày đặc chất nhầy mucin trong bao rễ ngoài và tuyến bã",
+    "Tăng sừng chỉnh sản kèm mất hoàn toàn tuyến bã nhờn và xơ hóa nặng",
+    "Thấy xoắn khuẩn Treponema pallidum trên hầu hết mọi lát cắt nhuộm bạc",
+    "Thâm nhiễm tế bào lympho ở vùng eo nang tóc kèm sự hiện diện tương bào"
+   ],
+   "a": 3,
+   "e": "Mô học rụng tóc do giang mai II giống rụng tóc từng mảng ở chỗ tăng tóc catagen/telogen và thâm nhiễm lympho quanh hành tóc, nhưng có thêm thâm nhiễm lympho ở vùng eo nang tóc (isthmus), đám tế bào dạng lympho cạnh hành tóc và sự hiện diện của tương bào; xoắn khuẩn thường không nhìn thấy.",
+   "kp": 11,
+   "lvl": "hieu",
+   "ev": "Các đặc điểm bổ sung trong bệnh giang mai bao gồm sự thâm nhiễm tế bào lympho ở vùng eo nang tóc (isthmus), các đám tế bào dạng lympho cạnh hành tóc và sự hiện diện của tương bào trong dịch thâm nhiễm. Mặc dù đã dùng các phương pháp nhuộm thích hợp, Treponema pallidum thường không được nhìn thấy."
+  },
+  {
+   "q": "Nam 78 tuổi có da đầu hói tổn thương ánh nắng nặng, sau điều trị áp lạnh dày sừng ánh sáng xuất hiện mảng trợt loét ẩm ướt phủ mài dày vàng nâu kèm hồ mủ vô trùng. Sau khi loại trừ nhiễm trùng, SCC và pemphigoid sẹo, bệnh nhân được chẩn đoán bệnh da mụn mủ trợt loét da đầu (EPDS) và đáp ứng tốt với steroid bôi cực mạnh. Thuốc bôi duy trì nào giúp kiểm soát bệnh mà tránh gây teo da đầu thêm nữa?",
+   "o": [
+    "Tiếp tục bôi clobetasol propionate 0,05% hàng ngày kéo dài",
+    "Chuyển sang duy trì bằng tacrolimus 0,1% bôi tại chỗ",
+    "Thay bằng kem imiquimod 5% bôi ba lần mỗi tuần",
+    "Bôi phối hợp acid salicylic và minoxidil 5% hàng ngày"
+   ],
+   "a": 1,
+   "e": "Trong EPDS, sau đợt tấn công bằng corticosteroid bôi mạnh/cực mạnh (± kẽm đường uống), nên duy trì bằng thuốc ức chế calcineurin bôi tại chỗ như tacrolimus 0,1% vì ưu điểm không gây teo da đầu thêm nữa (imiquimod thậm chí có thể kích hoạt EPDS).",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Có bằng chứng hạn chế từ nhiều loạt ca bệnh ủng hộ việc sử dụng các steroid bôi tại chỗ loại mạnh và cực mạnh, có hoặc không có kẽm đường uống, sau đó duy trì bằng các thuốc ức chế calcineurin bôi tại chỗ. Tacrolimus 0.1% có ưu điểm là không gây teo da đầu thêm nữa."
+  },
+  {
+   "q": "Nữ 52 tuổi than phiền ngứa da đầu kéo dài 10 tuần, nhưng khám kỹ da đầu hoàn toàn bình thường, không vảy, không hồng ban và không vết trầy xước. Theo hướng dẫn thăm dò cận lâm sàng ngứa da đầu (Bảng 105-3), chỉ định thăm dò nào phù hợp nhất cho bệnh nhân này?",
+   "o": [
+    "Sinh thiết da đầu làm mô bệnh học và miễn dịch huỳnh quang trực tiếp",
+    "Soi kính hiển vi trực tiếp và nuôi cấy tìm vi nấm, vi khuẩn tại da đầu",
+    "Tổng phân tích tế bào máu, urê-điện giải, chức năng tuyến giáp, gan và ferritin",
+    "Test áp với bộ dị nguyên mở rộng và định lượng IgE đặc hiệu huyết thanh"
+   ],
+   "a": 2,
+   "e": "Với ngứa trên da không có bệnh lý (nhìn bình thường), thăm dò cận lâm sàng định hướng theo tiền sử để tìm bệnh toàn thân gồm tổng phân tích tế bào máu ngoại vi, urê và điện giải, chức năng tuyến giáp, chức năng gan và ferritin; sinh thiết và cấy vi sinh dùng cho ngứa trên da có bệnh lý.",
+   "kp": 13,
+   "lvl": "hieu",
+   "ev": "Ngứa trên da không có bệnh lý (Pruritus on non-diseased skin)... Được định hướng bởi tiền sử y khoa nhưng có thể bao gồm:Tổng phân tích tế bào máu ngoại viUrê và các chất điện giảiChức năng tuyến giápChức năng ganFerritin"
+  },
+  {
+   "q": "Phụ nữ 48 tuổi than phiền đau rát và châm chích dữ dội vùng đỉnh đầu suốt 6 tháng, khám da đầu và soi tóc hoàn toàn bình thường, xét nghiệm máu tầm soát âm tính. Theo nghiên cứu căn nguyên về chứng loạn cảm giác da đầu (scalp dysaesthesia), bất thường hình ảnh học nào thường gặp nhất và nên được chú ý khai thác?",
+   "o": [
+    "Xơ hóa tắc nghẽn động mạch thái dương nông hai bên",
+    "Bệnh lý thoái hóa đĩa đệm cột sống cổ, hay gặp nhất ở đoạn C5/C6",
+    "Dày bất thường bản ngoài xương sọ vùng đỉnh chẩm",
+    "Giảm thể tích thùy trán trên cộng hưởng từ sọ não"
+   ],
+   "a": 1,
+   "e": "Nghiên cứu hồi cứu trên bệnh nhân nữ loạn cảm giác da đầu cho thấy 14/15 ca có bệnh lý cột sống cổ trên chẩn đoán hình ảnh, phổ biến nhất là thoái hóa đĩa đệm với 10/14 bệnh nhân có thay đổi ở đoạn C5/C6 (giả thuyết gây căng cơ quanh sọ/cân mạc màng sọ).",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "Một đánh giá hồi cứu trên 15 phụ nữ mắc chứng loạn cảm giác da đầu cho thấy 14 bệnh nhân có bệnh lý cột sống cổ được xác nhận bằng chẩn đoán hình ảnh. Phát hiện phổ biến nhất trên chẩn đoán hình ảnh là bệnh thoái hóa đĩa đệm, với 10 trong số 14 bệnh nhân có thay đổi ở đoạn C5/C6."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c105_03",
+   "img": "c105_03",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng cho thấy các vảy dày dính tích tụ khu trú, bao bọc xung quanh các thân tóc kèm theo rụng tóc khu trú khi bóc tách vảy. Kiểu tổn thương này là gì?",
+   "o": [
+    "Liken đơn mạn tính vùng chẩm",
+    "Bớt tuyến bã giai đoạn dày sùi",
+    "Vảy phấn amiăng (Pityriasis amiantacea)",
+    "Viêm da tiếp xúc dị ứng cấp tính"
+   ],
+   "a": 2,
+   "e": "Vảy phấn amiăng có các lớp vảy bết dính xếp chồng như ngói lợp, bao bọc các thân tóc bằng bao sừng và dễ gây rụng tóc khi bóc vảy. Liken đơn mạn tính là mảng da dày hằn nếp; bớt tuyến bã là mảng vàng cam không tóc bẩm sinh; viêm da tiếp xúc cấp gây đỏ, phù, tiết dịch.",
+   "cap": "Hình 105-3: Vảy phấn amiăng (Pityriasis amiantacea), cho thấy (a) sự tích tụ khu trú của các vảy dày dính xung quanh thân tóc kèm theo các vùng rụng tóc khu trú và (b) cận cảnh cho thấy sự bao bọc các sợi tóc và tình trạng rụng tóc có sẹo xung quanh thứ phát sau khi loại bỏ vảy.",
+   "ev": "Hình 105-3: Vảy phấn amiăng (Pityriasis amiantacea), cho thấy (a) sự tích tụ khu trú của các vảy dày dính xung quanh thân tóc kèm theo các vùng rụng tóc khu trú và (b) cận cảnh cho thấy sự bao bọc các sợi tóc và tình trạng rụng tóc có sẹo xung quanh thứ phát sau khi loại bỏ vảy."
+  },
+  {
+   "id": "c105_11",
+   "img": "c105_11",
+   "kind": "lamsang",
+   "q": "Ảnh lâm sàng (a) cho thấy kiểu rụng tóc từng mảng dạng 'nham nhở' (moth-eaten) ở lông mày và (b) mọc lại hoàn toàn sau điều trị đặc hiệu. Bệnh nhiễm trùng nào gây ra kiểu hình kinh điển này?",
+   "o": [
+    "Giang mai thời kỳ II",
+    "Nhiễm virus HIV giai đoạn tiến triển",
+    "Nấm favus do Trichophyton schoenleinii",
+    "Viêm nang lông do tụ cầu vàng"
+   ],
+   "a": 0,
+   "e": "Rụng tóc dạng 'nham nhở' (moth-eaten) không để lại sẹo ở da đầu hoặc lông mày là biểu hiện kinh điển của giang mai thời kỳ II và hồi phục hoàn toàn sau điều trị kháng sinh phù hợp. Nấm favus gây rụng tóc có sẹo; HIV thường gây rụng tóc telogen lan tỏa; viêm nang lông tụ cầu không tạo hình ảnh nham nhở đặc trưng này.",
+   "cap": "Hình 105-11: Hình ảnh rụng tóc từng mảng dạng ‘nham nhở’ (‘moth-eaten’) điển hình của bệnh giang mai ở lông mày (a) và tóc mọc lại hoàn toàn sau điều trị (b). Bản quyền của Tiến sĩ Michela Starace và Giáo sư Bianca Maria Piraccini, Bộ môn Y học Thực nghiệm, Chẩn đoán và Chuyên khoa (DIMES), Đại học Alma Mater Studiorum Bologna, Ý.",
+   "ev": "Hình 105-11: Hình ảnh rụng tóc từng mảng dạng ‘nham nhở’ (‘moth-eaten’) điển hình của bệnh giang mai ở lông mày (a) và tóc mọc lại hoàn toàn sau điều trị (b)... Rụng tóc xảy ra trong khoảng 2.9–7% các trường hợp giang mai thời kỳ II... Tình trạng rụng tóc thường có dạng ‘nham nhở’ (‘moth-eaten’) (Hình 105-11)"
+  },
+  {
+   "id": "c105_12",
+   "img": "c105_12",
+   "kind": "sodo",
+   "q": "Theo sơ đồ tiếp cận chẩn đoán các mụn mủ ở da đầu, dấu hiệu lâm sàng nào định hướng đến bệnh da mụn mủ trợt loét da đầu (EPDS) trong nhóm rụng tóc có sẹo?",
+   "o": [
+    "Tóc mọc thành chùm dạng lông búp bê (tufting of hair)",
+    "Khối sưng mềm lùng nhùng kèm chảy dịch mủ lẫn máu",
+    "Các sẩn và mụn mủ dạng sẹo lồi phân bố ở vùng gáy",
+    "Mài lớn bao phủ hồ mủ trên nền da đầu hói hoặc tóc thưa tổn thương do ánh sáng"
+   ],
+   "a": 3,
+   "e": "Trong sơ đồ chẩn đoán mụn mủ da đầu, EPDS có mài lớn bao phủ hồ mủ trên nền da đầu hói/tóc thưa tổn thương do ánh sáng. Tóc mọc thành chùm (tufting) là của viêm nang lông làm rụng tóc; khối sưng lùng nhùng chảy mủ máu là của viêm mô tế bào bóc tách; sẩn/mụn mủ dạng sẹo lồi ở gáy là trứng cá sẹo lồi vùng gáy.",
+   "cap": "Hình 105-12: Tiếp cận chẩn đoán các mụn mủ ở da đầu (An approach to diagnosing pustules in the scalp).",
+   "ev": "Mài lớn bao phủ hồ mủ, tổn thương do ánh sáng, da đầu hói hoặc tóc thưa rõ rệt → Bệnh da mụn mủ trợt loét da đầu (Erosive pustular dermatosis)."
+  },
+  {
+   "id": "c105_16",
+   "img": "c105_16",
+   "kind": "sodo",
+   "q": "Theo thuật toán chẩn đoán và điều trị loạn cảm giác da đầu, lựa chọn thuốc giảm đau bậc 1 sau khi đã loại trừ bệnh da/tóc và bệnh toàn thân là gì?",
+   "o": [
+    "Thuốc chống trầm cảm đường uống kết hợp corticosteroid bôi tại chỗ cực mạnh",
+    "Pregabalin hoặc gabapentin đường uống liều thấp, có hoặc không kèm kem bôi TALK",
+    "Kháng histamin đường uống liều cao phối hợp dầu gội hắc ín than đá",
+    "Thuốc ức chế calcineurin bôi tại chỗ kết hợp kháng histamin đường uống"
+   ],
+   "a": 1,
+   "e": "Thuật toán quản lý loạn cảm giác da đầu xếp pregabalin/gabapentin đường uống liều thấp (± TALK: amitriptyline, lidocaine, ketamine bôi tại chỗ) ở Bậc 1. Thuốc chống trầm cảm đường uống xếp ở Bậc 2; corticosteroid bôi và kháng histamin uống là thuốc hỗ trợ.",
+   "cap": "Hình 105-16: Đề xuất thuật toán chẩn đoán và điều trị để quản lý loạn cảm giác da đầu. Quy trình thăm dò (các ô màu xanh dương), khai thác tiền sử về các yếu tố liên quan (các ô màu xanh lá cây) và các tiếp cận điều trị (các ô màu vàng) được minh họa. Phỏng theo Lancer và cộng sự [4].",
+   "ev": "Bậc 1: Các thuốc giảm đau: Pregabalin/gabapentin đường uống liều thấp có hoặc không kèm TALK (amitriptyline, lidocaine và ketamine bôi tại chỗ)."
+  }
+ ]
+}

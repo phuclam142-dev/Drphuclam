@@ -1,0 +1,401 @@
+{
+ "ch": 20,
+ "section": 2,
+ "title_vi": "Nguyên lý phẫu thuật da",
+ "title_en": "Principles of Skin Surgery",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Xác định các mốc giải phẫu mạch máu, dây thần kinh nguy cơ và chọn đúng mặt phẳng bóc tách ngầm theo từng vùng cơ thể",
+  "Sử dụng an toàn thuốc tê tại chỗ, dụng cụ phẫu thuật và lựa chọn đúng kỹ thuật sinh thiết (hình thoi, bấm, bào)",
+  "Áp dụng đúng các loại kim chỉ, nút buộc, kỹ thuật khâu và nguyên tắc tạo hình bằng vạt da hoặc mảnh ghép da",
+  "Hiểu quy trình, chỉ định tổn thương nguy cơ cao và ưu thế kiểm soát diện cắt của phẫu thuật vi thể Mohs",
+  "Thực hiện đúng chăm sóc vết thương sau mổ, phòng ngừa biến chứng, phẫu thuật điện, phẫu thuật lạnh và tiểu phẫu thường gặp"
+ ],
+ "read": [
+  {
+   "t": "Những lưu ý giải phẫu quan trọng và mặt phẳng bóc tách mô (Critical anatomical considerations)"
+  },
+  {
+   "t": "Trang thiết bị tiền phẫu, tiệt khuẩn và các khía cạnh an toàn (Equipment, sterilisation and safety)"
+  },
+  {
+   "t": "Thuốc tê tại chỗ, phản ứng độc tính và kỹ thuật tiêm (Local anaesthetics)"
+  },
+  {
+   "t": "Các kỹ thuật sinh thiết và chuẩn bị tiền phẫu (Biopsy techniques and preoperative preparation)"
+  },
+  {
+   "t": "Cắt bỏ hình thoi, vật liệu chỉ khâu, nút buộc và kỹ thuật khâu (Simple excision and suturing)"
+  },
+  {
+   "t": "Tạo hình phục hồi: lành thương kỳ hai, đóng đường thẳng, vạt da và mảnh ghép (Reconstruction: flaps and grafts)"
+  },
+  {
+   "t": "Phẫu thuật vi thể Mohs: quy trình, kết quả và chỉ định (Mohs micrographic surgery)"
+  },
+  {
+   "t": "Băng gạc, chăm sóc sau phẫu thuật, cắt chỉ và biến chứng (Dressings, postoperative care and complications)"
+  },
+  {
+   "t": "Đốt nhiệt điện, phẫu thuật điện, phẫu thuật lạnh, chất ăn mòn và xử trí bệnh lý cụ thể (Electrosurgery, cryosurgery and specific conditions)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Mạch máu vùng mặt và mặt phẳng bóc tách ngầm an toàn theo vùng?",
+   "a": "Động mạch cảnh ngoài (ĐM thái dương nông, ĐM mặt/ĐM góc) và hệ ĐM cảnh trong (vùng mặt nạ trung tâm trán và 2/3 trên sống mũi; tiêm filler nhầm có thể gây mù mắt). Mặt phẳng bóc tách (Bảng 20.1): thân mình và tứ chi gần → ranh giới mỡ dưới da–mạc sâu; vùng mặt bên và cổ → ranh giới mỡ dưới da–mạc nông (bảo vệ nhánh vận động CN VII); 1/3 giữa mặt và da đầu → ranh giới mỡ–mạc nông hoặc sâu dưới cơ/galea."
+  },
+  {
+   "q": "Các dây thần kinh cảm giác và vận động có nguy cơ tổn thương cao nhất?",
+   "a": "Cảm giác (CN V): trên ổ mắt (V1), dưới ổ mắt (V2), cằm (V3) nằm thẳng hàng dọc qua đồng tử; cổ và sau tai (CN II–IV) tại điểm Erb bờ sau cơ ức đòn chũm. Vận động nguy cơ cao: nhánh thái dương CN VII (liệt cơ trán, không nâng được cung mày cùng bên); nhánh bờ hàm dưới CN VII (không hạ môi dưới, chảy dãi); CN XI ở tam giác cổ sau (sệ vai, xương bả vai nhô cánh ngoài); thần kinh mác chung ở cổ xương mác (bàn chân rũ)."
+  },
+  {
+   "q": "An toàn tiền phẫu, tiệt khuẩn dụng cụ và thuốc chống huyết khối?",
+   "a": "Ba mức xử lý dụng cụ: không thiết yếu (khử khuẩn đơn giản), bán thiết yếu (khử khuẩn mức độ cao), thiết yếu (tiệt khuẩn giữa các bệnh nhân); prion vCJD phải cách ly và tiêu hủy. Luôn áp dụng phòng ngừa phổ quát, bỏ vật sắc nhọn trực tiếp. Tiếp tục thuốc chống đông/chống kết tập tiểu cầu khi phẫu thuật da (kiểm tra INR nếu dùng warfarin). Thuốc chẹn beta không chọn lọc (propranolol) tương tác epinephrine có thể gây tăng huyết áp ác tính."
+  },
+  {
+   "q": "Thuốc tê tại chỗ: phân nhóm, đệm pH, liều tối đa và gây tê vùng ngón?",
+   "a": "Nhóm amide (lidocaine, bupivacaine) chuyển hóa ở gan; nhóm ester (procaine/PABA) thận trọng ở suy thận và có phản ứng chéo với methyl paraben trong lọ đa liều. Đệm natri bicarbonate (pH ~8,0) giảm đau và rút ngắn khởi phát. Liều tối đa lidocaine + epinephrine: 7 mg/kg (~50 mL dung dịch 1%); ngộ độc biểu hiện tê châm chích, ù tai, nói đớ, co giật, trụy tim hô hấp. Lidocaine + epinephrine an toàn cho phong bế ngón tay, ngón chân, mũi, tai, dương vật. Thuốc bôi: Ametop (20 phút), LMX4 (30 phút), EMLA (60 phút)."
+  },
+  {
+   "q": "Chọn và thực hiện các kỹ thuật sinh thiết (hình thoi, bấm, bào)?",
+   "a": "Sinh thiết cắt trọn hình thoi: tỷ lệ dài:rộng ≥ 3:1, góc đỉnh < 30°, lưỡi dao 90° xuống lớp mỡ, định hướng theo đường căng da nghỉ (RSTL) hoặc ranh giới đơn vị thẩm mỹ. Sinh thiết bấm (2–8 mm): kéo căng vuông góc RSTL để tạo vết thương bầu dục; cầm máu bằng băng collagen thẩm mỹ hơn dung dịch Monsel. Sinh thiết bào: thích hợp u lành nông nhưng không phù hợp khi nghi u hắc tố cần đánh giá độ sâu/diện cắt; tăng sắc tố tồn tại ở ~25% bớt sắc tố."
+  },
+  {
+   "q": "Lựa chọn kim, chỉ khâu và thời điểm cắt chỉ?",
+   "a": "Chỉ tiêu đơn sợi (PDS) ít nhiễm khuẩn và giữ lực lâu hơn chỉ bện (Vicryl), dùng cho mũi khâu vùi. Chỉ không tiêu (polyamide, polypropylene) dùng khâu bề mặt. Kim cắt ngược (cạnh sắc phía ngoài đường cong) ít rách mép da hơn kim cắt thông thường; kẹp kim tại nối 1/3 giữa và 1/3 cuối. Cắt chỉ bề mặt: vùng mặt 4–7 ngày, thân mình và chi 7–10 ngày (hoặc 10–14/21 ngày nếu căng/lành chậm); để quá lâu dưới lực căng gây sẹo 'đường ray'."
+  },
+  {
+   "q": "Kỹ thuật khâu giảm căng, lộn mép và xử trí 'tai chó'?",
+   "a": "Mũi khâu vùi trung bì đi hình trái tim giúp lộn mép, giảm khoảng chết và giảm căng; đặt theo quy tắc chia đôi. Đệm thẳng đứng giúp lộn mép; đệm nằm ngang lộn mép tối đa cho vùng căng. Mũi khâu ròng rọc (xa, gần – gần, xa) hiệu quả cho vết thương căng ở da đầu. Mũi khâu túi giảm kích thước vết thương để lành kỳ hai. Tránh/sửa 'tai chó' bằng kéo dài đường rạch, cắt sửa nón đứng, tạo hình chữ M (ngăn sẹo lấn cấu trúc) hoặc chữ S thoai thoải (trên bề mặt lồi)."
+  },
+  {
+   "q": "Nguyên lý thiết kế tạo hình phục hồi và lành thương kỳ hai?",
+   "a": "Thứ tự ưu tiên giảm dần: (1) bảo tồn và khôi phục các bờ tự do (mi mắt, phần xa mũi, môi, gờ luân tai) và đường nét hình khối (contour); (2) giấu sẹo vào ranh giới tiểu đơn vị thẩm mỹ và RSTL (không vi phạm ưu tiên 1); (3) tối ưu tương đồng màu sắc và kết cấu. Lành thương kỳ hai co rút và bóng, thẩm mỹ tốt ở vết thương nông trên nền cứng/bóng (da đầu hói, trán trên, sống mũi, vùng lõm) nhưng tránh gần bờ tự do vì dễ gây co kéo."
+  },
+  {
+   "q": "Phân loại vạt da tại chỗ và các loại mảnh ghép da?",
+   "a": "Vạt trượt (tiến xa, xoay, cuống đảo) đưa mô trực tiếp vào khuyết hổng với sức căng lớn nhất tại khuyết hổng nguyên phát. Vạt nâng gồm vạt chuyển vị (Limberg, hai thùy, ba thùy) và vạt bắt cầu (trán cận đường giữa, mũi-má, sau tai; cắt cuống sau 3–4 tuần) giúp chuyển sức căng ra xa khuyết hổng nguyên phát. Mảnh ghép da dày một phần che khuyết lớn (đùi/mông) nhưng thiếu phần phụ và lệch màu; mảnh ghép toàn bộ bề dày giữ nang lông/tuyến mồ hôi, cố định bằng mũi khâu chần + băng ép bolster 1 tuần; mảnh ghép phức hợp nên < 1 cm."
+  },
+  {
+   "q": "Quy trình, ưu thế và chỉ định phẫu thuật vi thể Mohs (MMS)?",
+   "a": "MMS cắt lớp mô phẳng vát mép, mã hóa màu, lập bản đồ và cắt lát nằm ngang (cắt lạnh mô tươi, hoặc vùi nến cho DFSP) để kiểm tra gần 100% diện cắt phẫu thuật (so với <1% và độ nhạy ≤44% ở cắt lát dọc 'bread-loafing'). Đóng vết thương sau khi sạch u hoàn toàn. Tỷ lệ khỏi 5 năm rất cao (BCC nguyên phát ~98–99%, tái phát ~93–96%; SCC ~96%; u hắc tố kèm MART-1 tái phát <1%). Chỉ định ưu tiên cho tổn thương nguy cơ cao (Hộp 20.4): >2 cm, vùng quanh mắt/mũi/miệng/tai, ranh giới mờ, tái phát, cắt sót, xâm lấn quanh dây thần kinh."
+  },
+  {
+   "q": "Băng gạc, chăm sóc vết thương hở và xử trí biến chứng sau mổ?",
+   "a": "Băng giữ ẩm giúp tế bào thượng bì di chuyển nhanh trên vết thương dày một phần; vết thương hở lộ màng xương/màng sụn phải giữ ẩm bằng mỡ petrolatum + gạc alginate để tránh hoại tử xương/sụn. Biến chứng chính: chảy máu/tụ máu (băng ép 24–48 h, xử trí tùy kích thước và tuổi khối máu tụ) và nhiễm trùng vết thương (thường biểu hiện sau 4–8 ngày; cân nhắc kháng sinh dự phòng khi u loét khu trú S. aureus, vạt/ghép da, vùng bẹn hoặc cẳng chân)."
+  },
+  {
+   "q": "Phân biệt đốt nhiệt điện, phẫu thuật điện đơn cực và lưỡng cực?",
+   "a": "Đốt nhiệt điện truyền nhiệt trực tiếp qua đầu kim loại nóng, không truyền dòng điện qua bệnh nhân nên an toàn với máy tạo nhịp tim. Phẫu thuật điện dùng dòng xoay chiều 0,3–5,0 MHz: hyfrecator là thiết bị đơn cực một đầu cực; ESU công suất cao là hai đầu cực cần tấm thu hồi. Làm khô bằng điện (đầu tip chạm da) gây đông sâu hội tụ; đốt tia lửa điện (giữ đầu tip trên mặt da) gây đông nông lan tỏa. Lưu ý hút khói phẫu thuật (khí độc/mảnh virus) và tránh cháy nổ cồn đọng ở xoăn tai hoặc rốn."
+  },
+  {
+   "q": "Nguyên lý phẫu thuật lạnh nitơ lỏng và các chất ăn mòn/làm se?",
+   "a": "Nitơ lỏng gây chết tế bào tối ưu ở −30 °C khi đông lạnh nhanh và rã đông chậm, tăng hiệu quả khi lặp chu kỳ. Điều trị BCC cho tỷ lệ khỏi tốt nếu u nhỏ (<20 mm), ranh giới rõ, chưa điều trị, tránh khóe trong mắt, nếp mũi–má, sau tai và da đầu có tóc; tác dụng phụ thường gặp là giảm sắc tố vĩnh viễn ở da sẫm màu. Chất làm se/ăn mòn: AlCl3 20% cầm máu nông; Monsel dễ xăm sắt; AgNO3 ăn mòn và nhuộm da; TCA 35% tạo kết sương cho ban vàng mi mắt hoặc cầm máu sau nạo."
+  },
+  {
+   "q": "Liệu pháp tiêm nội tổn thương và kỹ thuật nạo/cắt bấm?",
+   "a": "Triamcinolone acetonide 10 mg/mL (40 mg/mL cho sẹo lồi) tiêm sâu trong trung bì tránh teo da, tối đa 30 mg/lần và 5 mg/vị trí; quanh vùng trán cần ấn giữ đối kháng tránh tiêm vào động mạch gây mù. Methotrexate hoặc 5-FU tiêm nội tổn thương dùng cho u sừng gai (5-FU/bleomycin gây đau cần phối hợp thuốc tê). Thìa nạo vòng đẩy ra xa người làm thủ thuật cho BCC/SCC nhỏ nguy cơ thấp; tránh nạo ở các vị trí và thể bệnh nguy cơ cao (Hộp 20.2, Bảng 20.3)."
+  },
+  {
+   "q": "Xử trí phẫu thuật một số bệnh lý da đặc thù?",
+   "a": "Nang thượng bì đang nhiễm trùng cần dẫn lưu + kháng sinh trước, đợi ổn định mới cắt bỏ hết thành nang và lỗ nang; nang viêm phản ứng dị vật tiêm triamcinolone trước; nang lớn có thể giải áp qua lỗ bấm 4 mm. U mỡ có thể phá nhỏ nặn qua lỗ bấm 4–6 mm; u mỡ dưới cơ trán phải tách cơ theo chiều dọc tránh nhánh thái dương CN VII. Hạt kê rạch bằng mũi kim vô trùng; u mềm lây chấm phenol 90% bằng que gỗ cam vót nhọn."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh nhân nam 64 tuổi chuẩn bị cắt bỏ và bóc tách ngầm một ung thư biểu mô tế bào vảy ở vùng má bên (gần tuyến mang tai). Mặt phẳng giải phẫu nào cần ưu tiên để bảo vệ các nhánh vận động của dây thần kinh mặt?",
+   "o": [
+    "Nằm ngay sâu dưới lớp mạc cổ sâu",
+    "Ranh giới giữa mỡ dưới da và mạc nông",
+    "Nằm ngay sâu dưới các cơ biểu cảm mặt",
+    "Mặt phẳng sát màng xương gò má và hàm dưới"
+   ],
+   "a": 1,
+   "e": "Ở vùng mặt bên và cổ, các nhánh vận động của dây thần kinh mặt luôn nằm sâu dưới mạc nông, nên bóc tách tại ranh giới giữa mỡ dưới da và mạc nông sẽ bảo vệ an toàn các dây thần kinh này.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Các nhánh vận động từ dây thần kinh mặt luôn nằm sâu dưới mạc nông. Cắt bỏ tại ranh giới giữa mỡ dưới da và mạc nông sẽ luôn bảo vệ được các dây thần kinh vận động"
+  },
+  {
+   "q": "Sau cắt bỏ một khối u ở vùng tam giác cổ sau, bệnh nhân nữ 55 tuổi xuất hiện sệ vai, đau nhức vai cùng bên, khó dạng cánh tay lên quá mặt phẳng ngang và thấy xương bả vai nhô cánh phía ngoài khi đẩy tường. Dây thần kinh nào đã bị tổn thương?",
+   "o": [
+    "Nhánh cổ của dây thần kinh mặt (CN VII)",
+    "Dây thần kinh tai lớn thuộc đám rối cổ",
+    "Dây thần kinh phụ (CN XI)",
+    "Nhánh bờ hàm dưới của dây thần kinh mặt"
+   ],
+   "a": 2,
+   "e": "Dây thần kinh phụ (CN XI) chạy nông trong tam giác cổ sau ngay dưới lá nông mạc cổ sâu; tổn thương gây yếu teo cơ thang dẫn đến sệ vai, đau vai, hạn chế dạng tay quá ngang và nhô cánh xương bả vai.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Việc cắt đứt CN XI gây yếu và teo cơ thang cùng bên, dẫn đến sệ vai và đau nhức mạn tính ở vai cùng bên cũng như khó dạng cánh tay lên cao quá mặt phẳng ngang."
+  },
+  {
+   "q": "Bệnh nhân nam 73 tuổi rung nhĩ đang uống warfarin đều đặn cần phẫu thuật cắt bỏ ung thư biểu mô tế bào đáy ở trán kèm tạo hình vạt tại chỗ. Hướng xử trí thuốc chống đông chu phẫu phù hợp nhất hiện nay là gì?",
+   "o": [
+    "Tiếp tục dùng warfarin, kiểm tra INR nếu cần và tăng cường cầm máu",
+    "Ngừng warfarin 5 ngày trước mổ và không cần thuốc thay thế",
+    "Chuyển sang aspirin đơn trị liệu trong vòng 2 tuần quanh phẫu thuật",
+    "Ngừng warfarin và lùi phẫu thuật cho đến khi hết chỉ định chống đông"
+   ],
+   "a": 0,
+   "e": "Quan điểm hiện nay ủng hộ tiếp tục liệu pháp chống đông dưới mọi hình thức trong phẫu thuật da liễu, kiểm tra INR ở bệnh nhân dùng warfarin và áp dụng cầm máu tỉ mỉ, giảm bóc tách, băng ép.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Quan điểm hiện nay ủng hộ việc tiếp tục liệu pháp chống đông dưới mọi hình thức đối với bệnh nhân trải qua các thủ thuật ngoại khoa da liễu... bao gồm cầm máu tỉ mỉ, giảm thiểu bóc tách mô, sử dụng băng ép... đảm bảo bệnh nhân dùng warfarin không có tỷ số chuẩn hóa quốc tế (INR) kéo dài quá mức và việc kiểm tra chỉ số này trước phẫu thuật là hợp lý"
+  },
+  {
+   "q": "Bệnh nhân nữ 40 tuổi cần tiểu phẫu cắt bỏ u nhú sợi ở bờ bên ngón tay trỏ bằng gây tê phong bế vòng (ring block). Nhận định nào đúng về việc lựa chọn dung dịch thuốc tê trong trường hợp này?",
+   "o": [
+    "Chống chỉ định tuyệt đối epinephrine do nguy cơ hoại tử đầu ngón",
+    "Bắt buộc dùng procaine nhóm ester vì có tác dụng co mạch tự nhiên",
+    "Chỉ được dùng bupivacaine đơn thuần để tránh kéo dài thời gian thiếu máu",
+    "Có thể phối hợp lidocaine với epinephrine vì an toàn cho ngón tay"
+   ],
+   "a": 3,
+   "e": "Y văn và kinh nghiệm hiện tại chứng minh lidocaine phối hợp epinephrine là an toàn cho cả gây tê phong bế vòng lẫn tiêm thấm trực tiếp vào ngón tay, giúp giảm chảy máu và kéo dài thời gian vô cảm.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "sự phối hợp giữa lidocaine và epinephrine là an toàn cho cả gây tê phong bế vòng lẫn tiêm thấm trực tiếp vào ngón ... Do đó, việc sử dụng các thuốc tê tại chỗ có chứa epinephrine không nên bị coi là chống chỉ định khi gây tê ngón tay, ngón chân, dương vật, mũi hoặc tai (như vẫn thường bị truyền bá nhầm lẫn)."
+  },
+  {
+   "q": "Bệnh nhân nam 58 tuổi có mảng sắc tố không đều màu nâu đen ở cẳng chân, đường kính 1,1 cm, trên soi da nghi ngờ u hắc tố ác tính. Phương pháp sinh thiết nào phù hợp nhất?",
+   "o": [
+    "Sinh thiết cắt trọn hình thoi toàn bộ chiều dày da xuống tới lớp mỡ",
+    "Sinh thiết bào sâu ngang bề mặt bằng lưỡi dao số 15 uốn cong",
+    "Sinh thiết cắt một phần (incisional) lấy mẫu ở rìa tổn thương",
+    "Sinh thiết bấm 3 mm tại trung tâm và đốt cầm máu bằng Monsel"
+   ],
+   "a": 0,
+   "e": "Khi nghi ngờ u hắc tố trên lâm sàng, cần đánh giá chính xác độ sâu xâm lấn và các bờ diện cắt trên toàn bộ mẫu mô nên ưu tiên sinh thiết cắt trọn hình thoi toàn bộ chiều dày da xuống tới lớp mỡ; sinh thiết bào hoặc sinh thiết một phần không phù hợp khi có thể cắt trọn.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "toàn bộ chiều dày của da xuống tới lớp mỡ được cắt bỏ ... nếu nghi ngờ u hắc tố trên lâm sàng, sinh thiết cắt trọn toàn bộ chiều dày da được ưu tiên hơn. ... Việc xác định các đặc điểm tiên lượng quan trọng (ví dụ: pha phát triển, độ sâu xâm lấn, chỉ số phân bào, sự hiện diện của xâm lấn mạch máu) chỉ có thể được thực hiện chính xác khi khảo sát bệnh phẩm cắt bỏ toàn bộ."
+  },
+  {
+   "q": "Đặc điểm nào giải thích vì sao kim cắt ngược (reverse cutting needle) được ưa chuộng hơn kim cắt thông thường khi khâu da dày hoặc chịu lực căng?",
+   "o": [
+    "Cạnh sắc nằm ở phía trong đường cong và đáy tam giác hướng ra ngoài",
+    "Đáy tam giác hướng vào trong đường cong nên ít cắt rách mép da",
+    "Thiết diện thân kim tròn thuôn (taper-point) không có cạnh sắc bên",
+    "Độ cong lớn 5/8 vòng tròn với đầu dẹt hình thìa cắt song song mặt da"
+   ],
+   "a": 1,
+   "e": "Kim cắt ngược có đáy tam giác nằm phía trong đường cong và cạnh sắc ở phía ngoài, nhờ đó ít có khả năng cắt rách thoát ra ngoài qua mép da và sợi chỉ ít cứa đứt mô khi chịu lực căng.",
+   "kp": 5,
+   "lvl": "nho",
+   "ev": "đáy tam giác nằm ở phía trong đường cong và đỉnh sắc nhọn nằm ở phía ngoài (Hình 20.9). Kim cắt ngược ít có khả năng 'cắt rách thoát ra ngoài' qua mép da nếu có bất kỳ lực căng nào tác động khi kim được đâm vào da và sợi chỉ cũng ít có khả năng cứa đứt mô hơn nếu có lực căng tác động lên vết mổ đã khâu."
+  },
+  {
+   "q": "Sau cắt bỏ tổn thương ở đỉnh da đầu, hai mép vết thương có thể ép sát bằng ngón tay nhưng khi đặt mũi khâu rời đơn giản thì chỉ liên tục bị đứt hoặc cứa rách qua mép da do lực căng lớn. Kỹ thuật khâu nào hữu ích nhất để kéo khép vết thương ban đầu?",
+   "o": [
+    "Mũi khâu vắt khóa liên tục bằng chỉ tiêu Vicryl 5/0",
+    "Mũi khâu góc bán vùi (tip stitch) ở hai đỉnh vết mổ",
+    "Mũi khâu ròng rọc (xa, gần – gần, xa) giải tỏa lực căng",
+    "Mũi khâu vắt trong da dưới biểu mô bằng chỉ 6/0"
+   ],
+   "a": 2,
+   "e": "Mũi khâu ròng rọc tạo vòng lặp kép với số điểm tiếp xúc và sợi chỉ gấp đôi giúp kéo các mép vết thương chịu lực căng lớn (nhất là ở da đầu) lại gần nhau để đặt các mũi khâu vùi dễ dàng hơn.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Trong những trường hợp này, mũi khâu ròng rọc (pulley suture) là hữu ích nhất và có lẽ thường được sử dụng nhiều nhất trên các vết thương ở da đầu. ... (xa, gần – gần, xa). Điều này tạo ra một mũi khâu mạnh mẽ có số điểm tiếp xúc trên da gấp đôi và số sợi chỉ khâu gấp đôi so với một mũi khâu đơn."
+  },
+  {
+   "q": "Khi lập kế hoạch đóng đường thẳng cho một khuyết hổng ở vùng trán ngay trên lông mày, nếu định hướng đường rạch nằm ngang theo đường căng da nghỉ (RSTL) sẽ làm kéo nâng cung mày gây mất cân xứng rõ rệt. Cách xử trí đúng theo thứ tự ưu tiên thiết kế tạo hình là gì?",
+   "o": [
+    "Vẫn đóng nằm ngang theo RSTL vì che giấu sẹo là ưu tiên cao nhất",
+    "Đóng nằm ngang theo RSTL kết hợp tạo hình chữ S thoai thoải trên trán",
+    "Để hở toàn bộ vết thương sát lông mày tự co rút theo kỳ hai",
+    "Ưu tiên đóng theo chiều dọc dù cắt ngang RSTL để bảo tồn vị trí cung mày"
+   ],
+   "a": 3,
+   "e": "Bảo tồn bờ tự do và vị trí cấu trúc giải phẫu (cung mày) có mức ưu tiên cao hơn giấu sẹo theo RSTL; do đó nên đóng theo chiều dọc dù cắt ngang RSTL để tránh kéo lệch lông mày.",
+   "kp": 7,
+   "lvl": "hieu",
+   "ev": "Ví dụ, nếu việc đóng vết mổ nằm ngang ở trán sẽ gây kéo nâng lông mày mất cân xứng, thì tốt hơn nên thực hiện đóng vết mổ theo chiều dọc dù cắt ngang qua các RSTL nhưng bảo tồn được vị trí cung mày."
+  },
+  {
+   "q": "Trong phẫu thuật ghép da toàn bộ bề dày cho một khuyết hổng vùng mũi, vai trò chính của việc đặt các mũi khâu chần (quilting sutures) kết hợp băng ép nâng đỡ là gì?",
+   "o": [
+    "Tạo các lỗ thoát dịch dạng mắt lưới như máy đục lưới",
+    "Cố định mảnh ghép sát đáy khuyết hổng và ngăn tụ máu, huyết thanh",
+    "Cung cấp nguồn cấp máu trực tiếp kiểu trục từ vị trí cho",
+    "Hạn chế sự co rút thứ phát của mảnh ghép trong những tháng đầu sau mổ"
+   ],
+   "a": 1,
+   "e": "Các mũi khâu chần cố định mảnh ghép da toàn phần vào đáy khuyết hổng nguyên phát và xóa khoang chết, kết hợp băng ép nâng đỡ giúp ngăn tụ máu/dịch huyết thanh và hạn chế lực trượt.",
+   "kp": 8,
+   "lvl": "hieu",
+   "ev": "Các mũi khâu chần cố định mảnh ghép vào đáy của khuyết hổng nguyên phát và đóng khoang chết để ngăn ngừa sự tích tụ máu hoặc dịch huyết thanh (Hình 20.50). Một băng ép nâng đỡ (bolster dressing) thường được buộc chèn lên trên mảnh ghép để ép nó vào đáy vết thương và ngăn ngừa lực trượt."
+  },
+  {
+   "q": "Bệnh nhân nữ 66 tuổi có ung thư biểu mô tế bào đáy thể thâm nhiễm tái phát ở vùng khóe mắt trong. Vì sao phẫu thuật vi thể Mohs (MMS) mang lại tỷ lệ chữa khỏi vượt trội hơn phẫu thuật cắt bỏ truyền thống kèm cắt lát dọc ('bread-loafing')?",
+   "o": [
+    "Lát cắt mô nằm ngang trong MMS cho phép kiểm tra gần 100% diện cắt",
+    "MMS luôn sử dụng bột nhão kẽm clorua cố định mô tại chỗ qua đêm",
+    "Kỹ thuật 'bread-loafing' kiểm tra khoảng 80% diện cắt nên vẫn bỏ sót",
+    "MMS luôn lấy bờ da lành rộng hơn ngay từ thì đầu để bảo đảm sạch u"
+   ],
+   "a": 0,
+   "e": "Phẫu thuật cắt bỏ truyền thống đánh giá theo lát cắt dọc ('bread-loafing') chỉ khảo sát <1% diện cắt thực sự (độ nhạy ≤44%), trong khi lát cắt nằm ngang của MMS khảo sát gần 100% diện cắt phẫu thuật.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Ngược lại, các lát cắt mô định hướng nằm ngang được sử dụng trong MMS được thiết kế để cho phép kiểm tra vi thể về mặt lý thuyết tới gần 100% diện cắt phẫu thuật thực sự."
+  },
+  {
+   "q": "Bệnh nhân nam 70 tuổi sau cắt bỏ khối u lớn ở da đầu được để lành thương kỳ hai, tại đáy khuyết hổng có một vùng lộ màng xương. Biện pháp chăm sóc tại chỗ nào là phù hợp nhất để bảo tồn màng xương?",
+   "o": [
+    "Để vết thương khô thoáng hoàn toàn tạo vảy tiết cứng bảo vệ",
+    "Chấm thỏi bạc nitrat lặp lại mỗi ngày để ức chế mô hạt",
+    "Giữ ẩm bằng mỡ petrolatum jelly kết hợp băng gạc alginate làm ẩm",
+    "Đắp gạc cellulose khô để thấm hút toàn bộ dịch tiết và mô hạt"
+   ],
+   "a": 2,
+   "e": "Phần màng xương và màng sụn bị lộ phải được giữ ẩm liên tục bằng mỡ petrolatum jelly kết hợp băng gạc alginate làm ẩm nhằm khuyến khích mô hạt phát triển và ngăn ngừa khô cứng, hoại tử xương hoặc sụn.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Phần màng xương ... và màng sụn bị lộ ra ngoài phải được giữ ẩm và duy trì khả năng sống bằng cách sử dụng mỡ petrolatum jelly kết hợp với băng gạc alginate làm ẩm."
+  },
+  {
+   "q": "Bệnh nhân nam 76 tuổi mang máy tạo nhịp tim vĩnh viễn cần thực hiện nạo và cầm máu một tổn thương dày sừng tiết bã nhỏ ở ngực. Phương thức nhiệt/điện nào có thể sử dụng mà không làm nhiễu dòng điện vào máy tạo nhịp tim?",
+   "o": [
+    "Máy hyfrecator chế độ đơn cực công suất thấp",
+    "Phẫu thuật điện lưỡng cực (bipolar) hoặc đốt nhiệt điện",
+    "Máy ESU đơn cực công suất cao đặt tấm thu hồi trên ngực",
+    "Đốt tia lửa điện (electrofulguration) bằng điện cực đơn cực"
+   ],
+   "a": 1,
+   "e": "Trong đốt nhiệt điện và phẫu thuật điện lưỡng cực, không có dòng điện đi qua cơ thể bệnh nhân (dòng chỉ đi giữa hai nhánh kẹp cách điện ở chế độ lưỡng cực), nên an toàn cho người có thiết bị tim mạch cấy ghép.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "nên phương pháp này an toàn ở những bệnh nhân có cấy ghép thiết bị tim mạch hoặc các thiết bị điện khác. ... Chỉ phần mô được kẹp giữa hai nhánh mới bị tác động và không có điện tích nào đi vào cơ thể bệnh nhân. Do đó, phẫu thuật điện lưỡng cực có thể được sử dụng mà không cần lo ngại về các thiết bị điện cấy ghép."
+  },
+  {
+   "q": "Trong phẫu thuật lạnh bằng nitơ lỏng, sự phối hợp tốc độ đông – rã và số chu kỳ nào tạo ra mức độ hủy mô lớn nhất?",
+   "o": [
+    "Đông lạnh chậm, rã đông nhanh và chỉ thực hiện một chu kỳ duy nhất",
+    "Đông lạnh chậm, rã đông chậm và lặp lại chu kỳ đông lạnh – rã đông",
+    "Đông lạnh nhanh, rã đông nhanh và lặp lại chu kỳ đông lạnh – rã đông",
+    "Đông lạnh nhanh, rã đông chậm và lặp lại chu kỳ đông lạnh – rã đông"
+   ],
+   "a": 3,
+   "e": "Tổn thương tế bào tối đa đạt được khi đông lạnh nhanh và rã đông chậm; việc lặp lại chu kỳ đông lạnh – rã đông làm tăng dẫn nhiệt và suy giảm tuần hoàn nên độ lạnh xâm nhập sâu và mạnh hơn.",
+   "kp": 12,
+   "lvl": "hieu",
+   "ev": "Tổn thương tối đa được tạo ra khi đông lạnh nhanh và rã đông chậm. Việc lặp lại chu kỳ đông lạnh – rã đông tạo ra tổn thương mô lớn hơn nhiều so với một lần đông lạnh đơn lẻ"
+  },
+  {
+   "q": "Khi tiêm nội tổn thương hỗn dịch triamcinolone acetonide vào sẹo lồi hoặc tổn thương quanh vùng trán, biện pháp kỹ thuật nào cần thực hiện tại thời điểm tiêm để phòng ngừa biến chứng tắc động mạch võng mạc gây mù?",
+   "o": [
+    "Dùng kim cỡ nhỏ 30 gauge tiêm sâu vào lớp mỡ dưới da vùng trán",
+    "Pha loãng thuốc với dung dịch epinephrine 1 : 80 000",
+    "Ấn giữ đối kháng xung quanh vị trí tiêm trong lúc tiêm thuốc",
+    "Tiêm nông ngay dưới lớp thượng bì để thuốc không xuống sâu"
+   ],
+   "a": 2,
+   "e": "Triamcinolone acetonide dạng hạt nếu vô tình tiêm vào động mạch vùng trán có thể gây dòng chảy ngược vào động mạch võng mạc dẫn đến mù lòa; cần ấn giữ đối kháng quanh vị trí tiêm để tránh tai biến này.",
+   "kp": 13,
+   "lvl": "nho",
+   "ev": "Việc tránh tiêm vào lòng mạch đặc biệt quan trọng khi tiêm các tổn thương quanh vùng trán – nơi việc vô tình tiêm vào động mạch và dòng chảy ngược chiều của một khối hạt thuốc có thể dẫn đến tắc động mạch võng mạc và mù lòa. Tại vị trí này, cần ấn giữ đối kháng xung quanh vị trí tiêm tại thời điểm tiêm để tránh biến chứng thảm khốc này."
+  },
+  {
+   "q": "Bệnh nhân nam 32 tuổi có một nang thượng bì ở lưng đột ngột sưng to, nóng, đỏ, rất đau và có mủ bùng nhùng. Hướng xử trí ban đầu thích hợp nhất là gì?",
+   "o": [
+    "Rạch dẫn lưu, điều trị kháng sinh phù hợp rồi cắt bỏ nang sau khi ổn định viêm",
+    "Phẫu thuật bóc tách lấy trọn bao nang ngay lập tức dưới gây tê tại chỗ",
+    "Phá nhỏ chất bã đậu qua lỗ sinh thiết bấm 4 mm và khâu kín ngay lập tức",
+    "Tiêm triamcinolone acetonide nội tổn thương ngay và không cần rạch dẫn lưu"
+   ],
+   "a": 0,
+   "e": "Mô quanh nang thượng bì bị nhiễm trùng rất mủn và dễ rách làm vỡ thành nang; do đó cần dẫn lưu và dùng kháng sinh phù hợp trước, chờ tình trạng viêm ổn định mới cắt bỏ toàn bộ nang.",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "Mô viêm xung quanh một nang thượng bì bị nhiễm trùng rất mủn và dễ rách, khiến việc cắt bỏ mà không làm vỡ thành nang trở nên khó khăn. Do đó, một nang bị nhiễm trùng nên được dẫn lưu và điều trị cho bệnh nhân bằng một loại kháng sinh thích hợp. Khi tình trạng viêm đã ổn định, có thể tiến hành cắt bỏ nang."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c020_04",
+   "img": "c020_04",
+   "kind": "lamsang",
+   "q": "Hình lâm sàng minh họa biến chứng cắt đứt nhánh thái dương của dây thần kinh mặt (CN VII) sau phẫu thuật da vùng mặt. Dấu hiệu vận động đặc trưng khi thăm khám bệnh nhân là gì?",
+   "o": [
+    "Không thể hạ môi dưới cùng bên và chảy nước dãi khi cười",
+    "Không thể nhăn trán hoặc nâng cung mày ở bên bị tổn thương",
+    "Sệ vai cùng bên và yếu động tác dạng tay quá mặt phẳng ngang",
+    "Mất nếp mũi – má và yếu cơ mút khi phồng má cùng bên"
+   ],
+   "a": 1,
+   "e": "Nhánh thái dương dây thần kinh mặt chi phối cơ trán, cơ cau mày và phần trên cơ vòng mi; cắt đứt nhánh này gây liệt cơ trán cùng bên khiến bệnh nhân không thể nhăn trán hoặc nâng cung mày cùng bên.",
+   "cap": "Hình 20.4: Tổn thương thần kinh: cắt đứt nhánh thái dương của dây thần kinh mặt dẫn đến liệt cơ trán cùng bên.",
+   "ev": "Việc cắt đứt dây thần kinh làm cho bệnh nhân không thể nhăn trán cùng bên hoặc nâng cung mày cùng bên (Hình 20.4)."
+  },
+  {
+   "id": "c020_22",
+   "img": "c020_22",
+   "kind": "lamsang",
+   "q": "Ở bệnh nhân trong hình, một vạt chuyển vị thiết kế chưa phù hợp đã làm xóa mất rãnh cánh mũi – má và tù tam giác đỉnh môi trên. Nguyên lý thiết kế tạo hình phục hồi nào đã bị vi phạm trực tiếp?",
+   "o": [
+    "Tương đồng màu sắc và kết cấu bề mặt giữa vùng cho và vùng nhận",
+    "Bù trừ co rút bằng cách thiết kế vạt nhỏ hơn kích thước khuyết hổng",
+    "Tôn trọng đường ranh giới tiểu đơn vị thẩm mỹ và đường nét hình khối",
+    "Tránh tạo nón đứng bằng cách cắt bỏ góc đỉnh vạt lớn hơn 45°"
+   ],
+   "a": 2,
+   "e": "Việc thiết kế vạt bắc cầu đi cắt ngang và xóa mất rãnh cánh mũi – má vi phạm nguyên lý bảo tồn đường nét hình khối (contour) và không để sẹo hoặc vạt cắt ngang ranh giới các tiểu đơn vị thẩm mỹ.",
+   "cap": "Hình 20.22: Bắc cầu qua các đơn vị thẩm mỹ. Một vạt chuyển vị (transposition flap) được thiết kế và thực hiện kém đã làm xóa mất rãnh cánh mũi – má vốn rất quan trọng về mặt thẩm mỹ và đồng thời làm tù tam giác đỉnh của phần môi da hàm trên.",
+   "ev": "Các vết sẹo sẽ ít bị chú ý hơn khi chúng rơi vào các đường ranh giới tiểu đơn vị thẩm mỹ. Việc đi cắt ngang qua các ranh giới như vậy có thể dẫn đến kết quả thẩm mỹ dưới mức tối ưu (Hình 20.22)."
+  },
+  {
+   "id": "c020_46",
+   "img": "c020_46",
+   "kind": "lamsang",
+   "q": "Hình ảnh cho thấy biến chứng hoại tử chóp vạt chuyển vị hình thoi lớn ở bệnh nhân hút thuốc lá nhiều. Biện pháp phòng ngừa tiền phẫu và hướng xử trí phù hợp đối với vùng hoại tử này là gì?",
+   "o": [
+    "Ngừng hút thuốc 2 ngày trước và 7 ngày sau mổ; để vùng hoại tử lành kỳ hai",
+    "Ngừng hút thuốc ngay sáng ngày mổ; cắt lọc khẩn cấp toàn bộ vạt da",
+    "Bóc tách mỏng hết mỡ dưới da vạt; khâu ép chặt mép chóp vạt hoại tử",
+    "Tiêm epinephrine quanh cuống vạt; ghép da dày toàn phần ngay ngày thứ 2"
+   ],
+   "a": 0,
+   "e": "Để giảm nguy cơ hoại tử vạt, cần giảm sức căng mép dẫn đường, bảo đảm cấp máu cuống vạt và ngừng hút thuốc lá 2 ngày trước và 7 ngày sau phẫu thuật; phần chóp vạt hoại tử được để tự lành theo cơ chế liền thương kỳ hai.",
+   "cap": "Hình 20.46: Biến chứng của vạt: hoại tử (Flap complications: necrosis). Một vạt chuyển vị hình thoi cải tiến kích thước lớn ở mặt trước đùi trái của một bệnh nhân hút thuốc lá nhiều đã trải qua một mức độ hoại tử chóp vạt nhất định. Vùng này sau đó sẽ tự lành theo cơ chế liền thương kỳ hai (secondary intention).",
+   "ev": "Ngừng hút thuốc lá 2 ngày trước và 7 ngày sau phẫu thuật cũng có thể làm giảm nguy cơ hoại tử vạt [3]. ... Vùng này sau đó sẽ tự lành theo cơ chế liền thương kỳ hai (secondary intention)."
+  },
+  {
+   "id": "c020_57",
+   "img": "c020_57",
+   "kind": "lamsang",
+   "q": "Hình ảnh ghi nhận các dấu vết hằn 'đường ray' ('railroad' track marks) dọc theo vết sẹo. Nguyên nhân chính gây ra dạng sẹo này và cách phòng tránh là gì?",
+   "o": [
+    "Do bóc tách ngầm quá nông ở vùng da đầu; phòng bằng khâu ròng rọc lưu chỉ 21 ngày",
+    "Do không cắt chỉ vùi tự tiêu PDS dưới trung bì; phòng bằng chỉ bện Vicryl bề mặt",
+    "Do cắt bỏ hình thoi với góc đỉnh > 45°; phòng bằng băng ép nâng đỡ trong 48 giờ",
+    "Do chỉ khâu bề mặt chịu lực căng và lưu quá lâu; phòng bằng khâu vùi và cắt chỉ sớm"
+   ],
+   "a": 3,
+   "e": "Dấu vết 'đường ray' xảy ra khi chỉ khâu da bề mặt bị để lại dưới lực căng quá mức và quá lâu; phòng ngừa bằng kỹ thuật khâu vùi giảm căng, dùng chỉ ít phản ứng và cắt chỉ bề mặt sớm đúng thời điểm.",
+   "cap": "Hình 20.57: Dấu vết hằn 'đường ray' ('railroad' track marks) xuất hiện do chỉ khâu da bị để lại dưới lực căng và quá lâu.",
+   "ev": "Hình 20.57: Dấu vết hằn 'đường ray' ('railroad' track marks) xuất hiện do chỉ khâu da bị để lại dưới lực căng và quá lâu. ... Kỹ thuật khâu tốtSử dụng vật liệu khâu 'không phản ứng'Cắt chỉ sớm"
+  },
+  {
+   "id": "c020_52",
+   "img": "c020_52",
+   "kind": "sodo",
+   "q": "Sơ đồ mô tả các giai đoạn cốt lõi của phẫu thuật vi đồ Mohs (MMS). Bước xử lý mô nào trong quy trình này đóng vai trò quyết định giúp phát hiện chính xác mô u còn sót lại trên toàn bộ diện cắt?",
+   "o": [
+    "Bôi bột nhão kẽm clorua cố định mô tại chỗ trước khi đóng kín khuyết hổng ngay",
+    "Mã hóa màu các bờ mép, lập bản đồ và lật ngược cắt lát mô theo mặt phẳng nằm ngang",
+    "Cắt bệnh phẩm thành các lát dọc song song kiểu bánh mì cách nhau 2–3 mm",
+    "Mở rộng thêm bờ da lành cố định 2 cm ở mọi hướng ngay từ giai đoạn đầu tiên"
+   ],
+   "a": 1,
+   "e": "Nền tảng của MMS là cắt lớp mô với mép vát 45°, chia mảnh và nhuộm mã hóa màu các bờ mép, lập bản đồ rồi lật ngược để cắt lát theo mặt phẳng nằm ngang, cho phép khảo sát toàn bộ bờ ngoại vi và đáy dưới kính hiển vi.",
+   "cap": "Hình 20.52: Các giai đoạn của phẫu thuật vi đồ Mohs (The stages of Mohs micrographic surgery).",
+   "ev": "Chia bệnh phẩm, nhuộm màu các bờ mép. Lập bản đồ các lát cắt. Lật ngược và cắt các lát mô nằm ngang. Đọc tiêu bản dưới kính hiển vi."
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "ch": 1,
+ "section": 1,
+ "title_vi": "Lịch sử Da liễu",
+ "title_en": "History of Dermatology",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Trình bày các ghi chép da liễu cổ đại từ Lưỡng Hà, Ai Cập, Hy Lạp và Ấn Độ",
+  "Phân tích sự chuyển dịch sang y học duy lý qua Con đường Tơ lụa, Trung Hoa, Ấn Độ và Hippocrates",
+  "Nêu đóng góp của y học Hồi giáo, Phục hưng và Khai sáng châu Âu trong phân loại bệnh da",
+  "So sánh các trường phái da liễu khoa học thế kỷ 19 tại Anh, Pháp, các nước nói tiếng Đức và Hoa Kỳ",
+  "Tổng hợp các bước ngoặt thế kỷ 20–21: thuốc kháng sinh, miễn dịch, phẫu thuật da, ánh sáng trị liệu và da liễu từ xa"
+ ],
+ "read": [
+  {
+   "t": "Mở đầu và các trước tác da liễu cổ đại (Lưỡng Hà, Ai Cập, Hy Lạp, Ấn Độ)"
+  },
+  {
+   "t": "Sự phát triển của y học duy lý qua Con đường Tơ lụa (Trung Quốc, Ấn Độ, Kinh Thánh, Hippocrates)"
+  },
+  {
+   "t": "Đế chế La Mã (Galen, Paul xứ Aegina) và y học Hồi giáo thời kỳ đầu (Al-Tabari, Al-Razi)"
+  },
+  {
+   "t": "Nước Ý thời Phục hưng (Mercurialis) và Thời kỳ Khai sáng châu Âu (Turner, Plenck, Ramazzini)"
+  },
+  {
+   "t": "Da liễu học khoa học thế kỷ 19 tại Anh và Pháp (Willan, Bateman, Alibert, Bệnh viện St Louis)"
+  },
+  {
+   "t": "Trường phái nói tiếng Đức và Nước Anh cuối thế kỷ 19 (Hebra, Köbner, Neisser, Wilson, Hutchinson)"
+  },
+  {
+   "t": "Hoa Kỳ thế kỷ 19 (Bulkley, Worcester, White, Duhring) và chuyên khoa toàn cầu thế kỷ 20"
+  },
+  {
+   "t": "Các chuyên khoa sâu hiện đại, vượt qua định kiến và da liễu từ xa (Teledermatology)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Bằng chứng da liễu học cổ sinh từ các xác ướp cổ đại?",
+   "a": "Xác ướp Ai Cập cổ đại cho thấy dấu hiệu bệnh đậu mùa, chấy rận (trứng chấy) và hội chứng bớt tế bào đáy. Xác ướp người Inca tiền Columbus 2400 năm tuổi có tổn thương nghi ngờ u hắc tố di căn; lao, phong và giang mai để lại tổn thương trên xương."
+  },
+  {
+   "q": "Các trước tác da liễu cổ đại tiêu biểu ở Lưỡng Hà và Ai Cập?",
+   "a": "Dược điển Sumer (thiên niên kỷ 3 TCN) trên phiến đất sét. Giấy cói Edwin Smith (~1600 TCN) bàn về băng bó vết thương bằng thịt tươi, mật ong, mỡ, sợi bông. Giấy cói Ebers (1550 TCN) ghi 18 bệnh ngoài da và cách kéo giun Guinea bằng que. Cẩm nang Esagil-kin-apli (~1000 TCN, Babylon) mô tả tiên lượng nhọt mặt trắng/đen và tinh hoàn đen (nghi hoại thư Fournier)."
+  },
+  {
+   "q": "Đặc điểm y học duy lý thời kỳ đầu ở Trung Quốc, Nam Ấn Độ và Kinh Thánh?",
+   "a": "Thông qua Con đường Tơ lụa (~400 TCN), tư tưởng y học duy lý lan tỏa. Trung Quốc dùng âm/dương, khí, kinh lạc; Hoàng Đế Nội Kinh mô tả mày đay ('phong ẩn chẩn') và chàm. Kinh Girimananda (tiếng Pali, ~400 TCN) đề cập băng bịt cho chàm bàn chân, da liễu tâm thần, phong, nấm da, ghẻ. Sách Lêvi (~450 TCN) mô tả chẩn đoán 'bệnh phong' (gồm nhiều nhiễm trùng da mạn tính), cách ly và đốt quần áo."
+  },
+  {
+   "q": "Đóng góp của Hippocrates, Galen và Paul xứ Aegina?",
+   "a": "Hippocrates (~400 TCN, đảo Cos) chuyển sang y học duy lý, dùng ăn uống, tập luyện, theo dõi; khuyên loét cẳng chân tránh đứng, ngồi hoặc đi lại mà cần yên tĩnh nghỉ ngơi. Galen (120 SCN) gắn bệnh với bốn thể dịch (mật vàng, mật đen, đờm dãi, máu) dẫn đến lạm dụng trích rạch tháo máu hơn 1500 năm. Paul xứ Aegina (~700 SCN) viết bách khoa 7 cuốn, trong đó cuốn IV về bệnh da."
+  },
+  {
+   "q": "Vai trò của y học Hồi giáo thời kỳ đầu và thời Phục hưng Ý?",
+   "a": "Bayt al Hikma (Baghdad, 832) dịch hàng trăm văn bản Hy Lạp, Latin, Phạn sang tiếng Ả Rập. Al-Tabari viết 'Thiên đường Trí tuệ' (~850 SCN). Al-Razi (Rhazes, 865–925) lần đầu phân biệt ban sởi (xuất hiện đồng loạt) và ban đậu mùa (từng nốt nối tiếp nhau). Thời Phục hưng Ý, Geronimo Mercuriale viết De Morbis Cutaneis (1572), sách giáo khoa da liễu đầu tiên ở phương Tây sau 800 năm."
+  },
+  {
+   "q": "Các cột mốc phân loại và sách giáo khoa da liễu thế kỷ 18 (Thời kỳ Khai sáng)?",
+   "a": "Bernadino Ramazzini (1700, Ý) viết sách bệnh nghề nghiệp (giãn tĩnh mạch ở linh mục, giang mai ở nữ hộ sinh/vú nuôi). Daniel Turner (1712) viết sách giáo khoa da liễu bằng tiếng Anh đầu tiên và nhận bằng y khoa đầu tiên cấp tại Bắc Mỹ (Yale). Joseph Jacob Plenck (1776) thực hiện nỗ lực nghiêm túc đầu tiên phân loại bệnh da thành 14 nhóm."
+  },
+  {
+   "q": "Bước ngoặt của trường phái Anh (Willan, Bateman) và Pháp (Bệnh viện St Louis)?",
+   "a": "Robert Willan (1798) chuẩn hóa định nghĩa thuật ngữ mô tả bệnh da và tạo tập atlas đầu tiên; Thomas Bateman (1813, 1817) hoàn thiện sách giáo khoa và atlas. Năm 1801, Bệnh viện St Louis (Paris) thành bệnh viện da liễu đầu tiên dưới thời Jean-Louis Alibert (tác giả 'cây bệnh da' - arbre des dermatoses); học trò Laurent Biett đưa trường phái Willan về Pháp (1816)."
+  },
+  {
+   "q": "Đóng góp của trường phái nói tiếng Đức nửa sau thế kỷ 19?",
+   "a": "Ferdinand von Hebra (Vienna, Allgemeines Krankenhaus) đưa giải phẫu bệnh vào phân loại bệnh da, xác định nấm da và định nghĩa chàm. Tại Breslau, Heinrich Köbner (lập Hội Da liễu Berlin 1872) và Albert Neisser phát triển trung tâm da liễu Đức–Ba Lan; Neisser phát hiện song cầu lậu năm 25 tuổi, nhuộm trực khuẩn phong cùng Hansen và hợp tác với Wassermann về giang mai."
+  },
+  {
+   "q": "Sự phát triển da liễu ở Anh cuối thế kỷ 19 và Hoa Kỳ thế kỷ 19?",
+   "a": "Tại Anh: Sir Erasmus Wilson lập tạp chí da liễu tiếng Anh đầu tiên (1867), đồng sáng lập BV St John cùng William Tilbury Fox (định nghĩa chốc); Sir Jonathan Hutchinson mô tả các dấu hiệu giang mai và nhiều bệnh da. Tại Mỹ: Henry D. Bulkley lập Hội Da liễu New York (1869, hội đầu tiên thế giới); Noah Worcester viết sách giáo khoa da liễu đầu tiên của Mỹ (1845); James White làm giáo sư tại Harvard (1871); Louis Duhring (Pennsylvania, 1875) nghiên cứu viêm da dạng herpes."
+  },
+  {
+   "q": "Các bước ngoặt điều trị nhiễm trùng da trong thế kỷ 20?",
+   "a": "Giang mai: Paul Ehrlich, Sarachiro Sata và Paul Uhlenhuth tạo arsphenamine (1910); Alexander Fleming phát hiện penicillin (1928) được Florey, Heatley, Chain sản xuất thương mại thập niên 1940. Phong: Hansen và Neisser mô tả vi khuẩn (1873–1880), promin (1941), dapsone (R. G. Cochrane, 1950), đa hóa trị liệu từ nghiên cứu Malta (thập niên 1970, WHO áp dụng 1981)."
+  },
+  {
+   "q": "Tiến bộ trong điều trị bệnh viêm và hình thành da liễu nội khoa?",
+   "a": "Corticosteroid tạo cách mạng giữa thế kỷ 20; cuối thế kỷ có azathioprine, methotrexate, ciclosporin chuyển điều trị từ nhập viện dài ngày sang ngoại trú với yêu cầu theo dõi độc tính chặt chẽ. Đầu thế kỷ 21, chuyên khoa sâu da liễu nội khoa ra đời với phòng khám đa chuyên khoa (lupus, vảy nến, viêm mạch) cùng thuốc sinh học và phân tử nhỏ nhắm trúng đích."
+  },
+  {
+   "q": "Phẫu thuật da liễu, da liễu thẩm mỹ và thử nghiệm áp da phát triển ra sao?",
+   "a": "Ung thư da tăng ở người da trắng cuối thế kỷ 20 thúc đẩy phẫu thuật vi đồ Mohs, vạt da, ghép da và đội ngũ đa chuyên khoa; song hành là da liễu thẩm mỹ (laser, botulinum toxin, filler). Thử nghiệm áp da (patch test) do Jadassohn phát triển (Breslau, 1895) và được Nhóm Nghiên cứu Viêm da Tiếp xúc Quốc tế (Niels Hjorth lập 1967) chuẩn hóa toàn cầu."
+  },
+  {
+   "q": "Liệu pháp ánh sáng và các chuyên khoa sâu mới cuối thế kỷ 20–21?",
+   "a": "Niels Finsen (1894–1897) đặt nền móng khoa học tia UV trị lao; PUVA ra đời năm 1974 (nhưng gây ung thư da khi điều trị duy trì), NB-UVB từ 1990, ECP cho u lympho tế bào T ở da (1987) và PDT thập niên 1990. Các chuyên khoa sâu như da liễu sinh dục, da liễu tâm thần và da liễu nhi khoa phân tử phát triển mạnh."
+  },
+  {
+   "q": "Vấn đề định kiến lịch sử, hình ảnh minh họa và da liễu từ xa?",
+   "a": "Người bệnh da từng bị kỳ thị (nhầm phong với vảy nến), tài liệu lịch sử chủ yếu trên da trắng và nam giới (Marie Curie đoạt 2 giải Nobel 1903, 1912 nhưng năm 1903 quy định buộc nam giới đọc bài thay bà). Mô hình sáp (moulage) và nhiếp ảnh phục vụ giảng dạy; năm 2020, Covid-19 thúc đẩy da liễu từ xa qua email, điện thoại và video tiến xa trong 1 năm hơn 25 năm trước đó."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một nhóm khảo cổ sinh học kiểm tra hai nhóm xác ướp: xác ướp Ai Cập cổ đại và xác ướp người Inca tiền Columbus 2400 năm tuổi. Theo dữ liệu da liễu học cổ sinh trong chương 1, phát hiện nào từng được ghi nhận ở hai nhóm xác ướp này?",
+   "o": [
+    "Hội chứng bớt tế bào đáy ở Ai Cập và nghi ngờ u hắc tố di căn ở Inca",
+    "Bệnh phong trên xương ở Ai Cập và vảy nến thể mủ ở người Inca",
+    "Hoại thư Fournier ở Ai Cập và bệnh giun Guinea ở xác ướp Inca",
+    "Chốc lây ở Ai Cập và viêm da dạng herpes ở xác ướp Inca"
+   ],
+   "a": 0,
+   "e": "Các nhà da liễu học cổ sinh xác định các biến đổi phù hợp đậu mùa, chấy rận và hội chứng bớt tế bào đáy ở xác ướp Ai Cập cổ đại, còn u hắc tố di căn nghi ngờ được tìm thấy ở xác ướp Inca tiền Columbus 2400 năm tuổi.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Các nhà da liễu học cổ sinh (palaeodermatologist) đã xác định các biến đổi phù hợp với bệnh đậu mùa, chấy rận và hội chứng bớt tế bào đáy (basal cell naevus syndrome) ở các xác ướp Ai Cập cổ đại [1,2] (Hình 1.1). U hắc tố di căn (metastatic melanoma) nghi ngờ đã được tìm thấy ở các xác ướp người Inca tiền Columbus 2400 năm tuổi"
+  },
+  {
+   "q": "Trong một bài giảng về lịch sử điều trị ký sinh trùng da, giảng viên mô tả kỹ thuật quấn đầu con giun mới nhú quanh một que cây rồi từ từ kéo ra ngoài. Phương pháp điều trị hiệu quả này bắt nguồn từ văn bản cổ nào và nhắm vào tác nhân nào?",
+   "o": [
+    "Giấy cói Edwin Smith (~1600 TCN) để xử trí vết bỏng sâu",
+    "Giấy cói Ebers (1550 TCN) để điều trị giun Guinea",
+    "Phiến đất sét Babylon (~1000 TCN) để chữa nhọt mặt đen",
+    "Dược điển Sumer (thiên niên kỷ 3 TCN) để loại bỏ trứng chấy"
+   ],
+   "a": 1,
+   "e": "Giấy cói Ebers (1550 TCN) mô tả phương pháp điều trị hiệu quả cho giun Guinea bằng cách quấn đầu giun mới nhú quanh que cây và từ từ kéo ra ngoài.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Giấy cói Ebers cũng mô tả một phương pháp điều trị hiệu quả cho giun Guinea (Guinea worm): quấn đầu giun mới nhú quanh một que cây và từ từ kéo nó ra ngoài."
+  },
+  {
+   "q": "Một bác sĩ tìm hiểu nguồn gốc lịch sử của liệu pháp băng bịt trong điều trị chàm bàn chân kèm chú trọng điều dưỡng da liễu và yếu tố tâm thần. Mô tả sớm về các nội dung này xuất hiện trong kinh văn nào?",
+   "o": [
+    "Hoàng Đế Nội Kinh của y học Trung Quốc cổ đại",
+    "Sách Lêvi trong Kinh Thánh viết khoảng năm 450 TCN",
+    "Kinh Girimananda bằng tiếng Pali khoảng năm 400 TCN",
+    "Cẩm nang chẩn đoán Lưỡng Hà của Esagil-kin-apli"
+   ],
+   "a": 2,
+   "e": "Kinh Girimananda (tiếng Pali, ~400 TCN) mô tả điều dưỡng da liễu, da liễu tâm thần và liệu pháp băng bịt cho chàm bàn chân.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Kinh Girimananda đã mô tả điều dưỡng da liễu, da liễu tâm thần (psychodermatology), liệu pháp băng bịt cho chàm bàn chân"
+  },
+  {
+   "q": "Một bệnh nhân nam lớn tuổi bị loét cẳng chân mạn tính hỏi nên sinh hoạt tư thế nào trong ngày để vết loét thuận lợi hồi phục. Theo lời khuyên kinh điển của Hippocrates được tác giả khẳng định vẫn còn nguyên giá trị đến nay, xử trí nào là phù hợp nhất?",
+   "o": [
+    "Đứng nhiều giờ trong ngày để giữ tư thế thẳng cho cẳng chân",
+    "Ngồi làm việc liên tục hoặc đi lại nhẹ để tránh nằm một chỗ",
+    "Trích rạch tháo máu định kỳ để tái lập cân bằng bốn thể dịch",
+    "Tránh đứng, ngồi hoặc đi lại; ưu tiên sự yên tĩnh và nghỉ ngơi"
+   ],
+   "a": 3,
+   "e": "Hippocrates khuyên đối với loét cẳng chân thì đứng không thích hợp, cũng không nên ngồi hoặc đi lại, mà sự yên tĩnh và nghỉ ngơi đặc biệt thích hợp.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Trong trường hợp bị loét, đứng là không thích hợp; đặc biệt hơn nếu vết loét nằm ở cẳng chân; nhưng cũng không nên ngồi hoặc đi lại. Tuy nhiên, sự yên tĩnh và nghỉ ngơi là đặc biệt thích hợp"
+  },
+  {
+   "q": "Khi ôn tập dấu hiệu kinh điển phân biệt các ban phát sốt (febrile exanthemas) do danh y người Ba Tư Al-Razi (Rhazes) mô tả lần đầu trong tác phẩm 'al-Jadari wa’l-hasba', đặc điểm nào giúp phân biệt ban sởi với ban đậu mùa?",
+   "o": [
+    "Ban sởi xuất hiện đồng loạt cùng lúc, ban đậu mùa xuất hiện từng nốt nối tiếp nhau",
+    "Ban đậu mùa xuất hiện đồng loạt toàn thân, ban sởi nổi từng nốt nối tiếp nhau",
+    "Ban sởi chỉ khu trú ở cẳng chân, ban đậu mùa chỉ gặp ở vùng mặt và đầu",
+    "Ban sởi không kèm sốt, còn ban đậu mùa luôn khởi phát sau cơn co giật"
+   ],
+   "a": 0,
+   "e": "Al-Razi là người đầu tiên phân biệt ban phát sốt với nhận xét: ban sởi thường xuất hiện đồng loạt cùng một lúc, còn ban đậu mùa xuất hiện từng nốt nối tiếp nhau.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Ban sởi thường xuất hiện đồng loạt cùng một lúc, nhưng ban đậu mùa xuất hiện từng nốt nối tiếp nhau"
+  },
+  {
+   "q": "Trong Thời kỳ Khai sáng châu Âu thế kỷ 18, đóng góp mang tính cột mốc của Joseph Jacob Plenck (1776) là gì?",
+   "o": [
+    "Viết cuốn sách giáo khoa da liễu bằng tiếng Anh đầu tiên dạng ca bệnh",
+    "Thực hiện nỗ lực nghiêm túc đầu tiên phân loại các bệnh da thành 14 nhóm",
+    "Xuất bản chuyên khảo đầu tiên phân loại các bệnh da nghề nghiệp ở Ý",
+    "Xây dựng cây bệnh da nghệ thuật tại Bệnh viện St Louis ở Paris"
+   ],
+   "a": 1,
+   "e": "Năm 1776, Joseph Jacob Plenck viết bảng phân loại chia bệnh da thành 14 nhóm, được xem là nỗ lực nghiêm túc đầu tiên nhằm phân loại các bệnh về da.",
+   "kp": 5,
+   "lvl": "hieu",
+   "ev": "Joseph Jacob Plenck, một giáo sư sinh ra tại Vienna giảng dạy ở Buda, đã viết một bảng phân loại bệnh da vào năm 1776 chia các bệnh da thành 14 nhóm [3]. Đây là một cột mốc quan trọng của ngành da liễu, là nỗ lực nghiêm túc đầu tiên nhằm phân loại các bệnh về da."
+  },
+  {
+   "q": "Vì sao việc Robert Willan định nghĩa chính xác các thuật ngữ và minh họa rõ ràng từ năm 1798 lại tạo nên bước chuyển mang tính khoa học cho chuyên ngành da liễu?",
+   "o": [
+    "Vì trước thời Willan, thuật ngữ dùng lỏng lẻo, thiếu chuẩn hóa và thiếu hình ảnh hữu ích",
+    "Vì trước thời Willan, chưa có bất kỳ văn bản y học nào đề cập đến bệnh ngoài da",
+    "Vì Willan lần đầu chứng minh nguyên nhân gây bệnh phong do trực khuẩn",
+    "Vì Willan đã đưa phẫu thuật vi đồ Mohs vào điều trị ung thư tế bào đáy"
+   ],
+   "a": 0,
+   "e": "Trước thời Robert Willan, hai bác sĩ có thể dùng cùng một thuật ngữ cho các biểu hiện lâm sàng khác nhau do thiếu hình ảnh hữu ích và thiếu cách chuẩn hóa thuật ngữ.",
+   "kp": 6,
+   "lvl": "hieu",
+   "ev": "Trước thời Robert Willan, các thuật ngữ được sử dụng rất lỏng lẻo để mô tả các bệnh da. Hai bác sĩ có thể dùng cùng một thuật ngữ mô tả để chỉ các biểu hiện lâm sàng khác nhau. Những nỗ lực mô tả các đặc điểm bệnh trong các bảng phân loại đều mơ hồ. Các sách giáo khoa không có hình ảnh hữu ích, do đó không có cách nào chuẩn hóa thuật ngữ."
+  },
+  {
+   "q": "Một học viên nghiên cứu trung tâm da liễu Vienna và Breslau nửa sau thế kỷ 19 ghi nhận hai dấu mốc: người đưa giải phẫu bệnh vào phân loại bệnh da (định nghĩa chàm, nấm da) và người phát hiện song cầu lậu năm 25 tuổi. Cặp nhân vật nào tương ứng với hai dấu mốc này?",
+   "o": [
+    "Jean-Louis Alibert và Laurent Biett tại Pháp",
+    "Robert Willan và Thomas Bateman tại Anh",
+    "Ferdinand von Hebra và Albert Neisser",
+    "Daniel Turner và Bernadino Ramazzini"
+   ],
+   "a": 2,
+   "e": "Ferdinand von Hebra đưa giải phẫu bệnh vào phân loại bệnh da ở Vienna, còn Albert Neisser ở Breslau phát hiện song cầu lậu năm 25 tuổi.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Ferdinand von Hebra (Hình 1.10) đã xuất hiện để đưa môn khoa học mới là giải phẫu bệnh vào ngành da liễu... Neisser đã vận dụng kiến thức của mình về mô bệnh học, vi sinh vật học, miễn dịch học, tia X và tia cực tím, và đến năm 25 tuổi (25) đã phát hiện ra song cầu lậu (gonococcus)"
+  },
+  {
+   "q": "Hội chuyên khoa nào được thành lập năm 1869 với Henry D. Bulkley là Chủ tịch đầu tiên và được ghi nhận là hội da liễu đầu tiên trên thế giới?",
+   "o": [
+    "Hội Da liễu Berlin",
+    "Hội Y học Massachusetts",
+    "Hội Da liễu Hoàng gia Anh",
+    "Hội Da liễu New York"
+   ],
+   "a": 3,
+   "e": "Henry D. Bulkley là Chủ tịch đầu tiên của Hội Da liễu New York vào năm 1869 – hội da liễu đầu tiên trên thế giới.",
+   "kp": 8,
+   "lvl": "nho",
+   "ev": "và là Chủ tịch đầu tiên của Hội Da liễu New York (New York Dermatology Society) vào năm 1869 – hội da liễu đầu tiên trên thế giới."
+  },
+  {
+   "q": "Một giảng viên lâm sàng tóm tắt tiến trình hóa trị liệu bệnh phong trong thế kỷ 20 trước khi Tổ chức Y tế Thế giới (WHO) áp dụng rộng rãi năm 1981. Chuỗi thuốc nào phản ánh đúng trình tự lịch sử trong chương 1?",
+   "o": [
+    "Arsphenamine (1910) -> Penicillin (1928) -> Ciclosporin",
+    "Promin (1941) -> Dapsone (1950) -> Đa hóa trị liệu (thập niên 1970)",
+    "Psoralen UVA (1974) -> UVB dải hẹp (1990) -> Quang động",
+    "Corticosteroid -> Azathioprine -> Methotrexate"
+   ],
+   "a": 1,
+   "e": "Trong điều trị bệnh phong, promin (nhóm sulfone) ra đời năm 1941, dapsone được R. G. Cochrane giới thiệu năm 1950 và phác đồ đa hóa trị liệu từ nghiên cứu tại Malta thập niên 1970 được WHO áp dụng năm 1981.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Promin, một loại thuốc thuộc nhóm sulfone, được giới thiệu vào năm 1941; sau đó R. G. Cochrane đã giới thiệu dapsone vào năm 1950 sau những nghiên cứu tại Carville, Louisiana, Hoa Kỳ. Nghiên cứu tại Malta đã đem lại phác đồ đa hoá trị liệu vào những năm 1970, sau đó được Tổ chức Y tế Thế giới (WHO) áp dụng vào năm 1981"
+  },
+  {
+   "q": "Một bệnh nhân mắc bệnh da viêm nặng được chuyển từ phác đồ nằm viện dài ngày sang điều trị ngoại trú bằng thuốc điều hòa miễn dịch cuối thế kỷ 20 như azathioprine, methotrexate hoặc ciclosporin. Yêu cầu quản lý nào cần đặt lên hàng đầu theo mô tả trong chương 1?",
+   "o": [
+    "Không cần xét nghiệm theo dõi vì các thuốc này an toàn tuyệt đối",
+    "Phải được theo dõi chặt chẽ do là thuốc toàn thân có tiềm năng gây độc",
+    "Bắt buộc điều trị nội trú kéo dài suốt thời gian dùng thuốc ức chế miễn dịch",
+    "Ngừng mọi thuốc đường uống khi sang ngoại trú và chỉ bôi hắc ín than đá"
+   ],
+   "a": 1,
+   "e": "Các thuốc toàn thân như azathioprine, methotrexate, ciclosporin cho phép điều trị ngoại trú các bệnh viêm nặng nhưng có tiềm năng gây độc nên đòi hỏi phải theo dõi chặt chẽ.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Việc quản lý các rối loạn này đã thay đổi từ việc nhập viện điều trị dài ngày theo từng đợt sang điều trị ngoại trú bằng cách sử dụng các thuốc toàn thân có tiềm năng gây độc đòi hỏi phải được theo dõi chặt chẽ."
+  },
+  {
+   "q": "Một bệnh nhân nghi ngờ chàm tiếp xúc dị ứng nghề nghiệp cần thực hiện thử nghiệm áp da (patch test) theo chuẩn quốc tế. Kỹ thuật này do ai phát triển ban đầu và tổ chức nào được thành lập năm 1967 để chuẩn hóa quy trình toàn cầu?",
+   "o": [
+    "Jadassohn phát triển năm 1895; Nhóm Nghiên cứu Viêm da Tiếp xúc Quốc tế chuẩn hóa",
+    "Niels Finsen phát triển năm 1894; Hội Da liễu New York chuẩn hóa",
+    "Paul Ehrlich phát triển năm 1910; Bệnh viện St Louis Paris chuẩn hóa",
+    "Louis Duhring phát triển năm 1875; Tổ chức Y tế Thế giới chuẩn hóa"
+   ],
+   "a": 0,
+   "e": "Thử nghiệm áp da được Jadassohn phát triển tại Breslau năm 1895, và năm 1967 Niels Hjorth lập Nhóm Nghiên cứu Viêm da Tiếp xúc Quốc tế nhằm chuẩn hóa kỹ thuật trên toàn thế giới.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "thử nghiệm áp da (patch test) đối với chàm tiếp xúc dị ứng đã được Jadassohn phát triển tại Breslau vào năm 1895... Vào năm 1967, Niels Hjorth đã thành lập Nhóm Nghiên cứu Viêm da Tiếp xúc Quốc tế (International Contact Dermatitis Research Group), một nhóm gồm các bác sĩ lâm sàng từ châu Âu và Hoa Kỳ (bao gồm cả Darrell Wilkinson, một trong những chủ biên đầu tiên của cuốn sách này), nhằm chuẩn hoá kỹ thuật thử nghiệm áp da trên toàn thế giới."
+  },
+  {
+   "q": "Vì sao việc sử dụng quang hóa trị liệu PUVA (ra đời năm 1974) dần giảm bớt sau khi các thiết bị UVB dải hẹp (NB-UVB) xuất hiện từ năm 1990?",
+   "o": [
+    "Vì PUVA không có tác dụng trên bệnh da liễu mạn tính",
+    "Vì PUVA chỉ dùng được cho u lympho tế bào T ở da",
+    "Vì những bệnh nhân đầu tiên điều trị duy trì PUVA bắt đầu xuất hiện ung thư da",
+    "Vì NB-UVB đòi hỏi uống psoralen liều cao trước mỗi lần chiếu"
+   ],
+   "a": 2,
+   "e": "Sự hào hứng với PUVA được tiết chế bằng thận trọng khi những bệnh nhân điều trị duy trì đầu tiên bắt đầu xuất hiện ung thư da, và việc dùng PUVA tiếp tục giảm khi có NB-UVB từ năm 1990.",
+   "kp": 12,
+   "lvl": "hieu",
+   "ev": "Sự hào hứng ban đầu đối với phương pháp điều trị này đã được tiết chế bằng sự thận trọng khi những bệnh nhân đầu tiên điều trị duy trì bắt đầu xuất hiện ung thư da. Liệu pháp ánh sáng ngắt quãng đã được đưa vào và việc sử dụng PUVA tiếp tục giảm bớt khi các thiết bị UVB dải hẹp (NB-UVB) sẵn có từ năm 1990."
+  },
+  {
+   "q": "Trong đại dịch Covid-19 từ năm 2020, các phòng khám da liễu cần hạn chế tối đa việc bệnh nhân đi lại đến bệnh viện do giãn cách xã hội. Lĩnh vực nào đã bứt phá trong một năm vượt xa cả 25 năm trước đó theo tổng kết của chương 1?",
+   "o": [
+    "Sử dụng mô hình sáp (moulage) gửi qua bưu điện cho người bệnh tự đối chiếu",
+    "Quay lại phương pháp băng bó vết thương truyền thống bằng mật ong và sợi bông",
+    "Chuyển toàn bộ khám ngoại trú sang nhập viện dài ngày theo từng đợt bệnh",
+    "Quản lý da liễu từ xa qua email, điện thoại và hội chẩn qua video"
+   ],
+   "a": 3,
+   "e": "Năm 2020, đại dịch Covid-19 thúc đẩy cuộc cách mạng công nghệ kỹ thuật số: quản lý da liễu từ xa qua email, điện thoại và hội chẩn video tiến xa trong một năm hơn 25 năm trước đó.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Sau đó, vào năm 2020, đại dịch Covid-19 đã thúc đẩy một cuộc cách mạng trong việc sử dụng công nghệ kỹ thuật số khi việc giãn cách xã hội giảm thiểu tối đa việc đi lại đến bệnh viện. Việc quản lý da liễu qua email, điện thoại và hội chẩn qua video đã tiến xa hơn trong vòng một năm so với những gì đã đạt được trong một phần tư thế kỷ trước đó."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c001_01",
+   "img": "c001_01",
+   "kind": "lamsang",
+   "q": "Mẫu vật khảo cổ từ thi thể ướp xác phụ nữ Ai Cập thời kỳ tiền triều đại (4400–3000 TCN) trong hình minh họa dấu tích của tình trạng nào?",
+   "o": [
+    "Trứng chấy nghi ngờ trên xác ướp",
+    "U hắc tố di căn ở người Inca cổ",
+    "Tổn thương giang mai trên xương sọ",
+    "Hoại thư Fournier thời Babylon"
+   ],
+   "a": 0,
+   "e": "Chú thích Hình 1.1 cho biết đây là trứng chấy nghi ngờ trên thi thể ướp xác phụ nữ tại Bảo tàng Anh từ khu vực Gebelein của Ai Cập thời kỳ tiền triều đại (4400–3000 TCN).",
+   "cap": "Hình 1.1: Trứng chấy nghi ngờ trên thi thể ướp xác phụ nữ tại Bảo tàng Anh từ khu vực Gebelein của Ai Cập thời kỳ tiền triều đại (4400–3000 BC / 4400–3000 TCN). Trích lại từ Leslie và Levell 2006 [2], với sự cho phép của John Wiley & Sons.",
+   "ev": "Hình 1.1: Trứng chấy nghi ngờ trên thi thể ướp xác phụ nữ tại Bảo tàng Anh từ khu vực Gebelein của Ai Cập thời kỳ tiền triều đại (4400–3000 BC / 4400–3000 TCN)."
+  },
+  {
+   "id": "c001_06",
+   "img": "c001_06",
+   "kind": "lamsang",
+   "q": "Hình minh họa 'Vảy nến dạng lượn vòng (Psoriasis gyrata)' trích từ sách giáo khoa tạo nên tập bản đồ hình ảnh (atlas) da liễu đầu tiên của tác giả nào?",
+   "o": [
+    "Daniel Turner với ấn phẩm tiếng Anh năm 1712",
+    "Robert Willan với công trình chuẩn hóa thuật ngữ",
+    "Ferdinand von Hebra tại Bệnh viện Vienna",
+    "Geronimo Mercuriale trong De Morbis Cutaneis"
+   ],
+   "a": 1,
+   "e": "Hình 1.6 nằm trong sách giáo khoa của Robert Willan — tập bản đồ hình ảnh (atlas) da liễu đầu tiên, sau đó được Thomas Bateman hoàn thiện vào năm 1817.",
+   "cap": "Hình 1.6: Vảy nến dạng lượn vòng (Psoriasis gyrata) trong sách giáo khoa của Willan. Trích lại từ Wellcome Library/CC BY 4.0.",
+   "ev": "Willan đã tạo ra các hình ảnh về bệnh da trong cuốn sách giáo khoa của mình (Hình 1.6), tập bản đồ hình ảnh (atlas) da liễu đầu tiên, sau đó được Bateman hoàn thiện thành một atlas lớn hơn vào năm 1817"
+  },
+  {
+   "id": "c001_09",
+   "img": "c001_09",
+   "kind": "sodo",
+   "q": "Sơ đồ phân loại nổi tiếng 'Cây bệnh da (arbre des dermatoses)' gắn liền với bác sĩ nào và bệnh viện da liễu đầu tiên nào?",
+   "o": [
+    "Ferdinand von Hebra tại Bệnh viện Allgemeines Krankenhaus, Vienna",
+    "Henry D. Bulkley tại Bệnh viện Đa khoa Broome Street, New York",
+    "Jean-Louis Alibert tại Bệnh viện St Louis, Paris năm 1801",
+    "Sir Erasmus Wilson tại Bệnh viện St John, Luân Đôn"
+   ],
+   "a": 2,
+   "e": "Năm 1801, Bệnh viện St Louis (Paris) trở thành bệnh viện da liễu đầu tiên dưới sự lãnh đạo của Jean-Louis Alibert, người đưa ra bảng phân loại 'cây bệnh da' (arbre des dermatoses).",
+   "cap": "Hình 1.9: Cây bệnh da (arbre des dermatoses) của Alibert. Trích lại từ Wellcome Library/CC BY 4.0.",
+   "ev": "Vào năm 1801, Bệnh viện St Louis (L’Hôpital St Louis) đã trở thành một bệnh viện da liễu dưới sự lãnh đạo của Jean-Louis Alibert (Hình 1.7)... Ông đã đưa ra bảng phân loại nổi tiếng 'cây bệnh da' ('arbre des dermatoses') (Hình 1.8 và Hình 1.9)"
+  },
+  {
+   "id": "c001_14",
+   "img": "c001_14",
+   "kind": "lamsang",
+   "q": "Mô hình sáp (moulage) nhiễm trùng herpes ở mắt tại Bảo tàng Gordon (Luân Đôn) minh họa nguyên tắc giảng dạy và thực hành nào trong da liễu?",
+   "o": [
+    "Mô hình sáp thay thế hoàn toàn nhu cầu khai thác bệnh sử lâm sàng",
+    "Hình ảnh đơn độc đủ chẩn đoán mọi bệnh da không cần hỏi bệnh",
+    "Chỉ nhiếp ảnh kỹ thuật số từ thập niên 1990 mới hỗ trợ giảng dạy",
+    "Hình ảnh lâm sàng rõ nét cùng bệnh sử phù hợp giúp chẩn đoán và quản lý"
+   ],
+   "a": 3,
+   "e": "Theo chú thích Hình 1.14, các mô hình sáp vẫn được dùng để giảng dạy da liễu, và một hình ảnh lâm sàng rõ nét cùng với bệnh sử phù hợp giúp chẩn đoán và khuyên quản lý điều trị.",
+   "cap": "Hình 1.14: Nhiễm trùng herpes ở mắt: các mô hình sáp (moulage) tại Bảo tàng Gordon, Bệnh viện Guy's, Luân Đôn, Vương quốc Anh vẫn được sử dụng cho đến ngày nay để giảng dạy da liễu. Một hình ảnh lâm sàng rõ nét cùng với bệnh sử phù hợp có thể giúp đưa ra chẩn đoán và những lời khuyên hữu ích về quản lý điều trị cho nhiều người mắc bệnh ngoài da. Ảnh do Nick J. Levell cung cấp.",
+   "ev": "Một hình ảnh lâm sàng rõ nét cùng với bệnh sử phù hợp có thể giúp đưa ra chẩn đoán và những lời khuyên hữu ích về quản lý điều trị cho nhiều người mắc bệnh ngoài da."
+  }
+ ]
+}

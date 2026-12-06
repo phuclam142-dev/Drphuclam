@@ -1,0 +1,308 @@
+{
+ "ch": 147,
+ "section": 12,
+ "title_vi": "Ung thư da ở bệnh nhân suy giảm miễn dịch",
+ "title_en": "Skin Cancer in the Immunocompromised Patient",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "objectives": [
+  "Nêu các yếu tố nguy cơ ung thư da ở bệnh nhân suy giảm miễn dịch tiên phát và mắc phải",
+  "Nhận biết nguy cơ ung thư da theo nhóm thuốc ức chế miễn dịch, thuốc sinh học và liều dùng",
+  "Nêu vai trò của virus sinh ung (HPV, HHV-8, EBV, MCPyV) trong ung thư da suy giảm miễn dịch",
+  "Trình bày đặc điểm cSCC, dày sừng ánh sáng và nguy cơ di căn ở người suy giảm miễn dịch",
+  "Nêu nguyên tắc chống nắng, tầm soát và theo dõi ung thư da sau ghép tạng"
+ ],
+ "read": [
+  {
+   "t": "Giới thiệu và ung thư da trong suy giảm miễn dịch (Introduction, tổng quan)"
+  },
+  {
+   "t": "Các bệnh suy giảm miễn dịch tiên phát và mắc phải, HIV, NHL/CLL, ghép tạng"
+  },
+  {
+   "t": "Sinh bệnh học: tia cực tím, giảm giám sát miễn dịch, yếu tố di truyền"
+  },
+  {
+   "t": "Thuốc ức chế miễn dịch, thuốc sinh học và các virus sinh ung"
+  },
+  {
+   "t": "Ung thư tế bào sừng (cSCC, AK, bệnh Bowen) và đặc điểm ung thư da khác"
+  },
+  {
+   "t": "Xử trí và phòng ngừa: chống nắng, hóa dự phòng, theo dõi giám sát"
+  }
+ ],
+ "points": [
+  {
+   "q": "Ung thư da sau ghép tạng liên quan đến yếu tố nào?",
+   "a": "Ung thư da là một biến chứng đã được ghi nhận rõ ràng của liệu pháp dùng thuốc ức chế miễn dịch."
+  },
+  {
+   "q": "Tỷ lệ ung thư biểu mô tế bào sừng trong ung thư da sau ghép?",
+   "a": "Ung thư biểu mô tế bào sừng chiếm hơn 95% tổng số các trường hợp ung thư da sau ghép [52,53]."
+  },
+  {
+   "q": "Nguy cơ ác tính ở người sống chung với HIV?",
+   "a": "Họ có nguy cơ mắc bệnh ác tính cao gấp 1,5–2 lần [22]"
+  },
+  {
+   "q": "Nguy cơ MCC ở bệnh nhân NHL/CLL?",
+   "a": "Nguy cơ MCC tăng gấp tám lần và bệnh nhân có khả năng phát triển di căn cao gấp gần bốn lần [46,48]."
+  },
+  {
+   "q": "Biến thể gen MC1R và cSCC?",
+   "a": "biến thể ở chất điều hòa tín hiệu then chốt MC1R, nhưng không phải các gen liên quan đến sắc tố khác, có liên quan đến việc tăng gấp đôi nguy cơ cSCC"
+  },
+  {
+   "q": "Liều và thời gian thuốc ức chế miễn dịch?",
+   "a": "phác đồ ba thuốc so với hai thuốc so với đơn trị liệu và phác đồ ciclosporin liều cao hơn so với liều thấp hơn có liên quan đến việc tăng nguy cơ"
+  },
+  {
+   "q": "Thuốc sinh học kháng TNF và ung thư da?",
+   "a": "Nhìn chung, các bằng chứng gợi ý nguy cơ gia tăng đối với KCs, chủ yếu là cSCC, ở những bệnh nhân mắc IMIDs sử dụng các liệu pháp kháng TNF etanercept và adalimumab."
+  },
+  {
+   "q": "Virus sinh ung liên quan đến bệnh ác tính da?",
+   "a": "bao gồm KS (HHV-8), các rối loạn tăng sinh lympho sau ghép (EBV) và MCC (Merkel cell polyomavirus, MCPyV)"
+  },
+  {
+   "q": "betaPV trong bệnh lý gen EV?",
+   "a": "Trong bệnh lý gen EV, betaPV (đặc biệt là HPV-5 và HPV-8) được phát hiện trong hơn 90% các cSCC"
+  },
+  {
+   "q": "Mức độ cSCC ở OTR so với dân số bình thường?",
+   "a": "Các cSCC ở da thường được báo cáo là phổ biến hơn tới 150 lần ở các OTR so với quần thể có miễn dịch bình thường"
+  },
+  {
+   "q": "Nguy cơ di căn cSCC ở người suy giảm miễn dịch?",
+   "a": "Có một nguy cơ di căn ước tính lên đến 7% đối với cSCC ở những người suy giảm miễn dịch, cao hơn gấp đôi so với dân số chung [20,306]."
+  },
+  {
+   "q": "Dày sừng ánh sáng và nguy cơ cSCC?",
+   "a": "Sự hiện diện của AK làm tăng nguy cơ cSCC lên hơn 30 lần trong một nghiên cứu ở Anh [300]"
+  },
+  {
+   "q": "Tần suất theo dõi ung thư da sau ghép?",
+   "a": "Hầu hết các hướng dẫn thực hành lâm sàng (CPGs) sau ghép tạng của quốc gia và quốc tế đều khuyên rằng tất cả các OTR nên được cung cấp dịch vụ theo dõi giám sát ung thư da ít nhất hàng năm, với việc thăm khám toàn bộ bề mặt da được thực hiện bởi một bác sĩ da liễu hoặc chuyên gia được đào tạo [557]."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nam 52 tuổi ghép thận 8 năm, dùng thuốc ức chế miễn dịch kéo dài, xuất hiện nhiều tổn thương da ác tính. Theo sách, ung thư da ở bệnh nhân này thuộc loại nào?",
+   "o": [
+    "Biến chứng hiếm, chỉ có báo cáo ca đơn lẻ",
+    "Hậu quả riêng của tia UV, không liên quan thuốc",
+    "Biến chứng đã ghi nhận của liệu pháp ức chế miễn dịch",
+    "Dấu hiệu cận ung thư của khối u nội tạng"
+   ],
+   "a": 2,
+   "e": "Ung thư da là biến chứng đã được ghi nhận rõ ràng của liệu pháp dùng thuốc ức chế miễn dịch.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Ung thư da là một biến chứng đã được ghi nhận rõ ràng của liệu pháp dùng thuốc ức chế miễn dịch."
+  },
+  {
+   "q": "Nam 58 tuổi ghép tạng nhiều năm, có tổn thương ung thư da. Loại ung thư nào chiếm hơn 95% ung thư da sau ghép?",
+   "o": [
+    "U hắc tố",
+    "Ung thư biểu mô tế bào Merkel",
+    "Sarcoma Kaposi",
+    "Ung thư biểu mô tế bào sừng"
+   ],
+   "a": 3,
+   "e": "Ung thư biểu mô tế bào sừng chiếm hơn 95% ung thư da sau ghép.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Ung thư biểu mô tế bào sừng chiếm hơn 95% tổng số các trường hợp ung thư da sau ghép [52,53]."
+  },
+  {
+   "q": "Nam 40 tuổi sống chung với HIV, được tư vấn về nguy cơ ác tính. So với dân số chung, nguy cơ này theo sách là:",
+   "o": [
+    "Cao gấp 8–10 lần",
+    "Không khác biệt",
+    "Cao gấp 1,5–2 lần",
+    "Cao gấp 3–4 lần"
+   ],
+   "a": 2,
+   "e": "Người sống chung với HIV có nguy cơ mắc bệnh ác tính cao gấp 1,5–2 lần.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Họ có nguy cơ mắc bệnh ác tính cao gấp 1,5–2 lần [22]"
+  },
+  {
+   "q": "Bệnh nhân NHL/CLL có nguy cơ ung thư biểu mô tế bào Merkel tăng bao nhiêu lần?",
+   "o": [
+    "Gấp hai lần",
+    "Gấp bốn lần",
+    "Gấp mười một lần",
+    "Gấp tám lần"
+   ],
+   "a": 3,
+   "e": "Nguy cơ MCC tăng gấp tám lần ở bệnh nhân NHL/CLL.",
+   "kp": 3,
+   "lvl": "hieu",
+   "ev": "Nguy cơ MCC tăng gấp tám lần và bệnh nhân có khả năng phát triển di căn cao gấp gần bốn lần [46,48]."
+  },
+  {
+   "q": "Ở người nhận ghép tạng tại Na Uy, biến thể gen MC1R có liên quan đến nguy cơ cSCC như thế nào?",
+   "o": [
+    "Tăng gấp đôi nguy cơ cSCC",
+    "Tăng gấp đôi nguy cơ BCC",
+    "Giảm khoảng một nửa nguy cơ cSCC",
+    "Tăng nguy cơ u hắc tố nhưng không tăng cSCC"
+   ],
+   "a": 0,
+   "e": "Biến thể MC1R có liên quan đến việc tăng gấp đôi nguy cơ cSCC.",
+   "kp": 4,
+   "lvl": "hieu",
+   "ev": "biến thể ở chất điều hòa tín hiệu then chốt MC1R, nhưng không phải các gen liên quan đến sắc tố khác, có liên quan đến việc tăng gấp đôi nguy cơ cSCC"
+  },
+  {
+   "q": "Bệnh nhân ghép tạng đang dùng phác đồ ba thuốc ức chế miễn dịch. Nhận định nào đúng theo sách?",
+   "o": [
+    "Phác đồ ba thuốc có nguy cơ thấp hơn đơn trị liệu",
+    "Phác đồ ba thuốc làm nguy cơ cao hơn phác đồ hai thuốc",
+    "Ciclosporin liều thấp có nguy cơ cao hơn liều cao",
+    "Nguy cơ không phụ thuộc số thuốc phối hợp"
+   ],
+   "a": 1,
+   "e": "Phác đồ ba thuốc so với hai thuốc có liên quan đến việc tăng nguy cơ ung thư da.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "phác đồ ba thuốc so với hai thuốc so với đơn trị liệu và phác đồ ciclosporin liều cao hơn so với liều thấp hơn có liên quan đến việc tăng nguy cơ"
+  },
+  {
+   "q": "Bệnh nhân adalimumab trong bệnh viêm qua trung gian miễn dịch có nguy cơ ung thư da gia tăng. Loại chủ yếu là:",
+   "o": [
+    "Ung thư biểu mô tế bào Merkel",
+    "Sarcoma Kaposi",
+    "cSCC",
+    "BCC"
+   ],
+   "a": 2,
+   "e": "Các bằng chứng gợi ý nguy cơ gia tăng chủ yếu là cSCC ở bệnh nhân dùng liệu pháp kháng TNF.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Nhìn chung, các bằng chứng gợi ý nguy cơ gia tăng đối với KCs, chủ yếu là cSCC, ở những bệnh nhân mắc IMIDs sử dụng các liệu pháp kháng TNF etanercept và adalimumab."
+  },
+  {
+   "q": "Nam 38 tuổi sống chung với HIV, có mảng tím ở cẳng chân được chẩn đoán sarcoma Kaposi (KS). Virus sinh ung liên quan là:",
+   "o": [
+    "EBV",
+    "MCPyV",
+    "HPV-5",
+    "HHV-8"
+   ],
+   "a": 3,
+   "e": "Sarcoma Kaposi liên quan đến HHV-8.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "bao gồm KS (HHV-8), các rối loạn tăng sinh lympho sau ghép (EBV) và MCC (Merkel cell polyomavirus, MCPyV)"
+  },
+  {
+   "q": "Trong bệnh lý gen EV, betaPV được phát hiện ở hơn 90% cSCC, đặc biệt là các type nào?",
+   "o": [
+    "HPV-5 và HPV-8",
+    "HPV-16 và HPV-18",
+    "HPV-6 và HPV-11",
+    "HPV-1 và HPV-2"
+   ],
+   "a": 0,
+   "e": "Trong bệnh lý gen EV, betaPV đặc biệt là HPV-5 và HPV-8 được phát hiện trong hơn 90% cSCC.",
+   "kp": 8,
+   "lvl": "hieu",
+   "ev": "Trong bệnh lý gen EV, betaPV (đặc biệt là HPV-5 và HPV-8) được phát hiện trong hơn 90% các cSCC"
+  },
+  {
+   "q": "Người nhận ghép tạng được so với dân số có miễn dịch bình thường. cSCC da thường phổ biến hơn tới mức nào?",
+   "o": [
+    "Tới 1500 lần",
+    "Tới 150 lần",
+    "Tới 15 lần",
+    "Tới 1,5 lần"
+   ],
+   "a": 1,
+   "e": "cSCC da thường phổ biến hơn tới 150 lần ở các OTR.",
+   "kp": 9,
+   "lvl": "hieu",
+   "ev": "Các cSCC ở da thường được báo cáo là phổ biến hơn tới 150 lần ở các OTR so với quần thể có miễn dịch bình thường"
+  },
+  {
+   "q": "Người suy giảm miễn dịch bị cSCC cần ước tính nguy cơ di căn. Mức ước tính tối đa theo sách là:",
+   "o": [
+    "Lên đến 2%",
+    "Lên đến 15%",
+    "Lên đến 7%",
+    "Lên đến 30%"
+   ],
+   "a": 2,
+   "e": "Nguy cơ di căn ước tính lên đến 7% đối với cSCC ở người suy giảm miễn dịch.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Có một nguy cơ di căn ước tính lên đến 7% đối với cSCC ở những người suy giảm miễn dịch, cao hơn gấp đôi so với dân số chung [20,306]."
+  },
+  {
+   "q": "Bệnh nhân suy giảm miễn dịch có dày sừng ánh sáng (AK). Theo nghiên cứu ở Anh, AK làm nguy cơ cSCC tăng thế nào?",
+   "o": [
+    "Khoảng 2 lần",
+    "Khoảng 4 lần",
+    "Không thay đổi",
+    "Hơn 30 lần"
+   ],
+   "a": 3,
+   "e": "Sự hiện diện của AK làm tăng nguy cơ cSCC lên hơn 30 lần trong một nghiên cứu ở Anh.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Sự hiện diện của AK làm tăng nguy cơ cSCC lên hơn 30 lần trong một nghiên cứu ở Anh [300]"
+  },
+  {
+   "q": "Bệnh nhân ghép tạng cần tầm soát ung thư da. Theo hướng dẫn quốc gia và quốc tế, khám toàn bộ da tối thiểu bao lâu một lần?",
+   "o": [
+    "Ít nhất hàng năm, bởi bác sĩ da liễu hoặc chuyên gia được đào tạo",
+    "Mỗi 5 năm một lần, khi bệnh nhân đã ổn định lâu dài",
+    "Chỉ khi bệnh nhân tự thấy có triệu chứng bất thường trên da",
+    "Chỉ ở bệnh nhân trên 65 tuổi có tiền sử ung thư da"
+   ],
+   "a": 0,
+   "e": "Các OTR nên được theo dõi giám sát ung thư da ít nhất hàng năm.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Hầu hết các hướng dẫn thực hành lâm sàng (CPGs) sau ghép tạng của quốc gia và quốc tế đều khuyên rằng tất cả các OTR nên được cung cấp dịch vụ theo dõi giám sát ung thư da ít nhất hàng năm, với việc thăm khám toàn bộ bề mặt da được thực hiện bởi một bác sĩ da liễu hoặc chuyên gia được đào tạo [557]."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c147_02",
+   "img": "c147_02",
+   "kind": "lamsang",
+   "q": "Theo chú thích, tổn thương cSCC điển hình trên lâm sàng được mô tả ở vị trí nào?",
+   "o": [
+    "Mu bàn tay trái",
+    "Thái dương trái",
+    "Cẳng chân phải",
+    "Lưng dưới"
+   ],
+   "a": 1,
+   "e": "Chú thích mô tả cSCC điển hình trên lâm sàng ở thái dương trái.",
+   "cap": "Hình 147-2: Các ví dụ về ung thư biểu mô tế bào vảy ở da (cSCC) ở những người nhận ghép tạng (OTR). (a) cSCC điển hình trên lâm sàng ở thái dương trái và (b) ngón tay trỏ phải ở những OTR có type da Fitzpatrick 1 và 2. (c) cSCC không điển hình trên lâm sàng ở phần trên mặt trong cánh tay và (d) da đầu ở những OTR có type da Fitzpatrick 1 và 5.",
+   "ev": "Hình 147-2: Các ví dụ về ung thư biểu mô tế bào vảy ở da (cSCC) ở những người nhận ghép tạng (OTR). (a) cSCC điển hình trên lâm sàng ở thái dương trái và (b) ngón tay trỏ phải ở những OTR có type da Fitzpatrick 1 và 2. (c) cSCC không điển hình trên lâm sàng ở phần trên mặt trong cánh tay và (d) da đầu ở những OTR có type da Fitzpatrick 1 và 5."
+  },
+  {
+   "id": "c147_05",
+   "img": "c147_05",
+   "kind": "lamsang",
+   "q": "Theo chú thích hình 147-5a, biểu hiện của KS ở người nhận ghép tạng là gì?",
+   "o": [
+    "Phù mặt kèm mảng KS ở thái dương",
+    "Phù chân phải kèm mảng KS ở bàn chân",
+    "Phù chân trái một bên kèm mảng KS ở đùi trái",
+    "Phù tay phải kèm mảng KS ở vai"
+   ],
+   "a": 2,
+   "e": "Hình cho thấy phù chân trái một bên kèm mảng KS ở đùi trái.",
+   "cap": "Hình 147-5: Sarcoma Kaposi (KS) ở những người nhận ghép tạng: (a) phù chân trái một bên kèm mảng KS ở đùi trái, (b, c) các mảng KS ở cẳng chân và cánh tay, và (d) phù bạch huyết mạn tính thứ phát sau KS.",
+   "ev": "Hình 147-5: Sarcoma Kaposi (KS) ở những người nhận ghép tạng: (a) phù chân trái một bên kèm mảng KS ở đùi trái, (b, c) các mảng KS ở cẳng chân và cánh tay, và (d) phù bạch huyết mạn tính thứ phát sau KS."
+  }
+ ],
+ "gen": "claude-haiku+sonnet"
+}

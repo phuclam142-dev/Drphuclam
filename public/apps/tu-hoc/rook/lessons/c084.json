@@ -1,0 +1,387 @@
+{
+ "ch": 84,
+ "section": 7,
+ "title_vi": "Tâm thần - Da liễu (Psychodermatology)",
+ "title_en": "Psychodermatology",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-28",
+ "objectives": [
+  "Nêu hai quy tắc vàng và mô hình MDT tâm thần - da liễu",
+  "Nhận diện và xử trí hoang tưởng nhiễm ký sinh trùng, ORS, Morgellons",
+  "Phân biệt BDD, rối loạn cào cào da, nhổ tóc và các thói quen cưỡng chế",
+  "Phân biệt viêm da nhân tạo, giả bệnh, tự hại và bệnh tự tạo gây ra",
+  "Đánh giá nguy cơ tự sát và biết nguyên tắc thuốc hướng thần trong da liễu"
+ ],
+ "read": [
+  {
+   "t": "Các quy tắc vàng, MDT và mô hình dịch vụ (Golden rules, MDT)"
+  },
+  {
+   "t": "Hoang tưởng nhiễm ký sinh trùng (Delusional infestation) và Morgellons"
+  },
+  {
+   "t": "Hoang tưởng mùi (Olfactory reference syndrome)"
+  },
+  {
+   "t": "Hành vi ám ảnh cưỡng chế: BDD, lichen đơn mạn tính, sẩn ngứa cục"
+  },
+  {
+   "t": "Rối loạn cào cào da và trứng cá trầy xước (Skin picking, acné excoriée)"
+  },
+  {
+   "t": "Chứng nhổ tóc, cắn móng và lo âu sức khỏe (Trichotillosis, onychophagia)"
+  },
+  {
+   "t": "Rối loạn ăn uống và ngứa do tâm thần (Eating disorders, psychogenic itch)"
+  },
+  {
+   "t": "Bệnh da tạo bệnh: viêm da nhân tạo, giả bệnh, Münchausen, FII (Factitious skin disease)"
+  },
+  {
+   "t": "Tự hại, trầm cảm, tự sát và isotretinoin (Self-harm, suicide)"
+  },
+  {
+   "t": "Thuốc hướng thần và liệu pháp tâm lý (Antidepressants, antipsychotics, CBT)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Hai 'quy tắc vàng' của tâm thần - da liễu và mô hình dịch vụ tối ưu cho bệnh nhân thiếu nhận thức bệnh?",
+   "a": "(1) Loại trừ bệnh thực thể; (2) đánh giá và điều trị bệnh da đồng thời với bệnh tâm lý. Mô hình tối ưu: bác sĩ tâm thần và da liễu cùng khám bệnh nhân đồng thời tại một phòng khám."
+  },
+  {
+   "q": "Hoang tưởng nhiễm ký sinh trùng (DI): định nghĩa, dấu hiệu bệnh phẩm và nguyên nhân?",
+   "a": "Niềm tin cố định không lay chuyển là bị nhiễm sinh vật/vật chất sống dù không tìm thấy; hay mang bệnh phẩm (specimen sign). Nguyên phát ~30%, thứ phát bệnh thực thể ~60% (ma túy giải trí 25-33%), bệnh tâm thần ~5%, do thuốc (opiate, thuốc dopaminergic Parkinson) ~5%."
+  },
+  {
+   "q": "Nguyên tắc tiếp cận bệnh nhân DI ở phòng khám da liễu?",
+   "a": "Khám da kỹ, xem nghiêm túc bệnh phẩm, thấu cảm và không tranh luận về tính xác thực; tránh sinh thiết trừ khi cần loại trừ chẩn đoán khác; đánh giá khí sắc, tự sát, ma túy/rượu; tìm nguyên nhân thực thể."
+  },
+  {
+   "q": "Điều trị bước đầu DI?",
+   "a": "Gắn kết bệnh nhân + MDT; thuốc chống loạn thần không điển hình liều rất thấp (risperidone, olanzapine, amisulpride, quetiapine, aripiprazole); tránh pimozide do độc tính tim; SSRI nếu có trầm cảm; điều trị da và cai chất."
+  },
+  {
+   "q": "Hội chứng ám ảnh mùi (ORS): đặc điểm và chẩn đoán phân biệt?",
+   "a": "Hoang tưởng đơn triệu chứng: tin mùi cơ thể phát ra từ chính mình (nội tại), nam trẻ ưu thế. DDx: mùi thật, trimethylaminuria (xét nghiệm nước tiểu tìm TMA), động kinh thùy thái dương, bệnh não thực thể. Điều trị: SSRI +/- chống loạn thần liều thấp."
+  },
+  {
+   "q": "Quan điểm về hội chứng Morgellons?",
+   "a": "Sợi, hạt, tinh thể trên/dưới tổn thương kèm cảm giác bò, loét không lành; CDC không thấy bằng chứng khách quan; hầu hết bác sĩ da liễu coi là biến thể của DI và quản lý như DI (tránh pimozide)."
+  },
+  {
+   "q": "Rối loạn mặc cảm ngoại hình (BDD): đặc điểm, nguy cơ và điều trị?",
+   "a": "Bận tâm khiếm khuyết người khác không thấy + hành vi lặp lại (soi gương, che giấu); 1-2% dân số; hay tìm thẩm mỹ nhưng không hài lòng; nguy cơ tự sát cao. Điều trị: SSRI liều cao (thử 12-16 tuần) + CBT; chống loạn thần là bước hai."
+  },
+  {
+   "q": "Lichen đơn mạn tính và sẩn ngứa cục: cơ chế và điều trị?",
+   "a": "Vòng xoắn ngứa-gãi gây dày da/lichen hóa. PN: sẩn cục trầy xước đối xứng ở mặt duỗi, trong tầm với tay thuận. Bước đầu: phục hồi hàng rào, steroid/chống viêm tại chỗ, đảo ngược thói quen; sau đó TCA, gabapentinoid, thuốc toàn thân; JAK/dupilumab/nemolizumab khi thất bại thuốc toàn thân."
+  },
+  {
+   "q": "Rối loạn cào cào da và trứng cá trầy xước (acné excoriée)?",
+   "a": "Bệnh nhân thừa nhận thôi thúc cào (khác viêm da nhân tạo). Acné excoriée: thiếu nữ, tổn thương chủ yếu ở mặt, sẹo teo trắng. Điều trị: đảo ngược thói quen, CBT, SSRI, điều trị mụn; tránh laser/mài da trừ khi kèm CBT, tránh tiêm steroid nội tổn thương đến khi kiểm soát thói quen."
+  },
+  {
+   "q": "Chứng nhổ tóc (trichotillosis): lâm sàng, biến chứng, điều trị?",
+   "a": "Rụng tóc không hoàn toàn, tóc gãy dài ngắn khác nhau, mô hình tonsure; soi da: thân tóc gãy, chấm đen, tóc ngọn lửa; sinh thiết hiếm khi cần. Biến chứng: trichobezoar/hội chứng Rapunzel (đau bụng, nôn, sụt cân). Điều trị: CBT, đảo ngược thói quen, N-acetylcysteine, SSRI."
+  },
+  {
+   "q": "Rối loạn ăn uống: dấu hiệu da và sàng lọc?",
+   "a": "Dấu hiệu Russell (chai khớp ngón tay do móc nôn), khô da, lanugo, rụng tóc, cước, thiếu kẽm/sắt/vitamin. Chán ăn: BMI <17.5; cuồng ăn: ăn vô độ + bù trừ >=2 lần/tuần x 3 tháng. SCOFF >=2 gợi ý; chuyển tâm thần."
+  },
+  {
+   "q": "Tiêu chuẩn chẩn đoán ngứa do tâm thần (Misery)?",
+   "a": "Chẩn đoán loại trừ: 3 tiêu chuẩn bắt buộc (ngứa không có bệnh da nguyên phát, mạn tính >6 tuần, không có nguyên nhân thực thể) + >=3 trong 7 tiêu chuẩn tùy chọn (liên quan biến cố đời sống, thay đổi theo căng thẳng, nặng ban đêm, nặng khi nghỉ, rối loạn tâm lý kèm, đáp ứng thuốc hướng thần/liệu pháp tâm lý)."
+  },
+  {
+   "q": "Viêm da nhân tạo: manh mối lâm sàng và cách xử trí?",
+   "a": "Bệnh nhân tự gây tổn thương nhưng che giấu; bệnh sử rỗng, thờ ơ, tổn thương hình học/kỳ quái xuất hiện đột ngột, ở vùng với tới được. Phân biệt với tự hại (thừa nhận), giả bệnh (có lợi ích ngoài). Xử trí: điều trị da, tạo tin cậy, không đối chất, hỏi 'tại sao', đánh giá tâm lý/lạm dụng."
+  },
+  {
+   "q": "Bệnh tự tạo và gây ra (Münchausen qua trung gian) ở trẻ: dấu hiệu và hành động chính?",
+   "a": "Bệnh sử rỗng, triệu chứng chỉ xuất hiện khi có người chăm sóc, người chăm sóc bình thản bất thường; bầm tím ở vị trí 'trừng phạt' (mặt, tai, mông, đùi ngoài). Hành động quan trọng nhất: chia sẻ nghi ngờ sớm với đồng nghiệp và liên hệ dịch vụ bảo vệ trẻ em."
+  },
+  {
+   "q": "Đánh giá nguy cơ tự sát ở bệnh nhân da liễu và isotretinoin?",
+   "a": "Hỏi trực tiếp về ý tưởng, ý định, kế hoạch, phương tiện (không làm tăng nguy cơ); không trấn an sai; chuyển tuyến khẩn nếu nguy cơ cao. BDD, bệnh da biến dạng, ngứa dai dẳng làm tăng nguy cơ. Isotretinoin: hỏi khí sắc mỗi lần khám; BDI >10 thì ngừng thuốc và chuyển tâm thần."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nam 45 tuổi tin chắc có sinh vật bò dưới da, đã khám nhiều nơi, không chấp nhận chuyển tuyến tâm thần từ xa và không có nhận thức bệnh. Mô hình tổ chức dịch vụ nào tối ưu để quản lý?",
+   "o": [
+    "Bác sĩ da liễu viết thư chuyển sang phòng khám tâm thần ngoại viện",
+    "Phòng khám chung có bác sĩ tâm thần khám cùng lúc với bác sĩ da liễu",
+    "Bác sĩ da liễu tự theo dõi, trấn an liên tục và hẹn tái khám đều",
+    "Hẹn nhà tâm lý học tư vấn từ xa qua điện thoại mỗi tháng"
+   ],
+   "a": 1,
+   "e": "Bệnh nhân thiếu nhận thức bệnh rất khó gắn kết với đánh giá tâm thần từ xa; khám đồng thời cả hai chuyên khoa là tối ưu. Thư chuyển tuyến, tư vấn từ xa hay chỉ trấn an đều khó duy trì gắn kết.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Mô hình trong đó bác sĩ tâm thần và bác sĩ da liễu cùng khám bệnh nhân đồng thời là tối ưu trong việc quản lý các rối loạn có rối loạn tâm thần nguyên phát biểu hiện qua da và bệnh nhân thiếu nhận thức bệnh (lack of insight)."
+  },
+  {
+   "q": "Nữ 54 tuổi tin chắc có sinh vật sống bò dưới da, mang hộp đựng mảnh da vụn đến khám, nhiều vết cào xước, đã khám nhiều bác sĩ; soi kính hiển vi và xét nghiệm cơ bản bình thường. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Hoang tưởng nhiễm ký sinh trùng",
+    "Ghẻ nốt kèm nhiễm khuẩn thứ phát",
+    "Viêm da nhân tạo",
+    "Rối loạn mặc cảm ngoại hình"
+   ],
+   "a": 0,
+   "e": "Niềm tin cố định về nhiễm sinh vật dù không tìm thấy gì cùng dấu hiệu bệnh phẩm là đặc trưng của DI. Ghẻ cần tìm thấy ký sinh trùng; viêm da nhân tạo bệnh nhân che giấu hành vi; BDD bận tâm về ngoại hình.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Bệnh nhân tin tưởng hoàn toàn rằng họ bị nhiễm ký sinh trùng mặc dù không có sinh vật hoặc vật chất gây nhiễm nào có thể được tìm thấy bởi các bác sĩ lâm sàng."
+  },
+  {
+   "q": "Nam 48 tuổi mắc hoang tưởng nhiễm ký sinh trùng, mang theo hình chụp kính hiển vi tự thực hiện và đòi sinh thiết da để 'tìm bọ'. Cách xử trí phù hợp nhất?",
+   "o": [
+    "Giải thích triệu chứng chỉ ở trong đầu và từ chối xem bệnh phẩm",
+    "Sinh thiết da nhiều lần cho đến khi bệnh nhân hài lòng",
+    "Khám da kỹ, xem nghiêm túc bệnh phẩm và tránh sinh thiết không cần",
+    "Chuyển tâm thần ngay mà không khám da hay xem bệnh phẩm"
+   ],
+   "a": 2,
+   "e": "Cần khám da cẩn thận và xem xét bệnh phẩm nghiêm túc để duy trì gắn kết; sinh thiết chỉ khi loại trừ chẩn đoán khác. Bác bỏ niềm tin hoặc sinh thiết lặp lại đều vô ích, bỏ qua khám da làm mất gắn kết.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Bắt buộc là những bệnh phẩm này phải được xem xét một cách nghiêm túc và cẩn thận bởi các bác sĩ lâm sàng."
+  },
+  {
+   "q": "Nam 62 tuổi, bệnh mạch vành, mắc DI nguyên phát, đã gắn kết và đồng ý dùng thuốc 'làm dịu cảm giác trên da'. Thuốc bước đầu phù hợp nhất?",
+   "o": [
+    "Pimozide liều thông thường",
+    "Diazepam dùng kéo dài hằng ngày",
+    "Lithium carbonate theo nồng độ máu",
+    "Risperidone liều rất thấp mỗi ngày"
+   ],
+   "a": 3,
+   "e": "Thuốc chống loạn thần không điển hình liều rất thấp là bước đầu. Pimozide bị tránh do độc tính tim, đặc biệt ở bệnh tim; benzodiazepine và lithium không phải điều trị DI.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Thuốc chống loạn thần ở liều rất thấp là lựa chọn điều trị bằng thuốc bước đầu."
+  },
+  {
+   "q": "Nam 24 tuổi tin chắc cơ thể phát mùi hôi như phân, tắm hơn 5 lần mỗi ngày, người khác không ngửi thấy gì; khám da bình thường. Xét nghiệm nào giúp loại trừ nguyên nhân chuyển hóa gây mùi?",
+   "o": [
+    "Phân tích nước tiểu tìm trimethylamine",
+    "Nuôi cấy vi khuẩn dịch nách",
+    "Định lượng prolactin huyết thanh",
+    "Sinh thiết da vùng nách"
+   ],
+   "a": 0,
+   "e": "Nghi ORS cần loại trừ trimethylaminuria bằng nước tiểu (TMA). Cấy dịch nách, prolactin và sinh thiết da không giúp loại trừ rối loạn chuyển hóa này.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Xét nghiệm nước tiểu nên được sử dụng để loại trừ hội chứng mùi cá ươn (trimethylaminuria)."
+  },
+  {
+   "q": "Bệnh nhân tin mình mắc 'bệnh Morgellons' với các sợi nhiều màu xuất hiện ở tổn thương. Hầu hết bác sĩ da liễu xếp hiện tượng này vào nhóm nào?",
+   "o": [
+    "Bệnh Lyme mạn tính qua trung gian ve",
+    "Biến thể của hoang tưởng nhiễm ký sinh trùng",
+    "Nhiễm nấm men dạng sợi nông nghiệp",
+    "Bệnh mô liên kết tự miễn hiếm gặp"
+   ],
+   "a": 1,
+   "e": "Hầu hết coi Morgellons là biến thể của DI. Lyme và nấm men dạng sợi là giả thuyết của quỹ Morgellons mà CDC không tìm thấy bằng chứng; không có cơ sở cho bệnh mô liên kết.",
+   "kp": 5,
+   "lvl": "hieu",
+   "ev": "Hầu hết các bác sĩ da liễu coi Morgellons là một biến thể của DI và đánh giá cũng như quản lý bệnh nhân theo hướng đó."
+  },
+  {
+   "q": "Nữ 22 tuổi xin phẫu thuật thu nhỏ mũi, mỗi ngày dành hơn 3 giờ soi gương và che giấu 'khiếm khuyết' mà người khác gần như không thấy; có trầm cảm đi kèm. Điều trị lựa chọn?",
+   "o": [
+    "Phẫu thuật tạo hình mũi theo yêu cầu",
+    "Chống loạn thần liều thấp đơn độc",
+    "SSRI liều cao kết hợp liệu pháp CBT",
+    "Chỉ trấn an và hẹn lại sau một năm"
+   ],
+   "a": 2,
+   "e": "Đây là BDD; SSRI (liều cao) và CBT là điều trị lựa chọn. Phẫu thuật thường không làm hài lòng, chống loạn thần là bước hai, chỉ trấn an không đủ.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Các thuốc ức chế tái hấp thu serotonin có chọn lọc (SSRIs) và CBT là những phương pháp điều trị được lựa chọn."
+  },
+  {
+   "q": "Trong sẩn ngứa cục, phân bố tổn thương nào gợi ý cơ chế do gãi?",
+   "o": [
+    "Vùng giữa lưng và lòng bàn tay",
+    "Mặt duỗi các chi, trong tầm với tay thuận",
+    "Nếp gấp lớn đối xứng và vùng nách",
+    "Vùng quanh miệng và mi mắt"
+   ],
+   "a": 1,
+   "e": "Tổn thương do gãi nằm trong tầm với của bàn tay thuận, thường ở mặt duỗi và chừa vùng giữa lưng. Các vị trí còn lại không điển hình hoặc ngoài tầm gãi.",
+   "kp": 7,
+   "lvl": "hieu",
+   "ev": "Các tổn thương thường nằm trong tầm với của bàn tay thuận của bệnh nhân."
+  },
+  {
+   "q": "Nữ 17 tuổi có vài sẩn trứng cá nhẹ nhưng nặn cào nhiều lần mỗi ngày đến khi 'trống rỗng', thừa nhận có thôi thúc; sẹo teo trắng tăng sắc tố ở má, trán và cằm. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Viêm da nhân tạo",
+    "Hoang tưởng nhiễm ký sinh trùng",
+    "Trứng cá bọc nặng kháng trị",
+    "Trứng cá trầy xước"
+   ],
+   "a": 3,
+   "e": "Cào nặn lặp lại ở thiếu nữ, tổn thương chủ yếu ở mặt, bệnh nhân thừa nhận thôi thúc là acné excoriée. Viêm da nhân tạo bệnh nhân che giấu; DI có niềm tin nhiễm sinh vật; mụn nặng không giải thích hành vi cào nặn.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Brocq đã mô tả tình trạng acné excoriée đặc biệt ở các cô gái vị thành niên chịu căng thẳng cảm xúc"
+  },
+  {
+   "q": "Bé gái 13 tuổi mắc chứng nhổ tóc, hay nhai nuốt tóc, vài tuần nay đau bụng, nôn, chán ăn, sụt cân và hơi thở hôi. Biến chứng cần nghĩ đến?",
+   "o": [
+    "Búi tóc dạ dày (trichobezoar)",
+    "Viêm dạ dày do Helicobacter pylori",
+    "Hội chứng ruột kích thích",
+    "Bệnh celiac mới khởi phát"
+   ],
+   "a": 0,
+   "e": "Nhổ và nuốt tóc kèm triệu chứng tiêu hóa gợi ý trichobezoar. Các chẩn đoán còn lại không liên quan đến thói quen nuốt tóc.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "nó nên được xem xét ở những trẻ em mắc chứng nhổ tóc có biểu hiện kết hợp của bất kỳ triệu chứng nào sau đây: đau bụng, sụt cân, buồn nôn, nôn, chán ăn và hơi thở hôi"
+  },
+  {
+   "q": "Nữ 20 tuổi khô da, rụng tóc, cước; có vết chai ở mu các khớp ngón tay, thừa nhận ăn vô độ rồi tự móc họng nôn nhiều lần mỗi tuần. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Chán ăn tâm thần thể hạn chế",
+    "Rối loạn mặc cảm ngoại hình",
+    "Cuồng ăn tâm thần",
+    "Viêm da nhân tạo"
+   ],
+   "a": 2,
+   "e": "Chai khớp ngón tay (dấu hiệu Russell) do móc nôn cùng ăn vô độ là cuồng ăn tâm thần. Chán ăn thể hạn chế không có hành vi này; BDD và viêm da nhân tạo không giải thích.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Dấu hiệu Russell: các vết chai ở khớp ngón tay do dùng tay móc nôn cưỡng bức trong chứng cuồng ăn"
+  },
+  {
+   "q": "Nữ 38 tuổi ngứa toàn thân hơn 3 tháng, không có bệnh da nguyên phát hay nguyên nhân thực thể; ngứa nặng về đêm và khi nghỉ ngơi (không có tiêu chuẩn tùy chọn khác). Theo tiêu chuẩn Misery, bước tiếp theo?",
+   "o": [
+    "Cần thêm ít nhất ba tiêu chuẩn tùy chọn nữa",
+    "Đủ tiêu chuẩn chẩn đoán, không cần thêm gì",
+    "Cần sinh thiết da để xác nhận chẩn đoán",
+    "Cần thêm ít nhất một tiêu chuẩn tùy chọn nữa"
+   ],
+   "a": 3,
+   "e": "Bệnh nhân đủ 3 tiêu chuẩn bắt buộc và có 2 tiêu chuẩn tùy chọn; cần tổng cộng 3 trong 7 nên thiếu một. Không cần thêm ba, và sinh thiết không phải điều kiện chẩn đoán.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "bên cạnh ba tiêu chuẩn bắt buộc, cũng cần ba trong số bảy tiêu chuẩn tùy chọn để chẩn đoán"
+  },
+  {
+   "q": "Nữ 16 tuổi có vết trợt dạng đường, góc cạnh sắc ở mu bàn tay và mặt, xuất hiện 'đột ngột' khi thức dậy, bệnh sử mơ hồ, thái độ thờ ơ; đã loại trừ bệnh thực thể. Hướng xử trí phù hợp nhất?",
+   "o": [
+    "Chăm sóc vết thương, tạo tin cậy, không đối chất, đánh giá tâm lý",
+    "Đối chất ngay để bệnh nhân thừa nhận hành vi tự gây thương tích",
+    "Kết luận là giả bệnh và từ chối điều trị tổn thương da",
+    "Sinh thiết lặp lại để chứng minh bệnh nhân tự gây tổn thương"
+   ],
+   "a": 0,
+   "e": "Đây là viêm da nhân tạo; đa số chuyên gia ủng hộ không đối chất, điều trị da và tìm hiểu lý do tâm lý. Đối chất, kết luận giả bệnh (không có lợi ích ngoài rõ ràng) hay sinh thiết lặp lại đều phá vỡ mối quan hệ.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Nói chung, hầu hết các bác sĩ tâm thần - da liễu đều ủng hộ việc không đối chất với bệnh nhân trừ khi có những lợi ích cụ thể"
+  },
+  {
+   "q": "Bé trai 20 tháng nhiều lần có vết bầm ở hai bên mặt, tai và mông; bệnh sử của mẹ thiếu chi tiết, triệu chứng chỉ xuất hiện khi có mẹ, mẹ bình thản lạ thường ngay cả lúc cấp cứu. Hành động quan trọng nhất của bác sĩ?",
+   "o": [
+    "Đối chất trực tiếp người mẹ ngay buổi khám đầu tiên",
+    "Chia sẻ nghi ngờ sớm với đồng nghiệp và liên hệ bảo vệ trẻ em",
+    "Chờ thêm vài tháng để thu thập bằng chứng chắc chắn hơn",
+    "Ghi nhận bầm tím tự nhiên và hẹn khám lại khi cần"
+   ],
+   "a": 1,
+   "e": "Nghi bệnh tự tạo và gây ra: quan trọng nhất là chia sẻ nghi ngờ sớm và huy động dịch vụ bảo vệ trẻ em. Đối chất đơn độc, chờ đợi hoặc bỏ qua đều làm trẻ nguy hiểm.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Hành động quan trọng nhất đối với bác sĩ nghi ngờ bệnh tạo bệnh qua trung gian người khác là chia sẻ sự nghi ngờ với các đồng nghiệp ở giai đoạn rất sớm"
+  },
+  {
+   "q": "Nữ 25 tuổi mắc rối loạn mặc cảm ngoại hình ở mặt, nói 'mọi chuyện quá khó khăn, không biết có thể tiếp tục được nữa không'. Hành động tiếp theo phù hợp nhất?",
+   "o": [
+    "Tránh hỏi về tự sát vì sợ làm tăng nguy cơ",
+    "Trấn an mọi chuyện sẽ ổn để bệnh nhân bỏ ý nghĩ đó",
+    "Hỏi trực tiếp ý tưởng, ý định, kế hoạch và phương tiện tự sát",
+    "Chỉ điều trị da và hẹn tái khám sau sáu tháng"
+   ],
+   "a": 2,
+   "e": "Cần hỏi trực tiếp và đánh giá ý tưởng, ý định, kế hoạch, phương tiện; không có bằng chứng việc hỏi làm tăng nguy cơ. Né tránh, trấn an sai hoặc bỏ qua đều nguy hiểm ở BDD.",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "Các bác sĩ da liễu phải tìm hiểu về những suy nghĩ tự sát. Không có bằng chứng nào cho thấy điều này làm tăng nguy cơ tự sát."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c084_02",
+   "img": "c084_02",
+   "kind": "lamsang",
+   "q": "Hình cho thấy các vết hằn áp lực dạng đường trên cẳng chân, nơi bệnh nhân buộc dây chun để ngăn 'giun' di chuyển lên chân bên dưới da. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Rối loạn cào cào da",
+    "Viêm da nhân tạo",
+    "Hoang tưởng nhiễm ký sinh trùng",
+    "Hội chứng ám ảnh mùi"
+   ],
+   "a": 2,
+   "e": "Niềm tin cố định về giun di chuyển dưới da dẫn đến hành vi buộc dây chun là DI. Skin picking và viêm da nhân tạo không có niềm tin này; ORS liên quan đến mùi.",
+   "cap": "Hình 84-2: Bệnh nhân mắc hoang tưởng nhiễm ký sinh trùng",
+   "ev": "Các vết hằn áp lực dạng đường trên cẳng chân là nơi bệnh nhân đã buộc các dây chun"
+  },
+  {
+   "id": "c084_15",
+   "img": "c084_15",
+   "kind": "lamsang",
+   "q": "Hình cho thấy các vết chai ở khớp ngón tay do dùng tay móc nôn cưỡng bức. Rối loạn tâm thần nào liên quan?",
+   "o": [
+    "Cuồng ăn tâm thần",
+    "Chán ăn tâm thần thể hạn chế",
+    "Hoang tưởng nhiễm ký sinh trùng",
+    "Chứng cắn móng tay"
+   ],
+   "a": 0,
+   "e": "Chai khớp ngón tay do móc nôn là dấu hiệu Russell trong cuồng ăn. Thể hạn chế không móc nôn; DI và cắn móng không gây tổn thương này.",
+   "cap": "Hình 84-15: Dấu hiệu Russell",
+   "ev": "Dấu hiệu Russell: các vết chai ở khớp ngón tay do dùng tay móc nôn cưỡng bức trong chứng cuồng ăn"
+  },
+  {
+   "id": "c084_14",
+   "img": "c084_14",
+   "kind": "lamsang",
+   "q": "Phim barium dạ dày cho thấy hình ảnh dạng ren của một khối. Rối loạn tâm thần - da liễu nào gợi ý?",
+   "o": [
+    "Rối loạn cào cào da",
+    "Chứng cắn móng tay",
+    "Hoang tưởng nhiễm ký sinh trùng",
+    "Chứng nhổ tóc kèm nuốt tóc"
+   ],
+   "a": 3,
+   "e": "Khối dạng ren trên barium là búi tóc dạ dày (trichobezoar), gặp ở chứng nhổ tóc có nuốt tóc. Các rối loạn còn lại không gây khối búi tóc.",
+   "cap": "Hình 84-14: Búi tóc dạ dày",
+   "ev": "Búi tóc dạ dày trên phim chụp cản quang bằng barium cho thấy hình ảnh dạng ren của khối búi tóc"
+  },
+  {
+   "id": "c084_17",
+   "img": "c084_17",
+   "kind": "lamsang",
+   "q": "Hình cho thấy sẹo do cố ý tự cắt rạch trên một vết bớt. Điều cần ưu tiên đánh giá là gì?",
+   "o": [
+    "Sinh thiết sẹo để loại trừ ác tính",
+    "Nguy cơ tự sát và bệnh tâm thần nền",
+    "Laser xóa sẹo ngay lập tức",
+    "Test áp tìm dị ứng tiếp xúc"
+   ],
+   "a": 1,
+   "e": "Tự hại cố ý làm nguy cơ tự sát hoàn thành cao gấp 37 lần dân số chung, nên ưu tiên đánh giá nguy cơ và bệnh tâm thần nền. Sinh thiết, laser, test áp không phải ưu tiên.",
+   "cap": "Hình 84-17: Sẹo do cố ý tự cắt rạch trên một vết bớt",
+   "ev": "Tỷ lệ tự sát hoàn thành trong năm sau khi đến khám vì tự hại cao gấp 37 lần so với dân số chung."
+  }
+ ]
+}

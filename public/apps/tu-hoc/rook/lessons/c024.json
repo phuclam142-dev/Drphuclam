@@ -1,0 +1,382 @@
+{
+ "ch": 24,
+ "section": 2,
+ "title_vi": "Nguyên lý xạ trị",
+ "title_en": "Principles of Radiotherapy",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Trình bày đặc tính liều theo độ sâu của tia X nông, chùm tia điện tử, proton và IMRT siêu cao thế",
+  "Giải thích nguyên lý độ nhạy phóng xạ, phân liều và chỉ định xạ trị trong bệnh da lành tính như sẹo lồi",
+  "Lựa chọn giữa phẫu thuật và xạ trị, xạ trị bổ trợ hoặc cứu vãn và che chắn theo vị trí giải phẫu vùng mặt",
+  "Áp dụng xạ trị cho các khối u da đặc hiệu và các thể u lympho ở da bao gồm TSEBT",
+  "Nhận biết và xử trí phản ứng bức xạ cấp tính, muộn, tái phát và khối u thứ phát do bức xạ"
+ ],
+ "read": [
+  {
+   "t": "Bức xạ ion hóa trong điều trị ung thư da (tia X, điện tử, proton, xạ trị áp sát)"
+  },
+  {
+   "t": "Kỹ thuật điều trị xạ trị nông và xạ trị tia X siêu cao thế (IMRT)"
+  },
+  {
+   "t": "Độ nhạy phóng xạ và chỉ định xạ trị cho bệnh da lành tính (sẹo lồi)"
+  },
+  {
+   "t": "Lựa chọn phẫu thuật hay xạ trị, xạ trị bổ trợ và cứu vãn cho BCC/SCC"
+  },
+  {
+   "t": "Phân liều xạ trị và xử trí các vị trí giải phẫu đặc thù (mi mắt, tai, mũi, môi)"
+  },
+  {
+   "t": "Xạ trị cho các khối u da cụ thể (Bowen, u hắc tố, Merkel, Kaposi, DFSP, ghép tạng)"
+  },
+  {
+   "t": "Xạ trị cho u lympho ở da (mycosis fungoides, TSEBT, u lympho B và T khác)"
+  },
+  {
+   "t": "Phản ứng bức xạ cấp tính, muộn, tái phát và khối u thứ phát do bức xạ"
+  }
+ ],
+ "points": [
+  {
+   "q": "Đặc tính liều theo độ sâu của tia X nông, chùm tia điện tử và proton khác nhau như thế nào?",
+   "a": "Tia X dải kilovolt (50–140 kV) giải phóng năng lượng tối đa ngay trên bề mặt rồi giảm theo hàm mũ. Chùm tia điện tử tích tụ đến một đỉnh rồi giảm nhanh; độ sâu hữu ích (cm) xấp xỉ 1/3 năng lượng (MeV), cần vật liệu bù mô (bolus sáp hoặc gạc parafin) để kéo đỉnh lên bề mặt và bộ áp tối thiểu 4 cm². Proton có đỉnh Bragg sắc nét tại điểm xác định, bảo vệ cơ quan lân cận (hốc mắt, tủy sống, nền sọ)."
+  },
+  {
+   "q": "Kỹ thuật che chắn trong xạ trị nông và ứng dụng IMRT siêu cao thế trong da liễu?",
+   "a": "Với khối u hình dạng không đều khi xạ trị nông, dùng tấm chì che chắn dày 1,5 mm cắt khoét theo hình khối u để đỡ bộ áp. IMRT siêu cao thế sử dụng các chùm tia nhỏ tạo phân bố liều 3D phức tạp: phân bố kiểu 'mũ bơi' điều trị da đầu bảo vệ mắt, dây thần kinh thị giác, giao thoa thị giác và não; kiểu 'bít tất' điều trị bàn chân, cổ chân, cẳng chân trong u lympho ở da."
+  },
+  {
+   "q": "Khác biệt giữa đáp ứng phóng xạ với khả năng chữa khỏi và vai trò của phân liều?",
+   "a": "Đáp ứng phóng xạ và khả năng chữa khỏi không giống nhau, phụ thuộc động học quần thể tế bào: u thoái triển nhanh vẫn có thể tái phát, u thoái triển chậm vẫn có thể khỏi hoàn toàn. Phân liều giúp tế bào lành hồi phục giữa các lần chiếu; chia nhiều phân liều nhỏ cho thẩm mỹ tốt hơn. Đơn vị Gy (1 Gy = 100 rad = 1 J/kg; 1 cGy = 1 rad). Giảm phân liều (hypofractionation) dùng ít lần hơn với liều mỗi lần cao hơn."
+  },
+  {
+   "q": "Vai trò hiện tại của xạ trị trong bệnh da lành tính và khuyến cáo NICE về tia Grenz?",
+   "a": "Chỉ định cho bệnh lành tính giảm mạnh sau khi có steroid bôi tại chỗ do nguy cơ sinh ung thư muộn (tiềm tàng > 30 năm như sau triệt lông bằng tia X trị nấm da đầu). Hiện chỉ dùng cho ca kháng trị hoặc chống chỉ định điều trị khác (vảy nến, chàm, u gai sừng khó phân biệt SCC, Darier, Hailey–Hailey, Hallopeau). Hướng dẫn NICE khuyến cáo tia Grenz bằng chứng hạn chế, chỉ dùng cho bệnh nhân viêm da kháng trị chọn lọc kỹ trong thử nghiệm hoặc thu thập dữ liệu quốc gia."
+  },
+  {
+   "q": "Nguyên tắc xạ trị điều trị sẹo lồi?",
+   "a": "Sẹo lồi kháng tiêm steroid nội tổn thương là bệnh lành tính phổ biến nhất còn được xạ trị. Hiệu quả nhất là phẫu thuật cắt bỏ kèm chiếu xạ sớm vào vết sẹo; tổng liều dưới 900 cGy không ngăn được tái phát. Có thể dùng tia X nông, chùm tia điện tử hoặc cấy dây iridium-192 (20 Gy ở khoảng cách 2 mm trong 2 ngày). Sẹo xuất hiện dưới 1 năm đáp ứng tốt hơn sẹo cũ; vùng không nên phẫu thuật (mỏm vai, giữa ngực trên) có thể chiếu trực tiếp giảm triệu chứng."
+  },
+  {
+   "q": "Khi nào ưu tiên phẫu thuật so với xạ trị ở ung thư biểu mô tế bào đáy và vảy?",
+   "a": "Cả hai đều đạt kiểm soát lâu dài > 90%; phẫu thuật cho thẩm mỹ tốt hơn theo thời gian, xạ trị bảo tồn cấu trúc/chức năng hiện có. Phẫu thuật ưu tiên ở người trẻ, đa khối u, hội chứng Gorlin (chống chỉ định xạ trị), BCC thể thâm nhiễm/xơ cứng bì, u > 6 cm, ăn mòn xương/sụn, vùng thân mình, hậu môn-sinh dục, dưới đầu gối (lưng và mông dung nạp xạ kém). Xạ trị ưu tiên ở người cao tuổi suy yếu, tránh gây mê hoặc tạo hình phức tạp ở chóp mũi, môi, quanh hốc mắt, tai."
+  },
+  {
+   "q": "Chỉ định xạ trị bổ trợ và xử trí BCC cắt bỏ chưa triệt để?",
+   "a": "Xạ trị bổ trợ khuyến cáo cho BCC/SCC cắt chưa triệt để không phẫu thuật lại được, xâm lấn quanh dây thần kinh (kể cả sau Mohs), hạch dương tính/xâm lấn ngoài bao, SCC nguy cơ cao đầu cổ (thử nghiệm TROG cho thấy thêm hóa trị hàng tuần không cải thiện kết quả ở SCC nguy cơ cao). Với BCC cắt chưa hết ở người cao tuổi không phù hợp cắt lại, 'theo dõi chờ đợi' và xạ trị khi tái phát lâm sàng đạt tỷ lệ khỏi 10 năm 90–92% (tương đương xạ trị ngay)."
+  },
+  {
+   "q": "Kỹ thuật xạ trị cho các vị trí giải phẫu đặc thù vùng mặt?",
+   "a": "Mi trên ưu tiên phẫu thuật vì xạ gây sừng hóa kết mạc sụn mi làm tổn thương giác mạc; mi dưới dùng tia X nông kèm kính che mắt kim loại bên trong. Khóe mắt trong dùng mặt nạ chì cắt khoét (không đảo ngược chảy nước mắt sống nếu u đã hủy ống lệ). Tai ưu tiên chùm tia điện tử 5–6 MeV với bolus sáp bảo vệ sụn. Mũi dùng tia X nông + nút chì lỗ mũi. Môi cần bờ ≥ 1 cm + chắn lợi chì phủ sáp, không chiếu đồng thời cả môi trên và dưới."
+  },
+  {
+   "q": "Vai trò xạ trị trong bệnh Bowen, u hắc tố, lentigo maligna và hiệu ứng abscopal?",
+   "a": "Bệnh Bowen đạt kiểm soát tại chỗ ~93%, nhưng thận trọng ở cẳng chân vì nguy cơ loét và lành thương rất chậm. U hắc tố kháng tia tương đối nên cần liều mỗi phân liều cao hơn (giảm phân liều, SRS/SABR), chủ yếu để giảm nhẹ di căn; xạ bổ trợ hạch bẹn giảm tái phát vùng nhưng gây phù bạch huyết nặng 40% và không tăng sống thêm. Phối hợp xạ trị với liệu pháp miễn dịch (ipilimumab) nhằm tìm hiệu ứng abscopal. LM và LMM đáp ứng an toàn, hiệu quả với tia X nông."
+  },
+  {
+   "q": "Xạ trị trong ung thư biểu mô tế bào Merkel, sarcoma Kaposi, DFSP và bệnh nhân ghép tạng?",
+   "a": "MCC nhạy tia: phẫu thuật cắt rộng kèm xạ trị bổ trợ nền u và vùng dẫn lưu hạch cải thiện kiểm soát tại chỗ (hóa trị bổ trợ không có lợi; bỏ xạ trị làm tăng tái phát ngay cả ở ca nguy cơ thấp). Sarcoma Kaposi nhạy liều thấp (đáp ứng hoàn toàn tới 84%), nhưng cần thận trọng phản ứng tại chỗ nặng và viêm niêm mạc. DFSP giảm tái phát với xạ bổ trợ. Bệnh nhân ghép tạng mắc nhiều SCC hơn BCC và xâm lấn mạnh hơn; không chống chỉ định xạ trị."
+  },
+  {
+   "q": "Xạ trị khu trú và liệu pháp chùm tia electron toàn bộ da (TSEBT) trong mycosis fungoides?",
+   "a": "U lympho ở da cực kỳ nhạy tia (liều thấp từ 4 Gy có thể đủ kiểm soát tại chỗ). Tại Anh, tổn thương đơn lẻ dùng 8 Gy/2 phân liều (mảng dát/mảng) hoặc 12 Gy/3 phân liều (khối u) với bờ ≥ 1 cm. Bệnh lan tỏa dùng TSEBT kỹ thuật Stanford cải biên (6 tư thế, cách máy ≥ 3 m; liều chuẩn 30–36 Gy hoặc liều thấp 12 Gy/8 phân liều ít độc tính hơn, lặp lại được); che giường móng, tinh hoàn, mắt; da đầu, tầng sinh môn, lòng bàn chân bị che khuất có thể cần chiếu bổ sung."
+  },
+  {
+   "q": "Phác đồ xạ trị cho các u lympho tế bào T và B nguyên phát ở da khác?",
+   "a": "ALCL nguyên phát ở da khu trú dùng 24–30 Gy/12–15 phân liều; u lympho T giống viêm mô mỡ dưới da khu trú dùng 40 Gy/20 phân liều. U lympho B tiến triển chậm (trung tâm nang, vùng rìa) có sống thêm 10 năm > 90%, xạ triệt căn 24–30 Gy bờ 1–1,5 cm (giảm nhẹ 2 Gy × 2). U lympho tế bào B lớn lan tỏa thể cẳng chân ác tính mạnh, cần hóa trị toàn thân trước rồi xạ trị 36–40 Gy với bờ rộng 2–5 cm."
+  },
+  {
+   "q": "Diễn tiến và xử trí phản ứng bức xạ cấp tính (viêm da bức xạ cấp tính)?",
+   "a": "Xảy ra ở mô luân chuyển nhanh (thượng bì, niêm mạc): trong phác đồ 5 ngày, da đỏ sau 5–7 ngày, bong vảy khô/ướt, đóng vảy tiết, đạt đỉnh khó chịu ở tuần 3–4 sau kết thúc, rồi tái biểu mô hóa từ quanh nang lông và lành gần hoàn toàn ở tuần 6. Viêm niêm mạc xuất hiện sớm và ngắn hơn. Xử trí: để thoáng khí, tránh chấn thương/nóng lạnh/cọ xát/rửa mạnh, tránh kem hoạt chất và kem steroid; theo dõi chốc hóa thứ phát; niêm mạc dùng paraffin mềm/nước súc miệng đơn giản hoặc rửa mũi nước muối sinh lý."
+  },
+  {
+   "q": "Biểu hiện phản ứng bức xạ muộn và xử trí tái phát khối u sau xạ trị?",
+   "a": "Phản ứng muộn biểu hiện sau 5–10 năm ở mô phân bào chậm: nhợt/tăng sắc tố, teo da, giãn mạch, xơ hóa (liên quan trực tiếp kích thước trường chiếu), mất phần phụ, nguyên bào sợi hình sao kỳ dị và tắc mạch. Hoại tử do bức xạ điển hình xảy ra sau 1–2 năm (do chấn thương/nhiễm trùng). Loét kéo dài > 6 tháng sau xạ thường báo hiệu khối u còn tồn dư; không nên chiếu lại thông thường vì u kháng tia và tăng nguy cơ hoại tử, ưu tiên phẫu thuật cắt bỏ/Mohs + ghép da."
+  },
+  {
+   "q": "Đặc điểm các khối u thứ phát liên quan đến chiếu xạ trước đó?",
+   "a": "Chiếu xạ làm tăng nguy cơ BCC và SCC (tiềm tàng tới 50 năm sau triệt tóc trị nấm da đầu); hầu hết khối u do bức xạ nên phẫu thuật cắt bỏ. AFX cũng có thể xuất hiện sau tổn thương bức xạ. Sarcoma do bức xạ (~5% tổng sarcoma, < 0,2% bệnh nhân xạ trị, tiềm tàng 5–15 năm+) thường độ ác tính cao (UPS, osteosarcoma, angiosarcoma sau xạ trị vú), liên quan tia kilovolt, liều cao và hội chứng Li–Fraumeni; tiên lượng xấu hơn sarcoma nguyên phát, điều trị chính là phẫu thuật và hóa trị, tránh chiếu xạ lại."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nam 74 tuổi có ung thư biểu mô tế bào đáy (BCC) ở vành tai dày khoảng 1,2 cm, được chỉ định xạ trị bằng chùm tia điện tử 4,5 MeV (độ sâu điều trị hữu ích khoảng 1,5 cm). Để tránh hiệu ứng bảo vệ da của chùm tia điện tử, biện pháp kỹ thuật nào cần thực hiện?",
+   "o": [
+    "Đặt bộ áp có đường kính dưới 2 cm sát trực tiếp lên khối u",
+    "Đắp vật liệu tương đương mô (sáp hoặc gạc parafin) lên khối u",
+    "Giảm năng lượng chùm tia xuống dải tia Grenz dưới 20 kV",
+    "Đặt tấm chắn chì ở phía trên bề mặt khối u thay vì phía sau"
+   ],
+   "a": 1,
+   "e": "Chùm tia điện tử tích tụ năng lượng đến đỉnh ở dưới bề mặt, nên cần đắp vật liệu tương đương mô (bolus như sáp hoặc gạc parafin) lên trên khối u để kéo đỉnh liều về phía bề mặt da. Bộ áp điện tử tối thiểu phải 4 cm²; tia Grenz không dùng cho điện tử 4,5 MeV; đặt chì phía trên sẽ chắn chùm tia vào khối u.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Để tránh hiệu ứng bảo vệ da, vật liệu tương đương mô (tissue equivalent material) chẳng hạn như sáp hoặc gạc parafin được đắp lên trên khối u"
+  },
+  {
+   "q": "Nam 69 tuổi mắc u lympho ở da lan rộng khắp vùng da đầu, không thể phẫu thuật và cần phát một liều xạ trị bề mặt đồng nhất cao trong khi bảo vệ tối đa mắt, dây thần kinh thị giác, giao thoa thị giác và não bộ. Kỹ thuật nào phù hợp nhất?",
+   "o": [
+    "Xạ trị điều biến liều (IMRT) với phân bố kiểu 'mũ bơi'",
+    "Xạ trị tia X nông 90 kV kết hợp nút chì đặt trong hốc mũi",
+    "Xạ trị điều biến liều (IMRT) với phân bố kiểu 'bít tất'",
+    "Xạ trị bằng một phân liều duy nhất tia X năng lượng 300 kV"
+   ],
+   "a": 0,
+   "e": "Kỹ thuật IMRT siêu cao thế với phân bố kiểu 'mũ bơi' cho phép phân bố liều đồng nhất khắp vùng da đầu kèm mức giảm liều nhanh chóng bên dưới, bảo vệ mắt, giao thoa thị giác và não. Phân bố kiểu 'bít tất' dùng cho bàn chân và cẳng chân; tia X nông/300 kV không tạo phân bố 3D bảo vệ não toàn diện cho cả da đầu.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "phân bố kiểu 'mũ bơi' ('bathing cap' distribution), như thấy trong Hình 24.7, cho phép phân bố liều đồng nhất trên khắp vùng da đầu với mức giảm liều nhanh chóng bên dưới các mô bề mặt"
+  },
+  {
+   "q": "Trong xạ trị ung thư da, vì sao một khối u thoái triển rất nhanh sau chiếu xạ vẫn có thể tái phát trong khi một khối u thoái triển chậm lại có thể được chữa khỏi hoàn toàn?",
+   "o": [
+    "Do tỷ lệ hấp thụ bức xạ giữa mô xương và mô mềm khác nhau",
+    "Do hiệu ứng bảo vệ da của chùm tia X kilovolt ở lớp thượng bì",
+    "Do đáp ứng phóng xạ và khả năng chữa khỏi khác nhau về động học tế bào",
+    "Do tác động của một phân liều tăng lên khi kéo dài tổng thời gian"
+   ],
+   "a": 2,
+   "e": "Khả năng đáp ứng với phóng xạ (radio-responsiveness) và khả năng chữa khỏi bằng phóng xạ (radio-curability) không giống nhau và phụ thuộc vào sự khác biệt về động học quần thể tế bào. Ngoài ra, kéo dài tổng thời gian hoặc tăng số phân liều thực tế làm giảm (không phải tăng) tác động của một liều bức xạ.",
+   "kp": 2,
+   "lvl": "hieu",
+   "ev": "Khả năng đáp ứng với phóng xạ (radio-responsiveness) và khả năng chữa khỏi bằng phóng xạ (radio-curability) là không giống nhau và phụ thuộc vào sự khác biệt về động học quần thể tế bào"
+  },
+  {
+   "q": "Nữ 45 tuổi bị chàm mạn tính dai dẳng, hỏi ý kiến về việc điều trị bằng tia Grenz. Theo hướng dẫn của NICE được trích dẫn trong chương, nhận định nào phù hợp nhất để tư vấn cho bệnh nhân?",
+   "o": [
+    "Nên dùng phổ biến như lựa chọn bước hai ngay sau khi ngừng steroid bôi tại chỗ",
+    "Có thể chỉ định lặp lại định kỳ mỗi 6 tháng để duy trì lui bệnh lâu dài ở chàm mạn",
+    "Đã chứng minh hiệu quả vượt trội và độ an toàn dài hạn so với quang trị liệu PUVA",
+    "Chỉ giới hạn ở ca kháng trị chọn lọc kỹ, tốt nhất trong thử nghiệm hoặc thu thập dữ liệu quốc gia"
+   ],
+   "a": 3,
+   "e": "NICE khuyến cáo bằng chứng về tính an toàn và hiệu quả của tia Grenz còn rất hạn chế, chỉ nên giới hạn ở những bệnh nhân viêm da được chọn lọc kỹ lưỡng vốn kháng trị với các phương pháp khác, tốt nhất trong điều kiện thử nghiệm lâm sàng hoặc ít nhất là có thu thập dữ liệu cấp quốc gia.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "những bệnh nhân được chọn lọc kỹ lưỡng vốn kháng trị với các phương pháp điều trị khác, và tốt nhất là trong điều kiện thử nghiệm lâm sàng hoặc ít nhất là có thu thập dữ liệu cấp quốc gia."
+  },
+  {
+   "q": "Nam 26 tuổi có sẹo lồi vùng dái tai tái phát nhiều lần sau tiêm steroid nội tổn thương, được lên kế hoạch phẫu thuật cắt bỏ kèm xạ trị sớm sau mổ vào vết sẹo. Để ngăn ngừa tái phát hiệu quả, tổng liều xạ trị tối thiểu cần đạt là bao nhiêu?",
+   "o": [
+    "Tổng liều dưới 500 cGy chia nhiều phân liều nhỏ trong 2 tuần",
+    "Tổng liều đạt ít nhất 900 cGy sau khi phẫu thuật cắt bỏ sẹo lồi",
+    "Tổng liều cố định 400 cGy chiếu một lần duy nhất sau 4 tuần",
+    "Tổng liều khoảng 200 cGy ở năng lượng tia Grenz dưới 15 kV"
+   ],
+   "a": 1,
+   "e": "Trong xạ trị sau cắt bỏ sẹo lồi có mối tương quan liều–đáp ứng rõ rệt: tổng liều dưới 900 cGy, bất kể cách phân liều và khoảng thời gian sau phẫu thuật, đã không ngăn ngừa được tái phát. Các phác đồ thành công thường dùng mức từ 900 cGy trở lên (hoặc cấy iridium 20 Gy ở khoảng cách 2 mm).",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Tổng liều dưới 900 cGy, bất kể cách phân liều và khoảng thời gian sau phẫu thuật, đã không ngăn ngừa được tái phát."
+  },
+  {
+   "q": "Nam 24 tuổi mắc hội chứng Gorlin có nhiều tổn thương ung thư biểu mô tế bào đáy ở vùng mặt và thân mình. Hướng xử trí nào cần lưu ý theo khuyến cáo lựa chọn phương thức điều trị?",
+   "o": [
+    "Ưu tiên phẫu thuật vì xạ trị thường có chống chỉ định trong hội chứng này",
+    "Ưu tiên xạ trị tia X nông toàn mặt để kiểm soát đồng thời nhiều khối u",
+    "Ưu tiên xạ trị giảm phân liều đơn liều 20 Gy để giảm số lần đi lại",
+    "Ưu tiên xạ trị chùm tia điện tử phối hợp bolus sáp cho toàn bộ tổn thương"
+   ],
+   "a": 0,
+   "e": "Theo Bảng 24.1, ở bệnh nhân trẻ tuổi, đa khối u và đặc biệt là hội chứng Gorlin, phẫu thuật thường được ưu tiên hơn vì xạ trị thường có chống chỉ định trong hội chứng này.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Hội chứng Gorlin (Gorlin syndrome) [22] — nơi xạ trị thường có chống chỉ định"
+  },
+  {
+   "q": "Cụ ông 86 tuổi suy yếu có một khối BCC ở má vừa được cắt bỏ đại thể nhưng mô bệnh học cho thấy còn tế bào u ở diện cắt. Phẫu thuật cắt lại không phù hợp vì thể trạng bệnh nhân kém. Nhận định nào đúng về chiến lược 'theo dõi chờ đợi' và chỉ xạ trị khi tái phát lâm sàng?",
+   "o": [
+    "Làm giảm tỷ lệ khỏi bệnh tại thời điểm 10 năm xuống ngang mức 5 năm (61%)",
+    "Bắt buộc xạ trị bổ trợ ngay lập tức vì không thể kiểm soát nếu chờ u tái phát",
+    "Là hướng hợp lý vì tỷ lệ khỏi bệnh 10 năm vẫn đạt mức 90–92%",
+    "Chỉ hợp lý nếu khối u có kèm xâm lấn quanh dây thần kinh trên mô bệnh học"
+   ],
+   "a": 2,
+   "e": "Nghiên cứu của Lui và cộng sự trên 186 ca BCC cắt chưa hoàn toàn cho thấy dù tỷ lệ khỏi 5 năm khác nhau (91% xạ ngay vs 61% theo dõi), tỷ lệ khỏi bệnh tại thời điểm 10 năm đạt 90–92% ở cả hai nhóm, nên 'theo dõi chờ đợi' và xạ trị khi tái phát lâm sàng là hợp lý ở người cao tuổi không cắt lại được.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "tỷ lệ khỏi bệnh tại thời điểm 10 năm đạt 90–92% được ghi nhận ở cả hai nhóm điều trị ngay và điều trị trì hoãn. Do đó, khi việc phẫu thuật cắt lại không phù hợp, đặc biệt là ở người cao tuổi, việc chỉ theo dõi đơn thuần và chỉ định xạ trị bổ trợ khi có tái phát trên lâm sàng có thể là một hướng xử trí hợp lý."
+  },
+  {
+   "q": "Nữ 70 tuổi có ung thư biểu mô tế bào đáy khu trú ở mi trên. Vì sao phương thức điều trị được ưu tiên cho vị trí này là phẫu thuật thay vì xạ trị?",
+   "o": [
+    "Do không thể đặt kính che mắt bảo vệ nhãn cầu bằng kim loại khi chiếu vùng mi mắt",
+    "Do tia X nông thường xuyên gây biến chứng chít hẹp mới hệ thống ống lệ mũi",
+    "Do cấu trúc sụn mi trên dễ bị hoại tử muộn ngay cả với liều xạ trị nông thấp nhất",
+    "Do sừng hóa kết mạc sụn mi gây tổn thương giác mạc thứ phát"
+   ],
+   "a": 3,
+   "e": "Mi trên là vị trí hiếm gặp của ung thư da và được điều trị tốt nhất bằng phẫu thuật, vì xạ trị có thể gây hiện tượng sừng hóa kết mạc sụn mi, dẫn đến tổn thương chấn thương thứ phát cho giác mạc. Ngược lại, mi dưới thường phù hợp với tia X nông kèm kính che mắt kim loại bên trong.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Mi trên — một vị trí hiếm gặp của ung thư da — được điều trị tốt nhất bằng phẫu thuật, vì hiện tượng sừng hóa kết mạc sụn mi (keratinisation of the tarsal conjunctiva) có thể gây ra tổn thương chấn thương thứ phát cho giác mạc."
+  },
+  {
+   "q": "Nam 55 tuổi có nhiều hạch bẹn di căn từ u hắc tố ác tính đã được phẫu thuật nạo vét hạch và được hội chẩn cân nhắc xạ trị bổ trợ vùng bẹn. Theo dữ liệu thử nghiệm TROG, điều quan trọng nào cần thông tin cho bệnh nhân?",
+   "o": [
+    "Giảm thất bại vùng nhưng gây phù bạch huyết nặng 40% và không tăng sống thêm",
+    "Cải thiện rõ rệt thời gian sống thêm toàn bộ và gần như không có phù bạch huyết",
+    "Không có tác dụng giảm tỷ lệ tái phát tại vùng ở thời điểm theo dõi 6 năm",
+    "Thay thế hoàn toàn nhu cầu phẫu thuật nạo vét hạch ở bệnh nhân có nhiều hạch"
+   ],
+   "a": 0,
+   "e": "Thử nghiệm TROG cho thấy xạ trị bổ trợ sau nạo hạch ở bệnh nhân nguy cơ thất bại vùng cao giúp giảm nguy cơ thất bại tại vùng ở thời điểm trung vị 6 năm, nhưng có tỷ lệ mới mắc cao (40%) phù bạch huyết nặng ở vùng bẹn và không có lợi ích về sống thêm không tái phát hay sống thêm toàn bộ.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Thử nghiệm TROG đã báo cáo rằng những bệnh nhân có nguy cơ thất bại tại vùng (được định nghĩa là có nhiều hạch, hạch lớn hoặc lan tràn ngoài bao hạch) được phân nhóm ngẫu nhiên để nhận xạ trị bổ trợ có nguy cơ thất bại như vậy thấp hơn ở thời điểm theo dõi trung vị 6 năm so với những người không nhận xạ trị bổ trợ. Tuy nhiên, có tỷ lệ mới mắc cao (40%) của tình trạng phù bạch huyết nặng ở những bệnh nhân được điều trị tại vùng bẹn và không có lợi ích về thời gian sống thêm không tái phát hoặc thời gian sống thêm toàn bộ."
+  },
+  {
+   "q": "Nam 76 tuổi vừa được phẫu thuật cắt rộng quy ước một khối ung thư biểu mô tế bào Merkel (MCC) đường kính 2,5 cm ở vùng má (chưa thực hiện phẫu thuật Mohs triệt để). Chiến lược điều trị bổ trợ nào đã được chứng minh giúp cải thiện kiểm soát tại chỗ?",
+   "o": [
+    "Hóa trị bổ trợ toàn thân đơn thuần không cần xạ trị vào nền khối u",
+    "Xạ trị bổ trợ hậu phẫu vào vị trí khối u nguyên phát và vùng dẫn lưu hạch",
+    "Theo dõi đơn thuần không xạ trị vì MCC ở vùng đầu cổ có tỷ lệ tái phát rất thấp",
+    "Xạ trị bổ trợ chỉ khu trú vào sẹo mổ tại chỗ, tránh chiếu xạ vùng dẫn lưu hạch"
+   ],
+   "a": 1,
+   "e": "MCC có xu hướng tái phát tại chỗ sau phẫu thuật cắt bỏ quy ước; nhiều nghiên cứu chứng minh cải thiện kiểm soát tại chỗ khi phối hợp phẫu thuật cắt rộng và xạ trị bổ trợ hậu phẫu vào vị trí nguyên phát và vùng dẫn lưu hạch tại chỗ, trong khi hóa trị bổ trợ không mang lại lợi ích.",
+   "kp": 9,
+   "lvl": "nho",
+   "ev": "khả năng kiểm soát tại chỗ được cải thiện hiện đã được chứng minh trong một số lượng lớn các nghiên cứu bằng sự phối hợp giữa phẫu thuật cắt rộng và xạ trị bổ trợ hậu phẫu vào vị trí khối u nguyên phát và vùng dẫn lưu hạch tại chỗ."
+  },
+  {
+   "q": "Nam 62 tuổi mắc mycosis fungoides giai đoạn mảng lan tỏa kháng PUVA, được chỉ định liệu pháp chùm tia electron toàn bộ da (TSEBT) theo kỹ thuật Stanford cải biên (sáu tư thế đứng). Những vùng giải phẫu nào thường bị che chắn tương đối và có thể cần chiếu xạ bổ sung?",
+   "o": [
+    "Cổ tay, cổ chân và hai vành tai ngoài",
+    "Mặt trước ngực, vùng lưng trên và hai cánh tay",
+    "Vùng da đầu, tầng sinh môn và lòng bàn chân",
+    "Vùng mặt, mặt trước đùi và mặt trước cẳng chân"
+   ],
+   "a": 2,
+   "e": "Kỹ thuật Stanford dẫn đến sự che chắn tương đối ở vùng da đầu, tầng sinh môn và lòng bàn chân nên các vùng này có thể cần điều trị bổ sung. Ngược lại, cổ tay, cổ chân và tai nhận liều cao hơn nên có thể cần được che chắn.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Kỹ thuật Stanford dẫn đến việc che chắn tương đối ở vùng da đầu, tầng sinh môn và lòng bàn chân, do đó các vùng này có thể cần được điều trị bổ sung."
+  },
+  {
+   "q": "Nữ 79 tuổi được chẩn đoán u lympho tế bào B lớn lan tỏa nguyên phát ở da, thể cẳng chân (leg type). Do đặc điểm diễn tiến ác tính mạnh và hay tổn thương ngoài da, phác đồ phối hợp chuẩn được khuyến cáo là gì?",
+   "o": [
+    "Xạ trị triệt căn đơn độc liều 24–30 Gy với bờ an toàn 1–1,5 cm, không cần hóa trị",
+    "Xạ trị tia X nông đơn độc tổng liều 8 Gy chia làm hai phân liều",
+    "Xạ trị giảm nhẹ với tổng liều 4 Gy chia làm hai phân liều (2 Gy × 2)",
+    "Hóa trị toàn thân trước, tiếp theo là xạ trị vào tổn thương 36–40 Gy bờ 2–5 cm"
+   ],
+   "a": 3,
+   "e": "Khác với u lympho B trung tâm nang và vùng rìa tiến triển chậm (xạ trị 24–30 Gy bờ 1–1,5 cm), u lympho tế bào B lớn lan tỏa thể cẳng chân ác tính mạnh và hay có tổn thương ngoài da nên cần hóa trị toàn thân tiếp theo bằng xạ trị vào tổn thương (36–40 Gy) với bờ an toàn rộng 2–5 cm.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Do đó, hóa trị toàn thân được chỉ định và tiếp theo là xạ trị vào tổn thương (36–40 Gy) với bờ an toàn rộng rãi từ 2–5 cm."
+  },
+  {
+   "q": "Nam 71 tuổi đang ở tuần thứ 3 sau khi kết thúc xạ trị tia X nông 5 phân liều cho một khối BCC ở má, hiện vùng chiếu xạ đỏ, bong vảy ướt nhẹ và rát. Hướng dẫn chăm sóc tại chỗ nào phù hợp nhất?",
+   "o": [
+    "Để vùng da thoáng khí, tránh cọ xát/rửa mạnh và tránh bôi kem steroid hay kem có hoạt chất",
+    "Thoa kem steroid hoạt lực mạnh hằng ngày kết hợp băng kín để rút ngắn thời gian lành thương",
+    "Rửa xà phòng và chà xát vùng vảy tiết hai lần mỗi ngày để loại bỏ hoàn toàn tế bào bong tróc",
+    "Chườm nóng hoặc chườm đá trực tiếp lên vùng da đang bong vảy ướt để giảm phản ứng viêm"
+   ],
+   "a": 0,
+   "e": "Trong xử trí viêm da bức xạ cấp tính, vùng da cần được để thoáng khí tối đa, tránh chấn thương, nhiệt độ quá nóng/lạnh, cọ xát, rửa mạnh lặp lại và tránh kem có hoạt chất kể cả kem steroid vì dễ làm tổn thương tế bào tạo dòng đang tái tạo; chỉ rửa bình thường khi vùng da đã khô và đóng vảy tiết.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Vùng da này cần được để thoáng khí tối đa có thể và được bảo vệ khỏi chấn thương, nhiệt độ quá nóng hoặc quá lạnh, sự kích ứng do các loại kem hoặc thuốc mỡ có chứa hoạt chất, sự cọ xát vật lý hoặc việc rửa mạnh và lặp đi lặp lại nhiều lần, vì tất cả những yếu tố này đều có thể làm tổn thương các tế bào tạo dòng đang tái tạo và dẫn đến loét. Các loại kem steroid tốt nhất cũng nên tránh sử dụng."
+  },
+  {
+   "q": "Nam 75 tuổi từng xạ trị triệt căn một khối SCC vùng mặt cách đây 8 tháng, nay vẫn còn một vết loét không lành tại trung tâm vùng chiếu xạ. Nhận định lâm sàng và hướng xử trí phù hợp nhất là gì?",
+   "o": [
+    "Đây là phản ứng bức xạ cấp tính bình thường đang tái biểu mô hóa, chỉ cần bôi kem kháng sinh",
+    "Loét kéo dài trên 6 tháng thường đồng nghĩa u còn tồn dư, nên đánh giá phẫu thuật cắt bỏ/Mohs",
+    "Cần chỉ định ngay một đợt xạ trị tia X nông liều đầy đủ lặp lại vào đúng vết loét",
+    "Đây chắc chắn là hoại tử bức xạ muộn lành tính diện rộng nên chỉ cần theo dõi bảo tồn"
+   ],
+   "a": 1,
+   "e": "Tình trạng loét kéo dài hơn 6 tháng sau điều trị thông thường đồng nghĩa với việc khối u vẫn còn tồn dư. Không chỉ định chiếu xạ lại thông thường vì u đã tương đối kháng tia và tăng nguy cơ hoại tử; phẫu thuật cắt bỏ/Mohs kèm ghép da là hướng cứu vãn phù hợp.",
+   "kp": 13,
+   "lvl": "hieu",
+   "ev": "Tình trạng loét kéo dài hơn 6 tháng sau điều trị thông thường đồng nghĩa với việc khối u vẫn còn tồn dư. Một số chuyên gia cho rằng một lý do để tránh xạ trị nguyên phát là vì phẫu thuật cứu vãn (surgical salvage) sẽ khó khăn hơn sau khi điều trị thất bại, nhưng nếu bệnh nhân được chuyển tuyến ở giai đoạn sớm, việc cắt bỏ vùng da đã chiếu xạ và ghép da thông thường vẫn có thể thực hiện được. Phẫu thuật Mohs có thể mang lại kết quả tốt nhất trong những trường hợp này."
+  },
+  {
+   "q": "Theo chương sách, đặc điểm dịch tễ và lâm sàng nào đúng nhất về sarcoma do bức xạ gây ra (radiation-induced sarcoma)?",
+   "o": [
+    "Chiếm khoảng 15% tổng số sarcoma và điển hình xuất hiện trong vòng 1–2 năm sau xạ trị",
+    "Thường có độ ác tính thấp, tiên lượng tốt hơn sarcoma nguyên phát và ưu tiên chiếu xạ lại",
+    "Chiếm khoảng 5% tổng số sarcoma, xảy ra ở dưới 0,2% bệnh nhân xạ trị, tiềm tàng 5–15 năm+",
+    "Liên quan nhiều hơn với xạ trị điện thế megavolt liều thấp và không liên quan hội chứng Li–Fraumeni"
+   ],
+   "a": 2,
+   "e": "Sarcoma do bức xạ chiếm ước tính khoảng 5% tổng số sarcoma, xảy ra ở dưới 0,2% bệnh nhân từng xạ trị, tiềm tàng 5–15 năm hoặc lâu hơn, độ ác tính cao và tiên lượng xấu hơn sarcoma nguyên phát (liên quan tia kilovolt, liều cao, Li–Fraumeni; điều trị chính là phẫu thuật và hóa trị, tránh chiếu lại).",
+   "kp": 14,
+   "lvl": "nho",
+   "ev": "Các sarcoma do xạ trị gây ra (radiation-induced sarcoma) chiếm ước tính khoảng 5% tổng số các sarcoma và xảy ra ở dưới 0,2% số bệnh nhân đã từng được xạ trị. Trẻ em nhạy cảm hơn với việc phát triển ung thư do bức xạ gây ra. Có thể có một giai đoạn tiềm ẩn kéo dài với việc các sarcoma xuất hiện sau điều trị 5–15 năm hoặc thậm chí lâu hơn."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c024_10",
+   "img": "c024_10",
+   "kind": "lamsang",
+   "q": "Người bệnh có teo da, biến đổi sắc tố, rụng tóc, giãn mạch và đa ung thư biểu mô tế bào đáy ở da đầu nhiều thập kỷ sau điều trị bệnh nấm da (hắc lào) bằng bức xạ. Hướng xử trí ưu tiên cho các khối u da này là gì?",
+   "o": [
+    "Phẫu thuật cắt bỏ các khối ung thư biểu mô tế bào đáy do bức xạ gây ra",
+    "Chiếu xạ bổ sung bằng chùm tia X nông liều cao vào toàn bộ vùng da đầu teo",
+    "Theo dõi định kỳ kết hợp bôi steroid hoạt lực mạnh kéo dài để tránh sẹo xấu",
+    "Chỉ định áp lạnh lặp lại nhiều lần toàn bộ vùng da đầu thay cho phẫu thuật"
+   ],
+   "a": 0,
+   "e": "Hình 24.9 minh họa di chứng muộn sau điều trị bức xạ cho bệnh nấm da (teo da, biến đổi sắc tố, rụng tóc, giãn mạch và đa BCC). Hầu hết các khối u do bức xạ gây ra nên được phẫu thuật cắt bỏ thay vì chiếu xạ lại lên vùng da đã tổn thương bức xạ.",
+   "cap": "Hình 24.9: Di chứng muộn sau điều trị bức xạ cho bệnh nấm da (hắc lào / ringworm) – teo da, biến đổi sắc tố, rụng tóc, giãn mạch và đa ung thư biểu mô tế bào đáy.",
+   "ev": "Hầu hết các khối u do bức xạ gây ra nên được phẫu thuật cắt bỏ."
+  },
+  {
+   "id": "c024_12",
+   "img": "c024_12",
+   "kind": "lamsang",
+   "q": "Hình lâm sàng cho thấy ung thư biểu mô tế bào vảy (SCC) ở vùng lưng và vùng mông. Vì sao các vị trí này được đánh giá là không phù hợp để xạ trị?",
+   "o": [
+    "Do nguy cơ hoại tử xương chậu và cột sống bên dưới xảy ra rất cao ở liều chuẩn",
+    "Do dung nạp kém hơn và dễ xảy ra phản ứng cấp đau đớn, nhiễm trùng, chậm lành",
+    "Do năng lượng tia X nông không thể xuyên tới lớp thượng bì ở vùng thân mình",
+    "Do tổn thương SCC ở lưng và mông thường lan dọc niêm mạc rộng khó xác định bờ"
+   ],
+   "a": 1,
+   "e": "Như mô tả trong Hình 24.11, SCC ở vùng lưng và vùng mông không phù hợp để xạ trị vì các vị trí này dung nạp xạ trị kém hơn và dễ xảy ra các phản ứng cấp tính gây đau đớn, nhiễm trùng và chậm lành thương.",
+   "cap": "Hình 24.11: (a) Ung thư biểu mô tế bào vảy (SCC) ở vùng lưng và (b) SCC ở vùng mông không phù hợp để xạ trị. Những vị trí này dung nạp xạ trị kém hơn và dễ xảy ra các phản ứng cấp tính gây đau đớn, nhiễm trùng và chậm lành thương.",
+   "ev": "Những vị trí này dung nạp xạ trị kém hơn và dễ xảy ra các phản ứng cấp tính gây đau đớn, nhiễm trùng và chậm lành thương."
+  },
+  {
+   "id": "c024_07",
+   "img": "c024_07",
+   "kind": "sodo",
+   "q": "Sơ đồ phân bố liều xạ trị kiểu 'mũ bơi' bằng IMRT được thiết kế nhằm đạt mục tiêu lâm sàng và phân bố liều nào?",
+   "o": [
+    "Tăng tối đa liều chiếu trực tiếp vào nhãn cầu để phòng ngừa di căn nội nhãn",
+    "Tập trung liều cao nhất vào nhu mô não sâu và giảm dần liều ra phía da đầu",
+    "Phát liều cao đồng nhất tới da đầu nhưng giữ liều tối thiểu tới mắt và não bộ",
+    "Giới hạn tia xạ ở độ sâu 1 cm cho toàn bộ da cơ thể từ đầu tới lòng bàn chân"
+   ],
+   "a": 2,
+   "e": "Phân bố kiểu 'mũ bơi' bằng IMRT giúp đạt liều xạ trị cao đồng nhất tới vùng da đầu trong khi liều giảm dần nhanh chóng vào sâu, giữ liều tối thiểu tới mắt, dây thần kinh thị giác, giao thoa thị giác và não bộ.",
+   "cap": "Hình 24.7: (a) Phân bố kiểu 'mũ bơi' cho thấy liều xạ trị tối thiểu tới mắt, dây thần kinh thị giác và giao thoa thị giác. (b) Phân bố kiểu 'mũ bơi' cho thấy liều xạ trị cao tới vùng da đầu và liều giảm dần tới não bộ.",
+   "ev": "Hình 24.7: (a) Phân bố kiểu 'mũ bơi' cho thấy liều xạ trị tối thiểu tới mắt, dây thần kinh thị giác và giao thoa thị giác. (b) Phân bố kiểu 'mũ bơi' cho thấy liều xạ trị cao tới vùng da đầu và liều giảm dần tới não bộ."
+  },
+  {
+   "id": "c024_03",
+   "img": "c024_03",
+   "kind": "sodo",
+   "q": "Ý nghĩa lâm sàng của đặc tính 'đỉnh Bragg' trên đường cong liều theo độ sâu của chùm tia proton trong điều trị ung thư da vùng đầu cổ phức tạp là gì?",
+   "o": [
+    "Liều tập trung cao nhất ngay trên bề mặt thượng bì rồi giảm dần theo hàm mũ",
+    "Liều giữ nguyên không đổi suốt chiều dày mô nên xuyên hoàn toàn qua nền sọ",
+    "Liều tích tụ cực đại tại bề mặt khi đắp bolus sáp parafin để tránh bảo vệ da",
+    "Liều đạt đỉnh tại đích khối u rồi giảm nhanh, bảo vệ hốc mắt, tủy sống, nền sọ"
+   ],
+   "a": 3,
+   "e": "Đường cong liều của proton có đỉnh Bragg tại điểm mô xác định rồi giảm liều rất nhanh ở cuối đường cong, cho phép phát liều cao tới khối u và liều rất thấp hoặc bằng không tới mô lành, bảo vệ các cơ quan quan trọng lân cận như hốc mắt, tủy sống và nền sọ.",
+   "cap": "Hình 24.3: Đường cong liều theo độ sâu của proton. Tái bản có sự cho phép từ Nature Publishing Group.",
+   "ev": "Đặc tính của đường cong liều theo độ sâu của chùm tia proton là độc nhất ở chỗ liều đạt đỉnh (còn được gọi là đỉnh Bragg [Bragg peak]) tại một điểm mô xác định rõ, và cho phép giảm liều nhanh chóng ở cuối đường cong giải phóng năng lượng (Hình 24.3). Điều này cho phép phân bố hiệu quả liều bức xạ cao tới các tế bào khối u và liều rất thấp hoặc bằng không tới các tế bào bình thường, giúp bảo vệ các cấu trúc quan trọng lân cận như hốc mắt, tủy sống và nền sọ khỏi tổn thương thứ phát do xạ trị."
+  }
+ ]
+}

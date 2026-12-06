@@ -1,0 +1,401 @@
+{
+ "ch": 99,
+ "section": 9,
+ "title_vi": "Xuất huyết",
+ "title_en": "Purpura",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân biệt ba cơ chế sinh bệnh của xuất huyết (chảy máu đơn thuần, chảy máu do viêm, tắc nghẽn/thiếu máu cục bộ) và cách đánh giá lâm sàng ban đầu",
+  "Chẩn đoán phân biệt các rối loạn tiểu cầu, nguyên nhân mạch máu không do giảm tiểu cầu và năm biến thể bệnh da xuất huyết có sắc tố",
+  "Nhận biết các hội chứng tắc vi mạch do nút tiểu cầu (hoại tử do heparin, tăng tiểu cầu tiên phát/đa hồng cầu nguyên phát) và rối loạn tạo gel lạnh",
+  "Xác định các hội chứng thuyên tắc (cholesterol, oxalat, u nhầy) và bệnh đông máu toàn thân (hoại tử do warfarin, xuất huyết bùng phát, hội chứng kháng phospholipid)",
+  "Chẩn đoán và định hướng xử trí hội chứng Sneddon, teo trắng (livedoid vasculopathy), bệnh Degos, calciphylaxis và xuất huyết do ánh nắng"
+ ],
+ "read": [
+  {
+   "t": "Giới thiệu, đánh giá hình thái và phân loại cơ chế xuất huyết (Introduction and classification)"
+  },
+  {
+   "t": "Xuất huyết do giảm tiểu cầu, rối loạn chức năng tiểu cầu và tăng tiểu cầu (Platelet disorders)"
+  },
+  {
+   "t": "Nguyên nhân mạch máu không do giảm tiểu cầu và chảy máu vật lý/nhân tạo (Non-thrombocytopenic vascular causes & physical bleeding)"
+  },
+  {
+   "t": "Xuất huyết tăng gamma globulin máu Waldenström (Waldenström hypergammaglobulinaemic purpura)"
+  },
+  {
+   "t": "Các bệnh da xuất huyết có sắc tố / viêm mao mạch (Pigmented purpuric dermatoses)"
+  },
+  {
+   "t": "Tắc vi mạch do nút tiểu cầu: Hoại tử do heparin và tăng tiểu cầu trong ET/PV (Platelet plugging)"
+  },
+  {
+   "t": "Các rối loạn tạo gel lạnh/ngưng kết lạnh và thuyên tắc mạch (Cryogelling disorders & emboli)"
+  },
+  {
+   "t": "Bệnh đông máu toàn thân: Protein C/S, hoại tử do warfarin, xuất huyết bùng phát và APLS (Systemic coagulopathies)"
+  },
+  {
+   "t": "Bệnh đông máu mạch máu: Hội chứng Sneddon, teo trắng, bệnh Degos, calciphylaxis và xuất huyết do ánh nắng"
+  }
+ ],
+ "points": [
+  {
+   "q": "Ba cơ chế sinh bệnh chính của xuất huyết và hình thái tổn thương tương ứng?",
+   "a": "1) Chảy máu đơn thuần: dát xuất huyết không viêm hoặc khối máu tụ. 2) Chảy máu do viêm: hồng ban tăng dần trong 24–36 giờ đầu kèm xuất huyết, thường sờ thấy được (viêm mạch); sinh thiết nên lấy tổn thương dưới 48 giờ. 3) Tắc nghẽn/thiếu máu cục bộ: hồng ban tối thiểu hoặc không có, không sờ thấy trừ khi tạo vảy hoại tử, điển hình là xuất huyết dạng lưới/hình sao không viêm. Soi kính (diascopy) giúp phân biệt giãn mạch (biến mất khi ấn) với xuất huyết."
+  },
+  {
+   "q": "Phân biệt đặc điểm lâm sàng giữa rối loạn tiểu cầu và rối loạn đông máu?",
+   "a": "Giảm tiểu cầu thường gây chấm xuất huyết (1–2 mm), chỉ gây chảy máu lan rộng khi tiểu cầu rất thấp. Rối loạn đông máu gây mảng bầm máu (ecchymoses) nhiều hơn chấm xuất huyết; haemophilia có thể biểu hiện khối máu tụ, tràn máu khớp. Rối loạn chức năng tiểu cầu gồm thể bẩm sinh (Hermansky–Pudlak kèm bạch tạng mắt da; suy nhược Glanzmann thiếu GpIIb/IIIa; Bernard–Soulier thiếu GpIb/IX/V) và mắc phải. Tăng tiểu cầu (> 1000 × 10^9/L) có thể gây cả huyết khối lẫn chảy máu nghịch lý."
+  },
+  {
+   "q": "Phân biệt bệnh mạch da đầu chi (Acroangiodermatitis) với Sarcoma Kaposi và đặc điểm xuất huyết do gắng sức?",
+   "a": "Acroangiodermatitis (pseudo-Kaposi) xảy ra do suy tĩnh mạch hoặc dị dạng mạch máu (Klippel–Trenaunay), tạo dát/mảng màu vàng hoàng thổ–nâu (hemosiderin) ở cẳng chân/mu bàn chân. Nhuộm CD34 phân biệt với sarcoma Kaposi: CD34 nhuộm tế bào hình thoi quanh mạch trong Kaposi nhưng chỉ nhuộm tế bào nội mô trong acroangiodermatitis. Xuất huyết do gắng sức là viêm mạch hủy bạch cầu ở cẳng chân sau đứng lâu/vận động, nặng hơn khi trời nóng, vớ ép y khoa có thể giúp ích."
+  },
+  {
+   "q": "Các hội chứng xuất huyết do giảm nâng đỡ mạch máu, vỡ tĩnh mạch ngón tay và chấn thương vật lý?",
+   "a": "Xuất huyết do ánh nắng (Bateman) và do corticosteroid gây dát xuất huyết tím sẫm sau chấn thương nhẹ trên nền da teo. Hội chứng Achenbach (khối máu tụ ngón tay kịch phát) gây bầm đau tái phát ở lòng bàn tay/mặt lòng ngón do vỡ tĩnh mạch, dễ nhầm Raynaud. Bệnh scorbut có chấm xuất huyết quanh nang lông, lông xoắn 'nút mở chai', chảy máu nướu, mảng bầm lớn chai cứng như gỗ. Gót chân đen (talon noir) do lực trượt cắt mao mạch nhú bì khi chơi thể thao; lớp sừng chứa chất nguồn gốc hemoglobin (Perls âm tính, benzidine dương tính), gọt nhẹ lớp sừng giúp loại trừ u hắc tố."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, xét nghiệm và bệnh liên quan của xuất huyết tăng gamma globulin máu Waldenström?",
+   "a": "Đặc trưng bởi các đợt chấm và dát xuất huyết tái phát ở cẳng chân kèm cảm giác bỏng rát/châm chích, nặng hơn khi đứng lâu hoặc mặc chật; tăng gamma globulin máu đa dòng, ESR tăng cao, phức hợp miễn dịch chứa yếu tố dạng thấp IgG hoặc IgA. Liên quan chặt với hội chứng Sjögren, lupus ban đỏ, sarcoidosis; sự hiện diện kháng thể kháng Ro (SS-A) và La (SS-B) gợi ý cao phát triển bệnh mô liên kết tự miễn."
+  },
+  {
+   "q": "Phân biệt năm biến thể chính của bệnh da xuất huyết có sắc tố (viêm mao mạch)?",
+   "a": "1) Bệnh Schamberg (~50%): phổ biến nhất, dát đỏ-cam với chấm xuất huyết dạng 'tiêu cayenne' và mảng vàng-nâu ở cẳng chân. 2) Xuất huyết ngứa Doucas–Kapetanakis (~10%): dát/sẩn có vảy và ngứa dữ dội. 3) Gougerot–Blum (~5%): phối hợp tổn thương giống Schamberg với sẩn dày dạng lichen nâu đỏ. 4) Lichen aureus (~10%): mảng khu trú dai dẳng màu vàng kim/rỉ sét thường trên tĩnh mạch giãn. 5) Bệnh Majocchi (~5%): mảng hình nhẫn 1–3 cm lan ra ngoài ở thanh thiếu niên/nữ trẻ. Mô học: hẹp lòng mạch, sưng nội mô, thâm nhiễm lympho T CD4+, lắng đọng hemosiderin; DIF thường âm tính."
+  },
+  {
+   "q": "Cơ chế, chẩn đoán và xử trí hoại tử da do heparin (HIT type II)?",
+   "a": "Xảy ra ở 1–5% người dùng heparin (heparin không phân đoạn nguy cơ cao gấp 3 lần LMWH), thường qua trung gian kháng thể IgG kháng phức hợp PF4/heparin gây hoạt hóa và kết tập tiểu cầu. Tiểu cầu giảm > 50% so với nền (tốt hơn ngưỡng tuyệt đối) sau 5–10 ngày dùng thuốc; xuất hiện mảng xuất huyết đau, ranh giới rõ, rìa dạng lưới tại vị trí tiêm dưới da. Xử trí: ngừng heparin ngay, chuyển sang thuốc ức chế thrombin trực tiếp (argatroban, bivalirudin); KHÔNG thay bằng warfarin vì có thể gây hoại thư chi do tĩnh mạch."
+  },
+  {
+   "q": "Biểu hiện da và nguyên tắc điều trị tăng tiểu cầu tiên phát (ET) và đa hồng cầu nguyên phát (PV)?",
+   "a": "90% ET có đột biến JAK2/CALR và 100% PV có đột biến JAK2. Nghịch lý có cả huyết khối và chảy máu; biểu hiện da gồm mạng xanh tím, tím tái đỏ hồng (đặc trưng PV), loét, hoại thư và đau đỏ đầu chi (erythromelalgia: bỏng rát kịch phát kích hoạt khi tiếp xúc ấm). Aspirin rất hiệu quả trong đau đỏ đầu chi do tăng tiểu cầu. Xử trí: trích máu giữ Hct < 45% + aspirin ở PV; nguy cơ cao (tuổi > 60 hoặc tiền sử huyết khối) dùng hydroxyurea; ruxolitinib (ức chế JAK1/2) giúp giảm ngứa và lách to trong PV."
+  },
+  {
+   "q": "Phân biệt các rối loạn tạo gel lạnh và ngưng kết lạnh (cryoglobulin, cryofibrinogen, ngưng kết tố lạnh)?",
+   "a": "Cryoglobulin type I (10–15%): Ig đơn dòng (IgG/IgM), liên quan đa u tủy/Waldenström, gây nút hyalin tắc mạch không viêm và xuất huyết dạng lưới đầu chi (tai, mũi, bàn chân). Type II và III (hỗn hợp): phức hợp miễn dịch (có yếu tố dạng thấp), >50% liên quan HCV, giảm C4, gây viêm mạch phức hợp miễn dịch và tam chứng Meltzer (xuất huyết sờ thấy, suy nhược, đau khớp). Cryofibrinogen phải xét nghiệm bằng huyết tương (không dùng huyết thanh vì bị phân cắt thành fibrin). Ngưng kết tố lạnh (thường IgM ngũ phân sau Mycoplasma) gây ngưng kết hồng cầu khi lạnh."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, mô bệnh học và yếu tố khởi phát của thuyên tắc cholesterol?",
+   "a": "Thường gặp ở nam >= 50 tuổi có xơ vữa động mạch; khởi phát sau chụp/can thiệp mạch, tiêu sợi huyết (vài giờ–vài ngày) hoặc dùng thuốc chống đông (thường sau >= 2 tháng). Gây 'hội chứng ngón chân xanh' (blue toe syndrome — lưu ý hội chứng ngón chân xanh khi dùng warfarin là thuyên tắc cholesterol chứ không phải hoại tử da do warfarin). Hai tam chứng kinh điển: (1) đau chân + mạng xanh tím + mạch ngoại biên bảo tồn; (2) mạng xanh tím + suy thận + tăng bạch cầu ái toan (tới 80% ca). Mô học: khe hở thuôn dài trong tiểu động mạch ranh giới trung–hạ bì do tinh thể hòa tan."
+  },
+  {
+   "q": "Cơ chế và biểu hiện lâm sàng của hoại tử da do warfarin và xuất huyết bùng phát (purpura fulminans)?",
+   "a": "Protein C (bán thải ~5 giờ) và yếu tố VII bị warfarin ức chế sớm hơn protein S và các yếu tố tiền đông II, IX, X, tạo khoảng thời gian tăng đông thoáng qua (nhất là khi dùng liều nạp >= 10 mg không kèm heparin). Hoại tử do warfarin đau đột ngột ngày 3–5 ở vùng nhiều mỡ (vú, hông, mông, đùi), tiến triển bọng nước/vảy hoại tử; xử trí bằng ngừng warfarin, dùng heparin và đậm đặc protein C. Xuất huyết bùng phát gặp ở trẻ sơ sinh (thiếu protein C/S đồng hợp tử trong 5 ngày đầu), sau nhiễm trùng (VZV, liên cầu với kháng thể kháng protein S) và phổ biến nhất là DIC do nhiễm trùng huyết (não mô cầu)."
+  },
+  {
+   "q": "Tiêu chuẩn chẩn đoán, miễn dịch học và xử trí hội chứng kháng thể kháng phospholipid (APLS)?",
+   "a": "Chẩn đoán cần >= 1 tiêu chuẩn lâm sàng (huyết khối mạch máu hoặc biến chứng thai kỳ) và >= 1 tiêu chuẩn xét nghiệm (kháng thể kháng cardiolipin IgG/IgM mức trung bình–cao, chất chống đông lupus kéo dài aPTT/dRVVT, hoặc kháng β2-GPI > bách phân vị 99) dương tính >= 2 lần cách nhau >= 12 tuần. IgG kháng domain I của β2-GPI có tính sinh huyết khối cao nhất. Da biểu hiện mạng xanh tím, teo trắng, loét chân, tai sưng đỏ hai bên. Sau huyết khối: dùng heparin rồi warfarin dài hạn (DOAC chưa chứng minh lợi ích); hydroxychloroquine có tác dụng bảo vệ ở bệnh nhân lupus."
+  },
+  {
+   "q": "Đặc điểm nhận biết và hướng dẫn sinh thiết trong hội chứng Sneddon?",
+   "a": "Gồm mạng xanh tím dạng cành cây (livedo racemosa — các vòng tròn không hoàn chỉnh, bản rộng) kèm tổn thương mạch máu não (TIA, đột quỵ, đau nửa đầu, sa sút trí tuệ muộn); có thể do đột biến gen CECR1 (mã hóa adenosine deaminase 2) hoặc chồng lấp APLS. Sinh thiết giàu thông tin nhất lấy từ trung tâm trông bình thường của vùng mạng lưới thay vì vùng 'đường phân nước' ngoại vi, và nên lấy nhiều mẫu. Xử trí: tránh hút thuốc và thuốc tránh thai đường uống, kiểm soát tăng huyết áp/lipid/đái tháo đường; không dùng corticoid hay ức chế miễn dịch."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và mô bệnh học của bệnh mạch máu dạng mạng xanh tím / teo trắng (Livedoid vasculopathy / Atrophie blanche)?",
+   "a": "Gặp chủ yếu ở phụ nữ với các vết loét hình đục lỗ (punched-out) dai dẳng, rất đau ở hai cẳng chân/quanh mắt cá chân kèm livedo racemosa, lành để lại sẹo trắng như sứ bao quanh bởi giãn mao mạch (teo trắng). Đây là bệnh tắc mạch vi tuần hoàn (liên quan APLS, yếu tố V Leiden, tăng áp lực tĩnh mạch) chứ không phải viêm mạch nguyên phát. Mô học đặc trưng: dày lên và biến đổi kính hóa (hyaline) thành mạch trung bì nông kèm lắng đọng fibrin/huyết khối trong lòng mạch."
+  },
+  {
+   "q": "Phân biệt bệnh sẩn teo ác tính (Degos) và bệnh tiểu động mạch vôi hóa do ure huyết (Calciphylaxis)?",
+   "a": "Bệnh Degos: sẩn hồng/đỏ ở thân mình và gốc chi nhanh chóng hoại tử lõm giữa thành trung tâm trắng như sứ kèm viền giãn mao mạch; mô học biến đổi xơ cứng 'hình chêm' trung bì và lắng đọng mucin; thể toàn thân gây thủng ruột tử vong và nhồi máu não. Calciphylaxis (hay gặp ở suy thận giai đoạn cuối chạy thận nhân tạo): mảng xuất huyết đau dạng lưới/sao ở chi dưới/bụng/đùi/vú, tiến triển chai cứng như gỗ và vảy hoại tử, tử vong 1 năm 45–80%; mô học vôi hóa lớp áo giữa mạch nhỏ dưới da; xử trí ngừng warfarin/calci/vitamin D và truyền natri thiosunfat."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nam 62 tuổi xuất hiện đột ngột các mảng xuất huyết dạng lưới ở đùi, không sờ thấy, bề mặt có hồng ban tối thiểu và bắt đầu có vùng hoại tử trung tâm. Theo phân loại cơ chế sinh bệnh xuất huyết của Rook, nhận định nào phù hợp nhất với hình thái lâm sàng này?",
+   "o": [
+    "Tắc nghẽn/thiếu máu cục bộ, vì tổn thương không viêm, không sờ thấy (trước khi tạo vảy hoại tử) và có xu hướng dạng lưới hoặc phân nhánh",
+    "Chảy máu do viêm (viêm mạch), vì viêm mạch thường khởi phát với hồng ban tối thiểu và luôn tạo xuất huyết dạng lưới không sờ thấy",
+    "Chảy máu đơn thuần do giảm tiểu cầu, vì tổn thương dạng dát không viêm và không sờ thấy đặc trưng cho hoại tử trung tâm",
+    "Xuất huyết tăng áp lực trong lòng mạch, vì các mảng xuất huyết dạng lưới kèm hoại tử là biểu hiện điển hình của ứ trệ tĩnh mạch"
+   ],
+   "a": 0,
+   "e": "Theo Rook, tắc nghẽn/thiếu máu cục bộ thường khởi đầu với hồng ban tối thiểu hoặc không có hồng ban, thường không sờ thấy được (trừ khi hình thành vảy hoại tử) và biểu hiện bằng xuất huyết dạng lưới/phân nhánh hoặc mảng hoại tử. Ngược lại, chảy máu do viêm tiến triển với hồng ban tăng dần và thường sờ thấy được, còn chảy máu đơn thuần tạo dát xuất huyết không viêm hoặc khối máu tụ.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Ngược lại, tắc nghẽn/thiếu máu cục bộ thường bắt đầu với hồng ban tối thiểu hoặc không có hồng ban và thường không sờ thấy được trừ khi hình thành vảy hoại tử (eschar). Hồng ban có thể phát triển nếu hoại tử gây ra phản ứng lành vết thương. Các hội chứng tắc nghẽn có xu hướng biểu hiện các dạng xuất huyết dạng lưới hoặc phân nhánh (xuất huyết dạng lưới không viêm), đôi khi đi kèm mạng xanh tím (livedo reticularis) khu trú, hoặc dưới dạng các mảng hoại tử với hồng ban tối thiểu."
+  },
+  {
+   "q": "Khi tiếp cận bệnh nhân có biểu hiện chảy máu ở da, đặc điểm hình thái nào giúp gợi ý rối loạn yếu tố đông máu hơn là giảm tiểu cầu?",
+   "o": [
+    "Các chấm xuất huyết kích thước 1–2 mm rải rác đối xứng hai cẳng chân",
+    "Các mảng bầm máu lan rộng hoặc khối máu tụ chiếm ưu thế hơn chấm xuất huyết",
+    "Các dát xuất huyết nhỏ quanh nang lông kèm tăng sừng nang lông",
+    "Các chấm xuất huyết dạng 'tiêu cayenne' trên nền dát vàng-nâu ở vùng thấp"
+   ],
+   "a": 1,
+   "e": "Giảm tiểu cầu thường biểu hiện chấm xuất huyết 1–2 mm (chỉ chảy máu rộng khi tiểu cầu rất thấp), còn rối loạn đông máu gây mảng bầm máu nhiều hơn chấm xuất huyết và có thể gây khối máu tụ, tràn máu khớp. Quanh nang lông gợi ý scorbut; 'tiêu cayenne' gợi ý bệnh Schamberg.",
+   "kp": 1,
+   "lvl": "hieu",
+   "ev": "Giảm tiểu cầu thường gây ra các chấm xuất huyết nhưng số lượng tiểu cầu rất thấp có thể gây chảy máu lan rộng hơn. Rối loạn đông máu gây ra mảng bầm máu nhiều hơn là chấm xuất huyết [6,7]. Bệnh máu khó đông (haemophilias) có thể biểu hiện bằng chảy máu từ dây rốn hoặc nướu răng, hoặc dưới dạng khối máu tụ (haematomas) hoặc tràn máu khớp (haemarthroses)"
+  },
+  {
+   "q": "Nam 66 tuổi có tiền sử suy tĩnh mạch mạn tính hai chân, khám thấy mảng màu nâu vàng–tím không đều ở mặt trước cẳng chân phải kèm chấm xuất huyết nhỏ. Sinh thiết da thấy tăng sinh mao mạch nhú bì và lắng đọng hemosiderin. Kết quả hóa mô miễn dịch nào ủng hộ chẩn đoán bệnh mạch da đầu chi (acroangiodermatitis) thay vì sarcoma Kaposi?",
+   "o": [
+    "CD34 dương tính ở cả tế bào nội mô lẫn các tế bào hình thoi quanh mạch",
+    "CD34 chỉ nhuộm các tế bào hình thoi quanh mạch và âm tính ở tế bào nội mô",
+    "CD34 chỉ nhuộm các tế bào nội mô mạch máu, âm tính ở tế bào quanh mạch",
+    "CD34 âm tính hoàn toàn ở cả tế bào nội mô lẫn các tế bào quanh mạch"
+   ],
+   "a": 2,
+   "e": "Kháng nguyên CD34 nhuộm cả các tế bào hình thoi quanh mạch trong sarcoma Kaposi nhưng chỉ nhuộm các tế bào nội mô trong acroangiodermatitis (âm tính ở tế bào quanh mạch).",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Kháng nguyên CD34 nhuộm các tế bào hình thoi quanh mạch trong sarcoma Kaposi nhưng chỉ nhuộm các tế bào nội mô trong acroangiodermatitis"
+  },
+  {
+   "q": "Nam 19 tuổi là vận động viên bóng rổ đến khám vì đột ngột xuất hiện đám đốm màu xanh đen ở bờ sau gót chân ngay phía trên rìa tăng sừng, không đau, nghi ngờ u hắc tố. Thăm khám và xử trí ban đầu thích hợp nhất là:",
+   "o": [
+    "Phẫu thuật cắt bỏ rộng tổn thương với biên an toàn ngay lập tức để tránh bỏ sót u hắc tố ác tính",
+    "Sinh thiết bấm lấy cả lớp bì sâu để tìm tăng sinh mao mạch nhú bì và lắng đọng hemosiderin",
+    "Áp nitơ lỏng hoặc chấm acid salicylic vì đây thường là mụn cóc lòng bàn chân tăng sắc tố",
+    "Soi da và gọt cẩn thận lớp sừng bề mặt để loại bỏ vùng sắc tố bất thường"
+   ],
+   "a": 3,
+   "e": "Đây là hình ảnh điển hình của gót chân đen (talon noir) do lực ma sát trượt khi chơi thể thao làm thoát mạch hồng cầu lên lớp sừng. Soi da có các đặc điểm đặc hiệu và việc gọt cẩn thận lớp sừng bị ảnh hưởng sẽ loại bỏ vùng sắc tố, giúp bệnh nhân và bác sĩ yên tâm loại trừ u hắc tố.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Đối với gót chân đen, bệnh nhân và bác sĩ thường có thể yên tâm bằng cách gọt cẩn thận lớp sừng bị ảnh hưởng, loại bỏ vùng bất thường. Có những đặc điểm đặc hiệu trên soi da (dermoscopy) và kính hiển vi soi bề mặt phát quang (epiluminescence microscopy) [7]."
+  },
+  {
+   "q": "Ở bệnh nhân xuất huyết tăng gamma globulin máu Waldenström, sự hiện diện của tự kháng thể nào cho thấy khả năng cao phát triển bệnh mô liên kết tự miễn liên quan?",
+   "o": [
+    "Kháng thể kháng Ro (SS-A) và kháng La (SS-B)",
+    "Kháng thể kháng tiểu cầu phụ thuộc glycoprotein IIb/IIIa",
+    "Kháng thể IgG kháng phức hợp yếu tố tiểu cầu 4/heparin",
+    "Kháng thể kháng tế bào chất bạch cầu trung tính (p-ANCA)"
+   ],
+   "a": 0,
+   "e": "Xuất huyết tăng gamma globulin máu Waldenström liên quan chặt với hội chứng Sjögren, lupus và sarcoidosis; sự hiện diện của kháng thể kháng Ro (SS-A) và kháng La (SS-B) gợi ý khả năng cao phát triển bệnh mô liên kết tự miễn liên quan.",
+   "kp": 4,
+   "lvl": "nho",
+   "ev": "Khi có sự hiện diện của các kháng thể kháng Ro (SS-A) và kháng La (SS-B), điều này có thể chỉ ra khả năng cao hơn phát triển bệnh mô liên kết tự miễn liên quan"
+  },
+  {
+   "q": "Nam 54 tuổi có nhiều dát phẳng màu đỏ-cam không ngứa ở hai cẳng chân, bên trong bờ tổn thương có các chấm xuất huyết nhỏ giống hạt tiêu cayenne, tổn thương cũ chuyển màu vàng-nâu, tiến triển nhiều đợt kéo dài nhiều tháng. Sinh thiết có thâm nhiễm lympho quanh mạch và hemosiderin, DIF âm tính. Chẩn đoán phù hợp nhất là:",
+   "o": [
+    "Xuất huyết giãn mạch hình nhẫn Majocchi",
+    "Bệnh Schamberg",
+    "Lichen aureus",
+    "Bệnh da dạng lichen xuất huyết của Gougerot và Blum"
+   ],
+   "a": 1,
+   "e": "Bệnh Schamberg là dạng phổ biến nhất (~50%) của bệnh da xuất huyết có sắc tố, điển hình với dát đỏ-cam và chấm xuất huyết dạng 'tiêu cayenne' ở cẳng chân. Majocchi tạo mảng hình nhẫn; lichen aureus là mảng khu trú màu vàng kim/rỉ sét; Gougerot–Blum có sẩn dày dạng lichen.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Các dát phẳng màu đỏ-cam với các chấm xuất huyết nhỏ dạng đốm 'tiêu cayenne' bên trong bờ tổn thương. Các tổn thương cũ trở thành các mảng màu vàng-nâu."
+  },
+  {
+   "q": "Nữ 64 tuổi đang điều trị heparin không phân đoạn dự phòng huyết khối sau phẫu thuật khớp háng được 7 ngày. Bệnh nhân xuất hiện mảng xuất huyết rất đau, ranh giới rõ với bờ lan tỏa dạng lưới tại vị trí tiêm vùng bụng; tiểu cầu giảm từ 280 xuống 115 × 10^9/L. Bước xử trí tối ưu ngay lúc này là:",
+   "o": [
+    "Giảm nửa liều heparin không phân đoạn và theo dõi công thức máu mỗi ngày",
+    "Ngừng heparin ngay và chuyển sang khởi trị warfarin đường uống đơn độc",
+    "Ngừng mọi chế phẩm heparin và dùng chất ức chế thrombin trực tiếp như argatroban",
+    "Chuyển từ heparin không phân đoạn sang heparin trọng lượng phân tử thấp"
+   ],
+   "a": 2,
+   "e": "Bệnh nhân có giảm tiểu cầu > 50% so với nền sau 5–10 ngày dùng heparin kèm hoại tử tại chỗ tiêm, điển hình cho HIT type II. Phải ngừng heparin ngay và dùng thuốc ức chế thrombin trực tiếp (argatroban, bivalirudin). Chuyển sang warfarin có thể gây hoại thư chi do tĩnh mạch; LMWH thường chống chỉ định.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Ngừng heparin là rất quan trọng. Thay thế heparin bằng warfarin có thể dẫn đến hoại thư chi do tĩnh mạch. Heparin trọng lượng phân tử thấp ít có khả năng gây HIT hơn nhiều nhưng có thể chống chỉ định ở bệnh nhân bị HIT do các loại heparin khác.\nNếu bệnh nhân có tiền sử mắc HIT trước đây không dùng heparin trong vòng 100 ngày, các kháng thể của họ có thể biến mất, cho phép điều trị lại bằng heparin. Các thuốc chống đông được sử dụng để điều trị HIT thường là thuốc ức chế trực tiếp thrombin như argatroban hoặc bivalirudin ở những người trải qua can thiệp mạch vành qua da [9]."
+  },
+  {
+   "q": "Nam 59 tuổi được chẩn đoán tăng tiểu cầu tiên phát (đột biến JAK2 dương tính, tiểu cầu 850 × 10^9/L) đến khám vì các cơn đau bỏng rát kịch phát dữ dội kèm đỏ nóng ở bàn chân và các ngón chân, nặng lên khi đi giày ấm, kèm vài chấm xuất huyết đầu ngón. Thuốc nào đặc hiệu nhất để cắt triệu chứng đau đỏ đầu chi trong bệnh cảnh này?",
+   "o": [
+    "Corticosteroid toàn thân liều cao",
+    "Pentoxifylline đường uống",
+    "Nifedipine chẹn kênh calci",
+    "Aspirin"
+   ],
+   "a": 3,
+   "e": "Chứng đau đỏ đầu chi (erythromelalgia) trong tăng tiểu cầu có nguồn gốc từ nút tiểu cầu gây tắc vi mạch, do đó aspirin rất hiệu quả để làm sạch tổn thương và giảm đau bỏng rát (khác với đau đỏ đầu chi nguyên phát ít đáp ứng aspirin).",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Do nguồn gốc tiểu cầu của sự tắc nghẽn và các triệu chứng mạch máu trong chứng đau đỏ đầu chi do tăng tiểu cầu, việc dùng aspirin có thể có hiệu quả trong việc làm sạch tổn thương và giảm đau bỏng rát"
+  },
+  {
+   "q": "Khi nghi ngờ bệnh nhân bị hoại tử đầu chi do lạnh gây ra bởi cryofibrinogen máu, sai lầm xét nghiệm nào dễ dẫn đến kết quả âm tính giả?",
+   "o": [
+    "Gửi mẫu huyết thanh thay vì huyết tương để làm xét nghiệm tủa lạnh",
+    "Giữ ấm ống máu ở 37 °C trong quá trình vận chuyển và ly tâm ban đầu",
+    "Làm xét nghiệm định lượng nồng độ fibrinogen trước khi làm lạnh mẫu",
+    "Phối hợp xét nghiệm đồng thời cả cryoglobulin và yếu tố dạng thấp"
+   ],
+   "a": 0,
+   "e": "Cryofibrinogen có thể bị phân cắt để tạo thành fibrin trong quá trình đông máu tạo huyết thanh, do đó bắt buộc phải xét nghiệm bằng mẫu huyết tương chứ không phải huyết thanh (trong khi cryoglobulin có mặt ở cả huyết tương và huyết thanh).",
+   "kp": 8,
+   "lvl": "hieu",
+   "ev": "Vì cryofibrinogen có thể bị phân cắt để tạo thành fibrin, nên phải xét nghiệm huyết tương chứ không phải huyết thanh để phát hiện các protein tạo gel lạnh này."
+  },
+  {
+   "q": "Nam 68 tuổi có tiền sử tăng huyết áp, đái tháo đường và hút thuốc lá, đang điều trị rung nhĩ bằng warfarin từ 3 tháng nay. Bệnh nhân xuất hiện đau nhiều hai bàn chân kèm mạng xanh tím (livedo reticularis) ở cẳng chân, các ngón chân chuyển màu xanh tím nhưng mạch mu chân vẫn bắt rõ; xét nghiệm có tăng bạch cầu ái toan và tăng creatinin máu. Nhận định nào sau đây đúng nhất?",
+   "o": [
+    "Đây là hoại tử da do warfarin khởi phát muộn ở đầu chi, cần ngừng warfarin và chuyển sang heparin",
+    "Đây là hội chứng thuyên tắc cholesterol (ngón chân xanh), khác với hoại tử da do warfarin",
+    "Đây là cryoglobulin máu type I khởi phát do warfarin ức chế tổng hợp protein C",
+    "Đây là xuất huyết bùng phát ở người lớn thứ phát sau thiếu hụt protein S bẩm sinh"
+   ],
+   "a": 1,
+   "e": "Thuyên tắc cholesterol thường khởi phát sau dùng thuốc chống đông >= 2 tháng (giảm chậm cục máu đông giải phóng mảnh mảng xơ vữa), biểu hiện tam chứng mạng xanh tím + suy thận + tăng bạch cầu ái toan và mạch ngoại biên bảo tồn. Hội chứng ngón chân xanh liên quan warfarin là thuyên tắc cholesterol, không phải hoại tử da do warfarin.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Hội chứng ngón chân xanh liên quan đến việc sử dụng warfarin là một hội chứng thuyên tắc cholesterol chứ không phải do hoại tử da do warfarin gây ra."
+  },
+  {
+   "q": "Nữ 58 tuổi được khởi trị warfarin liều nạp 10 mg/ngày mà không gối đầu heparin. Đến ngày thứ 4, bệnh nhân đau đột ngột vùng vú và hông hai bên, xuất hiện mảng hồng ban ranh giới rõ nhanh chóng chuyển xuất huyết, bọng nước xuất huyết và hoại tử. Cơ chế sinh bệnh chính giải thích biến chứng này là:",
+   "o": [
+    "Warfarin ức chế trực tiếp yếu tố tiểu cầu 4 gây kết tập tiểu cầu ồ ạt trong vi mạch",
+    "Warfarin gây viêm mạch hủy bạch cầu qua trung gian phức hợp miễn dịch IgA tại mô mỡ",
+    "Protein C (bán thải ngắn ~5 giờ) bị ức chế sớm hơn các yếu tố tiền đông tạo trạng thái tăng đông",
+    "Kháng thể kháng phospholipid được tạo ra cấp tính làm bất hoạt antithrombin III"
+   ],
+   "a": 2,
+   "e": "Protein C (và yếu tố VII) có thời gian bán thải ngắn (~5 giờ) nên bị warfarin ức chế sớm, trong khi protein S và các yếu tố tiền đông phụ thuộc vitamin K (II, IX, X) bán thải dài hơn vẫn còn hoạt động, tạo khoảng thời gian tăng đông gây huyết khối vi mạch vùng nhiều mỡ (vú, hông, mông, đùi).",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Protein C và yếu tố VII, với thời gian bán thải khoảng 5 h, đặc biệt dễ bị ức chế sớm, trong khi protein S và các yếu tố tiền đông máu còn lại với thời gian bán thải dài hơn nhiều vẫn hoạt động trong một thời gian dài hơn đáng kể [7]. Do đó, có một khoảng thời gian sau khi dùng warfarin khi tác dụng chống đông của protein C đã bị ức chế và có sự dư thừa của các yếu tố đông máu tiền đông không bị ức chế."
+  },
+  {
+   "q": "Ở bệnh nhân mắc hội chứng kháng thể kháng phospholipid (APLS) đã có biến cố huyết khối động mạch hoặc tĩnh mạch, phác đồ chống đông dài hạn nào có bằng chứng chuẩn mực theo Rook?",
+   "o": [
+    "Thuốc chống đông đường uống tác dụng trực tiếp (DOAC) đơn trị ngay từ đầu",
+    "Aspirin liều thấp đơn độc phối hợp với corticosteroid uống duy trì",
+    "Dipyridamole phối hợp với clopidogrel kéo dài ít nhất 12 tuần",
+    "Heparin tiêu chuẩn hoặc heparin trọng lượng phân tử thấp ban đầu, sau đó chuyển sang warfarin"
+   ],
+   "a": 3,
+   "e": "Hầu hết bệnh nhân sau biến cố huyết khối do APLS được điều trị chống đông cấp và dài hạn bằng heparin tiêu chuẩn hoặc LMWH ban đầu, sau đó là warfarin; các nghiên cứu về DOAC cho đến nay chưa cho thấy lợi ích.",
+   "kp": 11,
+   "lvl": "hieu",
+   "ev": "Ban đầu sử dụng heparin tiêu chuẩn hoặc heparin trọng lượng phân tử thấp, sau đó là warfarin [5]. Các nghiên cứu về DOAC (thuốc chống đông đường uống tác dụng trực tiếp) cho đến nay chưa cho thấy lợi ích."
+  },
+  {
+   "q": "Nữ 38 tuổi có mạng xanh tím dạng cành cây (livedo racemosa) lan tỏa ở thân mình và đùi kèm tiền sử các cơn thiếu máu não thoáng qua tái diễn, nghi ngờ hội chứng Sneddon. Để đạt giá trị chẩn đoán mô bệnh học cao nhất, vị trí và chiến lược sinh thiết da nên là:",
+   "o": [
+    "Lấy nhiều mẫu sinh thiết tại vùng trung tâm trông bình thường của các ô mạng lưới",
+    "Lấy một mẫu sinh thiết nông ngay tại dải màu tím ngoại vi ('đường phân nước')",
+    "Sinh thiết vùng rìa vết loét hoặc sẹo teo trắng ở cổ chân để tìm viêm mạch",
+    "Lấy một mẫu sinh thiết đơn độc ngay tại ranh giới chuyển tiếp giữa vùng da lành và dải tím"
+   ],
+   "a": 0,
+   "e": "Trong hội chứng Sneddon, vùng trung tâm bình thường của ô mạng lưới là nơi tiểu động mạch cấp máu bị tổn thương (viêm nội mạc động mạch/tăng sinh dưới nội mô/tắc mạch), nên giàu thông tin hơn vùng 'đường phân nước' ngoại vi, và lấy nhiều mẫu làm tăng độ nhạy.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Các mẫu sinh thiết giàu thông tin nhất là từ trung tâm bình thường về mặt lâm sàng của bất kỳ vùng mạng lưới nào hơn là từ vùng 'đường phân nước' ngoại vi của livedo, và việc lấy nhiều mẫu sinh thiết sẽ làm tăng độ nhạy"
+  },
+  {
+   "q": "Đặc điểm mô bệnh học đặc trưng nhất của bệnh mạch máu dạng mạng xanh tím / teo trắng (livedoid vasculopathy / atrophie blanche) là gì?",
+   "o": [
+    "Viêm mạch hủy bạch cầu kèm hoại tử dạng fibrin thành mạch và lắng đọng IgA quanh thành mạch",
+    "Dày lên hoặc biến đổi kính hóa (hyaline) thành mạch trung bì nông kèm lắng đọng fibrin lòng mạch",
+    "Vôi hóa lan tỏa lớp áo giữa các tiểu động mạch mô mỡ dưới da",
+    "Khe hở hình kim thuôn dài do tinh thể cholesterol hòa tan trong tiểu động mạch"
+   ],
+   "a": 1,
+   "e": "Teo trắng là bệnh lý tắc vi mạch (không phải viêm mạch nguyên phát), đặc trưng mô học bởi sự dày lên hoặc biến đổi kính hóa thành mạch máu nông trung bì kèm lắng đọng fibrin/huyết khối trong lòng mạch.",
+   "kp": 13,
+   "lvl": "nho",
+   "ev": "Các phát hiện mô học đặc trưng nhất là sự dày lên hoặc biến đổi kính hóa (hyaline) ở thành của các mạch máu nông vùng trung bì, và sự lắng đọng fibrin trong lòng mạch"
+  },
+  {
+   "q": "Nam 55 tuổi mắc bệnh thận giai đoạn cuối đang chạy thận nhân tạo chu kỳ, có đái tháo đường và dùng warfarin. Bệnh nhân xuất hiện các mảng xuất huyết rất đau dạng lưới ở đùi và bụng, tiến triển chai cứng như gỗ, phỏng nước và vảy hoại tử đen. Sinh thiết da sâu khẳng định bệnh tiểu động mạch vôi hóa do ure huyết (calciphylaxis) dựa trên hình ảnh:",
+   "o": [
+    "Xơ cứng 'hình chêm' trung bì kèm lắng đọng mucin nhiều và teo thượng bì giống lichen xơ",
+    "Khe hở thuôn dài do tinh thể hòa tan trong tiểu động mạch ranh giới trung–hạ bì kèm mô bào nhiều nhân",
+    "Vôi hóa lớp áo giữa thành các mạch máu nhỏ dưới da kèm hoại tử mô phủ bên trên",
+    "Nút hyalin đồng nhất không viêm bít tắc toàn bộ mao mạch trung bì nông"
+   ],
+   "a": 2,
+   "e": "Calciphylaxis đặc trưng bởi hiện tượng vôi hóa lớp áo giữa thành các mạch máu nhỏ dưới da kèm hoại tử mô phủ bên trên (tỷ lệ tử vong 1 năm tới 45–80%). Xơ cứng hình chêm là của bệnh Degos; nút hyalin không viêm gợi ý cryoglobulin máu type I.",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "Có hiện tượng vôi hóa ở lớp áo giữa của thành các mạch máu nhỏ dưới da, kèm theo hoại tử mô phủ bên trên"
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c099_01",
+   "img": "c099_01",
+   "kind": "lamsang",
+   "q": "Bệnh nhân đang điều trị tiêm dưới da xuất hiện tổn thương kích thước lớn ở vùng bụng bên trái: vùng xuất huyết không sờ thấy với bờ dạng lưới, hồng ban tối thiểu, trung tâm xuất huyết dữ dội dạng lưới kèm hoại tử sớm và bọng nước (Hình 99-1). Tác nhân gây bệnh phù hợp nhất là:",
+   "o": [
+    "Insulin tác dụng kéo dài",
+    "Heparin",
+    "Corticosteroid tiêm tại chỗ",
+    "Kháng thể đơn dòng kháng TNF-α"
+   ],
+   "a": 1,
+   "e": "Hình 99-1 mô tả hoại tử do heparin tại các vị trí tiêm heparin dưới da với vùng xuất huyết không sờ thấy bờ dạng lưới, hồng ban tối thiểu, hoại tử sớm và bọng nước (cơ chế qua trung gian kháng thể HIT kháng PF4/heparin).",
+   "cap": "Hình 99-1: (a) Hoại tử do heparin tại các vị trí tiêm heparin dưới da. (b) Cận cảnh tổn thương 15 cm ở vùng bụng bên trái. Tổn thương là một vùng xuất huyết không sờ thấy với bờ dạng lưới, hồng ban tối thiểu và vùng xuất huyết dữ dội dạng lưới ở trung tâm, hoại tử sớm và hình thành bọng nước. Từ Robson và Piette 1999 [11]. Tái bản với sự cho phép của Elsevier. (Figure 99.1 (a) Heparin necrosis at sites of subcutaneous heparin injection. (b) Close-up of a 15 cm lesion on the left abdomen. The lesion is a non-palpable haemorrhage with retiform margins, minimal erythema and central retiform-intense haemorrhage, early necrosis and bullae formation. From Robson and Piette 1999 [ 11 ]. Reproduced with permission of Elsevier.)",
+   "ev": "Hình 99-1: (a) Hoại tử do heparin tại các vị trí tiêm heparin dưới da. (b) Cận cảnh tổn thương 15 cm ở vùng bụng bên trái. Tổn thương là một vùng xuất huyết không sờ thấy với bờ dạng lưới, hồng ban tối thiểu và vùng xuất huyết dữ dội dạng lưới ở trung tâm, hoại tử sớm và hình thành bọng nước."
+  },
+  {
+   "id": "c099_02",
+   "img": "c099_02",
+   "kind": "lamsang",
+   "q": "Hình 99-2 cho thấy các tổn thương ở đầu chi (tai và bàn chân) khởi phát do tiếp xúc lạnh, biểu hiện hồng ban tối thiểu, bọng nước dạng lưới và xuất huyết kèm hoại tử. Cơ chế và bệnh lý được minh họa trong hình là:",
+   "o": [
+    "Viêm mạch phức hợp miễn dịch ở da gây xuất huyết sờ thấy được",
+    "Bệnh cước (chilblains) mạn tính không có tắc mạch",
+    "Sự tạo gel lạnh gây tắc mạch trong cryofibrinogen máu",
+    "Xuất huyết do tăng áp lực tĩnh mạch phụ thuộc trọng lực"
+   ],
+   "a": 2,
+   "e": "Hình 99-2 minh họa các tổn thương do lạnh do cryofibrinogen máu ở tai và bàn chân; vị trí đầu chi điển hình cho sự tạo gel lạnh (cryogelling), gây hồng ban tối thiểu, bọng nước dạng lưới và xuất huyết kèm hoại tử.",
+   "cap": "Hình 99-2: Các tổn thương do lạnh do cryofibrinogen máu, (a) ở tai và (b) ở bàn chân. Vị trí ở đầu chi là điển hình cho sự tạo gel lạnh. Tổn thương ở bàn chân cho thấy hồng ban tối thiểu, bọng nước dạng lưới và xuất huyết kèm theo hoại tử. (Figure 99.2 Cold-induced lesions due to cryofibrinogenaemia, (a) on the ear and (b) on the foot. An acral location is typical for cryogelling. The foot lesion shows minimal erythema, retiform bullae and haemorrhage with necrosis.)",
+   "ev": "Hình 99-2: Các tổn thương do lạnh do cryofibrinogen máu, (a) ở tai và (b) ở bàn chân. Vị trí ở đầu chi là điển hình cho sự tạo gel lạnh. Tổn thương ở bàn chân cho thấy hồng ban tối thiểu, bọng nước dạng lưới và xuất huyết kèm theo hoại tử."
+  },
+  {
+   "id": "c099_03",
+   "img": "c099_03",
+   "kind": "lamsang",
+   "q": "Hình 99-3 minh họa biểu hiện hai tai sưng đỏ ở cả hai bên do huyết khối vi mạch. Bệnh lý toàn thân nào gây ra hình ảnh này?",
+   "o": [
+    "Hội chứng kháng thể kháng phospholipid (APLS)",
+    "Cryofibrinogen máu hoặc bệnh ngưng kết tố lạnh",
+    "Thuyên tắc tinh thể cholesterol từ mảng xơ vữa",
+    "Hoại tử da do warfarin ở người thiếu protein C"
+   ],
+   "a": 0,
+   "e": "Hình 99-3 cho thấy huyết khối tạo nên hai tai sưng đỏ ở cả hai bên trong hội chứng kháng phospholipid (APLS), là một trong các biểu hiện tắc vi mạch ở đầu chi của APLS.",
+   "cap": "Hình 99-3: Huyết khối tạo nên hai tai sưng đỏ ở cả hai bên trong hội chứng kháng phospholipid. Tái bản từ O’Gradaigh và cộng sự [9] với sự cho phép từ BMJ Publishing Group Ltd. (Figure 99.3 Thrombosis producing bilateral swollen red ears in antiphospholipid syndrome. Reproduced from O’Gradaigh et al . [9] with permission from BMJ Publishing Group Ltd.)",
+   "ev": "Hình 99-3: Huyết khối tạo nên hai tai sưng đỏ ở cả hai bên trong hội chứng kháng phospholipid."
+  },
+  {
+   "id": "c099_04",
+   "img": "c099_04",
+   "kind": "lamsang",
+   "q": "Hình 99-4 cho thấy kiểu hình mạng xanh tím dạng cành cây (racemose livedo) điển hình, bản rộng. Khi phối hợp với triệu chứng mạch máu não, chẩn đoán phù hợp nhất là:",
+   "o": [
+    "Bệnh mạch máu dạng mạng xanh tím / teo trắng (livedoid vasculopathy)",
+    "Thuyên tắc tinh thể cholesterol",
+    "Bệnh tiểu động mạch vôi hóa do ure huyết (calciphylaxis)",
+    "Hội chứng Sneddon"
+   ],
+   "a": 3,
+   "e": "Hình 99-4 minh họa kiểu hình mạng xanh tím dạng cành cây bản rộng điển hình trong hội chứng Sneddon (livedo racemosa kèm tổn thương mạch máu não gây triệu chứng thần kinh khu trú).",
+   "cap": "Hình 99-4: Hội chứng Sneddon cho thấy kiểu hình mạng xanh tím dạng cành cây (racemose livedo) điển hình, bản rộng. (Figure 99.4 Sneddon syndrome showing a typical, broad, racemose livedo patterning.)",
+   "ev": "Hình 99-4: Hội chứng Sneddon cho thấy kiểu hình mạng xanh tím dạng cành cây (racemose livedo) điển hình, bản rộng."
+  },
+  {
+   "id": "c099_06",
+   "img": "c099_06",
+   "kind": "lamsang",
+   "q": "Hình 99-6 cho thấy tình trạng xuất huyết rõ rệt với ranh giới sắc nét sau khi tiếp xúc với ánh nắng mặt trời. Bệnh lý nào tương ứng với hình ảnh này?",
+   "o": [
+    "Xuất huyết do corticosteroid tại chỗ",
+    "Bệnh rối loạn chuyển hóa porphyrin hồng cầu (erythropoietic protoporphyria)",
+    "Xuất huyết do thoái hóa ánh nắng (actinic purpura)",
+    "Viêm da nhạy cảm ánh sáng do thuốc"
+   ],
+   "a": 1,
+   "e": "Hình 99-6 minh họa bệnh rối loạn chuyển hóa porphyrin hồng cầu (erythropoietic protoporphyria) với tình trạng xuất huyết rõ rệt có ranh giới sắc nét sau khi tiếp xúc với ánh nắng mặt trời (phân biệt với actinic purpura do lão hóa da tích lũy).",
+   "cap": "Hình 99-6: Bệnh rối loạn chuyển hóa porphyrin hồng cầu (erythropoietic protoporphyria) cho thấy tình trạng xuất huyết rõ rệt với ranh giới sắc nét sau khi tiếp xúc với ánh nắng mặt trời. (Figure 99.6 Erythropoietic protoporphyria showing marked purpura with sharp cut-off after sunlight exposure.)",
+   "ev": "Hình 99-6: Bệnh rối loạn chuyển hóa porphyrin hồng cầu (erythropoietic protoporphyria) cho thấy tình trạng xuất huyết rõ rệt với ranh giới sắc nét sau khi tiếp xúc với ánh nắng mặt trời."
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "ch": 150,
+ "section": 13,
+ "title_vi": "Da và các rối loạn nội tiết",
+ "title_en": "The Skin and Endocrine Disorders",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "objectives": [
+  "Nêu cơ sở nội tiết của da: trục HPA, HPT và khả năng sản xuất hormone của da",
+  "Nhận biết dấu ấn da của bệnh to cực, Cushing và tăng androgen máu",
+  "Nhận biết u tủy thượng thận, carcinoid và đa tuyến nội tiết qua biểu hiện da",
+  "Nêu biểu hiện da của bất thường calci, tuyến giáp, tuyến thượng thận",
+  "Nêu biến chứng da của đái tháo đường và cách nghĩ tới nguyên nhân nội tiết"
+ ],
+ "read": [
+  {
+   "t": "Cơ sở sinh học của nội tiết da liễu: trục hạ đồi–tuyến yên và da như cơ quan nội tiết"
+  },
+  {
+   "t": "Bảng các dấu hiệu da gợi ý rối loạn nội tiết và cách đánh giá bệnh nhân"
+  },
+  {
+   "t": "Hộp biến chứng da của đái tháo đường"
+  },
+  {
+   "t": "Cường tuyến yên: bệnh to cực, tăng prolactin, bệnh Cushing"
+  },
+  {
+   "t": "Tăng và suy chức năng thượng thận, tuyến sinh dục, u tủy thượng thận, carcinoid"
+  },
+  {
+   "t": "Đa tuyến nội tiết, cường giáp và suy giáp, cường và suy cận giáp"
+  }
+ ],
+ "points": [
+  {
+   "q": "Da người có chất tương đương của trục nội tiết nào?",
+   "a": "Da người chứa các chất tương đương chức năng tích hợp của trục HPA (CRH → ACTH → cortisol)"
+  },
+  {
+   "q": "Da người sản xuất những nhóm hormone nào?",
+   "a": "Da người và các đơn vị nang lông tuyến bã cùng tuyến mồ hôi của nó cũng sản xuất một loạt đáng kinh ngạc các hormone steroid và peptid"
+  },
+  {
+   "q": "Bệnh to cực làm tăng chất nào?",
+   "a": "Trong bệnh to cực, sự tiết GH quá mức dẫn đến tăng thứ phát nồng độ IGF-1 trong huyết thanh và mô."
+  },
+  {
+   "q": "Tăng cortisol máu thường gặp nhất do đâu?",
+   "a": "Tăng cortisol máu (Hội chứng Cushing). Thể này thường gặp nhất do can thiệp y khoa và là kết quả của liệu pháp glucocorticoid toàn thân"
+  },
+  {
+   "q": "Dấu ấn da của tăng androgen máu?",
+   "a": "Các dấu ấn ngoài da của tăng androgen máu là tăng tiết bã nhờn, mụn trứng cá nặng, rậm lông, rụng tóc thể telogen và hói kiểu nữ hoặc kiểu nam"
+  },
+  {
+   "q": "Nguyên nhân thường gặp nhất gây tăng androgen máu ở phụ nữ?",
+   "a": "hội chứng buồng trứng đa nang với việc sản xuất androgen bởi các tế bào vỏ buồng trứng là nguyên nhân thường gặp nhất gây tăng androgen máu ở phụ nữ"
+  },
+  {
+   "q": "U tủy thượng thận có tỷ lệ ác tính bao nhiêu?",
+   "a": "Bệnh có thể xuất hiện ở hai bên hoặc có thể lạc chỗ; trong 10–15% trường hợp là ác tính."
+  },
+  {
+   "q": "Đỏ bừng mặt trong carcinoid?",
+   "a": "Đỏ bừng mặt xảy ra ở dưới 25% bệnh nhân mắc carcinoid [379]; do đó, sự vắng mặt của nó không loại trừ được chẩn đoán."
+  },
+  {
+   "q": "Bệnh đa tuyến nội tiết gồm những gì?",
+   "a": "U đa tuyến nội tiết (MEN-1 và MEN-2) và các hội chứng tự miễn đa tuyến (ví dụ: APS-1, do gen AIRE khiếm khuyết)"
+  },
+  {
+   "q": "Biểu hiện da của tăng calci máu do cường cận giáp?",
+   "a": "Tình trạng tăng calci máu điển hình liên quan đến cường tuyến cận giáp chỉ gây ngứa nhẹ và/hoặc khô da hoặc không có dấu hiệu và triệu chứng da liễu nào."
+  },
+  {
+   "q": "Rối loạn nội tiết thường gặp gây bất thường da?",
+   "a": "Cùng với bệnh đái tháo đường, cường giáp và suy giáp là những rối loạn nội tiết thường xuyên nhất gây ra các bất thường ở da"
+  },
+  {
+   "q": "Nguyên nhân thường gặp của suy thượng thận?",
+   "a": "Sản xuất cortisol không đầy đủ của tuyến thượng thận thường là hậu quả của bệnh tự miễn (viêm tuyến thượng thận tự miễn)"
+  },
+  {
+   "q": "Biến chứng da của đái tháo đường gồm gì?",
+   "a": "Nhiễm trùng (đặc biệt là nhiễm nấm Candida ở miệng và sinh dục, hăm kẽ do Candida, viêm nang lông tái phát, áp xe và viêm quầng/erysipelas)"
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Da người có chất tương đương của trục nội tiết nào về chức năng?",
+   "o": [
+    "Trục HPA (CRH → ACTH → cortisol)",
+    "Trục HPT tuyến giáp",
+    "Trục GH–IGF-1",
+    "Trục renin–aldosterone"
+   ],
+   "a": 0,
+   "e": "Da người chứa các chất tương đương chức năng tích hợp của trục HPA (CRH → ACTH → cortisol).",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "Da người chứa các chất tương đương chức năng tích hợp của trục HPA (CRH → ACTH → cortisol)"
+  },
+  {
+   "q": "Da người ngoài vai trò hàng rào còn hoạt động nội tiết. Đơn vị nang lông, tuyến bã và tuyến mồ hôi sản xuất:",
+   "o": [
+    "Chủ yếu thyroxin tự do",
+    "Chỉ insulin và glucagon",
+    "Chủ yếu catecholamine như tủy thượng thận",
+    "Một loạt hormone steroid và peptid"
+   ],
+   "a": 3,
+   "e": "Da người và các đơn vị nang lông tuyến bã cùng tuyến mồ hôi sản xuất hormone steroid và peptid.",
+   "kp": 1,
+   "lvl": "hieu",
+   "ev": "Da người và các đơn vị nang lông tuyến bã cùng tuyến mồ hôi của nó cũng sản xuất một loạt đáng kinh ngạc các hormone steroid và peptid"
+  },
+  {
+   "q": "Bệnh nhân có dái tai và các ngón tay ngày càng phì đại, nghi bệnh to cực. Trong bệnh này, chất nào tăng thứ phát?",
+   "o": [
+    "Prolactin",
+    "Calci máu",
+    "IGF-1",
+    "Cortisol"
+   ],
+   "a": 2,
+   "e": "Trong bệnh to cực, GH quá mức dẫn đến tăng thứ phát IGF-1 trong huyết thanh và mô.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Trong bệnh to cực, sự tiết GH quá mức dẫn đến tăng thứ phát nồng độ IGF-1 trong huyết thanh và mô."
+  },
+  {
+   "q": "Bệnh nhân dùng glucocorticoid toàn thân kéo dài có biểu hiện Cushing. Thể tăng cortisol này thường gặp nhất do:",
+   "o": [
+    "U tuyến yên tiết ACTH",
+    "U vỏ thượng thận tiết cortisol",
+    "ACTH lạc chỗ do u phổi",
+    "Liệu pháp glucocorticoid toàn thân"
+   ],
+   "a": 3,
+   "e": "Tăng cortisol máu thể này thường gặp nhất do can thiệp y khoa, là kết quả của liệu pháp glucocorticoid toàn thân.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Tăng cortisol máu (Hội chứng Cushing). Thể này thường gặp nhất do can thiệp y khoa và là kết quả của liệu pháp glucocorticoid toàn thân"
+  },
+  {
+   "q": "Nữ có mụn trứng cá nặng, rậm lông và rụng tóc thể telogen. Đây là dấu ấn ngoài da của:",
+   "o": [
+    "Tăng androgen máu",
+    "Giảm estrogen máu",
+    "Cường giáp",
+    "Suy cận giáp"
+   ],
+   "a": 0,
+   "e": "Các dấu ấn ngoài da của tăng androgen máu gồm mụn trứng cá nặng, rậm lông, rụng tóc thể telogen.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Các dấu ấn ngoài da của tăng androgen máu là tăng tiết bã nhờn, mụn trứng cá nặng, rậm lông, rụng tóc thể telogen và hói kiểu nữ hoặc kiểu nam"
+  },
+  {
+   "q": "Nữ 25 tuổi có mụn nặng, rậm lông và rụng tóc. Nguyên nhân thường gặp nhất của tăng androgen máu ở phụ nữ là:",
+   "o": [
+    "U vỏ thượng thận",
+    "Hội chứng buồng trứng đa nang",
+    "Tăng sản thượng thận bẩm sinh thể muộn",
+    "Hội chứng Cushing"
+   ],
+   "a": 1,
+   "e": "Hội chứng buồng trứng đa nang là nguyên nhân thường gặp nhất gây tăng androgen máu ở phụ nữ.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "hội chứng buồng trứng đa nang với việc sản xuất androgen bởi các tế bào vỏ buồng trứng là nguyên nhân thường gặp nhất gây tăng androgen máu ở phụ nữ"
+  },
+  {
+   "q": "Bệnh nhân có khối u tiết catecholamine xuất phát từ tủy thượng thận. Tỷ lệ ác tính theo sách là:",
+   "o": [
+    "1–2%",
+    "10–15%",
+    "30–35%",
+    "50–60%"
+   ],
+   "a": 1,
+   "e": "Trong 10–15% trường hợp u tủy thượng thận là ác tính.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Bệnh có thể xuất hiện ở hai bên hoặc có thể lạc chỗ; trong 10–15% trường hợp là ác tính."
+  },
+  {
+   "q": "Bệnh nhân carcinoid không có đỏ bừng mặt. Nhận định nào đúng?",
+   "o": [
+    "Vắng đỏ bừng làm carcinoid rất ít khả năng",
+    "Đỏ bừng có ở hơn 75% bệnh nhân nên vắng mặt gợi bệnh khác",
+    "Đỏ bừng là điều kiện bắt buộc để chẩn đoán carcinoid",
+    "Vắng đỏ bừng không loại trừ được chẩn đoán"
+   ],
+   "a": 3,
+   "e": "Đỏ bừng mặt chỉ xảy ra ở dưới 25% bệnh nhân carcinoid, nên vắng mặt không loại trừ chẩn đoán.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Đỏ bừng mặt xảy ra ở dưới 25% bệnh nhân mắc carcinoid [379]; do đó, sự vắng mặt của nó không loại trừ được chẩn đoán."
+  },
+  {
+   "q": "MEN-1, MEN-2 và APS-1 thuộc nhóm bệnh nào?",
+   "o": [
+    "Rối loạn chuyển hóa lipid di truyền",
+    "Bệnh mô liên kết tự miễn",
+    "Hội chứng đa tuyến nội tiết",
+    "Hội chứng lão hóa sớm"
+   ],
+   "a": 2,
+   "e": "U đa tuyến nội tiết MEN-1, MEN-2 và hội chứng tự miễn đa tuyến APS-1 thuộc nhóm bệnh đa tuyến nội tiết.",
+   "kp": 8,
+   "lvl": "hieu",
+   "ev": "U đa tuyến nội tiết (MEN-1 và MEN-2) và các hội chứng tự miễn đa tuyến (ví dụ: APS-1, do gen AIRE khiếm khuyết)"
+  },
+  {
+   "q": "Bệnh nhân tăng calci máu do cường cận giáp có khô da và ngứa nhẹ. Nhận định nào đúng?",
+   "o": [
+    "Thường có ban đỏ hoại tử di chuyển",
+    "Thường có tăng sắc tố da lan tỏa",
+    "Thường có loét da đau kiểu pyoderma",
+    "Thường chỉ ngứa nhẹ, khô da hoặc không có biểu hiện da"
+   ],
+   "a": 3,
+   "e": "Tăng calci máu do cường cận giáp thường chỉ gây ngứa nhẹ, khô da hoặc không có dấu hiệu da liễu.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Tình trạng tăng calci máu điển hình liên quan đến cường tuyến cận giáp chỉ gây ngứa nhẹ và/hoặc khô da hoặc không có dấu hiệu và triệu chứng da liễu nào."
+  },
+  {
+   "q": "Ngoài đái tháo đường, hai rối loạn nội tiết nào thường xuyên nhất gây bất thường da?",
+   "o": [
+    "Cường cận giáp và suy cận giáp",
+    "Bệnh to cực và bệnh Cushing",
+    "Cường giáp và suy giáp",
+    "Bệnh Addison và hội chứng carcinoid"
+   ],
+   "a": 2,
+   "e": "Cường giáp và suy giáp là những rối loạn nội tiết thường gặp nhất gây bất thường ở da cùng đái tháo đường.",
+   "kp": 10,
+   "lvl": "hieu",
+   "ev": "Cùng với bệnh đái tháo đường, cường giáp và suy giáp là những rối loạn nội tiết thường xuyên nhất gây ra các bất thường ở da"
+  },
+  {
+   "q": "Nữ 45 tuổi có mệt mỏi và da sẫm màu, nghi bệnh Addison. Nguyên nhân thường gặp nhất của suy thượng thận là:",
+   "o": [
+    "Lao thượng thận",
+    "Xuất huyết thượng thận",
+    "Di căn thượng thận hai bên",
+    "Bệnh tự miễn (viêm thượng thận tự miễn)"
+   ],
+   "a": 3,
+   "e": "Sản xuất cortisol không đầy đủ thường do bệnh tự miễn (viêm tuyến thượng thận tự miễn).",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Sản xuất cortisol không đầy đủ của tuyến thượng thận thường là hậu quả của bệnh tự miễn (viêm tuyến thượng thận tự miễn)"
+  },
+  {
+   "q": "Bệnh nhân đái tháo đường có nhiễm nấm Candida ở miệng và sinh dục, viêm nang lông tái phát. Đây là biến chứng da của:",
+   "o": [
+    "Đái tháo đường",
+    "Bệnh Addison",
+    "Cường giáp",
+    "Suy cận giáp"
+   ],
+   "a": 0,
+   "e": "Nhiễm nấm Candida và viêm nang lông tái phát là biến chứng da của đái tháo đường.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Nhiễm trùng (đặc biệt là nhiễm nấm Candida ở miệng và sinh dục, hăm kẽ do Candida, viêm nang lông tái phát, áp xe và viêm quầng/erysipelas)"
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c150_09",
+   "img": "c150_09",
+   "kind": "lamsang",
+   "q": "Tăng sắc tố kiểu Addison ở nếp gấp lòng bàn tay, 37 năm sau phẫu thuật cắt hai tuyến thượng thận, gợi ý hội chứng nào?",
+   "o": [
+    "Hội chứng Cushing tái phát",
+    "Hội chứng Nelson",
+    "Hội chứng Carney",
+    "Hội chứng McCune-Albright"
+   ],
+   "a": 1,
+   "e": "Tăng sắc tố kiểu Addison ở nếp gấp lòng bàn tay 37 năm sau cắt hai tuyến thượng thận là hội chứng Nelson.",
+   "cap": "Hình 150-9: Tăng sắc tố kiểu Addison ở các nếp gấp lòng bàn tay 37 năm sau phẫu thuật cắt bỏ tuyến thượng thận hai bên vì bệnh Cushing do u tuyến yên tiết ACTH (hội chứng Nelson).",
+   "ev": "Hình 150-9: Tăng sắc tố kiểu Addison ở các nếp gấp lòng bàn tay 37 năm sau phẫu thuật cắt bỏ tuyến thượng thận hai bên vì bệnh Cushing do u tuyến yên tiết ACTH (hội chứng Nelson)."
+  },
+  {
+   "id": "c150_15",
+   "img": "c150_15",
+   "kind": "lamsang",
+   "q": "Tăng sắc tố ở nướu răng và lưỡi ở một phụ nữ sẫm màu da trong hình gắn với bệnh nào?",
+   "o": [
+    "Bệnh Addison",
+    "Hội chứng Peutz-Jeghers",
+    "Bệnh Cushing do u tuyến yên",
+    "Nhiễm sắt mô (hemochromatosis)"
+   ],
+   "a": 0,
+   "e": "Tăng sắc tố ở nướu răng và lưỡi ở một phụ nữ có sẫm màu da do bệnh Addison.",
+   "cap": "Hình 150-14: Tăng sắc tố ở (a) nướu răng và (b) lưỡi ở một phụ nữ đến khám với tình trạng sẫm màu da do bệnh Addison.",
+   "ev": "Hình 150-14: Tăng sắc tố ở (a) nướu răng và (b) lưỡi ở một phụ nữ đến khám với tình trạng sẫm màu da do bệnh Addison."
+  }
+ ],
+ "gen": "claude-haiku+sonnet"
+}

@@ -1,0 +1,313 @@
+{
+ "ch": 65,
+ "section": 6,
+ "title_vi": "Loạn sản ngoại bì",
+ "title_en": "Ectodermal Dysplasias",
+ "src": "Rook 8th ed (2010)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Nêu định nghĩa rộng, lịch sử thuật ngữ và các cách phân loại loạn sản ngoại bì",
+  "Mô tả biểu hiện lâm sàng, mô bệnh học và xử trí HED liên kết X",
+  "Nhận biết HED kèm suy giảm miễn dịch và nền tảng phân tử EDA, NEMO",
+  "Phân biệt các hội chứng liên quan p63: EEC và AEC (Hay–Wells)",
+  "Phân biệt Clouston và KID liên quan connexin"
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa và lịch sử loạn sản ngoại bì (Definition and history)"
+  },
+  {
+   "t": "Phân loại lâm sàng và phân tử (Classification)"
+  },
+  {
+   "t": "HED liên kết X, trội và lặn NST thường (X-linked HED)"
+  },
+  {
+   "t": "HED kèm suy giảm miễn dịch (EDA–ID)"
+  },
+  {
+   "t": "Con đường phân tử p63 (TP63-related phenotypes)"
+  },
+  {
+   "t": "Hội chứng AEC – Hay–Wells"
+  },
+  {
+   "t": "Hội chứng EEC"
+  },
+  {
+   "t": "Hội chứng Clouston và KID, connexin"
+  }
+ ],
+ "points": [
+  {
+   "q": "Định nghĩa rộng của loạn sản ngoại bì?",
+   "a": "Nhóm rối loạn di truyền có bất thường phát triển của ≥2 cấu trúc ngoại bì (tóc, răng, móng, tuyến mồ hôi...); >190 thể bệnh theo định nghĩa rộng."
+  },
+  {
+   "q": "Ba tiêu chí của Weech (1929)?",
+   "a": "Đa số rối loạn ở mô nguồn gốc ngoại bì, mang tính phát triển, và di truyền có vai trò nguyên nhân; thuật ngữ 'ectodermal dysplasia' xuất hiện năm 1929."
+  },
+  {
+   "q": "Hệ thống phân loại 1-2-3-4 của Freire-Maia và Pinheiro?",
+   "a": "Xếp nhóm theo tổn thương tóc (1), răng (2), móng (3), tuyến mồ hôi (4); dựa lâm sàng nên khó dùng và bị nhiễu bởi biểu hiện thay đổi, thấm không hoàn toàn."
+  },
+  {
+   "q": "HED liên kết X là gì?",
+   "a": "Thể loạn sản ngoại bì thường gặp nhất: thưa tóc, thiếu răng, giảm tiết mồ hôi và nét mặt đặc trưng; thể lặn NST thường giống hệt, nữ bị nặng như nam."
+  },
+  {
+   "q": "Mô bệnh học của HED?",
+   "a": "Thượng bì mỏng, mất các gờ lưới; tuyến eccrine và ống tuyến mất hoặc thưa ở nam; nang lông và tuyến bã giảm số lượng thay đổi."
+  },
+  {
+   "q": "Bất thường răng trong HED?",
+   "a": "Từ vô răng đến răng thưa, hình chóp/đinh; trung bình thiếu 24/28 răng ở nam; sống hàm kém phát triển làm môi dày, vẩu; ~80% nữ mang gen có bất thường răng."
+  },
+  {
+   "q": "Hậu quả của giảm tiết mồ hôi trong HED?",
+   "a": "Mất điều hòa nhiệt bằng bay hơi; trẻ nhỏ sốt tái diễn tới 42°C; vùng giảm tiết ở nữ mang gen theo các đường Blaschko."
+  },
+  {
+   "q": "Xử trí HED?",
+   "a": "Tiếp cận đa chuyên khoa; phòng quá nhiệt (tránh nóng, làm mát, điều hòa), phục hồi răng sớm, nước muối/ẩm hóa mũi, nước mắt nhân tạo, tư vấn di truyền."
+  },
+  {
+   "q": "HED kèm suy giảm miễn dịch (EDA-ID)?",
+   "a": "Do đột biến NEMO (IKKγ); nhiễm khuẩn nặng tái diễn, thường gặp nhất là vi khuẩn Gram dương (S. pneumoniae, S. aureus), giảm gammaglobulin máu."
+  },
+  {
+   "q": "Vai trò p63 trong các hội chứng ED?",
+   "a": "p63 hạn chế ở ngoại bì phôi và lớp đáy; đột biến EEC ở vùng gắn DNA, đột biến AEC ở vùng SAM; cơ chế chủ yếu tăng chức năng."
+  },
+  {
+   "q": "Đặc điểm hội chứng AEC (Hay–Wells)?",
+   "a": "Khe hở môi/vòm, loét da đầu nặng tái diễn, dính mi (ankyloblepharon, ~70%), da sơ sinh như màng collodion; chăm sóc như bệnh bọng nước bẩm sinh."
+  },
+  {
+   "q": "Đặc điểm hội chứng EEC?",
+   "a": "Ectrodactyly (>90%), khe hở môi/vòm, bất thường ống lệ (>90%), bất thường niệu-sinh dục; mồ hôi thường bình thường."
+  },
+  {
+   "q": "Hội chứng Clouston (HED thể hidrotic)?",
+   "a": "Di truyền trội NST thường (GJB6, connexin Cx30): thưa tóc toàn thể, loạn dưỡng móng, dày sừng lòng bàn tay-chân; mồ hôi và răng bình thường."
+  },
+  {
+   "q": "Hội chứng KID?",
+   "a": "Viêm giác mạc tạo mạch, dày sừng dạng ichthyosis và điếc thần kinh giác quan; liên quan đột biến Cx26 (GJB2), thường D50N."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo định nghĩa rộng được chấp nhận nhất, bệnh nhi có bất thường phát triển của tóc và móng (hai cấu trúc ngoại bì) di truyền thì được xếp vào nhóm nào?",
+   "o": [
+    "Loạn sản ngoại bì (ED)",
+    "Chỉ loạn sản ngoại bì giảm tiết mồ hôi (HED)",
+    "Chỉ hội chứng Christ–Siemens–Touraine (CST)",
+    "Không xếp vào ED vì chưa có bất thường răng hay tuyến mồ hôi"
+   ],
+   "a": 0,
+   "e": "Theo định nghĩa rộng được chấp nhận nhất, ED là nhóm rối loạn di truyền có bất thường phát triển từ 2 cấu trúc ngoại bì trở lên (tóc, răng, móng, tuyến mồ hôi hoặc các cấu trúc ngoại bì khác).",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "Currently, the most widely accepted and used definition of the ectodermal dysplasias is of a group of inherited disorders that share in common developmental abnormalities of two or more of the following: hair, teeth, nails, sweat glands and other ectodermal structures."
+  },
+  {
+   "q": "Bác sĩ muốn xếp một hội chứng có bất thường tóc, răng và tuyến mồ hôi (móng bình thường) theo hệ thống Freire-Maia và Pinheiro. Nhóm phân loại đúng là gì?",
+   "o": [
+    "Nhóm 1-2-3",
+    "Nhóm 1-2-4",
+    "Nhóm 1-3-4",
+    "Nhóm 2-3-4"
+   ],
+   "a": 1,
+   "e": "Hệ thống '1-2-3-4' của Freire-Maia và Pinheiro đánh số theo cấu trúc tổn thương: tóc (1), răng (2), móng (3), tuyến mồ hôi (4); tổn thương tóc, răng và tuyến mồ hôi thuộc nhóm 1-2-4.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Their classification designated conditions by groups depending on presence of hair, nail, tooth or sweat gland abnormalities, and assigned conditions to groups using a ‘1-2-3-4 system’ to collate conditions that had involvement of hair (1), teeth (2), nails (3) or sweat glands (4)."
+  },
+  {
+   "q": "Weech (1929) đặt ra ba khía cạnh thiết yếu của ED. Khía cạnh nào sau đây KHÔNG thuộc ba tiêu chí này?",
+   "o": [
+    "Rối loạn phải ảnh hưởng chủ yếu mô nguồn gốc ngoại bì",
+    "Rối loạn phải mang tính phát triển",
+    "Rối loạn bắt buộc phải có giảm hoặc mất tiết mồ hôi",
+    "Di truyền đóng vai trò nguyên nhân"
+   ],
+   "a": 2,
+   "e": "Ba tiêu chí của Weech (1929) gồm: ảnh hưởng chủ yếu mô nguồn gốc ngoại bì, mang tính phát triển, và di truyền đóng vai trò nguyên nhân; giảm tiết mồ hôi không phải tiêu chí bắt buộc chung.",
+   "kp": 1,
+   "lvl": "nho",
+   "ev": "The designation outlined by Weech specified three essential aspects of ectodermal dysplasias: (i) most of the disturbances must affect tissues of ectodermal origin; (ii) these disturbances must be developmental; and (iii) heredity plays a causal role."
+  },
+  {
+   "q": "Bé trai 3 tuổi thưa tóc, răng hình chóp, sốt cao tái diễn khi trời nóng, mặt trán dô, mũi yên ngựa. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Hội chứng Clouston",
+    "Hội chứng EEC",
+    "Hội chứng AEC",
+    "HED liên kết X"
+   ],
+   "a": 3,
+   "e": "HED liên kết X là thể ED thường gặp nhất, đặc trưng bởi thưa tóc, thiếu răng (răng hình chóp), giảm tiết mồ hôi và nét mặt đặc trưng (trán dô, tầng giữa mặt lõm, mũi yên ngựa, môi vẩu).",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Definition. X-linked HED is the most common of the ectodermal dysplasias and is characterized by hypotrichosis, hypodontia, hypohidrosis and distinctive facial features. ... Affected patients have a distinctive facies with relative frontal bossing, concave midface, saddle nose and everted lips [19,21,23]."
+  },
+  {
+   "q": "Sinh thiết da bệnh nhân nam nghi HED, kết quả mô bệnh học điển hình là gì?",
+   "o": [
+    "Thượng bì dày sừng với tăng hạt và gai",
+    "Thượng bì mỏng, mất gờ lưới, tuyến eccrine thưa hoặc vắng",
+    "Số tuyến eccrine bình thường, chỉ một lớp tế bào ống",
+    "Nang lông bình thường, tuyến bã tăng sản"
+   ],
+   "a": 1,
+   "e": "Thượng bì mỏng mất gờ lưới và tuyến eccrine vắng/thưa là đặc trưng HED nam.",
+   "kp": 4,
+   "lvl": "hieu",
+   "ev": "Pathology. The epidermis is thin with effacement of rete ridges. Affected males have absent or sparse eccrine glands and ducts [19,21]."
+  },
+  {
+   "q": "Nha sĩ khám trẻ HED nam, X-quang hàm. Mô tả nào phù hợp nhất?",
+   "o": [
+    "Răng bình thường nhưng sâu răng nhiều",
+    "Răng mọc sớm, men răng vàng, hình bình thường",
+    "Trung bình thiếu khoảng 24 trong 28 răng, răng nhỏ, thưa, hình chóp",
+    "Chỉ thiếu răng cửa bên, các răng khác bình thường"
+   ],
+   "a": 2,
+   "e": "Nam giới mắc HED thiếu trung bình 24/28 răng; răng mọc muộn, nhỏ, thưa và thường hình chóp hoặc hình đinh.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Studies reveal a mean of 24 missing teeth, out of a total of 28, in affected males [24,26]. Dentition is delayed and the erupted teeth tend to be small, widely spaced and frequently conical or peg-shaped (Fig. 15.13)."
+  },
+  {
+   "q": "Trẻ HED 18 tháng sốt 40°C mỗi khi vận động trong nhà nóng, không ra mồ hôi. Cơ chế nào giải thích?",
+   "o": [
+    "Rối loạn trung tâm điều nhiệt do suy tuyến yên",
+    "Nhiễm trùng hô hấp mạn do thiếu tuyến nhầy",
+    "Tăng sản tuyến apocrine gây tắc ống mồ hôi",
+    "Mất khả năng làm mát bằng bay hơi do thiếu tuyến eccrine"
+   ],
+   "a": 3,
+   "e": "Thiếu tuyến eccrine làm mất điều nhiệt bằng bay hơi; trẻ nhỏ sốt đến 42°C.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Sweating is severely diminished or absent due to a paucity or absence of eccrine glands. An absence of sweating leads to an inability to thermoregulate by evaporative cooling, and hyperthermia can occur with physical exertion or in a warm environment. Due to a lower body surface area ratio, thermoregulation is most problematic in infants and young children who may experience recurrent bouts of fever as high as 42°C."
+  },
+  {
+   "q": "Biện pháp quan trọng nhất để phòng biến chứng đe dọa tính mạng ở trẻ nhỏ mắc HED?",
+   "o": [
+    "Phòng quá nhiệt: tránh nóng và gắng sức quá mức, làm mát cơ thể, điều hòa môi trường",
+    "Dùng kháng sinh dự phòng hằng ngày kéo dài để ngừa viêm phổi",
+    "Phục hình răng sớm ngay trong năm đầu đời để phòng suy dinh dưỡng",
+    "Truyền thay thế immunoglobulin định kỳ ngay cả khi không giảm IgG"
+   ],
+   "a": 0,
+   "e": "Phòng ngừa tăng thân nhiệt (tránh nóng và gắng sức quá mức, làm mát bằng quần áo ẩm/đồ uống mát, điều hòa nhiệt độ nhà và trường học) là biện pháp then chốt để tránh biến chứng nguy hiểm tính mạng ở trẻ nhỏ HED.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Prevention of hyperthermia is critical. This is done by avoiding heat and physical overexertion, cooling the body with wet clothing and cool drinks and by air-conditioning home and school environments."
+  },
+  {
+   "q": "Bé trai HED có nhiễm khuẩn nặng tái diễn và giảm IgG. Đột biến gen và tác nhân thường gặp nhất là gì?",
+   "o": [
+    "EDA; vi khuẩn Gram âm như Pseudomonas spp.",
+    "NEMO (IKKγ); vi khuẩn Gram dương như S. pneumoniae, S. aureus",
+    "NEMO (IKKγ); Mycobacterium avium và cytomegalovirus",
+    "EDAR; nấm Candida và trực khuẩn lao"
+   ],
+   "a": 1,
+   "e": "EDA–ID liên quan đột biến gen NEMO (IKKγ); đa số bệnh nhân giảm gammaglobulin máu nặng (IgG thấp) và tác nhân gây bệnh thường gặp nhất là vi khuẩn Gram dương (S. pneumoniae, S. aureus), tiếp theo là Gram âm và mycobacteria.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Overall, the causative pathogens have most often been Gram-positive bacteria (S. pneumoniae and S. aureus), followed by Gram-negative bacteria (Pseudomonas spp. and Haemophilus influenzae) and mycobacteria. Most patients have severe hypogammaglobulinaemia, with low serum IgG levels ... the degree and range of immunological abnormalities seen may relate to the type of NEMO mutation involved."
+  },
+  {
+   "q": "Phân tích gen hai bệnh nhân: một EEC, một AEC. Vị trí đột biến p63 dự kiến là gì?",
+   "o": [
+    "EEC: vùng SAM; AEC: vùng gắn DNA",
+    "Cả hai đều ở vùng gắn DNA",
+    "EEC: vùng gắn DNA; AEC: vùng SAM",
+    "Cả hai đều ở exon 3′ của đồng dạng TA"
+   ],
+   "a": 2,
+   "e": "Gần như mọi đột biến EEC nằm ở vùng gắn DNA; AEC chỉ ở vùng SAM.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "43 families with EEC; all but one of these mutations were sited within the DNA-binding domain, and five amino acid residues accounted for 75% of all mutations. In ankyloblepharon–ectodermal dysplasia–clefting syndrome (AEC syndrome, also known as Hay–Wells syndrome), where the limb abnormalities are absent or minimal, mutations have been exclusively detected within the SAM domain and are associated with complex gain-of-function as well as loss- and change-of-function effects [9]."
+  },
+  {
+   "q": "Trẻ sơ sinh có da đỏ bong như màng collodion, dính mi dạng sợi, khe hở vòm. Hướng xử trí da ban đầu?",
+   "o": [
+    "Corticoid mạnh bôi toàn thân",
+    "Retinoid uống liều thấp",
+    "Kháng sinh toàn thân dự phòng rồi chăm sóc thường",
+    "Chất làm mềm và chăm sóc như trẻ bọng nước bẩm sinh"
+   ],
+   "a": 3,
+   "e": "AEC có da rất dễ tổn thương; dùng emollient và quy trình chăm sóc như trẻ bọng nước bẩm sinh.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Treatment. Emollients are appropriate for the collodion-like membrane in the newborn. Neonates with AEC often have extreme skin fragility and they should be handled with extreme care. Neonatal intensive care nursing protocols such as those used for neonates with epidermolysis bullosa should be used."
+  },
+  {
+   "q": "Bệnh nhân bàn tay tôm hùm, tắc ống lệ, khe hở vòm, mồ hôi bình thường, tiền sử giãn niệu quản. Chẩn đoán?",
+   "o": [
+    "Hội chứng EEC",
+    "Hội chứng AEC",
+    "Hội chứng ADULT",
+    "Hội chứng Clouston"
+   ],
+   "a": 0,
+   "e": "Hội chứng EEC đặc trưng bởi bàn tay/chân chẻ (ectrodactyly, >90%), khe hở môi/vòm, bất thường ống lệ và bất thường niệu-sinh dục (thường gặp nhất là giãn niệu quản); mồ hôi thường bình thường.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Definition. The main features of the EEC syndrome are ectrodactyly (split hand or foot deformity), cleft lip/palate, tear duct anomalies ... Ectrodactyly (lobster claw deformity) is a major feature of this disorder and occurs in over 90% of affected individuals (Fig. 15.19). ... Structural abnormalities of the genitourinary tract occur in about one-third of individuals; the most common structural finding is megaureter [34,35]."
+  },
+  {
+   "q": "Phụ nữ thưa tóc toàn thể, móng dày ngắn đổi màu, dày sừng lòng bàn tay-chân, ra mồ hôi bình thường, răng bình thường. Gen nghi ngờ?",
+   "o": [
+    "EDA mã hóa ectodysplasin A",
+    "GJB6 mã hóa connexin 30",
+    "TP63 mã hóa p63",
+    "GJB2 mã hóa connexin 26"
+   ],
+   "a": 1,
+   "e": "Hội chứng Clouston (HED thể hidrotic) do đột biến GJB6 (Cx30), di truyền trội NST thường.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Clouston’s syndrome was linked to chromosome 13q11q12.1 [6], and subsequent studies have shown genetic homogeneity to this locus [7–9]. Mutations in GJB6, encoding the connexin Cx30, were identified in all available kindreds [10]. ... Hidrotic ectodermal dysplasia is an autosomal dominant ectodermal dysplasia defined by generalized hypotrichosis, dystrophic nails and hyperkeratosis of the palms and soles."
+  },
+  {
+   "q": "Trẻ viêm giác mạc tạo mạch, da dày sừng dạng ichthyosis và điếc giác quan. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Hội chứng Vohwinkel",
+    "Hội chứng Clouston",
+    "Hội chứng KID",
+    "Hội chứng EEC"
+   ],
+   "a": 2,
+   "e": "Bộ ba viêm giác mạc, dày sừng dạng ichthyosis và điếc là KID.",
+   "kp": 13,
+   "lvl": "hieu",
+   "ev": "Definition. The constellation of vascularizing keratitis, ichthyosiform hyperkeratosis and neurosensory deafness are the characteristic features of KID syndrome."
+  },
+  {
+   "q": "Ở HED liên kết X, bao nhiêu phần nữ mang gen có bất thường răng rõ rệt như thiếu răng vĩnh viễn?",
+   "o": [
+    "Khoảng 30%",
+    "Khoảng 50%",
+    "Khoảng 70%",
+    "Khoảng 80%"
+   ],
+   "a": 3,
+   "e": "Khoảng 80% nữ mang gen bắt buộc có bất thường răng rõ.",
+   "kp": 5,
+   "lvl": "nho",
+   "ev": "About 80% of obligate female carriers of X-linked HED have distinct dental abnormalities including absent permanent teeth and small or peg-shaped teeth [24]."
+  }
+ ],
+ "imgq": []
+}

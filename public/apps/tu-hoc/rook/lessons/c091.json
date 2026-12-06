@@ -1,0 +1,388 @@
+{
+ "ch": 91,
+ "section": 8,
+ "title_vi": "Các rối loạn không nhiễm trùng mắc phải của đơn vị nang lông - tuyến bã",
+ "title_en": "Acquired Non-infective Disorders of the Pilosebaceous Unit",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-30",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân biệt được viêm nang lông nông và sâu không nhiễm trùng, nhận diện nguyên nhân kích ứng và phát ban dạng trứng cá do thuốc toàn thân (EGFRi, steroid, sirolimus, isoniazid)",
+  "Phân biệt được ba thể viêm nang lông mụn mủ tăng bạch cầu ái toan (kinh điển Ofuji, liên quan ức chế miễn dịch/HIV, thể trẻ nhũ nhi) về lâm sàng, cận lâm sàng và điều trị",
+  "Chẩn đoán và lựa chọn điều trị phù hợp cho viêm nang lông do ánh sáng, giả viêm nang lông và viêm phễu nang lông lan tỏa tái phát",
+  "Phân biệt được các thể viêm nang lông vùng da đầu – gáy: viêm nang lông sẹo lồi, viêm nang lông tế bào lympho hoại tử và viêm nang lông không sẹo mạn tính ở da đầu",
+  "Nhận biết đặc điểm lâm sàng, soi da, chẩn đoán phân biệt và hướng xử trí của tuyến bã nhờn lạc chỗ (hạt Fordyce) và tăng sản tuyến bã"
+ ],
+ "read": [
+  {
+   "t": "Phân loại tổng quan: viêm nang lông nông, viêm nang lông sâu và rối loạn tuyến bã"
+  },
+  {
+   "t": "Viêm nang lông do kích ứng và phát ban dạng nang lông do thuốc toàn thân"
+  },
+  {
+   "t": "Viêm nang lông mụn mủ tăng bạch cầu ái toan (kinh điển, ức chế miễn dịch, trẻ nhũ nhi)"
+  },
+  {
+   "t": "Viêm nang lông do ánh sáng (Actinic folliculitis)"
+  },
+  {
+   "t": "Giả viêm nang lông (Pseudofolliculitis)"
+  },
+  {
+   "t": "Viêm nang lông sẹo lồi (Folliculitis keloidalis)"
+  },
+  {
+   "t": "Viêm nang lông tế bào lympho hoại tử ở bờ da đầu"
+  },
+  {
+   "t": "Viêm nang lông không sẹo mạn tính ở da đầu và viêm phễu nang lông lan tỏa tái phát"
+  },
+  {
+   "t": "Tuyến bã nhờn lạc chỗ (Hạt Fordyce)"
+  },
+  {
+   "t": "Tăng sản tuyến bã (Sebaceous gland hyperplasia)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Viêm nang lông do kích ứng: nguyên nhân, lâm sàng và xử trí?",
+   "a": "Do bít tắc hoặc cọ xát của quần áo chật, băng gạc và thuốc mỡ bôi ngược chiều mọc lông; hay gặp ở vùng lông tận. Biểu hiện ban đỏ/mụn mủ nang lông tại chỗ tiếp xúc, có thể bội nhiễm vi khuẩn thứ phát. Bệnh tự giới hạn: loại bỏ tác nhân và thoa thuốc theo chiều mọc lông."
+  },
+  {
+   "q": "Phát ban dạng nang lông do thuốc toàn thân: lâm sàng và cơ chế sinh bệnh học?",
+   "a": "Sẩn viêm và mụn mủ đơn dạng, không có nhân trứng cá, khởi phát 2 tuần–3 tháng sau dùng thuốc (có thể muộn hơn với isoniazid, lithium, thuốc chống co giật). Tần suất cao với EGFRis (>50%: ức chế EGF gây apoptosis tế bào sừng và chemokine viêm), steroid đồng hóa (≤50%), sirolimus (15–25%: ức chế EGF qua mTOR), vitamin B12 liều cao (tăng porphyrin ở P. acnes)."
+  },
+  {
+   "q": "Xử trí phát ban dạng nang lông do thuốc toàn thân, đặc biệt khi dùng EGFRis?",
+   "a": "Ngừng thuốc thủ phạm giúp cải thiện sau vài tuần. Nếu cần tiếp tục thuốc (như EGFRis), các RCT cho thấy doxycycline hoặc minocycline đường uống hiệu quả trong dự phòng và điều trị (lymecycline được ưa chuộng nhờ dung nạp tốt, ít nhạy cảm ánh sáng), phối hợp dưỡng ẩm, chống nắng, BPO/clindamycin/steroid tại chỗ."
+  },
+  {
+   "q": "Viêm nang lông mụn mủ tăng bạch cầu ái toan (EPF) thể kinh điển (bệnh Ofuji)?",
+   "a": "Chủ yếu báo cáo ở Nhật Bản, nam/nữ 5:1, đỉnh 30–40 tuổi. Sẩn/mụn mủ vô trùng hợp lưu thành mảng hình vòng, lành trung tâm, lan ngoại vi, chu kỳ 7–10 ngày rồi tái phát. Mặt hay gặp nhất (88%); có thể gặp ở lòng bàn tay/chân tới 1/5 số ca. Tăng bạch cầu ái toan máu ngoại vi tới 35% (~1/2 ca); gần 80% đáp ứng indomethacin uống (can thiệp hóa ứng động PGD2/eotaxin-3)."
+  },
+  {
+   "q": "EPF liên quan ức chế miễn dịch (HIV) và thể trẻ nhũ nhi khác gì thể kinh điển?",
+   "a": "Thể liên quan HIV thường ở ngoài mặt, ngứa dữ dội, ít mụn mủ rõ hay mảng vòng, hay gặp khi CD4 <200–300 tế bào/mm³; có thể bùng phát kiểu IRIS khi khởi trị HAART nhưng nhìn chung cải thiện với HAART và UVB. Thể trẻ nhũ nhi (5–10 tháng, nam/nữ 4:1): mụn mủ vô trùng rất ngứa chủ yếu ở da đầu, không sẹo, ≤80% tự thoái lui trước 3 tuổi; bước một theo dõi hoặc steroid bôi."
+  },
+  {
+   "q": "Viêm nang lông do ánh sáng (Actinic folliculitis)?",
+   "a": "Bệnh da do ánh sáng hiếm gặp, nam = nữ; sẩn và mụn mủ nang lông đơn dạng ngứa ở mặt, cổ, vai, ngực trên vài giờ đến vài ngày sau phơi nắng, thoái lui sau 10–14 ngày khi tránh nắng. Vai trò then chốt của UVA (kích hoạt qua kính cửa sổ, nghiệm pháp UVA lặp lại). Kháng sinh uống/bôi KHÔNG hiệu quả; điều trị bằng chống nắng, retinoid bôi dự phòng, isotretinoin uống hoặc giải mẫn cảm NB-UVB."
+  },
+  {
+   "q": "Giả viêm nang lông (Pseudofolliculitis): cơ chế, chẩn đoán và bậc thang điều trị?",
+   "a": "Phản ứng dị vật (u hạt tế bào khổng lồ dị vật) do lông cắt quá ngắn co rút đâm vào thành nang lông hoặc mọc cong đâm ngược vào da; gặp ở 10–80% nam da đen cạo râu sát, nữ nhổ/wax lông (cần lưu ý hội chứng tăng androgen/PCOS). Soi da thấy lông mọc ngược. Bước 1: ngừng cạo 4–6 tuần + kem steroid/kháng khuẩn; Bước 2: dao nhiều lưỡi làm ẩm trước/sau cạo; Bước 3: kem eflornithine + laser triệt lông."
+  },
+  {
+   "q": "Viêm nang lông sẹo lồi (Folliculitis keloidalis)?",
+   "a": "Rụng tóc có sẹo nguyên phát hỗn hợp vùng gáy và chẩm (không phải sẹo lồi thực sự; tỷ lệ sẹo lồi nơi khác tương đương dân số chung). Hay gặp nam 14–25 tuổi gốc Phi/Phi-Caribe/Tây Ban Nha (nam/nữ 7:1–20:1), liên quan cắt tóc sát (<2 tuần), thuốc (carbamazepine, cyclosporin, sirolimus, tacrolimus), hội chứng chuyển hóa. Điều trị: tránh cạo sát gáy, sát trùng, steroid tiêm/bôi, tetracycline/isotretinoin, laser Nd:YAG 1064/diode 810, NB-UVB."
+  },
+  {
+   "q": "Viêm nang lông tế bào lympho hoại tử ở bờ da đầu?",
+   "a": "Rụng tóc có sẹo nguyên phát hiếm gặp (tên cũ acne necrotica varioliformis, không phải biến thể mụn trứng cá), gặp ở thập kỷ 4–5. Sẩn nâu đỏ dọc đường viền chân tóc trán, chuyển mụn mủ lõm giữa, hoại tử đóng vảy tiết rồi để lại sẹo lõm dạng đậu mùa. Mô học sớm có loạn sừng nang lông, xốp bào, thâm nhiễm lympho rồi hoại tử. Điều trị: kháng sinh kháng tụ cầu nếu cấy có S. aureus, hoặc tetracycline/macrolide uống, dầu gội kháng khuẩn, isotretinoin."
+  },
+  {
+   "q": "Viêm nang lông không sẹo mạn tính ở da đầu?",
+   "a": "Viêm nang lông nông thâm nhiễm bạch cầu trung tính không hoại tử, tuyến bã bảo tồn (không sẹo; soi da không có cụm lông hay mất lỗ nang lông). Nam/nữ 3:1, thập kỷ 3–4, rất ngứa vùng chẩm/đỉnh. C. acnes không phải tác nhân gây bệnh; liên quan IL-1β/inflammasome. Bước 1: doxycycline liều thấp; Bước 2: isotretinoin, rifampin + clindamycin, steroid/clindamycin/BPO tại chỗ; Bước 3: adalimumab."
+  },
+  {
+   "q": "Viêm phễu nang lông lan tỏa và tái phát (Bệnh Hitch và Lund)?",
+   "a": "Viêm lan tỏa chỉ giới hạn ở phần phễu của nhiều nang lông liền kề, chủ yếu nam trẻ da sẫm màu. Biểu hiện sẩn nang lông đơn dạng nhỏ ở cổ, ngực, thân mình, đầu gần chi, chừa các nếp gấp; không có tác nhân nhiễm trùng, diễn tiến kéo dài tái phát theo chu kỳ. Bước 1: vitamin A đường uống đơn độc hoặc phối hợp vitamin E, isotretinoin đường uống."
+  },
+  {
+   "q": "Tuyến bã nhờn lạc chỗ (Hạt Fordyce)?",
+   "a": "Tuyến bã bình thường nằm lạc chỗ không gắn nang lông, ống tuyến thông thẳng lên bề mặt biểu bì hoặc niêm mạc; tăng theo tuổi (tới 95% ở người lớn, 75–95% âm hộ). Sẩn nhẵn màu trắng kem đến vàng 1–2 mm ở viền môi trên, niêm mạc má, môi bé, dương vật/bìu (ở rãnh quy đầu gọi là tuyến Tyson). Lành tính, bước 1 chỉ trấn an; nếu cần thẩm mỹ có thể đốt điện vi kim, laser CO2, TCA hoặc isotretinoin."
+  },
+  {
+   "q": "Tăng sản tuyến bã: dịch tễ, bệnh liên quan và lâm sàng?",
+   "a": "Phì đại lành tính tế bào bã trong đơn vị nang lông–tuyến bã bình thường (~1% dân số, tăng lên 10–16% ở người ức chế miễn dịch dùng ciclosporin hoặc tacrolimus kéo dài; cũng gặp ở trẻ sơ sinh do androgen mẹ hoặc hội chứng Muir-Torre). Sẩn 1–3 mm màu da đến hồng vàng ở trán, thái dương, má gồm các thùy nhỏ quanh lỗ nang lông tạo rốn lõm trung tâm."
+  },
+  {
+   "q": "Tăng sản tuyến bã: soi da, chẩn đoán phân biệt và điều trị?",
+   "a": "Soi da thấy mạch máu dạng vương miện (crown vessels) bao quanh trung tâm nhiều thùy màu trắng vàng – đặc hiệu phân biệt với mạch máu phân nhánh hình cành cây của ung thư biểu mô tế bào đáy (BCC), đôi khi bắt chước u mềm lây. Lành tính không cần điều trị; nếu cần thẩm mỹ: làm khô bằng điện, laser CO2/Er:YAG/1720 nm, lạnh, nsPEF, TCA, PDT, isotretinoin hoặc kháng androgen + COCP ở nữ."
+  },
+  {
+   "q": "Phân biệt các thể viêm nang lông vùng đầu – cổ dựa vào sẹo và vị trí?",
+   "a": "Viêm nang lông sẹo lồi (vùng gáy, sẩn cứng/mảng sẹo lồi, rụng tóc có sẹo); viêm nang lông tế bào lympho hoại tử (bờ chân tóc trán, sẹo lõm dạng đậu mùa); viêm nang lông không sẹo mạn tính da đầu (vùng chẩm/đỉnh, mụn mủ nhỏ rất ngứa, không sẹo, không cụm lông); giả viêm nang lông (vùng râu cằm/cổ trước, phản ứng dị vật lông mọc ngược)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nam 28 tuổi xuất hiện các mụn mủ nang lông và ban đỏ ở mặt trước hai đùi sau vài ngày mặc quần jean bó sát và thoa thuốc mỡ dưỡng ẩm dày theo hướng ngược chiều mọc lông. Chẩn đoán và hướng xử trí ban đầu phù hợp nhất là:",
+   "o": [
+    "Viêm nang lông do vi khuẩn; khởi trị kháng sinh phổ rộng toàn thân ngay",
+    "Viêm nang lông do kích ứng; ngừng tác nhân gây bít tắc và thoa theo chiều lông mọc",
+    "Viêm nang lông do ánh sáng; tránh nắng và điều trị bằng isotretinoin uống",
+    "Viêm phễu nang lông lan tỏa tái phát; dùng vitamin A liều cao đường uống"
+   ],
+   "a": 1,
+   "e": "Ma sát từ quần áo chật và thoa thuốc mỡ bít tắc ngược chiều mọc lông gây viêm nang lông do kích ứng ở vùng lông tận; bệnh tự giới hạn, chỉ cần loại bỏ tác nhân và thoa theo chiều mọc lông. Kháng sinh toàn thân chỉ đặt ra nếu có bội nhiễm thứ phát.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Viêm nang lông do kích ứng thường là kết quả của tác động bít tắc hoặc cọ xát của quần áo chật, băng gạc và việc bôi các thuốc tại chỗ, đặc biệt là thuốc mỡ hoặc các tác nhân bôi tại chỗ gây bít tắc khác được thoa theo hướng ngược với chiều mọc của lông tóc. ... Tình trạng này tự giới hạn và việc loại bỏ tác nhân gây bệnh sẽ giúp cải thiện. Các tác nhân bôi tại chỗ nên được thoa theo chiều mọc của lông tóc khi cần thiết."
+  },
+  {
+   "q": "Nữ 62 tuổi ung thư phổi đang điều trị erlotinib được 3 tuần thì nổi nhiều sẩn viêm và mụn mủ đơn dạng trên mặt, ngực và lưng trên, không thấy nhân trứng cá. Cơ chế bệnh sinh chính của phát ban này là:",
+   "o": [
+    "Tăng sinh tế bào bã và tổng hợp lipid trực tiếp qua thụ thể androgen",
+    "Tăng điều hòa tổng hợp porphyrin gây viêm bởi vi khuẩn Propionibacterium acnes",
+    "Ức chế thụ thể EGF làm chết tế bào sừng theo chương trình và tăng sừng hóa nang lông",
+    "Phản ứng quá mẫn với vi nấm Malassezia spp. ở phễu nang lông – tuyến bã"
+   ],
+   "a": 2,
+   "e": "Erlotinib là thuốc ức chế EGFR/tyrosine kinase gây ức chế thụ thể EGF trên tế bào sừng, dẫn đến apoptosis, giải phóng chemokine viêm và tăng sừng hóa tạo nút tắc nang lông. Tác động tuyến bã là cơ chế của androgen; tăng porphyrin ở P. acnes gặp khi bổ sung vitamin B12 liều cao.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "EGFRis ức chế các thụ thể yếu tố tăng trưởng biểu bì ở các tế bào sừng biểu bì bình thường, bao gồm cả những tế bào ở nang lông. Điều này gây ra quá trình chết tế bào sừng theo chương trình (apoptosis), và làm thay đổi sự phát triển và biệt hóa tế bào, dẫn đến giải phóng các chemokine viêm gây tăng sừng hóa nang lông, tạo nút tắc và sự phát triển của vi sinh vật ở phần trên của bộ máy nang lông."
+  },
+  {
+   "q": "Nam 65 tuổi ung thư đại tràng đang truyền cetuximab xuất hiện phát ban sẩn mủ dạng trứng cá mức độ trung bình–nặng nhưng cần tiếp tục phác đồ ung thư. Biện pháp toàn thân có bằng chứng từ thử nghiệm đối chứng ngẫu nhiên giúp giảm mức độ nặng là:",
+   "o": [
+    "Kháng sinh nhóm tetracycline uống như doxycycline hoặc minocycline",
+    "Thuốc kháng nấm nhóm azole đường uống như itraconazole",
+    "Thuốc chống viêm không steroid đường uống như indomethacin",
+    "Thuốc kháng viêm nhóm sulfone đường uống như dapsone"
+   ],
+   "a": 0,
+   "e": "Các thử nghiệm đối chứng ngẫu nhiên cho thấy doxycycline và minocycline uống hiệu quả trong dự phòng và điều trị phát ban do thuốc ức chế EGFR (lymecycline cũng được ưa chuộng vì ít nhạy cảm ánh sáng). Các thuốc khác như itraconazole, indomethacin hay dapsone không có bằng chứng RCT cho phát ban do EGFRi.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Các thử nghiệm đối chứng ngẫu nhiên ở những bệnh nhân dùng các thuốc nhắm đích EGFR cho thấy doxycycline và minocycline đường uống có hiệu quả trong việc giảm mức độ nặng của phát ban trong dự phòng ban đầu và điều trị."
+  },
+  {
+   "q": "Nam 36 tuổi người Nhật Bản có các mảng ban đỏ giới hạn rõ trên má gồm nhiều sẩn và mụn mủ nang lông vô trùng hợp lưu thành hình vòng, lành ở trung tâm, tái phát từng đợt mỗi vài tuần; sinh thiết thấy thâm nhiễm dày đặc bạch cầu ái toan trong bao rễ ngoài và tuyến bã. Thuốc đường uống được báo cáo có tỷ lệ đáp ứng cao (~80%) ở thể bệnh này là:",
+   "o": [
+    "Itraconazole đường uống",
+    "Isotretinoin đường uống",
+    "Colchicine đường uống",
+    "Indomethacin đường uống"
+   ],
+   "a": 3,
+   "e": "Đây là viêm nang lông mụn mủ tăng bạch cầu ái toan thể kinh điển (bệnh Ofuji). Indomethacin đường uống có tỷ lệ đáp ứng gần 80% trong các báo cáo tại Nhật Bản nhờ can thiệp vào sự hóa ứng động bạch cầu ái toan do PGD2 kích thích eotaxin-3.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "trong một tổng quan về các trường hợp được công bố tại Nhật Bản, gần 80% được báo cáo là đáp ứng với indomethacin, có thể thông qua việc can thiệp vào sự hóa ứng động của bạch cầu ái toan do PGD2 gây ra."
+  },
+  {
+   "q": "Bé trai 7 tháng tuổi đến khám vì nhiều đợt mụn mủ vô trùng rất ngứa trên da đầu, kèm tăng nhẹ bạch cầu ái toan máu ngoại vi; phết Tzanck thấy nhiều bạch cầu ái toan và cấy vi khuẩn âm tính. Tư vấn tiên lượng và xử trí bước đầu phù hợp nhất là:",
+   "o": [
+    "Bệnh tiến triển mạn tính suốt đời và thường để lại rụng tóc có sẹo vĩnh viễn",
+    "Bệnh tự giới hạn, đa số tự thoái lui trước 3 tuổi; theo dõi hoặc dùng steroid bôi",
+    "Cần khởi trị ngay indomethacin hoặc dapsone đường uống như lựa chọn bước một",
+    "Chỉ định kháng sinh kháng tụ cầu đường tĩnh mạch do nguy cơ nhiễm trùng huyết"
+   ],
+   "a": 1,
+   "e": "Viêm nang lông mụn mủ tăng bạch cầu ái toan ở trẻ nhũ nhi là bệnh tự giới hạn, không để lại sẹo, với tối đa 80% thoái lui tự phát trước 3 tuổi. Không khuyến cáo điều trị tích cực; bước một là theo dõi chờ đợi hoặc corticosteroid bôi tại chỗ, còn indomethacin/dapsone uống chỉ dành cho bước ba kháng trị.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Sự thoái lui tự phát thường xảy ra từ 4 tháng đến 9 tuổi (4 months to 9 years of age), với tối đa 80% số trường hợp thoái lui trước 3 tuổi (3 years of age). ... Steroid bôi tại chỗ nhìn chung có hiệu quả. Bởi vì tình trạng này tự giới hạn, điều trị tích cực không được khuyến cáo"
+  },
+  {
+   "q": "Nữ 32 tuổi xuất hiện các sẩn và mụn mủ nang lông đơn dạng ngứa ở mặt, cổ và ngực trên khoảng 24 giờ sau khi ngồi gần cửa sổ nắng gắt đầu mùa hè; tổn thương tự khỏi sau 10 ngày khi tránh nắng và cấy vi sinh vật âm tính. Nhận định nào sau đây đúng về xử trí bệnh lý này?",
+   "o": [
+    "Kháng sinh nhóm macrolide bôi tại chỗ là lựa chọn ưu tiên hàng đầu",
+    "Kháng sinh nhóm tetracycline uống cắt cơn nhanh chóng trong vòng 48 giờ",
+    "Kháng sinh bôi hoặc uống đều không hiệu quả; có thể dự phòng bằng NB-UVB",
+    "Cần bôi corticosteroid hiệu lực cao kéo dài trên mặt để dự phòng tái phát hằng năm"
+   ],
+   "a": 2,
+   "e": "Viêm nang lông do ánh sáng do tia UVA là chủ yếu (xuyên được qua kính cửa sổ). Kháng sinh đường uống hay bôi đều không hiệu quả; xử trí gồm tránh nắng, chống nắng phổ rộng, thoa retinoid dự phòng, trường hợp nặng dùng isotretinoin hoặc giải mẫn cảm bằng NB-UVB.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Kháng sinh, dù dùng đường uống hay bôi tại chỗ, đều không hiệu quả, nhưng các trường hợp nặng có thể đáp ứng với isotretinoin đường uống. ... Quang trị liệu bằng tia cực tím B dải hẹp (NB-UVB) có thể mang lại sự giải mẫn cảm lâu dài hữu ích và hiệu quả."
+  },
+  {
+   "q": "Nam 29 tuổi có sợi râu xoăn đến khám vì nhiều sẩn chắc và mụn mủ vùng cằm và cổ trước kèm tăng sắc tố sau viêm, tái phát khi cạo râu hằng ngày. Biện pháp xử trí bước một được khuyến cáo là:",
+   "o": [
+    "Ngừng cạo râu vùng tổn thương trong 6 tuần kèm kem phối hợp steroid/kháng khuẩn tại chỗ",
+    "Nhổ bỏ các sợi lông mọc ngược bằng nhíp kết hợp tẩy lông bằng sáp định kỳ",
+    "Khởi trị ngay kháng sinh tetracycline đường uống kéo dài kết hợp isotretinoin",
+    "Áp dụng ngay liệu pháp triệt lông bằng laser kết hợp kem eflornithine bước một"
+   ],
+   "a": 0,
+   "e": "Giả viêm nang lông vùng râu (pseudofolliculitis barbae) là phản ứng dị vật do lông cắt ngắn đâm ngược vào da. Bước một là ngừng cạo râu 4–6 tuần để lông mọc dài hết mọc ngược và thoa kem phối hợp steroid/kháng khuẩn tại chỗ; tránh nhổ/tẩy sáp, còn eflornithine phối hợp laser là lựa chọn bước ba.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Ngừng cạo râu tại vùng bị ảnh hưởng trong 6 tuần (6 weeks) và thoa kem phối hợp steroid/kháng khuẩn tại chỗ"
+  },
+  {
+   "q": "Nam 22 tuổi gốc Phi có nhiều sẩn cứng hợp nhất thành mảng dạng sẹo lồi và rụng tóc có sẹo ở vùng gáy, dưới đường viền chân tóc chẩm. Tỷ lệ sẹo lồi ở các vị trí cơ thể khác trên bệnh nhân này so với dân số chung là:",
+   "o": [
+    "Cao hơn gấp nhiều lần do rối loạn tăng sinh nguyên bào sợi toàn thân",
+    "Thấp hơn rõ rệt do phản ứng xơ hóa chỉ khu trú ở nang lông da đầu",
+    "Cao hơn ở nhóm bệnh nhân gốc Phi do cơ địa dễ tạo khối dạng sẹo lồi",
+    "Tương đương với tỷ lệ hình thành sẹo lồi ở quần thể dân số chung"
+   ],
+   "a": 3,
+   "e": "Dù gọi là viêm nang lông sẹo lồi (folliculitis keloidalis), đây không phải là sẹo lồi thực sự mà là dạng rụng tóc có sẹo nguyên phát hỗn hợp; tỷ lệ hình thành sẹo lồi ở nơi khác trên cơ thể của người bệnh tương đương quần thể chung.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "tỷ lệ hình thành sẹo lồi ở những người bị viêm nang lông sẹo lồi tương đương với tỷ lệ đó ở quần thể dân số chung."
+  },
+  {
+   "q": "Nam 44 tuổi có các sẩn nâu đỏ dọc đường viền chân tóc trán, tiến triển thành mụn mủ lõm giữa, hoại tử trung tâm đóng vảy tiết rồi lành để lại nhiều sẹo tròn lõm dạng đậu mùa. Chẩn đoán mô tả đúng nhất tình trạng này là:",
+   "o": [
+    "Biến thể nặng của mụn trứng cá thông thường vùng trán",
+    "Viêm nang lông tế bào lympho hoại tử ở bờ da đầu",
+    "Viêm nang lông không sẹo mạn tính ở da đầu",
+    "Viêm nang lông mụn mủ tăng bạch cầu ái toan thể kinh điển"
+   ],
+   "a": 1,
+   "e": "Viêm nang lông tế bào lympho hoại tử ở bờ da đầu (từng gọi là trứng cá hoại tử dạng đậu mùa) không phải là một biến thể của mụn trứng cá; tiến triển điển hình là sẩn -> mụn mủ lõm giữa -> hoại tử đóng vảy tiết -> sẹo lõm dạng đậu mùa.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Viêm nang lông tế bào lympho hoại tử là một bệnh da nang lông tạo sẹo mạn tính hiếm gặp và chưa được hiểu rõ, đặc trưng bởi tình trạng viêm hoại tử của các nang lông ở gần bờ da đầu và dẫn đến nhiều sẹo nhỏ hình tròn dạng đậu mùa (varioliform scars). Trong lịch sử, bệnh từng được gọi là trứng cá hoại tử dạng đậu mùa (acne necrotica varioliformis) nhưng nó không được coi là một biến thể của mụn trứng cá. ... Một số cảm giác đau nhức có thể kết hợp với các sẩn màu nâu đỏ đang tiến triển dần thành mụn mủ và lõm giữa (umbilicate), phát triển các vùng hoại tử khu trú kèm vảy tiết trong tiến trình nhiều tuần, cuối cùng để lại các vết sẹo lõm dạng đậu mùa"
+  },
+  {
+   "q": "Trong viêm nang lông không sẹo mạn tính ở da đầu (từng gọi là mụn trứng cá hoại tử dạng kê hoặc viêm nang lông do P. acnes), phát biểu nào sau đây đúng nhất về sinh bệnh học và hình ảnh mô bệnh học?",
+   "o": [
+    "Vi khuẩn Cutibacterium acnes là tác nhân nhiễm trùng nguyên phát bắt buộc",
+    "Đặc trưng bởi hoại tử nặng đơn vị nang lông và phá hủy hoàn toàn tuyến bã",
+    "Viêm nang lông thâm nhiễm bạch cầu trung tính không hoại tử, tuyến bã bảo tồn",
+    "Soi da điển hình cho thấy các cụm lông (tufted hair) và mất lỗ mở nang lông"
+   ],
+   "a": 2,
+   "e": "Dù tên cũ gây hiểu nhầm, bệnh không có hoại tử và C. acnes không đóng vai trò gây bệnh; đây là bệnh viêm thâm nhiễm bạch cầu trung tính (liên quan IL-1β/inflammasome), tuyến bã còn bảo tồn và soi da không có sẹo hay cụm lông.",
+   "kp": 9,
+   "lvl": "hieu",
+   "ev": "Viêm nang lông thâm nhiễm bạch cầu trung tính không hoại tử và các tuyến bã nhờn còn được bảo tồn là hình ảnh điển hình được nhìn thấy."
+  },
+  {
+   "q": "Viêm phễu nang lông lan tỏa và tái phát (bệnh Hitch và Lund) có đặc điểm mô bệnh học và phân bố lâm sàng điển hình nào?",
+   "o": [
+    "Viêm giới hạn ở phần phễu nhiều nang lông liền kề; sẩn nhỏ lan tỏa chừa các nếp gấp",
+    "Viêm hoại tử toàn bộ nang lông xuống hạ bì; khu trú chủ yếu ở vùng gáy và bờ chân tóc",
+    "Thâm nhiễm bạch cầu ái toan trong tuyến bã; hợp lưu thành mảng vòng ở vùng má",
+    "U hạt tế bào khổng lồ dị vật quanh sợi lông; tập trung tại vùng cằm và râu"
+   ],
+   "a": 0,
+   "e": "Bệnh Hitch và Lund đặc trưng bởi viêm lan tỏa chỉ giới hạn ở phần phễu của nhiều nang lông liền kề; lâm sàng là các sẩn nang lông đơn dạng nhỏ ở cổ, ngực, thân mình và đầu gần chi, không ảnh hưởng các nếp gấp.",
+   "kp": 10,
+   "lvl": "nho",
+   "ev": "Về mặt mô học, bệnh được đặc trưng bởi những thay đổi viêm lan tỏa chỉ giới hạn ở phần phễu của nhiều nang lông liền kề và thâm nhiễm viêm hỗn hợp. ... Phát ban lan rộng của các sẩn nang lông đơn dạng nhỏ trên cổ, ngực, thân mình và các đầu gần chi, không ảnh hưởng đến các nếp gấp"
+  },
+  {
+   "q": "Thanh niên 20 tuổi đến khám lo lắng vì thấy nhiều sẩn nhỏ 1–2 mm màu trắng kem đến vàng, nhẵn bóng, không triệu chứng dọc viền môi trên và niêm mạc má. Giải phẫu học mô tả đúng nhất các cấu trúc này là:",
+   "o": [
+    "Các u nang thượng bì nhỏ hình thành do tắc nghẽn ống tuyến mồ hôi eccrine",
+    "Tăng sản tuyến bã phì đại nằm bao quanh các nang lông tận bình thường",
+    "Các sẩn xơ mạch lành tính ở niêm mạc miệng liên quan đến nhiễm HPV",
+    "Tuyến bã lạc chỗ có ống tuyến thông thẳng lên bề mặt niêm mạc không qua nang lông"
+   ],
+   "a": 3,
+   "e": "Hạt Fordyce là các tuyến bã nhờn lạc chỗ (nằm trong phạm vi bình thường) có ống tuyến thông thẳng trực tiếp lên bề mặt biểu bì hoặc niêm mạc phủ thay vì thông vào nang lông; xử trí bước một là trấn an bệnh nhân.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Về bản chất, hạt Fordyce là các tuyến bã nhờn có ống tuyến thông thẳng trực tiếp lên bề mặt biểu bì hoặc niêm mạc phủ bên trên thay vì thông vào nang lông"
+  },
+  {
+   "q": "Tỷ lệ hiện mắc tăng sản tuyến bã trong dân số chung vào khoảng 1%, nhưng tăng lên đáng kể (10–16%) ở nhóm bệnh nhân nào sau đây?",
+   "o": [
+    "Bệnh nhân đái tháo đường kiểm soát kém dùng insulin kéo dài",
+    "Người ghép tạng sử dụng thuốc ức chế miễn dịch như ciclosporin hoặc tacrolimus",
+    "Bệnh nhân viêm da cơ địa điều trị bằng quang trị liệu NB-UVB liều thấp",
+    "Người trẻ tuổi có tiền sử mụn trứng cá thông thường đã tự thoái lui"
+   ],
+   "a": 1,
+   "e": "Tỷ lệ tăng sản tuyến bã tăng lên 10–16% ở người dùng thuốc ức chế miễn dịch kéo dài, đặc biệt là ciclosporin hoặc tacrolimus sau ghép tạng; ngoài ra bệnh có thể liên quan đến hội chứng Muir-Torre.",
+   "kp": 12,
+   "lvl": "hieu",
+   "ev": "Tăng sản tuyến bã là một rối loạn phổ biến, ảnh hưởng đến khoảng 1% dân số (approximately 1% of the population) [1]. Tỷ lệ hiện mắc ở những bệnh nhân dùng thuốc ức chế miễn dịch kéo dài cao hơn, dao động từ 10% đến 16% (10% to 16%) [1]. ... Tình trạng suy giảm miễn dịch do dùng ciclosporin hoặc tacrolimus ở những người ghép tạng có thể tạo điều kiện thuận lợi cho tăng sản tuyến bã"
+  },
+  {
+   "q": "Nam 55 tuổi có một sẩn 3 mm màu hồng vàng, rốn lõm ở trung tâm trên má, dễ nhầm với ung thư biểu mô tế bào đáy (BCC). Hình ảnh soi da (dermoscopy) nào giúp phân biệt và ủng hộ tăng sản tuyến bã?",
+   "o": [
+    "Các mạch máu phân nhánh sắc nét hình cành cây đi ngang qua trung tâm",
+    "Mạng lưới sắc tố không điển hình kèm các chấm cầu nâu đen ở ngoại vi",
+    "Các mạch máu dạng vương miện bao quanh trung tâm nhiều thùy màu trắng vàng",
+    "Vùng tăng sừng trung tâm màu trắng kèm quầng mạch máu dạng kẹp tóc"
+   ],
+   "a": 2,
+   "e": "Soi da trong tăng sản tuyến bã cho thấy các mạch máu dạng vương miện (crown vessels) bao quanh trung tâm nhiều thùy màu trắng vàng, khác với mạch máu phân nhánh hình cành cây của BCC.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Những hình ảnh này khác biệt với kiểu mạch máu phân nhánh hình cành cây thấy trong ung thư biểu mô tế bào đáy và có thể có \"mạch máu dạng vương miện\" (crown vessels) vốn đặc hiệu cho tăng sản tuyến bã ... Các mạch máu dạng vương miện bao quanh một trung tâm nhiều thùy màu trắng vàng là một manh mối đặc hiệu cho tăng sản tuyến bã"
+  },
+  {
+   "q": "Nam 35 tuổi có nhiều mụn mủ nhỏ rất ngứa chủ yếu ở vùng chẩm da đầu nhiều năm; soi da không thấy cụm lông (tufted hair) và không thiếu hụt các lỗ mở nang lông. Chẩn đoán phù hợp nhất và bước điều trị đầu tay là:",
+   "o": [
+    "Viêm nang lông không sẹo mạn tính ở da đầu; điều trị bước một bằng doxycycline",
+    "Viêm nang lông sẹo lồi vùng gáy; tiêm corticosteroid trong tổn thương bước một",
+    "Viêm nang lông tế bào lympho hoại tử; dùng kháng sinh kháng tụ cầu hoặc tetracycline",
+    "Viêm nang lông rụng tóc vùng chẩm; phối hợp rifampin và clindamycin đường uống"
+   ],
+   "a": 0,
+   "e": "Mụn mủ nhỏ rất ngứa vùng chẩm, không sẹo, không cụm lông và còn lỗ nang lông trên soi da là đặc trưng của viêm nang lông không sẹo mạn tính ở da đầu; lựa chọn bước một theo bậc thang điều trị là doxycycline (tetracycline liều thấp).",
+   "kp": 14,
+   "lvl": "hieu",
+   "ev": "Soi da cho thấy các mụn mủ nhưng không có sẹo, không có cụm lông hay thiếu hụt các lỗ mở nang lông. Bệnh thường ảnh hưởng nhất đến vùng chẩm ... Lựa chọn bước một (First line) - Doxycycline"
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c091_02",
+   "img": "c091_02",
+   "kind": "giaiphaubenh",
+   "q": "Hình mô bệnh học cho thấy sự tích tụ dày đặc của các bạch cầu ái toan bên trong ống nang lông. Trong thể bệnh kinh điển ở người lớn (bệnh Ofuji), xét nghiệm nào và vùng da nào thường liên quan nhất?",
+   "o": [
+    "Tăng bạch cầu ái toan máu ít gặp; tổn thương chủ yếu ngoài mặt vùng ngực và thân mình",
+    "Tăng bạch cầu ái toan máu ngoại vi tới 35% số ca; mặt là vị trí hay gặp nhất (88%)",
+    "Thường kèm tăng IgE huyết thanh rất cao; tổn thương khu trú chủ yếu ở vùng da đầu",
+    "Tăng bạch cầu ái toan máu hầu như không gặp; thương tổn chủ yếu khu trú ở các chi dưới"
+   ],
+   "a": 1,
+   "e": "Trong viêm nang lông mụn mủ tăng bạch cầu ái toan thể kinh điển, mặt là vị trí phổ biến nhất (88%) và có thể tăng bạch cầu ái toan nhẹ đến trung bình trong máu ngoại vi ở tới 35% bệnh nhân.",
+   "cap": "Hình 91-2: Mô bệnh học của viêm nang lông mụn mủ tăng bạch cầu ái toan cho thấy sự tích tụ dày đặc của các bạch cầu ái toan bên trong ống nang lông. Được cung cấp bởi Giáo sư Luis Requena.",
+   "ev": "Khuôn mặt là vị trí thương tổn phổ biến nhất (Hình 91-3): trong một tổng quan về 91 trường hợp ở Nhật Bản, mặt, thân mình và các chi bị ảnh hưởng lần lượt ở 88%, 40% và 26%. ... Tăng bạch cầu ái toan nhẹ đến trung bình trong máu ngoại vi được thấy ở tối đa 35% bệnh nhân thể kinh điển"
+  },
+  {
+   "id": "c091_07",
+   "img": "c091_07",
+   "kind": "lamsang",
+   "q": "Hình ảnh cho thấy các mụn mủ nang lông xuất hiện 24 giờ sau chiếu xạ bằng UVA dải rộng ở bệnh nhân viêm nang lông do ánh sáng. Nhận định nào phù hợp nhất về cơ chế kích hoạt và phòng ngừa tái phát?",
+   "o": [
+    "Tổn thương chỉ kích hoạt bởi tia UVB nên kính cửa sổ thông thường ngăn chặn hoàn toàn",
+    "Kháng sinh uống doxycycline dự phòng giúp cắt hoàn toàn đáp ứng kích thích UVA",
+    "Tổn thương có thể kích hoạt qua kính cửa sổ và giải mẫn cảm hiệu quả bằng NB-UVB",
+    "Cần tránh tuyệt đối quang trị liệu NB-UVB và ưu tiên dự phòng bằng kháng sinh bôi"
+   ],
+   "a": 2,
+   "e": "Viêm nang lông do ánh sáng có vai trò then chốt của tia UVA (kích hoạt được qua kính cửa sổ và thử nghiệm bằng UVA dải rộng lặp lại); quang trị liệu NB-UVB có thể mang lại giải mẫn cảm lâu dài hiệu quả, còn kháng sinh uống hay bôi đều không có tác dụng.",
+   "cap": "Hình 91-7: Mụn mủ nang lông trên (a) trán và trên (b) phần lưng trên bên trái 24 giờ sau khi chiếu xạ bằng UVA dải rộng ở một bệnh nhân viêm nang lông do ánh sáng. Tái bản từ Butt et al. với sự cho phép của John Wiley & Sons.",
+   "ev": "sự kích hoạt tổn thương qua kính cửa sổ được báo cáo đã chỉ ra vai trò then chốt của tia cực tím A (UVA) ... Quang trị liệu bằng tia cực tím B dải hẹp (NB-UVB) có thể mang lại sự giải mẫn cảm lâu dài hữu ích và hiệu quả."
+  },
+  {
+   "id": "c091_11",
+   "img": "c091_11",
+   "kind": "lamsang",
+   "q": "Hình ảnh minh họa sẹo dạng đậu mùa ở bờ da đầu thứ phát sau viêm nang lông tế bào lympho hoại tử. Tổn thương nguyên phát thường tiến triển qua chuỗi nào trước khi để lại dạng sẹo này?",
+   "o": [
+    "Sẩn màu nâu đỏ tiến triển thành mụn mủ lõm giữa rồi hoại tử khu trú kèm vảy tiết",
+    "Nhiều mụn mủ tụ cụm quanh một nang lông tạo búi lông (tufted hair) rồi xơ hóa",
+    "Sẩn cứng màu da xếp thành dải ngang ở vùng gáy rồi hợp nhất thành mảng dạng sẹo lồi",
+    "Các cục áp xe sâu bùng nhùng thông nối thành đường xoang rò chảy dịch ở vùng đỉnh"
+   ],
+   "a": 0,
+   "e": "Viêm nang lông tế bào lympho hoại tử khởi phát với các sẩn nâu đỏ dọc đường viền chân tóc phía trước, tiến triển thành mụn mủ lõm giữa (umbilicate), hoại tử khu trú đóng vảy tiết rồi để lại sẹo lõm dạng đậu mùa.",
+   "cap": "Hình 91-11: Sẹo dạng đậu mùa ở bờ da đầu thứ phát sau viêm nang lông tế bào lympho hoại tử.",
+   "ev": "Một số cảm giác đau nhức có thể kết hợp với các sẩn màu nâu đỏ đang tiến triển dần thành mụn mủ và lõm giữa (umbilicate), phát triển các vùng hoại tử khu trú kèm vảy tiết trong tiến trình nhiều tuần, cuối cùng để lại các vết sẹo lõm dạng đậu mùa"
+  },
+  {
+   "id": "c091_16",
+   "img": "c091_16",
+   "kind": "dermoscopy",
+   "q": "Trên hình ảnh soi da, các mạch máu dạng vương miện bao quanh trung tâm nhiều thùy màu trắng vàng là manh mối đặc hiệu cho tăng sản tuyến bã (đôi khi có thể bắt chước u mềm lây). Giá trị chính của dấu hiệu này là phân biệt tăng sản tuyến bã với:",
+   "o": [
+    "Hạt kê (milia) vùng má với đặc trưng mạch máu giãn hình mạng nhện lan tỏa",
+    "Sẩn xơ ở mặt với các sẩn trắng vàng dạng nhiều thùy và rốn lõm sâu",
+    "Trứng cá đỏ dạng u hạt với cấu trúc dấu chấm sắc tố xanh xám quanh nang lông",
+    "Ung thư biểu mô tế bào đáy với kiểu mạch máu phân nhánh hình cành cây"
+   ],
+   "a": 3,
+   "e": "Tăng sản tuyến bã thường xuất hiện ở mặt và dễ nhầm với ung thư biểu mô tế bào đáy (BCC); dấu hiệu mạch máu dạng vương miện quanh trung tâm nhiều thùy trắng vàng trên soi da giúp phân biệt với mạch máu phân nhánh hình cành cây của BCC.",
+   "cap": "Hình 91-16: Mạch máu dạng vương miện trong tăng sản tuyến bã. Các mạch máu dạng vương miện bao quanh một trung tâm nhiều thùy màu trắng vàng là một manh mối đặc hiệu cho tăng sản tuyến bã, trong khi đôi khi chúng có thể bắt chước u mềm lây (các đầu mũi tên màu trắng). Trích từ Togawa 2017 [7] với sự cho phép của John Wiley & Sons.",
+   "ev": "Những hình ảnh này khác biệt với kiểu mạch máu phân nhánh hình cành cây thấy trong ung thư biểu mô tế bào đáy và có thể có \"mạch máu dạng vương miện\" (crown vessels) vốn đặc hiệu cho tăng sản tuyến bã"
+  }
+ ]
+}

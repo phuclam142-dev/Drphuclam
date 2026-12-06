@@ -1,0 +1,401 @@
+{
+ "ch": 80,
+ "section": 6,
+ "title_vi": "Suy giảm miễn dịch di truyền",
+ "title_en": "Inherited Immunodeficiency",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-30",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân biệt tính nhạy cảm sinh lý với tính nhạy cảm bệnh lý với nhiễm trùng và nhận biết các dấu hiệu cảnh báo da liễu gợi ý rối loạn miễn dịch bẩm sinh (IEI)",
+  "Nhận diện các biểu hiện da do nhiễm trùng và không nhiễm trùng đặc trưng của nhóm suy giảm miễn dịch kết hợp trầm trọng (SCID), hội chứng Omenn, WAS và thiếu hụt DOCK8",
+  "Phân biệt các rối loạn sửa chữa DNA, telomere và các hội chứng kèm giảm sắc tố tóc/da như Chédiak–Higashi, Griscelli typ 2 và Hermansky–Pudlak typ 2",
+  "Chẩn đoán và nắm vững nguyên tắc xử trí suy giảm kháng thể (XLA, CVID), khiếm khuyết thực bào (CGD, LAD) và khiếm khuyết miễn dịch bẩm sinh (NEMO, WHIM, STAT3, CMC)",
+  "Phân loại các biểu hiện da của bệnh tự viêm đơn gen và giải thích vai trò của thiếu hụt bổ thể trong nhiễm trùng sinh mủ và hội chứng giống lupus"
+ ],
+ "read": [
+  {
+   "t": "Nhập môn, định nghĩa và dịch tễ học rối loạn miễn dịch bẩm sinh (Introduction, definition and epidemiology)"
+  },
+  {
+   "t": "Đặc điểm lâm sàng gợi ý và 10 dấu hiệu cảnh báo (Clinical features and warning signs)"
+  },
+  {
+   "t": "Biểu hiện da liên quan nhiễm trùng và không nhiễm trùng của IEI (Infectious and non-infectious manifestations)"
+  },
+  {
+   "t": "Các xét nghiệm chẩn đoán và nguyên tắc xử trí (Diagnostic laboratory tests and management)"
+  },
+  {
+   "t": "Suy giảm miễn dịch kết hợp trầm trọng và hội chứng Omenn (SCID and Omenn syndrome)"
+  },
+  {
+   "t": "Các suy giảm miễn dịch kết hợp và khiếm khuyết sửa chữa DNA (Other CIDs and DNA repair defects)"
+  },
+  {
+   "t": "Suy giảm kháng thể và các bệnh rối loạn điều hòa miễn dịch (Antibody deficiencies and immune dysregulation)"
+  },
+  {
+   "t": "Khiếm khuyết thực bào và khiếm khuyết miễn dịch bẩm sinh (Phagocytic and innate immunity defects)"
+  },
+  {
+   "t": "Các rối loạn tự viêm và bệnh lý bổ thể (Autoinflammatory disorders and complement diseases)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Nhận diện tính nhạy cảm bệnh lý với nhiễm trùng và giá trị của các dấu hiệu cảnh báo IEI?",
+   "a": "Ở người lớn: > 3 đợt nhiễm trùng/năm cần điều trị (kể cả kháng sinh) và mỗi đợt > 4 tuần; nhiễm mầm bệnh bất thường (Pneumocystis), áp xe tạng sâu, nhiễm trùng nặng bất thường hoặc tái phát cùng tác nhân. Rối loạn điều hòa miễn dịch nhớ từ viết tắt GARFIELD (Granuloma, Autoimmune, Recurring fever, Unusual eczema, Lymphoproliferation, Chronic IBD). Trong 10 dấu hiệu cảnh báo Jeffrey Modell, nghiên cứu 430 trẻ ở Anh cho thấy chỉ 4 dấu hiệu có giá trị dự đoán dương tính: tiền sử gia đình dương tính, điều trị kháng sinh > 2 tháng, chậm lớn/chậm tăng trưởng, áp xe sâu."
+  },
+  {
+   "q": "Các biểu hiện da do nhiễm trùng nào thường gợi ý IEI?",
+   "a": "Nhọt và áp xe sâu: đặc trưng cho rối loạn bạch cầu trung tính (CGD, Chédiak–Higashi, LAD), thiếu hụt STAT3, XLA, bổ thể. Loét da/niêm mạc: nổi bật ở LAD (tắc vi mạch không có mủ) và giảm bạch cầu trung tính; loét HSV lan rộng dần gợi ý khiếm khuyết tế bào T hoặc XLA. Thủy đậu xuất huyết/HSV nặng: khiếm khuyết tế bào T. U mềm lây nặng, lan rộng, dai dẳng: WAS, thiếu hụt phối tử CD40, thiếu hụt DOCK8. Nhiễm Candida da niêm mạc kháng trị: SCID, thiếu tế bào T nặng hoặc CMC."
+  },
+  {
+   "q": "Các biểu hiện da không nhiễm trùng nào gợi ý IEI?",
+   "a": "Đỏ da toàn thân khởi phát sớm + chậm lớn ở nhũ nhi: GVHD mẹ-thai trong SCID, hội chứng Omenn hoặc hội chứng Comèl–Netherton. Chàm + chấm xuất huyết giảm tiểu cầu: hội chứng Wiskott–Aldrich. Viêm mạch tự miễn: XLP, ALPS, IPEX, CVID. Hội chứng giống SLE kèm biểu hiện ngoài da nhẹ, ANA âm tính/rất thấp và nhiễm trùng tái phát (não mô cầu): gợi ý thiếu hụt bổ thể (hay gặp nhất là C2). Phụ nữ mang gen CGD liên kết X có thể có tổn thương giống lupus dạng đĩa hoặc thâm nhiễm lympho Jessner."
+  },
+  {
+   "q": "Nguyên tắc xét nghiệm sàng lọc và xử trí tổng quát IEI?",
+   "a": "Sàng lọc ban đầu gồm IgG, IgA, IgM, IgE, công thức máu so sánh theo độ tuổi và hiệu giá kháng thể sau tiêm chủng. Chỉ định định lượng phân lớp IgG khi IgG toàn phần bình thường nhưng lâm sàng kinh điển suy giảm miễn dịch dịch thể. Flow cytometry phân tích quần thể lympho; dữ liệu gen phải diễn giải cùng lâm sàng miễn dịch. Xử trí: HSCT hoặc liệu pháp gen cho SCID, CGD, WAS, DOCK8, XIAP; bù immunoglobulin định kỳ cho CVID và không có gammaglobulin máu; dự phòng kháng khuẩn/kháng nấm cho CGD; tránh cắt lách ở WAS và ALPS."
+  },
+  {
+   "q": "Các biểu hiện da đặc trưng của SCID và biến thể theo kiểu gen?",
+   "a": "SCID (> 20 phân typ di truyền) gây suy giảm tế bào T (kèm suy giảm B và sản xuất kháng thể): loét sâu vùng tã nhiễm Gram âm/nấm, Candida miệng–đáy chậu mạn, đỏ da toàn thân do GVHD mẹ-thai hoặc truyền máu không chiếu xạ, u hạt da không hoại tử bã đậu dạng livedo (SCID không điển hình), nhiễm BCG lan tỏa/áp xe sau ghép. Theo gen: thiếu ADA gây u xơ da lồi (DFSP, không phòng được bằng HSCT) và bất thường xương sườn/đốt sống; ORAI-1/STIM-1 gây loạn sản ngoại bì + bệnh cơ; FOXN1 gây rụng tóc bẩm sinh + loạn dưỡng móng; DiGeorge/CHARGE hoàn toàn gây bất sản tuyến ức, ban dạng chàm giống Omenn."
+  },
+  {
+   "q": "Phân biệt hội chứng Omenn, GVHD mẹ-thai và hội chứng Comèl–Netherton?",
+   "a": "Hội chứng Omenn là thể 'rò rỉ' (leaky) của SCID (thường do RAG1/2): đỏ da toàn thân bong vảy dày như da thuộc, rụng tóc/lông mày, hạch to (nách, bẹn), tăng IgE, tăng bạch cầu ái toan và các tế bào T hoạt hóa ít dòng Vβ bị hạn chế. Phân biệt Omenn với GVHD mẹ-thai bằng nghiên cứu di truyền học phân tử xác định nguồn gốc tế bào T (tự thân hay của mẹ). Hội chứng Comèl–Netherton (đột biến SPINK5 mã hóa LEKTI) có tam chứng đỏ da dạng vảy cá + cơ địa atopy + tiêu chảy/chậm lớn và tóc đốt tre (trichorrhexis invaginata); phân biệt rất quan trọng vì Comèl–Netherton điều trị bảo tồn chứ không ghép HSCT."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và xét nghiệm của hội chứng Wiskott–Aldrich (WAS) và thiếu hụt DOCK8?",
+   "a": "WAS (di truyền lặn liên kết X, gen WAS): tam chứng giảm tiểu cầu, nhiễm trùng tái phát và chàm (có ban xuất huyết và chảy máu do cào gãi). Dấu hiệu bệnh lý đặc trưng là giảm tiểu cầu với thể tích tiểu cầu trung bình nhỏ bất thường (< 5 fL); tránh cắt lách và steroid toàn thân, điều trị khỏi bằng HSCT. Thiếu hụt DOCK8 (lặn NST thường kèm tăng IgE): chàm thể tạng, dị ứng thức ăn nặng, tăng IgE/ái toan và đặc trưng là nhiễm trùng virus da lan rộng, gây biến dạng, xảy ra đồng thời (HSV, HPV, u mềm lây, VZV), nguy cơ cao u lympho và ung thư biểu mô tế bào gai."
+  },
+  {
+   "q": "Đặc điểm của thiếu hụt MHC lớp I (TAP1/TAP2) và bệnh tăng sinh lympho liên kết X (XLP/XIAP)?",
+   "a": "Thiếu hụt MHC lớp I (TAP1, TAP2, TAPBP): kiểu hình nhẹ hơn MHC lớp II, khởi phát cuối thời thơ ấu với giãn phế quản, viêm xoang và nổi bật là các tổn thương da dạng u hạt hoại tử vô khuẩn ở chi và vùng giữa mặt (giống u hạt đường giữa, chậm lành để lại sẹo tăng sắc tố); khẳng định bằng vắng mặt biểu hiện HLA lớp I máu ngoại vi. XLP typ I (SH2D1A, bệnh Duncan): kích hoạt bởi EBV gây bạch cầu đơn nhân nhiễm trùng bùng phát, rối loạn gammaglobulin, u lympho B ngoài hạch, HLH và viêm mạch giống viêm đa động mạch dạng nút (PAN), thiếu kháng thể kháng EBNA. XLP typ II (XIAP, đột biến BIRC4) gây HLH, bệnh viêm ruột, lách to và áp xe da tạo lỗ rò."
+  },
+  {
+   "q": "Đặc điểm da liễu của các khiếm khuyết sửa chữa DNA và rối loạn telomere?",
+   "a": "Thất điều giãn mạch (ATM): dáng đi bất thường xuất hiện trước giãn mạch kết mạc nhãn cầu (sau đó ở mũi, tai, khoeo), dát cà phê sữa, u hạt. Hội chứng Bloom (BLM): nhạy cảm ánh sáng, ban đỏ cánh bướm, mảng tăng sắc tố. ICF (DNMT3B, ZBTB24): mụn cóc và nhiễm nấm da lan rộng. Loạn sừng bẩm sinh (DKC1, TERC, TERT, TINF2... duy trì telomere): giảm ba dòng máu, bạch sản, loét miệng, tăng sắc tố dạng lưới quanh miệng/cổ, dày sừng lòng bàn tay, loạn dưỡng móng. Thiếu máu Fanconi: suy tủy tiến triển, bất sản ngón cái/xương quay, tăng sắc tố nâu dạng dát (giống tàn nhang hoặc nếp gấp) kèm giảm sắc tố hình giọt; khi HSCT tránh dùng tác nhân alkyl hóa."
+  },
+  {
+   "q": "Phân biệt không có gammaglobulin máu liên kết X (XLA) và suy giảm miễn dịch biến đổi phổ biến (CVID)?",
+   "a": "XLA (bệnh Bruton, gen BTK): bé trai khởi phát nhiễm trùng sinh mủ tái phát vào nửa sau năm đầu đời sau khi hết IgG mẹ; chẩn đoán muộn trung bình 3,5 tuổi. Vắng mặt tế bào lympho B máu ngoại vi và tương bào, nhưng tủy xương vẫn có tế bào tiền lympho B (khác thể lặn NST thường thiếu pro-B sang pre-B). Biểu hiện da hay gặp là nhọt/chốc do S. aureus hoặc Pseudomonas, loét HSV, SJS, bạch biến. CVID: IEI hay gặp nhất ở người lớn (2 đỉnh 20–40 và 50–60 tuổi), giảm IgG kèm giảm IgA và/hoặc IgM; gây nhiễm trùng tái phát, giãn phế quản, bạch biến, chàm, viêm mạch và u hạt da dạng sarcoid."
+  },
+  {
+   "q": "Các IEI kèm bạch tạng và các rối loạn điều hòa miễn dịch (IPEX, ALPS)?",
+   "a": "Chédiak–Higashi (LYST): bạch tạng da-mắt/một phần, sợ ánh sáng, rung giật nhãn cầu, hạt thể tiêu bào khổng lồ trong bào tương bạch cầu, vón cục sắc tố nhỏ thân tóc; tiến triển hội chứng hoạt hóa đại thực bào/thoái hóa thần kinh (HSCT không ngừa được thoái hóa thần kinh). Griscelli typ 2 (RAB27A): tóc màu xám bạc tồn tại dai dẳng sau HSCT, hạt sắc tố lớn phân bố không đều thân tóc, nhiễm trùng sinh mủ và HLH (khác MYO5A/MLPH không suy giảm miễn dịch). Hermansky–Pudlak typ 2 (AP3B1): bạch tạng kèm giảm bạch cầu trung tính bẩm sinh. IPEX (FOXP3): ban đỏ/chàm sơ sinh, đái tháo đường sớm, bệnh ruột tự miễn. ALPS (FAS/CD95, hiệu ứng âm tính trội): bệnh hạch cổ không đối xứng, lách to, tế bào T âm tính kép αβ CD3+ CD4− CD8− (5–20%), tăng B12 và sFASL, có thể gặp bệnh IgA đường thẳng ở trẻ em."
+  },
+  {
+   "q": "Khiếm khuyết thực bào: Bệnh u hạt mạn tính (CGD) và Khiếm khuyết bám dính bạch cầu (LAD)?",
+   "a": "CGD (khiếm khuyết phức hợp NADPH oxidase tạo gốc oxy phản ứng): áp xe tạng do tụ cầu/nấm; biểu hiện da sớm là mụn mủ sơ sinh, phát ban dạng chốc quanh lỗ tự nhiên, sẩn chắc trong mờ quanh mũi/mắt/miệng (giả lao da hoặc sarcoidosis), loét nơi tiêm chủng, áp xe quanh hậu môn, chậm lành vết thương; nữ mang gen liên kết X có dát đỏ nhạy cảm ánh sáng vùng má, giống DLE hoặc Jessner. LAD typ I (CD18): tăng bạch cầu máu rất cao nhưng bạch cầu gắn thành mạch không thoát mạch được gây tắc vi mạch và loét hoại tử mở rộng nhanh không có mủ; thể nặng (< 1%) có chậm rụng dây rốn (3–4 tuần), viêm rốn, loét trợt quanh hậu môn và viêm nha chu nặng."
+  },
+  {
+   "q": "Khiếm khuyết miễn dịch bẩm sinh: con đường NF-κB, hội chứng WHIM và loạn sản thượng bì dạng mụn cóc (EV)?",
+   "a": "Đột biến giảm chức năng IKBKG (NEMO) ở nam gây loạn sản ngoại bì giảm tiết mồ hôi (tóc thưa, răng hình nón, không có tuyến mồ hôi) kèm suy giảm miễn dịch (nhiễm trùng nặng phế cầu, tụ cầu, Pseudomonas, Mycobacteria, Pneumocystis), phù mạch bạch huyết, bệnh xương đá; nữ mang gen trội liên kết X biểu hiện bệnh nhiễm sắc tố tiểu tiện (Incontinentia pigmenti) 4 giai đoạn theo đường Blaschko. Đột biến tăng chức năng CXCR4 gây hội chứng WHIM (Mụn cóc lan rộng, Giảm gammaglobulin, Nhiễm trùng, Tích đọng tủy xương/giảm bạch cầu trung tính). EV (EVER1/EVER2 trong 75%) có mụn cóc phẳng lan rộng, tổn thương giống lang ben và ung thư biểu mô mụn cóc nhưng không giảm bạch cầu trung tính hay gammaglobulin."
+  },
+  {
+   "q": "Hội chứng tăng IgE (STAT3) và Nhiễm Candida da niêm mạc mạn tính (CMC)?",
+   "a": "Hội chứng tăng IgE di truyền trội (đột biến mất chức năng âm tính trội STAT3): IgE tăng rất cao (2000–40.000 U/L), tăng bạch cầu ái toan tới 50–60%, phát ban sẩn mụn mủ cào gãi đóng vảy tiết từ thời kỳ nhũ nhi (ít lichen hóa), nhọt và bóng khí phổi (pneumatoceles) do S. aureus dễ bội nhiễm u nấm Aspergillus, khuôn mặt thô, gãy xương, chậm mọc răng vĩnh viễn do chậm tiêu chân răng sữa; trụ cột điều trị là dự phòng kháng tụ cầu lâu dài (flucloxacillin). CMC (khiếm khuyết trục Th17): đột biến tăng chức năng STAT1, CARD9, IL17RA/F, hoặc AIRE (APECED: suy đa tuyến nội tiết cận giáp/thượng thận, loạn dưỡng ngoại bì kèm nấm móng và Candida miệng–hầu, đáy chậu)."
+  },
+  {
+   "q": "Các rối loạn tự viêm đơn gen và các bệnh lý thiếu hụt bổ thể?",
+   "a": "Tự viêm đơn gen là rối loạn miễn dịch bẩm sinh qua trung gian inflammasome (CAPS/NLRP3: phát ban mề đay), NF-κB (HA20, CAMPS/CARD14) hoặc interferon typ I (SAVI/TMEM173: viêm mạch/bệnh lý mạch máu giống SLE khởi phát nhũ nhi; CANDLE), DADA2 (ADA2: viêm mạch, đáp ứng HSCT), PAPA/DIRA/DITRA (mụn mủ/bệnh da tăng bạch cầu trung tính). Bổ thể: thiếu C2 hay gặp nhất; thiếu C3 nặng nhất (nhiễm khuẩn có vỏ bọc); thiếu C5–C9 gây nhiễm Neisseria (viêm màng não mô cầu tái phát, lậu cầu lan tỏa); thiếu C1q/C1r/C1s/C2/C4 gây giống SLE (ANA âm/thấp); thiếu C1-INH gây phù mạch di truyền; thiếu yếu tố I gây phân cắt C3 không kiểm soát và có thể sốc phản vệ khi truyền huyết tương do tạo nhanh C3a."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khi sàng lọc một trẻ nghi ngờ rối loạn miễn dịch bẩm sinh (IEI), phân tích hồi cứu trên 430 trẻ em mắc IEI tại Vương quốc Anh cho thấy nhóm dấu hiệu nào trong 10 dấu hiệu cảnh báo của Quỹ Jeffrey Modell thực sự có giá trị dự đoán dương tính?",
+   "o": [
+    "Tiền sử gia đình dương tính, điều trị kháng sinh > 2 tháng, chậm lớn/chậm tăng trưởng, áp xe sâu",
+    "Bốn đợt nhiễm trùng tai mới/năm, hai đợt viêm phổi/năm, nhiễm Candida miệng - họng dai dẳng, cần kháng sinh tĩnh mạch",
+    "Hai đợt viêm xoang nghiêm trọng/năm, hai đợt nhiễm trùng sâu kể cả nhiễm khuẩn huyết, áp xe da tái phát, nhiễm nấm da dai dẳng",
+    "Bốn đợt nhiễm trùng tai mới/năm, hai đợt viêm phổi/năm, hai đợt nhiễm trùng sâu/năm, cần dùng kháng sinh đường tĩnh mạch"
+   ],
+   "a": 0,
+   "e": "Theo phân tích hồi cứu tại Vương quốc Anh trên 430 trẻ mắc IEI, chỉ có 4 dấu hiệu trong bộ 10 dấu hiệu Jeffrey Modell có giá trị dự đoán dương tính: tiền sử gia đình dương tính, dùng kháng sinh > 2 tháng, chậm lớn/chậm tăng trưởng và áp xe sâu.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Trong một phân tích hồi cứu tại Vương quốc Anh, 430 trẻ em mắc IEI đã được kiểm tra về giá trị dự đoán của những dấu hiệu cảnh báo này. Chỉ có bốn dấu hiệu có giá trị dự đoán dương tính (tiền sử gia đình dương tính, điều trị kháng sinh hơn 2 tháng, chậm lớn/chậm tăng trưởng, áp xe sâu)."
+  },
+  {
+   "q": "Một trẻ xuất hiện các thương tổn u mềm lây (molluscum contagiosum) nghiêm trọng, lan rộng toàn thân và dai dẳng, kèm theo các đợt nhiễm trùng tái phát. Theo chương sách, nhóm bệnh lý suy giảm miễn dịch bẩm sinh nào đặc trưng bởi tình trạng u mềm lây nặng này?",
+   "o": [
+    "Thiếu hụt thành phần bổ thể C5–C9, thiếu hụt yếu tố I và thiếu hụt chất ức chế C1 esterase",
+    "Hội chứng Wiskott–Aldrich, thiếu hụt phối tử CD40 và thiếu hụt DOCK8",
+    "Không có gammaglobulin máu liên kết nhiễm sắc thể X, thiếu hụt IgA chọn lọc và thiếu hụt C2",
+    "Hội chứng chu kỳ liên quan đến cryopyrin (CAPS), hội chứng tăng IgD và thiếu hụt ADA2"
+   ],
+   "a": 1,
+   "e": "U mềm lây nghiêm trọng, lan rộng và dai dẳng là biểu hiện điển hình gặp trong hội chứng Wiskott–Aldrich (WAS), thiếu hụt phối tử CD40 và thiếu hụt DOCK8. Các nhóm thiếu hụt bổ thể, thiếu hụt kháng thể đơn thuần hoặc bệnh tự viêm không đặc trưng bởi tình trạng u mềm lây lan rộng này.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "U mềm lây (molluscum contagiosum) nghiêm trọng, lan rộng và dai dẳng được thấy trong các rối loạn tương tự như WAS, thiếu hụt phối tử CD40 và thiếu hụt DOCK8."
+  },
+  {
+   "q": "Một trẻ nhỏ có hội chứng giống lupus ban đỏ với biểu hiện ngoài da rất nhẹ, hiệu giá kháng thể kháng nhân (ANA) huyết tương âm tính, kèm tiền sử viêm màng não do não mô cầu tái phát. Tình trạng này gợi ý mạnh mẽ nhất đến nhóm rối loạn miễn dịch bẩm sinh nào?",
+   "o": [
+    "Bệnh lý mạch máu liên quan đến STING khởi phát thời kỳ nhũ nhi (SAVI) do đột biến TMEM173",
+    "Hội chứng tăng sinh lympho tự miễn (ALPS) do đột biến gen FAS (CD95)",
+    "Thiếu hụt bổ thể di truyền (như thiếu hụt C2, C3, C4 hoặc C1q)",
+    "Hội chứng rối loạn điều hòa miễn dịch IPEX do đột biến gen FOXP3"
+   ],
+   "a": 2,
+   "e": "Hội chứng giống SLE có biểu hiện da rất nhẹ, hiệu giá ANA âm tính hoặc rất thấp kết hợp với các đợt nhiễm trùng tái phát đặc thù (như viêm màng não do não mô cầu) rất gợi ý thiếu hụt bổ thể di truyền (hay gặp nhất là C2, hoặc C3, C4, C1q, chất ức chế C1 esterase).",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Cũng như lupus ban đỏ hệ thống và lupus ban đỏ dạng đĩa kinh điển, một hội chứng giống SLE xét từ góc độ da liễu, nhưng chỉ có các biểu hiện ngoài da rất nhẹ và hiệu giá kháng thể kháng nhân trong huyết tương âm tính hoặc rất thấp, đã được mô tả ở những bệnh nhân có nhiều dạng thiếu hụt bổ thể khác nhau, phổ biến nhất là thiếu hụt C2 nhưng cũng có thiếu hụt C3, C4, C1q và chất ức chế C1 esterase. Ở những bệnh nhân này, hội chứng này đôi khi có thể khởi phát sớm ngay từ năm đầu đời, và vì nhiều bệnh nhân trong số này dễ bị một số bệnh nhiễm trùng nhất định, chẳng hạn như viêm màng não do não mô cầu, nên sự kết hợp giữa một rối loạn giống lupus ban đỏ và các đợt nhiễm trùng tái phát thuộc loại tương ứng rất gợi ý tình trạng thiếu hụt bổ thể di truyền."
+  },
+  {
+   "q": "Trong quy trình xét nghiệm phòng thí nghiệm chẩn đoán IEI, chỉ định định lượng các phân lớp IgG được đặt ra trong tình huống lâm sàng cụ thể nào?",
+   "o": [
+    "Bệnh nhân có nồng độ IgG toàn phần bình thường nhưng bệnh cảnh lâm sàng kinh điển của suy giảm miễn dịch dịch thể",
+    "Tất cả bệnh nhi nghi ngờ SCID có số lượng tế bào lympho máu ngoại vi giảm sâu ngay từ thời kỳ sơ sinh",
+    "Mọi trường hợp có nồng độ IgE huyết thanh tăng cao trên 2000 U/L kèm tăng bạch cầu ái toan máu ngoại vi",
+    "Bệnh nhân có tăng bạch cầu máu rõ rệt kèm chậm rụng dây rốn và loét trợt quanh hậu môn không có mủ"
+   ],
+   "a": 0,
+   "e": "Định lượng các phân lớp IgG chỉ hiếm khi được chỉ định, dành riêng cho các trường hợp có IgG toàn phần bình thường nhưng bệnh cảnh lâm sàng kinh điển của suy giảm miễn dịch dịch thể.",
+   "kp": 3,
+   "lvl": "hieu",
+   "ev": "Chỉ hiếm khi mới có chỉ định định lượng các phân lớp IgG; điều này được dành riêng cho các trường hợp có IgG bình thường nhưng có bức tranh kinh điển của suy giảm miễn dịch dịch thể."
+  },
+  {
+   "q": "Một trẻ mắc suy giảm miễn dịch kết hợp trầm trọng (SCID) do thiếu hụt adenosine deaminase (ADA) đã được ghép tế bào gốc tạo máu thành công, nhưng sau ghép vẫn xuất hiện một khối u da ác tính hiếm gặp. Khối u nào sau đây được ghi nhận đặc trưng ở bệnh nhân thiếu hụt ADA và không được ngăn ngừa dù đã điều trị khỏi bằng ghép tế bào gốc hoặc liệu pháp gen?",
+   "o": [
+    "Ung thư biểu mô tế bào gai biệt hóa sừng",
+    "U lympho tế bào B lớn lan tỏa ngoài hạch",
+    "U xơ da lồi (Dermatofibrosarcoma protuberans)",
+    "Sarcoma Kaposi liên quan nhiễm HHV8"
+   ],
+   "a": 2,
+   "e": "Bệnh nhân thiếu hụt ADA có nguy cơ phát triển u xơ da lồi (dermatofibrosarcoma protuberans), một khối u da ác tính hiếm gặp không được ngăn ngừa bằng điều trị khỏi bệnh và có thể xuất hiện sau ghép tế bào gốc tạo máu hoặc liệu pháp gen thành công.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Thiếu hụt adenosine deaminase (ADA): những bệnh nhân này bị một khối u da ác tính hiếm gặp là u xơ da lồi (dermatofibrosarcoma protuberans), khối u này không được ngăn ngừa bằng điều trị khỏi bệnh và có thể xảy ra sau ghép tế bào gốc tạo máu hoặc liệu pháp gen thành công."
+  },
+  {
+   "q": "Một trẻ nhũ nhi có đỏ da toàn thân bong vảy, tiêu chảy và chậm lớn. Bác sĩ cần phân biệt giữa hội chứng Omenn hoặc SCID có dung nạp tế bào mẹ-thai với hội chứng Comèl–Netherton (đột biến SPINK5). Vì sao việc phân biệt chính xác hai nhóm bệnh cảnh này có ý nghĩa quyết định đối với phác đồ điều trị?",
+   "o": [
+    "Hội chứng Comèl–Netherton bắt buộc ghép tế bào gốc tạo máu sớm, còn hội chứng Omenn chỉ cần bôi dưỡng ẩm",
+    "Hội chứng Omenn và SCID có dung nạp tế bào mẹ-thai cần ghép tế bào gốc tạo máu, trong khi Comèl–Netherton nhìn chung điều trị bảo tồn",
+    "Cả hội chứng Omenn và hội chứng Comèl–Netherton đều chống chỉ định ghép tế bào gốc tạo máu và điều trị bằng thuốc sinh học",
+    "Hội chứng Comèl–Netherton điều trị đặc hiệu bằng thuốc ức chế calcineurin và interferon-γ, còn hội chứng Omenn điều trị bảo tồn"
+   ],
+   "a": 1,
+   "e": "Hội chứng Omenn và SCID có dung nạp tế bào mẹ-thai có thể biểu hiện đỏ da toàn thân và chậm lớn giống hội chứng Comèl–Netherton, nhưng Omenn/SCID cần điều trị bằng ghép tế bào gốc tạo máu, còn Comèl–Netherton nhìn chung được điều trị bằng các biện pháp bảo tồn.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Các đặc điểm lâm sàng có thể giống với những đặc điểm thấy trong hội chứng Omenn hoặc SCID có dung nạp tế bào mẹ-thai, đỏ da toàn thân và bệnh vảy cá được đặc trưng bởi sự sừng hóa bất thường, khô da và vảy da như vảy cá. Các bất thường của thân tóc (tóc gãy dập lồng vào nhau - trichorrhexis invaginata hoặc tóc đốt tre - bamboo hair) có giá trị chẩn đoán nhưng có thể không nhìn thấy cho đến khi được vài tháng tuổi. Việc phân biệt các bệnh cảnh này là rất quan trọng vì các tình trạng khác được điều trị bằng ghép tế bào gốc tạo máu, trong khi hội chứng Comèl–Netherton nhìn chung được điều trị bằng các biện pháp bảo tồn."
+  },
+  {
+   "q": "Một bé trai từ đầu thời thơ ấu có chàm dai dẳng kèm nhiều vết bầm tím, chấm xuất huyết sau gãi, chốc lở tái phát và u mềm lây lan rộng. Bác sĩ nghi ngờ hội chứng Wiskott–Aldrich (WAS). Thông số xét nghiệm huyết học nào được coi là dấu hiệu bệnh lý đặc trưng (pathognomonic) của hội chứng này?",
+   "o": [
+    "Tăng bạch cầu ái toan máu ngoại vi > 50% kèm nồng độ IgE huyết thanh > 2000 U/L",
+    "Xuất hiện tế bào lympho T CD3+ αβ âm tính kép (CD4− CD8−) chiếm 5–20% tế bào CD3",
+    "Giảm bạch cầu trung tính nặng kèm các hạt thể tiêu bào khổng lồ trong bào tương",
+    "Giảm tiểu cầu với thể tích tiểu cầu trung bình nhỏ bất thường (<5 fL)"
+   ],
+   "a": 3,
+   "e": "Giảm tiểu cầu kèm thể tích tiểu cầu trung bình nhỏ bất thường (<5 fL) là dấu hiệu bệnh lý đặc trưng của WAS. Tăng IgE/ái toan gặp ở HIES/DOCK8/Omenn; tế bào T âm tính kép gặp ở ALPS; hạt tiêu bào khổng lồ gặp ở Chédiak–Higashi.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Giảm tiểu cầu với thể tích tiểu cầu trung bình nhỏ bất thường (<5 fL) là dấu hiệu bệnh lý đặc trưng (pathognomonic)."
+  },
+  {
+   "q": "Một bệnh nhân có tiền sử nhiễm trùng hô hấp gây giãn phế quản và viêm xoang khởi phát từ cuối thời thơ ấu, nay xuất hiện các tổn thương dạng u hạt hoại tử vô khuẩn ở đầu gối và vùng giữa mặt chậm lành, để lại sẹo tăng sắc tố. Xét nghiệm nào trên máu ngoại vi giúp khẳng định chẩn đoán thiếu hụt MHC lớp I (TAP1/TAP2)?",
+   "o": [
+    "Chứng minh sự vắng mặt của biểu hiện HLA lớp I trong máu ngoại vi",
+    "Chứng minh sự vắng mặt hoàn toàn tế bào lympho B CD19+ trong máu ngoại vi",
+    "Chứng minh sự vắng mặt đáp ứng kháng thể đối với kháng nguyên nhân Epstein–Barr",
+    "Chứng minh sự thiếu hụt protein BTK trong dịch ly giải bạch cầu máu ngoại vi"
+   ],
+   "a": 0,
+   "e": "Thiếu hụt MHC lớp I (TAP1, TAP2, TAPBP) gây tổn thương da u hạt hoại tử vô khuẩn ở chi và giữa mặt kèm giãn phế quản; chẩn đoán khẳng định bằng cách chứng minh sự vắng mặt biểu hiện HLA lớp I trong máu ngoại vi.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Chẩn đoán được khẳng định bằng cách chứng minh sự vắng mặt của biểu hiện HLA lớp I trong máu ngoại vi."
+  },
+  {
+   "q": "Một trẻ có vóc dáng nhỏ, bất sản ngón tay cái một bên, dễ bầm tím do suy tủy xương tiến triển và có các dát tăng sắc tố màu nâu kèm dát giảm sắc tố hình giọt trên da, được chẩn đoán thiếu máu Fanconi. Khi chỉ định ghép tế bào gốc tạo máu (HSCT) cho bệnh nhân này, cần tránh nhóm thuốc nào trong phác đồ điều kiện hóa trước ghép?",
+   "o": [
+    "Các thuốc tương tự purine (như fludarabine)",
+    "Các tác nhân alkyl hóa",
+    "Các kháng thể đơn dòng kháng tế bào T (như ATG)",
+    "Các thuốc ức chế calcineurin dự phòng ghép chống chủ"
+   ],
+   "a": 1,
+   "e": "Trong thiếu máu Fanconi (khiếm khuyết sửa chữa liên kết chéo DNA), HSCT có thể điều trị thành công nhưng cần cẩn thận tránh sử dụng các tác nhân alkyl hóa trong điều kiện hóa trước ghép.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "HSCT đã được sử dụng thành công để điều trị cho bệnh nhân, nhưng cần cẩn thận để tránh sử dụng các tác nhân alkyl hóa trong điều kiện hóa trước ghép."
+  },
+  {
+   "q": "Một bé trai khởi phát nhiễm trùng sinh mủ tái phát vào nửa sau năm đầu đời sau khi hết IgG mẹ, biểu hiện viêm mô tế bào do Pseudomonas aeruginosa và nhiễm trùng xoang phổi. Xét nghiệm cho thấy vắng mặt hoặc cạn kiệt nặng tất cả các lớp immunoglobulin, tế bào T bình thường, không có tế bào B máu ngoại vi nhưng vẫn tìm thấy tế bào tiền lympho B trong tủy xương. Chẩn đoán phù hợp nhất là:",
+   "o": [
+    "Không có gammaglobulin máu di truyền lặn trên nhiễm sắc thể thường (BLNK/IGHM)",
+    "Suy giảm miễn dịch biến đổi phổ biến (CVID) do đột biến gen ICOS",
+    "Không có gammaglobulin máu liên kết nhiễm sắc thể X (bệnh Bruton)",
+    "Thiếu hụt PI3Kδ do đột biến tăng chức năng trội trên nhiễm sắc thể thường"
+   ],
+   "a": 2,
+   "e": "XLA (bệnh Bruton, đột biến BTK) có vắng mặt hoặc cạn kiệt nặng tất cả các lớp immunoglobulin, tế bào T bình thường, không có tế bào B máu ngoại vi nhưng vẫn có tế bào tiền lympho B trong tủy xương (khác với thể di truyền lặn NST thường không phát hiện được tế bào tiền lympho B).",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Về mặt kinh điển, các bé trai bị ảnh hưởng biểu hiện sự vắng mặt hoặc cạn kiệt nghiêm trọng tất cả các lớp immunoglobulin huyết thanh, và không có đáp ứng kháng thể với vaccine. Có số lượng tế bào lympho T bình thường, nhưng không có tế bào lympho B trong máu ngoại vi, mặc dù các tế bào tiền lympho B (chứa chuỗi μ bào tương) được tìm thấy trong tủy xương."
+  },
+  {
+   "q": "Trong hội chứng tăng sinh lympho tự miễn (ALPS) do đột biến gen FAS (CD95), vì sao đa số người dị hợp tử chỉ mang đột biến ở một alen vẫn phát triển đầy đủ hội chứng lâm sàng?",
+   "o": [
+    "Do hiện tượng bất hoạt chọn lọc alen lành trên nhiễm sắc thể thường tại tủy xương",
+    "Do hiệu ứng âm tính trội: một chuỗi protein bất thường làm suy giảm chức năng cấu trúc tam phân Fas",
+    "Do hiện tượng đơn bội không đủ (haploinsufficiency): giảm 50% lượng protein Fas không đủ kích hoạt caspase",
+    "Do sự thiếu hụt đồng thời cả hai gen FASLG và CASP10 ở giai đoạn phôi thai sớm"
+   ],
+   "a": 1,
+   "e": "Fas tồn tại dưới dạng protein bề mặt tam phân (trimeric); chỉ một chuỗi protein bất thường từ alen đột biến đã đủ làm suy giảm đáng kể chức năng của cả phức hợp tam phân này (hiệu ứng âm tính trội).",
+   "kp": 10,
+   "lvl": "hieu",
+   "ev": "Những người dị hợp tử có đột biến Fas ở một alen thường phát triển hội chứng lâm sàng đầy đủ vì một chuỗi protein bất thường là đủ để làm suy giảm đáng kể chức năng của cấu trúc tam phân, một hiệu ứng gọi là âm tính trội (dominant-negative)."
+  },
+  {
+   "q": "Một trẻ sơ sinh xuất hiện nhiều mụn mủ, sau đó nổi phát ban dạng chốc lở quanh mũi, miệng, mắt và các sẩn chắc trong mờ quanh mí mắt, kèm áp xe quanh hậu môn và nốt cục dưới da bị loét tại vị trí tiêm chủng. Mẹ của trẻ có các dát đỏ nhạy cảm ánh sáng vùng má. Khiếm khuyết phân tử nào là nguyên nhân cốt lõi của bệnh lý này?",
+   "o": [
+    "Đột biến phân tử bám dính CD18 làm bạch cầu không thoát mạch được vào mô viêm",
+    "Khiếm khuyết protein LYST làm rối loạn phân loại protein nội thể qua vi ống",
+    "Khiếm khuyết phức hợp enzym NADPH oxidase của thực bào tạo các gốc oxy phản ứng",
+    "Đột biến mất chức năng STAT3 gây suy giảm đáp ứng tế bào lympho Th17"
+   ],
+   "a": 2,
+   "e": "Bệnh cảnh lâm sàng điển hình của bệnh u hạt mạn tính (CGD), gây ra bởi khiếm khuyết di truyền ở một trong sáu thành phần của phức hợp NADPH oxidase ở thực bào. Phụ nữ mang gen liên kết X có thể biểu hiện dát đỏ nhạy cảm ánh sáng vùng má.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Nguyên mẫu của tình trạng thiếu hụt chức năng thực bào là CGD, hậu quả của một khiếm khuyết di truyền ở một trong sáu thành phần của phức hợp enzym nicotinamide adenine dinucleotide phosphate (NADPH) oxidase của thực bào, phức hợp này tạo ra các gốc oxy phản ứng."
+  },
+  {
+   "q": "Bệnh nhân loạn sản thượng bì dạng mụn cóc (epidermodysplasia verruciformis, liên quan đột biến EVER1/EVER2 ở 75% trường hợp) có mụn cóc phẳng lan rộng tương tự hội chứng WHIM, nhưng khác biệt ở đặc điểm nào sau đây?",
+   "o": [
+    "Giảm bạch cầu trung tính và giảm gammaglobulin máu không phải là các đặc điểm của bệnh này",
+    "Bệnh nhân luôn có thêm dị tật không tuyến mồ hôi, răng hình nón và tóc da đầu thưa thớt",
+    "Bệnh nhân có đột biến tăng chức năng thụ thể chemokine CXCR4 gây tích đọng tủy xương",
+    "Bệnh nhân luôn có nồng độ IgE huyết thanh tăng cực cao và phát ban sẩn mụn mủ đóng vảy tiết từ thời kỳ nhũ nhi"
+   ],
+   "a": 0,
+   "e": "Loạn sản thượng bì dạng mụn cóc cũng có nhạy cảm với HPV (mụn cóc phẳng lan rộng, tổn thương giống lang ben, ung thư biểu mô mụn cóc), nhưng khác hội chứng WHIM ở chỗ không có giảm bạch cầu trung tính và giảm gammaglobulin máu.",
+   "kp": 12,
+   "lvl": "nho",
+   "ev": "Một bức tranh lâm sàng tương tự cũng thấy rõ trong bệnh loạn sản thượng bì dạng mụn cóc (epidermodysplasia verruciformis), với sự gia tăng tính nhạy cảm với các nhiễm trùng human papillomavirus biểu hiện bằng các mụn cóc phẳng lan rộng\nvà các tổn thương giống lang ben, cùng ung thư biểu mô mụn cóc ở da. Tuy nhiên, giảm bạch cầu trung tính và giảm gammaglobulin máu không phải là các đặc điểm của bệnh này."
+  },
+  {
+   "q": "Một trẻ có phát ban sẩn mụn mủ cào gãi đóng vảy tiết từ thời kỳ nhũ nhi (ít lichen hóa), tiền sử nhiều đợt nhọt da và viêm phổi do tụ cầu tạo bóng khí phổi (pneumatoceles), chậm mọc răng vĩnh viễn, khuôn mặt thô và IgE huyết thanh tăng cực cao (> 10 lần giới hạn trên bình thường). Biện pháp nào là trụ cột trong điều trị lâu dài cho bệnh nhân này?",
+   "o": [
+    "Điều trị ức chế miễn dịch bằng corticosteroid toàn thân liều cao kéo dài",
+    "Truyền immunoglobulin đường tĩnh mạch định kỳ suốt đời tương tự bệnh không có gammaglobulin máu",
+    "Điều trị bằng liệu pháp nhắm đích kháng cytokine IL-1 hoặc kháng TNF kéo dài",
+    "Điều trị dự phòng kháng sinh kháng tụ cầu lâu dài thường bằng flucloxacillin"
+   ],
+   "a": 3,
+   "e": "Bệnh nhân mắc hội chứng tăng IgE (đột biến mất chức năng STAT3). Trụ cột điều trị là dự phòng kháng sinh kháng tụ cầu lâu dài thường bằng flucloxacillin, kết hợp vệ sinh da, kháng khuẩn tại chỗ và điều trị nấm Candida khi cần.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Trụ cột của điều trị là điều trị dự phòng kháng sinh kháng tụ cầu lâu dài thường bằng flucloxacillin."
+  },
+  {
+   "q": "Ở bệnh nhân thiếu hụt yếu tố I (chất làm bất hoạt C3b), vì sao việc truyền huyết tương có thể gây ra sốc phản vệ?",
+   "o": [
+    "Do các kháng thể kháng IgA có sẵn trong máu người nhận phản ứng với huyết tương",
+    "Do hoạt hóa ồ ạt phức hợp tấn công màng C5b-9 gây ly giải trực tiếp tế bào mast",
+    "Do yếu tố H trong huyết tương truyền vào kích hoạt trực tiếp con đường bổ thể cổ điển",
+    "Do C3 trong huyết tương truyền vào bị phân cắt quá nhanh tạo thành phản vệ tố C3a"
+   ],
+   "a": 3,
+   "e": "Thiếu hụt yếu tố I dẫn đến sự phân cắt không kiểm soát của C3; khi truyền huyết tương, lượng C3 chứa trong đó bị phân cắt quá nhanh tạo thành phản vệ tố C3a gây sốc phản vệ.",
+   "kp": 14,
+   "lvl": "nho",
+   "ev": "Trong tình trạng này, truyền huyết tương có thể gây ra sốc phản vệ, do C3 chứa trong đó bị phân cắt quá nhanh chóng để tạo thành phản vệ tố C3a (anaphylatoxin C3a)."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c080_03",
+   "img": "c080_03",
+   "kind": "lamsang",
+   "q": "Trẻ nhũ nhi có đỏ da toàn thân và rụng tóc đặc trưng (như hình), kèm hạch to, tăng IgE và tăng bạch cầu ái toan. Xét nghiệm nào giúp phân biệt hội chứng này với phản ứng ghép chống chủ mẹ-thai trong SCID?",
+   "o": [
+    "Định lượng nồng độ IgE huyết thanh và đếm số lượng bạch cầu ái toan máu ngoại vi",
+    "Sinh thiết da tìm hình ảnh thâm nhiễm lympho-mô bào quanh mạch ở trung bì",
+    "Nghiên cứu di truyền học phân tử xác định nguồn gốc tế bào T (của mẹ hay tự thân)",
+    "Định lượng nồng độ vitamin B12 và phối tử FAS hòa tan trong huyết thanh"
+   ],
+   "a": 2,
+   "e": "Hội chứng Omenn (thể SCID rò rỉ) và phản ứng ghép chống chủ mẹ-thai có lâm sàng rất giống nhau (đỏ da toàn thân, rụng tóc, hạch to). Nghiên cứu di truyền học phân tử để xác định nguồn gốc tế bào T trong máu (tự thân hay của mẹ) giúp phân biệt hai tình trạng này.",
+   "cap": "Hình 80-3: Hội chứng Omenn, với tình trạng đỏ da toàn thân và rụng tóc đặc trưng (Omenn syndrome, with characteristic erythroderma and alopecia).",
+   "ev": "Các nghiên cứu di truyền học phân tử để xác định nguồn gốc của các tế bào lympho T trong máu (của mẹ hay tự thân) sẽ giúp phân biệt giữa hội chứng Omenn và phản ứng ghép chống chủ."
+  },
+  {
+   "id": "c080_10",
+   "img": "c080_10",
+   "kind": "lamsang",
+   "q": "Biểu hiện giãn mạch kết mạc nhãn cầu (như hình) ở bệnh nhân mắc thất điều giãn mạch (đột biến ATM) thường xuất hiện theo trình tự lâm sàng nào?",
+   "o": [
+    "Xuất hiện sau khi bệnh nhân đã có dáng đi bất thường, trước khi xuất hiện ở mũi, tai, hố trước khuỷu và khoeo chân",
+    "Xuất hiện ngay lúc sinh đồng thời với ban đỏ cánh bướm ở mặt và mụn cóc lan rộng ở bàn tay",
+    "Xuất hiện thứ phát sau giai đoạn tăng sắc tố dạng lưới quanh miệng và loạn dưỡng móng tiến triển",
+    "Chỉ xuất hiện ở tuổi trưởng thành sau khi đã có giãn phế quản và đỏ da dạng vảy cá"
+   ],
+   "a": 0,
+   "e": "Bệnh nhân thất điều giãn mạch thường biểu hiện dáng đi bất thường trước khi phát triển các giãn mạch đặc trưng; các giãn mạch này thường xuất hiện đầu tiên trên kết mạc nhãn cầu rồi sau đó mới xuất hiện ở mũi, tai, hố trước khuỷu và khoeo chân.",
+   "cap": "Hình 80-10: Giãn mạch kết mạc nhãn cầu ở một bệnh nhân mắc thất điều giãn mạch (Bulbar telangiectasia in a patient with ataxia telangiectasia).",
+   "ev": "Bệnh nhân thất điều giãn mạch thường biểu hiện với dáng đi bất thường trước khi phát triển các giãn mạch đặc trưng, các giãn mạch này thường xuất hiện đầu tiên trên kết mạc nhãn cầu (Hình 80.10) nhưng sau đó xuất hiện ở các vị trí khác, đặc biệt là trên mũi, tai và ở các hố trước khuỷu và khoeo chân."
+  },
+  {
+   "id": "c080_13",
+   "img": "c080_13",
+   "kind": "lamsang",
+   "q": "Hình ảnh tăng sắc tố dạng lưới quanh miệng đặc trưng (như hình) gặp trong bệnh loạn sừng bẩm sinh. Các gen bị đột biến gây bệnh này (như DKC1, TERC, TERT, TINF2) mã hóa các protein có vai trò thiết yếu nào?",
+   "o": [
+    "Tổng hợp các thành phần phức hợp NADPH oxidase của tế bào thực bào",
+    "Hoạt động thiết yếu cho quá trình duy trì telomere",
+    "Vận chuyển kháng nguyên nội sinh gắn vào phức hợp MHC lớp I",
+    "Điều hòa hoạt hóa con đường tín hiệu NF-κB qua phức hợp IKK"
+   ],
+   "a": 1,
+   "e": "Loạn sừng bẩm sinh gây tam chứng bạch sản, tăng sắc tố dạng lưới (quanh miệng, cổ, ngực trên) và loạn dưỡng móng, kèm giảm ba dòng máu; bệnh do đột biến các gen (DKC1, TERC, TERT, TINF2, ACD, RTEL1, WRAP53) mã hóa các protein thiết yếu cho việc duy trì telomere.",
+   "cap": "Hình 80-13: Tăng sắc tố dạng lưới quanh miệng đặc trưng trong loạn sừng bẩm sinh (Characteristic perioral reticular hyperpigmentation in dyskeratosis congenita).",
+   "ev": "các gen mã hóa cho các protein thiết yếu cho việc duy trì telomere."
+  },
+  {
+   "id": "c080_16",
+   "img": "c080_16",
+   "kind": "lamsang",
+   "q": "Bệnh nhân có mái tóc ánh bạc tồn tại dai dẳng ngay cả sau ghép tế bào gốc tạo máu (như hình), kèm tiền sử nhiễm trùng sinh mủ tái phát và nguy cơ hội chứng thực bào máu lympho mô bào, mang đột biến ở gen nào?",
+   "o": [
+    "MYO5A mã hóa myosin VA",
+    "MLPH mã hóa melanophilin",
+    "AP3B1 gây hội chứng Hermansky–Pudlak typ 2",
+    "RAB27A gây hội chứng Griscelli typ 2"
+   ],
+   "a": 3,
+   "e": "Cả 3 gen MYO5A, MLPH và RAB27A đều gây pha loãng sắc tố tóc/da trong hội chứng Griscelli, nhưng chỉ đột biến RAB27A (typ 2) mới kèm suy giảm miễn dịch với nhiễm trùng sinh mủ tái phát và hội chứng thực bào máu lympho mô bào; ánh bạc ở tóc vẫn tồn tại dai dẳng sau ghép tế bào gốc tạo máu.",
+   "cap": "Hình 80-16: Bệnh nhân mắc hội chứng Griscelli với ánh bạc ở tóc vẫn tồn tại dai dẳng sau ghép tế bào gốc tạo máu (Patient with Griscelli syndrome demonstrating a silver sheen to the hair that has persisted post haematopoietic stem cell transplantation).",
+   "ev": "Bệnh nhân có đột biến trong RAB27A biểu hiện các đặc điểm giảm sắc tố tương tự, đặc trưng bởi mái tóc màu xám bạc điển hình, vẫn tồn tại dai dẳng ngay cả sau ghép tế bào gốc tạo máu (Hình 80.16), nhưng cũng kèm theo các nhiễm trùng sinh mủ tái phát. Ở những bệnh nhân biểu hiện với hội chứng thực bào máu lympho mô bào, viêm mô mỡ dưới da mô bào thực bào tế bào hiếm khi được mô tả."
+  },
+  {
+   "id": "c080_20",
+   "img": "c080_20",
+   "kind": "lamsang",
+   "q": "Cơ chế trực tiếp nào giải thích tình trạng các vết loét quanh hậu môn dạng trợt tiến triển nhanh và hoại tử không có mủ ở trẻ nhũ nhi mắc khiếm khuyết bám dính bạch cầu typ I thể nặng (như hình)?",
+   "o": [
+    "Bạch cầu gắn vào thành mạch nhưng không di chuyển ra ngoài mô, gây tắc nghẽn vi mạch và hoại tử không có mủ",
+    "Bạch cầu trung tính không tạo được gốc oxy phản ứng nên tụ cầu vàng nhân lên tạo áp xe hoại tử",
+    "Các tế bào lympho T của mẹ truyền qua nhau thai tấn công trực tiếp vào biểu mô vùng quanh hậu môn",
+    "Thiếu hụt yếu tố I làm tiêu thụ C3 không kiểm soát dẫn đến lắng đọng phức hợp miễn dịch hoại tử mạch"
+   ],
+   "a": 0,
+   "e": "Trong khiếm khuyết bám dính bạch cầu (LAD), dù tăng bạch cầu máu rất cao, bạch cầu chỉ gắn vào thành mạch mà không thoát mạch ra mô được, dẫn đến tắc nghẽn các mạch máu nhỏ và tổn thương hoại tử mở rộng nhanh chóng không có mủ (kèm chậm rụng dây rốn, viêm rốn).",
+   "cap": "Hình 80-20: Các vết loét quanh hậu môn dạng trợt ở một trẻ nhũ nhi mắc khiếm khuyết bám dính bạch cầu typ I thể nặng (Erosive perianal ulcers in an infant with severe leukocyte adhesion deficiency type I).",
+   "ev": "Các bạch cầu bình thường gắn vào thành mạch tại các vị trí viêm nhưng không thể di chuyển ra ngoài các mô. Điều này dẫn đến sự tắc nghẽn các mạch máu nhỏ và các tổn thương hoại tử mở rộng nhanh chóng mà không có mủ."
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "ch": 31,
+ "section": 3,
+ "title_vi": "HIV và da",
+ "title_en": "HIV and the Skin",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Trình bày sinh lý bệnh HIV, giá trị tiên lượng của số lượng CD4/tải lượng virus và chẩn đoán chuyển đổi huyết thanh",
+  "Nhận diện biểu hiện da niêm mạc của nhiễm HIV tiên phát cấp và các tình trạng chỉ điểm cần tư vấn xét nghiệm HIV",
+  "Phân biệt các bệnh da viêm thường gặp (viêm da tiết bã, vảy nến, viêm nang lông tăng bạch cầu ái toan, PPE) và phản ứng da nặng do thuốc",
+  "Chẩn đoán phân biệt các nhiễm trùng da cơ hội do vi khuẩn, u mạch trực khuẩn, giang mai, virus herpes/HPV/u mềm lây, nấm sâu và ghẻ Na Uy",
+  "Xử trí các tân sinh liên quan HIV (sarcoma Kaposi, NMSC, u hắc tố, u lympho), tổn thương vùng miệng/hậu môn–sinh dục và IRIS/IRD/IRAD"
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa, dịch tễ học và sinh lý bệnh của HIV (HIV infection, epidemiology and pathophysiology)"
+  },
+  {
+   "t": "Định nghĩa AIDS, biểu hiện lâm sàng và chẩn đoán chuyển đổi huyết thanh (Clinical features and diagnosis)"
+  },
+  {
+   "t": "Diễn tiến bệnh, tiên lượng, phòng ngừa và điều trị thuốc kháng retrovirus (Prognosis, prevention and ART)"
+  },
+  {
+   "t": "Ngứa, khô da, rối loạn sắc tố và bệnh lý đông máu trong HIV (Pruritus, pigmentary disorders and coagulopathies)"
+  },
+  {
+   "t": "Các bệnh da viêm và phản ứng có hại do thuốc (Inflammatory dermatoses and drug reactions)"
+  },
+  {
+   "t": "Nhiễm trùng da do vi khuẩn, mycobacteria, giang mai và u mạch trực khuẩn (Bacterial and mycobacterial infections)"
+  },
+  {
+   "t": "Nhiễm virus, nhiễm nấm sâu và bệnh ghẻ ở người nhiễm HIV (Viral, fungal infections and scabies)"
+  },
+  {
+   "t": "Các tân sinh liên quan HIV: sarcoma Kaposi, ung thư da và u lympho (Neoplasms)"
+  },
+  {
+   "t": "Các tình huống đặc biệt và hội chứng viêm phục hồi miễn dịch (Special situations and IRIS/IRD/IRAD)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Biểu hiện da liễu và chẩn đoán nhiễm HIV tiên phát cấp tính?",
+   "a": "Tới 90% có triệu chứng không đặc hiệu 1–6 tuần sau phơi nhiễm (giống tăng bạch cầu đơn nhân); tối đa 75% ca có triệu chứng xuất hiện phát ban dát sẩn hồng ban đối xứng nổi bật ở mặt, lòng bàn tay và lòng bàn chân, kèm loét miệng/sinh dục. Chẩn đoán chuyển đổi huyết thanh bằng xét nghiệm miễn dịch thế hệ 4 (kèm p24) và PCR ARN HIV huyết tương dương tính khi xét nghiệm kháng thể còn âm tính hoặc chưa rõ."
+  },
+  {
+   "q": "Giá trị tiên lượng của số lượng CD4 và tải lượng virus ARN HIV?",
+   "a": "Trung bình CD4 giảm 40–80 × 10⁶/L mỗi năm; ngưỡng CD4 <200 × 10⁶/L xác định AIDS (sống sót trung vị 38–40 tháng nếu không điều trị). Phối hợp đo CD4 và tải lượng ARN HIV đánh giá tiên lượng rất chính xác. Bệnh nhân người lớn có CD4 >500 × 10⁶/L được điều trị ART phối hợp lâu dài đạt tỷ lệ tử vong tương đương dân số chung."
+  },
+  {
+   "q": "Nguyên tắc phòng ngừa và liệu pháp kháng retrovirus (ART)?",
+   "a": "ART làm giảm lây truyền HIV tới 96%, cắt bao quy đầu giảm 60%, bên cạnh PrEP đường uống/tiêm. Phác đồ chuẩn cho người chưa điều trị gồm bộ ba: 2 NRTI kết hợp 1 thuốc nhóm khác (non-NRTI, ức chế protease hoặc ức chế integrase) và phải duy trì suốt đời vì HIV tích hợp vào các tế bào đời sống dài hiếm phân chia. Cần chú ý tương tác qua hệ CYP450 ở gan của các thuốc ức chế protease."
+  },
+  {
+   "q": "Các phản ứng da nặng do thuốc ARV và thuốc phối hợp?",
+   "a": "Nevirapine từng gây SJS/TEN và DRESS (liên quan HLA-C04:01 ở một đoàn hệ Malawi). Hội chứng quá mẫn abacavir (sốt, triệu chứng tiêu hóa, mệt mỏi, phát ban ở ~70%) hầu như biến mất nhờ sàng lọc HLA-B*5701. Thuốc ức chế protease và stavudine (d4T) gây loạn dưỡng mỡ (teo mỡ mặt/chi, tích tụ mỡ bụng/sau gáy). Indinavir gây tác dụng giống retinoid (viêm môi, viêm quanh móng, u hạt sinh mủ). Co-trimoxazole gây sốt và phát ban ở 60% ca điều trị viêm phổi Pneumocystis jiroveci."
+  },
+  {
+   "q": "Đặc điểm và xử trí viêm da tiết bã và vảy nến trong HIV?",
+   "a": "Viêm da tiết bã gặp ở 20–85% người nhiễm HIV (so với 1–3% dân số chung) và nặng hơn khi CD4 <100 × 10⁶/L. Vảy nến gặp ở ~5% PLWH, thường rầm rộ, nặng và không điển hình; vảy nến trung bình–nặng là chỉ định dùng ART. Quang trị liệu (PUVA/UVB) và acitretin hữu ích; nên tránh methotrexate và chỉ dùng ciclosporin khi cần kiểm soát khẩn cấp thể mủ/đỏ da toàn thân."
+  },
+  {
+   "q": "Phân biệt viêm nang lông tăng bạch cầu ái toan và phát ban sẩn ngứa (PPE)?",
+   "a": "Viêm nang lông tăng bạch cầu ái toan phân bố hướng tâm (mặt, thân mình), sẩn/mụn mủ quanh nang lông vô khuẩn ở CD4 250–300 × 10⁶/L, mô học có bạch cầu ái toan và tế bào mast quanh nang lông. PPE phổ biến ở châu Phi, Ấn Độ, Đông Nam Á ở CD4 <100–200 × 10⁶/L, ưu thế vùng chi tiếp xúc, liên quan quá mẫn vết côn trùng cắn; cả hai đều đáp ứng tốt với quang trị liệu và ART."
+  },
+  {
+   "q": "Bệnh lý đông máu và rối loạn sắc tố trong nhiễm HIV?",
+   "a": "Ban xuất huyết giảm tiểu cầu liên quan HIV có thể dễ nhầm với sarcoma Kaposi; bệnh nhân HIV cũng tăng nguy cơ huyết khối tĩnh mạch/động mạch (thiếu protein S mắc phải, kháng phospholipid, calciphylaxis). Tăng sắc tố da/niêm mạc miệng–hậu môn gợi ý CD4 <200 × 10⁶/L hoặc do thuốc (zidovudine, hydroxyurea, indinavir); gai đen liên quan kháng insulin do PI/ART."
+  },
+  {
+   "q": "Nhiễm khuẩn da, MRSA và bệnh u mạch trực khuẩn (bacillary angiomatosis)?",
+   "a": "Hơn 80% nhiễm khuẩn da mô mềm mắc tại cộng đồng (S. aureus gồm MRSA chủng USA300 PVL+, Pseudomonas, E. coli, S. pyogenes). Bệnh u mạch trực khuẩn do Bartonella henselae/bacilliformis gây sẩn nốt mạch máu màu tím giống KS; mô học phân biệt nhờ tăng sinh mạch tiểu thùy, nội mô dạng biểu mô, thâm nhiễm bạch cầu trung tính và nhuộm bạc Warthin–Starry dương tính; đáp ứng erythromycin hoặc doxycycline."
+  },
+  {
+   "q": "Đặc điểm giang mai và nhiễm Mycobacteria ở bệnh nhân HIV?",
+   "a": "Giang mai biểu hiện không điển hình (giang mai ác tính, giống u lympho/KS), huyết thanh học có thể âm tính giả và tỷ lệ mắc tăng gấp 5 lần ở MSM nhiễm HIV nên cần tầm soát định kỳ. Lao ngoài phổi/lao da phổ biến; nhiễm Mycobacterium avium-intracellulare lan tỏa gặp ở tới 1/3 ca CD4 <50 × 10⁶/L. Sinh thiết có thể thiếu u hạt bã đậu do suy giảm miễn dịch tế bào nên phải nhuộm AFB và gửi nuôi cấy."
+  },
+  {
+   "q": "Nhiễm virus Herpes (HSV, VZV, CMV) ở da trong HIV?",
+   "a": "Loét niêm mạc–da do HSV kéo dài >1 tháng là tiêu chuẩn xác định AIDS; tỷ lệ kháng aciclovir tới 10% (điều trị bằng foscarnet hoặc cidofovir). Tái hoạt VZV dưới 50 tuổi nên xét nghiệm HIV và có thể tạo tổn thương dạng sùi mạn hoặc lan tỏa. CMV tái hoạt khi CD4 <50 × 10⁶/L; tuy hiếm ở da nhưng khi có tổn thương da tỷ lệ tử vong tới ~85% trong 6 tháng."
+  },
+  {
+   "q": "Nhiễm HPV và u mềm lây (molluscum contagiosum) không điển hình?",
+   "a": "HPV-6/11 thường gây sùi mào gà, nhưng ung thư hậu môn phổ biến gấp 50 lần và ung thư dương vật gấp 5–6 lần trong HIV; ung thư cổ tử cung xâm lấn xác định AIDS. Loạn sản thượng bì dạng hạt cơm mắc phải liên quan HPV không cải thiện với ART. U mềm lây ở HIV 60% do MCV-2, tổn thương mặt/cổ thường khổng lồ và thiếu lõm trung tâm nên cần sinh thiết loại trừ nấm sâu."
+  },
+  {
+   "q": "Nhiễm nấm sâu (Candida, Cryptococcus, Talaromyces, Histoplasma) và ghẻ Na Uy?",
+   "a": "Candida miệng dự báo AIDS trong trung vị 2 năm (thực quản xác định AIDS). Cryptococcus gây sẩn–nốt hoại tử lõm trung tâm giống u mềm lây (chẩn đoán mực Tàu, nhuộm mucicarmine). Talaromyces marneffei là chẩn đoán xác định AIDS (dermoscopy thấy cấu trúc trắng vô định hình với nút sừng nâu trung tâm). Ghẻ Na Uy rất dễ lây và hay gặp ở đầu–cổ, điều trị lưu huỳnh bôi và ivermectin uống."
+  },
+  {
+   "q": "Sarcoma Kaposi (KS): căn nguyên, lâm sàng và điều trị?",
+   "a": "KS do virus sinh ung thư HHV-8 (KSHV), tạo khối u tế bào hình thoi và khoang mạch máu dạng khe, biểu hiện dát/mảng/nốt màu tím ở mặt, vòm miệng, sinh dục và thân mình (có thể có hiện tượng Koebner), cần phân biệt u mạch trực khuẩn và nấm sâu. Điều trị: giai đoạn sớm (T0) dùng ART; giai đoạn tiến triển (T1) dùng ART kèm anthracycline dạng liposome; kháng trị dùng ART kèm paclitaxel."
+  },
+  {
+   "q": "Ung thư da không phải u hắc tố (NMSC), u hắc tố và u lympho?",
+   "a": "Ung thư không xác định AIDS ngày càng tăng: NMSC tăng 2–5 lần với tỷ lệ SCC:BCC là 1:7 (ngược với người ghép thận), u hắc tố tăng ~2,5 lần. SCC và u hắc tố biểu hiện ở người trẻ hơn, xâm lấn mạnh hơn; phẫu thuật Mohs không chống chỉ định. U lympho không Hodgkin (Burkitt, nguyên bào tương bào ở miệng) và bệnh Castleman đa ổ liên quan EBV hoặc HHV-8."
+  },
+  {
+   "q": "Biểu hiện vùng miệng, hậu môn–sinh dục và IRIS/IRD/IRAD?",
+   "a": "Bạch sản lông ở bờ bên lưỡi liên quan EBV là dấu hiệu sớm đặc hiệu (75% tiến triển AIDS sau 2–3 năm nếu không điều trị). Vùng hậu môn–sinh dục tăng nguy cơ sùi mào gà, AIN và ung thư hậu môn ở MSM. Khoảng một nửa biến cố IRIS/IRD/IRAD xảy ra ở da (thường gặp nhất là tái hoạt VZV, ngoài ra HSV, CMV, lao, KS); xử trí đặc hiệu từng bệnh kèm ức chế miễn dịch tại chỗ/toàn thân và không ngừng ART."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nam 28 tuổi sốt >38 °C, đau họng, nổi hạch cổ và ban dát sẩn hồng ban đối xứng ở mặt, thân mình, lòng bàn tay và lòng bàn chân 3 tuần sau quan hệ tình dục không bảo vệ. Xét nghiệm kháng thể HIV sàng lọc cho kết quả không rõ ràng. Bước xét nghiệm phù hợp nhất để xác định nhiễm HIV cấp tính là:",
+   "o": [
+    "Nhuộm Giemsa phết máu ngoại vi tìm tế bào lympho không điển hình",
+    "Thực hiện phản ứng chuỗi polymerase (PCR) đo ARN HIV huyết tương",
+    "Sinh thiết da tổn thương phát ban để nhuộm hóa mô miễn dịch",
+    "Chờ đủ 12 tuần rồi lặp lại xét nghiệm nhanh tìm kháng thể nước bọt"
+   ],
+   "a": 1,
+   "e": "Trong giai đoạn chuyển đổi huyết thanh, kháng thể có thể còn âm tính hoặc không rõ; cần làm PCR ARN HIV huyết tương dương tính để chẩn đoán sớm và khởi trị kịp thời. Sinh thiết da không đặc hiệu; phết máu hoặc chờ 12 tuần làm chậm chẩn đoán.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Bệnh cảnh chuyển đổi huyết thanh được chẩn đoán bằng phản ứng chuỗi polymerase (PCR) HIV huyết tương dương tính cùng với các xét nghiệm kháng thể HIV âm tính hoặc không rõ ràng"
+  },
+  {
+   "q": "Ngưỡng số lượng tế bào T CD4 tuyệt đối nào có giá trị chẩn đoán xác định AIDS ở bệnh nhân nhiễm HIV?",
+   "o": [
+    "Dưới 200 × 10⁶/L",
+    "Dưới 350 × 10⁶/L",
+    "Dưới 500 × 10⁶/L",
+    "Dưới 50 × 10⁶/L"
+   ],
+   "a": 0,
+   "e": "Số lượng tế bào T CD4 <200 × 10⁶/L có giá trị chẩn đoán xác định AIDS (thời gian sống sót trung vị 38–40 tháng nếu không điều trị). Ngưỡng 350 hay 500 từng là mốc bắt đầu ART; <50 là mốc nguy cơ cao MAC và CMV.",
+   "kp": 1,
+   "lvl": "nho",
+   "ev": "Số lượng tế bào T CD4 <200 × 106/L có giá trị chẩn đoán xác định AIDS, và thời gian sống sót trung vị ở một bệnh nhân không được điều trị có số lượng tế bào T CD4 <200 × 106/L là 38–40 tháng."
+  },
+  {
+   "q": "Vì sao chiến lược 'tấn công mạnh và tấn công sớm' bằng ART trong 3–4 năm không thể thanh trừ hoàn toàn HIV mà người bệnh phải điều trị suốt đời?",
+   "o": [
+    "Các thuốc ARV không đạt nồng độ điều trị tại các mô niêm mạc ngoài máu",
+    "HIV gây mất mát không thể đảo ngược toàn bộ vốn tiết mục miễn dịch ngay từ đầu",
+    "HIV tích hợp vào các tế bào có đời sống dài vốn rất hiếm khi phân chia",
+    "Đột biến kháng tất cả nhóm thuốc ARV luôn xuất hiện sau 3–4 năm điều trị"
+   ],
+   "a": 2,
+   "e": "Các thuốc kháng HIV chỉ có hoạt tính khi tế bào phân chia, trong khi HIV tích hợp ADN tiền virus vào các tế bào có đời sống dài hiếm phân chia và khó tiếp cận với tế bào hiệu ứng miễn dịch nên không thể thanh trừ trong thời gian hữu hạn. Ngoài ra, vốn tiết mục miễn dịch vẫn có thể phục hồi đáng kể khi điều trị muộn.",
+   "kp": 2,
+   "lvl": "hieu",
+   "ev": "có lẽ quan trọng nhất là vì HIV cũng được tích hợp vào các tế bào có đời sống dài vốn nhìn chung rất hiếm khi phân chia… Chỉ trong quá trình phân chia tế bào thì các thuốc kháng HIV mới có hoạt tính"
+  },
+  {
+   "q": "Nam 36 tuổi mới được chẩn đoán nhiễm HIV chuẩn bị khởi trị phác đồ có chứa abacavir. Xét nghiệm sàng lọc di truyền nào giúp phòng ngừa hiệu quả nhất hội chứng quá mẫn nặng do thuốc này?",
+   "o": [
+    "Xác định đột biến đồng hợp tử CCR5 delta32/delta32",
+    "Định týp alen HLA-Cw0602",
+    "Định týp alen HLA-C04:01",
+    "Sàng lọc alen HLA-B*5701"
+   ],
+   "a": 3,
+   "e": "Hội chứng quá mẫn abacavir (sốt, triệu chứng tiêu hóa, mệt mỏi, phát ban ở ~70% ca) hầu như biến mất sau khi triển khai sàng lọc HLA-B*5701. HLA-C04:01 liên quan SJS/TEN do nevirapine; HLA-Cw0602 liên quan vảy nến; CCR5 delta32 liên quan kháng xâm nhập HIV.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Abacavir có liên quan đến một hội chứng quá mẫn gồm sốt, các triệu chứng tiêu hóa, mệt mỏi và ở khoảng 70% bệnh nhân có phát ban, nhưng tình trạng này hầu như đã biến mất sau khi triển khai sàng lọc HLA-B5701."
+  },
+  {
+   "q": "Nam 42 tuổi nhiễm HIV có các mảng vảy nến dày sừng nặng ở lòng bàn tay, bàn chân và thân mình không đáp ứng với thuốc bôi. Trong các lựa chọn điều trị dưới đây, biện pháp nào tốt nhất nên tránh vì nguy cơ biến chứng nặng?",
+   "o": [
+    "Methotrexate đường toàn thân",
+    "Acitretin kết hợp quang trị liệu",
+    "Khởi trị liệu pháp kháng retrovirus (ART)",
+    "Quang trị liệu PUVA hoặc UVB"
+   ],
+   "a": 0,
+   "e": "Methotrexate (cùng với ciclosporin ngoài tình huống cấp cứu) đã gây biến chứng nặng như giảm bạch cầu và sarcoma Kaposi tối cấp nên tốt nhất cần tránh ở người nhiễm HIV. ART, acitretin và quang trị liệu đều là lựa chọn hiệu quả.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Ciclosporin và methotrexate đã gây ra các biến chứng nghiêm trọng ở bệnh nhân nhiễm HIV, chẳng hạn như giảm bạch cầu và KS tối cấp. Methotrexate có lẽ tốt nhất nên tránh; ciclosporin có thể có vai trò khi cần kiểm soát nhanh chóng khẩn cấp bệnh vảy nến thể mủ toàn thân hoặc vảy nến đỏ da toàn thân có khả năng gây tử vong."
+  },
+  {
+   "q": "Nam 33 tuổi nhiễm HIV có CD4 là 270 × 10⁶/L, xuất hiện nhiều sẩn và mụn mủ quanh nang lông màu đỏ, rất ngứa và cào xước phân bố hướng tâm ở mặt và thân mình; xét nghiệm máu có tăng bạch cầu ái toan và IgE. Kết quả bệnh phẩm quệt mụn mủ thường cho thấy đặc điểm nào?",
+   "o": [
+    "Mọc tụ cầu vàng MRSA chủng USA300",
+    "Âm tính vì các tổn thương là vô khuẩn",
+    "Tìm thấy rất nhiều bào tử men Malassezia",
+    "Nhuộm Gram thấy trực khuẩn Gram âm nội bào"
+   ],
+   "a": 1,
+   "e": "Bệnh cảnh điển hình của viêm nang lông tăng bạch cầu ái toan (hướng tâm mặt/thân, CD4 250–300 × 10⁶/L, tăng IgE và bạch cầu ái toan); bệnh phẩm quệt âm tính vì tổn thương vô khuẩn, giúp phân biệt với viêm nang lông do tụ cầu.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Bệnh phẩm quệt âm tính vì các tổn thương là vô khuẩn."
+  },
+  {
+   "q": "Một bệnh nhân nhiễm HIV đến khám chuyên khoa da liễu vì các dát xuất huyết màu tím trên ngón tay do giảm tiểu cầu liên quan HIV. Trên lâm sàng, biểu hiện da này dễ bị chẩn đoán nhầm nhất với bệnh lý nào?",
+   "o": [
+    "Bệnh cước (perniosis)",
+    "Hội chứng ngón tay đỏ (red finger syndrome)",
+    "Sarcoma Kaposi",
+    "U hạt vòng (granuloma annulare)"
+   ],
+   "a": 2,
+   "e": "Ban xuất huyết giảm tiểu cầu liên quan đến HIV có thể đến khám da liễu với các dát xuất huyết và dễ bị nhầm với tổn thương mạch máu màu tím của sarcoma Kaposi.",
+   "kp": 6,
+   "lvl": "hieu",
+   "ev": "Ban xuất huyết giảm tiểu cầu liên quan đến HIV (Hình 31.3) có thể đến khám bác sĩ da liễu, và có thể bị nhầm với KS."
+  },
+  {
+   "q": "Nam 40 tuổi nhiễm HIV nuôi mèo, xuất hiện nhiều sẩn và nốt mạch máu màu tím ở mặt dễ nhầm với sarcoma Kaposi. Sinh thiết da cho thấy tăng sinh mạch máu dạng tiểu thùy kèm thâm nhiễm nhiều bạch cầu trung tính và nhuộm bạc Warthin–Starry dương tính. Đặc điểm mô học giúp phân biệt bệnh này với sarcoma Kaposi là:",
+   "o": [
+    "Các tế bào nội mô kéo dài thành hình thoi tạo khe mạch",
+    "Hiện diện thể vùi ái toan trong nhân tế bào sừng",
+    "Bọc nhầy dương tính với nhuộm mucicarmine quanh mạch",
+    "Tế bào nội mô phì đại dạng biểu mô kèm mảnh vụn bạch cầu trung tính"
+   ],
+   "a": 3,
+   "e": "Bệnh u mạch trực khuẩn (do Bartonella) có tăng sinh mạch dạng tiểu thùy với tế bào nội mô phì đại dạng biểu mô (thay vì hình thoi như KS) và thâm nhiễm bạch cầu trung tính cùng mảnh vụn bạch cầu trung tính nổi bật.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Về mặt mô học, bệnh u mạch trực khuẩn được phân biệt với KS bởi đây là một sự tăng sinh mạch máu dạng tiểu thùy, trong đó các tế bào nội mô bất thường, phì đại có dạng biểu mô thay vì hình thoi và có sự thâm nhiễm bạch cầu trung tính cùng các mảnh vụn bạch cầu trung tính nổi bật"
+  },
+  {
+   "q": "Nam 34 tuổi nhiễm HIV có CD4 là 35 × 10⁶/L, sốt kéo dài kèm các sẩn tím, nốt và áp xe lạnh ở da nghi nhiễm lao hoặc mycobacteria không điển hình (MAC). Vì suy giảm miễn dịch qua trung gian tế bào có thể làm mất u hạt bã đậu điển hình trên H&E, xử lý bệnh phẩm sinh thiết bắt buộc phải bao gồm:",
+   "o": [
+    "Nhuộm tìm trực khuẩn kháng cồn kháng toan (AFB) và gửi một phần riêng đi nuôi cấy mycobacteria",
+    "Cố định toàn bộ mẫu trong formalin để nhuộm PAS tìm vách nấm và hóa mô miễn dịch CD34",
+    "Làm phết tế bào Tzanck tại giường bệnh và gửi mẫu nhuộm mực Tàu tìm vỏ nang nấm Cryptococcus",
+    "Đông lạnh mẫu trong môi trường Michel để làm miễn dịch huỳnh quang trực tiếp vùng màng đáy"
+   ],
+   "a": 0,
+   "e": "Khi nghi ngờ lao hoặc mycobacteria không điển hình ở người nhiễm HIV (có thể thiếu u hạt bã đậu), mọi mẫu sinh thiết đều phải nhuộm tìm AFB và tách riêng một phần gửi nuôi cấy mycobacteria trong điều kiện phù hợp.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Tất cả các mẫu sinh thiết khi nghi ngờ bệnh lao và/hoặc nhiễm mycobacteria không điển hình nên được nhuộm tìm trực khuẩn kháng cồn kháng toan (AFB) (có thể có số lượng rất nhiều do suy giảm miễn dịch qua trung gian tế bào), và một phần riêng biệt gửi đi nuôi cấy mycobacteria trong các điều kiện phòng xét nghiệm thích hợp."
+  },
+  {
+   "q": "Nam 39 tuổi nhiễm HIV tiến triển có vết loét trợt quanh hậu môn đau dữ dội, kéo dài trên 1 tháng do HSV-2, không đáp ứng và tiếp tục tiến triển dù đã điều trị aciclovir liều chuẩn (nghi chủng đột biến thymidine kinase). Thuốc nào sau đây được ưu tiên hơn cho trường hợp HSV-2 nặng kháng aciclovir?",
+   "o": [
+    "Valaciclovir đường uống liều cao",
+    "Foscarnet ức chế trực tiếp DNA polymerase",
+    "Famciclovir phối hợp aciclovir bôi tại chỗ",
+    "Ganciclovir kết hợp prednisolone đường uống"
+   ],
+   "a": 1,
+   "e": "Các chủng HSV kháng aciclovir (do đột biến/mất thymidine kinase, chiếm tới 10% trong HIV) cần thuốc không phụ thuộc enzym này; foscarnet (ức chế trực tiếp DNA polymerase của HSV) tốt hơn cho các trường hợp HSV-2 nặng kháng aciclovir.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Vidarabine đường tĩnh mạch đã có hiệu quả trong nhiễm herpes simplex kháng aciclovir, nhưng foscarnet (trisodium phosphoformate), một chất ức chế trực tiếp enzym DNA polymerase của HSV, tốt hơn đối với các trường hợp HSV-2 nặng."
+  },
+  {
+   "q": "Nam 44 tuổi dương tính với HIV có nhiều sẩn và nốt màu da kích thước lớn trên trán và mặt, hình thái không điển hình (không có dạng hình vòm kinh điển và thiếu vết lõm trung tâm). Thái độ chẩn đoán đáng tin cậy nhất đối với các tổn thương nghi u mềm lây không điển hình này là:",
+   "o": [
+    "Điều trị thử bằng áp lạnh và chỉ theo dõi lâm sàng sau 4 tuần",
+    "Làm xét nghiệm huyết thanh học tìm kháng thể MCV-2 trong máu",
+    "Thực hiện sinh thiết da để xác định mô bệnh học và loại trừ nấm sâu",
+    "Làm tiêu bản Tzanck tại giường tìm tế bào khổng lồ đa nhân"
+   ],
+   "a": 2,
+   "e": "Ở người nhiễm HIV, u mềm lây (60% do MCV-2) thường mất hình thái kinh điển (thiếu lõm trung tâm), dễ trùng lặp hoặc nhầm với Cryptococcus, Histoplasma, BCC; do đó sinh thiết da là cách chẩn đoán tự tin nhất.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "U mềm lây được chẩn đoán tự tin nhất bằng sinh thiết da vì hình thái lâm sàng ở bệnh nhân dương tính với HIV có thể không mang tính đặc trưng bệnh lý."
+  },
+  {
+   "q": "Nam 31 tuổi đến khám vì mảng giả mạc trắng ở niêm mạc má và lưỡi (nhiễm nấm Candida miệng), sau đó được phát hiện dương tính với HIV nhưng chưa biểu hiện triệu chứng toàn thân khác. Ý nghĩa lâm sàng trực tiếp của nhiễm nấm Candida miệng ở bệnh nhân này là:",
+   "o": [
+    "Cần dự phòng kéo dài suốt đời bằng fluconazole đường uống liều thấp",
+    "Chỉ cần bôi miconazole tại chỗ và trì hoãn ART đến khi CD4 dưới 200",
+    "Đã đủ tiêu chuẩn chẩn đoán xác định AIDS tương đương nấm thực quản",
+    "Dự báo tiến triển thành AIDS trong trung vị 2 năm và là chỉ định khởi trị ART"
+   ],
+   "a": 3,
+   "e": "Candida thực quản mới là tiêu chuẩn xác định AIDS, còn Candida miệng dự báo tiến triển thành AIDS trong thời gian trung vị 2 năm nên là chỉ định thiết lập dự phòng P. jiroveci và bắt đầu dùng ART (tránh dự phòng azole kéo dài vì gây kháng thuốc).",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Bệnh nấm Candida ở miệng dự báo tiến triển thành AIDS trong thời gian trung vị 2 năm và do đó là một chỉ định cho việc thiết lập điều trị dự phòng Pneumocystis jiroveci và bắt đầu dùng ART."
+  },
+  {
+   "q": "Nam 37 tuổi nhiễm HIV giai đoạn sớm (giai đoạn T0, vài dát và mảng nhỏ màu tím ở thân mình, chưa có bệnh lý nội tạng hay phù bạch mạch nặng) mới được chẩn đoán sarcoma Kaposi. Lựa chọn điều trị khởi đầu được khuyến cáo cho giai đoạn này là:",
+   "o": [
+    "Khởi trị liệu pháp kháng retrovirus (ART) đơn thuần",
+    "Phối hợp ngay ART với paclitaxel đường tĩnh mạch",
+    "Phẫu thuật cắt rộng kết hợp hóa trị toàn thân đa tác nhân",
+    "Dùng thalidomide kết hợp interferon-α tiêm nội tổn thương"
+   ],
+   "a": 0,
+   "e": "Theo khuyến cáo xử trí sarcoma Kaposi, bản thân ART rất hiệu quả cho giai đoạn sớm (T0); anthracycline dạng liposome dành cho giai đoạn tiến triển (T1) hoặc bệnh tiến triển nhanh/biến dạng thẩm mỹ; paclitaxel dành cho KS kháng anthracycline.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Bản thân liệu pháp kháng retrovirus (ART) rất có hiệu quả đối với KS giai đoạn sớm."
+  },
+  {
+   "q": "Khi so sánh đặc điểm ung thư da không phải u hắc tố (NMSC) ở bệnh nhân nhiễm HIV với bệnh nhân ghép thận, nhận định nào sau đây đúng?",
+   "o": [
+    "SCC chiếm ưu thế hơn BCC ở bệnh nhân HIV với tỷ lệ 1,8 : 1",
+    "Tỷ lệ SCC : BCC ở người nhiễm HIV là 1 : 7, trong khi ở người ghép thận là 1,8 : 1",
+    "Nguy cơ tương đối mắc NMSC ở người nhiễm HIV cao hơn so với người ghép tạng đặc",
+    "Cả hai quần thể đều có tỷ lệ SCC : BCC đảo ngược là 7 : 1 do ưu thế của SCC"
+   ],
+   "a": 1,
+   "e": "Người nhiễm HIV có nguy cơ NMSC cao gấp 2–5 lần nhưng thấp hơn người ghép tạng đặc, với tỷ lệ SCC : BCC là 1 : 7 (so với 1,8 : 1 ở bệnh nhân ghép thận).",
+   "kp": 13,
+   "lvl": "hieu",
+   "ev": "Bệnh nhân HIV/AIDS có nguy cơ phát triển ung thư da không phải u hắc tố (NMSC) cao gấp 2–5 lần; nguy cơ tương đối của NMSC ở người sống chung với HIV (PLWH) không cao bằng ở bệnh nhân ghép tạng đặc và tỷ lệ ung thư biểu mô tế bào vảy (SCC) so với ung thư biểu mô tế bào đáy (BCC) ở những cá nhân nhiễm HIV là 1 : 7, so với 1,8 : 1 ở bệnh nhân ghép thận."
+  },
+  {
+   "q": "Biểu hiện ngoài da nào là phổ biến nhất của hội chứng viêm phục hồi miễn dịch / bệnh liên quan đến phục hồi miễn dịch (IRIS/IRD/IRAD) sau khi bắt đầu điều trị ART?",
+   "o": [
+    "Bệnh nấm Cryptococcus ở da",
+    "Bệnh nấm Histoplasma ở da",
+    "Sự tái hoạt của virus varicella-zoster (VZV)",
+    "Viêm nang lông tăng bạch cầu ái toan"
+   ],
+   "a": 2,
+   "e": "Khoảng một nửa số biến cố IRIS/IRD/IRAD là thuộc chuyên khoa da liễu, và sự tái hoạt của virus varicella-zoster (VZV) là biểu hiện ngoài da phổ biến nhất của bệnh phục hồi miễn dịch.",
+   "kp": 14,
+   "lvl": "nho",
+   "ev": "Sự tái hoạt của VZV là biểu hiện ngoài da phổ biến nhất của bệnh phục hồi miễn dịch."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c031_10",
+   "img": "c031_10",
+   "kind": "giaiphaubenh",
+   "q": "Mẫu sinh thiết nhuộm bạc Warthin–Starry cho thấy vi khuẩn Bartonella trong các khoang mạch máu tăng sinh ở bệnh nhân HIV có nốt màu tím trên mặt. Kháng sinh đường uống hàng đầu được lựa chọn cho bệnh cảnh này là:",
+   "o": [
+    "Metronidazole",
+    "Erythromycin",
+    "Penicillin V",
+    "Cefalexin"
+   ],
+   "a": 1,
+   "e": "Bệnh u mạch trực khuẩn (bacillary angiomatosis) đáp ứng với erythromycin đường uống ở hầu hết bệnh nhân (hoặc doxycycline; các lựa chọn khác gồm isoniazid, rifampicin, ethambutol, clofazimine). Metronidazole, penicillin V và cefalexin không phải kháng sinh chọn lọc cho Bartonella.",
+   "cap": "Hình 31.10: Bệnh u mạch trực khuẩn: nhuộm bạc Warthin–Starry đối với Bartonella bacilliformis và các khoang mạch máu tăng sinh. Được sự cho phép của TS. N. Francis.",
+   "ev": "Bệnh u mạch trực khuẩn đáp ứng với erythromycin đường uống ở hầu hết các bệnh nhân; isoniazid, rifampicin, ethambutol hoặc clofazimine, dùng thêm hoặc thay thế cho erythromycin, cũng đã được sử dụng."
+  },
+  {
+   "id": "c031_19",
+   "img": "c031_19",
+   "kind": "lamsang",
+   "q": "Bệnh nhân AIDS có nhiều sẩn và nốt hoại tử ở tai phải và cổ giống u mềm lây trong bối cảnh nhiễm nấm Cryptococcus. Phương pháp nhuộm đặc biệt nào trên mẫu sinh thiết da giúp xác định vỏ nang của tác nhân này?",
+   "o": [
+    "Nhuộm Ziehl–Neelsen",
+    "Nhuộm Warthin–Starry",
+    "Nhuộm mucicarmine",
+    "Nhuộm đỏ Congo"
+   ],
+   "a": 2,
+   "e": "Chẩn đoán Cryptococcus tại da dựa vào sinh thiết với các nhuộm đặc biệt cho vỏ nang như mucicarmine và nuôi cấy (hoặc tiêu bản Tzanck; dịch não tủy nhuộm mực Tàu). Ziehl–Neelsen tìm trực khuẩn kháng acid, Warthin–Starry tìm Bartonella/xoắn khuẩn, đỏ Congo phát hiện amyloid.",
+   "cap": "Hình 31.19: Bệnh nấm Cryptococcus (Cryptococcosis). (a) Các sẩn và nốt hoại tử ở tai phải và cổ. (b) Cận cảnh các sẩn hoại tử. Nguồn ảnh: Medical Illustration UK Ltd.",
+   "ev": "Chẩn đoán tại da dựa vào sinh thiết da với các phương pháp nhuộm đặc biệt cho vỏ nang Cryptococcus (ví dụ: mucicarmine) và nuôi cấy, hoặc làm tiêu bản Tzanck."
+  },
+  {
+   "id": "c031_22",
+   "img": "c031_22",
+   "kind": "lamsang",
+   "q": "Bệnh nhân nam nhiễm HIV có các nốt màu tím ở vòm miệng kèm nhiều nốt và mảng màu tím ở lưng như hình minh họa. Tác nhân virus sinh ung thư nào là nguyên nhân trực tiếp gây ra bệnh lý này?",
+   "o": [
+    "Human herpesvirus 8 (HHV-8)",
+    "Virus Epstein–Barr (HHV-4)",
+    "Molluscipoxvirus týp 2 (MCV-2)",
+    "Human papillomavirus týp 16 (HPV-16)"
+   ],
+   "a": 0,
+   "e": "Sarcoma Kaposi (KS) gây ra bởi virus sinh ung thư HHV-8 (herpesvirus KS / KSHV). EBV liên quan bạch sản lông và một số u lympho; MCV-2 gây u mềm lây; HPV-16 liên quan ung thư biểu mô vùng hậu môn–sinh dục.",
+   "cap": "Hình 31.22: Sarcoma Kaposi (Kaposi sarcoma). (a) Các nốt màu tím ở vòm miệng. (b) Nhiều nốt và mảng màu tím ở lưng. Nguồn ảnh: Medical Illustration UK Ltd.",
+   "ev": "KS gây ra bởi sự nhiễm virus sinh ung thư (oncovirus) HHV-8 (herpesvirus KS (KSHV))."
+  },
+  {
+   "id": "c031_26",
+   "img": "c031_26",
+   "kind": "lamsang",
+   "q": "Một bệnh nhân nhiễm HIV xuất hiện mảng gồ ghề dọc bờ bên lưỡi được chẩn đoán bạch sản lông (hairy leukoplakia). Ý nghĩa tiên lượng của dấu hiệu này nếu không được điều trị là gì?",
+   "o": [
+    "Là tiêu chuẩn chẩn đoán xác định AIDS ngay tại thời điểm phát hiện",
+    "Là dấu hiệu đặc hiệu muộn chỉ xuất hiện khi CD4 dưới 20 × 10⁶/L",
+    "Thường tự thoái triển hoàn toàn sau 6 tháng mà không cần điều trị ART",
+    "Khoảng 75% bệnh nhân sẽ tiến triển thành AIDS trong vòng 2–3 năm"
+   ],
+   "a": 3,
+   "e": "Bạch sản lông (liên quan EBV) không phải bệnh chỉ điểm xác định AIDS tại thời điểm chẩn đoán mà là dấu hiệu đặc hiệu sớm của nhiễm HIV với hàm ý tiên lượng xấu: nếu không điều trị, 75% bệnh nhân tiến triển thành AIDS trong vòng 2–3 năm.",
+   "cap": "Hình 31.26: Bạch sản lông (Hairy leukoplakia). Nguồn ảnh: Media Resources UCL Trust.",
+   "ev": "Bệnh đặc biệt quan trọng vì đây là một dấu hiệu đặc hiệu sớm của nhiễm HIV, với hàm ý xấu là nếu không được điều trị thì 75% bệnh nhân sẽ tiến triển thành AIDS trong vòng 2–3 năm."
+  },
+  {
+   "id": "c031_28",
+   "img": "c031_28",
+   "kind": "lamsang",
+   "q": "Nam bệnh nhân sau khi bắt đầu điều trị ART xuất hiện các vết trợt mạn tính ở dương vật do bệnh phục hồi miễn dịch (IRIS/IRD/IRAD) liên quan Herpes simplex. Nguyên tắc điều trị chung cho các biến cố IRIS/IRD/IRAD da liễu là:",
+   "o": [
+    "Ngừng ngay phác đồ ART cho đến khi tổn thương da lành hoàn toàn",
+    "Điều trị đặc hiệu theo bệnh kết hợp ức chế miễn dịch tại chỗ và toàn thân",
+    "Chỉ dùng corticosteroid toàn thân liều cao đơn độc, tránh thuốc kháng virus",
+    "Chỉ điều trị kháng virus đặc hiệu và chống chỉ định mọi thuốc ức chế miễn dịch"
+   ],
+   "a": 1,
+   "e": "Xử trí IRIS/IRD/IRAD da liễu cần điều trị đặc hiệu theo từng bệnh (ví dụ thuốc kháng virus cho HSV) kết hợp ức chế miễn dịch tại chỗ và toàn thân; sự xuất hiện IRIS/IRD/IRAD không phải là chống chỉ định đối với điều trị ART.",
+   "cap": "Hình 31.28: Bệnh phục hồi miễn dịch do Herpes simplex (Herpes simplex immune restoration disease): các vết trợt mạn tính ở dương vật. Nguồn ảnh: Medical Illustration UK Ltd.",
+   "ev": "Việc điều trị mang tính đặc hiệu theo từng bệnh nhưng có kết hợp ức chế miễn dịch tại chỗ và toàn thân."
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "ch": 60,
+ "section": 5,
+ "title_vi": "U vàng và các rối loạn chuyển hóa lipid",
+ "title_en": "Xanthomas and Abnormalities of Lipid Metabolism",
+ "src": "Rook 8th ed (2010)",
+ "updated": "2026-11-29",
+ "gen": "sonnet5.5+review",
+ "objectives": [
+  "Mô tả các con đường chuyển hóa lipoprotein chính và cách phân loại rối loạn lipid máu (Fredrickson/WHO)",
+  "Phân biệt các loại u vàng (gân, mi, củ, lòng bàn tay, phát ban, phẳng) và nhận định rối loạn lipid tương ứng",
+  "Nắm đặc điểm lâm sàng, di truyền và điều trị tăng cholesterol máu gia đình",
+  "Nắm đặc điểm, cơ chế và điều trị tăng lipoprotein máu típ III và típ I",
+  "Vận dụng biểu hiện da để phát hiện sớm rối loạn lipid và nguy cơ tim mạch, viêm tụy cấp"
+ ],
+ "read": [
+  {
+   "t": "Chuyển hóa lipid và các con đường lipoprotein (Lipid metabolism)"
+  },
+  {
+   "t": "Lipid, lipoprotein và xơ vữa động mạch (Lipids, lipoproteins and atherosclerosis)"
+  },
+  {
+   "t": "Phân loại rối loạn lipid máu (Dyslipidaemias: classification)"
+  },
+  {
+   "t": "Các loại u vàng và giác mạc cung (Xanthomata)"
+  },
+  {
+   "t": "Tăng cholesterol máu gia đình: lâm sàng, di truyền, chẩn đoán (Familial hypercholesterolaemia)"
+  },
+  {
+   "t": "Điều trị tăng cholesterol máu gia đình (Treatment of FH)"
+  },
+  {
+   "t": "Tăng lipoprotein máu típ III (Type III hyperlipoproteinaemia)"
+  },
+  {
+   "t": "Tăng triglycerid máu và típ I (Hypertriglyceridaemias)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Đặc điểm chung của u vàng (xanthoma)?",
+   "a": "Là các ổ lắng đọng lipid dưới da (không nhất thiết vàng); mọi u vàng đều chứa đại thực bào ăn cholesterol/cholesterol ester (tế bào bọt)."
+  },
+  {
+   "q": "U vàng gân: vị trí, tính chất và ý nghĩa?",
+   "a": "Gắn vào gân duỗi (khớp ngón tay, gân Achilles), di động ngang, cứng do có collagen, da phủ không vàng; chủ yếu gặp trong tăng cholesterol máu gia đình, báo hiệu LDL-C tăng."
+  },
+  {
+   "q": "U vàng quanh mi (xanthelasma): đặc điểm và xử trí?",
+   "a": "Mềm, vàng nhạt đến vàng cam ở mi trên/góc trong mắt; gặp trong FH, típ III, ứ mật mạn nhưng cũng ở người lipid bình thường; cắt bỏ hay đốt hay tái phát, nên hạ LDL-C (statin) khi LDL cao."
+  },
+  {
+   "q": "U vàng củ và u vàng đường lòng bàn tay có ý nghĩa gì?",
+   "a": "U vàng củ ở khuỷu, gối, gót; u vàng đường lòng bàn tay (nếp gấp) đặc hiệu típ III; cả hai đáp ứng tốt khi điều trị rối loạn lipid."
+  },
+  {
+   "q": "U vàng phát ban (eruptive xanthoma) gợi ý gì?",
+   "a": "Sẩn vàng 2–5 mm nền đỏ, mặt duỗi mông/lưng/chi; chỉ gặp khi tăng triglycerid rất nặng (>20 mmol/L), kèm lipaemia retinalis, huyết thanh đục sữa; lui sau vài tuần điều trị."
+  },
+  {
+   "q": "U vàng phẳng (planar xanthoma) liên quan bệnh nào?",
+   "a": "Rộng, phẳng, hay gặp trong tăng protein máu bất thường (đa u tủy, MGUS), vùng chịu áp lực quần áo/trang sức; lipid thường không tăng; cũng gặp ở FH đồng hợp tử, lymphoma, lupus."
+  },
+  {
+   "q": "Giác mạc cung (corneal arcus) có đặc điểm gì?",
+   "a": "Lắng đọng cholesterol ester ở rìa giác mạc, không đặc hiệu cho FH khi tuổi tăng, không thoái triển với thuốc hạ lipid và không ảnh hưởng thị lực."
+  },
+  {
+   "q": "Cơ sở di truyền của tăng cholesterol máu gia đình?",
+   "a": "Di truyền trội đồng trội; chủ yếu do đột biến thụ thể LDL (hơn 1000 đột biến); ~2% do apo B-100 khiếm khuyết; còn có PCSK9 và thể lặn ARH."
+  },
+  {
+   "q": "Điều trị FH?",
+   "a": "Statin liều mạnh là nền tảng, bắt đầu sớm; có thể thêm ezetimibe, chất gắn acid mật, LDL apheresis; FH đồng hợp tử đáp ứng kém với statin, cần chuyên khoa."
+  },
+  {
+   "q": "Cơ chế sinh bệnh của típ III?",
+   "a": "Apo E bất thường (thường đồng hợp tử E2) làm tồn dư VLDL/chylomicron remnant, dải broad-β; cần thêm yếu tố thứ hai (béo phì, đái tháo đường, suy giáp...)."
+  },
+  {
+   "q": "Điều trị típ III?",
+   "a": "Điều chỉnh béo phì, đái tháo đường, suy giáp, ăn uống, vận động; statin và fibrate đều hiệu quả, làm thoái triển u vàng lòng bàn tay và u vàng củ."
+  },
+  {
+   "q": "Típ I (thiếu LPL): đặc điểm và biến chứng chính?",
+   "a": "Lặn NST thường, tăng chylomicron đơn độc, triglycerid >20 mM, huyết thanh đục sữa; nguy cơ chính là viêm tụy cấp, amylase có thể không tăng."
+  },
+  {
+   "q": "Điều trị tăng triglycerid máu nặng/típ I?",
+   "a": "Hạn chế nghiêm ngặt mọi chất béo, kiểm soát đái tháo đường, rượu; fibrate ít tác dụng; chất gắn acid mật chống chỉ định; huyết tương tươi cho thiếu apo CII."
+  },
+  {
+   "q": "Con đường vận chuyển LDL và công thức tính LDL-C?",
+   "a": "LDL được thải bởi thụ thể LDL (90% ở gan); LDL-C tính theo Friedewald khi đói và triglycerid <4,5 mmol/L."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Sinh thiết một u vàng cho thấy cấu trúc đặc trưng nào, bất kể týp lâm sàng?",
+   "o": [
+    "Đại thực bào chứa đầy cholesterol và cholesterol ester (tế bào bọt)",
+    "Tế bào khổng lồ Touton chứa hemosiderin lắng đọng",
+    "Tế bào mast thâm nhiễm dày kèm sợi collagen hoại tử",
+    "Lắng đọng amyloid quanh mạch máu nhỏ trung bì"
+   ],
+   "a": 0,
+   "e": "Mọi u vàng đều chứa đại thực bào ăn cholesterol và cholesterol ester (tế bào bọt), dù màu sắc khác nhau.",
+   "kp": 0,
+   "lvl": "nho",
+   "ev": "All xanthomata contain macrophages loaded with cholesterol and"
+  },
+  {
+   "q": "Bệnh nhân có khối cứng, di động ngang ở gân Achilles, da phủ không vàng. Nên nghĩ nhiều nhất tới tình trạng nào?",
+   "o": [
+    "Tăng triglycerid máu nặng do thiếu lipoprotein lipase",
+    "Tăng cholesterol máu gia đình với LDL-C tăng",
+    "Tăng lipoprotein máu típ III với dải broad-β",
+    "Tăng protein máu bất thường thể MGUS"
+   ],
+   "a": 1,
+   "e": "U vàng gân cứng vì có collagen, gặp chủ yếu trong FH và báo hiệu LDL-C tăng.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "The xanthomata contain collagen in addition to foamy macrophages and so feel quite hard. They are most frequently seen in familial hypercholesterolaemia"
+  },
+  {
+   "q": "Phụ nữ có u vàng quanh mi đã cắt bỏ nhưng tái phát, LDL-C cao. Hướng xử trí hợp lý nhất?",
+   "o": [
+    "Cắt bỏ lại bằng phẫu thuật rộng hơn",
+    "Đốt điện kết hợp tiêm corticoid tại chỗ",
+    "Hạ LDL-C bằng statin vì thường kèm thoái triển",
+    "Hạn chế chất béo tuyệt đối và dùng chất gắn acid mật"
+   ],
+   "a": 2,
+   "e": "Các thủ thuật tại chỗ hay tái phát khi LDL cao; hạ LDL-C bằng statin thường làm xanthelasma thoái triển.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "cauterization or by application of silver nitrate but often recur,"
+  },
+  {
+   "q": "Bệnh nhân có vệt cam-vàng dọc các nếp gấp lòng bàn tay. Chẩn đoán nào được xem là đặc hiệu?",
+   "o": [
+    "Tăng cholesterol máu gia đình thể dị hợp tử",
+    "Tăng triglycerid máu típ I",
+    "Ứ mật mạn do xơ gan mật nguyên phát",
+    "Tăng lipoprotein máu típ III"
+   ],
+   "a": 3,
+   "e": "U vàng đường lòng bàn tay là dấu hiệu đặc hiệu của típ III.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "flexor creases of the wrists, are pathognomonic of type III hyperlipoproteinaemia [7]."
+  },
+  {
+   "q": "Nam giới có nhiều sẩn vàng 2–5 mm nền đỏ ở mông, huyết thanh đục sữa. Cần ưu tiên nghĩ tới điều gì?",
+   "o": [
+    "Triglycerid huyết thanh trên 20 mmol/L kèm lipaemia retinalis",
+    "LDL-C tăng đơn độc, cần dùng ezetimibe",
+    "HDL-C thấp đơn độc do bệnh Tangier",
+    "Cholesterol toàn phần tăng với triglycerid bình thường"
+   ],
+   "a": 0,
+   "e": "U vàng phát ban chỉ xuất hiện khi triglycerid rất cao (>20 mmol/L) và hay kèm lipaemia retinalis.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "greater than 20 mmol/L), and are therefore almost always accompanied by lipaemia retinalis, a creamy yellow discoloration of the"
+  },
+  {
+   "q": "Bệnh nhân có u vàng phẳng rộng ở vùng chịu áp lực quần áo, lipid máu bình thường. Cần tầm soát bệnh nào?",
+   "o": [
+    "Suy giáp nguyên phát",
+    "Hội chứng thận hư",
+    "Paraprotein máu (đa u tủy, MGUS)",
+    "Đái tháo đường típ 2"
+   ],
+   "a": 2,
+   "e": "U vàng phẳng thường đi kèm paraprotein máu dù lipid không tăng.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "paraproteinaemias (multiple myeloma or monoclonal gammopathy of uncertain significance (MGUS))"
+  },
+  {
+   "q": "Điều nào đúng về giác mạc cung ở bệnh nhân FH dùng statin?",
+   "o": [
+    "Thoái triển hoàn toàn sau khi LDL-C giảm",
+    "Không thoái triển và không bao giờ làm giảm thị lực",
+    "Gây giảm thị lực tiến triển nếu LDL-C kiểm soát kém",
+    "Tương quan chặt với mức độ nguy cơ tim mạch"
+   ],
+   "a": 1,
+   "e": "Giác mạc cung không thoái triển với thuốc hạ lipid nhưng không gây giảm thị lực.",
+   "kp": 6,
+   "lvl": "hieu",
+   "ev": "Corneal arcus does not regress with lipid-modulating drug treatment, but neither does it ever impair vision."
+  },
+  {
+   "q": "Bệnh nhân FH nhưng không có đột biến thụ thể LDL; đột biến nằm ở vùng gắn thụ thể trên LDL (R3500Q). Chẩn đoán phù hợp?",
+   "o": [
+    "Thiếu hụt PCSK9 làm tăng thụ thể",
+    "Tăng cholesterol máu lặn NST thường (ARH)",
+    "Típ III do apo E2 đồng hợp tử",
+    "Apo B-100 khiếm khuyết gia đình"
+   ],
+   "a": 3,
+   "e": "Khoảng 2% FH do đột biến vùng gắn thụ thể của apo B-100.",
+   "kp": 7,
+   "lvl": "hieu",
+   "ev": "In a small proportion of patients with FH (around 2%) the mutation affects not the LDL receptor but the receptor binding domain in the LDL apo B-100 (familial defective apo B-100)"
+  },
+  {
+   "q": "Thanh niên FH đồng hợp tử có cholesterol rất cao, có u vàng gân từ nhỏ. Chiến lược điều trị nào phù hợp nhất?",
+   "o": [
+    "Giới thiệu chuyên khoa, thường cần LDL apheresis vì đáp ứng statin kém",
+    "Chỉ cần thay đổi lối sống giảm mỡ bão hòa",
+    "Statin liều thấp kèm theo dõi định kỳ",
+    "Fibrate đơn trị vì làm tăng biểu hiện thụ thể"
+   ],
+   "a": 0,
+   "e": "FH đồng hợp tử đáp ứng kém với thuốc làm tăng thụ thể LDL, thường cần LDL apheresis.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "respond well to statins or other drug therapies that work by upregulating LDL receptor expression."
+  },
+  {
+   "q": "Điều nào giải thích đúng rằng chỉ <10% người đồng hợp tử apo E2 phát bệnh típ III?",
+   "o": [
+    "Phần lớn người đồng hợp tử còn mang thêm đột biến thụ thể LDL mới biểu hiện bệnh",
+    "Cần thêm một yếu tố thứ hai về môi trường hoặc di truyền",
+    "Apo E2 gắn thụ thể tốt hơn nên đa số có lipid thấp và không bao giờ phát bệnh",
+    "Bệnh chỉ biểu hiện khi mất hoàn toàn hoạt tính thụ thể LDL"
+   ],
+   "a": 1,
+   "e": "Cần yếu tố thứ hai (béo phì, đái tháo đường, suy giáp, tuổi...) để khởi phát típ III.",
+   "kp": 9,
+   "lvl": "hieu",
+   "ev": "It is clear that a second factor is required for the development of type III hyperlipoproteinaemia, either environmental or genetic."
+  },
+  {
+   "q": "Bệnh nhân típ III có u vàng lòng bàn tay và u vàng củ, đã tầm soát suy giáp và đái tháo đường. Thuốc nào thường hiệu quả?",
+   "o": [
+    "Chất gắn acid mật đơn độc",
+    "Ezetimibe đơn độc",
+    "Axit nicotinic liều cao đơn độc",
+    "Statin và/hoặc fibrate"
+   ],
+   "a": 3,
+   "e": "Statin và fibrate đều cải thiện lipid và làm thoái triển u vàng lòng bàn tay, u vàng củ.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Normally both statins [8] and fibrates [9] work well, both in"
+  },
+  {
+   "q": "Bệnh nhân típ I nhập viện đau bụng dữ dội, amylase huyết thanh bình thường. Lưu ý nào đúng?",
+   "o": [
+    "Loại trừ viêm tụy cấp vì amylase bình thường",
+    "Đau bụng do gan lách to từ tế bào lưới nội mô, không liên quan tụy",
+    "Vẫn có thể viêm tụy cấp do triglycerid gây nhiễu xét nghiệm amylase",
+    "Cần mở bụng thăm dò ngay vì amylase không có giá trị"
+   ],
+   "a": 2,
+   "e": "Triglycerid rất cao có thể làm amylase không tăng; pha loãng mẫu có thể cho thấy amylase tăng.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "the serum amylase, so often used as a sole diagnostic test for acute pancreatitis, may well not be elevated"
+  },
+  {
+   "q": "Bệnh nhân tăng triglycerid nặng do thiếu LPL; thuốc nào chống chỉ định?",
+   "o": [
+    "Chất gắn acid mật",
+    "Dẫn xuất axit nicotinic",
+    "Liệu pháp chống oxy hóa",
+    "Huyết tương tươi đông lạnh trong thiếu apo CII"
+   ],
+   "a": 0,
+   "e": "Chất gắn acid mật có thể làm tăng triglycerid nên chống chỉ định.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Bile acid sequestrants are contraindicated as they may increase the"
+  },
+  {
+   "q": "Để tính LDL-C theo công thức Friedewald cho giá trị tin cậy, điều kiện nào là cần thiết?",
+   "o": [
+    "Mẫu lấy sau bữa ăn nhiều mỡ và triglycerid >4,5 mmol/L",
+    "Mẫu lúc đói và triglycerid dưới 4,5 mmol/L",
+    "Mẫu bất kỳ khi HDL-C tăng cao",
+    "Mẫu sau ly tâm siêu tốc loại bỏ VLDL"
+   ],
+   "a": 1,
+   "e": "Friedewald cần mẫu lúc đói và triglycerid dưới 4,5 mmol/L.",
+   "kp": 13,
+   "lvl": "nho",
+   "ev": "should be taken from a fasting subject and the triglyceride level should be below 4.5 mmol/L."
+  }
+ ],
+ "imgq": []
+}

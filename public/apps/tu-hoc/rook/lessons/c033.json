@@ -1,0 +1,416 @@
+{
+ "ch": 33,
+ "section": 3,
+ "title_vi": "Bệnh ký sinh trùng",
+ "title_en": "Parasitic Diseases",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-28",
+ "objectives": [
+  "Nhận biết các giun chỉ (onchocerca, bạch huyết, Loa loa) và biểu hiện da đặc trưng",
+  "Phân biệt larva currens (Strongyloides) với ấu trùng di chuyển ở da và nhận biết tăng nhiễm",
+  "Nắm biểu hiện da và điều trị của sán máng, viêm da do ấu trùng đuôi, ấu trùng sán lợn, u nang sán, Gnathostoma",
+  "Nhận biết bệnh amip da và bệnh do Trypanosoma (châu Phi, châu Mỹ)",
+  "Phân loại, chẩn đoán và điều trị các thể leishmania ở da"
+ ],
+ "read": [
+  {
+   "t": "Bệnh giun chỉ Onchocerca (Onchocerciasis)"
+  },
+  {
+   "t": "Giun chỉ Mansonella và giun chỉ bạch huyết (Lymphatic filariasis)"
+  },
+  {
+   "t": "Loa loa và Dracunculus"
+  },
+  {
+   "t": "Giun móc và giun lươn (Strongyloidiasis)"
+  },
+  {
+   "t": "Ấu trùng di chuyển ở da và Gnathostoma"
+  },
+  {
+   "t": "Sán lá: sán máng, viêm da do ấu trùng đuôi"
+  },
+  {
+   "t": "Sán dây: u nang sán, ấu trùng sán lợn"
+  },
+  {
+   "t": "Amip da và Trypanosoma"
+  },
+  {
+   "t": "Bệnh leishmania ở da và nội tạng (Leishmaniasis)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Onchocerciasis: tác nhân, vectơ và các thể tổn thương da chính?",
+   "a": "O. volvulus, truyền bởi ruồi đen Simulium (mù sông; chỉ sau mắt hột gây mù). Da: APOD (sẩn ngứa mày đay 1–3 mm), CPOD (sẩn đỉnh phẳng tăng sắc tố), LOD ('Sowda': lichen hóa tăng sắc tố ở một chi, thường cẳng chân, hạch to rõ, tải microfilariae thấp), teo da ('da thằn lằn', 'bẹn treo'), giảm sắc tố 'da báo' ở trước xương chày (chỉ số tỷ lệ hiện mắc). Nốt chứa giun ở rãnh liên mông/xương nhô."
+  },
+  {
+   "q": "Onchocerciasis: chẩn đoán, biến chứng và điều trị?",
+   "a": "Biến chứng chính: suy giảm thị lực/mù lòa. Chẩn đoán: sinh thiết da bấm tìm microfilariae sống (mông, cẳng chân), loại trừ ghẻ; có tăng bạch cầu ái toan. Điều trị: ivermectin 100–200 μg/kg lặp lại mỗi 6–12 tháng (trụ cột chương trình cộng đồng); doxycycline 100 mg/ngày × 6 tuần (nhắm Wolbachia) rồi ivermectin; moxidectin mới; suramin và cắt nốt hiếm dùng."
+  },
+  {
+   "q": "Giun chỉ bạch huyết: tác nhân, biểu hiện, chẩn đoán và điều trị theo vùng đồng lưu hành?",
+   "a": "W. bancrofti (~90%), B. malayi, B. timori, qua muỗi; giun trưởng thành gây tắc bạch huyết: ADLA, AFL, viêm mô tế bào tái phát, tràn dịch màng tinh hoàn, phù voi. Máu lấy nửa đêm–02:00 (microfilariae về đêm); xét nghiệm kháng nguyên thẻ sắc ký. Albendazole + DEC; ở vùng đồng lưu hành onchocerca, DEC chống chỉ định → albendazole + ivermectin. Chăm sóc chân/ngõ vào vi khuẩn."
+  },
+  {
+   "q": "Loa loa: vectơ, biểu hiện, thời điểm lấy máu và lưu ý khi dùng ivermectin?",
+   "a": "Ruồi Chrysops cắn ban ngày (Tây–Trung Phi). Giun trưởng thành di chuyển: sưng Calabar thoáng qua ở tay/cánh tay (đặc biệt ở người ngoại quốc), giun băng qua kết mạc. Microfilariae cao nhất ban ngày → lấy máu 12:00–14:00. Ivermectin có thể gây biến cố nặng (suy giảm ý thức, viêm não) khi tải microfilariae cao/đồng nhiễm → sàng lọc (LoaScope). DEC là bước 1; albendazole bước 2."
+  },
+  {
+   "q": "Strongyloidiasis: cơ chế tự nhiễm, biểu hiện da, hội chứng tăng nhiễm và điều trị?",
+   "a": "Tự nhiễm → nhiễm suốt đời. Larva currens: vệt sẩn phù–ban đỏ di chuyển 2–10 cm/giờ (5–15 cm/giờ), quanh hậu môn/mông, biến mất sau vài giờ. Tăng nhiễm/lan tỏa ở người suy giảm miễn dịch (corticosteroid, u lympho, HTLV-1, HIV): liệt ruột, viêm phổi, nhiễm khuẩn huyết Gram âm, sốc, ban xuất huyết. Phân độ nhạy <50%. Điều trị: ivermectin 200 μg/kg × 2 ngày; albendazole bước 2."
+  },
+  {
+   "q": "Hội chứng ấu trùng di chuyển ở da (ban bò trườn): tác nhân, đặc điểm, chẩn đoán phân biệt và điều trị?",
+   "a": "Giun móc chó/mèo (A. brasiliense, A. caninum), ấu trùng xâm nhập qua da (cát bãi biển) nhưng không qua được màng đáy → tự giới hạn. Đường sợi ngoằn ngoèo, rất ngứa, ở bàn chân/mông, tiến vài mm–cm/ngày (~1 cm/giờ), ấu trùng ở phía trước đường rãnh. Phân biệt larva currens (nhanh hơn nhiều). Sinh thiết ít giá trị. Ivermectin 200 μg/kg × 1–2 ngày; albendazole 400 mg × 3 ngày."
+  },
+  {
+   "q": "Gnathostomiasis: nguồn lây, biểu hiện da, chẩn đoán và điều trị?",
+   "a": "Ăn cá/ếch/rắn sống hoặc nuốt Cyclops (Đông Nam Á, nhất là Thái Lan). Viêm mô mỡ dưới da di chuyển dạng nốt từng đợt, vài cm, chắc, ấm, đỏ, đau, ~4 tuần rồi biến mất và tái xuất hiện gần đó; có thể gây ban bò trườn; ngoài da có thể tổn thương mắt/não. Tăng bạch cầu ái toan; chẩn đoán xác định bằng gắp giun. Điều trị: phẫu thuật nếu khả thi; albendazole 21 ngày hoặc ivermectin."
+  },
+  {
+   "q": "Sán máng: biểu hiện da, chẩn đoán và điều trị?",
+   "a": "Biểu hiện: viêm da do ấu trùng đuôi, mày đay/sốt Katayama (4–8 tuần sau, nặng ở S. japonicum), u hạt dạng condyloma ở tầng sinh môn/sinh dục, và sán máng da lạc chỗ (sẩn chắc 2–3 mm kết thành mảng, thường ở thân mình, quanh rốn). Chẩn đoán: trứng trong phân/nước tiểu, sinh thiết (u hạt tế bào dạng biểu mô chứa trứng). Biến chứng: xơ gan, ung thư bàng quang (S. haematobium). Điều trị: praziquantel 40 mg/kg (60 mg/kg với S. japonicum/mekongi)."
+  },
+  {
+   "q": "Viêm da do ấu trùng đuôi (swimmer's itch): cơ chế, lâm sàng và xử trí?",
+   "a": "Ấu trùng đuôi của sán máng không ký sinh người (chim/thú) xâm nhập da khi tiếp xúc nước, phản ứng dị ứng/mẫn cảm. Ngứa ran ~1 giờ, sau 10–15 giờ nhiều sẩn ngứa có quầng đỏ, chỉ ở phần cơ thể ngâm nước, hết sau ~1 tuần, không di chứng. Chẩn đoán chủ yếu bằng bệnh sử. Điều trị triệu chứng: kháng histamin, hydrocortisone bôi."
+  },
+  {
+   "q": "Bệnh ấu trùng sán lợn (cysticercosis) ở da: đặc điểm, chẩn đoán và xử trí?",
+   "a": "Ấu trùng T. solium (ăn trứng, thịt lợn chưa chín là nguồn sán trưởng thành). Nốt dưới da 1–2 cm, chắc cao su, tròn, không đau, nhiều năm, từ một đến hàng trăm; X-quang cho vôi hóa hình điếu xì gà ở cơ. Mô bệnh học nang cắt bỏ là chẩn đoán xác định. Nốt dưới da quan trọng vì có thể báo hiệu bệnh não. Não: albendazole/praziquantel kèm corticosteroid (± thuốc chống động kinh)."
+  },
+  {
+   "q": "Bệnh u nang sán (echinococcosis/hydatid): lây truyền, biểu hiện và lưu ý chẩn đoán–điều trị?",
+   "a": "E. granulosus (chó, cừu) lây qua trứng từ phân chó; nang chủ yếu ở gan/phổi; nang dưới da/cơ là khối chắc, không đau, to bằng quả cam, lùng nhùng, da bình thường. E. multilocularis nảy chồi ra ngoài như ung thư. Rò rỉ/vỡ nang gây mày đay, tăng bạch cầu ái toan, phản vệ. Siêu âm/CT (dấu hiệu hoa súng); huyết thanh ELISA. Cắt nang không được làm tràn dịch nang; theo dõi 3–5 năm."
+  },
+  {
+   "q": "Bệnh amip ở da (E. histolytica): cơ chế, lâm sàng, chẩn đoán và điều trị?",
+   "a": "Lan từ ruột/áp xe sang da quanh hậu môn, lỗ mở thông đại tràng, âm hộ, quy đầu. Loét hoại tử lan nhanh, bờ gồ cao bóc tách ngầm, viền đỏ, rất đau, hạch vùng; không cần tiền sử lỵ; có thể tử vong. DDx: carcinôm, lao sùi. Soi tươi từ bờ ổ loét thấy thể hoạt động chứa hồng cầu là chẩn đoán xác định. Điều trị: metronidazole rồi thuốc tác dụng trong lòng ruột (paromomycin/diloxanide)."
+  },
+  {
+   "q": "Bệnh do Trypanosoma: hai thể châu Phi và châu Mỹ khác nhau thế nào?",
+   "a": "Châu Phi (ruồi tsetse): T. gambiense (Tây Phi, chậm) và T. rhodesiense (Đông Phi, độc lực cao). Săng tiêm truyền (70–90% rhodesiense), hạch cổ sau (dấu hiệu Winterbottom), ban vòng/xuất huyết; sau đó viêm màng não–não; chọc dò thắt lưng bắt buộc. Suramin/pentamidine trước CNS, melarsoprol sau. Châu Mỹ (T. cruzi, bọ xít hút máu): dấu hiệu Romaña (80% cấp), mạn: viêm cơ tim, đại tràng/thực quản phình to; nifurtimox hoặc benznidazole."
+  },
+  {
+   "q": "Leishmania ở da Cựu Thế giới: L. major so với L. tropica; chẩn đoán và điều trị?",
+   "a": "L. major: thể ướt, nông thôn, zoonotic, ủ <2 tháng, nốt đỏ giống nhọt → vảy tiết → loét bờ gồ cao 3–6 cm, nốt vệ tinh bạch huyết, lành 2–6 tháng. L. tropica: thể khô, thành thị, anthroponotic, ủ >2 tháng, lành 8–12 tháng. Phần lớn tự lành. Chẩn đoán: phết bờ ổ loét nhuộm Giemsa thấy amastigote, nuôi cấy NNN, PCR; Montenegro không dùng chẩn đoán bệnh hiện tại. Điều trị: tại chỗ, antimon hóa trị 5 20 mg/kg/ngày cho ca phức tạp."
+  },
+  {
+   "q": "Leishmania: các thể đặc biệt (tái phát, lan tỏa, da–niêm mạc, PKDL)?",
+   "a": "Tái phát (dạng lupus): sẩn nâu đỏ ở bờ/trong sẹo cũ, giống lupus vulgaris, nốt thạch táo, xét nghiệm KST thường âm tính. Lan tỏa (L. aethiopica, L. mexicana amazonensis): nốt không loét, rất nhiều amastigote trong đại thực bào, leishmanin âm, tái phát. Da–niêm mạc (phức hợp L. brasiliensis): di căn máu đến mũi/miệng/thanh quản (espundia) → cần điều trị toàn thân. PKDL: phát ban sau kala-azar (Ấn Độ: dát giảm sắc tố giống phong u)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Thanh niên 18 tuổi sống ở nông thôn Sudan, ngứa nhiều; phát ban sẩn, nốt tăng sắc tố hợp lưu và lichen hóa giới hạn ở cẳng chân phải, kèm phì đại rõ rệt hạch bẹn vùng. Sinh thiết da cho thấy tải lượng microfilariae thấp. Thể tổn thương da nào phù hợp nhất?",
+   "o": [
+    "Viêm da dạng sẩn cấp tính (APOD) với sẩn mày đay 1–3 mm",
+    "Teo da kiểu 'da thằn lằn' do mất sợi chun trung bì",
+    "Viêm da dạng lichen hóa (LOD, 'Sowda') tăng sắc tố",
+    "Giảm sắc tố kiểu 'da báo' ở vùng trước xương chày"
+   ],
+   "a": 2,
+   "e": "LOD: phát ban lichen hóa tăng sắc tố giới hạn ở một chi, hạch to ở Đông Phi, tải microfilariae thấp. APOD là sẩn mày đay sớm ở người trẻ; da thằn lằn là teo da muộn; da báo là mất sắc tố muộn, không lichen hóa.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Tổn thương có đặc điểm tăng sắc tố đặc trưng, và được biết đến ở các vùng nói tiếng Ả Rập với tên gọi là 'Sowda'."
+  },
+  {
+   "q": "Người đàn ông 38 tuổi làm việc nhiều năm ở vùng lưu hành onchocerciasis ở châu Phi, ngứa mạn tính, sờ thấy nốt chắc ở rãnh liên mông; sinh thiết da bấm thấy microfilariae sống. Thuốc uống nào là trụ cột điều trị, lặp lại mỗi 6–12 tháng cho đến khi hết triệu chứng?",
+   "o": [
+    "Ivermectin liều đơn 100–200 μg/kg",
+    "Albendazole 400 mg liều đơn",
+    "Praziquantel 40 mg/kg chia hai lần",
+    "Metronidazole 750 mg ba lần mỗi ngày"
+   ],
+   "a": 0,
+   "e": "Ivermectin diệt microfilariae và là trụ cột các chương trình cộng đồng. Albendazole, praziquantel (sán máng) và metronidazole (amip) không phải thuốc điều trị onchocerciasis.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Ivermectin đã trở thành trụ cột của các chương trình dựa trên cộng đồng nhằm kiểm soát và loại trừ bệnh giun chỉ onchocerca với hiệu quả ấn tượng"
+  },
+  {
+   "q": "Nam 35 tuổi sống ở vùng đồng lưu hành giun chỉ bạch huyết và onchocerca, sưng bìu kèm tràn dịch màng tinh hoàn, microfilariae máu lấy lúc nửa đêm dương tính. Phác đồ nào phù hợp nhất?",
+   "o": [
+    "Albendazole + diethylcarbamazine (DEC)",
+    "Albendazole + ivermectin",
+    "DEC liều cao hàng tháng đơn độc",
+    "Ivermectin + praziquantel"
+   ],
+   "a": 1,
+   "e": "Ở vùng đồng lưu hành onchocerca, DEC chống chỉ định do nguy cơ phản ứng viêm nặng nên dùng albendazole + ivermectin. Hai phác đồ có DEC sai vì lý do đó; praziquantel không có vai trò trong giun chỉ.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "phác đồ albendazole/ivermectin được ưu tiên hơn cho việc điều trị bệnh giun chỉ bạch huyết ở những vùng đồng lưu hành bệnh giun chỉ onchocerca vì DEC chống chỉ định ở những bệnh nhân mắc bệnh giun chỉ onchocerca."
+  },
+  {
+   "q": "Kỹ sư người Pháp làm việc 2 năm ở rừng Cameroon, sưng đau thoáng qua, di chuyển ở mu bàn tay trái kéo dài vài ngày, tái diễn; một lần thấy giun trắng băng qua kết mạc. Nên lấy máu tìm microfilariae vào khoảng thời gian nào?",
+   "o": [
+    "Từ nửa đêm đến 02:00",
+    "Từ 18:00 đến 20:00",
+    "Từ 06:00 đến 08:00",
+    "Từ 12:00 đến 14:00"
+   ],
+   "a": 3,
+   "e": "Loa loa có microfilariae lưu hành nhiều nhất ban ngày nên lấy máu 12:00–14:00. Nửa đêm–02:00 là thời điểm cho W. bancrofti; các khung giờ còn lại không được sách nêu.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Microfilariae của bệnh giun chỉ loa loa lưu hành ở nồng độ cao nhất vào ban ngày, do đó máu nên được lấy trong khoảng thời gian từ 12:00 đến 14:00."
+  },
+  {
+   "q": "Nam 62 tuổi sống nhiều năm ở Đông Nam Á, đang dùng corticosteroid liều cao do bệnh tự miễn. Xuất hiện tiêu chảy nặng, liệt ruột, ho khó thở, ban xuất huyết lan rộng rồi sốc do nhiễm khuẩn huyết Gram âm. Chẩn đoán nghĩ tới nhiều nhất?",
+   "o": [
+    "Hội chứng tăng nhiễm do Strongyloides stercoralis",
+    "Bệnh giun xoắn ở giai đoạn xâm nhập",
+    "Bệnh giun móc kèm hội chứng Löffler",
+    "Bệnh sán máng cấp (sốt Katayama)"
+   ],
+   "a": 0,
+   "e": "Tự nhiễm kéo dài và suy giảm miễn dịch do corticosteroid gây tăng nhiễm Strongyloides (liệt ruột, nhiễm khuẩn huyết Gram âm). Giun xoắn, giun móc và Katayama không gây hình ảnh này.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Hội chứng nghiêm trọng này có thể xảy ra ở những bệnh nhân bị suy giảm miễn dịch do thuốc corticosteroid, u lympho, bệnh bạch cầu"
+  },
+  {
+   "q": "Cô gái 24 tuổi đi nghỉ ở bãi biển nhiệt đới, đi chân trần trên cát. Hai tuần sau có đường sợi ngoằn ngoèo, hơi gồ, màu hồng, rất ngứa ở bàn chân, dài thêm vài mm đến vài cm mỗi ngày. Điều trị được ưu tiên là gì?",
+   "o": [
+    "Praziquantel 40 mg/kg chia hai lần",
+    "Diethylcarbamazine 6 mg/kg/ngày trong 12 ngày",
+    "Ivermectin uống 0.15–0.2 mg/kg trong 1–2 ngày",
+    "Metronidazole 750 mg ba lần mỗi ngày"
+   ],
+   "a": 2,
+   "e": "Đây là ấu trùng di chuyển ở da; ivermectin là điều trị ưu tiên. Praziquantel (sán), DEC (giun chỉ) và metronidazole (amip) không dùng cho bệnh này.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Ivermectin là phương pháp điều trị được ưu tiên, và được dùng với liều 0.15–0.2 mg/kg mỗi ngày PO × 1 hoặc 2 ngày."
+  },
+  {
+   "q": "Nam 34 tuổi du lịch Thái Lan, ăn cá nước ngọt sống. Sau đó có các nốt dưới da chắc, ấm, đỏ, đau, đường kính vài cm ở nửa trên cơ thể, tồn tại gần 4 tuần rồi biến mất và tái xuất hiện ở vùng lân cận; bạch cầu ái toan tăng. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Ấu trùng di chuyển ở da do giun móc chó",
+    "Bệnh do Gnathostoma",
+    "Bệnh do Dirofilaria dưới da",
+    "Bệnh ấu trùng sán lợn ở da"
+   ],
+   "a": 1,
+   "e": "Viêm mô mỡ dưới da di chuyển dạng nốt từng đợt sau ăn cá sống ở Đông Nam Á là gnathostomiasis. Giun móc chó gây đường ngoằn ngoèo; Dirofilaria và ấu trùng sán lợn tạo nốt đơn độc, không di chuyển từng đợt.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Bệnh do Gnathostoma ở da biểu hiện dưới dạng viêm mô mỡ dưới da di chuyển dạng nốt từng đợt, đường kính vài centimet"
+  },
+  {
+   "q": "Nữ 30 tuổi sống ở thung lũng sông Nile, xuất hiện sẩn chắc màu da, hình bầu dục 2–3 mm, kết tụ thành mảng gồ nhẹ viền không đều quanh rốn. Sinh thiết cho thấy u hạt tế bào dạng biểu mô chứa các trứng thoái hóa. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Bệnh leishmania ở da thể lan tỏa",
+    "Bệnh amip ở da",
+    "Bệnh ấu trùng sán lợn ở da",
+    "Bệnh sán máng da lạc chỗ"
+   ],
+   "a": 3,
+   "e": "Sẩn kết thành mảng ở thân mình/quanh rốn với u hạt chứa trứng là sán máng da lạc chỗ, chẩn đoán bằng sinh thiết. Leishmania lan tỏa là nốt chứa amastigote; amip là loét hoại tử; ấu trùng sán lợn là nang dưới da.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Bệnh sán máng da lạc chỗ được chẩn đoán bằng sinh thiết. Mô bệnh học cho thấy các u hạt tế bào dạng biểu mô chứa các trứng thoái hóa"
+  },
+  {
+   "q": "Nam 25 tuổi bơi ở hồ nước ngọt Bắc Mỹ, ngứa ran khoảng 1 giờ, 12 giờ sau nhiều sẩn ngứa có quầng đỏ chỉ ở các vùng cơ thể ngâm nước, không sốt. Xử trí phù hợp nhất?",
+   "o": [
+    "Điều trị triệu chứng: kháng histamin hoặc hydrocortisone bôi",
+    "Praziquantel 40 mg/kg chia hai lần trong 1 ngày",
+    "Ivermectin 200 μg/kg trong hai ngày liên tiếp",
+    "Albendazole 400 mg hai lần mỗi ngày trong 21 ngày"
+   ],
+   "a": 0,
+   "e": "Viêm da do ấu trùng đuôi sán máng không ký sinh người, tự giới hạn nên chỉ điều trị triệu chứng. Praziquantel, ivermectin và albendazole không cần vì ký sinh trùng không phát triển ở người.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Điều trị hoàn toàn là điều trị triệu chứng."
+  },
+  {
+   "q": "Nam 30 tuổi người Bắc Ấn Độ có nhiều nốt dưới da 1–2 cm, chắc như cao su, tròn, không đau, tồn tại nhiều năm; X-quang đùi thấy tổn thương vôi hóa hình điếu xì gà. Việc quan trọng nhất cần làm tiếp theo?",
+   "o": [
+    "Theo dõi đơn thuần vì chỉ là tổn thương da lành tính",
+    "Phết rạch da nhuộm Giemsa tìm thể không roi",
+    "Đánh giá tổn thương não bằng chẩn đoán hình ảnh",
+    "Điều trị metronidazole đường uống"
+   ],
+   "a": 2,
+   "e": "Nốt dưới da của cysticercosis có thể báo hiệu bệnh ấu trùng sán lợn ở não nên phải đánh giá thần kinh. Theo dõi đơn thuần bỏ sót nguy cơ; phết rạch da (leishmania) và metronidazole (amip) không liên quan.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Các ấu trùng nang dưới da chỉ quan trọng ở chỗ chúng có thể chỉ ra một tình trạng nhiễm trùng não nghiêm trọng hơn, điều không nên bỏ qua."
+  },
+  {
+   "q": "Phụ nữ 28 tuổi nuôi cừu ở Turkana, Kenya, tiếp xúc nhiều với chó; có khối dưới da ở đùi to bằng quả cam, chắc, không đau, lùng nhùng, da trên bình thường; siêu âm gan thấy nang. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Bệnh ấu trùng sán lợn",
+    "Bệnh u nang sán (hydatid)",
+    "Bệnh sparganosis",
+    "Bệnh do Dirofilaria dưới da"
+   ],
+   "a": 1,
+   "e": "Khối chắc, không đau, to bằng quả cam, da bình thường kèm nang gan và tiếp xúc chó–cừu là hydatid. Ấu trùng sán lợn là nốt 1–2 cm; sparganosis là khối nhỏ ở thành bụng; Dirofilaria là nốt đau di chuyển.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Nang sán nước (Hình 33.31) có thể sờ thấy trong cơ hoặc mô dưới da dưới dạng các khối sưng chắc, không đau, thường có kích thước bằng quả cam."
+  },
+  {
+   "q": "Nam 45 tuổi mở thông đại tràng vì bệnh amip ruột, xuất hiện vết loét lan nhanh quanh lỗ mở thông, rất đau, bờ gồ cao bóc tách ngầm, viền đỏ 2 cm, dịch lẫn máu mủ. Xét nghiệm nào cho chẩn đoán xác định nhanh nhất?",
+   "o": [
+    "Phết rạch da nhuộm Giemsa tìm thể amastigote",
+    "Thử nghiệm leishmanin (Montenegro)",
+    "Nhuộm Gram dịch tiết tìm cầu khuẩn",
+    "Soi tươi bệnh phẩm bờ ổ loét tìm thể hoạt động chứa hồng cầu"
+   ],
+   "a": 3,
+   "e": "Amip da được xác định bằng soi tươi bờ ổ loét thấy thể hoạt động di động chứa hồng cầu. Phết Giemsa và Montenegro dành cho leishmania; nhuộm Gram không chứng minh amip.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Bệnh phẩm nên được lấy từ bờ vết loét, tránh mô hoại tử và soi ngay dưới kính hiển vi. Việc chứng minh các thể hoạt động di động có chứa hồng cầu có giá trị chẩn đoán xác định."
+  },
+  {
+   "q": "Du khách 40 tuổi đi săn ở Đông Phi, phía đông Hồ Victoria, bị ruồi tsetse đốt. Sáu ngày sau xuất hiện săng đỏ, nóng, đau, đường kính 3 cm ở cẳng tay, rồi sốt cao diễn tiến nhanh và hạch cổ sau to. Tác nhân phù hợp nhất?",
+   "o": [
+    "Trypanosoma rhodesiense",
+    "Trypanosoma gambiense",
+    "Trypanosoma cruzi",
+    "Leishmania aethiopica"
+   ],
+   "a": 0,
+   "e": "T. rhodesiense ở Đông Phi, độc lực mạnh, săng thường gặp. T. gambiense ở Tây Phi, diễn tiến chậm; T. cruzi truyền qua bọ xít ở châu Mỹ; L. aethiopica do muỗi cát.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Trypanosoma gambiense là tác nhân gây bệnh ở Tây Phi, và loài độc lực mạnh hơn T. rhodesiense ở Đông Phi"
+  },
+  {
+   "q": "Bé trai 7 tuổi sống ở vùng bán sa mạc nông thôn Trung Đông, có nốt đỏ giống nhọt ở mặt sau thời gian ủ bệnh khoảng 6 tuần; sau 2 tuần hình thành vảy tiết trung tâm, loét bờ đỏ gồ cao, vài nốt vệ tinh 2–4 mm dọc mạch bạch huyết. Loài nào phù hợp nhất?",
+   "o": [
+    "Leishmania tropica (thể khô, thành thị)",
+    "Leishmania aethiopica",
+    "Leishmania major (thể ướt, nông thôn)",
+    "Leishmania infantum"
+   ],
+   "a": 2,
+   "e": "L. major: zoonotic, ủ dưới 2 tháng, loét bờ gồ cao và nốt vệ tinh bạch huyết. L. tropica ủ lâu hơn, ít nốt thứ phát; L. aethiopica tạo nốt ít loét ở mặt; L. infantum thường nhẹ và chậm.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Sau thời gian ủ bệnh ngắn dưới 2 tháng, một nốt đỏ giống nhọt xuất hiện tại vị trí tiêm truyền"
+  },
+  {
+   "q": "Nữ 35 tuổi ở Iran, vài năm sau khi lành vết loét leishmania, xuất hiện các sẩn nâu đỏ mọc thành đợt ở bờ sẹo cũ, kết thành mảng giống lupus vulgaris với nốt thạch táo; xét nghiệm tìm ký sinh trùng và PCR âm tính. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Bệnh leishmania da - niêm mạc (espundia)",
+    "Bệnh leishmania tái phát (dạng lupus)",
+    "Bệnh leishmania ở da thể lan tỏa",
+    "Bệnh leishmania ở da sau sốt đen (PKDL)"
+   ],
+   "a": 1,
+   "e": "Sẩn ở bờ/trong sẹo cũ giống lupus vulgaris, KST âm tính là leishmaniasis recidivans. Espundia là di căn niêm mạc; thể lan tỏa là nốt không loét đầy ký sinh trùng; PKDL xuất hiện sau kala-azar.",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "Người ta ước tính rằng khoảng 4% các ca nhiễm L. tropica từ Iran và Afghanistan sẽ phát triển thể bệnh mạn tính này."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c033_07",
+   "img": "c033_07",
+   "kind": "lamsang",
+   "q": "Hình cho thấy mất sắc tố ở cẳng chân của một bệnh nhân ở vùng lưu hành dịch tại châu Phi (có gậy cho người mù). Tên gọi và ý nghĩa dịch tễ của thay đổi này là gì?",
+   "o": [
+    "'Da thằn lằn'; dấu hiệu của teo da khô bóng",
+    "'Sowda'; thể lichen hóa tăng sắc tố ở một chi",
+    "'Bẹn treo'; nếp da chứa hạch ở vùng bẹn",
+    "'Da báo'; chỉ số tỷ lệ hiện mắc onchocerca trong cộng đồng"
+   ],
+   "a": 3,
+   "e": "'Da báo' là mất sắc tố giai đoạn muộn, dùng làm chỉ số tỷ lệ hiện mắc. Da thằn lằn là teo da; Sowda là LOD tăng sắc tố; bẹn treo là nếp da vùng bẹn.",
+   "cap": "Hình 33.7: Mất sắc tố trên vùng cẳng chân trong bệnh onchocerciasis muộn (da báo). Tình trạng này phổ biến ở các vùng lưu hành dịch tại châu Phi. Lưu ý cây gậy cho người mù.",
+   "ev": "sự hiện diện của da báo trong cộng đồng được sử dụng như một chỉ số về tỷ lệ hiện mắc bệnh giun chỉ onchocerca trong dân số"
+  },
+  {
+   "id": "c033_19",
+   "img": "c033_19",
+   "kind": "lamsang",
+   "q": "Hình cho thấy phát ban dạng vệt, ban đỏ và sẩn phù (weal and flare) biến mất sau vài giờ. Tác nhân phù hợp nhất?",
+   "o": [
+    "Strongyloides stercoralis",
+    "Ancylostoma caninum",
+    "Gnathostoma spinigerum",
+    "Loa loa"
+   ],
+   "a": 0,
+   "e": "Ban đỏ–sẩn phù di chuyển nhanh biến mất sau vài giờ là larva currens của S. stercoralis. A. caninum gây ban bò trườn chậm hơn; Gnathostoma gây nốt từng đợt; Loa loa gây sưng Calabar.",
+   "cap": "Hình 33.19: Phát ban ấu trùng di chuyển nhanh (larva currens) của Strongyloides stercoralis. Ban đỏ và sẩn phù (weal and flare) sẽ biến mất sau vài giờ.",
+   "ev": "Ban đỏ và sẩn phù (weal and flare) sẽ biến mất sau vài giờ."
+  },
+  {
+   "id": "c033_20",
+   "img": "c033_20",
+   "kind": "lamsang",
+   "q": "Hình cho thấy vài đường rãnh ngoằn ngoèo thâm nhiễm viêm; ở một số đường có bọng nước. Bọng nước đó đánh dấu vị trí nào của đường rãnh?",
+   "o": [
+    "Phần đuôi, nơi ấu trùng đã đi qua",
+    "Phần giữa của đường rãnh",
+    "Phần đầu của đường rãnh",
+    "Điểm xâm nhập ban đầu của ấu trùng"
+   ],
+   "a": 2,
+   "e": "Theo chú thích, bọng nước đánh dấu phần đầu đường rãnh. Các lựa chọn khác sai vị trí.",
+   "cap": "Hình 33.20: Hội chứng ấu trùng di chuyển ở da (ban bò trườn). Có một vài đường rãnh giun viêm nhiễm thâm nhiễm ngoằn ngoèo, ở một số đường có thể nhìn thấy một bọng nước đánh dấu phần đầu của đường rãnh.",
+   "ev": "ở một số đường có thể nhìn thấy một bọng nước đánh dấu phần đầu của đường rãnh."
+  },
+  {
+   "id": "c033_27",
+   "img": "c033_27",
+   "kind": "giaiphaubenh",
+   "q": "Sinh thiết âm hộ nhuộm H&E, độ phóng đại trung bình, cho thấy sáu quả trứng ký sinh trùng cùng thâm nhiễm lympho - tương bào xung quanh. Bệnh nào phù hợp nhất?",
+   "o": [
+    "Bệnh leishmania ở da",
+    "Bệnh sán máng",
+    "Bệnh amip ở da",
+    "Bệnh do Dirofilaria"
+   ],
+   "a": 1,
+   "e": "Trứng với thâm nhiễm lympho - tương bào ở âm hộ là bệnh sán máng. Leishmania là amastigote trong đại thực bào; amip là thể hoạt động ở thượng bì; Dirofilaria là giun trong áp xe.",
+   "cap": "Hình 33.27: Bệnh sán máng ở âm hộ (độ phóng đại trung bình, nhuộm H&E) cho thấy sáu trứng sán máng cùng với thâm nhiễm lympho - tương bào xung quanh. Được sự cho phép của Giáo sư S.B. Lucas.",
+   "ev": "Bệnh sán máng ở âm hộ (độ phóng đại trung bình, nhuộm H&E) cho thấy sáu trứng sán máng cùng với thâm nhiễm lympho - tương bào xung quanh."
+  },
+  {
+   "id": "c033_42",
+   "img": "c033_42",
+   "kind": "lamsang",
+   "q": "Hình cho thấy phù nề một bên mi mắt và hốc mắt ở bệnh nhân vùng có bọ xít hút máu. Dấu hiệu này phản ánh điều gì?",
+   "o": [
+    "Hạch cổ sau to của giai đoạn huyết - bạch huyết",
+    "Sưng Calabar thoáng qua do giun di chuyển",
+    "Phù do tắc nghẽn bạch huyết của giun chỉ bạch huyết",
+    "Đường vào qua kết mạc của T. cruzi (dấu hiệu Romaña)"
+   ],
+   "a": 3,
+   "e": "Phù một bên mi mắt là đường vào kết mạc trong Chagas cấp (dấu hiệu Romaña). Hạch cổ sau (Winterbottom) thuộc bệnh ngủ châu Phi; Calabar và phù bạch huyết không gây hình ảnh này.",
+   "cap": "Hình 33.42: Bệnh Chagas. Phù nề một bên mi mắt và hốc mắt (dấu hiệu Chagas–Mazza–Romaña).",
+   "ev": "đặc trưng bởi phù nề một bên mí mắt và viêm tuyến lệ"
+  },
+  {
+   "id": "c033_45",
+   "img": "c033_45",
+   "kind": "giaiphaubenh",
+   "q": "Sinh thiết tổn thương da sớm nhuộm H&E, độ phóng đại lớn, cho thấy nhiều thể không roi (amastigote). Chúng nằm trong loại tế bào nào?",
+   "o": [
+    "Tế bào sừng",
+    "Bạch cầu ái toan",
+    "Tế bào Merkel",
+    "Đại thực bào"
+   ],
+   "a": 3,
+   "e": "Amastigote của Leishmania nằm trong đại thực bào, kèm vài tương bào. Các tế bào còn lại không phải nơi ký sinh.",
+   "cap": "Hình 33.45: Bệnh leishmania ở da (độ phóng đại lớn, nhuộm H&E); sinh thiết tổn thương sớm, cho thấy nhiều thể không roi (amastigote) trong các đại thực bào, và một vài tương bào. Cung cấp bởi Giáo sư S.B. Lucas.",
+   "ev": "sinh thiết tổn thương sớm, cho thấy nhiều thể không roi (amastigote) trong các đại thực bào, và một vài tương bào."
+  }
+ ]
+}

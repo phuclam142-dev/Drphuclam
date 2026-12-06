@@ -10,7 +10,59 @@ const router = express.Router();
 
 const DERM_STUDY_BOOKS = [
   {
+    slug: 'bolognia',
+    group: 'core',
+    title: 'Tự học Bolognia Dermatology (Ấn bản 3)',
+    shortTitle: 'Học Bolognia',
+    subtitle: 'Bolognia Dermatology, 3rd ed. — 22 phần · 160 chương',
+    badge: 'Đại giáo trình · Bolognia 3e',
+    accent: '#3d3a9e',
+    stats: '22 phần · 160 chương · 2.107 điểm cốt yếu · 1.858 MCQ · 551 câu nhìn hình',
+    appUrl: '/apps/tu-hoc/bolognia/index.html',
+    description: 'Ứng dụng tự học toàn bộ 22 phần (160 chương) đại giáo trình Bolognia Dermatology: điểm cốt yếu lặp lại ngắt quãng, trắc nghiệm MCQ, câu hỏi nhìn hình lâm sàng – mô bệnh học – dermoscopy và sổ tay chẩn đoán phân biệt.',
+    highlights: [
+      '2.107 điểm cốt yếu ôn tập theo lịch lặp lại ngắt quãng (1–90 ngày)',
+      '1.858 câu MCQ + 551 câu nhìn hình chẩn đoán có phóng to ảnh',
+      'Kèm link bản dịch tiếng Việt từng chương & xuất ghi chú Markdown'
+    ]
+  },
+  {
+    slug: 'rook',
+    group: 'core',
+    title: "Tự học Rook's Textbook of Dermatology (Ấn bản 10 — 2024)",
+    shortTitle: 'Học Rook',
+    subtitle: "Rook's Textbook of Dermatology, 10th ed. (2024) — 14 phần · 160 chương",
+    badge: 'Đại giáo trình · Rook 10e (2024)',
+    accent: '#be185d',
+    stats: '14 phần · 160 chương · Đọc bản dịch trực tiếp · 2.283 điểm cốt yếu · 2.310 MCQ · 513 câu nhìn hình',
+    appUrl: '/apps/tu-hoc/rook/index.html',
+    description: "Ứng dụng tự học toàn bộ 14 phần (160 chương) đại giáo trình Rook's Textbook of Dermatology 2024: đọc toàn văn nội dung tiếng Việt kèm hình minh họa ngay trong app, tự kiểm tra điểm cốt yếu, trắc nghiệm và ôn hình.",
+    highlights: [
+      'Đọc trực tiếp toàn văn tiếng Việt & hình minh họa từng chương trong app',
+      '2.283 điểm cốt yếu + 2.310 câu MCQ có trích dẫn chứng cứ từ sách',
+      '513 câu nhìn hình chẩn đoán phân loại theo lâm sàng, mô bệnh học, dermoscopy'
+    ]
+  },
+  {
+    slug: 'fitzpatrick',
+    group: 'core',
+    title: "Tự học Fitzpatrick's Dermatology (Ấn bản 9)",
+    shortTitle: 'Học Fitzpatrick',
+    subtitle: "Fitzpatrick's Dermatology, 9th ed. — 31 phần · 217 chương",
+    badge: 'Đại giáo trình · Fitzpatrick 9e',
+    accent: '#0f766e',
+    stats: '31 phần · 217 chương · 2.251 điểm cốt yếu · 2.086 MCQ · 217 bản dịch tiếng Việt',
+    appUrl: '/apps/tu-hoc/fitzpatrick/index.html',
+    description: "Ứng dụng tự học toàn bộ 31 phần (217 chương) đại giáo trình Fitzpatrick's Dermatology 9e: sắp xếp theo trình tự lâm sàng hoặc theo sách, tự kiểm tra điểm cốt yếu lặp lại ngắt quãng và post-test từng chương/phần.",
+    highlights: [
+      'Đủ 217 chương kèm 217 link bản dịch tiếng Việt Google Drive',
+      '2.251 điểm cốt yếu ôn tập ngắt quãng + 2.086 câu MCQ post-test',
+      'Tùy chọn tách chương dài ≥ 30 trang thành 2 buổi học & sổ tay cá nhân'
+    ]
+  },
+  {
     slug: 'benh-ly-mong',
+    group: 'specialized',
     title: 'Tự học Bệnh Lý Móng (Baran 3e)',
     shortTitle: 'Bệnh Lý Móng',
     subtitle: "Baran's Textbook of Nail Disorders — Ấn bản 3",
@@ -27,6 +79,7 @@ const DERM_STUDY_BOOKS = [
   },
   {
     slug: 'benh-ly-toc-da-dau',
+    group: 'specialized',
     title: 'Tự học Bệnh Lý Tóc & Da Đầu (Dawber & Van Neste)',
     shortTitle: 'Tóc & Da Đầu',
     subtitle: 'Hair and Scalp Disorders — Dawber & Van Neste',
@@ -43,6 +96,7 @@ const DERM_STUDY_BOOKS = [
   },
   {
     slug: 'nhiem-trung-da',
+    group: 'specialized',
     title: 'Tự học Nhiễm Trùng Da (Hall & Hall)',
     shortTitle: 'Nhiễm Trùng Da',
     subtitle: 'Skin Infections: Diagnosis and Treatment — Hall & Hall',
@@ -59,6 +113,7 @@ const DERM_STUDY_BOOKS = [
   },
   {
     slug: 'dermatology-diaries',
+    group: 'specialized',
     title: 'Tự học 100 Ca Lâm Sàng Da Liễu (Dermatology Diaries)',
     shortTitle: 'Dermatology Diaries',
     subtitle: 'Dermatology Diaries: An Illustrated Guide to Common Skin Diseases — Jong Yeong Jeong',
@@ -524,7 +579,7 @@ router.get('/tu-hoc-tham-my-noi-khoa/:slug', (req, res) => {
 router.get('/tu-hoc', (req, res) => {
   res.render('blog/tu-hoc', {
     title: 'Trung tâm Tự học Da liễu',
-    metaDescription: 'Bộ 3 ứng dụng tự học Da liễu tương tác (Bệnh lý Móng, Tóc & Da đầu, Nhiễm trùng da): Sách kèm ảnh gốc, Slide 16:9, Trắc nghiệm MCQ, Spot Test hình ảnh OSCE, Tự luận kèm Rubric 10 điểm và Flashcards.',
+    metaDescription: 'Bộ 7 ứng dụng tự học Bệnh học Da liễu tương tác (Bolognia, Rook, Fitzpatrick, Baran, Dawber, Hall, Dermatology Diaries): Điểm cốt yếu lặp lại ngắt quãng, MCQ, câu hỏi nhìn hình, Spot Test OSCE, Slide và Flashcards.',
     books: DERM_STUDY_BOOKS
   });
 });

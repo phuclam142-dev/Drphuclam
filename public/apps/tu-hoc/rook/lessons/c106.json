@@ -1,0 +1,398 @@
+{
+ "ch": 106,
+ "section": 10,
+ "title_vi": "Bệnh da tai ngoài",
+ "title_en": "Dermatoses of the External Ear",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Nắm vững giải phẫu mạch máu, phân bố thần kinh và cơ chế tự làm sạch của tai ngoài",
+  "Phân biệt các dị tật phát triển thường gặp, thay đổi lão hóa và dấu hiệu dái tai chỉ điểm bệnh toàn thân",
+  "Chẩn đoán và xử trí đúng tụ máu dưới màng sụn, giả nang tai, viêm da sụn nốt và biến chứng xỏ lỗ tai",
+  "Lựa chọn phác đồ cho viêm tai ngoài cấp, mạn, khu trú, hoại tử và bệnh nấm tai",
+  "Nhận biết biểu hiện tai ngoài trong bệnh da/toàn thân và nguyên tắc xử trí ung thư vùng tai"
+ ],
+ "read": [
+  {
+   "t": "Giải phẫu, sinh lý học, vi sinh vật học và ráy tai (Anatomy, physiology, microbiology and cerumen)"
+  },
+  {
+   "t": "Các dị tật phát triển và thay đổi theo tuổi tác (Developmental defects and changes with ageing)"
+  },
+  {
+   "t": "Đụng dập, khối máu tụ và giả nang ở tai (Contusion, haematoma and pseudocyst of the ear)"
+  },
+  {
+   "t": "Viêm da sụn nốt (Chondrodermatitis nodularis)"
+  },
+  {
+   "t": "Biến chứng xỏ lỗ tai, rách dái tai và sẹo lồi (Ear piercing, split earlobe and keloids)"
+  },
+  {
+   "t": "Viêm tai ngoài và bệnh nấm tai (Otitis externa and otomycosis)"
+  },
+  {
+   "t": "Thương tổn tai trong bệnh da và bệnh toàn thân (Ear involvement in skin and systemic disease)"
+  },
+  {
+   "t": "U vành tai: BCC, SCC, u hắc tố và các tổn thương khác (Tumours of the auricle)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Giải phẫu thần kinh, mạch máu và cơ chế bảo vệ của ống tai ngoài?",
+   "a": "Cấp máu từ nhánh nối ĐM thái dương nông và ĐM tai sau. Chi phối cảm giác phức tạp: tai lớn (C2–C3) cho mặt sau; nhánh tai dây X cho xoăn tai; tai–thái dương (V3) cho phần trước vành tai và ống tai ngoài (đau tai hay do đau quy chiếu). Khe nứt Santorini (1/3 ngoài sụn) và lỗ Huschke (ống xương) là đường lan của nhiễm trùng/u. Ráy tai (tuyến bã + apocrine) chống thấm, pH ~6,9 và được đẩy ra ngoài nhờ di chuyển biểu mô sang bên."
+  },
+  {
+   "q": "Dị tật phát triển tai ngoài, xoang trước tai và dấu hiệu nếp nhăn dái tai?",
+   "a": "Vành tai phát triển từ 6 gò tai (cung hầu 1–2) từ tuần 5; các mặt phẳng hợp nhất tạo đường lan tiềm tàng cho ung thư da. Dị tật tai (tai nhỏ phải > trái, tai đóng thấp, hội chứng CHARGE) thường kèm nghe kém dẫn truyền. Xoang trước tai (PAS) chỉ cần siêu âm thận nếu có dị tật khác, tiền sử gia đình điếc/dị tật tai–thận hoặc mẹ ĐTĐ thai kỳ. Nếp nhăn dái tai chéo 45°: dấu hiệu Frank ở người lớn gợi ý bệnh mạch vành/xơ vữa; ở trẻ nhũ nhi gặp trong Beckwith–Wiedemann."
+  },
+  {
+   "q": "Xử trí khối máu tụ dưới màng sụn và giả nang ở tai?",
+   "a": "Khối máu tụ dưới màng sụn (ở trẻ em chú ý hội chứng tai thiếc do bạo hành: bầm tai + xuất huyết võng mạc + tụ máu dưới màng cứng cùng bên) phải hút/rạch dẫn lưu sớm vô trùng và băng ép để tránh hoại tử sụn tạo tai súp lơ. Giả nang tai là khoang không có biểu mô lót trong sụn (nam trẻ, vi chấn thương, tăng LDH-4/LDH-5), sưng 1–5 cm không đau, phập phều phần trên vành tai; hàng một chọc hút + làm xơ hóa khoang chết + băng ép 3 tuần, hàng hai mở nắp nang."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, mô bệnh học và điều trị viêm da sụn nốt (CN)?",
+   "a": "Nốt 0,5–1 cm, vảy/mài che vết loét trung tâm, đau chói dữ dội khi chạm/nằm đè (gần 90% trên gờ luân ở nam; gờ đối luân hay gặp hơn ở nữ). Bệnh nhân < 40 tuổi cần tầm soát rối loạn mô liên kết/mạch máu tự miễn. Mô bệnh học: khuyết biểu bì hình phễu, quá sản lớp gai kế cận, đáy loét có fibrin và thoái hóa dạng fibrin collagen, màng sụn dày/xơ hóa. Hàng 1: giảm áp lực (gối vòng); hàng 2: nitroglycerin/diltiazem/steroid tại chỗ; hàng 3: cắt bỏ sụn bất thường (khỏi ~85%)."
+  },
+  {
+   "q": "Biến chứng thường gặp sau xỏ lỗ tai và bậc thang điều trị sẹo lồi dái tai?",
+   "a": "Nhiễm khuẩn sau xỏ sụn tai thường do Pseudomonas aeruginosa (viêm màng sụn/sụn → ciprofloxacin). Vàng 24 cara hiếm dị ứng nhưng chốt hợp kim giải phóng niken; nếu dị ứng vàng, patch test tốt nhất dùng natri thiosulfate vàng. Sẹo lồi dái tai dễ gặp hơn khi xỏ trước 11 tuổi và hay ở mặt sau. Hàng 1: băng ép (18–24 giờ/ngày trong 4–6 tháng), tiêm corticosteroid trong tổn thương hoặc cắt bỏ + tiêm triamcinolone; hàng 2: phẫu thuật lạnh trong tổn thương."
+  },
+  {
+   "q": "Chẩn đoán và điều trị viêm tai ngoài (OE) lan tỏa cấp tính?",
+   "a": "Khởi phát nhanh do ẩm ướt/bơi lội/chấn thương; tác nhân chính là Pseudomonas aeruginosa (mủ xanh lam–lục) và Staphylococcus aureus. Kéo vành tai và ấn nắp tai gây đau. Cần soi kiểm tra màng nhĩ trước khi kê aminoglycoside tại chỗ; nếu ống tai phù nề hẹp phải đặt bấc tai và nằm nghiêng 10 phút sau nhỏ thuốc. Hàng 1: thuốc nhỏ phối hợp kháng sinh + corticosteroid (ciprofloxacin + dexamethasone 4 giọt x 2 lần/ngày tối đa 14 ngày)."
+  },
+  {
+   "q": "Cách tiếp cận viêm tai ngoài mạn tính và vai trò viêm da tiếp xúc?",
+   "a": "OE kéo dài ≥ 2 tháng thường liên quan bệnh da viêm (viêm da tiết bã, chàm cơ địa, vảy nến), hẹp ống tai hoặc nấm. Viêm da tiếp xúc dị ứng với thuốc nhỏ tai (neomycin/aminoglycoside) hoặc khuôn máy trợ thính (methyl methacrylate) rất phổ biến, đặc trưng bởi ngứa và bỏng rát nhiều không tương xứng mức độ đỏ phù. Cần ngừng steroid/kháng sinh kéo dài, làm patch test, nhỏ nhôm acetate 2% hoặc acid acetic 2% (3–4 lần/ngày), hoặc tacrolimus 0,1% qua bấc tai."
+  },
+  {
+   "q": "Phân biệt viêm tai ngoài khu trú cấp tính (nhọt) và viêm tai ngoài hoại tử?",
+   "a": "Nhọt ống tai ở phần có lông do S. aureus: đau tăng khi nhai, phần biểu mô còn lại bình thường, không dịch tiết; không sốt/hạch dùng nhỏ ciprofloxacin, có sốt/hạch dùng flucloxacillin uống, có áp xe thì dẫn lưu. Viêm tai ngoài hoại tử (0,5% OE) là cấp cứu ở người cao tuổi, đái tháo đường, suy giảm miễn dịch: chảy mủ kháng trị, đau dữ dội nặng về đêm, mô hạt chỗ nối sụn–xương, màng nhĩ người lớn thường còn nguyên, có thể liệt dây VII (tới 40% tổn thương dây sọ IX–XI); cần hội chẩn TMH và kháng sinh 6–8 tuần."
+  },
+  {
+   "q": "Đặc điểm và bậc thang điều trị bệnh nấm tai (Otomycosis)?",
+   "a": "Viêm ống tai do nấm sợi/men, tạo khối sợi nấm trắng, xám hoặc lốm đốm đen; thuận lợi bởi nóng ẩm, nước và dùng kéo dài kháng sinh/steroid nhỏ tai. Aspergillus chiếm ưu thế ở vùng nhiệt đới; Candida phổ biến hơn ở vùng ôn đới và người suy giảm miễn dịch. Xử trí: hút sạch mảnh vụn; hàng 1: nhỏ clotrimazole 1% 2–3 lần/ngày ít nhất 2 tuần; hàng 2 (thủng màng nhĩ hoặc nguy cơ xâm lấn): itraconazole đường toàn thân; hàng 3 (xâm nhập xương): voriconazole hoặc posaconazole."
+  },
+  {
+   "q": "Dấu hiệu tai ngoài đặc trưng của một số bệnh da và bệnh toàn thân?",
+   "a": "Viêm đa sụn tái phát: đỏ, đau, sưng toàn bộ vành tai nhưng chừa lại dái tai. Alkapton niệu: sụn tai màu xanh lam do oxy hóa acid homogentisic, ráy tai sẫm màu. Gout: hạt tophi vàng trên gờ luân/đối luân. Tai hóa đá: vôi hóa/cốt hóa sụn trên X-quang (bỏng lạnh, Addison, ĐTĐ, suy giáp, to đầu chi). Chàm cơ địa: nứt kẽ chỗ nối dái tai–mặt. Lupus ban đỏ dạng đĩa: tổn thương đặc trưng ở xoăn tai. Ban mùa xuân vị thành niên: sẩn vành tai ở bé trai phơi nắng mùa xuân."
+  },
+  {
+   "q": "Phân biệt cholesteatoma ống tai ngoài và dày sừng bít tắc (keratosis obturans)?",
+   "a": "Cholesteatoma EAC thường gặp ở người lớn tuổi hơn, một bên, tích tụ lớp sừng trong túi biểu mô xâm nhập phần xương gây loét khu trú sàn ống tai và viêm/hoại tử xương bên dưới. Dày sừng bít tắc do khiếm khuyết di chuyển biểu mô bình thường, thường hai bên ở người trẻ hơn, gây nghe kém dẫn truyền ± đau tai, có thể kèm viêm xoang, viêm phế quản, hội chứng móng vàng; điều trị bằng lấy sạch keratin cẩn thận và tránh bơm rửa bằng nước."
+  },
+  {
+   "q": "Đặc điểm dịch tễ, giải phẫu bệnh và lựa chọn phẫu thuật cho BCC vành tai?",
+   "a": "Tai chiếm 1% diện tích da nhưng chứa ~6% khối u da; tỷ lệ BCC:SCC ở tai giảm còn 1,3–1,4:1 (nam chiếm ưu thế 79–92%). BCC tai lan theo mặt phẳng hợp nhất phôi thai, có tới 57% thuộc phân nhóm nguy cơ cao/hung hãn (thâm nhiễm, dạng xơ cứng bì, vi nốt) và 35% bị nâng bậc khi phẫu thuật Mohs. Phẫu thuật vi mô Mohs (MMS) được ưu tiên để bảo tồn mô và giảm tái phát; tránh xạ trị khi u đã xâm lấn sụn."
+  },
+  {
+   "q": "Diễn tiến di căn hạch bạch huyết và lan rộng trực tiếp của SCC vành tai?",
+   "a": "cSCC vành tai hay gặp nhất trên gờ luân và gờ đối luân (tai phải 60%, nam vượt trội). Tỷ lệ di căn hạch (LNM) cao (10–16% lúc chẩn đoán; 85% xuất hiện trong 12 tháng và 98% trong 24 tháng → theo dõi 2 năm). Sống còn 5 năm giảm từ 73–98% xuống 20–46% khi có LNM. Hạch thường gặp nhất: tuyến mang tai (54%), cổ Nhóm II (42%), sau tai (29%). Có thể lan qua khe Santorini hoặc lỗ Huschke vào tuyến mang tai, TMJ, dây VII; không nạo vét hạch dự phòng khi chưa sờ thấy hạch."
+  },
+  {
+   "q": "Nguyên tắc xử trí ung thư da vùng xoăn tai và lỗ ống tai ngoài (EAC)?",
+   "a": "Khối u ở xoăn tai và EAC thường đến khám muộn do 'bỏ qua thị giác', để lại khuyết tổn lớn gấp 1,6–2,3 lần vùng dễ thấy của tai. Theo lộ trình xử trí: u không lan EAC → phẫu thuật Mohs; nếu còn u ở EAC hoặc lan vào EAC → hội chẩn đa chuyên khoa (Tạo hình – Tai Mũi Họng) và chụp CT/MRI; thương tổn xương hạn chế → Mohs/cắt khối en bloc hoặc cắt xương thái dương bên (LTBR). Tạo hình bằng vạt (vạt cửa xoay) thích hợp hơn ghép da tại EAC."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, bờ phẫu thuật và vai trò sinh thiết hạch gác trong u hắc tố tai?",
+   "a": "U hắc tố tai chiếm 10–20% u hắc tố đầu cổ (nam:nữ = 3,5:1), thể lan rộng nông trên gờ luân phổ biến nhất; tiên lượng không xấu hơn vị trí đầu cổ khác khi hiệu chỉnh độ dày/loét. Màng sụn hầu như không bị xâm phạm nên cắt bảo tồn sụn (bờ 1–2 cm) cho kết quả tốt, trừ u trong EAC cần cắt kèm sụn/xương. SLNB khả thi (>90%, chủ yếu Nhóm II), nhưng theo thử nghiệm MSLT-2 và DeCOG không còn nạo vét hạch hoàn toàn thường quy khi SLNB dương tính."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nam 42 tuổi đi khám vì cảm giác đau nhói sâu vùng xoăn tai phải nhưng khám ống tai ngoài và màng nhĩ hoàn toàn bình thường. Nhánh thần kinh nào chi phối cảm giác trực tiếp cho vùng xoăn tai, giải thích cơ chế đau tai quy chiếu khi tổn thương nằm ngoài tai?",
+   "o": [
+    "Nhánh tai của dây thần kinh lang thang (dây X)",
+    "Dây thần kinh tai lớn xuất phát từ đám rối cổ (C2, C3)",
+    "Nhánh tai - thái dương của dây thần kinh sinh ba (dây V3)",
+    "Dây thần kinh chẩm nhỏ đi dọc theo bờ sau cơ ức đòn chũm"
+   ],
+   "a": 0,
+   "e": "Vùng xoăn tai được chi phối bởi nhánh tai của dây thần kinh lang thang (dây X); sự phân bố thần kinh phức tạp của tai khiến đau tai thường do đau quy chiếu hơn là bệnh lý tại chính tai. Dây tai lớn chi phối mặt sau tai; nhánh tai–thái dương chi phối phần trước vành tai và ống tai ngoài.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Mặt sau của tai được chi phối bởi dây thần kinh tai lớn (C2,3), vùng xoăn tai bởi nhánh tai của dây thần kinh lang thang (dây X), còn phần trước vành tai và ống tai ngoài được chi phối bởi nhánh tai - thái dương của dây thần kinh sọ số V ... Với sự phân bố thần kinh phức tạp này, chứng đau tai thường do đau quy chiếu hơn là do bệnh lý tại chính tai."
+  },
+  {
+   "q": "Trẻ trai 3 tuổi khỏe mạnh có một lỗ lõm xoang trước tai nhỏ, không triệu chứng ở bên phải; không có dị tật đi kèm, tiền sử gia đình không có người điếc hay bệnh thận, mẹ mang thai bình thường. Thái độ xử trí nào phù hợp nhất đối với tầm soát thận?",
+   "o": [
+    "Chỉ định siêu âm thận thường quy cho mọi trẻ có xoang trước tai bất kể không có yếu tố nguy cơ",
+    "Không khuyến cáo siêu âm thận thường quy khi xoang trước tai đơn độc không yếu tố nguy cơ",
+    "Xét nghiệm đột biến gen EYA1 và SIX1 thường quy để tầm soát hội chứng mang - tai - thận",
+    "Thực hiện siêu âm thận kết hợp đánh giá chức năng thận định kỳ hàng năm cho đến tuổi dậy thì"
+   ],
+   "a": 1,
+   "e": "Dù có 2,2–4,3% trẻ có xoang trước tai kèm bất thường thận, siêu âm thận thường quy không được khuyến cáo nếu trẻ chỉ có xoang trước tai đơn độc mà không kèm dị tật khác, tiền sử gia đình điếc/dị tật tai–thận hoặc mẹ đái tháo đường thai kỳ.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Mối liên quan với các bất thường cấu trúc thận đã được báo cáo ở 2.2–4.3% số trẻ em có xoang trước tai (PAS). Tuy nhiên, siêu âm thường quy khi có PAS không được khuyến cáo, ngoại trừ khi có một trong các yếu tố sau: một dị tật hoặc đặc điểm dị hình khác; tiền sử gia đình bị điếc; dị tật vành tai và/hoặc thận; tiền sử người mẹ mắc đái tháo đường thai kỳ."
+  },
+  {
+   "q": "Nam 22 tuổi chơi bóng bầu dục bị va đập mạnh vào vành tai trái, sau 2 giờ xuất hiện khối sưng căng tím, đau nhức vùng nửa trên mặt ngoài vành tai. Mục tiêu quan trọng nhất của việc dẫn lưu và băng ép cấp cứu tổn thương này là gì?",
+   "o": [
+    "Phòng ngừa hiện tượng cốt hóa lạc chỗ toàn bộ sụn vành tai (tai hóa đá)",
+    "Ngăn chặn hình thành giả nang không có biểu mô lót kèm tăng LDH trong sụn",
+    "Ngăn thiếu máu cục bộ gây hoại tử sụn, xơ hóa và biến dạng tai súp lơ",
+    "Phòng ngừa viêm da sụn nốt mạn tính và loét tống xuất collagen qua biểu bì"
+   ],
+   "a": 2,
+   "e": "Trong khối máu tụ dưới màng sụn, máu và huyết thanh tích tụ giữa màng sụn và sụn gây thiếu máu cục bộ sụn; nếu không loại bỏ sớm sẽ hoại tử, xơ hóa và biến dạng thành tai súp lơ vĩnh viễn.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Sau chấn thương, máu và huyết thanh tích tụ trong mặt phẳng giữa màng sụn và sụn dẫn đến thiếu máu cục bộ của sụn. Nếu dịch không được loại bỏ sớm, sụn sẽ bị hoại tử và trải qua quá trình xơ hóa gây sưng nề vĩnh viễn. Chấn thương lặp đi lặp lại có thể dẫn đến dị tật nốt biến dạng được gọi là tai súp lơ (cauliflower ear)"
+  },
+  {
+   "q": "Nữ 32 tuổi đến khám vì nốt sẩn 6 mm có vảy tiết trung tâm trên gờ đối luân phải, đau chói dữ dội khi nằm nghiêng bên phải từ 4 tháng nay; sinh thiết xác nhận viêm da sụn nốt (CN). Ngoài giảm áp lực, bước đánh giá bổ sung nào được khuyến cáo ở bệnh nhân này?",
+   "o": [
+    "Định lượng acid uric huyết thanh loại trừ bệnh gout có hạt tophi vùng tai",
+    "Xét nghiệm định lượng porphyrin niệu loại trừ porphyria cắt da muộn",
+    "Làm thử nghiệm áp da với vàng natri thiosulfate và niken sulfat",
+    "Tầm soát bệnh lý mạch máu hoặc rối loạn mô liên kết tự miễn tiềm ẩn"
+   ],
+   "a": 3,
+   "e": "Viêm da sụn nốt chủ yếu gặp ở nam cao tuổi (~65 tuổi). Khi xuất hiện ở người trẻ dưới 40 tuổi (nhất là nữ giới), có tỷ lệ cao kết hợp bệnh mạch máu collagen và bệnh lý tự miễn nên cần tầm soát rối loạn mô liên kết/mạch máu tiềm ẩn.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Do đó, người ta đề xuất nên tầm soát các bệnh nhân trẻ tuổi (dưới 40 tuổi - below 40 years) để tìm một bệnh lý mạch máu hoặc rối loạn mô liên kết tự miễn tiềm ẩn."
+  },
+  {
+   "q": "Nữ 19 tuổi xỏ khuyên xuyên qua phần sụn gờ luân trên 5 ngày trước, nay vành tai sưng nóng, đỏ rực và chảy dịch mủ đau nhức (chừa lại dái tai). Phác đồ kháng sinh kinh nghiệm phù hợp nhất trong khi chờ kết quả nuôi cấy là:",
+   "o": [
+    "Ciprofloxacin đường uống phủ trực khuẩn mủ xanh Pseudomonas aeruginosa",
+    "Flucloxacillin đường uống nhắm vào cầu khuẩn Gram dương thường gặp ở dái tai",
+    "Penicillin V đường uống nhắm vào liên cầu khuẩn tan huyết beta nhóm A",
+    "Clarithromycin đường uống nhắm vào tụ cầu và liên cầu khuẩn ngoài da"
+   ],
+   "a": 0,
+   "e": "Khi xỏ lỗ qua phần sụn vành tai bị nhiễm khuẩn, tác nhân thường gặp nhất là Pseudomonas aeruginosa gây viêm màng sụn/viêm sụn, và thuốc điều trị tốt nhất là ciprofloxacin.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Khi sụn bị xỏ lỗ, tình trạng nhiễm khuẩn thông thường là do Pseudomonas aeruginosa, gây viêm màng sụn hoặc viêm sụn, và phương pháp điều trị tốt nhất là ciprofloxacin."
+  },
+  {
+   "q": "Nam 14 tuổi sau khi đi bơi về bị đau tai, ngứa và chảy dịch mủ màu xanh lục từ ống tai trái, kéo vành tai và ấn nắp tai rất đau. Trước khi kê thuốc nhỏ tai có chứa kháng sinh nhóm aminoglycoside, thao tác thăm khám nào là quan trọng nhất?",
+   "o": [
+    "Lấy tăm bông dịch mủ nuôi cấy vi khuẩn thường quy trước khi bắt đầu điều trị tại chỗ",
+    "Soi tai để đánh giá xem màng nhĩ có còn nguyên vẹn hay đã bị thủng",
+    "Chụp CT xương thái dương ngay lập tức để loại trừ viêm tủy xương nền sọ",
+    "Thực hiện thử nghiệm áp da đánh giá mẫn cảm với neomycin trước khi kê đơn"
+   ],
+   "a": 1,
+   "e": "Trong viêm tai ngoài lan tỏa cấp, lý tưởng cần quan sát màng nhĩ trước khi quyết định thuốc nhỏ tại chỗ vì aminoglycoside có nguy cơ gây độc cho tai trong nếu màng nhĩ bị thủng (hoặc viêm tai ngoài thứ phát sau viêm tai giữa).",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Trong quá trình thăm khám, điều quan trọng là phải quan sát được màng nhĩ; nếu màng nhĩ không còn nguyên vẹn, OE có thể là thứ phát sau viêm tai giữa, và thuốc nhỏ tai chứa aminoglycoside tốt nhất nên tránh dùng. ... Lý tưởng nhất là màng nhĩ cần được quan sát trước khi quyết định điều trị tại chỗ vì khả năng gây độc cho tai của aminoglycoside bôi tại chỗ"
+  },
+  {
+   "q": "Nữ 62 tuổi bị viêm tai ngoài mạn tính kéo dài 6 tháng, đã dùng nhiều đợt thuốc nhỏ tai phối hợp neomycin–steroid nhưng không đỡ. Bệnh nhân than phiền ngứa và bỏng rát rất dữ dội, trong khi khám chỉ thấy da ống tai đỏ nhẹ và hơi phù nề. Nguyên nhân nào cần nghĩ đến hàng đầu?",
+   "o": [
+    "Viêm tai ngoài hoại tử giai đoạn sớm lan qua khe Santorini",
+    "Vảy nến khu trú ống tai ngoài tiến triển kháng corticosteroid tại chỗ",
+    "Viêm da tiếp xúc dị ứng với thuốc nhỏ tai đang sử dụng",
+    "Bệnh nấm tai (otomycosis) thứ phát do dùng thuốc nhỏ tai kéo dài"
+   ],
+   "a": 2,
+   "e": "Mức độ ngứa và bỏng rát không tương xứng rõ rệt với mức độ đỏ da và phù nề là dấu hiệu đặc trưng của viêm da tiếp xúc dị ứng trong viêm tai ngoài mạn tính (thường gặp nhất với neomycin và các aminoglycoside khác).",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Sự nhạy cảm với các thuốc bôi ngoài da là phổ biến trong viêm tai ngoài mạn tính. Neomycin và các aminoglycoside liên quan có lẽ là những chất gây mẫn cảm phổ biến nhất ... Một đặc điểm đặc trưng là mức độ ngứa và bỏng rát thường không tương xứng rõ rệt với mức độ đỏ da và phù nề hiện diện."
+  },
+  {
+   "q": "Nam 74 tuổi mắc đái tháo đường type 2 kiểm soát kém, nhập viện vì chảy mủ tai phải dai dẳng 1 tháng không đáp ứng thuốc nhỏ tai, kèm đau tai dữ dội nặng hơn về đêm và méo miệng cùng bên. Soi tai thấy mô hạt ở thành dưới chỗ nối xương–sụn, màng nhĩ còn nguyên. Chẩn đoán phù hợp nhất là:",
+   "o": [
+    "Nhọt ống tai ngoài cấp tính do tụ cầu vàng biến chứng áp xe",
+    "Hội chứng Ramsay–Hunt (zona hạch gối) biến chứng liệt dây thần kinh mặt",
+    "Cholesteatoma ống tai ngoài xâm lấn gây lộ xương sàn ống tai",
+    "Viêm tai ngoài hoại tử biến chứng liệt dây thần kinh mặt"
+   ],
+   "a": 3,
+   "e": "Chảy mủ tai kháng trị, đau dữ dội nặng về đêm ở người cao tuổi đái tháo đường kèm mô hạt chỗ nối xương–sụn và liệt dây VII (màng nhĩ người lớn thường được bảo tồn) là biểu hiện kinh điển của viêm tai ngoài hoại tử — một cấp cứu y khoa.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Viêm tai ngoài hoại tử hoặc ác tính là một biến chứng hiếm gặp của OE ... điển hình ảnh hưởng đến người cao tuổi, người suy giảm miễn dịch và bệnh nhân đái tháo đường. Bệnh nhân có thể phàn nàn về tình trạng chảy mủ tai dai dẳng kháng trị và đau tai dữ dội có thể nặng hơn về đêm. ... sự hình thành mô hạt lan rộng biểu hiện rõ ràng. Điều này đặc biệt được nhìn thấy ở thành sau và thành dưới tại chỗ nối giữa các đoạn xương và đoạn sụn của ống tai. ... Màng nhĩ thường xuyên bị hoại tử ở trẻ em nhưng được bảo tồn một cách đặc trưng ở người lớn. Các bệnh lý thần kinh sọ có thể được tìm thấy ở tối đa 40% bệnh nhân (up to 40% of patients), phổ biến nhất là liệt dây thần kinh mặt"
+  },
+  {
+   "q": "Trong bệnh nấm tai (otomycosis), sự phân bố tác nhân gây bệnh thay đổi tùy theo vùng khí hậu và tình trạng miễn dịch như thế nào?",
+   "o": [
+    "Aspergillus ưu thế ở vùng nhiệt đới; Candida phổ biến hơn ở vùng ôn đới và người suy giảm miễn dịch",
+    "Candida ưu thế ở vùng nhiệt đới; Aspergillus phổ biến hơn ở vùng ôn đới và người suy giảm miễn dịch",
+    "Aspergillus ưu thế ở cả hai vùng khí hậu; Rhizopus và Mucor chiếm ưu thế khi suy giảm miễn dịch",
+    "Candida ưu thế ở mọi vùng khí hậu; Penicillium phổ biến hơn ở người đái tháo đường và suy giảm miễn dịch"
+   ],
+   "a": 0,
+   "e": "Hầu hết ca nấm tai do Aspergillus và Candida: ở vùng nhiệt đới Aspergillus chiếm ưu thế, còn ở vùng ôn đới và ở người suy giảm miễn dịch thì Candida phổ biến hơn.",
+   "kp": 8,
+   "lvl": "nho",
+   "ev": "Hầu hết các trường hợp là do các loài Aspergillus và Candida. Ở các vùng nhiệt đới, Aspergillus chiếm ưu thế trong khi ở các vùng ôn đới hơn, các chủng phân lập Candida phổ biến hơn. Candida cũng phổ biến hơn Aspergillus ở những người suy giảm miễn dịch."
+  },
+  {
+   "q": "Nữ 48 tuổi đến khám vì sưng, đỏ, nóng và đau dữ dội toàn bộ vành tai phải khởi phát từ 1 tuần nay; khám thực thể ghi nhận ranh giới viêm dừng rõ rệt tại bờ trên dái tai, phần dái tai hoàn toàn bình thường. Chẩn đoán nào phù hợp nhất?",
+   "o": [
+    "Viêm quầng vành tai do liên cầu tan huyết beta nhóm A",
+    "Viêm đa sụn tái phát (Relapsing polychondritis)",
+    "Viêm da tiếp xúc dị ứng cấp với hoa tai kim loại niken",
+    "Đau đỏ đầu chi vành tai (auricular erythromelalgia)"
+   ],
+   "a": 1,
+   "e": "Viêm đa sụn tái phát đặc trưng bởi tình trạng đỏ, đau khi ấn và sưng toàn bộ tai nhưng chừa lại dái tai (phần không chứa sụn). Ngược lại, viêm quầng vành tai, viêm da tiếp xúc dị ứng với hoa tai thường ảnh hưởng đến dái tai, còn đau đỏ đầu chi xảy ra từng đợt kèm đỏ bỏng rát bàn tay/bàn chân.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Viêm đa sụn tái phát được đặc trưng bởi đỏ, đau khi ấn và sưng toàn bộ tai, nhưng chừa lại dái tai; tuy nhiên, nó có thể chỉ ảnh hưởng đến nắp tai và xoăn tai"
+  },
+  {
+   "q": "Nam 28 tuổi có tiền sử viêm xoang cạnh mũi và viêm phế quản mạn, đến khám vì nghe kém dẫn truyền hai bên kèm đau âm ỉ trong ống tai. Soi tai thấy nút keratin trắng dày bít tắc cả hai ống tai ngoài nhưng không có loét hay hoại tử xương. Đặc điểm bệnh lý và xử trí phù hợp nhất là:",
+   "o": [
+    "Cholesteatoma ống tai ngoài; chuyển chuyên khoa Tai Mũi Họng can thiệp phẫu thuật",
+    "Dày sừng bít tắc; làm mềm nút sừng và bơm rửa sạch bằng nước ấm dưới áp lực nhẹ",
+    "Dày sừng bít tắc; loại bỏ keratin tích tụ cẩn thận và tránh bơm rửa bằng nước",
+    "Nút ráy tai đơn thuần do tăng tiết; bơm rửa ống tai bằng nước ấm tại phòng khám"
+   ],
+   "a": 2,
+   "e": "Dày sừng bít tắc (keratosis obturans) thường gặp ở người trẻ tuổi hơn cholesteatoma, hay bị hai bên do khiếm khuyết di chuyển biểu mô và có thể liên quan bệnh lý xoang–phế quản. Điều trị bằng lấy bỏ cẩn thận keratin tích tụ và tránh bơm rửa bằng nước.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Do một khiếm khuyết trong quá trình di chuyển biểu mô bình thường, có sự tích tụ khu trú của keratin bong vảy trong ống tai. Bệnh thường ở cả hai bên và điển hình xảy ra ở những bệnh nhân trẻ tuổi hơn so với những người biểu hiện cholesteatoma ống tai ngoài ... Có nghe kém dẫn truyền, đôi khi kèm đau tai. Bệnh có thể kết hợp với bệnh lý xoang cạnh mũi, viêm phế quản và hội chứng móng vàng. Điều trị bao gồm việc loại bỏ cẩn thận lớp keratin tích tụ. Cần tránh bơm rửa bằng nước."
+  },
+  {
+   "q": "Vì sao phẫu thuật vi mô Mohs (MMS) được khuyến cáo ưu tiên cho ung thư biểu mô tế bào đáy (BCC) ở vành tai thay vì cắt bỏ tiêu chuẩn từ mẫu sinh thiết nhỏ ban đầu?",
+   "o": [
+    "BCC ở tai chủ yếu thuộc thể nông nên thường lan rộng bề mặt dưới lâm sàng dọc theo gờ luân",
+    "Phẫu thuật cắt bỏ quy ước thường cho khuyết tổn nhỏ hơn nhưng khó tạo hình thẩm mỹ vùng tai",
+    "BCC ở tai có tỷ lệ di căn hạch tuyến mang tai cao tương tự ung thư biểu mô tế bào vảy (10–16%)",
+    "BCC ở tai hay thuộc phân nhóm hung hãn (57%) và có tỷ lệ nâng bậc cao khi làm Mohs (35%)"
+   ],
+   "a": 3,
+   "e": "57% BCC ở tai biểu hiện kiểu hình nguy cơ cao (thâm nhiễm, dạng xơ cứng bì, vi nốt) và 35% bị nâng bậc lên phân nhóm hung hãn hơn khi phẫu thuật Mohs; sinh thiết nhỏ dễ bỏ sót, trong khi MMS giúp kiểm soát toàn bộ bờ diện cắt và bảo tồn mô lành tối đa.",
+   "kp": 11,
+   "lvl": "hieu",
+   "ev": "BCC ở tai có nhiều khả năng thuộc phân nhóm hung hãn (bao gồm các biến thể thâm nhiễm, dạng xơ cứng bì và vi nốt), với 57% các BCC ở tai biểu hiện kiểu hình nguy cơ cao so với 38% ở má ... với 35% các BCC ở tai được nâng bậc lên một kiểu hình hung hãn hơn trong quá trình phẫu thuật Mohs ... Do đó, các mẫu sinh thiết nhỏ từ vị trí phức tạp về mặt cấu trúc này có thể bỏ sót một phân nhóm hung hãn, ủng hộ khuyến cáo phẫu thuật Mohs cho tai."
+  },
+  {
+   "q": "Một bệnh nhân nam 76 tuổi đã được cắt bỏ hoàn toàn ung thư biểu mô tế bào vảy (cSCC) nguy cơ cao ở bờ gờ luân phải, chưa có hạch cổ trên lâm sàng. Theo khuyến cáo về thời điểm xuất hiện di căn hạch bạch huyết của cSCC vành tai, thời gian theo dõi sát tối thiểu là bao lâu?",
+   "o": [
+    "Theo dõi sát 24 tháng vì 98% di căn hạch của cSCC vành tai xuất hiện trong khoảng thời gian này",
+    "Theo dõi sát 6 tháng vì đa số di căn hạch xuất hiện sớm trong nửa năm đầu sau cắt bỏ u nguyên phát",
+    "Theo dõi sát 12 tháng vì gần như toàn bộ di căn hạch (>95%) đều biểu hiện trong năm đầu tiên",
+    "Theo dõi bắt buộc đủ 5 năm bằng chẩn đoán hình ảnh hạch cổ định kỳ ở mọi trường hợp cSCC tai"
+   ],
+   "a": 0,
+   "e": "Tổng quan hệ thống cho thấy 85% di căn từ cSCC vành tai phát triển trong vòng 12 tháng và 98% trong vòng 24 tháng, ủng hộ khuyến cáo theo dõi 2 năm đối với cSCC vành tai nguy cơ cao. Hướng dẫn Anh không khuyến cáo nạo vét hạch dự phòng khi lâm sàng không có hạch.",
+   "kp": 12,
+   "lvl": "hieu",
+   "ev": "Một tổng quan hệ thống nhận thấy rằng 85% các di căn từ cSCC vành tai phát triển trong vòng 12 tháng và 98% trong vòng 24 tháng ... Điều này ủng hộ các khuyến cáo hiện tại của Vương quốc Anh về thời gian theo dõi 2 năm đối với cSCC vành tai, vốn được công nhận là một vị trí ‘nguy cơ cao’."
+  },
+  {
+   "q": "Sau khi cắt bỏ ung thư biểu mô tế bào đáy tại xoăn tai lan vào một phần ống tai ngoài (EAC), vì sao phẫu thuật tạo hình bằng vạt tại chỗ (như vạt cửa xoay) thường được ưa chuộng hơn so với ghép da rời?",
+   "o": [
+    "Vạt tại chỗ có thể tự tái tạo lại sụn vành tai đã bị cắt bỏ mà không cần mô ghép sụn",
+    "Sự di chuyển ra ngoài của biểu mô và ráy tai có thể ức chế sự bám dính của mảnh ghép da",
+    "Mảnh ghép da rời chống chỉ định tại xoăn tai do không có mạch máu nuôi ở nền màng sụn",
+    "Mảnh ghép da rời làm mất khả năng theo dõi tái phát tại chỗ qua soi tai so với vạt da dày"
+   ],
+   "a": 1,
+   "e": "Tại ống tai ngoài, sự di chuyển ra ngoài của biểu mô và sự hiện diện của ráy tai có thể ức chế sự bám dính thỏa đáng của mảnh ghép da, nên tạo hình bằng vạt (như vạt cửa xoay) thích hợp hơn.",
+   "kp": 13,
+   "lvl": "hieu",
+   "ev": "Phẫu thuật tạo hình vạt (chẳng hạn như vạt cửa xoay [revolving door flap]) có thể thích hợp hơn ghép da tại ống tai ngoài, vì sự di chuyển ra ngoài của biểu mô và ráy tai có thể ức chế sự bám dính thỏa đáng của mảnh ghép."
+  },
+  {
+   "q": "Theo kết quả từ hai thử nghiệm ngẫu nhiên tiến cứu MSLT-2 và DeCOG, quyết định xử trí nào được áp dụng đối với bệnh nhân u hắc tố vành tai có kết quả sinh thiết hạch gác (SLNB) dương tính?",
+   "o": [
+    "Thực hiện nạo vét hạch cổ triệt để hoàn toàn nếu u nguyên phát có độ dày Breslow > 1,0 mm",
+    "Chỉ định nạo vét hạch bổ sung hoàn toàn thường quy để cải thiện tỷ lệ sống còn đặc hiệu",
+    "Không còn thực hiện nạo vét hạch bổ sung hoàn toàn một cách thường quy",
+    "Chống chỉ định liệu pháp miễn dịch hỗ trợ nếu bệnh nhân không được nạo vét hạch cổ"
+   ],
+   "a": 2,
+   "e": "Cả thử nghiệm MSLT-2 và DeCOG đều không chứng minh được lợi ích sống sót khi thực hiện nạo vét hạch bổ sung hoàn toàn, do đó thủ thuật này không còn được làm thường quy sau khi có kết quả SLNB dương tính ở bệnh nhân u hắc tố tai.",
+   "kp": 14,
+   "lvl": "nho",
+   "ev": "Thử nghiệm MSLT-2 và DeCOG đã phân nhóm ngẫu nhiên bệnh nhân vào nhóm phẫu thuật nạo vét hạch triệt để có chọn lọc hoặc theo dõi hạch bằng chẩn đoán hình ảnh. ... Cả hai thử nghiệm đều không chứng minh được lợi ích sống sót khi thực hiện nạo vét hạch bổ sung hoàn toàn. Thủ thuật này không còn được thực hiện thường quy sau khi có kết quả SLNB dương tính ở những bệnh nhân mắc u hắc tố ở tai."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c106_06",
+   "img": "c106_06",
+   "kind": "lamsang",
+   "q": "Hình ảnh dị tật vành tai điển hình với xoăn tai gần như hình tam giác, mất liên tục giữa gờ đối luân và đối nắp tai, cùng các nếp gấp gờ luân 'bị cắt cụt' là đặc trưng của hội chứng nào?",
+   "o": [
+    "Hội chứng CHARGE",
+    "Hội chứng Treacher Collins",
+    "Hội chứng mang - tai - thận",
+    "Hội chứng Townes–Brocks"
+   ],
+   "a": 0,
+   "e": "Vành tai đặc trưng trong hội chứng CHARGE (đột biến gen CHD7 ở 2/3 ca) gồm xoăn tai hình tam giác, mất liên tục giữa gờ đối luân và đối nắp tai, và các nếp gấp gờ luân bị cắt cụt kèm giảm sụn.",
+   "cap": "Hình 106-6: Hội chứng CHARGE: hình ảnh điển hình của vành tai với (i) xoăn tai gần như hình tam giác; (ii) sự mất liên tục giữa gờ đối luân và đối nắp tai; và (iii) hình ảnh ‘bị cắt cụt’ của các nếp gấp gờ luân. Nguồn: Bác sĩ Michael Saunders, Bác sĩ Tư vấn Tai Mũi Họng Nhi khoa, Bristol Royal Hospital for Children, Vương quốc Anh.",
+   "ev": "Hình 106-6: Hội chứng CHARGE: hình ảnh điển hình của vành tai với (i) xoăn tai gần như hình tam giác; (ii) sự mất liên tục giữa gờ đối luân và đối nắp tai; và (iii) hình ảnh ‘bị cắt cụt’ của các nếp gấp gờ luân."
+  },
+  {
+   "id": "c106_15",
+   "img": "c106_15",
+   "kind": "giaiphaubenh",
+   "q": "Hình ảnh mô bệnh học lát cắt ngang vành tai nhuộm H&E cho thấy vùng loét dưới khuyết tật hình phễu (*) trong biểu bì, quá sản lớp gai kế cận, đáy loét có fibrin (F), thoái hóa dạng fibrin collagen trung bì và dày màng sụn (P) khu trú. Chẩn đoán phù hợp nhất là:",
+   "o": [
+    "Ung thư biểu mô tế bào vảy biệt hóa tốt",
+    "Viêm da sụn nốt gờ luân (CNH)",
+    "Các nốt do thời tiết ở bờ gờ luân",
+    "Giả nang sụn vành tai giai đoạn muộn"
+   ],
+   "a": 1,
+   "e": "Mô bệnh học điển hình của viêm da sụn nốt gờ luân (CNH) gồm khuyết tật biểu bì hình phễu (tống xuất collagen thoái hóa qua biểu bì), quá sản lớp gai kế cận, fibrin ở đáy loét, thoái hóa dạng fibrin collagen trung bì và dày màng sụn khu trú.",
+   "cap": "Hình 106-15: Viêm da sụn nốt gờ luân (Chondrodermatitis nodularis helicis). Lát cắt ngang nhuộm H&E. Có một vùng loét bên dưới một khuyết tật hình phễu (*) trong biểu bì. Liền kề với khuyết tật, biểu bì bị quá sản lớp gai. Ở đáy vết loét có fibrin (F) và bên dưới là thoái hóa dạng fibrin của collagen trung bì kèm thâm nhiễm tế bào viêm hỗn hợp. Màng sụn (P) dày lên khu trú. Bản quyền của Tiến sĩ J. Oxley, Bệnh viện Southmead, Bristol, Vương quốc Anh.",
+   "ev": "Có một vùng loét bên dưới một khuyết tật hình phễu (*) trong biểu bì. Liền kề với khuyết tật, biểu bì bị quá sản lớp gai. Ở đáy vết loét có fibrin (F) và bên dưới là thoái hóa dạng fibrin của collagen trung bì kèm thâm nhiễm tế bào viêm hỗn hợp. Màng sụn (P) dày lên khu trú."
+  },
+  {
+   "id": "c106_22",
+   "img": "c106_22",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng cho thấy sụn vành tai có màu xanh lam đặc trưng. Biến đổi sắc tố sụn này là biểu hiện kinh điển của bệnh lý nào?",
+   "o": [
+    "Nhiễm bạc khu trú (argyria) sau xỏ lỗ tai",
+    "Bớt xanh (blue naevus) lan tỏa vùng sụn vành tai",
+    "Bệnh Alkapton niệu (Alkaptonuria / ochronosis)",
+    "Tai hóa đá (cốt hóa sụn vành tai) trong bệnh Addison"
+   ],
+   "a": 2,
+   "e": "Bệnh Alkapton niệu (ochronosis) điển hình gây đổi màu xanh lam sụn vành tai do quá trình oxy hóa acid homogentisic gắn kết, có thể kèm ráy tai sẫm màu xuất hiện sớm trước các biểu hiện lâm sàng khác.",
+   "cap": "Hình 106-22: Bệnh Alkapton niệu (Alkaptonuria). Sụn vành tai có màu xanh lam đặc trưng. Bản quyền của Tiến sĩ P. Hollingworth, Bệnh viện Southmead, Bristol, Vương quốc Anh.",
+   "ev": "Hình 106-22: Bệnh Alkapton niệu (Alkaptonuria). Sụn vành tai có màu xanh lam đặc trưng. ... Điển hình kết hợp với sự đổi màu hơi xanh của sụn vành tai do quá trình oxy hóa acid homogentisic gắn kết (Hình 106-22). Ráy tai ở những bệnh nhân này có thể rất sẫm màu, một phát hiện có thể xuất hiện trước các biểu hiện lâm sàng khác"
+  },
+  {
+   "id": "c106_31",
+   "img": "c106_31",
+   "kind": "giaiphaubenh",
+   "q": "Hình ảnh lâm sàng và mô bệnh học cắt nối tiếp cho thấy các nốt chắc màu trắng trên bờ gờ luân (a), cấu tạo bởi dị sản sụn bên trong một cựa mô sợi kéo dài lên từ màng sụn bị gián đoạn của sụn vành tai bên dưới (c) kèm thoái hóa sợi chun do nắng (b). Tổn thương này là:",
+   "o": [
+    "Hạt tophi trung bì trong bệnh gout mạn tính",
+    "Nốt vôi hóa dưới biểu bì bẩm sinh ở tai",
+    "Viêm da sụn nốt gờ luân kèm hoại tử sụn",
+    "Các nốt ‘thời tiết’ (‘weathering’ nodules)"
+   ],
+   "a": 3,
+   "e": "Các nốt 'thời tiết' là các nốt trắng chắc, không triệu chứng trên bờ tự do gờ luân (thường ở nam cao tuổi phơi nắng), mô học cắt nối tiếp cho thấy dị sản sụn trong cựa mô sợi kéo dài từ màng sụn gián đoạn, khác với loét đau của CNH.",
+   "cap": "Hình 106-31: (a) Một số nốt ‘thời tiết’ (‘weathering’) màu trắng, chắc trên bờ gờ luân. (b) Lát cắt ngang nhuộm H&E. N, một nốt bao gồm một ổ sụn phủ trên bờ của sụn vành tai; E, thoái hóa sợi chun do ánh nắng mặt trời; K, một vảy tăng sừng bên trên. (c) Lát cắt ngang nhuộm Millers và Van Gieson. Các lát cắt nối tiếp cho thấy đây không phải là một nốt sụn riêng biệt (N) mà bao gồm dị sản sụn bên trong một cựa mô sợi kéo dài lên từ màng sụn bị gián đoạn của sụn vành tai bên dưới (C). Tái bản từ Kavanagh và cộng sự 1996 [55] với sự cho phép của John Wiley & Sons.",
+   "ev": "(a) Một số nốt ‘thời tiết’ (‘weathering’) màu trắng, chắc trên bờ gờ luân. ... Các lát cắt nối tiếp cho thấy đây không phải là một nốt sụn riêng biệt (N) mà bao gồm dị sản sụn bên trong một cựa mô sợi kéo dài lên từ màng sụn bị gián đoạn của sụn vành tai bên dưới (C)."
+  },
+  {
+   "id": "c106_36",
+   "img": "c106_36",
+   "kind": "sodo",
+   "q": "Theo sơ đồ lộ trình xử trí ung thư tế bào sừng nằm gần lỗ ống tai ngoài, khi đánh giá lâm sàng ban đầu phát hiện khối u lan vào ống tai ngoài (EAC), bước tiếp theo trong phác đồ là gì?",
+   "o": [
+    "Thảo luận hội chẩn đa chuyên khoa (tạo hình, Tai Mũi Họng) và chụp CT, MRI đánh giá",
+    "Thực hiện phẫu thuật vi mô Mohs đơn độc rồi để vết thương tự lành thì hai",
+    "Cắt bỏ xương thái dương bên (LTBR) mở rộng ngay lập tức trước khi chẩn đoán hình ảnh",
+    "Điều trị bằng xạ trị áp sát khuôn sáp đơn thuần để bảo tồn cấu trúc ống tai ngoài"
+   ],
+   "a": 0,
+   "e": "Theo sơ đồ lộ trình xử trí (Hình 106-36), nếu u không lan vào EAC thì có thể tiến hành phẫu thuật Mohs trước; ngược lại nếu khối u lan vào EAC thì cần thảo luận hội chẩn đa chuyên khoa (phẫu thuật tạo hình, Tai Mũi Họng) và chụp CT, MRI để đánh giá thương tổn xương.",
+   "cap": "Hình 106-36: Sơ đồ lộ trình xử trí cho bệnh nhân ung thư tế bào sừng nằm gần lỗ ống tai ngoài. EAC, ống tai ngoài; LTBR, cắt bỏ xương thái dương bên; TMJ, khớp thái dương hàm; ITF, hố dưới thái dương.",
+   "ev": "Khối u lan vào EAC → Thảo luận hội chẩn đa chuyên khoa (phẫu thuật tạo hình, Tai Mũi Họng) → Chụp CT, MRI:"
+  }
+ ]
+}

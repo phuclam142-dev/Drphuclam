@@ -1,0 +1,366 @@
+{
+  "ch": 135,
+  "section": 12,
+  "title_vi": "Bệnh mô bào ở da (Cutaneous histiocytoses)",
+  "title_en": "Cutaneous Histiocytoses",
+  "src": "Rook 10th ed (bản dịch VN)",
+  "updated": "2026-11-29",
+  "objectives": [
+    "Trình bày bản chất và các biến thể lâm sàng của bệnh mô bào tế bào Langerhans ở da",
+    "Chọn đúng xét nghiệm chẩn đoán và đánh giá mức độ lan rộng của LCH",
+    "Phân biệt LCH với các tổn thương dạng cục và bệnh da viêm khác",
+    "Nêu nguyên tắc xử trí LCH chỉ ở da và LCH đa hệ cơ quan",
+    "Nhận biết u hạt vàng thiếu niên, bệnh Rosai–Dorfman và diễn tiến lành tính của mô bào ở da"
+  ],
+  "read": [
+    {
+      "t": "Định nghĩa và danh pháp LCH"
+    },
+    {
+      "t": "Dịch tễ và biểu hiện lâm sàng LCH ở trẻ em và người lớn"
+    },
+    {
+      "t": "LCH chỉ ở da và biến thể sơ sinh"
+    },
+    {
+      "t": "Chẩn đoán phân biệt và tiến triển tự nhiên"
+    },
+    {
+      "t": "Thăm dò cận lâm sàng và phân tầng nguy cơ"
+    },
+    {
+      "t": "Điều trị LCH"
+    },
+    {
+      "t": "U hạt vàng thiếu niên"
+    },
+    {
+      "t": "Bệnh Rosai–Dorfman ở da"
+    }
+  ],
+  "points": [
+    {
+      "q": "LCH là bệnh gì theo định nghĩa?",
+      "a": "Tích tụ quá mức tế bào Langerhans CD1a dương tính tại nhiều vị trí, dẫn đến tổn thương mô."
+    },
+    {
+      "q": "Dấu ấn hóa mô miễn dịch chẩn đoán LCH hiện nay?",
+      "a": "Langerin (CD207) thay thế kính hiển vi điện tử như dấu ấn chẩn đoán."
+    },
+    {
+      "q": "Da là cơ quan bị ảnh hưởng ở vị trí nào ở trẻ em mắc LCH?",
+      "a": "Phổ biến thứ hai, được báo cáo trong 30–60% trường hợp; 10% chỉ ở da."
+    },
+    {
+      "q": "Vì sao cần sinh thiết da khi nghi LCH da?",
+      "a": "LCH da bắt chước chàm, vảy nến, lichen; sinh thiết thường cần để xác nhận hoặc loại trừ."
+    },
+    {
+      "q": "Tiên lượng của LCH chỉ ở da?",
+      "a": "Có thể thoái triển tự phát, nhưng một tỷ lệ tiến triển thành MS-LCH nguy cơ cao."
+    },
+    {
+      "q": "Tên gọi khác của LCH chỉ ở da trẻ sơ sinh?",
+      "a": "Bệnh Hashimoto–Pritzker hoặc CSHRH (từ sinh đến 4 tuần tuổi)."
+    },
+    {
+      "q": "Chẩn đoán phân biệt tổn thương dạng cục LCH?",
+      "a": "U hạt vàng, bệnh tế bào mast, bệnh ghẻ; các ác tính như u nguyên bào thần kinh, bạch cầu, u lympho."
+    },
+    {
+      "q": "Diễn tiến LCH đơn hệ cơ quan (SS)?",
+      "a": "Thường tự thoái lui hoặc đáp ứng tốt với điều trị hạn chế."
+    },
+    {
+      "q": "Nền tảng chẩn đoán LCH?",
+      "a": "Mô học và nhuộm hóa mô miễn dịch đặc trưng trên mẫu sinh thiết."
+    },
+    {
+      "q": "Xét nghiệm nhạy nhất để phát hiện tổn thương LCH?",
+      "a": "FDG PET/CT, cần tính liều bức xạ."
+    },
+    {
+      "q": "Xử trí LCH chỉ ở da?",
+      "a": "Theo dõi; chỉ điều trị khi đau, chảy máu hoặc loét; tránh điều trị thẩm mỹ đơn thuần."
+    },
+    {
+      "q": "Điều trị toàn thân MS-LCH?",
+      "a": "Phác đồ phổ biến nhất: vinblastine kết hợp prednisolone."
+    },
+    {
+      "q": "Bản chất và diễn tiến JXG?",
+      "a": "Rối loạn tăng sinh mô bào ở nhũ nhi, thường tự thoái lui."
+    },
+    {
+      "q": "Diễn tiến JXG ở da?",
+      "a": "Lành tính, tự thoái lui trong vòng 1–5 năm."
+    },
+    {
+      "q": "Vị trí ngoài hạch phổ biến nhất của Rosai–Dorfman?",
+      "a": "Da, đơn độc ở 50% bệnh nhân."
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Nhũ nhi 8 tháng có sẩn đóng vảy, chấm xuất huyết ở vùng quấn tã và nếp gấp; nhuộm CD1a của sinh thiết dương tính. Bản chất bệnh theo nguồn?",
+      "o": [
+        "Tăng sinh tế bào mast ở trung bì",
+        "Tích tụ đại thực bào chứa lipid, CD1a âm tính",
+        "Tích tụ quá mức tế bào Langerhans CD1a+ ở nhiều vị trí",
+        "Tăng sinh tế bào lympho T hướng thượng bì"
+      ],
+      "a": 2,
+      "e": "LCH là bệnh tăng sinh đặc trưng bởi tích tụ quá mức tế bào Langerhans CD1a dương tính tại nhiều vị trí, dẫn đến tổn thương mô.",
+      "kp": 0,
+      "lvl": "apdung",
+      "ev": "Bệnh mô bào tế bào Langerhans (LCH) là một bệnh tăng sinh đặc trưng bởi sự tích tụ quá mức các LC CD1a+ tại nhiều vị trí khác nhau, dẫn đến tổn thương mô."
+    },
+    {
+      "q": "Dấu ấn hóa mô miễn dịch nào hiện thay thế phân tích kính hiển vi điện tử để chẩn đoán tế bào LCH?",
+      "o": [
+        "S-100 protein",
+        "Langerin (CD207)",
+        "Cytokeratin AE1/AE3",
+        "Melan-A"
+      ],
+      "a": 1,
+      "e": "Nhuộm Langerin (kháng CD207) thay thế kính hiển vi điện tử như dấu ấn chẩn đoán cho tế bào LC và LCH.",
+      "kp": 1,
+      "lvl": "nho",
+      "ev": "Nhuộm hóa mô miễn dịch Langerin (kháng CD207) đã thay thế phân tích kính hiển vi điện tử như một dấu ấn chẩn đoán cho các tế bào LC và LCH."
+    },
+    {
+      "q": "Theo nguồn, da là cơ quan bị ảnh hưởng phổ biến thứ mấy ở trẻ em mắc LCH?",
+      "o": [
+        "Thứ hai",
+        "Thứ nhất, trước xương",
+        "Thứ ba, sau phổi",
+        "Thứ tư, sau gan"
+      ],
+      "a": 0,
+      "e": "Da là cơ quan bị ảnh hưởng phổ biến thứ hai ở trẻ em, sau xương.",
+      "kp": 2,
+      "lvl": "nho",
+      "ev": "Da là cơ quan bị ảnh hưởng phổ biến thứ hai, được báo cáo trong 30–60% các trường hợp ở trẻ em, với da là vị trí duy nhất bị ảnh hưởng ở 10% (LCH chỉ ở da) [25]."
+    },
+    {
+      "q": "Nam 45 tuổi có sẩn đóng vảy và loét ở nếp bẹn, lâm sàng giống chàm hoặc vảy nến. Bước nào giúp xác nhận hoặc loại trừ LCH da?",
+      "o": [
+        "Chờ thêm 3 tháng rồi đánh giá lại",
+        "Làm xét nghiệm kháng thể kháng nhân",
+        "Bôi corticosteroid mạnh rồi đánh giá đáp ứng",
+        "Sinh thiết da"
+      ],
+      "a": 3,
+      "e": "LCH da có thể bắt chước chàm, vảy nến, nên sinh thiết da thường cần thiết để xác nhận hoặc loại trừ.",
+      "kp": 3,
+      "lvl": "apdung",
+      "ev": "sinh thiết da thường cần thiết để xác nhận hoặc loại trừ LCH ở da [26]."
+    },
+    {
+      "q": "Bé gái 10 tháng có LCH chỉ ở da, chưa có tổn thương xương hay hạch. Theo nguồn, cần lưu ý nguy cơ nào?",
+      "o": [
+        "Chỉ tái phát tại da, không lan sang cơ quan khác",
+        "Có thể tiến triển thành MS-LCH nguy cơ cao, đôi khi tử vong",
+        "Chuyển dạng thành ung thư biểu mô tế bào vảy",
+        "Tiến triển thành u hạt vàng thiếu niên"
+      ],
+      "a": 1,
+      "e": "LCH chỉ ở da có thể tiến triển thành MS-LCH nguy cơ cao ở một tỷ lệ các trường hợp, nên cần theo dõi.",
+      "kp": 4,
+      "lvl": "apdung",
+      "ev": "Mặt khác, ở một tỷ lệ các trường hợp, bệnh có thể tiến triển thành MS-LCH nguy cơ cao, có thể gây tử vong."
+    },
+    {
+      "q": "Trẻ sơ sinh có tổn thương da LCH chỉ ở da trong 4 tuần đầu đời. Thuật ngữ nào theo nguồn thường được dùng cho tình trạng này?",
+      "o": [
+        "Bệnh Hashimoto–Pritzker (tăng sinh lưới mô bào tự lành)",
+        "Bệnh Letterer–Siwe (thể toàn thân cấp)",
+        "Hội chứng Hand–Schüller–Christian (đa ổ mạn)",
+        "Bệnh mô bào X thể phổi ở người lớn"
+      ],
+      "a": 0,
+      "e": "Ở trẻ sơ sinh đến 4 tuần tuổi, LCH chỉ ở da đôi khi được gọi là bệnh Hashimoto–Pritzker hoặc CSHRH.",
+      "kp": 5,
+      "lvl": "apdung",
+      "ev": "Ở trẻ sơ sinh từ khi sinh ra đến 4 tuần tuổi, LCH chỉ ở da đôi khi được gọi là bệnh Hashimoto–Pritzker hoặc biến thể bệnh tăng sinh lưới mô bào tự lành bẩm sinh (CSHRH)"
+    },
+    {
+      "q": "Trẻ có tổn thương dạng cục ở da nghi LCH. Theo nguồn, cần phân biệt với nhóm bệnh nào?",
+      "o": [
+        "Sarcoidosis, lao da, phong thể nốt",
+        "Lupus da hình đĩa, vảy nến mảng, lichen phẳng",
+        "Viêm mô tế bào, áp-xe, nhọt",
+        "U hạt vàng, bệnh tế bào mast, bệnh ghẻ"
+      ],
+      "a": 3,
+      "e": "Tổn thương dạng cục LCH cần phân biệt với u hạt vàng, bệnh tế bào mast hoặc bệnh ghẻ.",
+      "kp": 6,
+      "lvl": "apdung",
+      "ev": "Các tổn thương dạng cục của LCH cần được phân biệt với các tổn thương không phải LCH như u hạt vàng, bệnh tế bào mast hoặc bệnh ghẻ"
+    },
+    {
+      "q": "Bé 2 tuổi có LCH đơn hệ cơ quan (SS), đang được theo dõi. Theo nguồn, bệnh SS thường diễn tiến thế nào?",
+      "o": [
+        "Có xu hướng tự thoái lui hoặc đáp ứng tốt điều trị hạn chế",
+        "Thường tiến triển dần sang nhiều hệ cơ quan",
+        "Thường cần hóa trị toàn thân kéo dài",
+        "Thường để lại đái tháo nhạt vĩnh viễn"
+      ],
+      "a": 0,
+      "e": "Bệnh nhân SS có xu hướng tự thoái lui hoặc đáp ứng tốt với điều trị hạn chế.",
+      "kp": 7,
+      "lvl": "hieu",
+      "ev": "Bệnh nhân mắc bệnh SS có xu hướng tự thoái lui hoặc đáp ứng tốt với điều trị hạn chế."
+    },
+    {
+      "q": "Bé 3 tuổi có tổn thương da và xương nghi LCH. Nền tảng để chẩn đoán LCH theo nguồn là gì?",
+      "o": [
+        "Cấy mô tổn thương kèm nhuộm Gram",
+        "Định lượng IgE và công thức máu",
+        "Mô học và hóa mô miễn dịch trên sinh thiết",
+        "Soi da kết hợp huyết thanh chẩn đoán"
+      ],
+      "a": 2,
+      "e": "LCH được chẩn đoán dựa trên mô học và nhuộm hóa mô miễn dịch đặc trưng trên mẫu sinh thiết.",
+      "kp": 8,
+      "lvl": "apdung",
+      "ev": "LCH được chẩn đoán dựa trên mô học và nhuộm hóa mô miễn dịch đặc trưng được thực hiện trên mẫu sinh thiết."
+    },
+    {
+      "q": "Bệnh nhân LCH đa ổ cần đánh giá mức lan rộng và đáp ứng điều trị. Theo nguồn, xét nghiệm nhạy nhất để phát hiện tổn thương là gì?",
+      "o": [
+        "Xạ hình xương technetium",
+        "FDG PET/CT",
+        "Siêu âm ổ bụng",
+        "MRI sọ não đơn thuần"
+      ],
+      "a": 1,
+      "e": "FDG PET/CT dường như là xét nghiệm nhạy nhất để phát hiện tổn thương LCH và đánh giá đáp ứng, nhưng cần tính liều bức xạ.",
+      "kp": 9,
+      "lvl": "apdung",
+      "ev": "Chụp cắt lớp phát xạ positron với fluorodeoxyglucose (FDG PET)/CT dường như là xét nghiệm nhạy nhất để phát hiện các tổn thương LCH cũng như đánh giá đáp ứng với điều trị."
+    },
+    {
+      "q": "Bé 8 tháng có LCH chỉ ở da, tổn thương không đau, không chảy máu, không loét, chỉ gây khó chịu về thẩm mỹ. Hướng xử trí theo nguồn là gì?",
+      "o": [
+        "Hóa trị vinblastine và prednisolone ngay",
+        "Cắt bỏ rộng tổn thương",
+        "Theo dõi và tránh điều trị chỉ vì lý do thẩm mỹ",
+        "Xạ trị tại chỗ"
+      ],
+      "a": 2,
+      "e": "Với LCH chỉ ở da, chỉ điều trị khi có đau, chảy máu hoặc loét; không điều trị chỉ vì thẩm mỹ.",
+      "kp": 10,
+      "lvl": "apdung",
+      "ev": "Đối với LCH chỉ ở da, những bệnh nhân nhỏ tuổi này có thể được theo dõi và chỉ điều trị nếu có đau, chảy máu và/hoặc loét."
+    },
+    {
+      "q": "Bé 4 tuổi mắc MS-LCH có tổn thương da. Phác đồ toàn thân được dùng phổ biến nhất theo nguồn là gì?",
+      "o": [
+        "Methotrexate kết hợp prednisolone",
+        "Cytarabine kết hợp vincristine",
+        "Cladribine đơn trị",
+        "Vinblastine kết hợp prednisolone"
+      ],
+      "a": 3,
+      "e": "Phác đồ phổ biến nhất trong MS-LCH là vinblastine kết hợp prednisolone.",
+      "kp": 11,
+      "lvl": "apdung",
+      "ev": "Phác đồ được sử dụng phổ biến nhất là sự kết hợp của vinblastine và prednisolone"
+    },
+    {
+      "q": "Bé 6 tháng có sẩn vàng ở mặt và đầu, mô học thâm nhiễm mô bào nhỏ ở trung bì. Theo nguồn, JXG là gì?",
+      "o": [
+        "Rối loạn tăng sinh mô bào ở nhũ nhi, phần lớn tự thoái lui",
+        "Tăng sinh tế bào Langerhans CD1a+ đa hệ thống",
+        "Tăng sinh tế bào mast ở trung bì",
+        "U lympho tế bào T nguyên phát ở da"
+      ],
+      "a": 0,
+      "e": "JXG là rối loạn tăng sinh của mô bào xảy ra ở thời kỳ nhũ nhi sớm và thời thơ ấu, tự thoái lui trong hầu hết các trường hợp.",
+      "kp": 12,
+      "lvl": "apdung",
+      "ev": "U hạt vàng thiếu niên (JXG) là một rối loạn tăng sinh của các mô bào xảy ra ở thời kỳ nhũ nhi sớm và thời thơ ấu, tự thoái lui trong hầu hết các trường hợp."
+    },
+    {
+      "q": "Bé 1 tuổi có nhiều sẩn vàng (JXG) đã tồn tại vài tháng. Theo nguồn, diễn tiến thường gặp?",
+      "o": [
+        "To dần và loét trong 1–5 năm",
+        "Tồn tại suốt đời không đổi",
+        "Tự thoái lui trong vòng 1–5 năm",
+        "Tiến triển thành LCH đa hệ thống"
+      ],
+      "a": 2,
+      "e": "JXG ở da thường diễn tiến lành tính với sự tự thoái lui của tổn thương trong vòng 1–5 năm.",
+      "kp": 13,
+      "lvl": "hieu",
+      "ev": "JXG, ở da hoặc toàn thân, thường diễn tiến theo một quá trình lành tính với sự tự thoái lui của các tổn thương trong vòng 1–5 năm."
+    },
+    {
+      "q": "Bệnh nhân nam có hạch cổ hai bên không đau, kèm sốt và tăng gammaglobulin máu, nghi bệnh Rosai–Dorfman. Vị trí ngoài hạch phổ biến nhất theo nguồn là gì?",
+      "o": [
+        "Phổi",
+        "Gan",
+        "Da",
+        "Tuyến tụy"
+      ],
+      "a": 2,
+      "e": "Da là vị trí ngoài hạch phổ biến nhất, tìm thấy đơn độc ở 50% bệnh nhân.",
+      "kp": 14,
+      "lvl": "apdung",
+      "ev": "Da là vị trí ngoài hạch phổ biến nhất và được tìm thấy đơn độc ở 50% bệnh nhân (Hình 135-22) [7]."
+    }
+  ],
+  "imgq": [
+    {
+      "id": "c135_05",
+      "img": "c135_05",
+      "kind": "lamsang",
+      "q": "Trẻ sơ sinh có nhiều tổn thương loét ở mặt, sau 6 tuần tổn thương lành. Theo chú thích, sự lành da này đi cùng phát hiện gì?",
+      "o": [
+        "Viêm da cơ địa đơn thuần",
+        "Nhiễm herpes simplex lành tính",
+        "Bệnh mô bào tế bào Langerhans đa hệ thống nguy cơ cao",
+        "Bệnh Darier"
+      ],
+      "a": 2,
+      "e": "Chú thích ghi sự lành tổn thương da được thấy cùng lúc với phát hiện LCH đa hệ thống nguy cơ cao.",
+      "cap": "Hình 135-6: (a) Một trẻ sơ sinh có nhiều tổn thương loét ở mặt và (b) lúc 6 tuần tuổi. Sự lành các tổn thương da được quan sát thấy cùng lúc với việc phát hiện bệnh mô bào tế bào Langerhans đa hệ thống nguy cơ cao.",
+      "ev": "Hình 135-6: (a) Một trẻ sơ sinh có nhiều tổn thương loét ở mặt và (b) lúc 6 tuần tuổi. Sự lành các tổn thương da được quan sát thấy cùng lúc với việc phát hiện bệnh mô bào tế bào Langerhans đa hệ thống nguy cơ cao."
+    },
+    {
+      "id": "c135_01",
+      "img": "c135_01",
+      "kind": "giaiphaubenh",
+      "q": "Mô bệnh học nhuộm CD1a dương tính đặc trưng và langerin ở tế bào chất gợi ý bệnh nào?",
+      "o": [
+        "Viêm da tiết bã",
+        "Bệnh mô bào tế bào Langerhans",
+        "Ung thư biểu mô tế bào đáy",
+        "Bệnh Darier"
+      ],
+      "a": 1,
+      "e": "CD1a dương tính đặc trưng và langerin ở tế bào chất là dấu ấn của tế bào LCH.",
+      "cap": "Hình 135-1: Tổn thương bệnh mô bào tế bào Langerhans (LCH) ở da cho thấy (a) nhuộm CD1a dương tính đặc trưng của tế bào LCH và (b) các tế bào LCH ở da cho thấy nhuộm tế bào chất và bề mặt với langerin.",
+      "ev": "Hình 135-1: Tổn thương bệnh mô bào tế bào Langerhans (LCH) ở da cho thấy (a) nhuộm CD1a dương tính đặc trưng của tế bào LCH và (b) các tế bào LCH ở da cho thấy nhuộm tế bào chất và bề mặt với langerin."
+    },
+    {
+      "id": "c135_22",
+      "img": "c135_22",
+      "kind": "lamsang",
+      "q": "Các nốt cục có vảy tiết nông và sẹo cũ trên mũi theo chú thích gợi ý bệnh nào?",
+      "o": [
+        "Ung thư biểu mô tế bào vảy",
+        "Sarcoma Kaposi",
+        "Mụn trứng cá",
+        "Bệnh Rosai–Dorfman"
+      ],
+      "a": 3,
+      "e": "Chú thích ghi các nốt cục có vảy tiết nông và sẹo cũ trên mũi thuộc bệnh Rosai–Dorfman.",
+      "cap": "Hình 135-22: Bệnh Rosai–Dorfman cho thấy nhiều nốt cục/khối u có vảy tiết nông và sẹo cũ trên mũi.",
+      "ev": "Hình 135-22: Bệnh Rosai–Dorfman cho thấy nhiều nốt cục/khối u có vảy tiết nông và sẹo cũ trên mũi."
+    }
+  ],
+  "gen": "claude-haiku+sonnet"
+}

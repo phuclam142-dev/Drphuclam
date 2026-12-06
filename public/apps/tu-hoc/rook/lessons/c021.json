@@ -1,0 +1,401 @@
+{
+ "ch": 21,
+ "section": 2,
+ "title_vi": "Nguyên lý quang trị liệu",
+ "title_en": "Principles of Phototherapy",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân biệt phổ bước sóng, cơ chế tác dụng và kỹ thuật đo liều bức xạ tử ngoại (NB-UVB, BB-UVB, PUVA, UVA-1, ECP)",
+  "Nắm vững chỉ định chính và các chống chỉ định tuyệt đối/tương đối của quang trị liệu UVB, PUVA, UVA-1 và ECP",
+  "Áp dụng được quy trình xác định MED, MPD, biến số phác đồ liều, bảo vệ mắt và liệu pháp phối hợp hợp lý",
+  "Nhận biết và xử trí đúng các tác dụng không mong muốn cấp tính và mạn tính của từng phương thức quang trị liệu",
+  "Thực hiện đánh giá, giáo dục bệnh nhân, phòng ngừa bỏng, giám sát ung thư da và quản trị lâm sàng an toàn"
+ ],
+ "read": [
+  {
+   "t": "Bức xạ tử ngoại, nguồn nhân tạo, thiết bị và đo liều (Ultraviolet radiation & dosimetry)"
+  },
+  {
+   "t": "Chỉ định quang trị liệu UVB, PUVA và chống chỉ định (Indications & Contraindications)"
+  },
+  {
+   "t": "Chỉ định quang trị liệu UVA-1 (UVA-1 phototherapy indications)"
+  },
+  {
+   "t": "Chỉ định quang hóa trị liệu ngoài cơ thể (Extracorporeal photochemotherapy – ECP)"
+  },
+  {
+   "t": "Thực hiện quang trị liệu UVB, đo MED và biến số phác đồ (Administration of UVB)"
+  },
+  {
+   "t": "Thực hiện PUVA, psoralen, đo MPD, bảo vệ mắt và phối hợp thuốc (Administration of PUVA & combination therapy)"
+  },
+  {
+   "t": "Thực hiện quang trị liệu UVA-1 và quy trình ECP (Administration of UVA-1 and ECP)"
+  },
+  {
+   "t": "Tác dụng không mong muốn cấp tính và mạn tính của UVB, PUVA, UVA-1 và ECP (Adverse effects)"
+  },
+  {
+   "t": "Lựa chọn bệnh nhân, an toàn, giám sát ung thư da và quản trị lâm sàng (Patient safety, surveillance & clinical governance)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phổ bức xạ tử ngoại và cơ chế tác dụng của các phương thức quang trị liệu?",
+   "a": "UVB 280–320 nm (CIE mốc 315 nm), NB-UVB 311–313 nm, UVA 320–400 nm, UVA-1 340–400 nm. UVB mạnh hơn UVA 100–1000 lần trong gây hồng ban và tổn thương DNA; tạo acid cis-urocanic, giảm tế bào Langerhans, tăng Treg, apoptosis lympho T và tế bào sừng. PUVA tạo liên kết chéo DNA, ức chế sao chép DNA, cân bằng Th17/Treg. UVA-1 xuyên sâu trung bì, cảm ứng collagenase mô kẽ, giảm TNF-α và gây apoptosis tế bào T. ECP làm tế bào tua thu nhận kháng nguyên từ lympho apoptosis, kích hoạt miễn dịch đặc hiệu không gây ức chế miễn dịch toàn thân."
+  },
+  {
+   "q": "Nguồn đèn nhân tạo, thiết bị chiếu và nguyên tắc đo liều tử ngoại (DPI)?",
+   "a": "Đèn thường dùng: TL-01 (NB-UVB), TL-12/UV-6 (BB-UVB), TL-09 (UVA PUVA), TL-10 hoặc halogen kim loại (UVA-1). Liều (mJ/cm²) = suất chiếu bức xạ (mW/cm²) × thời gian (giây). Bức xạ kế gắn sẵn trong buồng chiếu không đáng tin cậy (sai khi thay đèn, bám bẩn, che khuất ở người rất béo phì); phải dùng bức xạ kế rời hiệu chuẩn truy nguyên chuẩn quốc gia. DPI đo tại 12 vị trí (ngực, eo, gối; trước, sau, hai bên), phương pháp gián tiếp nhân hệ số hiệu chỉnh 0,8–0,9."
+  },
+  {
+   "q": "Chỉ định UVB và PUVA trong vảy nến và chàm thể tạng?",
+   "a": "Vảy nến là chỉ định phổ biến nhất: NB-UVB (TL-01) hiệu quả hơn BB-UVB và trung bình tương đương PUVA, nguy cơ ung thư da thấp hơn, dùng cho mọi thể trừ thể mủ toàn thân và đỏ da toàn thân (cân nhắc PUVA); mảng dày, lòng bàn tay–chân, bệnh lý móng ưu tiên PUVA vì xuyên sâu hơn. Chàm thể tạng: 70% bệnh nhân giảm nhu cầu steroid bôi ≥1 năm sau NB-UVB; thường bùng phát sớm do nhiệt buồng chiếu; cần mức tăng liều thấp hơn và đợt điều trị dài hơn vảy nến."
+  },
+  {
+   "q": "Chỉ định UVB và PUVA trong CTCL, bạch biến, PLE và các bệnh da khác?",
+   "a": "CTCL (mycosis fungoides): NB-UVB hữu ích giai đoạn mảng dát, PUVA ưu tiên giai đoạn mảng; chú ý các 'vùng ẩn náu' ở nếp gấp. Bạch biến: NB-UVB hiệu quả hơn PUVA nhưng kéo dài nhiều tháng–năm; tổn thương mặt, mới khởi phát, còn lông/tóc sắc tố đáp ứng tốt hơn đầu chi. PLE: giải mẫn cảm bằng NB-UVB/PUVA 15 buổi (3 lần/tuần × 5 tuần) vào mùa xuân; ~50% kích phát ban, xử trí bằng steroid bôi và giảm liều. Vảy phấn đỏ nang lông (PRP) chỉ dùng PUVA (bùng phát khi dùng UVB)."
+  },
+  {
+   "q": "Chống chỉ định tuyệt đối và tương đối đối với quang trị liệu UVB và PUVA?",
+   "a": "Chống chỉ định tuyệt đối: hội chứng bớt loạn sản, lupus ban đỏ hệ thống, viêm da cơ, hội chứng ung thư da di truyền (khô da sắc tố, Gorlin), Bloom, Cockayne, đang dùng thuốc ức chế miễn dịch đường uống đặc hiệu (azathioprine, ciclosporin, mycophenolate mofetil, tacrolimus), không tuân thủ an toàn hoặc không thể đứng/bệnh tim phổi nặng. Tương đối: <16 tuổi, tiền sử/hiện tại NMSC hoặc u hắc tố, phơi nhiễm arsenic/xạ trị, tổn thương tiền ác tính, động kinh do ánh sáng, pemphigoid/pemphigus; chỉ áp dụng cho PUVA đường uống: mang thai, đục thủy tinh thể, suy gan đáng kể."
+  },
+  {
+   "q": "Chỉ định chính và mức liều của quang trị liệu UVA-1?",
+   "a": "UVA-1 (340–400 nm) hữu ích trong xơ cứng bì khu trú (morphoea) và xơ cứng bì hệ thống tiến triển/hạn chế vận động (liều trung bình 30–60 J/cm² vượt trội NB-UVB), chàm/sẩn ngứa thể tạng kháng trị (liều trung bình/cao vượt trội liều thấp), CTCL giai đoạn sớm hoặc thể hướng nang lông. Nghịch lý: UVA-1 liều rất thấp (~6 J/cm²) có bằng chứng giảm hoạt tính bệnh ở lupus ban đỏ hệ thống và cũng dùng cho LE da bán cấp/thể sưng nề."
+  },
+  {
+   "q": "Quy trình, biến số phác đồ và chỉ định của quang hóa trị liệu ngoài cơ thể (ECP)?",
+   "a": "ECP gồm 3 giai đoạn: tách bạch cầu tạo lớp áo bạch cầu (buffy coat), trộn nước muối + 8-MOP chiếu UVA 1–2 J/cm², truyền trả lại. Không cần đo MPD và không tăng liều; thực hiện 2–3 ngày liên tiếp mỗi tháng (hoặc mỗi 2–3 tuần với GVHD), duy trì tối thiểu 6 tháng trước khi đánh giá thất bại. Là điều trị bước 1 cho CTCL thể đỏ da toàn thân (gồm hội chứng Sézary) và có hiệu quả cao trong GVHD cấp (đáp ứng da 84%) và mạn tính (74%), giúp tiết kiệm steroid."
+  },
+  {
+   "q": "Thực hiện quang trị liệu UVB: đo MED và các biến số phác đồ?",
+   "a": "MED đọc sau 24 giờ (tại Anh là liều gây hồng ban vừa đủ nhận biết), tương quan kém với típ da nên giúp tránh quá/thiếu liều và phát hiện nhạy cảm ánh sáng bất thường. Liều khởi đầu thường 50–70% MED. Mức tăng liều 20% gây ít hơn 50% đợt hồng ban phải hoãn điều trị so với mức tăng 40% (giảm còn 10% nếu hồng ban đáng kể). Tần suất 3 lần/tuần ưu tiên hơn 5 lần/tuần ở típ da I–III; vảy nến thường sạch sau 20–25 buổi (mảng khu trú nhắm đích 2–6× MED có thể sạch sau 5–6 buổi)."
+  },
+  {
+   "q": "Thực hiện PUVA: thuốc psoralen, đo MPD, tần suất và bảo vệ mắt?",
+   "a": "8-MOP 0,6 mg/kg (hoặc 25 mg/m²) uống trước 2h cùng ăn nhẹ; 5-MOP 1,2 mg/kg (50 mg/m²) trước 2–2,5h giúp giảm buồn nôn. PUVA ngâm tắm 2,6 mg/L ngâm 15 phút chiếu ngay; bàn tay/chân chờ 30 phút. MPD đọc sau 72–96 giờ; khởi đầu 40% (tại chỗ) đến 70% (uống) MPD (ngâm tắm luôn dựa vào MPD). Chiếu 2 lần/tuần vì hồng ban PUVA xuất hiện muộn. Uống psoralen phải đeo kính chắn UVA (UV400) ≥12 giờ (24 giờ ở trẻ em, đục thủy tinh thể, chàm thể tạng)."
+  },
+  {
+   "q": "Nguyên tắc liệu pháp phối hợp thuốc bôi và thuốc toàn thân với quang trị liệu?",
+   "a": "Dẫn xuất vitamin D (calcipotriol) và tazarotene giúp sạch vảy nến nhanh và giảm liều UV tích lũy; calcipotriol phải bôi SAU chiếu vì không bền với tia UV. Cần tránh thuốc ức chế calcineurin bôi tại chỗ (tacrolimus, pimecrolimus). Phối hợp retinoid đường uống (Re-PUVA, Re-UVB) tăng hiệu quả, tiết kiệm liều và bảo vệ chống ung thư da; CTCL phối hợp PUVA/ECP với interferon hoặc bexarotene. Tránh phối hợp đồng thời thuốc ức chế miễn dịch toàn thân (nhất là ciclosporin) vì nguy cơ ung thư da bùng phát nhiều ổ."
+  },
+  {
+   "q": "Các tác dụng không mong muốn cấp tính của UVB và PUVA?",
+   "a": "UVB: hồng ban đạt đỉnh 12–24 giờ (xử trí nhẹ bằng steroid bôi, dưỡng ẩm, tạm ngưng chiếu rồi tăng liều thấp hơn); phồng rộp tại mảng vảy nến giữa liệu trình thường không triệu chứng; ngứa do khô da; tái hoạt HSV môi; bùng phát PLE; giảm folate (phụ nữ tuổi sinh đẻ nên bổ sung folate). PUVA: đỉnh hồng ban muộn (uống 72–120h, bôi 96–144h), bỏng hay gặp hơn ở PUVA tại chỗ, ly móng do ánh sáng, buồn nôn, bọng nước đầu chi/khởi phát pemphigoid, và đau do PUVA đặc ứng (chống chỉ định tiếp tục hay dùng lại PUVA)."
+  },
+  {
+   "q": "Các tác dụng không mong muốn mạn tính của PUVA, UVB và UVA-1?",
+   "a": "PUVA gây lão hóa da lan tỏa, dày sừng PUVA và đốm nâu PUVA (tế bào hắc tố không điển hình ở típ da I/II, có đột biến BRAF T1799A); tăng nguy cơ SCC phụ thuộc liều (cả SCC vùng sinh dục gấp 16 lần nếu >240 buổi) với đột biến p53 đặc hiệu PUVA là đảo chuyển T→A bên cạnh C→T/CC→TT; giới hạn suốt đời PUVA 150–200 buổi hoặc 1000–1500 J/cm², tránh duy trì. UVA-1 có hồng ban hai pha (15–60 phút và 8–24h), gây dimer pyrimidine cyclobutan (CPD) và tổn thương DNA oxy hóa trên động vật."
+  },
+  {
+   "q": "Đánh giá bệnh nhân, phòng ngừa bỏng và an toàn cho nhân viên y tế?",
+   "a": "Ghi nhận đầy đủ thuốc/thảo dược hoạt tính quang học (thiazide, quinine, NSAID, chẹn kênh calci, phenothiazine, cỏ ban Âu). Hướng dẫn bệnh nhân giữ kiểu tóc nhất quán, không dùng hương liệu/tắm nắng/giường tắm nắng, nam che vùng sinh dục, đeo kính chắn UV. Bệnh nhân béo phì cần liều khởi đầu thấp hơn vì vú, mông, bụng gần đèn. Thay nhiều bóng đèn cùng lúc phải xếp xen kẽ cách quãng và đo lại suất chiếu. Nhân viên phải tắt đèn trước khi mở cửa vào buồng (hoặc mặc đồ bảo hộ, kính, tấm chắn mặt, SPF >30 khi đo liều)."
+  },
+  {
+   "q": "Theo dõi và giám sát ung thư da dài hạn sau quang trị liệu?",
+   "a": "Các bệnh nhân vượt ngưỡng phơi nhiễm tích lũy tối đa (PUVA >150–200 lần chiếu hoặc >1000–1500 J/cm², hoặc UVB >500 lần chiếu theo khuyến cáo của BAD) cần được khám da định kỳ hàng năm để phát hiện sớm tổn thương tiền ác tính và ác tính, đặc biệt ở người có típ da I/II hoặc các yếu tố nguy cơ khác. PUVA ngâm tắm tuy chưa thấy tăng ung thư da nhưng tạo nồng độ psoralen thượng bì cao hơn đường uống nên vẫn cần cảnh giác theo dõi."
+  },
+  {
+   "q": "Quản trị lâm sàng và yêu cầu thiết lập đơn vị quang trị liệu?",
+   "a": "Bỏng da sau quang trị liệu là nguyên nhân hàng đầu kiện bồi thường sơ suất y khoa trong da liễu. Cần đội ngũ đa chuyên ngành (bác sĩ da liễu phụ trách, điều dưỡng trưởng, nhà vật lý y sinh), phiếu chuyển tuyến chuẩn, đồng thuận sau giải thích, hồ sơ liều và sự cố bất lợi để rút kinh nghiệm, kiểm định (audit) định kỳ, đánh giá rủi ro hàng năm tuân thủ giới hạn phơi nhiễm (ELV) theo AORD, và thiết bị chứng nhận CE được hiệu chuẩn liên kết chuẩn quốc gia."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Điểm khác biệt chính về cơ chế miễn dịch giữa quang hóa trị liệu ngoài cơ thể (ECP) và các phương pháp quang trị liệu chiếu da trực tiếp như PUVA hay UVB là gì?",
+   "o": [
+    "ECP chỉ tác động trực tiếp lên tế bào sừng thượng bì thông qua quá trình chết theo chương trình",
+    "ECP kích hoạt đáp ứng miễn dịch đặc hiệu mà không gây ức chế miễn dịch toàn thân",
+    "ECP dùng tia UVA-1 xuyên sâu trung bì để cảm ứng collagenase mô kẽ và giảm TNF-α",
+    "ECP tạo liên kết chéo DNA trực tiếp trên toàn bộ tế bào lympho đang lưu hành trong da"
+   ],
+   "a": 1,
+   "e": "Trong ECP, các tế bào tua thu nhận kháng nguyên từ tế bào lympho chết theo chương trình để kích hoạt đáp ứng miễn dịch đặc hiệu mà không gây ức chế miễn dịch toàn thân. UVB tác động tại da; UVA-1 cảm ứng collagenase mô kẽ và giảm TNF-α; PUVA gây liên kết chéo DNA và ức chế miễn dịch.",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "Quang tách ngoài cơ thể dẫn đến việc các tế bào tua (dendritic cells) thu nhận kháng nguyên từ các tế bào lympho chết theo chương trình, từ đó kích hoạt một đáp ứng miễn dịch đặc hiệu mà không gây ức chế miễn dịch toàn thân."
+  },
+  {
+   "q": "Khi hiệu chuẩn suất chiếu cho buồng chiếu UVB toàn thân mới thay bóng đèn, vì sao không nên dựa vào máy đo bức xạ tích hợp sẵn trong buồng chiếu để tính thời gian điều trị?",
+   "o": [
+    "Máy gắn sẵn chỉ đo được phổ UVA-1 mà không nhận diện được bước sóng TL-01",
+    "Máy gắn sẵn chỉ ước tính tổng liều cuối buổi chứ không đo được suất chiếu (mW/cm²) để tính thời gian",
+    "Máy gắn sẵn dễ sai lệch khi thay đèn, bám bẩn hoặc bị che khuất ở người rất béo phì",
+    "Máy gắn sẵn cho kết quả thay đổi tùy theo típ da quang học và giá trị MED của từng người"
+   ],
+   "a": 2,
+   "e": "Máy đo bức xạ gắn sẵn trong buồng chiếu không đáng tin cậy vì cho kết quả sai khi thay bóng đèn nếu không được làm sạch hoặc bị che khuất ở bệnh nhân rất béo phì; phải đo bằng máy đo bức xạ hiệu chuẩn truy nguyên chuẩn quốc gia.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Chúng có thể cho kết quả đo không chính xác khi thay bóng đèn tuýp nếu máy đo bức xạ không được làm sạch hoặc nếu xảy ra hiện tượng che khuất đối với những bệnh nhân rất béo phì."
+  },
+  {
+   "q": "Nam 28 tuổi bị vảy nến thể mảng mạn tính mức độ trung bình–nặng, chưa từng quang trị liệu. Khi lựa chọn giữa NB-UVB và PUVA làm điều trị bước một, ưu thế nổi bật nhất của NB-UVB là gì?",
+   "o": [
+    "Nguy cơ gây ung thư da thấp hơn, dễ thực hiện hơn và thời gian chiếu ngắn hơn",
+    "Thời gian thuyên giảm kéo dài hơn rõ rệt và tỷ lệ tái phát thấp hơn PUVA",
+    "Xuyên sâu xuống trung bì hơn PUVA nên phù hợp hơn cho mảng dày và móng",
+    "Có thể điều trị hiệu quả cả thể vảy nến mủ toàn thân và thể đỏ da toàn thân"
+   ],
+   "a": 0,
+   "e": "NB-UVB có hiệu quả trung bình tương đương PUVA trong vảy nến nhưng nguy cơ ung thư da thấp hơn, dễ thực hiện và thời gian chiếu ngắn hơn. PUVA xuyên sâu hơn (phù hợp mảng dày, lòng bàn tay–chân, móng), tỷ lệ tái phát thấp hơn và cân nhắc cho thể mủ toàn thân hoặc đỏ da toàn thân.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "UVB nhìn chung được ưu tiên sử dụng hơn PUVA: phương pháp này có nguy cơ gây ung thư da thấp hơn so với PUVA, dễ thực hiện hơn và, với thời gian chiếu ngắn hơn, tạo điều kiện điều trị được lưu lượng bệnh nhân lớn hơn."
+  },
+  {
+   "q": "Nữ 34 tuổi bị bạch biến có các dát mất sắc tố ở mặt, cổ và mu bàn tay; phần lớn lông trên tổn thương vùng mặt vẫn còn sắc tố. Khi tư vấn tiên lượng đáp ứng với NB-UVB, nhận định nào chính xác nhất?",
+   "o": [
+    "Tổn thương vùng mu bàn tay đáp ứng nhanh hơn vùng mặt nhờ lớp sừng mỏng hơn",
+    "PUVA đường uống luôn đạt tỷ lệ tái tạo sắc tố cao hơn NB-UVB ở mọi vị trí",
+    "Sự rám nắng ở vùng da lành giúp che mờ tương phản rõ rệt ở người típ da sẫm màu",
+    "Tổn thương ở mặt, mới khởi phát và còn lông có sắc tố đáp ứng tốt hơn vùng đầu chi"
+   ],
+   "a": 3,
+   "e": "Trong bạch biến, các tổn thương ở mặt, mới khởi phát, phạm vi giới hạn, có lông/tóc còn sắc tố hoặc không phải đầu chi đáp ứng tốt hơn; vùng đầu chi đáp ứng kém hơn. NB-UVB hiệu quả hơn PUVA và rám nắng da lành làm phóng đại tương phản ở típ da sẫm.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Các vùng tổn thương có xu hướng đáp ứng tốt hơn với ánh sáng bao gồm những thương tổn ở mặt và những thương tổn mới khởi phát, có phạm vi giới hạn, có chứa lông/tóc còn sắc tố hoặc ở các vị trí không phải đầu chi."
+  },
+  {
+   "q": "Nam 55 tuổi bị vảy nến mảng lan rộng, đang uống ciclosporin sau ghép thận và mắc hội chứng bớt loạn sản. Khi đánh giá chỉ định quang trị liệu UVB hoặc PUVA, quyết định nào phù hợp nhất?",
+   "o": [
+    "Có thể chỉ định NB-UVB với liều khởi đầu 50% MED và theo dõi hồng ban sát sao",
+    "Chống chỉ định tuyệt đối quang trị liệu UVB và PUVA ở bệnh nhân này",
+    "Ưu tiên PUVA ngâm tắm vì không gây hấp thu psoralen vào tuần hoàn toàn thân",
+    "Chỉ chống chỉ định tương đối nếu bệnh nhân có thêm tiền sử đục thủy tinh thể"
+   ],
+   "a": 1,
+   "e": "Hội chứng bớt loạn sản và việc đang dùng đồng thời thuốc ức chế miễn dịch đường uống đặc hiệu (azathioprine, ciclosporin, mycophenolate mofetil, tacrolimus) đều là chống chỉ định tuyệt đối đối với cả UVB và PUVA.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Chống chỉ định tuyệt đối - Hội chứng bớt loạn sản (dysplastic naevus syndrome)... - Đang dùng đồng thời thuốc ức chế miễn dịch đường uống đặc hiệu: azathioprine, ciclosporin, mycophenolate mofetil và tacrolimus"
+  },
+  {
+   "q": "Nữ 38 tuổi bị xơ cứng bì khu trú (morphoea) đang tiến triển, gây dày cứng da nhiều vùng thân mình và hạn chế vận động khớp vai. Phương thức quang trị liệu nào có bằng chứng vượt trội hơn để lựa chọn tại trung tâm chuyên khoa?",
+   "o": [
+    "Quang trị liệu UVB dải hẹp (TL-01) ba lần mỗi tuần",
+    "Quang trị liệu UVB nhắm đích bằng laser excimer 308 nm",
+    "Quang trị liệu UVA-1 liều trung bình (30–60 J/cm²)",
+    "Quang hóa trị liệu ngoài cơ thể (ECP) mỗi tháng một lần"
+   ],
+   "a": 2,
+   "e": "Trong xơ cứng bì khu trú và xơ cứng bì hệ thống tiến triển/gây hạn chế vận động, UVA-1 liều trung bình đã được chứng minh vượt trội hơn NB-UVB nhờ xuyên sâu trung bì, cảm ứng collagenase và làm mềm vùng da xơ cứng.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Có bằng chứng về tính hữu ích của UVA-1 trong điều trị tình trạng xơ cứng da ở bệnh xơ cứng bì khu trú (morphoea) và xơ cứng bì hệ thống (systemic sclerosis), đặc biệt nếu bệnh đang tiến triển, có triệu chứng và/hoặc gây hạn chế vận động... UVA-1 ở liều trung bình đã được chứng minh là vượt trội hơn so với NB-UVB... liều trung bình (30–60 J/cm2)"
+  },
+  {
+   "q": "Nam 64 tuổi mắc u lympho tế bào T ở da thể đỏ da toàn thân (hội chứng Sézary), hệ miễn dịch còn đủ năng lực, có tế bào Sézary lưu hành trong máu và không có hạch to dạng khối lớn. Liệu pháp bước một được khuyến cáo là:",
+   "o": [
+    "Quang hóa trị liệu ngoài cơ thể (ECP)",
+    "Quang trị liệu UVB dải rộng (BB-UVB)",
+    "Quang trị liệu UVA-1 liều trung bình",
+    "Quang trị liệu UVB dải hẹp (TL-01) đơn trị ba lần mỗi tuần"
+   ],
+   "a": 0,
+   "e": "ECP được khuyến cáo là điều trị bước 1 cho CTCL thể đỏ da toàn thân (gồm hội chứng Sézary); bệnh nhân có thời gian bệnh ngắn, CD8+ gần bình thường, miễn dịch còn đủ năng lực, có tế bào Sézary lưu hành và không có hạch lớn đáp ứng tốt nhất.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "ECP được khuyến cáo là điều trị bước 1 (lựa chọn hàng đầu) cho CTCL thể đỏ da toàn thân... Quang hóa trị liệu ngoài cơ thể được cấp phép để điều trị CTCL, đặc biệt ở những bệnh nhân có bệnh ở giai đoạn đỏ da toàn thân, bao gồm cả những người mắc hội chứng Sézary. Những bệnh nhân đáp ứng tốt nhất là những người có thời gian mắc bệnh ngắn hơn, có số lượng tế bào CD8+ gần mức bình thường, có hệ miễn dịch còn đủ năng lực (immunocompetent), có các tế bào Sézary lưu hành trong máu và không có hạch to dạng khối lớn (bulky lymphadenopathy) hoặc tổn thương cơ quan chính."
+  },
+  {
+   "q": "Nam 40 tuổi có típ da quang học II chuẩn bị bắt đầu NB-UVB điều trị vảy nến. So với phác đồ mức tăng liều 40% mỗi buổi, việc áp dụng phác đồ mức tăng liều 20% mang lại lợi ích lâm sàng chính nào?",
+   "o": [
+    "Giúp rút ngắn số lần chiếu làm sạch tổn thương xuống còn dưới 10 buổi",
+    "Cho phép bỏ qua bước đo MED ban đầu mà vẫn loại trừ nhạy cảm ánh sáng",
+    "Tăng hiệu quả làm sạch mảng dày lòng bàn tay tương đương với PUVA",
+    "Dẫn đến ít hơn 50% các đợt hồng ban đòi hỏi phải trì hoãn điều trị"
+   ],
+   "a": 3,
+   "e": "Nghiên cứu so sánh phác đồ mức tăng liều thấp (20%) với mức tăng liều cao (40%) cho thấy mức tăng 20% dẫn đến ít hơn 50% các đợt hồng ban đòi hỏi phải trì hoãn điều trị; nên giảm xuống 10% nếu xuất hiện hồng ban đáng kể.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Việc so sánh một phác đồ mức tăng liều thấp (20%) với một phác đồ mức tăng liều cao (40%) cho thấy phác đồ đầu dẫn đến ít hơn 50% các đợt hồng ban đòi hỏi phải trì hoãn điều trị."
+  },
+  {
+   "q": "Nam 46 tuổi được điều trị PUVA đường uống bằng 8-MOP (0,6 mg/kg) cho vảy nến mảng kháng trị. Sau hai buổi đầu, bệnh nhân buồn nôn dữ dội dù đã uống thuốc cùng bữa ăn nhẹ. Cách điều chỉnh phù hợp nhất là:",
+   "o": [
+    "Tăng tần suất chiếu lên ba lần mỗi tuần để sớm hoàn tất liệu trình",
+    "Chuyển sang 5-methoxypsoralen (5-MOP) hoặc PUVA tại chỗ",
+    "Giảm liều 8-MOP xuống một nửa và đọc lại kết quả MPD sau 24 giờ",
+    "Uống 8-MOP vào lúc bụng đói hoàn toàn và rút ngắn thời gian chờ xuống 30 phút"
+   ],
+   "a": 1,
+   "e": "Buồn nôn là tác dụng phụ thường gặp khi uống 8-MOP; nếu dùng kèm bữa ăn nhẹ hoặc chống nôn chưa đủ, chuyển sang 5-MOP hoặc PUVA tại chỗ giúp khắc phục. Không tăng PUVA lên 3 lần/tuần vì dễ bỏng; MPD đọc sau 72–96h.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Buồn nôn là một tác dụng không mong muốn thường gặp ở những bệnh nhân được điều trị bằng PUVA dùng 8-MOP đường uống. Tình trạng này có thể được giảm bớt bằng cách uống psoralen cùng một bữa ăn nhẹ hoặc sử dụng thuốc chống nôn. Ngoài ra, việc chuyển sang 5-MOP hoặc PUVA tại chỗ có thể giúp ích."
+  },
+  {
+   "q": "Nữ 42 tuổi đang chiếu NB-UVB ba lần mỗi tuần điều trị vảy nến thể mảng và được phối hợp thêm calcipotriol bôi tại chỗ để giảm tổng liều UV tích lũy. Thời điểm sử dụng calcipotriol đúng nhất trong ngày chiếu đèn là:",
+   "o": [
+    "Bôi ngay trước khi vào buồng chiếu khoảng 30 phút để tăng hấp thu tia UV",
+    "Chỉ bôi vào buổi sáng các ngày không chiếu đèn và tránh bôi trong ngày chiếu",
+    "Bôi sau khi đã hoàn tất buổi chiếu tia UV trong ngày",
+    "Thay thế bằng tacrolimus bôi tại chỗ trước khi chiếu để tránh mất hoạt tính do tia UV"
+   ],
+   "a": 2,
+   "e": "Các dẫn xuất vitamin D như calcipotriol không bền vững nếu tiếp xúc bức xạ UV nên tốt nhất bôi sau khi phơi nhiễm tia UV. Cần tránh dùng thuốc điều hòa miễn dịch bôi tại chỗ (tacrolimus, pimecrolimus) trong quang trị liệu.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Các dẫn xuất vitamin D tốt nhất nên được sử dụng sau khi phơi nhiễm tia UV vì chúng không bền vững nếu tiếp xúc với bức xạ UV."
+  },
+  {
+   "q": "Nam 50 tuổi đang điều trị PUVA đường uống cho bệnh vảy nến xuất hiện cơn đau sâu dữ dội kéo dài nhiều tuần dù không có dấu hiệu hồng ban hay bỏng rõ. Hướng xử trí tiếp theo đối với liệu pháp PUVA là gì?",
+   "o": [
+    "Ngừng PUVA và chống chỉ định tiếp tục hoặc lặp lại PUVA trong tương lai",
+    "Giữ nguyên liều UVA và chuyển từ 8-MOP sang ngâm tắm TMP",
+    "Tạm nghỉ 1 tuần rồi tiếp tục PUVA với mức tăng liều 10% mỗi buổi",
+    "Tiếp tục PUVA với liều giảm 50% sau khi phối hợp thêm gabapentin hoặc capsaicin bôi"
+   ],
+   "a": 0,
+   "e": "Đau do PUVA (PUVA pain) là tác dụng không mong muốn đặc ứng nặng không tương quan độc tính quang học, xử trí khó khăn (gabapentin, phenytoin, capsaicin...) và việc tiếp tục hoặc dùng thêm PUVA trong tương lai bị chống chỉ định vì tái phát rất phổ biến.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Một tác dụng không mong muốn đặc ứng hiếm gặp nhưng nặng là đau do PUVA (PUVA pain), có thể kéo dài hàng tuần hoặc hàng tháng và dường như không tương quan với độc tính quang học của PUVA... Việc tiếp tục PUVA hoặc dùng thêm các đợt điều trị trong tương lai đều bị chống chỉ định vì tình trạng tái phát đau là rất phổ biến."
+  },
+  {
+   "q": "Phân tích đột biến gen p53 trong các khối ung thư biểu mô tế bào vảy (SCC) phát sinh ở bệnh nhân điều trị PUVA cho thấy kiểu đột biến đặc hiệu riêng cho PUVA là loại nào?",
+   "o": [
+    "Chuyển đổi C thành T tại các vị trí dipyrimidine",
+    "Đột biến cặp đôi CC thành TT ở lớp đáy",
+    "Đột biến điểm BRAF T1799A ở tế bào hắc tố",
+    "Đảo chuyển T thành A (T to A transversions)"
+   ],
+   "a": 3,
+   "e": "Các đột biến p53 được phát hiện ở 65% khối SCC do PUVA, gồm đột biến đặc hiệu cho PUVA là đảo chuyển T thành A (T to A transversions) bên cạnh đột biến 'dấu vân tay' C→T hoặc CC→TT của ánh nắng/UVB. Đột biến BRAF T1799A gặp trong đốm nâu PUVA.",
+   "kp": 11,
+   "lvl": "nho",
+   "ev": "Kiểu đột biến không chỉ bao gồm các đột biến đặc hiệu cho PUVA (đảo chuyển T thành A [T to A transversions]) mà còn cả các đột biến 'dấu vân tay' ('fingerprint' mutations), tương tự như được thấy sau khi phơi nhiễm ánh nắng mặt trời và liệu pháp UVB (tức là các đột biến C thành T hoặc CC thành TT)."
+  },
+  {
+   "q": "Vì sao bệnh nhân béo phì khi điều trị trong buồng chiếu UV toàn thân thường cần quy trình điều chỉnh với liều khởi đầu thấp hơn?",
+   "o": [
+    "Bệnh nhân béo phì có ngưỡng MED cao hơn hẳn nên dễ bị thiếu liều tại da đầu",
+    "Các vùng như vú, mông và bụng nằm gần bóng đèn hơn nên dễ bị bỏng hơn",
+    "Tích tụ psoralen ở lớp mỡ dưới da kéo dài thời gian bán thải lên trên 72 giờ",
+    "Hệ số hiệu chỉnh DPI ở người béo phì phải tăng từ 0,8–0,9 lên 1,5 làm tăng thời gian chiếu"
+   ],
+   "a": 1,
+   "e": "Ở bệnh nhân béo phì, các vùng như vú, mông và bụng nằm gần các bóng đèn trong buồng chiếu hơn nên nhận cường độ bức xạ cao hơn và tăng nguy cơ bỏng, đòi hỏi liều khởi đầu thấp hơn.",
+   "kp": 12,
+   "lvl": "hieu",
+   "ev": "Bệnh nhân béo phì có thể cần một quy trình điều trị điều chỉnh, tức là liều khởi đầu thấp hơn, vì các vùng như vú, mông và bụng nằm gần bóng đèn hơn"
+  },
+  {
+   "q": "Theo Tài liệu Hướng dẫn và Tiêu chuẩn Dịch vụ cho các Đơn vị Quang trị liệu của Hiệp hội Bác sĩ Da liễu Anh (BAD), ngưỡng tổng số lần chiếu UVB cần rà soát khám da định kỳ hàng năm để tầm soát ung thư da là bao nhiêu?",
+   "o": [
+    "Trên 150 lần chiếu UVB",
+    "Trên 250 lần chiếu UVB",
+    "Trên 500 lần chiếu UVB",
+    "Trên 1000 lần chiếu UVB"
+   ],
+   "a": 2,
+   "e": "BAD khuyến cáo ngưỡng >500 lần chiếu UVB để rà soát tầm soát ung thư da hàng năm (trong khi ngưỡng tối đa suốt đời khuyến cáo cho PUVA là 150–200 lần chiếu hoặc 1000–1500 J/cm²).",
+   "kp": 13,
+   "lvl": "nho",
+   "ev": "Tài liệu Hướng dẫn và Tiêu chuẩn Dịch vụ cho các Đơn vị Quang trị liệu của Hiệp hội Bác sĩ Da liễu Anh (British Association of Dermatologists – BAD) đã khuyến cáo ngưỡng >500 lần chiếu UVB để rà soát tầm soát ung thư da. Khuyến cáo rằng những bệnh nhân vượt quá các ngưỡng phơi nhiễm tối đa này nên được khám da định kỳ hàng năm để phát hiện các tổn thương da tiền ác tính và ác tính."
+  },
+  {
+   "q": "Trong công tác quản trị lâm sàng của một đơn vị quang trị liệu da liễu, biến cố nào là nguyên nhân hàng đầu dẫn đến các vụ kiện đòi bồi thường do sơ suất y khoa và cần biện pháp quản lý rủi ro định kỳ nào?",
+   "o": [
+    "Bỏng da sau quang trị liệu; đánh giá rủi ro phơi nhiễm UV ít nhất mỗi năm một lần",
+    "Đục thủy tinh thể do PUVA; đo lại khúc xạ mắt cho toàn bộ bệnh nhân mỗi tháng",
+    "Suy giảm acid folic máu; định lượng folate huyết thanh trước mỗi lần tăng liều",
+    "Tái hoạt herpes simplex môi; hội chẩn đa chuyên ngành trước mỗi ca có mụn rộp"
+   ],
+   "a": 0,
+   "e": "Bỏng da thứ phát sau quang trị liệu là nguyên nhân hàng đầu dẫn đến kiện bồi thường sơ suất y khoa trong da liễu; đơn vị quang trị liệu cần đánh giá rủi ro chính thức các mối nguy tiềm ẩn (nhất là phơi nhiễm UV vô ý) ít nhất mỗi năm một lần.",
+   "kp": 14,
+   "lvl": "hieu",
+   "ev": "Bỏng da thứ phát sau quang trị liệu là nguyên nhân hàng đầu dẫn đến các vụ kiện đòi bồi thường do sơ suất y khoa trong chuyên ngành da liễu... Cần tiến hành đánh giá rủi ro chính thức đối với các mối nguy tiềm ẩn trong đơn vị quang trị liệu, đặc biệt là nguy cơ phơi nhiễm vô ý với bức xạ UV, ít nhất mỗi năm một lần."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c021_05",
+   "img": "c021_05",
+   "kind": "lamsang",
+   "q": "Bệnh nhân vảy nến vùng lưng đáp ứng sạch thương tổn rõ rệt sau liệu pháp UVB dải hẹp (TL-01). Với tần suất chuẩn ba lần mỗi tuần, số lần chiếu thông thường để đạt được sự làm sạch thương tổn vảy nến là khoảng bao nhiêu?",
+   "o": [
+    "5–6 lần điều trị",
+    "20–25 lần điều trị",
+    "45–50 lần điều trị",
+    "80–100 lần điều trị"
+   ],
+   "a": 1,
+   "e": "Làm sạch thương tổn vảy nến toàn thân bằng NB-UVB thường đạt được sau 20–25 lần điều trị (5–6 lần chỉ áp dụng với thiết bị nhắm đích mảng khu trú dùng liều gấp 2–6 lần MED).",
+   "cap": "Hình 21.5: Bệnh vảy nến ảnh hưởng đến vùng lưng của bệnh nhân (a) trước và (b) sau liệu pháp UVB dải hẹp (TL-01), cho thấy hiệu quả của phương pháp điều trị. Tái bản với sự cho phép của British Dermatological Nursing Group.",
+   "ev": "Việc làm sạch thương tổn vảy nến thường có thể đạt được với 20–25 lần điều trị, mặc dù có thể cần các đợt điều trị kéo dài hơn, đặc biệt đối với bệnh dai dẳng khó trị."
+  },
+  {
+   "id": "c021_06",
+   "img": "c021_06",
+   "kind": "lamsang",
+   "q": "Hình ảnh cho thấy bệnh chàm thể tạng hai chân cải thiện rõ sau liệu pháp UVB dải hẹp. So với phác đồ điều trị bệnh vảy nến, việc sử dụng NB-UVB cho chàm thể tạng có điểm khác biệt lâm sàng nào?",
+   "o": [
+    "Cần mức tăng liều cao hơn và đợt điều trị ngắn hơn rõ rệt",
+    "Phải phối hợp đồng thời tacrolimus bôi tại chỗ để ngăn bùng phát sớm",
+    "Cần mức tăng liều thấp hơn và các đợt điều trị kéo dài hơn",
+    "Bắt buộc khởi đầu bằng PUVA trước khi chuyển sang NB-UVB"
+   ],
+   "a": 2,
+   "e": "Ở bệnh nhân chàm thể tạng điều trị NB-UVB, dễ có đợt bùng phát sớm (thường do nhiệt buồng chiếu), do đó thường cần mức tăng liều thấp hơn và các đợt điều trị kéo dài hơn so với phác đồ dùng cho vảy nến.",
+   "cap": "Hình 21.6: Bệnh chàm thể tạng ảnh hưởng đến hai chân của bệnh nhân (a) trước và (b) sau liệu pháp UVB dải hẹp.",
+   "ev": "Thường cần mức tăng liều thấp hơn và các đợt điều trị kéo dài hơn so với phác đồ dùng cho bệnh vảy nến."
+  },
+  {
+   "id": "c021_12",
+   "img": "c021_12",
+   "kind": "lamsang",
+   "q": "Bệnh nhân bị bỏng vùng thân dưới trong quá trình điều trị NB-UVB do tụt quần lót làm phơi nhiễm vùng da trước đó được che chắn. Hồng ban do UVB gây ra thường đạt đỉnh ở thời điểm nào và xử trí mức độ nhẹ ra sao?",
+   "o": [
+    "Đạt đỉnh sau 12–24 giờ; tạm ngưng chiếu, bôi kem corticosteroid và dưỡng ẩm",
+    "Đạt đỉnh sau 72–96 giờ; tiếp tục chiếu bình thường với mức tăng liều 20%",
+    "Đạt đỉnh sau 15–60 phút; giảm liều còn 50% MED và chiếu tiếp ngay hôm sau",
+    "Đạt đỉnh sau 96–144 giờ; duy trì liều cố định cho đến khi hết hồng ban"
+   ],
+   "a": 0,
+   "e": "Hồng ban do UVB đạt đỉnh lúc 12–24 giờ (PUVA đạt đỉnh muộn 72–144 giờ; UVA-1 có đỉnh sớm 15–60 phút). Hồng ban nhẹ xử trí bằng kem corticosteroid bôi tại chỗ, chất làm mềm da và tạm ngưng chiếu cho đến khi lắng xuống.",
+   "cap": "Hình 21.12: Bỏng ở vùng thân dưới trong quá trình điều trị tia cực tím B dải hẹp (NB-UVB) do tụt quần lót của bệnh nhân.",
+   "ev": "Hồng ban đạt đỉnh ở thời điểm 12–24 giờ và có thể kèm theo đau, sưng nề và phồng rộp tạo bọng nước (Hình 21.12)... Hồng ban nhẹ được xử trí bằng các loại kem corticosteroid bôi tại chỗ và chất làm mềm da. Các lần chiếu tiếp theo được tạm ngưng cho đến khi hồng ban lắng xuống, sau đó nên áp dụng phác đồ tăng liều với mức tăng thấp hơn."
+  },
+  {
+   "id": "c021_13",
+   "img": "c021_13",
+   "kind": "lamsang",
+   "q": "Hình ảnh ghi nhận đợt bùng phát phát ban đa dạng do ánh sáng (PLE) ở vùng ngực do liệu pháp UVB gây ra khi giải mẫn cảm. Biến cố này xảy ra ở khoảng bao nhiêu bệnh nhân PLE và cách xử trí phù hợp là gì?",
+   "o": [
+    "Xảy ra ở dưới 5% bệnh nhân; cần ngừng vĩnh viễn mọi quang trị liệu",
+    "Xảy ra ở khoảng 10% bệnh nhân; tăng liều UVB nhanh để tạo sạm da",
+    "Xảy ra ở gần 90% bệnh nhân; chuyển ngay sang uống thuốc ức chế miễn dịch",
+    "Xảy ra ở khoảng 50% bệnh nhân; bôi kem corticosteroid và giảm liều chiếu"
+   ],
+   "a": 3,
+   "e": "Việc kích phát ban trong liệu trình giải mẫn cảm PLE xảy ra ở khoảng 50% bệnh nhân và có thể xử trí hiệu quả bằng kem corticosteroid bôi tại chỗ kết hợp giảm liều chiếu.",
+   "cap": "Hình 21.13: Đợt bùng phát phát ban đa dạng do ánh sáng (PLE) ở vùng ngực do liệu pháp UVB gây ra.",
+   "ev": "Việc kích phát ban, xảy ra ở khoảng 50% bệnh nhân, có thể được xử trí bằng các loại kem corticosteroid bôi tại chỗ và giảm liều chiếu."
+  },
+  {
+   "id": "c021_14",
+   "img": "c021_14",
+   "kind": "lamsang",
+   "q": "Sự xuất hiện các đốm nâu PUVA (PUVA lentigines) ở cẳng chân bệnh nhân như trong hình mang ý nghĩa lâm sàng và nguy cơ nào sau đây?",
+   "o": [
+    "Phản ứng quang độc cấp tính thoáng qua thường tự biến mất sau 1 tuần",
+    "Dấu hiệu phơi nhiễm PUVA tích lũy cao và là yếu tố nguy cơ ung thư da không phải u hắc tố",
+    "Tác dụng phụ cấp tính thường gặp nhất sau PUVA ngâm tắm liều khởi đầu",
+    "Tổn thương tăng sắc tố lành tính đặc hiệu ở bệnh nhân típ da V–VI điều trị NB-UVB"
+   ],
+   "a": 1,
+   "e": "Đốm nâu PUVA xuất hiện ở người nhận số lần chiếu PUVA cao (hay gặp ở típ da I/II), gồm các tế bào hắc tố lớn không điển hình, mang đột biến BRAF T1799A và là yếu tố nguy cơ quan trọng đối với ung thư da không phải u hắc tố do PUVA.",
+   "cap": "Hình 21.14: Đốm nâu PUVA (PUVA lentigines) ở cẳng chân bệnh nhân.",
+   "ev": "Chúng xảy ra thường xuyên nhất ở những bệnh nhân có kiểu da I/II đã nhận số lần điều trị PUVA cao... Các yếu tố nguy cơ quan trọng đối với ung thư da do PUVA bao gồm kiểu da I/II, tiền sử từng mắc ung thư da, tiền sử phơi nhiễm xạ trị hoặc thạch tín (arsenic), liệu pháp ức chế miễn dịch, đặc biệt là ciclosporin hoặc liệu pháp UVB, và sự hiện diện của dày sừng PUVA hoặc đốm nâu PUVA."
+  }
+ ]
+}

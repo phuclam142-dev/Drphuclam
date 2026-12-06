@@ -1,0 +1,385 @@
+{
+ "ch": 27,
+ "section": 3,
+ "title_vi": "Nhiễm Mycobacteria",
+ "title_en": "Mycobacterial Infections",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân loại các loài Mycobacteria quan trọng trong da liễu và trình bày cơ chế miễn dịch bảo vệ cũng như hình thành u hạt trong bệnh lao",
+  "Chọn và diễn giải đúng các xét nghiệm chẩn đoán lao và NTM (Mantoux, IGRA, nuôi cấy theo nhiệt độ, PCR)",
+  "Phân biệt các thể lao da nhiều vi khuẩn, ít vi khuẩn và nhóm lao dị ứng (tuberculid) về lâm sàng và mô bệnh học",
+  "Áp dụng phác đồ điều trị chuẩn lao da, theo dõi tác dụng phụ, sàng lọc trước thuốc kháng TNF-α và xử trí biến chứng BCG",
+  "Chẩn đoán và lựa chọn kháng sinh phù hợp cho các nhiễm NTM thường gặp ở da (M. marinum, M. ulcerans, M. kansasii, MAC, M. haemophilum, nhóm phát triển nhanh)"
+ ],
+ "read": [
+  {
+   "t": "Phân loại, cấu trúc thành tế bào và sinh học miễn dịch của Mycobacteria"
+  },
+  {
+   "t": "Các xét nghiệm chẩn đoán bệnh lao và nhiễm Mycobacteria (Mantoux, IGRA, nuôi cấy, NAAT)"
+  },
+  {
+   "t": "Phổ lâm sàng và mô bệnh học của lao da (nhiều vi khuẩn và ít vi khuẩn)"
+  },
+  {
+   "t": "Điều trị lao da, lao kháng thuốc (MDR/XDR), sàng lọc kháng TNF-α và vaccine BCG"
+  },
+  {
+   "t": "Các thể lao da nguyên phát và lao da nhiều vi khuẩn (săng lao, scrofuloderma, lao lỗ tự nhiên, lao kê, gôm lao)"
+  },
+  {
+   "t": "Các thể lao da ít vi khuẩn (lao sùi và lupus thông thường)"
+  },
+  {
+   "t": "Nhóm lao dị ứng (Lichen scrofulosorum, tuberculid hoại tử sẩn, hồng ban chai Bazin, viêm tuyến vú do lao)"
+  },
+  {
+   "t": "Mycobacteria không lao phát triển chậm (M. marinum, M. kansasii, M. ulcerans, MAC, M. haemophilum, M. scrofulaceum)"
+  },
+  {
+   "t": "Mycobacteria không lao phát triển nhanh (nhóm M. fortuitum, M. abscessus, M. chelonae, M. smegmatis)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phân loại Mycobacteria quan trọng trong da liễu và nhiệt độ nuôi cấy tối ưu của NTM so với M. tuberculosis?",
+   "a": "Chia thành nhóm phát triển chậm (M. tuberculosis, M. marinum, M. kansasii, MAC, M. haemophilum, M. ulcerans, M. szulgai, M. scrofulaceum), phát triển nhanh (nhóm M. abscessus, M. chelonae, nhóm M. fortuitum, M. smegmatis, M. mucogenicum) và không nuôi cấy được (M. leprae, M. lepromatosis). Nhiệt độ nuôi cấy tối ưu của NTM thường là 30 °C (M. marinum 30–33 °C, M. ulcerans 32 °C, M. haemophilum 30–32 °C cần môi trường có sắt), thấp hơn mức 35 °C thường quy cho M. tuberculosis (trừ M. kansasii và MAC tối ưu ở 37 °C)."
+  },
+  {
+   "q": "Ngưỡng cắt của nghiệm pháp Mantoux (TST) và ưu thế của xét nghiệm IGRA?",
+   "a": "Mantoux tiêm trong da 0,1 mL (5 đơn vị tuberculin PPD), đo đường kính chai cứng sau 48–72 giờ: ≥ 5 mm (nguy cơ cao: HIV, ức chế miễn dịch, tiếp xúc gần ca bệnh hoạt động, X-quang nghi lao), ≥ 10 mm (người di cư vùng lưu hành, nhân viên y tế, đái tháo đường, bệnh thận, bụi phổi silic), ≥ 15 mm (không có yếu tố nguy cơ). TST dương tính giả sau tiêm BCG hoặc phơi nhiễm NTM và có thể âm tính giả khi suy giảm miễn dịch. IGRA (QFT-GIT, T-Spot) dùng kháng nguyên ESAT-6 và CFP-10 (QFT-GIT thêm TB7.7) không có ở BCG và hầu hết NTM nên đặc hiệu hơn ở người đã tiêm BCG."
+  },
+  {
+   "q": "Vai trò của TNF-α, IFN-γ trong kiểm soát lao và lưu ý khi dùng kháng TNF-α hoặc vaccine BCG?",
+   "a": "Miễn dịch chống lao phụ thuộc tế bào T (CD4+, CD8+, T γδ), IFN-γ, IL-12 và TNF-α (cần cho hình thành và duy trì u hạt). Locus RD1 tiết ESAT-6 kích thích MMP-9 huy động đại thực bào vào u hạt. Kháng thể đơn dòng kháng TNF-α dễ tái hoạt lao tiềm ẩn hơn etanercept; bắt buộc sàng lọc lao tiềm ẩn và hoạt động trước điều trị kháng TNF-α. Vaccine BCG giảm độc lực từ M. bovis chống chỉ định ở trẻ nhũ nhi nhiễm HIV do nguy cơ bệnh BCG lan tỏa."
+  },
+  {
+   "q": "Cách phân loại các thể lao da theo tải lượng vi khuẩn và miễn dịch vật chủ?",
+   "a": "Thể nhiều vi khuẩn (miễn dịch thấp/chưa có miễn dịch): săng lao (cấy nhiễm nguyên phát ở vật chủ chưa miễn dịch), lao da sưng loét (scrofuloderma - lan tỏa tiếp cận từ hạch/xương/tinh hoàn), lao các lỗ tự nhiên (tự cấy nhiễm ở lao nội tạng nặng), lao kê cấp tính ở da và gôm/áp xe lao di căn (đường máu khi suy giảm đề kháng). Thể ít vi khuẩn (miễn dịch cao, đã mẫn cảm): lao sùi (cấy nhiễm trực tiếp), lupus thông thường (đường máu/bạch huyết/trực tiếp) và nhóm tuberculid ở cực ít vi khuẩn nhất."
+  },
+  {
+   "q": "Đặc điểm phân biệt săng lao, lao da sưng loét (scrofuloderma), lao lỗ tự nhiên và gôm lao?",
+   "a": "Săng lao là tổn thương da tương đương ổ Ghon phổi (loét không đau bờ hàm ếch kèm hạch vùng sau 4–8 tuần ở người chưa miễn dịch). Scrofuloderma (thể lao da phổ biến nhất toàn cầu và ở trẻ em) là khối sưng đỏ ánh xanh vỡ tạo loét bờ hàm ếch, nhiều lỗ rò trên hạch/xương khớp bị lao, lành để lại sẹo dải dây thừng. Lao lỗ tự nhiên gặp ở người bệnh nặng với lao phổi/ruột/tiết niệu, loét đau quanh miệng/hậu môn, TST thường âm tính. Gôm lao là nốt/áp xe lạnh dưới da do lan tỏa đường máu, không liên quan mô sâu bên dưới như scrofuloderma."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, mô bệnh học và chẩn đoán lao sùi (tuberculosis verrucosa cutis)?",
+   "a": "Xảy ra do cấy nhiễm từ bên ngoài (chấn thương, đờm) ở người đã mẫn cảm có miễn dịch trung bình–cao ('mụn cóc người mổ tử thi'); hay gặp ở bàn tay (châu Âu) hoặc đầu gối, mắt cá chân, mông (châu Á). Lâm sàng là mảng sùi dày tăng sừng bờ ngoằn ngoèo, hiếm có nốt thạch táo khi ấn kính. Mô bệnh học có tăng sản giả biểu mô, áp xe nông, thâm nhiễm hỗn hợp nhưng ít củ lao điển hình và hiếm khi thấy hoại tử bã đậu hay AFB; cần nuôi cấy để phân biệt với NTM như M. marinum."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, tiến triển và biến chứng ác tính của lupus thông thường (lupus vulgaris)?",
+   "a": "Là thể lao da mạn tính ít vi khuẩn phổ biến nhất ở người lớn (tại châu Âu >80% ở đầu–cổ quanh mũi). Tổn thương là mảng nâu đỏ mềm tiến triển chậm, bờ gồ uốn lượn và teo trung tâm; ấn kính (diascopy) thấy các nốt 'thạch táo' (apple jelly). Có 5 kiểu hình thái: mảng, loét/phá hủy (biến dạng sụn mũi, hẹp miệng, lộn mi), sùi, dạng u và sẩn–nốt. Tổn thương lâu năm có thể biến chứng ác tính (hay gặp nhất là ung thư biểu mô tế bào vảy ở 0,5–10% sau khoảng 25–30 năm, ngoài ra có BCC); đáp ứng điều trị thấy từ tuần thứ 5."
+  },
+  {
+   "q": "Phác đồ điều trị chuẩn lao da, tác dụng phụ chính của từng thuốc hàng đầu và định nghĩa lao MDR/XDR?",
+   "a": "Dùng phác đồ chuẩn 6 tháng (uống lúc đói 1 lần/ngày): 2 tháng đầu rifampicin + isoniazid + pyrazinamide + ethambutol, tiếp theo 4 tháng rifampicin + isoniazid; KHÔNG dùng isoniazid đơn trị liệu để tránh kháng thuốc. Tác dụng phụ: isoniazid gây bệnh thần kinh ngoại biên (dự phòng bằng pyridoxine 10 mg/ngày) và viêm gan; rifampicin nhuộm cam dịch tiết, tăng transaminase và cảm ứng men gan giảm hiệu lực thuốc tránh thai uống; pyrazinamide gây viêm khớp/khởi phát gout, viêm gan; ethambutol gây viêm thần kinh thị sau nhãn cầu (cần đo thị lực Snellen trước điều trị, tránh dùng ở trẻ nhỏ và suy thận). Lao MDR kháng cả rifampicin và isoniazid (Xpert MTB/RIF phát hiện DNA lao và kháng rifampicin); lao XDR kháng thêm bất kỳ fluoroquinolone nào và bedaquiline hoặc linezolid."
+  },
+  {
+   "q": "Đặc điểm phân biệt lichen scrofulosorum và tuberculid hoại tử sẩn?",
+   "a": "Cả hai đều có miễn dịch mạnh (Mantoux dương tính mạnh/loét), cấy và nhuộm AFB âm tính (PCR có thể dương tính) và đáp ứng tốt với thuốc kháng lao. Lichen scrofulosorum gặp chủ yếu ở trẻ em và thanh thiếu niên (tới 73% có ổ lao kèm theo, thường hạch cổ/rốn phổi/trung thất), sẩn nang lông 0,5–3 mm không triệu chứng xếp cụm/vòng ở thân mình, mô học có u hạt không bã đậu quanh nang lông và ống mồ hôi, lành không sẹo sau 2–4 tuần điều trị. Tuberculid hoại tử sẩn gặp ở người trẻ (<30 tuổi), sẩn hoại tử đối xứng từng đợt ở mặt duỗi chi, mông, tai/vùng cước, mô học viêm mạch mô bào lympho kèm nhồi máu hình chêm, lành để lại sẹo lõm dạng đậu mùa."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, mô bệnh học của hồng ban chai Bazin và lưu ý về viêm tuyến vú do lao?",
+   "a": "Hồng ban chai Bazin (80–90% ở nữ trẻ đến trung niên) là thể tuberculid phổ biến nhất trong một số chuỗi ca (Hồng Kông, Nhật Bản): các nốt/mảng dưới da đau ở mặt sau cẳng chân, dễ loét nham nhở bờ ánh xanh và lành để lại sẹo teo tăng sắc tố. Mô học là viêm mô mỡ dưới da dạng tiểu thùy hoặc vách–tiểu thùy kèm viêm mạch bạch cầu trung tính và hoại tử đông/bã đậu; cần tách khỏi viêm mạch dạng cục không do lao (tìm lao tiềm ẩn/viêm gan C). Viêm tuyến vú u hạt do lao hay gặp một bên ở phụ nữ độ tuổi 20–30, lâm sàng và X-quang không thể phân biệt với ung thư vú, đáp ứng xuất sắc với thuốc kháng lao (tránh cắt vú nhầm)."
+  },
+  {
+   "q": "Dịch tễ, lâm sàng, chẩn đoán và điều trị nhiễm Mycobacterium marinum?",
+   "a": "Xảy ra sau chấn thương da tiếp xúc cá cảnh, bể cá hoặc bể bơi (ủ bệnh 2–3 tuần, có thể tới 9 tháng). Thường tạo nốt/mảng sùi đơn độc ở tay/chi trên hoặc lan truyền theo đường bạch huyết dạng sporotrichoid (~20% ca); tới gần 1/3 ca lan sâu gây viêm bao hoạt dịch gân, viêm khớp hoặc viêm tủy xương. M. marinum phát triển tối ưu ở 30–33 °C và bị ức chế ở 37 °C (nên nuôi cấy dương 70–80% nếu báo phòng xét nghiệm hạ nhiệt độ). Kháng tự nhiên với isoniazid và pyrazinamide; phối hợp hàng đầu là clarithromycin + ethambutol (thêm rifampicin nếu tổn thương sâu), dùng kéo dài tổng 3–4 tháng (ít nhất 6 tháng nếu suy giảm miễn dịch)."
+  },
+  {
+   "q": "Cơ chế bệnh sinh, biểu hiện lâm sàng, chẩn đoán và điều trị nhiễm Mycobacterium ulcerans?",
+   "a": "Gặp chủ yếu ở trẻ em vùng đất ngập nước nhiệt đới nông thôn (Tây/Trung Phi, Úc). Vi khuẩn phát triển tối ưu ở 32 °C và tiết độc tố polyketide mycolactone gây hoại tử mỡ dưới da, loét không đau tiến triển rộng với bờ đào rỗng sâu (undermined edges), thường không sốt hay nổi hạch. Tiêu chuẩn vàng chẩn đoán là PCR IS2404 (lấy mẫu ít nhất 2 vị trí giúp tăng độ nhạy tới 25%). Phác đồ hàng đầu hiện nay hoàn toàn bằng đường uống là rifampicin + clarithromycin trong 8 tuần (thay cho streptomycin tiêm). Khi đang hoặc sau điều trị kháng sinh có thể xuất hiện phản ứng nghịch lý (tổn thương xấu đi hoặc mọc tổn thương mới do ngừng ức chế miễn dịch từ mycolactone, không nhầm là thất bại điều trị)."
+  },
+  {
+   "q": "Đặc điểm vi sinh, lâm sàng và phác đồ điều trị nhiễm Mycobacterium kansasii?",
+   "a": "Là NTM phát triển chậm, sinh sắc tố khi có ánh sáng (photochromogen nhóm I Runyon), phát triển tối ưu ở 37 °C, nguồn chứa chính là nước máy đô thị. Chủ yếu gây bệnh phổi giống lao ở bệnh nhân có bệnh phổi nền (COPD, xơ nang) hoặc bụi nghề nghiệp; tổn thương da hiếm hơn (sẩn, mảng sùi, sporotrichoid, áp xe, viêm bao gân), dễ lan tỏa đe dọa tính mạng ở người suy giảm miễn dịch (HIV, bệnh ác tính huyết học). Kháng pyrazinamide nhưng nhạy với các thuốc lao khác; phác đồ bước 1 theo IDSA-ATS là rifampicin + ethambutol + isoniazid (+ pyridoxine) ít nhất 12 tháng (hoặc 18 tháng), thay thế khi kháng thuốc bằng clarithromycin, fluoroquinolone hoặc linezolid."
+  },
+  {
+   "q": "Phân biệt đặc điểm lâm sàng, nuôi cấy và điều trị của MAC, M. haemophilum và M. scrofulaceum?",
+   "a": "MAC (M. avium và M. intracellulare, tối ưu 37 °C) là nguyên nhân hàng đầu gây viêm hạch cổ ở trẻ em tại nước có tỷ lệ lao thấp (điều trị phẫu thuật cắt hạch) và gây nhiễm trùng huyết/bệnh lan tỏa hoặc IRIS ở bệnh nhân HIV có CD4+ < 50 tế bào/μL (điều trị macrolide + ethambutol ± rifabutin). M. haemophilum phát triển tối ưu ở 30–32 °C và BẮT BUỘC môi trường có sắt; gây nốt màu đỏ/tím hoa cà loét đau trên các khớp ở người suy giảm miễn dịch, kháng isoniazid và ethambutol (điều trị phối hợp ≥ 3 thuốc: clarithromycin + ciprofloxacin + rifamycin trong 12–24 tháng). M. scrofulaceum (sinh sắc tố trong tối) gây viêm hạch cổ trẻ em, điều trị ưu tiên phẫu thuật cắt hạch."
+  },
+  {
+   "q": "Đặc điểm dịch tễ, bệnh cảnh da, chẩn đoán và nguyên tắc điều trị nhóm Mycobacteria phát triển nhanh?",
+   "a": "Mọc khuẩn lạc trong 5–7 ngày (22–45 °C), kháng nhiều chất khử trùng (tồn tại trong nước máy, bồn ngâm chân, dung dịch tím gentian/mực xăm/lidocaine nhiễm bẩn, thủ thuật thẩm mỹ/hút mỡ/mesotherapy). Nhóm M. fortuitum thường gây áp xe khu trú sau chấn thương/phẫu thuật ở người miễn dịch bình thường; ngược lại M. chelonae và nhóm M. abscessus chiếm ~95% ca nhiễm khuẩn da lan tỏa (nhiều nốt/áp xe dưới da) ở người suy giảm miễn dịch hoặc dùng corticosteroid. Sinh thiết thành ổ áp xe cho tỷ lệ nuôi cấy dương tính cao hơn chọc hút mủ. Phải làm kháng sinh đồ vì M. abscessus kháng thuốc rất mạnh (mang gen erm 41 gây kháng macrolide cảm ứng); bệnh lan tỏa cần đa trị liệu kéo dài kèm cắt lọc ngoại khoa khi cần."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh nhân nuôi cá cảnh có nốt loét dai dẳng ở mu bàn tay lan theo đường bạch huyết lên cẳng tay, sinh thiết có u hạt nhưng soi trực tiếp âm tính. Bác sĩ chỉ định nuôi cấy tìm Mycobacterium marinum. Yêu cầu kỹ thuật quan trọng nhất cần ghi chú cho phòng xét nghiệm là gì?",
+   "o": [
+    "Ủ môi trường nuôi cấy chuẩn ở 37 °C trong tối đa 7 ngày",
+    "Bổ sung sắt vào môi trường thạch và ủ ở 35 °C",
+    "Nuôi cấy ở nhiệt độ thấp hơn khoảng 30–33 °C và theo dõi tới 6 tuần",
+    "Nuôi cấy trong điều kiện kỵ khí ở 30–33 °C và theo dõi tới 3 tuần"
+   ],
+   "a": 2,
+   "e": "M. marinum phát triển tối ưu ở 30–33 °C (bị ức chế ở 37 °C) và là vi khuẩn hiếu khí; các đĩa cấy cần được theo dõi tới 6 tuần. Yêu cầu bổ sung sắt là đặc trưng của M. haemophilum; 35 °C là nhiệt độ chuẩn cho M. tuberculosis làm giảm hiệu suất phân lập NTM.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Việc nuôi cấy dương tính có thể thu được trong khoảng 70–80% các trường hợp nếu sinh vật được nuôi cấy trong khoảng 30 và 33 °C (30 and 33 C). Điều quan trọng là phải cảnh báo cho nhà vi sinh học về sự nghi ngờ nhiễm M. marinum để các bệnh phẩm được nuôi cấy theo cách thức thích hợp. Các đĩa cấy cần được theo dõi trong 6 tuần"
+  },
+  {
+   "q": "Bệnh nhân nữ 38 tuổi bị vảy nến mảng nặng chuẩn bị khởi trị thuốc sinh học kháng TNF-α. Bệnh nhân đã tiêm vaccine BCG từ nhỏ, không triệu chứng hô hấp, X-quang ngực bình thường nhưng nghiệm pháp Mantoux (TST) có đường kính chai cứng 12 mm. Bước xử trí nào hợp lý nhất để phân biệt lao tiềm ẩn thật sự với ảnh hưởng của BCG?",
+   "o": [
+    "Thực hiện xét nghiệm giải phóng interferon γ (IGRA) để đánh giá lao tiềm ẩn",
+    "Lặp lại nghiệm pháp Mantoux sau 1–2 tuần để đánh giá hiệu ứng tăng cường",
+    "Kết luận dương tính giả do tiêm BCG từ nhỏ và khởi trị kháng TNF-α ngay",
+    "Làm xét nghiệm PCR tìm DNA lao trong máu ngoại vi hoặc nhuộm soi đờm"
+   ],
+   "a": 0,
+   "e": "IGRA (QFT-GIT, T-Spot) sử dụng ESAT-6 và CFP-10 (kèm TB7.7 ở QFT-GIT) vốn không có ở tất cả các chủng BCG và hầu hết NTM, giúp khắc phục hạn chế đặc hiệu của TST ở người đã tiêm BCG trước khi dùng thuốc sinh học.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Những kháng nguyên này không có ở hầu hết các NTM và tất cả các chủng BCG, khiến các xét nghiệm này trở nên hữu ích ở những cá thể đã tiêm chủng BCG. ... Các hướng dẫn của Hiệp hội Bác sĩ Da liễu Anh về việc sử dụng liệu pháp sinh học cho bệnh vảy nến khuyên người kê đơn nên xem xét đánh giá bệnh nhân bằng IGRAs đơn độc hoặc kết hợp với nghiệm pháp Mantoux."
+  },
+  {
+   "q": "Một bệnh nhân viêm khớp dạng thấp sống tại vùng lưu hành bệnh lao cao cần điều trị bằng tác nhân kháng TNF-α. Dựa trên sinh lý bệnh học của u hạt và dữ liệu lâm sàng, nhận định nào sau đây đúng khi tư vấn nguy cơ tái hoạt lao tiềm ẩn?",
+   "o": [
+    "Etanercept có nguy cơ tái hoạt lao tiềm ẩn cao hơn rõ rệt so với infliximab",
+    "Kháng thể đơn dòng và tác nhân thụ thể có nguy cơ tái hoạt lao tiềm ẩn như nhau",
+    "Dự phòng kháng sinh trước khi dùng thuốc sẽ loại bỏ hoàn toàn nguy cơ tái hoạt lao",
+    "Các kháng thể đơn dòng kháng TNF-α dễ tái hoạt lao tiềm ẩn hơn etanercept"
+   ],
+   "a": 3,
+   "e": "TNF-α thiết yếu cho sự hình thành và duy trì u hạt; dù các tác nhân thụ thể và kháng thể có nguy cơ tương đương với nhiễm lao mới, kháng thể đơn dòng kháng TNF-α (như infliximab) dễ tái hoạt lao tiềm ẩn hơn etanercept và tái hoạt vẫn có thể xảy ra dù đang dự phòng kháng sinh.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Mặc dù cả hai tác nhân thụ thể và kháng thể dường như đều có nguy cơ cao như nhau trong việc gây ra sự phát triển của các nhiễm trùng lao mới, kháng thể đơn dòng kháng TNF-α dường như có nhiều khả năng tái hoạt tình trạng nhiễm lao tiềm ẩn hơn. ... Nguy cơ mắc bệnh lao tương đối thấp hơn với etanercept có thể đặc biệt có ý nghĩa ở những khu vực có tỷ lệ mắc bệnh lao cao."
+  },
+  {
+   "q": "Trong phân loại lao da dựa trên tải lượng vi khuẩn và đáp ứng miễn dịch của vật chủ, cặp bệnh lý nào sau đây cùng thuộc nhóm thể nhiều vi khuẩn (multibacillary) phát triển trên cơ địa miễn dịch thấp hoặc chưa có miễn dịch?",
+   "o": [
+    "Lao sùi (tuberculosis verrucosa cutis) và lupus thông thường",
+    "Lao da sưng loét (scrofuloderma) và gôm lao (áp xe lao di căn)",
+    "Săng lao nguyên phát và hồng ban chai Bazin",
+    "Lao các lỗ tự nhiên và lichen scrofulosorum"
+   ],
+   "a": 1,
+   "e": "Scrofuloderma, gôm lao, săng lao, lao các lỗ tự nhiên và lao kê cấp tính thuộc nhóm nhiều vi khuẩn (miễn dịch thấp/chưa có miễn dịch). Lao sùi, lupus thông thường và các thể tuberculid thuộc nhóm ít vi khuẩn (miễn dịch cao).",
+   "kp": 3,
+   "lvl": "hieu",
+   "ev": "Các thể nhiều vi khuẩn (Multibacillary forms) ... Lao da hoại thư (Scrofuloderma) ... Áp xe lao / Gôm lao (Tuberculous gumma / abscess) ... các thể ít vi khuẩn (paucibacillary forms) nơi các mycobacteria khó phân lập (ví dụ: lupus vulgaris, tuberculosis verrucosa cutis)"
+  },
+  {
+   "q": "Bé trai 9 tuổi ở vùng nông thôn có nhiều khối sưng màu đỏ ánh xanh vùng cổ hai bên xuất hiện từ 5 tháng nay, tiến triển vỡ mủ tạo các vết loét bờ hàm ếch, có nhiều đường rò thông thương nhau bên dưới cầu da và hạch cổ sưng dính. Chẩn đoán lao da phù hợp nhất là gì?",
+   "o": [
+    "Gôm lao di căn theo đường máu",
+    "Săng lao do cấy nhiễm nguyên phát",
+    "Lao da sưng loét (scrofuloderma)",
+    "Lupus thông thường (lupus vulgaris)"
+   ],
+   "a": 2,
+   "e": "Scrofuloderma xuất phát từ sự lan tỏa trực tiếp lên da từ ổ lao sâu bên dưới (hay gặp nhất là hạch cổ), khởi đầu là khối đỏ ánh xanh không đau vỡ thành loét bờ hàm ếch và nhiều lỗ rò thông nhau. Gôm lao không liên quan mô sâu bên dưới; săng lao chỉ có một vết loét nguyên phát kèm hạch vùng.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Điển hình, lao da sưng loét bắt đầu như các khối sưng dưới da màu đỏ ánh xanh, không triệu chứng, kéo dài trong vài tháng và nằm phía trên một hạch hoặc khớp bị nhiễm trùng. Chúng vỡ ra tạo thành vết loét bờ hàm ếch với mô hạt ở đáy. Nhiều lỗ rò có thể thông thương với nhau bên dưới các gờ da màu xanh."
+  },
+  {
+   "q": "Một kỹ thuật viên giải phẫu bệnh 42 tuổi có mảng dày sừng, bề mặt sùi màu nâu tím kích thước 3 cm ở mu ngón trỏ phải, lớn chậm trong 2 năm sau một lần sây sát da khi làm việc; ấn kính không thấy nốt thạch táo và sinh thiết có tăng sản giả biểu mô, áp xe nông, không thấy trực khuẩn kháng toan. Chẩn đoán nào phù hợp nhất?",
+   "o": [
+    "Lao sùi (tuberculosis verrucosa cutis)",
+    "Lupus thông thường (lupus vulgaris)",
+    "Lao da sưng loét (scrofuloderma)",
+    "Săng lao (cấy nhiễm nguyên phát)"
+   ],
+   "a": 0,
+   "e": "Lao sùi ('mụn cóc người mổ tử thi') xảy ra do cấy nhiễm ngoại sinh ở người đã mẫn cảm (miễn dịch trung bình–cao), hay gặp ở bàn tay tại châu Âu, không thấy nốt thạch táo trên ấn kính và mô học tăng sản giả biểu mô, rất ít vi khuẩn.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Tình trạng này thường xảy ra do cấy truyền ngẫu nhiên từ các nguồn bên ngoài, đặc biệt ở nhân viên y tế; bệnh còn được gọi là ‘mụn cóc của nhà giải phẫu’ ... Có tình trạng tăng sản giả biểu mô (pseudoepitheliomatous hyperplasia) nổi bật với sự hình thành áp xe nông ... Lao thông thường (lupus vulgaris) thường không tăng sừng và cho thấy các nốt thạch táo (‘apple jelly’ nodules) trên phương pháp ấn kính (diascopy)."
+  },
+  {
+   "q": "Bệnh nhân nữ 58 tuổi có mảng nâu đỏ tồn tại 28 năm trên má trái từ nhỏ với vùng trung tâm teo trắng và nốt thạch táo khi ấn kính. Gần đây xuất hiện một cục sùi loét phát triển nhanh trên nền sẹo cũ. Cục sùi loét này dễ bị nhầm với tái hoạt bệnh lao; biến chứng ác tính phổ biến nhất mà bác sĩ cần cảnh giác loại trừ là gì?",
+   "o": [
+    "Ung thư biểu mô tế bào đáy trên nền sẹo",
+    "U hắc tố ác tính phát sinh tại tổn thương cũ",
+    "Sarcoma mô mềm hoặc u lympho tại da",
+    "Ung thư biểu mô tế bào vảy trên nền sẹo"
+   ],
+   "a": 3,
+   "e": "Ung thư biểu mô tế bào vảy (tại chỗ hoặc xâm lấn) là biến chứng ác tính phổ biến nhất phát sinh trên tổn thương lupus thông thường tồn tại lâu năm (0,5–10% bệnh nhân, thường sau 25–30 năm) và dễ bị nhầm với sự tái hoạt bệnh lao. Ung thư biểu mô tế bào đáy, u hắc tố, sarcoma và u lympho cũng có thể xảy ra nhưng ít gặp hơn.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Ung thư biểu mô tế bào vảy tại chỗ hoặc xâm lấn là các khối u phổ biến nhất và có thể xuất hiện âm thầm ở khoảng 0,5% đến 10% bệnh nhân [32–34] và có thể bị nhầm lẫn với sự tái hoạt động của chính bệnh lao ... Ung thư biểu mô tế bào vảy như một biến chứng của lao thông thường thường mất khoảng 25–30 năm để phát triển"
+  },
+  {
+   "q": "Bệnh nhân nam 46 tuổi được chẩn đoán lupus thông thường và bắt đầu phác đồ 4 thuốc chống lao chuẩn (rifampicin, isoniazid, pyrazinamide, ethambutol). Biện pháp dự phòng và theo dõi nào sau đây bắt buộc thực hiện để phòng ngừa biến chứng thần kinh của isoniazid và ethambutol?",
+   "o": [
+    "Định lượng acid uric hàng tuần và kiềm hóa nước tiểu cho isoniazid",
+    "Bổ sung pyridoxine mỗi ngày và đo thị lực Snellen trước điều trị",
+    "Đo thính lực đồ nền để theo dõi độc tính tai của ethambutol",
+    "Bổ sung thiamine (vitamin B1) mỗi ngày và đo thị lực sau tháng thứ hai"
+   ],
+   "a": 1,
+   "e": "Isoniazid dễ gây bệnh thần kinh ngoại biên nên cần dự phòng bằng pyridoxine (vitamin B6) 10 mg/ngày ngay từ đầu; ethambutol có nguy cơ gây viêm thần kinh thị sau nhãn cầu nên cần đo thị lực Snellen trước điều trị và dặn ngừng thuốc ngay nếu có triệu chứng thị giác.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "có thể phòng ngừa bằng cách cho dùng pyridoxine (10 mg mỗi ngày) dự phòng ngay từ khi bắt đầu điều trị ... Cần tiến hành đo thị lực bằng bảng Snellen trước khi bắt đầu điều trị."
+  },
+  {
+   "q": "Trẻ nữ 10 tuổi đến khám vì nhiều đám sẩn nhỏ li ti kích thước 1–2 mm màu da, phân bố quanh nang lông ở thân mình, không ngứa. Nghiệm pháp Mantoux dương tính mạnh (22 mm) kèm loét tại chỗ tiêm; X-quang ngực ghi nhận hạch rốn phổi to. Sinh thiết da thấy u hạt không bã đậu quanh nang lông, nhuộm Ziehl–Neelsen và cấy da âm tính. Chẩn đoán và tiên lượng khi điều trị kháng lao phù hợp nhất là gì?",
+   "o": [
+    "Tuberculid hoại tử sẩn; lành sau 3–4 tuần nhưng luôn để lại sẹo lõm dạng đậu mùa",
+    "Lupus thông thường thể sẩn; đáp ứng từ tuần thứ 5–10 và lành để lại sẹo mỏng",
+    "Lichen scrofulosorum; tổn thương biến mất trong 2–4 tuần và lành không để lại sẹo",
+    "Lao kê cấp tính ở da; đáp ứng kém và thường tiến triển thành loét hoại tử sâu"
+   ],
+   "a": 2,
+   "e": "Lichen scrofulosorum thường gặp ở trẻ em/thanh thiếu niên có ổ lao tiềm ẩn (hạch cổ, rốn phổi, trung thất) và Mantoux dương tính mạnh; sẩn nang lông 0,5–3 mm không triệu chứng, u hạt không bã đậu quanh nang lông, tan nhanh trong 2–4 tuần điều trị kháng lao mà không để lại sẹo.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Các tổn thương điển hình bao gồm các sẩn nang lông nhỏ li ti, không có triệu chứng ... Các u hạt ở trung bì nông bao quanh nang lông và ống tuyến mồ hôi ... Thường không có hiện tượng bã đậu hóa. ... Với liệu pháp kháng lao đặc hiệu, các tổn thương thường biến mất trong vòng 4 tuần và đôi khi sớm nhất là 2 tuần [4,13]. Chúng lành không để lại sẹo."
+  },
+  {
+   "q": "Phụ nữ 34 tuổi có nhiều đợt nốt đỏ sẫm ấn đau nằm sâu ở mặt sau hai bắp chân, một số nốt loét bờ ánh xanh vào mùa lạnh rồi lành để lại sẹo tăng sắc tố. Sinh thiết sâu tới mô mỡ cho thấy viêm mô mỡ dạng tiểu thùy kèm viêm mạch bạch cầu trung tính và hoại tử đông; xét nghiệm IGRA dương tính mạnh. Nhận định nào sau đây chính xác nhất khi chẩn đoán hồng ban chai Bazin?",
+   "o": [
+    "Viêm mô mỡ dạng vách đơn thuần không viêm mạch là tiêu chuẩn bắt buộc",
+    "Nếu cấy mô tổn thương da âm tính thì có thể loại trừ hoàn toàn nguyên nhân lao",
+    "Có thể điều trị bằng isoniazid đơn trị liệu vì tổn thương hầu như không có vi khuẩn sống",
+    "Cần chứng minh liên quan lao và phân biệt với viêm mạch dạng cục không do lao"
+   ],
+   "a": 3,
+   "e": "Hồng ban chai Bazin là viêm mô mỡ tiểu thùy/vách–tiểu thùy kèm viêm mạch, gặp chủ yếu ở nữ trẻ–trung niên ở mặt sau cẳng chân. Ngày nay thuật ngữ Bazin chỉ dành cho các ca chứng minh được liên quan lao (tầm soát lao nơi khác và phân biệt với viêm mạch dạng cục không do lao như do viêm gan C), và không được dùng isoniazid đơn trị.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "một số tác giả hiện nay coi hồng ban chai Bazin là một rối loạn đa căn nguyên với nhiều nguyên nhân khác nhau, trong đó lao chỉ là một trong số đó [4]. Những bệnh nhân không có bằng chứng về bệnh lao kết hợp sẽ được phân loại là mắc viêm mạch dạng cục. ... Ngày càng có nhiều quan điểm cho rằng thuật ngữ hồng ban chai Bazin chỉ nên được sử dụng duy nhất khi mối liên quan với bệnh lao được chứng minh"
+  },
+  {
+   "q": "Nam 36 tuổi thích nuôi cá cảnh có nhiều nốt đỏ tím xếp thành chuỗi dọc theo cẳng tay phải kèm hạn chế duỗi ngón trỏ (nghi viêm bao hoạt dịch gân), xuất hiện 1 tháng sau vết xước ngón tay khi rửa bể cá. Nuôi cấy ở 31 °C mọc Mycobacterium marinum. Lựa chọn kháng sinh bước đầu phù hợp nhất hiện nay là gì?",
+   "o": [
+    "Clarithromycin kết hợp ethambutol, cân nhắc thêm rifampicin do tổn thương sâu",
+    "Phối hợp isoniazid và pyrazinamide đường uống trong 3–4 tháng",
+    "Doxycycline hoặc minocycline đơn trị liệu trong 4 tuần sau cấy",
+    "Clarithromycin đơn trị liệu kéo dài 1 tháng không cần phối hợp thuốc"
+   ],
+   "a": 0,
+   "e": "M. marinum đề kháng tự nhiên với isoniazid và pyrazinamide. Phối hợp clarithromycin và ethambutol có hiệu quả và dung nạp tối ưu, và cần bổ sung rifampicin khi có tổn thương sâu (viêm bao hoạt dịch gân, viêm tủy xương); đơn trị liệu hoặc thời gian 1 tháng không đủ cho nhiễm trùng cấu trúc sâu.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Clarithromycin và ethambutol là một sự kết hợp đáng tin cậy mang lại sự cân bằng tối ưu giữa hiệu quả và khả năng dung nạp cho hầu hết bệnh nhân mà không cần phải chờ đợi kết quả xét nghiệm độ nhạy cảm. Rifampicin nên được bổ sung trong các trường hợp viêm tủy xương hoặc nhiễm trùng cấu trúc sâu khác."
+  },
+  {
+   "q": "Một bệnh nhi sống ở vùng đầm lầy Tây Phi mắc loét Buruli (Mycobacterium ulcerans) đang điều trị bằng rifampicin và clarithromycin đường uống. Sau 4 tuần điều trị, vết loét ban đầu đang thu nhỏ bỗng sưng đau trở lại và xuất hiện thêm một nốt mới lân cận, không có dấu hiệu nhiễm khuẩn huyết. Cơ chế giải thích hợp lý nhất cho hiện tượng này là gì?",
+   "o": [
+    "Vi khuẩn tiết thêm ngoại độc tố mycolactone do kháng thuốc với clarithromycin",
+    "Phản ứng nghịch lý do diệt khuẩn làm ngừng tiết mycolactone và bùng phát viêm dội ngược",
+    "Sự lan tràn trực tiếp vào lớp cơ sâu vì vi khuẩn thích nghi tốt ở nhiệt độ 37 °C",
+    "Bội nhiễm vi khuẩn sinh mủ tại vết loét và cần ngừng ngay phác đồ kháng NTM"
+   ],
+   "a": 1,
+   "e": "Đây là phản ứng nghịch lý (gặp ở 8–22% ca M. ulcerans): kháng sinh diệt vi khuẩn làm ngừng sản xuất độc tố ức chế miễn dịch mycolactone, dẫn đến bùng phát đáp ứng viêm dội ngược đối với kháng nguyên vi khuẩn còn sót lại — không nên đổi phác đồ kháng sinh một cách không cần thiết.",
+   "kp": 11,
+   "lvl": "hieu",
+   "ev": "Khi các vi khuẩn M. ulcerans bị kháng sinh tiêu diệt, quá trình sản xuất mycolactone ngừng lại và tác dụng ức chế của nó bị mất đi, gây ra hiện tượng bùng phát viêm dội ngược."
+  },
+  {
+   "q": "Khi điều trị nhiễm Mycobacterium kansasii theo khuyến cáo của Hiệp hội Bệnh Truyền nhiễm/Hiệp hội Lồng ngực Hoa Kỳ (IDSA-ATS), thuốc nào sau đây thuộc nhóm thuốc chống lao cổ điển nhưng vi khuẩn này ĐỀ KHÁNG tự nhiên?",
+   "o": [
+    "Rifampicin",
+    "Ethambutol",
+    "Pyrazinamide",
+    "Isoniazid"
+   ],
+   "a": 2,
+   "e": "M. kansasii thường nhạy cảm với rifampicin (nền tảng điều trị), ethambutol, streptomycin và isoniazid nhưng đề kháng với pyrazinamide; phác đồ bước 1 là rifampicin + ethambutol + isoniazid (+ pyridoxine).",
+   "kp": 12,
+   "lvl": "nho",
+   "ev": "Mycobacterium kansasii thường nhạy cảm với các thuốc kháng lao thông thường (rifampicin, ethambutol, streptomycin và isoniazid) ngoại trừ pyrazinamide."
+  },
+  {
+   "q": "Để phân lập Mycobacterium haemophilum từ sinh thiết nốt loét trên khớp ở bệnh nhân suy giảm miễn dịch, điều kiện nuôi cấy đặc thù nào bắt buộc phải có so với các loài Mycobacteria khác?",
+   "o": [
+    "Môi trường nuôi cấy phải chứa sắt và ủ ở 30–32 °C",
+    "Môi trường Lowenstein–Jensen chuẩn không chứa sắt và ủ ở 37 °C",
+    "Môi trường giàu CO2 không chứa sắt và ủ ở 35 °C như lao",
+    "Phải tiêm truyền trên bàn chân chuột do không nuôi cấy được"
+   ],
+   "a": 0,
+   "e": "M. haemophilum đòi hỏi nhiệt độ thấp 30–32 °C và môi trường nuôi cấy BẮT BUỘC phải chứa sắt (giải thích vì sao dễ bị bỏ sót nếu dùng quy trình thường quy).",
+   "kp": 13,
+   "lvl": "nho",
+   "ev": "Vi khuẩn phát triển tối ưu ở 30–32 °C và môi trường nuôi cấy phải chứa sắt."
+  },
+  {
+   "q": "Một bệnh nhân nữ 52 tuổi đang dùng corticosteroid kéo dài bị áp xe da và nhiều nốt dưới da lan tỏa ở hai chi dưới sau thủ thuật tiêm vi điểm tại chỗ (mesotherapy). Bác sĩ nghi ngờ nhiễm mycobacteria phát triển nhanh (M. abscessus hoặc M. chelonae). Biện pháp lấy mẫu và định hướng xử trí nào sau đây phù hợp nhất?",
+   "o": [
+    "Chỉ chọc hút mủ trung tâm ổ áp xe vì tỷ lệ mọc cao hơn sinh thiết thành ổ áp xe",
+    "Khởi trị ngay bằng phác đồ bốn thuốc lao chuẩn mà không cần làm kháng sinh đồ",
+    "Dùng clarithromycin đơn trị liệu 4 tuần vì bệnh lan tỏa đáp ứng tốt với một thuốc",
+    "Sinh thiết từ thành ổ áp xe để nuôi cấy và làm kháng sinh đồ vì nhóm này kháng thuốc mạnh"
+   ],
+   "a": 3,
+   "e": "Ở các ổ áp xe do mycobacteria phát triển nhanh, sinh thiết thành ổ áp xe có khả năng phân lập vi khuẩn cao hơn mủ chọc hút; cần làm kháng sinh đồ và phối hợp đa trị liệu kéo dài cho bệnh da lan tỏa vì M. chelonae và nhóm M. abscessus kháng thuốc rất mạnh.",
+   "kp": 14,
+   "lvl": "hieu",
+   "ev": "trong trường hợp áp xe, sinh thiết từ thành ổ áp xe có nhiều khả năng phân lập được vi khuẩn hơn so với mủ chọc hút. ... Nên làm thử nghiệm tính nhạy cảm kháng sinh của các chủng phân lập cùng với việc sử dụng liệu pháp theo kinh nghiệm cho đến khi biết được tính nhạy cảm. ... Nhóm M. fortuitum ít kháng thuốc hơn nhiều so với M. chelonae hoặc nhóm M. abscessus."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c027_01",
+   "img": "c027_01",
+   "kind": "giaiphaubenh",
+   "q": "Hình mô bệnh học H&E cho thấy thượng bì tăng sừng và tăng gai kèm viêm cấp tính, áp xe ở trung bì nông và các u hạt với tế bào khổng lồ Langhans ở trung bì giữa–sâu. Thể lao da nào phù hợp nhất với hình ảnh này?",
+   "o": [
+    "Lao sùi (Warty tuberculosis)",
+    "Lao kê cấp tính ở da",
+    "Hồng ban chai Bazin",
+    "Lichen scrofulosorum"
+   ],
+   "a": 0,
+   "e": "Chú thích hình xác định đây là lao sùi với thượng bì tăng sừng, tăng gai kèm áp xe trung bì nông và u hạt có tế bào khổng lồ Langhans ở trung bì giữa và sâu. Lichen scrofulosorum có u hạt quanh nang lông không bã đậu; hồng ban chai Bazin là viêm mô mỡ tiểu thùy kèm viêm mạch; lao kê ít tạo củ lao điển hình.",
+   "cap": "Hình 27.1: Lao sùi (Warty tuberculosis). (a) Thượng bì biểu hiện tăng sừng và tăng gai, kèm viêm cấp tính và hình thành áp xe ở trung bì nông. Các u hạt hoại tử bã đậu giới hạn không rõ với các tế bào khổng lồ Langhans hiện diện ở trung bì giữa. Độ phóng đại 120 × (H&E). (b) Trung bì sâu biểu hiện thâm nhiễm tế bào viêm dạng u hạt. Các u hạt chứa các mô bào dạng biểu mô với các tế bào khổng lồ Langhans nổi bật và hoại tử bã đậu. Độ phóng đại 140 × (H&E). Được sự cho phép của TS. M. Bamford và TS. A. Fletcher.",
+   "ev": "Hình 27.1: Lao sùi (Warty tuberculosis). (a) Thượng bì biểu hiện tăng sừng và tăng gai, kèm viêm cấp tính và hình thành áp xe ở trung bì nông. Các u hạt hoại tử bã đậu giới hạn không rõ với các tế bào khổng lồ Langhans hiện diện ở trung bì giữa. ... (b) Trung bì sâu biểu hiện thâm nhiễm tế bào viêm dạng u hạt."
+  },
+  {
+   "id": "c027_05",
+   "img": "c027_05",
+   "kind": "lamsang",
+   "q": "Bệnh nhân nam lớn tuổi xuất hiện mảng đỏ thâm nhiễm chứa các sẩn nhỏ màu vàng nằm sâu ở quy đầu dương vật sau quá trình điều trị ung thư bàng quang nông. Tác nhân gây bệnh phù hợp nhất là:",
+   "o": [
+    "Mycobacterium tuberculosis",
+    "Mycobacterium bovis BCG",
+    "Mycobacterium marinum",
+    "Mycobacterium haemophilum"
+   ],
+   "a": 1,
+   "e": "Vaccine BCG được bơm nội bàng quang điều trị ung thư biểu mô tế bào chuyển tiếp nông/tại chỗ của bàng quang và có thể gây nhiễm trùng nguyên phát ở quy đầu dương vật do M. bovis BCG (mảng đỏ thâm nhiễm với các sẩn nhỏ màu vàng nằm sâu).",
+   "cap": "Hình 27.5: Nhiễm Mycobacterium bovis BCG ở quy đầu dương vật, cho thấy một mảng đỏ thâm nhiễm chứa các sẩn nhỏ màu vàng nằm sâu. Được sự cho phép của TS. M. Ribera.",
+   "ev": "Hình 27.5: Nhiễm Mycobacterium bovis BCG ở quy đầu dương vật, cho thấy một mảng đỏ thâm nhiễm chứa các sẩn nhỏ màu vàng nằm sâu. ... Vaccine BCG được sử dụng như một liệu pháp miễn dịch trong điều trị ung thư biểu mô tế bào chuyển tiếp nông và tại chỗ của bàng quang. ... Nhiễm trùng nguyên phát ở quy đầu dương vật do M. bovis BCG đã được mô tả sau khi điều trị bằng BCG nội bàng quang"
+  },
+  {
+   "id": "c027_14",
+   "img": "c027_14",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng cho thấy mảng đơn độc ở mặt với bờ ngoằn ngoèo dày phì đại, vùng trung tâm teo điển hình kèm phản ứng tuberculin mạnh. Thể lao da nào được minh họa?",
+   "o": [
+    "Lao da sưng loét (scrofuloderma)",
+    "Lao quanh các lỗ tự nhiên",
+    "Lao thông thường (lupus vulgaris)",
+    "Lao sùi (tuberculosis verrucosa cutis)"
+   ],
+   "a": 2,
+   "e": "Mảng đơn độc ở vùng mặt với teo trung tâm điển hình, bờ ngoằn ngoèo hoặc dày phì đại và phản ứng tuberculin mạnh là biểu hiện kinh điển của lupus thông thường (lupus vulgaris). Scrofuloderma là loét rò từ hạch/xương; lao sùi hay gặp ở tay/chân và không có teo trung tâm kiểu lupus; lao lỗ tự nhiên là loét đau niêm mạc và TST thường âm tính.",
+   "cap": "Hình 27.14: Lao thông thường (lupus vulgaris). (a) Một mảng đơn độc trên má trái. (b) Các tổn thương ở mặt giống lupus ban đỏ dạng đĩa. Chú ý phản ứng tuberculin mạnh. (c) Lao thông thường cho thấy tình trạng teo trung tâm điển hình và bờ ngoằn ngoèo. (d) Lao thông thường cho thấy bờ dày và phì đại. Hình ảnh do TS. V. Ramesh cung cấp.",
+   "ev": "Hình 27.14: Lao thông thường (lupus vulgaris). (a) Một mảng đơn độc trên má trái. (b) Các tổn thương ở mặt giống lupus ban đỏ dạng đĩa. Chú ý phản ứng tuberculin mạnh. (c) Lao thông thường cho thấy tình trạng teo trung tâm điển hình và bờ ngoằn ngoèo. (d) Lao thông thường cho thấy bờ dày và phì đại."
+  },
+  {
+   "id": "c027_30",
+   "img": "c027_30",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng ở một người nuôi cá cảnh cho thấy các nốt tổn thương lan dọc theo đường bạch huyết từ bàn tay lên cẳng tay theo kiểu dạng sporotrichoid. Tác nhân mycobacteria phù hợp nhất là:",
+   "o": [
+    "Mycobacterium kansasii",
+    "Mycobacterium ulcerans",
+    "Mycobacterium scrofulaceum",
+    "Mycobacterium marinum"
+   ],
+   "a": 3,
+   "e": "Nhiễm M. marinum thường gặp ở người nuôi cá cảnh và có thể lan truyền theo đường bạch huyết dạng sporotrichoid từ bàn tay lên cẳng tay (~20% trường hợp). M. ulcerans gây loét Buruli bờ đào rỗng; M. scrofulaceum chủ yếu gây viêm hạch cổ trẻ em; M. kansasii thường gây bệnh phổi và không liên quan đặc hiệu với nuôi cá cảnh.",
+   "cap": "Hình 27.30: Nhiễm Mycobacterium marinum cho thấy sự lan truyền dạng sporotrichoid từ bàn tay đến cẳng tay ở một người nuôi cá cảnh. Courtesy of Dr I. H. Coulson.",
+   "ev": "Hình 27.30: Nhiễm Mycobacterium marinum cho thấy sự lan truyền dạng sporotrichoid từ bàn tay đến cẳng tay ở một người nuôi cá cảnh."
+  }
+ ]
+}

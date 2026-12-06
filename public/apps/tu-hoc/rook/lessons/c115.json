@@ -1,0 +1,387 @@
+{
+ "ch": 115,
+ "section": 10,
+ "title_vi": "Các bệnh da ở trẻ nhũ nhi",
+ "title_en": "Dermatoses of Infancy",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "objectives": [
+  "Nhận biết cứt trâu, viêm da tiết bã và chàm thể tạng ở trẻ nhũ nhi",
+  "Phân biệt viêm da tã lót, bệnh mụn mủ đầu chi và trứng cá nhũ nhi",
+  "Nhận diện các bệnh do virus ở da như tay chân miệng, thủy đậu và sởi",
+  "Nhận biết chốc, hội chứng bong vảy da do tụ cầu và viêm da quanh hậu môn do liên cầu",
+  "Nhận biết bệnh Kawasaki, bệnh IgA đường và các rối loạn phản ứng ở trẻ nhũ nhi"
+ ],
+ "read": [
+  {
+   "t": "Cứt trâu và viêm da tiết bã (Cradle cap, seborrhoeic dermatitis)"
+  },
+  {
+   "t": "Chàm thể tạng và viêm da tã lót (Atopic eczema, napkin dermatitis)"
+  },
+  {
+   "t": "Bệnh mụn mủ đầu chi và trứng cá ở trẻ nhũ nhi (Acropustulosis, infantile acne)"
+  },
+  {
+   "t": "Phát ban do virus: tay chân miệng, thủy đậu, sởi (Viral exanthems)"
+  },
+  {
+   "t": "Chốc, hội chứng bong vảy da do tụ cầu và nhiễm nấm (Impetigo, SSSS, tinea)"
+  },
+  {
+   "t": "Bệnh Kawasaki và bệnh IgA đường (Kawasaki disease, linear IgA disease)"
+  },
+  {
+   "t": "Bệnh lý phát triển, mô bào tế bào Langerhans và tế bào mast (Developmental, LCH, mastocytosis)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Cứt trâu (cradle cap) thường gặp ở độ tuổi nào?",
+   "a": "Phổ biến nhất ở 4–16 tuần tuổi, ước tính ảnh hưởng khoảng 41,7% trẻ nhũ nhi."
+  },
+  {
+   "q": "Viêm da tiết bã ở trẻ nhũ nhi có đặc điểm gì?",
+   "a": "Trẻ thường khỏe, cân nặng tốt; tổn thương viêm thoái lui kèm giảm sắc tố thoáng qua."
+  },
+  {
+   "q": "Chàm thể tạng ở trẻ nhũ nhi khởi đầu ở đâu?",
+   "a": "Bắt đầu đặc trưng trên mặt, sau đó có thể lan ra thân và chi."
+  },
+  {
+   "q": "Vì sao viêm da tã lót ít gặp hơn trước đây?",
+   "a": "Tã dùng một lần hiện đại có độ thấm hút tốt hơn tã vải."
+  },
+  {
+   "q": "Bệnh mụn mủ đầu chi ở trẻ nhũ nhi gặp ở độ tuổi nào?",
+   "a": "Đặc trưng ở trẻ từ 1 đến 2 tuổi; hiếm gặp và dường như phổ biến hơn ở bé trai."
+  },
+  {
+   "q": "Trứng cá ở trẻ nhũ nhi có đặc điểm gì?",
+   "a": "Là bệnh hiếm gặp, phần lớn là bé trai, tuổi khởi phát trung bình 6 tháng."
+  },
+  {
+   "q": "Bệnh tay chân miệng ảnh hưởng đến đâu?",
+   "a": "Khoang miệng và các chi, với mụn nước có thể rất đau và loét trong miệng."
+  },
+  {
+   "q": "Thời gian ủ bệnh của thủy đậu?",
+   "a": "14–21 ngày."
+  },
+  {
+   "q": "Chốc ở trẻ nhũ nhi: tác nhân thường gặp và các thể bệnh?",
+   "a": "Chủ yếu do Staphylococcus aureus; có thể do Streptococcus pyogenes; hai thể bóng nước và không bóng nước."
+  },
+  {
+   "q": "Hội chứng bong vảy da do tụ cầu: diễn tiến lâm sàng?",
+   "a": "Sốt, khó chịu, đỏ da đau nhức, rồi bóng nước mềm nông quanh nếp gấp."
+  },
+  {
+   "q": "Viêm da quanh hậu môn do liên cầu có đặc điểm gì?",
+   "a": "Đỏ da tươi như thịt bò, phù, ranh giới rõ 2–3 cm quanh rìa hậu môn, có thể rất đau."
+  },
+  {
+   "q": "Bệnh Kawasaki là bệnh gì và ở trẻ nhũ nhi ra sao?",
+   "a": "Sốt kèm viêm mạch hệ thống; ở trẻ nhũ nhi thường không điển hình, dễ điều trị muộn."
+  },
+  {
+   "q": "Bệnh IgA đường (LAD) dễ bị nhầm với gì?",
+   "a": "Thường được chẩn đoán ban đầu là chốc bóng nước và có thể cải thiện tạm thời sau kháng sinh."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trẻ 8 tuần tuổi có vảy vàng bám dính trên da đầu, không kèm tổn thương nào khác. Chẩn đoán phù hợp nhất là?",
+   "o": [
+    "Cứt trâu (cradle cap)",
+    "Chàm thể tạng",
+    "Nấm da đầu",
+    "Vảy nến ở trẻ nhũ nhi"
+   ],
+   "a": 0,
+   "e": "Cứt trâu hay gặp nhất ở 4–16 tuần tuổi, vảy vàng dính ở da đầu là đặc điểm điển hình.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Mặc dù cứt trâu có thể thấy ở trẻ sơ sinh, tình trạng này phổ biến nhất trong độ tuổi từ 4 đến 16 tuần tuổi"
+  },
+  {
+   "q": "Trẻ nhũ nhi viêm da tiết bã thường có đặc điểm nào sau đây?",
+   "o": [
+    "Thường suy dinh dưỡng nặng",
+    "Thường sốt cao kéo dài",
+    "Thường khỏe mạnh, cân nặng vượt trên trung vị",
+    "Thường có bóng nước căng ở lòng bàn tay"
+   ],
+   "a": 2,
+   "e": "Trẻ viêm da tiết bã thường khỏe và tăng cân tốt; tổn thương thường lành với giảm sắc tố thoáng qua.",
+   "kp": 1,
+   "lvl": "hieu",
+   "ev": "Trẻ vẫn khỏe mạnh và thường có cân nặng vượt trên bách phân vị trung vị."
+  },
+  {
+   "q": "Trẻ nhũ nhi 5 tháng có tổn thương chàm lan rộng. Vị trí khởi phát đặc trưng nhất ở trẻ nhũ nhi là?",
+   "o": [
+    "Lòng bàn tay",
+    "Kẽ mông",
+    "Niêm mạc miệng",
+    "Mặt"
+   ],
+   "a": 3,
+   "e": "Ở trẻ nhũ nhi, chàm thể tạng thường bắt đầu trên mặt rồi lan dần.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Ở trẻ nhũ nhi, AE bắt đầu một cách đặc trưng trên mặt"
+  },
+  {
+   "q": "Viêm da tã lót hiện nay ít gặp hơn so với trước đây chủ yếu vì?",
+   "o": [
+    "Tã dùng một lần có độ thấm hút tốt hơn tã vải",
+    "Corticosteroid mạnh được dùng rộng rãi hơn",
+    "Trẻ bú mẹ hoàn toàn nhiều hơn",
+    "Tắm nước nóng thường xuyên hơn"
+   ],
+   "a": 0,
+   "e": "Tã dùng một lần hiện đại thấm hút tốt hơn, nên viêm da tã lót giảm đi.",
+   "kp": 3,
+   "lvl": "hieu",
+   "ev": "Viêm da tã lót (napkin/diaper dermatitis) đã trở nên ít thường xuyên hơn kể từ khi xuất hiện các loại tã dùng một lần hiện đại, có độ thấm hút tốt hơn tã vải"
+  },
+  {
+   "q": "Bé trai 11 tháng có các mụn mủ rời rạc dọc bờ trong bàn chân, tái diễn. Bệnh này hay gặp ở độ tuổi nào?",
+   "o": [
+    "Sơ sinh trong 48 giờ đầu",
+    "1–2 tuổi",
+    "Tuổi dậy thì",
+    "Trên 40 tuổi"
+   ],
+   "a": 1,
+   "e": "Bệnh mụn mủ đầu chi ở trẻ nhũ nhi đặc trưng ở trẻ từ 1 đến 2 tuổi.",
+   "kp": 4,
+   "lvl": "hieu",
+   "ev": "Bệnh mụn mủ đầu chi ở trẻ nhũ nhi (infantile acropustulosis) là một rối loạn hiếm gặp, đặc trưng ảnh hưởng đến trẻ em trong độ tuổi từ 1 đến 2 tuổi"
+  },
+  {
+   "q": "Về trứng cá ở trẻ nhũ nhi, nhận định nào đúng?",
+   "o": [
+    "Rất phổ biến, đa số là bé gái",
+    "Hiếm gặp, phần lớn là bé trai",
+    "Hiếm gặp, hầu hết có tiền sử gia đình bị trứng cá",
+    "Phổ biến, chỉ xuất hiện sau 2 tuổi"
+   ],
+   "a": 1,
+   "e": "Trứng cá ở trẻ nhũ nhi là bệnh hiếm gặp, đa số là bé trai.",
+   "kp": 5,
+   "lvl": "hieu",
+   "ev": "Phần lớn trẻ nhũ nhi mắc bệnh (75%) là bé trai và hầu hết không có tiền sử gia đình mắc bệnh trứng cá"
+  },
+  {
+   "q": "Bé 2 tuổi có mụn nước đau trong miệng, kèm mụn nước ở mặt lòng ngón tay. Chẩn đoán phù hợp nhất là?",
+   "o": [
+    "Tay chân miệng",
+    "Thủy đậu",
+    "Herpes simplex tái phát",
+    "Chốc"
+   ],
+   "a": 0,
+   "e": "Bệnh ảnh hưởng đến khoang miệng và các chi, mụn nước đau trong miệng là đặc điểm của tay chân miệng.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Các mụn nước, có thể rất đau, phát triển trong miệng và có thể bị loét."
+  },
+  {
+   "q": "Trẻ 12 tháng tiếp xúc người lớn bị thủy đậu. Thời gian ủ bệnh thường gặp là?",
+   "o": [
+    "3–5 ngày",
+    "14–21 ngày",
+    "30–40 ngày",
+    "6–8 tuần"
+   ],
+   "a": 1,
+   "e": "Thời gian ủ bệnh của thủy đậu là 14–21 ngày, nên theo dõi trong khoảng này.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Thời gian ủ bệnh là 14–21 ngày."
+  },
+  {
+   "q": "Trẻ nhũ nhi có nhiều tổn thương chốc trên má, môi và cằm. Tác nhân gây bệnh thông thường nhất là?",
+   "o": [
+    "Candida albicans",
+    "Staphylococcus aureus",
+    "Malassezia furfur",
+    "Sarcoptes scabiei"
+   ],
+   "a": 1,
+   "e": "Chốc thường do Staphylococcus aureus gây ra, S. pyogenes cũng có thể liên quan.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Tác nhân gây bệnh thông thường là Staphylococcus aureus"
+  },
+  {
+   "q": "Trẻ 2 tháng sốt, quấy khó chịu, sau đó đỏ da đau nhức rồi xuất hiện bóng nước mềm quanh nếp gấp. Diễn tiến này gợi ý?",
+   "o": [
+    "Hội chứng bong vảy da do tụ cầu",
+    "Ly biểu bì bóng nước bẩm sinh",
+    "Viêm da tiết bã",
+    "Bệnh Kawasaki"
+   ],
+   "a": 0,
+   "e": "Diễn tiến sốt rồi đỏ da đau nhức và bóng nước mềm quanh nếp gấp gợi ý hội chứng bong vảy da do tụ cầu.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Sau giai đoạn tiền triệu gồm sốt, bứt rứt khó chịu và mệt mỏi, xuất hiện tình trạng đỏ da đau nhức"
+  },
+  {
+   "q": "Bé 1 tuổi có đỏ da tươi như thịt bò quanh hậu môn, ranh giới rõ và đau. Nhận định nào hợp lý nhất?",
+   "o": [
+    "Viêm da quanh hậu môn do liên cầu",
+    "Nấm kẽ",
+    "Giang mai thứ phát",
+    "Herpes sinh dục"
+   ],
+   "a": 0,
+   "e": "Viêm da quanh hậu môn do liên cầu có đỏ da tươi, phù và ranh giới rõ quanh hậu môn.",
+   "kp": 10,
+   "lvl": "hieu",
+   "ev": "Bệnh biểu hiện dưới dạng đỏ da tươi như thịt bò kèm theo phù nề phân bố vòng quanh và có ranh giới rõ rệt 2–3 cm xung quanh rìa hậu môn"
+  },
+  {
+   "q": "Trẻ 15 tháng sốt kéo dài, có nứt môi và lưỡi dâu tây, phát ban dạng sởi toàn thân. Chẩn đoán cần nghĩ đến đầu tiên là?",
+   "o": [
+    "Chốc bóng nước",
+    "Bệnh Kawasaki",
+    "Ghẻ",
+    "U mềm lây"
+   ],
+   "a": 1,
+   "e": "Sốt kèm viêm mạch hệ thống, nứt môi và lưỡi dâu tây gợi ý bệnh Kawasaki.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Sốt cao kéo dài đến 8 ngày, kết hợp với cương tụ kết mạc, môi đỏ nứt nẻ và lưỡi dâu tây"
+  },
+  {
+   "q": "Trẻ nhũ nhi có các chùm mụn nước ở vùng bẹn, thường được chẩn đoán nhầm là chốc bóng nước và đáp ứng tạm thời với kháng sinh. Chẩn đoán cần nghĩ tới là?",
+   "o": [
+    "Herpes simplex sơ sinh",
+    "Ly biểu bì bóng nước đơn giản",
+    "Bệnh IgA đường (linear IgA disease)",
+    "Viêm nang lông tăng bạch cầu ái toan"
+   ],
+   "a": 2,
+   "e": "Bệnh IgA đường thường bị chẩn đoán ban đầu là chốc bóng nước và có thể đáp ứng tạm thời với kháng sinh.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "LAD thường được chẩn đoán ban đầu là chốc bóng nước và thậm chí có thể cải thiện tạm thời sau một đợt kháng sinh"
+  },
+  {
+   "q": "Bé 10 tháng khỏe, sau nhiễm hô hấp trên 2 tuần xuất hiện nhiều sẩn đơn dạng đỉnh phẳng, hồng đến đỏ nâu, đối xứng ở má, mặt duỗi các chi và mông. Xử trí phù hợp nhất là?",
+   "o": [
+    "Không có điều trị đặc hiệu, theo dõi",
+    "Aciclovir đường uống",
+    "Corticosteroid toàn thân kéo dài",
+    "Kháng sinh kháng penicillinase"
+   ],
+   "a": 0,
+   "e": "Hội chứng Gianotti–Crosti không có điều trị đặc hiệu.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Mô bệnh học không đặc hiệu [21] và không có phương pháp điều trị đặc hiệu."
+  },
+  {
+   "q": "Trẻ 4 tuổi nhập viện vì đột ngột đỏ tươi hai má, 2 ngày sau xuất hiện ban dạng lưới ở các chi và thân. Tác nhân thường gặp nhất là?",
+   "o": [
+    "Parvovirus B19",
+    "Virus Coxsackie A16",
+    "Virus varicella-zoster",
+    "Staphylococcus aureus"
+   ],
+   "a": 0,
+   "e": "Bệnh thứ năm do parvovirus B19, má bị tát rồi ban dạng lưới ở chi và thân.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Nhiễm trùng là do parvovirus B19 [7] và thời gian ủ bệnh là 7–14 ngày."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c115_01",
+   "img": "c115_01",
+   "kind": "lamsang",
+   "q": "Vảy vàng bám dính trên da đầu của trẻ nhũ nhi 8 tuần tuổi, như hình. Chẩn đoán phù hợp nhất là?",
+   "o": [
+    "Cứt trâu (cradle cap)",
+    "Nấm da đầu",
+    "Vảy nến",
+    "Viêm da tã lót"
+   ],
+   "a": 0,
+   "e": "Hình mô tả cứt trâu với vảy vàng bám dính ở da đầu.",
+   "cap": "Hình 115-1: Cứt trâu (cradle cap): vảy vàng bám dính trên da đầu của một trẻ nhũ nhi 8 tuần tuổi.",
+   "ev": "Hình 115-1: Cứt trâu (cradle cap): vảy vàng bám dính trên da đầu của một trẻ nhũ nhi 8 tuần tuổi."
+  },
+  {
+   "id": "c115_10",
+   "img": "c115_10",
+   "kind": "lamsang",
+   "q": "Các mụn nước nhỏ có quầng đỏ ở mặt lòng các ngón tay, như hình. Chẩn đoán phù hợp nhất là?",
+   "o": [
+    "Chốc",
+    "Tay chân miệng",
+    "Ghẻ",
+    "Thủy đậu"
+   ],
+   "a": 1,
+   "e": "Hình mô tả tổn thương mụn nước ở lòng ngón tay của bệnh tay chân miệng.",
+   "cap": "Hình 115-10: Bệnh tay chân miệng cho thấy các mụn nước nhỏ có quầng đỏ xung quanh ở mặt lòng các ngón tay.",
+   "ev": "Hình 115-10: Bệnh tay chân miệng cho thấy các mụn nước nhỏ có quầng đỏ xung quanh ở mặt lòng các ngón tay."
+  },
+  {
+   "id": "c115_11",
+   "img": "c115_11",
+   "kind": "lamsang",
+   "q": "Nhiều tổn thương trên má, môi và cằm của trẻ 10 tháng tuổi, như hình. Chẩn đoán phù hợp nhất là?",
+   "o": [
+    "Viêm da tiết bã",
+    "Bệnh Kawasaki",
+    "Chốc",
+    "U mềm lây"
+   ],
+   "a": 2,
+   "e": "Hình mô tả nhiều tổn thương chốc trên mặt trẻ nhũ nhi.",
+   "cap": "Hình 115-11: Chốc cho thấy nhiều tổn thương trên má, môi và cằm của một trẻ nhũ nhi 10 tháng tuổi.",
+   "ev": "Hình 115-11: Chốc cho thấy nhiều tổn thương trên má, môi và cằm của một trẻ nhũ nhi 10 tháng tuổi."
+  },
+  {
+   "id": "c115_12",
+   "img": "c115_12",
+   "kind": "lamsang",
+   "q": "Trợt da và bong tróc lan tỏa ở trẻ nhũ nhi 2 tháng tuổi, như hình. Chẩn đoán phù hợp nhất là?",
+   "o": [
+    "Thủy đậu",
+    "Ly biểu bì bóng nước",
+    "Hội chứng bong vảy da do tụ cầu",
+    "Viêm da tiết bã"
+   ],
+   "a": 2,
+   "e": "Hình mô tả hội chứng bong vảy da do tụ cầu với trợt và bong tróc lan tỏa.",
+   "cap": "Hình 115-12: Hội chứng bong vảy da do tụ cầu cho thấy trợt da và bong tróc lan tỏa ở một trẻ nhũ nhi 2 tháng tuổi.",
+   "ev": "Hình 115-12: Hội chứng bong vảy da do tụ cầu cho thấy trợt da và bong tróc lan tỏa ở một trẻ nhũ nhi 2 tháng tuổi."
+  },
+  {
+   "id": "c115_17",
+   "img": "c115_17",
+   "kind": "lamsang",
+   "q": "Nứt môi và lưỡi dâu tây ở trẻ nhũ nhi 15 tháng tuổi, như hình. Bệnh cần nghĩ đến là?",
+   "o": [
+    "Bệnh IgA đường",
+    "Bệnh Kawasaki",
+    "Ghẻ",
+    "Viêm da tã lót"
+   ],
+   "a": 1,
+   "e": "Hình mô tả nứt môi và lưỡi dâu tây ở bệnh Kawasaki.",
+   "cap": "Hình 115-17: Nứt môi và lưỡi dâu tây ở một trẻ nhũ nhi 15 tháng tuổi mắc bệnh Kawasaki.",
+   "ev": "Hình 115-17: Nứt môi và lưỡi dâu tây ở một trẻ nhũ nhi 15 tháng tuổi mắc bệnh Kawasaki."
+  }
+ ],
+ "gen": "claude-haiku+sonnet"
+}

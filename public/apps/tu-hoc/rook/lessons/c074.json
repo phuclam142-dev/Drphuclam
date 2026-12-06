@@ -1,0 +1,302 @@
+{
+ "ch": 74,
+ "section": 6,
+ "title_vi": "Các rối loạn nhiễm sắc thể",
+ "title_en": "Chromosomal Disorders",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Hiểu phân loại rối loạn nhiễm sắc thể (lệch bội, tái sắp xếp cấu trúc, thể khảm) và vai trò của NIPT, vi mảng nhiễm sắc thể trong chẩn đoán trước sinh",
+  "Nhận biết căn nguyên, biến chứng toàn thân và các biểu hiện da liễu đặc trưng của hội chứng Down (trisomy 21), Edwards (trisomy 18) và Patau (trisomy 13)",
+  "Phân biệt các hội chứng mất đoạn nhiễm sắc thể thường (4p-, 5p-, 18q-) có biểu hiện da và sọ mặt đi kèm",
+  "Chẩn đoán và quản lý các bất thường da liễu, nội tiết và tự miễn ở hội chứng Turner (45,X), hội chứng Klinefelter (47,XXY) và các rối loạn nhiễm sắc thể giới tính khác",
+  "Nhận diện thể khảm nhiễm sắc thể qua các tổn thương da dọc đường Blaschko và chọn đúng kỹ thuật sinh thiết da, nuôi cấy tế bào kết hợp mảng CGH"
+ ],
+ "read": [
+  {
+   "t": "Giới thiệu và chẩn đoán trước sinh (Introduction & Prenatal diagnosis)"
+  },
+  {
+   "t": "Hội chứng Down — tam bội thể 21 (Down syndrome / Trisomy 21)"
+  },
+  {
+   "t": "Trisomy 18 (hội chứng Edwards) và Trisomy 13"
+  },
+  {
+   "t": "Các hội chứng mất đoạn nhiễm sắc thể thường (4p-, 5p-, 18q-)"
+  },
+  {
+   "t": "Hội chứng Turner (Turner syndrome)"
+  },
+  {
+   "t": "Hội chứng Klinefelter (Klinefelter syndrome)"
+  },
+  {
+   "t": "Các bất thường khác của nhiễm sắc thể giới tính (XXYY, XYY, XXXXY)"
+  },
+  {
+   "t": "Hội chứng nhiễm sắc thể X dễ gãy (Fragile X syndrome)"
+  },
+  {
+   "t": "Thể khảm nhiễm sắc thể (Chromosomal mosaicism)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phân loại rối loạn nhiễm sắc thể và kỹ thuật phát hiện trước sinh?",
+   "a": "Gồm bất thường số lượng (thể lệch bội) và tái sắp xếp cấu trúc (cân bằng hoặc không cân bằng). Khoảng 7,5% thai kỳ có bất thường nhưng sảy thai nhiều nên tần suất khi sinh là 0,6%. NIPT phân tích DNA thai nhi tự do trong máu mẹ; sinh thiết gai nhau hoặc chọc ối kết hợp vi mảng nhiễm sắc thể (mảng SNP) phát hiện cả lệch bội lẫn mất/lặp/đảo đoạn. CNVs dưới kính hiển vi quang học liên quan đến nhiều bệnh da di truyền."
+  },
+  {
+   "q": "Căn nguyên và bệnh học toàn thân của hội chứng Down (trisomy 21)?",
+   "a": "Tần suất 1/700 trẻ sinh sống: 95% do tam bội thể dòng mầm (không phân ly giảm phân, tăng theo tuổi mẹ), số ít do chuyển đoạn (vẫn có 46 nhiễm sắc thể) hoặc thể khảm (biểu hiện nhẹ hơn, trí tuệ cao hơn). Dị tật tim bẩm sinh gặp ở 40% (khiếm khuyết gối nội mạc), suy giảm miễn dịch tế bào T, bệnh tự miễn, nguy cơ bạch cầu cấp tăng 150 lần (thường dưới 5 tuổi), sa sút trí tuệ sớm sau 40 tuổi."
+  },
+  {
+   "q": "Biểu hiện da mạn tính và nhiễm trùng nang lông ở hội chứng Down?",
+   "a": "Da mềm mịn lúc sinh, khô dần từ 5–10 tuổi và >70% bị khô da toàn thân ở tuổi 15 kèm lão hóa da sớm. Dày da lichen hóa dạng mảng giống lichen đơn mạn tính (>30% dưới 10 tuổi, >80% trên 20 tuổi) ở cánh tay trên, cổ tay, mặt trước đùi, mặt sau cổ/mắt cá (coi là biểu hiện viêm da cơ địa). Sẩn nang lông mạn tính trước xương ức/liên bả vai do Malassezia đáp ứng itraconazole uống nhưng tái phát khi ngừng thuốc; ngoài ra có viêm tuyến mồ hôi mủ."
+  },
+  {
+   "q": "Các bệnh da, tóc, móng và mạch máu khác ở hội chứng Down?",
+   "a": "Rụng tóc từng mảng tỷ lệ cao, lan rộng và dai dẳng; tóc mảnh, giảm sắc tố hoặc bạc sớm. Lưỡi nứt nẻ, chốc mép, nứt dày môi tăng theo tuổi; nấm móng và viêm bờ mi thường gặp. Thoái hóa chun thủng lỗ ngoằn ngoèo (EPS) và u ống tuyến mồ hôi (syringoma, nhất là ở nữ trưởng thành) tăng tần suất. Tím tái đầu chi, livedo reticularis quanh năm ở đùi/mông/thân; u hắc tố đầu chi (ALM) cũng đã được mô tả."
+  },
+  {
+   "q": "Đặc điểm toàn thân và da liễu của Trisomy 18 (hội chứng Edwards)?",
+   "a": "Tần suất 1/3000 trẻ sinh sống (95% sảy thai tự nhiên), chỉ 10% sống qua năm đầu. Đặc trưng: khuyết tật trí tuệ nặng, cằm nhỏ, chẩm nhô, tai đóng thấp, bàn tay nắm chặt với ngón trỏ và ngón út chồng lên nhau, nếp simian, bàn chân đáy thuyền, nếp vân da vòm thấp. Da: bất sản da bẩm sinh (aplasia cutis), nhão da cổ (cutis laxa), rậm lông trán/lưng, u máu mao mạch; thể khảm có thể gây giảm sắc tố Ito."
+  },
+  {
+   "q": "Đặc điểm toàn thân và da liễu của Trisomy 13?",
+   "a": "Tần suất 1/5000 trẻ sinh sống (khoảng 20% cha mẹ mang chuyển đoạn, 5% thể khảm sống lâu hơn; sống >6 tháng bất thường). Đặc trưng: khuyết tật trí tuệ, trán dốc do không phân chia não trước (holoprosencephaly), mắt nhỏ/không mắt, sứt môi hở hàm ếch, bàn chân đáy thuyền, tam bán kính trục xa lòng bàn tay. Da: bất thường mạch máu đặc biệt ở trán, móng quá cong, khiếm khuyết khu trú da đầu và nhão da vùng cổ."
+  },
+  {
+   "q": "Các hội chứng mất đoạn nhiễm sắc thể thường 4p-, 5p- và 18q-?",
+   "a": "Mất đoạn nhánh ngắn NST 4 (4p-): đầu nhỏ, khuyết tật trí tuệ, lỗ tiểu thấp, sứt môi/hở hàm ếch, rò trước tai và khiếm khuyết da đầu ở một số ca. Mất đoạn 5p- (hội chứng tiếng mèo kêu / cri du chat): khuyết tật trí tuệ nặng, đầu nhỏ, tiếng khóc như mèo kêu, mẩu thịt thừa da trước tai và bạc tóc sớm. Mất đoạn 18q-: kém phát triển giữa mặt, mắt trũng sâu, gờ đối vành tai nhô cao và bệnh chàm gặp ở 25% trường hợp."
+  },
+  {
+   "q": "Căn nguyên, nội tiết và đặc điểm hình thể của hội chứng Turner?",
+   "a": "Tần suất 1/2500 bé gái sinh sống (80% có bộ 45,X; 20% thể khảm hoặc mất đoạn X). Buồng trứng thoái hóa thành dải xơ không nang noãn làm mất ức chế ngược, khiến FSH và LH huyết thanh tăng cao ngay từ 5 ngày tuổi (vô kinh nguyên phát, thiếu đặc tính sinh dục thứ phát). Lâm sàng: chậm tăng trưởng, tầm vóc nhỏ, lồng ngực hình khiên, cổ có màng (pterygium colli), khuỷu vẹo ngoài, ngắn xương bàn tay/chân 4–5, 25% bất thường tim (hẹp eo ĐMC), sẹo lồi."
+  },
+  {
+   "q": "Biểu hiện da liễu và lưu ý khi điều trị hormone tăng trưởng ở hội chứng Turner?",
+   "a": "Phù giãn mạch bạch huyết ở bàn tay bàn chân xuất hiện lúc sinh và hết trong 2 năm đầu; đường chân tóc sau thấp, nhão da cổ/mông. Tăng số lượng bớt sắc tố tế bào hắc tố, hay gặp bớt halo và tăng nguy cơ u hắc tố; dễ mắc rụng tóc từng mảng, vảy nến và bệnh tự miễn (viêm tuyến giáp, bệnh ruột viêm). Hormone tăng trưởng cải thiện chiều cao nhưng có thể làm bớt sắc tố phát triển nhanh hơn nên cần khám da định kỳ và chống nắng."
+  },
+  {
+   "q": "Căn nguyên, lâm sàng và chẩn đoán hội chứng Klinefelter (47,XXY)?",
+   "a": "Tần suất 1/600 bé trai sinh sống với bộ 47,XXY; ống sinh tinh bị xơ hóa, tế bào Leydig bình thường hoặc tăng. Không biểu hiện trước dậy thì; sau dậy thì có tinh hoàn nhỏ, thiếu testosterone, vô sinh, ít lông mặt/thân, chân dài (sải tay vượt chiều cao 2 cm), vú to ở nam giới, loãng xương và tật răng hình bò (taurodontism). Khẳng định bằng lập nhiễm sắc thể đồ kèm tăng gonadotrophin nước tiểu; điều trị testosterone cải thiện đặc tính sinh dục thứ phát."
+  },
+  {
+   "q": "Liên quan giữa hội chứng Klinefelter với SLE, loét cẳng chân và bệnh liên kết X?",
+   "a": "Nguy cơ lupus ban đỏ hệ thống (SLE) tăng ở Klinefelter với mức độ nặng tương đương nữ giới; điều trị đủ liều testosterone giúp cải thiện bất thường huyết học và huyết thanh học SLE trong vòng 9 tháng. Nguy cơ cao loét cẳng chân kèm tăng sắc tố hoặc teo trắng (atrophie blanche) do suy tĩnh mạch hoặc tăng hoạt tính PAI-1. Nhờ có 2 NST X, bé trai 47,XXY có thể sống sót khi mắc bệnh di truyền trội liên kết X như tiểu dầm sắc tố hoặc hội chứng Conradi–Hünermann–Happle."
+  },
+  {
+   "q": "Đặc điểm các bất thường nhiễm sắc thể giới tính hiếm gặp (XXYY, XYY, XXXXY)?",
+   "a": "Hội chứng XXYY: mang các nét chính của Klinefelter kèm ít lông, nhiều u mạch máu ở da, tím tái đầu chi và bệnh mạch máu ngoại vi sớm. Hội chứng XYY: nam giới cao lớn, có thể tăng tỷ lệ mụn trứng cá nặng, không có bằng chứng tăng tiết FSH hoặc LH. Hội chứng XXXXY: nhẹ cân khi sinh, chậm phát triển trí tuệ/thể chất, hạn chế sấp cẳng tay đặc trưng, thiểu sản sinh dục và đôi khi ít lông tóc."
+  },
+  {
+   "q": "Đặc điểm di truyền và da liễu của hội chứng nhiễm sắc thể X dễ gãy (Fragile X)?",
+   "a": "Tần suất khoảng 1/2000 trẻ (nam bị ảnh hưởng nhiều hơn nữ), do mở rộng mất ổn định một bộ ba DNA lặp lại tại vị trí dễ gãy nhạy cảm với folate ở băng Xq27.3. Trẻ có khuyết tật trí tuệ, dị hình nhẹ và bất thường mô liên kết nhẹ biểu hiện bằng da mỏng mịn, khớp quá duỗi và bàn chân bẹt."
+  },
+  {
+   "q": "Cơ chế, biểu hiện da và phương pháp chẩn đoán thể khảm nhiễm sắc thể?",
+   "a": "Do lỗi nguyên phân sau hợp tử trong tạo phôi, tạo hai hay nhiều dòng tế bào khác nhau về nhiễm sắc thể; tỷ lệ tế bào bất thường tương quan đại khái với độ nặng kiểu hình. Da biểu hiện thay đổi dạng mảng về sắc tố, mạch máu, teo da hoặc tăng sừng theo đường Blaschko, nhất là khi kèm bất thường phát triển hội chứng. Chẩn đoán bằng sinh thiết da nuôi cấy nguyên bào sợi (hoặc phân lập tế bào sừng nếu nguyên bào sợi bình thường) kết hợp nhiễm sắc thể đồ hoặc mảng CGH phát hiện khảm mức độ thấp."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Thai phụ mang thai 11 tuần được chỉ định sinh thiết gai nhau sau kết quả sàng lọc bất thường. Để phát hiện đồng thời cả thể lệch bội lẫn các bất thường cấu trúc (mất đoạn, lặp đoạn, đảo đoạn) từ mẫu mô gai nhau, kỹ thuật xét nghiệm DNA thường được áp dụng hiện nay là:",
+   "o": [
+    "Xét nghiệm DNA thai nhi tự do trong tuần hoàn mẹ (NIPT)",
+    "Phân tích vi mảng nhiễm sắc thể (bao gồm mảng SNP)",
+    "Lập nhiễm sắc thể đồ truyền thống từ mẫu máu tĩnh mạch của người mẹ",
+    "Giải trình tự đơn gen mục tiêu vùng mã hóa bệnh lý da"
+   ],
+   "a": 1,
+   "e": "DNA từ mô sinh thiết gai nhau hoặc chọc ối hiện nay thường được phân tích vi mảng nhiễm sắc thể (như mảng SNP) để phát hiện cả bất thường số lượng (lệch bội) và cấu trúc (mất đoạn/lặp đoạn/đảo đoạn). NIPT và lập nhiễm sắc thể đồ máu mẹ không phân tích trực tiếp DNA từ mô gai nhau.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "DNA từ các mô này hiện nay thường được phân tích vi mảng nhiễm sắc thể (chromosomal microarray analysis), bao gồm các xét nghiệm như mảng SNP, có thể phát hiện các bất thường về số lượng (lệch bội) và cấu trúc (mất đoạn/lặp đoạn/đảo đoạn) nhiễm sắc thể."
+  },
+  {
+   "q": "Một trẻ sơ sinh có kiểu hình điển hình của hội chứng Down (mắt xếch, nếp quạt, đốm Brushfield, dây chằng khớp lỏng lẻo) nhưng kết quả xét nghiệm bộ nhiễm sắc thể lại cho thấy tổng số lượng bình thường là 46 nhiễm sắc thể. Cơ chế di truyền nào giải thích phù hợp nhất?",
+   "o": [
+    "Tam bội thể dòng mầm do không phân ly giảm phân ở mẹ",
+    "Thể khảm với tỷ lệ lớn tế bào mang 47 nhiễm sắc thể",
+    "Chuyển đoạn có một phần thừa NST 21 gắn vào NST khác",
+    "Mất đoạn một phần nhánh dài nhiễm sắc thể số 21"
+   ],
+   "a": 2,
+   "e": "Trong hội chứng Down do chuyển đoạn, một phần thừa của nhiễm sắc thể 21 gắn vào một nhiễm sắc thể khác nên tổng số nhiễm sắc thể vẫn là 46. Tam bội thể dòng mầm và dòng tế bào khảm bất thường đều có 47 nhiễm sắc thể; mất đoạn nhánh dài NST 21 không gây hội chứng Down.",
+   "kp": 1,
+   "lvl": "hieu",
+   "ev": "Một số bệnh nhân cũng mắc hội chứng Down do chuyển đoạn, trong đó có một phần thừa của nhiễm sắc thể 21 hiện diện và gắn vào một nhiễm sắc thể khác, sao cho đứa trẻ bị ảnh hưởng có số lượng bình thường là 46 nhiễm sắc thể."
+  },
+  {
+   "q": "Nam thanh niên 22 tuổi mắc hội chứng Down đến khám vì đợt phát ban sẩn nang lông mạn tính ở vùng trước xương ức và liên bả vai. Điều trị itraconazole đường uống giúp cải thiện rõ rệt lâm sàng kèm giảm mật độ nấm men, nhưng bệnh tái phát sau khi ngừng thuốc. Nhận định nào phù hợp nhất về đợt phát ban này?",
+   "o": [
+    "Phù hợp viêm nang lông do Malassezia, thường tái phát khi ngừng kháng nấm",
+    "Là dày da lichen hóa dạng mảng thường đáp ứng kéo dài với itraconazole",
+    "Thể hiện viêm tuyến mồ hôi mủ khu trú đặc hiệu ở vùng trước xương ức",
+    "Là thể vảy nến tăng sừng bất thường không liên quan đến nấm men"
+   ],
+   "a": 0,
+   "e": "Phát ban sẩn nang lông mạn tính vùng trước xương ức và liên bả vai phù hợp viêm nang lông do Malassezia; itraconazole uống cải thiện lâm sàng và giảm số lượng nấm nhưng tái phát xảy ra khi ngừng điều trị kèm tái phát nấm men Malassezia.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Một đợt phát ban sẩn nang lông mạn tính ở vùng trước xương ức và vùng liên bả vai thường xuyên xuất hiện, phù hợp với viêm nang lông do Malassezia. Trong một thử nghiệm lâm sàng, itraconazole đường uống đã tạo ra sự cải thiện lâm sàng đáng kể đi kèm với sự giảm số lượng nấm Malassezia trên da, nhưng tái phát đã xảy ra khi ngừng điều trị và kèm theo sự tái phát của nấm men Malassezia."
+  },
+  {
+   "q": "Nữ 28 tuổi mắc hội chứng Down đến khám vì nhiều sẩn nhỏ màu da quanh mi mắt dưới xuất hiện ở tuổi trưởng thành, kèm rụng tóc từng mảng lan rộng dai dẳng và mạng lưới xanh tím ở đùi quanh năm. Tổn thương sẩn quanh mi mắt thường gặp hơn ở nữ trưởng thành mắc hội chứng Down là:",
+   "o": [
+    "U hạt hình vòng lan tỏa",
+    "Thoái hóa chun thủng lỗ ngoằn ngoèo",
+    "U xơ mềm dạng cuống vùng mi",
+    "U ống tuyến mồ hôi (syringoma)"
+   ],
+   "a": 3,
+   "e": "U ống tuyến mồ hôi (syringoma), đặc biệt ở nữ giới trưởng thành mắc hội chứng Down, xảy ra thường xuyên hơn so với người bình thường (kinh điển là các sẩn nhỏ quanh mi mắt). Thoái hóa chun thủng lỗ ngoằn ngoèo cũng tăng ở Down nhưng là sẩn tăng sừng xếp vòng, thường ở cổ hoặc chi.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Thoái hóa chun thủng lỗ ngoằn ngoèo (elastosis perforans serpiginosa) và u ống tuyến mồ hôi (syringoma), đặc biệt ở nữ giới trưởng thành mắc hội chứng Down, xảy ra thường xuyên hơn so với ở người bình thường."
+  },
+  {
+   "q": "Trẻ sơ sinh có chẩn đoán trisomy 18 (hội chứng Edwards) với cằm nhỏ, chẩm nhô, bàn tay nắm chặt có ngón trỏ và ngón út chồng lên nhau, bàn chân đáy thuyền và dị tật tim. Khi khám da cho trẻ này, phát hiện nào sau đây phù hợp nhất?",
+   "o": [
+    "Da dày sừng dạng vảy cá kèm bọng nước lòng bàn chân",
+    "Bất sản da bẩm sinh, nhão da cổ, rậm lông trán lưng và u máu mao mạch",
+    "Nhiều bớt halo quanh thân mình kèm sẹo lồi tự phát vùng ngực",
+    "Dày da lichen hóa dạng mảng đối xứng kèm phát ban sẩn nang lông"
+   ],
+   "a": 1,
+   "e": "Các đặc điểm da của trisomy 18 gồm bất sản da bẩm sinh (aplasia cutis), nhão da (cutis laxa) vùng cổ, rậm lông vùng trán và lưng, và u máu mao mạch. Bớt halo và sẹo lồi gặp ở hội chứng Turner; dày da lichen hóa và phát ban sẩn nang lông do Malassezia đặc trưng cho hội chứng Down.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Các đặc điểm ở da bao gồm bất sản da bẩm sinh (aplasia cutis), nhão da (cutis laxa) vùng cổ, rậm lông vùng trán và lưng, và u máu mao mạch."
+  },
+  {
+   "q": "Trẻ sơ sinh có trán dốc phản ánh dị tật không phân chia não trước (holoprosencephaly), mắt nhỏ, sứt môi hở hàm ếch, bàn chân đáy thuyền và dị tật tim. Khám da thấy bất thường mạch máu vùng trán, móng quá cong và khiếm khuyết khu trú ở da đầu. Hội chứng nào phù hợp nhất?",
+   "o": [
+    "Hội chứng Down (trisomy 21)",
+    "Hội chứng Edwards (trisomy 18)",
+    "Hội chứng tam bội thể 13 (trisomy 13)",
+    "Hội chứng mất đoạn nhánh dài NST 18"
+   ],
+   "a": 2,
+   "e": "Trán dốc do holoprosencephaly, dị tật mắt nhỏ, sứt môi hở hàm ếch kết hợp bất thường mạch máu vùng trán, móng quá cong và khiếm khuyết khu trú da đầu là đặc trưng của trisomy 13. Trisomy 18 có cằm nhỏ, chẩm nhô, bàn tay nắm chặt; 18q- có mắt trũng sâu và gờ đối vành tai nhô cao.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Tỷ lệ mắc của trisomy 13 là 1/5000 trẻ sinh sống... Các đặc điểm đặc trưng của hội chứng này là khuyết tật trí tuệ, trán dốc phản ánh tình trạng dị tật không phân chia não trước (holoprosencephaly, một khuyết tật phát triển của não trước), các khuyết tật ở mắt bao gồm mắt nhỏ hoặc không có mắt, hở hàm ếch và sứt môi, tai đóng thấp, bàn chân đáy thuyền, dị tật tim và nhiều bất thường nội tạng khác... Các đặc điểm ở da bao gồm bất thường mạch máu, đặc biệt là ở trán, móng quá cong và các khiếm khuyết khu trú ở da đầu."
+  },
+  {
+   "q": "Một trẻ có kém phát triển phần giữa mặt khiến đôi mắt trũng sâu, gờ đối vành tai rất nhô cao kèm nhiều bất thường xương và mắt do mất đoạn nhánh dài nhiễm sắc thể 18 (18q-). Bệnh da liễu nào đã được ghi nhận xảy ra ở khoảng 25% số trường hợp hội chứng này?",
+   "o": [
+    "Bệnh chàm (eczema)",
+    "Bạc tóc sớm",
+    "Rụng tóc từng mảng",
+    "Viêm da tiết bã nhờn"
+   ],
+   "a": 0,
+   "e": "Bệnh chàm đã được báo cáo xảy ra ở 25% các trường hợp hội chứng mất đoạn nhánh dài nhiễm sắc thể 18 (18q-). Bạc tóc sớm gặp trong hội chứng mất đoạn nhánh ngắn NST 5 (cri du chat); rụng tóc từng mảng và viêm da tiết bã phổ biến hơn trong hội chứng Down hoặc Turner.",
+   "kp": 6,
+   "lvl": "hieu",
+   "ev": "Hội chứng mất đoạn nhánh dài nhiễm sắc thể 18 (Chromosome 18, long-arm deletion syndrome) Kém phát triển phần giữa mặt khiến những trẻ này có đôi mắt trũng sâu. Gờ đối vành tai rất nhô cao và có nhiều bất thường về xương và mắt. Bệnh chàm đã được báo cáo xảy ra ở 25% các trường hợp."
+  },
+  {
+   "q": "Bé gái sơ sinh chậm tăng trưởng từ trong bào thai, có thừa da vùng cổ, tai đóng thấp, lồng ngực rộng và phù bạch huyết ở bàn tay bàn chân hai bên. Siêu âm phát hiện hẹp eo động mạch chủ. Rối loạn nội tiết nào hỗ trợ chẩn đoán hội chứng Turner ngay từ lúc 5 ngày tuổi?",
+   "o": [
+    "Giảm sâu nồng độ androgen tuyến thượng thận huyết thanh",
+    "Tăng cao nồng độ oestrogen và progesterone huyết thanh",
+    "Giảm đồng thời FSH và LH do suy tuyến yên bẩm sinh",
+    "Tăng cao nồng độ FSH và LH trong huyết thanh"
+   ],
+   "a": 3,
+   "e": "Do dải xơ buồng trứng không có nang noãn hoạt động, sự thiếu ức chế điều hòa ngược làm tăng cao FSH và LH trong huyết thanh vào lúc 5 ngày tuổi (và tăng thải FSH qua nước tiểu). Oestrogen thấp chứ không tăng; androgen tuyến thượng thận vẫn hiện diện.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Sự thiếu hụt ức chế điều hòa ngược (feedback) bởi các hormone từ buồng trứng khiếm khuyết dẫn đến nồng độ tăng cao của hormone kích thích nang trứng (FSH) và hormone hoàng thể hóa (LH) trong huyết thanh vào lúc 5 ngày tuổi (5 days of age)."
+  },
+  {
+   "q": "Bé gái 11 tuổi mắc hội chứng Turner (45,X) sắp bắt đầu điều trị bằng hormone tăng trưởng người để cải thiện chiều cao trưởng thành. Khám da ghi nhận trẻ có rất nhiều bớt sắc tố tế bào hắc tố và một số bớt halo. Hướng dẫn quản lý da liễu phù hợp nhất cho trẻ là:",
+   "o": [
+    "Cắt bỏ dự phòng toàn bộ các bớt sắc tố trước khi tiêm hormone tăng trưởng",
+    "Khám da định kỳ và dùng kem chống nắng thường xuyên do bớt dễ phát triển nhanh hơn",
+    "Chống chỉ định tuyệt đối liệu pháp hormone tăng trưởng nếu có nhiều bớt sắc tố",
+    "Chỉ cần tái khám da liễu nếu có dấu hiệu ác tính, không cần chống nắng thường xuyên"
+   ],
+   "a": 1,
+   "e": "Các bớt sắc tố tế bào hắc tố có thể phát triển nhanh hơn trong quá trình điều trị hormone tăng trưởng; do đó bệnh nhân hội chứng Turner, đặc biệt khi dùng hormone này, nên được khám da định kỳ và tư vấn sử dụng kem chống nắng thường xuyên.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Các bớt sắc tố tế bào hắc tố có thể phát triển nhanh hơn trong quá trình điều trị bằng hormone tăng trưởng. Do đó, những người mắc hội chứng Turner, đặc biệt là những người đang điều trị bằng hormone tăng trưởng, nên được khám da định kỳ và được tư vấn về việc sử dụng kem chống nắng thường xuyên."
+  },
+  {
+   "q": "Nam thanh niên 20 tuổi đến khám vì vú to hai bên, lông mặt và thân mình thưa thớt, sải tay vượt chiều cao 2 cm, tinh hoàn nhỏ nhưng cơ quan sinh dục ngoài bình thường; chụp răng thấy tật răng hình bò (taurodontism). Xét nghiệm nào xác nhận chẩn đoán hội chứng Klinefelter?",
+   "o": [
+    "Định lượng gonadotrophin niệu và testosterone huyết thanh đơn độc",
+    "Sinh thiết tinh hoàn tìm xơ hóa ống sinh tinh như xét nghiệm bắt buộc",
+    "Nghiên cứu nhiễm sắc thể xác định bộ 47,XXY",
+    "Giải trình tự gen tìm mở rộng bộ ba lặp lại tại băng Xq27.3"
+   ],
+   "a": 2,
+   "e": "Vú to ở nam giới kèm tinh hoàn nhỏ và cơ quan sinh dục ngoài bình thường gợi ý hội chứng Klinefelter, củng cố bằng tăng gonadotrophin nước tiểu nhưng chẩn đoán được xác nhận bằng nghiên cứu nhiễm sắc thể (47,XXY). Giải trình tự băng Xq27.3 dùng cho hội chứng X dễ gãy.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Sự kết hợp giữa vú to ở nam giới với tinh hoàn nhỏ và cơ quan sinh dục ngoài có vẻ bình thường nên gợi ý chẩn đoán, điều này được củng cố bằng việc phát hiện sự tăng bài tiết gonadotrophin qua nước tiểu. Chẩn đoán được xác nhận bằng các nghiên cứu nhiễm sắc thể."
+  },
+  {
+   "q": "Bệnh nhân nam mắc hội chứng Klinefelter có nguy cơ cao bị loét cẳng chân, đặc biệt khi kết hợp với tăng sắc tố hoặc teo trắng (atrophie blanche). Ngoài suy tĩnh mạch, cơ chế huyết học - đông máu nào đã được chỉ ra đóng vai trò trong tình trạng loét cẳng chân này?",
+   "o": [
+    "Tăng hoạt tính của chất ức chế chất hoạt hóa plasminogen 1 (PAI-1)",
+    "Giảm yếu tố XIIIa dẫn đến tăng tính thấm thành mạch mạn tính",
+    "Kháng thể kháng phospholipid gây huyết khối động mạch lớn",
+    "Suy giảm chức năng tiểu cầu liên quan đến thiếu testosterone"
+   ],
+   "a": 0,
+   "e": "Trong hội chứng Klinefelter, ngoài giả thuyết suy tĩnh mạch, một số tác giả đã chỉ ra vai trò của sự tăng hoạt tính của chất ức chế chất hoạt hóa plasminogen 1 (PAI-1) trong cơ chế loét cẳng chân kèm teo trắng.",
+   "kp": 10,
+   "lvl": "hieu",
+   "ev": "Bệnh nhân mắc hội chứng Klinefelter có nguy cơ cao bị loét cẳng chân, đặc biệt khi kết hợp với tăng sắc tố hoặc teo trắng (atrophie blanche). Một số tác giả cho rằng nguyên nhân gây loét cẳng chân là do suy tĩnh mạch, những tác giả khác đã chỉ ra vai trò của sự tăng hoạt tính của chất ức chế chất hoạt hóa plasminogen 1 (plasminogen activator inhibitor 1)."
+  },
+  {
+   "q": "Thiếu niên nam 15 tuổi có chiều cao vượt trội, mụn trứng cá nặng, được gia đình đưa đi khám hành vi và làm nhiễm sắc thể đồ phát hiện bộ 47,XYY. Kết quả xét nghiệm nội tiết nào sau đây phù hợp với hội chứng 47,XYY ở bệnh nhân này (khác với hội chứng Klinefelter)?",
+   "o": [
+    "Tăng rất mạnh nồng độ FSH và LH huyết thanh sau dậy thì",
+    "Tăng bài tiết gonadotrophin nước tiểu kèm suy giảm testosterone nặng",
+    "Tăng nồng độ oestrogen huyết thanh gây vú to hai bên rõ rệt",
+    "Không có bằng chứng về sự tăng tiết FSH hoặc LH"
+   ],
+   "a": 3,
+   "e": "Nam giới hội chứng XYY thường cao lớn và có thể tăng tỷ lệ mụn trứng cá nặng nhưng không có bằng chứng về sự tăng tiết FSH hoặc LH; ngược lại, hội chứng Klinefelter có tinh hoàn nhỏ, suy sinh dục và tăng bài tiết gonadotrophin (FSH, LH).",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Bệnh nhân mắc hội chứng XYY là nam giới về kiểu hình, thường cao lớn và có lẽ có sự gia tăng tỷ lệ mắc mụn trứng cá nặng... Không có bằng chứng nào về sự tăng tiết FSH hoặc LH."
+  },
+  {
+   "q": "Hội chứng nhiễm sắc thể X dễ gãy (Fragile X syndrome) gây khuyết tật trí tuệ kèm da mỏng mịn, khớp quá duỗi và bàn chân bẹt có liên quan đến vị trí dễ gãy nhạy cảm với folate nằm tại vùng nào của nhiễm sắc thể?",
+   "o": [
+    "Băng Xp22.3",
+    "Băng Xq27.3",
+    "Băng 18q21.2",
+    "Băng 4p16.3"
+   ],
+   "a": 1,
+   "e": "Hội chứng nhiễm sắc thể X dễ gãy liên quan đến một vị trí dễ gãy nhạy cảm với folate ở băng Xq27.3 do sự mở rộng và mất ổn định của một bộ ba DNA lặp lại.",
+   "kp": 12,
+   "lvl": "nho",
+   "ev": "Hội chứng nhiễm sắc thể X dễ gãy có liên quan đến một vị trí dễ gãy nhạy cảm với folate ở băng Xq27.3 do một bộ ba DNA lặp lại bị mở rộng và mất ổn định."
+  },
+  {
+   "q": "Bé trai 5 tuổi có các mảng tăng và giảm sắc tố không đối xứng phân bố dọc đường Blaschko ở thân mình kèm các bất thường phát triển dạng hội chứng. Kết quả nuôi cấy nguyên bào sợi từ sinh thiết da để lập nhiễm sắc thể đồ thường quy hoàn toàn bình thường. Bước xử trí xét nghiệm phù hợp nhất tiếp theo để tìm thể khảm nhiễm sắc thể là:",
+   "o": [
+    "Sinh thiết lặp lại vùng da bình thường để lập nhiễm sắc thể đồ nguyên bào sợi đối chứng",
+    "Lặp lại lập nhiễm sắc thể đồ thường quy trên mẫu tế bào lympho máu ngoại vi",
+    "Phân lập nuôi cấy riêng tế bào sừng và phân tích bằng mảng CGH",
+    "Giải trình tự đơn gen trên mẫu máu ngoại vi để tìm đột biến dòng mầm"
+   ],
+   "a": 2,
+   "e": "Nếu tế bào sừng bị ảnh hưởng mà nguyên bào sợi không liên quan, cần phân lập và nuôi cấy riêng tế bào sừng; đồng thời mảng lai so sánh bộ gen (CGH) có thể phát hiện thể khảm mức độ thấp ngay cả khi nhiễm sắc thể đồ thường quy bình thường.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Nếu các tế bào sừng (keratinocyte) bị ảnh hưởng mà không có sự liên quan của nguyên bào sợi, các tế bào sừng sẽ cần được phân lập và nuôi cấy riêng biệt. Công trình gần đây đã nhấn mạnh vai trò quan trọng của mảng CGH trong việc phát hiện thể khảm."
+  }
+ ],
+ "imgq": []
+}

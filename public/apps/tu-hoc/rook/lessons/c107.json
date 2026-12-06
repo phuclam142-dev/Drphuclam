@@ -1,0 +1,398 @@
+{
+ "ch": 107,
+ "section": 10,
+ "title_vi": "Bệnh da ở mắt, mí mắt và lông mày",
+ "title_en": "Dermatoses of the Eye, Eyelids and Eyebrows",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân biệt các bất thường giải phẫu mí mắt, lông mi thường gặp và nguyên nhân gây phù, viêm da vùng quanh mắt",
+  "Chẩn đoán phân biệt và xử trí theo từng bước viêm bờ mi mạn tính, rối loạn chức năng tuyến meibomius và trứng cá đỏ ở mắt",
+  "Nhận biết đặc điểm lâm sàng, biến chứng đe dọa thị lực và chiến lược điều trị các bệnh mắt do cơ địa atopy (SAC, PAC, VKC, AKC, ABC)",
+  "Chẩn đoán, phân tầng nguy cơ và quản lý viêm kết mạc xơ sẹo do pemphigoid màng nhầy (MMP), hội chứng Stevens–Johnson (SJS/TEN) và GVHD",
+  "Nhận diện các nhiễm trùng mắt, biến chứng mắt của thuốc da liễu và các khối u lành/ác tính ở mí mắt cần chuyển tuyến hoặc sinh thiết"
+ ],
+ "read": [
+  {
+   "t": "Giải phẫu, sinh lý mắt, màng phim nước mắt và bảng thuật ngữ nhãn khoa (Bảng 107-1)"
+  },
+  {
+   "t": "Các rối loạn lông mày, lông mi, bất thường mí mắt và bệnh da vùng quanh mắt"
+  },
+  {
+   "t": "Viêm bờ mi mạn tính, rối loạn chức năng tuyến meibomius (MGD) và trứng cá đỏ ở mắt"
+  },
+  {
+   "t": "Cơ địa atopy và các bệnh mắt do atopy (SAC, PAC, VKC, AKC, ABC)"
+  },
+  {
+   "t": "Viêm kết mạc xơ sẹo: pemphigoid màng nhầy (MMP), hội chứng Stevens–Johnson và GVHD"
+  },
+  {
+   "t": "Các bệnh toàn thân có tổn thương da và mắt (Bảng 107-10)"
+  },
+  {
+   "t": "Nhiễm trùng mắt và mí mắt (virus, vi khuẩn, mycobacteria, xoắn khuẩn, ký sinh trùng)"
+  },
+  {
+   "t": "Rối loạn di truyền (Bảng 107-11), biến chứng mắt của thuốc da liễu và u lành/ác tính mí mắt"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phân biệt các thuật ngữ bất thường mí mắt và lông mi thường gặp?",
+   "a": "Sa da mi tái phát (blepharochalasis): phù mí trên không đau tái phát hai bên từ thập niên thứ hai, làm da mỏng giãn, dày mô dưới da. Thừa da mi (dermatochalasis): da mất đàn hồi do lão hóa. Lật mi (ectropion) lộn ra ngoài; quặm mi (entropion) lộn vào trong, dễ gây lông xiêu (trichiasis) cọ giác mạc. Rụng lông mi/lông mày gọi là madarosis."
+  },
+  {
+   "q": "Đặc điểm viêm da tiếp xúc mí mắt và phân biệt các nguyên nhân phù quanh hốc mắt?",
+   "a": "Viêm da tiếp xúc (kích ứng hoặc dị ứng) chiếm khoảng một nửa viêm da quanh mắt; hay do chất bảo quản (thuốc nhỏ mắt, mỹ phẩm), hương liệu và sản phẩm chăm sóc móng truyền từ tay lên mí mắt, cần làm patch test. Phù mạch thoáng qua; phù bạch huyết dai dẳng nặng nhất đầu sáng sớm; sa mỡ ổ mắt ít dao động; hội chứng Melkersson–Rosenthal hiếm gặp."
+  },
+  {
+   "q": "Phân biệt viêm bờ mi trước và bờ mi sau, khi nào cần sinh thiết mí mắt?",
+   "a": "Bờ mi trước (trước đường xám): tụ cầu có vảy 'viền cổ áo' (collarettes) tơ huyết, loét khu trú, madarosis, bạc lông mi (poliosis); tiết bã có vảy nhờn. Bờ mi sau: MGD và trứng cá đỏ ở mắt (~50% bệnh nhân trứng cá đỏ có tổn thương mắt, 1/4 trứng cá đỏ mắt không có tổn thương da). Cần sinh thiết nếu viêm bờ mi rất bất đối xứng hoặc chắp tái phát một ổ không đáp ứng điều trị để loại trừ ung thư biểu mô tuyến bã."
+  },
+  {
+   "q": "Nguyên tắc xử trí từng bước viêm bờ mi mạn tính và MGD?",
+   "a": "Bờ mi trước: lau rửa mí mắt 1–2 lần/ngày, chloramphenicol hoặc acid fusidic tại chỗ; tinh dầu tràm trà nếu dai dẳng do Demodex. Bờ mi sau: chườm ấm + massage nặn tuyến meibomius, uống tetracycline (doxycycline 100 mg/ngày hoặc lymecycline 408 mg/ngày trong 6–12 tuần) hoặc macrolide. Lau rửa, massage và kháng sinh liều thấp mất 4–6 tuần mới có tác dụng; không đánh giá thất bại trước 8 tuần. Ciclosporin tại chỗ giúp tiết chế steroid."
+  },
+  {
+   "q": "Phân biệt các thể bệnh mắt do cơ địa atopy (SAC, PAC, VKC, AKC, ABC)?",
+   "a": "SAC/PAC nhẹ, quá mẫn type I, không tổn thương giác mạc. VKC ở trẻ 5–15 tuổi (bé trai ưu thế), khởi phát mùa xuân, nhú khổng lồ 'đá lát' ở sụn mi trên, chấm Trantas ở rìa, loét hình khiên, tự thoái lui 95% sau 10 năm. AKC ở người lớn 20–50 tuổi, mạn tính nặng, chàm mí mắt nặng, sẹo túi cùng, thoái hóa rìa giả, đục thể thủy tinh dưới bao trước 'thảm da gấu bắc cực' (8–12%), dễ nhiễm tụ cầu và HSV hai bên. ABC không tổn thương giác mạc."
+  },
+  {
+   "q": "Nguyên tắc điều trị bệnh mắt do atopy và lưu ý dự phòng khi dùng steroid?",
+   "a": "Bước 1: tránh dị nguyên, chườm lạnh, nước mắt nhân tạo không chất bảo quản, olopatadine/ketotifen hoặc cromone. Khi viêm nặng cần steroid tại chỗ ngắn hạn để cắt viêm rồi chuyển sang tác nhân tiết chế steroid (ciclosporin tại chỗ vào mắt; tacrolimus/pimecrolimus lên mí mắt). Tránh chế phẩm phối hợp aminoglycoside vì độc tính/dị ứng. Bệnh nhân có tiền sử HSV mắt phải dự phòng aciclovir uống 400 mg × 2 lần/ngày (hoặc valaciclovir 500 mg/ngày) khi dùng steroid."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và thách thức chẩn đoán pemphigoid màng nhầy (MMP) ở mắt?",
+   "a": "MMP là nguyên nhân phổ biến nhất gây sẹo kết mạc tiến triển (đỉnh thập niên 7, nữ:nam 3:1). Tiến triển từ mất nếp bán nguyệt/cục lệ, xơ hóa lưới dưới biểu mô, cạn túi cùng, dính mi cầu, quặm mi/lông xiêu đến sừng hóa và dính góc mi cầu. Có tới 27,4–47,3% MMP đơn độc ở mắt có DIF kết mạc âm tính: nên sinh thiết kết mạc không viêm (hoặc niêm mạc má/da lành), nhuộm kèm fibrinogen loại trừ lichen phẳng, mô học loại trừ sarcoid/u, kết hợp IIF (36–84% dương trên da tách muối); MMP kháng laminin-332 liên quan u tạng đặc."
+  },
+  {
+   "q": "Chiến lược 5 thành phần xử trí viêm kết mạc xơ sẹo (MMP và SJS/TEN)?",
+   "a": "Gồm: (1) xử trí bệnh bề mặt nhãn cầu (viêm bờ mi, lông xiêu, khô mắt), (2) loại trừ/điều trị nhiễm trùng thứ phát, (3) loại bỏ độc tính thuốc nhỏ mắt chứa chất bảo quản benzalkonium chloride, (4) kiểm soát viêm tự miễn (bậc thang toàn thân MMP: nhẹ dùng dapsone/sulfapyridine/MTX; vừa dùng MMF/azathioprine; nặng/kháng trị dùng prednisolone 1 mg/kg/ngày + rituximab hoặc cyclophosphamide; TRÁNH nhóm sulfa ở SJS/TEN), (5) phòng chống xơ hóa."
+  },
+  {
+   "q": "Biến chứng mắt của SJS/TEN, GVHD và các bệnh toàn thân thường gặp?",
+   "a": "SJS/TEN gây tổn thương mắt cấp ở 70–80% ca và có thể tiến triển mạn tính nhiều năm sau (mất tế bào đài, sừng hóa, lông mi dị sản từ tuyến meibomius, suy tế bào gốc vùng rìa). GVHD tổn thương mắt ở 60–90% ca (khô mắt kiểu Sjögren hoặc xơ sẹo kiểu MMP). Sarcoidosis gây viêm màng bồ đào trước u hạt, hội chứng Heerfordt (sốt, viêm màng bồ đào, phì đại tuyến mang tai, liệt mặt); Behçet gây viêm màng bồ đào và thiếu máu võng mạc; SLE gây viêm mạch võng mạc đốm bông; viêm da cơ gây ban heliotrope."
+  },
+  {
+   "q": "Xử trí nhiễm virus vùng mắt và mí mắt (HSV, Herpes zoster, u mềm lây, hạt cơm)?",
+   "a": "Viêm giác mạc cành cây do HSV: TUYỆT ĐỐI KHÔNG dùng steroid tại chỗ đơn thuần vì làm lan thành loét bản đồ và thủng giác mạc; điều trị bằng gel ganciclovir hoặc mỡ/uống aciclovir. Herpes zoster mắt: mụn nước nhánh mũi-mi (dấu hiệu Hutchinson, ~35%) báo hiệu nguy cơ biến chứng mắt cao, cần aciclovir/valaciclovir/famciclovir uống trong 72 giờ đầu. U mềm lây bờ mi gây viêm kết mạc thể nang dai dẳng. Hạt cơm chấm nitơ lỏng bằng tăm bông."
+  },
+  {
+   "q": "Nhận diện và xử trí nhiễm khuẩn, lao, phong và ký sinh trùng vùng mắt?",
+   "a": "Lẹo ngoài (nhiễm tụ cầu nang lông mi) xử trí chườm ấm và nhổ lông mi; lẹo trong (áp xe tuyến meibomius) cần rạch dẫn lưu. Viêm cân mạc hoại tử quanh hốc mắt (đổi màu tím tiến triển hoại thư) cần kháng sinh tĩnh mạch phổ rộng và cắt lọc khẩn cấp. Phong gây madarosis, mất cảm giác giác mạc, viêm mống mắt gây mù. Rận mi mắt (Phthirus pubis) ở trẻ em có trứng rận và đốm xanh maculae caeruleae, điều trị bằng nhổ/cắt, petrolatum, fluorescein hoặc malathion."
+  },
+  {
+   "q": "Biến chứng mắt của corticosteroid và retinoid đường uống?",
+   "a": "Corticosteroid toàn thân (≥10–15 mg prednisolone/ngày >1 năm) gây đục thể thủy tinh dưới bao sau tới 30%. Corticosteroid tại chỗ quanh mắt làm tăng nhãn áp/glaucoma nhanh hơn đường toàn thân; nên dùng đợt ngắn hiệu lực thấp, theo dõi nhãn áp mỗi 3 tháng nếu dùng kéo dài và chuyển sang ức chế calcineurin. Retinoid uống gây khô mắt bốc hơi, không dung nạp kính áp tròng, giảm thị lực ban đêm (ức chế retinol dehydrogenase giảm rhodopsin; phi công không được bay; chống chỉ định phẫu thuật laser mắt trong 6 tháng sau isotretinoin) và hiếm gặp phù gai thị."
+  },
+  {
+   "q": "Theo dõi độc tính mắt của thuốc chống sốt rét, tetracycline, PUVA và dupilumab?",
+   "a": "Hydroxychloroquine/chloroquine gây bệnh hoàng điểm hình mắt bò không hồi phục (~7,5% HCQ kéo dài); hướng dẫn RCOphth 2020 khuyến cáo tầm soát hàng năm bằng SD-OCT và FAF sau 5 năm dùng HCQ (1 năm với CQ), hoặc sớm hơn nếu liều >5 mg/kg/ngày, dùng tamoxifen hay eGFR <60. Tetracycline gây tăng áp lực nội sọ lành tính (soi đáy mắt tìm phù gai thị khi đau đầu); minocycline nhuộm xám củng mạc. PUVA cần đeo kính lọc UVA 12 giờ. Dupilumab gây viêm kết mạc (8,6–22,1%) riêng ở bệnh nhân chàm thể tạng do chẹn IL-13."
+  },
+  {
+   "q": "Phân biệt các tổn thương lành tính thường gặp của mí mắt?",
+   "a": "U vàng mí mắt (~60% có tăng cholesterol máu, phân biệt u hạt vàng hoại sinh). U hạt vàng thiếu niên có nguy cơ glaucoma cần khám mắt. Nang Moll nhỏ trong mờ ở bờ mi trước (tuyến mồ hôi ly tiết), khác nang Zeis đục mờ chứa chất bã nhờn. Chắp là viêm u hạt mạn tuyến meibomius (~60% tự khỏi trong 6 tháng). Bớt Ota tăng nguy cơ u hắc tố mắt và glaucoma. U máu mao mạch mí trên có nguy cơ nhược thị (che đồng tử/loạn thị) cần điều trị chẹn beta; vết rượu vang mặt có 18% bị glaucoma."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và nguyên tắc điều trị các khối u ác tính mí mắt?",
+   "a": "BCC chiếm 90% (>70% ở mí dưới, khóe trong dễ xâm lấn hốc mắt/ống lệ), ưu tiên phẫu thuật vi họa Mohs để sạch bờ và bảo tồn mô, tránh áp lạnh; thuốc ức chế Hedgehog nếu không cắt được. SCC chiếm 5–10% (mí dưới), >2 cm hoặc xâm lấn quanh dây thần kinh tiên lượng xấu. U hắc tố ác tính mí mắt hay gặp thể không sắc tố (amelanotic). Ung thư biểu mô tuyến bã chiếm 3–5%, hay gặp ở mí trên nhất và nổi tiếng giả dạng chắp hoặc viêm bờ mi; cần sinh thiết nếu 'chắp' kéo dài >6 tháng hoặc tái phát."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một thiếu nữ 17 tuổi có nhiều đợt sưng phù mí mắt trên hai bên tái phát, không đau; qua nhiều đợt viêm ngắt quãng, vùng da mí trên trở nên mỏng, giãn với các nếp nhăn nhỏ và da thừa kèm mô dưới da dày lên. Tình trạng nào phù hợp nhất?",
+   "o": [
+    "Thừa da mi (dermatochalasis) liên quan lão hóa",
+    "Hội chứng sa da mi tái phát (blepharochalasis)",
+    "Sa mỡ ổ mắt qua vách ổ mắt suy yếu",
+    "Phù bạch huyết quanh hốc mắt do trứng cá đỏ"
+   ],
+   "a": 1,
+   "e": "Sa da mi tái phát (blepharochalasis) biểu hiện ở thập niên thứ hai với các đợt phù mí mắt trên hai bên không đau tái phát, dần dẫn đến da thừa mỏng, giãn có nếp nhăn nhỏ và mô dưới da dày lên. Thừa da mi gặp ở người lớn tuổi; sa mỡ ổ mắt hầu như ít dao động; phù bạch huyết do trứng cá đỏ dai dẳng và nặng hơn đầu giờ sáng.",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "bệnh biểu hiện ở thập niên thứ hai của cuộc đời với các đợt phù mí mắt không đau tái phát, dẫn đến sự phát triển của da thừa và mô dưới da dày lên"
+  },
+  {
+   "q": "Nữ 34 tuổi đến khám vì các đợt đỏ, ngứa dữ dội, phù và bong vảy vùng mí mắt trên hai bên tái đi tái lại. Bệnh nhân khẳng định không thoa mỹ phẩm trực tiếp lên mí mắt, nhưng thường xuyên sơn móng tay gel và sử dụng dung dịch rửa kính áp tròng. Bước tiếp theo phù hợp nhất là:",
+   "o": [
+    "Làm test lẩy da (prick test) với dị nguyên hô hấp và định lượng IgE huyết thanh",
+    "Điều trị thử prednisolone uống 4 tuần rồi đánh giá lại nếu tái phát",
+    "Làm xét nghiệm áp da (patch test) mở rộng gồm sản phẩm chăm sóc móng và chất bảo quản",
+    "Kê thuốc mỡ tacrolimus bôi kéo dài mà không cần khai thác thêm dị nguyên"
+   ],
+   "a": 2,
+   "e": "Viêm da tiếp xúc dị ứng quanh mắt rất hay gặp và có thể do truyền kháng nguyên từ bàn tay lên mí mắt (hóa chất chăm sóc móng) hoặc chất bảo quản trong dung dịch rửa kính áp tròng; bệnh nhân nghi ngờ viêm da tiếp xúc mí mắt cần làm xét nghiệm áp da (patch test) với bệnh sử khai thác kỹ lưỡng.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Rất nhiều loại dị nguyên khác nhau đã được báo cáo là gây viêm da tiếp xúc dị ứng ở mí mắt và bao gồm các chất bảo quản (được dùng trong mỹ phẩm, thuốc thoa tại chỗ (Hình 107-5) và dung dịch rửa kính áp tròng), hương liệu và nhiều hóa chất khác nhau trong các sản phẩm chăm sóc móng mỹ phẩm. Bệnh nhân nghi ngờ viêm da tiếp xúc ở mí mắt nên được làm xét nghiệm áp da (patch test). Khai thác bệnh sử cẩn thận là điều tối quan trọng để đảm bảo rằng các dị nguyên liên quan được đưa vào bộ thử nghiệm. Khả năng truyền kháng nguyên từ bàn tay lên mí mắt cần phải được xem xét."
+  },
+  {
+   "q": "Nam 62 tuổi bị viêm bờ mi mạn tính khu trú một bên mí trên kèm rụng lông mi và một khối giống chắp tái phát cùng vị trí sau rạch nạo, không đáp ứng với vệ sinh mí mắt và doxycycline uống 12 tuần. Xử trí phù hợp nhất là:",
+   "o": [
+    "Sinh thiết mí mắt để loại trừ ung thư biểu mô",
+    "Chuyển sang lau bờ mi bằng tinh dầu tràm trà kéo dài",
+    "Tiêm triamcinolone nội tổn thương vào khối tái phát",
+    "Phối hợp thêm thuốc nhỏ mắt fluorometholone 0,1% trong 6 tuần"
+   ],
+   "a": 0,
+   "e": "Khi viêm bờ mi rất bất đối xứng hoặc có chắp tái phát một ổ không đáp ứng với điều trị chuẩn, cần sinh thiết mí mắt để loại trừ ung thư biểu mô (đặc biệt ung thư biểu mô tuyến bã).",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Sinh thiết mí mắt để loại trừ ung thư biểu mô nên được xem xét trong trường hợp viêm bờ mi không đáp ứng với điều trị, đặc biệt nếu tổn thương rất bất đối xứng, hoặc trong bối cảnh các chắp tái phát một ổ không đáp ứng tốt với điều trị."
+  },
+  {
+   "q": "Nữ 46 tuổi được chẩn đoán rối loạn chức năng tuyến meibomius (MGD) và trứng cá đỏ ở mắt. Bệnh nhân đã tuân thủ chườm ấm, massage mí mắt hàng ngày, nước mắt nhân tạo và uống doxycycline 100 mg/ngày được 3 tuần nhưng than phiền mắt vẫn còn cộm rát, chưa cải thiện rõ. Hướng xử trí phù hợp nhất là:",
+   "o": [
+    "Ngừng doxycycline và đổi sang erythromycin đường uống do không đáp ứng sau 3 tuần",
+    "Chuyển sang phác đồ bờ mi trước gồm lau bờ mi bằng tinh dầu tràm trà và bôi acid fusidic",
+    "Thêm thuốc nhỏ mắt chứa aminoglycoside phối hợp dexamethasone kéo dài",
+    "Giải thích thuốc cần 4–6 tuần để phát huy tác dụng và tiếp tục đủ ít nhất 8 tuần"
+   ],
+   "a": 3,
+   "e": "Lau rửa mí mắt, massage mí mắt và kháng sinh toàn thân liều thấp (tetracycline) cần khoảng 4–6 tuần mới bắt đầu có tác dụng, và không được kết luận điều trị thất bại trước khi đủ ít nhất 8 tuần (tiếp tục phác đồ tối thiểu 2–3 tháng nếu hiệu quả).",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Lau rửa mí mắt, massage mí mắt và kháng sinh toàn thân liều thấp mất khoảng 4–6 tuần để bắt đầu có tác dụng. Không cho rằng điều trị thất bại cho đến khi đã trải qua ít nhất 8 tuần điều trị, và tiếp tục phác đồ này trong tối thiểu 2–3 tháng nếu thấy có hiệu quả."
+  },
+  {
+   "q": "Nam 29 tuổi mắc chàm thể tạng nặng từ nhỏ, nay có viêm bờ mi - kết mạc mạn tính hai bên, ngứa rát nhiều, sẹo túi cùng kết mạc dưới, thoái hóa rìa giả (pseudogerontoxon) và bắt đầu mờ mắt. Đặc điểm tổn thương thủy tinh thể nào điển hình nhất liên quan đến bệnh lý mắt của bệnh nhân này?",
+   "o": [
+    "Bán trật thể thủy tinh ra ngoài lên trên hai bên",
+    "Đục thể thủy tinh dưới bao trước dạng 'thảm da gấu bắc cực'",
+    "Đục nhân thể thủy tinh màu nâu sẫm kèm lồi giác mạc",
+    "Lắng đọng các đám đục vỏ trước do tăng nồng độ IgE"
+   ],
+   "a": 1,
+   "e": "Bệnh cảnh phù hợp viêm kết giác mạc do atopy (AKC) trên nền chàm thể tạng nặng. Đục thể thủy tinh gặp ở 8–12% bệnh nhân chàm thể tạng nặng, đặc trưng ở phần dưới bao trước tạo hình thái 'thảm da gấu bắc cực' (ngoài đục dưới bao sau do steroid). Bán trật gặp trong Marfan.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Đục thể thủy tinh xảy ra ở 8–12% bệnh nhân bị chàm thể tạng nặng, đặc biệt là người trẻ tuổi. Chúng ảnh hưởng đặc trưng lên phần trước của thể thủy tinh tạo ra hình thái 'thảm da gấu bắc cực'"
+  },
+  {
+   "q": "Nữ 32 tuổi bị đợt kịch phát nặng viêm kết giác mạc do atopy (AKC), chuẩn bị dùng đợt corticosteroid tại chỗ kết hợp đường uống ngắn ngày để kiểm soát viêm giác mạc đe dọa thị lực. Bệnh nhân có tiền sử 2 lần viêm giác mạc do virus herpes simplex (HSV) trước đây. Biện pháp dự phòng nào là phù hợp nhất?",
+   "o": [
+    "Chỉ cần nhỏ thêm thuốc mỡ aciclovir tại chỗ dự phòng khi dùng steroid",
+    "Chống chỉ định tuyệt đối mọi loại corticosteroid dù có thuốc kháng virus",
+    "Dự phòng bằng aciclovir đường uống 400 mg × 2 lần/ngày (hoặc valaciclovir 500 mg/ngày)",
+    "Theo dõi sát bề mặt giác mạc và chỉ khởi động aciclovir uống nếu xuất hiện loét cành cây"
+   ],
+   "a": 2,
+   "e": "Bệnh nhân AKC dễ bị viêm giác mạc do HSV hai bên khi dùng steroid. Nếu có tiền sử HSV mắt, cần dự phòng bằng aciclovir uống 400 mg × 2 lần/ngày hoặc valaciclovir 500 mg/ngày; dự phòng tại chỗ không cần thiết và có thể làm phức tạp dấu hiệu lâm sàng.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Những bệnh nhân từng có các đợt herpes simplex ở mắt trước đây nên được điều trị dự phòng bằng aciclovir đường uống 400 mg 2 lần mỗi ngày (BD) (hoặc valaciclovir 500 mg 1 lần mỗi ngày [OD]); dự phòng tại chỗ là không cần thiết"
+  },
+  {
+   "q": "Theo Tiêu chuẩn Đồng thuận Châu Âu về pemphigoid màng nhầy (MMP) chủ yếu ở mắt, khi bệnh nhân có bệnh cảnh lâm sàng điển hình (mất nếp bán nguyệt, cạn túi cùng, dính mi cầu tiến triển) nhưng cả miễn dịch huỳnh quang trực tiếp (DIF) kết mạc lẫn xét nghiệm huyết thanh học đều âm tính, nhận định nào sau đây đúng?",
+   "o": [
+    "Vẫn có thể chẩn đoán MMP ở mắt sau khi đã loại trừ các nguyên nhân gây sẹo kết mạc khác",
+    "Không đủ tiêu chuẩn chẩn đoán MMP vì Tuyên bố Đồng thuận năm 2002 bắt buộc DIF dương tính",
+    "Chỉ xếp loại nghi ngờ và chưa được phép chẩn đoán MMP cho đến khi sinh thiết lại có DIF dương tính",
+    "Bắt buộc chẩn đoán là viêm kết mạc xơ sẹo do cơ địa atopy hoặc trứng cá đỏ ở mắt"
+   ],
+   "a": 0,
+   "e": "Có tới 27,4–47,3% bệnh nhân MMP chỉ ở mắt có DIF âm tính. Theo Tiêu chuẩn Đồng thuận Châu Âu, khi cả DIF và huyết thanh học đều âm tính nhưng các nguyên nhân sẹo kết mạc khác đã bị loại trừ, phân nhóm bệnh nhân này vẫn được chẩn đoán mắc MMP ở mắt.",
+   "kp": 6,
+   "lvl": "hieu",
+   "ev": "Khi cả DIF và huyết thanh học đều âm tính, và các bệnh khác có thể gây viêm kết mạc tạo sẹo đã bị loại trừ, phân nhóm bệnh nhân âm tính về bệnh học miễn dịch này có thể được chẩn đoán là mắc MMP ở mắt."
+  },
+  {
+   "q": "Nam 40 tuổi có tiền sử hội chứng Stevens–Johnson (SJS) cách đây 4 năm, hiện xuất hiện đợt viêm kết mạc tái phát kèm tiến triển sẹo túi cùng và dính mi cầu không kiểm soát được bằng thuốc nhỏ tại chỗ, cần điều trị ức chế miễn dịch toàn thân tương tự phác đồ MMP. Nhóm thuốc nào sau đây cần tránh ở bệnh nhân này?",
+   "o": [
+    "Azathioprine hoặc methotrexate đường uống",
+    "Mycophenolate mofetil đường uống",
+    "Kháng thể đơn dòng kháng CD20 (rituximab)",
+    "Các thuốc nhóm sulfa (dapsone, sulfapyridine, sulfasalazine)"
+   ],
+   "a": 3,
+   "e": "Chiến lược ức chế miễn dịch trong viêm kết mạc xơ sẹo muộn do SJS/TEN tương tự như trong MMP, ngoại trừ phải tránh các thuốc nhóm sulfa (vốn hay dùng ở bước đầu trong MMP) vì chúng có thể thúc đẩy SJS/TEN.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Chiến lược điều trị ức chế miễn dịch cho SJS/TEN ở mắt tương tự như chiến lược điều trị viêm kết mạc xơ sẹo trong MMP, ngoại trừ việc tránh các thuốc nhóm sulfa vốn có thể thúc đẩy SJS/TEN."
+  },
+  {
+   "q": "Trong bệnh cảnh sarcoidosis có tổn thương mắt và da, hội chứng Heerfordt (sốt viêm màng bồ đào - mang tai) bao gồm bộ tứ triệu chứng nào sau đây?",
+   "o": [
+    "Viêm màng bồ đào, hạch rốn phổi hai bên, hồng ban nút và đau khớp",
+    "Viêm màng bồ đào, phì đại tuyến mang tai, sốt và liệt dây thần kinh mặt",
+    "Sưng phì đại tuyến lệ hai bên, phì đại tuyến nước bọt, sốt và khô mắt nặng",
+    "Viêm màng bồ đào trước có mủ tiền phòng, loét miệng, loét sinh dục và hồng ban nút"
+   ],
+   "a": 1,
+   "e": "Hội chứng Heerfordt trong sarcoidosis gồm viêm màng bồ đào, phì đại tuyến mang tai, sốt và liệt dây thần kinh mặt. Hội chứng Löfgren gồm viêm mống mắt cấp, hạch rốn phổi hai bên, hồng ban nút và đau khớp; Mikulicz là sưng phì đại hai bên tuyến lệ và tuyến nước bọt; Behçet gồm viêm màng bồ đào mủ tiền phòng và loét miệng - sinh dục.",
+   "kp": 8,
+   "lvl": "nho",
+   "ev": "Hội chứng Heerfordt (sốt viêm màng bồ đào - mang tai): gồm viêm màng bồ đào và phì đại tuyến mang tai, sốt và liệt dây thần kinh mặt."
+  },
+  {
+   "q": "Nam 25 tuổi đến khám vì mắt phải đỏ, đau nhức, chảy nước mắt và sợ ánh sáng; bác sĩ nhãn khoa phát hiện ổ loét biểu mô giác mạc hình cành cây bắt màu fluorescein điển hình của virus herpes simplex (HSV). Vì sao tuyệt đối không được điều trị đơn thuần bằng thuốc nhỏ corticosteroid tại chỗ ở bệnh nhân này?",
+   "o": [
+    "Thuốc gây lắng đọng calci dưới biểu mô tạo bệnh giác mạc dải băng cấp tính",
+    "Thuốc làm che lấp sung huyết rìa nhưng không làm nặng thêm tổn thương biểu mô",
+    "Thuốc làm ổ loét cành cây lan nhanh thành viêm giác mạc dạng bản đồ phá hủy",
+    "Thuốc kích thích tăng sinh mạch máu võng mạc ngoại vi và xuất huyết tiền phòng"
+   ],
+   "a": 2,
+   "e": "Viêm giác mạc cành cây bản thân là một bệnh lành tính, nhưng nếu được điều trị bằng corticosteroid tại chỗ thì bệnh sẽ lan nhanh chóng, dẫn đến viêm giác mạc dạng bản đồ vốn có thể gây bệnh giác mạc phá hủy.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Viêm giác mạc cành cây bản thân nó là một bệnh lành tính trừ khi được điều trị bằng corticosteroid tại chỗ khi đó bệnh sẽ lan nhanh chóng, dẫn đến viêm giác mạc dạng bản đồ, vốn có thể gây bệnh giác mạc phá hủy."
+  },
+  {
+   "q": "Một cụ ông 78 tuổi suy kiệt xuất hiện sưng nề, đau dữ dội kèm đổi màu tím lan nhanh ở vùng da mí mắt phải tiến triển hướng tới hoại tử hoại thư trong vòng 24 giờ, nghi ngờ viêm cân mạc hoại tử quanh hốc mắt. Biện pháp xử trí khẩn cấp nào là bắt buộc?",
+   "o": [
+    "Thiết lập ngay kháng sinh phổ rộng đường tĩnh mạch và chuyển phẫu thuật tạo hình nhãn khoa cắt lọc khẩn cấp mô hoại tử",
+    "Dùng kháng sinh tĩnh mạch đơn độc và trì hoãn phẫu thuật cắt lọc để bảo tồn mô mí mắt",
+    "Lấy dịch quệt bờ mi làm kháng sinh đồ, chờ kết quả vi sinh rồi mới khởi động kháng sinh phù hợp",
+    "Dùng corticosteroid tĩnh mạch liều cao kết hợp thuốc nhỏ mắt chloramphenicol để giảm phù nề"
+   ],
+   "a": 0,
+   "e": "Viêm cân mạc hoại tử quanh hốc mắt thường do đa vi sinh vật ở người cao tuổi/suy kiệt và có tỷ lệ tử vong cao; bắt buộc phải nhận biết sớm, dùng kháng sinh phổ rộng đường tĩnh mạch ngay lập tức và chuyển cắt lọc khẩn cấp mô hoại tử.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Nhận biết sớm, thiết lập ngay lập tức kháng sinh phổ rộng đường tĩnh mạch và chuyển tuyến đến bác sĩ phẫu thuật tạo hình nhãn khoa để cắt lọc khẩn cấp mô hoại tử là bắt buộc vì tình trạng này có tỷ lệ tử vong cao."
+  },
+  {
+   "q": "Một phi công thương mại 27 tuổi bị mụn trứng cá bọc nặng đề nghị được kê isotretinoin đường uống. Tư vấn nào sau đây phản ánh đúng nguy cơ ở mắt và quy định nghề nghiệp liên quan đến thuốc này?",
+   "o": [
+    "Thuốc gây viêm màng bồ đào trước u hạt nên phải theo dõi SD-OCT hàng tháng",
+    "Thuốc chỉ gây khô mắt nhẹ thoáng qua và không ảnh hưởng đến thị lực ban đêm",
+    "Thuốc gây đục thể thủy tinh dưới bao sau không hồi phục ở khoảng 30% người dùng",
+    "Phi công không được phép bay khi dùng isotretinoin do nguy cơ giảm thị lực ban đêm"
+   ],
+   "a": 3,
+   "e": "Isotretinoin có thể ức chế cạnh tranh men retinol dehydrogenase ở mắt gây thiếu hụt vitamin A tại chỗ và giảm tạo rhodopsin, dẫn đến suy giảm thị lực ban đêm và nhạy cảm ánh sáng chói; do đó phi công không được phép bay trong thời gian dùng thuốc (và tránh phẫu thuật laser mắt trong 6 tháng).",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "các phi công không được phép bay trong khi dùng isotretinoin do các tác động tiềm tàng lên thị lực ban đêm. Nguyên nhân chưa rõ nhưng có thể do sự ức chế cạnh tranh men retinol dehydrogenase ở mắt gây ra thiếu hụt vitamin A tại chỗ và giảm hình thành rhodopsin."
+  },
+  {
+   "q": "Nữ 50 tuổi mắc lupus ban đỏ dạng đĩa lan tỏa được chỉ định hydroxychloroquine uống kéo dài. Bệnh nhân có tiền sử bệnh thận mạn với eGFR 48 mL/phút/1,73 m² và đang dùng tamoxifen. Theo hướng dẫn cập nhật năm 2020 của Trường Nhãn khoa Hoàng gia (RCOphth), kế hoạch tầm soát bệnh võng mạc phù hợp nhất là:",
+   "o": [
+    "Chuyển tuyến khám mắt sớm hơn mốc 5 năm để theo dõi hàng năm bằng SD-OCT và FAF",
+    "Chỉ cần kiểm tra thị lực bảng Snellen tại phòng khám da liễu mỗi 2 năm",
+    "Trì hoãn chuyển tuyến khám mắt cho đến khi đủ 5 năm dùng hydroxychloroquine",
+    "Chỉ cần theo dõi bằng kiểm tra thị lực đơn giản mỗi năm sau khi dùng thuốc đủ 5 năm"
+   ],
+   "a": 0,
+   "e": "Hướng dẫn RCOphth 2020 khuyến cáo chuyển tuyến khám mắt để theo dõi hàng năm bằng SD-OCT và chụp tự phát huỳnh quang đáy mắt trường rộng (FAF) sau 5 năm dùng HCQ (1 năm với CQ), nhưng phải chuyển tuyến sớm hơn nếu có yếu tố nguy cơ bổ sung: liều >5 mg/kg/ngày, dùng đồng thời tamoxifen hoặc eGFR <60 mL/phút/1,73 m².",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "khuyến cáo chuyển tuyến đến chuyên khoa mắt để theo dõi hàng năm sau khi dùng hydroxychloroquine trong 5 năm hoặc chloroquine trong 1 năm. Việc theo dõi tốt nhất nên được thực hiện bằng cả chụp cắt lớp quang học kết hợp miền phổ (SD-OCT) và chụp ảnh tự phát huỳnh quang đáy mắt trường rộng (FAF). Việc chuyển tuyến bệnh nhân được kê đơn hydroxychloroquine nên diễn ra sớm hơn nếu có các yếu tố nguy cơ bổ sung, cụ thể là liều lớn hơn 5 mg/kg/ngày, dùng đồng thời tamoxifen hoặc có suy giảm chức năng thận (mức lọc cầu thận ước tính [eGFR] <60 mL/phút/1,73 m²)."
+  },
+  {
+   "q": "Đặc điểm nào giúp phân biệt nang Moll với nang Zeis ở mí mắt trên lâm sàng?",
+   "o": [
+    "Nang Moll đục mờ chứa chất tiết dầu bã nhờn; nang Zeis trong mờ chứa dịch tiết mồ hôi ly tiết",
+    "Nang Moll là u hạt viêm mạn tuyến meibomius ở sụn mi; nang Zeis là nang nhỏ ở khóe ngoài",
+    "Nang Moll nhỏ, trong mờ ở bờ mi trước gần điểm lệ; nang Zeis đục hơn chứa chất tiết dầu",
+    "Nang Moll chứa đầy chất sừng dạng miệng núi lửa; nang Zeis là mảng vàng phẳng kèm vòng lão suy"
+   ],
+   "a": 2,
+   "e": "Nang Moll (tuyến mồ hôi ly tiết) thường biểu hiện là tổn thương nhỏ trong mờ trên bờ mi trước gần điểm lệ; còn nang Zeis (tuyến bã nhờn) chứa chất tiết dầu nên đục hơn nang Moll. Mô tả miệng núi lửa chứa sừng là u gai giác hóa; mảng vàng kèm vòng lão suy là u vàng mí mắt.",
+   "kp": 13,
+   "lvl": "hieu",
+   "ev": "Nang Moll thường biểu hiện dưới dạng một tổn thương nhỏ trong mờ ở bờ mi trước gần điểm lệ (Hình 107-27). Tuyến Zeis là các tuyến bã nhờn và các nang ứ đọng của chúng chứa chất tiết dầu và đục hơn nang Moll"
+  },
+  {
+   "q": "Khối u ác tính nào của mí mắt đứng hàng thứ ba về tần suất (chiếm 3–5%), khác biệt với BCC và SCC ở chỗ thường gặp nhất tại mí trên, và nổi tiếng dễ bị chẩn đoán nhầm với chắp hoặc viêm bờ mi mạn tính?",
+   "o": [
+    "U hắc tố ác tính thể không sắc tố",
+    "Ung thư biểu mô tuyến bã",
+    "Ung thư biểu mô tế bào Merkel",
+    "Ung thư biểu mô phần phụ vi nang"
+   ],
+   "a": 1,
+   "e": "Ung thư biểu mô tuyến bã chiếm 3–5% u ác tính mí mắt (thứ ba sau BCC và SCC), thường phát sinh từ tuyến meibomius nên hay gặp nhất ở mí trên và nổi tiếng dễ giả dạng chắp hoặc viêm bờ mi.",
+   "kp": 14,
+   "lvl": "nho",
+   "ev": "Loại ung thư hiếm gặp nhưng hung hãn này chiếm khoảng 3–5% các khối u ác tính của mí mắt, khiến nó trở thành loại ung thư quanh hốc mắt phổ biến thứ ba sau BCC và SCC. Nó dường như phổ biến hơn ở các quần thể vùng Viễn Đông. Bệnh thường phát sinh từ các tuyến meibomius mặc dù đôi khi từ các tuyến Zeis. Trái ngược với BCC và SCC, mí trên là vị trí phổ biến nhất cho các tổn thương quanh hốc mắt (Hình 107-36). Các tổn thương dạng nốt có thể không thể phân biệt được trên lâm sàng với các ung thư tế bào sừng, nhưng ung thư biểu mô tuyến bã nổi tiếng về việc giả dạng các tình trạng lành tính, chẳng hạn như chắp hoặc viêm bờ mi"
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c107_07",
+   "img": "c107_07",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng ghi nhận các vảy hình 'viền cổ áo' (collarettes) dạng tơ huyết nâng lên tách khỏi da khi lông mi mọc dài ra, kèm loét bờ mi khu trú theo phân đoạn và biến chứng loét giác mạc rìa bắt màu huỳnh quang. Bệnh lý nào phù hợp nhất?",
+   "o": [
+    "Viêm bờ mi do tụ cầu",
+    "Viêm bờ mi do rối loạn chức năng tuyến meibomius đơn thuần",
+    "Viêm kết giác mạc mùa xuân thể rìa",
+    "Viêm bờ mi - kết mạc do virus herpes simplex"
+   ],
+   "a": 0,
+   "e": "Các vảy hình 'viền cổ áo' dạng tơ huyết nâng lên dọc thân lông mi, rụng/bạc lông mi, viêm bờ mi loét khu trú theo phân đoạn (có thể xảy ra phần lớn ở một bên) và viêm giác mạc rìa kèm loét là các dấu hiệu kinh điển của viêm bờ mi do tụ cầu.",
+   "cap": "Hình 107-7: Viêm bờ mi do tụ cầu. (a) Các vảy hình 'viền cổ áo' (collarettes) dạng tơ huyết nâng lên tách khỏi da khi lông mi mọc dài ra. (b) Các vảy tơ huyết ở bờ mi trước kèm theo rụng lông mi (madarosis) và bạc lông mi (poliosis) đi kèm với viêm bờ mi mạn tính. (c) Viêm kết mạc thể nang với các mũi tên chỉ các nang màu trắng/vàng. (d) Viêm bờ mi loét khu trú. Bệnh khu trú theo phân đoạn như thế này khá phổ biến trong viêm bờ mi do tụ cầu, vốn cũng có thể phần lớn xảy ra ở một bên. (e) Viêm giác mạc rìa kèm theo loét, một biến chứng giác mạc phổ biến của viêm bờ mi do tụ cầu (huỳnh quang xuất hiện ở vùng có vết loét. Courtesy of Mr J. Dart, Moorfields Eye Hospital, London, UK).",
+   "ev": "Hình 107-7: Viêm bờ mi do tụ cầu. (a) Các vảy hình 'viền cổ áo' (collarettes) dạng tơ huyết nâng lên tách khỏi da khi lông mi mọc dài ra. (b) Các vảy tơ huyết ở bờ mi trước kèm theo rụng lông mi (madarosis) và bạc lông mi (poliosis) đi kèm với viêm bờ mi mạn tính. (c) Viêm kết mạc thể nang với các mũi tên chỉ các nang màu trắng/vàng. (d) Viêm bờ mi loét khu trú. Bệnh khu trú theo phân đoạn như thế này khá phổ biến trong viêm bờ mi do tụ cầu, vốn cũng có thể phần lớn xảy ra ở một bên. (e) Viêm giác mạc rìa kèm theo loét, một biến chứng giác mạc phổ biến của viêm bờ mi do tụ cầu"
+  },
+  {
+   "id": "c107_08",
+   "img": "c107_08",
+   "kind": "lamsang",
+   "q": "Ở bệnh nhân trứng cá đỏ ở mắt có viêm tuyến meibomius, sự di chuyển ra sau của các lỗ tuyến, mất cấu trúc bình thường của bờ mi sau và sẹo ở rãnh bờ sụn mi trên như trong hình (a) có thể trực tiếp gây ra hậu quả nào?",
+   "o": [
+    "Sẹo dính mi cầu tiến triển và mất tế bào đài tuyến lệ",
+    "Quặm mi và lông xiêu cọ xát bề mặt nhãn cầu",
+    "Lật mi ngoài và hở mi do co kéo phiến trước",
+    "Sa da mi tái phát và nhão lỏng mi hai bên"
+   ],
+   "a": 1,
+   "e": "Mức độ sẹo hóa ở rãnh bờ sụn mi trên kèm mất cấu trúc bờ mi sau trong trứng cá đỏ ở mắt có thể kéo bờ mi cuộn vào trong gây quặm mi và lông xiêu cọ xát giác mạc.",
+   "cap": "Hình 107-8: Trứng cá đỏ ở mắt. (a) Vảy ở bờ mi trước, viêm tuyến meibomius kèm theo sự di chuyển ra sau của các lỗ tuyến liên quan đến sự mất cấu trúc bình thường của bờ mi sau và sẹo ở rãnh bờ sụn mi trên. Quặm mi và lông xiêu có thể là hậu quả của mức độ sẹo này. (b) Rối loạn chức năng tuyến meibomius với các tuyến bị tắc nghẽn và các chắp nhỏ. (c) Ghép giác mạc sau thủng vết loét vùng rìa; cũng cho thấy tình trạng viêm tuyến meibomius. (d) Chắp (nang tuyến meibomius). (c) Courtesy of Mr J. Dart, Moorfields Eye Hospital, London, UK.",
+   "ev": "viêm tuyến meibomius kèm theo sự di chuyển ra sau của các lỗ tuyến liên quan đến sự mất cấu trúc bình thường của bờ mi sau và sẹo ở rãnh bờ sụn mi trên. Quặm mi và lông xiêu có thể là hậu quả của mức độ sẹo này."
+  },
+  {
+   "id": "c107_12",
+   "img": "c107_12",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng ghi nhận các nhú dạng đá lát ở sụn mi trên 'khổng lồ' kèm tiết dịch nhầy ở hình (a) và các nhú rìa nhạt màu điển hình (chấm Trantas) ở hình (b). Tổn thương ở hình (b) đặc trưng cho phân thể nào?",
+   "o": [
+    "Viêm kết mạc dị ứng theo mùa (SAC)",
+    "Viêm kết mạc dị ứng quanh năm (PAC)",
+    "Viêm kết giác mạc mùa xuân (VKC) thể rìa",
+    "Viêm bờ mi - kết mạc do atopy (ABC)"
+   ],
+   "a": 2,
+   "e": "Trong viêm kết giác mạc mùa xuân (VKC), hình (a) minh họa VKC thể mi với các nhú dạng đá lát ở sụn mi trên 'khổng lồ' kèm tiết dịch nhầy, còn hình (b) là các nhú rìa nhạt màu điển hình (chấm Trantas) đặc trưng cho VKC thể rìa.",
+   "cap": "Hình 107-12: Viêm kết giác mạc mùa xuân (VKC). (a) Các nhú dạng đá lát ở sụn mi trên 'khổng lồ' kèm tiết dịch nhầy trong VKC thể mi. (b) Các nhú rìa nhạt màu điển hình (chấm Trantas) trong VKC thể rìa. (c) Biến thể xơ hóa của VKC.",
+   "ev": "(a) Các nhú dạng đá lát ở sụn mi trên 'khổng lồ' kèm tiết dịch nhầy trong VKC thể mi. (b) Các nhú rìa nhạt màu điển hình (chấm Trantas) trong VKC thể rìa."
+  },
+  {
+   "id": "c107_19",
+   "img": "c107_19",
+   "kind": "sodo",
+   "q": "Theo lưu đồ xử trí viêm kết mạc xơ sẹo, khi kết mạc vẫn còn viêm và đỏ, những bước nào phải được thực hiện và loại trừ trước khi kết luận viêm do cơ chế tự miễn dẫn dắt để thăm dò và điều trị MMP ở mắt?",
+   "o": [
+    "Khởi động ngay rituximab toàn thân trước khi đánh giá bề mặt nhãn cầu",
+    "Loại trừ nhiễm trùng, loại bỏ độc tính chất bảo quản và xử trí bệnh bề mặt",
+    "Sinh thiết da mí mắt bình thường sau 48 giờ ngừng thuốc mỡ kháng sinh",
+    "Chuyển sang theo dõi tiến triển xơ hóa đơn thuần không cần can thiệp thêm"
+   ],
+   "a": 1,
+   "e": "Theo lưu đồ Hình 107-17, ở kết mạc đang viêm đỏ, bác sĩ phải cạo giác mạc loại trừ/điều trị nhiễm trùng, loại bỏ chất bảo quản gây độc tính (như benzalkonium chloride) và điều trị các bệnh lý bề mặt nhãn cầu (viêm bờ mi, khô mắt, lông xiêu); nếu viêm vẫn tồn tại sau các bước này mới quy kết do hoạt tính tự miễn và thăm dò MMP ở mắt.",
+   "cap": "Hình 107-17: Lưu đồ xử trí viêm kết mạc xơ sẹo. (IVIg, immunoglobulin truyền tĩnh mạch; MMP, pemphigoid màng nhầy; TNF, yếu tố hoại tử u).",
+   "ev": "Bất kỳ tình trạng viêm nào trên kết mạc nhãn cầu phía trên vẫn tồn tại một khi bệnh lý bề mặt nhãn cầu đã được điều trị và bất kỳ nhiễm trùng cùng độc tính điều trị nào đã bị loại trừ đều có khả năng là do hoạt tính tự miễn tiềm ẩn."
+  },
+  {
+   "id": "c107_21",
+   "img": "c107_21",
+   "kind": "lamsang",
+   "q": "Trong hình (c) minh họa biến chứng mắt muộn của hội chứng Stevens–Johnson (sẹo kết mạc sụn mi dưới kèm dị sản vảy và sừng hóa), dụng cụ được đặt tại chỗ (mũi tên) có vai trò điều trị nào?",
+   "o": [
+    "Dẫn lưu dịch mủ nhầy trong giai đoạn viêm kết mạc cấp tính",
+    "Tách dính mi cầu để phục hồi độ sâu túi cùng kết mạc dưới",
+    "Bảo tồn nước mắt nhằm cải thiện tình trạng khô mắt nặng",
+    "Cố định màng ối ghép trên bề mặt nhãn cầu bị trợt loét"
+   ],
+   "a": 2,
+   "e": "Trong SJS mạn tính, sẹo hóa ống tuyến lệ và mất tế bào đài gây mắt khô rất nặng; nút điểm lệ (mũi tên ở hình c) được đặt để bít thoát lưu nước mắt nhằm bảo tồn màng phim nước mắt trên bề mặt nhãn cầu.",
+   "cap": "Hình 107-19: Bệnh lý ở mắt trong hội chứng Stevens–Johnson (SJS). (a) Viêm kết mạc cấp tính kèm tiết chất nhầy xảy ra đồng thời với các tổn thương da giống hồng ban đa dạng. (b) Viêm kết mạc cấp tính ở bệnh nhân mắc SJS nhẹ. Kết mạc sung huyết với phản ứng thể nhú và tiết dịch nhầy mủ. (c) Sẹo kết mạc sụn mi dưới kèm dị sản vảy và sừng hóa liền kề với ranh giới niêm mạc - da của mí dưới. Một nút điểm lệ (mũi tên) được đặt tại chỗ để bảo tồn nước mắt trong mắt khô. (d) Các biến chứng mắt muộn của SJS cho thấy quặm mi, mắt khô kèm suy bề mặt nhãn cầu (trong trường hợp này là biểu mô đục sừng hóa). (b) Courtesy of Mr J. Dart, Moorfields Eye Hospital, London, UK.",
+   "ev": "Một nút điểm lệ (mũi tên) được đặt tại chỗ để bảo tồn nước mắt trong mắt khô."
+  }
+ ]
+}

@@ -1,0 +1,398 @@
+{
+ "ch": 110,
+ "section": 10,
+ "title_vi": "Các bệnh da cơ quan sinh dục nữ",
+ "title_en": "Dermatoses of the Female Genitalia",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-30",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân biệt được giải phẫu bình thường, các biến thể lành tính (hạt Fordyce, tăng nhú tiền đình, u sừng mạch) và các bệnh lý âm hộ thực sự để tránh can thiệp quá mức",
+  "Chẩn đoán phân biệt và điều trị chuẩn xác các bệnh da viêm mạn tính ở âm hộ (xơ teo lichen, lichen phẳng thể trợt và hội chứng VVG, lichen đơn mạn tính, vảy nến, viêm âm hộ Zoon)",
+  "Xử trí được các rối loạn loét, bệnh da bọng nước tự miễn, phù âm hộ do Crohn và các rối loạn sắc tố âm hộ (bạch biến, tăng sắc tố âm hộ so với u hắc tố)",
+  "Nhận biết và quản lý các bệnh nhiễm trùng vùng hậu môn – sinh dục không qua và qua đường tình dục (Candida, tinea incognito, HSV, HPV, malakoplakia)",
+  "Phân biệt được hai con đường tiền ác tính (HSIL liên quan HPV vs dVIN trên nền xơ teo lichen), các khối u ác tính âm hộ (SCC, EMPD, u hắc tố) và tiếp cận chứng đau âm hộ theo ISSVD 2015"
+ ],
+ "read": [
+  {
+   "t": "Giải phẫu bình thường, hệ vi sinh vật và các biến thể bình thường của cơ quan sinh dục nữ"
+  },
+  {
+   "t": "Bất thường bẩm sinh (DSD) và các bệnh da di truyền (EB, Hailey–Hailey, Darier)"
+  },
+  {
+   "t": "Các bệnh da viêm ở âm hộ: xơ teo lichen, lichen phẳng, viêm âm hộ Zoon, chàm và vảy nến"
+  },
+  {
+   "t": "Các rối loạn loét (aphthous, Lipschutz, Behçet) và bệnh da bọng nước tự miễn"
+  },
+  {
+   "t": "Rối loạn sắc tố (bạch biến, tăng sắc tố âm hộ, gai đen, Dowling–Degos) và phù âm hộ (Crohn)"
+  },
+  {
+   "t": "Nhiễm trùng vùng hậu môn – sinh dục: vi khuẩn, nấm (Candida, nấm bẹn) và virus (MCV, HSV, HPV)"
+  },
+  {
+   "t": "Khối u lành tính, tổn thương tiền ác tính (HSIL, dVIN) và khối u ác tính âm hộ (SCC, EMPD, u hắc tố)"
+  },
+  {
+   "t": "Chứng đau âm hộ (vulvodynia), tổn thương do chấn thương và các bệnh da khác (GVHD, NME)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phân biệt giải phẫu bình thường và các biến thể lành tính ở âm hộ?",
+   "a": "Đường Hart là ranh giới giữa biểu mô sừng hóa môi bé và niêm mạc không sừng hóa tiền đình (không lông, không tuyến bã). Hạt Fordyce là tuyến bã mở trực tiếp ở mặt trong môi lớn/môi bé (có thể biến mất trong xơ teo lichen). Tăng nhú tiền đình là nhú sợi đối xứng chân đế đơn độc, KHÔNG liên quan HPV (dễ nhầm koilocytes do tế bào chứa glycogen). Dính môi bé trẻ nhỏ thường tự tách trước 6 tuổi, chỉ can thiệp nếu ứ nước tiểu/nhiễm trùng tiểu."
+  },
+  {
+   "q": "Đặc điểm chẩn đoán và xử trí bệnh da di truyền ảnh hưởng âm hộ (Hailey–Hailey, Darier, EB)?",
+   "a": "Bệnh Hailey–Hailey (tiêu gai toàn lớp biểu bì 'bức tường gạch đổ nát', DIF âm tính) gây mảng đỏ trợt đau rát ở nếp gấp/âm hộ, nặng lên khi nóng/ma sát/thai kỳ; xử trí bước một: giảm ma sát, làm mềm da, steroid thoa hoạt lực trung bình. Bệnh Darier dễ kích ứng với thuốc thoa tại chỗ ở vùng sinh dục và hay bội nhiễm. EB tiếp hợp/loạn dưỡng lặn đảo ngược gây trợt loét, chít hẹp âm đạo và nguy cơ SCC."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, mô bệnh học và tiến triển bệnh xơ teo lichen (LS)?",
+   "a": "LS có hai đỉnh tuổi (bé gái trước dậy thì và phụ nữ sau mãn kinh), gấp 6–10 lần nam giới; liên quan bệnh tự miễn (21%, hay gặp nhất bệnh tuyến giáp) và kháng thể kháng ECM1 (~75%). Biểu hiện mảng trắng teo hình số 8 quanh âm hộ–hậu môn, bầm máu, nứt kẽ, mất môi bé, vùi âm vật; KHÔNG tổn thương niêm mạc âm đạo (trừ sa tạng sừng hóa). Mô học: teo biểu bì, phẳng mào biểu bì, hyalin hóa trung bì trên dải lympho T CD4+. Nguy cơ SCC < 4% (không liên quan HPV)."
+  },
+  {
+   "q": "Phác đồ điều trị chuẩn bước một và lưu ý quản lý xơ teo lichen (LS)?",
+   "a": "Bước một: thuốc mỡ clobetasol propionate 0,05% (siêu mạnh): mỗi tối 4 tuần → cách đêm 4 tuần → 2 lần/tuần 4 tuần (1 tuýp 30 g cho 12 tuần), sau đó duy trì ngắt quãng (30–60 g/năm) giúp giảm sẹo và giảm nguy cơ ác tính hóa. Testosterone thoa KHÔNG có vai trò. Tacrolimus/pimecrolimus chỉ dùng ngắn hạn khi kháng steroid mạnh vì lo ngại nguy cơ ác tính hóa. Phẫu thuật chỉ dành cho biến chứng sẹo chức năng, tiền ác tính hoặc ác tính."
+  },
+  {
+   "q": "Phân biệt các thể lichen phẳng (LP) âm hộ và xử trí hội chứng VVG?",
+   "a": "LP thể trợt là thể sinh dục phổ biến nhất (LP kinh điển/phì đại không tổn thương âm đạo). Hội chứng âm hộ – âm đạo – lợi (VVG, alen DQB*0201) ảnh hưởng mặt trong môi bé, tiền đình, âm đạo (trợt đỏ mượt dễ chảy máu, nhanh hẹp âm đạo → bắt buộc khám âm đạo), nướu răng (hồng ban nướu) và có thể lan kết mạc, ống lệ, thực quản. Bước một: thuốc mỡ steroid siêu mạnh âm hộ + bọt steroid đặt âm đạo; sau tách dính phải thoa steroid siêu mạnh sớm."
+  },
+  {
+   "q": "Phân biệt viêm âm hộ Zoon, viêm da tiếp xúc, mày đay tiếp xúc và lichen đơn mạn tính?",
+   "a": "Viêm âm hộ Zoon có biểu bì teo, tế bào sừng hình thoi, nhiều tương bào và hemosiderin (nhiều ca ở tiền đình thực chất là LP hoặc ban xuất huyết âm hộ mạn tính; tacrolimus không hiệu quả). Viêm da kích ứng: đau rát > ngứa ở vùng lồi. Viêm da tiếp xúc dị ứng (týp IV) cần patch test. Mày đay tiếp xúc tức thì týp I sau giao hợp do latex hoặc tinh dịch (bao cao su triệt tiêu triệu chứng nếu dị ứng tinh dịch). Lichen đơn mạn tính: mảng dày gồ ghề, rụng lông ở mặt ngoài môi lớn."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và nguyên tắc điều trị vảy nến âm hộ so với viêm khớp phản ứng?",
+   "a": "Vảy nến nếp gấp âm hộ tạo mảng hồng ban ranh giới rõ ở môi lớn, lan gò mu/nếp bẹn/rãnh gian mông, mất vảy trắng bạc ở nếp kẽ (còn thấy trên gò mu), mô học có thể xốp bào rõ. Bước một: làm mềm da + steroid thoa hoạt lực vừa giảm liều dần (thận trọng đồng vận vitamin D vì dễ kích ứng; ixekizumab hiệu quả). Viêm khớp phản ứng (viêm đa khớp + viêm niệu đạo + viêm kết mạc không do lậu, HLA-B27/B51) gây viêm âm hộ–âm đạo hình nhẫn có vảy tiết, trợt loét."
+  },
+  {
+   "q": "Phân biệt loét Lipschutz, loét aphthous, Behçet và bệnh da bọng nước tự miễn ở âm hộ?",
+   "a": "Loét Lipschutz (ulcus vulvae acutum): thiếu nữ/người trẻ sau nhiễm trùng (hay gặp nhất EBV), khởi phát cấp đau dữ dội, bọng nước xuất huyết → loét đáy hoại tử dày đối xứng mặt trong môi lớn ('vết loét hôn nhau'), tự lành sau vài tuần và hiếm sẹo. Aphthous: vết loét nhỏ 2–10 mm nông đáy vàng viền đỏ ở môi bé. Behçet: loét sâu tái phát lành để lại sẹo. Trong bệnh bọng nước tự miễn, 50% BP/MMP và 80% trẻ em mắc IgA dải có tổn thương âm hộ; MMP gây xơ sẹo âm đạo."
+  },
+  {
+   "q": "Phân biệt bạch biến, tăng sắc tố âm hộ (vulval melanosis) và bệnh gai đen vùng sinh dục?",
+   "a": "Bạch biến: mất sắc tố hoàn toàn ranh giới rõ, kết cấu da và cấu trúc giải phẫu bình thường (khác LS), KHÔNG dùng PUVA trên da sinh dục. Tăng sắc tố âm hộ: tổn thương đa ổ bất đối xứng ở môi bé/tiền đình phụ nữ trẻ, mô học tăng sắc tố lớp đáy nhưng KHÔNG tăng số lượng tế bào hắc tố; lâm sàng rất giống u hắc tố tại chỗ nên luôn khuyến cáo sinh thiết. Bệnh gai đen: mảng sẫm mượt như nhung kèm u mềm treo, liên quan kháng insulin hoặc ung thư biểu mô tuyến."
+  },
+  {
+   "q": "Đặc điểm nhận diện và chiến lược thăm dò – điều trị bệnh Crohn âm hộ?",
+   "a": "Crohn hậu môn–sinh dục gặp ở ~30% Crohn ruột nhưng có thể biểu hiện trước tổn thương ruột nhiều năm (đôi khi chỉ phù môi lớn một bên đơn thuần). Đặc trưng kinh điển: loét, áp-xe, đường rò và vết nứt thẳng sâu dọc nếp gấp ('dấu hiệu vết dao cắt'). Mô học: u hạt không bã đậu hóa (~80% ca, không thấy vẫn chưa loại trừ). Trước khi dùng thuốc kháng TNF ở thể loét, THIẾT YẾU phải chụp MRI để loại trừ đường rò, và phối hợp bác sĩ tiêu hóa."
+  },
+  {
+   "q": "Điểm cần lưu ý trong chẩn đoán và xử trí nhiễm khuẩn và nhiễm nấm vùng âm hộ?",
+   "a": "Liên cầu nhóm B hội sinh ở thai phụ bắt buộc điều trị để ngừa nhiễm trùng sơ sinh. Viêm cân mạc hoại tử (hiệp đồng Streptococcus vi hiếu khí + S. aureus) cần phân biệt viêm da mủ hoại thư và cắt lọc khẩn cấp. Malakoplakia do rối loạn chức năng đại thực bào có thể Michaelis–Gutmann. Candida (~90% C. albicans): tiết dịch trắng như váng sữa + mụn mủ vệ tinh; tái phát >= 4 đợt/năm phải tầm soát đái tháo đường. Nấm bẹn bôi nhầm steroid gây nấm da thể ẩn (tinea incognito)."
+  },
+  {
+   "q": "Đặc điểm chẩn đoán và điều trị nhiễm MCV, HSV và HPV ở âm hộ?",
+   "a": "U mềm lây (MCV II ở người lớn/HIV) là sẩn ngọc trai lõm rốn trung tâm, tự khỏi, mô học có thể u mềm. HSV (50–80% tuýp II): mụn nước/loét đau, nhiễm tiên phát có thể gây bí tiểu (S2–S4) và viêm màng não vô khuẩn (tới 36%); xác định bằng PCR/nuôi cấy mụn nước mới; >= 6 đợt/năm cần liệu pháp ức chế. HPV (6, 11, 16, 18): sùi mào gà (koilocytes – tránh nhầm tế bào glycogen tiền đình); khi mang thai CHỈ dùng áp lạnh hoặc đốt điện/hyfrecation; gặp ở trẻ em phải nghi ngờ lạm dụng tình dục."
+  },
+  {
+   "q": "Phân biệt tổn thương tiền ác tính HSIL và VIN biệt hóa (dVIN) cùng u lành tính âm hộ?",
+   "a": "HSIL: phụ nữ trẻ, liên quan chặt chẽ HPV 16/18, hút thuốc và suy giảm miễn dịch; đa ổ và đa tâm (tới 2/3 có tiền sử/hiện tại CIN → khám cổ tử cung, âm đạo, soi hậu môn nếu quanh hậu môn); nguy cơ SCC <= 10%; đáp ứng nội khoa (imiquimod 5%, 5-FU vùng không lông; áp lạnh không hiệu quả). dVIN: phụ nữ lớn tuổi, liên quan xơ teo lichen (hiếm HPV), đơn ổ, nguy cơ SCC cao → BẮT BUỘC phẫu thuật cắt bỏ. Bớt sinh dục không điển hình gặp ở phụ nữ trẻ, mô học đáng ngại nhưng lành tính."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, hóa mô miễn dịch và xử trí các khối u ác tính chính ở âm hộ?",
+   "a": "SCC chiếm 90% ung thư âm hộ: nhóm lớn tuổi trên nền LS/LP (biệt hóa tốt) vs nhóm trẻ liên quan HPV 16/18 (biệt hóa kém); tổn thương trung tâm dẫn lưu hạch bẹn–đùi hai bên. Ung thư biểu mô dạng mụn cóc phát triển chậm, mô học lành tính giả nên cần sinh thiết nhiều lần. EMPD (~30% liên quan ác tính nội tạng trực tràng/niệu đạo; dương tính PAS, CK7, CEA, CAM5.2, GCDFP-15; thứ phát thường CK20+); phẫu thuật tái phát > 40% (Mohs tới 27%), 30% tăng biểu hiện HER-2/neu. U hắc tố âm hộ: 27% không sắc tố, đột biến KIT hay gặp, sống còn 5 năm ~11,4%."
+  },
+  {
+   "q": "Tiếp cận chứng đau âm hộ (ISSVD 2015), nứt rách màng trinh cơ học, GVHD và NME?",
+   "a": "Đau âm hộ (vulvodynia) chỉ chẩn đoán khi KHÔNG có bệnh da/nguyên nhân thực thể; thể kích phát đau tối đa vị trí 5–7 giờ khi chạm tăm bông, bước một thuốc mỡ lidocaine 5%, bước hai amitriptyline/pregabalin/gabapentin/duloxetine + vật lý trị liệu. Nứt rách màng trinh cơ học ở phụ nữ chưa sinh nằm vị trí 3 và 9 giờ, đau > 48 giờ sau giao hợp, cần khám trong 24 giờ sau giao hợp. GVHD sinh dục (tới 49% sau ghép tế bào gốc) giống LP thể trợt, dễ dính hẹp âm đạo. Ban đỏ hoại tử di chuyển có bờ bong vảy ly tâm hình nhẫn, hay gặp trong hội chứng u glucagon."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Phụ nữ 26 tuổi tình cờ phát hiện nhiều cấu trúc nhô dạng sợi mảnh, mềm mại, phân bố đối xứng ở vùng tiền đình và mặt trong môi bé; mỗi nhú có một chân đế đơn độc, không đau ngứa. Chẩn đoán và thái độ xử trí phù hợp nhất là:",
+   "o": [
+    "Sùi mào gà sinh dục sớm; điều trị ngay bằng podophyllotoxin tại chỗ",
+    "Tăng nhú tiền đình bình thường; trấn an bệnh nhân và không cần điều trị",
+    "Tổn thương biểu mô vảy nội biểu mô độ cao; cắt bỏ rộng phòng ác tính",
+    "Bệnh Darier khu trú tiền đình; sinh thiết xác nhận và thoa retinoid"
+   ],
+   "a": 1,
+   "e": "Tăng nhú tiền đình là biến thể bình thường (nhú sợi đối xứng, chân đế đơn độc, không liên quan HPV), cần nhận biết để trấn an bệnh nhân và tránh can thiệp không cần thiết.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Tăng nhú tiền đình là thuật ngữ được sử dụng để mô tả một phát hiện bình thường thỉnh thoảng gặp gồm nhiều cấu trúc nhô dạng sợi mảnh nhỏ li ti hoặc mềm mại dạng lá cây trên biểu mô tiền đình và mặt trong của môi bé. Các nhú tiền đình phân bố đối xứng và mỗi nhú có một chân đế đơn độc."
+  },
+  {
+   "q": "Phụ nữ 32 tuổi có các mảng đỏ ẩm ướt, trợt loét và đóng vảy tiết tái diễn ở nách, bẹn, âm hộ và tầng sinh môn, nặng lên vào mùa hè nóng ẩm; sinh thiết da cho thấy tiêu gai toàn bộ chiều dày biểu bì kiểu 'bức tường gạch đổ nát' và DIF âm tính. Xử trí bước một phù hợp nhất là:",
+   "o": [
+    "Bôi thuốc mỡ tacrolimus kết hợp uống kháng sinh phổ rộng dài ngày",
+    "Chiếu liệu pháp quang động học phối hợp đốt laser CO2 vùng nếp gấp",
+    "Giảm ma sát, dùng chất làm mềm da và steroid thoa hoạt lực trung bình",
+    "Cắt lọc ngoại khoa các mảng trợt và tiêm độc tố botulinum tại chỗ"
+   ],
+   "a": 2,
+   "e": "Hình ảnh 'bức tường gạch đổ nát' với DIF âm tính là bệnh Hailey–Hailey. Xử trí bước một gồm giảm ma sát, dùng chất làm mềm da và steroid thoa hoạt lực trung bình; tacrolimus, kháng sinh dài ngày hay laser/PDT là bước hai hoặc ba.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Xử trí bước một là giảm ma sát, với việc sử dụng các chất làm mềm da (emollients) và một loại steroid thoa tại chỗ có hoạt lực trung bình."
+  },
+  {
+   "q": "Bệnh lý nào dưới đây có đặc điểm mô bệnh học gồm biểu bì teo mỏng, mất các mào biểu bì, vùng trung bì trên nhợt nhạt bị hyalin hóa kèm mất sợi chun và dải thâm nhiễm lympho T CD4+ bên dưới?",
+   "o": [
+    "Xơ teo lichen âm hộ",
+    "Lichen phẳng thể phì đại",
+    "Lichen đơn mạn tính âm hộ",
+    "Viêm âm hộ tương bào Zoon"
+   ],
+   "a": 0,
+   "e": "Mô học kinh điển của xơ teo lichen là teo biểu bì, phẳng lì mào biểu bì, hyalin hóa trung bì trên, mất sợi chun và dải lympho T CD4+ bên dưới. LP có mào biểu bì hình răng cưa; lichen đơn có quá sản gai; Zoon có tế bào sừng hình thoi và nhiều tương bào.",
+   "kp": 2,
+   "lvl": "hieu",
+   "ev": "Các đặc điểm mô bệnh học kinh điển là biểu bì bị teo mỏng với sự biến mất phẳng lì của các mào biểu bì (rete pegs). Lớp trung bì ngay bên dưới nhợt nhạt và bị hyalin hóa (thoái hóa kính), và thường có các tế bào hồng cầu thoát mạch. Bên dưới vùng hyalin hóa là một dải tế bào viêm mạn tính dạng băng, chủ yếu bao gồm các tế bào lympho T CD4+ (CD4+ T lymphocytes) (Hình 110-6). Có sự biến mất hoàn toàn của các sợi chun ở phần trên trung bì."
+  },
+  {
+   "q": "Phụ nữ 62 tuổi mới được chẩn đoán xơ teo lichen âm hộ điển hình với mảng trắng teo hình số 8, ngứa dữ dội. Phác đồ khởi đầu bước một được khuyến cáo hiện nay là:",
+   "o": [
+    "Thuốc mỡ tacrolimus 0,1% thoa mỗi tối trong 12 tuần để tránh teo da",
+    "Kem testosterone propionate thoa hai lần mỗi ngày trong 8 tuần",
+    "Hydrocortisone 1% thoa hàng ngày kết hợp thuốc kháng nấm đường uống",
+    "Clobetasol propionate 0,05% mỗi tối 4 tuần, cách đêm 4 tuần, 2 lần/tuần 4 tuần"
+   ],
+   "a": 3,
+   "e": "Bước một cho xơ teo lichen là thuốc mỡ clobetasol propionate 0,05% giảm liều dần trong 12 tuần (1 tuýp 30 g). Testosterone không có vai trò; tacrolimus chỉ là lựa chọn ngắn hạn khi kháng steroid mạnh.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Steroid thoa tại chỗ hoạt lực siêu mạnh, clobetasol propionate 0,05% (0.05%), là lựa chọn điều trị bước một [63, 64]. ... Phác đồ hiện được khuyến cáo cho một trường hợp mới được chẩn đoán ban đầu là thuốc mỡ clobetasol propionate mỗi tối một lần trong 4 tuần (4 weeks), sau đó dùng cách đêm trong 4 tuần, và hai lần một tuần trong 4 tuần tiếp theo"
+  },
+  {
+   "q": "Phụ nữ 54 tuổi than phiền đau rát âm hộ, giao hợp đau và tiết dịch âm đạo lẫn vệt máu. Khám thấy vết trợt đối xứng màu đỏ bóng loáng ở tiền đình, mép hãm môi, mất cấu trúc môi bé kèm hồng ban nướu răng. Động thái thăm khám và điều trị nào sau đây là phù hợp nhất?",
+   "o": [
+    "Chỉ điều trị thuốc mỡ steroid tại chỗ ở âm hộ, tránh đặt thuốc âm đạo",
+    "Thăm khám âm đạo đánh giá xơ dính, dùng steroid siêu mạnh âm hộ và bọt steroid đặt âm đạo",
+    "Chẩn đoán xác định viêm âm hộ Zoon và khởi trị tacrolimus thoa tại chỗ",
+    "Sinh thiết nướu răng ngay nhưng không cần khám âm đạo nếu chưa có bí tiểu"
+   ],
+   "a": 1,
+   "e": "Đây là hội chứng âm hộ – âm đạo – lợi (thể trợt của lichen phẳng), dễ gây dải dính và hẹp âm đạo nhanh nên bắt buộc thăm khám âm đạo; bước một dùng steroid siêu mạnh âm hộ kết hợp chế phẩm dạng bọt đặt âm đạo.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Các dải dính và xơ dính âm đạo phát triển, có thể nhanh chóng dẫn đến hẹp âm đạo (vaginal stenosis) và đáng tiếc là nhiều bệnh nhân chỉ đến khám ở giai đoạn này. Do đó, việc thăm khám âm đạo là bắt buộc ở những bệnh nhân này. ... Sử dụng thuốc mỡ steroid thoa tại chỗ hoạt lực siêu mạnh cho âm hộ và các chế phẩm dạng bọt đặt âm đạo (intravaginal foam) cho bệnh lý ở âm đạo"
+  },
+  {
+   "q": "Phụ nữ 28 tuổi có tiền sử cơ địa dị ứng đến khám vì sưng nề âm hộ xuất hiện tức thì ngay trong và sau khi giao hợp; triệu chứng biến mất hoàn toàn khi bạn tình sử dụng bao cao su. Cơ chế và xét nghiệm gợi ý nhất là:",
+   "o": [
+    "Mày đay tiếp xúc tức thì týp I với latex; làm xét nghiệm huyết thanh học kháng latex",
+    "Viêm da tiếp xúc kích ứng do ma sát cơ học; sinh thiết vùng tiền đình",
+    "Mày đay tiếp xúc tức thì týp I với tinh dịch; làm xét nghiệm trong da có biện pháp phòng ngừa",
+    "Mày đay do áp lực (chứng vẽ nổi da); kiểm tra dấu vẽ nổi da ở các vị trí khác"
+   ],
+   "a": 2,
+   "e": "Sưng nề âm hộ tức thì sau giao hợp và hết hoàn toàn khi dùng bao cao su gợi ý mày đay tiếp xúc tức thì týp I với tinh dịch (nếu dị ứng latex thì bao cao su sẽ làm nặng thêm; mày đay áp lực xảy ra dù có hay không có bao cao su). Xét nghiệm trong da có phòng ngừa phù hợp giúp xác định dị ứng tinh dịch.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Đây là một phản ứng quá mẫn tức thì týp I (type I immediate hypersensitivity reaction); hai nguyên nhân phổ biến nhất của mày đay tiếp xúc ở vùng âm hộ – âm đạo là mủ cao su (latex) và tinh dịch (semen) ... Bao cao su sẽ triệt tiêu hoàn toàn các triệu chứng nếu bệnh nhân bị dị ứng với tinh dịch nhưng sẽ gây ra vấn đề nếu latex là dị nguyên liên quan. ... Xét nghiệm trong da (intradermal testing) với các biện pháp phòng ngừa thích hợp có thể được thực hiện đối với dị ứng tinh dịch."
+  },
+  {
+   "q": "Phụ nữ 38 tuổi đến khám vì ngứa và đau rát vùng sinh dục kéo dài. Khám thấy các mảng hồng ban ranh giới rõ ở môi lớn lan lên gò mu, nếp bẹn và rãnh gian mông; vùng nếp kẽ không có vảy nhưng trên gò mu thấy vảy trắng bạc. Điều trị bước một và lưu ý khi dùng thuốc bước hai phù hợp nhất là:",
+   "o": [
+    "Làm mềm da và steroid thoa hoạt lực vừa giảm liều dần; thận trọng chất đồng vận vitamin D vì dễ kích ứng",
+    "Clobetasol siêu mạnh kéo dài làm bước một; chống chỉ định hoàn toàn ức chế calcineurin ở bước hai",
+    "Thuốc kháng nấm azole thoa tại chỗ trong 4 tuần; chỉ cân nhắc thuốc thoa than đá khi thất bại",
+    "Khởi trị ngay thuốc sinh học toàn thân như ixekizumab vì vảy nến sinh dục thường kháng thuốc thoa"
+   ],
+   "a": 0,
+   "e": "Đây là vảy nến âm hộ (thể nếp gấp mất vảy trắng bạc ở nếp kẽ nhưng còn ở gò mu). Bước một là làm mềm da và steroid hoạt lực vừa giảm liều dần; bước hai gồm ức chế calcineurin, đồng vận vitamin D (cẩn trọng nguy cơ kích ứng), than đá yếu; >90% đáp ứng điều trị nên hiếm khi cần thuốc sinh học.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Các chất làm mềm da và steroid thoa tại chỗ hoạt lực vừa mỗi ngày một lần theo phác đồ giảm liều dần ... Các chất đồng vận vitamin D thoa tại chỗ (nhưng phải cẩn trọng vì nguy cơ kích ứng)"
+  },
+  {
+   "q": "Thiếu nữ 17 tuổi nhập viện vì sốt, đau họng 4 ngày trước, nay xuất hiện đột ngột các vết loét sâu rất đau ở phần dưới mặt trong hai môi lớn đối xứng nhau ('vết loét hôn nhau'), đáy phủ lớp hoại tử dày. Chẩn đoán khả năng nhất và tiên lượng diễn tiến của tổn thương là:",
+   "o": [
+    "Bệnh Behçet; loét dai dẳng nhiều tháng và thường lành để lại sẹo biến dạng",
+    "Loét aphthous khổng lồ; thường tái phát nhiều đợt theo chu kỳ kinh và kèm loét miệng đồng thời",
+    "Herpes simplex nguyên phát; mụn nước/loét đau nhưng hay tái phát nhiều đợt trong năm",
+    "Loét Lipschutz liên quan nhiễm trùng (như EBV); tự lành sau vài tuần, hiếm để lại sẹo"
+   ],
+   "a": 3,
+   "e": "Loét sinh dục phản ứng không lây truyền qua đường tình dục (loét Lipschutz) điển hình ở thanh thiếu niên sau đau họng/nhiễm virus (nhất là EBV), tạo 'vết loét hôn nhau' ở mặt trong môi lớn, tự lành sau vài tuần và hiếm khi để lại sẹo.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Vết loét Lipschutz (Lipschutz ulcers) ... Chúng thường liên quan nhiều nhất đến nhiễm virus Epstein–Barr (EBV) ... Chúng thường nằm ở phần dưới mặt trong môi lớn và có thể đối xứng hai bên (\"vết loét hôn nhau\" - 'kissing' ulcers) ... Các vết loét tự lành một cách tự phát sau vài tuần. Tái phát là không phổ biến. Bất chấp bản chất sâu của các vết loét, sẹo là hiếm gặp."
+  },
+  {
+   "q": "Đặc điểm mô bệnh học nào giúp phân biệt tăng sắc tố âm hộ (vulval melanosis) với các vết tàn nhang lentigo sinh dục?",
+   "o": [
+    "Tăng số lượng tế bào hắc tố tại lớp đáy nhưng không có mất liên kết sắc tố",
+    "Tăng sắc tố lớp tế bào đáy nhưng không có sự gia tăng số lượng tế bào hắc tố",
+    "Tăng sinh các ổ tế bào hắc tố không điển hình ở chỗ nối bì – biểu bì kèm phân bào trung bì",
+    "Kéo dài các mào biểu bì với melanin tập trung ở đầu mút kèm hiện tượng tiêu gai"
+   ],
+   "a": 1,
+   "e": "Tăng sắc tố âm hộ có tăng sắc tố lớp đáy và mất liên kết sắc tố nhưng KHÔNG tăng số lượng tế bào hắc tố, khác với lentigo sinh dục (có tăng số lượng tế bào hắc tố). Ổ tế bào hắc tố không điển hình kèm phân bào gợi ý bớt sinh dục không điển hình; kéo dài mào biểu bì kèm tiêu gai gợi ý bệnh Galli–Galli.",
+   "kp": 8,
+   "lvl": "nho",
+   "ev": "Có hiện tượng tăng sắc tố lớp tế bào đáy nhưng không tăng số lượng tế bào hắc tố. ... Chẩn đoán phân biệt chính là với các vết tàn nhang lentigo sinh dục (genital lentigines), nhưng thuật ngữ này được sử dụng khi có sự gia tăng số lượng tế bào hắc tố."
+  },
+  {
+   "q": "Phụ nữ 36 tuổi có phù môi lớn kéo dài nhiều năm nay tiến triển thêm các vết loét sâu vùng âm hộ – hậu môn kèm những vết nứt thẳng sâu dọc nếp rãnh gian mông. Bác sĩ dự kiến chỉ định thuốc kháng yếu tố hoại tử u (anti-TNF). Thăm dò hình ảnh nào là thiết yếu trước khi điều trị?",
+   "o": [
+    "Siêu âm Doppler mạch chậu để đánh giá giãn tĩnh mạch vùng tầng sinh môn",
+    "Chụp cắt lớp vi tính ngực – bụng tìm bệnh lý ác tính thứ phát",
+    "Chụp cộng hưởng từ (MRI) vùng chậu – tầng sinh môn để loại trừ các đường rò",
+    "Chụp đường rò cản quang kết hợp nội soi đại tràng sigma"
+   ],
+   "a": 2,
+   "e": "Bệnh cảnh gợi ý Crohn âm hộ thể loét. Trước khi dùng thuốc kháng TNF ở thể bệnh loét, điều thiết yếu là phải chụp MRI để loại trừ các đường rò, đồng thời phối hợp bác sĩ tiêu hóa.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Trong thể bệnh loét, điều thiết yếu là phải loại trừ các đường rò bằng chụp cộng hưởng từ (MRI), đặc biệt nếu đang cân nhắc sử dụng các thuốc kháng yếu tố hoại tử u (anti-TNF)."
+  },
+  {
+   "q": "Phụ nữ 30 tuổi khỏe mạnh đến khám vì nhiễm nấm Candida âm hộ – âm đạo đã có 5 đợt được chứng minh bằng xét nghiệm trong vòng 12 tháng qua. Ngoài điều trị kháng nấm thích hợp, bước thăm dò quan trọng luôn cần thực hiện là:",
+   "o": [
+    "Tầm soát bệnh đái tháo đường và cấy định danh loài kèm kháng nấm đồ",
+    "Sinh thiết âm hộ đa điểm để loại trừ vảy nến thể nếp gấp và lichen phẳng",
+    "Xét nghiệm áp da với chuỗi dị nguyên âm hộ để tìm dị ứng nhóm imidazole",
+    "Định lượng nồng độ estrogen huyết thanh và soi cổ tử cung định kỳ 6 tháng"
+   ],
+   "a": 0,
+   "e": "Nhiễm Candida tái phát (từ 4 đợt được chứng minh trở lên trong 1 năm) luôn cần tầm soát đái tháo đường; nếu tái phát/kháng trị cần cấy định danh loài và làm kháng sinh đồ (kháng nấm đồ).",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Trong trường hợp nhiễm trùng kháng trị và tái phát, chỉ định lấy tăm bông quệt để định danh loài và làm kháng sinh đồ là cần thiết. ... Ở những bệnh nhân có nhiễm trùng tái phát, nghĩa là có từ 4 đợt nhiễm trùng được chứng minh trở lên trong một năm (four or more proven infections in one year), điều quan trọng luôn luôn là phải tầm soát bệnh đái tháo đường."
+  },
+  {
+   "q": "Thai phụ 25 tuổi mang thai 24 tuần có nhiều sùi mào gà kích thước vừa ở môi lớn và rãnh gian môi gây vướng víu. Phương pháp điều trị nào sau đây được phép sử dụng an toàn trong thai kỳ?",
+   "o": [
+    "Chấm dung dịch podophyllotoxin 0,5% tại nhà hai lần mỗi tuần",
+    "Thoa kem imiquimod 5% ba lần mỗi tuần trong tối đa 16 tuần",
+    "Thoa kem 5-fluorouracil 5% tại chỗ ở vùng môi lớn và rãnh gian môi",
+    "Liệu pháp áp lạnh hoặc kỹ thuật phá hủy bằng đốt điện/hyfrecation"
+   ],
+   "a": 3,
+   "e": "Trong thai kỳ, chống chỉ định podophyllotoxin, 5-fluorouracil và tránh imiquimod; chỉ liệu pháp áp lạnh hoặc đốt điện/thấu nhiệt vi sóng (hyfrecation) được sử dụng an toàn.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Trong thai kỳ, chỉ có liệu pháp áp lạnh hoặc các kỹ thuật phá hủy bằng đốt điện hoặc thấu nhiệt vi sóng (hyfrecation) mới có thể được sử dụng an toàn."
+  },
+  {
+   "q": "Điểm khác biệt quan trọng nhất giữa tổn thương biểu mô vảy nội biểu mô độ cao (HSIL) và tân sinh nội biểu mô âm hộ biệt hóa (dVIN) về cơ chế bệnh sinh và xử trí là:",
+   "o": [
+    "HSIL thường đơn ổ trên nền xơ teo lichen; dVIN liên quan HPV 16/18 và đáp ứng imiquimod",
+    "HSIL liên quan HPV 16/18 và có thể điều trị nội khoa; dVIN liên quan xơ teo lichen và cần cắt bỏ phẫu thuật",
+    "HSIL có nguy cơ tiến triển thành SCC cao hơn dVIN và chống chỉ định thuốc thoa 5-fluorouracil",
+    "Cả HSIL và dVIN đều thường đa ổ, đa tâm và đáp ứng tốt với liệu pháp áp lạnh"
+   ],
+   "a": 1,
+   "e": "Theo Bảng 110-7, HSIL gặp ở phụ nữ trẻ, liên quan HPV 16/18, đa ổ, nguy cơ tiến triển SCC thấp hơn (9% trong 1–8 năm) và đáp ứng điều trị nội khoa (áp lạnh không hiệu quả); dVIN gặp ở người lớn tuổi trên nền LS, đơn ổ, nguy cơ SCC cao và phẫu thuật cắt bỏ là lựa chọn hàng đầu.",
+   "kp": 12,
+   "lvl": "hieu",
+   "ev": "tân sinh nội biểu mô âm hộ biệt hóa (differentiated vulval intraepithelial neoplasia - dVIN), xảy ra trên nền xơ teo lichen ... Đáp ứng với điều trị nội khoa ... phẫu thuật cắt bỏ luôn luôn là cần thiết đối với các vùng có dVIN. ... HSIL vùng hậu môn – sinh dục đa ổ liên quan chặt chẽ với các papillomavirus sinh ung thư, đặc biệt là các tuýp HPV 16 và 18"
+  },
+  {
+   "q": "Trong chẩn đoán bệnh Paget ngoài vú (EMPD) ở âm hộ bằng hóa mô miễn dịch, dấu ấn nào sau đây gợi ý EMPD thứ phát (liên quan ung thư biểu mô trực tràng hoặc biểu mô niệu) hơn là EMPD nguyên phát?",
+   "o": [
+    "S100 dương tính lan tỏa kèm Melan A dương tính mạnh",
+    "CK7 âm tính hoàn toàn kèm GCDFP-15 âm tính ở tế bào u",
+    "CK20 thường dương tính (Uroplakin III+ nếu do u niệu)",
+    "CAM5.2 âm tính hoàn toàn và CEA âm tính ở màng tế bào"
+   ],
+   "a": 2,
+   "e": "Theo Bảng 110-9, cả EMPD nguyên phát và thứ phát đều dương tính PAS, CK7, CEA, CAM5.2, GCDFP-15 và âm tính S100, Melan A; tuy nhiên CK20 thường âm tính ở EMPD nguyên phát và thường dương tính ở EMPD thứ phát (Uroplakin III dương tính nếu do ung thư biểu mô niệu).",
+   "kp": 13,
+   "lvl": "nho",
+   "ev": "CK20 Thường – (Usually –) Thường + (Usually +) ... Uroplakin III + nếu là ung thư biểu mô niệu (+ if urothelial Ca)"
+  },
+  {
+   "q": "Phụ nữ 24 tuổi chưa từng sinh nở đến khám vì đau rát và chảy máu sau giao hợp; triệu chứng kéo dài hơn 48 giờ sau mỗi lần quan hệ và vẫn tái phát dù đã kiêng giao hợp nhiều tháng. Khám hiện tại sau giao hợp 5 ngày thấy âm hộ bình thường. Bước thăm khám tiếp theo phù hợp nhất để xác định chẩn đoán là:",
+   "o": [
+    "Hẹn khám lại trong vòng 24 giờ sau giao hợp và kéo căng nhẹ vòng màng trinh tìm vết rách vị trí 3 và 9 giờ",
+    "Thực hiện nghiệm pháp chạm tăm bông ở tiền đình vị trí 5–7 giờ để xác định chứng đau âm hộ bị kích phát",
+    "Đặt mỏ vịt khám âm đạo và cổ tử cung để tìm tổn thương trợt của lichen phẳng hoặc lộ tuyến",
+    "Đo pH âm đạo và cho làm xét nghiệm huyết thanh tìm kháng thể kháng HSV-2"
+   ],
+   "a": 0,
+   "e": "Triệu chứng đau kéo dài > 48 giờ sau giao hợp kèm chảy máu sau giao hợp ở phụ nữ chưa sinh, không đỡ khi kiêng quan hệ là điển hình cho nứt rách màng trinh cơ học (vị trí 3 và 9 giờ). Nếu không khám trong vòng 24 giờ sau giao hợp và làm căng vòng màng trinh, dấu hiệu dễ bị bỏ sót.",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "Các vết nứt xảy ra theo hình nan hoa tại các vị trí 3 giờ và 9 giờ (3 and 9 o’clock) ... Điều quan trọng là phải thăm khám bệnh nhân trong vòng 24 giờ (within 24 h) sau khi giao hợp và làm căng kéo vòng màng trinh nếu không các dấu hiệu có thể bị bỏ sót."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c110_11",
+   "img": "c110_11",
+   "kind": "lamsang",
+   "q": "Bệnh nhân nữ lớn tuổi ngứa âm hộ kéo dài; hình ảnh lâm sàng cho thấy sẹo trong xơ teo lichen với sự mất môi bé và mũ âm vật bị xơ dính bịt kín kèm bầm máu nhẹ. Phát biểu nào đúng về tổn thương niêm mạc âm đạo trong bệnh lý này?",
+   "o": [
+    "Tổn thương niêm mạc âm đạo xảy ra ở hơn 50% trường hợp tiến triển",
+    "Thường khởi phát đầu tiên ở cổ tử cung trước khi lan ra môi bé",
+    "Âm đạo không bị tổn thương trừ khi sa tạng sinh dục gây sừng hóa",
+    "Hẹp âm đạo nhanh là biến chứng đặc trưng ngay từ giai đoạn sớm"
+   ],
+   "a": 2,
+   "e": "Xơ teo lichen không làm tổn thương biểu mô niêm mạc âm đạo (ngoại lệ duy nhất là khi sa tạng sinh dục khiến vùng đó bị sừng hóa); ngược lại, hẹp âm đạo là đặc trưng của lichen phẳng thể trợt.",
+   "cap": "Hình 110-11: (a) Sẹo trong xơ teo lichen kèm theo bầm máu nhẹ. (b) Sẹo trong xơ teo lichen với sự mất môi bé và mũ âm vật bị xơ dính bịt kín (Scarring in lichen sclerosus with loss of the labia minora and sealing of the clitoral hood).",
+   "ev": "các tổn thương âm đạo không bao giờ xảy ra vì LS dường như không làm tổn thương biểu mô niêm mạc. Một ngoại lệ duy nhất là khi tình trạng sa tạng sinh dục đáng kể khiến da bị sừng hóa, vùng này sau đó có thể bị ảnh hưởng bởi xơ teo lichen"
+  },
+  {
+   "id": "c110_16",
+   "img": "c110_16",
+   "kind": "lamsang",
+   "q": "Hình ảnh cho thấy hồng ban nướu răng trong hội chứng âm hộ – âm đạo – lợi. Khuyến cáo thăm khám nào là bắt buộc ở nhóm bệnh nhân này?",
+   "o": [
+    "Bắt buộc thăm khám âm đạo vì có nguy cơ nhanh chóng gây hẹp âm đạo",
+    "Chỉ cần theo dõi da ngoài sinh dục vì niêm mạc âm đạo hiếm khi bị tổn thương",
+    "Chụp MRI vùng chậu thường quy để tìm đường rò hậu môn – trực tràng",
+    "Tránh đặt mỏ vịt thăm khám âm đạo vì tổn thương niêm mạc dễ vỡ và chảy máu khi chạm"
+   ],
+   "a": 0,
+   "e": "Trong hội chứng âm hộ – âm đạo – lợi (lichen phẳng thể trợt), các dải dính và xơ dính âm đạo có thể nhanh chóng dẫn đến hẹp âm đạo, nên thăm khám âm đạo là bắt buộc dù tổn thương rất dễ chảy máu khi chạm.",
+   "cap": "Hình 110-16: Hồng ban nướu răng trong hội chứng âm hộ – âm đạo – lợi (Gingival erythema in vulvo-vaginal–gingival syndrome).",
+   "ev": "Các dải dính và xơ dính âm đạo phát triển, có thể nhanh chóng dẫn đến hẹp âm đạo (vaginal stenosis) và đáng tiếc là nhiều bệnh nhân chỉ đến khám ở giai đoạn này. Do đó, việc thăm khám âm đạo là bắt buộc ở những bệnh nhân này."
+  },
+  {
+   "id": "c110_24",
+   "img": "c110_24",
+   "kind": "lamsang",
+   "q": "Hình ảnh cho thấy u hắc tố tại chỗ và tăng sắc tố âm hộ có biểu hiện lâm sàng gần như không thể phân biệt được. Biện pháp xử trí nào sau đây được khuyến cáo?",
+   "o": [
+    "Theo dõi định kỳ bằng soi da đơn thuần mà không cần sinh thiết",
+    "Chỉ định sinh thiết vùng có sắc tố ở âm hộ để chẩn đoán xác định",
+    "Điều trị thử bằng thuốc làm giảm sắc tố tại chỗ trong 3 tháng",
+    "Cắt bỏ rộng tức thì với bờ an toàn như u hắc tố mà không cần sinh thiết"
+   ],
+   "a": 1,
+   "e": "Do biểu hiện lâm sàng của tăng sắc tố âm hộ có thể bắt chước u hắc tố tại chỗ và gần như không thể phân biệt bằng mắt thường, sinh thiết luôn được khuyến cáo để chẩn đoán xác định.",
+   "cap": "Hình 110-24: (a) U hắc tố tại chỗ (In situ melanoma). (b) Tăng sắc tố âm hộ (Vulval melanosis).",
+   "ev": "Biểu hiện lâm sàng gần như không thể phân biệt được và những vùng có sắc tố ở âm hộ như thế này đòi hỏi phải sinh thiết để chẩn đoán."
+  },
+  {
+   "id": "c110_25",
+   "img": "c110_25",
+   "kind": "lamsang",
+   "q": "Hình ảnh cho thấy bệnh Crohn âm hộ với sưng phù, trợt nông và nứt kẽ sớm. Đặc điểm nứt kẽ kinh điển dọc theo các nếp gấp da trong bệnh lý này là:",
+   "o": [
+    "Các vết nứt hình nan hoa tại vị trí 3 giờ và 9 giờ quanh màng trinh",
+    "Các vết nứt nhỏ nông rải rác ở mép hãm môi kèm mất cấu trúc môi bé",
+    "Các vết nứt nông quanh bờ mảng hồng ban có viền vảy vùng nếp bẹn – đùi",
+    "Những vết nứt kẽ thẳng sâu dọc theo nếp gấp (dấu hiệu vết dao cắt)"
+   ],
+   "a": 3,
+   "e": "Đặc điểm kinh điển của bệnh Crohn vùng hậu môn – sinh dục là những vết nứt kẽ thẳng sâu (dấu hiệu vết dao cắt - knife cut sign) dọc theo các nếp gấp da, rất phổ biến ở rãnh gian mông.",
+   "cap": "Hình 110-25: Bệnh Crohn âm hộ với sưng phù, trợt nông và nứt kẽ sớm (Vulval Crohn disease with swelling, erosion and early fissuring).",
+   "ev": "đặc điểm kinh điển là những vết nứt kẽ thẳng sâu (dấu hiệu vết dao cắt - knife cut sign) dọc theo các nếp gấp da"
+  },
+  {
+   "id": "c110_26",
+   "img": "c110_26",
+   "kind": "lamsang",
+   "q": "Hình ảnh nấm da thể ẩn (tinea incognito) lan rộng đến vùng quanh hậu môn và đùi. Yếu tố dẫn đến tình trạng này và các tác nhân gây bệnh nấm bẹn là:",
+   "o": [
+    "Dùng kháng sinh đường uống kéo dài; Candida albicans và Torulopsis",
+    "Bôi steroid tại chỗ không thích hợp trên nhiễm nấm da; Trichophyton rubrum và Epidermophyton floccosum",
+    "Mặc đồ bó sát gây bít tắc kéo dài; Trichophyton interdigitale và Malassezia furfur",
+    "Thoa thuốc ức chế calcineurin kéo dài trên nền lichen hóa; Microsporum canis và Malassezia"
+   ],
+   "a": 1,
+   "e": "Nấm bẹn do Trichophyton rubrum và Epidermophyton floccosum gây ra; khi sử dụng steroid thoa tại chỗ không thích hợp trên nền nhiễm nấm da chưa được nhận biết sẽ dẫn đến nấm da thể ẩn (tinea incognito).",
+   "cap": "Hình 110-26: Nấm da thể ẩn (Tinea incognito), lan rộng đến vùng quanh hậu môn và đùi.",
+   "ev": "Các tác nhân gây bệnh là Trichophyton rubrum và Epidermophyton floccosum. ... Nấm da thể ẩn (tinea incognito) cũng có thể xảy ra ở vùng quanh hậu môn sau khi sử dụng steroid thoa tại chỗ không thích hợp khi có một nhiễm nấm da chưa được nhận biết."
+  }
+ ]
+}

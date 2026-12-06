@@ -1,0 +1,320 @@
+{
+ "ch": 43,
+ "section": 4,
+ "title_vi": "Phù mạch tái phát không kèm sẩn phù",
+ "title_en": "Recurrent Angio-oedema without Weals",
+ "src": "Rook 8th ed (2010)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân biệt phù mạch không kèm sẩn phù với phù mạch kèm sẩn phù và nắm vững chẩn đoán phân biệt theo vị trí tổn thương",
+  "Nhận biết cơ chế, thời điểm khởi phát và nguyên tắc xử trí/thay thế thuốc ở bệnh nhân phù mạch do thuốc ức chế men chuyển (ACEI)",
+  "Phân loại phù mạch di truyền (HAE type I, II, III) và chỉ định xét nghiệm tầm soát, khẳng định chẩn đoán (C4, định lượng kháng nguyên và hoạt tính chức năng C1-INH)",
+  "Lựa chọn điều trị phù hợp cho HAE: cấp cứu cơn nặng, dự phòng ngắn hạn trước thủ thuật và dự phòng dài hạn (lưu ý chống chỉ định oestrogen)",
+  "Phân biệt thiếu hụt C1-INH mắc phải với HAE và nhận diện các hội chứng liên quan (hội chứng Gleich, mày đay sẩn, hội chứng Clarkson, hội chứng Schnitzler)"
+ ],
+ "read": [
+  {
+   "t": "Mày đay tiếp xúc dị ứng, hội chứng dị ứng miệng và mày đay tiếp xúc không dị ứng"
+  },
+  {
+   "t": "Phù mạch không kèm sẩn phù: phân loại, vị trí tổn thương và chẩn đoán phân biệt"
+  },
+  {
+   "t": "Phù mạch vô căn và nguyên tắc xử trí"
+  },
+  {
+   "t": "Phù mạch do thuốc ức chế men chuyển (ACEI) và lưu ý với nhóm sartan"
+  },
+  {
+   "t": "Phù mạch di truyền (HAE): lâm sàng, di truyền, phân type I–III và xét nghiệm chẩn đoán"
+  },
+  {
+   "t": "Điều trị phù mạch di truyền: dự phòng dài hạn, dự phòng ngắn hạn và cấp cứu cơn nặng"
+  },
+  {
+   "t": "Thiếu hụt chất ức chế C1 esterase mắc phải"
+  },
+  {
+   "t": "Phù mạch từng đợt kèm tăng bạch cầu ái toan (hội chứng Gleich)"
+  },
+  {
+   "t": "Các hội chứng giống mày đay/phù mạch: mày đay sẩn, hội chứng Clarkson và hội chứng Schnitzler"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phù mạch không kèm sẩn phù khác gì về nguyên nhân, lâm sàng và xử trí?",
+   "a": "Tổn thương khu trú chủ yếu ở mô dưới da (không phải trung bì), hay gặp ở môi, mi mắt, sinh dục, lưỡi và hầu; thường không ngứa, kéo dài vài giờ đến 2–3 ngày. Chẩn đoán phân biệt gồm chàm (đặc biệt mi mắt), viêm mô tế bào, phù bạch mạch, phù vô căn, phù bìu vô căn và hội chứng Melkersson–Rosenthal. Hai nguyên nhân xác định được thường gặp nhất là phù mạch do thuốc ức chế men chuyển (ACEI) và thiếu hụt chất ức chế C1 esterase (C1-INH). Phù mạch vô căn xử trí giống mày đay cấp (hiếm đe dọa tính mạng), trong khi phù mạch không qua histamin do thiếu C1-INH có cách điều trị hoàn toàn khác."
+  },
+  {
+   "q": "Đặc điểm nhận diện và chẩn đoán hội chứng dị ứng miệng (Oral allergy syndrome)?",
+   "a": "Là dạng mày đay tiếp xúc dị ứng vùng miệng, gây ngứa, sưng và rát ngay sau ăn nhiều loại trái cây tươi (táo, lê, anh đào, mận, cần tây, gia vị, hạt phỉ), trong khi trái cây nấu chín, sấy khô, gọt vỏ hoặc đóng hộp thường không gây triệu chứng. Nguyên nhân do phản ứng chéo giữa profilin và Bet v.1 (dị nguyên chính của phấn hoa bạch dương bạc) với các protein tương đồng ở thực vật trên bệnh nhân dị ứng phấn hoa hô hấp. Chẩn đoán bằng test lẩy da với trái cây tươi vì xét nghiệm CAP và test lẩy da với dung dịch chuẩn hóa thương mại có thể âm tính. Bệnh hiếm khi tiến triển thành phù mạch."
+  },
+  {
+   "q": "Cơ chế và cách khảo sát mày đay tiếp xúc không dị ứng?",
+   "a": "Do tiếp xúc chất hoạt mạch từ thực vật/động vật (cây tầm ma, sâu róm, sứa) hoặc thường gặp hơn là mỹ phẩm (cinnamic aldehyde, nhựa thơm Peru), phụ gia thực phẩm (axit sorbic, axit benzoic) và phơi nhiễm nghề nghiệp (ammonium persulphate ở thợ làm tóc). Phản ứng có thể mất tới 45 phút để xuất hiện và được cho là qua trung gian tạo PGD2 hơn là giải phóng histamin vì có thể bị ức chế bởi NSAIDs. Xét nghiệm phù hợp là test lẩy da hoặc test áp đọc ở phút 15–45 thay vì 48 giờ."
+  },
+  {
+   "q": "Cơ chế, thời điểm khởi phát và yếu tố nguy cơ của phù mạch do ACEI?",
+   "a": "ACEI gây phù mạch hầu như luôn không kèm sẩn phù do ức chế ACE (kininase II), làm kéo dài thời gian tồn tại và tăng tác dụng của bradykinin. Đa số trường hợp khởi phát trong vòng 3 tuần đầu dùng thuốc, nhưng có thể xảy ra bất kỳ lúc nào kể cả nhiều năm sau khi bắt đầu điều trị. Tổn thương ưu thế ở mặt và niêm mạc miệng; phù thanh quản có thể đe dọa tính mạng. Nguy cơ cao hơn ở người có tiền sử phù mạch, người gốc Phi–Caribe, người có ho do ACEI hoặc mắc phù mạch di truyền."
+  },
+  {
+   "q": "Xử trí cấp cứu và quản lý thuốc hạ áp sau phù mạch do ACEI?",
+   "a": "Khi phù lan tới đường thở cần tiêm epinephrine; kháng histamin và corticosteroid tĩnh mạch đã được sử dụng nhưng thuốc đối kháng thụ thể bradykinin icatibant được kỳ vọng hiệu quả hơn và có thể trở thành lựa chọn ưu tiên. Không an toàn khi chuyển sang một ACEI khác (nên tránh hoặc thận trọng tối đa với mọi nguyên nhân phù mạch). Thuốc đối kháng thụ thể angiotensin II (sartan) cũng cần kê đơn thận trọng vì phù mạch vẫn được mô tả ở một số bệnh nhân từng không dung nạp ACEI (có giả thuyết liên quan giải phóng oxit nitric làm tăng tác dụng bradykinin)."
+  },
+  {
+   "q": "Đặc điểm di truyền, lâm sàng và yếu tố khởi phát của phù mạch di truyền (HAE)?",
+   "a": "Chiếm < 5% các ca phù mạch không sẩn phù (tần suất khoảng 1:50.000), di truyền trội trên nhiễm sắc thể thường (NST 11); > 75% khởi phát trước tuổi dậy thì. Bệnh nhân có các đợt phù da và niêm mạc tái diễn suốt đời (thường đơn độc, có thể đau, hiếm khi ngứa), hay kèm buồn nôn, nôn, đau bụng quặn và triệu chứng tiết niệu; đau bụng đơn độc dễ nhầm cấp cứu ngoại khoa khiến 34% bệnh nhân từng phẫu thuật bụng. Tổn thương hầu, thanh quản và phế quản quyết định tiên lượng. Cơn có thể tự phát hoặc sau chấn thương, đặc biệt nguy hiểm khi làm thủ thuật răng và đặt nội khí quản. Một số gia đình có phát ban tiền triệu dạng hồng ban lưới không ngứa (hình \"chicken-wire\")."
+  },
+  {
+   "q": "Phân loại các type phù mạch di truyền (HAE type I, II, III)?",
+   "a": "C1-INH được tổng hợp tại gan dưới sự kiểm soát di truyền và cần hoạt động của cả hai alen để duy trì nồng độ bình thường. Type I: giảm số lượng tuyệt đối C1-INH. Type II (chiếm 15% các gia đình mắc bệnh): C1-INH bất hoạt về chức năng nhưng vẫn được phát hiện với nồng độ bình thường hoặc tăng về mặt miễn dịch. Type III (phù mạch di truyền phụ thuộc oestrogen): chủ yếu gặp ở nữ giới có tiền sử gia đình phù mạch tái phát (gồm phù đường hô hấp trên) nhưng nồng độ C1-INH và C4 huyết tương bình thường; một số gia đình có đột biến yếu tố đông máu XII (Hageman)."
+  },
+  {
+   "q": "Xét nghiệm chẩn đoán và tầm soát phù mạch di truyền (HAE)?",
+   "a": "C1-INH là chất ức chế tự nhiên của thành phần bổ thể C1 hoạt hóa, kallikrein, hệ tiêu sợi huyết và hệ đông máu. Thiếu hụt có thể phát hiện bằng định lượng kháng nguyên ở type I, nhưng bắt buộc phải làm xét nghiệm hoạt tính chức năng để phát hiện HAE type II. Các thành phần bổ thể C2, C4 và CH50 giảm trong, sau và ở mức độ nào đó ngay cả giữa các cơn hoặc ở người mang gen không triệu chứng. Bổ thể C4 gần như luôn giảm nên có thể dùng làm xét nghiệm tầm soát ban đầu; tuy nhiên không có tương quan rõ ràng giữa mức độ nặng lâm sàng và bất thường xét nghiệm."
+  },
+  {
+   "q": "Nguyên tắc dự phòng dài hạn trong phù mạch di truyền (HAE)?",
+   "a": "HAE đáp ứng kém với điều trị mày đay thông thường (kháng histamin, corticosteroid và thậm chí epinephrine ít hoặc không giúp ích). Các liệu pháp oestrogen (như thuốc tránh thai uống) có thể khởi phát hoặc làm nặng bệnh nên cần tránh nếu có thể. Androgen giảm độc tính (danazol khởi đầu 200–600 mg/ngày hoặc stanozolol 1,0–5,0 mg/ngày) kích thích sản xuất chất ức chế thiếu hụt; liều được điều chỉnh theo đáp ứng lâm sàng thay vì xét nghiệm (cải thiện vẫn xảy ra dù C1-INH còn thấp). Khi dùng kéo dài cần theo dõi chức năng gan, lipid máu và lưu ý nguy cơ u tuyến gan lành tính."
+  },
+  {
+   "q": "Dự phòng ngắn hạn và xử trí cấp cứu cơn nặng trong HAE?",
+   "a": "Chất ức chế C1 tinh chế (purified C1 inhibitor) là điều trị lựa chọn cho các cơn nặng (đặc biệt phù thanh quản và đau bụng quặn, triệu chứng thường giảm trong 30–90 phút) và dự phòng ngắn hạn trước thủ thuật có nguy cơ phù thanh quản (nhổ răng, nội soi, đặt nội khí quản). Huyết tương tươi đông lạnh cũng hiệu quả cho dự phòng ngắn hạn; danazol liều cao có thể dùng 48 giờ trước và sau phẫu thuật răng. Axit tranexamic (2,0–4,5 g/ngày) hoặc epsilon aminocaproic acid kém hiệu quả hơn nhưng hữu ích khi chống chỉ định androgen (chống chỉ định khi có huyết khối). Các thuốc mới hướng đích gồm icatibant (đối kháng thụ thể B2), DX-88/ecallantide (ức chế kallikrein) và C1-INH tái tổ hợp."
+  },
+  {
+   "q": "Thiếu hụt C1-INH mắc phải khác HAE như thế nào về nguyên nhân, xét nghiệm và điều trị?",
+   "a": "Gây bệnh cảnh lâm sàng tương tự HAE nhưng khởi phát muộn hơn. Thường liên quan: (1) u lympho tế bào B (kháng thể anti-idiotyp chống globulin miễn dịch đơn dòng trên bề mặt tế bào u hoạt hóa bổ thể gây tiêu thụ C1q và C1-INH), (2) lupus ban đỏ hệ thống (SLE), hoặc (3) tự kháng thể kháng trực tiếp C1-INH không kèm u lympho. Xét nghiệm tương tự HAE nhưng khác ở chỗ nồng độ C1 (C1q) cũng giảm. Danazol có thể giúp ích ở một số trường hợp nhưng không hiệu quả ở thể có tự kháng thể; thể tự kháng thể cũng không đáp ứng liệu pháp thay thế C1-INH mà có thể đáp ứng với axit tranexamic, corticosteroid (và rituximab trong một báo cáo ca)."
+  },
+  {
+   "q": "Đặc điểm hội chứng phù mạch từng đợt kèm tăng bạch cầu ái toan (hội chứng Gleich)?",
+   "a": "Đặc trưng bởi các đợt phù mạch và sẩn phù tái diễn kèm sốt, tăng bạch cầu ái toan máu ngoại vi và thâm nhiễm bạch cầu ái toan ở trung bì. Điểm quan trọng là không có bằng chứng tổn thương cơ quan nội tạng hay tiến triển thành bệnh cơ tim. Mỗi đợt cấp đều thoái lui khi điều trị bằng prednisolone. Trong cơn cấp có thể ghi nhận tăng nồng độ IL-5, IL-6 và tiếp theo là tăng TNF-α ở thể thoáng qua hơn."
+  },
+  {
+   "q": "Vì sao mày đay sẩn (Papular urticaria) không được xem là mày đay thực thụ?",
+   "a": "Thuật ngữ \"mày đay sẩn\" dễ gây hiểu nhầm vì các tổn thương tồn tại nhiều ngày, nhiều tuần hoặc thậm chí nhiều tháng chứ không biến mất sau vài giờ nên không nên xem đây là mày đay thực thụ. Cơ chế do côn trùng đốt tiêm protein lạ ở người mẫn cảm gây phản ứng tức thì qua IgE (sẩn phù thường thấy chấm đốt trung tâm có thể phồng nước), sau đó tiến triển thành phản ứng quá mẫn muộn tạo các sẩn cứng rất ngứa kéo dài. Bệnh gặp phổ biến nhất ở cẳng chân trẻ em sau vết đốt bọ chét và muỗi."
+  },
+  {
+   "q": "Đặc trưng lâm sàng, xét nghiệm và điều trị hội chứng rò rỉ mao mạch toàn thân (Clarkson)?",
+   "a": "Là hội chứng hiếm gặp với các đợt thoát dịch dữ dội tái diễn vào nhiều cơ quan và có thể biểu hiện ở da kèm các cơn phù mạch. Bệnh nhân có thể rơi vào trạng thái giống sốc nặng và tỷ lệ tử vong cuối cùng cao. Xét nghiệm có bệnh lý paraprotein IgG. Đáp ứng điều trị nhìn chung kém, tuy nhiên một số bệnh nhân cải thiện với phối hợp aminophylline và terbutaline. Một hội chứng tương tự có thể xuất hiện sau điều trị ung thư di căn bằng IL-2."
+  },
+  {
+   "q": "Các tiêu chuẩn nhận diện hội chứng Schnitzler?",
+   "a": "Đặc trưng bởi mày đay mạn tính với các sẩn phù khá dai dẳng, ít ngứa gợi ý viêm mạch mày đay (mô bệnh học đôi khi khẳng định viêm mạch nhưng thường gặp hơn là mày đay bạch cầu trung tính). Khoảng một nửa số ca có đau xương kèm biến đổi xương trên X-quang; có thể kèm sốt, mệt mỏi và hạch to. Phát hiện đặc trưng nhất là bệnh gammopathy đơn dòng — thường là IgM, đôi khi là IgG — và ghi nhận tự kháng thể IgG kháng IL-1α ở huyết thanh nhiều bệnh nhân."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân nam 54 tuổi đến khám vì sưng môi và mi mắt tái diễn nhiều lần, kéo dài 24–48 giờ, không ngứa và hoàn toàn không có sẩn phù đi kèm. Theo Rook, hai nguyên nhân xác định được thường gặp nhất cần ưu tiên tìm kiếm ở bệnh nhân này là:",
+   "o": [
+    "Hội chứng Schnitzler và hội chứng Gleich",
+    "Phù mạch do thuốc ức chế men chuyển (ACEI) và thiếu hụt chất ức chế C1 esterase",
+    "Phù mạch rung cơ học và phù mạch do gắng sức",
+    "Hội chứng Clarkson và hội chứng Melkersson–Rosenthal"
+   ],
+   "a": 1,
+   "e": "Hai nguyên nhân xác định được thường gặp nhất của phù mạch không kèm sẩn phù là phù mạch do ACEI và thiếu hụt chất ức chế C1 esterase. Các hội chứng Schnitzler, Gleich, Clarkson, Melkersson–Rosenthal hay phù mạch vật lý (rung, gắng sức) đều hiếm gặp hơn nhiều.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "The most common identifiable causes of angiooedema without weals are ACEI-induced angio-oedema and C1 esterase inhibitor deficiency."
+  },
+  {
+   "q": "Một phụ nữ 26 tuổi có tiền sử viêm mũi dị ứng theo mùa do phấn hoa bạch dương than phiền ngứa, rát và sưng nhẹ môi–miệng ngay sau khi ăn táo tươi, nhưng ăn bánh táo nướng hoặc táo đóng hộp lại không có triệu chứng. Kết quả định lượng CAP và test lẩy da bằng dung dịch chiết xuất thương mại chuẩn hóa đều âm tính. Bước thăm dò chẩn đoán phù hợp nhất tiếp theo là:",
+   "o": [
+    "Sinh thiết niêm mạc miệng làm miễn dịch huỳnh quang trực tiếp",
+    "Định lượng nồng độ C4 và hoạt tính C1 esterase inhibitor huyết thanh",
+    "Thực hiện test lẩy da (skin-prick test) trực tiếp với trái cây tươi",
+    "Thực hiện test áp da (patch test) đọc kết quả sau 48 giờ"
+   ],
+   "a": 2,
+   "e": "Bệnh nhân có hội chứng dị ứng miệng điển hình trên nền dị ứng phấn hoa; xét nghiệm CAP và test thương mại chuẩn hóa có thể âm tính giả nên cần làm test lẩy da với trái cây tươi. Sinh thiết DIF, bộ xét nghiệm C4/C1-INH hay test áp đọc 48 giờ không phải phương pháp chẩn đoán hội chứng này.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Diagnosis is by skin-prick testing with the fresh fruit. CAP and skin-prick testing with commercial standardized solutions may be negative."
+  },
+  {
+   "q": "Một thợ làm tóc nữ 31 tuổi xuất hiện đỏ và sưng nề vùng da tiếp xúc khoảng 35 phút sau khi tiếp xúc với ammonium persulphate; phản ứng này được ghi nhận thuyên giảm khi dùng NSAIDs. Cơ chế và thời điểm đọc test thăm dò phù hợp nhất trong trường hợp này là:",
+   "o": [
+    "Qua trung gian tạo PGD2; đọc test lẩy da hoặc test áp ở phút thứ 15–45",
+    "Qua trung gian tế bào T (quá mẫn muộn type IV); đọc test áp da ở giờ thứ 48",
+    "Qua hoạt hóa bổ thể và tích tụ bradykinin; định lượng C4 huyết thanh",
+    "Qua phức hợp miễn dịch lắng đọng IgM; sinh thiết da làm DIF"
+   ],
+   "a": 0,
+   "e": "Mày đay tiếp xúc không dị ứng (như ammonium persulphate ở thợ làm tóc) có thể mất tới 45 phút để phát triển, qua trung gian hình thành PGD2 (nên bị NSAIDs ức chế) và được khảo sát bằng test lẩy da hoặc test áp đọc ở 15–45 phút thay vì 48 giờ.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "The reaction may take up to 45 min to develop and is thought to be due to PGD2 formation rather than histamine release, since it can be blocked by NSAIDs. The relevant investigation is either a prick test or patch test, read at 15–45 min rather than 48 h."
+  },
+  {
+   "q": "Phát biểu nào sau đây mô tả đúng nhất về cơ chế bệnh sinh và thời điểm khởi phát của phù mạch do thuốc ức chế men chuyển (ACEI)?",
+   "o": [
+    "Khởi phát do dị ứng IgE với nhân thuốc nên luôn xuất hiện trong vòng 24 giờ đầu tiên",
+    "Do ức chế kininase II làm kéo dài bradykinin; chỉ xảy ra trong 3 tuần đầu điều trị và không xuất hiện sau 1 năm",
+    "Do kích hoạt trực tiếp tế bào mast giải phóng PGD2; thường chỉ khởi phát muộn sau nhiều năm dùng thuốc",
+    "Do ức chế kininase II làm kéo dài bradykinin; đa số khởi phát trong 3 tuần đầu nhưng có thể xảy ra nhiều năm sau"
+   ],
+   "a": 3,
+   "e": "ACEI ức chế ACE (còn gọi là kininase II), kéo dài thời gian tồn tại và tăng tác dụng của bradykinin. Phần lớn ca bệnh xuất hiện trong 3 tuần đầu nhưng vẫn có thể khởi phát bất kỳ lúc nào, kể cả sau nhiều năm dùng thuốc.",
+   "kp": 3,
+   "lvl": "hieu",
+   "ev": "The mechanism is thought to relate to the ability of ACEIs to prolong bradykinin survival and potentiate its effects by inhibiting ACE, also known as kininase II [2]. Most cases develop within 3 weeks of commencing treatment, but can occur at any time during treatment, even years after starting."
+  },
+  {
+   "q": "Một bệnh nhân nam 62 tuổi tăng huyết áp đang dùng lisinopril nhập viện vì sưng to môi và lưỡi không kèm sẩn phù. Sau khi cấp cứu ổn định đường thở và ngừng lisinopril, chiến lược dùng thuốc hạ áp thay thế phù hợp nhất theo khuyến cáo của Rook là:",
+   "o": [
+    "Chuyển sang một thuốc ACEI khác có thời gian bán thải ngắn hơn để giảm tích lũy",
+    "Tránh tất cả thuốc ACEI và thận trọng tối đa nếu cân nhắc dùng thuốc chẹn thụ thể angiotensin II (sartan)",
+    "Thay bằng thuốc chẹn thụ thể angiotensin II vì nhóm này hoàn toàn không bao giờ gây phù mạch",
+    "Dùng lại lisinopril liều thấp kèm kháng histamin H1 uống dự phòng hàng ngày"
+   ],
+   "a": 1,
+   "e": "Khi đã xảy ra phù mạch do ACEI, không an toàn nếu đổi sang một ACEI khác (cần tránh). Nhóm đối kháng thụ thể angiotensin II (sartan) cũng phải kê đơn thận trọng vì phù mạch vẫn được báo cáo ở một số bệnh nhân trước đó không dung nạp ACEI.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "If such reactions do occur, it is not safe to change to one of the other ACEIs, which should be used with great care (or avoided) with angiooedema of any cause. The angiotensin II receptor antagonists (‘sartans’) should also be prescribed with caution since angiooedema has also been described in a few patients previously intolerant of ACEI"
+  },
+  {
+   "q": "Một nam thanh niên 20 tuổi có nhiều đợt phù dưới da đơn độc không ngứa từ thời niên thiếu, kèm các cơn đau bụng quặn tái phát (từng phải phẫu thuật bụng vì nghi cấp cứu ngoại khoa) và thỉnh thoảng có hồng ban dạng lưới không ngứa ở thân mình báo trước cơn. Tình huống nào sau đây đặc biệt nguy hiểm và dễ kích phát cơn phù đường thở ở bệnh nhân này?",
+   "o": [
+    "Ăn trái cây tươi họ táo hoặc lê vào mùa phấn hoa",
+    "Bị muỗi hoặc bọ chét đốt nhiều lần ở hai cẳng chân",
+    "Chấn thương vùng răng miệng khi làm thủ thuật nha khoa và đặt nội khí quản",
+    "Tiếp xúc mỹ phẩm chứa cinnamic aldehyde hoặc chất phụ gia axit sorbic"
+   ],
+   "a": 2,
+   "e": "Bệnh cảnh điển hình của phù mạch di truyền (HAE) với tiền triệu hồng ban lưới không ngứa và tiền sử đau bụng dẫn tới mổ bụng. Các đợt phù có thể xảy ra sau chấn thương, trong đó chấn thương nha khoa và đặt nội khí quản đặc biệt nguy hiểm vì dễ gây phù thanh quản đe dọa tính mạng.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Pharyngeal, laryngeal and even bronchial involvement, are especially significant and dominate the prognosis. The skin and mucosal lesions are often solitary and may be painful. They seldom itch. They may appear spontaneously or after trauma; dental trauma and intubation being especially hazardous."
+  },
+  {
+   "q": "Một phụ nữ 28 tuổi và chị gái ruột có nhiều đợt phù tái phát ở mặt và đường hô hấp trên không kèm sẩn phù, nặng lên khi dùng thuốc tránh thai đường uống. Xét nghiệm định lượng kháng nguyên C1-INH, hoạt tính chức năng C1-INH và nồng độ C4 huyết tương đều trong giới hạn bình thường. Phân loại phù mạch di truyền (HAE) phù hợp nhất là:",
+   "o": [
+    "HAE type III (phù mạch di truyền phụ thuộc oestrogen)",
+    "HAE type I (giảm số lượng tuyệt đối C1-INH)",
+    "HAE type II (giảm chức năng C1-INH nhưng nồng độ bình thường)",
+    "Thiếu hụt C1-INH mắc phải do tự kháng thể"
+   ],
+   "a": 0,
+   "e": "HAE type III (phù mạch di truyền phụ thuộc oestrogen) chủ yếu gặp ở phụ nữ có tiền sử gia đình phù mạch tái diễn bao gồm phù đường hô hấp trên nhưng nồng độ C1-INH và C4 huyết tương bình thường.",
+   "kp": 6,
+   "lvl": "hieu",
+   "ev": "A third type of hereditary angio-oedema has been proposed that is mainly restricted to women with a family history of recurrent angio-oedema, including swellings of the upper airway, but with normal levels of plasma C1 esterase inhibitor and C4 [4]."
+  },
+  {
+   "q": "Một bệnh nhi 11 tuổi có các cơn phù mặt tái diễn không ngứa nghi ngờ phù mạch di truyền, nhưng xét nghiệm định lượng nồng độ kháng nguyên C1-INH lại cho kết quả bình thường. Bộ xét nghiệm nào phù hợp nhất để tầm soát ban đầu và tránh bỏ sót thể bệnh có nồng độ C1-INH bình thường nhưng mất hoạt tính?",
+   "o": [
+    "Định lượng IgE toàn phần huyết thanh và test lẩy da dị nguyên thức ăn",
+    "Đo nồng độ IgM đơn dòng và chụp X-quang xương dài",
+    "Sinh thiết da làm miễn dịch huỳnh quang trực tiếp và đếm bạch cầu ái toan",
+    "Định lượng bổ thể C4 huyết thanh để tầm soát và làm xét nghiệm hoạt tính chức năng C1-INH"
+   ],
+   "a": 3,
+   "e": "Định lượng kháng nguyên chỉ phát hiện giảm lượng (type I), còn HAE type II cần xét nghiệm hoạt tính chức năng C1-INH. Đồng thời bổ thể C4 gần như luôn giảm (kể cả giữa các cơn) nên được dùng làm xét nghiệm tầm soát ban đầu.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "This C1 esterase inhibitor deficiency may be detected antigenically, but functional assays are necessary to detect type II hereditary angio-oedema. The components of complement (C2, C4 and CH50) are low during, after and to some extent even between attacks, or in symptomless carriers. Complement C4 is nearly always low, and its measurement may be used as an initial screening test."
+  },
+  {
+   "q": "Một phụ nữ 25 tuổi được chẩn đoán xác định HAE type I ghi nhận tần suất các cơn phù mạch tăng rõ rệt từ khi bắt đầu uống thuốc tránh thai phối hợp. Hướng xử trí dự phòng dài hạn phù hợp nhất cho bệnh nhân này là:",
+   "o": [
+    "Tiếp tục thuốc tránh thai uống và thêm kháng histamin H1 liều cao mỗi ngày",
+    "Ngừng liệu pháp oestrogen; cân nhắc danazol dự phòng nếu cần thiết",
+    "Ngừng liệu pháp oestrogen và dự phòng dài hạn bằng corticosteroid uống chỉnh liều theo nồng độ C1-INH",
+    "Ngừng liệu pháp oestrogen; ưu tiên axit tranexamic hàng đầu vì hiệu quả cao hơn danazol và an toàn cả khi có huyết khối"
+   ],
+   "a": 1,
+   "e": "Oestrogen (như thuốc tránh thai uống) có thể khởi phát hoặc làm nặng HAE nên cần tránh. Khi dự phòng dài hạn bằng danazol/stanozolol, liều được đánh giá theo đáp ứng lâm sàng (không theo xét nghiệm) và phải theo dõi chức năng gan, lipid máu do nguy cơ u tuyến gan lành tính.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Oestrogen therapies, such as the oral contraceptive pill, may induce or exacerbate hereditary angio-oedema [8] and should be avoided if possible. Androgens have been used prophylactically for many years with some success, but more recently the lives of many of these patients have been revolutionized by the use of attenuated androgen/anabolic drugs such as danazol and stanozolol. They stimulate the production of the deficient inhibitor. Long-term treatment is often required and may cause androgenic problems in women and children. The usual starting doses are danazol 200–600 mg daily or stanozolol 1.0–5.0 mg daily. However, considerably smaller doses given intermittently on several days of a week may suffice. The dose is assessed on the clinical response, rather than any changes in the laboratory tests, as improvement may occur even when the C1 esterase inhibitor levels remain low. Liver function tests and blood lipids should be monitored during long-term treatment, and benign hepatic adenomas have been reported."
+  },
+  {
+   "q": "Một bệnh nhân nam 30 tuổi đã biết mắc HAE type I nhập cấp cứu vì phù thanh quản tiến triển nhanh gây khàn tiếng và khó thở. Điều trị lựa chọn hàng đầu cho cơn cấp nặng này (hoặc để dự phòng ngắn hạn ngay trước nhổ răng, nội soi, đặt nội khí quản) là:",
+   "o": [
+    "Chất ức chế C1 tinh chế (purified C1 inhibitor) đường tĩnh mạch",
+    "Kháng histamin H1 phối hợp hydrocortisone tiêm tĩnh mạch đơn thuần",
+    "Epinephrine tiêm bắp liều chuẩn phối hợp truyền dịch muối đẳng trương",
+    "Axit tranexamic đường uống phối hợp danazol liều thấp khởi đầu"
+   ],
+   "a": 0,
+   "e": "Purified C1 inhibitor là điều trị lựa chọn cho các cơn HAE nặng (nhất là phù thanh quản và đau bụng quặn, triệu chứng thường giảm trong 30–90 phút) và cũng dùng dự phòng ngắn hạn trước thủ thuật nguy cơ cao như nhổ răng, nội soi, đặt nội khí quản.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "purified C1 inhibitor [9], which is now widely available. It is the treatment of choice for severe attacks, especially laryngeal oedema and abdominal colic, or it can be used for short-term prophylaxis [10] prior to procedures placing the patient at risk of laryngeal swelling, including dental extraction, endoscopy or intubation. Symptoms usually subside in 30–90 min [2]."
+  },
+  {
+   "q": "Một bệnh nhân nam 67 tuổi mới xuất hiện các cơn phù mặt và hầu họng tái diễn không kèm sẩn phù trong 6 tháng gần đây, tiền sử gia đình âm tính. Xét nghiệm ghi nhận giảm C4 và giảm hoạt tính C1-INH. Đặc điểm xét nghiệm và đáp ứng điều trị nào gợi ý thể thiếu hụt C1-INH mắc phải do tự kháng thể hơn là HAE bẩm sinh?",
+   "o": [
+    "Nồng độ C1 (C1q) bình thường; thể tự kháng thể đáp ứng tốt nhất với danazol và liệu pháp thay thế C1-INH",
+    "Nồng độ C1 (C1q) tăng cao; thể tự kháng thể cải thiện nhanh với thuốc kháng histamin H1 và epinephrine",
+    "Nồng độ C1 (C1q) cũng giảm; thể tự kháng thể không đáp ứng danazol hay thay thế C1-INH nhưng có thể đáp ứng axit tranexamic và corticosteroid",
+    "Nồng độ C1 (C1q) bình thường và chỉ đáp ứng duy nhất với truyền huyết tương tươi đông lạnh"
+   ],
+   "a": 2,
+   "e": "Thiếu hụt C1-INH mắc phải khởi phát muộn và khác HAE ở chỗ nồng độ C1 cũng giảm. Ngoài ra, thể có tự kháng thể kháng C1-INH không đáp ứng với danazol và liệu pháp thay thế, nhưng có thể được cải thiện nhờ axit tranexamic và corticosteroid.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "The laboratory changes are similar to those of hereditary angiooedema, except that the C1 levels are also decreased. Danazol is helpful in some cases, but not the autoantibody type, which also fails to respond to replacement therapy but may be helped by tranexamic acid and corticosteroids."
+  },
+  {
+   "q": "Một bệnh nhân nữ 34 tuổi có các đợt phù mạch và sẩn phù tái phát kèm sốt, tăng bạch cầu ái toan máu và sinh thiết da thấy thâm nhiễm bạch cầu ái toan ở trung bì; siêu âm tim và đánh giá nội tạng hoàn toàn bình thường (hội chứng Gleich). Nhận định nào đúng nhất về diễn tiến và điều trị của hội chứng này?",
+   "o": [
+    "Thường tiến triển nhanh thành bệnh cơ tim hạn chế và kháng hoàn toàn corticosteroid",
+    "Luôn có paraprotein IgG huyết thanh và đòi hỏi phối hợp aminophylline với terbutaline",
+    "Gắn liền với giảm nặng bổ thể C4, C1q và cần truyền purified C1 inhibitor",
+    "Không có tổn thương nội tạng hay bệnh cơ tim và mỗi đợt cấp thoái lui với prednisolone"
+   ],
+   "a": 3,
+   "e": "Hội chứng Gleich (phù mạch từng đợt kèm tăng bạch cầu ái toan) có phù mạch, sẩn phù, sốt, tăng bạch cầu ái toan máu và trung bì nhưng không có bằng chứng tổn thương hệ thống hay tiến triển thành bệnh cơ tim; mỗi đợt cấp giải quyết tốt bằng prednisolone.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Recurrent episodes of angio-oedema and weals associated with pyrexia, blood eosinophilia and infiltration of the dermis with eosinophils have been described. There is no evidence of systemic involvement or progression to a cardiomyopathy. Each episode resolves with prednisolone treatment."
+  },
+  {
+   "q": "Trẻ 5 tuổi có nhiều sẩn cứng rất ngứa tập trung ở hai cẳng chân sau khi bị muỗi và bọ chét đốt, một số tổn thương mới có chấm đốt ở trung tâm. Vì sao thuật ngữ \"mày đay sẩn\" (papular urticaria) được xem là dễ gây nhầm lẫn?",
+   "o": [
+    "Vì tổn thương chỉ do chất hoạt mạch trực tiếp, hoàn toàn không liên quan đến phản ứng qua IgE hay quá mẫn muộn",
+    "Vì tổn thương tồn tại kéo dài nhiều ngày hoặc nhiều tuần chứ không biến mất sau vài giờ như mày đay",
+    "Vì cơ chế chỉ là phản ứng quá mẫn muộn đơn thuần, không có giai đoạn sẩn phù tức thì qua trung gian IgE",
+    "Vì tổn thương thực chất là biểu hiện của viêm mạch mày đay kèm lắng đọng phức hợp miễn dịch"
+   ],
+   "a": 1,
+   "e": "Thuật ngữ mày đay sẩn dễ gây hiểu nhầm vì các sẩn cứng ngứa tồn tại trong nhiều ngày, nhiều tuần (hoặc nhiều tháng) thay vì vài giờ nên không nên xem là mày đay thực thụ.",
+   "kp": 12,
+   "lvl": "hieu",
+   "ev": "The term is misleading since lesions last for days or weeks rather than hours and should not therefore be regarded as urticaria."
+  },
+  {
+   "q": "Trong hội chứng rò rỉ mao mạch toàn thân (hội chứng Clarkson), bất thường huyết thanh nào thường đi kèm các cơn thoát dịch giống sốc nặng và phối hợp thuốc nào từng giúp cải thiện bệnh nhân?",
+   "o": [
+    "Tăng paraprotein IgG; phối hợp aminophylline và terbutaline",
+    "Gammopathy đơn dòng IgM; phối hợp danazol và axit tranexamic",
+    "Giảm bổ thể C4 đơn độc; phối hợp purified C1-INH và epinephrine",
+    "Tăng bạch cầu ái toan máu và IL-5; phối hợp kháng histamin H1 và NSAIDs"
+   ],
+   "a": 0,
+   "e": "Hội chứng rò rỉ mao mạch toàn thân (Clarkson) đặc trưng bởi tình trạng giống sốc nặng tỷ lệ tử vong cao kèm bệnh lý paraprotein IgG; đáp ứng điều trị nhìn chung kém nhưng một số bệnh nhân được giúp ích bởi phối hợp aminophylline và terbutaline.",
+   "kp": 13,
+   "lvl": "nho",
+   "ev": "There is an IgG paraproteinaemia. The response to treatment has been poor, although patients have been helped by a combination of aminophylline and terbutaline [4]."
+  },
+  {
+   "q": "Bệnh nhân có mày đay mạn tính với các sẩn phù dai dẳng ít ngứa (mô học thường là mày đay bạch cầu trung tính), kèm sốt, mệt mỏi, hạch to và đau xương có biến đổi X-quang ở khoảng một nửa số trường hợp (hội chứng Schnitzler). Phát hiện huyết thanh đặc trưng nhất của hội chứng này là:",
+   "o": [
+    "Giảm nặng nồng độ C1q và hoạt tính C1 esterase inhibitor",
+    "Tăng nồng độ tryptase huyết thanh kèm giảm tuyệt đối C4",
+    "Bệnh lý gammopathy đơn dòng, thường là IgM (đôi khi là IgG)",
+    "Tăng bạch cầu ái toan máu kèm tăng nồng độ IL-5 và TNF-α huyết thanh"
+   ],
+   "a": 2,
+   "e": "Phát hiện đặc trưng của hội chứng Schnitzler là bệnh gammopathy đơn dòng — thường gặp nhất là IgM, đôi khi là IgG (cùng tự kháng thể IgG kháng IL-1α).",
+   "kp": 14,
+   "lvl": "nho",
+   "ev": "The characteristic finding is a monoclonal gammopathy—usually IgM, but perhaps IgG [7]."
+  }
+ ],
+ "imgq": []
+}

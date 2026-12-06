@@ -1,0 +1,353 @@
+{
+ "ch": 9,
+ "section": 1,
+ "title_vi": "Viêm, miễn dịch học và dị ứng",
+ "title_en": "Inflammation, Immunology and Allergy",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Mô tả cấu trúc giải phẫu–mô học của thượng bì, trung bì và sự phân bố keratin theo lớp tế bào",
+  "Phân biệt đặc điểm và chức năng của các tế bào miễn dịch cư trú tại thượng bì và trung bì",
+  "Trình bày cơ chế giám sát miễn dịch, tái lập cân bằng nội môi và 4 giai đoạn chữa lành vết thương",
+  "Giải thích sinh bệnh học miễn dịch của vảy nến (IL-23/IL-17), viêm da cơ địa (Th2) và trí nhớ viêm",
+  "Phân biệt quá mẫn da týp I qua trung gian IgE (mày đay) và týp IV qua trung gian tế bào T (viêm da tiếp xúc dị ứng)"
+ ],
+ "read": [
+  {
+   "t": "Giới thiệu giải phẫu và hàng rào da (Introduction)"
+  },
+  {
+   "t": "Phương pháp nghiên cứu tế bào miễn dịch da (scRNA-seq, snRNA-seq, hệ gen không gian)"
+  },
+  {
+   "t": "Các tế bào miễn dịch thượng bì: Tế bào Langerhans và tế bào T cư trú"
+  },
+  {
+   "t": "Các tế bào miễn dịch trung bì dòng tủy và dòng lympho"
+  },
+  {
+   "t": "Giám sát miễn dịch qua máu ngoại vi và hạch lympho dẫn lưu da"
+  },
+  {
+   "t": "Tái lập cân bằng nội môi: chữa lành vết thương và sửa chữa mô"
+  },
+  {
+   "t": "Mạng lưới miễn dịch da người – chuột và vai trò hệ vi sinh vật da"
+  },
+  {
+   "t": "Viêm sinh lý, viêm da bệnh lý (vảy nến, AD) và trí nhớ viêm biểu sinh"
+  },
+  {
+   "t": "Dị ứng da: Quá mẫn týp I (tế bào mast/IgE) và týp IV (viêm da tiếp xúc dị ứng)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Cấu trúc thượng bì, trung bì và dấu ấn keratin theo lớp?",
+   "a": "Thượng bì vô mạch: K5 và K14 ở lớp đáy; K10 và thể nối (desmosome) ở lớp gai; hạt keratohyalin ở lớp hạt; filaggrin và loricrin ở lớp sừng (tế bào sừng dẹt trong nền lipid ceramide, acid béo, cholesterol). Trung bì nhú có bó collagen thẳng đứng, quai mao mạch và giàu tế bào miễn dịch; trung bì lưới có bó collagen nằm ngang thưa hơn."
+  },
+  {
+   "q": "Ưu nhược điểm của scRNA-seq, snRNA-seq và phiên mã học không gian?",
+   "a": "Nhuộm in situ giới hạn số kháng nguyên đồng thời; flow cytometry/FACS đa nhiệm nhưng mất thông tin không gian. scRNA-seq phân tích RNA toàn tế bào (cần phân tách mô); snRNA-seq phân tích RNA nhân từ mô đông lạnh (khắc phục tác động tiêu hóa mô, không lấy được RNA bào tương); phiên mã học không gian giữ nguyên tọa độ vi giải phẫu."
+  },
+  {
+   "q": "Đặc điểm và vai trò kép của tế bào Langerhans (LC)?",
+   "a": "LC bắt nguồn từ tiền thân đại thực bào trước sinh, biểu hiện CD207, MHC II và CD1a cao; nằm ở lớp đáy vươn đuôi gai tới lớp hạt (~300 tế bào/mm²). LC1 mạnh trình diện kháng nguyên/miễn dịch bẩm sinh; LC2 thiên về đáp ứng thích ứng. Ở trạng thái ổn định, LC chưa hoạt hóa nội bào hóa tự kháng nguyên, tiết IL-10 và TGF-β cảm ứng Treg để duy trì dung nạp."
+  },
+  {
+   "q": "Tế bào T cư trú thượng bì có đặc điểm gì?",
+   "a": "Là tế bào lympho T nhớ cư trú tại da, chủ yếu tế bào T CD8+ gây độc tế bào (cùng một số CD4+), biểu hiện CD103 (và CD69, CD49a). Chúng đáp ứng nhanh tại chỗ với virus tái xâm nhập (như HSV) nhưng cũng tham gia phản ứng quá mẫn thuốc, đồng thời tương tác hai chiều với tế bào sừng (tiết IL-1α, TNF-α)."
+  },
+  {
+   "q": "Phân biệt các phân nhóm tế bào đuôi gai (DC) trung bì và trình diện chéo?",
+   "a": "Gồm DC thông thường (DC1, DC2, DC3; phụ thuộc FLT3-L) và DC dạng tương bào (hiếm/vắng ở da khỏe). Khi di chuyển đến hạch dẫn lưu, DC trưởng thành tăng CD80, CD83, CD86. DC1 (CD141+CLEC9A+XCR1+) thực hiện trình diện chéo kháng nguyên ngoại sinh trên MHC I cho T CD8+; DC2 và DC3 (CD1c+) trình diện trên MHC II cho T CD4+."
+  },
+  {
+   "q": "Bản chất tế bào đuôi gai trung bì FXIIIa+ và đặc điểm tế bào mast?",
+   "a": "Tế bào đuôi gai trung bì biểu hiện FXIIIa thực chất là đại thực bào cư trú tại da (gọi là melanophage khi thực bào melanin), đời sống dài và tự làm mới. Tế bào mast mang thụ thể FcER1 ái lực cao gắn IgE, giải phóng histamine, tryptase, prostaglandin; định cư sớm từ tam cá nguyệt 1 và còn tham gia tạo mạch."
+  },
+  {
+   "q": "Vai trò của tế bào NK, ILC và tế bào MAIT tại da?",
+   "a": "NK (đối tác bẩm sinh của T CD8+, diệt tế bào thiếu MHC I bằng granzyme/perforin) và ILC1/ILC2/ILC3 (đối tác của Th1/Th2/Th17, tiết IFN-γ, IL-4/13, IL-17) đều thiếu thụ thể đặc hiệu kháng nguyên. Tế bào MAIT nằm chủ yếu ở màng đáy, nhận diện chất chuyển hóa riboflavin của vi khuẩn trình diện trên MR1."
+  },
+  {
+   "q": "Tế bào Treg tại nang tóc và phân bố dòng B ở da khỏe mạnh?",
+   "a": "Đa số tế bào T trong da là tế bào T nhớ; có nhóm T αβ không kinh điển nhận diện lipid qua CD1a hoặc glycolipid qua CD1d. Treg CD4+ tạo đặc quyền miễn dịch tại chỗ phình nang tóc (bảo vệ tế bào gốc trong pha anagen kết hợp giảm MHC I). Da khỏe mạnh có tương bào cư trú, còn tế bào B rất hiếm (tái tuần hoàn qua CCR6–CCL20); bạch cầu trung tính và tế bào B vắng mặt ở da khỏe mạnh."
+  },
+  {
+   "q": "Lộ trình di chuyển vào và ra khỏi da của tế bào miễn dịch?",
+   "a": "Tế bào bẩm sinh định cư da từ tam cá nguyệt 1; tế bào T và B từ đầu tam cá nguyệt 2 (~12 tuần). Có 1 lộ trình chính đi vào da qua tiểu tĩnh mạch nội mô cao sau mao mạch ở trung bì nhú (nhờ thụ thể định hướng mô/addressin) và 2 lộ trình rời da: tái nhập tuần hoàn máu hoặc theo mạch bạch huyết về hạch dẫn lưu (DC sử dụng CCR7)."
+  },
+  {
+   "q": "Bốn giai đoạn chữa lành vết thương và đặc điểm lành thương thai nhi?",
+   "a": "Gồm 4 giai đoạn chồng lấp: cầm máu (cục máu đông fibrin, TGF-β/PDGF/EGF), viêm (bạch cầu trung tính tới trước tiết elastase/collagenase rồi apoptosis; sau ~24 giờ bạch cầu đơn nhân tới biệt hóa thành đại thực bào), tăng sinh (tái biểu mô hóa, nguyên bào sợi tạo ECM yếu, tạo mạch qua TGF-α/bFGF/VEGF) và tái tạo (bắt đầu từ ngày 21, tạo sẹo mất nang lông). Da thai nhi tam cá nguyệt 1 lành không sẹo."
+  },
+  {
+   "q": "Khác biệt then chốt giữa mạng lưới miễn dịch da người và chuột?",
+   "a": "Cần lưu ý chuột non vs người trưởng thành, môi trường sạch mầm bệnh đặc hiệu, và da chuột nhiều lông. Khác biệt tế bào nổi bật nhất là thượng bì chuột rất giàu tế bào T thượng bì dạng đuôi gai (DETC, TCR γδ) hỗ trợ tái tạo nang lông sau tổn thương, còn thượng bì người hoàn toàn vắng mặt DETC."
+  },
+  {
+   "q": "Hệ vi sinh vật da khỏe mạnh và sự biến đổi trong bệnh da?",
+   "a": "Da khỏe có Staphylococcus, Corynebacterium, Cutibacterium (ưu thế ở đơn vị nang lông–tuyến bã), nấm Malassezia và Demodex. Loài hội sinh S. epidermidis cảm ứng Treg và kích thích tế bào sừng tiết chất kháng khuẩn. Hệ vi sinh vật trong viêm da cơ địa (AD) rất phong phú Staphylococcus làm nặng bệnh, còn trong vảy nến ít thay đổi."
+  },
+  {
+   "q": "Trục cytokine bệnh sinh trong vảy nến và viêm da cơ địa (AD)?",
+   "a": "Vảy nến hoạt hóa trục IL-23/IL-17: LC và tế bào dòng tủy tiết IL-23 kích thích tế bào T IL-17+ qua con đường JAK/STAT, làm tế bào sừng tiết CCL20 và CXCL8 kéo thêm T và bạch cầu trung tính. AD kết hợp khiếm khuyết hàng rào (đột biến filaggrin), lệch miễn dịch Th2 (TSLP, IL-33 từ tế bào sừng → IL-4/IL-13 tăng IgE) và quá tải S. aureus; điều trị bằng thuốc sinh học nhắm đích."
+  },
+  {
+   "q": "Cơ chế biểu sinh của trí nhớ viêm ở tế bào gốc biểu mô?",
+   "a": "Ngoài tế bào T/B nhớ, đại thực bào và tế bào gốc biểu mô cũng lưu giữ trí nhớ viêm bằng biến đổi biểu sinh (giữ chất nhiễm sắc mở sau khi hết viêm giúp tái biểu mô hóa nhanh khi tái tổn thương). Thiết lập trí nhớ đòi hỏi yếu tố đặc hiệu kích thích (như STAT3 qua IL-17) phối hợp yếu tố đáp ứng stress chung FOS và JUN."
+  },
+  {
+   "q": "Phân biệt quá mẫn da týp I (mày đay) và týp IV (viêm da tiếp xúc dị ứng)?",
+   "a": "Quá mẫn týp I xảy ra tức thì (~24 h), IgE gắn FcER1 làm tế bào mast mất hạt giải phóng histamine/prostaglandin gây sẩn phù mày đay (omalizumab kháng IgE hiệu quả, nhưng có thể còn cơ chế không phụ thuộc IgE). Quá mẫn týp IV (48–72 h) qua trung gian T gồm 3 pha (mẫn cảm → hiệu ứng không đặc hiệu rồi đặc hiệu kháng nguyên → thoái lui nhờ Treg FOXP3+ tiết IL-10); niken đẩy trục Th1/Th17, hương liệu đẩy trục Th2/Th22."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Cặp protein thượng bì nào biểu hiện đặc trưng ở lớp đáy của thượng bì người?",
+   "o": [
+    "K10 và filaggrin",
+    "K5 và K14",
+    "Filaggrin và loricrin",
+    "K10 và loricrin"
+   ],
+   "a": 1,
+   "e": "Mỗi phân lớp thượng bì có kiểu hình protein đặc trưng: K5 và K14 biểu hiện ở lớp đáy, K10 ở lớp gai, còn filaggrin và loricrin ở lớp sừng.",
+   "kp": 0,
+   "lvl": "nho",
+   "ev": "Ví dụ, K5 và K14 ở lớp đáy, K10 ở lớp gai, cùng filaggrin và loricrin ở lớp sừng."
+  },
+  {
+   "q": "Một nhóm nghiên cứu phân tích các mẫu sinh thiết da đông lạnh lưu trữ bằng giải trình tự RNA đơn nhân (snRNA-seq) thay vì scRNA-seq trên mô tươi. Lợi thế kỹ thuật chính của snRNA-seq trong tình huống này là gì?",
+   "o": [
+    "Giữ nguyên vị trí tọa độ không gian của từng tế bào in situ",
+    "Đo đồng thời cả protein bề mặt tế bào và RNA bào tương",
+    "Khắc phục được các tác động bất lợi của quá trình tiêu hóa mô",
+    "Không đòi hỏi phải phân tách tế bào hay nhân từ mô vào huyền dịch"
+   ],
+   "a": 2,
+   "e": "Vì snRNA-seq chiết xuất và lập hồ sơ RNA trong nhân từ mô đông lạnh nên tránh được sai lệch do quá trình tiêu hóa mô để phân tách tế bào (nhưng không lấy được RNA bào tương và vẫn mất thông tin không gian như scRNA-seq).",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "vì snRNA-seq lập hồ sơ RNA trong nhân được chiết xuất từ các mô đông lạnh, điều này khắc phục được các tác động của quá trình tiêu hóa mô"
+  },
+  {
+   "q": "Ở làn da khỏe mạnh ở trạng thái ổn định, tế bào Langerhans chưa hoạt hóa thực hiện cơ chế nào sau đây để duy trì dung nạp miễn dịch?",
+   "o": [
+    "Nội bào hóa tự kháng nguyên và thúc đẩy tiết IL-10, TGF-β cảm ứng tế bào Treg",
+    "Di chuyển ồ ạt tới hạch lympho để kích hoạt tế bào T CD8+ gây độc tế bào",
+    "Tăng tiết IL-23 tại thượng bì nhằm thúc đẩy biệt hóa tế bào T IL-17+",
+    "Thúc đẩy biệt hóa tế bào T CD4+ thành phân nhóm Th2 tại hạch lympho"
+   ],
+   "a": 0,
+   "e": "Khi lấy mẫu môi trường ở trạng thái cân bằng nội môi, tế bào Langerhans chưa hoạt hóa nội bào hóa tự kháng nguyên (chủ yếu từ tế bào sừng chết theo chương trình), thúc đẩy tiết IL-10, TGF-β và cảm ứng tế bào Treg thay vì gây tự miễn.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "các tế bào LC chưa hoạt hóa sẽ nội bào hóa các tự kháng nguyên (chủ yếu từ các tế bào sừng chết theo chương trình) mà không kích hoạt các đáp ứng tự miễn dịch mà ngược lại còn thúc đẩy sự tiết các cytokine chống viêm, chẳng hạn như interleukin 10 (IL-10) và yếu tố tăng trưởng chuyển dạng β (TGF- β), cùng sự cảm ứng khả năng sống sót và biệt hóa của tế bào T điều hòa (Treg)."
+  },
+  {
+   "q": "Quần thể tế bào T nào chiếm ưu thế trong thượng bì người bình thường và mang dấu ấn bề mặt đặc trưng giúp cư trú tại mô?",
+   "o": [
+    "Tế bào T ngây thơ CD4+ biểu hiện CCR7",
+    "Tế bào T nhớ trung tâm biểu hiện CD62L",
+    "Tế bào T γδ dạng đuôi gai biểu hiện TCR γδ",
+    "Tế bào T nhớ cư trú CD8+ biểu hiện CD103"
+   ],
+   "a": 3,
+   "e": "Các tế bào T thượng bì là tế bào lympho T nhớ cư trú tại da, chủ yếu là tế bào T CD8+ gây độc tế bào (cùng một số tế bào T CD4+), biểu hiện CD103; DETC γδ không có ở thượng bì người.",
+   "kp": 3,
+   "lvl": "hieu",
+   "ev": "Các tế bào T thượng bì là các tế bào lympho T nhớ cư trú tại da, chủ yếu là các tế bào T CD8+ gây độc tế bào (với một số tế bào T CD4+), biểu hiện CD103."
+  },
+  {
+   "q": "Trong đáp ứng chống lại khối u da hoặc virus khi tế bào trình diện kháng nguyên bản thân không bị nhiễm virus, phân nhóm tế bào đuôi gai (DC) nào ở trung bì thực hiện hiệu quả nhất việc trình diện chéo kháng nguyên ngoại sinh trên MHC I cho tế bào T CD8+?",
+   "o": [
+    "DC2 biểu hiện CD1c+",
+    "DC1 biểu hiện CD141+CLEC9A+XCR1+",
+    "DC3 biểu hiện CD1c+",
+    "DC dạng tương bào (pDC)"
+   ],
+   "a": 1,
+   "e": "DC1 (CD141+CLEC9A+XCR1+) chuyên thực hiện trình diện chéo (cross-presentation) kháng nguyên ngoại sinh đã thực bào lên MHC I để hoạt hóa tế bào T CD8+. DC2 và DC3 (CD1c+) chuyên trình diện kháng nguyên ngoại sinh trên MHC II cho tế bào T CD4+.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Quá trình này, được gọi là sự trình diện chéo (cross-presentation), được thực hiện một cách hiệu quả bởi DC1 biểu hiện CD141+CLEC9A+XCR1+ ở da, cho phép hoạt hóa tế bào T CD8+ đối với các kháng nguyên ung thư da và các kháng nguyên virus đã bị thực bào mà bản thân các DC không bị nhiễm virus."
+  },
+  {
+   "q": "Về mặt phân loại tế bào miễn dịch học hiện đại, quần thể \"tế bào đuôi gai trung bì\" (dermal dendrocyte) biểu hiện FXIIIa thực chất thuộc dòng tế bào nào?",
+   "o": [
+    "Tế bào đuôi gai thông thường phân nhóm DC1",
+    "Tế bào đuôi gai dạng tương bào có nguồn gốc dòng lympho",
+    "Đại thực bào cư trú tại da",
+    "Tế bào Langerhans di chuyển từ thượng bì xuống trung bì"
+   ],
+   "a": 2,
+   "e": "Các tế bào đuôi gai trung bì biểu hiện FXIIIa là các đại thực bào cư trú tại da (còn gọi là tế bào ăn sắc tố - melanophage khi thực bào hạt melanin), không phải tế bào đuôi gai DC.",
+   "kp": 5,
+   "lvl": "hieu",
+   "ev": "Các tế bào đuôi gai trung bì (dermal dendrocyte) biểu hiện FXIIIa là các đại thực bào cư trú tại da chứ không phải DC."
+  },
+  {
+   "q": "Một quần thể tế bào T dạng bẩm sinh cư trú chủ yếu tại vùng màng đáy da, tương tác trực tiếp với hệ vi sinh vật nhờ nhận diện các chất chuyển hóa riboflavin từ vi khuẩn trình diện trên phân tử MR1 để duy trì toàn vẹn hàng rào. Đó là tế bào nào?",
+   "o": [
+    "Tế bào T bất biến liên kết niêm mạc (MAIT)",
+    "Tế bào T αβ không kinh điển nhận diện lipid qua CD1a",
+    "Tế bào T γδ cư trú trong trung bì da",
+    "Tế bào T αβ không kinh điển nhận diện glycolipid qua CD1d"
+   ],
+   "a": 0,
+   "e": "Tế bào MAIT mang thụ thể T bán bất biến giới hạn bởi MR1, nhận diện chất chuyển hóa riboflavin có nguồn gốc vi khuẩn và cư trú chủ yếu ở màng đáy da để duy trì hàng rào.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Tế bào MAIT là các tế bào T dạng bẩm sinh, bảo tồn qua tiến hóa, mang thụ thể T bán bất biến giới hạn bởi các phân tử MHC lớp I. Chúng nhận diện đặc hiệu các chất chuyển hóa riboflavin có nguồn gốc từ vi khuẩn được trình diện trên MR1 (phân tử liên quan đến MHC lớp I) và do đó bảo vệ cơ thể trong trường hợp bị vi sinh vật tấn công. Những tế bào này đặc biệt phong phú trong máu và gan nhưng chúng cũng được tìm thấy định cư tại các mô tiếp xúc với môi trường bên ngoài. Ở da, các tế bào MAIT chủ yếu nằm ở màng đáy, nơi chúng tương tác với hệ vi sinh vật và tích cực tham gia vào việc duy trì tính toàn vẹn của hàng rào."
+  },
+  {
+   "q": "Trong sinh học nang tóc giai đoạn anagen, cơ chế miễn dịch nào đóng vai trò then chốt tạo nên \"đặc quyền miễn dịch\" giúp bảo vệ tế bào gốc tại chỗ phình nang tóc (hair follicle bulge)?",
+   "o": [
+    "Tăng biểu hiện MHC I kết hợp huy động tế bào T CD8+ gây độc tại chỗ",
+    "Tế bào DC1 trung bì tăng trình diện chéo kháng nguyên nang tóc qua MHC I",
+    "Tế bào mast quanh nang tóc giải phóng histamine và tryptase ức chế Th1",
+    "Tế bào Treg CD4+ tại chỗ kết hợp điều hòa giảm trình diện qua MHC I"
+   ],
+   "a": 3,
+   "e": "Da người chứa các tế bào Treg CD4+ mang lại đặc quyền miễn dịch tại chỗ phình nang tóc để bảo vệ tế bào gốc trong giai đoạn anagen, kết hợp với sự điều hòa giảm xử lý và trình diện kháng nguyên qua trung gian MHC I.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Ngoài ra, da người cũng chứa các tế bào Treg CD4+, vốn đã được chứng minh là mang lại đặc quyền miễn dịch tại chỗ phình nang tóc (hair follicle bulge), nơi chúng bảo vệ các tế bào gốc. Trong giai đoạn anagen của nang lông, các tế bào Treg hỗ trợ một môi trường dung nạp miễn dịch cho phép mức độ tăng sinh và biệt hóa cao để thúc đẩy tái tạo nang lông. Đặc quyền miễn dịch tại chỗ phình cũng đạt được thông qua sự điều hòa giảm quá trình xử lý và trình diện kháng nguyên qua trung gian MHC I."
+  },
+  {
+   "q": "Nhận định nào sau đây mô tả đúng nhất lộ trình di chuyển vào và rời khỏi da của các tế bào miễn dịch?",
+   "o": [
+    "Vào da qua mạch bạch huyết và rời da qua một đường duy nhất là tiểu tĩnh mạch",
+    "Vào da qua một lộ trình mạch máu và rời da qua hai lộ trình là máu và bạch huyết",
+    "Vào da qua cả mạch máu lẫn bạch huyết, nhưng chỉ rời da qua hạch lympho",
+    "Bạch cầu đơn nhân rời da về hạch qua CCR7, còn DC ở lại vĩnh viễn tại trung bì"
+   ],
+   "a": 1,
+   "e": "Tế bào miễn dịch có một lộ trình chính đi vào da qua mạch máu (tiểu tĩnh mạch nội mô cao sau mao mạch ở trung bì nhú) nhưng có hai lộ trình rời khỏi da: tái nhập tuần hoàn máu hoặc theo mạch bạch huyết (như DC nhờ thụ thể CCR7) đến hạch lympho dẫn lưu da.",
+   "kp": 8,
+   "lvl": "hieu",
+   "ev": "Có một lộ trình di chuyển chính cho các tế bào miễn dịch đi vào da thông qua các mạch máu nhưng có hai lộ trình rời khỏi da thông qua mạch máu và mạch bạch huyết."
+  },
+  {
+   "q": "Bệnh nhân nam 30 tuổi bị vết thương sâu ở cẳng tay. Đến khoảng ngày thứ 21 sau chấn thương, vết thương bắt đầu đóng kín hoàn toàn và diễn ra quá trình tái cấu trúc chất nền ngoại bào (ECM) vô tổ chức trước đó để hình thành sẹo. Bệnh nhân đang bước vào giai đoạn nào của quá trình chữa lành vết thương?",
+   "o": [
+    "Giai đoạn cầm máu sớm với cục máu đông fibrin",
+    "Giai đoạn viêm với bạch cầu trung tính chiếm ưu thế",
+    "Giai đoạn tái tạo (remodelling) cuối cùng",
+    "Giai đoạn tăng sinh tái biểu mô hóa ban đầu"
+   ],
+   "a": 2,
+   "e": "Giai đoạn tái tạo là bước cuối cùng của quá trình chữa lành vết thương, thường bắt đầu 21 ngày sau chấn thương ban đầu, đặc trưng bởi sự đóng kín hoàn toàn của vết thương và tái cấu trúc ECM tạo mô sẹo.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Giai đoạn tái tạo là bước cuối cùng của quá trình chữa lành vết thương và thường bắt đầu 21 ngày sau chấn thương ban đầu. Giai đoạn này được đặc trưng bởi sự đóng kín hoàn toàn của vết thương và tái cấu trúc ECM."
+  },
+  {
+   "q": "Một nghiên cứu trên chuột chứng minh tế bào T thượng bì dạng đuôi gai (DETC, TCR γδ) thúc đẩy tái tạo nang lông trong da lành thương. Khi cân nhắc ngoại suy cơ chế phụ thuộc DETC này để phát triển liệu pháp giảm sẹo cho người, rào cản sinh học trực tiếp nhất là gì?",
+   "o": [
+    "Thượng bì người hoàn toàn không có tế bào T thượng bì dạng đuôi gai (DETC)",
+    "Tế bào DETC ở người chỉ khu trú ở trung bì sâu và không hiện diện ở thượng bì",
+    "Tế bào DETC ở người mất biểu hiện thụ thể TCR γδ sau tam cá nguyệt đầu tiên",
+    "Các tế bào T γδ ở người trưởng thành bị giới hạn trong tuần hoàn máu và không hiện diện tại da"
+   ],
+   "a": 0,
+   "e": "Dù thành phần miễn dịch da hai loài khá tương đồng, thượng bì người có sự vắng mặt đáng chú ý của DETC — quần thể rất dồi dào ở thượng bì chuột và liên quan đến tái tạo nang lông sau tổn thương.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Thành phần của các tế bào miễn dịch ở da ở cả hai loài nhìn chung là tương tự nhau nhưng có sự vắng mặt đáng chú ý của các tế bào T thượng bì dạng đuôi gai (DETC) trong thượng bì của người."
+  },
+  {
+   "q": "Khi so sánh đặc điểm hệ vi sinh vật da ở hai bệnh da viêm phổ biến là viêm da cơ địa (AD) và bệnh vảy nến, nhận định nào phù hợp nhất với các bằng chứng trong chương?",
+   "o": [
+    "Da vảy nến tăng sinh mạnh S. aureus gây bùng phát, còn da AD ít thay đổi",
+    "Cả AD và vảy nến đều có sự sụt giảm tương tự nhau của toàn bộ hệ vi sinh vật",
+    "Sự tăng sinh nấm Malassezia quyết định độ nặng của cả vảy nến lẫn AD",
+    "Da AD rất phong phú Staphylococcus làm nặng bệnh, còn da vảy nến ít thay đổi"
+   ],
+   "a": 3,
+   "e": "Hệ vi sinh vật trong viêm da cơ địa rất phong phú các loài Staphylococcus (nhất là S. aureus) làm trầm trọng thêm bệnh, trái ngược với hệ vi sinh vật ở da bệnh vảy nến có rất ít sự thay đổi.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Hệ vi sinh vật trong viêm da cơ địa (AD) rất phong phú các loài Staphylococcus, vốn được biết là làm trầm trọng thêm AD, nhưng có rất ít sự thay đổi đối với hệ vi sinh vật ở da bệnh vảy nến."
+  },
+  {
+   "q": "Một bệnh nhân vảy nến mảng nặng đáp ứng kém với điều trị tại chỗ được cân nhắc dùng thuốc sinh học. Con đường tín hiệu miễn dịch trung tâm nào thúc đẩy hoạt động bệnh trong mảng vảy nến?",
+   "o": [
+    "Tế bào sừng tiết TSLP và IL-33 thúc đẩy đáp ứng Th2 sản sinh IL-4 và IL-13",
+    "Trục IL-23/IL-17 kích thích tế bào T IL-17+ qua con đường JAK/STAT",
+    "Kháng thể IgG chống lại IgE gắn vào FcER1 làm tế bào mast mất hạt histamine",
+    "Hoạt hóa tế bào B sản xuất tự kháng thể IgG gây ly giải thể nối desmosome thượng bì"
+   ],
+   "a": 1,
+   "e": "Trong bệnh vảy nến, LC và tế bào dòng tủy trung bì tiết IL-23 kích thích tế bào T IL-17+ qua phosphoryl hóa JAK/STAT, khiến tế bào sừng tiết CCL20 và CXCL8 kéo thêm tế bào T và bạch cầu trung tính. TSLP/IL-33/Th2 là cơ chế của AD; FcER1/IgE là cơ chế mày đay.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Trong bệnh vảy nến, có sự hoạt hóa của trục IL-23/IL-17 theo đó sự kích thích tế bào T IL-17+ do IL-23 tạo ra dẫn đến sự phosphoryl hóa trong con đường JAK (Janus kinase)/STAT"
+  },
+  {
+   "q": "Bệnh nhân vảy nến thường tái phát tại đúng vị trí tổn thương cũ và vùng da này có khả năng tái biểu mô hóa nhanh hơn sau chấn thương lặp lại. Để thiết lập \"trí nhớ viêm\" biểu sinh trong tế bào gốc biểu mô, ngoài yếu tố đặc hiệu kích thích (như STAT3), quá trình này còn đòi hỏi yếu tố nào?",
+   "o": [
+    "Sự duy trì biểu hiện liên tục ở mức cao của các gen tiền viêm ngay cả khi đã lui bệnh",
+    "Quá trình methyl hóa đóng chặt vĩnh viễn vùng chất nhiễm sắc quanh gen viêm",
+    "Yếu tố phiên mã đáp ứng stress chung FOS phối hợp với yếu tố như JUN",
+    "Sự hoạt hóa đơn độc các yếu tố phiên mã họ STAT mà không cần yếu tố đáp ứng stress"
+   ],
+   "a": 2,
+   "e": "Thiết lập trí nhớ viêm biểu sinh ở tế bào gốc biểu mô không chỉ cần yếu tố đặc hiệu kích thích (như STAT3 qua IL-17) mà còn đòi hỏi yếu tố phiên mã đáp ứng stress chung FOS và yếu tố liên quan như JUN để mở và duy trì khả năng tiếp cận chất nhiễm sắc.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Ngoài một yếu tố đặc hiệu kích thích, việc thiết lập trí nhớ đòi hỏi yếu tố phiên mã đáp ứng stress chung FOS và một trong các yếu tố liên quan của nó, chẳng hạn như JUN, để đạt được khả năng tiếp cận chất nhiễm sắc nhằm tái cấu trúc."
+  },
+  {
+   "q": "Các nghiên cứu gần đây cho thấy những dị nguyên khác nhau trong viêm da tiếp xúc dị ứng tạo ra các mẫu phân tử đặc thù. Cặp dị nguyên – trục đáp ứng miễn dịch nào sau đây đúng?",
+   "o": [
+    "Niken thúc đẩy trục Th1/Th17, còn hương liệu cho thấy đáp ứng Th2/Th22",
+    "Niken thúc đẩy trục Th2/Th22, còn hương liệu cho thấy đáp ứng Th1/Th17",
+    "Cả niken và hương liệu đều tạo ra một đáp ứng Th1/Th17 đồng nhất bất kể loại dị nguyên",
+    "Niken thúc đẩy trục Th1/Th2, còn hương liệu thúc đẩy trục Th17/IL-23"
+   ],
+   "a": 0,
+   "e": "Dữ liệu trên người cho thấy viêm da tiếp xúc dị ứng phụ thuộc vào loại dị nguyên: niken thúc đẩy trục Th1/Th17 trong khi hương liệu cho thấy đáp ứng Th2/Th22.",
+   "kp": 14,
+   "lvl": "nho",
+   "ev": "viêm da tiếp xúc do niken thúc đẩy trục Th1/Th17 trong khi hương liệu cho thấy đáp ứng Th2/Th22."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c009_01",
+   "img": "c009_01",
+   "kind": "sodo",
+   "q": "Từ sơ đồ giải phẫu (a) da và (b) thượng bì (Hình 9.1), lớp nào của thượng bì chứa các liên kết gian bào thể nối (desmosome) giữa các tế bào sừng trước khi tích tụ hạt keratohyalin?",
+   "o": [
+    "Lớp sừng (Stratum corneum)",
+    "Lớp gai (Stratum spinosum)",
+    "Lớp hạt (Stratum granulosum)",
+    "Lớp đáy (Stratum basale)"
+   ],
+   "a": 1,
+   "e": "Trong cấu trúc thượng bì (Hình 9.1b), tế bào sừng biệt hóa từ lớp đáy qua lớp gai với sản sinh keratin và các liên kết gian bào thể nối (desmosome), tiếp theo mới tới lớp hạt tích tụ hạt keratohyalin và lớp sừng mất nhân.",
+   "cap": "Hình 9.1: Giải phẫu (a) da và (b) thượng bì.",
+   "ev": "được đặc trưng bởi sự sản sinh keratin và các liên kết gian bào gọi là thể nối (desmosome) (lớp gai) tiếp theo là sự tích tụ của các hạt keratohyalin (lớp biểu mô hạt)"
+  },
+  {
+   "id": "c009_02",
+   "img": "c009_02",
+   "kind": "sodo",
+   "q": "Theo sơ đồ các tế bào miễn dịch trong cân bằng nội môi và bệnh lý của da (Hình 9.2), những tế bào miễn dịch nào thường vắng mặt ở da khỏe mạnh nhưng xuất hiện khi xảy ra viêm và bệnh lý?",
+   "o": [
+    "Tế bào Langerhans và tế bào lympho bẩm sinh (ILC)",
+    "Tế bào mast và đại thực bào cư trú",
+    "Bạch cầu trung tính và tế bào B",
+    "Tế bào T nhớ cư trú tại thượng bì"
+   ],
+   "a": 2,
+   "e": "Ở da khỏe mạnh luôn có sẵn tế bào Langerhans, tế bào T nhớ cư trú, đại thực bào cư trú, tế bào mast và ILC để duy trì cân bằng nội môi; ngược lại, bạch cầu trung tính và tế bào B vắng mặt ở da khỏe mạnh nhưng xuất hiện khi có viêm và bệnh lý.",
+   "cap": "Hình 9.2: Các tế bào miễn dịch trong cân bằng nội môi và bệnh lý của da.",
+   "ev": "bạch cầu trung tính và tế bào B vắng mặt trong da khỏe mạnh nhưng có thể được quan sát thấy trong tình trạng viêm và bệnh lý."
+  }
+ ]
+}

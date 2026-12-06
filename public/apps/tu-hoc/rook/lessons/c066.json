@@ -1,0 +1,317 @@
+{
+ "ch": 66,
+ "section": 6,
+ "title_vi": "Các rối loạn lông tóc di truyền",
+ "title_en": "Inherited Hair Disorders",
+ "src": "Rook 8th ed (2010)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân biệt các hội chứng dày sừng nang lông sẹo hóa, bệnh toàn thân và nhiễm trùng (giang mai, HIV) gây rụng tóc",
+  "Nhận diện đặc điểm lâm sàng, mô bệnh học và đột biến gen của các hội chứng vô mao và thiểu mao di truyền",
+  "Phân loại và chẩn đoán các bất thường cấu trúc thân tóc có tăng độ giòn (monilethrix, pili torti, hội chứng Netherton, trichorrhexis nodosa, trichothiodystrophy)",
+  "Phân biệt các bất thường thân tóc không tăng độ giòn (pili annulati, tóc len, tóc không chải được, tóc anagen lỏng lẻo)",
+  "Áp dụng các thuật ngữ kính hiển vi thân tóc và phương pháp lấy mẫu chuẩn (cắt sát da đầu, số lượng sợi) trong thực hành da liễu"
+ ],
+ "read": [
+  {
+   "t": "Rụng tóc do bệnh hệ thống, dày sừng nang lông sẹo hóa và nhiễm trùng (Necrobiosis lipoidica, Lichen sclerosus, Giang mai, HIV)"
+  },
+  {
+   "t": "Vô mao toàn phần bẩm sinh và vô mao dạng sẩn (Atrichia congenita, Papular atrichia)"
+  },
+  {
+   "t": "Thiểu mao di truyền và rối loạn chuyển hóa (Hypotrichosis simplex, Hội chứng Marie–Unna, Loạn sản ngoại bì)"
+  },
+  {
+   "t": "Thuật ngữ bệnh học thân tóc và phân loại khiếm khuyết có/không tăng độ giòn"
+  },
+  {
+   "t": "Tóc chuỗi hạt (Monilethrix) và tóc xoắn (Pili torti, Hội chứng Menkes, Hội chứng Björnstad)"
+  },
+  {
+   "t": "Hội chứng Netherton (Tóc tre – Trichorrhexis invaginata) và nứt gãy tóc dạng nốt (Trichorrhexis nodosa)"
+  },
+  {
+   "t": "Loạn dưỡng tóc giảm lưu huỳnh (Trichothiodystrophy) và mối liên quan với TFIIH / Xeroderma pigmentosum"
+  },
+  {
+   "t": "Bất thường không tăng độ giòn, trichostasis spinulosa, pili multigemini, phong hóa thân tóc và rậm lông"
+  }
+ ],
+ "points": [
+  {
+   "q": "Nhóm dày sừng nang lông gây sẹo (Scarring follicular keratosis) gồm những thể nào?",
+   "a": "Atrophoderma vermiculata: teo da dạng tổ ong ở má từ nhỏ, hiếm khi gây rụng tóc sẹo da đầu. Keratosis pilaris atrophicans faciei (ulerythema oophryogenes): ban đỏ và nút sừng phá hủy nửa ngoài lông mày từ nhũ nhi, không điển hình tổn thương da đầu. Keratosis follicularis spinulosa decalvans (KFSD): di truyền liên kết X tại Xp22.1 (đột biến gen SSAT) hoặc trội NST thường; dày sừng nang lông lan tỏa kèm rụng tóc sẹo tiến triển, sợ ánh sáng, viêm mắt và dày sừng lòng bàn tay chân."
+  },
+  {
+   "q": "Đặc điểm rụng tóc trong giang mai thứ phát và nhiễm HIV?",
+   "a": "Giang mai thứ phát gây rụng tóc kiểu 'gặm nhấm' (moth-eaten) hoặc lan tỏa ở ~10% bệnh nhân; mô bệnh học tăng catagen/telogen và thâm nhiễm lympho quanh hành tóc giống rụng tóc từng mảng nhưng có thêm tương bào, thâm nhiễm lympho vùng eo (isthmus) và cụm lympho cạnh hành tóc. HIV thường gây rụng tóc telogen (do HIV, nhiễm trùng, thiếu dinh dưỡng, thuốc ức chế protease như indinavir), lông mi dài bất thường (trichomegaly) ở giai đoạn tiến triển (thoái lui khi điều trị ARV) và duỗi thẳng tóc ở bệnh nhân da đen."
+  },
+  {
+   "q": "Cơ chế và biểu hiện của vô mao dạng sẩn (Papular atrichia)?",
+   "a": "Di truyền lặn NST thường do đột biến vùng ngón tay kẽm của gen hairless (hr). Trẻ sinh ra có tóc bình thường rồi rụng không mọc lại, mất sạch lông mày, mi, nách, mu; từ 1–10 tuổi mọc nhiều sẩn sừng nhỏ (nang thượng bì sừng hóa thành dày) kèm vệt giảm sắc tố trên da đầu; răng, móng, tiết mồ hôi bình thường. Cơ chế: cuối pha anagen đầu tiên, hành tóc và bao rễ apoptosis sớm và ồ ạt, tách khỏi nhú bì khiến nang mất khả năng chu chuyển. Đột biến thụ thể vitamin D (còi xương phụ thuộc vitamin D typ II) gây kiểu hình tương tự."
+  },
+  {
+   "q": "Phân biệt các hội chứng vô mao và thiểu mao di truyền đặc trưng khác?",
+   "a": "Loạn sản ngoại bì còn tiết mồ hôi (Hidrotic ED): đột biến GJB6 (connexin 30), vô mao kèm dày sừng lòng bàn tay chân và móng dày đổi màu. Loạn sản ngoại bì giảm tiết mồ hôi (Hypohidrotic ED): liên kết X (ectodysplasin) hoặc trội NST thường (thụ thể ectodysplasin), tóc mảnh thưa, bất thường răng, không có tuyến mồ hôi. Hypotrichosis simplex khu trú da đầu: trội NST thường, đột biến CDSN (corneodesmosin, 6p21.3). Hội chứng Marie–Unna (8p): tóc thô cứng thời thơ ấu rồi rụng kiểu hói nam Hamilton VIII, mất lông mày/mi bẩm sinh."
+  },
+  {
+   "q": "Các thuật ngữ bệnh học thân tóc quan trọng trong Bảng 66.6?",
+   "a": "Trichoclasis: gãy 'cành tươi' khi lớp biểu bì chỉ bong rách một phần. Trichoschisis: gãy ngang sạch qua thân tóc, điển hình trong trichothiodystrophy. Trichoptilosis: chẻ ngọn. Pohl–Pinkus constriction: vùng thắt hẹp dọc thân tóc do suy giảm sinh lý thoáng qua hoặc thuốc độc tế bào, tương đương đường Beau. Bubble hair: bọt khí trong vỏ tóc do nhiệt độ cao/ngọn lửa. Hair casts (pseudonits): ống trụ keratin từ bao rễ trong trượt tự do trên thân tóc, cần phân biệt với trứng chấy (nit) bám chặt."
+  },
+  {
+   "q": "Đặc điểm di truyền, hình thái và điều trị tóc chuỗi hạt (Monilethrix)?",
+   "a": "Di truyền trội NST thường do đột biến gen keratin tóc hHb1 và hHb6 (biến thể lặn có trợt da đầu do đột biến desmoglein 4). Thân tóc có các nốt hình elip cách nhau 0,7–1 mm xen kẽ đoạn thắt hẹp giống con ky, kèm dày sừng nang lông vùng gáy và chẩm, tóc gãy ngắn. Cần phân biệt với pseudomonilethrix (biến tạo do kẹp nhíp hoặc ép hai lam kính). Retinoid đường uống giúp giảm dày sừng nang lông và tăng độ dài tóc nhưng hiệu quả hồi phục khi ngừng thuốc."
+  },
+  {
+   "q": "Đặc điểm tóc xoắn (Pili torti), hội chứng Menkes và hội chứng Björnstad?",
+   "a": "Pili torti có thân tóc dẹt, xoay 180° quanh trục dọc thành 3–5 vòng xoắn ở khoảng cách không đều, ánh lấp lánh dưới ánh sáng phản xạ. Hội chứng Menkes: lặn liên kết X (Xq12-q13), đột biến gen Cu2+-transporting ATPase alpha (cùng gen với hội chứng sừng chẩm), rối loạn hấp thu đồng ruột gây tổn thương não/co giật sớm; 43% nữ mang gen có pili torti. Hội chứng Björnstad: lặn NST thường do đột biến BC1SL/BCS1L (2q33) ảnh hưởng phức hợp hô hấp ty thể, gây pili torti kèm điếc tiếp nhận thần kinh."
+  },
+  {
+   "q": "Chẩn đoán và cơ chế bệnh sinh của hội chứng Netherton (Tóc tre)?",
+   "a": "Di truyền lặn NST thường do đột biến gen SPINK5 (5q32) mã hóa chất ức chế serine protease LEKTI. Thiếu LEKTI làm tăng phân hủy desmoglein 1, desmocollin 1 và filaggrin, gây hàng rào da suy yếu với biểu hiện vảy cá vòng xoắn (ichthyosis linearis circumflexa) hoặc viêm da cơ địa tăng IgE. Soi kính hiển vi quang học tìm trichorrhexis invaginata: cắt tóc sát da đầu, khảo sát ít nhất 100 sợi nhiều lần trước khi loại trừ; đoạn gốc sau gãy giống 'đế đặt bóng golf' (golf tee); lấy mẫu lông mày giúp xác nhận chẩn đoán."
+  },
+  {
+   "q": "Các thể lâm sàng và nguyên nhân của nứt gãy tóc dạng nốt (Trichorrhexis nodosa)?",
+   "a": "Là đáp ứng với chấn thương khiến tế bào biểu bì vỡ và xơ vỏ tóc bung tỏa tạo nút; gãy ngang qua nút cho đầu gần giống chổi quét ống khói. Nguyên nhân bẩm sinh hiếm gặp gồm argininosuccinic aciduria (thiếu men argininosuccinase, chậm phát triển trí tuệ) và thiểu mao lặn NST thường khu trú (đột biến DSG4). Ba thể mắc phải chính: thể đầu xa (hay gặp, giống gàu/chấy), thể đầu gần (gặp ở phụ nữ gốc Phi-Caribe, liên quan hội chứng thoái hóa nang lông gây rụng tóc sẹo trung tâm) và thể khu trú (Sabouraud)."
+  },
+  {
+   "q": "Cơ chế di truyền và điểm khác biệt cốt lõi giữa Trichothiodystrophy (TTD) và Xeroderma pigmentosum (XP)?",
+   "a": "TTD đặc trưng bởi tóc giòn thiếu lưu huỳnh, gãy ngang sạch (trichoschisis) và hình ảnh dải sáng tối 'đuôi hổ' (tiger tail) dưới kính hiển vi phân cực chéo (nhạy nhưng không đặc hiệu tuyệt đối). Khoảng 50% ca nhạy cảm ánh sáng do đột biến ERCC2 (XPD, 19q), ERCC3 (XPB, 2q) hoặc TTD-A làm rối loạn phức hợp phiên mã/sửa chữa cắt bỏ nucleotide TFIIH. Khác với XP, khiếm khuyết sửa chữa DNA trong TTD KHÔNG làm tăng nguy cơ ung thư da."
+  },
+  {
+   "q": "Cơ chế quang học và tiên lượng của tóc vòng nhẫn (Pili annulati)?",
+   "a": "Là khiếm khuyết thân tóc KHÔNG tăng độ giòn (trừ trường hợp cực hiếm), di truyền trội NST thường liên kết vùng 12q. Dưới ánh sáng phản xạ, các dải bất thường sáng lấp lánh do chứa nhiều hốc khí trong vỏ tóc; ngược lại dưới kính hiển vi ánh sáng truyền qua, các dải chứa hốc khí này hiển thị thành dải tối xen kẽ dải sáng bình thường. Cần phân biệt với pseudo-pili annulati (thân tóc xoắn bán phần thiết diện elip). Bệnh có tiên lượng tốt, không nặng lên theo tuổi."
+  },
+  {
+   "q": "Nguyên tắc soi tóc len (Woolly hair) và các hội chứng tim – da liên quan?",
+   "a": "Tóc len ở người không phải gốc Phi cần đánh giá bằng kính hiển vi quang học trên quần thể ít nhất 20–50 sợi (vì SEM chỉ xem được vài sợi đơn lẻ nên dễ sai lệch). Hai hội chứng di truyền lặn NST thường gồm tóc len, dày sừng lòng bàn tay chân và bệnh cơ tim là bệnh Naxos (đột biến gen plakoglobin) và bệnh Carvajal (đột biến gen desmoplakin). Tóc len mắc phải có thể gặp trong rụng tóc kiểu mẫu hoặc do thuốc (valproate, retinoid)."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và cơ chế của hội chứng tóc không chải được (Uncombable hair syndrome)?",
+   "a": "Còn gọi là spun-glass hair hoặc pili trianguli et canaliculi, thường di truyền trội NST thường, khởi phát từ 3 tháng đến 12 tuổi. Tóc màu vàng bạc, mọc đủ nhưng xù rối không thể chải phẳng, lông mày/mi bình thường và có xu hướng cải thiện theo tuổi. Cơ chế: nhú bì dị dạng làm bao rễ trong hóa cứng sớm theo thiết diện tam giác trước khi sợi tóc cứng lại, tạo thiết diện tam giác và rãnh dọc (pili canaliculi gặp ở 100% ca)."
+  },
+  {
+   "q": "Nhận diện hội chứng tóc anagen lỏng lẻo (Loose anagen hair syndrome)?",
+   "a": "Thường gặp ở bé gái tóc sáng màu 2–9 tuổi, di truyền trội NST thường; tóc thưa không đều dễ nhầm rụng tóc từng mảng nhưng nghiệm pháp kéo tóc lấy ra nhiều sợi rất dễ và không đau. Liên quan sừng hóa sớm lớp Huxley và Henle của bao rễ trong (có thể do đột biến keratin K6irs). Trichogram cho 98–100% tóc anagen; soi sợi tóc nhổ thấy mất bao rễ và lớp biểu bì gần hành tóc nhăn nheo như 'bít tất tụt' (floppy sock). Thường tự cải thiện theo tuổi."
+  },
+  {
+   "q": "Quản lý Trichostasis spinulosa, Pili multigemini và rậm lông lanugo bẩm sinh?",
+   "a": "Trichostasis spinulosa là sự ứ đọng tới 50 lông tơ telogen trong nút sừng nang lông tuyến bã ở người lớn tuổi, giống mụn đầu đen; thuốc tiêu sừng ít tác dụng, điều trị hiệu quả nhất là acid retinoic (tretinoin) bôi tại chỗ. Pili multigemini là dị tật 2–8 mầm tóc và nhú bì chui chung qua một ống nang lông (chủ yếu vùng hàm), dễ gây nốt viêm tái phát để lại sẹo; nhổ tóc sẽ mọc lại. Hypertrichosis lanuginosa bẩm sinh (trội NST thường) đặc trưng bởi lông tơ bào thai tồn tại suốt đời toàn thân trừ lòng bàn tay chân."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bé trai 5 tuổi có dày sừng nang lông lan tỏa từ nhũ nhi, kèm rụng tóc có sẹo tiến triển ở da đầu, lông mày, lông mi, sợ ánh sáng, viêm mắt và dày sừng lòng bàn tay chân. Khai thác phả hệ cho thấy kiểu di truyền liên kết X tại vùng Xp22.1. Chẩn đoán và đột biến gen phù hợp nhất là:",
+   "o": [
+    "Atrophoderma vermiculata do đột biến gen COL17A1",
+    "Keratosis pilaris atrophicans faciei do đột biến gen CDSN",
+    "Keratosis follicularis spinulosa decalvans do đột biến gen SSAT",
+    "Hội chứng Moynahan do đột biến gen lamin A"
+   ],
+   "a": 2,
+   "e": "Keratosis follicularis spinulosa decalvans (KFSD) gây dày sừng nang lông lan tỏa, rụng tóc sẹo tiến triển (da đầu, mày, mi), sợ ánh sáng, viêm mắt, dày sừng lòng bàn tay chân và di truyền liên kết X do đột biến gen SSAT tại Xp22.1. Atrophoderma vermiculata chủ yếu teo da tổ ong ở má; ulerythema oophryogenes khu trú lông mày.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "In some families it is inherited in an X-linked fashion with a mutation in the spermidine/spermine N(1)acetyltransferase gene (SSAT) at Xp22.1... The clinical presentation includes extensive keratosis pilaris and progressive cicatricial alopecia... involving eyebrows and eyelashes as well as the scalp. Other features may include facial erythema, photophobia and ophthalmitis, and palmar–plantar keratoderma"
+  },
+  {
+   "q": "Một nam thanh niên 26 tuổi đến khám vì rụng tóc kiểu 'gặm nhấm' (moth-eaten) loang lổ vùng thái dương – chẩm, dễ nhầm với rụng tóc từng mảng. Sinh thiết da đầu cho thấy tăng số lượng nang catagen/telogen và thâm nhiễm lympho quanh hành tóc. Đặc điểm mô bệnh học nào sau đây giúp phân biệt ca này theo hướng giang mai thứ phát?",
+   "o": [
+    "Thâm nhiễm lympho vùng eo, cụm lympho cạnh hành tóc và hiện diện tương bào",
+    "Bạch cầu ái toan quanh mạch máu kèm sừng hóa sớm lớp Huxley và Henle",
+    "Thoái hóa hóa lỏng lớp đáy thượng bì kèm lắng đọng mucin rõ ở trung bì",
+    "Nang thượng bì sừng hóa thành dày thay thế hoàn toàn phần dưới nang tóc"
+   ],
+   "a": 0,
+   "e": "Rụng tóc giang mai thứ phát có tăng catagen/telogen và thâm nhiễm quanh hành giống rụng tóc từng mảng nhưng có thêm thâm nhiễm lympho vùng eo (isthmus), cụm lympho cạnh hành tóc và tương bào trong đám thâm nhiễm. Sừng hóa sớm Huxley/Henle gặp ở tóc anagen lỏng lẻo; nang sừng thành dày gặp ở vô mao dạng sẩn.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Additional features in syphilis include lymphocytic infiltration of the isthmus region, parabulbar lymphoid aggregates and the presence of plasma cells within the infiltrate."
+  },
+  {
+   "q": "Một bé gái 4 tuổi sinh ra có tóc bình thường nhưng rụng sạch trong vài tháng đầu đời và không mọc lại, mất hoàn toàn lông mày, lông mi và lông toàn thân. Từ năm 2 tuổi trẻ nổi nhiều sẩn sừng nhỏ màu da ở mặt, cổ và da đầu; răng, móng và tiết mồ hôi bình thường. Sinh thiết sẩn cho thấy nang sừng thành dày. Bệnh cảnh này gây ra bởi khiếm khuyết nào?",
+   "o": [
+    "Đột biến gen GJB6 mã hóa protein liên kết khe connexin 30",
+    "Đột biến vùng ngón tay kẽm của gen hairless (hr) hoặc gen thụ thể vitamin D",
+    "Đột biến gen ectodysplasin làm rối loạn tín hiệu giữa các tế bào ngoại bì",
+    "Đột biến gen SPINK5 gây mất chất ức chế serine protease LEKTI"
+   ],
+   "a": 1,
+   "e": "Vô mao dạng sẩn (papular atrichia) di truyền lặn do đột biến vùng ngón tay kẽm của gen hairless (hr); đột biến gen thụ thể vitamin D (còi xương phụ thuộc vitamin D typ II) tạo kiểu hình lâm sàng và mô học tương tự. GJB6 gây loạn sản ngoại bì còn tiết mồ hôi; ectodysplasin gây loạn sản giảm tiết mồ hôi; SPINK5 gây hội chứng Netherton.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "This rare, autosomal recessive syndrome is associated with mutations in the zinc finger domain of the hairless gene... Furthermore, mutations in the gene for the vitamin D receptor, causing vitamin D-dependent rickets, Type II, cause a similar clinical and histological phenotype in some families"
+  },
+  {
+   "q": "Một bệnh nhân trưởng thành có tiền sử tóc thô, cứng như dây thép từ nhỏ, lông mày và lông mi không có từ lúc sinh; sau tuổi dậy thì tóc rụng dần vùng trán – đỉnh đầu tạo hình ảnh giống rụng tóc androgen giai đoạn VIII theo Hamilton, chỉ còn rải rác vài sợi tóc thô xoắn. Đặc điểm này phù hợp nhất với hội chứng nào?",
+   "o": [
+    "Loạn sản ngoại bì còn tiết mồ hôi (Hidrotic ectodermal dysplasia)",
+    "Thiểu mao do pha anagen ngắn (Short anagen syndrome)",
+    "Thiểu mao đơn thuần khu trú da đầu (Hypotrichosis simplex of scalp)",
+    "Thiểu mao di truyền Marie–Unna (Marie–Unna hereditary hypotrichosis)"
+   ],
+   "a": 3,
+   "e": "Hội chứng Marie–Unna đặc trưng bởi tóc thô cứng thời thơ ấu, mất lông mày/mi/lông thân bẩm sinh, sau đó rụng tóc tiến triển ở vùng trán, giữa đầu và đỉnh đầu giống hói nam Hamilton giai đoạn VIII. Thiểu mao đơn thuần khu trú da đầu vẫn mọc bình thường lông mày và lông thân.",
+   "kp": 3,
+   "lvl": "hieu",
+   "ev": "the hair in affected individuals is typically coarse and wiry in early childhood and is then progressively lost during childhood and early adulthood... The hair loss predominantly affects the frontal, mid-scalp and vertex regions and ultimately may resemble Hamilton stage VIII androgenetic alopecia... The eyelashes, eyebrows and body hair are typically absent from birth"
+  },
+  {
+   "q": "Khi khảo sát thân tóc dưới kính hiển vi, dấu hiệu 'Pohl–Pinkus constriction' (vùng thắt hẹp dọc thân tóc) phản ánh cơ chế nào sau đây?",
+   "o": [
+    "Gãy cành tươi khi lớp biểu bì chỉ bị bong rách một phần liên tục với vết nứt",
+    "Suy giảm sinh lý thoáng qua trong quá trình mọc tóc hoặc dùng thuốc độc tế bào",
+    "Hình thành bọt khí trong vỏ tóc do tiếp xúc nhiệt độ cao hoặc ngọn lửa trực tiếp",
+    "Ống trụ keratin từ bao rễ trong trượt tự do quanh phần gần của thân tóc"
+   ],
+   "a": 1,
+   "e": "Pohl–Pinkus constriction là vùng thắt hẹp trên thân tóc do suy giảm sinh lý thoáng qua hoặc thuốc độc tế bào (chưa đủ mức gây rụng tóc telogen/anagen), tương đương đường Beau ở móng. Các phương án còn lại mô tả lần lượt trichoclasis, bubble hair và hair casts.",
+   "kp": 4,
+   "lvl": "nho",
+   "ev": "Zone of constriction within the hair shaft, possibly due to transient physiological compromise of hair growth; comparable with a Beau’s line... Period of ill health or cytotoxic medication, where not sufficient to precipitate telogen effluvium or anagen effluvium"
+  },
+  {
+   "q": "Một bé trai 7 tuổi đến khám vì tóc gãy ngắn toàn bộ da đầu kèm các sẩn dày sừng nang lông rõ rệt ở vùng gáy và chẩm. Soi tóc dưới kính hiển vi quang học thấy thân tóc có các nốt phình hình elip cách đều nhau khoảng 0,8 mm xen kẽ các đoạn thắt hẹp có khía dọc. Nhận định nào sau đây đúng nhất về bệnh lý này?",
+   "o": [
+    "Thường di truyền lặn NST thường do đột biến gen lamin A",
+    "Có thể khẳng định bệnh nếu thấy thân tóc dẹt ép chồng lên nhau giữa hai lam kính",
+    "Liên quan đột biến keratin tóc hHb1/hHb6 và có thể cải thiện tạm thời với retinoid uống",
+    "Không bao giờ ảnh hưởng đến lông mày, lông mi hoặc lông toàn thân"
+   ],
+   "a": 2,
+   "e": "Monilethrix thường di truyền trội NST thường do đột biến gen keratin tóc hHb1 và hHb6, và retinoid uống mang lại cải thiện hồi phục (giảm dày sừng nang lông, giảm dạng chuỗi hạt). Ép giữa hai lam kính gây biến tạo pseudomonilethrix; bệnh vẫn có thể ảnh hưởng lông mày, lông mi và lông thân.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "The abnormality is attributable to mutations in the genes coding for the human hair keratins hHb1 and hHb6... Three reports support the use of oral retinoids, providing a reversible benefit"
+  },
+  {
+   "q": "Một bé trai 6 tháng tuổi nhập viện vì chậm phát triển và co giật nặng; khám thấy tóc nhạt màu, mảnh và gãy ngắn, soi kính hiển vi thấy thân tóc dẹt xoay 180° quanh trục dọc thành 3–5 vòng xoắn. Mẹ của trẻ không triệu chứng thần kinh nhưng soi tóc cũng phát hiện vài sợi xoắn tương tự. Cơ chế nền tảng phù hợp nhất là:",
+   "o": [
+    "Rối loạn vận chuyển đồng ở ruột do đột biến gen ATPase vận chuyển Cu2+ trên Xq",
+    "Rối loạn protein phức hợp hô hấp ty thể do đột biến gen BCS1L trên 2q33",
+    "Thiếu hụt enzym argininosuccinase gây rối loạn chu trình urê và amino acid niệu",
+    "Khiếm khuyết yếu tố phiên mã TFIIH làm giảm sửa chữa DNA và thiếu lưu huỳnh tóc"
+   ],
+   "a": 0,
+   "e": "Hội chứng Menkes di truyền lặn liên kết X (43% phụ nữ mang gen có pili torti), do đột biến gen mã hóa protein Cu2+ transporting ATPase alpha gây rối loạn vận chuyển đồng ruột và tổn thương não. BCS1L gây hội chứng Björnstad (điếc tiếp nhận); argininosuccinase gây trichorrhexis nodosa; TFIIH gây trichothiodystrophy.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Light-coloured, twisted hair is a manifestation of a hereditary defect of intestinal copper transport; the inheritance is of sex-linked recessive type... X-linked recessive carried on Xq12-q13... Mutation in gene encoding the Cu2+ transporting ATPase, alpha protein... Pili torti in 43% of obligate female carriers"
+  },
+  {
+   "q": "Một bé gái 3 tuổi có ban đỏ bong vảy đa vòng di chuyển với viền sừng di chuyển kiểu vảy cá vòng xoắn (ichthyosis linearis circumflexa), IgE huyết thanh tăng cao và tóc ngắn, khô, dễ gãy. Bạn nghi ngờ hội chứng Netherton và cần lấy mẫu soi kính hiển vi quang học tìm 'tóc tre'. Cách lấy mẫu và đánh giá chuẩn xác nhất là:",
+   "o": [
+    "Nhổ khoảng 20 sợi tóc vùng đỉnh để giữ nguyên hành tóc và khảo sát bằng kính hiển vi điện tử quét",
+    "Cắt đoạn thân tóc ở phía ngọn rồi soi 20 sợi trong một lần duy nhất để loại trừ chẩn đoán",
+    "Chỉ dựa vào sinh thiết da đầu thường quy nhuộm H&E vì soi thân tóc không phát hiện được tóc tre",
+    "Cắt tóc sát bề mặt da đầu và khảo sát ít nhất 100 sợi nhiều lần trước khi loại trừ"
+   ],
+   "a": 3,
+   "e": "Do tóc trong hội chứng Netherton rất giòn dễ gãy tại điểm lồng, phải cắt sát bề mặt da đầu thay vì nhổ; vì tỷ lệ sợi mang dấu hiệu dao động theo thời gian, cần soi kính hiển vi quang học ít nhất 100 sợi ở nhiều thời điểm khác nhau trước khi kết luận âm tính.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "As Netherton’s syndrome results in fragile hair, samples should be cut at the scalp surface... Because of this it is important that samples of at least 100 hairs are carefully examined on several occasions before a definite negative is asserted."
+  },
+  {
+   "q": "Một phụ nữ 34 tuổi gốc Phi-Caribe đến khám vì tóc vùng đỉnh – giữa da đầu ngắn, khô giòn toàn bộ, kèm biểu hiện rụng tóc sẹo trung tâm tiến triển dù không thấy phản ứng viêm rõ trên lâm sàng. Soi kính hiển vi quang học thấy nhiều nốt nứt dọc biểu bì ở đoạn gần thân tóc kèm các sợi xơ vỏ bung tỏa và chẻ ngọn nhiều. Bệnh cảnh này phù hợp nhất với:",
+   "o": [
+    "Trichorrhexis nodosa thể đầu xa đơn thuần do chải tóc kéo dài",
+    "Trichorrhexis nodosa thể đầu gần liên quan hội chứng thoái hóa nang lông",
+    "Trichorrhexis invaginata thứ phát sau khiếm khuyết gen SPINK5",
+    "Trichorrhexis nodosa thể khu trú (Sabouraud) ở vùng râu hoặc một vùng da đầu"
+   ],
+   "a": 1,
+   "e": "Thể toàn thân gặp ở phụ nữ gốc Phi-Caribe gọi là trichorrhexis nodosa đầu gần (proximal trichorrhexis nodosa) với tóc ngắn giòn toàn bộ và có thể kết hợp hội chứng thoái hóa nang lông gây rụng tóc sẹo trung tâm không kèm viêm rầm rộ.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "There is a generalized variant seen in Afro-Caribbean women called proximal trichorrhexis nodosa... There may be an association with the follicular degeneration syndrome where there is a central scarring alopecia in the absence of an overt inflammatory process"
+  },
+  {
+   "q": "Một bệnh nhi có tóc thưa ngắn, giòn gãy, gãy ngang sạch (trichoschisis), hàm lượng lưu huỳnh trong tóc thấp, vảy cá bẩm sinh, chậm phát triển và nhạy cảm ánh sáng. Xét nghiệm di truyền phát hiện đột biến gen ERCC2 (XPD) ảnh hưởng đến phức hợp TFIIH. Khi tư vấn tiên lượng so với xeroderma pigmentosum (XP), điểm khác biệt quan trọng nhất là:",
+   "o": [
+    "Bệnh nhân có nguy cơ ung thư da cao tương đương XP nhưng không bao giờ có biểu hiện thần kinh – ngoại bì",
+    "Đột biến ERCC2 trong bệnh này chỉ ảnh hưởng phiên mã mà không gây tổn thương DNA do tia UV",
+    "Dù có khiếm khuyết sửa chữa cắt bỏ nucleotide (NER), bệnh nhân không tăng nguy cơ ung thư da",
+    "Bất thường tóc sẽ tự biến mất hoàn toàn khi bước vào tuổi thiếu niên mà không cần tránh nắng"
+   ],
+   "a": 2,
+   "e": "Ở cả XP và TTD thể nhạy cảm ánh sáng đều có khiếm khuyết NER gây tổn thương DNA tích lũy do tia cực tím (lão hóa ánh sáng và loạn sản), nhưng trong XP dẫn đến ung thư da còn trong TTD thì không; ngoài ra TTD còn có thể gây thay đổi thần kinh – ngoại bì không gặp ở XP.",
+   "kp": 9,
+   "lvl": "hieu",
+   "ev": "Where defects in NER occur, there is cumulative photodamage to the DNA, which is clinically expressed as photoageing and dysplasia. In XP, this ultimately predisposes to skin cancer, but not in TTD. Equally, the genetic basis for TTD can result in neuroectodermal changes that are not part of XP."
+  },
+  {
+   "q": "Một thiếu niên 14 tuổi đến khám tình cờ phát hiện tóc có ánh lấp lánh với các dải sáng – tối xen kẽ dọc thân tóc, hoàn toàn không dễ gãy rụng. Khi đặt sợi tóc lên kính hiển vi ánh sáng truyền qua, vùng trông sáng dưới ánh sáng phản xạ lại hiện thành dải tối. Cơ chế tạo nên hình ảnh quang học này là:",
+   "o": [
+    "Các hốc chứa khí phân bố trong vỏ tóc làm đảo ngược tương phản giữa ánh sáng phản xạ và truyền qua",
+    "Thân tóc xoắn 180 độ theo chu kỳ làm thay đổi góc khúc xạ ánh sáng phân cực chéo",
+    "Hàm lượng lưu huỳnh giảm từng đoạn khiến sợi xơ vỏ tóc uốn sóng hình sin đều đặn",
+    "Nút phình và đoạn thắt hẹp xen kẽ đều đặn dọc chiều dài thân tóc làm gãy khúc tia sáng"
+   ],
+   "a": 0,
+   "e": "Trong pili annulati, các hốc khí trong vỏ tóc phản xạ ánh sáng tạo dải sáng khi quan sát bằng mắt thường/ánh sáng phản xạ nhưng lại cản sáng thành dải tối dưới kính hiển vi ánh sáng truyền qua. Xoắn 180 độ là pili torti; giảm lưu huỳnh uốn sóng sin là trichothiodystrophy; nút và đoạn thắt là monilethrix.",
+   "kp": 10,
+   "lvl": "hieu",
+   "ev": "With the light microscope the abnormal dark bands alternating with normal light bands are reversed. The bright appearance of the abnormal bands in reflected light is caused by air spaces in the cortex"
+  },
+  {
+   "q": "Một bệnh nhân 19 tuổi có mái tóc xoắn tít dạng 'tóc len' (woolly hair) từ nhỏ kèm dày sừng lòng bàn tay chân lan tỏa và bệnh cơ tim. Ngoài bệnh Naxos (đột biến gen plakoglobin), bệnh cảnh này cần phân biệt với hội chứng nào có kiểu hình tương tự và đột biến gen tương ứng?",
+   "o": [
+    "Hội chứng Björnstad do đột biến gen BCS1L",
+    "Hội chứng Marie–Unna do bất thường vùng 8p",
+    "Hội chứng Netherton do đột biến gen SPINK5",
+    "Bệnh Carvajal do đột biến gen desmoplakin"
+   ],
+   "a": 3,
+   "e": "Bệnh Carvajal có kiểu hình tương tự bệnh Naxos gồm tóc len, dày sừng lòng bàn tay chân và bệnh cơ tim, di truyền lặn NST thường do đột biến gen desmoplakin (trong khi Naxos do đột biến plakoglobin). Björnstad gây điếc tiếp nhận; Netherton gây vảy cá và tóc tre.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "The phenotype is similar to Naxos disease, with woolly hair, palmar–plantar keratoderma and cardiomyoathy. Carvajal disease is a recessive disorder due to a mutation in the gene for desmoplakin"
+  },
+  {
+   "q": "Một bé trai 4 tuổi có mái tóc màu vàng bạc mọc đủ số lượng nhưng dựng đứng, xù rối dữ dội và hoàn toàn không thể chải phẳng; lông mày và lông mi hoàn toàn bình thường. Soi kính hiển vi ánh sáng với bộ lọc phân cực cho thấy rãnh dọc trên các sợi tóc kèm thiết diện cắt ngang hình tam giác. Cơ chế bệnh sinh chính của hội chứng này là:",
+   "o": [
+    "Sừng hóa sớm lớp Huxley và Henle làm bao rễ trong lỏng lẻo và tuột khỏi hành tóc",
+    "Nhú bì dị dạng làm bao rễ trong hóa cứng sớm theo hình tam giác trước khi sợi tóc cứng lại",
+    "Chết theo chương trình ồ ạt vùng hành tóc và tách khỏi nhú bì ở cuối pha anagen đầu tiên",
+    "Mất liên kết desmosome của tế bào vỏ tóc và thân tóc do đột biến gen desmoglein 4"
+   ],
+   "a": 1,
+   "e": "Trong hội chứng tóc không chải được (pili trianguli et canaliculi), nhú bì dị dạng làm thay đổi hình dạng bao rễ trong, khiến bao rễ trong hóa cứng trước sợi tóc bên trong theo thiết diện tam giác và tạo khuôn tương ứng cho thân tóc. Sừng hóa sớm Huxley/Henle là cơ chế của loose anagen syndrome.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "suggested that the misshapen dermal papilla alters the shape of... the internal root sheath, which hardens (before the hair within) in a triangular cross-sectional shape; the hair then hardens into a shape complementing the root sheath."
+  },
+  {
+   "q": "Một bé gái 5 tuổi tóc vàng nhạt đến khám vì mảng tóc thưa dài không đều, dễ nhầm với rụng tóc từng mảng. Nghiệm pháp kéo tóc (hair-pull test) lấy được nhiều sợi tóc một cách nhẹ nhàng và không đau. Soi kính hiển vi sợi tóc vừa nhổ thấy hình ảnh đặc trưng nhất là:",
+   "o": [
+    "Toàn bộ là tóc telogen dạng chùy có ống trụ keratin trượt tự do trên thân tóc",
+    "Thân tóc gãy ngang sạch tại vùng thiếu lưu huỳnh kèm dải sáng tối xen kẽ",
+    "98–100% tóc anagen mất bao rễ kèm lớp biểu bì gần hành tóc nhăn nheo kiểu 'bít tất tụt'",
+    "Thân tóc có nhiều hốc khí nhỏ trong lớp vỏ và hai rãnh dọc hình tam giác"
+   ],
+   "a": 2,
+   "e": "Trong hội chứng tóc anagen lỏng lẻo, trichogram cho 98–100% tóc anagen; soi sợi tóc nhổ thấy mất bao rễ (hoặc chỉ còn một mẩu lộn ngược nhỏ) và lớp biểu bì cạnh hành tóc nhăn nheo tạo hình ảnh 'bít tất tụt' (floppy sock).",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Microscopy of plucked hair may show ruffling of the cuticle adjacent to the anagen bulb, giving the appearance of a ‘floppy sock’... The root sheath is absent or there may be a small everted remnant... Trichograms show 98–100% anagen hairs."
+  },
+  {
+   "q": "Một người đàn ông 65 tuổi có nhiều thương tổn dạng nhân mụn đầu đen nổi gồ trên mũi và má; soi bằng kính lúp thấy các chùm lông tơ mảnh nhô ra từ nút sừng nang lông. Trong điều trị tình trạng trichostasis spinulosa này, biện pháp bôi tại chỗ nào có hiệu quả cao nhất theo Rook?",
+   "o": [
+    "Acid retinoic (tretinoin) bôi tại chỗ",
+    "Các chế phẩm tiêu sừng thông thường",
+    "Corticosteroid hoạt lực cao bôi tại chỗ",
+    "Thuốc kháng nấm nhóm azole bôi tại chỗ"
+   ],
+   "a": 0,
+   "e": "Trong trichostasis spinulosa, các chế phẩm tiêu sừng ít giá trị; phương pháp điều trị hiệu quả nhất là acid retinoic (tretinoin) bôi tại chỗ sử dụng tương tự phác đồ điều trị trứng cá.",
+   "kp": 14,
+   "lvl": "nho",
+   "ev": "Keratolytic preparations have often been recommended but we have found them of little value. The most effective treatment is topical retinoic acid"
+  }
+ ],
+ "imgq": []
+}

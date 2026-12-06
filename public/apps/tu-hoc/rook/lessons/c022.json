@@ -1,0 +1,364 @@
+{
+ "ch": 22,
+ "section": 2,
+ "title_vi": "Nguyên lý của liệu pháp quang động",
+ "title_en": "Principles of Photodynamic Therapy",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Trình bày cơ chế quang hóa, ba thành phần cốt lõi của liệu pháp quang động (PDT) và cơ sở tích tụ PpIX qua chu trình haem",
+  "Phân biệt đặc điểm dược động, chỉ định cấp phép của tiền thuốc tại chỗ (ALA, MAL) và các nguồn sáng/bước sóng (đỏ, xanh lam, ánh sáng ban ngày)",
+  "Xác định đúng chỉ định chính, chỉ định mở rộng và chống chỉ định của PDT tại chỗ dựa trên bằng chứng lâm sàng và đặc điểm tổn thương",
+  "Thực hiện đúng quy trình PDT quy ước, PDT ngoại trú lưu động và PDT ánh sáng ban ngày cùng lịch theo dõi sau điều trị",
+  "Nhận biết, dự phòng và xử trí các tác dụng bất lợi cấp tính (đau, nhiễm độc quang, dị ứng tiếp xúc) và mạn tính của PDT"
+ ],
+ "read": [
+  {
+   "t": "Cơ chế quang hóa, tác động miễn dịch và mạch máu của PDT (What is photodynamic therapy?)"
+  },
+  {
+   "t": "Lịch sử phát triển và PDT toàn thân so với tại chỗ (History and background)"
+  },
+  {
+   "t": "Tiền thuốc nhạy cảm ánh sáng và chu trình haem: ALA, MAL, PpIX (Photosensitisers)"
+  },
+  {
+   "t": "Nguồn sáng, bước sóng, cường độ bức xạ và tổng mật độ năng lượng (Light sources)"
+  },
+  {
+   "t": "Chỉ định chính, chỉ định khác và chống chỉ định (Indications and contraindications)"
+  },
+  {
+   "t": "Lựa chọn bệnh nhân và quy trình PDT quy ước, lưu động, ánh sáng ban ngày (Methodology and regimens)"
+  },
+  {
+   "t": "Tác dụng bất lợi cấp tính, đau, dị ứng tiếp xúc và tác dụng mạn tính (Adverse effects)"
+  },
+  {
+   "t": "Quản trị lâm sàng và các hướng phát triển mới (Clinical governance and What's new?)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Ba thành phần cốt lõi và cơ chế quang hóa của liệu pháp quang động (PDT)?",
+   "a": "PDT cần chất nhạy cảm ánh sáng khu trú tại mô, ánh sáng bước sóng thích hợp và oxy. Hoạt hóa tạo trạng thái đơn bội (trở về cơ bản sẽ phát huỳnh quang) rồi tam bội; phản ứng týp I chuyển H/e⁻, týp II chuyển năng lượng sang oxy tạo oxy đơn bội/ROS gây tổn thương màng tế bào, ty thể, nhân, apoptosis và hoại tử. Tác dụng mạch máu quan trọng hơn ở PDT toàn thân; PDT tại chỗ giảm tế bào Langerhans nhưng vẫn có độc tính tế bào sinh miễn dịch."
+  },
+  {
+   "q": "Cơ sở tích tụ protoporphyrin IX (PpIX) qua chu trình haem của ALA và MAL?",
+   "a": "ALA (ưa nước) và MAL (ưa mỡ, cần esterase tách chuỗi methyl) là tiền thuốc không gây nhạy cảm ánh sáng. Bôi lượng dư giúp bỏ qua bước giới hạn tốc độ ALA synthase và dừng ở bước giới hạn thứ hai tại ferrochelatase, làm PpIX tích tụ và đào thải trong 24–48 giờ. PpIX phát huỳnh quang đỏ thẫm dưới tia UVA (đèn Wood), tích tụ cao hơn ở mô bệnh do thay đổi tính thấm lớp sừng nhưng không đặc hiệu tuyệt đối (cũng tăng ở vảy nến, mụn cóc)."
+  },
+  {
+   "q": "Các chế phẩm tiền thuốc tại chỗ cấp phép và vai trò của PDT toàn thân?",
+   "a": "MAL 16% (Metvix/Metvixia) dùng cho AK mặt/da đầu (quy ước và ánh sáng ban ngày), bệnh Bowen và sBCC (hoặc nBCC khi phương pháp khác kém phù hợp). ALA dung dịch 20% (Levulan Kerastick) dùng ánh sáng xanh lam cho AK; ALA nhũ tương keo nano 8% (Ameluz) tăng độ sâu tích tụ PpIX; miếng dán ALA (Alacare) giới hạn tối đa 6 tổn thương AK mỏng. PDT toàn thân (porfimer-sodium, temoporfin) gây nhạy cảm ánh sáng kéo dài nhiều tuần, hiếm dùng ở da liễu trừ hội chứng Gorlin hoặc VIN diện rộng."
+  },
+  {
+   "q": "Phổ hấp thụ porphyrin, lựa chọn bước sóng và thông số nguồn sáng?",
+   "a": "Porphyrin có đỉnh Soret ~410 nm và các đỉnh nhỏ 500–650 nm. Ánh sáng xanh lam hoạt hóa mạnh in vitro nhưng chỉ xuyên 1–2 mm (chỉ đủ cho AK nông). Ánh sáng đỏ 630–635 nm xuyên 6–7 mm nên là chuẩn cho bệnh Bowen và sBCC. Đèn LED chiếu trường tới ~20 cm; cường độ bức xạ quá cao làm cạn kiệt oxy nhanh và >150 mW/cm² gây hiệu ứng nhiệt; thời điểm chiếu thường sau bôi tiền thuốc 3–6 giờ."
+  },
+  {
+   "q": "Chỉ định và hiệu quả của PDT trong dày sừng ánh sáng (AK)?",
+   "a": "Hiệu quả ~90% ở tháng 3 cho AK mỏng–trung bình vùng mặt/da đầu, thẩm mỹ vượt trội áp lạnh và 5-FU nhưng tái phát tới 19% sau 1 năm; Ameluz vượt trội Metvix ở AK dày hơn. Lý tưởng cho biến đổi trường rộng, vùng khó lành như cẳng chân và người ghép tạng (giảm AK mới, làm chậm SCC). Ngược lại, AK tăng sừng dày/đầu cực đáp ứng <50%, cần nạo trước hoặc tiền xử trí bằng 5-FU."
+  },
+  {
+   "q": "Phác đồ và kết quả của PDT trong bệnh Bowen?",
+   "a": "MAL PDT kết hợp LED đỏ 37,5 J/cm² gồm 2 lần cách nhau 1 tuần, lặp lại ở tháng 3 nếu chỉ đáp ứng một phần; sạch tổn thương 86–93% ở 3 tháng và duy trì 68–71% ở 2 năm. Ánh sáng xanh lục kém hiệu quả do không đủ độ xuyên sâu. Đây là lựa chọn ưu tiên cho tổn thương rộng, đa ổ hoặc ở cẳng chân khó lành thương; không chỉ định nếu có SCC xâm lấn."
+  },
+  {
+   "q": "Vai trò của PDT trong ung thư biểu mô tế bào đáy (BCC)?",
+   "a": "Dùng chu kỳ kép MAL hoặc Ameluz PDT ánh sáng đỏ; sBCC sạch 92–97% ở 3 tháng, tái phát 5 năm ~22% tương đương áp lạnh. Dù kém imiquimod về sạch khối u ở 12 tháng và 5 năm, PDT ít tác dụng phụ tại chỗ hơn. PDT chỉ dành cho BCC mỏng <2 mm; với BCC thể nốt mỏng <2 mm chỉ cân nhắc khi chống chỉ định phẫu thuật và phải nạo giảm thể tích trước. Không dùng cho BCC thể xơ cứng bì, thâm nhiễm hoặc nốt dày."
+  },
+  {
+   "q": "Các chỉ định khác và chống chỉ định của PDT tại chỗ?",
+   "a": "Bằng chứng tốt ở trứng cá viêm (giảm 54–68% tổn thương viêm nhưng hay gây nhiễm độc quang và mụn mủ vô khuẩn); mụn cóc kháng trị đáp ứng ~50% nhưng đau; không hiệu quả với vảy nến và không dự đoán được với porokeratosis. Chống chỉ định tuyệt đối: bệnh có khả năng di căn (SCC xâm lấn, u hắc tố) và porphyria. Thận trọng với BCC nhiễm sắc tố nặng (melanin hấp thụ ánh sáng đỏ), khối u vùng giữa mặt nguy cơ cao và khô da sắc tố."
+  },
+  {
+   "q": "Đánh giá bệnh nhân, bệnh đồng mắc và chuẩn bị tổn thương trước PDT?",
+   "a": "Cần khai thác đái tháo đường, suy giảm miễn dịch, suy tĩnh mạch ngoại biên và phù vùng thấp — khuyên dùng tất áp lực nếu có phù cẳng chân. Sinh thiết xác nhận BCC <2 mm và chụp ảnh nền ban đầu. Nếu tổn thương tăng sừng hoặc đóng vảy tiết, bôi paraffin mềm trắng (Vaseline) 1–3 ngày trước, sau đó nạo bỏ mảnh sừng bề mặt bằng curette vòng dùng một lần hoặc que đè lưỡi gỗ mà thường không cần gây tê."
+  },
+  {
+   "q": "Quy trình bôi tiền thuốc, băng bịt và chiếu xạ trong PDT quy ước?",
+   "a": "Bôi Metvix 16% hoặc Ameluz 8% dày ~1 mm phủ tổn thương kèm viền da lành 5–10 mm, băng bịt màng nhựa (Tegaderm) 3 giờ; nếu ở vùng hở cần phủ thêm băng cản UV/ánh sáng khả kiến (Mepore) tránh quang tẩy trắng sớm (Alacare dán 4 giờ không cần băng bịt thêm; Levulan không băng bịt). Sau ủ, lau sạch kem, dùng đèn Wood kiểm tra huỳnh quang dưới lâm sàng, lập trường chiếu gồm viền 5 mm và chiếu LED đỏ chuẩn 37,5 J/cm² (~80 mW/cm², 8–17 phút)."
+  },
+  {
+   "q": "Đặc điểm PDT ngoại trú lưu động và PDT ánh sáng ban ngày?",
+   "a": "PDT ngoại trú lưu động (như Ambulight LED đỏ ~7 mW/cm²) chiếu kéo dài cường độ rất thấp cho tối đa 3 tổn thương <2,4 cm không quá cong, giảm đau và không thua kém PDT quy ước. PDT ánh sáng ban ngày chủ yếu dùng phổ xanh lam cho AK mặt/da đầu: bôi kem chống nắng hấp thụ SPF50 lên toàn vùng hở trước 15 phút, nạo tổn thương, bôi MAL/ALA không băng bịt, phơi ánh sáng ban ngày trong vòng 30 phút và liên tục 2 giờ (dùng được cả ngày nhiều mây hoặc cạnh cửa sổ)."
+  },
+  {
+   "q": "Lịch điều trị, chăm sóc sau chiếu xạ và theo dõi sau PDT?",
+   "a": "Phác đồ chuẩn gồm 1 buổi cho AK và 2 buổi cách 1 tuần cho bệnh Bowen và sBCC. Giữ vùng điều trị tránh nắng trực tiếp 24–48 giờ vì PpIX còn tiếp tục tích tụ gây nhạy cảm ánh sáng. Tái khám ở mốc 3 tháng: nếu không đáp ứng hoặc đáp ứng một phần thì lặp lại chu kỳ 2 buổi cách 1 tuần (kể cả AK); đánh giá tiếp ở 6 tháng và lưu ý tỷ lệ tái phát ở Bowen/BCC tới 1/4 số ca sau 5 năm."
+  },
+  {
+   "q": "Tác dụng bất lợi cấp tính và chiến lược kiểm soát đau trong PDT?",
+   "a": "Đỏ da đạt đỉnh sau 1 giờ và kéo dài 7–10 ngày; phù quanh hốc mắt giảm khi kê thêm gối ngủ 48 giờ; mày đay tại chỗ không giảm với kháng histamine, trong khi corticosteroid tại chỗ giúp giảm viêm mà không giảm hiệu quả. Đau nặng gặp ở 16–20% ca (đỉnh vài phút đầu, giảm nhanh khi ngừng chiếu): xịt nước lạnh, quạt/làm mát khí cưỡng bức, tạm ngừng chiếu hoặc phong bế thần kinh giúp giảm đau; EMLA, tetracaine, capsaicin, morphine không hiệu quả; 22% ca có thể tăng huyết áp."
+  },
+  {
+   "q": "Viêm da tiếp xúc dị ứng với tiền thuốc và tác dụng mạn tính của PDT?",
+   "a": "Viêm da tại chỗ sau nhiều lần điều trị vùng rộng cần nghi ngờ dị ứng tiếp xúc với ALA hoặc MAL và làm thử nghiệm áp da để tránh viêm da toàn thân nếu tiếp tục PDT; phản ứng chéo giữa ALA và MAL không phải luôn xảy ra. Metvix và Ameluz có dầu lạc nên lưu ý bệnh nhân dị ứng lạc cực nặng. Tác dụng mạn tính hiếm gặp: sẹo <1% (chủ yếu sẹo teo), milia, ly móng do ánh sáng, rối loạn sắc tố, thay đổi lông tóc; chưa có bằng chứng sinh ung thư ở người."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong cơ chế quang hóa của liệu pháp quang động (PDT), phản ứng quang oxy hóa týp II tạo ra tác nhân gây độc tế bào chủ yếu nào sau đây?",
+   "o": [
+    "Oxy đơn bội thông qua truyền năng lượng sang oxy phân tử",
+    "Gốc tự do peroxynitrite từ phản ứng phân hủy oxit nitric",
+    "Phức hợp dimer pyrimidine hình thành trực tiếp trên DNA nhân",
+    "Hợp chất quinone oxy hóa khi tách hydro trực tiếp từ cơ chất"
+   ],
+   "a": 0,
+   "e": "Phản ứng týp II truyền điện tử hoặc năng lượng từ trạng thái tam bội sang oxy phân tử ở trạng thái cơ bản để tạo oxy đơn bội (singlet oxygen). Tách hydro/điện tử trực tiếp sang cơ chất là týp I; dimer pyrimidine là cơ chế của tia UV.",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "týp II xảy ra khi các điện tử hoặc năng lượng được chuyển sang oxy phân tử ở trạng thái cơ bản và tạo ra oxy đơn bội (singlet oxygen)."
+  },
+  {
+   "q": "Sau khi bôi lượng dư tiền thuốc ALA hoặc MAL lên tổn thương da, cơ chế sinh hóa nào giải thích sự tích tụ protoporphyrin IX (PpIX) trong chu trình haem?",
+   "o": [
+    "Ức chế cạnh tranh trực tiếp hoạt tính enzyme porphobilinogen deaminase",
+    "Bỏ qua bước giới hạn ALA synthase và bị nghẽn tại bước ferrochelatase",
+    "Tăng cường vận chuyển sắt nội bào làm hoạt hóa quá mức enzyme haem oxygenase",
+    "Ngăn cản chuyển đổi coproporphyrinogen III thành protoporphyrinogen IX"
+   ],
+   "a": 1,
+   "e": "Việc cung cấp lượng dư ALA/MAL bỏ qua bước giới hạn tốc độ đầu tiên của ALA synthase và dừng lại ở bước giới hạn tốc độ thứ hai tại ferrochelatase, dẫn tới tích tụ PpIX nội bào.",
+   "kp": 1,
+   "lvl": "hieu",
+   "ev": "bước giới hạn tốc độ của ALA synthase được bỏ qua và, do một bước giới hạn tốc độ thứ hai tại ferrochelatase, protoporphyrin IX (PpIX) tích tụ trong mô đích."
+  },
+  {
+   "q": "Nam 68 tuổi có nhiều mảng dày sừng ánh sáng mức độ mỏng đến dày vừa ở trán và da đầu. Khi chọn tiền thuốc nhằm tăng độ sâu tích tụ PpIX so với MAL thông thường, chế phẩm nào sau đây phù hợp nhất?",
+   "o": [
+    "Miếng dán 5-aminolaevulinic acid 8 mg (Alacare)",
+    "Dung dịch 5-aminolaevulinic acid 20% (Levulan Kerastick)",
+    "5-aminolaevulinic acid nhũ tương keo nano 8% (Ameluz)",
+    "Methyl aminolaevulinate kem 16% (Metvix) theo phác đồ ánh sáng ban ngày"
+   ],
+   "a": 2,
+   "e": "ALA dạng nhũ tương keo nano 8% (Ameluz) đã được chứng minh giúp tăng độ sâu tích tụ PpIX sau khi bôi so với MAL trong mô hình da lợn ex vivo và hiệu quả hơn với AK dày hơn.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "ALA trong nhũ tương keo nano (Ameluz; 8%, Biofrontera) cũng được phê duyệt để sử dụng trên lâm sàng: chế phẩm này đã được chứng minh là giúp làm tăng độ sâu tích tụ PpIX sau khi bôi tiền thuốc khi so sánh với MAL"
+  },
+  {
+   "q": "Ánh sáng đỏ bước sóng 630–635 nm được ưu tiên chọn làm chuẩn trong PDT quy ước điều trị bệnh Bowen và sBCC chủ yếu nhờ ưu điểm nào sau đây?",
+   "o": [
+    "Trùng khớp hoàn toàn với đỉnh hấp thụ Soret mạnh nhất ở 410 nm",
+    "Cho phép chiếu xạ không cần theo dõi giới hạn cường độ bức xạ",
+    "Hoạt hóa PpIX in vitro mạnh hơn nhiều lần so với dải ánh sáng xanh",
+    "Xuyên sâu vào mô tới 6–7 mm trong khi vẫn hoạt hóa hiệu quả PpIX"
+   ],
+   "a": 3,
+   "e": "Dù đỉnh Soret (~410 nm, dải xanh/tím) hoạt hóa mạnh nhất in vitro nhưng chỉ xuyên sâu 1–2 mm. Ánh sáng đỏ 630–635 nm vẫn hoạt hóa đáng kể PpIX và xuyên sâu tới 6–7 mm, đủ cho Bowen và sBCC.",
+   "kp": 3,
+   "lvl": "nho",
+   "ev": "sự hoạt hóa quang hóa của PpIX bởi ánh sáng đỏ ở bước sóng 630–635 nm vẫn có ý nghĩa đáng kể và ánh sáng đỏ có ưu điểm là xuyên sâu vào mô tới độ sâu 6–7 mm."
+  },
+  {
+   "q": "Nữ 74 tuổi có nhiều mảng dày sừng ánh sáng tăng sừng dày ở mu bàn tay (vị trí đầu cực). Nếu quyết định chỉ định PDT tại chỗ cho bệnh nhân này, bước chuẩn bị nào cần thực hiện để cải thiện tỷ lệ đáp ứng vốn thường dưới 50%?",
+   "o": [
+    "Nạo bỏ lớp sừng dày ở bề mặt tổn thương trước khi bôi tiền thuốc",
+    "Rút ngắn thời gian băng bịt tiền thuốc xuống dưới 1 giờ để giảm đau khi chiếu",
+    "Thay thế hoàn toàn đèn LED đỏ bằng phác đồ ánh sáng ban ngày",
+    "Sử dụng miếng dán Alacare trực tiếp lên vùng da dày sừng không chuẩn bị"
+   ],
+   "a": 0,
+   "e": "AK tăng sừng dày ở vị trí đầu cực đáp ứng kém (<50%) với PDT; nếu thực hiện PDT, cần tiến hành nạo tổn thương trước (hoặc tiền xử trí bằng 5-FU) để tăng hấp thu tiền thuốc.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "đáp ứng với PDT của AK tăng sừng dày, đặc biệt là các tổn thương ở vị trí đầu cực (acral sites), là đáng thất vọng và có thể thấp hơn 50%. Đối với AK tăng sừng, nếu sử dụng PDT, nên tiến hành nạo tổn thương trước đó."
+  },
+  {
+   "q": "Nữ 79 tuổi có hai mảng bệnh Bowen kích thước 2,5 × 3 cm ở mặt trước cẳng chân, nền da có giãn tĩnh mạch và chậm lành thương. Phương án điều trị nào phù hợp nhất?",
+   "o": [
+    "Áp lạnh sâu bằng nitơ lỏng hai chu kỳ đông–tan liên tiếp",
+    "PDT tại chỗ dùng MAL với nguồn sáng LED đỏ 37,5 J/cm²",
+    "Phẫu thuật cắt rộng tổn thương và ghép da mỏng tự thân",
+    "PDT ánh sáng xanh lục nhằm giảm tối đa cảm giác đau khi chiếu"
+   ],
+   "a": 1,
+   "e": "PDT (MAL + LED đỏ 37,5 J/cm²) là phương pháp được lựa chọn cho các vùng bệnh Bowen rộng/đa ổ, đặc biệt ở cẳng chân khó lành thương. Ánh sáng xanh lục kém hiệu quả hơn cho bệnh Bowen.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "PDT dùng MAL (Metvix/Metvixia) bôi tại chỗ kết hợp chiếu xạ đèn LED ánh sáng đỏ ở liều 37,5 J/cm² được cấp phép cho bệnh Bowen... PDT là phương pháp điều trị được lựa chọn cho các vùng bệnh Bowen rộng hoặc nhiều ổ, đặc biệt ở những vị trí khó lành thương như cẳng chân"
+  },
+  {
+   "q": "Nam 71 tuổi có nốt ung thư biểu mô tế bào đáy (BCC) ở vai, sinh thiết xác nhận thể nốt mỏng với độ dày mô học 1,4 mm; bệnh nhân từ chối và có chống chỉ định phẫu thuật. Hướng xử trí PDT phù hợp nhất là:",
+   "o": [
+    "Áp dụng PDT ánh sáng ban ngày một buổi duy nhất không băng bịt",
+    "Bôi ALA nhũ tương nano và chiếu đèn LED xanh lam liều 10 J/cm²",
+    "Nạo làm giảm thể tích phần nốt trước rồi thực hiện chu kỳ kép MAL PDT",
+    "Chống chỉ định tuyệt đối PDT vì mọi BCC thể nốt đều không đáp ứng"
+   ],
+   "a": 2,
+   "e": "PDT chỉ dành cho BCC mỏng <2 mm; với BCC thể nốt mỏng (<2 mm) chỉ cân nhắc khi chống chỉ định phẫu thuật và nên nạo giảm thể tích phần nốt trước khi làm MAL PDT ánh sáng đỏ.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "PDT chỉ nên được dành riêng cho các BCC mỏng có độ dày mô học <2 mm. Chỉ khi phẫu thuật bị chống chỉ định thì PDT mới nên được cân nhắc cho BCC thể nốt, như được phản ánh trong phê duyệt cấp phép cho MAL (Metvix/Metvixia) PDT. Nếu sử dụng PDT tại chỗ cho BCC thể nốt, nên tiến hành làm giảm thể tích phần nốt trước bằng phương pháp nạo."
+  },
+  {
+   "q": "Tổn thương nào sau đây là chống chỉ định của liệu pháp quang động (PDT) tại chỗ?",
+   "o": [
+    "Dày sừng ánh sáng biến đổi trường lan tỏa ở người ghép tạng",
+    "Bệnh Bowen đa ổ kích thước lớn ở vùng cẳng chân",
+    "Trứng cá thông thường thể viêm kháng trị với liệu pháp quy ước",
+    "Ung thư biểu mô tế bào vảy xâm lấn hoặc u hắc tố ác tính"
+   ],
+   "a": 3,
+   "e": "PDT tại chỗ bị chống chỉ định đối với các bệnh lý có khả năng di căn như SCC xâm lấn hoặc u hắc tố do nguy cơ tái phát cao và không kiểm soát được phần xâm lấn sâu.",
+   "kp": 7,
+   "lvl": "nho",
+   "ev": "PDT tại chỗ bị chống chỉ định đối với bệnh có khả năng di căn như SCC xâm lấn hoặc u hắc tố."
+  },
+  {
+   "q": "Nam 76 tuổi mắc suy tĩnh mạch mạn tính kèm phù vùng thấp hai cẳng chân đáng kể, chuẩn bị thực hiện PDT cho các mảng bệnh Bowen ở cẳng chân. Biện pháp hỗ trợ nào nên được khuyến cáo để cải thiện lành thương và giảm nguy cơ loét sau PDT?",
+   "o": [
+    "Mang tất áp lực y khoa trong suốt liệu trình điều trị PDT",
+    "Bôi corticosteroid hoạt lực mạnh kéo dài nhiều tuần quanh bờ tổn thương sau chiếu",
+    "Dùng kháng sinh dự phòng đường uống liên tục trong 14 ngày",
+    "Tăng liều chiếu LED đỏ lên 150 J/cm² để rút ngắn số lần điều trị"
+   ],
+   "a": 0,
+   "e": "Ở bệnh nhân có phù vùng thấp đáng kể tại cẳng chân, khuyên dùng tất áp lực giúp tạo điều kiện thuận lợi cho lành thương và giảm nguy cơ loét sau PDT.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Nếu có phù vùng thấp đáng kể, có thể khuyên dùng tất áp lực để tạo điều kiện thuận lợi cho việc lành thương sau PDT ở các vị trí thuộc cẳng chân."
+  },
+  {
+   "q": "Trong quy trình PDT quy ước điều trị mảng dày sừng ánh sáng ở vùng trán (vùng hở tiếp xúc ánh sáng), sau khi bôi kem MAL và phủ màng nhựa Tegaderm, điều dưỡng cần làm thêm bước nào trong 3 giờ ủ thuốc?",
+   "o": [
+    "Chiếu đèn Wood mỗi 30 phút để theo dõi tốc độ tạo PpIX",
+    "Đắp thêm lớp băng cản tia UV và ánh sáng khả kiến lên trên",
+    "Bôi kem chống nắng SPF50 trực tiếp lên lớp màng nhựa Tegaderm",
+    "Xịt nước lạnh liên tục để hạn chế sự khuếch tán thuốc ra xung quanh"
+   ],
+   "a": 1,
+   "e": "Với tổn thương ở vị trí tiếp xúc ánh sáng, cần đắp thêm băng cản UV/ánh sáng khả kiến (như Mepore) lên trên lớp màng băng bịt để tránh quang tẩy trắng PpIX và phản ứng PDT xảy ra quá sớm.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Nếu tổn thương cần điều trị nằm ở vị trí tiếp xúc với ánh sáng, nên đắp một lớp băng cản tia UV và ánh sáng khả kiến (ví dụ: Mepore®) lên trên lớp màng băng bịt để hiện tượng quang tẩy trắng (photobleaching) PpIX và phản ứng PDT không bắt đầu quá sớm."
+  },
+  {
+   "q": "Nam 65 tuổi được chỉ định PDT ánh sáng ban ngày điều trị dày sừng ánh sáng nông vùng mặt và da đầu. Hướng dẫn bôi kem chống nắng trước thủ thuật nào sau đây là đúng chuẩn?",
+   "o": [
+    "Chỉ bôi kem chống nắng vật lý chứa kẽm oxit lên vùng da lành xung quanh",
+    "Không bôi kem chống nắng trước vì sẽ cản trở hoàn toàn ánh sáng xanh lam",
+    "Bôi kem chống nắng hấp thụ SPF50 lên cả vùng tổn thương và da lành tiếp xúc",
+    "Bôi kem chống nắng SPF50 ngay sau khi kết thúc 2 giờ phơi ánh sáng ban ngày"
+   ],
+   "a": 2,
+   "e": "Phác đồ PDT ánh sáng ban ngày yêu cầu bôi kem chống nắng hấp thụ SPF50 lên tất cả vị trí tiếp xúc (cả vùng tổn thương lẫn vùng da bình thường) 15 phút trước khi chuẩn bị tổn thương để ngừa đỏ da do UV (cháy nắng) mà vẫn cho ánh sáng khả kiến đi qua.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "kem chống nắng hấp thụ có chỉ số SPF50 được bôi lên tất cả các vị trí, cả vùng tổn thương sẽ được điều trị lẫn vùng da bình thường không bị ảnh hưởng sẽ tiếp xúc với ánh sáng ban ngày, nhằm ngăn ngừa sự phát triển của đỏ da do tia UV (cháy nắng)."
+  },
+  {
+   "q": "Nữ 62 tuổi vừa hoàn thành buổi chiếu LED đỏ điều trị ung thư biểu mô tế bào đáy thể nông ở cẳng tay. Bệnh nhân cần được dặn dò tránh ánh nắng mặt trời trực tiếp tại vùng điều trị trong bao lâu?",
+   "o": [
+    "Chỉ cần che chắn trong vòng 2 giờ đầu ngay sau khi chiếu xạ",
+    "Tuyệt đối tránh ánh nắng trong ít nhất 3 tuần tương tự PDT toàn thân",
+    "Tránh ánh nắng trực tiếp trong ít nhất 7–10 ngày cho tới khi hết đỏ da",
+    "Tránh ánh nắng trực tiếp trong 24–48 giờ do PpIX vẫn còn tích tụ"
+   ],
+   "a": 3,
+   "e": "Vùng điều trị cần tránh nắng trực tiếp trong 24–48 giờ sau PDT tại chỗ vì tình trạng nhạy cảm ánh sáng còn tồn tại trong thời gian này do PpIX tiếp tục tích tụ thêm.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Nên giữ các vùng điều trị tránh ánh nắng mặt trời trực tiếp trong 24–48 giờ vì tình trạng nhạy cảm ánh sáng có thể tồn tại trong khoảng thời gian này do sự tích tụ thêm PpIX sau PDT."
+  },
+  {
+   "q": "Nam 70 tuổi sắp thực hiện PDT quy ước vùng da đầu rộng và rất lo lắng về cảm giác đau bỏng rát trong vài phút đầu chiếu LED đỏ. Biện pháp nào sau đây KHÔNG có hiệu quả giảm đau đáng kể dựa trên bằng chứng lâm sàng?",
+   "o": [
+    "Bôi trước gel tetracaine hoặc kem EMLA lên vùng tổn thương",
+    "Xịt nước lạnh và làm mát bằng quạt hoặc luồng khí cưỡng bức",
+    "Thực hiện phong bế thần kinh tại vùng chi phối giải phẫu",
+    "Tạm dừng chiếu xạ ngắn hoặc chuyển sang PDT cường độ bức xạ thấp"
+   ],
+   "a": 0,
+   "e": "Các nghiên cứu cho thấy bôi trước gel tetracaine, kem EMLA, capsaicin hoặc morphine không làm giảm đau có ý nghĩa trong PDT; ngược lại, làm mát bằng nước lạnh/luồng khí, tạm ngừng chiếu hoặc phong bế thần kinh có hiệu quả.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Việc điều trị trước bằng gel tetracaine bôi tại chỗ, EMLA (hỗn hợp eutectic của các thuốc gây tê tại chỗ), capsaicin hoặc morphine không làm giảm đau một cách có ý nghĩa."
+  },
+  {
+   "q": "Nam 69 tuổi đã làm PDT tại chỗ nhiều lần cho vùng biến đổi trường rộng ở da đầu, nay xuất hiện mảng viêm da ngứa dai dẳng đúng tại vị trí bôi thuốc sau mỗi buổi điều trị. Bước xử trí tiếp theo phù hợp nhất là:",
+   "o": [
+    "Tiếp tục PDT kết hợp bôi corticosteroid tại chỗ để giảm phản ứng viêm",
+    "Thực hiện thử nghiệm áp da (patch test) với chế phẩm tiền thuốc nghi ngờ",
+    "Chuyển ngay sang PDT ánh sáng ban ngày với cùng chế phẩm đó",
+    "Chỉ định uống thuốc kháng histamine trước mỗi buổi chiếu tiếp theo"
+   ],
+   "a": 1,
+   "e": "Viêm da tại chỗ sau nhiều lần PDT vùng rộng gợi ý viêm da tiếp xúc dị ứng với ALA hoặc MAL; cần làm thử nghiệm áp da vì tiếp tục làm PDT có thể gây viêm da toàn thân hoặc dị ứng tiếp xúc hệ thống.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Thử nghiệm áp da (patch test) cần được tổ chức thực hiện nếu nghi ngờ dị ứng tiếp xúc (Hình 22.21), vì việc tiếp tục làm PDT ở những bệnh nhân dị ứng có thể dẫn đến viêm da toàn thân hoặc hiếm gặp là viêm da tiếp xúc dị ứng hệ thống."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c022_01",
+   "img": "c022_01",
+   "kind": "sodo",
+   "q": "Dựa vào sơ đồ chu trình haem trong PDT 'porphyrin', tại sao việc bôi lượng dư ALA hoặc MAL lại làm tích tụ protoporphyrin IX (PpIX) trong mô đích?",
+   "o": [
+    "Vì tiền thuốc ức chế trực tiếp quá trình tổng hợp glycine và succinyl CoA",
+    "Vì lượng dư tiền thuốc bỏ qua bước ALA synthase và nghẽn ở ferrochelatase",
+    "Vì ferrochelatase tăng tốc chuyển hóa PpIX thành haem gây độc ty thể",
+    "Vì các enzyme esterase phân hủy trực tiếp vòng porphyrin thành sắc tố mật"
+   ],
+   "a": 1,
+   "e": "Trên sơ đồ, cung cấp lượng dư ALA hoặc MAL giúp bỏ qua bước giới hạn tốc độ đầu tiên (ALA synthase, chịu kiểm soát điều hòa ngược) và gặp bước giới hạn tốc độ thứ hai tại ferrochelatase nên PpIX tích tụ.",
+   "cap": "Hình 22.1: Liệu pháp quang động ‘porphyrin’ sử dụng chu trình haem. ALA, 5-aminolaevulinic acid; CoA, co-enzyme A; MAL, methyl aminolaevulinate.",
+   "ev": "bước giới hạn tốc độ của ALA synthase được bỏ qua và, do một bước giới hạn tốc độ thứ hai tại ferrochelatase, protoporphyrin IX (PpIX) tích tụ trong mô đích."
+  },
+  {
+   "id": "c022_02",
+   "img": "c022_02",
+   "kind": "lamsang",
+   "q": "Hình ảnh huỳnh quang PpIX màu đỏ thẫm 3 giờ sau khi bôi MAL trong ung thư biểu mô tế bào đáy thể nông giúp ích gì trực tiếp cho bác sĩ lâm sàng trước khi chiếu xạ?",
+   "o": [
+    "Xác định chính xác độ sâu xâm lấn tính bằng milimet của tế bào u",
+    "Thay thế hoàn toàn nhu cầu sinh thiết mô bệnh học xác nhận chẩn đoán",
+    "Định ranh giới khối u và phát hiện các đảo khối u lân cận cần chiếu xạ",
+    "Phân biệt chắc chắn khối u ác tính với mọi bệnh da tăng sinh lành tính"
+   ],
+   "a": 2,
+   "e": "Huỳnh quang đỏ thẫm cho thấy tính đặc hiệu tương đối với khối u và giúp bộc lộ các đảo khối u dưới lâm sàng lân cận để đưa vào trường chiếu xạ. Nó không đo độ sâu theo mm hay thay sinh thiết và cũng có thể sáng ở vảy nến/mụn cóc.",
+   "cap": "Hình 22.2: Huỳnh quang protoporphyrin IX màu đỏ thẫm trong một ung thư biểu mô tế bào đáy thể nông 3 giờ sau khi bôi methyl aminolaevulinate, cho thấy tính đặc hiệu khối u và các đảo khối u lân cận cần được đưa vào trường chiếu xạ.",
+   "ev": "Hình 22.2: Huỳnh quang protoporphyrin IX màu đỏ thẫm trong một ung thư biểu mô tế bào đáy thể nông 3 giờ sau khi bôi methyl aminolaevulinate, cho thấy tính đặc hiệu khối u và các đảo khối u lân cận cần được đưa vào trường chiếu xạ."
+  },
+  {
+   "id": "c022_08",
+   "img": "c022_08",
+   "kind": "lamsang",
+   "q": "Bệnh nhân có phù nề cẳng chân, biến đổi do ứ trệ và nhiều vùng bệnh Bowen như trong hình. Vì sao liệu pháp quang động (PDT) là phương pháp điều trị được lựa chọn trong tình huống này?",
+   "o": [
+    "Vì nguy cơ khó lành thương và loét tại cẳng chân được giảm thiểu",
+    "Vì PDT ánh sáng ban ngày cho độ xuyên sâu vượt trội LED đỏ ở cẳng chân",
+    "Vì bệnh Bowen ở cẳng chân chỉ cần một buổi chiếu duy nhất và ít tái phát",
+    "Vì chiếu ánh sáng xanh lục tại cẳng chân hiệu quả hơn ánh sáng đỏ và ít đau hơn"
+   ],
+   "a": 0,
+   "e": "Ở vị trí cẳng chân có biến đổi ứ trệ và phù nề, PDT bảo tồn mô lành nên giảm thiểu nguy cơ khó lành thương và loét so với phẫu thuật hay áp lạnh, đồng thời xử lý tốt tổn thương đa ổ.",
+   "cap": "Hình 22.8: Liệu pháp quang động (PDT) là lý tưởng cho các vị trí ở cẳng chân vì nguy cơ khó lành thương và loét được giảm thiểu. Bệnh nhân này có phù nề cẳng chân, các biến đổi do ứ trệ và nhiều vùng bệnh Bowen. PDT sẽ là phương pháp điều trị được lựa chọn.",
+   "ev": "Hình 22.8: Liệu pháp quang động (PDT) là lý tưởng cho các vị trí ở cẳng chân vì nguy cơ khó lành thương và loét được giảm thiểu. Bệnh nhân này có phù nề cẳng chân, các biến đổi do ứ trệ và nhiều vùng bệnh Bowen. PDT sẽ là phương pháp điều trị được lựa chọn."
+  },
+  {
+   "id": "c022_21",
+   "img": "c022_21",
+   "kind": "lamsang",
+   "q": "Quan sát kết quả thử nghiệm áp da dương tính với chế phẩm biệt dược 5-aminolaevulinic acid (ALA). Tình huống nào làm tăng nguy cơ xuất hiện biến chứng dị ứng tiếp xúc này?",
+   "o": [
+    "Bệnh nhân chỉ mới thực hiện PDT một buổi duy nhất trên tổn thương nhỏ",
+    "Bệnh nhân sử dụng kem chống nắng SPF50 trước khi chiếu ánh sáng ban ngày",
+    "Bệnh nhân được điều trị ngắn ngày với ánh sáng xanh lam không băng bịt",
+    "Bệnh nhân đã trải qua nhiều lần điều trị PDT trên các vùng diện tích rộng"
+   ],
+   "a": 3,
+   "e": "Dị ứng tiếp xúc với ALA và MAL tuy không phổ biến nhưng xảy ra đặc biệt sau nhiều lần điều trị PDT, thường là trên các vùng diện tích rộng theo trường tổn thương.",
+   "cap": "Hình 22.21: Các thử nghiệm áp da dương tính xác nhận dị ứng tiếp xúc với một chế phẩm biệt dược của 5-aminolaevulinic acid (ALA). Dị ứng tiếp xúc với cả ALA và methyl aminolaevulinate có thể xảy ra dù không phổ biến, đặc biệt là sau nhiều lần điều trị, thường là trên các vùng diện tích rộng.",
+   "ev": "Hình 22.21: Các thử nghiệm áp da dương tính xác nhận dị ứng tiếp xúc với một chế phẩm biệt dược của 5-aminolaevulinic acid (ALA). Dị ứng tiếp xúc với cả ALA và methyl aminolaevulinate có thể xảy ra dù không phổ biến, đặc biệt là sau nhiều lần điều trị, thường là trên các vùng diện tích rộng."
+  }
+ ]
+}

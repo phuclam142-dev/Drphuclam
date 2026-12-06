@@ -1,0 +1,368 @@
+{
+ "ch": 117,
+ "section": 11,
+ "title_vi": "Phản ứng có hại nhẹ trên da do thuốc",
+ "title_en": "Benign Cutaneous Adverse Reactions to Drugs",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "objectives": [
+  "Nhận biết phát ban do thuốc dạng ngoại ban và chẩn đoán phân biệt với nhiễm virus",
+  "Xử trí ngứa do thuốc, đặc biệt ngứa do opiate",
+  "Nhận biết viêm da tiếp xúc dị ứng toàn thân và nhóm thuốc thủ phạm thường gặp",
+  "Nhận biết mày đay, phù mạch và phản vệ do thuốc, kể cả nhóm aspirin và NSAID",
+  "Nhận biết phát ban dạng lichen phẳng và lupus ban đỏ do thuốc"
+ ],
+ "read": [
+  {
+   "t": "Phát ban do thuốc dạng ngoại ban (Drug-induced exanthems)"
+  },
+  {
+   "t": "Ngứa do thuốc (Drug-induced pruritus)"
+  },
+  {
+   "t": "Chàm do thuốc và viêm da tiếp xúc dị ứng toàn thân (Drug-induced eczema, SACD)"
+  },
+  {
+   "t": "Mày đay, phù mạch và phản vệ do thuốc (Drug-induced urticaria, angioedema and anaphylaxis)"
+  },
+  {
+   "t": "Phát ban dạng lichen phẳng và lupus ban đỏ do thuốc (Lichenoid drug eruptions, drug-induced LE)"
+  },
+  {
+   "t": "Ngứa do thuốc và xử trí ngứa do opiate (Drug-induced pruritus, opiate-induced itch)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phát ban dạng ngoại ban do thuốc giống với gì?",
+   "a": "Giống ban kinh điển của nhiễm virus; điển hình là ban dạng sởi."
+  },
+  {
+   "q": "Chẩn đoán phân biệt quan trọng nhất của ngoại ban do thuốc?",
+   "a": "Nhiễm virus, đặc biệt sởi và thủy đậu."
+  },
+  {
+   "q": "Cơ chế viêm da trong ngoại ban do thuốc?",
+   "a": "Tế bào T đặc hiệu với thuốc."
+  },
+  {
+   "q": "Ngoại ban trong dị ứng thuốc không tức thì?",
+   "a": "Là biểu hiện thường gặp nhất, không qua trung gian IgE."
+  },
+  {
+   "q": "Diễn tiến của ngoại ban do thuốc sau khi ngừng thuốc?",
+   "a": "Lành tính, khỏi không để lại di chứng."
+  },
+  {
+   "q": "Định nghĩa ngứa do thuốc?",
+   "a": "Cảm giác ngứa khu trú hoặc lan tỏa do một loại thuốc gây ra."
+  },
+  {
+   "q": "Xử trí ngứa do opiate?",
+   "a": "Giảm liều hoặc ngừng opiate là hiệu quả nhất."
+  },
+  {
+   "q": "Viêm da tiếp xúc dị ứng toàn thân là gì?",
+   "a": "Phản ứng dạng chàm khi tái phơi nhiễm toàn thân với chất đã cảm ứng tại chỗ."
+  },
+  {
+   "q": "Nhóm thuốc thường gây viêm da tiếp xúc dị ứng toàn thân?",
+   "a": "Khoảng 50% ca do penicillin hoặc kháng sinh nhóm β-lactam."
+  },
+  {
+   "q": "Thủ phạm thường gặp của mày đay do thuốc?",
+   "a": "Kháng sinh (thường beta-lactam) và NSAID."
+  },
+  {
+   "q": "Thuốc thường bị quy kết nhất trong phản ứng dị ứng?",
+   "a": "Aspirin và NSAID."
+  },
+  {
+   "q": "Đặc điểm mô bệnh học của phát ban dạng lichenoid?",
+   "a": "Tổn thương tế bào sừng đáy thượng bì kèm thâm nhiễm lympho ở trung bì."
+  },
+  {
+   "q": "Lupus do thuốc khác lupus vô căn ở điểm nào?",
+   "a": "Khởi phát do thuốc và thoái lui khi ngừng thuốc thủ phạm."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh nhân sốt, phát ban dát sẩn lan tỏa giống sởi sau khi bắt đầu một kháng sinh. Chẩn đoán phân biệt quan trọng nhất cần loại trừ là?",
+   "o": [
+    "Nhiễm virus",
+    "Lupus ban đỏ do thuốc",
+    "Viêm da tiếp xúc dị ứng toàn thân",
+    "Phát ban dạng lichenoid"
+   ],
+   "a": 0,
+   "e": "Nhiễm virus là chẩn đoán phân biệt quan trọng nhất của ngoại ban do thuốc.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Nhiễm virus là chẩn đoán phân biệt quan trọng nhất."
+  },
+  {
+   "q": "Phát ban do thuốc dạng ngoại ban có cơ chế viêm da chủ yếu qua trung gian?",
+   "o": [
+    "IgE gắn trên dưỡng bào",
+    "Lắng đọng phức hợp miễn dịch ở mạch máu",
+    "Tế bào T đặc hiệu với thuốc",
+    "Tự kháng thể chống desmoglein"
+   ],
+   "a": 2,
+   "e": "Cơ chế viêm da qua trung gian tế bào T đặc hiệu với thuốc.",
+   "kp": 2,
+   "lvl": "hieu",
+   "ev": "Cơ chế viêm da được qua trung gian bởi các tế bào T đặc hiệu với thuốc"
+  },
+  {
+   "q": "Bệnh nhân xuất hiện phát ban 8 ngày sau khi dùng thuốc, nghi dị ứng thuốc không tức thì (không qua IgE). Biểu hiện thường gặp nhất là?",
+   "o": [
+    "Phản vệ",
+    "Phản ứng dạng ngoại ban",
+    "Phù mạch",
+    "Mày đay cấp"
+   ],
+   "a": 1,
+   "e": "Phản ứng dạng ngoại ban là biểu hiện thường gặp nhất của dị ứng thuốc không tức thì.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Phản ứng dạng ngoại ban là biểu hiện thường gặp nhất của dị ứng thuốc không tức thì (không qua trung gian IgE)."
+  },
+  {
+   "q": "Bệnh nhân phát ban dạng ngoại ban do thuốc đã ngừng thuốc thủ phạm. Diễn tiến thường gặp là?",
+   "o": [
+    "Tiến triển thành hoại tử thượng bì",
+    "Tái phát vĩnh viễn dù đã ngừng thuốc",
+    "Để lại sẹo teo da lan rộng",
+    "Lành tính, khỏi không để lại di chứng"
+   ],
+   "a": 3,
+   "e": "Sau khi ngừng thuốc thủ phạm, bệnh lành tính và khỏi không di chứng.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Bệnh diễn tiến lành tính và khỏi không để lại di chứng sau khi ngừng loại thuốc thủ phạm."
+  },
+  {
+   "q": "Ngứa do thuốc được định nghĩa là?",
+   "o": [
+    "Cảm giác ngứa, khu trú hoặc lan tỏa, do một loại thuốc gây ra",
+    "Tổn thương mụn nước xuất hiện sau dùng kháng sinh kéo dài",
+    "Phát ban lichenoid kèm bong vảy ở nếp gấp sau thuốc ức chế miễn dịch",
+    "Đỏ bừng thoáng qua ở mặt và cổ sau uống thuốc hạ huyết áp"
+   ],
+   "a": 0,
+   "e": "Ngứa do thuốc là cảm giác ngứa do thuốc gây ra.",
+   "kp": 5,
+   "lvl": "hieu",
+   "ev": "Cảm giác ngứa, có thể khu trú hoặc lan tỏa toàn thân, do một loại thuốc gây ra."
+  },
+  {
+   "q": "Bệnh nhân dùng opiate kéo dài bị ngứa dai dẳng. Biện pháp hiệu quả nhất là?",
+   "o": [
+    "Chỉ thêm kháng histamine liều cao",
+    "Giảm liều hoặc ngừng opiate",
+    "Tăng liều opiate để giảm ngứa",
+    "Chỉ bôi corticosteroid mạnh tại chỗ"
+   ],
+   "a": 1,
+   "e": "Do opiate tác động trực tiếp lên thụ thể opioid trong ngứa, giảm liều hoặc ngừng là hiệu quả nhất.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "phương thức điều trị hiệu quả nhất là giảm liều hoặc ngừng điều trị bằng opiate"
+  },
+  {
+   "q": "Bệnh nhân được truyền hydroxyethyl starch (HES), xuất hiện ngứa mạn tính. Ngứa này thường khởi phát sau?",
+   "o": [
+    "Vài phút đầu của lần truyền",
+    "24 giờ sau lần truyền đầu",
+    "1–6 tuần truyền HES",
+    "6–12 tháng sau khi truyền"
+   ],
+   "a": 2,
+   "e": "Ngứa do HES thường xuất hiện sau 1–6 tuần truyền.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Các triệu chứng thường xuất hiện sau 1–6 tuần truyền HES"
+  },
+  {
+   "q": "Bệnh nhân từng bị viêm da tiếp xúc với một chất bôi, nay uống cùng chất đó và nổi phát ban dạng chàm lan tỏa. Chẩn đoán phù hợp nhất là?",
+   "o": [
+    "Mày đay do thuốc qua IgE",
+    "Phát ban dạng lichenoid do thuốc",
+    "Lupus ban đỏ do thuốc",
+    "Viêm da tiếp xúc dị ứng toàn thân"
+   ],
+   "a": 3,
+   "e": "Viêm da tiếp xúc dị ứng toàn thân: phản ứng dạng chàm khi tái phơi nhiễm toàn thân với chất đã mẫn cảm tại chỗ.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Viêm da tiếp xúc dị ứng toàn thân mô tả sự khởi phát một phản ứng dạng chàm sau khi đã có cảm ứng mẫn cảm tại chỗ và tiếp sau đó tái phơi nhiễm toàn thân với cùng một chất đó."
+  },
+  {
+   "q": "Trong viêm da tiếp xúc dị ứng toàn thân do thuốc, nhóm thuốc chiếm khoảng 50% số ca là?",
+   "o": [
+    "Penicillin hoặc kháng sinh nhóm β-lactam",
+    "Thuốc chống viêm không steroid",
+    "Thuốc ức chế men chuyển",
+    "Thuốc chống sốt rét"
+   ],
+   "a": 0,
+   "e": "Khoảng 50% SACD do penicillin hoặc β-lactam.",
+   "kp": 9,
+   "lvl": "hieu",
+   "ev": "khoảng 50% số ca SACD là do penicillin hoặc kháng sinh nhóm β-lactam"
+  },
+  {
+   "q": "Sau phát ban dạng ngoại ban, loại phát ban thuốc có hại trên da phổ biến thứ hai là?",
+   "o": [
+    "Viêm da tiếp xúc dị ứng toàn thân",
+    "Mày đay",
+    "Lupus ban đỏ do thuốc",
+    "Phát ban dạng lichenoid"
+   ],
+   "a": 1,
+   "e": "Mày đay là loại phát ban thuốc có hại trên da phổ biến thứ hai.",
+   "kp": 10,
+   "lvl": "hieu",
+   "ev": "Mày đay (Chương 42) là loại phát ban thuốc có hại trên da phổ biến thứ hai"
+  },
+  {
+   "q": "Bệnh nhân từng nổi mày đay sau một thuốc, nay được thử thách dùng lại thuốc đó. Tổn thương có thể phát triển trong vòng?",
+   "o": [
+    "Vài phút",
+    "Khoảng 24–36 giờ",
+    "7–10 ngày",
+    "3–4 tuần"
+   ],
+   "a": 0,
+   "e": "Khi dùng lại thuốc thử thách, tổn thương có thể phát triển trong vài phút.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Khi dùng lại thuốc thử thách, các tổn thương có thể phát triển trong vòng vài phút."
+  },
+  {
+   "q": "Bệnh nhân bị mày đay do thuốc; nhóm thuốc thường gặp nhất là?",
+   "o": [
+    "Corticosteroid và thuốc lợi tiểu",
+    "Thuốc chống động kinh và statin",
+    "Kháng sinh (thường β-lactam) và NSAID",
+    "Vitamin nhóm B và thuốc kháng cholinergic"
+   ],
+   "a": 2,
+   "e": "Nguyên nhân thường gặp nhất là kháng sinh (thường β-lactam) và NSAID.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Các nguyên nhân do thuốc thường gặp nhất là kháng sinh (thường là nhóm beta-lactam) và NSAID"
+  },
+  {
+   "q": "Phát ban dạng lichenoid do thuốc có đặc điểm mô bệnh học nào?",
+   "o": [
+    "Hoại tử toàn bộ chiều dày thượng bì",
+    "Tách khe trên đáy với tế bào tiêu gai",
+    "Vi áp xe bạch cầu trung tính ở thượng bì",
+    "Tổn thương tế bào sừng đáy kèm thâm nhiễm lympho ở trung bì"
+   ],
+   "a": 3,
+   "e": "Lichenoid: tổn thương tế bào sừng đáy và thâm nhiễm lympho bào ở trung bì.",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "Các phát ban da dạng lichenoid được đặc trưng bởi tổn thương tế bào sừng đáy thượng bì, kèm theo thâm nhiễm lympho bào ở trung bì."
+  },
+  {
+   "q": "Bệnh nhân dùng thuốc nhiều tháng có biểu hiện giống lupus ban đỏ. Điểm giúp nghĩ đến lupus do thuốc là?",
+   "o": [
+    "Thoái lui khi ngừng thuốc thủ phạm",
+    "Luôn có tổn thương thận nặng",
+    "Không bao giờ có kháng thể kháng nhân",
+    "Không thoái lui dù đã ngừng thuốc"
+   ],
+   "a": 0,
+   "e": "Lupus do thuốc thoái lui khi ngừng thuốc thủ phạm.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Lupus do thuốc biểu hiện các đặc điểm lâm sàng và miễn dịch của bệnh lupus ban đỏ vô căn nhưng được khởi phát do phơi nhiễm thuốc và thoái lui khi ngừng dùng thuốc thủ phạm."
+  },
+  {
+   "q": "Bệnh nhân phát ban dát sẩn ngứa nhẹ sau amoxicillin. Xử trí phù hợp nhất là?",
+   "o": [
+    "Ngừng thuốc, làm mềm da, corticosteroid bôi nếu ngứa",
+    "Ngừng thuốc, corticosteroid toàn thân liều cao",
+    "Tiếp tục thuốc, chỉ dùng kháng histamine",
+    "Ngừng thuốc, aciclovir đường uống"
+   ],
+   "a": 1,
+   "e": "Ngừng thuốc thủ phạm; thường chỉ cần điều trị triệu chứng với chất làm mềm da, corticosteroid bôi nếu ngứa.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Nhìn chung, chỉ cần điều trị triệu chứng, và hầu hết các trường hợp đều có lợi từ các chất làm mềm da."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c117_01",
+   "img": "c117_01",
+   "kind": "lamsang",
+   "q": "Phát ban như hình xuất hiện sau khi dùng ampicillin. Loại phản ứng này là?",
+   "o": [
+    "Mày đay do thuốc",
+    "Phát ban dạng ngoại ban do thuốc",
+    "Phát ban dạng lichenoid do thuốc",
+    "Viêm da tiếp xúc dị ứng toàn thân"
+   ],
+   "a": 1,
+   "e": "Hình mô tả ngoại ban do ampicillin gây ra.",
+   "cap": "Hình 117-1: Ngoại ban do ampicillin gây ra.",
+   "ev": "Hình 117-1: Ngoại ban do ampicillin gây ra."
+  },
+  {
+   "id": "c117_02",
+   "img": "c117_02",
+   "kind": "lamsang",
+   "q": "Các dát và sẩn hợp lưu thành mảng trên ngực, như hình. Phát ban thuộc loại nào?",
+   "o": [
+    "Mày đay do thuốc",
+    "Phát ban dạng ngoại ban do thuốc",
+    "Phát ban dạng lichenoid",
+    "Lupus do thuốc"
+   ],
+   "a": 1,
+   "e": "Hình mô tả phát ban do thuốc dạng ngoại ban gồm dát và sẩn hợp lưu.",
+   "cap": "Hình 117-2: Phát ban do thuốc dạng ngoại ban bao gồm các tổn thương dát và sẩn, trở nên hợp lưu trên ngực.",
+   "ev": "Hình 117-2: Phát ban do thuốc dạng ngoại ban bao gồm các tổn thương dát và sẩn, trở nên hợp lưu trên ngực."
+  },
+  {
+   "id": "c117_03",
+   "img": "c117_03",
+   "kind": "lamsang",
+   "q": "Sẩn mày đay như hình xuất hiện sau khi dùng acid acetylsalicylic. Chẩn đoán phù hợp nhất là?",
+   "o": [
+    "Phát ban dạng ngoại ban do thuốc",
+    "Mày đay do thuốc",
+    "Lupus do thuốc",
+    "Viêm da tiếp xúc dị ứng toàn thân"
+   ],
+   "a": 1,
+   "e": "Hình mô tả mày đay do acid acetylsalicylic, thuộc nhóm aspirin và NSAID.",
+   "cap": "Hình 117-3: Mày đay do acid acetylsalicylic gây ra. Được sự cho phép của Viện Da liễu St John, King’s College London, Vương quốc Anh.",
+   "ev": "Hình 117-3: Mày đay do acid acetylsalicylic gây ra. Được sự cho phép của Viện Da liễu St John, King’s College London, Vương quốc Anh."
+  },
+  {
+   "id": "c117_04",
+   "img": "c117_04",
+   "kind": "lamsang",
+   "q": "Nhiều dát và mảng tăng sắc tố lan tỏa trên thân, như hình sau pravastatin. Đây là?",
+   "o": [
+    "Lupus do thuốc",
+    "Chàm do thuốc",
+    "Phát ban dạng lichenoid do thuốc",
+    "Phát ban dạng ngoại ban do thuốc"
+   ],
+   "a": 2,
+   "e": "Hình mô tả phát ban dạng lichenoid do pravastatin gây ra.",
+   "cap": "Hình 117-4: Phát ban do thuốc dạng lichenoid do pravastatin gây ra với nhiều dát và mảng tăng sắc tố lan tỏa trên thân mình.",
+   "ev": "Hình 117-4: Phát ban do thuốc dạng lichenoid do pravastatin gây ra với nhiều dát và mảng tăng sắc tố lan tỏa trên thân mình."
+  }
+ ],
+ "gen": "claude-haiku+sonnet"
+}

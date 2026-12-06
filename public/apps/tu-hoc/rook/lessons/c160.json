@@ -1,0 +1,257 @@
+{
+  "ch": 160,
+  "section": 14,
+  "title_vi": "Lột da bằng hóa chất",
+  "title_en": "Chemical Peels",
+  "src": "Rook 10th ed (bản dịch VN)",
+  "updated": "2026-11-29",
+  "objectives": [
+    "Phân loại lột da theo độ sâu và mức hoại tử có kiểm soát",
+    "Chọn loại lột da phù hợp với chỉ định",
+    "Nêu các bước quy trình lột da Jessner và acid glycolic",
+    "Nhận biết vùng kết sương và phấn trắng sau lột da",
+    "Nhận diện biến chứng và nhóm có rủi ro cao hơn"
+  ],
+  "read": [
+    {
+      "t": "Hóa học cơ bản và lột da có tác động chuyển hóa"
+    },
+    {
+      "t": "Lột da có tác động ăn mòn và độc tính"
+    },
+    {
+      "t": "Độ sâu của lột da: nông, trung bình, sâu"
+    },
+    {
+      "t": "Chỉ định, chống chỉ định và tư vấn"
+    },
+    {
+      "t": "Quy trình: chuẩn bị, acid glycolic, dung dịch Jessner, TCA"
+    },
+    {
+      "t": "Tác dụng phụ và biến chứng"
+    }
+  ],
+  "points": [
+    {
+      "q": "Lột da bằng hóa chất được phân loại theo tiêu chí nào?",
+      "a": "Độ sâu vết thương và mức hoại tử có kiểm soát trên mô học"
+    },
+    {
+      "q": "Lột da sâu tạo tổn thương đến đâu?",
+      "a": "Lan rộng vào trung bì lưới"
+    },
+    {
+      "q": "Lột da hóa chất chủ yếu được khuyến cáo cho mục đích nào?",
+      "a": "Trẻ hóa da mặt và tổn thương do ánh sáng, rối loạn sắc tố"
+    },
+    {
+      "q": "Lột da nông có hiệu quả với tình trạng nào?",
+      "a": "Mụn không viêm và tăng sắc tố sau mụn"
+    },
+    {
+      "q": "Chống chỉ định lột da bằng hóa chất ra sao?",
+      "a": "Rất ít, cần hỏi kỹ tiền sử"
+    },
+    {
+      "q": "Trước lột da cần làm gì để xác định phù hợp?",
+      "a": "Hỏi kỹ tiền sử để tìm bệnh đồng mắc"
+    },
+    {
+      "q": "Bước đầu của quy trình Jessner?",
+      "a": "Làm sạch, tẩy nhờn, rồi thoa đều JS"
+    },
+    {
+      "q": "Điểm khác của Jessner so với acid glycolic?",
+      "a": "Không cần trung hòa"
+    },
+    {
+      "q": "Nguồn gốc vùng trắng dạng phấn sau Jessner?",
+      "a": "Kết tủa hóa chất, không phải đông tụ mô"
+    },
+    {
+      "q": "Khi thoa thêm lớp Jessner có thể xảy ra gì?",
+      "a": "Da đỏ hơn, có vùng kết sương trắng do đông tụ mô"
+    },
+    {
+      "q": "Biến chứng SCP và MDCP khi làm bởi người có kinh nghiệm?",
+      "a": "Không phổ biến"
+    },
+    {
+      "q": "Nhóm nào có rủi ro biến chứng cao hơn?",
+      "a": "Lột da độ trung bình và sâu (MDCP và DCP)"
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Lột da bằng hóa chất được phân loại theo tiêu chí nào?",
+      "o": [
+        "Độ sâu vết thương và mức hoại tử có kiểm soát trên mô học",
+        "Màu sắc của thuốc nhuộm dùng trong lột da",
+        "Số tuổi của bệnh nhân khi làm thủ thuật",
+        "Tên thương mại của sản phẩm lột da"
+      ],
+      "a": 0,
+      "e": "Lột da được phân loại theo độ sâu tổn thương và mức hoại tử có kiểm soát trên mô học.",
+      "kp": 0,
+      "lvl": "hieu",
+      "ev": "Lột da bằng hóa chất được phân loại theo độ sâu của vết thương được tạo ra và mức độ hoại tử có kiểm soát trên mô học"
+    },
+    {
+      "q": "Bạn cần làm tổn thương tới trung bì lưới để điều trị sẹo sâu. Loại lột da nào phù hợp theo phân loại của chương?",
+      "o": [
+        "Lột da nông",
+        "Lột da độ sâu trung bình",
+        "Lột da bằng hóa chất sâu",
+        "Lột da bề mặt lặp lại nhiều lần"
+      ],
+      "a": 2,
+      "e": "Lột da sâu tạo tổn thương lan rộng vào trung bì lưới; lột da trung bình chỉ đến trung bì nhú.",
+      "kp": 1,
+      "lvl": "apdung",
+      "ev": "Lột da nông tạo ra tổn thương giới hạn ở thượng bì, lột da độ sâu trung bình tạo ra tổn thương đến trung bì nhú, trong khi lột da bằng hóa chất sâu tạo ra tổn thương lan rộng vào trung bì lưới"
+    },
+    {
+      "q": "Bệnh nhân muốn cải thiện da mặt, tổn thương do ánh sáng và rối loạn sắc tố. Theo chương, lột da hóa chất chủ yếu được khuyến cáo cho mục đích nào?",
+      "o": [
+        "Làm đầy nếp nhăn sâu và nếp gấp mũi - má bằng cách tiêm",
+        "Làm săn chắc cơ mặt và nâng cung mày không cần phẫu thuật",
+        "Giảm mỡ dưới da vùng cằm và hai bên má",
+        "Trẻ hóa da mặt và điều trị tổn thương do ánh sáng, rối loạn sắc tố"
+      ],
+      "a": 3,
+      "e": "Lột da hóa chất được khuyến cáo chủ yếu để trẻ hóa da mặt và điều trị tổn thương do ánh sáng, rối loạn sắc tố, cùng các tình trạng khác.",
+      "kp": 2,
+      "lvl": "apdung",
+      "ev": "Lột da bằng hóa chất chủ yếu được khuyến cáo để trẻ hóa da mặt và điều trị tổn thương do ánh sáng, rối loạn sắc tố, mụn trứng cá thông thường, sẹo, nếp nhăn mảnh và dày sừng ánh nắng."
+    },
+    {
+      "q": "Bệnh nhân mụn không viêm và tăng sắc tố sau mụn, đang được điều trị y tế hỗ trợ. Loại lột da nào được nêu có hiệu quả?",
+      "o": [
+        "Lột da hóa chất sâu với phenol",
+        "Lột da hóa chất nông",
+        "Lột da bằng dầu croton",
+        "Lột da hóa chất độ sâu trung bình đến sâu"
+      ],
+      "a": 1,
+      "e": "Lột da hóa chất nông có hiệu quả trong mụn không viêm và tăng sắc tố sau mụn.",
+      "kp": 3,
+      "lvl": "apdung",
+      "ev": "Lột da bằng hóa chất nông có hiệu quả trong điều trị mụn trứng cá thông thường (đặc biệt là mụn trứng cá không viêm), tăng sắc tố sau mụn và sẹo mụn nông"
+    },
+    {
+      "q": "Trước khi lột da cho một bệnh nhân mới, mức chống chỉ định được chương mô tả ra sao?",
+      "o": [
+        "Rất ít, nhưng phải hỏi kỹ tiền sử bệnh",
+        "Nhiều, nên tránh lột da ở đa số bệnh nhân",
+        "Không có, chỉ cần quan sát da bằng mắt",
+        "Chỉ có ở người trên 60 tuổi"
+      ],
+      "a": 0,
+      "e": "Chống chỉ định lột da rất ít, nhưng cần khai thác tiền sử để phát hiện bệnh đồng mắc.",
+      "kp": 4,
+      "lvl": "apdung",
+      "ev": "Có rất ít chống chỉ định đối với lột da bằng hóa chất."
+    },
+    {
+      "q": "Trước khi lột da, bạn cần làm gì để xác định bệnh nhân có phù hợp hay không?",
+      "o": [
+        "Chụp X-quang toàn thân",
+        "Chỉ kiểm tra màu da bằng mắt",
+        "Hỏi kỹ tiền sử bệnh để tìm bệnh đồng mắc",
+        "Cạo lông vùng điều trị một tuần trước"
+      ],
+      "a": 2,
+      "e": "Cần hỏi kỹ tiền sử để phát hiện bệnh đồng mắc khiến bệnh nhân không phù hợp.",
+      "kp": 5,
+      "lvl": "apdung",
+      "ev": "Cần hỏi kỹ tiền sử bệnh để xác định xem có các bệnh đồng mắc khiến bệnh nhân không phù hợp với lột da bằng hóa chất hay không."
+    },
+    {
+      "q": "Quy trình lột da Jessner bắt đầu bằng bước nào sau khi chuẩn bị?",
+      "o": [
+        "Trung hòa bằng bicarbonate ngay lập tức",
+        "Đắp băng kín suốt 48 giờ",
+        "Thoa retinoid đường uống trước một tuần",
+        "Làm sạch và tẩy nhờn da, sau đó thoa đều JS"
+      ],
+      "a": 3,
+      "e": "Sau làm sạch và tẩy nhờn, dung dịch Jessner được thoa đều lên vùng điều trị.",
+      "kp": 6,
+      "lvl": "hieu",
+      "ev": "Sau khi làm sạch và tẩy nhờn cho da, JS được thoa đều lên các vùng điều trị."
+    },
+    {
+      "q": "Lột da Jessner khác acid glycolic ở điểm nào sau thủ thuật?",
+      "o": [
+        "Phải trung hòa ngay bằng nước lạnh",
+        "Không cần trung hòa",
+        "Phải để lâu 24 giờ rồi rửa",
+        "Phải đắp mặt nạ than hoạt tính"
+      ],
+      "a": 1,
+      "e": "Không giống lột da bằng acid glycolic, Jessner không cần trung hòa.",
+      "kp": 7,
+      "lvl": "hieu",
+      "ev": "Không giống như lột da bằng GA, không cần phải trung hòa."
+    },
+    {
+      "q": "Sau khi thoa Jessner, bệnh nhân thấy vùng trắng dạng phấn và lo lắng. Theo chương, vùng trắng này đến từ đâu?",
+      "o": [
+        "Kết tủa hóa chất, không phải đông tụ mô",
+        "Chảy máu dưới da",
+        "Nhiễm nấm tại chỗ",
+        "Hoại tử toàn bộ thượng bì"
+      ],
+      "a": 0,
+      "e": "Vùng trắng dạng phấn do kết tủa hóa chất, không phải kết sương thực sự do đông tụ mô.",
+      "kp": 8,
+      "lvl": "apdung",
+      "ev": "Điều này là do sự kết tủa của các hóa chất và không phải là hiện tượng kết sương thực sự từ sự đông tụ mô."
+    },
+    {
+      "q": "Khi thoa thêm lớp Jessner để lột da sâu hơn, điều gì có thể xảy ra theo chương?",
+      "o": [
+        "Da mất hoàn toàn cảm giác",
+        "Da tự lành trong một giờ không đỏ",
+        "Da đỏ hơn và có thể có vùng kết sương trắng do đông tụ mô",
+        "Không thay đổi gì so với lớp đầu"
+      ],
+      "a": 2,
+      "e": "Thoa nhiều lớp làm da đỏ hơn và có thể xuất hiện kết sương trắng do đông tụ mô.",
+      "kp": 9,
+      "lvl": "apdung",
+      "ev": "Càng thoa nhiều lớp da càng trở nên đỏ và có thể có các vùng kết sương trắng do đông tụ mô."
+    },
+    {
+      "q": "Biến chứng của SCP và MDCP khi được thực hiện bởi bác sĩ có kinh nghiệm thường ra sao?",
+      "o": [
+        "Rất phổ biến, xảy ra ở đa số ca",
+        "Chỉ xảy ra khi dùng phenol",
+        "Luôn dẫn tới sẹo vĩnh viễn",
+        "Không phổ biến"
+      ],
+      "a": 3,
+      "e": "Biến chứng của SCP và MDCP không phổ biến khi thực hiện bởi người có kinh nghiệm.",
+      "kp": 10,
+      "lvl": "hieu",
+      "ev": "Các biến chứng từ SCP và MDCP là không phổ biến khi được thực hiện bởi một bác sĩ có kinh nghiệm."
+    },
+    {
+      "q": "Nhóm lột da nào có rủi ro biến chứng cao hơn theo chương?",
+      "o": [
+        "Lột da nông (SCP) có nguy cơ cao nhất",
+        "Lột da độ trung bình và sâu (MDCP và DCP)",
+        "Lột da nông và độ sâu trung bình có rủi ro như nhau",
+        "Không nhóm nào có rủi ro khác nhau"
+      ],
+      "a": 1,
+      "e": "Rủi ro biến chứng cao hơn với MDCP và DCP.",
+      "kp": 11,
+      "lvl": "apdung",
+      "ev": "Tuy nhiên, các tác dụng phụ và biến chứng có thể xảy ra và rủi ro cao hơn với MDCP và DCP (Hộp 160.1)"
+    }
+  ],
+  "imgq": [],
+  "gen": "claude-haiku+sonnet"
+}

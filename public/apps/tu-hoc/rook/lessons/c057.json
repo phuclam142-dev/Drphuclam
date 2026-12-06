@@ -1,0 +1,299 @@
+{
+ "ch": 57,
+ "section": 5,
+ "title_vi": "Các bệnh mucin hóa da (Cutaneous Mucinoses)",
+ "title_en": "Cutaneous Mucinoses",
+ "src": "Rook 8th ed (2010)",
+ "updated": "2026-11-29",
+ "gen": "sonnet5.5+review",
+ "objectives": [
+  "Nắm đặc điểm hóa mô của glycosaminoglycan acid và trung tính và cách phân loại bệnh mucin hóa da",
+  "Mô tả lâm sàng, mô bệnh học, tiên lượng và điều trị lichen myxoedematosus/scleromyxoedema",
+  "Phân biệt các thể khu trú: acral persistent, trẻ nhỏ, tự khỏi, mô bào mucin tiến triển di truyền, focal mucinosis",
+  "Nhận biết hội chứng REM và mucin hóa nang lông (follicular mucinosis) cùng liên quan với lymphoma",
+  "Hiểu các mucin hóa thứ phát (lupus, bệnh mô liên kết, hội chứng tăng bạch cầu ái toan–đau cơ, dầu độc)"
+ ],
+ "read": [
+  {
+   "t": "Mucin và hóa mô: glycosaminoglycan acid và trung tính (Mucinoses)"
+  },
+  {
+   "t": "Phân loại bệnh mucin hóa da: nguyên phát lan tỏa, nang lông, khu trú; thứ phát"
+  },
+  {
+   "t": "Lichen myxoedematosus và scleromyxoedema (hội chứng Arndt–Gottron)"
+  },
+  {
+   "t": "Acral persistent papular mucinosis, mucinosis dạng sẩn ở trẻ nhỏ, thể tự khỏi"
+  },
+  {
+   "t": "Mô bào mucin tiến triển di truyền, cutaneous focal mucinosis, mucinous naevus"
+  },
+  {
+   "t": "Hội chứng reticular erythematous mucinosis (REM)"
+  },
+  {
+   "t": "Follicular mucinosis (alopecia mucinosa) và thể giống mày đay"
+  },
+  {
+   "t": "Mucin hóa thứ phát: lupus ban đỏ, bệnh mô liên kết, L-tryptophan, hội chứng dầu độc"
+  }
+ ],
+ "points": [
+  {
+   "q": "Glycosaminoglycan acid nhuộm thế nào?",
+   "a": "Bắt màu toluidine blue, colloidal iron, Alcian blue pH 2.5; PAS nhuộm heparin nhưng không nhuộm acid hyaluronic; rõ hơn trên mô đông lạnh hoặc cố định cetylpyridinium so với formalin."
+  },
+  {
+   "q": "Glycosaminoglycan trung tính khác gì?",
+   "a": "Là glycoprotein; Hale và Alcian blue âm tính nhưng PAS dương tính."
+  },
+  {
+   "q": "Scleromyxoedema liên quan gì về huyết thanh?",
+   "a": "Thường đi kèm bệnh gammopathy đơn dòng; hầu như luôn có paraprotein IgG trên điện di huyết thanh dù protein toàn phần bình thường."
+  },
+  {
+   "q": "Mô bệnh học scleromyxoedema?",
+   "a": "Mucin lắng đọng ở trung bì giữa và sâu, đẩy lệch sợi collagen, không ở nhú bì hay quanh mạch; có nguyên bào sợi lớn hình sao trong chất nền mucin."
+  },
+  {
+   "q": "Phân biệt scleromyxoedema với xơ cứng bì?",
+   "a": "Da dày nhưng di động trên mô dưới da và có nhiều sẩn nhỏ đồng đều xếp thành đường; xơ cứng bì da dày dính chặt, không có sẩn."
+  },
+  {
+   "q": "Đặc điểm lâm sàng của scleromyxoedema?",
+   "a": "Sẩn hợp lưu, xơ cứng, da dày lan tỏa, nếp mặt đậm, hạn chế gấp ngón; có thể có bất thường tim mạch (~10%), yếu cơ."
+  },
+  {
+   "q": "Tiên lượng và điều trị scleromyxoedema?",
+   "a": "Tiên lượng xấu; nhiều phương pháp (thalidomide, IVIG, plasmapheresis...) nhưng melphalan liều cao kèm ghép tế bào gốc tự thân cho lui bệnh bền vững ở đa số bệnh nhân."
+  },
+  {
+   "q": "Acral persistent papular mucinosis?",
+   "a": "Sẩn rời hoặc dạng vòng ở mặt duỗi bàn tay, cổ tay, cẳng tay, kéo dài nhiều năm, thường không có bất thường hệ thống."
+  },
+  {
+   "q": "Self-healing juvenile cutaneous mucinosis?",
+   "a": "Khởi phát sớm, có viêm, tự khỏi sau vài tháng; sẩn, nốt, mảng ở đầu và thân; có thể do rối loạn tạm thời chức năng nguyên bào sợi, có thể do virus."
+  },
+  {
+   "q": "Hereditary progressive mucinous histiocytosis?",
+   "a": "Có thể di truyền trội NST thường, sẩn/nốt màu da từ thập niên đầu, không tự khỏi, chỉ ghi nhận ở nữ."
+  },
+  {
+   "q": "Cutaneous focal mucinosis có liên quan hội chứng nào?",
+   "a": "Một sẩn/nốt đơn độc không triệu chứng; cắt bỏ tại chỗ là đủ; là một phần hội chứng Birt–Hogg–Dubé với u xơ nang lông và nguy cơ ung thư thận."
+  },
+  {
+   "q": "Hội chứng REM và điều trị?",
+   "a": "Ban đỏ dạng lưới ở ngực, lưng trung tâm, chủ yếu nữ trung niên, liên quan ánh sáng; corticoid bôi không hiệu quả, thuốc kháng sốt rét hầu như luôn hiệu quả."
+  },
+  {
+   "q": "Follicular mucinosis liên quan lymphoma thế nào?",
+   "a": "Khoảng 15% ca có kèm lymphoma (thường tế bào T); nhiều bạch cầu ái toan và thay đổi mucin rõ ở biểu mô nang lông gợi lành tính, xâm nhập quanh nang dày có tế bào không điển hình gợi lymphoma."
+  },
+  {
+   "q": "Papulonodular mucinosis trong lupus?",
+   "a": "Sẩn nốt màu da vô cảm ở vùng không có tổn thương lupus đặc hiệu; khoảng một phần ba trường hợp xuất hiện trước bằng chứng lâm sàng và huyết thanh của SLE."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Mẫu sinh thiết ngâm formalin cho thấy mucin nhạt màu. Để thấy rõ glycosaminoglycan acid hơn nên bảo quản bằng cách nào?",
+   "o": [
+    "Mô đông lạnh hoặc dung dịch cetylpyridinium chloride 1%",
+    "Cố định formalin đệm kéo dài thêm vài ngày",
+    "Đúc paraffin rồi nhuộm PAS có diastase",
+    "Cố định glutaraldehyde để soi điện tử"
+   ],
+   "a": 0,
+   "e": "Glycosaminoglycan acid nhuộm sáng hơn nhiều trong mô cố định đông lạnh hoặc bảo quản trong cetylpyridinium chloride 1% so với formalin.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "In general, acid glycosaminoglycans stain much brighter in frozen fixed tissue, or in specimens preserved in 1% cetylpyridinium chloride solution"
+  },
+  {
+   "q": "Một chất lắng đọng trung bì âm tính với Hale và Alcian blue nhưng dương tính với PAS thuộc loại nào?",
+   "o": [
+    "Glycosaminoglycan acid như acid hyaluronic",
+    "Glycoprotein (glycosaminoglycan trung tính)",
+    "Heparin sulfat dạng sulfate hóa mạnh",
+    "Chondroitin sulfate dạng acid"
+   ],
+   "a": 1,
+   "e": "Glycosaminoglycan trung tính là glycoprotein, Hale và Alcian blue âm tính, PAS dương tính.",
+   "kp": 1,
+   "lvl": "hieu",
+   "ev": "Hale and Alcian blue stains are negative but PAS stain is positive."
+  },
+  {
+   "q": "Bệnh nhân có sẩn hợp lưu xơ cứng, da dày mặt. Xét nghiệm huyết thanh nào gần như luôn dương tính trong scleromyxoedema?",
+   "o": [
+    "Paraprotein IgA chuỗi nhẹ lambda",
+    "Paraprotein IgM đơn dòng",
+    "Kháng thể kháng Scl-70",
+    "Paraprotein lớp IgG"
+   ],
+   "a": 3,
+   "e": "Hầu như luôn có paraprotein IgG trên điện di huyết thanh.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "An IgG class paraproteinaemia is almost always found on serum"
+  },
+  {
+   "q": "Sinh thiết scleromyxoedema, hình ảnh nào điển hình?",
+   "o": [
+    "Mucin ở trung bì giữa và sâu đẩy lệch collagen, có nguyên bào sợi hình sao",
+    "Mucin quanh mạch máu ở nhú bì với thâm nhiễm bạch cầu ái toan",
+    "Mucin ở thượng bì với thoái hóa hốc đáy",
+    "Mucin giới hạn ở bao rễ ngoài của nang lông"
+   ],
+   "a": 0,
+   "e": "Mucin ở trung bì giữa và sâu, đẩy lệch collagen, không ở nhú bì hay quanh mạch.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Mucinous deposits occur in the middle and deeper layers of the dermis, where they displace collagen fibres, but do not involve the dermal papillae or accumulate around blood vessels."
+  },
+  {
+   "q": "Da bàn tay dày kèm nhiều sẩn nhỏ đồng đều xếp đường, da còn di động trên mô dưới da. Chẩn đoán nghiêng về?",
+   "o": [
+    "Xơ cứng bì hệ thống",
+    "Scleredema",
+    "Scleromyxoedema",
+    "Xơ hóa hệ thống do thận"
+   ],
+   "a": 2,
+   "e": "Scleromyxoedema da dày nhưng di động trên mô dưới da và có sẩn, khác xơ cứng bì dính chặt không sẩn.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "in scleroderma the skin is thickened and bound-down, whereas in scleromyxoedema it is also thickened but moveable over the subcutis. Papules are absent in scleroedema and scleroderma, but common in scleromyxoedema."
+  },
+  {
+   "q": "Bệnh nhân scleromyxoedema nặng, thất bại nhiều điều trị. Lựa chọn cho lui bệnh bền vững ở đa số bệnh nhân là gì?",
+   "o": [
+    "Melphalan liều cao kèm ghép tế bào gốc tự thân",
+    "Corticoid toàn thân đơn độc",
+    "Retinoid thơm uống",
+    "Tacrolimus bôi"
+   ],
+   "a": 0,
+   "e": "Melphalan liều cao kèm ghép tế bào gốc tự thân cho lui bệnh bền vững ở đa số bệnh nhân.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Highdose melphalan chemotherapy with autologous stem cell transplantation offers durable remission in most patients"
+  },
+  {
+   "q": "Bệnh nhân có sẩn rời, dạng vòng ở mặt duỗi bàn tay, cổ tay, cẳng tay kéo dài nhiều năm, không bất thường hệ thống. Chẩn đoán?",
+   "o": [
+    "Mucinosis dạng sẩn ở trẻ nhỏ",
+    "Self-healing papular mucinosis",
+    "Hội chứng REM",
+    "Acral persistent papular mucinosis"
+   ],
+   "a": 3,
+   "e": "Đây là mô tả đặc trưng của acral persistent papular mucinosis.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "discrete papules or annular lesions on the extensor surfaces of the hands, wrists and forearms, mucinous deposits within the dermis, persisting for several years, and usually an absence of systemic abnormalities"
+  },
+  {
+   "q": "Trẻ nhỏ có sẩn, nốt, mảng ở đầu và thân kèm viêm, tự khỏi sau vài tháng. Chẩn đoán?",
+   "o": [
+    "Mô bào mucin tiến triển di truyền",
+    "Self-healing juvenile cutaneous mucinosis",
+    "Cutaneous focal mucinosis",
+    "Mucinous naevus"
+   ],
+   "a": 1,
+   "e": "Khởi phát sớm, có viêm và tự khỏi sau vài tháng là đặc trưng của thể tự khỏi.",
+   "kp": 8,
+   "lvl": "hieu",
+   "ev": "is a rare disorder characterized by an early age of onset accompanied by inflammatory phenomena and spontaneous resolution over a few months."
+  },
+  {
+   "q": "Bé gái có sẩn màu da tăng dần từ thập niên đầu, không bao giờ tự thoái triển. Chẩn đoán nào phù hợp?",
+   "o": [
+    "Mucinosis dạng sẩn ở trẻ nhỏ",
+    "Self-healing juvenile mucinosis",
+    "Mô bào mucin tiến triển di truyền",
+    "Acral persistent papular mucinosis"
+   ],
+   "a": 2,
+   "e": "Khác các bệnh mô bào lành tính khác, bệnh không tự khỏi nên số sẩn tăng dần.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "there is no spontaneous resolution, so that a steadily increasing"
+  },
+  {
+   "q": "Bệnh nhân có nhiều u xơ nang lông và một nốt mucin hóa khu trú. Cần tầm soát nguy cơ gì?",
+   "o": [
+    "Ung thư thận",
+    "Lymphoma tế bào T",
+    "Ung thư tuyến giáp",
+    "Đa u tủy"
+   ],
+   "a": 0,
+   "e": "Focal cutaneous mucinosis là một phần hội chứng Birt–Hogg–Dubé, có nguy cơ ung thư thận.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Focal cutaneous mucinosis forms part of the Birt–Hogg–Dubé syndrome, where it is associated with multiple fibrofolliculomas and a predisposition to renal cancer"
+  },
+  {
+   "q": "Nữ trung niên có ban đỏ dạng lưới ở ngực và lưng, nhạy ánh sáng, REM. Thuốc nào thường có hiệu quả?",
+   "o": [
+    "Corticoid bôi mạnh",
+    "Thuốc kháng sốt rét",
+    "Ciclosporin",
+    "Isotretinoin uống"
+   ],
+   "a": 1,
+   "e": "Thuốc kháng sốt rét hầu như luôn hiệu quả, còn corticoid bôi và ciclosporin không hiệu quả.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Topical steroids are ineffective, but fortunately antimalarials are almost invariably effective in controlling the eruption"
+  },
+  {
+   "q": "Trong scleromyxoedema, bất thường tim mạch xuất hiện ở khoảng bao nhiêu phần trăm ca?",
+   "o": [
+    "Khoảng 1%",
+    "Khoảng 25%",
+    "Khoảng 10%",
+    "Khoảng 50%"
+   ],
+   "a": 2,
+   "e": "Bất thường tim mạch có thể gặp ở khoảng 10% ca.",
+   "kp": 5,
+   "lvl": "nho",
+   "ev": "cardiovascular abnormalities may occur in 10% of cases"
+  },
+  {
+   "q": "Sinh thiết follicular mucinosis thấy xâm nhập quanh nang dày có tế bào không điển hình và hướng biểu bì. Nghĩ nhiều đến?",
+   "o": [
+    "Thể lành tính, tự khỏi",
+    "Thể có lymphoma kèm theo",
+    "Thể mạn tính lành tính kéo dài nhiều năm",
+    "Thể giống mày đay"
+   ],
+   "a": 1,
+   "e": "Hướng biểu bì của lympho bào và xâm nhập quanh nang dày có tế bào không điển hình gợi lymphoma kèm theo.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "favour a benign form, whereas lymphocytic epidermotropism and a dense perifollicular infiltrate with atypical cells suggests an associated lymphoma."
+  },
+  {
+   "q": "Bệnh nhân lupus có sẩn nốt màu da vô cảm ở cổ, thân, vùng không có tổn thương lupus đặc hiệu. Ý nghĩa tiên lượng?",
+   "o": [
+    "Luôn xuất hiện sau khi SLE đã rõ",
+    "Chỉ gặp ở lupus dạng đĩa đơn thuần",
+    "Có thể xuất hiện trước SLE trong khoảng một phần ba ca",
+    "Chỉ xuất hiện trên vùng da có tổn thương lupus đặc hiệu"
+   ],
+   "a": 2,
+   "e": "Khoảng một phần ba ca xuất hiện trước bằng chứng lâm sàng và huyết thanh của SLE, đôi khi nhiều năm.",
+   "kp": 13,
+   "lvl": "hieu",
+   "ev": "one-third of cases it precedes both clinical and serological evidence of systemic lupus erythematosus, sometimes by several years"
+  }
+ ],
+ "imgq": []
+}

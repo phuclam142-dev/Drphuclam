@@ -1,0 +1,302 @@
+{
+ "ch": 64,
+ "section": 6,
+ "title_vi": "Rối loạn tiêu gai di truyền (bệnh Darier, bệnh Hailey–Hailey)",
+ "title_en": "Inherited Acantholytic Disorders (Darier, Hailey–Hailey)",
+ "src": "Rook 8th ed (2010)",
+ "updated": "2026-11-29",
+ "gen": "sonnet5.5+review",
+ "imgq": [],
+ "objectives": [
+  "Nêu được cơ chế di truyền và sinh bệnh học của bệnh Darier (ATP2A2/SERCA2) và bệnh Hailey–Hailey (ATP2C1/SPCA1)",
+  "Mô tả đặc điểm lâm sàng, móng, lòng bàn tay chân và các yếu tố khởi phát của bệnh Darier",
+  "Mô tả đặc điểm lâm sàng, yếu tố làm nặng và biến chứng của bệnh Hailey–Hailey",
+  "Phân biệt về mô bệnh học giữa Darier, Hailey–Hailey và pemphigus tự miễn",
+  "Lựa chọn hướng điều trị phù hợp cho từng bệnh và chẩn đoán phân biệt thường gặp"
+ ],
+ "read": [
+  {
+   "t": "Bệnh Darier: định nghĩa, dịch tễ và di truyền (Darier's disease)"
+  },
+  {
+   "t": "Căn nguyên và sinh bệnh học của bệnh Darier: đột biến ATP2A2, SERCA2 (Aetiology)"
+  },
+  {
+   "t": "Mô bệnh học bệnh Darier: corps ronds và grains (Pathology)"
+  },
+  {
+   "t": "Đặc điểm lâm sàng, móng, niêm mạc và các thể bệnh Darier (Clinical features, variants)"
+  },
+  {
+   "t": "Biểu hiện kèm theo, chẩn đoán phân biệt và điều trị bệnh Darier (Associated features, Treatment)"
+  },
+  {
+   "t": "Bệnh Hailey–Hailey: di truyền, ATP2C1/SPCA1 và sinh bệnh học (Aetiology, Pathogenesis)"
+  },
+  {
+   "t": "Mô bệnh học bệnh Hailey–Hailey: hình ảnh bức tường gạch đổ nát (Histopathology)"
+  },
+  {
+   "t": "Lâm sàng, biến chứng và chẩn đoán phân biệt bệnh Hailey–Hailey (Clinical features, Differential diagnosis)"
+  },
+  {
+   "t": "Tiên lượng, cận lâm sàng và điều trị bệnh Hailey–Hailey (Prognosis, Investigations, Treatment)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Bệnh Darier di truyền và do gen nào gây ra?",
+   "a": "Bệnh di truyền trội nhiễm sắc thể thường, do đột biến gen ATP2A2 ở 12q24.1 mã hóa bơm calci SERCA2 của lưới nội chất; biểu hiện thay đổi nhưng độ thâm nhập hoàn toàn ở người lớn."
+  },
+  {
+   "q": "Cơ chế sinh bệnh của bệnh Darier là gì?",
+   "a": "Đột biến gây thiếu hụt đơn bội làm giảm chức năng SERCA2b, giảm calci trong lưới nội chất, giảm vận chuyển protein desmosome đến màng tế bào gây mất kết dính; stress còn dễ gây apoptosis (tế bào loạn sừng)."
+  },
+  {
+   "q": "Mô bệnh học đặc trưng của bệnh Darier?",
+   "a": "Khe hở (lacunae) trên lớp đáy, tiêu gai trên đáy kèm loạn sừng với corps ronds ở lớp gai và grains ở lớp trên; thương tổn không chỉ ở nang lông mà cả quanh ống tuyến mồ hôi."
+  },
+  {
+   "q": "Thương tổn lâm sàng điển hình của bệnh Darier?",
+   "a": "Sẩn chắc, ráp, màu da, vàng nâu hoặc nâu ở vùng tiết bã (thân, mặt, bờ chân tóc); ở da đầu giống tăng tiết bã nhưng sờ có cảm giác gai; ở nếp gấp có thể sùi, hôi."
+  },
+  {
+   "q": "Biểu hiện móng và lòng bàn tay chân trong bệnh Darier?",
+   "a": "Móng có dải dọc đỏ hoặc trắng thường kết thúc bằng khía ở bờ tự do (dấu hiệu đặc trưng), móng giòn; lòng bàn tay chân có lỗ rỗ nhỏ hoặc dày sừng điểm, dạng sợi."
+  },
+  {
+   "q": "Yếu tố làm khởi phát hoặc nặng bệnh Darier?",
+   "a": "Nhiệt, ánh sáng đặc biệt cháy nắng (UVB có thể gây thương tổn thực nghiệm), và liệu pháp lithium làm khởi phát và nặng thêm; steroid có thể làm nặng thể naevoid."
+  },
+  {
+   "q": "Các thể lâm sàng và bệnh kèm trong Darier?",
+   "a": "Thể nặng hoặc không điển hình thường do đột biến missense; có thể gặp thể bọng nước, nếp gấp, thể naevus theo đường Blaschko (khảm soma); dễ nhiễm herpes simplex và Kaposi dạng thủy đậu."
+  },
+  {
+   "q": "Nguyên tắc điều trị bệnh Darier?",
+   "a": "Thể nhẹ dùng chất làm mềm, vệ sinh, tránh cháy nắng; retinoid bôi nếu dung nạp; thể nặng dùng retinoid uống (acitretin, isotretinoin); đợt viêm nặng có thể đáp ứng ciclosporin; mài da hoặc laser cho vùng khu trú."
+  },
+  {
+   "q": "Bệnh Hailey–Hailey di truyền và do gen nào?",
+   "a": "Di truyền trội nhiễm sắc thể thường, tỷ lệ khoảng 1/50 000, do đột biến một alen ATP2C1 ở 3q21 mã hóa bơm Ca2+/Mn2+ SPCA1 ở bộ Golgi; thiếu hụt đơn bội SPCA1 giải thích kiểu trội."
+  },
+  {
+   "q": "Lâm sàng điển hình của bệnh Hailey–Hailey?",
+   "a": "Khởi phát tuổi 30–40 với mụn nước–mủ nhão, trợt đóng vảy, mảng hình vòng ở vùng ma sát (cổ, nách, bẹn, tầng sinh môn); lan ly tâm, lành ở giữa; có thể sùi hôi, nứt; móng có dải trắng dọc."
+  },
+  {
+   "q": "Yếu tố làm nặng bệnh Hailey–Hailey?",
+   "a": "Các tác nhân gây viêm da như viêm da tiếp xúc, UVB, đổ mồ hôi, ma sát, nhiễm trùng da hoặc ghẻ; bệnh có thể được phát hiện tình cờ khi gỡ băng dính ở phòng test áp da."
+  },
+  {
+   "q": "Mô bệnh học Hailey–Hailey và phân biệt với bệnh khác?",
+   "a": "Khe và bọng tiêu gai trên lớp đáy, tiêu gai lan rộng tạo hình 'bức tường gạch đổ nát', ít loạn sừng; không có IgG và bổ thể trong thượng bì (khác pemphigus); corps ronds và grains ít hơn Darier."
+  },
+  {
+   "q": "Chẩn đoán phân biệt lâm sàng của bệnh Hailey–Hailey?",
+   "a": "Dễ chẩn đoán nhầm với chốc, eczema, nấm candida kẽ, nấm da; herpes simplex gây đợt đau khó phân biệt; thể nặng giống hồng ban đa dạng hoặc TEN; dải trắng dọc móng giúp xác định."
+  },
+  {
+   "q": "Nguyên tắc điều trị bệnh Hailey–Hailey?",
+   "a": "Giảm ma sát, giữ nếp gấp khô, mặc đồ rộng mát; corticosteroid bôi mạnh vừa đến mạnh phối hợp kháng khuẩn/kháng nấm, giảm hiệu lực sớm để tránh teo; kháng sinh dài hạn; botulinum toxin giảm mồ hôi; các phương pháp khác bằng chứng yếu."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh Darier gây ra do đột biến gen nào, mã hóa protein nào?",
+   "o": [
+    "ATP2C1, bơm Ca2+/Mn2+ SPCA1 ở bộ Golgi",
+    "ATP2A2, bơm calci SERCA2 ở lưới nội chất",
+    "DSP, desmoplakin của mảng desmosome",
+    "DSG1, desmoglein 1 của desmosome"
+   ],
+   "a": 1,
+   "e": "Bệnh Darier do đột biến ATP2A2 ở 12q24.1 mã hóa bơm calci SERCA2 của lưới nội chất.",
+   "kp": 0,
+   "lvl": "nho",
+   "ev": "gene at chromosome 12q24.1, which encodes the sarco/endoplasmic reticulum calcium ATPase type 2 (SERCA2)"
+  },
+  {
+   "q": "Cơ chế nào giải thích tình trạng mất kết dính tế bào sừng trong bệnh Darier?",
+   "o": [
+    "Tự kháng thể IgG chống desmoglein lắng đọng giữa các tế bào sừng",
+    "Đột biến keratin 5 và 14 làm đứt bộ khung tế bào",
+    "Giảm vận chuyển protein desmosome đến màng tế bào do thiếu SERCA2b",
+    "Thiếu hụt collagen VII ở vùng màng đáy"
+   ],
+   "a": 2,
+   "e": "Thiếu SERCA2b gây giảm vận chuyển protein desmosome đến màng tế bào, dẫn đến mất kết dính.",
+   "kp": 1,
+   "lvl": "hieu",
+   "ev": "reduced trafficking\nof desmosomal proteins to the cell membrane, underlying the\nfailure of adhesion"
+  },
+  {
+   "q": "Trên mô bệnh học, các tế bào nhỏ co rút bào tương ở lớp trên thượng bì trong bệnh Darier được gọi là gì và có nguồn gốc từ đâu?",
+   "o": [
+    "Grains, hình thành từ corps ronds loạn sừng",
+    "Tế bào Tzanck, hình thành từ tế bào đáy tiêu gai",
+    "Thể Civatte, hình thành từ tế bào đáy hoại tử",
+    "Thể Russell, hình thành từ tế bào plasma"
+   ],
+   "a": 0,
+   "e": "Corps ronds loạn sừng sớm sinh ra các grains là những tế bào nhỏ co rút bào tương ở lớp trên thượng bì.",
+   "kp": 2,
+   "lvl": "hieu",
+   "ev": "they give rise to the grains,\nsmall cells with shrunken cytoplasm, seen in the upper layers of\nthe epidermis"
+  },
+  {
+   "q": "Bệnh nhân có mảng đóng vảy dày ở da đầu nhìn giống viêm da tiết bã nhưng sờ thấy ráp như có gai, kèm sẩn sừng ở thân. Chẩn đoán nghĩ đến nhiều nhất?",
+   "o": [
+    "Vảy nến da đầu",
+    "Pemphigus tróc lá",
+    "Bệnh Darier",
+    "Bệnh Hailey–Hailey"
+   ],
+   "a": 2,
+   "e": "Ở da đầu bệnh Darier, vảy dày giống tăng tiết bã nhưng có cảm giác gai khi sờ.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "On the scalp, the heavy crusting simulates seborrhoea, but has a characteristic spiny feel to palpation."
+  },
+  {
+   "q": "Bệnh nhân có sẩn sừng ở vùng tiết bã. Dấu hiệu móng nào gợi ý nhất chẩn đoán Darier?",
+   "o": [
+    "Dải dọc đỏ hoặc trắng, tận cùng bằng khía ở bờ tự do móng",
+    "Lỗ rỗ dạng đê khâu đều trên bề mặt móng",
+    "Tách móng với viền vàng ở rìa",
+    "Đường Beau ngang do ngừng tăng trưởng"
+   ],
+   "a": 0,
+   "e": "Móng Darier có dải dọc đỏ hoặc trắng thường tận cùng ở khía bờ tự do.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "red\nor white longitudinal bands of varying width, often ending in a\npathognomic notch at the free margin of the nail"
+  },
+  {
+   "q": "Bệnh nhân Darier ổn định được bắt đầu điều trị rối loạn lưỡng cực, sau đó phát ban nặng lên. Thuốc nào nhiều khả năng là nguyên nhân?",
+   "o": [
+    "Valproat",
+    "Carbamazepin",
+    "Quetiapin",
+    "Lithium"
+   ],
+   "a": 3,
+   "e": "Liệu pháp lithium làm khởi phát và làm nặng thêm ban của bệnh Darier.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Lithium therapy precipitates and exacerbates the rash."
+  },
+  {
+   "q": "Bệnh nhân Darier xuất hiện đột ngột nhiều mụn nước đau lan rộng kèm sốt trên nền thương tổn. Biến chứng nào cần nghĩ tới trước tiên?",
+   "o": [
+    "Chàm hóa tiếp xúc do thuốc bôi",
+    "Nhiễm herpes simplex lan tỏa",
+    "Chuyển dạng ung thư tế bào vảy",
+    "Pemphigus tăng sinh"
+   ],
+   "a": 1,
+   "e": "Bệnh nhân Darier dễ nhiễm herpes simplex (có thể gây Kaposi dạng thủy đậu).",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Patients do have an increased susceptibility to herpes simplex [40]."
+  },
+  {
+   "q": "Bệnh nhân Darier thể nặng, lan rộng, thương tổn dày sừng nhiều không đáp ứng chất làm mềm. Lựa chọn toàn thân phù hợp nhất?",
+   "o": [
+    "Methotrexat liều thấp",
+    "Dapson",
+    "Retinoid uống như acitretin hoặc isotretinoin",
+    "Hydroxychloroquin"
+   ],
+   "a": 2,
+   "e": "Với bệnh Darier nặng, retinoid uống thường hiệu quả.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "oral retinoids are usually effective; both\nacitretin and isotretinoin are used"
+  },
+  {
+   "q": "Bệnh Hailey–Hailey do đột biến gen nào, vị trí bơm ở đâu?",
+   "o": [
+    "ATP2A2, lưới nội chất",
+    "ATP2C1, bộ Golgi",
+    "ATP7A, mạng lưới trans-Golgi",
+    "KRT5, bộ khung keratin"
+   ],
+   "a": 1,
+   "e": "Hailey–Hailey do đột biến ATP2C1 mã hóa SPCA1 ở bộ Golgi; thiếu hụt đơn bội gây kiểu trội.",
+   "kp": 8,
+   "lvl": "nho",
+   "ev": "mutations in one\ncopy of ATP2C1, a gene on chromosome 3q21 that encodes the\nhuman secretory-pathway Ca2+/Mn2+-ATPase isoform 1 (hSPCA1)\non the Golgi membrane"
+  },
+  {
+   "q": "Người 35 tuổi có mụn nước–mủ nhão, trợt đóng vảy và mảng vòng ở nách, bẹn, cổ, lành ở giữa, tái phát nhiều lần. Chẩn đoán gợi ý nhất?",
+   "o": [
+    "Chốc lở",
+    "Bệnh Darier thể nếp gấp",
+    "Pemphigus vegetans",
+    "Bệnh Hailey–Hailey"
+   ],
+   "a": 3,
+   "e": "Mụn nước–mủ nhão, trợt vảy ở vùng ma sát tuổi 30–40 là điển hình của Hailey–Hailey.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Flaccid vesicopustules, crusted erosions or\nexpanding circinate plaques appear in areas exposed to friction\nsuch as the sides of the neck, axillae, groins and perineum"
+  },
+  {
+   "q": "Bệnh nhân bị trợt đau lan rộng sau khi gỡ băng dính cố định miếng test áp da. Chẩn đoán nào được phát hiện tình cờ?",
+   "o": [
+    "Pemphigoid bọng nước",
+    "Bệnh Hailey–Hailey",
+    "Hồng ban đa dạng",
+    "Viêm da tiếp xúc dị ứng với keo dán"
+   ],
+   "a": 1,
+   "e": "Bệnh Hailey–Hailey có thể được chẩn đoán tình cờ khi gỡ băng dính gây trợt đau lan rộng.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "may be diagnosed serendipitously in the patch test clinic, when\nremoval of adhesive tapes used for holding the patches in place\ncauses extensive, painful erosions"
+  },
+  {
+   "q": "Sinh thiết một mảng ở nách thấy tiêu gai lan rộng trên lớp đáy giống 'bức tường gạch đổ nát', ít loạn sừng, miễn dịch huỳnh quang âm tính. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Pemphigus thông thường",
+    "Bệnh Darier",
+    "Bệnh Grover",
+    "Bệnh Hailey–Hailey"
+   ],
+   "a": 3,
+   "e": "Tiêu gai lan rộng, ít loạn sừng, không lắng đọng IgG và bổ thể là Hailey–Hailey, khác pemphigus.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "In contrast to autoimmune pemphigus, intracellular IgG and complement are not\ndetected in the epidermis"
+  },
+  {
+   "q": "Bệnh nhân bị nứt, trợt ở nếp bẹn tái đi tái lại, từng được chẩn đoán nấm kẽ và đáp ứng một phần với kháng khuẩn. Dấu hiệu nào giúp gợi ý Hailey–Hailey?",
+   "o": [
+    "Dải trắng dọc ở móng",
+    "Lỗ rỗ ở lòng bàn tay",
+    "Sẩn dày sừng ở bờ chân tóc",
+    "Tổn thương niêm mạc miệng lan rộng"
+   ],
+   "a": 0,
+   "e": "Dải trắng dọc ở móng giúp xác định Hailey–Hailey vì bệnh dễ bị chẩn đoán nhầm là chốc, eczema, nấm kẽ.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "longitudinal white bands in the nails may help to confirm the\ndiagnosis"
+  },
+  {
+   "q": "Bệnh nhân Hailey–Hailey ở nách bị tái phát nhiều do ra mồ hôi, đã dùng corticosteroid bôi và kháng khuẩn. Biện pháp bổ trợ nào giúp giảm mồ hôi?",
+   "o": [
+    "Tiêm botulinum toxin vùng nách",
+    "Xạ trị bề mặt liều cao kéo dài",
+    "Methotrexat uống",
+    "Thuốc kháng histamin liều cao"
+   ],
+   "a": 0,
+   "e": "Botulinum toxin vùng nách hoặc dưới vú có thể giúp bằng cách giảm tiết mồ hôi.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Botulinum toxin (axillary or inframammary) may help by reducing sweating"
+  }
+ ]
+}

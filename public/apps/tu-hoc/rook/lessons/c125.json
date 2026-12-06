@@ -1,0 +1,376 @@
+{
+ "ch": 125,
+ "section": 11,
+ "title_vi": "Bỏng và tổn thương do nhiệt",
+ "title_en": "Burns and Heat Injury",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "objectives": [
+  "Nắm đánh giá ban đầu, hồi sức dịch và công thức Parkland trong bỏng",
+  "Nhận biết tổn thương do hít, cách chẩn đoán và xử trí sớm",
+  "Ước lượng %TBSA và phân độ sâu bỏng theo biểu hiện lâm sàng",
+  "Biết nguyên tắc xử trí bỏng toàn bộ bề dày và lựa chọn mảnh ghép",
+  "Nhận diện nguyên nhân tử vong và nguyên tắc kiểm soát nhiễm trùng trong bỏng"
+ ],
+ "read": [
+  {
+   "t": "Đánh giá ban đầu, chăm sóc tiền viện và chuyển tuyến bệnh nhân bỏng"
+  },
+  {
+   "t": "Sốc bỏng và hồi sức (công thức Parkland, mục tiêu, loại dịch)"
+  },
+  {
+   "t": "Tổn thương do hít: chẩn đoán và điều trị"
+  },
+  {
+   "t": "Đánh giá độ sâu bỏng và chăm sóc vết thương sớm"
+  },
+  {
+   "t": "Bỏng toàn bộ bề dày và các chất thay thế da"
+  },
+  {
+   "t": "Kiểm soát nhiễm trùng và nhiễm khuẩn huyết trong bỏng"
+  },
+  {
+   "t": "Tăng chuyển hóa do bỏng và dinh dưỡng"
+  },
+  {
+   "t": "Tóm tắt và kết luận"
+  }
+ ],
+ "points": [
+  {
+   "q": "Nguyên nhân tử vong hàng đầu ở bệnh nhân bỏng hiện nay?",
+   "a": "Nhiễm khuẩn huyết; tiếp theo là suy đa cơ quan và tổn thương não do thiếu oxy."
+  },
+  {
+   "q": "Công thức Parkland cổ điển?",
+   "a": "4 mL × %TBSA × cân nặng (kg) cho 24 giờ, nửa đầu truyền trong 8 giờ đầu."
+  },
+  {
+   "q": "Công thức Parkland cải tiến?",
+   "a": "2 mL × %TBSA × cân nặng (kg); khuyến cáo ABA dùng mức cải tiến 2 mL/kg."
+  },
+  {
+   "q": "Hồi sức dưới mức và quá mức có hậu quả gì?",
+   "a": "Dưới mức gây suy đa cơ quan và tử vong; quá mức gây dịch dâng quá mức. Parkland có thể kém chính xác ở bỏng sâu, rộng hoặc có tổn thương do hít."
+  },
+  {
+   "q": "Công cụ tính diện tích bề mặt cơ thể bị bỏng?",
+   "a": "Biểu đồ Lund và Browder."
+  },
+  {
+   "q": "Oxy 100% trong ngộ độc CO?",
+   "a": "Làm giảm thời gian bán thải CO từ 250 phút xuống dưới 50 phút."
+  },
+  {
+   "q": "Xử trí ban đầu tổn thương do hít?",
+   "a": "Thở oxy 100% qua mặt nạ hoặc ống thông mũi ngay lập tức và duy trì đường thở."
+  },
+  {
+   "q": "Viêm phế quản phổi trong tổn thương do hít xuất hiện khi nào?",
+   "a": "Thường 3–10 ngày sau bỏng, liên quan đến khạc các khuôn đờm nhầy lớn."
+  },
+  {
+   "q": "Phương pháp chẩn đoán tiêu chuẩn tổn thương do hít?",
+   "a": "Nội soi phế quản trên mọi bệnh nhân bỏng; X-quang ngực lúc nhập viện thường không nhạy."
+  },
+  {
+   "q": "Corticosteroid trong tổn thương do hít?",
+   "a": "Chống chỉ định vì tỷ lệ tử vong tăng trong một số nghiên cứu."
+  },
+  {
+   "q": "Kháng sinh dự phòng trong tổn thương do hít?",
+   "a": "Không chỉ định dự phòng; chỉ dùng khi có nhiễm trùng phổi đã ghi nhận."
+  },
+  {
+   "q": "Bỏng toàn bộ bề dày được xử trí thế nào?",
+   "a": "Cắt bỏ và che phủ bằng mảnh ghép tự thân; nếu không đủ, dùng đồng loại hoặc chất thay thế."
+  },
+  {
+   "q": "Bỏng độ một có đặc điểm gì?",
+   "a": "Chỉ tổn thương lớp biểu bì, không tạo bọng nước và không tính vào %TBSA."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo chương, nguyên nhân tử vong hàng đầu ở bệnh nhân bỏng hiện nay là gì?",
+   "o": [
+    "Nhiễm khuẩn huyết",
+    "Suy thận cấp do tiêu cơ vân",
+    "Thuyên tắc phổi",
+    "Sốc giảm thể tích sớm trong 24 giờ đầu"
+   ],
+   "a": 0,
+   "e": "Nhiễm khuẩn huyết là nguyên nhân tử vong hàng đầu hiện nay, tiếp theo là suy đa cơ quan và tổn thương não do thiếu oxy; trước đây tổn thương não do thiếu oxy đứng đầu.",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "Hiện nay, nguyên nhân tử vong hàng đầu ở bệnh nhân bỏng là nhiễm khuẩn huyết, tiếp theo là suy đa cơ quan và tổn thương não do thiếu oxy"
+  },
+  {
+   "q": "Người lớn 70 kg bị bỏng 30% TBSA, áp dụng Parkland cổ điển. Tổng lượng dịch 24 giờ là bao nhiêu?",
+   "o": [
+    "4200 mL",
+    "8400 mL",
+    "2100 mL",
+    "16800 mL"
+   ],
+   "a": 1,
+   "e": "Theo 4 mL × %TBSA × cân nặng: 4 × 30 × 70 = 8400 mL trong 24 giờ, nửa đầu truyền trong 8 giờ đầu.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "4 mL × %TBSA × cân nặng (kg) = nhu cầu dịch trong 24 h"
+  },
+  {
+   "q": "Cùng bệnh nhân 70 kg bỏng 30% TBSA, áp dụng Parkland cải tiến theo khuyến cáo ABA. Tổng dịch 24 giờ là bao nhiêu?",
+   "o": [
+    "8400 mL",
+    "2800 mL",
+    "4200 mL",
+    "1680 mL"
+   ],
+   "a": 2,
+   "e": "Theo 2 mL × %TBSA × cân nặng: 2 × 30 × 70 = 4200 mL trong 24 giờ; ABA khuyến cáo mức cải tiến 2 mL/kg.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "2 mL × %TBSA × cân nặng (kg) = nhu cầu dịch trong 24 h"
+  },
+  {
+   "q": "Yếu tố nào được chương nêu là có thể làm công thức Parkland kém chính xác?",
+   "o": [
+    "Bỏng độ một lan rộng ở thân",
+    "Tuổi trẻ và thể trạng khỏe",
+    "Bỏng chỉ ở một chi",
+    "Tổn thương do hít và hồi sức bị chậm trễ"
+   ],
+   "a": 3,
+   "e": "Parkland có thể không chính xác ở bệnh nhân có vết bỏng lớn hơn hoặc sâu hơn, tổn thương do hít, hồi sức chậm trễ và béo phì.",
+   "kp": 3,
+   "lvl": "hieu",
+   "ev": "ở những bệnh nhân có vết bỏng lớn hơn/sâu hơn, tổn thương do hít, hồi sức bị chậm trễ, béo phì"
+  },
+  {
+   "q": "Hậu quả nghiêm trọng nhất của hồi sức dưới mức là gì?",
+   "o": [
+    "Suy đa cơ quan và tử vong",
+    "Xơ hóa da lan tỏa sau bỏng",
+    "Hẹp thanh quản mạn tính",
+    "Hạ canxi máu mạn tính"
+   ],
+   "a": 0,
+   "e": "Các biến cố thảm khốc liên quan đến hồi sức dưới mức bao gồm suy đa cơ quan và tử vong; hồi sức quá mức gây dịch dâng quá mức.",
+   "kp": 3,
+   "lvl": "hieu",
+   "ev": "Các biến cố thảm khốc liên quan đến hồi sức dưới mức (underresuscitation) bao gồm suy đa cơ quan và tử vong."
+  },
+  {
+   "q": "Cần ước lượng %TBSA bị bỏng để tính công thức hồi sức. Biểu đồ nào được sách nêu?",
+   "o": [
+    "Quy tắc số 9 của Wallace cho trẻ em",
+    "Biểu đồ Lund và Browder",
+    "Thang điểm Endorf",
+    "Thang điểm APACHE II"
+   ],
+   "a": 1,
+   "e": "Biểu đồ Lund và Browder dùng để tính diện tích bề mặt cơ thể bị bỏng; thang điểm Endorf dùng để phân độ tổn thương do hít.",
+   "kp": 4,
+   "lvl": "hieu",
+   "ev": "Biểu đồ Lund và Browder để tính toán diện tích bề mặt cơ thể bị bỏng"
+  },
+  {
+   "q": "Bệnh nhân nghi ngộ độc CO sau cháy nhà kín đang được thở oxy. Tác dụng của oxy 100% đối với CO là gì?",
+   "o": [
+    "Tăng thời gian bán thải CO lên trên 250 phút",
+    "Không làm thay đổi thời gian bán thải CO",
+    "Giảm thời gian bán thải CO từ 250 phút xuống dưới 50 phút",
+    "Chỉ làm giảm cyanide trong máu"
+   ],
+   "a": 2,
+   "e": "Oxy 100% làm giảm thời gian bán thải của CO từ 250 phút xuống dưới 50 phút, nên hỗ trợ thanh thải CO.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "vì oxy 100% làm giảm thời gian bán thải của CO từ 250 min xuống dưới 50 min."
+  },
+  {
+   "q": "Nạn nhân được cứu khỏi đám cháy trong không gian kín, lông mũi và mặt bị cháy xém. Bước xử trí đầu tiên phù hợp là gì?",
+   "o": [
+    "Chờ X-quang ngực vì phổi thường bất thường ngay",
+    "Truyền dịch hạn chế để tránh phù phổi",
+    "Dùng corticosteroid liều cao để giảm phù niêm mạc",
+    "Thở oxy 100% qua mặt nạ hoặc ống thông mũi ngay"
+   ],
+   "a": 3,
+   "e": "Điều trị tổn thương do hít nên bắt đầu ngay bằng thở oxy 100%; hạn chế dịch không phòng được phù phổi, còn corticosteroid bị chống chỉ định.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Điều trị tổn thương do hít nên bắt đầu ngay lập tức, bằng việc cho thở oxy 100% qua mặt nạ hoặc ống thông mũi."
+  },
+  {
+   "q": "Bệnh nhân bỏng hít khói, ngày thứ 5 ho khạc các khuôn đờm nhầy lớn. Biến chứng phù hợp nhất?",
+   "o": [
+    "Viêm phế quản phổi",
+    "Phù phổi xuất hiện trong giờ đầu",
+    "Ngộ độc cyanide cấp tính",
+    "Tràn khí màng phổi áp lực"
+   ],
+   "a": 0,
+   "e": "Viêm phế quản phổi thường xảy ra 3–10 ngày sau bỏng và liên quan đến việc khạc các khuôn đờm nhầy lớn; phù phổi thường xuất hiện từ 6 đến 72 giờ.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Viêm phế quản phổi thường xảy ra 3–10 ngày sau tổn thương bỏng và thường liên quan đến việc khạc ra các khuôn đờm nhầy lớn hình thành trong cây khí phế quản."
+  },
+  {
+   "q": "Bệnh nhân bỏng hít khói có co thắt phế quản và nghi viêm phế quản phổi. Bác sĩ đề nghị corticosteroid để giảm phù niêm mạc. Nhận định nào đúng?",
+   "o": [
+    "Nên dùng liều cao ngay từ đầu",
+    "Chống chỉ định vì tử vong tăng trong một số nghiên cứu",
+    "Chỉ dùng khi đã có hạ natri máu",
+    "Dùng để dự phòng nhiễm trùng phổi"
+   ],
+   "a": 1,
+   "e": "Trong một số nghiên cứu trên động vật và lâm sàng, tỷ lệ tử vong tăng khi dùng corticosteroid và viêm phế quản phổi; do đó corticosteroid là chống chỉ định.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Do đó, việc sử dụng corticosteroid là chống chỉ định."
+  },
+  {
+   "q": "Bệnh nhân hít khói chưa có dấu hiệu nhiễm trùng phổi. Có nên dùng kháng sinh dự phòng?",
+   "o": [
+    "Có, dự phòng toàn thân ngay từ khi nhập viện",
+    "Có, kháng sinh hít kéo dài 7 ngày",
+    "Không, chỉ dùng khi đã ghi nhận nhiễm trùng phổi",
+    "Có, nhưng chỉ khi có tổn thương độ ba"
+   ],
+   "a": 2,
+   "e": "Kháng sinh dự phòng cho tổn thương do hít không được chỉ định, nhưng rõ ràng được chỉ định khi đã ghi nhận nhiễm trùng phổi.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Kháng sinh dự phòng cho tổn thương do hít không được chỉ định, nhưng rõ ràng được chỉ định cho các trường hợp nhiễm trùng phổi đã được ghi nhận."
+  },
+  {
+   "q": "Bỏng toàn bộ bề dày diện tích lớn, không đủ da tự thân để ghép. Lựa chọn thay thế là gì?",
+   "o": [
+    "Để tự lành dưới băng ẩm",
+    "Chỉ bôi kem kháng sinh bạc hằng ngày",
+    "Cắt lọc rồi để hở vết thương",
+    "Mảnh ghép đồng loại hoặc chất thay thế trung bì/biểu bì"
+   ],
+   "a": 3,
+   "e": "Bỏng toàn bộ bề dày không tự lành; nếu không ghép da tự thân được, dùng mảnh ghép đồng loại hoặc các chất thay thế trung bì/biểu bì.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Nếu không thể ghép da tự thân do diện tích bỏng quá lớn, cần phải sử dụng mảnh ghép đồng loại (allograft) hoặc các chất thay thế trung bì/biểu bì khác."
+  },
+  {
+   "q": "Bỏng độ một có đặc điểm nào?",
+   "o": [
+    "Chỉ tổn thương biểu bì, không tạo bọng nước",
+    "Tổn thương trung bì nông, tạo bọng nước và tính vào %TBSA",
+    "Tổn thương toàn bộ bề dày da, cần ghép da",
+    "Tổn thương lan đến mô dưới da và cơ"
+   ],
+   "a": 0,
+   "e": "Bỏng độ một chỉ tổn thương lớp biểu bì, không bao giờ tạo bọng nước và không được tính vào phép tính %TBSA; biểu hiện giống bỏng nắng.",
+   "kp": 12,
+   "lvl": "hieu",
+   "ev": "Chỉ thương tổn lớp biểu bì và không bao giờ tạo bọng nước"
+  },
+  {
+   "q": "Nạn nhân bỏng nghi tổn thương do hít. Phương pháp chẩn đoán tiêu chuẩn cho mọi bệnh nhân bỏng là gì?",
+   "o": [
+    "X-quang ngực lúc nhập viện",
+    "Nội soi phế quản",
+    "Xạ hình phổi bằng xenon",
+    "Đo chức năng thông khí"
+   ],
+   "a": 1,
+   "e": "Nội soi phế quản nên là phương pháp chẩn đoán tiêu chuẩn trên mọi bệnh nhân bỏng; X-quang ngực lúc nhập viện thường không nhạy.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Nội soi phế quản nên là phương pháp chẩn đoán tiêu chuẩn trên mọi bệnh nhân bỏng."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c125_01",
+   "img": "c125_01",
+   "kind": "sodo",
+   "q": "Theo chú thích, hình 125-1 trình bày nội dung gì?",
+   "o": [
+    "Hướng dẫn chuyển tuyến bệnh nhân bỏng",
+    "Cách tính công thức Parkland",
+    "Phân độ tổn thương do hít",
+    "Lựa chọn băng gạc chứa bạc"
+   ],
+   "a": 0,
+   "e": "Hình là hướng dẫn của ABA về chuyển tuyến bệnh nhân bỏng; chương nhấn mạnh đánh giá ban đầu, hồi sức và chuyển nhập viện vào trung tâm bỏng.",
+   "cap": "Hình 125-1: Hướng dẫn của ABA về chuyển tuyến bệnh nhân bỏng. Được tái bản với sự cho phép của Hiệp hội Bỏng Hoa Kỳ (American Burn Association).",
+   "ev": "Hình 125-1: Hướng dẫn của ABA về chuyển tuyến bệnh nhân bỏng. Được tái bản với sự cho phép của Hiệp hội Bỏng Hoa Kỳ (American Burn Association)."
+  },
+  {
+   "id": "c125_03",
+   "img": "c125_03",
+   "kind": "sodo",
+   "q": "Biểu đồ Lund và Browder trong hình dùng để làm gì?",
+   "o": [
+    "Đo nhiệt độ lõi khi hồi sức",
+    "Tính diện tích bề mặt cơ thể bị bỏng",
+    "Phân loại mức độ tổn thương do hít",
+    "Tính lượng nước tiểu mục tiêu"
+   ],
+   "a": 1,
+   "e": "Biểu đồ Lund và Browder dùng để tính diện tích bề mặt cơ thể bị bỏng, làm cơ sở cho công thức hồi sức theo %TBSA.",
+   "cap": "Hình 125-2: Biểu đồ Lund và Browder để tính toán diện tích bề mặt cơ thể bị bỏng (Lund and Browder chart to calculate body surface area burned).",
+   "ev": "Hình 125-2: Biểu đồ Lund và Browder để tính toán diện tích bề mặt cơ thể bị bỏng (Lund and Browder chart to calculate body surface area burned)."
+  },
+  {
+   "id": "c125_05",
+   "img": "c125_05",
+   "kind": "sodo",
+   "q": "Theo chú thích, yếu tố nào có thể làm giảm đáp ứng tăng chuyển hóa do bỏng?",
+   "o": [
+    "Hạ nhiệt độ môi trường xung quanh",
+    "Nghỉ ngơi tuyệt đối tại giường",
+    "Cắt bỏ sớm và ghép da",
+    "Hạn chế năng lượng nạp vào"
+   ],
+   "a": 2,
+   "e": "Chú thích nêu cắt bỏ sớm và ghép da, nhiệt độ môi trường cao, tập thể dục và chế độ ăn đều có thể làm giảm đáp ứng tăng chuyển hóa.",
+   "cap": "Hình 125-5: Cắt bỏ sớm và ghép da (a), nhiệt độ môi trường xung quanh cao (b), tập thể dục (c) và chế độ ăn (d) đều có thể làm giảm đáp ứng tăng chuyển hóa, cải thiện kết cục sau bỏng.",
+   "ev": "Hình 125-5: Cắt bỏ sớm và ghép da (a), nhiệt độ môi trường xung quanh cao (b), tập thể dục (c) và chế độ ăn (d) đều có thể làm giảm đáp ứng tăng chuyển hóa, cải thiện kết cục sau bỏng."
+  },
+  {
+   "id": "c125_02",
+   "img": "c125_02",
+   "kind": "sodo",
+   "q": "Sơ đồ ở hình 125-3 minh họa nội dung nào?",
+   "o": [
+    "Các mức độ bỏng độ một, hai và ba ở da",
+    "Các vùng chuyển tuyến bệnh nhân bỏng theo ABA",
+    "Phân bố %TBSA theo tuổi ở trẻ em",
+    "Các giai đoạn lành sẹo sau ghép da"
+   ],
+   "a": 0,
+   "e": "Hình trình bày các mức độ bỏng độ một, độ hai và độ ba ở da.",
+   "cap": "Hình 125-3: Các mức độ bỏng độ một, độ hai và độ ba ở da (First-, second- and third-degree burn levels in the skin).",
+   "ev": "Hình 125-3: Các mức độ bỏng độ một, độ hai và độ ba ở da (First-, second- and third-degree burn levels in the skin)."
+  },
+  {
+   "id": "c125_04",
+   "img": "c125_04",
+   "kind": "sodo",
+   "q": "Sơ đồ ở hình 125-4 mô tả nội dung nào của tổn thương bỏng?",
+   "o": [
+    "Trạng thái tăng chuyển hóa",
+    "Đáp ứng giảm chuyển hóa",
+    "Cân bằng dịch trong hồi sức",
+    "Quá trình tái biểu bì hóa"
+   ],
+   "a": 0,
+   "e": "Hình mô tả trạng thái tăng chuyển hóa trong tổn thương bỏng.",
+   "cap": "Hình 125-4: Trạng thái tăng chuyển hóa trong tổn thương bỏng (Hypermetabolic state in burn injury).",
+   "ev": "Hình 125-4: Trạng thái tăng chuyển hóa trong tổn thương bỏng (Hypermetabolic state in burn injury)."
+  }
+ ],
+ "gen": "claude-haiku+sonnet"
+}

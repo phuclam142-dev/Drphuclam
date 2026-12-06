@@ -1,0 +1,319 @@
+{
+ "ch": 77,
+ "section": 6,
+ "title_vi": "Các hội chứng lão hóa sớm",
+ "title_en": "Syndromes with Premature Ageing",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-30",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Phân loại được các hội chứng lão hóa sớm theo ba nhóm cơ chế chính: khiếm khuyết sửa chữa DNA, bệnh lý laminopathy và rối loạn sợi chun",
+  "Phân biệt được đặc điểm lâm sàng, di truyền và biến chứng đặc trưng của hội chứng Werner và hội chứng Bloom",
+  "Chẩn đoán và lập kế hoạch theo dõi, điều trị đặc hiệu cho hội chứng lão nhi Hutchinson–Gilford (HGPS) và loạn sản hàm-ngọn chi (MADA/MADB)",
+  "Đối chiếu được kiểu gen và kiểu hình nổi bật giữa các phân nhóm da nhão di truyền trội (ADCL), di truyền lặn (ARCL1–3) và liên kết nhiễm sắc thể X (XLCL)",
+  "Chỉ định được các xét nghiệm sàng lọc biến chứng toàn thân và tư vấn tránh yếu tố nguy cơ phù hợp cho từng hội chứng"
+ ],
+ "read": [
+  {
+   "t": "Nhập môn: Phân nhóm cơ chế bệnh sinh các hội chứng lão hóa sớm"
+  },
+  {
+   "t": "Hội chứng Werner (Werner syndrome)"
+  },
+  {
+   "t": "Hội chứng Bloom (Bloom syndrome)"
+  },
+  {
+   "t": "Các bệnh laminopathy dạng lão nhi (Progeroid laminopathies)"
+  },
+  {
+   "t": "Hội chứng lão nhi Hutchinson–Gilford (Hutchinson–Gilford progeria syndrome)"
+  },
+  {
+   "t": "Loạn sản hàm-ngọn chi kèm loạn dưỡng mỡ thể A và thể B (MADA và MADB)"
+  },
+  {
+   "t": "Da nhão di truyền trội trên nhiễm sắc thể thường (ADCL)"
+  },
+  {
+   "t": "Da nhão di truyền lặn trên nhiễm sắc thể thường (ARCL) và liên kết X (XLCL)"
+  },
+  {
+   "t": "Thăm dò và quản lý toàn diện bệnh nhân da nhão"
+  }
+ ],
+ "points": [
+  {
+   "q": "Các hội chứng dạng lão nhi được phân nhóm theo cơ chế bệnh sinh nào và dấu hiệu da có vai trò gì?",
+   "a": "Ba nhóm chính: (1) suy giảm sửa chữa DNA (Bloom, Werner, xeroderma pigmentosum) kèm nhạy cảm ánh sáng và nguy cơ ác tính; (2) biến đổi lamin A bất thường tích tụ prelamin A trong nhân (HGPS, MADA/MADB); (3) khiếm khuyết hình thành sợi chun (các thể da nhão). Đặc điểm da xuất hiện sớm và là chìa khóa nhận diện bệnh tiềm ẩn phục vụ tư vấn di truyền, quản lý và tiên lượng."
+  },
+  {
+   "q": "Cơ chế phân tử, dịch tễ và thể 'không điển hình' của hội chứng Werner?",
+   "a": "Di truyền lặn NST thường do đột biến RECQL2 (WRN) trên 8p12-p11.2 (DNA helicase), gây bất thường sửa chữa DNA sợi đôi, rút ngắn telomere và mất ổn định di truyền; tần số cao hơn ở Nhật Bản (~3/1 triệu). Một số ca hội chứng Werner 'không điển hình' nặng hơn có đột biến dị hợp tử LMNA (gần với biến thể nhẹ/khởi phát muộn của HGPS)."
+  },
+  {
+   "q": "Biểu hiện lâm sàng và hướng điều trị mới của hội chứng Werner?",
+   "a": "Da kiểu xơ cứng bì, vôi hóa dưới da, vóc người thấp, khuôn mặt già trước tuổi, xơ cứng động mạch sớm, đái tháo đường, đục thủy tinh thể và tăng nguy cơ ác tính; ưu thế ảnh hưởng mô trung mô nên không có thoái hóa thần kinh (Alzheimer/Parkinson). Quản lý biến chứng thường quy; in vitro nghiên cứu chất ức chế MAP kinase, rapamycin (ức chế mTOR) và thuốc đọc qua (aminoglycoside, ataluren) cho đột biến vô nghĩa."
+  },
+  {
+   "q": "Di truyền, cơ chế tế bào học và dịch tễ hội chứng Bloom?",
+   "a": "Di truyền lặn NST thường do đột biến RECQL3 (15q26.1) mã hóa DNA helicase tạo phức hợp với TopIIIα, RMI1 và RMI2 (đột biến RMI2, TopIIIα gây hội chứng giống Bloom). Tỷ lệ trao đổi nhiễm sắc tử chị em (SCE) tăng cao bất thường là đặc trưng riêng biệt độc nhất. Chiếm 1/3 ca ở người Do Thái Ashkenazi (tần số mang gen 1%, nguy cơ sinh con bệnh 1/200 ở phụ nữ Ashkenazi)."
+  },
+  {
+   "q": "Đặc điểm da và ngoài da điển hình của hội chứng Bloom?",
+   "a": "Da: đỏ da giãn mạch vùng 'cánh bướm' mũi-má từ nhũ nhi/thơ ấu giống lupus, nặng lên khi ra nắng kèm bóng nước/vảy tiết môi. Ngoài da: thiếu hụt tăng trưởng cân đối trong tử cung và sau sinh, mặt hẹp mũi nhô hàm nhỏ, dát cà phê sữa, tật ngón cong quẹo/dính ngón, giọng the thé, suy giảm tế bào T/B (giảm IgA, IgM gây viêm phổi/giãn phế quản), GERD, teo tinh hoàn vô sinh (bảo tồn androgen nên dậy thì bình thường), phát triển thần kinh bình thường."
+  },
+  {
+   "q": "Nguy cơ ung thư và nguyên tắc theo dõi điều trị hội chứng Bloom?",
+   "a": "Nguy cơ ác tính tăng gấp 150–300 lần, tử vong cao do bệnh bạch cầu cấp ở thập kỷ 2–3; khoảng 15% mắc ung thư da (tuổi trung bình 32). Cần chẩn đoán sớm, chống nắng nghiêm ngặt, sàng lọc đái tháo đường và ung thư định kỳ; giảm thiểu tối đa bức xạ ion hóa và tác nhân alkyl hóa vì làm nặng thêm tổn thương DNA và sinh ung thư."
+  },
+  {
+   "q": "Cơ chế sinh học phân tử và mô bệnh học của hội chứng lão nhi Hutchinson–Gilford (HGPS)?",
+   "a": "Di truyền trội NST thường (tỷ lệ mới sinh ~1/4 triệu), hầu hết do đột biến de novo gen LMNA (1q22); ~90% ca kinh điển mang đột biến c.1824C>T gây ghép nối bất thường mất 50 axit amin tạo progerin farnesyl hóa dai dẳng tích tụ ở màng trong nhân. Mô bệnh học da sớm dày trung bì với bó collagen phì đại (biểu bì bình thường), muộn biểu bì mỏng đi kèm xơ hóa hyaline trung bì và giảm tuyến mồ hôi, mô dưới da."
+  },
+  {
+   "q": "Đặc điểm lâm sàng cốt lõi và tiên lượng sống của HGPS?",
+   "a": "Thai kỳ thường bình thường nhưng chậm lớn rõ từ năm đầu đời; hàm dưới nhỏ thụt lùi, mũi nhọn, đầu to, tĩnh mạch da đầu nổi rõ, rụng tóc/lông mày/lông mi, mắt lồi, mất dái tai, da xơ cứng bì, loạn dưỡng móng, xương đòn ngắn/ngực hình quả lê, tiêu xương đốt ngón xa, chậm đóng thóp trước, răng mọc muộn chen chúc; xơ vữa động mạch (NMCT, suy tim, đột quỵ), Raynaud, kháng insulin. Trí tuệ và vận động bình thường, KHÔNG suy giảm miễn dịch hay khuynh hướng ác tính; sống trung bình 13 năm (6–20 năm)."
+  },
+  {
+   "q": "Chẩn đoán phân tử và quản lý đặc hiệu HGPS?",
+   "a": "Nghi ngờ lâm sàng được xác nhận bằng giải trình tự mục tiêu LMNA, bảng đa gen hội chứng lão nhi hoặc ZMPSTE24. Đánh giá tăng trưởng, tim mạch, thần kinh, cơ xương, răng, tai, mắt mỗi 6–12 tháng; siêu âm tim, Doppler cảnh, ECG, lipid, X-quang khớp háng, đo mật độ xương hàng năm; aspirin liều thấp và tránh nắng. Chất ức chế farnesyl transferase lonafarnib đã được phê duyệt tại Hoa Kỳ (đang thử nghiệm phối hợp everolimus)."
+  },
+  {
+   "q": "Phân biệt loạn sản hàm-ngọn chi kèm loạn dưỡng mỡ thể A (MADA) và thể B (MADB)?",
+   "a": "Cả hai di truyền lặn NST thường với chậm tăng trưởng sau sinh, tiêu xương đòn và đốt ngón xa, giảm sản hàm dưới, chậm đóng thóp và khớp sọ, biến đổi da (tăng sắc tố từng mảng, teo da, xơ cứng bì, vôi hóa, rụng tóc), kháng insulin/đái tháo đường. MADA do đột biến LMNA (mất mỡ đầu chi, tăng mỡ thân mình); MADB do đột biến ZMPSTE24, biểu hiện nặng hơn và sớm hơn (năm 1–2) với loạn dưỡng mỡ toàn thể hơn."
+  },
+  {
+   "q": "Sinh bệnh học quá trình tạo sợi chun và các thể da nhão di truyền trội (ADCL)?",
+   "a": "Vi sợi (fibulin, fibrillin, glycoprotein) làm khung đỡ cho tropoelastin hòa tan, sau đó lysyl oxidase liên kết chéo thành lõi elastin không hòa tan. Khiếm khuyết gây da nhão (1/4 triệu). ADCL1 (ELN, 7q11.23): da lỏng lẻo khởi phát thơ ấu–đầu trưởng thành, túi thừa tiêu hóa, thoát vị bẹn, ít gặp khí phế thũng/phình ĐMC; ADCL2 (FBLN5) tương tự; ADCL3 dạng lão nhi (ALDH18A1) kèm thiểu năng trí tuệ và bất thường xương."
+  },
+  {
+   "q": "Phân nhóm da nhão di truyền lặn thể 1 (ARCL1) và hội chứng động mạch ngoằn ngoèo (ATS)?",
+   "a": "ARCL1 nặng, tử vong sớm (nhũ nhi–thanh niên) do biến chứng tim-hô hấp nhưng phát triển trí tuệ bình thường: ARCL1A (FBLN5) biến chứng hô hấp/khí phế thũng nặng và sớm hơn; ARCL1B (EFEMP2/FBLN4) giòn và ngoằn ngoèo mạch máu nổi bật; ARCL1C (LTBP4) nhiều túi thừa ruột/bàng quang kèm khí phế thũng. Hội chứng động mạch ngoằn ngoèo (SLC2A10) tương đồng ARCL1B."
+  },
+  {
+   "q": "Đặc điểm phân biệt ARCL thể 2, thể 3 (De Barsy), MACS và bệnh da nhăn nheo xương loạn dưỡng (GO)?",
+   "a": "Liên quan protein ty thể, nội bào, bộ máy Golgi. ARCL2 (hay gặp nhất ATP6V0A2; ngoài ra PYCR1, ATP6V1E1, ATP6V1A) có chậm phát triển rõ, co giật, dị tật não-tiểu não, trật khớp háng, cận thị nặng. ARCL3/De Barsy (ALDH18A1/PYCR1/P14K2A) kèm đục giác mạc/thủy tinh thể và chậm phát triển nặng. MACS (RIN2) có đầu to, rụng tóc, vẹo cột sống. Ngược lại, GO (SCYL1BP1) da nhăn bàn tay/chân/bụng, loãng xương-gãy xương nhưng trí tuệ bình thường."
+  },
+  {
+   "q": "Da nhão liên kết X (XLCL/hội chứng sừng chẩm) và nguyên tắc quản lý chung bệnh da nhão?",
+   "a": "XLCL (ATP7A vận chuyển đồng, Xq21.1) gây nốt vôi hóa xương chẩm tại chỗ bám cơ, da lỏng lẻo, thoát vị, ngoằn ngoèo mạch máu; cùng gen với bệnh Menkes (nặng hơn nhiều: thoái hóa thần kinh nghiêm trọng, tóc xoăn xoắn vặn, tử vong sớm). Quản lý da nhão: tầm soát toàn thân (siêu âm khớp háng, tim, CT ngực, MRA, PFTs, siêu âm thận/VCUG/X-quang đại tràng, khám mắt-não); chẹn beta hoặc ACEi nếu giãn gốc ĐMC; tránh nắng/hút thuốc; phẫu thuật thẩm mỹ/botox dễ tái phát."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Cơ chế phân tử nền tảng nào chung cho cả hội chứng lão nhi Hutchinson–Gilford (HGPS) và các thể loạn sản hàm-ngọn chi kèm loạn dưỡng mỡ (MADA/MADB)?",
+   "o": [
+    "Suy giảm sửa chữa tổn thương DNA sợi đôi và rút ngắn telomere",
+    "Biến đổi lamin A bất thường gây tích tụ prelamin A trong nhân",
+    "Khiếm khuyết khung vi sợi fibulin và liên kết chéo tropoelastin",
+    "Đột biến kênh ATPase vận chuyển đồng tại bộ máy Golgi"
+   ],
+   "a": 1,
+   "e": "HGPS và MADA/MADB thuộc nhóm bệnh laminopathy dạng lão nhi do đột biến LMNA hoặc ZMPSTE24 dẫn đến tích tụ prelamin A trong nhân. Sửa chữa DNA sợi đôi gặp ở Werner; khiếm khuyết fibulin/tropoelastin gặp ở da nhão; ATP7A vận chuyển đồng gây XLCL/Menkes.",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "Sự biến đổi lamin A bất thường dẫn đến sự tích tụ prelamin A trong nhân là một cơ chế khác dẫn đến diện mạo dạng lão nhi, ví dụ trong hội chứng lão nhi Hutchinson–Gilford (Hutchinson–Gilford progeria syndrome - HGPS) và các thể loạn sản hàm-ngọn chi."
+  },
+  {
+   "q": "Một bệnh nhân nam 28 tuổi có biểu hiện lão hóa sớm, da kiểu xơ cứng bì, đục thủy tinh thể và vóc người thấp được xếp vào nhóm hội chứng Werner 'không điển hình' do diễn tiến nặng hơn. Giải trình tự gen RECQL2 không phát hiện đột biến. Đột biến ở gen nào sau đây có khả năng giải thích tình trạng này?",
+   "o": [
+    "Đột biến dị hợp tử của gen LMNA mã hóa lamin A/C",
+    "Đột biến đồng hợp tử của gen RECQL3 trên NST 15",
+    "Đột biến dị hợp tử kép của gen EFEMP2 mã hóa fibulin 4",
+    "Đột biến mất đoạn gen ATP7A liên kết nhiễm sắc thể X"
+   ],
+   "a": 0,
+   "e": "Một số bệnh nhân hội chứng Werner 'không điển hình' mang đột biến dị hợp tử gen LMNA (mã hóa lamin A/C), thực chất gần với biến thể nhẹ/khởi phát muộn của HGPS. RECQL3 gây hội chứng Bloom; EFEMP2 gây ARCL1B; ATP7A gây XLCL.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Một nhóm nhỏ bệnh nhân mắc hội chứng Werner 'không điển hình' ('atypical'), được đặc trưng bởi các đặc điểm lâm sàng nghiêm trọng hơn. Một số cá nhân này có các đột biến dị hợp tử của gen LMNA mã hóa lamin A/C"
+  },
+  {
+   "q": "Một bệnh nhân mắc hội chứng Werner được xác định mang đột biến vô nghĩa (nonsense mutation) trên gen WRN dẫn đến mất protein chức năng. Bên cạnh điều trị thường quy các biến chứng tim mạch và đái tháo đường, nhóm thuốc nào đang được nghiên cứu nhằm tạo protein WRN đủ chiều dài từ loại đột biến này?",
+   "o": [
+    "Thuốc ức chế farnesyl transferase như lonafarnib",
+    "Thuốc chẹn beta giao cảm và ức chế men chuyển",
+    "Thuốc đọc qua (readthrough drugs) như aminoglycoside và ataluren",
+    "Thuốc ức chế calcineurin toàn thân như ciclosporin"
+   ],
+   "a": 2,
+   "e": "Các thuốc đọc qua (readthrough drugs) như kháng sinh aminoglycoside và ataluren có thể bỏ qua mã kết thúc sớm do đột biến vô nghĩa để tạo protein WRN đầy đủ chiều dài. Lonafarnib nhắm vào progerin ở HGPS; chẹn beta/ACEi dùng khi giãn gốc ĐMC ở da nhão.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "các thuốc đọc qua (readthrough drugs) như kháng sinh aminoglycoside và ataluren có thể tạo ra protein có chiều dài đầy đủ và khôi phục chức năng WRN từ các đột biến vô nghĩa (nonsense mutations)"
+  },
+  {
+   "q": "Trên phân tích di truyền tế bào học từ tế bào lympho hoặc nguyên bào sợi nuôi cấy, dấu ấn riêng biệt độc nhất giúp nhận diện hội chứng Bloom là gì?",
+   "o": [
+    "Mất đoạn nhánh ngắn NST 8 kèm rút ngắn telomere tiến triển",
+    "Lệch bội thể tam nhiễm kèm đứt gãy ngẫu nhiên tại tâm động",
+    "Chuyển đoạn cân bằng đặc hiệu giữa hai nhiễm sắc thể 1 và 15",
+    "Tỷ lệ trao đổi nhiễm sắc tử chị em (SCE) tăng cao bất thường"
+   ],
+   "a": 3,
+   "e": "Khi thiếu hoạt tính helicase RECQL3, quá trình sao chép DNA bất thường làm tế bào bệnh nhân Bloom có tỷ lệ trao đổi nhiễm sắc tử chị em (SCE) tăng cao bất thường — đặc trưng riêng biệt độc nhất của bệnh này.",
+   "kp": 3,
+   "lvl": "nho",
+   "ev": "các tế bào có tỷ lệ trao đổi nhiễm sắc tử chị em (sister chromatid exchange - SCE) cao bất thường là đặc trưng riêng biệt độc nhất của tình trạng này"
+  },
+  {
+   "q": "Một bé trai 5 tuổi có vóc người thấp cân đối từ trong tử cung, khuôn mặt hẹp với mũi nhô cao và hàm nhỏ, kèm mảng đỏ da giãn mạch vùng má mũi nặng lên khi ra nắng và viêm phổi tái diễn do giảm IgA, IgM. Khi theo dõi tới tuổi trưởng thành, bất thường sinh sản nào thường gặp ở nam giới mắc hội chứng này?",
+   "o": [
+    "Chậm dậy thì hoàn toàn do suy giảm bài tiết androgen tinh hoàn",
+    "Teo tinh hoàn gây vô sinh nhưng vẫn dậy thì bình thường",
+    "Suy tuyến yên toàn bộ làm không phát triển đặc tính sinh dục",
+    "Khả năng sinh sản hoàn toàn bình thường dù giảm testosterone"
+   ],
+   "a": 1,
+   "e": "Ở nam giới mắc hội chứng Bloom, thành phần ống tinh hoàn hoạt động kém gây teo tinh hoàn và vô sinh, nhưng các phần tiết androgen được bảo tồn nên bệnh nhân vẫn dậy thì bình thường.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Teo tinh hoàn là phổ biến và nam giới bị vô sinh. Mặc dù các thành phần ống của tinh hoàn hoạt động kém, các phần tiết androgen được bảo tồn, do đó cho phép dậy thì bình thường"
+  },
+  {
+   "q": "Một thiếu niên 16 tuổi mắc hội chứng Bloom có triệu chứng đau bụng kéo dài và thiếu máu nghi ngờ bệnh lý ác tính đường tiêu hóa. Khi lập kế hoạch chẩn đoán hình ảnh và điều trị ung thư cho bệnh nhân này, nguyên tắc an toàn nào cần được ưu tiên hàng đầu?",
+   "o": [
+    "Giảm thiểu tối đa bức xạ ion hóa và các tác nhân alkyl hóa",
+    "Chụp cắt lớp vi tính ngực-bụng-chậu định kỳ hằng năm để tầm soát ung thư",
+    "Ưu tiên phác đồ hóa chất có chứa tác nhân alkyl hóa khi điều trị u đặc",
+    "Tránh nội soi đường tiêu hóa và sinh thiết để giảm nguy cơ biến chứng niêm mạc"
+   ],
+   "a": 0,
+   "e": "Do khiếm khuyết sửa chữa DNA trong hội chứng Bloom, bức xạ ion hóa từ theo dõi/điều trị và các tác nhân alkyl hóa có thể gây tổn thương DNA thêm và sinh ung thư thứ phát, nên cần giảm thiểu tối đa nếu có thể.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "bức xạ ion hóa từ việc theo dõi ung thư hoặc điều trị và các tác nhân alkyl hóa có thể khiến DNA bị tổn thương thêm và sinh ung thư, do đó nên được giảm thiểu nếu có thể"
+  },
+  {
+   "q": "Một trẻ 2 tuổi có dấu hiệu lão hóa sớm nhanh chóng được chẩn đoán hội chứng lão nhi Hutchinson–Gilford (HGPS) thể kinh điển với đột biến de novo c.1824C>T trên gen LMNA. Hậu quả phân tử trực tiếp của đột biến này gây tổn thương tế bào là gì?",
+   "o": [
+    "Mất hoàn toàn phiên mã LMNA gây thiếu hụt toàn bộ sợi trung gian",
+    "Tăng phân hủy nhanh prelamin A tại bào tương trước khi vào nhân",
+    "Ghép nối bất thường tạo progerin farnesyl hóa dai dẳng ở màng nhân",
+    "Ức chế lysyl oxidase làm mất liên kết chéo của khung sợi chun"
+   ],
+   "a": 2,
+   "e": "Đột biến c.1824C>T gây ghép nối gen bất thường và mất 50 axit amin tạo protein progerin. Sự mất đoạn cản trở biến đổi sau dịch mã làm progerin bị farnesyl hóa dai dẳng và tích tụ ở màng trong nhân.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "đột biến này gây ra sự ghép nối gen bất thường và việc mất 50 axit amin (50 amino acids) dẫn đến một protein prelamin A bất thường được gọi là progerin. Sự mất đoạn này cản trở quá trình biến đổi sau dịch mã bình thường của prelamin A dẫn đến sự farnesyl hóa dai dẳng của progerin, chất này tích tụ ở màng trong của nhân"
+  },
+  {
+   "q": "Một bé trai 7 tuổi mắc hội chứng lão nhi Hutchinson–Gilford có rụng tóc toàn bộ, nổi tĩnh mạch da đầu, mũi nhọn, hàm dưới nhỏ, mất mỡ dưới da và biến đổi da kiểu xơ cứng bì. Cha mẹ lo lắng về nguy cơ ung thư và khả năng học tập của trẻ. Tư vấn nào phản ánh đúng đặc điểm lâm sàng của HGPS?",
+   "o": [
+    "Nguy cơ rất cao mắc bệnh bạch cầu cấp và suy giảm miễn dịch nặng",
+    "Chậm phát triển trí tuệ nặng tiến triển song hành mức độ xơ cứng da",
+    "Đái tháo đường phụ thuộc insulin là nguyên nhân tử vong hàng đầu",
+    "Phát triển vận động và trí tuệ bình thường, không tăng nguy cơ ác tính"
+   ],
+   "a": 3,
+   "e": "Trong HGPS, phát triển vận động và trí tuệ bình thường, không có tình trạng suy giảm miễn dịch hay khuynh hướng mắc bệnh ác tính (khác với Bloom/Werner). Tử vong thường do xơ vữa động mạch gây NMCT, suy tim hoặc đột quỵ.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Đáng chú ý, sự phát triển vận động và trí tuệ là bình thường và không có tình trạng suy giảm miễn dịch hay khuynh hướng mắc bệnh ác tính."
+  },
+  {
+   "q": "Một trẻ 4 tuổi được xác nhận mang đột biến c.1824C>T trên gen LMNA gây HGPS thể kinh điển. Bên cạnh theo dõi tim mạch định kỳ và dùng aspirin liều thấp, liệu pháp điều trị nhắm trúng đích cơ chế phân tử nào đã được phê duyệt sử dụng lâm sàng tại Hoa Kỳ cho bệnh lý này?",
+   "o": [
+    "Chất hoạt hóa metalloproteinase ZMPSTE24 nhằm tăng phân cắt prelamin A",
+    "Chất ức chế farnesyl transferase lonafarnib giảm farnesyl hóa",
+    "Thuốc đọc qua (readthrough) ataluren khắc phục đột biến ghép nối LMNA",
+    "Bổ sung đồng tiêm tĩnh mạch phục hồi hoạt tính lysyl oxidase"
+   ],
+   "a": 1,
+   "e": "Chất ức chế farnesyl transferase lonafarnib làm giảm farnesyl hóa progerin tích tụ trong nhân và đã được phê duyệt sử dụng lâm sàng tại Hoa Kỳ cho HGPS (đang thử nghiệm phối hợp everolimus).",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Sau các thử nghiệm lâm sàng thành công ở HGPS, chất ức chế farnesyl transferase lonafarnib đã được phê duyệt để sử dụng lâm sàng tại Hoa Kỳ (USA)"
+  },
+  {
+   "q": "Hai bệnh nhi cùng có tiêu xương đòn và đốt ngón xa, giảm sản xương hàm dưới và chậm đóng thóp. Bé A (8 tuổi) mất mỡ đầu chi kèm tăng mỡ thân mình và có đột biến đồng hợp tử LMNA; Bé B (18 tháng tuổi) biểu hiện nặng và sớm hơn với loạn dưỡng mỡ toàn thể. Gen nào nhiều khả năng bị đột biến ở Bé B?",
+   "o": [
+    "Đột biến dị hợp tử gen ELN mã hóa tropoelastin",
+    "Đột biến đồng hợp tử gen RECQL3 mã hóa DNA helicase",
+    "Đột biến dị hợp tử kép gen ZMPSTE24 mã hóa metalloproteinase",
+    "Đột biến liên kết nhiễm sắc thể X ở gen ATP7A"
+   ],
+   "a": 2,
+   "e": "MADA do đột biến LMNA (mất mỡ đầu chi, tăng mỡ thân mình), còn MADB nặng và khởi phát sớm hơn với loạn dưỡng mỡ toàn thể hơn do đột biến dị hợp tử kép gen kẽm metalloproteinase ZMPSTE24.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "trong khi MADB là kết quả của các đột biến dị hợp tử kép trong gen kẽm metalloproteinase STE24, ZMPSTE24, tham gia vào quá trình biến đổi sau dịch mã của prelamin A"
+  },
+  {
+   "q": "Trong quá trình sinh tổng hợp sợi chun bình thường ở da và mạch máu, bước chuyển đổi các monome tropoelastin hòa tan thành lõi elastin không hòa tan trên khung vi sợi phụ thuộc vào enzyme nào?",
+   "o": [
+    "Lysyl oxidase thực hiện liên kết chéo tropoelastin",
+    "Zinc metalloproteinase ZMPSTE24 phân cắt tiền chất elastin",
+    "Prolyl-4-hydroxylase hydroxyl hóa các chuỗi tropoelastin",
+    "Farnesyl transferase gắn nhóm lipid giúp neo tropoelastin"
+   ],
+   "a": 0,
+   "e": "Các vi sợi (fibulin, fibrillin, glycoprotein) đóng vai trò khung đỡ cho tropoelastin hòa tan, sau đó lysyl oxidase thực hiện liên kết chéo tạo lõi elastin không hòa tan. ZMPSTE24 xử lý prelamin A; prolyl-4-hydroxylase tham gia tổng hợp collagen; farnesyl transferase gắn nhóm farnesyl lên prelamin A/progerin.",
+   "kp": 10,
+   "lvl": "hieu",
+   "ev": "Các vi sợi bao gồm fibulin, fibrillin và các glycoprotein khác nhau đóng vai trò như một khung đỡ cho các monome tropoelastin hòa tan, sau đó được liên kết chéo bởi lysyl oxidase thành một lõi elastin không hòa tan"
+  },
+  {
+   "q": "Một trẻ sơ sinh có da lỏng lẻo nhăn nheo nổi bật ở nách, cổ, bẹn kèm khí phế thũng nặng khởi phát sớm ở thời kỳ nhũ nhi, phát triển trí tuệ bình thường và được phân loại da nhão di truyền lặn thể 1A (ARCL1A). Gen gây bệnh tương ứng với thể có biến chứng hô hấp nặng sớm này là gì?",
+   "o": [
+    "Gen SLC2A10 mã hóa chất vận chuyển glucose",
+    "Gen EFEMP2 (FBLN4) mã hóa protein fibulin 4",
+    "Gen LTBP4 điều hòa hoạt tính yếu tố TGF-β1",
+    "Gen FBLN5 mã hóa protein fibulin 5"
+   ],
+   "a": 3,
+   "e": "ARCL1A do đột biến FBLN5 thường liên quan đến biến chứng hô hấp/khí phế thũng nặng và sớm hơn. EFEMP2 (ARCL1B) nổi bật về giòn và ngoằn ngoèo mạch máu; LTBP4 (ARCL1C) nổi bật túi thừa ruột/bàng quang; SLC2A10 gây hội chứng động mạch ngoằn ngoèo.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "nhìn chung, ARCL thể 1A (đột biến FBLN5) liên quan đến các biến chứng hô hấp nặng hơn và sớm hơn"
+  },
+  {
+   "q": "Một bé trai 2 tuổi có da nhăn nheo dạng lão nhi khu trú ở bàn tay, bàn chân và bụng từ thời kỳ nhũ nhi, kèm loãng xương và gãy xương tái diễn do đột biến SCYL1BP1 (geroderma osteodysplasticum). Điểm phân biệt quan trọng về thần kinh của thể bệnh này so với phần lớn các trường hợp ARCL2 và hội chứng De Barsy (ARCL3) là gì?",
+   "o": [
+    "Thường có bất sản thể chai và co giật kháng trị",
+    "Suy giảm trí tuệ tiến triển nặng kèm đục giác mạc",
+    "Sự phát triển trí tuệ của bệnh nhân là bình thường",
+    "Thoái hóa thần kinh vận động gây tử vong ở nhũ nhi"
+   ],
+   "a": 2,
+   "e": "Bệnh da nhăn nheo xương loạn dưỡng (geroderma osteodysplasticum, đột biến SCYL1BP1) nằm ở đầu nhẹ của phổ bệnh với loãng xương, gãy xương nhưng sự phát triển trí tuệ bình thường, trái ngược với chậm phát triển nặng trong ARCL2 và hội chứng De Barsy (ARCL3).",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Có tình trạng loãng xương và gãy xương, và có thể có thoát vị hoặc trật khớp háng. Sự phát triển trí tuệ là bình thường."
+  },
+  {
+   "q": "Da nhão liên kết nhiễm sắc thể X (hội chứng sừng chẩm - XLCL) do đột biến gen vận chuyển đồng ATP7A có đặc điểm phân biệt nào so với bệnh Menkes gây ra bởi các đột biến trên cùng gen này?",
+   "o": [
+    "Các nốt vôi hóa xương chẩm tại chỗ bám cơ, không thoái hóa thần kinh tử vong sớm",
+    "Thoái hóa thần kinh nghiêm trọng kèm tóc thưa xoăn xoắn vặn và tử vong rất sớm",
+    "Khí phế thũng nặng khởi phát ngay sau sinh kèm nhiều túi thừa đường tiết niệu",
+    "Loãng xương nặng kèm gãy xương tái diễn và da nhăn nheo khu trú bàn tay, bàn chân"
+   ],
+   "a": 0,
+   "e": "XLCL (hội chứng sừng chẩm) đặc trưng bởi các nốt vôi hóa trên xương chẩm tại chỗ bám cơ, lỏng khớp, mạch máu ngoằn ngoèo; trái ngược với bệnh Menkes cùng gen ATP7A gây thoái hóa thần kinh nghiêm trọng, tóc xoăn cứng xoắn vặn và tử vong ở thời thơ ấu sớm.",
+   "kp": 13,
+   "lvl": "nho",
+   "ev": "Da nhão liên kết nhiễm sắc thể X (X-linked cutis laxa - XLCL), còn được gọi là hội chứng sừng chẩm (occipital horn syndrome) vì các nốt vôi hóa đặc trưng trên xương chẩm tại các vị trí bám của cơ, cũng biểu hiện da lỏng lẻo, thoát vị bẹn, lỏng khớp, mạch máu ngoằn ngoèo và ở một số người có suy giảm trí tuệ [28–30]. Bệnh do các đột biến ở gen ATPase vận chuyển đồng, ATP7A, gây ra. Các đột biến ở cùng gen này cũng có thể gây ra bệnh Menke disease [29,30]; trái ngược với XLCL, những bệnh nhân này bị thoái hóa thần kinh nghiêm trọng, chậm lớn và tử vong ở thời thơ ấu sớm, với tình trạng da nhão nhẹ hơn và tóc thưa, xoăn cứng xoắn vặn"
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c077_01",
+   "img": "c077_01",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng ghi nhận trẻ mắc hội chứng Bloom với vóc người thấp và diện mạo khuôn mặt đặc trưng. Theo mô tả của hội chứng này, đặc điểm tăng trưởng nào là phù hợp nhất?",
+   "o": [
+    "Tăng trưởng trong tử cung bình thường, chỉ chậm lớn rõ từ sau 1 tuổi",
+    "Thiếu hụt tăng trưởng mức độ vừa và cân đối cả trong tử cung và sau sinh",
+    "Chậm phát triển chỉ khu trú ở các chi dưới gây tỷ lệ thân-chi mất cân đối",
+    "Chiều cao phát triển quá mức ở tuổi thiếu niên kèm tay chân dài"
+   ],
+   "a": 1,
+   "e": "Trẻ mắc hội chứng Bloom có thiếu hụt tăng trưởng mức độ vừa và cân đối cả trong tử cung và sau khi sinh, kèm khuôn mặt hẹp, mũi nhô cao và hàm nhỏ. Ngược lại, HGPS tăng trưởng trong tử cung thường bình thường và chậm lớn rõ trong năm đầu đời.",
+   "cap": "Hình 77-1: Trẻ mắc hội chứng Bloom biểu hiện vóc người thấp và diện mạo khuôn mặt đặc trưng. Được sự cho phép của TS. H. Fassihi, Viện Da liễu St John, London, Vương quốc Anh.",
+   "ev": "Có sự thiếu hụt tăng trưởng mức độ vừa và cân đối cả trong tử cung và sau khi sinh (Hình 77-1)."
+  }
+ ]
+}

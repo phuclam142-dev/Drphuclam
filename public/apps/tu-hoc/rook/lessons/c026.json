@@ -1,0 +1,384 @@
+{
+ "ch": 26,
+ "section": 3,
+ "title_vi": "Nhiễm vi khuẩn",
+ "title_en": "Bacterial Infections",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-28",
+ "objectives": [
+  "Phân biệt chốc, chốc loét, viêm quầng/viêm mô tế bào và nhớ điều trị đầu tay",
+  "Nhận biết bệnh do độc tố tụ cầu/liên cầu: SSSS, TSS, hồng ban đáy chậu",
+  "Chẩn đoán và điều trị erythrasma, tiêu sừng dạng lỗ",
+  "Nhận biết bệnh than, não mô cầu, Pseudomonas là các nhiễm trùng cần xử trí khẩn",
+  "Nhận biết bệnh Lyme và điều trị"
+ ],
+ "read": [
+  {
+   "t": "Chốc (Impetigo)"
+  },
+  {
+   "t": "Chốc loét (Ecthyma)"
+  },
+  {
+   "t": "Viêm mô tế bào và viêm quầng (Cellulitis and erysipelas)"
+  },
+  {
+   "t": "Nhọt, hậu bối và PVL (Furuncle, carbuncle, PVL)"
+  },
+  {
+   "t": "SSSS và hội chứng sốc nhiễm độc (SSSS, TSS)"
+  },
+  {
+   "t": "Erythrasma và bệnh tiêu sừng dạng lỗ (Erythrasma, pitted keratolysis)"
+  },
+  {
+   "t": "Bệnh than (Anthrax)"
+  },
+  {
+   "t": "Não mô cầu và Pseudomonas (Meningococcus, Pseudomonas)"
+  },
+  {
+   "t": "Bệnh Lyme (Lyme disease)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Chốc: hai thể lâm sàng, tác nhân và điều trị tại chỗ?",
+   "a": "Chốc không bọng nước (vảy tiết vàng nâu) và chốc bọng nước; chủ yếu Staph. aureus, ít hơn liên cầu. Khu trú: kháng sinh bôi (mupirocin, acid fusidic, clindamycin 2%) 2 lần/ngày 5–7 ngày; lan rộng/bọng nước/hạch to thì thêm kháng sinh toàn thân 1 tuần."
+  },
+  {
+   "q": "Cơ chế chung của chốc bọng nước và SSSS?",
+   "a": "Độc tố bong vảy ETA/ETB của Staph. aureus (serine protease) cắt desmoglein 1; chốc bọng nước là thể khu trú của SSSS."
+  },
+  {
+   "q": "Biến chứng quan trọng của chốc do liên cầu?",
+   "a": "Viêm cầu thận cấp sau nhiễm liên cầu; ủ bệnh 18–21 ngày sau viêm da mủ (so với ~10 ngày sau viêm họng)."
+  },
+  {
+   "q": "Đặc điểm chốc loét (ecthyma) và điều trị?",
+   "a": "Vảy dày dính chặt, bóc ra lộ loét mủ không đều, nền thâm nhiễm cứng, ở mông/đùi/cẳng chân. Phủ Strep. pyogenes và Staph. aureus (fusidic/mupirocin, flucloxacillin); nghi P. aeruginosa thì thêm fluoroquinolone hoặc thuốc IV phổ rộng."
+  },
+  {
+   "q": "Viêm quầng so với viêm mô tế bào; điều trị và dự phòng tái phát?",
+   "a": "Viêm quầng: bờ giới hạn rõ, gồ cao; viêm mô tế bào: bờ lan tỏa. Điều trị đầu tay flucloxacillin (benzylpenicillin nếu chỉ liên cầu). Tái phát gây phù bạch huyết; dự phòng penicillin V hàng ngày; cần loại trừ DVT và viêm cân hoại tử."
+  },
+  {
+   "q": "Khi nào nghi nhọt do Staph. aureus sinh PVL và xử trí?",
+   "a": "Nhiều nhọt/áp xe, tái phát, nhiều thành viên gia đình; tổn thương >5 cm, hoại tử, đau. Dẫn lưu mủ; clindamycin, linezolid, acid fusidic ức chế sản sinh PVL, β-lactam làm tăng; tìm người mang mũi/tầng sinh môn."
+  },
+  {
+   "q": "Biểu hiện da của nhiễm Pseudomonas aeruginosa?",
+   "a": "Móng đổi màu xanh lục (pyocyanin), nhiễm kẽ ngón do úng nước, viêm nang lông bồn nước nóng; chốc hoại thư (dát nhồi máu xám kim loại súng rồi loét hoại tử vảy đen) ở bệnh nhân suy giảm miễn dịch nặng cần kháng sinh IV kháng Pseudomonas."
+  },
+  {
+   "q": "Đặc điểm SSSS?",
+   "a": "Độc tố ET cắt DG1: ban đỏ đau rát, rõ ở nếp gấp, bọng nước nông, Nikolsky dương, không tổn thương niêm mạc; tách lớp giữa lớp hạt và lớp gai; cấy bọng nước thường âm tính; khác TEN (bọng nước dưới thượng bì, hoại tử). Điều trị kháng sinh kháng tụ cầu IV."
+  },
+  {
+   "q": "Hội chứng sốc nhiễm độc (TSS): cơ chế, dấu hiệu và xử trí?",
+   "a": "Siêu kháng nguyên (TSST-1) của Staph. aureus/Strep. pyogenes: sốt, hồng ban, sốc, suy ≥3 hệ cơ quan, tróc vảy 10–21 ngày sau. Lấy tampon, cắt lọc ổ nhiễm, hồi sức, clindamycin IV + penicillin G hoặc vancomycin; IVIg cho ca nặng."
+  },
+  {
+   "q": "Hồng ban đáy chậu tái phát qua trung gian độc tố?",
+   "a": "Sau viêm họng liên cầu nhóm A: hồng ban đáy chậu giống viêm quầng, thoái lui nhanh kèm tróc vảy, ít triệu chứng toàn thân, có thể lưỡi dâu tây; đáp ứng kháng sinh ngắn ngày."
+  },
+  {
+   "q": "Bệnh ban đỏ bẹn (erythrasma): lâm sàng, chẩn đoán và điều trị?",
+   "a": "Mảng nâu đỏ bờ rõ ở bẹn, nách, nếp dưới vú, kẽ ngón chân; huỳnh quang đỏ san hô dưới đèn Wood (coproporphyrin III) do C. minutissimum; azole bôi hoặc erythromycin (tổn thương lan rộng)."
+  },
+  {
+   "q": "Bệnh tiêu sừng dạng lỗ (pitted keratolysis)?",
+   "a": "Các lỗ nông dạng đột lỗ ở lớp sừng lòng bàn chân vùng chịu áp lực, tăng tiết mồ hôi, hôi; ngâm nước làm rõ. Điều trị: vệ sinh chân, tất cotton, kiểm soát mồ hôi, fucidin hoặc imidazole bôi."
+  },
+  {
+   "q": "Bệnh than thể da: lâm sàng và xử trí?",
+   "a": "Sẩn ngứa rồi bọng nước, vảy hoại tử xuất huyết đen với phù quanh, không đau, không viêm mạch bạch huyết. Không chờ xác nhận vi khuẩn: ciprofloxacin hoặc doxycycline 14 ngày (60 ngày nếu phơi nhiễm khí dung); bệnh phải khai báo."
+  },
+  {
+   "q": "Nhiễm não mô cầu: biểu hiện da, biến chứng và điều trị?",
+   "a": "Ban dát hồng rồi ban xuất huyết thân/chi; có thể DIC, purpura fulminans, hội chứng Waterhouse–Friderichsen. Ceftriaxone hoặc benzylpenicillin IV liều cao + hồi sức; dự phòng người tiếp xúc bằng ciprofloxacin liều đơn."
+  },
+  {
+   "q": "Bệnh Lyme: biểu hiện da và điều trị?",
+   "a": "Ban đỏ mạn tính di chuyển (ECM) vòng đỏ lan dần tại vết ve Ixodes trong 7–14 ngày; muộn: u lympho lành tính ở da, ACA (B. afzelii). ECM điều trị doxycycline, amoxicillin hoặc cefuroxime uống; thần kinh/tim cần ceftriaxone IV."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bé trai 5 tuổi có vài mảng vảy tiết vàng nâu quanh mũi và miệng, tiến triển 3 ngày, không sốt, không hạch to. Xử trí phù hợp nhất?",
+   "o": [
+    "Flucloxacillin tiêm tĩnh mạch liều cao tại bệnh viện",
+    "Corticosteroid mạnh bôi kèm băng kín",
+    "Mupirocin bôi hai lần mỗi ngày trong 5–7 ngày",
+    "Griseofulvin uống trong nhiều tuần"
+   ],
+   "a": 2,
+   "e": "Chốc khu trú đáp ứng kháng sinh bôi 5–7 ngày. Kháng sinh IV chỉ khi lan rộng/nặng; corticoid bôi mạnh làm nặng nhiễm trùng; griseofulvin dùng cho nấm.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Kháng sinh bôi tại chỗ nên được thoa hai lần mỗi ngày lên vùng da bị tổn thương trong 5–7 ngày"
+  },
+  {
+   "q": "Độc tố bong vảy (ET) của Staph. aureus gây SSSS và chốc bọng nước tác động lên phân tử nào?",
+   "o": [
+    "Desmoglein 1",
+    "Desmoglein 3",
+    "Collagen type XVII (BP180)",
+    "Keratin 14"
+   ],
+   "a": 0,
+   "e": "ET là serine protease cắt desmoglein 1 ở thượng bì nông. Desmoglein 3 và BP180 là đích của các bệnh bọng nước tự miễn khác; keratin 14 không phải đích của độc tố này.",
+   "kp": 1,
+   "lvl": "hieu",
+   "ev": "các độc tố ET nhắm vào protein kết dính tế bào desmoglein 1 (DG1)"
+  },
+  {
+   "q": "Bé trai 7 tuổi bị chốc ở cẳng chân, 3 tuần sau phù mặt, tiểu sẫm màu, tăng huyết áp. Biến chứng nhiều khả năng nhất?",
+   "o": [
+    "Hội chứng bong vảy da do tụ cầu",
+    "Hội chứng sốc nhiễm độc",
+    "Viêm cầu thận cấp sau nhiễm liên cầu",
+    "Hội chứng Waterhouse–Friderichsen"
+   ],
+   "a": 2,
+   "e": "Viêm da mủ liên cầu có thể gây viêm cầu thận sau 18–21 ngày. SSSS và TSS là bệnh do độc tố cấp; Waterhouse–Friderichsen do não mô cầu.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Thời gian ủ bệnh để phát triển viêm thận sau viêm da mủ do liên cầu là 18–21 ngày, so với khoảng 10 ngày đối với nhiễm trùng họng"
+  },
+  {
+   "q": "Nam 30 tuổi vô gia cư, bị ghẻ, có vài tổn thương ở cẳng chân: vảy dày dính chặt, bóc ra lộ vết loét mủ không đều, nền thâm nhiễm cứng. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Chốc không bọng nước",
+    "Chốc loét (ecthyma)",
+    "Viêm nang lông nông",
+    "Hội chứng bong vảy da do tụ cầu"
+   ],
+   "a": 1,
+   "e": "Vảy dày, loét sâu mủ và nền cứng là chốc loét. Chốc nông, vảy mỏng không loét; viêm nang lông là mụn mủ quanh nang lông; SSSS là bong thượng bì lan rộng.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Vảy tiết dày hơn so với vảy tạo thành trong bệnh chốc và chỉ bóc ra được một cách khó khăn, làm lộ ra một vết loét mủ, không đều."
+  },
+  {
+   "q": "Nữ 65 tuổi, cẳng chân phải đỏ, nóng, đau, bờ lan tỏa, sốt nhẹ, kèm nấm da chân; không dị ứng thuốc, không độc tính toàn thân nặng. Kháng sinh uống đầu tay?",
+   "o": [
+    "Flucloxacillin",
+    "Metronidazole",
+    "Terbinafine",
+    "Gentamicin"
+   ],
+   "a": 0,
+   "e": "Penicillin kháng tụ cầu diệt cả liên cầu và tụ cầu. Metronidazole kháng kỵ khí; terbinafine chống nấm (không phải điều trị viêm mô tế bào); gentamicin không dùng đường uống.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Các penicillin kháng tụ cầu có tác dụng diệt khuẩn lên cả liên cầu cũng như tụ cầu"
+  },
+  {
+   "q": "Nam 22 tuổi chơi bóng bầu dục, nhiều nhọt tái phát, vài ổ >5 cm hoại tử và rất đau; hai người trong gia đình cũng bị. Tác nhân cần nghi ngờ nhất?",
+   "o": [
+    "Strep. pyogenes nhóm A",
+    "Pseudomonas aeruginosa",
+    "Staph. aureus sinh PVL",
+    "Staph. epidermidis"
+   ],
+   "a": 2,
+   "e": "Nhiều nhọt tái phát, lớn, hoại tử, lây trong gia đình và vận động viên đối kháng gợi PVL. Các tác nhân khác không điển hình cho nhọt hoại tử tái phát.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Ở bệnh nhân có nhiều nhọt/áp xe và/hoặc tái phát, nên nghi ngờ nhiễm Staph. aureus dương tính với PVL (MSSA/MRSA)"
+  },
+  {
+   "q": "Bệnh nhân giảm bạch cầu hạ trung tính sau hóa trị, sốt cao, xuất hiện dát nhồi máu xám sẫm có hồng ban quanh ở nách, sau thành loét hoại tử vảy đen. Tác nhân thường gặp nhất?",
+   "o": [
+    "Staph. aureus",
+    "Strep. pyogenes",
+    "Bacillus anthracis",
+    "Pseudomonas aeruginosa"
+   ],
+   "a": 3,
+   "e": "Chốc hoại thư kinh điển do nhiễm trùng huyết P. aeruginosa ở người suy giảm miễn dịch. Tụ cầu/liên cầu ít gây tổn thương này; bệnh than hình thành vảy đen nhưng cảnh huống khác.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Biểu hiện kinh điển của chốc hoại thư là một dát nhồi máu màu xám kim loại súng (gunmetal grey) với hồng ban xung quanh"
+  },
+  {
+   "q": "Trẻ 3 tuổi sau viêm kết mạc mủ 3 ngày xuất hiện sốt, da đau rát, ban đỏ rõ ở nếp gấp cổ và nách, bọng nước nông với Nikolsky dương, niêm mạc nguyên vẹn. Sinh thiết cho thấy tách lớp ở đâu?",
+   "o": [
+    "Dưới thượng bì kèm hoại tử toàn bề dày",
+    "Giữa lớp hạt và lớp gai",
+    "Ở lớp đáy kèm thoái hóa hóa lỏng",
+    "Trong lớp hạ bì sâu"
+   ],
+   "a": 1,
+   "e": "SSSS tách lớp thượng bì giữa lớp hạt và lớp gai. Tách dưới thượng bì kèm hoại tử gặp trong TEN; thoái hóa lớp đáy gặp ở ACA; hạ bì sâu không phải vị trí tách.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Về mặt mô học, có sự tách lớp thượng bì giữa lớp hạt và lớp gai"
+  },
+  {
+   "q": "Nữ 24 tuổi ngày thứ 5 kỳ kinh dùng tampon siêu thấm, sốt cao, ban đỏ lan tỏa, nôn, tiêu chảy, tụt huyết áp không đáp ứng bù dịch, creatinin tăng. Xử trí phù hợp nhất?",
+   "o": [
+    "Doxycycline uống ngoại trú",
+    "Corticosteroid toàn thân liều cao đơn độc",
+    "Penicillin V uống và theo dõi tại nhà",
+    "Lấy tampon, hồi sức và clindamycin IV"
+   ],
+   "a": 3,
+   "e": "TSS cần loại bỏ nguồn, hồi sức và clindamycin IV (giảm sản xuất độc tố) kèm penicillin/vancomycin. Các lựa chọn còn lại không đủ cho sốc nhiễm độc.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Clindamycin tiêm tĩnh mạch nên được dùng làm điều trị bước 1 vì thuốc này có hiệu quả cao đối với hầu hết các chủng Staph. aureus và Strep. pyogenes, đồng thời được biết là làm giảm sản sinh độc tố."
+  },
+  {
+   "q": "Bé trai 6 tuổi vài ngày sau đau họng xuất hiện ban đỏ vùng đáy chậu giống viêm quầng, sau đó tróc vảy nhanh, lưỡi dâu tây, toàn trạng tốt, đã từng tái phát. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Hồng ban đáy chậu tái phát qua trung gian độc tố",
+    "Viêm mô tế bào quanh hậu môn do liên cầu",
+    "Hội chứng sốc nhiễm độc",
+    "Bệnh ban đỏ bẹn"
+   ],
+   "a": 0,
+   "e": "Sau viêm họng, hồng ban đáy chậu thoái lui nhanh kèm tróc vảy, ít toàn thân. TSS có sốc/đa cơ quan; erythrasma mạn tính, không tróc vảy cấp; viêm mô tế bào quanh hậu môn là đỏ tươi, đau khi đại tiện.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Ban này giống như viêm quầng (Hình 26.19) với tình trạng đỏ da dạng dát hoặc viêm nhưng thoái lui nhanh hơn kèm tróc vảy"
+  },
+  {
+   "q": "Nam 45 tuổi đái tháo đường, mảng nâu đỏ bờ rõ ở bẹn và nách, ít triệu chứng, không có mụn nước hay tổn thương vệ tinh; đèn Wood cho huỳnh quang đỏ san hô. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Nấm bẹn (tinea cruris)",
+    "Bệnh ban đỏ bẹn (erythrasma)",
+    "Lang ben",
+    "Nhiễm Candida kẽ"
+   ],
+   "a": 1,
+   "e": "Huỳnh quang đỏ san hô (coproporphyrin III) gợi mạnh erythrasma. Nấm bẹn có viêm, bờ, thường vệ tinh; lang ben chủ yếu thân trên; Candida có tổn thương vệ tinh.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Huỳnh quang màu đỏ san hô dưới ánh sáng đèn Wood là do coproporphyrin III và gợi ý mạnh mẽ đến bệnh ban đỏ bẹn"
+  },
+  {
+   "q": "Nam 25 tuổi, quân nhân, lòng bàn chân tăng tiết mồ hôi, hôi, có nhiều lỗ nông tròn như đột lỗ ở vùng chịu áp lực, ngâm nước làm rõ hơn. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Nấm da chân",
+    "Erythrasma kẽ ngón",
+    "Mụn cóc lòng bàn chân",
+    "Bệnh tiêu sừng dạng lỗ"
+   ],
+   "a": 3,
+   "e": "Các lỗ nông dạng đột lỗ ở lớp sừng lòng bàn chân kèm hôi, tăng tiết mồ hôi là đặc trưng của pitted keratolysis. Các bệnh còn lại không tạo các lỗ này.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Các tổn thương nông, hình tròn, rời rạc, dễ thấy với hình dạng như bị đột lỗ (punched-out) hợp nhất lại ở một số nơi để tạo ra các vết trợt không đều."
+  },
+  {
+   "q": "Nông dân 40 tuổi xử lý da động vật, xuất hiện sẩn ngứa ở mặt rồi bọng nước, vảy hoại tử xuất huyết đen, phù quanh, không đau, không viêm mạch bạch huyết. Xử trí đúng nhất?",
+   "o": [
+    "Bắt đầu fluoroquinolone hoặc doxycycline ngay, không chờ cấy",
+    "Chờ kết quả nuôi cấy rồi mới điều trị",
+    "Rạch dẫn lưu rộng ổ mủ",
+    "Corticosteroid bôi mạnh theo dõi"
+   ],
+   "a": 0,
+   "e": "Nghi bệnh than da cần điều trị kháng sinh ngay, không trì hoãn. Chờ cấy có thể gây suy sụp nhanh; tổn thương không có mủ nên không rạch; corticoid bôi không điều trị nhiễm trùng.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Không nên trì hoãn điều trị cho đến khi nhận được xác nhận về mặt vi khuẩn học."
+  },
+  {
+   "q": "Bé 4 tuổi sốt, ban dát hồng vài mm rồi chấm xuất huyết ở thân và chi, nhanh chóng thành mảng bầm lan rộng kèm tụt huyết áp. Điều trị bước đầu ưu tiên?",
+   "o": [
+    "Doxycycline uống",
+    "Flucloxacillin uống",
+    "Azithromycin uống",
+    "Ceftriaxone tiêm tĩnh mạch"
+   ],
+   "a": 3,
+   "e": "Nhiễm não mô cầu huyết cần ceftriaxone hoặc benzylpenicillin IV liều cao cùng hồi sức. Các thuốc uống không phù hợp cho nhiễm trùng huyết tối cấp.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Ceftriaxone hoặc benzylpenicillin tiêm tĩnh mạch liều cao là lựa chọn điều trị bước 1 được ưu tiên."
+  },
+  {
+   "q": "Nữ 35 tuổi đi bộ đường rừng, 10 ngày sau xuất hiện vòng đỏ lan rộng vài cm mỗi tuần ở đùi, không triệu chứng thần kinh hay tim. Điều trị phù hợp nhất?",
+   "o": [
+    "Metronidazole uống",
+    "Doxycycline uống",
+    "Ciprofloxacin uống",
+    "Fluconazole uống"
+   ],
+   "a": 1,
+   "e": "Ban đỏ mạn tính di chuyển điều trị bằng doxycycline, amoxicillin hoặc cefuroxime uống. Các thuốc còn lại không được khuyến cáo.",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "Đối với bệnh nhân biểu hiện với ECM, liệu pháp kháng sinh đường uống với doxycycline, amoxicillin hoặc cefuroxime được khuyến cáo."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c026_21",
+   "img": "c026_21",
+   "kind": "lamsang",
+   "q": "Hình (a) là tổn thương ở nách và (b) là cùng vùng dưới ánh sáng đèn Wood có phát huỳnh quang. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Nấm bẹn (tinea cruris)",
+    "Lang ben",
+    "Bệnh ban đỏ bẹn (erythrasma)",
+    "Nhiễm Candida kẽ"
+   ],
+   "a": 2,
+   "e": "Phát huỳnh quang dưới đèn Wood ở nếp gấp gợi erythrasma; các chẩn đoán khác không đặc trưng bằng huỳnh quang này.",
+   "cap": "Hình 26.21: (a) Bệnh ban đỏ bẹn (erythrasma) ở nách. Do Viện Da liễu St John (St John’s Institute of Dermatology) cung cấp. (b) Phát huỳnh quang dưới ánh sáng đèn Wood. Do King’s College London cung cấp.",
+   "ev": "Bệnh ban đỏ bẹn (erythrasma) ở nách"
+  },
+  {
+   "id": "c026_26",
+   "img": "c026_26",
+   "kind": "lamsang",
+   "q": "Hình ghi nhận nhiễm trùng móng do vi khuẩn Gram âm ưa ẩm gây đổi màu móng. Sắc tố do vi khuẩn sản xuất là gì?",
+   "o": [
+    "Coproporphyrin III",
+    "Pyocyanin",
+    "Melanin",
+    "Bilirubin"
+   ],
+   "a": 1,
+   "e": "Pseudomonas ở móng sản xuất pyocyanin gây móng xanh lục. Coproporphyrin III gây huỳnh quang đỏ san hô của erythrasma; hai chất còn lại không liên quan.",
+   "cap": "Hình 26.26: Nhiễm Pseudomonas ở móng. Do sự cung cấp của St John’s Institute of Dermatology.",
+   "ev": "Nhiễm P. aeruginosa ở móng thường dẫn đến sự đổi màu xanh lục của móng do sản xuất sắc tố pyocyanin"
+  },
+  {
+   "id": "c026_16",
+   "img": "c026_16",
+   "kind": "lamsang",
+   "q": "Hình (b) cho thấy hội chứng bong vảy da do tụ cầu thể khu trú sau lành thương. Di chứng điển hình là gì?",
+   "o": [
+    "Sẹo lồi rộng",
+    "Sẹo teo trắng vĩnh viễn",
+    "Tróc vảy nhăn nheo và tăng sắc tố",
+    "Da hoàn toàn bình thường"
+   ],
+   "a": 2,
+   "e": "Thể khu trú lành để lại da nhăn nheo tróc vảy kèm tăng sắc tố; không để sẹo lồi hay teo vĩnh viễn.",
+   "cap": "Hình 26.16: (a) Hội chứng bong vảy da do tụ cầu (SSSS) khu trú. (b) SSSS khu trú lành thương với tình trạng tróc vảy nhăn nheo và tăng sắc tố. Được sự cho phép của King’s College London.",
+   "ev": "Sự lành thương của thể bệnh khu trú điển hình để lại vùng da nhăn nheo tróc vảy kèm tăng sắc tố"
+  },
+  {
+   "id": "c026_33",
+   "img": "c026_33",
+   "kind": "lamsang",
+   "q": "Bệnh nhân bị ve Ixodes đốt, 10 ngày sau xuất hiện tổn thương da như hình. Tên tổn thương này?",
+   "o": [
+    "Ban đỏ mạn tính di chuyển",
+    "U hạt hình vòng",
+    "Nấm da thân",
+    "Hồng ban đa dạng"
+   ],
+   "a": 0,
+   "e": "Tổn thương lan rộng tại vị trí ve đốt là ECM của bệnh Lyme; các bệnh còn lại là chẩn đoán phân biệt.",
+   "cap": "Hình 26.33: Ban đỏ mạn tính di chuyển (Erythema chronicum migrans). Được sự cho phép của TS. A.S. Highet.",
+   "ev": "Ban đỏ mạn tính di chuyển (Erythema chronicum migrans)"
+  }
+ ]
+}

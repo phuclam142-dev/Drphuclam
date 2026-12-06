@@ -1,0 +1,398 @@
+{
+ "ch": 41,
+ "section": 4,
+ "title_vi": "Chàm thể tạng",
+ "title_en": "Atopic Eczema",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Áp dụng tiêu chuẩn chẩn đoán Vương quốc Anh và phân biệt thể nội sinh với ngoại sinh trong chàm thể tạng",
+  "Giải thích tương tác giữa khiếm khuyết hàng rào thượng bì (gen filaggrin, lipid), vi sinh vật và rối loạn miễn dịch Th2/Th22/IL-31",
+  "Nhận biết đặc điểm lâm sàng theo lứa tuổi, biểu hiện ở da màu, các biến chứng (nhiễm trùng, bệnh mắt) và chẩn đoán phân biệt",
+  "Lựa chọn đúng chỉ định cận lâm sàng (test áp da, thử thách thức ăn, PCR/cấy) và điều trị bước 1–2 (làm mềm da, TCS, TCI, băng ướt, NB-UVB)",
+  "Chỉ định và theo dõi an toàn các liệu pháp toàn thân kinh điển, thuốc sinh học (dupilumab, tralokinumab) và thuốc ức chế JAK đường uống"
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa, danh pháp, tiêu chuẩn chẩn đoán và phân loại nội sinh–ngoại sinh"
+  },
+  {
+   "t": "Dịch tễ học, gánh nặng bệnh tật và chi phí"
+  },
+  {
+   "t": "Sinh lý bệnh: di truyền học filaggrin, hàng rào thượng bì và các yếu tố môi trường"
+  },
+  {
+   "t": "Rối loạn điều hòa miễn dịch, hệ vi sinh vật và cơ chế gây ngứa"
+  },
+  {
+   "t": "Đặc điểm lâm sàng theo lứa tuổi, da màu, các thể đặc biệt và thang đo độ nặng (HOME)"
+  },
+  {
+   "t": "Biến chứng (nhiễm khuẩn, eczema herpeticum, bệnh lý mắt) và chẩn đoán phân biệt"
+  },
+  {
+   "t": "Phòng ngừa tiên phát và thăm dò cận lâm sàng"
+  },
+  {
+   "t": "Điều trị bước 1–2 tại chỗ, bệnh kháng trị và liệu pháp toàn thân bước 3 (thuốc sinh học, JAKi)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Tiêu chuẩn chẩn đoán chàm thể tạng của Vương quốc Anh (Hộp 41.2)?",
+   "a": "Bắt buộc có tình trạng da ngứa trong 12 tháng qua, kèm ≥3 trong 5 đặc điểm: khởi phát dưới 2 tuổi (không áp dụng cho trẻ <4 tuổi), tiền sử thương tổn vùng nếp gấp, tiền sử da khô toàn thân, tiền sử bản thân mắc bệnh thể tạng khác (ở trẻ <4 tuổi tính ở người thân thế hệ thứ nhất), viêm da vùng nếp gấp nhìn thấy được."
+  },
+  {
+   "q": "Phân biệt thể ngoại sinh–nội sinh và dịch tễ học chính của chàm thể tạng?",
+   "a": "Thể ngoại sinh (40–90%) có test da hoặc IgE đặc hiệu dị nguyên tăng, liên quan đột biến filaggrin; thể nội sinh (IgE bình thường) giảm theo tuổi còn 5,4% ở người lớn. ISAAC và GBD ghi nhận tỷ lệ hiện mắc suốt đời >20% ở nhiều nước giàu, tăng ở người trung niên–cao tuổi, ca nặng <5%, và đứng đầu gánh nặng DALY trong các bệnh da."
+  },
+  {
+   "q": "Vai trò di truyền, gen filaggrin (FLG) và lipid hàng rào thượng bì?",
+   "a": "Độ di truyền khoảng 75% (song sinh cùng trứng 0,72 so với khác trứng 0,23). Đột biến mất chức năng FLG gặp ở ~50% ca nặng (R501X, 2282del4 chiếm 80% ở châu Âu), liên quan vảy cá thông thường, dày sừng nang lông, tăng lằn chỉ lòng bàn tay, tăng TEWL, giảm acid trans-urocanic/PCA và tăng nguy cơ eczema herpeticum, hen, dị ứng đậu phộng. Giảm ceramide ngoại bào và tăng hoạt tính serine protease (liên quan SPINK5/LEKTI)."
+  },
+  {
+   "q": "Các yếu tố môi trường nguy cơ, bảo vệ và bằng chứng phòng ngừa tiên phát?",
+   "a": "Sống ở thành thị, vĩ độ cao/nhiệt độ thấp, sinh mổ, đa dạng vi sinh thấp và dùng kháng sinh sớm (tăng 41% nguy cơ, +7% mỗi đợt, mạnh với phổ rộng) làm tăng nguy cơ. Tiếp xúc chó sớm, sữa nông trại chưa tiệt trùng, nội độc tố mức cao và giun sán quanh sinh có tính bảo vệ. Bú mẹ hoàn toàn hoặc bôi chất làm mềm da hàng ngày từ sớm (2 RCT lớn) chưa chứng minh hiệu quả phòng ngừa tiên phát."
+  },
+  {
+   "q": "Rối loạn điều hòa miễn dịch và cơ chế gây ngứa không qua histamin?",
+   "a": "Tổn thương sớm ưu thế Th2 (IL-4, IL-13 làm giảm filaggrin, giảm defensin và tăng kết dính S. aureus); tổn thương mạn tính tăng Th1 (IFN-γ gây apoptosis tế bào sừng), Th17 và Th22 (IL-22 tăng sinh thượng bì). Ngứa chủ yếu không qua histamin: TSLP từ tế bào sừng, IL-31 (cảm ứng bởi siêu kháng nguyên tụ cầu) và PAR2 (tryptase). Omalizumab (kháng IgE) không hiệu quả, chứng tỏ IgE không phải nguyên nhân nguyên phát."
+  },
+  {
+   "q": "Hệ vi sinh vật da và biến chứng nhiễm trùng thứ phát?",
+   "a": "Khoảng 90% bệnh nhân có S. aureus định cư; đợt bùng phát giảm đa dạng vi sinh và tăng S. aureus, tiết siêu kháng nguyên gây kháng steroid của tế bào T và tăng IgE. Giảm peptide kháng khuẩn (LL-37, β-defensin 2/3, dermcidin) và IgA. Nguy cơ nặng là chàm herpes (eczema herpeticum) do HSV1/2 gây mụn nước, trợt nông rải rác và có thể sốt cao; xác nhận nhanh bằng PCR và không trì hoãn điều trị."
+  },
+  {
+   "q": "Đặc điểm lâm sàng theo lứa tuổi và lưu ý ở người da màu?",
+   "a": "Khởi phát thường 2–6 tháng (<2 tuổi). Nhũ nhi hay tổn thương mặt và mặt duỗi/nếp gấp; trẻ em và người lớn ưu thế nếp gấp khuỷu, khoeo, cổ, cổ tay, cổ chân; người lớn hay gặp bàn tay và mặt. Ở da màu, hồng ban giảm rõ rệt nên cần dựa vào ngứa để đánh giá viêm; hay gặp thể nang lông, dạng đĩa, sẩn cục, mặt duỗi (có thể chừa hố khoeo) và tăng/giảm sắc tố sau viêm (giảm sắc tố chủ yếu do viêm hơn là do steroid bôi)."
+  },
+  {
+   "q": "Các thể đặc biệt thường gặp và bộ thước đo đồng thuận HOME?",
+   "a": "Vảy phấn trắng (dát giảm sắc tố mờ ở má trẻ em, tự giới hạn), vẽ nổi da trắng (co mạch khi gãi), nứt dưới tai, 'cổ bẩn' thể tạng (tăng sắc tố mạng lưới), viêm môi do liếm môi (hiệu quả với mỡ hydrocortisone 1%, tránh steroid mạnh gây viêm da quanh miệng). Thước đo HOME ưu tiên: EASI (bác sĩ), POEM và NRS-11 ngứa đỉnh 24h (ngắn hạn), RECAP hoặc ADCT (dài hạn), DLQI/CDLQI/IDQoL (chất lượng cuộc sống)."
+  },
+  {
+   "q": "Biến chứng mắt và các bệnh đồng mắc quan trọng?",
+   "a": "Viêm kết giác mạc thể tạng, nếp gấp Dennie–Morgan (không đặc hiệu, gặp cả ở trẻ da đen không thể tạng), giác mạc hình chóp (liên quan dụi mắt; liên kết chéo collagen ngăn tiến triển sớm), đục thủy tinh thể thể tạng (hay gặp bao sau, bao trước đặc trưng hơn; đỉnh 15–25 tuổi, thường hai mắt) và bong võng mạc. Bệnh bề mặt nhãn cầu do dupilumab (~25–26% thực tế) liên quan giảm tế bào đài và thiếu mucin."
+  },
+  {
+   "q": "Chẩn đoán phân biệt và dấu hiệu cảnh báo suy giảm miễn dịch?",
+   "a": "Luôn loại trừ bệnh ghẻ; phân biệt viêm da tiết bã nhũ nhi (khởi phát sớm hơn), viêm da tiếp xúc kích ứng/dị ứng và u lympho tế bào T ở da. Ở trẻ nhũ nhi bệnh nặng bất thường, nhiễm trùng da/toàn thân tái phát, chậm lớn, kém hấp thu hoặc xuất huyết, cần tầm soát suy giảm miễn dịch hiếm gặp như hội chứng Wiskott–Aldrich, tăng IgE, không gamma globulin máu, hội chứng Netherton (vảy cá, tóc thân tre) hoặc phenylketon niệu."
+  },
+  {
+   "q": "Chỉ định thăm dò cận lâm sàng và đánh giá dị ứng thức ăn?",
+   "a": "Chẩn đoán ban đầu chủ yếu dựa vào lâm sàng. Thử nghiệm lẩy da và IgE đặc hiệu tương quan kém với lợi ích kiêng ăn; tiêu chuẩn vàng là thử thách thức ăn đường miệng (cần đợi 48 giờ để đánh giá xấu đi của chàm). Test áp da (patch test) chỉ định ở ca không đáp ứng điều trị chuẩn để loại trừ viêm da tiếp xúc dị ứng (kể cả với thuốc bôi/chất làm mềm). Quệt vi khuẩn tìm kháng thuốc/PVL khi nhọt nặng; PCR tìm HSV."
+  },
+  {
+   "q": "Điều trị bước 1: chất làm mềm da, corticosteroid bôi (TCS) và kháng histamine?",
+   "a": "Tránh xà phòng/bọt tắm, kê lượng lớn chất làm mềm (150–250 g/tuần trẻ em, đến 500 g/tuần người lớn; thuốc mỡ cho lichen hóa, kem/lotion khi tiết dịch). TCS bôi 1 lần/ngày hiệu quả tương đương 2 lần/ngày; hướng dẫn theo đơn vị đầu ngón tay (1 FTU phủ 2 lòng bàn tay). Mặt/cổ dùng loại nhẹ (trung bình tối đa 3–5 ngày cho đợt nặng); thân dùng nhẹ–trung bình–mạnh tùy mức độ. Kháng histamine thế hệ 1 chỉ giúp an thần ngủ đêm; kháng sinh uống dành cho nhiễm trùng lâm sàng nặng."
+  },
+  {
+   "q": "Thuốc ức chế calcineurin bôi (TCI), duy trì 'cuối tuần' và liệu pháp bước 2?",
+   "a": "TCI (tacrolimus 0,03% 2–15 tuổi, 0,1% ≥16 tuổi; pimecrolimus 1%) không gây teo da, hữu ích vùng mặt/nhạy cảm và giảm liều steroid; hay gây rát ban đầu, theo dõi 10 năm không tăng nguy cơ ung thư. Crisaborole (PDE4i) và JAKi bôi (delgocitinib, ruxolitinib). Duy trì 'cuối tuần' (TCS hoặc TCI 2 lần/tuần trên vùng đã lành) giảm tái phát. Bệnh kháng trị: đánh giá tuân thủ (nguyên nhân thất bại phổ biến nhất), băng ướt (dùng TCS hoạt lực thấp), quang trị liệu ưu tiên NB-UVB (giảm 30–50% sau 24 buổi; giới hạn 1 đợt/năm)."
+  },
+  {
+   "q": "Các thuốc toàn thân thông thường (bước 3) và theo dõi an toàn?",
+   "a": "Ciclosporin (2,5–5 mg/kg/ngày) tác dụng nhanh (~55% sau 6–8 tuần) nhưng tái phát nhanh khi ngừng, nguy cơ độc thận và tăng huyết áp, dùng tối đa 1 năm. Azathioprine (1–3 mg/kg/ngày) tác dụng chậm (~3 tháng), bắt buộc đo TPMT trước khởi trị (không dùng nếu thiếu TPMT; giảm liều nếu thấp), nhưng TPMT chỉ giải thích 65% giảm bạch cầu trung tính nên vẫn theo dõi công thức máu/gan mỗi 3 tháng và tránh allopurinol. Methotrexate (15 mg/tuần người lớn; 0,4 mg/kg/tuần trẻ em) hiệu quả tương đương azathioprine, dung nạp tốt hơn; mycophenolate mofetil là lựa chọn bước 4."
+  },
+  {
+   "q": "Thuốc sinh học và thuốc ức chế JAK đường uống trong chàm thể tạng nặng?",
+   "a": "Dupilumab (kháng IL-4Rα, ức chế IL-4 & IL-13; nạp 600 mg rồi 300 mg mỗi 2 tuần) hiệu quả cao (RR 3,04 đạt EASI75) và an toàn ngắn hạn, tác dụng phụ chính là viêm kết mạc/bề mặt nhãn cầu (~26% thực tế) và phản ứng chỗ tiêm. Tralokinumab và lebrikizumab kháng IL-13; nemolizumab kháng IL-31 giảm ngứa nhanh. Các JAKi uống chọn lọc gồm baricitinib (JAK1/2), upadacitinib (JAK1) và abrocitinib (JAK1) đạt đáp ứng nhanh và cao, nhưng nhiều tác dụng phụ hơn (trứng cá, herpes zoster/simplex, tăng CPK, nhiễm trùng hô hấp trên; thận trọng nguy cơ tim mạch và huyết khối tĩnh mạch sâu)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bé trai 5 tuổi có da khô toàn thân từ nhỏ, viêm da vùng nếp khuỷu tay nhìn thấy rõ khi khám và bố ruột mắc hen phế quản; tổn thương khởi phát lúc 14 tháng tuổi. Theo tiêu chuẩn chẩn đoán của Vương quốc Anh (Hộp 41.2), điều kiện BẮT BUỘC nào còn thiếu cần xác nhận để đủ tiêu chuẩn chẩn đoán chàm thể tạng?",
+   "o": [
+    "Nồng độ IgE huyết thanh toàn phần tăng cao",
+    "Tình trạng da ngứa trong 12 tháng qua",
+    "Hiện tượng vẽ nổi da trắng kèm nếp gấp Dennie–Morgan",
+    "Thử nghiệm lẩy da dương tính với ít nhất một dị nguyên"
+   ],
+   "a": 1,
+   "e": "Theo tiêu chuẩn chẩn đoán Vương quốc Anh (Hộp 41.2), điều kiện bắt buộc duy nhất phải có là tình trạng da ngứa trong 12 tháng qua, kèm từ 3 tiêu chuẩn phụ trở lên. IgE, dấu hiệu vẽ nổi da trắng/Dennie–Morgan và test lẩy da không nằm trong tiêu chuẩn này.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Tình trạng da ngứa trong 12 tháng qua"
+  },
+  {
+   "q": "Theo dữ liệu của Dự án Gánh nặng Bệnh tật Toàn cầu (GBD) được trình bày trong chương, gánh nặng tính theo số năm sống điều chỉnh theo mức độ tàn tật (DALY) của chàm thể tạng đứng ở vị trí nào so với các bệnh da khác?",
+   "o": [
+    "Xếp thứ hai sau bệnh vảy nến mạn tính",
+    "Xếp thứ ba sau mày đay và chàm bàn tay",
+    "Xếp cao nhất trong tất cả các bệnh da",
+    "Thấp hơn nhiều so với viêm da tiếp xúc"
+   ],
+   "a": 2,
+   "e": "Theo dữ liệu GBD, chàm thể tạng là bệnh da có gánh nặng DALY cao nhất trong tất cả các bệnh da và xếp thứ 25 trong toàn bộ các bệnh tật nói chung.",
+   "kp": 1,
+   "lvl": "nho",
+   "ev": "chàm thể tạng là bệnh da có gánh nặng cao nhất tính theo số năm sống được điều chỉnh theo mức độ tàn tật (DALY) trong số tất cả các bệnh da"
+  },
+  {
+   "q": "Trẻ 3 tuổi mắc chàm thể tạng mức độ nặng khởi phát sớm; thăm khám ghi nhận kèm theo bệnh vảy cá thông thường, dày sừng nang lông và tăng lằn chỉ lòng bàn tay. Bất thường di truyền nào nhiều khả năng nhất giải thích kiểu hình phối hợp này?",
+   "o": [
+    "Đột biến mất chức năng gen mã hoá filaggrin (FLG)",
+    "Đột biến tăng hoạt động gen thụ thể IL-4Rα",
+    "Đột biến gen mã hoá thụ thể IgE ái lực cao",
+    "Đột biến gen mã hoá chuỗi gamma chung cytokine"
+   ],
+   "a": 0,
+   "e": "Đột biến mất chức năng gen FLG là yếu tố di truyền thuận lợi chính tạo nên endotype liên quan filaggrin, đặc trưng bởi sự kết hợp chàm thể tạng với vảy cá thông thường, dày sừng nang lông và tăng lằn chỉ lòng bàn tay.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Ở những bệnh nhân mang đột biến filaggrin, yếu tố di truyền thuận lợi chính, các đặc điểm lâm sàng có thể bao gồm thêm bệnh vảy cá thông thường (ichthyosis vulgaris), dày sừng nang lông (keratosis pilaris) và tăng lằn chỉ lòng bàn tay (hyperlinear palms)"
+  },
+  {
+   "q": "Dựa trên bằng chứng dịch tễ và các thử nghiệm ngẫu nhiên có đối chứng quy mô lớn trong chương, biện pháp nào sau đây KHÔNG chứng minh được hiệu quả phòng ngừa tiên phát chàm thể tạng?",
+   "o": [
+    "Tiêu thụ sữa nông trại chưa tiệt trùng trong 2 năm đầu",
+    "Tiếp xúc sớm với chó nuôi trong gia đình từ nhỏ",
+    "Hạn chế dùng kháng sinh phổ rộng không cần thiết",
+    "Bôi chất làm mềm da hàng ngày ngay từ đầu đời"
+   ],
+   "a": 3,
+   "e": "Dù có các nghiên cứu sơ bộ hứa hẹn, hai thử nghiệm lâm sàng ngẫu nhiên có đối chứng quy mô lớn độc lập đã xác nhận không có bằng chứng cho thấy việc bôi chất làm mềm da hàng ngày từ đầu đời giúp dự phòng tiên phát chàm thể tạng.",
+   "kp": 3,
+   "lvl": "hieu",
+   "ev": "hai nghiên cứu quy mô lớn độc lập đã xác nhận không có bằng chứng nào cho thấy việc bôi chất làm mềm da có thể đóng vai trò như một biện pháp dự phòng tiên phát chàm thể tạng"
+  },
+  {
+   "q": "Vì sao thuốc kháng histamine đường uống không mang lại hiệu quả giảm ngứa trực tiếp rõ rệt trong chàm thể tạng mặc dù ngứa là triệu chứng gây khó chịu nhất?",
+   "o": [
+    "Tế bào mast mất hoàn toàn khả năng giải phóng histamin",
+    "Ngứa chủ yếu qua chất trung gian không phải histamin",
+    "Nồng độ IgE toàn phần luôn bình thường ở thể mạn tính",
+    "Kháng histamine H1 bị bất hoạt bởi siêu kháng nguyên"
+   ],
+   "a": 1,
+   "e": "Ngứa trong chàm thể tạng được khởi phát chủ yếu bởi các chất trung gian không qua histamin như TSLP, IL-31 và thụ thể PAR2 chứ không phải histamin, do đó tác dụng kháng histamine không đem lại lợi ích kiểm soát ngứa.",
+   "kp": 4,
+   "lvl": "hieu",
+   "ev": "tác dụng kháng histamine không đem lại lợi ích trong chàm thể tạng, vì histamine không phải là chất trung gian chính gây ngứa trong căn bệnh này"
+  },
+  {
+   "q": "Bé 4 tuổi có tiền sử chàm thể tạng đột ngột sốt cao, quấy khóc, xuất hiện nhiều sẩn mụn nước và vết trợt nông rải rác lan nhanh trên nền vùng da chàm sẵn có. Xử trí và xét nghiệm xác nhận phù hợp nhất là gì?",
+   "o": [
+    "Khởi trị kháng virus ngay và làm PCR tìm Herpes simplex",
+    "Cấy vi khuẩn dịch vết trợt và chờ kết quả mới quyết định điều trị",
+    "Dùng kháng sinh uống đơn thuần và tăng bậc corticosteroid bôi tại chỗ",
+    "Làm phết Tzanck và chỉ khởi trị kháng virus sau khi có kết quả dương"
+   ],
+   "a": 0,
+   "e": "Bệnh cảnh gợi ý chàm herpes (eczema herpeticum) do virus Herpes simplex; cần xác nhận nhanh bằng PCR và điều trị kháng virus ngay không được trì hoãn.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Herpes simplex thường được xác nhận dễ dàng bằng phản ứng chuỗi polymerase (PCR), nhưng nó cũng có thể được xác định bằng nuôi cấy, phết Tzanck, thử nghiệm lam kính miễn dịch huỳnh quang hoặc kính hiển vi điện tử. Điều trị không nên bị trì hoãn."
+  },
+  {
+   "q": "Khi thăm khám một bệnh nhân có kiểu hình da sẫm màu (da màu) đang nghi ngờ đợt bùng phát chàm thể tạng, điểm lưu ý lâm sàng quan trọng nhất để không đánh giá thấp mức độ hoạt động bệnh là gì?",
+   "o": [
+    "Tổn thương chỉ khu trú hố khoeo và không gặp ở mặt duỗi",
+    "Mọi vùng giảm sắc tố đều là biến chứng vĩnh viễn do steroid",
+    "Giảm đỏ rõ rệt nên cần dựa thêm vào ngứa để đánh giá viêm",
+    "Không xuất hiện hiện tượng lichen hoá trên nền da sẫm màu"
+   ],
+   "a": 2,
+   "e": "Trên nền da sẫm màu, biểu hiện đỏ da (hồng ban) bị giảm rõ rệt khi viêm, nên bác sĩ lâm sàng cần dựa vào triệu chứng ngứa để phân độ hoạt lực viêm; bệnh nhân da màu cũng hay có tổn thương mặt duỗi, nang lông và tăng/giảm sắc tố sau viêm.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Một điểm khác biệt chính so với da trắng là tình trạng giảm đỏ rõ rệt ở da sẫm màu bị viêm (Hình 41.11). Do đó, các bác sĩ lâm sàng có thể phải dựa vào các triệu chứng ngứa để phân độ hoạt lực viêm."
+  },
+  {
+   "q": "Theo bộ thước đo đồng thuận quốc tế HOME cho các thử nghiệm lâm sàng chàm thể tạng (Bảng 41.4), công cụ nào được ưu tiên để bác sĩ lâm sàng đánh giá mức độ nặng của bệnh?",
+   "o": [
+    "Thước đo Chàm do Bệnh nhân Định hướng (POEM)",
+    "Chỉ số Chất lượng Cuộc sống Da liễu (DLQI)",
+    "Thử nghiệm Kiểm soát Viêm da Cơ địa (ADCT)",
+    "Chỉ số Vùng và Mức độ nặng của Chàm (EASI)"
+   ],
+   "a": 3,
+   "e": "Trong bộ thước đo HOME, EASI là công cụ ưu tiên cho mức độ nặng do bác sĩ lâm sàng đo lường; POEM dùng cho triệu chứng ngắn hạn do bệnh nhân báo cáo, ADCT cho kiểm soát dài hạn và DLQI cho chất lượng cuộc sống.",
+   "kp": 7,
+   "lvl": "nho",
+   "ev": "Mức độ nặng của bệnh do bác sĩ lâm sàng đo lường...Chỉ số Vùng và Mức độ nặng của Chàm (Eczema Area and Severity Index - EASI)"
+  },
+  {
+   "q": "Nam 20 tuổi mắc chàm thể tạng nặng từ thời thơ ấu, có thói quen dụi mắt thường xuyên, gần đây nhìn mờ tiến triển hai mắt kèm biến đổi thoái hoá làm mỏng và lồi giác mạc. Biến chứng này là gì và can thiệp sớm nào giúp ngăn tiến triển?",
+   "o": [
+    "Đục thủy tinh thể bao sau; phẫu thuật thay thủy tinh thể",
+    "Giác mạc hình chóp; liên kết chéo collagen giác mạc",
+    "Viêm giác kết mạc thể tạng; tra corticosteroid liều cao kéo dài",
+    "Bong võng mạc cấp tính; đeo kính áp tròng chỉnh hình giác mạc"
+   ],
+   "a": 1,
+   "e": "Giác mạc hình chóp liên quan chặt chẽ với hành vi dụi mắt ở bệnh nhân chàm thể tạng, đặc trưng bởi giác mạc mỏng và đẩy lồi ra ngoài; trong giai đoạn sớm, phương pháp liên kết chéo collagen giác mạc có thể ngăn chặn tiến triển bệnh.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Giác mạc hình chóp, hoặc giác mạc hình nón... Bệnh là do sự biến đổi thoái hoá và mỏng đi của giác mạc, bị đẩy lồi ra ngoài bởi áp lực nội nhãn... Động tác dụi mắt có liên quan đáng kể với giác mạc hình chóp... Trong giai đoạn sớm, phương pháp liên kết chéo collagen giác mạc có thể ngăn chặn sự tiến triển của bệnh."
+  },
+  {
+   "q": "Trẻ nhũ nhi 4 tháng tuổi có phát ban dạng chàm lan rộng nặng kháng trị, kèm tiêu chảy kém hấp thu, chậm phát triển thể chất, nhiều chấm xuất huyết và các đợt nhiễm trùng tái phát. Nhóm bệnh lý nào cần nghĩ đến và tầm soát ngay?",
+   "o": [
+    "Suy giảm miễn dịch nguyên phát hiếm gặp như Wiskott–Aldrich",
+    "Viêm da tiết bã ở trẻ nhũ nhi bội nhiễm nhẹ đơn thuần",
+    "Chàm thể tạng thể ngoại sinh thông thường do dị ứng đạm sữa",
+    "Bệnh ghẻ thông thường ở trẻ nhũ nhi kèm da khô cơ địa"
+   ],
+   "a": 0,
+   "e": "Ở trẻ nhũ nhi mắc bệnh dạng chàm nặng bất thường kèm nhiễm trùng tái phát, chậm phát triển thể chất, kém hấp thu hoặc chấm xuất huyết, bắt buộc xem xét các hội chứng suy giảm miễn dịch nguyên phát như hội chứng Wiskott–Aldrich, hội chứng tăng IgE hay hội chứng Omenn.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Các tình trạng suy giảm miễn dịch cũng nên được xem xét ở những trẻ nhũ nhi mà bệnh nặng bất thường, khi có các đợt nhiễm trùng da và toàn thân tái phát, và nếu có tình trạng chậm phát triển thể chất, kém hấp thu hoặc có các chấm xuất huyết"
+  },
+  {
+   "q": "Trẻ 18 tháng tuổi bị chàm thể tạng trung bình; gia đình tự kiêng trứng và sữa bò sau khi xét nghiệm IgE đặc hiệu huyết thanh dương tính nhẹ nhưng da trẻ vẫn không đỡ. Đánh giá và bước xác nhận chuẩn mực nhất theo Rook là gì?",
+   "o": [
+    "Tăng ngưỡng cắt IgE đặc hiệu để khẳng định và kiêng suốt đời",
+    "Dùng thử nghiệm áp da thể tạng (APT) thay thế hoàn toàn",
+    "Làm thử thách thức ăn đường miệng và theo dõi sau 48 giờ",
+    "Chỉ theo dõi phản ứng tức thì trong 2 giờ khi thử thách đường miệng"
+   ],
+   "a": 2,
+   "e": "Xét nghiệm lẩy da và IgE đặc hiệu tương quan kém với lợi ích lâm sàng khi tránh thức ăn trong chàm thể tạng; tiêu chuẩn vàng là thử thách đường miệng và cần đợi 48 giờ để đánh giá tình trạng xấu đi của chàm.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "chẩn đoán chàm thể tạng do thức ăn được chẩn đoán tốt nhất bằng phương pháp phơi nhiễm thử thách tiêu chuẩn vàng. Cần có một số điểm khác biệt quan trọng so với thử nghiệm thử thách đối với quá mẫn tức thì, bao gồm sự cần thiết phải đợi 48 giờ để đánh giá sự xấu đi của chàm"
+  },
+  {
+   "q": "Người lớn mắc chàm thể tạng mạn tính mức độ trung bình ở thân mình với nhiều mảng khô, lichen hoá. Khi kê đơn corticosteroid bôi tại chỗ hoạt lực trung bình kèm thuốc mỡ làm mềm da, hướng dẫn nào phù hợp với chứng cứ trong chương?",
+   "o": [
+    "Bắt buộc bôi corticosteroid ít nhất 2 lần/ngày để đạt hiệu quả tối đa",
+    "Bôi corticosteroid 1 lần/ngày buổi tối, hướng dẫn theo đơn vị FTU",
+    "Luôn bôi chất làm mềm trước corticosteroid 60 phút để tăng đáp ứng",
+    "Tránh thuốc mỡ làm mềm trên mảng lichen hoá, thay bằng lotion nhẹ"
+   ],
+   "a": 1,
+   "e": "Bôi corticosteroid tại chỗ 1 lần mỗi ngày vào buổi tối kết hợp bôi chất làm mềm da vào buổi sáng (ưu tiên thuốc mỡ cho vùng lichen hóa) có hiệu quả tương đương bôi 2 lần mỗi ngày; nên hướng dẫn liều lượng theo đơn vị đầu ngón tay (FTU).",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "đối với các tổn thương mạn tính của chàm thể tạng, thuốc mỡ (ointment) được ưu tiên hơn, đặc biệt khi hiện tượng lichen hoá là nổi bật... Điều trị một lần mỗi ngày vào buổi tối, kết hợp bôi chất làm mềm da vào buổi sáng, có thể có hiệu quả tương đương với điều trị corticosteroid hai lần mỗi ngày... Nên hướng dẫn bệnh nhân về lượng thuốc cần bôi, ví dụ như đơn vị đầu ngón tay (FTU - fingertip unit)"
+  },
+  {
+   "q": "Bé 8 tuổi bị chàm thể tạng vùng mặt tái phát liên tục ngay sau mỗi đợt giảm liều hydrocortisone 1%; cha mẹ lo lắng nguy cơ teo da và giãn mạch quanh mắt nếu dùng steroid kéo dài. Lựa chọn thuốc bôi bước 2 và duy trì nào hợp lý nhất?",
+   "o": [
+    "Dùng corticosteroid hoạt lực trung bình hàng ngày kéo dài trên vùng mặt",
+    "Phối hợp corticosteroid với clioquinol bôi liên tục để giảm tái phát",
+    "Tránh hoàn toàn TCI ở trẻ 8 tuổi do tăng nguy cơ u lympho sau 10 năm",
+    "Chuyển sang tacrolimus 0,03% hoặc pimecrolimus 1%, duy trì 2 lần/tuần"
+   ],
+   "a": 3,
+   "e": "Các thuốc ức chế calcineurin bôi tại chỗ (tacrolimus 0,03% cho trẻ 2–15 tuổi hoặc pimecrolimus 1%) không gây teo da hay giãn mạch, rất phù hợp cho vùng mặt và có thể dùng duy trì 2 lần mỗi tuần trên vùng da đã lành để giảm tái phát.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Các thuốc ức chế calcineurin bôi tại chỗ (TCI) không gây ra các tác dụng phụ trên da như teo da, rạn da, giãn mạch và bầm máu vốn có thể thấy khi sử dụng corticosteroid kéo dài hoặc không phù hợp... Thuốc mỡ tacrolimus được cấp phép sử dụng cho bệnh nhân từ 16 tuổi trở lên ở nồng độ 0,1% và cho trẻ em từ 2 đến 15 tuổi ở nồng độ 0,03%... Kem pimecrolimus 1% có thể được xem xét sử dụng trong viêm da vùng mặt kháng corticosteroid ở trẻ em từ 2 đến 16 tuổi... TCI cũng đã được sử dụng để duy trì kiểm soát bằng cách bôi hai lần mỗi tuần"
+  },
+  {
+   "q": "Nam 32 tuổi bị chàm thể tạng nặng kháng trị được chỉ định khởi trị azathioprine đường uống. Cần thực hiện xét nghiệm nào trước khi bắt đầu và duy trì chế độ theo dõi ra sao?",
+   "o": [
+    "Đo hoạt tính TPMT trước trị liệu và xét nghiệm máu mỗi 3 tháng",
+    "Chỉ đo TPMT một lần vì TPMT bình thường loại trừ hết hạ bạch cầu",
+    "Xét nghiệm công thức máu, chức năng gan mỗi 12 tháng nếu TPMT bình thường",
+    "Đo TPMT trước trị liệu và phối hợp allopurinol để giảm liều dùng"
+   ],
+   "a": 0,
+   "e": "Bắt buộc đo hoạt tính enzyme TPMT trong hồng cầu trước khi dùng azathioprine để chỉnh liều (hoặc tránh dùng nếu thiếu hụt), nhưng vì TPMT chỉ giải thích 65% trường hợp giảm bạch cầu trung tính nên vẫn phải theo dõi công thức máu, urê/điện giải và chức năng gan mỗi 3 tháng.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "TPMT trước khi khởi đầu điều trị; tổng phân tích tế bào máu ngoại vi (FBC), urê & điện giải (U&Es), LFT mỗi 3 tháng"
+  },
+  {
+   "q": "Nữ 28 tuổi bị chàm thể tạng nặng đang điều trị dupilumab (kháng IL-4Rα); sau 6 tuần xuất hiện đỏ mắt, châm chích, chảy nước mắt và khô mắt hai bên. Cơ chế và hướng xử trí phù hợp nhất đối với biến cố này là gì?",
+   "o": [
+    "Viêm kết mạc dị ứng qua IgE điển hình; ngừng dupilumab vĩnh viễn ngay",
+    "Tăng tiết mucin quá mức từ tế bào đài; tránh dùng nước mắt nhân tạo",
+    "Giảm tế bào đài gây thiếu mucin; dùng nước mắt nhân tạo, khám mắt sớm",
+    "Nhiễm herpes giác mạc; tự nhỏ steroid mạnh kéo dài không cần khám mắt"
+   ],
+   "a": 2,
+   "e": "Bệnh lý bề mặt nhãn cầu do dupilumab (~25–26% trong thực tế) liên quan đến sự suy giảm tế bào đài biểu mô kết mạc gây thiếu mucin và kém ổn định màng phim nước mắt; dự phòng/xử trí bằng nước mắt nhân tạo hyaluronate, ketotifen hoặc thuốc nhỏ steroid phối hợp chuyên khoa mắt.",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "Kiểm tra mô bệnh học đã cho thấy các đặc điểm riêng biệt so với viêm kết mạc dị ứng với sự giảm các tế bào đài trong biểu mô, điều này có thể giải thích cho tình trạng thiếu hụt mucin và tính kém ổn định của màng phim nước mắt... Điều trị dự phòng trước bằng nước mắt nhân tạo chứa hyaluronate, thuốc nhỏ kháng histamine/ketotifen bôi tại chỗ và can thiệp sớm bằng thuốc nhỏ/mỡ steroid tại chỗ (phối hợp với các bác sĩ nhãn khoa)"
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c041_11",
+   "img": "c041_11",
+   "kind": "lamsang",
+   "q": "Hình ảnh trẻ em châu Phi có lichen hoá rõ rệt ở khớp gối trong khi hố khoeo không bị ảnh hưởng minh hoạ đặc điểm lâm sàng nào của chàm thể tạng theo chủng tộc?",
+   "o": [
+    "Thương tổn chỉ gặp ở nếp gấp và không xuất hiện ở mặt duỗi",
+    "Phân bố ở mặt duỗi phổ biến hơn ở bệnh nhân da đen và châu Á",
+    "Chàm thể tạng ở bệnh nhân da màu hiếm khi gây lichen hoá rõ rệt",
+    "Hố khoeo không tổn thương chứng tỏ đây là bệnh vảy nến thể mảng"
+   ],
+   "a": 1,
+   "e": "Dù tổn thương vùng nếp gấp vẫn thường gặp, sự phân bố ở mặt duỗi (như vùng khớp gối) phổ biến hơn ở bệnh nhân da đen và châu Á.",
+   "cap": "Hình 41.11: Hiện tượng lichen hoá rõ rệt ở khớp gối ở một trẻ em châu Phi. Hố khoeo không bị ảnh hưởng.",
+   "ev": "Sự phân bố ở mặt duỗi phổ biến hơn ở các bệnh nhân da đen và châu Á (Hình 41.11 và 41.12), nhưng các nhóm bệnh nhân này cũng thường xuyên có tổn thương ở nếp gấp."
+  },
+  {
+   "id": "c041_16",
+   "img": "c041_16",
+   "kind": "lamsang",
+   "q": "Dấu hiệu ‘cổ bẩn’ thể tạng quan sát thấy ở hai bên cổ của bệnh nhân chàm thể tạng lâu năm phản ánh bản chất lâm sàng nào sau đây?",
+   "o": [
+    "Tăng sắc tố dạng mạng lưới đặc trưng của chàm thể tạng mạn tính",
+    "Lắng đọng vảy sừng bẩn do bệnh nhân kiêng tắm nước hoàn toàn",
+    "Bội nhiễm nấm Malassezia tạo mảng tăng sắc tố không liên quan chàm",
+    "Teo da thứ phát không hồi phục do dùng corticosteroid bôi kéo dài"
+   ],
+   "a": 0,
+   "e": "‘Cổ bẩn thể tạng’ là biểu hiện tăng sắc tố dạng mạng lưới nổi bật ở hai bên cổ trên bệnh nhân mắc chàm thể tạng lâu năm.",
+   "cap": "Hình 41.16: ‘Cổ bẩn’ thể tạng; tăng sắc tố dạng mạng lưới trên cổ của một bệnh nhân mắc chàm thể tạng lâu năm.",
+   "ev": "Hai bên cổ có thể biểu hiện tình trạng tăng sắc tố dạng mạng lưới nổi bật, đôi khi được gọi là ‘cổ bẩn thể tạng’ (Hình 41.16)."
+  },
+  {
+   "id": "c041_19",
+   "img": "c041_19",
+   "kind": "lamsang",
+   "q": "Khi khám thấy viêm da quanh hốc mắt kèm nếp gấp Dennie–Morgan dưới mí mắt dưới như trong hình, nhận định nào đúng về giá trị chẩn đoán của nếp gấp này?",
+   "o": [
+    "Dấu hiệu đặc hiệu tuyệt đối giúp chẩn đoán xác định chàm thể tạng",
+    "Bằng chứng chắc chắn cho thấy bệnh nhân đã có đục thủy tinh thể",
+    "Biến đổi không đặc hiệu, cũng hay gặp ở trẻ da đen không thể tạng",
+    "Chỉ xuất hiện ở người lớn sau nhiều năm điều trị bằng dupilumab"
+   ],
+   "a": 2,
+   "e": "Nếp gấp Dennie–Morgan là nếp gấp da dưới mí mắt dưới hay gặp trong viêm da quanh hốc mắt nhưng không đặc hiệu cho chàm thể tạng và thường thấy ở trẻ em da đen không có cơ địa thể tạng.",
+   "cap": "Hình 41.19: Viêm da quanh hốc mắt kèm nếp gấp Dennie–Morgan.",
+   "ev": "Nếp gấp Dennie–Morgan (Hình 41.19) thường xuất hiện dưới dạng một nếp gấp da dưới mí mắt dưới. Tuy nhiên, sự biến đổi này không đặc hiệu cho bệnh chàm, và thường được nhìn thấy ở những trẻ em da đen không có cơ địa thể tạng."
+  },
+  {
+   "id": "c041_21",
+   "img": "c041_21",
+   "kind": "lamsang",
+   "q": "Trẻ bị viêm môi và viêm da quanh miệng do thói quen liếm môi kèm chốc hoá nhẹ và tăng sắc tố như trong hình. Lựa chọn thuốc bôi corticosteroid và cảnh giác lâm sàng nào phù hợp nhất?",
+   "o": [
+    "Bôi corticosteroid hoạt lực mạnh kéo dài để kiểm soát nhanh tái phát",
+    "Bôi kem kháng nấm nhóm azole đơn thuần vì đây là viêm khóe miệng do Candida",
+    "Chỉ định ngay kháng sinh uống phổ rộng kéo dài dù chốc hoá chỉ nhẹ",
+    "Bôi đều mỡ hydrocortisone 1%, tránh steroid mạnh gây viêm da quanh miệng"
+   ],
+   "a": 3,
+   "e": "Viêm môi do liếm môi đáp ứng tốt nhất với việc bôi đều đặn thuốc mỡ hydrocortisone 1%; cần tránh bôi corticosteroid hoạt lực mạnh vì dễ chuyển thành viêm da quanh miệng thực sự.",
+   "cap": "Hình 41.21: (a) Viêm môi do liếm môi. (b) Viêm da do liếm môi kèm chốc hoá nhẹ. (c) Viêm da do liếm môi kèm tăng sắc tố.",
+   "ev": "Nó dễ dàng chuyển thành viêm da quanh miệng thực sự do việc bôi các corticosteroid hoạt lực mạnh. Việc bôi đều đặn thuốc mỡ hydrocortisone 1% thường mang lại hiệu quả cao nhất."
+  },
+  {
+   "id": "c041_03",
+   "img": "c041_03",
+   "kind": "sodo",
+   "q": "Theo sơ đồ sinh lý bệnh của chàm thể tạng, cơ chế nào kết nối trực tiếp hàng rào thượng bì khiếm khuyết với đáp ứng miễn dịch và triệu chứng ngứa?",
+   "o": [
+    "Kháng thể IgE trực tiếp phá hủy filaggrin làm khởi phát bệnh nguyên phát",
+    "Hàng rào khiếm khuyết thúc đẩy TSLP, hoạt hóa tế bào đuôi gai và lệch Th2/Th22",
+    "Tế bào mast tăng tiết histamin là nguyên nhân duy nhất gây lichen hóa và ngứa",
+    "Vi khuẩn hội sinh ngăn chặn hoàn toàn quá trình trình diện kháng nguyên tại hạch"
+   ],
+   "a": 1,
+   "e": "Trên nền hàng rào thượng bì khiếm khuyết (giảm filaggrin, tăng xâm nhập dị nguyên/vi sinh vật), tế bào sừng giải phóng TSLP hoạt hóa tế bào đuôi gai di chuyển đến hạch bạch huyết, dẫn đến trình diện kháng nguyên bị biến đổi thiên lệch Th2/Th22 và giải phóng IL-31 gây ngứa.",
+   "cap": "Hình 41.3: Sinh lý bệnh của chàm thể tạng (AE). LN, hạch bạch huyết; TSLP, thymic stromal lymphopoietin.",
+   "ev": "Hàng rào khiếm khuyết do di truyền... PAR2, TSLP, Tryptase, ILC2; Tế bào đuôi gai (Dendritic cell)... di chuyển đến LN... Trình diện kháng nguyên bị biến đổi dẫn đến các đáp ứng thiên lệch Th2/Th22... IL-31... NGỨA (ITCH)"
+  }
+ ]
+}

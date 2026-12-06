@@ -1,0 +1,400 @@
+{
+ "ch": 34,
+ "section": 3,
+ "title_vi": "Động vật chân khớp",
+ "title_en": "Arthropods",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-28",
+ "objectives": [
+  "Giải thích cơ chế bệnh sinh và diễn tiến miễn dịch của phản ứng da với vết cắn/đốt động vật chân khớp (mày đay dạng sẩn, quá mẫn bất thường ở CLL/HIV).",
+  "Nhận biết đặc điểm lâm sàng và chẩn đoán các vết cắn thường gặp: rệp giường, bọ chét, chấy/rận, mạt, ve, bệnh dòi, tungiasis.",
+  "Xử trí phản ứng phản vệ và phản ứng tại chỗ do Hymenoptera, kể cả chỉ định liệu pháp miễn dịch nọc độc.",
+  "Phân biệt loxoscelism, latrodectism, nhiễm nọc bọ cạp, ve và các tổn thương do bọ cánh cứng, sâu bướm.",
+  "Chẩn đoán và điều trị ghẻ kinh điển và ghẻ vảy, kể cả các tình huống đặc biệt (trẻ em, thai kỳ, bội nhiễm, bùng phát)."
+ ],
+ "read": [
+  {
+   "t": "Sinh lý bệnh, giải phẫu bệnh và đặc điểm lâm sàng chung của vết cắn (Pathophysiology, Pathology, Clinical features)"
+  },
+  {
+   "t": "Bộ Hai cánh: muỗi, ruồi cát, ruồi đen và bệnh dòi (Diptera, Myiasis)"
+  },
+  {
+   "t": "Bọ chét và bệnh do bọ chét cát Tunga (Siphonaptera, Tungiasis)"
+  },
+  {
+   "t": "Hymenoptera: ong, ong bắp cày, kiến (Hymenoptera)"
+  },
+  {
+   "t": "Rận: chấy, rận thân, rận mu (Phthiraptera)"
+  },
+  {
+   "t": "Rệp giường, bọ xít hút máu, bọ cánh cứng, sâu bướm (Cimicidae, Reduviidae, Coleoptera, Lepidoptera)"
+  },
+  {
+   "t": "Nhện, bọ cạp, ve (Araneae, Scorpiones, Ticks)"
+  },
+  {
+   "t": "Ghẻ kinh điển và ghẻ vảy (Sarcoptes scabiei, crusted scabies)"
+  },
+  {
+   "t": "Các loại mạt khác: Cheyletiella, mạt mò, mạt chim, Demodex (Mites)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phản ứng da với vết cắn động vật chân khớp diễn tiến thế nào theo mức độ phơi nhiễm lặp lại, và biểu hiện thường gặp nhất là gì?",
+   "a": "Phụ thuộc kháng thể đặc hiệu với kháng nguyên nước bọt/nọc. Lần đầu: không phản ứng; sau đó sẩn ngứa muộn (~24 h) rồi thêm sẩn phù tức thì; cuối cùng chỉ còn phản ứng tức thì rồi dung nạp (không phản ứng). Biểu hiện thường gặp nhất: mày đay dạng sẩn (papular urticaria)."
+  },
+  {
+   "q": "Phản ứng quá mức với côn trùng đốt ở bệnh nhân CLL/HIV và 'quá mẫn với muỗi đốt' kiểu Nhật cần lưu ý gì?",
+   "a": "CLL: 'insect-bite-like reaction', sinh thiết viêm da giàu bạch cầu ái toan, có thể báo trước bệnh bạch cầu/u lympho, bệnh nhân thường không nhớ bị cắn. HIV: ban sẩn ngứa. Quá mẫn muỗi đốt Nhật: tam chứng quá mẫn muỗi + nhiễm EBV mạn + bệnh bạch cầu/u lympho tế bào NK; bọng nước hoại tử, sẹo, sốt cao, có thể tử vong do hội chứng thực bào máu -> cần sàng lọc ác tính huyết học, EBV, tăng tế bào NK."
+  },
+  {
+   "q": "Rệp giường (Cimex lectularius): đặc điểm vết cắn, chẩn đoán và xử trí?",
+   "a": "Hút máu đêm (~1 giờ trước sáng), nước bọt có chất gây tê/chống đông nên cắn không đau; phản ứng có thể muộn tới 10 ngày. Sẩn ngứa trung tâm điểm xuất huyết, 3-4 tổn thương thẳng/cong ('bữa sáng-trưa-tối'), vùng da hở, hết khi đổi chỗ ngủ. Chẩn đoán nhờ nhận diện côn trùng/vết phân. DDx: ghẻ (vùng che phủ), bọ chét. Xử trí: TCS +/- kháng histamine; diệt rệp cơ học (giặt 60 C, hơi nước), pyrethroid, cần đợt 2; sống nhịn đói ~70 ngày nên bỏ trống nhà không hiệu quả."
+  },
+  {
+   "q": "Bọ chét mèo/chó: vị trí tổn thương, cách xác nhận nguồn và vai trò vector?",
+   "a": "Sẩn mày đay dạng đường/cụm ở cẳng chân, quanh mắt cá (ban ngày); bọ chét chim lan rộng hơn. Xác nhận: kiểm tra mảnh vụn ổ nằm thú cưng (trứng, phân 'hạt tiêu và muối'), phân bọ chét khô trên lông thú. Bùng phát khi dọn vào nhà bỏ trống vì rung động bước chân kích thích bọ chét ra khỏi kén. Vector: Xenopsylla cheopis (dịch hạch), bọ chét mèo (Bartonella henselae), Rickettsia typhi/felis."
+  },
+  {
+   "q": "Bệnh do bọ chét cát Tunga (tungiasis): lâm sàng, biến chứng, điều trị?",
+   "a": "Tunga penetrans (bọ chét nhỏ nhất, 1 mm), con cái đào vào bàn chân (kẽ ngón, dưới móng, lòng bàn chân). Chấm đen có quầng đỏ -> sẩn màu xà cừ với điểm sẫm trung tâm. Biến chứng: bội nhiễm, viêm cân mạc hoại tử, uốn ván, biến dạng bàn chân. Điều trị tốt nhất: bóc tách cùn lấy ký sinh trùng còn nguyên vẹn; phòng ngừa bằng giày kín, thuốc xua côn trùng."
+  },
+  {
+   "q": "Bệnh dòi dạng nhọt (furuncular myiasis): phân biệt Dermatobia hominis với Cordylobia anthropophaga và xử trí?",
+   "a": "Tổn thương dạng nhọt có lỗ trung tâm tiết dịch, thấy đuôi/lỗ thở ấu trùng, cử động. Dermatobia (Tân Thế giới nhiệt đới, phoresy qua muỗi): thường đơn độc, vùng hở. Cordylobia (châu Phi cận Sahara, trứng đẻ trên quần áo/đất ẩm): nhiều tổn thương, vùng che phủ. Dermatobia có gai hướng sau nên khó nặn: bịt lỗ thở (vaseline/mỡ), rạch chữ thập hoặc tiêm lidocaine; KHÔNG dùng ivermectin cho thể nhọt vì ấu trùng chết gây viêm."
+  },
+  {
+   "q": "Xử trí phản ứng phản vệ do vết chích Hymenoptera và vai trò liệu pháp miễn dịch nọc độc?",
+   "a": "Adrenaline tiêm bắp mặt trước ngoài đùi (1 mg/mL, 0,01 mL/kg, tối đa 0,5 mL, lặp lại sau >=5 phút), oxy, truyền dịch, nằm ngửa kê chân; kháng histamine chỉ giảm triệu chứng da, corticoid khởi phát chậm. Cho bộ tự tiêm adrenaline. Liệu pháp miễn dịch nọc độc (cơ chế IgG ngăn chặn) chỉ định khi có phản ứng đe dọa tính mạng + test lẩy da/IgE đặc hiệu dương; phản ứng nhẹ chỉ ở da không bắt buộc. Nguy cơ nặng: vespid, lớn tuổi, tryptase cao, nam, ACEI, mastocytosis."
+  },
+  {
+   "q": "Chấy (Pediculus capitis): chẩn đoán xâm nhiễm đang hoạt động và nguyên tắc điều trị?",
+   "a": "Ngứa da đầu; trứng/vỏ trứng đơn thuần chỉ cho thấy đã từng nhiễm, thấy chấy sống/ấu trùng mới là đang hoạt động; chải phát hiện (wet combing) là phương pháp đáng tin cậy nhất. Chỉ điều trị khi có chấy sống (kể cả người nhà). Bước 1: permethrin 1%/pyrethrin, lặp lại sau 7-10 ngày (hoạt tính diệt trứng kém); lotion tốt hơn dầu gội. Thất bại: tái nhiễm, không tuân thủ, kháng pyrethroid (kdr). Ivermectin là lựa chọn cuối."
+  },
+  {
+   "q": "Rận thân (Pediculus corporis): môi trường sống, bệnh do rận truyền và xử trí?",
+   "a": "Sống trong quần áo (đường may), chỉ lên da để ăn; gặp ở người vô gia cư/trại tị nạn; ngứa do mẫn cảm nước bọt, tăng sắc tố mạn ('bệnh người lang thang'). Truyền: sốt phát ban dịch tễ (Rickettsia prowazekii), sốt hồi quy (Borrelia recurrentis), sốt chiến hào (Bartonella quintana, có thể viêm nội tâm mạc). Xử trí: khử nhiễm/giặt nóng quần áo, thuốc diệt rận, ivermectin 3 liều cách 7 ngày; cân nhắc kháng sinh nếu có bệnh do rận."
+  },
+  {
+   "q": "Rận mu (Pthirus pubis): lâm sàng và nguyên tắc xử trí?",
+   "a": "Lây qua tiếp xúc gần, thường tình dục; ngứa chủ yếu về đêm, rận bám lông sát da, đốm rỉ sắt (phân), dát xanh xám (maculae caeruleae); có thể ở mi mắt/nách/râu. Cần sàng lọc STI phối hợp, khám/điều trị bạn tình. Điều trị: kem/lotion diệt côn trùng, lặp lại sau 7-10 ngày, điều trị mọi vùng có lông cùng lúc; mi mắt: permethrin 5% (rửa sau 10 phút) hoặc petrolatum. Trẻ trước dậy thì: đánh giá khả năng lạm dụng."
+  },
+  {
+   "q": "Viêm da do bọ cánh cứng gây phồng rộp (Paederus, cantharidin): đặc điểm và xử trí?",
+   "a": "Tổn thương chỉ khi bọ bị nghiền trên da: sẩn phù rồi bọng nước sau 12-24 h, dạng đường ('vệt roi'), tổn thương áp mặt (kissing). Paederus: chất pederin; mụn nước thường hóa mụn mủ; cantharidin (Meloidae, Lytta): mụn nước/bọng nước không viêm. DDx: phytophotodermatitis, herpes zoster, bỏng. Xử trí như viêm da tiếp xúc kích ứng: rửa ngay bằng xà phòng và nước."
+  },
+  {
+   "q": "Hội chứng nhiễm nọc nhện: phân biệt loxoscelism và latrodectism?",
+   "a": "Loxosceles (nhện ẩn dật nâu/lưng vĩ cầm): cắn ít đau lúc đầu, vài giờ sau đau dữ dội, bọng nước, hình bia bắn đỏ-trắng-xanh, hoại tử/vảy mục sau 3-4 ngày; thể nội tạng-da (trẻ em): tan máu nội mạch, suy thận. Latrodectus (góa phụ): cắn ít đau rồi đau tăng dần, chuột rút bụng, vã mồ hôi, dị cảm/liệt; điều trị giảm đau, benzodiazepin, kháng nọc. Nhện lưới phễu Sydney: nguy hiểm nhất, băng ép + nẹp, kháng nọc."
+  },
+  {
+   "q": "Ve cứng (Ixodidae): cách gắp, biến chứng da/thần kinh và điều trị bệnh do ve truyền?",
+   "a": "Ixodidae có scutum, đầu giả thấy từ trên; Argasidae không scutum. Gắp: kẹp sát da, kéo nhẹ, không giật (sót phần miệng -> u hạt do ve cắn); nguy cơ truyền bệnh nhỏ nếu gắp trong 24 h. Mảng đỏ không lành trung tâm khác hồng ban di chuyển. Liệt do ve: liệt mềm tăng dần (độc tố thần kinh), hồi phục khi gắp ve. Tetracycline là thuốc chọn, bắt đầu sớm (RMSF) không chờ xét nghiệm."
+  },
+  {
+   "q": "Ghẻ kinh điển: lâm sàng, chẩn đoán xác định và điều trị?",
+   "a": "S. scabiei var. hominis; lây da kề da. Ngứa nặng về đêm (chừa mặt), khởi phát 3-4 tuần sau nhiễm (tái nhiễm: ngay); kẽ ngón, cổ tay, nách, sinh dục (sẩn/nốt ngứa ở dương vật), vú. Luống ghẻ. Xác nhận: cạo da soi kính hiển vi, dermoscopy (dấu hiệu máy bay phản lực cánh tam giác). Điều trị: permethrin 5% hai lần cách 1 tuần hoặc ivermectin 200 microgam/kg 2 liều; điều trị đồng thời mọi người tiếp xúc gần; bôi từ đầu đến chân; giặt đồ >60 C; ngứa có thể kéo dài vài tuần."
+  },
+  {
+   "q": "Ghẻ vảy (crusted scabies): yếu tố nguy cơ, lâm sàng và điều trị?",
+   "a": "Hàng triệu ghẻ do đáp ứng miễn dịch kém: hội chứng Down, suy giảm miễn dịch (HIV, HTLV-1, ghép tạng, TCS/ức chế miễn dịch). Mảng vảy dày dạng mụn cóc ở bàn tay/chân, móng dày vụn sừng, đỏ da bong vảy; ngứa nhẹ hoặc không; hạch to, tăng bạch cầu ái toan, IgE cao; hay chẩn đoán nhầm (vảy nến, chàm, Darier). Xác nhận bằng cạo da. Điều trị: nhập viện cách ly, tiêu sừng (acid salicylic), cắt/chải móng, kết hợp bôi + uống ivermectin nhiều liều, điều trị người tiếp xúc."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một người chưa từng tiếp xúc với muỗi Aedes trong vùng nay bị đốt lần đầu tiên. Theo chuỗi diễn tiến của Mellanby, phản ứng nào được dự đoán?",
+   "o": [
+    "Sẩn ngứa muộn xuất hiện sau khoảng 24 giờ",
+    "Sẩn phù tức thì thoái lui sau khoảng 2 giờ",
+    "Không có đáp ứng nào tại vị trí vết đốt",
+    "Bọng nước dạng nhiều ngăn ở cẳng chân"
+   ],
+   "a": 2,
+   "e": "Ở người chưa phơi nhiễm, vết cắn không tạo đáp ứng. Sẩn ngứa muộn (24 h) chỉ xuất hiện sau các lần cắn tiếp theo; sẩn phù tức thì xuất hiện sau nhiều tuần phơi nhiễm; bọng nước là phản ứng nặng ở người nhạy cảm cao.",
+   "kp": 0,
+   "lvl": "hieu",
+   "ev": "Ở một cá thể chưa từng phơi nhiễm trước đó, các vết cắn không tạo ra đáp ứng nào."
+  },
+  {
+   "q": "Bệnh nhân nam 62 tuổi bị bệnh bạch cầu lympho mạn từ 2 năm, xuất hiện nhiều sẩn và cục ngứa dai dẳng trên các chi, bệnh nhân không nhớ bị côn trùng cắn. Sinh thiết cho thấy viêm da với thâm nhiễm giàu bạch cầu ái toan. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Ghẻ vảy ở người suy giảm miễn dịch",
+    "Phản ứng quá mức với côn trùng đốt trong CLL",
+    "Hội chứng Sweet dạng bạch cầu đa nhân",
+    "Bệnh sẩn dạng u lympho típ A"
+   ],
+   "a": 1,
+   "e": "Phản ứng giống côn trùng đốt ở CLL chẩn đoán bằng lâm sàng và sinh thiết giàu bạch cầu ái toan, bệnh nhân thường không nhớ bị cắn. Ghẻ vảy cần tìm ghẻ trên bệnh phẩm cạo; Sweet có thâm nhiễm bạch cầu đa nhân trung tính; LyP không giàu bạch cầu ái toan đặc hiệu như vậy.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Chẩn đoán dựa trên các đặc điểm lâm sàng và phát hiện viêm da với thâm nhiễm giàu bạch cầu ái toan trên sinh thiết"
+  },
+  {
+   "q": "Một du khách trở về sau chuyến đi, ngứa vào buổi sáng, có 3-4 sẩn xuất huyết điểm ở trung tâm xếp thành hàng thẳng trên cẳng tay và vai (vùng da hở). Vợ đi cùng cũng có triệu chứng tương tự, các tổn thương mới ngừng xuất hiện sau khi họ đổi phòng. Chẩn đoán nhiều khả năng nhất?",
+   "o": [
+    "Nhiễm rệp giường (Cimex)",
+    "Ghẻ người (Sarcoptes)",
+    "Nhiễm bọ chét mèo",
+    "Nhiễm mạt mò (Trombiculidae)"
+   ],
+   "a": 0,
+   "e": "Ngứa buổi sáng, vùng hở, tổn thương xếp đường và biến mất khi đổi chỗ ngủ là điển hình rệp giường. Ghẻ ngứa đêm và ở vùng che phủ/kẽ ngón; bọ chét thường ở chi dưới ban ngày; mạt mò ở vùng bó chặt quần áo, hoạt động ngoài trời.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Hơn nữa, các tổn thương điển hình sẽ biến mất khi thay đổi chỗ ngủ."
+  },
+  {
+   "q": "Một gia đình mới chuyển vào căn nhà đã bỏ trống nhiều tháng (chủ cũ nuôi mèo). Ngay sau vài ngày, nhiều sẩn ngứa xuất hiện quanh mắt cá chân cả hai chân. Cơ chế nào giải thích tốt nhất đợt tấn công bùng phát này?",
+   "o": [
+    "Bọ chét trưởng thành sống không cần vật chủ nhiều năm",
+    "Trứng bọ chét nở khi tiếp xúc với ánh sáng ban ngày",
+    "Muỗi mang bọ chét từ thú cưng cũ vào nhà",
+    "Rung động từ bước chân kích thích bọ chét ra khỏi kén"
+   ],
+   "a": 3,
+   "e": "Giai đoạn kén có thể kéo dài tới một năm và bọ chét chui ra khi có rung động do vật chủ tiềm năng. Bọ chét trưởng thành chỉ sống sót vài tháng khi không có vật chủ; ánh sáng và muỗi không phải cơ chế được mô tả.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Rung động do tiếng bước chân kích thích bọ chét chui ra khỏi kén."
+  },
+  {
+   "q": "Du khách nam trở về từ vùng bờ biển nhiệt đới sau thời gian đi chân trần. Có sẩn màu xà cừ với một điểm sẫm ở trung tâm, đau và ngứa, nằm ở kẽ ngón chân. Biện pháp xử trí tốt nhất?",
+   "o": [
+    "Lotion thiabendazole 5% bôi tại chỗ",
+    "Bóc tách cùn lấy ký sinh trùng còn nguyên vẹn",
+    "Kháng sinh uống kéo dài đơn độc",
+    "Bịt tổn thương bằng mỡ lợn nhiều ngày"
+   ],
+   "a": 1,
+   "e": "Tungiasis: biện pháp tốt nhất là bóc tách cùn lấy bọ chét nguyên vẹn. Các thuốc bôi (thiabendazole, ivermectin lotion, metrifonate) có hoạt tính nhưng không đủ hiệu quả; kháng sinh chỉ cho bội nhiễm; bịt mỡ lợn là cách làm cho ấu trùng Dermatobia.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Biện pháp tốt nhất để xử trí bệnh do bọ chét cát Tunga là bóc tách cùn để lấy ký sinh trùng còn nguyên vẹn ra ngoài."
+  },
+  {
+   "q": "Một khách du lịch trở về từ rừng Amazon có một tổn thương dạng nhọt đơn độc ở cẳng tay (vùng không che phủ), có lỗ ở trung tâm tiết dịch thanh dịch - máu và bệnh nhân cảm thấy có vật cử động bên trong. Tác nhân nhiều khả năng nhất?",
+   "o": [
+    "Dermatobia hominis",
+    "Cordylobia anthropophaga",
+    "Tunga penetrans",
+    "Auchmeromyia senegalensis"
+   ],
+   "a": 0,
+   "e": "Dermatobia (Tân Thế giới, phoresy qua muỗi) thường tổn thương đơn độc ở vùng hở. Cordylobia ở châu Phi, nhiều tổn thương vùng che phủ; Tunga ở bàn chân; ấu trùng Auchmeromyia hút máu ban đêm chứ không gây tổn thương nhọt.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Các tổn thương do Dermatobia hominis thường gặp nhất là đơn độc trên các vị trí cơ thể hở, trong khi các tổn thương do Cordylobia anthropophaga có thể là nhiều tổn thương, trên các vùng cơ thể được che phủ"
+  },
+  {
+   "q": "Một người đàn ông 45 tuổi bị ong vò vẽ chích, vài phút sau khó thở, mày đay toàn thân và tụt huyết áp. Điều trị đầu tiên quan trọng nhất?",
+   "o": [
+    "Kháng histamine H1 đường uống",
+    "Methylprednisolone tiêm tĩnh mạch",
+    "Adrenaline tiêm bắp mặt trước ngoài đùi",
+    "Corticosteroid mạnh bôi tại chỗ chích"
+   ],
+   "a": 2,
+   "e": "Adrenaline tiêm bắp là điều trị được chọn cho phản vệ. Kháng histamine chỉ làm giảm triệu chứng da; corticoid toàn thân khởi phát chậm và chưa chứng minh ngăn được triệu chứng kéo dài; corticoid bôi chỉ dùng cho phản ứng tại chỗ.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Điều trị được lựa chọn đối với sốc phản vệ ở người lớn là tiêm bắp adrenaline vào mặt trước ngoài đùi"
+  },
+  {
+   "q": "Bé gái 7 tuổi ngứa da đầu, khám thấy nhiều vỏ trứng chấy ở vùng chẩm nhưng không tìm thấy chấy sống. Bước phù hợp nhất tiếp theo?",
+   "o": [
+    "Bôi ngay permethrin 1% cho cả gia đình",
+    "Cho uống ivermectin liều đơn",
+    "Cạo trọc đầu để loại bỏ trứng",
+    "Chải phát hiện tìm chấy sống trước khi điều trị"
+   ],
+   "a": 3,
+   "e": "Trứng/vỏ trứng đơn thuần chỉ cho thấy từng bị nhiễm; chỉ điều trị bằng hóa chất khi có chấy sống, và chải phát hiện là phương pháp đáng tin cậy nhất. Thuốc cho cả nhà khi chưa có bằng chứng và ivermectin (lựa chọn cuối) đều không phù hợp; cạo trọc đầu thường không được chấp nhận.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "Những người không có bằng chứng về tình trạng xâm nhiễm đang hoạt động không nên dùng thuốc điều trị bằng hóa chất."
+  },
+  {
+   "q": "Người đàn ông vô gia cư nghiện rượu mạn tính có nhiều vết xước ở lưng, da tăng sắc tố, tìm thấy rận trong đường may quần áo. Gần đây bị sốt, đau cơ, đau đầu, hạch to và siêu âm tim phát hiện viêm nội tâm mạc. Tác nhân nhiều khả năng nhất?",
+   "o": [
+    "Rickettsia typhi",
+    "Bartonella quintana",
+    "Borrelia burgdorferi",
+    "Yersinia pestis"
+   ],
+   "a": 1,
+   "e": "Sốt chiến hào do Bartonella quintana (rận thân) gặp ở người vô gia cư nghiện rượu và có thể gây viêm nội tâm mạc. R. typhi do bọ chét chuột; B. burgdorferi là Lyme do ve Ixodes; Y. pestis do bọ chét chuột.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Sốt chiến hào có liên quan đến Bartonella quintana."
+  },
+  {
+   "q": "Nam thanh niên 24 tuổi ngứa vùng mu, nhất là ban đêm; có các đốm màu rỉ sắt trên da và quần lót, tìm thấy rận bám lông mu. Ngoài điều trị diệt rận, việc nào sau đây là phù hợp nhất?",
+   "o": [
+    "Sàng lọc các bệnh lây truyền qua đường tình dục khác",
+    "Cạo lông toàn thân thay cho thuốc",
+    "Cấy máu tìm Bartonella cho mọi bệnh nhân",
+    "Chỉ cần điều trị vùng mu, không cần điều trị lông nơi khác"
+   ],
+   "a": 0,
+   "e": "Nhiều bệnh nhân rận mu có STI phối hợp nên cần sàng lọc, cùng với khám/điều trị bạn tình và điều trị mọi vùng có lông. Cạo lông chỉ cần khi nhiều trứng; Bartonella không cần cấy thường quy; bỏ sót vùng lông là nguyên nhân thất bại.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Bởi vì nhiều bệnh nhân bị nhiễm rận mu đến khám tại các phòng khám GUM được phát hiện đang mắc các bệnh lây truyền qua đường tình dục khác, việc sàng lọc các bệnh này được chỉ định."
+  },
+  {
+   "q": "Một lính ở vùng nhiệt đới vào cuối mùa mưa, sáng thức dậy có mảng đỏ dạng đường với mụn nước trở thành mụn mủ ở cẳng tay và tổn thương đối xứng áp mặt ở nếp khuỷu, sau khi bật đèn ban đêm. Chất gây bệnh là gì?",
+   "o": [
+    "Cantharidin từ Lytta vesicatoria",
+    "Thaumetopoein từ sâu bướm rước",
+    "Pederin từ bọ Paederus",
+    "Melittin từ nọc ong mật"
+   ],
+   "a": 2,
+   "e": "Paederus giải phóng pederin khi bị nghiền, gây viêm da tiếp xúc kích ứng với mụn nước hóa mụn mủ. Cantharidin gây bọng nước không viêm; thaumetopoein làm khử hạt dưỡng bào của sâu bướm; melittin là thành phần nọc ong mật.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Pederin được giải phóng khi bọ cánh cứng bị nghiền nát, gây ra viêm da tiếp xúc kích ứng cấp tính."
+  },
+  {
+   "q": "Một phụ nữ bị nhện cắn ở đùi, lúc đầu hầu như không đau; sau vài giờ đau dữ dội, đỏ da, phù nề và có bọng nước trung tâm. Sau 3-4 ngày vùng trung tâm hoại tử thành vảy mục. Tác nhân nhiều khả năng nhất?",
+   "o": [
+    "Latrodectus mactans (nhện góa phụ đen)",
+    "Atrax robustus (nhện lưới phễu)",
+    "Lycosa tarantula (nhện sói)",
+    "Loxosceles reclusa (nhện ẩn dật nâu)"
+   ],
+   "a": 3,
+   "e": "Loxoscelism thể da hoại tử: cắn ít đau, sau đó đau dữ dội, bọng nước, hoại tử vảy mục. Latrodectus gây đau lan, chuột rút bụng, vã mồ hôi; nhện lưới phễu gây độc thần kinh toàn thân; Lycosa chỉ đau tại chỗ, không hoại tử.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Sau 3 hoặc 4 ngày, vùng trung tâm trở nên hoại tử và một vảy mục hình thành."
+  },
+  {
+   "q": "Một người đi bộ đường dài phát hiện một con ve cứng bám vào cẳng chân. Cách gỡ đúng nhất?",
+   "o": [
+    "Giật mạnh một động tác dứt khoát",
+    "Kẹp sát da bằng nhíp và kéo nhẹ nhàng",
+    "Xoay tròn mạnh rồi giật ra",
+    "Cắt bỏ rộng tại chỗ bằng dao mổ"
+   ],
+   "a": 1,
+   "e": "Kẹp càng sát da càng tốt và kéo nhẹ nhàng. Giật mạnh hoặc xoay mạnh dễ để sót phần phụ miệng gây u hạt/nhiễm trùng; cắt rộng là không cần thiết. Gắp trong 24 h làm nguy cơ truyền bệnh nhỏ.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Ve phải được kẹp càng sát vào da càng tốt, với lực kéo nhẹ nhàng thường sẽ thành công."
+  },
+  {
+   "q": "Nam 30 tuổi ngứa dữ dội về đêm 3 tuần, có sẩn ngứa ở kẽ ngón tay và dương vật; vợ và con cũng ngứa. Chiến lược điều trị nào đúng?",
+   "o": [
+    "Điều trị bệnh nhân và mọi người tiếp xúc gần cùng lúc",
+    "Chỉ điều trị bệnh nhân và người đang có ngứa",
+    "Chỉ điều trị bệnh nhân, gia đình theo dõi",
+    "Chờ cạo da dương tính ở từng thành viên rồi mới điều trị"
+   ],
+   "a": 0,
+   "e": "Điều trị phải kê cho bệnh nhân và tất cả người tiếp xúc thể chất gần, kể cả khi không có ngứa hoặc tổn thương. Chỉ điều trị người có ngứa hoặc chờ xét nghiệm sẽ để sót nguồn lây và gây tái nhiễm.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Điều trị nên được kê đơn cho bệnh nhân và tất cả các đối tượng tiếp xúc thể chất gần gũi, ngay cả khi không có ngứa hoặc tổn thương da."
+  },
+  {
+   "q": "Bệnh nhân hội chứng Down 40 tuổi sống ở cơ sở chăm sóc, có mảng vảy dày dạng mụn cóc ở bàn tay, bàn chân, móng dày vụn sừng, ngứa ít, hạch to và tăng bạch cầu ái toan. Cách xác nhận chẩn đoán?",
+   "o": [
+    "Test lẩy da với chiết xuất ghẻ",
+    "PCR DNA cái ghẻ làm xét nghiệm duy nhất",
+    "Sinh thiết, tìm thâm nhiễm bạch cầu ái toan",
+    "Soi bệnh phẩm cạo da thấy cái ghẻ và trứng"
+   ],
+   "a": 3,
+   "e": "Ghẻ vảy cần xác nhận bằng soi bệnh phẩm cạo da, nơi lúc nhúc cái ghẻ và trứng. Sinh thiết thường chỉ cho đặc điểm không đặc hiệu; PCR độ nhạy thấp 30-60%; test lẩy da cho kết quả không rõ ràng.",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "chẩn đoán phải được xác nhận bằng việc soi bệnh phẩm cạo da, nơi sẽ lúc nhúc cái ghẻ và trứng."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c034_21",
+   "img": "c034_21",
+   "kind": "lamsang",
+   "q": "Kiểu phân bố 3-4 tổn thương theo thứ tự 'bữa sáng, bữa trưa, bữa tối' hoặc kiểu 'bánh xe' (xem chú thích) là biểu hiện lâm sàng của vết cắn của động vật chân khớp nào?",
+   "o": [
+    "Ve cứng Ixodes",
+    "Mạt mò Trombiculidae",
+    "Rệp giường",
+    "Rận mu"
+   ],
+   "a": 2,
+   "e": "Chú thích mô tả các biểu hiện lâm sàng của vết cắn do rệp giường. Ve gây hồng ban di chuyển/loét; mạt mò ở vùng bó chặt quần áo; rận mu gây ngứa vùng lông mu.",
+   "cap": "Hình 34.21: Các biểu hiện lâm sàng của vết cắn do rệp giường: (a) ba hoặc bốn tổn thương da thường được thấy theo kiểu phân bố \"bữa sáng (1), bữa trưa (2), bữa tối (3)\" hoặc (b) phân bố kiểu \"bánh xe\". (c) Các tổn thương bọng nước không điển hình và (d) dạng mày đay. Bernardeschi và cộng sự, BMJ Publishing Group Ltd.",
+   "ev": "Các biểu hiện lâm sàng của vết cắn do rệp giường"
+  },
+  {
+   "id": "c034_09",
+   "img": "c034_09",
+   "kind": "lamsang",
+   "q": "Hình cho thấy nhiễm mức độ trung bình đến nặng ở bàn chân với nhiều tổn thương. Biến chứng bội nhiễm đe dọa tính mạng nào sách nhấn mạnh ở loại tổn thương này?",
+   "o": [
+    "Viêm màng não do liên cầu",
+    "Viêm cân mạc hoại tử",
+    "Tan máu nội mạch ồ ạt",
+    "Liệt mềm tăng dần"
+   ],
+   "a": 1,
+   "e": "Các tổn thương do bọ chét cát là cửa ngõ bội nhiễm, như viêm cân mạc hoại tử, và uốn ván. Tan máu nội mạch là của loxoscelism nội tạng; liệt mềm tăng dần là liệt do ve.",
+   "cap": "Hình 34.9: Bệnh do bọ chét cát Tunga (Tungiasis), cho thấy tình trạng nhiễm mức độ từ trung bình đến nặng ở bàn chân. Nhờ sự cho phép của TS. C. Fuller, Quỹ Da liễu Quốc tế.",
+   "ev": "viêm cân mạc hoại tử, và bệnh uốn ván"
+  },
+  {
+   "id": "c034_04",
+   "img": "c034_04",
+   "kind": "lamsang",
+   "q": "Hình cho thấy ấu trùng tuổi 3 của một loài ruồi gây bệnh dòi dạng nhọt, với các hàng gai hướng về phía sau. Đặc điểm này có hệ quả gì trong xử trí?",
+   "o": [
+    "Khó nặn ra bằng lực ép thủ công do gai neo giữ trong da",
+    "Ấu trùng tự rơi ra sau khi bôi corticosteroid",
+    "Ấu trùng chết nhanh với ivermectin uống mà không gây viêm",
+    "Phải loại bỏ bằng nạo và đốt điện như tungiasis"
+   ],
+   "a": 0,
+   "e": "Phần đầu hình củ có các hàng gai neo giữ ấu trùng trong da nên loại bỏ bằng ép thủ công khó; thường rạch chữ thập hoặc làm tắc lỗ thở. Ivermectin không khuyến cáo cho thể nhọt vì gây viêm khi ấu trùng chết.",
+   "cap": "Hình 34.4: Ấu trùng tuổi 3 của Dermatobia hominis (ruồi trâu người). Chú ý các hàng gai hướng về phía sau.",
+   "ev": "Ấu trùng của Dermatobia hominis có phần đầu hình củ được trang bị các hàng gai (Hình 34.4) giúp neo giữ nó trong da và làm cho việc loại bỏ nó bằng lực ép thủ công trở nên khó khăn"
+  },
+  {
+   "id": "c034_37",
+   "img": "c034_37",
+   "kind": "dermoscopy",
+   "q": "Trên dermoscopy 10x của luống ghẻ, dấu hiệu 'máy bay phản lực cánh tam giác' (mũi tên đen) đại diện cho cấu trúc nào của cái ghẻ?",
+   "o": [
+    "Phân ghẻ (scybala) trong luống",
+    "Vỏ trứng rỗng ở đầu luống",
+    "Phần bụng và các lông cứng",
+    "Phần đầu và hai cặp chân trước"
+   ],
+   "a": 3,
+   "e": "Hình giống dấu mũ là phần đầu và hai cặp chân trước của cái ghẻ. Phân, vỏ trứng, bụng không tạo hình ảnh này theo mô tả của sách.",
+   "cap": "Hình 34.37: Hai tổn thương luống ghẻ được kiểm tra bằng dermoscopy (độ phóng đại × 10) cho thấy ba dấu hiệu ‘máy bay phản lực cánh tam giác’ (mũi tên đen) (a). Một luống ghẻ được kiểm tra bằng videodermoscopy (độ phóng đại × 40) cho thấy một cái ghẻ cái trưởng thành và các quả trứng (b); và sử dụng kính hiển vi đồng tiêu phản xạ cho thấy một cái ghẻ cái trưởng thành (c).",
+   "ev": "đại diện cho phần đầu và hai cặp chân trước của cái ghẻ"
+  },
+  {
+   "id": "c034_40",
+   "img": "c034_40",
+   "kind": "lamsang",
+   "q": "Một vệt dát đỏ thẳng đi kèm các sẩn dạng mày đay có mụn nước trên đỉnh ở người tiếp xúc với đồ gỗ bị mọt. Dấu hiệu 'sao chổi' này gắn với mạt nào?",
+   "o": [
+    "Cheyletiella yasguri",
+    "Demodex folliculorum",
+    "Pyemotes ventricosus",
+    "Leptotrombidium deliense"
+   ],
+   "a": 2,
+   "e": "Dấu hiệu sao chổi (vệt dát đỏ thẳng) được mô tả với Pyemotes, đặc biệt P. ventricosus, ký sinh trên mọt gỗ Anobium. Cheyletiella gây sẩn ở bụng/đùi từ thú cưng; Demodex ở nang lông mặt; Leptotrombidium là mạt mò truyền sốt mò.",
+   "cap": "Hình 34.40: 'Dấu hiệu sao chổi' (The ‘comet sign’).",
+   "ev": "Dấu hiệu sao chổi, một vệt dát đỏ thẳng"
+  }
+ ]
+}

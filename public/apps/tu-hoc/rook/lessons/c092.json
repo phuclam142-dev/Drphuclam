@@ -1,0 +1,401 @@
+{
+ "ch": 92,
+ "section": 8,
+ "title_vi": "Các rối loạn của tuyến mồ hôi",
+ "title_en": "Disorders of the Sweat Glands",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-29",
+ "gen": "gemini3.8+neon",
+ "objectives": [
+  "Trình bày cấu trúc mô học, cơ chế điều hòa thần kinh cholinergic/nhiệt và thành phần sinh lý của mồ hôi eccrine và apocrine",
+  "Phân loại nguyên nhân và chẩn đoán phân biệt tăng tiết mồ hôi toàn thể, khu trú, giới hạn và do vị giác (hội chứng Frey)",
+  "Lựa chọn phác đồ bậc thang điều trị tăng tiết mồ hôi từ thuốc bôi tại chỗ, điện di ion, botulinum toxin đến thuốc toàn thân và phẫu thuật",
+  "Chẩn đoán phân biệt các hội chứng vô mồ hôi (hội chứng Ross, AIGA), rôm sảy eccrine (tinh thể, đỏ, sâu), NEH và chuyển sản gai - ống tuyến",
+  "Xử trí các rối loạn tuyến apocrine gồm mùi mồ hôi bất thường (bromhidrosis), trimethylaminuria, mồ hôi màu/máu và bệnh Fox–Fordyce"
+ ],
+ "read": [
+  {
+   "t": "Giải phẫu, sinh lý và điều hòa bài tiết tuyến eccrine (Anatomy, physiology and regulation of eccrine glands)"
+  },
+  {
+   "t": "Tăng tiết mồ hôi toàn thể, khu trú và do vị giác (Generalised, focal and gustatory hyperhidrosis)"
+  },
+  {
+   "t": "Quản lý tăng tiết mồ hôi: tại chỗ, toàn thân và ngoại khoa (Management of hyperhidrosis)"
+  },
+  {
+   "t": "Hạt đỏ ở mũi (Granulosis rubra nasi)"
+  },
+  {
+   "t": "Vô mồ hôi, giảm tiết mồ hôi, hội chứng Ross và AIGA (Anhidrosis, hypohidrosis, Ross syndrome)"
+  },
+  {
+   "t": "Rôm sảy eccrine: tinh thể, đỏ và sâu (Miliaria)"
+  },
+  {
+   "t": "NEH, chuyển sản gai - ống tuyến và thể vùi tuyến mồ hôi (NEH, syringosquamous metaplasia and inclusions)"
+  },
+  {
+   "t": "Giải phẫu, sinh lý tuyến apocrine và mùi mồ hôi bất thường (Apocrine glands and bromhidrosis)"
+  },
+  {
+   "t": "Hội chứng mùi cá ươn, mồ hôi màu, mồ hôi máu và bệnh Fox–Fordyce (Trimethylaminuria, chromhidrosis, hematidrosis, Fox–Fordyce)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Cấu trúc, phân bố và cơ chế điều hòa bài tiết của tuyến mồ hôi eccrine?",
+   "a": "Cuộn chế tiết ở trung bì sâu (tế bào sáng, tế bào tối, tế bào cơ biểu mô) tạo dịch đẳng trương; ống bài xuất hai lớp tế bào tái hấp thu natri tạo mồ hôi nhược trương. Không có ở môi, ống tai ngoài, âm vật, môi bé. Điều hòa chủ yếu qua sợi C giao cảm tận cùng cholinergic (thụ thể muscarinic M3); tăng nhiệt độ trung tâm hiệu quả gấp 9 lần nhiệt độ da. Clo mồ hôi > 60 mmol/L gặp trong xơ nang (đột biến CFTR)."
+  },
+  {
+   "q": "Các phương pháp đánh giá và xác định phạm vi vùng tiết mồ hôi trên lâm sàng?",
+   "a": "Quan sát giọt mồ hôi bằng nghiệm pháp tinh bột/iodine (povidone iodine hoặc iodine 2% kết hợp tinh bột tạo màu xanh đen), Edicol ponceau (đỏ khi ngậm nước), quinizarin, bromophenol blue, hoặc khuôn in plastic/silicone (đáng tin cậy nhất, lưu giữ vĩnh viễn). Đánh giá giảm/vô mồ hôi bằng nghiệm pháp thìa (giảm lực cản), phản xạ sợi trục tiết mồ hôi định lượng và nghiệm pháp tiết mồ hôi điều hòa thân nhiệt."
+  },
+  {
+   "q": "Các nguyên nhân chính gây tăng tiết mồ hôi toàn thể cần tầm soát?",
+   "a": "Nhiễm trùng gây sốt (lao, sốt rét, brucella, viêm nội tâm mạc), bệnh chuyển hóa (cường giáp, đái tháo đường, hạ đường huyết, u tủy thượng thận), mãn kinh, bệnh ác tính/u lympho, suy tim, tổn thương thần kinh (Parkinson, hội chứng Riley–Day, hội chứng đổ mồ hôi do lạnh) và thuốc (SSRI, thuốc chống trầm cảm ba vòng, opioid, ức chế ACE, chẹn beta, chẹn kênh calci, tamoxifen, ức chế aromatase, isotretinoin, PPI, progestogen)."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và biến chứng thường gặp của tăng tiết mồ hôi khu trú?",
+   "a": "Khởi phát ở tuổi thơ ấu hoặc dậy thì (lòng bàn tay-bàn chân, nách; sọ-mặt thường gặp ở tuổi trung niên; bẹn gọi là tăng tiết mồ hôi Hexsel), có xu hướng cải thiện sau 25 tuổi ở nách và lòng bàn tay. Tăng tiết mồ hôi nách do eccrine (khác với bromhidrosis do apocrine). Biến chứng gồm chàm tổ đỉa (pompholyx), viêm da tiếp xúc dị ứng với giày dép, úng mục chất sừng, nhiễm nấm và tiêu sừng lõm do Kytococcus sedentarius."
+  },
+  {
+   "q": "Cơ chế và biểu hiện của tăng tiết mồ hôi do vị giác (hội chứng Frey) và tăng tiết mồ hôi giới hạn?",
+   "a": "Tăng tiết mồ hôi do vị giác thường gặp nhất sau chấn thương hoặc phẫu thuật tuyến mang tai (50–80% ca, khởi phát 4–7 tháng sau mổ) do sự tái sinh bất thường của sợi phó giao cảm nối nhầm vào tận cùng giao cảm chi phối tuyến mồ hôi vùng dây thần kinh tai - thái dương (hội chứng Frey). Tăng tiết mồ hôi giới hạn vô căn (bớt tuyến mồ hôi chức năng) thường biểu hiện đơn độc do tuyến eccrine tăng nhạy cảm cholinergic."
+  },
+  {
+   "q": "Lựa chọn và kỹ thuật điều trị tại chỗ, điện di ion và tiêm botulinum toxin A cho tăng tiết mồ hôi khu trú?",
+   "a": "Bước một: nhôm clorua 20% trong ethanol tuyệt đối bôi ban đêm trên da khô (có thể dùng steroid nhẹ + chất làm mềm nếu kích ứng) hoặc glycopyrronium/glycopyrrolate tosylate 2,4% tại chỗ. Bước hai: điện di ion bằng nước máy hoặc glycopyrronium 0,05% (30 phút ở 20 mA, 3 lần/tuần rồi duy trì hàng tháng cho bàn tay/bàn chân); tiêm botulinum toxin A trong da (phong bế giải phóng acetylcholine; hiệu quả sau 48 giờ, kéo dài 8 tháng ở nách và 6 tháng ở bàn tay/mặt; chống chỉ định trong nhược cơ)."
+  },
+  {
+   "q": "Thuốc toàn thân và phẫu thuật (cắt hạch giao cảm nội soi, triệt đốt vật lý) trong tăng tiết mồ hôi nặng?",
+   "a": "Thuốc toàn thân: oxybutynin (2,5–30 mg/ngày, cải thiện 65%, ~10% khô miệng), glycopyrrolate (tới 8 mg/ngày), propantheline, methantheline, clonidine. Bước ba: cắt hạch giao cảm nội soi ở bờ trên R3/R4 cho lòng bàn tay (R4 ít bù trừ hơn), R4–R5 cho nách, bờ trên R3 cho sọ-mặt; thành công > 95% ở lòng bàn tay nhưng tăng tiết mồ hôi bù trừ gặp ở 88% (nặng ở 27%), biến chứng gồm tràn khí/máu/dưỡng chấp màng phổi, hội chứng Horner. Triệt đốt vi sóng/sóng cao tần hoặc cắt bỏ vòm nách cho vùng nách."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, diễn tiến và xử trí bệnh hạt đỏ ở mũi (Granulosis rubra nasi)?",
+   "a": "Rối loạn hiếm gặp (một số ca di truyền trội trên NST thường), khởi phát từ nhỏ (sớm từ 6 tháng tuổi) với tăng tiết mồ hôi khu trú đầu mũi (thấy rõ giọt mồ hôi), tiến triển đỏ da, sẩn, mụn nước và giãn mao mạch trên mũi, má, môi trên; có thể kèm tím tái đầu chi và tăng tiết mồ hôi lòng bàn tay-bàn chân. Đa số tự thoái lui quanh tuổi dậy thì nên chủ yếu là trấn an; trường hợp dai dẳng có thể đáp ứng với botulinum toxin hoặc tacrolimus bôi tại chỗ."
+  },
+  {
+   "q": "Phân biệt nguyên nhân thần kinh/tuyến của vô mồ hôi, tam chứng hội chứng Ross và AIGA?",
+   "a": "Vô mồ hôi do nguyên nhân thần kinh (tổn thương não/tủy, bệnh thần kinh tự chủ do đái tháo đường/phong, thuốc kháng cholinergic/topiramate) hoặc tổn thương tuyến eccrine (loạn sản ngoại bì, xơ cứng bì, Sjögren, rôm sảy, vảy nến). Hội chứng Ross: tam chứng vô mồ hôi từng phân đoạn + đồng tử trương lực + mất phản xạ gân xương sâu (tích tụ alpha-synuclein ở sợi cholinergic), kèm tăng tiết mồ hôi bù trừ. AIGA: mất tiết mồ hôi tiến triển; dạng thâm nhiễm lympho đáp ứng corticosteroid/ciclosporin hoặc isotretinoin uống."
+  },
+  {
+   "q": "Phân biệt ba thể rôm sảy eccrine về vị trí tắc nghẽn, lâm sàng và nguyên tắc điều trị?",
+   "a": "Rôm tinh thể (miliaria crystallina): tắc nông ở lớp sừng, mụn nước trong 1–2 mm thành mỏng không viêm, không triệu chứng. Rôm đỏ (miliaria rubra): tắc nội biểu bì (S. epidermidis sinh chất nhờn polysaccharide trước khi tạo nút á sừng), sẩn đỏ nhỏ đồng đều ở vùng cọ xát/nếp kẽ, châm chích dữ dội. Rôm sâu (miliaria profunda): vỡ ống tại/dưới chỗ nối bì-biểu bì sau nhiều đợt rôm đỏ, sẩn nhạt chắc 1–3 mm không ngứa. Điều trị cốt lõi là làm mát, tránh đổ mồ hôi; vitamin C 500 mg x 2 lần/ngày giúp giảm độ nặng và dự phòng."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, mô bệnh học của NEH và chuyển sản gai - ống tuyến eccrine?",
+   "a": "NEH đặc trưng bởi hoại tử biểu mô tuyến eccrine kèm thâm nhiễm bạch cầu đa nhân trung tính dày đặc. Thể do hóa trị khởi phát 8–10 ngày sau hóa trị với sẩn/mảng đỏ đau ở chi, cổ, mặt (có thể giống viêm mô tế bào) và tự khỏi trong 2 tuần (dapsone, colchicine hoặc corticoid toàn thân nếu cần). Thể ở trẻ em (NEH lòng bàn tay-bàn chân vô căn) hay gặp mùa xuân-hè sau gắng sức/giày ẩm, tự khỏi trong 3 tuần. Chuyển sản gai-ống tuyến hay gặp sau cytarabine/ức chế kinase, dễ nhầm ung thư biểu mô tế bào gai trên mô học."
+  },
+  {
+   "q": "Các thuốc bài tiết qua tuyến eccrine và các rối loạn có thể vùi tế bào tuyến mồ hôi?",
+   "a": "Nhiều thuốc bài tiết qua mồ hôi eccrine (griseofulvin, ketoconazole, fluconazole, ciprofloxacin, carbamazepine, phenytoin, cocaine, nicotine), nên xét nghiệm mồ hôi có thể thay thế nước tiểu trong tầm soát lạm dụng chất. Các bệnh có thể vùi tuyến eccrine: mucopolysaccharidose (không bào có màng bao bọc), sphingolipidose (thể vùi lipid bào tương), bệnh Fabry/fucosidosis/Kanzaki/thiếu maltase (thể vùi tế bào chế tiết) và bệnh Lafora (các hạt dương tính với PAS trong tế bào ống ngoài)."
+  },
+  {
+   "q": "Sinh lý tuyến apocrine, vai trò gen ABCC11 và cơ chế, điều trị mùi mồ hôi bất thường (bromhidrosis)?",
+   "a": "Tuyến apocrine nằm ở mô dưới da vùng nách, quầng vú, quanh hậu môn; phụ thuộc androgen, mở vào cổ nang lông phía trên tuyến bã, chế tiết dạng \"ngắt ngọn\". Chất tiết ban đầu không mùi; vi khuẩn (đặc biệt Corynebacterium) phân hủy thành axit béo bay hơi, 16-androstene steroid và thioalcohol tạo mùi. Gen ABCC11 chi phối bơm tống xuất liên quan ráy tai ướt và mùi nách (đột biến phổ biến ở người Đông Á gắn với ráy tai khô và ít mùi). Điều trị gồm vệ sinh, khử mùi, bột bạc-zeolite, botulinum toxin hoặc phẫu thuật cắt bỏ/triệt đốt tuyến."
+  },
+  {
+   "q": "Cơ chế, chẩn đoán và xử trí trimethylaminuria, mồ hôi màu (chromhidrosis) và mồ hôi máu (hematidrosis)?",
+   "a": "Trimethylaminuria (đột biến gen FMO3) do không oxy hóa được trimethylamine (từ choline, carnitine) thành trimethylamine N-oxide không mùi; chẩn đoán bằng định lượng trimethylamine nước tiểu sau bữa ăn cá biển; điều trị chế độ ăn ít carnitine/choline, metronidazole/neomycin, than hoạt tính, đồng chlorophyllin. Chromhidrosis là mồ hôi apocrine có màu do lipofuscin (phát huỳnh quang đèn Wood; điều trị capsaicin bôi, botulinum toxin); pseudochromhidrosis do vi khuẩn/chất ngoại sinh; hematidrosis là hồng cầu thật trong mồ hôi eccrine, thường liên quan căng thẳng ở nữ trẻ và tự khỏi."
+  },
+  {
+   "q": "Cơ chế bệnh sinh, đặc điểm lâm sàng và điều trị rôm sảy apocrine (bệnh Fox–Fordyce)?",
+   "a": "Bít tắc ống tuyến apocrine tại phễu nang lông bởi các khối kết tụ tế bào biểu mô (có thể hình thành u vàng quanh nang lông tế bào bọt CD68+). Gặp chủ yếu ở nữ sau dậy thì (cũng gặp sau triệt lông nách bằng laser): sẩn nang lông hình vòm màu da hoặc hơi tăng sắc tố ở nách, quầng vú, hậu môn-sinh dục; ngứa dữ dội kích phát bởi cảm xúc; rụng lông nách; có thể thuyên giảm khi mang thai và kéo dài đến mãn kinh. Điều trị gồm steroid bôi/tiêm, calcipotriol + betamethasone, clindamycin bôi, retinoid bôi/uống, tia UV hoặc phẫu thuật."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trẻ 4 tuổi viêm phổi tái diễn và chậm tăng cân được chỉ định xét nghiệm clo mồ hôi để tầm soát bệnh xơ nang. Kết quả cho thấy nồng độ clorua trong mồ hôi trên 60 mmol/L ở hai lần đo khác nhau. Cơ chế bất thường tại tuyến eccrine nào giải thích kết quả này?",
+   "o": [
+    "Tăng nhạy cảm của thụ thể muscarinic M3 tại cuộn chế tiết",
+    "Thiếu hụt kênh nước aquaporin-5 tại tế bào tối của cuộn chế tiết",
+    "Bất thường vận chuyển clorua do đột biến gen CFTR tại biểu mô",
+    "Suy giảm tái hấp thu natri thứ phát do thiếu hụt aldosterone"
+   ],
+   "a": 2,
+   "e": "Đột biến gen CFTR gây bất thường vận chuyển clorua qua các tế bào biểu mô, làm tăng nồng độ điện giải trong mồ hôi (> 60 mmol/L phù hợp xơ nang). Thiếu aldosterone (bệnh Addison) tăng natri mồ hôi; AQP5 và M3 liên quan bài tiết nước/kích thích cholinergic chứ không phải cơ chế đặc hiệu của xơ nang.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Đột biến trong gen CFTR trong bệnh xơ nang dẫn đến những bất thường trong vận chuyển clorua qua các tế bào biểu mô trên bề mặt niêm mạc [36]. Nồng độ clorua tăng cao trong mồ hôi (trên 60 mmol/L) được coi là phù hợp với chẩn đoán bệnh xơ nang mặc dù xét nghiệm được khuyến cáo nên lặp lại vào hai dịp khác nhau"
+  },
+  {
+   "q": "Trước khi tiêm botulinum toxin điều trị tăng tiết mồ hôi nách, bác sĩ cần xác định ranh giới vùng tăng tiết mồ hôi tại phòng khám. Dung dịch povidone iodine được bôi lên da nách, để khô rồi rắc bột tinh bột ngô. Vùng tăng tiết mồ hôi sẽ biểu hiện như thế nào?",
+   "o": [
+    "Chuyển sang màu xanh đen tại các vùng có giọt mồ hôi",
+    "Chuyển sang màu đỏ tươi ngay khi chất bột ngậm nước",
+    "Phát huỳnh quang màu vàng lục dưới ánh sáng đèn Wood",
+    "Tạo các nốt trắng đục do kết tủa muối nhôm tại lỗ ống"
+   ],
+   "a": 0,
+   "e": "Trong nghiệm pháp tinh bột/iodine, tinh bột phản ứng với iodine khi có nước (mồ hôi), làm các vùng tăng tiết mồ hôi hiện màu xanh đen. Đổi màu đỏ khi ngậm nước là đặc điểm của bột Edicol ponceau; phát huỳnh quang đèn Wood gặp trong mồ hôi màu lipofuscin.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "da đã được làm sạch bằng dung dịch povidone iodine và sau đó rắc bột tinh bột ngô từ rây mịn dùng trong ẩm thực. Các vùng tăng tiết mồ hôi có màu xanh đen."
+  },
+  {
+   "q": "Nữ 42 tuổi đến khám vì đổ mồ hôi ướt đẫm toàn thân suốt 3 tháng, kèm hồi hộp đánh trống ngực, đau đầu thành cơn và các cơn tăng huyết áp kịch phát. Hướng tầm soát nguyên nhân ưu tiên nhất trên bệnh nhân này là:",
+   "o": [
+    "Khảo sát tìm bệnh ác tính tạng đặc tiềm ẩn hoặc u lympho",
+    "Đánh giá rối loạn dung nạp glucose và biến chứng thần kinh đái tháo đường",
+    "Chụp cộng hưởng từ sọ não tìm tổn thương gian não kèm hạ thân nhiệt",
+    "Khảo sát loại trừ u tủy thượng thận (phaeochromocytoma)"
+   ],
+   "a": 3,
+   "e": "Đổ mồ hôi kịch phát kèm nhịp tim nhanh, đau đầu và tăng huyết áp trong cơn gợi ý mạnh mẽ đến u tủy thượng thận. Bệnh ác tính/u lympho thường gây đổ mồ hôi đêm; đái tháo đường gây bệnh thần kinh tự chủ; tổn thương gian não thường đi kèm hạ thân nhiệt từng đợt chứ không đặc trưng bởi cơn tăng huyết áp kịch phát.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Đổ mồ hôi kịch phát, nhịp tim nhanh và đau đầu gợi ý mạnh mẽ đến u tủy thượng thận. Tăng huyết áp được ghi nhận trong các cơn."
+  },
+  {
+   "q": "Nam sinh viên 21 tuổi tăng tiết mồ hôi lòng bàn chân nhiều năm, đến khám vì lòng bàn chân ẩm ướt, trắng bệch do úng mục chất sừng kèm nhiều lỗ nhỏ nông mùi khó chịu. Tác nhân vi khuẩn đặc hiệu nhất gây tổn thương thứ phát này là:",
+   "o": [
+    "Staphylococcus epidermidis",
+    "Kytococcus sedentarius",
+    "Sphingomonas paucimobilis",
+    "Corynebacterium minutissimum"
+   ],
+   "a": 1,
+   "e": "Bệnh tiêu sừng lõm (pitted keratolysis) ở bàn chân do nhiễm Kytococcus sedentarius liên quan mạnh với tăng tiết mồ hôi lòng bàn chân và úng mục chất sừng. S. epidermidis liên quan rôm đỏ; S. paucimobilis liên quan hôi nách khởi phát muộn.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "Bệnh tiêu sừng lõm (pitted keratolysis) ở bàn chân do nhiễm Kytococcus sedentarius có mối liên quan mạnh mẽ với tăng tiết mồ hôi"
+  },
+  {
+   "q": "Nam 48 tuổi xuất hiện đổ mồ hôi nhiều kèm đỏ bừng vùng má trước tai mỗi khi nhai hoặc ăn thức ăn chua cay, khởi phát 6 tháng sau phẫu thuật cắt u tuyến mang tai. Cơ chế bệnh sinh của hiện tượng này là gì?",
+   "o": [
+    "Hoại tử biểu mô tuyến eccrine kết hợp thâm nhiễm bạch cầu đa nhân trung tính",
+    "Tăng tiết mồ hôi bù trừ do mất hoàn toàn chi phối giao cảm nửa thân đối bên",
+    "Tái sinh sợi phó giao cảm nối nhầm vào chi phối giao cảm vùng tai - thái dương",
+    "Hoạt hóa trực tiếp các tuyến apocrine vùng mặt thông qua thụ thể androgen"
+   ],
+   "a": 2,
+   "e": "Sau phẫu thuật tuyến mang tai, sợi phó giao cảm tái sinh tạo kết nối bất thường vào vùng da mất chi phối giao cảm của dây thần kinh tai - thái dương (hội chứng Frey), khiến kích thích nhai/vị giác gây tiết mồ hôi và giãn mạch. Hoại tử + BCĐNTT là NEH; apocrine không chịu phản xạ vị giác này.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Sau một chấn thương như vậy, sự tái sinh xảy ra không chỉ từ các đầu gần của dây thần kinh giao cảm bị tổn thương, mà còn từ các dây thần kinh phó giao cảm bị tổn thương hoặc không bị tổn thương. Theo cách này, các kết nối bất thường được hình thành. Do đó, các cung phản xạ bình thường cho phép việc nhai hoặc kích thích vị giác gây tiết dịch mang tai hoặc dịch vị lại có thể gây tiết mồ hôi ở một vùng khu trú tương ứng với vùng da có sự chi phối thần kinh giao cảm đã bị tổn thương. Vị trí phổ biến nhất là trong vùng phân bố của dây thần kinh tai - thái dương, vốn có thể bị tổn thương do chấn thương, áp-xe hoặc phẫu thuật ở vùng tuyến mang tai"
+  },
+  {
+   "q": "Nữ 26 tuổi tăng tiết mồ hôi lòng bàn tay nặng, không đáp ứng với dung dịch nhôm clorua 20% bôi ban đêm. Bệnh nhân có tiền sử bệnh nhược cơ đang điều trị ổn định. Phương pháp điều trị bước hai nào phù hợp và an toàn hơn cho bệnh nhân?",
+   "o": [
+    "Tiêm botulinum toxin A trong da liều chuẩn ở cả hai lòng bàn tay",
+    "Điện di ion với nước máy 20 mA trong 30 phút, 3 lần mỗi tuần",
+    "Uống propantheline tăng dần liều tới 150 mg mỗi ngày",
+    "Ngâm tay thường xuyên bằng dung dịch glutaraldehyde 10% đệm"
+   ],
+   "a": 1,
+   "e": "Điện di ion bằng nước máy là lựa chọn hiệu quả, an toàn cho tăng tiết mồ hôi lòng bàn tay và tránh tác dụng phụ toàn thân của thuốc kháng cholinergic. Botulinum toxin A chống chỉ định trong bệnh nhược cơ; propantheline nhiều tác dụng phụ và ít hiệu quả; glutaraldehyde làm ố màu da nên chỉ hợp bàn chân.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Một trong những phương pháp thỏa đáng hơn để kiểm soát tăng tiết mồ hôi bàn tay và bàn chân là điện di ion, sử dụng nước máy hoặc thuốc kháng cholinergic... Dòng điện một chiều thường được sử dụng, với mỗi lòng bàn tay hoặc lòng bàn chân được điều trị trong 30 min với cường độ 20 mA, ban đầu ba lần một tuần... có thể tránh được nếu chỉ dùng riêng nước máy... Tiêm botulinum toxin A... Thuốc chống chỉ định trong các tình trạng ảnh hưởng đến synap thần kinh - cơ và bệnh nhược cơ."
+  },
+  {
+   "q": "Nam 29 tuổi chuẩn bị phẫu thuật cắt hạch giao cảm ngực qua nội soi do tăng tiết mồ hôi lòng bàn tay gây tàn tật nặng. Khi tư vấn trước mổ, hệ quả thường gặp nhất với tỷ lệ lên đến 88% sau thủ thuật mà người bệnh cần được thông báo trước là:",
+   "o": [
+    "Tái phát tăng tiết mồ hôi lòng bàn tay",
+    "Hội chứng Horner do tổn thương thân giao cảm",
+    "Tràn máu hoặc tràn dưỡng chấp màng phổi",
+    "Tăng tiết mồ hôi bù trừ ở các vùng da khác của cơ thể"
+   ],
+   "a": 3,
+   "e": "Trong loạt nghiên cứu lớn trên 1731 bệnh nhân cắt hạch giao cảm nội soi, tăng tiết mồ hôi bù trừ xảy ra ở 88% bệnh nhân (nghiêm trọng ở 27%). Tái phát chỉ 2%; hội chứng Horner và tràn máu/dưỡng chấp màng phổi là các biến chứng ít gặp hơn nhiều.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Trong một loạt nghiên cứu trên 1731 bệnh nhân trải qua phẫu thuật cắt hạch giao cảm nội soi, tỷ lệ thất bại ban đầu là 9%, và có tái phát ở 2%; nhìn chung, 98% số người được điều trị hài lòng với kết quả. Tăng tiết mồ hôi bù trừ xảy ra ở 88% bệnh nhân và nghiêm trọng ở 27%."
+  },
+  {
+   "q": "Một bé trai 7 tuổi có đầu mũi luôn đọng giọt mồ hôi kèm ban đỏ, sẩn nhỏ và giãn mao mạch vùng mũi và môi trên từ lúc 2 tuổi, được chẩn đoán hạt đỏ ở mũi (granulosis rubra nasi). Diễn tiến tự nhiên và hướng xử trí ban đầu phù hợp nhất là:",
+   "o": [
+    "Trấn an gia đình vì bệnh thường tự thoái lui quanh tuổi dậy thì",
+    "Sinh thiết da chẩn đoán xác định và tầm soát thường quy u tủy thượng thận",
+    "Điều trị khởi đầu ngay bằng botulinum toxin tiêm tại chỗ hoặc tacrolimus bôi",
+    "Phẫu thuật cắt hạch giao cảm ngực vì bệnh thường tiến triển nặng suốt đời"
+   ],
+   "a": 0,
+   "e": "Hạt đỏ ở mũi phần lớn tự thoái lui quanh tuổi dậy thì và thăm dò cận lâm sàng thường không cần thiết, nên trấn an là đủ ở đa số trường hợp. Botulinum toxin hoặc tacrolimus bôi chỉ cân nhắc khi bệnh dai dẳng.",
+   "kp": 7,
+   "lvl": "hieu",
+   "ev": "Trong phần lớn các trường hợp, sự thoái lui xảy ra quanh tuổi dậy thì... Các thăm dò này thường không cần thiết... Trấn an người bệnh, dựa trên diễn tiến tự nhiên của tình trạng này, là đủ trong hầu hết các trường hợp."
+  },
+  {
+   "q": "Nam 38 tuổi đến khám vì không dung nạp nhiệt khi trời nóng và đổ mồ hôi bù trừ nhiều ở một mảng da lưng phải trong khi các vùng da khác khô hoàn toàn. Khám thấy đồng tử phải trương lực, bất đối xứng, bờ không đều và mất phản xạ gân xương sâu hai chi dưới. Chẩn đoán phù hợp nhất là:",
+   "o": [
+    "Hội chứng Shy–Drager",
+    "Hội chứng Riley–Day",
+    "Hội chứng Ross",
+    "Hội chứng đổ mồ hôi do lạnh"
+   ],
+   "a": 2,
+   "e": "Hội chứng Ross đặc trưng bởi tam chứng vô mồ hôi từng phân đoạn, đồng tử trương lực và mất phản xạ gân xương sâu, gây không dung nạp nhiệt và tăng tiết mồ hôi bù trừ ở vùng còn phân bố thần kinh. Shy–Drager là thoái hóa tự chủ không có tam chứng đồng tử trương lực đặc trưng này; Riley–Day có co đồng tử và mất cảm giác đau; đổ mồ hôi do lạnh khởi phát ở sơ sinh kèm vẹo cột sống.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Hội chứng hiếm gặp này được đặc trưng bởi tam chứng gồm vô mồ hôi từng phân đoạn, đồng tử trương lực (Hình 92.9a) và mất phản xạ gân xương sâu... Các triệu chứng chính là không dung nạp nhiệt và tăng tiết mồ hôi bù trừ gây tàn phế về mặt xã hội (Hình 92.9b)"
+  },
+  {
+   "q": "Một công nhân làm việc nhiều tháng ở môi trường nhiệt đới nóng ẩm, sau nhiều đợt phát ban sẩn đỏ châm chích tái đi tái lại ở thân mình, nay xuất hiện các sẩn chắc màu nhạt kích thước 1–3 mm ở thân mình nhưng hoàn toàn không ngứa hay châm chích. Chẩn đoán phù hợp nhất là:",
+   "o": [
+    "Rôm tinh thể (miliaria crystallina)",
+    "Rôm sâu (miliaria profunda)",
+    "Rôm sảy apocrine (bệnh Fox–Fordyce)",
+    "Phát ban ánh sáng đa dạng"
+   ],
+   "a": 1,
+   "e": "Rôm sâu gần như luôn xuất hiện sau các đợt rôm đỏ lặp đi lặp lại ở vùng khí hậu nhiệt đới, biểu hiện bằng các sẩn nhạt màu, chắc 1–3 mm chủ yếu trên thân mình và không có ngứa hay khó chịu. Rôm tinh thể là mụn nước trong 1–2 mm; Fox–Fordyce ngứa dữ dội ở nách/quầng vú.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Dạng này gần như luôn xuất hiện sau các đợt rôm đỏ lặp đi lặp lại và hiếm gặp ngoại trừ ở vùng nhiệt đới. Các tổn thương rất dễ bị bỏ sót. Vùng da bị ảnh hưởng được bao phủ bởi các sẩn nhạt màu, chắc, 1–3 mm across, đặc biệt là trên thân mình (Hình 92.11), nhưng đôi khi cũng có trên các chi. Không có ngứa hoặc khó chịu từ các tổn thương."
+  },
+  {
+   "q": "Bé trai 8 tuổi khỏe mạnh xuất hiện nhiều mảng và nốt ấn đau ở hai lòng bàn chân sau khi chạy nhảy cả ngày với đôi giày thể thao ẩm ướt vào mùa hè. Trẻ không sốt, tổng trạng tốt. Thái độ xử trí phù hợp nhất đối với bệnh cảnh này là:",
+   "o": [
+    "Khởi trị kháng sinh đường uống điều trị viêm mô tế bào bàn chân",
+    "Kê đơn dapsone phối hợp corticosteroid đường uống để cắt đợt cấp",
+    "Sinh thiết da lòng bàn chân ngay để chẩn đoán xác định mô bệnh học",
+    "Chăm sóc nâng đỡ và theo dõi vì tổn thương thường tự khỏi trong vòng 3 tuần"
+   ],
+   "a": 3,
+   "e": "Đây là bệnh cảnh điển hình của viêm tuyến mồ hôi eccrine bạch cầu đa nhân trung tính (NEH) lòng bàn tay - bàn chân vô căn ở trẻ em, thường xảy ra sau gắng sức và mang giày ẩm, thăm dò cận lâm sàng không cần thiết và tự khỏi trong 3 tuần. Sinh thiết và dapsone/corticoid chỉ cân nhắc ở NEH người lớn.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "nó có thể xuất hiện sau khi gắng sức thể lực và tiếp xúc với giày dép ẩm ướt... NEH ở trẻ em có ái tính đặc biệt với lòng bàn chân và ít thường xuyên hơn ở lòng bàn tay. Điển hình, người ta quan sát thấy các mảng và nốt ấn đau. Các đợt bùng phát tự khỏi trong 3 weeks... Thăm dò cận lâm sàng ở NEH trẻ em thường không cần thiết."
+  },
+  {
+   "q": "Trên mẫu sinh thiết da nhuộm PAS khảo sát bệnh lý chuyển hóa thần kinh, ghi nhận các hạt dương tính với PAS nằm đặc trưng trong các tế bào ống ngoài của tuyến mồ hôi eccrine. Bệnh lý nào phù hợp nhất với hình ảnh thể vùi này?",
+   "o": [
+    "Bệnh Lafora",
+    "Bệnh Fabry",
+    "Hội chứng Hurler",
+    "Bệnh thoái hóa mỡ (Sphingolipidoses)"
+   ],
+   "a": 0,
+   "e": "Theo Bảng 92-1, bệnh Lafora có đặc điểm vi thể là các hạt dương tính với PAS trong các tế bào ống ngoài. Mucopolysaccharidose (Hurler) tạo không bào có màng bao bọc; sphingolipidose tạo thể vùi lipid bào tương; Fabry tạo thể vùi tế bào chế tiết.",
+   "kp": 11,
+   "lvl": "nho",
+   "ev": "Các hạt dương tính với PAS trong các tế bào ống ngoài Bệnh Lafora"
+  },
+  {
+   "q": "Vì sao chất tiết từ tuyến mồ hôi apocrine lại gây mùi nách đặc trưng (bromhidrosis) và yếu tố di truyền nào giải thích sự khác biệt rõ rệt về tỷ lệ mùi nách giữa các nhóm chủng tộc?",
+   "o": [
+    "Chất tiết apocrine tự thân có mùi hăng sẵn và phụ thuộc đột biến gen CFTR",
+    "Mồ hôi apocrine giàu trimethylamine do khiếm khuyết men FMO3 tại gan",
+    "Tuyến apocrine bài tiết trực tiếp porphyrin dưới sự điều hòa của thụ thể M3",
+    "Vi khuẩn Corynebacterium phân hủy chất tiết không mùi; kiểm soát bởi gen ABCC11"
+   ],
+   "a": 3,
+   "e": "Chất tiết apocrine ban đầu không mùi; vi khuẩn (nhất là Corynebacterium) biến đổi sinh học thành các axit béo bay hơi, steroid và thioalcohol tạo mùi, và quá trình tạo tiền chất này chịu kiểm soát của gen ABCC11 (đột biến phổ biến ở người Đông Á gắn với ráy tai khô và ít mùi). FMO3 liên quan trimethylaminuria; CFTR liên quan xơ nang; M3 điều hòa eccrine.",
+   "kp": 12,
+   "lvl": "hieu",
+   "ev": "Việc sản xuất các chất chuyển hóa này nằm dưới sự kiểm soát di truyền của gen ABCC11... Các chất tiết apocrine phần lớn không có mùi, nhưng quá trình biến đổi sinh học bởi vi khuẩn, đặc biệt là corynebacteria, dẫn đến việc giải phóng các axit béo bay hơi chuỗi ngắn và chuỗi trung bình"
+  },
+  {
+   "q": "Để xác định chẩn đoán hội chứng mùi cá ươn (trimethylaminuria) ở bệnh nhân nghi ngờ có mùi cơ thể ngắt quãng nhưng không rõ lúc thăm khám, xét nghiệm nào được sử dụng?",
+   "o": [
+    "Soi quần áo dính mồ hôi nách dưới ánh sáng đèn Wood",
+    "Đo điện thế và điện trở da kết hợp nghiệm pháp tinh bột/iodine",
+    "Định lượng trực tiếp trimethylamine trong nước tiểu sau một bữa ăn cá biển",
+    "Sinh thiết da vùng nách tìm hạt sắc tố lipofuscin phát huỳnh quang"
+   ],
+   "a": 2,
+   "e": "Trimethylaminuria được chẩn đoán bằng cách định lượng trực tiếp trimethylamine trong nước tiểu sau thử thách đường miệng bằng bữa ăn cá biển (cả người bệnh và người mang gen dị hợp tử đều tăng bài xuất). Đèn Wood và tìm hạt lipofuscin dùng cho chromhidrosis.",
+   "kp": 13,
+   "lvl": "nho",
+   "ev": "Tình trạng này có thể được chẩn đoán bằng cách định lượng trực tiếp trimethylamine trong nước tiểu sau một bữa ăn cá biển."
+  },
+  {
+   "q": "Nữ 22 tuổi có nhiều sẩn nang lông hình vòm màu da đối xứng ở hai hố nách kèm rụng lông nách và ngứa dữ dội mỗi khi căng thẳng hoặc xúc động. Chẩn đoán bệnh Fox–Fordyce được đặt ra. Tổn thương bệnh sinh nguyên phát giải thích bệnh cảnh này là:",
+   "o": [
+    "Sự tắc nghẽn nông của ống tuyến mồ hôi eccrine trong lớp sừng bởi nút á sừng",
+    "Sự bít tắc ống tuyến mồ hôi apocrine tại phễu nang lông bởi khối tế bào biểu mô",
+    "Phản ứng quá mẫn với vi khuẩn Corynebacterium ở phần cuộn chế tiết apocrine",
+    "Hoại tử tế bào biểu mô tuyến apocrine kèm thâm nhiễm dày đặc bạch cầu trung tính"
+   ],
+   "a": 1,
+   "e": "Bệnh Fox–Fordyce (rôm sảy apocrine) do sự bít tắc ống tuyến apocrine tại phễu nang lông bởi các khối kết tụ tế bào biểu mô chế tiết apocrine/apoeccrine, gây sẩn nang lông ngứa dữ dội khi có kích thích cảm xúc gây tiết mồ hôi apocrine.",
+   "kp": 14,
+   "lvl": "hieu",
+   "ev": "Rôm sảy apocrine là một rối loạn của các tuyến apocrine tương tự như rôm sảy của các tuyến eccrine và do sự bít tắc của ống apocrine tại phễu nang lông... Tình trạng này xảy ra do sự bít tắc ống tuyến mồ hôi apocrine bởi các khối kết tụ tế bào biểu mô của các tế bào chế tiết apocrine hoặc apoeccrine"
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c092_02",
+   "img": "c092_02",
+   "kind": "lamsang",
+   "q": "Trong nghiệm pháp xác định phạm vi tăng tiết mồ hôi nách bằng povidone iodine và bột tinh bột ngô, vùng màu xanh đen trên da phản ánh điều gì?",
+   "o": [
+    "Vùng có tuyến apocrine sản xuất sắc tố lipofuscin mạnh nhất",
+    "Vùng tăng tiết mồ hôi được vạch rõ nhờ bột tinh bột ngô và iodine",
+    "Vùng da đã bị mất chi phối thần kinh giao cảm cholinergic",
+    "Vùng tích tụ vi khuẩn Corynebacterium tạo sắc tố ngoại sinh"
+   ],
+   "a": 1,
+   "e": "Theo chú thích Hình 92-2, sau khi làm sạch da bằng dung dịch povidone iodine và rắc bột tinh bột ngô, các vùng tăng tiết mồ hôi hiện lên với màu xanh đen.",
+   "cap": "Hình 92-2: Xác định phạm vi tăng tiết mồ hôi nách – da đã được làm sạch bằng dung dịch povidone iodine và sau đó rắc bột tinh bột ngô từ rây mịn dùng trong ẩm thực. Các vùng tăng tiết mồ hôi có màu xanh đen.",
+   "ev": "Hình 92-2: Xác định phạm vi tăng tiết mồ hôi nách – da đã được làm sạch bằng dung dịch povidone iodine và sau đó rắc bột tinh bột ngô từ rây mịn dùng trong ẩm thực. Các vùng tăng tiết mồ hôi có màu xanh đen."
+  },
+  {
+   "id": "c092_06",
+   "img": "c092_06",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng úng mục chất sừng và tiêu sừng lõm ở lòng bàn chân của bệnh nhân tăng tiết mồ hôi liên quan trực tiếp đến nhiễm tác nhân nào?",
+   "o": [
+    "Kytococcus sedentarius",
+    "Staphylococcus epidermidis",
+    "Propionibacterium acnes",
+    "Sphingomonas paucimobilis"
+   ],
+   "a": 0,
+   "e": "Tăng tiết mồ hôi lòng bàn chân gây úng mục chất sừng và tạo điều kiện thuận lợi cho nhiễm Kytococcus sedentarius gây bệnh tiêu sừng lõm thứ phát.",
+   "cap": "Hình 92-6: Tăng tiết mồ hôi lòng bàn chân cho thấy tình trạng úng mục chất sừng lòng bàn chân và bệnh tiêu sừng lõm thứ phát do nhiễm Kytococcus sedentarius.",
+   "ev": "Hình 92-6: Tăng tiết mồ hôi lòng bàn chân cho thấy tình trạng úng mục chất sừng lòng bàn chân và bệnh tiêu sừng lõm thứ phát do nhiễm Kytococcus sedentarius."
+  },
+  {
+   "id": "c092_08",
+   "img": "c092_08",
+   "kind": "lamsang",
+   "q": "Biểu hiện giọt mồ hôi đọng trên mũi và nhân trung kèm mụn nước và ban đỏ nhẹ ở sống mũi trên một phụ nữ trẻ là đặc trưng của rối loạn nào?",
+   "o": [
+    "Hội chứng Frey",
+    "Rôm sảy apocrine",
+    "Chuyển sản gai - ống tuyến eccrine",
+    "Hạt đỏ ở mũi (Granulosis rubra nasi)"
+   ],
+   "a": 3,
+   "e": "Hạt đỏ ở mũi đặc trưng bởi tăng tiết mồ hôi khu trú với các giọt mồ hôi đọng trên mũi và nhân trung, kèm nhiều mụn nước và ban đỏ nhẹ ở sống mũi.",
+   "cap": "Hình 92-8: Hạt đỏ ở mũi ở một phụ nữ trẻ cho thấy tình trạng tăng tiết mồ hôi khu trú với các giọt mồ hôi đọng trên mũi và nhân trung cùng với nhiều mụn nước và ban đỏ nhẹ ở sống mũi. Được phép cung cấp bởi BS. E.P. Burova, Bedford Hospital, Vương quốc Anh.",
+   "ev": "Hình 92-8: Hạt đỏ ở mũi ở một phụ nữ trẻ cho thấy tình trạng tăng tiết mồ hôi khu trú với các giọt mồ hôi đọng trên mũi và nhân trung cùng với nhiều mụn nước và ban đỏ nhẹ ở sống mũi."
+  },
+  {
+   "id": "c092_09",
+   "img": "c092_09",
+   "kind": "lamsang",
+   "q": "Ở bệnh nhân có đồng tử trương lực bất đối xứng kèm vô mồ hôi lan rộng, vùng da chuyển sang màu đỏ khi rắc bột Edicol ponceau thể hiện hiện tượng gì trong hội chứng Ross?",
+   "o": [
+    "Vùng da đã mất hoàn toàn tuyến eccrine do teo xơ",
+    "Vùng tuyến eccrine còn phân bố thần kinh bị tăng tiết mồ hôi bù trừ",
+    "Vùng tăng tiết mồ hôi apocrine kèm bài xuất lipofuscin",
+    "Vùng viêm tuyến mồ hôi eccrine do thâm nhiễm bạch cầu trung tính"
+   ],
+   "a": 1,
+   "e": "Trong hội chứng Ross, phần lớn da bị vô mồ hôi nhưng các vùng tuyến eccrine còn phân bố thần kinh sẽ tăng tiết mồ hôi bù trừ; bột Edicol ponceau chuyển sang màu đỏ khi ngậm nước giúp chứng minh vùng tăng tiết mồ hôi này.",
+   "cap": "Hình 92-9: Hội chứng Ross. (a) Đồng tử trương lực, bất đối xứng và có bờ không đều. (b) Hầu hết vùng da bị vô mồ hôi nhưng các vùng tuyến eccrine còn được phân bố thần kinh còn lại cho thấy tình trạng tăng tiết mồ hôi bù trừ (được chứng minh bằng bột Edicol ponceau, chuyển sang màu đỏ khi ngậm nước).",
+   "ev": "Hầu hết vùng da bị vô mồ hôi nhưng các vùng tuyến eccrine còn được phân bố thần kinh còn lại cho thấy tình trạng tăng tiết mồ hôi bù trừ (được chứng minh bằng bột Edicol ponceau, chuyển sang màu đỏ khi ngậm nước)."
+  },
+  {
+   "id": "c092_12",
+   "img": "c092_12",
+   "kind": "giaiphaubenh",
+   "q": "Hình ảnh mô bệnh học nhuộm H&E cho thấy các tuyến được lót bởi tế bào có bào tương ưa eosin phong phú và chất tiết dạng \"ngắt ngọn\" là đặc điểm của cấu trúc nào?",
+   "o": [
+    "Ống bài xuất tuyến eccrine",
+    "Đơn vị ống mồ hôi nội biểu bì",
+    "Các tuyến apocrine bình thường",
+    "Chuyển sản gai - ống tuyến eccrine"
+   ],
+   "a": 2,
+   "e": "Các tuyến apocrine bình thường trên nhuộm H&E được lót bởi các tế bào có bào tương ưa eosin phong phú và các chất tiết dạng \"ngắt ngọn\".",
+   "cap": "Hình 92-12: Các tuyến apocrine bình thường được lót bởi các tế bào có bào tương ưa eosin phong phú và các chất tiết dạng \"ngắt ngọn\". Độ phóng đại 40 × (nhuộm H&E). Được phép cung cấp bởi BS. Arti Bakshi, Liverpool University Hospitals NHS Foundation Trust, Vương quốc Anh.",
+   "ev": "Hình 92-12: Các tuyến apocrine bình thường được lót bởi các tế bào có bào tương ưa eosin phong phú và các chất tiết dạng \"ngắt ngọn\"."
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+  "ch": 121,
+  "section": 11,
+  "title_vi": "Biểu hiện da của ngộ độc kim loại",
+  "title_en": "Dermatological Manifestations of Metal Poisoning",
+  "src": "Rook 10th ed (bản dịch VN)",
+  "updated": "2026-11-29",
+  "objectives": [
+    "Nhận biết biểu hiện da của ngộ độc antimon và asen",
+    "Nhận biết biểu hiện da của ngộ độc chì, thủy ngân, vàng và bạc",
+    "Biết các xét nghiệm và ngưỡng đánh giá ngộ độc asen",
+    "Nêu nguyên tắc điều trị thải kim loại (BAL, DMPS) trong ngộ độc asen cấp",
+    "Nhận diện tổn thương tiền ác tính do asen mạn"
+  ],
+  "read": [
+    {
+      "t": "Antimon"
+    },
+    {
+      "t": "Asen"
+    },
+    {
+      "t": "Vàng"
+    },
+    {
+      "t": "Chì"
+    },
+    {
+      "t": "Thủy ngân"
+    },
+    {
+      "t": "Selen và bạc"
+    },
+    {
+      "t": "Thallium"
+    }
+  ],
+  "points": [
+    {
+      "q": "Ngộ độc antimon cấp biểu hiện da thế nào?",
+      "a": "Phát ban mụn mủ đóng vảy giống thủy đậu sau phơi nhiễm cấp; có thể có nốt ở môi, nướu."
+    },
+    {
+      "q": "Nốt antimon và xử trí?",
+      "a": "Giống rôm sảy đỏ, gần tuyến mồ hôi và bã nhờn; môi trường mát giúp biến mất trong 2 tuần."
+    },
+    {
+      "q": "Ngộ độc asen cấp biểu hiện?",
+      "a": "Rụng tóc, loét miệng dạng herpes, vã mồ hôi nhiều; viêm da cấp có thể tạo bọng nước."
+    },
+    {
+      "q": "Đường Mees gợi ý gì?",
+      "a": "Dải trắng ngang trên móng, xuất hiện trong ngộ độc asen (và thallium)."
+    },
+    {
+      "q": "Ngộ độc asen mạn và dày sừng?",
+      "a": "Dày sừng dạng chấm ở lòng bàn tay, chân sau khoảng 2 năm, có bản chất tiền ác tính."
+    },
+    {
+      "q": "Ngưỡng xét nghiệm asen nước tiểu 24 giờ?",
+      "a": "Dương tính khi vượt 50 μg/L, 100 μg/g creatinine hoặc 100 μg tổng lượng asen."
+    },
+    {
+      "q": "Thải kim loại trong ngộ độc asen cấp?",
+      "a": "BAL tiêm bắp kết hợp DMPS truyền tĩnh mạch, sau đó DMPS uống dài hạn."
+    },
+    {
+      "q": "Vàng và dấu hiệu cảnh báo?",
+      "a": "Ngứa khu trú hoặc toàn thân là dấu hiệu cảnh báo nguy cơ ngộ độc vàng."
+    },
+    {
+      "q": "Sắc da chì là gì?",
+      "a": "Sắc da chì dạng sáp kèm xanh xao, đặc trưng ngộ độc chì mạn tính."
+    },
+    {
+      "q": "Ngoại ban do thủy ngân?",
+      "a": "Đỏ da hình chữ V ở mặt trong hai đùi, kèm ban xuất huyết và mụn mủ."
+    },
+    {
+      "q": "Kem tẩy trắng chứa thủy ngân?",
+      "a": "Dùng mạn tính gây tăng sắc tố xám đá phiến ở mặt và các nếp gấp."
+    },
+    {
+      "q": "Nhiễm bạc giác mạc do đâu?",
+      "a": "Thuốc nhỏ mắt chứa bạc; tỷ lệ mắc giảm vì phần lớn đã ngừng sử dụng."
+    },
+    {
+      "q": "Đường Burton gợi ý gì?",
+      "a": "Đường xanh mờ ở bờ nướu do chì sulfit lắng đọng, gặp trong ngộ độc chì."
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Công nhân xưởng sản xuất hợp chất antimon bị phơi nhiễm cấp, nổi phát ban mụn mủ đóng vảy tiết giống thủy đậu. Chẩn đoán phù hợp nhất là:",
+      "o": [
+        "Thủy đậu nguyên phát",
+        "Herpes zoster",
+        "Ngộ độc antimon cấp",
+        "Viêm nang lông do tụ cầu"
+      ],
+      "a": 2,
+      "e": "Phơi nhiễm antimon cấp gây phát ban mụn mủ đóng vảy giống thủy đậu, cần nghĩ đến ngộ độc kim loại khi có tiếp xúc nghề nghiệp.",
+      "kp": 0,
+      "lvl": "apdung",
+      "ev": "Phơi nhiễm cấp tính dẫn đến phát ban dạng mụn mủ kèm đóng vảy tiết giống như thủy đậu (varicella)."
+    },
+    {
+      "q": "Người làm việc gần lò nung antimon có các nốt đỏ dạng mụn mủ ở thân, trông giống rôm sảy đỏ. Xử trí nào giúp các nốt này biến mất?",
+      "o": [
+        "Chuyển đến môi trường mát hơn, ban biến mất trong vòng 2 tuần",
+        "Corticoid toàn thân liều cao kéo dài",
+        "Cắt bỏ từng nốt",
+        "Kháng sinh uống liều cao trong 3 tháng"
+      ],
+      "a": 0,
+      "e": "Nốt antimon giống rôm sảy đỏ và biến mất trong khoảng 2 tuần khi ở môi trường mát hơn.",
+      "kp": 1,
+      "lvl": "hieu",
+      "ev": "Môi trường mát mẻ hơn sẽ giúp ban biến mất trong vòng 2 tuần [4]."
+    },
+    {
+      "q": "Nam 45 uống nhầm thuốc thảo dược chứa kim loại, sau vài giờ có loét miệng dạng herpes và vã mồ hôi nhiều; tuần sau tóc rụng. Chẩn đoán nghĩ đến nhất là:",
+      "o": [
+        "Hội chứng Stevens–Johnson",
+        "Hội chứng Cushing do thuốc",
+        "Viêm miệng herpes nguyên phát",
+        "Ngộ độc asen cấp"
+      ],
+      "a": 3,
+      "e": "Rụng tóc, loét miệng dạng herpes và vã mồ hôi là đặc điểm của ngộ độc asen cấp.",
+      "kp": 2,
+      "lvl": "apdung",
+      "ev": "Các đặc điểm ngộ độc cấp tính bao gồm rụng tóc, loét miệng dạng herpes và toát mồ hôi nhiều (diaphoresis - trạng thái vã mồ hôi lan tỏa)."
+    },
+    {
+      "q": "Nam 50 tuổi có tiền sử tiếp xúc asen lâu năm, khám thấy các dải trắng nằm ngang trên nhiều móng tay. Gợi ý nhất là:",
+      "o": [
+        "Nấm móng do Trichophyton",
+        "Ngộ độc asen",
+        "Vảy nến móng",
+        "Viêm móng mạn do chấn thương"
+      ],
+      "a": 1,
+      "e": "Đường Mees (dải trắng ngang trên móng) xuất hiện trong ngộ độc asen.",
+      "kp": 3,
+      "lvl": "apdung",
+      "ev": "Các đường Mees là những dải màu trắng nằm ngang trên móng (lychonychia dạng vân ngang - transverse striate leukonychia) xuất hiện trong ngộ độc asen."
+    },
+    {
+      "q": "Nông dân uống nước giếng nhiễm asen khoảng 2 năm, nay có nhiều sẩn dày sừng rải rác ở lòng bàn tay. Điều cần lưu ý nhất khi theo dõi là:",
+      "o": [
+        "Chỉ là dày sừng do nghề nghiệp, không cần theo dõi",
+        "Tổn thương có bản chất tiền ác tính, cần theo dõi",
+        "Viêm da cơ địa mạn, dùng corticoid",
+        "Nấm kẽ lòng bàn tay, dùng thuốc chống nấm"
+      ],
+      "a": 1,
+      "e": "Dày sừng do asen ở lòng bàn tay, chân xuất hiện sau khoảng 2 năm và có bản chất tiền ác tính.",
+      "kp": 4,
+      "lvl": "apdung",
+      "ev": "Các đặc điểm của ngộ độc asen mạn tính bao gồm dày sừng do asen (arsenical keratoses) ở lòng bàn tay và lòng bàn chân, thường xuất hiện sau khoảng 2 năm và có bản chất tiền ác tính (Hình 121-2 và Hình 121-3)."
+    },
+    {
+      "q": "Bệnh nhân nghi ngờ ngộ độc asen mạn cần xét nghiệm nước tiểu 24 giờ. Kết quả được coi là dương tính khi asen vượt:",
+      "o": [
+        "5 μg/L",
+        "500 μg/L",
+        "1000 μg/L",
+        "50 μg/L"
+      ],
+      "a": 3,
+      "e": "Nước tiểu 24 giờ được coi là dương tính khi asen vượt 50 μg/L, 100 μg/g creatinine hoặc 100 μg tổng lượng.",
+      "kp": 5,
+      "lvl": "nho",
+      "ev": "Xét nghiệm nước tiểu 24 giờ đáng tin cậy hơn và được coi là dương tính nếu nồng độ asen vượt quá 50 μg/L, 100 μg/g creatinine hoặc 100 μg tổng lượng asen [1]."
+    },
+    {
+      "q": "Bệnh nhân ngộ độc asen cấp đang nằm viện cần thuốc thải kim loại. Phác đồ được mô tả gồm:",
+      "o": [
+        "BAL tiêm bắp kết hợp DMPS truyền tĩnh mạch, sau đó DMPS uống",
+        "EDTA truyền tĩnh mạch đơn độc trong một ngày",
+        "Penicillamine uống đơn độc kéo dài",
+        "Deferoxamine truyền tĩnh mạch đơn độc"
+      ],
+      "a": 0,
+      "e": "Ngộ độc asen cấp được điều trị bằng BAL tiêm bắp kết hợp DMPS truyền tĩnh mạch, tiếp theo là DMPS uống dài hạn.",
+      "kp": 6,
+      "lvl": "apdung",
+      "ev": "Ngộ độc asen cấp tính được điều trị bằng BAL 5 mg/kg với liều tối đa 300 mg tiêm bắp kết hợp với acid 2,3-dimercaptopropan sulfonic (DMPS) truyền tĩnh mạch, tiếp theo là đơn trị liệu dài hạn bằng DMPS đường uống [17,18]."
+    },
+    {
+      "q": "Bệnh nhân viêm khớp dạng thấp đang tiêm vàng bắt đầu ngứa toàn thân kèm ban da. Dấu hiệu này nên được xem là:",
+      "o": [
+        "Đáp ứng bình thường, tiếp tục liều",
+        "Dấu hiệu nhiễm nấm da toàn thân",
+        "Cảnh báo nguy cơ ngộ độc vàng",
+        "Tác dụng phụ nhẹ không cần theo dõi"
+      ],
+      "a": 2,
+      "e": "Ngứa khu trú hoặc toàn thân khi dùng vàng là dấu hiệu cảnh báo nguy cơ ngộ độc, cần đánh giá lại điều trị.",
+      "kp": 7,
+      "lvl": "apdung",
+      "ev": "Ngứa khu trú hoặc toàn thân là một dấu hiệu cảnh báo quan trọng về nguy cơ ngộ độc."
+    },
+    {
+      "q": "Nam 40 làm việc xưởng sản xuất ắc quy nhiều năm, da xanh xao màu sáp. Hướng nghĩ đến nhất là:",
+      "o": [
+        "Thiếu máu do thiếu sắt",
+        "Ngộ độc vàng mạn",
+        "Ngộ độc bạc (argyria)",
+        "Ngộ độc chì mạn tính"
+      ],
+      "a": 3,
+      "e": "Sắc da chì dạng sáp kèm xanh xao là đặc điểm của ngộ độc chì mạn tính.",
+      "kp": 8,
+      "lvl": "apdung",
+      "ev": "Ngộ độc chì mạn tính dẫn đến 'sắc da chì' ('lead hue') dạng sáp điển hình kèm theo xanh xao trên da."
+    },
+    {
+      "q": "Nữ 35 có đỏ da hình chữ V ở cả hai mặt trong đùi, kèm ban xuất huyết và mụn mủ, trước đó từng dùng nhiệt kế thủy ngân. Chẩn đoán nghĩ đến nhất là:",
+      "o": [
+        "Ban vùng kẽ do nấm",
+        "Ngoại ban do thủy ngân",
+        "Viêm da tiếp xúc với chì",
+        "Hội chứng SDRIFE"
+      ],
+      "a": 1,
+      "e": "Đỏ da hình chữ V ở mặt trong hai đùi là kiểu ngoại ban do thủy ngân đã được mô tả.",
+      "kp": 9,
+      "lvl": "apdung",
+      "ev": "Mười lăm bệnh nhân đã được mô tả với tình trạng đỏ da hình tam giác ngược hoặc hình chữ V điển hình liên quan đến cả hai mặt trong đùi."
+    },
+    {
+      "q": "Phụ nữ dùng kem tẩy trắng da không rõ nguồn gốc nhiều năm, nay có mảng xám đá phiến ở mặt và các nếp gấp. Nguyên nhân nghĩ đến nhất là:",
+      "o": [
+        "Kem chứa thủy ngân",
+        "Nám da do nội tiết",
+        "Kem chứa corticoid mạnh",
+        "Bạc tích tụ do thuốc nhỏ mắt"
+      ],
+      "a": 0,
+      "e": "Kem tẩy trắng chứa thủy ngân dùng lâu dài có thể gây tăng sắc tố màu xám đá phiến ở mặt và các nếp gấp.",
+      "kp": 10,
+      "lvl": "apdung",
+      "ev": "Việc bôi mạn tính các loại kem chứa thủy ngân dùng làm chất tẩy trắng da có thể nghịch lý dẫn đến sự tích tụ hợp chất thủy ngân trong da, gây ra tình trạng tăng sắc tố màu xám đá phiến (slate grey)."
+    },
+    {
+      "q": "Nam 60 tuổi dùng thuốc nhỏ mắt kéo dài nhiều năm, khám thấy lắng đọng màu xám ở giác mạc. Chẩn đoán gợi ý là:",
+      "o": [
+        "Nhiễm bạc giác mạc (corneal argyrosis)",
+        "Vòng giác mạc do tăng lipid máu",
+        "Lắng đọng chì dạng đường viền",
+        "Thoái hóa giác mạc dạng dải do canxi"
+      ],
+      "a": 0,
+      "e": "Nhiễm bạc giác mạc (corneal argyrosis) do thuốc nhỏ mắt chứa bạc.",
+      "kp": 11,
+      "lvl": "apdung",
+      "ev": "Nhiễm bạc giác mạc (corneal argyrosis) là do sử dụng thuốc nhỏ mắt chứa bạc."
+    },
+    {
+      "q": "Thợ sửa ắc quy có đường xanh mờ sát bờ nướu răng. Dấu hiệu này gợi ý:",
+      "o": [
+        "Ngộ độc thủy ngân cấp",
+        "Ngộ độc chì",
+        "Ngộ độc asen mạn",
+        "Thiếu vitamin C gây viêm nướu"
+      ],
+      "a": 1,
+      "e": "Đường Burton là đường xanh mờ ở bờ nướu do chì sulfit lắng đọng, gặp trong ngộ độc chì.",
+      "kp": 12,
+      "lvl": "hieu",
+      "ev": "Đường viền chì Burton (Burton's lead line) là một đường màu hơi xanh trên bờ viền nướu răng, quan sát thấy trong ngộ độc chì, và là do sự lắng đọng của chì sulfit sinh ra từ phản ứng giữa lưu huỳnh của hệ vi sinh vật miệng và chì [10]."
+    },
+    {
+      "q": "Nam 48 tuổi nghi ngộ độc asen cấp, nổi sẩn đỏ ngứa, có bọng nước. Diễn tiến nặng có thể gặp là:",
+      "o": [
+        "Đỏ da toàn thân",
+        "Pemphigus thực vật",
+        "Vảy nến mủ toàn thân",
+        "Hoại tử mỡ dưới da"
+      ],
+      "a": 0,
+      "e": "Viêm da do asen cấp là sẩn đỏ ngứa, có thể có bọng nước và dẫn đến đỏ da toàn thân.",
+      "kp": 5,
+      "lvl": "hieu",
+      "ev": "Viêm da do asen cấp tính là một đợt bùng phát sẩn màu đỏ, ngứa, có thể tạo bọng nước và có thể dẫn đến đỏ da toàn thân [6]."
+    }
+  ],
+  "imgq": [
+    {
+      "id": "c121_01",
+      "img": "c121_01",
+      "kind": "lamsang",
+      "q": "Hình cho thấy các đường Mees do hóa trị liệu trên móng. Tổn thương móng này gợi ý điều gì?",
+      "o": [
+        "Nấm móng trắng bề mặt",
+        "Vảy nến móng dạng dầu",
+        "Bệnh Darier",
+        "Tác dụng phụ của hóa trị liệu lên móng"
+      ],
+      "a": 3,
+      "e": "Chú thích ghi các đường Mees do hóa trị liệu trên móng.",
+      "cap": "Hình 121-1: Các đường Mees do hóa trị liệu. Nguồn: Yannick Trottier/Wikimedia Commons/CC BY-SA 3.0.",
+      "ev": "Hình 121-1: Các đường Mees do hóa trị liệu. Nguồn: Yannick Trottier/Wikimedia Commons/CC BY-SA 3.0."
+    },
+    {
+      "id": "c121_02",
+      "img": "c121_02",
+      "kind": "lamsang",
+      "q": "Hình cho thấy nhiều tổn thương dày sừng dạng chấm rải rác ở lòng bàn tay. Nguyên nhân được nêu là:",
+      "o": [
+        "Phơi nhiễm asen mạn tính",
+        "Phơi nhiễm chì cấp",
+        "Phơi nhiễm thủy ngân dạng hơi",
+        "Dùng vàng đường tiêm"
+      ],
+      "a": 0,
+      "e": "Chú thích ghi nhiều tổn thương dày sừng dạng chấm rải rác ở lòng bàn tay do phơi nhiễm asen mạn tính.",
+      "cap": "Hình 121-2: Nhiều tổn thương dày sừng dạng chấm rải rác ở lòng bàn tay do phơi nhiễm asen mạn tính. Kính biếu của BS. S. Evans.",
+      "ev": "Hình 121-2: Nhiều tổn thương dày sừng dạng chấm rải rác ở lòng bàn tay do phơi nhiễm asen mạn tính. Kính biếu của BS. S. Evans."
+    },
+    {
+      "id": "c121_03",
+      "img": "c121_03",
+      "kind": "lamsang",
+      "q": "Hình cho thấy vảy da lan tỏa và dày sừng ở lòng bàn chân. Nguyên nhân được nêu là:",
+      "o": [
+        "Ngộ độc chì cấp",
+        "Ngộ độc asen mạn tính",
+        "Ngộ độc vàng",
+        "Nhiễm nấm da mạn tính"
+      ],
+      "a": 1,
+      "e": "Chú thích: vảy da lan tỏa và dày sừng ở lòng bàn chân trong ngộ độc asen mạn tính.",
+      "cap": "Hình 121-3: Vảy da lan tỏa và dày sừng ở lòng bàn chân trong ngộ độc asen mạn tính. Kính biếu của BS. S. Evans.",
+      "ev": "Hình 121-3: Vảy da lan tỏa và dày sừng ở lòng bàn chân trong ngộ độc asen mạn tính. Kính biếu của BS. S. Evans."
+    }
+  ],
+  "gen": "claude-haiku+sonnet"
+}

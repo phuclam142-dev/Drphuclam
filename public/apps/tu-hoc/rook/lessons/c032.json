@@ -1,0 +1,419 @@
+{
+ "ch": 32,
+ "section": 3,
+ "title_vi": "Nhiễm nấm",
+ "title_en": "Fungal Infections",
+ "src": "Rook 10th ed (bản dịch VN)",
+ "updated": "2026-11-28",
+ "objectives": [
+  "Mô tả đặc điểm sinh học, xét nghiệm trực tiếp (KOH, đèn Wood) và nuôi cấy của nấm gây bệnh ở da",
+  "Nhận biết lang ben, nấm đen, trứng tóc và các bệnh do Malassezia",
+  "Phân loại các hội chứng nấm da (thân, da đầu, bàn chân, móng, biến đổi do steroid) và chọn thuốc phù hợp",
+  "Nhận biết các thể lâm sàng của bệnh Candida (niêm mạc, nếp gấp, móng, CMC)",
+  "Phân biệt các bệnh nấm dưới da (sporotrichosis, u nấm, chromoblastomycosis) và bệnh nấm hệ thống có biểu hiện da"
+ ],
+ "read": [
+  {
+   "t": "Đèn Wood, lấy bệnh phẩm và soi trực tiếp (Wood's light, collection of material, direct examination)"
+  },
+  {
+   "t": "Lang ben và viêm nang lông do Malassezia (Pityriasis versicolor, Malassezia folliculitis)"
+  },
+  {
+   "t": "Nấm đen, trứng tóc đen/trắng (Tinea nigra, black and white piedra)"
+  },
+  {
+   "t": "Sinh học dermatophyte và các kiểu xâm nhập sợi tóc (Dermatophyte biology, hair invasion)"
+  },
+  {
+   "t": "Thuốc kháng nấm và thất bại điều trị (Therapeutic agents, treatment failures)"
+  },
+  {
+   "t": "Nấm thân, nấm da đầu, nấm bàn chân, nấm bẹn (Tinea corporis, capitis, pedis, cruris)"
+  },
+  {
+   "t": "Nấm móng, nấm biến đổi do steroid, phản ứng ide (Onychomycosis, steroid-modified tinea, dermatophytide)"
+  },
+  {
+   "t": "Bệnh Candida (Candidosis): miệng, nếp gấp, sinh dục, móng, CMC"
+  },
+  {
+   "t": "Bệnh nấm dưới da (Subcutaneous mycoses): sporotrichosis, u nấm, chromoblastomycosis"
+  },
+  {
+   "t": "Bệnh nấm hệ thống (Systemic mycoses): histoplasmosis, blastomycosis, cryptococcosis, Talaromyces"
+  }
+ ],
+ "points": [
+  {
+   "q": "Huỳnh quang dưới đèn Wood: tác nhân nào cho màu gì, và tác nhân nào không phát huỳnh quang?",
+   "a": "Microsporum (M. audouinii, M. canis): tóc xanh lá rực rỡ; T. schoenleinii: xanh lá nhạt hơn; nhiễm endothrix (T. tonsurans, T. violaceum): không phát huỳnh quang; lang ben: vảy huỳnh quang vàng; erythrasma: hồng san hô. Nhổ tóc nguyên gốc để xét nghiệm, tóc cắt là không phù hợp."
+  },
+  {
+   "q": "Lang ben (Malassezia): tác nhân, hình ảnh KOH, chẩn đoán phân biệt, điều trị? Viêm nang lông Malassezia khác gì?",
+   "a": "Chủ yếu M. globosa; KOH: sợi nấm thô ngắn + nấm men tròn thành dày ('mì Ý và thịt viên'); không có vảy ở bạch biến/rám má; erythrasma huỳnh quang hồng. Bước 1: azole/terbinafine/selenium sulphide bôi 2–3 tuần; ngoan cố: itraconazole 200 mg/ngày x5 ngày; tái sắc tố mất nhiều tháng, tái phát thường gặp. Viêm nang lông Malassezia: sẩn-mụn mủ ngứa ở vai/lưng, đáp ứng tốt itraconazole uống."
+  },
+  {
+   "q": "Nấm đen (tinea nigra) và trứng tóc (piedra): tác nhân, biểu hiện, điều trị?",
+   "a": "Tinea nigra: Hortaea werneckii, dát nâu-đen không vảy ở lòng bàn tay, azole bôi. Trứng tóc đen: Piedraia hortae, nốt cứng đen trên tóc, cạo/cắt tóc. Trứng tóc trắng: Trichosporon, nốt mềm trắng-nâu ở râu/ria/sinh dục, cạo/cắt tóc. Cả hai piedra đều chỉ ở thân tóc."
+  },
+  {
+   "q": "Các kiểu xâm nhập sợi tóc của dermatophyte và tác nhân tương ứng?",
+   "a": "Ectothrix bào tử nhỏ (Microsporum, huỳnh quang +); ectothrix bào tử lớn (T. verrucosum, T. mentagrophytes); endothrix (T. tonsurans, T. violaceum: bào tử đốt lấp đầy thân tóc, gãy sát da, không huỳnh quang); favus (T. schoenleinii: đường hầm khí trong tóc). Dermatophyte chỉ ở lớp sừng, ưa keratin."
+  },
+  {
+   "q": "Nấm thân (tinea corporis): đặc điểm lâm sàng, tác nhân chính và điều trị, kể cả thể kháng terbinafine?",
+   "a": "Tổn thương tròn, bờ gồ cao, lành trung tâm ở da không lông; hay gặp T. rubrum, T. indotineae, M. canis. Khu trú: terbinafine/azole bôi 2–4 tuần; lan rộng: terbinafine uống 250 mg/ngày 2–3 tuần hoặc itraconazole. T. indotineae (kháng terbinafine do đột biến squalene epoxidase): itraconazole liều cao + thuốc bôi >2 tháng. Tinea imbricata do T. concentricum: vòng đồng tâm."
+  },
+  {
+   "q": "Nấm da đầu: các thể lâm sàng, tác nhân và điều trị?",
+   "a": "Chủ yếu ở trẻ em. Ectothrix bào tử nhỏ: mảng rụng tóc tròn, vảy mịn, huỳnh quang. Endothrix: chấm đen, ít viêm. Kerion: khối viêm đau, tóc lỏng, hạch, hay do loài ưa động vật (T. verrucosum). Favus: scutula vàng, rụng tóc sẹo. Phải điều trị toàn thân: terbinafine tốt cho Trichophyton, griseofulvin cho Microsporum; tự khỏi ở tuổi dậy thì."
+  },
+  {
+   "q": "Nấm bàn chân/bàn tay: các thể và tác nhân?",
+   "a": "Tác nhân: T. rubrum, T. interdigitale, E. floccosum. Thể kẽ ngón (phổ biến nhất); thể khô kiểu moccasin do T. rubrum (thường kèm nấm móng); thể bọng nước do T. interdigitale. Nấm bàn tay thường một bên, kèm nấm bàn chân. Thể khô: terbinafine 250 mg/ngày 2 tuần hoặc itraconazole. Là yếu tố nguy cơ viêm mô tế bào ở bệnh nhân phù bạch huyết."
+  },
+  {
+   "q": "Nấm móng do dermatophyte: các thể, phân biệt với vảy nến và điều trị?",
+   "a": "DLSO phổ biến nhất (bờ tự do, T. rubrum); SO ít gặp (mảng trắng bột, dễ cạo); PSO gắn với suy giảm miễn dịch/AIDS; endonyx (T. soudanense); loạn dưỡng toàn bộ. Rỗ móng nhỏ mịn và giọt dầu gợi vảy nến. Soi KOH cần thiết (nuôi cấy hay thất bại). Terbinafine 250 mg/ngày: 6 tuần (móng tay), 3 tháng (móng chân), hoặc itraconazole xung."
+  },
+  {
+   "q": "Nấm da biến đổi do steroid (tinea incognito): đặc điểm và xử trí?",
+   "a": "Steroid làm giảm viêm/vảy nhưng nấm vẫn tiến triển: bờ gồ mờ, vài nốt, teo da, giãn mạch, rạn; vị trí: bẹn, cẳng chân, mặt, bàn tay. Tái phát khi ngừng. Ngừng thuốc vài ngày làm bùng phát vảy giúp cạo mẫu. Điều trị bằng liệu pháp uống (terbinafine/itraconazole), giảm steroid dần."
+  },
+  {
+   "q": "Phản ứng dị ứng nấm da (ide): định nghĩa, tiêu chuẩn và thể lâm sàng?",
+   "a": "Phát ban ở xa, không nấm, do đáp ứng dị ứng với ổ nhiễm viêm mạnh (thường kerion do T. verrucosum). Tiêu chuẩn: nhiễm nấm da viêm đã chứng minh; phát ban xa không có nấm; tự hết khi ổ nhiễm lắng. Thể: sẩn quanh nang lông đối xứng, giống tổ đỉa ở bàn tay (từ nấm bàn chân viêm cấp), hồng ban nút."
+  },
+  {
+   "q": "Candida ở da nếp gấp, âm hộ-âm đạo, quy đầu và quanh móng: đặc điểm và điều trị?",
+   "a": "Viêm kẽ: đỏ ẩm sâu trong nếp, bờ không đều, mụn mủ vệ tinh; kem azole/polyene ~2 tuần + giữ khô. VVC: ngứa, dịch trắng đặc; fluconazole 150 mg liều đơn. Viêm quy đầu: nghĩ đến đái tháo đường. Viêm quanh móng: ngâm nước, nếp móng sưng đỏ mất biểu bì; azole tại chỗ kéo dài + steroid trung bình, itraconazole/fluconazole."
+  },
+  {
+   "q": "Candida niêm mạc miệng và Candida da-niêm mạc mạn tính (CMC)?",
+   "a": "Giả mạc cấp (tưa): mảng trắng bóc được, nền đỏ; hồng ban cấp (kháng sinh); viêm miệng do răng giả (hồng ban mạn); thể mảng mạn không bóc được, cần sinh thiết loại bạch sản, hút thuốc. Điều trị: nystatin/miconazole tại chỗ; ức chế miễn dịch: fluconazole/itraconazole. CMC: tưa dai dẳng, móng; AIRE (APECED: suy cận giáp + suy thượng thận), STAT1, CARD9; sàng lọc nội tiết, thymoma ở người lớn."
+  },
+  {
+   "q": "Sporotrichosis: cơ chế mắc, thể lâm sàng, mô bệnh học, điều trị?",
+   "a": "Sporothrix nấm lưỡng hình, cấy qua vết đâm (gai, dằm). Thể bạch huyết-da phổ biến (chuỗi nốt dọc bạch huyết ở chi trên); thể cố định; toàn thân hiếm (nghiện rượu, AIDS). DDx: M. marinum, leishmania. Mô học: u hạt, thể hình sao, ít vi sinh vật. Itraconazole 100–200 mg/ngày hoặc terbinafine ≥3 tháng; kali iodid; amphotericin B cho thể toàn thân."
+  },
+  {
+   "q": "U nấm (mycetoma): định nghĩa, phân biệt eumycetoma/actinomycetoma, điều trị?",
+   "a": "Nhiễm trùng mạn khu trú với hạt trong áp xe + đường dò, thường bàn chân, phá hủy xương; nhiễm sau chấn thương đâm. Hạt đen luôn do nấm; hạt đỏ do xạ khuẩn; sợi nấm 2–6 μm (nấm) so với 0,5–1 μm (xạ khuẩn). Actinomycetoma: dapsone/co-trimoxazole + streptomycin hoặc rifampicin. Eumycetoma: azole (M. mycetomatis nhạy ketoconazole) rồi phẫu thuật; cắt cụt khi nặng."
+  },
+  {
+   "q": "Bệnh nấm da nhiễm sắc tố (chromoblastomycosis): đặc điểm và điều trị?",
+   "a": "Nấm có sắc tố cấy qua chấn thương (Fonsecaea, Phialophora, Cladophialophora); mảng sùi/như mụn cóc chậm ở bàn chân-cẳng chân; mô học tế bào hạt gạch (muriform, nâu, phân đôi nhiều mặt phẳng); biến chứng phù chân voi, SCC. Itraconazole 200 mg/ngày hoặc terbinafine 250 mg/ngày đến khi lành; áp nhiệt/phẫu thuật cho tổn thương nhỏ."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bé trai 7 tuổi có mảng rụng tóc tròn, vảy mịn, nhiều sợi tóc gãy ngang màu xám xỉn. Soi đèn Wood trong phòng tối thấy huỳnh quang xanh lá cây rực rỡ ở tóc. Tác nhân nhiều khả năng nhất là gì?",
+   "o": [
+    "Trichophyton tonsurans",
+    "Trichophyton violaceum",
+    "Microsporum canis",
+    "Trichophyton rubrum"
+   ],
+   "a": 2,
+   "e": "Microsporum (M. canis, M. audouinii) xâm nhập ectothrix và cho huỳnh quang xanh lá rực rỡ. T. tonsurans và T. violaceum là endothrix, không phát huỳnh quang. T. rubrum hiếm khi xâm nhập tóc.",
+   "kp": 0,
+   "lvl": "apdung",
+   "ev": "Tóc bị nhiễm bởi các loài này tạo ra huỳnh quang màu xanh lá cây rực rỡ, dễ dàng nhận biết trong phòng tối."
+  },
+  {
+   "q": "Nam 25 tuổi, sau chuyến du lịch vùng nhiệt đới xuất hiện các dát giảm sắc tố ranh giới rõ ở thân trên và cánh tay, có vảy mịn khi cạo. Soi KOH thấy hệ sợi nấm thô ngắn cùng nấm men hình cầu thành dày ('mì Ý và thịt viên'). Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Bạch biến",
+    "Lang ben",
+    "Vảy phấn hồng",
+    "Nấm thân do dermatophyte"
+   ],
+   "a": 1,
+   "e": "Hình ảnh sợi nấm thô ngắn + nấm men tròn là đặc trưng của lang ben do Malassezia. Bạch biến không có vảy; vảy phấn hồng và nấm thân viêm nhiều hơn và không có vảy mịn đồng đều như lang ben.",
+   "kp": 1,
+   "lvl": "apdung",
+   "ev": "Hình ảnh đặc trưng trên kính hiển vi đã được ví như 'mì Ý và thịt viên' ('spaghetti and meatballs') hoặc 'chuối và nho' ('bananas and grapes')."
+  },
+  {
+   "q": "Một bệnh nhân từng đi du lịch Caribe có dát nâu-đen ranh giới rõ, không vảy, không triệu chứng ở lòng bàn tay. Soi KOH thấy sợi nấm nâu có vách ngăn. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Lang ben",
+    "Bớt nối",
+    "Nấm đen (tinea nigra)",
+    "Bệnh Addison"
+   ],
+   "a": 2,
+   "e": "Dát đen không vảy ở lòng bàn tay với sợi nấm nâu có vách là tinea nigra (Hortaea werneckii). Lang ben có vảy; bớt nối và Addison cần phân biệt nhưng không có sợi nấm trên soi KOH.",
+   "kp": 2,
+   "lvl": "apdung",
+   "ev": "Nấm đen (tinea nigra) là một bệnh nhiễm nấm nông, không triệu chứng do Hortaea werneckii gây ra. Bệnh thường ảnh hưởng đến da lòng bàn tay và được đặc trưng bởi các mảng dát tăng sắc tố đậm màu, không có vảy."
+  },
+  {
+   "q": "Soi KOH tóc nhổ của một trẻ có các mảng rụng tóc ít viêm cho thấy sợi nấm phân mảnh thành bào tử đốt lấp đầy hoàn toàn bên trong thân tóc; tóc gãy sát da đầu, đèn Wood âm tính. Tác nhân thường gặp nhất?",
+   "o": [
+    "M. audouinii",
+    "M. canis",
+    "T. verrucosum",
+    "T. tonsurans"
+   ],
+   "a": 3,
+   "e": "Kiểu endothrix (bào tử đốt lấp đầy thân tóc, không huỳnh quang, chấm đen) do T. tonsurans/T. violaceum. M. audouinii và M. canis gây ectothrix bào tử nhỏ có huỳnh quang; T. verrucosum gây ectothrix bào tử lớn.",
+   "kp": 3,
+   "lvl": "apdung",
+   "ev": "T. tonsurans và T. violaceum, cùng một số loài khác, tạo ra kiểu xâm nhập sợi tóc phát nấm nội sợi (endothrix)"
+  },
+  {
+   "q": "Nam 35 tuổi từ Ấn Độ có các mảng đỏ lan rộng ở bẹn và thân, tróc vảy đồng tâm, không đáp ứng đợt terbinafine chuẩn; soi KOH thấy sợi nấm. Hướng điều trị phù hợp nhất?",
+   "o": [
+    "Terbinafine uống 250 mg/ngày trong 2 tuần",
+    "Griseofulvin 1 g/ngày trong 4 tuần",
+    "Fluconazole 150 mg mỗi tuần trong 2 tuần",
+    "Itraconazole 200 mg/ngày kèm thuốc bôi trên 2 tháng"
+   ],
+   "a": 3,
+   "e": "Chủng T. indotineae thường kháng terbinafine (đột biến squalene epoxidase), cần itraconazole liều cao kèm thuốc bôi kéo dài. Lặp lại terbinafine chuẩn sẽ thất bại; griseofulvin và fluconazole liều thấp không phải lựa chọn phù hợp.",
+   "kp": 4,
+   "lvl": "apdung",
+   "ev": "Bệnh nhân mắc các nhiễm trùng này cần được điều trị bằng liều itraconazole cao hơn, ví dụ 200 mg mỗi ngày cùng một thuốc chống nấm bôi tại chỗ khác trong khoảng thời gian kéo dài hơn 2 tháng."
+  },
+  {
+   "q": "Bé trai 8 tuổi sống ở nông trại có khối viêm đau ở da đầu, nhiều nang lông chảy mủ, tóc lỏng dễ nhổ, kèm hạch cổ sưng. Tác nhân thường gặp nhất trong phản ứng viêm dữ dội này là gì?",
+   "o": [
+    "Trichophyton verrucosum",
+    "Microsporum audouinii",
+    "Epidermophyton floccosum",
+    "Trichophyton concentricum"
+   ],
+   "a": 0,
+   "e": "Kerion thường do loài ưa động vật như T. verrucosum hoặc T. mentagrophytes. M. audouinii (ưa người) ít viêm; E. floccosum hiếm gây nấm da đầu; T. concentricum gây tinea imbricata.",
+   "kp": 5,
+   "lvl": "apdung",
+   "ev": "Mặc dù phản ứng mạnh này thường do một trong các loài ưa động vật (zoophilic) gây ra, điển hình là T. verrucosum hoặc T. mentagrophytes"
+  },
+  {
+   "q": "Nam 45 tuổi bị ngứa kéo dài ở lòng bàn chân, gót và cạnh bàn chân: da hồng phủ vảy mịn trắng bạc, kèm dày móng chân; thỉnh thoảng bong vảy ở lòng bàn tay một bên. Tác nhân nhiều khả năng nhất?",
+   "o": [
+    "Trichophyton interdigitale",
+    "Epidermophyton floccosum",
+    "Trichophyton rubrum",
+    "Microsporum canis"
+   ],
+   "a": 2,
+   "e": "Thể khô kiểu moccasin mạn tính, kháng trị, hay kèm nấm móng điển hình cho T. rubrum. T. interdigitale thiên về bọng nước; E. floccosum ít liên quan móng; M. canis là loài ưa động vật hiếm gặp ở bàn chân.",
+   "kp": 6,
+   "lvl": "apdung",
+   "ev": "Trong các nhiễm trùng do T. rubrum, một thể tăng sừng tróc vảy thường được tìm thấy, đặc biệt mạn tính và kháng trị, ảnh hưởng đến lòng bàn chân, gót chân và các cạnh của bàn chân."
+  },
+  {
+   "q": "Nam 60 tuổi có móng chân cái dày, đổi màu vàng-trắng bắt đầu ở bờ tự do, nhiều mảnh vụn dưới móng, không có rỗ móng; soi KOH có sợi nấm đều, có vách. Thể lâm sàng nào?",
+   "o": [
+    "Nấm móng bề mặt",
+    "Nấm móng dưới móng xa và bên",
+    "Nấm móng dưới móng gần",
+    "Nấm móng trong móng"
+   ],
+   "a": 1,
+   "e": "Đổi màu trắng-vàng ở bờ tự do và tích tụ mảnh vụn dưới móng là DLSO, thể phổ biến nhất. Thể bề mặt là mảng bột trắng dễ cạo; thể gần bắt đầu từ nếp gấp sau, liên quan suy giảm miễn dịch; thể endonyx do tác nhân gây endothrix.",
+   "kp": 7,
+   "lvl": "apdung",
+   "ev": "DLSO là thể nhiễm trùng phổ biến nhất và thường biểu hiện dưới dạng một vệt hoặc một đám đổi màu, màu trắng hoặc vàng ở bờ tự do của phiến móng"
+  },
+  {
+   "q": "Nam 40 tuổi bôi kem corticosteroid mạnh nhiều lần ở bẹn, đỡ ngứa rồi tái phát mỗi khi ngừng thuốc; hiện da teo, giãn mạch, có rạn, bờ gồ mờ và vài nốt dai dẳng. Soi KOH có nhiều sợi nấm. Xử trí phù hợp nhất?",
+   "o": [
+    "Tăng hoạt lực steroid bôi để kiểm soát ngứa",
+    "Terbinafine hoặc itraconazole uống, giảm dần steroid",
+    "Chỉ dưỡng ẩm và theo dõi tự khỏi",
+    "Kháng sinh toàn thân đơn thuần kéo dài"
+   ],
+   "a": 1,
+   "e": "Đây là tinea incognito; cách tốt nhất là điều trị toàn thân bằng terbinafine/itraconazole, giảm steroid dần để tránh bùng dội. Tăng steroid làm nấm nặng thêm; dưỡng ẩm hay kháng sinh đơn thuần không diệt nấm.",
+   "kp": 8,
+   "lvl": "apdung",
+   "ev": "Bất kể vị trí nào bị tổn thương, cách tốt nhất thường là điều trị bệnh nấm da biến đổi do steroid bằng liệu pháp đường uống"
+  },
+  {
+   "q": "Bé gái 6 tuổi bị kerion da đầu do T. verrucosum; 2 tuần sau xuất hiện phát ban sẩn nhỏ quanh nang lông, đối xứng ở thân mình. Cạo vảy ở phát ban không tìm thấy nấm, ban tự mất khi kerion lành. Chẩn đoán?",
+   "o": [
+    "Nấm thân lan rộng từ da đầu",
+    "Phản ứng dị ứng nấm da (dermatophytide)",
+    "Dị ứng thuốc do griseofulvin",
+    "Viêm nang lông do Malassezia"
+   ],
+   "a": 1,
+   "e": "Phát ban đối xứng ở xa, không có nấm, xuất hiện sau ổ viêm mạnh và tự hết là phản ứng ide. Nấm thân sẽ có nấm trên soi; dị ứng thuốc và viêm nang Malassezia không giải thích diễn tiến theo kerion.",
+   "kp": 9,
+   "lvl": "apdung",
+   "ev": "Nguyên nhân phổ biến của loại phản ứng dị ứng nấm này là u nấm dạng tổ ong ở da đầu, điển hình do T. verrucosum gây ra."
+  },
+  {
+   "q": "Phụ nữ béo phì 50 tuổi có ban đỏ ẩm ở nếp dưới vú, bờ không đều với mụn mủ và sẩn vệ tinh, cảm giác rát. Điều trị phù hợp nhất?",
+   "o": [
+    "Griseofulvin đường uống trong vài tuần",
+    "Kem azole hoặc polyene, kèm làm khô nếp gấp",
+    "Corticosteroid hoạt lực mạnh bôi đơn độc",
+    "Kháng sinh toàn thân đơn thuần kéo dài"
+   ],
+   "a": 1,
+   "e": "Candida nếp gấp đáp ứng với kem azole hoặc polyene ~2 tuần và phải giữ khô. Griseofulvin không có tác dụng với Candida; steroid mạnh làm biến đổi và tăng nhiễm nấm; kháng sinh không diệt nấm men.",
+   "kp": 10,
+   "lvl": "apdung",
+   "ev": "Viêm kẽ do Candida đòi hỏi liệu pháp bôi tại chỗ đặc hiệu (kem azole hoặc polyene), thường được tiếp tục trong khoảng 2 tuần"
+  },
+  {
+   "q": "Bé gái 5 tuổi tưa miệng dai dẳng kháng điều trị tại chỗ, loạn dưỡng móng; sau đó phát hiện suy tuyến cận giáp và suy vỏ thượng thận. Gen nào nhiều khả năng bị đột biến?",
+   "o": [
+    "STAT1",
+    "CARD9",
+    "FOXP3",
+    "AIRE"
+   ],
+   "a": 3,
+   "e": "CMC phối hợp bệnh lý nội tiết (cận giáp + thượng thận, APECED) liên quan gen điều hòa tự miễn AIRE. STAT1 liên quan thể CMC kèm suy giáp/đái tháo đường týp 1; CARD9 gặp ở nhóm CMC không nội tiết; FOXP3 không liên quan hội chứng này.",
+   "kp": 11,
+   "lvl": "apdung",
+   "ev": "Các đột biến của gen điều hòa tự miễn (autoimmune regulator) dường như có tương quan với hội chứng này trong nhiều trường hợp."
+  },
+  {
+   "q": "Người làm vườn 40 tuổi bị gai đâm vào tay, vài tuần sau có nốt loét ở bàn tay và chuỗi nốt mềm, loét theo đường bạch huyết lên cẳng tay; sức khỏe chung tốt. Điều trị đường uống hàng đầu phù hợp?",
+   "o": [
+    "Griseofulvin 1 g/ngày trong 4 tuần",
+    "Fluconazole 150 mg/tuần trong 2 tuần",
+    "Itraconazole 100–200 mg/ngày ít nhất 3 tháng",
+    "Terbinafine bôi hai lần/ngày trong 2 tuần"
+   ],
+   "a": 2,
+   "e": "Sporotrichosis thể bạch huyết-da điều trị bằng itraconazole hoặc terbinafine uống ít nhất 3 tháng. Griseofulvin chỉ tác dụng với dermatophyte; fluconazole liều tuần và thuốc bôi không đủ cho nhiễm khuẩn da bạch huyết.",
+   "kp": 12,
+   "lvl": "apdung",
+   "ev": "Itraconazole 100–200 mg/ngày hoặc terbinafine 250 mg/ngày đều có hiệu quả và dung nạp tốt."
+  },
+  {
+   "q": "Nông dân 35 tuổi ở vùng Sahel có sưng bàn chân tiến triển chậm, ít đau, nhiều đường dò chảy mủ có hạt màu đen; X-quang có phá hủy xương. Tác nhân thường gặp nhất là gì?",
+   "o": [
+    "Nocardia brasiliensis",
+    "Streptomyces somaliensis",
+    "Madurella mycetomatis",
+    "Actinomadura pelletieri"
+   ],
+   "a": 2,
+   "e": "Hạt đen luôn do nấm, và M. mycetomatis là tác nhân eumycetoma phổ biến. Nocardia, Streptomyces, Actinomadura là xạ khuẩn (actinomycetoma), không cho hạt đen.",
+   "kp": 13,
+   "lvl": "apdung",
+   "ev": "Hạt màu đen luôn do vi nấm gây ra và hạt màu đỏ do một loài xạ khuẩn gây ra."
+  },
+  {
+   "q": "Nông dân vùng nhiệt đới có mảng sùi như mụn cóc ở cẳng chân, phát triển chậm nhiều năm; sinh thiết thấy u hạt với các tế bào nâu thành dày phân chia nhiều mặt phẳng. Chẩn đoán?",
+   "o": [
+    "Bệnh nấm Lobo",
+    "Bệnh nấm da nhiễm sắc tố (chromoblastomycosis)",
+    "Bệnh nấm sporotrichosis",
+    "U nấm do nấm thật"
+   ],
+   "a": 1,
+   "e": "Tế bào hạt gạch (xơ hóa) nâu là dấu ấn của chromoblastomycosis. Lobo có chuỗi tế bào nối ống ngắn, không nuôi cấy được; sporotrichosis có nấm men hình điếu xì gà/thể hình sao; u nấm có hạt và đường dò.",
+   "kp": 14,
+   "lvl": "apdung",
+   "ev": "Các tế bào đặc trưng được phân chia trên nhiều mặt phẳng phân chia bởi các vách ngăn dày và được gọi là các tế bào hạt gạch hoặc tế bào xơ hoá (Hình 32.53)."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c032_03",
+   "img": "c032_03",
+   "kind": "lamsang",
+   "q": "Hình soi vảy da trong KOH có chiếu UV với Calcofluor white. Theo chú thích, cấu trúc nào là đặc điểm giúp chẩn đoán bệnh?",
+   "o": [
+    "Các sợi nấm",
+    "Nấm men nảy chồi đơn độc",
+    "Bào tử lớn hình thoi",
+    "Các thể hình sao"
+   ],
+   "a": 0,
+   "e": "Chú thích nêu sợi nấm là yếu tố chẩn đoán; tế bào nấm men chỉ đi kèm. Bào tử lớn hình thoi là của Microsporum nuôi cấy; thể hình sao gặp ở mô bệnh học sporotrichosis.",
+   "cap": "Hình 32.3: Lang ben (pityriasis versicolor). Vảy da được soi trong kali hydroxid (KOH) và chiếu tia UV với Calcofluor white. Các sợi nấm giúp chẩn đoán bệnh đã bắt màu nhuộm ngay lập tức. Các tế bào nấm men Malassezia cũng hiện diện. Được sự cho phép của Khoa Vi nấm Y học, Viện Da liễu St John’s, King’s College London, London, Vương quốc Anh.",
+   "ev": "Các sợi nấm giúp chẩn đoán bệnh đã bắt màu nhuộm ngay lập tức."
+  },
+  {
+   "id": "c032_47",
+   "img": "c032_47",
+   "kind": "giaiphaubenh",
+   "q": "Lát cắt mô nhuộm H&E trong bệnh nấm dưới da cho thấy vi sinh vật rất hiếm. Theo chú thích, cấu trúc nào đại diện cho phản ứng mô với dị vật và có thể quan sát được?",
+   "o": [
+    "Tế bào hạt gạch",
+    "Thể hình sao (asteroid bodies)",
+    "Nang cầu chứa nội bào tử",
+    "Hạt xạ khuẩn dạng sợi"
+   ],
+   "a": 1,
+   "e": "Thể hình sao là phản ứng mô với dị vật trong sporotrichosis. Tế bào hạt gạch là của chromoblastomycosis; nang cầu của coccidioidomycosis; hạt xạ khuẩn của actinomycetoma.",
+   "cap": "Hình 32.47: Bệnh nấm sporotrichosis: lát cắt mô nhuộm haematoxylin và eosin (H&E). Các vi sinh vật thường rất hiếm nhưng các thể hình sao (asteroid bodies), đại diện cho phản ứng mô với dị vật, có thể được quan sát thấy. Ảnh do Khoa Nấm học Y khoa, Viện Da liễu St John, King's College London, London, Vương quốc Anh cung cấp.",
+   "ev": "Các vi sinh vật thường rất hiếm nhưng các thể hình sao (asteroid bodies), đại diện cho phản ứng mô với dị vật, có thể được quan sát thấy."
+  },
+  {
+   "id": "c032_53",
+   "img": "c032_53",
+   "kind": "giaiphaubenh",
+   "q": "Lát cắt mô cho thấy các tế bào nấm có sắc tố nâu tự nhiên, phân chia bằng cách phân đôi và tạo vách ngăn trên nhiều mặt phẳng. Tên gọi các tế bào này?",
+   "o": [
+    "Bào tử đốt",
+    "Nang cầu",
+    "Tế bào hạt gạch",
+    "Thể hình sao"
+   ],
+   "a": 2,
+   "e": "Đây là các tế bào hạt gạch (xơ hóa) đặc trưng cho chromoblastomycosis. Bào tử đốt là mảnh sợi nấm; nang cầu chứa nội bào tử của Coccidioides; thể hình sao là phản ứng mô.",
+   "cap": "Hình 32.53: Bệnh nấm da nhiễm sắc tố: lát cắt mô. Sắc tố màu nâu tự nhiên của các tế bào hạt gạch của nấm nhìn thấy rõ ràng. Các tế bào phân chia bằng cách phân đôi và có thể tạo thành các vách ngăn trên nhiều mặt phẳng phân chia. Được sự cho phép của Khoa Vi nấm Y học, Viện Da liễu St John, King's College London, London, Vương quốc Anh.",
+   "ev": "Sắc tố màu nâu tự nhiên của các tế bào hạt gạch của nấm nhìn thấy rõ ràng."
+  },
+  {
+   "id": "c032_15",
+   "img": "c032_15",
+   "kind": "dermoscopy",
+   "q": "Khi kiểm tra qua mặt sau đĩa nuôi cấy bằng vật kính 10× hoặc 20×, loại sợi nấm nào có thể quan sát thấy theo chú thích (phân nhánh đôi, đầu dẹt)?",
+   "o": [
+    "Sợi nấm hình vợt",
+    "Sợi nấm xoắn ốc",
+    "Sợi nấm hình lược",
+    "Sợi nấm hình gạc nai"
+   ],
+   "a": 3,
+   "e": "Chú thích mô tả sợi nấm hình gạc nai phân nhánh đôi có đầu dẹt. Sợi nấm xoắn ốc là của T. mentagrophytes; hình vợt và hình lược gặp ở Microsporum.",
+   "cap": "Hình 32.15: Trichophyton schoenleinii. (a) Khuẩn lạc. (b) Soi kính hiển vi trường sáng. Các sợi nấm hình gạc nai điển hình có thể được quan sát thấy bằng cách kiểm tra qua mặt sau của đĩa nuôi cấy với vật kính 10 × hoặc 20 × (10× hoặc 20×). Các gạc nai phân nhánh đôi và có các đầu dẹt. Được sự cho phép của Department of Medical Mycology, St John’s Institute of Dermatology, King’s College London, London, UK.",
+   "ev": "Các sợi nấm hình gạc nai điển hình có thể được quan sát thấy bằng cách kiểm tra qua mặt sau của đĩa nuôi cấy với vật kính 10 × hoặc 20 ×"
+  },
+  {
+   "id": "c032_62",
+   "img": "c032_62",
+   "kind": "giaiphaubenh",
+   "q": "Soi vật kính dầu từ bệnh phẩm mô cho thấy các tế bào hình xúc xích nằm trong tế bào, giống Histoplasma ở độ phóng đại thấp. Theo chú thích, các vi sinh vật này phân chia bằng cách nào?",
+   "o": [
+    "Nảy chồi chân rộng",
+    "Nảy nhiều chồi ngoại vi",
+    "Phân chia bằng vách ngăn ở trung tâm",
+    "Tạo nội bào tử trong nang cầu"
+   ],
+   "a": 2,
+   "e": "Talaromyces marneffei phân chia bằng vách ngăn trung tâm, không nảy chồi. Chân chồi rộng là của Blastomyces; nhiều chồi của Paracoccidioides; nang cầu nội bào tử của Coccidioides.",
+   "cap": "Hình 32.62: Nhiễm trùng do Talaromyces (trước đây là Penicillium) marneffei. (a) Lát cắt mô. Các vi sinh vật nhỏ bé chủ yếu nằm trong tế bào và trông rất giống bệnh histoplasmosis ở độ phóng đại này. (b) Soi vật kính dầu. Các vi sinh vật phân chia bằng một vách ngăn ở trung tâm, thay vì bằng cách nảy chồi. Các tế bào hình xúc xích cũng có thể nhìn thấy rõ ràng. Ảnh do Khoa Nấm Y học, Viện Da liễu St John, King's College London, London, Vương quốc Anh cung cấp.",
+   "ev": "Các vi sinh vật phân chia bằng một vách ngăn ở trung tâm, thay vì bằng cách nảy chồi."
+  },
+  {
+   "id": "c032_33",
+   "img": "c032_33",
+   "kind": "lamsang",
+   "q": "Soi KOH vảy da cho thấy các sợi nấm trong suốt nhìn giống nấm da. Theo chú thích, đặc điểm nào giúp nghĩ đến tác nhân khác?",
+   "o": [
+    "Đường kính rất không đồng đều",
+    "Vách ngăn đều đặn, đường kính đồng nhất",
+    "Chuỗi bào tử đính chia ô lớn",
+    "Sợi nấm màu nâu hình lược"
+   ],
+   "a": 0,
+   "e": "Chú thích nêu sợi nấm trong suốt nhưng đường kính rất không đồng đều (Neoscytalidium), khác dermatophyte có đường kính đồng đều. Các phương án còn lại không phải đặc điểm được nêu.",
+   "cap": "Hình 32.33: Nhiễm nấm do các loài *Neoscytalidium*. Các vảy da được gắn trong KOH 30%, kính hiển vi trường sáng. Các sợi nấm trong suốt nhìn bề ngoài giống với sợi nấm của nấm da, nhưng có đường kính rất không đồng đều. Có thể quan sát thấy các bào tử đốt (arthroconidia) từ một đến hai tế bào. Nguồn: Khoa Nấm học Y khoa, Viện Da liễu St John, King's College London, London, Vương quốc Anh.",
+   "ev": "Các sợi nấm trong suốt nhìn bề ngoài giống với sợi nấm của nấm da, nhưng có đường kính rất không đồng đều."
+  }
+ ]
+}
