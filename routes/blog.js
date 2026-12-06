@@ -148,6 +148,22 @@ const INTERNAL_MED_MODULES = [
     ]
   },
   {
+    slug: 'nckh',
+    title: 'NCKH Academy — Tự học Nghiên cứu Khoa học Y – Dược – Sinh học',
+    shortTitle: 'NCKH Academy',
+    subtitle: 'Lộ trình 10 tuần · 5 giai đoạn · làm trọn 1 đề tài thực tế',
+    badge: 'Nghiên cứu khoa học · Y – Dược',
+    accent: '#2563eb',
+    stats: '10 tuần · 5 giai đoạn · Quiz tự kiểm tra · 7 biểu mẫu · Từ điển thuật ngữ · Đề tài mẫu',
+    appUrl: '/apps/tu-hoc/nckh/index.html',
+    description: 'Khóa tự học Nghiên cứu khoa học từ con số 0: câu hỏi PICO/FINER, tra cứu y văn, thiết kế nghiên cứu, cỡ mẫu & codebook, đạo đức & đề cương, thống kê với Jamovi, viết IMRaD, liêm chính học thuật và bảo vệ trước hội đồng.',
+    highlights: [
+      'Giáo trình 10 tuần kèm quiz cuối tuần và theo dõi tiến độ trên trình duyệt',
+      '7 biểu mẫu sẵn dùng: PICO/FINER, ma trận y văn, codebook, đề cương, STROBE, consent/CRF, slide bảo vệ',
+      'Từ điển thuật ngữ, bảng tra nhanh thống kê, đề tài mẫu hoàn chỉnh, chạy offline'
+    ]
+  },
+  {
     slug: 'acls',
     title: 'Thực hành Hồi sinh tim phổi nâng cao (ACLS 2025–2026)',
     shortTitle: 'Thực hành ACLS',
