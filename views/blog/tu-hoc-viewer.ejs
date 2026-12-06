@@ -10,7 +10,7 @@
       <% books.forEach(b => { %>
         <a href="/tu-hoc/<%= b.slug %>" style="padding:6px 10px;border-radius:5px;font-size:0.82rem;font-weight:600;text-decoration:none;<%= b.slug === book.slug ? 'background:' + b.accent + ';color:#ffffff;border:1px solid ' + b.accent + ';' : 'background:#ffffff;color:#334155;border:1px solid #cbd5e1;' %>"><%= b.shortTitle %></a>
       <% }) %>
-      <a href="/tu-hoc" style="padding:7px 12px;border:1px solid #0f4c81;border-radius:5px;color:#0f4c81;font-weight:600;text-decoration:none;font-size:0.85rem;">← Danh sách 3 sách</a>
+      <a href="/tu-hoc" style="padding:7px 12px;border:1px solid #0f4c81;border-radius:5px;color:#0f4c81;font-weight:600;text-decoration:none;font-size:0.85rem;">← Danh sách <%= books.length %> sách</a>
       <a href="<%= book.appUrl %>" target="_blank" rel="noopener" style="padding:7px 12px;background:#0f4c81;border-radius:5px;color:#ffffff;font-weight:600;text-decoration:none;font-size:0.85rem;">Mở toàn màn hình ↗</a>
     </div>
   </div>

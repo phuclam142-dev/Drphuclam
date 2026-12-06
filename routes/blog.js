@@ -56,6 +56,22 @@ const DERM_STUDY_BOOKS = [
       '162 câu MCQ phân bổ đều đáp án + 102 Slide bài giảng',
       '50 câu Spot Test OSCE + 27 câu Tự luận Rubric 10đ + 278 Flashcards'
     ]
+  },
+  {
+    slug: 'dermatology-diaries',
+    title: 'Tự học 100 Ca Lâm Sàng Da Liễu (Dermatology Diaries)',
+    shortTitle: 'Dermatology Diaries',
+    subtitle: 'Dermatology Diaries: An Illustrated Guide to Common Skin Diseases — Jong Yeong Jeong',
+    badge: '100 Ca lâm sàng · Jeong',
+    accent: '#7c3aed',
+    stats: '10 phần · 100 ca lâm sàng · 101 slide · 200 MCQ · 100 Spot Test · 20 Tự luận · 250 Flashcards · 1.222 ảnh gốc',
+    appUrl: '/apps/tu-hoc/dermatology-diaries/index.html',
+    description: 'Ứng dụng tự học trọn bộ 100 ca lâm sàng da liễu thường gặp (Dermatology Diaries) kèm 1.222 hình ảnh lâm sàng gốc đối chiếu trực tiếp, từ bệnh lý nang lông, nhiễm trùng, viêm da tiếp xúc đến u da và bệnh móng.',
+    highlights: [
+      'Đọc đủ 100 ca lâm sàng kèm 1.222 hình ảnh thật phóng to Lightbox',
+      '100 câu Spot Test hình ảnh OSCE (1 câu/ca) ẩn chú thích gốc + 200 câu MCQ',
+      '101 Slide bài giảng + 20 câu Tự luận Rubric 10đ + 250 Flashcards Anh–Việt'
+    ]
   }
 ];
 
