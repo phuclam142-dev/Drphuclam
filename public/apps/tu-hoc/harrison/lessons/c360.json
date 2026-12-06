@@ -1,0 +1,98 @@
+{
+ "ch": 360,
+ "section": 11,
+ "title_vi": "Giới thiệu về hệ thống miễn dịch",
+ "title_en": "Introduction to the Immune System",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt đáp ứng miễn dịch bẩm sinh và thích ứng cùng sự phối hợp giữa tế bào T, B và các thụ thể Toll.",
+  "Nắm được tỷ lệ phân bố tế bào B trưởng thành trong cơ thể, vai trò cặp đồng kích thích CD40/CD40L và điểm kiểm soát PD-1/CTLA-4."
+ ],
+ "read": [
+  {
+   "t": "Hệ thống miễn dịch thích ứng do tế bào lympho T và B làm trung gian. Tại tuyến ức, tiền thân tế bào T CD34+ bắt đầu tổng hợp trong bào tương các thành phần của phức hợp CD3 gắn kết với thụ thể tế bào T (TCR)."
+  },
+  {
+   "t": "Tế bào B trưởng thành chiếm 5–10% lympho máu ngoại vi, 20–30% tế bào hạch bạch huyết, 50% lympho lách và ~10% lympho tủy xương. Hoạt hóa PD-1 và CTLA-4 làm giảm đáp ứng tế bào T và liên quan sự kiệt quệ tế bào T."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ phân bố của tế bào B trưởng thành tại máu ngoại vi, hạch bạch huyết, lách và tủy xương?",
+   "a": "5–10% lympho máu ngoại vi, 20–30% tế bào hạch bạch huyết, 50% lympho lách và ~10% lympho tủy xương."
+  },
+  {
+   "q": "Vai trò của cặp phân tử đồng kích thích CD40 và phối tử CD40 (CD40L)?",
+   "a": "CD40 trên tế bào B và CD40L trên tế bào T cấu thành cặp thụ thể-phối tử đồng kích thích quan trọng cho chuyển lớp kháng thể và hoạt hóa miễn dịch."
+  },
+  {
+   "q": "Hệ quả khi hoạt hóa các điểm kiểm soát PD-1 và CTLA-4 trên tế bào T?",
+   "a": "Làm giảm các đáp ứng của tế bào T, liên quan đến tình trạng kiệt quệ tế bào T và sự tiến triển của khối u."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tỷ lệ tế bào B trưởng thành chiếm khoảng bao nhiêu phần trăm tổng số tế bào lympho trong máu ngoại vi ở người?",
+   "o": [
+    "<1%",
+    "45–55%",
+    "70–80%",
+    "5–10%"
+   ],
+   "a": 3,
+   "e": "Tế bào B trưởng thành chiếm 5–10% lympho máu ngoại vi (20–30% hạch, 50% lympho lách, ~10% tủy xương).",
+   "ev": "Các tế bào B trưởng thành chiếm 5–10% các tế bào lympho máu ngoại vi ở người"
+  },
+  {
+   "q": "Tại cơ quan nào tế bào B trưởng thành chiếm tỷ lệ cao nhất (khoảng 50% tổng số tế bào lympho)?",
+   "o": [
+    "Lách",
+    "Máu ngoại vi",
+    "Tủy xương",
+    "Tuyến ức"
+   ],
+   "a": 0,
+   "e": "Tế bào B trưởng thành chiếm 50% các tế bào lympho lách.",
+   "ev": "50% các tế bào lympho lách"
+  },
+  {
+   "q": "Sự hoạt hóa các thụ thể ức chế PD-1 và CTLA-4 trên tế bào T dẫn đến hậu quả nào?",
+   "o": [
+    "Kích thích trực tiếp tế bào B tiết IgE gây phản vệ",
+    "Tăng sinh tế bào T không kiểm soát gây thải ghép cấp",
+    "Làm giảm đáp ứng tế bào T, liên quan đến kiệt quệ tế bào T và tiến triển khối u",
+    "Tăng biệt hóa bạch cầu ái toan tại tủy xương"
+   ],
+   "a": 2,
+   "e": "Hoạt hóa PD-1 và CTLA-4 làm giảm đáp ứng của tế bào T và gắn liền với kiệt quệ tế bào T.",
+   "ev": "Sự hoạt hóa PD-1 và CTLA-4 làm giảm các đáp ứng của tế bào T và có liên quan đến sự kiệt quệ tế bào T cùng sự tiến triển của khối u."
+  },
+  {
+   "q": "Cặp thụ thể – phối tử đồng kích thích quan trọng nào giúp tương tác trực tiếp giữa tế bào B và tế bào T hỗ trợ?",
+   "o": [
+    "IgE trên tế bào B và FcεRI trên hồng cầu",
+    "CD40 trên tế bào B và CD40L trên tế bào T",
+    "CD34 trên tế bào B và MHC lớp I trên tiểu cầu",
+    "PD-1 trên tế bào B và IL-4 trên đại thực bào"
+   ],
+   "a": 1,
+   "e": "CD40 trên tế bào B và CD40 ligand trên tế bào T cấu thành cặp thụ thể–phối tử đồng kích thích trọng yếu.",
+   "ev": "CD40 trên tế bào B và phối tử CD40 (CD40 ligand) trên tế bào T cấu thành một cặp thụ thể– phối tử đồng kích thích quan trọng"
+  },
+  {
+   "q": "Tại tuyến ức, tiền thân tế bào T mang dấu ấn bề mặt CD34+ bắt đầu tổng hợp trong bào tương thành phần nào gắn với TCR?",
+   "o": [
+    "Phức hợp CD3",
+    "Chuỗi nặng IgM",
+    "Thụ thể bổ thể CR1",
+    "Yếu tố hoại tử u TNF-α"
+   ],
+   "a": 0,
+   "e": "Tại tuyến ức, tiền thân tế bào T CD34+ bắt đầu tổng hợp trong tế bào chất các thành phần của phức hợp CD3 liên kết với TCR.",
+   "ev": "Tại tuyến ức, các tiền thân tế bào T CD34+ bắt đầu tổng hợp trong tế bào chất (c) các thành phần của phức hợp CD3"
+  }
+ ],
+ "imgq": []
+}

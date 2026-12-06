@@ -1,0 +1,249 @@
+{
+ "ch": 317,
+ "section": 8,
+ "title_vi": "Trụy tim mạch, Ngừng tim và Đột tử do tim",
+ "title_en": "Cardiovascular Collapse, Cardiac Arrest, and Sudden Cardiac Death",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt trụy tim mạch, ngừng tim đột ngột (SCA) và đột tử do tim (SCD) về định nghĩa và cơ chế.",
+  "Trình bày dịch tễ học, bệnh tim nền theo nhóm tuổi (<35 vs >35 tuổi) và các dạng nhịp ban đầu của ngừng tim.",
+  "Thực hiện xử trí ngừng tim theo chuỗi cứu sống, CPR chất lượng cao và lưu đồ sốc điện / không sốc điện.",
+  "Áp dụng xử trí sau ngừng tim (tái tưới máu mạch vành, kiểm soát nhiệt độ theo mục tiêu, tiên lượng thần kinh) và chỉ định cấy ICD."
+ ],
+ "read": [
+  {
+   "t": "Tổng quan, định nghĩa và phân biệt Trụy tim mạch – Ngừng tim – Đột tử"
+  },
+  {
+   "t": "Dịch tễ học, yếu tố nguy cơ và yếu tố khởi kích SCD"
+  },
+  {
+   "t": "Bệnh tim tiềm ẩn và cơ chế đặc hiệu theo bệnh lý"
+  },
+  {
+   "t": "Các dạng nhịp tim trong ngừng tim (VF/VT, PEA, vô tâm thu)"
+  },
+  {
+   "t": "Xử trí ngừng tim: CPR, khử rung và thuốc"
+  },
+  {
+   "t": "Xử trí cấp tính sau ngừng tim và kiểm soát nhiệt độ mục tiêu (TTM)"
+  },
+  {
+   "t": "Quản lý dài hạn, phân tầng nguy cơ và chỉ định ICD"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phân biệt trụy tim mạch, ngừng tim (SCA) và đột tử do tim (SCD)?",
+   "a": "Trụy tim mạch có thể tự hồi phục (ngất) hoặc cần can thiệp; ngừng tim là ngừng đột ngột chức năng tim mất tuần hoàn hiệu quả hiếm khi tự hồi phục; SCD là tử vong bất ngờ quy cho ngừng tim trong vòng 1 giờ từ khởi phát triệu chứng (hoặc 24 giờ nếu không có người chứng kiến)."
+  },
+  {
+   "q": "Nguyên nhân nền phổ biến nhất của SCD ở người >35 tuổi so với người <35 tuổi?",
+   "a": "Trên 35 tuổi: bệnh động mạch vành (CAD, ~70% ở nam da trắng, 40–50% ở nữ/người da đen), bệnh cơ tim, bệnh van tim. Dưới 35 tuổi: bệnh cơ tim phì đại (HCM), bất thường mạch vành bẩm sinh, ARVC, viêm cơ tim và bệnh kênh ion di truyền (LQTS, Brugada, CPVT)."
+  },
+  {
+   "q": "Thông số ép tim chất lượng cao trong CPR theo Harrison?",
+   "a": "Tần số 100–120 lần/phút, ấn lún xương ức 5 cm (2 in.), để lồng ngực đàn hồi hoàn toàn, giảm thiểu gián đoạn; tỷ lệ 30 ép tim : 2 thổi ngạt (hoặc hands-only CPR cho người cứu hộ không chuyên)."
+  },
+  {
+   "q": "Liều năng lượng sốc điện và các thuốc chính trong xử trí VF/VT vô mạch?",
+   "a": "Sốc điện hai pha 200 J ngay khi có nhịp VF/VT, tiếp tục CPR 2 phút. Epinephrine 1 mg IV/IO mỗi 3–5 phút; Amiodarone 300 mg IV/IO bolus (lặp lại 150 mg nếu tái phát), hoặc lidocaine nếu thất bại."
+  },
+  {
+   "q": "Các nguyên nhân gây PEA/vô tâm thu cần tìm và điều trị đặc hiệu?",
+   "a": "Tắc nghẽn đường thở, hạ oxy máu, giảm thể tích tuần hoàn, toan hóa, tăng/hạ kali máu, hạ thân nhiệt, độc chất, chèn ép tim cấp, tràn khí màng phổi áp lực, thuyên tắc phổi và nhồi máu cơ tim diện rộng."
+  },
+  {
+   "q": "Mục tiêu huyết động và kiểm soát nhiệt độ theo mục tiêu (TTM) sau ROSC?",
+   "a": "Duy trì HATT >90 mmHg và MAP >65 mmHg; ở bệnh nhân hôn mê sau ROSC, duy trì nhiệt độ hằng định trong khoảng 32–37,5°C ít nhất 24 giờ (thực hành lâm sàng thường nhắm 33°C hoặc 36°C) và tránh sốt trong mọi trường hợp."
+  },
+  {
+   "q": "Thời điểm đánh giá tiên lượng thần kinh đáng tin cậy sau ngừng tim có TTM?",
+   "a": "Hoãn đánh giá tiên lượng ít nhất 72 giờ sau khi đưa thân nhiệt về bình thường (thường 4–5 ngày sau ngừng tim) để tránh nhiễu do hạ thân nhiệt và thuốc an thần."
+  },
+  {
+   "q": "Chỉ định chụp mạch vành cấp cứu sau ngừng tim?",
+   "a": "Khuyến cáo ngay ở bệnh nhân có ST chênh lên trên ECG; ở bệnh nhân không có ST chênh lên, chụp mạch khẩn cấp chỉ cân nhắc khi có sốc tim, mất ổn định điện học hoặc thiếu máu cục bộ tiến triển."
+  },
+  {
+   "q": "Nguyên tắc cấy máy khử rung tim (ICD) sau ngừng tim do VF trong nhồi máu cơ tim cấp?",
+   "a": "VF xảy ra trong vòng 48 giờ đầu của MI cấp thường không cần cấy ICD (trừ khi tái phát muộn >48 giờ không do thiếu máu cục bộ hồi phục được); cấy ICD sớm trong 3 tháng đầu sau MI có LVEF giảm không cải thiện sống còn chung."
+  },
+  {
+   "q": "Các chỉ định chính cấy ICD phòng ngừa tiên phát trong bệnh động mạch vành?",
+   "a": "LVEF ≤35% kèm NYHA II–III (Nhóm I, mức A); LVEF ≤30% kèm NYHA I (AHA Nhóm I, mức A); hoặc LVEF ≤40% kèm NSVT / ngất không rõ nguyên nhân và khởi kích được VT đơn hình khi thăm dò EP."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một vận động viên 22 tuổi đột ngột ngã quỵ khi đang thi đấu bóng đá và tử vong dù được cấp cứu. Ở nhóm tuổi dưới 35 tuổi, nguyên nhân tim mạch nào thường gặp hơn so với bệnh động mạch vành do xơ vữa?",
+   "o": [
+    "Phình động mạch chủ bụng vỡ",
+    "Hẹp van động mạch chủ vôi hóa do thoái hóa",
+    "Xơ vữa động mạch vành ba thân",
+    "Bệnh cơ tim phì đại (HCM), bất thường động mạch vành bẩm sinh và bệnh lý kênh ion di truyền"
+   ],
+   "a": 3,
+   "e": "Trước 35 tuổi, CAD do xơ vữa chỉ chiếm tỷ lệ nhỏ; các nguyên nhân hàng đầu gồm bệnh cơ tim phì đại (HCM), bất thường động mạch vành bẩm sinh, viêm cơ tim, ARVC và các bệnh kênh ion nguyên phát (LQTS, Brugada, CPVT).",
+   "ev": "Trước 35 tuổi, CAD do xơ vữa động mạch chỉ chiếm một tỷ lệ tử vong nhỏ hơn nhiều, trong khi bệnh cơ tim phì đại (HCM), các bất thường động mạch vành bẩm sinh, viêm cơ tim, bệnh cơ tim thất phải sinh loạn nhịp và các bệnh lý kênh ion nguyên phát chiếm một số lượng đáng kể"
+  },
+  {
+   "q": "Khi tiếp cận nạn nhân ngừng tim ngoài bệnh viện, người cứu hộ thực hiện ép tim ngoài lồng ngực với thông số chuẩn nào?",
+   "o": [
+    "Tần số 100–120 lần/phút, ấn lún xương ức 5 cm và để ngực đàn hồi hoàn toàn",
+    "Tần số 80–90 lần/phút, ấn sâu 3 cm",
+    "Tần số >140 lần/phút, ấn sâu 7 cm liên tục không để ngực đàn hồi",
+    "Bắt mạch cảnh tối thiểu 30 giây trước khi bắt đầu ép tim"
+   ],
+   "a": 0,
+   "e": "Ép tim chuẩn thực hiện ở tốc độ 100–120 lần/phút, ấn sâu 5 cm (2 inch), để lồng ngực đàn hồi hoàn toàn giữa các lần ép, kiểm tra mạch không quá 10 giây.",
+   "ev": "Ép tim cần được bắt đầu không chậm trễ và thực hiện với tốc độ 100–120/min (100–120 lần/phút), ấn lún xương ức 5 cm (2 in.) và để lồng ngực đàn hồi trở lại hoàn toàn"
+  },
+  {
+   "q": "Một bệnh nhân ngừng tim trong bệnh viện, màn hình monitor hiển thị rung thất (VF). Sau cú sốc điện hai pha 200 J đầu tiên và 2 phút CPR, nhịp vẫn là VF. Khi đã thiết lập đường truyền tĩnh mạch, thuốc và liều dùng tiếp theo phù hợp theo lưu đồ là gì?",
+   "o": [
+    "Atropine 1 mg IV mỗi 3–5 phút",
+    "Epinephrine 1 mg IV mỗi 3–5 phút; nếu VF tái phát sau sốc điện tiếp theo dùng amiodarone 300 mg IV bolus",
+    "Adenosine 6 mg IV nhanh",
+    "Natri bicarbonat 1 mEq/kg ngay lập tức trước khi sốc điện"
+   ],
+   "a": 1,
+   "e": "Trong VF/VT vô mạch kháng sốc điện, dùng epinephrine 1 mg IV/IO mỗi 3–5 phút và amiodarone 300 mg IV/IO bolus (lặp lại 150 mg nếu tái phát). Atropine không dùng trong VF.",
+   "ev": "Epinephrine 1 mg mỗi 3–5 min có thể được dùng qua đường tĩnh mạch hoặc đường trong xương... Nếu VT/VF tái phát sau một hoặc nhiều cú sốc điện, có thể tiêm bolus amiodarone 300 mg... tiếp theo là một liều bolus 150 mg"
+  },
+  {
+   "q": "Bệnh nhân ngừng tim được ghi nhận nhịp ban đầu là hoạt động điện vô mạch (PEA). Ngoài CPR và epinephrine, xử trí tối quan trọng nào cần thực hiện đồng thời?",
+   "o": [
+    "Tìm và điều trị các nguyên nhân có thể đảo ngược (hạ oxy máu, giảm thể tích, tràn khí màng phổi áp lực, chèn ép tim, thuyên tắc phổi, tăng kali máu...)",
+    "Sốc điện đồng bộ 200 J ngay lập tức",
+    "Truyền amiodarone 300 mg tĩnh mạch ngay",
+    "Tạo nhịp vượt tần số qua đường tĩnh mạch"
+   ],
+   "a": 0,
+   "e": "PEA/vô tâm thu là nhịp không sốc điện; xử trí bằng CPR, thông khí, epinephrine và tích cực tìm – điều trị nguyên nhân đảo ngược (5H–5T).",
+   "ev": "PEA/vô tâm thu cần được xử trí bằng CPR, thông khí và dùng epinephrine. Các nguyên nhân gây PEA/vô tâm thu đòi hỏi điều trị đặc hiệu cần được xem xét bao gồm tắc nghẽn đường thở, hạ oxy máu, giảm thể tích tuần hoàn, toan hóa, tăng kali máu, hạ thân nhiệt, độc chất, chèn ép tim cấp, tràn khí màng phổi áp lực, thuyên tắc phổi và MI."
+  },
+  {
+   "q": "Một bệnh nhân nam 59 tuổi được hồi sức thành công (có ROSC) sau ngừng tim ngoài bệnh viện do VF, hiện vẫn hôn mê không đáp ứng y lệnh bằng lời. Chiến lược kiểm soát nhiệt độ theo mục tiêu (TTM) nào được khuyến cáo?",
+   "o": [
+    "Truyền 2 lít nước muối lạnh 4°C ngay trên xe cấp cứu trước khi vào viện",
+    "Không cần kiểm soát thân nhiệt nếu bệnh nhân sốt nhẹ 38,2°C",
+    "Chỉ hạ thân nhiệt xuống 28°C trong 6 giờ",
+    "Duy trì nhiệt độ hằng định trong khoảng 32–37,5°C ít nhất 24 giờ tại bệnh viện và tránh sốt tuyệt đối"
+   ],
+   "a": 3,
+   "e": "Hướng dẫn hiện tại khuyến cáo duy trì nhiệt độ hằng định 32–37,5°C ít nhất 24 giờ (thực hành thường chọn 33°C hoặc 36°C) tại bệnh viện; không truyền lượng lớn nước muối lạnh trước viện vì tăng nguy cơ phù phổi.",
+   "ev": "Nhiệt độ mục tiêu duy trì liên tục ở mức 32–37.5°C trong ít nhất 24 giờ được khuyến cáo... Việc khởi động hạ thân nhiệt nên được bắt đầu tại bệnh viện, vì không có lợi ích nào được chứng minh khi thực hiện trước khi đến bệnh viện"
+  },
+  {
+   "q": "Bệnh nhân nữ 64 tuổi có ROSC sau ngừng tim ngoài bệnh viện do VT/VF, ECG sau hồi sức không có ST chênh lên, huyết động ổn định và không có bằng chứng thiếu máu cục bộ tiến triển. Kết quả các thử nghiệm lâm sàng cho thấy điều gì về thời điểm chụp mạch vành ở nhóm bệnh nhân này?",
+   "o": [
+    "Chụp mạch cấp cứu hoặc chụp sớm không mang lại kết cục tốt hơn so với chụp mạch trì hoãn khi không có ST chênh lên",
+    "Chụp mạch vành cấp cứu giúp giảm một nửa tỷ lệ tử vong so với chụp trì hoãn",
+    "Chống chỉ định tuyệt đối chụp mạch vành trong 30 ngày",
+    "Bắt buộc chụp mạch vành trong vòng 15 phút bất kể tình trạng huyết động"
+   ],
+   "a": 0,
+   "e": "Ở bệnh nhân ngừng tim ngoài bệnh viện do VT/VF không có ST chênh lên trên ECG (và không sốc tim/mất ổn định điện học), chụp mạch cấp cứu/sớm không cho thấy kết cục tốt hơn so với chụp trì hoãn.",
+   "ev": "Chụp mạch cấp cứu hoặc chụp sớm không cho thấy mang lại kết cục tốt hơn so với chụp mạch trì hoãn ở những bệnh nhân biểu hiện ngừng tim ngoài bệnh viện do VT/VF mà không có bằng chứng đoạn ST chênh lên trên ECG."
+  },
+  {
+   "q": "Bệnh nhân hôn mê sau ngừng tim được điều trị kiểm soát nhiệt độ theo mục tiêu (TTM) và dùng thuốc an thần. Thời điểm nào là phù hợp nhất để đánh giá tiên lượng hồi phục thần kinh một cách đáng tin cậy?",
+   "o": [
+    "Ngay tại giờ thứ 6 sau ROSC",
+    "Vào giờ thứ 24 khi đang duy trì 33°C",
+    "Hoãn lại ít nhất 72 giờ sau khi đưa thân nhiệt trở về bình thường (thường 4–5 ngày sau ngừng tim)",
+    "Chỉ cần đánh giá 1 lần trước khi đặt nội khí quản"
+   ],
+   "a": 2,
+   "e": "Hạ thân nhiệt và thuốc an thần làm nhiễu khám thần kinh; đánh giá tiên lượng thần kinh cần hoãn ít nhất 72 giờ sau khi về bình thường thân nhiệt (thường ngày 4–5 sau ngừng tim).",
+   "ev": "Đánh giá chức năng thần kinh để xác định hồi phục thần kinh thường được hoãn lại ít nhất 72 giờ sau khi đưa thân nhiệt trở về bình thường, thường là 4–5 ngày sau khi ngừng tim."
+  },
+  {
+   "q": "Một bệnh nhân nam 54 tuổi nhập viện vì nhồi máu cơ tim cấp ST chênh lên vùng trước rộng, xuất hiện rung thất (VF) ở giờ thứ 6 sau khởi phát đau ngực và được sốc điện thành công ngay, sau đó tái tưới máu mạch vành kịp thời. Chỉ định cấy máy khử rung tim (ICD) dài hạn trong trường hợp này như thế nào?",
+   "o": [
+    "Cấy ICD ngay lập tức vì bệnh nhân đã từng rung thất",
+    "Thường không cần cấy ICD ngay nếu VF xảy ra trong 48 giờ đầu của MI cấp và nguyên nhân thiếu máu cục bộ đã được giải quyết",
+    "Cấy ICD bắt buộc trong tuần đầu tiên bất kể LVEF",
+    "Thay bằng thuốc amiodarone suốt đời thay cho tái tưới máu"
+   ],
+   "a": 1,
+   "e": "VF xảy ra trong 48 giờ đầu của MI cấp có nguy cơ đột tử 5 năm tương tự bệnh nhân MI không ngừng tim, nên thường không cần cấy ICD; nếu LVEF giảm nặng (<35%) sau MI, đánh giá lại sau khi sẹo lành (hoặc dùng máy khử rung đeo tạm thời).",
+   "ev": "Bệnh nhân bị ngừng tim do VF xảy ra trong vòng 48 giờ đầu tiên của một đợt MI cấp đã được ghi nhận thường không cần cấy ICD vì họ có nguy cơ đột tử trong 5 năm tiếp theo tương tự như những bệnh nhân sống sót sau nhồi máu cơ tim không bị ngừng tim."
+  },
+  {
+   "q": "Bệnh nhân bệnh động mạch vành mạn tính (sau nhồi máu cơ tim cũ >6 tháng), đang điều trị nội khoa tối ưu, có LVEF 32% và phân độ suy tim NYHA II. Theo hướng dẫn ESC và AHA/ACC/HRS, chỉ định phòng ngừa tiên phát SCD nào sau đây là phù hợp?",
+   "o": [
+    "Chỉ định đốt điện qua catheter dự phòng",
+    "Không có chỉ định cấy ICD cho đến khi có cơn ngừng tim thực sự",
+    "Cấy máy khử rung tim (ICD) — khuyến cáo Nhóm I, mức bằng chứng A",
+    "Dùng lidocaine đường uống kéo dài"
+   ],
+   "a": 2,
+   "e": "Bệnh động mạch vành có LVEF ≤35% kèm NYHA II–III (dù đã điều trị nội khoa tối ưu) là chỉ định cấy ICD phòng ngừa tiên phát Nhóm I, mức bằng chứng A theo cả ESC và AHA/ACC/HRS.",
+   "ev": "Bệnh động mạch vành: LVEF ≤35% + phân độ chức năng NYHA II–III: Nhóm I (ESC), Nhóm I (AHA/ACC/HRS), mức độ bằng chứng A."
+  },
+  {
+   "q": "Nhóm thuốc nào sau đây được chứng minh làm giảm nguy cơ đột tử do tim (SCD) trong cả bệnh cảnh sau nhồi máu cơ tim, bệnh cơ tim có suy tim và hội chứng QT dài (LQTS)?",
+   "o": [
+    "Thuốc chẹn kênh canxi nhóm dihydropyridine",
+    "Thuốc chẹn beta-adrenergic",
+    "Digoxin",
+    "Furosemide"
+   ],
+   "a": 1,
+   "e": "Thuốc chẹn beta-adrenergic đã được chứng minh làm giảm nguy cơ SCD trong nhiều bệnh cảnh: sau MI, bệnh cơ tim thiếu máu cục bộ và không thiếu máu cục bộ có suy tim, và LQTS.",
+   "ev": "Liệu pháp dùng thuốc chẹn beta-adrenergic đã được chứng minh là làm giảm nguy cơ SCD trong nhiều bệnh cảnh, bao gồm sau MI, ở những bệnh nhân mắc bệnh cơ tim do thiếu máu cục bộ và không do thiếu máu cục bộ, và trong LQTS."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c317_01",
+   "img": "c317_01",
+   "kind": "sodo",
+   "q": "Theo sơ đồ dịch tễ học và phân bố nguyên nhân đột tử theo độ tuổi khởi phát (Phần B), nhóm bệnh lý nào chiếm ưu thế ở độ tuổi từ 0 đến 35 tuổi?",
+   "o": [
+    "Bệnh tim thiếu máu cục bộ do xơ vữa và hẹp van động mạch chủ vôi hóa",
+    "Bệnh lý kênh ion di truyền (LQTS, BrS, CPVT, ERS) và bệnh cơ tim (HCM, ARVC)",
+    "Bệnh phổi tắc nghẽn mạn tính giai đoạn cuối",
+    "Suy tim do tăng huyết áp lâu năm"
+   ],
+   "a": 1,
+   "e": "Ở độ tuổi 0–35 tuổi, đột tử do tim chủ yếu liên quan đến CPVT, LQTS, HCM, ARVC, Brugada (BrS) và hội chứng tái cực sớm (ERS); trên 35 tuổi chủ yếu do bệnh mạch vành, bệnh van tim và NIDCM.",
+   "cap": "Hình 317-1: Tỷ lệ các nguyên nhân, cơ chất, yếu tố nguy cơ và yếu tố khởi kích của đột tử do tim (SCD)."
+  },
+  {
+   "id": "c317_02",
+   "img": "c317_02",
+   "kind": "sodo",
+   "q": "Quan sát lưu đồ tiếp cận cấp cứu ngừng tim: ở nhánh nhịp có thể sốc điện (nhanh thất vô mạch / rung thất), sau khi sốc điện thất bại và đã thiết lập đường truyền tĩnh mạch/trong xương, thuốc chống loạn nhịp hàng đầu được chỉ định là gì?",
+   "o": [
+    "Atropine 1 mg IV",
+    "Amiodarone 300 mg IV (có thể lặp lại 150 mg)",
+    "Adenosine 12 mg IV",
+    "Verapamil 5 mg IV"
+   ],
+   "a": 1,
+   "e": "Lưu đồ VT/VF khuyến cáo ép tim 100–120/phút, khử rung ngay, epinephrine 1 mg mỗi 3–5 phút và amiodarone 300 mg IV/IO (lặp lại 150 mg nếu cần) nếu vẫn không có ROSC.",
+   "cap": "Hình 317-2: Thuật toán tiếp cận ngừng tim do nhanh thất (VT) hoặc rung thất (VF) và rối loạn nhịp chậm/PEA/vô tâm thu."
+  },
+  {
+   "id": "c317_03",
+   "img": "c317_03",
+   "kind": "sodo",
+   "q": "Biểu đồ phân tầng nguy cơ cho thấy đặc điểm nào giữa 'tỷ lệ nguy cơ tương đối' ở nhóm nguy cơ cao (suy tim, sau nhồi máu cơ tim) so với 'số ca tuyệt đối' xảy ra trong cộng đồng?",
+   "o": [
+    "Nhóm nguy cơ cao có tỷ lệ biến cố hàng năm cao nhất, nhưng phần lớn số ca tuyệt đối lại xảy ra ở quần thể chung/nhóm nguy cơ thấp–trung bình",
+    "100% số ca đột tử xảy ra ở bệnh nhân đã được chẩn đoán suy tim nặng",
+    "Quần thể chung không bao giờ xảy ra đột tử do tim",
+    "Nguy cơ tuyệt đối giảm dần khi có thêm yếu tố bệnh tim cấu trúc"
+   ],
+   "a": 0,
+   "e": "Đây là nghịch lý phòng ngừa SCD kinh điển: các phân nhóm nguy cơ cao (LVEF thấp, tiền sử ngừng tim) có tỷ lệ biến cố/năm rất cao, nhưng vì quần thể chung rất lớn nên số ca SCD tuyệt đối nhiều nhất lại nằm ở dân số chung.",
+   "cap": "Hình 317-3: Tỷ lệ và nguy cơ tuyệt đối của đột tử do tim theo phân nhóm lâm sàng."
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "ch": 325,
+ "section": 9,
+ "title_vi": "Ghép thận (Kidney Transplantation)",
+ "title_en": "Kidney Transplantation",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu các con đường nhận diện kháng nguyên phức hợp hòa hợp mô chính (MHC) trong đáp ứng thải ghép.",
+  "Nắm được nguyên tắc theo dõi và chăm sóc sau ghép thận giai đoạn sớm ở người nhận."
+ ],
+ "read": [
+  {
+   "t": "Ghép thận là lựa chọn điều trị thay thế thận tối ưu giúp cải thiện chất lượng sống và tiên lượng sống còn cho bệnh nhân ESKD."
+  },
+  {
+   "t": "Đáp ứng miễn dịch thải ghép liên quan trực tiếp đến các con đường nhận diện kháng nguyên MHC (trực tiếp, gián tiếp và bán trực tiếp), đòi hỏi phác đồ ức chế miễn dịch và theo dõi sát giai đoạn sớm sau ghép."
+  }
+ ],
+ "points": [
+  {
+   "q": "Cơ chế miễn dịch trung tâm khởi phát thải ghép thận đồng loài?",
+   "a": "Nhận diện kháng nguyên phức hợp hòa hợp mô chính (MHC/HLA) của người hiến bởi tế bào T người nhận qua các con đường trực tiếp, gián tiếp và bán trực tiếp."
+  },
+  {
+   "q": "Mục tiêu chính của chăm sóc sau ghép thận giai đoạn sớm?",
+   "a": "Đánh giá chức năng mảnh ghép (lượng nước tiểu, creatinine), tối ưu hóa tưới máu, điều chỉnh thuốc ức chế miễn dịch và phát hiện sớm thải ghép hoặc nhiễm trùng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đích phân tử chính bị hệ miễn dịch người nhận nhận diện gây phản ứng thải ghép thận đồng loài là gì?",
+   "o": [
+    "Phức hợp hòa hợp mô chính (MHC / HLA)",
+    "Albumin huyết thanh người hiến",
+    "Hemoglobin A1c",
+    "Enzym men chuyển ACE"
+   ],
+   "a": 0,
+   "e": "Các con đường nhận diện kháng nguyên MHC giữ vai trò trung tâm trong khởi phát đáp ứng thải ghép.",
+   "ev": "Các con đường nhận diện kháng nguyên của phức hợp hòa hợp mô chính (MHC)."
+  },
+  {
+   "q": "Trong lập kế hoạch đường vào mạch máu lâu dài ở bệnh nhân bệnh thận tiến triển có đặt thiết bị tim mạch (CRMD), khuyến cáo nào được nhấn mạnh?",
+   "o": [
+    "Không cần quan tâm đến vị trí đặt máy tạo nhịp",
+    "Đặt đường vào lọc máu cùng bên với tĩnh mạch đang đặt CRMD cho tiện",
+    "Lập kế hoạch đặt đường vào tự thân tương lai ở bên nào và vị trí CRMD phù hợp trong mọi trường hợp",
+    "Chỉ dùng tĩnh mạch đùi cho mọi bệnh nhân"
+   ],
+   "a": 2,
+   "e": "Cần lập kế hoạch phối hợp bên đặt đường vào tự thân và vị trí CRMD để tránh hẹp tĩnh mạch trung tâm làm hỏng cầu nối.",
+   "ev": "Việc lập kế hoạch nên đặt đường vào tự thân trong tương lai ở bên nào và vị trí đặt CRMD ở đâu được khuyến cáo trong mọi trường hợp."
+  },
+  {
+   "q": "Giai đoạn sớm sau ghép thận, thuật toán chăm sóc người nhận tập trung ưu tiên vào điều gì?",
+   "o": [
+    "Ngưng toàn bộ thuốc ức chế miễn dịch ngay ngày đầu",
+    "Theo dõi chức năng mảnh ghép, cân bằng dịch, duy trì ức chế miễn dịch và phát hiện sớm thải ghép/nhiễm trùng",
+    "Cho xuất viện sau 2 giờ mà không cần xét nghiệm creatinine",
+    "Chống chỉ định truyền dịch tuyệt đối"
+   ],
+   "a": 1,
+   "e": "Chăm sóc sớm sau ghép đòi hỏi theo dõi sát chức năng thận ghép, nồng độ thuốc và biến chứng ngoại/nội khoa.",
+   "ev": "Thuật toán điển hình cho chăm sóc sau ghép thận giai đoạn sớm ở người nhận"
+  },
+  {
+   "q": "Ghép thận thành công mang lại lợi ích nào so với lọc máu chu kỳ kéo dài ở bệnh nhân ESKD đủ điều kiện?",
+   "o": [
+    "Chi phí thuốc bằng không",
+    "Không cần theo dõi y tế định kỳ",
+    "Loại bỏ hoàn toàn nguy cơ nhiễm trùng suốt đời",
+    "Cải thiện đáng kể tỷ lệ sống còn và chất lượng cuộc sống"
+   ],
+   "a": 3,
+   "e": "Ghép thận là phương pháp điều trị thay thế thận tối ưu về sống còn và chất lượng sống cho bệnh nhân phù hợp.",
+   "ev": "Ghép thận (Kidney Transplantation)"
+  },
+  {
+   "q": "Để giảm nguy cơ thải ghép cấp do nhận diện MHC, chiến lược cốt lõi trước ghép là gì?",
+   "o": [
+    "Định type HLA, sàng lọc kháng thể kháng HLA và làm phản ứng chéo (crossmatch)",
+    "Truyền máu toàn phần ngẫu nhiên trước mổ 1 giờ",
+    "Không cần xét nghiệm nhóm máu ABO",
+    "Dùng aspirin liều cao đơn độc"
+   ],
+   "a": 0,
+   "e": "Đánh giá tương hợp HLA/ABO và phản ứng chéo giúp hạn chế thải ghép tối cấp và cấp tính.",
+   "ev": "phức hợp hòa hợp mô chính (MHC)"
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c325_01",
+   "q": "Sơ đồ này minh họa cơ chế miễn dịch học cốt lõi nào trong ghép thận đồng loài?",
+   "o": [
+    "Các con đường nhận diện kháng nguyên của phức hợp hòa hợp mô chính (MHC)",
+    "Chu trình chuyển hóa acid uric tại ống lượn gần",
+    "Cơ chế tác dụng của thuốc lợi tiểu quai",
+    "Giải phẫu động mạch cung và tiểu động mạch đến"
+   ],
+   "a": 0,
+   "e": "Hình minh họa các con đường nhận diện kháng nguyên MHC (trực tiếp, gián tiếp, bán trực tiếp) trong đáp ứng thải ghép.",
+   "ev": "Các con đường nhận diện kháng nguyên của phức hợp hòa hợp mô chính (MHC)."
+  },
+  {
+   "img": "c325_02",
+   "q": "Lưu đồ lâm sàng này trình bày quy trình xử trí nào?",
+   "o": [
+    "Thuật toán chăm sóc sau ghép thận giai đoạn sớm ở người nhận",
+    "Quy trình đặt catheter thẩm phân phúc mạc cấp cứu",
+    "Phác đồ điều trị sỏi san hô niệu quản",
+    "Hướng dẫn lọc huyết tương trong hội chứng Goodpasture"
+   ],
+   "a": 0,
+   "e": "Sơ đồ mô tả thuật toán theo dõi và chăm sóc người nhận thận ghép trong giai đoạn sớm sau phẫu thuật.",
+   "ev": "Thuật toán điển hình cho chăm sóc sau ghép thận giai đoạn sớm ở người nhận"
+  }
+ ]
+}

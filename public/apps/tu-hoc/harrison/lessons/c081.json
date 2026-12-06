@@ -1,0 +1,102 @@
+{
+ "ch": 81,
+ "section": 4,
+ "title_vi": "Ung thư da",
+ "title_en": "Cancer of the Skin",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày dịch tễ, cơ chế sinh bệnh học phân tử (CDKN2A, MAPK, PI3K/AKT, c-kit) và đánh giá giai đoạn u hắc tố da.",
+  "Lựa chọn liệu pháp miễn dịch bổ trợ kháng PD-1, điều trị đích và nhận biết yếu tố tiên lượng ở ung thư biểu mô tế bào Merkel."
+ ],
+ "read": [
+  {
+   "t": "U hắc tố (melanoma) chiếm hơn một nửa số ca tử vong do ung thư da, trong khi cả melanoma và ung thư da không phải u hắc tố (NMSC) đều đang gia tăng. Về di truyền, 70% u hắc tố ở da có đột biến hoặc mất đoạn tại locus CDKN2A trên nhiễm sắc thể 9p21, và các đột biến thường ảnh hưởng con đường MAP kinase và PI3K/AKT. USPSTF kết luận chưa đủ bằng chứng khuyến nghị sàng lọc da cho dân số chung."
+  },
+  {
+   "t": "Đánh giá ban đầu bằng MRI não có tiêm đối quang từ được khuyến cáo ở bệnh nhân có triệu chứng thần kinh hoặc bệnh tiến triển. Ở u hắc tố giai đoạn IIB hoặc IIC, liệu pháp miễn dịch bổ trợ kháng PD-1 (pembrolizumab hoặc nivolumab trong 1 năm) giúp giảm đáng kể tái phát và tử vong; xạ trị sau nạo vét hạch giảm tái phát tại chỗ nhưng không cải thiện sống còn toàn bộ. Nếu có đột biến kích hoạt c-kit, đáp ứng khách quan đạt 29% với imatinib; riêng ung thư biểu mô tế bào Merkel (MCC) có tiên lượng tốt hơn nếu khối u chứa virus, biểu hiện protein RB và thâm nhiễm lympho T CD8+."
+  }
+ ],
+ "points": [
+  {
+   "q": "Biến đổi di truyền phổ biến nhất trên nhiễm sắc thể 9p21 và hai con đường tăng sinh chính trong u hắc tố da?",
+   "a": "70% u hắc tố ở da có đột biến hoặc mất đoạn ảnh hưởng locus CDKN2A trên 9p21; hai con đường tăng sinh bị đột biến thường gặp là MAP kinase và PI3K/AKT."
+  },
+  {
+   "q": "Vai trò của liệu pháp miễn dịch bổ trợ kháng PD-1 trong u hắc tố giai đoạn IIB/IIC và xạ trị sau nạo vét hạch?",
+   "a": "Pembrolizumab hoặc nivolumab bổ trợ 1 năm giảm đáng kể nguy cơ tái phát hoặc tử vong ở giai đoạn IIB/IIC; xạ trị sau nạo vét hạch chỉ giảm tái phát tại chỗ chứ không cải thiện sống còn toàn bộ."
+  },
+  {
+   "q": "Hiệu quả điều trị đích c-kit trong u hắc tố và chỉ định chụp MRI não có đối quang từ?",
+   "a": "U hắc tố mang đột biến kích hoạt c-kit có xác suất đáp ứng khách quan 29% với imatinib (hầu hết thoáng qua); MRI não có tiêm thuốc đối quang từ khuyến cáo đánh giá ban đầu khi có triệu chứng thần kinh hoặc bệnh tiến triển."
+  },
+  {
+   "q": "Ba yếu tố mô bệnh học cải thiện tiên lượng độc lập với giai đoạn của ung thư biểu mô tế bào Merkel (MCC)?",
+   "a": "Tiên lượng MCC cải thiện độc lập với giai đoạn nếu tế bào khối u chứa virus, biểu hiện protein RB và có thâm nhiễm tế bào lympho T CD8+ trong khối u."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khoảng bao nhiêu phần trăm u hắc tố ở da có đột biến hoặc mất đoạn ảnh hưởng đến locus CDKN2A trên nhiễm sắc thể 9p21?",
+   "o": [
+    "15%",
+    "29%",
+    "70%",
+    "95%"
+   ],
+   "a": 2,
+   "e": "Có tới 70% tổng số u hắc tố ở da mang đột biến hoặc mất đoạn tại locus CDKN2A trên nhiễm sắc thể 9p21.",
+   "ev": "Trên thực tế, 70% tổng số u hắc tố ở da có đột biến hoặc mất đoạn ảnh hưởng đến locus CDKN2A trên nhiễm sắc thể 9p21."
+  },
+  {
+   "q": "Ở bệnh nhân u hắc tố giai đoạn IIB hoặc IIC, điều trị bổ trợ nào đã trở thành tiêu chuẩn chăm sóc giúp giảm đáng kể tái phát hoặc tử vong?",
+   "o": [
+    "Xạ trị đơn thuần vùng hạch nạo vét",
+    "Chỉ theo dõi bằng GEP 31 gen mà không điều trị",
+    "Imatinib suốt đời cho mọi bệnh nhân",
+    "Liệu pháp miễn dịch kháng PD-1 (pembrolizumab hoặc nivolumab) trong 1 năm"
+   ],
+   "a": 3,
+   "e": "Pembrolizumab hoặc nivolumab bổ trợ trong 1 năm ở u hắc tố giai đoạn IIB hoặc IIC làm giảm đáng kể nguy cơ tái phát hoặc tử vong.",
+   "ev": "Liệu pháp miễn dịch bổ trợ kháng PD-1 sử dụng pembrolizumab hoặc nivolumab trong 1 năm làm giảm đáng kể nguy cơ tái phát u hắc tố hoặc tử vong ở bệnh nhân u hắc tố giai đoạn IIB hoặc IIC và đã trở thành một tiêu chuẩn chăm sóc."
+  },
+  {
+   "q": "Tác dụng của xạ trị bổ trợ sau nạo vét hạch ở bệnh nhân u hắc tố là gì?",
+   "o": [
+    "Giảm nguy cơ tái phát tại chỗ nhưng không cải thiện thời gian sống còn toàn bộ",
+    "Cải thiện đáng kể thời gian sống còn toàn bộ nhưng không giảm tái phát tại chỗ",
+    "Thay thế hoàn toàn phẫu thuật cắt rộng tổn thương nguyên phát",
+    "Chỉ hiệu quả khi khối u mang đột biến c-kit"
+   ],
+   "a": 0,
+   "e": "Xạ trị sau nạo vét hạch giúp giảm nguy cơ tái phát tại chỗ nhưng không cải thiện sống còn toàn bộ.",
+   "ev": "Xạ trị có thể làm giảm nguy cơ tái phát tại chỗ sau nạo vét hạch nhưng không cải thiện thời gian sống còn toàn bộ."
+  },
+  {
+   "q": "Xác suất đáp ứng khách quan ở bệnh nhân u hắc tố mang đột biến c-kit (điều trị với imatinib) là bao nhiêu?",
+   "o": [
+    "5%",
+    "29%",
+    "60%",
+    "85%"
+   ],
+   "a": 1,
+   "e": "Đột biến kích hoạt c-kit cho xác suất đáp ứng khách quan là 29% với imatinib, dù phần lớn đáp ứng là thoáng qua.",
+   "ev": "Xác suất đáp ứng khách quan ở những bệnh nhân có u hắc tố mang đột biến c-kit là 29%, mặc dù hầu hết các đáp ứng là thoáng qua."
+  },
+  {
+   "q": "Độc lập với giai đoạn, tiên lượng của ung thư biểu mô tế bào Merkel (MCC) được cải thiện khi tế bào khối u có đặc điểm nào?",
+   "o": [
+    "Chứa virus, biểu hiện protein RB và có thâm nhiễm tế bào lympho T CD8+",
+    "Mất hoàn toàn protein RB và không có lympho T thâm nhiễm",
+    "Đột biến CDKN2A trên 9p21 và di căn não",
+    "Không chứa virus và tăng biểu hiện c-kit"
+   ],
+   "a": 0,
+   "e": "Tiên lượng MCC tốt hơn (độc lập với giai đoạn) khi khối u chứa virus, biểu hiện protein RB và thâm nhiễm lympho T CD8+.",
+   "ev": "Độc lập với giai đoạn, tiên lượng của MCC được cải thiện nếu các tế bào khối u chứa virus, biểu hiện protein RB và thể hiện sự thâm nhiễm tế bào lympho T CD8+ trong khối u."
+  }
+ ],
+ "imgq": []
+}

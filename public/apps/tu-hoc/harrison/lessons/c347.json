@@ -1,0 +1,102 @@
+{
+ "ch": 347,
+ "section": 10,
+ "title_vi": "Tiếp cận bệnh nhân mắc bệnh gan",
+ "title_en": "Approach to the Patient with Liver Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm vững tiếp cận lâm sàng (bệnh sử, bộ câu hỏi CAGE, khám thực thể, ngưỡng phát hiện vàng da) và các nhóm xét nghiệm đánh giá bệnh gan.",
+  "Phân biệt vai trò của chẩn đoán hình ảnh (siêu âm, MRCP/ERCP), đánh giá xơ hóa không xâm lấn (APRI, ELF), sinh thiết gan và phân độ Child-Pugh."
+ ],
+ "read": [
+  {
+   "t": "Chẩn đoán bệnh gan dựa vào bệnh sử kỹ lưỡng (bao gồm bộ câu hỏi CAGE sàng lọc lạm dụng rượu trong mọi lần khai thác bệnh sử), khám thực thể và xét nghiệm sinh hóa – huyết thanh học. Vàng da hiếm khi phát hiện được trên lâm sàng khi bilirubin huyết thanh <43 μmol/L (2,5 mg/dL). Lượng cồn làm tăng nguy cơ bệnh gan do rượu là >2 đơn vị rượu (22–30 g)/ngày ở nữ và >3 đơn vị (33–45 g)/ngày ở nam, trong đó hầu hết bệnh nhân xơ gan do rượu uống quá mức trong ≥10 năm. Với phụ nữ mang thai có HBV DNA >200.000 IU/mL, điều trị kháng virus được khuyến cáo từ ba tháng giữa hoặc ba tháng cuối để dự phòng lây truyền mẹ con."
+  },
+  {
+   "t": "Trong chẩn đoán hình ảnh, siêu âm là phương thức được khuyến cáo để sàng lọc ung thư biểu mô tế bào gan (HCC) và đánh giá lách, đường mật; MRCP có nhiều ưu điểm hơn ERCP vì không dùng chất cản quang hay bức xạ ion hóa, ít phụ thuộc người thực hiện và không có nguy cơ gây viêm tụy. Sinh thiết gan vẫn là tiêu chuẩn vàng nhưng ngày nay chủ yếu dùng để phân độ (hoạt tính viêm) và phân giai đoạn (xơ hóa) khi thực sự đóng góp vào quyết định xử trí, trong khi các chỉ số không xâm lấn như APRI (>1,5 gợi ý xơ gan) và ELF (>9,3 gợi ý xơ gan) giúp giảm nhu cầu sinh thiết. Thang điểm Child-Pugh (5–15 điểm) phân loại xơ gan thành độ A (5–6), B (7–9) và C (≥10)."
+  }
+ ],
+ "points": [
+  {
+   "q": "Ngưỡng bilirubin huyết thanh nào thường bắt đầu phát hiện được vàng da trên lâm sàng?",
+   "a": "Vàng da hiếm khi phát hiện được khi nồng độ bilirubin huyết thanh <43 μmol/L (2,5 mg/dL)."
+  },
+  {
+   "q": "Lượng rượu tiêu thụ và thời gian uống liên quan đến xơ gan do rượu là bao nhiêu?",
+   "a": "Mức tiêu thụ làm tăng tỷ lệ mắc bệnh gan do rượu là >2 đơn vị (22–30 g)/ngày ở phụ nữ và >3 đơn vị (33–45 g)/ngày ở nam giới; đa số bệnh nhân xơ gan do rượu uống quá mức ≥10 năm trước khởi phát."
+  },
+  {
+   "q": "Ưu điểm của MRCP so với ERCP trong khảo sát đường mật là gì?",
+   "a": "MRCP không cần chất cản quang hay bức xạ ion hóa, thu hình nhanh hơn, ít phụ thuộc vào người thực hiện và không có nguy cơ gây viêm tụy cấp."
+  },
+  {
+   "q": "Cách phân tầng điểm Child-Pugh trong đánh giá tiên lượng bệnh nhân xơ gan?",
+   "a": "Tổng điểm Child-Pugh từ 5 yếu tố dao động từ 5 đến 15: độ A (5–6 điểm), độ B (7–9 điểm), độ C (≥10 điểm)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân có mắt và da bắt đầu vàng nhẹ. Theo sinh lý bệnh lâm sàng, vàng da hiếm khi được phát hiện trên khám thực thể nếu nồng độ bilirubin huyết thanh còn dưới ngưỡng nào?",
+   "o": [
+    "17 μmol/L (1,0 mg/dL)",
+    "120 μmol/L (7,0 mg/dL)",
+    "86 μmol/L (5,0 mg/dL)",
+    "43 μmol/L (2,5 mg/dL)"
+   ],
+   "a": 3,
+   "e": "Vàng da lâm sàng thường chỉ phát hiện rõ khi bilirubin ≥43 μmol/L (2,5 mg/dL), hiếm khi nhận thấy dưới ngưỡng này.",
+   "ev": "Vàng da hiếm khi phát hiện được khi nồng độ bilirubin <43 μmol/L (2.5 mg/dL)."
+  },
+  {
+   "q": "Phụ nữ mang thai nhiễm HBV mạn tính cần được chỉ định thuốc kháng virus trong ba tháng giữa hoặc ba tháng cuối thai kỳ khi nồng độ HBV DNA vượt quá ngưỡng nào?",
+   "o": [
+    ">200.000 IU/mL",
+    ">20.000 IU/mL",
+    ">2.000 IU/mL",
+    ">2.000.000 IU/mL"
+   ],
+   "a": 0,
+   "e": "Điều trị kháng virus ở ba tháng giữa hoặc ba tháng cuối thai kỳ được khuyến cáo cho thai phụ có HBV DNA >200.000 IU/mL nhằm giảm lây truyền chu sinh.",
+   "ev": "Ngoài ra, điều trị bằng thuốc kháng virus được dùng trong ba tháng giữa hoặc ba tháng cuối của thai kỳ hiện được khuyến cáo cho những người mẹ có nồng độ DNA của virus viêm gan B >200,000 IU/mL."
+  },
+  {
+   "q": "So với ERCP, lợi thế quan trọng nhất về mặt an toàn của MRCP khi thăm dò chẩn đoán cây đường mật là gì?",
+   "o": [
+    "Có thể lấy sỏi ống mật chủ đồng thời ngay trong lúc chụp",
+    "Đánh giá được trực tiếp áp lực cơ vòng Oddi",
+    "Không cần chất cản quang, không nhiễm bức xạ và không có nguy cơ gây viêm tụy",
+    "Không bị ảnh hưởng bởi cổ trướng lượng nhiều"
+   ],
+   "a": 2,
+   "e": "MRCP là phương thức chẩn đoán hình ảnh không xâm lấn: không dùng thuốc cản quang, không bức xạ ion hóa, nhanh hơn, ít phụ thuộc người làm và không gây viêm tụy như ERCP.",
+   "ev": "MRCP mang lại một số ưu điểm so với ERCP: không cần dùng chất cản quang hoặc bức xạ ion hóa, hình ảnh có thể thu được nhanh hơn, thủ thuật ít phụ thuộc vào người thực hiện hơn và không có nguy cơ gây viêm tụy."
+  },
+  {
+   "q": "Phương thức chẩn đoán hình ảnh nào được khuyến cáo làm công cụ sàng lọc ung thư biểu mô tế bào gan (HCC) ở bệnh nhân bệnh gan mạn tính?",
+   "o": [
+    "CT bụng đa dãy có tiêm thuốc cản quang định kỳ mỗi 6 tháng",
+    "Siêu âm bụng",
+    "ERCP kết hợp sinh thiết chải đường mật",
+    "Chụp xạ hình gan mật HIDA"
+   ],
+   "a": 1,
+   "e": "Siêu âm là phương thức chẩn đoán hình ảnh được khuyến cáo để sàng lọc HCC.",
+   "ev": "Siêu âm là phương thức được khuyến cáo để sàng lọc HCC."
+  },
+  {
+   "q": "Một bệnh nhân xơ gan có tổng điểm Child-Pugh là 8 điểm. Bệnh nhân này được phân độ Child-Pugh nào?",
+   "o": [
+    "Child-Pugh B",
+    "Child-Pugh A",
+    "Child-Pugh C",
+    "Chưa đủ điểm để xếp loại Child-Pugh"
+   ],
+   "a": 0,
+   "e": "Hệ thống Child-Pugh phân loại: độ A (5–6 điểm), độ B (7–9 điểm) và độ C (≥10 điểm). Với 8 điểm, bệnh nhân thuộc Child-Pugh B.",
+   "ev": "Phân độ Child-Pugh thu được có thể là A (điểm từ 5–6), B (7–9), hoặc C (≥10)."
+  }
+ ],
+ "imgq": []
+}

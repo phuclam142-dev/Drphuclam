@@ -1,0 +1,98 @@
+{
+ "ch": 139,
+ "section": 5,
+ "title_vi": "Nhiễm Clostridioides difficile, bao gồm viêm đại tràng giả mạc",
+ "title_en": "Clostridioides difficile Infection, Including Pseudomembranous Colitis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được cơ chế bệnh sinh của CDI (liên quan kháng sinh, rối loạn hệ vi sinh vật đại tràng và nuốt phải bào tử) cùng vai trò yếu tố nguy cơ của thuốc ức chế bơm proton.",
+  "Nhận biết tần suất các biểu hiện lâm sàng (sốt, đau bụng, tăng bạch cầu), hình ảnh viêm đại tràng giả mạc trên nội soi và bước xử trí đầu tiên trong điều trị CDI."
+ ],
+ "read": [
+  {
+   "t": "Nhiễm Clostridioides difficile (CDI) là bệnh lý đại tràng phổ biến nhất liên quan đến việc sử dụng thuốc kháng khuẩn và sự rối loạn hệ vi sinh vật đại tràng bình thường sau đó; đây cũng là bệnh tiêu chảy mắc phải tại bệnh viện được chẩn đoán phổ biến nhất, xảy ra do nuốt phải các bào tử C. difficile. Thuốc ức chế bơm proton có thể là một yếu tố nguy cơ ở mức khiêm tốn, nhưng chưa có dữ liệu chắc chắn quy kết ở bệnh nhân chưa từng dùng kháng sinh."
+  },
+  {
+   "t": "Về biểu hiện lâm sàng và cận lâm sàng, sốt gặp ở 28% số ca, đau bụng ở 22% và tăng bạch cầu ở 50%. Viêm đại tràng giả mạc (PMC) là một thể tiến triển hơn của CDI và chỉ được quan sát thấy khi nội soi ở khoảng 50% bệnh nhân tiêu chảy có cấy phân và xét nghiệm độc tố dương tính. Trong điều trị CDI, khi có thể, việc ngừng bất kỳ thuốc kháng khuẩn nào đang sử dụng được khuyến cáo là bước đầu tiên (các thử nghiệm lớn cũng đánh giá vancomycin và fidaxomicin)."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ xuất hiện sốt, đau bụng và tăng bạch cầu trong nhiễm Clostridioides difficile (CDI) là bao nhiêu?",
+   "a": "Sốt gặp ở 28% số ca, đau bụng ở 22% và tăng bạch cầu ở 50% số ca."
+  },
+  {
+   "q": "Viêm đại tràng giả mạc (PMC) được quan sát thấy trên nội soi ở tỷ lệ bao nhiêu bệnh nhân CDI có xét nghiệm dương tính?",
+   "a": "PMC là thể tiến triển hơn của CDI và chỉ được quan sát thấy khi nội soi ở ~50% bệnh nhân tiêu chảy có cấy phân và xét nghiệm độc tố dương tính."
+  },
+  {
+   "q": "Bước xử trí đầu tiên được khuyến cáo trong điều trị CDI khi có thể là gì?",
+   "a": "Ngừng bất kỳ thuốc kháng khuẩn nào đang sử dụng (bên cạnh các liệu pháp đặc hiệu như vancomycin hoặc fidaxomicin)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong nhiễm Clostridioides difficile (CDI), tỷ lệ bệnh nhân có biểu hiện tăng bạch cầu, sốt và đau bụng lần lượt là bao nhiêu?",
+   "o": [
+    "Tăng bạch cầu 95%, sốt 5%, đau bụng 5%",
+    "Tăng bạch cầu 10%, sốt 80%, đau bụng 90%",
+    "Tăng bạch cầu 50%, sốt 28%, đau bụng 22%",
+    "Tăng bạch cầu 25%, sốt 50%, đau bụng 75%"
+   ],
+   "a": 2,
+   "e": "Các dấu hiệu lâm sàng và cận lâm sàng bao gồm sốt ở 28% số ca, đau bụng ở 22% và tăng bạch cầu ở 50%.",
+   "ev": "Các dấu hiệu lâm sàng và cận lâm sàng bao gồm sốt ở 28% số ca, đau bụng ở 22% và tăng bạch cầu ở 50%."
+  },
+  {
+   "q": "Hình ảnh viêm đại tràng giả mạc (PMC) khi nội soi đại tràng được quan sát thấy ở tỷ lệ khoảng bao nhiêu bệnh nhân tiêu chảy có cấy phân và độc tố dương tính?",
+   "o": [
+    "10%",
+    "~50%",
+    "85%",
+    "100%"
+   ],
+   "a": 1,
+   "e": "PMC là một thể tiến triển hơn của CDI và chỉ được quan sát thấy khi nội soi ở ~50% bệnh nhân tiêu chảy có cấy phân và xét nghiệm độc tố dương tính.",
+   "ev": "PMC là một thể tiến triển hơn của CDI và chỉ được quan sát thấy khi nội soi ở ~50% bệnh nhân tiêu chảy có cấy phân và xét nghiệm độc tố dương tính với C."
+  },
+  {
+   "q": "Bước đầu tiên được khuyến cáo trong điều trị CDI khi tình trạng lâm sàng cho phép là gì?",
+   "o": [
+    "Ngừng bất kỳ thuốc kháng khuẩn nào đang sử dụng",
+    "Tăng liều thuốc kháng khuẩn đang dùng",
+    "Bắt đầu ngay thuốc cầm tiêu chảy loperamide liều cao",
+    "Phẫu thuật cắt toàn bộ đại tràng dự phòng"
+   ],
+   "a": 0,
+   "e": "Khi có thể, việc ngừng bất kỳ thuốc kháng khuẩn nào đang sử dụng được khuyến cáo là bước đầu tiên trong điều trị CDI.",
+   "ev": "ĐIỀU TRỊ: Nhiễm *Clostridioides difficile* Khi có thể, việc ngừng bất kỳ thuốc kháng khuẩn nào đang sử dụng được khuyến cáo là bước đầu tiên trong điều trị CDI."
+  },
+  {
+   "q": "Nhận định nào sau đây đúng nhất về mối liên quan giữa thuốc ức chế bơm proton (PPI) và nguy cơ mắc CDI?",
+   "o": [
+    "Nguy cơ có lẽ ở mức khiêm tốn và chưa có dữ liệu chắc chắn nào quy kết cho PPI ở bệnh nhân chưa từng dùng kháng sinh",
+    "PPI là nguyên nhân trực tiếp gây ra 90% ca CDI cộng đồng",
+    "PPI giúp bảo vệ hoàn toàn đại tràng khỏi bào tử C. difficile",
+    "PPI chỉ gây CDI ở trẻ sơ sinh"
+   ],
+   "a": 0,
+   "e": "Sử dụng thuốc ức chế bơm proton có thể là yếu tố nguy cơ nhưng có lẽ ở mức khiêm tốn, và chưa có dữ liệu chắc chắn quy kết ở bệnh nhân chưa từng dùng kháng sinh.",
+   "ev": "Việc sử dụng thuốc ức chế bơm proton có thể là một yếu tố nguy cơ, nhưng nguy cơ này có lẽ ở mức khiêm tốn, và chưa có dữ liệu chắc chắn nào quy kết cho các thuốc này ở những bệnh nhân chưa từng dùng kháng sinh."
+  },
+  {
+   "q": "Hai thuốc kháng sinh đặc hiệu nào đã được so sánh về mức độ hồi phục lâm sàng trong hai thử nghiệm lâm sàng lớn về điều trị CDI?",
+   "o": [
+    "Amoxicillin và cefazolin",
+    "Azithromycin và doxycycline",
+    "Ciprofloxacin và gentamicin",
+    "Vancomycin và fidaxomicin"
+   ],
+   "a": 3,
+   "e": "Hai thử nghiệm lâm sàng lớn đã so sánh vancomycin và fidaxomicin về hiệu quả hồi phục lâm sàng trong CDI.",
+   "ev": "Hai thử nghiệm lâm sàng lớn so sánh vancomycin và fidaxomicin cho thấy mức độ hồi phục lâm s"
+  }
+ ],
+ "imgq": []
+}

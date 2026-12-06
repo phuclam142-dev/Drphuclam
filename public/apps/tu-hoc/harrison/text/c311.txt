@@ -1,0 +1,762 @@
+# Chương 311: Tiếp cận bệnh nhân mắc bệnh nguy kịch
+Phần 8: Hồi sức cấp cứu (Critical Care Medicine) — Section 1:
+Respiratory Critical Care
+Chương 311: Tiếp cận bệnh nhân mắc bệnh nguy kịch (Approach to
+the Patient with Critical Illness)
+311 Tiếp cận bệnh nhân mắc bệnh nguy kịch
+Rebecca M. Baron, Anthony F. Massaro
+Việc chăm sóc bệnh nhân mắc bệnh nguy kịch đòi hỏi sự hiểu biết thấu đáo về sinh lý bệnh và ban
+đầu tập trung vào hồi sức cho những bệnh nhân ở tình trạng suy giảm sinh lý cực độ. Quá trình hồi
+sức này thường diễn ra với nhịp độ nhanh và xảy ra sớm khi nhận thức chi tiết về các vấn đề bệnh
+lý mạn tính của bệnh nhân có thể vẫn chưa thực hiện được. Trong khi việc ổn định sinh lý đang diễn
+ra, các bác sĩ hồi sức tích cực (intensivist) cố gắng thu thập thông tin y tế nền quan trọng để bổ sung
+cho việc đánh giá theo thời gian thực về tình trạng sinh lý hiện tại của bệnh nhân. Nhiều công cụ có
+sẵn để hỗ trợ các bác sĩ hồi sức trong việc đánh giá sinh lý bệnh và xử trí suy cơ quan mới chớm, mang lại một khoảng thời gian cơ hội để chẩn đoán và điều trị (các) bệnh nền ở một bệnh nhân đã
+được ổn định. Tuy nhiên, bất chấp những công cụ này, việc đánh giá lâm sàng liên tục tại giường là
+điều bắt buộc trong chăm sóc bệnh nhân mắc bệnh nguy kịch. Thật vậy, việc sử dụng các can thiệp
+để hỗ trợ bệnh nhân, chẳng hạn như thở máy và liệu pháp thay thế thận, là phổ biến tại đơn vị hồi
+sức tích cực (ICU). Sự thấu hiểu các nguy cơ và lợi ích của những can thiệp tích cực và thường xâm
+lấn như vậy là rất quan trọng để đảm bảo kết quả tối ưu. Mặc dù vậy, các bác sĩ hồi sức phải nhận ra
+khi nào cơ hội hồi phục của bệnh nhân là mong manh hoặc không còn và phải tư vấn, an ủi những
+bệnh nhân sắp qua đời cùng thân nhân của họ nếu một thử nghiệm ban đầu về chăm sóc hỗ trợ xâm
+lấn không mang lại hiệu quả hoặc không phù hợp với tình trạng hiện tại của bệnh nhân. Các bác sĩ
+hồi sức tích cực thường phải chuyển hướng các mục tiêu chăm sóc từ hồi sức và chữa bệnh sang
+chăm sóc giảm nhẹ khi không thể giải quyết được bệnh lý nền. Đại dịch COVID-19 đã làm tăng
+nhu cầu và mức độ ưu tiên đối với các thực hành chăm sóc tích cực hiệu quả (Chương 205), cũng
+như nhu cầu hỗ trợ bổ sung cho việc chăm sóc sau ICU và phục hồi cho những người sống sót sau
+khi xuất viện khỏi ICU
+Y học hồi sức tích cực PHẦN 8
+## ĐÁNH GIÁ MỨC ĐỘ NẶNG CỦA BỆNH
+Tại ICU, các bệnh lý thường được phân loại theo mức độ nghiêm trọng. Nhiều hệ thống tính điểm
+mức độ nặng của bệnh (severity-of-illness [SOI]) đã được phát triển và kiểm định trong ba thập kỷ
+qua. Mặc dù các hệ thống tính điểm này đã được kiểm định là những công cụ để đánh giá quần thể
+bệnh nhân mắc bệnh nguy kịch, nhưng tính hữu dụng của chúng trong việc dự đoán kết cục của
+từng bệnh nhân cụ thể tại giường bệnh vẫn chưa rõ ràng. Tính hữu dụng của chúng có thể áp dụng
+nhiều hơn vào việc xác định các quần thể bệnh nhân cho các kết cục của thử nghiệm lâm sàng và
+các nghiên cứu dịch tễ học rộng hơn. Các điểm số SOI cũng hữu ích trong việc định hướng các
+chính sách quản trị bệnh viện, chỉ đạo việc phân bổ các nguồn lực như điều dưỡng và chăm sóc phụ
+trợ, và hỗ trợ đánh giá chất lượng chăm sóc của ICU theo thời gian. Việc kiểm định hệ thống tính
+điểm dựa trên tiền đề rằng tuổi tác, các bệnh lý mạn tính và những rối loạn so với sinh lý bình
+thường có liên quan đến việc gia tăng tỷ lệ tử vong. Tất cả các hệ thống tính điểm SOI hiện có đều
+được phát triển từ những bệnh nhân đã được nhập viện vào ICU. Tuy nhiên, gần đây việc sử dụng
+các hệ thống tính điểm trên lâm sàng đã tăng lên do các hướng dẫn đồng thuận sửa đổi về định
+nghĩa nhiễm khuẩn huyết (sepsis), như sẽ được trình bày chi tiết dưới đây. Các hệ thống tính điểm được sử dụng phổ biến nhất là SOFA (Đánh giá suy cơ quan tuần tự
+[Sequential Organ Failure Assessment]) và APACHE (Đánh giá sinh lý cấp tính và sức khỏe mạn
+tính [Acute Physiology and Chronic Health Evaluation]). Gần đây đã có sự quan tâm nhiều hơn đến
+việc sử dụng hệ thống tính điểm SOFA “nhanh”, hay qSOFA, để tiên lượng kết cục của nhiễm
+khuẩn huyết. HỆ THỐNG TÍNH ĐIỂM SOFA
+Hệ thống tính điểm SOFA bao gồm điểm số từ sáu hệ cơ quan, được phân độ từ 0 đến 4 tùy theo
+mức độ rối loạn chức năng (Bảng 311-1). Điểm số này có tính đến các can thiệp lâm sàng; nó có thể
+được đo lặp lại nhiều lần (nghĩa là mỗi ngày), và điểm số tăng lên tương quan với tỷ lệ tử vong gia
+tăng. Các hướng dẫn của hội nghị đồng thuận về nhiễm khuẩn huyết gần đây nhất đã đưa mức tăng
+ít nhất hai điểm trong thang điểm SOFA so với ban đầu vào làm tiêu chuẩn chẩn đoán nhiễm khuẩn
+huyết trong bối cảnh nghi ngờ hoặc đã xác định có nhiễm trùng. Những bệnh nhân nghi ngờ nhiễm
+trùng có thể được dự đoán có kết cục xấu điển hình của nhiễm khuẩn huyết nếu họ có ít nhất hai
+trong số các tiêu chuẩn lâm sàng sau: nhịp thở ≥22 breaths/min, tình trạng tâm thần thay đổi, hoặc
+huyết áp tâm thu ≤100 mmHg. Gần đây, một thang điểm lâm sàng tại giường mới sử dụng hai hoặc
+nhiều hơn các tiêu chuẩn lâm sàng kể trên đã xuất hiện và được gọi là SOFA nhanh (quick SOFA
+[qSOFA]). qSOFA nhằm mục đích sàng lọc bệnh nhân về nguy cơ có kết cục xấu do nhiễm khuẩn
+huyết từ
+Bảng 311-1: Cách tính điểm SOFA a
+## HỆ THỐNG ĐIỂM SỐ
+0 1 2 3 4
+Hô hấp
+Pao2/FIo2, mmHg (kPa)
+2 2
+≥400 (53.3) <400 (53.3) <300 (40) <200 (26.7) có hỗ
+trợ hô hấp
+<100 (13.3) có hỗ trợ
+hô hấp
+Đông máu Tiểu cầu, ×
+103/μL
+≥150 <150 <100 <50 <20
+Gan
+Bilirubin, mg/dL
+(μmol/L)
+<1.2 (20) 1.2–1.9 (20–32) 2.0–5.9 (33–101) 6.0–11.9 (102–
+204)
+>12.0 (204)
+Tim mạch MAP ≥70 mmHg MAP <70 mmHg Dopamine <5
+hoặc dobutamine
+(liều bất kỳ)b
+Dopamine 5.1–15
+hoặc epinephrine
+≤0.1 hoặc norepinephrine
+≤0.1b
+Dopamine >15 hoặc
+epinephrine >0.1
+hoặc norepinephrine >0.1b
+Hệ thần kinh trung ương
+Thang điểm hôn mê Glasgowc
+15 13–14 10–12 6–9 <6
+Thận Creatinine, mg/dL (μmol/L)
+hoặc lượng nước
+tiểu, mL/d
+<1.2 (110) 1.2–1.9 (110–
+170)
+2.0–3.4 (171–
+299)
+3.5–4.9 (300–
+440) hoặc
+<500
+>5.0 (440) hoặc
+<200
+aPhỏng theo JL Vincent et al: Working Group on Sepsis-Related Problems of the European Society
+of Intensive Care Medicine. The SOFA (Sepsis-related Organ Failure Assessment) score to describe
+organ dysfunction/failure. Intensive Care Med 22(7):707, 1996. bLiều catecholamine được tính
+bằng μg/kg mỗi phút trong ít nhất 1 h. cThang điểm hôn mê Glasgow (Glasgow Coma Scale) dao
+động từ 3 đến 15; điểm càng cao cho thấy chức năng thần kinh càng tốt. Chữ viết tắt: FIo2, phân số oxy hít vào (fraction of inspired oxygen); MAP, huyết áp động mạch
+trung bình (mean arterial pressure); Pao2, phân áp oxy (partial pressure of oxygen). 2 2
+các bối cảnh ngoài bệnh viện, khoa cấp cứu, và các khoa phòng bệnh viện nội trú. qSOFA không được phát triển, và hiện cũng không được khuyến cáo, như một công cụ sàng lọc
+chẩn đoán nhiễm khuẩn huyết, nhưng các nghiên cứu đang khảo sát tính hữu dụng của nó với vai
+trò như vậy, đặc biệt là ở những cơ sở nghèo nguồn lực có thể không có khả năng đo lường tất cả
+các thành phần của điểm số SOFA. HỆ THỐNG TÍNH ĐIỂM APACHE II
+Hệ thống APACHE II là hệ thống tính điểm SOI được sử dụng phổ biến nhất ở Bắc Mỹ. Tuổi, loại
+nhập viện ICU (sau phẫu thuật theo chương trình so với không phẫu thuật hoặc sau phẫu thuật cấp
+cứu), các vấn đề sức khỏe mạn tính, và 12 biến số sinh lý (giá trị xấu nhất của mỗi biến trong 24 h
+đầu tiên sau khi nhập viện ICU) được sử dụng để tính ra điểm số. Tỷ lệ tử vong tại bệnh viện được
+dự đoán được rút ra từ một công thức có tính đến điểm số APACHE II, nhu cầu phẫu thuật cấp cứu, và một phân loại chẩn đoán đặc hiệu theo bệnh có gán trọng số (Bảng 311-2). Mối quan hệ giữa
+điểm số APACHE II và nguy cơ tử vong được minh họa trong Hình 311-1. Các phiên bản cập nhật
+của hệ thống tính điểm APACHE (APACHE III và APACHE IV) đã được công bố. CÁC HỆ THỐNG TÍNH ĐIỂM KHÁC
+Có rất nhiều hệ thống tính điểm khác đã được phát triển, và hiện có các nghiên cứu đang diễn ra
+nhằm đánh giá tính hữu dụng của chúng. Đặc biệt, ngày càng có nhiều sự quan tâm đến việc sử
+dụng các hệ thống tính điểm trên hồ sơ bệnh án điện tử có thể kết hợp tốt hơn các bộ dữ liệu lớn
+hơn và theo thời gian thực từ bệnh nhân, và có thể cảnh báo các nhân viên y tế về những bệnh nhân
+có nguy cơ bị nhiễm khuẩn huyết và/hoặc có kết cục xấu do bệnh lý lâm sàng. SỐC (XEM THÊM CHƯƠNG 314)
+## ĐÁNH GIÁ BAN ĐẦU
+Sốc, một tình trạng phổ biến cần phải nhập viện ICU hoặc xảy ra trong quá trình chăm sóc hồi sức
+tích cực, được định nghĩa bởi sự hiện diện của tình trạng giảm tưới máu đa cơ quan đích. Các chỉ
+dấu lâm sàng bao gồm giảm huyết áp động mạch trung bình (MAP), nhịp tim nhanh, thở nhanh, da
+và các chi lạnh, thay đổi trạng thái tâm thần cấp tính, và thiểu niệu. Kết quả cuối cùng của giảm
+tưới máu đa cơ quan là thiếu oxy mô, thường kèm theo nhiễm toan lactic. Bởi vì MAP là tích số của
+cung lượng tim và sức cản mạch hệ thống (systemic vascular resistance [SVR]), nên việc giảm
+huyết áp có thể do giảm cung lượng tim và/hoặc SVR. Theo đó, một khi nghi ngờ có sốc, việc đánh
+giá ban đầu đối với bệnh nhân tụt huyết áp nên bao gồm đánh giá sớm tại giường về sự thỏa đáng
+của cung lượng tim (Hình 311-2). Bằng chứng lâm sàng của giảm cung lượng tim bao gồm huyết áp
+kẹt (pulse pressure hẹp, tức huyết áp tâm thu trừ huyết áp tâm trương)—một chỉ dấu tương quan với
+thể tích nhát bóp
+Bảng 311-2: Cách tính điểm đánh giá sinh lý cấp tính và sức khỏe mạn tính II (APACHE II) a
+Điểm
+sinh lý
+cấp tính
+## ĐIỂM SỐ +4 +3 +2 +1 +0 +1 +2 +3 +4
+Điểm
+sinh lý
+cấp tính
+Nhiệt độ
+trực tràng
+(°C)
+≥41 39.0–40.9 38.5–38.9 36.0–38.4 34.0–35.9 32.0–33.9 30.0–31.9 ≤29.9
+Huyết áp
+trung bình
+(mmHg)
+≥160 130–159 110–129 70–109 50–69 ≤49
+Nhịp tim
+(nhịp/phút)
+≥180 140–179 110–139 70–109 55–69 40–54 ≤39
+Nhịp thở
+(lần/phút)
+≥50 35–49 25–34 12–24 10–11 6–9 ≤5
+pH máu
+động mạch
+≥7.70 7.60–7.69 7.50–7.59 7.33–7.49 7.25–7.32 7.15–7.24 <7.15
+Ôxy hóa máu Nếu FIo2 >0.5, dùng (A –
+a) Do2
+Nếu FIo2
+≤0.5, dùng
+Pao2
+≥500 350–499 200–349 <200
+>70
+61–70 55–60 <55
+Natri
+huyết
+thanh
+(meq/L)
+≥180 160–179 155–159 150–154 130–149 120–129 111–119 ≤110
+Kali huyết
+thanh
+(meq/L)
+≥7.0 6.0–6.9 5.5–5.9 3.5–5.4 3.0–3.4 2.5–2.9 <2.5
+Creatinine
+huyết
+thanh
+(mg/dL)
+≥3.5 2.0–3.4 1.5–1.9 0.6–1.4 <0.6
+Hematocrit
+(%)
+≥60 50–59.9 46–49.9 30–45.9 20–29.9 <20
+Số lượng
+bạch cầu
+(103/mL)
+≥40 20–39.9 15–19.9 3–14.9 1–2.9 <1
+Thang điểm hôn mê
+Glasgowb,c
+## MỞ MẮT LỜI NÓI (CHƯA ĐẶT NỘI
+## KHÍ QUẢN)
+## LỜI NÓI (ĐÃ ĐẶT NỘI
+## KHÍ QUẢN)
+## HOẠT ĐỘNG VẬN ĐỘNG
+4—Tự nhiên 5—Định hướng tốt và nói
+chuyện
+5—Có vẻ nói được 6—Theo y lệnh
+3—Với kích thích lời nói 4—Mất định hướng và nói
+chuyện
+3—Khả năng nói đáng ngờ 5—Định vị đúng đau
+2—Với kích thích đau 3—Dùng từ ngữ không phù
+hợp
+1—Nhìn chung không đáp
+ứng
+4—Co rút chi khi kích thích
+đau
+1—Không đáp ứng 2—Âm thanh không thể
+hiểu được
+1—Không đáp ứng
+3—Tư thế mất vỏ
+2—Tư thế mất não
+1—Không đáp ứng
+Điểm phân bổ theo tuổi và bệnh mạn tính
+## TUỔI, NĂM ĐIỂM SỐ
+<45 0
+45–54 2
+55–64 3
+65–74 5
+≥75 6
+## TÌNH TRẠNG SỨC KHỎE MẠN TÍNH (TIỀN SỬ
+## BỆNH MẠN TÍNH)d
+## ĐIỂM SỐ
+Không có 0
+Nếu bệnh nhân nhập viện sau phẫu thuật theo chương trình 2
+Nếu bệnh nhân nhập viện sau phẫu thuật cấp cứu hoặc vì lý
+do khác ngoài sau phẫu thuật theo chương trình
+aĐiểm APACHE II là tổng điểm của điểm sinh lý cấp tính (dấu hiệu sinh tồn, tình trạng oxy hóa, các giá trị xét nghiệm), điểm hôn mê Glasgow, tuổi và điểm sức khỏe mạn tính. Nên sử dụng các
+giá trị xấu nhất trong 24 h đầu tiên tại ICU. Đối với creatinine huyết thanh, hãy nhân đôi số điểm
+trong trường hợp suy thận cấp. bThang điểm hôn mê Glasgow (Glasgow coma score [GCS]) = điểm
+mở mắt + điểm lời nói (có hoặc chưa đặt nội khí quản) + điểm vận động. cĐối với thành phần GCS
+của điểm sinh lý cấp tính, lấy 15 trừ đi GCS để thu được số điểm được phân bổ. dBệnh gan: xơ gan
+kèm tăng áp lực tĩnh mạch cửa hoặc bệnh não gan; tim mạch: đau thắt ngực nhóm IV theo NYHA
+(khi nghỉ ngơi hoặc với các hoạt động tự chăm sóc tối thiểu); phổi: giảm oxy máu mạn tính hoặc
+tăng thán khí mạn tính, đa hồng cầu, phụ thuộc máy thở; thận: thẩm phân phúc mạc mạn tính hoặc
+lọc máu chu kỳ; miễn dịch: cơ địa suy giảm miễn dịch. Chữ viết tắt: (A – a) Do2, chênh áp oxy phế nang - động mạch (alveolar-arterial oxygen difference);
+FIo2, phân số oxy hít vào (fraction of inspired oxygen); Pao2, phân áp oxy động mạch (partial
+pressure of oxygen); WBC, số lượng bạch cầu (white blood cell count). 2 2 2
+### Hình 311-1: Đường cong sống sót theo APACHE II
+[c311_01]
+Đường cong sống sót theo APACHE II (APACHE II survival curve). Xanh lam, không phẫu thuật;
+xanh lục, sau phẫu thuật.  Nhãn trong sơ đồ: 100 / 90 / 80 / 70 / 60 / 50 / 40 / 30 / 20 / 10 / 0 / 0–4 10–14 20–24 30–34 /
+5–9 15–19 25–29 35+ / Điểm số APACHE II (APACHE II Score) (xem sơ đồ gốc). thể tích—và các chi lạnh với thời gian làm đầy mao mạch kéo dài, thường được gọi thông tục là
+“sốc lạnh” (“cold shock”). Điều quan trọng là phải sờ các phần gần của chi (ví dụ: vùng đùi) thay vì
+các phần xa của chi để xác định mức độ “lạnh” tương đối, vì những bệnh nhân mắc bệnh mạch máu
+ngoại biên có thể luôn luôn có các chi xa bị lạnh. Các dấu hiệu của tăng cung lượng tim bao gồm
+huyết áp kẹt giãn rộng (đặc biệt là với huyết áp tâm trương giảm), các chi ấm với mạch nảy mạnh, và thời gian làm đầy mao mạch nhanh, thường được gọi thông tục là “sốc ấm” (“warm shock”). Nếu một bệnh nhân tụt huyết áp có các dấu hiệu lâm sàng của tăng cung lượng tim, có thể suy ra
+rằng huyết áp giảm là do giảm SVR.
+### Hình 311-2: Tiếp cận bệnh nhân sốc
+[c311_02]
+Tiếp cận bệnh nhân sốc (Approach to the patient in shock). JVP, áp lực tĩnh mạch cảnh (jugular
+venous pressure).  Nhãn trong sơ đồ: SỐC (SHOCK) / Chi lạnh, ẩm (Cold, clammy extremities) | Chi ấm, mạch
+nảy (Warm, bounding extremities) / Cung lượng tim thấp (Low cardiac output) | Cung lượng
+tim cao (High cardiac output) / Có thể chuyển thành (May convert to) / JVP, ran nổ (JVP, crackles) | JVP, hạ huyết áp tư thế (JVP, orthostasis) | Sốc nhiễm khuẩn, suy gan (Septic shock, liver failure) / Tim “đầy” (Heart is “full”) (sốc tim [cardiogenic shock]) | Kháng sinh, hồi sức
+tích cực (Antibiotics, aggressive resuscitation) / Đánh giá thiếu máu cục bộ cơ tim (Evaluate for
+myocardial ischemia) | Tim “rỗng” (Heart is “empty”) (sốc giảm thể tích [hypovolemic shock]) /
+Cân nhắc siêu âm tim, theo dõi mạch máu xâm lấn (Consider echocardiogram, invasive vascular
+monitoring) | Truyền dịch tĩnh mạch (Intravenous fluids) / Không cải thiện (No improvement) /
+Thuốc tăng co bóp cơ tim, giảm hậu gánh (Inotropes, afterload reduction) / Những gì không phù
+hợp? (What does not fit?) / Cơn suy thượng thận cấp, hội chứng tim phải, bệnh màng ngoài tim
+(Adrenal crisis, right heart syndrome, pericardial disease) / Cân nhắc siêu âm tim, theo dõi mạch
+máu xâm lấn (Consider echocardiogram, invasive vascular monitoring) (xem sơ đồ gốc). Ở những bệnh nhân tụt huyết áp có các dấu hiệu giảm cung lượng tim, việc đánh giá tình trạng thể
+tích nội mạch là thích hợp. Một bệnh nhân tụt huyết áp với tình trạng giảm thể tích nội mạch có thể
+có tiền sử gợi ý xuất huyết hoặc các mất mát thể tích khác (ví dụ: nôn mửa, tiêu chảy, đa niệu). Mặc
+dù bằng chứng về giảm áp lực tĩnh mạch cảnh (JVP) thường được tìm kiếm, nhưng các số đo tĩnh
+của áp lực nhĩ phải không dự đoán đáng tin cậy về khả năng đáp ứng bù dịch; sự thay đổi áp lực nhĩ
+phải theo chức năng của hô hấp tự nhiên là một chỉ dấu dự đoán tốt hơn về khả năng đáp ứng bù
+dịch (Hình 311-3). Những bệnh nhân bị sốc có đáp ứng bù dịch (nghĩa là do giảm thể tích) cũng có
+thể biểu hiện những thay đổi lớn về áp lực mạch theo hô hấp trong quá trình thở máy (Hình 311-4). Các thông số đo lường tại giường khác có thể giúp đánh giá xem bệnh nhân có còn đáp ứng bù dịch
+hay không, bao gồm các đáp ứng với nghiệm pháp truyền dịch thử thách (volume challenge) hoặc
+nghiệm pháp nâng chân thẳng (làm tăng lượng máu tĩnh mạch trở về) tương quan với sự cải thiện
+tưới máu. Các công cụ như vậy bao gồm đánh giá những thay đổi về JVP hoặc độ bão hòa oxy tĩnh
+mạch trung tâm, đánh giá những thay đổi về độ biến thiên áp lực mạch, xác định những thay đổi về
+độ xẹp của tĩnh mạch chủ dưới bằng siêu âm, và kiểm tra những thay đổi về thể tích nhát bóp của
+thất trái bằng siêu âm tim. Không có phép đo đơn lẻ nào trong số này được chứng minh là có tương
+quan độc lập, nhưng sự kết hợp giữa các đánh giá này với phán đoán lâm sàng có thể giúp xác định
+xem bệnh nhân có còn đáp ứng thể tích hay không. Một bệnh nhân tụt huyết áp với tăng thể tích nội
+mạch và rối loạn chức năng tim có thể có tiếng ngựa phi T3 (S3) và/hoặc T4 (S4) khi thăm khám, tăng JVP, phù chi, và ran nổ khi nghe phổi. X-quang ngực có thể cho thấy bóng tim to, giãn rộng
+cuống mạch, các đường Kerley B, và phù phổi. Ngày càng có nhiều sự sử dụng siêu âm thay thế
+cho chụp X-quang ngực ở các cơ sở hạn chế về nguồn lực. Đau ngực và các biến đổi điện tâm đồ
+phù hợp với thiếu máu cục bộ có thể được ghi nhận (Chương 316). Ở những bệnh nhân tụt huyết áp có bằng chứng lâm sàng về tăng cung lượng tim, việc tìm kiếm các
+nguyên nhân gây giảm SVR là phù hợp. Những bệnh nhân này thường đòi hỏi phải hồi sức thể tích
+ban đầu có mục tiêu (như đã mô tả ở trên), sau một liều bolus dịch ban đầu, để đạt được tình trạng
+thể tích bình thường (euvolemia), và thường cần dùng thuốc vận mạch để duy trì trương lực mạch
+máu. Nguyên nhân phổ biến nhất gây tụt huyết áp kèm cung lượng tim cao là nhiễm khuẩn huyết
+(Chương 315). Những bệnh nhân nghi ngờ nhiễm khuẩn huyết nên được dùng sớm kháng sinh phổ
+rộng với liều lượng thích hợp và kiểm soát nguồn nhiễm trùng khi khả thi. Các nguyên nhân khác
+gây tụt huyết áp kèm cung lượng tim cao bao gồm suy gan, viêm tụy nặng, suy thượng thận, bỏng, chấn thương, sốc phản vệ, nhiễm độc giáp, và các luồng thông động tĩnh mạch ngoại biên. Việc đặt các đường truyền để theo dõi và chăm sóc bệnh nhân mắc bệnh nguy kịch có thể là cần
+thiết. Trong hai thập kỷ qua, việc xử trí sốc đã được cải thiện đến mức không phải tất cả bệnh nhân
+đều cần đặt đường truyền tĩnh mạch trung tâm và đường động mạch, và các hướng dẫn về nhiễm
+khuẩn huyết gần đây ủng hộ việc sử dụng các đường truyền ngoại biên để dùng thuốc vận mạch, nếu cần, trong khi đang thiết lập đường tiếp cận tĩnh mạch trung tâm. Tuy nhiên, nếu bệnh nhân cho
+thấy tình trạng sốc không được giải quyết nhanh chóng, biểu hiện qua nhu cầu tiếp tục dùng thuốc
+vận mạch và/hoặc cần đo lặp lại nhiều lần JVP và/hoặc độ bão hòa O2 tĩnh mạch trung tâm, thì việc
+đặt một đường động mạch để theo dõi huyết áp và khí máu động mạch, cũng như một đường tĩnh
+mạch trung tâm để dùng các thuốc vận mạch và theo dõi JVP và/hoặc độ bão hòa O2 tĩnh mạch
+trung tâm, có thể là cần thiết. Lý tưởng nhất, các đường truyền nên được đặt trong điều kiện vô
+khuẩn bằng cách sử dụng phương pháp bảng kiểm theo phác đồ, và các đường truyền nên được rút
+ra ngay khi không còn cần thiết để tránh nguy cơ nhiễm trùng liên quan đến đường truyền. Tóm lại, các phân loại sốc phổ biến nhất là sốc giảm thể tích, sốc tim, và sốc có cung lượng tim cao
+kèm giảm SVR (tụt huyết áp cung lượng cao). Chắc chắn rằng có nhiều hơn một phân loại có thể
+xảy ra đồng thời (ví dụ: sốc giảm thể tích kết hợp với sốc nhiễm khuẩn). Thường có thể xảy ra
+trường hợp biểu hiện ban đầu với sốc nhiễm khuẩn có thể gây ra gánh nặng cho tim, đặc biệt ở
+những bệnh nhân có rối loạn chức năng tim tiềm ẩn, đến mức về sau tình trạng suy tim có thể phát
+sinh. Việc đánh giá ban đầu đối với một bệnh nhân bị sốc chỉ nên mất vài phút. Điều quan trọng là phải
+tiến hành hồi sức tích cực theo mục tiêu trên cơ sở đánh giá ban đầu, đặc biệt là vì việc hồi sức sớm
+trong sốc nhiễm khuẩn và sốc tim có thể cải thiện tỷ lệ sống sót (xem bên dưới). Nếu đánh giá ban
+đầu tại giường mang lại dữ liệu mơ hồ hoặc gây nhiễu, các đánh giá khách quan hơn như siêu
+âm/siêu âm tim có thể hữu ích như đã mô tả ở trên. Ở bệnh nhân tự
+thở, tạo thuận lợi cho trạng thái công cơ hô hấp ở mức tối thiểu. Với việc thiết lập thở máy trong
+điều trị sốc, tình trạng tụt giảm thêm MAP thường được ghi nhận. Các nguyên nhân bao gồm cản
+trở lượng máu tĩnh mạch trở về do thông khí áp lực dương, giảm tiết catecholamine nội sinh khi
+tình trạng căng thẳng liên quan đến suy hô hấp thuyên giảm, và tác dụng của các thuốc được sử
+dụng để tạo thuận lợi cho đặt nội khí quản (ví dụ:, Hình 311-3: Thay đổi áp lực nhĩ phải trong quá trình thở tự nhiên ở bệnh nhân sốc có cung
+lượng tim tăng lên khi đáp ứng với bù dịch tĩnh mạch
+Thay đổi áp lực nhĩ phải trong quá trình thở tự nhiên ở bệnh nhân sốc có cung lượng tim tăng lên
+khi đáp ứng với bù dịch tĩnh mạch (Right atrial pressure change during spontaneous respiration in a
+patient with shock whose cardiac output will increase in response to intravenous fluid
+administration). Áp lực nhĩ phải giảm từ 7 mmHg xuống 4 mmHg. Thanh nằm ngang đánh dấu thời
+điểm hít vào tự nhiên.  Nhãn trong sơ đồ: Hít vào tự nhiên (Spontaneous inspiration) / Thời gian (Time) (xem sơ đồ
+gốc). những bệnh nhân tự thở, hình ảnh xẹp tĩnh mạch chủ dưới nhìn thấy trên siêu âm có thể dự đoán
+tình trạng đáp ứng bù dịch. Ngày càng có nhiều trường hợp siêu âm ngực và bụng được các bác sĩ
+hồi sức sử dụng như một phần mở rộng của việc thăm khám lâm sàng nhằm đánh giá nhanh thể tích
+đổ đầy ước tính, sự thỏa đáng của hiệu suất hoạt động của tim, và các dấu hiệu của các bệnh lý đặc
+hiệu khác (ví dụ: chèn ép tim cấp, thuyên tắc phổi, phù phổi, tràn khí màng phổi). Mục tiêu của hồi
+sức tích cực là tái lập tưới máu mô thỏa đáng và do đó ngăn ngừa hoặc giảm thiểu tổn thương cơ
+quan đích. Điều quan trọng không kém là không hồi sức quá mức cho bệnh nhân, vì ngày càng có
+nhiều nhận thức cho rằng hồi sức dịch quá mức nhiều khả năng là không mang lại lợi ích. Do đó, hồi sức dịch có mục tiêu là cái đích cần hướng tới. HỖ TRỢ THỞ MÁY (XEM THÊM CHƯƠNG 313)
+Trong quá trình hồi sức ban đầu cho bệnh nhân bị sốc, cần tuân thủ các nguyên tắc hồi sinh tim phổi
+nâng cao. Đánh giá sớm khả năng bảo vệ đường thở của bệnh nhân và duy trì sự trao đổi khí thỏa
+đáng là bắt buộc. Đặt nội khí quản sớm và thở máy thường được yêu cầu. Các lý do cho việc thiết
+lập đặt nội khí quản và thở máy bao gồm suy hô hấp giảm oxy máu cấp và suy thông khí, vốn
+thường đi kèm với sốc. Suy hô hấp giảm oxy máu cấp có thể xảy ra ở những bệnh nhân bị sốc tim
+và phù phổi (Chương 316) cũng như ở những người bị sốc nhiễm khuẩn có viêm phổi hoặc hội
+chứng suy hô hấp cấp tiến triển (ARDS) (các Chương 204, 312 và 315). Suy thông khí thường xảy
+ra do hậu quả của sự gia tăng gánh nặng lên hệ hô hấp dưới dạng toan chuyển hóa cấp (thường là
+toan lactic) hoặc toan hô hấp, hoặc giảm độ giãn nở của phổi (ví dụ: do phù phổi hoặc viêm phổi).
+### Hình minh họa Chương 311 (trang 5630)
+[c311_03]
+Tưới máu không đầy đủ cho các cơ hô hấp trong bối cảnh sốc có thể là một lý do khác cho việc đặt
+nội khí quản và thở máy sớm. Bình thường, các cơ hô hấp chỉ nhận một tỷ lệ rất nhỏ trong tổng
+cung lượng tim. Tuy nhiên, ở những bệnh nhân bị sốc kèm suy hô hấp, tỷ lệ cung lượng tim dành
+cho các cơ hô hấp có thể tăng gấp 10-fold hoặc nhiều hơn. Sự sản xuất acid lactic từ hoạt động cơ
+hô hấp không hiệu quả có thể tạo ra thêm một gánh nặng thông khí bổ sung. Thở máy có thể làm giảm công thở và cho phép tái phân phối cung lượng tim hạn chế đến các cơ
+quan quan trọng khác. Bệnh nhân biểu hiện tình trạng suy hô hấp qua việc không thể nói hết câu
+trọn vẹn, co kéo các cơ hô hấp phụ, hoạt động cơ bụng nghịch ngôn, thở cực nhanh (>40
+breaths/min), và nhịp thở giảm dần mặc dù xung động kích thích thở ngày càng tăng. Khi các bệnh
+nhân bị sốc được hỗ trợ bằng thở máy, một mục tiêu chính là máy thở ban đầu sẽ đảm nhận toàn bộ
+hoặc phần lớn công của
+propofol, thuốc phiện [opiates]). Những bệnh nhân có rối loạn chức năng tim phải hoặc tăng áp lực
+động mạch phổi từ trước cũng có thể bị giảm cung lượng tim liên quan đến sự gia tăng hậu gánh
+của thất phải do thông khí áp lực dương gây ra. Theo đó, tình trạng tụt huyết áp nên được dự liệu
+trước trong và sau khi đặt nội khí quản. Bởi vì nhiều bệnh nhân trong số này có thể có đáp ứng bù
+dịch, nên việc truyền dịch IV nên được cân nhắc, và việc hỗ trợ thuốc vận mạch quanh thời điểm
+đặt nội khí quản cũng có thể cần thiết. Hình 311-2 tóm tắt chẩn đoán và điều trị các loại sốc khác
+nhau. Để thảo luận thêm về từng thể sốc riêng biệt, xem các Chương 314, 315 và 316. SUY HÔ HẤP
+Suy hô hấp là một trong những lý do phổ biến nhất để nhập viện ICU. Tại một số ICU, ≥75% bệnh
+nhân cần thở máy trong thời gian nằm viện. Suy hô hấp có thể được phân loại theo cơ chế dựa trên
+các rối loạn sinh lý bệnh trong chức năng hô hấp. SUY HÔ HẤP TYPE I: SUY HÔ HẤP GIẢM OXY MÁU CẤP
+Loại suy hô hấp này xảy ra khi phế nang bị ngập dịch và sau đó là bất tương xứng thông khí - tưới
+máu cùng sinh lý luồng thông (shunt) trong phổi. Tình trạng ngập dịch phế nang có thể là hậu quả
+của phù phổi, tổn thương phổi, viêm phổi, hoặc xuất huyết phế nang. Phù phổi có thể được phân
+loại tiếp thành do tăng áp lực vi mạch phổi, như thấy trong suy tim và quá tải thể tích nội mạch, hoặc do ARDS (“phù phổi áp lực thấp,” Chương 312). Hội chứng này được định nghĩa bởi khởi
+phát cấp tính (≤1 week) của các đám mờ hai bên trên hình ảnh học lồng ngực không được giải thích
+đầy đủ do suy tim hoặc quá tải dịch và thường bao gồm bất tương xứng thông khí - tưới máu cùng
+sinh lý shunt đòi hỏi phải dùng áp lực dương cuối kỳ thở ra (PEEP). Một định nghĩa toàn cầu mới
+cho ARDS đã được đề xuất mà không dựa vào chụp X-quang ngực, khí máu động mạch, hoặc việc
+sử dụng hỗ trợ thở máy với PEEP. Suy hô hấp Type I xảy ra trong các bối cảnh lâm sàng như nhiễm
+khuẩn huyết, hít sặc dịch dạ dày, viêm phổi, COVID-19 (Chương 205), đuối nước suýt chết, truyền
+nhiều khối hồng cầu/máu, và viêm tụy cấp. Tỷ lệ tử vong ở những bệnh nhân mắc ARDS trước đây
+theo truyền thống là rất cao (50–70%), mặc dù những thay đổi trong chăm sóc bệnh nhân đã dẫn
+đến tỷ lệ tử vong gần hơn với 30% (xem bên dưới). Đại dịch COVID-19 đã dẫn đến sự gia tăng
+đáng kể tỷ lệ mắc ARDS do virus làm trung gian. Đã có bằng chứng rõ ràng rằng việc thở máy cho bệnh nhân ARDS có thể làm lan rộng tổn thương
+phổi. Như thấy trong Hình 311-5, mối quan hệ áp lực - thể tích của phổi trong ARDS không phải là
+tuyến tính. Các phế nang có thể bị xẹp ở thể tích phổi rất thấp. Các nghiên cứu trên động vật đã gợi
+ý rằng sự căng giãn lặp đi lặp lại và căng quá mức của các phế nang bị tổn thương trong quá trình
+thở máy có thể làm tổn thương phổi nhiều hơn nữa. Mối lo ngại về tình trạng căng phế nang quá
+mức này, được gọi là “chấn thương do thể tích” (“volutrauma”) do máy thở gây ra, đã dẫn đến một
+thử nghiệm tiến cứu ngẫu nhiên đa trung tâm so sánh các chiến lược thông khí truyền thống cho
+ARDS (thể tích khí lưu thông lớn: 12 mL/kg trọng lượng cơ thể lý tưởng) với thể tích khí lưu thông
+thấp (6 mL/kg trọng lượng cơ thể lý tưởng). Nghiên cứu này cho thấy sự giảm rõ rệt tỷ lệ tử vong ở
+nhóm thể tích khí lưu thông thấp so với nhóm thể tích khí lưu thông cao (31 vs 39.8%). Các nghiên
+cứu khác đã gợi ý rằng thể tích khí lưu thông lớn có thể dẫn đến ARDS ở những bệnh nhân ban đầu
+không
+### Hình 311-4: Thay đổi áp lực mạch trong quá trình thở máy ở bệnh nhân sốc có cung lượng tim
+[c311_04]
+tăng lên khi đáp ứng với bù dịch tĩnh mạch
+Thay đổi áp lực mạch trong quá trình thở máy ở bệnh nhân sốc có cung lượng tim tăng lên khi đáp
+ứng với bù dịch tĩnh mạch (Pulse pressure change during mechanical ventilation in a patient with
+shock whose cardiac output will increase in response to intravenous fluid administration). Áp lực
+mạch (huyết áp tâm thu trừ huyết áp tâm trương) thay đổi trong quá trình thở máy ở một bệnh nhân
+bị sốc nhiễm khuẩn.  Nhãn trong sơ đồ: 90 / 60 / 30 / 0 / Thời gian (Time) (xem sơ đồ gốc).
+### Hình 311-5: Mối quan hệ áp lực - thể tích trong phổi của một bệnh nhân mắc hội chứng suy hô
+[c311_05]
+hấp cấp tiến triển (ARDS)
+Mối quan hệ áp lực - thể tích trong phổi của một bệnh nhân mắc hội chứng suy hô hấp cấp tiến triển
+(ARDS) (Pressure-volume relationship in the lungs of a patient with acute respiratory distress
+syndrome [ARDS]). Tại điểm uốn dưới (lower inflection point), các phế nang bị xẹp bắt đầu mở ra
+và độ giãn nở của phổi thay đổi. Tại điểm uốn trên (upper deflection point), các phế nang trở nên
+căng quá mức. Hình dạng và kích thước của các phế nang được minh họa ở phần trên cùng của hình.  Nhãn trong sơ đồ: Phế nang (Alveoli) / D / 500 / C / Điểm uốn trên (Upper inflection point) /
+250 / B / Điểm uốn dưới (Lower inflection point) / A / 0 15 30 45 / Áp lực, cmH2O (Pressure, cmH2O) (xem sơ đồ gốc). mắc phải vấn đề này. Tư thế nằm sấp (prone positioning) đã được chứng minh là cải thiện tỷ lệ sống
+sót ở những bệnh nhân mắc ARDS nặng và đã được áp dụng rộng rãi hơn ở nhiều trung tâm đối với
+ARDS do COVID-19. Những bệnh nhân chọn lọc có thể nhận được lợi ích từ thuốc chẹn thần kinh
+cơ trong ARDS. Ngoài ra, một chiến lược xử trí “bảo tồn dịch” (“fluid-conservative”) (duy trì áp
+lực tĩnh mạch trung tâm [CVP] hoặc áp lực động mạch phổi bít [PCWP] ở mức thấp) có liên quan
+đến việc giảm số ngày thở máy so với chiến lược “truyền dịch tự do” (“fluid-liberal”) (duy trì CVP
+hoặc PCWP tương đối cao) trong ARDS ở những bệnh nhân đã được hồi sức thoát khỏi sốc. Ngày
+càng có nhiều sự quan tâm đến việc tránh đặt nội khí quản ở bệnh nhân ARDS bằng cách sử dụng
+nhiều thiết bị khác nhau, chẳng hạn như mặt nạ, hệ thống cung cấp oxy dòng cao, và mũ trùm
+(helmets) để hỗ trợ hô hấp vốn đã được áp dụng rộng rãi hơn trong đại dịch COVID và nhiều khả
+năng hơn ở các cơ sở hạn chế về nguồn lực khi khả thi; tuy nhiên, điều này phải được cân bằng với
+mối lo ngại rằng thể tích khí lưu thông cao hơn trong quá trình thở tự nhiên với các thiết bị này có
+thể dẫn đến sự tiến triển của tổn thương phổi có từ trước. SUY HÔ HẤP TYPE II: SUY HÔ HẤP TĂNG THÁN KHÍ
+Loại suy hô hấp này là hậu quả của giảm thông khí phế nang và xuất phát từ việc không có khả
+năng thải trừ carbon dioxide một cách hiệu quả. Các cơ chế được phân loại theo sự suy giảm xung
+động kích thích thở của hệ thần kinh trung ương (CNS) (thường được gọi thông tục là “không chịu
+thở” [“won’t breathe”]), suy giảm sức cơ kèm theo suy chức năng thần kinh cơ trong hệ thống hô
+hấp, và gia tăng gánh nặng lên hệ hô hấp (với hai cơ chế sau thường được gọi thông tục là “không
+thể thở” [“can’t breathe”]). Các nguyên nhân gây giảm xung động thở của CNS bao gồm quá liều
+thuốc, tổn thương thân não, rối loạn thở khi ngủ, và suy giáp nặng. Giảm sức cơ có thể do suy giảm
+dẫn truyền thần kinh cơ (ví dụ: bệnh nhược cơ, hội chứng Guillain-Barré, xơ cột bên teo cơ) hoặc
+yếu cơ hô hấp (ví dụ: bệnh cơ, rối loạn điện giải, mỏi cơ). Gánh nặng tổng thể lên hệ hô hấp có thể
+được phân loại phụ thành gánh nặng kháng trở (ví dụ: co thắt phế quản), gánh nặng do giảm độ giãn
+nở của phổi (ví dụ: phù phế nang, xẹp phổi, áp lực dương cuối kỳ thở ra nội tại [auto-PEEP]—xem
+bên dưới), gánh nặng do giảm độ giãn nở thành ngực (ví dụ: tràn khí màng phổi, tràn dịch màng
+phổi, chướng bụng), và gánh nặng do tăng nhu cầu thông khí phút (ví dụ: thuyên tắc phổi với phân
+số khoảng chết tăng, nhiễm khuẩn huyết). Các trụ cột điều trị suy hô hấp tăng thán khí nhằm hướng tới việc đảo ngược (các) nguyên nhân nền
+tảng của suy thông khí. Thông khí áp lực dương không xâm lấn với mặt nạ mũi hoặc mặt nạ mặt
+vừa khít, tránh đặt nội khí quản, có thể làm ổn định những bệnh nhân này trong một số trường hợp
+nhất định. Phương pháp tiếp cận này đã được chứng minh là có lợi trong điều trị những bệnh nhân
+có đợt kịch phát của bệnh phổi tắc nghẽn mạn tính; nó ít được thử nghiệm rộng rãi trong các loại
+suy hô hấp khác nhưng vẫn có thể được thử áp dụng với sự theo dõi chặt chẽ khi không có các
+chống chỉ định (ví dụ: huyết động không ổn định, không có khả năng bảo vệ đường thở, ngừng thở, tăng tiết đờm dãi đường thở nhiều, nguy cơ hít sặc đáng kể). SUY HÔ HẤP TYPE III: XẸP PHỔI
+Dạng suy hô hấp này là hậu quả của xẹp phổi. Bởi vì xẹp phổi xảy ra rất phổ biến trong giai đoạn
+chu phẫu, nên dạng này còn được gọi là suy hô hấp chu phẫu. Sau khi gây mê toàn thân, sự suy
+giảm dung tích cặn chức năng dẫn đến tình trạng xẹp các đơn vị phổi vùng thấp. Tình trạng xẹp
+phổi như vậy có thể được điều trị bằng cách thay đổi tư thế thường xuyên, vật lý trị liệu ngực, tư thế
+ngồi thẳng, và kiểm soát đau vết mổ và/hoặc đau bụng. Thông khí áp lực dương không xâm lấn
+cũng có thể được sử dụng để đảo ngược tình trạng xẹp phổi theo vùng. SUY HÔ HẤP TYPE IV: NHU CẦU CHUYỂN HÓA
+Dạng này thường xuất phát nhất từ tình trạng giảm tưới máu các cơ hô hấp ở bệnh nhân bị sốc. Bình
+thường, các cơ hô hấp tiêu thụ <5% tổng cung lượng tim và lượng oxy cung cấp. Bệnh nhân bị sốc
+thường gặp phải tình trạng suy hô hấp do phù phổi (ví dụ: trong sốc tim), nhiễm toan lactic, và thiếu
+máu. Trong bối cảnh này, lên đến 40% cung lượng tim có thể được phân phối đến các cơ hô hấp. Đặt nội khí quản và thở máy có thể cho phép tái phân phối cung lượng tim rời khỏi các cơ hô hấp
+để quay trở lại các cơ quan quan trọng trong khi sốc đang được điều trị. Ngoài ra, các nguyên nhân
+khác gây toan chuyển hóa đáng kể có thể cần hỗ trợ thông khí trong khi việc giải quyết nguyên
+nhân nền tảng của tình trạng toan được tiến hành. CHĂM SÓC BỆNH NHÂN THỞ MÁY
+Bệnh nhân thở máy thường xuyên cần dùng thuốc an thần và thuốc giảm đau. Thuốc phiện (opiates)
+là trụ cột điều trị để giảm đau ở bệnh nhân thở máy. Sau khi đã đảm bảo kiểm soát đau thỏa đáng, các chỉ định bổ sung cho việc dùng thuốc an thần bao gồm giải lo âu; điều trị cảm giác khó thở chủ
+quan; giảm tăng hoạt hệ thần kinh tự chủ, vốn có thể thúc đẩy thiếu máu cục bộ cơ tim; và giảm
+tổng mức tiêu thụ O2 (Vo2). Các thuốc an thần non-benzodiazepine được ưu tiên hơn vì các
+benzodiazepine có liên quan đến việc gia tăng mê sảng và kết cục xấu hơn cho bệnh nhân. Thuốc chẹn thần kinh cơ cisatracurium đôi khi được sử dụng để tạo thuận lợi cho thở máy ở những
+bệnh nhân có tình trạng bất đồng bộ máy thở trầm trọng mặc dù đã dùng an thần tối ưu, đặc biệt là
+trong bối cảnh ARDS nặng. Việc sử dụng các thuốc này có thể dẫn đến yếu cơ kéo dài—một bệnh
+lý cơ được gọi là hội chứng sau liệt cơ. Vì lý do này, các thuốc chẹn thần kinh cơ thường được sử
+dụng như một biện pháp cuối cùng khi việc an thần tích cực không đạt được sự đồng bộ giữa bệnh
+nhân và máy thở. Bởi vì các thuốc chẹn thần kinh cơ dẫn đến liệt cơ do dược lý mà không làm thay
+đổi trạng thái tâm thần, nên việc gây quên do thuốc an thần là bắt buộc khi sử dụng các thuốc này. Tình trạng mất trí nhớ/quên có thể đạt được một cách đáng tin cậy với propofol và các
+benzodiazepine như lorazepam và midazolam. Ngoài bối cảnh liệt cơ do dược lý, có rất ít dữ liệu
+ủng hộ quan điểm rằng việc gây quên là bắt buộc ở tất cả bệnh nhân cần đặt nội khí quản và thở
+máy. Bởi vì nhiều bệnh nhân mắc bệnh nguy kịch này có suy giảm chức năng gan và thận, nên các
+thuốc an thần và opiates có thể tích lũy khi được dùng trong thời gian dài. Một phương pháp tiếp
+cận an thần dựa trên phác đồ của điều dưỡng cho bệnh nhân thở máy hoặc việc ngắt truyền thuốc an
+thần hàng ngày kết hợp với các thử nghiệm thở tự nhiên hàng ngày đã được chứng minh là ngăn
+ngừa tích lũy thuốc quá mức và rút ngắn thời gian cả thở máy lẫn thời gian nằm ICU (xem bên
+dưới). (Xem thêm Chương 313.) Trong khi việc hiểu thấu đáo về sinh lý bệnh của suy hô hấp là
+điều cần thiết để chăm sóc bệnh nhân tối ưu, thì việc nhận biết sự sẵn sàng của bệnh nhân để cai thở
+máy cũng quan trọng tương tự. Một số nghiên cứu đã chỉ ra rằng các thử nghiệm thở tự nhiên hàng
+ngày có thể xác định những bệnh nhân đã sẵn sàng để rút nội khí quản. Theo đó, tất cả bệnh nhân đã
+đặt nội khí quản, thở máy nên được sàng lọc chức năng hô hấp hàng ngày. Nếu tình trạng oxy hóa ổn định (nghĩa là Pao2/FIo2 [phân áp oxy/phân số oxy hít vào] >200 và
+PEEP ≤5 cmH2O), phản xạ ho và phản xạ đường thở còn nguyên vẹn, và không có thuốc vận mạch
+hay thuốc an thần nào đang được dùng, thì bệnh nhân đã vượt qua bài kiểm tra sàng lọc và nên trải
+qua một thử nghiệm thở tự nhiên (SBT). Nếu đang dùng thuốc an thần, bệnh nhân cũng có thể trải
+qua một thử nghiệm thức tỉnh tự nhiên (SAT) để xác định xem họ có thể duy trì sự tỉnh táo và tình
+trạng hô hấp thỏa đáng mà không cần thuốc an thần hay không. Thử nghiệm SAT/SBT bao gồm
+một khoảng thời gian thở qua ống nội khí quản mà không có hỗ trợ máy thở đáng kể (áp lực dương
+đường thở liên tục [CPAP] 5 cmH2O có hoặc không có hỗ trợ áp lực mức thấp [ví dụ: 5 cmH2O] và
+hệ thống thở ống chữ T mở đều đã được kiểm định) trong 30–120 min. Thử nghiệm thở tự nhiên
+được tuyên bố là thất bại và phải dừng lại nếu xảy ra bất kỳ điều nào sau đây: (1) nhịp thở >35/min
+trong >5 min, (2) độ bão hòa O2 <90%, (3) nhịp tim >140/min hoặc tăng hoặc giảm 20% so với ban
+đầu, (4) huyết áp tâm thu <90 mmHg hoặc >180 mmHg, hoặc (5) tăng lo âu hoặc vã mồ hôi. Nếu
+khi kết thúc thử nghiệm thở tự nhiên, không có biến cố nào kể trên xảy ra, bệnh nhân có thể được
+xem xét để thử rút nội khí quản. Các phương pháp tiếp cận dựa trên phác đồ như vậy đối với chăm sóc bệnh nhân có thể có tác động
+quan trọng đến thời gian thở máy và thời gian nằm viện ICU. Bất chấp cách tiếp cận cẩn thận như
+vậy để cai thở máy, có tới 10% bệnh nhân xuất hiện suy hô hấp sau khi rút nội khí quản và có thể
+cần phải thở máy trở lại. Nhiều bệnh nhân trong số này sẽ cần phải đặt lại nội khí quản. Việc sử
+dụng thông khí không xâm lấn như một chiến lược cứu vãn ở những bệnh nhân thất bại khi rút nội
+khí quản có thể liên quan ở một số bệnh nhân với kết cục xấu hơn so với việc đặt lại nội khí quản
+ngay lập tức. Một số nghiên cứu cho thấy có những phân nhóm bệnh nhân có thể nhận được lợi ích
+từ việc sử dụng thông khí không xâm lấn hoặc liệu pháp oxy qua ống thông mũi dòng cao ngay sau
+khi rút nội khí quản, vì người ta tin rằng mức PEEP thấp và/hoặc dòng hít vào được cung cấp bởi
+các thiết bị này sau khi rút nội khí quản có thể hữu ích. SUY ĐA HỆ CƠ QUAN
+Suy đa hệ cơ quan, tình trạng thường liên quan đến bệnh nguy kịch, được định nghĩa bởi sự hiện
+diện đồng thời của rối loạn chức năng sinh lý và/hoặc suy từ hai cơ quan trở lên. Điển hình, hội
+chứng này xảy ra trong bối cảnh nhiễm khuẩn huyết nặng, sốc thuộc bất kỳ thể nào, các tình trạng
+viêm nặng như viêm tụy cấp, và chấn thương. Thực tế là suy đa hệ cơ quan xảy ra phổ biến tại ICU
+là một minh chứng cho khả năng hiện tại của chúng ta trong việc ổn định và hỗ trợ suy cơ quan đơn
+lẻ. Khả năng hỗ trợ suy một cơ quan một cách tích cực (ví dụ: bằng thở máy hoặc bằng liệu pháp
+thay thế thận) đã làm giảm tỷ lệ tử vong sớm trong bệnh nguy kịch. Kết quả là, ít phổ biến hơn việc
+bệnh nhân nguy kịch tử vong trong các giai đoạn hồi sức ban đầu. Thay vào đó, nhiều bệnh nhân
+không qua khỏi bệnh nguy kịch ở giai đoạn muộn hơn trong thời gian nằm ICU, sau khi vấn đề biểu
+hiện ban đầu có thể đã được ổn định. Mặc dù có sự tranh luận liên quan đến các định nghĩa cụ thể về suy cơ quan, một số nguyên tắc
+chung chi phối hội chứng suy đa hệ cơ quan vẫn được áp dụng. Thứ nhất, suy cơ quan, bất kể được
+định nghĩa như thế nào, phải kéo dài vượt quá 24 h. Thứ hai, nguy cơ tử vong tăng lên cùng với sự
+tích lũy của các cơ quan bị suy. Thứ ba, tiên lượng xấu đi cùng với sự gia tăng thời gian suy cơ
+quan. Những quan sát này vẫn đúng trên nhiều bối cảnh chăm sóc tích cực khác nhau (ví dụ: nội
+khoa so với ngoại khoa). THEO DÕI TẠI ICU
+Bởi vì suy hô hấp và suy tuần hoàn là phổ biến ở những bệnh nhân mắc bệnh nguy kịch, nên việc
+theo dõi hệ hô hấp và tim mạch được thực hiện thường xuyên. Đánh giá trao đổi khí hô hấp là
+thường quy trong bệnh nguy kịch. “Tiêu chuẩn vàng” vẫn là phân tích khí máu động mạch, trong đó
+pH, Pao2, phân áp carbon dioxide (Pco2), và độ bão hòa O2 được đo lường trực tiếp. Với phân tích
+khí máu động mạch, hai chức năng chính của phổi—oxy hóa máu động mạch và thải trừ CO2—có
+thể được đánh giá trực tiếp. Trên thực tế, pH máu động mạch, vốn có ảnh hưởng sâu sắc đến xung
+động thở, chỉ có thể được đánh giá bằng cách lấy mẫu như vậy. pH máu tĩnh mạch thu được qua
+đường truyền tĩnh mạch trung tâm lưu có thể xấp xỉ pH máu động mạch. Mặc dù việc lấy mẫu máu
+động mạch nhìn chung là an toàn và có thể được thực hiện thường xuyên hơn thông qua việc đặt
+một đường động mạch lưu tạm thời, nhưng nó có thể gây đau và không thể cung cấp thông tin liên
+tục. Trước những hạn chế này, việc theo dõi không xâm lấn chức năng hô hấp thường được áp dụng. ĐO ĐỘ BÃO HÒA OXY THEO NHỊP MẠCH
+Kỹ thuật không xâm lấn được sử dụng phổ biến nhất để theo dõi chức năng hô hấp, đo độ bão hòa
+oxy theo nhịp mạch, tận dụng sự khác biệt về đặc tính hấp thụ của hemoglobin có oxy và
+hemoglobin khử oxy. Ở bước sóng 660 nm, oxyhemoglobin phản xạ ánh sáng hiệu quả hơn
+deoxyhemoglobin, trong khi điều ngược lại đúng trong quang phổ hồng ngoại (940 nm). Một máy
+đo SpO2 truyền cả hai bước sóng ánh sáng qua một ngón tay được tưới máu tốt, và cường độ tương
+đối của sự truyền ánh sáng ở hai bước sóng này được ghi nhận. Từ thông tin này, tỷ lệ phần trăm
+tương đối của oxyhemoglobin được tính ra. Vì các xung động động mạch tạo ra những thay đổi theo
+pha về cường độ ánh sáng truyền qua, máy đo SpO2 được thiết kế để chỉ phát hiện ánh sáng có
+cường độ thay đổi luân phiên. Đặc tính này cho phép phân biệt độ bão hòa O2 máu động mạch và
+tĩnh mạch. Các nghiên cứu trong đại dịch COVID đã ghi nhận rằng việc đo SpO2 ước tính quá cao
+độ bão hòa oxy ở những bệnh nhân có làn da sẫm màu hơn, do đó làm cho việc đối chiếu với Pao2
+động mạch trở nên cấp thiết hơn. CƠ HỌC HỆ HÔ HẤP
+Cơ học hệ hô hấp có thể được đo lường ở bệnh nhân trong quá trình thở máy (Chương 313). Khi
+các chế độ thở máy kiểm soát thể tích được sử dụng, các áp lực đường thở đi kèm có thể dễ dàng
+được đo lường miễn là bệnh nhân thở thụ động. Áp lực đỉnh đường thở được xác định bởi hai biến
+số: sức cản đường thở và độ giãn nở của hệ thống hô hấp. Vào cuối thì hít vào, dòng khí hít vào có
+thể được dừng lại tạm thời. Khoảng tạm dừng cuối thì hít vào này (áp lực cao nguyên) là một phép
+đo tĩnh, chỉ bị ảnh hưởng bởi độ giãn nở của hệ thống hô hấp mà không bị ảnh hưởng bởi sức cản
+đường thở. Do đó, trong quá trình thông khí kiểm soát thể tích, sự chênh lệch giữa áp lực đường thở
+đỉnh (sức cản đường thở + độ giãn nở hệ thống hô hấp) và áp lực cao nguyên (chỉ độ giãn nở hệ
+thống hô hấp) cung cấp một đánh giá định lượng về sức cản đường thở. Theo đó, trong quá trình
+thông khí kiểm soát thể tích, những bệnh nhân có sự gia tăng sức cản đường thở thường có áp lực
+đỉnh đường thở tăng lên cũng như độ chênh lệch cao bất thường giữa áp lực đỉnh và áp lực cao
+nguyên (thường >10–15 cmH2O) ở một tốc độ dòng hít vào không đổi là 1 L/s. Độ giãn nở của hệ
+thống hô hấp được định nghĩa bằng sự thay đổi thể tích của hệ thống hô hấp trên mỗi đơn vị thay
+đổi áp lực; do đó, một đánh giá định lượng về độ giãn nở được cung cấp bởi thể tích khí lưu thông
+chia cho áp lực cao nguyên trừ đi PEEP. Hệ hô hấp có thể được chia thành hai thành phần: phổi và thành ngực. Bình thường, độ giãn nở của
+hệ thống hô hấp là ~100 mL/cmH2O. Các quá trình sinh lý bệnh như tràn dịch màng phổi, tràn khí
+màng phổi, và tăng chu vi vòng bụng đều làm giảm độ giãn nở của thành ngực. Độ giãn nở của phổi
+có thể bị giảm do viêm phổi, phù phổi, xuất huyết phế nang, bệnh phổi kẽ, hoặc auto-PEEP. Theo
+đó, những bệnh nhân có bất thường về độ giãn nở của hệ thống hô hấp (phổi và/hoặc thành ngực)
+thường có áp lực đường thở đỉnh và cao nguyên tăng cao nhưng độ chênh lệch giữa hai áp lực này
+là bình thường. Auto-PEEP xảy ra khi không có đủ thời gian để tống hết khí trong phế nang ra trước
+chu kỳ hít vào tiếp theo. Bởi vì các phế nang chưa được giải áp hoàn toàn, áp lực phế nang vẫn ở
+mức dương vào cuối thì thở ra (dung tích cặn chức năng). Hiện tượng này thường xuất phát nhất từ
+sự tắc nghẽn các đường dẫn khí xa trong các quá trình bệnh lý như hen phế quản và COPD. Auto- PEEP với hậu quả là căng phế nang quá mức có thể dẫn đến giảm độ giãn nở của phổi, được phản
+ánh qua áp lực cao nguyên đường thở tăng cao bất thường. Các máy thở hiện đại cho phép hiển thị
+áp lực và dòng chảy theo từng nhịp thở, cho phép phát hiện các vấn đề tiềm ẩn như sự bất đồng bộ
+giữa bệnh nhân và máy thở, tắc nghẽn luồng khí, và auto-PEEP (Hình 311-6). TÌNH TRẠNG TUẦN HOÀN
+Lượng oxy cung cấp (Qo2) là một hàm số của cung lượng tim và hàm lượng O2 trong máu động
+mạch (Cao2). Cao2 được xác định bởi
+### Hình 311-6: Tăng sức cản đường thở kèm áp lực dương cuối kỳ thở ra nội tại (auto-PEEP).
+[c311_06]
+Dạng sóng phía trên (áp lực đường thở theo thời gian) cho thấy sự chênh lệch lớn giữa áp lực đường
+thở đỉnh (80 cmH 2 O) và áp lực đường thở cao nguyên (plateau) (20 cmH 2 O). Dạng sóng phía
+dưới (lưu lượng theo thời gian) thể hiện dòng khí lưu thông trong suốt thì thở ra (được phản ánh qua
+đường biểu diễn dòng chảy ở phần âm của trục hoành) kéo dài liên tục cho đến nỗ lực hít vào tiếp
+theo. nồng độ hemoglobin, độ bão hòa oxy của hemoglobin máu động mạch, và O2 hòa tan không gắn
+với hemoglobin. Đối với người trưởng thành bình thường:
+Qo2 = 50 dL/min × (1.39 × 15 g/dL [nồng độ hemoglobin] × 1.0 [% độ bão hòa hemoglobin] +
+0.0031 × 10 [Pao2]) = 50 dL/min (cung lượng tim) × 21.6 mL O2 trên mỗi dL máu (Cao2) = 1058 mL O2 mỗi phút (mL O2 per min)
+Rõ ràng là gần như toàn bộ lượng O2 được vận chuyển đến các mô đều gắn với hemoglobin và
+lượng O2 hòa tan (Pao2) đóng góp rất ít vào hàm lượng O2 trong máu động mạch cũng như vào quá
+trình phân phối O2. Bình thường, hàm lượng O2 trong máu tĩnh mạch trộn (C–vo2) là 15.76 mL/dL
+vì máu tĩnh mạch trộn bão hòa 75%. Do đó, tỷ lệ chiết xuất O2 bình thường của mô là Cao2 – C–
+vo2/Cao2 ([21.16 – 15.76]/21.16) hoặc ~25%. Ống thông động mạch phổi (xem phần thảo luận bên
+dưới) cho phép đo lường lượng phân phối O2 và tỷ lệ chiết xuất O2. Thông tin về độ bão hòa O2 tĩnh mạch cho phép đánh giá tưới máu mô toàn thể. Giảm độ bão hòa
+O2 tĩnh mạch có thể do cung lượng tim không đủ, giảm nồng độ hemoglobin và/hoặc giảm độ bão
+hòa O2 máu động mạch. Mức tiêu thụ oxy (Vo2) cao bất thường cũng có thể dẫn đến giảm độ bão
+hòa O2 tĩnh mạch nếu lượng phân phối O2 không đồng thời tăng lên. Tăng Vo2 bất thường ở các
+mô ngoại vi có thể do các vấn đề như sốt, kích động, rét run và nhiễm độc giáp.
+Ống thông động mạch phổi ban đầu được thiết kế như một công cụ để hướng dẫn điều trị nhồi máu
+cơ tim cấp nhưng đã được sử dụng trong ICU để đánh giá và điều trị nhiều tình trạng khác nhau, chẳng hạn như ARDS, sốc nhiễm khuẩn, suy tim ứ huyết và suy thận cấp. Thiết bị này chưa từng
+được xác thực là một công cụ giúp làm giảm tỷ lệ mắc bệnh và tỷ lệ tử vong. Thật vậy, bất chấp
+nhiều nghiên cứu tiến cứu, lợi ích về tỷ lệ tử vong hoặc tỷ lệ mắc bệnh liên quan đến việc sử dụng
+ống thông động mạch phổi chưa bao giờ được ghi nhận trong bất kỳ bối cảnh nào. Do đó, việc đặt
+ống thông động mạch phổi thường quy dường như không được chỉ định như một phương tiện theo
+dõi và xác định đặc điểm tình trạng tuần hoàn ở hầu hết bệnh nhân nguy kịch, đặc biệt là khi việc
+theo dõi độ bão hòa O2 tĩnh mạch qua một đường truyền tĩnh mạch trung tâm lưu kim đã chứng
+minh được tính hữu ích trong nhiều bối cảnh bệnh nặng. Tuy nhiên, vẫn có những trường hợp chọn
+lọc mà đặt ống thông động mạch phổi có thể tỏ ra hữu ích khi được thực hiện bởi những người có
+kinh nghiệm phù hợp trong việc đặt ống và phân tích dữ liệu. PHÒNG NGỪA CÁC BIẾN CHỨNG CỦA BỆNH NGUY KỊCH
+## (PREVENTION OF COMPLICATIONS OF CRITICAL ILLNESS)
+Nhiễm khuẩn huyết trong đơn vị hồi sức tích cực (Sepsis in the Critical Care Unit)
+(Xem thêm Chương 315) Nhiễm khuẩn huyết (sepsis) được định nghĩa là tình trạng rối loạn chức
+năng cơ quan đe dọa tính mạng (nghĩa là điểm SOFA tăng từ 2 điểm trở lên) do đáp ứng mất điều
+hòa của cơ thể đối với nhiễm trùng. Tiên lượng xấu có thể được dự đoán trước (2) ở những bệnh
+nhân có từ hai (2) đặc điểm trở lên trong số các đặc điểm sau: tần số thở ≥22 nhịp/phút
+(breaths/min), thay đổi trạng thái tâm thần, và huyết áp tâm thu ≤100 mmHg. Nhiễm khuẩn huyết là
+nguyên nhân gây tử vong hàng đầu tại các ICU không thuộc chuyên khoa tim mạch ở Hoa Kỳ, với
+tỷ lệ mắc bệnh được dự báo sẽ tăng lên khi dân số già đi và tỷ lệ người dễ bị nhiễm trùng ngày càng
+cao. Nhiễm trùng bệnh viện tại ICU (Nosocomial Infections in the ICU)
+Nhiều can thiệp điều trị tại ICU mang tính xâm lấn và khiến bệnh nhân dễ gặp các biến chứng
+nhiễm trùng. Những can thiệp này bao gồm đặt nội khí quản, lưu ống thông mạch máu, đặt ống
+thông bàng quang qua niệu đạo, và các ống thông khác được đặt vào các khoang cơ thể vô trùng (ví
+dụ: mở lồng ngực đặt dẫn lưu, đặt ống thông dẫn lưu trong ổ bụng qua da). Các thiết bị này lưu lại
+càng lâu, bệnh nhân càng dễ bị nhiễm trùng từ chính các thiết bị đó. Chẳng hạn, các biến cố liên
+quan đến máy thở như viêm phổi thở máy có mối tương quan chặt chẽ với thời gian đặt nội khí
+quản và thở máy. Do đó, một khía cạnh quan trọng của chăm sóc phòng ngừa là rút các thiết bị xâm
+lấn kịp thời ngay khi chúng không còn cần thiết nữa. Hơn nữa, các vi sinh vật kháng đa thuốc rất
+phổ biến tại ICU. Kiểm soát nhiễm khuẩn là điều tối quan trọng tại ICU. Các gói can thiệp chăm sóc (care bundles), bao gồm các biện pháp như rửa tay thường xuyên, là những chiến lược hiệu quả nhưng chưa được
+tận dụng đúng mức. Các thành phần khác của gói chăm sóc, chẳng hạn như cách ly phòng ngừa đối
+với bệnh nhân mang mầm bệnh hoặc nhiễm các vi sinh vật kháng thuốc, cũng thường được áp dụng. Các nghiên cứu đánh giá những chiến lược đa thành phần, dựa trên bằng chứng nhằm làm giảm
+nhiễm trùng huyết liên quan đến đặt ống thông đã cho thấy kết cục được cải thiện khi tuân thủ
+nghiêm ngặt các biện pháp như rửa tay, sử dụng các biện pháp phòng ngừa bảo vệ toàn diện trong
+khi đặt catheter, sát khuẩn da bằng chlorhexidine, tránh vị trí tĩnh mạch đùi, và rút catheter kịp thời.
+Huyết khối tĩnh mạch sâu (DVT) (Deep-Venous Thrombosis)
+## (XEM THÊM CHƯƠNG 290)
+Tất cả bệnh nhân ICU đều có nguy cơ cao gặp biến chứng này do khuynh hướng bất động. Vì vậy, tất cả bệnh nhân nên được nhận một hình thức dự phòng huyết khối tĩnh mạch sâu (DVT) nào đó
+nếu khả thi. Các hình thức dự phòng thường được sử dụng nhất là tiêm dự phòng bằng thuốc dưới
+da (ví dụ: heparin liều thấp) và các thiết bị ép nén khí ngắt quãng theo trình tự cho chi dưới. Các
+nghiên cứu quan sát báo cáo tỷ lệ mắc DVT ở mức đáng báo động mặc dù đã sử dụng các phác đồ
+dự phòng chuẩn này. Hơn nữa, việc dự phòng bằng heparin có thể dẫn đến giảm tiểu cầu do heparin, một biến chứng bệnh viện khác ở bệnh nhân nguy kịch. Heparin trọng lượng phân tử thấp như
+enoxaparin có hiệu quả cao hơn heparin không phân đoạn trong dự phòng DVT ở bệnh nhân nguy
+cơ cao (ví dụ: những người trải qua phẫu thuật chỉnh hình) và liên quan đến tỷ lệ giảm tiểu cầu do
+heparin thấp hơn, mặc dù việc sử dụng chúng có thể bị hạn chế ở bệnh nhân rối loạn chức năng thận
+do thuốc được thải trừ qua thận. Loét do stress (Stress Ulcers)
+Dự phòng loét do stress không cần thiết cho tất cả bệnh nhân ICU. Biện pháp này chỉ nên được chỉ
+định cho những bệnh nhân có nguy cơ cao, chẳng hạn như những người có bệnh lý đông máu hoặc
+suy hô hấp cần thở máy. Mặc dù vẫn còn tranh luận về loại thuốc tối ưu để dự phòng loét do stress, một số nghiên cứu gần đây đã ủng hộ hiệu quả vượt trội của thuốc ức chế bơm proton (PPI) trong
+việc làm giảm nguy cơ xuất huyết so với các thuốc khác (ví dụ: thuốc đối kháng thụ thể histamin-2
+[thuốc chẹn H2] hoặc sucralfat). Đang có những lo ngại về việc tăng nguy cơ viêm phổi và viêm đại
+tràng do Clostridium difficile khi dùng PPI so với các thuốc khác, mặc dù dữ liệu chưa hoàn toàn
+ngã ngũ, và hiệu quả được nâng cao của PPI ở bệnh nhân có nguy cơ loét do stress cao có thể vượt
+trội hơn các nguy cơ nhiễm trùng tiềm ẩn này. Dinh dưỡng và kiểm soát đường huyết (Nutrition and Glycemic Control)
+Dinh dưỡng và kiểm soát đường huyết là những vấn đề quan trọng có thể liên quan đến suy hô hấp, chậm liền vết thương và rối loạn đáp ứng miễn dịch ở bệnh nhân nguy kịch. Nuôi dưỡng qua đường
+tiêu hóa sớm là hợp lý, với một số dữ liệu cho thấy việc cho ăn dưới mức cho phép (permissive
+underfeeding) đối với lượng calo không phải protein không thua kém so với nuôi dưỡng đạt mục
+tiêu đầy đủ. Chắc chắn rằng, nuôi dưỡng qua đường tiêu hóa, nếu có thể, được ưu tiên hơn so với
+dinh dưỡng qua đường tĩnh mạch, vốn
+(8) liên quan đến nhiều biến chứng, bao gồm tăng đường huyết, gan nhiễm mỡ, ứ mật và nhiễm
+khuẩn huyết. Khi cần nuôi dưỡng qua đường tĩnh mạch để bổ sung cho dinh dưỡng đường tiêu hóa, việc trì hoãn can thiệp này cho đến ngày 8 (day 8) tại ICU sẽ mang lại sự hồi phục tốt hơn và ít biến
+chứng liên quan đến ICU hơn. Kiểm soát đường huyết nghiêm ngặt từng là một chủ đề gây tranh cãi
+trong hồi sức tích cực. Mặc dù một nghiên cứu đã cho thấy lợi ích giảm tử vong đáng kể khi mức
+glucose được bình thường hóa một cách tích cực ở một nhóm lớn bệnh nhân ICU ngoại khoa, nhưng các nghiên cứu khác trên cả bệnh nhân ICU nội khoa và ngoại khoa lại gợi ý rằng việc kiểm
+soát đường huyết nghiêm ngặt dẫn đến tăng tỷ lệ tử vong, có khả năng một phần là do các đợt hạ
+đường huyết. Vì vậy, các hướng dẫn hiện tại đề xuất nhắm mục tiêu nồng độ glucose ≤180 mg/dL ở
+những bệnh nhân nguy kịch, thay vì nhắm tới mức kiểm soát chặt chẽ hơn. Yếu cơ mắc phải tại ICU (ICU-Acquired Weakness)
+Yếu cơ mắc phải tại ICU thường xuyên xảy ra ở những bệnh nhân sống sót sau giai đoạn bệnh nguy
+kịch. Cả bệnh lý dây thần kinh và bệnh lý cơ đều đã được mô tả, phổ biến nhất là sau ~1 tuần (~1
+week) tại ICU. Các cơ chế đằng sau hội chứng yếu cơ mắc phải tại ICU vẫn chưa được hiểu rõ, và
+chúng được biết là biểu hiện với sinh lý bệnh cơ không đồng nhất. Vật lý trị liệu và hoạt động trị
+liệu rất sớm ở bệnh nhân thở máy được báo cáo là mang lại những cải thiện đáng kể về khả năng
+độc lập chức năng khi xuất viện cũng như giảm thời gian thở máy và mê sảng. Thiếu máu (Anemia)
+Các nghiên cứu đã chỉ ra rằng hầu hết bệnh nhân ICU đều bị thiếu máu do hậu quả của tình trạng
+viêm mạn tính. Việc lấy máu làm xét nghiệm cũng góp phần gây ra thiếu máu tại ICU. Một nghiên
+cứu đa trung tâm quy mô lớn liên quan đến các bệnh nhân trong nhiều bối cảnh ICU khác nhau đã
+thách thức quan niệm truyền thống cho rằng cần duy trì mức hemoglobin 100 g/L (10 g/dL) ở bệnh
+nhân nguy kịch, với kết cục tương tự được ghi nhận ở những bệnh nhân có ngưỡng chỉ định truyền
+máu là 7 g/dL. Truyền khối hồng cầu có liên quan đến suy giảm chức năng miễn dịch và tăng nguy
+cơ nhiễm trùng cũng như ARDS và quá tải thể tích, tất cả những điều này có thể giải thích cho các
+phát hiện trong nghiên cứu này. Chiến lược truyền máu bảo tồn đã cho thấy những kết cục tương tự
+ở những bệnh nhân sốc nhiễm khuẩn, sau phẫu thuật tim và sau phẫu thuật khớp háng. Suy thận cấp (Acute Kidney Failure)
+(Xem thêm Chương 321) Suy thận cấp xảy ra ở một tỷ lệ đáng kể các bệnh nhân nguy kịch. Căn
+nguyên cơ bản phổ biến nhất là hoại tử ống thận cấp, thường bị thúc đẩy bởi giảm tưới máu và/hoặc
+các tác nhân gây độc cho thận. Hiện tại, không có thuốc nào sẵn có để phòng ngừa tổn thương thận
+trong bệnh nguy kịch. Các nghiên cứu đã chứng minh một cách thuyết phục rằng dopamine liều
+thấp, fenoldopam và vasopressin không có hiệu quả trong việc bảo vệ thận khỏi tổn thương cấp tính. RỐI LOẠN CHỨC NĂNG THẦN KINH Ở BỆNH NHÂN NGUY KỊCH
+## (NEUROLOGIC DYSFUNCTION IN CRITICALLY ILL PATIENTS)
+Mê sảng (Delirium)
+(Xem thêm Chương 29) Mê sảng (delirium) được định nghĩa bởi (1) sự khởi phát cấp tính của các
+thay đổi hoặc dao động về trạng thái tâm thần, (2) giảm chú ý, (3) tư duy vô tổ chức, và (4) thay đổi
+mức độ ý thức (tức là trạng thái khác ngoài tỉnh táo). Mê sảng được báo cáo xảy ra ở rất nhiều bệnh
+nhân ICU thở máy và có thể được phát hiện bằng Phương pháp Đánh giá Mê sảng tại ICU
+(Confusion Assessment Method for the ICU [CAM-ICU]) hoặc Bảng kiểm Tầm soát Mê sảng Hồi
+sức Tích cực (Intensive Care Delirium Screening Checklist [ICDSC]). Những công cụ này được sử
+dụng để yêu cầu bệnh nhân trả lời các câu hỏi đơn giản và thực hiện các nhiệm vụ đơn giản, đồng
+thời có thể áp dụng dễ dàng ngay tại giường bệnh. Chẩn đoán phân biệt của mê sảng ở bệnh nhân
+ICU rất rộng và bao gồm các căn nguyên nhiễm trùng (bao gồm cả nhiễm khuẩn huyết), thuốc (đặc
+biệt là thuốc an thần và giảm đau), hội chứng cai thuốc, rối loạn chuyển hóa/điện giải, bệnh lý nội
+sọ (ví dụ: đột quỵ, xuất huyết nội sọ), co giật, thiếu oxy mô, cơn tăng huyết áp kịch phát, sốc, và
+thiếu hụt vitamin (đặc biệt là thiamine). Căn nguyên gây mê sảng tại ICU của bệnh nhân có ảnh
+hưởng đến tiên lượng. Những người bị mê sảng ICU kéo dài không liên quan đến thuốc an thần có
+sự gia tăng về thời gian nằm viện, thời gian thở máy, suy giảm nhận thức khi xuất viện và tỷ lệ tử
+vong sau 6 tháng (6-month). Các can thiệp để làm giảm mê sảng tại ICU còn hạn chế. Thuốc an
+thần dexmedetomidine ít liên quan đến mê sảng ICU hơn so với midazolam trong một số nghiên
+cứu. Ngoài ra, vật lý trị liệu và hoạt động trị liệu rất sớm ở bệnh nhân thở máy đã được chứng minh
+là làm giảm mê sảng.
+Tổn thương não do thiếu oxy (Anoxic Cerebral Injury)
+(Xem thêm Chương 318) Tình trạng này thường gặp sau ngừng tim và thường dẫn đến tổn thương
+não nặng nề và vĩnh viễn ở những người sống sót. Việc chủ động hạ thân nhiệt của bệnh nhân
+xuống 33°C sau ngừng tim còn gây tranh cãi, với một số nghiên cứu cho thấy kết cục thần kinh
+được cải thiện và các nghiên cứu khác không cho thấy sự cải thiện như vậy khi so sánh với việc duy
+trì thân nhiệt bình thường. Chắc chắn rằng, những bệnh nhân sau ngừng tim nên được nhắm mục
+tiêu nhiệt độ không cao hơn mức thân nhiệt bình thường. Đột quỵ (Stroke)
+(Xem thêm Chương 437) Đột quỵ là một nguyên nhân phổ biến gây ra bệnh cảnh thần kinh nguy
+kịch. Tăng huyết áp phải được quản lý cẩn thận, vì việc hạ huyết áp đột ngột có thể liên quan đến
+tình trạng thiếu máu cục bộ và tổn thương não nặng hơn. Đột quỵ thiếu máu não cục bộ cấp được
+điều trị bằng chất hoạt hóa plasminogen mô (tPA) có kết cục thần kinh được cải thiện khi điều trị
+được thực hiện trong vòng 4.5 giờ (4.5 h) kể từ khi khởi phát triệu chứng, với khả năng mang lại lợi
+ích cao hơn khi dùng thuốc càng sớm. Tỷ lệ tử vong không giảm khi so sánh tPA với giả dược, mặc
+dù kết cục thần kinh được cải thiện. Nguy cơ xuất huyết não cao hơn đáng kể ở những bệnh nhân
+dùng tPA. Không thấy lợi ích tổng thể nhất quán nào khi liệu pháp tPA được dùng sau 4.5 giờ (4.5
+h) kể từ lúc khởi phát triệu chứng. Heparin chưa được chứng minh một cách thuyết phục là có thể
+cải thiện kết cục ở bệnh nhân đột quỵ thiếu máu cục bộ cấp tính. Mở sọ giải áp (decompressive
+craniectomy) là một thủ thuật ngoại khoa giúp làm giảm tăng áp lực nội sọ trong bối cảnh các tổn
+thương choán chỗ trong não hoặc phù não do đột quỵ; các bằng chứng hiện có cho thấy thủ thuật
+này có thể cải thiện khả năng sống sót ở những bệnh nhân chọn lọc (ví dụ: ≤55 tuổi [≤55 years of
+age]), mặc dù phải trả giá bằng sự gia tăng mức độ tàn phế ở một số người. Xuất huyết dưới nhện (Subarachnoid Hemorrhage)
+(Xem thêm Chương 437) Xuất huyết dưới nhện có thể xảy ra thứ phát sau vỡ phình mạch và thường
+có các biến chứng co thắt mạch não, tái xuất huyết và não úng thủy. Co thắt mạch có thể được phát
+hiện bằng đánh giá siêu âm Doppler xuyên sọ hoặc chụp mạch máu não; tình trạng này thường được
+điều trị bằng thuốc chẹn kênh calci nimodipine, truyền dịch tĩnh mạch tích cực (IV) để tránh giảm
+thể tích tuần hoàn, và liệu pháp nhằm duy trì áp lực tưới máu trung tâm đầy đủ, điển hình là bằng
+các thuốc vận mạch như phenylephrine. Dịch truyền tĩnh mạch và thuốc vận mạch (liệu pháp tăng
+thể tích tăng huyết áp [hypertensive hypervolemic therapy]) được sử dụng để vượt qua tình trạng co
+thắt mạch não. Phẫu thuật kẹp túi phình sớm hoặc can thiệp cuộn sùi nội mạch được khuyến cáo để
+ngăn ngừa các biến chứng liên quan đến tái xuất huyết. Não úng thủy, điển hình được báo trước bởi
+sự suy giảm mức độ ý thức, có thể cần phải dẫn lưu não thất ra ngoài. Trạng thái động kinh (Status Epilepticus)
+(XEM THÊM CHƯƠNG 436) Hoạt động co giật tái phát hoặc liên tục không dứt là một cấp cứu
+nội khoa. Cần phải cắt cơn co giật để ngăn ngừa tổn thương thần kinh không thể hồi phục. Lorazepam là benzodiazepin hiệu quả nhất để điều trị trạng thái động kinh và là lựa chọn hàng đầu
+để kiểm soát các cơn co giật cấp tính. Việc duy trì kiểm soát cơn co giật nên được thực hiện bằng
+liều nạp của fosphenytoin, valproate, hoặc levetiracetam, vì các thuốc này đã được chứng minh là
+có hiệu quả và tác dụng phụ tương đương nhau. Chết não (Brain Death)
+(Xem thêm Chương 318) Mặc dù tử vong ở các bệnh nhân nguy kịch thường là do sự ngừng không
+thể hồi phục của chức năng tuần hoàn và hô hấp, chẩn đoán tử vong cũng có thể được xác lập bằng
+sự ngừng không thể hồi phục của toàn bộ chức năng của toàn bộ não bộ, bao gồm cả thân não, ngay
+cả khi chức năng tuần hoàn và hô hấp vẫn còn nguyên vẹn nhờ các thiết bị hỗ trợ sự sống nhân tạo. Chẩn đoán như vậy đòi hỏi phải chứng minh sự mất hoàn toàn chức năng bán cầu não (không có
+đáp ứng với bất kỳ kích thích bên ngoài nào) và các chức năng thân não (ví dụ: đồng tử không phản
+xạ, mất cử động mắt khi quay đầu hoặc khi bơm nước đá vào ống tai, nghiệm pháp ngừng thở
+[apnea test] dương tính [không có nỗ lực tự thở]). Nhiều cơ sở y tế tại Hoa Kỳ có một quy trình dựa
+trên các yêu cầu của bang nơi họ đặt trụ sở để tuyên bố chết não. Tình trạng mất chức năng não phải
+có nguyên nhân đã được xác định rõ và mang tính vĩnh viễn, không có khả năng hồi phục; tác dụng
+của thuốc an thần, hạ thân nhiệt, giảm oxy máu, liệt thần kinh cơ và hạ huyết áp nặng phải được loại trừ. Nếu vẫn còn sự không chắc
+chắn về nguyên nhân hôn mê, cần tiến hành các nghiên cứu về lưu lượng máu não và ghi điện não
+## đồ. KHÔNG BẮT ĐẦU HOẶC RÚT LẠI CÁC BIỆN PHÁP ĐIỀU TRỊ
+## (WITHHOLDING OR WITHDRAWING CARE)
+(Xem thêm Chương 13) Việc không bắt đầu hoặc rút lại các biện pháp điều trị thường xuyên diễn ra
+trong bối cảnh ICU. Nhóm Đặc nhiệm về Đạo đức của Hiệp hội Hồi sức Tích cực (Society of
+Critical Care Medicine) đã báo cáo rằng việc không bắt đầu hoặc rút lại các biện pháp điều trị là
+hợp lý về mặt đạo đức nếu bệnh nhân hoặc người đại diện của bệnh nhân đưa ra yêu cầu như vậy
+hoặc nếu bác sĩ nhận định rằng các mục tiêu điều trị không thể đạt được. Bởi vì tất cả các biện pháp
+điều trị y tế đều được biện minh bởi những lợi ích kỳ vọng của chúng, nên việc mất đi kỳ vọng như
+vậy sẽ biện minh cho hành động rút lại hoặc không bắt đầu biện pháp điều trị đó; hai hành động này
+được đánh giá là tương tự nhau về mặt bản chất. Một nguyên tắc cơ bản bắt nguồn từ báo cáo này là
+một bệnh nhân được cung cấp đầy đủ thông tin phải được tôn trọng nguyện vọng của họ đối với các
+biện pháp điều trị duy trì sự sống. Ẩn ý trong nguyên tắc này là sự cần thiết phải đảm bảo rằng bệnh
+nhân được thông báo kỹ lưỡng và chính xác về tính khả thi và kết quả dự kiến của các liệu pháp
+điều trị khác nhau. Hành động thông báo cho bệnh nhân và/hoặc người đại diện ra quyết định là trách nhiệm của bác sĩ
+và các nhân viên y tế khác. Nếu bệnh nhân hoặc người đại diện mong muốn một liệu pháp điều trị
+bị bác sĩ điều trị coi là vô ích, thì về mặt y đức bác sĩ không có nghĩa vụ phải cung cấp phương pháp
+điều trị đó. Thay vào đó, có thể sắp xếp để chuyển việc chăm sóc bệnh nhân cho một nhân viên y tế
+khác. Việc quyết định rút các biện pháp hỗ trợ sự sống nên do bác sĩ khởi xướng hay hoàn toàn giao
+cho người đại diện ra quyết định vẫn chưa thực sự rõ ràng. Một nghiên cứu đã báo cáo rằng hơn
+một nửa số người đại diện ra quyết định một chút muốn nhận được khuyến nghị như vậy, trong khi
+những người còn lại thì không. Các nhân viên y tế hồi sức tích cực nên gặp gỡ thường xuyên với
+bệnh nhân và/hoặc người đại diện để thảo luận về tiên lượng khi việc không bắt đầu hoặc rút lại các
+biện pháp điều trị đang được cân nhắc. Sau khi đã đạt được sự đồng thuận giữa những người chăm
+sóc y tế, thông tin này nên được truyền đạt tới bệnh nhân và/hoặc người đại diện ra quyết định. Nếu
+quyết định không bắt đầu hoặc rút lại việc chăm sóc duy trì sự sống cho một bệnh nhân đã được đưa
+ra, cần phải chú ý tích cực đến việc giảm đau và giải lo âu. Thông thường, một hội đồng đạo đức
+bệnh viện độc lập có thể mang lại lợi ích trong việc định hướng các quá trình ra quyết định phức tạp. Lời cảm ơn (Acknowledgment)
+John P. Kress và Jesse B. Hall đã đóng góp cho chương này trong ấn bản lần thứ 20 (20th edition)
+và một số tài liệu từ chương đó đã được giữ lại ở đây.

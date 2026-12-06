@@ -1,0 +1,102 @@
+{
+ "ch": 337,
+ "section": 10,
+ "title_vi": "Bệnh viêm ruột",
+ "title_en": "Inflammatory Bowel Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày hai thể chính của bệnh viêm ruột (IBD), đặc điểm dịch tễ học, yếu tố gia đình và biểu hiện tổn thương đường tiêu hóa trên ở trẻ em mắc bệnh Crohn.",
+  "Nhận biết biểu hiện ngoài ruột (vảy nến) cũng như lưu ý về budesonide, kháng sinh trong viêm loét đại tràng và golimumab."
+ ],
+ "read": [
+  {
+   "t": "Bệnh viêm ruột (IBD) là bệnh viêm mạn tính vô căn của đường tiêu hóa gồm hai thể chính là viêm loét đại tràng (UC) và bệnh Crohn (CD). Gánh nặng bệnh tật ở mức cao với tỷ lệ hiện mắc >0,3% tại Bắc Mỹ, Châu Đại Dương và hầu hết các quốc gia Châu Âu. IBD có tính chất gia đình ở ít nhất 10% người lớn mắc bệnh, phản ánh nền tảng di truyền rõ nét. Về phân bố tổn thương, khoảng 30% trẻ em được chẩn đoán mắc bệnh Crohn có tổn thương thực quản - dạ dày - tá tràng; ngoài ra bệnh nhân IBD còn có thể biểu hiện vảy nến (ảnh hưởng 5–10% bệnh nhân và không liên quan đến mức độ hoạt động bệnh tại ruột)."
+  },
+  {
+   "t": "Về mặt điều trị, kháng sinh không có vai trò trong điều trị UC dù ở giai đoạn hoạt động hay không hoạt động. Khi sử dụng budesonide, cần lưu ý thuốc vẫn có khả năng ức chế trục tuyến yên - thượng thận và do đó tiềm ẩn nguy cơ gây loãng xương. Trong nhóm thuốc sinh học kháng TNF-α, golimumab là một kháng thể IgG1 hoàn toàn từ người."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ hiện mắc và tính chất gia đình của bệnh viêm ruột (IBD) được ghi nhận như thế nào?",
+   "a": "Tỷ lệ hiện mắc >0,3% ở Bắc Mỹ, Châu Đại Dương và hầu hết các nước Châu Âu; IBD có nguồn gốc gia đình ở ít nhất 10% người lớn mắc bệnh."
+  },
+  {
+   "q": "Tỷ lệ trẻ em mắc bệnh Crohn có tổn thương thực quản - dạ dày - tá tràng là bao nhiêu?",
+   "a": "Khoảng 30% trẻ em được chẩn đoán mắc CD có tổn thương thực quản - dạ dày - tá tràng."
+  },
+  {
+   "q": "Mối liên quan giữa bệnh vảy nến và hoạt động bệnh ruột ở bệnh nhân IBD là gì?",
+   "a": "Vảy nến ảnh hưởng đến 5–10% bệnh nhân mắc IBD và không liên quan đến hoạt động của bệnh ruột, phù hợp với cơ sở di truyền miễn dịch chung."
+  },
+  {
+   "q": "Vai trò của kháng sinh trong UC và nguy cơ toàn thân của budesonide là gì?",
+   "a": "Kháng sinh không có vai trò trong điều trị UC hoạt động hoặc không hoạt động; budesonide vẫn có thể ức chế trục tuyến yên - thượng thận và gây nguy cơ loãng xương."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tỷ lệ người lớn mắc IBD có nguồn gốc gia đình ít nhất là bao nhiêu?",
+   "o": [
+    "Ít nhất 1%",
+    "Ít nhất 10%",
+    "Ít nhất 40%",
+    "Ít nhất 70%"
+   ],
+   "a": 1,
+   "e": "IBD có nguồn gốc gia đình ở ít nhất 10% người lớn mắc bệnh, phù hợp với cơ sở di truyền của bệnh.",
+   "ev": "Ngoài ra, IBD có nguồn gốc gia đình ở ít nhất 10% người lớn mắc bệnh, phù hợp với cơ sở di truyền của căn bệnh này (Hình 337-2)."
+  },
+  {
+   "q": "Khoảng bao nhiêu phần trăm trẻ em được chẩn đoán mắc bệnh Crohn (CD) có tổn thương thực quản - dạ dày - tá tràng?",
+   "o": [
+    "Khoảng 5%",
+    "Khoảng 10%",
+    "Khoảng 30%",
+    "Khoảng 80%"
+   ],
+   "a": 2,
+   "e": "Khoảng 30% trẻ em được chẩn đoán mắc bệnh Crohn có tổn thương ở thực quản - dạ dày - tá tràng.",
+   "ev": "Khoảng 30% trẻ em được chẩn đoán mắc CD có tổn thương thực quản - dạ dày - tá tràng."
+  },
+  {
+   "q": "Phát biểu nào chính xác về bệnh vảy nến ở bệnh nhân IBD?",
+   "o": [
+    "Gặp ở 5–10% bệnh nhân IBD và không liên quan đến hoạt động của bệnh ruột",
+    "Gặp ở >50% bệnh nhân IBD và luôn bùng phát song song với mức độ viêm đại tràng",
+    "Chỉ gặp ở bệnh nhân viêm loét đại tràng đã cắt toàn bộ đại tràng",
+    "Là biến chứng nhiễm khuẩn trực tiếp từ áp xe quanh hậu môn"
+   ],
+   "a": 0,
+   "e": "Vảy nến ảnh hưởng đến 5–10% bệnh nhân IBD và không liên quan đến mức độ hoạt động của bệnh ruột.",
+   "ev": "Vảy nến ảnh hưởng đến 5–10% bệnh nhân mắc IBD và không liên quan đến hoạt động của bệnh ruột, phù hợp với cơ sở di truyền miễn dịch tiềm tàng chung của các bệnh này."
+  },
+  {
+   "q": "Nhận định nào đúng về tác dụng bất lợi của budesonide trong điều trị IBD?",
+   "o": [
+    "Có thể ức chế trục tuyến yên - thượng thận và do đó có nguy cơ gây loãng xương",
+    "Hoàn toàn không hấp thu và không bao giờ ảnh hưởng nội tiết",
+    "Chỉ gây tăng kali máu mà không ảnh hưởng chuyển hóa xương",
+    "Thường gây tiêu chảy bẩm sinh do ức chế SLC5A1"
+   ],
+   "a": 0,
+   "e": "Mặc dù tác dụng tại chỗ cao, budesonide vẫn có thể ức chế trục tuyến yên - thượng thận và dẫn đến nguy cơ loãng xương.",
+   "ev": "Budesonide cũng có thể ức chế trục tuyến yên - thượng thận và do đó có nguy cơ gây loãng xương."
+  },
+  {
+   "q": "Vai trò của kháng sinh trong điều trị viêm loét đại tràng (UC) là gì?",
+   "o": [
+    "Là điều trị đầu tay cho mọi đợt UC nhẹ đến trung bình",
+    "Chỉ dùng duy trì lâu dài khi UC đã lui bệnh hoàn toàn",
+    "Có thể thay thế hoàn toàn thuốc ức chế TNF-α như golimumab",
+    "Không có vai trò trong điều trị UC hoạt động hoặc không hoạt động"
+   ],
+   "a": 3,
+   "e": "Kháng sinh không có vai trò trong điều trị viêm loét đại tràng (UC) ở cả giai đoạn hoạt động lẫn không hoạt động.",
+   "ev": "KHÁNG SINH (ANTIBIOTICS) Kháng sinh không có vai trò trong điều trị UC hoạt động hoặc không hoạt động."
+  }
+ ],
+ "imgq": []
+}

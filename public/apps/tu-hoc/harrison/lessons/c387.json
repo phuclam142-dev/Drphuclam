@@ -1,0 +1,102 @@
+{
+ "ch": 387,
+ "section": 11,
+ "title_vi": "Rối loạn quanh khớp ở các chi",
+ "title_en": "Periarticular Disorders of the Extremities",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày đặc điểm chẩn đoán một số rối loạn quanh khớp thường gặp (rách chóp xoay, viêm gân vôi hóa, ý nghĩa gai xương gót trên X-quang).",
+  "Nêu nguyên tắc điều trị bảo tồn (nghỉ ngơi, chườm đá, NSAID, vật lý trị liệu) và các mốc thời gian kiêng vận động (2 tuần sau tiêm glucocorticoid; 4–6 tuần nghỉ ngơi)."
+ ],
+ "read": [
+  {
+   "t": "Các rối loạn quanh khớp là những bất thường cơ xương phổ biến ở mọi lứa tuổi, bao gồm viêm túi thanh dịch (bursitis), hội chứng chèn ép dưới mỏm cùng vai (impingement syndrome) và rách chóp xoay. Trong đánh giá bệnh lý vùng vai, thăm khám trực tiếp và chẩn đoán hình ảnh rất quan trọng để loại trừ các rối loạn vai phối hợp; trong đó thoái hóa khớp là một yếu tố nguy cơ của rách chóp xoay, còn chẩn đoán viêm gân vôi hóa có thể thực hiện bằng chụp X-quang hoặc siêu âm. Ngược lại, gai xương gót thấy trên phim X-quang thường quy có ít ý nghĩa chẩn đoán."
+  },
+  {
+   "t": "Ở những tình trạng quanh khớp không có dấu hiệu đặc hiệu trên X-quang, siêu âm hay MRI, các kỹ thuật hình ảnh vẫn hữu ích để loại trừ bệnh lý khác. Điều trị nền tảng thường gồm nghỉ ngơi, chườm đá, dùng NSAID, tránh các động tác làm tăng nặng triệu chứng (như các hoạt động làm tăng nặng vùng khuỷu tay), sau đó là vật lý trị liệu khi đau thuyên giảm (thường hướng dẫn nghỉ ngơi ít nhất 4–6 tuần trước vật lý trị liệu). Nếu tiêm glucocorticoid vào vùng đau để giảm đau, người bệnh phải tránh chạy bộ trong ít nhất 2 tuần sau tiêm."
+  }
+ ],
+ "points": [
+  {
+   "q": "Yếu tố nguy cơ của rách chóp xoay và phương tiện chẩn đoán viêm gân vôi hóa là gì?",
+   "a": "Thoái hóa khớp là yếu tố nguy cơ của rách chóp xoay; viêm gân vôi hóa có thể được chẩn đoán bằng chụp X-quang hoặc siêu âm."
+  },
+  {
+   "q": "Ý nghĩa chẩn đoán của hình ảnh gai xương gót trên phim X-quang thường quy là gì?",
+   "a": "Gai xương gót trên X-quang thường quy có ít ý nghĩa chẩn đoán."
+  },
+  {
+   "q": "Sau khi tiêm glucocorticoid vào vùng đau quanh khớp, bệnh nhân cần kiêng hoạt động nào và trong bao lâu?",
+   "a": "Phải tránh chạy bộ trong ít nhất 2 tuần sau khi tiêm glucocorticoid."
+  },
+  {
+   "q": "Thời gian nghỉ ngơi khuyến cáo trước khi chuyển sang vật lý trị liệu trong rối loạn quanh khớp là bao lâu?",
+   "a": "Hướng dẫn nghỉ ngơi trong ít nhất 4–6 tuần, sau đó là vật lý trị liệu khi cơn đau đã thuyên giảm."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Yếu tố nào sau đây được nêu là yếu tố nguy cơ của rách chóp xoay vai?",
+   "o": [
+    "Thoái hóa khớp",
+    "Giảm gamma globulin máu",
+    "Kháng thể kháng anti-Sm",
+    "Thiếu yếu tố VIII bẩm sinh"
+   ],
+   "a": 0,
+   "e": "Thoái hóa khớp là một yếu tố nguy cơ của rách chóp xoay; thăm khám trực tiếp và chẩn đoán hình ảnh rất quan trọng để loại trừ các rối loạn vai khác.",
+   "ev": "Thoái hóa khớp là một yếu tố nguy cơ của rách chóp xoay."
+  },
+  {
+   "q": "Phương tiện chẩn đoán hình ảnh nào có thể dùng để chẩn đoán viêm gân vôi hóa?",
+   "o": [
+    "Đo kháng thể kháng topoisomerase I",
+    "Xét nghiệm dịch màng hoạt dịch dưới kính hiển vi phân cực",
+    "Chụp X-quang hoặc siêu âm",
+    "Siêu âm tim đánh giá áp lực động mạch phổi"
+   ],
+   "a": 2,
+   "e": "Chẩn đoán viêm gân vôi hóa có thể được thực hiện trực tiếp bằng chụp X-quang hoặc siêu âm.",
+   "ev": "Chẩn đoán viêm gân vôi hóa có thể được thực hiện bằng chụp X-quang hoặc siêu âm."
+  },
+  {
+   "q": "Sau khi tiêm glucocorticoid tại chỗ vào vùng đau quanh khớp, bệnh nhân phải tránh chạy bộ trong thời gian tối thiểu bao lâu?",
+   "o": [
+    "Ít nhất 24 giờ",
+    "Ít nhất 2 tuần",
+    "Ít nhất 6 tháng",
+    "Không cần hạn chế vận động"
+   ],
+   "a": 1,
+   "e": "Tiêm glucocorticoid vào vùng đau giúp giảm đau, nhưng người bệnh phải tránh chạy bộ trong ít nhất 2 tuần sau khi tiêm.",
+   "ev": "Tiêm glucocorticoid vào vùng đau có thể giúp giảm đau, nhưng phải tránh chạy bộ trong ít nhất 2 tuần sau khi tiêm."
+  },
+  {
+   "q": "Thời gian nghỉ ngơi tối thiểu được hướng dẫn trước khi bắt đầu vật lý trị liệu khi cơn đau đã thuyên giảm là bao lâu?",
+   "o": [
+    "Ít nhất 4–6 tuần",
+    "Ít nhất 1–2 ngày",
+    "Ít nhất 1 năm",
+    "Chỉ 6 giờ"
+   ],
+   "a": 0,
+   "e": "Bệnh nhân nên được hướng dẫn nghỉ ngơi trong ít nhất 4–6 tuần, sau đó tập vật lý trị liệu khi cơn đau đã thuyên giảm.",
+   "ev": "Bệnh nhân nên được hướng dẫn nghỉ ngơi trong ít nhất 4–6 tuần sau đó là vật lý trị liệu khi cơn đau đã thuyên giảm."
+  },
+  {
+   "q": "Giá trị của hình ảnh gai xương gót phát hiện trên phim X-quang thường quy là gì?",
+   "o": [
+    "Chẩn đoán xác định bệnh gút mạn tính",
+    "Là tiêu chuẩn vàng khẳng định viêm khớp nhiễm khuẩn",
+    "Bắt buộc phải phẫu thuật cắt bỏ ngay lập tức",
+    "Có ít ý nghĩa chẩn đoán"
+   ],
+   "a": 3,
+   "e": "Chụp X-quang thường quy có thể thấy gai xương gót, nhưng phát hiện này có ít ý nghĩa chẩn đoán.",
+   "ev": "Chụp X-quang thường quy có thể cho thấy gai xương gót, điều này có ít ý nghĩa chẩn đoán."
+  }
+ ],
+ "imgq": []
+}

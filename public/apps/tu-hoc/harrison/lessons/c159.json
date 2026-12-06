@@ -1,0 +1,98 @@
+{
+ "ch": 159,
+ "section": 5,
+ "title_vi": "Hoại thư sinh hơi và các nhiễm trùng do Clostridium khác",
+ "title_en": "Gas Gangrene and Other Clostridial Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu khả năng sinh ngoại độc tố của chi Clostridium, yếu tố làm tỷ lệ tử vong >50% trong hoại thư sinh hơi và vai trò soi nhuộm Gram trực tiếp.",
+  "Nắm được phác đồ kháng sinh kinh nghiệm hợp lý và tỷ lệ kháng penicillin, clindamycin ở Clostridium perfringens."
+ ],
+ "read": [
+  {
+   "t": "Chi Clostridium gồm >60 loài và sản xuất nhiều độc tố protein hơn bất kỳ chi vi khuẩn nào khác (hơn 25 độc tố gây chết ở chuột nhắt đã được xác định). Trong chẩn đoán, cấy máu kỵ khí cùng phân tích và soi trực tiếp mẫu phết nhuộm Gram từ các mô tổn thương có tầm quan trọng hàng đầu. Hoại thư sinh hơi thường đi kèm sốc và suy tạng; khi xuất hiện vãng khuẩn huyết và tan máu nội mạch, tỷ lệ tử vong vượt quá 50%."
+  },
+  {
+   "t": "Phác đồ kháng sinh kinh nghiệm hợp lý bao gồm ampicillin hoặc ampicillin/sulbactam phối hợp với clindamycin hoặc metronidazole. Về đề kháng thuốc, trong số 289 chủng Clostridium perfringens được khảo sát, ghi nhận 14,2% kháng penicillin và 21,6% kháng clindamycin. Ngoài ra, nếu bệnh nhân có các chỉ định phẫu thuật ổ bụng như khí khoang phúc mạc, mất nhu động ruột, phản ứng dội hoặc co cứng thành bụng, tỷ lệ tử vong dao động rất cao từ 35% đến 100%."
+  }
+ ],
+ "points": [
+  {
+   "q": "Xét nghiệm chẩn đoán nào có tầm quan trọng hàng đầu trong nhiễm trùng do Clostridium và hoại thư sinh hơi?",
+   "a": "Cấy máu kỵ khí và phân tích/soi trực tiếp mẫu phết nhuộm Gram của các mô tổn thương."
+  },
+  {
+   "q": "Phác đồ kháng sinh theo kinh nghiệm hợp lý và dữ liệu đề kháng của Clostridium perfringens là gì?",
+   "a": "Ampicillin hoặc ampicillin/sulbactam phối hợp với clindamycin hoặc metronidazole; ở C. perfringens (n = 289), 14,2% kháng penicillin và 21,6% kháng clindamycin."
+  },
+  {
+   "q": "Những yếu tố tiên lượng xấu làm tăng mạnh tỷ lệ tử vong trong hoại thư sinh hơi và nhiễm trùng ổ bụng do Clostridium?",
+   "a": "Sốc, suy tạng, vãng khuẩn huyết và tan máu nội mạch làm tử vong >50% trong hoại thư sinh hơi; sự hiện diện các chỉ định phẫu thuật (khí khoang phúc mạc, mất nhu động ruột, phản ứng dội, co cứng thành bụng) có tỷ lệ tử vong 35–100%."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Phác đồ điều trị kháng sinh theo kinh nghiệm hợp lý cho nhiễm trùng do Clostridium được nêu trong chương là gì?",
+   "o": [
+    "Azithromycin phối hợp rifampin",
+    "Nitrofurantoin đơn độc đường uống",
+    "Ampicillin hoặc ampicillin/sulbactam phối hợp với clindamycin hoặc metronidazole",
+    "Fluconazole kết hợp oseltamivir"
+   ],
+   "a": 2,
+   "e": "Phác đồ điều trị kinh nghiệm hợp lý bao gồm ampicillin hoặc ampicillin/sulbactam phối hợp với clindamycin hoặc metronidazole.",
+   "ev": "Phác đồ điều trị kinh nghiệm hợp lý bao gồm ampicillin hoặc ampicillin/sulbactam phối hợp với clindamycin hoặc metronidazole (Bảng 159-1)."
+  },
+  {
+   "q": "Trong khảo sát 289 chủng Clostridium perfringens, tỷ lệ kháng penicillin và clindamycin lần lượt là bao nhiêu?",
+   "o": [
+    "1,4% kháng penicillin và 2,1% kháng clindamycin",
+    "0% kháng penicillin và 5% kháng clindamycin",
+    "50% kháng penicillin và 80% kháng clindamycin",
+    "14,2% kháng penicillin và 21,6% kháng clindamycin"
+   ],
+   "a": 3,
+   "e": "Ở C. perfringens (n = 289), ghi nhận 14,2% kháng với penicillin và 21,6% kháng với clindamycin.",
+   "ev": "perfringens (n = 289), 14,2% kháng với penicillin và 21,6% kháng với clindamycin."
+  },
+  {
+   "q": "Biến chứng nào khiến tỷ lệ tử vong của hoại thư sinh hơi vượt quá 50%?",
+   "o": [
+    "Xuất hiện vãng khuẩn huyết (đặc biệt kèm tan máu nội mạch)",
+    "Viêm họng xuất tiết nhẹ",
+    "Nổi ban dát sẩn thoáng qua ở tay",
+    "Tăng nhẹ men gan đơn độc không sốt"
+   ],
+   "a": 0,
+   "e": "Khi bệnh nhân hoại thư sinh hơi xuất hiện vãng khuẩn huyết (và tan máu nội mạch), tỷ lệ tử vong vượt quá 50%.",
+   "ev": "Sốc và suy tạng thường đi kèm với hoại thư sinh hơi; khi bệnh nhân xuất hiện vãng khuẩn huyết, tỷ lệ tử vong vượt quá 50%."
+  },
+  {
+   "q": "Hai xét nghiệm chẩn đoán tốt nhất và có tầm quan trọng hàng đầu hiện nay đối với hoại thư sinh hơi là gì?",
+   "o": [
+    "Cấy máu kỵ khí và soi trực tiếp/phân tích mẫu phết nhuộm Gram mô tổn thương",
+    "Xét nghiệm nhanh kháng nguyên nước tiểu và MRI sọ não",
+    "Huyết thanh chẩn đoán và nội soi phế quản",
+    "Định lượng IgE toàn phần và siêu âm tim"
+   ],
+   "a": 0,
+   "e": "Cấy máu kỵ khí và phân tích, soi trực tiếp mẫu phết nhuộm Gram của các mô tổn thương vẫn là các xét nghiệm chẩn đoán tốt nhất hiện nay.",
+   "ev": "Cấy máu kỵ khí và phân tích kết quả nhuộm Gram vẫn là các xét nghiệm chẩn đoán tốt nhất ở thời điểm hiện tại."
+  },
+  {
+   "q": "Khi bệnh nhân có các chỉ định phẫu thuật (khí khoang phúc mạc, mất nhu động ruột, phản ứng dội, co cứng thành bụng), tỷ lệ tử vong dao động trong khoảng nào?",
+   "o": [
+    "1–5%",
+    "35–100%",
+    "10–15%",
+    "<0,5%"
+   ],
+   "a": 1,
+   "e": "Khi xuất hiện các chỉ định phẫu thuật nêu trên, tỷ lệ tử vong dao động từ 35 đến 100%, một phần do thủng ruột.",
+   "ev": "Tuy nhiên, nếu có các chỉ định phẫu thuật (khí trong khoang phúc mạc, mất nhu động ruột, phản ứng dội, co cứng thành bụng), tỷ lệ tử vong dao động từ 35 đến 100%; kết cục tử vong một phần là do thủng ruột."
+  }
+ ],
+ "imgq": []
+}

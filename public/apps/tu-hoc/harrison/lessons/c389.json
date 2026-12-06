@@ -1,0 +1,98 @@
+{
+ "ch": 389,
+ "section": 12,
+ "title_vi": "Các cơ chế tác động của hormone",
+ "title_en": "Mechanisms of Hormone Action",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày được vai trò điều phối sinh lý của hormone qua thụ thể tại mô đích, thời gian bán hủy của T4/T3 và tác động chuyển hóa cơ bản của hormone tuyến giáp.",
+  "Giải thích được ý nghĩa lâm sàng của bất thường protein gắn kết, tính động lực của chu kỳ kinh nguyệt 28 ngày và cơ sở tạo chất tương tự somatostatin tác dụng kéo dài."
+ ],
+ "read": [
+  {
+   "t": "Hệ nội tiết điều hòa tăng trưởng, chuyển hóa, cân bằng nội môi và sinh sản thông qua hormone gắn thụ thể tại mô đích; riêng hormone tuyến giáp kiểm soát ~25% chuyển hóa cơ bản ở hầu hết các mô, với thời gian bán hủy lưu hành của T4 là 7 ngày và T3 là 1 ngày."
+  },
+  {
+   "t": "Biến đổi cấu trúc làm giảm thoái giáng somatostatin giúp tạo chất tương tự tác dụng kéo dài như octreotide; hầu hết bất thường protein gắn kết ít gây hậu quả lâm sàng ngoài các vấn đề chẩn đoán."
+  }
+ ],
+ "points": [
+  {
+   "q": "So sánh thời gian bán hủy lưu hành và vai trò chuyển hóa của hormone tuyến giáp?",
+   "a": "T4 có thời gian bán hủy lưu hành là 7 ngày, trong khi T3 có thời gian bán hủy là 1 ngày; hormone tuyến giáp kiểm soát ~25% chuyển hóa cơ bản ở hầu hết các mô."
+  },
+  {
+   "q": "Cơ sở dược lý tạo ra chất tương tự somatostatin tác dụng kéo dài như octreotide là gì?",
+   "a": "Thực hiện những biến đổi cấu trúc nhằm làm suy giảm sự thoái giáng của somatostatin, giúp kéo dài thời gian tác dụng điều trị."
+  },
+  {
+   "q": "Các bất thường về protein gắn kết hormone thường gây ra hệ quả gì trên thực hành lâm sàng?",
+   "a": "Dù nhiều bất thường protein gắn kết đã được xác định, hầu hết đều có ít hậu quả lâm sàng thực sự ngoài việc gây ra các vấn đề trong chẩn đoán."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Thời gian bán hủy lưu hành trong máu của T4 và T3 lần lượt là bao nhiêu?",
+   "o": [
+    "T4 là 1 ngày và T3 là 7 ngày",
+    "T4 là 7 ngày và T3 là 1 ngày",
+    "Cả T4 và T3 đều có thời gian bán hủy 7 ngày",
+    "T4 là 14 ngày và T3 là 2 ngày"
+   ],
+   "a": 1,
+   "e": "T4 có thời gian bán hủy lưu hành dài hơn rõ rệt (7 ngày) so với T3 (1 ngày).",
+   "ev": "Ví dụ, T4 có thời gian bán hủy lưu hành là 7 ngày. || Trái lại, T3 có thời gian bán hủy là 1 ngày."
+  },
+  {
+   "q": "Hormone tuyến giáp kiểm soát khoảng bao nhiêu phần trăm chuyển hóa cơ bản ở hầu hết các mô?",
+   "o": [
+    "~25%",
+    "~10%",
+    "~5%",
+    "~50%"
+   ],
+   "a": 0,
+   "e": "Hormone tuyến giáp đóng vai trò thiết yếu trong chuyển hóa năng lượng, kiểm soát ~25% chuyển hóa cơ bản ở hầu hết các mô.",
+   "ev": "Hormone tuyến giáp—kiểm soát ~25% chuyển hóa cơ bản ở hầu hết các mô."
+  },
+  {
+   "q": "Nguyên lý nào được ứng dụng để phát triển octreotide từ somatostatin nội sinh?",
+   "o": [
+    "Biến đổi cấu trúc để làm suy giảm quá trình thoái giáng somatostatin",
+    "Gắn thêm ion iod để tăng ái lực với protein vận chuyển huyết tương",
+    "Chuyển đổi từ peptide thành steroid để hấp thu trực tiếp qua nhân tế bào",
+    "Loại bỏ hoàn toàn khả năng gắn thụ thể nhằm giảm tác dụng phụ"
+   ],
+   "a": 0,
+   "e": "Những biến đổi cấu trúc làm suy giảm sự thoái giáng somatostatin đã giúp tạo ra các chất tương tự điều trị tác dụng kéo dài như octreotide.",
+   "ev": "Những biến đổi cấu trúc làm suy giảm sự thoái giáng somatostatin đã hữu ích trong việc tạo ra các chất tương tự điều trị tác dụng kéo dài như octreotide"
+  },
+  {
+   "q": "Một bệnh nhân không triệu chứng nhưng xét nghiệm phát hiện bất thường protein gắn kết hormone. Nhận định nào phù hợp nhất?",
+   "o": [
+    "Luôn gây suy cơ quan đích nặng và đòi hỏi điều trị hormone thay thế liều cao",
+    "Làm rút ngắn thời gian bán hủy của T4 xuống dưới 1 giờ",
+    "Chắc chắn tiến triển thành đa u tuyến nội tiết trong vòng 1 năm",
+    "Thường ít hậu quả lâm sàng ngoài việc gây khó khăn hoặc nhiễu trong chẩn đoán"
+   ],
+   "a": 3,
+   "e": "Mặc dù nhiều bất thường protein gắn kết đã được xác định, hầu hết đều có ít hậu quả lâm sàng ngoài việc gây ra các vấn đề chẩn đoán.",
+   "ev": "Mặc dù nhiều bất thường về protein gắn kết đã được xác định, hầu hết đều có ít hậu quả lâm sàng ngoài việc gây ra các vấn đề chẩn đoán."
+  },
+  {
+   "q": "Trong bệnh cảnh nào việc đánh giá tương tác đa hormone có giá trị chẩn đoán đặc biệt đối với bệnh đa ổ hoặc tăng sản cận giáp?",
+   "o": [
+    "Thiếu máu thiếu sắt nhẹ",
+    "Béo phì đơn thuần do chế độ ăn",
+    "Đa u tuyến nội tiết (MEN) hoặc suy thận",
+    "Nhiễm trùng hô hấp trên cấp tính"
+   ],
+   "a": 2,
+   "e": "Điều này đặc biệt có giá trị chẩn đoán khi có khả năng mắc bệnh đa ổ hoặc tăng sản cận giáp, như xảy ra trong đa u tuyến nội tiết (MEN) hoặc suy thận.",
+   "ev": "Điều này đặc biệt có giá trị về mặt chẩn đoán khi có khả năng mắc bệnh đa ổ hoặc tăng sản cận giáp, như xảy ra trong đa u tuyến nội tiết (MEN) hoặc suy thận."
+  }
+ ],
+ "imgq": []
+}

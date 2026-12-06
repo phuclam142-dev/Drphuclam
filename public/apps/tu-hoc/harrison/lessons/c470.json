@@ -1,0 +1,132 @@
+{
+ "ch": 470,
+ "section": 14,
+ "title_vi": "Ngộ độc và Quá liều Thuốc",
+ "title_en": "Poisoning and Drug Overdose",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày dịch tễ học ngộ độc cấp (tác nhân thường gặp, nguyên nhân tử vong hàng đầu như acetaminophen và opioid).",
+  "Áp dụng nguyên tắc hồi sức hỗ trợ, khử nhiễm đường tiêu hóa an toàn và nhận diện biến chứng hít sặc.",
+  "Chỉ định đúng các thuốc giải độc đặc hiệu, liệu pháp nhũ dịch lipid tĩnh mạch và các biện pháp tăng thải trừ ngoài cơ thể."
+ ],
+ "read": [
+  {
+   "t": "Dịch tễ học ngộ độc và quá liều thuốc"
+  },
+  {
+   "t": "Đánh giá ban đầu và hội chứng ngộ độc (toxidromes)"
+  },
+  {
+   "t": "Chăm sóc hỗ trợ và khử nhiễm đường tiêu hóa"
+  },
+  {
+   "t": "Thuốc giải độc đặc hiệu và liệu pháp nhũ dịch lipid tĩnh mạch"
+  },
+  {
+   "t": "Các phương pháp tăng đào thải chất độc ngoài cơ thể"
+  }
+ ],
+ "points": [
+  {
+   "q": "Dược phẩm nào liên quan phổ biến nhất đến các ca ngộ độc gây tử vong?",
+   "a": "Acetaminophen là dược phẩm thường liên quan nhất trong các ca ngộ độc tử vong; ngoài ra opioid và chất kích thích thần kinh chiếm tỷ lệ lớn tử vong do lạm dụng."
+  },
+  {
+   "q": "Tỷ lệ liên quan của dược phẩm trong các phơi nhiễm chất độc và các ca ngộ độc nặng/tử vong?",
+   "a": "Dược phẩm liên quan đến 47% các ca phơi nhiễm chất độc nhưng chiếm tới 84% các ca ngộ độc nghiêm trọng hoặc tử vong."
+  },
+  {
+   "q": "Biến chứng phổ biến và nguy hiểm cần phòng ngừa khi thực hiện khử nhiễm đường tiêu hóa?",
+   "a": "Hít sặc (xảy ra ở tối đa 10% bệnh nhân), có thể kéo dài thời gian nằm viện và gây biến chứng hô hấp nặng."
+  },
+  {
+   "q": "Vai trò của liệu pháp nhũ dịch lipid tiêm tĩnh mạch (intravenous lipid emulsion) trong cấp cứu ngộ độc?",
+   "a": "Mang lại lợi ích trong điều trị các rối loạn nhịp tim và mất ổn định huyết động nặng do ngộ độc các tác nhân tác động lên màng tế bào (như thuốc tê, thuốc tan trong lipid)."
+  },
+  {
+   "q": "Nguyên tắc sử dụng các phương pháp đào thải chất độc ngoài cơ thể (lọc máu)?",
+   "a": "Có hiệu quả cho nhiều chất độc, nhưng do chi phí và nguy cơ thủ thuật nên chỉ hợp lý ở bệnh nhân có nguy cơ kết cục bất lợi nếu không can thiệp."
+  },
+  {
+   "q": "Đa số các ca phơi nhiễm chất độc nói chung xảy ra trong bối cảnh nào?",
+   "a": "Phần lớn cấp tính, vô ý, một tác nhân, xảy ra tại nhà (>90%) ở trẻ <6 tuổi và ít độc tính; nhưng 20–25% cần đánh giá tại giường và 5% cần nhập viện."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo thống kê ngộ độc được nêu trong Chương 470, dược phẩm chiếm tỷ lệ bao nhiêu trong các trường hợp ngộ độc nghiêm trọng hoặc tử vong?",
+   "o": [
+    "84%",
+    "47%",
+    "15%",
+    "5%"
+   ],
+   "a": 0,
+   "e": "Dù dược phẩm chiếm 47% tổng số ca phơi nhiễm chất độc, chúng liên quan tới 84% các trường hợp ngộ độc nghiêm trọng hoặc tử vong.",
+   "ev": "Dược phẩm liên quan đến 47% các trường hợp phơi nhiễm chất độc và 84% các trường hợp ngộ độc nghiêm trọng hoặc tử vong."
+  },
+  {
+   "q": "Hoạt chất dược phẩm nào sau đây liên quan thường xuyên nhất đến các ca ngộ độc gây tử vong?",
+   "o": [
+    "Omeprazole",
+    "Amoxicillin",
+    "Acetaminophen",
+    "Loratadine"
+   ],
+   "a": 2,
+   "e": "Acetaminophen là dược phẩm thường gặp nhất trong các ca ngộ độc dẫn đến tử vong.",
+   "ev": "Acetaminophen là dược phẩm thường liên quan nhất trong các ca ngộ độc tử vong."
+  },
+  {
+   "q": "Biến chứng phổ biến nhất của thủ thuật khử nhiễm đường tiêu hóa (như than hoạt, rửa dạ dày) xảy ra ở tối đa 10% bệnh nhân là gì?",
+   "o": [
+    "Thủng đại tràng",
+    "Hít sặc vào đường hô hấp",
+    "Suy thận cấp",
+    "Loạn nhịp nhanh thất"
+   ],
+   "a": 1,
+   "e": "Hầu hết bệnh nhân hồi phục chỉ với chăm sóc hỗ trợ tốt, nhưng khử nhiễm đường tiêu hóa có thể gây hít sặc ở tối đa 10% bệnh nhân.",
+   "ev": "Hít sặc là một biến chứng phổ biến (xảy ra ở tối đa 10% bệnh nhân)"
+  },
+  {
+   "q": "Liệu pháp nhũ dịch lipid tiêm tĩnh mạch được chỉ định mang lại lợi ích rõ rệt nhất trong tình huống ngộ độc nào?",
+   "o": [
+    "Rối loạn nhịp tim và mất ổn định huyết động do các tác nhân tác động lên màng (như thuốc tê tại chỗ, thuốc thân lipid)",
+    "Ngộ độc chì mạn tính",
+    "Ngộ độc thực phẩm nhẹ",
+    "Quá liều vitamin C"
+   ],
+   "a": 0,
+   "e": "Nhũ dịch lipid tiêm tĩnh mạch giúp cứu vãn rối loạn nhịp và trụy mạch do quá liều các thuốc tác động lên màng tế bào.",
+   "ev": "Liệu pháp nhũ dịch lipid tiêm tĩnh mạch đã cho thấy lợi ích trong điều trị các rối loạn nhịp tim và mất ổn định huyết động do các tác nhân tác động lên màng khác nhau."
+  },
+  {
+   "q": "Khi nào nên chỉ định các phương pháp đào thải chất độc ngoài cơ thể (như chạy thận nhân tạo) ở bệnh nhân ngộ độc?",
+   "o": [
+    "Thường quy cho mọi ca quá liều thuốc tại cấp cứu",
+    "Chỉ ở những bệnh nhân nặng mà nếu không lọc máu sẽ có kết cục bất lợi",
+    "Ngay cả khi bệnh nhân hoàn toàn không có triệu chứng",
+    "Thay thế cho hỗ trợ hô hấp và tuần hoàn"
+   ],
+   "a": 1,
+   "e": "Do chi phí và nguy cơ của thủ thuật ngoài cơ thể, chỉ nên áp dụng khi bệnh nhân có nguy cơ cao diễn biến bất lợi nếu chỉ điều trị bảo tồn.",
+   "ev": "Các phương pháp đào thải ngoài cơ thể có hiệu quả đối với nhiều chất độc, nhưng chi phí và nguy cơ của chúng khiến việc sử dụng chỉ hợp lý ở những bệnh nhân mà nếu không áp dụng thì sẽ có kết cục bất lợi."
+  },
+  {
+   "q": "Theo số liệu CDC trích dẫn trong Chương 470, số ca tử vong do quá liều thuốc tại Hoa Kỳ năm 2021 là khoảng bao nhiêu?",
+   "o": [
+    "Khoảng 5.000 ca",
+    "Khoảng 20.000 ca",
+    "Hơn 1.000.000 ca",
+    "Hơn 106.600 ca (32,4 trên 100.000 dân)"
+   ],
+   "a": 3,
+   "e": "CDC ghi nhận hơn 106.600 ca tử vong do quá liều thuốc tại Mỹ năm 2021 (tỷ lệ hiệu chỉnh theo tuổi 32,4/100.000).",
+   "ev": "Hơn 106.600 ca tử vong được quy cho quá liều thuốc ở Hoa Kỳ vào năm 2021, với tỷ lệ tử vong do quá liều được hiệu chỉnh theo độ tuổi là 32,4 trên 100.000 người."
+  }
+ ],
+ "imgq": []
+}

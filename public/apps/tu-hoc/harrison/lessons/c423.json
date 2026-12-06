@@ -1,0 +1,102 @@
+{
+ "ch": 423,
+ "section": 12,
+ "title_vi": "Loãng xương",
+ "title_en": "Osteoporosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm bắt dịch tễ học của loãng xương và gãy xương do giòn ở cả nữ sau mãn kinh lẫn nam giới, cũng như nguyên tắc theo dõi mật độ xương.",
+  "Áp dụng các khuyến cáo về dinh dưỡng canxi, sàng lọc nguyên nhân thứ phát (như hội chứng Cushing) và nhận biết rủi ro của liệu pháp hormone."
+ ],
+ "read": [
+  {
+   "t": "Loãng xương đặc trưng bởi giảm sức mạnh xương và gãy xương do giòn (fragility fractures), ảnh hưởng >10 triệu người tại Hoa Kỳ nhưng chỉ một thiểu số được chẩn đoán và điều trị; dù thường gặp ở phụ nữ sau mãn kinh, 30% các gãy xương do giòn xảy ra ở nam giới. Để đảm bảo độ chính xác khi đo khối lượng xương, các phép đo theo dõi liên tiếp nên thực hiện trên cùng một máy và tốt nhất bởi cùng một kỹ thuật viên."
+  },
+  {
+   "t": "Trong đánh giá loãng xương thứ phát khi nghi ngờ hội chứng Cushing, cần đo cortisol tự do nước tiểu 24 giờ hoặc cortisol huyết thanh lúc đói sau nghiệm pháp 1 mg dexamethasone nửa đêm. Về bổ sung canxi, cần nâng tổng lượng tiêu thụ lên ~1200 mg/ngày; lưu ý một số liệu pháp hormone có thể làm tăng nguy cơ đột quỵ và gia tăng gấp đôi bệnh sa sút trí tuệ trong nghiên cứu phụ."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ gãy xương do giòn ở nam giới và thực trạng chẩn đoán loãng xương tại Hoa Kỳ như thế nào?",
+   "a": "30% các gãy xương do giòn xảy ra ở nam giới. Loãng xương ảnh hưởng đến >10 triệu cá nhân ở Hoa Kỳ nhưng hiện chỉ có một thiểu số được chẩn đoán và điều trị."
+  },
+  {
+   "q": "Nguyên tắc kỹ thuật khi đo khối lượng xương theo dõi liên tiếp là gì?",
+   "a": "Các phép đo theo dõi liên tiếp nên được thực hiện trên cùng một máy và tốt nhất là bởi cùng một kỹ thuật viên."
+  },
+  {
+   "q": "Khi nghi ngờ hội chứng Cushing gây loãng xương thứ phát, cần chỉ định xét nghiệm sàng lọc nào?",
+   "a": "Cần đo nồng độ cortisol tự do trong nước tiểu 24 giờ hoặc đo cortisol huyết thanh lúc đói sau khi uống 1 mg dexamethasone vào lúc nửa đêm."
+  },
+  {
+   "q": "Khuyến cáo về tổng lượng canxi tiêu thụ hàng ngày trong quản lý loãng xương là bao nhiêu?",
+   "a": "Chất bổ sung canxi phải đủ để nâng tổng lượng tiêu thụ lên ~1200 mg/ngày."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khoảng bao nhiêu phần trăm các trường hợp gãy xương do giòn (fragility fractures) xảy ra ở nam giới?",
+   "o": [
+    "30%",
+    "10%",
+    "5%",
+    "50%"
+   ],
+   "a": 0,
+   "e": "Loãng xương thường gặp nhất ở phụ nữ sau mãn kinh, nhưng 30% các gãy xương do giòn xảy ra ở nam giới.",
+   "ev": "thường gặp nhất ở phụ nữ sau mãn kinh, nhưng 30% các gãy xương do giòn xảy ra ở nam giới."
+  },
+  {
+   "q": "Khi cần bổ sung canxi ở bệnh nhân loãng xương, mục tiêu nâng tổng lượng canxi tiêu thụ hàng ngày là khoảng bao nhiêu?",
+   "o": [
+    "~1200 mg/ngày",
+    "~800 mg/ngày",
+    "~500 mg/ngày",
+    "~2500 mg/ngày"
+   ],
+   "a": 0,
+   "e": "Chất bổ sung phải đủ để nâng tổng lượng tiêu thụ lên ~1200 mg/ngày.",
+   "ev": "Chất bổ sung phải đủ để nâng tổng lượng tiêu thụ lên ~1200 mg/ngày."
+  },
+  {
+   "q": "Để theo dõi khối lượng xương chính xác qua thời gian, khuyến cáo kỹ thuật nào sau đây là đúng?",
+   "o": [
+    "Thay đổi dòng máy đo ở mỗi lần tái khám để đối chiếu chéo",
+    "Chỉ cần đo một lần duy nhất trong đời sau mãn kinh",
+    "Thực hiện các phép đo theo dõi liên tiếp trên cùng một máy và tốt nhất bởi cùng một kỹ thuật viên",
+    "Đo mật độ xương ngay sau khi uống bổ sung canxi"
+   ],
+   "a": 2,
+   "e": "Khuyến cáo các phép đo theo dõi liên tiếp nên được thực hiện trên cùng một máy và tốt nhất bởi cùng một kỹ thuật viên.",
+   "ev": "Do đó, người ta khuyến cáo rằng các phép đo theo dõi liên tiếp nên được thực hiện trên cùng một máy và tốt nhất là bởi cùng một kỹ thuật viên."
+  },
+  {
+   "q": "Khi có nghi ngờ lâm sàng về hội chứng Cushing ở bệnh nhân loãng xương thứ phát, xét nghiệm nào được khuyến cáo?",
+   "o": [
+    "Đo metanephrine nước tiểu 24 giờ",
+    "Đo ACTH huyết tương sau truyền canxi tĩnh mạch",
+    "Đo aldosterone huyết thanh lúc đứng",
+    "Đo cortisol tự do nước tiểu 24 giờ hoặc cortisol huyết thanh lúc đói sau khi uống 1 mg dexamethasone lúc nửa đêm"
+   ],
+   "a": 3,
+   "e": "Nồng độ cortisol tự do nước tiểu 24 giờ hoặc cortisol huyết thanh lúc đói sau uống 1 mg dexamethasone lúc nửa đêm nên được đo khi nghi ngờ hội chứng Cushing.",
+   "ev": "Khi có nghi ngờ lâm sàng về hội chứng Cushing, nồng độ cortisol tự do trong nước tiểu 24 giờ hoặc cortisol huyết thanh lúc đói nên được đo sau khi uống 1 mg dexamethasone vào lúc nửa đêm."
+  },
+  {
+   "q": "Theo các phân tích về liệu pháp hormone thay thế trong bối cảnh quản lý loãng xương, nguy cơ nào đã được khẳng định trong một nghiên cứu phụ?",
+   "o": [
+    "Giảm 50% nguy cơ đột quỵ thiếu máu não",
+    "Nguy cơ đột quỵ tăng lên và sự gia tăng gấp đôi bệnh sa sút trí tuệ",
+    "Tăng gấp ba lần nguy cơ loãng xương cột sống",
+    "Hoàn toàn bảo vệ khỏi bệnh sa sút trí tuệ"
+   ],
+   "a": 1,
+   "e": "Các phân tích sau đó khẳng định nguy cơ đột quỵ tăng lên và một nghiên cứu phụ cho thấy sự gia tăng gấp đôi bệnh sa sút trí tuệ.",
+   "ev": "Các phân tích sau đó đã khẳng định nguy cơ đột quỵ tăng lên và trong một nghiên cứu phụ đã cho thấy sự gia tăng gấp đôi bệnh sa sút trí tuệ."
+  }
+ ],
+ "imgq": []
+}

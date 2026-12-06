@@ -1,0 +1,102 @@
+{
+ "ch": 405,
+ "section": 12,
+ "title_vi": "Rối loạn kinh nguyệt và đau vùng chậu",
+ "title_en": "Menstrual Disorders and Pelvic Pain",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm vững khuyến cáo sàng lọc vùng chậu thường quy, tiêu chuẩn chẩn đoán PCOS ở trẻ vị thành niên và vai trò quản lý lối sống - metformin.",
+  "Trình bày được nguyên tắc khởi phát đặc tính sinh dục thứ phát bằng estradiol/progestin và ưu tiên đầu tiên khi tiếp cận đau vùng chậu."
+ ],
+ "read": [
+  {
+   "t": "Các rối loạn kinh nguyệt: chẩn đoán suy sinh dục (IHH), PCOS ở vị thành niên và điều trị"
+  },
+  {
+   "t": "Tiếp cận bệnh nhân đau vùng chậu cấp tính, mạn tính và đau bụng kinh"
+  }
+ ],
+ "points": [
+  {
+   "q": "Khuyến cáo hiện hành về khám vùng chậu thường quy ở phụ nữ không có triệu chứng, nguy cơ trung bình là gì?",
+   "a": "Các hướng dẫn gần đây không còn khuyến cáo khám vùng chậu thường quy ở phụ nữ không có triệu chứng, có nguy cơ trung bình ngoài việc sàng lọc ung thư cổ tử cung định kỳ."
+  },
+  {
+   "q": "Tiêu chuẩn chẩn đoán hội chứng buồng trứng đa nang (PCOS) ở trẻ vị thành niên khác gì so với người trưởng thành và hướng quản lý chính là gì?",
+   "a": "Ở trẻ vị thành niên, chẩn đoán chỉ dựa trên tiêu chuẩn kinh nguyệt không đều và tăng androgen, vì tiêu chuẩn siêu âm và AMH chưa được thiết lập cho nhóm tuổi này. Quản lý lối sống được khuyến cáo cho tất cả phụ nữ mắc PCOS, và metformin nên được xem xét để phòng ngừa nguy cơ tim mạch - chuyển hóa ở người thừa cân và béo phì."
+  },
+  {
+   "q": "Nguyên nhân di truyền chiếm khoảng bao nhiêu phần trăm ở bệnh nhân suy sinh dục do suy tuyến yên vô căn (IHH) và liệu pháp thay thế hormone để phát triển đặc tính sinh dục thứ phát cần tiến hành ra sao?",
+   "a": "Các nguyên nhân di truyền của IHH đã được xác định ở ~50% bệnh nhân. Sự phát triển các đặc tính sinh dục thứ phát đòi hỏi phải chỉnh liều dần dần liệu pháp thay thế estradiol và cuối cùng bổ sung thêm progestin."
+  },
+  {
+   "q": "Ưu tiên hàng đầu khi tiếp cận bệnh nhân đau vùng chậu là gì?",
+   "a": "Như với mọi loại đau bụng, ưu tiên hàng đầu là nhận diện các tình trạng đe dọa tính mạng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một phụ nữ 32 tuổi khỏe mạnh, không triệu chứng và có nguy cơ trung bình đến khám sức khỏe định kỳ. Theo các hướng dẫn gần đây, thái độ đúng về khám vùng chậu là gì?",
+   "o": [
+    "Không còn khuyến cáo khám vùng chậu thường quy ngoài việc sàng lọc ung thư cổ tử cung định kỳ",
+    "Bắt buộc khám vùng chậu bằng tay mỗi 6 tháng",
+    "Chỉ định siêu âm đầu dò âm đạo thường quy hàng năm",
+    "Đo AMH thường quy cho mọi phụ nữ không triệu chứng"
+   ],
+   "a": 0,
+   "e": "Các hướng dẫn gần đây không còn khuyến cáo khám vùng chậu thường quy ở phụ nữ không có triệu chứng, có nguy cơ trung bình ngoài việc sàng lọc ung thư cổ tử cung định kỳ.",
+   "ev": "Các hướng dẫn gần đây không còn khuyến cáo khám vùng chậu thường quy ở những phụ nữ không có triệu chứng, có nguy cơ trung bình ngoài việc sàng lọc ung thư cổ tử cung định kỳ."
+  },
+  {
+   "q": "Khi chẩn đoán hội chứng buồng trứng đa nang (PCOS) ở trẻ vị thành niên, tiêu chuẩn nào được sử dụng?",
+   "o": [
+    "Chỉ dựa trên tiêu chuẩn kinh nguyệt không đều và tăng androgen vì tiêu chuẩn siêu âm và AMH chưa được thiết lập cho nhóm tuổi này",
+    "Bắt buộc phải có hình ảnh buồng trứng đa nang trên siêu âm kết hợp nồng độ AMH tăng cao",
+    "Chỉ dựa vào chỉ số BMI và nồng độ insulin lúc đói",
+    "Dựa trên điểm rậm lông kết hợp bắt buộc sinh thiết nội mạc tử cung"
+   ],
+   "a": 0,
+   "e": "Ở trẻ vị thành niên, tiêu chuẩn siêu âm và AMH chưa được thiết lập nên chẩn đoán PCOS chỉ dựa trên kinh nguyệt không đều và tăng androgen.",
+   "ev": "Ở trẻ vị thành niên, chẩn đoán chỉ dựa trên tiêu chuẩn kinh nguyệt không đều và tăng androgen, vì tiêu chuẩn siêu âm và AMH chưa được thiết lập cho nhóm tuổi này."
+  },
+  {
+   "q": "Chiến lược điều trị được khuyến cáo cho một phụ nữ thừa cân mắc PCOS để phòng ngừa các yếu tố nguy cơ tim mạch - chuyển hóa là gì?",
+   "o": [
+    "Chỉ dùng thuốc tránh thai đơn thuần, không cần can thiệp lối sống",
+    "Quản lý lối sống ở tất cả phụ nữ mắc PCOS và xem xét metformin ở những người thừa cân và béo phì",
+    "Dùng liều cao estradiol kết hợp chống chỉ định metformin",
+    "Phẫu thuật nội soi đốt điểm buồng trứng ngay bước đầu"
+   ],
+   "a": 1,
+   "e": "Quản lý lối sống nên được khuyến cáo ở tất cả phụ nữ mắc PCOS, và metformin nên được xem xét để phòng ngừa các yếu tố nguy cơ tim mạch - chuyển hóa ở những người thừa cân và béo phì.",
+   "ev": "Quản lý lối sống nên được khuyến cáo ở tất cả phụ nữ mắc PCOS, và metformin nên được xem xét để phòng ngừa các yếu tố nguy cơ tim mạch - chuyển hóa ở những người thừa cân và béo phì (Chương 420)."
+  },
+  {
+   "q": "Tỷ lệ xác định được nguyên nhân di truyền ở bệnh nhân suy sinh dục do suy tuyến yên vô căn (IHH) và phác đồ hormone tạo đặc tính sinh dục thứ phát là gì?",
+   "o": [
+    "~10%; dùng progestin đơn thuần liều cao ngay từ đầu",
+    "~90%; dùng đồng thời liều tối đa estradiol và GnRH",
+    "~50%; chỉnh liều dần dần liệu pháp thay thế estradiol và cuối cùng bổ sung thêm progestin",
+    "<5%; chỉ bổ sung testosterone liều thấp"
+   ],
+   "a": 2,
+   "e": "Nguyên nhân di truyền của IHH được xác định ở ~50% bệnh nhân; phát triển đặc tính sinh dục thứ phát đòi hỏi chỉnh liều dần dần estradiol và cuối cùng bổ sung progestin.",
+   "ev": "Các nguyên nhân di truyền của IHH đã được xác định ở ~50% bệnh nhân (Chương 403 và 404). || Sự phát triển các đặc tính sinh dục thứ phát đòi hỏi phải chỉnh liều dần dần liệu pháp thay thế estradiol và cuối cùng bổ sung thêm progestin."
+  },
+  {
+   "q": "Khi tiếp cận một bệnh nhân đến khám vì đau vùng chậu, ưu tiên hàng đầu của bác sĩ lâm sàng là gì?",
+   "o": [
+    "Kê đơn thuốc giảm đau chống co thắt ngay trước khi hỏi bệnh",
+    "Chờ kết quả nội soi ổ bụng chương trình",
+    "Đo sự dao động chu kỳ (±2 ngày) trong 3 tháng tiếp theo",
+    "Nhận diện các tình trạng đe dọa tính mạng"
+   ],
+   "a": 3,
+   "e": "Như với mọi loại đau bụng, ưu tiên hàng đầu khi tiếp cận đau vùng chậu là nhận diện các tình trạng đe dọa tính mạng.",
+   "ev": "TIẾP CẬN BỆNH NHÂN Đau vùng chậu Như với mọi loại đau bụng, ưu tiên hàng đầu là nhận diện các tình trạng đe"
+  }
+ ],
+ "imgq": []
+}

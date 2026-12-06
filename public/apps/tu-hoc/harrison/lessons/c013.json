@@ -1,0 +1,181 @@
+{
+ "ch": 13,
+ "section": 1,
+ "title_vi": "Chăm sóc giảm nhẹ và cuối đời",
+ "title_en": "Palliative and End-of-Life Care",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày dịch tễ học tử vong, sự dịch chuyển nơi tử vong và vai trò ngày càng tăng của chăm sóc tế bần (hospice) cho cả bệnh không do ung thư.",
+  "Áp dụng khuôn khổ chăm sóc giảm nhẹ sớm theo 4 lĩnh vực (thể chất, tâm lý, xã hội, tâm linh/hiện sinh) và các thang đánh giá chuẩn hóa (ESAS, PHQ-9, GAD-7).",
+  "Thực hành giao tiếp thông báo tin xấu theo quy trình P-SPIKES và xác định mục tiêu chăm sóc theo phác đồ 7 bước.",
+  "Quản lý các triệu chứng cuối đời phổ biến (đau, khó thở, buồn nôn, mê sảng) và lập kế hoạch chăm sóc trước (advance care planning)."
+ ],
+ "read": [
+  {
+   "t": "Dịch tễ học các nguyên nhân tử vong và chi phí cuối đời"
+  },
+  {
+   "t": "Nơi tử vong và xu hướng sử dụng dịch vụ chăm sóc tế bần (Hospice)"
+  },
+  {
+   "t": "Khuôn khổ chăm sóc giảm nhẹ 4 lĩnh vực và đánh giá toàn diện"
+  },
+  {
+   "t": "Giao tiếp thông báo tin xấu: Quy trình P-SPIKES"
+  },
+  {
+   "t": "Đánh giá mục tiêu chăm sóc liên tục theo phác đồ 7 bước"
+  }
+ ],
+ "points": [
+  {
+   "q": "Bốn lĩnh vực cốt lõi trong đánh giá và chăm sóc giảm nhẹ toàn diện?",
+   "a": "(1) Triệu chứng thể chất; (2) Triệu chứng tâm lý (dùng PHQ-9 tầm soát trầm cảm, GAD-7 tầm soát lo âu); (3) Nhu cầu xã hội (quan hệ, tài chính, trợ giúp sinh hoạt); (4) Nhu cầu hiện sinh hoặc tâm linh."
+  },
+  {
+   "q": "Tại sao nên tích hợp chăm sóc giảm nhẹ sớm (nhiều tháng trước 6 tháng cuối đời)?",
+   "a": "Giúp kiểm soát triệu chứng sớm, tránh để đến phút chót mới chuyển tế bần, giảm cảm giác 'hết cách điều trị / từ bỏ hy vọng', giúp bệnh nhân và gia đình có thời gian thích ứng."
+  },
+  {
+   "q": "Xu hướng nơi tử vong của bệnh nhân ung thư tại Hoa Kỳ từ thập niên 1980 đến nay?",
+   "a": "Đầu thập niên 1980, ~70% bệnh nhân ung thư tử vong tại bệnh viện; ngày nay giảm xuống gần 25%, chuyển dịch sang tử vong tại nhà riêng hoặc cơ sở chăm sóc tế bần (hospice)."
+  },
+  {
+   "q": "Sự thay đổi cơ cấu bệnh nhân sử dụng dịch vụ chăm sóc tế bần (hospice) hiện nay?",
+   "a": "Bệnh nhân ung thư nay chỉ chiếm ~25% người dùng hospice; tỷ lệ bệnh nhân tim mạch (tăng từ 14% năm 2014 lên 29% năm 2021) và rối loạn nhận thức thần kinh (24%) tăng mạnh."
+  },
+  {
+   "q": "Các chữ cái trong quy trình thông báo tin xấu P-SPIKES đại diện cho bước nào?",
+   "a": "P (Preparation: Chuẩn bị tâm lý & thông tin), S (Setting: Bối cảnh riêng tư, không gián đoạn), P (Perception: Tìm hiểu nhận thức người bệnh), I (Invitation: Hỏi mức độ muốn biết), K (Knowledge: Truyền đạt thông tin tế nhị), E (Empathy: Thấu cảm), S (Summary: Tóm tắt và bước tiếp theo)."
+  },
+  {
+   "q": "Nguyên tắc sử dụng các xét nghiệm xâm lấn và thăm khám gây khó chịu trong chăm sóc cuối đời?",
+   "a": "Tránh các xét nghiệm xâm lấn; ngay cả xét nghiệm xâm lấn tối thiểu và phần khám gây khó chịu ít có khả năng làm thay đổi xử trí cũng nên được lược bỏ."
+  },
+  {
+   "q": "Bất bình đẳng chủng tộc đáng chú ý trong chăm sóc cuối đời và tế bần tại Hoa Kỳ?",
+   "a": "Các nhóm thiểu số chủng tộc/sắc tộc ít được sử dụng dịch vụ hospice hơn (thấp hơn 22% ở bệnh nhân ung thư tụy) và có nhiều khả năng phải nhận can thiệp xâm lấn quá mức ở giai đoạn cuối đời."
+  },
+  {
+   "q": "Tỷ lệ gia đình bệnh nhân ICU mong muốn cải thiện không gian trao đổi với bác sĩ khi ra quyết định quan trọng?",
+   "a": "27% gia đình đang đưa ra quyết định quan trọng cho bệnh nhân tại ICU mong muốn có một không gian vật lý riêng tư và tốt hơn để trao đổi với bác sĩ."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo số liệu dịch tễ học trong Chương 13, khoảng bao nhiêu phần trăm tổng số ca tử vong tại các quốc gia thu nhập cao được báo trước bởi một bệnh lý mạn tính có giai đoạn cuối nhận biết và dự đoán được?",
+   "o": [
+    "Khoảng 70%",
+    "Khoảng 35%",
+    "Khoảng 15%",
+    "Khoảng 99%"
+   ],
+   "a": 0,
+   "e": "Tại các quốc gia thu nhập trung bình cao và cao, ước tính ~70% tổng số ca tử vong được báo trước bởi bệnh lý nhận biết được (ung thư, suy tim, COPD, xơ gan, sa sút trí tuệ), cho phép lập kế hoạch chăm sóc trước.",
+   "ev": "Tại các quốc gia có thu nhập trung bình cao và thu nhập cao, ước tính có khoảng 70% tổng số ca tử vong được báo trước bởi một bệnh lý hoặc tình trạng bệnh nhất định"
+  },
+  {
+   "q": "Hiện nay, nhóm bệnh nhân nào chiếm tỷ lệ lớn nhất trong tổng số người sử dụng dịch vụ chăm sóc tế bần (hospice) tại Hoa Kỳ?",
+   "o": [
+    "Các bệnh nhân không mắc ung thư (như bệnh tim mạch 29%, rối loạn nhận thức thần kinh 24%), trong khi ung thư nay chỉ chiếm ~25%",
+    "Bệnh nhân ung thư chiếm tới 90%",
+    "Chỉ bệnh nhân chấn thương cấp tính",
+    "Chỉ bệnh nhân HIV/AIDS"
+   ],
+   "a": 0,
+   "e": "Bệnh nhân ung thư hiện chỉ chiếm 25% số người dùng hospice; bệnh nhân tim mạch (29%) và rối loạn nhận thức thần kinh (24%) tăng mạnh.",
+   "ev": "Ngày nay, bệnh nhân ung thư chỉ chiếm 25% số người sử dụng dịch vụ tế bần... Tỷ lệ ở những bệnh nhân mắc bệnh tim mạch đã tăng rõ rệt, từ 14% năm 2014 lên 29% năm 2021, trong khi các rối loạn nhận thức thần kinh hiện chiếm 24%"
+  },
+  {
+   "q": "Trong quy trình thông báo tin xấu P-SPIKES, bước 'I' (Invitation) có mục đích gì?",
+   "o": [
+    "Mời thêm tất cả nhân viên hành chính vào phòng",
+    "Kết thúc cuộc trò chuyện nhanh chóng",
+    "Trút toàn bộ kết quả xét nghiệm và tiên lượng xấu ngay lập tức",
+    "Khám phá nhu cầu thông tin của bệnh nhân/gia đình và hỏi xem họ muốn biết chi tiết đến mức nào trước khi cung cấp thông tin xấu"
+   ],
+   "a": 3,
+   "e": "Bước I (Invitation) nhằm xin phép/hỏi nhu cầu thông tin của người bệnh ('Bác có muốn tôi nói toàn bộ chi tiết về tình trạng bệnh không? Nếu không, bác muốn tôi trao đổi với ai?').",
+   "ev": "I: Lời mời và nhu cầu thông tin (Invitation and information needs) — Khám phá xem bệnh nhân và/hoặc gia đình có nhu cầu thông tin như thế nào và họ muốn giới hạn thông tin xấu đến đâu."
+  },
+  {
+   "q": "Hai công cụ chuẩn hóa ngắn gọn thường được khuyến cáo trong đánh giá toàn diện chăm sóc giảm nhẹ để tầm soát trầm cảm và rối loạn lo âu cho bệnh nhân là gì?",
+   "o": [
+    "qSOFA và Shock Index",
+    "PHQ-9 (trầm cảm) và GAD-7 (lo âu)",
+    "AUDIT và MMSE",
+    "APACHE-II và Glasgow"
+   ],
+   "a": 1,
+   "e": "Nhiều cơ sở sử dụng PHQ-9 để tầm soát trầm cảm và GAD-7 để tầm soát lo âu nhằm đảm bảo đánh giá toàn diện sức khỏe tâm thần bên cạnh triệu chứng đau.",
+   "ev": "Liên quan đến sức khỏe tâm thần, nhiều cơ sở thực hành sử dụng Bảng câu hỏi sức khỏe bệnh nhân-9 (PHQ-9) để tầm soát trầm cảm và Thang đo rối loạn lo âu lan tỏa-7 (GAD-7) để tầm soát lo âu."
+  },
+  {
+   "q": "Tại sao chăm sóc giảm nhẹ được khuyến cáo bắt đầu sớm (nhiều tháng trước giai đoạn 6 tháng cuối đời) song song với điều trị triệt căn?",
+   "o": [
+    "Để ngừng toàn bộ các thuốc điều trị bệnh nền ngay từ đầu",
+    "Vì bảo hiểm không chi trả nếu bắt đầu muộn",
+    "Để kiểm soát triệu chứng sớm, tránh cảm giác 'từ bỏ hy vọng' khi chuyển tiếp sang chăm sóc cuối đời/hospice muộn màng",
+    "Để tăng tỷ lệ nhập ICU trong 30 ngày cuối đời"
+   ],
+   "a": 2,
+   "e": "Tích hợp chăm sóc giảm nhẹ sớm giúp giảm triệu chứng, tránh thông điệp tiêu cực 'hết cách/từ bỏ hy vọng', và giúp gia đình thích ứng nhẹ nhàng khi chuyển sang hospice.",
+   "ev": "Một giải pháp thực tế ... là tích hợp các can thiệp chăm sóc giảm nhẹ ... từ nhiều tháng trước 6 tháng cuối đời ước tính. Theo phương pháp tiếp cận này, chăm sóc giảm nhẹ không còn mang thông điệp về sự thất bại, sự hết cách điều trị hay \"từ bỏ hy vọng\"."
+  },
+  {
+   "q": "Theo thống kê chi tiêu y tế tại Hoa Kỳ được nêu trong Chương 13, khoảng 10% tổng chi tiêu y tế cá nhân (gần 450 tỷ USD năm 2022) được chi cho đối tượng nào?",
+   "o": [
+    "Các chương trình tiêm chủng vắc-xin",
+    "Trẻ em dưới 5 tuổi",
+    "0,98% dân số đang trong năm cuối đời của họ",
+    "Khám sức khỏe định kỳ hàng năm"
+   ],
+   "a": 2,
+   "e": "Khoảng 90% chi tiêu y tế dành cho bệnh mạn tính và ~10% tổng chi tiêu y tế cá nhân dành cho 0,98% dân số trong năm cuối đời.",
+   "ev": "khoảng 10% tổng chi tiêu y tế cá nhân—thấp hơn một chút so với <$450 tỷ vào năm 2022—dành cho 0,98% dân số trong năm cuối đời của họ."
+  },
+  {
+   "q": "Trong bước 'S' (Setting) của quy trình P-SPIKES khi chuẩn bị thông báo tin xấu cho gia đình bệnh nhân nặng tại ICU, yếu tố nào thường bị bỏ sót nhưng có tới 27% gia đình bày tỏ mong muốn được cải thiện?",
+   "o": [
+    "Phát trực tiếp cuộc trao đổi qua điện thoại",
+    "Có một không gian vật lý riêng tư, yên tĩnh và không bị gián đoạn",
+    "Đọc thật nhanh bảng kết quả xét nghiệm ở hành lang",
+    "Không cho phép người thân tham dự"
+   ],
+   "a": 1,
+   "e": "Nghiên cứu cho thấy 27% gia đình đang ra quyết định quan trọng tại ICU mong muốn có không gian vật lý riêng tư và tốt hơn để trao đổi với bác sĩ.",
+   "ev": "một nghiên cứu phát hiện ra rằng 27% các gia đình đang đưa ra các quyết định quan trọng cho bệnh nhân trong ICU mong muốn có một không gian vật lý riêng tư và tốt hơn để trao đổi với bác sĩ."
+  },
+  {
+   "q": "Đối với các xét nghiệm cận lâm sàng và thăm khám thực thể ở bệnh nhân chăm sóc cuối đời, nguyên tắc thực hành đúng là gì?",
+   "o": [
+    "Làm xét nghiệm máu hàng ngày để theo dõi sát mọi chỉ số",
+    "Không bao giờ hỏi về nhu cầu tâm linh hay xã hội",
+    "Bắt buộc chụp CT toàn thân mỗi tuần",
+    "Tránh các xét nghiệm xâm lấn và lược bỏ phần khám gây khó chịu nếu ít khả năng làm thay đổi hướng xử trí"
+   ],
+   "a": 3,
+   "e": "Trong chăm sóc cuối đời, cần tránh xét nghiệm xâm lấn và lược bỏ các thăm khám gây khó chịu không giúp thay đổi xử trí, thay vào đó tập trung kiểm soát triệu chứng và 4 lĩnh vực toàn diện.",
+   "ev": "Tốt nhất nên tránh các xét nghiệm xâm lấn trong chăm sóc cuối đời... Các khía cạnh trong thăm khám thực thể gây khó chịu và ít có khả năng mang lại thông tin hữu ích làm thay đổi việc xử trí bệnh nhân nên được lược bỏ."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c013_01",
+   "img": "c013_01",
+   "kind": "sodo",
+   "q": "Quan sát biểu đồ xu hướng nơi tử vong của bệnh nhân ung thư giai đoạn 1999–2019: xu hướng dịch chuyển chính trong hai thập kỷ này là gì?",
+   "o": [
+    "Tỷ lệ tử vong tại bệnh viện nội trú giảm dần, trong khi tỷ lệ tử vong tại nhà riêng và tại cơ sở chăm sóc tế bần (hospice) tăng lên",
+    "Tỷ lệ tử vong tại bệnh viện nội trú tăng vọt lên 90%",
+    "Tỷ lệ tử vong tại nhà giảm về 0%",
+    "Không có sự thay đổi nào giữa các năm"
+   ],
+   "a": 0,
+   "e": "Từ 1999–2019, tỷ lệ tử vong do ung thư tại bệnh viện nội trú giảm đều đặn, nhường chỗ cho sự gia tăng tử vong tại nhà riêng và cơ sở chăm sóc tế bần (hospice).",
+   "cap": "Hình 13-1: Xu hướng nơi tử vong của các bệnh nhân ung thư giai đoạn 1999–2019."
+  }
+ ]
+}

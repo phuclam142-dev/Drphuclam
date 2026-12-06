@@ -1,0 +1,102 @@
+{
+ "ch": 427,
+ "section": 12,
+ "title_vi": "Bệnh Wilson",
+ "title_en": "Wilson’s Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Mô tả cơ chế di truyền, cơ quan đích chính và tần suất xuất hiện vòng Kayser-Fleischer ở bệnh nhân bệnh Wilson thể thần kinh so với thể gan.",
+  "Nắm vững ngưỡng đồng niệu 24 giờ chẩn đoán (>100 μg/24 h), các chẩn đoán phân biệt vận động và thuốc thải đồng thay thế được FDA phê duyệt."
+ ],
+ "read": [
+  {
+   "t": "Bệnh Wilson là rối loạn di truyền lặn trên nhiễm sắc thể thường về vận chuyển đồng, chủ yếu tác động lên gan và não bộ. Khoảng 95% bệnh nhân có dấu hiệu thần kinh biểu hiện vòng Kayser-Fleischer, so với hai phần ba số bệnh nhân có biểu hiện tại gan; trên lâm sàng bệnh có thể bị chẩn đoán nhầm với bệnh Parkinson hoặc các rối loạn vận động khác."
+  },
+  {
+   "t": "Chẩn đoán xác định dựa vào sự kết hợp các đặc điểm lâm sàng, hóa sinh và phân tử, trong đó tăng bài xuất đồng qua nước tiểu (>100 μg/24 h) là xét nghiệm quan trọng và dễ thực hiện. Về điều trị thải đồng, triethylene tetramine đã trở thành phương pháp điều trị thứ hai được FDA phê duyệt từ đầu những năm 1970."
+  }
+ ],
+ "points": [
+  {
+   "q": "Kiểu di truyền và hai cơ quan đích chịu tác động chủ yếu của bệnh Wilson là gì?",
+   "a": "Bệnh Wilson là rối loạn di truyền lặn trên nhiễm sắc thể thường về vận chuyển đồng, chủ yếu tác động lên gan và não bộ."
+  },
+  {
+   "q": "Tần suất xuất hiện vòng Kayser-Fleischer khác nhau thế nào giữa nhóm bệnh nhân có biểu hiện thần kinh và biểu hiện tại gan?",
+   "a": "Khoảng 95% bệnh nhân bệnh Wilson có các dấu hiệu thần kinh biểu hiện vòng Kayser-Fleischer, so với hai phần ba số bệnh nhân có các biểu hiện tại gan."
+  },
+  {
+   "q": "Ngưỡng bài xuất đồng qua nước tiểu 24 giờ nào có giá trị quan trọng trong chẩn đoán bệnh Wilson?",
+   "a": "Tăng bài xuất đồng qua nước tiểu (>100 μg/24 h) là xét nghiệm chẩn đoán quan trọng và dễ thực hiện; chẩn đoán xác định dựa vào kết hợp đặc điểm lâm sàng, hóa sinh và phân tử."
+  },
+  {
+   "q": "Chất thải đồng thay thế nào được FDA phê duyệt làm phương pháp điều trị thứ hai cho bệnh Wilson?",
+   "a": "Triethylene tetramine được FDA phê duyệt vào đầu những năm 1970 là phương pháp điều trị thứ hai cho bệnh Wilson."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh Wilson là một rối loạn vận chuyển đồng di truyền theo kiểu nào và tác động chủ yếu lên những cơ quan nào?",
+   "o": [
+    "Di truyền lặn trên nhiễm sắc thể thường; chủ yếu lên gan và não bộ",
+    "Di truyền trội trên nhiễm sắc thể thường; chủ yếu lên thận và tim",
+    "Di truyền liên kết X; chủ yếu lên tủy xương và phổi",
+    "Di truyền ty thể; chủ yếu lên cơ vân và tuyến tụy"
+   ],
+   "a": 0,
+   "e": "Bệnh Wilson là một rối loạn di truyền lặn trên nhiễm sắc thể thường về vận chuyển đồng, chủ yếu tác động lên gan và não bộ.",
+   "ev": "Bệnh Wilson là một rối loạn di truyền lặn trên nhiễm sắc thể thường về vận chuyển đồng, chủ yếu tác động lên gan và não bộ."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân bệnh Wilson có dấu hiệu thần kinh biểu hiện vòng Kayser-Fleischer là khoảng bao nhiêu?",
+   "o": [
+    "95%",
+    "50%",
+    "Hai phần ba (~67%)",
+    "25%"
+   ],
+   "a": 0,
+   "e": "Khoảng 95% bệnh nhân bệnh Wilson có dấu hiệu thần kinh biểu hiện vòng Kayser-Fleischer so với hai phần ba số bệnh nhân có biểu hiện tại gan.",
+   "ev": "Khoảng 95% bệnh nhân bệnh Wilson có các dấu hiệu thần kinh biểu hiện vòng Kayser- Fleischer so với hai phần ba số bệnh nhân có các biểu hiện tại gan."
+  },
+  {
+   "q": "Ngưỡng tăng bài xuất đồng qua nước tiểu nào là xét nghiệm chẩn đoán quan trọng và dễ thực hiện đối với bệnh Wilson?",
+   "o": [
+    ">20 μg/24 h",
+    ">100 μg/24 h",
+    ">50 μg/24 h",
+    ">500 μg/24 h"
+   ],
+   "a": 1,
+   "e": "Tăng bài xuất đồng qua nước tiểu (>100 μg/24 h) là một xét nghiệm chẩn đoán quan trọng và dễ thực hiện đối với bệnh Wilson.",
+   "ev": "Tăng bài xuất đồng qua nước tiểu (>100 μg/24 h) là một xét nghiệm chẩn đoán quan trọng và dễ thực hiện đối với bệnh Wilson."
+  },
+  {
+   "q": "Chất thải đồng thay thế nào trở thành phương pháp điều trị thứ hai được FDA phê duyệt cho bệnh Wilson vào đầu những năm 1970?",
+   "o": [
+    "Dimercaprol",
+    "Deferoxamine",
+    "Triethylene tetramine",
+    "Succimer"
+   ],
+   "a": 2,
+   "e": "Vào đầu những năm 1970, triethylene tetramine trở thành phương pháp điều trị thứ hai được FDA phê duyệt cho bệnh Wilson.",
+   "ev": "Vào đầu những năm 1970, một chất thải đồng thay thế, triethylene tetramine, đã trở thành phương pháp điều trị thứ hai được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) phê duyệt cho bệnh Wilson."
+  },
+  {
+   "q": "Về mặt lâm sàng thần kinh, bệnh Wilson có thể bị chẩn đoán nhầm với tình trạng nào sau đây?",
+   "o": [
+    "Hội chứng Guillain-Barré",
+    "Bệnh nhược cơ tự miễn",
+    "Đau dây thần kinh sinh ba",
+    "Bệnh Parkinson hoặc các rối loạn vận động khác"
+   ],
+   "a": 3,
+   "e": "Bệnh Wilson có thể bị chẩn đoán nhầm với bệnh Parkinson hoặc các rối loạn vận động khác.",
+   "ev": "Bệnh Wilson có thể bị chẩn đoán nhầm với bệnh Parkinson hoặc các rối loạn vận động khác."
+  }
+ ],
+ "imgq": []
+}

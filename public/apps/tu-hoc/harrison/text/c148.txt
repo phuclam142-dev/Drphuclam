@@ -1,0 +1,1091 @@
+# Chương 148: Nhiễm trùng ở người nhận ghép tạng (In
+Lyman M et al: Worsening spread of Candida auris in the United States, 2019 to 2021. Ann Intern Med 176:489, 2023. 4 Miles-Jay
+A et al: Longitudinal genomic surveillance of carriage and transmission of Clostridioides difficile in an intensive care unit. Nat Med
+29:2526, 2023. O’Grady NP: Prevention of central line-associated bloodstream infections. N Engl J Med 389:1121, 2023. Rankin DA et al: Concurrent transmission of multiple carbapenemases in a long-term acute-care hospital. Infect Control Hosp
+Epidemiol 45:292, 2024. Singh HK et al: Diagnostic stewardship to improve patient outcomes and healthcare-associated infection (HAI) metrics. Infect
+Control Hosp Epidemiol 45:405, 2024. Chương 148: Nhiễm trùng ở người nhận ghép tạng (Infections in
+Transplant Recipients)
+Jennifer M. Cuellar-Rodriguez, Juan C. Gea-Banacloche
+## KHÁI NIỆM CHUNG (GENERAL CONCEPTS)
+Chương này thảo luận về các nhiễm trùng ở người nhận ghép tạng đặc (solid organ transplant - SOT), ghép mô phức hợp có mạch máu (vascular composite allografts - VCAs) và ghép tế bào gốc
+tạo máu (hematopoietic stem cell transplantation - HCT). Mặc dù có những khác biệt đáng kể giữa
+các thủ thuật này, chúng có điểm chung là người nhận đều phải dùng thuốc ức chế miễn dịch (trong
+trường hợp SOT và VCAs là suốt đời). Họ trở nên suy giảm miễn dịch và do đó có nguy cơ nhiễm
+trùng tăng cao. Nhiễm trùng ở bệnh nhân suy giảm miễn dịch có thể do các tác nhân gây bệnh thông thường ảnh
+hưởng đến tất cả mọi người gây ra, nhưng cũng có thể do các vi sinh vật cơ hội thường không gây
+bệnh đáng kể ở người khỏe mạnh. Bác sĩ chăm sóc người nhận ghép tạng cần lưu ý nguy cơ mắc
+các tác nhân gây bệnh bất thường, biểu hiện nhiễm trùng không điển hình và nhiều nhiễm trùng
+đồng thời. Ngoài ra, đáp ứng với điều trị có thể không tối ưu do tác dụng của thuốc ức chế miễn
+dịch và corticosteroid cũng như các biến chứng nội khoa hoặc ngoại khoa đi kèm. Các hiệp hội
+chuyên ngành ban hành và thường xuyên cập nhật hướng dẫn chẩn đoán và xử trí nhiễm trùng ở
+những bệnh nhân này. Đối với SOT, độc giả có thể tham khảo hướng dẫn từ Cộng đồng Thực hành
+Bệnh Truyền nhiễm thuộc Hiệp hội Ghép tạng Hoa Kỳ (American Society of Transplantation
+Infectious Diseases Community of Practice) và đối với HCT, tham khảo hướng dẫn do Hiệp hội
+Ghép tạng và Liệu pháp Tế bào Hoa Kỳ (American Society for Transplantation and Cellular
+Therapy) cùng Hội nghị Châu Âu về Nhiễm trùng trong Bệnh bạch cầu (European Conference on
+Infections in Leukemia - ECIL) công bố. Trong sách giáo khoa này, có các chương dành riêng cho SOT (các Chương 271, 309, 325 và 356), HCT (Chương 119) và liệu pháp tế bào (Chương 483), cũng như các chương về từng tác nhân gây
+bệnh sẽ được đề cập ở đây. Mục tiêu của chúng tôi là tập trung vào các đặc điểm riêng của nhiễm
+trùng liên quan đến ghép tạng, đồng thời thảo luận một số chủ đề liên quan không có trong các phần
+khác. Các chủ đề này bao gồm đánh giá trước ghép đối với ứng viên ghép tạng, đánh giá người hiến
+tạng tiềm năng, nhiễm trùng mắc phải qua ghép tạng và dự phòng nhiễm trùng. Việc hiểu những điểm tương đồng giữa các loại ghép liên quan đến nguy cơ nhiễm trùng tăng cao
+(ví dụ: các thuốc ức chế miễn dịch) là rất quan trọng, cũng như việc hiểu một số khác biệt cơ bản. Một khác biệt rõ ràng và có liên quan là ghép SOT và VCA bao gồm các thủ thuật phẫu thuật, và
+các ca phẫu thuật này cực kỳ thách thức. Hầu hết các nhiễm trùng sớm đều liên quan đến các biến
+chứng của phẫu thuật, và đôi khi ngay cả các nhiễm trùng muộn cũng có thể có nguồn gốc từ phòng
+mổ. Ngược lại, các nhiễm trùng sớm sau HCT liên quan đến tình trạng giảm bạch cầu trung tính
+(neutropenia) do phác đồ điều kiện hóa (conditioning regimen) gây ra. Một khác biệt khác là cả
+ghép SOT và VCA đều đòi hỏi ức chế miễn dịch suốt đời để ngăn ngừa thải ghép. Điều này có
+nghĩa là nguy cơ nhiễm trùng cơ hội không bao giờ biến mất. Ngược lại, ức chế miễn dịch thường
+không được sử dụng sau HCT tự thân (autologous HCT - auto-HCT), và chỉ được dùng trong vài
+tháng sau HCT đồng loại (allogeneic HCT - allo-HCT). Cuối cùng, cả SOT và allo-HCT đều mang
+nguy cơ xảy ra các phản ứng miễn dịch bất lợi: tương ứng là thải ghép tạng và bệnh ghép chống chủ
+(graft-versus-host disease - GHVD [?]). Cả thải ghép và GVHD đều được điều trị bằng cách tăng
+cường ức chế miễn dịch, kéo theo nguy cơ nhiễm trùng tăng lên. NHIỄM TRÙNG SAU GHÉP TẾ BÀO GỐC TẠO MÁU (INFECTIONS
+## AFTER HEMATOPOIETIC STEM CELL TRANSPLANTATION)
+HCT là một thủ thuật trong đó phác đồ điều kiện hóa nhằm loại bỏ (một phần hoặc toàn bộ) hệ miễn
+dịch dòng tủy và dòng lympho của người nhận được tiếp nối bằng việc truyền tế bào gốc tạo máu, sau đó là sự phục hồi của tủy xương và chức năng miễn dịch. Thủ thuật này bao gồm hai loại riêng
+biệt: auto-HCT và allo-HCT. Trong số khoảng 20.000 ca HCT được thực hiện tại Hoa Kỳ mỗi năm, có 12.000 ca là tự thân và 8.000 ca là đồng loại. Ở cả hai loại, một phác đồ điều kiện hóa (sự kết
+hợp thay đổi giữa hóa trị, xạ trị và liệu pháp huyết thanh [serotherapy]) được sử dụng. Phác đồ điều
+kiện hóa này loại bỏ các tế bào tiền thân dòng tủy và hệ miễn dịch dòng lympho của bệnh nhân. Sau
+đó, tế bào gốc tạo máu được truyền vào để bổ sung lại cả hệ miễn dịch dòng tủy và dòng lympho. Trong trường hợp ghép tự thân, tế bào gốc được lấy từ chính người nhận, thu hoạch trước và bảo
+quản lạnh cho đến ngày ghép. Thủ thuật này không sửa chữa được các khiếm khuyết hiện có trong
+tế bào gốc (ví dụ: bệnh huyết sắc tố, suy giảm miễn dịch nguyên phát) và, trong điều trị ung thư, không được kỳ vọng sẽ chữa khỏi một bệnh ác tính đã kháng với hóa trị vì tế bào gốc tự thân không
+có tiềm năng chống ung thư. Tuy nhiên, đối với các bệnh ác tính vẫn còn nhạy cảm với hóa trị, phác
+đồ điều kiện hóa diệt tủy (myeloablative) cường độ cao có thể chữa khỏi bệnh, trong khi việc truyền
+tế bào tự thân sẽ giúp "giải cứu" tủy xương một cách hiệu quả. Ngược lại, trong allo-HCT, người hiến là một người khác, và tế bào gốc của họ không mang bất kỳ
+khiếm khuyết di truyền nào mà tế bào gốc của người nhận mắc phải. Điều này có nghĩa là về
+nguyên tắc, allo-HCT có thể chữa khỏi các rối loạn tế bào gốc. Ví dụ, hệ dòng tủy được tái tạo sẽ
+không mắc bệnh huyết sắc tố. Hệ miễn dịch được tái tạo cuối cùng sẽ trở nên có năng lực miễn dịch. Nếu đang điều trị một bệnh ác tính, hệ miễn dịch mới có tiềm năng chống lại và thậm chí tiêu diệt
+bệnh đó, thông qua một hiện tượng hiện đã được xác định rõ gọi là hiệu ứng ghép chống bệnh bạch
+cầu (graft-versus-leukemia - GVL) hoặc ghép chống khối u (graft-versus-tumor - GVT). Theo quan
+điểm này, allo-HCT có thể được coi là một dạng liệu pháp miễn dịch, và nó đã được sử dụng để
+chữa khỏi các bệnh ác tính kháng hóa trị. Tuy nhiên, thật không may, cũng có khả năng hệ miễn
+dịch tái tạo sẽ nhận diện người nhận là "ngoại lai" và phát động phản ứng miễn dịch chống lại các
+cơ quan của họ, được gọi là bệnh ghép chống chủ (GVHD) và có thể nặng nề thậm chí gây tử vong. GVHD rất phổ biến, ảnh hưởng đến từ 35 đến 50% người nhận allo-HCT với mức độ nặng khác
+nhau (từ nhẹ đến đe dọa tính mạng). Để ngăn ngừa GVHD, người nhận allo-HCT được dùng thuốc
+ức chế miễn dịch trong vài tháng, sau đó giảm liều từ từ. GVHD không được dự kiến xảy ra sau
+auto-HCT, vì vậy không có thuốc ức chế miễn dịch nào được dùng sau khi truyền tế bào gốc. Sự khác biệt về mặt sinh học giữa auto-HCT và allo-HCT quyết định các chỉ định khác nhau của
+từng loại. Phần lớn các ca auto-HCT được thực hiện cho bệnh đa u tủy xương (multiple myeloma)
+và u lympho (lymphoma), những bệnh ác tính không liên quan đến tế bào gốc. Trong tình huống
+này, can thiệp điều trị chính là phác đồ điều kiện hóa, và chức năng của việc truyền tế bào gốc (ca
+ghép) là để bổ sung lại các tế bào tiền thân dòng tủy đã bị loại bỏ bởi quá trình điều kiện hóa. Một
+tỷ lệ rất nhỏ auto-HCT được sử dụng hoặc đang được nghiên cứu trong các tình trạng không ác tính
+chọn lọc có thể hưởng lợi từ việc tiêu diệt miễn dịch cường độ cao. Auto-HCT đã chứng minh hiệu
+quả vượt trội so với ức chế miễn dịch tiêu chuẩn trong điều trị xơ cứng bì hệ thống (systemic
+sclerosis) nặng trong một thử nghiệm đối chứng ngẫu nhiên và cũng đang được sử dụng ở những
+bệnh nhân chọn lọc mắc bệnh đa xơ cứng (multiple sclerosis). Phương pháp này cũng đang được
+nghiên cứu trong bệnh lupus ban đỏ hệ thống, viêm khớp dạng thấp, viêm đa cơ/viêm da cơ và bệnh
+Crohn. Chỉ định phổ biến nhất cho allo-HCT là bệnh bạch cầu cấp, tiếp theo là các rối loạn sinh tủy và tăng
+sinh tủy. Phương pháp này cũng ngày càng được sử dụng nhiều hơn cho các tình trạng không ác
+tính bao gồm thiếu máu bất sản, bệnh huyết sắc tố (ví dụ: bệnh hồng cầu hình liềm, thalassemia) và
+các rối loạn suy giảm miễn dịch nguyên phát (primary immunodeficiency disorders - PIDs; còn gọi
+là lỗi bẩm sinh
+của miễn dịch [inborn errors of immunity - IEI]) bao gồm suy giảm miễn dịch kết hợp nặng (severe
+combined immunodeficiencies - SCID), các rối loạn thực bào như bệnh u hạt mạn tính (chronic
+granulomatous disease), các bệnh rối loạn điều hòa miễn dịch như hội chứng thực bào máu có tính
+gia đình (familial hemophagocytic lymphohistiocytosis) và các bệnh khác. Các phác đồ điều kiện hóa khác nhau dẫn đến các mức độ độc tính cơ quan khác nhau, bao gồm
+viêm niêm mạc (mucositis), và thời gian giảm bạch cầu trung tính thay đổi. Trong trường hợp allo- HCT, các yếu tố bổ sung tác động đến nguy cơ nhiễm trùng bao gồm nguồn tế bào gốc (tủy xương, tế bào gốc thu thập từ máu ngoại vi, hoặc máu cuống rốn [umbilical cord blood - UCB]) và mức độ
+phù hợp kháng nguyên bạch cầu người (human leukocyte antigen - HLA) cũng như mối quan hệ
+huyết thống giữa người hiến và người nhận (theo thứ tự nguy cơ nhiễm trùng tăng dần: người hiến
+là anh chị em ruột phù hợp, người hiến không cùng huyết thống phù hợp, người hiến bán phù hợp
+[haploidentical donor], người hiến không phù hợp). Nhiễm trùng rất phổ biến sau ghép và chiếm từ 15 đến 25% số ca tử vong trong 100 ngày đầu sau
+auto-HCT và từ 20 đến 40% sau allo-HCT, tùy thuộc vào loại ghép. Các yếu tố nguy cơ nhiễm
+trùng bao gồm các bệnh lý nền có từ trước (liên quan mật thiết đến chỉ định ghép), phác đồ điều
+kiện hóa kèm theo tình trạng giảm bạch cầu trung tính, viêm niêm mạc và ức chế miễn dịch, và
+(trong trường hợp allo-HCT) việc ức chế miễn dịch để ngăn ngừa GVHD và, nếu tình trạng này xảy
+ra, bản thân GVHD cùng với việc điều trị nó. Tuy nhiên, như đã đề cập trước đó và khác biệt với
+SOT, hầu hết người nhận allo-HCT không phải dùng thuốc ức chế miễn dịch suốt đời. Vài năm sau
+allo-HCT, một bệnh nhân không mắc GVHD mạn tính về cơ bản có một hệ miễn dịch bình thường. DÒNG THỜI GIAN NHIỄM TRÙNG SAU HCT (TIMELINE OF INFECTIONS AFTER HCT)
+Kinh nghiệm phong phú qua nhiều thập kỷ ghép tạng đã giúp nắm rõ những nhiễm trùng nào được
+dự kiến xảy ra và thời điểm chúng có khả năng xuất hiện. Dự phòng chống nhiễm trùng bắt nguồn
+từ kiến thức này. Danh pháp có thể khác nhau, nhưng chúng tôi sẽ xem xét các nhiễm trùng rất sớm
+(từ khi bắt đầu phác đồ điều kiện hóa cho đến khi hết giảm bạch cầu trung tính), nhiễm trùng sớm
+(từ khi mọc mảnh ghép bạch cầu trung tính đến ngày +100) và nhiễm trùng muộn (sau ngày +100)
+(Bảng 148-1). Nhiễm trùng rất sớm: Nhiễm trùng có từ trước, tình trạng nền và giảm bạch cầu trung tính
+(Very Early Infections: Preexisting Infections, Baseline Condition, and Neutropenia) Chúng
+tôi coi giai đoạn "rất sớm" của HCT là khoảng thời gian giữa việc bắt đầu phác đồ điều kiện hóa và
+sự phục hồi sau giảm bạch cầu trung tính (mọc mảnh ghép bạch cầu trung tính). Cường độ của phác
+đồ điều kiện hóa (được phân loại là diệt tủy [myeloablative], giảm cường độ [reduced intensity] và
+không diệt tủy [nonmyeloablative]) dẫn đến các mức độ và thời gian giảm bạch cầu trung tính, viêm
+niêm mạc và ức chế miễn dịch khác nhau. Trong thời gian này, các nhiễm trùng do vi khuẩn liên
+quan đến giảm bạch cầu trung tính và tổn thương hàng rào niêm mạc chiếm ưu thế, nhưng cũng
+phải xem xét các nhiễm trùng có từ trước, cả những nhiễm trùng phổ biến và thường đã biết ở bệnh
+nhân được ghép do PID (ví dụ: tiêu chảy và bệnh đường mật đã biết do nhiễm Cryptosporidium ở
+bệnh nhân SCID) lẫn những nhiễm trùng có thể chưa được biết và mắc phải trong quá trình điều trị
+trước khi ghép (ví dụ: nhiễm nấm Aspergillus phổi phát triển trong quá trình điều trị tấn công bệnh
+bạch cầu cấp dòng tủy nhưng biểu hiện dưới dạng các nốt phổi không triệu chứng tại thời điểm
+ghép). Hội chẩn chuyên khoa bệnh truyền nhiễm trước ghép được khuyến cáo khi có thể, vì việc rà
+soát hồ sơ cũ và hình ảnh học có thể cực kỳ hữu ích cho việc phòng ngừa, chẩn đoán và xử trí
+nhiễm trùng. Cần theo đuổi chẩn đoán nguyên nhân đối với các phát hiện bất thường. Việc rà soát
+tiền sử nhiễm trùng hoặc tình trạng mang mầm bệnh kháng thuốc trước đây cũng có thể cung cấp
+thông tin hữu ích cho hành động, chẳng hạn như quyết định lựa chọn kháng sinh theo kinh nghiệm
+trong đợt sốt giảm bạch cầu trung tính. Sốt trong giai đoạn giảm bạch cầu trung tính (sốt giảm bạch cầu trung tính - neutropenic fever) xảy
+ra ở một tỷ lệ lớn người nhận HCT, tùy thuộc vào phác đồ điều kiện hóa. Sốt giảm bạch cầu trung
+tính được thảo luận chuyên sâu trong Chương 79, nhưng sau đây là phần tóm tắt. Sốt trong giai
+đoạn giảm bạch cầu trung tính được coi là có nguyên nhân nhiễm trùng ngay cả khi không xác định
+được ổ nhiễm trùng trong hầu hết các trường hợp. Việc xử trí tập trung vào thực tế là nhiễm trùng
+do vi khuẩn có thể tiến triển rất nhanh chóng ở
+tình trạng không có bạch cầu trung tính, do đó sự khẩn trương là tối quan trọng. Cần thực hiện thăm
+khám thực thể kỹ lưỡng, chú trọng đến các ngõ vào có thể của vi khuẩn (ví dụ: miệng, vùng quanh
+hậu môn, vị trí thoát của ống thông tĩnh mạch); lấy mẫu cấy máu; và khởi trị kháng sinh phổ rộng
+có hoạt tính chống lại Pseudomonas aeruginosa. Việc lựa chọn kháng sinh thay đổi tùy theo tiền sử
+trước đó (ví dụ: nhiễm vi khuẩn gram âm đa kháng [MDR] hoặc Staphylococcus aureus kháng
+methicillin trước đây), biểu hiện lâm sàng (ví dụ: triệu chứng hoặc dấu hiệu khu trú, huyết động
+không ổn định) và mô hình kháng thuốc tại địa phương. Một khi đã bắt đầu dùng kháng sinh, phác
+đồ sẽ được điều chỉnh tùy thuộc vào dữ liệu vi sinh mới hoặc những thay đổi về tình trạng lâm sàng. Nói chung, sốt dai dẳng đơn thuần không phải là chỉ định để thay đổi phác đồ kháng khuẩn. Tuy
+nhiên, sốt dai dẳng trong khi đang dùng kháng sinh phổ rộng giúp nhận diện một phân nhóm bệnh
+nhân có khả năng mắc bệnh nấm xâm lấn (invasive fungal disease - IFD) cao hơn, và cần tiến hành
+tìm kiếm kỹ lưỡng IFD hoặc điều chỉnh phác đồ kháng nấm khi sốt giảm bạch cầu trung tính kéo
+dài >4 ngày. Nhiễm trùng do vi khuẩn trong giai đoạn này liên quan đến mức độ và thời gian giảm bạch cầu
+trung tính cũng như mức độ viêm niêm mạc. Do đó, các phác đồ điều kiện hóa nhẹ hơn, không diệt
+tủy có thể dẫn đến ít nhiễm trùng rất sớm hơn. Dự phòng kháng khuẩn (thường bằng một
+fluoroquinolone như levofloxacin) làm giảm tần suất sốt giảm bạch cầu trung tính và được một số
+nhóm sử dụng, nhưng ngày càng có nhiều lo ngại về hậu quả lâu dài của thực hành này (nguy cơ
+làm xấu đi kết cục ghép tạng do rối loạn hệ vi sinh vật), cũng như tình trạng định cư của vi khuẩn
+kháng thuốc và viêm đại tràng do Clostridioides dif icile. Hiện nay, dự phòng kháng khuẩn trong
+quá trình HCT không được áp dụng phổ biến. Tình trạng giảm bạch cầu trung tính trong HCT thường ngắn hơn so với sau điều trị tấn công lui
+bệnh bệnh bạch cầu cấp. Nhiễm nấm sớm phổ biến nhất sau HCT trước đây là nhiễm nấm Candida, nhưng hiện nay dự phòng kháng nấm gần như được áp dụng phổ biến. Dự phòng bằng fluconazole
+làm giảm khả năng nhiễm nấm Candida xâm lấn và cải thiện tỷ lệ sống còn trong bối cảnh allo-
+HCT. Dự phòng bằng fluconazole được sử dụng thường xuyên nhất, nhưng nếu khả năng nhiễm
+Aspergillus được coi là cao, một tác nhân có hoạt tính chống nấm mốc, thường là posaconazole, sẽ
+được sử dụng thay thế. Aspergillus và các nấm mốc khác ít gặp trong giai đoạn giảm bạch cầu trung
+tính ngắn, nhưng có thể có những yếu tố khác khiến bệnh nhân gặp nguy cơ. Cần lưu ý rằng dự
+phòng kháng sinh không bao giờ
+Bảng 148-1: Các nguồn nhiễm trùng phổ biến sau ghép tế bào gốc tạo máu (Common Sources of
+Infection After Hematopoietic Stem Cell Transplantation)
+## VỊ TRÍ NHIỄM TRÙNG GIAI ĐOẠN SAU GHÉP
+## RẤT SỚM (<1 THÁNG) SỚM (TRƯỚC 100 NGÀY) MUỘN (>100 NGÀY)
+Lan tỏa Vi khuẩn hiếu khí (gram
+âm, gram dương)
+Candida, Aspergillus, CMV, EBV, Toxoplasma Vi khuẩn có vỏ
+(Streptococcus pneumoniae, Haemophilus influenzae, Neisseria meningitidis)
+Da và niêm mạc HSV, Candida HSV, VZV VZV, HPV (mụn cóc)
+Phổi Vi khuẩn hiếu khí (gram
+âm, gram dương), Aspergillus, các nấm mốc
+khác
+CMV, virus hô hấp mắc
+phải tại cộng đồng, Pneumocystis, Toxoplasma, nấm mốc, adenovirus
+Virus hô hấp mắc phải tại
+cộng đồng, Pneumocystis, Nocardia, S. pneumoniae, H. influenzae, NTM
+(cGVHD)
+Đường tiêu hóa Clostridioides dif icile CMV, adenovirus, norovirus EBV, CMV, norovirus
+Đường tiết niệu-sinh dục Virus BK Virus BK, adenovirus
+Não HHV-6, Toxoplasma Toxoplasma, virus JC (hiếm
+gặp)
+Tủy xương CMV, Toxoplasma CMV
+Chữ viết tắt: cGVHD, bệnh ghép chống chủ mạn tính (chronic graft-versus-host disease); CMV, cytomegalovirus; EBV, virus Epstein-Barr; HHV-6, herpesvirus ở người type 6 (human herpesvirus
+type 6); HPV, virus gây u nhú ở người (human papillomavirus); HSV, virus herpes simplex; NTM, vi khuẩn lao không điển hình (nontuberculous mycobacteria); VZV, virus varicella-zoster. có hiệu quả hoàn toàn. Các nhiễm trùng đột phá (breakthrough infections) có thể xảy ra, chẳng hạn
+như Candida không phải albicans khi sử dụng fluconazole hoặc Fusarium, Mucorales, hoặc các
+nấm mốc kháng azole khác khi sử dụng posaconazole. Nguy cơ viêm phổi do Pneumocystis jirovecii (PJP) sớm thay đổi tùy theo chỉ định ghép và các
+phương pháp điều trị trước đó, cũng như phác đồ điều kiện hóa. Ví dụ, một bệnh nhân được ghép
+allo-HCT vì bệnh hồng cầu hình liềm không có nguy cơ mắc PJP trước khi nhận phác đồ điều kiện
+hóa, trong khi những bệnh nhân suy giảm miễn dịch hoặc đã điều trị tích cực bệnh bạch cầu cấp
+dòng lympho mang nguy cơ đáng kể. Trong hầu hết các trường hợp, dự phòng chống PJP được sử
+dụng. Mọi người đều nhất trí rằng trimethoprim-sulfamethoxazole (TMP-SMX) là hiệu quả nhất và
+có thể được sử dụng cho đến khi truyền tế bào gốc. Sau khi đã truyền tế bào gốc, nguy cơ độc tủy
+và chậm mọc mảnh ghép khiến các lựa chọn khác (ví dụ: pentamidine khí dung hoặc tiêm tĩnh mạch)
+được ưu tiên hơn. Atovaquone có thể được sử dụng, nhưng đắt tiền, khó uống và đòi hỏi bữa ăn
+nhiều chất béo để hấp thu tối ưu, điều này có thể khó khăn trong giai đoạn viêm niêm mạc đáng kể
+này. Sự tái hoạt của virus herpes simplex (HSV) xảy ra sớm, liên quan đến tình trạng viêm niêm mạc do
+phác đồ điều kiện hóa gây ra. Dự phòng bằng acyclovir là tiêu chuẩn chăm sóc và nó ngăn ngừa
+hiệu quả HSV và virus varicella-zoster (VZV). HSV đột phá phải được phân biệt với viêm niêm
+mạc do hóa trị gây ra, và nên sử dụng xét nghiệm phản ứng chuỗi polymerase (PCR) virus. Nếu
+HSV xảy ra đột phá qua dự phòng acyclovir và vấn đề không nằm ở sự hấp thu, cần nghĩ đến HSV
+kháng acyclovir. Các quyết định phải được đưa ra trên lâm sàng, vì tình trạng kháng thuốc chỉ có
+thể được xác định chắc chắn bằng xét nghiệm kiểu hình, vốn mất nhiều tuần. Một số trường hợp
+kháng thuốc mức độ thấp có thể được khắc phục bằng cách chuyển sang acyclovir tiêm tĩnh mạch
+liều cao (10 mg/kg mỗi 8 giờ), nhưng nếu điều này không mang lại cải thiện lâm sàng, nên sử dụng
+foscarnet 60 mg/kg mỗi 12 giờ hoặc cidofovir 5 mg/kg mỗi tuần. Nhiễm cytomegalovirus (CMV) ít gặp trước khi mọc mảnh ghép và sẽ được thảo luận chi tiết sau, nhưng tại nhiều trung tâm, người nhận HCT có huyết thanh dương tính với CMV bắt đầu dự phòng
+bằng thuốc kháng virus letermovir tại thời điểm ghép. Đáng chú ý, letermovir không có hoạt tính
+chống lại HSV hoặc VZV, vì vậy nên dùng đồng thời acyclovir. Nhiễm trùng sớm: Giữa thời điểm mọc mảnh ghép bạch cầu trung tính và ngày 100—Tái hoạt
+các nhiễm trùng tiềm ẩn và biến chứng của GVHD cùng việc điều trị (Early Infections:
+Between Neutrophil Engraftment and Day 100—Reactivation of Latent Infections and
+Complications of GVHD and Its Treatment) Trong giai đoạn này, bệnh nhân đã có bạch cầu
+trung tính nhưng chưa có hệ miễn dịch dòng lympho hoạt động. Các nhiễm trùng tiềm ẩn bao gồm
+các tác nhân ngoại sinh (ví dụ: virus hô hấp mắc phải tại cộng đồng), mắc phải khi bệnh nhân xuất
+viện và tái hòa nhập cộng đồng, cũng như sự tái hoạt của các tác nhân tiềm ẩn (ví dụ: herpesvirus, adenovirus, virus JC và ký sinh trùng như Toxoplasma gondii). Mặc dù đã mọc mảnh ghép bạch cầu
+trung tính, hệ miễn dịch dòng lympho của bệnh nhân đã bị loại bỏ bởi phác đồ điều kiện hóa, và các
+tế bào gốc được truyền vào chưa có đủ thời gian để tạo ra một hệ miễn dịch hoạt động. Các yếu tố
+khác có thể tác động đến nguy cơ nhiễm trùng. Trong trường hợp allo-HCT, thường đang có sự ức
+chế miễn dịch liên tục bằng thuốc ức chế calcineurin (cyclosporine A hoặc tacrolimus), sirolimus
+hoặc mycophenolate mofetil. Phác đồ điều kiện hóa có thể đã bao gồm các chiến lược ức chế miễn
+dịch đặc biệt như liệu pháp huyết thanh với globulin kháng tế bào tuyến ức (antithymocyte globulin)
+hoặc alemtuzumab, những thuốc có thời gian bán hủy dài và có thể dẫn đến sự suy giảm tế bào T
+kéo dài tồn tại sau khi mọc mảnh ghép. Nguồn tế bào gốc được truyền vào cũng đóng một vai trò: tế
+bào gốc thu thập từ máu ngoại vi chứa nhiều tế bào T trưởng thành hơn so với tủy xương, và chúng
+có thể mang lại một số sự bảo vệ chống lại các tác nhân tiềm ẩn. Việc loại bỏ tế bào T ex vivo (chọn
+lọc CD34) đôi khi được sử dụng và tạo ra một sản phẩm có ít tế bào T trưởng thành hơn cả tủy
+xương. UCB cũng thiếu miễn dịch tế bào hiệu quả chống lại các nhiễm trùng tiềm ẩn ở người nhận. Cuối cùng, nếu bệnh nhân phát triển GVHD cấp, corticosteroid liều cao có thể được thêm vào phác
+đồ ức chế miễn dịch, làm tăng nguy cơ không chỉ tái hoạt nhiễm trùng tiềm ẩn mà còn cả nhiễm
+trùng do vi khuẩn và nấm mới mắc phải. Nếu GVHD không đáp ứng với steroid, các thuốc hàng hai
+có thể được thêm vào, làm trầm trọng thêm tình trạng suy giảm miễn dịch của bệnh nhân. NHIỄM KHUẨN (BACTERIAL INFECTIONS) Viêm niêm mạc và giảm bạch cầu trung tính đã
+hồi phục trong giai đoạn này. Một số bệnh nhân vẫn còn ống thông tĩnh mạch trung tâm, kèm theo
+nguy cơ nhiễm trùng huyết liên quan đến ống thông. Tuy nhiên, khi không có GVHD, nhiễm khuẩn
+tương đối ít gặp. Ngược lại, nếu xảy ra GVHD cấp ở ruột, bệnh nhân có nguy cơ nhiễm trùng huyết
+liên quan đến tổn thương hàng rào niêm mạc do hệ vi khuẩn đường ruột gây ra, đặc biệt khi bắt đầu
+dùng corticosteroid liều cao. Nhiễm C. dif icile cũng phổ biến trong giai đoạn này và cần được điều
+trị tích cực. NHIỄM NẤM (FUNGAL INFECTIONS) Vì giảm bạch cầu trung tính không còn là một yếu tố, nhiễm nấm trong thời gian này thường liên quan đến việc sử dụng corticosteroid, mặc dù các thuốc
+ức chế miễn dịch khác dùng để điều trị GVHD cấp cũng có thể làm tăng nguy cơ. Nhiễm nấm
+Aspergillus là nhiễm nấm mốc phổ biến nhất, và bệnh nhân mắc GVHD đang dùng corticosteroid
+liều cao (tức là >0,5 mg/kg prednisone cách ngày) hoặc đang dùng phối hợp các thuốc ức chế miễn
+dịch thường được dự phòng bằng posaconazole, dựa trên kết quả của một thử nghiệm đối chứng
+ngẫu nhiên. Nhiều chuyên gia khuyến cáo theo dõi nồng độ posaconazole huyết thanh, đặc biệt khi
+sự hấp thu có thể bị ảnh hưởng bởi GVHD cấp nặng ở ruột. Nồng độ <700 ng/µL [?] được coi là
+dưới ngưỡng điều trị, nhưng các chuyên gia chưa thống nhất về mức nồng độ mong muốn để dự
+phòng và/hoặc điều trị hiệu quả. Việc sử dụng các dấu ấn huyết thanh học của nhiễm nấm
+(galactomannan và/hoặc beta-d-glucan) không được khuyến cáo trong bối cảnh này, vì độ nhạy của
+các xét nghiệm giảm rõ rệt khi đang dùng thuốc nhóm azole có hoạt tính chống nấm mốc. HERPESVIRUS Các herpesvirus có thể tái hoạt trong giai đoạn này, đặc biệt trong bối cảnh suy
+giảm tế bào T, ghép UCB, hoặc GVHD và việc điều trị nó. HSV và VZV thường được ngăn ngừa hiệu quả bằng dự phòng acyclovir, nhưng HSV kháng
+acyclovir có thể xảy ra (xem phần trước). Bệnh do CMV có thể được ngăn ngừa bằng dự phòng hoặc xử trí đón đầu (preemptive management)
+và được thảo luận riêng. Herpesvirus ở người type 6 (HHV-6), nguyên nhân gây ban đào trẻ em (exanthem subitum - bệnh
+thứ sáu), tồn tại tiềm ẩn ở hầu hết người lớn và thường xuyên tái hoạt sau HCT. Hầu hết thời gian, sự tái hoạt không có triệu chứng và không được phát hiện, vì việc theo dõi HHV-6 thường quy
+không được khuyến cáo. Tuy nhiên, đôi khi nó có thể gây viêm não, có thể nặng và dẫn đến bệnh
+tật đáng kể và thậm chí tử vong. Bệnh biểu hiện dưới dạng viêm não hệ viền (limbic encephalitis), thường không sốt và ban đầu tri giác còn tỉnh táo nhưng mất trí nhớ ngắn hạn kèm theo run hoặc
+các cử động không tự chủ khác. Bệnh có thể tiến triển thành rối loạn ý thức, co giật và hôn mê. Chẩn đoán được xác lập khi có các dấu hiệu và triệu chứng của viêm não kèm theo phát hiện được
+HHV-6 trong dịch não tủy (CSF) và không có lời giải thích nào khác cho bệnh. Chụp cộng hưởng
+từ (MRI) não ban đầu có thể bình thường nhưng sau đó cho thấy tổn thương hai bên của hạch hạnh
+nhân (amygdala) ở thùy thái dương. Hiện chưa rõ liệu điều trị có làm thay đổi kết cục hay không, vì
+HHV-6 có xu hướng tự kiểm soát ở hầu hết bệnh nhân mà không cần bất kỳ can thiệp nào và những
+bệnh nhân bị ảnh hưởng thường chịu di chứng lâu dài đáng kể mặc dù đã được điều trị kháng virus. Các hướng dẫn khuyến cáo điều trị bằng ganciclovir hoặc foscarnet, mặc dù một số chuyên gia
+khuyến cáo phối hợp cả hai thuốc kháng virus. Các mối liên quan bệnh lý khác ít được xác lập rõ
+ràng hơn với HHV-6 bao gồm sốt, GVHD, viêm phổi, chức năng mảnh ghép kém, bất thường men
+gan và giảm tiểu cầu. Herpesvirus ở người type 7 (HHV-7), giống như CMV và HHV-6, là một betaherpesvirus. Nó có
+thể được phát hiện bằng PCR trong máu của người nhận HCT, nhưng chưa rõ liệu nó có gây ra bất
+kỳ bệnh nào hay là một đồng yếu tố trong các nhiễm trùng khác như CMV và HHV-6 hay không. VIRUS BK (BK VIRUS) Virus BK, một polyomavirus gây nhiễm cho 80–90% dân số, có liên
+quan đến viêm bàng quang xuất huyết sau allo-HCT và rất hiếm khi gây bệnh thận. Biểu hiện lâm
+sàng bao gồm tiểu buốt, co thắt bàng quang và tiểu máu, thường là đại thể. Tình trạng bài xuất virus
+BK nồng độ cao qua nước tiểu thường hiện diện, nhưng điều này cũng có thể xảy ra mà không có
+triệu chứng. Việc sử dụng ngày càng nhiều cyclophosphamide sau ghép để dự phòng GVHD có thể
+khiến việc chẩn đoán trở nên khó khăn, vì cyclophosphamide có thể gây viêm bàng quang xuất
+huyết. Hiện chưa có phương pháp điều trị hiệu quả nào được biết đối với virus BK sau HCT, nhưng
+viêm bàng quang xuất huyết, mặc dù gây suy nhược, hầu như luôn tự giới hạn. Trong các trường
+hợp nặng, cục máu đông trong bàng quang có thể gây bệnh lý tiết niệu tắc nghẽn và đòi hỏi rửa
+bàng quang liên tục.
+Hiếm khi, virus BK có thể gây bệnh thận sau ghép tế bào gốc tạo máu dị sinh (allogeneic
+hematopoietic cell transplantation, allo-HCT). Thực thể này được thảo luận chi tiết trong phần về
+nhiễm trùng sau ghép tạng đặc (solid organ transplant, SOT). VIRUS ĐƯỜNG HÔ HẤP (RESPIRATORY VIRUSES)
+Bên cạnh sự tái hoạt của các nhiễm virus tiềm ẩn dự kiến xảy ra trong giai đoạn này, một khi bệnh
+nhân xuất viện sau ghép, họ sẽ phơi nhiễm với các virus đường hô hấp mắc phải tại cộng đồng, vốn
+có tỷ lệ tử vong đáng kể khi tiến triển từ nhiễm trùng đường hô hấp trên thành viêm phổi. Nhiều virus đường hô hấp có thể gây bệnh suất đáng kể sau ghép tế bào gốc tạo máu (HCT). SARS- CoV-2, cúm, virus hợp bào hô hấp (respiratory syncytial virus, RSV), metapneumovirus và
+parainfluenza 3 có thể gây bệnh nặng thường xuyên hơn, nhưng nhiều loại enterovirus và các
+coronavirus không phải hội chứng hô hấp cấp tính nặng (non-SARS) đôi khi cũng có thể dẫn đến
+viêm phổi. Chỉ một số ít trong các nhiễm trùng này có thể điều trị bằng thuốc kháng virus. Chẩn
+đoán thường dựa vào các phương pháp phân tử (PCR dịch tỵ hầu hoặc dịch rửa mũi), nhưng nuôi
+cấy virus nhanh (shell vial) vẫn được sử dụng ở một số trung tâm. Một nguyên tắc chung của nhiễm virus là việc kiểm soát chúng (đặc biệt là về lâu dài) đòi hỏi miễn
+dịch đặc hiệu của vật chủ, ở mức độ mà nhiễm vi khuẩn không đòi hỏi. Về khía cạnh này, giảm ức
+chế miễn dịch, nếu có thể, là một phần tiêu chuẩn trong xử trí. Không may là điều này có thể không
+thực hiện được ở allo-HCT, đặc biệt nếu nhiễm virus xảy ra trong bối cảnh bệnh ghép chống chủ
+(graft-versus-host disease, GVHD). Nếu không có GVHD, nên cân nhắc giảm liều các thuốc ức chế
+miễn dịch như thuốc ức chế calcineurin hoặc sirolimus, vốn thường được theo dõi cẩn thận qua
+nồng độ trong máu. Các khuyến cáo điều trị kháng virus cụ thể được trình bày dưới đây. Bệnh Coronavirus 2019 (COVID-19) Các thuốc kháng virus được Cục Quản lý Thực phẩm và
+Dược phẩm Hoa Kỳ (FDA) phê duyệt cho SARS-CoV-2 bao gồm remdesivir và nirmatrelvir￾ritonavir (Paxlovid). Ở những bệnh nhân COVID-19 chưa tiêm vaccine, chưa từng nhiễm bệnh, không suy giảm miễn dịch có bệnh đồng mắc hoặc trên 60 tuổi, việc dùng nirmatrelvir-ritonavir
+trong vòng 3 ngày kể từ khi khởi phát triệu chứng đã làm giảm 90% nguy cơ nhập viện hoặc tử
+vong. Các nghiên cứu gần đây hơn bao gồm những người đã được tiêm vaccine và không có nguy
+cơ tiến triển cao đã không xác nhận kết quả này. Tuy nhiên, nhiều chuyên gia vẫn khuyến cáo
+nirmatrelvir-ritonavir cho bệnh nhân suy giảm miễn dịch. Không may là người nhận ghép thường
+xuyên đang dùng các thuốc như tacrolimus hoặc sirolimus, điều này có thể khiến việc sử dụng
+nirmatrelvir-ritonavir trở nên không khả thi trên thực tế do tương tác thuốc–thuốc. Thuốc kháng virus molnupiravir được FDA cấp phép sử dụng khẩn cấp để điều trị cho người lớn
+mắc COVID-19 mức độ nhẹ đến trung bình có nguy cơ cao tiến triển thành bệnh nặng và những
+người mà các lựa chọn điều trị COVID-19 khác không tiếp cận được hoặc không phù hợp về mặt
+lâm sàng. Hầu hết các chuyên gia ít nhất sẽ cân nhắc điều trị kháng virus cho COVID-19 ở người
+nhận HCT. Tùy thuộc vào bối cảnh lâm sàng, việc dùng remdesivir đường tĩnh mạch (IV) ngoại trú
+có thể là một lựa chọn khả thi hơn. Bội nhiễm vi khuẩn ít gặp sau COVID-19, nhưng bệnh do
+Aspergillus (aspergillosis) đã được mô tả. Các yếu tố nguy cơ của bệnh Aspergillus phổi liên quan
+đến COVID-19 bao gồm corticosteroid liều cao và bệnh lý ác tính huyết học nhưng không nhất thiết
+là ghép tạng. Virus Cúm (Influenza Virus) Cúm có thể được điều trị bằng các thuốc ức chế neuraminidase
+(oseltamivir, zanamivir hoặc peramivir) hoặc baloxavir, một chất ức chế protein acid polymerase
+(PA). Có dữ liệu hạn chế để lựa chọn giữa hai phương án này, nhưng có nhiều kinh nghiệm hơn với
+nhóm đầu tiên. Amantadine và rimantadine, chỉ có hoạt tính chống lại cúm A, hiện không được
+khuyến cáo tại Hoa Kỳ do tình trạng kháng thuốc lan rộng. Virus Hợp bào Hô hấp (Respiratory Syncytial Virus) RSV có thể được điều trị ngoài nhãn (off￾label) bằng ribavirin, dùng đường uống hoặc đường hít. Trong nhiễm RSV, giảm bạch cầu lympho
+(số lượng bạch cầu lympho tuyệt đối [ALC]) được ghi nhận là một yếu tố nguy cơ phát triển viêm
+phổi, và một số chuyên gia khuyến cáo sử dụng ngưỡng ALC <1000/µL làm hướng dẫn để bắt đầu
+điều trị sớm bằng ribavirin. Adenovirus Adenovirus chiếm một vị trí đặc biệt trong nhóm này, vì nó có thể đại diện cho một
+nhiễm trùng mắc phải tại cộng đồng mới hoặc là sự tái hoạt của virus tiềm ẩn từ lần nhiễm trước. Do adenovirus có thể phổ biến hơn ở trẻ em, một số trung tâm nhi khoa theo dõi những bệnh nhân
+nguy cơ cao bằng PCR phân và/hoặc máu và cố gắng can thiệp trước khi bệnh adenovirus thực sự
+khởi phát. Các thuốc có hoạt tính chống lại adenovirus bao gồm cidofovir, brincidofovir và (đối với
+một số loài) ribavirin. Đáp ứng của bệnh adenovirus đã hình thành đối với thuốc kháng virus là kém. Như đã đề cập ở trên, tất cả các nhiễm virus đường hô hấp đôi khi có thể gây bệnh đường hô hấp
+dưới. Khi có tổn thương đường hô hấp dưới do bất kỳ virus đường hô hấp nào, cần chỉ định tìm
+kiếm các đồng tác nhân gây bệnh (vi khuẩn hoặc nấm), vì chúng thường hiện diện cùng lúc. BỆNH DO TOXOPLASMA (TOXOPLASMOSIS)
+Toxoplasma gondii lây nhiễm cho >2,5 tỷ người. Tỷ lệ hiện mắc và việc theo dõi thường quy sau
+HCT thay đổi đáng kể giữa các quốc gia. Các nghiên cứu từ châu Âu cho thấy những người nhận
+allo-HCT có huyết thanh Toxoplasma dương tính tái hoạt thường xuyên (8–21%) và sớm (95%
+trong vòng 6 tháng đầu). Biểu hiện có thể chỉ là sốt (tình trạng này, khi có PCR Toxoplasma dương
+tính, thường được gọi là nhiễm Toxoplasma), nhưng cũng có thể bao gồm viêm phổi (các nốt phổi
+nhỏ và viêm phổi kẽ chủ yếu ở đáy phổi), bệnh tim, áp xe não (đơn độc, đa ổ hoặc viêm não lan tỏa)
+và bệnh lan tỏa đôi khi đi kèm với hội chứng thực bào máu (hemophagocytic lymphohistiocytosis). Chẩn đoán bằng PCR máu và/hoặc hóa mô miễn dịch. Điều trị tiêu chuẩn là dùng pyrimethamine và
+sulfadiazine, nhưng TMP-SMX có thể có hiệu quả tương đương. Atovaquone là thuốc hàng thứ hai, và có các báo cáo đơn lẻ ở bệnh nhân HIV tiến triển về việc sử dụng thành công phối hợp
+azithromycin và clindamycin. Nhiễm trùng muộn (Sau ngày 100)
+Ngày 100 sau HCT vẫn là một ranh giới mang tính quy ước, vì đây là thời điểm việc giảm liều dần
+thuốc ức chế miễn dịch thường bắt đầu. Về mặt khái niệm, sự phục hồi miễn dịch diễn ra mà không
+bị cản trở bởi các thuốc ức chế miễn dịch, do đó nguy cơ nhiễm trùng sẽ ngày càng giảm đi. Hầu
+hết các nhiễm trùng vào thời điểm này là do các tác nhân gây bệnh mắc phải tại cộng đồng, mặc dù
+nhiễm CMV muộn cũng có thể xảy ra. Yếu tố nguy cơ chính của nhiễm trùng là sự hiện diện của
+GVHD và việc điều trị bệnh này. GVHD mạn tính (cGVHD) dẫn đến cắt lách chức năng, và
+Streptococcus pneumoniae là một tác nhân gây bệnh đặc biệt quan trọng. Các nhiễm trùng gây tử
+vong muộn chủ yếu là do vi khuẩn, nhưng các nhiễm virus đường hô hấp như cúm vẫn phổ biến
+hơn so với các quần thể cùng độ tuổi. Nhóm có nguy cơ cao nhất là những bệnh nhân mắc cGVHD
+đang dùng thuốc ức chế miễn dịch.
+## NHIỄM TRÙNG SAU GHÉP TẠNG ĐẶC (INFECTIONS AFTER SOLID
+## ORGAN TRANSPLANT)
+## YẾU TỐ NGUY CƠ NHIỄM TRÙNG SAU GHÉP TẠNG ĐẶC
+Các biến chứng nhiễm trùng vẫn là một nguyên nhân chính gây bệnh suất và tử vong sau SOT. Nguy cơ nhiễm trùng được xác định bởi sự tương tác của nhiều yếu tố khác nhau, chẳng hạn như
+tuổi của người nhận; loại tạng ghép và các phức tạp kỹ thuật liên quan; các thủ thuật xâm lấn khác;
+liều lượng, thời gian dùng và trình tự thời gian của các thuốc ức chế miễn dịch; phơi nhiễm dịch tễ
+của cả người cho và người nhận; việc sử dụng dự phòng kháng sinh; tình trạng huyết thanh của
+người cho–người nhận đối với một số nhiễm trùng nhất định (ví dụ: CMV, virus Epstein-Barr
+[EBV], bệnh do Toxoplasma); và sự nhân lên của virus đang diễn ra (còn gọi là các tác động gián
+tiếp). Đánh giá nguy cơ nhiễm trùng của người nhận giúp điều chỉnh các chiến lược dự phòng cụ
+thể và định hướng thăm dò khi nghi ngờ nhiễm trùng. Ức chế miễn dịch dẫn nhập thường được dùng ngay trước khi ghép. Tiếp theo đó là ức chế miễn
+dịch duy trì, thường bao gồm phác đồ ba thuốc với một thuốc ức chế calcineurin (cyclosporine A
+hoặc tacrolimus) hoặc một thuốc ức chế mTOR (sirolimus hoặc everolimus), mycophenolate
+mofetil và corticosteroid. Ức chế miễn dịch duy trì có thể được tăng cường trong các đợt thải ghép
+và có thể giảm dần theo thời gian, nhưng thường được duy trì suốt đời. Mức độ ức chế miễn dịch
+mà bệnh nhân đang nhận rất quan trọng đối với nguy cơ nhiễm trùng. Tuổi tác cũng là một yếu tố quyết định quan trọng đối với tính nhạy cảm với nhiễm trùng; nó tác
+động đến khả năng phơi nhiễm trước đó với các tác nhân vi sinh vật, thông qua nhiễm trùng nguyên
+phát hoặc tiêm chủng. Tiền sử phơi nhiễm có thể mang lại tác động tích cực hoặc tiêu cực. Bệnh
+nhân lớn tuổi có nhiều khả năng đã từng gặp các tác nhân gây bệnh có thể tồn tại tiềm ẩn và tái hoạt
+vào thời điểm
+ghép tạng (ví dụ: lao [TB]); bệnh nhân trẻ tuổi có nguy cơ mắc nhiễm trùng nguyên phát sau ghép
+cao hơn, đôi khi từ chính cơ quan được ghép, và tình trạng này có xu hướng nặng hơn so với nhiễm
+trùng thứ phát do tái hoạt nhiễm trùng tiềm ẩn (ví dụ: CMV). Ngoài ra, miễn dịch có sẵn từ trước có
+thể có tác dụng bảo vệ chống lại bệnh lý lâm sàng (ví dụ: rối loạn tăng sinh lympho sau ghép liên
+quan đến EBV [EBV-associated posttransplant lymphoproliferative disorder, PTLD]). Loại mô ghép đồng loại (allograft) ảnh hưởng đến nguy cơ nhiễm trùng đặc hiệu do các yếu tố kỹ
+thuật liên quan đến phẫu thuật ghép nhưng cũng do đặc tính vốn có của cơ quan được ghép và nguy
+cơ thải ghép. Ví dụ, nhiễm trùng đường tiết niệu phổ biến nhất sau ghép thận, do đặt ống thông tiểu
+hoặc đặt stent niệu quản. Virus BK hiện diện phổ biến ở khắp nơi, nhưng bệnh thận liên quan đến
+virus này (bệnh thận liên quan đến virus BK) phổ biến nhất sau ghép thận và là một nguyên nhân
+quan trọng gây mất mô ghép. Nhiễm trùng sau ghép gan thường bắt nguồn từ rò rỉ các miệng nối
+đường mật và đường tiêu hóa. Các thiết bị hỗ trợ tim ở người nhận ghép tim là một nguồn nhiễm
+trùng thường gặp. Nhiễm trùng miệng nối khí quản, đặc biệt do nấm, là một biến chứng đáng kể của
+ghép phổi. Trong ghép một phổi, các nhiễm trùng tái phát ở phổi bản địa, chẳng hạn như do trực
+khuẩn gram âm hoặc nấm, có thể lan sang phổi được ghép. Trong ghép ruột non, các nhiễm virus cơ
+hội và không cơ hội ở đường tiêu hóa rất phổ biến; chúng có thể nặng và thậm chí đe dọa tính mạng
+(ví dụ: norovirus). DIỄN BIẾN THEO THỜI GIAN CỦA NHIỄM TRÙNG SAU GHÉP TẠNG ĐẶC (BẢNG 148-2)
+Mặc dù có mọi sự khác biệt về nguy cơ nhiễm trùng ở từng cá nhân, một số quy luật nhiễm trùng
+chung khi không có can thiệp kháng sinh là tương tự nhau giữa các người nhận SOT. Quy luật theo
+thời gian có thể dự đoán được này đã cho phép thiết lập các chiến lược dự phòng cụ thể và hữu ích
+khi xây dựng chẩn đoán phân biệt nhiễm trùng. Giai đoạn sớm: Nhiễm trùng trong tháng đầu tiên sau ghép Các nhiễm trùng trong giai đoạn
+này thường liên quan đến các biến chứng kỹ thuật của phẫu thuật ghép và là nhiễm trùng bệnh viện. Nhiễm trùng do vi khuẩn phổ biến nhất trong khoảng thời gian này ở tất cả các tạng. Nhiễm trùng
+với các vi khuẩn cư trú trước đó (ví dụ: vi khuẩn đa kháng thuốc [MDR]) có thể xảy ra, và các chiến
+lược dự phòng kháng khuẩn cần tính đến các tác nhân này. Dự phòng kháng sinh thường được bắt
+đầu ngay sau khi ghép. Viêm gan C xảy ra trong giai đoạn này khi sử dụng người cho dương tính
+với viêm gan C. Các nhiễm trùng cơ hội có thể xảy ra ở những người nhận có suy giảm miễn dịch
+đồng mắc hoặc những người đã dùng thuốc ức chế miễn dịch trước khi ghép, nhưng nếu không có
+các yếu tố nguy cơ này, sự xuất hiện của các nhiễm trùng cơ hội kinh điển trong giai đoạn sớm sau
+ghép này phải cảnh giác với khả năng nhiễm trùng lây truyền từ mô ghép của người cho (ví dụ:
+bệnh do Coccidioides xâm lấn). Giai đoạn trung gian: Nhiễm trùng từ 1–6 tháng sau ghép Khi không có dự phòng kháng sinh
+thường quy, giai đoạn này đặc trưng bởi sự hiện diện của các nhiễm trùng cơ hội kinh điển, chẳng
+hạn như P. jirovecii và CMV. Tỷ lệ mắc các nhiễm trùng này đã giảm đáng kể hoặc bị trì hoãn nhờ
+sử dụng điều trị dự phòng hoặc điều trị đón đầu (preemptive therapy). Tái hoạt các nhiễm trùng
+tiềm ẩn như lao (TB), bệnh Chagas, các bệnh nấm nội địa và bệnh do Cryptococcus (cryptococcosis)
+có thể xảy ra, do đó điều quan trọng là phải xác định nguy cơ trước khi ghép và triển khai các chiến
+lược dự phòng cụ thể. Các nhiễm virus như virus BK, adenovirus, RSV, virus viêm gan B và EBV
+rất phổ biến. Nhiễm nấm xâm lấn, cụ thể là Aspergillus và các nhiễm nấm sợi khác, có thể gây
+nhiều vấn đề trong giai đoạn tăng cường ức chế miễn dịch này, nhưng nguy cơ thay đổi đáng kể tùy
+theo loại tạng được ghép. Các nhiễm trùng có nguồn gốc từ người cho vẫn có thể xảy ra. Giai đoạn muộn: Nhiễm trùng sau 6 tháng kể từ khi ghép Giai đoạn này ít được định nghĩa rõ
+ràng hơn. Những bệnh nhân có chức năng mô ghép đạt yêu cầu có thể phát triển các biểu hiện nặng
+hơn của các nhiễm trùng mắc phải tại cộng đồng. Các thuốc dự phòng thường được ngừng lại, vì
+nguy cơ nhiễm trùng cơ hội thấp hơn so với giai đoạn trước đó. Những bệnh nhân có chức năng mô
+ghép kém do thải ghép sẽ được tăng cường ức chế miễn dịch và có nguy cơ nhiễm trùng cơ hội cao
+hơn trong một khoảng thời gian thay đổi sau đó. Thông thường, các thuốc dự phòng kháng sinh
+được "thiết lập lại" khi xảy ra một đợt thải ghép cấp. Loại thải ghép (ví dụ: qua trung gian tế bào
+hoặc dịch thể) và cách xử trí cụ thể đối với nó có thể ảnh hưởng đến nguy cơ nhiễm trùng. Do tất cả
+người nhận SOT đều cần ức chế miễn dịch suốt đời, nguy cơ nhiễm trùng tăng cao vẫn tiếp tục tồn
+tại. Nhiễm CMV khởi phát muộn, bệnh do Nocardia (nocardiosis), viêm phổi do Pneumocystis
+jirovecii (PJP), bệnh do Listeria (listeriosis), nhiễm nấm xâm lấn và PTLD liên quan đến EBV là
+một số ví dụ về các nhiễm trùng cơ hội có thể dự kiến gặp ở những bệnh nhân này. Những bệnh
+nhân có tái hoạt virus mạn tính đang diễn ra, đặc biệt là CMV, cũng có nguy cơ mắc các nhiễm
+trùng cơ hội khác cao hơn. Ngoài ra, người nhận ghép phổi bị rối loạn chức năng mô ghép mạn tính
+có nguy cơ cao bị viêm phổi do vi khuẩn tái phát. Tương tự, người nhận ghép gan bị rối loạn chức
+năng mô ghép mạn tính thường phát triển hẹp đường mật và viêm đường mật tái phát. Theo thời
+gian, vi khuẩn MDR có thể trở thành một vấn đề. MÔ GHÉP HỖN HỢP CÓ CUỐNG MẠCH (VASCULAR COMPOSITE ALLOGRAFTS)
+Mô ghép hỗn hợp có cuống mạch (vascular composite allografts, VCA) đề cập đến việc ghép dưới
+dạng một đơn vị chức năng duy nhất gồm nhiều loại mô, chẳng hạn như cơ, bó mạch máu và thần
+kinh, cùng các tạng hoặc xương liên quan. Mặt, bàn tay và tử cung là những ví dụ phổ biến. Các thủ
+thuật này đang gia tăng về tần suất và độ phức tạp, nhưng dữ liệu về nguy cơ nhiễm trùng vẫn còn
+khan hiếm và được suy luận từ nguy cơ đã biết của SOT. Do giải phẫu rất phức tạp của các mô ghép
+và hệ vi khuẩn cư trú tự nhiên của chúng, nhiễm trùng do vi khuẩn là phổ biến nhất. Các chiến lược
+phòng ngừa nhiễm trùng liên quan tương tự như các chiến lược được sử dụng trong SOT, chẳng hạn
+như cập nhật tiêm chủng trước ghép, sàng lọc huyết thanh học người cho/người nhận và dự phòng
+kháng sinh có mục tiêu. Việc lập kế hoạch và trao đổi sâu sát giữa đội ngũ lấy tạng, đội ngũ phẫu
+thuật và chuyên gia tư vấn bệnh truyền nhiễm là rất quan trọng để lấy được các mẫu nuôi cấy thích
+hợp và báo cáo kết quả kịp thời. Nuôi cấy giám sát nhằm chẩn đoán vi sinh có mục tiêu sẽ khác
+nhau tùy thuộc vào mô được ghép. Ví dụ, đối với ghép mặt, ngoài nuôi cấy các tác nhân gây bệnh
+đường hô hấp, việc nuôi cấy dịch xoang tìm vi khuẩn và nấm được thực hiện thường quy. Tương tự, trong ghép dương vật hoặc tử cung, các nhiễm trùng lây truyền qua đường tình dục như Chlamydia
+hoặc virus u nhú ở người (human papillomavirus) cần được loại trừ rõ ràng. Nguy cơ nhiễm trùng cơ hội phần lớn bị chi phối bởi quá trình dẫn nhập, duy trì và tăng cường ức
+chế miễn dịch do các đợt thải ghép thường xuyên. Các nhiễm virus toàn thân, đặc biệt là CMV và
+EBV, đã trở thành một vấn đề đáng kể sau VCA; các chiến lược phòng ngừa tương tự như ở những
+người nhận SOT nguy cơ cao khác được khuyến cáo. Nhiễm nấm, chẳng hạn như Cryptococcus
+hoặc nhiễm nấm Candida niêm mạc–da, có thể bắt chước tình trạng thải ghép, điều này nhấn mạnh
+tầm quan trọng của việc thiết lập chẩn đoán mô bệnh học và/hoặc vi sinh và đánh giá lại thường
+xuyên. Khi lĩnh vực VCA tiếp tục phát triển, nguy cơ biến chứng nhiễm trùng cần được đánh giá
+liên tục để trong tương lai chúng ta có thể xác định rõ hơn những điểm tương đồng và khác biệt của
+nó so với các loại ghép tạng khác. NHIỄM TRÙNG CÓ NGUỒN GỐC TỪ NGƯỜI CHO (DONOR-DERIVED INFECTIONS)
+Nhiễm trùng có nguồn gốc từ người cho (donor-derived infections, DDI) có thể là dự kiến trước
+hoặc ngoài ý muốn. Sự lây truyền dự kiến sang người nhận xảy ra với các tác nhân gây bệnh đã biết
+là có mặt trong cơ quan được ghép. Các virus như CMV, EBV, virus viêm gan B, virus viêm gan C
+và polyomavirus BK là những ví dụ. Các chiến lược phòng ngừa như dự phòng kháng sinh có mục
+tiêu và khả năng tiếp cận các xét nghiệm phân tử có độ đặc hiệu cao giúp giảm thiểu nguy cơ bệnh
+lý cơ quan đích và tác động chung lên người nhận mặc dù có sự lây truyền. Các hiệp hội y tế và
+ghép tạng toàn cầu và khu vực đưa ra các khuyến cáo chi tiết về việc sàng lọc đầy đủ một số tác
+nhân gây bệnh có nguồn gốc từ người cho máu và mô, chẳng hạn như HIV và viêm gan virus, đồng
+thời đưa ra hướng dẫn cụ thể để tiếp tục giám sát ở những người nhận tạng từ người cho có tiền sử
+tiêm chích ma túy đường tĩnh mạch, quan hệ tình dục không an toàn, nhiều bạn tình hoặc bị giam
+giữ trong vòng 30 ngày trước khi có khả năng hiến tạng. Các khuyến cáo thường khác nhau giữa
+các tổ chức và quốc gia. Sự lây truyền các nhiễm trùng ngoài ý muốn xảy ra khi các tác nhân gây
+bệnh không được phát hiện ở người hiến tạng trước khi lấy tạng bị truyền sang người nhận. Việc
+sàng lọc người cho để tìm các tác nhân gây bệnh có thể lây truyền đòi hỏi phải có tiền sử lâm sàng
+và dịch tễ cũng như đánh giá xét nghiệm. Mặc dù đã sàng lọc lâm sàng và xét nghiệm cho người
+hiến tạng tiềm năng đối với các bệnh truyền nhiễm, sự lây truyền nhiễm trùng ngoài ý muốn từ
+người cho sang người nhận vẫn là một nguy cơ cố hữu của ghép tạng, chủ yếu là ghép tạng đặc và
+ghép mô hỗn hợp. Các bệnh lý ngoài ý muốn có nguồn gốc từ người cho ảnh hưởng đến <1%
+Bảng 148-2: Các nhiễm trùng thường gặp sau ghép tạng đặc theo vị trí nhiễm trùng và loại ghép
+(Common Infections After Solid Organ Transplantation by Site of Infection and Transplant Type)
+## VỊ TRÍ NHIỄM TRÙNG LOẠI NHIỄM TRÙNG YẾU TỐ NGUY CƠ XỬ TRÍ
+## VỊ TRÍ NHIỄM TRÙNG LOẠI NHIỄM TRÙNG YẾU TỐ NGUY CƠ XỬ TRÍ
+Tạng được ghép Nhiễm vi khuẩn và nấm ở mô ghép, vị trí miệng nối và vết mổ
+Người cho đã mang vi
+khuẩn MDR từ trước
+Bắt đầu điều trị kháng sinh
+có mục tiêu ngay khi biết
+tình trạng mang mầm bệnh
+trước đó (chu phẫu hoặc ngay sau ghép). Kiểm soát nguồn nhiễm (phẫu thuật
+hoặc điện quang can thiệp) và tiếp tục kháng sinh định
+hướng. Thời gian điều trị tối
+ưu sau khi kiểm soát nguồn
+nhiễm chưa rõ. Các dấu hiệu
+thường dùng cho thấy điều
+trị đầy đủ là sự hồi phục về
+lâm sàng, xét nghiệm và
+hình ảnh học. Nhiễm trùng vết mổ Nhiễm vi khuẩn, nấm men
+là phổ biến nhất; NTM
+(hiếm gặp, chủ yếu ở ghép
+tạng lồng ngực)
+Đau, ban đỏ, chảy dịch hoặc
+bung vết mổ, thường trong
+vòng 30 ngày đầu sau ghép
+Thu thập bệnh phẩm vi sinh
+để nuôi cấy. Rửa sạch và cắt
+lọc kỹ lưỡng. Chẩn đoán
+hình ảnh để đánh giá sự hiện
+diện của nhiễm trùng sâu
+hơn. Kháng sinh nên được
+điều chỉnh dựa trên kết quả vi sinh, và thời gian điều trị
+được hướng dẫn bởi đáp
+ứng lâm sàng. Nhiễm trùng trong ổ bụng ở
+người nhận ghép gan Nhiễm vi khuẩn và nấm
+men Thứ phát sau rò rỉ miệng nối
+đường mật, hoặc nối ống mật–hỗng tràng kiểu Roux- en-Y hoặc các miệng nối
+khác làm tăng nguy cơ trào
+ngược dịch ruột vào hệ
+thống đường mật; hoại tử
+gan, do huyết khối mạch máu gan
+Lấy mẫu cấy máu. Cấy mô
+sâu hoặc dịch lấy trong lúc mổ hoặc qua điện quang can
+thiệp (IR). Kiểm soát nguồn
+nhiễm. Kháng sinh được
+điều chỉnh dựa trên kết quả vi sinh (nhiễm đa vi khuẩn
+là phổ biến). Thời gian dùng
+kháng sinh tối ưu chưa rõ. Các dấu hiệu thường dùng
+cho thấy điều trị đầy đủ là
+sự hồi phục về lâm sàng, xét nghiệm và hình ảnh học. Nhiễm trùng trong gan ở
+người nhận ghép gan Viêm đường mật tái phát (vi
+khuẩn và nấm men)
+Hẹp đường mật: tại miệng
+nối (cấp tính) hoặc không tại miệng nối (thải ghép mô
+ghép mạn tính)
+Dẫn lưu đường mật và dùng
+kháng sinh. Nhiễm trùng đường tiết niệu ở người nhận ghép thận Viêm bàng quang và viêm
+thận–bể thận tái phát (vi
+khuẩn, đặc biệt là
+Enterobacteriaceae);
+Mycobacterium tuberculosis và nấm men là những
+nguyên nhân ít gặp hơn của
+UTI nhưng cần nghi ngờ khi
+có tiểu mủ và/hoặc tiểu máu
+kèm cấy âm tính
+Thời gian lưu ống thông
+tiểu, người nhận là nữ giới, cũng như tiền sử UTI tái
+phát trước khi ghép
+Rút bỏ ống thông tiểu và
+stent niệu quản kịp thời. Kháng sinh có mục tiêu. Nếu UTI tái phát, đánh giá
+các bất thường giải phẫu
+(trào ngược bàng quang–
+niệu quản, hẹp chỗ nối niệu
+quản–bàng quang, bàng
+quang thần kinh, túi thừa
+bàng quang). Bệnh thận liên quan đến
+polyomavirus ở người nhận
+ghép thận Virus BK, hiếm khi là virus
+JC
+Tăng cường ức chế miễn
+dịch, người nhận là nam
+giới, tuổi cao và tải lượng
+virus BK trong máu cao
+(>10.000 bản sao/mL)
+Can thiệp hiệu quả duy nhất
+là giảm ức chế miễn dịch. Sinh thiết thận ghép là cần
+thiết khi nghi ngờ thải ghép
+hoặc một nhiễm trùng khác.
+## VỊ TRÍ NHIỄM TRÙNG LOẠI NHIỄM TRÙNG YẾU TỐ NGUY CƠ XỬ TRÍ
+Viêm phổi và viêm khí–phế
+quản ở người nhận ghép
+phổi
+Nhiễm vi khuẩn: các tác nhân virus mắc phải tại cộng
+đồng nặng hoặc dai dẳng
+(RSV, cúm, SARS-CoV-2); nhiễm nấm sợi xâm lấn; nhiễm nấm khí–phế quản;
+bệnh phổi do NTM
+Tình trạng mang vi khuẩn
+kháng thuốc trước ghép, cần
+đặt nội khí quản trước khi
+ghép và rối loạn chức năng
+thanh thải nhầy–lông
+chuyển là những yếu tố
+nguy cơ đáng kể đối với nhiễm vi khuẩn;
+CLAD vừa là yếu tố nguy
+cơ vừa là hệ quả của nhiễm
+virus, vi khuẩn, nấm và mycobacteria tái phát
+Điều trị kháng sinh sớm nếu
+có thể. Đối với các tác nhân
+virus đường hô hấp, khuyến
+cáo phòng ngừa bằng tiêm
+chủng định kỳ hằng năm
+theo mùa, kết hợp kháng thể
+đơn dòng khi có sẵn. Ở bệnh
+nhân mắc CLAD, phục hồi
+chức năng hô hấp và làm
+sạch đường thở. Viêm trung thất ở người nhận ghép tạng lồng ngực
+Viêm trung thất do vi khuẩn
+hoặc Candida, có hoặc
+không kèm viêm xương ức;
+ít gặp hơn là Nocardia spp., NTM hoặc nấm sợi
+Đái tháo đường, phẫu thuật
+lại và thải ghép cấp
+Cấy mô sâu (trong lúc mổ). Thời gian dùng kháng sinh
+chưa rõ. Các dấu hiệu cho
+thấy điều trị đầy đủ là sự hồi
+phục về lâm sàng, xét nghiệm và hình ảnh học. Viêm cơ tim, viêm màng
+ngoài tim và bệnh cơ tim ở
+người nhận ghép tim
+Nhiễm Toxoplasma gondii Huyết thanh học
+Toxoplasma trước ghép
+D+/R– Chẩn đoán được xác lập
+bằng cách phát hiện thể hoạt
+động (tachyzoite) trên sinh
+thiết nội mạc cơ tim hoặc
+PCR trong mô và/hoặc dịch màng ngoài tim. Theo dõi
+đón đầu qua PCR máu và dự
+phòng bằng TMP-SMX làm
+giảm tỷ lệ mắc bệnh. Trypanosoma cruzi Huyết thanh dương tính ở
+người nhận trước ghép (tim
+từ người cho có huyết thanh
+dương tính không được sử
+dụng)
+Biểu hiện lâm sàng là sốt, viêm cơ tim và các tổn
+thương da gây đau. Theo dõi
+đón đầu qua PCR máu để
+phát hiện tái hoạt sớm được
+chỉ định ở tất cả các người nhận đã biết có huyết thanh
+dương tính trước đó. Điều
+trị kháng Trypanosoma
+(benznidazole hoặc nifurtimox) cho tất cả bệnh
+nhân có tái hoạt và bệnh
+xâm lấn mô. Hội chứng tăng amoniac máu do nhiễm trùng ở người nhận ghép phổi (ít gặp hơn ở các loại ghép khác)
+Nhiễm trùng toàn thân do
+Ureaplasma spp. (ít gặp hơn
+là Mycoplasma spp.) dẫn
+đến bệnh não do nồng độ
+amoniac cao >200 μmol/L
+Phổi người cho có mang vi
+khuẩn cư trú
+Điều trị kháng sinh có mục
+tiêu và loại bỏ trực tiếp
+amoniac thông qua liệu
+pháp thay thế thận, lactulose và giảm lượng protein đưa vào qua đường tiêu hóa. Tỷ
+lệ hiện mắc ở các tạng được
+ghép vào khoảng 10%, và nên cân nhắc sàng lọc. Từ viết tắt: CLAD, rối loạn chức năng mô ghép phổi mạn tính (chronic lung allograft dysfunction);
+D+/R–, người cho dương tính, người nhận âm tính (huyết thanh học); IR, điện quang can thiệp
+(interventional radiology); MDR, đa kháng thuốc (multidrug-resistant); NTM, vi khuẩn lao không
+điển hình (nontuberculous mycobacteria); PCR, phản ứng chuỗi polymerase (polymerase chain
+reaction); RSV, virus hợp bào hô hấp (respiratory syncytial virus); TMP-SMX, trimethoprim- sulfamethoxazole; UTI, nhiễm trùng đường tiết niệu (urinary tract infection). tất cả người nhận ghép, và hầu hết là nhiễm trùng. (Bên cạnh nhiễm trùng, người cho cũng có thể
+truyền các bệnh ác tính không được nghi ngờ và các tình trạng khác [ví dụ: bệnh nhiễm sắc tố sắt
+mô], nhưng những vấn đề này nằm ngoài phạm vi của chương này và sẽ không được thảo luận.)
+Các DDI ngoài ý muốn xảy ra chủ yếu ở người hiến tạng chết não, nơi việc sàng lọc nhiễm trùng có
+thể lây truyền bị cản trở do đánh giá không đầy đủ về nguy cơ của người cho. Hầu hết đều biểu hiện
+rõ trong vòng 90 ngày sau phẫu thuật ghép. Tỷ lệ tử vong chung vào khoảng 15%, nhưng cao hơn
+nhiều (30–50%) ở một số nhiễm nấm (ví dụ: bệnh do Aspergillus, bệnh do Coccidioides) và nhiễm
+ký sinh trùng (ví dụ: bệnh giun lươn, bệnh do Toxoplasma). Nguy cơ của DDI cần được cân nhắc
+với số lượng bệnh nhân ngày càng tăng trong danh sách chờ ghép và nguy cơ tử vong liên quan của
+họ. Việc chẩn đoán sớm
+của một DDI đòi hỏi phải có mức độ nghi ngờ cao. Các bác sĩ lâm sàng nên cảnh giác với khả năng
+lây truyền ngoài ý muốn. Nên nghĩ đến DDI khi các nhiễm trùng cơ hội xảy ra ngoài giai đoạn nguy
+cơ dự kiến, trong trường hợp nhiễm trùng không có yếu tố nguy cơ dịch tễ rõ ràng ở người nhận, với các hội chứng lâm sàng bất thường và với tình trạng sốt kéo dài không rõ nguyên nhân, đặc biệt
+là trong 90 ngày đầu. Các bác sĩ ghép tạng và bác sĩ bệnh truyền nhiễm cần được cảnh báo về các
+chùm ca nhiễm trùng ở những người nhận từ cùng một người cho. Khi nghi ngờ có DDI ngoài ý
+muốn, bên cạnh việc chẩn đoán và điều trị kịp thời cho người nhận, việc trao đổi ngay lập tức với
+cơ quan y tế công cộng và tổ chức điều phối hiến ghép tạng là thiết yếu để giảm nguy cơ lây
+truyền/mắc bệnh ở những người nhận khác. Người hiến tạng có nhiễm trùng đang hoạt động đã biết hoặc nghi ngờ tại thời điểm hiến, chẳng hạn
+như viêm phổi, nhiễm trùng đường tiết niệu hoặc nhiễm trùng huyết, có thể truyền nhiễm trùng đó
+sang người nhận. Người hiến tạng sống có nhiễm trùng đang hoạt động đã được xác định lý tưởng
+nhất là nên được điều trị và trì hoãn việc ghép cho đến khi nhiễm trùng khỏi hoàn toàn. Ở người
+hiến tạng đã chết, dự phòng kháng sinh có mục tiêu cho người nhận có hiệu quả cao trong việc ngăn
+ngừa lây truyền bệnh khi nhiễm trùng do vi khuẩn nhạy cảm gây ra. Nhiễm khuẩn huyết ở người
+hiến tạng đã chết không phải là hiếm, và các nghiên cứu đã chỉ ra rằng, ở người nhận trưởng thành, nhiễm khuẩn huyết từ người cho không liên quan đến kết cục bất lợi nếu có lựa chọn điều trị khả thi. Viêm màng não do vi khuẩn mang nguy cơ lây truyền tương tự. Nên lấy mẫu cấy máu để loại trừ
+nhiễm khuẩn huyết ẩn ở người hiến tạng đã chết, nhưng nhìn chung nhiễm khuẩn huyết không được
+coi là chống chỉ định đối với việc lấy tạng và ghép tạng, trừ khi không có liệu pháp kháng sinh hiệu
+quả nào. Tuy nhiên, nếu cơ quan được chọn để ghép không bị nhiễm hoặc cư trú mầm bệnh và
+người cho không bị nhiễm khuẩn huyết, nguy cơ lây truyền là thấp. Những tình huống này đòi hỏi
+phải phân tích cẩn thận và các quyết định cần được cá thể hóa. Bệnh nhân nên được tham gia vào
+việc quyết định chấp nhận những người hiến tạng có thể mang lại nguy cơ cao hơn cho người nhận. Viêm màng não–não ở người nhận ghép tạng đặc (SOT) có thể gây hậu quả thảm khốc. Virus gây ra
+hầu hết các trường hợp, và các phương pháp điều trị kháng virus hiệu quả chỉ tồn tại đối với một số
+ít trong số này. Viêm màng não–não do ký sinh trùng và nấm cũng liên quan đến bệnh suất và tử
+vong đáng kể. Sự xuất hiện của viêm màng não–não hoặc hội chứng thần kinh khác ở người nhận
+SOT, đặc biệt là giai đoạn sớm sau ghép, nên làm dấy lên nghi ngờ về DDI. Viêm màng não–não
+không rõ căn nguyên ở người hiến tạng là một trong số ít chống chỉ định tuyệt đối còn lại của ghép
+tạng. Ngay cả ở những bệnh nhân đã nghi ngờ căn nguyên, vẫn cần thận trọng và nên tiến hành
+đánh giá toàn diện các nguyên nhân nhiễm trùng, đặc biệt lưu ý đến nhiễm trùng cơ hội khi người
+hiến tạng đến từ vùng dịch tễ lưu hành. Lao (TB) và các bệnh nấm nội địa đã được ghi nhận rõ ràng là các nhiễm trùng lây truyền từ người
+cho và có liên quan đến nguy cơ tử vong hoặc mất mô ghép đáng kể. Sàng lọc thường quy được
+khuyến cáo ở các vùng dịch tễ lưu hành hoặc trong các tình huống nguy cơ cao đã được công nhận
+khác đối với lao, chẳng hạn như bị giam giữ, di dời chỗ ở hoặc vô gia cư. Việc sàng lọc ở người
+hiến tạng đã chết thường bị hạn chế bởi mức độ đầy đủ của tiền sử bệnh và áp lực thời gian.
+## CÁC TÁC NHÂN GÂY BỆNH QUAN TRỌNG Ở NGƯỜI NHẬN GHÉP
+## TẠNG
+## CYTOMEGALOVIRUS
+Cytomegalovirus (CMV) là virus quan trọng nhất ở cả người nhận SOT và ghép tế bào gốc tạo máu
+(HCT). CMV thường mắc phải trong thời thơ ấu và thiết lập trạng thái tiềm ẩn suốt đời ở nhiều loại
+tế bào khác nhau, bao gồm tế bào nội mô và tế bào đuôi gai. Tỷ lệ huyết thanh dương tính với CMV
+(được định nghĩa là IgG kháng CMV dương tính) thay đổi theo vùng địa lý và dao động từ 30 đến
+97%, tăng dần theo tuổi. Nhiễm CMV được định nghĩa là việc phát hiện virus trong máu (thường
+bằng PCR, vốn đã thay thế xét nghiệm kháng nguyên pp65 cũ). DNA của CMV có thể được định
+lượng trong máu toàn phần hoặc trong huyết tương, với kết quả được biểu thị bằng đơn vị quốc tế
+trên microlit (IU/µL) [?], và chỉ nên so sánh các kết quả sử dụng cùng một xét nghiệm. Nhiễm
+CMV máu thường không có triệu chứng, nhưng người nhận SOT có thể phát triển một hội chứng
+gồm sốt, mệt mỏi, đau cơ, giảm bạch cầu mức độ trung bình đôi khi kèm theo các tế bào lympho
+không điển hình ở máu ngoại vi, và tăng transaminase nhẹ đồng thời với việc phát hiện CMV trong
+máu ngoại vi. Tình trạng này được gọi là hội chứng CMV. Bệnh CMV xâm lấn mô được chẩn đoán
+bằng bằng chứng mô bệnh học về sự xâm nhập của virus và tổn thương mô. Viêm phổi kẽ
+(pneumonitis) là bệnh lý cơ quan đích đáng sợ nhất sau ghép tế bào gốc tạo máu dị sinh (allo-HCT), và bệnh lý đường tiêu hóa là phổ biến nhất, cả sau SOT và allo-HCT, nhưng nhiều cơ quan khác
+cũng có thể bị ảnh hưởng. Thông thường, nhiễm CMV xảy ra trước khi phát triển bệnh vài ngày, nhưng đôi khi bệnh CMV đường tiêu hóa xảy ra trước khi có thể phát hiện virus trong máu, hoặc
+xảy ra đồng thời. Nhiễm CMV có ý nghĩa lâm sàng là một thuật ngữ được sử dụng trong một số thử
+nghiệm lâm sàng về dự phòng CMV và bao gồm bệnh xâm lấn và/hoặc mức tải lượng virus trong
+máu kích hoạt việc điều trị bằng thuốc kháng virus. Trước khi sử dụng rộng rãi các biện pháp can
+thiệp nhằm giảm tỷ lệ mắc bệnh CMV cơ quan đích (tức là viêm phổi, viêm tim, viêm dạ dày–ruột, viêm gan), tình trạng này thường xảy ra trong 1–6 tháng đầu sau ghép và có liên quan đến bệnh suất
+và tử vong cao. Ngoài ra, sự nhân lên tích cực của CMV có liên quan đến một số "tác động gián
+tiếp", bao gồm tăng tỷ lệ nhiễm vi khuẩn và nấm, tăng rối loạn chức năng mô ghép, bệnh mạch máu
+mô ghép, thải ghép cấp, và sau HCT là tăng bệnh ghép chống chủ (GVHD) cũng như tăng tỷ lệ tử
+vong liên quan đến ghép không do tái phát. Tránh bệnh CMV là một phần quan trọng của y học ghép tạng. Quá trình này bắt đầu từ việc lựa
+chọn người hiến tạng, vì tình trạng huyết thanh của cả người cho và người nhận là những yếu tố
+quyết định chính đến nguy cơ mắc bệnh. Trong SOT, nguy cơ cao nhất gặp ở người cho huyết thanh
+dương tính ghép cho người nhận huyết thanh âm tính (D+/R–). Trong bối cảnh này, có tới 50%
+người nhận có thể bị nhiễm virus máu sau khi ngừng dự phòng, trong đó ghép phổi, ruột non, tụy và
+ghép phối hợp thận–tụy có nguy cơ cao hơn. Sau HCT, nguy cơ cao nhất là ở những người nhận có
+huyết thanh dương tính (những người mang virus trong nhiều mô của họ) nhận tế bào gốc từ người
+cho có huyết thanh âm tính (D–/R+), trong đó 60–70% có thể phát triển nhiễm CMV máu. Khi có
+nhiều người hiến tạng sẵn có, việc tránh các cặp kết hợp tình trạng huyết thanh CMV nguy cơ cao là
+một phần của quá trình lựa chọn. Một khi ca ghép diễn ra, việc phòng ngừa bệnh CMV có thể đạt
+được bằng hai chiến lược khác nhau: dự phòng phổ quát hoặc xử trí đón đầu. Có hai chiến lược để
+phòng ngừa bệnh CMV sau ghép: dự phòng phổ quát (universal prophylaxis), trong đó mọi người
+nhận có nguy cơ cao được dùng thuốc kháng virus (thường là valganciclovir sau SOT hoặc
+letermovir sau allo-HCT) trong một khoảng thời gian quy ước (thường là 3–6 tháng sau SOT và 100
+ngày sau allo-HCT), hoặc xử trí đón đầu (preemptive management), trong đó CMV được theo dõi
+trong máu hằng tuần và bắt đầu điều trị kháng CMV khi phát hiện một mức tải lượng virus máu
+nhất định. Cần lưu ý rằng valganciclovir (một tiền chất của ganciclovir) có hoạt tính chống lại HSV
+và VZV, nhưng letermovir thì không, do đó nếu sử dụng letermovir, phải bổ sung acyclovir hoặc
+valaciclovir để dự phòng HSV/VZV. Mức tải lượng virus máu có thể dung nạp được khác nhau tùy
+thuộc vào loại ghép, thời điểm nhiễm trùng và các yếu tố khác làm tăng nguy cơ mắc bệnh CMV. Trong ghép máu dây rốn (umbilical cord blood, UCB) hoặc ghép đã loại bỏ tế bào T, mức tải lượng
+virus máu thấp hơn có thể đã kích hoạt việc điều trị, vì động học nhân lên của virus và nguy cơ tiến
+triển thành bệnh cơ quan đích có thể cao hơn đáng kể ở những bệnh nhân này. Các thử nghiệm ngẫu
+nhiên so sánh cả hai chiến lược chỉ mới được thực hiện sau allo-HCT, đối với ghép thận và ghép
+gan nhưng chưa có đối với SOT liên quan đến các cơ quan khác. Điều trị dự phòng và điều trị đón
+đầu dường như có hiệu quả tương tự nhau về tỷ lệ tử vong chung, và các trung tâm ghép tạng có thể
+lựa chọn một trong hai phương pháp dựa trên các cân nhắc như công tác hậu cần (phức tạp hơn với
+liệu pháp đón đầu) và chi phí (có khả năng cao hơn với letermovir). Điều trị nhiễm virus máu có ý
+nghĩa là bằng ganciclovir hoặc foscarnet. Cidofovir và maribavir kém hiệu quả hơn, và cidofovir có
+khả năng gây độc cao hơn. Ganciclovir và foscarnet được coi là có hiệu quả tương đương nhưng
+khác nhau về độc tính: ganciclovir có độc tính tủy xương đáng kể, còn foscarnet gây rối loạn điện
+giải thường không thể xử trí ở môi trường ngoại trú, cũng như gây độc tính trên thận. Nếu tải lượng
+virus máu tăng lên sau 2 tuần điều trị kháng virus tối ưu hoặc nếu không giảm, nhiễm trùng được
+coi là CMV "kháng trị" (refractory) hoặc "có khả năng kháng trị" (possibly refractory) tương ứng, và khuyến cáo xét nghiệm tìm đột biến kháng thuốc kháng virus. Thuốc kháng virus maribavir được
+FDA phê duyệt cho CMV kháng thuốc/kháng trị, nhưng hiệu quả của nó chỉ ở mức trung bình, với
+<20% bệnh nhân mắc CMV kháng thuốc/kháng trị duy trì được sự kiểm soát virus ở tuần thứ 16. Bệnh xâm lấn do CMV thay đổi tùy theo loại ghép. Sau allo-HCT, viêm phổi do CMV là nặng nề
+nhất, nhưng hiện nay ít gặp nhờ việc sử dụng dự phòng hoặc xử trí đón đầu. Tổn thương đường tiêu hóa (phổ biến nhất là viêm đại tràng do CMV, nhưng bất kỳ đoạn ruột nào
+cũng có thể bị ảnh hưởng) thường gặp hơn, một phần vì thời gian giữa nhiễm virus máu không triệu
+chứng và viêm đại tràng do CMV ngắn hơn. Sau SOT, sự tái hoạt CMV có thể bắt đầu ở cơ quan
+được ghép từ người cho có huyết thanh CMV dương tính (ví dụ: viêm phổi do CMV trong ghép
+phổi, viêm ruột trong ghép ruột non). Viêm gan, viêm võng mạc và hiếm hơn là tổn thương hệ thần
+kinh trung ương (CNS) (bệnh tủy, bệnh não) cũng có thể xảy ra. Tần suất theo dõi CMV sau khi hoàn thành dự phòng hoặc điều trị chưa được thiết lập rõ ràng. Nếu
+có sẵn, việc theo dõi miễn dịch, thông qua các xét nghiệm giải phóng interferon γ (IFN-γ) đặc hiệu
+CMV có bán trên thị trường nhằm phát hiện các tế bào T đặc hiệu CMV trong máu toàn phần, có
+thể cho phép định hướng chính xác hơn các chiến lược theo dõi và dự phòng. VIRUS EPSTEIN-BARR (EPSTEIN-BARR VIRUS)
+Hầu hết người lớn đều bị nhiễm EBV, loại virus tồn tại tiềm ẩn trong tế bào B. Khi một người cho
+có huyết thanh EBV dương tính hiến mô ghép cho người nhận có huyết thanh EBV âm tính (D+/R–
+), nhiễm EBV (phát hiện EBV trong máu hoặc huyết tương) rất phổ biến. Nhiễm EBV nguyên phát
+này có thể không có triệu chứng, biểu hiện bằng bệnh lý cơ quan đích như viêm gan hoặc viêm ruột, hoặc gây ra bệnh sốt giống tăng bạch cầu đơn nhân có hoặc không có hạch to, tế bào lympho không
+điển hình và viêm họng xuất tiết cấy âm tính. Rối loạn tăng sinh lympho sau ghép (PTLD) liên quan
+đến EBV là một nhóm không đồng nhất các hội chứng lâm sàng liên quan đến sự tăng sinh lympho
+không kiểm soát (thường là của tế bào B, nhưng các trường hợp PTLD tế bào diệt tự nhiên và tế bào
+T dương tính với EBV cũng xảy ra), dao động từ tăng sinh đa dòng đến u lympho thực sự có chứa
+các bất thường nhiễm sắc thể đơn dòng. Chẩn đoán đòi hỏi phải xét nghiệm mô học, có thể cho thấy
+sự tăng sinh đa hình thái hoặc đơn hình thái của tế bào B hoặc thậm chí là u lympho rõ ràng. Nguy
+cơ PTLD sau SOT lớn hơn ở những người nhận ghép có huyết thanh EBV âm tính, những người
+mắc nhiễm trùng nguyên phát qua mô ghép. Do đó, tình huống này phổ biến nhất ở người nhận
+ghép là trẻ em. Gánh nặng virus trong mô lympho của cơ quan được ghép dường như là một yếu tố
+nguy cơ của PTLD, trong đó người nhận ghép ruột non có nguy cơ cao nhất và ghép thận thấp nhất. PTLD dương tính với EBV thường gặp nhất trong năm đầu tiên sau SOT, nhưng tỷ lệ mắc PTLD
+muộn tăng lên sau 7–10 năm và có liên quan đến thời gian ức chế miễn dịch. PTLD muộn có thể
+biểu hiện dưới dạng u lympho CNS nguyên phát và bệnh lý đường tiêu hóa. Theo dõi tải lượng
+virus EBV và đánh giá hình ảnh học có thể hỗ trợ chẩn đoán sớm. Chụp cắt lớp phát xạ
+positron/chụp cắt lớp vi tính (PET/CT) hữu ích trong việc xác định sự liên quan của hạch bạch
+huyết hoặc bệnh lý cơ quan đích, từ đó cho phép sinh thiết mô đích để xác lập chẩn đoán. Trong
+SOT, giảm ức chế miễn dịch là chiến lược điều trị ban đầu được ưu tiên. Rituximab được khuyến
+cáo tiếp theo nếu các tế bào PTLD biểu hiện CD20. Hóa trị độc tế bào có thể cần thiết. Đối với các
+trường hợp kháng trị, liệu pháp miễn dịch nhận nuôi bằng tế bào T đặc hiệu EBV, bao gồm tế bào T
+thụ thể kháng nguyên khảm (CAR-T) và tế bào T được huấn luyện từ người cho thứ ba, chẳng hạn
+như tabelecleucel, đã được sử dụng. Tất cả người cho và người nhận đều phải được xét nghiệm
+huyết thanh học EBV trước khi ghép. Theo dõi đón đầu tải lượng virus EBV ở những người nhận
+SOT nguy cơ cao (EBV D+/R–) được đề xuất, và khuyến cáo giảm ức chế miễn dịch ở những bệnh
+nhân có nhiễm EBV máu. Việc ngừng ức chế miễn dịch có thể kích hoạt thải ghép. Các ngưỡng tải
+lượng virus cụ thể cần kích hoạt can thiệp vẫn chưa được thiết lập; có sự biến thiên đáng kể giữa
+các phòng xét nghiệm ngay cả với các xét nghiệm PCR EBV thương mại. Cần theo dõi nối tiếp
+bằng cùng một xét nghiệm (ví dụ: máu toàn phần hoặc huyết tương) và tại cùng một phòng xét
+nghiệm để thiết lập xu hướng. Tải lượng virus EBV tăng nhanh là một yếu tố nguy cơ đáng kể của
+PTLD. PTLD dương tính với EBV là một biến chứng sớm của allo-HCT, xảy ra trong 2–4 tháng đầu. Trong trường hợp này, virus thường hiện diện sẵn ở người nhận, và nguy cơ cao nhất ở cặp EBV
+D–/R+ và nguồn tế bào gốc từ máu dây rốn, mặc dù bất kỳ sự bất tương hợp D/R nào (D+/R− hoặc
+D−/R+) trong bối cảnh mô ghép đã loại bỏ tế bào T đều được công nhận là một nguy cơ đáng kể. Khuyến cáo ghép tương hợp EBV D/R bất cứ khi nào có thể. Tần suất chung là ~3%, dao động từ
+1% ở ghép từ người cho là anh chị em ruột phù hợp HLA đến lên tới 10% ở ghép UCB không cùng
+huyết thống. Nguy cơ phụ thuộc vào mức độ loại bỏ tế bào T vì chính chức năng tế bào T sau ghép
+(có nguồn gốc từ người cho) sẽ kiểm soát EBV. Việc xử trí tương tự như mô tả ở trên, với lưu ý
+rằng việc giảm ức chế miễn dịch sau allo-HCT có thể khó khăn hoặc không thể thực hiện được nếu
+có GVHD hiện diện và nếu người hiến tế bào gốc sẵn có và có EBV dương tính, việc truyền tế bào
+lympho từ người cho (truyền bạch cầu lympho của người cho) có thể là một chiến lược thành công, vì một tỷ lệ đáng kể trong kho tế bào T hướng chống lại EBV. Liệu pháp miễn dịch nhận nuôi có
+nguồn gốc từ người cho bằng tế bào T đặc hiệu EBV hoặc các tế bào T đặc hiệu EBV thương mại
+có sẵn, chẳng hạn như tabelecleucel, ngày càng được sử dụng như liệu pháp hàng thứ hai. POLYOMAVIRUS (POLYOMAVIRUSES)
+Polyomavirus đã được xác định là nguyên nhân thường gặp gây rối loạn chức năng mô ghép ở
+người nhận ghép thận. Virus BK (BKV) và virus JC (JCV) là những polyomavirus gây bệnh phổ
+biến nhất lây nhiễm cho người. BKV (phổ biến nhất) và JCV có liên quan đến viêm thận ống kẽ và
+bệnh thận, thường được gọi là bệnh thận liên quan đến polyomavirus (polyomavirus-associated
+nephropathy, PVAN). Hẹp niệu quản và viêm bàng quang xuất huyết cũng có thể xảy ra. Nhiễm
+BKV phổ biến nhất ở người nhận ghép thận. Tiểu ra virus (viruria) rất phổ biến, nhưng một số bệnh
+nhân phát triển nhiễm virus máu (viremia), và nếu không có can thiệp sẽ dẫn đến PVAN và mất mô
+ghép. Chẩn đoán giả định bệnh thận do BKV có thể được xác lập khi có rối loạn chức năng thận và
+nhiễm virus máu, nhưng thải ghép cấp và PVAN có thể cùng tồn tại và không thể phân biệt được
+trên lâm sàng. Chẩn đoán mô bệnh học xác định đòi hỏi phải nhận diện các thay đổi tế bào bệnh lý
+do virus và hóa mô miễn dịch đối với kháng nguyên SV40 hoặc phát hiện kháng nguyên đặc hiệu
+BKV trong mô. Giảm ức chế miễn dịch là nền tảng của điều trị. Theo dõi đón đầu tải lượng virus
+BKV có thể hỗ trợ phát hiện sớm nhiễm BK máu; tải lượng virus tăng cao có giá trị dự báo PVAN, và việc giảm ức chế miễn dịch cẩn thận có thể ngăn ngừa rối loạn chức năng thận và mất mô ghép. Nhiễm BKV sau allo-HCT đã được thảo luận trước đó, trong phần về các nhiễm trùng sớm sau
+HCT ở trên. Sau PVAN, bệnh não chất trắng đa ổ tiến triển (progressive multifocal leukoencephalopathy, PML)
+do nhiễm JCV tại CNS là bệnh lý phổ biến nhất do polyomavirus gây ra ở người nhận SOT, mặc dù
+ít gặp hơn đáng kể so với các bệnh nhân suy giảm miễn dịch khác, chẳng hạn như những người
+nhiễm HIV tiến triển. Chẩn đoán được xác lập dựa trên hội chứng thần kinh phù hợp, phát hiện
+phân tử virus JC trong dịch não tủy (CSF) và bằng chứng hình ảnh học của bệnh lý mất myelin. Giống như các nhiễm polyomavirus khác, không có liệu pháp kháng virus hiệu quả nào tồn tại, và
+việc giảm ức chế miễn dịch thường được áp dụng, với tỷ lệ đáp ứng chung kém. Các liệu pháp tế
+bào T định hướng đang được phát triển, và ức chế điểm kiểm soát miễn dịch (ví dụ: pembrolizumab)
+đã được sử dụng thành công trong một số trường hợp. NHIỄM NẤM (FUNGAL INFECTIONS)
+Nhiễm nấm xâm lấn là một biến chứng nhiễm trùng phổ biến ở người nhận ghép tạng. Các thuốc
+kháng nấm mới hơn và các phác đồ ức chế miễn dịch tiết kiệm corticosteroid đã làm giảm tỷ lệ mắc
+chung của nhiễm nấm xâm lấn và cải thiện kết cục. Nhiễm nấm Candida xâm lấn (invasive
+candidiasis) là nhiễm nấm xâm lấn phổ biến nhất ở người nhận SOT. Các nhiễm nấm khác như
+bệnh do Aspergillus xâm lấn, bệnh do Cryptococcus và các bệnh nấm nội địa cũng phổ biến. Trong
+HCT, việc dự phòng kháng nấm gần như phổ quát có hoạt tính chống lại Candida đã làm cho các
+nhiễm nấm sợi trở nên tương đối thường gặp hơn. Bệnh do *Candida* (Candidiasis) Nhiễm nấm Candida xâm lấn thường là một biến chứng sớm
+sau SOT. Thời gian nằm viện kéo dài, sử dụng thường xuyên kháng sinh phổ rộng, ống thông nội
+mạch, liệu pháp thay thế thận và bệnh nặng đều là các yếu tố nguy cơ làm tăng tỷ lệ mắc bệnh nấm
+Candida xâm lấn. Ngoài ra, bản chất phức tạp của các thủ thuật phẫu thuật ghép tạng ổ bụng làm
+tăng nguy cơ nhiễm nấm Candida xâm lấn. Ở người nhận ghép gan, nối ống mật chủ–hỗng tràng, truyền khối lượng lớn các chế phẩm máu tế bào (bao gồm tiểu cầu và khối hồng cầu), phẫu thuật lại
+và ghép lại đều là các yếu tố nguy cơ của nhiễm nấm Candida xâm lấn. Ghép tụy có dẫn lưu vào
+ruột và ghép ruột non đặc biệt dễ bị biến chứng nhiễm Candida máu hoặc nhiễm nấm Candida xâm
+lấn. Dự phòng kháng nấm có mục tiêu ở người nhận ghép gan, tụy và ruột non là thường quy và làm
+giảm tỷ lệ mắc bệnh nấm Candida xâm lấn. Tất cả các dạng nhiễm nấm Candida xâm lấn ở người nhận ghép tạng đều cần được điều trị kháng
+nấm, và các echinocandin là lựa chọn điều trị ban đầu, ngoại trừ trong bệnh lý CNS hoặc nhiễm trùng đường tiết niệu. Ngoài điều trị kháng nấm, việc kiểm
+soát nguồn nhiễm, chẳng hạn như rút ống thông và dẫn lưu cơ học các ổ tụ dịch ở bụng hoặc vết mổ, là nền tảng để điều trị thành công. Người nhận ghép phổi có nguy cơ mắc bệnh xâm lấn tại vị trí
+miệng nối khí quản, có thể dẫn đến rò miệng nối. Phình mạch do nấm (mycotic aneurysms) ở mạch
+máu chính của mô ghép có nguy cơ vỡ cao và thường là một DDI hoặc do nhiễm bẩn dịch bảo quản. Chẩn đoán sớm và điều trị nội khoa cũng như phẫu thuật tích cực là không thể thiếu đối với sự sống
+còn chung. *Aspergillus* và các nấm sợi khác Bệnh do Aspergillus phổi xâm lấn (invasive pulmonary
+aspergillosis) là nhiễm nấm sợi xâm lấn phổ biến nhất ở người nhận ghép tạng và là nhiễm nấm
+xâm lấn phổ biến nhất nói chung ở người nhận ghép phổi. Sự cư trú của Aspergillus spp. ở đường
+thở và mô ghép rất phổ biến, nhưng bệnh xâm lấn cũng vậy. Người nhận ghép phổi gặp toàn bộ phổ
+bệnh lý của Aspergillus spp., bao gồm viêm khí–phế quản, nhiễm trùng miệng nối phế quản, bệnh
+do Aspergillus phổi xâm lấn và bệnh lan tỏa. Viêm khí–phế quản và nhiễm trùng miệng nối phế
+quản được đặc trưng bởi tình trạng loét và xâm lấn sụn. Sự lan tỏa, bao gồm cả lên não, có thể xảy
+ra và cần được loại trừ ở tất cả người nhận ghép tạng. Các yếu tố nguy cơ là ghép một phổi, ghép
+phổi do xơ nang, thiếu máu cục bộ đường thở, thải ghép kèm tăng cường ức chế miễn dịch và rối
+loạn chức năng mô ghép phổi mạn tính (CLAD). Các yếu tố nguy cơ đối với bệnh do Aspergillus
+xâm lấn (invasive aspergillosis, IA) ở các SOT khác bao gồm nhiễm và mắc bệnh CMV cũng như
+mức độ ức chế miễn dịch, chẳng hạn như dùng corticosteroid liều cao điều trị thải ghép. Ghép lại và
+suy gan hoặc suy thận–gan [?] sau ghép, cũng như giảm bạch cầu trung tính kéo dài, làm tăng nguy
+cơ chung của IA. Dự phòng kháng nấm sợi có mục tiêu ở những đối tượng có nguy cơ cao mắc IA được khuyến cáo. Theo dõi galactomannan (GMN) huyết thanh không có giá trị tốt ở người nhận SOT. Xét nghiệm
+GMN dịch rửa phế quản–phế nang (BAL) có mục tiêu và GMN huyết thanh được ưu tiên hơn khi
+có nghi ngờ bệnh xâm lấn. Chụp cắt lớp vi tính (CT) có thể hỗ trợ chẩn đoán sớm IA. Các phát hiện
+trên CT rất đa dạng (Hình 148-1). Trong khi các nốt phổi đặc, giới hạn rõ, đôi khi có dấu hiệu
+quầng sáng (halo sign), là đặc trưng ở bệnh nhân mắc bệnh lý ác tính huyết học, người nhận SOT
+thường biểu hiện với các phát hiện phổi không đặc hiệu hơn như thâm nhiễm phế nang và trung tâm
+tiểu thùy, và dấu hiệu quầng sáng hầu như không bao giờ thấy. Mặc dù được chẩn đoán và điều trị
+sớm, tỷ lệ tử vong liên quan đến IA vẫn cao. Các nhiễm nấm sợi khác ở SOT ít gặp hơn nhưng phổ
+biến hơn đáng kể so với quần thể không ghép tạng. Bệnh do Aspergillus sau HCT là một biến chứng của giảm bạch cầu trung tính kéo dài hoặc việc sử
+dụng corticosteroid liều cao để điều trị GVHD. Dự phòng bằng posaconazole thường được sử dụng
+ở những bệnh nhân dùng >0,5 mg/kg prednisone mỗi ngày hoặc đang được điều trị GVHD bằng hai
+thuốc ức chế miễn dịch trở lên. Một số phương pháp điều trị mới hơn cho GVHD, chẳng hạn như
+ibrutinib và ruxolitinib, dường như làm tăng đáng kể nguy cơ mắc IA. Biểu hiện không đặc hiệu với
+khó thở, ho và đau ngực. Sốt có thể vắng mặt. Tình trạng thiếu biểu hiện nhiễm độc toàn thân
+thường gặp trong các nhiễm nấm sợi. Việc xác lập chẩn đoán chính xác là thiết yếu, vì hầu hết các
+nhiễm nấm sợi có thể có biểu hiện tương tự nhau, và độ nhạy cảm với thuốc kháng nấm thay đổi
+đáng kể giữa các loại nấm sợi. Bệnh do *Cryptococcus* (Cryptococcosis) Với tình trạng ức chế miễn dịch kéo dài, người nhận
+SOT có nguy cơ nhiễm và mắc bệnh do Cryptococcus. Bệnh có xu hướng xảy ra muộn hơn sau
+SOT, với hầu hết các trường hợp xảy ra trong khoảng từ 1 đến 3 năm sau ghép. Biểu hiện sớm hơn
+nên cảnh giác với khả năng nhiễm Cryptococcus có nguồn gốc từ người cho. Bệnh gan tiến triển là
+một yếu tố nguy cơ của bệnh do Cryptococcus, và người nhận ghép gan có thể biểu hiện sớm hơn
+sau ghép, đặc biệt nếu tình trạng thay đổi tri giác quanh thời điểm ghép được quy cho bệnh não gan
+nhưng chưa hoàn thành thăm dò vi sinh. Các biểu hiện khác bao gồm sẩn da hoặc viêm mô tế bào, viêm phổi và các nốt phổi không triệu chứng hoặc ít triệu chứng. Cả Cryptococcus neoformans và
+Cryptococcus gattii đều là những tác nhân gây bệnh đã biết ở người nhận SOT. Xét nghiệm kháng
+nguyên Cryptococcus huyết thanh cho phép chẩn đoán sớm không xâm lấn nhưng đòi hỏi mức độ
+nghi ngờ cao. Ở bệnh nhân có bệnh lý CNS, cả kháng nguyên Cryptococcus trong huyết thanh và
+trong dịch não tủy (CSF) đều cực kỳ hữu ích trong chẩn đoán sớm bệnh do Cryptococcus. Khi đánh
+giá những bệnh nhân có thay đổi tri giác kèm theo hoặc không kèm sốt hoặc có bệnh do
+Cryptococcus ngoài CNS, bệnh nhân nên được chọc dò tủy sống có đo áp lực mở CSF, cũng như
+đếm tế bào và nuôi cấy. Các xét nghiệm này hữu ích cho việc chẩn đoán tổn thương CSF, nhưng
+cũng để đánh giá đáp ứng điều trị thích hợp. Không khuyến cáo theo dõi kháng nguyên
+Cryptococcus để xác định thời gian điều trị vì nó có thể tồn tại dai dẳng mặc dù đã khỏi bệnh về
+mặt vi sinh và lâm sàng. Hội chứng viêm phục hồi miễn dịch (immune reconstitution inflammatory
+syndrome) đã được mô tả ở người nhận SOT khi giảm liều ức chế miễn dịch quá nhanh trong viêm
+màng não do Cryptococcus và có thể dẫn đến làm nặng thêm các triệu chứng ban đầu mặc dù đã
+sạch mầm bệnh về mặt vi sinh. Bệnh do Cryptococcus ít gặp hơn sau allo-HCT, có lẽ do việc sử
+dụng phổ biến dự phòng kháng nấm. Các bệnh nấm nội địa (Endemic Mycoses) Người nhận SOT chỉ đứng sau những người nhiễm
+HIV tiến triển về nguy cơ mắc các bệnh nấm nội địa lan tỏa. Do tính chất lưu hành toàn cầu, bệnh
+do Histoplasma (histoplasmosis) là phổ biến nhất, nhưng bệnh do Coccidioides lan tỏa, đặc biệt là
+bệnh lý CNS, có liên quan đến tỷ lệ tử vong cao hơn, và những bệnh nhân sống sót thường cần điều
+trị kháng nấm suốt đời. Các thể xâm lấn của tất cả các bệnh nấm nội địa đều đã được mô tả ở người
+nhận ghép tạng. *Pneumocystis jirovecii* Viêm phổi do Pneumocystis jirovecii (PJP) là một biến chứng quan trọng
+của SOT và allo-HCT, và dự phòng sớm sau ghép được sử dụng thường quy. Nhiễm trùng đột phá
+ít gặp nếu bệnh nhân đang dùng TMP-SMX nhưng có thể gặp với các thuốc dự phòng hàng thứ hai
+như pentamidine khí dung hoặc atovaquone. Người nhận ghép phổi mang nguy cơ nhiễm trùng suốt
+đời. Khó thở cấp tính hoặc bán cấp, kèm theo giảm oxy máu đáng kể, là biểu hiện phổ biến nhất. Các thay đổi trên chẩn đoán hình ảnh có thể kín đáo và không tương xứng với mức độ giảm oxy
+máu, với chênh áp oxy phế nang–động mạch rộng. Nhiều biểu hiện hình ảnh học đã được mô tả, nhưng phổ biến nhất là hình ảnh kính mờ (ground-glass opacities). Các nốt và các tổn thương không
+điển hình
+### Hình 148-1: Các phát hiện trên chẩn đoán hình ảnh thường không đặc hiệu ở người nhận ghép
+[c148_01]
+tạng.
+ A. Nhiễm Nocardia 3 tháng sau ghép thận ở một bệnh nhân không được dùng trimethoprim- sulfamethoxazole. Chọc hút bằng kim nhỏ chỉ cho thấy hoại tử, nhưng dịch rửa phế quản–phế
+nang (BAL) mọc Nocardia cyriacigeorgica.  B. Bệnh lao 3 tháng sau ghép tim ở một bệnh nhân đã biết nhiễm lao tiềm ẩn và đang được dự
+phòng bằng isoniazid. Chủng Mycobacterium tuberculosis phân lập được kháng với isoniazid.  C. Bệnh do Aspergillus ở một bệnh nhân giảm bạch cầu trung tính được ghép tế bào gốc tạo
+máu dị sinh để điều trị bệnh bạch cầu dòng tủy cấp. Dịch BAL dương tính với galactomannan,
+nhưng nuôi cấy âm tính. Nấm sợi này sau đó được xác định là Aspergillus không phải fumigatus
+bằng giải trình tự thế hệ mới từ mẫu bệnh phẩm phẫu thuật. các tổn thương đông đặc cũng đã được mô tả, đặc biệt ở những bệnh nhân dùng các thuốc dự phòng
+kém hiệu quả hơn, chẳng hạn như pentamidine dạng hít hoặc atovaquone. Hầu hết bệnh nhân mắc
+PJP có tăng β-d-glucan trong huyết thanh. Chẩn đoán xác định được thiết lập bằng cách phát hiện
+thể hoạt động (trophozoite) của Pneumocystis trong mẫu bệnh phẩm hô hấp từ đờm kích thích, dịch
+rửa phế quản-phế nang (BAL), hoặc sinh thiết phổi, nhưng soi kính hiển vi có độ nhạy thấp, và
+ngày càng có xu hướng dùng PCR trong dịch BAL làm phương thức chẩn đoán được lựa chọn. Kết
+quả PCR dương tính cần được biện giải về mặt lâm sàng vì một số bệnh nhân có thể chỉ mang mầm
+bệnh (colonized). Trong quá trình điều trị, một tình trạng giống hội chứng viêm phục hồi miễn dịch
+(IRIS) có thể xảy ra, do đó việc giảm liều thuốc ức chế miễn dịch thường không được khuyến cáo ở
+những người nhận ghép mới được chẩn đoán PJP. Việc sử dụng corticosteroid bổ trợ ở bệnh nhân
+không nhiễm HIV mắc PJP nặng vẫn còn gây tranh cãi. Nhiễm khuẩn Mycobacteria (Mycobacterial Infections)
+*Mycobacterium tuberculosis*
+Bệnh lao (TB) vẫn là một thách thức lớn và mối đe dọa sức khỏe cộng đồng ở người nhận ghép tạng. Tỷ lệ mắc TB hoạt động ở người nhận ghép tạng đặc (SOT) ước tính cao hơn 20–75 lần so với dân
+số chung. Tỷ lệ mắc thay đổi đáng kể giữa các khu vực địa lý và nhóm sắc tộc khác nhau. Hầu hết
+các trường hợp xảy ra trong khoảng từ 6 đến 12 tháng sau ghép và có liên quan đến tỷ lệ tử vong rất
+cao; nhiều trường hợp khác dẫn đến mất mảnh ghép. TB lây truyền từ người hiến cũng đã được ghi
+nhận rõ ràng sau SOT, và những trường hợp này có thể biểu hiện sớm hơn sau ghép. Ngược lại, TB
+sau ghép tế bào gốc tạo máu (HCT) tương đối ít gặp và biểu hiện sớm trong năm đầu tiên sau ghép
+tế bào gốc tạo máu đồng loài (allo-HCT). Ở những vùng có tỷ lệ lưu hành trung bình hoặc cao, các
+ca TB hoạt động thường phát triển nhất từ sự tái hoạt của các ổ nhiễm trùng cũ, nhưng nhiễm trùng
+nguyên phát sau ghép cũng có thể xảy ra. Bệnh lan tỏa khá phổ biến, và sốt là triệu chứng khởi phát
+thường gặp nhất (>90%). Ở những bệnh nhân chỉ có tổn thương phổi, sốt xuất hiện ở khoảng ~60%
+trường hợp. Tổn thương ở mọi cơ quan và các biểu hiện không điển hình đều đã được báo cáo
+(Hình 148-1). Các dữ liệu chất lượng cao về sự phối hợp thuốc tối ưu và thời gian điều trị ở người nhận ghép tạng
+hiện vẫn còn thiếu. Các quyết định dựa trên loạt ca bệnh, khuyến cáo dành cho dân số chung và các
+đối tượng suy giảm miễn dịch khác như người sống chung với HIV, và ý kiến chuyên gia. Hầu hết
+các trường hợp cần điều trị 6–9 tháng, nhưng trong bệnh lan tỏa có tổn thương hệ thần kinh trung
+ương (CNS), TB ngoài phổi, TB tạo hang, hoặc cấy dương tính sau 2 tháng điều trị, thời gian điều
+trị được khuyến cáo là 12–18 tháng. Liệu pháp dùng thuốc hằng ngày được khuyến cáo thay vì
+dùng ngắt quãng, do có các tín hiệu về tỷ lệ tái phát cao hơn khi dùng ngắt quãng và lo ngại về nồng
+độ thuốc ức chế miễn dịch kém ổn định do tương tác thuốc–thuốc, cuối cùng có thể dẫn đến tỷ lệ
+thải ghép hoặc mất mảnh ghép cao hơn. Các phác đồ có chứa rifamycin được ưu tiên cho mọi thể
+TB nhờ hoạt tính diệt khuẩn mạnh của các phác đồ này. Rifampin, loại rifamycin được sử dụng
+nhiều nhất, là chất cảm ứng mạnh enzyme cytochrome P450, làm tăng chuyển hóa của nhiều thuốc, bao gồm thuốc ức chế calcineurin (cyclosporine và tacrolimus), thuốc ức chế mTOR (sirolimus và
+everolimus), và corticosteroid; việc sử dụng thuốc này thường xuyên liên quan đến thải ghép cấp. Điều trị dựa trên rifampin cực kỳ khó khăn. Mặc dù có ít kinh nghiệm hơn với việc sử dụng
+rifabutin và thuốc này không sẵn có trên toàn cầu, rifabutin là chất cảm ứng cytochrome P450 yếu
+hơn, và các tương tác thuốc dễ kiểm soát hơn đáng kể so với rifampin. Các phác đồ điều trị không
+chứa rifamycin khác có thể được sử dụng ở người nhận ghép tạng để tránh tương tác thuốc–thuốc;
+tuy nhiên, khi không sử dụng rifamycin, không nên áp dụng các liệu trình ngắn hơn (6–9 tháng). Việc sử dụng rifamycin cũng rất được mong muốn ở những bệnh nhân mắc bệnh nặng, lan tỏa hoặc
+tạo hang. Phác đồ điều trị ban đầu nên tuân theo các khuyến cáo tại địa phương dựa trên mô hình
+kháng thuốc tại chỗ và điều chỉnh theo dữ liệu kháng sinh đồ hiện có. Các thuốc kháng lao mới hơn
+chưa được nghiên cứu ở người nhận ghép tạng nhưng đầy hứa hẹn. Việc giảm các liệu pháp ức chế
+miễn dịch, vốn giúp kiểm soát nhiễm trùng, cần được thực hiện chậm rãi nếu có thể, vì IRIS là một
+biến chứng đã được biết rõ của bệnh lý do mycobacteria. Nếu các triệu chứng xấu đi khi giảm ức
+chế miễn dịch, cần nghĩ đến IRIS. Phòng ngừa TB sau ghép dựa vào việc xác định đầy đủ những người có nguy cơ tái hoạt hoặc người
+nhận tạng từ người hiến có nhiễm lao tiềm ẩn (LTBI) và điều trị LTBI. Sàng lọc dựa trên các phơi
+nhiễm dịch tễ học đã biết và thăm dò đáp ứng miễn dịch của cá nhân đối với kháng nguyên TB. Có
+hai phương pháp sẵn có để sàng lọc phơi nhiễm TB trước đó (để biết thêm thông tin, xem Chương
+183), xét nghiệm da tuberculin (TST) và xét nghiệm giải phóng IFN-γ (IGRA); cả hai xét nghiệm
+đều kém nhạy hơn ở vật chủ suy giảm miễn dịch. Ở ứng viên hoặc người nhận ghép tạng, kết quả
+TST >5 mm phù hợp với LTBI. Bệnh nhân có tiền sử tiêm vắc-xin bacillus Calmette-Guérin dương
+tính có thể có kết quả TST dương tính do tiêm chủng trước đó. Ở những bệnh nhân này, IGRA được
+ưu tiên hơn. Bệnh thận giai đoạn cuối, bệnh gan giai đoạn cuối, và tiền sử dùng hóa trị liệu trước đó
+đều là các yếu tố nguy cơ đã biết rõ có thể dẫn đến kết quả TST âm tính giả hoặc kết quả không xác
+định trong xét nghiệm IGRA. Ở những bệnh nhân có kết quả không xác định, quyết định điều trị
+LTBI nên được đưa ra trên lâm sàng, tùy theo các yếu tố nguy cơ dịch tễ học dựa trên tiền sử. Ở
+những bệnh nhân có TST âm tính, nên thực hiện TST lần thứ hai sau khoảng 2 tuần để tìm hiệu ứng
+tăng cường (booster effect). Xét nghiệm IGRA có thể được thực hiện sau một kết quả TST âm tính
+ban đầu ở những người có nguy cơ. Ở những bệnh nhân có bằng chứng LTBI qua TST hoặc IGRA, cần loại trừ TB hoạt động trước khi tiến hành ghép. Người hiến sống nên trải qua quy trình sàng lọc
+tương tự như người nhận. TST và IGRA có thể không thực hiện được ở người hiến chết não; do đó, nguy cơ nên được đánh giá dựa trên khai thác tiền sử chi tiết từ gia đình người hiến về bệnh TB
+hoạt động hoặc tiềm ẩn trước đó và bất kỳ điều trị nào đã nhận cùng với chẩn đoán hình ảnh ngực. Tất cả người nhận ghép tạng có LTBI đều nên được điều trị. Cần cân nhắc thời gian chờ đến khi
+ghép, tương tác thuốc–thuốc với các điều trị đang diễn ra, và các độc tính tiềm ẩn. Ở những bệnh
+nhân mà ca ghép khó có thể diễn ra trong ít nhất 4–6 tháng tới, các liệu trình ngắn hơn được đề xuất
+(ví dụ, rifampin trong 4 tháng hoặc isoniazid phối hợp rifapentine trong 12 tuần). Nếu ca ghép có
+khả năng diễn ra sớm hơn, isoniazid trong 9 tháng được khuyến cáo. Khi có thể, LTBI nên được
+điều trị trước khi ghép; tuy nhiên, không nên trì hoãn ca ghép chỉ để hoàn thành điều trị. Đối với
+ứng viên ghép gan hoặc ứng viên HCT đang nhận hóa trị liệu, việc điều trị trước khi ghép gặp nhiều
+thách thức do nguy cơ độc gan tiềm ẩn hoặc tương tác thuốc–thuốc đáng kể. Ở những bệnh nhân
+này, có thể an toàn hơn khi bắt đầu điều trị sau ghép một khi chức năng gan đã bình thường hóa
+hoặc phác đồ điều kiện hóa (conditioning regimen) đã hoàn tất. Người nhận SOT đã nhận tạng từ
+người hiến chưa được điều trị có LTBI đã biết cũng nên được điều trị. Nếu người hiến sống có
+LTBI, việc điều trị cho người hiến nên ưu tiên dựa trên nguy cơ tiến triển thành TB hoạt động của
+họ theo hướng dẫn quốc gia về điều trị LTBI. Mycobacteria không điển hình (Nontuberculous Mycobacteria)
+Mycobacteria không điển hình (NTM) có mặt khắp nơi trong môi trường, và một số loài là tác nhân
+gây bệnh cơ hội quan trọng ở người. Người nhận ghép tạng có nguy cơ cao nhiễm NTM. Phổi là vị
+trí nhiễm trùng thường gặp nhất và là cơ quan thường bị định cư (colonized) nhất. Bệnh do NTM có
+thể được chia thành nhiễm trùng phổi, lan tỏa, nhiễm trùng liên quan đến catheter và thiết bị điện tử
+cấy ghép tim mạch, nhiễm trùng sâu tại vị trí phẫu thuật, và nhiễm trùng da và mô mềm (SST). Người nhận ghép phổi, tiếp theo là người nhận ghép tim, có nguy cơ cao nhất mắc bệnh NTM sau
+ghép. Vì bệnh phổi cấu trúc làm tăng nguy cơ định cư, người nhận allo-HCT mắc bệnh ghép chống
+chủ mạn tính (cGVHD) ở phổi cũng có nguy cơ. Ứng viên ghép phổi mắc bệnh xơ nang hoặc bệnh
+phổi tắc nghẽn mạn tính có nguy cơ cao bị định cư hoặc nhiễm NTM, và việc phân lập được NTM
+trước ghép có liên quan đến tăng nguy cơ mắc bệnh NTM sau ghép. Bệnh NTM có liên quan đến
+tăng tỷ lệ tử vong và rối loạn chức năng mảnh ghép phổi mạn tính (CLAD). Các nhiễm trùng
+thường gặp nhất là do Mycobacterium abscessus và phức hợp M. avium. Chẩn đoán bệnh NTM từ
+các vị trí không vô trùng, đặc biệt là đường hô hấp, có thể là một thách thức. Sự xác nhận giá trị của
+các tiêu chuẩn được đề xuất cho chẩn đoán thường quy NTM phổi ở người có miễn dịch bình
+thường hiện còn thiếu ở người nhận ghép tạng; tuy nhiên, các tiêu chuẩn này cung cấp một khung
+tham chiếu hữu ích cho việc chẩn đoán NTM phổi ở người nhận ghép tạng. Ở người nhận ghép phổi, ngưỡng chỉ định điều trị nhiễm trùng nên thấp hơn, do tỷ lệ nhiễm trùng cao, nguy cơ lan tỏa thứ
+phát, hoặc tiến triển thành CLAD. Điều trị NTM phức tạp và thường bị ảnh hưởng bởi tương tác
+thuốc–thuốc và độc tính của thuốc. Việc định danh đến mức độ loài là cần thiết để thiết kế phác đồ
+điều trị. Để biết các chiến lược điều trị chi tiết, bạn đọc được giới thiệu
+đến Chương 185 và các hướng dẫn của Hiệp hội Lồng ngực Hoa Kỳ/Hiệp hội Lồng ngực Anh
+(American Thoracic Society/British Thoracic Society). Thời gian điều trị nên được định hướng theo
+từng bệnh cảnh lâm sàng cụ thể; nhiễm trùng SST khu trú đòi hỏi thời gian điều trị ngắn hơn, trong
+khi NTM phổi hoặc lan tỏa cần ít nhất 1 năm (thường dài hơn). Tất cả bệnh nhân nhiễm NTM trước ghép nên bắt đầu điều trị trước khi ghép. Sàng lọc thường quy
+nhiễm NTM ở ứng viên ghép phổi được khuyến cáo, và những người được phát hiện có định cư
+hoặc nhiễm trùng nên được điều trị, lý tưởng nhất là ít nhất 3 tháng trước khi tiến hành ghép. Các
+NTM mọc nhanh, đặc biệt là M. abscessus, có liên quan đến nguy cơ cao nhiễm trùng sâu tại vị trí
+phẫu thuật và thường xuyên có tổn thương xương. Phác đồ điều trị nên dựa trên định danh loài và
+kháng sinh đồ khi thích hợp, cũng như sự ổn định của bệnh trước ghép và khả năng dung nạp phác
+đồ đã thiết kế. Theo dõi nồng độ thuốc điều trị có thể giúp giảm độc tính. Ghép phổi hai bên được
+ưu tiên ở những người đã bị định cư hoặc nhiễm NTM trước ghép. Bất chấp các biện pháp này, nguy cơ nhiễm trùng sau ghép vẫn cao, và bệnh nhân cần được tư vấn về nguy cơ này. Một số suy giảm miễn dịch nguyên phát (PID) dẫn đến dễ mắc nhiễm trùng mycobacteria biểu hiện
+bằng NTM hoặc TB lan tỏa. Nếu không thay thế thành công hệ miễn dịch bị thiếu hụt thông qua
+allo-HCT, những nhiễm trùng này rất khó điều trị. Quản lý các nhiễm trùng này rất thách thức; cần
+điều trị kháng sinh tích cực trước, trong và sớm sau ghép. Lý tưởng nhất là tình trạng nhiễm trùng
+và đáp ứng viêm đi kèm nên được kiểm soát một phần trước khi ghép, điều này thường đòi hỏi ít
+nhất 3 tháng điều trị trước khi bắt đầu phác đồ điều kiện hóa. Tương tác thuốc–thuốc và độc tính
+thuốc trong giai đoạn chu phẫu và sau ghép là một thách thức. Trong vài tháng đầu sau khi mọc
+mảnh ghép (engraftment), các hiện tượng giống IRIS thường gặp ở những bệnh nhân đang được
+điều trị nhiễm trùng mycobacteria hoạt động tại thời điểm ghép. Chẩn đoán xác định IRIS là một
+thách thức, vì không có tiêu chuẩn chẩn đoán rõ ràng cho bệnh lý này. Kinh điển, có sự nặng lên
+của các triệu chứng hoặc hình ảnh học tại vị trí nhiễm trùng trước đó trùng hợp với việc giảm liều
+thuốc ức chế miễn dịch. Quản lý thỏa đáng đòi hỏi tiếp tục điều trị nhiễm trùng nền, và tăng cường
+thuốc ức chế miễn dịch hoặc liệu pháp kháng viêm. Một khi các triệu chứng đã được kiểm soát,
+việc giảm liều ức chế miễn dịch nên được thực hiện chậm rãi, có tính đến các độc tính tiềm ẩn khác
+của liệu pháp ức chế miễn dịch kéo dài và nguy cơ mắc các nhiễm trùng cơ hội khác. Bệnh do Nocardia (Nocardiosis)
+Nocardia là một trực khuẩn gram dương hiếu khí có trong đất, chủ yếu gây nhiễm trùng ở người
+suy giảm miễn dịch. Vi khuẩn thường xâm nhập nhất qua đường hít, mặc dù sự lây nhiễm qua da
+cũng xảy ra (điển hình với Nocardia braziliensis). Biểu hiện lâm sàng thay đổi từ cấp tính với sốt, ho và khó thở, đến bán cấp hoặc mạn tính với đổ mồ hôi đêm và sụt cân. Các phát hiện trên hình
+ảnh học thường là các nốt đặc, đôi khi có tạo hang, nhưng nhiều dạng thâm nhiễm phổi khác nhau
+có thể gặp (Hình 148-1). Lan tỏa đến CNS xảy ra ở 25% số ca và thường không có triệu chứng. Chụp MRI não được khuyến cáo ở tất cả bệnh nhân nhiễm Nocardia để loại trừ áp xe não. Độ nhạy
+cảm kháng sinh có thể được dự đoán dựa trên định danh loài, nhưng việc này có thể mất thời gian. Tất cả các loài Nocardia đều nhạy cảm với linezolid, do đó kháng sinh này có thể được dùng theo
+kinh nghiệm cho đến khi có kết quả định danh và kháng sinh đồ. Hầu hết các chủng phân lập cũng
+nhạy cảm với TMP-SMX, amikacin, và imipenem hoặc meropenem. Phối hợp từ hai kháng sinh trở
+lên và thời gian điều trị kéo dài (thường 6–12 tháng) được nhiều chuyên gia khuyến cáo, nhưng các
+thử nghiệm so sánh hiện chưa có sẵn. Phòng ngừa nhiễm trùng ở người nhận ghép tạng (Prevention of Infections in
+Transplant Recipients)
+Có ba cách tiếp cận khác nhau và bổ trợ cho nhau để phòng ngừa nhiễm trùng sau ghép: giảm thiểu
+phơi nhiễm (thay đổi lối sống), tiêm chủng, và hóa dự phòng. Vệ sinh tay và tránh tiếp xúc với
+người bệnh là một số biện pháp hiệu quả nhất để tránh nhiễm trùng. Các thay đổi lối sống được đề
+xuất khác bao gồm các khuyến cáo về an toàn thực phẩm và nước uống, cụ thể là đảm bảo nước
+uống an toàn, tránh trứng và thịt sống hoặc nấu chưa chín kỹ, và gọt vỏ hoặc rửa kỹ trái cây và rau
+củ. Sở thích cá nhân và thú cưng là những thành phần quan trọng của quá trình phục hồi chức năng
+lành mạnh sau ghép, nhưng một số khuyến cáo cụ thể có thể giúp các hoạt động này an toàn hơn và
+giảm nguy cơ nhiễm trùng. Ví dụ như tránh làm vườn, chăm sóc cảnh quan, và
+Bảng 148-3: Các phác đồ dự phòng thường dùng để giảm nguy cơ nhiễm trùng ở người nhận
+ghép tạng
+## YẾU TỐ NGUY CƠ TÁC NHÂN THUỐC DỰ PHÒNG XÉT NGHIỆM (CÁC
+XÉT NGHIỆM)ᵃ Giảm bạch cầu trung tính, viêm niêm mạc
+Candida Fluconazole Candida là một phần của hệ vi sinh vật đường tiêu hóa
+bình thường; mọi người có
+tổn thương tính toàn vẹn
+niêm mạc đều có nguy cơ
+Giảm bạch cầu trung tính
+kéo dài, corticosteroid liều
+cao, tăng cường ức chế miễn
+dịch
+Aspergillus và các nấm mốc
+khác
+Posaconazole Xét nghiệm máu (GMN, β- d-glucan) kém nhạy hơn nếu
+đang dùng triazole và luôn
+âm tính trong bệnh nấm
+mucor (mucormycosis)
+Du lịch đến hoặc cư trú tại
+khu vực có nguy cơ nhiễm
+nấm lưu hành địa phương đã
+biết
+Histoplasma, Blastomyces, Coccidioides, Talaromyces marnef ei
+Cân nhắc triazole trong bối
+cảnh đánh giá lâm sàng và xét nghiệm
+Chẩn đoán hình ảnh ngực, xét nghiệm kháng nguyên, huyết thanh học
+Viêm gan B mạn tính HBV Entecavir Huyết thanh học HBV, HBV DNA
+Viêm gan C mạn tính HCV Không dùng dự phòng; điều
+trị để đạt đáp ứng virus bền
+vững
+Huyết thanh học HCV, HCV RNA
+## YẾU TỐ NGUY CƠ TÁC NHÂN THUỐC DỰ PHÒNG XÉT NGHIỆM (CÁC
+XÉT NGHIỆM)ᵃ Các herpesvirus tiềm ẩn HSV, VZV, hiệu quả thấp
+hơn đáng kể đối với CMV, EBV
+Acyclovir hoặc valacyclovir Xét nghiệm huyết thanh học
+## cho HSV, VZV, CMV, HHV-6, EBV, KSHV
+## (HHV-8); PCR
+(Herpesvirus tiềm ẩn —
+tiếp)
+CMV Letermovir (kinh nghiệm
+nhiều hơn trong HCT) hoặc valganciclovir (có hoạt tính
+chống HSV và VZV)
+Phơi nhiễm (ổ chứa chưa rõ)
+hoặc định cư
+Pneumocystis jirovecii Trimethoprim- sulfamethoxazole (TMP- SMX)
+Lựa chọn hàng hai: dapsone, pentamidine, atovaquone
+Ký sinh trùng Toxoplasma gondii
+Strongyloides stercoralis TMP-SMX hoặc
+atovaquone cho toxoplasma
+Ivermectin cho
+Strongyloides Xét nghiệm huyết thanh học
+cho Toxoplasma và
+Strongyloides LTBI Mycobacterium tuberculosis Isoniazid hoặc rifampin ở
+bệnh nhân có chuyển đổi
+huyết thanh gần đây, hình
+ảnh học ngực dương tính, hoặc phơi nhiễm gần đây đã
+biết và chưa từng điều trị
+trước đó, sau khi đã loại trừ
+TB hoạt động
+TST và/hoặc IGRA; nếu
+không xác định, đánh giá
+lâm sàng về phơi nhiễm và nguy cơ
+ᵃXét nghiệm huyết thanh học, TST và IGRA có thể kém tin cậy hơn sau ghép. Từ viết tắt: CMV, cytomegalovirus; EBV, Epstein-Barr virus; GI, đường tiêu hóa (gastrointestinal);
+GMN, galactomannan; HBV, virus viêm gan B (hepatitis B virus); HCT, ghép tế bào gốc tạo máu
+(hematopoietic stem cell transplantation); HCV, virus viêm gan C (hepatitis C virus); HHV, herpesvirus ở người (human herpesvirus); HSV, virus herpes simplex (herpes simplex virus); IGRA, xét nghiệm giải phóng interferon γ (interferon γ release assay); KSHV, herpesvirus liên quan đến
+sarcoma Kaposi (Kaposi’s sarcoma–associated herpesvirus); LTBI, nhiễm lao tiềm ẩn (latent TB
+infection); PCR, phản ứng chuỗi polymerase (polymerase chain reaction); TB, bệnh lao
+(tuberculosis); TST, xét nghiệm da tuberculin (tuberculin skin test); VZV, virus thủy đậu-zona
+(varicella-zoster virus). công trường xây dựng hoặc phải mang trang bị bảo hộ nếu không thể tránh được. Sử dụng khẩu
+trang trong các tình huống tiếp xúc có nguy cơ cao lây truyền qua khí dung được khuyến cáo. Có
+khuyến cáo chung là không nên nuôi thú cưng mới trong 6–12 tháng đầu sau ghép. Tránh bị ve và
+muỗi đốt là điều đặc biệt quan trọng. Các hội chuyên môn khác nhau cung cấp lời khuyên cho
+người nhận ghép tạng. Tại Hoa Kỳ, Hiệp hội Ghép tạng Hoa Kỳ (AST) (myast.org) và Trung tâm
+Kiểm soát và Phòng ngừa Dịch bệnh (CDC) (cdc.gov) là các nguồn tài liệu hữu ích. Các loại vắc- xin sẵn có và bắt buộc khác nhau tùy theo quốc gia, và các khuyến cáo được điều chỉnh khi có vắc- xin mới và dữ liệu mới. Các bài báo xuất bản năm 2023 được cung cấp trong phần “Đọc thêm”
+(Further Reading), nhưng thông tin cập nhật có thể được tìm thấy trên trang web của AST, và CDC
+cũng trình bày các hướng dẫn của Ủy ban Tư vấn về Thực hành Tiêm chủng (Advisory Committee
+on Immunization Practices). Các biện pháp dự phòng cụ thể đối với nhiều loại nhiễm trùng đã được
+trình bày trong phần văn bản; bản tóm tắt được trình bày trong Bảng 148-3. Tài liệu tham khảo (References — giữ nguyên văn)
+Amengual JE, Pro B: How I treat posttransplant lymphoproliferative disorder. Blood 142:1426, 2023.
+Dadwal SS et al: American Society of Transplantation and Cellular Therapy Series, 2: Management and prevention of aspergillosis in
+hematopoietic cell transplantation recipients. Transplant Cell Ther 27:201, 2021. Fishman JA: Infection in organ transplantation. Am J Transplant 17:856, 2017. Hakki M et al: American Society for Transplantation and Cellular Therapy Series, 3: Prevention of cytomegalovirus infection and
+disease after hematopoietic cell transplantation. Transplant Cell Ther 27:707, 2021. Kaul DR et al: Ten years of donor-derived disease: A report of the disease transmission advisory committee. Am J Transplant 21:689, 2021. Reynolds G et al: Vaccine schedule recommendations and updates for patients with hematologic malignancy post-hematopoietic cell
+transplant or CAR T-cell therapy. Transpl Infect Dis 25(suppl 1):e14109, 2023. Stewart AG, Kotton CN: What’s new: Updates on cytomegalovirus in solid organ transplantation. Transplantation 108:884, 2024. Timsit JF et al: Diagnostic and therapeutic approach to infectious diseases in solid organ transplant recipients. Intensive Care Med
+45:573, 2019. Viganò M et al: Vaccination recommendations in solid organ transplant adult candidates and recipients. Vaccines
+(Basel) 11:1611, 2023. Wolfe CR et al: Donor-derived guidelines: Guidelines from the American Society of Transplantation Infectious Diseases Community
+of Practice. Clin Transplant 33:e13547, 2019. Section 4 Therapy for Bacterial Diseases

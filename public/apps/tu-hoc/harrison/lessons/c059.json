@@ -1,0 +1,98 @@
+{
+ "ch": 59,
+ "section": 2,
+ "title_vi": "Tiếp cận bệnh nhân có bệnh lý da",
+ "title_en": "Approach to the Patient with a Skin Disorder",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm vững nguyên tắc thăm khám da toàn diện để đánh giá phân bố ban phát ban và nhận diện tổn thương nguyên phát.",
+  "Biết cách tích hợp triệu chứng cơ năng, thực thể, thuật ngữ mô tả tổn thương và tiền sử xã hội/tình dục/du lịch vào chẩn đoán phân biệt."
+ ],
+ "read": [
+  {
+   "t": "Thách thức trong thăm khám da nằm ở việc phân biệt dấu hiệu bình thường với bất thường, tách biệt dấu hiệu quan trọng với các dấu hiệu tầm thường và tích hợp triệu chứng cơ năng cùng triệu chứng thực thể vào chẩn đoán phân biệt thỏa đáng. Quá trình đánh giá có thuận lợi lớn là không cần dụng cụ chuyên biệt và da có thể được sinh thiết với rất ít biến chứng."
+  },
+  {
+   "t": "Cần thăm khám da càng hoàn toàn càng tốt để giảm nguy cơ bỏ sót tổn thương riêng lẻ quan trọng và đánh giá chính xác sự phân bố của ban phát ban, vì sự phân bố tổn thương thường tương quan rất chặt chẽ với chẩn đoán. Việc mô tả tổn thương bằng thuật ngữ chuẩn và xác định tổn thương nguyên phát sẽ định hướng người khám tới chẩn đoán thích hợp, kết hợp khai thác tiền sử xã hội, quan hệ tình dục hoặc du lịch và thủ thuật chẩn đoán đơn giản khi cần."
+  }
+ ],
+ "points": [
+  {
+   "q": "Vì sao trong thăm khám da liễu cần bộc lộ và thăm khám càng hoàn toàn càng tốt?",
+   "a": "Để giảm thiểu nguy cơ bỏ sót các tổn thương da riêng lẻ quan trọng và cho phép đánh giá chính xác sự phân bố của ban phát ban, vì phân bố tổn thương tương quan rất chặt chẽ với chẩn đoán."
+  },
+  {
+   "q": "Hai yếu tố cốt lõi về mặt hình thái học giúp định hướng chẩn đoán bệnh lý da là gì?",
+   "a": "Sử dụng bộ thuật ngữ mô tả chuẩn để đặc trưng hóa tổn thương da và xác định đúng tổn thương nguyên phát nhằm định hướng chẩn đoán thích hợp."
+  },
+  {
+   "q": "Những thuận lợi đặc thù khi thăm khám và chẩn đoán mô học tại cơ quan da là gì?",
+   "a": "Không cần dụng cụ chuyên biệt nào khi thăm khám ban đầu và da có thể được sinh thiết với rất ít biến chứng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Mục đích chính của việc thăm khám da càng hoàn toàn càng tốt là gì?",
+   "o": [
+    "Tránh phải khai thác tiền sử du lịch hay tình dục",
+    "Luôn cần dùng dụng cụ chuyên biệt cho mọi vùng da",
+    "Giảm nguy cơ bỏ sót tổn thương quan trọng và đánh giá chính xác sự phân bố của ban phát ban",
+    "Chỉ để tìm tổn thương thứ phát mà bỏ qua tổn thương nguyên phát"
+   ],
+   "a": 2,
+   "e": "Thăm khám càng hoàn toàn càng tốt giúp giảm thiểu nguy cơ bỏ sót tổn thương da riêng lẻ quan trọng và đánh giá chính xác sự phân bố ban phát ban.",
+   "ev": "càng hoàn toàn càng tốt để giảm thiểu nguy cơ bỏ sót các tổn thương da riêng lẻ quan trọng và cho phép đánh giá chính xác sự phân bố của ban phát ban."
+  },
+  {
+   "q": "Đặc điểm nào của tổn thương da thường tương quan rất chặt chẽ với chẩn đoán?",
+   "o": [
+    "Sự phân bố của các tổn thương",
+    "Tuổi của máy soi da",
+    "Màu sắc quần áo bệnh nhân",
+    "Chỉ số SAAG"
+   ],
+   "a": 0,
+   "e": "Sự phân bố của các tổn thương trên cơ thể thường tương quan rất chặt chẽ với chẩn đoán.",
+   "ev": "Thật vậy, sự phân bố của các tổn thương thường tương quan rất chặt chẽ với chẩn đoán (Hình 59-6)."
+  },
+  {
+   "q": "Bước đánh giá hình thái nào giúp định hướng người khám tới chẩn đoán bệnh da thích hợp?",
+   "o": [
+    "Chỉ dựa vào cảm giác ngứa chủ quan",
+    "Xác định tổn thương nguyên phát",
+    "Bỏ qua mô tả hình thái tổn thương",
+    "Sinh thiết tất cả bệnh nhân trước khi hỏi bệnh sử"
+   ],
+   "a": 1,
+   "e": "Việc xác định tổn thương nguyên phát định hướng người khám tới chẩn đoán thích hợp.",
+   "ev": "Theo cách này, việc xác định tổn thương nguyên phát sẽ định hướng người khám tới chẩn đoán thích hợp."
+  },
+  {
+   "q": "Nhận định nào sau đây đúng về thuận lợi trong đánh giá bệnh lý da?",
+   "o": [
+    "Bắt buộc phải có máy chụp cộng hưởng từ trước khi khám da",
+    "Không thể chẩn đoán bệnh da nào dựa vào biểu hiện lâm sàng đại thể",
+    "Sinh thiết da luôn gây biến chứng chảy máu nặng",
+    "Không cần dụng cụ chuyên biệt nào và da có thể được sinh thiết với rất ít biến chứng"
+   ],
+   "a": 3,
+   "e": "Thăm khám da thuận lợi vì không cần dụng cụ chuyên biệt nào và da có thể sinh thiết với rất ít biến chứng.",
+   "ev": "Điều này thuận lợi vì không cần dụng cụ chuyên biệt nào và vì da có thể được sinh thiết với rất ít biến chứng."
+  },
+  {
+   "q": "Ngoài thăm khám đại thể, phần tiền sử nào được lưu ý khi tiếp cận bệnh nhân bệnh lý da?",
+   "o": [
+    "Tiền sử xã hội, quan hệ tình dục hoặc du lịch",
+    "Chỉ cần tiền sử phẫu thuật tai mũi họng",
+    "Không cần hỏi tiền sử nếu đã thấy ban",
+    "Chỉ hỏi tiền sử uống bia"
+   ],
+   "a": 0,
+   "e": "Tiền sử xã hội, quan hệ tình dục hoặc du lịch cùng các thủ thuật chẩn đoán đơn giản hỗ trợ chẩn đoán nhiều bệnh da.",
+   "ev": "Tiền sử xã hội, quan hệ tình dục hoặc du lịch Nhiều bệnh da có thể được chẩn đoán dựa trên biểu hiện lâm sàng đại thể, nhưng đôi khi các thủ thuật chẩn đoán tương đối đơn giản"
+  }
+ ],
+ "imgq": []
+}

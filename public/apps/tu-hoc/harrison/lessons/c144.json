@@ -1,0 +1,98 @@
+{
+ "ch": 144,
+ "section": 5,
+ "title_vi": "Viêm màng não mạn tính và tái phát",
+ "title_en": "Chronic and Recurrent Meningitis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nêu được tiêu chuẩn thời gian và xét nghiệm dịch não tủy để chẩn đoán viêm màng não mạn tính.",
+  "Nhận biết nhóm bệnh nhân nguy cơ cao viêm màng não mạn tính do enterovirus và vai trò của các xét nghiệm chẩn đoán nhanh."
+ ],
+ "read": [
+  {
+   "t": "Viêm màng não mạn tính là tình trạng viêm kéo dài của màng mềm (pia), màng nhện (arachnoid) và màng cứng (dura), có thể gây tàn phế thần kinh nặng nề hoặc tử vong nếu không điều trị thành công. Bệnh được chẩn đoán khi có hội chứng thần kinh đặc trưng kéo dài >4 tuần đi kèm đáp ứng viêm dai dẳng trong dịch não tủy (số lượng tế bào bạch cầu >5/μL)."
+  },
+  {
+   "t": "Người bệnh mất gammaglobulin máu hoặc đang điều trị bằng liệu pháp làm cạn kiệt tế bào B có nguy cơ dễ mắc viêm màng não mạn tính do enterovirus. Chẩn đoán nhanh tác nhân gây bệnh được hỗ trợ bởi các xét nghiệm huyết thanh học và kỹ thuật phản ứng chuỗi polymerase (PCR) nhằm phát hiện trình tự DNA đặc hiệu trong dịch não tủy; khi có tăng bạch cầu ái toan trong CSF, cần mở rộng chẩn đoán phân biệt phù hợp."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tiêu chuẩn chẩn đoán viêm màng não mạn tính về mặt lâm sàng và dịch não tủy là gì?",
+   "a": "Có hội chứng thần kinh đặc trưng kéo dài >4 tuần kèm đáp ứng viêm dai dẳng trong dịch não tủy với số lượng bạch cầu >5/μL."
+  },
+  {
+   "q": "Đối tượng suy giảm miễn dịch nào đặc biệt dễ bị viêm màng não mạn tính do enterovirus?",
+   "a": "Những người bị mất gammaglobulin máu hoặc đang điều trị bằng liệu pháp làm cạn kiệt tế bào B."
+  },
+  {
+   "q": "Các phương pháp cận lâm sàng nào giúp chẩn đoán nhanh căn nguyên trong viêm màng não mạn tính?",
+   "a": "Xét nghiệm huyết thanh học và xét nghiệm phản ứng chuỗi polymerase (PCR) xác định trình tự DNA đặc hiệu trong dịch não tủy."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tiêu chuẩn thời gian và số lượng bạch cầu trong dịch não tủy (CSF) để chẩn đoán viêm màng não mạn tính là gì?",
+   "o": [
+    "Triệu chứng >1 tuần và bạch cầu CSF >100/μL",
+    "Hội chứng thần kinh kéo dài >4 tuần và bạch cầu CSF >5/μL",
+    "Triệu chứng >2 tuần và bạch cầu CSF >50/μL",
+    "Hội chứng thần kinh kéo dài >6 tháng và bạch cầu CSF >20/μL"
+   ],
+   "a": 1,
+   "e": "Viêm màng não mạn tính được chẩn đoán khi có hội chứng thần kinh đặc trưng kéo dài >4 tuần kèm đáp ứng viêm dai dẳng trong CSF (bạch cầu >5/μL).",
+   "ev": "n tính (chronic meningitis) được chẩn đoán khi có một hội chứng thần kinh đặc trưng kéo dài >4 tuần và đi kèm với đáp ứng viêm dai dẳng trong dịch não tủy (cerebrospinal fluid - CSF) (số lượng tế bào bạch cầu >5/μL)."
+  },
+  {
+   "q": "Nhóm bệnh nhân nào có nguy cơ cao phát triển viêm màng não mạn tính do enterovirus?",
+   "o": [
+    "Bệnh nhân cắt lách sau chấn thương",
+    "Bệnh nhân đái tháo đường kiểm soát tốt",
+    "Người mất gammaglobulin máu hoặc đang dùng liệu pháp làm cạn kiệt tế bào B",
+    "Người có tiền sử dị ứng thuốc kháng sinh nhóm beta-lactam"
+   ],
+   "a": 2,
+   "e": "Khiếm khuyết miễn dịch dịch thể như mất gammaglobulin máu hoặc điều trị làm cạn kiệt tế bào B khiến bệnh nhân dễ bị viêm màng não mạn tính do enterovirus.",
+   "ev": "Những người bị mất gammaglobulin máu hoặc những người đang điều trị bằng liệu pháp làm cạn kiệt tế bào B có thể dễ bị viêm màng não mạn tính do enterovirus."
+  },
+  {
+   "q": "Cấu trúc giải phẫu nào bị ảnh hưởng trong tình trạng viêm màng não mạn tính?",
+   "o": [
+    "Chỉ riêng màng cứng (dura)",
+    "Nhu mô tủy sống vùng thắt lưng",
+    "Chỉ đám rối màng mạch trong não thất",
+    "Màng mềm (pia), màng nhện (arachnoid) và màng cứng (dura)"
+   ],
+   "a": 3,
+   "e": "Viêm màng não mạn tính liên quan đến tình trạng viêm kéo dài của cả ba lớp màng não: màng mềm, màng nhện và màng cứng.",
+   "ev": "Tình trạng viêm mạn tính của màng não (màng mềm [pia], màng nhện [arachnoid], và màng cứng [dura]) có thể gây tàn phế thần kinh nặng nề và có thể tử vong nếu không được điều trị thành công."
+  },
+  {
+   "q": "Phương pháp xét nghiệm nào giúp tạo thuận lợi cho chẩn đoán nhanh tác nhân gây viêm màng não mạn tính?",
+   "o": [
+    "Các xét nghiệm huyết thanh học và xét nghiệm PCR tìm trình tự DNA đặc hiệu trong CSF",
+    "Chỉ dựa vào nhuộm Gram dịch não tủy thông thường",
+    "Đo áp lực mở khi chọc dò thắt lưng đơn thuần",
+    "Điện não đồ liên tục 24 giờ"
+   ],
+   "a": 0,
+   "e": "Chẩn đoán nhanh được hỗ trợ bởi các xét nghiệm huyết thanh học và phản ứng chuỗi polymerase (PCR) xác định trình tự DNA đặc hiệu cho tác nhân nghi ngờ trong CSF.",
+   "ev": "Chẩn đoán nhanh có thể được tạo thuận lợi nhờ các xét nghiệm huyết thanh học và xét nghiệm phản ứng chuỗi polymerase (PCR) để xác định các trình tự DNA trong CSF đặc hiệu cho tác nhân gây bệnh nghi ngờ."
+  },
+  {
+   "q": "Đánh giá nào đúng về vai trò của chọc dò thắt lưng ở một số nhóm bệnh nhân viêm màng não mạn tính được đề cập?",
+   "o": [
+    "Thường an toàn và đôi khi có thể mang lại tác dụng điều trị",
+    "Luôn chống chỉ định tuyệt đối ở mọi trường hợp kéo dài >4 tuần",
+    "Chỉ thực hiện sau khi điều trị kháng sinh đủ 14 ngày",
+    "Không giúp ích cho việc đánh giá đáp ứng viêm trong CSF"
+   ],
+   "a": 0,
+   "e": "Ở những bệnh nhân phù hợp được mô tả trong chương, chọc dò thắt lưng thường an toàn và có thể có tác dụng điều trị.",
+   "ev": "Ở những bệnh nhân như vậy, chọc dò thắt lưng thường an toàn và có thể có tác dụng điều trị."
+  }
+ ],
+ "imgq": []
+}

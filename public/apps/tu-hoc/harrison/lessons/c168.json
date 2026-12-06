@@ -1,0 +1,116 @@
+{
+ "ch": 168,
+ "section": 5,
+ "title_vi": "Nhiễm Helicobacter pylori",
+ "title_en": "Helicobacter pylori Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu rõ mối liên quan giữa phân bố viêm dạ dày do H. pylori và các bệnh lý lâm sàng (loét tá tràng, loét dạ dày, ung thư biểu mô tuyến dạ dày, u lympho MALT và vai trò bảo vệ nghịch với GERD).",
+  "Vận dụng chính xác các xét nghiệm chẩn đoán/theo dõi sau tiệt trừ và lựa chọn phác đồ đa thuốc bước đầu, bước hai dựa trên tỷ lệ kháng thuốc."
+ ],
+ "read": [
+  {
+   "t": "Helicobacter pylori là trực khuẩn Gram âm xoắn, vi hiếu khí, tiết nhiều urease để trung hòa acid dịch vị và khu trú suốt đời ở dạ dày của ~40% dân số thế giới (thường mắc từ thời thơ ấu). Viêm dạ dày ưu thế vùng hang vị làm giảm somatostatin, tăng gastrin và tăng tiết acid, liên quan chặt chẽ với loét tá tràng (~70% ca); ngược lại, viêm toàn bộ dạ dày hoặc ưu thế vùng thân vị gây giảm/vô toan, viêm teo và chuyển sản ruột, làm tăng nguy cơ loét dạ dày và ung thư biểu mô tuyến dạ dày không phải tâm vị. Tiệt trừ H. pylori cũng là điều trị bước đầu cho u lympho MALT dạ dày độ ác tính thấp (tới 70% đáp ứng)."
+  },
+  {
+   "t": "Chẩn đoán không xâm lấn gồm xét nghiệm hơi thở gắn 13C-urê và xét nghiệm kháng nguyên trong phân (cả hai đều dùng đánh giá thành công điều trị, nhưng phải thực hiện ít nhất ≥4 tuần sau khi ngưng kháng sinh/bismuth và ≥2 tuần sau ngưng PPI để tránh âm tính giả); huyết thanh học IgG không dùng theo dõi sau điều trị vì kháng thể giảm rất chậm (>14 tuần). Điều trị dùng phác đồ đa thuốc 10–14 ngày, trong đó liệu pháp 4 thuốc có bismuth (OBTM) hoặc liệu pháp đồng thời được khuyến cáo bước đầu ở hầu hết các quốc gia có tỷ lệ kháng clarithromycin >20%, còn phác đồ chứa vonoprazan giúp tăng tỷ lệ tiệt trừ so với PPI."
+  }
+ ],
+ "points": [
+  {
+   "q": "Vì sao viêm dạ dày ưu thế hang vị dẫn đến loét tá tràng trong khi viêm ưu thế thân vị dẫn đến ung thư dạ dày?",
+   "a": "Viêm vùng hang vị làm giảm tế bào D tiết somatostatin -> tăng gastrin -> tăng tiết acid từ thân vị được bảo tồn -> chuyển sản dạ dày ở tá tràng và loét tá tràng. Viêm thân vị/toàn bộ dạ dày gây giảm toan dịch vị, viêm teo, tổn thương DNA tiến triển và ung thư biểu mô tuyến dạ dày không phải tâm vị."
+  },
+  {
+   "q": "Điều kiện thời gian để thực hiện xét nghiệm hơi thở urê hoặc kháng nguyên phân đánh giá tiệt trừ H. pylori thành công?",
+   "a": "Phải chờ ít nhất 4 tuần sau khi kết thúc điều trị (không dùng kháng sinh hoặc bismuth trong ít nhất 4 tuần và ngừng PPI ít nhất 2 tuần) để tránh kết quả âm tính giả; không dùng huyết thanh học vì kháng thể giảm chậm (>14 tuần)."
+  },
+  {
+   "q": "Khi nào được phép sử dụng phác đồ ba thuốc chứa clarithromycin (OCA/OCM) làm điều trị bước đầu?",
+   "a": "Chỉ sử dụng cho các quần thể có tỷ lệ kháng clarithromycin tiên phát <20% (chủ yếu ở Bắc Âu) và tránh dùng clarithromycin hoặc fluoroquinolone nếu bệnh nhân từng tiếp xúc với các thuốc này trước đây."
+  },
+  {
+   "q": "Ý nghĩa của đột biến chuyển vị t(11;18)(q21;q21) trong u lympho MALT dạ dày liên quan H. pylori?",
+   "a": "Khoảng 70% u lympho MALT độ ác tính thấp đáp ứng với tiệt trừ H. pylori (đa số không mang chuyển vị này), nhưng các khối u có t(11;18)(q21;q21) hoặc không giới hạn ở niêm mạc nông thường cần hóa trị và/hoặc xạ trị bổ sung."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân hoàn tất phác đồ tiệt trừ H. pylori 6 tuần trước vì loét tá tràng. Xét nghiệm nào sau đây KHÔNG được sử dụng để đánh giá hiệu quả tiệt trừ?",
+   "o": [
+    "Xét nghiệm hơi thở gắn 13C-urê",
+    "Xét nghiệm huyết thanh học tìm kháng thể IgG kháng H. pylori",
+    "Xét nghiệm kháng nguyên H. pylori trong phân bằng kháng thể đơn dòng",
+    "Xét nghiệm urease nhanh qua mảnh sinh thiết khi nội soi lại"
+   ],
+   "a": 1,
+   "e": "Các xét nghiệm huyết thanh học không được dùng để theo dõi thành công của điều trị vì chuẩn độ kháng thể đặc hiệu H. pylori giảm quá chậm (đòi hỏi >14 tuần).",
+   "ev": "Các xét nghiệm huyết thanh học không được sử dụng để theo dõi thành công của điều trị, vì sự sụt giảm dần chuẩn độ kháng thể đặc hiệu H. pylori quá chậm (đòi hỏi >14 tuần) để có thể hữu ích trên thực tế."
+  },
+  {
+   "q": "Bệnh nhân đang uống omeprazole hàng ngày để giảm triệu chứng sau liệu trình tiệt trừ H. pylori. Để tránh kết quả âm tính giả khi làm xét nghiệm hơi thở urê kiểm tra lại, bệnh nhân cần ngừng PPI và ngừng kháng sinh/bismuth tối thiểu bao lâu trước khi xét nghiệm?",
+   "o": [
+    "Ngừng PPI ≥2 ngày và kháng sinh/bismuth ≥1 tuần",
+    "Không cần ngừng PPI nếu dùng đồng vị 13C",
+    "Ngừng PPI ≥4 tuần và kháng sinh/bismuth ≥14 tuần",
+    "Ngừng PPI ≥2 tuần và kháng sinh/bismuth ≥4 tuần"
+   ],
+   "a": 3,
+   "e": "Các xét nghiệm phụ thuộc tải lượng vi khuẩn (hơi thở urê, kháng nguyên phân, sinh thiết) không đáng tin cậy nếu thực hiện trong vòng 4 tuần sau điều trị kháng sinh/bismuth hoặc trong vòng 2 tuần kể từ khi ngừng PPI.",
+   "ev": "các xét nghiệm này không đáng tin cậy nếu được thực hiện trong vòng 4 tuần sau khi điều trị xen kẽ bằng kháng sinh hoặc các hợp chất bismuth hoặc trong vòng 2 tuần kể từ khi ngừng điều trị bằng thuốc ức chế bơm proton (PPI)."
+  },
+  {
+   "q": "Kiểu phân bố viêm dạ dày do H. pylori nào có mối liên hệ chặt chẽ nhất với nguy cơ phát triển loét tá tràng (mà ít liên quan ung thư biểu mô tuyến dạ dày)?",
+   "o": [
+    "Viêm toàn bộ dạ dày kèm viêm teo nặng (pan-gastritis)",
+    "Viêm dạ dày ưu thế vùng thân vị (corpus-predominant gastritis)",
+    "Viêm dạ dày ưu thế vùng hang vị (antral-predominant gastritis)",
+    "Viêm dạ dày thâm nhiễm bạch cầu ái toan"
+   ],
+   "a": 2,
+   "e": "Viêm dạ dày ưu thế vùng hang vị liên hệ chặt chẽ nhất với loét tá tràng (do tăng tiết acid), trong khi viêm toàn bộ dạ dày và viêm ưu thế thân vị liên quan loét dạ dày và ung thư biểu mô tuyến.",
+   "ev": "viêm dạ dày ưu thế vùng hang vị (antral-predominant gastritis) có mối liên hệ chặt chẽ nhất với loét tá tràng, trong khi viêm toàn bộ dạ dày (pan-gastritis) và viêm dạ dày ưu thế vùng thân vị (corpus-predominant gastritis) liên quan đến loét dạ dày và ung thư biểu mô tuyến."
+  },
+  {
+   "q": "Ở hầu hết các khu vực trên thế giới có tỷ lệ kháng clarithromycin >20%, phác đồ nào được khuyến cáo là điều trị bước đầu ưu tiên cho nhiễm H. pylori?",
+   "o": [
+    "Phác đồ bốn thuốc có bismuth (OBTM: PPI + bismuth + tetracycline + metronidazole) trong 14 ngày",
+    "Phác đồ ba thuốc OCM hoặc OCA trong 7 ngày",
+    "Amoxicillin đơn trị liệu liều cao trong 14 ngày",
+    "Levofloxacin phối hợp clarithromycin trong 10 ngày"
+   ],
+   "a": 0,
+   "e": "Phác đồ ba thuốc chứa clarithromycin chỉ phù hợp nơi kháng clarithromycin <20%; phác đồ bốn thuốc có bismuth (OBTM 14 ngày) hoặc liệu pháp đồng thời được khuyến cáo bước đầu ở hầu hết các quốc gia.",
+   "ev": "Đây là một phác đồ bước đầu được khuyến cáo ở hầu hết các quốc gia và là phác đồ bước hai được khuyến cáo ở Bắc Âu."
+  },
+  {
+   "q": "Thuốc ức chế tiết acid nhóm chẹn acid cạnh tranh kali (PCAB) nào khi phối hợp với amoxicillin và clarithromycin mang lại tỷ lệ tiệt trừ H. pylori cao hơn so với dùng PPI?",
+   "o": [
+    "Vonoprazan",
+    "Famotidine",
+    "Sucralfate",
+    "Misoprostol"
+   ],
+   "a": 0,
+   "e": "Vonoprazan (potassium-competitive acid blocker) đạt tỷ lệ tiệt trừ cao hơn khi kết hợp amoxicillin và clarithromycin so với sử dụng PPI.",
+   "ev": "Tương tự như vậy, việc sử dụng vonoprazan, một thuốc chẹn acid cạnh tranh kali (potassium-competitive acid blocker) có hiệu quả cao, ban đầu được cấp phép tại Nhật Bản và hiện đã có ở một số quốc gia, bao gồm cả Hoa Kỳ, có liên quan đến tỷ lệ tiệt trừ cao hơn khi kết hợp với amoxicillin và clarithromycin, so với khi sử dụng một PPI để ức chế acid."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c168_02",
+   "q": "Theo thuật toán quản lý nhiễm H. pylori, nếu bệnh nhân vẫn dương tính sau khi đã thất bại với cả điều trị bước đầu và điều trị bước hai, bước xử trí tối ưu tiếp theo là gì?",
+   "o": [
+    "Nội soi dạ dày kèm nuôi cấy H. pylori và làm kháng sinh đồ để điều trị theo độ nhạy cảm đã biết",
+    "Lặp lại đúng phác đồ bước đầu với liều gấp đôi trong 28 ngày",
+    "Chuyển sang làm xét nghiệm huyết thanh học IgG sau 2 tuần",
+    "Ngừng điều trị hoàn toàn vì H. pylori đã miễn dịch với mọi kháng sinh"
+   ],
+   "a": 0,
+   "e": "Theo thuật toán quản lý H. pylori, khi dương tính sau điều trị bước hai cần điều trị bước ba bằng cách nội soi kèm nuôi cấy H. pylori và làm kháng sinh đồ để điều trị theo độ nhạy cảm kháng sinh đã biết.",
+   "ev": "Dương tính sau điều trị bước hai: Điều trị bước ba; nội soi kèm nuôi cấy H. pylori và làm kháng sinh đồ; điều trị theo độ nhạy cảm kháng sinh đã biết"
+  }
+ ]
+}

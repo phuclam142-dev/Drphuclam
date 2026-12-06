@@ -1,0 +1,98 @@
+{
+ "ch": 499,
+ "section": 20,
+ "title_vi": "Y học mạng lưới và tiếp cận đa omics trong bệnh sinh",
+ "title_en": "Network Medicine and Multiomic Approaches",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu nguyên lý y học mạng lưới (network medicine) trong phân tích tương tác phân tử và kiểu hình bệnh lý.",
+  "Phân biệt các kiểu hình bệnh trung gian (intermediate pathophenotypes) và biến thể di truyền đơn gen như hồng cầu hình liềm (Val6Gln)."
+ ],
+ "read": [
+  {
+   "t": "Y học mạng lưới kết hợp dữ liệu đa omics để giải mã cơ chế phân tử vượt ra ngoài mô hình một gen - một bệnh."
+  },
+  {
+   "t": "Ngay cả bệnh đơn gen điển hình như thiếu máu hồng cầu hình liềm (Val6Gln) cũng biểu hiện lâm sàng đa dạng do các kiểu hình bệnh lý trung gian (intermediate pathophenotypes) và mạng lưới tương tác phân tử chi phối."
+  }
+ ],
+ "points": [
+  {
+   "q": "Y học mạng lưới (Network Medicine) giải quyết hạn chế gì của mô hình bệnh học truyền thống?",
+   "a": "Phân tích tương tác phức hợp giữa các phân tử, gen và môi trường thay vì chỉ xem xét một biến thể hoặc một đích đơn lẻ."
+  },
+  {
+   "q": "Tại sao bệnh đơn gen như hồng cầu hình liềm (Val6Gln) vẫn có biểu hiện lâm sàng rất đa dạng?",
+   "a": "Do sự chi phối của các kiểu hình bệnh trung gian (intermediate pathophenotypes) và các yếu tố điều biến trong mạng lưới sinh học."
+  },
+  {
+   "q": "Trong nghiên cứu nhồi máu cơ tim cấp (AMI), khái niệm intermediate pathophenotypes có ý nghĩa gì?",
+   "a": "Giúp phân tầng cơ chế trung gian (viêm, huyết khối, xơ vữa) dẫn tới biến cố lâm sàng cuối cùng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ví dụ bệnh đơn gen nào được đề cập để minh họa rằng một đột biến duy nhất (Val6Gln) vẫn tạo ra phổ lâm sàng đa dạng thông qua các kiểu hình trung gian?",
+   "o": [
+    "Bệnh Wilson",
+    "Bệnh Huntington",
+    "Xơ nang (Cystic fibrosis)",
+    "Thiếu máu hồng cầu hình liềm"
+   ],
+   "a": 3,
+   "e": "Hồng cầu hình liềm (Val6Gln) là ví dụ kinh điển cho thấy cùng một đột biến điểm nhưng tương tác mạng lưới phân tử và kiểu hình trung gian tạo ra biểu hiện rất khác nhau.",
+   "ev": "sickle cell Val6Gln / intermediate pathophenotypes"
+  },
+  {
+   "q": "Tiếp cận đa omics (multiomic approaches) trong y học mạng lưới nhằm mục tiêu chính nào?",
+   "o": [
+    "Thay thế hoàn toàn khám lâm sàng và tiền sử bệnh",
+    "Tích hợp nhiều tầng dữ liệu sinh học để lập bản đồ cơ chế bệnh sinh",
+    "Chỉ dùng để giải trình tự ADN hệ gen người khỏe mạnh",
+    "Loại bỏ nhu cầu thử nghiệm lâm sàng ngẫu nhiên"
+   ],
+   "a": 1,
+   "e": "Đa omics tích hợp genomics, transcriptomics, proteomics, metabolomics vào mạng lưới tương tác để hiểu rõ cơ chế và phân nhóm bệnh.",
+   "ev": "Network Medicine & Multiomic Approaches"
+  },
+  {
+   "q": "Khái niệm 'intermediate pathophenotypes' trong nhồi máu cơ tim cấp (AMI) phản ánh điều gì?",
+   "o": [
+    "Biến chứng cơ học sau vỡ vách liên thất",
+    "Chỉ số huyết áp tâm thu đo tại phòng khám",
+    "Các quá trình bệnh lý trung gian kết nối yếu tố nguy cơ với biến cố lâm sàng",
+    "Tác dụng phụ của thuốc tiêu sợi huyết"
+   ],
+   "a": 2,
+   "e": "Intermediate pathophenotypes là các đặc trưng sinh học trung gian (như rối loạn nội mô, viêm, tăng đông) dẫn đến AMI.",
+   "ev": "AMI intermediate pathophenotypes"
+  },
+  {
+   "q": "Giá trị lâm sàng lớn nhất của y học mạng lưới đối với điều trị nội khoa hiện đại là gì?",
+   "o": [
+    "Xác định đích điều trị tổ hợp và cá thể hóa phân nhóm bệnh nhân",
+    "Giảm số lượng xét nghiệm xuống còn một chỉ dấu duy nhất cho mọi bệnh",
+    "Chỉ áp dụng cho bệnh truyền nhiễm cấp tính",
+    "Ngưng sử dụng mọi phác đồ điều trị chuẩn"
+   ],
+   "a": 0,
+   "e": "Y học mạng lưới giúp tìm các nút mạng trọng yếu (hubs/modules) làm đích điều trị chính xác hơn cho từng phân nhóm bệnh.",
+   "ev": "Network Medicine"
+  },
+  {
+   "q": "Điểm khác biệt cốt lõi giữa tiếp cận quy giản truyền thống và y học mạng lưới là gì?",
+   "o": [
+    "Xem xét bệnh là kết quả rối loạn của mạng lưới tương tác đa phân tử thay vì một thành phần cô lập",
+    "Chỉ tập trung vào giải phẫu bệnh đại thể",
+    "Bỏ qua vai trò của biến thể di truyền",
+    "Chỉ phân tích dữ liệu hồi cứu không cần xác thực sinh học"
+   ],
+   "a": 0,
+   "e": "Y học mạng lưới nhấn mạnh tính hệ thống và sự tương tác qua lại giữa các con đường sinh học.",
+   "ev": "Network Medicine & Multiomic Approaches"
+  }
+ ],
+ "imgq": []
+}

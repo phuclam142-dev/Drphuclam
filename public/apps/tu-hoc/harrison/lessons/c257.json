@@ -1,0 +1,98 @@
+{
+ "ch": 257,
+ "section": 6,
+ "title_vi": "Cuồng nhĩ thường gặp và các cơn nhịp nhanh nhĩ vòng vào lại lớn và đa ổ",
+ "title_en": "Common Atrial Flutter and Macroreentrant and Multifocal Atrial Tachycardias",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu cơ chế vòng vào lại giải phẫu của cuồng nhĩ và cách nghiệm pháp tăng blốc AV giúp bộc lộ sóng cuồng động.",
+  "Nắm được lý do triệt đốt bằng catheter là liệu pháp đầu tay cho cuồng nhĩ điển hình so với điều trị thuốc."
+ ],
+ "read": [
+  {
+   "t": "Cơn nhịp nhanh nhĩ vòng vào lại lớn đặc trưng bởi một vòng vào lại giải phẫu lớn thường liên quan vùng mô sẹo nhĩ; các nghiệm pháp làm tăng blốc nút AV giúp làm lộ rõ sóng cuồng động để chẩn đoán. Cuồng nhĩ trái và cuồng nhĩ quanh van hai lá thường gặp sau triệt đốt nhĩ trái rộng rãi."
+  },
+  {
+   "t": "Dù có thể cân nhắc thuốc chống loạn nhịp (sotalol, dofetilide, disopyramide, ibutilide, amiodarone), nhưng >70% bệnh nhân tái phát. Vì vậy, triệt đốt bằng catheter được công nhận là liệu pháp đầu tay nhờ tỷ lệ thành công cao (>95%), nguy cơ biến chứng thấp và tỷ lệ tái phát thấp."
+  }
+ ],
+ "points": [
+  {
+   "q": "Làm thế nào để bộc lộ rõ các sóng cuồng động khi nghi ngờ cuồng nhĩ trên ECG?",
+   "a": "Thực hiện các nghiệm pháp làm tăng blốc nút AV sẽ làm lộ rõ các sóng cuồng động, cho phép chẩn đoán xác định."
+  },
+  {
+   "q": "Cuồng nhĩ trái và cuồng nhĩ trái quanh van hai lá thường xuất hiện trong bối cảnh nào?",
+   "a": "Thường gặp sau khi bệnh nhân trải qua triệt đốt nhĩ trái rộng rãi."
+  },
+  {
+   "q": "So sánh hiệu quả giữa điều trị thuốc chống loạn nhịp và triệt đốt bằng catheter trong cuồng nhĩ?",
+   "a": "Thuốc chống loạn nhịp (sotalol, dofetilide, disopyramide, ibutilide, amiodarone) có tỷ lệ tái phát >70%; trong khi triệt đốt bằng catheter là liệu pháp đầu tay với tỷ lệ thành công >95%, ít biến chứng và tái phát thấp."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Liệu pháp nào được công nhận là điều trị đầu tay cho cuồng nhĩ thường gặp và vì sao?",
+   "o": [
+    "Amiodarone uống suốt đời vì tỷ lệ tái phát dưới 5%",
+    "Sotalol kết hợp digoxin vì cắt đứt hoàn toàn vòng vào lại giải phẫu",
+    "Triệt đốt bằng catheter vì tỷ lệ thành công cao (>95%), nguy cơ biến chứng thấp và tỷ lệ tái phát thấp",
+    "Đặt máy tạo nhịp một buồng thất dự phòng"
+   ],
+   "a": 2,
+   "e": "Triệt đốt bằng catheter được công nhận là liệu pháp đầu tay do tỷ lệ thành công cao (>95%), nguy cơ biến chứng thấp và tỷ lệ tái phát thấp.",
+   "ev": "triệt đốt bằng catheter được công nhận là liệu pháp đầu tay do tỷ lệ thành công cao (nghĩa là >95%), nguy cơ biến chứng thấp và tỷ lệ tái phát thấp."
+  },
+  {
+   "q": "Khi dùng các thuốc chống loạn nhịp (như sotalol, dofetilide, disopyramide, ibutilide, amiodarone) để duy trì nhịp trong cuồng nhĩ, tỷ lệ tái phát khoảng bao nhiêu?",
+   "o": [
+    "<10% bệnh nhân bị tái phát",
+    ">70% bệnh nhân bị tái phát",
+    "Khoảng 20% bệnh nhân bị tái phát",
+    "Không có bệnh nhân nào tái phát"
+   ],
+   "a": 1,
+   "e": "Có thể xem xét thuốc chống loạn nhịp như sotalol, dofetilide, disopyramide, ibutilide và amiodarone, nhưng >70% bệnh nhân bị tái phát.",
+   "ev": "Điều trị bằng thuốc chống loạn nhịp như sotalol, dofetilide, disopyramide, ibutilide và amiodarone có thể được xem xét, nhưng >70% bệnh nhân bị tái phát."
+  },
+  {
+   "q": "Biện pháp lâm sàng nào giúp bộc lộ rõ các sóng cuồng động để thiết lập chẩn đoán cuồng nhĩ?",
+   "o": [
+    "Các nghiệm pháp làm tăng blốc nút AV",
+    "Truyền isoprenaline liều cao để tăng dẫn truyền nút AV 1:1",
+    "Nghiệm pháp gắng sức tối đa ngay lập tức",
+    "Tiêm atropine tĩnh mạch"
+   ],
+   "a": 0,
+   "e": "Các nghiệm pháp làm tăng blốc nút AV thường sẽ làm lộ rõ các sóng cuồng động, cho phép chẩn đoán.",
+   "ev": "Các nghiệm pháp làm tăng block nút AV thường sẽ làm lộ rõ các sóng cuồng động, cho phép chẩn đoán."
+  },
+  {
+   "q": "Cuồng nhĩ trái và cuồng nhĩ trái quanh van hai lá thường gặp nhất sau tiền sử can thiệp nào?",
+   "o": [
+    "Triệt đốt nhĩ trái rộng rãi",
+    "Đặt stent động mạch vành phải",
+    "Cắt cơ vách liên thất",
+    "Thay van động mạch chủ qua da"
+   ],
+   "a": 0,
+   "e": "Cuồng nhĩ trái và cuồng nhĩ trái quanh van hai lá thường gặp sau triệt đốt nhĩ trái rộng rãi.",
+   "ev": "Cuồng nhĩ trái và cuồng nhĩ trái quanh van hai lá thường gặp sau triệt đốt nhĩ trái rộng rãi"
+  },
+  {
+   "q": "Đặc điểm cơ bản của cơn nhịp nhanh nhĩ vòng vào lại lớn (macroreentrant atrial tachycardia) là gì?",
+   "o": [
+    "Không bao giờ tạo sóng cuồng động trên ECG",
+    "Khởi phát từ nhiều ổ tự động nhỏ ở thất trái",
+    "Luôn phụ thuộc vào đường dẫn truyền phụ nhĩ-thất",
+    "Một vòng vào lại giải phẫu lớn, thường liên quan đến các vùng mô sẹo nhĩ"
+   ],
+   "a": 3,
+   "e": "Cơn nhịp nhanh nhĩ vòng vào lại lớn được đặc trưng bởi một vòng vào lại giải phẫu lớn, thường liên quan đến các vùng mô sẹo nhĩ.",
+   "ev": "Cơn nhịp nhanh nhĩ vòng vào lại lớn (macroreentrant atrial tachycardia) được đặc trưng bởi một vòng vào lại giải phẫu lớn, thường liên quan đến các vùng mô sẹo nhĩ"
+  }
+ ],
+ "imgq": []
+}

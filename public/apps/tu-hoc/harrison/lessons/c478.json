@@ -1,0 +1,109 @@
+{
+ "ch": 478,
+ "section": 15,
+ "title_vi": "Các bệnh lý liên quan đến nhiệt",
+ "title_en": "Heat-Related Illnesses",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt phổ bệnh lý liên quan nhiệt: ngất/chuột rút do nhiệt, kiệt sức do nhiệt và say nóng / sốc nhiệt (heat stroke).",
+  "So sánh say nóng kinh điển (CHS - người già/bệnh mạn) và say nóng do gắng sức (EHS - người trẻ khỏe).",
+  "Thực hiện làm mát nhanh chóng và cấp cứu sốc nhiệt (lưu ý độ dẫn nhiệt của nước lớn hơn không khí 25 lần)."
+ ],
+ "read": [
+  {
+   "t": "Sinh lý điều hòa thân nhiệt và sinh nhiệt khi gắng sức"
+  },
+  {
+   "t": "Kiệt sức do nhiệt (Heat exhaustion - chẩn đoán loại trừ)"
+  },
+  {
+   "t": "Sốc nhiệt kinh điển (CHS) vs Sốc nhiệt do gắng sức (EHS)"
+  },
+  {
+   "t": "Xử trí cấp cứu làm mát nhanh"
+  }
+ ],
+ "points": [
+  {
+   "q": "Mức độ tăng sinh nhiệt của cơ thể khi tập luyện thể lực gắng sức?",
+   "a": "Có thể làm tăng sinh nhiệt gấp 20 lần."
+  },
+  {
+   "q": "So sánh độ dẫn nhiệt của nước và không khí ở cùng nhiệt độ?",
+   "a": "Độ dẫn nhiệt của nước lớn hơn 25 lần so với không khí (cơ sở cho làm mát bằng ngâm nước lạnh trong sốc nhiệt)."
+  },
+  {
+   "q": "Phân biệt đối tượng nguy cơ của sốc nhiệt kinh điển (CHS) và sốc nhiệt do gắng sức (EHS)?",
+   "a": "CHS xảy ra trong các đợt nắng nóng ở người cao tuổi, suy dinh dưỡng, không có điều hòa hoặc dùng thuốc cản trở thải nhiệt; EHS xảy ra ở người trẻ tuổi, trước đó khỏe mạnh khi gắng sức nặng."
+  },
+  {
+   "q": "Nguyên tắc chẩn đoán kiệt sức do nhiệt (heat exhaustion)?",
+   "a": "Là chẩn đoán loại trừ vì triệu chứng không đặc hiệu; cần loại trừ các nguyên nhân tăng thân nhiệt/nhiễm trùng khác và sốc nhiệt (có rối loạn thần kinh trung ương)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong điều trị cấp cứu sốc nhiệt do gắng sức (EHS), việc ngâm mình trong nước lạnh có hiệu quả làm mát vượt trội so với quạt gió thông thường vì lý do vật lý nào?",
+   "o": [
+    "Độ dẫn nhiệt của nước lớn hơn 25 lần so với không khí ở cùng nhiệt độ",
+    "Nước làm ngừng hoàn toàn tuần hoàn ngoại vi",
+    "Không khí truyền nhiệt nhanh hơn nước 10 lần",
+    "Nước làm tăng sinh nhiệt gấp 20 lần"
+   ],
+   "a": 0,
+   "e": "Nước có độ dẫn nhiệt gấp 25 lần không khí nên tản nhiệt cực nhanh khi làm mát cấp cứu sốc nhiệt.",
+   "ev": "Trong khi không khí là một chất cách nhiệt hiệu quả, độ dẫn nhiệt của nước lại lớn hơn 25 lần so với không khí ở cùng nhiệt độ."
+  },
+  {
+   "q": "Hoạt động tập luyện thể lực gắng sức có thể làm tăng tốc độ sinh nhiệt của cơ thể lên gấp bao nhiêu lần so với lúc nghỉ?",
+   "o": [
+    "2 lần",
+    "5 lần",
+    "100 lần",
+    "20 lần"
+   ],
+   "a": 3,
+   "e": "Gắng sức thể lực làm tăng sinh nhiệt gấp 20 lần, dễ dẫn đến EHS trong môi trường nóng ẩm.",
+   "ev": "Tập luyện thể lực gắng sức có thể làm tăng sinh nhiệt gấp hai mươi lần (20 lần)."
+  },
+  {
+   "q": "So sánh giữa sốc nhiệt kinh điển (CHS) và sốc nhiệt do gắng sức (EHS), đặc điểm nào đúng?",
+   "o": [
+    "CHS chỉ gặp ở vận động viên marathon",
+    "EHS thường gặp ở người trẻ tuổi, trước đó khỏe mạnh; CHS thường gặp ở người cao tuổi, thiếu điều hòa trong đợt nắng nóng",
+    "EHS chỉ gặp ở người nằm liệt giường",
+    "Cả hai đều không có tăng thân nhiệt"
+   ],
+   "a": 1,
+   "e": "CHS xảy ra ở người già/bệnh nền trong đợt nóng; EHS xảy ra ở người trẻ khỏe khi gắng sức mạnh.",
+   "ev": "Trái ngược với những người bị CHS, bệnh nhân bị say nóng / sốc nhiệt do gắng sức (EHS) thường trẻ tuổi và trước đó khỏe mạnh"
+  },
+  {
+   "q": "Nhận định nào đúng về chẩn đoán kiệt sức do nhiệt (heat exhaustion)?",
+   "o": [
+    "Là chẩn đoán loại trừ vì triệu chứng không đặc hiệu",
+    "Luôn có hôn mê sâu và liệt nửa người",
+    "Chẩn đoán xác định bằng chụp X-quang ngực",
+    "Không cần loại trừ nhiễm trùng huyết"
+   ],
+   "a": 0,
+   "e": "Kiệt sức do nhiệt có triệu chứng không đặc hiệu và là chẩn đoán loại trừ sau khi loại trừ sốc nhiệt và các nguyên nhân sốt/tăng thân nhiệt khác.",
+   "ev": "Kiệt sức do nhiệt thường là một chẩn đoán loại trừ vì có nhiều triệu chứng không đặc hiệu."
+  },
+  {
+   "q": "Bệnh lý nào cần được loại trừ trước khi kết luận một bệnh nhân chỉ bị kiệt sức do nhiệt đơn thuần?",
+   "o": [
+    "Viêm da tiếp xúc",
+    "Cận thị",
+    "Các nguyên nhân tăng thân nhiệt khác (nhiễm trùng, độc chất, sốc nhiệt có tổn thương TKTW)",
+    "Sỏi mật không triệu chứng"
+   ],
+   "a": 2,
+   "e": "Cần bảo lưu chẩn đoán xác định cho đến khi các nguyên nhân tiềm tàng khác gây tăng thân nhiệt được loại trừ.",
+   "ev": "Chẩn đoán xác định nên được bảo lưu cho đến khi các nguyên nhân tiềm tàng khác gây tăng thân nhiệt được loại trừ."
+  }
+ ],
+ "imgq": []
+}

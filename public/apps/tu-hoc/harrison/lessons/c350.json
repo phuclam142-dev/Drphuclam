@@ -1,0 +1,102 @@
+{
+ "ch": 350,
+ "section": 10,
+ "title_vi": "Viêm gan virus cấp",
+ "title_en": "Acute Viral Hepatitis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt đặc điểm virus học, đường lây truyền, thời gian ủ bệnh và huyết thanh học chẩn đoán năm virus gây viêm gan cấp (HAV, HBV, HCV, HDV, HEV).",
+  "Nhận biết các dấu hiệu tiên lượng nặng của viêm gan tối cấp và nắm vững nguyên tắc phòng ngừa (tiêm chủng HAV, HBV, dự phòng lây truyền mẹ con)."
+ ],
+ "read": [
+  {
+   "t": "Hầu hết các ca viêm gan virus cấp do 5 tác nhân: HAV, HBV, HCV, HDV và HEV; tất cả đều là virus RNA ngoại trừ HBV là virus DNA nhân lên theo cơ chế tương tự retrovirus. Chẩn đoán viêm gan A cấp (ủ bệnh 3–4 tuần) dựa vào IgM anti-HAV (tồn tại ~3 tháng, sau đó IgG chiếm ưu thế). Với HBV, anti-HBc xuất hiện trong vòng 1–2 tuần sau HBsAg; bệnh nhân mắc HBV cấp hoặc đang trong 'giai đoạn cửa sổ' đều có IgM anti-HBc dương tính. Lây truyền chu sinh HBV xảy ra ở >90% bà mẹ HBsAg+/HBeAg+ nhưng chỉ 10–15% ở bà mẹ HBsAg+/anti-HBe+; nhiễm HBV chu sinh thường gây trạng thái dung nạp miễn dịch cao, không triệu chứng cấp nhưng gần như chắc chắn tiến triển mạn tính."
+  },
+  {
+   "t": "HDV là virus RNA khiếm khuyết cần chức năng hỗ trợ của HBsAg của HBV để nhân lên; HDV có thể lây nhiễm dạng đồng nhiễm cấp HBV/HDV (IgM anti-HBc và anti-HDV, tỷ lệ tối cấp/mạn hóa khác biệt) hoặc bội nhiễm trên nền HBV mạn (IgG anti-HBc và anti-HDV, nguy cơ tiến triển nặng tới 20%), cần lưu ý IgG anti-HDV có thể chậm xuất hiện 30–40 ngày. Tỷ lệ tử vong chung của viêm gan A và B cấp rất thấp (~0,1%) nhưng tăng cao ở người cao tuổi và bệnh mạn tính; HBV chiếm >50% các ca viêm gan virus tối cấp (thường liên quan HDV hoặc HCV mạn nền). Cổ trướng, phù ngoại biên và bệnh não gan sớm báo hiệu tiên lượng rất xấu; tăng aminotransferase nhẹ đơn độc không chống chỉ định cho việc trở lại hoạt động dần dần."
+  }
+ ],
+ "points": [
+  {
+   "q": "Xét nghiệm huyết thanh học nào khẳng định chẩn đoán viêm gan A cấp tính?",
+   "a": "Sự hiện diện của IgM anti-HAV trong huyết thanh (tồn tại khoảng 3 tháng, hiếm khi 6–12 tháng, sau đó IgG anti-HAV chiếm ưu thế)."
+  },
+  {
+   "q": "Ý nghĩa của IgM anti-HBc trong 'giai đoạn cửa sổ' của viêm gan B cấp là gì?",
+   "a": "Trong giai đoạn cửa sổ (khi HBsAg đã âm tính nhưng anti-HBs chưa phát hiện được), bệnh nhân viêm gan B cấp vẫn có IgM anti-HBc dương tính giúp chẩn đoán xác định."
+  },
+  {
+   "q": "Phân biệt huyết thanh học giữa đồng nhiễm HBV/HDV và bội nhiễm HDV trên nền HBV mạn?",
+   "a": "Đồng nhiễm cấp HBV/HDV có IgM anti-HBc và anti-HDV dương tính; bội nhiễm HDV trên người mang HBV mạn có IgG anti-HBc và anti-HDV dương tính."
+  },
+  {
+   "q": "Nguy cơ lây truyền HBV chu sinh từ mẹ sang con phụ thuộc vào tình trạng HBeAg như thế nào?",
+   "a": "Bà mẹ HBsAg dương tính kèm HBeAg dương tính lây truyền cho >90% trẻ sinh ra, trong khi bà mẹ HBsAg dương tính có anti-HBe chỉ lây nhiễm ở 10–15%."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong năm virus gây viêm gan cấp điển hình (HAV, HBV, HCV, HDV, HEV), virus nào có bộ gen là DNA?",
+   "o": [
+    "HAV",
+    "HBV",
+    "HDV",
+    "HEV"
+   ],
+   "a": 1,
+   "e": "HAV, HCV, HDV và HEV đều là virus RNA; chỉ có HBV là virus DNA nhưng nhân lên qua chất trung gian RNA theo cơ chế tương tự retrovirus.",
+   "ev": "Tất cả các virus viêm gan ở người này đều là virus RNA, ngoại trừ virus viêm gan B là virus DNA nhưng nhân lên theo cơ chế tương tự retrovirus."
+  },
+  {
+   "q": "Một bệnh nhân nghi ngờ viêm gan B cấp nhưng xét nghiệm HBsAg âm tính và anti-HBs cũng âm tính ('giai đoạn cửa sổ'). Dấu ấn huyết thanh nào giúp xác định chẩn đoán viêm gan B cấp?",
+   "o": [
+    "IgG anti-HAV",
+    "Anti-HBe",
+    "IgM anti-HBc",
+    "IgG anti-HDV"
+   ],
+   "a": 2,
+   "e": "Bệnh nhân mắc viêm gan B cấp tính hoặc gần đây, kể cả trong giai đoạn cửa sổ anti-HBc, đều có IgM anti-HBc dương tính trong huyết thanh.",
+   "ev": "Do đó, những bệnh nhân mắc viêm gan B hiện tại hoặc gần đây, bao gồm cả những bệnh nhân đang trong giai đoạn cửa sổ anti-HBc, đều có IgM anti-HBc trong huyết thanh."
+  },
+  {
+   "q": "Một bệnh nhân mang HBsAg mạn tính nay xuất hiện đợt viêm gan cấp nặng, xét nghiệm IgG anti-HBc (+) và anti-HDV (+). Kết quả này phù hợp nhất với bệnh cảnh nào?",
+   "o": [
+    "Bội nhiễm HDV trên nền nhiễm HBV mạn tính",
+    "Đồng nhiễm cấp HBV/HDV",
+    "Nhiễm HDV đơn độc không có HBV",
+    "Viêm gan B cấp đã hồi phục hoàn toàn"
+   ],
+   "a": 0,
+   "e": "Đồng nhiễm HBV/HDV có IgM anti-HBc (+) và anti-HDV (+), còn bội nhiễm HDV trên người nhiễm HBV mạn có IgG anti-HBc (+) và anti-HDV (+).",
+   "ev": "HBV/HDV — IgM anti-HBc và anti-HDV; bội nhiễm HDV — IgG anti-HBc và anti-HDV"
+  },
+  {
+   "q": "Một sản phụ mang thai có HBsAg dương tính và HBeAg dương tính nhưng không được điều trị hay dự phòng miễn dịch cho trẻ. Tỷ lệ lây truyền HBV chu sinh cho trẻ xấp xỉ bao nhiêu?",
+   "o": [
+    "~5%",
+    "10–15%",
+    "~50%",
+    ">90%"
+   ],
+   "a": 3,
+   "e": "Khả năng lây truyền chu sinh tương quan mạnh với HBeAg và tải lượng virus: >90% bà mẹ HBeAg dương tính truyền HBV cho con, so với 10–15% ở bà mẹ có anti-HBe.",
+   "ev": "Ví dụ, các bà mẹ dương tính HBsAg dương tính HBeAg hầu như luôn (>90%) truyền nhiễm viêm gan B cho con cái, trong khi các bà mẹ dương tính HBsAg có anti-HBe hiếm khi (10–15%) lây nhiễm cho con cái."
+  },
+  {
+   "q": "Trong số các nguyên nhân virus gây viêm gan tối cấp, tác nhân nào chiếm >50% số trường hợp (thường phối hợp thêm HDV hoặc HCV mạn nền)?",
+   "o": [
+    "HBV",
+    "HAV",
+    "HCV đơn độc",
+    "HEV ở người trưởng thành nam"
+   ],
+   "a": 0,
+   "e": "Viêm gan B chiếm >50% các ca viêm gan virus tối cấp, nhiều trường hợp trong số đó đồng nhiễm/bội nhiễm HDV hoặc trên nền viêm gan C mạn tính.",
+   "ev": "Viêm gan B chiếm >50% các trường hợp tối cấp của viêm gan virus, một tỷ lệ đáng kể trong số đó có liên quan đến nhiễm HDV và một tỷ lệ khác liên quan đến viêm gan C mạn tính nền."
+  }
+ ],
+ "imgq": []
+}

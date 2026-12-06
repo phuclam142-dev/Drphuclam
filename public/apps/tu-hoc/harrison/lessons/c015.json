@@ -1,0 +1,102 @@
+{
+ "ch": 15,
+ "section": 2,
+ "title_vi": "Đau ngực",
+ "title_en": "Chest Discomfort",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân tầng nguy cơ các nguyên nhân đe dọa tính mạng ở bệnh nhân đau ngực cấp không do chấn thương dựa trên bệnh sử, khám lâm sàng và ECG.",
+  "Áp dụng hợp lý troponin tim độ nhạy cao, X-quang ngực, D-dimer, BNP và chẩn đoán hình ảnh mạch vành trong loại trừ hoặc xác định hội chứng mạch vành cấp."
+ ],
+ "read": [
+  {
+   "t": "Đau ngực cấp không do chấn thương là lý do khám phổ biến ở khoa cấp cứu và ngoại trú; nguyên nhân thường gặp nhất là bệnh lý đường tiêu hóa, trong khi các tình trạng tim phổi đe dọa tính mạng khác chiếm khoảng 5% và tỷ lệ chẩn đoán xác định hội chứng mạch vành cấp (ACS) chỉ dưới 15% (10–20% ở hầu hết quần thể chưa chọn lọc). Riêng tính chất đau không bao giờ đủ để chẩn đoán xác định: đau do thiếu máu cơ tim điển hình là cảm giác nặng ngực, đè ép, siết chặt, và triệu chứng dịu nhanh sau nitroglycerin cũng gặp ở co thắt thực quản. Khó thở tuy không đặc hiệu nhưng rất gợi ý nguyên nhân tim phổi, còn phù phổi cấp là chỉ dấu nguy cơ cao."
+  },
+  {
+   "t": "Điện tâm đồ giữ vai trò thiết yếu; dấu hiệu ST chênh xuống và sóng T đảo đối xứng sâu ít nhất 0,2 mV giúp phát hiện thiếu máu cơ tim khi không có STEMI và tiên lượng nguy cơ tử vong/tái phát cao hơn. Ở bệnh nhân đến viện sau khởi phát triệu chứng hơn 2–3 giờ, nồng độ troponin tim rất thấp trên xét nghiệm độ nhạy cao ngay lúc nhập viện giúp loại trừ nhồi máu cơ tim với giá trị tiên đoán âm >99%. Các công cụ phân tầng nguy cơ ACS thường kết hợp triệu chứng điển hình, tuổi cao, tiền sử/yếu tố nguy cơ xơ vữa, bất thường ECG thiếu máu cục bộ và tăng troponin; chụp CT mạch vành là kỹ thuật không xâm lấn được ưu tiên nhờ độ nhạy cao phát hiện bệnh mạch vành tắc nghẽn."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ hội chứng mạch vành cấp (ACS) và nguyên nhân phổ biến nhất trong đau ngực cấp không do chấn thương là bao nhiêu?",
+   "a": "Nguyên nhân phổ biến nhất là bệnh lý đường tiêu hóa; các tình trạng tim phổi đe dọa tính mạng khác chiếm khoảng 5%, còn tỷ lệ chẩn đoán xác định ACS chỉ dưới 15% (dao động 10–20% ở hầu hết quần thể chưa chọn lọc)."
+  },
+  {
+   "q": "Giá trị và giới hạn của đáp ứng với nitroglycerin trong đánh giá đau ngực là gì?",
+   "a": "Đau dịu đi trong vài phút sau dùng nitroglycerin gợi ý thiếu máu cơ tim nhưng không đủ độ nhạy và độ đặc hiệu để chẩn đoán xác định, vì co thắt thực quản cũng đáp ứng nhanh với nitroglycerin."
+  },
+  {
+   "q": "Khi nào xét nghiệm troponin tim độ nhạy cao ngay lúc nhập viện đủ để loại trừ nhồi máu cơ tim?",
+   "a": "Ở bệnh nhân đến viện sau khởi phát triệu chứng hơn 2–3 giờ, nồng độ troponin tim rất thấp trên xét nghiệm độ nhạy cao ngay thời điểm nhập viện có thể loại trừ nhồi máu cơ tim với giá trị tiên đoán âm >99%."
+  },
+  {
+   "q": "Năm yếu tố chung trên hầu hết các công cụ phân tầng nguy cơ ở bệnh nhân nghi ACS là gì?",
+   "a": "(1) Triệu chứng điển hình cho ACS; (2) tuổi cao; (3) yếu tố nguy cơ hoặc tiền sử xơ vữa động mạch; (4) bất thường ECG dạng thiếu máu cục bộ; và (5) tăng nồng độ troponin tim."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nhóm nguyên nhân nào phổ biến nhất ở bệnh nhân đến khám vì đau ngực cấp không do chấn thương?",
+   "o": [
+    "Bệnh lý đường tiêu hóa",
+    "Bóc tách động mạch chủ cấp",
+    "Hội chứng mạch vành cấp có ST chênh lên",
+    "Thuyên tắc phổi cấp"
+   ],
+   "a": 0,
+   "e": "Ở bệnh nhân đau ngực cấp không do chấn thương, nguyên nhân phổ biến nhất là bệnh lý đường tiêu hóa, trong khi các tình trạng tim phổi đe dọa tính mạng khác chiếm khoảng 5% và ACS chiếm dưới 15%.",
+   "ev": "Nguyên nhân phổ biến nhất là bệnh lý đường tiêu hóa (Hình 15-1), trong khi các tình trạng tim phổi đe dọa tính mạng khác chỉ chiếm khoảng 5%."
+  },
+  {
+   "q": "Vì sao không thể chỉ dựa vào việc đau ngực dịu đi nhanh sau ngậm nitroglycerin để khẳng định nguyên nhân thiếu máu cơ tim?",
+   "o": [
+    "Vì nhồi máu cơ tim cấp thường giảm đau hoàn toàn chỉ sau một liều nitroglycerin",
+    "Vì bóc tách động mạch chủ cũng giảm đau sau nitroglycerin",
+    "Vì co thắt thực quản cũng đáp ứng nhanh với nitroglycerin",
+    "Vì nitroglycerin chỉ có tác dụng trong viêm màng ngoài tim"
+   ],
+   "a": 2,
+   "e": "Đau dịu sau vài phút dùng nitroglycerin gợi ý thiếu máu cơ tim nhưng không đủ độ nhạy và độ đặc hiệu để chẩn đoán xác định vì co thắt thực quản cũng đáp ứng nhanh với thuốc này.",
+   "ev": "Đau dịu đi trong vòng vài phút sau dùng nitroglycerin gợi ý thiếu máu cơ tim nhưng không đủ độ nhạy và độ đặc hiệu để chẩn đoán xác định vì co thắt thực quản cũng đáp ứng nhanh với nitroglycerin."
+  },
+  {
+   "q": "Dấu hiệu ECG nào dưới đây giúp phát hiện thiếu máu cơ tim khi không có STEMI và báo hiệu nguy cơ tử vong hoặc thiếu máu tái phát cao hơn?",
+   "o": [
+    "ST chênh xuống và sóng T đảo đối xứng sâu ít nhất 0,2 mV",
+    "Sóng P hai pha đơn độc ở chuyển đạo V1",
+    "Trục điện tim lệch phải nhẹ đơn thuần",
+    "Block nhánh phải không hoàn toàn không kèm thay đổi ST-T"
+   ],
+   "a": 0,
+   "e": "ST chênh xuống và sóng T đảo đối xứng sâu ít nhất 0,2 mV giúp phát hiện thiếu máu cơ tim khi không có STEMI và tiên lượng nguy cơ tử vong hoặc thiếu máu tái phát cao hơn.",
+   "ev": "ST chênh xuống và sóng T đảo đối xứng sâu ít nhất 0.2 mV giúp phát hiện thiếu máu cơ tim khi không có STEMI, đồng thời báo hiệu nguy cơ tử vong hoặc thiếu máu tái phát cao hơn."
+  },
+  {
+   "q": "Ở bệnh nhân đau ngực đến khoa cấp cứu sau khởi phát triệu chứng hơn 2–3 giờ, giá trị tiên đoán âm của nồng độ troponin tim rất thấp trên xét nghiệm độ nhạy cao ngay lúc nhập viện để loại trừ nhồi máu cơ tim là bao nhiêu?",
+   "o": [
+    ">75%",
+    ">99%",
+    ">90%",
+    ">85%"
+   ],
+   "a": 1,
+   "e": "Nếu đến viện >2–3 giờ sau khởi phát triệu chứng, troponin tim rất thấp trên xét nghiệm độ nhạy cao ngay lúc nhập viện có giá trị tiên đoán âm >99% để loại trừ nhồi máu cơ tim.",
+   "ev": "Ở bệnh nhân đến viện sau khởi phát triệu chứng hơn 2–3 giờ, nồng độ troponin tim rất thấp trên xét nghiệm độ nhạy cao ngay thời điểm nhập viện có thể đủ để loại trừ nhồi máu cơ tim với giá trị tiên đoán âm >99%."
+  },
+  {
+   "q": "Về chẩn đoán hình ảnh tim phổi ở bệnh nhân đau ngực, nhận định nào sau đây ĐÚNG?",
+   "o": [
+    "Dấu hiệu Westermark trên X-quang ngực gợi ý viêm màng ngoài tim mạn",
+    "SPECT cho độ chính xác cao hơn và ít kết quả không chẩn đoán được hơn PET",
+    "Trung thất giãn rộng trên X-quang ngực là dấu hiệu đặc hiệu của co thắt thực quản",
+    "Chụp CT mạch vành được ưu tiên nhờ độ nhạy cao phát hiện bệnh mạch vành tắc nghẽn"
+   ],
+   "a": 3,
+   "e": "Chụp CT mạch vành nổi lên là kỹ thuật ưu tiên nhờ độ nhạy cao phát hiện bệnh mạch vành tắc nghẽn; PET chính xác hơn SPECT; dấu hiệu Westermark/bướu Hampton gợi ý thuyên tắc phổi; trung thất giãn rộng gợi ý bóc tách động mạch chủ.",
+   "ev": " Chụp CT mạch vành (xem Chương 248): Nổi lên là kỹ thuật được ưu tiên nhờ độ nhạy cao phát hiện bệnh mạch vành tắc nghẽn."
+  }
+ ],
+ "imgq": []
+}

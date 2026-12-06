@@ -1,0 +1,102 @@
+{
+ "ch": 31,
+ "section": 2,
+ "title_vi": "Sa sút trí tuệ",
+ "title_en": "Dementia",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt sa sút trí tuệ có thể hồi phục (thiếu B12, nhiễm độc rượu/thuốc, nhiễm trùng CNS) với các bệnh thoái hóa thần kinh và sa sút trí tuệ mạch máu.",
+  "Cập nhật các dấu ấn sinh học (PET amyloid/tau, sinh thiết da α-synuclein) và điều trị triệu chứng (ức chế cholinesterase) cùng kháng thể kháng amyloid."
+ ],
+ "read": [
+  {
+   "t": "Sa sút trí tuệ là sự suy giảm mắc phải các năng lực nhận thức làm ảnh hưởng đến hoạt động sống hằng ngày, ảnh hưởng >6 triệu người tại Hoa Kỳ với chi phí >300 tỷ USD/năm. Cách tiếp cận thiết yếu là tách biệt các nguyên nhân có thể hồi phục hoặc điều trị được (nhiễm độc mạn tính do rượu/thuốc kê đơn, thiếu vitamin B12 do thiếu máu ác tính/ăn chay trường/cắt dạ dày/dùng kháng H2 kéo dài, hay nhiễm trùng CNS như HIV và giang mai ở người có yếu tố nguy cơ) — ngay cả xét nghiệm có tỷ lệ dương tính 1–2% vẫn đáng thực hiện để không bỏ sót ca có thể điều trị."
+  },
+  {
+   "t": "Về bệnh học phân tử, chẩn đoán chính xác giúp định hướng điều trị: PET amyloid và PET tau phát hiện trực tiếp mảng amyloid và đám rối tơ thần kinh trong bệnh Alzheimer (AD), trong khi sinh thiết da nhuộm miễn dịch phát hiện α-synuclein phosphoryl hóa giúp chẩn đoán PD và sa sút trí tuệ thể Lewy (DLB) với độ nhạy và độ đặc hiệu cao. Lưu ý LATE tăng theo tuổi (>50% ở người sa sút trí tuệ tử vong >90 tuổi), còn sa sút trí tuệ mạch máu phổ biến hơn ở châu Á do xơ vữa động mạch nội sọ cao hơn. Điều trị gồm kiểm soát yếu tố môi trường/chuyển hóa trước khi dùng thuốc hành vi, sử dụng thuốc ức chế cholinesterase cho AD (donepezil, rivastigmine, galantamine) và PDD (rivastigmine), cùng các kháng thể truyền tĩnh mạch (lecanemab mỗi 2 tuần; aducanumab và donanemab hằng tháng)."
+  }
+ ],
+ "points": [
+  {
+   "q": "Các nguyên nhân có thể điều trị hoặc hồi phục được cần tầm soát khi đánh giá sa sút trí tuệ?",
+   "a": "Gồm nhiễm độc mạn tính (rượu, thuốc kê đơn), thiếu vitamin B12 (do thiếu máu ác tính, ăn chay trường, xạ trị ruột, tiền sử phẫu thuật dạ dày, dùng kéo dài thuốc đối kháng H2), và nhiễm trùng CNS (HIV, giang mai khi có hành vi nguy cơ cao hoặc tiêm chích ma túy). Ngay cả xét nghiệm có tỷ lệ dương tính 1–2% vẫn đáng làm để tránh bỏ sót."
+  },
+  {
+   "q": "Vai trò của PET amyloid/tau và sinh thiết da trong chẩn đoán phân biệt sa sút trí tuệ?",
+   "a": "PET amyloid và PET tau hỗ trợ chẩn đoán bệnh Alzheimer (AD) bằng cách phát hiện trực tiếp mảng amyloid và đám rối tơ thần kinh. Sinh thiết da nhuộm miễn dịch phát hiện α-synuclein phosphoryl hóa đồng định vị với bó sợi thần kinh có độ nhạy và độ đặc hiệu cao ở bệnh nhân đang sống mắc PD và DLB."
+  },
+  {
+   "q": "Điểm khác biệt về dịch tễ địa lý của sa sút trí tuệ mạch máu và đặc điểm tuổi của LATE?",
+   "a": "Sa sút trí tuệ mạch máu phổ biến hơn ở các quốc gia châu Á do tỷ lệ hiện mắc xơ vữa động mạch nội sọ cao hơn. Biến đổi giải phẫu bệnh của LATE tăng theo tuổi: tìm thấy ở ~20% người sa sút trí tuệ tử vong ở tuổi <70 so với >50% ở tuổi >90."
+  },
+  {
+   "q": "Các thuốc ức chế cholinesterase và kháng thể đơn dòng truyền tĩnh mạch trong điều trị sa sút trí tuệ?",
+   "a": "Thuốc ức chế cholinesterase dùng cho AD (donepezil, rivastigmine, galantamine) và sa sút trí tuệ bệnh Parkinson — PDD (rivastigmine). Các kháng thể truyền tĩnh mạch gồm lecanemab (mỗi 2 tuần), aducanumab và donanemab (hằng tháng); trước khi dùng thuốc điều trị rối loạn hành vi, cần tìm các yếu tố môi trường hoặc chuyển hóa có thể điều chỉnh."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Vì sao các bác sĩ lâm sàng vẫn được khuyến cáo thực hiện một số xét nghiệm sàng lọc dù tỷ lệ dương tính chỉ khoảng 1–2% trong đánh giá sa sút trí tuệ?",
+   "o": [
+    "Để thay thế hoàn toàn việc khai thác năng lực chức năng hằng ngày",
+    "Để phân biệt chắc chắn AD với LATE khi còn sống",
+    "Để tránh bỏ sót một nguyên nhân sa sút trí tuệ có thể điều trị hoặc hồi phục được",
+    "Vì xét nghiệm thường quy luôn có độ đặc hiệu 100% cho DLB"
+   ],
+   "a": 2,
+   "e": "Ngay cả một xét nghiệm chỉ có tỷ lệ dương tính 1–2% vẫn đáng thực hiện nếu phương án thay thế là bỏ sót một nguyên nhân sa sút trí tuệ có thể điều trị được.",
+   "ev": "Tuy nhiên, ngay cả một xét nghiệm chỉ có tỷ lệ dương tính 1– 2% vẫn đáng thực hiện nếu phương án thay thế là bỏ sót một nguyên nhân sa sút trí tuệ có thể điều trị được."
+  },
+  {
+   "q": "Phương pháp nào có thể phát hiện α-synuclein phosphoryl hóa với độ nhạy và độ đặc hiệu cao ở bệnh nhân đang sống mắc bệnh Parkinson (PD) và sa sút trí tuệ thể Lewy (DLB)?",
+   "o": [
+    "Sinh thiết da nhuộm miễn dịch",
+    "Chụp PET amyloid não",
+    "Định lượng vitamin B12 huyết thanh",
+    "Chụp CT sọ não không cản quang"
+   ],
+   "a": 0,
+   "e": "α-Synuclein có thể được phát hiện với độ nhạy và độ đặc hiệu cao ở bệnh nhân đang sống mắc PD và DLB thông qua sinh thiết da nhuộm miễn dịch phát hiện α-synuclein phosphoryl hóa đồng định vị với các bó sợi thần kinh.",
+   "ev": "α-Synuclein cũng có thể được phát hiện với độ nhạy và độ đặc hiệu cao ở bệnh nhân đang sống mắc PD và DLB thông qua sinh thiết da nhuộm miễn dịch phát hiện α-synuclein phosphoryl hóa đồng định vị với các bó sợi thần kinh."
+  },
+  {
+   "q": "Vì sao sa sút trí tuệ mạch máu phổ biến hơn ở các quốc gia châu Á?",
+   "o": [
+    "Do tỷ lệ đột biến gen MAPT cao hơn",
+    "Do tỷ lệ hiện mắc xơ vữa động mạch nội sọ cao hơn",
+    "Do tỷ lệ thiếu vitamin B12 cao gấp bốn lần",
+    "Do sử dụng rộng rãi thuốc đối kháng thụ thể H2"
+   ],
+   "a": 1,
+   "e": "Sa sút trí tuệ mạch máu phổ biến hơn ở các quốc gia châu Á do tỷ lệ hiện mắc xơ vữa động mạch nội sọ cao hơn.",
+   "ev": "CÁC KHÍA CẠNH TOÀN CẦU Sa sút trí tuệ mạch máu (Chương 444) phổ biến hơn ở các quốc gia châu Á, do tỷ lệ hiện mắc xơ vữa động mạch nội sọ cao hơn."
+  },
+  {
+   "q": "Thuốc ức chế cholinesterase nào được chỉ định cho cả bệnh Alzheimer (AD) và sa sút trí tuệ liên quan bệnh Parkinson (PDD)?",
+   "o": [
+    "Lecanemab",
+    "Donanemab",
+    "Donepezil đơn độc",
+    "Rivastigmine"
+   ],
+   "a": 3,
+   "e": "Các thuốc ức chế cholinesterase điều trị AD gồm donepezil, rivastigmine, galantamine; riêng PDD sử dụng rivastigmine.",
+   "ev": "Các thuốc ức chế cholinesterase đang được sử dụng để điều trị AD (donepezil, rivastigmine, galantamine) và PDD (rivastigmine)."
+  },
+  {
+   "q": "Trong các thuốc kháng thể điều trị bệnh Alzheimer dưới đây, thuốc nào được truyền tĩnh mạch mỗi 2 tuần?",
+   "o": [
+    "Lecanemab",
+    "Donanemab",
+    "Aducanumab",
+    "Galantamine"
+   ],
+   "a": 0,
+   "e": "Lecanemab được truyền tĩnh mạch mỗi 2 tuần, trong khi aducanumab và donanemab được truyền tĩnh mạch hằng tháng.",
+   "ev": "Cả ba thuốc đều được truyền tĩnh mạch mỗi 2 tuần (lecanemab) hoặc hằng tháng (aducanumab và donanemab)."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,102 @@
+{
+ "ch": 194,
+ "section": 5,
+ "title_vi": "Nhiễm trùng do Chlamydia",
+ "title_en": "Chlamydial Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày đặc điểm sinh học của Chlamydia, tỷ lệ nhiễm không triệu chứng ở nam thanh thiếu niên và khuyến cáo tầm soát của CDC ở phụ nữ mang thai.",
+  "Nắm được quy trình chẩn đoán viêm cổ tử cung do Chlamydia bằng NAAT và chỉ định xác định serovar khi nghi ngờ LGV."
+ ],
+ "read": [
+  {
+   "t": "Chlamydia là những vi khuẩn nội bào bắt buộc gây nhiều bệnh lý ở người và động vật. Về dịch tễ học, nhiễm chlamydia không triệu chứng được ghi nhận ở 5–10% thanh thiếu niên nam có hoạt động tình dục khi sàng lọc tại trường học hoặc trung tâm cộng đồng. CDC khuyến cáo tất cả phụ nữ mang thai <25 tuổi và phụ nữ >25 tuổi có nguy cơ cao nên được tầm soát thường quy Chlamydia ngay trong lần khám thai đầu tiên."
+  },
+  {
+   "t": "Trên lâm sàng, không thể phân biệt nhiễm Chlamydia với các tác nhân như Neisseria gonorrhoeae, Haemophilus influenzae, Streptococcus pneumoniae hay HSV chỉ dựa vào triệu chứng, do đó bắt buộc chẩn đoán bằng xét nghiệm. Chẩn đoán viêm cổ tử cung dựa vào sự hiện diện của bạch cầu đa nhân trung tính (PMNs) trên tăm bông cổ tử cung và xác nhận Chlamydia bằng xét nghiệm khuếch đại acid nucleic (NAAT). Khi nghi ngờ lâm sàng bệnh u hạt bạch huyết hoa liễu (LGV), việc xác định serovar là ngoại lệ quan trọng vì chủng LGV đòi hỏi thời gian điều trị kéo dài hơn."
+  }
+ ],
+ "points": [
+  {
+   "q": "Khi nào việc xác định serovar của Chlamydia trở nên quan trọng trên lâm sàng?",
+   "a": "Ngoại lệ duy nhất là khi nghi ngờ LGV trên cơ sở lâm sàng, vì các chủng LGV thường đòi hỏi thời gian điều trị kéo dài hơn."
+  },
+  {
+   "q": "Khuyến cáo tầm soát Chlamydia của CDC đối với phụ nữ mang thai là gì?",
+   "a": "Tất cả phụ nữ mang thai <25 tuổi và những người >25 tuổi có nguy cơ cao nên được tầm soát thường quy Chlamydia trong lần khám thai đầu tiên."
+  },
+  {
+   "q": "Tỷ lệ nhiễm chlamydia không triệu chứng ở thanh thiếu niên nam có hoạt động tình dục khi sàng lọc là bao nhiêu?",
+   "a": "Được chứng minh ở 5–10% thanh thiếu niên nam có hoạt động tình dục tại các phòng khám trường học hoặc trung tâm cộng đồng."
+  },
+  {
+   "q": "Tiêu chuẩn chẩn đoán viêm cổ tử cung và xác nhận nhiễm Chlamydia là gì?",
+   "a": "Chẩn đoán viêm cổ tử cung dựa trên sự hiện diện của PMNs trên tăm bông cổ tử cung; sự hiện diện của Chlamydia được xác nhận bằng NAAT."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo khuyến cáo của CDC, nhóm phụ nữ mang thai nào cần được tầm soát thường quy Chlamydia ngay trong lần khám thai đầu tiên?",
+   "o": [
+    "Chỉ phụ nữ mang thai >35 tuổi có triệu chứng tiết dịch",
+    "Không khuyến cáo tầm soát ở phụ nữ mang thai",
+    "Chỉ phụ nữ sinh con so trên 30 tuổi",
+    "Tất cả phụ nữ mang thai <25 tuổi và những người >25 tuổi có nguy cơ cao"
+   ],
+   "a": 3,
+   "e": "CDC khuyến cáo tất cả phụ nữ mang thai <25 tuổi và những người >25 tuổi có nguy cơ cao nên được tầm soát thường quy Chlamydia trong lần khám thai đầu tiên.",
+   "ev": "Ngoài ra, CDC khuyến cáo rằng tất cả phụ nữ mang thai <25 tuổi và những người >25 tuổi có nguy cơ cao nên được tầm soát thường quy Chlamydia trong lần khám thai đầu tiên."
+  },
+  {
+   "q": "Trong tình huống lâm sàng nào việc xác định serovar của Chlamydia là ngoại lệ quan trọng cần thực hiện?",
+   "o": [
+    "Khi nghi ngờ LGV trên cơ sở lâm sàng vì các chủng LGV đòi hỏi thời gian điều trị kéo dài hơn",
+    "Viêm kết mạc nhẹ ở người lớn",
+    "Viêm niệu đạo sau lậu không triệu chứng",
+    "Mọi trường hợp tầm soát ở phòng khám trường học"
+   ],
+   "a": 0,
+   "e": "Khi nghi ngờ LGV trên cơ sở lâm sàng, việc xác định serovar rất quan trọng vì các chủng LGV thường đòi hỏi thời gian điều trị kéo dài hơn.",
+   "ev": "Ngoại lệ duy nhất áp dụng khi nghi ngờ LGV trên cơ sở lâm sàng; trong tình huống này, việc xác định serovar là quan trọng vì các chủng LGV thường đòi hỏi thời gian điều trị kéo dài hơn."
+  },
+  {
+   "q": "Tỷ lệ nhiễm chlamydia không triệu chứng được phát hiện khi sàng lọc ở thanh thiếu niên nam có hoạt động tình dục tại phòng khám trường học hoặc trung tâm cộng đồng là bao nhiêu?",
+   "o": [
+    "5–10%",
+    "0,5–1%",
+    "25–30%",
+    "50–60%"
+   ],
+   "a": 0,
+   "e": "Nhiễm chlamydia không triệu chứng được chứng minh ở 5–10% thanh thiếu niên nam có hoạt động tình dục khi sàng lọc.",
+   "ev": "Kết quả là, nhiễm chlamydia không triệu chứng đã được chứng minh ở 5–10% thanh thiếu niên nam có hoạt động tình dục được sàng lọc tại các phòng khám trường học hoặc trung tâm cộng đồng."
+  },
+  {
+   "q": "Viêm cổ tử cung và sự hiện diện của Chlamydia được chẩn đoán, xác nhận dựa vào các yếu tố nào?",
+   "o": [
+    "Tăng bạch cầu ái toan máu và cấy máu",
+    "Nhuộm Giemsa nước tiểu đầu dòng",
+    "Sự hiện diện của PMNs trên tăm bông cổ tử cung và xác nhận Chlamydia bằng NAAT",
+    "Chỉ dựa vào khám lâm sàng không cần xét nghiệm"
+   ],
+   "a": 2,
+   "e": "Chẩn đoán viêm cổ tử cung dựa trên sự hiện diện của PMNs trên tăm bông cổ tử cung, và xác nhận Chlamydia bằng xét nghiệm NAAT.",
+   "ev": "Chẩn đoán viêm cổ tử cung dựa trên sự hiện diện của PMNs trên tăm bông cổ tử cung như đã nêu ở trên; sự hiện diện của chlamydia được xác nhận bằng NAAT."
+  },
+  {
+   "q": "Vì sao không thể chỉ dựa vào lâm sàng để chẩn đoán phân biệt nhiễm Chlamydia với các tác nhân như N. gonorrhoeae, H. influenzae, S. pneumoniae hoặc HSV?",
+   "o": [
+    "Vì Chlamydia không bao giờ gây triệu chứng tại niêm mạc",
+    "Vì không thể phân biệt với các tác nhân này trên cơ sở lâm sàng nên cần chẩn đoán bằng xét nghiệm",
+    "Vì tất cả các tác nhân trên đều là vi khuẩn nội bào bắt buộc giống nhau",
+    "Vì chỉ HSV mới gây viêm cổ tử cung"
+   ],
+   "a": 1,
+   "e": "Các tác nhân này có biểu hiện lâm sàng chồng lấp, không thể phân biệt trên lâm sàng nên cần chẩn đoán xác định bằng xét nghiệm.",
+   "ev": "gonorrhoeae, Haemophilus influenzae, Streptococcus pneumoniae hoặc HSV) trên cơ sở lâm sàng; do đó, cần chẩn đoán bằng xét nghiệm."
+  }
+ ],
+ "imgq": []
+}

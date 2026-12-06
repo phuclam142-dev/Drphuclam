@@ -1,0 +1,102 @@
+{
+ "ch": 221,
+ "section": 5,
+ "title_vi": "Bệnh nấm Cryptococcus",
+ "title_en": "Cryptococcosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nêu vai trò của đánh giá dịch não tủy trong chẩn đoán và phân loại bệnh nấm Cryptococcus.",
+  "Trình bày phác đồ tấn công, củng cố, duy trì và thời điểm khởi động ART trong viêm màng não do Cryptococcus."
+ ],
+ "read": [
+  {
+   "t": "Căn nguyên Cryptococcus, hạt truyền nhiễm và chẩn đoán dịch não tủy"
+  },
+  {
+   "t": "Chiến lược điều trị bệnh ngoài CNS, viêm màng não và thời điểm dùng ART"
+  }
+ ],
+ "points": [
+  {
+   "q": "Những thành phần nào bắt buộc phải có khi đánh giá dịch não tủy (CSF) ở bệnh nhân nghi ngờ nhiễm Cryptococcus hệ thần kinh trung ương?",
+   "a": "Đo áp lực CSF, protein, glucose, đếm tế bào, nhuộm Gram, cấy nấm và xét nghiệm kháng nguyên Cryptococcus; cấy CSF và máu dương tính là tiêu chuẩn chẩn đoán xác định."
+  },
+  {
+   "q": "Phác đồ điều trị cho bệnh nấm Cryptococcus phổi không nặng ở người có miễn dịch bình thường?",
+   "a": "Fluconazole 400 mg mỗi ngày trong 6–12 tháng (cần loại trừ tổn thương CNS bằng đánh giá CSF trước khi xếp loại ngoài phổi không tổn thương CNS)."
+  },
+  {
+   "q": "Phác đồ tấn công rút gọn bằng AmB liposome cho viêm màng não do Cryptococcus và thời gian duy trì?",
+   "a": "Có thể dùng liều duy nhất AmB dạng liposome 10 mg/kg kèm 14 ngày 5-FC (25 mg/kg 4 lần/ngày) và fluconazole; giai đoạn duy trì dùng fluconazole 200–400 mg/ngày trong 1 năm hoặc lâu hơn."
+  },
+  {
+   "q": "Xử trí tăng áp lực nội sọ và thời điểm bắt đầu ART ở bệnh nhân nhiễm Cryptococcus liên quan AIDS?",
+   "a": "Giảm áp lực bằng chọc dò tủy sống điều trị lặp lại hoặc đặt shunt dẫn lưu; khởi động ART sau khi bắt đầu điều trị kháng nấm 2 tuần (hoặc cân nhắc trì hoãn để tránh hội chứng phục hồi miễn dịch)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Vì sao bệnh nhân nhiễm Cryptococcus ngoài phổi không có triệu chứng thần kinh vẫn cần đánh giá dịch não tủy (CSF) trước khi xếp loại không tổn thương CNS?",
+   "o": [
+    "Để xác định liều fluconazole bôi ngoài da",
+    "Vì tỷ lệ bệnh tật và tử vong liên quan chặt chẽ đến tổn thương màng não, cần loại trừ bằng CSF",
+    "Vì xét nghiệm kháng nguyên máu luôn âm tính giả",
+    "Để đo nồng độ echinocandin trong CSF"
+   ],
+   "a": 1,
+   "e": "Quyết định phân loại bệnh ngoài phổi không tổn thương CNS chỉ nên đưa ra sau khi đánh giá CSF không thấy bằng chứng nhiễm Cryptococcus vì tổn thương màng não quyết định bệnh tật và tử vong.",
+   "ev": "Do đó, quyết định phân loại bệnh nấm cryptococcosis là “ngoài phổi không có tổn thương CNS” chỉ nên được đưa ra sau khi đánh giá CSF không cho thấy bằng chứng nhiễm Cryptococcus."
+  },
+  {
+   "q": "Phác đồ khuyến cáo hiện tại cho bệnh nấm Cryptococcus ở phổi không nặng ở người có miễn dịch bình thường là gì?",
+   "o": [
+    "Theo dõi không điều trị ở mọi trường hợp",
+    "Caspofungin tiêm tĩnh mạch 4 tuần",
+    "Itraconazole 100 mg trong 2 tuần",
+    "Fluconazole 400 mg mỗi ngày trong 6–12 tháng"
+   ],
+   "a": 3,
+   "e": "Do nguy cơ lan tỏa từ phổi và độc tính thấp của thuốc, phác đồ khuyến cáo cho bệnh Cryptococcus phổi không nặng ở người miễn dịch bình thường là fluconazole 400 mg mỗi ngày trong 6–12 tháng.",
+   "ev": "khuyến cáo hiện tại cho bệnh nấm cryptococcus ở phổi không nặng ở một cá thể có miễn dịch bình thường là fluconazole 400 mg mỗi ngày trong 6–12 tháng."
+  },
+  {
+   "q": "Tác dụng phụ huyết học quan trọng của flucytosine (5-FC) cần theo dõi và điều chỉnh liều theo cơ quan nào?",
+   "o": [
+    "Ức chế tủy xương; chỉnh liều theo chức năng thận",
+    "Tan máu tự miễn; chỉnh liều theo chức năng phổi",
+    "Độc tính võng mạc; chỉnh liều theo cân nặng",
+    "Kéo dài QT; chỉnh liều theo chức năng gan"
+   ],
+   "a": 0,
+   "e": "5-FC có thể gây ức chế tủy xương (giảm bạch cầu, tiểu cầu) và cần hiệu chỉnh liều theo chức năng thận.",
+   "ev": "5- FC có thể gây ức chế tủy xương, và liều lượng nên được điều chỉnh theo chức năng thận."
+  },
+  {
+   "q": "Thời gian duy trì fluconazole (200–400 mg/ngày) sau giai đoạn tấn công và củng cố trong điều trị Cryptococcus CNS là bao lâu?",
+   "o": [
+    "4 tuần",
+    "3 tháng",
+    "1 năm hoặc lâu hơn",
+    "6 tháng"
+   ],
+   "a": 2,
+   "e": "Sau giai đoạn dẫn nhập và củng cố, bệnh nhân được điều trị duy trì bằng fluconazole 200–400 mg mỗi ngày trong 1 năm hoặc lâu hơn.",
+   "ev": "Tiếp theo là duy trì bằng fluconazole ở liều 200–400 mg mỗi ngày trong 1 năm hoặc lâu hơn."
+  },
+  {
+   "q": "Ở bệnh nhân AIDS mắc bệnh nấm Cryptococcus có triệu chứng, biện pháp xử trí tăng áp lực CSF và thời điểm khởi động ART phù hợp là gì?",
+   "o": [
+    "Chọc dò tủy sống điều trị lặp lại/đặt shunt dẫn lưu và bắt đầu ART 2 tuần sau khi khởi trị kháng nấm",
+    "Dùng mannitol liều cao và bắt đầu ART ngay ngày đầu",
+    "Chỉ dùng corticosteroid toàn thân và trì hoãn ART 1 năm",
+    "Truyền albumin và bắt đầu ART trước khi dùng thuốc kháng nấm"
+   ],
+   "a": 0,
+   "e": "Tăng áp lực CSF cần được xử trí bằng chọc dò tủy sống giải áp lặp đi lặp lại hoặc đặt shunt, và ART thường nên bắt đầu sau khi khởi trị kháng nấm 2 tuần.",
+   "ev": "Xử trí đòi hỏi phải làm giảm áp lực bằng cách chọc dò tủy sống điều trị lặp đi lặp lại và đặt shunt dẫn lưu. ... Việc bắt đầu ART nên bắt đầu 2 tuần sau khi bắt đầu liệu pháp chống nấm trong những trường hợp như vậy."
+  }
+ ],
+ "imgq": []
+}

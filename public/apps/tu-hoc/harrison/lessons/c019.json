@@ -1,0 +1,102 @@
+{
+ "ch": 19,
+ "section": 2,
+ "title_vi": "Đau cổ",
+ "title_en": "Neck Pain",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Đánh giá lâm sàng, chỉ định chẩn đoán hình ảnh (X-quang, CT, MRI) và điện chẩn đoán trong đau cổ, bệnh lý đĩa đệm cổ và áp-xe ngoài màng cứng.",
+  "Nắm vững điều trị bảo tồn, can thiệp ít xâm lấn, chỉ định phẫu thuật đĩa đệm cổ và đặc điểm hội chứng lối thoát ngực (TOS)."
+ ],
+ "read": [
+  {
+   "t": "Đau cổ là nguyên nhân đứng thứ tư gây khuyết tật tại Hoa Kỳ với tỷ lệ hiện mắc suốt đời gần 50%, nữ cao hơn nam và đạt đỉnh vào cuối tuổi trung niên; khoảng 50% ca chấn thương giật roi cổ vẫn đau kéo dài sau 1 năm. Thoát vị đĩa đệm cổ gây đau do kết hợp thiếu máu cục bộ rễ/tủy chèn ép và viêm từ đĩa đệm thoái hóa. Cần đặc biệt cảnh giác áp-xe ngoài màng cứng cột sống cổ vì gây đau dữ dội, suy giảm thần kinh tiến triển do chèn ép tủy đòi hỏi phẫu thuật khẩn cấp, nhưng nhiều bệnh nhân không sốt khiến chẩn đoán dễ bị chậm trễ."
+  },
+  {
+   "t": "X-quang cổ là đánh giá ban đầu đơn giản, còn CT chỉ định khi nghi gãy xương hoặc đánh giá biến chứng dụng cụ phẫu thuật trước đó; điện chẩn đoán (EMG/NCS) hữu ích khi triệu chứng không tương xứng MRI (nếu âm tính mà nghi ngờ cao nên chuyển chuyên khoa thần kinh). Điều trị ban đầu hợp lý gồm một đợt NSAIDs, acetaminophen hoặc cả hai (có thể kèm giãn cơ) và tránh động tác khởi phát; châm cứu có lợi ích ngắn hạn, đốt sóng cao tần hiệu quả cho đau khớp liên mấu cổ, còn nắn chỉnh cột sống đơn độc chưa chứng minh hiệu quả và có nguy cơ chấn thương. Chỉ định phẫu thuật đĩa đệm cổ gồm khiếm khuyết vận động tiến triển do chèn ép rễ, đau hạn chế chức năng kháng trị bảo tồn hoặc chèn ép tủy sống; về TOS, thể còn tranh cãi (Disputed TOS) chiếm tới 95% số ca được chẩn đoán."
+  }
+ ],
+ "points": [
+  {
+   "q": "Vì sao áp-xe ngoài màng cứng cột sống cổ dễ bị chẩn đoán muộn dù rất nguy hiểm?",
+   "a": "Áp-xe ngoài màng cứng cột sống cổ có thể gây đau cổ dữ dội và suy giảm thần kinh tiến triển do chèn ép tủy (thường cần phẫu thuật khẩn cấp), nhưng nhiều bệnh nhân không có triệu chứng sốt dẫn đến chậm trễ chẩn đoán."
+  },
+  {
+   "q": "Khi nào chỉ định chụp CT cột sống cổ và khi nào dùng điện chẩn đoán (EMG/NCS) trong đau cổ?",
+   "a": "CT chỉ định nếu lo ngại gãy xương cột sống hoặc đánh giá biến chứng dụng cụ sau phẫu thuật. EMG/NCS hữu ích khi triệu chứng không tương xứng với kết quả MRI; nếu nghi ngờ lâm sàng cao mà điện chẩn đoán âm tính, khuyến cáo chuyển khám chuyên khoa thần kinh."
+  },
+  {
+   "q": "Ba chỉ định phẫu thuật đĩa đệm cổ là gì?",
+   "a": "(1) Khiếm khuyết vận động tiến triển do chèn ép rễ thần kinh; (2) đau gây hạn chế chức năng không đáp ứng với điều trị bảo tồn; hoặc (3) chèn ép tủy sống."
+  },
+  {
+   "q": "Đặc điểm của hội chứng lối thoát ngực (TOS) và các thăm dò liên quan?",
+   "a": "Hội chứng lối thoát ngực còn tranh cãi (Disputed TOS) chiếm 95% bệnh nhân được chẩn đoán TOS với đau cánh tay và vai mạn tính chưa rõ nguyên nhân. X-quang cổ thẳng có thể thấy mỏm ngang C7 dài, EMG và NCS xác nhận chẩn đoán, siêu âm xác nhận không xâm lấn và chụp tĩnh mạch (venography) là xét nghiệm lựa chọn khi đánh giá tĩnh mạch."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Chỉ định nào sau đây KHÔNG phải là một trong ba chỉ định phẫu thuật đĩa đệm cổ được nêu trong chương?",
+   "o": [
+    "Khiếm khuyết vận động tiến triển do chèn ép rễ thần kinh",
+    "Đau gây hạn chế chức năng không đáp ứng với điều trị bảo tồn",
+    "Chèn ép tủy sống",
+    "Đau cổ nhẹ mới khởi phát 1 tuần chưa dùng thuốc giảm đau"
+   ],
+   "a": 3,
+   "e": "Chỉ định phẫu thuật đĩa đệm cổ bao gồm khiếm khuyết vận động tiến triển do chèn ép rễ thần kinh, đau gây hạn chế chức năng không đáp ứng với điều trị bảo tồn, hoặc chèn ép tủy sống.",
+   "ev": "Chỉ định phẫu thuật đĩa đệm cổ bao gồm khiếm khuyết vận động tiến triển do chèn ép rễ thần kinh, đau gây hạn chế chức năng không đáp ứng với điều trị bảo tồn, hoặc chèn ép tủy sống."
+  },
+  {
+   "q": "Trong hội chứng lối thoát ngực (TOS), thể nào chiếm tới 95% số bệnh nhân được chẩn đoán?",
+   "o": [
+    "TOS động mạch thực sự kèm huyết khối cấp",
+    "Hội chứng lối thoát ngực còn tranh cãi (Disputed TOS)",
+    "TOS tĩnh mạch cần chụp tĩnh mạch cấp cứu",
+    "TOS do áp-xe ngoài màng cứng C6–C7"
+   ],
+   "a": 1,
+   "e": "Hội chứng lối thoát ngực còn tranh cãi (Disputed TOS) chiếm 95% số bệnh nhân được chẩn đoán TOS, đặc trưng bởi đau cánh tay và vai mạn tính chưa rõ nguyên nhân.",
+   "ev": "Hội chứng lối thoát ngực còn tranh cãi (Disputed TOS): Chiếm 95% số bệnh nhân được chẩn đoán TOS; đau cánh tay và vai mạn tính là triệu chứng nổi bật và chưa rõ nguyên nhân."
+  },
+  {
+   "q": "Khoảng bao nhiêu phần trăm bệnh nhân bị chấn thương giật roi cổ (whiplash) vẫn còn đau cổ kéo dài sau 1 năm?",
+   "o": [
+    "50%",
+    "25%",
+    "10%",
+    "95%"
+   ],
+   "a": 0,
+   "e": "Khoảng 50% bệnh nhân chấn thương giật roi cổ sẽ vẫn còn đau cổ kéo dài sau 1 năm.",
+   "ev": "Khoảng 50% bệnh nhân chấn thương giật roi cổ sẽ vẫn còn đau cổ kéo dài sau 1 năm."
+  },
+  {
+   "q": "Khi nghi ngờ lâm sàng cao bệnh lý rễ/thần kinh ở bệnh nhân đau cổ nhưng kết quả điện chẩn đoán (EMG/NCS) âm tính, khuyến cáo nào được đưa ra?",
+   "o": [
+    "Chuyển khám bác sĩ chuyên khoa thần kinh",
+    "Thực hiện ngay nắn chỉnh cột sống đơn độc",
+    "Chụp tĩnh mạch (venography) thường quy",
+    "Loại trừ hoàn toàn tổn thương thần kinh"
+   ],
+   "a": 0,
+   "e": "Khuyến cáo chuyển khám bác sĩ chuyên khoa thần kinh khi nghi ngờ lâm sàng cao nhưng kết quả điện chẩn đoán âm tính; nắn chỉnh cột sống đơn độc chưa chứng minh hiệu quả và tiềm ẩn nguy cơ chấn thương.",
+   "ev": "Khuyến cáo chuyển khám bác sĩ chuyên khoa thần kinh khi nghi ngờ lâm sàng cao nhưng kết quả điện chẩn đoán âm tính."
+  },
+  {
+   "q": "Tình huống nào sau đây ưu tiên chỉ định chụp CT cột sống cổ?",
+   "o": [
+    "Tất cả bệnh nhân đau cổ nhẹ không chấn thương",
+    "Thay thế hoàn toàn X-quang cổ trong mọi trường hợp ban đầu",
+    "Lo ngại gãy xương cột sống hoặc đánh giá biến chứng dụng cụ ở người đã phẫu thuật đặt dụng cụ",
+    "Sàng lọc hội chứng lối thoát ngực còn tranh cãi"
+   ],
+   "a": 2,
+   "e": "CT thường được chỉ định nếu có lo ngại gãy xương cột sống hoặc nếu bệnh nhân đã từng phẫu thuật đặt dụng cụ trước đó nhằm đánh giá biến chứng dụng cụ.",
+   "ev": "Chụp cắt lớp vi tính (CT) thường được chỉ định nếu có lo ngại gãy xương cột sống hoặc nếu bệnh nhân đã từng phẫu thuật đặt dụng cụ trước đó nhằm đánh giá biến chứng dụng cụ."
+  }
+ ],
+ "imgq": []
+}

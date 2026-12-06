@@ -1,0 +1,116 @@
+{
+ "ch": 292,
+ "section": 6,
+ "title_vi": "Các bệnh động mạch của các chi",
+ "title_en": "Arterial Diseases of the Extremities",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Diễn giải được chỉ số cổ chân–cánh tay (ABI) trong chẩn đoán bệnh động mạch ngoại biên (PAD) và phối hợp các biện pháp nội khoa (tập luyện, statin/PCSK9, cilostazol) để cải thiện triệu chứng và giảm biến cố.",
+  "Nhận diện và phân biệt được bệnh Buerger, thiếu máu cục bộ chi cấp tính, thuyên tắc do mảng xơ vữa ('ngón chân xanh') và hiện tượng Raynaud."
+ ],
+ "read": [
+  {
+   "t": "Đánh giá chỉ số ABI, kiểm soát yếu tố nguy cơ, tập luyện có giám sát và cilostazol trong PAD"
+  },
+  {
+   "t": "Bệnh Buerger, thiếu máu cục bộ chi cấp tính, hội chứng ngón chân xanh và Raynaud"
+  }
+ ],
+ "points": [
+  {
+   "q": "Cách diễn giải các ngưỡng giá trị của chỉ số cổ chân–cánh tay (ABI) trong chẩn đoán PAD?",
+   "a": "ABI bình thường là 1,00–1,40; giá trị 0,91–0,99 là 'ranh giới'; ABI ≤0,90 là bất thường giúp chẩn đoán xác định PAD; còn ABI >1,40 gợi ý các động mạch không thể đè xẹp (vôi hóa thành mạch)."
+  },
+  {
+   "q": "Hiệu quả của chương trình tập luyện có giám sát và thuốc cilostazol trong điều trị đau cách hồi do PAD?",
+   "a": "Tập luyện có giám sát (30–45 phút/buổi, ≥3 lần/tuần trong 12 tuần) giúp kéo dài khoảng cách đi bộ. Cilostazol (ức chế PDE-3 có tác dụng giãn mạch và kháng tiểu cầu) làm tăng khoảng cách đi bộ trước khi đau cách hồi lên 40–60% và cải thiện chất lượng cuộc sống."
+  },
+  {
+   "q": "Đặc điểm nhận diện bệnh Buerger (viêm mạch máu tắc nghẽn) và chỉ định phẫu thuật trong thiếu máu cục bộ chi cấp tính?",
+   "a": "Bệnh Buerger là rối loạn viêm tắc nghẽn động–tĩnh mạch nhỏ và trung bình ở phần xa chi trên/chi dưới, gặp nhiều nhất ở nam giới <40 tuổi (liên quan thuốc lá). Trong thiếu máu cục bộ chi cấp tính, tái thông bằng phẫu thuật được ưu tiên khi cần phục hồi dòng máu trong vòng 24 giờ để ngăn mất chi."
+  },
+  {
+   "q": "Tỷ lệ hiện tượng Raynaud ở bệnh nhân SLE và lưu ý chẩn đoán mạch ngón?",
+   "a": "Khoảng 20% bệnh nhân lupus ban đỏ hệ thống (SLE) có hiện tượng Raynaud; điều trị thuốc chỉ dành cho trường hợp nặng và không chỉ định chụp mạch các ngón cho mục đích chẩn đoán."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong chẩn đoán bệnh động mạch ngoại biên (PAD), ngưỡng chỉ số huyết áp cổ chân–cánh tay (ABI) nào được xem là bất thường để chẩn đoán xác định PAD, và ABI >1,40 biểu thị điều gì?",
+   "o": [
+    "ABI ≤0,50 mới là bất thường; ABI >1,40 do suy tĩnh mạch",
+    "ABI ≤1,00 là chẩn đoán xác định PAD; ABI >1,40 là hoàn toàn bình thường",
+    "ABI 0,91–0,99 là chẩn đoán xác định PAD; ABI >1,40 loại trừ xơ vữa",
+    "ABI ≤0,90 là chẩn đoán xác định PAD; ABI >1,40 cho thấy các động mạch không thể đè xẹp"
+   ],
+   "a": 3,
+   "e": "ABI bình thường 1,00–1,40; 0,91–0,99 là ranh giới; ≤0,90 là bất thường giúp chẩn đoán xác định PAD; và >1,40 cho thấy động mạch không thể đè xẹp.",
+   "ev": "tỷ số giữa huyết áp tâm thu ở cổ chân và động mạch cánh tay (được gọi là chỉ số cổ chân-cánh tay, hay ABI) là 1,00–1,40 (1.00–1.40) ở những người bình thường. Các giá trị ABI từ 0,91–0,99 (0.91–0.99) được coi là \"ranh giới\", và các giá trị ≤0,90 (≤0.90) là bất thường và giúp chẩn đoán xác định PAD. Các giá trị ABI >1,40 (>1.40) cho thấy các động mạch không thể đè xẹp"
+  },
+  {
+   "q": "Trong điều trị triệu chứng đau cách hồi do PAD, cilostazol có cơ chế và hiệu quả lâm sàng nào sau đây?",
+   "o": [
+    "Thuốc ức chế phosphodiesterase-3 có đặc tính giãn mạch và kháng tiểu cầu, làm tăng khoảng cách đi bộ trước khi đau cách hồi lên 40–60%",
+    "Thuốc chẹn kênh calci, làm tăng khoảng cách đi bộ 10%",
+    "Thuốc ức chế men chuyển giúp tăng tưới máu chi dưới 80%",
+    "Thuốc tiêu sợi huyết đường uống giúp tan mảng xơ vữa"
+   ],
+   "a": 0,
+   "e": "Cilostazol là thuốc ức chế phosphodiesterase-3 có đặc tính giãn mạch và kháng tiểu cầu, giúp tăng khoảng cách đi bộ trước khi đau cách hồi lên 40–60% và cải thiện chất lượng cuộc sống.",
+   "ev": "Cilostazol, một thuốc ức chế phosphodiesterase-3 có đặc tính giãn mạch và kháng tiểu cầu, làm tăng khoảng cách đi bộ trước khi đau cách hồi lên 40–60% và cải thiện các chỉ số chất lượng cuộc sống."
+  },
+  {
+   "q": "Khuyến cáo về chương trình tập luyện thể dục có giám sát cho bệnh nhân bệnh động mạch ngoại biên (PAD) có đau cách hồi là gì?",
+   "o": [
+    "Mỗi buổi 10 phút, 1 lần/tuần trong 4 tuần",
+    "Tránh đi bộ hoàn toàn để bảo tồn tuần hoàn bàng hệ",
+    "Mỗi buổi kéo dài 30–45 phút, ít nhất 3 lần mỗi tuần trong 12 tuần",
+    "Chỉ tập luyện chi trên 15 phút/tháng"
+   ],
+   "a": 2,
+   "e": "Các chương trình tập luyện thể dục có giám sát với các buổi kéo dài từ 30 đến 45 phút, ít nhất ba lần mỗi tuần trong 12 tuần giúp kéo dài khoảng cách đi bộ ở bệnh nhân PAD.",
+   "ev": "Các chương trình tập luyện thể dục có giám sát với các buổi kéo dài từ 30 đến 45 phút, ít nhất ba lần mỗi tuần trong 12 tuần, giúp kéo dài khoảng cách đi bộ."
+  },
+  {
+   "q": "Khi nào tái thông mạch máu bằng phẫu thuật được ưu tiên hơn liệu pháp tiêu sợi huyết trong xử trí thiếu máu cục bộ chi cấp tính?",
+   "o": [
+    "Khi việc phục hồi dòng máu phải diễn ra trong vòng 24 giờ để ngăn ngừa mất chi",
+    "Khi các mạch máu rất nhỏ ở đoạn xa bị tắc và bệnh nhân không chịu được phẫu thuật",
+    "Khi tắc mạch do thuyên tắc mảng xơ vữa đa ổ ở các ngón chân",
+    "Khi triệu chứng đau cách hồi ổn định kéo dài trên 6 tháng"
+   ],
+   "a": 0,
+   "e": "Tái thông mạch máu bằng phẫu thuật được ưu tiên khi việc phục hồi dòng máu phải diễn ra trong vòng 24 giờ để ngăn ngừa mất chi (còn tiêu sợi huyết chỉ định khi chống chỉ định phẫu thuật hoặc tắc mạch nhỏ đoạn xa).",
+   "ev": "Tái thông mạch máu bằng phẫu thuật được ưu tiên khi việc phục hồi dòng máu phải diễn ra trong vòng 24 giờ (within 24 h) để ngăn ngừa mất chi."
+  },
+  {
+   "q": "Đặc điểm nào sau đây đúng với viêm mạch máu tắc nghẽn (bệnh Buerger) và các bệnh mạch máu ngoại vi khác?",
+   "o": [
+    "Bệnh mạch máu ngoại biên do xơ vữa hiếm khi gặp ở bệnh nhân >40 tuổi",
+    "Bệnh Buerger liên quan đến các động mạch và tĩnh mạch nhỏ và trung bình ở phần xa của chi trên và chi dưới",
+    "Chụp mạch các ngón luôn được chỉ định thường quy để chẩn đoán hiện tượng Raynaud",
+    "Statin và ức chế PCSK9 không có tác dụng giảm nguy cơ đoạn chi ở bệnh nhân PAD"
+   ],
+   "a": 1,
+   "e": "Bệnh Buerger là rối loạn mạch máu tắc nghẽn do viêm ảnh hưởng các động–tĩnh mạch kích thước nhỏ và trung bình ở phần xa chi trên và chi dưới; xơ vữa là nguyên nhân hàng đầu PAD ở người >40 tuổi; statin và PCSK9i giảm nguy cơ biến cố chi bao gồm đoạn chi.",
+   "ev": "Viêm mạch máu tắc nghẽn (thromboangiitis obliterans, bệnh Buerger) là một rối loạn mạch máu tắc nghẽn do viêm liên quan đến các động mạch và tĩnh mạch kích thước nhỏ và trung bình ở phần xa của chi trên và chi dưới."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c292_02",
+   "q": "Hình ảnh lâm sàng chi dưới này minh họa tình trạng đổi màu tím tái và hoại tử sắp xảy ra ở các ngón chân (hội chứng 'ngón chân xanh') do thuyên tắc từ mảng xơ vữa. Cách tiếp cận điều trị đối với tổn thương thuyên tắc mảng xơ vữa này như thế nào?",
+   "o": [
+    "Tiêu sợi huyết khẩn cấp toàn thân luôn làm tan hoàn toàn cục thuyên tắc",
+    "Thông thường cả phẫu thuật tái thông mạch lẫn liệu pháp tiêu sợi huyết đều không hữu ích do tính chất đa ổ, thành phần cấu tạo và vị trí đoạn xa của các cục thuyên tắc",
+    "Chụp mạch ngón tay/ngón chân khẩn cấp là bắt buộc để nong bóng từng động mạch ngón",
+    "Ngừng ngay mọi thuốc điều chỉnh yếu tố nguy cơ xơ vữa"
+   ],
+   "a": 1,
+   "e": "Trong thuyên tắc do mảng xơ vữa gây hội chứng 'ngón chân xanh', thông thường cả thủ thuật tái thông mạch bằng phẫu thuật lẫn liệu pháp tiêu sợi huyết đều không hữu ích do tính chất đa ổ, thành phần cấu tạo (tinh thể cholesterol/mảnh xơ vữa) và vị trí đoạn xa của cục thuyên tắc.",
+   "ev": "Thuyên tắc do mảng xơ vữa gây đổi màu tím tái và hoại tử sắp xảy ra ở các ngón chân (hội chứng \"ngón chân xanh\")... Thông thường cả thủ thuật tái thông mạch bằng phẫu thuật lẫn liệu pháp tiêu sợi huyết đều không hữu ích do tính chất đa ổ, thành phần cấu tạo, và vị trí đoạn xa của các cục thuyên tắc."
+  }
+ ]
+}

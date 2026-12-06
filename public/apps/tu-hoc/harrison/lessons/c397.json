@@ -1,0 +1,98 @@
+{
+ "ch": 397,
+ "section": 12,
+ "title_vi": "Bệnh lý nhân tuyến giáp và ung thư tuyến giáp",
+ "title_en": "Thyroid Nodular Disease and Thyroid Cancer",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được tỷ lệ hiện mắc bệnh tuyến giáp dạng nhân trên thăm khám lâm sàng, nguy cơ ác tính trong bướu giáp đa nhân và ảnh hưởng của phơi nhiễm bức xạ.",
+  "Hiểu được vai trò siêu âm đánh giá 'nhân lạnh' trước điều trị triệt căn cường giáp và lợi ích bảo tồn của phẫu thuật cắt thùy tuyến giáp."
+ ],
+ "read": [
+  {
+   "t": "Bướu cổ phản ánh tình trạng phì đại tuyến giáp do khiếm khuyết sinh tổng hợp, thiếu iod, bệnh tự miễn hoặc bệnh lý dạng nhân. Bệnh tuyến giáp dạng nhân gặp ở ~3–7% người trưởng thành khi thăm khám lâm sàng, với nguy cơ ác tính trong bướu giáp đa nhân (MNG) tương tự như ở nhân đơn độc."
+  },
+  {
+   "t": "Trước điều trị triệt căn cường giáp, nên siêu âm đánh giá các nhân riêng biệt tương ứng với 'nhân lạnh' trên xạ hình; phẫu thuật cắt thùy bảo tồn chức năng giáp và giảm nguy cơ suy cận giáp hay tổn thương thần kinh thanh quản quặt ngược. Phơi nhiễm bức xạ tăng nguy cơ cả nhân lành tính, ác tính, ung thư đa ổ và trẻ hóa tuổi mắc."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ hiện mắc của bệnh tuyến giáp dạng nhân qua khám lâm sàng và nguy cơ ác tính của bướu giáp đa nhân là bao nhiêu?",
+   "a": "Bệnh tuyến giáp dạng nhân xảy ra ở khoảng 3–7% người trưởng thành khi đánh giá bằng thăm khám lâm sàng; nguy cơ ác tính trong bướu giáp đa nhân (MNG) tương tự như trong các nhân đơn độc."
+  },
+  {
+   "q": "Tại sao cần siêu âm tuyến giáp trước khi điều trị triệt căn tình trạng cường giáp?",
+   "a": "Để đánh giá sự hiện diện của các nhân riêng biệt tương ứng với các vùng giảm tập trung phóng xạ ('nhân lạnh') trước khi tiến hành điều trị triệt căn."
+  },
+  {
+   "q": "Ưu điểm của phẫu thuật cắt thùy tuyến giáp và tác động của phơi nhiễm bức xạ lên nguy cơ bệnh lý tuyến giáp là gì?",
+   "a": "Phẫu thuật cắt thùy bảo tồn chức năng tuyến giáp và giảm thiểu nguy cơ suy tuyến cận giáp hoặc tổn thương dây thần kinh thanh quản quặt ngược. Phơi nhiễm bức xạ làm tăng nguy cơ nhân lành và ác tính, ung thư đa ổ và chuyển dịch tuổi mắc ung thư sang nhóm tuổi sớm hơn."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khi đánh giá bằng thăm khám lâm sàng, bệnh tuyến giáp dạng nhân xảy ra ở khoảng bao nhiêu phần trăm người trưởng thành?",
+   "o": [
+    "0,1–0,5%",
+    "50–60%",
+    "25–30%",
+    "3–7%"
+   ],
+   "a": 3,
+   "e": "Bệnh tuyến giáp dạng nhân phổ biến, xảy ra ở khoảng 3–7% người trưởng thành khi được đánh giá bằng thăm khám lâm sàng.",
+   "ev": "Bệnh tuyến giáp dạng nhân là phổ biến, xảy ra ở khoảng 3–7% người trưởng thành khi được đánh giá bằng thăm khám lâm sàng."
+  },
+  {
+   "q": "So với một nhân tuyến giáp đơn độc, nguy cơ ác tính trong bướu giáp đa nhân (MNG) như thế nào?",
+   "o": [
+    "Tương tự như trong các nhân đơn độc",
+    "Hoàn toàn bằng 0%",
+    "Thấp hơn 100 lần nên không bao giờ cần đánh giá ác tính",
+    "Luôn ác tính ở trên 90% trường hợp"
+   ],
+   "a": 0,
+   "e": "Nguy cơ ác tính trong bướu giáp đa nhân (MNG) tương tự như nguy cơ trong các nhân đơn độc.",
+   "ev": "Nguy cơ ác tính trong MNG tương tự như trong các nhân đơn độc."
+  },
+  {
+   "q": "Trước khi điều trị triệt căn tình trạng cường giáp, siêu âm tuyến giáp được khuyến cáo thực hiện nhằm mục đích gì?",
+   "o": [
+    "Thay thế hoàn toàn xét nghiệm TSH và T4 tự do",
+    "Đánh giá sự hiện diện của các nhân riêng biệt tương ứng với các vùng giảm tập trung phóng xạ ('nhân lạnh')",
+    "Định lượng trực tiếp nồng độ iod trong tế bào nang giáp",
+    "Loại trừ suy tuyến cận giáp bẩm sinh"
+   ],
+   "a": 1,
+   "e": "Trước khi điều trị triệt căn cường giáp, nên siêu âm để đánh giá sự hiện diện của các nhân riêng biệt tương ứng với vùng giảm tập trung phóng xạ ('nhân lạnh').",
+   "ev": "Trước khi điều trị triệt căn tình trạng cường giáp, nên thực hiện chẩn đoán hình ảnh siêu âm để đánh giá sự hiện diện của các nhân riêng biệt tương ứng với các vùng giảm tập trung phóng xạ (\"nhân lạnh\")"
+  },
+  {
+   "q": "Lợi ích chính của phẫu thuật giới hạn ở cắt thùy tuyến giáp trong bệnh lý nhân giáp phù hợp là gì?",
+   "o": [
+    "Bảo tồn chức năng tuyến giáp và giảm thiểu nguy cơ suy cận giáp hoặc tổn thương thần kinh thanh quản quặt ngược",
+    "Loại bỏ hoàn toàn nhu cầu theo dõi siêu âm định kỳ",
+    "Gây suy giáp vĩnh viễn ở 100% bệnh nhân để dễ chuẩn liều thuốc",
+    "Chỉ cắt được nhân có kích thước dưới 2 mm"
+   ],
+   "a": 0,
+   "e": "Phẫu thuật giới hạn ở cắt thùy tuyến giáp giúp bảo tồn chức năng tuyến giáp và giảm thiểu nguy cơ suy tuyến cận giáp hoặc tổn thương dây thần kinh thanh quản quặt ngược.",
+   "ev": "Phẫu thuật cắt bỏ cũng có hiệu quả và thường giới hạn ở cắt thùy tuyến giáp, do đó bảo tồn được chức năng tuyến giáp và giảm thiểu nguy cơ suy tuyến cận giáp hoặc tổn thương các dây thần kinh thanh quản quặt ngược."
+  },
+  {
+   "q": "Phơi nhiễm bức xạ ion hóa ảnh hưởng thế nào đến bệnh lý nhân và ung thư tuyến giáp?",
+   "o": [
+    "Chỉ gây tăng sản lành tính và không bao giờ gây ung thư",
+    "Làm giảm nguy cơ ung thư tuyến giáp thể biệt hóa tốt",
+    "Tăng nguy cơ cả nhân lành tính và ác tính, kết hợp ung thư đa ổ và chuyển dịch tỷ lệ mới mắc ung thư sang nhóm tuổi sớm hơn",
+    "Chỉ gây tổn thương ở người trên 70 tuổi"
+   ],
+   "a": 2,
+   "e": "Phơi nhiễm bức xạ làm tăng nguy cơ cả nhân lành tính và ác tính, liên quan ung thư đa ổ và dịch chuyển tuổi mắc ung thư tuyến giáp sang nhóm tuổi sớm hơn.",
+   "ev": "Phơi nhiễm bức xạ làm tăng nguy cơ của cả nhân tuyến giáp lành tính và ác tính, kết hợp với các ung thư đa ổ, và chuyển dịch tỷ lệ mới mắc ung thư tuyến giáp sang một nhóm tuổi sớm hơn."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,102 @@
+{
+ "ch": 80,
+ "section": 4,
+ "title_vi": "Các cấp cứu ung bướu",
+ "title_en": "Oncologic Emergencies",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân loại ba nhóm cấp cứu ung bướu chính và xử trí các cấp cứu cấu trúc - tắc nghẽn như SVCS, chèn ép tim và chèn ép tủy.",
+  "Nhận biết đặc điểm chẩn đoán và biến chứng của di căn CNS, bệnh thận tăng acid uric máu cấp và độc tính phổi do thuốc."
+ ],
+ "read": [
+  {
+   "t": "Cấp cứu ở bệnh nhân ung thư gồm ba nhóm: chèn ép/tắc nghẽn do khối choán chỗ, rối loạn chuyển hóa/nội tiết (hội chứng cận ung thư) và biến chứng liên quan điều trị. Trong hội chứng tĩnh mạch chủ trên (SVCS), ung thư phổi (đặc biệt tế bào nhỏ và tế bào vảy) chiếm ~85% các trường hợp ác tính; biến chứng đe dọa tính mạng của khối trung thất trên là tắc nghẽn khí quản, và đặt stent có thể gây tụ máu, thủng SVC, di chuyển stent vào thất phải, gãy stent hoặc thuyên tắc phổi."
+  },
+  {
+   "t": "Ở các cấp cứu khác: tràn dịch màng ngoài tim ác tính có tỷ lệ tái phát ~20% sau dẫn lưu ống thông qua da; khối u ngoài màng cứng là biểu hiện đầu tiên của bệnh ác tính ở ~10% bệnh nhân (chỉ định phẫu thuật khi mất vững cơ học hoặc có mảnh xương văng vào ống sống); co giật là triệu chứng khởi phát di căn CNS trong 6–29% ca. Tỷ lệ acid uric niệu/creatinine niệu >1 gợi ý bệnh thận tăng acid uric máu cấp (<1 ở nguyên nhân khác), còn trastuzumab-deruxtecan mang nguy cơ ILD có thể gây tử vong."
+  }
+ ],
+ "points": [
+  {
+   "q": "Nguyên nhân ác tính hàng đầu gây hội chứng tĩnh mạch chủ trên (SVCS) và biến chứng nguy hiểm của khối trung thất trên?",
+   "a": "Ung thư phổi (đặc biệt thể tế bào nhỏ và tế bào vảy) chiếm ~85% trường hợp SVCS ác tính; biến chứng đe dọa tính mạng của khối trung thất trên là tắc nghẽn khí quản."
+  },
+  {
+   "q": "Tỷ lệ tái phát sau dẫn lưu tràn dịch màng ngoài tim qua da và chỉ định phẫu thuật trong chèn ép tủy?",
+   "a": "Tỷ lệ tái phát sau dẫn lưu bằng ống thông qua da là ~20%; khối u ngoài màng cứng là biểu hiện đầu tiên ở ~10% bệnh nhân và phẫu thuật được lựa chọn khi có mất vững cơ học hoặc mảnh xương văng vào ống sống/tủy sống."
+  },
+  {
+   "q": "Ý nghĩa của tỷ lệ acid uric niệu trên creatinine niệu trong chẩn đoán nguyên nhân suy thận cấp?",
+   "a": "Tỷ lệ acid uric niệu trên creatinine niệu >1 ở bệnh nhân mắc bệnh thận tăng acid uric máu cấp tính và <1 ở bệnh nhân suy thận do các nguyên nhân khác."
+  },
+  {
+   "q": "Tỷ lệ co giật khi khởi phát di căn CNS và độc tính phổi cần cảnh giác của trastuzumab-deruxtecan?",
+   "a": "Co giật là triệu chứng khởi phát của di căn CNS trong 6–29% trường hợp; kháng thể liên hợp thuốc trastuzumab-deruxtecan (đích HER2) mang nguy cơ đã biết về bệnh phổi kẽ (ILD) kèm tử vong."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong hội chứng tĩnh mạch chủ trên (SVCS) có nguồn gốc ác tính, ung thư phổi (đặc biệt tế bào nhỏ và tế bào vảy) chiếm khoảng bao nhiêu phần trăm?",
+   "o": [
+    "~85%",
+    "~50%",
+    "~20%",
+    "~10%"
+   ],
+   "a": 0,
+   "e": "Ung thư phổi, đặc biệt thể mô học tế bào nhỏ và tế bào vảy, chiếm ~85% tổng số ca SVCS ác tính.",
+   "ev": "Ung thư phổi, đặc biệt là các thể mô học tế bào nhỏ và tế bào vảy, chiếm ~85% trong tất cả các trường hợp có nguồn gốc ác tính."
+  },
+  {
+   "q": "Chỉ số xét nghiệm nào giúp phân biệt bệnh thận tăng acid uric máu cấp tính với suy thận cấp do các nguyên nhân khác?",
+   "o": [
+    "Tỷ lệ acid uric niệu trên creatinine niệu <0,5",
+    "Tỷ lệ acid uric niệu trên creatinine niệu >1",
+    "Tăng kali máu đơn độc không đổi acid uric niệu",
+    "Giảm creatinine huyết thanh dưới 0,5 mg/dL"
+   ],
+   "a": 1,
+   "e": "Tỷ lệ acid uric niệu/creatinine niệu >1 đặc trưng cho bệnh thận tăng acid uric máu cấp tính, trong khi <1 gặp ở suy thận do nguyên nhân khác.",
+   "ev": "Tỷ lệ acid uric niệu trên creatinine niệu là >1 ở những bệnh nhân mắc bệnh thận tăng acid uric máu cấp tính và <1 ở những bệnh nhân bị suy thận do các nguyên nhân khác."
+  },
+  {
+   "q": "Trong xử trí chèn ép tủy sống ngoài màng cứng, tình huống nào phẫu thuật là phương pháp điều trị được lựa chọn?",
+   "o": [
+    "Bệnh nhân có mất vững cơ học hoặc có mảnh xương văng vào ống sống hoặc tủy sống",
+    "Tất cả bệnh nhân đau lưng nhẹ không có tổn thương xương",
+    "Bệnh nhân có tắc nghẽn SVC đồng thời không có triệu chứng thần kinh",
+    "Bệnh nhân chỉ có di căn gan đơn độc"
+   ],
+   "a": 0,
+   "e": "Khi có mất vững cột sống cơ học hoặc mảnh xương chèn ép trong ống sống/tủy sống, phẫu thuật là phương pháp lựa chọn (lưu ý u ngoài màng cứng là biểu hiện đầu tiên ở ~10% bệnh nhân).",
+   "ev": "Ở những bệnh nhân có mất vững cơ học hoặc có mảnh xương văng vào ống sống hoặc tủy sống, phương pháp tiếp cận phẫu thuật là phương pháp điều trị được lựa chọn."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân di căn hệ thần kinh trung ương (CNS) biểu hiện triệu chứng khởi phát bằng cơn co giật là bao nhiêu?",
+   "o": [
+    "1–2%",
+    "85–95%",
+    "50–70%",
+    "6–29%"
+   ],
+   "a": 3,
+   "e": "Co giật là triệu chứng khởi phát trong 6–29% các trường hợp di căn hệ thần kinh trung ương.",
+   "ev": "Co giật là triệu chứng khởi phát của di căn CNS trong 6–29% trường hợp."
+  },
+  {
+   "q": "Kháng thể liên hợp thuốc (ADC) nhắm đích HER2 là trastuzumab-deruxtecan được cảnh báo đặc biệt về biến chứng tử vong nào sau đây?",
+   "o": [
+    "Viêm màng não do nấm",
+    "Thủng tĩnh mạch chủ trên",
+    "Bệnh phổi kẽ (ILD)",
+    "Nhồi máu lách"
+   ],
+   "a": 2,
+   "e": "Trastuzumab-deruxtecan mang nguy cơ đã biết về bệnh phổi kẽ (ILD) kèm theo tử vong.",
+   "ev": "Kháng thể liên hợp thuốc (ADC) nhắm trúng đích HER2 là trastuzumab-deruxtecan mang lại nguy cơ đã biết về ILD kèm theo tử vong."
+  }
+ ],
+ "imgq": []
+}

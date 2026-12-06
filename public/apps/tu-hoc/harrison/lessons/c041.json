@@ -1,0 +1,102 @@
+{
+ "ch": 41,
+ "section": 2,
+ "title_vi": "Ho ra máu",
+ "title_en": "Hemoptysis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt nguồn gốc của ho ra máu với chảy máu tiêu hóa trên hoặc mũi và định nghĩa ho ra máu ồ ạt/đe dọa tính mạng.",
+  "Nhận biết các nhóm nguyên nhân nhiễm trùng và rối loạn đông máu góp phần gây ho ra máu."
+ ],
+ "read": [
+  {
+   "t": "Ho ra máu (hemoptysis) là tình trạng khạc ra máu có nguồn gốc từ đường hô hấp dưới, cần phân biệt với nôn ra máu (hematemesis) từ đường tiêu hóa và chảy máu cam (epistaxis) từ các hốc mũi. Thông tin quan trọng nhất cần khai thác là lượng máu khạc ra (thể tích và tần suất), vì ho ra máu ồ ạt hoặc đe dọa tính mạng — thường định nghĩa là khạc ra >150 mL trong 24 giờ hoặc tốc độ chảy máu ≥100 mL/giờ, hoặc mất máu >400 mL trong 24 giờ hay >150 mL trong một lần — đòi hỏi can thiệp khẩn cấp."
+  },
+  {
+   "t": "Trên lâm sàng, ho ra máu đe dọa tính mạng được xác định bởi sự hiện diện của trao đổi khí bất thường đáng kể, tổn hại huyết động hoặc nguy cơ tắc nghẽn đường thở. Về căn nguyên, hầu hết ho ra máu lượng ít do viêm phế quản virus, nhưng bệnh nhân viêm phế quản mạn tính có nguy cơ bội nhiễm vi khuẩn; ngoài ra nấm lưu hành, Nocardia và mycobacteria không lao có thể biểu hiện dạng bệnh phổi tạo hang gây ho ra máu. Trong bối cảnh giảm tiểu cầu, bệnh lý đông máu, dùng chống đông hoặc kháng tiểu cầu, ngay cả tổn thương nhỏ cũng có thể gây ho ra máu."
+  }
+ ],
+ "points": [
+  {
+   "q": "Vì sao thể tích và tần suất máu khạc ra là thông tin quan trọng nhất khi hỏi bệnh sử ho ra máu?",
+   "a": "Vì ho ra máu ồ ạt hoặc đe dọa tính mạng (thường khạc >150 mL/24 h hoặc tốc độ ≥100 mL/h) đòi hỏi phải can thiệp khẩn cấp."
+  },
+  {
+   "q": "Ho ra máu đe dọa tính mạng được định nghĩa dựa trên những rối loạn sinh lý và ngưỡng thể tích mất máu nào?",
+   "a": "Được định nghĩa bởi trao đổi khí bất thường đáng kể, tổn hại huyết động hoặc nguy cơ tắc nghẽn đường thở; có thể xảy ra khi mất máu >400 mL trong 24 h hoặc >150 mL trong một lần."
+  },
+  {
+   "q": "Các tác nhân nhiễm trùng đặc biệt nào có thể gây bệnh phổi tạo hang biến chứng ho ra máu?",
+   "a": "Nấm lưu hành, Nocardia và mycobacteria không lao (nontuberculous mycobacteria)."
+  },
+  {
+   "q": "Những tình trạng huyết học hoặc thuốc nào khiến ngay cả tổn thương nhỏ cũng gây ho ra máu?",
+   "a": "Giảm tiểu cầu, bệnh lý đông máu, liệu pháp chống đông hoặc điều trị kháng tiểu cầu."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ho ra máu (hemoptysis) được định nghĩa chính xác là máu khạc ra có nguồn gốc từ đâu?",
+   "o": [
+    "Đường tiêu hóa trên",
+    "Đường hô hấp dưới",
+    "Các hốc mũi",
+    "Khoang miệng và lợi"
+   ],
+   "a": 1,
+   "e": "Ho ra máu là tình trạng khạc ra máu xuất phát từ đường hô hấp dưới, cần tránh nhầm lẫn với nôn ra máu hay chảy máu cam.",
+   "ev": "Ho ra máu (hemoptysis) là tình trạng khạc ra máu có nguồn gốc từ đường hô hấp dưới."
+  },
+  {
+   "q": "Ngưỡng thể tích và tốc độ chảy máu thường được dùng để nhận diện ho ra máu ồ ạt cần can thiệp khẩn cấp là bao nhiêu?",
+   "o": [
+    ">150 mL trong 24 h hoặc tốc độ chảy máu ≥100 mL/h",
+    ">50 mL trong 24 h hoặc ≥20 mL/h",
+    ">10 mL trong một lần ho",
+    ">1000 mL trong 1 giờ"
+   ],
+   "a": 0,
+   "e": "Ho ra máu ồ ạt thường được định nghĩa là khạc ra >150 mL trong 24 h hoặc tốc độ chảy máu ≥100 mL/h, đòi hỏi can thiệp khẩn cấp.",
+   "ev": "ọng nhất cần thu thập vì ho ra máu ồ ạt hoặc đe dọa tính mạng (có các định nghĩa khác nhau nhưng thường là khạc ra >150 mL trong 24 h hoặc tốc độ chảy máu ≥100 mL/h) đòi hỏi phải can thiệp khẩn cấp."
+  },
+  {
+   "q": "Ngoài các ngưỡng >400 mL/24 h hoặc >150 mL trong một lần, ho ra máu đe dọa tính mạng còn được định nghĩa bởi những yếu tố lâm sàng nào?",
+   "o": [
+    "Ho kéo dài >8 tuần kèm sốt nhẹ",
+    "Có tiếng thổi tâm thu độ 3 không rung miu",
+    "Khàn tiếng và mất khứu giác kèm theo",
+    "Trao đổi khí bất thường đáng kể, tổn hại huyết động, hoặc nguy cơ tắc nghẽn đường thở"
+   ],
+   "a": 3,
+   "e": "Ho ra máu đe dọa tính mạng được định nghĩa bởi sự hiện diện của trao đổi khí bất thường đáng kể, tổn hại huyết động hoặc nguy cơ tắc nghẽn đường thở.",
+   "ev": "Ho ra máu đe dọa tính mạng được định nghĩa bởi sự hiện diện của tình trạng trao đổi khí bất thường đáng kể, tổn hại huyết động, hoặc nguy cơ tắc nghẽn đường thở."
+  },
+  {
+   "q": "Nhóm tác nhân nhiễm trùng nào được nêu có thể biểu hiện dưới dạng bệnh phổi tạo hang biến chứng ho ra máu?",
+   "o": [
+    "Nấm lưu hành, Nocardia và mycobacteria không lao",
+    "Chỉ có virus cúm mùa",
+    "Chlamydia và Helicobacter pylori",
+    "Liên cầu khuẩn vùng miệng đơn thuần"
+   ],
+   "a": 0,
+   "e": "Nấm lưu hành, Nocardia và mycobacteria không lao có thể gây bệnh phổi tạo hang biến chứng ho ra máu.",
+   "ev": "Các tác nhân nhiễm trùng khác như nấm lưu hành, Nocardia, và mycobacteria không lao (nontuberculous mycobacteria) có thể biểu hiện dưới dạng bệnh phổi tạo hang biến chứng ho ra máu."
+  },
+  {
+   "q": "Trong bối cảnh nào ngay cả những tổn thương nhỏ tại đường thở cũng có thể dẫn đến ho ra máu?",
+   "o": [
+    "Tăng huyết áp vô căn nhẹ",
+    "Sử dụng thuốc ức chế ACE đơn độc",
+    "Giảm tiểu cầu, bệnh lý đông máu, liệu pháp chống đông hoặc điều trị kháng tiểu cầu",
+    "Suy giảm thính lực dẫn truyền"
+   ],
+   "a": 2,
+   "e": "Giảm tiểu cầu, rối loạn đông máu, thuốc chống đông hoặc thuốc kháng tiểu cầu khiến các tổn thương nhỏ cũng dễ gây chảy máu thành ho ra máu.",
+   "ev": "Cuối cùng, trong bối cảnh giảm tiểu cầu, bệnh lý đông máu, liệu pháp chống đông, hoặc điều trị kháng tiểu cầu, ngay cả những tổn thương nhỏ cũng có thể gây ra ho ra máu."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,102 @@
+{
+ "ch": 417,
+ "section": 12,
+ "title_vi": "Các biến chứng của đái tháo đường",
+ "title_en": "Diabetes Mellitus: Complications",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân tích được nguy cơ tiến triển đái tháo đường típ 2 sau sinh ở phụ nữ mắc GDM và nguy cơ béo phì, rối loạn dung nạp glucose ở con của họ.",
+  "Xác định được ngưỡng mục tiêu HbA1c (<6,0–6,5%) trước và trong thai kỳ ở người mắc đái tháo đường nhằm giảm thai to và hạ đường huyết sơ sinh."
+ ],
+ "read": [
+  {
+   "t": "Kiểm soát đường huyết, biến chứng mạn tính và theo dõi sau đái tháo đường thai kỳ (GDM)"
+  },
+  {
+   "t": "Lập kế hoạch trước thụ thai, mục tiêu HbA1c và dự phòng biến chứng chu sinh ở bệnh nhân đái tháo đường"
+  }
+ ],
+ "points": [
+  {
+   "q": "Diễn tiến dung nạp glucose sau sinh ở phụ nữ mắc đái tháo đường thai kỳ (GDM) và khuyến cáo theo dõi là gì?",
+   "a": "Hầu hết người mắc GDM trở lại mức dung nạp glucose bình thường sau sinh, nhưng một số tiếp tục mắc đái tháo đường rõ rệt hoặc suy giảm dung nạp glucose sau sinh. Họ có nguy cơ tăng rõ rệt phát triển DM típ 2 trong tương lai và nên được tầm soát định kỳ về DM."
+  },
+  {
+   "q": "Con của những phụ nữ mắc đái tháo đường thai kỳ (GDM) đối mặt với những nguy cơ chuyển hóa nào?",
+   "a": "Con của những phụ nữ mắc GDM có nguy cơ bị béo phì và không dung nạp glucose, đồng thời có nguy cơ mắc đái tháo đường gia tăng bắt đầu từ các giai đoạn muộn của thời kỳ thanh thiếu niên."
+  },
+  {
+   "q": "Người đã biết mắc đái tháo đường cần chuẩn bị gì trước khi mang thai và ngưỡng HbA1c cần đạt là bao nhiêu?",
+   "a": "Mang thai ở người đã biết mắc DM đòi hỏi lập kế hoạch tỉ mỉ và tuân thủ phác đồ nghiêm ngặt trước thụ thai; liệu pháp insulin tích cực và đưa HbA1c về gần bình thường (<6,5%) là điều thiết yếu."
+  },
+  {
+   "q": "Duy trì HbA1c <6,0–6,5% trong thai kỳ giúp phòng ngừa biến chứng sơ sinh nào và theo cơ chế nào?",
+   "a": "Duy trì HbA1c <6,0–6,5% làm giảm tỷ lệ mắc và mức độ nghiêm trọng của thai to và hạ đường huyết sơ sinh liên quan đến tình trạng tăng insulin máu ở thai nhi bị thúc đẩy bởi glucose máu tăng cao của người mẹ."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một phụ nữ mới sinh con sau thai kỳ có đái tháo đường thai kỳ (GDM) và xét nghiệm đường huyết sau sinh trở về bình thường. Tư vấn đúng nhất về nguy cơ tương lai cho bản thân người mẹ là gì?",
+   "o": [
+    "Nguy cơ phát triển DM típ 2 đã hết hoàn toàn sau khi sinh",
+    "Chỉ cần kiểm tra đường huyết lại khi bước vào tuổi mãn kinh",
+    "Có nguy cơ tăng rõ rệt phát triển DM típ 2 trong tương lai và nên được tầm soát định kỳ về DM",
+    "Nguy cơ chuyển thành đái tháo đường típ 1 là chủ yếu"
+   ],
+   "a": 2,
+   "e": "Dù hầu hết trở lại dung nạp glucose bình thường sau sinh, người từng mắc GDM có nguy cơ tăng rõ rệt phát triển DM típ 2 trong tương lai và cần tầm soát định kỳ về DM.",
+   "ev": "GDM có nguy cơ tăng rõ rệt đối với việc phát triển DM típ 2 trong tương lai và nên được tầm soát định kỳ về DM (xem các khuyến cáo tầm soát trong Chương 415). Hầu hết những cá nhân mắc GDM đều trở lại mức dung nạp glucose bình thường sau khi sinh"
+  },
+  {
+   "q": "Ở con của những phụ nữ mắc đái tháo đường thai kỳ (GDM), nguy cơ mắc đái tháo đường gia tăng thường bắt đầu ghi nhận rõ rệt từ giai đoạn nào?",
+   "o": [
+    "Từ các giai đoạn muộn của thời kỳ thanh thiếu niên",
+    "Ngay trong 6 tháng đầu đời",
+    "Chỉ xuất hiện sau tuổi 60",
+    "Không có sự gia tăng nguy cơ béo phì hay đái tháo đường ở trẻ"
+   ],
+   "a": 0,
+   "e": "Con của những phụ nữ mắc GDM có nguy cơ bị béo phì và không dung nạp glucose, đồng thời có nguy cơ mắc đái tháo đường gia tăng bắt đầu từ các giai đoạn muộn của thời kỳ thanh thiếu niên.",
+   "ev": "Ngoài ra, con của những phụ nữ mắc GDM dường như có nguy cơ bị béo phì và không dung nạp glucose, đồng thời có nguy cơ mắc đái tháo đường gia tăng bắt đầu từ các giai đoạn muộn của thời kỳ thanh thiếu niên."
+  },
+  {
+   "q": "Đối với một phụ nữ đã biết mắc đái tháo đường đang có kế hoạch mang thai, ngưỡng HbA1c mục tiêu cần đưa về bằng liệu pháp insulin tích cực trước khi thụ thai là bao nhiêu?",
+   "o": [
+    "<6,5%",
+    "<7,5%",
+    "<8,0%",
+    "<8,5%"
+   ],
+   "a": 0,
+   "e": "Liệu pháp insulin tích cực và đưa HbA1c về gần mức bình thường (<6,5%) là điều thiết yếu đối với những người đang mắc DM có kế hoạch mang thai.",
+   "ev": "Liệu pháp insulin tích cực và đưa HbA1c về gần mức bình thường (<6,5%) là điều thiết yếu đối với những người đang mắc DM có kế hoạch mang thai."
+  },
+  {
+   "q": "Cơ chế sinh lý bệnh nào giải thích biến chứng thai to và hạ đường huyết sơ sinh ở thai nhi của bà mẹ tăng đường huyết không kiểm soát tốt?",
+   "o": [
+    "Tình trạng cường giáp thoáng qua ở thai nhi",
+    "Thiếu hụt tuyệt đối hormone tăng trưởng ở thai nhi",
+    "Insulin ngoại sinh của mẹ đi qua nhau thai gây hạ đường huyết cho thai",
+    "Tình trạng tăng insulin máu ở thai nhi bị thúc đẩy bởi glucose máu tăng cao của người mẹ"
+   ],
+   "a": 3,
+   "e": "Glucose máu tăng cao của người mẹ thúc đẩy tình trạng tăng insulin máu ở thai nhi, dẫn tới thai to và hạ đường huyết sơ sinh; duy trì HbA1c <6,0–6,5% làm giảm tỷ lệ và mức độ nặng của hai biến chứng này.",
+   "ev": "Việc duy trì HbA1c <6,0– 6,5% làm giảm tỷ lệ mắc và mức độ nghiêm trọng của thai to và hạ đường huyết sơ sinh liên quan đến tình trạng tăng insulin máu ở thai nhi bị thúc đẩy bởi glucose máu tăng cao của người mẹ."
+  },
+  {
+   "q": "Yêu cầu quản lý cốt lõi đối với thai kỳ ở những người đã biết mắc đái tháo đường từ trước là gì?",
+   "o": [
+    "Ngừng điều trị đường huyết trong tam cá nguyệt đầu và chỉ theo dõi chế độ ăn",
+    "Lập kế hoạch tỉ mỉ và tuân thủ các phác đồ điều trị nghiêm ngặt trước khi thụ thai",
+    "Chỉ bắt đầu liệu pháp insulin tích cực sau tuần thai thứ 28",
+    "Chấp nhận mức HbA1c trên 8,0% để tránh hạ đường huyết cho mẹ"
+   ],
+   "a": 1,
+   "e": "Mang thai ở những cá nhân đã biết mắc DM đòi hỏi phải lập kế hoạch tỉ mỉ và tuân thủ các phác đồ điều trị nghiêm ngặt trước khi thụ thai.",
+   "ev": "Mang thai ở những cá nhân đã biết mắc DM đòi hỏi phải lập kế hoạch tỉ mỉ và tuân thủ các phác đồ điều trị nghiêm ngặt trước khi thụ thai."
+  }
+ ],
+ "imgq": []
+}

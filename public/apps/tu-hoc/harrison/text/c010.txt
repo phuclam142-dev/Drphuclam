@@ -1,0 +1,579 @@
+# Chương 10: Chẩn đoán: Giảm thiểu sai sót và nâng c
+Chương 10: Chẩn đoán: Giảm thiểu sai sót và nâng cao chất lượng
+(Diagnosis: Reducing Errors and Improving Quality)
+10 Chẩn đoán: Giảm thiểu sai sót và nâng cao chất lượng
+Gordon Schif
+Chẩn đoán bệnh cho bệnh nhân là cốt lõi của y học. Bệnh nhân đến gặp bác sĩ để tìm kiếm câu trả
+lời cho câu hỏi: "Tôi bị làm sao?" Về lý tưởng, không có bác sĩ lâm sàng nào muốn điều trị cho
+người bệnh mà không biết rõ chẩn đoán hoặc tệ hơn là điều trị nhầm một căn bệnh bị chẩn đoán sai. Ngay từ những ngày đầu bước vào trường y, hành trình định hình để trở thành một bác sĩ am hiểu
+và thành thạo là học cách gắn một nhãn chẩn đoán lên các triệu chứng cơ năng và dấu hiệu thực thể
+của bệnh nhân, và các bác sĩ lâm sàng luôn tự hào mình là "những nhà chẩn đoán giỏi". Tuy nhiên, mô hình hàng thế kỷ qua về việc tinh thông một danh sách dài các bệnh lý, thấu hiểu cơ chế bệnh
+sinh của chúng và nắm vững những phương thức then chốt mà chúng biểu hiện ra thành các dấu
+hiệu và triệu chứng—dù vẫn mang tầm quan trọng nền tảng—đang bị thách thức bởi những hiểu
+biết mới được rọi sáng dưới sự chú ý gay gắt của các sai sót chẩn đoán. Các bệnh lý nội khoa cơ
+bản, như hen phế quản, thuyên tắc phổi, suy tim sung huyết, co giật, đột quỵ, vỡ phình mạch, trầm
+cảm và ung thư, bị chẩn đoán sai ở tỷ lệ cao đáng kinh ngạc, thường có tới 20–50% bệnh nhân bị
+gắn nhãn nhầm là mắc các tình trạng này (chẩn đoán dương tính giả) hoặc bị bỏ sót hay chậm trễ
+trong chẩn đoán (âm tính giả). Bằng cách nào và tại sao các bác sĩ lại thường xuyên chẩn đoán sai
+đến vậy, và chúng ta có thể làm gì để vừa chẩn đoán vừa điều trị vấn đề chẩn đoán chậm trễ hoặc
+chẩn đoán sai?
+Chẩn đoán vừa là một nghệ thuật cổ xưa vừa là một khoa học hiện đại. Tuy nhiên, khoa học chẩn
+đoán hiện nay vượt xa những gì thường hiện lên trong tâm trí bác sĩ lâm sàng và bệnh nhân khi họ
+liên tưởng đến các công nghệ hình ảnh, di truyền hoặc phân tử tối tân. Những cải tiến trong chẩn
+đoán cũng có khả năng đến từ các lĩnh vực khác, nhiều lĩnh vực có nguồn gốc ngoài y khoa, tương
+đương như từ các phương thức xét nghiệm chẩn đoán tiên tiến. Các ngành khoa học đa dạng này mà
+lĩnh vực an toàn chẩn đoán đã và phải dựa vào bao gồm kỹ thuật hệ thống và các yếu tố con người
+(human factors engineering), khoa học độ tin cậy, tâm lý học nhận thức, các khoa học ra quyết định, khoa học pháp y, dịch tễ học lâm sàng, nghiên cứu dịch vụ y tế, phân tích quyết định, y học mạng
+lưới (network medicine), lý thuyết hệ thống y tế học tập, xã hội học y khoa, động lực học nhóm và
+giao tiếp, đánh giá và truyền thông rủi ro, quản lý thông tin và tri thức, cùng với công nghệ thông
+tin y tế, đặc biệt là trí tuệ nhân tạo (AI) và hỗ trợ ra quyết định lâm sàng. Một bác sĩ lâm sàng khi
+đọc chương này có thể thấy danh sách các lĩnh vực chồng chéo và giao thoa này khá nản lòng. Tuy
+nhiên, thay vì cảm thấy quá tải, chúng tôi khuyến khích người đọc xem chúng như những cơ sở
+khoa học cơ bản hỗ trợ sẽ giúp cuộc sống của họ dễ dàng hơn và việc chẩn đoán trở nên chính xác, kịp thời hơn. Thay vì cảm thấy e dè, các bác sĩ lâm sàng nên cảm thấy nhẹ nhõm và yên tâm khi
+hiểu rằng một chẩn đoán tốt không hoàn toàn đè nặng lên đôi vai của riêng họ. Thay vào đó, đó là
+một thuộc tính mang tính hệ thống, nơi một cơ sở hạ tầng và một nhóm làm việc, đặc biệt bao gồm
+cả bệnh nhân, có thể phối hợp nhịp nhàng cùng nhau để đạt được chẩn đoán đáng tin cậy và tối ưu
+hơn.
+## SỰ XUẤT HIỆN CỦA SAI SÓT CHẨN ĐOÁN NHƯ MỘT VẤN ĐỀ AN TOÀN
+## NGƯỜI BỆNH QUAN TRỌNG
+Trong hai thập kỷ qua, một loạt các nghiên cứu đỉnh điểm là báo cáo mang tính bước ngoặt từ Viện
+Y học Quốc gia Hoa Kỳ (NAM), Cải thiện chẩn đoán trong chăm sóc sức khỏe (Improving
+Diagnosis in Health Care), đã rọi tiêu điểm vào các sai sót chẩn đoán. Các báo cáo từ các cuộc khảo
+sát bệnh nhân, khiếu nại sai sót y khoa (malpractice claims) và các tổ chức an toàn đã phát hiện ra
+rằng sai sót chẩn đoán là loại sai sót y khoa hàng đầu. Mặc dù sai sót trong chẩn đoán có thể được
+định nghĩa theo nhiều cách khác nhau, Ủy ban NAM đã định nghĩa sai sót chẩn đoán là "sự thất bại
+trong việc (a) thiết lập một lời giải thích chính xác và kịp thời về (các) vấn đề sức khỏe của bệnh
+nhân hoặc (b) truyền đạt lời giải thích đó đến bệnh nhân."*
+\Nguồn: National Academies of Sciences, Engineering, and Medicine. 2015. Improving Diagnosis
+in Health Care*. https://doi.org/10.17226/21794. Được phỏng theo và tái bản với sự cho phép của
+Viện Hàn lâm Khoa học Quốc gia, qua sự hỗ trợ của National Academies Press, Washington, D.C. Hình 10-1: Thế nào là một sai sót chẩn đoán?
+(Phỏng theo GD Schiff và cộng sự: Diagnosing diagnosis errors: Lessons from a multi-institutional
+collaborative project, trong Advances in Patient Safety: from Research to Implementation. Tập 2
+Concepts and Methodology, Rockville, MD, 2005, tr. 255-278, và GD Schiff, L Leape: Acad Med
+87:135, 2012.)  Nhãn trong sơ đồ: Biến cố bất lợi (Adverse Outcomes), Thất bại quy trình chẩn đoán
+(Diagnostic Process Failures), Chẩn đoán chậm trễ, bỏ sót hoặc sai sót (Delayed, Missed, or
+Wrong Diagnosis) (xem sơ đồ gốc). Một cách để hình dung các sai sót chẩn đoán là thông qua sơ đồ Venn (Hình 10-1), sơ đồ minh họa
+thực tế rằng nhiều điều có thể xảy ra sai sót trong quy trình chẩn đoán (ví dụ: không hỏi một câu hỏi
+### Hình minh họa Chương 10 (trang 309)
+[c010_01]
+bệnh sử quan trọng, bỏ sót một dấu hiệu khám thực thể, hoán đổi nhầm mẫu xét nghiệm giữa hai
+bệnh nhân, không theo dõi kết quả chụp X-quang), nhưng điều này thường không dẫn đến chẩn
+đoán sai hoặc gây tổn hại cho bệnh nhân. Tương tự, một bệnh nhân có thể bị chẩn đoán sai nhưng
+không bị tổn hại, mà không có bất kỳ sai sót nào có thể xác định được trong quá trình chăm sóc
+nhận được. Mối quan tâm lớn nhất của chúng ta là nơi ba vòng tròn này giao nhau, với các ước tính
+thận trọng cho thấy có từ 40.000–80.000 bệnh nhân tử vong mỗi năm chỉ riêng tại các bệnh viện
+Hoa Kỳ do các sai sót chẩn đoán. Báo cáo của NAM đã phác thảo tám khuyến nghị làm nền tảng
+cho chương này (Bảng 10-1). NHỮNG CÁCH NGHĨ MỚI VỀ CHẨN ĐOÁN VÀ SAI SÓT CHẨN ĐOÁN
+Các sách giáo khoa y khoa trong lịch sử thường chú trọng đến "lập luận lâm sàng" (clinician
+reasoning) cùng các quy tắc kinh nghiệm (heuristics) và định kiến nhận thức liên quan. Các sai sót
+trong lập luận lâm sàng có thể được tóm tắt thành ba nhóm lớn: (1) phán đoán vội vã, (2) phán đoán
+thiên lệch, và (3) ước tính xác suất không chính xác. Nghiên cứu từ tâm lý học nhận thức đã xác
+định hàng chục lối tắt tư duy phổ biến hay "quy tắc ngón tay cái" (heuristics) mà con người dễ mắc
+phải trong đời sống hằng ngày, nhiều quy tắc trong số đó rất hữu ích cho việc chẩn đoán nhanh gọn
+nhưng cũng có thể dẫn đến các định kiến và sai sót. Bảng 10-2 liệt kê một số định kiến nhận thức
+phổ biến có thể khiến chẩn đoán đi chệch hướng (chủ đề này được thảo luận thêm trong Chương 4). Bảng 10-1: Các khuyến nghị của Viện Y học Quốc gia về cải thiện chẩn đoán trong chăm sóc
+sức khỏe
+STT Nội dung khuyến nghị
+1. Thúc đẩy làm việc nhóm hiệu quả hơn trong quy trình chẩn
+đoán giữa các nhân viên y tế, bệnh nhân và gia đình của họ. 2. Nâng cao giáo dục và đào tạo chuyên môn trong quy trình
+chẩn đoán ở các lĩnh vực như lập luận lâm sàng; làm việc nhóm; giao tiếp với bệnh nhân, gia đình và các nhân viên y
+tế khác; và sử dụng hợp lý các xét nghiệm chẩn đoán. 3. Đảm bảo rằng các công nghệ thông tin y tế hỗ trợ người
+bệnh và nhân viên y tế trong quy trình chẩn đoán. 4. Phát triển và triển khai các phương pháp tiếp cận để nhận
+diện, học hỏi và giảm thiểu các sai sót chẩn đoán cùng các
+sự cố suýt nguy (near misses) trong thực hành lâm sàng, bao
+gồm việc cung cấp phản hồi có hệ thống về hiệu suất chẩn
+đoán. 5. Thiết lập một hệ thống làm việc và văn hóa hỗ trợ quy trình
+chẩn đoán cùng các cải tiến trong hiệu suất chẩn đoán. 6. Phát triển một môi trường báo cáo và hệ thống trách nhiệm
+pháp lý y khoa tạo điều kiện thuận lợi cho việc cải thiện
+chẩn đoán thông qua học hỏi từ các sai sót chẩn đoán và sự
+cố suýt nguy. 7. Thiết kế một môi trường chi trả và cung ứng dịch vụ chăm
+sóc hỗ trợ cho quy trình chẩn đoán. 8. Cung cấp nguồn kinh phí dành riêng cho nghiên cứu về quy
+trình chẩn đoán và các sai sót chẩn đoán. Nguồn: National Academies of Sciences, Engineering, and Medicine. 2015. Improving Diagnosis in
+Health Care. https://doi.org/10.17226/21794. Được phỏng theo và tái bản với sự cho phép của Viện
+Hàn lâm Khoa học Quốc gia, qua sự hỗ trợ của National Academies Press, Washington, D.C. Bảng 10-2: Một số định kiến nhận thức tiêu biểu góp phần gây ra sai sót chẩn đoán
+STT Định kiến nhận thức
+1. Đóng phán đoán sớm (Premature closure): chấp nhận một chẩn đoán trước khi nó được xác minh đầy đủ
+STT Định kiến nhận thức
+2. Neo mỏ neo (Anchoring): xu hướng cố định vào một triệu
+chứng cụ thể hoặc một mảnh thông tin sớm trong quy trình
+chẩn đoán và sau đó không điều chỉnh một cách thích hợp
+3. Định kiến xác nhận (Confirmation bias): xu hướng tìm
+kiếm bằng chứng xác nhận để củng cố giả thuyết chẩn đoán
+của mình, thay vì tìm kiếm bằng chứng phủ định để bác bỏ
+nó
+4. Thoả mãn tìm kiếm (Search satisficing): xu hướng dừng
+tìm kiếm khi cảm thấy hài lòng sau khi tìm thấy một mẩu
+dữ liệu hoặc lời giải thích được giả định, và không xem
+xét/tìm kiếm thêm các dấu hiệu hoặc chẩn đoán bổ sung
+5. Định kiến tính sẵn có (Availability bias): xu hướng đánh
+giá quá nặng các chẩn đoán dễ dàng nảy ra trong tâm trí (ví
+dụ: ca bệnh kịch tính gần đây)
+6. Bỏ qua tỷ lệ hiện mắc nền (Base-rate neglect): không tính
+toán thỏa đáng tỷ lệ hiện mắc của một bệnh lý cụ thể (ví dụ:
+diễn giải sai một xét nghiệm dương tính là chỉ điểm có bệnh
+trong một quần thể có tỷ lệ hiện mắc thấp khi sử dụng một xét nghiệm có tỷ lệ dương tính giả 5%)
+7. Thiếu hụt kiến thức (Knowledge deficit): về phía người
+cung cấp dịch vụ, đi kèm với việc thiếu nhận thức về sự
+thiếu hụt đó
+8. Định kiến định khung (Framing bias): phán đoán bị ảnh
+hưởng quá mức bởi cách thức vấn đề được trình bày (cách
+vấn đề được định khung qua câu từ, bối cảnh hoặc hoàn
+cảnh)
+9. Định kiến xã hội/nhân khẩu học/khuôn mẫu
+(Social/demographic/stereotype bias): những định kiến từ
+niềm tin cá nhân hoặc văn hóa về phụ nữ, các nhóm dân số
+bị gạt ra ngoài lề lịch sử như người Mỹ gốc Phi, những
+người có bản dạng giới/xu hướng tính dục khác biệt, hoặc
+các nhóm bệnh nhân khác mà định kiến có thể làm sai lệch
+đánh giá chẩn đoán Tuy nhiên, các bác sĩ lâm sàng cũng sẽ hưởng lợi từ việc hiểu rõ hơn về chẩn đoán như một "hệ
+thống" thay vì chỉ là những gì diễn ra trong tâm trí của bác sĩ. Lời giảng dạy kinh điển kêu gọi các
+bác sĩ nội trú và bác sĩ thực hành cần có chẩn đoán phân biệt rộng và "chỉ số nghi ngờ cao" (high
+index of suspicion) đối với nhiều bệnh lý khác nhau đang bị thách thức không chỉ bởi các định kiến
+vô thức này, mà còn bởi những hạn chế của trí nhớ con người, sự thiếu hụt thông tin, thời gian thăm
+khám bị giới hạn, các thất bại của quy trình hệ thống và vô số các triệu chứng không đặc hiệu mà
+bệnh nhân mang đến cho bác sĩ. Nhiều triệu chứng tự khỏi, thách thức một chẩn đoán hoặc căn
+nguyên chính xác, và không báo trước các kết cục nguy hại. Những hiểu biết sâu sắc từ khoa học an
+toàn và khoa học nhận thức đòi hỏi phải tư duy lại các phương pháp tiếp cận truyền thống đối với
+chẩn đoán và gợi mở các cách tiếp cận mới để vượt qua các hạn chế hiện tại (Bảng 10-3). TÍNH KHÔNG CHẮC CHẮN TRONG CHẨN ĐOÁN
+Xét đến sự biến thiên trong cách bệnh nhân biểu hiện bệnh, cách bệnh lý tiến triển và cách xét
+nghiệm vận hành, việc "đưa ra" một chẩn đoán xác định thường là không thể hoặc không thực tế, đặc biệt là trong bối cảnh chăm sóc ban đầu ở giai đoạn sớm của tiến trình bệnh. Các bác sĩ lâm
+sàng cần tận dụng những điều không chắc chắn này để vừa nâng cao nhận thức tình huống về những
+nơi có thể xảy ra sai sót, vừa tạo ra các mạng lưới an toàn (safety nets) nhằm bảo vệ người bệnh
+khỏi những tổn hại do chẩn đoán chậm trễ và chẩn đoán sai. Các thuật ngữ như chẩn đoán sơ bộ, chẩn đoán hoạt động (working diagnosis), chẩn đoán phân biệt, chẩn đoán hoãn lại (deferred
+diagnosis), bệnh chưa chẩn đoán được, các chẩn đoán có căn nguyên không chắc chắn hoặc đa yếu
+tố, chẩn đoán ngắt quãng, chẩn đoán kép/đa chẩn đoán, tự chẩn đoán, hoặc đôi khi chẩn đoán còn
+tranh cãi cần phải là một phần trong vốn từ vựng, tư duy và giao tiếp của chúng ta với bệnh nhân
+nhằm truyền đạt rằng chẩn đoán thường là không chính xác tuyệt đối. Những bệnh nhân lo lắng về
+một tình trạng bệnh, chẳng hạn như ung thư, nhiễm trùng COVID-19 hoặc một chẩn đoán mà người
+thân hay bạn bè gần đây vừa qua đời, thường đến để tìm kiếm sự trấn an và có thể không hoan
+nghênh một câu trả lời không chắc chắn. Do đó, chúng ta phải làm việc cùng bệnh nhân, lắng nghe
+và tôn trọng những mối bận tâm của họ, tiếp nhận các triệu chứng của họ một cách nghiêm túc
+nhưng đồng thời khiêm tốn thừa nhận những hạn chế của bản thân. Chúng ta cần điều chỉnh phương
+pháp tiếp cận này cho phù hợp với các mức độ hiểu biết sức khỏe (health literacy) khác nhau của
+người bệnh, mức độ tin tưởng vào lời khuyên lâm sàng của chúng ta và những trải nghiệm trước đó
+của họ với hệ thống y tế. CÁC CHẨN ĐOÁN KHÔNG ĐƯỢC PHÉP BỎ SÓT VÀ DẤU HIỆU CẢNH
+## BÁO ĐỎ
+Sự không chắc chắn không được xem là tấm giấy phép cho sự tự mãn. Đặc biệt đối với các bệnh lý
+(1) tiến triển nhanh chóng, (2) đòi hỏi các phương pháp điều trị đặc hiệu phụ thuộc vào việc đưa ra
+chẩn đoán chính xác, hoặc (3) có ý nghĩa về sức khỏe cộng đồng hoặc khả năng lây nhiễm, các bác
+sĩ lâm sàng cần phải sẵn sàng và các hệ thống phải được thiết kế để xem xét và theo đuổi các chẩn
+đoán tối quan trọng "không được phép bỏ sót" (don't miss) khi thích hợp. Trong khi các bác sĩ lâm
+sàng thường nhận thức rõ về các chẩn đoán "không được bỏ sót" phổ biến hơn (ví dụ: nhồi máu cơ
+tim cấp, nhiễm trùng huyết), Bảng 10-4 minh họa các ví dụ về những chẩn đoán ít gặp hơn đòi hỏi
+sự xem xét tương tự. Xuyên suốt cuốn sách giáo khoa này, người đọc nên định hướng bản thân để
+nhận diện các chẩn đoán then chốt như vậy và tư duy về các bệnh cảnh biểu hiện cùng hội chứng
+nơi chúng có thể đang ẩn nấp. Một khái niệm quan trọng liên quan là cái gọi là "cờ đỏ" (red flags) hay "triệu chứng báo động"
+(alarm symptoms). Khái niệm này có nguồn gốc từ các hướng dẫn điều trị đau lưng nhưng ngày
+càng được áp dụng rộng rãi cho nhiều vấn đề khác, chẳng hạn như đau đầu, mắt đỏ, sưng khớp, hoặc thậm chí đau bụng và đau ngực. Bảng 10-3: Các mô hình mới trong quan niệm về chẩn đoán và cải thiện chẩn đoán
+## LỐI TƯ DUY TRUYỀN THỐNG VỀ
+## CHẨN ĐOÁN VÀ SAI SÓT CHẨN ĐOÁN
+## CÁC MÔ THỨC MỚI / CÁCH NGHĨ TỐT HƠN VỀ
+## CHẨN ĐOÁN VÀ CẢI THIỆN CHẨN ĐOÁN
+Chung
+Một bác sĩ chẩn đoán giỏi luôn đưa ra chẩn đoán đúng ngay
+từ lần đầu tiên, hầu như trong mọi trường hợp
+Chẩn đoán là một khoa học không chính xác với những sự
+không chắc chắn cố hữu Mục tiêu là giảm thiểu sai sót và chậm trễ thông qua các hệ
+thống và theo dõi đáng tin cậy hơn Giai thoại về bác sĩ chẩn đoán chuyên gia hàn lâm tài
+ba/uyên bác, người biết/nhớ mọi thứ; cần tìm đến họ nếu muốn có sự xuất sắc trong chẩn đoán
+Ít phụ thuộc hơn vào trí nhớ (vốn có thể sai lầm) của con
+người
+Chẩn đoán chất lượng dựa trên mạng lưới/đội ngũ nhân lực
+được phân bổ, phối hợp tốt và các quy trình đáng tin cậy
+Mọi bệnh nhân đều có quyền nhận được chẩn đoán chất
+lượng, bất kể họ nhận chăm sóc ở đâu và từ ai
+Chẩn đoán là công việc của bác sĩ Đồng kiến tạo chẩn đoán giữa các bác sĩ lâm sàng (bao gồm
+xét nghiệm, chẩn đoán hình ảnh, chuyên gia, điều dưỡng, nhân viên công tác xã hội) và đặc biệt là người bệnh cùng
+gia đình
+Bệnh nhân thường bị xem là quá lo lắng, phóng đại, tốn thời
+gian, hay thắc mắc, đôi khi có những đòi hỏi và kỳ vọng vô
+lý
+Bệnh nhân là những đồng minh chủ chốt trong chẩn đoán;
+họ nắm giữ thông tin then chốt
+Cần giải quyết những nỗi sợ hãi và mong muốn được giải
+thích hoàn toàn dễ hiểu/chính đáng
+Tận dụng các câu hỏi của bệnh nhân và việc đặt nghi vấn về
+chẩn đoán để thúc đẩy việc tư duy lại chẩn đoán khi cần
+thiết
+## LỐI TƯ DUY TRUYỀN THỐNG VỀ
+## CHẨN ĐOÁN VÀ SAI SÓT CHẨN ĐOÁN
+## CÁC MÔ THỨC MỚI / CÁCH NGHĨ TỐT HƠN VỀ
+## CHẨN ĐOÁN VÀ CẢI THIỆN CHẨN ĐOÁN
+Chẩn đoán và điều trị là các giai đoạn tách biệt trong chăm
+sóc bệnh nhân (tức là đưa ra chẩn đoán rồi mới điều trị)
+Ưu tiên các nỗ lực chẩn đoán để nhắm vào các tình trạng có
+thể điều trị được
+Các chiến lược và thời điểm tích hợp hơn cho việc xét nghiệm và điều trị tùy thuộc vào mức độ khẩn cấp của việc
+điều trị
+Thực hành lâm sàng
+Chỉ định rất nhiều xét nghiệm để tránh bỏ sót chẩn đoán Chỉ định thận trọng, sáng suốt: dữ liệu và xét nghiệm có mục tiêu, tổ chức tốt
+Thấu hiểu các giới hạn của xét nghiệm (dương tính giả hoặc
+âm tính giả, phát hiện tình cờ, chẩn đoán quá mức, rủi ro
+của xét nghiệm) và các tác hại phát sinh
+Chuyển tuyến/chuyên khoa nhiều hơn để tránh bỏ sót các
+chẩn đoán hiếm/chuyên sâu; đi kèm các rào cản sử dụng
+(đồng chi trả, phê duyệt trước) để giảm thiểu lạm dụng
+"Hệ thống kéo" (Pull systems) để hạ thấp các rào cản và
+giúp việc đặt câu hỏi, nhận hội chẩn ảo theo thời gian thực
+dễ dàng hơn Các phương pháp tiếp cận đồng quản lý để cho phép các
+chiến lược bảo tồn theo dõi-và-chờ đợi mang tính phối hợp
+khi thích hợp
+Thường xuyên dùng thử thuốc theo kinh nghiệm khi không
+chắc chắn về chẩn đoán Sử dụng thuốc thận trọng để tránh làm lu mờ bức tranh lâm
+sàng hoặc gắn nhãn cho bệnh nhân mắc các bệnh mà họ có
+thể không có
+Sự chú ý/nỗ lực của bác sĩ tập trung vào việc đảm bảo sàng
+lọc bệnh tật
+Tự động hóa, phân nhiệm các chức năng hành chính; làm
+việc nhóm để giải phóng thời gian nhận thức cho bác sĩ
+(Còn tiếp)
+Bảng 10-3 (tiếp theo): Các mô hình mới trong quan niệm về chẩn đoán và cải thiện chẩn đoán
+(tiếp theo)
+## LỐI TƯ DUY TRUYỀN THỐNG VỀ
+## CHẨN ĐOÁN VÀ SAI SÓT CHẨN ĐOÁN
+## CÁC MÔ THỨC MỚI / CÁCH NGHĨ TỐT HƠN VỀ
+## CHẨN ĐOÁN VÀ CẢI THIỆN CHẨN ĐOÁN
+Sai sót chẩn đoán và thách thức
+Sai sót chẩn đoán bị xem là thất bại cá nhân Các sai sót được phân loại là do "hệ thống" hoặc do "nhận
+thức" Nhiều sai sót/chậm trễ bắt nguồn từ các quy trình và thiết
+kế/thất bại của hệ thống
+Các sai sót mang tính đa yếu tố với các yếu tố nhận thức và
+hệ thống đan xen, tương tác và không thể tách rời
+Sai sót là hiếm gặp; cách thức học hỏi từ sai sót mang tính may rủi
+Sai sót là phổ biến; cần theo dõi chủ động có hệ thống để nhận diện nguy cơ xảy ra sai sót
+Giám sát các tình huống nguy cơ cao cũng như hiệu suất
+chẩn đoán và kết cục của chính mình
+Phản ứng của bác sĩ lâm sàng: phủ nhận, phòng thủ, đổ lỗi
+cho người khác, chỉ ra rằng những người khác cũng mắc các
+sai sót tương tự
+Văn hóa chủ động và không phòng thủ trong việc tìm cách
+phát hiện, đào sâu để học hỏi và chia sẻ các sai sót cùng các
+bài học kinh nghiệm
+Khiếp sợ các tình thế tiến thoái lưỡng nan trong chẩn đoán
+phức tạp, gây nản lòng
+Hoan nghênh/thích thú với các thách thức trí tuệ/chuyên môn Hỗ trợ thỏa đáng (thời gian, sự giúp đỡ, hội chẩn) cho
+những bệnh nhân phức tạp hơn Chẩn đoán là các nhãn dán, biến cố riêng biệt Chẩn đoán có thể không rõ ràng, là các bệnh đồng mắc
+tương tác lẫn nhau, được kiến tạo xã hội, đa yếu tố, tiến
+triển theo thời gian hoặc có các biểu hiện kiểu gen-kiểu hình
+chồng lấp
+Lập hồ sơ / giao tiếp
+Bị xem là tốn thời gian, vô nghĩa, chủ yếu để ghi nhận mã
+thanh toán bảo hiểm và/hoặc thành lũy chống lại các khiếu
+nại sai sót y khoa
+Ghi chép hồ sơ như một công cụ hữu ích để suy ngẫm, xây
+dựng, chia sẻ các đánh giá, chẩn đoán phân biệt, suy ngẫm
+về các câu hỏi chưa được trả lời
+Cơ hội cho hỗ trợ ra quyết định tương tác với máy tính
+Bệnh án mở cho bệnh nhân đọc để giúp thấu hiểu và phản
+biện chẩn đoán Nói và viết càng ít càng tốt về những điều không chắc chắn, kẻo nó bị sử dụng chống lại bạn trong cáo buộc sai sót nghiệp vụ
+Chia sẻ những điều không chắc chắn để tối đa hóa sự giao
+tiếp và gắn kết với các nhân viên y tế khác và người bệnh
+## LỐI TƯ DUY TRUYỀN THỐNG VỀ
+## CHẨN ĐOÁN VÀ SAI SÓT CHẨN ĐOÁN
+## CÁC MÔ THỨC MỚI / CÁCH NGHĨ TỐT HƠN VỀ
+## CHẨN ĐOÁN VÀ CẢI THIỆN CHẨN ĐOÁN
+Không để bệnh nhân biết về các sai sót để họ không nổi
+giận, mất lòng tin hoặc kiện tụng
+Bệnh nhân có quyền được công khai minh bạch trung thực;
+đằng nào họ cũng thường phát hiện ra sai sót (ví dụ: ung thư
+tiến triển); tiên lượng trước, lắng nghe các bận tâm của họ
+Bệnh nhân được khuyên gọi lại nếu không đỡ hơn; không
+có tin tức gì là tin tốt (kết quả xét nghiệm: "Chúng tôi sẽ gọi nếu có gì bất thường.")
+Theo dõi chủ động có hệ thống để khép kín quy trình (close
+loop) đối với tất cả các xét nghiệm và bất kỳ triệu chứng
+đáng lo ngại nào, để kiểm tra xem bệnh nhân đang tiến triển
+ra sao, theo dõi các kết cục
+Các giải pháp tổng thể
+Biết/ghi nhớ nhiều kiến thức y khoa hơn Biết nhiều hơn về người bệnh (bao gồm các bối cảnh tâm lý
+xã hội, tiền sử bệnh tật, môi trường)
+Chú trọng vào dữ liệu "khách quan" (khám thực thể, xét nghiệm) để đưa ra chẩn đoán đáng tin cậy
+Tái nhấn mạnh vào bệnh sử, kỹ năng khai thác bệnh sử, lắng nghe
+Thừa nhận các định kiến nhận thức chủ quan hiện diện khắp
+nơi; nỗ lực dự đoán, nhận biết và phản kháng lại
+Những lời kêu gọi phải có "chỉ số nghi ngờ cao" đối với các
+chẩn đoán khác nhau
+Ít dựa dẫm vào việc nhớ lại bài giảng/sách vở; nhiều hơn
+vào việc tra cứu thông tin đúng lúc đúng chỗ (just-in-time)
+Các khả năng gợi mở, cảnh báo về các cờ đỏ được tích hợp
+sẵn vào quy trình làm việc
+Phác thảo các chẩn đoán "không được bỏ sót" với thiết kế
+các nhắc nhở hỗ trợ quyết định phù hợp với bối cảnh
+Đảm bảo bác sĩ được gửi bản sao mọi thứ, bệnh án kỹ
+lưỡng/dày cộm, các nhắc nhở/cảnh báo lan tràn Vấn đề lớn nhất không còn là thiếu khả năng tiếp cận thông
+tin, mà đúng hơn là quá tải thông tin; các chiến lược để tổ
+chức, tối giản hóa
+Các khóa học giáo dục y khoa liên tục (CME) để mở rộng
+kiến thức y khoa
+Các nhắc nhở theo thời gian thực, nhận biết bối cảnh về các
+cạm bẫy, các chẩn đoán phân biệt then chốt và các đặc điểm
+phân biệt quan trọng. Khả năng tiếp cận sẵn sàng các tài liệu tham khảo y khoa, ý
+kiến thứ hai (second opinions)
+Sự dư thừa, kiểm tra chéo kép Nhận thức rằng các hệ thống đơn lẻ nhưng có độ tin cậy cao
+thường tốt hơn nhiều giải pháp nửa vời
+Phân định rõ ràng trách nhiệm cho các nhiệm vụ theo dõi
+Nỗi sợ các vụ kiện tụng sai sót y khoa thúc đẩy bác sĩ cẩn
+thận hơn và thực hành y học phòng thủ
+Xua tan nỗi sợ hãi, tạo môi trường an toàn để học hỏi và
+chia sẻ từ các sai sót
+Nhận thức tình huống chung về những nơi cạm bẫy đang ẩn
+rình
+Nhiều trách nhiệm giải trình hơn, các khuyến khích và phạt
+tài chính gắn liền với các chỉ số hiệu suất
+Sự gắn kết của bác sĩ lâm sàng trong cải tiến dựa trên sự tin
+cậy, hợp tác, tính chuyên nghiệp, tính trung lập về tài chính
+Sự khiêm tốn về các chỉ số, nhận thức rằng nhiều thực hành
+tốt nhất vẫn chưa được xác định/chứng minh
+Nhiều quy tắc, yêu cầu hơn; nhắm vào các bác sĩ ngoại lệ để
+tuân thủ tốt hơn Tiêu chuẩn hóa đi kèm tính linh hoạt; học hỏi từ những sự
+chệch hướng
+Dành nhiều thời gian hơn cho bệnh nhân Thời gian dành cho người bệnh chất lượng hơn: giảm bớt
+các yếu tố gây xao nhãng, thu thập/tổ chức bệnh sử hiệu quả
+hơn, sự liên tục theo thời gian, và khi cần thiết, có thêm thời
+gian để trò chuyện/tư duy/giải thích trong, trước hoặc sau
+các lần khám
+Tiếp cận dễ dàng hơn cho người bệnh để liên hệ hoặc được
+khám bởi các bác sĩ khi gặp các triệu chứng đáng lo ngại
+Những thay đổi phản xạ trước các sai sót Tránh "can thiệp chắp vá" (tampering), điều này đòi hỏi
+phải thấu hiểu/chẩn đoán sự khác biệt giữa biến thiên do
+"nguyên nhân đặc biệt" so với biến thiên do "nguyên nhân
+thông thường" (ngẫu nhiên)
+Nguồn: Sửa đổi từ GD Schiff: Quality and Safety in Health Care 2013. Các ví dụ về những cờ đỏ được trích dẫn rộng rãi đối với đau lưng mà nên kích hoạt việc xem xét
+các căn nguyên nghiêm trọng hơn bao gồm sốt, sụt cân, tiền sử mắc bệnh ác tính hoặc sử dụng ma
+túy đường tĩnh mạch, hoặc các dấu hiệu và triệu chứng thần kinh. Về lý thuyết, nhiều hội chứng
+biểu hiện có thể hưởng lợi từ việc xác định những manh mối như vậy đối với các chẩn đoán nghiêm
+trọng hơn. Y học dựa trên bằng chứng kêu gọi có dữ liệu tốt hơn về độ nhạy, độ đặc hiệu, giá trị
+sinh lợi (yield) và khả năng phân biệt của các manh mối "cờ đỏ" lâm sàng khác nhau; tuy nhiên, rất
+ít dấu hiệu được đánh giá một cách nghiêm ngặt. Dẫu vậy, các bác sĩ lâm sàng nhận thấy chúng hữu
+ích như những cách đơn giản để trấn an bản thân và bệnh nhân của họ rằng một triệu chứng phổ
+biến như đau lưng hoặc đau đầu có khả năng hay không có khả năng là một chỉ dấu của bệnh lý
+nghiêm trọng hoặc cấp cứu hơn. Đan xen với những thách thức của việc không bỏ sót các chẩn đoán nguy kịch là vấn đề lạm dụng
+xét nghiệm và chẩn đoán quá mức (overdiagnosis)—thực hiện những xét nghiệm không cần thiết và
+thậm chí có khả năng gây hại mà lợi ích không bù đắp được rủi ro hoặc chi phí, hoặc có thể dẫn đến
+những chẩn đoán vốn không bao giờ gây ra bất kỳ triệu chứng hay vấn đề nào. Các nhà chẩn đoán
+cần cân nhắc kỹ lưỡng "mặt kia của đồng xu" này của chẩn đoán bỏ sót nhằm tránh những tác hại
+và tốn kém như vậy. Do đó, việc thận trọng hơn trong xét nghiệm chẩn đoán không nên chủ yếu
+nhằm tiết kiệm nguồn lực, mà đúng hơn là một cách tiếp cận để đảm bảo các thăm dò xét nghiệm
+hoặc chẩn đoán hình ảnh thực sự mang lại lợi ích cho người bệnh, đồng thời giảm thiểu các tác hại
+trước mắt và lâu dài. CÁC CẠM BẪY CHẨN ĐOÁN
+Một trong những cách học quan trọng trong y học là học từ những bước đi sai lầm của những người
+đã đi trước chúng ta. Bằng cách tìm hiểu về các chẩn đoán thường bị bỏ sót và những phương thức
+mà chẩn đoán chính xác, kịp thời bị chệch hướng, các bác sĩ lâm sàng có thể rèn luyện để nhận diện
+các cạm bẫy này trước khi rơi vào chúng. Chương 10: Chẩn đoán: Giảm thiểu sai sót và nâng cao chất lượng
+(Diagnosis: Reducing Errors and Improving Quality)
+Bảng 10-4: Ví dụ về các chẩn đoán "không được phép bỏ sót" NHIỄM TRÙNG / VIÊM TIM MẠCH / THIẾU MÁU CỤC
+## BỘ / CHẢY MÁU
+## CHUYỂN HÓA / HUYẾT HỌC /
+## MÔI TRƯỜNG
+Áp-xe ngoài màng cứng tủy sống Bóc tách động mạch chủ
+Rò rỉ/vỡ phình động mạch chủ bụng
+Nhiễm toan ceton do đái tháo đường
+Tăng áp lực thẩm thấu do tăng đường
+huyết
+Viêm cân hoại tử Chèn ép tim cấp Phù niêm / bão giáp (nhiễm độc giáp)
+Viêm màng não Wolff-Parkinson-White
+Khoảng QT kéo dài
+Bệnh Addison Viêm nội tâm mạc Thuyên tắc phổi Thiếu máu do thiếu vitamin B12
+Áp-xe quanh amidan Tràn khí màng phổi áp lực Bệnh von Willebrand
+Lao—thể phổi hoạt động, thể khác Thiếu máu cục bộ mạc treo cấp
+Xoắn đại tràng sigma
+Bệnh ứ sắt (Hemochromatosis)
+Nhiễm trùng COVID-19 Thủng thực quản, thủng ruột Bệnh Sprue Celiac
+Hội chứng Guillain-Barré Xuất huyết tiểu não Ngộ độc carbon monoxide, chì, thuốc
+trừ sâu Nhiễm virus Ebola Chèn ép tủy sống Ngộ độc thực phẩm
+Viêm động mạch thái dương Xoắn tinh hoàn, xoắn buồng trứng Tăng thân nhiệt ác tính
+Tiêu cơ vân Thai ngoài tử cung Hội chứng cai rượu, benzodiazepine, barbiturate
+Phù mạch Xuất huyết sau phúc mạc Hội chứng ly giải khối u Hạ/tăng canxi máu Khi chẩn đoán bị chệch hướng, chúng ta có thể tránh lặp lại những sai lầm tương tự. Việc tiên
+lượng trước khả năng xảy ra các loại sai sót tương tự có thể vừa tạo ra nhận thức tình huống về
+những cạm bẫy cần tránh, vừa đóng góp vào việc học hỏi từ các khuôn mẫu sai sót của chính cá
+nhân và tập thể chúng ta. Một số nghiên cứu đã khảo sát các cạm bẫy phổ biến hoặc tái diễn trong
+chẩn đoán. Một ví dụ về cạm bẫy chẩn đoán đặc hiệu cho bệnh phổ biến trong chẩn đoán ung thư vú
+là chỉ định chụp nhũ ảnh cho một phụ nữ có khối u vú sờ thấy được và khi kết quả chụp nhũ ảnh
+bình thường, lại trấn an người bệnh rằng ung thư đã được "loại trừ" bởi xét nghiệm âm tính. Bất kỳ
+khối bất thường hoặc tổn thương nào sờ thấy được khi khám thực thể mà chưa giải thích được đều
+cần được đánh giá bao gồm làm thêm xét nghiệm và sinh thiết khi có chỉ định. Các cạm bẫy chẩn
+đoán có thể được phân loại thành một số kịch bản chung (Bảng 10-5). Hiện nay chúng ta đã có các
+cơ sở dữ liệu lớn có tiềm năng theo dõi "kết cục chẩn đoán"—nghĩa là liệu một chẩn đoán mới xuất
+hiện có gợi ý rằng chẩn đoán ban đầu là không chính xác hoặc chẩn đoán các triệu chứng của bệnh
+nhân đã bị chậm trễ dưới mức tối ưu hay không. Trong tương lai, điều này sẽ cho phép chúng ta tập
+trung chặt chẽ hơn vào các trường hợp này, nhận diện các yếu tố góp phần và các khuôn mẫu lặp lại, đồng thời giúp chỉ ra hướng đi cho các chiến lược cải tiến trên toàn hệ thống. VĂN HÓA AN TOÀN CHẨN ĐOÁN
+Giống như việc chẩn đoán các bệnh nhiễm trùng do vi khuẩn cần có môi trường nuôi cấy thích hợp
+để phát triển và định danh các vi sinh vật gây bệnh, một chẩn đoán tốt cũng đòi hỏi một nền văn hóa
+an toàn lành mạnh để cho phép nó phát triển và thăng hoa. Mặc dù các bác sĩ lâm sàng có thể có
+khuynh hướng xem "văn hóa an toàn" là điều gì đó quá chủ quan để có thể đóng vai trò quan trọng
+trong hành trình đưa ra chẩn đoán xác định, quan điểm này là sai lầm. Nhiều nghiên cứu đã chứng
+minh những hậu quả bất lợi xuất phát từ các văn hóa tổ chức vốn ức chế sự cởi mở, học hỏi và chia
+sẻ, đồng thời tạo ra một bầu không khí nơi nhân viên và bệnh nhân sợ hãi không dám lên tiếng khi
+họ quan sát thấy các vấn đề hoặc có các thắc mắc. Quan trọng nhất, bệnh nhân cần được khuyến
+khích đặt câu hỏi nghi vấn về chẩn đoán và cần được lắng nghe, đặc biệt khi họ không đáp ứng với
+điều trị như mong đợi hoặc xuất hiện các triệu chứng không phù hợp với chẩn đoán hoặc đại diện
+cho các cờ đỏ tiềm tàng của các chẩn đoán khác hoặc biến chứng. Các nghiên cứu khảo sát các "tổ chức có độ tin cậy cao" bên ngoài y khoa và các "tổ chức y tế học
+tập" đã đúc kết một loạt các thuộc tính nền tảng tương quan với các kết cục đáng tin cậy hơn và an
+toàn hơn. Tương tự như việc một nhiệt kế hoặc việc ghi lại mạch đập có thể gợi ý mức độ ốm nặng
+của người bệnh, hiện nay chúng ta đã có các công cụ có thể đo lường văn hóa an toàn. Bảng 10-5: Các dạng cạm bẫy chẩn đoán điển hình
+## CẠM BẪY VÍ DỤ
+Nhầm bệnh A với bệnh B
+Các bệnh thường bị nhầm lẫn/chẩn đoán nhầm với nhau
+• Bóc tách động mạch chủ bị chẩn đoán nhầm thành nhồi máu cơ tim cấp
+• Rối loạn lưỡng cực bị chẩn đoán nhầm thành trầm cảm
+Diễn giải sai kết quả xét nghiệm
+Kết quả dương tính giả hoặc âm tính giả kèm theo việc
+không nhận thức được các hạn chế của xét nghiệm
+• Bỏ qua khối u vú sau khi chụp nhũ ảnh âm tính
+• Xét nghiệm COVID-19 âm tính ở giai đoạn quá sớm hoặc
+quá muộn của đợt bệnh
+Không nhận biết được bệnh cảnh biểu hiện, dấu hiệu và
+triệu chứng không điển hình
+• Nhiễm độc giáp thể thờ ơ (Apathetic hyperthyroidism) • Nhiễm trùng huyết ở bệnh nhân cao tuổi không sốt hoặc
+hạ thân nhiệt
+Không đánh giá đúng mức độ khẩn cấp của chẩn đoán Tính khẩn cấp của tình huống lâm sàng không được đánh
+giá đúng và/hoặc làm chậm trễ các chẩn đoán tối quan trọng
+• Hội chứng chèn ép khoang
+• Chèn ép tim cấp
+• Tràn khí màng phổi áp lực
+Hiểm họa từ các triệu chứng ngắt quãng hoặc diễn tiến đánh
+lừa
+Các triệu chứng ngắt quãng bị bỏ qua do các phát hiện bình
+thường (khám, xét nghiệm, điện tâm đồ) tại thời điểm thăm
+khám ban đầu
+• "Khoảng tỉnh" (Lucid interval) trong tụ máu ngoài màng
+cứng do chấn thương
+• Rối loạn nhịp tim kịch phát • Não úng thủy ngắt quãng (hội chứng Bruns)
+Nhầm lẫn phát sinh từ việc đáp ứng/bị che lấp bởi điều trị
+theo kinh nghiệm
+• Điều trị theo kinh nghiệm bằng steroid, thuốc ức chế bơm
+proton, kháng sinh, thuốc giảm đau che lấp nhầm một chẩn
+đoán nghiêm trọng
+## CẠM BẪY VÍ DỤ
+Bệnh mạn tính hoặc bệnh đồng mắc bị suy đoán là nguyên
+nhân gây ra các triệu chứng mới
+Đặc biệt ở các bệnh nhân có bệnh cảnh y khoa phức tạp
+• Các dấu hiệu viêm khớp nhiễm khuẩn bị quy kết nhầm cho
+viêm khớp dạng thấp mạn tính
+• Thay đổi trạng thái tâm thần do nhiễm trùng hoặc do thuốc
+bị quy kết nhầm cho chứng sa sút trí tuệ nền Chẩn đoán hiếm gặp: không nghĩ tới hoặc không biết • Nhiều chẩn đoán; may mắn thay, theo định nghĩa là hiếm
+gặp, nhưng vẫn cần xem xét đặc biệt nếu khẩn cấp hoặc có
+thể điều trị được
+Yếu tố do thuốc hoặc môi trường không được xem xét/bị bỏ
+sót
+Căn nguyên nền gây ra/góp phần vào các triệu chứng, hoặc
+sự tiến triển của bệnh không được tìm kiếm, phát hiện
+• Loạn nhịp thất liên quan đến thuốc kéo dài khoảng QT
+• Đứt gân gót (gân Achilles) liên quan đến kháng sinh nhóm
+quinolone
+Không nhận định được các yếu tố nguy cơ của một bệnh lý
+cụ thể
+• Tiền sử gia đình mắc ung thư vú, ung thư đại trực tràng
+không được hỏi và/hoặc không được cân nhắc trong đánh
+giá chẩn đoán hoặc sàng lọc
+Không nhận định được các hạn chế của khám thực thể
+Hiện nay với sự gia tăng của khám chữa bệnh từ xa
+(telemedicine), việc bỏ sót hoàn toàn khám thực thể
+• Đánh giá quá cao sự vắng mặt của dấu hiệu đau khi ấn, sưng nề trong huyết khối tĩnh mạch sâu
+• Bỏ sót dấu hiệu run ve vẩy ngón tay (pill-rolling tremor)
+trong buổi khám từ xa
+Các công cụ đo lường an toàn này điển hình là các bảng khảo sát nhân viên đã được chuẩn hóa
+nhằm đánh giá: (1) việc giao tiếp về các sai sót với sự sẵn lòng báo cáo sai sót của nhân viên do họ
+cảm thấy những sai sót này không bị dùng để chống lại họ; (2) sự cởi mở và khuyến khích trao đổi
+về các vấn đề của bệnh viện/phòng khám; (3) sự tồn tại của một nền văn hóa học tập luôn tìm cách
+học hỏi từ sai sót và cải thiện dựa trên các bài học kinh nghiệm; (4) sự cam kết của ban lãnh đạo đối
+với an toàn, ưu tiên an toàn hơn tốc độ sản xuất và lợi nhuận ròng bằng cách cung cấp đủ nhân lực
+và nguồn lực để vận hành an toàn; và (5) trách nhiệm giải trình cùng tính minh bạch trong việc theo
+dõi các sự cố và mối quan ngại về an toàn. Mỗi thuộc tính văn hóa chung này đều chuyển thành những hàm ý cụ thể đối với an toàn chẩn đoán, bao gồm:  Tạo môi trường "an toàn" để các bác sĩ lâm sàng thừa nhận và chia sẻ các sai sót chẩn đoán.  Chủ động xác định, làm chủ và chịu trách nhiệm đối với các quy trình làm việc chẩn đoán dễ
+xảy ra sai sót (đặc biệt là xung quanh kết quả xét nghiệm, hội chẩn/chuyển tuyến và theo dõi
+bệnh nhân).  Ban lãnh đạo đưa việc cải thiện chẩn đoán thành ưu tiên hàng đầu dựa trên sự công nhận rằng
+bệnh nhân và các công ty bảo hiểm sai sót nghề nghiệp báo cáo rằng các sai sót chẩn đoán là
+vấn đề an toàn người bệnh hàng đầu.  Sự tin cậy và tôn trọng lẫn nhau đối với những thách thức mà các bác sĩ lâm sàng thường phải
+đối mặt khi đưa ra chẩn đoán, và thận trọng khi áp dụng góc nhìn định kiến hồi cố (hindsight
+bias) để phán xét những gì khi nhìn lại dường như là một chẩn đoán "hiển nhiên" mà bác sĩ ban
+đầu đã bỏ sót. CÔNG NGHỆ THÔNG TIN Y TẾ VÀ TƯƠNG LAI CỦA CHẨN ĐOÁN
+Các bác sĩ lâm sàng hiện nay dành nhiều thời gian tương tác với máy tính hơn là tương tác với bệnh
+nhân. Điều này đặc biệt đúng đối với chẩn đoán và có khả năng sẽ còn nhiều hơn nữa trong tương
+lai. Các tương tác với bệnh nhân, người hội chẩn và các nhân viên khác ngày càng được thực hiện
+qua trung gian máy tính. Các hoạt động then chốt, chẳng hạn như thu thập bệnh sử của bệnh nhân
+(quá khứ và hiện tại), diễn giải dữ liệu để đưa ra chẩn đoán, truyền đạt các đánh giá chẩn đoán (cho
+những người khác trong nhóm và ngày càng tăng cho bệnh nhân thông qua hồ sơ bệnh án mở), và
+theo dõi quỹ đạo chẩn đoán khi chúng diễn tiến theo thời gian, hiện nay đều dựa trên máy tính. Với
+sự trỗi dậy của y tế từ xa, thậm chí các yếu tố của khám thực thể cũng đã được chuyển hướng sang
+các cuộc gặp gỡ điện tử, mang lại những hàm ý quan trọng cho an toàn chẩn đoán. Trong khi nhiều người phàn nàn máy tính đã "ngáng đường" một chẩn đoán tốt, làm xao nhãng các
+bác sĩ lâm sàng khỏi thời gian chất lượng lắng nghe bệnh nhân và đẩy các bác sĩ vào vòng lầy của
+việc đọc và viết các ghi chú đầy thông tin sao chép/dán/theo khuôn mẫu có tính cập nhật và chính
+xác đáng ngờ, y học cần khai thác các khả năng của máy tính để cải thiện chẩn đoán (Bảng 10-6). Mặc dù việc hỗ trợ các năng lực chẩn đoán cơ bản này phải là nền tảng của công nghệ thông tin y tế
+và quy trình làm việc hàng ngày, hồ sơ bệnh án điện tử trong lịch sử chủ yếu được thiết kế xoay
+quanh các nhu cầu khác, chẳng hạn như kê đơn thuốc, thanh toán bảo hiểm và lập hồ sơ để phòng
+ngừa các khiếu nại sai sót y khoa. Thay vào đó, chúng cần được thiết kế lại một cách triệt để nhằm
+hỗ trợ tốt hơn cho các quy trình chẩn đoán, cũng như tiết kiệm thời gian cho các bác sĩ lâm sàng. Với sự trỗi dậy của các mô hình ngôn ngữ lớn trí tuệ nhân tạo tạo sinh, nhiều người đang trông đợi
+máy tính đảm nhận công việc đưa ra chẩn đoán, trả lời các câu hỏi chẩn đoán của bệnh nhân hoặc
+giải quyết các tình thế tiến thoái lưỡng nan trong chẩn đoán. Tuy nhiên, bất chấp những năng lực
+đáng kể của nó trong phân tích hình ảnh và dữ liệu, nhận diện khuôn mẫu, tạo lập hồ sơ lâm sàng và
+hỗ trợ ra quyết định bao gồm tạo ra các chẩn đoán phân biệt, vẫn tồn tại những hạn chế nền tảng, thách thức và những câu hỏi chưa có lời đáp liên quan đến tính chính xác của dữ liệu và cách tích
+hợp các yếu tố quan hệ con người vào các quy trình chẩn đoán do AI dẫn dắt. CHẨN ĐOÁN CÁC SAI SÓT CHẨN ĐOÁN VÀ SỰ AN TOÀN: NHỮNG KẾT
+## LUẬN THỰC TIỄN
+Trên thực tế, có những cơ hội thường xuyên và có ý nghĩa để cải thiện chẩn đoán trong từng lĩnh
+vực trong số ba lĩnh vực được định nghĩa bởi NAM nhằm làm cho nó (1) đáng tin cậy hơn, (2) kịp
+thời hơn, và (3) cải thiện giao tiếp liên quan đến chẩn đoán với người bệnh. Các bác sĩ nội trú, bác
+sĩ thực hành, điều dưỡng và những người khác nên phát triển thói quen thường xuyên tự hỏi bản
+thân ba câu hỏi về từng bệnh nhân cụ thể mà họ chăm sóc, và ba câu hỏi khác liên quan đến các hệ
+thống mà họ đang làm việc. Đối với mỗi bệnh nhân đang được đánh giá, các bác sĩ lâm sàng nên tự
+hỏi:
+1. Tình trạng này còn có thể là gì khác? (buộc phải đưa ra một chẩn đoán phân biệt)
+2. Điều gì không phù hợp? (đảm bảo các phát hiện bất thường chưa giải thích được không bị bỏ qua)
+3. Những chẩn đoán nguy kịch nào quan trọng không được phép bỏ sót? (đưa vào sự cân nhắc về
+các chẩn đoán "không được bỏ sót", các cờ đỏ và các cạm bẫy đã biết)
+Và để chẩn đoán an toàn, mỗi người hành nghề y phải nhận thức rằng họ đang làm việc trong một
+hệ thống lớn hơn. Những câu hỏi cần liên tục đặt ra nhằm đảm bảo chúng ta đang tối đa hóa độ tin
+cậy và tính kịp thời, đồng thời giảm thiểu nguy cơ sai sót, bao gồm:
+1. Chúng ta có các hệ thống "vòng khép kín" (closed loop) đáng tin cậy để cung cấp khả năng theo
+dõi và giám sát đáng tin cậy, lý tưởng là tự động, đối với các triệu chứng của bệnh nhân, các kết quả
+xét nghiệm hoặc chẩn đoán hình ảnh bất thường và các giấy chuyển tuyến quan trọng mà chúng ta
+chỉ định hay không?
+2. Bầu không khí văn hóa an toàn trong tổ chức, văn phòng hoặc phòng khám của chúng ta như thế
+nào?
+3. Bệnh án điện tử (hoặc thậm chí bệnh án giấy) như hiện đang được triển khai giúp ích hay cản trở
+chẩn đoán hiệu quả, kịp thời, chính xác và an toàn chống sai sót ra sao, và nó có thể được cải thiện
+như thế nào?
+Thách thức sẽ là đưa những câu hỏi này sang giai đoạn phát triển tiếp theo nhằm đảm bảo các sai
+sót chẩn đoán vừa được nhận diện ở từng bệnh nhân riêng lẻ, vừa được ưu tiên cho các thay đổi
+mang tính hệ thống trong y học. Bảng 10-6: Các lĩnh vực công nghệ thông tin y tế có tiềm năng giúp cải thiện chẩn đoán và giảm
+thiểu sai sót
+## CHỨC NĂNG VÍ DỤ
+Thuận tiện thu thập/tập hợp thông tin • Tiếp cận nhanh chóng tiền sử bệnh từ quá trình chăm sóc
+trước đây tại cùng cơ sở hoặc các cơ sở bên ngoài • Thu thập điện tử bệnh sử của đợt bệnh hiện tại, rà soát các
+hệ cơ quan và các yếu tố nguy cơ quyết định xã hội trước
+các lần thăm khám
+Nâng cao việc nhập, tổ chức và hiển thị thông tin • Bảng theo dõi diễn tiến (flowsheets) trực quan hơn thể
+hiện các xu hướng, mối liên hệ với điều trị • Tái tổ chức các ghi chép lâm sàng nhằm thuận tiện cho
+việc tóm tắt, đơn giản hóa và ngăn ngừa thông tin bị thất lạc
+Tạo lập chẩn đoán phân biệt • Tự động tạo danh sách các chẩn đoán cần xem xét dựa
+trên các triệu chứng, nhân khẩu học, yếu tố nguy cơ của
+bệnh nhân
+• ChatGPT bổ trợ cho các cân nhắc chẩn đoán của bác sĩ
+Cân nhắc khả năng xảy ra của các chẩn đoán • Các công cụ hỗ trợ tính toán xác suất sau xét nghiệm (theo
+định lý Bayes)
+Hỗ trợ xây dựng kế hoạch chẩn đoán, chỉ định xét nghiệm
+thông minh
+• Nhập một chẩn đoán đang cân nhắc (ví dụ: bệnh Celiac, u
+tủy thượng thận) và máy tính gợi ý (các) xét nghiệm chẩn
+đoán thích hợp nhất và cách thức chỉ định
+Tiếp cận thông tin tham khảo chẩn đoán • Các nút thông tin (Info-buttons) liên kết tức thì các câu hỏi
+liên quan đến triệu chứng hoặc chẩn đoán với các chương
+sách Harrison, UpToDate, các tài liệu tham khảo
+Đảm bảo theo dõi đáng tin cậy hơn • Thiết lập cố định các "vòng khép kín" để đảm bảo các kết
+quả xét nghiệm bất thường, các ca chuyển tuyến bị bỏ lỡ, các triệu chứng đáng lo ngại đều được theo dõi và giám sát xử trí
+Hỗ trợ sàng lọc để phát hiện sớm • Các công cụ phối hợp mà bệnh nhân, bác sĩ lâm sàng và
+các phòng khám có thể sử dụng để biết khi nào đến hạn, chỉ
+định và theo dõi sàng lọc dựa trên đặc điểm nhân khẩu học, yếu tố nguy cơ và các xét nghiệm trước đó của từng cá nhân Chẩn đoán phối hợp;
+tiếp cận chuyên gia
+• Đặt và trả lời câu hỏi theo thời gian thực
+• Hội chẩn điện tử; đồng quản lý ảo
+Thuận tiện cho phản hồi về chẩn đoán • Phản hồi các chẩn đoán mới xuất hiện (từ các cơ sở y tế
+tuyến dưới, bệnh nhân) gợi ý khả năng chẩn đoán sai/sai sót
+tới các bác sĩ lâm sàng, các khoa cấp cứu đã thăm khám cho
+bệnh nhân trước đó
+Nguồn: Phỏng theo G Schiff, DW Bates: N Engl J Med 362:1066, 2010, và R El-Karah và cộng sự:
+BMJ Qual Saf Suppl 2:ii40, 2013. Trong thập kỷ sau báo cáo mang tính đột phá của Viện Y học Quốc gia, đã có hàng loạt nỗ lực
+nghiên cứu và cải tiến chất lượng nhằm hiểu rõ hơn về dịch tễ học, nguyên nhân và các cách thức
+ngăn ngừa sai sót chẩn đoán. Mặc dù những nỗ lực này đạt được thành công ở mức độ khác nhau, chúng đã nâng cao hiểu biết về việc các sai sót xảy ra ở đâu, như thế nào và tại sao. Chuyển đổi văn
+hóa an toàn chẩn đoán, đảm bảo quy trình theo dõi và phản hồi đáng tin cậy, học hỏi từ các sai sót
+chẩn đoán, tận dụng công nghệ thông tin y tế và hợp tác sâu sắc hơn với bệnh nhân sẽ là những yếu
+tố thiết yếu cho chẩn đoán đạt chất lượng cao nhất trong tương lai. Tài liệu tham khảo (References — giữ nguyên văn)
+Moore Foundation: Viewpoint series aims to broaden understanding of diagnostic excellence. https://www.moore.org/article-detail? newsUrlName=viewpoint-series-aims-to-broaden-understanding-ofdiagnostic-excellence. National Academies of Sciences,

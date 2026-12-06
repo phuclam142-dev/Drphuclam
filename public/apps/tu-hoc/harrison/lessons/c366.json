@@ -1,0 +1,98 @@
+{
+ "ch": 366,
+ "section": 11,
+ "title_vi": "Bệnh tăng dưỡng bào (Mastocytosis)",
+ "title_en": "Mastocytosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt bệnh tăng dưỡng bào ở da (thường gặp ở trẻ em) và bệnh tăng dưỡng bào hệ thống diễn tiến chậm (ISM).",
+  "Nắm được tiêu chuẩn thể không có bạch cầu của bệnh bạch cầu dưỡng bào (MCL) và nguy cơ tiến triển suốt đời từ ISM."
+ ],
+ "read": [
+  {
+   "t": "Bệnh tăng dưỡng bào đặc trưng bởi sự tích tụ dưỡng bào tăng sinh đơn dòng ở da, tủy xương, gan, lách, ruột. Thể ở da phổ biến nhất ở trẻ em và không có thâm nhiễm nội tạng."
+  },
+  {
+   "t": "Bệnh tăng dưỡng bào hệ thống diễn tiến chậm (ISM) được chẩn đoán khi không có rối loạn chức năng cơ quan đích hay rối loạn huyết học liên quan; nguy cơ tiến triển từ ISM sang thể tiến triển nặng suốt đời chỉ ~5%."
+  }
+ ],
+ "points": [
+  {
+   "q": "Thể bệnh tăng dưỡng bào phổ biến nhất ở trẻ em?",
+   "a": "Bệnh tăng dưỡng bào ở da (giới hạn ở da, không thâm nhiễm cơ quan nội tạng)."
+  },
+  {
+   "q": "Ngưỡng tỷ lệ dưỡng bào non trên phết tế bào tủy xương để chẩn đoán thể không có bạch cầu của bệnh bạch cầu dưỡng bào (MCL)?",
+   "a": "Vượt quá 20% ở vùng không có bè xương (khi không có dưỡng bào lưu hành máu ngoại vi)."
+  },
+  {
+   "q": "Nguy cơ tiến triển suốt đời từ ISM sang các thể nặng hơn?",
+   "a": "Không phổ biến (~5% nguy cơ suốt đời), nhưng vẫn cần theo dõi sát tổn thương cơ quan đích."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong thể không có bạch cầu của bệnh bạch cầu dưỡng bào (MCL), tỷ lệ phần trăm dưỡng bào non độ ác tính cao trên phết tế bào tủy xương (vùng không có bè xương) phải vượt quá ngưỡng nào?",
+   "o": [
+    ">5%",
+    ">1%",
+    ">20%",
+    ">80%"
+   ],
+   "a": 2,
+   "e": "Thể không có bạch cầu của MCL được công nhận khi không có dưỡng bào lưu hành nhưng dưỡng bào non trên phết tủy >20%.",
+   "ev": "tỷ lệ phần trăm dưỡng bào non độ ác tính cao trên phết tế bào tủy xương vượt quá 20% ở vùng không có bè xương."
+  },
+  {
+   "q": "Nguy cơ tiến triển suốt đời từ bệnh tăng dưỡng bào hệ thống diễn tiến chậm (ISM) sang thể tiến triển nặng hơn (ASM/MCL) là khoảng bao nhiêu?",
+   "o": [
+    "~5%",
+    "~50%",
+    "~75%",
+    "~95%"
+   ],
+   "a": 0,
+   "e": "Sự tiến triển từ ISM sang thể tiến triển hơn là không phổ biến (~5% nguy cơ suốt đời).",
+   "ev": "Sự tiến triển từ ISM sang thể tiến triển hơn là không phổ biến (~5% nguy cơ suốt đời)"
+  },
+  {
+   "q": "Thể bệnh tăng dưỡng bào nào phổ biến nhất ở trẻ em và có tiên lượng giới hạn tại chỗ?",
+   "o": [
+    "Bệnh tăng dưỡng bào ở da (cutaneous mastocytosis)",
+    "Bệnh bạch cầu dưỡng bào cấp tính",
+    "Tăng dưỡng bào hệ thống xâm lấn (ASM)",
+    "Sarcoma dưỡng bào tủy xương"
+   ],
+   "a": 0,
+   "e": "Bệnh tăng dưỡng bào ở da là chẩn đoán phổ biến nhất ở trẻ em, giới hạn ở da và không thâm nhiễm nội tạng.",
+   "ev": "Bệnh tăng dưỡng bào ở da là chẩn đoán phổ biến nhất ở trẻ em và chỉ ra bệnh giới hạn ở da mà không có thâm nhiễm bệnh lý ở các cơ quan nội tạng."
+  },
+  {
+   "q": "Hai mô dễ tiếp cận nhất để xác định tăng sinh dưỡng bào đơn dòng về mặt chẩn đoán là gì?",
+   "o": [
+    "Cơ tim và võng mạc",
+    "Da và/hoặc tủy xương",
+    "Sụn khớp và dịch não tủy",
+    "Nhu mô não và tuyến giáp"
+   ],
+   "a": 1,
+   "e": "Về mặt chẩn đoán, sự tăng sinh dưỡng bào được xác định dễ dàng nhất ở da và/hoặc tủy xương.",
+   "ev": "Về mặt chẩn đoán, sự tăng sinh dưỡng bào được xác định dễ dàng nhất ở da và/hoặc tủy xương."
+  },
+  {
+   "q": "Bệnh tăng dưỡng bào hệ thống diễn tiến chậm (ISM) được chẩn đoán khi loại trừ được các yếu tố nào?",
+   "o": [
+    "Tổn thương dát sẩn sắc tố ở da",
+    "Ngứa da nhẹ hoặc đỏ bừng mặt thoáng qua",
+    "Nồng độ tryptase nền hơi tăng nhẹ",
+    "Rối loạn chức năng cơ quan do thâm nhiễm dưỡng bào (dấu hiệu C), rối loạn huyết học liên quan hoặc bệnh bạch cầu dưỡng bào"
+   ],
+   "a": 3,
+   "e": "ISM không có tổn thương chức năng cơ quan đích do thâm nhiễm dưỡng bào hay bệnh huyết học/MCL đi kèm.",
+   "ev": "ISM được chẩn đoán khi không có bằng chứng rối loạn chức năng cơ quan do thâm nhiễm dưỡng bào, rối loạn huyết học liên quan, hoặc bệnh bạch cầu dưỡng bào."
+  }
+ ],
+ "imgq": []
+}

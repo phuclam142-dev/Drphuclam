@@ -1,0 +1,98 @@
+{
+ "ch": 61,
+ "section": 2,
+ "title_vi": "Biểu hiện ngoài da của các bệnh lý nội khoa",
+ "title_en": "Skin Manifestations of Internal Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận diện giá trị gợi ý chẩn đoán của tổn thương ban đầu trước đỏ da toàn thân và giãn mạch dạng thảm trong xơ cứng bì hệ thống.",
+  "Hiểu tiêu chuẩn xác nhận chẩn đoán rối loạn chuyển hóa porphyrin qua uroporphyrin niệu và các lưu ý phân biệt tổn thương da nội khoa."
+ ],
+ "read": [
+  {
+   "t": "Da thường phản ánh các dấu hiệu của bệnh lý nội khoa, do đó cần xây dựng chẩn đoán phân biệt súc tích để tách biệt các bệnh hệ thống quan trọng với những rối loạn da phổ biến không liên quan bệnh nội khoa. Trước khi tiến triển thành đỏ da toàn thân ở ba nhóm đầu tiên, vị trí và mô tả các tổn thương ban đầu giúp định hướng chẩn đoán; giãn mạch dạng thảm là manh mối quan trọng giúp chẩn đoán thể biến thể và thể lan tỏa của xơ cứng bì hệ thống vì đôi khi là dấu hiệu ngoài da duy nhất."
+  },
+  {
+   "t": "Một số dấu hiệu cần lưu ý khác gồm: không nhất thiết phải có tổn thương hình bia bắn mới chẩn đoán được hồng ban đa dạng (EM); nồng độ uroporphyrin nước tiểu tăng cao xác nhận chẩn đoán rối loạn chuyển hóa porphyrin do suy giảm hoạt tính enzyme uroporphyrinogen decarboxylase; và u hạt hình vòng dưới da đôi khi bị chẩn đoán nhầm là hạt thấp."
+  }
+ ],
+ "points": [
+  {
+   "q": "Dấu hiệu ngoài da nào là manh mối quan trọng để chẩn đoán thể biến thể và thể lan tỏa của xơ cứng bì hệ thống?",
+   "a": "Giãn mạch dạng thảm, vì chúng có thể là dấu hiệu ngoài da duy nhất của bệnh."
+  },
+  {
+   "q": "Cơ chế enzyme và xét nghiệm xác nhận chẩn đoán rối loạn chuyển hóa porphyrin biểu hiện da là gì?",
+   "a": "Nồng độ uroporphyrin trong nước tiểu tăng cao xác nhận chẩn đoán và là hậu quả của suy giảm hoạt tính enzyme uroporphyrinogen decarboxylase."
+  },
+  {
+   "q": "Những cạm bẫy chẩn đoán nào cần tránh khi đánh giá hồng ban đa dạng (EM) và u hạt hình vòng dưới da?",
+   "a": "Không nhất thiết phải có tổn thương hình bia bắn mới chẩn đoán EM; u hạt hình vòng dưới da đôi khi bị chẩn đoán nhầm là hạt thấp."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Dấu hiệu ngoài da nào có thể là biểu hiện duy nhất giúp chẩn đoán thể biến thể và thể lan tỏa của xơ cứng bì hệ thống?",
+   "o": [
+    "Giãn mạch dạng thảm",
+    "Tổn thương hình bia bắn",
+    "U hạt hình vòng dưới da",
+    "Vàng củng mạc"
+   ],
+   "a": 0,
+   "e": "Giãn mạch dạng thảm là manh mối quan trọng cho chẩn đoán thể biến thể và thể lan tỏa của xơ cứng bì hệ thống vì có thể là dấu hiệu ngoài da duy nhất.",
+   "ev": "Giãn mạch dạng thảm là một manh mối quan trọng để chẩn đoán thể biến thể này cũng như thể lan tỏa của xơ cứng bì hệ thống vì chúng có thể là dấu hiệu ngoài da duy nhất."
+  },
+  {
+   "q": "Sự suy giảm hoạt tính của enzyme nào gây tăng uroporphyrin nước tiểu trong rối loạn chuyển hóa porphyrin được đề cập?",
+   "o": [
+    "Aminotransferase",
+    "Uroporphyrinogen decarboxylase",
+    "Calci-sensing receptor",
+    "Glucocorticoid kinase"
+   ],
+   "a": 1,
+   "e": "Tăng nồng độ uroporphyrin trong nước tiểu xác nhận chẩn đoán và do suy giảm hoạt tính enzyme uroporphyrinogen decarboxylase.",
+   "ev": "Nồng độ uroporphyrin trong nước tiểu tăng cao xác nhận chẩn đoán và là do sự suy giảm hoạt tính của enzyme uroporphyrinogen decarboxylase."
+  },
+  {
+   "q": "Phát biểu nào sau đây đúng về chẩn đoán hồng ban đa dạng (EM)?",
+   "o": [
+    "Không nhất thiết phải có các tổn thương hình bia bắn để đưa ra chẩn đoán EM",
+    "Bắt buộc phải có tổn thương hình bia bắn điển hình mới chẩn đoán được EM",
+    "EM luôn kèm tăng uroporphyrin niệu",
+    "EM chỉ gặp ở bệnh nhân dùng phenytoin"
+   ],
+   "a": 0,
+   "e": "Không nhất thiết phải có các tổn thương hình bia bắn để đưa ra chẩn đoán EM.",
+   "ev": "Tuy nhiên, không nhất thiết phải có các tổn thương hình bia bắn để đưa ra chẩn đoán EM."
+  },
+  {
+   "q": "U hạt hình vòng dưới da trên lâm sàng đôi khi bị chẩn đoán nhầm thành tổn thương nào?",
+   "o": [
+    "Bọng nước pemphigus",
+    "Giãn mạch dạng thảm",
+    "Hạt thấp",
+    "U hắc tố ác tính"
+   ],
+   "a": 2,
+   "e": "U hạt hình vòng dưới da đôi khi bị chẩn đoán nhầm là hạt thấp.",
+   "ev": "U hạt hình vòng dưới da đôi khi bị chẩn đoán nhầm là hạt thấp."
+  },
+  {
+   "q": "Thông tin nào hỗ trợ chẩn đoán nguyên nhân trước khi bệnh nhân phát triển thành đỏ da toàn thân?",
+   "o": [
+    "Tỷ lệ HPV type cao",
+    "Chỉ số SAAG dịch cổ trướng",
+    "Nồng độ PTHrP huyết thanh",
+    "Vị trí và mô tả của các tổn thương ban đầu"
+   ],
+   "a": 3,
+   "e": "Trong ba nhóm đầu tiên, vị trí và mô tả các tổn thương ban đầu trước khi thành đỏ da toàn thân giúp ích cho chẩn đoán.",
+   "ev": "Trong ba nhóm đầu tiên, vị trí và mô tả của các tổn thương ban đầu, trước khi phát triển thành đỏ da toàn thân, giúp ích cho việc chẩn đoán."
+  }
+ ],
+ "imgq": []
+}

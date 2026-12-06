@@ -1,0 +1,98 @@
+{
+ "ch": 392,
+ "section": 12,
+ "title_vi": "Các hội chứng u tuyến yên",
+ "title_en": "Pituitary Tumor Syndromes",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày được cơ chế hiệu ứng khối tại chỗ vùng hố yên và các nguyên tắc điều trị nội khoa, phẫu thuật, xạ trị đối với u tuyến yên.",
+  "Nêu được hiệu quả của cabergoline trong u đại thể tiết prolactin, tỷ lệ tái phát tăng prolactin máu sau phẫu thuật và hướng tiếp cận ban đầu với u tiết GH."
+ ],
+ "read": [
+  {
+   "t": "Biểu hiện lâm sàng của khối vùng hố yên phụ thuộc vị trí giải phẫu và hướng phát triển của khối, trong đó màng hoành yên ở phía lưng tạo lực cản yếu nhất đối với sự mở rộng khối u."
+  },
+  {
+   "t": "Cabergoline bình thường hóa PRL và làm thu nhỏ ~70% u đại thể tiết prolactin; sau phẫu thuật, tăng prolactin máu tái phát ở tối đa 20% trong năm đầu và >50% lâu dài ở u đại thể, còn phẫu thuật cắt bỏ là điều trị ban đầu cho hầu hết u tuyến tiết GH."
+  }
+ ],
+ "points": [
+  {
+   "q": "Hướng phát triển của khối vùng hố yên chịu ảnh hưởng giải phẫu như thế nào?",
+   "a": "Biểu hiện lâm sàng phụ thuộc vị trí giải phẫu và hướng phát triển của khối, với hoành yên ở phía lưng là cấu trúc tạo lực cản yếu nhất đối với sự mở rộng."
+  },
+  {
+   "q": "Hiệu quả của cabergoline và tỷ lệ tái phát sau phẫu thuật trong điều trị tăng prolactin máu là gì?",
+   "a": "Cabergoline bình thường hóa PRL và làm thu nhỏ ~70% u đại thể tiết prolactin. Sau phẫu thuật, tăng prolactin máu tái phát ở tối đa 20% bệnh nhân trong năm đầu và tỷ lệ tái phát lâu dài có thể vượt quá 50% đối với u đại thể."
+  },
+  {
+   "q": "Phương pháp điều trị ban đầu cho hầu hết u tuyến tiết GH và nhu cầu thay thế hormone sau điều trị u tuyến yên ra sao?",
+   "a": "Phẫu thuật cắt bỏ các u tuyến tiết GH là điều trị ban đầu cho hầu hết bệnh nhân; ngoài ra, hầu hết bệnh nhân u tuyến yên sau điều trị cần liệu pháp thay thế hormone tuyến yên suốt đời."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong vùng hố yên, cấu trúc nào tạo ra lực cản yếu nhất đối với sự phát triển mở rộng của khối u tuyến yên?",
+   "o": [
+    "Xương bướm ở phía dưới",
+    "Hoành yên ở phía lưng",
+    "Xoang hang ở hai bên",
+    "Xương đá ở phía sau"
+   ],
+   "a": 1,
+   "e": "Hoành yên ở phía lưng tạo ra lực cản yếu nhất đối với sự mở rộng của tổn thương vùng hố yên.",
+   "ev": "Hoành yên ở phía lưng tạo ra lực cản yếu nhất đối với sự mở rộng"
+  },
+  {
+   "q": "Tỷ lệ u đại thể tiết prolactin thu nhỏ kích thước dưới điều trị bằng cabergoline là khoảng bao nhiêu?",
+   "o": [
+    "~20%",
+    "~50%",
+    "~95%",
+    "~70%"
+   ],
+   "a": 3,
+   "e": "Cabergoline giúp bình thường hóa nồng độ PRL và làm thu nhỏ khoảng 70% các u đại thể tiết prolactin.",
+   "ev": "Cabergoline bình thường hóa PRL và làm thu nhỏ ~70% u đại thể tiết prolactin."
+  },
+  {
+   "q": "Tỷ lệ tái phát tăng prolactin máu trong vòng năm đầu tiên và tỷ lệ tái phát lâu dài đối với u đại thể sau phẫu thuật lần lượt là bao nhiêu?",
+   "o": [
+    "Tối đa 5% trong năm đầu và <10% lâu dài",
+    "50% trong năm đầu và 80% lâu dài",
+    "Tối đa 20% trong năm đầu và có thể vượt quá 50% lâu dài ở u đại thể",
+    "0% trong năm đầu nếu cắt hết vỏ u"
+   ],
+   "a": 2,
+   "e": "Các nghiên cứu theo dõi cho thấy tăng prolactin máu tái phát ở tối đa 20% bệnh nhân trong năm đầu sau mổ và tỷ lệ tái phát lâu dài có thể vượt quá 50% đối với u đại thể.",
+   "ev": "Các nghiên cứu theo dõi đã chỉ ra rằng tăng prolactin máu tái phát ở tối đa 20% bệnh nhân trong vòng năm đầu tiên sau phẫu thuật; tỷ lệ tái phát lâu dài có thể vượt quá 50% đối với u đại thể."
+  },
+  {
+   "q": "Phương pháp điều trị ban đầu được lựa chọn cho hầu hết bệnh nhân mắc u tuyến tiết GH là gì?",
+   "o": [
+    "Phẫu thuật cắt bỏ u tuyến tiết GH",
+    "Xạ trị chùm proton đơn thuần ngay từ đầu",
+    "Dùng cabergoline suốt đời không cần phẫu thuật",
+    "Theo dõi bảo tồn không can thiệp ở mọi bệnh nhân"
+   ],
+   "a": 0,
+   "e": "Phẫu thuật cắt bỏ các u tuyến tiết GH là phương pháp điều trị ban đầu cho hầu hết bệnh nhân.",
+   "ev": "Phẫu thuật cắt bỏ các u tuyến tiết GH là phương pháp điều trị ban đầu cho hầu hết bệnh nhân"
+  },
+  {
+   "q": "Về tiên lượng nội tiết lâu dài và các mô thức hỗ trợ ở bệnh nhân điều trị u tuyến yên, phát biểu nào đúng?",
+   "o": [
+    "Hầu hết bệnh nhân cần điều trị thay thế hormone tuyến yên suốt đời; liệu pháp chùm proton cung cấp bức xạ tập trung vào vùng khu trú",
+    "Không bệnh nhân nào cần thay thế hormone sau điều trị u tuyến yên",
+    "Điều trị tăng prolactin máu luôn giống nhau bất kể nguyên nhân",
+    "Liệu pháp chùm proton chiếu xạ lan tỏa toàn bộ não"
+   ],
+   "a": 0,
+   "e": "Hầu hết bệnh nhân cần điều trị thay thế hormone tuyến yên suốt đời; liệu pháp chùm proton cung cấp các liều bức xạ tập trung trong vùng khu trú.",
+   "ev": "Liệu pháp chùm proton hiện có sẵn tại một số trung tâm và cung cấp các liều bức xạ tập trung trong một vùng khu trú. || Hầu hết bệnh nhân cần điều trị thay thế hormone tuyến yên suốt đời."
+  }
+ ],
+ "imgq": []
+}

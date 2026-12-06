@@ -1,0 +1,98 @@
+{
+ "ch": 128,
+ "section": 5,
+ "title_vi": "Các nguyên lý về tiêm chủng",
+ "title_en": "Principles of Immunization",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu nền tảng miễn dịch học của vắc-xin sống giảm độc lực, miễn dịch thụ động và chất bổ trợ kinh điển (alum).",
+  "Nắm được thiết kế thử nghiệm lâm sàng pha 1 (thăm dò dải liều) và quy trình phê duyệt, công bố khuyến cáo của ACIP trên MMWR."
+ ],
+ "read": [
+  {
+   "t": "Bắt nguồn từ quan sát của Edward Jenner thế kỷ 18 về bệnh đậu bò (vaccinia), tiêm chủng đã dẫn đến việc thanh toán hoàn toàn bệnh đậu mùa và tiếp tục mang lại hiệu quả giảm tử vong to lớn (ví dụ mức giảm 45% số ca tử vong so với kịch bản không tiêm chủng). Các vắc-xin sống giảm độc lực tạo ra đáp ứng miễn dịch mạnh mẽ hơn và thường chỉ cần một hoặc hai liều, trong khi miễn dịch thụ động cũng đóng vai trò quan trọng trong điều trị dự phòng."
+  },
+  {
+   "t": "Trong bào chế vắc-xin, alum (nhôm hydroxide hoặc nhôm phosphate) là chất bổ trợ lâu đời nhất, được sử dụng hơn 90 năm. Về phát triển lâm sàng, các nghiên cứu pha 1 thường có hợp phần thăm dò dải liều (dose-ranging), bắt đầu với liều thấp nhất rồi tăng dần nếu dung nạp tốt. Tại Hoa Kỳ, các khuyến cáo tiêm chủng do ACIP xây dựng sau khi được Giám đốc CDC phê duyệt sẽ được công bố trên Báo cáo Hàng tuần về Bệnh tật và Tử vong (MMWR)."
+  }
+ ],
+ "points": [
+  {
+   "q": "Đặc điểm đáp ứng miễn dịch và số liều thường dùng của vắc-xin sống giảm độc lực là gì?",
+   "a": "Tạo ra các đáp ứng miễn dịch mạnh mẽ hơn và thường chỉ cần một hoặc hai liều."
+  },
+  {
+   "q": "Chất bổ trợ lâu đời nhất trong vắc-xin được bào chế dưới dạng nào và đã sử dụng bao lâu?",
+   "a": "Alum, bào chế dưới dạng nhôm hydroxide hoặc nhôm phosphate, đã được sử dụng trong hơn 90 năm."
+  },
+  {
+   "q": "Thử nghiệm vắc-xin pha 1 thường thiết kế liều dùng cho đối tượng tham gia như thế nào?",
+   "a": "Thường bao gồm hợp phần thăm dò dải liều (dose-ranging): nhóm tham gia đầu tiên dùng liều thấp nhất, nếu dung nạp tốt thì tăng dần liều."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Quan sát kinh điển của Edward Jenner thế kỷ 18 về bảo vệ chéo từ bệnh đậu bò (vaccinia) cuối cùng đã dẫn đến thành tựu nào?",
+   "o": [
+    "Phát minh kháng sinh penicillin",
+    "Loại bỏ hoàn toàn bệnh lao phổi",
+    "Thanh toán hoàn toàn bệnh đậu mùa",
+    "Thanh toán bệnh sốt rét trên toàn cầu"
+   ],
+   "a": 2,
+   "e": "Phát hiện của Edward Jenner đã thúc đẩy chuỗi sự kiện dẫn đến việc thanh toán hoàn toàn bệnh đậu mùa.",
+   "ev": "Phát hiện này đã thúc đẩy một chuỗi sự kiện cuối cùng dẫn đến việc thanh toán hoàn toàn bệnh đậu mùa, một trong những bệnh nhiễm trùng gây biến dạng và gây tử vong nhiều nhất ở loài người."
+  },
+  {
+   "q": "Ưu điểm nổi bật về đáp ứng miễn dịch và lịch tiêm của các vắc-xin sống giảm độc lực là gì?",
+   "o": [
+    "Cần tiêm nhắc lại mỗi tháng suốt đời",
+    "Tạo ra các đáp ứng mạnh mẽ hơn và thường chỉ cần một hoặc hai liều",
+    "Không bao giờ gây đáp ứng miễn dịch tế bào",
+    "Chỉ dùng được qua đường bôi ngoài da"
+   ],
+   "a": 1,
+   "e": "Các vắc-xin sống giảm độc lực tạo ra các đáp ứng mạnh mẽ hơn và thường chỉ cần một hoặc hai liều.",
+   "ev": "Các vắc-xin sống giảm độc lực tạo ra các đáp ứng mạnh mẽ hơn và thường chỉ cần một hoặc hai liều."
+  },
+  {
+   "q": "Chất bổ trợ Alum lâu đời nhất (hơn 90 năm sử dụng) được bào chế dưới dạng hóa học nào?",
+   "o": [
+    "Sắt dextran hoặc magie oxide",
+    "Kẽm sulfate hoặc đồng chloride",
+    "Natri bicarbonate hoặc canxi carbonate",
+    "Nhôm hydroxide hoặc nhôm phosphate"
+   ],
+   "a": 3,
+   "e": "Alum là chất bổ trợ lâu đời nhất, được bào chế dưới dạng nhôm hydroxide hoặc nhôm phosphate và sử dụng hơn 90 năm.",
+   "ev": "Alum, chất bổ trợ lâu đời nhất được bào chế dưới dạng nhôm hydroxide hoặc nhôm phosphate, đã được sử dụng trong hơn 90 năm."
+  },
+  {
+   "q": "Cách thức tăng liều điển hình trong các nghiên cứu vắc-xin pha 1 thăm dò dải liều (dose-ranging) là gì?",
+   "o": [
+    "Những đối tượng đầu tiên dùng liều thấp nhất, nếu dung nạp tốt sẽ tăng dần liều",
+    "Dùng ngay liều tối đa cho tất cả người tham gia",
+    "Chỉ dùng giả dược và không dùng liều tăng dần",
+    "Phân ngẫu nhiên liều ngẫu hứng không theo thứ tự"
+   ],
+   "a": 0,
+   "e": "Trong nghiên cứu pha 1 thăm dò dải liều, đối tượng đầu tiên dùng liều thấp nhất, và nếu dung nạp tốt các liều sẽ được tăng dần.",
+   "ev": "Các nghiên cứu pha 1 thường bao gồm một hợp phần thăm dò dải liều (dose-ranging) sao cho những đối tượng tham gia đầu tiên được dùng liều vắc-xin thấp nhất, và nếu dung nạp tốt, các liều sẽ được tăng dần."
+  },
+  {
+   "q": "Sau khi được Giám đốc CDC phê duyệt, các khuyến cáo tiêm chủng của ACIP được công bố trên ấn phẩm nào?",
+   "o": [
+    "Báo cáo Hàng tuần về Bệnh tật và Tử vong (MMWR)",
+    "New England Journal of Medicine",
+    "Tạp chí Lancet Infectious Diseases",
+    "Dược thư Quốc gia Anh"
+   ],
+   "a": 0,
+   "e": "Sau khi được Giám đốc CDC phê duyệt, các khuyến cáo của ACIP được công bố trên Báo cáo Hàng tuần về Bệnh tật và Tử vong (MMWR).",
+   "ev": "Sau khi được Giám đốc CDC phê duyệt, các khuyến cáo của ACIP được công bố trên Báo cáo Hàng tuần về Bệnh tật và Tử vong ("
+  }
+ ],
+ "imgq": []
+}

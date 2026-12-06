@@ -1,0 +1,102 @@
+{
+ "ch": 415,
+ "section": 12,
+ "title_vi": "Đái tháo đường: Chẩn đoán, phân loại và cơ chế sinh bệnh học",
+ "title_en": "Diabetes Mellitus: Diagnosis, Classification, and Pathophysiology",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày được gánh nặng biến chứng hàng đầu và tử vong toàn cầu của đái tháo đường theo ước tính của IDF năm 2021.",
+  "Nắm được vai trò của HbA1c tại điểm chăm sóc, theo dõi glucose liên tục (CGM) trong chẩn đoán đái tháo đường típ 1 sớm và nguy cơ lâu dài cho con của mẹ mắc GDM."
+ ],
+ "read": [
+  {
+   "t": "Dịch tễ học, phân loại đái tháo đường và gánh nặng tử vong toàn cầu"
+  },
+  {
+   "t": "Tiêu chuẩn chẩn đoán (HbA1c tại điểm chăm sóc, CGM) và hệ quả của GDM"
+  }
+ ],
+ "points": [
+  {
+   "q": "Tại Hoa Kỳ, đái tháo đường là nguyên nhân hàng đầu gây ra những biến chứng nặng nề nào ở người trưởng thành?",
+   "a": "Tại Hoa Kỳ, đái tháo đường là nguyên nhân hàng đầu gây bệnh thận giai đoạn cuối (ESRD), đoạn chi dưới không do chấn thương và mù lòa ở người trưởng thành."
+  },
+  {
+   "q": "Gánh nặng tử vong toàn cầu do đái tháo đường theo ước tính của Liên đoàn Đái tháo đường Quốc tế (IDF) năm 2021 là bao nhiêu?",
+   "a": "Năm 2021, IDF ước tính đái tháo đường chịu trách nhiệm cho gần 6,7 triệu ca tử vong trên toàn thế giới, chiếm 12,2% tỷ lệ tử vong do mọi nguyên nhân toàn cầu ở người trưởng thành từ 20–79 tuổi."
+  },
+  {
+   "q": "Các phương pháp xét nghiệm nào (HbA1c tại điểm chăm sóc và CGM) đang được sử dụng hoặc xem xét trong chẩn đoán đái tháo đường?",
+   "a": "Một số xét nghiệm HbA1c tại điểm chăm sóc đáp ứng tiêu chuẩn và có thể được sử dụng. Theo dõi glucose liên tục (CGM) đang được xem xét như một phương pháp chẩn đoán đái tháo đường, đặc biệt là đái tháo đường típ 1 trong các giai đoạn không có triệu chứng."
+  },
+  {
+   "q": "Trẻ em sinh ra từ bà mẹ mắc đái tháo đường thai kỳ (GDM) có nguy cơ gì về sau?",
+   "a": "Trẻ em sinh ra từ mẹ mắc GDM có nguy cơ cao phát triển hội chứng chuyển hóa và đái tháo đường típ 2 sau này trong đời."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tại Hoa Kỳ, đái tháo đường là nguyên nhân hàng đầu gây ra bộ ba hậu quả nặng nề nào sau đây ở người trưởng thành?",
+   "o": [
+    "Nhồi máu phổi, lao màng não và suy tủy",
+    "Xơ gan, loãng xương và ung thư phổi",
+    "Viêm tụy cấp, suy giáp và động kinh",
+    "Bệnh thận giai đoạn cuối (ESRD), đoạn chi dưới không do chấn thương và mù lòa"
+   ],
+   "a": 3,
+   "e": "Tại Hoa Kỳ, đái tháo đường là nguyên nhân hàng đầu gây ESRD, đoạn chi dưới không do chấn thương và mù lòa ở người trưởng thành.",
+   "ev": "Tại Hoa Kỳ, đái tháo đường là nguyên nhân hàng đầu gây bệnh thận giai đoạn cuối (ESRD - end-stage renal disease), đoạn chi dưới không do chấn thương và mù lòa ở người trưởng thành."
+  },
+  {
+   "q": "Theo ước tính năm 2021 của IDF, đái tháo đường gây ra khoảng bao nhiêu ca tử vong trên toàn thế giới và chiếm tỷ lệ bao nhiêu trong tử vong do mọi nguyên nhân ở người trưởng thành 20–79 tuổi?",
+   "o": [
+    "1,5 triệu ca tử vong; 3,4%",
+    "12,0 triệu ca tử vong; 25,0%",
+    "6,7 triệu ca tử vong; 12,2%",
+    "0,8 triệu ca tử vong; 1,8%"
+   ],
+   "a": 2,
+   "e": "Năm 2021, IDF ước tính đái tháo đường chịu trách nhiệm cho gần 6,7 triệu ca tử vong toàn cầu, chiếm 12,2% tử vong do mọi nguyên nhân ở người trưởng thành 20–79 tuổi.",
+   "ev": "Vào năm 2021, IDF ước tính rằng đái tháo đường chịu trách nhiệm cho gần 6,7 triệu ca tử vong trên toàn thế giới, chiếm 12,2% tỷ lệ tử vong do mọi nguyên nhân toàn cầu ở 3 người trưởng thành từ 20–79 tuổi."
+  },
+  {
+   "q": "Phương pháp nào hiện đang được xem xét để chẩn đoán đái tháo đường, đặc biệt là đái tháo đường típ 1 trong các giai đoạn chưa có triệu chứng?",
+   "o": [
+    "Chụp cộng hưởng từ tụy thường quy",
+    "Theo dõi glucose liên tục (CGM)",
+    "Đo C-peptide nước tiểu 24 giờ",
+    "Nghiệm pháp nhịn đói 72 giờ"
+   ],
+   "a": 1,
+   "e": "Theo dõi glucose liên tục đang được xem xét như một phương pháp chẩn đoán đái tháo đường, đặc biệt là đái tháo đường típ 1 trong các giai đoạn không có triệu chứng.",
+   "ev": "Theo dõi glucose liên tục (được thảo luận trong Chương 416) đang được xem xét như một phương pháp để chẩn đoán đái tháo đường, đặc biệt là đái tháo đường típ 1 trong các giai đoạn không có triệu ch"
+  },
+  {
+   "q": "Trẻ em sinh ra từ người mẹ mắc đái tháo đường thai kỳ (GDM) phải đối mặt với nguy cơ sức khỏe lâu dài nào sau đây?",
+   "o": [
+    "Nguy cơ cao phát triển hội chứng chuyển hóa và đái tháo đường típ 2 sau này trong đời",
+    "Chỉ tăng nguy cơ suy thượng thận bẩm sinh trong năm đầu đời",
+    "Miễn nhiễm với đái tháo đường típ 2 ở tuổi trưởng thành",
+    "Chỉ tăng nguy cơ hạ đường huyết thoáng qua ở tuổi 40"
+   ],
+   "a": 0,
+   "e": "Trẻ em sinh ra từ mẹ mắc GDM có nguy cơ cao phát triển hội chứng chuyển hóa và đái tháo đường típ 2 sau này trong đời.",
+   "ev": "Ngoài ra, trẻ em sinh ra từ mẹ mắc GDM cũng có nguy cơ cao phát triển hội chứng chuyển hóa và đái tháo đường típ 2 sau này trong đời."
+  },
+  {
+   "q": "Phát biểu nào sau đây đúng về việc sử dụng xét nghiệm HbA1c tại điểm chăm sóc (point-of-care) trong chẩn đoán đái tháo đường?",
+   "o": [
+    "Một số xét nghiệm HbA1c tại điểm chăm sóc đáp ứng các tiêu chuẩn quy định và có thể được sử dụng",
+    "Tất cả các máy đo HbA1c tại điểm chăm sóc đều bị cấm dùng trong chẩn đoán",
+    "HbA1c tại điểm chăm sóc chỉ dùng để theo dõi hạ đường huyết cấp",
+    "HbA1c tại điểm chăm sóc chỉ áp dụng cho đái tháo đường thai kỳ tuần 12"
+   ],
+   "a": 0,
+   "e": "Một số xét nghiệm HbA1c tại điểm chăm sóc đáp ứng các tiêu chuẩn và có thể được sử dụng.",
+   "ev": "Một số xét nghiệm HbA1c tại điểm chăm sóc đáp ứng các tiêu chuẩn này và có thể được sử dụng."
+  }
+ ],
+ "imgq": []
+}

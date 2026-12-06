@@ -1,0 +1,112 @@
+{
+ "ch": 214,
+ "section": 5,
+ "title_vi": "Bệnh Dại và Các Bệnh Nhiễm Rhabdovirus Khác",
+ "title_en": "Rabies and Other Rhabdovirus Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt hai thể lâm sàng của bệnh dại (thể viêm não chiếm 80% và thể liệt chiếm 20%), đường lây truyền (bao gồm hiến tạng/giác mạc) và ý nghĩa của thể Negri trong chẩn đoán mô bệnh học.",
+  "Nắm vững nguyên tắc diễn giải xét nghiệm trước tử vong và quy trình dự phòng sau phơi nhiễm (theo dõi động vật 10 ngày, cách tiêm thâm nhiễm RIG liều 20 IU/kg)."
+ ],
+ "read": [
+  {
+   "t": "Bệnh dại là bệnh nhiễm trùng cấp tiến triển nhanh ở hệ thần kinh trung ương do virus dại gây ra; bệnh dại lưu hành ở loài chó ước tính gây 59.000 ca tử vong/năm trên toàn thế giới. Ngoài vết cắn động vật, lây truyền đã từng được ghi nhận qua ghép giác mạc và ghép tạng đặc/ống dẫn mạch máu từ người hiến không được chẩn đoán dại. Có hai thể thần kinh cấp tính ở người: thể viêm não (hung dữ - furious) gặp ở 80% ca với tăng kích thích thần kinh, sợ nước, sợ gió (tuy nhiên thiếu chứng sợ nước không hiếm gặp), và thể liệt (paralytic) chiếm ~20% với yếu cơ/liệt mềm cấp chiếm ưu thế và thiếu các dấu hiệu kích thích kinh điển. Rối loạn chức năng thân não tiến triển nhanh tới hôn mê và tử vong trong vài ngày."
+  },
+  {
+   "t": "Đặc trưng mô bệnh học của bệnh dại là thể Negri (các thể vùi tế bào chất ưa acid chứa protein và RNA virus dại trong neuron não, ví dụ tế bào Purkinje tiểu não). Ở bệnh nhân chưa từng tiêm chủng, kháng thể trung hòa trong huyết thanh có giá trị chẩn đoán; lưu ý quan trọng là các xét nghiệm đặc hiệu bệnh dại âm tính trước tử vong KHÔNG bao giờ loại trừ chẩn đoán và cần lặp lại sau một khoảng thời gian. Chưa có điều trị xác lập cho bệnh dại khi đã khởi phát, nhưng bệnh hầu như luôn phòng ngừa được bằng dự phòng sau phơi nhiễm (PEP) sớm trong thời kỳ ủ bệnh. Khi chỉ định globulin miễn dịch dại (RIG), toàn bộ liều 20 IU/kg nên được thâm nhiễm tại vị trí vết cắn nếu khả thi về mặt giải phẫu, phần còn lại tiêm bắp (IM) ở vị trí xa."
+  }
+ ],
+ "points": [
+  {
+   "q": "Phân biệt hai thể thần kinh cấp tính của bệnh dại ở người về tỷ lệ và biểu hiện nổi bật?",
+   "a": "Thể viêm não (hung dữ) chiếm 80%, điển hình với tăng kích thích thần kinh, sợ nước, sợ gió. Thể liệt chiếm 20%, nổi bật với yếu cơ/liệt mềm cấp và thiếu vắng các đặc điểm cốt lõi của thể viêm não."
+  },
+  {
+   "q": "Giá trị của xét nghiệm đặc hiệu bệnh dại âm tính trước tử vong và cách sử dụng liều RIG (20 IU/kg) trong dự phòng sau phơi nhiễm?",
+   "a": "Xét nghiệm đặc hiệu bệnh dại âm tính trước tử vong không bao giờ loại trừ được chẩn đoán và có thể cần lặp lại. Về RIG (20 IU/kg): nếu khả thi về giải phẫu, phải thâm nhiễm toàn bộ liều tại vị trí vết cắn, và phần còn lại (nếu có) tiêm bắp (IM) ở một vị trí xa."
+  },
+  {
+   "q": "Các nguồn lây truyền bệnh dại hiếm gặp ngoài vết cắn trực tiếp của động vật và thời gian theo dõi con vật cắn?",
+   "a": "Lây truyền từng xảy ra do ghép giác mạc và ghép tạng đặc cùng ống dẫn mạch máu từ người hiến không được chẩn đoán dại. Thời gian theo dõi con vật xem có phát bệnh hay không là trong vòng 10 ngày."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong bệnh dại ở người, thể liệt (paralytic rabies) chiếm tỷ lệ khoảng bao nhiêu và có đặc điểm lâm sàng nào nổi bật?",
+   "o": [
+    "Chiếm ~20%, yếu cơ chiếm ưu thế và thiếu vắng các đặc điểm tăng kích thích, sợ nước, sợ gió",
+    "Chiếm 80%, luôn kèm chứng sợ nước và sợ gió dữ dội",
+    "Chiếm 5%, hồi phục hoàn toàn không cần dự phòng",
+    "Chiếm 50%, chỉ lây qua đường hô hấp"
+   ],
+   "a": 0,
+   "e": "Khoảng 20% bệnh nhân mắc bệnh dại thể liệt, trong đó yếu cơ chiếm ưu thế và thiếu vắng các đặc điểm cốt lõi của thể viêm não (80%).",
+   "ev": "Bệnh dại thể liệt (Paralytic Rabies) Khoảng 20% bệnh nhân mắc bệnh dại thể liệt, trong đó yếu cơ chiếm ưu thế và thiếu vắng các đặc điểm cốt lõi của bệnh dại thể viêm não (tăng kích thích thần kinh, sợ nước và sợ gió)."
+  },
+  {
+   "q": "Một bệnh nhân bị chó dại cắn sâu ở bắp chân và có chỉ định dùng globulin miễn dịch dại (RIG). Cách dùng liều RIG (20 IU/kg) chuẩn theo khuyến cáo là gì?",
+   "o": [
+    "Tiêm bắp toàn bộ vào vùng mông và tránh chạm vào vết cắn",
+    "Truyền tĩnh mạch chậm trong 2 giờ",
+    "Uống chia làm hai liều cách nhau 12 giờ",
+    "Thâm nhiễm toàn bộ liều 20 IU/kg tại vị trí vết cắn nếu khả thi về giải phẫu; phần còn lại tiêm bắp tại vị trí xa"
+   ],
+   "a": 3,
+   "e": "Nếu khả thi về mặt giải phẫu, toàn bộ liều RIG (20 IU/kg) nên được thâm nhiễm tại vị trí vết cắn, và lượng còn lại tiêm bắp (IM) tại vị trí xa.",
+   "ev": "Nếu khả thi về mặt giải phẫu, toàn bộ liều RIG (20 IU/kg) nên được thâm nhiễm tại vị trí vết cắn, và bất kỳ lượng RIG nào còn lại sau khi thâm nhiễm tại vị trí cắn nên được tiêm bắp (IM) tại một vị trí xa."
+  },
+  {
+   "q": "Một bệnh nhân có bệnh cảnh viêm não tiến triển nhanh nghi bệnh dại, nhưng các xét nghiệm đặc hiệu virus dại ban đầu cho kết quả âm tính. Kết luận nào đúng?",
+   "o": [
+    "Có thể loại trừ chắc chắn bệnh dại",
+    "Các xét nghiệm đặc hiệu âm tính trước tử vong không bao giờ loại trừ được bệnh dại và có thể cần lặp lại sau một khoảng thời gian",
+    "Chắc chắn bệnh nhân đã tự thanh thải virus",
+    "Chỉ cần tìm thể Negri trong máu ngoại vi"
+   ],
+   "a": 1,
+   "e": "Các xét nghiệm cận lâm sàng đặc hiệu với bệnh dại âm tính trước tử vong không bao giờ loại trừ được chẩn đoán bệnh dại.",
+   "ev": "Các xét nghiệm cận lâm sàng đặc hiệu với bệnh dại âm tính trước tử vong không bao giờ loại trừ được chẩn đoán bệnh dại, và các xét nghiệm có thể cần được lặp lại sau một khoảng thời gian để khẳng định chẩn đoán."
+  },
+  {
+   "q": "Ngoài vết cắn động vật, đường lây truyền bệnh dại từ người sang người nào sau đây đã được ghi nhận trong y văn?",
+   "o": [
+    "Muỗi Aedes aegypti đốt",
+    "Dùng chung đồ ăn uống",
+    "Ghép giác mạc và ghép tạng đặc cùng ống dẫn mạch máu từ người hiến chưa được chẩn đoán dại",
+    "Lây truyền qua nhau thai ở 30% thai kỳ"
+   ],
+   "a": 2,
+   "e": "Lây truyền bệnh dại đã xảy ra do ghép giác mạc và ghép tạng đặc cùng ống dẫn mạch máu từ người hiến tạng không được chẩn đoán dại.",
+   "ev": "Lây truyền đã xảy ra do ghép giác mạc và cũng do ghép tạng đặc cùng một ống dẫn mạch máu (cho ghép gan) từ những người hiến tạng không được chẩn đoán mắc bệnh dại ở Texas, Florida, Đức, Kuwait, Syria và Trung Quốc."
+  },
+  {
+   "q": "Khi đánh giá phơi nhiễm do một con chó/mèo còn sống cắn người, thời gian theo dõi xem con vật có phát bệnh hay không là bao nhiêu ngày?",
+   "o": [
+    "10 ngày",
+    "5 ngày",
+    "3 ngày",
+    "28 ngày"
+   ],
+   "a": 0,
+   "e": "Lưu đồ xử trí phơi nhiễm bệnh dại theo dõi xem con vật có phát bệnh trong vòng 10 ngày tiếp theo hay không.",
+   "ev": "/ Con vật có phát bệnh dưới sự theo dõi trong vòng 10 ngày tiếp theo không?"
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c214_04",
+   "q": "Tiêu bản mô bệnh học tế bào Purkinje tiểu não của một bé trai 8 tuổi cho thấy các thể vùi tế bào chất ưa acid (như minh họa). Cấu trúc bệnh lý đặc trưng này được cấu tạo từ thành phần nào?",
+   "o": [
+    "Các protein của virus dại và RNA của virus (thể Negri)",
+    "Nấm men nội bào Histoplasma capsulatum",
+    "Các hạt virus parvovirus tích tụ trong nhân",
+    "Các sợi tơ huyết lắng đọng trong đông máu nội mạch rải rác"
+   ],
+   "a": 0,
+   "e": "Thể Negri là dấu hiệu mô bệnh học đặc trưng nhất của bệnh dại: các thể vùi tế bào chất ưa acid trong neuron não cấu tạo từ protein của virus dại và RNA virus.",
+   "ev": "Thể Negri là các thể vùi tế bào chất ưa acid trong các neuron não được cấu tạo bởi các protein của virus dại và RNA của virus."
+  }
+ ]
+}

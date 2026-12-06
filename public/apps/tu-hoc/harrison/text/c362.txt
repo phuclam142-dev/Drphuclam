@@ -1,0 +1,889 @@
+# Chương 362: Các bệnh suy giảm miễn dịch nguyên phá
+giảm số lượng tế bào B, và giảm đáp ứng của tế bào B với các kháng nguyên đặc hiệu. Tương tự, các đáp ứng của tế bào T với kháng nguyên cũng bị giảm sút, chẳng hạn như đối với tiêm chủng vắc
+xin cúm mùa. Lão hóa được đặc trưng bởi sự tích tụ của các tế bào già hóa trong nhiều mô, tiết ra các cytokine
+gây viêm, chemokine, và các chất trung gian gây viêm khác. Ví dụ điển hình nhất về vai trò của
+việc tăng cường sản xuất cytokine trong hội chứng "viêm liên quan lão hóa" ("inflammaging") là
+trong teo tuyến ức, một biến cố lớn góp phần làm suy giảm hệ thống miễn dịch liên quan đến tuổi
+tác. Trong suốt cuộc đời, tuyến ức giảm kích thước và lượng tế bào T ngây thơ sinh ra giảm dần; bắt
+đầu từ tuổi dậy thì, các tế bào tuyến ức giảm dần về số lượng, đến mức sau ~50 tuổi, ~90% tế bào
+tuyến ức đã được thay thế bằng các tế bào mỡ trong khoang quanh mạch của tuyến ức. Các tế bào
+mỡ tuyến ức sản xuất yếu tố ức chế bệnh bạch cầu (leukemia inhibitory factor), oncostatin M, IL-6, và yếu tố tế bào gốc (SCF). Việc dùng các cytokine này cho chuột non gây teo tuyến ức, chứng
+minh rằng các cytokine ức chế tuyến ức này tích cực gây mất tế bào tuyến ức. Các tế bào mỡ ở
+những vị trí khác cũng sản xuất các cytokine gây viêm, góp phần vào sự già hóa của mô. Cuối cùng, suy hô hấp do nhiễm SARS-CoV-1, hội chứng hô hấp Trung Đông, hoặc nhiễm SARS- CoV-2 có liên quan đến hội chứng giải phóng cytokine với sự sản xuất quá mức IL-6, xảy ra thường
+xuyên nhất ở những người lớn tuổi. Tài liệu tham khảo (References — giữ nguyên văn)
+Baker D et al: CAR T therapy beyond cancer: The evolution of a living drug. Nature 619:707, 2023. Burke KP et al: Immune checkpoint receptors in autoimmunity. Curr Opin Immunol 80:102283, 2023. Ferreira LMR et al: Next-generation regulatory T cell therapy Nat Rev Drug Discov 18:749, 2019. Kuchroo JR et al: The double-edged sword: Harnessing PD-1 blockade in tumor and autoimmunity. Sci Immunol 6:65, 2021. Lim WA, June CH: The principles of engineering immune cells to treat cancer. Cell 168:724, 2017. Schildberg FA et al: Coinhibitory pathways in the B7-CD28 ligandreceptor family. Immunity 44:955, 2016. Sharma P, Allison JP: Dissecting the mechanisms of immune checkpoint therapy. Nature Rev Immunol 20:75, 2020. Sharpe A, Pauken KE: The diverse functions of the PD-1 pathway. Nat Rev Immunol 18:153, 2018. Chương 362: Các bệnh suy giảm miễn dịch nguyên phát (Primary
+Immune Deficiency Diseases)
+362 Các bệnh suy giảm miễn dịch nguyên phát (Primary Immune Deficiency
+Diseases)
+Alain Fischer
+Miễn dịch là bản chất vốn có của sự sống và là một công cụ quan trọng trong cuộc chiến sinh tồn
+chống lại các vi sinh vật gây bệnh. Hệ thống miễn dịch của con người có thể được chia thành hai
+thành phần chính: hệ miễn dịch bẩm sinh và hệ miễn dịch thích ứng (Chương 360). Hệ miễn dịch
+bẩm sinh mang lại sự kích hoạt nhanh chóng các đáp ứng viêm dựa trên sự nhận diện (tại bề mặt tế
+bào hoặc bên trong tế bào) các phân tử được biểu hiện bởi vi sinh vật hoặc các phân tử đóng vai trò
+là "tín hiệu nguy hiểm" do các tế bào bị tấn công giải phóng. Những tương tác thụ thể/phối tử này
+kích hoạt các biến cố truyền tín hiệu mà cuối cùng dẫn đến tình trạng viêm. Hầu như tất cả các dòng
+tế bào (không chỉ các tế bào miễn dịch) đều tham gia vào các đáp ứng miễn dịch bẩm sinh; tuy
+nhiên, các tế bào dòng tủy (nghĩa là bạch cầu trung tính và đại thực bào) đóng vai trò chính vì khả
+năng thực bào của chúng. Hệ thống miễn dịch thích ứng hoạt động bằng cách nhận diện kháng
+nguyên theo dòng vô tính, theo sau là sự tăng sinh mạnh mẽ của các tế bào phản ứng với kháng
+nguyên và thực thi một chương trình hiệu ứng miễn dịch. Hầu hết các tế bào hiệu ứng chết đi nhanh
+chóng, trong khi các tế bào trí nhớ tồn tại lâu dài. Mặc dù cả tế bào lympho T và B đều nhận diện
+các cấu trúc hóa học riêng biệt và thực thi các đáp ứng miễn dịch thích ứng riêng biệt, nhưng đáp
+ứng sau phụ thuộc phần lớn vào đáp ứng trước trong
+4 việc tạo ra miễn dịch dịch thể tồn tại lâu dài. Các đáp ứng thích ứng sử dụng các thành phần của
+hệ miễn dịch bẩm sinh; ví dụ, khả năng trình diện kháng nguyên của các tế bào tua giúp xác định
+loại đáp ứng hiệu ứng. Không có gì đáng ngạc nhiên khi các đáp ứng miễn dịch được kiểm soát bởi
+một chuỗi các cơ chế điều hòa. Hàng trăm sản phẩm của gen đã được xác định đặc tính là các phân tử hiệu ứng hoặc chất trung
+gian của hệ thống miễn dịch (Chương 360). Bất cứ khi nào sự biểu hiện hoặc chức năng của một
+trong những sản phẩm này bị suy giảm do di truyền (với điều kiện chức năng đó không bị dư thừa), tình trạng suy giảm miễn dịch nguyên phát (primary immunodeficiency - PID) sẽ xảy ra. Các PID là các bệnh lý di truyền chủ yếu theo quy luật Mendel. Hiện nay đã có hơn 550 bệnh cảnh
+được mô tả, và các đột biến có hại trong ~500 gen đã được xác định. Tỷ lệ hiện mắc chung của PID
+đã được ước tính ở nhiều quốc gia khác nhau là 5–10 trên 100.000 cá thể; tuy nhiên, do khó khăn
+trong việc chẩn đoán các bệnh lý hiếm gặp và phức tạp này, con số này có thể là một ước tính thấp
+hơn thực tế. PID có thể liên quan đến mọi khía cạnh có thể có của đáp ứng miễn dịch, từ bẩm sinh
+đến thích ứng, sự biệt hóa tế bào, cùng chức năng hiệu ứng và sự điều hòa. Để rõ ràng, các PID nên
+được phân loại theo (1) nhánh của hệ thống miễn dịch bị khiếm khuyết và (2) cơ chế của khiếm
+khuyết (khi đã biết). Bảng 362-1 phân loại các PID phổ biến nhất theo phương thức phân loại này;
+tuy nhiên, cần lưu ý rằng việc phân loại PID đôi khi liên quan đến những quyết định tùy ý do sự
+chồng chéo và, trong một số trường hợp, do thiếu dữ liệu. Bảng 362-1: Phân loại các bệnh suy giảm miễn dịch nguyên phát
+Khiếm khuyết của hệ miễn dịch bẩm sinh
+*• Các tế bào thực bào: • Giảm sản xuất: giảm bạch cầu trung tính bẩm sinh nặng (SCN) • Vô lách
+• Giảm bám dính: thiếu hụt kết dính bạch cầu (LAD) • Giảm khả năng tiêu diệt: bệnh u hạt mạn tính (CGD) • Các thụ thể của miễn dịch bẩm sinh và truyền tín hiệu: • Khiếm khuyết trong truyền tín hiệu thụ thể Toll-like
+• Tính nhạy cảm di truyền theo Mendel với bệnh do mycobacteria
+• Thiếu hụt bổ thể: • Con đường cổ điển, thay thế và lectin
+• Giai đoạn ly giải* Khiếm khuyết của hệ miễn dịch thích ứng
+• Tế bào lympho T: • Khiếm khuyết phát triển
+• Giảm khả năng sống sót, di chuyển, chức năng
+• Tế bào lympho B: • Khiếm khuyết phát triển
+• Khiếm khuyết chức năng
+Các suy giảm miễn dịch kết hợp nặng (SCID)
+Hội chứng DiGeorge
+Các suy giảm miễn dịch kết hợp
+Hội chứng tăng IgE (trội trên nhiễm sắc thể thường)
+Thiếu hụt DOCK8
+Thiếu hụt phối tử CD40
+Hội chứng Wiskott-Aldrich
+Thất điều - giãn mạch và các thiếu hụt sửa chữa DNA khác
+Không có gammaglobulin máu liên kết X (XL) và lặn trên NST thường (AR)
+Hội chứng tăng IgM
+Suy giảm miễn dịch biến đổi phổ biến (CVID)
+Thiếu hụt IgA
+Các khiếm khuyết điều hòa
+Khiếm khuyết của hệ miễn dịch bẩm sinh
+• Miễn dịch bẩm sinh
+• Miễn dịch thích ứng
+Các hội chứng tự viêm (nằm ngoài phạm vi của chương
+này)
+Viêm đại tràng nặng
+Hội chứng thực bào máu liên võng nội mô (HLH)
+Hội chứng tăng sinh lympho tự miễn (ALPS)
+Bệnh tự miễn và bệnh viêm (IPEX, APECED)
+Viết tắt: APECED, loạn sản ngoại bì nấm candida đa nội tiết tự miễn; AR, lặn trên nhiễm sắc thể
+thường; IPEX, hội chứng rối loạn điều hòa miễn dịch bệnh đa nội tiết bệnh ruột liên kết X; XL, liên
+kết X. Ngày nay, các PID có xu hướng được tích hợp vào một nhóm lớn hơn gồm các rối loạn miễn dịch
+bẩm sinh cũng bao gồm các hội chứng tự viêm. Hậu quả của PID thay đổi rất nhiều tùy theo các phân tử bị khiếm khuyết. Khái niệm này dẫn đến
+nhiều mức độ nhạy cảm khác nhau đối với nhiễm trùng do các vi sinh vật gây bệnh và cơ hội, dao
+động từ cực kỳ rộng (như trong suy giảm miễn dịch kết hợp nặng [SCID]) đến giới hạn hẹp ở một
+vi sinh vật duy nhất (như trong tính nhạy cảm di truyền theo Mendel với bệnh do mycobacteria
+[MSMD]). Do đó, vị trí các ổ nhiễm trùng và các vi sinh vật căn nguyên liên quan sẽ giúp các bác sĩ
+đi đến chẩn đoán chính xác. PID cũng có thể dẫn đến các đáp ứng bệnh lý miễn dịch như dị ứng
+(như trong hội chứng Wiskott-Aldrich [WAS]), tăng sinh lympho và tự miễn. Sự kết hợp giữa các
+đợt nhiễm trùng tái phát, viêm và tự miễn có thể được quan sát thấy ở một số PID, do đó tạo ra
+những thách thức rõ ràng trong điều trị. Cuối cùng, một số PID làm tăng nguy cơ ung thư, đáng chú
+ý nhưng không chỉ giới hạn ở các bệnh ung thư dòng lympho, ví dụ như u lympho. Chẩn đoán suy giảm miễn dịch nguyên phát (Diagnosis of Primary
+Immunodeficiencies)
+Triệu chứng thường gặp nhất thúc đẩy việc chẩn đoán PID là sự hiện diện của các đợt nhiễm trùng
+tái phát hoặc nghiêm trọng bất thường. Như đã đề cập ở trên, các biểu hiện dị ứng hoặc tự miễn tái
+phát cũng có thể cảnh báo bác sĩ về khả năng chẩn đoán PID. Trong những trường hợp như vậy, cần
+khai thác chi tiết tiền sử bệnh của bản thân đối tượng và gia đình. Việc thu thập càng nhiều thông
+tin y tế càng tốt về những người thân và lên đến vài thế hệ tổ tiên là điều tối quan trọng. Ngoài việc
+tập trung rõ ràng vào các triệu chứng ban đầu, việc thăm khám lâm sàng cần đánh giá kích thước
+của các cơ quan lympho và, khi thích hợp, tìm kiếm các dấu hiệu đặc trưng của một số hội chứng
+phức tạp có thể liên quan đến PID. Việc thực hiện các xét nghiệm nên được định hướng ở một mức độ nào đó bởi các phát hiện lâm
+sàng. Nhiễm trùng đường hô hấp (phế quản, xoang) chủ yếu gợi ý một đáp ứng kháng thể bị khiếm
+khuyết. Nhìn chung, nhiễm trùng vi khuẩn xâm lấn có thể xuất phát từ tình trạng thiếu hụt bổ thể, khiếm khuyết truyền tín hiệu của đáp ứng miễn dịch bẩm sinh, vô lách hoặc đáp ứng kháng thể bị
+khiếm khuyết. Nhiễm virus, nhiễm Candida tái phát và nhiễm trùng cơ hội nhìn chung gợi ý tình
+trạng suy giảm miễn dịch tế bào T. Nhiễm trùng da và các áp xe sâu chủ yếu phản ánh các khiếm
+khuyết miễn dịch bẩm sinh (chẳng hạn như bệnh u hạt mạn tính); tuy nhiên, chúng cũng có thể xuất
+hiện trong hội chứng tăng IgE trội trên nhiễm sắc thể thường. Bảng 362-2 tóm tắt các xét nghiệm
+thường được sử dụng nhất để chẩn đoán PID. Sau đó, các xét nghiệm đặc hiệu hơn (đặc biệt là xét
+nghiệm di truyền) được sử dụng để đưa ra chẩn đoán xác định. Các công cụ hệ gen hiện nay cho
+phép chúng ta truy tìm các khiếm khuyết di truyền một cách hiệu quả hơn thông qua việc giải trình
+tự lại bảng gen và/hoặc giải trình tự toàn bộ vùng mã hóa/toàn bộ hệ gen.
+Các PID được thảo luận dưới đây đã được nhóm lại với nhau theo các tế bào bị ảnh hưởng và các
+cơ chế liên quan (Bảng 362-1, Hình 362-1). Các bệnh suy giảm miễn dịch nguyên phát của hệ miễn dịch bẩm sinh (Primary
+Immunodeficiencies of the Innate Immune System)
+Các PID của hệ miễn dịch bẩm sinh tương đối hiếm gặp và chiếm ~10% trong tổng số các PID. Giảm bạch cầu trung tính bẩm sinh nặng (Severe Congenital Neutropenia)
+Giảm bạch cầu trung tính bẩm sinh nặng (severe congenital neutropenia - SCN) bao gồm một nhóm
+các bệnh lý di truyền được đặc trưng bởi số lượng bạch cầu trung tính suy giảm nghiêm trọng (<500
+bạch cầu đa nhân [PMN]/μL máu). Tình trạng này thường biểu hiện ngay từ khi sinh ra. SCN cũng
+có thể có tính chu kỳ (với chu kỳ 3 tuần), và các hội chứng giảm bạch cầu trung tính khác cũng có
+thể ngắt quãng. Mặc dù kiểu di truyền phổ biến nhất của SCN là tính trạng trội trên nhiễm sắc thể
+thường, các bệnh cảnh lặn trên nhiễm sắc thể thường và lặn liên kết nhiễm sắc thể X cũng tồn tại. Nhiễm trùng vi khuẩn tại ranh giới giữa cơ thể và môi trường bên ngoài (ví dụ: các lỗ tự nhiên, vết
+thương và đường hô hấp) là những biểu hiện thường gặp. Nhiễm khuẩn có thể tiến triển nhanh
+chóng qua mô mềm và sau đó là phát tán vào dòng máu. Nhiễm nấm nội tạng nghiêm trọng cũng có
+thể xảy ra sau đó. Sự vắng mặt của mủ là một dấu hiệu kinh điển của tình trạng này. Chẩn đoán SCN đòi hỏi phải kiểm tra tủy xương. Hầu hết các SCN đều liên quan đến sự ức chế quá
+trình sinh bạch cầu hạt ở giai đoạn tiền tủy bào
+Bảng 362-2: Các xét nghiệm thường được sử dụng nhất để chẩn đoán suy giảm miễn dịch
+nguyên phát (PID)
+## XÉT NGHIỆM THÔNG TIN BỆNH PID
+Đếm tế bào máu và hình thái tế bào Số lượng bạch cầu trung tính^a
+Số lượng tế bào lympho^a
+Tăng bạch cầu ái toan Thể Howell-Jolly
+↓ Giảm bạch cầu trung tính bẩm sinh
+nặng, ↑↑ LAD
+Suy giảm miễn dịch tế bào T
+WAS, hội chứng tăng IgE
+Vô lách
+X-quang ngực Bóng tuyến ức
+Các khớp sườn sụn SCID, hội chứng DiGeorge
+Thiếu hụt adenosine deaminase
+X-quang xương Các đầu hành xương Thiểu sản sụn - tóc
+Nồng độ globulin miễn dịch huyết
+thanh
+IgG, IgA, IgM
+IgE
+Suy giảm miễn dịch tế bào B
+Hội chứng tăng IgE, WAS, suy giảm miễn dịch tế bào T
+Kiểu hình tế bào lympho Số lượng tế bào lympho T, B Suy giảm miễn dịch tế bào T, không có
+gammaglobulin máu Xét nghiệm huỳnh quang
+dihydrorhodamine (DHR)
+Xét nghiệm nitroblue tetrazolium
+(NBT)
+Sự sản sinh các gốc oxy phản ứng bởi
+các PMN
+Bệnh u hạt mạn tính
+CH50, AP50 Con đường bổ thể cổ điển và thay thế Các thiếu hụt bổ thể
+Siêu âm ổ bụng Kích thước lách Vô lách ^aSố lượng bình thường thay đổi theo tuổi. Ví dụ, số lượng tế bào lympho từ 3000 đến 9000/μL
+máu dưới 3 tháng tuổi và từ 1500 đến 2500/μL ở người lớn. Viết tắt: ID, suy giảm miễn dịch; LAD, thiếu hụt kết dính bạch cầu; PMN, bạch cầu đa nhân; SCID, suy giảm miễn dịch kết hợp nặng; WAS, hội chứng Wiskott-Aldrich. (Hình 362-1). SCN có nhiều căn nguyên khác nhau, và cho đến nay, các đột biến ở 21 gen khác
+nhau đã được xác định. Hầu hết các đột biến này dẫn đến SCN đơn độc, trong khi những đột biến
+khác nằm trong hội chứng (Chương 67). Các thể SCN thường gặp nhất là do sự chết sớm của các tế
+bào tiền thân dòng hạt, như quan sát thấy trong sự thiếu hụt GFI1, HAX1 và elastase 2 (ELANE), với đột biến ELANE chiếm 50% số người mắc SCN. Một số đột biến ELANE gây ra hội chứng
+giảm bạch cầu trung tính chu kỳ. Một đột biến tăng chức năng ở gen WASP (xem phần "Hội chứng
+Wiskott-Aldrich" dưới đây) gây ra SCN liên kết nhiễm sắc thể X, tình trạng này cũng liên quan đến
+giảm bạch cầu mono. Như đã đề cập ở trên, SCN khiến bệnh nhân phải đối mặt với các nhiễm trùng do vi khuẩn và nấm
+lan tỏa, đe dọa tính mạng. Điều trị đòi hỏi các biện pháp vệ sinh cẩn thận, đặc biệt là ở trẻ nhỏ. Về
+sau trong đời sống, việc chăm sóc răng miệng đặc biệt là rất cần thiết, cùng với việc phòng ngừa
+nhiễm khuẩn bằng cách dùng dự phòng trimethoprim/sulfamethoxazole. Tiêm dưới da cytokine yếu
+tố kích thích cụm bạch cầu hạt (G-CSF) thường cải thiện sự phát triển của bạch cầu trung tính và do
+đó ngăn ngừa nhiễm trùng trong hầu hết các bệnh SCN. Tuy nhiên, có hai điểm cần lưu ý: (1) một
+số ít trường hợp SCN có đột biến ELANE kháng trị với G-CSF và có thể cần điều trị triệt để bằng
+ghép tế bào gốc tạo máu đồng loài (HSCT); và (2) một nhóm bệnh nhân mang đột biến ELANE
+được điều trị bằng G-CSF có nguy cơ cao hơn bị bệnh bạch cầu tủy cấp tính liên quan (trong hầu
+hết các trường hợp) với các đột biến tăng chức năng soma của gen thụ thể G-CSF. Một số bệnh cảnh SCN có liên quan đến các khiếm khuyết miễn dịch bổ sung liên quan đến sự di
+chuyển của bạch cầu như quan sát thấy trong hội chứng mụn cóc, giảm gammaglobulin máu, nhiễm
+trùng và giữ tủy (WHIM) (đột biến tăng chức năng của chemokine CXCR4) hoặc trong tình trạng
+thiếu hụt moesin. Vô lách (Asplenia)
+Sự thất bại nguyên phát trong quá trình phát triển của lách là một bệnh lý cực kỳ hiếm gặp, có thể
+nằm trong hội chứng (trong hội chứng Ivemark) hoặc biểu hiện đơn độc
+### Hình 362-1: Sự biệt hóa của các tế bào thực bào và các bệnh suy giảm miễn dịch nguyên phát
+[c362_01]
+(PID) liên quan.
+ Nhãn trong sơ đồ: Tủy xương / Máu / Mô; Tiêu diệt; Thực bào / Sản sinh ROS; Bạch cầu trung
+tính; Bám dính; Tiền tủy bào (Promyelo); Tủy bào (Myelo); Nguyên tủy bào (MB); Di chuyển;
+SCN; WHIM; LAD; CGD; Tiền thân hạt - mono (GM prog.); HSC; CMP; Thiếu hụt GATA2;
+Tế bào tua; Tiền mono (Promono); Nguyên bào mono (Monoblast); Đại thực bào mô; Bạch cầu
+mono; Tiêu diệt; Thực bào; Sản sinh ROS; MSMD (xem sơ đồ gốc). Các tế bào gốc tạo máu (HSC) biệt hóa thành các tế bào tiền thân dòng tủy chung (CMP) và sau đó
+là các tế bào tiền thân hạt - mono (GM prog.), các tế bào này lần lượt biệt hóa thành bạch cầu trung
+tính (MB: nguyên tủy bào; Promyelo: tiền tủy bào; myelo: tủy bào) hoặc bạch cầu mono (nguyên
+bào mono và tiền mono). Khi được hoạt hóa, bạch cầu trung tính bám dính vào nội mô mạch máu, xuyên mạch và thực bào các mục tiêu. Các gốc oxy phản ứng (ROS) được đưa vào các phagosome
+chứa vi sinh vật. Đại thực bào trong các mô tiêu diệt vi sinh vật bằng cơ chế tương tự. Sau khi được
+hoạt hóa bởi interferon γ (không hiển thị ở đây), đại thực bào có thể được trang bị để tiêu diệt các
+mầm bệnh nội bào như vi khuẩn lao (mycobacteria). Để đơn giản hóa, không phải tất cả các giai
+đoạn biệt hóa tế bào đều được hiển thị. Các chữ viết tắt của PID nằm trong các hộp đặt ở các giai
+đoạn tương ứng của con đường. CGD, các bệnh u hạt mạn tính; GATA2, yếu tố phiên mã ngón tay
+kẽm; LAD, các thiếu hụt kết dính bạch cầu; MSMD, tính nhạy cảm di truyền theo Mendel với bệnh
+do mycobacteria; SCN, giảm bạch cầu trung tính bẩm sinh nặng; WHIM, mụn cóc, giảm
+gammaglobulin máu, nhiễm trùng và giữ tủy (myelokathexis). 6 biểu hiện theo tính trạng trội trên nhiễm sắc thể thường; trong trường hợp sau, các đột biến ở
+protein ribosome SA gần đây đã được phát hiện. Do không có sự lọc tự nhiên các vi sinh vật trong
+máu, tình trạng vô lách khiến các cá thể bị ảnh hưởng có nguy cơ cao bị nhiễm trùng tối cấp do vi
+khuẩn có vỏ bọc. Mặc dù hầu hết các trường hợp nhiễm trùng xảy ra trong những năm đầu đời, các
+trường hợp bệnh cũng có thể xuất hiện ở tuổi trưởng thành. Chẩn đoán được xác định bằng siêu âm
+ổ bụng và phát hiện thể Howell-Jolly trong hồng cầu. Các biện pháp dự phòng hiệu quả (uống
+penicillin hai lần mỗi ngày và các chương trình tiêm chủng thích hợp) thường ngăn ngừa được kết
+cục tử vong. THIẾU HỤT GATA2 (GATA2 DEFICIENCY)
+Gần đây, một tình trạng suy giảm miễn dịch kết hợp giảm bạch cầu đơn nhân cùng với thiếu hụt tế
+bào đuôi gai và tế bào lympho (tế bào B và tế bào diệt tự nhiên [NK]) (dendritic and lymphoid cell
+deficiency - DCML), còn được gọi là giảm bạch cầu đơn nhân kèm nhiễm mycobacteria không lao
+(monocytopenia with nontuberculous mycobacterial infections - mono-MAC), đã được mô tả là hậu
+quả của đột biến trội ở gen GATA2, một yếu tố phiên mã tham gia vào quá trình tạo máu. Tình
+trạng này cũng làm tăng khuynh hướng phù mạch bạch huyết, hội chứng loạn sinh tủy và bệnh bạch
+cầu tủy cấp. Các nhiễm trùng (vi khuẩn và virus) đe dọa tính mạng, do đó cùng với nguy cơ ác tính, là chỉ định cho ghép tế bào gốc tạo máu (HSCT). BỆNH THIẾU HỤT KẾT DÍNH BẠCH CẦU (LEUKOCYTE ADHESION
+## DEFICIENCY)
+Thiếu hụt kết dính bạch cầu (leukocyte adhesion deficiency - LAD) bao gồm ba tình trạng lặn trên
+nhiễm sắc thể thường (LAD I, II và III) (Chương 67). Thể bệnh thường gặp nhất (LAD I) là do các
+đột biến ở gen integrin β2; sau khi bạch cầu được hoạt hóa, các integrin β2 làm trung gian kết dính
+vào nội mô bị viêm có biểu hiện các phối tử bắt cặp. LAD III là do khiếm khuyết ở một protein điều
+hòa (kindlin, còn gọi là Fermt 3) tham gia vào việc kích hoạt ái lực phối tử của các integrin β2. Thể
+LAD II cực kỳ hiếm gặp là kết quả cuối cùng của khiếm khuyết trong hiện tượng lăn của bạch cầu
+qua trung gian selectin vốn diễn ra trước khi integrin β2 gắn kết. Có một khiếm khuyết nguyên phát
+ở chất vận chuyển fucose khiến các phối tử selectin oligosaccharide bị thiếu hụt trong tình trạng
+bệnh mang tính hội chứng này. Vì bạch cầu trung tính không thể di chuyển đến các mô bị nhiễm trùng, LAD làm cho cá thể dễ bị
+nhiễm vi khuẩn và nấm theo cách thức tương tự như ở bệnh nhân mắc giảm bạch cầu trung tính
+bẩm sinh mức độ nặng (SCN). LAD cũng gây suy giảm quá trình liền vết thương và chậm rụng dây
+rốn. Chẩn đoán có thể được nghi ngờ trong các trường hợp nhiễm trùng da/mô không có mủ và tăng
+bạch cầu máu ồ ạt (>30.000/μL) (chủ yếu là bạch cầu hạt). Bệnh nhân mắc LAD III cũng xuất hiện
+xuất huyết vì integrin β2 ở tiểu cầu mất chức năng. Sử dụng phương pháp miễn dịch huỳnh quang
+và các xét nghiệm chức năng để phát hiện integrin β2 có thể giúp thiết lập chẩn đoán. Các thể LAD
+nặng có thể cần HSCT, mặc dù liệu pháp gen hiện cũng đang được xem xét. Hậu quả viêm của
+LAD có thể được giảm nhẹ nhờ liệu pháp kháng thể kháng interleukin (IL)-17A. Thiếu hụt hạt đặc
+hiệu của bạch cầu trung tính (neutrophil-specific granule deficiency - một bệnh lý rất hiếm gặp do
+đột biến ở gen mã hóa yếu tố phiên mã C/EBPα) dẫn đến một tình trạng tương tự như LAD về mặt
+lâm sàng. Một số khiếm khuyết vận động bạch cầu hiếm gặp khác cũng đã được báo cáo. CÁC BỆNH U HẠT MẠN TÍNH (CHRONIC GRANULOMATOUS DISEASES)
+Các bệnh u hạt mạn tính (chronic granulomatous diseases - CGD) được đặc trưng bởi sự suy giảm
+khả năng thực bào tiêu diệt vi sinh vật của bạch cầu trung tính và đại thực bào (Chương 67). Tỷ lệ
+hiện mắc là ~1 trên 200.000 trẻ sinh sống. Khoảng 70% trường hợp liên quan đến di truyền lặn liên
+kết nhiễm sắc thể X so với di truyền nhiễm sắc thể thường trong 30% còn lại. CGD gây ra các áp xe
+do vi khuẩn và nấm ở mô sâu tại các cơ quan giàu đại thực bào như hạch bạch huyết, gan và phổi. Các nhiễm trùng da tái phát (chẳng hạn như viêm nang lông) thường gặp và có thể gợi ý chẩn đoán
+CGD sớm. Các tác nhân nhiễm trùng điển hình là vi khuẩn catalase dương tính (như
+Staphylococcus aureus và Serratia marcescens) nhưng cũng bao gồm Burkholderia cepacia, mycobacteria gây bệnh (ở một số khu vực nhất định trên thế giới) và nấm (chủ yếu là nấm mốc sợi, như Aspergillus). CGD do khiếm khuyết sản xuất các gốc oxy phản ứng (reactive oxygen species - ROS) ở màng thực
+bào-lysosome (phagolysosome) sau khi thực bào vi sinh vật. Bệnh là hậu quả của việc thiếu hụt một
+thành phần của NADPH oxidase (gp91phox hoặc p22phox), của các protein tiếp hợp/hoạt hóa liên
+quan (p47phox, p67phox, hoặc p40phox), hoặc của một chất điều hòa biểu hiện NADPH oxidase
+(CYBC1) làm trung gian vận chuyển electron vào bên trong phagolysosome để tạo ra ROS qua
+tương tác với O2. Trong điều kiện bình thường, các ROS này hoặc trực tiếp tiêu diệt các vi sinh vật bị nhấn chìm, hoặc cho phép tăng pH cần thiết để kích hoạt các protease của thể thực bào vốn góp phần tiêu diệt
+vi sinh vật. Chẩn đoán CGD dựa trên các xét nghiệm đánh giá sản xuất ROS ở bạch cầu trung tính
+và bạch cầu đơn nhân (Bảng 362-2). Đúng như tên gọi, CGD cũng là một bệnh u hạt. Các u hạt giàu
+đại thực bào thường có thể xuất hiện ở gan, lách và các cơ quan khác. Đây là những u hạt vô khuẩn
+gây bệnh do tắc nghẽn (bàng quang, môn vị, v.v.) hoặc do viêm kéo dài (viêm đại tràng, bệnh phổi
+hạn chế). Việc quản lý các nhiễm trùng ở bệnh nhân mắc CGD có thể là một quá trình phức tạp. Điều trị các
+nhiễm trùng do vi khuẩn nhìn chung dựa trên liệu pháp phối hợp với các kháng sinh có khả năng
+thâm nhập vào bên trong tế bào. Điều trị các nhiễm trùng do nấm đòi hỏi sử dụng thuốc chống nấm
+tích cực, kéo dài. Các tổn thương viêm/u hạt thường nhạy cảm với steroid, nhưng thường trở nên
+phụ thuộc glucocorticoid; áp xe gan được quản lý tốt nhất bằng cách dùng kháng sinh kết hợp với
+glucocorticoid.
+Điều trị CGD chủ yếu dựa vào việc phòng ngừa nhiễm trùng. Đã có bằng chứng rõ ràng chứng
+minh rằng việc sử dụng trimethoprim/sulfamethoxazole dự phòng vừa dung nạp tốt vừa có hiệu quả
+cao trong việc làm giảm nguy cơ nhiễm vi khuẩn. Dùng các dẫn chất azole hàng ngày (đặc biệt là
+itraconazole) cũng làm giảm tần suất các biến chứng do nấm. Từ lâu người ta đã gợi ý rằng dùng
+interferon γ có ích, mặc dù các chuyên gia y tế vẫn tiếp tục bất đồng về vấn đề còn tranh cãi này. Bệnh nhân có thể tiến triển tương đối tốt trong một thời gian với điều trị dự phòng và quản lý cẩn
+thận. Tuy nhiên, bệnh nhân có nguy cơ cao suốt đời bị nhiễm nấm nặng và dai dẳng và/hoặc các
+biến chứng viêm mạn tính, dẫn đến việc xem xét tiến hành HSCT. Do sự gia tăng các ca báo cáo
+thành công, HSCT hiện là một phương pháp điều trị khỏi đã được xác lập đối với CGD; tuy nhiên, tỷ lệ nguy cơ trên lợi ích phải được đánh giá cẩn thận trên từng trường hợp cụ thể. Các phương
+pháp tiếp cận bằng liệu pháp gen cũng đang được đánh giá. TÍNH NHẠY CẢM VỚI BỆNH MYCOBACTERIA DI TRUYỀN THEO QUY
+## LUẬT MENDEL (MENDELIAN SUSCEPTIBILITY TO MYCOBACTERIAL
+## DISEASE)
+Nhóm bệnh này được đặc trưng bởi khiếm khuyết ở trục IL-12–interferon (IFN) γ (bao gồm các
+thiếu hụt IL-12p40, thụ thể [R] của IL-12 β1 và β2, IFN-γ R1 và R2, TYK2, STAT1, IRF8, và
+ISG515), cuối cùng dẫn đến suy giảm sự hoạt hóa đại thực bào phụ thuộc IFN-γ. Cả hai phương
+thức di truyền lặn và trội đều đã được ghi nhận. Dấu ấn đặc trưng của bệnh PID này là tính dễ bị tổn
+thương cụ thể và tương đối hẹp đối với các mycobacteria lao và không lao. Kiểu hình nặng nhất
+(như được quan sát thấy trong thiếu hụt hoàn toàn thụ thể IFN-γ) được đặc trưng bởi nhiễm trùng
+lan tỏa có thể gây tử vong ngay cả khi áp dụng liệu pháp kháng mycobacteria tích cực và thích hợp. Ngoài các nhiễm trùng do mycobacteria, bệnh nhân MSMD (và đặc biệt là những người có thiếu
+hụt IL-12/IL-12R) dễ phát triển các nhiễm trùng do Salmonella. Mặc dù các MSMD rất hiếm gặp, chúng nên được xem xét ở bất kỳ bệnh nhân nào bị nhiễm mycobacteria dai dẳng. Điều trị bằng
+IFN-γ có thể vượt qua sự thiếu hụt IL-12/IL-12R một cách hiệu quả. HSCT là một lựa chọn điều trị
+cho các trường hợp nặng nhất. CÁC THIẾU HỤT CON ĐƯỜNG THỤ THỂ DẠNG TOLL (TLR) (TOLL- LIKE RECEPTOR (TLR) PATHWAY DEFICIENCIES)
+Ở một nhóm bệnh nhân nhất định khởi phát sớm nhiễm Streptococcus pneumoniae xâm lấn hoặc (ít
+gặp hơn) nhiễm Staphylococcus aureus hay các nhiễm trùng sinh mủ khác, sàng lọc PID thông
+thường không xác định được nguyên nhân của khiếm khuyết trong hàng rào phòng thủ của vật chủ. Người ta đã xác định được rằng những bệnh nhân này mang các đột biến lặn ở các gen mã hóa các
+phân tử tiếp hợp thiết yếu (IRAK4 và MYD88) tham gia vào các con đường truyền tín hiệu của đa
+số các TLR đã biết (Chương 360). Đáng chú ý là tính nhạy cảm với nhiễm trùng dường như giảm đi
+sau vài năm đầu đời—có lẽ là một dấu hiệu cho thấy miễn dịch thích ứng (một khi được kích hoạt
+bởi lần kích thích vi sinh vật ban đầu) sau đó có thể ngăn ngừa các nhiễm trùng tái phát. Một số TLR nhất định (TLR-3, -7, -8, và -9) tham gia vào việc nhận diện RNA và DNA và thường
+được huy động trong các nhiễm trùng do virus. Tính nhạy cảm rất đặc hiệu với viêm não do herpes
+simplex đã
+được mô tả ở các bệnh nhân có thiếu hụt Unc93b (một phân tử liên kết với TLR-3, -7, -8, và -9 cần
+thiết cho sự định vị đúng trong nội bào), TLR-3, hoặc các phân tử truyền tín hiệu liên kết TRIF, TBK1, và TRAF3, dẫn đến khiếm khuyết sản xuất IFN typ I. Việc không tìm thấy thêm các thiếu
+hụt TLR nào khác—mặc dù đã sàng lọc rộng rãi trên các bệnh nhân có nhiễm trùng tái phát, không
+rõ nguyên nhân—gợi ý mạnh mẽ rằng các thụ thể này có sự dư thừa về mặt chức năng. Các đột biến
+giảm chức năng (hypomorphic mutations) ở NEMO/IKK-γ (một thành viên của phức hợp NF-κB, được hoạt hóa ở phía hạ lưu của các thụ thể TLR) dẫn đến tình trạng suy giảm miễn dịch phức tạp, biến đổi và một số đặc điểm phối hợp. Tính nhạy cảm với cả nhiễm trùng sinh mủ, xâm lấn và
+mycobacteria có thể được quan sát thấy trong bối cảnh cụ thể này. Các trường hợp hiếm gặp có khuynh hướng nhiễm virus nặng (cúm, vaccine sởi sống) đã được phát
+hiện ở những bệnh nhân có khiếm khuyết di truyền ở thụ thể IFN typ I và các con đường truyền tín
+hiệu (STAT1, STAT2, KRF9, IRF7, MDA5). Thiếu hụt TLR7 đã được chứng minh là một yếu tố
+làm tăng tính dễ bị tổn thương với COVID-19 nặng. Tự kháng thể kháng IFN-α hoặc β, như được
+quan sát thấy ở một số PID (thiếu hụt AIRE, NF-κB), cũng liên quan đến bệnh COVID-19 nặng. THIẾU HỤT BỔ THỂ (COMPLEMENT DEFICIENCY)
+Hệ thống bổ thể gồm một dòng thác phức tạp các protein huyết tương (Chương 360) dẫn đến sự
+lắng đọng các mảnh C3b trên bề mặt của các tiểu thể và sự hình thành các phức hợp miễn dịch có
+thể đạt đỉnh điểm là sự hoạt hóa một phức hợp ly giải tại bề mặt vi khuẩn. Sự phân cắt C3 có thể
+được trung gian qua ba con đường: con đường cổ điển, con đường nhánh (thay thế) và con đường
+lectin. C3b bao phủ các tiểu thể như một phần của quá trình opsonin hóa nhằm tạo thuận lợi cho sự
+thực bào sau khi gắn kết với các thụ thể tương ứng. Thiếu hụt bất kỳ thành phần nào của con đường
+cổ điển (C1q, C1r, C1s, C4, và C2) có thể khiến một cá thể có nguy cơ cao bị các nhiễm trùng vi
+khuẩn xâm lấn mô hoặc xảy ra ở đường hô hấp. Tương tự, thiếu hụt C3 hoặc thiếu hụt yếu tố I (một
+protein điều hòa sự tiêu thụ C3, do đó việc thiếu yếu tố này sẽ dẫn đến thiếu hụt C3 thứ phát do sự
+vắng mặt của nó) 2 cũng dẫn đến kiểu dễ bị nhiễm trùng tương tự. Gần đây đã có báo cáo cho thấy
+một thiếu hụt rất hiếm gặp ở ficolin-3 làm tăng tính nhạy cảm của các cá thể bị ảnh hưởng đối với
+nhiễm trùng do vi khuẩn. Các thiếu hụt ở con đường thay thế (các yếu tố D và properdin) liên quan
+đến sự xuất hiện của các nhiễm trùng Neisseria xâm lấn. Cuối cùng, thiếu hụt bất kỳ thành phần bổ thể nào tham gia vào giai đoạn ly giải (C5, C6, C7, C8, và ở mức độ thấp hơn là C9) khiến các cá thể bị ảnh hưởng dễ bị nhiễm trùng toàn thân do
+Neisseria. Điều này được giải thích bởi vai trò thiết yếu của bổ thể trong việc ly giải thành tế bào
+dày của nhóm vi khuẩn này. Chẩn đoán thiếu hụt bổ thể dựa chủ yếu vào việc đánh giá tình trạng của con đường cổ điển và con
+đường thay thế thông qua các xét nghiệm chức năng, lần lượt là các xét nghiệm CH50 và AP50. Khi
+một trong hai con đường bị suy giảm nghiêm trọng, việc xác định tình trạng của các thành phần liên
+quan trong con đường đó cho phép đưa ra chẩn đoán chính xác. Tiêm chủng thích hợp và dùng
+penicillin uống hàng ngày là những biện pháp hiệu quả để ngăn ngừa nhiễm trùng tái phát. Điều
+đáng chú ý là một số thiếu hụt bổ thể (ở con đường cổ điển và giai đoạn ly giải) cũng có thể làm cho
+các cá thể bị ảnh hưởng dễ mắc các bệnh tự miễn (đặc biệt là lupus ban đỏ hệ thống; Chương 368). CÁC BỆNH SUY GIẢM MIỄN DỊCH NGUYÊN PHÁT CỦA HỆ MIỄN DỊCH
+## THÍCH ỨNG (PRIMARY IMMUNODEFICIENCIES OF THE ADAPTIVE
+## IMMUNE SYSTEM)
+## CÁC THIẾU HỤT LYMPHO BÀO T (BẢNG 362-1, CÁC HÌNH 362-2 VÀ 362-3) (T
+## LYMPHOCYTE DEFICIENCIES (TABLE 362-1, FIGS. 362-2 AND 362-3))
+Do vai trò trung tâm của lympho bào T trong các đáp ứng miễn dịch thích ứng (Chương 360), các
+PID liên quan đến tế bào T thường gây ra những hậu quả bệnh lý nặng nề; điều này giải thích cho
+tiên lượng chung kém và sự cần thiết phải chẩn đoán sớm cũng như can thiệp sớm bằng liệu pháp
+thích hợp. Một số con đường biệt hóa của các tế bào T hiệu ứng đã được mô tả, Hình 362-2: Biệt hóa tế bào T, các con đường hiệu ứng và các bệnh suy giảm miễn dịch nguyên
+phát (PID) liên quan
+ Nhãn trong sơ đồ: γ IFN, etc... / γδ / Orai1 HLH / TAP Cytotoxicity / CD8 Tc / LAT IFN, TNF, etc... / Thymus γ / ZAP70 STIM1 / TH1 γ IFN, etc... / MSMD / ZAP70 TH2 IL4, etc... / STIM1
+/ RORC / DOCK 8 / CD4 Th / STAT3 / MHCII Orai1 CMC / TH17 / SCID IL17, IL17F, IL17RA, / CD40L IL17RC, STAT1 gof / CLP NK cells SAP / TFh IL21, etc... / ICOS / B cells /
+IPEX / (Foxp3) / Treg IL10, TGF β, etc... / CD25, / HSC STAT5b / Myeloid XLP (SAP) IL4, cytotoxicity / NKT / γ IFN , etc... (xem sơ đồ gốc)
+Biệt hóa tế bào T, các con đường hiệu ứng và các bệnh suy giảm miễn dịch nguyên phát (PID) liên
+quan (T-cell differentiation, effector pathways, and related primary immunodeficiencies [PIDs]). Các tế bào gốc tạo máu (HSCs) biệt hóa thành các tế bào tiền thân lympho chung (CLPs), từ đó tạo
+ra các tiền thân tế bào T di cư đến tuyến ức. Sự phát triển của các tế bào T CD4+ và CD8+ được thể
+hiện. Các con đường hiệu ứng tế bào T đã biết được chỉ ra, đó là các tế bào γδ, tế bào T gây độc tế
+bào (Tc), tế bào T hiệu ứng CD4 gồm T H 1, T H 2, T H 17, TFh (hỗ trợ nang), tế bào T điều hòa
+(Treg), và tế bào T diệt tự nhiên (NKTs); các chữ viết tắt cho các PID được chứa trong các ô. Các
+thanh dọc chỉ sự thiếu hụt hoàn toàn; các thanh đứt đoạn chỉ sự thiếu hụt một phần. DOCK8, thể lặn
+trên nhiễm sắc thể thường của hội chứng tăng IgE; HLH, bệnh mô bào lympho máu; IL17F, IL17RA, STAT1 (gof: tăng chức năng [gain of function]), các thiếu hụt CMC (nhiễm candida da
+niêm mạc mạn tính), CD40L, ICOS, SAP; IPEX, hội chứng rối loạn điều hòa miễn dịch, bệnh đa
+nội tiết, bệnh ruột liên kết X; LAT, phân tử liên kết hoạt hóa tế bào T (linker for activation of T
+cells); MHCII, thiếu hụt phức hợp phù hợp mô chính lớp II; MSMD, tính nhạy cảm với bệnh
+mycobacteria di truyền theo quy luật Mendel; các thiếu hụt Orai1, STIM1; RORC, thụ thể mồ côi
+### Hình minh họa Chương 362 (trang 6820)
+[c362_02]
+liên quan đến RAR C; SCID, suy giảm miễn dịch kết hợp nặng; STAT3, thể trội trên nhiễm sắc thể
+thường của hội chứng tăng IgE; TAP, các thiếu hụt TAP1 và TAP2; XLP, các hội chứng tăng sinh
+lympho liên kết X; ZAP70, thiếu hụt protein liên kết zeta. Hình 362-3: Biệt hóa tế bào T và suy giảm miễn dịch kết hợp nặng (SCID)
+ Nhãn trong sơ đồ: 2798 / Prevention of cell apoptosis / DNA replication (purine metabolism) γ
+c cytokine-dependent signal / ADA γ c, JAK-3, IL7R α / NK / Pre TCR/TCR signalling / CD45, CD3 δ , ε , ζ / CD8 / CLP / HSC / CD4 / Thymus / V(D)J recombination / Rag-1/-2, Artemis, /
+Myeloid DNA PKcs, DNA L4, / compartment B / Cernunnos / Cell survival / Adenylate kinase
+2 (xem sơ đồ gốc)
+Biệt hóa tế bào T và suy giảm miễn dịch kết hợp nặng (SCIDs) (T-cell differentiation and severe
+combined immunodeficiencies [SCIDs]). Các thanh dọc chỉ ra năm cơ chế hiện được biết dẫn đến
+SCID. Tên của các protein bị khiếm khuyết được chỉ ra trong các ô liền kề với các thanh dọc. Đường đứt đoạn có nghĩa là sự thiếu hụt là một phần hoặc chỉ liên quan đến một số bệnh suy giảm
+miễn dịch được chỉ ra. ADA, thiếu hụt adenosine deaminase; CLPs, tế bào tiền thân lympho chung;
+DNAL4, DNA ligase 4; HSCs, tế bào gốc tạo máu; NKs, tế bào diệt tự nhiên; TCR, thụ thể tế bào T. trong đó một hoặc tất cả các con đường này có thể bị ảnh hưởng bởi một PID nhất định (Hình 362- 2). Các tế bào T CD4+ hỗ trợ nang trong các trung tâm mầm là cần thiết cho quá trình sản xuất
+kháng thể phụ thuộc tế bào T, bao gồm cả việc tạo ra các kháng thể đã chuyển lớp Ig và có ái lực
+cao. Các tế bào CD4+ TH1 cung cấp sự trợ giúp phụ thuộc cytokine (chủ yếu phụ thuộc IFN-γ) cho
+các đại thực bào để tiêu diệt nội bào nhiều vi sinh vật khác nhau, bao gồm mycobacteria và
+Salmonella. Các tế bào CD4+ TH2 sản xuất IL-4, IL-5, và IL-13, do đó thu hút và hoạt hóa các
+bạch cầu ái toan cùng các tế bào khác cần thiết để chống lại các nhiễm trùng giun sán. Các tế bào
+CD4+ TH17 sản xuất các cytokine IL-17 và IL-22 giúp huy động các bạch cầu trung tính đến da và
+phổi để chống lại các nhiễm trùng do vi khuẩn và nấm. Các tế bào T CD8+ độc tế bào có thể tiêu
+diệt các tế bào bị nhiễm, đặc biệt là trong bối cảnh nhiễm virus. Ngoài ra, một số tình trạng thiếu
+hụt tế bào T nhất định khiến các cá thể bị ảnh hưởng dễ bị nhiễm trùng phổi do Pneumocystis
+jirovecii vào giai đoạn sớm của cuộc đời và nhiễm trùng mạn tính đường ruột/đường mật/gan do
+Cryptosporidium và các chi liên quan vào giai đoạn sau này của cuộc đời. Cuối cùng, các tế bào T
+điều hòa tự nhiên hoặc cảm ứng là rất cần thiết để kiểm soát tình trạng viêm (đặc biệt là tính phản
+### Hình minh họa Chương 362 (trang 6821)
+[c362_03]
+ứng đối với vi khuẩn cộng sinh trong ruột) và tự miễn. Vai trò của các phân nhóm tế bào T khác có
+sự đa dạng thụ thể tế bào T (TCR) hạn chế (chẳng hạn như tế bào T γδTCR hoặc tế bào T diệt tự
+nhiên [NKT]) trong các PID thì ít được biết đến hơn; tuy nhiên, các phân nhóm này có thể bị khiếm
+khuyết trong một số PID nhất định, và phát hiện này đôi khi có thể đóng góp vào việc chẩn đoán (ví
+dụ: thiếu hụt tế bào NKT trong hội chứng tăng sinh lympho liên kết X [XLP]). Thiếu hụt tế bào T
+chiếm ~20% trong tất cả các trường hợp PID. Suy giảm miễn dịch kết hợp nặng (Severe Combined Immunodeficiencies)
+SCID cấu thành một nhóm các PID hiếm gặp được đặc trưng bởi sự tắc nghẽn sâu sắc trong quá
+trình phát triển tế bào T và do đó là sự vắng mặt hoàn toàn của các tế bào này. Tắc nghẽn phát triển
+luôn là hậu quả của một khiếm khuyết nội tại. Tỷ lệ hiện mắc của SCID ước tính là 1 trên 50.000 trẻ
+sinh sống. Với mức độ nghiêm trọng của tình trạng thiếu hụt tế bào T, các hậu quả lâm sàng xảy ra
+sớm trong đời (thường trong vòng 3–6 tháng sau sinh). Các biểu hiện lâm sàng thường gặp nhất là
+nhiễm nấm candida miệng tái phát, chậm lớn, và tiêu chảy kéo dài và/hoặc viêm phổi kẽ cấp tính do
+P. jirovecii (mặc dù tình trạng viêm phổi kẽ này cũng có thể được quan sát thấy trong năm đầu đời
+ở trẻ em bị thiếu hụt tế bào B). Các nhiễm virus nặng hoặc nhiễm vi khuẩn xâm lấn cũng có thể xảy
+ra. Bệnh nhân cũng có thể gặp các biến chứng liên quan đến nhiễm trùng do các vaccine sống (đáng
+chú ý là Rotavirus gây tiêu chảy kéo dài hoặc trực khuẩn Calmette-Guérin [BCG]) có thể dẫn đến
+không chỉ nhiễm trùng tại chỗ và vùng mà còn gây nhiễm trùng lan tỏa biểu hiện bằng sốt, lách to, cùng các tổn thương da và tiêu xương. Phát ban vảy da có thể được quan sát thấy trong bối cảnh
+mảnh ghép tế bào T của mẹ (xem bên dưới). Chẩn đoán SCID có thể được nghi ngờ dựa trên tiền sử
+lâm sàng của bệnh nhân và có thể là tiền sử gia đình có các ca tử vong ở trẻ còn rất nhỏ (gợi ý
+phương thức di truyền liên kết X hoặc di truyền lặn). Tình trạng giảm lympho bào máu gợi ý mạnh
+mẽ đến SCID trong >90% trường hợp (Bảng 362-2). Sự vắng mặt của bóng tuyến ức trên phim X- quang ngực cũng có thể gợi ý SCID. Một chẩn đoán chính xác dựa vào việc xác định chính xác số
+lượng các lympho bào T, B, và NK lưu hành cùng các phân nhóm của chúng. Tình trạng giảm tế
+bào lympho T có thể bị che lấp ở một số bệnh nhân do sự hiện diện của các tế bào T của người mẹ
+(bắt nguồn từ sự truyền máu mẹ-thai) không thể bị loại bỏ. Mặc dù số lượng thường thấp (<500/μL
+máu), số lượng tế bào T mẹ cao hơn trong một số trường hợp có thể ban đầu che lấp sự hiện diện
+của SCID. Do đó, việc sàng lọc các tế bào của mẹ bằng cách sử dụng các dấu ấn di truyền thích hợp
+nên được thực hiện bất cứ khi nào cần thiết. Phân tích kiểu hình di truyền và xác định kiểu hình
+lympho bào có thể phân biệt giữa các dạng SCID khác nhau và đưa ra hướng dẫn trong việc lựa
+chọn các xét nghiệm chẩn đoán phân tử chính xác (xem bên dưới). Cho đến nay, năm cơ chế bệnh
+sinh riêng biệt gây ra SCID (Hình 362-3) đã được xác định. Định lượng vòng cắt cắt bỏ thụ thể tế
+bào T (T-cell receptor excision circles - TREC) bằng cách sử dụng thẻ Guthrie là một xét nghiệm
+chẩn đoán đáng tin cậy để sàng lọc sơ sinh. Xét nghiệm này hiện đã được triển khai tại Hoa Kỳ và
+một số quốc gia khác trên toàn cầu. Việc áp dụng rộng rãi hơn phương pháp này sẽ giúp cung cấp
+điều trị (xem bên dưới) cho những bệnh nhân chưa bị nhiễm trùng, mang lại cơ hội chữa khỏi bệnh
+## tối đa. SUY GIẢM MIỄN DỊCH KẾT HỢP NẶNG DO THIẾU HỤT TRUYỀN TÍN HIỆU CYTOKINE
+## (SEVERE COMBINED IMMUNODEFICIENCY CAUSED BY A CYTOKINE-SIGNALING
+## DEFICIENCY)
+Kiểu hình SCID phổ biến nhất (chiếm 30–40% tổng số ca bệnh) là sự vắng mặt của cả tế bào T và
+tế bào NK. Kết quả này xuất phát từ sự thiếu hụt chuỗi γ chung (γc) của thụ thể dùng chung bởi một
+số thụ thể cytokine (các thụ thể IL-2, -4, -7, -9, -15, và -21) hoặc do kinase liên kết Jak (JAK) 3 gắn
+vào phần bào tương của chuỗi thụ thể γc và tạo ra sự dẫn truyền tín hiệu sau khi cytokine gắn kết. Dạng SCID trước (thiếu hụt γc) có phương thức di truyền liên kết X, trong khi dạng thứ hai là lặn
+trên nhiễm sắc thể thường. Sự thiếu hụt chuỗi IL-7Rα (chuỗi này cùng với γc tạo thành thụ thể IL-7)
+gây ra tình trạng thiếu hụt tế bào T chọn lọc. THIẾU HỤT CHUYỂN HÓA PURINE (PURINE METABOLISM DEFICIENCY)
+Mười đến 20% bệnh nhân SCID có biểu hiện thiếu hụt adenosine deaminase (ADA), một enzym
+của quá trình chuyển hóa purine có chức năng khử amin của adenosine (ado) và deoxyadenosine
+(dAdo). Thiếu hụt ADA dẫn đến sự tích tụ của
+các chất chuyển hóa ado và dAdo làm khởi phát sự chết tế bào sớm của các tế bào tiền thân dòng
+lympho. Tình trạng này dẫn đến sự vắng mặt của các lympho bào B và NK cũng như các tế bào T. Biểu hiện lâm sàng của thiếu hụt ADA hoàn toàn thường xuất hiện rất sớm trong đời. Vì ADA là
+một enzym có mặt ở khắp mọi nơi (ubiquitous), sự thiếu hụt của nó cũng có thể gây loạn sản xương
+với bất thường các chỗ nối sụn-sườn và hành xương (gặp trong 50% trường hợp) cùng các khiếm
+khuyết thần kinh. Tình trạng thiếu hụt purine nucleoside phosphorylase (PNP) rất hiếm gặp gây ra
+sự thiếu hụt tế bào T sâu sắc mặc dù không hoàn toàn, thường kết hợp với các khiếm khuyết thần
+kinh nghiêm trọng. KHIẾM KHUYẾT TÁI TỔ HỢP THỤ THỂ TẾ BÀO T VÀ B (DEFECTIVE
+## REARRANGEMENTS OF T- AND B-CELL RECEPTORS)
+Một loạt các tình trạng SCID được đặc trưng bởi sự thiếu hụt chọn lọc các lympho bào T và B với
+di truyền lặn trên nhiễm sắc thể thường. Các tình trạng này chiếm 20–30% các ca SCID và là kết
+quả của các đột biến ở các gen mã hóa các protein làm trung gian tái tổ hợp các yếu tố gen V(D)J
+trong các gen thụ thể kháng nguyên của tế bào T và B (cần thiết cho việc tạo ra tính đa dạng trong
+nhận diện kháng nguyên). Các thiếu hụt chính bao gồm RAG1, RAG2, protein kinase phụ thuộc
+DNA, và Artemis. Một kiểu hình miễn dịch ít nghiêm trọng hơn (mặc dù biến đổi) có thể là kết quả
+của các thiếu hụt khác trong cùng con đường này, đó là các thiếu hụt DNA ligase 4 và Cernunnos. Do các yếu tố sau này tham gia vào quá trình sửa chữa DNA, các khiếm khuyết này cũng có thể gây
+ra các dị tật phát triển. KHIẾM KHUYẾT TRUYỀN TÍN HIỆU THỤ THỂ (TIỀN) TẾ BÀO T Ở TUYẾN ỨC
+## (DEFECTIVE (PRE-)T-CELL RECEPTOR SIGNALING IN THE THYMUS)
+Một khiếm khuyết tế bào T chọn lọc có thể do một loạt các thiếu hụt hiếm gặp ở các phân tử tham
+gia vào quá trình truyền tín hiệu qua pre-TCR hoặc TCR. Những thiếu hụt này bao gồm các thiếu
+hụt ở các tiểu đơn vị CD3 liên kết với (pre-)TCR (nghĩa là CD3δ, ε, và ζ) và CD45. LOẠN SINH LƯỚI (RETICULAR DYSGENESIS)
+Loạn sinh lưới là một thể SCID cực kỳ hiếm gặp gây ra thiếu hụt tế bào T và NK kèm theo giảm
+bạch cầu trung tính mức độ nặng và điếc tiếp nhận thần kinh giác quan. Bệnh là kết quả của tình
+trạng thiếu hụt adenylate kinase 2. Tăng chức năng của RAC-2 có thể gây ra cùng một kiểu hình
+miễn dịch. Bệnh nhân mắc SCID cần được chăm sóc thích hợp với các liệu pháp chống nhiễm trùng tích cực, bù immunoglobulin, và (khi cần thiết) hỗ trợ dinh dưỡng ngoài đường tiêu hóa. Trong hầu hết các
+trường hợp, điều trị khỏi bệnh dựa vào HSCT. Ngày nay, HSCT mang lại tiềm năng chữa khỏi rất
+cao cho các bệnh nhân SCID mà ngoài ra có tình trạng toàn thân tương đối tốt. Liệu pháp gen đã
+được ghi nhận là thành công đối với các trường hợp SCID liên kết X (thiếu hụt γc), SCID do thiếu
+hụt ADA, và SCID do thiếu hụt Artemis. Cuối cùng, một lựa chọn thứ ba cho điều trị thiếu hụt
+ADA là liệu pháp thay thế enzym bằng enzym pegylat hóa. Các khiếm khuyết tuyến ức (Thymic Defects)
+Một khiếm khuyết tế bào T sâu sắc cũng có thể là hậu quả của sự phát triển sai lệch của tuyến ức, như thường thấy nhất trong các trường hợp hiếm gặp của hội chứng DiGeorge—một bệnh lý tương
+đối phổ biến dẫn đến một tập hợp các dị tật phát triển. Trong ~1% các trường hợp như vậy, tuyến
+ức hoàn toàn vắng mặt, dẫn đến hầu như không có tế bào T trưởng thành. Tuy nhiên, sự tăng sinh
+của các tế bào T ít dòng (oligoclonal) có thể xảy ra và đi kèm với các tổn thương da. Chẩn đoán (sử
+dụng phương pháp lai huỳnh quang tại chỗ [FISH]) dựa trên việc xác định mất đoạn nửa hợp tử
+(hemizygous deletion) ở nhánh dài của nhiễm sắc thể 22. Để phục hồi khả năng biệt hóa tế bào T, những trường hợp này cần được ghép tuyến ức. Hội chứng CHARGE (khuyết mắt [coloboma], dị
+tật tim, teo hẹp cửa mũi sau, chậm phát triển, dị tật sinh dục và dị tật tai) (thiếu hụt CHD7) là một
+nguyên nhân ít gặp hơn gây suy giảm phát triển tuyến ức. Cuối cùng, khiếm khuyết "trần" ("nude")
+rất hiếm gặp được đặc trưng bởi sự vắng mặt của cả lông tóc và tuyến ức. Hội chứng Omenn (Omenn Syndrome)
+Hội chứng Omenn bao gồm một phân nhóm các thiếu hụt tế bào T biểu hiện với một kiểu hình độc
+đáo, bao gồm đỏ da toàn thân khởi phát sớm, rụng tóc, gan lách to, và chậm lớn. Những bệnh nhân
+này thường có tăng lympho bào T, tăng bạch cầu ái toan, và số lượng tế bào B thấp. Người ta nhận
+thấy rằng các tế bào T của những bệnh nhân này có tính không đồng nhất của TCR thấp. Hội chứng
+đặc biệt này là hậu quả của các đột biến giảm chức năng ở các gen thường liên quan đến SCID, đó
+là RAG1, RAG2, hoặc (ít gặp hơn) ARTEMIS hoặc IL-7Rα. Sự suy giảm cân bằng nội môi của các
+tế bào T đang biệt hóa do đó gây ra căn bệnh liên quan đến hệ thống miễn dịch này. Những bệnh
+nhân này rất yếu ớt, đòi hỏi đồng thời liệu pháp chống nhiễm trùng, hỗ trợ dinh dưỡng và ức chế
+miễn dịch. HSCT cung cấp một phương pháp tiếp cận điều trị khỏi bệnh. Các khiếm khuyết chức năng tế bào T (Hình 362-2) (Functional T-Cell Defects (Fig. 362-2)) 2
+Một phân nhóm các PID tế bào T di truyền theo nhiễm sắc thể thường được đặc trưng bởi sự biệt
+hóa tế bào T được bảo tồn một phần nhưng có khiếm khuyết trong hoạt hóa dẫn đến chức năng hiệu
+ứng bất thường. Có nhiều nguyên nhân gây ra các khiếm khuyết này, nhưng tất cả đều dẫn đến tính
+nhạy cảm với các nhiễm trùng do virus và nhiễm trùng cơ hội, tiêu chảy mạn tính, và chậm lớn, khởi phát trong thời thơ ấu thường kết hợp với các biểu hiện tự miễn. Cần phải xác định kiểu hình
+cẩn thận và thực hiện các xét nghiệm chức năng in vitro để xác định các bệnh lý này, trong đó
+những bệnh được mô tả rõ nhất bao gồm các bệnh sau đây. THIẾU HỤT PROTEIN 70 LIÊN KẾT ZETA (ZAP70) (ZETA-ASSOCIATED PROTEIN 70
+## (ZAP70) DEFICIENCY)
+Protein 70 liên kết zeta (ZAP70) được huy động đến TCR sau khi nhận diện kháng nguyên. Thiếu
+hụt ZAP70 thường dẫn đến sự vắng mặt gần như hoàn toàn của các tế bào T CD8+; các tế bào T
+CD4+ vẫn hiện diện nhưng không thể được kích hoạt in vitro bằng kích thích TCR. KHIẾM KHUYẾT TRUYỀN TÍN HIỆU CANXI (CALCIUM SIGNALING DEFECTS)
+Một số lượng nhỏ bệnh nhân đã được báo cáo có khiếm khuyết sâu sắc trong hoạt hóa tế bào T và B
+in vitro do khiếm khuyết dòng Ca2+ đi vào qua trung gian thụ thể kháng nguyên. Khiếm khuyết này
+là do đột biến ở gen kênh canxi (ORAI1) hoặc chất hoạt hóa của nó (STIM-1). Đáng chú ý là những
+bệnh nhân này cũng dễ gặp các biểu hiện tự miễn (giảm các dòng tế bào máu) và biểu hiện một
+bệnh cơ không tiến triển. THIẾU HỤT KHÁNG NGUYÊN BẠCH CẦU NGƯỜI (HLA) LỚP II (HUMAN LEUKOCYTE
+## ANTIGEN (HLA) CLASS II DEFICIENCY)
+Khiếm khuyết biểu hiện các phân tử HLA lớp II là dấu ấn đặc trưng của một nhóm gồm bốn khiếm
+khuyết di truyền lặn, tất cả đều ảnh hưởng đến các phân tử (RFX5, RFXAP, RFXANK, và CIITA)
+tham gia vào quá trình đồng hoạt hóa (transactivation) các gen mã hóa cho HLA lớp II. Kết quả là, số lượng tế bào T CD4+ thấp nhưng dao động được quan sát thấy bên cạnh các đáp ứng tế bào T và
+B đặc hiệu kháng nguyên bị khiếm khuyết. Những bệnh nhân này đặc biệt nhạy cảm với các nhiễm
+trùng do herpesvirus, adenovirus, và enterovirus cùng các nhiễm trùng mạn tính do
+Cryptosporidium ở ruột/gan. THIẾU HỤT HLA LỚP I (HLA CLASS I DEFICIENCY)
+Khiếm khuyết biểu hiện của các phân tử tham gia vào quá trình trình diện kháng nguyên bởi các
+phân tử HLA lớp I (nghĩa là TAP-1, TAP-2, và tapasin) dẫn đến giảm số lượng tế bào T CD8+, mất
+biểu hiện kháng nguyên HLA lớp I, và một kiểu hình đặc biệt gồm bệnh phổi tắc nghẽn mạn tính
+cùng viêm mạch nặng. CÁC KHIẾM KHUYẾT KHÁC (OTHER DEFECTS)
+Nhiều PID tế bào T khác đã được mô tả, một số trong đó có liên quan đến một khiếm khuyết phân
+tử chính xác (ví dụ: thiếu hụt kinase tế bào T cảm ứng bởi IL-2 [ITK]; các thiếu hụt CD27, CD70, IL-21, và thụ thể IL-21; thiếu hụt CARD11; thiếu hụt MALT1; thiếu hụt BCL10; thiếu hụt DOCK8, thiếu hụt DOCK2; thiếu hụt RORC; thiếu hụt RLTPR, thiếu hụt IKAROS). Các tình trạng này cũng
+được đặc trưng bởi tính dễ bị tổn thương sâu sắc đối với các nhiễm trùng, chẳng hạn như tăng sinh
+tế bào B nặng do virus Epstein-Barr (EBV) gây ra và các rối loạn tự miễn. Các kiểu hình nhẹ hơn
+liên quan đến các thiếu hụt CD8 và CD3γ. Suy giảm miễn dịch kết hợp liên quan đến loạn sản ngoại
+bì giảm tiết mồ hôi là hậu quả của các khiếm khuyết trong con đường truyền tín hiệu NF-κB (thiếu
+hụt IKKγ liên kết X và tăng chức năng của IKbα). Các thiếu hụt khác của thành phần phức hợp NF- κB cũng dẫn đến suy giảm miễn dịch kết hợp. HSCT được chỉ định cho hầu hết các bệnh này, mặc dù tiên lượng xấu hơn so với SCID vì nhiều
+bệnh nhân đã bị nhiễm trùng mạn tính tại thời điểm chẩn đoán. Có thể cần ức chế miễn dịch và diệt
+tủy tương đối tích cực để đạt được sự mọc mảnh ghép của các tế bào gốc đồng loại. Các bệnh suy giảm miễn dịch nguyên phát tế bào T kèm khiếm khuyết sửa chữa DNA (T-Cell
+Primary Immunodeficiencies with DNA Repair Defects)
+Đây là một nhóm các PID được đặc trưng bởi sự kết hợp của các khiếm khuyết tế bào T và B với
+mức độ nghiêm trọng biến đổi, cùng với một số đặc điểm không thuộc về miễn dịch do tính dễ gãy
+của DNA. Rối loạn lặn trên nhiễm sắc thể thường thất điều - giãn mạch (ataxia-telangiectasia - AT)
+là tình trạng thường gặp nhất trong nhóm này. Bệnh có tỷ lệ mắc là 1:40.000 trẻ sinh sống và gây ra
+các khiếm khuyết tế bào B (IgA thấp, thiếu hụt IgG2, và sản xuất kháng thể thấp), thường đòi hỏi
+điều trị bù immunoglobulin. AT có liên quan đến tình trạng suy giảm miễn dịch tế bào T tiến triển. Đúng như tên gọi, các đặc điểm dấu ấn của AT là giãn mao mạch và thất điều tiểu não. Biểu hiện
+thất điều tiểu não có thể không phát hiện được trước 3–4 tuổi, do đó nên nghĩ đến AT ở trẻ nhỏ
+0 bị thiếu hụt IgA kèm nhiễm trùng tái phát và phức tạp. Chẩn đoán dựa trên phân tích di truyền tế
+bào cho thấy các tái tổ hợp nhiễm sắc thể quá mức (chủ yếu ảnh hưởng đến các nhiễm sắc thể 7 và
+14) trong các tế bào lympho. AT là do đột biến ở gen mã hóa protein ATM—một kinase đóng vai
+trò quan trọng trong việc phát hiện và sửa chữa các tổn thương DNA (hoặc làm chết tế bào nếu các
+tổn thương quá nhiều) bằng cách kích hoạt một số con đường khác nhau. Nhìn chung, AT là một
+bệnh tiến triển mang nguy cơ rất cao mắc u lympho, bệnh bạch cầu, và (trong thời kỳ trưởng thành)
+các ung thư biểu mô. Một biến thể của AT (“bệnh giống AT” [“AT-like disease”]) là do đột biến ở
+gen MRE11. Hội chứng đứt gãy Nijmegen (Nijmegen breakage syndrome - NBS) là một bệnh lý ít gặp hơn cũng
+là hậu quả của sự mất ổn định nhiễm sắc thể (với các bất thường di truyền tế bào tương tự như trong
+AT). NBS được đặc trưng bởi tình trạng suy giảm miễn dịch kết hợp tế bào T và B nặng với di
+truyền lặn trên nhiễm sắc thể thường. Các cá thể mắc NBS có biểu hiện tật đầu nhỏ và khuôn mặt
+giống chim nhưng không có cả thất điều lẫn giãn mạch. Nguy cơ mắc các bệnh ác tính là rất cao. NBS là kết quả của sự thiếu hụt nibrin (NBSI, một protein liên kết với MRE11 và Rad50 tham gia
+vào việc kiểm tra các tổn thương DNA) do các đột biến giảm chức năng. Các thể nặng của bệnh loạn sừng bẩm sinh (dyskeratosis congenita - còn gọi là hội chứng Hoyeraal- Hreidarsson) kết hợp một tình trạng suy giảm miễn dịch tiến triển mà cũng có thể bao gồm sự vắng
+mặt của các lympho bào B và NK, suy tủy xương tiến triển, tật đầu nhỏ, chậm phát triển trong tử
+cung, và bệnh đường tiêu hóa. Bệnh có thể liên kết X hoặc hiếm hơn là lặn trên nhiễm sắc thể
+thường. Bệnh do đột biến các gen mã hóa các protein duy trì telomere, bao gồm dyskerin (DKC1). Cuối cùng, suy giảm miễn dịch kèm theo các bất thường vùng tâm động và khuôn mặt
+(immunodeficiency with centromeric and facial anomalies - ICF) là một hội chứng phức tạp di
+truyền lặn trên nhiễm sắc thể thường, kết hợp một cách biến đổi giữa tình trạng suy giảm miễn dịch
+tế bào T nhẹ với suy giảm miễn dịch tế bào B nặng hơn, khuôn mặt thô, bệnh đường tiêu hóa, và
+khuyết tật trí tuệ nhẹ. Một đặc điểm chẩn đoán là sự phát hiện bằng phân tích di truyền tế bào các
+hình ảnh đa nhánh (multiradial aspects) ở nhiều nhiễm sắc thể (thường gặp nhất là các nhiễm sắc
+thể 1, 9, và 16) tương ứng với một cấu trúc DNA bất thường thứ phát sau khiếm khuyết methyl hóa
+DNA. Bệnh là hậu quả của sự thiếu hụt trong hầu hết các trường hợp ở DNA methyltransferase
+DNMT3B, ZBTB24, CDCA7, hoặc HELLS. Các bệnh suy giảm miễn dịch nguyên phát tế bào T kèm tăng IgE (T-Cell Primary
+Immunodeficiencies with Hyper-IgE)
+Một số PID tế bào T có liên quan đến nồng độ IgE huyết thanh tăng cao (như trong hội chứng
+Omenn). Một tình trạng đôi khi được gọi là hội chứng tăng IgE lặn trên nhiễm sắc thể thường được
+đặc trưng đáng kể bởi các nhiễm khuẩn tái phát ở da và đường hô hấp, cùng các nhiễm trùng da và
+niêm mạc nặng do poxvirus và virus u nhú ở người (HPV), cùng với các biểu hiện dị ứng nặng nề. Số lượng lympho bào T và B thấp. Các đột biến ở gen DOCK8 đã được tìm thấy ở nhiều bệnh nhân
+trong số này. Tình trạng này là một chỉ định cho HSCT. Một tình trạng liên quan rất hiếm gặp với
+di truyền lặn trên nhiễm sắc thể thường gây ra tính nhạy cảm tương tự với nhiễm trùng do nhiều loại
+vi sinh vật khác nhau (xem ở trên), bao gồm cả mycobacteria, được báo cáo là do thiếu hụt Tyk-2, một kinase thuộc họ JAK tham gia vào quá trình truyền tín hiệu của nhiều thụ thể cytokine khác
+nhau. Hội chứng tăng IgE trội trên nhiễm sắc thể thường (Autosomal Dominant Hyper-IgE Syndrome)
+Bệnh lý đặc biệt này, hội chứng tăng IgE trội trên nhiễm sắc thể thường, thường được chẩn đoán
+nhờ sự kết hợp của các nhiễm trùng da và phổi tái phát có thể bị biến chứng bởi các kén khí phổi
+(pneumatocele). Nhiễm trùng do các vi khuẩn sinh mủ và nấm gây ra. Một số biểu hiện khác đặc
+trưng cho hội chứng tăng IgE, bao gồm biến dạng khuôn mặt, chậm rụng răng sữa, tăng độ giãn
+khớp, vẹo cột sống, và loãng xương. Nồng độ IgE huyết thanh tăng cao là điển hình của hội chứng
+này. Các đáp ứng hiệu ứng TH17 bị khiếm khuyết đã được chứng minh là nguyên nhân giải thích ít
+nhất một phần cho các kiểu hình nhạy cảm đặc hiệu với các vi sinh vật cụ thể. Tình trạng này là do
+một đột biến dị hợp tử (trội) ở gen mã hóa yếu tố phiên mã STAT3 cần thiết trong một số con
+đường truyền tín hiệu sau khi cytokine gắn kết với các thụ thể cytokine (chẳng hạn như của IL-6 và
+thụ thể IL-6). Bệnh cũng dẫn đến sản xuất kháng thể bị khiếm khuyết một phần do khiếm khuyết
+truyền tín hiệu của thụ thể IL-21. Do đó, liệu pháp bù immunoglobulin có thể được xem xét để dự
+phòng các nhiễm trùng do vi khuẩn. Gần đây nhất, một tình trạng di truyền lặn bắt chước các khía cạnh miễn dịch của hội chứng tăng
+IgE đã được quy cho là do thiếu hụt ZNF341. Thiểu sản sụn - tóc (Cartilage Hair Hypoplasia)
+Bệnh thiểu sản sụn - tóc (cartilage hair hypoplasia - CHH) di truyền lặn trên nhiễm sắc thể thường
+được đặc trưng bởi tật lùn chi ngắn, loạn sản sụn-xương vùng hành xương, và tóc thưa thớt, cùng
+với một PID kết hợp tế bào T và B có mức độ nghiêm trọng cực kỳ biến đổi (dao động từ tình trạng
+gần như SCID cho đến không có khiếm khuyết miễn dịch có ý nghĩa lâm sàng). Tình trạng này có
+thể tạo khuynh hướng dẫn đến bất sản hồng cầu đơn thuần (erythroblastopenia), tự miễn, và các
+khối u. Bệnh do các đột biến ở gen RMRP mã hóa một RNA không mã hóa liên kết với ribosome. Loạn sản miễn dịch-xương Schimke (Schimke immuno-osseous dysplasia) là một tình trạng lặn trên
+nhiễm sắc thể thường khác kết hợp một cách biến đổi giữa suy giảm miễn dịch kết hợp, bệnh xương, và quan trọng hơn là bệnh thận nặng. Các chứng loạn sản miễn dịch-xương cực kỳ hiếm gặp khác
+có suy giảm miễn dịch kết hợp cũng đã được báo cáo, đáng chú ý là thiếu hụt MOPD1. Các thiếu hụt phối tử CD40 và CD40 (CD40 Ligand and CD40 Deficiencies)
+Hội chứng tăng IgM (hyper-IgM syndrome - HIGM) là một PID nổi tiếng trước đây từng được phân
+loại là một suy giảm miễn dịch tế bào B (xem Hình 362-4 và bên dưới). Hội chứng này là kết quả
+của khiếm khuyết tái tổ hợp chuyển lớp immunoglobulin (CSR) trong các trung tâm mầm và dẫn
+đến thiếu hụt sâu sắc việc sản xuất IgG, IgA, và IgE (mặc dù sự sản xuất IgM vẫn được duy trì). Khoảng một nửa số người mắc HIGM cũng dễ bị các nhiễm trùng cơ hội, ví dụ, viêm phổi kẽ do P. jirovecii (ở trẻ nhỏ), tiêu chảy kéo dài và viêm đường mật do Cryptosporidium, cùng nhiễm trùng
+não do Toxoplasma gondii. Trong đa số các trường hợp, tình trạng này có di truyền liên kết X và do thiếu hụt phối tử CD40
+(CD40L). CD40L kích hoạt các sự kiện truyền tín hiệu trong tế bào B vốn cần thiết cho cả CSR và
+sự hoạt hóa đầy đủ của các tế bào khác có biểu hiện CD40 tham gia vào đáp ứng miễn dịch bẩm
+sinh chống lại các vi sinh vật nêu trên. Hiếm hơn, bệnh là do sự thiếu hụt của chính CD40. Tiên
+lượng xấu hơn của các thiếu hụt CD40L và CD40 (so với hầu hết các tình trạng HIGM khác) ám chỉ
+rằng (1) các khảo sát kỹ lưỡng phải được thực hiện trong tất cả các trường hợp HIGM và (2) khả
+năng điều trị khỏi bệnh bằng HSCT nên được thảo luận trên từng trường hợp cụ thể cho nhóm bệnh
+nhân này. Hội chứng Wiskott-Aldrich (Wiskott-Aldrich Syndrome)
+WAS là một bệnh lý phức tạp, lặn, liên kết X với tỷ lệ mắc là ~1 trên 200.000 trẻ sinh sống. Bệnh
+do các đột biến ở gen WASP gây ảnh hưởng không chỉ đến các lympho bào T mà còn đến các phân
+nhóm lympho bào khác, tế bào đuôi gai, và tiểu cầu. WAS thường được đặc trưng bởi các biểu hiện
+lâm sàng sau: nhiễm khuẩn tái phát, chàm (eczema), và chảy máu do giảm tiểu cầu. Tuy nhiên, các
+biểu hiện này biến đổi rất nhiều—chủ yếu là do nhiều đột biến WASP khác nhau đã được quan sát
+thấy. Các đột biến mất chức năng hoàn toàn (null mutations) khiến các cá thể bị ảnh hưởng có nguy
+cơ bị các nhiễm trùng xâm lấn và phế quản phổi, các nhiễm virus, chàm nặng, và các biểu hiện tự
+miễn. Các biểu hiện sau bao gồm giảm tế bào máu qua trung gian tự kháng thể, viêm cầu thận, viêm
+mạch da và tạng (bao gồm cả viêm mạch máu não), hồng ban nút, và viêm khớp. Một hậu quả có
+thể xảy ra khác của WAS là u lympho, có thể do virus gây ra (ví dụ: do EBV hoặc herpesvirus liên
+quan đến sarcoma Kaposi). Giảm tiểu cầu có thể ở mức độ nặng và bị làm trầm trọng thêm bởi sự
+phá hủy tiểu cầu ở ngoại vi liên quan đến các rối loạn tự miễn. Các đột biến giảm chức năng thường
+dẫn đến các kết cục nhẹ hơn nói chung chỉ giới hạn ở giảm tiểu cầu. Điều đáng chú ý là ngay cả
+những bệnh nhân giảm tiểu cầu liên kết X "đơn độc" cũng có thể phát triển bệnh tự miễn nặng
+và/hoặc u lympho vào giai đoạn sau của cuộc đời. Các thăm dò miễn dịch học không mang lại nhiều
+thông tin; có thể có tình trạng thiếu hụt tương đối tế bào T CD8+, thường đi kèm với nồng độ IgM
+huyết thanh thấp và giảm các đáp ứng kháng thể đặc hiệu kháng nguyên. Một đặc điểm điển hình là
+kích thước tiểu cầu giảm trên tiêu bản phết máu ngoại vi. Chẩn đoán dựa trên phân tích miễn dịch
+huỳnh quang nội bào về sự biểu hiện của protein WAS (WASp) trong các tế bào máu. WASp điều
+hòa bộ khung tế bào actin và do đó đóng vai trò quan trọng trong nhiều chức năng của tế bào
+lympho, bao gồm sự kết dính và di chuyển của tế bào cũng như sự hình thành khớp nối (synapse)
+giữa tế bào trình diện kháng nguyên và tế bào đích. Khuynh hướng dễ mắc các rối loạn tự miễn một
+phần liên quan đến các tế bào T điều hòa bị khiếm khuyết. Việc điều trị
+### Hình 362-4: Biệt hóa tế bào B và các bệnh suy giảm miễn dịch nguyên phát (PID) liên quan
+[c362_04]
+ Nhãn trong sơ đồ: 2801 / Bone marrow Blood Lymphoid organs / Memory / B / DNA Pol ε /
+CD27 / IgM / Immature / Plasmocyte IgM / HSC CLP proB preB B B / Memory / B / CD19 pre
+surface surface / CD34 BCR IgM IgM CSR / CD27 / IgD SHM / B / IgG or /
+Agammaglobulinemia IgA (+) / µ heavy chain / Hyper IgM IgG / λ 5 / syndrome / CD79a
+Plasmocyte IgA / CD79b CVID IgE / CD40L / BLNK / CD40 ICOS / BTK IgA / IKK γ TACI /
+P85 α deficiency / AID BAFFR / E47 / UNG CD19 / Ikaros / PMS2 CD20 / CD81 / CD20 /
+Tweak / PLC γ 2 / P13KCD / PI3KR1 (xem sơ đồ gốc)
+Biệt hóa tế bào B và các bệnh suy giảm miễn dịch nguyên phát (PID) liên quan (B-cell
+differentiation and related primary immunodeficiencies [PIDs]). Các tế bào gốc tạo máu (HSCs)
+biệt hóa thành các tế bào tiền thân lympho chung (CLPs), từ đó tạo ra các tế bào tiền-B. Con đường
+biệt hóa tế bào B đi qua giai đoạn tế bào tiền–B (biểu hiện của chuỗi nặng μ và chuỗi nhẹ thay thế), giai đoạn tế bào B chưa trưởng thành (biểu hiện của IgM bề mặt), và giai đoạn tế bào B trưởng
+thành (biểu hiện của IgM và IgD bề mặt). Các đặc điểm kiểu hình chính của những tế bào này được
+chỉ ra. Trong các cơ quan lympho, các tế bào B có thể biệt hóa thành tương bào và sản xuất IgM
+hoặc trải qua (trong các trung tâm mầm) sự tái tổ hợp chuyển lớp Ig (CSR) và đột biến soma của
+vùng biến đổi của các gen V (SHM) cho phép chọn lọc các kháng thể có ái lực cao. Các tế bào B
+này sản xuất các kháng thể thuộc nhiều isotype khác nhau và tạo ra các tế bào B nhớ. Các PID được
+chỉ ra trong các ô màu tím. CVID, suy giảm miễn dịch biến đổi phổ biến. của WAS nên phù hợp với mức độ nặng của biểu hiện bệnh. Các kháng sinh dự phòng, bổ sung
+immunoglobulin G (IgG), và điều trị tại chỗ cẩn thận đối với chàm được chỉ định. Mặc dù cắt lách
+giúp cải thiện số lượng tiểu cầu trong đa số các trường hợp, can thiệp này có liên quan đến nguy cơ
+nhiễm trùng đáng kể và do đó bị chống chỉ định (cả trước và sau HSCT). HSCT đồng loại mang lại
+khả năng chữa khỏi bệnh, với kết quả nhìn chung rất tuyệt vời. Các thử nghiệm liệu pháp gen đã
+được thực hiện thành công. Một tình trạng tương tự đã được báo cáo trong một vài trường hợp có
+thiếu hụt protein tương tác với Wiskott-Aldrich (WIP) di truyền lặn trên nhiễm sắc thể thường. Một số ít PID phức tạp khác cũng đáng được đề cập. Thiếu hụt Sp110 gây ra một PID tế bào T kèm
+theo bệnh tắc tĩnh mạch gan và giảm gammaglobulin máu. Nhiễm nấm candida da niêm mạc mạn
+tính (chronic mucocutaneous candidiasis - CMC) là một bệnh lý không đồng nhất, xét theo các
+phương thức di truyền khác nhau đã được quan sát thấy. Trong một số trường hợp, nhiễm candida
+mạn tính đi kèm với các nhiễm trùng phế quản phổi khởi phát muộn, giãn phế quản, và phình mạch
+não. Các thể vừa của CMC có liên quan đến tự miễn và thiếu hụt AIRE (xem bên dưới). Trong bối
+cảnh này, khuynh hướng nhiễm Candida có liên quan đến việc phát hiện các tự kháng thể kháng các
+cytokine TH17. Gần đây, các thiếu hụt IL-17A, IL-17F, cùng thụ thể IL-17 A và C và ở protein liên
+kết Act1, và trên hết là các đột biến tăng chức năng ở STAT1 đã được ghi nhận là có liên quan đến
+CMC. Trong mọi trường hợp, CMC đều liên quan đến khiếm khuyết chức năng TH17. Tình trạng
+suy giảm miễn dịch bẩm sinh ở CARD9 cũng gây khuynh hướng nhiễm nấm xâm lấn mạn tính. CÁC THIẾU HỤT LYMPHO BÀO B (BẢNG 362-1, HÌNH 362-4) (B
+## LYMPHOCYTE DEFICIENCIES (TABLE 362-1, FIG. 362-4))
+Các thiếu hụt ảnh hưởng chủ yếu đến lympho bào B là những PID thường gặp nhất và chiếm 60–
+70% trong tổng số tất cả các trường hợp. Các lympho bào B tạo ra kháng thể. Các IgM pentamer
+được tìm thấy trong khoang mạch máu và cũng được bài tiết tại các bề mặt niêm mạc. Các kháng
+thể IgG khuếch tán tự do vào các khoang ngoại mạch, trong khi các kháng thể IgA được sản xuất và
+bài tiết chủ yếu từ các mô lympho liên kết niêm mạc. Mặc dù các isotype Ig có các chức năng hiệu
+ứng riêng biệt, bao gồm sự thực bào vi sinh vật qua trung gian thụ thể Fc và (gián tiếp) phụ thuộc
+thụ thể C3, chúng cùng chia sẻ khả năng nhận diện và trung hòa một mầm bệnh nhất định. Do đó, sản xuất kháng thể bị khiếm khuyết tạo điều kiện cho sự hình thành các nhiễm trùng vi khuẩn sinh
+mủ xâm lấn cũng như các nhiễm trùng xoang và phổi tái phát (chủ yếu do S. pneumoniae, Haemophilus influenzae, Moraxella catarrhalis, và ít gặp hơn là vi khuẩn gram âm). Nếu không
+được điều trị, các nhiễm trùng phế quản tái phát dẫn đến giãn phế quản và cuối cùng là tâm phế
+mạn cùng tử vong. Các nhiễm ký sinh trùng chẳng hạn như do Giardia lamblia và các nhiễm trùng
+do vi khuẩn Helicobacter và Campylobacter ở ruột cũng được quan sát thấy. Sự thiếu hụt hoàn toàn
+việc sản xuất kháng thể (cụ thể là không có gammaglobulin máu [agammaglobulinemia]) cũng có
+thể làm cho các cá thể bị ảnh hưởng dễ bị nhiễm enterovirus hoặc astrovirus nặng, mạn tính, lan tỏa
+gây viêm màng não - não, viêm gan, và một bệnh lý giống viêm da cơ. Các virus đường ruột khác
+cũng có thể gây viêm gan dai dẳng. Ngay cả với những trường hợp thiếu hụt tế bào B sâu sắc nhất, các nhiễm trùng hiếm khi xảy ra
+trước 6 tháng tuổi; điều này là nhờ sự bảo vệ thoáng qua được cung cấp bởi sự vận chuyển
+immunoglobulin qua nhau thai trong ba tháng cuối của thai kỳ. Ngược lại, một đứa trẻ không bị suy
+giảm miễn dịch về mặt di truyền sinh ra từ một người mẹ bị giảm gammaglobulin máu, trong
+trường hợp không được bù Ig mẹ, thường dễ bị nhiễm khuẩn nặng trong tử cung và trong vài tháng
+sau sinh. Chẩn đoán các PID tế bào B dựa vào việc xác định nồng độ Ig huyết thanh (Bảng 362-2). Việc xác
+định sản xuất kháng thể sau khi tiêm chủng bằng vaccine giải độc tố uốn ván hoặc kháng nguyên
+polysaccharide phế cầu không liên hợp cũng có thể giúp chẩn đoán các thiếu hụt tinh vi hơn. Một
+xét nghiệm hữu ích khác là xác định kiểu hình tế bào B ở các tế bào B nhớ đã chuyển lớp μ−δ− CD27+ và chưa chuyển lớp (μ+δ+ CD27+). Ở những bệnh nhân không có gammaglobulin máu, việc kiểm tra các tiền thân tế bào B trong tủy xương (Hình 362-4) có thể giúp đạt được chẩn đoán
+chính xác và định hướng cho việc lựa chọn các xét nghiệm di truyền. Không có gammaglobulin máu (Agammaglobulinemia)
+Không có gammaglobulin máu (agammaglobulinemia) được đặc trưng bởi khiếm khuyết sâu sắc
+trong sự phát triển của tế bào B (<1% số lượng tế bào B bình thường trong máu). Ở hầu hết bệnh
+nhân, các đồng hình (isotype) Ig tồn dư ở mức rất thấp có thể được phát hiện trong huyết thanh. Trong 85% trường hợp, không có gammaglobulin máu do đột biến ở gen BTK nằm trên nhiễm sắc
+thể X gây ra. Sản phẩm của gen BTK là một kinase tham gia vào quá trình truyền tín hiệu của thụ
+thể tế bào (tiền) B. Khi kinase này bị khiếm khuyết, có sự tắc nghẽn (dù không hoàn toàn) ở giai
+đoạn chuyển từ tế bào tiền B sang tế bào B (Hình 362-4). Phát hiện BTK bằng huỳnh quang miễn
+dịch nội bào của bạch cầu đơn nhân (monocyte), và sự thiếu vắng của nó ở những bệnh nhân không
+có gammaglobulin máu liên kết nhiễm sắc thể X (X-linked agammaglobulinemia [XLA]), là một
+xét nghiệm chẩn đoán hữu ích. Không phải tất cả các đột biến ở BTK đều dẫn đến không có
+gammaglobulin máu, vì một số bệnh nhân có thể bệnh nhẹ hơn là giảm gammaglobulin máu
+(hypogammaglobulinemia) và số lượng tế bào B thấp nhưng vẫn phát hiện được. Những trường hợp
+này không nên bị nhầm lẫn với suy giảm miễn dịch biến thái phổ biến (common variable
+immunodeficiency [CVID]; xem bên dưới). Khoảng 10% các trường hợp không có gammaglobulin
+máu là do các biến đổi ở những gen mã hóa các thành phần của thụ thể tế bào tiền B, tức là chuỗi
+nặng μ, chuỗi nhẹ thay thế λ5, Igα hoặc Igβ, protein khung BLNK, tiểu đơn vị p85 α của
+phosphatidylinositol 3 phosphate kinase (P13K), cùng các yếu tố phiên mã E47 và Ikaros. Trong
+5% trường hợp, khiếm khuyết vẫn chưa rõ. Đáng lưu ý là không có gammaglobulin máu có thể
+được quan sát thấy ở bệnh nhân mắc hội chứng ICF, mặc dù số lượng tế bào B ngoại vi bình thường. Cuối cùng, không có gammaglobulin máu có thể là một biểu hiện của hội chứng loạn sinh tủy (có
+hoặc không kết hợp với giảm bạch cầu trung tính). Điều trị bệnh nhân không có gammaglobulin
+máu dựa vào liệu pháp thay thế immunoglobulin (xem bên dưới). Cấy ghép tế bào gốc tạo máu
+(HSCT) được cân nhắc trong những trường hợp đặc biệt. Giảm gammaglobulin máu nặng cũng
+được quan sát thấy ở người trưởng thành, có kết hợp với u tuyến ức (thymoma). Các hội chứng tăng IgM (Hyper-IgM [HIGM] Syndromes)
+HIGM là một bệnh suy giảm miễn dịch tiên phát (PID) tế bào B hiếm gặp, đặc trưng bởi khiếm
+khuyết trong chuyển lớp kháng thể (class switch recombination [CSR]) của Ig. Nó dẫn đến nồng độ
+IgG và IgA trong huyết thanh rất thấp và nồng độ IgM huyết thanh tăng cao hoặc bình thường. Mức
+độ nghiêm trọng trên lâm sàng tương tự như trong không có gammaglobulin máu, mặc dù bệnh phổi
+mạn tính và viêm xoang ít gặp hơn và nhiễm virus đường ruột (enterovirus) là không phổ biến. Như
+đã thảo luận ở trên, chẩn đoán HIGM bao gồm việc sàng lọc thiếu hụt CD40L liên kết nhiễm sắc thể
+X và thiếu hụt CD40 lặn trên nhiễm sắc thể thường, những khiếm khuyết này ảnh hưởng đến cả tế
+bào B và tế bào T. Trong 50% trường hợp chỉ ảnh hưởng đến tế bào B, những hội chứng HIGM đơn
+độc này là do đột biến ở gen mã hóa activation-induced deaminase, protein kích hoạt CSR tại các
+trung tâm mầm của tế bào B. Những bệnh nhân này thường có phì đại các cơ quan lympho. Trong
+50% trường hợp còn lại, căn nguyên chưa rõ (ngoại trừ các thiếu hụt UNG và PMS2 hiếm gặp). Hơn nữa, hiện tượng tự miễn qua trung gian IgM và các u lympho có thể xảy ra trong hội chứng
+HIGM. Đáng chú ý là HIGM có thể là hậu quả của hội chứng rubella bẩm sinh (fetal rubella
+syndrome) hoặc có thể là một đặc điểm miễn dịch nổi trội của các PID khác, chẳng hạn như suy
+giảm miễn dịch kết hợp với loạn sản ngoại bì giảm tiết mồ hôi do thiếu hụt NEMO liên kết nhiễm
+sắc thể X (ectodermic anhydrotic hypoplasia X-linked NEMO deficiency) và các PID phối hợp tế
+bào T và B do khiếm khuyết sửa chữa DNA như mất điều hòa giãn mạch (AT) và thiếu hụt
+Cernunnos. Suy giảm miễn dịch biến thái phổ biến (Common Variable Immunodeficiency)
+CVID là một bệnh lý chưa được xác định rõ ràng, đặc trưng bởi nồng độ huyết thanh thấp của một
+hoặc nhiều đồng hình Ig. Tỷ lệ hiện mắc của nó ước tính là 1 trong 20.000 (1 in 20,000). Tình trạng
+này được ghi nhận chủ yếu ở người trưởng thành, mặc dù các biểu hiện lâm sàng có thể xuất hiện
+sớm hơn trong cuộc đời. Giảm gammaglobulin máu đi kèm với sự khiếm khuyết ít nhất là một phần
+trong việc sản xuất kháng thể đáp ứng với các kháng nguyên vắc-xin. Số lượng tế bào lympho B
+thường bình thường nhưng có thể thấp. Ngoài các bệnh nhiễm trùng, bệnh nhân CVID có thể phát
+triển tình trạng tăng sinh lympho (lách to), các tổn thương dạng u hạt, viêm đại tràng, bệnh tự miễn
+qua trung gian kháng thể và u lympho giúp xác định tiên lượng bệnh. Tiền sử gia đình được tìm
+thấy trong 10% trường hợp. Kiểu di truyền trội rõ ràng được tìm thấy ở một số gia đình, trong khi di
+truyền lặn được quan sát thấy hiếm hơn. Trong hầu hết các trường hợp, không thể xác định được
+nguyên nhân phân tử. Một số lượng nhỏ bệnh nhân ở Đức được phát hiện mang đột biến ở gen
+ICOS mã hóa một protein màng tế bào T góp phần vào sự hoạt hóa và sống sót của tế bào B. Ở 10%
+bệnh nhân CVID, các đột biến đơn alen hoặc cả hai alen của gen mã hóa TACI (một thành viên của
+họ thụ thể yếu tố hoại tử khối u [TNF] được biểu hiện trên tế bào B) đã được tìm thấy. Trên thực tế, các đột biến dị hợp tử TACI tương ứng với một yếu tố nhạy cảm di truyền, vì các đột biến dị hợp tử
+tương tự cũng được tìm thấy ở 1% nhóm chứng. Đột biến yếu tố phiên mã NFkB1 đã được tìm thấy
+ở một tỷ lệ nhỏ bệnh nhân CVID. Thụ thể của yếu tố kích hoạt tế bào B (BAFF) được phát hiện bị
+khiếm khuyết trong một dòng họ mắc CVID, mặc dù không phải tất cả các cá nhân mang đột biến
+đều mắc CVID. Một nhóm bệnh nhân bị giảm gammaglobulin máu và tăng sinh lympho đã được
+chứng minh là biểu hiện các đột biến tăng chức năng trội ở gen PIK3CD mã hóa dạng p110δ của
+kinase P13 hoặc ở gen PI3KR1 mã hóa tiểu đơn vị điều hòa p85α của kinase PI3. Các trường hợp
+hiếm gặp giảm gammaglobulin máu được phát hiện có liên quan đến thiếu hụt CD19, CD20, CD21
+và CD81. Những bệnh nhân này có các tế bào B có thể được xác định bằng cách định type các dấu
+ấn tế bào B khác. Chẩn đoán CVID nên được đưa ra sau khi đã loại trừ sự hiện diện của các đột biến giảm chức năng
+(hypomorphic mutations) liên quan đến không có gammaglobulin máu hoặc các khiếm khuyết tế
+bào T tinh vi hơn; điều này đặc biệt đúng ở trẻ em. Có khả năng là nhiều trường hợp CVID là kết
+quả từ một tập hợp nhiều yếu tố, thay vì một khiếm khuyết di truyền đơn độc. Giảm gammaglobulin
+máu có thể phối hợp với giảm bạch cầu trung tính và giảm bạch cầu lympho trong hội chứng
+WHIM do đột biến tăng chức năng trội của CXCR4 gây ra, dẫn đến sự ứ đọng tế bào trong tủy
+xương. Thiếu hụt chọn lọc các đồng hình Ig (Selective Ig Isotype Deficiencies)
+Thiếu hụt IgA và CVID đại diện cho hai đầu đối cực của một phổ lâm sàng do cùng một (hoặc
+nhiều) khiếm khuyết gen cơ bản ở một nhóm lớn những bệnh nhân này. Thiếu hụt IgA là PID phổ
+biến nhất; nó có thể được tìm thấy ở 1 trong số mỗi 600 cá thể (1 in every 600). Trong hầu hết các
+trường hợp, bệnh không có triệu chứng; tuy nhiên, các cá thể có thể biểu hiện số lượng các đợt
+nhiễm trùng đường hô hấp cấp và mạn tính gia tăng có thể dẫn đến giãn phế quản. Ngoài ra, trong
+suốt cuộc đời, những bệnh nhân này có sự gia tăng tính nhạy cảm với dị ứng thuốc, các rối loạn cơ
+địa dị ứng (atopy) và các bệnh tự miễn. Thiếu hụt IgA có triệu chứng có thể liên quan đến CVID, vì
+nó có thể được tìm thấy ở những người thân của bệnh nhân mắc CVID. Hơn nữa, thiếu hụt IgA có
+thể tiến triển thành CVID. Do đó, điều quan trọng là phải đánh giá nồng độ Ig huyết thanh ở những
+bệnh nhân thiếu hụt IgA (đặc biệt khi nhiễm trùng xảy ra thường xuyên) để phát hiện những thay
+đổi cần thúc đẩy việc bắt đầu liệu pháp thay thế immunoglobulin. Thiếu hụt chọn lọc IgG2 (+G4)
+(trong một số trường hợp có thể phối hợp với thiếu hụt IgA) cũng có thể dẫn đến nhiễm trùng xoang
+phế quản tái phát và do đó nên được chủ động tìm kiếm cụ thể trong bối cảnh lâm sàng này. Những
+tình trạng này chưa được định hình rõ ràng và thường thoáng qua trong thời kỳ thơ ấu. Một lời giải
+thích về mặt sinh lý bệnh vẫn chưa được tìm thấy. Thiếu hụt kháng thể chọn lọc đối với kháng nguyên polysaccharid (Selective Antibody
+Deficiency to Polysaccharide Antigens)
+Một số bệnh nhân có nồng độ Ig huyết thanh bình thường lại dễ bị nhiễm khuẩn đường hô hấp do S. pneumoniae và H. influenzae. Sự khiếm khuyết sản xuất kháng thể chống lại các kháng nguyên
+polysaccharid (chẳng hạn như các kháng nguyên trong thành tế bào của S. pneumoniae) có thể được
+quan sát thấy và có thể là nguyên nhân gây bệnh. Tình trạng này có thể tương ứng với một khiếm
+khuyết ở các tế bào B vùng rìa (marginal zone B cells), một tiểu quần thể tế bào B tham gia vào các
+đáp ứng kháng thể không phụ thuộc tế bào T. Liệu pháp thay thế immunoglobulin (Immunoglobulin Replacement)
+Các kháng thể IgG có thời gian bán thải từ 21–28 ngày. Do đó, việc tiêm IgG đa dòng có nguồn gốc
+từ huyết tương chứa vô số kháng thể có ái lực cao có thể mang lại sự bảo vệ chống lại các vi sinh
+vật gây bệnh ở những bệnh nhân bị khiếm khuyết sản xuất kháng thể IgG. Hình thức điều trị này
+không nên chỉ dựa vào các dữ liệu xét nghiệm đơn thuần (tức là thiếu hụt IgG và/hoặc thiếu hụt
+kháng thể) mà cần được định hướng bởi việc có xảy ra nhiễm trùng hay không; nếu không, bệnh
+nhân có thể phải chịu những đợt truyền IgG không chính đáng. Liệu pháp thay thế immunoglobulin
+có thể được thực hiện qua đường tĩnh mạch (IV) hoặc đường dưới da (subcutaneous). Trong trường
+hợp dùng đường tĩnh mạch, các mũi tiêm phải được lặp lại mỗi 3–4 tuần, với mức mục tiêu tồn dư
+trên 800 mg/mL ở những bệnh nhân có nồng độ IgG rất thấp trước khi điều trị. Tiêm dưới da
+thường được thực hiện mỗi tuần một lần, mặc dù tần suất có thể được điều chỉnh tùy theo từng
+trường hợp cụ thể. Các chế phẩm mới chứa hyaluronidase cho phép giảm tần suất tiêm bằng cách
+tăng thể tích tiêm. Nồng độ đáy trên 800 mg/mL là mong muốn. Dù theo phương thức dùng nào, mục tiêu chính là giảm tần suất các đợt nhiễm trùng đường hô hấp và ngăn ngừa bệnh phổi và
+xoang mạn tính. Cả hai đường dùng dường như đều an toàn và hiệu quả như nhau, và do đó việc lựa
+chọn nên tùy thuộc vào sở thích của bệnh nhân.
+Ở những bệnh nhân mắc bệnh phổi mạn tính, vật lý trị liệu lồng ngực với việc vệ sinh đường thở
+(pulmonary toilet) tốt và sử dụng kháng sinh, đặc biệt là azithromycin, cũng rất cần thiết. Liệu pháp thay thế immunoglobulin được dung nạp tốt bởi hầu hết bệnh nhân, mặc dù việc lựa chọn chế phẩm Ig được dung nạp tốt nhất có thể là cần thiết trong một số trường
+hợp nhất định. Do các chế phẩm IgG chứa một tỷ lệ nhỏ IgA, nên cần thận trọng ở những bệnh
+nhân có khả năng sản xuất kháng thể tồn dư và thiếu hụt IgA hoàn toàn, vì những đối tượng này có
+thể phát triển các kháng thể kháng IgA có thể gây sốc phản vệ. Những bệnh nhân này nên được điều
+trị bằng các chế phẩm IgG không chứa IgA (IgA-free). Liệu pháp thay thế immunoglobulin là một
+điều trị suốt đời; cơ sở lý luận và quy trình thực hiện phải được bệnh nhân và gia đình hiểu rõ và
+nắm vững để đảm bảo sự tuân thủ nghiêm ngặt cần thiết cho hiệu quả điều trị. CÁC BỆNH SUY GIẢM MIỄN DỊCH TIÊN PHÁT ẢNH HƯỞNG ĐẾN CÁC
+## CON ĐƯỜNG ĐIỀU HÒA (PRIMARY IMMUNODEFICIENCIES
+## AFFECTING REGULATORY PATHWAYS)
+## (BẢNG 362-1)
+Ngày càng có nhiều PID được phát hiện gây ra sự mất điều hòa cân bằng nội môi của hệ thống miễn
+dịch, hoặc đơn độc hoặc kết hợp với việc gia tăng tính dễ bị tổn thương trước các bệnh nhiễm trùng. Các khiếm khuyết loại này ảnh hưởng đến hệ miễn dịch bẩm sinh và các hội chứng tự viêm sẽ
+không được đề cập trong chương này. Tuy nhiên, ba thực thể bệnh lý cụ thể (bệnh mô bào thực bào
+máu [hemophagocytic lymphohistiocytosis - HLH], tăng sinh lympho và hiện tượng tự miễn) sẽ
+được mô tả dưới đây. BỆNH MÔ BÀO THỰC BÀO MÁU (HEMOPHAGOCYTIC LYMPHOHISTIOCYTOSIS)
+HLH được đặc trưng bởi sự hoạt hóa liên tục không ngừng của các tế bào lympho T CD8+ và đại
+thực bào dẫn đến tổn thương cơ quan (đáng chú ý là ở gan, tủy xương và hệ thần kinh trung ương). Hội chứng này bắt nguồn từ một nhóm lớn các bệnh di truyền, hầu hết trong số đó làm suy giảm
+độc tính tế bào của tế bào lympho T và NK. Các biểu hiện của HLH thường được kích hoạt bởi một
+đợt nhiễm virus. EBV là tác nhân kích hoạt thường gặp nhất. Ở các thể nặng của HLH, bệnh có thể
+khởi phát trong năm đầu đời hoặc thậm chí (trong các trường hợp hiếm gặp) ngay khi sinh. Chẩn đoán dựa vào việc xác định các triệu chứng đặc trưng của HLH (sốt, gan lách to, phù, các
+bệnh lý thần kinh, giảm tế bào máu, tăng men gan, giảm fibrinogen máu, nồng độ triglycerid cao
+[tăng ferritin máu], tăng các dấu ấn hoạt hóa tế bào T và các đặc điểm thực bào máu trong tủy
+xương hoặc dịch não tủy). Các xét nghiệm chức năng về sự xuất bào hạt độc tế bào sau hoạt hóa
+(huỳnh quang CD107 tại màng tế bào) có thể gợi ý HLH do căn nguyên di truyền. Các bệnh lý này
+có thể được phân loại thành ba phân nhóm:
+1. HLH gia đình với kiểu di truyền lặn trên nhiễm sắc thể thường, bao gồm thiếu hụt perforin (30%
+trường hợp) có thể được nhận biết bằng cách đánh giá sự biểu hiện perforin nội bào; thiếu hụt
+Munc13-4 (30% trường hợp); thiếu hụt syntaxin 11 (10% trường hợp); thiếu hụt Munc18-2 (20%
+trường hợp); các thiếu hụt hiếm gặp ở FAAP24 và RHOG; và một số ít trường hợp còn lại chưa rõ
+khiếm khuyết phân tử. 2. HLH có bạch tạng một phần (partial albinism). Ba tình trạng kết hợp giữa HLH và sắc tố bất
+thường, mà trong đó việc soi tóc có thể giúp ích cho chẩn đoán: hội chứng Chédiak-Higashi, hội
+chứng Griscelli và hội chứng Hermansky-Pudlak type II. Hội chứng Chédiak-Higashi cũng được
+đặc trưng bởi sự hiện diện của các lysosome khổng lồ bên trong bạch cầu (Chương 67), ngoài ra
+còn có một rối loạn thần kinh tiên phát với các triệu chứng tiến triển chậm theo thời gian.
+3. XLP được đặc trưng ở hầu hết bệnh nhân bởi sự khởi phát HLH sau khi nhiễm EBV, trong khi
+những bệnh nhân khác phát triển giảm gammaglobulin máu tiến triển tương tự như những gì được
+quan sát thấy trong CVID và/hoặc một số u lympho nhất định. XLP do đột biến ở gen SH2D1A
+(SH2DIA) mã hóa protein tiếp hợp SAP (liên kết với một thụ thể thuộc họ SLAM). Một số bất
+thường miễn dịch đã được mô tả, bao gồm độc tính tế bào NK qua trung gian 2B4 thấp, suy giảm
+biệt hóa tế bào NKT, khiếm khuyết chết tế bào T do kháng nguyên cảm ứng và khiếm khuyết hoạt
+tính tế bào T hỗ trợ cho tế bào B. Một rối loạn liên quan (XLP2) gần đây đã được mô tả. Nó cũng
+liên kết nhiễm sắc thể X và gây khởi phát HLH (thường sau khi nhiễm EBV), mặc dù biểu hiện lâm
+sàng có thể ít rõ rệt hơn. Tình trạng này có liên quan đến sự thiếu hụt phân tử chống apoptosis
+XIAP. Sinh lý bệnh của XLP2 vẫn chưa rõ ràng; tuy nhiên, nó có thể liên quan đến việc kiểm soát
+viêm trong đại thực bào vì có một mối liên hệ chức năng giữa XIAP và NLRC4, một thành phần thể
+viêm (inflammasome), mà sự tăng chức năng của nó cũng có thể gây ra HLH. XLP2 cũng thường
+kết hợp với viêm đại tràng. HLH là một biến chứng đe dọa tính mạng. Việc điều trị tình trạng này đòi hỏi ức chế miễn dịch tích
+cực bằng thuốc gây độc tế bào etoposide hoặc các kháng thể kháng tế bào T; liệu pháp đặc hiệu
+nhắm vào con đường IFN-γ (JAK1), vốn có vai trò then chốt trong việc gây ra HLH, là một lựa
+chọn bổ sung cần xem xét. Một khi đã đạt được lui bệnh, HSCT nên được tiến hành, vì nó cung cấp
+hình thức điều trị triệt căn duy nhất. Cần lưu ý rằng, các thể HLH mắc phải thường được quan sát
+thấy hơn ở người lớn như một biến chứng của nhiễm trùng, các bệnh lý ác tính hoặc bệnh tự miễn
+hoặc đôi khi xuất hiện đơn độc. HỘI CHỨNG TĂNG SINH LYMPHO TỰ MIỄN (AUTOIMMUNE
+## LYMPHOPROLIFERATIVE SYNDROME)
+Hội chứng tăng sinh lympho tự miễn (autoimmune lymphoproliferative syndrome [ALPS]) được
+đặc trưng bởi sự tăng sinh lympho T và B không ác tính gây lách to và phì đại các hạch bạch huyết;
+70% bệnh nhân cũng biểu hiện các biểu hiện tự miễn như giảm tế bào máu tự miễn, hội chứng
+Guillain-Barré, viêm màng bồ đào và viêm gan (Chương 70 và 360). Dấu ấn đặc trưng của ALPS là
+sự hiện diện của các tế bào T CD4–CD8– TCRαβ+ (2–50%) trong máu của những cá thể bị bệnh. Tăng gammaglobulin máu liên quan đến IgG và IgA cũng thường được quan sát thấy. Hội chứng
+này do khiếm khuyết trong quá trình apoptosis của tế bào lympho qua trung gian Fas gây ra, do đó
+các tế bào này có thể tích tụ và làm trung gian cho hiện tượng tự miễn. Hơn nữa, ALPS có thể dẫn
+đến các bệnh lý ác tính. Hầu hết bệnh nhân mang một đột biến dị hợp tử ở gen mã hóa Fas, đặc
+trưng bởi kiểu di truyền trội và độ thâm nhập thay đổi, tùy thuộc vào bản chất của đột biến. Một thể
+bệnh hiếm gặp và nghiêm trọng với khởi phát sớm có thể được quan sát thấy ở những bệnh nhân
+mang đột biến cả hai alen của Fas, làm suy giảm sâu sắc sự biểu hiện và/hoặc chức năng của protein
+này. Các đột biến Fas-ligand, caspase 10, caspase 8, và đột biến soma của neuroblastoma RAS viral
+oncogene homologue (NRAS) cùng KRAS cũng đã được báo cáo trong một vài trường hợp ALPS. Nhiều trường hợp ALPS vẫn chưa được phân định chính xác ở mức độ phân tử. Gần đây, một thể
+ALPS ưu thế tế bào B đã được phát hiện có liên quan đến đột biến gen protein kinase Cδ. Điều trị
+ALPS về cơ bản dựa trên việc sử dụng các thuốc thúc đẩy apoptosis (proapoptotic drugs), các thuốc
+này cần được dùng thận trọng nhằm tránh độc tính. VIÊM ĐẠI TRÀNG, TỰ MIỄN VÀ SUY GIẢM MIỄN DỊCH TIÊN PHÁT (COLITIS, AUTOIMMUNITY, AND PRIMARY IMMUNODEFICIENCIES)
+Một số PID (hầu hết có liên quan đến tế bào T) có thể gây viêm ruột nặng. Ví dụ điển hình là hội
+chứng rối loạn điều hòa miễn dịch, bệnh đa nội tiết, bệnh ruột liên kết nhiễm sắc thể X
+(immunodysregulation polyendocrinopathy enteropathy X-linked syndrome [IPEX]), đặc trưng bởi
+bệnh ruột viêm lan tỏa, không dung nạp thức ăn, phát ban da, giảm tế bào máu tự miễn và đái tháo
+đường. Hội chứng này do các đột biến mất chức năng ở gen mã hóa yếu tố phiên mã FOXP3 gây ra, yếu tố cần thiết cho việc đạt được chức năng hiệu ứng của các tế bào T điều hòa. Trong hầu hết các
+trường hợp IPEX, các tế bào T điều hòa CD4+CD25+ vắng mặt trong máu. Bệnh lý này có tiên
+lượng xấu và đòi hỏi phải ức chế miễn dịch tích cực. Phương pháp tiếp cận điều trị triệt căn khả dĩ
+duy nhất là HSCT dị ghép (allogeneic HSCT). Các hội chứng giống IPEX (IPEX-like) không có đột
+biến FOXP3 cũng đã được mô tả. Trong một số trường hợp, thiếu hụt CD25 (tiểu đơn vị α của thụ
+thể IL-2) và CD122 (tiểu đơn vị β của thụ thể IL-2) đã được tìm thấy. Khiếm khuyết biểu hiện thụ
+thể IL-2 cũng làm suy giảm sự tăng sinh/chức năng của tế bào điều hòa. Sự thiếu hụt chức năng tế
+bào T này có nghĩa là các bệnh nhân thiếu hụt thụ thể IL-2 cũng có nguy cơ cao bị các bệnh nhiễm
+trùng cơ hội. Đáng chú ý là các bất thường ở tế bào T điều hòa đã được mô tả trong các bối cảnh
+PID khác, chẳng hạn như trong hội chứng Omenn, thiếu hụt STAT5b, thiếu hụt STIM1 (dòng Ca)
+và WAS; những bất thường này có thể giải thích (ít nhất là một phần) cho sự xuất hiện của tình
+trạng viêm và hiện tượng tự miễn. Các đặc điểm tự miễn được quan sát thấy ở một tỷ lệ nhỏ bệnh
+nhân mắc hội chứng DiGeorge có thể có cùng nguyên nhân. Bệnh ruột viêm khởi phát sớm, mức độ
+nặng đã được mô tả ở những bệnh nhân bị thiếu hụt thụ thể IL-10 hoặc IL-10. Các đột biến trội ở
+các gen mã hóa phân tử điều hòa CTLA-4 (CTLA4), các đột biến lặn ở gen mã hóa LRBA (một
+phân tử tham gia vào quá trình tái chế CTLA-4), cũng như đột biến tăng chức năng trội
+của STAT3 gây ra một hội chứng tự miễn và tăng sinh lympho đa diện, thường liên quan đến bệnh
+viêm ruột có thể kết hợp với giảm gammaglobulin máu. Chẩn đoán phân tử là cần thiết trước khi
+tiến hành các liệu pháp nhắm trúng đích phù hợp. Đột biến tăng chức năng của IK2F1 (Ikaros) hoặc
+thiếu hụt BACH2 cũng có thể gây viêm đại tràng với nhiều đặc điểm tự miễn. Một thực thể tự miễn riêng biệt được quan sát thấy trong hội chứng loạn sản ngoại bì nhiễm nấm
+candida và bệnh đa nội tiết tự miễn (autoimmune polyendocrinopathy candidiasis ectodermal
+dysplasia [APECED] syndrome), đặc trưng bởi kiểu di truyền lặn trên nhiễm sắc thể thường. Nó
+bao gồm nhiều biểu hiện tự miễn có thể ảnh hưởng đến các cơ quan đặc nói chung và các tuyến nội
+tiết nói riêng. Nhiễm Candida mạn tính, mức độ nhẹ thường kết hợp với hội chứng này. Bệnh lý
+này là do đột biến ở gen điều hòa tự miễn (autoimmune regulator [AIRE]) và dẫn đến suy giảm sự
+biểu hiện các kháng nguyên bản thân tại tuyến ức bởi các tế bào biểu mô tủy và suy giảm chọn lọc
+âm tính các tế bào T tự phản ứng, dẫn tới các biểu hiện tự miễn. Một sự kết hợp giữa giảm gammaglobulin máu, sản xuất tự kháng thể, mày đay do lạnh hoặc các u
+hạt ở da, hoặc tình trạng tự viêm đã được báo cáo và được gọi là thiếu hụt kháng thể và rối loạn
+điều hòa miễn dịch liên quan đến PLCγ2 (PLCγ2-associated antibody deficiency and immune
+dysregulation [PLAID hoặc APLAID]). KẾT LUẬN (CONCLUSION)
+Sự đa dạng và phức tạp của các biểu hiện lâm sàng của nhiều loại PID khác nhau chỉ ra mạnh mẽ
+rằng việc nâng cao nhận thức về những căn bệnh này là rất quan trọng. Quả thực, chẩn đoán sớm là
+điều cốt yếu để thiết lập một phác đồ điều trị thích hợp. Do đó, những bệnh nhân nghi ngờ mắc PID
+luôn phải được chuyển đến các trung tâm lâm sàng giàu kinh nghiệm có khả năng thực hiện các xét
+nghiệm di truyền và phân tử phù hợp. Một chẩn đoán phân tử chính xác không chỉ cần thiết cho
+việc bắt đầu điều trị phù hợp nhất mà còn quan trọng đối với tư vấn di truyền và chẩn đoán trước
+sinh.
+Một cạm bẫy có thể cản trở việc chẩn đoán là tính biến thiên cao liên quan đến nhiều PID. Biểu
+hiện bệnh biến đổi có thể bắt nguồn từ các hệ quả khác nhau của nhiều đột biến liên quan đến một
+bệnh lý nhất định, như được minh họa bởi WAS và ở mức độ thấp hơn là XLA hoặc thiếu hụt
+CTLA4. Cũng có thể có tác động của các gen biến đổi (modifier genes) (như cũng được nghi ngờ
+trong XLA) và các yếu tố môi trường như nhiễm EBV, vốn có thể là tác nhân kích hoạt chính của
+bệnh trong các tình trạng XLP. Hơn nữa, gần đây người ta đã xác định được rằng các đột biến soma
+trong một gen bị ảnh hưởng có thể làm giảm nhẹ kiểu hình của một số PID tế bào T. Điều này đã
+được mô tả đối với thiếu hụt ADA, SCID liên kết nhiễm sắc thể X, các thiếu hụt RAG, thiếu hụt
+yếu tố điều hòa thiết yếu NF-κB (NF-κB essential modulator [NEMO]), và thường gặp nhất là WAS. Ngược lại, các đột biến soma có thể tạo ra các trạng thái bệnh lý tương tự như PID, như đã được
+báo cáo đối với ALPS. Hội chứng VEXAS đặc trưng bởi tình trạng viêm khởi phát muộn, viêm
+mạch máu nặng và kháng điều trị, cùng với giảm các tế bào máu là do đột biến soma ở gen UBA-1
+liên kết nhiễm sắc thể X gây ra. Cuối cùng, các tự kháng thể trung hòa cytokine có thể giả lập một
+PID, như đã được chỉ ra đối với IFN-γ, IL-6, IL-7 và interferon type I. Nhiều khía cạnh về sinh lý bệnh của các PID vẫn chưa được biết rõ, và các đột biến gen gây bệnh
+vẫn chưa được xác định trong tất cả các trường hợp (như được minh họa bởi CVID và thiếu hụt
+IgA). Tuy nhiên, hiểu biết y khoa của chúng ta về các PID hiện đã đạt đến giai đoạn mà các phương
+pháp tiếp cận dựa trên cơ sở khoa học đối với việc chẩn đoán và điều trị những căn bệnh này có thể
+được triển khai. Chẩn đoán di truyền đã trở thành một bước tiến mang tính cột mốc trong việc chăm
+sóc bệnh nhân PID. Tài liệu tham khảo (References — giữ nguyên văn)
+Abolhassani H et al: Current genetic landscape in common variable immune deficiency. Blood 135:656, 2020. Casanova JL et al: Guidelines for genetic studies in single patients: Lessons from primary immunodeficiencies. J Exp Med 211:2137, 2014. Fischer A: Gene therapy for inborn errors of immunity: Past, present and future. Nat Rev Immunol 23:397, 2023. Holland SM: Chronic granulomatous disease. Hematol Oncol Clin North Am 27:89, viii, 2013. Kwan A et al: Newborn screening for severe combined immunodeficiency in 11 screening programs in the United States. JAMA
+312:729, 2014. Notarangelo LD: Functional T cell immunodeficiencies (with T cells present). Annu Rev Immunol 31:195, 2013. Ochs HD et al (eds): Primary Immunodeficiencies: A Molecular and Genetic Approach. New York, Oxford University Press, 2013. Picard C, Fischer A: Contribution of high-throughput DNA sequencing to the study of primary immunodeficiencies. Eur J Immunol
+44:2854, 2014. Tangye SG et al: Human inborn errors of immunity: 2022 update on the classification from the International Union of Immunological
+Societies Expert Committee. J Clin Immunol 42:1473, 2022. Section 2 Disorders of Immune-Mediated Injury

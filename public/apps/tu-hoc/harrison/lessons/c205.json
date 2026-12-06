@@ -1,0 +1,98 @@
+{
+ "ch": 205,
+ "section": 5,
+ "title_vi": "SARS-CoV-2 và COVID-19",
+ "title_en": "SARS-CoV-2 and COVID-19",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Xác định các yếu tố nguy cơ diễn tiến nặng, thời điểm xét nghiệm chẩn đoán và diễn biến lâm sàng (bao gồm biến chứng huyết khối và COVID kéo dài) của nhiễm SARS-CoV-2.",
+  "Lựa chọn phác đồ điều trị kháng virus ngoại trú (nirmatrelvir-ritonavir, remdesivir), điều trị nội trú ở bệnh nhân cần oxy (remdesivir, dexamethasone, tocilizumab, dự phòng VTE) và dự phòng miễn dịch."
+ ],
+ "read": [
+  {
+   "t": "SARS-CoV-2 (Betacoronavirus pandemicum) gây bệnh COVID-19, khởi phát triệu chứng thường trong vòng 4–5 ngày sau phơi nhiễm và gần như luôn trong vòng 14 ngày. Yếu tố nguy cơ chính của bệnh nặng gồm tuổi cao, BMI tăng cao, nhiều bệnh nền, chưa tiêm chủng, suy giảm miễn dịch và giới tính nam (OR ~1,8). Xét nghiệm chẩn đoán gồm xét nghiệm kháng nguyên và xét nghiệm phân tử, nên thực hiện khi có triệu chứng hô hấp hoặc từ ngày thứ 5 trở đi sau phơi nhiễm nếu không có triệu chứng. Bệnh nhân nặng có thể biểu hiện đáp ứng viêm quá mức (sốt dai dẳng, tổn thương đa cơ quan), đông máu nội mạch rải rác và nguy cơ huyết khối tắc mạch cao; do đó khuyến cáo dự phòng huyết khối tĩnh mạch (VTE) bằng thuốc cho tất cả bệnh nhân nhập viện vì COVID-19."
+  },
+  {
+   "t": "Về điều trị ngoại trú ở bệnh nhân có nguy cơ cao (người lớn tuổi, chưa tiêm chủng, nhiều bệnh nền, suy giảm miễn dịch), tính đến cuối năm 2024 thuốc kháng virus chủ yếu là nirmatrelvir-ritonavir uống càng sớm càng tốt trong vòng 5 ngày từ khi khởi phát triệu chứng (lựa chọn khác là remdesivir 3 liều IV trong 3 ngày). Ở bệnh nhân nhập viện thở oxy lưu lượng thấp, phác đồ chuẩn kết hợp remdesivir (kháng virus) và dexamethasone liều thấp (chống viêm); có thể cân nhắc tocilizumab để điều hòa miễn dịch, xuống thang/ngừng kháng sinh nếu không có bằng chứng bội nhiễm vi khuẩn, và hạn chế/tránh NSAID nếu có thể dù NSAID không liên quan kết cục xấu. COVID kéo dài (Long COVID) là tình trạng mạn tính tồn tại ít nhất 3 tháng sau nhiễm SARS-CoV-2. Năm 2024, FDA cấp EUA cho kháng thể đơn dòng tác dụng kéo dài pemivibart (giới hạn khi tỷ lệ biến thể giảm nhạy cảm toàn quốc ≤90%), trong khi vắc-xin mRNA đã được cập nhật nhắm vào các biến thể Omicron."
+  }
+ ],
+ "points": [
+  {
+   "q": "Thời điểm khuyến cáo làm xét nghiệm COVID-19 sau phơi nhiễm không triệu chứng và cửa sổ khởi phát bệnh điển hình là bao lâu?",
+   "a": "Nếu không có triệu chứng hoạt động, khuyến nghị xét nghiệm từ 5 ngày trở đi sau phơi nhiễm. Bệnh thường khởi phát trong vòng 4–5 ngày sau phơi nhiễm và gần như luôn trong vòng 14 ngày."
+  },
+  {
+   "q": "Nguyên tắc điều trị ngoại trú bằng nirmatrelvir-ritonavir và điều trị nội trú ở bệnh nhân COVID-19 thở oxy lưu lượng thấp là gì?",
+   "a": "Ngoại trú (bệnh nhân nguy cơ cao): nirmatrelvir-ritonavir càng sớm càng tốt trong vòng 5 ngày kể từ khi khởi phát triệu chứng (hoặc remdesivir IV 3 ngày). Nội trú thở oxy lưu lượng thấp: kết hợp remdesivir (kháng virus) + dexamethasone liều thấp (chống viêm), kèm dự phòng VTE bằng thuốc cho mọi bệnh nhân nhập viện."
+  },
+  {
+   "q": "Định nghĩa về mặt thời gian của COVID kéo dài (Long COVID) và các yếu tố nguy cơ nặng của COVID-19?",
+   "a": "Long COVID là tình trạng mạn tính xảy ra sau nhiễm SARS-CoV-2 và hiện diện ít nhất 3 tháng. Yếu tố nguy cơ bệnh nặng gồm tuổi cao (yếu tố chính), BMI tăng cao, giới tính nam (OR ~1,8), chưa tiêm chủng, nhiều bệnh đồng mắc và suy giảm miễn dịch."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một người khỏe mạnh vừa tiếp xúc gần với ca mắc COVID-19 nhưng hiện không có bất kỳ triệu chứng hô hấp nào. Thời điểm nào sau phơi nhiễm được khuyến nghị để xét nghiệm tìm SARS-CoV-2?",
+   "o": [
+    "Ngay trong vòng 6 giờ sau phơi nhiễm",
+    "Từ 5 ngày trở đi sau khi phơi nhiễm",
+    "Sau ít nhất 14 ngày cách ly",
+    "Sau 3 tháng để đánh giá Long COVID"
+   ],
+   "a": 1,
+   "e": "Xét nghiệm tìm COVID-19 được khuyến nghị khi có triệu chứng hô hấp, hoặc từ 5 ngày trở đi sau khi phơi nhiễm nếu không có triệu chứng hoạt động.",
+   "ev": "CHẨN ĐOÁN COVID-19 (DIAGNOSIS OF COVID-19) Xét nghiệm tìm COVID-19 được khuyến nghị trong các giai đoạn có triệu chứng hô hấp, hoặc từ 5 ngày trở đi sau khi phơi nhiễm (5 days or later after exposure) mà không có triệu chứng hoạt động."
+  },
+  {
+   "q": "Một bệnh nhân 72 tuổi đái tháo đường khởi phát triệu chứng COVID-19 nhẹ cách đây 2 ngày và chưa cần nhập viện. Tính đến cuối năm 2024, thuốc kháng virus ngoại trú chủ yếu nào được khuyến cáo và cửa sổ dùng thuốc tối đa là bao lâu?",
+   "o": [
+    "Oseltamivir uống 2 lần/ngày trong 5 ngày",
+    "Dexamethasone liều thấp trong vòng 14 ngày",
+    "Tocilizumab truyền tĩnh mạch trong vòng 48 giờ",
+    "Nirmatrelvir-ritonavir, dùng càng sớm càng tốt trong vòng 5 ngày sau khi khởi phát triệu chứng"
+   ],
+   "a": 3,
+   "e": "Tính đến cuối năm 2024, thuốc kháng virus chủ yếu cho bệnh nhân ngoại trú là nirmatrelvir-ritonavir, dùng càng sớm càng tốt trong vòng 5 ngày sau khởi phát triệu chứng.",
+   "ev": "Tính đến cuối năm 2024, thuốc kháng virus chủ yếu dùng cho bệnh nhân ngoại trú là nirmatrelvir-ritonavir, nên được dùng càng sớm càng tốt và trong vòng 5 ngày sau khi khởi phát triệu chứng."
+  },
+  {
+   "q": "Một bệnh nhân nhập viện vì viêm phổi do COVID-19 cần thở oxy bổ sung lưu lượng thấp. Phác đồ phối hợp thường quy nào được áp dụng cho đối tượng này?",
+   "o": [
+    "Remdesivir (kháng virus) và dexamethasone liều thấp (chống viêm)",
+    "Nirmatrelvir-ritonavir đơn độc và kháng sinh phổ rộng kéo dài",
+    "Pemivibart đơn độc và ngừng mọi thuốc chống đông",
+    "Chỉ chăm sóc hỗ trợ, chống chỉ định corticoid"
+   ],
+   "a": 0,
+   "e": "Bệnh nhân thở oxy bổ sung lưu lượng thấp thường được điều trị bằng remdesivir (kháng virus) và dexamethasone liều thấp (chống viêm).",
+   "ev": "Bệnh nhân thở oxy bổ sung lưu lượng thấp thường được điều trị bằng remdesivir (vì tác dụng kháng virus) và dexamethasone liều thấp (để điều trị chống viêm)."
+  },
+  {
+   "q": "Do nguy cơ cao các biến chứng huyết khối tắc mạch, nhiều chuyên gia khuyến cáo biện pháp nào cho tất cả bệnh nhân nhập viện vì COVID-19?",
+   "o": [
+    "Dự phòng huyết khối tĩnh mạch bằng thuốc",
+    "Đặt lưới lọc tĩnh mạch chủ dưới thường quy",
+    "Dùng NSAID liều cao kéo dài",
+    "Truyền IVIG 400 mg/kg trong 5–10 ngày"
+   ],
+   "a": 0,
+   "e": "Vì nguy cơ đáng kể biến chứng huyết khối tắc mạch, nhiều chuyên gia khuyến cáo dự phòng huyết khối tĩnh mạch bằng thuốc cho tất cả bệnh nhân nhập viện vì COVID-19.",
+   "ev": "Vì có nguy cơ đáng kể các biến chứng huyết khối tắc mạch, nhiều chuyên gia khuyến cáo nên dự phòng huyết khối tĩnh mạch bằng thuốc cho tất cả các bệnh nhân nhập viện vì COVID-19."
+  },
+  {
+   "q": "Theo định nghĩa trong chương, thời gian tồn tại tối thiểu của các triệu chứng/tình trạng sau nhiễm SARS-CoV-2 để xếp vào COVID kéo dài (Long COVID) là bao lâu?",
+   "o": [
+    "Ít nhất 14 ngày",
+    "Ít nhất 4 tuần",
+    "Ít nhất 3 tháng",
+    "Ít nhất 12 tháng"
+   ],
+   "a": 2,
+   "e": "COVID kéo dài (Long COVID) là tình trạng mạn tính xảy ra sau nhiễm SARS-CoV-2 và hiện diện trong ít nhất 3 tháng.",
+   "ev": "COVID kéo dài (Long COVID) là một tình trạng mạn tính xảy ra sau khi nhiễm SARS-CoV-2 và hiện diện trong ít nhất 3 tháng (at least 3 months) với một loạt các triệu chứng hoặc tình trạng có thể cải thiện, xấu đi hoặc đang tiếp diễn."
+  }
+ ],
+ "imgq": []
+}

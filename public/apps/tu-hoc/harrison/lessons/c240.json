@@ -1,0 +1,116 @@
+{
+ "ch": 240,
+ "section": 5,
+ "title_vi": "Bệnh do giun chỉ và các bệnh nhiễm trùng liên quan",
+ "title_en": "Filarial and Related Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nêu bốn loài giun chỉ chính gây bệnh có triệu chứng ở người và cơ chế tổn thương mạn tính hệ bạch huyết.",
+  "Trình bày chiến lược điều trị giun chỉ bạch huyết (DEC, doxycycline) và bệnh mù sông (Onchocerca volvulus với ivermectin)."
+ ],
+ "read": [
+  {
+   "t": "Bệnh giun chỉ hệ bạch huyết (Wuchereria bancrofti, Brugia malayi) và điều trị"
+  },
+  {
+   "t": "Bệnh mù sông (Onchocerca volvulus), Loa loa và chăm sóc biến chứng mạn tính"
+  }
+ ],
+ "points": [
+  {
+   "q": "Bốn loài giun chỉ gây ra hầu hết các bệnh nhiễm giun chỉ có triệu chứng ở người?",
+   "a": "Wuchereria bancrofti, Brugia malayi, Onchocerca volvulus và Loa loa."
+  },
+  {
+   "q": "Chỉ định điều trị DEC ở người nhiễm giun chỉ bạch huyết không tìm thấy microfilaria máu và phối hợp kháng sinh nào có hiệu quả?",
+   "a": "Vì bệnh lý bạch huyết liên quan đến giun trưởng thành, điều trị bằng DEC được khuyến cáo cho người mang giun trưởng thành dù xét nghiệm microfilaria âm tính; bổ sung DEC vào đợt doxycycline 3 tuần cũng có hiệu quả."
+  },
+  {
+   "q": "Tuổi thọ giun trưởng thành Onchocerca volvulus và phương pháp chẩn đoán xác định bệnh mù sông?",
+   "a": "Giun trưởng thành sống trung bình ~9 năm (tối đa tới 18 năm); chẩn đoán bằng phát hiện microfilariae đặc trưng trong các mẩu sinh thiết da (skin snips)."
+  },
+  {
+   "q": "Thuốc hàng đầu điều trị bệnh mù sông (Onchocerciasis) và liều dùng chuẩn?",
+   "a": "Ivermectin uống liều duy nhất 150 μg/kg, dùng hàng năm hoặc nửa năm (hoặc mỗi 3 tháng nhằm giảm ngứa và bệnh lý da); người trưởng thành mù lòa do bệnh có nguy cơ tử vong tăng gấp 3–4 lần."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bốn loài giun chỉ nào là nguyên nhân gây ra hầu hết các bệnh nhiễm giun chỉ có triệu chứng ở người?",
+   "o": [
+    "Wuchereria bancrofti, Brugia malayi, Onchocerca volvulus và Loa loa",
+    "Trichinella spiralis, Toxocara canis, Ascaris và Ancylostoma",
+    "Schistosoma mansoni, Taenia solium, Fasciola và Clonorchis",
+    "Strongyloides, Enterobius, Trichuris và Capillaria"
+   ],
+   "a": 0,
+   "e": "Trong 8 loài giun chỉ nhiễm ở người, 4 loài W. bancrofti, B. malayi, O. volvulus và Loa loa gây hầu hết các ca có triệu chứng.",
+   "ev": "trong số này, bốn loài—Wuchereria bancrofti, Brugia malayi, Onchocerca volvulus, và Loa loa—là nguyên nhân gây ra hầu hết các bệnh nhiễm giun chỉ có triệu chứng."
+  },
+  {
+   "q": "Vì sao vẫn khuyến cáo điều trị diethylcarbamazine (DEC) cho người nhiễm giun chỉ bạch huyết mang giun trưởng thành dù xét nghiệm microfilaria âm tính?",
+   "o": [
+    "Vì DEC chỉ có tác dụng lên ký sinh trùng sốt rét",
+    "Vì microfilaria chỉ sống trong mô não",
+    "Để phòng ngừa suy thận cấp do thuốc",
+    "Bởi vì bệnh lý bạch huyết có liên quan đến sự hiện diện của giun trưởng thành"
+   ],
+   "a": 3,
+   "e": "Tổn thương viêm và tắc nghẽn hệ bạch huyết liên quan trực tiếp đến giun trưởng thành, nên bệnh nhân mang giun trưởng thành có microfilaria âm tính vẫn được chỉ định DEC.",
+   "ev": "Tương tự như vậy, bởi vì bệnh bạch huyết có liên quan đến sự hiện diện của giun trưởng thành, việc điều trị bằng DEC được khuyến cáo cho những người mang giun trưởng thành nhưng có xét nghiệm microfilaria âm tính."
+  },
+  {
+   "q": "Bệnh nhân có biểu hiện mạn tính của bệnh giun chỉ hệ bạch huyết (phù voi) cần được quản lý trọng tâm bằng biện pháp nào?",
+   "o": [
+    "Dùng corticosteroid liều cao kéo dài nhiều năm",
+    "Phẫu thuật cắt cụt chi bị phù ngay lập tức",
+    "Vệ sinh da, phòng ngừa nhiễm trùng vi khuẩn thứ phát và vật lý trị liệu",
+    "Truyền hóa chất độc tế bào toàn thân"
+   ],
+   "a": 2,
+   "e": "Các phác đồ kiểm soát bệnh lý bạch huyết mạn tính nhấn mạnh chăm sóc vệ sinh, phòng bội nhiễm vi khuẩn thứ phát và vật lý trị liệu.",
+   "ev": "Ở những người có các biểu hiện mạn tính của bệnh giun chỉ hệ bạch huyết, các phác đồ điều trị nhấn mạnh vào vệ sinh, phòng ngừa nhiễm trùng vi khuẩn thứ phát và vật lý trị liệu đã được chấp nhận rộng rãi để kiểm soát bệnh tật."
+  },
+  {
+   "q": "Liều lượng và thuốc hàng đầu điều trị bệnh mù sông (Onchocerciasis) nhằm diệt microfilariae và ngăn tổn thương không hồi phục là gì?",
+   "o": [
+    "Ivermectin đường uống liều duy nhất 150 μg/kg (dùng hàng năm hoặc nửa năm)",
+    "Albendazole 400 mg hàng tuần",
+    "Praziquantel 40 mg/kg trong 14 ngày",
+    "Metronidazole 750 mg trong 10 ngày"
+   ],
+   "a": 0,
+   "e": "Ivermectin đường uống liều duy nhất 150 μg/kg (lặp lại hàng năm hoặc 6 tháng/lần) là thuốc hàng đầu điều trị bệnh mù sông.",
+   "ev": "Ivermectin, một lactone đại phân tử bán tổng hợp có hoạt tính chống lại microfilariae, là thuốc hàng đầu để điều trị bệnh mù sông. Thuốc được dùng đường uống với liều duy nhất 150 μg/kg, dùng hàng năm hoặc nử"
+  },
+  {
+   "q": "Tuổi thọ trung bình và tối đa của giun Onchocerca volvulus trưởng thành trong cơ thể người là bao lâu?",
+   "o": [
+    "Trung bình 3 tháng, tối đa 1 năm",
+    "Trung bình ~9 năm, có thể dài tới 18 năm",
+    "Trung bình 1 năm, tối đa 2 năm",
+    "Trung bình 40 năm"
+   ],
+   "a": 1,
+   "e": "Giun O. volvulus trưởng thành sống rất lâu, trung bình ~9 năm và có thể đạt tới 18 năm, do đó đòi hỏi các chương trình điều trị ivermectin lặp lại dài hạn.",
+   "ev": "Tuổi thọ của giun trưởng thành có thể dài tới 18 năm (18 years), với mức trung bình là ~9 năm (~9 years)."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c240_03",
+   "q": "Một bệnh nhân sống gần lưu vực sông có dòng chảy nhanh tại vùng lưu hành xuất hiện ban dạng sẩn ngứa nhiều trên da kèm phì đại hạch bẹn sa xuống theo trọng lực (\"bẹn treo\"). Phương pháp chẩn đoán xác định thường quy nào được sử dụng?",
+   "o": [
+    "Phát hiện các microfilariae đặc trưng trong các mẩu sinh thiết da",
+    "Cấy máu trong môi trường yếm khí",
+    "Soi đờm tìm trứng sán lá",
+    "Chọc dò dịch tủy sống tìm nang ấu trùng"
+   ],
+   "a": 0,
+   "e": "Bệnh mù sông (Onchocerciasis) gây ban dạng sẩn, bệnh lý hạch \"bẹn treo\" và được chẩn đoán bằng cách phát hiện các microfilariae đặc trưng trong các mẩu sinh thiết da (skin snips).",
+   "ev": "Việc chẩn đoán được thực hiện bằng cách phát hiện các microfilariae đặc trưng trong các mẩu sinh thiết da."
+  }
+ ]
+}

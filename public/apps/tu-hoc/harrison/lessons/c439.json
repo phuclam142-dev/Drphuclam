@@ -1,0 +1,102 @@
+{
+ "ch": 439,
+ "section": 13,
+ "title_vi": "Xuất huyết trong não",
+ "title_en": "Intracerebral Hemorrhage",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được vai trò của CT sọ não không cản quang trong chẩn đoán xuất huyết trong não (ICH) và động học lan rộng khối máu tụ theo nguyên nhân.",
+  "Hiểu định hướng kiểm soát huyết áp, bảo vệ đường thở và phương pháp hình ảnh chẩn đoán bệnh mạch máu dạng tinh bột não (CAA)."
+ ],
+ "read": [
+  {
+   "t": "Xuất huyết trong não (ICH) là một thể đột quỵ thường biểu hiện đau đầu nhiều hơn so với đột quỵ thiếu máu cục bộ, nhưng bắt buộc phải chụp hình ảnh não—tiêu chuẩn là CT sọ não không cản quang—để phân biệt. Việc không có thay đổi trạng thái tâm thần hay triệu chứng báo trước ủng hộ chẩn đoán ICH do tăng huyết áp."
+  },
+  {
+   "t": "Hầu hết ICH do tăng huyết áp tiến triển ban đầu trong 30–90 phút, trong khi ICH liên quan thuốc chống đông có thể tiếp tục lan rộng kéo dài tới 24–48 giờ. Xử trí cấp tính ưu tiên kiểm soát huyết áp (nhánh huyết áp thấp hơn cho kết cục cải thiện hơn dù tử vong tương tự) và bảo vệ đường thở; ngoài ra, chụp PET gắn chất đánh dấu kháng thể đặc hiệu giúp phát hiện lắng đọng beta-amyloid trong CAA không xâm lấn."
+  }
+ ],
+ "points": [
+  {
+   "q": "Làm thế nào để phân biệt xuất huyết trong não với đột quỵ thiếu máu cục bộ trong cấp cứu?",
+   "a": "Dù bệnh nhân ICH hay đau đầu hơn, bắt buộc phải chụp hình ảnh não, thường xác định xuất huyết nội sọ trên CT sọ não không cản quang."
+  },
+  {
+   "q": "Sự khác biệt về thời gian tiến triển ban đầu giữa ICH do tăng huyết áp và ICH liên quan thuốc chống đông là gì?",
+   "a": "ICH do tăng huyết áp thường phát triển trong 30–90 phút, còn ICH liên quan chống đông có thể tiến triển kéo dài tới 24–48 giờ."
+  },
+  {
+   "q": "Tác động của chiến lược hạ huyết áp tích cực hơn trong ICH như thế nào?",
+   "a": "Có sự chuyển dịch đáng kể hướng tới cải thiện kết cục chức năng ở nhánh huyết áp thấp hơn, trong khi tỷ lệ tử vong tương tự giữa hai nhóm."
+  },
+  {
+   "q": "Phương pháp không xâm lấn nào giúp hỗ trợ chẩn đoán bệnh mạch máu dạng tinh bột não (CAA)?",
+   "a": "Chụp cắt lớp phát xạ positron (PET) dùng chất đánh dấu đặc hiệu có thể ghi hình các lắng đọng beta-amyloid trong CAA."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong đánh giá đột quỵ cấp tính, phương tiện chẩn đoán hình ảnh thường dùng để xác định xuất huyết trong não (ICH) là gì?",
+   "o": [
+    "Siêu âm động mạch cảnh hai bên",
+    "Chụp cộng hưởng từ phổ (MR spectroscopy)",
+    "Chụp cắt lớp vi tính (CT) sọ não không cản quang",
+    "Chụp X-quang sọ quy ước"
+   ],
+   "a": 2,
+   "e": "Xuất huyết nội sọ thường được xác định nhanh chóng trên phim chụp CT sọ não không cản quang trong đánh giá đột quỵ cấp.",
+   "ev": "Xuất huyết nội sọ thường được xác định trên chụp cắt lớp vi tính (CT) sọ não không cản quang trong quá trình đánh giá đột quỵ cấp tính."
+  },
+  {
+   "q": "Khoảng thời gian tiến triển ban đầu điển hình của xuất huyết trong não do tăng huyết áp so với xuất huyết liên quan thuốc chống đông là bao lâu?",
+   "o": [
+    "Tăng huyết áp: 30–90 phút; liên quan chống đông: có thể kéo dài tới 24–48 giờ",
+    "Tăng huyết áp: 24–48 giờ; liên quan chống đông: kết thúc trong 5 phút",
+    "Cả hai đều luôn ngừng chảy máu hoàn toàn sau 10 phút",
+    "Tăng huyết áp: 7–10 ngày; liên quan chống đông: 1–2 giờ"
+   ],
+   "a": 0,
+   "e": "ICH do tăng huyết áp thường phát triển trong 30–90 phút đầu, còn ICH liên quan thuốc chống đông có thể tiếp tục tiến triển tới 24–48 giờ.",
+   "ev": "Hầu hết các trường hợp ICH do tăng huyết áp ban đầu phát triển trong vòng 30–90 phút, trong khi những trường hợp liên quan đến liệu pháp chống đông có thể tiến triển kéo dài tới 24–48 giờ."
+  },
+  {
+   "q": "Khi đánh giá kết cục giữa chiến lược kiểm soát huyết áp mức thấp hơn so với mức chuẩn ở bệnh nhân ICH, nhận định nào sau đây đúng?",
+   "o": [
+    "Nhánh huyết áp thấp hơn làm tăng gấp ba lần tỷ lệ tử vong",
+    "Nhánh huyết áp thấp hơn cho thấy sự chuyển dịch đáng kể hướng tới cải thiện kết cục, với tỷ lệ tử vong tương tự hai nhóm",
+    "Không có bất kỳ sự thay đổi nào về kết cục hay tử vong",
+    "Chỉ có tác dụng ở bệnh nhân xuất huyết dưới nhện"
+   ],
+   "a": 1,
+   "e": "Dữ liệu cho thấy sự chuyển dịch đáng kể hướng tới cải thiện kết cục ở nhánh huyết áp thấp hơn, dù tỷ lệ tử vong giữa hai nhóm tương đương.",
+   "ev": "Có một sự chuyển dịch đáng kể hướng tới cải thiện kết cục ở nhánh huyết áp thấp hơn, trong khi cả hai nhóm đều có tỷ lệ tử vong tương tự nhau."
+  },
+  {
+   "q": "Đặc điểm lâm sàng nào trước khi khởi phát giúp ủng hộ chẩn đoán ICH do tăng huyết áp là nguyên nhân chính?",
+   "o": [
+    "Sốt cao kéo dài nhiều tuần trước xuất huyết",
+    "Mất thị lực hai mắt tiến triển chậm trong nhiều năm",
+    "Cơn co giật cục bộ tái diễn hàng ngày trong 6 tháng trước đó",
+    "Không có thay đổi trạng thái tâm thần hoặc triệu chứng báo trước nào trước khi xảy ra ICH"
+   ],
+   "a": 3,
+   "e": "Việc không có thay đổi trạng thái tâm thần hay triệu chứng báo trước nào trước khi xảy ra xuất huyết ủng hộ căn nguyên ICH do tăng huyết áp.",
+   "ev": "Việc không có thay đổi trạng thái tâm thần hoặc triệu chứng báo trước nào khác trước khi xảy ra ICH ủng hộ chẩn đoán ICH do tăng huyết áp là căn bệnh chính."
+  },
+  {
+   "q": "Kỹ thuật hình ảnh nào có thể ghi hình các lắng đọng beta-amyloid một cách không xâm lấn để hỗ trợ chẩn đoán bệnh mạch máu dạng tinh bột não (CAA)?",
+   "o": [
+    "Chụp cắt lớp phát xạ positron (PET) sử dụng các chất đánh dấu kháng thể đặc hiệu",
+    "Chụp CT sọ não có tiêm thuốc cản quang tĩnh mạch",
+    "Siêu âm xuyên sọ gắn vi bọt",
+    "Điện não đồ định lượng"
+   ],
+   "a": 0,
+   "e": "PET với chất đánh dấu đặc hiệu có thể phát hiện lắng đọng beta-amyloid trong CAA và hữu ích để chẩn đoán không xâm lấn.",
+   "ev": "Chụp cắt lớp phát xạ positron (PET) có thể ghi hình các lắng đọng beta-amyloid trong CAA bằng cách sử dụng các chất đánh dấu kháng thể đặc hiệu và có thể hữu ích trong việc chẩn đoán CAA một cách không xâm lấn."
+  }
+ ],
+ "imgq": []
+}

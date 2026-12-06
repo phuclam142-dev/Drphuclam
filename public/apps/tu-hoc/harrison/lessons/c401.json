@@ -1,0 +1,98 @@
+{
+ "ch": 401,
+ "section": 12,
+ "title_vi": "Các hội chứng đa tuyến tự miễn",
+ "title_en": "Autoimmune Polyendocrine Syndromes",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được tiêu chuẩn chẩn đoán lâm sàng APS-1, biểu hiện nhiễm nấm candida mạn tính và ý nghĩa của tự kháng thể kháng 21-hydroxylase, 17-hydroxylase.",
+  "Nhận biết được nguy cơ khởi phát cơn suy thượng thận cấp khi dùng ketoconazole ở người suy thượng thận dưới lâm sàng và chu kỳ theo dõi định kỳ."
+ ],
+ "read": [
+  {
+   "t": "Chẩn đoán lâm sàng APS-1 thường được đưa ra khi phát hiện hai trong ba rối loạn thành phần chính ở một bệnh nhân; nhiễm nấm candida mạn tính hầu như luôn hiện diện và đáp ứng kém với điều trị. Kháng thể kháng 21-hydroxylase hoặc 17-hydroxylase giúp xác nhận bệnh Addison hoặc nguy cơ mắc."
+  },
+  {
+   "t": "Cần cảnh giác vì điều trị nhiễm nấm candida da niêm mạc bằng ketoconazole ở người suy thượng thận dưới lâm sàng có thể thúc đẩy cơn suy thượng thận cấp. Tiền sử gia đình bệnh tự miễn đòi hỏi nâng cao nghi ngờ và nên khai thác bệnh sử, khám toàn diện mỗi 1–3 năm."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tiêu chuẩn chẩn đoán lâm sàng của APS-1 và đặc điểm của nhiễm nấm candida mạn tính đi kèm là gì?",
+   "a": "Chẩn đoán APS-1 thường được thiết lập trên lâm sàng khi tìm thấy hai trong ba rối loạn thành phần chính ở một bệnh nhân riêng lẻ; nhiễm nấm candida mạn tính hầu như luôn hiện diện và không đáp ứng tốt với điều trị."
+  },
+  {
+   "q": "Giá trị của xét nghiệm kháng thể kháng 21-hydroxylase và kháng 17-hydroxylase trong APS-1 là gì?",
+   "a": "Sự hiện diện của kháng thể kháng 21-hydroxylase hoặc kháng 17-hydroxylase (phổ biến hơn trong suy thượng thận liên quan APS-1) sẽ xác nhận sự hiện diện hoặc nguy cơ mắc bệnh Addison."
+  },
+  {
+   "q": "Vì sao phải thận trọng với ketoconazole và lịch trình theo dõi bệnh nhân nghi ngờ hội chứng đa tuyến tự miễn như thế nào?",
+   "a": "Điều trị nhiễm nấm candida da niêm mạc bằng ketoconazole ở người suy thượng thận dưới lâm sàng có thể thúc đẩy cơn suy thượng thận cấp. Cần lưu ý tiền sử gia đình bệnh tự miễn và thực hiện khai thác bệnh sử, khám thực thể toàn diện mỗi 1–3 năm."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Chẩn đoán lâm sàng hội chứng đa tuyến tự miễn týp 1 (APS-1) thường được đưa ra dựa trên tiêu chuẩn nào?",
+   "o": [
+    "Chỉ cần có nhiễm nấm candida thoáng qua một lần",
+    "Tìm thấy hai trong ba rối loạn thành phần chính ở một bệnh nhân riêng lẻ",
+    "Phát hiện đơn độc đái tháo đường týp 2 ở người cao tuổi",
+    "Phải có đủ năm rối loạn nội tiết cùng lúc lúc mới sinh"
+   ],
+   "a": 1,
+   "e": "Chẩn đoán APS-1 thường được đưa ra trên lâm sàng khi tìm thấy hai trong ba rối loạn thành phần chính ở một bệnh nhân riêng lẻ.",
+   "ev": "Chẩn đoán Chẩn đoán APS-1 thường được đưa ra trên lâm sàng khi tìm thấy hai trong ba rối loạn thành phần chính ở một bệnh nhân riêng lẻ."
+  },
+  {
+   "q": "Sự hiện diện của tự kháng thể nào giúp xác nhận tình trạng hoặc nguy cơ mắc bệnh Addison trong hội chứng đa tuyến tự miễn?",
+   "o": [
+    "Kháng thể kháng TPO và Tg",
+    "Kháng thể kháng thụ thể TSH (TSI)",
+    "Kháng thể kháng 21-hydroxylase hoặc kháng 17-hydroxylase",
+    "Kháng thể kháng insulin"
+   ],
+   "a": 2,
+   "e": "Kháng thể kháng 21-hydroxylase hoặc kháng 17-hydroxylase xác nhận sự hiện diện hoặc nguy cơ mắc bệnh Addison.",
+   "ev": "Sự hiện diện của kháng thể kháng 21-hydroxylase hoặc kháng thể kháng 17-hydroxylase (có thể được tìm thấy phổ biến hơn trong suy thượng thận liên quan đến APS-1) sẽ xác nhận sự hiện diện hoặc nguy cơ mắc bệnh Addison."
+  },
+  {
+   "q": "Thuốc kháng nấm nào khi dùng điều trị nhiễm nấm candida da niêm mạc ở bệnh nhân suy thượng thận dưới lâm sàng có thể thúc đẩy cơn suy thượng thận cấp?",
+   "o": [
+    "Ketoconazole",
+    "Nystatin bôi tại chỗ",
+    "Terbinafine đường bôi",
+    "Griseofulvin"
+   ],
+   "a": 0,
+   "e": "Việc điều trị nhiễm nấm candida da niêm mạc bằng ketoconazole ở cá thể suy thượng thận dưới lâm sàng có thể thúc đẩy cơn suy thượng thận cấp.",
+   "ev": "Việc điều trị nhiễm nấm candida da niêm mạc bằng ketoconazole ở một cá thể bị suy thượng thận dưới lâm sàng cũng có thể thúc đẩy cơn suy thượng thận cấp."
+  },
+  {
+   "q": "Đặc điểm lâm sàng nào về nhiễm nấm candida đúng trong hội chứng APS-1?",
+   "o": [
+    "Hiếm gặp và tự khỏi hoàn toàn không cần thuốc",
+    "Chỉ xuất hiện khi bệnh nhân đã được thay thế hydrocortisone",
+    "Chỉ xảy ra sau tuổi 60",
+    "Hầu như luôn hiện diện và không đáp ứng tốt với điều trị"
+   ],
+   "a": 3,
+   "e": "Trong APS-1, nhiễm nấm candida mạn tính hầu như luôn hiện diện và không đáp ứng tốt với điều trị.",
+   "ev": "Nhiễm nấm candida mạn tính hầu như luôn hiện diện và không đáp ứng tốt với điều trị."
+  },
+  {
+   "q": "Với cá thể có bệnh thành phần ban đầu hoặc tiền sử gia đình bệnh tự miễn rõ ràng, tần suất khai thác bệnh sử và khám thực thể toàn diện được khuyến cáo là bao lâu?",
+   "o": [
+    "Mỗi 1–3 năm",
+    "Mỗi 1–3 tháng",
+    "Chỉ một lần duy nhất lúc 18 tuổi",
+    "Mỗi 10–15 năm"
+   ],
+   "a": 0,
+   "e": "Tiền sử gia đình có bệnh tự miễn rõ ràng cần làm dấy lên sự nghi ngờ, và khai thác bệnh sử cùng khám thực thể toàn diện cần được thực hiện mỗi 1–3 năm.",
+   "ev": "Tiền sử gia đình có bệnh tự miễn rõ ràng cần làm dấy lên sự nghi ngờ ở một cá thể có chẩn đoán thành phần ban đầu. || Khai thác bệnh sử và khám thực thể toàn diện cần được thực hiện mỗi 1–3 nă"
+  }
+ ],
+ "imgq": []
+}

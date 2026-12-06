@@ -1,0 +1,102 @@
+{
+ "ch": 110,
+ "section": 4,
+ "title_vi": "Bệnh bạch cầu tủy mạn",
+ "title_en": "Chronic Myeloid Leukemia",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Giải thích cơ chế bệnh sinh do gen khảm BCR::ABL1, đặc điểm công thức máu ngoại vi và tiên lượng trước kỷ nguyên TKI trong CML.",
+  "Nắm được tiêu chuẩn đáp ứng di truyền tế bào một phần và đặc điểm ức chế kinase của các thuốc TKI như dasatinib và bosutinib."
+ ],
+ "read": [
+  {
+   "t": "Bệnh bạch cầu tủy mạn (CML) là một tân sinh tế bào gốc tăng sinh tủy tạo máu dòng vô tính, được thúc đẩy bởi gen khảm BCR::ABL1 mã hóa cho một tyrosine kinase hoạt động liên tục. Trước kỷ nguyên thuốc ức chế tyrosine kinase BCR::ABL1 (TKIs), thời gian sống thêm trung vị trong CML với hydroxyurea-busulfan và interferon α là 3–7 năm, và tỷ lệ sống thêm 10 năm chỉ từ 30% trở xuống. Đáng chú ý, nhờ bảo hộ đầy đủ, nguy cơ CML không gia tăng ở nhân viên ngành công nghiệp hạt nhân hoặc bác sĩ X-quang."
+  },
+  {
+   "t": "Trên công thức máu ngoại vi, CML cho thấy sự tạo máu chuyển trái với ưu thế bạch cầu trung tính và sự hiện diện của bạch cầu đũa, tủy bào, hậu tủy bào, tiền tủy bào cùng các nguyên bào (thường ≤5%). Trong theo dõi điều trị, đáp ứng di truyền tế bào một phần được định nghĩa là còn 35% hoặc ít hơn các kỳ giữa dương tính với Ph bằng phân tích di truyền tế bào thường quy. Về dược lý, bên cạnh ABL1, dasatinib và bosutinib còn ức chế họ kinase SRC."
+  }
+ ],
+ "points": [
+  {
+   "q": "Động lực phân tử chính thúc đẩy bệnh bạch cầu tủy mạn (CML) là gì?",
+   "a": "Gen khảm BCR::ABL1 mã hóa cho một tyrosine kinase hoạt động liên tục."
+  },
+  {
+   "q": "Đặc điểm công thức máu ngoại vi điển hình của CML là gì?",
+   "a": "Tạo máu chuyển trái với ưu thế bạch cầu trung tính, có bạch cầu đũa, tủy bào, hậu tủy bào, tiền tủy bào và các nguyên bào (thường ≤5%)."
+  },
+  {
+   "q": "Đáp ứng di truyền tế bào một phần (partial cytogenetic response) trong CML được định nghĩa như thế nào?",
+   "a": "Sự hiện diện của 35% hoặc ít hơn các kỳ giữa dương tính với Ph bằng phân tích di truyền tế bào thường quy."
+  },
+  {
+   "q": "Thời gian sống thêm trung vị và sống thêm 10 năm của CML trước kỷ nguyên TKI (với hydroxyurea-busulfan và interferon α) là bao nhiêu?",
+   "a": "Thời gian sống thêm trung vị là 3–7 năm và tỷ lệ sống thêm 10 năm là 30% hoặc ít hơn."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Gen khảm nào sau đây thúc đẩy bệnh bạch cầu tủy mạn (CML) thông qua mã hóa tyrosine kinase hoạt động liên tục?",
+   "o": [
+    "PML-RARA",
+    "CD41::CD61",
+    "BCR::ABL1",
+    "JAK2::EPO"
+   ],
+   "a": 2,
+   "e": "CML được thúc đẩy bởi gen khảm BCR::ABL1 mã hóa cho một tyrosine kinase hoạt động liên tục.",
+   "ev": "Bệnh được thúc đẩy bởi gen khảm BCR::ABL1 mã hóa cho một tyrosine kinase hoạt động liên tục"
+  },
+  {
+   "q": "Trước kỷ nguyên các thuốc ức chế tyrosine kinase BCR::ABL1 (với hydroxyurea-busulfan và interferon α), tiên lượng sống thêm trong CML như thế nào?",
+   "o": [
+    "Trung vị 10–15 năm và tỷ lệ sống thêm 10 năm >60%",
+    "Trung vị 1–2 năm và tỷ lệ sống thêm 10 năm đạt 50%",
+    "Trung vị dưới 6 tháng và không có bệnh nhân sống quá 3 năm",
+    "Trung vị 3–7 năm và tỷ lệ sống thêm 10 năm là 30% hoặc ít hơn"
+   ],
+   "a": 3,
+   "e": "Trước kỷ nguyên TKIs, thời gian sống thêm trung vị trong CML là 3–7 năm và tỷ lệ sống thêm 10 năm là 30% hoặc ít hơn.",
+   "ev": "Trước kỷ nguyên của các thuốc ức chế tyrosine kinase BCR::ABL1 (TKIs), thời gian sống thêm trung vị trong CML là 3–7 năm, và tỷ lệ sống thêm 10 năm là 30% hoặc ít hơn."
+  },
+  {
+   "q": "Đặc điểm nào phù hợp với công thức máu ngoại vi của bệnh nhân CML?",
+   "o": [
+    "Tạo máu chuyển trái ưu thế bạch cầu trung tính, có đủ các giai đoạn từ bạch cầu đũa đến tiền tủy bào và nguyên bào (thường ≤5%)",
+    "Giảm toàn thể huyết cầu đơn thuần không có tế bào non",
+    "Ưu thế tuyệt đối nguyên bào lympho trưởng thành Burkitt",
+    "Tăng đơn độc hồng cầu mà không kèm bạch cầu hạt chưa trưởng thành"
+   ],
+   "a": 0,
+   "e": "Công thức máu ngoại vi cho thấy tạo máu chuyển trái ưu thế bạch cầu trung tính cùng bạch cầu đũa, tủy bào, hậu tủy bào, tiền tủy bào và nguyên bào (thường ≤5%).",
+   "ev": "Công thức máu ngoại vi cho thấy sự tạo máu chuyển trái với sự ưu thế của bạch cầu trung tính và sự hiện diện của bạch cầu đũa, tủy bào, hậu tủy bào, tiền tủy bào và các nguyên bào (thường ≤5%)."
+  },
+  {
+   "q": "Đáp ứng di truyền tế bào một phần (partial cytogenetic response) trong CML được định nghĩa bằng ngưỡng nào khi phân tích di truyền tế bào thường quy?",
+   "o": [
+    "Hiện diện ≤35% các kỳ giữa dương tính với Ph",
+    "Hiện diện ≤5% các kỳ giữa dương tính với Ph",
+    "Hiện diện ≤50% các kỳ giữa dương tính với Ph",
+    "Hiện diện 0% gen hợp nhất PML-RARA"
+   ],
+   "a": 0,
+   "e": "Đáp ứng di truyền tế bào một phần được định nghĩa là sự hiện diện của 35% hoặc ít hơn các kỳ giữa dương tính với Ph.",
+   "ev": "Đáp ứng di truyền tế bào một phần (partial cytogenetic response) được định nghĩa là sự hiện diện của 35% hoặc ít hơn các kỳ giữa dương tính với Ph bằng phân tích di truyền tế bào thường quy."
+  },
+  {
+   "q": "Nhận định nào sau đây đúng về yếu tố nguy cơ nghề nghiệp đối với CML?",
+   "o": [
+    "Bác sĩ X-quang luôn có nguy cơ CML tăng gấp 10 lần dù được bảo hộ đầy đủ",
+    "Nhờ bảo hộ đầy đủ, nguy cơ CML không gia tăng ở người làm trong ngành công nghiệp hạt nhân hoặc bác sĩ X-quang",
+    "Ngành công nghiệp hạt nhân là nguyên nhân hàng đầu gây ra phần lớn ca CML",
+    "Chỉ nhân viên hạt nhân mới mang gen khảm BCR::ABL1"
+   ],
+   "a": 1,
+   "e": "Nhờ bảo hộ đầy đủ, nguy cơ CML không gia tăng ở cá nhân làm việc trong ngành công nghiệp hạt nhân hoặc ở bác sĩ X-quang.",
+   "ev": "Nhờ vào việc bảo hộ đầy đủ, nguy cơ CML không gia tăng ở những cá nhân làm việc trong ngành công nghiệp hạt nhân hoặc ở các bác sĩ X-quang."
+  }
+ ],
+ "imgq": []
+}

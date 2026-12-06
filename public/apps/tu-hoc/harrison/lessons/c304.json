@@ -1,0 +1,98 @@
+{
+ "ch": 304,
+ "section": 7,
+ "title_vi": "Bệnh phổi mô kẽ (Interstitial Lung Disease)",
+ "title_en": "Interstitial Lung Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận diện bệnh cảnh chung của >200 bệnh lý nhu mô phổi lan tỏa (ILD).",
+  "Phân biệt yếu tố nguy cơ di truyền của xơ phổi vô căn (IPF) và tiên lượng sống còn 5 năm của viêm phổi kẽ không đặc hiệu (NSIP)."
+ ],
+ "read": [
+  {
+   "t": "Bệnh phổi mô kẽ (ILD) bao gồm >200 bệnh lý không đồng nhất ảnh hưởng khoang kẽ giữa biểu mô và nội mô. Hầu hết bệnh nhân biểu hiện khó thở khi gắng sức tiến triển hoặc ho khan dai dẳng."
+  },
+  {
+   "t": "Tiền sử có người thân ruột thịt mắc viêm phổi kẽ vô căn (IIP) là một trong những yếu tố nguy cơ mạnh nhất đối với IPF. NSIP vô căn có tiên lượng tương đối tốt với tỷ lệ sống sót sau 5 năm >80%."
+  }
+ ],
+ "points": [
+  {
+   "q": "Triệu chứng khởi phát thường gặp nhất ở đa số bệnh nhân bệnh phổi mô kẽ (ILD)?",
+   "a": "Khó thở khi gắng sức tiến triển hoặc ho khan dai dẳng."
+  },
+  {
+   "q": "Yếu tố nguy cơ gia đình nào được xem là mạnh nhất đối với xơ phổi vô căn (IPF)?",
+   "a": "Sự hiện diện của một người thân ruột thịt mắc viêm phổi kẽ vô căn (IIP)."
+  },
+  {
+   "q": "Tỷ lệ sống sót sau 5 năm của viêm phổi kẽ không đặc hiệu (NSIP) vô căn là bao nhiêu?",
+   "a": ">80% (thể tế bào chiếm ưu thế có tiên lượng thuận lợi hơn thể xơ hóa)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tỷ lệ sống sót sau 5 năm ở bệnh nhân viêm phổi kẽ không đặc hiệu (NSIP) vô căn đạt khoảng bao nhiêu?",
+   "o": [
+    ">80%",
+    "<10%",
+    "20–30%",
+    "40–50%"
+   ],
+   "a": 0,
+   "e": "NSIP vô căn có tiên lượng tương đối tốt với tỷ lệ sống sót sau 5 năm >80% (thể tế bào tốt hơn thể xơ hóa).",
+   "ev": "NSIP vô căn có tiên lượng tương đối tốt, với tỷ lệ sống sót sau 5 năm >80%"
+  },
+  {
+   "q": "Một trong những yếu tố nguy cơ mạnh nhất đối với bệnh xơ phổi vô căn (IPF) là gì?",
+   "o": [
+    "Tiền sử viêm họng liên cầu lúc nhỏ",
+    "Có người thân ruột thịt mắc viêm phổi kẽ vô căn (IIP)",
+    "Thiếu vitamin C nhẹ",
+    "Sỏi mật không triệu chứng"
+   ],
+   "a": 1,
+   "e": "Hầu hết nghiên cứu gợi ý tiền sử có người thân ruột thịt mắc IIP là yếu tố nguy cơ mạnh nhất của IPF.",
+   "ev": "sự hiện diện của một người thân ruột thịt mắc IIP là một trong những yếu tố nguy cơ mạnh nhất đối với IPF."
+  },
+  {
+   "q": "Hầu hết bệnh nhân mắc bệnh phổi mô kẽ (ILD) đến khám với hai triệu chứng cơ năng điển hình nào?",
+   "o": [
+    "Khạc đờm mủ hôi thối từng đợt",
+    "Ho ra máu ồ ạt và đau ngực kiểu màng phổi cấp",
+    "Khó thở khi gắng sức tiến triển hoặc ho khan dai dẳng",
+    "Khó nuốt và ợ chua"
+   ],
+   "a": 2,
+   "e": "Bất kể sự đa dạng của >200 thể ILD, đa số bệnh nhân biểu hiện khó thở khi gắng sức tiến triển hoặc ho khan dai dẳng.",
+   "ev": "sẽ đến khám y tế với các lời khai về tình trạng khó thở khi gắng sức tiến triển hoặc ho khan dai dẳng."
+  },
+  {
+   "q": "Đặc điểm dịch tễ phổ biến của bệnh xơ phổi vô căn (IPF) là gì?",
+   "o": [
+    "Thường chẩn đoán ở thập niên thứ 5–6, nam nhiều hơn nữ, thường liên quan hút thuốc/phơi nhiễm môi trường",
+    "Chỉ gặp ở trẻ em dưới 10 tuổi",
+    "Nữ giới mắc nhiều gấp 10 lần nam giới",
+    "Luôn tự thoái lui sau 1 tháng"
+   ],
+   "a": 0,
+   "e": "IPF thường gặp ở người lớn tuổi (thập niên 5–6), nam ưu thế hơn nữ và liên quan hút thuốc lá.",
+   "ev": "IPF thường được chẩn đoán ở thập niên thứ năm hoặc thứ sáu của cuộc đời, ảnh hưởng đến nam giới nhiều hơn nữ giới"
+  },
+  {
+   "q": "Trong nhóm NSIP vô căn, phân nhóm mô bệnh học nào có tiên lượng thuận lợi hơn?",
+   "o": [
+    "Hình thái hoại tử bã đậu",
+    "Hình thái NSIP thể xơ hóa lan tỏa",
+    "Hình thái UIP tổ ong giai đoạn cuối",
+    "Hình thái NSIP thể tế bào chiếm ưu thế"
+   ],
+   "a": 3,
+   "e": "Bệnh nhân NSIP thể tế bào chiếm ưu thế có tiên lượng thuận lợi hơn thể xơ hóa.",
+   "ev": "bệnh nhân có hình thái NSIP thể tế bào chiếm ưu thế có tiên lượng thuận lợi hơn so với những người có hình thái NSIP thể xơ hóa."
+  }
+ ],
+ "imgq": []
+}

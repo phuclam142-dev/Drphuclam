@@ -1,0 +1,102 @@
+{
+ "ch": 265,
+ "section": 6,
+ "title_vi": "Suy tim: Điều trị",
+ "title_en": "Heart Failure: Management",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày nguyên tắc điều trị nội khoa tối ưu cho HFrEF và định hướng điều trị cho HFmrEF, HFpEF.",
+  "Phân tích kết quả các thử nghiệm và liệu pháp quan trọng trong suy tim cấp mất bù (CARRESS-HF, levosimendan) cũng như lưu ý khi dùng digoxin."
+ ],
+ "read": [
+  {
+   "t": "Điều trị HFrEF mạn tính có triệu chứng dựa trên phối hợp tứ trụ tác động lên hệ thần kinh - nội tiết gồm thuốc ức chế hệ RAAS (ACEI/ARB), thuốc chẹn beta, thuốc đối kháng thụ thể mineralocorticoid (MRA), thuốc ức chế neprilysin (ARNI: sacubitril-valsartan, vượt trội so với enalapril trong PARADIGM-HF) và thuốc ức chế SGLT-2, kết hợp thiết bị (CRT, ICD) khi có chỉ định."
+  },
+  {
+   "t": "Đối với HFmrEF (LVEF 41–49%) thường khuyến cáo liệu pháp tương tự HFrEF, trong khi các thử nghiệm thuốc chẹn RAAS, digoxin, chẹn beta và ức chế neprilysin ở HFpEF (LVEF ≥50%) chưa chứng minh giảm tử vong một cách kết luận. Trong suy tim cấp mất bù có hội chứng tim thận (CARRESS-HF), siêu lọc (UF) giảm cân tương tự thuốc theo từng bước (~5,5 kg) nhưng làm tăng creatinine huyết thanh."
+  }
+ ],
+ "points": [
+  {
+   "q": "Ngưỡng LVEF phân định HFmrEF và HFpEF theo chương này là gì?",
+   "a": "HFmrEF có phân suất tống máu thất trái LVEF 41–49%, còn HFpEF có LVEF ≥50%; nhiều khuyến cáo điều trị HFmrEF tương tự như HFrEF."
+  },
+  {
+   "q": "Vai trò của ARNI (sacubitril-valsartan) và MRA trong điều trị HFrEF là gì?",
+   "a": "Trong thử nghiệm PARADIGM-HF, sacubitril-valsartan làm giảm tử vong tim mạch, tử vong toàn bộ và nhập viện do suy tim so với enalapril; việc bổ sung MRA vào ACEI/ARB và chẹn beta ở bệnh nhân HFrEF NYHA II–IV giúp giảm thêm bệnh tật và tử vong."
+  },
+  {
+   "q": "Kết quả thử nghiệm CARRESS-HF so sánh siêu lọc (UF) với chăm sóc bằng thuốc theo từng bước ở bệnh nhân ADHF là gì?",
+   "a": "Ở 188 bệnh nhân ADHF có suy thận nặng lên, tại thời điểm 96 giờ cả hai nhóm sụt cân tương tự (~5,5 kg), nhưng nhóm UF bị tăng creatinine huyết thanh."
+  },
+  {
+   "q": "Lưu ý quan trọng về giới tính khi điều trị digoxin và cơ chế của levosimendan?",
+   "a": "Điều trị digoxin dẫn đến tỷ lệ tử vong và nhập viện ở phụ nữ cao hơn so với nam giới. Levosimendan là chất làm tăng nhạy cảm canxi vừa tăng co bóp vừa ức chế PDE-3 gây giãn mạch."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Phân nhóm suy tim với phân suất tống máu giảm nhẹ (HFmrEF) tương ứng với khoảng LVEF nào?",
+   "o": [
+    "LVEF ≤35%",
+    "LVEF 41–49%",
+    "LVEF ≤40%",
+    "LVEF ≥50%"
+   ],
+   "a": 1,
+   "e": "HFmrEF được định nghĩa khi LVEF 41–49%, còn HFpEF là khi LVEF ≥50%.",
+   "ev": "suy tim mạn tính có triệu chứng với phân suất tống máu giảm nhẹ (HFmrEF; LVEF 41–49%) hoặc bảo tồn (HFpEF; LVEF ≥50%)"
+  },
+  {
+   "q": "Trong thử nghiệm PARADIGM-HF ở bệnh nhân HFrEF, sacubitril-valsartan được so sánh trực tiếp với thuốc nào và đạt kết quả gì?",
+   "o": [
+    "So với enalapril; giảm tử vong tim mạch, tử vong toàn bộ và nhập viện do suy tim",
+    "So với metoprolol; chỉ cải thiện triệu chứng mà không giảm tử vong",
+    "So với furosemide; giảm nguy cơ tăng kali máu nặng",
+    "So với digoxin; chỉ giảm tỷ lệ rung nhĩ mới khởi phát"
+   ],
+   "a": 0,
+   "e": "Sacubitril-valsartan vượt trội enalapril trong PARADIGM-HF về giảm tử vong do tim mạch, tử vong toàn bộ và nhập viện do suy tim.",
+   "ev": "Việc ức chế phối hợp thụ thể angiotensin-neprilysin (ARNI) bằng sacubitril-valsartan đã làm giảm tử vong do tim mạch, tử vong toàn bộ và nhập viện do suy tim so với enalapril ở những bệnh nhân HFrEF được phân ngẫu nhiên trong thử nghiệm PARADIGM-HF."
+  },
+  {
+   "q": "Trong thử nghiệm CARRESS-HF trên 188 bệnh nhân ADHF có suy thận nặng lên, kết quả tại thời điểm 96 giờ cho thấy điều gì ở nhóm siêu lọc (UF)?",
+   "o": [
+    "Giảm cân vượt trội (~12 kg) và cải thiện creatinine huyết thanh",
+    "Không giảm cân nhưng giảm 50% tỷ lệ tử vong nội viện",
+    "Sụt cân tương tự nhóm dùng thuốc (~5,5 kg) nhưng có sự gia tăng creatinine huyết thanh",
+    "Giảm creatinine huyết thanh rõ rệt hơn nhóm chăm sóc bằng thuốc"
+   ],
+   "a": 2,
+   "e": "Dù hai nhóm đạt mức sụt cân tương đương (~5,5 kg) sau 96 giờ, nhóm siêu lọc (UF) ghi nhận tăng creatinine huyết thanh.",
+   "ev": "Mặc dù sự sụt cân tương tự xảy ra ở cả hai nhóm (~5,5 kg), có sự gia tăng creatinine huyết thanh ở những bệnh nhân được phân bổ vào nhóm UF."
+  },
+  {
+   "q": "Nhận định nào đúng về thuốc đối kháng thụ thể mineralocorticoid (MRA) ở bệnh nhân HFrEF có triệu chứng (NYHA II–IV)?",
+   "o": [
+    "Chỉ dùng khi phân suất tống máu ≥50%",
+    "Chống chỉ định phối hợp với ACEI/ARB và chẹn beta",
+    "Chỉ có tác dụng lợi tiểu nhẹ, không cải thiện tiên lượng",
+    "Bổ sung vào ACEI/ARB và chẹn beta giúp giảm thêm tỷ lệ bệnh tật và tử vong"
+   ],
+   "a": 3,
+   "e": "MRA là một trụ cột trong điều trị HFrEF NYHA II–IV giúp giảm thêm bệnh tật và tử vong khi phối hợp cùng ACEI/ARB và chẹn beta.",
+   "ev": "Việc bổ sung các thuốc đối kháng thụ thể mineralocorticoid vào điều trị bằng ACEI/ARB và thuốc chẹn beta ở bệnh nhân HFrEF có triệu chứng (phân độ NYHA II–IV) có liên quan đến việc giảm thêm tỷ lệ bệnh tật và tử vong."
+  },
+  {
+   "q": "Đặc điểm dược lý của levosimendan và lưu ý về digoxin được đề cập trong chương là gì?",
+   "o": [
+    "Levosimendan làm tăng nhạy cảm canxi và ức chế PDE-3 gây giãn mạch; digoxin liên quan tử vong và nhập viện ở phụ nữ cao hơn nam giới",
+    "Levosimendan chẹn kênh canxi; digoxin làm giảm tử vong ở nữ giới hơn nam giới",
+    "Levosimendan chỉ dùng đường uống trong HFpEF; digoxin ưu tiên hàng đầu trong sốc tim",
+    "Levosimendan là thuốc đối kháng vasopressin; digoxin không ảnh hưởng đến nhập viện"
+   ],
+   "a": 0,
+   "e": "Levosimendan làm tăng nhạy cảm canxi kèm ức chế PDE-3 gây giãn mạch; digoxin liên quan tỷ lệ tử vong và nhập viện ở nữ cao hơn nam.",
+   "ev": "Levosimendan là một chất làm tăng nhạy cảm canxi cung cấp hoạt tính tăng co bóp nhưng cũng sở hữu các đặc tính ức chế phosphodiesterase-3 gây giãn mạch."
+  }
+ ],
+ "imgq": []
+}

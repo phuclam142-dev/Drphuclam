@@ -1,0 +1,102 @@
+{
+ "ch": 255,
+ "section": 6,
+ "title_vi": "Nhịp nhanh nhĩ ổ khu trú",
+ "title_en": "Focal Atrial Tachycardia",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được ba cơ chế bệnh sinh và tỷ lệ gặp của nhịp nhanh nhĩ (AT) ổ khu trú trong nhóm PSVT.",
+  "Hiểu nguyên tắc điều trị AT (chỉ định theo triệu chứng, đáp ứng adenosine, thuốc kiểm soát tần số) và vấn đề chống đông lâu dài."
+ ],
+ "read": [
+  {
+   "t": "Nhịp nhanh nhĩ (AT) ổ khu trú khởi phát từ một ổ khu trú trong nhĩ thông qua 3 cơ chế: tính tự động bất thường, hoạt động khởi kích hoặc vòng vào lại nhỏ trong mô nhĩ bệnh lý; chiếm khoảng 10% các trường hợp PSVT chuyển đến triệt đốt bằng catheter."
+  },
+  {
+   "t": "Không khuyến cáo điều trị AT không kéo dài, không triệu chứng. Một số cơn AT có thể cắt cơn bằng adenosine (phù hợp cơ chế hoạt động khởi kích); thuốc chẹn beta và chẹn kênh canxi giúp làm chậm tần số thất nhờ tăng blốc AV. Dù AT thường là tiền thân của rung nhĩ/cuồng nhĩ, chỉ định chống đông lâu dài vẫn chưa rõ và không coi là tương đương."
+  }
+ ],
+ "points": [
+  {
+   "q": "Ba cơ chế bệnh sinh tiềm ẩn của nhịp nhanh nhĩ (AT) ổ khu trú là gì?",
+   "a": "Tính tự động bất thường, tính tự động do hoạt động khởi kích, hoặc một vòng vào lại nhỏ trong mô tâm nhĩ bị bệnh lý."
+  },
+  {
+   "q": "AT ổ khu trú chiếm tỷ lệ bao nhiêu trong các trường hợp PSVT được chuyển đến triệt đốt?",
+   "a": "Chiếm khoảng 10% (~10%) các trường hợp nhịp nhanh trên thất kịch phát (PSVTs) chuyển đến triệt đốt bằng catheter."
+  },
+  {
+   "q": "Khi nào cần hoặc không cần điều trị AT? Vai trò của thuốc chẹn nút AV và adenosine?",
+   "a": "Không khuyến cáo điều trị AT không kéo dài, không triệu chứng. AT/ngoại vị nhĩ có triệu chứng cần điều trị; thuốc chẹn beta và chẹn kênh canxi làm chậm tần số thất nhờ tăng blốc AV; một số cơn AT cắt cơn được với adenosine (gợi ý hoạt động khởi kích)."
+  },
+  {
+   "q": "Chỉ định dùng thuốc chống đông lâu dài ở bệnh nhân AT ổ khu trú có tương đương với rung nhĩ không?",
+   "a": "Không. Dù AT thường là tiền thân của rung nhĩ hoặc cuồng nhĩ, nguy cơ đột quỵ liên quan và chỉ định chống đông lâu dài vẫn chưa rõ ràng và không được coi là tương đương."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ba cơ chế bệnh sinh tiềm ẩn của nhịp nhanh nhĩ (AT) ổ khu trú bao gồm các cơ chế nào?",
+   "o": [
+    "Tính tự động bất thường, hoạt động khởi kích, hoặc vòng vào lại nhỏ trong mô tâm nhĩ bệnh lý",
+    "Chỉ duy nhất vòng vào lại lớn quanh van ba lá",
+    "Dẫn truyền xuôi qua đường phụ Kent và chậm nút xoang",
+    "Tái cực sớm toàn thể và xoắn đỉnh"
+   ],
+   "a": 0,
+   "e": "Các cơ chế bệnh sinh tiềm ẩn của AT ổ khu trú gồm tính tự động bất thường, tính tự động do hoạt động khởi kích, hoặc một vòng vào lại nhỏ trong mô tâm nhĩ bị bệnh lý.",
+   "ev": "Các cơ chế bệnh sinh tiềm ẩn của nhịp nhanh nhĩ (atrial tachycardia - AT) ổ khu trú bao gồm tính tự động bất thường, tính tự động do hoạt động khởi kích, hoặc một vòng vào lại nhỏ trong mô tâm nhĩ bị bệnh lý."
+  },
+  {
+   "q": "Nhịp nhanh nhĩ ổ khu trú chiếm khoảng bao nhiêu phần trăm các trường hợp PSVT được chuyển đến để triệt đốt bằng catheter?",
+   "o": [
+    "Khoảng 10%",
+    "Khoảng 1%",
+    "Khoảng 45%",
+    "Khoảng 75%"
+   ],
+   "a": 0,
+   "e": "AT ổ khu trú chiếm khoảng 10% các trường hợp PSVT ở những bệnh nhân được chuyển đến để triệt đốt bằng catheter.",
+   "ev": "AT ổ khu trú chiếm khoảng 10% (~10%) các trường hợp nhịp nhanh trên thất kịch phát (PSVTs) ở những bệnh nhân được chuyển đến để triệt đốt bằng catheter."
+  },
+  {
+   "q": "Khi một cơn AT ổ khu trú bị cắt cơn bằng liều adenosine thích hợp, điều này phù hợp với cơ chế nào?",
+   "o": [
+    "Hoại tử hoàn toàn nút nhĩ thất",
+    "Cơ chế hoạt động khởi kích",
+    "Tổn thương xơ hóa động mạch nút xoang",
+    "Vòng vào lại lớn phụ thuộc eo nhĩ-tĩnh mạch chủ"
+   ],
+   "a": 1,
+   "e": "Một số cơn AT bị cắt cơn với liều adenosine thích hợp, phù hợp với cơ chế hoạt động khởi kích.",
+   "ev": "Một số cơn AT bị cắt cơn với một liều adenosine thích hợp, phù hợp với cơ chế hoạt động khởi kích."
+  },
+  {
+   "q": "Thái độ điều trị nào đúng đối với AT không kéo dài, không triệu chứng phát hiện trên theo dõi ECG?",
+   "o": [
+    "Đặt máy tạo nhịp vĩnh viễn dự phòng",
+    "Bắt buộc khởi trị amiodarone kéo dài",
+    "Sốc điện chuyển nhịp đồng bộ ngay",
+    "Không khuyến cáo điều trị"
+   ],
+   "a": 3,
+   "e": "Điều trị không được khuyến cáo cho AT không kéo dài, không triệu chứng được xác định trên theo dõi ECG.",
+   "ev": "điều trị không được khuyến cáo cho AT không kéo dài, không triệu chứng được xác định trên theo dõi ECG."
+  },
+  {
+   "q": "Nhận định nào đúng về nguy cơ đột quỵ và chỉ định thuốc chống đông lâu dài trong nhịp nhanh nhĩ (AT)?",
+   "o": [
+    "Chỉ định chống đông lâu dài hoàn toàn tương đương rung nhĩ ở mọi trường hợp",
+    "Chống chỉ định dùng thuốc chống đông kể cả khi kèm rung nhĩ",
+    "Dù AT thường là tiền thân của rung nhĩ hoặc cuồng nhĩ, chỉ định chống đông lâu dài vẫn chưa rõ ràng và không được coi là tương đương",
+    "AT làm giảm nguy cơ đột quỵ xuống bằng không"
+   ],
+   "a": 2,
+   "e": "Mặc dù AT thường là tiền thân của rung nhĩ hoặc cuồng nhĩ, nguy cơ đột quỵ liên quan và chỉ định chống đông lâu dài vẫn chưa rõ ràng nhưng không được coi là tương đương.",
+   "ev": "Mặc dù AT thường là tiền thân của rung nhĩ hoặc cuồng nhĩ, nguy cơ đột quỵ liên quan và do đó chỉ định chống đông lâu dài vẫn chưa rõ ràng nhưng không được coi là tương đương."
+  }
+ ],
+ "imgq": []
+}

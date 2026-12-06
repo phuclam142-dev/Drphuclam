@@ -1,0 +1,102 @@
+{
+ "ch": 253,
+ "section": 6,
+ "title_vi": "Tiếp cận rối loạn nhịp nhanh trên thất",
+ "title_en": "Approach to Supraventricular Arrhythmias",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu định nghĩa rối loạn nhịp trên thất (SVT) và nguyên tắc chẩn đoán cần ghi ECG tại thời điểm có triệu chứng.",
+  "Nắm được trình tự tiếp cận ban đầu: loại trừ nhịp nhanh xoang, phân tầng cấp cứu huyết động và lưu ý đặc tính đáp ứng adenosine."
+ ],
+ "read": [
+  {
+   "t": "Rối loạn nhịp trên thất (SVT) là các nhịp bất thường bắt nguồn phía trên mức tâm thất (tâm nhĩ và bộ nối AV). Hầu hết SVT không triệu chứng không cần điều trị hay thăm dò sâu hơn; chẩn đoán đòi hỏi ghi được ECG ngay tại thời điểm xuất hiện triệu chứng."
+  },
+  {
+   "t": "Bước đầu tiên trong chẩn đoán SVT là xem xét khả năng nhịp nhanh xoang. Nếu cơn nhịp nhanh không phải nhịp nhanh xoang, cần đánh giá ngay dấu hiệu mất ổn định (tụt huyết áp, suy giảm ý thức, đau thắt ngực, suy tim) để điều trị cấp cứu. Lưu ý một số cơn nhịp nhanh nhĩ có thể cắt cơn bằng adenosine."
+  }
+ ],
+ "points": [
+  {
+   "q": "Yêu cầu cốt lõi để chẩn đoán xác định rối loạn nhịp nhanh trên thất (SVT) là gì?",
+   "a": "Đòi hỏi phải ghi được điện tâm đồ (ECG) tại thời điểm bệnh nhân xuất hiện triệu chứng; hầu hết SVT không có triệu chứng không cần điều trị hay đánh giá sâu."
+  },
+  {
+   "q": "Bước đầu tiên trong quy trình chẩn đoán phân biệt SVT là gì?",
+   "a": "Xem xét khả năng nhịp nhanh xoang trước tiên; nếu rối loạn nhịp đang diễn ra không phải nhịp nhanh xoang thì đánh giá mức độ cấp thiết cần cắt cơn hay làm chậm tần số tim."
+  },
+  {
+   "q": "Khi nhịp nhanh nhĩ bị cắt cơn bởi adenosine, có thể loại trừ chẩn đoán nhịp nhanh nhĩ không?",
+   "a": "Không. Có một số cơn nhịp nhanh nhĩ nhạy cảm với adenosine, nên việc cắt cơn SVT bằng adenosine không loại trừ được chẩn đoán nhịp nhanh nhĩ."
+  },
+  {
+   "q": "Những biểu hiện lâm sàng nào ở bệnh nhân SVT đòi hỏi phải điều trị ngay lập tức?",
+   "a": "Tụt huyết áp, suy giảm ý thức, đau thắt ngực hoặc suy tim."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Điều kiện tiên quyết để thiết lập chẩn đoán rối loạn nhịp nhanh trên thất (SVT) là gì?",
+   "o": [
+    "Chụp MRI tim có cản quang cho mọi trường hợp hồi hộp",
+    "Nghiệm pháp bàn nghiêng dương tính",
+    "Có được bản ghi ECG tại thời điểm bệnh nhân xuất hiện triệu chứng",
+    "Định lượng troponin I huyết thanh tăng cao"
+   ],
+   "a": 2,
+   "e": "Chẩn đoán SVT đòi hỏi phải ghi được ECG tại thời điểm xuất hiện triệu chứng; khi rối loạn nhịp đang diễn ra lúc ghi hình, ECG thường xác lập hoặc gợi ý chẩn đoán.",
+   "ev": "Chẩn đoán SVT đòi hỏi phải có được ECG tại thời điểm xuất hiện triệu chứng"
+  },
+  {
+   "q": "Bước đầu tiên cần xem xét trong quy trình chẩn đoán một bệnh nhân nghi ngờ SVT là gì?",
+   "o": [
+    "Chỉ định cấy máy khử rung tim dự phòng",
+    "Xem xét khả năng nhịp nhanh xoang",
+    "Truyền amiodarone tĩnh mạch ngay lập tức",
+    "Làm thăm dò điện sinh lý xâm lấn trước khi đo ECG"
+   ],
+   "a": 1,
+   "e": "Bước đầu tiên trong chẩn đoán SVT là xem xét khả năng nhịp nhanh xoang.",
+   "ev": "Bước đầu tiên trong chẩn đoán SVT là xem xét khả năng nhịp nhanh xoang."
+  },
+  {
+   "q": "Nhận định nào đúng về giá trị chẩn đoán của nghiệm pháp adenosine trong SVT?",
+   "o": [
+    "Cắt cơn thành công bằng adenosine chứng tỏ chắc chắn 100% là AVNRT và loại trừ nhịp nhanh nhĩ",
+    "Adenosine chống chỉ định tuyệt đối trong mọi SVT phức bộ hẹp",
+    "Adenosine chỉ cắt được rung nhĩ mạn tính",
+    "Cắt cơn SVT bằng adenosine không loại trừ khả năng nhịp nhanh nhĩ vì một số cơn nhịp nhanh nhĩ nhạy cảm với adenosine"
+   ],
+   "a": 3,
+   "e": "Có một số cơn nhịp nhanh nhĩ nhạy cảm với adenosine, do đó việc cắt cơn SVT bằng adenosine không loại trừ chẩn đoán tiềm năng này.",
+   "ev": "Có một số cơn nhịp nhanh nhĩ nhạy cảm với adenosine, và do đó, việc cắt cơn SVT bằng adenosine không loại trừ chẩn đoán tiềm năng này."
+  },
+  {
+   "q": "Những biểu hiện lâm sàng nào ở bệnh nhân rối loạn nhịp trên thất đòi hỏi phải điều trị ngay lập tức?",
+   "o": [
+    "Tụt huyết áp, suy giảm ý thức, đau thắt ngực hoặc suy tim",
+    "Chỉ khi tần số tim từ 105–110 nhịp/phút không triệu chứng",
+    "Chỉ khi có ngoại tâm thu nhĩ rải rác ban đêm",
+    "Khi bệnh nhân cảm thấy lo âu nhẹ nhưng huyết áp ổn định"
+   ],
+   "a": 0,
+   "e": "Các rối loạn nhịp gây tụt huyết áp, suy giảm ý thức, đau thắt ngực hoặc suy tim cần phải được điều trị ngay lập tức, định hướng theo loại rối loạn nhịp.",
+   "ev": "Các rối loạn nhịp gây tụt huyết áp, suy giảm ý thức, đau thắt ngực hoặc suy tim cần phải được điều trị ngay lập tức, được định hướng bởi loại rối loạn nhịp tim."
+  },
+  {
+   "q": "Thái độ xử trí chung đối với hầu hết các rối loạn nhịp trên thất không có triệu chứng là gì?",
+   "o": [
+    "Không cần điều trị hoặc đánh giá sâu hơn",
+    "Điều trị duy trì bằng flecainide suốt đời",
+    "Triệt đốt bằng catheter dự phòng thường quy",
+    "Sốc điện chuyển nhịp đồng bộ chủ động"
+   ],
+   "a": 0,
+   "e": "Hầu hết các rối loạn nhịp trên thất không có triệu chứng không cần điều trị hoặc đánh giá sâu hơn.",
+   "ev": "Hầu hết các rối loạn nhịp trên thất không có triệu chứng không cần điều trị hoặc đánh giá sâu hơn."
+  }
+ ],
+ "imgq": []
+}

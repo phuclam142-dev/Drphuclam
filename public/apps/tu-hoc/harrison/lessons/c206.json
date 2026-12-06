@@ -1,0 +1,98 @@
+{
+ "ch": 206,
+ "section": 5,
+ "title_vi": "Bệnh cúm",
+ "title_en": "Influenza",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân tích đặc điểm dịch tễ học của các chủng cúm A (H1N1, H3N2, H5N1), cơ chế chuyển dịch kháng nguyên gây đại dịch, cùng các biến chứng hô hấp và ngoài phổi (viêm cơ, hội chứng Reye).",
+  "Trình bày chỉ định tiêm chủng vắc-xin cúm hàng năm và lựa chọn các nhóm thuốc kháng virus (ức chế neuraminidase: oseltamivir, zanamivir, peramivir; ức chế endonuclease: baloxavir)."
+ ],
+ "read": [
+  {
+   "t": "Bệnh cúm do các orthomyxovirus gây ra, đặc trưng bởi bệnh hô hấp cấp kèm sốt, mệt mỏi, đau cơ. Đại dịch cúm A nặng nhất lịch sử diễn ra năm 1918 (H1N1, ~50 triệu tử vong, gây tử vong cao bất thường ở người trẻ khỏe và trẻ nhũ nhi). Tất cả các đợt dịch cúm A hàng năm trong 50 năm qua đều do H1N1 và/hoặc H3N2 gây ra, trong khi cúm gia cầm H5N1 (xuất hiện ở Hồng Kông năm 1996) có tỷ lệ tử vong gần 50% khi lây từ gia cầm nhưng lây truyền người–người kém. Virus cúm A có khả năng gây đại dịch đặc biệt sau sự chuyển dịch kháng nguyên (antigenic shift). Biến chứng phổ biến nhất là viêm phổi (đói khí tiến triển, thâm nhiễm lan tỏa/đông đặc X-quang); biến chứng ngoài phổi thường gặp nhất là viêm cơ (hay gặp ở cúm B, gây đau cơ dữ dội, tăng CPK, myoglobin niệu có thể suy thận), còn hội chứng Reye liên quan chặt chẽ với dùng aspirin ở trẻ em/thanh thiếu niên mắc cúm (đặc biệt cúm B)."
+  },
+  {
+   "t": "Chẩn đoán lâm sàng dựa vào bệnh hô hấp cấp có sốt trong mùa lưu hành đỉnh điểm và khẳng định bằng xét nghiệm chẩn đoán nhanh hoặc phân tử; đáp ứng miễn dịch thường thanh thải virus sau 8–10 ngày kể từ khi tiếp xúc. Tại Hoa Kỳ, tiêm chủng cúm định kỳ hàng năm được khuyến cáo cho mọi người từ 6 tháng tuổi trở lên (≥6 months); ở trẻ em, tiêm vắc-xin ước tính làm giảm 74% nhập ICU và 65% tử vong. Điều trị kháng virus hiệu quả nhất khi dùng sớm: nhóm ức chế neuraminidase gồm oseltamivir uống (5 ngày, 2 lần/ngày), zanamivir hít bột khô qua Diskhaler (5 ngày, 2 lần/ngày; không có sinh khả dụng đường uống), và peramivir truyền tĩnh mạch liều duy nhất (cho bệnh nhân không dung nạp/hấp thu đường uống). Baloxavir ức chế endonuclease phụ thuộc chụp mũ, có hoạt tính chống cả cúm A và B, dùng dưới dạng chế phẩm liều duy nhất."
+  }
+ ],
+ "points": [
+  {
+   "q": "Biến chứng hô hấp và biến chứng ngoài phổi phổ biến nhất của bệnh cúm là gì, và cúm B đặc biệt liên quan đến hai biến chứng nào?",
+   "a": "Biến chứng phổ biến nhất là viêm phổi (đói khí tiến triển, ran định vị, thâm nhiễm lan tỏa hoặc đông đặc). Biến chứng ngoài phổi phổ biến nhất là viêm cơ (myositis) — gặp nhiều hơn ở cúm B với đau cơ dữ dội, tăng CPK và myoglobin niệu dễ gây suy thận. Hội chứng Reye (mất bù gan cấp tính do dùng aspirin) cũng thường gặp hơn ở trẻ mắc cúm B."
+  },
+  {
+   "q": "Độ tuổi khuyến cáo tiêm vắc-xin cúm hàng năm tại Hoa Kỳ và lợi ích ước tính ở trẻ em là bao nhiêu?",
+   "a": "Khuyến cáo tiêm chủng cúm định kỳ hàng năm cho tất cả mọi người từ 6 tháng tuổi trở lên (≥6 months). Các nghiên cứu quan sát ở trẻ em cho thấy vắc-xin cúm làm giảm ước tính 74% ca nhập ICU và 65% tử vong."
+  },
+  {
+   "q": "Phân biệt cơ chế, đường dùng và thời gian điều trị giữa oseltamivir, zanamivir, peramivir và baloxavir?",
+   "a": "Oseltamivir (uống) và zanamivir (bột khô hít qua Diskhaler do không hấp thu đường uống) thuộc nhóm ức chế neuraminidase, thường dùng 2 lần/ngày trong 5 ngày. Peramivir (ức chế neuraminidase) truyền IV liều duy nhất cho bệnh nhân không dung nạp/hấp thu đường uống. Baloxavir ức chế endonuclease phụ thuộc chụp mũ, tác dụng trên cả cúm A và B, dùng một liều duy nhất."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Biến chứng ngoài phổi phổ biến nhất của bệnh cúm (đặc biệt hay gặp ở cúm B) với đặc trưng đau cơ dữ dội, tăng creatinine phosphokinase và nguy cơ suy thận do myoglobin niệu là gì?",
+   "o": [
+    "Viêm cơ (myositis)",
+    "Viêm tủy cắt ngang",
+    "Ban đỏ nhiễm khuẩn",
+    "Hội chứng Guillain-Barré"
+   ],
+   "a": 0,
+   "e": "Biểu hiện ngoài phổi phổ biến nhất của cúm là viêm cơ, thường gặp hơn ở cúm B, gây đau cơ dữ dội, tăng CPK và myoglobin niệu có thể dẫn đến suy thận.",
+   "ev": "Biểu hiện ngoài phổi phổ biến nhất của cúm là viêm cơ (myositis), thường gặp hơn ở cúm B và đặc trưng bởi đau cơ dữ dội, tăng nồng độ creatinine phosphokinase, và myoglobin niệu có thể dẫn đến suy thận."
+  },
+  {
+   "q": "Một bệnh nhân mắc cúm A nhập viện nhưng bị liệt ruột không thể dung nạp hoặc hấp thu oseltamivir đường uống. Thuốc ức chế neuraminidase nào sau đây nên được cân nhắc sử dụng với một liều truyền tĩnh mạch duy nhất?",
+   "o": [
+    "Zanamivir",
+    "Baloxavir",
+    "Peramivir",
+    "Remdesivir"
+   ],
+   "a": 2,
+   "e": "Với bệnh nhân không thể dung nạp hoặc hấp thu oseltamivir đường uống/đường ruột, nên cân nhắc một liều truyền tĩnh mạch duy nhất peramivir.",
+   "ev": "Đối với những bệnh nhân không thể dung nạp hoặc không thể hấp thu oseltamivir đường uống hoặc đường ruột, nên cân nhắc sử dụng một liều truyền tĩnh mạch duy nhất của peramivir."
+  },
+  {
+   "q": "Cơ chế tác dụng và chế độ liều đặc trưng của thuốc kháng virus baloxavir trong điều trị bệnh cúm là gì?",
+   "o": [
+    "Ức chế neuraminidase, hít bột khô qua Diskhaler 2 lần/ngày x 5 ngày",
+    "Ức chế endonuclease phụ thuộc chụp mũ, hoạt tính trên cả cúm A và B, dùng liều duy nhất",
+    "Ức chế DNA polymerase của virus, dùng IV trong 14 ngày",
+    "Kháng thể đơn dòng tiêm dưới da mỗi 28 ngày"
+   ],
+   "a": 1,
+   "e": "Baloxavir ức chế endonuclease phụ thuộc chụp mũ, có hoạt tính chống cả cúm A và B, dùng dưới dạng chế phẩm liều duy nhất.",
+   "ev": "Baloxavir ức chế endonuclease phụ thuộc chụp mũ (cap-dependent endonuclease), có hoạt tính chống lại cả cúm A và B, và là một dạng chế phẩm liều duy nhất."
+  },
+  {
+   "q": "Tại Hoa Kỳ, tiêm chủng vắc-xin cúm định kỳ hàng năm được khuyến cáo bắt đầu từ độ tuổi nào trở lên?",
+   "o": [
+    "Chỉ từ 50 tuổi trở lên",
+    "Từ 2 tuổi trở lên",
+    "Từ 11–12 tuổi trở lên",
+    "Từ 6 tháng tuổi trở lên (≥6 months)"
+   ],
+   "a": 3,
+   "e": "Tại Hoa Kỳ, tiêm chủng cúm định kỳ hàng năm được khuyến cáo cho tất cả những người từ 6 tháng tuổi trở lên.",
+   "ev": "Tại Hoa Kỳ, tiêm chủng cúm định kỳ hàng năm được khuyến cáo cho tất cả những người từ 6 months tuổi trở lên (≥6 months)."
+  },
+  {
+   "q": "Phát biểu nào sau đây chính xác về đặc điểm đại dịch năm 1918 và các đợt dịch cúm A hàng năm trong 50 năm gần đây?",
+   "o": [
+    "Đại dịch 1918 do H1N1 gây ~50 triệu ca tử vong, nặng nhất ở trẻ nhũ nhi và người trẻ khỏe mạnh; 50 năm qua các dịch hàng năm do H1N1 và/hoặc H3N2",
+    "Đại dịch 1918 do cúm B gây ra với tử vong chủ yếu ở người >80 tuổi",
+    "Các đợt dịch hàng năm trong 50 năm qua đều do H5N1 lây mạnh từ người sang người",
+    "Zanamivir có sinh khả dụng đường uống cao nên dùng viên uống 5 ngày"
+   ],
+   "a": 0,
+   "e": "Đại dịch 1918 do H1N1 gây ~50 triệu ca tử vong (nặng nhất ở trẻ nhũ nhi và người trẻ khỏe mạnh trước đó); mọi đợt dịch cúm A hàng năm 50 năm qua đều do H1N1 và/hoặc H3N2.",
+   "ev": "Tất cả các đợt dịch cúm A hàng năm trong 50 năm qua đều do các chủng H1N1 và/hoặc H3N2 gây ra."
+  }
+ ],
+ "imgq": []
+}

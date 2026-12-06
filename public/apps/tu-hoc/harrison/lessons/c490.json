@@ -1,0 +1,105 @@
+{
+ "ch": 490,
+ "section": 19,
+ "title_vi": "Tiếp cận hội chẩn y khoa",
+ "title_en": "Approach to Medical Consultation",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày các nguyên tắc vàng trong giao tiếp và viết khuyến nghị hội chẩn y khoa hiệu quả.",
+  "Phân tích rủi ro của hội chẩn gián tiếp (curbside consultation) khi thiếu thăm khám trực tiếp người bệnh.",
+  "Đảm bảo phối hợp đa chuyên khoa lấy nhu cầu lâm sàng của người bệnh làm trung tâm."
+ ],
+ "read": [
+  {
+   "t": "Vai trò của bác sĩ đa khoa và bác sĩ hội chẩn chuyên khoa"
+  },
+  {
+   "t": "Nguyên tắc viết trả lời hội chẩn rõ ràng, cụ thể"
+  },
+  {
+   "t": "Rủi ro của hội chẩn không chính thức (thiếu tiếp xúc trực tiếp)"
+  },
+  {
+   "t": "Đặt nhu cầu lâm sàng của người bệnh lên hàng đầu"
+  }
+ ],
+ "points": [
+  {
+   "q": "Cách viết khuyến nghị hội chẩn hiệu quả nhất cho bác sĩ điều trị chính?",
+   "a": "Đưa ra lời khuyên cụ thể, xác đáng và có thể hành động; tránh các khuyến nghị chung chung kiểu 'cân nhắc' chẩn đoán hay xét nghiệm."
+  },
+  {
+   "q": "Nguy cơ lớn nhất khi hội chẩn gián tiếp không thăm khám trực tiếp bệnh nhân?",
+   "a": "Sự vắng mặt tiếp xúc trực tiếp giữa bác sĩ hội chẩn và bệnh nhân dễ dẫn đến sai lệch về độ chính xác chẩn đoán và ảnh hưởng mối quan hệ bác sĩ - bệnh nhân."
+  },
+  {
+   "q": "Nguyên tắc ưu tiên khi có khác biệt về mô hình chi trả trong hội chẩn?",
+   "a": "Mặc dù hiểu rõ mô hình chi trả là quan trọng, nhu cầu lâm sàng của bệnh nhân phải luôn được ưu tiên hàng đầu."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khi trả lời một yêu cầu hội chẩn chuyên khoa, cách diễn đạt khuyến nghị nào sau đây thường ÍT hữu ích nhất cho bác sĩ điều trị chính?",
+   "o": [
+    "Đưa ra phác đồ thuốc, liều lượng và mốc theo dõi cụ thể",
+    "Xác định rõ câu hỏi lâm sàng cần giải quyết",
+    "Chỉ viết chung chung 'cân nhắc' một chẩn đoán hoặc xét nghiệm nào đó mà không nêu rõ hành động",
+    "Trao đổi trực tiếp với bác sĩ giới thiệu về các phát hiện cấp cứu"
+   ],
+   "a": 2,
+   "e": "Các khuyến nghị mơ hồ kiểu 'cân nhắc...' thường ít hữu ích hơn những lời khuyên cụ thể, rõ ràng và xác đáng.",
+   "ev": "Nhìn chung, các khuyến nghị yêu cầu “cân nhắc” một chẩn đoán hoặc xét nghiệm nào đó thường ít hữu ích hơn những lời khuyên cụ thể và xác đáng."
+  },
+  {
+   "q": "Vấn đề đặc biệt nào phát sinh khi bác sĩ hội chẩn đưa ra ý kiến mà không có sự tiếp xúc, thăm khám trực tiếp với người bệnh?",
+   "o": [
+    "Tăng độ chính xác chẩn đoán lên 100%",
+    "Giảm độ chính xác chẩn đoán và ảnh hưởng mối quan hệ bác sĩ - bệnh nhân",
+    "Giúp loại bỏ hoàn toàn sai sót y khoa",
+    "Không có bất kỳ rủi ro nào"
+   ],
+   "a": 1,
+   "e": "Thiếu tiếp xúc trực tiếp giữa bệnh nhân và bác sĩ hội chẩn dễ dẫn đến sai sót về độ chính xác chẩn đoán và mối quan hệ điều trị.",
+   "ev": "sự vắng mặt của việc tiếp xúc trực tiếp giữa bệnh nhân và bác sĩ hội chẩn dẫn đến các vấn đề đặc biệt liên quan đến độ chính xác chẩn đoán và mối quan hệ giữa bác sĩ và bệnh nhân."
+  },
+  {
+   "q": "Trong bối cảnh có nhiều mô hình chi trả khác nhau giữa các chuyên khoa và hệ thống y tế, nguyên tắc đạo đức cốt lõi trong hội chẩn là gì?",
+   "o": [
+    "Nhu cầu lâm sàng của bệnh nhân phải luôn được ưu tiên hàng đầu",
+    "Chỉ hội chẩn khi bệnh nhân có bảo hiểm cao cấp",
+    "Ưu tiên tiết kiệm thời gian hơn độ chính xác",
+    "Tránh phối hợp giữa bác sĩ đa khoa và chuyên khoa"
+   ],
+   "a": 0,
+   "e": "Dù cần hiểu mô hình chi trả, nhu cầu lâm sàng của bệnh nhân luôn là ưu tiên số một.",
+   "ev": "Mặc dù việc hiểu rõ các mô hình chi trả là quan trọng, các nhu cầu lâm sàng của bệnh nhân vẫn phải luôn được ưu tiên hàng đầu."
+  },
+  {
+   "q": "Hai lý do chính khiến bác sĩ điều trị cần mời hội chẩn chuyên khoa trong thực hành lâm sàng là gì?",
+   "o": [
+    "Khi bệnh nhân hoàn toàn khỏe mạnh",
+    "Chỉ để chia sẻ trách nhiệm pháp lý khi không có vấn đề lâm sàng",
+    "Để tăng số lượng giấy tờ trong hồ sơ",
+    "Chẩn đoán/điều trị khuyến nghị còn chưa chắc chắn, hoặc thủ thuật/quản lý nằm ngoài phạm vi chuyên môn của người điều trị chính"
+   ],
+   "a": 3,
+   "e": "Hội chẩn cần thiết khi còn bất định về chẩn đoán/điều trị hoặc cần kỹ thuật/chuyên môn sâu ngoài phạm vi bác sĩ chính.",
+   "ev": "hoặc vì chẩn đoán và điều trị khuyến nghị còn chưa chắc chắn, hoặc vì thủ thuật chẩn đoán hay việc quản lý điều trị cần thiết nằm ngoài phạm vi chuyên môn của người cung cấp dịch vụ chính."
+  },
+  {
+   "q": "Mô hình phối hợp hiệu quả nhất trong chăm sóc các ca bệnh phức tạp là gì?",
+   "o": [
+    "Nhóm gồm bác sĩ đa khoa và bác sĩ chuyên khoa với chuyên môn bổ trợ cho nhau",
+    "Mỗi chuyên khoa điều trị độc lập không trao đổi với nhau",
+    "Chỉ dựa vào bác sĩ chuyên khoa cho mọi vấn đề",
+    "Không cần giao tiếp lại với bác sĩ giới thiệu"
+   ],
+   "a": 0,
+   "e": "Chăm sóc hiệu quả đòi hỏi sự phối hợp nhịp nhàng và chuyên môn bổ trợ giữa bác sĩ đa khoa và chuyên khoa.",
+   "ev": "Chăm sóc sức khỏe hiệu quả đòi hỏi các nhóm gồm các bác sĩ đa khoa và bác sĩ chuyên khoa với chuyên môn bổ trợ cho nhau."
+  }
+ ],
+ "imgq": []
+}

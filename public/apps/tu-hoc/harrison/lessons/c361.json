@@ -1,0 +1,94 @@
+{
+ "ch": 361,
+ "section": 11,
+ "title_vi": "Các cơ chế điều hòa và rối loạn điều hòa hệ miễn dịch",
+ "title_en": "Mechanisms of Regulation and Dysregulation of the Immune System",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu khái niệm mất đáp ứng (anergy) và các cơ chế dung nạp miễn dịch.",
+  "Nắm được cơ chế kiểm soát hoạt hóa tế bào T của CTLA-4 và PD-1 trong họ CD28 và ứng dụng lâm sàng của phong bế điểm kiểm soát."
+ ],
+ "read": [
+  {
+   "t": "Mất đáp ứng (Anergy) là cơ chế dung nạp có thể hồi phục, trong đó tế bào T hoặc B vẫn còn sống nhưng không đáp ứng sau khi gặp kháng nguyên."
+  },
+  {
+   "t": "CTLA-4 và PD-1 thuộc phân họ CD28 giúp kìm hãm hoạt hóa tế bào T bằng cách ức chế tín hiệu kích thích của CD28. Phong bế CTLA-4 và PD-1 mang lại thành công vượt bậc ở một tỷ lệ bệnh nhân ung thư."
+  }
+ ],
+ "points": [
+  {
+   "q": "Định nghĩa hiện tượng mất đáp ứng miễn dịch (Anergy)?",
+   "a": "Một cơ chế dung nạp có thể hồi phục, trong đó tế bào T hoặc B ở trạng thái không đáp ứng sau khi gặp kháng nguyên nhưng vẫn còn sống."
+  },
+  {
+   "q": "Cơ chế kiểm soát hoạt hóa tế bào T của CTLA-4 và PD-1?",
+   "a": "Là các thành viên phân họ CD28 giúp kiểm soát hoạt hóa tế bào T bằng cách ức chế hoạt động kích thích của CD28 và các phân tử đồng kích thích khác."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Hiện tượng mất đáp ứng miễn dịch (Anergy) được định nghĩa chính xác như thế nào?",
+   "o": [
+    "Sự chết theo chương trình (apoptosis) không hồi phục của toàn bộ tế bào lympho",
+    "Cơ chế dung nạp có thể hồi phục: tế bào T hoặc B còn sống nhưng không đáp ứng sau khi gặp kháng nguyên",
+    "Sự tăng sinh ác tính của tương bào trong tủy xương",
+    "Phản ứng quá mẫn tức thì qua trung gian IgE"
+   ],
+   "a": 1,
+   "e": "Anergy là trạng thái dung nạp có thể hồi phục mà tế bào lympho vẫn sống nhưng trơ với kích thích kháng nguyên.",
+   "ev": "Mất đáp ứng (Anergy)—Một cơ chế dung nạp có thể hồi phục, trong đó tế bào T hoặc B ở trạng thái không đáp ứng sau khi gặp kháng nguyên nhưng vẫn còn sống."
+  },
+  {
+   "q": "Hai phân tử điểm kiểm soát CTLA-4 và PD-1 thuộc phân họ nào và tác động lên tín hiệu đồng kích thích ra sao?",
+   "o": [
+    "Phân họ CD28 — ức chế hoạt động kích thích của CD28 và các phân tử đồng kích thích khác",
+    "Phân họ IgE — hoạt hóa dưỡng bào",
+    "Phân họ MHC lớp II — trình diện kháng nguyên nội sinh",
+    "Phân họ bổ thể — ly giải trực tiếp tế bào đích"
+   ],
+   "a": 0,
+   "e": "CTLA-4 và PD-1 là thành viên phân họ CD28 kiểm soát tế bào T bằng cách ức chế tín hiệu đồng kích thích qua CD28.",
+   "ev": "CTLA-4 và PD-1 là các thành viên của phân họ CD28 giúp kiểm soát sự hoạt hóa tế bào T bằng cách ức chế hoạt động kích thích của CD28"
+  },
+  {
+   "q": "Hạn chế thực tế của liệu pháp phong bế CTLA-4 và PD-1 trong điều trị ung thư hiện nay là gì?",
+   "o": [
+    "Gây mất hoàn toàn hiệu quả sau 1 giờ truyền",
+    "Không có bất kỳ phê duyệt nào từ FDA",
+    "Chỉ có tác dụng trên u lành tính",
+    "Mang lại thành công vượt bậc nhưng chỉ đạt hiệu quả ở một tỷ lệ bệnh nhân nhất định"
+   ],
+   "a": 3,
+   "e": "Cả phong bế CTLA-4 và PD-1 đều thành công vượt bậc ở một số khối u, nhưng chỉ ở một tỷ lệ bệnh nhân.",
+   "ev": "Cả phong bế CTLA-4 và PD-1 đều đã chứng minh sự thành công vượt bậc trong điều trị một số khối u, nhưng chỉ ở một tỷ lệ bệnh nhân."
+  },
+  {
+   "q": "Định hướng điều biến hệ miễn dịch kép trong y học hiện đại là gì?",
+   "o": [
+    "Không thể can thiệp vào mạng lưới điều hòa tế bào T",
+    "Chỉ có thể ức chế toàn bộ hệ miễn dịch bằng corticoid",
+    "Có thể kích hoạt miễn dịch để điều trị ung thư và điều biến an toàn để kiểm soát bệnh tự miễn",
+    "Chỉ áp dụng cho bệnh lý nhiễm ký sinh trùng"
+   ],
+   "a": 2,
+   "e": "Khái niệm mới nổi cho thấy hệ miễn dịch vừa có thể tác động để chống ung thư vừa điều biến an toàn để kiểm soát tự miễn.",
+   "ev": "bản thân hệ miễn dịch có thể được tác động để sử dụng như một can thiệp điều trị ung thư và cũng có thể được tác động an toàn để kiểm soát bệnh tự miễn."
+  },
+  {
+   "q": "Vì sao phối hợp thuốc ức chế điểm kiểm soát miễn dịch với các phương thức khác đang được nghiên cứu rộng rãi?",
+   "o": [
+    "Nhằm mở rộng tỷ lệ bệnh nhân đáp ứng và khắc phục kháng trị nguyên phát/thứ phát",
+    "Để làm giảm hoàn toàn số lượng tế bào T CD8+",
+    "Để thay thế xét nghiệm giải phẫu bệnh",
+    "Để ngăn cản trình diện kháng nguyên của tế bào đuôi gai"
+   ],
+   "a": 0,
+   "e": "Vì đơn trị liệu chỉ hiệu quả ở một tỷ lệ bệnh nhân nên phối hợp điều trị giúp tăng cường đáp ứng chống u.",
+   "ev": "Sự phối hợp của ức chế điểm kiểm soát với các phươn"
+  }
+ ],
+ "imgq": []
+}

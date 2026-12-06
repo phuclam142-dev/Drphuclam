@@ -1,0 +1,98 @@
+{
+ "ch": 268,
+ "section": 6,
+ "title_vi": "Viêm cơ tim cấp và mạn tính",
+ "title_en": "Acute and Chronic Myocarditis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày biểu hiện lâm sàng thường gặp nhất và tiên lượng 5 năm ở nhóm viêm cơ tim cấp có biến chứng.",
+  "Nêu nguyên nhân nhiễm trùng, tỷ lệ liên quan bệnh viêm toàn thân và phác đồ glucocorticoid trong viêm cơ tim do sarcoid."
+ ],
+ "read": [
+  {
+   "t": "Viêm cơ tim là tình trạng viêm cơ tim cấp tính, bán cấp hoặc âm ỉ. Đau ngực là triệu chứng phổ biến nhất của viêm cơ tim cấp (>80% bệnh nhân), thường kèm khó thở hoặc loạn nhịp tim. Ở một phần tư số bệnh nhân có biểu hiện biến chứng, khoảng 18% tử vong hoặc cần ghép tim trong 5 năm tiếp theo."
+  },
+  {
+   "t": "Về căn nguyên, bệnh thường liên quan virus (như enterovirus, HIV với tỷ lệ DCM 1–2% nhưng đang giảm nhờ ART) và Trypanosoma cruzi (bệnh Chagas). Các bệnh viêm toàn thân mạn tính liên quan đến 7% ca viêm cơ tim cấp (15% ở nhóm nguy cơ cao). Trong viêm cơ tim do sarcoid, glucocorticoid hiện thường khởi đầu ở liều 30–40 mg/ngày hoặc thấp hơn kèm thuốc giảm liều steroid như methotrexate hoặc mycophenolate."
+  }
+ ],
+ "points": [
+  {
+   "q": "Triệu chứng phổ biến nhất của viêm cơ tim cấp và tiên lượng nhóm có biến chứng là gì?",
+   "a": "Đau ngực xảy ra ở >80% bệnh nhân viêm cơ tim cấp, thường kèm khó thở hoặc loạn nhịp. Ở 1/4 bệnh nhân có biểu hiện biến chứng, ~18% tử vong hoặc phải ghép tim trong 5 năm tiếp theo."
+  },
+  {
+   "q": "Tác nhân nhiễm trùng chính và liên quan với HIV trong viêm cơ tim/bệnh cơ tim?",
+   "a": "Thường liên quan nhất đến virus và động vật nguyên sinh Trypanosoma cruzi (bệnh Chagas); xâm nhập cơ tim trực tiếp được chứng minh với enterovirus, HIV và dengue. HIV liên quan tỷ lệ mới mắc DCM 1–2%, đang giảm dần nhờ liệu pháp kháng retrovirus hoạt tính cao."
+  },
+  {
+   "q": "Tỷ lệ liên quan các bệnh viêm toàn thân mạn tính và điều trị sarcoid tim?",
+   "a": "Các bệnh viêm toàn thân mạn tính liên quan đến 7% ca viêm cơ tim cấp và 15% ở nhóm có đặc điểm nguy cơ cao. Điều trị sarcoid tim thường khởi đầu glucocorticoid ở mức 30–40 mg/ngày hoặc ít hơn, phối hợp sớm methotrexate hoặc mycophenolate."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Triệu chứng lâm sàng phổ biến nhất của viêm cơ tim cấp (xảy ra ở >80% bệnh nhân) là gì?",
+   "o": [
+    "Đau ngực",
+    "Phù toàn thân",
+    "Ho ra máu",
+    "Vàng da"
+   ],
+   "a": 0,
+   "e": "Đau ngực là triệu chứng hay gặp nhất trong viêm cơ tim cấp (>80% ca), thường đi kèm khó thở hoặc loạn nhịp.",
+   "ev": "Đau ngực là triệu chứng phổ biến nhất của viêm cơ tim cấp, xảy ra ở >80% bệnh nhân, những người này cũng thường biểu hiện khó thở hoặc loạn nhịp tim."
+  },
+  {
+   "q": "Ở một phần tư số bệnh nhân viêm cơ tim cấp có biểu hiện biến chứng, tỷ lệ tử vong hoặc phải ghép tim trong 5 năm tiếp theo là khoảng bao nhiêu?",
+   "o": [
+    "~2%",
+    "~50%",
+    "~18%",
+    "~80%"
+   ],
+   "a": 2,
+   "e": "Nhóm bệnh nhân viêm cơ tim có biến chứng có tiên lượng xấu hơn với ~18% tử vong hoặc cần ghép tim trong 5 năm.",
+   "ev": "Ở một phần tư số bệnh nhân có biểu hiện biến chứng, ~18% đã tử vong hoặc phải trải qua ghép tim trong 5 năm tiếp theo."
+  },
+  {
+   "q": "Ngoài virus, tác nhân nhiễm trùng kinh điển nào thường liên quan nhất đến viêm cơ tim được nêu trong chương?",
+   "o": [
+    "Vi khuẩn Helicobacter pylori",
+    "Nấm Aspergillus fumigatus",
+    "Sán lá gan lớn",
+    "Động vật nguyên sinh Trypanosoma cruzi (bệnh Chagas)"
+   ],
+   "a": 3,
+   "e": "Các căn nguyên nhiễm trùng phổ biến nhất của viêm cơ tim là virus và Trypanosoma cruzi (gây bệnh Chagas).",
+   "ev": "bệnh thường liên quan nhất đến virus và bệnh do động vật nguyên sinh Trypanosoma cruzi (bệnh Chagas)."
+  },
+  {
+   "q": "Trong sổ bộ lớn nhất về viêm cơ tim cấp, các bệnh viêm toàn thân mạn tính liên quan đến tỷ lệ bao nhiêu phần trăm trường hợp?",
+   "o": [
+    "7% chung và 15% ở nhóm nguy cơ cao",
+    "1% chung và 3% ở nhóm nguy cơ cao",
+    "30% chung và 60% ở nhóm nguy cơ cao",
+    "50% ở tất cả các nhóm"
+   ],
+   "a": 0,
+   "e": "Các bệnh viêm toàn thân mạn tính chiếm 7% các ca viêm cơ tim cấp và lên tới 15% ở bệnh nhân có đặc điểm nguy cơ cao.",
+   "ev": "Trong sổ bộ lớn nhất về viêm cơ tim cấp, các bệnh viêm toàn thân mạn tính liên quan đến 7% trường hợp và 15% ở những người có các đặc điểm nguy cơ cao."
+  },
+  {
+   "q": "Trong điều trị ức chế miễn dịch bệnh sarcoid tim hiện nay, liều glucocorticoid khởi đầu thường dùng là bao nhiêu?",
+   "o": [
+    "100–120 mg/ngày đơn độc trong 1 năm",
+    "30–40 mg mỗi ngày hoặc ít hơn, phối hợp sớm methotrexate hoặc mycophenolate",
+    "5 mg mỗi tuần một lần",
+    "Không bao giờ dùng glucocorticoid trong sarcoid tim"
+   ],
+   "a": 1,
+   "e": "Phác đồ hiện nay khởi đầu glucocorticoid mức 30–40 mg/ngày hoặc thấp hơn kèm bổ sung/thay thế sớm thuốc giảm steroid như methotrexate hoặc mycophenolate.",
+   "ev": "Liều khởi đầu theo truyền thống là cao nhưng hiện nay thường được bắt đầu ở mức 30–40 mg mỗi ngày hoặc ít hơn, với việc bổ sung hoặc thay thế sớm bằng các thuốc giúp giảm liều steroid như methotrexate hoặc mycophenolate."
+  }
+ ],
+ "imgq": []
+}

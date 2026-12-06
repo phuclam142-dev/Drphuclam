@@ -1,0 +1,98 @@
+{
+ "ch": 429,
+ "section": 12,
+ "title_vi": "Bệnh ứ đọng tiêu thể",
+ "title_en": "Lysosomal Storage Diseases",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết bản chất sinh học của tiêu thể và các dấu hiệu lâm sàng gợi ý cân nhắc bệnh ứ đọng tiêu thể (LSD) trong chẩn đoán phân biệt.",
+  "Nắm bắt thông tin phân tử và điều trị của một số thể LSD như các alen L444P/84GG/IVS-2, sự khác biệt giữa MPS I và giới hạn của HSCT với bệnh TKTW ở MPS II."
+ ],
+ "read": [
+  {
+   "t": "Tiêu thể (lysosome) là các bào quan dưới tế bào chứa men thủy phân (hydrolase) đặc hiệu giúp xử lý hoặc thoái giáng chọn lọc protein, acid nucleic, carbohydrate và lipid; hiện có >50 bệnh ứ đọng tiêu thể (LSD) khác nhau. Cần nghĩ tới LSD khi bệnh nhân có thoái hóa thần kinh, thận hoặc cơ, gan to/lách to không giải thích được, bệnh cơ tim, hoặc loạn sản và biến dạng xương."
+  },
+  {
+   "t": "Về di truyền và điều trị, một số thể có các alen đặc trưng như L444P (hoạt độ rất thấp), 84GG hay IVS-2 (alen câm), còn bệnh nội tạng trong type 3 tương tự type 1 nhưng nhìn chung nghiêm trọng hơn. Hiện có hai phương pháp điều trị cho các bệnh MPS I, trong khi ghép tế bào gốc tạo máu (HSCT) chưa thành công trong điều trị bệnh hệ thần kinh trung ương liên quan đến MPS II."
+  }
+ ],
+ "points": [
+  {
+   "q": "Chức năng sinh học của tiêu thể (lysosome) và số lượng bệnh ứ đọng tiêu thể hiện biết là bao nhiêu?",
+   "a": "Tiêu thể là bào quan dưới tế bào không đồng nhất chứa các men thủy phân (hydrolase) đặc hiệu giúp xử lý hoặc thoái giáng chọn lọc protein, acid nucleic, carbohydrate và lipid. Hiện có >50 bệnh ứ đọng tiêu thể khác nhau."
+  },
+  {
+   "q": "Những biểu hiện lâm sàng nào gợi ý cần đưa bệnh ứ đọng tiêu thể (LSD) vào chẩn đoán phân biệt?",
+   "a": "Cần xem xét LSD ở bệnh nhân có thoái hóa thần kinh, thận hoặc cơ, và/hoặc gan to, lách to không giải thích được, bệnh cơ tim, hoặc loạn sản và biến dạng xương."
+  },
+  {
+   "q": "Hạn chế của phương pháp ghép tế bào gốc tạo máu (HSCT) đối với MPS II là gì và MPS I có bao nhiêu phương pháp điều trị?",
+   "a": "Hiện có hai phương pháp điều trị cho các bệnh MPS I. Đối với MPS II, HSCT chưa thành công trong việc điều trị bệnh hệ thần kinh trung ương liên quan."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nhóm enzym nào bên trong tiêu thể (lysosome) đảm nhiệm việc xử lý hoặc thoái giáng có chọn lọc protein, acid nucleic, carbohydrate và lipid?",
+   "o": [
+    "Các men oxy hóa khử ty thể",
+    "Các men thủy phân (hydrolase) đặc hiệu",
+    "Các men chuyển nhóm amin ở bào tương",
+    "Các men tổng hợp heme"
+   ],
+   "a": 1,
+   "e": "Tiêu thể chứa các men thủy phân (hydrolase) đặc hiệu cho phép xử lý hoặc thoái giáng có chọn lọc các đại phân tử này.",
+   "ev": "Tiêu thể (lysosome) là các bào quan dưới tế bào không đồng nhất chứa các men thủy phân (hydrolase) đặc hiệu cho phép xử lý hoặc thoái giáng có chọn lọc các protein, acid nucleic, carbohydrate và lipid."
+  },
+  {
+   "q": "Hiện nay có khoảng bao nhiêu bệnh ứ đọng tiêu thể (LSD) khác nhau đã được xác định?",
+   "o": [
+    ">50 bệnh",
+    "Khoảng 12 bệnh",
+    "Khoảng 5 bệnh",
+    ">500 bệnh"
+   ],
+   "a": 0,
+   "e": "Có >50 bệnh ứ đọng tiêu thể khác nhau.",
+   "ev": "Có >50 bệnh ứ đọng tiêu thể khác nhau"
+  },
+  {
+   "q": "Tình huống lâm sàng nào sau đây cần xem xét các bệnh ứ đọng tiêu thể (LSD) trong chẩn đoán phân biệt?",
+   "o": [
+    "Viêm khớp dạng thấp cổ điển có yếu tố dạng thấp dương tính",
+    "Sỏi cystine tiết niệu đơn thuần ở người trưởng thành",
+    "Tăng đường huyết nhẹ sau ăn không kèm triệu chứng toàn thân",
+    "Thoái hóa thần kinh, thận hoặc cơ và/hoặc gan lách to không giải thích được, bệnh cơ tim, loạn sản và biến dạng xương"
+   ],
+   "a": 3,
+   "e": "LSD nên được xem xét ở bệnh nhân thoái hóa thần kinh, thận hoặc cơ và/hoặc gan to, lách to không giải thích được, bệnh cơ tim, hoặc loạn sản và biến dạng xương.",
+   "ev": "Các bệnh LSD nên được xem xét trong chẩn đoán phân biệt ở những bệnh nhân có tình trạng thoái hóa thần kinh, thận hoặc cơ và/hoặc gan to, lách to không giải thích được, bệnh cơ tim, hoặc loạn sản và biến dạng xương."
+  },
+  {
+   "q": "Nhận định nào sau đây đúng về hiệu quả của ghép tế bào gốc tạo máu (HSCT) trong MPS II?",
+   "o": [
+    "HSCT chữa khỏi hoàn toàn tổn thương thần kinh trung ương trong MPS II",
+    "HSCT là phương pháp duy nhất ngăn chặn thoái hóa võng mạc ở MPS II",
+    "HSCT chưa thành công trong việc điều trị bệnh hệ thần kinh trung ương liên quan đến MPS II",
+    "HSCT chống chỉ định tuyệt đối ở mọi bệnh lý LSD"
+   ],
+   "a": 2,
+   "e": "HSCT chưa thành công trong việc điều trị bệnh hệ thần kinh trung ương liên quan đến MPS II.",
+   "ev": "HSCT chưa thành công trong việc điều trị bệnh hệ thần kinh trung ương liên quan đến MPS II."
+  },
+  {
+   "q": "Về đặc điểm các alen gây bệnh trong nhóm bệnh lý ứ đọng tiêu thể, alen nào được mô tả có hoạt độ rất thấp và alen nào là alen câm (null)?",
+   "o": [
+    "L444P có hoạt độ rất thấp; 84GG và IVS-2 là alen câm",
+    "84GG có hoạt độ bình thường; L444P là alen tăng hoạt tính",
+    "IVS-2 có hoạt độ rất cao; 84GG chỉ gây bệnh nhẹ",
+    "Tất cả đều là alen lành tính không gây bệnh"
+   ],
+   "a": 0,
+   "e": "Alen L444P có hoạt độ rất thấp, trong khi 84GG và IVS-2 là các alen câm (null).",
+   "ev": "Các alen khác bao gồm L444P (hoạt độ rất thấp), 84GG (alen câm - null), hoặc IVS-2 (alen câm) và các alen hiếm gặp/riêng biệt hoặc chưa được mô tả đặc tính."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,102 @@
+{
+ "ch": 118,
+ "section": 4,
+ "title_vi": "Liệu pháp và Sinh học Truyền máu",
+ "title_en": "Transfusion Therapy and Biology",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày mục đích sử dụng các chế phẩm máu, mức độ đảm bảo tương thích truyền máu thường quy và xử trí các phản ứng truyền máu nhẹ cũng như biến chứng nặng.",
+  "Nắm được tiên lượng và tính kháng trị của bệnh ghép chống chủ liên quan đến truyền máu (GVHD)."
+ ],
+ "read": [
+  {
+   "t": "Truyền máu bao gồm việc sử dụng các chế phẩm máu (BC) để phòng ngừa hoặc điều trị thiếu máu, xuất huyết và các rối loạn đông cầm máu, cũng như đôi khi điều trị nhiễm trùng hoặc tái phát một số bệnh lý. Trong quy trình tiền truyền máu, việc xét nghiệm đầy đủ giúp đảm bảo tính tương thích truyền máu thường quy là 95%, đồng thời sự phù hợp kháng nguyên giúp ngăn ngừa đồng miễn dịch hồng cầu."
+  },
+  {
+   "t": "Các phản ứng truyền máu nhẹ có thể được xử trí bằng cách tạm thời ngừng truyền máu và dùng thuốc kháng histamin. Ngược lại, trong những trường hợp nặng nhất, đông máu nội mạch rải rác (DIC), suy thận cấp, sốc và tử vong có thể xảy ra. Đặc biệt, bệnh ghép chống chủ (GVHD) liên quan đến truyền máu có tính đề kháng cao với liệu pháp ức chế miễn dịch cũng như liệu pháp triệt tủy kèm ghép tủy xương đồng loại, và gây tử vong ở >90% trường hợp."
+  }
+ ],
+ "points": [
+  {
+   "q": "Xét nghiệm năm loại trong quy trình tiền truyền máu đảm bảo tính tương thích truyền máu thường quy ở mức nào?",
+   "a": "Đảm bảo tính tương thích truyền máu thường quy là 95%."
+  },
+  {
+   "q": "Các biến chứng đe dọa tính mạng trong những trường hợp phản ứng truyền máu nặng nhất là gì?",
+   "a": "Đông máu nội mạch rải rác (DIC), suy thận cấp, sốc và tử vong có thể xảy ra."
+  },
+  {
+   "q": "Cách xử trí đối với các phản ứng truyền máu nhẹ là gì?",
+   "a": "Tạm thời ngừng truyền máu và dùng thuốc kháng histamin."
+  },
+  {
+   "q": "Tiên lượng và đáp ứng điều trị của GVHD liên quan đến truyền máu như thế nào?",
+   "a": "Có tính đề kháng cao với liệu pháp ức chế miễn dịch cũng như liệu pháp triệt tủy tiếp theo là ghép tủy xương đồng loại và gây tử vong ở >90% trường hợp."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Truyền các chế phẩm máu (blood components - BC) chủ yếu được sử dụng nhằm mục đích nào sau đây?",
+   "o": [
+    "Điều trị trực tiếp hạ huyết áp tư thế do thoái hóa tinh bột",
+    "Thay thế hoàn toàn liệu pháp ức chế miễn dịch ở bệnh nhân thiếu máu bất sản",
+    "Tăng bài tiết chuỗi nhẹ tự do qua cầu thận",
+    "Phòng ngừa hoặc điều trị thiếu máu, xuất huyết và các rối loạn đông cầm máu"
+   ],
+   "a": 3,
+   "e": "Truyền máu sử dụng các chế phẩm máu để phòng ngừa hoặc điều trị thiếu máu, xuất huyết và các rối loạn đông cầm máu.",
+   "ev": "Truyền máu bao gồm việc sử dụng các chế phẩm máu (blood components - BC) để phòng ngừa hoặc điều trị thiếu máu, xuất huyết và các rối loạn đông cầm máu."
+  },
+  {
+   "q": "Việc xét nghiệm đầy đủ cả năm loại trong quy trình tiền truyền máu đảm bảo tỷ lệ tương thích truyền máu thường quy là bao nhiêu?",
+   "o": [
+    "95%",
+    "58%",
+    "80–85%",
+    "35%"
+   ],
+   "a": 0,
+   "e": "Việc xét nghiệm cả năm loại này đảm bảo tính tương thích truyền máu thường quy là 95%.",
+   "ev": "Việc xét nghiệm cả năm loại này đảm bảo tính tương thích truyền máu thường quy là 95%."
+  },
+  {
+   "q": "Xử trí ban đầu phù hợp đối với các phản ứng truyền máu nhẹ là gì?",
+   "o": [
+    "Tiếp tục truyền nhanh kèm truyền tĩnh mạch allopurinol",
+    "Tạm thời ngừng truyền máu và dùng thuốc kháng histamin",
+    "Ghép tủy xương đồng loại khẩn cấp",
+    "Dùng ngay thuốc tiêu sợi huyết"
+   ],
+   "a": 1,
+   "e": "Các phản ứng nhẹ có thể được điều trị bằng cách tạm thời ngừng truyền máu và dùng thuốc kháng histamin.",
+   "ev": "Các phản ứng nhẹ có thể được điều trị bằng cách tạm thời ngừng truyền máu và dùng thuốc kháng histamin."
+  },
+  {
+   "q": "Những biến chứng nào có thể xảy ra trong những trường hợp phản ứng truyền máu nặng nhất?",
+   "o": [
+    "Đông máu nội mạch rải rác (DIC), suy thận cấp, sốc và tử vong",
+    "Chỉ gây ngứa nhẹ thoáng qua",
+    "Tăng hồng cầu thứ phát không kèm biến chứng",
+    "Chỉ gây tăng acid uric máu không triệu chứng"
+   ],
+   "a": 0,
+   "e": "Trong những trường hợp nặng nhất, đông máu nội mạch rải rác (DIC), suy thận cấp, sốc và tử vong có thể xảy ra.",
+   "ev": "Trong những trường hợp nặng nhất, đông máu nội mạch rải rác (disseminated intravascular coagulation - DIC), suy thận cấp, sốc và tử vong có thể xảy ra."
+  },
+  {
+   "q": "Phát biểu nào sau đây đúng về bệnh ghép chống chủ (GVHD) liên quan đến truyền máu?",
+   "o": [
+    "Đáp ứng rất tốt với thuốc kháng histamin đơn thuần",
+    "Chỉ xảy ra ở <1% trường hợp nhưng không bao giờ gây tử vong",
+    "Đề kháng cao với liệu pháp ức chế miễn dịch cũng như triệt tủy ghép tủy đồng loại, gây tử vong ở >90% trường hợp",
+    "Có thể phòng ngừa hoàn toàn chỉ bằng cách xét nghiệm acid uric"
+   ],
+   "a": 2,
+   "e": "GVHD liên quan đến truyền máu đề kháng cao với điều trị ức chế miễn dịch và triệt tủy kèm ghép tủy đồng loại, gây tử vong ở >90% trường hợp.",
+   "ev": "GVHD liên quan đến truyền máu có tính đề kháng cao với điều trị bằng các liệu pháp ức chế miễn dịch cũng như liệu pháp triệt tủy tiếp theo là ghép tủy xương đồng loại và gây tử vong ở >90% trường hợp."
+  }
+ ],
+ "imgq": []
+}

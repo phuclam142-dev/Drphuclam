@@ -1,0 +1,102 @@
+{
+ "ch": 333,
+ "section": 10,
+ "title_vi": "Nội soi tiêu hóa",
+ "title_en": "Gastrointestinal Endoscopy",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết các nguy cơ chung của thủ thuật nội soi tiêu hóa và nguyên tắc xử trí rối loạn đông máu hoặc giảm tiểu cầu trước khi thực hiện thủ thuật.",
+  "Nêu được hiệu quả của EVL trong xuất huyết cấp tính và ngưỡng đường kính manh tràng làm tăng nguy cơ thủng trong giả tắc nghẽn đại tràng cùng phương pháp giải áp."
+ ],
+ "read": [
+  {
+   "t": "Sự phát triển của ống soi dạ dày bán cứng và ống soi mềm vào giữa thế kỷ XX đã mở ra kỷ nguyên nội soi tiêu hóa hiện đại, mang lại bước tiến lớn trong chẩn đoán và điều trị từ nội soi đường tiêu hóa trên, siêu âm nội soi đến nội soi cấp cứu và chương trình. Tuy nhiên, tất cả các thủ thuật nội soi đều tiềm ẩn nguy cơ chảy máu và thủng đường tiêu hóa. Do đó, các tình trạng rối loạn đông máu hoặc giảm tiểu cầu rõ rệt thường cần được điều trị trước khi nội soi, vừa có thể giúp tự cầm máu vừa khắc phục hạn chế của các kỹ thuật cầm máu qua nội soi ở nhóm bệnh nhân này."
+  },
+  {
+   "t": "Trong bối cảnh cấp cứu, thắt qua nội soi (EVL) có thể kiểm soát xuất huyết cấp tính ở tới 90% bệnh nhân. Ngoài ra, nội soi cũng đóng vai trò quan trọng trong đánh giá và điều trị tắc nghẽn hoặc giả tắc nghẽn đường tiêu hóa. Đặc biệt, trong hội chứng giả tắc nghẽn đại tràng, nguy cơ thủng manh tràng tăng lên khi đường kính manh tràng vượt quá 12 cm; khi đó việc giải áp đại tràng có thể đạt được bằng neostigmine đường tĩnh mạch hoặc giải áp qua nội soi đại tràng."
+  }
+ ],
+ "points": [
+  {
+   "q": "Hai nguy cơ biến chứng cơ bản gắn liền với mọi thủ thuật nội soi tiêu hóa là gì?",
+   "a": "Tất cả các thủ thuật nội soi đều mang nguy cơ chảy máu và thủng đường tiêu hóa."
+  },
+  {
+   "q": "Vì sao cần điều trị rối loạn đông máu hoặc giảm tiểu cầu rõ rệt trước khi tiến hành nội soi?",
+   "a": "Vì việc điều chỉnh các bất thường này có thể dẫn đến cầm máu, đồng thời hiệu quả các kỹ thuật cầm máu qua nội soi bị hạn chế ở những bệnh nhân đang rối loạn đông máu hoặc giảm tiểu cầu nặng."
+  },
+  {
+   "q": "Hiệu quả kiểm soát xuất huyết cấp tính của EVL là bao nhiêu?",
+   "a": "EVL kiểm soát xuất huyết cấp tính ở tới 90% bệnh nhân."
+  },
+  {
+   "q": "Ngưỡng đường kính manh tràng báo động nguy cơ thủng trong giả tắc nghẽn là bao nhiêu và xử trí giải áp bằng cách nào?",
+   "a": "Nguy cơ thủng manh tràng tăng lên khi đường kính manh tràng vượt quá 12 cm; có thể giải áp đại tràng bằng neostigmine đường tĩnh mạch hoặc giải áp qua nội soi đại tràng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Những nguy cơ nào hiện diện ở tất cả các thủ thuật nội soi tiêu hóa?",
+   "o": [
+    "Tắc mạch phổi và nhồi máu cơ tim",
+    "Chảy máu và thủng đường tiêu hóa",
+    "Viêm tụy mạn và suy thận cấp",
+    "Hẹp thực quản và liệt dạ dày"
+   ],
+   "a": 1,
+   "e": "Mọi thủ thuật nội soi tiêu hóa đều mang một mức độ nguy cơ gây chảy máu và thủng đường tiêu hóa.",
+   "ev": "Tất cả các thủ thuật nội soi đều mang một số nguy cơ chảy máu và thủng đường tiêu hóa."
+  },
+  {
+   "q": "Xử trí thích hợp đối với bệnh nhân có rối loạn đông máu hoặc giảm tiểu cầu rõ rệt trước khi nội soi là gì?",
+   "o": [
+    "Tiến hành nội soi ngay lập tức không cần điều chỉnh vì nội soi giúp chẩn đoán nguyên nhân đông máu",
+    "Chống chỉ định tuyệt đối nội soi suốt đời",
+    "Thường điều trị các bất thường đông máu/tiểu cầu trước khi nội soi",
+    "Dùng thuốc chống đông dự phòng trước thủ thuật"
+   ],
+   "a": 2,
+   "e": "Rối loạn đông máu hoặc giảm tiểu cầu rõ rệt thường được điều trị trước khi nội soi vì việc điều chỉnh có thể giúp cầm máu và các kỹ thuật cầm máu nội soi bị hạn chế ở nhóm bệnh nhân này.",
+   "ev": "Rối loạn đông máu hoặc giảm tiểu cầu rõ rệt thường được điều trị trước khi nội soi, vì việc điều chỉnh các bất thường này có thể dẫn đến cầm máu, và các kỹ thuật cầm máu qua nội soi bị hạn chế ở những bệnh nhân như vậy."
+  },
+  {
+   "q": "Tỷ lệ kiểm soát xuất huyết cấp tính của kỹ thuật EVL đạt tới mức nào?",
+   "o": [
+    "Tới 90% bệnh nhân",
+    "Tới 70% bệnh nhân",
+    "Tới 50% bệnh nhân",
+    "Dưới 30% bệnh nhân"
+   ],
+   "a": 0,
+   "e": "Kỹ thuật EVL kiểm soát xuất huyết cấp tính ở tới 90% bệnh nhân.",
+   "ev": "EVL kiểm soát xuất huyết cấp tính ở tới 90% bệnh nhân."
+  },
+  {
+   "q": "Trong giả tắc nghẽn đại tràng, nguy cơ thủng manh tràng tăng lên khi đường kính manh tràng vượt quá ngưỡng nào?",
+   "o": [
+    "6 cm",
+    "9 cm",
+    "15 cm",
+    "12 cm"
+   ],
+   "a": 3,
+   "e": "Nguy cơ thủng manh tràng trong giả tắc nghẽn tăng lên khi đường kính manh tràng vượt quá 12 cm.",
+   "ev": "Nguy cơ thủng manh tràng trong giả tắc nghẽn tăng lên khi đường kính manh tràng vượt quá 12 cm, và giải áp đại tràng có thể đạt được bằng neostigmine đường tĩnh mạch hoặc qua giải áp bằng nội soi đại tràng (Hình 333-48)."
+  },
+  {
+   "q": "Hai biện pháp được sử dụng để giải áp đại tràng trong giả tắc nghẽn là gì?",
+   "o": [
+    "Neostigmine đường tĩnh mạch hoặc giải áp qua nội soi đại tràng",
+    "Atropine đường tĩnh mạch hoặc phẫu thuật cắt dạ dày",
+    "Propranolol đường uống hoặc thụt baryt",
+    "Octreotide đường tiêm dưới da hoặc nội soi đường tiêu hóa trên"
+   ],
+   "a": 0,
+   "e": "Giải áp đại tràng trong giả tắc nghẽn có thể đạt được bằng neostigmine đường tĩnh mạch hoặc qua giải áp bằng nội soi đại tràng.",
+   "ev": "Nguy cơ thủng manh tràng trong giả tắc nghẽn tăng lên khi đường kính manh tràng vượt quá 12 cm, và giải áp đại tràng có thể đạt được bằng neostigmine đường tĩnh mạch hoặc qua giải áp bằng nội soi đại tràng (Hình 333-48)."
+  }
+ ],
+ "imgq": []
+}

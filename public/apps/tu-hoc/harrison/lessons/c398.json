@@ -1,0 +1,102 @@
+{
+ "ch": 398,
+ "section": 12,
+ "title_vi": "Các rối loạn của vỏ thượng thận",
+ "title_en": "Disorders of the Adrenal Cortex",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày được ba nhóm hormon vỏ thượng thận, trọng lượng tuyến thượng thận bình thường, tỷ lệ đột biến PRKACA trong u tiết cortisol và tiêu chuẩn nghiệm pháp dexamethasone liều cao.",
+  "Nắm được phương pháp sàng lọc hội chứng Cushing, tần suất hạ kali máu trong tăng aldosteron tiên phát, liều amiloride và hướng phẫu thuật cắt khối khi u xâm lấn."
+ ],
+ "read": [
+  {
+   "t": "Tuyến thượng thận bình thường nặng 6–11 g mỗi tuyến; vỏ thượng thận sản xuất glucocorticoid, mineralocorticoid và tiền chất androgen. Khi nghi ngờ Cushing, đo UFC 24 giờ và cortisol nước bọt nửa đêm; nghiệm pháp DEX liều cao dương tính khi ức chế cortisol >50% sau uống 2 mg mỗi 6 giờ x 2 ngày hoặc 8 mg qua đêm. Đột biến soma hoạt hóa PRKACA gặp ở 40% khối u liên quan."
+  },
+  {
+   "t": "Trong tăng aldosteron tiên phát, dù dấu hiệu kinh điển là tăng huyết áp kèm hạ kali máu, chỉ 10–40% bệnh nhân biểu hiện hạ kali máu; amiloride (5–10 mg 2 lần/ngày) là thuốc lợi tiểu giữ kali hữu ích. Nếu khối u nguyên phát xâm lấn cơ quan lân cận, cần cân nhắc cắt bỏ nguyên khối (en bloc) thận và lách để giảm nguy cơ tái phát."
+  }
+ ],
+ "points": [
+  {
+   "q": "Trọng lượng bình thường của tuyến thượng thận, ba nhóm hormon vỏ thượng thận và vai trò đột biến PRKACA là gì?",
+   "a": "Mỗi tuyến thượng thận bình thường nặng 6–11 g; vỏ thượng thận sản xuất glucocorticoid, mineralocorticoid và tiền chất androgen thượng thận (như DHEA). Đột biến soma hoạt hóa tiểu đơn vị xúc tác PKA là PRKACA gây bệnh trong 40% các khối u liên quan."
+  },
+  {
+   "q": "Các xét nghiệm khi nghi ngờ hội chứng Cushing và tiêu chuẩn nghiệm pháp dexamethasone liều cao?",
+   "a": "Khi nghi ngờ lâm sàng Cushing cần đo cortisol tự do niệu (UFC) 24 giờ và cortisol nước bọt nửa đêm. Nghiệm pháp DEX liều cao đạt ngưỡng khi ức chế cortisol >50% sau uống 2 mg DEX mỗi 6 giờ trong 2 ngày hoặc liều duy nhất 8 mg qua đêm."
+  },
+  {
+   "q": "Tần suất hạ kali máu trong tăng aldosteron tiên phát và liều amiloride điều trị?",
+   "a": "Dù tăng huyết áp kèm hạ kali máu là dấu hiệu đặc trưng của dư thừa mineralocorticoid, chỉ 10–40% bệnh nhân tăng aldosteron tiên phát thực sự biểu hiện hạ kali máu. Amiloride là thuốc lợi tiểu giữ kali hữu ích với liều 5–10 mg 2 lần/ngày."
+  },
+  {
+   "q": "Xử trí ngoại khoa khi khối u vỏ thượng thận nguyên phát xâm lấn các cơ quan lân cận?",
+   "a": "Nếu khối u nguyên phát xâm lấn các cơ quan lân cận, nên xem xét phẫu thuật cắt bỏ nguyên khối (en bloc) thận và lách để giảm nguy cơ tái phát."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong bệnh cảnh tăng aldosteron tiên phát, tỷ lệ bệnh nhân biểu hiện hạ kali máu trên lâm sàng nằm trong khoảng nào?",
+   "o": [
+    "85–95%",
+    "60–75%",
+    "10–40%",
+    "100% các trường hợp"
+   ],
+   "a": 2,
+   "e": "Mặc dù tăng huyết áp kèm hạ kali máu là dấu hiệu đặc trưng, chỉ có 10–40% bệnh nhân tăng aldosteron tiên phát có biểu hiện hạ kali máu.",
+   "ev": "Dấu hiệu lâm sàng đặc trưng của tình trạng dư thừa mineralocorticoid là tăng huyết áp kèm hạ kali máu; tuy nhiên, chỉ có 10–40% bệnh nhân tăng aldosteron tiên phát biểu hiện hạ kali máu."
+  },
+  {
+   "q": "Tiêu chuẩn đáp ứng của nghiệm pháp dexamethasone (DEX) liều cao là ức chế cortisol ở mức nào?",
+   "o": [
+    ">10% sau khi uống 0,5 mg DEX",
+    ">50% sau khi uống 2 mg DEX mỗi 6 giờ trong 2 ngày hoặc một liều duy nhất 8 mg qua đêm",
+    ">90% sau khi tiêm tĩnh mạch 100 mg hydrocortisone",
+    "Không có sự thay đổi nào của nồng độ cortisol"
+   ],
+   "a": 1,
+   "e": "Nghiệm pháp DEX liều cao đánh giá mức ức chế cortisol >50% sau uống 2 mg DEX mỗi 6 giờ trong 2 ngày hoặc một liều duy nhất 8 mg qua đêm.",
+   "ev": "Nghiệm pháp DEX liều cao (Ức chế cortisol >50% sau khi uống 2 mg DEX mỗi 6 giờ trong 2 ngày hoặc một liều duy nhất 8 mg qua đêm)."
+  },
+  {
+   "q": "Khi nghi ngờ lâm sàng hội chứng Cushing, hai xét nghiệm sàng lọc nào được nêu trong phác đồ tiếp cận?",
+   "o": [
+    "Đo UFC 24 giờ và cortisol nước bọt nửa đêm",
+    "Đo renin huyết tương và kali niệu 24 giờ",
+    "Đo metanephrine nước tiểu và gastrin huyết thanh",
+    "Đo DHEA và testosteron vào buổi chiều"
+   ],
+   "a": 0,
+   "e": "Nếu nghi ngờ lâm sàng Cushing, cần đo cortisol tự do niệu (UFC) 24 giờ và cortisol nước bọt nửa đêm.",
+   "ev": "Nếu nghi ngờ lâm sàng Cushing: Đo UFC 24 giờ; cortisol nước bọt nửa đêm."
+  },
+  {
+   "q": "Đột biến soma hoạt hóa ở gen PRKACA (tiểu đơn vị xúc tác của PKA) được xác định là nguyên nhân gây bệnh ở tỷ lệ bao nhiêu trong nhóm khối u thượng thận tương ứng?",
+   "o": [
+    "40%",
+    "15%",
+    "5%",
+    "90%"
+   ],
+   "a": 0,
+   "e": "Các đột biến soma hoạt hóa trong tiểu đơn vị xúc tác của PKA là PRKACA đã được xác định là nguyên nhân gây bệnh trong 40% các khối u này.",
+   "ev": "các đột biến soma hoạt hóa trong tiểu đơn vị xúc tác của PKA là PRKACA đã được xác định là nguyên nhân gây bệnh trong 40% các khối u này."
+  },
+  {
+   "q": "Liều dùng của amiloride trong kiểm soát dư thừa mineralocorticoid và hướng xử trí khi khối u vỏ thượng thận xâm lấn cơ quan lân cận là gì?",
+   "o": [
+    "Amiloride chống chỉ định tuyệt đối; cắt bỏ tuyến yên là lựa chọn ưu tiên",
+    "Amiloride 50–100 mg mỗi tuần; nếu u xâm lấn thì chỉ sinh thiết không phẫu thuật",
+    "Amiloride 1 mg/ngày; mỗi tuyến thượng thận bình thường nặng 50–60 g",
+    "Amiloride 5–10 mg 2 lần/ngày; nếu u xâm lấn cơ quan lân cận, xem xét cắt bỏ khối (en bloc) thận và lách để giảm tái phát"
+   ],
+   "a": 3,
+   "e": "Amiloride dùng liều 5–10 mg 2 lần/ngày; nếu u nguyên phát xâm lấn cơ quan lân cận, xem xét phẫu thuật cắt bỏ khối (en bloc) thận và lách để giảm nguy cơ tái phát.",
+   "ev": "Một loại thuốc hữu ích khác là thuốc lợi tiểu giữ kali amiloride (5–10 mg 2 lần/ngày). || Nếu khối u nguyên phát xâm lấn các cơ quan lân cận, phẫu thuật cắt bỏ khối (en bloc) thận và lách nên được xem xét để giảm nguy cơ tái phát"
+  }
+ ],
+ "imgq": []
+}

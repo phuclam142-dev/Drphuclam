@@ -1,0 +1,781 @@
+# Chương 503: Các acid nucleic lưu hành như sinh thi
+của chuyển hóa học đến từ việc được kết nối trực tiếp với kiểu hình và rất nhạy trong việc đo lường
+các nhiễu loạn bên trong một hệ thống hoặc một bệnh nhân. Mặc dù các ứng dụng lâm sàng của
+chuyển hóa học hiện chỉ giới hạn ở các chỉ định cụ thể, các công nghệ này có tiềm năng được sử
+dụng rộng rãi hơn trong y học. Tuy nhiên, nếu các phương pháp này được sử dụng một cách phù
+hợp, các bác sĩ lâm sàng cần nhận thức được các yếu tố gây nhiễu sinh học và thực tiễn đã được
+thiết lập. Tương tự, kiến thức cơ bản về các công nghệ đang được sử dụng và những hạn chế vốn có
+của chúng là rất quan trọng. Dẫu vậy, chuyển hóa học đang trở thành một phần trong kho vũ khí
+lâm sàng cho chẩn đoán, theo dõi và điều trị bệnh tật. Tài liệu tham khảo (References — giữ nguyên văn)
+Bertholdo D et al: Brain proton magnetic resonance spectroscopy: Introduction and overview. Neuroimaging Clin N Am 23:359, 2013. Choi C et al: 2-Hydroxyglutarate detection by magnetic resonance spectroscopy in IDH-mutated patients with gliomas. Nat Med
+18:624, 2012. Coler EA et al: Metabolomics in the era of artificial intelligence. Microbiota and Host 2:e230017, 2024. Emwas AH et al: NMR spectroscopy for metabolomics research. Metabolites 9:123, 2019. Gencheva R et al: Clinical benefits of direct-to-definitive testing for monitoring compliance in pain management. Pain Physician
+21:E583, 2018. Kantae V: Integration of pharmacometabolomics with pharmacokinetics and pharmacodynamics: Towards personalized drug therapy. Metabolomics 13:9, 2017. Koppel N et al: Chemical transformation of xenobiotics by the human gut microbiota. Science 356:6344, 2017. Langley RJ et al: An integrated clinico-metabolomic model improves prediction of death in sepsis. Sci Transl Med 5:195ra95, 2013. Mayers JR et al: Elevation of circulating branched-chain amino acids is an early event in human pancreatic adenocarcinoma development. Nat Med 20:1193, 2014. Rogers RS et al: Circulating N-lactoyl-amino acids and N-formylmethionine reflect mitochondrial dysfunction and predict mortality
+in septic shock. Metabolomics 20:36, 2024. Townsend MK et al: Reproducibility of metabolomic profiles among men and women in 2 large cohort studies. Clin Chem 59:1657, 2013. Wang TJ et al: Metabolite profiles and the risk of developing diabetes. Nat Med 17:448, 2011. Chương 503: Các acid nucleic lưu hành như sinh thiết lỏng và dấu ấn
+sinh học bệnh không xâm lấn (Circulating Nucleic Acids as Liquid
+Biopsies and Noninvasive Disease Biomarkers)
+503 Các acid nucleic lưu hành như sinh thiết lỏng và dấu ấn sinh học
+bệnh không xâm lấn (Circulating Nucleic Acids as Liquid Biopsies and
+Noninvasive Disease Biomarkers)
+Ash A. Alizadeh, Kiran K. Khush, Yair J. Blumenfeld
+Mặc dù chương này tập trung vào việc sử dụng hiện đại các sinh thiết lỏng (liquid biopsies) và các
+ứng dụng của chúng trong bối cảnh các bệnh lý ác tính, ghép tạng, và xét nghiệm tiền sản không
+xâm lấn, nhưng cũng rất đáng lưu tâm rằng lịch sử của sinh thiết lỏng đã có từ nhiều thế kỷ trước. Thật vậy, ngay từ thế kỷ thứ IV trước Công nguyên (fourth century b.c.), Hippocrates được ghi
+nhận là đã nghiên cứu các dịch cơ thể và thể dịch để chẩn đoán các bệnh lý khác nhau ở bệnh nhân
+của mình. Đến giữa thế kỷ XVII (mid-seventeenth century), việc phân tích các dịch cơ thể (đặc biệt
+là nước tiểu) ngày càng trở thành một nền tảng của y học châu Âu. Tuy nhiên, được cho là quan
+trọng nhất hiện nay, việc sử dụng các dịch cơ thể như sinh thiết lỏng liên quan đến các ứng dụng
+lâm sàng then chốt trong ung thư học, ghép tạng đặc, và chẩn đoán trước sinh (Hình 503-1). Dưới
+đây, chúng tôi thảo luận về những ứng dụng này của sinh thiết lỏng trong bối cảnh quản lý y khoa
+hiện đại đối với những bệnh nhân có nguy cơ ung thư và tiến triển khối u, kết cục sau ghép tạng, và
+quản lý sản khoa. DNA TỰ DO NGOÀI TẾ BÀO TRONG UNG THƯ HỌC (CELL-FREE DNA
+## IN ONCOLOGY)
+Những tiến bộ vượt bậc trong thế kỷ XXI (twenty-first century) về sinh học ung thư đã giúp làm
+thay đổi ung thư học, đặc biệt là với sự ra đời của các liệu pháp điều trị ung thư cá thể hóa, vốn
+thường được lựa chọn bằng cách sử dụng các dấu ấn sinh học phân tử để xác định các điểm yếu đặc
+hiệu của khối u. Tuy nhiên, vì tính không đồng nhất của khối u vẫn là một trở ngại lớn đối với việc
+theo dõi và điều trị ung thư, nên cần có các phương pháp tiếp cận tốt hơn để xác định các đích có
+thể hành động được trên lâm sàng và tạo điều kiện thuận lợi cho các liệu pháp cá thể hóa hiện thân
+cho y học chính xác. Mặc dù có thể học hỏi được nhiều điều từ việc nghiên cứu trực tiếp các mẫu
+sinh thiết khối u, chẳng hạn như xác định đặc tính phân tử giúp cung cấp thông tin cho chẩn đoán và
+theo dõi đáp ứng mô bệnh học, nhưng đây lại là các thủ thuật lâm sàng xâm lấn. Ngoài ra, sinh thiết
+khối u có thể không thu được đủ bệnh phẩm để phân tích và có thể gây rủi ro cho bệnh nhân. Do đó, một phương pháp tiếp cận để phân tích ung thư ít xâm lấn hơn, chẳng hạn như từ một mẫu máu, đóng vai trò là một giải pháp thay thế đầy hấp dẫn tiềm năng trong đánh giá lâm sàng đối với các
+bệnh nhân ung thư. Các khối u nổi tiếng là giải phóng các chất cần phân tích vào các dịch cơ thể, bao gồm cả tuần hoàn
+máu ngoại vi, và việc sử dụng mang tính chẩn đoán các chất phân tích như vậy thường được gọi là
+sinh thiết lỏng (Hình 503-2). Đối với các bệnh ác tính huyết học như bệnh bạch cầu (leukemias), việc kiểm tra trực tiếp các thành phần tạo máu lưu hành là nền tảng cho chẩn đoán, đánh giá đáp
+ứng, và theo dõi bệnh. Thật vậy, các công cụ phân tử đã cho phép phát hiện đặc hiệu các tế bào B u
+lympho (lymphoma B cells) trong tuần hoàn máu bằng kỹ thuật lai tại chỗ (in situ hybridization)
+vào giữa những năm 1980 (mid-1980s), thậm chí trước cả sự ra đời của phản ứng chuỗi polymerase
+(PCR) để phát hiện nhạy hơn. Tuy nhiên, ngay cả khi xem xét các tân sinh huyết học như u lympho, nhiều loại cũng không lưu hành với số lượng lớn trong máu. Thật vậy, sự phân bố giải phẫu chiếm
+ưu thế của hầu hết các bệnh ung thư ở người dẫn đến việc không có các tế bào khối u lưu hành có
+thể phát hiện được như một bằng chứng cho bệnh tồn dư tối thiểu (minimal residual disease [MRD])
+trong khoang tế bào của máu. Ngoài các tế bào khối u thoát mạch lưu hành trong dòng máu dưới dạng các tế bào khối u lưu hành
+(circulating tumor cells [CTCs]), các phương pháp sinh thiết lỏng sử dụng máu ngoại vi cũng bao
+gồm các túi có màng bao bọc được giải phóng bởi các tế bào khối u được gọi là exosome, cũng như
+các dẫn xuất không có màng bao bọc như DNA tự do ngoài tế bào (cell-free DNA [cfDNA]) và
+RNA tự do ngoài tế bào (cell-free RNA [cfRNA]), được giải phóng bởi các tế bào khối u bị chết
+theo chương trình (apoptotic) hoặc hoại tử (necrotic). Mặc dù nguồn sinh thiết lỏng phổ biến nhất là
+máu ngoại vi, nhiều dịch cơ thể khác nhau đã được sử dụng cho các ứng dụng sinh thiết lỏng đặc
+hiệu để thăm dò các khoang giải phẫu liên quan gần kề, cho dù sử dụng nước tiểu, phân, dịch màng
+phổi, dịch màng bụng, dịch rửa phế quản phế nang, nước bọt, hay dịch não tủy. Ví dụ, cfDNA trong
+nước tiểu đã cho thấy nhiều hứa hẹn trong việc phát hiện không xâm lấn các khối u niệu - dục bao
+gồm ung thư biểu mô bàng quang, và sàng lọc ung thư đại trực tràng có thể được thực hiện bằng
+cách sử dụng các xét nghiệm đa chất phân tích tận dụng DNA trong phân. Trong số các dấu ấn sinh học có nguồn gốc từ khối u được nghiên cứu sâu rộng nhất là DNA khối u
+lưu hành trong huyết tương máu, như một phân nhóm của cfDNA. cfDNA trong máu được mô tả
+lần đầu tiên vào năm 1948 bởi Mandel và Metais, nhưng phải mất bốn thập kỷ nữa thì DNA có
+nguồn gốc từ khối u mới lần đầu tiên được quan sát thấy trong huyết tương của bệnh nhân ung thư. Điều thú vị là, cfDNA bị phân mảnh tự nhiên với độ dài tương quan với DNA quấn quanh các
+nucleosome riêng lẻ. Vì cả tế bào khỏe mạnh lẫn tế bào ung thư đều giải phóng DNA của chúng vào
+tuần hoàn, nên một thách thức lớn là đạt được độ nhạy đủ để xác định và định lượng DNA lưu hành
+có nguồn gốc từ khối u (circulating tumor DNA [ctDNA]) trên một nền tảng tiềm tàng rất lớn của
+DNA thể tạng hoặc dòng mầm bình thường, mà phần lớn trong số đó có nguồn gốc từ các nguồn tạo
+máu. Các phương pháp dựa trên giải trình tự thế hệ mới (next-generation sequencing) cung cấp một
+cách để đạt được điều này. Trong hai thập kỷ qua, ctDNA đã được xác lập là một dấu ấn sinh học
+quan trọng để nghiên cứu sinh học khối u và để phát hiện các bệnh ung thư. Tại đây, chúng tôi tóm
+tắt các ứng dụng then chốt của ctDNA trong bối cảnh phát hiện ung thư sớm, sàng lọc có thể gây ra những rủi ro đáng kể và các chi phí liên quan 3 làm hạn chế việc áp dụng
+rộng rãi. Ví dụ, trong khi việc sàng lọc X-quang hàng năm bằng chụp cắt lớp vi tính liều thấp được
+khuyến cáo để sàng lọc ung thư phổi ở các quần thể có nguy cơ cao, thì việc triển khai đã bị phức
+tạp hóa bởi tỷ lệ phát hiện dương tính giả cao (~90%) và sự tuân thủ thấp. Riêng biệt, các loại khối
+u khác nhau hiện đòi hỏi các xét nghiệm sàng lọc tương ứng duy nhất. Cuối cùng, hầu hết các
+phương thức sàng lọc ung thư hiện có vẫn chưa tích hợp đầy đủ một số hiểu biết sâu sắc then chốt
+thu được thông qua việc lập hồ sơ phân tử của hệ gen ung thư. Do đó, có một nhu cầu chưa được
+đáp ứng đối với các phương pháp mới nhằm phát hiện sớm các bệnh ung thư. Phân tích ctDNA là
+một phương pháp tiếp cận đầy hứa hẹn có thể tạo điều kiện thuận lợi cho việc sàng lọc dựa trên máu. Trong bối cảnh này, một số nỗ lực nhằm tận dụng ctDNA để phát hiện sớm đang xuất hiện, bao
+gồm các phương pháp tiếp cận tập trung vào các loại ung thư riêng lẻ, xét nghiệm đa chất phân tích
+kết hợp ctDNA với các dấu ấn sinh học khác bao gồm các protein, và các xét nghiệm phát hiện sớm
+đa ung thư (multicancer early detection [MCED]) rộng hơn tận dụng các đột biến, quá trình methyl
+hóa đặc hiệu mô, hồ sơ phân mảnh cfDNA, và các đặc điểm khác. Bất chấp sự phấn khích lớn lao về triển vọng của chúng, hầu hết các nỗ lực phát hiện ung thư như
+vậy vẫn còn tương đối sớm trong quá trình phát triển. Tính đến năm 2021, chưa có nghiên cứu sàng
+lọc nào áp dụng sinh thiết lỏng một cách tiến cứu như các can thiệp trong các nghiên cứu ngẫu
+nhiên, với các kết cục sống còn là tiêu chí lâm sàng. Thật vậy, cho đến nay chưa có nghiên cứu nào
+chứng minh được lợi thế sống còn của việc phát hiện sớm bằng cách sử dụng sinh thiết lỏng trong
+các thử nghiệm ngẫu nhiên, và điều này vẫn là một rào cản then chốt hạn chế việc áp dụng rộng rãi
+các xét nghiệm này trên lâm sàng. Với những hạn chế này cần lưu ý, các nghiên cứu tiến cứu trong
+tương lai với thời gian theo dõi dài hơn đáng kể
+### Hình 503-1: Các ứng dụng y khoa then chốt của sinh thiết lỏng sử dụng DNA tự do ngoài tế bào
+[c503_01]
+(cfDNA), đặc biệt tập trung vào ung thư học, ghép tạng, và sản khoa.
+ctDNA, circulating tumor DNA (DNA khối u lưu hành); dd-cfDNA, donor-derived cfDNA (cfDNA
+có nguồn gốc từ người hiến); NIPT, noninvasive prenatal testing (xét nghiệm tiền sản không xâm
+lấn).  Nhãn trong sơ đồ: Ung thư học (Oncology) / • Phát hiện sớm (• Early Detection) / • Xác định
+kiểu gen không xâm lấn (ctDNA) (• Noninvasive Genotyping [ctDNA]) / • Đánh giá đáp ứng
+phân tử (• Molecular Response Evaluation) / • Bệnh tồn dư tối thiểu (MRD) (• Minimal
+Residual Disease [MRD]) / Các ứng dụng y khoa then chốt của sinh thiết lỏng cfDNA (Key
+Medical Uses of cfDNA Liquid Biopsies) / Sản khoa (Obstetrics) / • Xét nghiệm tiền sản không
+xâm lấn (NIPT/DNA thai nhi) (• Noninvasive Prenatal Testing [NIPT/fetal DNA]) / • Sàng
+lọc/Chẩn đoán (• Screening/Diagnosis) / • Lệch bội thai nhi (+21, +18, v.v.) (• Fetal
+Aneuploidies [+21, +18, etc]) / • Vi mất đoạn & Trùng đoạn (• Microdeletions & Duplications) / • Các rối loạn đơn gen (• Single-Gene Disorders) / Y học ghép tạng (Transplant Medicine) / • Thải ghép đồng loại cấp tính (dd-cfDNA) (• Acute Allograft Rejection [dd-cfDNA]) / • Hệ vi
+sinh vật/Hệ virus (• Microbiome/Virome) / • Theo dõi miễn dịch tạng chủ (• Monitoring Host
+Immunity) / • Các kháng thể đặc hiệu người hiến (• Donor-specific Antibodies) (xem sơ đồ gốc)
+xác định kiểu gen và phân loại khối u không xâm lấn, đáp ứng phân tử trong quá trình điều trị, và
+MRD sau điều trị triệt căn (Hình 503-3).
+## PHÁT HIỆN UNG THƯ SỚM (EARLY CANCER DETECTION)
+Đối với một số loại ung thư phổ biến bao gồm ung thư biểu mô phổi, đường đại trực tràng, và vú, việc phát hiện ung thư sớm thông qua sàng lọc có thể cải thiện kết cục cho những người trưởng
+thành có các yếu tố nguy cơ đã được xác lập. Tuy nhiên, việc
+dõi là cần thiết để xác lập tốt hơn độ nhạy và độ đặc hiệu của các xét nghiệm MCED trong việc phát
+hiện ung thư sớm, khi xem xét các loại ung thư phổ biến dễ tiếp cận nhất với các can thiệp tại chỗ
+nhằm mục đích điều trị khỏi. Riêng biệt, bởi vì phát hiện sớm ung thư có thể không cải thiện sự
+sống còn đặc hiệu theo bệnh ung thư, các nghiên cứu cũng sẽ được yêu cầu để xác định xem liệu
+các xét nghiệm này có thể mang lại nhiều kết quả dương tính thật hơn là dương tính giả hay không, đặc biệt là vì các kết quả dương tính giả có thể tạo ra một số lượng đáng kể các thủ thuật xâm lấn
+thứ phát tốn kém. Hình 503-2: DNA tự do ngoài tế bào (cfDNA) được giải phóng từ cả các mô lành mạnh lẫn mô
+ác tính.
+Các khối u giải phóng DNA khối u lưu hành (ctDNA), chiếm một phần nhỏ trong toàn bộ cfDNA
+lưu hành. Việc lập hồ sơ phân tử của cfDNA cho phép các ứng dụng phát hiện và theo dõi ung thư. MRD, minimal residual disease (bệnh tồn dư tối thiểu). (Nguồn: Phỏng theo BJ Sworder et al:
+Hematol Oncol, 39, 2021. https://doi.org/10.1002/hon.6_2879.)  Nhãn trong sơ đồ: Lập hồ sơ DNA lưu hành (Circulating DNA Profiling) / Mô lành mạnh
+(Healthy Tissue) / Xác định kiểu gen khối u (Tumor genotyping) / Phát hiện MRD (MRD
+detection) / Các cơ chế kháng thuốc (Mechanisms of resistance) / Mô ác tính (Malignant Tissue)
+(xem sơ đồ gốc)
+### Hình minh họa Chương 503 (trang 9644)
+[c503_02]
+### Hình 503-3: Khung khái niệm để xác định không xâm lấn các nhóm nguy cơ ung thư.
+[c503_03]
+Sơ đồ minh họa ứng dụng của việc lập hồ sơ ctDNA để xác định nguy cơ bất lợi tại các mốc bệnh
+khác nhau. Một bệnh nhân ung thư được hình dung là trải qua các mốc bệnh này theo thời gian, được mô tả như một mũi tên tiến triển từ trái sang phải. Trong chuỗi trình tự thời gian này, ctDNA
+có thể cung cấp thông tin về nguy cơ tại thời điểm chẩn đoán, trong quá trình điều trị, trong theo dõi
+giám sát bệnh, và khi bệnh tiến triển hoặc chuyển dạng bệnh. Tại thời điểm chẩn đoán, việc lập hồ
+sơ DNA khối u thu được từ sinh thiết mô (được biểu thị bằng dao mổ) hoặc huyết tương (được mô
+tả bằng các ống lấy máu) cho phép xác định những bệnh nhân có gánh nặng khối u cao và các phân
+nhóm bệnh được xác định bởi các sai lệch hệ gen đặc hiệu. Đánh giá ctDNA trong và sau điều trị
+tạo điều kiện thuận lợi cho việc phát hiện cả các đột biến kháng thuốc mới xuất hiện lẫn bệnh tồn
+dư tối thiểu (MRD) trước khi tiến triển, với tiềm năng dự đoán không xâm lấn tình trạng tái phát và
+kháng điều trị. Sự tiến hóa của khối u ở một bệnh nhân mang tính giai thoại được minh họa, cho
+thấy đáp ứng của khối u và sự tiến hóa dòng trong toàn bộ tiến trình của bệnh (các dưới dòng có thể
+phát hiện được tại thời điểm chẩn đoán được hiển thị bằng màu xanh lam/xám; một dưới dòng mới
+nổi lên sau điều trị được hiển thị bằng màu đỏ). Việc lập hồ sơ DNA khối u và ctDNA tại mỗi mốc
+được thể hiện bằng một phân tử DNA chuỗi kép. (Phỏng theo F Scherer et al: Distinct biological
+subtypes and patterns of genome evolution in lymphoma revealed by circulating tumor DNA. Sci
+Transl Med 8.364:364ra155- 364ra155, 2016.) ■ NONINVASIVE TUMOR GENOTYPING
+ Nhãn trong sơ đồ: 3982 / Lập hồ sơ ctDNA (ctDNA profiling) / Lập hồ sơ DNA khối u
+và/hoặc ctDNA sử dụng: (Profiling of tumor DNA and/or ctDNA using:) / Sinh thiết mô (Tissue
+biopsies) / Các mẫu huyết tương (Plasma samples) / Chẩn đoán (Diagnosis) / Điều trị (Therapy)
+/ Theo dõi giám sát (Surveillance) / Tiến triển hoặc chuyển dạng bệnh (Progression or disease
+transformation) / Dưới dòng 3 (Subclone 3) / Dưới dòng 1 (Subclone 1) / Dưới dòng 2
+(Subclone 2) / Sự tiến hóa khối u (Tumor evolution) (xem sơ đồ gốc)
+## XÁC ĐỊNH KIỂU GEN KHỐI U KHÔNG XÂM LẤN (NONINVASIVE
+## TUMOR GENOTYPING)
+Các phân nhóm phân tử được xác định bởi các đột biến hoạt hóa trong các gen sinh ung then chốt là
+cơ sở cho nhiều liệu pháp nhắm trúng đích trong ung thư học trên nhiều bệnh ung thư khác nhau. Ví
+dụ, các đột biến có thể nhắm trúng đích trong gen EGFR là yếu tố thúc đẩy sinh ung phổ biến nhất
+trong ung thư phổi không tế bào nhỏ (NSCLC), và sự hiện diện của các đột biến EGFR trong các
+mẫu sinh thiết khối u NSCLC có tương quan chặt chẽ với đáp ứng tích cực đối với các chất ức chế
+tyrosine kinase (TKIs) thụ thể yếu tố tăng trưởng biểu bì (EGFR) phân tử nhỏ. Mặc dù việc xác
+định kiểu gen khối u dựa trên mô vẫn được nhiều người coi là đại diện cho tiêu chuẩn vàng cho các
+mục đích chẩn đoán, các sinh thiết lỏng đã chứng minh giá trị dự đoán dương tính rất cao trong việc
+xác định không xâm lấn kiểu gen khối u trong bối cảnh các bệnh lý ác tính tiến triển. Thật vậy, một
+số xét nghiệm sinh thiết lỏng đã được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) phê
+duyệt để sử dụng như chẩn đoán đồng hành nhằm xác định các đột biến liên quan đến đáp ứng với
+các liệu pháp nhắm trúng đích trong nhiều loại khối u khác nhau. Hiện tại, một số xét nghiệm sinh
+thiết lỏng lập hồ sơ hệ gen toàn diện nhắm vào >50 gen thường xuyên bị đột biến hiện đang có sẵn
+dưới dạng các xét nghiệm xác định kiểu gen khối u không xâm lấn được FDA phê chuẩn cho nhiều
+khối u đặc khác nhau. Ví dụ, xét nghiệm sinh thiết lỏng sử dụng xét nghiệm Guardant360 (Guardant
+Health, Inc.) ở bệnh nhân NSCLC có thể được thực hiện để xác định các đột biến EGFR liên quan
+đến đáp ứng với osimertinib hoặc amivantamab hoặc để xác định các đột biến KRAS liên quan đến
+đáp ứng với sotorasib. Tương tự, xét nghiệm sinh thiết lỏng sử dụng xét nghiệm FoundationOne
+Liquid CDx (Foundation Medicine, Inc.) có thể được thực hiện để xác định các đột biến gen
+BRCA1/2 liên quan đến đáp ứng với rucaparib trong ung thư buồng trứng, các tái sắp xếp ALK liên
+quan đến đáp ứng với alectinib trong NSCLC, các đột biến PIK3CA liên quan đến đáp ứng với
+alpelisib trong ung thư vú, và các đột biến BRCA1, BRCA2, và ATM liên quan đến đáp ứng với
+olaparib trong ung thư tuyến tiền liệt kháng cắt tinh hoàn di căn. Đáng lưu ý, các xét nghiệm như vậy phần lớn được phát triển để xác định kiểu gen khối u không
+xâm lấn trong bối cảnh các bệnh lý ác tính tiến triển và không phù hợp trong bối cảnh các khối u
+giai đoạn sớm. Thật vậy, một phân tích gần đây của Nhóm Công tác Dự án Kiểm định Chất lượng
+Giải trình tự Giai đoạn 2 (SEQC2) do FDA dẫn đầu đã phát hiện ra rằng việc phát hiện ctDNA kém
+tin cậy hơn khi phân suất alen biến thể lưu hành dưới 0.5% đối với các đột biến được quan tâm. Do
+đó, các xét nghiệm hiện có được thiết kế cho mục đích chính là xác định kiểu gen không xâm lấn
+trong bệnh tiến triển thường không tối ưu để phát hiện MRD vì các phân suất alen ctDNA tồn dư
+sau điều trị triệt căn các ung thư đặc khu trú thường thấp hơn nhiều so với 0.5%. Hơn nữa, ngay cả
+trước khi điều trị các bệnh ung thư tiến triển và đặc biệt trong bối cảnh gánh nặng khối u di căn thấp, độ nhạy khiêm tốn của các xét nghiệm sinh thiết lỏng như vậy hiện đòi hỏi rằng nếu các tổn thương
+đặc hiệu được quan tâm không được phát hiện ban đầu trong máu, thì vẫn cần phải sinh thiết khối u
+để xác định xem các đột biến và biến đổi đặc hiệu có hiện diện hay không, vì điều này có thể cung
+cấp thông tin cho việc lựa chọn liệu pháp. CÁC CÂN NHẮC VỀ MẶT SINH HỌC (BIOLOGIC CONSIDERATIONS)
+Ngoài các đột biến soma được tìm thấy trong cfDNA bắt nguồn từ các tế bào khối u, các đột biến
+soma phát sinh trong các mô không phải khối u có thể đóng vai trò như một nguồn "nền" sinh học. Các đột biến như vậy có thể gây nhiễu cho việc sử dụng ctDNA trong việc phát hiện và theo dõi
+ung thư. Các tế bào gốc tạo máu có thể mắc phải các đột biến thông qua một quá trình được gọi là
+tạo máu dòng vô tính liên quan đến tuổi tác (clonal hematopoiesis [CH]), dẫn đến các biến thể có
+thể được tìm thấy trong cả cfDNA lẫn các bạch cầu máu ngoại vi lưu hành. Khi xem xét các tế bào
+máu ngoại vi ở những bệnh nhân không đáp ứng các tiêu chuẩn chẩn đoán bệnh bạch cầu, việc xác
+định các đột biến trong ~20 gen kinh điển liên quan đến các tân sinh huyết học (và vượt quá 2%
+phân suất alen) được gọi là tạo máu dòng vô tính có tiềm năng chưa xác định (clonal hematopoiesis
+of indeterminate potential [CHIP]). CHIP đã được xác định là một yếu tố nguy cơ đối với bệnh tim
+mạch và các tân sinh huyết học và cũng có liên quan mật thiết đối với sinh thiết lỏng (Hình 503-4). Ví dụ, vì hầu hết cfDNA có nguồn gốc từ các nguồn tạo máu, CH đại diện cho một yếu tố đóng góp
+chính vào nền tảng đột biến sinh học cho các ứng dụng khác nhau của sinh thiết lỏng trên khắp các
+bệnh ung thư. Quan trọng là, tỷ lệ hiện hành của các biến thể CH tăng theo độ tuổi của bệnh nhân, các bộ gen lớn hơn, và xét nghiệm nhạy hơn, với tỷ lệ hiện hành đạt gần 100% ở người trưởng
+thành >60 years old (tuổi). Thật vậy, trong các ứng dụng sinh thiết lỏng để xác định không xâm lấn
+các biến đổi soma bằng cách sử dụng cfDNA, CH đại diện cho nguồn sinh học chiếm ưu thế của các
+phát hiện dương tính giả, ngay cả khi điều này có thể thay đổi tùy theo các gen hoặc các tổn thương
+đặc hiệu đang được xem xét. Trong khi CHIP ảnh hưởng không tương xứng đến các gen như
+DNMT3A, TET2, ASXL1, và JAK2, vốn liên quan đến sự thích ứng của tế bào tủy, các nghiên cứu
+giải trình tự quần thể đã chỉ ra rằng nhiều gen hơn nữa trong hệ gen có thể bị ảnh hưởng bởi các đột
+biến soma phát sinh trong quá trình CH ở người trưởng thành cao tuổi. Ví dụ, các nghiên cứu sinh
+thiết lỏng độc lập đã xác định rằng 15–41% (15-41%) đột biến cfDNA trong gen TP53 có thể quy
+cho CH vì chính những tổn thương này đã được tìm thấy trong các bạch cầu máu phù hợp nhưng
+không có trong các mô khối u được sinh thiết. Theo đó, việc xác định trực tiếp kiểu gen của các bạch cầu máu ngoại vi có thể rất hữu ích để tránh
+các đột biến cfDNA như vậy phát sinh từ CH, Hình 503-4: Đóng góp của tạo máu dòng vô tính có tiềm năng chưa xác định (CHIP) vào DNA
+tự do ngoài tế bào, có liên quan đến việc xác định kiểu gen và theo dõi khối u bằng DNA khối u
+lưu hành.
+(Phỏng theo J Boegeholz et al: Hematol Oncol 39, 2021. https://doi.org/10.1002/hon.23_2879.)
+### Hình minh họa Chương 503 (trang 9647)
+[c503_04]
+ Nhãn trong sơ đồ: Mô lành mạnh (Healthy Tissue) / Mô khối u (Tumor Tissue) / Các bạch cầu
+lưu hành không ác tính mang các đột biến dòng, được gọi là tạo máu dòng vô tính có tiềm năng
+chưa xác định (CHIP), cũng giải phóng cfDNA đột biến vào máu. (Nonmalignant circulating
+leukocytes harboring clonal mutations, called clonal hematopoiesis of indeterminate potential
+(CHIP), also release mutant cfDNA into the blood.) / Các mô lành mạnh và mô ung thư giải
+phóng các mảnh DNA tự do ngoài tế bào (cfDNA) vào máu khi các tế bào luân chuyển. (Healthy and cancer tissues release cell-free DNA fragments (cfDNA) into the blood as cells
+turn over.) (xem sơ đồ gốc)
+Chương 503: Các acid nucleic lưu hành như sinh thiết lỏng và dấu ấn
+sinh học bệnh không xâm lấn (Circulating Nucleic Acids as Liquid
+Biopsies and Noninvasive Disease Biomarkers)
+vốn có khả năng là các kết quả dương tính giả đội lốt ctDNA. Tuy nhiên, các nghiên cứu gợi ý rằng ~10% số đột biến được tìm thấy trong cfDNA của những người trưởng thành khỏe mạnh khác có
+thể không được tìm thấy trong các bạch cầu phù hợp. Điều này gợi ý các nguồn không lưu hành
+khác của các đột biến cfDNA như vậy, bao gồm CH phát sinh trong các tiền thân tạo máu không
+lưu hành ở các mô như tủy xương hoặc từ sự tăng sinh dòng của các loại tế bào không tạo máu, không ác tính. Thật vậy, các đột biến soma tái diễn trong các gen như KRAS, MED12, BRAF, và
+các gen khác có thể hiện diện trong các loại tế bào không ác tính đa dạng. Những đột biến này (và
+các đột biến khác) có thể phát sinh trong một loạt các thành phần biểu mô, nội mô, và mô đệm của
+các dị dạng mạch máu, u cơ trơn nội mạc tử cung, bớt hắc tố, và các tăng sinh không ác tính khác. Như được trình bày chi tiết dưới đây, việc kết hợp giải trình tự mô khối u để ban đầu xác định các
+đột biến soma mà sau đó được theo dõi trong các mẫu huyết tương có thể giúp bảo vệ chống lại các
+nguồn nền tảng sinh học không ác tính này. GÁNH NẶNG KHỐI U TRƯỚC ĐIỀU TRỊ (PRETREATMENT TUMOR
+## BURDEN)
+Ở những bệnh nhân đã được chẩn đoán ung thư xác định, các sinh thiết lỏng có thể hữu ích như một
+phương tiện không xâm lấn để xác định kiểu gen khối u bằng huyết tương, theo cách cung cấp
+thông tin cho việc lựa chọn liệu pháp trong các kịch bản như đã mô tả ở trên. Ngoài việc sử dụng
+này, các đánh giá định lượng về gánh nặng khối u trong huyết tương trước khi điều trị cũng có thể
+cung cấp thông tin có giá trị thông qua sinh thiết lỏng. Ví dụ, nồng độ ctDNA trước điều trị đã được
+chứng minh là có mối liên quan đáng kể với các thước đo đã được xác lập về gánh nặng khối u và
+nguy cơ bệnh tật bao gồm giai đoạn, thể tích khối u chuyển hóa, và các dấu ấn protein huyết thanh
+như lactate dehydrogenase trong u lympho, nồng độ CA19-9 trong ung thư tụy, và nồng độ kháng
+nguyên carcinoembryonic trong ung thư đại trực tràng, cùng các bệnh ung thư khác. Quan trọng là, trong nhiều tình huống này và trong các bệnh ung thư khác như NSCLC nơi mà các dấu ấn sinh học
+khối u không xâm lấn không có sẵn, nồng độ ctDNA trước điều trị đã được chứng minh là có giá trị
+tiên lượng mạnh mẽ cho thất bại điều trị và tiến triển bệnh, cung cấp một thước đo nguy cơ mang
+tính tiên lượng độc lập. Thật vậy, các nồng độ ctDNA trước điều trị như vậy có thể được sử dụng để
+đo lường không xâm lấn gánh nặng khối u mà các chỉ số khác nắm bắt kém vốn có thể dẫn đến sai
+lệch trong các thử nghiệm lâm sàng, bao gồm khoảng thời gian từ chẩn đoán đến điều trị trong u
+lympho. Theo đó, nồng độ ctDNA trước điều trị có thể được sử dụng để ngăn ngừa sai lệch lựa
+chọn trong các thử nghiệm lâm sàng tiến cứu. Tuy nhiên, trong khi giá trị tiên lượng độc lập như
+vậy của sinh thiết lỏng đã được xác nhận đối với một số khối u (ví dụ, sử dụng nồng độ CTC trong
+ung thư vú), các thử nghiệm ngẫu nhiên chứng minh tính hữu ích lâm sàng của các phép đo này
+trong việc dự đoán lợi ích điều trị từ các liệu pháp cụ thể vẫn chưa được thực hiện. THEO DÕI ĐÁP ỨNG VỚI ĐIỀU TRỊ (MONITORING RESPONSE TO
+## TREATMENT)
+Vượt ra ngoài ứng dụng của sinh thiết lỏng đối với phát hiện sớm ung thư và xác định kiểu gen khối
+u không xâm lấn, việc sử dụng chúng để theo dõi các đáp ứng điều trị theo cách định lượng và định
+tính rất đáng được thảo luận. Trong nhiều loại ung thư, chẩn đoán hình ảnh chức năng có tiện ích
+trong việc theo dõi đáp ứng toàn thân đối với điều trị, khi xem xét các thay đổi tương đối về gánh
+nặng khối u theo thể tích và/hoặc chuyển hóa để đánh giá đáp ứng hoàn toàn so với đáp ứng một
+phần hoặc bệnh ổn định. Tương tự, trong các bệnh lý ác tính huyết học như bệnh bạch cầu dòng tủy
+mạn tính, mức độ đáp ứng với liệu pháp toàn thân bằng TKIs có thể được theo dõi tại các mốc xác
+định trong khi điều trị liên tục, sử dụng các ngưỡng xác định cho sự giảm mức bản sao BCR-ABL1
+trong máu. Sinh thiết lỏng có thể hữu ích tương tự để đo lường những thay đổi định lượng của
+ctDNA trong khi đang điều trị. Điều quan trọng là, cũng như việc sử dụng chẩn đoán hình ảnh chức
+năng, điều cốt yếu là phải xem xét một số yếu tố then chốt khi sử dụng những thay đổi định lượng
+về nồng độ ctDNA để theo dõi đáp ứng. Chúng bao gồm mô bệnh học khối u cụ thể và bối cảnh
+điều trị (bước một [frontline] so với bệnh tái phát), loại điều trị, thời điểm đánh giá đáp ứng ctDNA
+tạm thời, loại xét nghiệm ctDNA đang được sử dụng và các đặc tính độ nhạy và độ đặc hiệu liên
+quan, và các ngưỡng thay đổi nồng độ ctDNA được quan sát như cung cấp thông tin cho đáp ứng
+phân tử sớm. Ví dụ, các ứng dụng sinh thiết lỏng để đo lường các đáp ứng tạm thời đã được chứng
+minh là dự đoán mạnh mẽ các kết cục sống còn trong u lympho tế bào B lớn lan tỏa và u lympho
+Hodgkin trong bối cảnh bước một. Tại đây, sự giảm 100-fold (gấp 100 lần) (2-log) về nồng độ
+ctDNA sau một chu kỳ hóa trị cảm ứng đã được chứng minh là xác định một cách đáng tin cậy
+ngưỡng đáp ứng phân tử sớm, và sự giảm 2.5-log về nồng độ ctDNA sau hai chu kỳ 3 có thể được sử dụng để xác định một đáp
+ứng phân tử lớn, mà cả hai đều liên quan chặt chẽ với sự sống còn không biến cố và sống còn toàn
+## bộ. BỆNH TỒN DƯ TỐI THIỂU (MINIMAL RESIDUAL DISEASE)
+Như trong trường hợp của một số bệnh lý ác tính huyết học, một khối lượng bằng chứng mới nổi
+hiện chứng minh rằng sinh thiết lỏng bao gồm ctDNA có thể phát hiện MRD sau khi điều trị các
+loại khối u đặc đa dạng như một yếu tố dự báo cho nguy cơ tái phát. Thật vậy, việc phát hiện MRD
+bằng các kỹ thuật dựa trên ctDNA đã cho thấy giá trị dự đoán dương tính cao đến kinh ngạc trong
+việc dự đoán nguy cơ tái phát ở nhiều loại ung thư, bao gồm ung thư biểu mô phổi, đại tràng, trực
+tràng, bàng quang, và vú, cùng những loại khác. Ví dụ, khi xem xét liệu pháp miễn dịch bổ trợ sau
+phẫu thuật cắt bỏ ung thư bàng quang khu trú, một phân tích hồi cứu của một thử nghiệm lâm sàng
+ngẫu nhiên gợi ý mạnh mẽ rằng lợi ích lâm sàng đối với chất ức chế điểm kiểm soát atezolizumab
+có khả năng chỉ giới hạn ở những bệnh nhân có ctDNA MRD có thể phát hiện được trong huyết
+tương máu sau phẫu thuật bằng cách sử dụng các xét nghiệm thiết kế riêng (bespoke assays). Riêng
+biệt, Trung tâm Dịch vụ Medicare và Medicaid gần đây đã hoàn thiện quyết định phạm vi chi trả
+cục bộ đầu tiên để cung cấp chi trả cho xét nghiệm ctDNA MRD nhằm theo dõi ung thư đại trực
+tràng sau phẫu thuật bằng cách sử dụng xét nghiệm Signatera MRD từ Natera, và một dự thảo quyết
+định phạm vi chi trả cục bộ rộng hơn hiện đang được xem xét để cho phép chi trả cho ctDNA MRD
+trên khắp các loại khối u.
+Dựa trên những kết quả này và các kết quả tương tự khác, các thử nghiệm lâm sàng bản lề hiện
+đang được tiến hành nhằm lựa chọn bệnh nhân cho liệu pháp bổ trợ có tích hợp sinh thiết lỏng để
+phát hiện MRD và đo lường đáp ứng đối với các liệu pháp bổ trợ và củng cố như vậy. Cần lưu ý, mặc dù giá trị dự đoán dương tính của ctDNA MRD đối với dự đoán tái phát là cao, độ nhạy lâm
+sàng của một số xét nghiệm hiện tại nhìn chung còn khiêm tốn, với một tỷ lệ đáng kể các trường
+hợp tái phát xảy ra ở những bệnh nhân bị phân loại sai là âm tính với MRD sau các can thiệp ban
+đầu. Như trong trường hợp phát hiện sớm và xác định kiểu gen không xâm lấn được mô tả ở trên, đối với các ứng dụng sinh thiết lỏng cho MRD, điều quan trọng sống còn là phải xem xét các liệu
+pháp cụ thể đã dùng, sinh học của sự giải phóng ctDNA, thời điểm đo lường MRD, các đặc tính
+hiệu năng của xét nghiệm sinh thiết lỏng, và các nguồn nền tảng của cả kỹ thuật lẫn sinh học. Chẳng
+hạn, việc sử dụng tối ưu sinh thiết lỏng cho giá trị dự đoán âm tính của chúng (ví dụ, bằng cách giữ
+lại liệu pháp bổ trợ không cần thiết ở những người không có bằng chứng về MRD) có khả năng đòi
+hỏi những cải thiện bổ sung đáng kể về độ nhạy phân tích và độ nhạy lâm sàng của việc phát hiện
+MRD đối với các khối u đặc. Tuy nhiên, mặc dù tính hữu ích lâm sàng rộng rãi của ctDNA MRD
+đối với cá thể hóa điều trị vẫn chưa được thiết lập đầy đủ, các sinh thiết lỏng vẫn chứa đựng triển
+vọng to lớn trong việc định hướng các liệu pháp bổ trợ và củng cố. CÁC CÂN NHẮC VỀ MẶT KỸ THUẬT (TECHNICAL CONSIDERATIONS)
+Mặc dù nhìn chung chỉ đại diện cho một phần nhỏ các acid nucleic lưu hành trong huyết tương máu, các phân tử ctDNA có nguồn gốc từ khối u có thể được xác định thông qua một loạt các kỹ thuật
+liên quan đến khuếch đại và phát hiện. Các phương pháp này nhìn chung bao gồm các xét nghiệm
+nhắm vào các đột biến đặc hiệu khối u, các biến thể cấu trúc, các biến đổi số lượng bản sao soma, và các đặc điểm biểu sinh và thường liên quan đến việc sử dụng phản ứng chuỗi polymerase (PCR)
+và giải trình tự thông lượng cao. Gần đây, những cải thiện đáng kể về độ nhạy phân tích của sinh
+thiết lỏng đã đạt được thông qua sự kết hợp giữa các cải tiến trong các kỹ thuật phân tử này và các
+phương pháp tính toán liên quan để phân tích dữ liệu tương ứng. Hiện tại, các ứng dụng sinh thiết lỏng cho phát hiện sớm ung thư, xác định kiểu gen khối u không
+xâm lấn, theo dõi đáp ứng, và MRD chủ yếu dựa vào các phương pháp dựa trên giải trình tự hoặc
+dựa trên các kỹ thuật dựa trên đoạn khuếch đại (amplicon) không đòi hỏi giải trình tự, chẳng hạn
+như PCR giọt kỹ thuật số (digital droplet PCR [ddPCR]) hoặc PCR đặc hiệu alen (allele-specific
+PCR [AS-PCR]). Các yếu tố then chốt phân biệt các phương pháp này bao gồm chi phí và thời gian
+trả kết quả cho các xét nghiệm (nhìn chung nghiêng về các phương pháp dựa trên amplicon), cũng
+như phạm vi của các sai lệch hệ gen được đánh giá đồng thời và độ rộng cùng độ sâu của hồ sơ
+phân tử liên quan (nhìn chung nghiêng về các phương pháp dựa trên giải trình tự). Đối với các ứng
+dụng MRD, việc tích hợp nhiều biến đổi soma đặc hiệu khối u vào một xét nghiệm duy nhất có thể
+cho phép các chiến lược dựa trên giải trình tự đa mồi
+đạt được độ nhạy phân tích trong phạm vi phần triệu (parts-per-million) 4, đặc biệt là trong bối cảnh
+các xét nghiệm thiết kế riêng tận dụng kiểu gen khối u. Trong số các kỹ thuật dựa trên giải trình tự khác nhau, các ứng dụng sinh thiết lỏng đã lập hồ sơ
+một cách đa dạng toàn bộ hệ gen người hoặc các tiểu vùng mục tiêu của hệ gen, tùy thuộc vào các
+ứng dụng cụ thể trong ung thư học. Cụ thể hơn, việc nhắm mục tiêu chọn lọc các phần của hệ gen
+người có thể đạt được thông qua làm giàu bằng cách bắt giữ ái lực lai hoặc sử dụng các amplicon
+đặc hiệu quỹ tích (locus), cho dù tập trung vào toàn bộ hệ exome mã hóa hay các vùng hệ gen nhỏ
+hơn, tập trung hơn được quan tâm từ hàng chục đến hàng trăm gen.
+Các nguồn nền tảng sinh học và kỹ thuật có thể hạn chế độ nhạy và độ đặc hiệu của sinh thiết lỏng. Ngoài các chiến lược khác nhau được mô tả để giảm thiểu các nguồn sai số này, nhiều nghiên cứu
+sinh thiết lỏng theo dõi đáp ứng điều trị và ctDNA MRD đã tận dụng các phân tích dựa trên thông
+tin kiểu gen khối u (tumor genotype–informed) để cải thiện hiệu năng. Không giống như các
+phương pháp xác định kiểu gen không xâm lấn hoàn toàn dựa vào huyết tương máu, phương pháp
+tiếp cận dựa trên thông tin kiểu gen khối u này bao gồm việc lập hồ sơ mô khối u để xác định các
+đột biến mà sau đó được theo dõi trong huyết tương máu sau điều trị. Trong việc giảm số lượng đột
+biến đang được xem xét, phương pháp tiếp cận này làm giảm nguy cơ dương tính giả do các nguồn
+sai số nền tảng kỹ thuật và sinh học. Riêng biệt, phương pháp tiếp cận dựa trên thông tin kiểu gen
+khối u có thể ít đòi hỏi hơn về thể tích mẫu máu. Tuy nhiên, do nồng độ lưu hành rất thấp của DNA
+có nguồn gốc từ khối u tại các mốc sau điều trị, việc theo dõi nhiều đột biến dựa trên thông tin kiểu
+gen khối u và giảm thiểu các ảnh hưởng không mong muốn của các sai số sinh học và kỹ thuật là tối
+quan trọng để nắm bắt một cách tối ưu nguy cơ bệnh tật trong các bệnh ung thư đa dạng bằng cách
+sử dụng sinh thiết lỏng để phát hiện ctDNA MRD. DNA TỰ DO NGOÀI TẾ BÀO TRONG GHÉP TẠNG (CELL-FREE DNA IN
+## TRANSPLANTATION)
+Xét nghiệm cfDNA mang lại những công cụ rất mạnh mẽ cho việc theo dõi lâm sàng các bệnh nhân
+nhận ghép tạng. Sau khi ghép, các phân tích cfDNA đã được sử dụng để đánh giá sự phát triển của
+thải ghép đồng loại cấp tính, nghiên cứu sự đa dạng vi sinh vật và tình trạng nhiễm trùng, và định
+lượng miễn dịch của tạng chủ. Phần này mô tả các ứng dụng lâm sàng hiện tại và tiềm năng trong
+tương lai của xét nghiệm cfDNA trong lĩnh vực ghép tạng. PHÁT HIỆN KHÔNG XÂM LẤN TÌNH TRẠNG THẢI GHÉP ĐỒNG LOẠI
+## CẤP TÍNH (NONINVASIVE DETECTION OF ACUTE ALLOGRAFT
+## REJECTION)
+Trong bối cảnh ghép tạng, cfDNA có nguồn gốc từ cả các mô của người nhận lẫn cơ quan hoặc tế
+bào được hiến tặng. Một thủ thuật ghép tạng về bản chất là một “ghép hệ gen”, và các phương pháp
+đã được phát triển để phát hiện và định lượng nồng độ cfDNA có nguồn gốc từ người hiến (donor- derived cfDNA [dd-cfDNA]) sau ghép, với nồng độ tăng cao phản ánh tổn thương mảnh ghép do
+thải ghép cấp tính và các dạng tổn thương mảnh ghép khác. Năm 1998, Lo và các đồng nghiệp lần đầu tiên báo cáo việc phát hiện DNA từ người hiến tạng
+trong huyết tương của người nhận ghép. Bằng cách thực hiện khuếch đại PCR sử dụng các mồi đặc
+hiệu nhiễm sắc thể Y, họ đã có thể xác định dd-cfDNA trong máu của những bệnh nhân nữ nhận
+ghép thận và gan. Công trình ban đầu này đã cung cấp bằng chứng khái niệm về phương pháp tiếp
+cận độc đáo này nhưng bị giới hạn ở những người nhận là nữ của các tạng người hiến là nam (<25%
+các thủ thuật ghép tạng). Sau đó, một chiến lược phổ quát, không phụ thuộc vào giới tính đã được phát triển bằng cách sử
+dụng giải trình tự shotgun toàn bộ hệ gen để đo lường các khác biệt đa hình đơn nucleotide (SNP)
+giữa các cá thể nhằm định lượng tín hiệu của người hiến. Phương pháp tiếp cận này có thể áp dụng
+cho bất kỳ sự kết hợp nào giữa người hiến và người nhận tạng, bất kể giới tính, bằng cách trước tiên
+xác định kiểu gen của người hiến và người nhận để xác định các khác biệt về trình tự mà sau đó có
+thể được sử dụng để xác định cfDNA của người hiến trong máu của người nhận sau khi ghép tạng. Các nghiên cứu tiến cứu về phương pháp tiếp cận này đã chứng minh rằng dd-cfDNA hiện diện ở
+nồng độ rất cao trong vài ngày đầu sau thủ thuật ghép, phản ánh sự chết tế bào bên trong mảnh ghép
+đồng loại do tổn thương thiếu máu cục bộ và tái tưới máu. Tuy nhiên, trong vòng 1–2 weeks (1-2
+tuần) sau khi ghép, nồng độ dd-cfDNA giảm xuống mức cơ bản thấp và duy trì ổn định khi không
+có thải ghép cấp tính. Trong bối cảnh thải ghép cấp tính, nồng độ dd-cfDNA tăng đáng kể trong tuần hoàn của người nhận
+ghép và tương quan với mức độ nghiêm trọng của thải ghép. Các nghiên cứu ban đầu trong ghép
+tim cho thấy rằng, ở giá trị ngưỡng 0.25%, dd-cfDNA có diện tích dưới đường cong đặc trưng hoạt
+động của máy thu (AUC) là 0.60 để phân biệt thải ghép nhẹ, 0.83 để phân biệt thải ghép từ trung
+bình đến nặng, và 0.95 để phân biệt các biến cố thải ghép nặng, mỗi biến cố đều được so sánh với
+tình trạng không có thải ghép. Đáng chú ý, xét nghiệm này có thể được sử dụng để theo dõi giám
+sát cả thải ghép cấp tính qua trung gian tế bào và qua trung gian kháng thể, vì cả hai quá trình đều
+dẫn đến tổn thương mảnh ghép (Hình 503-5). Một nghiên cứu đa trung tâm sau đó đã xác nhận tính
+hữu ích của việc theo dõi dd-cfDNA đối với thải ghép cấp tính, cho thấy rằng, ở ngưỡng 0.25%, dd- cfDNA có giá trị dự đoán âm tính 99% đối với thải ghép cấp tính và sẽ loại bỏ một cách an toàn
+81% các thủ thuật sinh thiết giám sát thường quy. Đáng chú ý, nồng độ dd-cfDNA tăng cao đã được phát hiện vài tuần đến vài tháng trước biến cố
+thải ghép, gợi ý rằng dd-cfDNA là một dấu ấn có độ nhạy cao của tổn thương mảnh ghép và có thể
+cho phép chẩn đoán thải ghép sớm hơn. Việc phát hiện sớm tổn thương mảnh ghép có thể thôi thúc
+việc tăng cường liệu pháp ức chế miễn dịch để ngăn chặn tổn thương mảnh ghép ở giai đoạn sớm và
+ngăn ngừa biến cố thải ghép tiếp theo. Cuối cùng, các nhà nghiên cứu đã chứng minh nồng độ dd-cfDNA cao hơn liên quan đến thải ghép
+qua trung gian kháng thể so với thải ghép qua trung gian tế bào (qua trung gian tế bào T), cũng như
+các loại và độ dài mảnh cfDNA khác nhau trong hai quá trình thải ghép này, gợi ý rằng các mô hình
+dd-cfDNA có khả năng giúp phân biệt hai phân nhóm thải ghép này. Các nghiên cứu song song trong ghép phổi, thận, và gan cũng đã xác nhận tính hữu ích của dd- cfDNA như một dấu ấn sinh học thải ghép cấp tính không xâm lấn. Một nghiên cứu tiến cứu, đa trung tâm trong ghép thận (Diagnosing Acute Rejection in Kidney
+Transplant Recipients [DART]) đã thu nhận 384 bệnh nhân, trên những người này có 107 ca sinh
+thiết thận ghép đã được thực hiện. Nồng độ dd-cfDNA đã phân biệt được giữa các sinh thiết cho
+thấy bất kỳ thải ghép cấp tính nào và các đối chứng (không có thải ghép về mô học), với AUC là
+0.74, độ nhạy 59%, và độ đặc hiệu 85% đối với thải ghép cấp tính ở điểm cắt dd-cfDNA ≥1.0%. Một nghiên cứu đoàn hệ quan sát tiếp theo trên 1092 người trưởng thành nhận ghép thận cho thấy
+dd-cfDNA tăng cao (≥0.5%) có tương quan chặt chẽ với thải ghép đồng loại trên lâm sàng và dưới
+lâm sàng, cùng chức năng mảnh ghép và sự sống còn của mảnh ghép lâu dài. Nghiên cứu cũng chỉ
+ra rằng nồng độ dd-cfDNA tăng cao có liên quan đến nguy cơ tăng gần gấp ba lần trong việc phát
+triển các kháng thể đặc hiệu người hiến mới xuất hiện (de novo donor-specific antibodies) (ví dụ, các kháng thể chống lại mảnh ghép đồng loại). Trong ghép thận, dd-cfDNA có thể tăng cao do các bệnh lý khác ngoài thải ghép, chẳng hạn như
+viêm đài bể thận, và nhiều khả năng là một dấu ấn của tổn thương mảnh ghép nghiêm trọng hơn là
+chỉ riêng thải ghép. Do đó, xét nghiệm theo dõi để xác định nguyên nhân và bản chất của tổn
+thương mảnh ghép hoặc sử dụng giám sát dd-cfDNA chủ yếu ở những bệnh nhân có nguy cơ cao bị
+thải ghép đồng loại sẽ là hợp lý. Các nghiên cứu trong ghép gan đã chứng minh một cách nhất quán nồng độ dd-cfDNA tăng cao
+trong các đợt thải ghép cấp tính được chứng minh bằng sinh thiết. Cũng như trong ghép thận, nồng
+độ dường như tăng lên trước khi phát triển các biểu hiện lâm sàng của thải ghép cấp tính, với dữ
+liệu chứng minh nồng độ tăng cao từ 4–6 days (4-6 ngày) trước khi nồng độ enzym transaminase
+tăng lên và từ 8–15 days (8-15 ngày) trước khi có xác nhận thải ghép bằng sinh thiết. Điều quan
+trọng cần lưu ý là nồng độ dd-cfDNA ở trạng thái ổn định thay đổi giữa các cơ quan được ghép, có
+khả năng liên quan đến khối lượng, mật độ tế bào, hoặc sự tưới máu của cơ quan, với nồng độ 5–
+10% (5-10%) được thấy ở những người nhận ghép gan ổn định và nồng độ <0.1% được thấy ở
+những bệnh nhân ghép tim. Các mô hình dd-cfDNA tương tự cũng đã được quan sát thấy sau ghép phổi, với nồng độ tăng cao
+được phát hiện vài tuần trước và tại thời điểm sinh thiết xuyên phế quản chứng minh thải ghép cấp
+tính. Cũng như trong ghép tim và ghép thận, nồng độ dd-cfDNA tương quan với mức độ nghiêm
+trọng của biến cố thải ghép, với khả năng phân biệt lớn hơn được thấy đối với thải ghép nặng và
+nồng độ cao hơn được thấy trong thải ghép qua trung gian kháng thể so với thải ghép qua trung gian
+tế bào (qua trung gian tế bào T). Nồng độ cfDNA có nguồn gốc từ người hiến cũng dường như có giá trị tiên lượng, ngay cả khi
+không có tổn thương mảnh ghép đồng loại cấp tính. Trong một đoàn hệ ghép phổi, những bệnh
+nhân có nồng độ dd-cfDNA trung bình cao nhất trong vòng 3 months (3 tháng) đầu sau ghép, khi
+không có thải ghép, có nguy cơ cao bị rối loạn chức năng mảnh ghép đồng loại mạn tính và suy
+mảnh ghép đồng loại sau đó. Tương tự, trong ghép thận, nồng độ cfDNA có nguồn gốc từ người
+hiến tại thời điểm xuất viện đã được chứng minh là dự đoán rối loạn chức năng mảnh ghép lúc 1
+year (1 năm)
+nồng độ cơ bản thay đổi theo loại cơ quan, có khả năng liên quan đến khối lượng của cơ quan được
+ghép 3. Hầu hết các nghiên cứu được thực hiện cho đến nay đã chứng minh nồng độ tăng lên khi
+xuất hiện thải ghép cấp tính và các dạng tổn thương mảnh ghép đồng loại khác, với khả năng phân
+biệt cao nhất đối với thải ghép qua trung gian kháng thể và các mức độ nghiêm trọng của thải ghép
+cấp tính qua trung gian tế bào, và đã chỉ ra rằng nồng độ giảm nhanh chóng sau khi điều trị thải
+ghép thành công. Tại thời điểm này, xét nghiệm dd-cfDNA không thể thay thế hoàn toàn sinh thiết cơ quan được
+ghép, vốn cung cấp thông tin chẩn đoán hóa mô miễn dịch và phân tử giúp định hướng điều trị lâm
+sàng. Thay vào đó, xét nghiệm không xâm lấn này làm giảm nhu cầu sinh thiết giám sát và cho
+phép các bác sĩ lâm sàng thực hiện sinh thiết một cách có chọn lọc trên những bệnh nhân thực sự có
+chỉ định, với những cải thiện kèm theo về tính an toàn, chi phí, và sự hài lòng của bệnh nhân. Mục
+tiêu cuối cùng là sử dụng dd-cfDNA để “cá thể hóa” việc quản lý ức chế miễn dịch bằng cách cho
+phép giảm dần điều trị ở những bệnh nhân ổn định có nồng độ dd-cfDNA thấp và tăng cường điều
+trị ở những bệnh nhân có nồng độ tăng gợi ý tổn thương mảnh ghép sớm. THEO DÕI TÍNH ĐA DẠNG VI SINH VẬT VÀ NHIỄM TRÙNG SAU GHÉP
+## TẠNG (MONITORING MICROBIAL DIVERSITY AND INFECTION AFTER
+## TRANSPLANTATION)
+Các liệu pháp ức chế miễn dịch làm giảm nguy cơ thải ghép đồng loại nhưng làm tăng tính nhạy
+cảm của người nhận ghép đối với các biến chứng nhiễm trùng. Sự cân bằng giữa mức độ ức chế hệ
+thống miễn dịch và các nguy cơ cạnh tranh giữa thải ghép và nhiễm trùng là rất tinh tế, và “cửa sổ
+điều trị” mong muốn đối với việc điều trị bệnh nhân là rất hẹp. Hơn nữa, chẩn đoán các biến chứng
+nhiễm trùng sau ghép tạng là một thách thức, vì bệnh nhân nhạy cảm với một loạt các mầm bệnh và
+các xét nghiệm chẩn đoán thông thường dựa trên một giả thuyết tiên nghiệm về nguồn lây nhiễm và
+việc thực hiện các xét nghiệm phân tử cụ thể dựa trên kháng nguyên hoặc dựa trên PCR. Việc giải
+trình tự không cần giả thuyết về thành phần vi sinh vật của cfDNA ở người nhận ghép mở ra một
+cánh cửa nhìn vào trạng thái đáp ứng miễn dịch và chẩn đoán tiềm năng các biến chứng nhiễm
+trùng. Năm 2013, De Vlaminck và cộng sự đã thực hiện giải trình tự shotgun cfDNA của người nhận ghép
+tim và phổi, tiếp theo là gióng hàng với các cơ sở dữ liệu đối chiếu của người và vi sinh vật. Công
+trình này cho thấy rằng 2% các trình tự cfDNA có nguồn gốc từ vi sinh vật, Hình 503-5: Tương quan giữa các số đo tỷ lệ phần trăm DNA tự do ngoài tế bào có nguồn gốc từ
+người hiến (%dd-cfDNA) với tình trạng thải ghép được phân độ theo sinh thiết ghép tim và rối
+loạn chức năng mảnh ghép bằng siêu âm tim.
+A. %dd-cfDNA liên quan đến mức độ nghiêm trọng của thải ghép qua trung gian tế bào cấp tính
+(ACR) theo diễn giải mô bệnh học của sinh thiết nội mạc cơ tim. Thải ghép Độ 0 bao gồm cả ACR
+độ 0 và thải ghép qua trung gian kháng thể (AMR) độ 0. Giá trị P thu được bằng phương pháp
+phương trình ước lượng tổng quát so sánh tất cả các nhóm. B. %dd-cfDNA liên quan đến mức độ
+nghiêm trọng của AMR theo diễn giải mô bệnh học của sinh thiết nội mạc cơ tim. Thải ghép Độ 0
+bao gồm cả ACR độ 0 hoặc 1 và AMR độ 0. Giá trị P thu được bằng phương pháp phương trình ước
+lượng tổng quát so sánh tất cả các nhóm. C. %dd-cfDNA liên quan đến mức độ nghiêm trọng của
+rối loạn chức năng mảnh ghép được đo bằng siêu âm tim. Rối loạn chức năng mảnh ghép được định
+nghĩa là sự giảm phân suất tống máu thất trái (LVEF) ≥5% và được phân tầng thêm theo mức độ
+nghiêm trọng dựa trên mức độ suy giảm LVEF là không có (<5%), nhẹ (5% to <10% [5% đến
+<10%]), trung bình (≥10% to <15% [≥10% đến <15%]), hoặc nặng (≥15%) rối loạn chức năng
+mảnh ghép. Giá trị P thu được bằng phương pháp phương trình ước lượng tổng quát so sánh tất cả
+### Hình minh họa Chương 503 (trang 9654)
+[c503_05]
+các nhóm. (Được tái bản với sự cho phép từ S Agbor-Enoh et al: Cell-free DNA to detect heart
+allograft acute rejection. Circulation 143:1184, 2021.)  Nhãn trong sơ đồ: 3 / p <0.001 / 0.8 / p = 0.016 / 0.6 / 2 / 0.4 / 1 / 0.2 / 0.0 / 0 / 0 1 2 / 0 1 2 / ≥
+/ R / R / ≥ / d / d / e / M / M / R / a / a / d / A / A / M / g / r / g / r / a / r / A / R / R / g / C / C / R /
+A / A / C / A / A / B / 0.8 / p <0.001 / 0.6 / 0.4 / 0.2 / 0.0 / Không (None) / Nhẹ (Mild) / Trung
+bình (Moderate) / Nặng (Severe) / C Mức độ nghiêm trọng của giảm LVEF (Severity of LVEF
+drop) (xem sơ đồ gốc)
+sau ghép. Do đó, nồng độ dd-cfDNA trung bình theo thời gian có thể phản ánh tổn thương mảnh
+ghép tích lũy và các kết cục bất lợi lâu dài liên quan. Trong vài năm qua, các xét nghiệm giải trình tự thế hệ mới có mục tiêu (AlloSure [CareDx, Inc.] và
+Prospera [Natera]) đã được phát triển để định lượng nồng độ dd-cfDNA sau ghép tạng. Các xét
+nghiệm này bao gồm các bộ đa hình SNP có tính đa hình cao, khi được giải trình tự và định lượng, cho phép phân biệt các phân tử cfDNA của người hiến và người nhận bằng cách sử dụng các
+phương pháp tiếp cận tin sinh học. Các xét nghiệm như vậy không yêu cầu xác định kiểu gen của
+người hiến hoặc người nhận, diễn ra nhanh chóng và tương đối hiệu quả về mặt chi phí (đặc biệt khi
+so sánh với giải trình tự toàn bộ hệ gen), và hiện đang có sẵn để sử dụng trên lâm sàng. Tóm lại, dd-cfDNA có thể được phát hiện một cách đáng tin cậy trong huyết tương của người nhận
+ghép. Nồng độ dd-cfDNA ở mức cao ngay sau khi ghép nhưng nhanh chóng giảm xuống mức cơ
+bản trong vòng vài tuần, sau khi tổn thương do thiếu máu cục bộ - tái tưới máu đã thuyên giảm. Các
+nồng độ dd-cfDNA này sau đó duy trì ở mức thấp ổn định khi không có tổn thương mảnh ghép, với
+bao gồm các hệ gen virus, vi khuẩn, và nấm. Sau đó, họ đã nghiên cứu thành phần hệ vi sinh vật
+trong huyết tương ở các cấp độ phân loại phân loại học khác nhau và chỉ ra rằng virus (73%) phong
+phú hơn vi khuẩn (25%) và nấm (2%). Thử nghiệm tiếp theo cho thấy sự phù hợp về mặt định
+lượng giữa số lượng virus được đo bằng giải trình tự và các xét nghiệm PCR định lượng đối với các
+mầm bệnh virus phổ biến sau ghép như herpesvirus. Dữ liệu hiện có về điều trị thuốc trên lâm sàng và liều lượng, bao gồm việc sử dụng thuốc ức chế
+calcineurin và điều trị dự phòng bằng thuốc kháng virus, đã được sử dụng để phân tích các tương
+tác giữa thuốc và hệ vi sinh vật. Các nhà nghiên cứu phát hiện ra rằng cấu trúc của hệ virus đặc biệt
+nhạy cảm với việc sử dụng thuốc và liều lượng—liều cao hoặc nồng độ cao của thuốc ức chế miễn
+dịch làm phát sinh một hệ virus bị chi phối bởi Anelloviridae hoặc virus torque teno, vốn là những
+virus phổ biến không có vai trò gây bệnh đã biết ở người nhưng đã được chứng minh là nhân lên
+trong bối cảnh ức chế hệ thống miễn dịch. Tương tự, lượng tương đối của herpesvirus giảm đáng kể
+sau khi đưa vào sử dụng tác nhân kháng virus dự phòng valganciclovir (Hình 503-6). Sử dụng
+phương pháp tiếp cận này, các nhà nghiên cứu
+### Hình 503-6: Sự phong phú tương đối của hệ gen virus như một hàm số của liều thuốc trong một
+[c503_06]
+đoàn hệ bệnh nhân nhận ghép tim và phổi.
+Thành phần hệ virus trung bình đối với các bệnh nhân được điều trị bằng thuốc ức chế miễn dịch
+tacrolimus (47 bệnh nhân, 380 mẫu) như một hàm số của liều thuốc kháng virus (valganciclovir) và
+nồng độ tacrolimus đo được trong máu. Để giải thích cho tác động chậm trễ của thành phần hệ virus
+đối với liều thuốc, dữ liệu về liều thuốc đã được lọc trung bình theo cửa sổ (kích thước cửa sổ, 45
+days [45 ngày]). Herpesvirales và caudovirales chi phối hệ virus khi bệnh nhân dùng liều thấp thuốc
+ức chế miễn dịch và thuốc kháng virus. Ngược lại, anelloviridae chi phối hệ virus khi bệnh nhân
+dùng liều cao các thuốc này. (Tái bản với sự cho phép từ I De Vlaminck et al: Temporal response of
+the human virome to immunosuppression and antiviral therapy. Cell 155:1178, 2013.)  Nhãn trong sơ đồ: 3986 / Thuốc kháng virus (Valganciclovir) (mg) (Antiviral drugs
+[Valganciclovir] [mg]) / 0–300 / 300–600 / 600–900 / 34% 30% 13% / 0–3 / 15% / 39% 87% /
+31% 21% 6% / 3–6 / 18% / 75% / 60% / 12% 10% 2% / 6–9 / 54% 82% / 72% / 14% 3% 4% /
+9–12 / 80% 84% 87% / 2% 1% 2% / 12–15 / Herpesvirales / Polyomaviridae / Caudovirales /
+Poxviridae / Adenoviridae / Retroviridae / 82% 94% 86% / Anelloviridae / Khác (Other) (xem
+sơ đồ gốc)
+đã chứng minh những thay đổi ngoạn mục trong thành phần virus của hệ vi sinh vật để đáp ứng với
+việc bắt đầu và giảm dần các liệu pháp ức chế miễn dịch và kháng virus sau ghép tạng. Sử dụng phương pháp tiếp cận tương tự, De Vlaminck và các đồng nghiệp đã phân tích cfDNA
+không phải của người như một phương pháp tiếp cận không cần giả thuyết để kiểm tra các biến
+chứng nhiễm trùng sau ghép phổi. Họ đã chỉ ra rằng nồng độ của các trình tự có nguồn gốc từ
+cytomegalovirus trong cfDNA có tương quan tốt với các kết quả xét nghiệm lâm sàng (AUC 0.91). Họ cũng đã xác định được các trình tự của adenovirus, polyomavirus, herpesvirus, và microsporidia
+ở những bệnh nhân bị nhiễm trùng lâm sàng mà trước đó đã lẩn tránh chẩn đoán, gợi ý rằng giải
+trình tự cfDNA có thể là một phương pháp tiếp cận mạnh mẽ để chẩn đoán không thiên lệch các
+nhiễm trùng cơ hội sau ghép tạng. Tuy nhiên, một số trở ngại đối với việc triển khai trên lâm sàng
+trước tiên phải được khắc phục, bao gồm việc thiết lập các ngưỡng đặc hiệu cho từng mầm bệnh để
+phân biệt giữa tình trạng cư trú (colonization), nhiễm trùng (infection), và bệnh thực sự (disease). THEO DÕI TÌNH TRẠNG MIỄN DỊCH CỦA TẠNG CHỦ (MONITORING
+## HOST IMMUNITY)
+Như đã đề cập trước đó, De Vlamink và các đồng nghiệp đã chứng minh rằng họ virus
+Anelloviridae chiếm ưu thế trong hệ virus của những người nhận ghép phổi, khi được phân tích
+bằng giải trình tự cfDNA huyết tương, và chiếm 68% tổng quần thể virus. Sự phong phú tương đối
+của cfDNA anellovirus đặc biệt nhạy cảm với tình trạng ức chế miễn dịch, dao động từ <5% trước
+khi ghép (ví dụ, ở trạng thái không bị ức chế miễn dịch) đến 84% trong các tháng 4.5–6 (4.5-6) sau
+ghép, khi tình trạng ức chế miễn dịch là sâu sắc nhất. Bắt đầu từ 6 months (6 tháng) sau ghép tạng, lượng tương đối của cfDNA anellovirus giảm xuống, tương ứng với sự giảm cường độ ức chế miễn
+dịch (Hình 503-7). Quan sát thấy rằng nồng độ cfDNA anellovirus tăng và giảm theo mức độ ức chế hệ thống miễn
+dịch đã làm nảy sinh giả thuyết rằng sự phong phú của họ virus phổ biến này có thể được sử dụng
+như một
+dấu ấn về sức mạnh tổng thể của đáp ứng miễn dịch. Thật vậy, một dấu ấn toàn cầu về trạng thái
+thực của sự ức chế miễn dịch đã lẩn tránh các bác sĩ ghép tạng cho đến nay, những người hiện đang
+định lượng liều lượng và nồng độ của từng loại thuốc ức chế miễn dịch riêng lẻ nhưng không thể
+đánh giá một cách đáng tin cậy về tác dụng hoặc hiệu lực của chúng khi kết hợp. Để ủng hộ giả
+thuyết này là quan sát tiếp theo cho thấy tải lượng anellovirus thấp hơn (phản ánh tình trạng ít ức
+chế miễn dịch hơn) ở những người nhận ghép phổi bị phát triển thải ghép cấp tính và tương đối cao
+(biểu thị tình trạng ức chế miễn dịch sâu sắc hơn) ở những bệnh nhân có tiến trình sau ghép không
+bị thải ghép, gợi ý rằng tải lượng cfDNA anellovirus có thể là một dấu ấn đại diện cho năng lực
+miễn dịch. Các nghiên cứu tiếp theo đã xác nhận những quan sát này sau các thủ thuật ghép tạng đặc khác nhau
+(Hình 503-8). Một nghiên cứu ghép phổi tiến cứu cho thấy tỷ số nguy hại (hazard ratio [HR]) là
+5.05 đối với các biến chứng nhiễm trùng và HR là 0.48 đối với thải ghép cấp tính cho mỗi mức tăng
+log10 trong tải lượng anellovirus. Các kết quả tương tự đã được quan sát thấy sau ghép gan và ghép
+thận, với nồng độ anellovirus cao hơn liên quan đến các nhiễm trùng cơ hội và bệnh ác tính (các di
+chứng của ức chế miễn dịch mạn tính) và nồng độ thấp hơn liên quan đến thải ghép cấp tính và rối
+loạn chức năng mảnh ghép đồng loại mạn tính. Các nghiên cứu tiến cứu nhằm đánh giá tiềm năng
+của nồng độ anellovirus trong việc dự đoán các biến cố bất lợi liên quan đến miễn dịch và định
+hướng việc phân liều thuốc ức chế miễn dịch ở người nhận ghép thận hiện đang được tiến hành. Tóm lại, giải trình tự cfDNA có vô số ứng dụng lâm sàng sau ghép tạng đặc. Các xét nghiệm
+cfDNA có nguồn gốc từ người hiến hiện có sẵn để theo dõi thải ghép cấp tính và đang được sử dụng
+để giám sát không xâm lấn sau ghép tim, phổi, và thận. Các xét nghiệm này có độ nhạy cao, giúp
+phát hiện sớm tổn thương mảnh ghép, và cũng có thể được sử dụng để theo dõi đáp ứng với liệu
+pháp điều trị thải ghép. Giải trình tự cfDNA cũng có thể được sử dụng để theo dõi những thay đổi
+trong hệ vi sinh vật sau ghép tạng, nhằm đáp ứng với những thay đổi trong
+### Hình 503-7: Sự phong phú của hệ gen virus ở cấp độ họ và bộ của phân loại học cho các
+[c503_07]
+khoảng thời gian khác nhau sau ghép tim và phổi.
+Tỷ lệ anelloviridae tăng nhanh trong vài tháng đầu sau ghép tạng. Tỷ lệ của herpesvirales, caudovirales, và adenoviridae giảm trong cùng khoảng thời gian đó. Sau 6 months (6 tháng), các xu
+hướng ngược lại được quan sát thấy. (Tái bản với sự cho phép từ I De Vlaminck et al: Temporal
+response of the human virome to immunosuppression and antiviral therapy. Cell 155:1178, 2013.)  Nhãn trong sơ đồ: 100 / 3987 / 50 / 0 / 0 3 6 9 12 14 >15 / Khoảng thời gian sau ghép (tháng)
+(Time period post transplant [months]) / Herpesvirales / Polyomaviridae / Caudovirales /
+Poxviridae / Adenoviridae / Retroviridae / Anelloviridae / Khác (Other) (xem sơ đồ gốc)
+liệu pháp ức chế miễn dịch và kháng vi sinh vật, và có khả năng được sử dụng để chẩn đoán các
+nhiễm trùng cơ hội. Cuối cùng, việc định lượng tải lượng cfDNA anellovirus mang lại khả năng
+đánh giá tình trạng tổng thể của đáp ứng miễn dịch tạng chủ, đây là bước đầu tiên cần thiết để cung
+cấp liệu pháp ức chế miễn dịch cá thể hóa cho người nhận ghép. DNA TỰ DO NGOÀI TẾ BÀO TRONG Y HỌC TIỀN SẢN (CELL-FREE DNA
+## IN PRENATAL MEDICINE)
+Các rối loạn di truyền của thai nhi nằm trong số những nguyên nhân hàng đầu gây thai chết lưu, tử
+vong chu sinh, và chậm phát triển lâu dài. Chẩn đoán trước sinh các tình trạng di truyền của thai nhi
+dựa vào việc lấy mẫu xâm lấn các mô thai nhi thông qua chọc ối (lấy mẫu nước ối) hoặc sinh thiết
+gai nhau (chorionic villus sampling [CVS]; lấy mẫu mô bánh nhau). Các xét nghiệm chẩn đoán
+trước sinh là các thủ thuật xâm lấn, sử dụng kim dưới hướng dẫn của siêu âm, không may mang
+theo một nguy cơ nhỏ về sảy thai, vỡ ối non, và sinh non. Trong lịch sử, việc sàng lọc không xâm
+lấn an toàn đối với các rối loạn di truyền của thai nhi, đặc biệt là thể lệch bội (các bất thường về số
+lượng bản sao nhiễm sắc thể như thể ba nhiễm sắc thể 21 hay hội chứng Down), đã được thực hiện
+bằng cách kết hợp nồng độ các chất phân tích trong huyết thanh mẹ (ví dụ, protein huyết tương liên
+quan đến thai kỳ A [PAPP-A], β-human chorionic gonadotropin [β-hCG], α-fetoprotein [AFP], inhibin) với đánh giá siêu âm trong tam cá nguyệt thứ nhất về độ mờ da gáy của thai nhi (một phép
+đo khoảng cách giữa da đầu và da ở vùng cổ thai nhi). Trong khi sàng lọc trước sinh truyền thống
+an toàn hơn các xét nghiệm chẩn đoán xâm lấn, các phương thức này lại có tỷ lệ phát hiện thấp hơn
+và tỷ lệ dương tính giả cao hơn. Những tiến bộ trong công nghệ DNA thai nhi tự do ngoài tế bào
+(cell-free fetal DNA [cfDNA]) đã đưa ra các xét nghiệm tiền sản không xâm lấn an toàn với độ
+chính xác cao hơn nhiều so với sàng lọc truyền thống. Ngày nay, các xét nghiệm cfDNA đã vượt ra
+ngoài việc sàng lọc lệch bội thai nhi, để bao gồm các hội chứng vi mất đoạn và trùng đoạn ở thai
+nhi và thậm chí cả các rối loạn đơn gen. Hơn nữa, RNA tự do ngoài tế bào trong huyết thanh mẹ
+gần đây đã trở thành mục tiêu cho các công nghệ nhằm dự đoán các kết cục thai kỳ bất lợi bao gồm
+sinh non và tiền sản giật. Phần này mô tả việc sử dụng xét nghiệm acid nucleic thai nhi tự do ngoài
+tế bào trong y học tiền sản. XÉT NGHIỆM TIỀN SẢN KHÔNG XÂM LẤN ĐỐI VỚI LỆCH BỘI THAI
+## NHI (NONINVASIVE PRENATAL TESTING FOR FETAL ANEUPLOIDY)
+Sự đi qua của các tế bào thai nhi vào dòng máu người mẹ ban đầu đã được mô tả cách đây gần 80
+years ago (80 năm trước). Sự không tương thích giữa các tế bào hồng cầu thai nhi và tế bào hồng
+cầu của mẹ sau đó đã được xác định là nguyên nhân gây đồng miễn dịch và phù thai (hydrops
+fetalis), một tình trạng có khả năng gây tử vong trong đó các kháng thể của mẹ phát triển để chống
+lại các kháng nguyên hồng cầu thai nhi “ngoại lai”. Với sự phát triển của globulin miễn dịch Rho(D)
+(RhoGAM) và việc sử dụng nó để ngăn ngừa tình trạng đồng miễn dịch RhD ở những người mẹ âm
+tính với RhD mang thai có RhD dương tính, sự chú ý sau đó đã chuyển sang việc nhắm mục tiêu
+vào các tế bào hồng cầu thai nhi để phát hiện thể lệch bội thai nhi. Điều này là do các tế bào hồng
+cầu thai nhi chứa nhân và vật chất hệ gen, trong khi các tế bào hồng cầu của mẹ thì không. Thật
+không may, những nỗ lực nghiên cứu ban đầu trong lĩnh vực này đã không mang lại kết quả đáng
+kể do một số hạn chế cố hữu. Đầu tiên, số lượng tế bào hồng cầu
+### Hình 503-8: Tải lượng TTV (torque teno virus, anellovirus) trong (A) các đợt thải ghép tế bào
+[c503_08]
+cấp tính (ACR) và (B) nhiễm trùng và bệnh cytomegalovirus (CMV) sau ghép gan.
+(Tái bản với sự cho phép từ P Ruiz et al: Torque teno virus is associated with the state of immune
+suppression early after liver transplantation. Liver Transpl 25:302, 2019.)
+ Nhãn trong sơ đồ: 10 10 / p = 0.003 p = 0.005 / 8 8 / 6 6 / 4 4 / 2 2 / Không có ACR (No ACR)
+/ ACR nhẹ (Mild ACR) / ACR trung bình (Moderate ACR) / Không nhiễm CMV (No CMV
+Infection) / Nhiễm CMV (CMV Infection) / Bệnh CMV (CMV Disease) / A / B (xem sơ đồ gốc)
+8 tế bào thai nhi lưu hành giữa nền tế bào hồng cầu mẹ chiếm ưu thế hơn là khá nhỏ. Thứ hai, thời
+gian bán hủy của các tế bào hồng cầu thai nhi lưu hành trong huyết thanh mẹ được phát hiện là khá
+dài, và các tế bào lưu hành thực sự có thể bắt nguồn không chỉ từ thai kỳ hiện tại mà thậm chí từ
+một thai kỳ trước đó. Cuối cùng, công nghệ hiện có vào thời điểm đó, cụ thể là phân tách tế bào
+kích hoạt bằng huỳnh quang, không thể tách chính xác các tế bào để phân lập các tế bào thai nhi ra
+khỏi nền của người mẹ. Năm 1990, Lo và các đồng nghiệp đã xác định rằng cfDNA, chứ không chỉ các tế bào thai nhi, đi
+qua nhau thai và có thể đóng vai trò như một mục tiêu để phát hiện thể lệch bội thai nhi. Điều này
+sau đó đã được xác nhận khi sự hiện diện của DNA từ nhiễm sắc thể Y được tìm thấy trong huyết
+thanh của những phụ nữ mang thai mang thai nhi nam. Trong hai thập kỷ tiếp theo, cfDNA lưu
+hành trong máu mẹ đã được xác định đặc tính, và các kỹ thuật di truyền khác nhau đã được sử dụng
+để phân định sự khác biệt giữa DNA thai nhi và DNA mẹ tự do ngoài tế bào. DNA thai nhi tự do
+ngoài tế bào có một số ưu điểm như một mục tiêu chẩn đoán so với các tế bào thai nhi lưu hành. Đầu tiên, tỷ lệ DNA thai nhi cao hơn nhiều (~5–20% [~5-20%]) so với tỷ lệ các tế bào thai nhi
+trong tuần hoàn mẹ. Thứ hai, nồng độ cfDNA giảm trong vòng vài ngày sau sinh, do đó làm giảm
+nguy cơ DNA từ các thai kỳ trước dẫn đến kết quả sai sót. Thật không may, trong trường hợp phát hiện lệch bội thai nhi, trình tự thực tế của DNA thai nhi từ
+nhiễm sắc thể quan tâm lại giống hệt với trình tự DNA của mẹ, và thách thức là phải phân biệt cái
+này với cái kia. Vào đầu những năm 2000s, kỹ thuật hứa hẹn nhất để phân biệt DNA thai nhi với
+DNA của mẹ là tận dụng các khác biệt biểu sinh giữa hai loại, đặc biệt là ở các nhiễm sắc thể được
+quan tâm, cụ thể là nhiễm sắc thể 21 và nhiễm sắc thể 18. Năm 2008, hai nghiên cứu mang tính
+bước ngoặt, một của Chiu và các đồng nghiệp và một của Fan và các đồng nghiệp, đã mô tả tính
+hữu ích của công nghệ giải trình tự song song ồ ạt như một phương pháp đếm để phát hiện không
+xâm lấn thể lệch bội thai nhi. Công nghệ giải trình tự này cho phép so sánh số lượng các đoạn đọc
+giải trình tự từ nhiễm sắc thể 21 với một số lượng các đoạn đọc tham chiếu dự kiến. Nói cách khác, nếu tìm thấy nhiều trình tự từ nhiễm sắc thể 21 trong huyết thanh mẹ hơn mức người ta mong đợi, thai nhi bị nghi ngờ mắc hội chứng Down. Mặc dù những phát hiện này dựa trên phân tích các đoàn
+hệ hạn chế, các thử nghiệm tiếp theo ở các đoàn hệ mạnh mẽ và đa dạng hơn đã xác nhận những
+phát hiện này, và xét nghiệm cfDNA đã trở thành một xét nghiệm lâm sàng được phê chuẩn vào
+năm 2011. Trong khi trọng tâm ban đầu của xét nghiệm cfDNA là ở những phụ nữ mang thai có nguy cơ cao
+bị lệch bội thai nhi (ví dụ: tuổi mẹ cao, tình trạng nguy cơ cao dựa trên sàng lọc chất phân tích
+huyết thanh, sự hiện diện của các bất thường cấu trúc thai nhi), các nghiên cứu tiếp theo đã xác
+nhận tính hữu ích của công nghệ cfDNA ở cả đoàn hệ nguy cơ cao và nguy cơ thấp, mở đường cho
+việc áp dụng rộng rãi trên lâm sàng. Theo thời gian, rõ ràng là trong khi độ nhạy để phát hiện thể ba
+nhiễm sắc thể 21 bằng cfDNA là cao (>99%), độ nhạy để phát hiện thể ba nhiễm sắc thể 18 và 13
+lại thấp hơn một chút, và giá trị dự đoán dương tính của các xét nghiệm này thay đổi tùy theo nhiễm
+sắc thể quan tâm, cũng như các nguy cơ tiên nghiệm bao gồm tuổi mẹ. Với độ nhạy và giá trị dự
+đoán dương tính thay đổi của các xét nghiệm này, cùng thực tế là hầu hết các hướng dẫn của các hội
+chuyên môn đều khuyến cáo xét nghiệm chẩn đoán khẳng định bằng chọc ối hoặc CVS trong các
+trường hợp xét nghiệm dương tính, các xét nghiệm này thường được gắn nhãn là “sàng lọc tiền sản
+không xâm lấn” (noninvasive prenatal screening [NIPS]) hoặc “xét nghiệm tiền sản không xâm lấn”
+(noninvasive prenatal testing [NIPT]), thay vì “chẩn đoán trước sinh không xâm lấn” (noninvasive
+prenatal diagnosis [NIPD]). Phải nói rằng, vì cả ba thuật ngữ vẫn được sử dụng, vẫn còn nhiều sự
+nhầm lẫn giữa cả bệnh nhân và các nhà cung cấp dịch vụ y tế về độ chính xác của các xét nghiệm
+này và những hạn chế cố hữu của chúng. Ngày nay, xét nghiệm cfDNA được cung cấp bởi các công
+ty tư nhân, các sáng kiến xét nghiệm tiền sản cấp tiểu bang, và một số chương trình sàng lọc công
+cộng trên toàn quốc trên khắp thế giới. XÉT NGHIỆM TIỀN SẢN KHÔNG XÂM LẤN ĐỐI VỚI LỆCH BỘI NHIỄM
+## SẮC THỂ GIỚI TÍNH VÀ TAM NHIỄM NHIỄM SẮC THỂ THƯỜNG HIẾM
+## GẶP (NONINVASIVE PRENATAL TESTING FOR SEX CHROMOSOME
+## ANEUPLOIDY AND RARE AUTOSOMAL TRISOMY)
+Độ chính xác (độ nhạy và giá trị dự đoán dương tính) của NIPT đối với các thể lệch bội nhiễm sắc
+thể giới tính (ví dụ: 45,X, 47,XXY, 47,XXX, và 47,XYY) thậm chí còn thấp hơn so với các thể lệch
+bội nhiễm sắc thể thường phổ biến. Điều này phần lớn là do sự khác biệt về thể khảm nhiễm sắc thể
+giới tính ở thai nhi, nhau thai, và thậm chí cả người mẹ mang thai. Do đó, xét nghiệm nhiễm sắc thể
+giới tính đôi khi được cung cấp tách biệt với
+xét nghiệm lệch bội nhiễm sắc thể thường, và việc tư vấn cụ thể trước xét nghiệm liên quan đến sự
+khác biệt về hiệu năng xét nghiệm là rất cần thiết. Tam nhiễm sắc thể thường hiếm gặp (rare autosomal trisomy [RAT]), tức thể ba nhiễm sắc thể ở
+một nhiễm sắc thể thường khác ngoài nhiễm sắc thể 21, 18, hoặc 13, xảy ra trong <1% tổng số các
+thai kỳ. Nhiều RAT thường liên quan đến sảy thai tự nhiên, nhưng RAT thể khảm có liên quan đến
+các kết cục thai kỳ bất lợi bao gồm thai chậm phát triển trong tử cung. Vì RAT thể khảm cũng có
+thể liên quan đến các kết cục bình thường, không có khuyến cáo nào được chấp nhận phổ quát về
+việc liệu RAT có nên được báo cáo bởi NIPT hay không. PHỤ THUỘC VÀO PHÂN SUẤT THAI NHI (DEPENDENCE ON FETAL
+## FRACTION)
+Khi kinh nghiệm lâm sàng với NIPT ngày càng tăng, rõ ràng là độ chính xác của xét nghiệm phụ
+thuộc vào phân suất DNA thai nhi trong huyết thanh mẹ. Mặc dù DNA thai nhi có thể được tìm thấy
+trong huyết thanh mẹ sớm nhất là từ 4–5 weeks (4-5 tuần) tuổi thai, phân suất thai nhi tăng lên theo
+tuổi thai, và hầu hết các chương trình NIPT khuyến cáo xét nghiệm sau 10 weeks (10 tuần) tuổi thai. Mặc dù mỗi công ty NIPT hoặc chương trình NIPT quốc gia sử dụng một điểm cắt phân suất thai
+nhi khác nhau để báo cáo kết quả một cách chính xác, một tỷ lệ nhỏ bệnh nhân sẽ nhận được kết
+quả “không thể đưa ra kết luận” (no call) hoặc kết quả không thể diễn giải do phân suất thai nhi
+thấp. Các yếu tố dẫn đến “không thể đưa ra kết luận” cũng bao gồm tuổi thai sớm (thường là <10
+weeks [<10 tuần]), béo phì ở mẹ, bệnh tự miễn hoặc bệnh lý ác tính tiềm ẩn của mẹ, và hội chứng
+thai biến mất (vanishing twin; song thai trong đó một thai bị tiêu biến sớm trong thai kỳ). Một số
+nghiên cứu gợi ý có mối liên quan giữa kết quả không thể đưa ra kết luận và nguy cơ lệch bội tăng
+cao, và việc quản lý thích hợp đối với kết quả không thể đưa ra kết luận vẫn còn nhiều tranh cãi, với
+một số khuyến cáo làm lại xét nghiệm NIPT, trong khi những người khác khuyến cáo làm xét
+nghiệm chẩn đoán xâm lấn do nguy cơ lệch bội tăng lên.
+## NIPT TRONG ĐA THAI (NIPT IN MULTIPLE GESTATIONS)
+Trong khi các kết quả ban đầu nghi ngờ tính hữu ích của NIPT trong đa thai, các báo cáo gần đây
+hơn từ các đoàn hệ lớn đã chỉ ra rằng tỷ lệ phát hiện thể lệch bội trong thai đôi phản ánh tương tự
+như trong đơn thai. Hơn nữa, nhiều chương trình NIPT báo cáo tình trạng hợp tử (zygosity) trong
+các trường hợp đa thai. Điều này đặc biệt quan trọng vì người ta cho rằng kết quả NIPT từ các cặp
+song thai cùng trứng (các cặp song thai bắt nguồn từ một phôi duy nhất) sẽ chỉ ra sự hiện diện của
+tình trạng nguyên bội hoặc lệch bội ở cả hai thai, và xét nghiệm tình trạng hợp tử cũng quan trọng
+khi số lượng bánh nhau chưa được xác định hoặc vẫn chưa rõ ràng dựa trên siêu âm. Song thai một
+bánh nhau (tất cả đều là song thai cùng trứng) được coi là có nguy cơ cao hơn song thai hai bánh
+nhau (hầu hết là song thai khác trứng nhưng cũng có thể là song thai cùng trứng) và được quản lý
+khác nhau. Các nền tảng NIPT mới hơn cũng có thể phân biệt sự hiện diện của thể lệch bội ở một
+thai duy nhất trong các trường hợp song thai khác trứng. Dữ liệu về độ chính xác của NIPT trong
+mang thai ba hoặc đa thai trong đó có sự giảm thai đơn lẻ hoặc mất thai sớm thì còn hạn chế hơn. NIPT ĐỐI VỚI CÁC HỘI CHỨNG VI MẤT ĐOẠN/TRÙNG ĐOẠN THAI
+## NHI (NIPT FOR FETAL MICRODELETION/DUPLICATION SYNDROMES)
+Các công nghệ phân tử tiên tiến, đặc biệt là vi mảng nhiễm sắc thể (chromosomal microarray
+[CMA]), hiện là phương pháp chẩn đoán ưu tiên khi thực hiện chọc ối hoặc CVS, đặc biệt trong bối
+cảnh có bất thường thai nhi đã biết hoặc thai chậm phát triển. Không giống như nhiễm sắc thể đồ
+(karyotype) truyền thống, vốn dựa vào đánh giá trực quan các nhiễm sắc thể bởi một bác sĩ tế bào
+bệnh học với độ phân giải khoảng ~5–10 MB (~5-10 MB), CMA là một kỹ thuật phân tử tự động có
+thể xác định các khác biệt nhỏ tới mức một nucleotide đơn lẻ. Lợi ích chính của CMA so với nhiễm
+sắc thể đồ truyền thống là khả năng phát hiện các biến thể số lượng bản sao như các hội chứng vi
+mất đoạn/trùng đoạn (ví dụ: vi mất đoạn 22q11 hoặc hội chứng DiGeorge). Mặc dù trọng tâm của
+NIPT ban đầu là phát hiện trước sinh các thể lệch bội thai nhi, tiềm năng của NIPT trong việc phát
+hiện các tái sắp xếp nhiễm sắc thể nhỏ hơn, bao gồm các biến dị số lượng bản sao (copy number
+variations [CNVs]), gần đây đã được đánh giá và đưa vào chăm sóc lâm sàng. Điều này rất quan
+trọng vì các CNV mang gánh nặng bệnh tật sơ sinh đáng kể, và nguy cơ của các biến thể như vậy có
+thể phổ biến hơn thể ba nhiễm sắc thể 21 ở những phụ nữ mang thai trẻ tuổi. Thật không may, tỷ lệ
+phát hiện các tình trạng như vậy bằng NIPT không mạnh mẽ như đối với phát hiện lệch bội, và các
+giá trị dự đoán dương tính thấp hơn. Hơn nữa, vì hầu hết cfDNA bắt nguồn từ nhau thai (các tế bào
+lá nuôi hợp bào [syncytiotrophoblast]), có lo ngại rằng thể khảm giới hạn ở bánh nhau có thể dẫn
+đến kết quả NIPT sai sót
+nhắm vào các sai lệch hệ gen nhỏ hơn. Tỷ lệ dương tính giả cao có thể dẫn đến sự lo lắng không cần
+thiết của cha mẹ, tăng tỷ lệ xét nghiệm xâm lấn khẳng định, và chấm dứt thai kỳ. Các công ty và
+chương trình xét nghiệm trước sinh cung cấp xét nghiệm cho hội chứng vi mất đoạn 22q11, hội
+chứng Prader-Willi, hội chứng Angelman, hội chứng mất đoạn 1p36, và hội chứng 5p– (5p-) (hội
+chứng tiếng mèo kêu [cri du chat syndrome]). NIPT TOÀN BỘ HỆ GEN VÀ CÁC RỐI LOẠN ĐƠN GEN (WHOLE
+## GENOME NIPT AND SINGLE-GENE DISORDERS)
+Hầu hết các nền tảng NIPT sử dụng giải trình tự thế hệ mới để thu được các đoạn đọc DNA bao phủ
+toàn bộ hệ gen nhưng chỉ báo cáo một phần nhỏ các trình tự được phân tích. Điều này đã dẫn đến
+một cuộc tranh luận về việc liệu NIPT toàn bộ hệ gen có nên được cung cấp và báo cáo hay không. Thúc đẩy thêm cuộc tranh luận là việc đưa vào lâm sàng giải trình tự toàn bộ hệ exome và thậm chí
+giải trình tự toàn bộ hệ gen vào xét nghiệm các mẫu thai nhi thu được bằng chọc ối và CVS, đặc
+biệt là trong bối cảnh các dị tật thai nhi, khi các báo cáo CMA không đưa ra kết luận. Cũng như bất
+kỳ xét nghiệm toàn diện và mạnh mẽ nào, các câu hỏi liên quan đến tỷ lệ dương tính giả và các bất
+thường chưa rõ ý nghĩa đang được xem xét. Ngoài ra, việc có nên giới hạn kết quả ở các đột biến
+gây bệnh đã biết hay không vẫn còn nhiều tranh cãi. Trong khi NIPT toàn bộ hệ gen đang được xem xét, các nền tảng NIPT nhắm vào các rối loạn đơn
+gen gần đây đã được phát triển, và những nền tảng này đang dần trở nên sẵn có trên lâm sàng. Đây
+là một bước tiến đáng kể vì việc sàng lọc người mang gen mở rộng ở người mẹ đối với các rối loạn
+đơn gen đang ngày càng trở nên phổ biến hơn, với các bộ gen toàn diện có sẵn trên lâm sàng bao
+gồm hàng trăm quỹ tích bệnh tiềm ẩn. Khi không có NIPT, các cặp vợ chồng được coi là có nguy
+cơ dựa trên các xét nghiệm sàng lọc người mang gen của mẹ và/hoặc bố (ví dụ: một cặp vợ chồng
+không có triệu chứng mà cả hai bố mẹ đều dị hợp tử đối với một đột biến gen lặn trên nhiễm sắc thể
+thường như bệnh xơ nang) sẽ cần phải trải qua một thủ thuật chẩn đoán xâm lấn để xác nhận hoặc
+loại trừ một tình trạng nghiêm trọng của thai nhi (đồng hợp tử đối với gen xơ nang bất thường). NIPT SỬ DỤNG RNA TỰ DO NGOÀI TẾ BÀO (NIPT USING CELL-FREE
+RNA)
+DNA thai nhi tự do ngoài tế bào không phải là acid nucleic duy nhất được tìm thấy trong huyết
+thanh mẹ. RNA thai nhi tự do ngoài tế bào cũng hiện diện, cung cấp một bức ảnh chụp nhanh độc
+đáo về những gen nào đang được phiên mã tại bất kỳ thời điểm nhất định nào trong thai kỳ. RNA
+thai nhi tự do ngoài tế bào cũng có thể được liên kết với các gen đặc hiệu của mô, mang lại một cửa
+sổ độc đáo nhìn vào các cơ quan thai nhi đang phát triển. Hơn nữa, phân tích nối tiếp hệ phiên mã
+thai kỳ và phân tích toàn diện cfRNA trong huyết thanh mẹ theo thời gian đã được nghiên cứu như
+một phương tiện phát hiện sớm các biến chứng sản khoa phổ biến trong tam cá nguyệt thứ ba bao
+gồm tiền sản giật, thai chậm phát triển, và sinh non tự nhiên. Các nghiên cứu tịnh tiến đã chỉ ra rằng
+những thay đổi trong cfRNA lưu hành có thể được phát hiện sớm ngay từ tam cá nguyệt thứ nhất, mang lại cơ hội xác định các thai kỳ có nguy cơ cao từ nhiều tháng trước khi khởi phát bệnh rõ ràng
+trên lâm sàng. NIPT PHÁT HIỆN BỆNH ÁC TÍNH CỦA NGƯỜI MẸ (NIPT DETECTING
+## MATERNAL MALIGNANCY)
+Bệnh ác tính của người mẹ làm phức tạp khoảng 1 in 1000 to 1 in 1500 (1 trên 1000 đến 1 trên 1500)
+thai kỳ. Các bệnh ung thư phổ biến bao gồm ung thư huyết học, ung thư vú, và ung thư phụ khoa, bao gồm ung thư cổ tử cung và buồng trứng. Bởi vì các công nghệ thế hệ mới giải trình tự cả DNA
+của mẹ và thai nhi, những thay đổi về nồng độ DNA không chỉ có thể chỉ ra các rối loạn ở thai nhi
+mà còn cả bệnh tật của người mẹ. Trong khi hầu hết các xét nghiệm NIPT không thể diễn giải là do
+phân suất thai nhi thấp hoặc các tình trạng khác của thai nhi và/hoặc nhau thai, một nhóm nhỏ có
+thể là do bệnh ác tính chưa được chẩn đoán của người mẹ. Sự hiện diện của nhiều thể lệch bội hoặc
+các thể một nhiễm sắc thể thường đã được báo cáo bởi NIPT ở những bệnh nhân có khối u ác tính
+tiềm ẩn của mẹ, và các trường hợp u lympho, bệnh bạch cầu, khối u ác tính đường tiêu hóa, và khối
+u thần kinh nội tiết ở mẹ được phát hiện tình cờ bằng NIPT đã được mô tả trong y văn.
+## VƯỢT RA NGOÀI GIẢI TRÌNH TỰ THẾ HỆ MỚI (BEYOND NEXT- GENERATION SEQUENCING)
+Trong khi hầu hết các nền tảng NIPT sử dụng công nghệ giải trình tự thế hệ mới, một số nghiên cứu
+đã phân tích tính hữu ích của PCR kỹ thuật số và phân tích tế bào thai nhi cho NIPT. PCR kỹ thuật
+số đã được mô tả như một công cụ hữu ích để xét nghiệm các thai kỳ có nguy cơ mắc các rối loạn
+đơn gen liên kết nhiễm sắc thể X và gen lặn trên nhiễm sắc thể thường cho cả đột biến đơn lẻ và đột
+biến dị hợp tử kép. Mặc dù những nỗ lực ban đầu nhằm phân lập các tế bào thai nhi lưu hành đã bị
+từ bỏ cách đây >20 years ago (>20 năm trước), những tiến bộ gần đây đã dẫn đến các công nghệ
+mới nhắm vào cả các tế bào hồng cầu có nhân của thai nhi lưu hành lẫn
+các nguyên bào nuôi. Tiến bộ này, vẫn đang trong giai đoạn nghiên cứu 3, gợi ý rằng có thể xác
+định và phân lập các tế bào đơn lẻ ngay từ tam cá nguyệt thứ nhất và phân tích chúng bằng khuếch
+đại toàn bộ hệ gen tiếp theo là phân tích số lượng bản sao bằng mảng hoặc giải trình tự thế hệ mới. Phân tích các tế bào thai nhi cũng sẽ cho phép lập hồ sơ biểu hiện gen của thai nhi. TỔNG KẾT (SUMMARY)
+Tựu trung lại, các ứng dụng được mô tả trong chương này tóm tắt một số trong vô số ứng dụng lâm
+sàng của các phương pháp sinh thiết lỏng bao gồm lập hồ sơ cfDNA trong ung thư học, y học ghép
+tạng, và sản khoa. Đối với mỗi lĩnh vực, một số xét nghiệm hiện có đã cho phép các phương pháp
+tiếp cận mang tính biến đổi đối với chẩn đoán bệnh không xâm lấn, đánh giá nguy cơ liên quan, và
+đánh giá các đáp ứng điều trị. Ví dụ, một số xét nghiệm cfDNA có nguồn gốc từ khối u hiện có sẵn
+để phát hiện sớm ung thư, xác định kiểu gen không xâm lấn, đánh giá đáp ứng, và theo dõi MRD
+trên nhiều loại ung thư khác nhau. Các xét nghiệm sinh thiết lỏng cho ung thư học có thể cung cấp
+các thước đo có độ nhạy cao về gánh nặng khối u và nguy cơ liên quan và cũng có thể được sử dụng
+để theo dõi đáp ứng với các liệu pháp điều trị ung thư. Nổi bật trong số các ứng dụng của sinh thiết
+lỏng là việc phát hiện MRD sau điều trị triệt căn các ung thư đặc như một dấu ấn sinh học tiên
+lượng mạnh mẽ với giá trị dự đoán dương tính rất cao đối với nguy cơ tái phát. Tương tự, các acid
+nucleic tự do ngoài tế bào đã làm thay đổi y học ghép tạng. Nồng độ tăng cao của cfDNA có nguồn
+gốc từ người hiến có thể chỉ ra tình trạng thải ghép đồng loại cấp tính, và các xét nghiệm dd-cfDNA
+lâm sàng hiện đang được sử dụng để theo dõi giám sát thải ghép không xâm lấn thay cho các thủ
+thuật sinh thiết xâm lấn. Phân tích cfDNA vi sinh vật có khả năng được sử dụng để sàng lọc các
+nhiễm trùng cơ hội sau ghép tạng và để chẩn đoán không cần giả thuyết về các nhiễm trùng sau
+ghép, và các xét nghiệm lâm sàng như vậy hiện đang được phát triển. Hơn nữa, việc định lượng các
+trình tự cfDNA vi sinh vật cụ thể, chẳng hạn như của họ Anelloviridae, một ngày nào đó có thể cho
+phép các bác sĩ ghép tạng đánh giá tình trạng tổng thể của đáp ứng miễn dịch đồng loại—một mục
+tiêu có thể cho phép cá thể hóa liệu pháp ức chế miễn dịch để tối đa hóa hiệu quả và ngăn ngừa các
+độc tính lâu dài liên quan đến các thuốc này. Cuối cùng, việc phát hiện DNA thai nhi hoặc nhau thai
+tự do ngoài tế bào đã cải thiện việc phát hiện trước sinh thể lệch bội thai nhi và các bất thường hệ
+gen khác. Theo đó, tiềm năng của các kỹ thuật sinh thiết lỏng này đang mở rộng nhanh chóng và đặt
+chúng ta vào đỉnh điểm của một cuộc cách mạng trong quản lý cá thể hóa bệnh nhân trên khắp các
+chuyên ngành y khoa bằng cách sử dụng các kỹ thuật không xâm lấn tiên tiến. Tài liệu tham khảo (References — giữ nguyên văn)
+Alix-Panabières C, Pantel K: Clinical applications of circulating tumor cells and circulating tumor DNA as liquid biopsy. Cancer Discov 6:479, 2016. Bianchi DW, Chiu RWK: Sequencing of circulating cell-free DNA during pregnancy. N Engl J Med 379:464, 2018. Chabon JJ et al: Integrating genomic features for non-invasive early lung cancer detection. Nature 580:245, 2020.
+Crowley E et al: Liquid biopsy: Monitoring cancer-genetics in the blood. Nat Rev Clin Oncol 10:472, 2013. De Vlaminck I et al: Temporal response of the human virome to immunosuppression and antiviral therapy. Cell 155:1178, 2013. Khush KK: Clinical utility of donor-derived cell-free DNA testing in cardiac transplantation. J Heart Lung Transplant 40:397, 2021. Kurtz DM et al: Circulating tumor DNA measurements as early outcome predictors in diffuse large B-cell lymphoma. J Clin Oncol
+36:2845, 2018. Kurtz DM et al: Dynamic risk profiling using serial tumor biomarkers for personalized outcome prediction. Cell 178:699, 2019. Moding EJ et al: Detecting liquid remnants of solid tumors: circulating tumor DNA minimal residual disease. Cancer Discov 11:2968, 2021. Morain S et al: A new era in noninvasive prenatal testing. N Engl J Med 369:499, 2013. Shaw J et al: Non-invasive prenatal testing for aneuploidy, copy-number variants and single-gene disorders. Reproduction 160:A1, 2020. Warsof SL et al: Overview of the impact of noninvasive prenatal testing on diagnostic procedures. Prenat Diagn 35:972, 2015.

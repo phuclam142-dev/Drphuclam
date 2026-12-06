@@ -1,0 +1,98 @@
+{
+ "ch": 364,
+ "section": 11,
+ "title_vi": "Phản vệ (Anaphylaxis)",
+ "title_en": "Anaphylaxis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận diện tỷ lệ biểu hiện ngoài da trong phản vệ (>90%) và nguyên nhân tử vong cơ học do phù mạch thanh quản.",
+  "Nắm được yếu tố nguy cơ tử vong ở bệnh nhân hen tiềm ẩn, tăng tryptase alpha di truyền (HAT) và thuốc điều trị phù mạch di truyền icatibant."
+ ],
+ "read": [
+  {
+   "t": "Phản vệ là phản ứng dị ứng toàn thân đe dọa tính mạng xuất hiện trong vài giây đến vài phút sau tiếp xúc dị nguyên (thuốc, thức ăn, nọc côn trùng cánh màng). Biểu hiện ngoài da gặp ở >90% trường hợp."
+  },
+  {
+   "t": "Bệnh nhân có hen tiềm ẩn tăng nguy cơ tổn thương đường hô hấp dưới nặng và tử vong khi phản vệ. Phù mạch ở nắp thanh môn và thanh quản gây tử vong do tắc nghẽn cơ học."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ xuất hiện biểu hiện ngoài da trong các trường hợp phản vệ?",
+   "a": "Gặp ở >90% trường hợp (nhưng lưu ý ~10% có thể không có dấu hiệu da ban đầu)."
+  },
+  {
+   "q": "Bệnh đồng mắc nào làm tăng mạnh nguy cơ tử vong và tổn thương đường thở nặng trong phản vệ?",
+   "a": "Bệnh hen phế quản tiềm ẩn."
+  },
+  {
+   "q": "Vị trí phù mạch gây tử vong do tắc nghẽn cơ học đường thở?",
+   "a": "Nắp thanh môn và thanh quản."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Biểu hiện ngoài da (mày đay, đỏ bừng, phù mạch) xuất hiện ở khoảng bao nhiêu phần trăm các trường hợp phản vệ?",
+   "o": [
+    "100% tuyệt đối, không có ngoại lệ",
+    "~20% trường hợp",
+    "<5% trường hợp",
+    ">90% trường hợp"
+   ],
+   "a": 3,
+   "e": "Các biểu hiện ngoài da là dạng xuất hiện phổ biến nhất của phản vệ (>90% trường hợp).",
+   "ev": "Các biểu hiện ngoài da là một trong những dạng xuất hiện phổ biến nhất của phản vệ (>90% trường hợp)."
+  },
+  {
+   "q": "Bệnh nhân có bệnh nền nào tiềm ẩn có khuynh hướng bị tổn thương đường hô hấp dưới nghiêm trọng và tăng tỷ lệ tử vong liên quan phản vệ?",
+   "o": [
+    "Hen phế quản",
+    "Viêm dạ dày mạn",
+    "Sỏi mật",
+    "Thoái hóa khớp gối"
+   ],
+   "a": 0,
+   "e": "Những bệnh nhân có bệnh hen tiềm ẩn dễ bị co thắt phế quản nặng và tăng tử vong khi phản vệ.",
+   "ev": "Những bệnh nhân có bệnh hen tiềm ẩn có khuynh hướng bị tổn thương đường hô hấp dưới nghiêm trọng và tăng tỷ lệ tử vong liên quan đến phản vệ."
+  },
+  {
+   "q": "Phù mạch gây tử vong do tắc nghẽn cơ học trong phản vệ xảy ra tại cấu trúc giải phẫu nào?",
+   "o": [
+    "Phế nang đáy phổi",
+    "Tiểu phế quản tận",
+    "Nắp thanh môn và thanh quản",
+    "Khoang màng phổi"
+   ],
+   "a": 2,
+   "e": "Phù nề nắp thanh môn và thanh quản gây tắc nghẽn cơ học đường hô hấp trên dẫn tới tử vong nhanh.",
+   "ev": "Phù mạch dẫn đến tử vong do tắc nghẽn cơ học xảy ra ở nắp thanh môn và thanh quản."
+  },
+  {
+   "q": "Thuốc đối kháng thụ thể bradykinin-2 (icatibant) dùng đường tiêm dưới da trong đợt cấp phù mạch di truyền thường gây tác dụng phụ tại chỗ nào?",
+   "o": [
+    "Phản ứng tại vị trí tiêm (đau, sưng, đỏ)",
+    "Hoại tử ống thận cấp",
+    "Suy tủy giảm 3 dòng",
+    "Mất thính lực vĩnh viễn"
+   ],
+   "a": 0,
+   "e": "Icatibant được biết thường xuyên dẫn đến các phản ứng tại vị trí tiêm dưới da.",
+   "ev": "Icatibant, một thuốc đối kháng thụ thể bradykinin-2 được dùng bằng đường tiêm dưới da để điều trị các đợt cấp của phù mạch di truyền, được biết là thường xuyên dẫn đến các phản ứng tại vị trí tiêm tại chỗ."
+  },
+  {
+   "q": "Ba nhóm tác nhân khởi phát phản vệ thường gặp nhất trong thực hành lâm sàng là gì?",
+   "o": [
+    "Ánh sáng mặt trời, tiếng ồn và nhiệt độ lạnh",
+    "Thuốc, thực phẩm và vết đốt côn trùng cánh màng (Hymenoptera)",
+    "Vi khuẩn lao, nấm Candida và virus cúm",
+    "Thiếu sắt, thiếu vitamin D và hạ kali máu"
+   ],
+   "a": 1,
+   "e": "Phản vệ thường gặp nhất sau tiếp xúc thuốc, thực phẩm hoặc nọc côn trùng cánh màng.",
+   "ev": "thường gặp nhất là thuốc, thực phẩm hoặc vết đốt của côn trùng cánh màng (Hymenoptera)."
+  }
+ ],
+ "imgq": []
+}

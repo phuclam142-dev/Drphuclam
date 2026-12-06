@@ -1,0 +1,98 @@
+{
+ "ch": 64,
+ "section": 2,
+ "title_vi": "Nhạy cảm ánh sáng và các phản ứng khác với ánh nắng mặt trời",
+ "title_en": "Photosensitivity and Other Reactions to Sunlight",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu sự biến thiên bức xạ mặt trời bước sóng 300 nm theo khu vực và mối liên hệ giữa khiếm khuyết sửa chữa DNA với nguy cơ ung thư da.",
+  "Nắm ứng dụng quang trị liệu UV-A liều cao trong bệnh xơ hóa da khu trú, yếu tố nguy cơ u hắc tố và liệu pháp ức chế PD-1/PD-L1 trong MCC di căn."
+ ],
+ "read": [
+  {
+   "t": "Dòng bức xạ mặt trời chạm tới bề mặt Trái Đất ở bước sóng 300 nm có sự biến thiên theo khu vực lên tới gấp 20 lần. Các tổn thương cấu trúc DNA do bức xạ tử ngoại gây ra đòi hỏi cơ chế sửa chữa hiệu quả; những cá nhân bị khiếm khuyết sửa chữa DNA có nguy cơ cao phát triển ung thư da."
+  },
+  {
+   "t": "Về mặt điều trị, quang trị liệu UV-A liều cao có thể mang lại tác dụng có lợi ở một số bệnh nhân mắc các bệnh xơ hóa khu trú ở da như xơ cứng bì khu trú. Trong ung thư tế bào Merkel (MCC), cả hai dạng MCC đều có tính sinh miễn dịch và MCC di căn đã được điều trị thành công ở một số bệnh nhân bằng các thuốc ức chế điểm kiểm soát miễn dịch PD-1/PD-L1; ngoài ra, yếu tố nguy cơ rõ ràng của u hắc tố gồm tiền sử gia đình hoặc bản thân mắc u hắc tố và có nhiều nốt ruồi loạn sản."
+  }
+ ],
+ "points": [
+  {
+   "q": "Mức độ biến thiên theo khu vực của năng lượng bức xạ mặt trời ở bước sóng 300 nm chạm tới bề mặt Trái Đất là bao nhiêu?",
+   "a": "Biến thiên theo khu vực gấp 20 lần (20-fold) về lượng năng lượng ở bước sóng 300 nm chạm tới bề mặt Trái Đất."
+  },
+  {
+   "q": "Vì sao khiếm khuyết sửa chữa tổn thương cấu trúc DNA lại làm tăng nguy cơ ung thư da?",
+   "a": "Vì việc sửa chữa hiệu quả các thực thể cấu trúc DNA do bức xạ gây ra là tối quan trọng; khi khiếm khuyết cơ chế sửa chữa DNA, nguy cơ phát triển ung thư da tăng cao."
+  },
+  {
+   "q": "Vai trò của thuốc ức chế điểm kiểm soát miễn dịch PD-1/PD-L1 trong ung thư tế bào Merkel (MCC) và yếu tố nguy cơ u hắc tố là gì?",
+   "a": "Cả hai dạng MCC đều có tính sinh miễn dịch và MCC di căn đã được điều trị thành công ở một số bệnh nhân bằng thuốc ức chế PD-1/PD-L1; yếu tố nguy cơ u hắc tố rõ ràng gồm tiền sử gia đình/bản thân mắc u hắc tố và nhiều nốt ruồi loạn sản."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Các phép đo dòng bức xạ mặt trời cho thấy sự biến thiên theo khu vực ở bước sóng 300 nm chạm tới bề mặt Trái Đất là bao nhiêu?",
+   "o": [
+    "Gấp 2 lần",
+    "Gấp 5 lần",
+    "Gấp 20 lần",
+    "Gấp 100 lần"
+   ],
+   "a": 2,
+   "e": "Dòng bức xạ mặt trời ở bước sóng 300 nm biến thiên theo khu vực gấp 20 lần.",
+   "ev": "Các phép đo dòng bức xạ mặt trời cho thấy sự biến thiên theo khu vực gấp 20 lần (20-fold) về lượng năng lượng ở bước sóng 300 nm chạm tới bề mặt trái đất."
+  },
+  {
+   "q": "Nhóm cá nhân nào có nguy cơ cao phát triển ung thư da liên quan trực tiếp tới cơ chế phân tử được nêu trong chương?",
+   "o": [
+    "Người có nhiều giãn mạch dạng thảm",
+    "Những người có nồng độ SAAG <1,1 g/dL",
+    "Bệnh nhân hội chứng Gilbert",
+    "Những cá nhân bị khiếm khuyết sửa chữa DNA"
+   ],
+   "a": 3,
+   "e": "Việc sửa chữa hiệu quả các thực thể cấu trúc DNA là tối quan trọng; cá nhân khiếm khuyết sửa chữa DNA có nguy cơ cao phát triển ung thư da.",
+   "ev": "Việc sửa chữa hiệu quả các thực thể cấu trúc này là tối quan trọng, vì những cá nhân bị khiếm khuyết sửa chữa DNA có nguy cơ cao phát triển ung thư da."
+  },
+  {
+   "q": "Quang trị liệu UV-A liều cao có thể có lợi trong nhóm bệnh lý da nào sau đây?",
+   "o": [
+    "Các bệnh xơ hóa khu trú ở da, như xơ cứng bì khu trú",
+    "SJS/TEN cấp tính",
+    "Pemphigus thông thường nặng",
+    "Phản ứng nhạy cảm ánh sáng cấp"
+   ],
+   "a": 0,
+   "e": "Quang trị liệu UV-A liều cao có thể có tác dụng có lợi ở một số bệnh nhân mắc bệnh xơ hóa khu trú ở da như xơ cứng bì khu trú.",
+   "ev": "Dựa trên những quan sát này, điều đó có thể giải thích tại sao quang trị liệu UV-A liều cao có thể có tác dụng có lợi ở một số bệnh nhân mắc các bệnh xơ hóa khu trú ở da, chẳng hạn như xơ cứng bì khu trú."
+  },
+  {
+   "q": "Nhóm thuốc nào đã điều trị thành công một số bệnh nhân ung thư tế bào Merkel (MCC) di căn?",
+   "o": [
+    "Thuốc ức chế điểm kiểm soát miễn dịch PD-1/PD-L1",
+    "Thuốc ức chế JAK đường uống",
+    "Aminobisphosphonat tĩnh mạch",
+    "Các vaptan đối kháng thụ thể vasopressin"
+   ],
+   "a": 0,
+   "e": "Cả hai dạng MCC đều có tính sinh miễn dịch và MCC di căn đã được điều trị thành công ở một số bệnh nhân bằng thuốc ức chế PD-1/PD-L1.",
+   "ev": "Cả hai dạng MCC đều có tính sinh miễn dịch, và MCC di căn đã được điều trị thành công ở một số bệnh nhân bằng các thuốc ức chế điểm kiểm soát miễn dịch PD-1/PD-L1."
+  },
+  {
+   "q": "Các yếu tố nguy cơ rõ ràng được liệt kê cho u hắc tố (melanoma) bao gồm:",
+   "o": [
+    "Tiền sử nhiễm HPV dưới 100 type",
+    "Tiền sử gia đình hoặc bản thân mắc u hắc tố và có nhiều nốt ruồi loạn sản",
+    "Dùng kem chống nắng chắn UV-A",
+    "Tiền sử viêm da ứ trệ đơn thuần"
+   ],
+   "a": 1,
+   "e": "Yếu tố nguy cơ rõ ràng bao gồm tiền sử gia đình hoặc bản thân mắc u hắc tố và có nhiều nốt ruồi loạn sản (dysplastic nevi).",
+   "ev": "Các yếu tố nguy cơ rõ ràng bao gồm tiền sử gia đình hoặc bản thân mắc u hắc tố và có nhiều nốt ruồi loạn sản (dysplastic nevi)."
+  }
+ ],
+ "imgq": []
+}

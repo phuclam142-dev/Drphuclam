@@ -1,0 +1,125 @@
+{
+ "ch": 488,
+ "section": 18,
+ "title_vi": "Sinh học của sự lão hóa",
+ "title_en": "Biology of Aging",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày 12 đặc trưng sinh học của sự lão hóa (hallmarks of aging) và quy luật tử vong theo hàm số mũ Gompertz.",
+  "Giải thích vai trò của hạn chế calo (CR, giảm ~30–50% năng lượng), nhịn ăn định kỳ và đáp ứng hormesis.",
+  "Nêu khái niệm Khoa học lão hóa (Geroscience) và các can thiệp dược lý tiềm năng nhằm kéo dài thời gian sống khỏe (health span)."
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa lão hóa và chuyển dịch nhân khẩu học toàn cầu"
+  },
+  {
+   "t": "12 đặc trưng sinh học của sự lão hóa (Hallmarks of Aging)"
+  },
+  {
+   "t": "Hạn chế calo (Caloric Restriction), nhịn ăn định kỳ và hormesis"
+  },
+  {
+   "t": "Khoa học lão hóa (Geroscience) và can thiệp dược lý"
+  }
+ ],
+ "points": [
+  {
+   "q": "Cột mốc nhân khẩu học lịch sử về người cao tuổi được nêu trong Chương 488?",
+   "a": "Lần đầu tiên trong lịch sử nhân loại, số người trên 65 tuổi đã vượt quá số trẻ em dưới 5 tuổi."
+  },
+  {
+   "q": "Ba thành phần mô tả sự lão hóa trong Chương 488?",
+   "a": "(A) 12 đặc trưng phân tử/tế bào của lão hóa; (B) Thành phần kiểu hình (nhiều bệnh mạn tính và hội chứng lão hóa); (C) Thành phần thống kê (nguy cơ tử vong tăng theo hàm số mũ Gompertz theo tuổi)."
+  },
+  {
+   "q": "Hiệu quả của hạn chế calo (Caloric Restriction - giảm ~30–50% khẩu phần) trong nghiên cứu?",
+   "a": "Làm tăng thời gian sống khỏe (health span) bằng cách giảm nguy cơ mắc đái tháo đường, bệnh tim mạch và ung thư."
+  },
+  {
+   "q": "Đáp ứng hormesis (hormetic stressors) trong sinh học lão hóa là gì?",
+   "a": "Sự tiếp xúc liều thấp với tác nhân gây stress nhẹ (hóa học, nhiệt, phóng xạ, hạn chế năng lượng) tạo tiền đề giúp tế bào/sinh vật tăng khả năng chống chịu với stress oxy hóa và tổn thương nặng hơn sau đó."
+  },
+  {
+   "q": "Mục tiêu cốt lõi của Khoa học lão hóa (Geroscience)?",
+   "a": "Xem tuổi già là yếu tố nguy cơ chính của nhiều bệnh mạn tính và tác động trực tiếp vào cơ chế lão hóa bằng các can thiệp điều trị để kéo dài thời gian sống khỏe."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo Chương 488, cột mốc nhân khẩu học quan trọng lần đầu tiên xảy ra trên toàn cầu hiện nay là gì?",
+   "o": [
+    "Tuổi thọ trung bình giảm xuống còn 40 tuổi",
+    "Số trẻ em dưới 5 tuổi gấp đôi người trên 65 tuổi",
+    "Số người trên 65 tuổi đã vượt quá số trẻ em dưới 5 tuổi",
+    "Không còn bệnh mạn tính ở người trên 80 tuổi"
+   ],
+   "a": 2,
+   "e": "Lần đầu tiên trong lịch sử nhân loại, số người trên 65 tuổi đã vượt quá số trẻ em dưới 5 tuổi.",
+   "ev": "Lần đầu tiên, số người trên 65 tuổi hiện nay đã vượt quá số trẻ em dưới 5 tuổi"
+  },
+  {
+   "q": "Trong mô hình sinh học lão hóa, thành phần thống kê đặc trưng cho nguy cơ tử vong theo tuổi ở hầu hết các loài là quy luật nào?",
+   "o": [
+    "Phân bố ngẫu nhiên không liên quan tuổi",
+    "Giảm tuyến tính sau tuổi 50",
+    "Hằng định không đổi từ 20 đến 90 tuổi",
+    "Tăng theo hàm số mũ Gompertz theo tuổi"
+   ],
+   "a": 3,
+   "e": "Sự lão hóa đi kèm 12 đặc trưng sinh học, kiểu hình bệnh mạn tính/hội chứng lão hóa và nguy cơ tử vong tăng theo hàm số mũ (Gompertz) theo tuổi.",
+   "ev": "một thành phần thống kê mà ở hầu hết các loài liên quan đến sự gia tăng theo hàm số mũ (Gompertz) về nguy cơ tử vong theo tuổi."
+  },
+  {
+   "q": "Can thiệp hạn chế calo (CR) trong các nghiên cứu thường cung cấp lượng thức ăn ít hơn khoảng bao nhiêu phần trăm so với nhóm ăn tự do, và mang lại lợi ích gì?",
+   "o": [
+    "Ít hơn 95%; gây suy kiệt ngay",
+    "Ít hơn ~30–50%; giúp tăng thời gian sống khỏe nhờ giảm nguy cơ đái tháo đường, bệnh tim mạch và ung thư",
+    "Chỉ giảm 1%; không có tác dụng",
+    "Tăng thêm 50% lượng calo"
+   ],
+   "a": 1,
+   "e": "CR (giảm ~30–50% lượng thức ăn) được xác nhận làm tăng thời gian sống khỏe (health span) bằng cách giảm đái tháo đường, tim mạch và ung thư.",
+   "ev": "CR bao gồm việc cung cấp cho động vật lượng thức ăn ít hơn (thường ít hơn ~30–50% so với nhóm chứng ăn tự do)... xác nhận rằng CR làm tăng thời gian sống khỏe bằng cách giảm nguy cơ mắc đái tháo đường, bệnh tim mạch và ung thư."
+  },
+  {
+   "q": "Đáp ứng hormesis trong sinh học lão hóa mô tả hiện tượng nào?",
+   "o": [
+    "Tiếp xúc liều thấp với tác nhân stress nhẹ kích hoạt cơ chế thích nghi giúp tăng khả năng chống chịu trước stress oxy hóa nặng hơn",
+    "Tế bào chết ngay khi gặp bất kỳ stress nhẹ nào",
+    "Lão hóa và tử vong được lập trình sẵn ở động vật sinh sản một lần",
+    "Suy giảm hoàn toàn miễn dịch bẩm sinh"
+   ],
+   "a": 0,
+   "e": "Hormesis là đáp ứng thích nghi với stress nhẹ tạo tiền đề tăng cường sức chống chịu tế bào đối với stress oxy hóa và các tác nhân gây hại.",
+   "ev": "Các đáp ứng thích nghi với stress do các tác nhân có hại ... tạo tiền đề cho một sinh vật, khiến nó có khả năng chống chịu với các liều cao hơn... bằng cách tăng cường khả năng phục hồi của tế bào"
+  },
+  {
+   "q": "Hướng tiếp cận Geroscience (Khoa học lão hóa) đặt trọng tâm vào quan điểm nào?",
+   "o": [
+    "Chỉ điều trị từng triệu chứng riêng lẻ ở giai đoạn cuối",
+    "Nhắm vào cơ chế sinh học của sự lão hóa như một mục tiêu điều trị để phòng ngừa đồng thời nhiều bệnh mạn tính",
+    "Cấm sử dụng thuốc ở người trên 65 tuổi",
+    "Lão hóa hoàn toàn không liên quan đến bệnh tim mạch và ung thư"
+   ],
+   "a": 1,
+   "e": "Tuổi già là yếu tố nguy cơ chính của nhiều bệnh mạn tính; Geroscience hướng tới can thiệp trực tiếp vào quá trình lão hóa.",
+   "ev": "Tuổi già là yếu tố nguy cơ chính của nhiều bệnh mạn tính. Một mặt, có quan điểm cho rằng lão hóa cũng tương tự như bất kỳ bệnh lý nào khác và do đó có thể tiếp cận được bằng các can thiệp điều trị."
+  },
+  {
+   "q": "Động vật có xương sống sống thọ nhất được nhắc đến trong Chương 488 (có thể sống gần 400 năm) là loài nào?",
+   "o": [
+    "Cá mập Greenland",
+    "Cá voi xanh",
+    "Rùa Galápagos",
+    "Voi châu Phi"
+   ],
+   "a": 0,
+   "e": "Cá mập Greenland là động vật có xương sống sống thọ nhất, đạt gần 400 năm tuổi.",
+   "ev": "Động vật có xương sống sống thọ nhất là cá mập Greenland, có thể sống tới gần 400 năm tuổi."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,102 @@
+{
+ "ch": 353,
+ "section": 10,
+ "title_vi": "Bệnh gan liên quan đến rượu",
+ "title_en": "Alcohol-Associated Liver Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết phổ bệnh lý của bệnh gan liên quan đến rượu (ALD), đặc điểm sinh hóa điển hình và các yếu tố nguy cơ tiến triển xơ gan.",
+  "Áp dụng thang điểm Maddrey (MDF), MELD và chỉ số Lille trong đánh giá mức độ nặng và chỉ định/ngưng glucocorticoid ở viêm gan liên quan đến rượu."
+ ],
+ "read": [
+  {
+   "t": "Bệnh gan liên quan đến rượu (ALD) bao gồm phổ tổn thương từ thoái hóa mỡ, viêm gan thoái hóa mỡ đến xơ hóa và xơ gan (chiếm 48% trong 1,16 triệu ca tử vong do xơ gan hàng năm toàn cầu). Hút thuốc lá là một yếu tố nguy cơ độc lập đối với xơ gan do rượu. Bệnh nhân viêm gan liên quan đến rượu thường uống nhiều (>40 g/ngày ở nữ, >50–60 g/ngày ở nam) trong >6 tháng với thời gian kiêng rượu <60 ngày trước khởi phát; xét nghiệm đặc trưng bởi AST và ALT tăng không vượt quá 400 IU/L, tỷ lệ AST/ALT >1,5 và bilirubin huyết thanh >3 mg/dL, trong khi 80% bệnh nhân đã có xơ gan nền tảng."
+  },
+  {
+   "t": "Đo độ cứng gan (như đo độ đàn hồi thoáng qua FibroScan) giúp phát hiện tiến triển xơ hóa. Cho đến nay, liệu pháp hiệu quả nhất để giảm tiến triển và đảo ngược ALD là kiêng rượu kéo dài (chưa có thuốc nào được phê duyệt cho thoái hóa mỡ/viêm gan thoái hóa mỡ do rượu). Ở thể viêm gan cấp nặng (chỉ số phân biệt Maddrey MDF ≥32 hoặc MELD >20, tử vong ngắn hạn ~30% sau 3 tháng), glucocorticoid mang lại lợi ích sống sót sau khi đã kiểm soát nhiễm trùng, nhiễm khuẩn huyết và xuất huyết tiêu hóa; tuy nhiên nếu điểm Lille không cải thiện (≥0,45) sau 7 ngày, bệnh nhân khó hưởng lợi khi tiếp tục glucocorticoid."
+  }
+ ],
+ "points": [
+  {
+   "q": "Ngưỡng tiêu thụ rượu và thời gian kiêng rượu điển hình ở bệnh nhân viêm gan liên quan đến rượu là bao nhiêu?",
+   "a": "Thường uống >40 g/ngày ở nữ và >50–60 g/ngày ở nam trong >6 tháng, với thời gian kiêng rượu <60 ngày trước khi khởi phát triệu chứng."
+  },
+  {
+   "q": "Đặc điểm men gan và bilirubin điển hình trong viêm gan liên quan đến rượu là gì?",
+   "a": "AST và ALT tăng nhưng không vượt quá 400 IU/L, tỷ lệ AST/ALT >1,5 và bilirubin huyết thanh >3 mg/dL."
+  },
+  {
+   "q": "Ngưỡng điểm Maddrey (MDF) và MELD nào xác định viêm gan liên quan đến rượu mức độ nặng có chỉ định glucocorticoid?",
+   "a": "MDF ≥32 hoặc MELD >20 xác định thể nặng (tử vong ~30% sau 3 tháng) có lợi ích sống sót với glucocorticoid khi đã kiểm soát nhiễm trùng và xuất huyết tiêu hóa."
+  },
+  {
+   "q": "Vai trò của điểm Lille sau 7 ngày điều trị glucocorticoid là gì?",
+   "a": "Điểm Lille ≥0,45 sau 7 ngày cho thấy không đáp ứng và bệnh nhân khó có khả năng hưởng lợi từ việc tiếp tục glucocorticoid."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân nam tiền sử uống >60 g rượu/ngày kéo dài vào viện vì vàng da, sốt nhẹ, gan to đau. Kết quả xét nghiệm nào sau đây điển hình nhất cho viêm gan liên quan đến rượu?",
+   "o": [
+    "AST và ALT không vượt quá 400 IU/L, tỷ lệ AST/ALT >1,5 và bilirubin >3 mg/dL",
+    "AST 1.800 IU/L, ALT 2.100 IU/L, tỷ lệ AST/ALT <1",
+    "AST bình thường, ALT >1.000 IU/L và bilirubin <1 mg/dL",
+    "ALP tăng gấp 10 lần trong khi AST/ALT và bilirubin bình thường"
+   ],
+   "a": 0,
+   "e": "Viêm gan liên quan đến rượu có mức tăng AST và ALT không vượt quá 400 IU/L, tỷ lệ AST/ALT >1,5 và bilirubin huyết thanh >3 mg/dL.",
+   "ev": "Những bệnh nhân bị viêm gan liên quan đến rượu có mức tăng AST và ALT không vượt quá 400 IU/L, với tỷ lệ AST/ALT >1,5 (>1.5) và bilirubin huyết thanh >3 mg/dL."
+  },
+  {
+   "q": "Thang điểm nào xác định bệnh nhân viêm gan liên quan đến rượu mức độ nặng có lợi ích sống sót khi điều trị bằng glucocorticoid?",
+   "o": [
+    "MDF <32 hoặc MELD ≤20",
+    "Điểm Child-Pugh = 5",
+    "Tỷ lệ AST/ALT >1,5 đơn độc",
+    "MDF ≥32 hoặc MELD >20"
+   ],
+   "a": 3,
+   "e": "MDF ≥32 hoặc MELD >20 xác định viêm gan liên quan đến rượu mức độ nặng (tỷ lệ tử vong ngắn hạn ~30% sau 3 tháng) và có lợi ích sống sót khi dùng glucocorticoid.",
+   "ev": "MDF ≥32 hoặc MELD >20 xác định những bệnh nhân viêm gan liên quan đến rượu mức độ nặng và có tỷ lệ tử vong ngắn hạn cao khoảng ~30% sau 3 tháng, những người này sẽ có lợi ích sống sót khi điều trị bằng glucocorticoid."
+  },
+  {
+   "q": "Một bệnh nhân viêm gan do rượu nặng được điều trị glucocorticoid. Sau 7 ngày, đánh giá lại bằng điểm Lille là 0,58 (≥0,45). Hướng xử trí thích hợp nhất là gì?",
+   "o": [
+    "Tăng gấp đôi liều glucocorticoid và truyền tĩnh mạch",
+    "Chuyển sang sử dụng amoxicillin-clavulanate",
+    "Xác định không đáp ứng và khó hưởng lợi nếu tiếp tục glucocorticoid (cân nhắc ngừng thuốc)",
+    "Bắt đầu đo độ đàn hồi thoáng qua hàng ngày"
+   ],
+   "a": 2,
+   "e": "Điểm Lille ≥0,45 sau 7 ngày điều trị glucocorticoid xác định bệnh nhân khó có khả năng nhận được lợi ích từ việc tiếp tục glucocorticoid.",
+   "ev": "Điểm Lille không cải thiện (≥0,45 [≥0.45]) sau 7 ngày điều trị bằng glucocorticoid sẽ xác định những bệnh nhân viêm gan liên quan đến rượu mức độ nặng khó có khả năng nhận được lợi ích từ việc tiếp tục điều trị bằng glucocorticoid."
+  },
+  {
+   "q": "Yếu tố lối sống độc lập nào làm tăng nguy cơ tiến triển xơ gan do rượu ở người uống rượu, và biện pháp nào hiệu quả nhất để đảo ngược ALD?",
+   "o": [
+    "Uống cà phê làm tăng nguy cơ; dùng statin liều cao là liệu pháp hiệu quả nhất",
+    "Hút thuốc lá làm tăng nguy cơ; kiêng rượu kéo dài là liệu pháp hiệu quả nhất",
+    "Ăn chay trường làm tăng nguy cơ; dẫn lưu mật xuyên gan là liệu pháp hiệu quả nhất",
+    "Tập thể dục nặng làm tăng nguy cơ; dùng rifaximin kéo dài là liệu pháp hiệu quả nhất"
+   ],
+   "a": 1,
+   "e": "Hút thuốc lá là một yếu tố nguy cơ độc lập đối với xơ gan do rượu, và kiêng rượu kéo dài cho đến nay là liệu pháp hiệu quả nhất để giảm tiến triển và đảo ngược ALD.",
+   "ev": "Hút thuốc lá là một yếu tố nguy cơ độc lập đối với xơ gan do rượu. || Cho đến nay, liệu pháp hiệu quả nhất để làm giảm sự tiến triển và đảo ngược ALD là kiêng rượu kéo dài."
+  },
+  {
+   "q": "Trước khi bắt đầu điều trị glucocorticoid cho bệnh nhân viêm gan liên quan đến rượu mức độ nặng, điều kiện tiên quyết nào phải được kiểm soát thỏa đáng?",
+   "o": [
+    "Nhiễm trùng, nhiễm khuẩn huyết và xuất huyết tiêu hóa",
+    "Tăng cholesterol máu nhẹ",
+    "Sỏi túi mật không triệu chứng",
+    "Tình trạng hút thuốc lá"
+   ],
+   "a": 0,
+   "e": "Glucocorticoid chỉ có thể được sử dụng một khi tình trạng nhiễm trùng, nhiễm khuẩn huyết và xuất huyết tiêu hóa đã được kiểm soát thỏa đáng.",
+   "ev": "Glucocorticoid có thể được sử dụng một khi tình trạng nhiễm trùng, nhiễm khuẩn huyết và xuất huyết tiêu hóa đã được kiểm soát thỏa đáng."
+  }
+ ],
+ "imgq": []
+}

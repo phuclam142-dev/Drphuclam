@@ -1,0 +1,102 @@
+{
+ "ch": 193,
+ "section": 5,
+ "title_vi": "Nhiễm trùng do Mycoplasma",
+ "title_en": "Infections Due to Mycoplasmas",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Mô tả đặc điểm sinh học của Mycoplasma, tỷ lệ tấn công trong gia đình và biểu hiện ngoài phổi như viêm não.",
+  "Nắm được tỷ lệ tràn dịch màng phổi trên X-quang tư thế nằm nghiêng, bệnh phẩm chẩn đoán và hiệu quả điều trị kháng sinh."
+ ],
+ "read": [
+  {
+   "t": "Mycoplasma là các sinh vật nhân sơ thuộc lớp Mollicutes với kích thước nhỏ (150–350 nm) gần với virus nhưng có khả năng phát triển trong môi trường nuôi cấy không có tế bào. Ít nhất 13 loài Mycoplasma, 2 loài Acholeplasma và 2 loài Ureaplasma đã được phân lập từ người. Mycoplasma pneumoniae có khả năng lây lan mạnh trong hộ gia đình với tỷ lệ tấn công lên tới 84% ở trẻ em và 41% ở người lớn, đồng thời được cho là nguyên nhân khả dĩ trong 5–7% các ca viêm não."
+  },
+  {
+   "t": "Trong viêm phổi do M. pneumoniae, tràn dịch màng phổi rõ trên lâm sàng ít gặp nhưng chụp X-quang tư thế nằm nghiêng phát hiện tới 20% bệnh nhân có tràn dịch màng phổi. Chẩn đoán chấp nhận bệnh phẩm hầu họng, tỵ hầu và phổi; về huyết thanh học, phương pháp miễn dịch liên kết enzyme (ELISA) trên huyết thanh cặp đôi cấp–hồi phục được khuyến cáo. Các thử nghiệm ngẫu nhiên mù đôi có đối chứng giả dược ở người lớn chứng minh điều trị kháng sinh giúp rút ngắn đáng kể thời gian sốt, ho, mệt mỏi, nằm viện và cải thiện bất thường X-quang."
+  }
+ ],
+ "points": [
+  {
+   "q": "Kích thước và đặc điểm nuôi cấy phân biệt Mycoplasma với virus là gì?",
+   "a": "Kích thước 150–350 nm gần với kích thước virus, nhưng không giống virus, Mycoplasma phát triển được trong môi trường nuôi cấy không có tế bào."
+  },
+  {
+   "q": "Tỷ lệ tấn công trong gia đình của nhiễm M. pneumoniae ở trẻ em và người lớn là bao nhiêu?",
+   "a": "Tỷ lệ tấn công trong gia đình cao tới 84% ở trẻ em và 41% ở người lớn."
+  },
+  {
+   "q": "Tần suất tràn dịch màng phổi trên tư thế nằm nghiêng và tỷ lệ viêm não có liên quan đến M. pneumoniae là bao nhiêu?",
+   "a": "Tư thế nằm nghiêng cho thấy tới 20% bệnh nhân có tràn dịch màng phổi; M. pneumoniae là căn nguyên khả dĩ của 5–7% trường hợp viêm não."
+  },
+  {
+   "q": "Các loại bệnh phẩm và phương pháp huyết thanh học được khuyến cáo để chẩn đoán M. pneumoniae là gì?",
+   "a": "Bệnh phẩm hầu họng, tỵ hầu và phổi đều được chấp nhận; phương pháp miễn dịch liên kết enzyme (ELISA) trên mẫu huyết thanh cặp đôi (giai đoạn cấp và hồi phục) là xét nghiệm huyết thanh học được khuyến cáo."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tỷ lệ tấn công trong gia đình (intrafamilial attack rate) của nhiễm Mycoplasma ở trẻ em và người lớn cao tới mức nào?",
+   "o": [
+    "15% ở trẻ em và 5% ở người lớn",
+    "84% ở trẻ em và 41% ở người lớn",
+    "30% ở trẻ em và 75% ở người lớn",
+    "50% ở cả trẻ em và người lớn"
+   ],
+   "a": 1,
+   "e": "Tỷ lệ tấn công trong gia đình cao tới 84% ở trẻ em và 41% ở người lớn.",
+   "ev": "Tỷ lệ tấn công trong gia đình (intrafamilial attack rates) cao tới 84% ở trẻ em và 41% ở người lớn."
+  },
+  {
+   "q": "Mặc dù tràn dịch màng phổi rõ trên lâm sàng ít gặp trong viêm phổi do M. pneumoniae, chụp X-quang tư thế nằm nghiêng phát hiện tình trạng này ở tới bao nhiêu phần trăm bệnh nhân?",
+   "o": [
+    "2%",
+    "65%",
+    "20%",
+    "90%"
+   ],
+   "a": 2,
+   "e": "Chụp X-quang tư thế nằm nghiêng (lateral decubitus views) cho thấy tới 20% bệnh nhân có tràn dịch màng phổi.",
+   "ev": "Trong khi tràn dịch màng phổi rõ trên lâm sàng ít gặp, tư thế nằm nghiêng (lateral decubitus views) cho thấy có tới 20% bệnh nhân bị tràn dịch màng phổi."
+  },
+  {
+   "q": "M. pneumoniae được cho là tác nhân căn nguyên có khả năng gây ra bao nhiêu phần trăm các trường hợp viêm não?",
+   "o": [
+    "<0,1%",
+    "25–30%",
+    "45–50%",
+    "5–7%"
+   ],
+   "a": 3,
+   "e": "M. pneumoniae được cho là tác nhân căn nguyên có khả năng gây ra 5–7% các trường hợp viêm não.",
+   "ev": "pneumoniae được cho là tác nhân căn nguyên có khả năng gây ra 5–7% các trường hợp viêm não."
+  },
+  {
+   "q": "Phương pháp huyết thanh học nào được khuyến cáo đối với mẫu huyết thanh cặp đôi (cấp và hồi phục) trong chẩn đoán M. pneumoniae?",
+   "o": [
+    "Phương pháp miễn dịch liên kết enzyme (enzyme-linked immunoassay)",
+    "Ngưng kết hồng cầu lạnh đơn thuần",
+    "Phản ứng cố định bổ thể đơn mẫu",
+    "Xét nghiệm kết tủa vòng"
+   ],
+   "a": 0,
+   "e": "Phương pháp miễn dịch liên kết enzyme (enzyme-linked immunoassay) trên mẫu huyết thanh cặp đôi giai đoạn cấp và hồi phục là phương pháp huyết thanh học được khuyến cáo.",
+   "ev": "pneumoniae trong các mẫu huyết thanh cặp đôi (giai đoạn cấp và giai đoạn hồi phục); phương pháp miễn dịch liên kết enzyme (enzyme-linked immunoassay) là phương pháp huyết thanh học được khuyến cáo."
+  },
+  {
+   "q": "Các thử nghiệm ngẫu nhiên, mù đôi, có đối chứng giả dược ở người lớn mắc viêm phổi do M. pneumoniae đã chứng minh điều gì về hiệu quả của điều trị kháng sinh?",
+   "o": [
+    "Làm giảm đáng kể thời gian sốt, ho, mệt mỏi, nằm viện và các bất thường trên X-quang",
+    "Không làm thay đổi thời gian sốt hay bất thường X-quang",
+    "Chỉ rút ngắn thời gian ho nhưng kéo dài thời gian nằm viện",
+    "Chống chỉ định hoàn toàn ở người lớn"
+   ],
+   "a": 0,
+   "e": "Điều trị kháng sinh trong các thử nghiệm ngẫu nhiên mù đôi đối chứng giả dược giúp giảm đáng kể thời gian sốt, ho, mệt mỏi, nằm viện và bất thường X-quang.",
+   "ev": "Các thử nghiệm ngẫu nhiên, mù đôi, có đối chứng giả dược ở người lớn đã chứng minh rằng điều trị kháng sinh làm giảm đáng kể thời gian sốt, ho, mệt mỏi, nằm viện và các bất thường trên X-quang trong viêm phổi do M."
+  }
+ ],
+ "imgq": []
+}

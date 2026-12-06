@@ -1,0 +1,102 @@
+{
+ "ch": 191,
+ "section": 5,
+ "title_vi": "Bệnh Lyme",
+ "title_en": "Lyme Borreliosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được tác nhân gây bệnh, véc-tơ truyền, tổn thương da đặc trưng và tỷ lệ biến chứng tim mạch cũng như phản ứng Jarisch-Herxheimer.",
+  "Hiểu giới hạn của xét nghiệm IgM khi bệnh kéo dài >2 tháng và bằng chứng về việc không sử dụng các đợt kháng sinh lặp lại."
+ ],
+ "read": [
+  {
+   "t": "Bệnh Lyme do nhóm xoắn khuẩn Borrelia burgdorferi sensu lato gây ra và lây truyền qua ve thuộc phức hợp Ixodes ricinus. Nhiễm trùng thường khởi đầu với tổn thương da lan rộng đặc trưng là hồng ban di chuyển (erythema migrans). Hệ gen B. burgdorferi mã hóa hơn 100 lipoprotein, trong đó chủng RST1 kích thích đáp ứng cytokine tiền viêm mạnh. Trong vài tuần sau khởi phát, khoảng 8% bệnh nhân xuất hiện tổn thương tim; khi điều trị, khoảng 15% gặp phản ứng giống Jarisch-Herxheimer trong 24 giờ đầu."
+  },
+  {
+   "t": "Về chẩn đoán, ở bệnh nhân mắc bệnh kéo dài >2 tháng, xét nghiệm IgM dương tính đơn độc nhiều khả năng là dương tính giả và không nên dùng để hỗ trợ chẩn đoán; công thức máu có thể gợi ý tình trạng đồng nhiễm. Các thử nghiệm đối chứng ngẫu nhiên chứng minh rằng các đợt kháng sinh lặp lại không cải thiện triệu chứng hậu điều trị (PTLDS) và không được khuyến cáo; khái niệm 'B. burgdorferi mạn tính' là một tên gọi sai lầm."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tác nhân, véc-tơ và tổn thương da khởi đầu đặc trưng của bệnh Lyme là gì?",
+   "a": "Do phức hợp Borrelia burgdorferi sensu lato, lây truyền qua ve phức hợp Ixodes ricinus; thường khởi đầu bằng tổn thương da lan rộng đặc trưng là hồng ban di chuyển."
+  },
+  {
+   "q": "Tỷ lệ tổn thương tim trong bệnh Lyme và tỷ lệ phản ứng giống Jarisch-Herxheimer trong 24 giờ đầu điều trị là bao nhiêu?",
+   "a": "Khoảng ~8% bệnh nhân phát triển tổn thương tim trong vòng vài tuần sau khởi phát; khoảng 15% gặp phản ứng giống Jarisch-Herxheimer trong 24 giờ đầu điều trị."
+  },
+  {
+   "q": "Giá trị của xét nghiệm IgM dương tính đơn độc ở người bệnh kéo dài >2 tháng là gì?",
+   "a": "Nhiều khả năng là dương tính giả và do đó không nên được sử dụng để hỗ trợ chẩn đoán."
+  },
+  {
+   "q": "Khuyến cáo dựa trên thử nghiệm ngẫu nhiên đối chứng về việc dùng kháng sinh lặp lại cho hội chứng sau điều trị bệnh Lyme (PTLDS) là gì?",
+   "a": "Các thử nghiệm đối chứng ngẫu nhiên cho thấy các đợt kháng sinh lặp lại không cải thiện triệu chứng PTLDS và không được khuyến cáo; khái niệm bệnh mạn tính dùng kháng sinh lặp lại là không có cơ sở."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khoảng bao nhiêu phần trăm bệnh nhân bệnh Lyme phát triển tổn thương tim trong vòng vài tuần sau khi khởi phát bệnh?",
+   "o": [
+    "~1%",
+    "~8%",
+    "~35%",
+    "~60%"
+   ],
+   "a": 1,
+   "e": "Trong vòng vài tuần sau khởi phát bệnh Lyme, khoảng ~8% bệnh nhân phát triển tổn thương tim.",
+   "ev": "Trong vòng vài tuần sau khi khởi phát bệnh, ~8% bệnh nhân phát triển tổn thương tim."
+  },
+  {
+   "q": "Ở những người mắc bệnh nghi ngờ Lyme kéo dài >2 tháng, kết quả xét nghiệm IgM dương tính đơn độc nên được diễn giải như thế nào?",
+   "o": [
+    "Chắc chắn là nhiễm trùng cấp tính đang tiến triển",
+    "Khẳng định tình trạng đồng nhiễm virus",
+    "Chỉ định bắt buộc truyền kháng sinh tĩnh mạch trong 6 tháng",
+    "Nhiều khả năng là dương tính giả và không nên sử dụng để hỗ trợ chẩn đoán"
+   ],
+   "a": 3,
+   "e": "Khi bệnh kéo dài >2 tháng, kết quả IgM dương tính đơn độc nhiều khả năng là dương tính giả và không nên dùng để hỗ trợ chẩn đoán.",
+   "ev": "Ở những người mắc bệnh kéo dài >2 tháng, kết quả xét nghiệm IgM dương tính đơn độc nhiều khả năng là dương tính giả và do đó không nên được sử dụng để hỗ trợ chẩn đoán."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân bệnh Lyme gặp phản ứng giống Jarisch-Herxheimer trong 24 giờ đầu điều trị là bao nhiêu?",
+   "o": [
+    "~15%",
+    "~2%",
+    "~50%",
+    "~85%"
+   ],
+   "a": 0,
+   "e": "Khoảng 15% bệnh nhân gặp phản ứng giống Jarisch-Herxheimer trong vòng 24 giờ đầu tiên sau khi bắt đầu điều trị.",
+   "ev": "Khoảng 15% bệnh nhân gặp phản ứng giống Jarisch-Herxheimer trong 24 giờ đầu điều trị."
+  },
+  {
+   "q": "Các thử nghiệm đối chứng ngẫu nhiên đã kết luận thế nào về việc sử dụng các đợt kháng sinh lặp lại cho bệnh nhân có triệu chứng dai dẳng sau điều trị (PTLDS)?",
+   "o": [
+    "Giúp khỏi hoàn toàn triệu chứng mệt mỏi và đau khớp",
+    "Nên dùng kéo dài ít nhất 1 năm bằng đường tiêm",
+    "Không cải thiện các triệu chứng của PTLDS và không được khuyến cáo",
+    "Chỉ có hiệu quả khi phối hợp với doxycycline và rifampin"
+   ],
+   "a": 2,
+   "e": "Thử nghiệm đối chứng ngẫu nhiên chứng minh các đợt kháng sinh lặp lại không cải thiện triệu chứng PTLDS, không được khuyến cáo và việc dùng lặp lại là không có cơ sở.",
+   "ev": "Các thử nghiệm đối chứng ngẫu nhiên đã cho thấy rằng các đợt kháng sinh lặp lại không cải thiện các triệu chứng của PTLDS và không được khuyến cáo."
+  },
+  {
+   "q": "Đặc điểm nào của bộ gen Borrelia burgdorferi giúp giải thích tính đa dạng kháng nguyên/viêm của vi khuẩn này?",
+   "o": [
+    "Chứa trình tự mã hóa cho hơn 100 lipoprotein đã biết hoặc được dự đoán",
+    "Chỉ có 1 protein bề mặt duy nhất",
+    "Không có bất kỳ màng tế bào hay lipoprotein nào",
+    "Là virus sợi đôi phụ thuộc tế bào chủ"
+   ],
+   "a": 0,
+   "e": "B. burgdorferi có các trình tự mã hóa cho hơn 100 lipoprotein đã biết hoặc được dự đoán, nhiều hơn hầu hết các sinh vật khác.",
+   "ev": "burgdorferi là có các trình tự mã hóa cho hơn 100 lipoprotein đã biết hoặc được dự đoán — một số lượng lớn hơn hầu hết mọi sinh vật khác."
+  }
+ ],
+ "imgq": []
+}

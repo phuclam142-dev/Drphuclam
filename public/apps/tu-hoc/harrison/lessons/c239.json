@@ -1,0 +1,102 @@
+{
+ "ch": 239,
+ "section": 5,
+ "title_vi": "Các bệnh nhiễm giun tròn đường ruột",
+ "title_en": "Intestinal Nematode Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày triệu chứng giai đoạn phổi, biến chứng tắc ruột và nguyên tắc điều trị bệnh giun đũa (Ascariasis).",
+  "Nắm vững hạn chế của xét nghiệm phân đơn lẻ trong bệnh giun lươn (Strongyloides), chỉ định ELISA và phác đồ ivermectin trong bệnh giun lươn lan tỏa."
+ ],
+ "read": [
+  {
+   "t": "Bệnh giun đũa (Ascaris lumbricoides) và nhiễm giun móc"
+  },
+  {
+   "t": "Bệnh giun lươn (Strongyloidiasis), hội chứng siêu nhiễm và bệnh giun kim/tóc"
+  }
+ ],
+ "points": [
+  {
+   "q": "Biểu hiện hô hấp khi ấu trùng Ascaris di chuyển qua phổi xuất hiện sau nuốt trứng bao lâu và vì sao bệnh giun đũa phải luôn được điều trị?",
+   "a": "Xuất hiện khoảng 9–12 ngày sau nuốt trứng (ho khan kích ứng, nóng rát sau xương ức); phải luôn điều trị để ngăn biến chứng nghiêm trọng như búi giun gây tắc, thủng, lồng hoặc xoắn ruột non."
+  },
+  {
+   "q": "Các lựa chọn thuốc tẩy giun đũa hiệu quả và chống chỉ định quan trọng cần nhớ?",
+   "a": "Albendazole 400 mg liều đơn, mebendazole (100 mg x 2 lần/ngày x 3 ngày hoặc 500 mg liều đơn), pyrantel pamoate (11 mg/kg tối đa 1 g liều đơn), ivermectin (150–200 μg/kg liều đơn) hoặc moxidectin (8 mg liều đơn); các thuốc này chống chỉ định trong thai kỳ."
+  },
+  {
+   "q": "Độ nhạy của xét nghiệm phân đơn lẻ trong bệnh giun lươn không biến chứng và vai trò của ELISA huyết thanh?",
+   "a": "Trong nhiễm Strongyloides không biến chứng, rất ít ấu trùng thải ra nên xét nghiệm phân đơn lẻ chỉ phát hiện được khoảng 1/3 số ca; ELISA huyết thanh tìm kháng thể kháng Strongyloides là phương pháp nhạy để chẩn đoán."
+  },
+  {
+   "q": "Thời gian điều trị ivermectin cho bệnh giun lươn lan tỏa và nguyên tắc quản lý bệnh giun kim trong gia đình?",
+   "a": "Với bệnh giun lươn lan tỏa (gây xâm lấn đa cơ quan và nguy cơ nhiễm khuẩn huyết Gram âm), điều trị ivermectin ít nhất 14 ngày sau khi các xét nghiệm phân trở về âm tính; cần điều trị tất cả thành viên gia đình trong bệnh giun kim để loại bỏ ổ chứa không triệu chứng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Triệu chứng hô hấp (ho khan kích ứng, nóng rát sau xương ức) do ấu trùng Ascaris di chuyển qua phổi xuất hiện khoảng bao lâu sau khi nuốt phải trứng?",
+   "o": [
+    "9–12 ngày",
+    "1–2 ngày",
+    "6–8 tuần",
+    "3–6 tháng"
+   ],
+   "a": 0,
+   "e": "Ấu trùng Ascaris di chuyển qua phổi khoảng 9–12 ngày sau khi nuốt phải trứng, gây ho khan kích ứng và cảm giác nóng rát sau xương ức.",
+   "ev": "Trong giai đoạn ấu trùng di chuyển qua phổi, khoảng 9–12 ngày sau khi nuốt phải trứng, bệnh nhân có thể xuất hiện cơn ho khan kích ứng và cảm giác khó chịu nóng rát sau xương ức tăng lên khi ho hoặc hít sâu."
+  },
+  {
+   "q": "Phác đồ điều trị chuẩn cho bệnh giun đũa bằng albendazole hoặc pyrantel pamoate ở người không mang thai là gì?",
+   "o": [
+    "Praziquantel 40 mg/kg liều duy nhất",
+    "Albendazole 400 mg trong 28 ngày",
+    "Metronidazole 500 mg x 3 lần/ngày trong 10 ngày",
+    "Albendazole 400 mg uống một liều duy nhất hoặc pyrantel pamoate 11 mg/kg (tối đa 1 g) liều duy nhất"
+   ],
+   "a": 3,
+   "e": "Albendazole 400 mg liều đơn, mebendazole, hoặc pyrantel pamoate 11 mg/kg (tối đa 1 g) liều đơn đều hiệu quả trong điều trị bệnh giun đũa (lưu ý chống chỉ định trong thai kỳ).",
+   "ev": "Albendazole (400 mg uống một liều duy nhất), mebendazole (100 mg hai lần mỗi ngày trong 3 ngày hoặc 500 mg một liều duy nhất), pyrantel pamoate (11 mg/kg một liều duy nhất với liều tối đa không vượt quá 1 g)"
+  },
+  {
+   "q": "Tỷ lệ phát hiện ca bệnh của một lần xét nghiệm phân đơn lẻ trong bệnh giun lươn (Strongyloidiasis) không biến chứng là khoảng bao nhiêu?",
+   "o": [
+    "~95%",
+    "Khoảng một phần ba (~1/3) số trường hợp",
+    "~75%",
+    "0% (không bao giờ thấy ấu trùng)"
+   ],
+   "a": 1,
+   "e": "Do thải ấu trùng ngắt quãng và số lượng ít trong bệnh giun lươn không biến chứng, xét nghiệm phân đơn lẻ chỉ phát hiện khoảng 1/3 trường hợp; cần xét nghiệm nhiều mẫu hoặc làm ELISA huyết thanh.",
+   "ev": "Trong các trường hợp nhiễm không biến chứng, có rất ít ấu trùng được thải ra và các xét nghiệm phân đơn lẻ chỉ phát hiện được khoảng một phần ba số trường hợp."
+  },
+  {
+   "q": "Đối với bệnh giun lươn lan tỏa (hội chứng siêu nhiễm Strongyloides), ivermectin cần được duy trì kéo dài ít nhất bao lâu?",
+   "o": [
+    "Ít nhất 14 ngày sau khi các xét nghiệm phân đã trở nên âm tính",
+    "7 ngày cố định",
+    "3 ngày liên tiếp",
+    "Chỉ dùng 1 liều duy nhất 200 μg/kg"
+   ],
+   "a": 0,
+   "e": "Trong bệnh giun lươn lan tỏa (nguy cơ nhiễm khuẩn huyết Gram âm và tử vong cao), ivermectin cần kéo dài ít nhất 14 ngày sau khi xét nghiệm phân âm tính.",
+   "ev": "Đối với bệnh giun lươn lan tỏa, điều trị bằng ivermectin nên được kéo dài ít nhất 14 ngày sau khi các xét nghiệm phân đã trở nên âm tính."
+  },
+  {
+   "q": "Bệnh cảnh nào sau đây là biến chứng nguy hiểm do sự phá vỡ hàng rào niêm mạc ruột trong hội chứng siêu nhiễm giun lươn?",
+   "o": [
+    "Suy giáp thứ phát",
+    "Tắc động mạch vành cấp tính",
+    "Nhiễm khuẩn huyết do vi khuẩn Gram âm, viêm phổi hoặc viêm màng não",
+    "Đái tháo nhạt trung ương"
+   ],
+   "a": 2,
+   "e": "Sự di chuyển hàng loạt của ấu trùng filariform mang theo hệ vi khuẩn đường ruột qua niêm mạc bị tổn thương gây nhiễm khuẩn huyết Gram âm, viêm phổi hoặc viêm màng não.",
+   "ev": "Hơn nữa, nhiễm khuẩn huyết có thể phát triển do sự phát tán của hệ vi khuẩn đường ruột qua các hàng rào niêm mạc bị phá vỡ. Nhiễm khuẩn huyết do vi khuẩn Gram âm, viêm phổi, hoặc viêm m"
+  }
+ ],
+ "imgq": []
+}

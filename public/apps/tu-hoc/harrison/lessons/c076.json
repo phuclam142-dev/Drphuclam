@@ -1,0 +1,102 @@
+{
+ "ch": 76,
+ "section": 4,
+ "title_vi": "Di truyền học Ung thư",
+ "title_en": "Cancer Genetics",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt đột biến soma, đột biến dòng mầm, gen dẫn đường (driver) và đột biến hành khách (passenger) trong quá trình sinh ung thư.",
+  "Liên hệ các biến đổi di truyền đặc hiệu (KRAS, BCR-ABL, APC, MET, BRAF) với hội chứng ung thư gia đình và liệu pháp nhắm trúng đích."
+ ],
+ "read": [
+  {
+   "t": "Ung thư là bệnh di truyền ở mức độ tế bào, phát sinh qua chuỗi biến đổi soma trong DNA gây tăng sinh không kiểm soát. Phần lớn đột biến trong khối u là ngẫu nhiên không có ý nghĩa chức năng, trong khi gen dẫn đường tạo lợi thế tăng trưởng chọn lọc cho tế bào mang nó. Gen sinh ung đầu tiên V-SRC được phát hiện từ retrovirus sacôm Rous (RSV), và kiểu hình 'tăng đột biến' giải thích cách tích lũy nhiều đột biến trong một đời người."
+  },
+  {
+   "t": "Các đích phân tử điển hình gồm KRAS (đột biến điểm ở codon 12, 13 hoặc 61, gặp trong >95% ung thư tụy và 40% ung thư đại tràng), chuyển đoạn BCR-ABL (điều trị bằng imatinib), đột biến tăng chức năng MET (ung thư biểu mô thận dạng nhú di truyền) và gen APC (nếu không cắt đại tràng, ít nhất một u tuyến tiến triển thành ung thư vào tuổi giữa 40). Ngoài ra, các đột biến 'dòng' (hiện diện ở mọi tế bào khối u) là nguồn MANA chính cho liệu pháp ức chế điểm kiểm soát miễn dịch, còn xét nghiệm di truyền phân tử chưa đạt độ nhạy 100%."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tần suất và vị trí codon thường gặp của đột biến điểm KRAS trong ung thư người?",
+   "a": "Đột biến điểm KRAS hiện diện trong >95% ung thư tụy và 40% ung thư đại tràng; hầu hết alen KRAS hoạt hóa chứa đột biến điểm ở codon 12, 13 hoặc 61."
+  },
+  {
+   "q": "Diễn tiến tự nhiên nếu không cắt đại tràng ở bệnh nhân mang đột biến dòng mầm APC và ý nghĩa đột biến MET?",
+   "a": "Ở người mang đột biến APC không được phẫu thuật cắt đại tràng, ít nhất một u tuyến sẽ tiến triển thành ung thư vào độ tuổi giữa 40; đột biến tăng chức năng miền tyrosine kinase của MET gây ung thư biểu mô thận dạng nhú di truyền."
+  },
+  {
+   "q": "Vai trò của đột biến 'dòng' (clonal) đối với liệu pháp miễn dịch và thuốc đích BRAF?",
+   "a": "Đột biến 'dòng' có mặt trong mọi tế bào ung thư là nguồn MANA chính cho thuốc ức chế điểm kiểm soát miễn dịch; bệnh nhân chỉ có cơ hội đáp ứng hoàn toàn với thuốc ức chế BRAF khi đột biến BRAF hiện diện trong mọi tế bào sáng lập của mọi ổ di căn."
+  },
+  {
+   "q": "Lưu ý quan trọng khi diễn giải kết quả xét nghiệm di truyền phân tử âm tính ở gia đình nguy cơ cao?",
+   "a": "Không có xét nghiệm phân tử nào đạt độ nhạy 100%, do đó kết quả âm tính phải luôn được diễn giải cẩn trọng với lưu ý này."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đột biến điểm ở gen KRAS hiện diện với tỷ lệ lần lượt bao nhiêu trong ung thư tụy và ung thư đại tràng?",
+   "o": [
+    "10% ung thư tụy và 80% ung thư đại tràng",
+    ">95% ung thư tụy và 40% ung thư đại tràng",
+    "50% ung thư tụy và >95% ung thư đại tràng",
+    "25% ung thư tụy và 15% ung thư đại tràng"
+   ],
+   "a": 1,
+   "e": "Các đột biến điểm ở KRAS (thường tại codon 12, 13 hoặc 61) hiện diện trong >95% ung thư tụy và 40% ung thư đại tràng.",
+   "ev": "Ví dụ, các đột biến điểm ở KRAS hiện diện trong >95% ung thư tụy và 40% ung thư đại tràng."
+  },
+  {
+   "q": "Nếu không được phẫu thuật cắt đại tràng dự phòng, bệnh nhân đa polyp tuyến gia đình (gen APC) thường tiến triển thành ung thư đại tràng vào độ tuổi nào?",
+   "o": [
+    "Trước 10 tuổi",
+    "Không bao giờ tiến triển thành ác tính",
+    "Sau 75 tuổi",
+    "Độ tuổi giữa 40 (mid-40s)"
+   ],
+   "a": 3,
+   "e": "Nếu không cắt đại tràng, ít nhất một trong các u tuyến ở người mang đột biến APC sẽ tiến triển thành ung thư vào độ tuổi giữa 40.",
+   "ev": "Nếu không được điều trị (bằng phẫu thuật cắt đại tràng [colectomy]), ít nhất một trong số các u tuyến sẽ tiến triển thành ung thư vào thời điểm bệnh nhân ở độ tuổi giữa 40 (mid-40s)."
+  },
+  {
+   "q": "Đột biến tăng chức năng ở miền tyrosine kinase của gen sinh ung MET gây ra bệnh lý di truyền nào?",
+   "o": [
+    "Ung thư biểu mô thận dạng nhú di truyền",
+    "Ung thư biểu mô tụy",
+    "U nguyên bào võng mạc",
+    "U lympho Burkitt"
+   ],
+   "a": 0,
+   "e": "Đột biến tăng chức năng tại miền tyrosine kinase của MET dẫn đến ung thư biểu mô thận dạng nhú di truyền.",
+   "ev": "Tương tự, các đột biến tăng chức năng ở miền tyrosine kinase của gen sinh ung MET dẫn đến ung thư biểu mô thận dạng nhú di truyền."
+  },
+  {
+   "q": "Cặp virus - gen sinh ung đầu tiên mở đường cho nghiên cứu di truyền học ung thư là gì?",
+   "o": [
+    "HPV và TP53",
+    "EBV và BCR-ABL",
+    "Virus sacôm Rous (RSV) và V-SRC",
+    "HTLV-1 và APC"
+   ],
+   "a": 2,
+   "e": "Retrovirus sacôm Rous (RSV) truyền ung thư ở gà và gen sinh ung chịu trách nhiệm được xác định 75 năm sau là V-SRC.",
+   "ev": "Tác nhân chịu trách nhiệm cho sự lây truyền ung thư là một retrovirus (virus sacôm Rous [RSV]), và gen sinh ung chịu trách nhiệm đã được xác định 75 năm sau đó là V-SRC."
+  },
+  {
+   "q": "Điều kiện di truyền nào quyết định cơ hội đáp ứng hoàn toàn với thuốc ức chế BRAF ở bệnh nhân ung thư di căn?",
+   "o": [
+    "Đột biến BRAF hiện diện trong mọi tế bào sáng lập của mọi ổ di căn",
+    "Đột biến BRAF chỉ xuất hiện ở khối u nguyên phát mà không có ở ổ di căn",
+    "Bệnh nhân có xét nghiệm phân tử âm tính với độ nhạy 100%",
+    "Đột biến BRAF chỉ là đột biến ngẫu nhiên không có ý nghĩa chức năng"
+   ],
+   "a": 0,
+   "e": "Chỉ khi đột biến BRAF (đột biến dòng) hiện diện trong mọi tế bào sáng lập của mọi ổ di căn thì bệnh nhân mới có cơ hội đáp ứng hoàn toàn với thuốc ức chế BRAF.",
+   "ev": "Chỉ khi một đột biến BRAF hiện diện trong mọi tế bào sáng lập của mọi ổ di căn, thì bệnh nhân mới có cơ hội đáp ứng hoàn toàn với một thuốc ức chế BRAF."
+  }
+ ],
+ "imgq": []
+}

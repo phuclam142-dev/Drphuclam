@@ -1,0 +1,450 @@
+# Chương 252: Rối loạn Nhịp Chậm: Các Rối loạn của N
+được cấy nhất với đường vào tim thông qua hệ thống tĩnh mạch dưới đòn - tĩnh mạch chủ trên. Các
+biến chứng cấp tính hiếm gặp nhưng có thể xảy ra của việc cấy máy tạo nhịp qua đường tĩnh mạch
+bao gồm nhiễm trùng, tụ máu, tràn khí màng phổi, thủng tim, kích thích cơ hoành/dây thần kinh
+hoành, và di lệch dây điện cực. Các hạn chế của liệu pháp tạo nhịp mạn tính bao gồm nhiễm trùng, loét trợt da, hỏng dây dẫn, và các bất thường do lập trình không thích hợp hoặc tương tác với chức
+năng tim điện học tự nhiên của bệnh nhân. Sự xoay của máy phát xung tạo nhịp trong ổ máy dưới
+da của nó, vô tình hoặc cố ý, thường được gọi là "hội chứng vặn vẹo" (twiddler's syndrome), có thể
+quấn các dây dẫn xung quanh máy phát xung và gây ra sự di lệch kèm theo thất bại trong việc cảm
+nhận hoặc tạo nhịp tim. Kích thước nhỏ và trọng lượng nhẹ của các máy tạo nhịp tim hiện đại làm
+cho đây là một biến chứng hiếm gặp. Dây dẫn qua đường tĩnh mạch được coi là thành phần kém tin
+cậy nhất của hệ thống tạo nhịp vĩnh viễn. Những cải tiến trong công nghệ pin và thiết kế thành phần
+đã tạo ra một hệ thống tạo nhịp đủ nhỏ để có thể cấy trực tiếp vào trong tim mà không cần đến dây
+dẫn qua đường tĩnh mạch. Những máy tạo nhịp tim "không dây" đầu tiên chỉ thích hợp cho những
+bệnh nhân có chỉ định tạo nhịp tâm thất một buồng (thất phải). Gần đây hơn, các thiết bị này đã
+được sửa đổi để phát hiện sự co bóp cơ học của tâm nhĩ và do đó có thể được lập trình để bảo tồn sự
+đồng bộ nhĩ thất ở những bệnh nhân bị blốc tim nhưng không có SND. Máy tạo nhịp tim không dây
+hai buồng cũng có thể được cấy ghép để bảo tồn sự đồng bộ nhĩ thất ở những bệnh nhân bị blốc AV. Tài liệu tham khảo (References — giữ nguyên văn)
+Callans DJ: Josephson’s Clinical Cardiac Electrophysiology: Techniques and Interpretations, 7th ed. Philadelphia, Wolters Kluwer, 2024. Jalife J, Stevenson W (eds): Zipes and Jalife’s Cardiac Electrophysiology: From Cell to Bedside, 8th ed. Philadelphia, Elsevier, 2021. Sidhu S, Marine JE: Evaluating and managing bradycardia. Trends Cardiovasc 30:265, 2020. Chương 252: Rối loạn Nhịp Chậm: Các Rối loạn của Nút Nhĩ Thất
+(The Bradyarrhythmias: Disorders of the Atrioventricular Node)
+252 Rối loạn Nhịp Chậm: Các Rối loạn của Nút Nhĩ Thất
+William H. Sauer, Bruce A. Koplan
+Các xung động được tạo ra ở nút xoang nhĩ (SA) được dẫn truyền đến tâm thất thông qua nút nhĩ
+thất (atrioventricular - AV) phức tạp về cả mặt điện học và giải phẫu. Nút AV được chuyên biệt hóa
+cho sự dẫn truyền chậm của điện thế hoạt động nhằm tạo ra một khoảng trễ giữa sự hoạt hóa tâm
+nhĩ và tâm thất. Có một mô hình sắp xếp tương tự của các mối nối liên bào (gap junctions) và biểu
+hiện của các connexin ở nút AV giống như ở nút xoang. Điều này cho phép sự kết nối điện yếu ở
+trung tâm của nút để làm chậm sự dẫn truyền và bảo vệ nó khỏi vùng ngoại vi. Sự sắp xếp độc đáo
+này của các mối nối liên bào, cùng với chất nền ngoại bào và các nguyên bào sợi cùng sự thiếu hụt
+tính dẫn truyền ở mô van tim kế cận, cho phép nút AV làm chậm dẫn truyền và đóng vai trò như
+một "người gác cổng" điện học đối với tâm thất. Như đã mô tả trong các chương trước, các tế bào nằm trong nút AV ở mức điện thế màng lúc nghỉ
+tương đối cao hơn so với các tế bào cơ nhĩ và cơ thất xung quanh, biểu hiện sự khử cực tự phát
+trong pha 4 của điện thế hoạt động, và có pha khử cực 0 chậm hơn (qua trung gian dòng canxi đi
+vào ở mô nút với sự thiếu hụt loại kênh natri nhanh được tìm thấy ở tế bào cơ nhĩ và cơ thất) so với
+mô thất (qua trung gian dòng natri đi vào). Mặc dù nút AV có tiềm năng hoạt động tạo nhịp, tần số
+tự động bình thường là 20–60 nhịp/phút (beats/min), vốn bị lấn át bởi tần số nội tại cao hơn của nút
+SA (60–100 nhịp/phút). Do đó, nút AV có thể cung cấp một tần số tim dự phòng khi nút SA không
+khử cực được. Có sự giảm dần tiến triển về tần số khử cực tự phát dọc theo bó His và các sợi
+Purkinje. Sự suy giảm dần tốc độ khử cực này cho phép dòng xung động di chuyển một chiều qua
+hệ thống dẫn truyền. Nhịp tim chậm có thể xảy ra khi sự dẫn truyền qua nút AV bị tổn hại, dẫn đến tần số thất chậm. Hậu
+quả có thể là mệt mỏi, ngất, và nếu không xuất hiện nhịp thoát đáng tin cậy, tử vong do vô tâm thu. Blốc dẫn truyền AV thoáng qua thường gặp ở người trẻ và nhiều khả năng là kết quả của trương lực
+phế vị cao được tìm thấy ở tối đa 10% người trưởng thành trẻ tuổi. Suy giảm dẫn truyền AV mắc
+phải và kéo dài là hiếm gặp trong quần thể người trưởng thành khỏe mạnh, với tỷ lệ hiện mắc ước
+tính là 1 trên 5000 người trong dân số Hoa Kỳ mỗi năm (1 per 5000 in the U.S. population per year). Tuy nhiên, trong bối cảnh thiếu máu cơ tim cục bộ, lão hóa và xơ hóa, hoặc các bệnh tim thâm
+nhiễm, blốc AV kéo dài phổ biến hơn nhiều. Giống như nhịp tim chậm có triệu chứng phát sinh từ
+rối loạn chức năng nút SA, tạo nhịp vĩnh viễn là liệu pháp đáng tin cậy duy nhất cho các triệu chứng
+phát sinh từ blốc dẫn truyền AV. Trong khi máy tạo nhịp tim cho rối loạn chức năng nút xoang chủ
+yếu được chỉ định khi các triệu chứng tương quan với nhịp tim chậm, máy tạo nhịp tim có thể được
+chỉ định trong một số dạng blốc AV ngay cả khi không có triệu chứng nếu loại blốc AV nằm ở vị trí
+thấp hơn trong hệ thống dẫn truyền (blốc dưới bó His - infra-Hisian block) do tăng nguy cơ vô tâm
+thu đe dọa tính mạng ngay cả khi không có triệu chứng dẫn đến một biến cố như vậy. CẤU TRÚC VÀ SINH LÝ CỦA NÚT AV
+Vùng bộ nối AV bình thường có thể được chia thành vùng tế bào chuyển tiếp (xuất phát từ các
+đường tiếp cận từ tâm nhĩ đến nút AV), nút AV đặc (compact AV node), và phần xuyên của bó His. Sự dẫn truyền từ nút SA đến nút AV diễn ra theo phương thức ưu tiên qua các đường trong tâm nhĩ
+với tốc độ dẫn truyền cao hơn so với phần còn lại của mô tâm nhĩ. Bản thân nút AV là một vùng
+nhỏ (~1 × 3 × 5 mm) nằm bên dưới nội tâm mạc tâm nhĩ phải tại đỉnh của tam giác Koch, một vùng
+được xác định bởi ba mốc giải phẫu: lỗ xoang vành ở phía sau, vòng van ba lá lá vách ở phía trước, và gân Todaro ở phía trên. Nút AV có thể được
+chia nhỏ hơn nữa thành bó nút dưới và nút đặc. Phần kéo dài nút dưới bên phải lan tỏa dọc theo van
+ba lá về phía xoang vành, và phần kéo dài nút bên trái lan tỏa từ nút đặc dọc theo gân Todaro. Ở
+một số người, có hai đường dẫn truyền chức năng trong nút AV: đường chậm nằm ở phần kéo dài
+nút dưới và đường nhanh kém xác định rõ hơn nhưng nằm ở phía trên đường chậm. Vai trò của các
+đường này trong nhịp nhanh trên thất được mô tả trong một chương khác. Nút AV đặc tiếp tục chạy ra phía trước và phía trên như là bó AV xuyên, nơi nó đi qua thể xơ trung
+tâm ở vị trí rất gần với các vòng van động mạch chủ, van hai lá và van ba lá. Bó AV xuyên tiếp tục
+đi qua vòng xơ và xuất hiện dưới dạng bó His dọc theo vách liên thất. Nhánh bó phải (RBB) xuất
+phát từ bó AV đoạn xa và tận cùng ở một dải cơ đi qua tâm thất phải (dải điều hòa - moderator
+band). Ngược lại, nhánh bó trái (LBB) là một dải mô rộng dưới nội tâm mạc trên vách liên thất trái. Mạng lưới sợi Purkinje xuất phát từ RBB và LBB và phân nhánh rộng rãi tương ứng trên các bề mặt
+nội tâm mạc của tâm thất phải và tâm thất trái. Các tế bào cấu thành phức hợp nút AV không đồng nhất với một loạt các đặc tính điện thế hoạt
+động khác nhau. Bộ nối AV có các vùng riêng biệt bao gồm vùng tế bào chuyển tiếp (tế bào nhĩ - nút), nút AV đặc, và các tế bào của phần xuyên của bó His. Ở các vùng chuyển tiếp, các tế bào có
+kiểu hình điện học trung gian giữa các tế bào cơ nhĩ và các tế bào của nút đặc. Các kết nối chuyển
+tiếp nhĩ - nút thể hiện sự dẫn truyền giảm dần (decremental conduction), được định nghĩa là sự
+chậm lại của dẫn truyền khi tần số kích thích ngày càng nhanh. Các tế bào cơ tim cấu thành nút AV
+đặc tương tự như các tế bào cơ nút xoang, có điện thế màng lúc nghỉ khoảng –60 mV (~–60 mV);
+biểu hiện các điện thế hoạt động với biên độ thấp, pha khử cực 0 đi lên chậm (<10 V/s), và khử cực
+tâm trương tự phát pha 4; và có trở kháng đầu vào cao cùng sự tương đối không nhạy cảm với nồng
+độ [K+] ngoại bào. Kiểu hình điện thế hoạt động được giải thích bởi sự bổ sung của các dòng ion
+được biểu hiện. Tế bào nút AV thiếu dòng kali chỉnh lưu nhập bào mạnh mẽ (IK1) và dòng natri
+nhanh (INa); dòng canxi loại L (ICa-L) chịu trách nhiệm cho pha 0; và khử cực pha 4 phản ánh hoạt
+động tổng hợp của các dòng khử cực—dòng funny (If), ICa-L, dòng canxi loại T (ICa-T), và dòng
+chất trao đổi natri - canxi (INCX)—và các dòng tái cực—dòng kali chỉnh lưu chậm (IKr) và dòng
+kali cổng acetylcholine (IKACh). Sự kết nối điện học giữa các tế bào trong nút AV là lỏng lẻo do sự
+biểu hiện tương đối thưa thớt của các kênh nối liên bào (chủ yếu là connexin-40) và sự gia tăng thể
+tích ngoại bào. Bó His và các nhánh bó được cách điện khỏi cơ tâm thất. Sự dẫn truyền nhanh nhất trong tim được
+quan sát thấy ở các tế bào Purkinje (1–3 m/s), với các điện thế hoạt động thể hiện pha đi lên rất
+nhanh (pha 0), pha cao nguyên kéo dài (pha 2), và tính tự động khiêm tốn (khử cực pha 4). Các mối
+nối liên bào, bao gồm phần lớn là connexin-40, rất phong phú, nhưng các bó không được kết nối
+theo chiều ngang với cơ tâm thất. Nút AV được phân bố bởi cả các tín hiệu tự chủ giao cảm và phó
+giao cảm có thể làm chậm hoặc tăng cường dẫn truyền. Nguồn cung cấp máu cho bó AV xuyên xuất phát từ động mạch nút AV và nhánh xuyên vách thứ
+nhất của động mạch liên thất trước. Động mạch nút AV xuất phát từ động mạch vành phải (80–90%
+trường hợp) hoặc động mạch mũ trái (10%) với động mạch được chỉ định liên quan đến tính ưu thế
+của hệ tuần hoàn động mạch vành. Các nhánh bó cũng có nguồn cấp máu kép từ các nhánh xuyên
+vách của động mạch liên thất trước (LBB và đoạn gần RBB) và các nhánh của động mạch liên thất
+sau. Nút AV được phân bố dày đặc các dây thần kinh giao cảm và phó giao cảm sau hạch; tuy nhiên, bó His và hệ thống dẫn truyền đoạn xa không bị ảnh hưởng bởi trương lực tự chủ. CÁC ĐỊNH NGHĨA TRÊN ĐIỆN TÂM ĐỒ VỀ BLỐC DẪN TRUYỀN AV (BẢNG 252-1)
+Blốc dẫn truyền ở nút AV được phân loại dựa trên biểu hiện trên điện tâm đồ (ECG), điều này cũng
+có thể phản ánh vị trí của blốc dọc theo trục dẫn truyền AV. Blốc AV độ I
+Bảng 252-1: Phân loại blốc nhĩ thất (AV) trên điện tâm đồ (Electrocardiographic Classification
+of Atrioventricular [AV] Block)
+Phân loại Đặc điểm chi tiết
+Blốc AV độ I (First-Degree AV Block) Tất cả các xung động từ tâm nhĩ đều được dẫn truyền xuống
+tâm thất
+Khoảng PR kéo dài bất thường (>200 ms)
+Sự chậm trễ dẫn truyền AV thường xảy ra bên trong nút nhĩ
+thất (AV node)
+Blốc AV độ II (Second-Degree AV Block: suy giảm hoặc
+thất bại dẫn truyền ngắt quãng giữa tâm nhĩ và tâm
+thất)
+Hai phân nhóm chính: • Loại I / Mobitz I / Blốc chu kỳ Wenckebach (Type
+I/Mobitz I/Wenckebach block): sự kéo dài tiến triển của
+khoảng PR cho đến khi xảy ra hiện tượng mất dẫn truyền
+(rơi một phức bộ QRS) • Loại II / Mobitz II (Type II/Mobitz II): khoảng PR cố định
+đứng trước thời điểm mất dẫn truyền; thường liên quan đến
+phức bộ QRS giãn rộng (QRS widening)
+Blốc AV độ III (Third-Degree AV Block: blốc tim hoàn
+toàn [complete heart block])
+Gián đoạn hoàn toàn sự dẫn truyền xung động điện học giữa
+tâm nhĩ và tâm thất
+liên quan đến sự kéo dài cố định của khoảng PR (>200 ms). Trong blốc AV độ I, sự chậm trễ
+thường xảy ra trong nút AV, mặc dù tâm nhĩ, bó His và hệ thống Purkinje cũng có thể liên quan. Mặc dù thuật ngữ "blốc" (nghẽn) có phần dùng chưa chuẩn vì dẫn truyền điện bị chậm lại chứ
+không phải bị gián đoạn, nó vẫn thường xuyên được sử dụng. Blốc AV độ II liên quan đến sự thất
+bại dẫn truyền ngắt quãng giữa tâm nhĩ và tâm thất. Có hai phân nhóm của blốc AV độ II. Blốc AV
+độ II loại I (Mobitz I, Wenckebach) biểu hiện dưới dạng khoảng PR kéo dài tiến triển trước một
+hoặc nhiều phức bộ QRS "bị rơi". Sự rút ngắn tiến triển của khoảng RR và các phức bộ QRS đi
+thành nhóm được thấy kinh điển trong blốc AV Mobitz I. Ngoài ra, việc so sánh khoảng PR cuối
+cùng trước và khoảng PR đầu tiên sau phức bộ QRS bị vắng mặt thường sẽ cho thấy sự khác biệt
+lớn nhất về khoảng PR, làm cho chẩn đoán blốc AV Mobitz I trở nên rõ ràng nhất. Blốc AV Mobitz
+I điển hình liên quan đến nút AV, ổn định về mặt huyết động, và khi không có triệu chứng, thường
+không cần phải tạo nhịp. Blốc AV độ II loại II biểu hiện trên ECG dưới dạng dẫn truyền AV thất
+bại đứng trước bởi khoảng PR cố định (không có sự kéo dài khoảng PR trước một nhát bóp bị rơi). Blốc loại II có những hệ lụy nghiêm trọng hơn, bao gồm nguy cơ đột tử. Nó nằm ở vị trí dưới nút và
+liên quan đến nhịp thoát kém tin cậy hơn, và do đó, việc tạo nhịp vĩnh viễn là bắt buộc ngay cả khi
+không có triệu chứng. Trong bối cảnh blốc AV 2:1, việc phân biệt trên ECG giữa blốc loại I và loại
+II là không thể. Nếu khoảng PR <160 ms trước khi dẫn truyền AV và QRS rộng hơn bình thường, blốc dưới nút (loại II) là có khả năng nhất. Blốc tim hoàn toàn (blốc độ III) liên quan đến sự phân ly
+AV hoàn toàn với tần số thất chậm hơn tần số nhĩ (Hình 252-1). Khi không có blốc nhánh từ trước, nhịp thoát QRS rộng hàm ý vị trí blốc ở đoạn xa bó His hoặc các
+nhánh bó; ngược lại, nhịp thoát QRS hẹp hàm ý blốc ở nút AV hoặc đoạn gần bó His và nhịp thoát
+bắt nguồn từ bộ nối AV. Nhịp thoát QRS hẹp thường nhanh hơn và ổn định hơn so với nhịp thoát
+QRS rộng và bắt nguồn ở vị trí gần hơn trong hệ thống dẫn truyền AV. CĂN NGUYÊN CỦA BỆNH LÝ DẪN TRUYỀN AV
+Có rất nhiều nguyên nhân gây rối loạn chức năng nút AV nội tại. Xơ hóa và xơ cứng hệ thống dẫn
+truyền là những nguyên nhân phổ biến nhất của bệnh lý dẫn truyền mắc phải, chiếm khoảng 50%
+(~50%) các trường hợp blốc AV. Nhiều tình trạng không thể phân biệt được với nhau có thể dẫn
+đến xơ hóa hệ thống dẫn truyền. Thoái hóa tuổi già của hệ thống dẫn truyền thường thấy nhất ở
+người cao tuổi và là kết quả của quá trình xơ hóa và vôi hóa vô căn. Bệnh Lev là kết quả của sự xơ
+hóa đoạn gần nhánh bó. Bệnh Lenègre là kết quả của một quá trình thoái hóa xơ cứng xảy ra ở
+nhóm tuổi trẻ hơn và liên quan đến các phần xa hơn của các nhánh bó. Sự vôi hóa của vòng van
+động mạch chủ có thể xâm lấn vào hệ thống dẫn truyền. So với vôi hóa van động mạch chủ, vôi hóa
+van hai lá ít khi là nguyên nhân gây blốc AV hơn (Bảng 252-2). Hình 252-1: Các loại blốc nhĩ thất (AV).
+ Nhãn trong sơ đồ: 1926 Blốc AV độ I / Kéo dài PR cố định / Blốc AV độ II Mobitz I
+(Wenckebach) / Khoảng PR kéo dài tiến triển theo sau bởi một sóng P không dẫn / v / v / v3 /
+### Hình minh họa Chương 252 (trang 4786)
+[c252_01]
+Blốc AV độ II Loại II / Khoảng PR cố định trước một sóng P không dẫn / Blốc tim hoàn toàn
+(độ III) / Phân ly AV với tần số thất chậm hơn tần số nhĩ / N h N h / v1 / v (xem sơ đồ gốc)
+Hình phía trên bên trái thể hiện sự kéo dài cố định của khoảng PR. Hình phía trên bên phải minh
+họa blốc Mobitz I (blốc AV Wenckebach) biểu hiện dưới dạng sự kéo dài tiến triển của khoảng PR
+theo sau bởi một sóng P không dẫn ("nhát bóp bị rơi"). Hình phía dưới bên trái thể hiện blốc AV
+với sóng P không có phức bộ QRS và không có kéo dài PR liên quan trước nhát bóp bị rơi (blốc AV
+Mobitz loại II). Hình phía dưới bên phải minh họa blốc tim hoàn toàn biểu hiện dưới dạng sự phân
+ly giữa các sóng P và các phức bộ QRS (phân ly AV). NGUYÊN NHÂN DO THẦY THUỐC (IATROGENIC)
+Blốc AV cũng có thể xuất phát từ các nguyên nhân do thầy thuốc. Phẫu thuật tim, phổ biến nhất là
+phẫu thuật van tim, có thể dẫn đến tổn thương hệ thống dẫn truyền AV, với nguy cơ cao nhất xảy ra
+trong phẫu thuật van động mạch chủ và van ba lá. Thay van động mạch chủ qua ống thông qua
+đường qua da, Bảng 252-2: Các nguyên nhân gây blốc nhĩ thất (Causes of AV Block)
+Nguyên nhân / Phân nhóm bệnh lý Chi tiết lâm sàng và bệnh sinh
+Xơ hóa / xơ cứng / vôi hóa hệ thống dẫn truyền
+(Fibrosis/sclerosis/calcification of the conduction system) • Thoái hóa tuổi già của hệ thống dẫn truyền (Senile
+degeneration of the conduction system - bệnh Lev [Lev’s
+disease]) • Bệnh Lenègre (Lenègre’s disease) • Vôi hóa vòng van động mạch chủ (vôi hóa van hai lá—ít
+gặp hơn) [Calcification of the aortic valve annulus (mitral—
+less common)]
+Nguyên nhân do can thiệp y tế / do thầy thuốc
+(Iatrogenic) • Sau phẫu thuật tim (bao gồm phẫu thuật sửa/thay van tim)
+[After cardiac surgery (including valve surgery)] • Thay van động mạch chủ qua ống thông (TAVR) / triệt
+đốt vách liên thất bằng cồn (alcohol septal ablation) • Biến chứng từ thủ thuật triệt đốt bằng catheter
+(Complication from catheter ablation) • Do thuốc (thuốc chẹn beta, verapamil, diltiazem, digoxin)
+[Medication (beta blockers, verapamil, diltiazem, digoxin)] • Độc chất / quá liều thuốc / ngộ độc
+(Toxin/overdose/poisoning)
+Nhồi máu cơ tim cấp / thiếu máu cục bộ động mạch
+vành (Acute MI/coronary ischemia)
+Nhồi máu cơ tim cấp (Acute MI) / thiếu máu cơ tim cục bộ
+(coronary ischemia)
+Các nguyên nhân do nhiễm trùng (Infectious causes) • Viêm cơ tim do bệnh Lyme (Lyme carditis) • Viêm nội tâm mạc nhiễm khuẩn kèm theo áp xe quanh
+vòng van (Bacterial endocarditis with perivalvular abscess) • Viêm cơ tim do virus (Viral myocarditis) • Bệnh Chagas (Chagas’ disease) • Nhiễm ký sinh trùng Toxoplasma (Toxoplasmosis)
+Bệnh cơ tim thâm nhiễm / bệnh lý viêm hệ thống
+(Infiltrative heart disease/inflammatory disease) • Bệnh sarcoidosis hệ thống và tại tim (Sarcoidosis) • Bệnh thoái hóa dạng tinh bột (Amyloid / Amyloidosis) • Bệnh lý thấp khớp: viêm khớp phản ứng (hội chứng
+Reiter), lupus ban đỏ hệ thống (SLE), viêm khớp dạng thấp
+(RA), xơ cứng bì toàn thể (systemic sclerosis)
+Blốc nhĩ thất bẩm sinh (Congenital AV block) • Lupus ban đỏ từ người mẹ truyền sang thai nhi (Maternal
+lupus) • Blốc AV bẩm sinh vô căn (Idiopathic congenital AV
+block) • Các dị tật tim bẩm sinh cấu trúc (Congenital heart defects) • Yếu tố di truyền (Genetic)
+Bệnh lý nội tiết (Endocrine) Bệnh lý tuyến giáp (thyroid disease), giảm aldosteron máu
+(hypoaldosteronism)
+Bệnh tự miễn (Autoimmune disease) Các bệnh lý tự miễn dịch hệ thống (Autoimmune disease)
+Bệnh lý thần kinh cơ (Neuromuscular disease) Loạn dưỡng cơ tăng trương lực (myotonic dystrophy), hội
+chứng Kearns-Sayre, loạn dưỡng cơ Erb (Erb’s dystrophy)
+U lympho ác tính (Lymphoma) U lympho (Lymphoma) thâm nhiễm cơ tim
+Nguyên nhân / Phân nhóm bệnh lý Chi tiết lâm sàng và bệnh sinh
+Tăng trương lực phế vị / nguồn gốc thần kinh tim
+(Enhanced vagal tone/neurocardiogenic)
+Tăng trương lực thần kinh phế vị / căn nguyên thần kinh -
+tim (Enhanced vagal tone/neurocardiogenic)
+Chữ viết tắt: AV, nhĩ thất (atrioventricular); MI, nhồi máu cơ tim (myocardial infarction); RA, viêm
+khớp dạng thấp (rheumatoid arthritis); SLE, lupus ban đỏ hệ thống (systemic lupus erythematosus);
+TAVR, thay van động mạch chủ qua ống thông (transcatheter aortic valve replacement). cắt cơ vách liên thất và triệt đốt vách liên thất bằng cồn cũng mang lại nguy cơ blốc AV. Triệt đốt
+bằng catheter qua da đối với các rối loạn nhịp nhĩ, đặc biệt là triệt đốt nhịp nhanh vào lại nút nhĩ
+thất, có liên quan đến một nguy cơ nhỏ (<1%) gây blốc AV. Các loại thuốc, bao gồm thuốc chẹn
+beta, verapamil, diltiazem và digoxin, cũng là những nguyên nhân do thầy thuốc phổ biến gây blốc
+AV. Nhiều bệnh nhân bị blốc AV do thuốc đã có bệnh lý hệ thống dẫn truyền từ trước. Blốc AV do
+thầy thuốc có thể xảy ra hiếm hoi trong bối cảnh xạ trị lồng ngực hoặc hóa trị liệu. Blốc AV là một
+biến chứng hiếm gặp của phẫu thuật sửa chữa thông liên thất (VSDs) hoặc thông liên nhĩ (ASDs)
+nhưng có thể làm phức tạp các phẫu thuật sửa chữa chuyển vị đại động mạch. BLỐC AV TRONG BỐI CẢNH THIẾU MÁU CƠ TIM CỤC BỘ
+Bệnh động mạch vành có thể tạo ra blốc AV thoáng qua hoặc dai dẳng. Trong bối cảnh co thắt
+mạch vành, thiếu máu cục bộ, đặc biệt là trong vùng phân bố của động mạch vành phải, có thể gây
+ra blốc AV thoáng qua. Trong nhồi máu cơ tim cấp (MI), blốc AV phát triển thoáng qua ở 10–25%
+bệnh nhân; phổ biến nhất là blốc AV độ I hoặc độ II, nhưng blốc tim hoàn toàn (CHB) cũng có thể
+xảy ra. Blốc AV độ II và độ cao hơn có xu hướng xảy ra thường xuyên hơn trong nhồi máu cơ tim
+cấp vùng dưới so với vùng trước; tuy nhiên, mức độ blốc trong nhồi máu cơ tim vùng dưới có xu
+hướng ở nút AV với các nhịp thoát hẹp, ổn định hơn. Ngược lại, nhồi máu cơ tim cấp vùng trước có
+liên quan đến blốc ở phức hợp nút AV đoạn xa, bó His hoặc các nhánh bó và dẫn đến các nhịp thoát
+phức bộ rộng, không ổn định và tiên lượng xấu hơn với tỷ lệ tử vong cao. Các bất thường dẫn truyền AV có thể do thiếu máu cục bộ trực tiếp đến hệ thống dẫn truyền hoặc
+do tăng trương lực tự chủ (phản xạ Bezold-Jarisch). Các bất thường dẫn truyền có thể được xem xét
+dựa trên vị trí nhồi máu, và điều này cũng có thể dự đoán những bất thường dẫn truyền nào có thể
+hồi phục. Blốc AV độ cao liên quan đến nhồi máu cơ tim vùng dưới thường nằm ở đoạn gần bó His
+ở 90% bệnh nhân. Nhịp thoát bộ nối hẹp điển hình xảy ra với tần số >40 nhịp/phút (beats/min), và
+máy tạo nhịp tạm thời thường không bắt buộc vì blốc AV thường có thể hồi phục và được xử trí
+thành công bằng điều trị nội khoa. Blốc AV độ cao trong bối cảnh nhồi máu cơ tim vùng trước điển
+hình là biểu hiện của nhồi máu diện rộng, thường ở đoạn xa nút AV hơn, và liên quan đến tăng tỷ lệ
+tử vong. Tạo nhịp tạm thời trong trường hợp này thường được chỉ định. CHB trong bối cảnh nhồi
+máu cơ tim vùng trước cũng có thể được báo trước bởi blốc nhánh phải (RBB) do nguồn cấp máu
+động mạch của đoạn gần RBB. NGUYÊN NHÂN NHIỄM TRÙNG GÂY BLỐC AV
+Nhiễm trùng cũng có thể gây blốc AV. Blốc AV là một biểu hiện phổ biến của viêm tim do bệnh
+Lyme do nhiễm Borrelia burgdorferi.
+### Hình 252-2: Bằng chứng của blốc nhĩ thất (AV) trong khi ngủ.
+[c252_02]
+ Nhãn trong sơ đồ: 1927 / Có sự chậm lại của tần số xoang trước khi xảy ra blốc AV / Blốc AV
+trong bối cảnh trương lực phế vị cao khi ngủ / 400 ms / 17 mm/mV, 8 s / 30 s (xem sơ đồ gốc)
+Trong khi ngủ, sự tăng trương lực phế vị dẫn đến nhịp chậm xoang kèm theo blốc nhĩ thất (AV)
+Mobitz I (Wenckebach). Xem Hình 252-1 để biết giải thích về blốc Mobitz I. Blốc AV điển hình nằm ở mức độ của nút AV với nhịp thoát bộ nối hẹp >40 nhịp/phút (>40
+beats/min). Ít phổ biến hơn, các bất thường dẫn truyền có thể xảy ra ở dưới mức nút AV hoặc ở nút
+xoang. Trong viêm tim do bệnh Lyme, blốc AV thường cải thiện trong vòng 1 tuần (1 week) dùng
+kháng sinh, mặc dù khung thời gian dài hơn có thể xảy ra ở một số bệnh nhân. Blốc AV trong bối
+cảnh viêm nội tâm mạc nhiễm khuẩn nên làm dấy lên sự lo ngại về áp xe quanh vòng van, đòi hỏi
+phải hội chẩn phẫu thuật khẩn cấp. Viêm cơ tim do virus, bệnh Chagas và nhiễm toxoplasmosis là
+những nguyên nhân nhiễm trùng ít gặp hơn gây blốc AV. Bệnh tim thâm nhiễm như bệnh sarcoid
+tim, amyloidosis và nhiễm sắc tố sắt mô (hemochromatosis) cũng có thể biểu hiện dưới dạng blốc
+AV. Các bệnh tự miễn dịch, bao gồm lupus ban đỏ hệ thống (SLE), viêm khớp dạng thấp, bệnh mô
+liên kết hỗn hợp và xơ cứng bì, có thể gây blốc AV do thâm nhiễm hệ thống dẫn truyền. Các khối u
+ác tính hiếm gặp cũng có thể làm suy giảm dẫn truyền AV. NGUYÊN NHÂN TỰ CHỦ VÀ CHỨC NĂNG CỦA BLỐC AV
+Các nguyên nhân chức năng gây blốc AV (tự chủ, chuyển hóa/nội tiết, và liên quan đến thuốc) có
+xu hướng hồi phục được. Hầu hết các căn nguyên khác đều tạo ra những thay đổi cấu trúc, điển
+hình là xơ hóa, ở các đoạn của trục dẫn truyền AV nhìn chung là vĩnh viễn. Tăng trương lực phế vị
+trong khi ngủ hoặc ở những cá nhân có thể lực tốt có thể liên quan đến tất cả các mức độ blốc AV
+(Hình 252-2). Quá mẫn xoang cảnh, ngất do phản xạ phế vị, và ngất khi ho hoặc ngất khi đi tiểu có thể liên quan
+đến sự chậm lại của nút SA và blốc dẫn truyền AV. Các rối loạn chuyển hóa và nội tiết thoáng qua
+và một số tác nhân dược lý cũng có thể tạo ra blốc dẫn truyền AV có thể hồi phục. BLỐC AV MẮC PHẢI DO XƠ HÓA VÀ CÁC BỆNH CƠ TIM THÂM NHIỄM
+Xơ hóa tiến triển vô căn của hệ thống dẫn truyền là một trong những nguyên nhân thoái hóa phổ
+biến hơn của blốc dẫn truyền AV. Lão hóa có liên quan đến những thay đổi thoái hóa ở đỉnh của
+vách liên thất, thể xơ trung tâm, và các vòng van động mạch chủ và van hai lá và đã được mô tả là
+"xơ cứng khung xương tim trái". Quá trình này thường bắt đầu vào thập kỷ thứ tư của cuộc đời và
+có thể được gia tốc bởi xơ vữa động mạch, tăng huyết áp và đái tháo đường. Các dạng blốc tim gia
+đình tiến triển gia tốc đã được xác định ở các gia đình có đột biến ở gen kênh natri tim (SCN5A) và
+các locus khác đã được lập bản đồ trên nhiễm sắc thể 1 và 19. Blốc dẫn truyền AV có liên quan đến các bệnh thần kinh cơ di truyền, bao gồm bệnh lặp lại
+nucleotide loạn dưỡng tăng trương lực cơ (myotonic dystrophy), bệnh cơ ty thể hội chứng Kearns- Sayre, và một số bệnh loạn dưỡng cơ đơn gen. Bệnh nhân mắc các bệnh thần kinh cơ này và có
+bằng chứng về blốc AV nên được xem xét hỗ trợ tạo nhịp vĩnh viễn.
+## BLỐC AV BẨM SINH
+Blốc AV bẩm sinh có thể được quan sát thấy trong các dị tật tim bẩm sinh phức tạp, chẳng hạn như
+chuyển vị đại động mạch, thông liên nhĩ lỗ tiên phát (ostium primum ASDs), thông liên thất (VSDs), khiếm khuyết gối nội mạc, và một số dị tật tâm thất độc nhất. Blốc AV bẩm sinh trong bối cảnh tim
+có cấu trúc bình thường có thể xảy ra lẻ tẻ và cũng có thể gặp ở trẻ em sinh ra từ các bà mẹ mắc
+SLE và các bệnh tự miễn khác. XÉT NGHIỆM CHẨN ĐOÁN
+Bệnh nhân có bất thường dẫn truyền cần được đánh giá về sự hiện diện hoặc vắng mặt của bệnh tim
+cấu trúc. Khám thực thể có thể phát hiện bệnh van tim. Điện tâm đồ (ECG) có thể gợi ý bệnh lý đi
+kèm dẫn đến các bất thường dẫn truyền. Siêu âm tim cũng được chỉ định để đánh giá bệnh tim cấu
+trúc bao gồm các bất thường van tim, phân suất tống máu và vận động thành thất. Bởi vì xơ hóa tiến
+triển phụ thuộc vào tuổi tác của hệ thống dẫn truyền là nguyên nhân phổ biến nhất, blốc nút AV
+phát triển ở độ tuổi trẻ hơn (≤60 tuổi) đảm bảo cần thực hiện chẩn đoán hình ảnh nâng cao như chụp
+cắt lớp vi tính (CT) ngực, chụp cộng hưởng từ tim (MRI), hoặc chụp CT/PET để đánh giá sâu hơn
+về bệnh tim thâm nhiễm như bệnh sarcoidosis. Chẩn đoán hình ảnh nâng cao cũng có thể được đảm
+bảo dựa trên các yếu tố khác trong bệnh sử và xét nghiệm gợi ý sự cần thiết phải đánh giá bệnh tim
+thâm nhiễm. Việc đánh giá thiếu máu cơ tim cục bộ nên được định hướng bởi sự nghi ngờ lâm sàng
+khi thăm khám (ví dụ các triệu chứng thiếu máu cục bộ, các bất thường trên ECG, v.v.) (Hình 252- 3). Xét nghiệm chẩn đoán trong đánh giá blốc AV nhằm mục đích xác định mức độ blốc dẫn truyền, đặc biệt ở bệnh nhân không có triệu chứng, vì tiên lượng và điều trị phụ thuộc vào việc blốc nằm ở
+trong hay ở dưới nút AV. Các nghiệm pháp kích thích phế vị, xoa xoang cảnh, gắng sức và sử dụng
+các thuốc như atropine và isoproterenol có thể cung cấp thông tin chẩn đoán. Do sự khác biệt về
+phân bố thần kinh của nút AV và hệ thống dẫn truyền dưới nút, sự kích thích phế vị và xoa xoang
+cảnh làm chậm dẫn truyền ở nút AV nhưng ít ảnh hưởng đến mô dưới nút và thậm chí có thể có vẻ
+cải thiện dẫn truyền do giảm tần số hoạt hóa của các mô đoạn xa. Ngược lại, atropine, isoproterenol
+và gắng sức cải thiện dẫn truyền qua nút AV và có thể biểu hiện làm suy giảm dẫn truyền dưới nút. Ở những bệnh nhân mắc blốc tim hoàn toàn (CHB) bẩm sinh có phức bộ QRS hẹp, gắng sức điển
+hình làm tăng tần số tim; ngược lại, những người mắc CHB mắc phải, đặc biệt là với QRS rộng, không đáp ứng với gắng sức bằng sự gia tăng tần số tim. Đánh giá chẩn đoán bổ sung, bao gồm thăm dò điện sinh lý (electrophysiologic testing), có thể được
+chỉ định ở những bệnh nhân bị ngất và nghi ngờ blốc AV độ cao. Điều này đặc biệt phù hợp nếu các
+xét nghiệm không xâm lấn không làm sáng tỏ nguyên nhân gây ngất hoặc nếu bệnh nhân có bệnh
+tim cấu trúc với các rối loạn nhịp nhanh thất là nguyên nhân gây ra triệu chứng. Thăm dò điện sinh
+lý cung cấp thông tin chính xác hơn về vị trí của blốc dẫn truyền AV và cho phép nghiên cứu dẫn
+truyền AV trong các điều kiện gắng sức bằng thuốc và gắng sức thể lực. Ghi điện đồ bó His bằng
+một ống thông catheter được đặt ở bờ trên của vòng van ba lá cung cấp thông tin về sự dẫn truyền ở
+tất cả các cấp độ của trục dẫn truyền AV. Một điện đồ bó His được ghi đúng cách sẽ cho thấy hoạt
+động nhĩ tại chỗ, điện đồ His và hoạt hóa thất tại chỗ; khi nó được theo dõi đồng thời với các
+chuyển đạo ECG bề mặt cơ thể được ghi lại, thời gian dẫn truyền trong tâm nhĩ, tại nút AV và dưới
+nút có thể được đánh giá. Thời gian từ độ lệch nhanh nhất của điện đồ nhĩ trong bản ghi bó His đến
+điện đồ His (khoảng AH) đại diện cho sự dẫn truyền qua nút AV và bình thường <130 ms. Thời
+gian từ điện đồ His đến thời điểm khởi đầu sớm nhất của phức bộ QRS trên ECG bề mặt (khoảng
+HV) đại diện cho thời gian dẫn truyền qua hệ thống His-Purkinje và bình thường ≤55 ms (Hình
+252-4). Hình 252-3: Thuật toán đánh giá ban đầu về nghi ngờ blốc nhĩ thất (AV).
+ Nhãn trong sơ đồ: 1928 / Bằng chứng blốc AV / Nguyên nhân có thể hồi phục hoặc sinh lý /
+Có Không / Điều trị nguyên nhân tiềm ẩn khi cần, ví dụ: ngừng thở khi ngủ (Nhóm I) / Điều trị
+hiệu quả hoặc không cần thiết / Blốc AV độ II Mobitz loại II, blốc AV tiến triển, blốc tim hoàn
+toàn Có Không / Theo dõi / Có Không / Siêu âm tim qua thành ngực (Nhóm I) / Nghi ngờ bệnh
+tim cấu trúc Có Không / Nghi ngờ bệnh cơ tim thâm nhiễm, viêm nội tâm mạc, ACHD, v.v. Có
+Không / Chẩn đoán hình ảnh nâng cao* (Nhóm IIa) / Siêu âm tim qua thành ngực (Nhóm IIa) /
+Chẩn đoán hình ảnh nâng cao* (Nhóm IIa) / Điều trị các bất thường được xác định / Thuật toán
+điều trị blốc AV / Xác định vị trí blốc AV / Chưa rõ ràng, ví dụ: blốc AV 2:1 / Blốc trong nút
+AV (Mobitz loại I) / Triệu chứng Có Không / Triệu chứng Có Không / Nghiệm pháp gắng sức
+(Nhóm IIa) / Thăm dò điện sinh lý (Nhóm IIb) / Trong nút / Dưới nút / Thuật toán điều trị blốc
+AV / Theo dõi (xem sơ đồ gốc)
+*Chẩn đoán hình ảnh nâng cao có mục tiêu—chụp cộng hưởng từ (MRI): bệnh thoái hóa dạng tinh
+bột (amyloidosis), viêm cơ tim, bệnh nhiễm sắc tố sắt mô (hemochromatosis), sarcoidosis, bệnh tim
+bẩm sinh (CHD), phình xoang Valsalva, bóc tách động mạch chủ, bệnh cơ tim thất phải sinh loạn
+nhịp; chụp cắt lớp phát xạ positron với fluorodeoxyglucose (FDG-PET): bệnh sarcoidosis; xạ hình
+với technetium-99m pyrophosphate (Tc PYP) hoặc axit 99m technetium 3,3-diphosphono-1,2-
+### Hình minh họa Chương 252 (trang 4791)
+[c252_03]
+propanodicarboxylic (TC-DPD): bệnh thoái hóa dạng tinh bột do transthyretin (TTR); chụp cắt lớp
+vi tính tim (CT): CHD, xoang Valsalva. ACHD, bệnh tim bẩm sinh ở người lớn; CM, bệnh cơ tim. Hình 252-4: Blốc nhĩ thất (AV) độ cao ở vị trí dưới bó His.
+ Nhãn trong sơ đồ: 1929 / I / II / III / V1 / HRA / HI Sd / H H H H H / A H A A A A A / V / HI
+Sp / RVA (xem sơ đồ gốc)
+Khoảng AH bình thường và không thay đổi trước khi xảy ra blốc. Các điện đồ tâm nhĩ và bó His
+được ghi nhận phù hợp với vị trí blốc ở dưới vùng bộ nối AV đoạn xa. I, II, III và V1 là các chuyển
+đạo điện tâm đồ bề mặt. HISp, HISd và RVA lần lượt là các bản ghi điện học ở đoạn gần bó HIS, đoạn xa bó HIS và mỏm tâm thất phải. A, H và V lần lượt đại diện cho các điện đồ tâm nhĩ, bó His
+và tâm thất trên bản ghi bó His. Gắng sức theo tần số được tạo ra bởi việc tạo nhịp có thể làm bộc lộ sự dẫn truyền AV bất thường. Blốc AV độ II Mobitz I ở độ dài chu kỳ tạo nhịp nhĩ ngắn là một đáp ứng bình thường. Tuy nhiên, khi nó xảy ra ở độ dài chu kỳ nhĩ >500 ms (<120 nhịp/phút [<120 beats/min]) khi không có trương
+lực phế vị cao, đó là bất thường. Điển hình, blốc AV độ II loại I có liên quan đến sự kéo dài khoảng
+AH, đại diện cho sự làm chậm dẫn truyền và blốc ở nút AV. Khoảng AH kéo dài đôi khi là do tác
+dụng của thuốc (thuốc chẹn beta, thuốc chẹn kênh canxi, digitalis) hoặc tăng trương lực phế vị. Atropine có thể được sử dụng để đảo ngược trương lực phế vị cao; tuy nhiên, nếu khoảng AH kéo
+dài và blốc AV ở độ dài chu kỳ tạo nhịp dài vẫn tồn tại dai dẳng, thì bệnh lý nút AV nội tại là có
+khả năng. Blốc độ II loại II thường ở dưới nút, thường là trong hệ thống His-Purkinje. Blốc ở dưới
+nút với khoảng HV kéo dài hoặc một điện đồ bó His không có sự hoạt hóa thất là bất thường trừ khi
+nó được kích gợi ở tần số tạo nhịp nhanh hoặc khoảng ghép ngắn với kích thích sớm bổ sung. Thường khó xác định loại blốc AV độ II khi có dẫn truyền 2:1; tuy nhiên, dấu hiệu phát hiện một
+điện đồ bó His sau mỗi điện đồ nhĩ chỉ ra rằng blốc đang xảy ra ở hệ thống dẫn truyền đoạn xa.
+### Hình minh họa Chương 252 (trang 4792)
+[c252_04]
+Bản ghi trong buồng tim tại một thăm dò điện sinh lý cho thấy sự kéo dài dẫn truyền qua hệ thống
+His-Purkinje (nghĩa là khoảng HV dài) có liên quan đến tăng nguy cơ tiến triển thành các mức độ
+blốc cao hơn và nhìn chung là một chỉ định để tạo nhịp. Trong bối cảnh blốc nhánh, khoảng HV có
+thể tiết lộ tình trạng của nhánh không bị blốc và tiên lượng về sự phát triển của blốc dẫn truyền AV
+tiến triển hơn. Kéo dài khoảng HV ở những bệnh nhân bị blốc nhánh không có triệu chứng có liên
+quan đến việc tăng nguy cơ phát triển blốc AV độ cao hơn. Nguy cơ tăng lên khi khoảng HV kéo
+dài nhiều hơn đến mức ở những bệnh nhân có khoảng HV >100 ms, tỷ lệ mới mắc hàng năm của
+blốc AV hoàn toàn đạt gần 10%, cho thấy sự cần thiết phải tạo nhịp. Ở những bệnh nhân mắc CHB
+mắc phải, ngay cả khi ngắt quãng, thăm dò điện sinh lý có rất ít vai trò, và việc cấy máy tạo nhịp
+tim hầu như luôn được chỉ định. ĐIỀU TRỊ
+Xử trí Cấp tính Blốc Dẫn truyền AV
+Các chiến lược ban đầu để xử trí blốc AV nên là loại bỏ các nguyên nhân có thể hồi phục và xác
+định mức độ an toàn và độ tin cậy tức thời của nhịp tim (ví dụ nhịp thoát) và liệu việc tạo nhịp tạm
+thời hay vĩnh viễn có được đảm bảo hay không. Sự cần thiết phải tạo nhịp tạm thời được xác định
+bởi các triệu chứng của bệnh nhân, tình trạng huyết động và ước tính mức độ vị trí có blốc AV. Theo nghĩa chung, nhịp thoát xảy ra ở vị trí càng thấp trong hệ thống dẫn truyền thì độ tin cậy của
+nhịp thoát càng thấp. Nhịp thoát bộ nối phức bộ hẹp 45 nhịp/phút (45 beats/min) không có triệu
+chứng không cần tạo nhịp tạm thời khẩn cấp, trong khi nhịp thoát phức bộ rộng (hàm ý vị trí blốc
+thấp hơn trong hệ thống dẫn truyền) ở tần số 30 nhịp/phút (30 beats/min) thì cần thiết. Việc loại bỏ
+các loại thuốc không cần thiết được biết là làm chậm dẫn truyền AV (ví dụ: thuốc chẹn beta, diltiazem, verapamil, digoxin), điều chỉnh các bất thường điện giải, thiếu máu cục bộ, và ức chế
+trương lực phế vị quá mức có thể làm tăng tần số tim. Điều trị bằng thuốc bổ trợ với atropine hoặc
+isoproterenol có thể hữu ích nếu vị trí blốc nằm ở nút AV. Khi tạo nhịp được chỉ định, kỹ thuật
+nhanh nhất là sử dụng tạo nhịp qua da, trong đó các miếng dán tạo nhịp được đặt ở phía trước trên
+mỏm tim (cực âm) và phía sau giữa cột sống và xương bả vai hoặc phía trên núm vú phải (cực
+dương). Trong giai đoạn cấp tính, tạo nhịp qua da có hiệu quả cao, nhưng thời gian duy trì bị hạn
+chế bởi sự khó chịu của bệnh nhân và thất bại bắt được tâm thất trong thời gian dài hơn do những
+thay đổi về trở kháng dây dẫn. Tạo nhịp tạm thời qua đường tĩnh mạch đáng tin cậy hơn, và một
+dây điện cực tạo nhịp có thể được đặt từ hệ thống tĩnh mạch cảnh, dưới đòn hoặc tĩnh mạch đùi và
+đưa vào tâm thất phải, cho phép tạo nhịp tạm thời ổn định. Các bất thường dẫn truyền AV có thể hồi phục trong một số trường hợp nhất định bao gồm việc loại
+bỏ thuốc không cần thiết hoặc độc chất,
+### Hình 252-5: Chỉ định tạo nhịp ở bệnh nhân blốc nhĩ thất (AV).
+[c252_05]
+ Nhãn trong sơ đồ: 1930 / Blốc AV / Blốc AV độ I rõ rệt / Blốc Mobitz loại I / Blốc tim hoàn
+toàn (mắc phải), blốc AV tiến triển, Mobitz loại II, bằng chứng blốc dưới nút / Triệu chứng Có
+Không / Triệu chứng Có Không / Bệnh thần kinh cơ liên quan đến rối loạn mô dẫn truyền tiến
+triển / Lamin A/C, bệnh thần kinh cơ Có Không / Có Không / Bệnh thần kinh cơ Có Không /
+Lamin A/C Có Không / Theo dõi / Theo dõi / Tạo nhịp vĩnh viễn (Nhóm IIa) / Tạo nhịp vĩnh
+viễn (Nhóm IIb) / Tạo nhịp vĩnh viễn (Nhóm IIa) / Tạo nhịp vĩnh viễn (Nhóm IIa) / Tạo nhịp
+vĩnh viễn (Nhóm I) / Tạo nhịp vĩnh viễn (Nhóm I) / Tạo nhịp vĩnh viễn (Nhóm III: Có hại) / Tạo
+nhịp vĩnh viễn (Nhóm III: Có hại) (xem sơ đồ gốc)
+Ở những bệnh nhân có biểu hiện blốc AV, cần xác định phân loại blốc AV (blốc độ I, độ II hoặc
+blốc tim hoàn toàn). Trong blốc AV độ I, tạo nhịp vĩnh viễn có thể được chỉ định trong bối cảnh có
+triệu chứng hoặc bệnh hệ thống nguy cơ cao hơn như bệnh thần kinh cơ hoặc bệnh cơ tim do Lamin
+A/C. Trong blốc AV Mobitz I, việc tạo nhịp có thể được xem xét trong bối cảnh có triệu chứng
+hoặc các bệnh lý bổ sung được đề cập với blốc AV độ I. Trong blốc tim hoàn toàn hoặc blốc AV
+Mobitz II, tạo nhịp vĩnh viễn nhìn chung được chỉ định. Khuyến cáo nhóm I nên được thực hiện
+hoặc được chỉ định. Khuyến cáo nhóm IIa được coi là hợp lý để thực hiện. Khuyến cáo nhóm IIb có
+thể được xem xét. Khuyến cáo nhóm III liên quan đến tác hại nhiều hơn lợi ích. điều chỉnh các bất thường điện giải, làm giảm thiếu máu cục bộ, điều trị một số bệnh tim thâm
+nhiễm nhất định (ví dụ ức chế miễn dịch trong bệnh sarcoidosis tim), và điều trị chứng ngừng thở
+khi ngủ ở bệnh nhân có blốc AV qua trung gian phế vị về đêm. Khi blốc AV có triệu chứng hoặc
+dưới nút không thể hồi phục, vốn là trường hợp thường gặp, việc tạo nhịp vĩnh viễn là cần thiết. CẤY MÁY TẠO NHỊP TIM VĨNH VIỄN
+Các chỉ định tạo nhịp trong blốc dẫn truyền AV được thể hiện trong Hình 252-5. Ở những bệnh
+nhân mắc blốc AV Mobitz loại II mắc phải, blốc AV độ cao hoặc blốc AV độ III không thể hồi
+phục hoặc không do nguyên nhân sinh lý, tạo nhịp vĩnh viễn được khuyến cáo bất kể triệu chứng. Đối với tất cả các loại blốc AV khác, khi không có các tình trạng liên quan đến bất thường dẫn
+truyền AV tiến triển, việc tạo nhịp vĩnh viễn nhìn chung chỉ nên được xem xét khi có các triệu
+chứng tương quan với blốc. Ở những bệnh nhân mắc bệnh thần kinh cơ và các bệnh cơ tim tiến triển
+khác ảnh hưởng đến hệ thống dẫn truyền, cấy máy tạo nhịp vĩnh viễn được khuyến cáo đối với blốc
+AV độ I rõ rệt và blốc AV Mobitz I. Cấy máy tạo nhịp tim nên được thực hiện ở bất kỳ bệnh nhân
+nào có nhịp tim chậm có triệu chứng và blốc AV độ II hoặc độ III không hồi phục, bất kể nguyên
+nhân hoặc mức độ blốc trong hệ thống dẫn truyền. Các triệu chứng có thể bao gồm các triệu chứng
+liên quan trực tiếp đến nhịp tim chậm và cung lượng tim thấp hoặc làm trầm trọng thêm tình trạng
+suy tim, đau thắt ngực, hoặc không dung nạp một loại thuốc thiết yếu. Tạo nhịp ở bệnh nhân có blốc
+AV không triệu chứng nên được cá thể hóa; các tình huống cần xem xét tạo nhịp là những bệnh
+nhân mắc blốc tim hoàn toàn (CHB) mắc phải, đặc biệt trong bối cảnh tim to; rối loạn chức năng
+thất trái; và tần số tim khi thức ≤40 nhịp/phút (≤40 beats/min). Những bệnh nhân bị blốc AV độ II
+không triệu chứng thuộc một trong hai loại nên được xem xét tạo nhịp nếu blốc được chứng minh là
+ở trong hoặc dưới bó His hoặc liên quan đến phức bộ QRS rộng. Tạo nhịp có thể được chỉ định ở
+những bệnh nhân không triệu chứng trong những trường hợp đặc biệt, ở những bệnh nhân có blốc
+AV độ I nặng nề và rối loạn chức năng thất trái mà ở đó khoảng AV ngắn hơn tạo ra sự cải thiện về
+mặt huyết động, và trong bối cảnh các dạng chậm trễ dẫn truyền AV nhẹ hơn (blốc AV độ I, chậm trễ dẫn truyền
+trong thất) ở những bệnh nhân mắc các bệnh thần kinh cơ có thiên hướng tổn thương hệ thống dẫn
+truyền, chẳng hạn như loạn dưỡng tăng trương lực cơ và các loạn dưỡng cơ khác và hội chứng
+Kearns-Sayre. Blốc AV trong nhồi máu cơ tim cấp (MI) thường thoáng qua, đặc biệt là trong nhồi máu vùng dưới. Các trường hợp mà việc tạo nhịp được chỉ định trong nhồi máu cơ tim cấp là blốc AV độ II hoặc độ
+III kéo dài dai dẳng, đặc biệt nếu có triệu chứng, và blốc AV độ II hoặc độ III thoáng qua liên quan
+đến blốc nhánh. Tạo nhịp nhìn chung không được chỉ định trong bối cảnh blốc AV thoáng qua khi
+không có chậm trễ dẫn truyền trong thất hoặc khi có blốc phân nhánh hoặc blốc AV độ I phát triển
+trong bối cảnh đã có blốc nhánh từ trước. Các blốc phân nhánh phát triển trong nhồi máu cơ tim cấp
+khi không có các dạng blốc AV khác cũng không cần tạo nhịp. Các dạng blốc dẫn truyền AV đoạn xa có thể yêu cầu cấy máy tạo nhịp tim trong một số bối cảnh
+lâm sàng nhất định. Bệnh nhân bị blốc hai phân nhánh hoặc ba phân nhánh và có triệu chứng, đặc
+biệt là ngất không thể quy cho các nguyên nhân khác, nên được cấy máy tạo nhịp tim. Cấy máy tạo
+nhịp vĩnh viễn được chỉ định ở những bệnh nhân không có triệu chứng bị blốc hai phân nhánh hoặc
+ba phân nhánh trải qua blốc độ III ngắt quãng, blốc AV độ II loại II, hoặc blốc nhánh luân phiên. Ở
+những bệnh nhân bị blốc phân nhánh đang trải qua thăm dò điện sinh lý, khoảng HV kéo dài rõ rệt
+hoặc blốc dưới bó His ở độ dài chu kỳ dài cũng có thể cấu thành một chỉ định cho việc tạo nhịp
+vĩnh viễn. Bệnh nhân bị blốc phân nhánh và mắc các bệnh thần kinh cơ đã được mô tả trước đó
+cũng nên được cấy máy tạo nhịp tim. LỰA CHỌN CHẾ ĐỘ VÀ HỆ THỐNG TẠO NHỊP
+Nhìn chung, một chế độ tạo nhịp duy trì sự đồng bộ nhĩ thất (AV synchrony) làm giảm các biến
+chứng của việc tạo nhịp như hội chứng máy tạo nhịp và nhịp nhanh do máy tạo nhịp dẫn dắt. Điều
+này đặc biệt đúng ở những bệnh nhân trẻ tuổi; tuy nhiên, tầm quan trọng của việc tạo nhịp hai
+buồng ở người cao tuổi
+### Hình 252-6: Tạo nhịp vùng nhánh bó trái.
+[c252_06]
+ Nhãn trong sơ đồ: 1931 / Dây điện cực tạo nhịp tại vị trí bó His (Pacing lead at His position)
+(xem sơ đồ gốc)
+Phim chụp X-quang ngực bên trái cho thấy một máy tạo nhịp hai buồng với một dây điện cực tạo
+nhịp ở tâm nhĩ phải (phía trên bên trái) và một dây điện cực tạo nhịp ở vùng vách liên thất đoạn gần
+để đạt được tạo nhịp sinh lý bằng cách tạo nhịp đủ sâu trong vách liên thất để đạt được tạo nhịp
+vùng nhánh bó trái. Các bản ghi điện tâm đồ thể hiện dẫn truyền nội tại với blốc tim hoàn toàn ở
+bên trái và nhịp cảm nhận nhĩ, tạo nhịp thất với phức bộ QRS hẹp bằng cách bắt được hệ thống dẫn
+truyền chuyên biệt của tim. ít được thiết lập rõ ràng hơn, mặc dù sự đồng bộ nhĩ thất ở bệnh nhân có nhịp xoang và blốc AV
+thường là mong muốn. Tạo nhịp tâm thất sinh lý: Ở những bệnh nhân có phân suất tống máu thất trái <50% và blốc AV
+có chỉ định tạo nhịp vĩnh viễn và dự kiến sẽ cần tạo nhịp thất >40% thời gian, các kỹ thuật cung cấp
+sự hoạt hóa thất sinh lý hơn được ưu tiên hơn so với tạo nhịp thất phải để ngăn ngừa suy tim. Liệu
+pháp tái đồng bộ tim (CRT) bao gồm việc đặt thêm một dây điện cực tạo nhịp ở một nhánh bên
+hoặc trước bên của xoang vành để cho phép tạo nhịp đồng thời thất phải và thành bên thất trái dẫn
+đến sự co bóp thất trái sinh lý hơn. Tạo nhịp CRT đã được chứng minh là cải thiện kết cục và tỷ lệ
+tử vong ở những bệnh nhân được lựa chọn thích hợp. Tạo nhịp thất sinh lý cũng đã đạt được với
+việc đặt một dây điện cực tạo nhịp thất ở vùng bó His. Tạo nhịp bó His huy động hệ thống dẫn
+truyền chuyên biệt, dẫn đến sự co bóp tim sinh lý hơn. Ngoài tạo nhịp bó His, tạo nhịp vùng nhánh
+bó trái ở vùng vách liên thất đoạn gần cũng đã được chứng minh là đạt được đáp ứng tạo nhịp sinh
+lý hơn. Việc lựa chọn vị trí dây điện cực tạo nhịp nên được cá thể hóa dựa trên các yêu cầu tạo nhịp
+dự kiến, bệnh tim nền tảng và mức độ blốc dẫn truyền (Hình 252-6). Sự sẵn có của các hệ thống tạo nhịp thu nhỏ không dây có thể phù hợp ở những bệnh nhân được lựa
+chọn. Máy tạo nhịp tim không dây là các thiết bị hoàn toàn tự chứa được cấy qua tĩnh mạch đùi vào
+tâm nhĩ phải và tâm thất. Công nghệ cho các thiết bị này tiếp tục phát triển, và các mẫu gần đây
+nhất có khả năng phát hiện sự co bóp cơ học của tâm nhĩ để cho phép bảo tồn sự đồng bộ nhĩ thất. Thiết bị này có thể cung cấp khả năng tạo nhịp một hoặc hai buồng ngoài việc chứa công nghệ có
+thể cảm nhận hoạt động của tâm nhĩ (sử dụng gia tốc kế trong máy tạo nhịp) để điều phối một nhịp
+cảm nhận nhĩ, tạo nhịp thất. Máy tạo nhịp tim không dây có thể đặc biệt hữu ích ở những bệnh nhân
+có hạn chế về đường vào mạch máu. Do không có dây tạo nhịp nội mạch hoặc máy phát xung tạo
+nhịp cấy dưới da, tỷ lệ nhiễm trùng dài hạn thấp hơn và không có nguy cơ gãy dây điện cực (Hình
+252-7).

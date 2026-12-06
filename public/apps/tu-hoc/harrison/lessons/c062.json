@@ -1,0 +1,98 @@
+{
+ "ch": 62,
+ "section": 2,
+ "title_vi": "Các bệnh da qua trung gian miễn dịch",
+ "title_en": "Immunologically Mediated Skin Diseases",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu gánh nặng bệnh tật, nguyên nhân tử vong chính và các yếu tố tiên lượng xấu trong các bệnh da qua trung gian miễn dịch.",
+  "Nắm các thuốc ức chế miễn dịch phối hợp điều trị pemphigus thông thường (PV), tỷ lệ tự kháng thể IgG ở màng đáy thượng bì và quản lý pemphigoid thai kỳ (PG)."
+ ],
+ "read": [
+  {
+   "t": "Các bệnh da qua trung gian miễn dịch là những thực thể riêng biệt với biểu hiện lâm sàng, mô học và miễn dịch bệnh học nhất quán, gây gánh nặng bệnh tật đáng kể (đau, ngứa, biến dạng hình thể) và có nguy cơ tử vong chủ yếu do mất chức năng hàng rào biểu bì và/hoặc nhiễm trùng thứ phát. Các yếu tố tiên lượng xấu gồm tuổi cao, tổn thương lan rộng và nhu cầu dùng liều cao glucocorticoid (có hoặc không kèm thuốc ức chế miễn dịch khác)."
+  },
+  {
+   "t": "Trong điều trị pemphigus thông thường (PV), các thuốc ức chế miễn dịch đôi khi phối hợp với prednisone gồm azathioprine, mycophenolate mofetil hoặc cyclophosphamide. Về miễn dịch học, huyết thanh của ~70% bệnh nhân chứa tự kháng thể IgG lưu hành gắn vào màng đáy thượng bì da người bình thường trên miễn dịch huỳnh quang gián tiếp. Đối với pemphigoid thai kỳ (PG), bằng chứng hiện tại cho thấy không có sự khác biệt về tỷ lệ sinh sống không biến chứng giữa nhóm điều trị glucocorticoid toàn thân và nhóm quản lý bảo tồn hơn."
+  }
+ ],
+ "points": [
+  {
+   "q": "Nguyên nhân chính dẫn đến nguy cơ tử vong và các yếu tố tiên lượng xấu trong bệnh da qua trung gian miễn dịch là gì?",
+   "a": "Nguy cơ tử vong phần lớn do mất chức năng hàng rào biểu bì và/hoặc nhiễm trùng thứ phát; yếu tố tiên lượng xấu gồm tuổi cao, tổn thương lan rộng và nhu cầu dùng liều cao glucocorticoid."
+  },
+  {
+   "q": "Những thuốc ức chế miễn dịch nào đôi khi được phối hợp với prednisone để điều trị pemphigus thông thường (PV)?",
+   "a": "Azathioprine, mycophenolate mofetil hoặc cyclophosphamide."
+  },
+  {
+   "q": "Tỷ lệ phát hiện tự kháng thể IgG lưu hành gắn màng đáy thượng bì trên miễn dịch huỳnh quang gián tiếp là bao nhiêu?",
+   "a": "Huyết thanh của ~70% các bệnh nhân này chứa tự kháng thể IgG lưu hành gắn vào màng đáy thượng bì của da người bình thường trên kính hiển vi miễn dịch huỳnh quang gián tiếp."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nguy cơ tử vong ở bệnh nhân mắc bệnh da qua trung gian miễn dịch phần lớn xuất phát từ cơ chế nào?",
+   "o": [
+    "Tắc ống mật chủ do sỏi",
+    "Tăng bilirubin gián tiếp do hội chứng Gilbert",
+    "Suy cận giáp cấp tính",
+    "Mất chức năng hàng rào biểu bì và/hoặc nhiễm trùng thứ phát"
+   ],
+   "a": 3,
+   "e": "Nguy cơ tử vong trong các rối loạn này phần lớn do mất chức năng hàng rào biểu bì và/hoặc nhiễm trùng thứ phát.",
+   "ev": "âm sàng, các rối loạn này đặc trưng bởi gánh nặng bệnh tật (đau, ngứa, biến dạng hình thể) và trong một số trường hợp có nguy cơ tử vong (phần lớn do mất chức năng hàng rào biểu bì và/hoặc nhiễm trùng thứ phát)."
+  },
+  {
+   "q": "Yếu tố nào sau đây KHÔNG thuộc nhóm yếu tố tiên lượng xấu được nêu trong chương?",
+   "o": [
+    "Tuổi cao",
+    "Tổn thương lan rộng",
+    "Đáp ứng hoàn toàn với kem chống nắng UV-A đơn thuần",
+    "Nhu cầu dùng liều cao glucocorticoid để kiểm soát bệnh"
+   ],
+   "a": 2,
+   "e": "Các yếu tố tiên lượng xấu bao gồm tuổi cao, tổn thương lan rộng và nhu cầu dùng liều cao glucocorticoid (có hoặc không có thuốc ức chế miễn dịch khác).",
+   "ev": "Các yếu tố tiên lượng xấu bao gồm tuổi cao, tổn thương lan rộng và nhu cầu dùng liều cao glucocorticoid (có hoặc không có các thuốc ức chế miễn dịch khác) để kiểm soát bệnh."
+  },
+  {
+   "q": "Ba thuốc ức chế miễn dịch nào đôi khi được kết hợp với prednisone để điều trị pemphigus thông thường (PV)?",
+   "o": [
+    "Azathioprine, mycophenolate mofetil hoặc cyclophosphamide",
+    "Abrocitinib, upadacitinib hoặc quinacrine",
+    "Midodrine, clonidine hoặc vaptan",
+    "Phenytoin, acetaminophen hoặc citrat"
+   ],
+   "a": 0,
+   "e": "Các thuốc ức chế miễn dịch khác đôi khi kết hợp prednisone điều trị PV gồm azathioprine, mycophenolate mofetil hoặc cyclophosphamide.",
+   "ev": "Các thuốc ức chế miễn dịch khác đôi khi được kết hợp với prednisone để điều trị PV bao gồm azathioprine, mycophenolate mofetil hoặc cyclophosphamide."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân có tự kháng thể IgG lưu hành gắn màng đáy thượng bì trên miễn dịch huỳnh quang gián tiếp là khoảng bao nhiêu?",
+   "o": [
+    "~70%",
+    "~30%",
+    "~15%",
+    "~95%"
+   ],
+   "a": 0,
+   "e": "Huyết thanh của ~70% các bệnh nhân này chứa tự kháng thể IgG lưu hành gắn vào màng đáy thượng bì.",
+   "ev": "Huyết thanh của ~70% các bệnh nhân này chứa các tự kháng thể IgG lưu hành gắn vào màng đáy thượng bì của da người bình thường trên kính hiển vi miễn dịch huỳnh quang gián tiếp."
+  },
+  {
+   "q": "Bằng chứng hiện tại về tỷ lệ sinh sống không biến chứng ở bệnh nhân PG điều trị glucocorticoid toàn thân so với quản lý bảo tồn cho thấy điều gì?",
+   "o": [
+    "Glucocorticoid toàn thân làm tăng gấp đôi tỷ lệ tử vong thai nhi",
+    "Không có sự khác biệt về tỷ lệ sinh sống không biến chứng giữa hai nhóm",
+    "Quản lý bảo tồn luôn thất bại hoàn toàn",
+    "Bắt buộc dùng cyclophosphamide thay thế"
+   ],
+   "a": 1,
+   "e": "Bằng chứng hiện tại cho thấy không có sự khác biệt về tỷ lệ sinh sống không biến chứng giữa bệnh nhân PG điều trị glucocorticoid toàn thân và nhóm quản lý bảo tồn hơn.",
+   "ev": "Bằng chứng hiện tại cho thấy không có sự khác biệt về tỷ lệ sinh sống không biến chứng giữa bệnh nhân PG được điều trị bằng glucocorticoid toàn thân và những bệnh nhân được quản lý bảo tồn hơn."
+  }
+ ],
+ "imgq": []
+}

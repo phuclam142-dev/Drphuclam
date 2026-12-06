@@ -1,0 +1,98 @@
+{
+ "ch": 126,
+ "section": 5,
+ "title_vi": "Hệ gen học vi sinh vật và bệnh truyền nhiễm",
+ "title_en": "Microbial Genomics and Infectious Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt sự chuyển dịch từ chẩn đoán vi sinh truyền thống (nuôi cấy, huyết thanh học, phát hiện kháng nguyên) sang chẩn đoán phân tử dựa trên hệ gen học.",
+  "Nhận biết vai trò của giải trình tự hệ gen trong giám sát mầm bệnh mới nổi (như SARS coronavirus) và theo dõi độ nhạy của xét nghiệm chẩn đoán trước các biến thể mới."
+ ],
+ "read": [
+  {
+   "t": "Những tiến bộ công nghệ trong hệ gen học (genomics) đã mở ra kỷ nguyên mới cho vi sinh lâm sàng tương tự như vai trò lịch sử của kính hiển vi. Trước đây, việc chẩn đoán nhiều mầm bệnh được gọi là không thể nuôi cấy chủ yếu dựa vào huyết thanh học và phát hiện kháng nguyên; ngày nay, kho dữ liệu khổng lồ về trình tự hệ gen vi sinh vật đang định hướng phát triển các xét nghiệm chẩn đoán phân tử chính xác hơn."
+  },
+  {
+   "t": "Hệ gen học đóng vai trò thiết yếu trong việc lựa chọn locus đích cho xét nghiệm chẩn đoán và giám sát độ nhạy xét nghiệm khi xuất hiện biến thể mới (như biến thể mới ghi nhận tại Thụy Điển). Ngoài ra, khả năng giải trình tự nhanh toàn cầu đã được chứng minh qua việc lắp ráp toàn bộ hệ gen coronavirus SARS vào tháng 4 năm 2003, chưa đầy 6 tháng sau khi ca bệnh đầu tiên được ghi nhận."
+  }
+ ],
+ "points": [
+  {
+   "q": "Trước khi có các công cụ hệ gen học hiện đại, việc chẩn đoán các mầm bệnh không thể nuôi cấy chủ yếu dựa vào phương pháp nào?",
+   "a": "Chủ yếu dựa vào huyết thanh học và phát hiện kháng nguyên."
+  },
+  {
+   "q": "Vì sao hệ gen học lại quan trọng đối với thiết kế và theo dõi chất lượng xét nghiệm chẩn đoán phân tử?",
+   "a": "Giúp lựa chọn locus đích phù hợp cho xét nghiệm chẩn đoán và theo dõi độ nhạy xét nghiệm khi xuất hiện các biến thể mới (như biến thể mới ghi nhận tại Thụy Điển)."
+  },
+  {
+   "q": "Tốc độ giải trình tự hệ gen của coronavirus SARS trong đợt bùng phát đầu tiên minh họa điều gì?",
+   "a": "Toàn bộ hệ gen SARS coronavirus được lắp ráp vào tháng 4 năm 2003, chưa đầy 6 tháng sau khi ca bệnh đầu tiên được ghi nhận, cho thấy giá trị của hệ gen học trong giám sát toàn cầu."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong lịch sử vi sinh học, việc chẩn đoán nhiều mầm bệnh được gọi là không thể nuôi cấy phần lớn dựa vào phương pháp nào?",
+   "o": [
+    "Huyết thanh học và phát hiện kháng nguyên",
+    "Giải trình tự toàn bộ hệ gen (WGS)",
+    "Kính hiển vi điện tử thường quy",
+    "Cấy máu hiếu khí kéo dài"
+   ],
+   "a": 0,
+   "e": "Trong lịch sử, chẩn đoán các mầm bệnh không thể nuôi cấy phần lớn dựa vào huyết thanh học và phát hiện kháng nguyên.",
+   "ev": "Trong lịch sử, việc chẩn đoán nhiều mầm bệnh được gọi là không thể nuôi cấy phần lớn dựa vào huyết thanh học và phát hiện kháng nguyên."
+  },
+  {
+   "q": "Sự xuất hiện một biến thể mới tại Thụy Điển đã làm nổi bật vai trò nào của hệ gen học đối với xét nghiệm chẩn đoán?",
+   "o": [
+    "Thay thế hoàn toàn nhuộm Gram trong cấp cứu",
+    "Lựa chọn locus cho xét nghiệm chẩn đoán và theo dõi độ nhạy của xét nghiệm",
+    "Loại bỏ nhu cầu kiểm soát nhiễm khuẩn bệnh viện",
+    "Xác định nồng độ kháng sinh trong huyết thanh"
+   ],
+   "a": 1,
+   "e": "Sự xuất hiện biến thể mới tại Thụy Điển nêu bật tầm quan trọng của hệ gen học trong lựa chọn locus chẩn đoán và theo dõi độ nhạy xét nghiệm.",
+   "ev": "Tầm quan trọng của hệ gen học trong việc lựa chọn locus cho các xét nghiệm chẩn đoán và trong việc theo dõi độ nhạy của xét nghiệm đã được nêu bật bởi sự xuất hiện tại Thụy Điển của một biến thể mới được ghi nhận của C."
+  },
+  {
+   "q": "Toàn bộ hệ gen của coronavirus SARS đã được lắp ráp vào tháng 4 năm 2003, sau khi ca bệnh đầu tiên được ghi nhận khoảng bao lâu?",
+   "o": [
+    "Khoảng 3 năm",
+    "Khoảng 18 tháng",
+    "Chưa đầy 6 tháng (<6 tháng)",
+    "Hơn 5 năm"
+   ],
+   "a": 2,
+   "e": "Toàn bộ hệ gen coronavirus SARS được lắp ráp vào tháng 4 năm 2003, <6 tháng sau khi ca bệnh đầu tiên được ghi nhận.",
+   "ev": "Sau khi được phát hiện, coronavirus SARS đã nhanh chóng được giải trình tự: toàn bộ hệ gen đã được lắp ráp vào tháng 4 năm 2003, <6 tháng sau khi ca bệnh đầu tiên được ghi nhận."
+  },
+  {
+   "q": "Nguồn dữ liệu nào cung cấp thông tin nền tảng quan trọng nhất thúc đẩy sự phát triển các xét nghiệm chẩn đoán phân tử hiện nay?",
+   "o": [
+    "Số lượng khổng lồ các trình tự hệ gen vi sinh vật được tạo ra gần đây",
+    "Hồ sơ bệnh án giấy lưu trữ trước thế kỷ 20",
+    "Các thử nghiệm phản ứng da tuberculin cổ điển",
+    "Phân tích hình thái khuẩn lạc trên đĩa thạch máu"
+   ],
+   "a": 0,
+   "e": "Các chẩn đoán phân tử được cung cấp thông tin rất nhiều bởi số lượng khổng lồ các trình tự hệ gen vi sinh vật được tạo ra trong những năm gần đây.",
+   "ev": "Nhìn về phía trước, các chẩn đoán phân tử, được cung cấp thông tin rất nhiều bởi số lượng khổng lồ các trình tự hệ gen vi sinh vật được tạo ra trong những năm gần đây, mang lại một con đường tiến lên phía trước."
+  },
+  {
+   "q": "Các xét nghiệm dựa trên hệ gen học đang trong giai đoạn phát triển ban đầu được kỳ vọng đóng vai trò quan trọng ở lĩnh vực nào?",
+   "o": [
+    "Chỉ dùng trong nghiên cứu động vật thực nghiệm",
+    "Chỉ định phẫu thuật cắt lọc mô hoại tử",
+    "Thay thế hoàn toàn khám lâm sàng và hỏi bệnh sử",
+    "Chẩn đoán và giám sát toàn cầu"
+   ],
+   "a": 3,
+   "e": "Dù còn ở giai đoạn phát triển ban đầu, các xét nghiệm này hứa hẹn đóng vai trò quan trọng trong chẩn đoán và giám sát toàn cầu.",
+   "ev": "Các xét nghiệm như vậy vẫn đang trong giai đoạn phát triển ban đầu, nhưng chúng đã cho thấy nhiều hứa hẹn và có thể đóng một vai trò quan trọng trong các chẩn đoán và giám sát toàn cầu."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,116 @@
+{
+ "ch": 220,
+ "section": 5,
+ "title_vi": "Bệnh nấm Blastomyces",
+ "title_en": "Blastomycosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân tích đặc điểm dịch tễ, biểu hiện lâm sàng và biến chứng ARDS của bệnh nấm Blastomyces.",
+  "Lựa chọn xét nghiệm chẩn đoán có độ nhạy cao và phác đồ điều trị kháng nấm thích hợp cho Blastomycosis."
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa, dịch tễ học và yếu tố độc lực BAD-1"
+  },
+  {
+   "t": "Chẩn đoán vi sinh - kháng nguyên và điều trị bệnh nấm Blastomyces"
+  }
+ ],
+ "points": [
+  {
+   "q": "Bệnh nấm Blastomyces gây tổn thương mô học loại nào và tác động lên cơ quan nào?",
+   "a": "Là bệnh u hạt mủ (pyogranulomatous disease) sau khi hít phải bào tử đính hoặc mảnh sợi nấm; thường gây nhiễm trùng phổi nhưng có thể lan tỏa đến da, xương, não hoặc hệ tiết niệu-sinh dục."
+  },
+  {
+   "q": "Độ nhạy của xét nghiệm kháng nguyên Blastomyces trong nước tiểu và huyết thanh là bao nhiêu so với huyết thanh học cổ điển?",
+   "a": "Xét nghiệm kháng nguyên có độ nhạy 85–93% ở nước tiểu và 57–82% ở huyết thanh; trong khi phản ứng kết hợp bổ thể (9%) và khuếch tán miễn dịch (28%) có độ nhạy kém."
+  },
+  {
+   "q": "Vì sao nhóm thuốc echinocandin không được sử dụng để điều trị Blastomycosis?",
+   "a": "Vì thành tế bào nấm men Blastomyces chứa lượng beta-(1,3)-glucan tối thiểu khiến echinocandin không có hiệu quả."
+  },
+  {
+   "q": "Thời điểm đo nồng độ itraconazole huyết thanh và thời gian điều trị viêm tủy xương do Blastomyces?",
+   "a": "Đo nồng độ itraconazole huyết thanh sau khi đạt trạng thái ổn định (2 tuần); viêm tủy xương đòi hỏi ít nhất 12 tháng điều trị kháng nấm."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tỷ lệ bệnh nhân mắc bệnh nấm Blastomyces thể phổi tiến triển thành hội chứng suy hô hấp cấp tiến triển (ARDS) và tỷ lệ tử vong đi kèm là bao nhiêu?",
+   "o": [
+    "1–2% mắc ARDS, tử vong <5%",
+    ">50% mắc ARDS, tử vong 100%",
+    "30–40% mắc ARDS, tử vong 10–15%",
+    "4–15% mắc ARDS, tử vong 40–89%"
+   ],
+   "a": 3,
+   "e": "Khoảng 4–15% bệnh nhân Blastomycosis phổi phát triển ARDS với diễn tiến tối cấp và tỷ lệ tử vong cao từ 40–89%.",
+   "ev": "Khoảng 4–15% bệnh nhân mắc bệnh nấm Blastomyces thể phổi phát triển ARDS, được đặc trưng bởi một diễn tiến tối cấp và tỷ lệ tử vong cao dao động từ 40 to 89% trong hầu hết các nghiên cứu."
+  },
+  {
+   "q": "Nhóm bệnh nhân HIV/AIDS nào có nguy cơ cao hơn bị lan tỏa Blastomyces lên hệ thần kinh trung ương (CNS)?",
+   "o": [
+    "CD4+ <100/μL",
+    "CD4+ 350–500/μL",
+    "CD4+ >500/μL",
+    "Chỉ những bệnh nhân mới nhiễm HIV cấp tính"
+   ],
+   "a": 0,
+   "e": "Người mắc AIDS có số lượng tế bào lympho T CD4+ <100/μL có nguy cơ cao hơn bị lan tỏa lên hệ thần kinh trung ương.",
+   "ev": "Những người mắc AIDS và có số lượng tế bào lympho T CD4+ <100/μL là một ngoại lệ: họ có nguy cơ cao hơn bị lan tỏa lên hệ thần kinh trung ương (CNS)."
+  },
+  {
+   "q": "Xét nghiệm nào sau đây có độ nhạy cao nhất để hỗ trợ chẩn đoán sớm bệnh nấm Blastomyces?",
+   "o": [
+    "Xét nghiệm kháng nguyên trong nước tiểu (85–93%)",
+    "Khuếch tán miễn dịch (28%)",
+    "Phản ứng kết hợp bổ thể (9%)",
+    "Nhuộm Gram đờm thường quy"
+   ],
+   "a": 0,
+   "e": "Xét nghiệm kháng nguyên Blastomyces trong nước tiểu đạt độ nhạy 85–93% (và huyết thanh 57–82%), vượt trội so với huyết thanh học kết hợp bổ thể hay khuếch tán miễn dịch.",
+   "ev": "Độ nhạy của xét nghiệm kháng nguyên là 85–93% đối với nước tiểu và 57–82% đối với huyết thanh."
+  },
+  {
+   "q": "Nhóm thuốc kháng nấm nào chống chỉ định dùng để điều trị bệnh nấm Blastomyces do cấu trúc thành tế bào nấm men?",
+   "o": [
+    "Itraconazole",
+    "Echinocandin",
+    "Amphotericin B dạng lipid",
+    "Fluconazole liều cao"
+   ],
+   "a": 1,
+   "e": "Thành tế bào nấm men Blastomyces có rất ít beta-(1,3)-glucan nên các thuốc ức chế tổng hợp beta-(1,3)-glucan (echinocandin) không hiệu quả.",
+   "ev": "Lượng beta-(1,3)-glucan tối thiểu trong thành tế bào nấm men Blastomyces khiến cho các echinocandin không có hiệu quả, và chúng không nên được sử dụng để điều trị blastomycosis."
+  },
+  {
+   "q": "Bệnh nhân viêm tủy xương do Blastomyces cần thời gian điều trị kháng nấm tối thiểu bao lâu?",
+   "o": [
+    "2 tuần",
+    "6 tuần",
+    "Ít nhất 12 tháng",
+    "3 tháng"
+   ],
+   "a": 2,
+   "e": "Viêm tủy xương do blastomycosis đòi hỏi ít nhất 12 tháng điều trị bằng thuốc chống nấm và đôi khi cần phẫu thuật cắt lọc.",
+   "ev": "Viêm tủy xương do blastomycosis đòi hỏi ít nhất 12 tháng điều trị bằng thuốc chống nấm, và một số bệnh nhân có thể cần phẫu thuật cắt lọc."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c220_01",
+   "q": "Quan sát hình ảnh vi thể ở 37°C với tế bào nấm men nảy chồi đáy rộng giữa tế bào mẹ và tế bào con. Đặc điểm hình thái này điển hình cho tác nhân nào?",
+   "o": [
+    "Cryptococcus neoformans",
+    "Blastomyces",
+    "Candida albicans",
+    "Aspergillus fumigatus"
+   ],
+   "a": 1,
+   "e": "Ở 37°C, Blastomyces tồn tại ở dạng nấm men đặc trưng bởi hiện tượng nảy chồi đáy rộng (broad-based budding) giữa tế bào mẹ và tế bào con.",
+   "ev": "Hình 220-1: Thể nấm men Blastomyces ở 37°C, với hiện tượng nảy chồi đáy rộng giữa tế bào mẹ"
+  }
+ ]
+}

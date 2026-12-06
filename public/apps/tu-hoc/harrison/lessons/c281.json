@@ -1,0 +1,129 @@
+{
+ "ch": 281,
+ "section": 6,
+ "title_vi": "Bệnh màng ngoài tim",
+ "title_en": "Pericardial Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Chẩn đoán và xử trí viêm màng ngoài tim cấp (<6 tuần) cũng như dự phòng viêm màng ngoài tim tái phát bằng NSAIDs, colchicine và glucocorticoid khi có chỉ định.",
+  "Nhận biết sớm ép tim cấp qua dấu hiệu mạch nghịch thường và phân biệt viêm màng ngoài tim co thắt mạn tính với bệnh cơ tim hạn chế."
+ ],
+ "read": [
+  {
+   "t": "Sinh lý màng ngoài tim, chẩn đoán và phác đồ điều trị viêm màng ngoài tim cấp và tái phát"
+  },
+  {
+   "t": "Ép tim cấp (mạch nghịch thường) và phân biệt viêm màng ngoài tim co thắt với bệnh cơ tim hạn chế"
+  }
+ ],
+ "points": [
+  {
+   "q": "Khoang màng ngoài tim bình thường chứa bao nhiêu dịch và vai trò của màng ngoài tim là gì?",
+   "a": "Bình thường giữa lá tạng và lá thành màng ngoài tim chứa 15–50 mL dịch siêu lọc huyết tương; màng ngoài tim ngăn ngừa giãn đột ngột các buồng tim (đặc biệt nhĩ và thất phải), giới hạn vị trí giải phẫu tim và làm chậm lan truyền nhiễm trùng từ phổi/màng phổi."
+  },
+  {
+   "q": "Phác đồ colchicine và glucocorticoid trong điều trị viêm màng ngoài tim cấp được khuyến cáo như thế nào?",
+   "a": "Colchicine dùng trong 3 tháng với liều 0,5–0,6 mg x 1 lần/ngày (<70 kg) hoặc 0,5–0,6 mg x 2 lần/ngày (>70 kg) giúp tăng đáp ứng với NSAIDs và giảm nguy cơ tái phát. Glucocorticoid (như prednisone 1 mg/kg/ngày) dành cho bệnh nhân thất bại hoặc không dung nạp NSAIDs và colchicine."
+  },
+  {
+   "q": "Làm thế nào phân biệt nhanh viêm màng ngoài tim cấp với nhồi máu cơ tim cấp dựa trên sốt và đau ngực?",
+   "a": "Trong viêm màng ngoài tim cấp (thường sau nhiễm virus 10–12 ngày), sốt và đau vùng trước tim xuất hiện gần như đồng thời, khác với AMI trong đó đau ngực xuất hiện trước sốt; ngoài ra tiếng cọ màng ngoài tim nghe thấy ở khoảng 85% bệnh nhân viêm màng ngoài tim cấp."
+  },
+  {
+   "q": "Định nghĩa mạch nghịch thường trong ép tim cấp và dấu hiệu Kussmaul trong viêm màng ngoài tim co thắt là gì?",
+   "a": "Mạch nghịch thường là sự sụt giảm huyết áp tâm thu động mạch trong thì hít vào >10 mmHg. Dấu hiệu Kussmaul là hiện tượng tĩnh mạch cổ nổi to không giảm (hoặc tăng) áp lực tĩnh mạch trong thì hít vào, thường gặp trong viêm màng ngoài tim co thắt."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đặc điểm nào sau đây giúp phân biệt lâm sàng giữa viêm màng ngoài tim cấp với nhồi máu cơ tim cấp (AMI)?",
+   "o": [
+    "Sự xuất hiện gần như đồng thời của sốt và đau vùng trước tim, thường 10–12 ngày sau bệnh lý nghi do virus",
+    "Đau ngực xuất hiện trước sốt nhiều ngày ở bệnh nhân viêm màng ngoài tim cấp",
+    "Tiếng cọ màng ngoài tim chỉ gặp ở dưới 5% bệnh nhân viêm màng ngoài tim cấp",
+    "Khoang màng ngoài tim bình thường chứa 150–250 mL dịch"
+   ],
+   "a": 0,
+   "e": "Trong viêm màng ngoài tim cấp, sốt và đau vùng trước tim thường xuất hiện gần như đồng thời (thường 10–12 ngày sau bệnh lý nghi do virus), trái với AMI là đau ngực xuất hiện trước sốt; tiếng cọ màng ngoài tim nghe được ở khoảng 85% ca.",
+   "ev": "Sự xuất hiện gần như đồng thời của sốt và đau vùng trước tim, thường là 10–12 ngày sau một bệnh lý nghi do virus, tạo nên một đặc điểm quan trọng trong việc phân biệt viêm màng ngoài tim cấp với AMI, trong đó đau ngực xuất hiện trước sốt."
+  },
+  {
+   "q": "Một bệnh nhân nam 62 kg được chẩn đoán viêm màng ngoài tim cấp vô căn. Ngoài NSAIDs, liều và thời gian dùng colchicine được khuyến cáo là bao nhiêu?",
+   "o": [
+    "0,5–0,6 mg hai lần mỗi ngày trong 2 tuần",
+    "1 mg/kg mỗi ngày trong 1 tháng",
+    "0,5–0,6 mg một lần mỗi ngày trong 3 tháng",
+    "2 mg một lần mỗi ngày trong 6 tháng"
+   ],
+   "a": 2,
+   "e": "Ở bệnh nhân <70 kg, liều colchicine khuyến cáo là 0,5–0,6 mg một lần mỗi ngày (qd) dùng trong 3 tháng (nếu >70 kg là 0,5–0,6 mg hai lần mỗi ngày) nhằm tăng đáp ứng với NSAIDs và giảm tái phát.",
+   "ev": "Ngoài ra, colchicine (0.5 to 0.6 mg qd [<70 kg] hoặc 0.5 to 0.6 mg bid [>70 kg]) nên được dùng trong 3 tháng. Colchicine giúp tăng cường đáp ứng với NSAIDs"
+  },
+  {
+   "q": "Biến chứng thường gặp nhất của viêm màng ngoài tim cấp vô căn là gì và tỷ lệ gặp phải khoảng bao nhiêu?",
+   "o": [
+    "Viêm màng ngoài tim tái phát, xảy ra ở khoảng một phần tư (25%) số bệnh nhân",
+    "Vỡ thành tự do thất trái, xảy ra ở khoảng 50% bệnh nhân",
+    "Hở van động mạch chủ cấp, xảy ra ở 40% bệnh nhân",
+    "Viêm nội tâm mạc nhiễm khuẩn, xảy ra ở 15% bệnh nhân"
+   ],
+   "a": 0,
+   "e": "Biến chứng thường gặp nhất là viêm màng ngoài tim tái phát, xảy ra ở khoảng một phần tư số bệnh nhân viêm màng ngoài tim cấp vô căn.",
+   "ev": "Biến chứng thường gặp nhất là viêm màng ngoài tim tái phát, xảy ra ở khoảng một phần tư số bệnh nhân viêm màng ngoài tim cấp vô căn."
+  },
+  {
+   "q": "Dấu hiệu mạch nghịch thường (paradoxical pulse) gợi ý ép tim cấp được xác định khi có hiện tượng nào sau đây?",
+   "o": [
+    "Huyết áp tâm thu tăng >10 mmHg trong thì hít vào",
+    "Tĩnh mạch cổ xẹp hoàn toàn khi hít sâu",
+    "Nhịp tim giảm xuống <40 lần/phút khi thở ra gắng sức",
+    "Huyết áp tâm thu động mạch sụt giảm >10 mmHg trong thì hít vào"
+   ],
+   "a": 3,
+   "e": "Mạch nghịch thường là manh mối quan trọng của ép tim cấp, biểu hiện bằng sự sụt giảm huyết áp tâm thu động mạch trong thì hít vào lớn hơn bình thường (>10 mmHg).",
+   "ev": "Mạch nghịch thường (Paradoxical Pulse) Manh mối quan trọng này cho sự hiện diện của ép tim cấp bao gồm sự sụt giảm huyết áp tâm thu động mạch trong thì hít vào lớn hơn bình thường (10 mmHg)."
+  },
+  {
+   "q": "Trong đánh giá bệnh nhân nghi ngờ viêm màng ngoài tim co thắt mạn tính, nhận định nào sau đây đúng?",
+   "o": [
+    "Tĩnh mạch cổ luôn xẹp nhanh sau một liều lợi tiểu tích cực",
+    "Áp lực tĩnh mạch có thể không giảm trong thì hít vào (dấu hiệu Kussmaul) và cần phân biệt với bệnh cơ tim hạn chế vì bệnh có thể sửa chữa bằng phẫu thuật",
+    "Viêm màng ngoài tim co thắt không bao giờ liên quan đến chiếu xạ trung thất",
+    "Chẩn đoán xác định luôn loại trừ vai trò của chụp CT hoặc MRI tim"
+   ],
+   "a": 1,
+   "e": "Trong viêm màng ngoài tim co thắt, tĩnh mạch cổ nổi to dù đã dùng lợi tiểu tích cực và có thể gặp dấu hiệu Kussmaul; cần phân biệt với bệnh cơ tim hạn chế vì viêm màng ngoài tim co thắt có thể điều trị khỏi bằng phẫu thuật.",
+   "ev": "Các tĩnh mạch cổ nổi to và có thể vẫn nổi to ngay cả sau khi điều trị lợi tiểu tích cực, và áp lực tĩnh mạch có thể không giảm trong thì hít vào (dấu hiệu Kussmaul). Bởi vì bệnh có thể được sửa chữa bằng phẫu thuật, điều quan trọng là phải phân biệt viêm màng ngoài tim co thắt mạn tính với bệnh cơ tim hạn chế"
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c281_02",
+   "q": "Trên siêu âm tim hai chiều này thấy khoang màng ngoài tim chứa dịch lượng lớn bao quanh các buồng tim. Khi nghi ngờ ép tim cấp, biến đổi vận động buồng tim đặc trưng nào có thể quan sát thấy trên siêu âm tim?",
+   "o": [
+    "Giãn phồng thành tự do thất trái ở cuối thì tâm thu",
+    "Sự vận động hướng vào trong (sụp) vào cuối tâm trương của thành tự do thất phải",
+    "Đảo ngược dòng phụt qua van hai lá trong thì tâm trương",
+    "Sụp hoàn toàn vách liên thất về phía nhĩ trái khi thở ra"
+   ],
+   "a": 1,
+   "e": "Trong ép tim cấp, tràn dịch màng ngoài tim lượng lớn làm tăng áp lực khoang màng ngoài tim, gây vận động hướng vào trong (sụp) vào cuối tâm trương của thành tự do thất phải trên siêu âm tim.",
+   "ev": "Trong ép tim cấp, có sự vận động hướng vào trong (sụp) vào cuối tâm trương của thành tự do thất"
+  },
+  {
+   "img": "c281_03",
+   "q": "Trên hình ảnh cộng hưởng từ tim (MRI) mặt cắt trục ngắn này, dấu hiệu nào cho thấy tình trạng viêm màng ngoài tim đang hoạt động?",
+   "o": [
+    "Màng ngoài tim dày lên và tăng tín hiệu trên hình ảnh T2",
+    "Khuyết thuốc tương phản tại cơ nhú van hai lá",
+    "Vôi hóa lan tỏa cơ thất trái kèm phì đại lệch tâm",
+    "Giãn khu trú xoang Valsalva trên chuỗi xung T1"
+   ],
+   "a": 0,
+   "e": "Chụp cộng hưởng từ tim ở bệnh nhân viêm màng ngoài tim cho thấy màng ngoài tim dày lên và tăng tín hiệu trên chuỗi xung T2 (đường trắng dày).",
+   "ev": "Màng ngoài tim dày lên và tăng tín hiệu trên hình ảnh từ T2. Chú ý đường trắng dày được chỉ bởi mũi tên."
+  }
+ ]
+}

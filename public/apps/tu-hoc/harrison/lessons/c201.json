@@ -1,0 +1,112 @@
+{
+ "ch": 201,
+ "section": 5,
+ "title_vi": "Đậu Mùa Khỉ, U Mềm Lây và Các Bệnh Nhiễm Poxvirus Khác",
+ "title_en": "Monkeypox, Molluscum Contagiosum, and Other Poxvirus Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt đặc điểm dịch tễ, tỷ lệ tử vong và biểu hiện lâm sàng của các nhiễm trùng poxvirus quan trọng gồm mpox (MPXV), bệnh đậu mùa (variola) và u mềm lây (molluscum contagiosum).",
+  "Trình bày nguyên tắc chẩn đoán phân biệt, xét nghiệm axit nucleic và chỉ định điều trị kháng virus (tecovirimat, brincidofovir, cidofovir, VIG) cùng vắc xin JYNNEOS."
+ ],
+ "read": [
+  {
+   "t": "Họ Poxviridae là các virus DNA chuỗi đôi có bộ gen lớn (phần trung tâm lên tới 200 kb). Trong đợt bùng phát mpox gần đây, tới 50% bệnh nhân đồng thời sống chung với HIV; hầu hết ca tử vong tại Hoa Kỳ xảy ra ở người nhiễm HIV tiến triển có CD4 <50 tế bào/mm³. Tỷ lệ tử vong thay đổi tùy loại orthopoxvirus: bệnh đậu mùa ở người chưa tiêm phòng có tỷ lệ tử vong lên đến 30%, trong khi MPXV nhánh I, IIa và IIb lần lượt là 1,4–10%, 1% và <1%. Tổn thương u mềm lây (MCV) có đặc điểm màu ngọc trai kinh điển, đôi khi có rốn lõm khi trưởng thành, ít phản ứng viêm và tự thoái triển sau 6–12 tháng."
+  },
+  {
+   "t": "Chẩn đoán xác định nhiễm poxvirus phổ biến nhất hiện nay dựa vào xét nghiệm axit nucleic (PCR và giải trình tự gen); cần chẩn đoán phân biệt với thủy đậu, giang mai/ghẻ cóc, papillomavirus, HSV và bệnh than thể da (đặc biệt với parapoxvirus). Điều trị nhiễm poxvirus chủ yếu là hỗ trợ; ở ca nặng hoặc suy giảm miễn dịch nặng có hai thuốc kháng virus được FDA phê duyệt cho đậu mùa: tecovirimat (600 mg uống hoặc 200 mg IV mỗi 12 giờ, điển hình 14 ngày; có thể kéo dài ở bệnh nhân suy giảm miễn dịch nặng dù lo ngại kháng thuốc) và brincidofovir (tiền chất của cidofovir, uống 200 mg mỗi tuần x 2 liều; có thể phối hợp cidofovir hoặc brincidofovir với tecovirimat trong ca nặng). Globulin miễn dịch vaccinia (VIG, 6000–9000 U/kg IV) dùng cho biến chứng vắc xin đậu mùa sống; dự phòng bằng vắc xin sống không sao chép JYNNEOS (MVA-BN) gồm 2 liều tiêm dưới da cách nhau 28 ngày, hiện chưa khuyến cáo liều nhắc lại."
+  }
+ ],
+ "points": [
+  {
+   "q": "Nhóm bệnh nhân nào có nguy cơ tử vong cao nhất trong đợt bùng phát mpox tại Hoa Kỳ và tỷ lệ tử vong giữa các nhánh MPXV khác nhau như thế nào?",
+   "a": "Hầu hết ca tử vong ở Hoa Kỳ xảy ra ở người nhiễm HIV giai đoạn tiến triển có CD4 <50 tế bào/mm³ (tới 50% ca mpox trong đợt bùng phát có đồng nhiễm HIV). Tỷ lệ tử vong của MPXV nhánh I là 1,4–10%, nhánh IIa là 1% và nhánh IIb là <1% (so với 30% ở bệnh đậu mùa chưa tiêm phòng)."
+  },
+  {
+   "q": "Đặc điểm lâm sàng điển hình giúp nhận diện u mềm lây (molluscum contagiosum) và diễn tiến tự nhiên của tổn thương?",
+   "a": "Tổn thương có vẻ ngoài màu ngọc trai kinh điển, đôi khi có rốn lõm ở trung tâm khi trưởng thành, không đau, rất ít phản ứng viêm xung quanh, tồn tại nhiều tháng và thoái triển dần sau 6–12 tháng."
+  },
+  {
+   "q": "Liều dùng chuẩn của tecovirimat và brincidofovir trong điều trị nhiễm orthopoxvirus nặng là gì?",
+   "a": "Tecovirimat dùng 600 mg đường uống hoặc 200 mg IV mỗi 12 giờ trong 2 tuần (có thể kéo dài >14 ngày ở suy giảm miễn dịch nặng). Brincidofovir dùng đường uống 200 mg hàng tuần trong 2 liều, có thể phối hợp cùng tecovirimat trong nhiễm poxvirus nặng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tại Hoa Kỳ, hầu hết các trường hợp tử vong do mpox trong đợt bùng phát gần đây xảy ra ở nhóm bệnh nhân nào sau đây?",
+   "o": [
+    "Người nhiễm HIV giai đoạn tiến triển có CD4 <50 tế bào/mm3",
+    "Người cao tuổi mắc bệnh phổi tắc nghẽn mạn tính",
+    "Trẻ nhũ nhi chưa tiêm vắc xin JYNNEOS",
+    "Nhân viên y tế tiếp xúc nghề nghiệp với parapoxvirus"
+   ],
+   "a": 0,
+   "e": "Hầu hết các ca tử vong do mpox tại Hoa Kỳ xảy ra ở người nhiễm HIV giai đoạn tiến triển có CD4 <50 tế bào/mm3.",
+   "ev": "Hầu hết các ca tử vong đã xảy ra tại Hoa Kỳ, chủ yếu ở những người nhiễm HIV giai đoạn tiến triển có CD4 <50 tế bào/mm3."
+  },
+  {
+   "q": "So sánh tỷ lệ tử vong giữa các nhánh của virus đậu mùa khỉ (MPXV), nhận định nào sau đây là chính xác?",
+   "o": [
+    "Nhánh IIa có tỷ lệ tử vong cao nhất (10–30%)",
+    "Nhánh IIb có tỷ lệ tử vong lên tới 30% ở người chưa tiêm phòng",
+    "Nhánh I có tỷ lệ tử vong 1,4–10%, cao hơn nhánh IIa (1%) và nhánh IIb (<1%)",
+    "Cả ba nhánh MPXV đều có tỷ lệ tử vong ngang bằng bệnh đậu mùa (~30%)"
+   ],
+   "a": 2,
+   "e": "Bệnh đậu mùa chưa tiêm phòng có tỷ lệ tử vong lên đến 30%, còn MPXV nhánh I, IIa và IIb lần lượt là 1,4–10%, 1% và <1%.",
+   "ev": "Ở những người chưa được tiêm phòng, bệnh đậu mùa có tỷ lệ tử vong lên đến 30%, và tỷ lệ tử vong do MPXV nhánh I, IIa và IIb lần lượt là 1,4–10%, 1% và <1%."
+  },
+  {
+   "q": "Một bệnh nhân suy giảm miễn dịch nặng mắc mpox biểu hiện tổn thương lan tỏa nặng cần dùng tecovirimat. Liều dùng điển hình của tecovirimat là bao nhiêu?",
+   "o": [
+    "200 mg đường uống mỗi tuần một lần trong 2 liều",
+    "600 mg đường uống hoặc 200 mg tiêm tĩnh mạch mỗi 12 giờ, điển hình trong 2 tuần",
+    "6000 U/kg tiêm tĩnh mạch một liều duy nhất",
+    "400 mg/kg tiêm tĩnh mạch hàng ngày trong 5–10 ngày"
+   ],
+   "a": 1,
+   "e": "Tecovirimat dùng liều 600 mg đường uống hoặc 200 mg IV mỗi 12 giờ, điển hình trong 2 tuần (có thể kéo dài >14 ngày ở suy giảm miễn dịch nặng).",
+   "ev": "Tecovirimat được dùng với liều 600 mg đường uống hoặc 200 mg đường tĩnh mạch mỗi 12 giờ (với liều cao hơn hoặc thường xuyên hơn tùy thuộc vào thể trọng của bệnh nhân), điển hình là trong 2 tuần."
+  },
+  {
+   "q": "Công cụ xét nghiệm phòng xét nghiệm phổ biến nhất hiện nay để chẩn đoán xác định nhiễm poxvirus là gì?",
+   "o": [
+    "Nuôi cấy virus trên màng niệu đệm phôi gà",
+    "Test da tuberculin",
+    "Đo độ tăng hiệu giá kháng thể IgM sau 6 tháng",
+    "Xét nghiệm axit nucleic (PCR và giải trình tự gen)"
+   ],
+   "a": 3,
+   "e": "Xét nghiệm axit nucleic (bao gồm PCR và giải trình tự gen) hiện là công cụ phòng xét nghiệm phổ biến nhất để chẩn đoán nhiễm poxvirus.",
+   "ev": "Hiện nay, công cụ phòng xét nghiệm phổ biến nhất để chẩn đoán nhiễm poxvirus liên quan đến xét nghiệm axit nucleic (nghĩa là xét nghiệm sinh học phân tử)."
+  },
+  {
+   "q": "Phác đồ tiêm chủng vắc xin JYNNEOS (MVA-BN) đúng theo khuyến cáo được mô tả như thế nào?",
+   "o": [
+    "Hai liều tiêm dưới da cách nhau 28 ngày, hiện chưa có khuyến cáo liều nhắc lại cho người đã tiêm từ đợt bùng phát 2022",
+    "Một liều tiêm bắp duy nhất kèm liều nhắc lại mỗi 2 năm",
+    "Ba liều uống cách nhau 14 ngày",
+    "Chỉ tiêm sau khi đã xuất hiện biến chứng thần kinh"
+   ],
+   "a": 0,
+   "e": "JYNNEOS là vắc xin sống không sao chép dùng qua hai liều tiêm dưới da cách nhau 28 ngày; hiện tại không có khuyến cáo về các liều nhắc lại.",
+   "ev": "JYNNEOS là một loại vắc xin sống, không sao chép, biến thể vaccinia Ankara-Bavarian Nordic (MVA-BN) được dùng qua hai liều tiêm dưới da cách nhau 28 ngày."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c201_02",
+   "q": "Quan sát các sẩn da lành tính không đau, màu ngọc trai với rốn lõm ở trung tâm trên hình lâm sàng. Diễn tiến tự nhiên điển hình của các tổn thương này ở người có miễn dịch bình thường là gì?",
+   "o": [
+    "Luôn tiến triển thành loét hoại tử sâu và để lại sẹo lồi vĩnh viễn",
+    "Tồn tại trong nhiều tháng nhưng thoái triển dần sau 6–12 tháng với rất ít phản ứng viêm",
+    "Tái hoạt hóa dọc theo khoanh da gây đau thần kinh sau zona",
+    "Gây tử vong lên đến 30% nếu không dùng tecovirimat trong 48 giờ đầu"
+   ],
+   "a": 1,
+   "e": "Tổn thương u mềm lây (molluscum contagiosum) có vẻ ngoài màu ngọc trai, rốn lõm trung tâm, ít phản ứng viêm, tồn tại nhiều tháng và thoái triển dần sau 6–12 tháng.",
+   "ev": "Có rất ít phản ứng viêm bao quanh các tổn thương không đau này, các tổn thương tồn tại trong nhiều tháng nhưng thoái triển dần sau 6–12 tháng."
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "ch": 310,
+ "section": 7,
+ "title_vi": "Y học phổi can thiệp",
+ "title_en": "Interventional Pulmonary Medicine",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu vai trò của cEBUS trong chẩn đoán hạch trung thất/rốn phổi (như sarcoidosis) và tiến bộ trong sinh thiết tổn thương phổi ngoại vi.",
+  "Nắm được hiệu quả giảm nhẹ triệu chứng của đặt stent đường thở trong tắc nghẽn đường thở trung tâm."
+ ],
+ "read": [
+  {
+   "t": "Y học phổi can thiệp tập trung vào đánh giá và điều trị bệnh ác tính lồng ngực, tắc nghẽn đường thở trung tâm và bệnh lý màng phổi bằng các kỹ thuật ít xâm lấn."
+  },
+  {
+   "t": "cEBUS cực kỳ hữu ích trong chẩn đoán hạch trung thất và rốn phổi do sarcoidosis. Đặt stent đường thở mang lại hiệu quả và thuyên giảm triệu chứng ở >90% bệnh nhân tắc nghẽn đường thở trung tâm."
+  }
+ ],
+ "points": [
+  {
+   "q": "Vai trò của siêu âm nội soi phế quản lồi (cEBUS) ngoài ung thư phổi?",
+   "a": "Cực kỳ hữu ích trong chẩn đoán bệnh lý hạch trung thất và rốn phổi do bệnh sarcoidosis."
+  },
+  {
+   "q": "Hiệu suất chẩn đoán trước đây của nội soi phế quản thường quy với tổn thương phổi ngoại vi là bao nhiêu?",
+   "a": "Trước đây <60%, nay được cải thiện nhờ công nghệ dẫn đường và hình ảnh học trong can thiệp."
+  },
+  {
+   "q": "Tỷ lệ thuyên giảm triệu chứng của đặt stent đường thở trong tắc nghẽn đường thở trung tâm?",
+   "a": "Hiệu quả và mang lại sự thuyên giảm triệu chứng ở >90% bệnh nhân."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đặt stent đường thở trong xử trí tắc nghẽn đường thở trung tâm mang lại sự thuyên giảm triệu chứng ở khoảng bao nhiêu phần trăm bệnh nhân?",
+   "o": [
+    ">90%",
+    "<20%",
+    "~40%",
+    "~55%"
+   ],
+   "a": 0,
+   "e": "Stent đường thở rất hiệu quả trong tái lập thông thoáng khí đạo, thuyên giảm triệu chứng ở >90% bệnh nhân.",
+   "ev": "Stent có hiệu quả và mang lại sự thuyên giảm triệu chứng ở >90% bệnh nhân."
+  },
+  {
+   "q": "Ngoài đánh giá hạch ung thư phổi, kỹ thuật cEBUS cực kỳ hữu ích trong chẩn đoán bệnh lý lành tính nào gây hạch trung thất và rốn phổi?",
+   "o": [
+    "Khí phế thũng đơn thuần",
+    "Hen phế quản nhẹ",
+    "Bệnh sarcoidosis",
+    "Tràn khí màng phổi tự phát"
+   ],
+   "a": 2,
+   "e": "cEBUS cực kỳ hữu ích trong lấy mẫu hạch trung thất và rốn phổi để chẩn đoán bệnh sarcoidosis.",
+   "ev": "cEBUS cũng cực kỳ hữu ích trong việc chẩn đoán bệnh lý hạch trung thất và rốn phổi do bệnh sarcoidosis."
+  },
+  {
+   "q": "Trước khi có các tiến bộ hình ảnh dẫn đường hiện đại, hiệu suất chẩn đoán của nội soi phế quản đối với các tổn thương phổi ngoại vi là bao nhiêu?",
+   "o": [
+    "85–90%",
+    ">95%",
+    "100%",
+    "<60%"
+   ],
+   "a": 3,
+   "e": "Trước đây hiệu suất chẩn đoán của nội soi phế quản với tổn thương ngoại vi chỉ <60%, thúc đẩy phát triển nội soi phế quản dẫn đường/robot.",
+   "ev": "Trước đây, hiệu suất chẩn đoán của nội soi phế quản để nhắm vào các tổn thương phổi ngoại vi là <60%."
+  },
+  {
+   "q": "Các nghiên cứu tích cực hiện nay trong y học phổi can thiệp đang mở rộng ứng dụng nội soi phế quản sang lĩnh vực điều trị nào?",
+   "o": [
+    "Phẫu thuật bắc cầu mạch vành",
+    "Triệt đốt ung thư phổi giai đoạn sớm và điều trị viêm phế quản mạn tính",
+    "Ghép gan qua đường thở",
+    "Tán sỏi thận qua phế quản"
+   ],
+   "a": 1,
+   "e": "Nhiều nghiên cứu đang tập trung vào triệt đốt u phổi giai đoạn sớm qua nội soi và điều trị viêm phế quản mạn/COPD/hen.",
+   "ev": "Nghiên cứu tích cực cũng đang tập trung vào tính hữu dụng của nội soi phế quản trong việc triệt đốt ung thư phổi giai đoạn sớm, cũng như điều trị viêm phế quản mạn tính."
+  },
+  {
+   "q": "Biến chứng hiếm gặp nhưng nghiêm trọng có thể xảy ra trong can thiệp đường thở nếu không tuân thủ đúng kỹ thuật là gì?",
+   "o": [
+    "Rách đường thở",
+    "Suy giáp cấp",
+    "Vàng da tắc mật",
+    "Sỏi bàng quang"
+   ],
+   "a": 0,
+   "e": "Rách đường thở là biến chứng hiếm gặp nhưng có thể xảy ra nếu thao tác nong/đặt stent hoặc can thiệp không đúng kỹ thuật.",
+   "ev": "Các biến chứng hiếm gặp nhưng có thể bao gồm rách đường thở nếu không tuân thủ đúng các kỹ thuật."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,98 @@
+{
+ "ch": 500,
+ "section": 20,
+ "title_vi": "Các công nghệ điều trị thần kinh mới nổi",
+ "title_en": "Emerging Neurotherapeutic Technologies",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được nguyên lý và ứng dụng của phục hồi chức năng bằng robot, liệu pháp gương (mirror therapy) và neurogaming.",
+  "Hiểu vai trò của kích thích dây thần kinh phế vị (VNS) trong phục hồi vận động sau đột quỵ."
+ ],
+ "read": [
+  {
+   "t": "Các công nghệ điều trị thần kinh mới nổi kết hợp giao diện người-máy, robot hỗ trợ và điều biến thần kinh nhằm tăng cường tính dẻo thần kinh (neuroplasticity)."
+  },
+  {
+   "t": "Liệu pháp robot thường triển khai theo liệu trình có cấu trúc (ví dụ 3 buổi/tuần trong 8 tuần), phối hợp với mirror therapy, neurogaming và kích thích dây thần kinh phế vị (VNS) trong phục hồi sau đột quỵ."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tần suất và thời lượng điển hình được nêu cho tập luyện phục hồi bằng robot là bao nhiêu?",
+   "a": "3 buổi/tuần trong 8 tuần (robotic therapy 3 sessions/wk x 8 wks)."
+  },
+  {
+   "q": "Ngoài robot, những phương thức hỗ trợ phục hồi thần kinh không xâm lấn hoặc ít xâm lấn nào được đề cập?",
+   "a": "Liệu pháp gương (mirror therapy), trò chơi thần kinh (neurogaming) và kích thích dây thần kinh phế vị (vagus nerve stimulation - VNS)."
+  },
+  {
+   "q": "Kích thích dây thần kinh phế vị (VNS) được ứng dụng trong bối cảnh nào ở chương này?",
+   "a": "Phục hồi chức năng vận động chi trên sau đột quỵ khi kết hợp với tập phục hồi chức năng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Liệu trình tập luyện phục hồi chức năng bằng robot thường được thiết kế với tần suất và thời gian nào?",
+   "o": [
+    "1 buổi/tháng trong 12 tháng",
+    "3 buổi/tuần trong 8 tuần",
+    "Mỗi ngày 4 giờ liên tục trong 3 ngày",
+    "1 buổi duy nhất trước khi xuất viện"
+   ],
+   "a": 1,
+   "e": "Các phác đồ robotic therapy chuẩn hóa thường áp dụng cường độ 3 buổi/tuần kéo dài 8 tuần.",
+   "ev": "robotic therapy 3 sessions/wk × 8 wks"
+  },
+  {
+   "q": "Phương pháp nào sử dụng phản hồi thị giác từ chi lành để kích thích vỏ não vận động bên tổn thương?",
+   "o": [
+    "Chọc dò tủy sống dẫn lưu",
+    "Lọc huyết tương (Plasmapheresis)",
+    "Đặt stent động mạch cảnh",
+    "Liệu pháp gương (Mirror therapy)"
+   ],
+   "a": 3,
+   "e": "Mirror therapy tạo ảo giác thị giác chi liệt đang vận động bình thường, thúc đẩy tái tổ chức vỏ não.",
+   "ev": "mirror therapy"
+  },
+  {
+   "q": "Kích thích dây thần kinh phế vị (VNS) kết hợp tập phục hồi chức năng chủ yếu nhằm mục tiêu nào sau đột quỵ?",
+   "o": [
+    "Tiêu huyết khối nội mạch",
+    "Hạ huyết áp khẩn cấp trong giờ vàng",
+    "Tăng cường tính dẻo thần kinh giúp cải thiện phục hồi vận động",
+    "Dự phòng co giật sau xuất huyết dưới nhện"
+   ],
+   "a": 2,
+   "e": "VNS đồng bộ với động tác tập giúp giải phóng chất dẫn truyền thần kinh điều biến, tăng cường tái cấu trúc synap.",
+   "ev": "vagus nerve stimulation for stroke"
+  },
+  {
+   "q": "Neurogaming mang lại lợi thế gì trong phục hồi chức năng thần kinh?",
+   "o": [
+    "Tăng động lực luyện tập lặp lại cường độ cao nhờ phản hồi tương tác tức thì",
+    "Thay thế hoàn toàn thuốc chống kết tập tiểu cầu",
+    "Chỉ dùng để chẩn đoán hình ảnh sọ não",
+    "Loại bỏ hoàn toàn nhu cầu theo dõi của bác sĩ"
+   ],
+   "a": 0,
+   "e": "Neurogaming lồng ghép bài tập vận động/nhận thức vào trò chơi tương tác để duy trì sự tuân thủ và lặp lại.",
+   "ev": "neurogaming"
+  },
+  {
+   "q": "Cơ chế sinh học nền tảng mà các công nghệ điều trị thần kinh mới nổi hướng tới khai thác là gì?",
+   "o": [
+    "Tính dẻo thần kinh (Neuroplasticity) và tái tổ chức mạng lưới synap",
+    "Hoại tử tế bào thần kinh có chọn lọc",
+    "Ức chế vĩnh viễn dẫn truyền thần kinh cơ",
+    "Giảm tưới máu vỏ não vận động"
+   ],
+   "a": 0,
+   "e": "Các công nghệ mới nổi đều nhằm khuếch đại tính dẻo thần kinh qua lặp lại có định hướng và điều biến thần kinh.",
+   "ev": "Emerging Neurotherapeutic Technologies"
+  }
+ ],
+ "imgq": []
+}

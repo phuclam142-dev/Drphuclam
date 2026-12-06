@@ -1,0 +1,626 @@
+# Chương 119: Ghép Tế Bào Tạo Máu (Hematopoietic Cel
+chứng minh là có hiệu quả trong việc ngăn ngừa các biến chứng chảy máu trong các dạng xuất
+huyết khác nhau. Erythropoietin kích thích sản sinh hồng cầu ở những bệnh nhân bị thiếu máu do
+suy thận mạn và các bệnh lý khác. Các chất chủ vận thụ thể thrombopoietin có thể làm giảm nhu
+cầu truyền tiểu cầu do giảm tiểu cầu do hóa trị liệu. Ghép tủy xương và các phương pháp tiếp cận
+liệu pháp gen, bao gồm chỉnh sửa gen qua trung gian CRISPR-Cas9, làm giảm đáng kể nhu cầu
+truyền máu ở những bệnh nhân bị hồng cầu hình liềm hoặc thalassemia thể nặng. Các tế bào máu có
+nguồn gốc từ tế bào gốc như hồng cầu hoặc tiểu cầu trong tương lai có thể trở thành một giải pháp
+thay thế phù hợp cho những người hiến máu hiếm. Điều quan trọng là các vấn đề xung quanh an toàn truyền máu hiện nay đã bao trùm hoàn toàn hiệu
+quả truyền máu. Các cơ sở dữ liệu quy mô lớn được liên kết liên quan đến người hiến máu và bệnh
+nhân được truyền máu cũng sẽ là công cụ trong việc đánh giá và hiểu sâu hơn nữa cơ sở của sự an
+toàn và hiệu quả truyền máu. Chăm sóc truyền máu tối ưu sẽ sớm đòi hỏi phải xem xét các tiêu chí
+mới liên quan đến các đặc điểm của người hiến, sản phẩm máu và/hoặc người nhận. Lời Cảm Ơn (Acknowledgments)
+Các tác giả xin bày tỏ lòng biết ơn tới Jeffery S. Dzieczkowski và Kenneth C. Anderson, những
+người đã đồng tác giả chương này trong ấn bản trước và đã mở đường một cách chuyên nghiệp cho
+chương sách này. Tài liệu tham khảo (References — giữ nguyên văn)
+Carson JL et al: Red blood cell transfusion 2023 AABB International guidelines. JAMA 330:1892, 2023. Delaney M et al: Transfusion reactions: Prevention, diagnosis, and treatment. Lancet 388:2825, 2016. Panch SR et al: Hemolytic transfusion reactions. N Engl J Med 381:150, 2019. Stanworth SJ, Shah A: How I use platelet transfusions. Blood 140:1925, 2022. Chương 119: Ghép Tế Bào Tạo Máu (Hematopoietic Cell
+Transplantation)
+Frederick R. Appelbaum
+Ghép tủy xương (bone marrow transplantation) là thuật ngữ ban đầu được sử dụng để mô tả việc
+thu thập và ghép các tế bào gốc tạo máu, nhưng với việc chứng minh rằng máu ngoại vi và máu
+cuống rốn cũng là những nguồn tế bào gốc hữu ích, ghép tế bào tạo máu (hematopoietic cell
+transplantation) đã trở thành thuật ngữ chung được ưu tiên cho quá trình này. Ghép tế bào tạo máu
+được sử dụng để điều trị cho những bệnh nhân có hệ thống lympho-tạo máu bất thường nhưng
+không ác tính bằng cách thay thế nó bằng hệ thống từ một người hiến bình thường. Ghép tế bào tạo
+máu cũng được sử dụng để điều trị bệnh ác tính bằng cách cho phép sử dụng các liều liệu pháp ức
+chế tủy cao hơn mức bình thường có thể thực hiện và, trong bối cảnh ghép tế bào tạo máu đồng loại
+(allogeneic hematopoietic cell transplantation), bằng cách mang lại hiệu ứng ghép chống khối u
+(graft-versus-tumor) về mặt miễn dịch. Việc sử dụng ghép tế bào tạo máu đang ngày càng gia tăng, khi nó trở nên an toàn hơn và áp dụng được cho nhiều bệnh hơn cũng như khi khả năng có sẵn của
+người hiến mở rộng. Mạng lưới Toàn cầu về Ghép Máu và Tủy (Worldwide Network for Blood and Marrow
+Transplantation - http://www.wbmt.org) ước tính rằng trên toàn thế giới có hơn 100.000 ca ghép đã
+được thực hiện vào năm 2022. Tần suất ghép thay đổi rất lớn giữa các quốc gia, với mối liên quan
+chặt chẽ giữa tỷ lệ ghép với thu nhập quốc dân bình quân đầu người (GNI per capita). Tuy nhiên, ngay cả giữa các quốc gia có GNI bình quân đầu người tương tự nhau, vẫn có những khác biệt đáng
+kể giữa các quốc gia và khu vực về tần suất ghép, chỉ định bệnh lý và lựa chọn loại người hiến.
+## TẾ BÀO GỐC TẠO MÁU (THE HEMATOPOIETIC STEM CELL)
+Một số đặc điểm của tế bào gốc tạo máu (hematopoietic stem cell - HSC) làm cho việc cấy ghép trở
+nên khả thi trên lâm sàng, bao gồm khả năng tái sinh đáng kể, khả năng định vị về khoang tủy sau
+khi tiêm tĩnh mạch, và khả năng tế bào gốc được bảo quản lạnh (Chương 101). Ghép một tế bào gốc
+đơn lẻ có thể thay thế toàn bộ hệ thống lympho-tạo máu của một con chuột trưởng thành. Ở người, việc ghép một tỷ lệ nhỏ thể tích tủy xương của người hiến thường xuyên dẫn đến sự thay thế hoàn
+toàn và bền vững toàn bộ hệ thống lympho-tạo máu của người nhận, bao gồm tất cả các hồng cầu, bạch cầu hạt, tế bào lympho B và T, và tiểu cầu, cũng như các tế bào cấu thành quần thể đại thực
+bào cố định, bao gồm các tế bào Kupffer của gan, đại thực bào phế nang phổi, hủy cốt bào và các tế
+bào Langerhans của da. Sự định vị của các HSC về vi môi trường tủy của chúng ban đầu liên quan
+đến các tương tác giữa P- và E-selectin trên nội mô xoang tủy với các integrin bao gồm VLA-4 trên
+HSC. Một khi đã neo vào nội mô mạch máu, những thay đổi trong cấu hình integrin dẫn đến sự bám
+dính chặt chẽ, sau đó các tế bào gốc di chuyển qua nội mô và chất nền ngoại bào cuối cùng đến
+được vi môi trường tế bào gốc. Bước cuối cùng này được tạo điều kiện thuận lợi bởi CXCL12 do
+mô đệm vi môi trường sản xuất tương tác với chemokine CXCR4 trên HSC. Các tế bào gốc tạo máu
+của người có thể sống sót qua quá trình đông lạnh và rã đông với rất ít tổn thương, nếu có, giúp có
+thể lấy và lưu trữ một phần tủy xương của chính bệnh nhân để tái truyền sau đó sau khi điều trị
+bệnh nhân bằng liệu pháp gây độc tủy liều cao. CÁC PHÂN LOẠI GHÉP TẾ BÀO TẠO MÁU (CATEGORIES OF
+## HEMATOPOIETIC CELL TRANSPLANTATION)
+Ghép tế bào tạo máu có thể được mô tả theo mối quan hệ giữa bệnh nhân và người hiến và theo
+nguồn giải phẫu của tế bào gốc. Trong ~1% các trường hợp, bệnh nhân có anh chị em sinh đôi cùng
+trứng có thể làm người hiến. Với việc sử dụng người hiến cùng gen (syngeneic), không có nguy cơ
+mắc bệnh ghép chống chủ (graft-versus-host disease - GVHD), và không giống như việc sử dụng
+tủy tự thân, không có nguy cơ tế bào gốc bị nhiễm tạp các tế bào khối u. Ghép đồng loại liên quan đến một người hiến và một người nhận không giống hệt nhau về mặt di
+truyền. Sau ghép đồng loại, các tế bào miễn dịch
+được ghép cùng với các tế bào gốc hoặc phát triển từ chúng có thể phản ứng chống lại bệnh nhân, gây ra GVHD. Ngược lại, nếu phác đồ chuẩn bị ức chế miễn dịch được sử dụng để điều trị cho bệnh
+nhân trước ghép không thỏa đáng, các tế bào có thẩm quyền miễn dịch của bệnh nhân có thể gây
+thải ghép. Nguy cơ của những biến chứng này bị ảnh hưởng bởi mức độ phù hợp giữa người hiến và
+người nhận đối với các phân tử kháng nguyên bạch cầu người (human leukocyte antigen - HLA)
+được mã hóa bởi các gen của phức hợp hòa hợp mô chính. Các phân tử HLA chịu trách nhiệm gắn các protein kháng nguyên và trình diện chúng cho các tế
+bào T. Các kháng nguyên được trình diện bởi các phân tử HLA có thể bắt nguồn từ các nguồn ngoại
+sinh (ví dụ: trong các đợt nhiễm trùng hoạt động) hoặc có thể là các protein nội sinh. Nếu các cá thể
+không phù hợp HLA, các tế bào T từ một cá thể sẽ phản ứng mạnh mẽ với HLA không phù hợp, hay "các kháng nguyên chính" (“major antigens”), của cá thể thứ hai. Ngay cả khi các cá thể phù
+hợp HLA, các tế bào T của người hiến có thể phản ứng với các kháng nguyên nội sinh khác nhau
+hay "các kháng nguyên phụ" (“minor antigens”) được trình diện bởi HLA của người nhận. Các
+phản ứng với các kháng nguyên phụ có xu hướng ít mạnh mẽ hơn. Các gen có liên quan lớn đến cấy
+ghép bao gồm HLA-A, -B, -C và -D; chúng liên kết chặt chẽ và do đó có xu hướng được di truyền
+dưới dạng các haplotype, và chỉ hiếm khi có sự trao đổi chéo giữa chúng. Do đó, khả năng bất kỳ
+một anh chị em ruột nào phù hợp với bệnh nhân là 1/4, và xác suất để bệnh nhân có một anh chị em
+ruột giống hệt HLA là 1 − (0.75)n, trong đó n bằng số lượng anh chị em ruột. Với các kỹ thuật thông thường, nguy cơ thải ghép là 1–3%, và nguy cơ GVHD cấp tính nặng, đe
+dọa tính mạng là ~15% sau khi ghép giữa các anh chị em ruột giống hệt nhau về HLA. Tỷ lệ thải
+ghép và GVHD tăng dần khi sử dụng người hiến là thành viên trong gia đình không phù hợp 1, 2
+hoặc 3 kháng nguyên. Các phương pháp tiếp cận mới hơn để dự phòng GVHD, bao gồm việc sử
+dụng cyclophosphamide liều cao sau ghép, đã làm giảm tác động của việc không phù hợp HLA, giúp cho việc ghép giữa các cặp người hiến/người nhận chỉ chia sẻ một haplotype HLA có thể thực
+hiện được. Kể từ khi thành lập Chương trình Người hiến Tủy Quốc gia và các cơ quan đăng ký khác, những người hiến không cùng huyết thống phù hợp HLA có thể được xác định cho nhiều bệnh nhân. Các gen mã hóa các kháng nguyên HLA có tính đa hình cao, và do đó khả năng hai cá thể không
+cùng huyết thống bất kỳ có HLA giống hệt nhau là cực kỳ thấp, thấp hơn một chút so với 1 trên
+10.000. Tuy nhiên, bằng cách tuyển dụng >40 triệu người hiến tình nguyện, những người hiến phù
+hợp HLA có thể được tìm thấy cho ~60% bệnh nhân được bắt đầu tìm kiếm, với tỷ lệ cao hơn ở
+người da trắng và tỷ lệ thấp hơn ở các nhóm thiểu số và bệnh nhân chủng tộc hỗn hợp. Trung bình
+mất 3–4 tháng để hoàn tất một cuộc tìm kiếm, lên lịch và bắt đầu một ca ghép từ người hiến không
+cùng huyết thống. Với những cải tiến trong định nhóm HLA và các biện pháp chăm sóc hỗ trợ, sự
+sống còn sau ghép từ người hiến không cùng huyết thống phù hợp về cơ bản giống như thấy ở anh
+chị em ruột phù hợp HLA. Ghép tế bào tạo máu đồng loại có thể được thực hiện qua các rào cản nhóm máu ABO bằng cách
+loại bỏ các ngưng kết tố đồng loại và/hoặc các hồng cầu không tương thích khỏi mảnh ghép của
+người hiến. Tuy nhiên, tùy thuộc vào hướng bất đồng nhóm máu, tán huyết các tế bào của người
+hiến do các ngưng kết tố đồng loại dai dẳng ở vật chủ, hoặc tán huyết các hồng cầu của người nhận
+do các ngưng kết tố đồng loại trong mảnh ghép hoặc phát triển từ nó có thể xảy ra mặc dù đã có
+thao tác xử lý thích hợp sản phẩm tế bào của người hiến. Ghép tự thân liên quan đến việc thu thập và lưu trữ các tế bào gốc của chính bệnh nhân với việc tái
+truyền sau đó sau khi bệnh nhân nhận liệu pháp triệt tủy liều cao. Không giống như ghép đồng loại, không có nguy cơ GVHD hoặc thải ghép với ghép tự thân. Mặt khác, ghép tự thân thiếu hiệu ứng
+ghép chống khối u (GVT), và sản phẩm tế bào gốc tự thân có thể bị nhiễm tạp các tế bào khối u, điều này có thể dẫn đến tái phát. Một loạt các kỹ thuật đã được phát triển để "làm sạch" các sản
+phẩm tự thân khỏi các tế bào khối u, nhưng không có thử nghiệm ngẫu nhiên tiến cứu nào cho thấy
+bất kỳ phương pháp tiếp cận nào làm giảm tỷ lệ tái phát hoặc cải thiện sự sống còn không bệnh
+hoặc sống còn toàn bộ. Tủy xương được hút từ mào chậu sau và trước ban đầu là nguồn tế bào gốc tạo máu để cấy ghép. Điển hình, có từ 1.5 đến 5 × 108 tế bào tủy có nhân trên mỗi kilogam cân nặng được thu thập để
+ghép đồng loại. Một số nghiên cứu đã phát hiện sự sống còn được cải thiện sau cả ghép từ anh chị
+em phù hợp và người hiến không cùng huyết thống bằng cách ghép số lượng tế bào tủy xương cao
+hơn. Các tế bào gốc tạo máu lưu thông trong máu ngoại vi nhưng ở nồng độ rất thấp. Sau khi dùng một
+yếu tố tăng trưởng dòng tủy như yếu tố kích thích dòng bạch cầu hạt (G-CSF) và trong quá trình
+phục hồi sau hóa trị liệu chuyên sâu, nồng độ của các tế bào tiền thân tạo máu trong máu, được đo
+bằng các đơn vị tạo cụm hoặc sự biểu hiện của kháng nguyên CD34, tăng lên rõ rệt. Điều này giúp
+có thể thu hoạch đủ số lượng tế bào gốc từ máu ngoại vi để cấy ghép. Người hiến thường được điều
+trị bằng yếu tố tăng trưởng tạo máu trong 4 hoặc 5 ngày, sau đó các tế bào gốc được thu thập trong
+một hoặc hai đợt gạn tách tế bào kéo dài 4 h. Trong bối cảnh tự thân, việc ghép >2.5 × 106 tế bào
+CD34 trên mỗi kilogam, một số lượng có thể thu thập được trong hầu hết các trường hợp, dẫn đến
+sự mọc mảnh ghép nhanh chóng và bền vững trong hầu như tất cả các trường hợp. Ở 5–10% bệnh
+nhân không huy động đủ tế bào CD34+ chỉ bằng yếu tố tăng trưởng, việc bổ sung plerixafor, một
+chất đối vận của CXCR4, có thể hữu ích. Việc ngăn chặn CXCR4 cho phép nhiều tế bào gốc thoát
+khỏi tủy xương hơn. Khi so sánh với việc sử dụng tủy tự thân, việc sử dụng tế bào gốc máu ngoại vi dẫn đến sự phục hồi
+tạo máu nhanh hơn. Mặc dù sự phục hồi nhanh hơn này làm giảm tỷ lệ mắc bệnh của cấy ghép, không có nghiên cứu nào cho thấy sự sống còn được cải thiện. Trong bối cảnh ghép đồng loại, việc sử dụng tế bào gốc máu ngoại vi được huy động bằng yếu tố
+tăng trưởng cũng dẫn đến sự mọc mảnh ghép nhanh hơn so với tủy xương nhưng phải trả giá bằng
+việc mắc nhiều GVHD mạn tính hơn do sự nhiễm tạp tế bào T của người hiến. Với những người
+hiến là anh chị em ruột phù hợp, sự gia tăng GVHD mạn tính được bù đắp nhiều hơn nhờ giảm tỷ lệ
+tái phát và tử vong không do tái phát, dẫn đến cải thiện sự sống còn toàn bộ. Tuy nhiên, trong bối
+cảnh ghép từ người hiến không cùng huyết thống phù hợp, việc sử dụng máu ngoại vi dẫn đến nhiều
+GVHD mạn tính hơn mà không có lợi thế sống còn bù trừ. Tuy nhiên, vì sự dễ dàng trong việc thu
+thập, máu ngoại vi tiếp tục là nguồn tế bào gốc được sử dụng phổ biến hơn. Máu cuống rốn chứa nồng độ cao các tế bào tiền thân tạo máu, cho phép sử dụng nó như một nguồn
+tế bào gốc để cấy ghép. Ghép máu cuống rốn từ các thành viên trong gia đình đã được sử dụng khi
+nhu cầu cấy ghép ngay lập tức không cho phép chờ đợi khoảng 9 tháng thường cần thiết để em bé
+trưởng thành đến mức có thể hiến tủy. Việc sử dụng máu cuống rốn dẫn đến sự phục hồi số lượng tế
+bào máu ngoại vi chậm hơn so với tủy nhưng tỷ lệ mắc GVHD thấp hơn, có lẽ phản ánh số lượng tế
+bào T thấp trong máu cuống rốn. Nhiều ngân hàng máu cuống rốn đã được phát triển để thu hoạch
+và lưu trữ máu cuống rốn cho khả năng ghép cho các bệnh nhân không cùng huyết thống từ nguồn
+vật liệu mà nếu không sẽ bị loại bỏ. Hiện tại có >800.000 đơn vị được bảo quản lạnh và có sẵn để
+sử dụng. Ưu điểm của máu cuống rốn không cùng huyết thống là tính sẵn có nhanh chóng và giảm
+phản ứng miễn dịch cho phép sử dụng các đơn vị phù hợp một phần, điều này có tầm quan trọng
+đặc biệt đối với những người không có người hiến không cùng huyết thống phù hợp. Nguy cơ thất
+bại mọc ghép và tử vong liên quan đến cấy ghép có liên quan đến liều lượng tế bào máu cuống rốn
+trên mỗi kilogam, điều này trước đây đã hạn chế việc áp dụng ghép máu cuống rốn đơn lẻ cho các
+bệnh nhân nhi khoa và người lớn có thể trạng nhỏ hơn. Các thử nghiệm tiếp theo đã phát hiện ra
+rằng đối với những bệnh nhân không có các đơn vị cuống rốn đơn lẻ phù hợp, việc sử dụng ghép
+hai đơn vị máu cuống rốn làm giảm nguy cơ thất bại mọc ghép và tử vong sớm mặc dù cuối cùng
+chỉ có một trong hai người hiến mọc ghép. Với tỷ lệ sống sót tương tự được thấy ở máu cuống rốn, người hiến không cùng huyết thống phù hợp và người hiến là thành viên gia đình nửa hòa hợp, một
+nguồn tế bào gốc đồng loại hiện có thể được tìm thấy cho hầu hết mọi bệnh nhân có nhu cầu (Bảng
+119-1). Bảng 119-1: Xác Suất Xác Định Được Người Hiến Dựa Trên Nguồn Tế Bào Gốc và Dân Tộc
+của Bệnh Nhân (Probability of Identifying a Donor Based on Stem Cell Source and Patient
+Ethnicity)
+## NGƯỜI LỚN
+## KHÔNG CÙNG
+## HUYẾT
+## THỐNG %
+## CUỐNG RỐN
+## KHÔNG CÙNG
+## HUYẾT
+## THỐNG %
+## NỬA HÒA HỢP
+## (HAPLOIDENTICAL)
+Dân tộc 8/8a 7/8a ≥4/6b
+## NGƯỜI LỚN
+## KHÔNG CÙNG
+## HUYẾT
+## THỐNG %
+## CUỐNG RỐN
+## KHÔNG CÙNG
+## HUYẾT
+## THỐNG %
+## NỬA HÒA HỢP
+## (HAPLOIDENTICAL)
+Người da trắng
+(Caucasian)
+75 90 >95 95
+Người gốc Tây Ban Nha (Hispanic)
+35 75 95 95
+Người da đen (Black) 18 70 90 95
+aPhù hợp đối với HLA-A, -B, -C, và DRB1. bPhù hợp đối với HLA-A, -B, và DRB1. PHÁC ĐỒ CHUẨN BỊ GHÉP (THE TRANSPLANT PREPARATIVE
+## REGIMEN)
+Phác đồ điều trị được dùng cho bệnh nhân ngay trước khi ghép được thiết kế để loại trừ bệnh lý nền
+của bệnh nhân và, trong bối cảnh ghép đồng loại, ức chế miễn dịch bệnh nhân một cách thỏa đáng
+để ngăn ngừa sự đào thải các tế bào gốc được ghép. Do đó, phác đồ thích hợp phụ thuộc vào bối
+cảnh bệnh lý và nguồn mảnh ghép. Ví dụ, khi ghép được thực hiện để điều trị suy giảm miễn dịch
+kết hợp trầm trọng và người hiến là anh chị em ruột hòa hợp mô, không cần phác đồ chuẩn bị vì
+không có tế bào vật chủ nào cần loại trừ, và bệnh nhân đã quá suy giảm miễn dịch để có thể đào thải
+mảnh ghép được cấy vào. Đối với thiếu máu bất sản, không có quần thể tế bào lớn nào cần loại trừ, và cyclophosphamide liều cao cộng với globulin kháng tế bào tuyến ức là đủ để ức chế miễn dịch
+bệnh nhân một cách thỏa đáng nhằm chấp nhận mảnh ghép tủy. Trong bối cảnh bệnh thalassemia và
+thiếu máu hồng cầu hình liềm, busulfan liều cao thường được thêm vào cyclophosphamide để loại
+bỏ quá trình tạo máu tăng sản của vật chủ. Một loạt các phác đồ khác nhau đã được phát triển để
+điều trị các bệnh ác tính. Hầu hết các phác đồ bao gồm các thuốc có hoạt tính cao chống lại khối u
+đang được đề cập ở liều thông thường và với ức chế tủy là độc tính giới hạn liều chủ yếu của chúng. Do đó, các phác đồ này thường bao gồm busulfan, cyclophosphamide, melphalan, thiotepa, carmustine, etoposide và xạ trị toàn thân trong các kết hợp khác nhau. Mặc dù các phác đồ điều trị liều cao là phương pháp tiếp cận ban đầu để ghép cho các bệnh ác tính, việc nhận ra rằng phần lớn tác dụng kháng u của ghép bắt nguồn từ một đáp ứng GVT qua trung
+gian miễn dịch đã khiến các nhà nghiên cứu đặt câu hỏi liệu các phác đồ điều hòa giảm cường độ có
+thể có hiệu quả và dễ dung nạp hơn hay không. Bằng chứng cho hiệu ứng GVT đến từ các nghiên
+cứu cho thấy tỷ lệ tái phát sau ghép là thấp nhất ở những bệnh nhân phát triển GVHD cấp và mạn
+tính, cao hơn ở những người không có GVHD, và thậm chí còn cao hơn ở những người nhận tủy
+đồng loại hoặc cùng gen bị làm cạn kiệt tế bào T. Việc chứng minh rằng có thể đạt được sự thuyên
+giảm hoàn toàn ở nhiều bệnh nhân bị tái phát sau ghép bằng cách chỉ cần dùng các tế bào lympho
+sống từ người hiến ban đầu càng củng cố thêm lập luận về một hiệu ứng GVT mạnh mẽ. Theo đó, một loạt các phác đồ thay thế đã được nghiên cứu, từ không triệt tủy, là mức tối thiểu cần thiết để
+đạt được sự mọc ghép (ví dụ: fludarabine cộng với 200 cGy xạ trị toàn thân) và sẽ chỉ gây ức chế
+tủy thoáng qua nếu không tiến hành ghép, đến các phác đồ được gọi là giảm cường độ, sẽ gây ra ức
+chế tủy đáng kể nhưng không nhất thiết gây tử vong trong trường hợp không ghép (ví dụ:
+fludarabine cộng với melphalan). Với việc sử dụng các phác đồ không triệt tủy và giảm cường độ, sự mọc ghép có thể dễ dàng đạt được với ít độc tính hơn so với ghép thông thường. Nhìn chung, tỷ
+lệ tái phát cao hơn sau điều hòa giảm cường độ, nhưng tử vong liên quan đến ghép thấp hơn, ủng hộ
+việc sử dụng điều hòa giảm cường độ ở những bệnh nhân lớn tuổi và những người có bệnh đồng
+mắc đáng kể. Các phác đồ liều cao được ưu tiên ở những người được cho là có thể dung nạp được
+điều trị, đặc biệt nếu bệnh nhân có bất kỳ bằng chứng nào về bệnh đo lường được tại thời điểm ghép.
+## QUY TRÌNH GHÉP (THE TRANSPLANT PROCEDURE)
+Tủy thường được thu thập từ mào chậu sau và đôi khi trước của người hiến, khi người hiến được
+gây mê toàn thân hoặc gây tê tủy sống. Điển hình, 10–15 mL/kg tủy được hút ra, đặt trong môi
+trường có heparin, và lọc qua màng lọc 0.3- và 0.2-mm để loại bỏ mỡ và các mảnh xương nhỏ. Tủy
+được thu thập có thể trải qua quá trình xử lý tiếp tùy thuộc vào tình huống lâm sàng, chẳng hạn như
+loại bỏ hồng cầu để ngăn ngừa tán huyết trong các ca ghép bất đồng nhóm máu ABO, loại bỏ tế bào
+T của người hiến để ngăn ngừa GVHD, hoặc các nỗ lực loại bỏ các tế bào khối u có thể gây tạp
+nhiễm trong ghép tự thân. Hiến tủy là an toàn, chỉ có những biến chứng rất hiếm gặp được báo cáo. Tế bào gốc máu ngoại vi được thu thập bằng gạn tách bạch cầu sau khi người hiến đã được điều trị
+bằng các yếu tố tăng trưởng tạo máu hoặc, trong bối cảnh ghép tự thân, đôi khi sau khi điều trị bằng
+sự kết hợp giữa hóa trị liệu và các yếu tố tăng trưởng. Tế bào gốc để ghép được truyền qua ống
+thông tĩnh mạch trung tâm lòng lớn. Những đợt truyền như vậy thường được dung nạp tốt, mặc dù đôi khi bệnh nhân xuất hiện sốt, ho
+hoặc khó thở. Những triệu chứng này thường biến mất khi làm chậm tốc độ truyền. Khi sản phẩm tế
+bào gốc đã được bảo quản lạnh bằng dimethyl sulfoxide, bệnh nhân đôi khi bị buồn nôn hoặc nôn
+thoáng qua do mùi vị (và mùi) của chất bảo vệ đông lạnh. MỌC GHÉP VÀ TÁI THIẾT LẬP MIỄN DỊCH (ENGRAFTMENT AND
+## IMMUNE RECONSTITUTION)
+Số lượng tế bào máu ngoại vi đạt đến mức đáy vài ngày đến một tuần sau ghép như một hậu quả
+của phác đồ chuẩn bị; sau đó các tế bào do các tế bào gốc được ghép sản xuất bắt đầu xuất hiện
+trong máu ngoại vi. Tốc độ phục hồi phụ thuộc vào nguồn tế bào gốc và việc sử dụng các yếu tố
+tăng trưởng sau ghép. Nếu tủy là nguồn tế bào, sự phục hồi đến 100 bạch cầu hạt/μL trung bình xảy
+ra vào ngày 16 và đến 500/μL vào ngày 22. Việc sử dụng các tế bào gốc máu ngoại vi được huy
+động bằng G-CSF giúp đẩy nhanh tốc độ phục hồi khoảng ~1 tuần so với tủy, trong khi sự mọc
+ghép sau ghép máu cuống rốn thường bị trì hoãn khoảng ~1 tuần. Sử dụng yếu tố tăng trưởng dòng
+tủy sau ghép giúp đẩy nhanh sự phục hồi từ 3–5 ngày. Số lượng tiểu cầu thường phục hồi ngay sau
+bạch cầu hạt. Trong khi bạch cầu hạt và các thành phần khác của miễn dịch bẩm sinh phục hồi nhanh chóng sau
+ghép tế bào tạo máu, miễn dịch thích ứng, bao gồm miễn dịch tế bào (tế bào T) và thể dịch (tế bào
+B), có thể mất 1–2 năm để phục hồi hoàn toàn. Sự sống sót và giãn rộng ngoại vi của các tế bào T
+người hiến được truyền vào là cơ chế chủ yếu cho sự phục hồi tế bào T trong những tháng đầu sau
+ghép tế bào tạo máu và dẫn đến hầu hết là các tế bào T CD8+ với một vốn tiết mục hạn chế. Sau vài
+tháng, sự tạo mới de novo các tế bào T CD4+ và CD8+ có nguồn gốc từ người hiến trở nên chiếm
+ưu thế, mang lại một vốn tiết mục tế bào T đa dạng hơn. Số lượng tế bào B phục hồi vào tháng thứ
+6 sau ghép tế bào tạo máu tự thân và tháng thứ 9 sau ghép tế bào tạo máu đồng loại. Nhìn chung, sự
+phục hồi miễn dịch diễn ra nhanh hơn sau ghép tế bào tạo máu tự thân so với đồng loại và sau khi
+nhận các mảnh ghép chưa biến đổi so với bối cảnh làm cạn kiệt tế bào T in vivo hoặc ex vivo. Sau ghép đồng loại, sự mọc ghép có thể được chứng minh bằng kỹ thuật lai huỳnh quang tại chỗ
+của các nhiễm sắc thể giới tính nếu người hiến và người nhận không tương đồng về giới tính hoặc
+bằng phân tích các đa hình đoạn lặp ngắn liên tiếp sau khi khuếch đại DNA.
+## CÁC BIẾN CHỨNG SAU GHÉP TẾ BÀO TẠO MÁU (COMPLICATIONS
+## FOLLOWING HEMATOPOIETIC CELL TRANSPLANTATION)
+Các Độc Tính Hóa Xạ Trị Trực Tiếp Sớm (Early Direct Chemoradiotoxicities)
+Phác đồ chuẩn bị ghép có thể gây ra một phổ các độc tính cấp tính thay đổi tùy theo cường độ của
+phác đồ và các thuốc cụ thể được sử dụng nhưng thường bao gồm buồn nôn, nôn và ban đỏ da nhẹ
+(Hình 119-1). Hình 119-1: Các hội chứng chính gây biến chứng ghép tủy (Major syndromes complicating
+marrow transplantation)
+ Nhãn trong sơ đồ: Giảm toàn thể huyết cầu; Giảm bạch cầu hạt; Giảm tiểu cầu; Các độc tính
+liên quan đến phác đồ; Viêm niêm mạc; SOS; Viêm phổi vô căn; Bệnh ghép chống chủ; GVHD
+cấp; GVHD mạn; Nhiễm trùng; Vi khuẩn Gram dương; Gram âm; Vi khuẩn có vỏ bọc; Nấm;
+Candida; Aspergillus; Virus; HSV; CMV và adenovirus; VZV; Ngày 0, Ngày 30, Ngày 60, Ngày 90, Ngày 180, Ngày 360 (xem sơ đồ gốc). Viết tắt: CMV, cytomegalovirus; GVHD, bệnh ghép chống chủ (graft-versus-host disease); HSV, virus herpes simplex; SOS, hội chứng tắc xoang (sinusoidal obstructive syndrome, trước đây gọi là
+bệnh tắc tĩnh mạch); VZV, virus varicella-zoster. Kích thước của vùng bóng mờ phản ánh gần đúng
+khoảng thời gian có nguy cơ xảy ra biến chứng. Cyclophosphamide liều cao có thể dẫn đến viêm bàng quang xuất huyết, thường có thể được phòng
+ngừa bằng cách bơm rửa bàng quang hoặc bằng hợp chất sulfhydryl mercaptoethanesulfonate
+(MESNA). Hầu hết các phác đồ chuẩn bị liều cao sẽ dẫn đến viêm niêm mạc miệng, điển hình phát
+triển từ 5–7 ngày sau ghép và thường đòi hỏi giảm đau bằng thuốc phiện. Việc sử dụng bơm giảm
+đau do bệnh nhân tự kiểm soát mang lại sự hài lòng cao nhất cho bệnh nhân và dẫn đến tổng liều
+### Hình minh họa Chương 119 (trang 2383)
+[c119_01]
+thuốc phiện tích lũy thấp hơn. Yếu tố tăng trưởng tế bào sừng (palifermin) có thể rút ngắn thời gian
+viêm niêm mạc vài ngày sau ghép tự thân. Bệnh nhân bắt đầu rụng tóc từ 5–6 ngày sau ghép và sau
+1 tuần thường bị giảm toàn thể huyết cầu sâu sắc. Tùy thuộc vào cường độ của phác đồ điều hòa, 3–10% bệnh nhân sẽ phát triển hội chứng tắc xoang
+(sinusoidal obstruction syndrome - SOS) của gan (trước đây gọi là bệnh tắc tĩnh mạch), một hội
+chứng là kết quả của tổn thương độc tế bào trực tiếp đối với nội mô tiểu tĩnh mạch và nội mô xoang
+gan, kèm theo sự lắng đọng fibrin sau đó và sự phát triển của tình trạng tăng đông cục bộ. Chuỗi
+biến cố này dẫn đến các triệu chứng lâm sàng gồm gan to đau, cổ trướng, vàng da và ứ dịch. Những
+triệu chứng này có thể phát triển bất cứ lúc nào trong tháng đầu tiên sau ghép, với tỷ lệ mắc cao
+nhất vào ngày 16. Các yếu tố thúc đẩy bao gồm tiếp xúc trước đó với hóa trị liệu chuyên sâu, viêm
+gan trước ghép do bất kỳ nguyên nhân nào, và sử dụng các phác đồ điều hòa có cường độ cao hơn. Tỷ lệ tử vong của hội chứng tắc xoang là ~30%, với suy gan tiến triển đỉnh điểm là hội chứng gan
+thận giai đoạn cuối. Điều trị SOS nặng bằng defibrotide, một polydeoxyribonucleotide, giúp làm
+giảm tỷ lệ tử vong. Mặc dù hầu hết các trường hợp viêm phổi phát triển sớm sau ghép là do các tác nhân truyền nhiễm, ở một tỷ lệ nhỏ bệnh nhân, một tình trạng viêm phổi kẽ lan tỏa sẽ phát triển vốn là kết quả của độc
+tính trực tiếp của các phác đồ chuẩn bị liều cao. Rửa phế quản phế nang thường cho thấy xuất huyết
+phế nang, và sinh thiết thường được đặc trưng bởi tổn thương phế nang lan tỏa, mặc dù một số
+trường hợp có thể có hình thái kẽ rõ ràng hơn. Glucocorticoid liều cao hoặc các liệu pháp kháng yếu
+tố hoại tử khối u đôi khi được sử dụng để điều trị, mặc dù các thử nghiệm ngẫu nhiên chứng minh
+tính hữu ích của chúng chưa được báo cáo. Bệnh vi mạch huyết khối liên quan đến ghép được thấy ở 5–10% bệnh nhân, xuất hiện trung bình
+khoảng 1 tháng sau ghép. Hội chứng này được đặc trưng bởi sự hiện diện của các mảnh vỡ hồng
+cầu trên lam máu ngoại vi, tăng lactate dehydrogenase, giảm tiểu cầu và tổn thương thận cấp và là
+kết quả của tổn thương nội mô cùng sự kích hoạt bổ thể. Vì các thuốc ức chế calcineurin và mTOR
+được cho là góp phần vào sinh bệnh học của hội chứng, việc thay đổi các phác đồ ức chế miễn dịch
+đôi khi có hiệu quả. Bệnh nhân đôi khi đáp ứng với eculizumab. Các Độc Tính Hóa Xạ Trị Trực Tiếp Muộn (Late Direct Chemoradiotoxicities)
+Hai nhóm bệnh phổi mạn tính xảy ra ở bệnh nhân >3 tháng sau ghép tế bào tạo máu. Viêm phổi tổ
+chức hóa vô căn (cryptogenic organizing pneumonia) là một bệnh phổi hạn chế đặc trưng bởi ho
+khan, khó thở, và hình ảnh học ngực cho thấy tổn thương thâm nhiễm lan tỏa, dạng bông. Sinh thiết
+cho thấy mô hạt bên trong các khoang phế nang và đường dẫn khí nhỏ và không có tác nhân truyền
+nhiễm. Bệnh đáp ứng tốt với corticosteroid và hoàn toàn hồi phục được. Viêm tiểu phế quản tắc
+nghẽn (bronchiolitis obliterans) là một bệnh tắc nghẽn biểu hiện bằng ho, khó thở tiến triển và bằng
+chứng ứ khí trên phim chụp X-quang. Mô bệnh học cho thấy collagen và mô hạt ở bên trong và
+xung quanh các cấu trúc phế quản và cuối cùng là sự tắc nghẽn của các đường dẫn khí nhỏ. Bệnh
+thường liên quan đến GVHD mạn tính, và mặc dù nó có thể đáp ứng với tăng cường ức chế miễn
+dịch, sự hồi phục hoàn toàn là không phổ biến. Các biến chứng muộn khác của phác đồ chuẩn bị bao gồm giảm tốc độ tăng trưởng ở trẻ em và
+chậm phát triển các đặc tính sinh dục thứ phát. Những biến chứng này có thể được cải thiện một
+phần nhờ sử dụng liệu pháp thay thế hormone sinh dục và tăng trưởng thích hợp. Hầu hết nam giới
+trở nên không có tinh trùng, và hầu hết phụ nữ sau tuổi dậy thì sẽ phát triển suy buồng trứng, điều
+này cần được điều trị. Tuy nhiên, mang thai vẫn có thể xảy ra sau cấy ghép, và bệnh nhân nên được
+tư vấn phù hợp. Rối loạn chức năng tuyến giáp, thường được bù trừ tốt, đôi khi được thấy. Đục thủy
+tinh thể phát triển ở 10–20% bệnh nhân và phổ biến nhất ở những bệnh nhân được điều trị bằng xạ
+trị toàn thân và
+những người dùng liệu pháp glucocorticoid sau ghép để điều trị GVHD. Hoại tử vô khuẩn chỏm
+xương đùi được thấy ở 10% bệnh nhân và đặc biệt thường gặp sau liệu pháp glucocorticoid kéo dài. Cả các độc tính hóa xạ trị cấp tính và muộn (ngoại trừ các độc tính do glucocorticoid và các thuốc
+khác được sử dụng để điều trị GVHD) đều ít thường xuyên hơn ở những người nhận phác đồ chuẩn
+bị giảm cường độ so với liều cao. Thất Bại Mọc Ghép (Graft Failure)
+Mặc dù sự mọc ghép hoàn toàn và bền vững thường được thấy sau ghép, đôi khi chức năng tủy
+hoặc không phục hồi hoặc sau một thời gian ngắn mọc ghép lại bị mất đi. Thất bại mọc ghép sau
+ghép tự thân có thể là kết quả của việc ghép không đủ số lượng tế bào gốc, tổn thương trong quá
+trình xử lý ex vivo hoặc lưu trữ, hoặc bệnh nhân tiếp xúc với các thuốc gây độc tủy sau ghép. Nhiễm cytomegalovirus (CMV) hoặc herpesvirus người týp 6 cũng có liên quan đến việc mất chức
+năng tủy. Thất bại mọc ghép sau ghép đồng loại cũng có thể do sự thải trừ mảnh ghép về mặt miễn
+dịch bởi các tế bào có thẩm quyền miễn dịch của vật chủ. Sự thải trừ như vậy thường được cho là
+chủ yếu qua trung gian tế bào T, nhưng sự hiện diện trước ghép tế bào tạo máu của các kháng thể
+kháng-HLA đặc hiệu người hiến ở bệnh nhân có liên quan đến sự mọc ghép kém, dẫn đến khuyến
+cáo sàng lọc các kháng thể kháng-HLA hướng vào người hiến ở người nhận trước khi ghép. Sự thải
+ghép dựa trên cơ sở miễn dịch phổ biến hơn sau khi sử dụng các phác đồ chuẩn bị ít ức chế miễn
+dịch hơn, ở những người nhận các sản phẩm tế bào gốc bị làm cạn kiệt tế bào T, và ở những bệnh
+nhân nhận mảnh ghép từ những người hiến không phù hợp HLA hoặc máu cuống rốn. Điều trị thất bại mọc ghép bao gồm việc ngừng tất cả các thuốc có khả năng gây độc tủy khỏi phác
+đồ của bệnh nhân và thử điều trị ngắn hạn bằng một yếu tố tăng trưởng dòng tủy. Sự tồn tại dai
+dẳng của các tế bào lympho có nguồn gốc vật chủ ở những người nhận ghép đồng loại bị thất bại
+mọc ghép cho thấy sự thải ghép qua trung gian miễn dịch. Việc tái truyền các tế bào gốc của người
+hiến ở những bệnh nhân như vậy thường không thành công trừ khi được tiến hành trước bởi một
+phác đồ chuẩn bị ức chế miễn dịch thứ hai. Các phác đồ chuẩn bị liều cao tiêu chuẩn dung nạp kém
+nếu được dùng trong vòng 100 ngày kể từ lần ghép đầu tiên do các độc tính tích lũy. Tuy nhiên, các
+phác đồ điều hòa giảm cường độ đã có hiệu quả trong một số trường hợp. Bệnh Ghép Chống Chủ (Graft-Versus-Host Disease)
+GVHD cấp xảy ra trong vòng 3 tháng đầu sau ghép đồng loại với thời điểm khởi phát đỉnh điểm
+vào khoảng 4 tuần và được đặc trưng bởi ban sẩn dát đỏ; chán ăn hoặc tiêu chảy dai dẳng, hoặc cả
+hai; và bệnh lý gan với tăng nồng độ bilirubin, alanine và aspartate aminotransferase, cùng
+phosphatase kiềm huyết thanh. Bởi vì nhiều bệnh lý có thể bắt chước GVHD cấp, chẩn đoán thường
+đòi hỏi sinh thiết da, gan hoặc nội soi để xác nhận. Ở tất cả các cơ quan này, tổn thương nội mô và
+thâm nhiễm tế bào lympho được nhìn thấy. Ở da, lớp biểu bì và nang lông bị tổn thương; ở gan, các
+ống mật nhỏ biểu hiện sự phá vỡ từng đoạn; và ở ruột, sự phá hủy các hốc tuyến (crypts) và loét
+niêm mạc có thể được ghi nhận. Một hệ thống đánh giá thường được sử dụng cho GVHD cấp được
+thể hiện trong Bảng 119-2. GVHD cấp độ I có ít ý nghĩa lâm sàng, không ảnh hưởng đến khả năng
+sống sót và không cần điều trị. Ngược lại, GVHD độ II đến IV có liên quan đến các triệu chứng
+đáng kể và xác suất sống sót kém hơn và đòi hỏi điều trị tích cực. Tỷ lệ mắc GVHD cấp cao hơn ở
+những người nhận tế bào gốc từ những người hiến không phù hợp hoặc không cùng huyết thống, ở
+những bệnh nhân lớn tuổi, và ở những bệnh nhân không thể dùng đủ liều thuốc được sử dụng để
+phòng ngừa bệnh.
+Về mặt lịch sử, phương pháp tiếp cận tiêu chuẩn để phòng ngừa GVHD là dùng một thuốc ức chế
+calcineurin (cyclosporine hoặc tacrolimus) kết hợp với một thuốc kháng chuyển hóa (thường gặp
+nhất là methotrexate) sau ghép. Các thử nghiệm ngẫu nhiên tiến cứu đã chứng minh lợi ích của việc
+thêm một thuốc thứ ba, hoặc mycophenolate mofetil, abatacept, hoặc cyclophosphamide sau ghép, vào phác đồ hai thuốc. Các phương pháp tiếp cận khác bao gồm bổ sung globulin miễn dịch kháng
+tế bào T (ATG) vào phác đồ dự phòng GVHD hoặc loại bỏ các phân nhóm hoặc toàn bộ tế bào T
+khỏi lượng tế bào gốc truyền vào. Mặc dù đã điều trị dự phòng, GVHD cấp đáng kể sẽ phát triển ở ~30% người nhận tế bào gốc từ
+anh chị em phù hợp. Các yếu tố liên quan đến nguy cơ GVHD cấp cao hơn bao gồm không phù hợp
+HLA giữa người nhận và người hiến, tuổi của bệnh nhân và người hiến, sử dụng các phác đồ chuẩn
+bị cường độ cao hơn, và sử dụng phụ nữ sinh đẻ nhiều lần làm người hiến. Có thể là phụ nữ sinh
+nhiều lần có nhiều tính phản ứng đồng loại hơn dựa trên việc mang thai các thai nhi khác biệt về
+mặt di truyền. Sự gián đoạn hệ vi sinh vật đường ruột dẫn đến mất tính đa dạng và sự phát triển quá
+mức của một đơn vị phân loại duy nhất có liên quan đến nguy cơ mắc GVHD và tử vong liên quan
+đến cấy ghép cao hơn. Các dấu ấn sinh học, bao gồm ST2, REG32 [?], và TNF R1, đã được xác
+định là dự đoán mức độ nghiêm trọng của GVHD cấp. Bệnh thường được điều trị bằng prednisone
+với liều hàng ngày từ 1–2 mg/kg. Những bệnh nhân có GVHD cấp không đáp ứng với prednisone
+đôi khi đáp ứng với thuốc ức chế JAK2 đường uống ruxolitinib. GVHD mạn xảy ra phổ biến nhất trong khoảng từ 3 tháng đến 2 năm sau ghép đồng loại, phát triển
+ở 20–50% người nhận. Bệnh phổ biến hơn ở những bệnh nhân lớn tuổi, khi sử dụng máu ngoại vi
+thay vì tủy xương làm nguồn tế bào gốc, ở những người nhận tế bào gốc không phù hợp hoặc không
+cùng huyết thống, và ở những người có một đợt GVHD cấp tính trước đó. Bệnh tương tự như một
+rối loạn tự miễn với ban ở gò má, hội chứng sicca, viêm khớp, viêm tiểu phế quản tắc nghẽn, và
+thoái hóa đường mật kèm theo ứ mật. GVHD mạn tính nhẹ đôi khi có thể được xử trí bằng các liệu
+pháp tại chỗ (glucocorticoid bôi ngoài da và thuốc nhỏ mắt cyclosporine). Bệnh nặng hơn đòi hỏi
+liệu pháp toàn thân thường bằng prednisone, mang lại đáp ứng ở 40–60% bệnh nhân. Ba loại thuốc
+đã được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ phê duyệt để điều trị GVHD mạn
+kháng steroid: ibrutinib, ruxolitinib và belumosudil. Cả ba đều là các thuốc ức chế kinase, một
+nhóm hợp chất làm giảm các tín hiệu tăng trưởng và sự kích hoạt của các protein tế bào quan trọng
+liên quan đến sự kích hoạt, di chuyển và tăng sinh tế bào. Tỷ lệ tử vong do GVHD mạn tính trung
+bình khoảng 15% nhưng dao động từ 5 đến 50% tùy thuộc vào mức độ nghiêm trọng. Ở hầu hết các
+bệnh nhân, GVHD mạn tính sẽ thoái lui, nhưng có thể cần từ 1–3 năm điều trị ức chế miễn dịch
+trước khi các thuốc này có thể được ngừng dùng mà bệnh không tái phát. Vì những bệnh nhân mắc
+GVHD mạn tính dễ bị nhiễm trùng nghiêm trọng, họ nên được điều trị dự phòng bằng
+trimethoprim-sulfamethoxazole, và tất cả các trường hợp nghi ngờ nhiễm trùng cần được điều tra và
+điều trị tích cực. Mặc dù thời điểm khởi phát trước hoặc sau 3 tháng sau ghép thường được sử dụng để phân biệt
+giữa GVHD cấp và mạn tính, đôi khi
+Bảng 119-2: Phân Độ và Giai Đoạn Lâm Sàng của Bệnh Ghép Chống Chủ Cấp Tính (Clinical
+Staging and Grading of Acute Graft-Versus-Host Disease)
+## GIAI ĐOẠN LÂM
+## SÀNG
+DA GAN—BILIRUBIN, kmol/L (mg/dL)
+## RUỘT
+1 Ban <25% diện tích bề mặt
+cơ thể
+34–51 (2–3) Tiêu chảy 500–1000 mL/ngày
+2 Ban 25–50% diện tích bề mặt cơ thể
+51–103 (3–6) Tiêu chảy 1000–1500 mL/ngày
+## GIAI ĐOẠN LÂM
+## SÀNG
+DA GAN—BILIRUBIN, kmol/L (mg/dL)
+## RUỘT
+3 Đỏ da toàn thân 103–257 (6–15) Tiêu chảy >1500 mL/ngày
+4 Tróc vảy và bọng nước >257 (>15) Liệt ruột
+## ĐỘ LÂM SÀNG TOÀN
+BỘ
+## GIAI ĐOẠN DA GIAI ĐOẠN GAN GIAI ĐOẠN RUỘT
+I 1–2 0 0
+II 1–3 1 1
+III 1–3 2–3 2–3
+IV 2–4 2–4 2–4
+bệnh nhân sẽ xuất hiện các dấu hiệu và triệu chứng của GVHD cấp sau 3 tháng (GVHD cấp khởi
+phát muộn), trong khi những người khác sẽ biểu hiện các dấu hiệu và triệu chứng của cả GVHD cấp
+và mạn tính (hội chứng chồng lấp). Không có dữ liệu nào cho thấy những bệnh nhân này nên được
+điều trị khác biệt so với những người mắc GVHD cấp hoặc mạn tính kinh điển. Từ 3 đến 5% bệnh nhân sẽ phát triển một rối loạn tự miễn sau ghép tế bào tạo máu đồng loại, phổ
+biến nhất là thiếu máu tán huyết tự miễn hoặc ban xuất huyết giảm tiểu cầu vô căn. Nguồn người
+hiến không cùng huyết thống và GVHD mạn tính là các yếu tố nguy cơ, nhưng các rối loạn tự miễn
+đã được báo cáo ở những bệnh nhân không có GVHD rõ ràng. Điều trị bằng prednisone, cyclosporine hoặc rituximab. Nhiễm Trùng (Infection)
+Bệnh nhân sau ghép, đặc biệt là những người nhận ghép đồng loại, đòi hỏi các phương pháp tiếp
+cận duy nhất đối với vấn đề nhiễm trùng. Sớm sau ghép, bệnh nhân bị giảm bạch cầu hạt sâu sắc, và
+vì nguy cơ nhiễm khuẩn là rất lớn, hầu hết các trung tâm đều cho bệnh nhân dùng kháng sinh phổ
+rộng một khi số lượng bạch cầu hạt giảm xuống <500/μL. Điều trị dự phòng nhiễm nấm làm giảm
+tỷ lệ nhiễm trùng và cải thiện sự sống còn toàn bộ. Fluconazole thường được sử dụng cho những
+bệnh nhân có nguy cơ tiêu chuẩn, trong khi điều trị dự phòng bằng các thuốc có hoạt tính chống
+nấm sợi (voriconazole, posaconazole hoặc isavuconazonium) nên được xem xét cho những bệnh
+nhân có nguy cơ cao hơn, chẳng hạn như những người đã từng bị nhiễm nấm trước đó. Bệnh nhân
+có huyết thanh dương tính với herpes simplex nên được điều trị dự phòng bằng acyclovir hoặc
+valacyclovir. Một phương pháp tiếp cận dự phòng nhiễm trùng được thể hiện trong Bảng 119-3. Bất
+chấp các biện pháp dự phòng này, hầu hết các bệnh nhân sẽ xuất hiện sốt và các dấu hiệu nhiễm
+trùng sau ghép. Việc xử trí những bệnh nhân bị sốt dù đã điều trị dự phòng vi khuẩn và nấm là một
+thách thức khó khăn và được hướng dẫn bởi các khía cạnh cá thể của bệnh nhân và kinh nghiệm của
+cơ sở y tế. Vấn đề chung về nhiễm trùng ở vật chủ suy giảm miễn dịch được thảo luận trong Chương 148. Một khi bệnh nhân đã mọc ghép, tỷ lệ mắc nhiễm khuẩn giảm đi; tuy nhiên, bệnh nhân, đặc biệt là
+những người nhận ghép đồng loại, vẫn có nguy cơ nhiễm trùng đáng kể. Trong khoảng thời gian từ
+khi mọc ghép cho đến khoảng 3 tháng sau ghép, các nguyên nhân phổ biến nhất gây nhiễm trùng là
+vi khuẩn Gram dương, nấm (đặc biệt là Aspergillus), và các virus bao gồm CMV. Bệnh do CMV, vốn trong quá khứ thường xuyên được thấy và thường gây tử vong, có thể được phòng ngừa ở
+những bệnh nhân có huyết thanh âm tính được ghép từ những người hiến có huyết thanh âm tính
+bằng cách sử dụng các chế phẩm máu có huyết thanh âm tính hoặc các chế phẩm đã được loại bỏ
+bạch cầu. Ở những bệnh nhân có huyết thanh dương tính hoặc những bệnh nhân được ghép từ
+những người hiến có huyết thanh dương tính, điều trị dự phòng hoặc liệu pháp phủ đầu (preemptive
+therapy) được sử dụng. Letermovir được dùng trong 3 tháng đầu sau ghép có hiệu quả như một biện
+pháp dự phòng. Một phương pháp tiếp cận thay thế là theo dõi máu của bệnh nhân sau ghép bằng
+xét nghiệm phản ứng chuỗi polymerase tìm DNA của virus và điều trị tái hoạt động theo kiểu phủ
+đầu bằng ganciclovir trước khi bệnh cảnh lâm sàng phát triển. Foscarnet có hiệu quả đối với một số
+bệnh nhân xuất hiện kháng nguyên CMV trong máu hoặc nhiễm trùng mặc dù đã sử dụng
+ganciclovir hoặc những người không thể dung nạp thuốc này, nhưng nó có thể liên quan đến tình
+trạng mất điện giải nghiêm trọng. Bảng 119-3: Phương Pháp Tiếp Cận Dự Phòng Nhiễm Trùng ở Người Nhận Ghép Đồng Loại
+(Approach to Infection Prophylaxis in Allogeneic Transplant Recipients)
+## SINH VẬT GÂY BỆNH THUỐC PHƯƠNG PHÁP TIẾP CẬN
+Vi khuẩn Levofloxacin 750 mg PO hoặc IV hàng ngày
+Nấm Fluconazole 400 mg PO qd đến ngày 75 sau ghép
+Pneumocystis jirovecii Trimethoprim-sulfamethoxazole 1 viên hàm lượng gấp đôi PO bid 2
+ngày/tuần đến ngày 180 hoặc khi ngừng ức chế miễn dịch
+Virus
+Herpes simplex Acyclovir 800 mg PO bid đến ngày 30
+Varicella-zoster Acyclovir 800 mg PO bid đến ngày 365
+Cytomegalovirus Ganciclovir 5 mg/kg IV bid trong 7 ngày, sau đó 5
+(mg/kg)/ngày 5 ngày/tuần đến ngày
+Viêm phổi do Pneumocystis jirovecii, từng được thấy ở 5–10% bệnh nhân, có thể được phòng ngừa
+bằng cách điều trị bệnh nhân bằng trimethoprim-sulfamethoxazole đường uống trong 1 tuần trước
+khi ghép và tiếp tục lại việc điều trị một khi bệnh nhân đã mọc ghép. Các virus đường hô hấp gây ra các nhiễm trùng mắc phải tại cộng đồng, bao gồm virus hợp bào hô
+hấp (RSV), virus á cúm, virus cúm và metapneumovirus, có thể đe dọa tính mạng hoặc gây tử vong
+ở bệnh nhân sau ghép. Việc bảo vệ bệnh nhân khỏi những người đến thăm và nhân viên bị nhiễm
+bệnh bằng cách tránh các tiếp xúc như vậy là rất quan trọng. Các thuốc ức chế neuraminidase có
+hiệu quả đối với các bệnh nhiễm cúm. Ribavirin đường uống hoặc dạng hít đôi khi được sử dụng
+cho RSV. Nguy cơ nhiễm trùng giảm đáng kể sau 3 tháng sau ghép trừ khi phát triển GVHD mạn tính đòi hỏi
+phải ức chế miễn dịch liên tục. Hầu hết các trung tâm ghép tủy đều khuyến cáo tiếp tục điều trị dự
+phòng bằng trimethoprim-sulfamethoxazole trong khi bệnh nhân đang dùng bất kỳ loại thuốc ức chế
+miễn dịch nào và cũng khuyến cáo theo dõi cẩn thận sự tái hoạt động muộn của CMV. Ngoài ra, nhiều trung tâm khuyến cáo điều trị dự phòng chống lại varicella-zoster bằng acyclovir trong 1 năm
+sau ghép. Hiệu giá kháng thể đối với các bệnh có thể phòng ngừa bằng vắc-xin (ví dụ: uốn ván, bại
+liệt, quai bị, rubella và các sinh vật có vỏ bọc) suy giảm sau ghép đồng loại hoặc tự thân nếu người
+nhận không được tiêm chủng lại. Việc tiêm chủng bắt đầu vào thời điểm 3 tháng sau ghép đối với
+SARS-CoV-2 và 6 tháng đối với cúm (hoặc 3–4 tháng khi tỷ lệ lưu hành theo mùa cao). Các mũi
+tiêm chủng thường quy thời thơ ấu không phải vắc-xin sống khác nên được lặp lại, thường bắt đầu
+vào thời điểm 12 tháng sau ghép. Các vắc-xin sống (sởi, quai bị và rubella [MMR] hoặc MMR cộng
+với thủy đậu [MMR-V]) thường không được dùng trước 2 năm sau ghép tế bào tạo máu. ĐIỀU TRỊ (TREATMENT)
+Các Bệnh Lý Không Ác Tính (Nonmalignant Diseases)
+Các chỉ định dựa trên bằng chứng cho ghép tế bào tạo máu đã được xuất bản bởi một số tổ chức và
+được hướng dẫn không chỉ bởi các yếu tố liên quan đến bệnh tật mà còn bởi các bệnh đồng mắc của
+bệnh nhân, các vấn đề kinh tế xã hội, tính sẵn có của người chăm sóc và người hiến, cùng sở thích
+của bệnh nhân. CÁC RỐI LOẠN SUY GIẢM MIỄN DỊCH (IMMUNODEFICIENCY DISORDERS)
+Bằng cách thay thế các tế bào gốc bất thường bằng các tế bào từ một người hiến bình thường, ghép
+tế bào tạo máu có thể chữa khỏi cho bệnh nhân mắc một loạt các rối loạn suy giảm miễn dịch bao
+gồm suy giảm miễn dịch kết hợp trầm trọng, hội chứng Wiskott-Aldrich và hội chứng Chédiak- Higashi. Kinh nghiệm rộng rãi nhất là với bệnh suy giảm miễn dịch kết hợp trầm trọng, nơi tỷ lệ
+khỏi bệnh >90% có thể được kỳ vọng với ghép đồng loại từ một người hiến phù hợp có quan hệ
+huyết thống hoặc không cùng huyết thống khi được tiến hành ngay sau khi sinh (Bảng 119-4). Việc
+điều trị các bệnh tự miễn nặng kháng trị bằng ghép tế bào gốc tạo máu cũng đang bắt đầu được
+khám phá (xem bên dưới). THIẾU MÁU BẤT SẢN (APLASTIC ANEMIA)
+Ghép từ anh chị em phù hợp sau một phác đồ chuẩn bị gồm cyclophosphamide liều cao và globulin
+kháng tế bào tuyến ức chữa khỏi cho >95% bệnh nhân <40 tuổi bị thiếu máu bất sản nặng. Về mặt
+lịch sử, kết quả ở những bệnh nhân lớn tuổi hơn và ở những người nhận tủy từ thành viên gia đình
+không phù hợp hoặc người hiến không cùng huyết thống kém thuận lợi hơn, và do đó, một đợt thử
+nghiệm liệu pháp ức chế miễn dịch đã được khuyến cáo cho những bệnh nhân như vậy trước khi
+xem xét cấy ghép. Tuy nhiên, kết quả cấy ghép đã được cải thiện khiến nhiều người khuyến cáo cấy
+ghép là liệu pháp ban đầu. Ghép có hiệu quả trong tất cả các thể thiếu máu bất sản, bao gồm ví dụ
+như các hội chứng liên quan đến tiểu hemoglobin kịch phát ban đêm và thiếu máu Fanconi. Bệnh
+nhân bị thiếu máu Fanconi nhạy cảm bất thường với các tác dụng độc hại của các thuốc alkyl hóa, và do đó các phác đồ chuẩn bị ít chuyên sâu hơn được sử dụng trong điều trị của họ (Chương 107). CÁC BỆNH LÝ HUYẾT SẮC TỐ (HEMOGLOBINOPATHIES)
+Ghép tủy từ một anh chị em ruột giống hệt nhau về HLA sau một phác đồ chuẩn bị gồm busulfan và
+cyclophosphamide có thể chữa khỏi cho
+Bảng 119-4: Tỷ Lệ Sống Còn 3 Năm Ước Tính Sau Khi Ghép (Estimated 3-Year Survival Rates
+Following Transplantation)a
+## BỆNH LÝ ĐỒNG LOẠI, % TỰ THÂN, %
+Suy giảm miễn dịch kết hợp trầm trọng 95 NA
+Thiếu máu bất sản 98 NA
+Thalassemia 95 NA
+Bạch cầu cấp dòng tủy (AML)
+Thuyên giảm thứ nhất
+Thuyên giảm thứ hai
+ID
+ID
+Bạch cầu cấp dòng lympho (ALL)
+Thuyên giảm thứ nhất 64 ID
+Thuyên giảm thứ hai 45 ID
+Bạch cầu mạn dòng tủy (CML)
+Giai đoạn mạn Giai đoạn tăng tốc
+Cơn bão blast
+NA
+NA
+NA
+Bạch cầu mạn dòng lympho (CLL) 64 NA
+Rối loạn sinh tủy (MDS) 50 NA
+Đa u tủy xương—điều trị ban đầu NA 80
+U lympho không Hodgkin Tái phát thứ nhất / thuyên giảm thứ hai
+45 55
+Bệnh Hodgkin
+Tái phát thứ nhất / thuyên giảm thứ hai 68 89
+aNhững ước tính này chủ yếu dựa trên kết quả của các ca ghép được thực hiện từ năm 2010 đến
+năm 2020 do Trung tâm Nghiên cứu Ghép Tủy và Máu Quốc tế (CIBMTR) báo cáo. Phân tích này
+chưa được Ủy ban Cố vấn của họ xem xét lại. Viết tắt: ID, không đủ dữ liệu (insufficient data); NA, không áp dụng (not applicable). 80–90% bệnh nhân bị thalassemia thể nặng (thalassemia major). Kết quả tốt nhất có thể được kỳ
+vọng nếu bệnh nhân được ghép trước khi họ phát triển gan to hoặc xơ hóa khoảng cửa và nếu họ đã
+được dùng liệu pháp thải sắt đầy đủ. Trong số những bệnh nhân như vậy, xác suất sống còn 5 năm
+và sống còn không bệnh lần lượt là 95 và 90%. Mặc dù có thể đạt được sự sống còn kéo dài với liệu
+pháp thải sắt tích cực, cấy ghép là phương pháp điều trị duy nhất có thể chữa khỏi bệnh thalassemia. Cấy ghép có khả năng chữa khỏi cho bệnh nhân thiếu máu hồng cầu hình liềm. Tỷ lệ sống còn 2
+năm và sống còn không bệnh lần lượt là 95 và 85% đã được báo cáo sau khi ghép từ anh chị em phù
+hợp hoặc máu cuống rốn. Các quyết định về việc lựa chọn bệnh nhân và thời điểm cấy ghép vẫn
+còn khó khăn, nhưng cấy ghép là một lựa chọn hợp lý cho trẻ em và người trẻ tuổi đã từng bị các
+biến chứng của thiếu máu hồng cầu hình liềm bao gồm đột quỵ, đau do tắc mạch tái phát, bệnh phổi
+do hồng cầu liềm, hoặc bệnh thận do hồng cầu liềm (Chương 103). Khi các liệu pháp gen mới trở
+nên có sẵn, các chỉ định cho ghép tế bào tạo máu đồng loại đối với thalassemia và bệnh hồng cầu
+hình liềm có thể thay đổi. CÁC BỆNH LÝ KHÔNG ÁC TÍNH KHÁC (OTHER NONMALIGNANT DISEASES)
+Về mặt lý thuyết, ghép tế bào tạo máu có thể chữa khỏi bất kỳ bệnh nào bắt nguồn từ một sai sót
+bẩm sinh của hệ thống lympho-tạo máu. Cấy ghép đã được sử dụng thành công để điều trị các rối
+loạn bẩm sinh của bạch cầu như hội chứng Kostmann, bệnh u hạt mạn tính và khiếm khuyết kết
+dính bạch cầu. Các bệnh thiếu máu bẩm sinh như thiếu máu Blackfan-Diamond cũng có thể được
+chữa khỏi bằng cấy ghép. Vì độ thâm nhập của một số tình trạng suy tủy bẩm sinh là có thể thay đổi, những người hiến tiềm năng là thành viên gia đình nên được sàng lọc cẩn thận trước khi sử dụng để
+đảm bảo họ không bị ảnh hưởng. Bệnh hóa xương ác tính ở trẻ nhũ nhi (infantile malignant
+osteopetrosis) là do hủy cốt bào không có khả năng tiêu xương, và vì các hủy cốt bào bắt nguồn từ
+tủy xương, việc cấy ghép có thể chữa khỏi rối loạn di truyền hiếm gặp này. Ghép tế bào tạo máu đã được sử dụng làm phương pháp điều trị cho một số bệnh tích trữ do thiếu
+hụt enzym, chẳng hạn như bệnh Gaucher, hội chứng Hurler, hội chứng Hunter, và
+bệnh loạn dưỡng chất trắng dị sắc ở trẻ nhũ nhi (infantile metachromatic leukodystrophy). Việc cấy
+ghép cho những bệnh này không phải lúc nào cũng thành công đồng đều, nhưng điều trị sớm trong
+diễn tiến của những bệnh này, trước khi xảy ra tổn thương không thể hồi phục đối với các cơ quan
+ngoài tủy, sẽ làm tăng cơ hội thành công. Cấy ghép đang được áp dụng như một phương pháp điều trị cho các rối loạn tự miễn mắc phải
+nghiêm trọng. Những phương pháp tiếp cận này dựa trên các nghiên cứu chứng minh rằng cấy ghép
+có thể đảo ngược các rối loạn tự miễn trong các mô hình động vật và trên quan sát thấy rằng những
+bệnh nhân thỉnh thoảng có các rối loạn tự miễn đồng thời với các bệnh lý máu ác tính đã được chữa
+khỏi cả hai bằng cấy ghép. Một thử nghiệm ngẫu nhiên tiến cứu cho thấy những bệnh nhân bị xơ
+cứng bì nặng đã cải thiện khả năng sống còn không biến cố và sống còn toàn bộ nếu được điều trị
+bằng ghép tế bào tạo máu. Các nghiên cứu ngẫu nhiên đang khám phá một phương pháp tiếp cận
+tương tự cho những bệnh nhân bị xơ cứng rải rác (multiple sclerosis).
+## BẠCH CẦU CẤP (ACUTE LEUKEMIA)
+Ghép tế bào tạo máu đồng loại chữa khỏi cho ~30% bệnh nhân không đạt được đáp ứng hoàn toàn
+sau hóa trị liệu cảm ứng đối với bệnh bạch cầu cấp dòng tủy (AML) và là hình thức điều trị duy
+nhất có thể chữa khỏi cho những bệnh nhân như vậy. Do đó, tất cả các bệnh nhân mắc AML là các
+ứng viên ghép tiềm năng nên được xác định nhóm HLA sớm sau khi chẩn đoán để cho phép ghép tế
+bào tạo máu cho những người không đạt được thuyên giảm. Tỷ lệ khỏi bệnh từ 45–50% được thấy
+khi bệnh nhân được ghép trong giai đoạn thuyên giảm thứ hai hoặc trong lần tái phát đầu tiên. Kết
+quả tốt nhất với ghép đồng loại đạt được khi áp dụng trong giai đoạn thuyên giảm thứ nhất, với tỷ lệ
+sống còn không bệnh dài hạn trung bình từ 55–60%. Các phân tích tổng hợp của các nghiên cứu so
+sánh việc ghép từ người hiến có quan hệ huyết thống phù hợp với hóa trị liệu cho các bệnh nhân
+AML người lớn <60 tuổi cho thấy một lợi thế sống còn với cấy ghép. Lợi thế này là lớn nhất đối
+với những người có bệnh thuộc nhóm nguy cơ bất lợi và nguy cơ trung bình nhưng không thấy ở
+những bệnh nhân mắc AML nguy cơ thuận lợi. Một số trung tâm dựa vào các phép đo bệnh tồn lưu
+tối thiểu (minimal residual disease - MRD) được xác định bằng phương pháp đếm dòng chảy đa
+chiều (multidimensional flow cytometry) hoặc các phương pháp phân tử để xác định thêm tư cách
+ứng viên ghép, tiến hành cấy ghép ở những bệnh nhân có nguy cơ thuận lợi khác nếu MRD dương
+tính và tạm ngừng cấy ghép ở những bệnh nhân nguy cơ trung bình có MRD âm tính. Mặc dù ghép
+tế bào tạo máu có thể được thực hiện ở những bệnh nhân lên đến 80 tuổi, các thử nghiệm tiến cứu
+so sánh ghép tế bào tạo máu với hóa trị liệu còn thiếu đối với những bệnh nhân lớn tuổi. Ghép tự
+thân không có vai trò xác định trong điều trị AML. Tương tự như bệnh nhân AML, người lớn mắc bệnh bạch cầu cấp dòng lympho (ALL) không đạt
+được đáp ứng hoàn toàn với hóa trị liệu cảm ứng có thể được chữa khỏi trong ~30% trường hợp
+bằng cấy ghép ngay lập tức. Tỷ lệ khỏi bệnh được cải thiện lên 40–50% trong giai đoạn thuyên
+giảm thứ hai, và do đó, cấy ghép có thể được khuyến cáo cho những người lớn có bệnh dai dẳng sau
+hóa trị liệu cảm ứng hoặc những người sau đó tái phát. Kết quả ghép trong giai đoạn thuyên giảm
+thứ hai được cải thiện nếu được thực hiện khi các đánh giá MRD là âm tính, và vì vậy việc sử dụng
+các thuốc như blinatumomab để đạt được tình trạng MRD âm tính trước khi ghép được khuyến cáo. Ghép trong giai đoạn thuyên giảm thứ nhất mang lại tỷ lệ khỏi bệnh khoảng 65%. Cấy ghép dường
+như mang lại một lợi thế sống còn so với hóa trị liệu cho những bệnh nhân có bệnh nguy cơ cao
+được xác định bằng lập hồ sơ phân tử. Cuộc tranh luận vẫn tiếp tục về việc liệu những người lớn có
+bệnh nguy cơ tiêu chuẩn có nên được ghép trong giai đoạn thuyên giảm thứ nhất hay không hoặc
+liệu cấy ghép có nên được dành riêng cho đến khi tái phát. Ghép tự thân liên quan đến tỷ lệ tái phát
+cao hơn nhưng nguy cơ tử vong không do tái phát thấp hơn một chút khi so sánh với ghép đồng loại. Ghép tự thân không có vai trò rõ ràng trong điều trị bệnh bạch cầu cấp dòng lympho trong giai đoạn
+thuyên giảm thứ nhất, và đối với những bệnh nhân ở giai đoạn thuyên giảm thứ hai, hầu hết các
+chuyên gia đều khuyến cáo sử dụng các tế bào gốc đồng loại nếu có người hiến phù hợp. BẠCH CẦU MẠN (CHRONIC LEUKEMIA)
+Ghép tế bào tạo máu đồng loại được chỉ định cho những bệnh nhân mắc bệnh bạch cầu mạn dòng
+tủy (CML) đang ở giai đoạn mạn tính nhưng đã thất bại với điều trị bằng hai hoặc nhiều thuốc ức
+chế tyrosine kinase. Ở những bệnh nhân như vậy, tỷ lệ khỏi bệnh 70% có thể được kỳ vọng. Ghép tế bào tạo máu cũng được khuyến cáo cho những bệnh nhân mắc CML có biểu hiện ban đầu
+hoặc tiến triển sang giai đoạn tăng tốc hoặc cơn bão blast, mặc dù tỷ lệ khỏi bệnh thấp hơn được
+thấy ở những bệnh nhân như vậy (Chương 110).
+Mặc dù ghép đồng loại có thể chữa khỏi cho bệnh nhân mắc bệnh bạch cầu mạn dòng lympho
+(CLL), nó vẫn chưa được nghiên cứu rộng rãi do tính chất mạn tính của bệnh, đặc điểm tuổi tác của
+bệnh nhân, và gần đây hơn là tính sẵn có của nhiều liệu pháp hiệu quả. Trong những trường hợp mà
+nó đã được nghiên cứu, sự thuyên giảm hoàn toàn đã đạt được ở đa số bệnh nhân, với tỷ lệ sống còn
+không bệnh ~65% ở thời điểm 3 năm, mặc dù giai đoạn tiến triển của bệnh tại thời điểm ghép. RỐI LOẠN SINH TỦY VÀ CÁC RỐI LOẠN TĂNG SINH TỦY (MYELODYSPLASIA AND
+## MYELOPROLIFERATIVE DISORDERS)
+Từ 40 đến 65% bệnh nhân bị rối loạn sinh tủy (myelodysplasia) có thể được chữa khỏi bằng ghép
+đồng loại. Kết quả tốt hơn ở những bệnh nhân trẻ tuổi và những người có bệnh ít tiến triển hơn. Tuy
+nhiên, những bệnh nhân có rối loạn sinh tủy giai đoạn sớm có thể sống trong thời gian dài mà
+không cần can thiệp, và vì vậy cấy ghép thường được dành riêng cho những bệnh nhân có điểm Hệ
+thống Tính điểm Tiên lượng Quốc tế (IPSS) từ Int-2 trở lên, hoặc cho những bệnh nhân được chọn
+có điểm IPSS là Int-1 có các đặc điểm tiên lượng xấu khác (Chương 107). Ghép tế bào tạo máu
+đồng loại có thể chữa khỏi cho những bệnh nhân bị xơ tủy nguyên phát hoặc xơ tủy thứ phát sau đa
+hồng cầu nguyên phát hoặc tăng tiểu cầu vô căn, với tỷ lệ sống còn không tiến triển 5 năm vượt quá
+65% đã được báo cáo. Có thể mất nhiều tháng để tình trạng xơ hóa thoái lui. U LYMPHO (LYMPHOMA)
+Những bệnh nhân bị u lympho không Hodgkin độ mô học trung gian hoặc cao lan tỏa chưa được
+chữa khỏi bằng hóa trị liệu bước một và được ghép trong lần tái phát thứ nhất hoặc thuyên giảm thứ
+hai vẫn có thể được chữa khỏi trong 50–60% trường hợp. Điều này đại diện cho một lợi thế rõ ràng
+so với các kết quả thu được bằng hóa trị liệu cứu vãn liều thông thường. Vẫn chưa giải quyết được
+liệu những bệnh nhân có bệnh nguy cơ cao có được hưởng lợi từ cấy ghép trong giai đoạn thuyên
+giảm thứ nhất hay không. Hầu hết các chuyên gia ủng hộ việc sử dụng ghép tự thân hơn là ghép
+đồng loại cho những bệnh nhân mắc u lympho không Hodgkin độ mô học trung gian hoặc cao, bởi
+vì ít biến chứng hơn xảy ra với phương pháp tiếp cận này và khả năng sống sót dường như là tương
+đương. Việc sử dụng các tế bào T thụ thể kháng nguyên dạng khảm (CAR-T) nhắm vào CD19 đã
+được báo cáo mang lại kết quả tương tự như những kết quả đạt được với ghép tế bào gốc tự thân. Cho đến nay, vẫn chưa đạt được sự đồng thuận về cách sắp xếp trình tự hai liệu pháp này. Mặc dù
+ghép tự thân mang lại tỷ lệ đáp ứng cao ở những bệnh nhân mắc u lympho không Hodgkin tế bào
+thoái biến chậm (indolent) lan tỏa tái phát, tính sẵn có của các thuốc mới hơn cho nhóm bệnh nhân
+này khiến vai trò của cấy ghép vẫn chưa được giải quyết. Các phác đồ điều hòa giảm cường độ tiếp
+theo là ghép đồng loại dẫn đến tỷ lệ cao các đáp ứng hoàn toàn bền vững và kéo dài ở những bệnh
+nhân bị u lympho thoái biến chậm tái phát. Vai trò của cấy ghép trong u lympho Hodgkin tương tự như trong u lympho không Hodgkin độ mô
+học trung gian và cao. Với cấy ghép, tỷ lệ sống còn không bệnh 3 năm là 40–50% ở những bệnh
+nhân chưa từng đạt được thuyên giảm lần thứ nhất với hóa trị liệu tiêu chuẩn và lên đến 80% cho
+những người được ghép trong giai đoạn thuyên giảm thứ hai. Cấy ghép không có vai trò xác định
+trong giai đoạn thuyên giảm thứ nhất trong u lympho Hodgkin. ĐA U TỦY XƯƠNG (MYELOMA)
+Những bệnh nhân đa u tủy xương có bệnh tiến triển sau liệu pháp bước một đôi khi có thể hưởng lợi
+từ ghép đồng loại hoặc tự thân. Các nghiên cứu ngẫu nhiên tiến cứu chứng minh rằng việc đưa ghép
+tự thân như một phần của điều trị ban đầu dẫn đến cải thiện sự sống còn không bệnh và sống còn
+toàn bộ. Lợi ích hơn nữa được thấy với việc sử dụng liệu pháp duy trì bằng lenalidomide sau ghép.
+Việc sử dụng ghép tự thân tiếp theo là ghép đồng loại không triệt tủy đã mang lại những kết quả trái
+chiều. CÁC KHỐI U ĐẶC (SOLID TUMORS)
+Những bệnh nhân bị ung thư tinh hoàn đã thất bại với hóa trị liệu bước một chứa bạch kim vẫn có
+thể được chữa khỏi trong ~50% trường hợp nếu được điều trị bằng hóa trị liệu liều cao kèm theo hỗ
+trợ tế bào gốc tự thân, một kết quả tốt hơn so với kết quả thấy được với hóa trị liệu cứu vãn liều
+thấp. Việc sử dụng hóa trị liệu liều cao kèm hỗ trợ tế bào gốc tự thân đang được nghiên cứu cho
+một số khối u đặc khác, bao gồm u nguyên bào thần kinh và sarcoma ở trẻ em. Như trong hầu hết
+các bối cảnh khác, kết quả tốt nhất đạt được ở những bệnh nhân có số lượng bệnh giới hạn và ở
+những người mà khối u còn lại vẫn nhạy cảm với hóa trị liệu liều thông thường. Rất ít thử nghiệm
+ngẫu nhiên về cấy ghép trong những bệnh này đã được hoàn thành. TÁI PHÁT SAU GHÉP (POSTTRANSPLANT RELAPSE)
+Những bệnh nhân tái phát sau ghép tự thân đôi khi đáp ứng với hóa trị liệu tiếp theo và có thể là
+ứng viên cho việc ghép đồng loại tiềm năng, đặc biệt nếu thời gian thuyên giảm sau ca ghép tự thân
+ban đầu kéo dài. Một số lựa chọn có sẵn cho những bệnh nhân tái phát sau ghép đồng loại. Điều trị
+bằng truyền các tế bào lympho người hiến không chiếu xạ mang lại các đáp ứng hoàn toàn ở tới
+75% bệnh nhân mắc bệnh bạch cầu mạn dòng tủy, 40% với rối loạn sinh tủy, 25% với AML, và
+15% với đa u tủy xương. Các biến chứng chính của truyền tế bào lympho người hiến bao gồm ức
+chế tủy thoáng qua và sự phát triển của GVHD. Những biến chứng này phụ thuộc vào số lượng tế
+bào lympho người hiến được truyền và lịch trình truyền dịch, với ít GVHD hơn được thấy ở các lịch
+trình phân liều nhỏ với liều thấp hơn. Tài liệu tham khảo (References — giữ nguyên văn)
+Dadwal SS et al: How I prevent viral reactivation in high-risk patients. Blood 141:2062, 2023. DeFilipp Z et al: Hematopoietic cell transplantation in the treatment of adult acute lymphoblastic leukemia: Updated 2019 evidence- based review from the American Society for Transplantation and Cellular Therapy. Biol Blood Marrow Transplant 25:2113, 2019. Duarte RF et al: Indications for haematopoietic stem cell transplantation for haematological diseases, solid tumours and immune disorders: current practice in Europe, 2019. Bone Marrow Transplantation 54:1525, 2019. Jamy O et al: Novel developments in the prophylaxis and treatment of acute GVHD. Blood 142:1037, 2023. McDonald GB et al: Survival, nonrelapse mortality, and relapserelated mortality after allogeneic hematopoietic cell transplantation: Comparing 2003-2007 versus 2013-2017 cohorts. Ann Intern Med 172:229, 2020. Miller PDE et al: Joint consensus statement on the vaccination of adult and paediatric haematopoietic stem cell transplant recipients: Prepared on behalf of the British Society of Blood and Marrow Transplantation and Cellular Therapy (BSBMTCT), the Children’s Cancer and Leukaemia Group (CCLG), and British Infection Association (BIA). J Infect 86:1, 2023. Niederwieser D et al: One and a half million hematopoietc stem cell transplants: Continuous and differential improvement in worldwide access with the use of non-identical family donors. Haematologica 107:1045, 2022. Scott BL et al: Myeloablative versus reduced-intensity conditioning for hematopoietic cell transplantation in acute myelogenous
+leukemia and myelodysplastic syndromes: Long-term follow-up of the BMT CTN 0901 clinical trial. Transplant Cell Ther 27:483, 2021. Westin J, Sehn LH: CAR T cells as a second-line therapy for large B-cell lymphoma: A paradigm shift? Blood 139:2737, 2022. Zeiser R, Lee SJ: Three Food and Drug Administration-approved therapies for chronic GVHD. Blood 139:1642, 2022.

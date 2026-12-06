@@ -1,0 +1,102 @@
+{
+ "ch": 261,
+ "section": 6,
+ "title_vi": "Cơn nhịp nhanh thất kéo dài",
+ "title_en": "Sustained Ventricular Tachycardia",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm định nghĩa cơn nhịp nhanh thất đơn hình kéo dài và tỷ lệ tái phát, tử vong do sẹo nhồi máu cơ tim.",
+  "Nhận biết dấu hiệu ECG gợi ý trong bệnh cơ tim thất phải sinh loạn nhịp và chỉ định cấy ICD."
+ ],
+ "read": [
+  {
+   "t": "Cơn nhịp nhanh thất kéo dài đơn hình là rối loạn nhịp thất phức bộ QRS rộng kéo dài ít nhất 30 giây hoặc cần can thiệp cắt cơn (tạo nhịp vượt tần số hoặc sốc điện chuyển nhịp). Sẹo nhồi máu cơ tim tạo cơ chất bền vững cho VT kéo dài với tới 70% bệnh nhân tái phát trong vòng 2 năm; ở bệnh nhân cấy ICD có phân suất tống máu giảm, tỷ lệ tử vong sau 5 năm vượt quá 30%."
+  },
+  {
+   "t": "Trong bệnh lý cơ tim thất phải sinh loạn nhịp (thay thế mô xơ-mỡ thất phải), ECG trong nhịp xoang gợi ý bệnh ở >85% bệnh nhân, thường gặp nhất là sóng T đảo ngược ở V1–V3. ICD thường được chỉ định cho bệnh nhân có một đợt VT tự phát."
+  }
+ ],
+ "points": [
+  {
+   "q": "Định nghĩa cơn nhịp nhanh thất (VT) đơn hình kéo dài là gì?",
+   "a": "Là rối loạn nhịp thất với phức bộ QRS rộng kéo dài ít nhất 30 giây hoặc cần can thiệp như tạo nhịp vượt tần số cắt cơn từ máy khử rung tim hoặc sốc điện chuyển nhịp để cắt cơn."
+  },
+  {
+   "q": "Tiên lượng tái phát và tử vong của VT kéo dài trên nền sẹo nhồi máu và phân suất tống máu giảm?",
+   "a": "Sẹo nhồi máu có tới 70% bệnh nhân tái phát VT trong vòng 2 năm; sau cấy ICD ở bệnh nhân giảm phân suất tống máu, tỷ lệ tử vong sau 5 năm vượt quá 30%."
+  },
+  {
+   "q": "Dấu hiệu ECG nhịp xoang đặc trưng gợi ý bệnh cơ tim thất phải sinh loạn nhịp là gì và gặp ở bao nhiêu phần trăm bệnh nhân?",
+   "a": "ECG trong nhịp xoang gợi ý bệnh ở >85% bệnh nhân, thường thấy nhất là sóng T đảo ngược ở các chuyển đạo V1–V3."
+  },
+  {
+   "q": "Hạn chế của các tiêu chuẩn hình thái QRS khi chẩn đoán phân biệt nhịp nhanh phức bộ rộng ở bệnh nhân bệnh tim nặng?",
+   "a": "Tất cả các tiêu chuẩn hình thái QRS đều có những hạn chế và không đáng tin cậy lắm ở những bệnh nhân mắc bệnh tim nặng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo định nghĩa, cơn nhịp nhanh thất đơn hình kéo dài là nhịp nhanh thất có phức bộ QRS rộng kéo dài tối thiểu bao lâu (nếu chưa phải can thiệp cắt cơn sớm)?",
+   "o": [
+    "Ít nhất 5 giây",
+    "Ít nhất 30 giây",
+    "Ít nhất 15 giây",
+    "Ít nhất 3 phút"
+   ],
+   "a": 1,
+   "e": "Cơn nhịp nhanh thất kéo dài đơn hình là rối loạn nhịp thất với phức bộ QRS rộng kéo dài ít nhất 30 giây hoặc cần can thiệp cắt cơn.",
+   "ev": "Cơn nhịp nhanh thất kéo dài đơn hình (sustained monomorphic ventricular tachycardia - VT) là một rối loạn nhịp thất với phức bộ QRS rộng kéo dài ít nhất 30 giây hoặc cần can thiệp như tạo nhịp vượt tần số cắt cơn từ máy khử rung tim hoặc sốc điện chuyển nhịp để cắt cơn."
+  },
+  {
+   "q": "Ở bệnh nhân có sẹo nhồi máu cơ tim gây VT kéo dài, tỷ lệ tái phát rối loạn nhịp trong vòng 2 năm có thể lên tới bao nhiêu?",
+   "o": [
+    "Tới 70%",
+    "Tới 30%",
+    "Tới 15%",
+    "Tới 99%"
+   ],
+   "a": 0,
+   "e": "Sẹo nhồi máu cung cấp một cơ chất bền vững cho VT kéo dài, và có tới 70% bệnh nhân bị tái phát rối loạn nhịp tim trong vòng 2 năm.",
+   "ev": "Sẹo nhồi máu cung cấp một cơ chất bền vững cho VT kéo dài, và có tới 70% bệnh nhân bị tái phát rối loạn nhịp tim trong vòng 2 năm."
+  },
+  {
+   "q": "Ở bệnh nhân phân suất tống máu giảm đã được cấy ICD do VT, tỷ lệ tử vong sau 5 năm như thế nào?",
+   "o": [
+    "Vượt quá 30%",
+    "Khoảng 10%",
+    "Dưới 5%",
+    "Dưới 1%"
+   ],
+   "a": 0,
+   "e": "Sau khi cấy ICD, những bệnh nhân có phân suất tống máu giảm vẫn có nguy cơ suy tim, thiếu máu cục bộ và VT tái phát với tỷ lệ tử vong sau 5 năm vượt quá 30%.",
+   "ev": "Sau khi cấy ghép ICD, những bệnh nhân có phân suất tống máu giảm vẫn có nguy cơ bị suy tim trên lâm sàng, các biến cố thiếu máu cục bộ tái phát và VT tái phát, với tỷ lệ tử vong sau 5 năm vượt quá 30%."
+  },
+  {
+   "q": "Trong bệnh lý cơ tim thất phải sinh loạn nhịp, ECG lúc nhịp xoang gợi ý chẩn đoán ở >85% bệnh nhân với hình ảnh thường gặp nhất là gì?",
+   "o": [
+    "Sóng P cao nhọn ở DII và aVF",
+    "ST chênh lên lan tỏa ở tất cả các chuyển đạo ngoại biên",
+    "Sóng T đảo ngược ở V1–V3",
+    "Khoảng PR ngắn <120 ms kèm sóng delta"
+   ],
+   "a": 2,
+   "e": "ECG trong nhịp xoang gợi ý bệnh ở >85% bệnh nhân, thường thấy nhất là sóng T đảo ngược ở V1–V3.",
+   "ev": "ECG trong nhịp xoang gợi ý bệnh ở >85% bệnh nhân, thường thấy nhất là sóng T đảo ngược ở V1–V3."
+  },
+  {
+   "q": "Nhận định nào đúng về giá trị của các tiêu chuẩn hình thái QRS trong chẩn đoán phân biệt VT đơn hình với nhịp nhanh QRS rộng khác?",
+   "o": [
+    "Chính xác tuyệt đối 100% ở mọi bệnh nhân suy tim giai đoạn cuối",
+    "Không cần phân biệt VT đơn hình với nhịp nhanh QRS rộng khác",
+    "Chỉ áp dụng được cho nhịp nhanh xoang",
+    "Tất cả đều có hạn chế và không đáng tin cậy lắm ở bệnh nhân mắc bệnh tim nặng"
+   ],
+   "a": 3,
+   "e": "Các tiêu chuẩn hình thái QRS đều có những hạn chế và không đáng tin cậy lắm ở những bệnh nhân mắc bệnh tim nặng.",
+   "ev": "Một số tiêu chuẩn hình thái QRS khác cũng đã được mô tả, nhưng tất cả đều có những hạn chế và không đáng tin cậy lắm ở những bệnh nhân mắc bệnh tim nặng."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,102 @@
+{
+ "ch": 348,
+ "section": 10,
+ "title_vi": "Đánh giá chức năng gan",
+ "title_en": "Evaluation of Liver Function",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt các xét nghiệm phản ánh tổn thương tế bào gan (aminotransferase), ứ mật (ALP, 5'-nucleotidase, GGT) và chức năng tổng hợp thực sự của gan (albumin, thời gian prothrombin).",
+  "Diễn giải ý nghĩa chẩn đoán và tiên lượng của phân đoạn bilirubin, tỷ lệ AST:ALT, thời gian bán thải của albumin, thời gian prothrombin và siêu âm ban đầu trong ứ mật."
+ ],
+ "read": [
+  {
+   "t": "Các xét nghiệm sinh hóa huyết thanh thường gọi là 'xét nghiệm chức năng gan' thực chất phần lớn (như aminotransferase và phosphatase kiềm) không đo lường chức năng gan mà giúp phát hiện bệnh gan, phân biệt kiểu tổn thương (tế bào gan vs ứ mật), đánh giá mức độ tổn thương và theo dõi điều trị. Bình thường bilirubin toàn phần ở 95% quần thể là 0,2–0,9 mg/dL (giới hạn trên bilirubin liên hợp thường 0,3 mg/dL); nếu phân đoạn trực tiếp <15% bilirubin toàn phần, coi như tăng bilirubin gián tiếp đơn độc và cần tìm nguyên nhân tan máu hoặc hội chứng Gilbert. Nồng độ aminotransferase <300 IU/L là không đặc hiệu, và mức tăng tuyệt đối của aminotransferase không có giá trị tiên lượng trong tổn thương tế bào gan cấp; tuy nhiên tỷ lệ AST:ALT >2:1 gợi ý và >3:1 gợi ý mạnh mẽ bệnh gan liên quan đến rượu."
+  },
+  {
+   "t": "Trong ứ mật, ba enzym thường tăng là phosphatase kiềm (ALP), 5′-nucleotidase (tại màng vi quản mật) và GGT (ở lưới nội chất và biểu mô ống mật nên ít đặc hiệu hơn ALP/5′-nucleotidase); siêu âm là xét nghiệm chẩn đoán đầu tiên khi nghi ngờ ứ mật nhằm tìm giãn đường mật hoặc sỏi mật, không nên sinh thiết gan làm bước đầu. Về chức năng sinh tổng hợp thực sự, albumin có thời gian bán thải dài 18–20 ngày (~4% thoái hóa/ngày) nên ít biến đổi trong suy gan cấp; nồng độ albumin <3 g/dL trong viêm gan gợi ý bệnh gan mạn tính. Ngược lại, đo yếu tố đông máu là biện pháp cấp tính tốt nhất đơn độc: thời gian prothrombin kéo dài >5 giây so với chứng và không đáp ứng vitamin K đường tiêm là dấu hiệu tiên lượng rất xấu."
+  }
+ ],
+ "points": [
+  {
+   "q": "Khi nào tăng bilirubin máu được coi là tăng bilirubin gián tiếp đơn độc và cần tìm nguyên nhân gì?",
+   "a": "Nếu phân đoạn bilirubin phản ứng trực tiếp <15% bilirubin toàn phần, có thể coi hoàn toàn là gián tiếp; cần đánh giá tìm tan máu (hoặc hội chứng Gilbert)."
+  },
+  {
+   "q": "Giá trị chẩn đoán của tỷ lệ AST:ALT trong tổn thương gan là gì?",
+   "a": "Tỷ lệ AST:ALT >2:1 gợi ý và >3:1 gợi ý mạnh mẽ bệnh gan liên quan đến rượu."
+  },
+  {
+   "q": "Tại sao đo các yếu tố đông máu (thời gian prothrombin) đánh giá suy gan cấp tốt hơn albumin huyết thanh?",
+   "a": "Albumin có thời gian bán thải dài (18–20 ngày) nên chậm thay đổi trong bệnh cấp (albumin <3 g/dL gợi ý bệnh gan mạn); các yếu tố đông máu có thời gian bán thải ngắn hơn nhiều nên phản ánh nhạy chức năng tổng hợp cấp tính."
+  },
+  {
+   "q": "Trong bệnh cảnh ứ mật, xét nghiệm hình ảnh đầu tay là gì và GGT khác ALP/5'-nucleotidase ở điểm nào?",
+   "a": "Siêu âm là xét nghiệm đầu tiên để tìm giãn đường mật trong/ngoài gan hoặc sỏi mật. GGT nằm ở lưới nội chất và biểu mô ống mật nên tăng GGT ít đặc hiệu cho ứ mật hơn ALP và 5'-nucleotidase."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân có bilirubin toàn phần 3,4 mg/dL với phân đoạn bilirubin trực tiếp chiếm 10% (<15% bilirubin toàn phần). Hướng tiếp cận chẩn đoán tiếp theo phù hợp nhất là gì?",
+   "o": [
+    "Chỉ định ERCP cấp cứu tìm sỏi ống mật chủ",
+    "Đo nồng độ α-fetoprotein và chụp MRI gan có tương phản",
+    "Sinh thiết gan ngay lập tức để loại trừ viêm gan tự miễn",
+    "Đánh giá tìm nguyên nhân tan máu hoặc rối loạn liên hợp bilirubin (hội chứng Gilbert)"
+   ],
+   "a": 3,
+   "e": "Nếu phân đoạn trực tiếp <15% bilirubin toàn phần, tăng bilirubin được coi hoàn toàn là gián tiếp và cần thúc đẩy đánh giá tìm kiếm tan máu (hoặc hội chứng Gilbert).",
+   "ev": "Tăng bilirubin máu không liên hợp đơn độc (bilirubin tăng nhưng <15% trực tiếp) cần thúc đẩy việc đánh giá tìm kiếm tan máu (Hình 348-1)."
+  },
+  {
+   "q": "Xét nghiệm sinh hóa nào sau đây phản ánh trung thực nhất chức năng sinh tổng hợp cấp tính của gan và có giá trị tiên lượng trong tổn thương nhu mô gan cấp?",
+   "o": [
+    "Nồng độ AST và ALT huyết thanh tuyệt đối",
+    "Thời gian prothrombin / các yếu tố đông máu",
+    "Nồng độ phosphatase kiềm (ALP)",
+    "Nồng độ γ-glutamyl transpeptidase (GGT)"
+   ],
+   "a": 1,
+   "e": "Do thời gian bán thải ngắn, các yếu tố đông máu (đo qua thời gian prothrombin) là biện pháp cấp tính tốt nhất đơn độc để đánh giá chức năng tổng hợp gan; PT kéo dài >5 giây không đáp ứng vitamin K tiêm là dấu hiệu tiên lượng xấu.",
+   "ev": "Do sự luân chuyển nhanh chóng của chúng, việc đo lường các yếu tố đông máu là biện pháp cấp tính tốt nhất đơn độc để đánh giá chức năng tổng hợp của gan và hữu ích trong cả chẩn đoán lẫn đánh giá tiên lượng của bệnh lý nhu mô gan cấp tính."
+  },
+  {
+   "q": "Một bệnh nhân vào viện vì vàng da, men AST 240 IU/L, ALT 70 IU/L (tỷ lệ AST:ALT >3:1). Kết quả này gợi ý mạnh mẽ nhất nguyên nhân nào?",
+   "o": [
+    "Viêm gan virus A cấp",
+    "Ngộ độc acetaminophen cấp",
+    "Bệnh gan liên quan đến rượu",
+    "Thiếu máu cục bộ gan (shock liver)"
+   ],
+   "a": 2,
+   "e": "Tỷ lệ AST:ALT >2:1 gợi ý và >3:1 gợi ý mạnh mẽ bệnh gan liên quan đến rượu.",
+   "ev": "Tỷ lệ AST:ALT >2:1 gợi ý, trong khi tỷ lệ >3:1 gợi ý mạnh mẽ bệnh gan liên quan đến rượu."
+  },
+  {
+   "q": "Vì sao albumin huyết thanh ít giá trị trong việc phát hiện suy giảm chức năng tổng hợp gan cấp tính?",
+   "o": [
+    "Albumin có thời gian bán thải dài 18–20 ngày (~4% thoái hóa mỗi ngày)",
+    "Albumin chủ yếu được tổng hợp ở tủy xương",
+    "Albumin luôn tăng giả tạo trong viêm gan cấp",
+    "Albumin phụ thuộc hoàn toàn vào vitamin K để tổng hợp"
+   ],
+   "a": 0,
+   "e": "Albumin chỉ được tổng hợp tại tế bào gan nhưng có thời gian bán thải dài 18–20 ngày nên chỉ thay đổi tối thiểu trong rối loạn chức năng gan cấp; albumin <3 g/dL trong viêm gan gợi ý bệnh gan mạn.",
+   "ev": "Albumin huyết thanh có thời gian bán thải dài: 18–20 ngày (18–20 days), với ~4% bị thoái hóa mỗi ngày."
+  },
+  {
+   "q": "Ở một bệnh nhân có xét nghiệm gan kiểu ứ mật (ALP và bilirubin liên hợp tăng ưu thế), thăm dò chẩn đoán đầu tiên nên được thực hiện là gì?",
+   "o": [
+    "Siêu âm gan mật",
+    "Sinh thiết gan qua da",
+    "Chụp cắt lớp phát xạ positron (PET-CT)",
+    "Đo nồng độ IgG đa dòng huyết thanh"
+   ],
+   "a": 0,
+   "e": "Siêu âm là xét nghiệm chẩn đoán đầu tiên ở bệnh nhân nghi ngờ ứ mật nhằm phát hiện giãn đường mật trong/ngoài gan hoặc sỏi mật; sinh thiết gan không nên là thủ thuật ban đầu.",
+   "ev": "Siêu âm là xét nghiệm chẩn đoán đầu tiên được sử dụng ở những bệnh nhân có các xét nghiệm gan gợi ý ứ mật, nhằm tìm kiếm sự hiện diện của đường mật trong gan hoặc ngoài gan giãn hoặc để xác định sỏi mật."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,102 @@
+{
+ "ch": 346,
+ "section": 10,
+ "title_vi": "Dinh dưỡng qua đường tiêu hóa và ngoài đường tiêu hóa",
+ "title_en": "Enteral and Parenteral Nutrition",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt ba hình thức hỗ trợ dinh dưỡng chuyên biệt (tự nguyện tối ưu hóa, qua đường tiêu hóa bằng dụng cụ EN, và ngoài đường tiêu hóa PN) cùng chỉ định lâm sàng.",
+  "Trình bày các nguyên tắc tính liều khởi đầu, điều chỉnh tốc độ truyền và phòng ngừa biến chứng (tăng đường huyết, hội chứng nuôi ăn lại, tăng triglycerid máu) trong EN và PN."
+ ],
+ "read": [
+  {
+   "t": "Hỗ trợ dinh dưỡng chuyên biệt (SNS) gồm ba loại: hỗ trợ dinh dưỡng tự nguyện được tối ưu hóa (lựa chọn ưu tiên khi khả thi vì không có rủi ro và lấy người bệnh làm trung tâm), dinh dưỡng qua đường tiêu hóa bằng dụng cụ (EN) qua ống thông dạ dày hoặc ruột non, và dinh dưỡng ngoài đường tiêu hóa (PN). Bệnh nhân dị hóa protein mạnh có thể bài tiết ≥15 g nitrogen/ngày qua nước tiểu khi không được cung cấp protein, nhanh gấp ba lần so với nhịn ăn đơn thuần. Các công thức EN làm giàu protein cung cấp ~90 g protein và 1000 kcal/L, phù hợp cho bệnh nhân dị hóa protein mạnh hoặc béo phì đang giảm cân; công thức polymer tiêu chuẩn thường khởi đầu ở tốc độ 50 mL/h và tăng dần thêm 25 mL/h mỗi 4–8 giờ đến tốc độ mục tiêu."
+  },
+  {
+   "t": "Trong PN ở người lớn, do áp lực thẩm thấu cao (>1200 mOsm/L) và yêu cầu vô trùng nghiêm ngặt, dung dịch phải được truyền qua một cổng chuyên dụng trên ống thông tĩnh mạch trung tâm. Glucose trong PN là dextrose monohydrat (mật độ năng lượng 3,4 kcal/g thay vì 4,0 kcal/g), với liều khởi đầu không nên vượt quá ~200 g/ngày để tránh tăng đường huyết và hội chứng nuôi ăn lại (xảy ra ở tuần đầu bù đắp dinh dưỡng khi carbohydrate và natri đưa vào quá nhanh). Trước khi truyền nhũ dịch lipid, cần đo triglycerid huyết thanh để phát hiện tăng triglycerid máu có từ trước (>400 mg/dL, chống chỉ định tương đối); ngoài ra cần lưu ý bổ sung kẽm ở bệnh nhân có rò ruột hoặc tiêu chảy mạn thể tích lớn (trên nhu cầu hàng ngày 15 mg)."
+  }
+ ],
+ "points": [
+  {
+   "q": "Vì sao tốc độ truyền glucose khởi đầu trong PN không nên vượt quá ~200 g/ngày?",
+   "a": "Tốc độ truyền glucose ~200 g/ngày là mức sinh lý; vượt quá liều khởi đầu này làm tăng nguy cơ tăng đường huyết và khởi phát hội chứng nuôi ăn lại ở bệnh nhân suy dinh dưỡng thích ứng (SRM) trong tuần đầu bù dinh dưỡng."
+  },
+  {
+   "q": "Ngưỡng triglycerid huyết thanh nào là chống chỉ định tương đối trước khi bắt đầu truyền nhũ dịch lipid trong PN, và những yếu tố nào làm giảm độ thanh thải triglycerid?",
+   "a": "Triglycerid huyết thanh >400 mg/dL trước truyền là chống chỉ định tương đối. Nhiễm khuẩn huyết, suy thận, đái tháo đường, liệu pháp glucocorticoid liều cao và suy đa cơ quan đều làm giảm độ thanh thải triglycerid."
+  },
+  {
+   "q": "Mật độ năng lượng của dextrose monohydrat trong PN khác gì so với carbohydrate hoàn chỉnh?",
+   "a": "Do trạng thái ngậm nước của dextrose monohydrat, mật độ năng lượng giảm từ 4,0 kcal/g (carbohydrate hoàn chỉnh) xuống còn 3,4 kcal/g."
+  },
+  {
+   "q": "Cách khởi đầu và tăng tốc độ truyền một công thức EN polymer tiêu chuẩn như thế nào?",
+   "a": "Thường bắt đầu ở tốc độ 50 mL/h và tăng dần thêm 25 mL/h mỗi 4–8 giờ cho đến khi đạt tốc độ mục tiêu."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân người lớn suy dinh dưỡng nặng chuẩn bị được nuôi dưỡng tĩnh mạch hoàn toàn (PN). Liều khởi đầu glucose tối đa được khuyến cáo để hạn chế tăng đường huyết và hội chứng nuôi ăn lại là bao nhiêu?",
+   "o": [
+    "~200 g/ngày",
+    "~100 g/ngày",
+    "~350 g/ngày",
+    "~500 g/ngày"
+   ],
+   "a": 0,
+   "e": "Liều khởi đầu của glucose không nên vượt quá ~200 g/ngày (mức sinh lý) nhằm tránh tăng đường huyết và hội chứng nuôi ăn lại ở bệnh nhân suy dinh dưỡng nhạy cảm.",
+   "ev": "Liều khởi đầu của glucose không nên vượt quá 200 g/ngày để tránh tăng đường huyết (và—ở những bệnh nhân nhạy cảm có SRM thích ứng—hội chứng nuôi ăn lại)."
+  },
+  {
+   "q": "Vì sao dung dịch PN tiêu chuẩn ở người lớn bắt buộc phải truyền qua ống thông tĩnh mạch trung tâm thay vì tĩnh mạch ngoại biên?",
+   "o": [
+    "Do áp lực thẩm thấu cao (>1200 mOsm/L), thể tích lớn và yêu cầu vô trùng nghiêm ngặt",
+    "Do pH của dung dịch acid amin gây tan máu tức thì ở tĩnh mạch ngoại biên",
+    "Do nhũ dịch lipid không thể đi qua lòng kim luồn ngoại biên",
+    "Do cần truyền trực tiếp vào nhĩ phải để gan chuyển hóa bước đầu"
+   ],
+   "a": 0,
+   "e": "Dung dịch PN ở người lớn có áp lực thẩm thấu cao (>1200 mOsm/L), thể tích thường lớn và đòi hỏi vô trùng nghiêm ngặt nên cần một cổng chuyên dụng trên ống thông tĩnh mạch trung tâm.",
+   "ev": "Do áp lực thẩm thấu cao (>1200 mOsm/L) và thể tích thường lớn, PN được truyền vào tĩnh mạch trung tâm ở người lớn."
+  },
+  {
+   "q": "Trước khi bắt đầu truyền nhũ dịch lipid trong PN, xét nghiệm nào cần đo và ngưỡng nào được xem là chống chỉ định tương đối?",
+   "o": [
+    "Cholesterol toàn phần >300 mg/dL",
+    "LDL-cholesterol >190 mg/dL",
+    "Triglycerid huyết thanh >400 mg/dL",
+    "Lipase huyết thanh >3 lần giới hạn trên bình thường"
+   ],
+   "a": 2,
+   "e": "Cần đo triglycerid huyết thanh trước khi truyền lipid; tình trạng tăng triglycerid máu có từ trước >400 mg/dL là chống chỉ định tương đối.",
+   "ev": "Nồng độ triglycerid huyết thanh được đo trước khi bắt đầu truyền lipid để phát hiện tình trạng tăng triglycerid máu có từ trước (>400 mg/dL), một chống chỉ định tương đối."
+  },
+  {
+   "q": "Khi bắt đầu nuôi ăn qua ống thông (EN) bằng công thức polymer tiêu chuẩn, phác đồ khởi đầu và tăng tốc độ thông thường là gì?",
+   "o": [
+    "Khởi đầu 15 mL/h, tăng 10 mL/h mỗi 12 giờ",
+    "Khởi đầu 25 mL/h, tăng 25 mL/h mỗi 24 giờ",
+    "Khởi đầu 100 mL/h, giảm dần nếu bệnh nhân không dung nạp",
+    "Khởi đầu 50 mL/h, tăng 25 mL/h mỗi 4–8 giờ"
+   ],
+   "a": 3,
+   "e": "Công thức polymer tiêu chuẩn thường được khởi đầu ở tốc độ 50 mL/h và tăng thêm 25 mL/h mỗi 4–8 giờ cho đến khi đạt tốc độ mục tiêu.",
+   "ev": "Khi truyền một công thức polymer tiêu chuẩn, nó thường bắt đầu ở tốc độ 50 mL/h và tăng dần thêm 25 mL/h mỗi 4–8 giờ cho đến khi đạt được tốc độ mục tiêu."
+  },
+  {
+   "q": "Bệnh nhân bị rò ruột hoặc tiêu chảy mạn tính thể tích lớn cần đặc biệt lưu ý bổ sung vi chất nào thêm vào nhu cầu cơ bản 15 mg/ngày?",
+   "o": [
+    "Sắt",
+    "Kẽm",
+    "Selen",
+    "Đồng"
+   ],
+   "a": 1,
+   "e": "Mất dịch ruột qua lỗ rò hoặc tiêu chảy mạn thể tích lớn gây mất nhiều kẽm, cần bổ sung thêm vào nhu cầu hàng ngày 15 mg để tránh thiếu kẽm.",
+   "ev": "Những bệnh nhân có rò ruột hoặc tiêu chảy mạn tính thể tích lớn cần lượng kẽm này bổ sung vào nhu cầu hàng ngày 15 mg của họ để tránh thiếu kẽm."
+  }
+ ],
+ "imgq": []
+}

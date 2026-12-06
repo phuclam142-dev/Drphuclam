@@ -1,0 +1,98 @@
+{
+ "ch": 208,
+ "section": 5,
+ "title_vi": "Bệnh do Virus Suy Giảm Miễn Dịch ở Người: AIDS và Các Rối Loạn Liên Quan",
+ "title_en": "Human Immunodeficiency Virus Disease: AIDS and Related Disorders",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân tích cơ chế bệnh sinh, hệ thống phân loại của CDC dựa trên tế bào T CD4+, các yếu tố hạn chế nội tại (TRIM5α, APOBEC3) và dịch tễ học toàn cầu của HIV-1.",
+  "Áp dụng nguyên tắc chẩn đoán huyết thanh/kháng nguyên p24/RNA HIV, tiêu chuẩn đáp ứng điều trị ART (<50 bản sao/mL), điều trị dự phòng trước phơi nhiễm (PrEP) và ngưỡng ngừng dự phòng PCP."
+ ],
+ "read": [
+  {
+   "t": "Hệ thống phân loại hiện tại của CDC cho nhiễm HIV và AIDS dựa trên các tình trạng lâm sàng liên quan HIV kết hợp số lượng tế bào lympho T CD4+. Khi CD4+ giảm xuống dưới ngưỡng quan trọng (<200/μL), người bệnh trở nên rất nhạy cảm với các bệnh cơ hội như viêm phổi do Pneumocystis (PCP). Về phân bố toàn cầu, chín chủng gây hầu hết ca nhiễm HIV-1 mới gồm các phân nhóm A, B, C, D, F, G và 3 CRF, trong đó phân nhóm C (nhóm M) phổ biến nhất, chiếm ~50% các ca. Xét nghiệm sàng lọc chẩn đoán HIV dựa trên phát hiện kháng thể kháng HIV kết hợp nồng độ RNA HIV và kháng nguyên p24 trong huyết tương. Các yếu tố hạn chế nội tại của tế bào vật chủ chống retrovirus gồm TRIM5α (tháo dỡ sớm capsid) và APOBEC3."
+  },
+  {
+   "t": "Các bệnh đồng nhiễm như lao (TB) và sốt rét làm tăng tải lượng virus HIV; ở người tiêm chích ma túy nhiễm HIV, tỷ lệ đồng nhiễm HCV dao động 70–95%, còn viêm nang lông gặp ở ~20% bệnh nhân HIV. Với liệu pháp kháng retrovirus (ART) hiệu quả, RNA HIV huyết tương thường giảm xuống <50 bản sao/mL trong vòng 6 tháng sau khởi trị; khi thất bại hoặc nghi kháng thuốc, xét nghiệm kháng thuốc giúp tăng khả năng giảm tải lượng virus ngắn hạn ~0,5 log. Dự phòng tiên phát hoặc thứ phát PCP có thể ngừng khi bệnh nhân dùng ART duy trì ức chế tốt HIV (<50 bản sao/mL) và CD4+ >200/μL trong ít nhất 3 tháng. Về phòng ngừa ở nhóm nguy cơ cao, PrEP được cấp phép với phối hợp tenofovir–emtricitabine hoặc cabotegravir dạng tiêm tác dụng kéo dài."
+  }
+ ],
+ "points": [
+  {
+   "q": "Cơ sở của hầu hết xét nghiệm sàng lọc chẩn đoán nhiễm HIV và mục tiêu ức chế virus khi điều trị ART là gì?",
+   "a": "Các xét nghiệm sàng lọc dựa trên phát hiện kháng thể kháng HIV kết hợp nồng độ RNA HIV và kháng nguyên p24 trong huyết tương. Với ART hiệu quả, RNA HIV huyết tương thường giảm xuống <50 bản sao/mL trong vòng 6 tháng kể từ khi bắt đầu điều trị."
+  },
+  {
+   "q": "Khi nào có thể ngừng điều trị dự phòng tiên phát hoặc thứ phát đối với viêm phổi do Pneumocystis (PCP) ở bệnh nhân nhiễm HIV?",
+   "a": "Có thể ngừng dự phòng tiên phát hoặc thứ phát PCP ở bệnh nhân đang điều trị ART duy trì sự ức chế tốt HIV (<50 bản sao/mL) và có số lượng tế bào T CD4+ >200/μL trong ít nhất 3 tháng."
+  },
+  {
+   "q": "Những lựa chọn thuốc nào hiện được cấp phép cho điều trị dự phòng trước phơi nhiễm (PrEP) ở người có nguy cơ cao nhiễm HIV?",
+   "a": "Sự kết hợp giữa tenofovir và emtricitabine (đường uống) và công thức dạng tiêm tác dụng kéo dài của cabotegravir (có thể còn hiệu quả hơn nữa)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân nhiễm HIV bắt đầu điều trị ART phác đồ chuẩn. Trong hầu hết các trường hợp điều trị hiệu quả, nồng độ RNA HIV trong huyết tương được kỳ vọng giảm xuống dưới ngưỡng nào trong vòng 6 tháng?",
+   "o": [
+    "<10.000 bản sao/mL",
+    "<1.000 bản sao/mL",
+    "<50 bản sao/mL",
+    "<200 bản sao/mL"
+   ],
+   "a": 2,
+   "e": "Trong hầu hết các trường hợp liệu pháp kháng retrovirus hiệu quả, nồng độ RNA HIV huyết tương giảm xuống <50 bản sao/mL trong vòng 6 tháng kể từ khi bắt đầu điều trị.",
+   "ev": "Trong hầu hết các trường hợp liệu pháp kháng retrovirus hiệu quả, nồng độ RNA HIV trong huyết tương sẽ giảm xuống <50 bản sao/mL (<50 copies/mL) trong vòng 6 tháng kể từ khi bắt đầu điều trị."
+  },
+  {
+   "q": "Một bệnh nhân nhiễm HIV đang dùng ART kết hợp thuốc dự phòng PCP. Điều kiện nào sau đây cho phép ngừng dự phòng tiên phát hoặc thứ phát PCP một cách an toàn?",
+   "o": [
+    "CD4+ >100/μL trong 1 tháng bất kể tải lượng virus",
+    "Duy trì ức chế tốt HIV (<50 bản sao/mL) và CD4+ >200/μL trong ít nhất 3 tháng",
+    "Chỉ cần hết sốt và X-quang ngực bình thường sau 2 tuần",
+    "Kháng nguyên p24 âm tính một lần duy nhất"
+   ],
+   "a": 1,
+   "e": "Dự phòng tiên phát hoặc thứ phát PCP có thể ngừng khi dùng ART duy trì HIV <50 bản sao/mL và CD4+ >200/μL trong ít nhất 3 tháng.",
+   "ev": "Dự phòng tiên phát hoặc thứ phát đối với PCP có thể ngừng ở những bệnh nhân được điều trị bằng ART mà duy trì sự ức chế tốt HIV (<50 bản sao/mL [<50 copies/mL]) và số lượng tế bào T CD4+ >200/μL trong ít nhất 3 tháng."
+  },
+  {
+   "q": "Phân nhóm HIV-1 nào (thuộc nhóm M) phổ biến nhất trên toàn cầu, ước tính chiếm ~50% các ca nhiễm mới?",
+   "o": [
+    "Phân nhóm C",
+    "Phân nhóm B",
+    "Phân nhóm A",
+    "CRF01_AE"
+   ],
+   "a": 0,
+   "e": "Trong chín chủng chính gây hầu hết ca nhiễm HIV mới toàn cầu, các virus phân nhóm C (của nhóm M) là phổ biến nhất, chiếm ~50%.",
+   "ev": "Các virus phân nhóm C (của nhóm M) cho đến nay là dạng phổ biến nhất, có khả năng chiếm ~50%"
+  },
+  {
+   "q": "Một người có hành vi nguy cơ cao đến tư vấn điều trị dự phòng trước phơi nhiễm (PrEP). Hai phác đồ nào được đề cập là đã cấp phép cho PrEP?",
+   "o": [
+    "Tenofovir–emtricitabine hoặc cabotegravir dạng tiêm tác dụng kéo dài",
+    "Acyclovir hoặc valganciclovir đường uống",
+    "Nirmatrelvir–ritonavir hoặc remdesivir",
+    "IFN-α hoặc ribavirin"
+   ],
+   "a": 0,
+   "e": "Phối hợp tenofovir–emtricitabine và công thức tiêm tác dụng kéo dài của cabotegravir được cấp phép để điều trị dự phòng trước phơi nhiễm (PrEP).",
+   "ev": "Sự kết hợp giữa tenofovir và emtricitabine cũng được cấp phép để điều trị dự phòng trước phơi nhiễm ở những cá nhân có nguy cơ cao nhiễm HIV, cũng như một công thức dạng tiêm tác dụng kéo dài của cabotegravir có thể còn hiệu quả hơn nữa."
+  },
+  {
+   "q": "Trong số những người tiêm chích ma túy (IV drug users) nhiễm HIV, tỷ lệ đồng nhiễm virus viêm gan C (HCV) dao động trong khoảng nào?",
+   "o": [
+    "3–10%",
+    "20–25%",
+    "40–50%",
+    "70–95%"
+   ],
+   "a": 3,
+   "e": "Ở những người tiêm chích ma túy nhiễm HIV, tỷ lệ nhiễm HCV rất cao, dao động từ 70 đến 95%.",
+   "ev": "Trong số những người tiêm chích ma túy (IV drug users) nhiễm HIV, tỷ lệ nhiễm HCV dao động từ 70 đến 95%."
+  }
+ ],
+ "imgq": []
+}

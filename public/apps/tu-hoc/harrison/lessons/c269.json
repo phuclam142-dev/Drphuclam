@@ -1,0 +1,102 @@
+{
+ "ch": 269,
+ "section": 6,
+ "title_vi": "Bệnh cơ tim giãn",
+ "title_en": "Dilated Cardiomyopathies",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày các căn nguyên độc chất, chuyển hóa và thuốc điều trị ung thư gây bệnh cơ tim giãn (DCM).",
+  "Phân tích đặc điểm thời điểm khởi phát, dịch tễ học và lưu ý chẩn đoán hình ảnh ở bệnh cơ tim chu sinh (PPCM)."
+ ],
+ "read": [
+  {
+   "t": "Bệnh cơ tim giãn (DCM) đặc trưng bởi giảm chức năng tâm thu thất trái và thường kèm giãn buồng thất. Rượu là độc chất phổ biến nhất liên quan DCM mạn tính (tiêu thụ quá mức góp phần vào >10% ca suy tim). Sử dụng cần sa thường xuyên tăng nguy cơ rung nhĩ, nhồi máu cơ tim và đột quỵ; trong điều trị u tủy, carfilzomib có độc tính tim cao hơn bortezomib, còn lenalidomide và thalidomide có thể gây suy tim và thuyên tắc huyết khối tĩnh mạch."
+  },
+  {
+   "t": "Bệnh cơ tim chu sinh (PPCM) phát triển trong tam cá nguyệt cuối hoặc 5–6 tháng đầu sau sinh, phổ biến nhất trong 2 tuần đầu sau sinh (tỷ lệ 1:1000 đến 1:4000 ca sinh ở Hoa Kỳ). Nguy cơ PPCM cao gấp 4 lần ở phụ nữ da đen với khả năng hồi phục LVEF thấp hơn và chậm hơn. Siêu âm tim thường đủ để chẩn đoán; nếu chụp MRI tim thì không nên sử dụng gadolinium."
+  }
+ ],
+ "points": [
+  {
+   "q": "Độc chất nào phổ biến nhất liên quan đến DCM mạn tính và tác động của cần sa lên tim mạch là gì?",
+   "a": "Rượu là độc chất phổ biến nhất liên quan DCM mạn tính (tiêu thụ quá mức góp phần vào >10% ca suy tim). Sử dụng cần sa thường xuyên liên quan tăng nguy cơ rung nhĩ, nhồi máu cơ tim và đột quỵ ngay cả khi không có yếu tố nguy cơ khác."
+  },
+  {
+   "q": "Các thuốc điều trị đa u tủy nào có thể gây độc tính tim mạch và suy tim?",
+   "a": "Carfilzomib có độc tính trên tim cao hơn bortezomib; các thuốc điều hòa miễn dịch như lenalidomide và thalidomide có thể gây suy tim bên cạnh nguy cơ thuyên tắc huyết khối tĩnh mạch."
+  },
+  {
+   "q": "Thời điểm khởi phát, tỷ lệ mắc và sự khác biệt chủng tộc trong bệnh cơ tim chu sinh (PPCM)?",
+   "a": "PPCM phát triển trong tam cá nguyệt cuối hoặc trong vòng 5–6 tháng đầu sau sinh, hay gặp nhất trong 2 tuần đầu sau sinh (tỷ lệ 1:1000–1:4000 ca sinh tại Hoa Kỳ). Nguy cơ mắc PPCM cao gấp 4 lần ở phụ nữ da đen và sự hồi phục LVEF chậm hơn, ít khả năng hồi phục hoàn toàn hơn phụ nữ da trắng."
+  },
+  {
+   "q": "Lưu ý quan trọng khi chỉ định chụp cộng hưởng từ (MRI) tim ở bệnh nhân PPCM?",
+   "a": "Siêu âm tim thường đủ để chẩn đoán PPCM; trong trường hợp phức tạp có thể cân nhắc chụp MRI tim nhưng không nên sử dụng thuốc đối quang từ gadolinium."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Độc chất nào phổ biến nhất liên quan đến bệnh cơ tim giãn (DCM) mạn tính?",
+   "o": [
+    "Chì",
+    "Rượu",
+    "Thủy ngân",
+    "Paracetamol"
+   ],
+   "a": 1,
+   "e": "Rượu là độc chất hay gặp nhất liên quan DCM mạn tính và tiêu thụ quá mức có thể đóng góp vào >10% các trường hợp suy tim.",
+   "ev": "Rượu là độc chất phổ biến nhất liên quan đến DCM mạn tính. Mặc dù việc tiêu thụ quá mức có thể đóng góp vào >10% trường hợp suy tim"
+  },
+  {
+   "q": "Nhóm thuốc điều trị u tủy nào sau đây có thể gây suy tim bên cạnh nguy cơ thuyên tắc huyết khối tĩnh mạch?",
+   "o": [
+    "Lenalidomide và thalidomide",
+    "Amiodarone và lidocaine",
+    "Spironolactone và eplerenone",
+    "Dabigatran và apixaban"
+   ],
+   "a": 0,
+   "e": "Các thuốc điều hòa miễn dịch lenalidomide và thalidomide dùng cho bệnh u tủy có thể gây suy tim và thuyên tắc huyết khối tĩnh mạch.",
+   "ev": "Các phương pháp điều trị khác cho bệnh u tủy bao gồm các thuốc điều hòa miễn dịch gồm lenalidomide và thalidomide, có thể gây suy tim bên cạnh nguy cơ thuyên tắc huyết khối tĩnh mạch."
+  },
+  {
+   "q": "Bệnh cơ tim chu sinh (PPCM) phát triển phổ biến nhất vào thời điểm nào?",
+   "o": [
+    "Trong 3 tháng đầu thai kỳ",
+    "Sau khi ngừng cho con bú 2 năm",
+    "Trong vòng 2 tuần đầu sau sinh (trong khung từ tam cá nguyệt cuối đến 5–6 tháng sau sinh)",
+    "Trước khi thụ thai 6 tháng"
+   ],
+   "a": 2,
+   "e": "PPCM xuất hiện ở tam cá nguyệt cuối hoặc 5–6 tháng đầu sau sinh, trong đó phổ biến nhất là trong vòng 2 tuần đầu sau sinh.",
+   "ev": "Bệnh cơ tim chu sinh (peripartum cardiomyopathy - PPCM) phát triển trong tam cá nguyệt cuối hoặc trong vòng 5–6 tháng (5–6 months) đầu sau khi mang thai, phổ biến nhất là trong vòng 2 tuần (2 weeks) đầu sau sinh."
+  },
+  {
+   "q": "Nguy cơ mắc PPCM ở phụ nữ da đen so với phụ nữ da trắng là như thế nào?",
+   "o": [
+    "Cao gấp 4 lần, thời gian hồi phục LVEF lâu hơn và ít có khả năng hồi phục hơn",
+    "Tương đương nhau",
+    "Thấp hơn 2 lần",
+    "Chỉ gặp ở phụ nữ da trắng"
+   ],
+   "a": 0,
+   "e": "Phụ nữ da đen có nguy cơ mắc PPCM cao gấp 4 lần và tỷ lệ hồi phục LVEF bình thường kém hơn phụ nữ da trắng.",
+   "ev": "Nguy cơ mắc PPCM cao gấp 4 lần ở phụ nữ da đen, ở nhóm này sự hồi phục LVEF bình thường mất nhiều thời gian hơn và ít có khả năng hơn so với phụ nữ da trắng."
+  },
+  {
+   "q": "Về chẩn đoán hình ảnh ở bệnh nhân nghi ngờ PPCM, nhận định nào sau đây là đúng?",
+   "o": [
+    "Bắt buộc chụp MRI tim có tiêm gadolinium cho mọi bệnh nhân",
+    "Không thể chẩn đoán bằng siêu âm tim",
+    "Chụp cắt lớp vi tính mạch vành là phương pháp đầu tay",
+    "Siêu âm tim thường đủ để chẩn đoán; nếu chụp MRI tim thì không nên sử dụng gadolinium"
+   ],
+   "a": 3,
+   "e": "Siêu âm tim thường đủ chẩn đoán PPCM; MRI chỉ dùng cho ca phức tạp và tránh gadolinium.",
+   "ev": "Siêu âm tim thường là đủ để chẩn đoán, nhưng trong các trường hợp phức tạp, chụp cộng hưởng từ tim (MRI) có thể được xem xét, nhưng không nên sử dụng gadolinium."
+  }
+ ],
+ "imgq": []
+}

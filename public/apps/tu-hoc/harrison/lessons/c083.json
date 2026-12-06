@@ -1,0 +1,102 @@
+{
+ "ch": 83,
+ "section": 4,
+ "title_vi": "Các khối u ác tính của phổi",
+ "title_en": "Neoplasms of the Lung",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày gánh nặng dịch tễ học ung thư phổi, vai trò sàng lọc bằng CT hàng năm và nguyên tắc sinh thiết xác định giai đoạn.",
+  "Phân biệt biến đổi phân tử (TP53/RB1 trong SCLC, BRAF trong NSCLC), phân loại giai đoạn và chiến lược điều trị theo từng giai đoạn."
+ ],
+ "read": [
+  {
+   "t": "Năm 2020 có hơn 2,2 triệu người được chẩn đoán ung thư phổi toàn cầu (đứng thứ hai về tần suất) và 1,8 triệu ca tử vong (nguyên nhân gây tử vong do ung thư hàng đầu thế giới). Thuốc lá là nguyên nhân hàng đầu, trong khi chụp CT sàng lọc hàng năm đã được xác thực giúp phát hiện sớm ở quần thể nguy cơ cao (thường gặp tổn thương 'kính mờ' GGO). Nếu hình ảnh gợi ý di căn xa, ưu tiên sinh thiết vị trí di căn xa để vừa chẩn đoán mô học vừa xác nhận giai đoạn."
+  },
+  {
+   "t": "Về sinh học phân tử, gần 90% ung thư phổi tế bào nhỏ (SCLC) mang đột biến TP53 và RB1, còn đột biến sinh ung BRAF gặp ở ~2% NSCLC. Khối u >7 cm hoặc xâm lấn thành ngực/đường thở trong vòng 2 cm từ carina kèm hạch rốn phổi (không N2) xếp giai đoạn IIIA T3N1; hóa trị bổ trợ áp dụng tốt nhất ở NSCLC giai đoạn II–III đã cắt bỏ (và một số ca IB chọn lọc). Cần theo dõi sát vì tỷ lệ mới mắc khối u nguyên phát thứ hai ở phổi là 5% mỗi bệnh nhân mỗi năm; SCLC tái phát >3 tháng sau điều trị đầu được xem là nhạy cảm hóa trị."
+  }
+ ],
+ "points": [
+  {
+   "q": "Gánh nặng dịch tễ toàn cầu của ung thư phổi và nguyên tắc chọn vị trí sinh thiết khi nghi di căn?",
+   "a": "Năm 2020 có >2,2 triệu ca mắc mới (đứng thứ 2) và 1,8 triệu ca tử vong (hàng đầu thế giới); khi hình ảnh nghi ngờ di căn xa, ưu tiên sinh thiết tổn thương di căn xa để vừa chẩn đoán mô học vừa xác định giai đoạn."
+  },
+  {
+   "q": "Đặc điểm đột biến gen nổi bật của ung thư phổi tế bào nhỏ (SCLC) và tần suất BRAF trong NSCLC?",
+   "a": "Gần 90% SCLC mang đột biến ở TP53 và RB1; đột biến sinh ung BRAF quan sát thấy ở ~2% bệnh nhân NSCLC."
+  },
+  {
+   "q": "Chỉ định hóa trị bổ trợ trong NSCLC đã phẫu thuật và tiêu chuẩn xếp giai đoạn IIIA T3N1?",
+   "a": "Hóa trị bổ trợ tốt nhất ở NSCLC giai đoạn II hoặc III đã cắt bỏ (lợi ích tiềm năng ở một số ca IB); khối u >7 cm hoặc xâm lấn thành ngực/đường thở trong vòng 2 cm từ carina có hạch rốn phổi (không N2) xếp giai đoạn IIIA T3N1."
+  },
+  {
+   "q": "Tần suất khối u nguyên phát thứ hai ở phổi sau điều trị và định nghĩa SCLC nhạy cảm hóa trị?",
+   "a": "Tỷ lệ mới mắc khối u nguyên phát thứ hai ở phổi cao tới 5% mỗi bệnh nhân mỗi năm; SCLC được coi là nhạy cảm với hóa trị nếu tái phát >3 tháng sau đợt điều trị ban đầu."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khi hình ảnh học gợi ý ung thư phổi có tổn thương di căn xa, vị trí sinh thiết nào được ưu tiên nhất?",
+   "o": [
+    "Sinh thiết vị trí tổn thương di căn xa để vừa chẩn đoán mô học vừa xác nhận giai đoạn",
+    "Luôn ưu tiên sinh thiết khối u phổi nguyên phát trước",
+    "Chỉ xét nghiệm đờm mà không cần sinh thiết mô",
+    "Phẫu thuật cắt thùy phổi ngay để xếp giai đoạn"
+   ],
+   "a": 0,
+   "e": "Sinh thiết tổn thương di căn xa được ưu tiên vì vừa xác định được mô bệnh học vừa khẳng định giai đoạn di căn (M1).",
+   "ev": "Nếu chẩn đoán hình ảnh đáng lo ngại về bệnh di căn, sinh thiết một vị trí tổn thương di căn xa được ưu tiên để vừa chẩn đoán mô học đồng thời vừa xác nhận giai đoạn."
+  },
+  {
+   "q": "Gần 90% trường hợp ung thư phổi tế bào nhỏ (SCLC) mang đột biến ở cặp gen nào?",
+   "o": [
+    "BRAF và KRAS",
+    "TP53 và RB1",
+    "APC và MET",
+    "BRCA1 và HER2"
+   ],
+   "a": 1,
+   "e": "Gần 90% SCLC mang đột biến mất chức năng ở hai gen đè nén khối u TP53 và RB1.",
+   "ev": "Gần 90% SCLC mang các đột biến trong TP53 và RB1."
+  },
+  {
+   "q": "Hóa trị bổ trợ sau phẫu thuật cắt bỏ khối u trong ung thư phổi không tế bào nhỏ (NSCLC) được áp dụng tốt nhất cho giai đoạn nào?",
+   "o": [
+    "Giai đoạn II hoặc III đã cắt bỏ (và nhóm IB chọn lọc)",
+    "Chỉ giai đoạn IA có nốt kính mờ",
+    "Chỉ giai đoạn IV có tràn dịch màng phổi",
+    "Không có vai trò của hóa trị bổ trợ sau phẫu thuật"
+   ],
+   "a": 0,
+   "e": "Dữ liệu ủng hộ hóa trị bổ trợ tốt nhất ở NSCLC giai đoạn II hoặc III đã phẫu thuật cắt bỏ, kèm lợi ích tiềm năng ở một nhóm giai đoạn IB chọn lọc.",
+   "ev": "Những dữ liệu này gợi ý rằng hóa trị bổ trợ được áp dụng tốt nhất ở những bệnh nhân mắc NSCLC giai đoạn II hoặc III đã được phẫu thuật cắt bỏ, với lợi ích tiềm năng cho một nhóm bệnh nhân giai đoạn IB được chọn lọc."
+  },
+  {
+   "q": "Tỷ lệ mới mắc khối u nguyên phát thứ hai ở phổi cần theo dõi chặt chẽ ở bệnh nhân đã điều trị là bao nhiêu?",
+   "o": [
+    "0,5% mỗi năm",
+    "50% trong năm đầu",
+    "25% mỗi tháng",
+    "5% mỗi bệnh nhân mỗi năm"
+   ],
+   "a": 3,
+   "e": "Theo dõi chặt chẽ được chỉ định do tỷ lệ mới mắc khối u nguyên phát thứ hai ở phổi là 5% mỗi bệnh nhân mỗi năm.",
+   "ev": "Theo dõi chặt chẽ những bệnh nhân này được chỉ định do tỷ lệ mới mắc cao của khối u nguyên phát thứ hai ở phổi (5% mỗi bệnh nhân mỗi năm)."
+  },
+  {
+   "q": "Bệnh nhân ung thư phổi tế bào nhỏ (SCLC) được coi là nhạy cảm với hóa trị khi tái phát sau đợt điều trị ban đầu bao lâu?",
+   "o": [
+    "Trong vòng 2 tuần",
+    "Chỉ khi >5 năm",
+    ">3 tháng (>3 months)",
+    "Dưới 1 tháng"
+   ],
+   "a": 2,
+   "e": "SCLC tái phát >3 tháng sau đợt điều trị ban đầu được xem là nhạy cảm với hóa trị và có sống còn toàn bộ tốt hơn đôi chút.",
+   "ev": "Bệnh nhân được cho là mắc bệnh nhạy cảm với hóa trị nếu họ tái phát >3 tháng (>3 months) sau đợt điều trị ban đầu và được cho là có thời gian sống còn toàn bộ tốt hơn đôi chút."
+  }
+ ],
+ "imgq": []
+}

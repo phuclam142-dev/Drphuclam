@@ -1,0 +1,98 @@
+{
+ "ch": 154,
+ "section": 5,
+ "title_vi": "Nhiễm trùng do Enterococcus",
+ "title_en": "Enterococcal Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được tỷ lệ đề kháng của Enterococcus faecium tại các bệnh viện cấp tính và cơ sở chăm sóc dài hạn ở Hoa Kỳ.",
+  "Trình bày vị trí của linezolid, vancomycin và gentamicin tiêm nội tủy mạc trong điều trị nhiễm khuẩn enterococci."
+ ],
+ "read": [
+  {
+   "t": "Enterococci (cầu khuẩn đường ruột) từ lâu được biết đến như tác nhân gây bệnh tiềm tàng và hiện nổi bật là nguyên nhân quan trọng gây nhiễm trùng bệnh viện. Đáng lo ngại, tỷ lệ đề kháng ở Enterococcus faecium dao động từ 50–70% tại các bệnh viện chăm sóc cấp tính ở Hoa Kỳ và lên tới 80% tại các cơ sở chăm sóc dài hạn."
+  },
+  {
+   "t": "Việc điều trị nhiễm trùng enterococci tại tuyến tiền liệt gặp khó khăn do các thuốc hoạt lực mạnh nhất (aminopenicillin và glycopeptide) thấm kém vào mô tuyến tiền liệt. Đối với Enterococcus kháng vancomycin (VRE), linezolid là thuốc duy nhất được FDA phê duyệt điều trị (Bảng 154-2); trong khi với các chủng còn nhạy β-lactam, vancomycin chỉ là lựa chọn thay thế khi bệnh nhân dị ứng hoặc gặp độc tính mà không thể giải mẫn cảm."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ đề kháng của Enterococcus faecium tại các cơ sở y tế ở Hoa Kỳ là bao nhiêu?",
+   "a": "Dao động từ 50–70% tại các bệnh viện chăm sóc cấp tính ở Hoa Kỳ và lên tới 80% tại các cơ sở chăm sóc dài hạn."
+  },
+  {
+   "q": "Thuốc nào là lựa chọn duy nhất được FDA phê duyệt để điều trị nhiễm trùng do VRE (theo Bảng 154-2)?",
+   "a": "Linezolid."
+  },
+  {
+   "q": "Vì sao nhiễm trùng tuyến tiền liệt do enterococci khó điều trị và khi nào dùng vancomycin thay thế β-lactam?",
+   "a": "Aminopenicillin và glycopeptide thấm kém vào mô tuyến tiền liệt; vancomycin chỉ khuyến cáo thay thế β-lactam khi dị ứng hoặc độc tính kèm không có khả năng giải mẫn cảm."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tỷ lệ đề kháng ghi nhận ở Enterococcus faecium tại các bệnh viện chăm sóc cấp tính và cơ sở chăm sóc dài hạn ở Hoa Kỳ lần lượt là bao nhiêu?",
+   "o": [
+    "10–20% và 30%",
+    "5–10% và 15%",
+    "50–70% và lên tới 80%",
+    "95–100% ở cả hai nơi"
+   ],
+   "a": 2,
+   "e": "Tỷ lệ ở E. faecium dao động từ 50–70% tại các bệnh viện chăm sóc cấp tính ở Hoa Kỳ đến lên tới 80% tại các cơ sở chăm sóc dài hạn.",
+   "ev": "faecium dao động từ 50–70% tại các bệnh viện chăm sóc cấp tính ở Hoa Kỳ đến lên tới 80% tại các cơ sở chăm sóc dài hạn."
+  },
+  {
+   "q": "Thuốc nào được nêu là thuốc duy nhất được FDA phê duyệt để điều trị nhiễm trùng do Enterococcus kháng vancomycin (VRE)?",
+   "o": [
+    "Gentamicin",
+    "Nitrofurantoin",
+    "Cefotaxime",
+    "Linezolid"
+   ],
+   "a": 3,
+   "e": "Theo Bảng 154-2 trong chương, linezolid là thuốc duy nhất được FDA phê duyệt để điều trị nhiễm trùng do VRE.",
+   "ev": "Linezolid là thuốc duy nhất được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) phê duyệt để điều trị nhiễm trùng do VRE (Bảng 154-2)."
+  },
+  {
+   "q": "Vì sao các nhiễm trùng tuyến tiền liệt do enterococci thường khó điều trị?",
+   "o": [
+    "Vì aminopenicillin và glycopeptide thấm kém vào mô tuyến tiền liệt",
+    "Do enterococci không bao giờ nhạy cảm với bất kỳ kháng sinh nào",
+    "Vì tuyến tiền liệt phá hủy toàn bộ kháng sinh nhóm oxazolidinone",
+    "Do pH nước tiểu luôn bất hoạt thuốc đường tĩnh mạch"
+   ],
+   "a": 0,
+   "e": "Những thuốc có hoạt lực mạnh nhất chống enterococci (aminopenicillin và glycopeptide) thấm kém vào mô tuyến tiền liệt.",
+   "ev": "Các nhiễm trùng này có thể khó điều trị vì những thuốc có hoạt lực mạnh nhất chống lại enterococci (tức là aminopenicillin và glycopeptide) thấm kém vào mô tuyến tiền liệt."
+  },
+  {
+   "q": "Khi nào vancomycin được khuyến cáo như lựa chọn thay thế cho các thuốc β-lactam trong nhiễm trùng enterococci?",
+   "o": [
+    "Bất cứ khi nào bệnh nhân bị nhiễm khuẩn tiết niệu không biến chứng",
+    "Trong trường hợp dị ứng hoặc độc tính với β-lactam kèm không có khả năng giải mẫn cảm",
+    "Luôn ưu tiên hàng đầu trước ampicillin ở mọi bệnh nhân",
+    "Khi kết hợp với nitrofurantoin điều trị viêm nội tâm mạc"
+   ],
+   "a": 1,
+   "e": "Vancomycin chỉ được khuyến cáo thay thế cho các thuốc β-lactam khi có dị ứng hoặc độc tính và không có khả năng giải mẫn cảm.",
+   "ev": "ᵈVancomycin chỉ được khuyến cáo như một lựa chọn thay thế cho các thuốc β-lactam trong trường hợp dị ứng hoặc độc tính kèm không có khả năng giải mẫn cảm."
+  },
+  {
+   "q": "Điều kiện và liều lượng khi sử dụng gentamicin tiêm nội tủy mạc trong nhiễm trùng hệ thần kinh trung ương do enterococci là gì?",
+   "o": [
+    "Liều 2–10 mg/ngày nếu không phát hiện kháng mức độ cao",
+    "Liều 100 mg/ngày bất kể mức độ đề kháng",
+    "Liều 50 mg/ngày phối hợp rifampin đơn độc",
+    "Chỉ dùng khi đã phát hiện kháng aminoglycoside mức độ cao"
+   ],
+   "a": 0,
+   "e": "Gentamicin tiêm nội tủy mạc với liều 2–10 mg/ngày được cân nhắc nếu chủng không có kháng mức độ cao.",
+   "ev": "ᵍGentamicin tiêm nội tủy mạc (2–10 mg/ngày) nếu không phát hiện kháng mức độ cao."
+  }
+ ],
+ "imgq": []
+}

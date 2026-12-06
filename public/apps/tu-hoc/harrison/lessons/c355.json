@@ -1,0 +1,102 @@
+{
+ "ch": 355,
+ "section": 10,
+ "title_vi": "Xơ gan và các biến chứng",
+ "title_en": "Cirrhosis and Its Complications",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt các nguyên nhân ứ mật mạn gây xơ gan (PBC, PSC) và ba biến chứng chính của tăng áp lực tĩnh mạch cửa.",
+  "Nắm vững chẩn đoán và xử trí các biến chứng đe dọa tính mạng của xơ gan: xuất huyết giãn vỡ tĩnh mạch (tỷ lệ tử vong, kháng sinh dự phòng), cổ trướng (SAAG, lợi tiểu), viêm phúc mạc nhiễm khuẩn tự phát (SBP) và bệnh não gan."
+ ],
+ "read": [
+  {
+   "t": "Xơ gan do nhiều nguyên nhân như rượu, viêm gan virus B/C, AIH, MASLD và các hội chứng ứ mật mạn tính (viêm đường mật ứ mật nguyên phát PBC ưu thế ở nữ ~50 tuổi điều trị bằng acid ursodeoxycholic [UDCA] giúp làm chậm tiến triển; và viêm xơ đường mật nguyên phát PSC cần chẩn đoán bằng chụp đường mật khi AMA âm tính kèm ứ mật). Ba biến chứng chính của tăng áp lực tĩnh mạch cửa là giãn vỡ tĩnh mạch dạ dày-thực quản kèm xuất huyết (tỷ lệ tử vong 20–30% mỗi đợt chảy máu; cần kháng sinh dự phòng như ceftriaxone trước khi nội soi), cổ trướng và cường lách."
+  },
+  {
+   "t": "Trong đánh giá cổ trướng, độ chênh albumin huyết thanh - dịch cổ trướng (SAAG) >1,1 g/dL chỉ điểm nguyên nhân do tăng áp lực tĩnh mạch cửa (như xơ gan). Điều trị cổ trướng kinh điển khởi đầu bằng spironolactone 100 mg/ngày có thể phối hợp furosemide 40 mg/ngày (tối đa lần lượt 400 mg và 160 mg/ngày). Viêm phúc mạc nhiễm khuẩn tự phát (SBP) được xác định khi số lượng bạch cầu đa nhân trung tính tuyệt đối trong dịch cổ trướng >250/μL. Với bệnh não gan (có thể gặp tới 20% sau làm TIPS), trụ cột điều trị là lactulose (disaccharide không hấp thu giúp acid hóa đại tràng) nhằm đạt mục tiêu đi ngoài 2–3 lần phân mềm mỗi ngày."
+  }
+ ],
+ "points": [
+  {
+   "q": "Ý nghĩa của chỉ số SAAG >1,1 g/dL trong tiếp cận bệnh nhân cổ trướng là gì?",
+   "a": "SAAG (albumin huyết thanh trừ albumin dịch cổ trướng) >1,1 g/dL cho thấy cổ trướng rất có thể do tăng áp lực tĩnh mạch cửa (thường gặp nhất là xơ gan)."
+  },
+  {
+   "q": "Tiêu chuẩn chẩn đoán viêm phúc mạc nhiễm khuẩn tự phát (SBP) trên xét nghiệm dịch cổ trướng là gì?",
+   "a": "Số lượng bạch cầu đa nhân trung tính tuyệt đối trong dịch cổ trướng >250/μL."
+  },
+  {
+   "q": "Phác đồ lợi tiểu khởi đầu và liều tối đa trong điều trị cổ trướng do xơ gan?",
+   "a": "Khởi đầu spironolactone 100 mg/ngày (có thể thêm furosemide 40 mg/ngày nếu có phù ngoại vi); tăng dần tối đa đến spironolactone 400 mg/ngày và furosemide 160 mg/ngày."
+  },
+  {
+   "q": "Trụ cột điều trị bệnh não gan và mục tiêu lâm sàng của thuốc là gì?",
+   "a": "Lactulose (disaccharide không hấp thu gây acid hóa đại tràng), với mục tiêu lâm sàng là kích thích đi ngoài 2–3 lần phân mềm mỗi ngày."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân xơ gan có cổ trướng lượng vừa được chọc dò dịch màng bụng. Kết quả nào sau đây khẳng định chẩn đoán viêm phúc mạc nhiễm khuẩn tự phát (SBP)?",
+   "o": [
+    "Số lượng bạch cầu đa nhân trung tính tuyệt đối trong dịch cổ trướng >250/μL",
+    "Chỉ số SAAG <1,1 g/dL",
+    "Protein dịch cổ trướng >3,5 g/dL",
+    "Nồng độ amylase dịch cổ trướng >100 U/L"
+   ],
+   "a": 0,
+   "e": "Chẩn đoán SBP được xác định khi mẫu dịch cổ trướng có số lượng bạch cầu trung tính tuyệt đối >250/μL.",
+   "ev": "Chẩn đoán SBP được xác định khi mẫu dịch có số lượng bạch cầu trung tính tuyệt đối >250/μL."
+  },
+  {
+   "q": "Xét nghiệm dịch cổ trướng cho thấy albumin huyết thanh là 3,0 g/dL và albumin dịch cổ trướng là 1,2 g/dL (SAAG = 1,8 g/dL). Kết quả này gợi ý nguyên nhân nào?",
+   "o": [
+    "Lao màng bụng",
+    "Ung thư di căn màng bụng",
+    "Viêm tụy cấp gây cổ trướng",
+    "Tăng áp lực tĩnh mạch cửa (như xơ gan)"
+   ],
+   "a": 3,
+   "e": "Khi SAAG >1,1 g/dL, nguyên nhân cổ trướng rất có thể do tăng áp lực tĩnh mạch cửa, thường gặp trong xơ gan.",
+   "ev": "Khi SAAG >1.1 g/dL, nguyên nhân của cổ trướng rất có thể là do tăng áp lực tĩnh mạch cửa; điều này thường gặp trong bệnh cảnh xơ gan."
+  },
+  {
+   "q": "Khi điều trị cổ trướng do xơ gan bằng thuốc lợi tiểu, phác đồ khởi đầu và liều tối đa theo khuyến cáo truyền thống là bao nhiêu?",
+   "o": [
+    "Khởi đầu spironolactone 100 mg/ngày ± furosemide 40 mg/ngày; tối đa 400 mg/ngày và 160 mg/ngày",
+    "Khởi đầu furosemide 160 mg/ngày đơn độc; tối đa 400 mg/ngày",
+    "Khởi đầu spironolactone 25 mg/ngày; tối đa 100 mg/ngày",
+    "Khởi đầu hydrochlorothiazide 50 mg/ngày phối hợp mannitol tĩnh mạch"
+   ],
+   "a": 0,
+   "e": "Spironolactone bắt đầu 100 mg/ngày, có thể thêm furosemide 40 mg/ngày (nhất là khi có phù ngoại vi); tăng dần tối đa spironolactone 400 mg/ngày và furosemide 160 mg/ngày.",
+   "ev": "Theo truyền thống, spironolactone được bắt đầu với liều duy nhất 100 mg/d, và furosemide có thể được thêm vào ở liều 40 mg/d, đặc biệt ở những bệnh nhân có phù ngoại vi. || Nếu sự tuân thủ được xác nhận và dịch cổ trướng không được huy động, nên tăng liều dần dần spironolactone lên mức tối đa là 400 mg/d và furosemide lên 160 mg/d."
+  },
+  {
+   "q": "Mục tiêu lâm sàng khi sử dụng lactulose để điều trị bệnh não gan ở bệnh nhân xơ gan là gì?",
+   "o": [
+    "Gây tiêu chảy lỏng 8–10 lần/ngày để thải trừ hoàn toàn vi khuẩn ruột",
+    "Duy trì táo bón nhẹ để giảm mất nước và điện giải",
+    "Kích thích đi ngoài 2 đến 3 lần phân mềm mỗi ngày",
+    "Kiềm hóa pH đại tràng lên trên 8,0"
+   ],
+   "a": 2,
+   "e": "Lactulose giúp acid hóa đại tràng; mục tiêu điều trị là kích thích đi ngoài 2–3 lần phân mềm mỗi ngày.",
+   "ev": "Mục tiêu của điều trị bằng lactulose là kích thích đi ngoài hai đến ba lần phân mềm mỗi ngày."
+  },
+  {
+   "q": "Mỗi đợt xuất huyết tiêu hóa do giãn vỡ tĩnh mạch thực quản ở bệnh nhân xơ gan đi kèm với tỷ lệ tử vong là bao nhiêu và biện pháp dự phòng nhiễm trùng nào cần làm trước nội soi?",
+   "o": [
+    "Tỷ lệ tử vong 1–2%; không cần kháng sinh dự phòng",
+    "Tỷ lệ tử vong 20–30%; bắt đầu kháng sinh dự phòng (thường là ceftriaxone) trước khi nội soi",
+    "Tỷ lệ tử vong 5–8%; chỉ dùng kháng sinh nếu có sốt cao",
+    "Tỷ lệ tử vong >80%; chỉ dùng vancomycin uống sau nội soi"
+   ],
+   "a": 1,
+   "e": "Xuất huyết do giãn vỡ tĩnh mạch thực quản có tỷ lệ tử vong 20–30% cho mỗi đợt chảy máu; kháng sinh dự phòng (thường với ceftriaxone) được bắt đầu trước khi nội soi.",
+   "ev": "Giãn tĩnh mạch thực quản (Esophageal Varices) Xuất huyết do giãn vỡ tĩnh mạch là một vấn đề đe dọa tính mạng ngay tức thì với tỷ lệ tử vong 20– 30% liên quan đến mỗi đợt chảy máu. || Kháng sinh dự phòng, thường dùng với ceftriaxone, được bắt đầu trước khi nội soi"
+  }
+ ],
+ "imgq": []
+}

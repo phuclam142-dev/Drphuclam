@@ -1,0 +1,102 @@
+{
+ "ch": 73,
+ "section": 4,
+ "title_vi": "Tiếp cận bệnh nhân ung thư",
+ "title_en": "Approach to the Patient with Cancer",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày các chỉ số dịch tễ học, nguy cơ trọn đời và xu hướng tử vong liên quan đến bệnh ung thư.",
+  "Áp dụng nguyên tắc chẩn đoán xác định, xếp giai đoạn TNM và tiếp cận đa chuyên khoa kết hợp chăm sóc tâm lý cho bệnh nhân ung thư."
+ ],
+ "read": [
+  {
+   "t": "Các kỹ thuật điều trị hiện nay (phẫu thuật, xạ trị, hóa trị và liệu pháp sinh học) mang lại hiệu quả chữa khỏi cho gần 2 trong số 3 bệnh nhân được chẩn đoán ung thư. Trên toàn cầu, ung thư phổi là bệnh ung thư phổ biến nhất và cũng là nguyên nhân gây tử vong do ung thư hàng đầu. Nguy cơ phát triển ung thư trong suốt cuộc đời là 40,5% ở nam giới và 38,9% ở nữ giới; tại Hoa Kỳ, tử vong do bệnh tim đã giảm 45% kể từ năm 1950."
+  },
+  {
+   "t": "Lý tưởng nhất là khối u được phát hiện trước khi có triệu chứng hoặc qua sàng lọc. Chẩn đoán xác định bằng mô bệnh học là bắt buộc và đôi khi cần sinh thiết lại; xếp giai đoạn giải phẫu bệnh đánh giá mô học toàn bộ mô phẫu thuật và phân chia theo hệ thống TNM (đôi khi kèm độ mô học G) thành các giai đoạn I–IV. Bên cạnh phối hợp đa chuyên khoa và chú ý gen chuyển hóa thuốc của vật chủ, cần sàng lọc trầm cảm vì tỷ lệ mắc ở bệnh nhân ung thư vào khoảng 25%."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ chữa khỏi chung và nguy cơ mắc ung thư trọn đời theo giới tính là bao nhiêu?",
+   "a": "Các phương pháp điều trị hiện nay chữa khỏi gần 2/3 bệnh nhân ung thư; nguy cơ mắc ung thư trọn đời ở nam giới là 40,5% và ở nữ giới là 38,9%."
+  },
+  {
+   "q": "Xếp giai đoạn TNM và xếp giai đoạn giải phẫu bệnh khác nhau ở điểm nào?",
+   "a": "Xếp giai đoạn giải phẫu bệnh dựa trên kiểm tra mô bệnh học toàn bộ các mô được lấy bỏ trong phẫu thuật, còn các hoán vị T, N, M (đôi khi kèm độ mô học G) phân chia bệnh thành các giai đoạn từ I đến IV."
+  },
+  {
+   "q": "Tỷ lệ trầm cảm và ý nghĩa của mốc sống sót 5 năm không tái phát ở bệnh nhân ung thư?",
+   "a": "Tỷ lệ trầm cảm ở bệnh nhân ung thư nói chung khoảng 25% (cao hơn ở người suy nhược nặng); với nhiều loại ung thư, sống sót 5 năm không tái phát tương đương với chữa khỏi bệnh."
+  },
+  {
+   "q": "Tiên lượng của ung thư tụy mới phát hiện được so sánh với bệnh lý tim mạch nào?",
+   "a": "Tiên lượng của người mới phát hiện ung thư tụy tương đương bệnh nhân hẹp van động mạch chủ xuất hiện triệu chứng suy tim sung huyết đầu tiên, với thời gian sống thêm trung vị khoảng 8 tháng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo Harrison, nguy cơ phát triển ung thư trong suốt cuộc đời của nam giới và nữ giới lần lượt là bao nhiêu?",
+   "o": [
+    "Nam 40,5% và nữ 38,9%",
+    "Nam 25,5% và nữ 22,9%",
+    "Nam 52,0% và nữ 48,0%",
+    "Nam 33,3% và nữ 31,5%"
+   ],
+   "a": 0,
+   "e": "Nam giới có nguy cơ trọn đời phát triển ung thư là 40,5% và nữ giới là 38,9%.",
+   "ev": "Nhìn chung, nam giới có nguy cơ 40.5% phát triển ung thư vào một thời điểm nào đó trong suốt cuộc đời của họ; nữ giới có nguy cơ trọn đời là 38.9%."
+  },
+  {
+   "q": "Bệnh ung thư nào vừa phổ biến nhất vừa là nguyên nhân gây tử vong do ung thư phổ biến nhất trên thế giới?",
+   "o": [
+    "Ung thư đại trực tràng",
+    "Ung thư tuyến tiền liệt",
+    "Ung thư gan",
+    "Ung thư phổi"
+   ],
+   "a": 3,
+   "e": "Trên phạm vi toàn cầu, ung thư phổi đứng đầu cả về tỷ lệ mắc lẫn nguyên nhân tử vong do ung thư.",
+   "ev": "Ung thư phổi là bệnh ung thư phổ biến nhất và là nguyên nhân gây tử vong do ung thư phổ biến nhất trên thế giới."
+  },
+  {
+   "q": "Tỷ lệ hiện mắc trầm cảm chung ở bệnh nhân ung thư vào khoảng bao nhiêu?",
+   "o": [
+    "~5%",
+    "~25%",
+    "~10%",
+    "~63%"
+   ],
+   "a": 1,
+   "e": "Khoảng 25% bệnh nhân ung thư nói chung mắc trầm cảm, và tỷ lệ này có thể cao hơn ở bệnh nhân suy nhược nặng.",
+   "ev": "Tỷ lệ mắc trầm cảm ở bệnh nhân ung thư nói chung là ~25% và có thể cao hơn ở những bệnh nhân bị suy nhược nặng hơn."
+  },
+  {
+   "q": "Thời gian sống thêm trung vị của bệnh nhân vừa được phát hiện mắc ung thư tụy là khoảng bao lâu?",
+   "o": [
+    "~8 tháng",
+    "~2 tháng",
+    "~24 tháng",
+    "~60 tháng"
+   ],
+   "a": 0,
+   "e": "Ung thư tụy mới phát hiện có tiên lượng xấu với thời gian sống thêm trung vị khoảng 8 tháng, tương đương hẹp van động mạch chủ bắt đầu có suy tim sung huyết.",
+   "ev": "Tiên lượng của một người vừa được phát hiện mắc ung thư tụy cũng giống như tiên lượng của một người bị hẹp van động mạch chủ xuất hiện các triệu chứng đầu tiên của suy tim sung huyết (thời gian sống thêm trung vị, ~8 tháng)."
+  },
+  {
+   "q": "Nhận định nào sau đây ĐÚNG về tiếp cận điều trị và đánh giá bệnh nhân ung thư?",
+   "o": [
+    "Các kỹ thuật điều trị hiện nay chỉ chữa khỏi được dưới 1/3 số bệnh nhân ung thư",
+    "Các gen chuyển hóa thuốc của vật chủ không ảnh hưởng đến an toàn và hiệu quả điều trị",
+    "Tử vong do bệnh tim tại Hoa Kỳ đã giảm 45% kể từ năm 1950",
+    "Xếp giai đoạn giải phẫu bệnh chỉ dựa vào hình ảnh học mà không cần mô bệnh học"
+   ],
+   "a": 2,
+   "e": "Tại Hoa Kỳ, tử vong do bệnh tim đã giảm 45% từ năm 1950; gần 2/3 bệnh nhân ung thư hiện được chữa khỏi và gen chuyển hóa thuốc ảnh hưởng tới độc tính lẫn hiệu quả điều trị.",
+   "ev": "Tử vong do bệnh tim đã giảm 45% tại Hoa Kỳ kể từ năm 1950 và tiếp tục giảm."
+  }
+ ],
+ "imgq": []
+}

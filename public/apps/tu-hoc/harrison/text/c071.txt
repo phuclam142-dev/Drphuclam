@@ -1,0 +1,654 @@
+# Chương 71: Các nguyên lý dược lý lâm sàng (Princip
+Phần 3: Dược lý học (Pharmacology)
+Chương 71: Các nguyên lý dược lý lâm sàng (Principles of Clinical
+Pharmacology)
+71 Các nguyên lý dược lý lâm sàng (Principles of Clinical Pharmacology)
+Dan Roden
+Thuốc là nền tảng của các phương pháp điều trị hiện đại. Mặc dù vậy, cả những người cung cấp
+dịch vụ chăm sóc sức khỏe và cộng đồng đều nhận thấy rõ rằng kết quả điều trị bằng thuốc có sự
+dao động rất lớn giữa các cá thể. Mặc dù sự biến thiên này từng được coi là một yếu tố không thể
+dự đoán trước, và do đó là không thể tránh khỏi, đi kèm với liệu pháp dùng thuốc, nhưng thực tế
+không phải như vậy. Thuốc tương tác với các phân tử đích đặc hiệu để tạo ra các tác dụng có lợi và có hại. Chuỗi sự kiện
+diễn ra giữa việc sử dụng một thuốc và việc tạo ra các tác dụng này trong cơ thể có thể được chia
+thành hai thành phần, cả hai đều góp phần vào sự biến thiên trong các tác động của thuốc. Thành
+phần thứ nhất bao gồm các quá trình quyết định sự phân phối thuốc đến, và loại bỏ thuốc khỏi, các
+phân tử đích. Mô tả về mối quan hệ giữa nồng độ thuốc và thời gian thu được từ đó được gọi là
+dược động học (pharmacokinetics). Thành phần thứ hai của sự biến thiên trong tác động của thuốc
+bao gồm các quá trình quyết định sự biến thiên trong các tác động của thuốc độc lập với sự biến
+thiên trong việc phân phối thuốc đến các vị trí tác động hiệu ứng. Mô tả về mối quan hệ giữa nồng
+độ thuốc và tác dụng này được gọi là dược lực học (pharmacodynamics). Chương này mô tả cách
+các quá trình này có thể được phân tích đối với bất kỳ thuốc nào, và trình bày các ví dụ từ nhiều
+lĩnh vực điều trị khác nhau, mỗi lĩnh vực đều được đề cập chi tiết hơn trong các chương khác. Hai mục tiêu quan trọng của dược lý lâm sàng là (1) đưa ra mô tả về các điều kiện mà theo đó tác
+động của thuốc có sự biến thiên giữa các đối tượng người; và (2) xác định các cơ chế làm nền tảng
+cho sự biến thiên này, với mục tiêu cải thiện điều trị bằng các thuốc hiện có cũng như chỉ ra các cơ
+chế mà việc nhắm đích bằng các thuốc mới có thể đem lại hiệu quả trong điều trị bệnh ở người. Quy
+trình phát triển thuốc được mô tả ngắn gọn ở phần cuối của chương này. Những bước đầu tiên trong chuyên ngành dược lý lâm sàng là những mô tả theo kinh nghiệm về
+ảnh hưởng của bệnh lý lên tác động của thuốc và về các cá thể hoặc gia đình có độ nhạy cảm bất
+thường đối với các phản ứng có hại của thuốc (adverse drug reactions - ADR). Những phát hiện mô
+tả quan trọng này hiện đang được thay thế bằng sự hiểu biết về các cơ chế phân tử làm nền tảng cho
+sự biến thiên trong tác động của thuốc. Một khung lý thuyết thống nhất hữu ích là xem xét rằng các tác động của bệnh tật, việc dùng đồng
+thời các thuốc, hoặc các yếu tố gia đình trong việc điều chỉnh tác động của thuốc phản ánh sự biến
+thiên trong biểu hiện hoặc chức năng của các gen đặc hiệu mà sản phẩm của chúng quyết định dược
+động học và dược lực học. Ý tưởng này tạo nên cơ sở cho khoa học dược lý di truyền
+(pharmacogenomic science); một vài ví dụ được trích dẫn trong chương này, và các chi tiết sâu hơn
+được đề cập trong Chương 72. GÓC NHÌN SINH HỌC HỆ THỐNG (A SYSTEMS BIOLOGY VIEW)
+Khung lý thuyết mà chương này, và lĩnh vực này, sử dụng để phân tích các tác động biến thiên của
+thuốc dựa trên tiền đề rằng các quá trình diễn ra giữa việc sử dụng thuốc và việc tạo ra tác dụng của
+thuốc là tương đối tuyến tính. Tuy nhiên, khi các mức độ phức tạp trong cách thuốc tương tác với
+các cơ chế bệnh sinh ngày càng được xác định rõ ràng hơn, người ta nhận thấy rõ rằng khung tuyến
+tính này chỉ đại diện cho một bước tiếp cận xấp xỉ ban đầu để hiểu về các tác dụng của thuốc. Các
+quá trình bệnh lý thay đổi theo thời gian, và các thuốc thường gây ra nhiều tác dụng (và đôi khi là
+các tác dụng điều hòa ngược). Sự phát triển của các mô hình điện toán phức tạp cho các quá trình
+này, và các công cụ như chỉnh sửa gen cùng nhiều phép đo "đa hệ omics" (transcriptomics, metabolomics, proteomics) để nghiên cứu và tinh chỉnh các mô hình đó, hiện đang mang lại cơ hội
+hiểu rõ các cơ chế bệnh tật và phản ứng biến thiên của chúng đối với thử thách dùng thuốc ở quy
+mô chi tiết và chính xác hơn nhiều. Do đó, cách tiếp cận sinh học hệ thống này có thể đại diện cho
+tương lai trong dược lý lâm sàng và phát triển thuốc mới. PHẦN 3 Dược lý học (Pharmacology PART 3)
+## CÁC CÂN NHẮC TOÀN CẦU (GLOBAL CONSIDERATIONS)
+Đúng là trên tất cả các nền văn hóa và bệnh tật, các yếu tố như sự tuân thủ điều trị (adherence), các
+biến thể di truyền ảnh hưởng đến dược động học hoặc dược lực học (bản thân chúng cũng biến
+thiên theo tổ tiên), và tương tác thuốc đều góp phần vào các đáp ứng với thuốc; thuật ngữ "sự tuân
+thủ" (adherence) được ưa dùng hơn thuật ngữ cũ "tuân thủ thụ động" (compliance) vì nó loại bỏ
+quan niệm rằng bệnh nhân là người có lỗi. Các vấn đề về chi phí hoặc các yếu tố văn hóa có thể
+quyết định khả năng mà các thuốc cụ thể, các phối hợp thuốc, hoặc các biện pháp điều trị không kê
+đơn (over-the-counter - OTC) được kê toa. CHỈ ĐỊNH ĐIỀU TRỊ BẰNG THUỐC: NGUY CƠ SO VỚI LỢI ÍCH (INDICATIONS FOR
+## DRUG THERAPY: RISK VERSUS BENEFIT)
+Rõ ràng là các lợi ích của liệu pháp dùng thuốc phải vượt trội hơn các nguy cơ. Lợi ích được chia
+thành các nhóm rộng: làm thuyên giảm triệu chứng, ngăn ngừa sự tiến triển của bệnh hoặc các biến
+chứng, và kéo dài sự sống. Tuy nhiên, việc thiết lập sự cân bằng giữa nguy cơ và lợi ích cho từng cá
+thể người bệnh không phải lúc nào cũng đơn giản. Bên cạnh sự biến thiên được thấy ngay cả trong
+các thử nghiệm thuốc được kiểm soát chặt chẽ, các bệnh nhân được điều trị trong môi trường lâm
+sàng có thể biểu hiện các đáp ứng không được quan sát thấy trong các thử nghiệm, đôi khi do các
+bệnh lý đồng mắc vốn là các tiêu chuẩn loại trừ của thử nghiệm. Ngoài ra, các liệu pháp mang lại
+lợi ích về mặt triệu chứng nhưng làm rút ngắn thời gian sống có thể được xem xét ở những bệnh
+nhân mắc các bệnh hiểm nghèo và có nhiều triệu chứng nặng nề như suy tim hoặc ung thư. Các tác dụng có hại (Adverse Effects) Một số tác dụng có hại phổ biến và liên quan rõ ràng đến
+liệu pháp dùng thuốc tới mức chúng được nhận diện từ rất sớm trong quá trình sử dụng thuốc trên
+lâm sàng. Ngược lại, các ADR nghiêm trọng có thể đủ hiếm gặp để không bị phát hiện trong nhiều
+năm sau khi một thuốc bắt đầu được sử dụng rộng rãi. Các phương pháp tiếp cận tiềm năng nhằm
+phát hiện các ADR hiếm gặp bao gồm từ việc nâng cao hiểu biết về cơ sở phân tử và di truyền của
+sự biến thiên trong tác động của thuốc cho đến việc mở rộng các cơ chế giám sát sau lưu hành. Chỉ số trị liệu (Therapeutic Index) Các phản ứng có lợi và có hại đối với liệu pháp dùng thuốc có
+thể được mô tả bằng một loạt các mối quan hệ liều - đáp ứng (Hình 71-1). Các thuốc dung nạp tốt
+thể hiện một biên độ rộng, được gọi là tỷ số trị liệu (therapeutic ratio), chỉ số trị liệu (therapeutic
+index), hoặc cửa sổ trị liệu (therapeutic window), giữa các liều cần thiết để tạo ra tác dụng điều trị
+và các liều gây độc tính. Trong các trường hợp có một mối quan hệ xác định giữa nồng độ thuốc
+trong huyết tương và các tác dụng, việc theo dõi nồng độ trong huyết tương có thể là một biện pháp
+hỗ trợ rất hiệu quả trong việc quản lý liệu pháp dùng thuốc bằng cách giúp duy trì nồng độ trên mức
+tối thiểu cần thiết để tạo ra tác dụng và dưới khoảng nồng độ có khả năng gây độc.
+### Hình 71-1: Khái niệm về tỷ số trị liệu.
+[c071_01]
+Mỗi bảng minh họa mối quan hệ giữa liều tăng dần và xác suất tích lũy của một tác dụng mong
+muốn hoặc tác dụng có hại của thuốc. Trên cùng. Một thuốc có tỷ số trị liệu rộng, nghĩa là có sự
+tách biệt lớn giữa hai đường cong. Dưới cùng. Một thuốc có tỷ số trị liệu hẹp; ở đây, khả năng xảy
+ra các tác dụng có hại ở các liều điều trị bị gia tăng do các đường cong không tách biệt rõ ràng. Hơn
+nữa, đường cong liều - đáp ứng dốc đối với các tác dụng có hại là đặc biệt không mong muốn, vì nó
+ngụ ý rằng ngay cả những mức tăng liều nhỏ cũng có thể làm gia tăng mạnh khả năng ngộ độc. Khi
+có mối quan hệ có thể xác định được giữa nồng độ thuốc (thường được đo trong huyết tương) và
+các đường cong tác dụng mong muốn và tác dụng có hại, nồng độ có thể được thay thế trên trục
+hoành. Lưu ý rằng không phải tất cả bệnh nhân nhất thiết đều thể hiện đáp ứng điều trị (hoặc tác
+dụng có hại) ở bất kỳ mức liều nào và một số tác dụng (đáng chú ý là một số tác dụng có hại) có thể
+xảy ra theo kiểu không phụ thuộc liều.  Nhãn trong sơ đồ: 100 Tác dụng mong muốn / tỷ số trị liệu rộng / Tác dụng có hại / 50 / 0 /
+100 Tỷ số trị liệu hẹp / 50 / 0 / Liều hoặc nồng độ (xem sơ đồ gốc)
+## CÁC NGUYÊN LÝ DƯỢC ĐỘNG HỌC (PRINCIPLES OF PHARMACOKINETICS)
+Các quá trình hấp thu, phân bố, chuyển hóa và bài xuất—được gọi chung là số phận của thuốc (drug
+disposition)—quyết định nồng độ thuốc được phân phối đến các phân tử hiệu ứng đích. HẤP THU VÀ SINH KHẢ DỤNG (ABSORPTION AND BIOAVAILABILITY)
+Khi một thuốc được dùng theo đường uống, tiêm dưới da, tiêm bắp, đặt trực tràng, ngậm dưới lưỡi, hoặc trực tiếp vào các vị trí tác động mong muốn, lượng thuốc cuối cùng đi vào tuần hoàn toàn thân
+có thể ít hơn so với đường tiêm tĩnh mạch (Hình 71-2A). Phân số thuốc sẵn sàng đi vào tuần hoàn
+toàn thân theo các đường khác được gọi là sinh khả dụng (bioavailability). Sinh khả dụng có thể
+<100% vì hai lý do chính: (1) hấp thu không hoàn toàn, hoặc (2) chuyển hóa hoặc thải trừ trước khi
+đi vào tuần hoàn toàn thân. So với cùng một mức liều được tiêm tĩnh mạch, một liều dùng không
+qua đường tĩnh mạch sẽ có nồng độ đỉnh trong huyết tương xuất hiện muộn hơn và thấp hơn (Hình
+71-2B). Sự hấp thu thuốc có thể bị giảm do thuốc được giải phóng không hoàn toàn từ dạng bào chế của nó, bị phá hủy tại vị trí dùng thuốc, hoặc có các đặc tính hóa lý như độ hòa tan kém ngăn cản sự hấp thu
+hoàn toàn từ vị trí dùng thuốc của nó. Tốc độ hấp thu chậm được thiết kế có chủ đích vào các dạng
+bào chế thuốc "giải phóng chậm" hoặc "giải phóng kéo dài" nhằm giảm thiểu sự dao động nồng độ
+thuốc trong huyết tương trong khoảng thời gian giữa các liều dùng. Hiệu ứng "vượt qua lần đầu" ("First-Pass" Effect) Khi một thuốc được dùng theo đường uống, nó phải đi qua biểu mô ruột, hệ thống tĩnh mạch cửa và gan trước khi đi vào tuần hoàn toàn thân
+(Hình 71-3). Một khi thuốc đi vào tế bào biểu mô ruột, nó có thể trải qua quá trình chuyển hóa, được vận chuyển vào tĩnh mạch cửa, hoặc bị bài xuất ngược trở lại vào lòng ruột. Cả việc bài xuất
+vào lòng ruột và chuyển hóa đều làm giảm sinh khả dụng. Một khi thuốc vượt qua hàng rào tế bào
+biểu mô ruột này, nó cũng có thể được thu nhận vào tế bào gan, nơi mà sinh khả dụng có thể bị hạn
+chế hơn nữa bởi quá trình chuyển hóa hoặc bài xuất vào mật. Sự thải trừ này ở ruột và gan, làm
+giảm lượng thuốc được đưa tới tuần hoàn toàn thân, được gọi là thải trừ trước tuần hoàn
+(presystemic elimination), chiết tách trước tuần hoàn (presystemic extraction), hoặc thải trừ lần đầu
+(first-pass elimination). VẬN CHUYỂN THUỐC (DRUG TRANSPORT)
+Sự di chuyển của thuốc qua màng của bất kỳ tế bào nào, bao gồm cả tế bào biểu mô ruột và tế bào
+gan, là sự kết hợp của khuếch tán thụ động và vận chuyển tích cực,
+### Hình 71-2: Các đường cong nồng độ thuốc trong huyết tương theo thời gian lý tưởng hóa sau
+[c071_02]
+một liều thuốc duy nhất.
+A. Diễn tiến theo thời gian của nồng độ thuốc sau một liều tiêm tĩnh mạch (IV) nhanh tức thời hoặc
+một liều uống trong mô hình một ngăn được trình bày. Diện tích dưới đường cong nồng độ - thời
+gian đối với thuốc đường uống rõ ràng nhỏ hơn so với thuốc đường IV, cho thấy sinh khả dụng
+không hoàn toàn. Lưu ý rằng mặc dù có sinh khả dụng không hoàn toàn này, nồng độ sau liều uống
+có thể cao hơn sau liều IV tại một số thời điểm. Hình lồng cho thấy sự suy giảm nồng độ theo thời
+gian là tuyến tính trên đồ thị log - tuyến tính, đặc trưng cho sự thải trừ bậc một, và các thuốc đường
+uống và đường IV có cùng diễn tiến thời gian thải trừ (song song). B. Sự suy giảm nồng độ ở ngăn
+trung tâm khi thuốc được phân bố đến và đi từ một ngăn ngoại vi và được thải trừ khỏi ngăn trung
+tâm. Sự giảm nhanh nồng độ ban đầu không phản ánh sự thải trừ thuốc mà là sự phân bố.  Nhãn trong sơ đồ: A / Liều / IV / Thải trừ / Thời gian / Đường uống / B / Liều / Phân bố / Thải
+trừ / Thời gian (xem sơ đồ gốc)
+### Hình 71-3: Cơ chế thải trừ trước tuần hoàn.
+[c071_03]
+Sau khi thuốc đi vào tế bào biểu mô ruột, nó có thể trải qua quá trình chuyển hóa, bài xuất vào lòng
+ruột, hoặc vận chuyển vào tĩnh mạch cửa. Tương tự như vậy, tế bào gan có thể thực hiện quá trình
+chuyển hóa và bài xuất qua mật trước khi thuốc và các chất chuyển hóa đi vào tuần hoàn toàn thân. (Được tái bản với sự cho phép từ DM Roden, trong DP Zipes, J Jalife [chủ biên]: Cardiac
+Electrophysiology: From Cell to Bedside, tái bản lần thứ 4. Philadelphia, Saunders, 2003.)  Nhãn trong sơ đồ: Tuần hoàn toàn thân / (Mật) / Tĩnh mạch cửa / Vi quản mật / Thuốc dùng
+đường uống / Lòng ruột / Thuốc / P-glycoprotein / Chất chuyển hóa / Chất vận chuyển khác
+(xem sơ đồ gốc)
+được làm trung gian bởi các phân tử thu nhận và bơm tống xuất thuốc đặc hiệu. Một phân tử vận
+chuyển thuốc được nghiên cứu rộng rãi là bơm tống xuất thuốc P-glycoprotein, sản phẩm của gen
+ABCB1 (hoặc MDR1). P-glycoprotein được biểu hiện ở mặt đỉnh của tế bào biểu mô ruột và ở mặt
+vi quản của tế bào gan (Hình 71-3). Ở cả hai vị trí, nó đóng vai trò như một bơm tống xuất, hạn chế
+lượng thuốc sẵn có đi vào tuần hoàn toàn thân. Sự tống xuất thuốc qua trung gian P-glycoprotein
+khỏi các mao mạch não làm hạn chế sự thâm nhập của thuốc vào não và là một thành phần quan
+trọng của hàng rào máu - não. Các chất vận chuyển khác làm trung gian cho sự thu nhận vào tế bào
+của các thuốc và các cơ chất nội sinh như vitamin hoặc chất dinh dưỡng. CHUYỂN HÓA THUỐC (DRUG METABOLISM)
+Sự chuyển hóa thuốc tạo ra các hợp chất thường phân cực hơn và do đó dễ bài xuất hơn so với
+thuốc mẹ. Quá trình chuyển hóa diễn ra chủ yếu ở gan nhưng có thể xảy ra ở các vị trí khác như
+thận, biểu mô ruột, phổi và huyết tương. Chuyển hóa pha I bao gồm sự biến đổi hóa học, thường
+gặp nhất là quá trình oxy hóa được thực hiện bởi các thành viên của siêu họ monooxygenase
+cytochrome P450 (CYP). Các CYP và các phân tử khác đặc biệt quan trọng đối với chuyển hóa
+thuốc được trình bày trong Bảng 71-1, và mỗi thuốc có thể là cơ chất cho một hoặc nhiều enzym
+này. Chuyển hóa pha II bao gồm sự liên hợp của các hợp chất nội sinh đặc hiệu với thuốc hoặc các
+chất chuyển hóa của chúng. Các enzym thực hiện các phản ứng pha II bao gồm glucuronyl-, acetyl-, sulfo-, và methyltransferase. Các chất chuyển hóa của thuốc có thể gây ra hoạt tính dược lý quan
+trọng, như được thảo luận thêm dưới đây. Các kháng thể điều trị được thải trừ rất chậm (cho phép
+dùng liều không thường xuyên, ví dụ như tiêm hàng tháng), có lẽ thông qua sự thu nhận và thoái
+giáng tại lysosome. Ý nghĩa lâm sàng của việc giảm sinh khả dụng (Clinical Implications of Reduced
+Bioavailability) Một số thuốc trải qua quá trình chuyển hóa trước tuần hoàn gần như hoàn toàn và
+do đó không thể dùng theo đường uống. Nitroglycerin không thể dùng theo đường uống vì nó bị
+Bảng 71-1: Các con đường phân tử làm trung gian cho số phận của thuốc
+## ENZYM CÁC CƠ CHẤTa CÁC CHẤT ỨC CHẾa
+CYP3A Thuốc chẹn kênh canxi Amiodarone
+Thuốc chống loạn nhịp (lidocaine, quinidine, mexiletine)
+Ketoconazole, itraconazole
+Thuốc ức chế HMG-CoA reductase
+("các statin"; xem bài)
+Erythromycin, clarithromycin Cyclosporine, tacrolimus Ritonavir
+Indinavir, saquinavir, ritonavir Gemfibrozil và các fibrate khác
+CYP2D6b Timolol, metoprolol, carvedilol
+Propafenone, flecainide
+Thuốc chống trầm cảm ba vòng
+Fluoxetine, paroxetine
+Bupropion Quinidine (ngay cả ở liều cực thấp)
+Thuốc chống trầm cảm ba vòng
+Fluoxetine, paroxetine
+CYP2C9b Warfarin Amiodarone
+Phenytoin Fluconazole
+Glipizide Phenytoin Losartan
+CYP2C19b Omeprazole
+Mephenytoin Clopidogrel
+Omeprazole
+Ritonavir Fluoxetine
+Fluvoxamine
+CYP2B6b Efavirenz Ticlopidine
+Thiopurine
+S-methyltransferaseb
+6-Mercaptopurine, azathioprine
+N-acetyltransferaseb Isoniazid
+Procainamide
+Hydralazine
+Một số sulfonamide
+UGT1A1b Irinotecan Pseudocholinesteraseb Succinylcholine
+## CHẤT VẬN CHUYỂN CÁC CƠ CHẤTa CÁC CHẤT ỨC CHẾa
+P-glycoprotein Digoxin Quinidine
+Thuốc ức chế protease của HIV Amiodarone
+Nhiều cơ chất của CYP3A Verapamil
+Cyclosporine
+Itraconazole
+Erythromycin
+SLCO1B1b Simvastatin và một số statin khác ^a Các ví dụ được trình bày. Các chất ức chế ảnh hưởng đến con đường phân tử và do đó có thể làm
+giảm sự chuyển hóa cơ chất. ^b Các biến thể di truyền quan trọng trên lâm sàng đã được mô tả; xem Chương 72.
+Ghi chú: Danh sách phong phú về các cơ chất, chất ức chế và chất cảm ứng CYP được duy trì tại
+https://drug-interactions.medicine.iu.edu/MainTable.aspx. chiết tách hoàn toàn trước khi đến được tuần hoàn toàn thân. Do đó, thuốc được sử dụng theo
+đường ngậm dưới lưỡi, qua da, hoặc tiêm truyền mạch máu, các đường này giúp bỏ qua quá trình
+chuyển hóa trước tuần hoàn. Một số thuốc có chuyển hóa trước tuần hoàn rất mạnh vẫn có thể được dùng theo đường uống, bằng
+cách sử dụng các mức liều cao hơn nhiều so với các liều cần thiết khi tiêm tĩnh mạch. Do đó, liều
+tiêm tĩnh mạch điển hình của verapamil là 1–5 mg, so với liều đơn đường uống thông thường là 40–
+120 mg. Việc sử dụng aspirin liều thấp có thể dẫn đến việc bộc lộ cyclooxygenase trong các tiểu
+cầu ở tĩnh mạch cửa với thuốc, nhưng tránh được tác động toàn thân nhờ sự khử acyl của aspirin
+trong lần đầu qua gan. Đây là một ví dụ về việc chuyển hóa trước tuần hoàn được khai thác để tạo
+ra lợi thế điều trị. THỜI GIAN BÁN THẢI TRONG HUYẾT TƯƠNG (PLASMA HALF-LIFE)
+Hầu hết các quá trình dược động học, chẳng hạn như thải trừ, là bậc một; nghĩa là tốc độ của quá
+trình phụ thuộc vào lượng thuốc hiện diện. Quá trình thải trừ đôi khi có thể là bậc không (lượng cố định bị thải trừ trên một đơn vị thời gian), và điều này có thể quan trọng trên lâm sàng (xem "Các nguyên lý lựa chọn liều", phần sau trong
+chương này). Trong mô hình dược động học đơn giản nhất (Hình 71-2A), một liều thuốc nạp nhanh
+được đưa tức thời vào ngăn trung tâm, từ đó sự thải trừ thuốc diễn ra như một quá trình bậc một. Thời gian bán thải là thời gian cần thiết để 50% một quá trình bậc một được hoàn thành. Do đó, 50% sự thải trừ thuốc đạt được sau một thời gian bán thải trừ thuốc, 75% sau hai lần, 87.5% sau ba
+lần, v.v. Trên thực tế, các quá trình bậc một như thải trừ gần như hoàn tất sau bốn đến năm thời gian
+bán thải. Trong một số trường hợp, thuốc được loại bỏ khỏi ngăn trung tâm không chỉ bởi sự thải trừ mà còn
+bởi sự phân bố vào các ngăn ngoại vi. Trong trường hợp này, đồ thị nồng độ trong huyết tương theo
+thời gian sau một liều nạp nhanh có thể biểu hiện hai (hoặc nhiều hơn) thành phần hàm mũ (Hình
+71-2B). Nói chung, sự sụt giảm nhanh ban đầu của nồng độ thuốc không đại diện cho sự thải trừ mà
+là sự phân bố thuốc vào và ra khỏi các mô ngoại vi (cũng là các quá trình bậc một), trong khi thành
+phần chậm hơn đại diện cho sự thải trừ thuốc; sự sụt giảm nhanh chóng ban đầu thường rõ ràng khi
+dùng theo đường tĩnh mạch nhưng không rõ với các đường khác. Nồng độ thuốc tại các vị trí ngoại
+vi được quyết định bởi sự cân bằng giữa phân bố thuốc đến và tái phân bố khỏi các vị trí đó, cũng
+như bởi sự thải trừ. Một khi sự phân bố gần như hoàn tất (bốn đến năm thời gian bán phân bố), nồng độ trong huyết tương và trong mô giảm song song. Ý nghĩa lâm sàng của các phép đo thời gian bán thải (Clinical Implications of Half-Life
+Measurements) Thời gian bán thải trừ không chỉ quyết định thời gian cần thiết để nồng độ thuốc
+giảm xuống mức gần như không thể đo được sau một liều nạp nhanh duy nhất, mà nó còn là yếu tố
+duy nhất quyết định thời gian cần thiết để nồng độ thuốc trong huyết tương đạt trạng thái ổn định
+sau bất kỳ sự thay đổi nào về liều dùng thuốc (Hình 71-4). Điều này áp dụng cho việc bắt đầu điều
+trị thuốc mạn tính (dù bằng nhiều liều uống hay truyền tĩnh mạch liên tục), thay đổi liều dùng mạn
+tính hoặc khoảng cách liều, hoặc ngừng thuốc. Trạng thái ổn định mô tả tình huống trong quá trình
+dùng thuốc mạn tính khi lượng thuốc được dùng trên một đơn vị thời gian bằng lượng thuốc được
+thải trừ trên một đơn vị thời gian. Với truyền tĩnh mạch liên tục, nồng độ huyết tương ở trạng thái
+ổn định là ổn định, trong khi với đường uống mạn tính
+### Hình 71-4: Sự tích lũy thuốc đạt trạng thái ổn định.
+[c071_04]
+Trong mô phỏng này, thuốc được sử dụng (các mũi tên) ở các khoảng cách liều = 50% thời gian bán
+thải trừ. Trạng thái ổn định đạt được khi bắt đầu điều trị sau ∼ 5 thời gian bán thải trừ, hoặc 10 liều. Một liều nạp không làm thay đổi trạng thái ổn định cuối cùng đạt được. Tăng gấp đôi liều dẫn đến
+tăng gấp đôi nồng độ ở trạng thái ổn định nhưng cùng một diễn tiến thời gian tích lũy. Một khi đạt
+được trạng thái ổn định, sự thay đổi liều (tăng, giảm, hoặc ngừng thuốc) sẽ dẫn đến một trạng thái
+ổn định mới trong ∼ 5 thời gian bán thải trừ. (Được tái bản với sự cho phép từ DM Roden, trong
+DP Zipes, J Jalife [chủ biên]: Cardiac Electrophysiology: From Cell to Bedside, tái bản lần thứ 4. Philadelphia, Saunders, 2003.)  Nhãn trong sơ đồ: Bắt đầu điều trị / Thay đổi liệu pháp mạn tính / Liều nạp / + liều = D / Liều = 2 ∙ D / Liều = 2 ∙ D / * / Liều thứ 10 / Liều = 0.5 ∙ D / Thay đổi liều / Liều = D / Ngừng thuốc /
+Thời gian (xem sơ đồ gốc)
+dùng thuốc, nồng độ trong huyết tương thay đổi trong khoảng thời gian giữa các liều, nhưng biên độ
+nồng độ - thời gian giữa các khoảng thời gian dùng thuốc là ổn định (Hình 71-4). PHÂN BỐ THUỐC (DRUG DISTRIBUTION)
+Trong một số trường hợp, các tác dụng dược lý đòi hỏi thuốc phải phân bố đến các vị trí ngoại vi. Trong trường hợp này, diễn tiến thời gian của việc đưa thuốc đến và loại bỏ thuốc khỏi các vị trí
+này sẽ quyết định diễn tiến thời gian của các tác dụng của thuốc; sự hấp thu thuốc gây mê vào hệ
+thần kinh trung ương (CNS) là một ví dụ. Liều nạp (Loading Doses) Đối với một số thuốc, chỉ định có thể khẩn cấp đến mức việc dùng các
+liều "nạp" ("loading" dosages) là cần thiết để đạt được sự tăng nhanh nồng độ thuốc và các tác dụng
+điều trị sớm hơn so với liệu pháp duy trì mạn tính (Hình 71-4). Mặc dù vậy, thời gian cần thiết để
+đạt được trạng thái ổn định thực sự vẫn chỉ được quyết định bởi thời gian bán thải trừ. Tốc độ dùng thuốc đường tĩnh mạch (Rate of Intravenous Drug Administration) Mặc dù các
+mô phỏng trong Hình 71-2 sử dụng một liều bolus tĩnh mạch duy nhất, điều này thường không phù
+hợp trong thực hành vì có thể dẫn đến các tác dụng phụ liên quan đến nồng độ thoáng qua rất cao. Thay vào đó, các thuốc thường được dùng qua đường uống hoặc truyền tĩnh mạch chậm hơn. Nồng độ thuốc cao thoáng qua sau khi dùng đường tĩnh mạch nhanh đôi khi có thể được tận dụng
+làm lợi thế. Ví dụ, việc sử dụng midazolam để an thần đường tĩnh mạch phụ thuộc vào sự hấp thu
+nhanh chóng của nó vào não trong pha phân bố để tạo ra tác dụng an thần nhanh chóng, với sự thoát
+ra sau đó khỏi não trong quá trình tái phân bố của thuốc khi đạt được trạng thái cân bằng. Tương tự, adenosine phải được dùng dưới dạng tiêm bolus nhanh trong điều trị nhịp nhanh trên thất
+do vào lại (Chương 253) để ngăn ngừa sự thải trừ do sự thu nạp rất nhanh (t1/2 tính bằng giây) vào
+các hồng cầu và tế bào nội mô trước khi thuốc có thể tiếp cận được vị trí tác dụng lâm sàng của nó, là nút nhĩ thất. Ý nghĩa lâm sàng của sự thay đổi liên kết protein (Clinical Implications of Altered Protein
+Binding) Nhiều thuốc lưu hành trong huyết tương ở dạng liên kết một phần với các protein huyết
+tương. Vì chỉ có thuốc không liên kết (tự do) mới có thể phân bố đến các vị trí tác dụng dược lý, nên đáp ứng thuốc có liên quan đến nồng độ thuốc tự do hơn là nồng độ thuốc toàn phần lưu hành
+trong huyết tương. Trong bệnh thận hoặc bệnh gan mạn tính, liên kết protein có thể bị giảm và do
+đó các tác dụng của thuốc tăng lên. Trong một số tình huống (nhồi máu cơ tim, nhiễm trùng, phẫu
+thuật), các chất phản ứng giai đoạn cấp tính làm tăng liên kết của một số thuốc một cách thoáng qua
+và do đó làm giảm hiệu lực. Những thay đổi này có ý nghĩa lâm sàng lớn nhất đối với các thuốc có
+tỷ lệ liên kết protein cao vì ngay cả một thay đổi nhỏ trong liên kết protein cũng có thể dẫn đến
+những thay đổi lớn về lượng thuốc tự do; ví dụ, sự giảm liên kết từ 99 xuống 98% sẽ làm tăng gấp
+đôi nồng độ thuốc tự do từ 1 lên 2%. Đối với một số thuốc (ví dụ: phenytoin), việc theo dõi nồng độ
+thuốc tự do thay vì nồng độ toàn phần có thể hữu ích. THẢI TRỪ THUỐC (DRUG ELIMINATION)
+Thải trừ thuốc làm giảm lượng thuốc trong cơ thể theo thời gian thông qua chuyển hóa hoặc bài
+xuất. Một phương pháp tiếp cận quan trọng để định lượng sự suy giảm này là xem xét rằng nồng độ
+thuốc ở đầu và cuối một khoảng thời gian là không thay đổi, và một thể tích cụ thể của cơ thể đã
+được "thanh thải" ("cleared") sạch thuốc trong khoảng thời gian đó. Điều này định nghĩa độ thanh
+thải (clearance) là thể tích/thời gian. Ý nghĩa lâm sàng của sự thay đổi độ thanh thải (Clinical Implications of Altered Clearance)
+Các biến thể di truyền, tương tác thuốc, hoặc các bệnh làm giảm hoạt tính của các enzym chuyển
+hóa thuốc hoặc cơ chế bài xuất dẫn đến giảm độ thanh thải và do đó, cần phải điều chỉnh giảm liều
+để tránh ngộ độc. Ngược lại, một số tương tác thuốc và biến thể di truyền làm tăng chức năng của
+các con đường thải trừ thuốc, và do đó, việc tăng liều thuốc là cần thiết để duy trì hiệu quả điều trị. Các chất chuyển hóa có thể tạo ra các tác dụng tương tự, chồng lấp hoặc khác biệt so với các tác
+dụng của thuốc mẹ. Tiền thuốc (prodrugs) là các hợp chất không có hoạt tính cần phải qua chuyển hóa để tạo ra các chất
+chuyển hóa có hoạt tính làm trung gian cho các tác dụng của thuốc. Các ví dụ bao gồm nhiều thuốc
+ức chế men chuyển angiotensin (ACE), thuốc chẹn thụ thể angiotensin losartan, thuốc chống ung
+thư irinotecan, thuốc kháng estrogen tamoxifen, thuốc giảm đau codeine (chất chuyển hóa có hoạt
+tính của nó là morphine làm cơ sở cho tác dụng opioid trong quá trình dùng codeine), và thuốc
+chống kết tập tiểu cầu clopidogrel. Quá trình chuyển hóa thuốc cũng liên quan đến sự hoạt hóa sinh
+học của các tiền chất gây ung thư và sự tạo thành các chất chuyển hóa phản ứng làm trung gian cho
+một số ADR nhất định. KHÁI NIỆM DƯỢC ĐỘNG HỌC NGUY CƠ CAO (THE CONCEPT OF
+## HIGH-RISK PHARMACOKINETICS)
+Khi nồng độ trong huyết tương của thuốc có hoạt tính phụ thuộc duy nhất vào một con đường
+chuyển hóa đơn độc, bất kỳ tình trạng nào ức chế con đường đó (dù liên quan đến bệnh tật, di
+truyền, hay do tương tác thuốc) đều có thể dẫn đến những thay đổi mạnh mẽ về nồng độ thuốc và sự
+biến thiên rõ rệt trong tác dụng của thuốc. Hai kịch bản có thể tạo ra nồng độ và tác dụng của thuốc
+có tính biến thiên cao thông qua "dược động học nguy cơ cao" như vậy. Thứ nhất, sự biến thiên
+trong hoạt hóa sinh học của một tiền thuốc có thể dẫn đến sự biến thiên nổi bật trong tác dụng của
+thuốc; các ví dụ bao gồm giảm hoạt tính CYP2D6, ngăn cản tác dụng giảm đau của codeine, và
+giảm hoạt tính CYP2C19, làm giảm các tác dụng chống kết tập tiểu cầu của clopidogrel. Kịch bản
+thứ hai là việc dùng một thuốc có hoạt tính mà sự thải trừ của nó dựa vào một con đường duy nhất. Trong trường hợp này, sự ức chế con đường thải trừ bởi các biến thể di truyền hoặc bởi việc dùng
+các thuốc ức chế dẫn đến sự gia tăng rõ rệt nồng độ thuốc và đối với các thuốc có cửa sổ điều trị
+hẹp, sẽ làm tăng khả năng xảy ra độc tính liên quan đến liều. Khi các thuốc trải qua quá trình thải
+trừ bằng nhiều con đường chuyển hóa hoặc bài xuất thuốc, sự khiếm khuyết của một con đường (do
+biến thể di truyền hoặc tương tác thuốc) ít có khả năng gây ảnh hưởng lớn đến nồng độ thuốc hoặc
+tác dụng của thuốc hơn nhiều. CÁC NGUYÊN LÝ DƯỢC LỰC HỌC (PRINCIPLES OF
+## PHARMACODYNAMICS)
+Diễn tiến thời gian của tác dụng thuốc (Time Course of Drug Action) Các thông số dược động
+học, chẳng hạn như thời gian bán thải và độ thanh thải, giải thích nồng độ thuốc theo thời gian, nhưng việc hiểu rõ tác dụng của một thuốc theo thời gian (dược lực học) thường đòi hỏi phải hiểu
+cơ chế tác dụng chính xác của nó. Các thuốc tạo ra tác dụng điều trị hoặc tác dụng bất lợi bằng cách
+tương tác với các phân tử đích của thuốc, thường ở các mô cụ thể, và với một chuỗi các hệ quả xuôi
+dòng. Đối với các thuốc được sử dụng trong điều trị khẩn cấp (ví dụ: huyết khối mạch máu, sốc, trạng thái động kinh), rất ít hoặc không có sự chậm trễ nào được dự đoán (hoặc mong muốn) giữa
+việc dùng thuốc, sự tương tác thuốc-phân tử đích, và sự xuất hiện của một hiệu quả lâm sàng. Đối với nhiều bệnh lý, chỉ định điều trị ít khẩn cấp hơn, và sự chậm trễ trong khởi phát tác dụng có
+thể chấp nhận được về mặt lâm sàng. Sự chậm trễ có thể do các cơ chế dược động học như thải trừ
+chậm (dẫn đến tích lũy chậm đến trạng thái ổn định), thu nạp chậm vào mô đích, hoặc tích lũy chậm
+các chất chuyển hóa có hoạt tính. Ngoài ra, các tác dụng như ức chế tiểu cầu, làm thuyên giảm trầm
+cảm, hoặc kiểm soát tăng huyết áp có thể bị chậm trễ vì sự tương tác của thuốc với thụ thể của nó
+chỉ là bước đầu tiên trong việc làm trung gian cho các tác dụng lâm sàng của thuốc. Vì vậy, ví dụ, thời gian bán thải trừ của clopidogrel trong huyết tương ở hầu hết đối tượng là ~6 h, nhưng tác dụng
+chống kết tập tiểu cầu (do liên kết không thuận nghịch với các thụ thể P2Y12) vẫn tồn tại trong suốt
+đời sống của tiểu cầu, 7–10 ngày. Tác dụng của thuốc có thể đặc hiệu theo bệnh (Drug Effects May Be Disease Specific) Một
+thuốc có thể không tạo ra tác dụng nào hoặc tạo ra một phổ tác dụng khác ở những cá nhân không
+mắc bệnh so với những bệnh nhân có bệnh nền. Hơn nữa, bệnh đồng mắc có thể làm phức tạp việc
+diễn giải đáp ứng với liệu pháp dùng thuốc, đặc biệt là các ADR. Ví dụ, tình trạng khó thở gia tăng
+ở một bệnh nhân mắc bệnh phổi mạn tính đang điều trị bằng amiodarone có thể là do thuốc, bệnh
+nền, hoặc một vấn đề tim phổi xuất hiện đồng thời. Do đó, các liệu pháp chống loạn nhịp thay thế
+có thể được ưu tiên hơn ở những bệnh nhân mắc bệnh phổi mạn tính. Trong khi các thuốc tương tác với các thụ thể phân tử cụ thể, các tác dụng của thuốc có thể thay đổi
+theo thời gian, ngay cả khi nồng độ ổn định của thuốc và chất chuyển hóa được duy trì. Sự tương
+tác thuốc-thụ thể diễn ra trong một môi trường sinh học phức tạp có thể thay đổi để điều hòa tác
+dụng của thuốc. Ví dụ, sự chẹn kênh ion bởi thuốc, một tác dụng chống co giật và chống loạn nhịp
+quan trọng, thường được điều hòa bởi điện thế màng, bản thân điện thế màng lại là một hàm số của
+các yếu tố như kali ngoại bào hoặc thiếu máu cục bộ tại chỗ. Các thụ thể có thể được điều hòa tăng
+hoặc điều hòa giảm bởi bệnh tật hoặc bởi chính bản thân thuốc. Ví dụ, các thuốc chẹn β-adrenergic
+làm tăng mật độ thụ thể β
+trong quá trình điều trị mạn tính. Mặc dù tác dụng này thường không dẫn đến tình trạng kháng lại
+tác dụng điều trị của thuốc, nó có thể tạo ra các tác dụng nặng nề do chất đồng vận làm trung gian
+(ví dụ: tăng huyết áp hoặc nhịp tim nhanh) nếu thuốc chẹn bị ngừng đột ngột. Khi các cơ chế phân tử của bệnh ngày càng được xác định rõ hơn, các thuốc nhắm đích vào những
+cơ chế đó đã được đưa vào thực hành. Các thuốc chống ung thư nhắm vào các kinase đột biến biểu
+hiện quá mức trong bệnh ung thư, cùng các thuốc ức chế HMG-CoA reductase (statin) và các thuốc
+ức chế PCSK9 cho tình trạng tăng cholesterol máu là những ví dụ. CÁC NGUYÊN LÝ LỰA CHỌN LIỀU (PRINCIPLES OF DOSE SELECTION)
+Mục tiêu mong muốn của liệu pháp với bất kỳ loại thuốc nào là tối đa hóa khả năng đạt được tác
+dụng có lợi đồng thời giảm thiểu tối đa nguy cơ xảy ra các ADR. Kinh nghiệm trước đây với thuốc, trong các thử nghiệm lâm sàng có đối chứng hoặc trong sử dụng sau lưu hành, xác định các mối
+quan hệ giữa liều hoặc nồng độ trong huyết tương và các tác dụng kép này (Hình 71-1) và có những
+ý nghĩa quan trọng đối với việc bắt đầu điều trị bằng thuốc:
+1. Tác dụng đích của thuốc nên được xác định khi bắt đầu điều trị bằng thuốc. Với một số thuốc, tác
+dụng mong muốn có thể khó đo lường một cách khách quan, hoặc sự khởi phát hiệu quả có thể bị
+chậm trễ trong nhiều tuần hoặc nhiều tháng; các thuốc được sử dụng trong điều trị ung thư và bệnh
+tâm thần là những ví dụ. Đôi khi một thuốc được sử dụng để điều trị một triệu chứng, chẳng hạn
+như đau hoặc đánh trống ngực, và ở đây chính bệnh nhân sẽ báo cáo liệu liều đã chọn có hiệu quả
+hay không. Trong các bối cảnh khác, chẳng hạn như chống đông hoặc tăng huyết áp, đáp ứng mong
+muốn có thể được đánh giá lặp đi lặp lại và khách quan bằng các xét nghiệm lâm sàng hoặc cận lâm
+sàng đơn giản. 2. Bản chất của độc tính được dự đoán trước thường quyết định liều khởi đầu. Nếu các tác dụng phụ
+là nhẹ, có thể chấp nhận được việc bắt đầu điều trị mạn tính ở một liều có khả năng cao đạt được
+hiệu quả và chỉnh giảm liều nếu các tác dụng phụ xảy ra. Tuy nhiên, cách tiếp cận này hiếm khi, nếu có bao giờ, là chính đáng nếu độc tính được dự đoán trước là nghiêm trọng hoặc đe dọa tính
+mạng; trong hoàn cảnh này, việc bắt đầu điều trị với liều thấp nhất có thể tạo ra tác dụng mong
+muốn là thích hợp hơn. Trong hóa trị liệu ung thư, thực hành phổ biến là sử dụng liều dung nạp tối
+đa. 3. Những cân nhắc trên không áp dụng nếu không thể xác định được các mối quan hệ này giữa liều
+và tác dụng. Điều này đặc biệt liên quan đến một số ADR (được thảo luận thêm bên dưới) mà sự
+phát triển của chúng không liên quan rõ ràng đến liều thuốc.
+4. Nếu một liều thuốc không đạt được tác dụng mong muốn, việc tăng liều chỉ là chính đáng nếu
+không có độc tính và khả năng xảy ra độc tính nghiêm trọng là nhỏ. Thất bại về hiệu quả (Failure of Efficacy) Ngay cả khi giả định rằng chẩn đoán là chính xác và
+đúng thuốc cùng đúng liều được kê đơn, các thuốc vẫn có thể không mang lại hiệu quả. Một đáp
+ứng điều trị hoàn toàn thường không có đối với các thuốc chống tăng huyết áp hoặc thuốc chống
+trầm cảm, và một thách thức lớn trong điều trị học đương đại là xác định các yếu tố dự đoán đáp
+ứng với từng thuốc riêng lẻ đặc hiệu cho từng bệnh nhân. Các giải thích khác cho sự thất bại về hiệu
+quả bao gồm tương tác thuốc, giảm tuân thủ điều trị, hoặc nồng độ thuốc thấp ngoài dự kiến do
+dùng phải thuốc đã hết hạn hoặc bị biến chất. Đây là những tình huống mà việc đo nồng độ thuốc
+trong huyết tương, nếu có, có thể đặc biệt hữu ích. Tuân thủ điều trị là một vấn đề đặc biệt thường
+gặp trong điều trị mạn tính các bệnh như tăng huyết áp hoặc nhiễm HIV. Các phác đồ nhiều thuốc
+với nhiều liều mỗi ngày đặc biệt dễ bị giảm tuân thủ. Theo dõi đáp ứng với điều trị, bằng các thước đo sinh lý hoặc bằng các phép đo nồng độ trong
+huyết tương, đòi hỏi phải hiểu rõ các mối quan hệ giữa nồng độ trong huyết tương và các tác dụng
+được dự đoán trước. Ví dụ, đo khoảng QT được sử dụng trong quá trình điều trị bằng sotalol hoặc
+dofetilide để tránh khoảng QT kéo dài rõ rệt có thể báo trước các loạn nhịp tim nghiêm trọng. Trong
+bối cảnh này, việc đánh giá điện tâm đồ tại thời điểm nồng độ đỉnh trong huyết tương và tác dụng
+đỉnh được dự đoán trước (ví dụ: 1–2 h sau liều ở trạng thái ổn định) là thích hợp nhất. Việc duy trì
+nồng độ vancomycin cao mang lại nguy cơ độc tính cho thận, do đó liều lượng nên được điều chỉnh
+dựa trên nồng độ trong huyết tương được đo ở đáy (trước liều dùng). Tương tự, đối với việc điều
+chỉnh liều của các thuốc khác (ví dụ: thuốc chống co giật), nồng độ nên được đo ở mức thấp nhất
+trong khoảng thời gian giữa các liều, ngay trước một liều ở trạng thái ổn định (Hình 71-4), để đảm
+bảo duy trì được tác dụng điều trị. Nồng độ thuốc trong huyết tương như một hướng dẫn cho điều trị (Concentration of Drugs in
+Plasma as a Guide to Therapy) Theo dõi nồng độ thuốc trong điều trị có thể hữu ích (Hình 71-1)
+với một số nhóm thuốc bao gồm nhiều thuốc chống co giật, thuốc chống thải ghép, thuốc chống
+loạn nhịp và kháng sinh. Ngược lại, nếu không thể thiết lập mối quan hệ như vậy (ví dụ: nếu sự tiếp
+cận của thuốc đến các vị trí tác dụng quan trọng bên ngoài huyết tương biến thiên rất lớn), việc theo
+dõi nồng độ trong huyết tương có thể không cung cấp một hướng dẫn chính xác cho điều trị (Hình
+71-5). Tình huống phổ biến của sự thải trừ bậc một ngụ ý rằng nồng độ trung bình, tối đa và tối thiểu ở
+trạng thái ổn định có liên quan tuyến tính với tốc độ dùng liều. Theo đó, liều duy trì có thể được
+điều chỉnh dựa trên tỷ lệ giữa nồng độ mong muốn và nồng độ đo được ở trạng thái ổn định; ví dụ, nếu mong muốn tăng gấp đôi nồng độ trong huyết tương ở trạng thái ổn định, liều lượng nên được
+tăng gấp đôi. Điều này không áp dụng cho các thuốc được thải trừ theo động học bậc không (lượng
+cố định trên một đơn vị thời gian), nơi mà những mức tăng liều nhỏ sẽ tạo ra sự tăng nồng độ trong
+huyết tương không tương xứng; các ví dụ bao gồm aspirin và fluoxetine. Nếu cần tăng liều lượng, điều này thường đạt được tốt nhất bằng cách tăng liều thuốc và giữ nguyên
+khoảng cách dùng liều (ví dụ: dùng 200 mg mỗi 8 h thay vì 100 mg mỗi 8 h); đôi khi khoảng cách
+dùng liều được rút ngắn để tránh nồng độ đỉnh cao, đồng thời nhận thức rằng sự tuân thủ điều trị sẽ
+giảm đối với các phác đồ đòi hỏi phải dùng liều thường xuyên.
+### Hình 71-5: Nồng độ thuốc trong các mô cụ thể có thể không phải lúc nào cũng song hành với
+[c071_05]
+nồng độ trong huyết tương. Ví dụ, bơm tống xuất P-glycoprotein loại trừ thuốc khỏi nội mô mao
+mạch ở não và do đó tạo thành một yếu tố then chốt của hàng rào máu-não. Sự suy giảm chức
+năng P-glycoprotein (ví dụ: do tương tác thuốc) vì vậy có thể làm tăng sự thâm nhập của các
+thuốc là cơ chất vào trong não, ngay cả khi nồng độ trong huyết tương không thay đổi.
+ Nhãn trong sơ đồ: Chức năng P-glycoprotein bình thường (Normal P-glycoprotein function);
+Chức năng P-glycoprotein giảm (Decreased P-glycoprotein function); Huyết tương (Plasma);
+Não (Brain); Thời gian (Time); 0, 120, 240, 360, 480, 600; 0, 1, 2, 3, 4, 5 (xem sơ đồ gốc). ẢNH HƯỞNG CỦA BỆNH TẬT LÊN NỒNG ĐỘ VÀ ĐÁP ỨNG THUỐC
+## (EFFECTS OF DISEASE ON DRUG CONCENTRATION AND RESPONSE)
+Bệnh thận (Renal Disease)
+Nếu một thuốc hoặc các chất chuyển hóa của nó được bài xuất chủ yếu qua thận và nồng độ thuốc
+tăng cao có liên quan đến các ADR (một ví dụ về "dược động học nguy cơ cao" đã được mô tả ở
+trên), liều thuốc phải được giảm ở những bệnh nhân có rối loạn chức năng thận để tránh độc tính. Digoxin là một ví dụ; một ví dụ khác là các thuốc chống loạn nhịp dofetilide và sotalol, các thuốc
+này trải qua bài xuất chủ yếu qua thận và mang lại nguy cơ kéo dài khoảng QT và loạn nhịp tim nếu
+không giảm liều trong bệnh thận. Ở các mức liều đã được phê duyệt, thuốc chống đông edoxaban
+dường như có hiệu quả hơn phần nào ở những đối tượng có rối loạn chức năng thận nhẹ, có thể
+phản ánh nồng độ thuốc cao hơn. Thuốc giảm đau gây nghiện meperidine trải qua quá trình chuyển
+hóa mạnh tại gan, do đó suy thận ít ảnh hưởng đến nồng độ trong huyết tương của nó. Tuy nhiên, chất chuyển hóa của nó, normeperidine, lại được bài xuất qua thận, tích lũy trong suy thận, và có
+thể là nguyên nhân gây ra các dấu hiệu kích thích CNS, chẳng hạn như dễ cáu gắt, giật cơ
+(twitching), và co giật (seizures), xuất hiện khi dùng nhiều liều meperidine cho bệnh nhân mắc bệnh
+thận. Sự liên kết protein của một số thuốc (ví dụ: phenytoin) có thể bị thay đổi trong hội chứng urê
+máu cao, vì vậy việc đo nồng độ thuốc tự do có thể là mong muốn. Trong thực hành, hầu hết các quyết định liên quan đến điều chỉnh liều ở bệnh nhân suy thận đều sử
+dụng các khuyến cáo đã công bố về điều chỉnh liều hoặc khoảng cách dùng liều dựa trên mức độ
+nghiêm trọng của rối loạn chức năng thận được biểu thị bằng độ thanh thải creatinin. Bất kỳ sự điều
+chỉnh liều nào như vậy đều là một ước tính ban đầu và nên được theo sau bởi dữ liệu nồng độ trong
+huyết tương (nếu có) và quan sát lâm sàng để tối ưu hóa hơn nữa liệu pháp điều trị cho từng bệnh
+nhân cụ thể. Bệnh gan (Liver Disease)
+Các xét nghiệm chức năng gan tiêu chuẩn không hữu ích trong việc điều chỉnh liều trong các bệnh
+như viêm gan hoặc xơ gan. Chuyển hóa bước đầu có thể giảm, dẫn đến tăng sinh khả dụng đường
+uống như một hệ quả của rối loạn chức năng tế bào gan, biến đổi cấu trúc gan, và các shunt cửa - chủ (portacaval shunts). Sinh khả dụng đường uống đối với các thuốc có chuyển hóa bước đầu cao
+như morphine, meperidine, midazolam, và nifedipine tăng gần gấp đôi ở bệnh nhân xơ gan so với
+những người có chức năng gan bình thường. Do đó, kích thước liều uống của các thuốc này nên
+được giảm trong tình huống này. Suy tim và sốc (Heart Failure and Shock)
+Trong điều kiện giảm tưới máu mô, cung lượng tim được tái phân bố để bảo tồn lưu lượng máu đến
+tim và não với sự đánh đổi bằng việc giảm tưới máu cho các mô khác (Chương 264). Kết quả là, các thuốc có thể được phân bố vào một thể tích phân bố nhỏ hơn, nồng độ thuốc cao hơn sẽ hiện
+diện trong huyết tương, và các mô được tưới máu tốt nhất (não và tim) sẽ tiếp xúc với các nồng độ
+cao hơn này, dẫn đến gia tăng các tác dụng trên CNS hoặc trên tim. Ngoài ra, việc giảm tưới máu
+thận và gan có thể làm suy giảm độ thanh thải thuốc. Một hậu quả khác của suy tim nặng là giảm
+tưới máu ruột, điều này có thể làm giảm hấp thu thuốc và do đó dẫn đến giảm hoặc mất tác dụng
+của các liệu pháp dùng đường uống. Sử dụng thuốc ở người cao tuổi (Drug Use in the Elderly)
+Ở người cao tuổi, nhiều bệnh lý kết hợp và các thuốc được sử dụng để điều trị chúng dẫn đến nhiều
+tương tác thuốc và ADR hơn. Sự lão hóa cũng dẫn đến những thay đổi trong chức năng của các cơ
+quan, đặc biệt là các cơ quan liên quan đến việc xử lý thuốc (disposition). Liều khởi đầu nên thấp
+hơn liều thông thường ở người trưởng thành và nên được tăng lên từ từ. Số lượng thuốc, và số liều
+mỗi ngày, nên được giữ ở mức thấp nhất có thể. Các ADR đặc biệt phổ biến ở người cao tuổi do sự thay đổi dược động học và dược lực học, việc sử
+dụng thường xuyên các phác đồ nhiều thuốc, và các bệnh đồng mắc. Ví dụ, việc sử dụng các
+benzodiazepine có thời gian bán thải dài có liên quan đến sự xuất hiện của gãy xương hông ở bệnh
+nhân cao tuổi, có khả năng phản ánh cả nguy cơ té ngã do các thuốc này (do tăng tác dụng an thần)
+và sự gia tăng tỷ lệ mắc bệnh loãng xương ở bệnh nhân cao tuổi. Sử dụng thuốc ở trẻ em (Drug Use in Children)
+Các con đường chuyển hóa thuốc và đáp ứng thuốc trưởng thành với tốc độ khác nhau sau khi sinh, và kích thước tương đối của các khoang cơ thể khác nhau cũng như chức năng của các cơ quan khác
+nhau thay đổi trong quá trình phát triển. Tuy nhiên, có rất ít nghiên cứu cung cấp bằng chứng vững
+chắc để hướng dẫn định liều ở trẻ em, do đó trong thực hành, các liều được điều chỉnh theo kích
+thước (cân nặng hoặc diện tích bề mặt cơ thể) như một ước tính ban đầu trừ khi có sẵn dữ liệu đặc
+hiệu theo lứa tuổi. TƯƠNG TÁC GIỮA CÁC THUỐC (INTERACTIONS BETWEEN DRUGS)
+Tương tác thuốc có thể làm phức tạp quá trình điều trị bằng cách làm tăng hoặc giảm tác dụng của
+một thuốc; các tương tác có thể dựa trên những thay đổi trong sự xử lý thuốc hoặc trong đáp ứng
+thuốc mà không có sự thay đổi về nồng độ thuốc (Bảng 71-2). Các tương tác phải được xem xét
+trong chẩn đoán phân biệt của bất kỳ đáp ứng bất thường nào xảy ra trong quá trình điều trị bằng
+thuốc. Người kê đơn nên nhận thức rằng bệnh nhân thường đến với họ cùng với một tiền sử dùng
+thuốc tích lũy được từ các trải nghiệm y tế trước đây, thường với nhiều bác sĩ khác nhau, những
+người có thể không biết hết tất cả các loại thuốc của bệnh nhân. Tiền sử dùng thuốc tỉ mỉ nên liệt kê
+tất cả các loại thuốc, bao gồm các chế phẩm thường không được tự giác khai báo trong quá trình hỏi
+bệnh, chẳng hạn như thuốc không kê đơn (OTC), thực phẩm chức năng bổ sung sức khỏe, và các
+thuốc dùng tại chỗ như thuốc nhỏ mắt. Danh sách các tương tác có sẵn từ một số nguồn điện tử. Mặc dù việc kỳ vọng bác sĩ lâm sàng ghi nhớ những danh sách này là không thực tế, một số thuốc
+nhất định luôn tiềm ẩn nguy cơ tạo ra các tương tác, thường bằng cách ức chế hoặc cảm ứng các
+con đường thải trừ thuốc cụ thể; những thuốc này bao gồm các chất ức chế CYP2D6, CYP3A, và P- glycoprotein (Bảng 71-1) và các chất cảm ứng CYP3A/P-glycoprotein (Bảng 71-2). Theo đó, khi
+bắt đầu hoặc ngừng các thuốc này, người kê đơn phải đặc biệt cảnh giác với khả năng xảy ra tương
+## tác. PHẢN ỨNG CÓ HẠI CỦA THUỐC (ADVERSE DRUG REACTIONS)
+Gánh nặng bệnh tật và tử vong do ADR có thể gây ra những khó khăn trong chẩn đoán vì chúng có
+thể liên quan đến mọi cơ quan và hệ thống của cơ thể và có thể bị nhầm lẫn với các dấu hiệu của
+bệnh nền. Ngoài ra, điều trị bằng thuốc cho các bệnh mạn tính như bệnh tâm thần hoặc tăng huyết
+áp không đạt được mục tiêu mong muốn ở tới một nửa số bệnh nhân được điều trị; do đó, tác dụng
+"bất lợi" phổ biến nhất của thuốc có thể là sự thất bại về hiệu quả. Các ADR có thể được phân loại thành hai nhóm lớn. Các phản ứng Loại A (Type A reactions) là kết
+quả của sự phóng đại một tác dụng dược lý định trước của thuốc, chẳng hạn như tăng chảy máu với
+thuốc chống đông hoặc ức chế tủy xương với một số thuốc chống ung thư, và những phản ứng này
+có xu hướng phụ thuộc vào liều. Các phản ứng Loại B (Type B reactions) là kết quả của các tác
+dụng độc tính không liên quan đến các tác dụng dược lý định trước. Các tác dụng sau thường không
+được dự đoán trước (đặc biệt là với các thuốc mới) và thường nghiêm trọng, đồng thời có thể là kết
+quả của các cơ chế đã được công nhận (thường là miễn dịch) cũng như các cơ chế chưa từng được
+mô tả trước đây. Các phản ứng Loại B có thể xảy ra ở liều thấp và thường được gọi là không phụ
+thuộc liều. Trước khi được cơ quan quản lý phê duyệt và đưa ra thị trường, các thuốc mới chỉ được thử nghiệm
+trên tương đối ít bệnh nhân, những người có xu hướng ít bệnh hơn và có ít bệnh đồng mắc hơn so
+với những bệnh nhân sau đó sẽ nhận thuốc trong điều trị. Do số lượng tương đối nhỏ bệnh nhân
+được nghiên cứu trong các thử nghiệm lâm sàng và tính chất chọn lọc của những bệnh nhân này, các ADR nghiêm trọng hiếm gặp thường không được phát hiện trước khi một thuốc được phê duyệt;
+thực tế, nếu chúng được phát hiện, các thuốc mới thường sẽ không được phê duyệt. Vì vậy, các bác
+sĩ cần thận trọng trong việc kê đơn các thuốc mới và cảnh giác trước sự xuất hiện của các ADR
+chưa từng được ghi nhận trước đây.
+Làm sáng tỏ các cơ chế làm cơ sở cho ADR có thể hỗ trợ phát triển các hợp chất an toàn hơn hoặc
+cho phép loại trừ một phân nhóm bệnh nhân có nguy cơ đặc biệt cao khỏi việc tiếp xúc với thuốc. Các hệ thống báo cáo phản ứng có hại quốc gia, chẳng hạn như các hệ thống được vận hành bởi
+Cục Quản lý Thực phẩm và Dược phẩm (Food and Drug Administration) (các ADR nghi ngờ có thể
+được báo cáo trực tuyến tại https://www.fda.gov/safety/medwatch-fda-safety-information-and- adverse-event-reportingprogram) và Ủy ban An toàn Thuốc tại Vương quốc Anh (Committee on
+Safety of Medicines in Great Britain), có thể tỏ ra hữu ích. Đôi khi, các tác dụng "bất lợi" có thể được khai thác để phát triển một chỉ định hoàn toàn mới cho
+một loại thuốc. Sự mọc tóc không mong muốn trong quá trình điều trị bằng minoxidil ở những bệnh
+nhân tăng huyết áp nặng đã dẫn đến việc phát triển thuốc này cho mục đích kích thích mọc tóc. Sildenafil ban đầu được phát triển như một thuốc chống đau thắt ngực, nhưng tác dụng làm thuyên
+giảm rối loạn cương dương của nó không chỉ dẫn đến một chỉ định dùng thuốc mới mà còn dẫn đến
+việc gia tăng hiểu biết về vai trò của phosphodiesterase type 5 trong mô cương. Bảng 71-2: Tương tác thuốc (Drug Interactions)
+## CƠ CHẾ VÍ DỤ
+Các tương tác dược động học làm giảm tác dụng của thuốc
+Giảm hấp thu do liên kết thuốc trong ruột Thuốc kháng acid hoặc chất gắn acid mật làm giảm hấp thu
+của nhiều thuốc:
+Thuốc kháng acid/tetracycline
+Cholestyramine/digoxin Giảm độ tan do thay đổi pH dạ dày Thuốc chẹn thụ thể H2 hoặc thuốc ức chế bơm proton làm
+giảm độ tan và sự hấp thu của các base yếu:
+Omeprazole/ketoconazole
+Cảm ứng chuyển hóa thuốc và/hoặc vận chuyển thuốc:
+Rifampin Carbamazepine
+Phenytoin Cỏ St. John (St. John’s wort)
+Glutethimide (cũng như hút thuốc lá, phơi nhiễm với thuốc
+trừ sâu chứa clo, và uống rượu mạn tính)
+Giảm nồng độ và tác dụng của:
+Warfarin Quinidine
+Cyclosporine
+Losartan Thuốc tránh thai đường uống
+Methadone
+Dabigatran Giảm hoạt hóa sinh học của tiền dược Thuốc ức chế bơm proton có thể ngăn cản sự hoạt hóa sinh
+học của clopidogrel
+Chất ức chế CYP2D6 (fluoxetine, paroxetine, quinidine và
+các thuốc khác) có thể ngăn cản sự hoạt hóa sinh học của
+codeine
+Giảm vận chuyển thuốc đến các vị trí tác dụng hoạt động Thuốc chống trầm cảm ba vòng ngăn chặn sự thu nhận
+clonidine vào các neuron adrenergic, ngăn cản các tác dụng
+hạ huyết áp
+Các tương tác dược động học làm tăng tác dụng của thuốc
+Ức chế chuyển hóa thuốc Cimetidine (ức chế nhiều CYP):
+Warfarin Theophylline
+Phenytoin Chất ức chế CYP2D6^a/thuốc chẹn beta (β blockers)
+Chất ức chế CYP3A^a:
+Thuốc ức chế men khử HMG-CoA
+Colchicine (nguy cơ ngộ độc)
+Giảm nhu cầu liều cyclosporine
+Ức chế vận chuyển thuốc Amiodarone (ức chế nhiều CYP và
+P-glycoprotein):
+Warfarin Digoxin Dabigatran Ức chế chuyển hóa thuốc gây tích lũy các chất chuyển hóa
+độc hại
+Allopurinol (chất ức chế xanthine oxidase) ức chế một con
+đường thay thế để đào thải azathioprine và 6- mercaptopurine, làm tăng nguy cơ ngộ độc
+## CƠ CHẾ VÍ DỤ
+Giảm đào thải do thay đổi chức năng thận Chất ức chế vận chuyển ở ống thận (phenylbutazone, probenecid, salicylate) làm tăng độc tính của methotrexate
+Tương tác thuốc về mặt dược lực học
+Tác dụng phối hợp trên cùng một quá trình sinh học Chảy máu quá mức với sự phối hợp các thuốc kháng tiểu
+cầu, thuốc chống đông và
+## NSAID
+Loạn nhịp tim liên quan đến QT dài với
+thuốc chống loạn nhịp kéo dài QT cộng với thuốc lợi tiểu Tăng kali máu với thuốc ức chế ACE cộng với kali
+Hạ huyết áp với nitrat cộng với sildenafil
+Tác dụng đối kháng trên cùng một quá trình sinh học Mất tác dụng của thuốc hạ huyết áp với
+## NSAID
+^a Xem Bảng 71-1. Chữ viết tắt: ACE, men chuyển angiotensin (angiotensin-converting enzyme); CYP, cytochrome P;
+NSAID, thuốc chống viêm không steroid (nonsteroidal anti-inflammatory drug). PHẠM VI CỦA VẤN ĐỀ PHẢN ỨNG CÓ HẠI CỦA THUỐC (SCOPE OF
+## THE ADVERSE DRUG REACTION PROBLEM)
+Một ước tính ở Vương quốc Anh cho thấy 6.5% tổng số trường hợp nhập viện là do các phản ứng
+có hại của thuốc (adverse drug reactions - ADR) và 2.3% trong số những bệnh nhân này (0.15%) đã
+tử vong do hậu quả đó. Các thuốc thủ phạm phổ biến nhất là aspirin, thuốc chống viêm không
+steroid, thuốc lợi tiểu, warfarin, thuốc ức chế ACE, thuốc chống trầm cảm, thuốc phiện, digoxin, steroid và clopidogrel. Một nghiên cứu vào cuối những năm 1990 gợi ý rằng ADR chịu trách nhiệm
+cho >100,000 ca tử vong tại bệnh viện ở Hoa Kỳ, khiến chúng trở thành nguyên nhân gây tử vong
+tại bệnh viện phổ biến thứ tư đến thứ sáu. Một nghiên cứu khác 10 năm sau đó cho thấy không có
+sự thay đổi nào trong xu hướng này. Các ADR nghiêm trọng cũng được ghi nhận rõ ràng với các phương thuốc "thảo dược" và các hợp
+chất OTC; các ví dụ bao gồm độc tính gan liên quan đến kava, hội chứng tăng bạch cầu ái toan - đau cơ liên quan đến L-tryptophan, và đột quỵ liên quan đến phenylpropanolamine, mỗi trường hợp
+đều đã gây ra các ca tử vong. ĐỘC TÍNH KHÔNG LIÊN QUAN ĐẾN HOẠT TÍNH DƯỢC LÝ NGUYÊN
+## PHÁT CỦA THUỐC (TOXICITY UNRELATED TO A DRUG'S PRIMARY
+## PHARMACOLOGIC ACTIVITY)
+Thuốc hoặc phổ biến hơn là các chất chuyển hóa có hoạt tính phản ứng được tạo ra bởi các CYP có
+thể liên kết cộng hóa trị với các đại phân tử mô (ví dụ: protein hoặc DNA) để gây ra độc tính cho
+mô. Do bản chất phản ứng của các chất chuyển hóa này, sự liên kết cộng hóa trị thường xảy ra gần
+vị trí tạo ra chúng, điển hình là gan. Acetaminophen Một nguyên nhân phổ biến gây độc tính gan do thuốc là dùng quá liều
+acetaminophen (Chương 351). Thông thường, các chất chuyển hóa có hoạt tính phản ứng được giải
+độc bằng cách kết hợp với glutathione ở gan. Khi glutathione bị cạn kiệt, các chất chuyển hóa này
+sẽ liên kết thay thế vào protein gan, dẫn đến tổn thương tế bào gan. Tình trạng hoại tử gan do uống
+acetaminophen có thể được phòng ngừa hoặc làm giảm bớt bằng cách sử dụng các chất như N- acetylcysteine nhằm làm giảm sự liên kết của các chất chuyển hóa ái điện tử với các protein gan. Nguy cơ hoại tử gan liên quan đến acetaminophen tăng lên ở những bệnh nhân đang dùng các thuốc
+như phenobarbital hoặc phenytoin, vốn làm tăng tốc độ chuyển hóa thuốc, hoặc ethanol, chất làm
+cạn kiệt nguồn dự trữ glutathione. Các phản ứng miễn dịch (Immunologic Reactions) Việc sinh ra một đáp ứng miễn dịch đối với
+thuốc thường đòi hỏi sự hoạt hóa in vivo và liên kết cộng hóa trị với protein, carbohydrate hoặc acid
+nucleic. Sự kích thích sản xuất kháng thể bởi thuốc có thể làm trung gian gây tổn thương mô thông
+qua một số cơ chế. Kháng thể có thể tấn công thuốc khi thuốc gắn cộng hóa trị vào một tế bào và do
+đó phá hủy tế bào đó. Điều này xảy ra trong bệnh thiếu máu tán huyết do penicillin. Các phức hợp
+kháng thể - thuốc - kháng nguyên có thể được hấp phụ thụ động bởi một tế bào bàng quan
+(bystander cell), tế bào này sau đó bị phá hủy bởi sự hoạt hóa bổ thể; điều này xảy ra trong chứng
+giảm tiểu cầu do quinine và quinidine. Giảm tiểu cầu do heparin xuất hiện khi các kháng thể chống
+lại các phức hợp của peptide yếu tố tiểu cầu 4 và heparin tạo ra các phức hợp miễn dịch làm hoạt
+hóa tiểu cầu; do đó, tình trạng giảm tiểu cầu đi kèm với huyết khối "nghịch lý" ("paradoxical"
+thrombosis) và được điều trị bằng các chất ức chế thrombin. Thuốc hoặc các chất chuyển hóa có
+hoạt tính phản ứng của chúng có thể làm biến đổi mô của vật chủ, khiến mô đó trở thành kháng
+nguyên và kích thích sinh tự kháng thể; bệnh lupus ban đỏ do hydralazine hoặc procainamide gây ra
+là một ví dụ. Bất sản hồng cầu đơn thuần do thuốc (Chương 107) là do một phản ứng thuốc dựa trên
+cơ chế miễn dịch. Bệnh huyết thanh (Chương 363) là kết quả của sự lắng đọng các phức hợp thuốc - kháng thể lưu hành trên bề mặt nội mô. Nhiều loại thuốc, đặc biệt là các kháng sinh, thuốc ức chế
+ACE và aspirin, có thể kích phát phản vệ kèm theo việc sản xuất IgE, chất này liên kết với màng
+dưỡng bào (mast cell). Sự tiếp xúc với một kháng nguyên thuốc sẽ khởi động một chuỗi các biến cố
+sinh hóa trong dưỡng bào và dẫn đến việc giải phóng các chất trung gian có thể gây ra mày đay, thở
+khò khè, đỏ bừng mặt, chảy nước mũi và (đôi khi) tụt huyết áp đặc trưng. Thuốc cũng có thể kích phát các đáp ứng miễn dịch qua trung gian tế bào. Một phản ứng nghiêm
+trọng là hội chứng Stevens-Johnson/hoại tử thượng bì nhiễm độc (SJS/TEN), có thể dẫn đến tử
+vong do bong tróc da diện rộng qua trung gian tế bào T. Một phản ứng thuốc khác có thể qua trung
+gian miễn dịch là hội chứng DRESS (phản ứng thuốc với tăng bạch cầu ái toan và các triệu chứng
+toàn thân - drug reaction with eosinophilia and systemic symptoms), một ADR hiếm gặp với diễn
+tiến tái phát mạn tính, thường được khởi phát bởi các thuốc chống co giật và có thể phát sinh từ sự
+tái hoạt của virus herpes. Như đã mô tả trong Chương 72, các biến thể di truyền đặc hiệu dường như
+là cần thiết nhưng không đủ để gây ra SJS/TEN hoặc DRESS. Trong khi việc sử dụng các kháng thể nhắm vào các điểm kiểm soát miễn dịch (immune
+checkpoints) đang cải thiện đáng kể tiên lượng trong nhiều bệnh ung thư, các tác nhân này cũng có
+liên quan đến sự xuất hiện không thể dự đoán trước của nhiều ADR rõ ràng liên quan đến miễn dịch. Một số tình trạng, như viêm đại tràng hoặc viêm tuyến giáp, có thể tự giới hạn hoặc kiểm soát được
+về mặt y tế, trong khi những tình trạng khác, đáng chú ý là viêm cơ tim, hiếm gặp hơn nhưng có thể
+gây tử vong nhanh chóng. CHẨN ĐOÁN VÀ ĐIỀU TRỊ CÁC PHẢN ỨNG CÓ HẠI CỦA THUỐC
+## (DIAGNOSIS AND TREATMENT OF ADVERSE DRUG REACTIONS)
+Một ADR nghi ngờ xuất hiện sau khi đưa vào một loại thuốc mới tự nhiên quy kết cho loại thuốc đó. Điều quan trọng nữa là phải nhớ rằng một tương tác thuốc có thể là nguyên nhân chịu trách nhiệm. Do đó, ví dụ, một bệnh nhân đang dùng liều warfarin ổn định mạn tính có thể xuất hiện một biến
+chứng chảy máu sau khi bắt đầu dùng amiodarone; điều này không phản ánh một phản ứng trực tiếp
+đối với amiodarone mà đúng hơn là tác dụng của nó trong việc ức chế chuyển hóa warfarin.
+Các tác dụng có hại như hạ đường huyết do insulin hoặc chảy máu do thuốc chống đông dễ dàng
+liên quan đến một loại thuốc cụ thể hơn là các triệu chứng không đặc hiệu như phát ban; sốt do
+thuốc thường thoát khỏi chẩn đoán ban đầu vì sốt là một biểu hiện rất phổ biến của bệnh tật. Các danh sách ADR điện tử có thể hữu ích. Tuy nhiên, các tài liệu biên soạn toàn diện thường cung
+cấp ít góc nhìn về mặt tần suất và mức độ nghiêm trọng, những yếu tố có thể thay đổi đáng kể giữa
+các bệnh nhân. Các bất thường như thiếu hụt G6PD, nồng độ pseudocholinesterase huyết thanh, hoặc xác định kiểu
+gen có thể hữu ích trong chẩn đoán (Chương 72). Khi một ADR được nghi ngờ, việc ngừng thuốc nghi ngờ sau đó phản ứng biến mất là bằng chứng
+giả định về một bệnh lý do thuốc gây ra. Bằng chứng xác nhận có thể được tìm kiếm bằng cách cẩn
+thận dùng lại thuốc và xem liệu phản ứng có xuất hiện trở lại hay không. Tuy nhiên, việc thử thách
+lại (rechallenge) chỉ nên được thực hiện nếu thuốc thủ phạm nghi ngờ là thiết yếu cho việc chăm
+sóc bệnh nhân. Khi phản ứng được cho là do cơ chế miễn dịch, việc thử thách lại thường được tránh. Xét nghiệm các bất thường di truyền (ví dụ: thiếu hụt G6PD, nồng độ pseudocholinesterase huyết
+thanh thấp, hoặc xác định kiểu gen; Chương 72) có thể hữu ích trong chẩn đoán. Các ADR nghiêm trọng qua trung gian miễn dịch đã được điều trị bằng steroid liều cao; các tác
+nhân khác như rituximab, infliximab, abatacept, hoặc mycophenolate mofetil, cũng như thay huyết
+tương (plasmapheresis), đã được sử dụng với các mức độ thành công khác nhau. Nếu bệnh nhân đang dùng nhiều loại thuốc khi nghi ngờ có ADR, các thuốc có nhiều khả năng chịu
+trách nhiệm nhất thường có thể được nhận diện; điều này phải bao gồm cả các tác nhân thủ phạm
+tiềm tàng cũng như các thuốc làm thay đổi sự đào thải của chúng. Tất cả các thuốc có thể được
+ngừng cùng một lúc hoặc, nếu điều này không thực tế, ngừng từng thuốc một, bắt đầu với những
+thuốc bị nghi ngờ nhất, và bệnh nhân được theo dõi để tìm các dấu hiệu cải thiện. Thời gian cần
+thiết để một ADR phụ thuộc vào nồng độ biến mất phụ thuộc vào thời gian cần thiết để nồng độ
+giảm xuống dưới phạm vi liên quan đến ADR; điều đó, đến lượt nó, lại phụ thuộc vào nồng độ ban
+đầu trong máu và vào tốc độ đào thải hoặc chuyển hóa của thuốc. Các tác dụng có hại của các thuốc
+có thời gian bán thải dài hoặc những tác dụng không liên quan trực tiếp đến nồng độ trong huyết
+thanh có thể mất một thời gian đáng kể để biến mất. QUY TRÌNH PHÁT TRIỂN THUỐC (THE DRUG DEVELOPMENT
+## PROCESS)
+Điều trị bằng thuốc là một đặc tính cổ xưa của văn hóa loài người. Các phương pháp điều trị đầu
+tiên là các chất chiết xuất từ thực vật được phát hiện theo kinh nghiệm là có hiệu quả cho các chỉ
+định như sốt, đau, hoặc khó thở. Cách tiếp cận theo kinh nghiệm dựa trên triệu chứng này đối với sự
+phát triển thuốc đã bị thay thế trong thế kỷ hai mươi bằng việc xác định các hợp chất nhắm vào các
+quá trình sinh học cơ bản hơn, chẳng hạn như sự phát triển của vi khuẩn hoặc huyết áp tăng cao. Thuật ngữ "viên đạn thần kỳ" ("magic bullet"), được Paul Ehrlich đặt ra để mô tả việc tìm kiếm các
+hợp chất hiệu quả cho bệnh giang mai, đã thâu tóm bản chất của niềm hy vọng rằng việc tìm hiểu
+các quá trình sinh học cơ bản sẽ dẫn đến các liệu pháp mới có hiệu quả cao. Một điểm khởi đầu phổ biến cho sự phát triển của nhiều liệu pháp hiện đại được sử dụng rộng rãi là
+phát hiện sinh học cơ bản chỉ ra các phân tử mục tiêu tiềm năng: các ví dụ về những phân tử mục
+tiêu như vậy bao gồm HMG-CoA reductase, một bước then chốt trong quá trình sinh tổng hợp
+cholesterol, hoặc đột biến BRAF V600E dường như thúc đẩy sự phát triển của một số khối u hắc tố
+ác tính (malignant melanomas) và các khối u khác. Sự phát triển của các hợp chất nhắm vào các
+phân tử này không chỉ tạo ra cuộc cách mạng trong điều trị các bệnh như tăng cholesterol máu hoặc
+u hắc tố ác tính mà còn bộc lộ các đặc tính sinh học mới của bệnh tật. Do đó, ví dụ, những thành
+công ngoạn mục ban đầu với vemurafenib (thuốc nhắm vào BRAF V600E) đã được theo sau bởi sự
+tái phát khối u gần như phổ biến, gợi ý mạnh mẽ rằng sự ức chế đơn độc con đường này sẽ không
+đủ để kiểm soát khối u. Lập luận này, đến lượt nó, ủng hộ quan điểm rằng nhiều bệnh lý phức tạp sẽ
+không thể chữa khỏi bằng cách nhắm vào một viên đạn thần kỳ duy nhất, mà đúng hơn là các thuốc
+đơn độc hoặc phối hợp tấn công vào nhiều con đường mà sự xáo trộn của chúng dẫn đến bệnh tật. Việc sử dụng liệu pháp phối hợp trong các bối cảnh như tăng huyết áp, bệnh lao, nhiễm HIV, và
+nhiều bệnh ung thư làm nổi bật tiềm năng cho quan điểm "sinh học hệ thống" ("systems biology")
+về điều trị bằng thuốc đã được phác thảo ở trên. Một cách tiếp cận phổ biến trong phát triển thuốc đương đại là bắt đầu bằng một quy trình sàng lọc
+thông lượng cao (high-throughput screening) để xác định (các) hóa chất "dẫn đường" ("lead") điều
+biến hoạt tính của một mục tiêu thuốc tiềm năng. Bước tiếp theo là áp dụng việc biến đổi hóa dược
+ngày càng tinh vi dựa trên chất "dẫn đường" để phát triển các hợp chất có tính đặc hiệu đối với mục
+tiêu đã chọn, không có các tác dụng "ngoài mục tiêu" ("off-target" effects), và có các đặc tính dược
+động học phù hợp cho việc sử dụng ở người (ví dụ: sinh khả dụng nhất quán, thời gian bán thải dài, và không có các đặc tính dược động học nguy cơ cao). Đánh giá thuốc ở đối tượng người sau đó
+tiến hành từ an toàn và dung nạp ban đầu (pha 1) đến tìm liều (pha 2) và sau đó đến các thử nghiệm
+hiệu quả quy mô lớn (pha 3). Đây là một quá trình rất tốn kém, và đại đa số các hợp chất dẫn đường
+đều thất bại ở một thời điểm nào đó. Do đó, cần có các phương pháp tiếp cận mới để sớm xác định
+những thành công và thất bại có khả năng xảy ra. Một ý tưởng, được mô tả thêm trong Chương 72, là sử dụng các phương pháp lập hồ sơ bộ gen (genomic) và các phương pháp lập hồ sơ thông lượng
+cao khác trong phát triển thuốc. Điều này có thể nhận diện các mục tiêu thuốc mới và xác định các
+phân nhóm bệnh mà đối với chúng, các thuốc đã được phê duyệt cho các chỉ định khác có thể được
+"tái sử dụng" ("repurposed"), qua đó tránh được quy trình phát triển tốn kém. Ngoài ra, các thuốc
+mà sự phát triển có dữ liệu di truyền học ở người hỗ trợ sẽ giảm bớt nguy cơ thất bại trong quy trình
+phát triển thuốc. TÓM TẮT (SUMMARY)
+Dược lý lâm sàng hiện đại nhằm mục đích thay thế chủ nghĩa kinh nghiệm trong việc sử dụng thuốc
+bằng liệu pháp dựa trên sự hiểu biết thấu đáo về các yếu tố quyết định đáp ứng của từng cá nhân đối
+với điều trị bằng thuốc. Dược lý học phân tử, dược động học, di truyền học, các thử nghiệm lâm
+sàng, và người kê đơn có kiến thức đều đóng góp vào quá trình này. Không bao giờ nên gọi bất kỳ
+đáp ứng thuốc nào là đặc ứng (idiosyncratic); tất cả các đáp ứng đều có một cơ chế mà sự hiểu biết
+về cơ chế đó sẽ giúp định hướng điều trị tiếp theo với loại thuốc đó. Sự hiểu biết đang mở rộng
+nhanh chóng này về tính biến thiên trong tác dụng của thuốc làm cho quá trình kê đơn thuốc ngày
+càng trở nên khó khăn đối với người thực hành lâm sàng. Tuy nhiên, các nguyên lý cơ bản nên định
+hướng cho quá trình này:  Lợi ích của điều trị bằng thuốc, dù được định nghĩa như thế nào, cũng phải lớn hơn nguy cơ.  Nên sử dụng liều lượng nhỏ nhất cần thiết để tạo ra hiệu quả mong muốn.  Số lượng thuốc và liều dùng mỗi ngày nên được giảm thiểu tối đa.  Mặc dù y văn đang mở rộng nhanh chóng, việc tiếp cận nó đang trở nên dễ dàng hơn; các công
+cụ điện tử để tìm kiếm cơ sở dữ liệu y văn và ý kiến khách quan sẽ ngày càng trở nên phổ biến.  Di truyền học đóng một vai trò trong việc xác định tính biến thiên của đáp ứng thuốc và đang
+trở thành một phần của thực hành lâm sàng (Chương 72).

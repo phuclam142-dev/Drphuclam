@@ -1,0 +1,105 @@
+{
+ "ch": 481,
+ "section": 16,
+ "title_vi": "DNA ty thể và các tính trạng cùng bệnh di truyền",
+ "title_en": "Mitochondrial DNA and Heritable Traits and Diseases",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày đặc điểm cấu trúc hệ gen ty thể (16.569 nucleotide, 37 gen) và sự phụ thuộc vào >1.400 gen nhân (nDNA).",
+  "Giải thích quy luật di truyền theo dòng mẹ (maternal inheritance), hiện tượng dị chất (heteroplasmy) và phân ly nguyên phân.",
+  "Liên hệ mức tải lượng đột biến dị chất với biểu hiện lâm sàng đa dạng của các bệnh ty thể (như MELAS)."
+ ],
+ "read": [
+  {
+   "t": "Cấu trúc và chức năng của DNA ty thể (mtDNA)"
+  },
+  {
+   "t": "Di truyền theo dòng mẹ và không tái tổ hợp"
+  },
+  {
+   "t": "Đa bội, tỷ lệ đột biến cao và hiện tượng dị chất (Heteroplasmy)"
+  },
+  {
+   "t": "Chẩn đoán bằng giải trình tự thế hệ mới (NGS) và điều trị"
+  }
+ ],
+ "points": [
+  {
+   "q": "Kích thước và số lượng gen của phân tử DNA ty thể (mtDNA) ở người?",
+   "a": "Gồm 16.569 nucleotide với 37 gen (chiếm 93% vùng mã hóa); hơn 1.400 protein ty thể còn lại do DNA trong nhân (nDNA) mã hóa."
+  },
+  {
+   "q": "Quy luật di truyền đặc trưng của mtDNA?",
+   "a": "Di truyền theo dòng mẹ (maternal inheritance) và không có sự tái tổ hợp."
+  },
+  {
+   "q": "Hiện tượng dị chất (heteroplasmy) giải thích điều gì trong gia đình mắc bệnh ty thể?",
+   "a": "Sự cùng tồn tại cả mtDNA bình thường và mtDNA đột biến trong cùng tế bào; tỷ lệ (tải lượng) đột biến khác nhau giữa các thành viên/mô giải thích tại sao có người bệnh nặng (như MELAS), người khác nhẹ hoặc khởi phát muộn."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Phân tử DNA ty thể (mtDNA) ở người chứa bao nhiêu gen và hơn 1.400 sản phẩm gen ty thể còn lại được mã hóa ở đâu?",
+   "o": [
+    "Chỉ có 2 gen trên mtDNA",
+    "1.400 gen trên mtDNA; 37 gen trong nhân",
+    "37 gen trên mtDNA (16.569 nucleotide); >1.400 gen còn lại nằm trong DNA nhân (nDNA)",
+    "Toàn bộ protein ty thể đều tự tổng hợp không cần gen nhân"
+   ],
+   "a": 2,
+   "e": "mtDNA chỉ mã hóa 37 gen; hơn 1.400 protein ty thể khác do gen nhân (nDNA) mã hóa và tuân theo di truyền Mendel.",
+   "ev": "Ngoại trừ 37 gen cấu thành nên phân tử DNA ty thể (mtDNA), hơn 1400 sản phẩm gen còn lại được mã hóa bởi các gen trong nhân (gọi là nDNA)"
+  },
+  {
+   "q": "Trong một gia đình mang đột biến mtDNA, một người mắc hội chứng MELAS nặng khi trẻ nhưng người anh/chị em lại biểu hiện rất nhẹ hoặc khởi phát muộn. Cơ chế nào giải thích sự khác biệt kiểu hình này?",
+   "o": [
+    "Hiện tượng dị chất (heteroplasmy) với tải lượng đột biến mtDNA khác nhau giữa các cá thể và mô",
+    "Di truyền liên kết nhiễm sắc thể Y",
+    "Lây truyền qua tiếp xúc thông thường",
+    "Đột biến chỉ xảy ra ở hồng cầu trưởng thành"
+   ],
+   "a": 0,
+   "e": "Do heteroplasmy và phân ly ngẫu nhiên khi phân bào, tải lượng mtDNA đột biến khác nhau dẫn đến mức độ nặng nhẹ rất khác nhau trong cùng gia đình.",
+   "ev": "một số thành viên trong gia đình mắc bệnh nhẹ hơn nhiều hoặc khởi phát muộn hơn, có lẽ là do tải lượng đột biến thấp hơn"
+  },
+  {
+   "q": "Đặc điểm di truyền kinh điển của các tính trạng và bệnh lý do đột biến trên mtDNA là gì?",
+   "o": [
+    "Di truyền theo dòng mẹ (mẹ truyền cho tất cả các con, bố không truyền)",
+    "Di truyền theo dòng bố (chỉ bố truyền cho con trai)",
+    "Di truyền lặn nhiễm sắc thể thường 25%",
+    "Chỉ xuất hiện ở nam giới"
+   ],
+   "a": 0,
+   "e": "mtDNA di truyền hoàn toàn theo dòng mẹ và không có tái tổ hợp.",
+   "ev": "MATERNAL INHERITANCE AND LACK OF RECOMBINATION"
+  },
+  {
+   "q": "Chức năng sinh hóa chủ yếu của ty thể trong tế bào là gì?",
+   "o": [
+    "Tổng hợp hemoglobin trong hồng cầu trưởng thành",
+    "Tạo ra ATP thông qua quá trình phosphoryl hóa oxy hóa dưới điều kiện hiếu khí",
+    "Dự trữ glycogen duy nhất của cơ thể",
+    "Sản xuất kháng thể IgG"
+   ],
+   "a": 1,
+   "e": "Ty thể tạo ATP qua chuỗi phosphoryl hóa oxy hóa hiếu khí, nên bệnh ty thể thường ảnh hưởng nặng các mô tiêu thụ nhiều năng lượng (não, cơ, tim).",
+   "ev": "Ty thể là các bào quan trong bào tương có chức năng chủ yếu là tạo ra ATP thông qua quá trình phosphoryl hóa oxy hóa (oxidative phosphorylation) dưới điều kiện hiếu khí."
+  },
+  {
+   "q": "Công nghệ xét nghiệm nào đã cải thiện đáng kể việc chẩn đoán di truyền lâm sàng các bệnh ty thể ở cả cấp độ hệ gen nhân và mtDNA?",
+   "o": [
+    "X-quang phổi thẳng",
+    "Nhuộm Gram đờm",
+    "Đo tốc độ lắng hồng cầu",
+    "Giải trình tự thế hệ mới (NGS)"
+   ],
+   "a": 3,
+   "e": "Giải trình tự thế hệ mới (NGS) cho phép khảo sát đồng thời cả mtDNA (kể cả mức độ dị chất) và các gen nDNA liên quan ty thể.",
+   "ev": "Giải trình tự thế hệ mới (NGS) đã cải thiện đáng kể việc đánh giá chẩn đoán di truyền lâm sàng các bệnh ty thể ở cả cấp độ hệ gen nhân và mtDNA."
+  }
+ ],
+ "imgq": []
+}

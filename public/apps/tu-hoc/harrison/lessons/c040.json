@@ -1,0 +1,102 @@
+{
+ "ch": 40,
+ "section": 2,
+ "title_vi": "Ho",
+ "title_en": "Cough",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt vai trò bảo vệ của phản xạ ho, biến chứng của ho quá mức và phân loại ho cấp tính (<3 tuần) với ho mạn tính (>8 tuần).",
+  "Nhận biết đặc điểm ho do thuốc ức chế ACE (tỷ lệ 5–30%, không phụ thuộc liều) và hướng xử trí thử ngừng thuốc."
+ ],
+ "read": [
+  {
+   "t": "Ho thực hiện chức năng bảo vệ thiết yếu cho đường dẫn khí và phổi nhằm ngăn ứ đọng chất tiết và hít sặc vật lạ gây nhiễm trùng, xẹp phổi và tổn thương hô hấp. Khi ho, các cơ thở ra co lại tạo ra áp lực dương trong lồng ngực cao tới 300 mmHg; tuy nhiên ho quá mức có thể gây kiệt sức, nôn ói, ngất và đau. Ho cấp tính (<3 tuần) thường gặp nhất do nhiễm trùng đường hô hấp, hít sặc hoặc hít phải hóa chất độc hại hay khói, trong khi ho mạn tính (>8 tuần) có thể do nhiều bệnh lý viêm, nhiễm trùng, khối u và tim mạch."
+  },
+  {
+   "t": "Ho khan, kích ứng kéo dài >2 tháng sau một hoặc nhiều đợt nhiễm trùng đường hô hấp (“ho sau viêm phế quản”) là nguyên nhân rất phổ biến của ho mạn tính, đặc biệt vào mùa đông. Một nguyên nhân thuốc quan trọng là thuốc ức chế ACE: ho do thuốc ức chế ACE xảy ra ở 5–30% bệnh nhân dùng thuốc và không phụ thuộc vào liều. Mọi bệnh nhân bị ho mạn tính không rõ nguyên nhân đang dùng thuốc ức chế ACE đều nên được thử ngừng thuốc, bất kể thời điểm khởi phát ho so với lúc bắt đầu dùng thuốc. Ngoài ra, theo dõi lưu lượng đỉnh thở ra tại nhà ở bệnh nhân đo đáng tin cậy là phương pháp hiệu quả về chi phí."
+  }
+ ],
+ "points": [
+  {
+   "q": "Áp lực dương tối đa trong lồng ngực khi cơ thở ra co lại trong phản xạ ho là bao nhiêu?",
+   "a": "Các cơ thở ra co lại tạo ra áp lực dương trong lồng ngực cao tới 300 mmHg."
+  },
+  {
+   "q": "Ngưỡng thời gian phân biệt ho cấp tính và ho mạn tính cùng các nhóm căn nguyên thường gặp là gì?",
+   "a": "Ho cấp tính (<3 tuần) thường do nhiễm trùng đường hô hấp, hít sặc hoặc hít phải hóa chất độc hại/khói; ho mạn tính (>8 tuần) có thể do nhiều bệnh lý tim phổi (viêm, nhiễm trùng, khối u, tim mạch)."
+  },
+  {
+   "q": "Tần suất và tính chất phụ thuộc liều của ho do thuốc ức chế ACE là như thế nào?",
+   "a": "Xảy ra ở 5–30% bệnh nhân dùng thuốc ức chế ACE và không phụ thuộc vào liều."
+  },
+  {
+   "q": "Khi bệnh nhân đang dùng thuốc ức chế ACE bị ho mạn tính không rõ nguyên nhân, cần xử trí bước đầu ra sao?",
+   "a": "Nên có một giai đoạn thử ngừng thuốc ức chế ACE, bất kể thời điểm khởi phát ho so với thời điểm bắt đầu điều trị."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khi phản xạ ho xảy ra, sự co của các cơ thở ra có thể tạo ra áp lực dương trong lồng ngực cao tới mức nào?",
+   "o": [
+    "30 mmHg",
+    "100 mmHg",
+    "300 mmHg",
+    "600 mmHg"
+   ],
+   "a": 2,
+   "e": "Các cơ thở ra co lại trong quá trình ho tạo ra áp lực dương trong lồng ngực cao tới 300 mmHg.",
+   "ev": "Các cơ thở ra co lại, tạo ra áp lực dương trong lồng ngực cao tới 300 mmHg."
+  },
+  {
+   "q": "Ho mạn tính được xác định khi triệu chứng kéo dài trên mốc thời gian nào sau đây?",
+   "o": [
+    ">2 tuần",
+    ">3 tuần",
+    ">6 tháng",
+    ">8 tuần"
+   ],
+   "a": 3,
+   "e": "Ho cấp tính kéo dài <3 tuần, còn ho mạn tính được định nghĩa khi kéo dài >8 tuần.",
+   "ev": "Ho mạn tính (>8 tuần) có thể do nhiều bệnh lý tim phổi khác nhau gây ra, bao gồm các nguyên nhân viêm, nhiễm trùng, khối u và tim mạch."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân sử dụng thuốc ức chế ACE gặp tác dụng phụ ho và mối liên quan với liều thuốc là gì?",
+   "o": [
+    "1–2% và phụ thuộc chặt chẽ vào liều",
+    "5–30% và không phụ thuộc vào liều",
+    "50–60% và chỉ xảy ra ở liều cao",
+    ">80% và chỉ gặp trong tuần đầu dùng thuốc"
+   ],
+   "a": 1,
+   "e": "Ho do thuốc ức chế ACE xảy ra ở 5–30% người dùng và không phụ thuộc vào liều lượng thuốc.",
+   "ev": "Ho do thuốc ức chế ACE xảy ra ở 5–30% bệnh nhân dùng các thuốc này và không phụ thuộc vào liều."
+  },
+  {
+   "q": "Thái độ xử trí đúng đối với một bệnh nhân bị ho mạn tính không rõ nguyên nhân đang dùng thuốc ức chế ACE (dù khởi phát ho sau khi dùng thuốc rất lâu) là gì?",
+   "o": [
+    "Nên có một giai đoạn thử ngừng thuốc bất kể thời điểm khởi phát ho so với lúc bắt đầu dùng thuốc",
+    "Giảm một nửa liều thuốc ức chế ACE vì ho phụ thuộc liều",
+    "Không cần ngừng thuốc nếu ho xuất hiện muộn sau khi bắt đầu điều trị",
+    "Chỉ định kháng sinh tĩnh mạch 7–10 ngày ngay"
+   ],
+   "a": 0,
+   "e": "Bất kỳ bệnh nhân nào bị ho mạn tính không rõ nguyên nhân đang dùng thuốc ức chế ACE đều nên thử ngừng thuốc, bất kể thời điểm khởi phát ho so với thời điểm bắt đầu dùng thuốc.",
+   "ev": "Bất kỳ bệnh nhân nào bị ho mạn tính không rõ nguyên nhân đang dùng thuốc ức chế ACE nên có một giai đoạn thử ngừng thuốc, bất kể thời điểm khởi phát ho so với thời điểm bắt đầu điều trị bằng thuốc ức chế ACE."
+  },
+  {
+   "q": "Nguyên nhân nào sau đây là nguyên nhân rất phổ biến của ho mạn tính kéo dài >2 tháng, đặc biệt vào những tháng mùa đông?",
+   "o": [
+    "Ho khan, kích ứng sau một hoặc nhiều đợt nhiễm trùng đường hô hấp (“ho sau viêm phế quản”)",
+    "Hít phải hóa chất độc hại cấp tính trong 24 giờ",
+    "Tắc tĩnh mạch võng mạc",
+    "Hội chứng Plummer-Vinson"
+   ],
+   "a": 0,
+   "e": "Ho khan, kích ứng kéo dài >2 tháng sau nhiễm trùng đường hô hấp (“ho sau viêm phế quản”) là nguyên nhân rất phổ biến của ho mạn tính, đặc biệt vào mùa đông.",
+   "ev": "Ho khan, kích ứng kéo dài >2 tháng sau một hoặc nhiều đợt nhiễm trùng đường hô hấp (“ho sau viêm phế quản”) là một nguyên nhân rất phổ biến của ho mạn tính, đặc biệt là vào những tháng mùa đông."
+  }
+ ],
+ "imgq": []
+}

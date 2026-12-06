@@ -1,0 +1,102 @@
+{
+ "ch": 228,
+ "section": 5,
+ "title_vi": "Giới thiệu về nhiễm ký sinh trùng",
+ "title_en": "Introduction to Parasitic Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt hai nhóm ký sinh trùng chính (giun sán và động vật nguyên sinh) và các bệnh chỉ điểm AIDS thường gặp.",
+  "Vận dụng khai thác tiền sử dịch tễ du lịch, phơi nhiễm và thời gian ủ bệnh để định hướng chẩn đoán ký sinh trùng."
+ ],
+ "read": [
+  {
+   "t": "Phân loại ký sinh trùng (protozoa, helminths) và nhiễm trùng ở vật chủ suy giảm miễn dịch"
+  },
+  {
+   "t": "Tiếp cận bệnh nhân có tiền sử du lịch và sốt sau khi trở về từ vùng lưu hành"
+  }
+ ],
+ "points": [
+  {
+   "q": "Theo quy ước y học, thuật ngữ ký sinh trùng (parasite) được dùng riêng cho hai nhóm sinh vật nào?",
+   "a": "Giun sán (helminths) và động vật nguyên sinh (protozoa), các sinh vật lớn hơn và phức tạp hơn vi khuẩn và virus."
+  },
+  {
+   "q": "Bốn tác nhân động vật nguyên sinh nào có nguy cơ gây nhiễm trùng lan tỏa ở người suy giảm miễn dịch và được xem là bệnh lý chỉ điểm AIDS?",
+   "a": "Leishmania, Toxoplasma, Cryptosporidium và Trypanosoma cruzi."
+  },
+  {
+   "q": "Vì sao P. vivax và P. ovale đòi hỏi điều trị đặc hiệu bổ sung bằng primaquine?",
+   "a": "Vì P. vivax và P. ovale tạo ra các thể ngủ kéo dài trong gan (hypnozoites), phải được điều trị tiệt căn bằng primaquine."
+  },
+  {
+   "q": "Ý nghĩa của khoảng thời gian sốt khởi phát vài tháng sau khi trở về từ vùng nhiệt đới?",
+   "a": "Sốt bắt đầu vài tháng hoặc muộn hơn sau khi trở về khiến sốt rét trở thành một chẩn đoán có khả năng cao, và cần hỏi kỹ việc tuân thủ dự phòng sốt rét."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo quy ước trong y học lâm sàng, định danh ký sinh trùng được dành riêng cho hai nhóm sinh vật nào?",
+   "o": [
+    "Vi nấm và vi khuẩn nội bào",
+    "Xoắn khuẩn và Rickettsia",
+    "Virus ARN và prion",
+    "Giun sán (helminths) và động vật nguyên sinh (protozoa)"
+   ],
+   "a": 3,
+   "e": "Dù nhiều vi khuẩn và virus sống ký sinh, theo quy ước y học thuật ngữ ký sinh trùng chỉ dành cho giun sán và động vật nguyên sinh.",
+   "ev": "theo quy ước, định danh ký sinh trùng được dành riêng cho giun sán (helminths) và động vật nguyên sinh (protozoa)."
+  },
+  {
+   "q": "Nhóm động vật nguyên sinh nào sau đây gây nhiễm trùng lan tỏa nguy hiểm ở người suy giảm miễn dịch và thuộc nhóm bệnh lý chỉ điểm AIDS?",
+   "o": [
+    "Leishmania, Toxoplasma, Cryptosporidium và Trypanosoma cruzi",
+    "Enterobius vermicularis và Ascaris",
+    "Giardia lamblia đơn thuần",
+    "Naegleria fowleri"
+   ],
+   "a": 0,
+   "e": "Người suy giảm miễn dịch có nguy cơ nhiễm lan tỏa với Leishmania, Toxoplasma, Cryptosporidium và Trypanosoma cruzi (các bệnh lý chỉ điểm AIDS).",
+   "ev": "Các vật chủ suy giảm miễn dịch có nguy cơ bị nhiễm trùng lan tỏa với một số loài động vật nguyên sinh, bao gồm Leishmania, Toxoplasma, Cryptosporidium, và Trypanosoma cruzi, là những bệnh lý chỉ điểm AIDS."
+  },
+  {
+   "q": "Loài ký sinh trùng sốt rét nào tạo ra thể ngủ kéo dài trong gan cần phải điều trị bằng primaquine để tránh tái phát xa?",
+   "o": [
+    "P. vivax và P. ovale",
+    "Chỉ P. falciparum",
+    "P. malariae",
+    "Trypanosoma rhodesiense"
+   ],
+   "a": 0,
+   "e": "P. vivax và P. ovale đều hình thành thể ngủ kéo dài tại gan và bắt buộc phải điều trị bằng primaquine.",
+   "ev": "ovale đều tạo ra các thể ngủ kéo dài trong gan, phải được điều trị bằng primaquine (Chương 229)."
+  },
+  {
+   "q": "Về mặt lâm sàng, một bệnh nhân trở về từ vùng lưu hành sốt rét và xuất hiện cơn sốt vài tháng sau chuyến đi cần được ưu tiên nghĩ đến chẩn đoán nào?",
+   "o": [
+    "Loại trừ hoàn toàn sốt rét vì đã qua 1 tháng",
+    "Chỉ nghĩ đến cúm mùa",
+    "Sốt rét trở thành một chẩn đoán có khả năng cao",
+    "Chắc chắn là nhiễm Naegleria"
+   ],
+   "a": 2,
+   "e": "Khởi phát sốt vài tháng hoặc muộn hơn sau khi rời vùng dịch tễ khiến sốt rét (đặc biệt do thể ngủ hoặc nhiễm bán cấp) trở thành chẩn đoán khả năng cao.",
+   "ev": "Mặt khác, sốt bắt đầu vài tháng hoặc muộn hơn sau khi trở về khiến sốt rét trở thành một chẩn đoán có khả năng cao."
+  },
+  {
+   "q": "Đặc điểm tiên lượng của nhiễm amip tự do Naegleria ở hệ thần kinh trung ương (CNS) là gì?",
+   "o": [
+    "Hầu hết tự hồi phục không cần điều trị",
+    "Hầu như luôn gây tử vong dù có sẵn miltefosine có hoạt tính in vitro",
+    "Đáp ứng hoàn toàn với chloroquine đường uống",
+    "Chỉ gây tổn thương da khu trú"
+   ],
+   "a": 1,
+   "e": "Dù có miltefosine có hoạt tính in vitro chống lại Naegleria, nhiễm trùng hệ thần kinh trung ương hầu như luôn gây tử vong.",
+   "ev": "Mặc dù có sẵn miltefosine, một chất có hoạt tính in vitro chống lại Naegleria, nhiễm trùng CNS hầu như luôn gây tử vong."
+  }
+ ],
+ "imgq": []
+}

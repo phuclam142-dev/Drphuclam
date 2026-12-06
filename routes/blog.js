@@ -132,6 +132,22 @@ const DERM_STUDY_BOOKS = [
 
 const INTERNAL_MED_MODULES = [
   {
+    slug: 'harrison',
+    title: "Tự học Harrison's Principles of Internal Medicine (2025)",
+    shortTitle: 'Học Harrison 2025',
+    subtitle: "Harrison's Principles of Internal Medicine — 20 phần · 474 chương",
+    badge: 'Đại giáo trình · Harrison 2025',
+    accent: '#1e3a8a',
+    stats: '20 phần · 474 chương · 1.862 điểm cốt yếu · 2.466 MCQ · 108 câu nhìn hình · 1.610 hình minh họa',
+    appUrl: '/apps/tu-hoc/harrison/index.html',
+    description: "Ứng dụng tự học trọn bộ 20 phần (474 chương) đại giáo trình Nội khoa Harrison 2025 bản dịch tiếng Việt: đọc trực tiếp toàn văn kèm hình minh họa, ôn tập lặp lại ngắt quãng (SRS), trắc nghiệm lâm sàng có trích dẫn sách, nhìn hình chẩn đoán và sổ tay cá nhân.",
+    highlights: [
+      'Đọc trực tiếp toàn văn tiếng Việt đủ 20 phần (474 chương) & 1.610 hình minh họa phóng to',
+      'Hoàn thiện 100% (474/474 chương): 1.862 điểm cốt yếu SRS + 2.466 MCQ có trích dẫn sách + 108 câu nhìn hình',
+      'Sổ tay chẩn đoán phân biệt, liều thuốc, xuất Markdown Obsidian và lưu tiến độ trên trình duyệt'
+    ]
+  },
+  {
     slug: 'acls',
     title: 'Thực hành Hồi sinh tim phổi nâng cao (ACLS 2025–2026)',
     shortTitle: 'Thực hành ACLS',

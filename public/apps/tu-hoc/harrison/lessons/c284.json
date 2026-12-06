@@ -1,0 +1,116 @@
+{
+ "ch": 284,
+ "section": 6,
+ "title_vi": "Bệnh tim thiếu máu cục bộ",
+ "title_en": "Ischemic Heart Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu được cơ chế sinh lý bệnh mất cân bằng cung–cầu oxy cơ tim, ngưỡng hẹp mạch vành có ý nghĩa huyết động và cách lựa chọn nghiệm pháp chẩn đoán không xâm lấn – xâm lấn phù hợp.",
+  "Áp dụng được mục tiêu kiểm soát yếu tố nguy cơ, điều trị nội khoa chống đau thắt ngực/dự phòng thứ phát và chỉ định tái thông mạch vành (PCI so với CABG)."
+ ],
+ "read": [
+  {
+   "t": "Sinh lý bệnh thiếu máu cục bộ mạn tính, đánh giá lâm sàng và các nghiệm pháp chẩn đoán"
+  },
+  {
+   "t": "Kiểm soát yếu tố nguy cơ, điều trị thuốc và lựa chọn tái thông mạch vành (PCI và CABG)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Ngưỡng hẹp động mạch vành thượng tâm mạc nào bắt đầu hạn chế khả năng tăng lưu lượng máu đáp ứng nhu cầu cơ tim?",
+   "a": "Khi tình trạng hẹp làm giảm 50% đường kính của một động mạch vành thượng tâm mạc, sẽ có sự hạn chế khả năng tăng lưu lượng để đáp ứng nhu cầu cơ tim tăng cao."
+  },
+  {
+   "q": "Thời điểm thực hiện nghiệm pháp gắng sức cải biên sau nhồi máu cơ tim không biến chứng và đối tượng nào dễ cho kết quả dương tính giả?",
+   "a": "Nghiệm pháp gắng sức cải biên (giới hạn theo tần số tim) có thể thực hiện an toàn sớm nhất 6 ngày sau nhồi máu cơ tim không biến chứng. Tỷ lệ dương tính giả tăng đáng kể ở nhóm xác suất IHD thấp như nam giới không triệu chứng <40 tuổi hoặc phụ nữ tiền mãn kinh không có yếu tố nguy cơ."
+  },
+  {
+   "q": "Mục tiêu kiểm soát LDL-cholesterol, huyết áp và cường độ tập luyện ở bệnh nhân bệnh tim thiếu máu cục bộ mạn tính?",
+   "a": "Mục tiêu kiểm soát tích cực gồm LDL-cholesterol <70 mg/dL, huyết áp <130/80 mmHg, và chương trình tập luyện đẳng trương đều đặn trong ngưỡng đau thắt ngực và không vượt quá 80% tần số tim liên quan đến thiếu máu cục bộ trên nghiệm pháp gắng sức."
+  },
+  {
+   "q": "Chỉ định cải thiện tiên lượng sống còn của phẫu thuật bắc cầu nối chủ–vành (CABG) là gì?",
+   "a": "Sự sống sót được cải thiện bằng phẫu thuật CABG (ưu tiên dùng động mạch vú trong hoặc động mạch quay) ở bệnh nhân hẹp thân chung động mạch vành trái cũng như bệnh ba nhánh hoặc hai nhánh kèm tắc nghẽn có ý nghĩa đoạn gần động mạch liên thất trước."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khi nào tình trạng hẹp xơ vữa động mạch vành thượng tâm mạc bắt đầu làm hạn chế khả năng tăng lưu lượng máu để đáp ứng nhu cầu oxy cơ tim tăng cao?",
+   "o": [
+    "Khi giảm 50% đường kính của một động mạch thượng tâm mạc",
+    "Khi giảm 20% đường kính lòng mạch",
+    "Chỉ khi tắc hoàn toàn 100% đường kính lòng mạch",
+    "Khi giảm 10% đường kính kèm nhịp tim <60 lần/phút"
+   ],
+   "a": 0,
+   "e": "Theo Chương 284, khi tình trạng hẹp làm giảm 50% đường kính của một động mạch thượng tâm mạc, khả năng tăng lưu lượng để đáp ứng nhu cầu cơ tim tăng cao sẽ bị hạn chế.",
+   "ev": "Khi tình trạng hẹp làm giảm 50% đường kính của một động mạch thượng tâm mạc, sẽ có sự hạn chế khả năng tăng lưu lượng để đáp ứng nhu cầu cơ tim tăng cao."
+  },
+  {
+   "q": "Nhận định nào sau đây đúng về chỉ định và giá trị của các nghiệm pháp gắng sức trong chẩn đoán bệnh tim thiếu máu cục bộ (IHD)?",
+   "o": [
+    "Không được làm nghiệm pháp gắng sức cải biên trong vòng 6 tuần sau nhồi máu cơ tim không biến chứng",
+    "Siêu âm tim gắng sức và xạ hình tưới máu cơ tim gắng sức kém nhạy hơn điện tâm đồ gắng sức",
+    "Nghiệm pháp gắng sức có độ đặc hiệu cao nhất ở nhóm xác suất tiền nghiệm thấp",
+    "Nghiệm pháp gắng sức cải biên có thể thực hiện an toàn sớm nhất 6 ngày sau NMCT không biến chứng; tỷ lệ dương tính giả tăng cao ở nam <40 tuổi không triệu chứng hoặc phụ nữ tiền mãn kinh không yếu tố nguy cơ"
+   ],
+   "a": 3,
+   "e": "Nghiệm pháp gắng sức cải biên (giới hạn tần số tim) an toàn sớm nhất 6 ngày sau NMCT không biến chứng; siêu âm tim và xạ hình gắng sức nhạy hơn ECG gắng sức; tỷ lệ dương tính giả tăng ở nhóm xác suất IHD thấp.",
+   "ev": "Các nghiệm pháp gắng sức cải biên (giới hạn theo tần số tim thay vì giới hạn theo triệu chứng) có thể được thực hiện an toàn ở bệnh nhân sớm nhất là 6 ngày sau nhồi máu cơ tim không biến chứng... Tỷ lệ các nghiệm pháp dương tính giả tăng lên đáng kể ở những bệnh nhân có xác suất IHD thấp, chẳng hạn như nam giới không có triệu chứng <40 tuổi hoặc phụ nữ tiền mãn kinh không có yếu tố nguy cơ của xơ vữa động mạch sớm."
+  },
+  {
+   "q": "Ở bệnh nhân bệnh tim thiếu máu cục bộ mạn tính (đặc biệt kèm đái tháo đường), mục tiêu kiểm soát LDL-cholesterol và huyết áp nào sau đây được nêu trong Chương 284?",
+   "o": [
+    "LDL <130 mg/dL và huyết áp <150/90 mmHg",
+    "LDL <100 mg/dL và huyết áp <140/90 mmHg",
+    "LDL <70 mg/dL và huyết áp <130/80 mmHg",
+    "LDL <160 mg/dL và huyết áp <160/95 mmHg"
+   ],
+   "a": 2,
+   "e": "Kiểm soát tích cực rối loạn lipid máu với mục tiêu LDL-cholesterol <70 mg/dL và tăng huyết áp <130/80 mmHg là thiết yếu ở bệnh nhân bệnh tim thiếu máu cục bộ.",
+   "ev": "Kiểm soát tích cực tình trạng rối loạn lipid máu (mục tiêu cholesterol LDL <70 mg/dL) và tăng huyết áp (huyết áp <130/80 mmHg), vốn thường thấy ở những bệnh nhân đái tháo đường, là rất hiệu quả và do đó là thiết yếu"
+  },
+  {
+   "q": "Trong điều trị nội khoa bệnh tim thiếu máu cục bộ, nhóm thuốc nào được chỉ định thay thế khi thuốc chẹn beta bị chống chỉ định, dung nạp kém hoặc không hiệu quả, và thời gian kéo dài DAPT có bằng chứng lợi ích tối đa được nêu là bao lâu?",
+   "o": [
+    "Digoxin thay thế chẹn beta; DAPT tối đa chỉ 1 tháng",
+    "Thuốc đối kháng calci được chỉ định thay thế khi chẹn beta chống chỉ định/không hiệu quả; DAPT có thể tiếp tục lên đến 30 tháng nhưng tăng nguy cơ chảy máu",
+    "Nitrat tác dụng ngắn thay thế hoàn toàn aspirin; DAPT không bao giờ vượt quá 3 tháng",
+    "Thuốc ức chế men chuyển thay thế chẹn beta; DAPT giúp giảm nguy cơ chảy máu khi kéo dài 30 tháng"
+   ],
+   "a": 1,
+   "e": "Thuốc đối kháng calci được chỉ định khi thuốc chẹn beta bị chống chỉ định, dung nạp kém hoặc không hiệu quả; về DAPT, có bằng chứng lợi ích khi tiếp tục lên đến 30 tháng nhưng phải trả giá bằng nguy cơ chảy máu cao hơn.",
+   "ev": "Chúng được chỉ định khi thuốc chẹn beta bị chống chỉ định, dung nạp kém hoặc không hiệu quả... Hiện có bằng chứng về lợi ích của việc tiếp tục DAPT lên đến 30 tháng, mặc dù phải trả giá bằng nguy cơ chảy máu cao hơn."
+  },
+  {
+   "q": "Nhóm bệnh nhân nào sau đây được chứng minh có cải thiện tỷ lệ sống sót khi thực hiện phẫu thuật bắc cầu nối chủ–vành (CABG)?",
+   "o": [
+    "Hẹp thân chung động mạch vành trái, bệnh ba nhánh, hoặc bệnh hai nhánh kèm tắc nghẽn có ý nghĩa đoạn gần động mạch liên thất trước",
+    "Hẹp 30% một nhánh động mạch vành phải đoạn xa",
+    "Đau thắt ngực vi mạch không có tổn thương mạch vành thượng tâm mạc",
+    "Bệnh nhân có nguy cơ phẫu thuật quá cao nhưng chỉ hẹp một nhánh mũ đoạn xa"
+   ],
+   "a": 0,
+   "e": "Phẫu thuật CABG cải thiện sống sót ở bệnh nhân hẹp thân chung động mạch vành trái, bệnh ba nhánh, hoặc bệnh hai nhánh kèm tắc nghẽn có ý nghĩa đoạn gần động mạch liên thất trước (LAD).",
+   "ev": "Sự sống sót có thể được cải thiện bằng phẫu thuật ở những bệnh nhân có hẹp thân chung động mạch vành trái cũng như ở những bệnh nhân có bệnh ba nhánh hoặc hai nhánh với tắc nghẽn có ý nghĩa đoạn gần động mạch liên thất trước."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c284_02",
+   "q": "Sơ đồ chuỗi thác các cơ chế và biểu hiện của thiếu máu cục bộ minh họa trình tự diễn biến sinh lý bệnh theo thời gian khi cơ tim thiếu oxy. Nhóm biến đổi nào thường xuất hiện sau rối loạn chức năng tâm thu/tâm trương và rối loạn vận động vùng trong chuỗi thác này?",
+   "o": [
+    "Giảm tưới máu cơ tim xảy ra cuối cùng sau cơn đau thắt ngực",
+    "Biến đổi đặc trưng trên ECG (bất thường tái cực) và triệu chứng đau thắt ngực",
+    "Tái cấu trúc buồng thất trước khi giảm ATP nội bào",
+    "Xơ vữa động mạch thượng tâm mạc xuất hiện sau hoại tử cơ tim"
+   ],
+   "a": 1,
+   "e": "Trong chuỗi thác thiếu máu cục bộ, giảm tưới máu dẫn đến rối loạn chuyển hóa, rối loạn chức năng tâm trương và tâm thu (rối loạn vận động vùng), tiếp theo là biến đổi tái cực trên ECG và cuối cùng là cơn đau thắt ngực.",
+   "ev": "Chuỗi thác các cơ chế và biểu hiện của thiếu máu cục bộ (Cascade of mechanisms and manifestations of ischemia)... Rối loạn chức năng tâm thu (Systolic dysfunction) / Rối loạn vận động vùng thành tim (Regional wall motion)... ra những thay đổi đặc trưng trên điện tâm đồ (ECG) chẳng hạn như bất thường tái cực"
+  }
+ ]
+}

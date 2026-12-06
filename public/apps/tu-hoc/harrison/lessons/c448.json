@@ -1,0 +1,102 @@
+{
+ "ch": 448,
+ "section": 13,
+ "title_vi": "Xơ cứng Cột bên Teo cơ và các Bệnh Nơ-ron Vận động Khác",
+ "title_en": "Amyotrophic Lateral Sclerosis and Other Motor Neuron Diseases",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm vững tiêu chuẩn chẩn đoán cốt lõi của ALS và các dấu hiệu lâm sàng, hình ảnh học, dịch não tủy ủng hộ chẩn đoán.",
+  "Hiểu gánh nặng tử vong của ALS và tỷ lệ đóng góp của các gen SOD1, TDP43, FUS/TLS và C9orf72."
+ ],
+ "read": [
+  {
+   "t": "Điều thiết yếu để chẩn đoán xơ cứng cột bên teo cơ (ALS) là tổn thương đồng thời cả nơ-ron vận động trên và nơ-ron vận động dưới kèm yếu cơ tiến triển, đồng thời loại trừ mọi chẩn đoán thay thế. Việc không có đau hay rối loạn cảm giác, chức năng đại tiểu tiện bình thường, hình ảnh cột sống bình thường và dịch não tủy (CSF) bình thường đều ủng hộ chẩn đoán ALS."
+  },
+  {
+   "t": "Khoảng 1 trên 500 ca tử vong ở Bắc Mỹ và Tây Âu là do ALS (dự báo >500.000 người hiện sống ở Hoa Kỳ sẽ tử vong vì ALS). Về di truyền, đột biến SOD1 giải thích 20% ca ALS gia đình (FALS), TDP43 và FUS/TLS mỗi loại chiếm khoảng 5% ca gia đình; ngoài ra có tới 40% trường hợp FTD mang đột biến gen C9orf72."
+  }
+ ],
+ "points": [
+  {
+   "q": "Điều kiện thiết yếu để xác lập chẩn đoán ALS là gì?",
+   "a": "Tổn thương đồng thời nơ-ron vận động trên và nơ-ron vận động dưới kèm yếu cơ tiến triển và loại trừ tất cả các chẩn đoán thay thế."
+  },
+  {
+   "q": "Các đặc điểm âm tính nào ủng hộ chẩn đoán ALS?",
+   "a": "Không đau hoặc không thay đổi cảm giác, chức năng đại tiểu tiện bình thường, chẩn đoán hình ảnh cột sống bình thường và dịch não tủy (CSF) bình thường."
+  },
+  {
+   "q": "Gánh nặng tử vong của ALS tại Bắc Mỹ và Tây Âu như thế nào?",
+   "a": "Khoảng 1 trên 500 ca tử vong ở Bắc Mỹ và Tây Âu là do ALS, dự đoán >500.000 người hiện đang sống ở Hoa Kỳ sẽ tử vong vì bệnh này."
+  },
+  {
+   "q": "Tỷ lệ đóng góp của các đột biến gen SOD1, TDP43, FUS/TLS trong ALS gia đình và C9orf72 trong FTD?",
+   "a": "SOD1 giải thích 20% ca FALS; TDP43 và FUS/TLS mỗi gen chiếm ~5% ca gia đình; tới 40% ca FTD mang đột biến C9orf72."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Yếu tố thiết yếu nhất để chẩn đoán xơ cứng cột bên teo cơ (ALS) là gì?",
+   "o": [
+    "Chỉ tổn thương nơ-ron vận động dưới đơn thuần kèm mất cảm giác sâu",
+    "Tăng protein dịch não tủy kèm rối loạn cơ tròn sớm",
+    "Tổn thương đồng thời nơ-ron vận động trên và dưới kèm yếu cơ tiến triển và loại trừ mọi chẩn đoán thay thế",
+    "Đau rễ thần kinh dữ dội kèm chèn ép tủy cổ trên MRI"
+   ],
+   "a": 2,
+   "e": "Nếu không có tổn thương rõ ràng cả nơ-ron vận động trên và dưới kèm yếu cơ tiến triển và loại trừ chẩn đoán khác, chẩn đoán ALS sẽ đáng nghi ngờ.",
+   "ev": "Điều thiết yếu cho chẩn đoán là sự tổn thương đồng thời nơ-ron vận động trên và dưới kèm yếu cơ tiến triển và loại trừ tất cả các chẩn đoán thay thế."
+  },
+  {
+   "q": "Tập hợp dấu hiệu nào sau đây ủng hộ mạnh mẽ chẩn đoán ALS?",
+   "o": [
+    "Không đau, không thay đổi cảm giác, chức năng đại tiểu tiện bình thường, hình ảnh cột sống bình thường và CSF bình thường",
+    "Mất cảm giác kiểu đi tất - đeo găng kèm tăng bạch cầu trong CSF",
+    "Bí tiểu cấp tính và mức cảm giác tủy ngực rõ ràng",
+    "Đau thắt lưng lan xuống chân kèm thoát vị đĩa đệm nặng trên MRI"
+   ],
+   "a": 0,
+   "e": "Không đau/không rối loạn cảm giác, chức năng cơ tròn bình thường, hình ảnh cột sống bình thường và CSF bình thường đều là những điểm ủng hộ ALS.",
+   "ev": "Việc không có đau hoặc không có thay đổi cảm giác, chức năng đại tiểu tiện bình thường, chẩn đoán hình ảnh cột sống bình thường, và CSF bình thường đều ủng hộ ALS."
+  },
+  {
+   "q": "Ước tính tỷ lệ tử vong do ALS tại Bắc Mỹ và Tây Âu là khoảng bao nhiêu?",
+   "o": [
+    "1 trên 500 ca tử vong",
+    "1 trên 50.000 ca tử vong",
+    "1 trên 20 ca tử vong",
+    "1 trên 5.000 ca tử vong"
+   ],
+   "a": 0,
+   "e": "Khoảng 1 trên 500 ca tử vong ở Bắc Mỹ và Tây Âu là do ALS, dự báo >500.000 người đang sống tại Hoa Kỳ sẽ tử vong vì bệnh.",
+   "ev": "khoảng 1 trên 500 (1 in 500) ca tử vong ở Bắc Mỹ và Tây Âu (và có thể ở những nơi khác) là do ALS"
+  },
+  {
+   "q": "Đột biến trong gen nào giải thích 20% các trường hợp ALS có tính gia đình (FALS)?",
+   "o": [
+    "ApoE",
+    "TDP43",
+    "FUS/TLS",
+    "SOD1"
+   ],
+   "a": 3,
+   "e": "Đột biến SOD1 giải thích 20% trường hợp FALS, trong khi TDP43 và FUS/TLS mỗi loại chiếm khoảng 5% trường hợp gia đình.",
+   "ev": "Các đột biến trong SOD1 giải thích cho 20% các trường hợp FALS khác, trong khi TDP43 và FUS/TLS mỗi loại đại diện cho khoảng 5% các trường hợp có tính gia đình."
+  },
+  {
+   "q": "Nhìn chung, tỷ lệ các trường hợp sa sút trí tuệ trán - thái dương (FTD) mang đột biến gen C9orf72 có thể lên tới mức nào?",
+   "o": [
+    "Khoảng 2%",
+    "Tới 40%",
+    "Khoảng 85%",
+    "Không gặp trong FTD"
+   ],
+   "a": 1,
+   "e": "Có mối liên hệ di truyền chặt chẽ giữa ALS và FTD, trong đó tới 40% các trường hợp FTD mang đột biến trong gen C9orf72.",
+   "ev": "Nhìn chung, có tới 40% các trường hợp FTD mang đột biến trong gen C9orf72."
+  }
+ ],
+ "imgq": []
+}

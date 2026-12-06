@@ -1,0 +1,98 @@
+{
+ "ch": 152,
+ "section": 5,
+ "title_vi": "Nhiễm tụ cầu",
+ "title_en": "Staphylococcal Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết vị thế gây bệnh của Staphylococcus aureus trong các loài tụ cầu và tiêu chuẩn vàng phân biệt các chủng phân lập.",
+  "Hiểu nguyên nhân gia tăng viêm nội tâm mạc bệnh viện và thách thức chẩn đoán viêm tủy xương cũng như diễn giải kết quả tụ cầu âm tính với coagulase."
+ ],
+ "read": [
+  {
+   "t": "Trong số nhiều loài tụ cầu (≥40 loài), Staphylococcus aureus là loài có độc lực mạnh nhất và vẫn là nguyên nhân hàng đầu gây bệnh tật, tử vong toàn cầu. Để phân biệt giữa các chủng phân lập khác nhau, giải trình tự toàn bộ bộ gen (whole-genome sequencing) đã nổi lên như tiêu chuẩn vàng."
+  },
+  {
+   "t": "Tần suất viêm nội tâm mạc bệnh viện đang gia tăng (chiếm 15–30% số ca), phản ánh một phần việc sử dụng ngày càng nhiều các thiết bị nội mạch. Trong chẩn đoán, việc vấy nhiễm bệnh phẩm nuôi cấy từ mô lân cận có thể gây khó khăn cho chẩn đoán viêm tủy xương nếu thiếu xác nhận mô bệnh học; tương tự, việc phát hiện tụ cầu âm tính với coagulase (NSaS) bằng nuôi cấy chuẩn không khó nhưng diễn giải ý nghĩa lâm sàng thường gặp nhiều vấn đề."
+  }
+ ],
+ "points": [
+  {
+   "q": "Kỹ thuật nào hiện được xem là tiêu chuẩn vàng để phân biệt các chủng tụ cầu phân lập khác nhau?",
+   "a": "Giải trình tự toàn bộ bộ gen (whole-genome sequencing)."
+  },
+  {
+   "q": "Tỷ lệ và nguyên nhân góp phần làm gia tăng viêm nội tâm mạc bệnh viện liên quan tụ cầu là gì?",
+   "a": "Chiếm 15–30% số ca tùy loạt bệnh, phản ánh một phần việc sử dụng ngày càng nhiều các thiết bị nội mạch."
+  },
+  {
+   "q": "Những cạm bẫy chính khi chẩn đoán viêm tủy xương và diễn giải kết quả nuôi cấy tụ cầu âm tính với coagulase (NSaS) là gì?",
+   "a": "Nuôi cấy viêm tủy xương dễ bị vấy nhiễm từ mô lân cận khi thiếu mô bệnh học; NSaS dễ mọc trên nuôi cấy chuẩn nhưng việc diễn giải ý nghĩa lâm sàng thường gặp nhiều vấn đề."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Kỹ thuật nào đã nổi lên như tiêu chuẩn vàng để phân biệt giữa các chủng phân lập tụ cầu khác nhau?",
+   "o": [
+    "Nhuộm Gram truyền thống",
+    "Đo độ đục môi trường canh thang",
+    "Thử nghiệm catalase nhanh",
+    "Giải trình tự toàn bộ bộ gen (whole-genome sequencing)"
+   ],
+   "a": 3,
+   "e": "Giải trình tự toàn bộ bộ gen (whole-genome sequencing) được xem là tiêu chuẩn vàng để phân biệt các chủng phân lập khác nhau.",
+   "ev": "Gần đây hơn, giải trình tự toàn bộ bộ gen (whole-genome sequencing) đã nổi lên như tiêu chuẩn vàng để phân biệt giữa các chủng phân lập khác nhau."
+  },
+  {
+   "q": "Tần suất viêm nội tâm mạc bệnh viện hiện chiếm khoảng bao nhiêu phần trăm số ca và liên quan đến yếu tố nào?",
+   "o": [
+    "1–3% số ca, liên quan đến nhiễm trùng răng miệng",
+    "50–70% số ca, chỉ gặp ở bệnh nhân ngoại trú",
+    "15–30% số ca, phản ánh việc sử dụng ngày càng nhiều các thiết bị nội mạch",
+    "<0,5% số ca, chỉ liên quan ghép phổi"
+   ],
+   "a": 2,
+   "e": "Viêm nội tâm mạc bệnh viện chiếm 15–30% số ca tùy loạt bệnh, phản ánh một phần việc gia tăng sử dụng các thiết bị nội mạch.",
+   "ev": "Tần suất gia tăng của viêm nội tâm mạc bệnh viện (15–30% số ca, tùy thuộc vào từng loạt ca bệnh) phản ánh một phần việc sử dụng ngày càng nhiều các thiết bị nội mạch."
+  },
+  {
+   "q": "Yếu tố nào khiến việc chẩn đoán viêm tủy xương bằng nuôi cấy trở nên khó khăn khi thiếu xác nhận mô bệnh học?",
+   "o": [
+    "S. aureus không thể mọc trên môi trường thạch máu",
+    "Sự vấy nhiễm bệnh phẩm nuôi cấy từ mô lân cận",
+    "Xét nghiệm mô bệnh học luôn cho kết quả âm tính giả",
+    "Vi khuẩn tụ cầu không bao giờ xâm nhập xương"
+   ],
+   "a": 1,
+   "e": "Sự vấy nhiễm bệnh phẩm nuôi cấy từ mô lân cận có thể làm phức tạp việc chẩn đoán viêm tủy xương nếu thiếu xác nhận về mô bệnh học.",
+   "ev": "Sự vấy nhiễm bệnh phẩm nuôi cấy từ mô lân cận có thể khiến việc chẩn đoán viêm tủy xương trở nên khó khăn khi thiếu xác nhận về mặt mô bệnh học."
+  },
+  {
+   "q": "Nhận định nào đúng về chẩn đoán nhiễm trùng do tụ cầu âm tính với coagulase (NSaS)?",
+   "o": [
+    "Phát hiện bằng nuôi cấy chuẩn không khó nhưng việc diễn giải kết quả thường gặp nhiều vấn đề",
+    "Rất khó mọc bằng các phương pháp nuôi cấy vi sinh chuẩn",
+    "Chỉ phát hiện được bằng sinh thiết não",
+    "Luôn có nghĩa là nhiễm khuẩn huyết thật sự khi mọc 1 mẫu"
+   ],
+   "a": 0,
+   "e": "Phát hiện NSaS bằng nuôi cấy chuẩn không khó, nhưng việc diễn giải ý nghĩa (nhiễm trùng thật vs ngoại nhiễm) thường gặp nhiều vấn đề.",
+   "ev": "Chẩn đoán (Diagnosis) Mặc dù việc phát hiện NSaS tại các vị trí nhiễm trùng hoặc trong máu bằng các phương pháp nuôi cấy vi sinh chuẩn không khó, nhưng việc diễn giải các kết quả này thường gặp nhiều vấn đề."
+  },
+  {
+   "q": "Trước khi lựa chọn thuốc thay thế (như ceftobiprole 500 mg IV mỗi 6 giờ) trong nhiễm tụ cầu, cần thực hiện bước nào?",
+   "o": [
+    "Làm kháng sinh đồ",
+    "Truyền tĩnh mạch giải độc tố bạch hầu",
+    "Chụp X-quang ngực hàng ngày",
+    "Cắt lách dự phòng"
+   ],
+   "a": 0,
+   "e": "Cần làm kháng sinh đồ trước khi lựa chọn thuốc thay thế như ceftobiprole (500 mg IV q6h).",
+   "ev": "Ceftobiprole (500 mg IV q6hᵍ) Cần làm kháng sinh đồ trước khi lựa chọn thuốc thay thế."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,102 @@
+{
+ "ch": 98,
+ "section": 4,
+ "title_vi": "Các hội chứng cận ung thư: Nội tiết/Huyết học",
+ "title_en": "Paraneoplastic Syndromes: Endocrinologic/Hematologic",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày cơ chế và xử trí các hội chứng cận ung thư nội tiết phổ biến như tăng canxi máu (HHM), SIADH, Cushing lạc chỗ và hạ đường huyết.",
+  "Nhận diện các rối loạn huyết học cận ung thư (tăng tiểu cầu, tăng hồng cầu, huyết khối) và phác đồ apixaban trong điều trị VTE liên quan ung thư."
+ ],
+ "read": [
+  {
+   "t": "Hội chứng cận ung thư là các rối loạn đi kèm khối u lành hoặc ác tính không do hiệu ứng khối hay xâm lấn trực tiếp, thường gặp ở u nguồn gốc thần kinh nội tiết như SCLC và carcinoid. Tăng canxi máu thể dịch do bệnh ác tính (HHM) qua trung gian PTHrP được xử trí bằng loại bỏ canxi dư thừa (chế độ ăn, thuốc, dịch truyền IV) và bisphosphonat; còn trong Cushing, nghiệm pháp dexamethasone liều cao (8 mg PO) ức chế cortisol 8 giờ sáng (giảm 50%) ở ~80% u tuyến yên nhưng không ức chế được ACTH lạc chỗ ở ~90% trường hợp."
+  },
+  {
+   "t": "Trong SIADH do khối u, thường không cần đo vasopressin và điều chỉnh natri từ từ trừ khi có thay đổi tri giác hoặc nguy cơ co giật. Về huyết học, tăng tiểu cầu gặp ở 40% ung thư phổi/tiêu hóa, 20% ung thư vú/nội mạc tử cung/buồng trứng và 10% u lympho; gần 15% bệnh nhân DVT/PE có chẩn đoán ung thư, và bệnh nhân ung thư phẫu thuật gây mê toàn thân có nguy cơ DVT 20–30%. Apixaban đường uống (10 mg x 2 lần/ngày trong 7 ngày, sau đó 5 mg x 2 lần/ngày trong 6 tháng) không thua kém dalteparin trong điều trị VTE ở bệnh nhân ung thư."
+  }
+ ],
+ "points": [
+  {
+   "q": "Giá trị của nghiệm pháp ức chế dexamethasone liều cao (8 mg PO) trong phân biệt nguồn gốc Cushing?",
+   "a": "Dexamethasone 8 mg PO ức chế nồng độ cortisol huyết thanh 8:00 sáng (giảm 50%) ở ~80% u tuyến tiết ACTH ở tuyến yên nhưng không ức chế được ACTH lạc chỗ ở ~90% các trường hợp."
+  },
+  {
+   "q": "Nguyên tắc xử trí tăng canxi máu thể dịch (HHM) và SIADH cận ung thư?",
+   "a": "HHM bắt đầu bằng loại bỏ canxi dư thừa (chế độ ăn, thuốc, dịch truyền IV) kết hợp bisphosphonat; SIADH không cần đo vasopressin và điều chỉnh natri dần dần trừ khi có rối loạn tâm thần hoặc nguy cơ co giật."
+  },
+  {
+   "q": "Tần suất tăng tiểu cầu cận ung thư theo từng nhóm bệnh lý ác tính?",
+   "a": "Tăng tiểu cầu xuất hiện ở 40% bệnh nhân ung thư phổi và đường tiêu hóa; 20% bệnh nhân ung thư vú, nội mạc tử cung và buồng trứng; và 10% bệnh nhân u lympho."
+  },
+  {
+   "q": "Nguy cơ huyết khối tĩnh mạch ở bệnh nhân ung thư và phác đồ apixaban thay thế dalteparin?",
+   "a": "Gần 15% bệnh nhân DVT/PE có ung thư và nguy cơ DVT khi phẫu thuật gây mê toàn thân là 20–30%; apixaban (10 mg x 2 lần/ngày trong 7 ngày rồi 5 mg x 2 lần/ngày trong 6 tháng) không thua kém dalteparin."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nghiệm pháp ức chế dexamethasone liều cao (8 mg đường uống) cho kết quả như thế nào trong hội chứng Cushing do tiết ACTH lạc chỗ?",
+   "o": [
+    "Ức chế cortisol sáng 8h ở 100% trường hợp ACTH lạc chỗ",
+    "Chỉ làm giảm đường huyết mà không ảnh hưởng cortisol",
+    "Không ức chế được cortisol ở ~90% trường hợp ACTH lạc chỗ (trong khi ức chế ~80% u tuyến yên)",
+    "Chống chỉ định tuyệt đối ở bệnh nhân nghi ngờ SCLC"
+   ],
+   "a": 2,
+   "e": "Dexamethasone 8 mg PO ức chế cortisol huyết thanh lúc 8:00 sáng (giảm 50%) ở ~80% u tuyến yên tiết ACTH nhưng không ức chế được ở ~90% trường hợp ACTH lạc chỗ.",
+   "ev": "Do đó, dexamethasone liều cao (8 mg PO) ức chế nồng độ cortisol huyết thanh lúc 8:00 sáng (giảm 50% so với ban đầu) ở ~80% các u tuyến tiết ACTH ở tuyến yên nhưng không ức chế được ACTH lạc chỗ ở ~90% các trường hợp."
+  },
+  {
+   "q": "Tăng tiểu cầu cận ung thư xuất hiện với tỷ lệ bao nhiêu phần trăm ở bệnh nhân ung thư phổi và đường tiêu hóa?",
+   "o": [
+    "40%",
+    "20%",
+    "10%",
+    "80%"
+   ],
+   "a": 0,
+   "e": "Tăng tiểu cầu gặp ở 40% bệnh nhân ung thư phổi và tiêu hóa, 20% ung thư vú/nội mạc tử cung/buồng trứng và 10% u lympho.",
+   "ev": "Tăng tiểu cầu xuất hiện ở 40% bệnh nhân ung thư phổi và đường tiêu hóa; 20% bệnh nhân ung thư vú, nội mạc tử cung và buồng trứng; và 10% bệnh nhân u lympho."
+  },
+  {
+   "q": "Bệnh nhân ung thư trải qua các thủ thuật phẫu thuật đòi hỏi gây mê toàn thân có nguy cơ mắc huyết khối tĩnh mạch sâu (DVT) là bao nhiêu?",
+   "o": [
+    "1–2%",
+    "5%",
+    "70–80%",
+    "20–30%"
+   ],
+   "a": 3,
+   "e": "Nguy cơ DVT ở bệnh nhân ung thư phẫu thuật dưới gây mê toàn thân dao động từ 20–30%.",
+   "ev": "Bệnh nhân ung thư trải qua các thủ thuật phẫu thuật đòi hỏi gây mê toàn thân có nguy cơ mắc huyết khối tĩnh mạch sâu từ 20– 30%."
+  },
+  {
+   "q": "Phác đồ apixaban đường uống nào được chứng minh không thua kém dalteparin trong điều trị DVT hoặc thuyên tắc phổi ở bệnh nhân ung thư?",
+   "o": [
+    "10 mg ngày 2 lần trong 7 ngày, sau đó 5 mg ngày 2 lần trong 6 tháng",
+    "2,5 mg mỗi ngày một lần trong 1 tháng",
+    "20 mg ngày 1 lần trong 3 ngày, sau đó ngừng",
+    "5 mg ngày 1 lần trong 2 tuần"
+   ],
+   "a": 0,
+   "e": "Apixaban 10 mg x 2 lần/ngày trong 7 ngày, tiếp theo 5 mg x 2 lần/ngày trong 6 tháng không thua kém dalteparin trong điều trị VTE liên quan ung thư.",
+   "ev": "Apixaban đường uống (10 mg ngày 2 lần trong 7 ngày sau đó là 5 mg ngày 2 lần trong 6 tháng) không thua kém dalteparin trong điều trị bệnh nhân ung thư bị huyết khối tĩnh mạch sâu hoặc thuyên tắc phổi."
+  },
+  {
+   "q": "Nhận định nào sau đây ĐÚNG về quản lý tăng canxi máu thể dịch (HHM) và hạ natri máu (SIADH) cận ung thư?",
+   "o": [
+    "SIADH bắt buộc phải đo nồng độ vasopressin huyết thanh để chẩn đoán xác định",
+    "Điều trị HHM bắt đầu bằng loại bỏ canxi dư thừa trong chế độ ăn, thuốc hoặc dịch truyền IV",
+    "SIADH luôn phải điều chỉnh natri thật nhanh dù không có triệu chứng thần kinh",
+    "Tăng hồng cầu cận ung thư không bao giờ cải thiện sau cắt bỏ khối u"
+   ],
+   "a": 1,
+   "e": "Quản lý HHM khởi đầu bằng loại bỏ nguồn canxi dư thừa (ăn uống, thuốc, dịch IV) kèm bisphosphonat; SIADH không cần đo vasopressin và phải điều chỉnh từ từ trừ khi có rối loạn tri giác hoặc nguy cơ co giật.",
+   "ev": "Việc quản lý HHM bắt đầu bằng việc loại bỏ canxi dư thừa trong chế độ ăn, thuốc hoặc các dung dịch truyền tĩnh mạch (IV)."
+  }
+ ],
+ "imgq": []
+}

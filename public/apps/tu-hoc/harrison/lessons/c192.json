@@ -1,0 +1,102 @@
+{
+ "ch": 192,
+ "section": 5,
+ "title_vi": "Bệnh do Rickettsia",
+ "title_en": "Rickettsial Diseases",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Mô tả đặc điểm vi sinh, biểu hiện chung trong 5 ngày đầu và biến chứng huyết động - thận của các bệnh do Rickettsia.",
+  "Nắm được động học hiệu giá huyết thanh, đặc điểm dịch tễ theo mùa và lựa chọn thay thế khi chống chỉ định doxycycline."
+ ],
+ "read": [
+  {
+   "t": "Rickettsia là nhóm cầu trực khuẩn và trực khuẩn ngắn Gram âm, nhỏ, ký sinh nội bào bắt buộc và phần lớn truyền qua véc-tơ. Trong 5 ngày đầu, tất cả các thể cấp tính đều có biểu hiện tương tự gồm sốt, đau đầu và đau cơ kèm hoặc không kèm buồn nôn, nôn và ho. Khi bệnh tiến triển, giảm thể tích tuần hoàn dẫn đến tăng urê máu trước thận và tụt huyết áp xảy ra ở 17% trường hợp; nếu không điều trị, sốt kéo dài 6–10 ngày."
+  },
+  {
+   "t": "Về xét nghiệm và dịch tễ, hiệu giá kháng thể phản ứng ≥64 thường chỉ phát hiện được lần đầu sau 7–10 ngày kể từ khi khởi phát. Khoảng 64% các ca nhiễm liên quan phơi nhiễm ve xảy ra từ tháng 5 đến tháng 7; tỷ lệ nhập viện ghi nhận là 18% và 14% có bệnh lý nền. Trong sốt phát ban chuột thực nghiệm, thời gian ủ bệnh trung bình là 11 ngày (8–16 ngày). Khi chống chỉ định doxycycline, rifampin có thể là lựa chọn thay thế phù hợp; ngoài ra cần chú ý hội chứng mệt mỏi kéo dài sau sốt Q cấp tính."
+  }
+ ],
+ "points": [
+  {
+   "q": "Biểu hiện lâm sàng chung trong 5 ngày đầu của tất cả các thể bệnh Rickettsia cấp tính là gì?",
+   "a": "Sốt, đau đầu và đau cơ, kèm hoặc không kèm buồn nôn, nôn và ho."
+  },
+  {
+   "q": "Biến chứng tuần hoàn và thận đặc trưng khi giảm thể tích tuần hoàn trong bệnh do Rickettsia là gì?",
+   "a": "Giảm thể tích tuần hoàn dẫn đến tăng urê máu trước thận và tụt huyết áp (gặp ở 17% trường hợp)."
+  },
+  {
+   "q": "Thời điểm phát hiện được hiệu giá kháng thể phản ứng ≥64 lần đầu là khi nào?",
+   "a": "Phải đến 7–10 ngày sau khi khởi phát mới phát hiện được hiệu giá phản ứng ≥64 lần đầu."
+  },
+  {
+   "q": "Mùa mắc bệnh cao điểm, tỷ lệ nhập viện và lựa chọn kháng sinh thay thế khi chống chỉ định doxycycline là gì?",
+   "a": "64% ca nhiễm xảy ra từ tháng 5 đến tháng 7; tỷ lệ nhập viện 18% (14% có bệnh lý nền); rifampin có thể phù hợp khi chống chỉ định dùng doxycycline."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong 5 ngày đầu tiên, các thể cấp tính của bệnh do Rickettsia thường biểu hiện giống nhau với bộ triệu chứng nào?",
+   "o": [
+    "Vàng da đậm và cổ trướng dịch thấm",
+    "Hoại tử đầu chi khô không sốt",
+    "Sốt, đau đầu và đau cơ, có thể kèm buồn nôn, nôn và ho",
+    "Tiêu chảy phân đục như nước vo gạo không đau đầu"
+   ],
+   "a": 2,
+   "e": "Trong 5 ngày đầu, các thể cấp tính biểu hiện tương tự gồm sốt, đau đầu và đau cơ kèm hoặc không kèm buồn nôn, nôn và ho.",
+   "ev": "Các biểu hiện lâm sàng của tất cả các thể cấp tính đều tương tự nhau trong 5 ngày đầu: sốt, đau đầu và đau cơ kèm hoặc không kèm buồn nôn, nôn và ho."
+  },
+  {
+   "q": "Tỷ lệ tụt huyết áp do giảm thể tích tuần hoàn (đi kèm tăng urê máu trước thận) được ghi nhận trong chương là bao nhiêu?",
+   "o": [
+    "17%",
+    "2%",
+    "55%",
+    "80%"
+   ],
+   "a": 0,
+   "e": "Giảm thể tích tuần hoàn dẫn đến tăng urê máu trước thận và tụt huyết áp ở 17% trường hợp.",
+   "ev": "Giảm thể tích tuần hoàn dẫn đến tăng urê máu trước thận (prerenal azotemia) và (ở 17% trường hợp) tụt huyết áp."
+  },
+  {
+   "q": "Phải mất tối thiểu bao lâu sau khi khởi phát bệnh mới phát hiện được hiệu giá kháng thể phản ứng ≥64 lần đầu?",
+   "o": [
+    "7–10 ngày",
+    "1–2 ngày",
+    "4–6 tuần",
+    "3 tháng"
+   ],
+   "a": 0,
+   "e": "Hiệu giá phản ứng ≥64 chỉ bắt đầu phát hiện được lần đầu vào ngày thứ 7–10 sau khi khởi phát bệnh.",
+   "ev": "Phải đến 7–10 ngày sau khi khởi phát mới phát hiện được hiệu giá phản ứng ≥64 lần đầu."
+  },
+  {
+   "q": "Thời gian ủ bệnh trung bình (và khoảng dao động) của sốt phát ban chuột thực nghiệm là bao nhiêu?",
+   "o": [
+    "Trung bình 3 ngày (1–5 ngày)",
+    "Trung bình 11 ngày (dao động 8–16 ngày)",
+    "Trung bình 28 ngày (20–40 ngày)",
+    "Trung bình 60 ngày (45–90 ngày)"
+   ],
+   "a": 1,
+   "e": "Thời gian ủ bệnh của sốt phát ban chuột thực nghiệm trung bình là 11 ngày, dao động từ 8–16 ngày.",
+   "ev": "Thời gian ủ bệnh của sốt phát ban chuột thực nghiệm trung bình là 11 ngày (dao động 8–16 ngày)."
+  },
+  {
+   "q": "Khi chống chỉ định dùng doxycycline, thuốc nào được đề cập là có thể phù hợp để thay thế trong điều trị bệnh do Rickettsia?",
+   "o": [
+    "Vancomycin",
+    "Metronidazole",
+    "Gentamicin đơn trị",
+    "Rifampin"
+   ],
+   "a": 3,
+   "e": "Mặc dù ít được nghiên cứu cho chỉ định này, rifampin có thể phù hợp khi chống chỉ định dùng doxycycline.",
+   "ev": "Mặc dù ít được nghiên cứu cho chỉ định này, rifampin có thể phù hợp khi chống chỉ định dùng doxycycline."
+  }
+ ],
+ "imgq": []
+}

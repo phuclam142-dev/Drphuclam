@@ -1,0 +1,102 @@
+{
+ "ch": 22,
+ "section": 2,
+ "title_vi": "Sốt không rõ nguyên nhân",
+ "title_en": "Fever of Unknown Origin",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày định nghĩa sốt không rõ nguyên nhân (FUO) và sự tương đồng trong tiếp cận chẩn đoán giữa FUO và tăng đáp ứng viêm không rõ nguyên nhân (IUO).",
+  "Áp dụng chiến lược chẩn đoán có cấu trúc dựa vào manh mối chẩn đoán tiềm năng (PDC), PCR, 18F-FDG-PET/CT và giá trị của ý kiến chuyên gia thứ hai."
+ ],
+ "read": [
+  {
+   "t": "Thuật ngữ sốt không rõ nguyên nhân (FUO) được dành riêng cho các bệnh có sốt kéo dài mà không xác định được căn nguyên dù đã trải qua đánh giá và xét nghiệm chẩn đoán tích cực (theo định nghĩa kinh điển của Petersdorf và Beeson năm 1961 là bệnh kéo dài ít nhất 3 tuần với sốt ≥38,3°C trong hai lần đo và chưa chẩn đoán chắc chắn sau 1 tuần đánh giá nội trú). Nguyên nhân của tình trạng viêm không rõ nguyên nhân (IUO) và FUO là như nhau nên quy trình chẩn đoán cần giống hệt nhau; các chẩn đoán nhiễm trùng phổ biến hơn gồm viêm nội tâm mạc, viêm túi thừa, viêm tủy xương đốt sống và lao ngoài phổi, đồng thời nguy cơ nhiễm trùng cao hơn gấp 4 lần ở người đến từ Nam Á và gấp 3 lần ở người vùng Viễn Đông châu Á so với châu Âu."
+  },
+  {
+   "t": "Tiếp cận chẩn đoán dựa trên manh mối chẩn đoán tiềm năng (PDC) thu thập từ tiền sử, khám lâm sàng và xét nghiệm bắt buộc để lập danh sách giới hạn các chẩn đoán có khả năng nhất. Khi không có PDC, hiệu suất chẩn đoán của siêu âm tim, X-quang xoang, nội soi tiêu hóa, sinh thiết tủy xương, sinh thiết gan và nội soi phế quản rất thấp. Khi các xét nghiệm định hướng theo PDC chưa ra chẩn đoán, nên chụp 18F-FDG-PET/CT, tốt nhất tại thời điểm ESR hoặc CRP tăng cao (lưu ý xét nghiệm nên thực hiện trong đợt viêm vì bất thường có thể biến mất giữa các đợt). Hầu hết bệnh nhân FUO hiện nay không tìm được chẩn đoán vẫn có diễn tiến tốt, và ý kiến thứ hai tại trung tâm chuyên gia giúp tìm ra chẩn đoán ở hơn một nửa số ca FUO chưa giải thích được."
+  }
+ ],
+ "points": [
+  {
+   "q": "Những bệnh nhiễm trùng phổ biến và các yếu tố dịch tễ địa lý đáng chú ý trong FUO là gì?",
+   "a": "Viêm nội tâm mạc, viêm túi thừa, viêm tủy xương đốt sống và lao ngoài phổi là các chẩn đoán nhiễm trùng phổ biến hơn (lao kê có thể rất khó chẩn đoán nhanh). So với châu Âu, nguy cơ nhiễm trùng cao hơn gấp 4 lần ở bệnh nhân đến từ Nam Á và gấp 3 lần ở bệnh nhân vùng Viễn Đông châu Á."
+  },
+  {
+   "q": "Ví dụ về nguyên nhân viêm không nhiễm trùng (NIID) có thể chẩn đoán qua triệu chứng đặc hiệu trong FUO?",
+   "a": "Hội chứng Schnitzler (có thể xuất hiện ở mọi lứa tuổi) thường dễ chẩn đoán ở bệnh nhân FUO biểu hiện mày đay, đau xương và bệnh lý gamma đơn dòng."
+  },
+  {
+   "q": "Vai trò và thời điểm tối ưu của 18F-FDG-PET/CT cùng các xét nghiệm trong FUO?",
+   "a": "Khi xét nghiệm định hướng theo PDC không ra chẩn đoán, nên chụp 18F-FDG-PET/CT, tốt nhất tại thời điểm có ESR hoặc CRP tăng cao để tăng cơ hội phát hiện bất thường. Các xét nghiệm chẩn đoán tiếp theo chỉ nên thực hiện trong đợt viêm vì bất thường có thể biến mất giữa các đợt; PCR tìm mycobacteria phối hợp nuôi cấy giúp rút ngắn thời gian chẩn đoán."
+  },
+  {
+   "q": "Giá trị của các thăm dò xâm lấn không có định hướng PDC và của ý kiến thứ hai ở trung tâm chuyên gia?",
+   "a": "Khi không có PDC, hiệu suất chẩn đoán của siêu âm tim, X-quang xoang, nội soi/X-quang tiêu hóa, sinh thiết tủy xương, sinh thiết gan và nội soi phế quản rất thấp. Ở hơn một nửa số bệnh nhân FUO không giải thích được, chẩn đoán có thể được tìm thấy nhờ ý kiến thứ hai tại một trung tâm chuyên gia."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo định nghĩa kinh điển của Petersdorf và Beeson (1961), tiêu chuẩn nhiệt độ và thời gian của sốt không rõ nguyên nhân (FUO) là gì?",
+   "o": [
+    "Sốt >37,7°C kéo dài ít nhất 7 ngày ngoại trú",
+    "Sốt >41,5°C không đáp ứng thuốc hạ sốt sau 48 giờ",
+    "Sốt ≥39,0°C kéo dài 2 tuần kèm tăng bạch cầu",
+    "Bệnh kéo dài ít nhất 3 tuần với sốt ≥38,3°C trong hai lần đo và chưa chắc chắn sau 1 tuần đánh giá nội trú"
+   ],
+   "a": 3,
+   "e": "Petersdorf và Beeson định nghĩa FUO là bệnh có thời gian kéo dài ít nhất 3 tuần với sốt ≥38,3°C (≥101°F) trong hai lần đo và chẩn đoán chưa chắc chắn sau 1 tuần đánh giá nội trú.",
+   "ev": "tersdorf và Beeson định nghĩa vào năm 1961 là bệnh có thời gian kéo dài ít nhất 3 tuần với sốt ≥38,3°C (≥101°F) trong hai lần đo và chẩn đoán chưa chắc chắn sau 1 tuần đánh giá nội trú tại bệnh viện."
+  },
+  {
+   "q": "Trong chiến lược chẩn đoán FUO, thời điểm tốt nhất để chỉ định chụp 18F-FDG-PET/CT khi các thăm dò theo manh mối (PDC) chưa có kết quả là khi nào?",
+   "o": [
+    "Tại thời điểm có ESR hoặc CRP tăng cao",
+    "Giữa các đợt viêm khi bệnh nhân hoàn toàn hết sốt",
+    "Sau khi đã sinh thiết gan và sinh thiết tủy xương âm tính",
+    "Chỉ thực hiện sau 6 tháng theo dõi không chẩn đoán"
+   ],
+   "a": 0,
+   "e": "Nên chụp 18F-FDG-PET/CT tốt nhất là tại thời điểm có ESR hoặc CRP tăng cao để tăng cơ hội tìm thấy các bất thường; các xét nghiệm chẩn đoán tiếp theo cũng chỉ nên làm trong đợt viêm.",
+   "ev": "Khi các xét nghiệm chẩn đoán định hướng theo PDC không dẫn đến chẩn đoán, nên chụp 18F- FDG-PET/CT, tốt nhất là tại thời điểm có ESR hoặc CRP tăng cao để tăng cơ hội tìm thấy các bất thường."
+  },
+  {
+   "q": "Tam chứng mày đay, đau xương và bệnh lý gamma đơn dòng ở bệnh nhân FUO gợi ý chẩn đoán nào?",
+   "o": [
+    "Bệnh lao kê",
+    "Hội chứng Schnitzler",
+    "Nhiễm HIV cấp tính",
+    "Viêm tủy xương đốt sống"
+   ],
+   "a": 1,
+   "e": "Hội chứng Schnitzler có thể xuất hiện ở mọi lứa tuổi và thường chẩn đoán dễ dàng ở bệnh nhân FUO có mày đay, đau xương và bệnh lý gamma đơn dòng.",
+   "ev": "Hội chứng Schnitzler, có thể xuất hiện ở mọi lứa tuổi, thường có thể được chẩn đoán dễ dàng ở bệnh nhân FUO biểu hiện mày đay, đau xương và bệnh lý gamma đơn dòng."
+  },
+  {
+   "q": "So với bệnh nhân châu Âu, nguy cơ mắc nguyên nhân nhiễm trùng trong FUO ở bệnh nhân đến từ Nam Á cao hơn khoảng bao nhiêu lần?",
+   "o": [
+    "Gấp 4 lần",
+    "Gấp 2 lần",
+    "Gấp 3 lần",
+    "Gấp 1,5 lần"
+   ],
+   "a": 0,
+   "e": "So với châu Âu, nguy cơ mắc nhiễm trùng cao hơn gấp 4 lần ở bệnh nhân đến từ Nam Á và cao hơn gấp 3 lần ở bệnh nhân vùng Viễn Đông châu Á.",
+   "ev": "So với châu Âu, nguy cơ mắc nhiễm trùng cao hơn gấp bốn lần ở bệnh nhân đến từ Nam Á và cao hơn gấp ba lần ở bệnh nhân vùng Viễn Đông châu Á."
+  },
+  {
+   "q": "Nhận định nào sau đây ĐÚNG về tiếp cận các xét nghiệm thăm dò trong FUO?",
+   "o": [
+    "Sinh thiết tủy xương, sinh thiết gan và nội soi phế quản có hiệu suất chẩn đoán rất cao ngay cả khi không có PDC",
+    "Kết quả PET/CT bình thường liên quan đến cơ hội có chẩn đoán cuối cùng cao hơn",
+    "Ý kiến thứ hai tại trung tâm chuyên gia giúp tìm ra chẩn đoán ở hơn một nửa số bệnh nhân FUO chưa giải thích được",
+    "PCR tìm mycobacteria kéo dài thời gian chẩn đoán hơn so với nuôi cấy đơn thuần"
+   ],
+   "a": 2,
+   "e": "Ý kiến thứ hai tại trung tâm chuyên gia tìm thấy chẩn đoán ở hơn một nửa số ca FUO không giải thích được; các thủ thuật xâm lấn không có PDC có hiệu suất rất thấp; PET/CT bình thường liên quan cơ hội có chẩn đoán cuối cùng thấp hơn; PCR kết hợp nuôi cấy rút ngắn thời gian chẩn đoán lao.",
+   "ev": "Nghiên cứu duy nhất về giá trị của ý kiến thứ hai trong FUO đã báo cáo rằng ở hơn một nửa số bệnh nhân mắc FUO không giải thích được, chẩn đoán có thể được tìm thấy tại một trung tâm chuyên gia."
+  }
+ ],
+ "imgq": []
+}

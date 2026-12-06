@@ -1,0 +1,264 @@
+{
+ "ch": 315,
+ "section": 8,
+ "title_vi": "Nhiễm khuẩn huyết và Sốc nhiễm khuẩn (",
+ "title_en": "",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt tiêu chuẩn chẩn đoán Sepsis-3 cho nhiễm khuẩn huyết, sốc nhiễm khuẩn và vai trò sàng lọc của qSOFA.",
+  "Trình bày cơ chế sinh bệnh học của nhiễm khuẩn huyết: tương tác PAMPs/DAMPs–PRRs, hoạt hóa nội mô, NETs, rối loạn đông máu và suy giảm vi tuần hoàn.",
+  "Áp dụng phác đồ hồi sức ban đầu trong giờ vàng: kháng sinh theo kinh nghiệm, kiểm soát nguồn nhiễm, hồi sức dịch tinh thể cân bằng và vận mạch bậc thang.",
+  "Xử trí các rối loạn chức năng cơ quan đích thường gặp: bệnh cơ tim do nhiễm khuẩn huyết, ARDS, tổn thương thận cấp (AKI), DIC và bệnh não liên quan nhiễm khuẩn huyết.",
+  "Thực hiện chiến lược giảm bậc điều trị, dự phòng biến chứng ICU và theo dõi di chứng lâu dài sau xuất viện."
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa và Dịch tễ học"
+  },
+  {
+   "t": "Các mầm bệnh và Vị trí nhiễm trùng"
+  },
+  {
+   "t": "Sinh bệnh học: Đáp ứng miễn dịch, Nội mô và Đông máu"
+  },
+  {
+   "t": "Nhận biết và Xử trí ban đầu nhiễm khuẩn huyết"
+  },
+  {
+   "t": "Biểu hiện lâm sàng và Xử trí theo từng cơ quan"
+  },
+  {
+   "t": "Giảm bậc điều trị và Hạn chế di chứng lâu dài"
+  }
+ ],
+ "points": [
+  {
+   "q": "Định nghĩa đồng thuận Sepsis-3 (2016) cho nhiễm khuẩn huyết và sốc nhiễm khuẩn là gì?",
+   "a": "Nhiễm khuẩn huyết là rối loạn chức năng cơ quan đe dọa tính mạng (tăng điểm SOFA ≥2 so với mức nền) do đáp ứng của vật chủ với nhiễm trùng bị mất điều hòa. Sốc nhiễm khuẩn là phân nhóm cần vận mạch duy trì MAP >65 mmHg và lactate >2 mmol/L dù đã hồi sức dịch."
+  },
+  {
+   "q": "Thang điểm qSOFA gồm những tiêu chí nào và giá trị lâm sàng ra sao?",
+   "a": "Gồm 3 tiêu chí: nhịp thở ≥22 nhịp/phút, điểm Glasgow (GCS) <15, và huyết áp tâm thu ≤100 mmHg. Điểm qSOFA ≥2 liên quan kết cục xấu và có độ đặc hiệu cao hơn nhưng kém nhạy hơn SIRS trong phát hiện rối loạn chức năng cơ quan."
+  },
+  {
+   "q": "Thời điểm khuyến cáo dùng kháng sinh theo kinh nghiệm ở bệnh nhân sốc nhiễm khuẩn so với nhiễm khuẩn huyết không sốc?",
+   "a": "Sốc nhiễm khuẩn: dùng ngay trong vòng 1 giờ kể từ khi nhận biết (mỗi giờ chậm trễ làm tăng tử vong 7–8%). Nhiễm khuẩn huyết ít chắc chắn hơn và không sốc: đánh giá lâm sàng có giới hạn thời gian và dùng trong vòng 3 giờ nếu chưa có chẩn đoán thay thế."
+  },
+  {
+   "q": "Lựa chọn kháng sinh theo kinh nghiệm cho nhiễm khuẩn huyết chưa phân biệt (chưa rõ ổ nhiễm)?",
+   "a": "Không nguy cơ Pseudomonas: cephalosporin thế hệ 3 (ceftriaxone/cefotaxime). Có nguy cơ Pseudomonas: cefepime, piperacillin-tazobactam hoặc carbapenem (imipenem/meropenem). Nguy cơ gram âm đa kháng cao: phối hợp 2 kháng sinh gram âm. Nguy cơ MRSA: thêm vancomycin hoặc linezolid."
+  },
+  {
+   "q": "Chiến lược hồi sức dịch ban đầu trong sốc nhiễm khuẩn được khuyến cáo như thế nào?",
+   "a": "Dùng dịch tinh thể cân bằng (như Ringer lactat, ưu tiên hơn NaCl 0.9%) bolus ~30 mL/kg trong 5–10 phút (thận trọng ở bệnh thận giai đoạn cuối hoặc suy tim tâm thu); tránh pentastarch/HES. Đánh giá đáp ứng dịch động (đổ đầy mao mạch, nâng chân thụ động, siêu âm tại giường) thay cho CVP tĩnh."
+  },
+  {
+   "q": "Thứ tự thuốc vận mạch, tăng co bóp và corticosteroid trong sốc nhiễm khuẩn?",
+   "a": "Norepinephrine là vận mạch đầu tay (đích MAP ≥65 mmHg); thêm vasopressin là thuốc thứ hai, epinephrine là thuốc thứ ba. Nếu có rối loạn chức năng cơ tim/giảm LVEF kèm giảm tưới máu dai dẳng: thêm dobutamine vào norepinephrine hoặc chuyển epinephrine. Nếu vẫn cần vận mạch: thêm hydrocortisone 200 mg/ngày (50 mg mỗi 6 giờ)."
+  },
+  {
+   "q": "Xử trí hội chứng suy hô hấp cấp (ARDS) trong nhiễm khuẩn huyết (~7% ca) theo đích thông khí bảo vệ phổi?",
+   "a": "Duy trì SpO2 90–96%; ưu tiên canun mũi lưu lượng cao (HFNC) hơn NIV nếu tri giác phù hợp và không tăng CO2. Khi thở máy xâm lấn: đích áp lực bình nguyên <30 cmH2O và Vt 6–8 mL/kg cân nặng lý tưởng; thiếu oxy máu trơ cân nhắc nằm sấp, giãn cơ, VV-ECMO."
+  },
+  {
+   "q": "Chỉ định liệu pháp thay thế thận (RRT) và natri bicarbonat trong tổn thương thận cấp (AKI) do nhiễm khuẩn huyết?",
+   "a": "Không khởi động RRT sớm thường quy; chỉ định khi có toan máu tiến triển, tăng kali máu, hội chứng urê máu cao hoặc quá tải thể tích. CRRT được ưu tiên hơn lọc máu ngắt quãng ở bệnh nhân sốc. Natri bicarbonat chỉ cân nhắc khi AKI kèm toan chuyển hóa nặng (pH ≤7.2)."
+  },
+  {
+   "q": "Ngưỡng truyền chế phẩm máu trong DIC liên quan nhiễm khuẩn huyết (~35% ca sốc) và dự phòng VTE?",
+   "a": "Truyền tủa lạnh nếu fibrinogen <150 mg/dL; FFP nếu kéo dài PT/INR kèm chảy máu; tiểu cầu nếu ≤50 × 10^9/L kèm chảy máu; khối hồng cầu khi Hb <7.0 g/dL. Dự phòng huyết khối tĩnh mạch ưu tiên heparin trọng lượng phân tử thấp (LMWH) hơn heparin không phân đoạn."
+  },
+  {
+   "q": "Khuyến cáo về kiểm soát đường huyết và dinh dưỡng ở bệnh nhân sốc nhiễm khuẩn?",
+   "a": "Khởi trị insulin khi glucose máu >180 mg/dL. Nuôi dưỡng qua đường tiêu hóa sớm trong vòng 48 giờ nếu sốc đã được kiểm soát và không có chống chỉ định (như thiếu máu cục bộ ruột); bổ sung dinh dưỡng tĩnh mạch nếu không đạt mục tiêu trong vòng 7 ngày."
+  },
+  {
+   "q": "Đặc điểm và nguyên tắc xử trí bệnh não liên quan đến nhiễm khuẩn huyết (~54% ca)?",
+   "a": "Biểu hiện từ mê sảng đến hôn mê không có dấu thần kinh khu trú; cần làm EEG, CT/MRI hoặc chọc dò tủy sống khi nghi ngờ co giật, đột quỵ hay viêm màng não. Xử trí bằng điều trị nhiễm khuẩn nền, chỉnh rối loạn chuyển hóa/điện giải, hạn chế thuốc độc thần kinh (như cefepime) và an thần."
+  },
+  {
+   "q": "Các vị trí nhiễm trùng tiên phát và căn nguyên vi khuẩn thường gặp nhất trong nhiễm khuẩn huyết?",
+   "a": "Vị trí: đường tiết niệu (48,9%), đường hô hấp (32,9%), ổ bụng (13,6%), da và mô mềm (10,3%). Gram dương phổ biến: S. aureus, Streptococcus spp., Enterococcus spp.; Gram âm phổ biến: E. coli, Klebsiella spp., P. aeruginosa. Khoảng 88% khởi phát cộng đồng (≤48 giờ nhập viện)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân nam 68 tuổi nhập cấp cứu vì sốt 39,2°C, tiểu buốt và lơ mơ. Khám: HA 82/48 mmHg, mạch 124 lần/phút, nhịp thở 26 lần/phút, GCS 13 điểm. Sau truyền nhanh 30 mL/kg Ringer lactat, HA vẫn 84/50 mmHg và lactate động mạch là 3,6 mmol/L. Theo tiêu chuẩn Sepsis-3, chẩn đoán và xử trí kháng sinh ưu tiên nhất là gì?",
+   "o": [
+    "Sốc nhiễm khuẩn; dùng kháng sinh phổ rộng đường tĩnh mạch ngay trong vòng 1 giờ",
+    "Nhiễm khuẩn huyết nặng; theo dõi thêm 3 giờ để chờ kết quả cấy máu trước khi dùng kháng sinh",
+    "Sốc nhiễm khuẩn; chỉ dùng kháng sinh sau khi đã đặt catheter tĩnh mạch trung tâm và đo CVP",
+    "Hội chứng đáp ứng viêm toàn thân (SIRS); dùng hạ sốt và theo dõi đáp ứng dịch trong 6 giờ"
+   ],
+   "a": 0,
+   "e": "Bệnh nhân có ổ nhiễm tiết niệu nghi ngờ, hạ huyết áp không đáp ứng bù dịch cần vận mạch để duy trì MAP >65 mmHg và lactate >2 mmol/L, thỏa tiêu chuẩn sốc nhiễm khuẩn theo Sepsis-3. Trong sốc nhiễm khuẩn do vi khuẩn, mỗi 1 giờ chậm trễ kháng sinh làm tăng tử vong 7–8%, do đó phải dùng kháng sinh theo kinh nghiệm ngay trong vòng 1 giờ.",
+   "ev": "Ở những bệnh nhân nghi ngờ hoặc xác định có sốc nhiễm khuẩn, liệu pháp kháng khuẩn theo kinh nghiệm ngay lập tức trong vòng 1 giờ (1 h) kể từ khi nhận biết sốc được khuyến cáo."
+  },
+  {
+   "q": "Một phụ nữ 55 tuổi nhập ICU vì viêm phổi mắc phải bệnh viện (HAP) sau 6 ngày nằm viện, tiến triển sốc nhiễm khuẩn (HA 78/46 mmHg). Trước đó 2 tuần bệnh nhân có dùng kháng sinh tĩnh mạch. Phác đồ kháng sinh theo kinh nghiệm ban đầu phù hợp nhất theo Bảng 315-1 là:",
+   "o": [
+    "Ceftriaxone đơn trị liệu",
+    "Ceftriaxone phối hợp azithromycin",
+    "Vancomycin phối hợp 2 kháng sinh chống Pseudomonas thuộc các nhóm khác nhau (ví dụ cefepime + levofloxacin)",
+    "Ertapenem đơn trị liệu phối hợp metronidazole"
+   ],
+   "a": 2,
+   "e": "Trong HAP/VAP có sốc nhiễm khuẩn tại thời điểm khởi phát, nằm viện ≥5 ngày hoặc có dùng kháng sinh tĩnh mạch trong 90 ngày trước đó, cần bao phủ MRSA (vancomycin hoặc linezolid) kết hợp 2 kháng sinh chống Pseudomonas thuộc các nhóm khác nhau (β-lactam chống Pseudomonas + fluoroquinolone/aminoglycoside/polymyxin).",
+   "ev": "Đa trị liệu với vancomycin hoặc linezolid và piperacillin-tazobactam, cefepime, ceftazidime, imipenem, meropenem, hoặc aztreonam... Hai kháng sinh chống pseudomonas thuộc các nhóm khác nhau... nếu có sử dụng kháng sinh đường tĩnh mạch trước đó trong vòng 90 ngày... và có sốc nhiễm khuẩn."
+  },
+  {
+   "q": "Bệnh nhân nam 62 tuổi sốc nhiễm khuẩn đường mật đã được bolus 30 mL/kg dịch tinh thể cân bằng nhưng huyết áp động mạch trung bình (MAP) chỉ đạt 56 mmHg. Lựa chọn thuốc vận mạch bước một và đích MAP cần đạt là:",
+   "o": [
+    "Dopamine truyền tĩnh mạch, đích MAP ≥75 mmHg",
+    "Vasopressin đơn độc truyền tĩnh mạch, đích MAP ≥65 mmHg",
+    "Norepinephrine truyền tĩnh mạch, đích MAP ≥65 mmHg",
+    "Epinephrine truyền tĩnh mạch, đích MAP ≥70 mmHg"
+   ],
+   "a": 2,
+   "e": "Ở bệnh nhân sốc nhiễm khuẩn còn tụt huyết áp sau hồi sức dịch đầy đủ, norepinephrine là thuốc vận mạch bước một để duy trì MAP ≥65 mmHg. Vasopressin được bổ sung làm thuốc thứ hai và epinephrine là thuốc thứ ba nếu cần.",
+   "ev": "Ở những bệnh nhân đã được hồi sức dịch đầy đủ nhưng vẫn còn tụt huyết áp, nên bắt đầu truyền nhỏ giọt liên tục norepinephrine như là thuốc vận mạch bước một để duy trì mục tiêu huyết áp động mạch trung bình ≥65 mmHg."
+  },
+  {
+   "q": "Bệnh nhân nữ 70 tuổi sốc nhiễm khuẩn do viêm phúc mạc đang truyền norepinephrine liều cao và vasopressin nhưng huyết áp vẫn dao động, phụ thuộc vận mạch liên tục. Siêu âm tim cho thấy phân suất tống máu thất trái (LVEF) giảm còn 30% và chỉ số tim thấp dù thể tích đã đầy đủ. Biện pháp điều trị bổ sung phù hợp nhất là:",
+   "o": [
+    "Truyền hydroxyethyl starch (HES) 500 mL và ngừng vasopressin",
+    "Bắt đầu hydrocortisone 200 mg/ngày (50 mg mỗi 6 giờ) và cân nhắc thêm dobutamine vào norepinephrine",
+    "Truyền natri bicarbonat thường quy bất kể pH máu để tăng nhạy cảm catecholamine",
+    "Bắt đầu kháng đông liều điều trị bằng heparin không phân đoạn"
+   ],
+   "a": 1,
+   "e": "Ở bệnh nhân sốc nhiễm khuẩn vẫn cần tiếp tục vận mạch, khuyến cáo dùng hydrocortisone tĩnh mạch 200 mg/ngày (thường chia 50 mg mỗi 6 giờ). Khi có bằng chứng rối loạn chức năng cơ tim (giảm LVEF, cung lượng tim thấp) kèm giảm tưới máu dai dẳng sau bù đủ dịch, cân nhắc thêm dobutamine vào norepinephrine hoặc chuyển epinephrine.",
+   "ev": "Hydrocortisone 200 mg/d nếu vẫn cần dùng thuốc vận mạch; cân nhắc bổ sung dobutamine vào norepinephrine hoặc chuyển sang epinephrine ở bệnh nhân sốc nhiễm khuẩn có giảm LVEF."
+  },
+  {
+   "q": "Trong cơ chế bệnh sinh của nhiễm khuẩn huyết, hiện tượng nào sau đây giải thích trực tiếp tình trạng huyết khối vi mạch và rò rỉ mao mạch dẫn đến phù mô kẽ?",
+   "o": [
+    "Bạch cầu trung tính giải phóng NETs kết hợp vWF/fibrin, tăng PAI-1 và thoái hóa lớp glycocalyx nội mô",
+    "Tăng nồng độ antithrombin huyết tương và tăng biểu hiện VE-cadherin nội mô",
+    "Ức chế hoàn toàn cả ba con đường hoạt hóa bổ thể (cổ điển, thay thế, lectin)",
+    "Đại thực bào M2 chiếm ưu thế sớm làm co tiểu động mạch toàn thân"
+   ],
+   "a": 0,
+   "e": "Trong nhiễm khuẩn huyết, PAMPs/DAMPs hoạt hóa nội mô và bạch cầu trung tính: giải phóng NETs tạo vi huyết khối cùng tiểu cầu-fibrin-vWF; tăng TF, giảm antithrombin và tăng PAI-1 (giảm tiêu sợi huyết); phá vỡ glycocalyx và mất VE-cadherin/liên kết vòng bịt gây rò rỉ nội mô và phù mô kẽ.",
+   "ev": "Các bạch cầu đa nhân trung tính bám dính giải phóng các bẫy ngoại bào (NETs) và hình thành các vi huyết khối... nồng độ chất ức chế chất hoạt hóa plasminogen-1 (PAI-1) tăng lên... phá vỡ lớp glycocalyx... mất cadherin nội mô mạch máu liên tế bào (VE-cadherin)."
+  },
+  {
+   "q": "Một bệnh nhân nam 58 tuổi bị nhiễm khuẩn huyết do viêm phổi tiến triển suy hô hấp giảm oxy máu với X-quang ngực có thâm nhiễm lan tỏa hai bên không do tim và PaO2/FiO2 = 160 mmHg. Bệnh nhân được đặt nội khí quản thở máy xâm lấn. Thông số mục tiêu nào sau đây giúp giảm tỷ lệ tử vong?",
+   "o": [
+    "Thể tích khí lưu thông 10–12 mL/kg cân nặng thực và áp lực bình nguyên <35 cmH2O",
+    "Ưu tiên thông khí không xâm lấn (NIV) hơn canun mũi lưu lượng cao ở mọi bệnh nhân",
+    "Duy trì SpO2 mục tiêu 98–100% bằng FiO2 100% liên tục",
+    "Thể tích khí lưu thông 6–8 mL/kg cân nặng lý tưởng và áp lực bình nguyên <30 cmH2O"
+   ],
+   "a": 3,
+   "e": "Ở bệnh nhân ARDS do nhiễm khuẩn huyết cần thở máy xâm lấn, chiến lược bảo vệ phổi với thể tích khí lưu thông 6–8 mL/kg cân nặng lý tưởng và áp lực bình nguyên <30 cmH2O đã được chứng minh làm giảm tỷ lệ tử vong; đích SpO2 hợp lý là 90–96%.",
+   "ev": "Đối với bệnh nhân ARDS cần thông khí cơ học xâm lấn, việc nhắm tới áp lực bình nguyên <30 cmH2O và thể tích khí lưu thông 6–8 mL/kg, dựa trên trọng lượng cơ thể lý tưởng, đã được chứng minh là liên quan đến giảm tỷ lệ tử vong."
+  },
+  {
+   "q": "Bệnh nhân nữ 64 tuổi đang điều trị sốc nhiễm khuẩn bằng norepinephrine, xuất hiện vô niệu và creatinin tăng từ 1,0 lên 3,4 mg/dL. Khí máu động mạch: pH 7,18, HCO3- 12 mmol/L, K+ 5,2 mmol/L. Biện pháp nào sau đây là phù hợp nhất?",
+   "o": [
+    "Bắt đầu furosemide truyền tĩnh mạch liều cao để phòng ngừa nhu cầu thay thế thận",
+    "Trì hoãn mọi hình thức thay thế thận cho đến khi hết sốc hoàn toàn bất kể pH máu",
+    "Chỉ định lọc máu liên tục (CRRT) ưu tiên hơn lọc máu ngắt quãng nếu có sẵn, và cân nhắc natri bicarbonat khi pH ≤7,2",
+    "Truyền dung dịch NaCl 0,9% tích cực 4 L/ngày để duy trì CVP ≥12 mmHg"
+   ],
+   "a": 2,
+   "e": "RRT được chỉ định khi có toan máu tiến triển, tăng kali máu, hội chứng urê máu cao hoặc quá tải thể tích. CRRT được dung nạp tốt hơn lọc máu ngắt quãng ở bệnh nhân sốc nhiễm khuẩn. Natri bicarbonat chỉ cân nhắc ở bệnh nhân AKI có toan chuyển hóa nặng pH ≤7,2.",
+   "ev": "CRRT được dung nạp tốt hơn so với lọc máu ngắt quãng ở bệnh nhân sốc nhiễm khuẩn... Truyền natri bicarbonat chỉ nên được cân nhắc ở những bệnh nhân bị AKI có toan máu chuyển hóa nặng (pH ≤7.2)."
+  },
+  {
+   "q": "Bệnh nhân nam 72 tuổi sốc nhiễm khuẩn ngày thứ 3 có xuất huyết quanh chân catheter và chảy máu nướu răng. Xét nghiệm: tiểu cầu 38 × 10^9/L, fibrinogen 110 mg/dL, INR 2,4, Hb 6,6 g/dL. Xử trí chế phẩm máu nào sau đây đúng theo khuyến cáo cho DIC do nhiễm khuẩn huyết?",
+   "o": [
+    "Chỉ truyền tiểu cầu khi tiểu cầu <10 × 10^9/L dù đang chảy máu",
+    "Truyền tủa lạnh (fibrinogen <150 mg/dL), FFP (PT/INR kéo dài có chảy máu), tiểu cầu (≤50 × 10^9/L có chảy máu) và khối hồng cầu (Hb <7,0 g/dL)",
+    "Không truyền tủa lạnh hay FFP vì sẽ làm nặng thêm vi huyết khối",
+    "Dùng chống đông liều đầy đủ bằng heparin không phân đoạn để chặn dòng thác DIC"
+   ],
+   "a": 1,
+   "e": "Xử trí DIC trong nhiễm khuẩn huyết tập trung giảm nguy cơ chảy máu: truyền tủa lạnh khi fibrinogen <150 mg/dL; truyền FFP khi PT/INR kéo dài kèm bằng chứng chảy máu; truyền tiểu cầu khi ≤50 × 10^9/L kèm chảy máu; truyền khối hồng cầu duy trì Hb >7,0 g/dL.",
+   "ev": "Truyền tủa lạnh cho bệnh nhân có fibrinogen <150 mg/dL; truyền huyết tương tươi đông lạnh cho bệnh nhân có kéo dài PT/INR và có bằng chứng chảy máu; và truyền tiểu cầu cho bệnh nhân có số lượng tiểu cầu ≤50 × 10^9/L và có bằng chứng chảy máu... duy trì hemoglobin >7.0 g/dL."
+  },
+  {
+   "q": "Một bệnh nhân 50 tuổi nhập viện vì sốt cao, tụt huyết áp và được chẩn đoán nhiễm khuẩn huyết chưa rõ ổ nhiễm. Sau phẫu thuật ổ bụng gần đây và đang nuôi dưỡng tĩnh mạch kéo dài, bệnh nhân có định cư Candida ở nhiều vị trí giải phẫu. Khuyến cáo về thuốc kháng nấm theo kinh nghiệm là gì?",
+   "o": [
+    "Chỉ dùng amphotericin B khi cấy máu dương tính với nấm sau 7 ngày",
+    "Không bao giờ dùng kháng nấm theo kinh nghiệm trong nhiễm khuẩn huyết",
+    "Dùng fluconazole uống liều thấp dự phòng",
+    "Khởi trị ngay một thuốc nhóm echinocandin theo kinh nghiệm"
+   ],
+   "a": 3,
+   "e": "Liệu pháp chống nấm theo kinh nghiệm thường quy không được khuyến cáo ở nhiễm khuẩn huyết chưa phân biệt, nhưng ở bệnh nhân có nguy cơ nhiễm nấm cao (phẫu thuật ổ bụng gần đây, nuôi dưỡng tĩnh mạch, suy gan, đái tháo đường, định cư Candida nhiều vị trí), khuyến cáo dùng echinocandin theo kinh nghiệm.",
+   "ev": "Ở những bệnh nhân có tăng nguy cơ nhiễm nấm (ví dụ: phẫu thuật ổ bụng gần đây, nuôi dưỡng đường tĩnh mạch, suy gan, đái tháo đường, định cư nhiều vị trí giải phẫu bởi Candida spp.), việc dùng echinocandin theo kinh nghiệm được khuyến cáo."
+  },
+  {
+   "q": "Bệnh nhân nam 66 tuổi bị nhiễm khuẩn huyết đang điều trị kháng sinh cefepime và an thần nhẹ, đột ngột xuất hiện lú lẫn nặng hơn kèm giật cơ rải rác. Theo chương 315, nhận định và bước xử trí nào đúng nhất?",
+   "o": [
+    "Đây chắc chắn là bệnh não nhiễm khuẩn huyết lành tính, không cần thăm dò thêm",
+    "Cần làm EEG để loại trừ co giật, hạn chế thuốc độc thần kinh (như cefepime) và đánh giá các nguyên nhân chuyển hóa/điện giải",
+    "Chọc dò tủy sống chống chỉ định tuyệt đối ở mọi bệnh nhân nhiễm khuẩn huyết",
+    "Tăng liều benzodiazepine để cắt triệu chứng lú lẫn"
+   ],
+   "a": 1,
+   "e": "Bệnh não liên quan nhiễm khuẩn huyết gặp ở ~54% bệnh nhân, nhưng cần đánh giá thêm EEG (loại trừ co giật), chẩn đoán hình ảnh (đột quỵ) hoặc chọc dò tủy sống (viêm màng não) khi có dấu hiệu gợi ý; xử trí gồm chỉnh điện giải/chuyển hóa và hạn chế thuốc độc thần kinh (ví dụ cefepime) hoặc thuốc ức chế TKTW (opiate, benzodiazepine).",
+   "ev": "Cần đánh giá chẩn đoán thêm ở những bệnh nhân nhiễm khuẩn huyết có các dấu hiệu lâm sàng gợi ý co giật (tức là điện não đồ)... hạn chế tiếp xúc với các thuốc gây độc thần kinh (ví dụ: cefepime) hoặc có tác dụng lên hệ thần kinh trung ương bao gồm các thuốc phiện và benzodiazepine."
+  },
+  {
+   "q": "Trong thực hành hồi sức nhiễm khuẩn huyết, biện pháp nào sau đây KHÔNG được khuyến cáo vì đã được chứng minh liên quan đến tổn thương thận nặng và tăng tử vong hoặc không mang lại lợi ích?",
+   "o": [
+    "Sử dụng dung dịch keo tổng hợp hydroxyethyl starch (HES) hoặc pentastarch",
+    "Đánh giá động đáp ứng dịch bằng thời gian làm đầy mao mạch",
+    "Dùng dung dịch tinh thể cân bằng như Ringer lactat để hồi sức ban đầu",
+    "Dự phòng huyết khối tĩnh mạch sâu bằng heparin trọng lượng phân tử thấp"
+   ],
+   "a": 0,
+   "e": "Sử dụng pentastarch hoặc hydroxyethyl starch (HES) liên quan đến tổn thương thận nặng và tử vong nên cần tránh. Trong khi đó, dung dịch tinh thể cân bằng, đánh giá thời gian làm đầy mao mạch và dự phòng VTE bằng LMWH đều được khuyến cáo.",
+   "ev": "Sử dụng pentastarch hoặc hydroxyethyl starch liên quan đến tổn thương thận nặng và tử vong và nên tránh."
+  },
+  {
+   "q": "Về tiên lượng dài hạn và chăm sóc sau khi sống sót qua nhiễm khuẩn huyết, nhận định nào sau đây chính xác nhất?",
+   "o": [
+    "Hầu hết bệnh nhân sống sót hồi phục hoàn toàn trong 1 tháng và ít khi tái nhập viện",
+    "Nên giữ nguyên catheter tĩnh mạch trung tâm và ống thông tiểu đến khi ra viện để phòng tái phát",
+    "Không có mối liên quan giữa nhiễm khuẩn huyết và nguy cơ biến cố tim mạch về sau",
+    "Khoảng 50% bệnh nhân sống sót phải tái nhập viện trong vòng 1 năm và 1/6 tử vong trong năm đầu tiên"
+   ],
+   "a": 3,
+   "e": "50% số người ban đầu sống sót sau nhiễm khuẩn huyết phải tái nhập viện trong vòng 1 năm (thường do suy tim, NMCT, viêm phổi, COPD, nhiễm trùng tiết niệu) và 1 trong 6 người tử vong trong năm đầu. Cần rút sớm catheter/sonde tiểu khi không còn cần thiết, vận động sớm và lập kế hoạch theo dõi toàn diện.",
+   "ev": "Năm mươi phần trăm (50%) số người ban đầu sống sót sau nhiễm khuẩn huyết phải tái nhập viện trong vòng 1 năm, và một trong sáu người tử vong trong năm đầu tiên."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c315_01",
+   "img": "c315_01",
+   "kind": "sodo",
+   "q": "Quan sát biểu đồ dịch tễ học về nhiễm khuẩn huyết tại Hoa Kỳ giai đoạn 2009–2014 (từ 7.801.624 lượt nhập viện trưởng thành ở 409 bệnh viện). Nhận định nào sau đây phản ánh đúng xu hướng được thể hiện?",
+   "o": [
+    "Tỷ lệ mới mắc nhiễm khuẩn huyết duy trì ổn định quanh mức ~6% lượt nhập viện, với tỷ lệ tử vong chung khoảng 15%",
+    "Tỷ lệ mới mắc tăng vọt gấp đôi từ 5% lên 10%, trong khi tỷ lệ tử vong giữ nguyên ở mức 25%",
+    "Tỷ lệ tử vong do nhiễm khuẩn huyết đã giảm xuống dưới 2% vào năm 2014",
+    "Tỷ lệ mới mắc giảm mạnh xuống còn 1% nhờ sử dụng phổ biến qSOFA"
+   ],
+   "a": 0,
+   "e": "Dữ liệu từ >400 bệnh viện Hoa Kỳ cho thấy nhiễm khuẩn huyết xảy ra ở ~6% người trưởng thành nhập viện với tỷ lệ mới mắc ổn định theo thời gian, và tỷ lệ tử vong chung ước tính khoảng 15% (có thể lên tới 40% ở nhóm sốc nhiễm khuẩn).",
+   "cap": "Hình 315-1: Tỷ lệ mới mắc và tỷ lệ tử vong do nhiễm khuẩn huyết."
+  },
+  {
+   "id": "c315_02",
+   "img": "c315_02",
+   "kind": "sodo",
+   "q": "Quan sát sơ đồ cơ chế sinh bệnh học toàn thân trong nhiễm khuẩn huyết. Con đường nào sau đây góp phần trực tiếp vào cả tình trạng vi huyết khối và phù mô kẽ làm giảm khuếch tán oxy?",
+   "o": [
+    "Giảm biểu hiện yếu tố mô (TF), tăng antithrombin và giảm PAI-1 trên bề mặt nội mô",
+    "Tăng tổng hợp VE-cadherin và ức chế hoàn toàn các phân tử bám dính ICAMs/VCAM-1",
+    "Bạch cầu trung tính giải phóng NETs tạo vi huyết khối cùng vWF/fibrin, đồng thời nội mô thoái hóa glycocalyx và mất VE-cadherin gây rò rỉ mạch máu",
+    "Co động mạch toàn thân do thiếu hụt nitric oxide (NO) và ức chế tạo ROS"
+   ],
+   "a": 2,
+   "e": "Sơ đồ sinh bệnh học cho thấy: (C) tăng TF, giảm antithrombin, tăng PAI-1 và NETosis tạo vi huyết khối giàu fibrin-tiểu cầu-vWF; (E) hoạt hóa/tổn thương nội mô phá vỡ glycocalyx và làm mất VE-cadherin/liên kết vòng bịt dẫn đến rò rỉ dịch, phù mô kẽ và giảm khuếch tán oxy.",
+   "cap": "Hình 315-2: Sinh bệnh học của nhiễm khuẩn huyết."
+  }
+ ]
+}

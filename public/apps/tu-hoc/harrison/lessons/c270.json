@@ -1,0 +1,98 @@
+{
+ "ch": 270,
+ "section": 6,
+ "title_vi": "Thoái hóa dạng bột và các bệnh cơ tim hạn chế khác",
+ "title_en": "Amyloidosis and Other Restrictive Cardiomyopathies",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày đặc điểm sinh lý bệnh, phân suất tống máu thường gặp và nguyên tắc dùng thuốc trong bệnh cơ tim hạn chế (RCM).",
+  "Phân biệt các thể bệnh thoái hóa dạng bột tim (AL, ATTRv, ATTRwt), giá trị sinh thiết nội tâm mạc cơ tim và vai trò của tafamidis."
+ ],
+ "read": [
+  {
+   "t": "Bệnh cơ tim hạn chế (RCM) bị chi phối bởi rối loạn chức năng tâm trương trong tâm thất kém đàn hồi, thường kèm giảm nhẹ sức co bóp (phân suất tống máu thường 30–50%), giãn lớn hai tâm nhĩ và tăng áp lực cuối tâm trương hai thất. Ngoài thuốc lợi tiểu, các liệu pháp chuẩn của HFrEF/DCM không được khuyến cáo dùng thường quy trong RCM."
+  },
+  {
+   "t": "Thoái hóa dạng bột tim gồm thể chuỗi nhẹ (AL) từ tương bào bất thường và thể transthyretin (ATTRv di truyền hoặc ATTRwt thể hoang dã). Khi sinh thiết da/mỡ âm tính, sinh thiết nội tâm mạc cơ tim cho kết quả dương tính ở hơn 90% trường hợp bệnh tim thoái hóa dạng bột. Trong ATTR, tafamidis ổn định cấu trúc tetramer TTR giúp làm chậm tiến triển bệnh nếu điều trị sớm."
+  }
+ ],
+ "points": [
+  {
+   "q": "Đặc điểm huyết động và phân suất tống máu điển hình của bệnh cơ tim hạn chế (RCM) là gì?",
+   "a": "RCM chủ yếu rối loạn chức năng tâm trương do tâm thất giảm độ giãn nở, thường kèm giảm nhẹ phân suất tống máu (thường 30–50%), hai nhĩ giãn lớn và tăng áp lực cuối tâm trương ở cả hai thất."
+  },
+  {
+   "q": "Các thuốc điều trị suy tim phân suất tống máu giảm (HFrEF) có dùng thường quy cho RCM không?",
+   "a": "Không. Ngoài thuốc lợi tiểu để kiểm soát sung huyết, các liệu pháp chứng minh hiệu quả cho bệnh cơ tim giãn và HFrEF khác không được khuyến cáo sử dụng thường quy trong RCM."
+  },
+  {
+   "q": "Độ nhạy của sinh thiết nội tâm mạc cơ tim trong bệnh tim thoái hóa dạng bột và cơ chế tác dụng của tafamidis?",
+   "a": "Nếu sinh thiết da/mỡ âm tính, sinh thiết nội tâm mạc cơ tim sẽ dương tính ở hơn 90% các trường hợp bệnh tim thoái hóa dạng bột. Tafamidis là phân tử nhỏ ổn định tetramer transthyretin, làm chậm hoặc ngăn chặn tiến triển bệnh khi điều trị sớm ở thể ATTR."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Phân suất tống máu thất trái thường gặp trong bệnh cơ tim hạn chế (RCM) nằm trong khoảng nào?",
+   "o": [
+    "30–50%",
+    "10–20%",
+    "65–80%",
+    "Luôn >75%"
+   ],
+   "a": 0,
+   "e": "RCM bị chi phối bởi rối loạn tâm trương trên nền tâm thất kém đàn hồi, thường kèm giảm nhẹ sức co bóp với EF khoảng 30–50%.",
+   "ev": "Bệnh cơ tim hạn chế (restrictive cardiomyopathy - RCM) bị chi phối bởi tình trạng bất thường chức năng tâm trương bên trong một tâm thất giảm độ giãn nở (kém đàn hồi), thường kèm theo giảm nhẹ sức co bóp và phân suất tống máu (thường là 30–50%)."
+  },
+  {
+   "q": "Trong điều trị bệnh cơ tim hạn chế (RCM), nhận định nào sau đây về thuốc tim mạch là đúng?",
+   "o": [
+    "Ngoài thuốc lợi tiểu, các liệu pháp chuẩn cho HFrEF không được khuyến cáo thường quy trong RCM",
+    "Chẹn beta liều tối đa luôn là chỉ định bắt buộc đầu tay",
+    "Digoxin làm tăng mạnh khả năng giãn nở tâm thất",
+    "Chống chỉ định tuyệt đối mọi loại thuốc lợi tiểu"
+   ],
+   "a": 0,
+   "e": "Ngoài thuốc lợi tiểu, các thuốc chuẩn cho DCM/HFrEF không được khuyến cáo thường quy trong RCM.",
+   "ev": "Ngoài thuốc lợi tiểu, các liệu pháp đã được chứng minh hiệu quả đối với bệnh cơ tim giãn và các trường hợp suy tim có phân suất tống máu giảm khác không được khuyến cáo sử dụng thường quy trong RCM."
+  },
+  {
+   "q": "Khi nghi ngờ bệnh tim thoái hóa dạng bột nhưng sinh thiết da/mỡ âm tính, tỷ lệ dương tính của sinh thiết nội tâm mạc cơ tim là bao nhiêu?",
+   "o": [
+    "Khoảng 25%",
+    "Khoảng 50%",
+    "Hơn 90% (well over 90%)",
+    "Dưới 10%"
+   ],
+   "a": 2,
+   "e": "Sinh thiết nội tâm mạc cơ tim rất nhạy trong bệnh tim thoái hóa dạng bột, dương tính ở hơn 90% các trường hợp.",
+   "ev": "Nếu sinh thiết da/mỡ âm tính, việc tiến hành sinh thiết nội tâm mạc cơ tim là hợp lý. Nếu có bệnh tim thoái hóa dạng bột, kết quả này sẽ dương tính ở well over 90% các trường hợp."
+  },
+  {
+   "q": "Bệnh thoái hóa dạng bột do transthyretin (TTR) gồm hai phân thể nào?",
+   "o": [
+    "Thể liên quan rượu và thể chu sinh",
+    "Thể chuỗi nhẹ kappa và chuỗi nhẹ lambda",
+    "Thể cấp tính và thể hồi phục tự phát",
+    "Biến thể di truyền (ATTRv) và thể hoang dã (ATTRwt)"
+   ],
+   "a": 3,
+   "e": "Thoái hóa dạng bột TTR gồm thể biến thể di truyền (ATTRv, kém ổn định hơn) và thể hoang dã (ATTRwt).",
+   "ev": "Bệnh thoái hóa dạng bột do TTR có thể do một biến thể di truyền của TTR (ATTRv) hoặc do TTR thể hoang dã (ATTRwt) gây ra, và TTR biến thể nhìn chung được coi là kém ổn định hơn so với TTR thể hoang dã."
+  },
+  {
+   "q": "Cơ chế tác dụng chính của tafamidis trong bệnh cơ tim thoái hóa dạng bột do TTR là gì?",
+   "o": [
+    "Tiêu hủy trực tiếp tương bào trong tủy xương",
+    "Ổn định cấu trúc tetramer của transthyretin nhằm giảm/ngăn lắng đọng amyloid tiếp theo",
+    "Ức chế chọn lọc kênh natri-glucose ở thận",
+    "Kích thích trực tiếp thụ thể beta-1 cơ tim"
+   ],
+   "a": 1,
+   "e": "Tafamidis ổn định cấu trúc tetramer của transthyretin, giúp làm chậm tiến triển bệnh khi điều trị sớm.",
+   "ev": "Tafamidis, một phân tử nhỏ giúp ổn định cấu trúc tetramer của transthyretin, có hiệu quả trong việc làm chậm sự tiến triển của bệnh và có thể ngăn chặn sự tiến triển ở những bệnh nhân được điều trị sớm trong biểu hiện lâm sàng của bệnh."
+  }
+ ],
+ "imgq": []
+}

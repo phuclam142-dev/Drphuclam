@@ -1,0 +1,102 @@
+{
+ "ch": 386,
+ "section": 11,
+ "title_vi": "Viêm khớp kết hợp với bệnh toàn thân và các bệnh viêm khớp khác",
+ "title_en": "Arthritis Associated with Systemic Disease, and Other Arthritides",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận diện nhóm bệnh khớp kết hợp với bệnh lý toàn thân (bệnh to đầu chi, hemochromatosis, bệnh lý huyết sắc tố, tăng lipid máu, bệnh khớp do thần kinh).",
+  "Trình bày nguyên tắc xử trí chảy máu cơ xương cấp tính (truyền yếu tố VIII hoặc IX), thời gian tái hấp thu máu trong màng hoạt dịch và điều trị triệu chứng viêm khớp."
+ ],
+ "read": [
+  {
+   "t": "Nhiều bệnh lý toàn thân có thể đi kèm biểu hiện viêm khớp hoặc rối loạn cơ xương khớp, bao gồm bệnh khớp do to đầu chi (hậu quả của sản xuất quá mức hormon tăng trưởng), hemochromatosis, bệnh khớp liên quan bệnh lý huyết sắc tố, rối loạn cơ xương liên quan tăng lipid máu và bệnh khớp do thần kinh. Chẩn đoán bệnh khớp liên quan bệnh toàn thân thường được đặt ra ở độ tuổi từ 40 đến 50 tuổi, nhưng có khoảng 5% bệnh nhân trẻ hơn 20 tuổi. Có thể gặp các đợt viêm khớp cấp tính không đối xứng tái phát kéo dài dưới 1 tuần ở khớp gối, cổ chân hoặc khớp vai."
+  },
+  {
+   "t": "Trong xử trí chảy máu cơ xương (ví dụ ở bệnh nhân rối loạn đông máu như hemophilia), điều trị phải được bắt đầu bằng việc truyền ngay lập tức yếu tố VIII hoặc IX khi có dấu hiệu đầu tiên của xuất huyết khớp hoặc cơ; máu trong màng hoạt dịch được tái hấp thu trong khoảng thời gian ≥1 tuần tùy kích thước khối tràn máu khớp. Điều trị viêm khớp dựa trên triệu chứng bao gồm acetaminophen và NSAID tùy mức độ dung nạp, còn khi có tình trạng nhiễm trùng kèm theo thì điều trị nhiễm trùng giúp làm lành tổn thương xương."
+  }
+ ],
+ "points": [
+  {
+   "q": "Xử trí ưu tiên hàng đầu khi có dấu hiệu đầu tiên của chảy máu khớp hoặc cơ là gì?",
+   "a": "Bắt đầu điều trị bằng việc truyền ngay lập tức yếu tố VIII hoặc IX."
+  },
+  {
+   "q": "Thời gian tái hấp thu máu trong màng hoạt dịch và độ tuổi chẩn đoán điển hình là bao nhiêu?",
+   "a": "Máu trong màng hoạt dịch tái hấp thu trong khoảng thời gian ≥1 tuần (tùy kích thước khối tràn máu khớp); chẩn đoán thường ở độ tuổi 40–50 nhưng 5% bệnh nhân trẻ hơn 20 tuổi."
+  },
+  {
+   "q": "Đặc điểm của các đợt viêm khớp cấp tính tái phát và nguyên tắc điều trị triệu chứng là gì?",
+   "a": "Các đợt viêm khớp cấp tính không đối xứng tái phát kéo dài <1 tuần ở gối, cổ chân, vai; điều trị triệu chứng gồm acetaminophen và NSAID tùy mức độ dung nạp."
+  },
+  {
+   "q": "Các nhóm bệnh toàn thân chính gây bệnh khớp được đề cập trong chương gồm những nhóm nào?",
+   "a": "Bệnh to đầu chi (acromegaly), hemochromatosis, bệnh lý huyết sắc tố, tăng lipid máu và bệnh khớp do thần kinh."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong xử trí chảy máu cơ xương (xuất huyết khớp hoặc cơ), biện pháp điều trị cần được bắt đầu ngay lập tức khi có dấu hiệu đầu tiên là gì?",
+   "o": [
+    "Chờ theo dõi trong ≥1 tuần xem máu có tự tái hấp thu không rồi mới xử trí",
+    "Truyền ngay lập tức yếu tố VIII hoặc IX",
+    "Tiêm glucocorticoid nội khớp ngay lập tức",
+    "Khởi đầu allopurinol hoặc probenecid"
+   ],
+   "a": 1,
+   "e": "Điều trị chảy máu cơ xương được bắt đầu bằng việc truyền ngay lập tức yếu tố VIII hoặc IX khi có dấu hiệu đầu tiên của xuất huyết khớp hoặc cơ.",
+   "ev": "ĐIỀU TRỊ (TREATMENT) Chảy máu cơ xương (Musculoskeletal Bleeding) Điều trị chảy máu cơ xương được bắt đầu bằng việc truyền ngay lập tức yếu tố VIII hoặc IX khi có dấu hiệu đầu tiên của xuất huyết khớp hoặc cơ."
+  },
+  {
+   "q": "Máu trong màng hoạt dịch thường được tái hấp thu trong khoảng thời gian bao lâu?",
+   "o": [
+    "≥1 tuần, tùy thuộc vào kích thước của khối tràn máu khớp",
+    "Dưới 24 giờ bất kể kích thước tràn máu",
+    "Khoảng 6–12 tháng",
+    "Không bao giờ được tái hấp thu nếu không phẫu thuật"
+   ],
+   "a": 0,
+   "e": "Máu trong màng hoạt dịch được tái hấp thu trong khoảng thời gian ≥1 tuần, phụ thuộc vào kích thước khối tràn máu khớp.",
+   "ev": "Máu trong màng hoạt dịch được tái hấp thu trong khoảng thời gian ≥1 tuần, với khoảng thời gian chính xác phụ thuộc vào kích thước của khối tràn máu khớp."
+  },
+  {
+   "q": "Độ tuổi thường gặp khi chẩn đoán và tỷ lệ bệnh nhân trẻ hơn 20 tuổi được ghi nhận trong chương lần lượt là bao nhiêu?",
+   "o": [
+    "Thường ở tuổi 20–25; 75% trẻ hơn 10 tuổi",
+    "Thường ở độ tuổi 10–15 tuổi; 50% bệnh nhân trên 70 tuổi",
+    "Chỉ gặp sau 65 tuổi; 0% trẻ hơn 20 tuổi",
+    "Thường ở độ tuổi 40–50 tuổi; 5% bệnh nhân trẻ hơn 20 tuổi"
+   ],
+   "a": 3,
+   "e": "Chẩn đoán thường ở độ tuổi từ 40 đến 50 tuổi, nhưng có 5% bệnh nhân trẻ hơn 20 tuổi.",
+   "ev": "Chẩn đoán thường ở độ tuổi từ 40 đến 50 tuổi, nhưng 5% bệnh nhân trẻ hơn 20 tuổi."
+  },
+  {
+   "q": "Các đợt viêm khớp cấp tính không đối xứng tái phát được mô tả trong chương có thời gian kéo dài điển hình bao lâu?",
+   "o": [
+    "Kéo dài 5–14 năm",
+    "Kéo dài 4–6 tuần liên tục",
+    "Kéo dài <1 tuần",
+    "Chỉ kéo dài vài phút"
+   ],
+   "a": 2,
+   "e": "Các đợt viêm khớp cấp tính không đối xứng tái phát kéo dài <1 tuần và có thể ảnh hưởng đến khớp gối, cổ chân, khớp vai.",
+   "ev": "Các đợt viêm khớp cấp tính không đối xứng tái phát cũng đã được báo cáo; các đợt kéo dài <1 tuần và có thể ảnh hưởng đến khớp gối, khớp cổ chân, khớp vai"
+  },
+  {
+   "q": "Điều trị triệu chứng viêm khớp và xử trí tổn thương xương do nhiễm trùng trong nhóm bệnh này bao gồm nguyên tắc nào?",
+   "o": [
+    "Dùng acetaminophen và NSAID tùy theo mức độ dung nạp; điều trị tình trạng nhiễm trùng giúp làm lành tổn thương xương",
+    "Chỉ dùng thuốc ức chế IL-1β và tránh hoàn toàn acetaminophen",
+    "Truyền bosentan tĩnh mạch cho mọi cơn đau khớp",
+    "Không cần điều trị nhiễm trùng vì tổn thương xương tự liền"
+   ],
+   "a": 0,
+   "e": "Điều trị triệu chứng viêm khớp gồm acetaminophen và NSAID tùy dung nạp; nếu có nhiễm trùng kèm theo, điều trị nhiễm trùng giúp làm lành tổn thương xương.",
+   "ev": "Điều trị viêm khớp dựa trên triệu chứng bao gồm dùng acetaminophen và thuốc chống viêm không steroid (NSAID), tùy theo mức độ dung nạp. || Điều trị tình trạng nhiễm trùng giúp làm lành tổn thương xương."
+  }
+ ],
+ "imgq": []
+}

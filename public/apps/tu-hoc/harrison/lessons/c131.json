@@ -1,0 +1,98 @@
+{
+ "ch": 131,
+ "section": 5,
+ "title_vi": "Viêm phổi",
+ "title_en": "Pneumonia",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được tiêu chuẩn chẩn đoán viêm phổi mắc phải tại cộng đồng (CAP), tỷ lệ viêm phổi hít và tỷ lệ tử vong chung ở nhóm điều trị ngoại trú.",
+  "Vận dụng nguyên tắc lựa chọn kháng sinh ban đầu (bao gồm liều fluoroquinolone hô hấp), khai thác tiền sử kháng sinh và chiến lược xuống thang điều trị."
+ ],
+ "read": [
+  {
+   "t": "Viêm phổi (pneumonia) là tình trạng nhiễm trùng nhu mô phổi, thường được phân loại thành viêm phổi mắc phải tại cộng đồng (CAP) và viêm phổi mắc phải tại bệnh viện (HAP). Chẩn đoán CAP đòi hỏi bệnh sử phù hợp (như ho, khạc đờm, sốt và khó thở) kèm theo một thâm nhiễm mới trên X-quang ngực. Theo ước tính, viêm phổi hít chiếm khoảng 5–15% các trường hợp CAP (chưa có số liệu đáng tin cậy cho HAP). Tỷ lệ tử vong chung ở bệnh nhân ngoại trú là <5%, trong khi chi phí điều trị nội trú cao gấp 20 lần ngoại trú."
+  },
+  {
+   "t": "Trong xử trí, tiền sử sử dụng kháng sinh trước đây là yếu tố then chốt nhằm tránh lựa chọn kháng sinh không phù hợp. Các phác đồ fluoroquinolone hô hấp thường dùng gồm levofloxacin (750 mg/ngày), moxifloxacin (400 mg/ngày) hoặc gemifloxacin (320 mg/ngày). Bên cạnh cá thể hóa điều trị theo dịch tễ cư trú và chuyên môn chẩn đoán tại địa phương, việc đánh giá khả năng xuống thang kháng sinh luôn được khuyến khích mạnh mẽ bất cứ khi nào có thể."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tiêu chuẩn tối thiểu để chẩn đoán viêm phổi mắc phải tại cộng đồng (CAP) là gì?",
+   "a": "Bệnh sử phù hợp (như ho, khạc đờm, sốt và khó thở) kết hợp với một thâm nhiễm mới trên X-quang ngực."
+  },
+  {
+   "q": "Tỷ lệ viêm phổi hít trong CAP, tỷ lệ tử vong ngoại trú và gánh nặng chi phí nội trú của CAP ra sao?",
+   "a": "Viêm phổi hít chiếm 5–15% các ca CAP; tỷ lệ tử vong chung ở nhóm ngoại trú là <5%; chi phí điều trị nội trú cao gấp 20 lần so với điều trị ngoại trú."
+  },
+  {
+   "q": "Liều lượng chuẩn của các fluoroquinolone hô hấp trong điều trị viêm phổi được nêu là bao nhiêu?",
+   "a": "Levofloxacin 750 mg/ngày, moxifloxacin 400 mg/ngày, hoặc gemifloxacin 320 mg/ngày."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Chẩn đoán viêm phổi mắc phải tại cộng đồng (CAP) đòi hỏi sự kết hợp giữa các yếu tố nào?",
+   "o": [
+    "Sốt đơn độc và tăng bạch cầu ngoại vi",
+    "Cấy máu dương tính kèm đau ngực kiểu màng phổi",
+    "Bệnh sử phù hợp (ho, khạc đờm, sốt, khó thở) cùng một thâm nhiễm mới trên X-quang ngực",
+    "Khó thở và tràn dịch màng phổi hai bên trên siêu âm"
+   ],
+   "a": 2,
+   "e": "Chẩn đoán CAP đòi hỏi bệnh sử phù hợp (ho, khạc đờm, sốt, khó thở) cùng một thâm nhiễm mới trên X-quang ngực.",
+   "ev": "Chẩn đoán CAP đòi hỏi một bệnh sử phù hợp, chẳng hạn như ho, khạc đờm, sốt và khó thở, cùng với một thâm nhiễm mới trên X-quang ngực."
+  },
+  {
+   "q": "Theo ước tính, viêm phổi hít chiếm khoảng bao nhiêu phần trăm các trường hợp CAP?",
+   "o": [
+    "1–2%",
+    "40–50%",
+    "25–35%",
+    "5–15%"
+   ],
+   "a": 3,
+   "e": "Các ước tính cho thấy viêm phổi hít chiếm 5–15% các trường hợp CAP.",
+   "ev": "Các ước tính cho thấy viêm phổi hít chiếm 5–15% các trường hợp CAP, nhưng không có số liệu đáng tin cậy đối với HAP."
+  },
+  {
+   "q": "So sánh chi phí điều trị và tỷ lệ tử vong ở bệnh nhân CAP ngoại trú, nhận định nào sau đây đúng?",
+   "o": [
+    "Chi phí nội trú gấp 20 lần ngoại trú; tỷ lệ tử vong chung nhóm ngoại trú <5%",
+    "Chi phí nội trú gấp 5 lần ngoại trú; tỷ lệ tử vong nhóm ngoại trú 15%",
+    "Chi phí nội trú tương đương ngoại trú; tử vong ngoại trú 10%",
+    "Chi phí nội trú gấp 50 lần ngoại trú; tử vong ngoại trú <1%"
+   ],
+   "a": 0,
+   "e": "Chi phí điều trị nội trú cao gấp 20 lần ngoại trú và tỷ lệ tử vong chung đối với nhóm ngoại trú là <5%.",
+   "ev": "Chi phí điều trị nội trú cao gấp 20 lần so với điều trị ngoại trú, và việc nhập viện chiếm phần lớn chi phí liên quan đến CAP. || Tỷ lệ tử vong chung đối với nhóm ngoại trú là <5%."
+  },
+  {
+   "q": "Liều dùng hàng ngày nào sau đây đúng đối với nhóm fluoroquinolone điều trị viêm phổi?",
+   "o": [
+    "Levofloxacin 750 mg/ngày, moxifloxacin 400 mg/ngày hoặc gemifloxacin 320 mg/ngày",
+    "Levofloxacin 250 mg/ngày, moxifloxacin 200 mg/ngày",
+    "Levofloxacin 500 mg/ngày hoặc ciprofloxacin 400 mg/ngày",
+    "Moxifloxacin 800 mg/ngày hoặc gemifloxacin 160 mg/ngày"
+   ],
+   "a": 0,
+   "e": "Liều chuẩn của các fluoroquinolone hô hấp là levofloxacin 750 mg/ngày, moxifloxacin 400 mg/ngày hoặc gemifloxacin 320 mg/ngày.",
+   "ev": "ᶜLevofloxacin (750 mg/ngày), moxifloxacin (400 mg/ngày), hoặc gemifloxacin (320 mg/ngày)."
+  },
+  {
+   "q": "Yếu tố tiền sử nào đóng vai trò then chốt giúp tránh sử dụng kháng sinh không phù hợp ở bệnh nhân viêm phổi?",
+   "o": [
+    "Tiền sử dị ứng thức ăn hải sản",
+    "Tiền sử điều trị kháng sinh trước đây",
+    "Tiền sử phẫu thuật thẩm mỹ",
+    "Tiền sử tiêm vắc-xin uốn ván"
+   ],
+   "a": 1,
+   "e": "Tiền sử điều trị kháng sinh trước đây là một yếu tố then chốt để tránh sử dụng kháng sinh không phù hợp.",
+   "ev": "Tiền sử điều trị kháng sinh trước đây là một yếu tố then chốt để tránh sử dụng kháng sinh không phù hợp."
+  }
+ ],
+ "imgq": []
+}

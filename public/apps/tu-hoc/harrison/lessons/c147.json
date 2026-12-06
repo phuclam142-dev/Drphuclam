@@ -1,0 +1,98 @@
+{
+ "ch": 147,
+ "section": 5,
+ "title_vi": "Nhiễm trùng mắc phải tại cơ sở y tế",
+ "title_en": "Infections Acquired in Health Care Facilities",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được tỷ lệ hiện mắc nhiễm trùng liên quan chăm sóc y tế và xu hướng gia tăng vi khuẩn đa kháng thuốc.",
+  "Áp dụng các biện pháp kiểm soát nhiễm khuẩn chuẩn như tắm chlorhexidine gluconate 2% tại ICU và hạn chế điều trị vi khuẩn niệu không triệu chứng."
+ ],
+ "read": [
+  {
+   "t": "Nhiễm trùng liên quan đến chăm sóc y tế (health care–associated infections) ảnh hưởng đến ít nhất 3% bệnh nhân nằm viện tại bất kỳ thời điểm nào. Gần đây, sự gia tăng các nhiễm trùng đa kháng thuốc (multidrug-resistant infections), bao gồm các chủng Staphylococcus aureus hay Enterococcus kháng vancomycin (VRE), khiến việc điều trị và kiểm soát trở nên khó khăn hơn nhiều."
+  },
+  {
+   "t": "Nhiều nhiễm trùng bệnh viện có thể phòng ngừa được thông qua các thực hành chuẩn hóa. Tắm toàn thân hàng ngày bằng chlorhexidine gluconate 2% tại ICU là tiêu chuẩn chăm sóc giúp phòng ngừa nhiễm trùng huyết, đặc biệt là nhiễm trùng đường truyền trung tâm. Ngoài ra, ngoại trừ phụ nữ mang thai, hầu hết bệnh nhân không cần cấy nước tiểu hoặc điều trị vi khuẩn niệu không triệu chứng, giúp giảm lạm dụng kháng sinh."
+  }
+ ],
+ "points": [
+  {
+   "q": "Gánh nặng dịch tễ hiện hành của nhiễm trùng liên quan đến chăm sóc y tế là bao nhiêu?",
+   "a": "Ảnh hưởng đến ít nhất 3% bệnh nhân nằm viện tại bất kỳ thời điểm nào, kèm theo sự gia tăng các nhiễm trùng đa kháng thuốc."
+  },
+  {
+   "q": "Biện pháp vệ sinh da nào được xem là tiêu chuẩn chăm sóc tại ICU để phòng ngừa nhiễm trùng huyết đường truyền trung tâm?",
+   "a": "Tắm toàn thân hàng ngày bằng chlorhexidine gluconate 2%."
+  },
+  {
+   "q": "Thái độ xử trí đúng đối với vi khuẩn niệu không triệu chứng ở bệnh nhân nằm viện là gì?",
+   "a": "Ngoại trừ bệnh nhân mang thai, hầu hết các đối tượng khác không cần cấy nước tiểu hoặc điều trị vi khuẩn niệu không triệu chứng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nhiễm trùng liên quan đến chăm sóc y tế ảnh hưởng đến ít nhất bao nhiêu phần trăm bệnh nhân nằm viện tại bất kỳ thời điểm nào?",
+   "o": [
+    "0,5%",
+    "1%",
+    "3%",
+    "15%"
+   ],
+   "a": 2,
+   "e": "Nhiễm trùng liên quan đến chăm sóc y tế ảnh hưởng đến ít nhất 3% bệnh nhân nội trú tại bất kỳ thời điểm nào.",
+   "ev": "Nhiễm trùng liên quan đến chăm sóc y tế (health care–associated infections) ảnh hưởng đến ít nhất 3% bệnh nhân nằm viện tại bất kỳ thời điểm nào."
+  },
+  {
+   "q": "Biện pháp nào được xem là tiêu chuẩn chăm sóc tại ICU để phòng ngừa nhiễm trùng huyết, đặc biệt là nhiễm trùng đường truyền trung tâm?",
+   "o": [
+    "Thay đường truyền trung tâm định kỳ mỗi 24 giờ",
+    "Xịt cồn 70% toàn thân hai lần mỗi ngày",
+    "Uống kháng sinh dự phòng phổ rộng suốt thời gian nằm ICU",
+    "Tắm toàn thân hàng ngày bằng chlorhexidine gluconate 2%"
+   ],
+   "a": 3,
+   "e": "Tắm toàn thân hàng ngày bằng chlorhexidine gluconate 2% có hiệu quả phòng ngừa nhiễm trùng huyết, đặc biệt nhiễm trùng đường truyền trung tâm, và là tiêu chuẩn chăm sóc tại ICU.",
+   "ev": "Tắm toàn thân hàng ngày bằng chlorhexidine gluconate 2% có hiệu quả trong việc phòng ngừa nhiễm trùng huyết, đặc biệt là nhiễm trùng đường truyền trung tâm, tại ICU và là tiêu chuẩn chăm sóc."
+  },
+  {
+   "q": "Đối tượng nào cần được cấy nước tiểu và điều trị vi khuẩn niệu không triệu chứng?",
+   "o": [
+    "Tất cả bệnh nhân cao tuổi nằm viện",
+    "Bệnh nhân mang thai",
+    "Bệnh nhân đặt ống thông tiểu ngắn ngày không sốt",
+    "Mọi bệnh nhân nằm tại khoa ngoại"
+   ],
+   "a": 1,
+   "e": "Ngoại trừ bệnh nhân mang thai, hầu hết các đối tượng khác không cần phải cấy nước tiểu hoặc điều trị vi khuẩn niệu không triệu chứng.",
+   "ev": "Ngoại trừ bệnh nhân mang thai, hầu hết các đối tượng khác không cần phải cấy nước tiểu hoặc điều trị vi khuẩn niệu không triệu chứng."
+  },
+  {
+   "q": "Xu hướng đáng lo ngại nào được ghi nhận trong vài năm qua đối với nhiễm trùng bệnh viện?",
+   "o": [
+    "Sự gia tăng tỷ lệ mắc các nhiễm trùng đa kháng thuốc khó điều trị và khó khống chế",
+    "Sự biến mất hoàn toàn của vi khuẩn Gram âm",
+    "Tất cả nhiễm trùng đều chỉ do virus đường hô hấp",
+    "Không còn nhiễm trùng liên quan đến ống thông tĩnh mạch"
+   ],
+   "a": 0,
+   "e": "Trong vài năm qua ghi nhận sự gia tăng tỷ lệ mắc các nhiễm trùng đa kháng thuốc rất khó điều trị và khó khống chế.",
+   "ev": "Trong vài năm qua cũng ghi nhận sự gia tăng tỷ lệ mắc các nhiễm trùng đa kháng thuốc (multidrug-resistant infections), vốn rất khó điều trị và khó khống chế."
+  },
+  {
+   "q": "Cách tiếp cận nào được nhấn mạnh là hết sức thiết yếu để khởi động xét nghiệm chẩn đoán và triển khai kiểm soát nhiễm khuẩn?",
+   "o": [
+    "Cách tiếp cận sàng lọc tích hợp mọi mối nguy",
+    "Chỉ cách ly khi đã có kết quả giải trình tự gen",
+    "Ngừng toàn bộ xét nghiệm vi sinh khi nhập viện",
+    "Chuyển tất cả bệnh nhân có sốt ra ngoại trú"
+   ],
+   "a": 0,
+   "e": "Áp dụng cách tiếp cận sàng lọc tích hợp mọi mối nguy giúp xác định, triển khai kiểm soát nhiễm khuẩn, khởi động xét nghiệm chẩn đoán và chăm sóc an toàn.",
+   "ev": "Việc áp dụng cách tiếp cận sàng lọc tích hợp mọi mối nguy để xác định và triển khai các biện pháp kiểm soát nhiễm khuẩn, khởi động xét nghiệm chẩn đoán và cung cấp chăm sóc an toàn là hết sức thiết yếu."
+  }
+ ],
+ "imgq": []
+}

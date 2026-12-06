@@ -1,0 +1,102 @@
+{
+ "ch": 25,
+ "section": 2,
+ "title_vi": "Mệt mỏi",
+ "title_en": "Fatigue",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày dịch tễ học, gánh nặng trong các bệnh mạn tính (ung thư, bệnh thận mạn chạy thận nhân tạo, hậu COVID-19, rối loạn tâm thần) và ý nghĩa tiên lượng của mệt mỏi.",
+  "Thực hiện đánh giá hợp lý (bệnh sử, chức năng hàng ngày, khám toàn diện, hạn chế lạm dụng xét nghiệm) và nguyên tắc xử trí mệt mỏi."
+ ],
+ "read": [
+  {
+   "t": "Mệt mỏi (fatigue) là trải nghiệm chủ quan về sự hao mòn thể chất và tinh thần, cạn kiệt năng lượng, với tỷ lệ hiện mắc điểm 6,7% và trọn đời 25% trong dân số chung Hoa Kỳ. Đây là biểu hiện phổ biến của bệnh tâm thần (trầm cảm, lo âu, rối loạn dạng cơ thể) cũng như bệnh thực thể: >80% bệnh nhân chạy thận nhân tạo phàn nàn mệt mỏi; mệt mỏi liên quan ung thư gặp ở 40% lúc chẩn đoán và >80% trong tiến trình bệnh; gần 1/3 bệnh nhân còn mệt mỏi ≥3 tháng sau mắc COVID-19. Nghiên cứu tại Norfolk (Anh) cho thấy mệt mỏi liên quan tăng tử vong do mọi nguyên nhân, đặc biệt tử vong tim mạch."
+  },
+  {
+   "t": "Trong đánh giá lâm sàng, cần chú trọng tác động của mệt mỏi lên hoạt động chức năng hàng ngày và thực hiện khám thực thể toàn diện theo định hướng bệnh sử nhằm phát hiện bệnh lý nền cũng như xây dựng liên minh điều trị với người bệnh. Đáng chú ý, xét nghiệm cận lâm sàng chỉ xác định được nguyên nhân của mệt mỏi mạn tính trong khoảng 5% trường hợp. Ưu tiên hàng đầu trong điều trị là giải quyết rối loạn nền tảng; thuốc chống trầm cảm có thể hữu ích cho mệt mỏi mạn tính khi kèm triệu chứng trầm cảm như một phần của tiếp cận đa mô thức."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ mệt mỏi trong một số bệnh lý mạn tính và hậu nhiễm trùng đáng chú ý là bao nhiêu?",
+   "a": "Hơn 80% bệnh nhân chạy thận nhân tạo phàn nàn về mệt mỏi; mệt mỏi liên quan ung thư gặp ở 40% lúc chẩn đoán và >80% trong tiến trình bệnh; gần 1/3 bệnh nhân báo cáo mệt mỏi từ 3 tháng trở lên sau chẩn đoán COVID-19."
+  },
+  {
+   "q": "Phân biệt mệt mỏi mạn tính vô căn với ME/CFS và giá trị của xét nghiệm cận lâm sàng?",
+   "a": "Mệt mỏi mạn tính vô căn mô tả hội chứng mệt mỏi mạn tính không giải thích được nhưng chưa đủ tiêu chuẩn chẩn đoán ME/CFS (viêm não tủy thoái hóa cơ/hội chứng mệt mỏi mạn tính). Xét nghiệm cận lâm sàng chỉ có khả năng xác định nguyên nhân mệt mỏi mạn tính trong khoảng 5% trường hợp."
+  },
+  {
+   "q": "Ý nghĩa của việc khám thực thể toàn diện ở bệnh nhân mệt mỏi là gì?",
+   "a": "Ngoài định hướng theo bệnh sử và chẩn đoán phân biệt, khám thực thể toàn diện thể hiện cách tiếp cận nghiêm túc và có hệ thống đối với lời than phiền của người bệnh, giúp xây dựng niềm tin và liên minh điều trị."
+  },
+  {
+   "q": "Chiến lược điều trị ưu tiên đối với bệnh nhân mệt mỏi là gì?",
+   "a": "Ưu tiên hàng đầu là giải quyết rối loạn nền tảng gây mệt mỏi; khi có triệu chứng trầm cảm đi kèm trong mệt mỏi mạn tính, thuốc chống trầm cảm có thể hữu ích như một phần của tiếp cận đa mô thức."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Xét nghiệm cận lâm sàng có khả năng xác định được nguyên nhân của mệt mỏi mạn tính trong khoảng bao nhiêu phần trăm trường hợp?",
+   "o": [
+    "~5%",
+    "~25%",
+    "~50%",
+    ">80%"
+   ],
+   "a": 0,
+   "e": "Xét nghiệm cận lâm sàng chỉ có khả năng xác định được nguyên nhân của mệt mỏi mạn tính trong khoảng 5% trường hợp.",
+   "ev": "Xét nghiệm cận lâm sàng chỉ có khả năng xác định được nguyên nhân của mệt mỏi mạn tính trong khoảng 5% trường hợp."
+  },
+  {
+   "q": "Nhận định nào sau đây ĐÚNG về tỷ lệ mệt mỏi ở bệnh nhân chạy thận nhân tạo và bệnh nhân ung thư?",
+   "o": [
+    "Chỉ khoảng 12% bệnh nhân chạy thận nhân tạo bị mệt mỏi",
+    "Không có mối liên quan nào giữa mệt mỏi và tử vong tim mạch",
+    "Mệt mỏi liên quan ung thư chỉ gặp ở <5% lúc chẩn đoán",
+    "Hơn 80% bệnh nhân chạy thận nhân tạo phàn nàn về mệt mỏi"
+   ],
+   "a": 3,
+   "e": "Hơn 80% bệnh nhân chạy thận nhân tạo phàn nàn mệt mỏi; mệt mỏi ung thư gặp ở 40% lúc chẩn đoán và >80% trong tiến trình bệnh; nghiên cứu tại Norfolk cho thấy mệt mỏi liên quan tăng tử vong mọi nguyên nhân, đặc biệt tim mạch.",
+   "ev": "Hơn 80% bệnh nhân chạy thận nhân tạo phàn nàn về mệt mỏi, khiến nó trở thành một trong những triệu chứng phổ biến nhất được báo cáo bởi các bệnh nhân trong bệnh thận mạn (Chương 322)."
+  },
+  {
+   "q": "Trong một cuộc khảo sát lớn của Viện Sức khỏe Tâm thần Quốc gia Hoa Kỳ trên dân số chung, tỷ lệ hiện mắc điểm và trọn đời của mệt mỏi lần lượt là bao nhiêu?",
+   "o": [
+    "2% và 10%",
+    "12% và 40%",
+    "6,7% và 25%",
+    "33% và 80%"
+   ],
+   "a": 2,
+   "e": "Tỷ lệ hiện mắc điểm của mệt mỏi là 6,7% và tỷ lệ hiện mắc trọn đời là 25% trong khảo sát dân số chung tại Hoa Kỳ.",
+   "ev": "Tỷ lệ hiện mắc điểm của mệt mỏi là 6,7% và tỷ lệ hiện mắc trọn đời là 25% trong một cuộc khảo sát lớn của Viện Sức khỏe Tâm thần Quốc gia Hoa Kỳ trên dân số chung."
+  },
+  {
+   "q": "Gần bao nhiêu bệnh nhân báo cáo tình trạng mệt mỏi kéo dài từ 3 tháng trở lên sau khi được chẩn đoán SARS-CoV-2 (COVID-19)?",
+   "o": [
+    "Dưới 5%",
+    "Gần 1/3",
+    "Gần 1/10",
+    "Trên 80%"
+   ],
+   "a": 1,
+   "e": "Gần một phần ba bệnh nhân báo cáo mệt mỏi từ 3 tháng trở lên sau khi được chẩn đoán SARS-CoV-2 (COVID-19).",
+   "ev": "Gần một phần ba bệnh nhân báo cáo mệt mỏi từ 3 tháng trở lên sau khi được chẩn đoán SARS-CoV-2 (COVID-19)."
+  },
+  {
+   "q": "Thuật ngữ 'mệt mỏi mạn tính vô căn' được dùng trong tình huống nào?",
+   "o": [
+    "Mệt mỏi mạn tính không giải thích được khi không có đủ đặc điểm bổ sung đáp ứng tiêu chuẩn chẩn đoán ME/CFS",
+    "Mệt mỏi kéo dài <2 tuần sau nhiễm virus cấp",
+    "Mọi trường hợp mệt mỏi ở bệnh nhân chạy thận nhân tạo",
+    "Mệt mỏi chắc chắn do trầm cảm nặng"
+   ],
+   "a": 0,
+   "e": "Mệt mỏi mạn tính vô căn mô tả hội chứng mệt mỏi mạn tính không giải thích được khi không đủ đặc điểm lâm sàng bổ sung để đáp ứng tiêu chuẩn chẩn đoán ME/CFS.",
+   "ev": "Mệt mỏi mạn tính vô căn được dùng để mô tả hội chứng mệt mỏi mạn tính không giải thích được khi không có đủ các đặc điểm lâm sàng bổ sung để đáp ứng các tiêu chuẩn chẩn đoán ME/CFS."
+  }
+ ],
+ "imgq": []
+}

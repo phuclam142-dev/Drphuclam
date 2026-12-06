@@ -1,0 +1,102 @@
+{
+ "ch": 50,
+ "section": 2,
+ "title_vi": "Giảm cân không chủ ý",
+ "title_en": "Unintentional Weight Loss",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Định nghĩa giảm cân có ý nghĩa lâm sàng (>5% trong 6–12 tháng) và nhận biết ảnh hưởng tới tỷ lệ tử vong cũng như diễn tiến sinh lý của khối cơ thể nạc.",
+  "Xác định các yếu tố nguy cơ của ung thư chưa chẩn đoán, nguy cơ suy dinh dưỡng tại viện dưỡng lão và đa thuốc ở người cao tuổi."
+ ],
+ "read": [
+  {
+   "t": "Giảm cân không chủ ý (UWL) có ý nghĩa lâm sàng được định nghĩa là giảm >5% trọng lượng cơ thể trong khoảng thời gian 6–12 tháng và có liên quan đến việc gia tăng tỷ lệ tử vong trong vòng 1–2 năm. Về mặt sinh lý lão hóa, khối cơ thể nạc (fat-free mass) bắt đầu giảm với tốc độ 0,3 kg mỗi năm ở thập niên thứ ba của cuộc đời, và tốc độ suy giảm tăng lên rõ rệt bắt đầu từ 60 tuổi ở nam giới và 65 tuổi ở phụ nữ."
+  },
+  {
+   "t": "Khi đánh giá nguyên nhân UWL, các yếu tố nguy cơ của ung thư chưa được chẩn đoán bao gồm tiền sử hút thuốc lá (đặc biệt ở nam giới), các triệu chứng định khu và xét nghiệm bất thường; cần thực hiện các xét nghiệm sàng lọc ung thư theo tuổi, giới và yếu tố nguy cơ (như tìm máu ẩn trong phân, nội soi đại tràng, chụp nhũ ảnh) và xét nghiệm HIV ở người có nguy cơ. Ngoài ra, việc sống tại cơ sở chăm sóc là yếu tố nguy cơ độc lập khi 30–50% bệnh nhân viện dưỡng lão nạp thức ăn không đủ, đặc biệt ở người cao tuổi dùng từ 5 loại thuốc trở lên."
+  }
+ ],
+ "points": [
+  {
+   "q": "Định nghĩa giảm cân không chủ ý có ý nghĩa lâm sàng là gì và hệ lụy tiên lượng ra sao?",
+   "a": "Giảm >5% trọng lượng cơ thể trong 6–12 tháng; tình trạng sụt cân đáng kể liên quan đến tăng tỷ lệ tử vong trong vòng 1–2 năm."
+  },
+  {
+   "q": "Sự suy giảm sinh lý của khối cơ thể nạc (fat-free mass) diễn ra với tốc độ và mốc tuổi tăng tốc như thế nào?",
+   "a": "Bắt đầu giảm 0,3 kg mỗi năm từ thập niên thứ ba và tốc độ suy giảm tăng lên nhiều hơn bắt đầu từ 60 tuổi ở nam giới và 65 tuổi ở phụ nữ."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân trong viện dưỡng lão có lượng thức ăn nạp vào không đầy đủ là bao nhiêu?",
+   "a": "Có tới 30–50% bệnh nhân trong viện dưỡng lão có lượng thức ăn nạp vào không đầy đủ."
+  },
+  {
+   "q": "Những yếu tố nguy cơ nào gợi ý ung thư chưa được chẩn đoán ở bệnh nhân sụt cân không chủ ý?",
+   "a": "Tiền sử hút thuốc lá (đặc biệt ở nam giới), các triệu chứng định khu và các xét nghiệm bất thường."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Giảm cân có ý nghĩa lâm sàng được định nghĩa bằng ngưỡng sụt cân và khoảng thời gian nào?",
+   "o": [
+    "Giảm >2% trọng lượng cơ thể trong 1 tháng",
+    "Bất kỳ mức giảm cân nào dưới 1 kg",
+    "Giảm >15% trọng lượng cơ thể trong 5 năm",
+    "Giảm >5% trọng lượng cơ thể trong khoảng thời gian 6–12 tháng"
+   ],
+   "a": 3,
+   "e": "Giảm cân có ý nghĩa lâm sàng được định nghĩa là giảm >5% trọng lượng cơ thể trong khoảng thời gian 6–12 tháng.",
+   "ev": "được định nghĩa là giảm >5% trọng lượng cơ thể trong khoảng thời gian từ 6–12 tháng."
+  },
+  {
+   "q": "Tốc độ suy giảm sinh lý của khối cơ thể nạc (fat-free mass) và mốc tuổi tăng tốc ở hai giới là như thế nào?",
+   "o": [
+    "Giảm 3 kg/năm từ tuổi 20; tăng tốc từ 40 tuổi ở cả hai giới",
+    "Giảm 0,3 kg/năm ở thập niên thứ ba; tăng tốc từ 60 tuổi ở nam và 65 tuổi ở nữ",
+    "Chỉ giảm sau 80 tuổi với tốc độ 0,1 kg/năm",
+    "Tăng dần đến 70 tuổi rồi mới giảm"
+   ],
+   "a": 1,
+   "e": "Khối cơ thể nạc giảm với tốc độ 0,3 kg/năm ở thập niên thứ ba và suy giảm nhanh hơn từ 60 tuổi ở nam và 65 tuổi ở nữ.",
+   "ev": "Ngược lại, khối cơ thể nạc (fat-free mass - khối không mỡ) bắt đầu giảm với tốc độ 0.3 kg mỗi năm ở thập niên thứ ba, và tốc độ suy giảm tăng lên nhiều hơn bắt đầu từ 60 tuổi ở nam giới và 65 tuổi ở phụ nữ."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân sống tại viện dưỡng lão có lượng thức ăn nạp vào không đầy đủ là bao nhiêu?",
+   "o": [
+    "30–50%",
+    "10–15%",
+    "5–10%",
+    ">80%"
+   ],
+   "a": 0,
+   "e": "Sống tại cơ sở chăm sóc là yếu tố nguy cơ độc lập với 30–50% bệnh nhân viện dưỡng lão có lượng thức ăn nạp vào không đầy đủ.",
+   "ev": "Tình trạng phải vào sống tại các cơ sở chăm sóc (institutionalization) là một yếu tố nguy cơ độc lập, do có tới 30–50% bệnh nhân trong viện dưỡng lão có lượng thức ăn nạp vào không đầy đủ."
+  },
+  {
+   "q": "Sụt cân đáng kể có liên quan đến việc tăng tỷ lệ tử vong trong khoảng thời gian nào?",
+   "o": [
+    "Trong vòng 1–2 năm",
+    "Chỉ sau 10 năm",
+    "Không liên quan đến tỷ lệ tử vong",
+    "Chỉ trong 24 giờ đầu"
+   ],
+   "a": 0,
+   "e": "Sụt cân đáng kể có liên quan đến việc tăng tỷ lệ tử vong trong vòng 1–2 năm.",
+   "ev": "Không có gì ngạc nhiên khi sụt cân đáng kể có liên quan đến việc tăng tỷ lệ tử vong trong vòng 1–2 năm."
+  },
+  {
+   "q": "Yếu tố thuốc men nào đặc biệt thường góp phần vào giảm cân không chủ ý ở người cao tuổi?",
+   "o": [
+    "Chỉ xảy ra khi ngừng thuốc ức chế ACE",
+    "Chỉ dùng vitamin tổng hợp",
+    "Phải sử dụng từ 5 loại thuốc trở lên",
+    "Dùng thuốc nhỏ mắt glucocorticoid"
+   ],
+   "a": 2,
+   "e": "Tác dụng phụ do dùng nhiều thuốc đặc biệt là vấn đề ở người cao tuổi khi nhiều người phải dùng từ 5 loại thuốc trở lên.",
+   "ev": "Đây đặc biệt là một vấn đề ở người cao tuổi, nhiều người trong số họ phải dùng từ 5 loại thuốc trở lên."
+  }
+ ],
+ "imgq": []
+}

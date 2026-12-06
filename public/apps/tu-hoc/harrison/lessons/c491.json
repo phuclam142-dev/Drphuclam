@@ -1,0 +1,116 @@
+{
+ "ch": 491,
+ "section": 19,
+ "title_vi": "Các rối loạn nội khoa trong thai kỳ",
+ "title_en": "Medical Disorders During Pregnancy",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Quản lý tăng huyết áp mạn tính, tiền sản giật và các chỉ định chấm dứt thai kỳ trước 34 tuần.",
+  "Tiếp cận bệnh tim mạch và bệnh lý động mạch chủ trong thai kỳ qua nhóm đa chuyên khoa (pregnancy heart team), nhận biết chống chỉ định tương đối ở hội chứng Ehlers-Danlos mạch máu (vEDS).",
+  "Chẩn đoán và quản lý đái tháo đường thai kỳ (GDM), thiếu máu thiếu sắt và phòng ngừa tiến triển đái tháo đường sau sinh."
+ ],
+ "read": [
+  {
+   "t": "Thích nghi sinh lý thai kỳ và nguyên tắc chung"
+  },
+  {
+   "t": "Tăng huyết áp mạn tính và tiền sản giật"
+  },
+  {
+   "t": "Bệnh tim mạch và bệnh lý động mạch chủ trong thai kỳ (vEDS)"
+  },
+  {
+   "t": "Đái tháo đường thai kỳ (GDM) và theo dõi sau sinh"
+  },
+  {
+   "t": "Rối loạn huyết học (thiếu sắt) và nhiễm khuẩn thai kỳ"
+  }
+ ],
+ "points": [
+  {
+   "q": "Các chỉ định chấm dứt thai kỳ trước 34 tuần ở thai phụ rối loạn tăng huyết áp?",
+   "a": "Triệu chứng không thuyên giảm (đau đầu, rối loạn thị giác, đau thượng vị), xuất hiện bất thường cận lâm sàng (HELLP, suy thận) hoặc huyết áp nặng kháng trị với điều trị nội khoa."
+  },
+  {
+   "q": "Khuyến cáo về mang thai ở bệnh nhân mắc hội chứng Ehlers-Danlos thể mạch máu (vEDS)?",
+   "a": "Mang thai là một chống chỉ định tương đối ở bệnh nhân vEDS do nguy cơ cao biến chứng động mạch chủ/vỡ mạch và vỡ tử cung."
+  },
+  {
+   "q": "Nguyên tắc quản lý thai phụ mắc bệnh tim mạch hoặc bệnh động mạch chủ?",
+   "a": "Giáo dục bệnh nhân, phân tầng nguy cơ, tối ưu hóa huyết động và lập kế hoạch đa chuyên khoa với nhóm tim mạch thai kỳ (pregnancy heart team)."
+  },
+  {
+   "q": "Biện pháp giảm nguy cơ tiến triển thành đái tháo đường típ 2 sau sinh ở phụ nữ từng bị đái tháo đường thai kỳ (GDM)?",
+   "a": "Tập thể dục, giảm cân và điều trị bằng metformin sau sinh giúp giảm nguy cơ tiến triển thành đái tháo đường."
+  },
+  {
+   "q": "Khuyến cáo bổ sung sắt và chẩn đoán GDM trong thai kỳ?",
+   "a": "Nghiệm pháp dung nạp glucose (GTT) dương tính khi có ≥2 giá trị glucose tăng cao giúp chẩn đoán GDM; liệu pháp bù sắt được khuyến cáo trong thai kỳ."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ở thai phụ bị tăng huyết áp / tiền sản giật, tình huống nào sau đây là chỉ định chấm dứt thai kỳ trước 34 tuần tuổi thai?",
+   "o": [
+    "Huyết áp ổn định 130/80 mmHg không triệu chứng",
+    "Triệu chứng không thuyên giảm, xuất hiện bất thường cận lâm sàng hoặc tăng huyết áp nặng kháng trị nội khoa",
+    "Thai phụ tăng cân sinh lý bình thường",
+    "Chỉ có phù nhẹ cổ chân cuối thai kỳ"
+   ],
+   "a": 1,
+   "e": "Chỉ định sinh trước 34 tuần gồm triệu chứng không thuyên giảm, bất thường cận lâm sàng hoặc HA nặng kháng trị thuốc.",
+   "ev": "Các chỉ định cho sinh trước 34 tuần (34 weeks) bao gồm các triệu chứng không thuyên giảm, sự xuất hiện của các bất thường cận lâm sàng, hoặc huyết áp ở phạm vi nặng kháng trị với điều trị nội khoa."
+  },
+  {
+   "q": "Đối với phụ nữ mắc hội chứng Ehlers-Danlos thể mạch máu (vEDS), tư vấn về việc mang thai nào sau đây là chính xác?",
+   "o": [
+    "Chỉ cần uống bổ sung canxi là đủ",
+    "An toàn tuyệt đối như người bình thường",
+    "Mang thai là một chống chỉ định tương đối do nguy cơ biến chứng mạch máu/tử cung rất cao",
+    "Khuyến khích sinh thường tại nhà"
+   ],
+   "a": 2,
+   "e": "vEDS mang nguy cơ bóc tách/vỡ động mạch và vỡ tử cung rất cao trong thai kỳ, nên mang thai là chống chỉ định tương đối.",
+   "ev": "Đối với những người mắc vEDS, mang thai là một chống chỉ định tương đối do nguy cơ này."
+  },
+  {
+   "q": "Sau khi sinh, phụ nữ có tiền sử đái tháo đường thai kỳ (GDM) có thể áp dụng các biện pháp nào để giảm nguy cơ tiến triển thành đái tháo đường thực sự?",
+   "o": [
+    "Không cần theo dõi đường huyết sau sinh",
+    "Kiêng hoàn toàn vận động trong 5 năm",
+    "Dùng dexamethasone kéo dài",
+    "Tập thể dục, giảm cân và điều trị bằng metformin"
+   ],
+   "a": 3,
+   "e": "Sau sinh, thay đổi lối sống (tập thể dục, giảm cân) và metformin giúp giảm nguy cơ tiến triển thành đái tháo đường típ 2 ở nhóm nguy cơ cao.",
+   "ev": "Sau khi sinh, tập thể dục, giảm cân và điều trị bằng metformin làm giảm nguy cơ tiến triển thành đái tháo đường ở những bệnh nhân có nguy cơ này."
+  },
+  {
+   "q": "Trong quản lý thai phụ có bệnh tim mạch hoặc bệnh động mạch chủ, mô hình chăm sóc nào được nhấn mạnh là nguyên tắc then chốt?",
+   "o": [
+    "Nhóm tim mạch thai kỳ đa chuyên khoa (pregnancy heart team), phân tầng nguy cơ và tối ưu hóa huyết động",
+    "Chỉ bác sĩ sản khoa tự theo dõi không cần hội chẩn",
+    "Ngừng tất cả thuốc tim mạch ngay khi biết có thai",
+    "Chờ đến khi chuyển dạ mới đánh giá tim mạch"
+   ],
+   "a": 0,
+   "e": "Quản lý bệnh tim mạch thai kỳ đòi hỏi nhóm đa chuyên khoa (pregnancy heart team), giáo dục, phân tầng nguy cơ và tối ưu hóa huyết động.",
+   "ev": "Giáo dục bệnh nhân, phân tầng nguy cơ, tối ưu hóa huyết động, và lập kế hoạch đa chuyên khoa với một nhóm tim mạch thai kỳ (pregnancy heart team) là những nguyên tắc then chốt"
+  },
+  {
+   "q": "Tiêu chuẩn chẩn đoán đái tháo đường thai kỳ (GDM) trên nghiệm pháp dung nạp glucose (GTT) và khuyến cáo về sắt trong thai kỳ?",
+   "o": [
+    "≥2 giá trị glucose tăng cao chẩn đoán GDM; khuyến cáo liệu pháp bù sắt trong thai kỳ",
+    "Chỉ cần 1 giá trị bất kỳ; chống chỉ định bù sắt",
+    "Chẩn đoán bằng HbA1c >10%; không cần sắt",
+    "Chỉ đo đường huyết lúc đói sau sinh"
+   ],
+   "a": 0,
+   "e": "Hai giá trị glucose tăng cao trên GTT chẩn đoán GDM; liệu pháp bù sắt được khuyến cáo trong thai kỳ.",
+   "ev": "Hai giá trị glucose tăng cao cho thấy nghiệm pháp GTT dương tính giúp chẩn đoán GDM... Liệu pháp bù sắt được khuyến cáo trong thai kỳ."
+  }
+ ],
+ "imgq": []
+}

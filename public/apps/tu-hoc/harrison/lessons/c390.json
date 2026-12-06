@@ -1,0 +1,98 @@
+{
+ "ch": 390,
+ "section": 12,
+ "title_vi": "Sinh lý học của các hormone thùy trước tuyến yên",
+ "title_en": "Physiology of Anterior Pituitary Hormones",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Mô tả được giải phẫu tuyến yên, tỷ lệ các quần thể tế bào tiết GH (somatotrope) và PRL (lactotrope) tại thùy trước tuyến yên.",
+  "Trình bày được sinh lý trục GH–IGF-1–IGFBP3 và sự biến đổi của nồng độ trục này theo giới, estrogen và quá trình lão hóa."
+ ],
+ "read": [
+  {
+   "t": "Tuyến yên nặng ~600 mg, nằm trong hố yên phía bụng so với màng hoành yên, gồm thùy trước và thùy sau khác biệt về giải phẫu và chức năng; thùy trước cùng vùng dưới đồi phối hợp điều hòa nhiều tuyến nội tiết khác."
+  },
+  {
+   "t": "Tế bào somatotrope tiết GH (hormone thùy trước dồi dào nhất) chiếm tới 50% và tế bào lactotrope tiết PRL chiếm ~20% tổng số tế bào thùy trước; gan sản xuất chính IGF-1 lưu hành và IGFBP3 phụ thuộc GH là protein vận chuyển chính của IGF-1."
+  }
+ ],
+ "points": [
+  {
+   "q": "Trọng lượng, vị trí giải phẫu và tỷ lệ tế bào tiết GH, PRL ở thùy trước tuyến yên như thế nào?",
+   "a": "Tuyến yên nặng ~600 mg, nằm trong hố yên ở phía bụng so với màng hoành yên. GH là hormone dồi dào nhất với tế bào somatotrope chiếm tới 50% tổng số tế bào thùy trước, còn tế bào lactotrope tổng hợp PRL chiếm ~20%."
+  },
+  {
+   "q": "Sự bài tiết GH trong 24 giờ chịu ảnh hưởng như thế nào bởi giới tính và estrogen?",
+   "a": "Sự bài tiết GH tích hợp trong 24 giờ cao hơn ở phụ nữ và được tăng cường bởi liệu pháp thay thế estrogen, có khả năng phản ánh tình trạng tăng đề kháng GH ở ngoại vi."
+  },
+  {
+   "q": "Nguồn sản xuất chính của IGF-1 lưu hành, protein vận chuyển chính và diễn biến nồng độ theo tuổi ra sao?",
+   "a": "Gan là nguồn sản xuất chính của IGF-1 lưu hành; IGFBP3 (phụ thuộc GH) là protein vận chuyển chính cho IGF-1. Nồng độ tăng trong tuổi dậy thì, đạt đỉnh ở tuổi 16, và giảm >80% trong quá trình lão hóa."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Loại tế bào nào chiếm tỷ lệ lớn nhất (tới 50%) trong tổng số tế bào thùy trước tuyến yên?",
+   "o": [
+    "Tế bào somatotrope tiết GH",
+    "Tế bào lactotrope tiết PRL",
+    "Tế bào corticotrope tiết ACTH",
+    "Tế bào thyrotrope tiết TSH"
+   ],
+   "a": 0,
+   "e": "GH là hormone thùy trước tuyến yên dồi dào nhất và các tế bào somatotrope tiết GH chiếm tới 50% tổng số tế bào thùy trước tuyến yên.",
+   "ev": "GH là hormone thùy trước tuyến yên dồi dào nhất, và các tế bào somatotrope tiết GH chiếm tới 50% tổng số tế bào thùy trước tuyến yên."
+  },
+  {
+   "q": "Tế bào lactotrope tổng hợp prolactin (PRL) chiếm khoảng bao nhiêu phần trăm tế bào thùy trước tuyến yên?",
+   "o": [
+    "~5%",
+    "~50%",
+    "~20%",
+    "~75%"
+   ],
+   "a": 2,
+   "e": "PRL được tổng hợp trong các tế bào lactotrope, chiếm khoảng 20% các tế bào thùy trước tuyến yên.",
+   "ev": "PRL được tổng hợp trong các tế bào lactotrope, chiếm ~20% các tế bào thùy trước tuyến yên."
+  },
+  {
+   "q": "Đặc điểm nào đúng về trọng lượng và vị trí giải phẫu của tuyến yên bình thường?",
+   "o": [
+    "Nặng ~12–20 g, nằm ở vùng cổ trước khí quản",
+    "Nặng ~600 mg, nằm trong hố yên ở phía bụng so với màng hoành yên",
+    "Nặng ~6 g, nằm ở phía lưng so với màng hoành yên",
+    "Không có sự phân biệt giải phẫu hay chức năng giữa thùy trước và thùy sau"
+   ],
+   "a": 1,
+   "e": "Tuyến yên nặng ~600 mg, nằm trong hố yên phía bụng so với màng hoành yên và gồm hai thùy trước và sau khác biệt về giải phẫu và chức năng.",
+   "ev": "Tuyến yên nặng ~600 mg và nằm trong hố yên ở phía bụng so với màng hoành yên (diaphragma sella); nó bao gồm các thùy trước và thùy sau khác biệt nhau về mặt giải phẫu và chức năng."
+  },
+  {
+   "q": "Liệu pháp thay thế estrogen ảnh hưởng thế nào đến sự bài tiết GH tích hợp trong 24 giờ?",
+   "o": [
+    "Ức chế hoàn toàn sự bài tiết GH",
+    "Làm tăng nồng độ IGF-1 đạt đỉnh ở tuổi 60",
+    "Không gây bất kỳ thay đổi nào lên bài tiết GH ở cả hai giới",
+    "Tăng cường bài tiết GH, có thể do tăng đề kháng GH ở ngoại vi"
+   ],
+   "a": 3,
+   "e": "Bài tiết GH tích hợp trong 24 giờ cao hơn ở phụ nữ và được tăng cường bởi liệu pháp thay thế estrogen, có thể phản ánh tình trạng tăng đề kháng GH ngoại vi.",
+   "ev": "Sự bài tiết GH tích hợp trong 24 giờ cao hơn ở phụ nữ và cũng được tăng cường bởi liệu pháp thay thế estrogen, có khả năng phản ánh tình trạng tăng đề kháng GH ở ngoại vi."
+  },
+  {
+   "q": "Phát biểu nào chính xác về nguồn gốc, vận chuyển và biến thiên theo tuổi của trục IGF-1?",
+   "o": [
+    "Gan là nguồn sản xuất chính IGF-1 lưu hành; IGFBP3 phụ thuộc GH là protein vận chuyển chính; nồng độ đạt đỉnh ở tuổi 16 và giảm >80% khi lão hóa",
+    "Thận là nguồn sản xuất chính IGF-1; albumin là protein vận chuyển duy nhất",
+    "Nồng độ đạt đỉnh ở tuổi 40 và tăng thêm 80% ở người cao tuổi",
+    "Nồng độ IGFBP3 hoàn toàn độc lập với sự bài tiết GH"
+   ],
+   "a": 0,
+   "e": "Gan sản xuất chính IGF-1 lưu hành, IGFBP3 phụ thuộc GH là protein vận chuyển chính; nồng độ tăng trong dậy thì, đạt đỉnh lúc 16 tuổi rồi giảm >80% khi lão hóa.",
+   "ev": "Gan là nguồn sản xuất chính của IGF-1 lưu hành. || Nồng độ của IGFBP3 phụ thuộc vào GH, và nó đóng vai trò là protein vận chuyển chính cho IGF-1 lưu hành. || Nồng độ tăng lên trong tuổi dậy thì, đạt đỉnh ở tuổi 16, và sau đó giảm >80% trong quá trình lão hóa."
+  }
+ ],
+ "imgq": []
+}

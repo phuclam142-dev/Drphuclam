@@ -1,0 +1,102 @@
+{
+ "ch": 219,
+ "section": 5,
+ "title_vi": "Bệnh nấm Coccidioides",
+ "title_en": "Coccidioidomycosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày đặc điểm căn nguyên, biểu hiện lâm sàng và các nhóm nguy cơ cao mắc bệnh nấm Coccidioides lan tỏa.",
+  "Lựa chọn phác đồ kháng nấm phù hợp cho bệnh nấm Coccidioides thể phổi nguyên phát và viêm màng não."
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa, căn nguyên (C. immitis, C. posadasii) và sinh bệnh học"
+  },
+  {
+   "t": "Biểu hiện lâm sàng, chẩn đoán huyết thanh học và điều trị các thể bệnh"
+  }
+ ],
+ "points": [
+  {
+   "q": "Hai loài vi nấm lưỡng hình gây bệnh nấm Coccidioides (sốt Thung lũng) là gì và có khác biệt lâm sàng không?",
+   "a": "C. immitis và C. posadasii; hai loài không thể phân biệt về mặt bệnh cảnh lâm sàng và hình thái trên môi trường nuôi cấy thường quy, dù C. posadasii có thể phát triển nhanh hơn ở nhiệt độ cao hơn."
+  },
+  {
+   "q": "Triệu chứng bệnh nấm Coccidioides xuất hiện sau phơi nhiễm bao lâu và dấu hiệu nào gợi ý mạnh thể phổi nguyên phát?",
+   "a": "Triệu chứng xuất hiện từ vài ngày đến 3 tuần sau hít phải bào tử khớp; phát ban hoặc đau khớp đối xứng kèm tiền sử phơi nhiễm phù hợp gợi ý mạnh thể phổi nguyên phát."
+  },
+  {
+   "q": "Khi nào sự lan tỏa lâm sàng thường biểu hiện và biến chứng thần kinh đặc trưng của viêm màng não do Coccidioides là gì?",
+   "a": "Lan tỏa lâm sàng thường biểu hiện trong vòng 6 tháng đầu sau nhiễm trùng phổi nguyên phát; bệnh nhân viêm màng não có thể phát triển não úng thủy thể thông với suy giảm tâm thần rõ rệt và rối loạn dáng đi."
+  },
+  {
+   "q": "Nguyên tắc chọn thuốc và thời gian điều trị viêm màng não do Coccidioides?",
+   "a": "Fluconazole 800 mg/ngày thường được kê đơn cho viêm màng não do Coccidioides và cần điều trị suốt đời do nguy cơ tái phát; olorofim đã được FDA chỉ định liệu pháp đột phá cho viêm màng não khó điều trị."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Thời gian ủ bệnh điển hình sau khi hít phải bào tử khớp của Coccidioides cho đến khi xuất hiện triệu chứng là bao lâu?",
+   "o": [
+    "Vài ngày đến 3 tuần",
+    "Vài giờ đến 24 giờ",
+    "2 đến 4 tháng",
+    "6 đến 12 tháng"
+   ],
+   "a": 0,
+   "e": "Sau khi hít phải bào tử khớp Coccidioides, các triệu chứng lâm sàng thường khởi phát sau vài ngày cho đến 3 tuần.",
+   "ev": "Các triệu chứng thường xuất hiện từ vài ngày cho đến 3 tuần sau khi hít phải bào tử khớp."
+  },
+  {
+   "q": "Nhóm phụ nữ mang thai nào có nguy cơ đáng kể mắc bệnh nấm Coccidioides thể lan tỏa?",
+   "o": [
+    "Phụ nữ mới nhiễm trong tam cá nguyệt thứ nhất",
+    "Chỉ những phụ nữ có tăng huyết áp thai kỳ",
+    "Phụ nữ đã có miễn dịch từ trước khi mang thai",
+    "Phụ nữ mới nhiễm trong tam cá nguyệt thứ hai, thứ ba hoặc sau sinh"
+   ],
+   "a": 3,
+   "e": "Phụ nữ mới mắc nhiễm Coccidioides trong tam cá nguyệt thứ hai hoặc thứ ba của thai kỳ hoặc giai đoạn sau sinh có nguy cơ đáng kể tiến triển thành bệnh lan tỏa.",
+   "ev": "Phụ nữ mới mắc nhiễm Coccidioides trong tam cá nguyệt thứ hai hoặc thứ ba của thai kỳ hoặc sau sinh cũng có nguy cơ đáng kể mắc bệnh lan tỏa."
+  },
+  {
+   "q": "Khi nghi ngờ bệnh nấm Coccidioides, vì sao cần thông báo ngay cho phòng xét nghiệm vi sinh?",
+   "o": [
+    "Vì nấm chết rất nhanh ở nhiệt độ phòng",
+    "Vì Coccidioides gây nguy cơ sinh học đáng kể nếu nhân viên vô tình hít phải",
+    "Vì cần môi trường kỵ khí tuyệt đối để mọc",
+    "Vì mẫu bệnh phẩm phải đông lạnh ở -80°C ngay lập tức"
+   ],
+   "a": 1,
+   "e": "Coccidioides tạo bào tử khớp rất dễ lây nhiễm qua đường khí dung trong phòng xét nghiệm, do đó cần cảnh báo để đảm bảo an toàn sinh học.",
+   "ev": "Phòng xét nghiệm lâm sàng phải luôn được cảnh báo về khả năng chẩn đoán này, vì Coccidioides gây ra nguy cơ sinh học đáng kể trong phòng xét nghiệm nếu vô tình hít phải."
+  },
+  {
+   "q": "Biến chứng thần kinh nào thường gặp ở bệnh nhân viêm màng não do Coccidioides biểu hiện bằng suy giảm tâm thần rõ rệt kèm rối loạn dáng đi?",
+   "o": [
+    "Xuất huyết dưới nhện tiên phát",
+    "Áp xe tiểu não đơn độc",
+    "Não úng thủy thể thông",
+    "Nhồi máu tủy cổ"
+   ],
+   "a": 2,
+   "e": "Bệnh nhân viêm màng não do Coccidioides có thể phát triển não úng thủy, thường là thể thông, gây suy giảm tâm thần và rối loạn dáng đi.",
+   "ev": "Có hoặc không có điều trị thích hợp, bệnh nhân có thể phát triển não úng thủy, thường là thể thông, biểu hiện trên lâm sàng bằng sự suy giảm rõ rệt về tình trạng tâm thần, thường kèm theo rối loạn dáng đi."
+  },
+  {
+   "q": "Liều fluconazole thường được kê đơn cho bệnh nhân viêm màng não do Coccidioides là bao nhiêu?",
+   "o": [
+    "800 mg mỗi ngày và điều trị suốt đời",
+    "200 mg mỗi ngày trong 6 tuần",
+    "100 mg mỗi ngày trong 14 ngày",
+    "50 mg tiêm tĩnh mạch mỗi tuần"
+   ],
+   "a": 0,
+   "e": "Fluconazole liều cao 800 mg thường được kê đơn cho viêm màng não do Coccidioides và bệnh nhân được khuyến cáo điều trị suốt đời.",
+   "ev": "Liều tối đa của itraconazole là 200 mg three times daily, nhưng liều fluconazole cao hơn có thể được dùng và 800 mg thường được kê đơn cho bệnh viêm màng não do Coccidioides."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,120 @@
+{
+ "ch": 472,
+ "section": 14,
+ "title_vi": "Nhiễm ngoại ký sinh trùng và tổn thương do chân khớp",
+ "title_en": "Ectoparasite Infestations and Arthropod Injuries",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Chẩn đoán và điều trị bệnh ghẻ (scabies), phân biệt nhiễm lần đầu (ủ bệnh tới 6 tuần) với tái nhiễm.",
+  "Nhận biết biểu hiện và xử trí liệt do ve (tick paralysis), bệnh dòi (myiasis), vết cắn nhện ẩn dật nâu và đốt của côn trùng cánh màng."
+ ],
+ "read": [
+  {
+   "t": "Bệnh ghẻ (Scabies): Chẩn đoán lâm sàng, soi bệnh phẩm và điều trị"
+  },
+  {
+   "t": "Bệnh do ve và liệt do ve (Tick paralysis)"
+  },
+  {
+   "t": "Bệnh dòi (Myiasis) và viêm da do mạt/ấu trùng mò"
+  },
+  {
+   "t": "Vết nhện cắn hoại tử và đốt côn trùng cánh màng"
+  }
+ ],
+ "points": [
+  {
+   "q": "Thời gian từ khi nhiễm ghẻ lần đầu đến khi khởi phát ngứa dữ dội?",
+   "a": "Lần nhiễm đầu tiên thường không có triệu chứng trong tối đa 6 tuần trước khi xuất hiện ngứa dữ dội (do đáp ứng quá mẫn)."
+  },
+  {
+   "q": "Tam chứng chẩn đoán lâm sàng bệnh ghẻ khi không soi tìm thấy cái ghẻ/trứng?",
+   "a": "Ngứa (thường nặng về đêm), các phát hiện đặc trưng khi thăm khám thực thể (đường hầm, sẩn/mụn nước vùng kẽ ngón, cổ tay) và mối liên hệ dịch tễ học."
+  },
+  {
+   "q": "Chu kỳ trứng và ấu trùng của cái ghẻ / bệnh dòi nêu trong chương?",
+   "a": "Cái ghẻ trưởng thành chui lên bề mặt da sau ~8 ngày; trong bệnh dòi (myiasis), ấu trùng nở khi tiếp xúc vật chủ và xâm nhập da tạo tổn thương dạng nhọt rồi chui ra sau ~9–10 ngày."
+  },
+  {
+   "q": "Lưu ý về tình trạng phê duyệt của FDA đối với ivermectin đường uống trong bệnh ghẻ?",
+   "a": "Ivermectin đường uống chưa được FDA phê duyệt chính thức cho bệnh ghẻ (dùng off-label), mà được phê duyệt cho giun móc và giun lươn (strongyloidiasis)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một sinh viên lần đầu tiên bị lây cái ghẻ Sarcoptes scabiei từ bạn cùng phòng. Thời gian ủ bệnh không triệu chứng trước khi bắt đầu ngứa dữ dội có thể kéo dài tối đa bao lâu?",
+   "o": [
+    "2 giờ",
+    "2 ngày",
+    "6 tháng",
+    "Tối đa 6 tuần"
+   ],
+   "a": 3,
+   "e": "Ở lần nhiễm ghẻ đầu tiên, cơ thể chưa mẫn cảm nên có thể không triệu chứng tới tối đa 6 tuần trước khi khởi phát ngứa dữ dội.",
+   "ev": "Lần nhiễm đầu tiên của một người thường duy trì không có triệu chứng trong tối đa 6 tuần trước khi tình trạng ngứa dữ dội bắt đầu."
+  },
+  {
+   "q": "Khi nạo đường hầm soi kính hiển vi không tìm thấy cái ghẻ hoặc trứng, chẩn đoán lâm sàng bệnh ghẻ dựa trên bộ ba tiêu chí nào?",
+   "o": [
+    "Ngứa, các phát hiện thăm khám thực thể đặc trưng và mối liên hệ dịch tễ học",
+    "Sốt cao, hạch to và vàng da",
+    "Tăng bạch cầu ái toan máu, X-quang phổi mờ và tiêu chảy",
+    "Chụp MRI da và sinh thiết tủy xương"
+   ],
+   "a": 0,
+   "e": "Khi không thấy cái ghẻ/trứng trên kính hiển vi, chẩn đoán lâm sàng dựa vào bộ ba: ngứa, dấu hiệu thực thể và yếu tố dịch tễ.",
+   "ev": "Trong trường hợp không xác định được cái ghẻ hoặc trứng, chẩn đoán lâm sàng dựa trên bộ ba gồm ngứa, các phát hiện khi thăm khám thực thể, và một mối liên hệ dịch tễ học."
+  },
+  {
+   "q": "Trong bệnh dòi (myiasis) xâm nhập da, ấu trùng ruồi tạo ra tổn thương đặc trưng nào trên da và thời gian chui ra khỏi tổn thương là khoảng bao lâu?",
+   "o": [
+    "Tổn thương dạng nhọt; ấu trùng trưởng thành chui ra sau khoảng 9–10 ngày",
+    "Mảng hồng ban hình bia bắn; chui ra sau 2 giờ",
+    "Bóng nước lớn; chui ra sau 6 tháng",
+    "Sẹo lồi ngay lập tức"
+   ],
+   "a": 0,
+   "e": "Ấu trùng nở và xâm nhập da tạo tổn thương dạng nhọt có lỗ thở, sau khoảng 9–10 ngày ấu trùng trưởng thành sẽ chui ra.",
+   "ev": "xâm nhập vào da, tạo ra các tổn thương dạng nhọt mà từ đó ấu trùng trưởng thành sẽ chui ra khoảng 9–10 ngày (~9–10 days) sau đó."
+  },
+  {
+   "q": "Thông tin nào sau đây đúng về thuốc ivermectin đường uống theo Chương 472?",
+   "o": [
+    "Là thuốc bôi duy nhất được phép dùng cho trẻ sơ sinh",
+    "Là thuốc uống không được FDA phê duyệt cho bệnh ghẻ (FDA phê duyệt cho giun móc và giun lươn)",
+    "Chống chỉ định trong bệnh giun lươn",
+    "Là kháng sinh nhóm beta-lactam"
+   ],
+   "a": 1,
+   "e": "Dù ivermectin uống thường dùng trong thực hành trị ghẻ kháng trị/ghẻ Na Uy, về mặt pháp lý FDA phê duyệt nó cho giun móc và strongyloidiasis.",
+   "ev": "Ivermectin đường uống không được FDA phê duyệt để điều trị bệnh ghẻ nhưng được phê duyệt để điều trị các bệnh do giun tròn là giun móc và bệnh giun lươn (strongyloidiasis)."
+  },
+  {
+   "q": "Chẩn đoán viêm da do mạt (bao gồm ấu trùng mò) chủ yếu dựa vào yếu tố nào?",
+   "o": [
+    "Sinh thiết cơ vân",
+    "Đo nồng độ IgE đặc hiệu trong dịch não tủy",
+    "Xác định danh tính loài mạt hoặc khai thác tiền sử tiếp xúc với nguồn có mạt",
+    "Chụp CT ngực"
+   ],
+   "a": 2,
+   "e": "Chẩn đoán viêm da do mạt dựa vào nhận diện loài mạt hoặc tiền sử phơi nhiễm nguồn chứa mạt.",
+   "ev": "Chẩn đoán viêm da do mạt gây ra (bao gồm cả những viêm da do ấu trùng mò) dựa vào việc xác định danh tính của loài mạt hoặc khai thác được tiền sử tiếp xúc với nguồn có mạt."
+  },
+  {
+   "q": "Sai lầm chẩn đoán thường gặp nhất trong các ổ 'bùng phát dịch ngứa' tại cơ sở chăm sóc tập thể là gì?",
+   "o": [
+    "Chẩn đoán nhầm ghẻ thành nhồi máu cơ tim",
+    "Chẩn đoán nhầm các bệnh da không liên quan thành bệnh ghẻ",
+    "Bỏ sót hoàn toàn triệu chứng ngứa",
+    "Nhầm với ngộ độc chì"
+   ],
+   "a": 1,
+   "e": "Các bệnh da không liên quan rất dễ bị chẩn đoán nhầm thành ghẻ trong các tình huống nghi bùng phát dịch tại viện dưỡng lão/tập thể.",
+   "ev": "Các bệnh da không liên quan thường bị chẩn đoán nhầm là ghẻ, đặc biệt trong các tình huống được cho là “bùng phát dịch”."
+  }
+ ],
+ "imgq": []
+}

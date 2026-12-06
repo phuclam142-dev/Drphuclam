@@ -1,0 +1,102 @@
+{
+ "ch": 199,
+ "section": 5,
+ "title_vi": "Nhiễm Virus Epstein-Barr, Bao Gồm Bệnh Tăng Bạch Cầu Đơn Nhân Nhiễm Khuẩn",
+ "title_en": "Epstein-Barr Virus Infections, Including Infectious Mononucleosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Mô tả tỷ lệ huyết thanh dương tính ở người trưởng thành, đáp ứng tế bào T CD8+ và các biểu hiện huyết học, lâm sàng của bệnh tăng bạch cầu đơn nhân nhiễm khuẩn (IM).",
+  "Nắm được độ nhạy, độ đặc hiệu của xét nghiệm monospot, động học kháng thể kháng nguyên sớm và tỷ lệ u lympho không Hodgkin EBV dương tính ở bệnh nhân AIDS."
+ ],
+ "read": [
+  {
+   "t": "Virus Epstein-Barr (EBV) là nguyên nhân gây bệnh tăng bạch cầu đơn nhân nhiễm khuẩn (IM) có kháng thể dị thể dương tính, đặc trưng bởi sốt, đau họng và bệnh hạch. Đến tuổi trưởng thành, >90% người dân đã nhiễm và có kháng thể kháng EBV. Trong giai đoạn nhiễm cấp, tỷ lệ tế bào T CD4+ giảm trong khi dòng tế bào T CD8+ tăng sinh mạnh (tới 40% tế bào T CD8+ hướng chống lại kháng nguyên EBV), kèm tăng tế bào lympho với >10% tế bào lympho không điển hình."
+  },
+  {
+   "t": "Trên lâm sàng, sốt thường nhẹ và phổ biến nhất trong 2 tuần đầu nhưng có thể kéo dài >1 tháng; thiếu máu tán huyết tự miễn gặp ở khoảng 2% ca trong 2 tuần đầu và IM đôi khi có thể gây tử vong ngay cả ở người không có suy giảm miễn dịch rõ từ trước. Ở bệnh nhân AIDS, khoảng 50% u lympho không Hodgkin là EBV dương tính. Về chẩn đoán, xét nghiệm monospot có độ nhạy ~75% và độ đặc hiệu ~90% so với huyết thanh học đặc hiệu EBV, còn kháng thể kháng nguyên sớm có thể phát hiện sau 3–4 tuần kể từ khi khởi phát triệu chứng."
+  }
+ ],
+ "points": [
+  {
+   "q": "Biến đổi quần thể tế bào T và tiêu chuẩn tế bào lympho không điển hình trong nhiễm EBV cấp/IM là gì?",
+   "a": "Tỷ lệ tế bào T CD4+ giảm, tế bào T CD8+ mở rộng dòng lớn (tới 40% hướng chống lại kháng nguyên EBV) và tăng tế bào lympho với >10% tế bào lympho không điển hình."
+  },
+  {
+   "q": "Tần suất thiếu máu tán huyết tự miễn trong IM và tỷ lệ u lympho không Hodgkin EBV(+) ở bệnh nhân AIDS là bao nhiêu?",
+   "a": "Thiếu máu tán huyết tự miễn xảy ra ở ~2% trường hợp trong 2 tuần đầu tiên; khoảng 50% các u lympho không Hodgkin ở bệnh nhân AIDS là EBV dương tính."
+  },
+  {
+   "q": "Độ nhạy và độ đặc hiệu của xét nghiệm monospot so với huyết thanh học đặc hiệu EBV là bao nhiêu?",
+   "a": "Xét nghiệm monospot có độ nhạy ~75% và độ đặc hiệu ~90%."
+  },
+  {
+   "q": "Thời điểm phát hiện được kháng thể đối với các kháng nguyên sớm (early antigens) của EBV là khi nào?",
+   "a": "Có thể phát hiện được sau 3–4 tuần kể từ khi khởi phát triệu chứng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đến tuổi trưởng thành, tỷ lệ cá nhân đã từng bị nhiễm và có kháng thể chống lại virus Epstein-Barr (EBV) là bao nhiêu?",
+   "o": [
+    "~25%",
+    ">90%",
+    "~50%",
+    "~10%"
+   ],
+   "a": 1,
+   "e": "Đến tuổi trưởng thành, hơn 90% cá nhân đã bị nhiễm EBV và có kháng thể chống lại virus.",
+   "ev": "Đến tuổi trưởng thành, >90% cá nhân đã bị nhiễm và có kháng thể chống lại virus."
+  },
+  {
+   "q": "Trong giai đoạn nhiễm EBV cấp tính, sự biến đổi tế bào T và tế bào lympho ngoại vi đặc trưng là gì?",
+   "o": [
+    "Giảm tỷ lệ T CD4+, mở rộng dòng lớn T CD8+ (tới 40% chống kháng nguyên EBV) và >10% tế bào lympho không điển hình",
+    "Tăng T CD4+ và giảm T CD8+, không có lympho không điển hình",
+    "Giảm toàn bộ tế bào lympho xuống <5%",
+    "Tăng chủ yếu bạch cầu ái toan >30%"
+   ],
+   "a": 0,
+   "e": "Tỷ lệ T CD4+ giảm trong khi T CD8+ mở rộng dòng mạnh (tới 40% đặc hiệu EBV) kèm >10% tế bào lympho không điển hình.",
+   "ev": "Tỷ lệ phần trăm tế bào T CD4+ giảm, trong khi có sự mở rộng dòng lớn của các tế bào T CD8+; có tới 40% tế bào T CD8+ hướng chống lại các kháng nguyên EBV trong giai đoạn nhiễm trùng cấp. || Tình trạng tăng tế bào lympho thường có thể chứng minh được, với >10% tế bào lympho không điển hình."
+  },
+  {
+   "q": "Thiếu máu tán huyết tự miễn xảy ra ở tỷ lệ bao nhiêu trong 2 tuần đầu của bệnh tăng bạch cầu đơn nhân nhiễm khuẩn?",
+   "o": [
+    "~75%",
+    "~15%",
+    "~40%",
+    "~2%"
+   ],
+   "a": 3,
+   "e": "Thiếu máu tán huyết tự miễn xảy ra ở khoảng ~2% trường hợp trong 2 tuần đầu tiên.",
+   "ev": "Thiếu máu tán huyết tự miễn xảy ra ở ~2% trường hợp trong 2 tuần đầu tiên."
+  },
+  {
+   "q": "Độ nhạy và độ đặc hiệu của xét nghiệm monospot so với các xét nghiệm huyết thanh học đặc hiệu EBV là bao nhiêu?",
+   "o": [
+    "Độ nhạy ~50%, độ đặc hiệu ~50%",
+    "Độ nhạy ~99%, độ đặc hiệu ~60%",
+    "Độ nhạy ~75%, độ đặc hiệu ~90%",
+    "Độ nhạy ~30%, độ đặc hiệu ~99%"
+   ],
+   "a": 2,
+   "e": "Xét nghiệm monospot có độ nhạy ~75% và độ đặc hiệu ~90% so với các xét nghiệm huyết thanh học đặc hiệu EBV.",
+   "ev": "Xét nghiệm monospot có độ nhạy ~75% và độ đặc hiệu ~90% so với các xét nghiệm huyết thanh học đặc hiệu EBV (xem bên dưới)."
+  },
+  {
+   "q": "Khoảng bao nhiêu phần trăm các u lympho không Hodgkin ở bệnh nhân AIDS có kết quả EBV dương tính, và kháng thể kháng nguyên sớm xuất hiện sau bao lâu?",
+   "o": [
+    "Khoảng 50%; sau 3–4 tuần kể từ khi khởi phát triệu chứng",
+    "~10%; sau 1–2 ngày",
+    "~95%; sau 6 tháng",
+    "~5%; ngay ngày đầu tiên"
+   ],
+   "a": 0,
+   "e": "Khoảng 50% u lympho không Hodgkin ở bệnh nhân AIDS là EBV dương tính, và kháng thể đối với kháng nguyên sớm phát hiện được sau 3–4 tuần khởi phát triệu chứng.",
+   "ev": "Khoảng 50% các u lympho không Hodgkin ở bệnh nhân AIDS là EBV dương tính. || Kháng thể đối với các kháng nguyên sớm (early antigens) có thể phát hiện được sau 3–4 tuần kể từ khi khởi phát tr"
+  }
+ ],
+ "imgq": []
+}

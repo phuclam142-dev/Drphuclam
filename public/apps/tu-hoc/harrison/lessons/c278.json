@@ -1,0 +1,98 @@
+{
+ "ch": 278,
+ "section": 6,
+ "title_vi": "Bệnh van động mạch phổi",
+ "title_en": "Pulmonic Valve Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày căn nguyên bẩm sinh (đặc biệt hội chứng Noonan) và phân độ mức độ nặng của hẹp van động mạch phổi (PS) trên Doppler.",
+  "Nêu nguyên tắc điều trị nội khoa suy tim phải và quản lý hở van động mạch phổi (PR) cơ năng hoặc sau phẫu thuật tứ chứng Fallot."
+ ],
+ "read": [
+  {
+   "t": "Hẹp van động mạch phổi (PS) về bản chất là một rối loạn bẩm sinh; dạng van động mạch phổi loạn sản gặp trong hội chứng Noonan (liên quan đột biến gen PTPN1 trên nhiễm sắc thể 12 ở khoảng một nửa số ca). Trên siêu âm Doppler, PS mức độ nhẹ có vận tốc dòng phụt <3 m/s (chênh áp đỉnh <36 mmHg), mức độ vừa có chênh áp đỉnh 36–64 mmHg (vận tốc 3–4 m/s), và mức độ nặng có chênh áp đỉnh >64 mmHg (vận tốc >4 m/s)."
+  },
+  {
+   "t": "Thuốc lợi tiểu được dùng để điều trị triệu chứng và dấu hiệu suy tim phải trong cả PS và hở van động mạch phổi (PR). Người sống sót sau phẫu thuật thời thơ ấu điều trị tứ chứng Fallot hoặc hẹp/teo van động mạch phổi có thể có ống dẫn RV-PA hở tự do do không có van; với PR cơ năng do tăng áp động mạch phổi và giãn vòng van, cần nỗ lực giảm sức cản và áp lực mạch máu phổi."
+  }
+ ],
+ "points": [
+  {
+   "q": "Mối liên quan giữa hẹp van động mạch phổi loạn sản và hội chứng Noonan là gì?",
+   "a": "Hẹp van động mạch phổi về bản chất là rối loạn bẩm sinh; van động mạch phổi loạn sản gặp trong hội chứng Noonan (định vị trên NST 12), trong đó đột biến gen PTPN1 liên quan đến khoảng một nửa tổng số ca Noonan."
+  },
+  {
+   "q": "Các ngưỡng Doppler phân độ hẹp van động mạch phổi nhẹ, vừa và nặng?",
+   "a": "Nhẹ: vận tốc dòng phụt <3 m/s (chênh áp đỉnh <36 mmHg). Vừa: chênh áp đỉnh 36–64 mmHg (vận tốc 3–4 m/s). Nặng: chênh áp đỉnh >64 mmHg (chênh áp trung bình >35 mmHg, vận tốc >4 m/s)."
+  },
+  {
+   "q": "Nguyên tắc điều trị hở van động mạch phổi (PR) cơ năng và tình huống sau phẫu thuật tứ chứng Fallot?",
+   "a": "Với PR cơ năng do tăng áp động mạch phổi và giãn vòng van, cần giảm sức cản và áp lực mạch máu phổi; lợi tiểu giúp kiểm soát triệu chứng suy tim phải. Người từng mổ tứ chứng Fallot hoặc hẹp/teo van ĐMP có thể có ống dẫn RV-PA hở tự do do không chứa van."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trên siêu âm Doppler, hẹp van động mạch phổi (PS) mức độ nhẹ được đặc trưng bởi thông số nào?",
+   "o": [
+    "Vận tốc dòng phụt <3 m/s và chênh áp đỉnh <36 mmHg",
+    "Vận tốc dòng phụt 3–4 m/s và chênh áp đỉnh 36–64 mmHg",
+    "Vận tốc dòng phụt >4 m/s và chênh áp đỉnh >64 mmHg",
+    "Chênh áp trung bình >50 mmHg"
+   ],
+   "a": 0,
+   "e": "PS nhẹ có vận tốc <3 m/s (chênh áp đỉnh <36 mmHg), PS vừa 3–4 m/s (36–64 mmHg) và PS nặng >4 m/s (>64 mmHg).",
+   "ev": "PS mức độ nhẹ được đặc trưng bởi vận tốc dòng phụt <3 m/s (chênh áp đỉnh <36 mmHg)."
+  },
+  {
+   "q": "Đột biến ở gen PTPN1 trên nhiễm sắc thể 12 liên quan đến khoảng một nửa số ca hội chứng nào (thường kèm van động mạch phổi loạn sản)?",
+   "o": [
+    "Hội chứng Marfan",
+    "Hội chứng Brugada",
+    "Hội chứng Barlow",
+    "Hội chứng Noonan"
+   ],
+   "a": 3,
+   "e": "Van động mạch phổi loạn sản là một phần của hội chứng Noonan (NST 12), với đột biến PTPN1 gặp ở khoảng một nửa số ca.",
+   "ev": "Van động mạch phổi loạn sản được ghi nhận như một phần của hội chứng Noonan (Chương 292), vốn định vị trên nhiễm sắc thể 12. Đột biến ở gen PTPN1 có liên quan đến khoảng một nửa tổng số các trường hợp mắc hội chứng Noonan."
+  },
+  {
+   "q": "Ngưỡng chênh áp đỉnh qua van động mạch phổi trên Doppler xác định PS mức độ vừa là bao nhiêu?",
+   "o": [
+    "10–20 mmHg",
+    ">64 mmHg",
+    "36–64 mmHg (vận tốc dòng phụt 3–4 m/s)",
+    "<15 mmHg"
+   ],
+   "a": 2,
+   "e": "PS mức độ vừa tương ứng chênh áp đỉnh 36–64 mmHg và vận tốc dòng phụt 3–4 m/s.",
+   "ev": "PS mức độ vừa tương ứng với độ chênh áp đỉnh 36–64 mmHg (vận tốc dòng phụt trên Doppler 3–4 m/s)."
+  },
+  {
+   "q": "Ở bệnh nhân có hở van động mạch phổi (PR) cơ năng đáng kể do tăng áp động mạch phổi và giãn vòng van, ưu tiên điều trị là gì?",
+   "o": [
+    "Nỗ lực giảm sức cản và áp lực mạch máu phổi (cùng lợi tiểu nếu có suy tim phải)",
+    "Dùng thuốc co mạch phổi liều cao",
+    "Phẫu thuật đóng hoàn toàn đường ra thất phải",
+    "Chống chỉ định dùng thuốc lợi tiểu"
+   ],
+   "a": 0,
+   "e": "Điều trị PR cơ năng do tăng áp phổi tập trung giảm sức cản và áp lực mạch máu phổi, kèm lợi tiểu kiểm soát suy tim phải.",
+   "ev": "Ở những bệnh nhân có PR cơ năng đáng kể do tăng áp động mạch phổi và giãn vòng van, cần nỗ lực giảm sức cản và áp lực mạch máu phổi. Thuốc lợi tiểu có thể được sử dụng để điều trị các biểu hiện của suy tim phải."
+  },
+  {
+   "q": "Vì sao người lớn từng phẫu thuật thời thơ ấu điều trị tứ chứng Fallot hoặc hẹp/teo van động mạch phổi có thể bị hở van động mạch phổi tự do?",
+   "o": [
+    "Do biến chứng của tăng huyết áp hệ thống",
+    "Do ống dẫn nối thất phải - động mạch phổi (RV-PA) được sử dụng không chứa van",
+    "Do thoái hóa nhầy van hai lá",
+    "Do dùng thuốc lợi tiểu kéo dài"
+   ],
+   "a": 1,
+   "e": "Một số bệnh nhân sau mổ tứ chứng Fallot hoặc teo van ĐMP có ống dẫn nối RV-PA không chứa van nên gây hở tự do.",
+   "ev": "Những người sống sót sau phẫu thuật thời thơ ấu để điều trị tứ chứng Fallot hoặc hẹp van động mạch phổi/teo van động mạch phổi có thể có một ống dẫn nối RV-PA hở tự do vì ống này không chứa van."
+  }
+ ],
+ "imgq": []
+}

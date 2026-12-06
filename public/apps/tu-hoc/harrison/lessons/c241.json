@@ -1,0 +1,116 @@
+{
+ "ch": 241,
+ "section": 5,
+ "title_vi": "Bệnh do sán máng và các bệnh nhiễm sán lá khác",
+ "title_en": "Schistosomiasis and Other Trematode Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân tích chu kỳ phát triển, tuổi thọ sán máng trưởng thành và biến chứng đe dọa tính mạng của thể gan-lách.",
+  "Chỉ định praziquantel và các biện pháp kiểm soát phối hợp trong điều trị bệnh sán máng và sán lá truyền qua thực phẩm."
+ ],
+ "read": [
+  {
+   "t": "Chu kỳ lây truyền qua ốc, thời kỳ ủ bệnh sinh học và bệnh sán máng gan-lách"
+  },
+  {
+   "t": "Chẩn đoán định lượng trứng, điều trị bằng praziquantel và các sán lá phổi/gan"
+  }
+ ],
+ "points": [
+  {
+   "q": "Thời gian phóng thích ấu trùng đuôi (cercariae) từ ốc, thời kỳ ủ bệnh sinh học và tuổi thọ của sán máng trưởng thành?",
+   "a": "Cercariae được phóng thích từ ốc sau ~4–6 tuần; thời kỳ ủ bệnh sinh học (từ khi cercariae xuyên da đến khi đẻ trứng) kéo dài 5–7 tuần (lên đến 12 tuần); giun trưởng thành không nhân lên trong người nhưng có thể sống tới 30 năm."
+  },
+  {
+   "q": "Biến chứng nghiêm trọng nhất gây tử vong trong bệnh sán máng thể gan-lách là gì?",
+   "a": "Nôn ra máu (do vỡ giãn tĩnh mạch thực quản từ tăng áp lực tĩnh mạch cửa), có thể dẫn đến tử vong do mất máu ồ ạt."
+  },
+  {
+   "q": "Thuốc lựa chọn hàng đầu điều trị bệnh sán máng và giới hạn hạn chế của thuốc ở giai đoạn xơ hóa muộn?",
+   "a": "Praziquantel (liều 40 mg/kg PO chia 2 lần trong 1 ngày cho một số loài, lặp lại hàng tuần trong 2 tuần nếu chưa khỏi; lưu ý tính an toàn ở trẻ <4 tuổi chưa thiết lập đầy đủ). Ở giai đoạn muộn có xơ hóa nặng và tăng áp lực tĩnh mạch cửa, praziquantel chỉ là một phần xử trí vì biến chứng do tổn thương tắc nghẽn."
+  },
+  {
+   "q": "Thời gian trưởng thành của sán lá phổi (Paragonimus) từ khi ăn phải nang trùng (metacercariae) là bao lâu?",
+   "a": "Sau khi ăn phải (từ cua hoặc tôm hùm đất), metacercariae xuyên tá tràng, cơ hoành và màng phổi để trưởng thành thành cặp giun lưỡng tính trong khoang màng phổi hoặc phổi trong vòng 6–10 tuần."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Thời gian sống tối đa của sán máng trưởng thành bên trong vật chủ động vật có vú là bao lâu?",
+   "o": [
+    "Tới 30 năm",
+    "2 năm",
+    "6 tháng",
+    "3 tuần"
+   ],
+   "a": 0,
+   "e": "Sán máng trưởng thành không tự nhân bản trong cơ thể người nhưng có tuổi thọ rất dài, có thể sống tới 30 năm.",
+   "ev": "Giun trưởng thành không nhân lên bên trong vật chủ là động vật có vú nhưng có thể sống tới 30 năm (up to 30 years)."
+  },
+  {
+   "q": "Thời kỳ ủ bệnh sinh học (từ khi cercariae xâm nhập qua da đến khi sán máng trưởng thành sinh dục và đẻ trứng) thường kéo dài bao lâu?",
+   "o": [
+    "5–7 tuần (lên đến 12 tuần)",
+    "24–48 giờ",
+    "6–12 tháng",
+    "2–3 năm"
+   ],
+   "a": 0,
+   "e": "Thời kỳ ủ bệnh sinh học (prepatent period) của sán máng kéo dài khoảng 5–7 tuần (có thể tới 12 tuần tùy loài).",
+   "ev": "Khoảng thời gian từ khi cercariae xâm nhập qua da đến khi trưởng thành về mặt sinh dục và sản sinh trứng, được gọi là thời kỳ ủ bệnh sinh học (prepatent period), kéo dài từ 5–7 tuần (5–7 weeks; lên đến 12 tuần [up to 12 weeks] đối với S."
+  },
+  {
+   "q": "Biến chứng nghiêm trọng nhất có thể gây tử vong do mất máu ồ ạt ở bệnh nhân mắc bệnh sán máng thể gan - lách là gì?",
+   "o": [
+    "Tiêu chảy phân mỡ",
+    "Thiếu máu tan máu tự miễn",
+    "Nôn ra máu (hematemesis)",
+    "Viêm tụy cấp hoại tử"
+   ],
+   "a": 2,
+   "e": "Xơ hóa quanh khoảng cửa gây tăng áp lực tĩnh mạch cửa và giãn vỡ tĩnh mạch thực quản, khiến nôn ra máu là biến chứng nghiêm trọng nhất của thể gan-lách.",
+   "ev": "Nôn ra máu là biến chứng nghiêm trọng nhất của bệnh sán máng thể gan - lách, và tử vong có thể là hậu quả của mất máu ồ ạt."
+  },
+  {
+   "q": "Đối với biểu hiện giai đoạn muộn của bệnh sán máng (xơ hóa nặng kèm tăng áp lực tĩnh mạch cửa), vai trò của praziquantel được đánh giá như thế nào?",
+   "o": [
+    "Làm đảo ngược hoàn toàn xơ hóa gan trong 48 giờ",
+    "Thay thế hoàn toàn nội soi thắt tĩnh mạch thực quản",
+    "Chống chỉ định tuyệt đối ở bệnh nhân có cổ trướng",
+    "Chỉ là một phần trong xử trí vì các biến chứng chính là do tổn thương bệnh lý tắc nghẽn đã hình thành"
+   ],
+   "a": 3,
+   "e": "Ở giai đoạn xơ hóa nặng và tăng áp lực tĩnh mạch cửa, praziquantel diệt sán nhưng chỉ là một phần xử trí vì tổn thương tắc nghẽn cơ học đã hình thành.",
+   "ev": "Tuy nhiên, đối với các biểu hiện giai đoạn muộn (ví dụ: xơ hóa nặng kèm theo tăng áp lực tĩnh mạch cửa), điều trị bằng praziquantel chỉ là một phần trong việc xử trí, vì các biến chứng chính là do tổn thương bệnh lý tắc nghẽn."
+  },
+  {
+   "q": "Con người bị nhiễm sán lá phổi (Paragonimus) qua đường nào và thời gian phát triển thành giun trưởng thành trong phổi/màng phổi là bao lâu?",
+   "o": [
+    "Muỗi đốt; trưởng thành sau 3 ngày",
+    "Ăn phải nang trùng (metacercariae) trong cua hoặc tôm hùm đất; trưởng thành trong vòng 6–10 tuần",
+    "Cercariae xuyên qua da khi lội nước; trưởng thành sau 24 giờ",
+    "Hít phải trứng trong không khí; trưởng thành sau 1 năm"
+   ],
+   "a": 1,
+   "e": "Paragonimus lây qua việc ăn cua hoặc tôm hùm đất chứa metacercariae; nang trùng xuyên tá tràng, cơ hoành, màng phổi và trưởng thành trong phổi/khoang màng phổi sau 6–10 tuần.",
+   "ev": "Paragonimus westermani Ăn phải ấu trùng nang trong tôm hùm đất hoặc cua ... Sau khi ăn vào, metacercariae nhanh chóng xuyên qua tá tràng và đi ngang qua khoang phúc mạc, cơ hoành và màng phổi thành để trưởng thành thành các cặp giun lưỡng tính trong khoang màng phổi hoặc trong phổi trong vòng 6–10 tuần (6–10 weeks)."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c241_04",
+   "q": "Một bệnh nhân tại vùng lưu hành ký sinh trùng nước ngọt xuất hiện cổ trướng và tăng áp lực tĩnh mạch cửa rõ rệt. Biến chứng đe dọa tính mạng hàng đầu cần cảnh giác ở thể bệnh gan-lách này là gì?",
+   "o": [
+    "Nôn ra máu do mất máu ồ ạt",
+    "Tràn khí màng phổi tự phát",
+    "Viêm cầu thận cấp hậu nhiễm liên cầu",
+    "Tắc ruột non do búi giun"
+   ],
+   "a": 0,
+   "e": "Bệnh sán máng thể gan-lách dẫn đến tăng áp lực tĩnh mạch cửa kèm cổ trướng; nôn ra máu do giãn vỡ tĩnh mạch là biến chứng nghiêm trọng nhất gây tử vong.",
+   "ev": "Hình 241-4: Tăng áp lực tĩnh mạch cửa kèm cổ trướng (Portal hypertension with ascites). ... Nôn ra máu là biến chứng nghiêm trọng nhất của bệnh sán máng thể gan - lách, và tử vong có thể là hậu quả của mất máu ồ ạt."
+  }
+ ]
+}

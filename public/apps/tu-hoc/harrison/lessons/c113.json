@@ -1,0 +1,102 @@
+{
+ "ch": 113,
+ "section": 4,
+ "title_vi": "U lympho không Hodgkin",
+ "title_en": "Non-Hodgkin’s Lymphoma",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt u lympho không Hodgkin (NHL) với u lympho Hodgkin (HL) về tế bào nguồn gốc, tế bào Reed-Sternberg và đặc điểm tiên lượng.",
+  "Nắm được tỷ lệ giai đoạn lâm sàng, triệu chứng B, tăng LDH, dấu ấn miễn dịch và tiêu chuẩn chẩn đoán u lympho thể nang (FL)."
+ ],
+ "read": [
+  {
+   "t": "U lympho không Hodgkin (NHL) là các bệnh ung thư của tế bào B, T và tế bào giết tự nhiên (NK) trưởng thành, được phân biệt với u lympho Hodgkin (HL) sau khi phát hiện tế bào Reed-Sternberg (RS). Trong khi khoảng 80–85% bệnh nhân HL được chữa khỏi bằng hóa trị có hoặc không kèm xạ trị, tiên lượng và diễn tiến tự nhiên của NHL biến thiên hơn. Các dấu ấn tế bào CD1, CD2, CD3, CD4, CD5, CD6, CD7, CD8, CD38 và CD71 được dùng để phân biệt các giai đoạn phát triển."
+  },
+  {
+   "t": "Về biểu hiện lâm sàng, phần lớn bệnh nhân thường biểu hiện ở giai đoạn tiến triển: chỉ có 30–40% ở giai đoạn I hoặc II, khoảng 40% có các \"triệu chứng B\", và 50% có LDH tăng cao. Trong u lympho tế bào B lớn lan tỏa (DLBCL), các hồ sơ phân tử có ý nghĩa tiên lượng nhưng chưa làm thay đổi khuyến cáo điều trị bước một. Đối với u lympho thể nang (FL), việc đánh giá một mẫu sinh thiết thỏa đáng bởi chuyên gia giải phẫu bệnh huyết học là đủ để đưa ra chẩn đoán."
+  }
+ ],
+ "points": [
+  {
+   "q": "Các tế bào nguồn gốc của u lympho không Hodgkin (NHL) là gì và đặc điểm phân biệt kinh điển với HL?",
+   "a": "NHL là ung thư của tế bào B, T và tế bào NK trưởng thành; được phân biệt với HL sau khi phát hiện tế bào Reed-Sternberg (RS)."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân biểu hiện ở giai đoạn sớm, có triệu chứng B và tăng LDH là bao nhiêu?",
+   "a": "Chỉ 30–40% ở giai đoạn I hoặc II, khoảng 40% có triệu chứng B và 50% có LDH tăng cao."
+  },
+  {
+   "q": "Giá trị lâm sàng hiện tại của các hồ sơ tiên lượng trong điều trị bước một của DLBCL là gì?",
+   "a": "Có tầm quan trọng về mặt tiên lượng nhưng cho đến nay vẫn chưa làm thay đổi các khuyến cáo điều trị bước một của DLBCL."
+  },
+  {
+   "q": "Điều kiện đủ để đưa ra chẩn đoán u lympho thể nang (FL) là gì?",
+   "a": "Đánh giá một mẫu sinh thiết thỏa đáng bởi một chuyên gia giải phẫu bệnh huyết học."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "U lympho không Hodgkin (NHL) phát sinh từ những loại tế bào nào và được phân biệt với u lympho Hodgkin (HL) nhờ phát hiện tế bào nào?",
+   "o": [
+    "Từ nguyên bào hồng cầu; phân biệt nhờ đột biến JAK2",
+    "Chỉ từ tương bào tiết chuỗi nhẹ; phân biệt nhờ thể Auer",
+    "Chỉ từ tế bào tiền thân dòng tủy; phân biệt nhờ gen BCR::ABL1",
+    "Tế bào B, T và tế bào NK trưởng thành; phân biệt với HL sau khi phát hiện tế bào Reed-Sternberg (RS)"
+   ],
+   "a": 3,
+   "e": "NHL là ung thư của tế bào B, T và tế bào NK trưởng thành, được phân biệt với HL sau khi phát hiện tế bào Reed-Sternberg (RS).",
+   "ev": "U lympho không Hodgkin (non-Hodgkin’s lymphomas - NHL) là các bệnh ung thư của tế bào B, T và tế bào giết tự nhiên (natural killer - NK) trưởng thành. Chúng được phân biệt với u lympho Hodgkin (Hodgkin’s lymphoma - HL) sau khi phát hiện tế bào Reed-Sternberg (RS)"
+  },
+  {
+   "q": "So sánh với khoảng 80–85% bệnh nhân mắc HL được chữa khỏi bằng hóa trị có hoặc không có xạ trị, tiên lượng của NHL có đặc điểm gì?",
+   "o": [
+    "Tiên lượng và diễn tiến tự nhiên thường biến thiên hơn",
+    "Luôn đạt tỷ lệ khỏi 97% ở mọi phân nhóm",
+    "Không bao giờ đáp ứng với hóa trị",
+    "Luôn tử vong trong vòng 12 tháng"
+   ],
+   "a": 0,
+   "e": "Trong khi khoảng 80–85% bệnh nhân HL được chữa khỏi, tiên lượng và diễn tiến tự nhiên của NHL thường biến thiên hơn.",
+   "ev": "Trong khi khoảng 80–85% bệnh nhân mắc HL sẽ được chữa khỏi bệnh u lympho bằng hóa trị có hoặc không có xạ trị kèm theo, thì tiên lượng và diễn tiến tự nhiên của NHL thường biến thiên hơn."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân ở giai đoạn I–II, có triệu chứng B và tăng LDH được nêu trong chương là bao nhiêu?",
+   "o": [
+    "80–85% ở giai đoạn I–II, 10% có triệu chứng B, 5% tăng LDH",
+    "10% ở giai đoạn I–II, 90% có triệu chứng B, 100% tăng LDH",
+    "30–40% ở giai đoạn I hoặc II, khoảng 40% có triệu chứng B, và 50% có LDH tăng cao",
+    "58% ở giai đoạn I–II, 15% có triệu chứng B, 35% tăng LDH"
+   ],
+   "a": 2,
+   "e": "Phần lớn biểu hiện ở giai đoạn tiến triển: chỉ có 30–40% ở giai đoạn I hoặc II, khoảng 40% có triệu chứng B và 50% có LDH tăng cao.",
+   "ev": "Phần lớn bệnh nhân biểu hiện ở giai đoạn tiến triển, chỉ có 30–40% bệnh nhân ở giai đoạn I hoặc II; khoảng 40% bệnh nhân có các \"triệu chứng B\", và 50% bệnh nhân có LDH tăng cao."
+  },
+  {
+   "q": "Tác động của các hồ sơ tiên lượng đối với khuyến cáo điều trị bước một của DLBCL hiện nay là gì?",
+   "o": [
+    "Đã thay đổi hoàn toàn phác đồ điều trị bước một của DLBCL",
+    "Có tầm quan trọng về mặt tiên lượng nhưng chưa làm thay đổi khuyến cáo điều trị bước một của DLBCL",
+    "Chống chỉ định hóa trị ở bệnh nhân DLBCL có LDH cao",
+    "Chỉ dùng để thay thế cho sinh thiết hạch"
+   ],
+   "a": 1,
+   "e": "Các hồ sơ này có tầm quan trọng về mặt tiên lượng nhưng cho đến nay vẫn chưa làm thay đổi các khuyến cáo điều trị bước một của DLBCL.",
+   "ev": "Các hồ sơ này có tầm quan trọng về mặt tiên lượng nhưng cho đến nay vẫn chưa làm thay đổi các khuyến cáo điều trị đối với điều trị bước một của DLBCL."
+  },
+  {
+   "q": "Điều kiện nào là đủ để đưa ra chẩn đoán u lympho thể nang (FL)?",
+   "o": [
+    "Đánh giá một mẫu sinh thiết thỏa đáng bởi một chuyên gia giải phẫu bệnh huyết học",
+    "Chỉ cần đo nồng độ LDH huyết thanh đơn độc",
+    "Phát hiện đột biến NOTCH1 và thể ba nhiễm sắc thể 12 trong máu ngoại vi",
+    "Tìm thấy protein niệu chuỗi nhẹ <10 mg/ngày"
+   ],
+   "a": 0,
+   "e": "Đánh giá một mẫu sinh thiết thỏa đáng bởi một chuyên gia giải phẫu bệnh huyết học là đủ để đưa ra chẩn đoán FL.",
+   "ev": "Đánh giá một mẫu sinh thiết thỏa đáng bởi một chuyên gia giải phẫu bệnh huyết học là đủ để đưa ra chẩn đoán FL."
+  }
+ ],
+ "imgq": []
+}

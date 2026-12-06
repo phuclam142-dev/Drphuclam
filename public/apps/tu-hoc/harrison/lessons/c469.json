@@ -1,0 +1,125 @@
+{
+ "ch": 469,
+ "section": 14,
+ "title_vi": "Ngộ độc Kim loại Nặng",
+ "title_en": "Heavy Metal Poisoning",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết nguồn phơi nhiễm, chuyển hóa và độc tính đặc trưng của bốn kim loại nặng chính: chì, thủy ngân, asen và cadmi.",
+  "Trình bày thời gian bán thải và cơ quan tích tụ chính (xương, thận, thần kinh) của từng kim loại nặng.",
+  "Áp dụng nguyên tắc cốt lõi trong xử trí ngộ độc kim loại nặng: chấm dứt phơi nhiễm và điều trị thải sắt/chelation khi có chỉ định."
+ ],
+ "read": [
+  {
+   "t": "Tổng quan ngộ độc 4 kim loại nặng chính (Chì, Thủy ngân, Asen, Cadmi)"
+  },
+  {
+   "t": "Chuyển hóa, tích tụ mô và thời gian bán thải"
+  },
+  {
+   "t": "Độc tính cấp và mạn tính (thận, phổi, thần kinh, ung thư)"
+  },
+  {
+   "t": "Chẩn đoán và điều trị (chấm dứt phơi nhiễm và chelation)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Thành phần quan trọng nhất trong điều trị mọi trường hợp ngộ độc kim loại nặng?",
+   "a": "Nhận biết và chấm dứt ngay nguồn phơi nhiễm; các thuốc gắp kim loại (chelation) chủ yếu dành cho ngộ độc cấp tính có triệu chứng."
+  },
+  {
+   "q": "Phơi nhiễm asen mức độ vừa phải làm tăng nguy cơ các loại ung thư nào?",
+   "a": "Tăng rõ rệt nguy cơ ung thư da, bàng quang, bể thận, niệu quản, thận, gan và phổi."
+  },
+  {
+   "q": "Đặc điểm độc tính cấp của hít phải cadmi so với nuốt phải cadmi?",
+   "a": "Hít phải cadmi cấp gây viêm phổi hóa học sau 4–24 giờ; nuốt phải cấp gây viêm dạ dày ruột. Phơi nhiễm mạn tính tăng nguy cơ suy thận/thất bại mảnh ghép thận."
+  },
+  {
+   "q": "Sự phân bố và thời gian bán thải của chì/kim loại tích tụ trong mô mềm so với xương?",
+   "a": "Trong mô mềm có thời gian bán thải ~30 ngày, nhưng khoảng 15% liều tích tụ trong xương với thời gian bán thải >20 năm."
+  },
+  {
+   "q": "Đường thải trừ và thời gian bán thải trong máu của thủy ngân?",
+   "a": "Bài tiết qua nước tiểu và phân với thời gian bán thải trong máu ~60 ngày (tuy nhiên lượng lắng đọng vẫn tồn tại lâu hơn ở mô đích)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong xử trí bệnh nhân ngộ độc kim loại nặng (chì, thủy ngân, asen, cadmi), biện pháp nào được xem là thành phần quan trọng nhất?",
+   "o": [
+    "Lọc máu liên tục cho mọi trường hợp nhẹ",
+    "Nhận biết và chấm dứt nguồn phơi nhiễm ngay lập tức",
+    "Truyền nhũ dịch lipid tĩnh mạch",
+    "Dùng corticoid liều cao kéo dài"
+   ],
+   "a": 1,
+   "e": "Chấm dứt phơi nhiễm là bước nền tảng quan trọng nhất; điều trị thải kim loại (chelation) chủ yếu dành cho ngộ độc cấp có triệu chứng.",
+   "ev": "Thành phần quan trọng nhất trong điều trị ngộ độc kim loại là nhận biết và chấm dứt phơi nhiễm. Phần lớn chúng được dành riêng để điều trị ngộ độc kim loại cấp tính, có triệu chứng."
+  },
+  {
+   "q": "Một công nhân hít phải khói chứa cadmi nồng độ cao tại xưởng hàn. Biểu hiện cấp tính đặc trưng thường xuất hiện sau 4–24 giờ là gì?",
+   "o": [
+    "Suy tủy toàn bộ ngay lập tức",
+    "Viêm tụy cấp hoại tử",
+    "Viêm phổi cấp (chemical pneumonitis)",
+    "Hội chứng serotonin"
+   ],
+   "a": 2,
+   "e": "Hít phải cadmi cấp gây viêm phổi sau 4–24 giờ, trong khi nuốt phải cấp gây viêm dạ dày ruột.",
+   "ev": "Hít phải cadmi cấp tính gây viêm phổi sau 4–24 giờ; nuốt phải cấp tính gây viêm dạ dày ruột."
+  },
+  {
+   "q": "Phơi nhiễm asen (ngay cả ở mức độ vừa phải) có liên quan rõ ràng nhất đến việc gia tăng nguy cơ nhóm bệnh lý ác tính nào sau đây?",
+   "o": [
+    "Chỉ ung thư tuyến giáp",
+    "Ung thư da, bàng quang, bể thận, niệu quản, thận, gan và phổi",
+    "Chỉ u nguyên bào võng mạc",
+    "Chỉ bệnh bạch cầu mạn dòng lympho"
+   ],
+   "a": 1,
+   "e": "Asen là chất sinh ung thư mạnh làm tăng nguy cơ ung thư da, đường tiết niệu (bàng quang, bể thận, niệu quản, thận), gan và phổi.",
+   "ev": "Asen, ngay cả ở mức độ phơi nhiễm vừa phải, đã được liên kết rõ ràng với việc tăng nguy cơ ung thư da, bàng quang, bể thận, niệu quản, thận, gan và phổi."
+  },
+  {
+   "q": "Thời gian bán thải của chì trong xương (nơi tích tụ khoảng 15% tổng lượng hấp thu) kéo dài khoảng bao lâu?",
+   "o": [
+    "Hơn 20 năm",
+    "30 ngày",
+    "6 tháng",
+    "24 giờ"
+   ],
+   "a": 0,
+   "e": "Chì trong mô mềm có t1/2 ~30 ngày, nhưng khoảng 15% tích tụ trong xương với t1/2 >20 năm.",
+   "ev": "Phân bố rộng rãi trong mô mềm, với thời gian bán thải ~30 ngày; 15% liều tích tụ trong xương với thời gian bán thải >20 năm."
+  },
+  {
+   "q": "Thủy ngân được thải trừ chủ yếu qua đường nào và thời gian bán thải trong máu xấp xỉ bao nhiêu ngày?",
+   "o": [
+    "Không thải trừ được; t1/2 = 50 năm trong máu",
+    "Chỉ qua mồ hôi; t1/2 = 2 ngày",
+    "Chỉ qua hơi thở; t1/2 = 12 giờ",
+    "Qua nước tiểu và phân; thời gian bán thải trong máu ~60 ngày"
+   ],
+   "a": 3,
+   "e": "Thủy ngân bài tiết qua nước tiểu và phân với thời gian bán thải trong máu ~60 ngày.",
+   "ev": "Thủy ngân được bài tiết qua nước tiểu và phân và có thời gian bán thải trong máu khoảng ~60 ngày"
+  },
+  {
+   "q": "Gánh nặng tích tụ cadmi mạn tính trong cơ thể có liên quan đặc biệt đến kết cục bất lợi nào ở bệnh nhân sau ghép tạng?",
+   "o": [
+    "Tăng nguy cơ thất bại mảnh ghép thận lâu dài",
+    "Tăng nguy cơ thủng dạ dày",
+    "Gây cường giáp cấp",
+    "Gây đục thủy tinh thể bẩm sinh"
+   ],
+   "a": 0,
+   "e": "Cadmi tích tụ tại thận và liên quan đến tăng nguy cơ thất bại mảnh ghép thận lâu dài.",
+   "ev": "Gánh nặng cadmi cũng liên quan đến tăng nguy cơ thất bại mảnh ghép thận lâu dài"
+  }
+ ],
+ "imgq": []
+}

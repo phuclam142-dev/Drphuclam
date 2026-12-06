@@ -1,0 +1,98 @@
+{
+ "ch": 272,
+ "section": 6,
+ "title_vi": "Hẹp van động mạch chủ",
+ "title_en": "Aortic Stenosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày gánh nặng dịch tễ học của bệnh van tim, xơ cứng và hẹp van động mạch chủ ở người >65 tuổi.",
+  "Nêu diễn tiến tự nhiên của đột tử trong hẹp van động mạch chủ và vai trò của siêu âm tim gắng sức bằng dobutamine."
+ ],
+ "read": [
+  {
+   "t": "Bệnh van tim là mối đe dọa lớn đối với sức khỏe cộng đồng; tại các quốc gia lưu hành, bệnh tim do thấp chiếm 12–65% ca nhập viện tim mạch. Sàng lọc siêu âm tim cộng đồng phát hiện bệnh van tim chưa chẩn đoán (chủ yếu nhẹ) ở ~50% dân số >65 tuổi, trong đó hẹp van động mạch chủ chiếm khoảng một nửa và hở hai lá chiếm một phần tư; khoảng 30% người >65 tuổi có xơ cứng van động mạch chủ."
+  },
+  {
+   "t": "Tỷ lệ mới mắc hẹp van động mạch chủ nặng là 144 trên 100.000 người-năm, với tăng huyết áp, đái tháo đường và rối loạn lipid máu chiếm khoảng một phần ba nguy cơ quy kết. Ở người lớn tử vong do hẹp van động mạch chủ, đột tử chiếm 10–20% (chủ yếu ở người đã có triệu chứng, rất hiếm ~1%/năm ở người không triệu chứng); siêu âm gắng sức dobutamine hữu ích khi hẹp chủ dòng chảy thấp - chênh áp thấp kèm giảm EF."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ phát hiện bệnh van tim qua sàng lọc siêu âm tim và xơ cứng van động mạch chủ ở người >65 tuổi là bao nhiêu?",
+   "a": "Sàng lọc siêu âm tim cộng đồng phát hiện bệnh van tim chưa được chẩn đoán (chủ yếu nhẹ) ở ~50% dân số >65 tuổi (hẹp chủ chiếm ~1/2, hở hai lá ~1/4); khoảng 30% người >65 tuổi có xơ cứng van động mạch chủ."
+  },
+  {
+   "q": "Nguy cơ đột tử trong hẹp van động mạch chủ khác nhau thế nào giữa nhóm có triệu chứng và không triệu chứng?",
+   "a": "Trong số người lớn tử vong do hẹp van động mạch chủ tại van, đột tử xảy ra ở 10–20%, hầu hết ở bệnh nhân đã có triệu chứng trước đó; đột tử như biểu hiện đầu tiên ở người lớn không triệu chứng rất hiếm (~1% mỗi năm)."
+  },
+  {
+   "q": "Chỉ định của siêu âm tim gắng sức bằng dobutamine trong hẹp van động mạch chủ là gì?",
+   "a": "Hữu ích để đánh giá bệnh nhân hẹp van động mạch chủ kèm rối loạn chức năng tâm thu thất trái nặng (hẹp chủ nặng, dòng chảy thấp, chênh áp thấp với EF giảm) nhằm xác định mức độ nặng thực sự của hẹp van."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Sàng lọc siêu âm tim trong cộng đồng phát hiện bệnh van tim chưa được chẩn đoán trước đó (chủ yếu mức độ nhẹ) ở khoảng bao nhiêu phần trăm dân số >65 tuổi?",
+   "o": [
+    "~50%",
+    "~25%",
+    "~10%",
+    "~85%"
+   ],
+   "a": 0,
+   "e": "Khoảng 50% dân số >65 tuổi có bệnh van tim chưa chẩn đoán qua sàng lọc siêu âm tim cộng đồng, chủ yếu ở mức độ nhẹ.",
+   "ev": "Sàng lọc siêu âm tim trong cộng đồng phát hiện bệnh van tim chưa được chẩn đoán trước đó, chủ yếu ở mức độ nhẹ, ở ~50% dân số >65 tuổi."
+  },
+  {
+   "q": "Khoảng bao nhiêu phần trăm người >65 tuổi có biểu hiện xơ cứng van động mạch chủ ở mức độ nào đó?",
+   "o": [
+    "~30%",
+    "~15%",
+    "~5%",
+    "~70%"
+   ],
+   "a": 0,
+   "e": "Xơ cứng van động mạch chủ gặp ở khoảng 30% người >65 tuổi.",
+   "ev": "Khoảng 30% số người >65 tuổi có biểu hiện xơ cứng van động mạch chủ ở mức độ nào đó."
+  },
+  {
+   "q": "Trong số những người lớn tử vong do hẹp van động mạch chủ tại van, đột tử xảy ra ở tỷ lệ bao nhiêu?",
+   "o": [
+    "1–2%",
+    "10–20%",
+    "45–55%",
+    "70–80%"
+   ],
+   "a": 1,
+   "e": "Đột tử xảy ra ở 10–20% người lớn tử vong do hẹp van động mạch chủ tại van, chủ yếu ở những bệnh nhân đã có triệu chứng trước đó.",
+   "ev": "Trong số những người lớn tử vong do hẹp van động mạch chủ tại van, đột tử, có lẽ do rối loạn nhịp tim, xảy ra ở 10–20%; tuy nhiên, hầu hết các ca đột tử xảy ra ở những bệnh nhân trước đó đã có triệu chứng."
+  },
+  {
+   "q": "Ở những bệnh nhân người lớn hẹp van động mạch chủ nặng nhưng không có triệu chứng, tỷ lệ đột tử như là biểu hiện đầu tiên khoảng bao nhiêu mỗi năm?",
+   "o": [
+    "~25% mỗi năm",
+    "~10% mỗi năm",
+    "~1% mỗi năm",
+    "~40% mỗi năm"
+   ],
+   "a": 2,
+   "e": "Đột tử như biểu hiện đầu tiên ở người lớn hẹp chủ nặng không triệu chứng rất hiếm gặp, chỉ khoảng 1% mỗi năm.",
+   "ev": "Đột tử như là biểu hiện đầu tiên của hẹp van động mạch chủ nặng là rất hiếm gặp (~1% mỗi năm) ở những bệnh nhân người lớn không có triệu chứng."
+  },
+  {
+   "q": "Siêu âm tim gắng sức bằng dobutamine hữu ích nhất trong tình huống hẹp van động mạch chủ nào sau đây?",
+   "o": [
+    "Hẹp van động mạch chủ nhẹ không triệu chứng có EF 65%",
+    "Xơ cứng van động mạch chủ ở người >65 tuổi",
+    "Hẹp van động mạch chủ kèm đau thắt ngực điển hình và chênh áp trung bình 60 mmHg",
+    "Hẹp van động mạch chủ nặng, dòng chảy thấp, chênh áp thấp kèm rối loạn chức năng tâm thu thất trái nặng (EF giảm)"
+   ],
+   "a": 3,
+   "e": "Dobutamine stress echo giúp đánh giá mức độ nặng thực sự và dự trữ co bóp ở bệnh nhân hẹp chủ dòng chảy thấp - chênh áp thấp có EF giảm.",
+   "ev": "Siêu âm tim gắng sức bằng dobutamine có thể hữu ích để đánh giá những bệnh nhân hẹp van động mạch chủ kèm rối loạn chức năng tâm thu thất trái nặng (hẹp van động mạch chủ nặng, dòng chảy thấp, chênh áp thấp với EF giảm)"
+  }
+ ],
+ "imgq": []
+}

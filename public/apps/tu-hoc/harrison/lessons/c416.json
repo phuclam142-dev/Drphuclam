@@ -1,0 +1,102 @@
+{
+ "ch": 416,
+ "section": 12,
+ "title_vi": "Quản lý và điều trị đái tháo đường",
+ "title_en": "Diabetes Mellitus: Management and Therapies",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày được ba mục tiêu điều trị tổng thể cho mọi thể đái tháo đường và tần suất theo dõi HbA1c theo khuyến cáo ADA khi đạt mục tiêu.",
+  "Nắm được ưu điểm của bút tiêm insulin / bút thông minh, mức điều chỉnh liều insulin và lợi ích tim mạch của empagliflozin hoặc canagliflozin ở bệnh nhân có ASCVD."
+ ],
+ "read": [
+  {
+   "t": "Mục tiêu điều trị tổng thể, theo dõi HbA1c và chăm sóc đái tháo đường toàn diện"
+  },
+  {
+   "t": "Các thuốc hạ glucose (ức chế SGLT2) và điều chỉnh liệu pháp insulin"
+  }
+ ],
+ "points": [
+  {
+   "q": "Ba mục tiêu điều trị tổng thể cho mọi thể đái tháo đường (DM) là gì?",
+   "a": "(1) Loại bỏ các triệu chứng liên quan đến tăng đường huyết, (2) làm giảm hoặc loại bỏ các biến chứng vi mạch và mạch máu lớn mạn tính lâu dài của DM, và (3) cho phép người bệnh đạt được một lối sống bình thường nhất có thể."
+  },
+  {
+   "q": "Ở bệnh nhân đã đạt mục tiêu đường huyết, ADA khuyến cáo đo HbA1c với tần suất tối thiểu bao nhiêu lần mỗi năm?",
+   "a": "Ở những bệnh nhân đạt được mục tiêu đường huyết, ADA khuyến cáo đo HbA1c ít nhất hai lần mỗi năm."
+  },
+  {
+   "q": "Vai trò của bút tiêm insulin và mức phần trăm thường dùng khi chỉnh liều insulin là gì?",
+   "a": "Hầu hết các chế phẩm insulin có sẵn dưới dạng \"bút\" insulin thuận tiện và chính xác hơn ống tiêm; \"bút thông minh\" (smart pens) hỗ trợ theo dõi liều. Liều insulin có thể được điều chỉnh theo các mức tăng 10–20% tùy kết quả."
+  },
+  {
+   "q": "Empagliflozin hoặc canagliflozin mang lại lợi ích kết cục tim mạch gì ở bệnh nhân DM típ 2 đã có bệnh tim mạch xơ vữa (ASCVD) xác định?",
+   "a": "Empagliflozin hoặc canagliflozin làm giảm các biến cố ASCVD và tử vong tim mạch do mọi nguyên nhân ở bệnh nhân DM típ 2 đã có ASCVD xác định."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ba mục tiêu điều trị tổng thể đối với mọi thể đái tháo đường (DM) bao gồm nội dung nào sau đây?",
+   "o": [
+    "Đưa đường huyết lúc đói về dưới 60 mg/dL, ngừng hoàn toàn insulin và tránh mọi vận động thể lực",
+    "Loại bỏ triệu chứng tăng đường huyết, giảm/loại bỏ biến chứng vi mạch và mạch máu lớn lâu dài, và giúp người bệnh đạt lối sống bình thường nhất có thể",
+    "Chỉ tập trung vào hạ đường huyết sau ăn trong vòng 1 tháng đầu",
+    "Chỉ phòng ngừa biến chứng mạch máu lớn mà không cần kiểm soát biến chứng vi mạch"
+   ],
+   "a": 1,
+   "e": "Ba mục tiêu cho mọi thể DM là: (1) loại bỏ triệu chứng tăng đường huyết, (2) giảm hoặc loại bỏ biến chứng vi mạch và mạch máu lớn mạn tính lâu dài, và (3) cho phép người bệnh có lối sống bình thường nhất có thể.",
+   "ev": "Các mục tiêu điều trị cho mọi thể đái tháo đường (DM - diabetes mellitus) là (1) loại bỏ các triệu chứng liên quan đến tăng đường huyết, (2) làm giảm hoặc loại bỏ các biến chứng vi mạch và mạch máu lớn mạn tính lâu dài của DM (Chương 417), và (3) cho phép người bệnh đạt được một lối sống bình thường nhất có thể."
+  },
+  {
+   "q": "Một bệnh nhân đái tháo đường típ 2 đã đạt được mục tiêu đường huyết ổn định. Theo khuyến cáo của ADA, cần đo HbA1c ít nhất bao nhiêu lần mỗi năm?",
+   "o": [
+    "Ít nhất một lần mỗi 2 năm",
+    "Ít nhất một lần mỗi năm",
+    "Mỗi tháng một lần bắt buộc",
+    "Ít nhất hai lần mỗi năm"
+   ],
+   "a": 3,
+   "e": "Ở những bệnh nhân đạt được mục tiêu đường huyết, ADA khuyến cáo đo HbA1c ít nhất hai lần mỗi năm.",
+   "ev": "Ở những bệnh nhân đạt được mục tiêu đường huyết, ADA khuyến cáo đo HbA1c ít nhất hai lần mỗi năm."
+  },
+  {
+   "q": "Ở bệnh nhân đái tháo đường típ 2 đã có bệnh tim mạch xơ vữa (ASCVD) xác định, empagliflozin hoặc canagliflozin chứng minh được lợi ích lâm sàng nào?",
+   "o": [
+    "Làm giảm các biến cố ASCVD và tử vong tim mạch do mọi nguyên nhân",
+    "Chỉ hạ HbA1c mà không cải thiện tử vong tim mạch",
+    "Làm tăng biến cố ASCVD ở người có bệnh mạch vành",
+    "Chỉ có tác dụng bảo vệ thận ở bệnh nhân không có ASCVD"
+   ],
+   "a": 0,
+   "e": "Empagliflozin hoặc canagliflozin làm giảm các biến cố ASCVD và tử vong tim mạch do mọi nguyên nhân ở bệnh nhân DM típ 2 đã có ASCVD xác định.",
+   "ev": "Empagliflozin hoặc canagliflozin làm giảm các biến cố ASCVD và tử vong tim mạch do mọi nguyên nhân ở bệnh nhân DM típ 2 đã có ASCVD xác định."
+  },
+  {
+   "q": "Khi hiệu chỉnh liều insulin dựa trên kết quả theo dõi đường huyết, mức điều chỉnh tăng thường được áp dụng là bao nhiêu phần trăm?",
+   "o": [
+    "10–20%",
+    "1–2%",
+    "40–50%",
+    "75–100%"
+   ],
+   "a": 0,
+   "e": "Liều insulin có thể được điều chỉnh theo các mức tăng 10–20% tùy theo kết quả.",
+   "ev": "Liều insulin sau đó có thể được điều chỉnh theo các mức tăng 10–20% tùy theo kết qu"
+  },
+  {
+   "q": "Nhận định nào sau đây đúng khi so sánh dạng bào chế \"bút\" insulin (và \"bút thông minh\") với ống tiêm truyền thống?",
+   "o": [
+    "Chỉ có insulin tác dụng ngắn mới được bào chế dưới dạng bút tiêm",
+    "Bút insulin kém chính xác hơn ống tiêm nhưng rẻ hơn",
+    "Bút insulin thuận tiện và chính xác hơn ống tiêm; bút thông minh hỗ trợ theo dõi liều insulin",
+    "Bút thông minh tự động truyền insulin tĩnh mạch liên tục"
+   ],
+   "a": 2,
+   "e": "Hầu hết chế phẩm insulin có sẵn dạng \"bút\" insulin, thuận tiện và chính xác hơn ống tiêm; \"bút thông minh\" hỗ trợ theo dõi liều insulin.",
+   "ev": "Hầu hết các chế phẩm insulin đều có sẵn dưới dạng \"bút\" insulin, thuận tiện và chính xác hơn ống tiêm; \"bút thông minh\" (smart pens) có thể hỗ trợ theo dõi liều insulin."
+  }
+ ],
+ "imgq": []
+}

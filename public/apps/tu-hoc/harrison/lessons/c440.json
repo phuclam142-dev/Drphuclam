@@ -1,0 +1,102 @@
+{
+ "ch": 440,
+ "section": 13,
+ "title_vi": "Xuất huyết dưới nhện",
+ "title_en": "Subarachnoid Hemorrhage",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được nguyên nhân phổ biến nhất, dịch tễ học và đặc điểm đa phình mạch trong xuất huyết dưới nhện (SAH).",
+  "Hiểu giá trị tiên lượng của thang điểm Hunt-Hess, cơ chế chuyển hóa hemoglobin trong dịch não tủy và phương pháp phát hiện co thắt mạch."
+ ],
+ "read": [
+  {
+   "t": "Ngoại trừ chấn thương đầu, nguyên nhân phổ biến nhất gây xuất huyết dưới nhện (SAH) là vỡ phình động mạch hình túi. Tỷ lệ mới mắc SAH do vỡ phình mạch ước tính khoảng 6–11 trên 100.000 người-năm (25.000–30.000 ca/năm tại Hoa Kỳ), với nguy cơ tương đối ở phụ nữ là 1,3. Khoảng 20% bệnh nhân có nhiều phình mạch, thường ở vị trí đối xứng hai bên."
+  },
+  {
+   "t": "Tiên lượng phụ thuộc mạnh vào mức độ nặng ban đầu: bệnh nhân Hunt-Hess độ 1 hiếm khi tử vong nếu phình mạch được điều trị, trong khi tỷ lệ tử vong ở độ 4 và độ 5 có thể lên tới 60%. Ở bệnh nhân trẻ có phình mạch >10 mm, điều trị dự phòng có thể mang lại lợi ích. Trong dịch não tủy, hồng cầu ly giải và hemoglobin chuyển thành bilirubin; còn co thắt mạch lớn được phát hiện tin cậy bằng chụp mạch quy ước qua tia X dù thủ thuật này xâm lấn."
+  }
+ ],
+ "points": [
+  {
+   "q": "Nguyên nhân phổ biến nhất gây SAH không do chấn thương và tỷ lệ mới mắc hàng năm?",
+   "a": "Vỡ phình động mạch hình túi; tỷ lệ mới mắc khoảng 6–11 trên 100.000 người-năm, nguy cơ tương đối ở nữ giới là 1,3."
+  },
+  {
+   "q": "Tần suất gặp nhiều phình mạch ở bệnh nhân SAH là bao nhiêu?",
+   "a": "Khoảng 20% bệnh nhân có nhiều phình mạch, nhiều trường hợp nằm ở các vị trí đối xứng hai bên."
+  },
+  {
+   "q": "Sự khác biệt tỷ lệ tử vong theo thang điểm Hunt-Hess?",
+   "a": "Hiếm khi bệnh nhân Hunt-Hess độ 1 tử vong nếu được điều trị phình mạch, nhưng tỷ lệ tử vong ở độ 4 và độ 5 có thể cao tới 60%."
+  },
+  {
+   "q": "Giá trị và nguy cơ của chụp mạch quy ước qua tia X trong phát hiện co thắt mạch?",
+   "a": "Phát hiện đáng tin cậy co thắt các động mạch lớn, nhưng là thủ thuật xâm lấn tiềm ẩn nguy cơ đột quỵ và các biến chứng khác."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Không tính chấn thương đầu, nguyên nhân phổ biến nhất của xuất huyết dưới nhện (SAH) là gì?",
+   "o": [
+    "Huyết khối xoang tĩnh mạch màng cứng",
+    "Vỡ phình động mạch hình túi (saccular aneurysm)",
+    "Tăng huyết áp ác tính đơn thuần",
+    "Thiếu yếu tố VIII bẩm sinh"
+   ],
+   "a": 1,
+   "e": "Ngoại trừ chấn thương đầu, vỡ phình động mạch hình túi là nguyên nhân thường gặp nhất của SAH.",
+   "ev": "Ngoại trừ chấn thương đầu, nguyên nhân phổ biến nhất của SAH là vỡ phình động mạch hình túi"
+  },
+  {
+   "q": "Ước tính tỷ lệ bệnh nhân SAH có nhiều phình mạch (multiple aneurysms) là bao nhiêu?",
+   "o": [
+    "Dưới 2%",
+    "Trên 80%",
+    "Khoảng 55%",
+    "Khoảng 20%"
+   ],
+   "a": 3,
+   "e": "Khoảng 20% bệnh nhân có nhiều phình động mạch, thường phân bố ở các vị trí đối xứng hai bên.",
+   "ev": "Khoảng 20% bệnh nhân có nhiều phình mạch, nhiều trường hợp ở các vị trí đối xứng hai bên."
+  },
+  {
+   "q": "Tỷ lệ tử vong đối với bệnh nhân SAH có thang điểm Hunt-Hess độ 4 và độ 5 có thể lên tới mức nào?",
+   "o": [
+    "Cao tới 60%",
+    "Khoảng 15%",
+    "Khoảng 5%",
+    "Không vượt quá 10%"
+   ],
+   "a": 0,
+   "e": "Trong khi Hunt-Hess độ 1 hiếm khi tử vong nếu phình mạch được điều trị, tỷ lệ tử vong ở độ 4 và độ 5 có thể cao tới 60%.",
+   "ev": "hiếm khi một bệnh nhân có Hunt-Hess độ 1 tử vong nếu phình động mạch được điều trị, nhưng tỷ lệ tử vong đối với bệnh nhân độ 4 và độ 5 có thể cao tới 60%."
+  },
+  {
+   "q": "Nhóm bệnh nhân nào có phình mạch chưa vỡ có thể hưởng lợi từ điều trị dự phòng do thời gian phơi nhiễm nguy cơ vỡ kéo dài?",
+   "o": [
+    "Bệnh nhân trẻ tuổi có phình mạch kích thước >10 mm",
+    "Bệnh nhân trên 85 tuổi có phình mạch <2 mm",
+    "Mọi bệnh nhân có phình mạch 1–2 mm bất kể tuổi tác",
+    "Chỉ những bệnh nhân có tiền sử đau nửa đầu có aura"
+   ],
+   "a": 0,
+   "e": "Bệnh nhân trẻ tuổi có phình mạch >10 mm chịu thời gian phơi nhiễm nguy cơ vỡ dài hơn nên có thể hưởng lợi từ điều trị dự phòng.",
+   "ev": "Do thời gian tiếp xúc với nguy cơ vỡ dài hơn, những bệnh nhân trẻ tuổi có phình mạch kích thước >10 mm có thể hưởng lợi từ điều trị dự phòng"
+  },
+  {
+   "q": "Nhận định nào đúng về phát hiện co thắt mạch các động mạch lớn bằng chụp mạch quy ước qua tia X sau SAH?",
+   "o": [
+    "Là phương pháp không xâm lấn hoàn toàn và không có biến chứng",
+    "Không thể phát hiện được co thắt các động mạch lớn",
+    "Phát hiện đáng tin cậy nhưng xâm lấn và tiềm ẩn nguy cơ đột quỵ cùng các biến chứng khác",
+    "Thay thế hoàn toàn việc chọc dịch não tủy tìm bilirubin"
+   ],
+   "a": 2,
+   "e": "Chụp mạch quy ước qua tia X phát hiện tin cậy co thắt mạch lớn nhưng mang tính xâm lấn và có nguy cơ gây đột quỵ hoặc biến chứng khác.",
+   "ev": "Co thắt mạch của các động mạch lớn có thể được phát hiện đáng tin cậy bằng chụp mạch quy ước qua tia X, nhưng thủ thuật này xâm lấn và tiềm ẩn nguy cơ đột quỵ cùng các biến chứng khác."
+  }
+ ],
+ "imgq": []
+}

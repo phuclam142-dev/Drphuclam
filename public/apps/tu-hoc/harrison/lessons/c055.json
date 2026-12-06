@@ -1,0 +1,98 @@
+{
+ "ch": 55,
+ "section": 2,
+ "title_vi": "Tăng urê huyết và các bất thường về nước tiểu",
+ "title_en": "Azotemia and Urinary Abnormalities",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân loại các hội chứng thận học chính, đánh giá tính đầy đủ của mẫu thu thập nước tiểu 24 giờ qua bài xuất creatinine và nhận diện nguyên nhân chính của suy thận cấp nội tại.",
+  "Hiểu hướng điều trị bảo tồn bệnh thận mạn và vai trò của dấu ấn sinh học niệu trong phát hiện hoại tử ống thận cấp (ATN) dưới lâm sàng."
+ ],
+ "read": [
+  {
+   "t": "Chức năng thận bình thường duy trì cân bằng nội môi qua nhiều quá trình tế bào; rối loạn các quá trình này tạo nên các dấu hiệu đặc hiệu giúp xếp vào một trong các hội chứng thận học chính và thu hẹp chẩn đoán phân biệt. Khi đánh giá nước tiểu 24 giờ, một người nam giới nặng 80 kg nên bài xuất khoảng ~1500 đến 2000 mg creatinine trong một mẫu thu thập đầy đủ."
+  },
+  {
+   "t": "Trong suy thận cấp nội tại, hoại tử ống thận cấp (ATN) do thiếu máu cục bộ và do độc chất chiếm ~90% các trường hợp; đo lường các dấu ấn sinh học niệu liên quan tổn thương ống thận là hướng đi đầy hứa hẹn để phát hiện ATN dưới lâm sàng và xác định nguyên nhân chính xác. Với bệnh thận tiến triển, điều trị cần hướng tới làm chậm tiến triển bệnh và xử trí triệu chứng phù, toan chuyển hóa, thiếu máu và tăng phosphat máu; các biến chứng mạch máu thận thường đòi hỏi chụp mạch máu để xác định."
+  }
+ ],
+ "points": [
+  {
+   "q": "Cách đánh giá một mẫu thu thập nước tiểu ở nam giới 80 kg có đầy đủ hay không dựa trên creatinine niệu?",
+   "a": "Một người nam giới nặng 80 kg nên bài xuất khoảng ~1500 đến 2000 mg creatinine trong một mẫu thu thập đầy đủ."
+  },
+  {
+   "q": "Nguyên nhân nào chiếm tỷ lệ áp đảo trong suy thận cấp nội tại và vai trò của dấu ấn sinh học niệu là gì?",
+   "a": "ATN do thiếu máu cục bộ và do độc chất chiếm ~90% các trường hợp suy thận cấp nội tại; dấu ấn sinh học niệu liên quan tổn thương ống thận giúp phát hiện ATN dưới lâm sàng và định hướng nguyên nhân."
+  },
+  {
+   "q": "Các mục tiêu điều trị chính ở bệnh nhân có tiến triển bệnh thận là gì?",
+   "a": "Làm chậm sự tiến triển của bệnh thận và điều trị triệu chứng cho phù, toan chuyển hóa, thiếu máu và tăng phosphat máu."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một nam giới nặng 80 kg nên bài xuất khoảng bao nhiêu creatinine trong một mẫu thu thập nước tiểu đầy đủ?",
+   "o": [
+    "500–800 mg",
+    "800–1200 mg",
+    "~1500 đến 2000 mg",
+    ">3000 mg"
+   ],
+   "a": 2,
+   "e": "Một nam giới nặng 80 kg bài xuất khoảng ~1500 đến 2000 mg creatinine trong mẫu thu thập đầy đủ.",
+   "ev": "Ví dụ, một người nam giới nặng 80-kg nên bài xuất khoảng ~1500 đến 2000 mg creatinine trong một mẫu thu thập \"đầy đủ\"."
+  },
+  {
+   "q": "ATN do thiếu máu cục bộ và do độc chất chiếm khoảng bao nhiêu phần trăm các trường hợp suy thận cấp nội tại?",
+   "o": [
+    "~90%",
+    "~50%",
+    "~70%",
+    "~25%"
+   ],
+   "a": 0,
+   "e": "ATN do thiếu máu cục bộ và do độc chất chiếm ~90% các trường hợp suy thận cấp nội tại.",
+   "ev": "ATN do thiếu máu cục bộ và do độc chất chiếm ~90% các trường hợp suy thận cấp nội tại."
+  },
+  {
+   "q": "Ý nghĩa tiềm năng của việc đo các dấu ấn sinh học niệu liên quan đến tổn thương ống thận là gì?",
+   "o": [
+    "Phát hiện ATN dưới lâm sàng và giúp chẩn đoán nguyên nhân chính xác của suy thận cấp",
+    "Thay thế hoàn toàn đo độ lọc cầu thận ở mọi bệnh nhân khỏe mạnh",
+    "Xác định cổ trướng không do tăng áp lực tĩnh mạch cửa",
+    "Chẩn đoán hội chứng Gilbert"
+   ],
+   "a": 0,
+   "e": "Dấu ấn sinh học niệu liên quan tổn thương ống thận là kỹ thuật đầy hứa hẹn để phát hiện ATN dưới lâm sàng và xác định nguyên nhân suy thận cấp.",
+   "ev": "Việc đo lường các dấu ấn sinh học niệu liên quan đến tổn thương ống thận là một kỹ thuật đầy hứa hẹn để phát hiện ATN dưới lâm sàng và/hoặc giúp chẩn đoán thêm nguyên nhân chính xác của suy thận cấp."
+  },
+  {
+   "q": "Điều trị triệu chứng ở bệnh nhân bệnh thận tiến triển bao gồm kiểm soát những rối loạn nào sau đây?",
+   "o": [
+    "Rối loạn chức năng sàn chậu và CFS",
+    "Vàng củng mạc và đau âm hộ",
+    "Hạ đường huyết và tăng natri máu đơn thuần",
+    "Phù, toan chuyển hóa, thiếu máu và tăng phosphat máu"
+   ],
+   "a": 3,
+   "e": "Điều trị hướng tới làm chậm tiến triển bệnh thận và điều trị triệu chứng cho phù, toan chuyển hóa, thiếu máu và tăng phosphat máu.",
+   "ev": "Điều trị nên hướng tới việc làm chậm sự tiến triển của bệnh thận và điều trị triệu chứng cho tình trạng phù, toan chuyển hóa, thiếu máu và tăng phosphat máu, như được thảo luận trong Chương 322."
+  },
+  {
+   "q": "Phương pháp nào thường cần thiết để xác định các biến chứng mạch máu thận?",
+   "o": [
+    "Soi bàng quang",
+    "Chụp mạch máu",
+    "Chọc dò dịch màng bụng",
+    "Xét nghiệm kháng thể kháng ty thể"
+   ],
+   "a": 1,
+   "e": "Các biến chứng mạch máu thận thường đòi hỏi chụp mạch máu để xác định.",
+   "ev": "Các biến chứng mạch máu này thường đòi hỏi chụp mạch máu để xác định và được thảo luận trong Chương 329."
+  }
+ ],
+ "imgq": []
+}

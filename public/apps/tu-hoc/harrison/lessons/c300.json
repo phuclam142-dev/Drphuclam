@@ -1,0 +1,98 @@
+{
+ "ch": 300,
+ "section": 7,
+ "title_vi": "Bệnh phổi nghề nghiệp và môi trường",
+ "title_en": "Occupational and Environmental Lung Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu tính chất đa yếu tố và tương tác giữa phơi nhiễm nghề nghiệp với hút thuốc lá, di truyền.",
+  "Nắm được dịch tễ bệnh bụi phổi công nhân than và chẩn đoán mô học bệnh beryli mạn tính (CBD)."
+ ],
+ "read": [
+  {
+   "t": "Bệnh phổi nghề nghiệp và môi trường khó phân biệt về mặt lâm sàng với bệnh phổi không do môi trường; nhiều bệnh có căn nguyên đa yếu tố (tương tác nghề nghiệp, thuốc lá, di truyền)."
+  },
+  {
+   "t": "Bệnh bụi phổi công nhân than thể đơn thuần gặp ở ~10% tổng số công nhân khai thác than và tới 50% thợ mỏ than antraxit làm việc >20 năm tại vỉa than."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ bệnh bụi phổi công nhân than thể đơn thuần trên X-quang?",
+   "a": "Gặp ở ~10% tổng số công nhân khai thác than và tới 50% thợ mỏ than antraxit có >20 năm làm việc tại vỉa than."
+  },
+  {
+   "q": "Thủ thuật đôi khi cần thiết để chẩn đoán mô học bệnh beryli mạn tính (CBD)?",
+   "a": "Nội soi phế quản để sinh thiết xuyên phế quản mô phổi."
+  },
+  {
+   "q": "Đặc điểm hình ảnh học của bệnh bụi phổi/bệnh hạt nghề nghiệp so với sarcoidosis?",
+   "a": "Các nốt dọc theo đường vách tương tự sarcoidosis nhưng bệnh lý hạch rốn phổi ít phổ biến hơn một chút."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tỷ lệ bệnh bụi phổi công nhân than thể đơn thuần phát hiện trên X-quang ở thợ mỏ than antraxit làm việc >20 năm tại vỉa than có thể lên tới bao nhiêu?",
+   "o": [
+    "Tới 50% (so với ~10% ở tổng số công nhân khai thác than)",
+    "Chỉ 0,5%",
+    "100% sau 1 tuần làm việc",
+    "Khoảng 2%"
+   ],
+   "a": 0,
+   "e": "Bệnh bụi phổi công nhân than thể đơn thuần gặp ở ~10% công nhân than nói chung và tới 50% thợ mỏ antraxit >20 năm.",
+   "ev": "thấy ở ~10% tổng số công nhân khai thác than và ở tới 50% thợ mỏ than antraxit có >20 năm làm việc tại vỉa than."
+  },
+  {
+   "q": "Để xác nhận chẩn đoán mô học bệnh beryli mạn tính (CBD), thủ thuật nào đôi khi cần được thực hiện?",
+   "o": [
+    "Nội soi phế quản sinh thiết xuyên phế quản mô phổi",
+    "Chọc hút dịch não tủy",
+    "Sinh thiết tủy xương",
+    "Nội soi đại tràng"
+   ],
+   "a": 0,
+   "e": "Đôi khi cần nội soi phế quản sinh thiết xuyên phế quản để tìm u hạt không hoại tử chẩn đoán CBD.",
+   "ev": "Đôi khi có thể cần phải nội soi phế quản để sinh thiết xuyên phế quản mô phổi nhằm chẩn đoán mô học (bệnh beryli mạn tính [CBD])."
+  },
+  {
+   "q": "So với bệnh sarcoidosis, đặc điểm chẩn đoán hình ảnh ngực của các bệnh phổi hạt nghề nghiệp (như CBD/bụi phổi) thường khác biệt nhẹ ở điểm nào?",
+   "o": [
+    "Không bao giờ có nốt dọc theo đường vách",
+    "Luôn có tràn khí màng phổi hai bên",
+    "Bệnh lý hạch rốn phổi ít phổ biến hơn một chút",
+    "Luôn tạo hang lớn ở đáy phổi"
+   ],
+   "a": 2,
+   "e": "Hình ảnh các nốt dọc theo đường vách tương tự sarcoidosis, ngoại trừ bệnh lý hạch rốn phổi ít phổ biến hơn một chút.",
+   "ev": "tương tự như của bệnh sarcoidosis (các nốt dọc theo các đường vách) ngoại trừ việc bệnh lý hạch rốn phổi ít phổ biến hơn một chút."
+  },
+  {
+   "q": "Công việc nào tạo nguy cơ cao mắc bệnh bụi phổi silic (silicosis) cấp/nặng do phơi nhiễm hàm lượng thạch anh cao (15–25%)?",
+   "o": [
+    "Chế biến thủy sản đông lạnh",
+    "Làm việc văn phòng sử dụng máy tính",
+    "May mặc vải cotton thông thường",
+    "Phun cát trong không gian hạn chế hoặc đào hầm qua đá giàu thạch anh"
+   ],
+   "a": 3,
+   "e": "Phun cát trong không gian kín và đào hầm qua đá chứa 15–25% thạch anh gây phơi nhiễm bụi silic nặng.",
+   "ev": "Những công nhân bị phơi nhiễm nặng do phun cát trong các không gian hạn chế, đào hầm qua đá có hàm lượng thạch anh cao (15–25%)"
+  },
+  {
+   "q": "Bệnh phổi nghề nghiệp và môi trường thường có căn nguyên như thế nào?",
+   "o": [
+    "Chỉ do yếu tố di truyền đơn gen 100%",
+    "Đa yếu tố, tương tác giữa phơi nhiễm nghề nghiệp với hút thuốc lá và nguy cơ di truyền",
+    "Không bao giờ liên quan đến hút thuốc lá",
+    "Luôn biểu hiện khác hoàn toàn về mặt lâm sàng so với bệnh không do môi trường"
+   ],
+   "a": 1,
+   "e": "Căn nguyên thường đa yếu tố do tương tác giữa phơi nhiễm môi trường, hút thuốc lá và cơ địa di truyền.",
+   "ev": "căn nguyên của nhiều bệnh có thể do đa yếu tố; các yếu tố nghề nghiệp và môi trường có thể tương tác với các yếu tố khác (chẳng hạn như hút thuốc lá và nguy cơ di truyền)."
+  }
+ ],
+ "imgq": []
+}

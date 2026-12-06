@@ -1,0 +1,102 @@
+{
+ "ch": 263,
+ "section": 6,
+ "title_vi": "Cơn bão điện học và nhanh thất liên tục",
+ "title_en": "Electrical Storm and Incessant Ventricular Tachycardia",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm định nghĩa cơn bão điện học và tiên lượng nặng nề khi bệnh nhân bị ICD sốc điện.",
+  "Hiểu hiệu quả của tạo nhịp vượt tần số cắt cơn, vai trò thuốc chống loạn nhịp, triệt đốt qua ống thông và sinh thiết nội mạc cơ tim."
+ ],
+ "read": [
+  {
+   "t": "Cơn bão điện học (hay bão nhanh thất) được định nghĩa là sự xuất hiện từ ba đợt VT hoặc VF trở lên trong vòng 24 giờ. Đây là tình trạng cấp cứu tim mạch có thể nhanh chóng gây tử vong nếu không được nhận biết kịp thời và can thiệp nhanh chóng."
+  },
+  {
+   "t": "Các rối loạn nhịp tự phát được chuyển nhịp bằng một cú sốc ICD liên quan đến tăng nguy cơ tử vong và tái nhập viện ở bệnh nhân suy giảm chức năng tâm thất. Tạo nhịp vượt tần số cắt cơn nhanh chấm dứt hiệu quả >70% các đợt VT; cần phối hợp thuốc chống loạn nhịp, triệt đốt qua ống thông và cân nhắc sinh thiết nội mạc cơ tim khi nghi ngờ viêm cơ tim."
+  }
+ ],
+ "points": [
+  {
+   "q": "Định nghĩa cơn bão điện học (electrical storm) là gì?",
+   "a": "Là sự xuất hiện của từ ba đợt nhanh thất (VT) hoặc rung thất (VF) trở lên trong vòng 24 giờ cần can thiệp để chấm dứt."
+  },
+  {
+   "q": "Ý nghĩa tiên lượng khi bệnh nhân có suy giảm chức năng tâm thất phải nhận một cú sốc từ ICD?",
+   "a": "Các rối loạn nhịp tự phát được chuyển nhịp bằng cú sốc ICD có liên quan đến tăng nguy cơ tử vong và tái nhập viện sau đó."
+  },
+  {
+   "q": "Hiệu quả của tạo nhịp vượt tần số cắt cơn nhanh (ATP) đối với các đợt VT?",
+   "a": "Các nghiên cứu cho thấy tạo nhịp vượt tần số cắt cơn nhanh chấm dứt hiệu quả >70% các đợt VT, ngay cả khi VT có tần số rất nhanh."
+  },
+  {
+   "q": "Vai trò của sinh thiết nội mạc cơ tim trong bão điện học nghi ngờ nguyên nhân viêm?",
+   "a": "Nên xem xét để xác định các bệnh cơ tim do viêm mới khởi phát có thể cần điều trị chống viêm khẩn cấp."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Cơn bão điện học (electrical storm) được định nghĩa như thế nào?",
+   "o": [
+    "Xuất hiện từ ba đợt VT hoặc VF trở lên trong vòng 24 giờ",
+    "Xuất hiện từ hai đợt ngoại tâm thu nhĩ trong 1 giờ",
+    "Một đợt nhịp nhanh xoang kéo dài 30 phút",
+    "Mất đồng bộ nhĩ-thất thoáng qua trong khi ngủ"
+   ],
+   "a": 0,
+   "e": "Cơn bão điện học đề cập đến sự xuất hiện của từ ba đợt VT hoặc rung thất (VF) trở lên trong vòng 24 giờ.",
+   "ev": "Cơn bão điện học (electrical storm) hay bão nhanh thất (ventricular tachycardia - VT storm) đề cập đến sự xuất hiện của từ ba đợt VT hoặc rung thất (ventricular fibrillation - VF) trở lên trong vòng 24"
+  },
+  {
+   "q": "Theo các nghiên cứu, tạo nhịp vượt tần số cắt cơn nhanh chấm dứt hiệu quả khoảng bao nhiêu phần trăm các đợt VT?",
+   "o": [
+    ">70% các đợt VT",
+    "Khoảng 35%",
+    "Khoảng 15%",
+    "100% các đợt rung thất"
+   ],
+   "a": 0,
+   "e": "Tạo nhịp vượt tần số cắt cơn nhanh chấm dứt hiệu quả >70% các đợt VT, ngay cả khi VT có tần số rất nhanh.",
+   "ev": "Các nghiên cứu đã chỉ ra rằng tạo nhịp vượt tần số cắt cơn nhanh chấm dứt hiệu quả >70% các đợt VT, ngay cả khi VT có tần số rất nhanh."
+  },
+  {
+   "q": "Ở bệnh nhân suy giảm chức năng tâm thất, các rối loạn nhịp tim tự phát được ICD chuyển nhịp bằng một cú sốc có ý nghĩa tiên lượng gì?",
+   "o": [
+    "Giúp loại bỏ hoàn toàn nguy cơ suy tim về sau",
+    "Là biểu hiện lành tính không cần đánh giá thêm",
+    "Chứng tỏ máy ICD đã hết tác dụng chống loạn nhịp",
+    "Liên quan đến tăng nguy cơ tử vong và tái nhập viện sau đó"
+   ],
+   "a": 3,
+   "e": "Các rối loạn nhịp tự phát được chuyển nhịp bằng một cú sốc có liên quan đến việc tăng nguy cơ tử vong và tái nhập viện sau đó ở bệnh nhân suy giảm chức năng tâm thất.",
+   "ev": "Các rối loạn nhịp tim tự phát, đặc biệt là các rối loạn được chuyển nhịp bằng một cú sốc, có liên quan đến việc tăng nguy cơ tử vong và tái nhập viện sau đó ở những bệnh nhân có suy giảm chức năng tâm thất."
+  },
+  {
+   "q": "Khi máy ICD phát liệu pháp thích hợp cho VT hoặc VF và có các đợt tái phát có triệu chứng, hướng xử trí tiếp theo là gì?",
+   "o": [
+    "Tắt hoàn toàn chức năng phát hiện nhịp nhanh của ICD",
+    "Chỉ dùng thuốc lợi tiểu đơn thuần",
+    "Xem xét điều trị giảm các đợt tiếp theo bằng thuốc chống loạn nhịp hoặc triệt đốt bằng ống thông",
+    "Ngừng mọi thuốc chẹn beta đang dùng"
+   ],
+   "a": 2,
+   "e": "Nếu liệu pháp từ ICD là thích hợp, cần xem xét giảm các đợt tái phát bằng liệu pháp thuốc chống loạn nhịp hoặc triệt đốt bằng ống thông.",
+   "ev": "Nếu liệu pháp từ ICD là thích hợp cho VT hoặc VF, cần xem xét liệu có cần điều trị để giảm các đợt tiếp theo bằng liệu pháp thuốc chống loạn nhịp hoặc triệt đốt bằng ống thông hay không."
+  },
+  {
+   "q": "Vì sao cơn bão điện học là mối quan tâm đặc biệt đối với các bác sĩ nội khoa dù không phổ biến trong cộng đồng?",
+   "o": [
+    "Vì chỉ xảy ra ở trẻ sơ sinh",
+    "Vì diễn tiến nhanh chóng dẫn đến tử vong cho bệnh nhân nếu không được điều trị",
+    "Vì luôn tự khỏi hoàn toàn sau 24 giờ nghỉ ngơi",
+    "Vì không đáp ứng với bất kỳ thuốc hay thủ thuật nào"
+   ],
+   "a": 1,
+   "e": "Dù không phổ biến trong cộng đồng nói chung, bão điện học diễn tiến nhanh chóng dẫn đến tử vong nếu không được điều trị nên cần nhận biết và can thiệp kịp thời.",
+   "ev": "Mặc dù rối loạn này không phổ biến trong cộng đồng nói chung, nhưng nó là mối quan tâm lớn đối với các bác sĩ nội khoa vì diễn tiến nhanh chóng dẫn đến tử vong cho bệnh nhân nếu không được điều trị."
+  }
+ ],
+ "imgq": []
+}

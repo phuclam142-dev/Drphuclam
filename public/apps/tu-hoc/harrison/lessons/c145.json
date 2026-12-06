@@ -1,0 +1,98 @@
+{
+ "ch": 145,
+ "section": 5,
+ "title_vi": "Áp xe não và Tụ mủ",
+ "title_en": "Brain Abscess and Empyema",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt áp xe não với giai đoạn viêm não (cerebritis) và nhận diện đặc điểm đau đầu cùng căn nguyên vi khuẩn thường gặp.",
+  "Trình bày nguyên tắc điều trị tối ưu áp xe não, cách ngừng thuốc chống co giật dựa trên EEG và đánh giá đi kèm ở bệnh sán dây lợn thần kinh."
+ ],
+ "read": [
+  {
+   "t": "Áp xe não là tình trạng nhiễm trùng mủ khu trú trong nhu mô não, thường được bao bọc bởi một vỏ có mạch máu nuôi; giai đoạn áp xe chưa tạo vỏ được gọi là viêm não (cerebritis). Về căn nguyên vi khuẩn, nhóm liên cầu viridans (cùng các vi khuẩn kỵ khí, hiếu khí) chiếm tới 40%, bên cạnh Enterobacteriaceae như Proteus, Escherichia coli và Klebsiella; nhiễm trùng răng có liên quan đến khoảng 2% ca áp xe não (và có thể giải thích nhiều ca không rõ nguyên nhân)."
+  },
+  {
+   "t": "Đau đầu trong áp xe não thường âm ỉ, liên tục, khu trú nửa đầu hoặc toàn thể, tăng dần cường độ và kháng trị. Điều trị tối ưu đòi hỏi phối hợp kháng sinh đường tiêm liều cao với dẫn lưu phẫu thuật thần kinh. Khi theo dõi sau điều trị, nếu điện não đồ (EEG) bình thường, có thể giảm liều từ từ để ngừng thuốc chống co giật kèm theo dõi sát và kiểm tra lại EEG; riêng bệnh nhân nghi ngờ sán dây lợn thần kinh cần được khám đáy mắt."
+  }
+ ],
+ "points": [
+  {
+   "q": "Sự khác biệt giữa áp xe não (brain abscess) và viêm não (cerebritis) về mặt giải phẫu bệnh là gì?",
+   "a": "Áp xe não là nhiễm trùng mủ khu trú trong nhu mô não được bao bọc bởi vỏ có mạch máu nuôi, còn cerebritis là thuật ngữ mô tả áp xe não chưa tạo vỏ."
+  },
+  {
+   "q": "Tác nhân vi khuẩn và nguồn nhiễm từ răng đóng góp như thế nào trong áp xe não?",
+   "a": "Nhóm viridans chiếm 40% (cùng kỵ khí, hiếu khí và Enterobacteriaceae như Proteus, E. coli, Klebsiella); nhiễm trùng răng liên quan đến ~2% áp xe não."
+  },
+  {
+   "q": "Chiến lược điều trị tối ưu cho áp xe não và tiêu chuẩn ngừng thuốc chống co giật là gì?",
+   "a": "Phối hợp kháng sinh đường tiêm liều cao và dẫn lưu phẫu thuật thần kinh; nếu EEG bình thường có thể giảm liều từ từ ngừng thuốc chống co giật, theo dõi sát và làm lại EEG sau ngừng thuốc."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Thuật ngữ 'viêm não' (cerebritis) trong bệnh học áp xe não dùng để chỉ giai đoạn nào?",
+   "o": [
+    "Áp xe đã vôi hóa hoàn toàn trong nhu mô não",
+    "Viêm màng não mạn tính thứ phát sau vỡ áp xe",
+    "Tụ mủ ngoài màng cứng lan xuống tủy sống",
+    "Một áp xe não chưa hình thành vỏ bao bọc"
+   ],
+   "a": 3,
+   "e": "Cerebritis dùng để mô tả giai đoạn sớm của áp xe não khi ổ nhiễm trùng nhu mô chưa tạo vỏ có mạch máu nuôi.",
+   "ev": "Thuật ngữ viêm não (cerebritis) thường được dùng để mô tả một áp xe não chưa tạo vỏ."
+  },
+  {
+   "q": "Tỷ lệ liên cầu nhóm viridans và mối liên quan với nhiễm trùng răng trong áp xe não lần lượt là bao nhiêu?",
+   "o": [
+    "Nhóm viridans 10%; nhiễm trùng răng ~20%",
+    "Nhóm viridans 75%; nhiễm trùng răng ~15%",
+    "Nhóm viridans 40%; nhiễm trùng răng ~2%",
+    "Nhóm viridans 25%; nhiễm trùng răng ~10%"
+   ],
+   "a": 2,
+   "e": "Liên cầu nhóm viridans chiếm khoảng 40% căn nguyên áp xe não, và nhiễm trùng răng liên quan đến ~2% trường hợp.",
+   "ev": "(kỵ khí, hiếu khí và nhóm viridans [40%]), Enterobacteriaceae (Proteus spp., Escherichia coli sp., Klebsiella spp. || Nhiễm trùng răng có liên quan đến ~2% áp xe não, mặc dù người ta thường cho rằng nhiều áp xe \"không rõ nguyên nhân\" thực chất là do nhiễm trùng răng."
+  },
+  {
+   "q": "Đặc điểm cơn đau đầu điển hình ở bệnh nhân áp xe não là gì?",
+   "o": [
+    "Đau âm ỉ, liên tục, nửa đầu hoặc toàn thể, ngày càng dữ dội và kháng trị",
+    "Đau chói đột ngột đạt cực đại trong vài giây rồi tự hết",
+    "Chỉ đau khu trú vùng chẩm khi xoay cổ",
+    "Đau thoáng qua đáp ứng hoàn toàn với thuốc giảm đau thông thường"
+   ],
+   "a": 0,
+   "e": "Đau đầu do áp xe não thường âm ỉ, liên tục, nửa đầu hoặc toàn thể, tiến triển ngày càng dữ dội và kém đáp ứng điều trị.",
+   "ev": "Đau đầu thường được mô tả là cảm giác đau âm ỉ, liên tục, nửa đầu hoặc toàn thể, và ngày càng trở nên dữ dội hơn cũng như kháng trị với điều trị."
+  },
+  {
+   "q": "Phác đồ điều trị tối ưu đối với áp xe não là gì?",
+   "o": [
+    "Kết hợp kháng sinh đường tiêm liều cao và dẫn lưu phẫu thuật thần kinh",
+    "Chỉ dùng kháng sinh đường uống kéo dài 6 tuần",
+    "Corticosteroid liều cao đơn trị liệu để làm tiêu vỏ áp xe",
+    "Dẫn lưu phẫu thuật thần kinh đơn thuần không cần kháng sinh"
+   ],
+   "a": 0,
+   "e": "Điều trị tối ưu cho áp xe não là phối hợp kháng sinh đường tiêm liều cao với dẫn lưu phẫu thuật thần kinh.",
+   "ev": "Điều trị tối ưu cho áp xe não bao gồm sự kết hợp giữa kháng sinh đường tiêm liều cao và dẫn lưu phẫu thuật thần kinh."
+  },
+  {
+   "q": "Khi nào có thể cân nhắc giảm liều để ngừng thuốc chống co giật ở bệnh nhân áp xe não?",
+   "o": [
+    "Ngay sau khi hạ sốt được 48 giờ",
+    "Nếu EEG bình thường, giảm liều từ từ kèm theo dõi sát và làm lại EEG sau ngừng thuốc",
+    "Sau đúng 7 ngày điều trị kháng sinh đường tĩnh mạch",
+    "Không bao giờ được ngừng thuốc chống co giật suốt đời"
+   ],
+   "a": 1,
+   "e": "Nếu điện não đồ (EEG) bình thường, có thể giảm liều từ từ để ngừng thuốc chống co giật, đồng thời theo dõi sát và làm lại EEG sau khi đã ngừng thuốc.",
+   "ev": "Nếu EEG bình thường, có thể giảm liều từ từ để ngừng thuốc chống co giật, kèm theo theo dõi sát và làm lại EEG sau khi đã ngừng thuốc."
+  }
+ ],
+ "imgq": []
+}

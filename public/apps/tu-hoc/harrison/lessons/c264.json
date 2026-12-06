@@ -1,0 +1,102 @@
+{
+ "ch": 264,
+ "section": 6,
+ "title_vi": "Suy tim: Sinh lý bệnh và Chẩn đoán",
+ "title_en": "Heart Failure: Pathophysiology and Diagnosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày định nghĩa, phân loại theo phân suất tống máu (HFrEF, HFmrEF, HFpEF) và tiên lượng của hội chứng suy tim.",
+  "Phân tích giá trị các dấu hiệu lâm sàng và cận lâm sàng cơ bản (nghiệm pháp bụng - tĩnh mạch cảnh, ECG, thiếu máu mạn tính) trong chẩn đoán suy tim."
+ ],
+ "read": [
+  {
+   "t": "Suy tim (HF) là con đường chung cuối cùng của hầu hết các bệnh tim mạch mạn tính như tăng huyết áp, bệnh động mạch vành và bệnh van tim. Trong chăm sóc ban đầu, tỷ lệ sống sót sau 5 năm sau chẩn đoán suy tim khoảng 50%, còn ở bệnh nhân suy tim nặng, tỷ lệ tử vong sau 1 năm có thể lên tới 40% và nguy cơ tử vong tăng lên sau mỗi lần nhập viện."
+  },
+  {
+   "t": "Phân loại dựa trên phân suất tống máu gồm HFrEF, HFmrEF và HFpEF giúp phản ánh sự khác biệt về nhân khẩu học, bệnh đồng mắc và đáp ứng điều trị. Trên lâm sàng, nghiệm pháp bụng - tĩnh mạch cảnh dương tính gợi ý áp lực đổ đầy tim trái tăng cao; không có dạng ECG đặc hiệu nào chẩn đoán suy tim nhưng ECG giúp phát hiện bệnh tim nền (như phì đại thất trái, giãn nhĩ trái)."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tiên lượng sống sót 5 năm và tử vong 1 năm ở bệnh nhân suy tim là bao nhiêu?",
+   "a": "Trong chăm sóc ban đầu, tỷ lệ sống sót sau 5 năm nói chung sau chẩn đoán suy tim khoảng 50%; ở bệnh nhân suy tim nặng, tỷ lệ tử vong sau 1 năm có thể lên tới 40%, và nguy cơ tử vong tăng thêm với mỗi lần nhập viện tiếp theo."
+  },
+  {
+   "q": "Ý nghĩa của nghiệm pháp bụng - tĩnh mạch cảnh trong thăm khám suy tim là gì?",
+   "a": "Nghiệm pháp được định nghĩa là sự gia tăng áp lực nhĩ phải trong 10 giây ép chặt vào giữa bụng, tiếp theo là giảm đột ngột khi giải phóng áp lực; dấu hiệu này gợi ý áp lực đổ đầy bên tim trái tăng cao."
+  },
+  {
+   "q": "Khi nào thiếu máu mạn tính có thể gây suy tim cung lượng cao (high-output)?",
+   "a": "Thiếu máu mạn tính liên quan đến cung lượng tim (CO) cao khi nồng độ hemoglobin giảm đáng kể, ví dụ xuống mức ≤8 g/dL, do giãn tiểu động mạch và giảm độ nhớt máu làm giảm sức cản mạch hệ thống (SVR)."
+  },
+  {
+   "q": "Vai trò của điện tâm đồ (ECG) trong chẩn đoán suy tim là gì?",
+   "a": "Không có dạng ECG cụ thể nào giúp chẩn đoán xác định suy tim, nhưng ECG cung cấp thông tin quan trọng về bệnh tim tiềm ẩn như phì đại thất trái hoặc giãn nhĩ trái."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ở những bệnh nhân suy tim nặng, tỷ lệ tử vong sau 1 năm có thể lên tới mức nào?",
+   "o": [
+    "10%",
+    "40%",
+    "25%",
+    "65%"
+   ],
+   "a": 1,
+   "e": "Suy tim nặng có tiên lượng rất xấu với tỷ lệ tử vong sau 1 năm có thể lên tới 40%, bên cạnh tỷ lệ sống sót chung sau 5 năm khoảng 50%.",
+   "ev": "Đối với những bệnh nhân suy tim nặng, tỷ lệ tử vong sau 1 năm có thể lên tới 40%."
+  },
+  {
+   "q": "Trong thăm khám lâm sàng suy tim, nghiệm pháp bụng - tĩnh mạch cảnh được thực hiện bằng cách ép chặt vào giữa bụng trong thời gian bao lâu?",
+   "o": [
+    "10 giây",
+    "5 giây",
+    "30 giây",
+    "60 giây"
+   ],
+   "a": 0,
+   "e": "Nghiệm pháp bụng - tĩnh mạch cảnh dương tính khi áp lực nhĩ phải tăng trong 10 giây ép chặt giữa bụng và giảm đột ngột khi thả tay, gợi ý áp lực đổ đầy tim trái tăng cao.",
+   "ev": "Nghiệm pháp bụng - tĩnh mạch cảnh, được định nghĩa là sự gia tăng áp lực nhĩ phải trong 10 giây ép chặt vào giữa bụng, tiếp theo là sự giảm đột ngột khi giải phóng áp lực, gợi ý áp lực đổ đầy bên tim trái tăng cao."
+  },
+  {
+   "q": "Thiếu máu mạn tính liên quan đến cung lượng tim (CO) cao thường xảy ra khi nồng độ hemoglobin giảm xuống ngưỡng nào?",
+   "o": [
+    "≤12 g/dL",
+    "≤10 g/dL",
+    "≤5 g/dL",
+    "≤8 g/dL"
+   ],
+   "a": 3,
+   "e": "Khi hemoglobin giảm xuống mức ≤8 g/dL, sự giãn tiểu động mạch và giảm độ nhớt máu làm giảm SVR, dẫn đến tăng cung lượng tim.",
+   "ev": "Ví dụ, thiếu máu mạn tính có liên quan đến CO cao khi hemoglobin giảm đáng kể, ví dụ, xuống mức ≤8 g/dL."
+  },
+  {
+   "q": "Nhận định nào sau đây đúng nhất về giá trị của điện tâm đồ (ECG) trong suy tim?",
+   "o": [
+    "Sóng T đảo sâu ở V1–V4 là tiêu chuẩn vàng chẩn đoán HFrEF",
+    "ECG bình thường giúp loại trừ hoàn toàn suy tim do tăng huyết áp",
+    "Không có dạng ECG cụ thể nào giúp chẩn đoán suy tim, nhưng ECG gợi ý bệnh tim tiềm ẩn",
+    "Phì đại thất trái trên ECG chỉ gặp trong bệnh tim bẩm sinh"
+   ],
+   "a": 2,
+   "e": "ECG không có mẫu đặc hiệu chẩn đoán suy tim nhưng giúp phát hiện bệnh nền như phì đại thất trái hoặc giãn nhĩ trái.",
+   "ev": "Không có dạng điện tâm đồ (ECG) cụ thể nào giúp chẩn đoán suy tim. Thay vào đó, ECG có thể cung cấp thông tin quan trọng liên quan đến sự hiện diện của bệnh tim tiềm ẩn."
+  },
+  {
+   "q": "Tại Hoa Kỳ, tỷ lệ giấy chứng tử có ghi suy tim là khoảng bao nhiêu?",
+   "o": [
+    "Một trong tám trường hợp tử vong",
+    "Một trong mười lăm trường hợp tử vong",
+    "Một trong hai mươi trường hợp tử vong",
+    "Một trong ba trường hợp tử vong"
+   ],
+   "a": 0,
+   "e": "Suy tim là gánh nặng tử vong lớn tại Hoa Kỳ với khoảng 1/8 trường hợp tử vong có ghi suy tim trên giấy chứng tử.",
+   "ev": "Tại Hoa Kỳ, một trong tám trường hợp tử vong có ghi suy tim trên giấy chứng tử."
+  }
+ ],
+ "imgq": []
+}

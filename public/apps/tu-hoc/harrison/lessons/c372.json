@@ -1,0 +1,102 @@
+{
+ "ch": 372,
+ "section": 11,
+ "title_vi": "Xơ cứng bì toàn thể và các rối loạn liên quan",
+ "title_en": "Systemic Sclerosis (Scleroderma) and Related Disorders",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận diện hai dạng tổn thương phổi chính gây tử vong hàng đầu trong xơ cứng bì toàn thể (SSc), ngưỡng siêu âm gợi ý tăng áp động mạch phổi (PAH) và mối liên quan của kháng thể kháng topoisomerase I.",
+  "Nêu yếu tố kích hoạt mới từ liệu pháp ung thư (thuốc ức chế điểm kiểm soát miễn dịch), khuyến cáo theo dõi huyết áp sớm và vai trò của bosentan trong loét đầu ngón."
+ ],
+ "read": [
+  {
+   "t": "Xơ cứng bì toàn thể (SSc) là một bệnh hiếm (orphan disease) chưa rõ căn nguyên, diễn tiến mạn tính, thường tiến triển và gây tỷ lệ tàn phế, tử vong đáng kể. Gần đây, các chất ức chế điểm kiểm soát miễn dịch như thuốc ức chế PD-1 dùng trong điều trị ung thư đã được ghi nhận là yếu tố kích hoạt các bệnh tương tự SSc. Trong bệnh cảnh SSc, bệnh nhân có nguy cơ cao ở giai đoạn sớm cần được hướng dẫn theo dõi huyết áp hàng ngày và hiểu biết về các biến chứng tiềm ẩn để phối hợp cùng bác sĩ."
+  },
+  {
+   "t": "Hai dạng tổn thương phổi chính trong SSc là bệnh phổi mô kẽ (ILD) và bệnh mạch máu phổi; chúng thường gặp và cùng nhau chiếm phần lớn các trường hợp tử vong liên quan đến SSc. Về mặt huyết thanh học, kháng thể kháng topoisomerase I có liên quan đến tăng nguy cơ ILD và kết cục xấu. Khi tầm soát tăng áp động mạch phổi (PAH), áp lực tâm thu động mạch phổi ước tính >40 mmHg khi nghỉ ngơi hoặc vận tốc dòng phụt hở van ba lá >3 m/s là dấu hiệu gợi ý PAH. Ngoài ra, ở bệnh nhân có loét thiếu máu cục bộ đầu ngón, thuốc đối vận thụ thể endothelin-1 bosentan được sử dụng trong điều trị."
+  }
+ ],
+ "points": [
+  {
+   "q": "Hai dạng tổn thương phổi chính nào chiếm phần lớn tử vong liên quan đến SSc?",
+   "a": "Bệnh phổi mô kẽ (ILD) và bệnh mạch máu phổi."
+  },
+  {
+   "q": "Ngưỡng thông số siêu âm tim khi nghỉ ngơi gợi ý tăng áp động mạch phổi (PAH) trong SSc là gì?",
+   "a": "Áp lực tâm thu động mạch phổi ước tính >40 mmHg khi nghỉ ngơi hoặc vận tốc dòng phụt hở van ba lá >3 m/s."
+  },
+  {
+   "q": "Kháng thể kháng topoisomerase I có ý nghĩa tiên lượng gì trong SSc?",
+   "a": "Liên quan đến tăng nguy cơ bệnh phổi mô kẽ (ILD) và kết cục xấu."
+  },
+  {
+   "q": "Các khuyến cáo theo dõi ở SSc giai đoạn sớm và điều trị loét đầu ngón bao gồm những gì?",
+   "a": "Bệnh nhân nguy cơ cao mắc SSc giai đoạn sớm nên theo dõi huyết áp hàng ngày; ở người bệnh có loét thiếu máu cục bộ đầu ngón, sử dụng thuốc đối vận thụ thể endothelin-1 bosentan."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nhóm thuốc điều trị ung thư nào gần đây được liên quan như yếu tố kích hoạt các bệnh tương tự xơ cứng bì toàn thể (SSc)?",
+   "o": [
+    "Thuốc đối vận thụ thể endothelin-1",
+    "Thuốc ức chế men chuyển (ACEi)",
+    "Các chất ức chế điểm kiểm soát miễn dịch (như thuốc ức chế PD-1)",
+    "Kháng sinh nhóm penicillin phổ rộng"
+   ],
+   "a": 2,
+   "e": "Các chất ức chế điểm kiểm soát miễn dịch, ví dụ thuốc ức chế PD-1 dùng trong điều trị ung thư, đã được ghi nhận kích hoạt các bệnh tương tự SSc.",
+   "ev": "Gần đây nhất, các chất ức chế điểm kiểm soát miễn dịch, chẳng hạn như các thuốc ức chế PD-1 được sử dụng trong điều trị ung thư, đã được liên quan như những yếu tố kích hoạt các bệnh tương tự SSc."
+  },
+  {
+   "q": "Hai dạng tổn thương phổi chính nào thường gặp và cùng nhau chiếm phần lớn các trường hợp tử vong liên quan đến SSc?",
+   "o": [
+    "Bệnh phổi mô kẽ (ILD) và bệnh mạch máu phổi",
+    "Tràn khí màng phổi tự phát và áp xe phổi",
+    "Hen phế quản và giãn phế quản bẩm sinh",
+    "Viêm phổi thùy do phế cầu và lao kê"
+   ],
+   "a": 0,
+   "e": "Bệnh phổi mô kẽ (ILD) và bệnh mạch máu phổi là hai dạng tổn thương phổi chính trong SSc và chiếm đa số các ca tử vong liên quan đến SSc.",
+   "ev": "ĐẶC ĐIỂM Ở PHỔI (PULMONARY FEATURES) Hai dạng tổn thương phổi chính trong SSc, ILD và bệnh mạch máu phổi, là thường gặp và cùng nhau chiếm phần lớn các trường hợp tử vong liên quan đến SSc."
+  },
+  {
+   "q": "Thông số nào sau đây trên đánh giá không xâm lấn gợi ý tình trạng tăng áp động mạch phổi (PAH) ở bệnh nhân SSc?",
+   "o": [
+    "Vận tốc dòng phụt hở van ba lá >1 m/s khi gắng sức nhẹ",
+    "Áp lực tâm thu động mạch phổi ước tính <20 mmHg và vận tốc dòng phụt hở van ba lá <1,5 m/s",
+    "Áp lực tâm thu động mạch phổi ước tính >15 mmHg và không có hở van ba lá",
+    "Áp lực tâm thu động mạch phổi ước tính >40 mmHg khi nghỉ ngơi hoặc vận tốc dòng phụt hở van ba lá >3 m/s"
+   ],
+   "a": 3,
+   "e": "Áp lực tâm thu động mạch phổi ước tính >40 mmHg khi nghỉ ngơi hoặc vận tốc dòng phụt hở van ba lá >3 m/s gợi ý PAH.",
+   "ev": "Áp lực tâm thu động mạch phổi ước tính >40 mmHg khi nghỉ ngơi hoặc vận tốc dòng phụt hở van ba lá >3 m/s gợi ý PAH."
+  },
+  {
+   "q": "Sự hiện diện của tự kháng thể nào sau đây ở bệnh nhân SSc liên quan đến tăng nguy cơ ILD và kết cục xấu?",
+   "o": [
+    "Kháng thể kháng calponin-3",
+    "Kháng thể kháng topoisomerase I",
+    "Kháng thể kháng Smith (anti-Sm)",
+    "Kháng thể IgG kháng domain V của β2GPI"
+   ],
+   "a": 1,
+   "e": "Kháng thể kháng topoisomerase I gắn liền với tăng nguy cơ phát triển ILD và tiên lượng xấu ở bệnh nhân SSc.",
+   "ev": "Kháng thể kháng topoisomerase I có liên quan đến tăng nguy cơ ILD và kết cục xấu."
+  },
+  {
+   "q": "Khuyến cáo quản lý nào đúng đối với bệnh nhân SSc giai đoạn sớm có nguy cơ cao và bệnh nhân có loét thiếu máu cục bộ đầu ngón?",
+   "o": [
+    "Theo dõi huyết áp hàng ngày ở người nguy cơ cao SSc sớm; cân nhắc thuốc đối vận thụ thể endothelin-1 bosentan cho loét thiếu máu cục bộ đầu ngón",
+    "Chỉ đo huyết áp mỗi năm một lần; dùng thuốc ức chế PD-1 cho loét đầu ngón",
+    "Tránh hoàn toàn việc giáo dục bệnh nhân về biến chứng; chỉ dùng nước mắt nhân tạo",
+    "Dùng corticosteroid liều rất cao kéo dài làm nền tảng cho mọi ca SSc sớm"
+   ],
+   "a": 0,
+   "e": "Bệnh nhân nguy cơ cao mắc SSc giai đoạn sớm nên theo dõi huyết áp hàng ngày; với loét thiếu máu cục bộ đầu ngón, sử dụng thuốc đối vận thụ thể endothelin-1 bosentan.",
+   "ev": "Bệnh nhân có nguy cơ cao mắc SSc giai đoạn sớm nên theo dõi huyết áp hàng ngày. || Ở những người bệnh có loét thiếu máu cục bộ đầu ngón, thuốc đối vận thụ thể endothelin-1 bosentan làm"
+  }
+ ],
+ "imgq": []
+}

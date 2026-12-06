@@ -1,0 +1,116 @@
+{
+ "ch": 453,
+ "section": 13,
+ "title_vi": "Bệnh tủy sống",
+ "title_en": "Diseases of the Spinal Cord",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết tính chất cấp cứu tối khẩn của bệnh tủy sống và phân biệt bệnh tủy chèn ép (do u, áp xe ngoài màng cứng, thoái hóa cột sống cổ) với không chèn ép.",
+  "Nắm được phương pháp chẩn đoán và xử trí các nguyên nhân đặc hiệu (NMO, HTLV-1, bệnh tủy thần kinh tuyến thượng thận) cũng như dự phòng thuyên tắc huyết khối tĩnh mạch ở bệnh nhân tổn thương tủy cấp."
+ ],
+ "read": [
+  {
+   "t": "Các bệnh lý tủy sống có thể gây liệt tứ chi hoặc liệt hai chi dưới nặng nề nhưng nhiều bệnh có thể hồi phục nếu nhận biết và điều trị sớm, do đó nằm trong số những cấp cứu thần kinh tối khẩn cấp nhất; khi nghi ngờ chèn ép tủy sống, cần chụp chẩn đoán hình ảnh kịp thời."
+  },
+  {
+   "t": "Bệnh lý tủy do thoái hóa cột sống cổ luôn phải được cân nhắc khi có bệnh tủy cổ tiến triển, dị cảm tay chân hoặc teo cơ bàn tay. Ngoài ra cần lưu ý áp xe ngoài màng cứng, tụ máu ngoài màng cứng (liên quan chống đông, chấn thương, u), NMO, HTLV-1 và bệnh tủy thần kinh tuyến thượng thận (tăng acid béo chuỗi rất dài). Bệnh nhân tổn thương tủy cấp cần dự phòng huyết khối bằng nén bắp chân và heparin trọng lượng phân tử thấp."
+  }
+ ],
+ "points": [
+  {
+   "q": "Vì sao bệnh lý tủy sống được xem là một trong những cấp cứu thần kinh tối khẩn cấp nhất?",
+   "a": "Tổn thương dễ gây tàn phế nặng nề (liệt tứ chi/hai chi dưới, rối loạn cảm giác), nhưng nhiều nguyên nhân có thể hồi phục nếu nhận biết và điều trị sớm; cần chẩn đoán hình ảnh kịp thời khi nghi ngờ chèn ép tủy."
+  },
+  {
+   "q": "Những dấu hiệu lâm sàng nào buộc bác sĩ phải luôn nghĩ đến bệnh lý tủy cổ do thoái hóa cột sống?",
+   "a": "Bệnh lý tủy cổ tiến triển, dị cảm ở bàn chân và bàn tay, hoặc teo cơ ở bàn tay."
+  },
+  {
+   "q": "Xét nghiệm đặc hiệu nào giúp chẩn đoán bệnh tủy thần kinh tuyến thượng thận (adrenomyeloneuropathy)?",
+   "a": "Chứng minh sự tăng nồng độ các acid béo chuỗi rất dài (VLCFA) trong huyết tương và trong nguyên bào sợi nuôi cấy."
+  },
+  {
+   "q": "Biện pháp dự phòng huyết khối tĩnh mạch sâu và thuyên tắc phổi được khuyến cáo ở bệnh nhân tổn thương tủy sống cấp tính là gì?",
+   "a": "Sử dụng thiết bị nén bắp chân và dùng thuốc chống đông bằng heparin trọng lượng phân tử thấp (tiếp tục khoảng 3 tháng nếu liệt kéo dài dai dẳng)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ở bệnh nhân có bệnh lý tủy cổ tiến triển kèm dị cảm ở bàn chân và bàn tay hoặc teo cơ bàn tay, chẩn đoán nào sau đây luôn phải được cân nhắc?",
+   "o": [
+    "Bệnh lý tủy do thoái hóa cột sống cổ (spondylotic myelopathy)",
+    "Đau dây thần kinh sinh ba",
+    "Liệt Bell tái phát",
+    "Hội chứng nhịp tim nhanh tư thế đứng (POTS)"
+   ],
+   "a": 0,
+   "e": "Bệnh lý tủy do thoái hóa cột sống cổ luôn phải được cân nhắc khi có bệnh tủy cổ tiến triển, dị cảm bàn tay - bàn chân, hoặc teo cơ bàn tay.",
+   "ev": "Chẩn đoán này luôn phải được cân nhắc trong các trường hợp bệnh lý tủy cổ tiến triển, dị cảm ở bàn chân và bàn tay, hoặc teo cơ ở bàn tay."
+  },
+  {
+   "q": "Điều trị các đợt tái phát cấp tính của viêm tủy thị thần kinh (NMO) gây tổn thương tủy sống bao gồm biện pháp nào?",
+   "o": [
+    "Chỉ tập vật lý trị liệu đơn thuần",
+    "Carbamazepine đường uống",
+    "Glucocorticoid và trao đổi huyết tương đối với các trường hợp nặng hoặc kháng trị",
+    "Heparin trọng lượng phân tử thấp liều cao để tan mảng viêm"
+   ],
+   "a": 2,
+   "e": "Các đợt tái phát cấp tính của NMO được điều trị bằng glucocorticoid và bằng trao đổi huyết tương khi bệnh nặng hoặc kháng trị.",
+   "ev": "Các đợt tái phát cấp tính của NMO được điều trị bằng glucocorticoid và, đối với các trường hợp nặng hoặc kháng trị, bằng trao đổi huyết tương."
+  },
+  {
+   "q": "Đặc điểm xét nghiệm nào giúp xác định chẩn đoán bệnh tủy thần kinh tuyến thượng thận (adrenomyeloneuropathy)?",
+   "o": [
+    "Giảm vitamin B12 huyết thanh đơn độc",
+    "Tăng calci máu nặng",
+    "Kháng thể kháng AQP4 dương tính",
+    "Tăng nồng độ các acid béo chuỗi rất dài trong huyết tương và nguyên bào sợi nuôi cấy"
+   ],
+   "a": 3,
+   "e": "Adrenomyeloneuropathy được chẩn đoán bằng cách chứng minh tăng nồng độ acid béo chuỗi rất dài trong huyết tương và nguyên bào sợi nuôi cấy.",
+   "ev": "Chẩn đoán thường được thực hiện bằng cách chứng minh sự tăng nồng độ các acid béo chuỗi rất dài trong huyết tương và trong các nguyên bào sợi nuôi cấy."
+  },
+  {
+   "q": "Nhận định nào đúng về ý nghĩa của huyết thanh dương tính với HTLV-1 ở bệnh nhân mắc bệnh lý tủy sống tại vùng lưu hành?",
+   "o": [
+    "Khẳng định tuyệt đối HTLV-1 là căn nguyên duy nhất",
+    "Không nhất thiết chứng minh HTLV-1 là căn nguyên của bệnh lý tủy đó",
+    "Loại trừ hoàn toàn chèn ép tủy ngoài màng cứng",
+    "Chống chỉ định chụp MRI cột sống"
+   ],
+   "a": 1,
+   "e": "Ở các vùng lưu hành, phát hiện huyết thanh dương tính với HTLV-1 không nhất thiết chứng minh HTLV-1 là căn nguyên gây bệnh lý tủy, do đó vẫn phải loại trừ các nguyên nhân khác.",
+   "ev": "Đặc biệt ở các vùng lưu hành, phát hiện huyết thanh dương tính với HTLV-1 ở một bệnh nhân mắc bệnh lý tủy không nhất thiết chứng minh rằng HTLV-1 là căn nguyên."
+  },
+  {
+   "q": "Biện pháp dự phòng huyết khối tĩnh mạch và thuyên tắc phổi ở bệnh nhân tổn thương tủy sống cấp tính được khuyến cáo là gì?",
+   "o": [
+    "Thiết bị nén bắp chân và heparin trọng lượng phân tử thấp",
+    "Chỉ kê cao chân và uống nhiều nước",
+    "Aspirin 81 mg/ngày đơn độc",
+    "Bất động hoàn toàn chi dưới không dùng thuốc"
+   ],
+   "a": 0,
+   "e": "Bệnh nhân tổn thương tủy cấp tính có nguy cơ huyết khối tĩnh mạch và thuyên tắc phổi; khuyến cáo dùng thiết bị nén bắp chân kết hợp heparin trọng lượng phân tử thấp.",
+   "ev": "Sử dụng các thiết bị nén bắp chân và dùng thuốc chống đông với heparin trọng lượng phân tử thấp được khuyến cáo."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c453_07",
+   "q": "Hình ảnh cộng hưởng từ (MRI) cột sống cổ mặt phẳng đứng dọc cho thấy một khoang dịch lớn dọc theo trung tâm tủy cổ đi kèm tụt hạnh nhân tiểu não xuống lỗ chẩm. Tổn thương này là gì?",
+   "o": [
+    "Rỗng tủy sống kết hợp với dị dạng Chiari",
+    "Áp xe ngoài màng cứng tủy sống do lao",
+    "Chèn ép tủy sống do ung thư tuyến vú di căn",
+    "U tế bào hình sao trong tủy sống"
+   ],
+   "a": 0,
+   "e": "Rỗng tủy sống (syringomyelia) thường kết hợp với dị dạng Chiari gây cản trở lưu thông dịch não tủy ở lỗ chẩm.",
+   "ev": "Hình 453-7: Hình ảnh cộng hưởng từ của rỗng tủy sống kết hợp với dị dạng Chiari"
+  }
+ ]
+}

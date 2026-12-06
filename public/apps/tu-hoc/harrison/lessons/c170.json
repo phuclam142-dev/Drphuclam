@@ -1,0 +1,116 @@
+{
+ "ch": 170,
+ "section": 5,
+ "title_vi": "Nhiễm trùng do các loài Pseudomonas, Burkholderia và Stenotrophomonas",
+ "title_en": "Infections Due to Pseudomonas, Burkholderia, and Stenotrophomonas Species",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận diện các hội chứng đặc trưng và nguyên tắc điều trị kháng sinh (bao gồm thời gian điều trị ngắn ngày và thuốc mới cho chủng đa kháng) đối với Pseudomonas aeruginosa.",
+  "Phân biệt đặc điểm lâm sàng, tính đề kháng và phác đồ điều trị chuẩn của phức hợp Burkholderia cepacia, B. pseudomallei (melioidosis), B. mallei (glanders) và Stenotrophomonas maltophilia."
+ ],
+ "read": [
+  {
+   "t": "Pseudomonas aeruginosa là trực khuẩn Gram âm không lên men lactose, oxidase dương tính, sinh sắc tố pyocyanin xanh lục-xanh lam (hoặc kiểu hình nhầy alginate ở bệnh nhân xơ nang). Trong bệnh viện, vi khuẩn gây VAP/HAP (điều trị 7 ngày theo IDSA/ATS), nhiễm khuẩn huyết (khuyến cáo liệu trình ngắn 7 ngày ở ca không biến chứng và truyền kéo dài β-lactam; xuất hiện ecthyma gangrenosum ở người giảm bạch cầu trung tính), viêm tai ngoài ác tính ở người cao tuổi đái tháo đường (ESR ≥100 mm/h, liệt dây VII, chẩn đoán bằng xạ hình xương Tc-99), viêm tủy xương bàn chân sau vết đâm qua giày thể thao và viêm giác mạc do kính áp tròng."
+  },
+  {
+   "t": "Với P. aeruginosa đa kháng/cực kháng thuốc, lựa chọn gồm ceftolozane-tazobactam, ceftazidime-avibactam, imipenem-relebactam, cefiderocol hoặc colistin (meropenem-vaborbactam ít có lợi). Trong nhóm pseudomonad khác: phức hợp Burkholderia cepacia gây 'hội chứng cepacia' ở bệnh nhân xơ nang (điều trị TMP-SMX, meropenem hoặc minocycline, tránh phối hợp TMP-SMX với meropenem do đối kháng); B. pseudomallei gây bệnh melioidosis (tấn công 2 tuần ceftazidime hoặc carbapenem, duy trì ≥12 tuần TMP-SMX uống); và Stenotrophomonas maltophilia kháng tự nhiên carbapenem (điều trị TMP-SMX phối hợp levofloxacin, minocycline hoặc ticarcillin-clavulanate)."
+  }
+ ],
+ "points": [
+  {
+   "q": "Thời gian điều trị khuyến cáo cho viêm phổi bệnh viện/thở máy (HAP/VAP) và nhiễm khuẩn huyết không biến chứng do P. aeruginosa?",
+   "a": "Hướng dẫn IDSA/ATS khuyến cáo 7 ngày cho HAP/VAP và các nghiên cứu gần đây ủng hộ liệu trình 7 ngày cho nhiễm khuẩn huyết do Pseudomonas không biến chứng (kéo dài hơn nếu giảm bạch cầu trung tính hoặc viêm phổi hoại tử)."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và tiêu chuẩn vàng chẩn đoán viêm tai ngoài ác tính (hoại tử) do P. aeruginosa?",
+   "a": "Thường gặp ở người cao tuổi đái tháo đường với đau tai dữ dội, mô hạt ống tai ngoài, ESR luôn ≥100 mm/h, có thể liệt dây thần kinh sọ VII; tiêu chuẩn vàng là xạ hình xương technetium-99 dương tính và cần điều trị như viêm tủy xương trong 6 tuần."
+  },
+  {
+   "q": "Phác đồ hai giai đoạn điều trị bệnh melioidosis (B. pseudomallei) và bệnh glanders (B. mallei)?",
+   "a": "Giai đoạn tấn công kéo dài 2 tuần (4–8 tuần nếu nặng/CNS/viêm tủy xương) bằng ceftazidime (2 g q6h) hoặc meropenem/imipenem IV, tiếp theo giai đoạn tiệt trừ bằng TMP-SMX đường uống tối thiểu 12 tuần (3 tháng)."
+  },
+  {
+   "q": "Vì sao Stenotrophomonas maltophilia phát triển quá mức sau dùng carbapenem và các kháng sinh điều trị là gì?",
+   "a": "S. maltophilia sở hữu bơm tống xuất và hai β-lactamase (L1 và L2) gây đề kháng tự nhiên với carbapenem và hầu hết β-lactam; điều trị ban đầu phối hợp TMP-SMX với ticarcillin-clavulanate, levofloxacin hoặc minocycline (không còn khuyến cáo ceftazidime)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân nam 72 tuổi mắc đái tháo đường nhập viện vì đau tai trái dữ dội kéo dài, liệt mặt ngoại biên cùng bên, ống tai ngoài có mô hạt viêm và tốc độ máu lắng (ESR) 115 mm/h. Phương tiện nào được xem là 'tiêu chuẩn vàng' để chẩn đoán thực thể này?",
+   "o": [
+    "Xạ hình xương bằng technetium-99 dương tính kèm phân lập P. aeruginosa",
+    "Chụp X-quang xương chũm quy ước",
+    "Nhuộm Gram dịch ngoáy ống tai đơn thuần",
+    "Xét nghiệm kháng nguyên nước tiểu"
+   ],
+   "a": 0,
+   "e": "Bệnh cảnh điển hình của viêm tai ngoài ác tính (hoại tử) do P. aeruginosa ở người cao tuổi đái tháo đường; tiêu chuẩn vàng là xạ hình xương bằng technetium-99 dương tính.",
+   "ev": "tuy nhiên, \"tiêu chuẩn vàng\" là xạ hình xương bằng technetium-99 dương tính ở một bệnh nhân bị viêm tai ngoài do P. aeruginosa."
+  },
+  {
+   "q": "Một bệnh nhân xơ nang (CF) có đợt cấp suy hô hấp nặng do phức hợp Burkholderia cepacia. Lưu ý quan trọng nào cần tuân thủ khi lựa chọn kháng sinh từ Bảng 170-2?",
+   "o": [
+    "Luôn phối hợp meropenem và TMP-SMX để tạo tác dụng hiệp đồng",
+    "Aminoglycoside khí dung là lựa chọn duy nhất cho mọi chủng BCC",
+    "Ceftazidime đơn trị liệu là phác đồ có hoạt tính mạnh nhất",
+    "Không sử dụng meropenem và TMP-SMX dưới dạng phối hợp vì khả năng đối kháng"
+   ],
+   "a": 3,
+   "e": "Đối với nhiễm phức hợp B. cepacia, dùng meropenem hoặc TMP-SMX trong 14 ngày nhưng không sử dụng chúng dưới dạng phối hợp do khả năng đối kháng.",
+   "ev": "Không sử dụng chúng dưới dạng phối hợp do khả năng đối kháng."
+  },
+  {
+   "q": "Một nông dân 50 tuổi mắc đái tháo đường sống tại Đông Nam Á bị viêm phổi hoại tử thùy trên kèm áp xe lách do Burkholderia pseudomallei. Phác đồ điều trị chuẩn hai giai đoạn cho bệnh melioidosis là gì?",
+   "o": [
+    "Ciprofloxacin đường uống đơn trị liệu trong 10 ngày",
+    "Ceftazidime hoặc meropenem IV trong ít nhất 2 tuần, tiếp theo là TMP-SMX đường uống trong 3 tháng",
+    "Vancomycin phối hợp gentamicin trong 4 tuần",
+    "Azithromycin đường uống trong 5 ngày"
+   ],
+   "a": 1,
+   "e": "Điều trị bệnh melioidosis gồm giai đoạn tấn công ceftazidime (2 g q6h) hoặc carbapenem (meropenem/imipenem) trong ≥2 tuần, theo sau bởi ít nhất 12 tuần (3 tháng) dùng TMP-SMX đường uống để ngăn tái phát.",
+   "ev": "Điều trị được chia thành hai giai đoạn: giai đoạn tấn công kéo dài 2 tuần với ceftazidime hoặc một carbapenem, tiếp theo là ít nhất 12 tuần dùng TMP-SMX đường uống để tiệt trừ vi sinh vật và ngăn ngừa tái phát."
+  },
+  {
+   "q": "Một bệnh nhân ICU đang thở máy và điều trị meropenem kéo dài phát triển nhiễm khuẩn huyết liên quan catheter trung tâm do Stenotrophomonas maltophilia. Kháng sinh nào sau đây hiện KHÔNG còn được khuyến cáo và phác đồ nào được ưu tiên?",
+   "o": [
+    "Không khuyến cáo imipenem; ưu tiên dùng meropenem liều cao",
+    "Không khuyến cáo TMP-SMX; ưu tiên ceftazidime đơn trị liệu",
+    "Không còn khuyến cáo ceftazidime; ưu tiên TMP-SMX phối hợp levofloxacin, minocycline hoặc ticarcillin-clavulanate và rút catheter",
+    "Không khuyến cáo fluoroquinolone; ưu tiên colistin đơn độc"
+   ],
+   "a": 2,
+   "e": "S. maltophilia kháng carbapenem do β-lactamase L1/L2 và ceftazidime không còn được khuyến cáo; điều trị ban đầu phối hợp TMP-SMX với ticarcillin-clavulanate, levofloxacin hoặc minocycline cùng rút catheter sớm.",
+   "ev": "Ceftazidime không còn được khuyến cáo để điều trị. ... Do đó, liệu pháp phối hợp với TMP-SMX cộng với ticarcillin-clavulanate, levofloxacin, hoặc minocycline liều cao được khuyến cáo cho điều trị ban đầu trong khi chờ kết quả kháng sinh đồ. Catheter phải được rút sớm trong điều trị nhiễm khuẩn huyết."
+  },
+  {
+   "q": "Thuốc nào sau đây mang lại lợi ích TỐI THIỂU trong điều trị các chủng Pseudomonas aeruginosa đa kháng và cực kháng thuốc (kháng carbapenem)?",
+   "o": [
+    "Meropenem-vaborbactam",
+    "Ceftazidime-avibactam",
+    "Ceftolozane-tazobactam",
+    "Cefiderocol"
+   ],
+   "a": 0,
+   "e": "Theo Bảng 170-2, ceftazidime/avibactam, ceftolozane/tazobactam, imipenem/relebactam và cefiderocol có hoạt tính chống P. aeruginosa đa kháng, còn meropenem-vaborbactam mang lại lợi ích tối thiểu ở các chủng kháng carbapenem.",
+   "ev": "Meropenem-vaborbactam mang lại lợi ích tối thiểu ở các chủng kháng carbapenem."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c170_01",
+   "q": "Tổn thương da hoại tử trung tâm màu đen viền ban đỏ xuất hiện ở bệnh nhân giảm bạch cầu trung tính nặng 3 ngày sau khởi phát bệnh cảnh nhiễm khuẩn huyết. Sự hiện diện của tổn thương này gợi ý tác nhân căn nguyên nào là có khả năng nhất?",
+   "o": [
+    "Pseudomonas aeruginosa",
+    "Burkholderia mallei",
+    "Moraxella catarrhalis",
+    "Helicobacter pylori"
+   ],
+   "a": 0,
+   "e": "Ecthyma gangrenosum là tổn thương dát sẩn đau chuyển tím rồi đen hoại tử do xâm lấn mạch máu; sự hiện diện của nó ở bệnh nhân giảm bạch cầu trung tính gợi ý mạnh mẽ nhiễm khuẩn huyết do P. aeruginosa.",
+   "ev": "sự hiện diện của chúng ở một bệnh nhân giảm bạch cầu trung tính thường gợi ý nhiễm khuẩn huyết do P. aeruginosa là nguyên nhân có khả năng nhất."
+  }
+ ]
+}

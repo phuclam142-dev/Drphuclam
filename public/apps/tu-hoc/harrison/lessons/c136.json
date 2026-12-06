@@ -1,0 +1,98 @@
+{
+ "ch": 136,
+ "section": 5,
+ "title_vi": "Viêm tủy xương",
+ "title_en": "Osteomyelitis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được mục tiêu xử trí cốt lõi và dấu hiệu lâm sàng gợi ý sớm của viêm tủy xương.",
+  "Hiểu bằng chứng về liệu pháp kháng sinh đường uống so với tĩnh mạch trong 6 tuần đầu và phổ tác dụng của ertapenem trong viêm tủy xương do trực khuẩn Gram âm."
+ ],
+ "read": [
+  {
+   "t": "Viêm tủy xương (osteomyelitis) xảy ra do vi sinh vật xâm nhập vào xương theo đường máu tự phát (có thể gặp ở người khỏe mạnh) hoặc lan truyền tại chỗ. Mục tiêu quan trọng nhất trong xử trí cả hai thể là ngăn ngừa tiến triển thành viêm tủy xương mạn tính bằng chẩn đoán nhanh chóng và điều trị kịp thời; trong đó chậm liền vết mổ và sốt là những dấu hiệu cảnh báo hàng đầu. Quy trình chẩn đoán viêm tủy xương dài cấp tính theo đường máu tương tự như đối với viêm tủy xương cột sống."
+  },
+  {
+   "t": "Về bằng chứng điều trị, một thử nghiệm có đối chứng ở bệnh nhân nhiễm trùng xương và khớp (bao gồm viêm tủy xương cột sống) cho thấy liệu pháp kháng sinh đường uống không thua kém liệu pháp tiêm tĩnh mạch khi sử dụng trong 6 tuần đầu. Khi điều trị nhiễm trùng do Enterobacter, có thể dùng ertapenem (1 g IV mỗi 24 giờ), nhưng cần đặc biệt lưu ý rằng ertapenem không có hiệu quả đối với Pseudomonas spp. Ngoài ra, nguy cơ nhiễm trùng khớp nhân tạo (PJI) theo đường máu cao nhất trong giai đoạn hậu phẫu sớm."
+  }
+ ],
+ "points": [
+  {
+   "q": "Mục tiêu quan trọng nhất trong xử trí viêm tủy xương cấp tính là gì và dấu hiệu hàng đầu cần lưu ý?",
+   "a": "Ngăn ngừa tiến triển thành viêm tủy xương mạn tính bằng chẩn đoán nhanh chóng và điều trị kịp thời; chậm liền vết mổ và sốt là các dấu hiệu hàng đầu."
+  },
+  {
+   "q": "Bằng chứng thử nghiệm lâm sàng về việc dùng kháng sinh đường uống trong điều trị nhiễm trùng xương khớp (kể cả viêm tủy xương cột sống) như thế nào?",
+   "a": "Liệu pháp kháng sinh đường uống không thua kém liệu pháp tiêm tĩnh mạch khi sử dụng trong 6 tuần đầu."
+  },
+  {
+   "q": "Lưu ý quan trọng về phổ kháng khuẩn khi dùng ertapenem (1 g IV q24h) điều trị viêm tủy xương Gram âm là gì?",
+   "a": "Ertapenem có thể điều trị nhiễm trùng Enterobacter nhưng không có hiệu quả đối với Pseudomonas spp."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Mục tiêu quan trọng nhất trong xử trí cả viêm tủy xương theo đường máu lẫn lan truyền tại chỗ là gì?",
+   "o": [
+    "Ngăn ngừa tiến triển thành viêm tủy xương mạn tính bằng chẩn đoán nhanh chóng và điều trị kịp thời",
+    "Chỉ giảm đau mà không cần tìm vi sinh vật",
+    "Luôn cắt cụt chi bị ảnh hưởng ngay khi nghi ngờ",
+    "Trì hoãn kháng sinh ít nhất 4 tuần để theo dõi tự nhiên"
+   ],
+   "a": 0,
+   "e": "Mục tiêu quan trọng nhất trong xử trí cả hai loại viêm tủy xương là ngăn ngừa tiến triển thành viêm tủy xương mạn tính bằng chẩn đoán nhanh chóng và điều trị kịp thời.",
+   "ev": "Mục tiêu quan trọng nhất trong xử trí cả hai loại viêm tủy xương là ngăn ngừa tiến triển thành viêm tủy xương mạn tính bằng chẩn đoán nhanh chóng và điều trị kịp thời."
+  },
+  {
+   "q": "Theo thử nghiệm có đối chứng ở bệnh nhân nhiễm trùng xương và khớp (bao gồm viêm tủy xương cột sống), liệu pháp kháng sinh đường uống so với tiêm tĩnh mạch trong 6 tuần đầu có kết quả thế nào?",
+   "o": [
+    "Thất bại cao gấp 3 lần so với tiêm tĩnh mạch",
+    "Không thua kém liệu pháp tiêm tĩnh mạch khi sử dụng trong 6 tuần đầu",
+    "Chỉ hiệu quả nếu dùng kéo dài tối thiểu 12 tháng",
+    "Chống chỉ định hoàn toàn trong viêm tủy xương cột sống"
+   ],
+   "a": 1,
+   "e": "Trong thử nghiệm có đối chứng ở bệnh nhân nhiễm trùng xương khớp gồm viêm tủy xương cột sống, kháng sinh đường uống không thua kém tiêm tĩnh mạch trong 6 tuần đầu.",
+   "ev": "Thực tế, trong một thử nghiệm có đối chứng ở bệnh nhân nhiễm trùng xương và khớp, bao gồm viêm tủy xương cột sống, liệu pháp kháng sinh đường uống không thua kém liệu pháp tiêm tĩnh mạch khi sử dụng trong 6 tuần đầu."
+  },
+  {
+   "q": "Khi sử dụng ertapenem (1 g IV mỗi 24 giờ) để điều trị nhiễm trùng Enterobacter ở xương, cần lưu ý hạn chế nào về phổ tác dụng?",
+   "o": [
+    "Không thấm được vào mô xương bình thường",
+    "Chỉ dùng được qua đường uống",
+    "Không có hoạt tính trên vi khuẩn Enterobacter",
+    "Không có hiệu quả đối với Pseudomonas spp."
+   ],
+   "a": 3,
+   "e": "Ertapenem (1 g IV q24h) điều trị được nhiễm trùng Enterobacter nhưng không có hiệu quả đối với Pseudomonas spp.",
+   "ev": "Nhiễm trùng Enterobacter cũng có thể được điều trị bằng ertapenem (1 g IV q24h); tuy nhiên, ertapenem không có hiệu quả đối với Pseudomonas spp."
+  },
+  {
+   "q": "Hai dấu hiệu lâm sàng hàng đầu gợi ý nhiễm trùng/viêm tủy xương sau phẫu thuật được nhấn mạnh là gì?",
+   "o": [
+    "Chậm liền vết mổ và sốt",
+    "Tăng huyết áp và nhịp tim chậm",
+    "Vàng da và cổ trướng",
+    "Nổi mẩn ngứa và ho khan"
+   ],
+   "a": 0,
+   "e": "Chậm liền vết mổ và sốt là những dấu hiệu hàng đầu.",
+   "ev": "Chậm liền vết mổ và sốt là những dấu hiệu hàng đầu."
+  },
+  {
+   "q": "Giai đoạn nào có nguy cơ nhiễm trùng khớp nhân tạo (PJI) theo đường máu cao nhất?",
+   "o": [
+    "Chỉ trước khi phẫu thuật thay khớp",
+    "Sau phẫu thuật trên 10 năm",
+    "Giai đoạn hậu phẫu sớm",
+    "Nguy cơ đồng đều ở mọi thời điểm suốt đời"
+   ],
+   "a": 2,
+   "e": "Nguy cơ PJI theo đường máu cao nhất trong giai đoạn hậu phẫu sớm.",
+   "ev": "Nguy cơ PJI theo đường máu cao nhất trong giai đoạn hậu phẫu sớm."
+  }
+ ],
+ "imgq": []
+}

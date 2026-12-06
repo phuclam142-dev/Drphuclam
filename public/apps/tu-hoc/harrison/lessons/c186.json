@@ -1,0 +1,102 @@
+{
+ "ch": 186,
+ "section": 5,
+ "title_vi": "Thuốc kháng vi khuẩn mycobacterium",
+ "title_en": "Antimycobacterial Agents",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được nguyên tắc phối hợp đa thuốc kéo dài và phác đồ dự phòng/điều trị mới 1 tháng isoniazid-rifapentine.",
+  "Nhận biết dược động học bài tiết pyrazinamide, tác dụng phụ của rifabutin, tương tác rifampin-bedaquiline và xử trí IRIS nặng."
+ ],
+ "read": [
+  {
+   "t": "Các thuốc kháng mycobacterium dùng điều trị bệnh lao, bệnh phong và nhiễm NTM bắt buộc sử dụng trong các phác đồ phối hợp nhiều thuốc với thời gian kéo dài. Trong thực hành mới, phác đồ 1 tháng kết hợp isoniazid 300 mg với rifapentine được áp dụng cho người >13 tuổi mà không cần điều chỉnh liều theo cân nặng. Đối với hội chứng viêm phục hồi miễn dịch (IRIS) nặng hoặc gây suy kiệt, các loạt ca lâm sàng ghi nhận sử dụng glucocorticoid ở các mức liều khác nhau."
+  },
+  {
+   "t": "Về dược động học và tương tác thuốc, khoảng 70% pyrazinamide và các chất chuyển hóa của nó được bài tiết qua nước tiểu. Rifabutin gây tác dụng không mong muốn phổ biến nhất trên đường tiêu hóa, ngoài ra còn có thể gây phát ban, đau đầu, suy nhược, đau ngực, đau cơ và mất ngủ. Đáng chú ý trong điều trị lao kháng thuốc, rifampin làm giảm nồng độ bedaquiline tới 50%."
+  }
+ ],
+ "points": [
+  {
+   "q": "Nguyên tắc chung khi sử dụng thuốc kháng mycobacterium trong lao, phong và NTM là gì?",
+   "a": "Các thuốc được sử dụng trong các phác đồ phối hợp nhiều thuốc trong những đợt điều trị kéo dài."
+  },
+  {
+   "q": "Đặc điểm của phác đồ mới 1 tháng sử dụng isoniazid và rifapentine là gì?",
+   "a": "Sử dụng isoniazid 300 mg kết hợp với rifapentine trong 1 tháng cho người >13 tuổi mà không cần điều chỉnh theo cân nặng."
+  },
+  {
+   "q": "Pyrazinamide được bài tiết chủ yếu qua đường nào và với tỷ lệ bao nhiêu?",
+   "a": "Một tỷ lệ cao pyrazinamide và các chất chuyển hóa của nó (~70%) được bài tiết qua nước tiểu."
+  },
+  {
+   "q": "Tác dụng không mong muốn thường gặp của rifabutin và tương tác giữa rifampin với bedaquiline là gì?",
+   "a": "Rifabutin hay gặp tác dụng phụ đường tiêu hóa (ngoài ra có phát ban, đau đầu, suy nhược, đau ngực, đau cơ, mất ngủ); rifampin làm giảm nồng độ bedaquiline 50%."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Phác đồ mới kéo dài 1 tháng kết hợp isoniazid 300 mg với rifapentine có chỉ định độ tuổi và nguyên tắc chỉnh liều nào?",
+   "o": [
+    "Cho trẻ <5 tuổi, chỉnh liều nghiêm ngặt theo cân nặng",
+    "Chỉ dùng cho người >65 tuổi có suy thận",
+    "Cho người >13 tuổi mà không cần điều chỉnh theo cân nặng",
+    "Phải chỉnh liều theo diện tích da mỗi tuần"
+   ],
+   "a": 2,
+   "e": "Phác đồ 1 tháng mới phối hợp isoniazid 300 mg với rifapentine áp dụng cho người >13 tuổi mà không cần điều chỉnh theo cân nặng.",
+   "ev": "Phác đồ mới 1 tháng sử dụng isoniazid 300 mg kết hợp với rifapentine cho người >13 tuổi mà không cần điều chỉnh theo cân nặng."
+  },
+  {
+   "q": "Khoảng bao nhiêu phần trăm pyrazinamide và các chất chuyển hóa của nó được bài tiết qua nước tiểu?",
+   "o": [
+    "~10%",
+    "~30%",
+    "~99%",
+    "~70%"
+   ],
+   "a": 3,
+   "e": "Pyrazinamide và các chất chuyển hóa của nó có tỷ lệ bài tiết qua nước tiểu cao (~70%).",
+   "ev": "Một tỷ lệ cao pyrazinamide và các chất chuyển hóa của nó (~70%) được bài tiết qua nước tiểu."
+  },
+  {
+   "q": "Tác dụng không mong muốn nào xảy ra thường gặp nhất khi điều trị bằng rifabutin?",
+   "o": [
+    "Điếc thần kinh giác quan",
+    "Rối loạn trên đường tiêu hóa",
+    "Viêm dây thần kinh thị giác",
+    "Tăng đường huyết nặng"
+   ],
+   "a": 1,
+   "e": "Các tác dụng phụ thường gặp nhất của rifabutin là trên đường tiêu hóa, bên cạnh phát ban, đau đầu, suy nhược, đau ngực, đau cơ và mất ngủ.",
+   "ev": "Các tác dụng không mong muốn thường gặp nhất của điều trị bằng rifabutin là trên đường tiêu hóa; các phản ứng khác bao gồm phát ban, đau đầu, suy nhược, đau ngực, đau cơ và mất ngủ."
+  },
+  {
+   "q": "Tương tác dược động học quan trọng nào xảy ra khi dùng đồng thời rifampin với bedaquiline?",
+   "o": [
+    "Rifampin làm giảm nồng độ bedaquiline 50%",
+    "Rifampin làm tăng nồng độ bedaquiline gấp đôi",
+    "Bedaquiline làm giảm hấp thu rifampin 90%",
+    "Hai thuốc không có tương tác chuyển hóa"
+   ],
+   "a": 0,
+   "e": "Rifampin cảm ứng chuyển hóa làm giảm nồng độ bedaquiline trong huyết tương xuống 50%.",
+   "ev": "Rifampin làm giảm nồng độ bedaquiline 50%, và các chất ức chế protease cũng t"
+  },
+  {
+   "q": "Nhóm thuốc nào đã được sử dụng trong các loạt ca bệnh báo cáo để điều trị hội chứng viêm phục hồi miễn dịch (IRIS) nặng hoặc gây suy kiệt?",
+   "o": [
+    "Glucocorticoid với các liều khác nhau",
+    "Thuốc chẹn beta",
+    "Kháng histamine H1",
+    "Thalidomide liều cao cố định"
+   ],
+   "a": 0,
+   "e": "IRIS nặng hoặc gây suy kiệt đã được điều trị trong các loạt ca bệnh báo cáo bằng các liều glucocorticoid khác nhau.",
+   "ev": "Tuy nhiên, IRIS nặng hoặc gây suy kiệt đã được điều trị trong các loạt ca bệnh được báo cáo với các liều glucocorticoid khác nhau."
+  }
+ ],
+ "imgq": []
+}

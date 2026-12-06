@@ -1,0 +1,98 @@
+{
+ "ch": 295,
+ "section": 7,
+ "title_vi": "Tiếp cận bệnh nhân mắc bệnh hệ hô hấp",
+ "title_en": "Approach to the Patient with Disease of the Respiratory System",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân loại ba nhóm sinh lý bệnh chính của hệ hô hấp (tắc nghẽn, hạn chế, mạch máu).",
+  "Hiểu nguyên tắc khai thác tiền sử phơi nhiễm thuốc lá chủ động/thụ động và đánh giá chẩn đoán theo cấp cứu lâm sàng."
+ ],
+ "read": [
+  {
+   "t": "Đa số bệnh hệ hô hấp biểu hiện bằng ho và/hoặc khó thở và thuộc ba nhóm chính: (1) tắc nghẽn (phổ biến nhất); (2) hạn chế; và (3) bệnh mạch máu."
+  },
+  {
+   "t": "Không phải mọi nguyên nhân gây ho đều xuất phát từ hô hấp (cần phân biệt tim mạch, tiêu hóa, tâm căn). Cần khai thác cả hút thuốc chủ động (số gói-năm) và hút thuốc thụ động trong gia đình."
+  }
+ ],
+ "points": [
+  {
+   "q": "Ba nhóm sinh lý bệnh chính của bệnh hệ hô hấp là gì?",
+   "a": "(1) Tắc nghẽn (phổ biến nhất); (2) Hạn chế; (3) Bệnh mạch máu phổi."
+  },
+  {
+   "q": "Những nguyên nhân ngoài hô hấp nào cần đưa vào chẩn đoán phân biệt triệu chứng ho?",
+   "a": "Bệnh tim mạch, bệnh tiêu hóa (trào ngược dạ dày-thực quản) và nguyên nhân tâm căn."
+  },
+  {
+   "q": "Cách đánh giá triệu chứng hô hấp cấp tính nghi ngờ đe dọa tính mạng?",
+   "a": "Thực hiện nhiều xét nghiệm chẩn đoán cùng lúc để phát hiện nhanh các tình trạng nguy kịch như thuyên tắc phổi hoặc viêm phổi nhiều thùy."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nhóm sinh lý bệnh nào phổ biến nhất trong các bệnh lý hệ hô hấp biểu hiện bằng ho và/hoặc khó thở?",
+   "o": [
+    "Bệnh lý tắc nghẽn",
+    "Bệnh lý mạch máu phổi",
+    "Bệnh lý trung thất bẩm sinh",
+    "Bệnh lý cơ hoành đơn thuần"
+   ],
+   "a": 0,
+   "e": "Các bệnh hệ hô hấp rơi vào 3 nhóm (tắc nghẽn, hạn chế, mạch máu), trong đó sinh lý bệnh tắc nghẽn là phổ biến nhất.",
+   "ev": "Sinh lý bệnh tắc nghẽn là phổ biến nhất"
+  },
+  {
+   "q": "Khi khai thác tiền sử phơi nhiễm khói thuốc lá ở bệnh nhân hô hấp, câu hỏi bổ sung quan trọng nào không được bỏ sót?",
+   "o": [
+    "Chỉ hỏi bệnh nhân nam trên 60 tuổi",
+    "Chỉ hỏi nhãn hiệu thuốc lá bệnh nhân thích",
+    "Phơi nhiễm khói thuốc thụ động từ cha mẹ, vợ/chồng hoặc bạn cùng nhà",
+    "Không cần hỏi nếu bệnh nhân không ho ra máu"
+   ],
+   "a": 2,
+   "e": "Khói thuốc thụ động cũng làm tăng nguy cơ nhiều rối loạn hô hấp nên cần hỏi người sống cùng có hút thuốc hay không.",
+   "ev": "Khói thuốc thụ động cũng làm tăng nguy cơ đối với một số rối loạn hô hấp"
+  },
+  {
+   "q": "Đối với các triệu chứng hô hấp cấp tính có nguy cơ đe dọa tính mạng (như thuyên tắc phổi, viêm phổi nhiều thùy), chiến lược thăm dò hợp lý là gì?",
+   "o": [
+    "Thực hiện đồng thời nhiều xét nghiệm cần thiết để chẩn đoán nhanh",
+    "Làm từng xét nghiệm đơn lẻ cách nhau 1 tuần",
+    "Chờ đáp ứng kháng sinh 14 ngày mới chụp X-quang",
+    "Chỉ đo hô hấp ký gắng sức"
+   ],
+   "a": 0,
+   "e": "Triệu chứng hô hấp cấp tính thường cần đánh giá song song nhiều xét nghiệm cùng lúc để loại trừ nhanh các cấp cứu đe dọa tính mạng.",
+   "ev": "Các triệu chứng hô hấp cấp tính thường được đánh giá bằng nhiều xét nghiệm được thực hiện cùng lúc"
+  },
+  {
+   "q": "Ngoài bệnh lý phổi, những nhóm nguyên nhân nào cần cân nhắc khi tiếp cận bệnh nhân có triệu chứng ho?",
+   "o": [
+    "Chỉ có bệnh lý cơ xương khớp",
+    "Bệnh tim mạch, tiêu hóa và nguyên nhân tâm căn",
+    "Chỉ có bệnh lý thận tiết niệu",
+    "Chỉ có thiếu máu thiếu sắt"
+   ],
+   "a": 1,
+   "e": "Đánh giá ho cần bao quát chẩn đoán phân biệt rộng gồm tim mạch, tiêu hóa và tâm căn.",
+   "ev": "bao gồm các bệnh tim mạch và tiêu hóa cũng như các nguyên nhân tâm căn."
+  },
+  {
+   "q": "Yếu tố điều trị bệnh lý khác nào trong tiền sử có thể trực tiếp gây ra bệnh lý tại lồng ngực?",
+   "o": [
+    "Khúc xạ mắt",
+    "Vật lý trị liệu chi dưới",
+    "Nhổ răng khôn không biến chứng",
+    "Xạ trị vùng ngực và một số thuốc điều trị toàn thân"
+   ],
+   "a": 3,
+   "e": "Xạ trị và nhiều loại thuốc điều trị các bệnh lý khác có thể gây tổn thương nhu mô phổi hoặc màng phổi.",
+   "ev": "việc điều trị các bệnh lý khác, bao gồm cả xạ trị và dùng thuốc, có thể dẫn đến các bệnh lý của lồng ngực."
+  }
+ ],
+ "imgq": []
+}

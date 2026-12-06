@@ -1,0 +1,102 @@
+{
+ "ch": 435,
+ "section": 13,
+ "title_vi": "Sinh bệnh học các bệnh lý thần kinh",
+ "title_en": "Pathobiology of Neurologic Diseases",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu được tính phức tạp di truyền của hệ thần kinh, vai trò cân bằng nội môi của vi bọc đệm và hệ thống aquaporin-4 tế bào hình sao.",
+  "Nhận diện cơ chế kết tụ protein bệnh lý và nhóm các bệnh prion ở người do PrPSc."
+ ],
+ "read": [
+  {
+   "t": "Hệ thần kinh con người biểu hiện hơn 1/3 trong tổng số khoảng 23.000 gen của hệ gen người. Trong viêm thần kinh, vi bọc đệm (microglia) vừa có thể gây hại vừa đảm nhiệm các chức năng cân bằng nội môi thiết yếu như cắt tỉa synap; đồng thời, tế bào hình sao (astrocyte) thông qua kênh aquaporin-4 giữ vai trò cốt yếu trong hấp thu dịch não tủy (CSF) và điều hòa dòng dịch kẽ não."
+  },
+  {
+   "t": "Sự tích tụ protein sai lệch cấu trúc và bệnh lý prion là cơ chế trung tâm của nhiều bệnh thoái hóa thần kinh. Ngoài kuru và bệnh Creutzfeldt-Jakob (CJD), bệnh Gerstmann-Sträussler-Scheinker (GSS) và chứng mất ngủ gây tử vong ở người đều do các prion PrPSc gây ra. Các mô hình bệnh học mới giúp nghiên cứu cả bệnh đơn gen lẫn đa gen phức tạp để tìm đích thuốc và dấu ấn sinh học mới."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ gen trong hệ gen người được biểu hiện ở hệ thần kinh?",
+   "a": "Hơn một phần ba trong số khoảng 23.000 gen của hệ gen người được biểu hiện tại hệ thần kinh."
+  },
+  {
+   "q": "Mục tiêu của liệu pháp điều trị lý tưởng nhắm vào vi bọc đệm (microglia) là gì?",
+   "a": "Ức chế các chức năng gây hại trong khi vẫn bảo tồn các chức năng cân bằng nội môi trung tâm của vi bọc đệm như cắt tỉa synap."
+  },
+  {
+   "q": "Vai trò của aquaporin-4 và tế bào hình sao đối với dòng dịch trong não?",
+   "a": "Loại bỏ aquaporin-4 trên mô hình chuột làm giảm rõ rệt dòng dịch kẽ trong não, chứng tỏ vai trò cốt yếu của sự hấp thu CSF bởi tế bào hình sao."
+  },
+  {
+   "q": "Những bệnh lý nào ở người được xác nhận do prion PrPSc gây ra?",
+   "a": "Bao gồm kuru, bệnh Creutzfeldt-Jakob (CJD), bệnh Gerstmann-Sträussler-Scheinker (GSS) và chứng mất ngủ gây tử vong ở người."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ước tính có khoảng bao nhiêu phần trăm số gen trong hệ gen người (khoảng 23.000 gen) được biểu hiện trong hệ thần kinh?",
+   "o": [
+    "Dưới 5%",
+    "Khoảng 10%",
+    "Hơn một phần ba (trên 33%)",
+    "Toàn bộ 100% số gen"
+   ],
+   "a": 2,
+   "e": "Hơn một phần ba trong số 23.000 gen được mã hóa trong hệ gen người được biểu hiện tại hệ thần kinh, phản ánh độ phức tạp vượt trội của cơ quan này.",
+   "ev": "Hơn một phần ba trong số 23.000 gen được mã hóa trong hệ gen người"
+  },
+  {
+   "q": "Một liệu pháp điều trị lý tưởng nhắm vào vi bọc đệm (microglia) trong bệnh lý thần kinh cần đạt được yêu cầu nào?",
+   "o": [
+    "Nhắm vào chức năng có hại nhưng bảo tồn các chức năng cân bằng nội môi như cắt tỉa synap",
+    "Loại bỏ hoàn toàn mọi tế bào vi bọc đệm khỏi nhu mô não",
+    "Kích thích tăng sinh tối đa hoạt động thực bào synap",
+    "Chuyển đổi vi bọc đệm thành tế bào biểu mô ống nội tủy"
+   ],
+   "a": 0,
+   "e": "Vi bọc đệm vừa gây viêm có hại vừa thực hiện chức năng sinh lý thiết yếu như cắt tỉa synap, nên liệu pháp lý tưởng cần bảo tồn chức năng cân bằng nội môi này.",
+   "ev": "Một liệu pháp điều trị lý tưởng sẽ nhắm vào các chức năng có hại của vi bọc đệm trong khi vẫn bảo tồn các chức năng giữ vai trò trung tâm đối với việc duy trì cân bằng nội môi như cắt tỉa synap."
+  },
+  {
+   "q": "Thí nghiệm loại bỏ kênh aquaporin-4 ở chuột đã chứng minh điều gì về sinh lý dịch não?",
+   "o": [
+    "Làm tăng gấp đôi sản xuất CSF tại đám rối mạch mạc",
+    "Chỉ làm tắc nghẽn cống não Sylvius bẩm sinh",
+    "Không ảnh hưởng đến vận chuyển dịch kẽ hay tế bào hình sao",
+    "Làm giảm rõ rệt dòng dịch kẽ trong não, nhấn mạnh vai trò hấp thu CSF của tế bào hình sao"
+   ],
+   "a": 3,
+   "e": "Mất aquaporin-4 làm giảm mạnh dòng dịch kẽ não, khẳng định vai trò cốt yếu của tế bào hình sao trong hấp thu dịch não tủy.",
+   "ev": "Ở chuột, việc loại bỏ aquaporin-4 làm giảm rõ rệt dòng dịch kẽ trong não, nhấn mạnh vai trò cốt yếu của sự hấp thu CSF bởi tế bào hình sao trong quá trình này."
+  },
+  {
+   "q": "Ngoài kuru và bệnh Creutzfeldt-Jakob (CJD), các bệnh lý nào ở người cũng do prion PrPSc gây ra?",
+   "o": [
+    "Bệnh Gerstmann-Sträussler-Scheinker (GSS) và chứng mất ngủ gây tử vong ở người",
+    "Bệnh Huntington và xơ cứng cột bên teo cơ (ALS)",
+    "Bệnh Wilson và thoái hóa tiểu não do rượu",
+    "Xơ cứng rải rác và viêm tủy thị thần kinh"
+   ],
+   "a": 0,
+   "e": "Nhóm bệnh prion ở người do PrPSc bao gồm kuru, CJD, bệnh Gerstmann-Sträussler-Scheinker (GSS) và chứng mất ngủ gây tử vong ở người.",
+   "ev": "Ngoài kuru và CJD, bệnh Gerstmann-Sträussler-Scheinker (GSS) và chứng mất ngủ gây tử vong ở người đều do các prion PrPSc gây ra."
+  },
+  {
+   "q": "Giá trị chính của các mô hình bệnh học thần kinh hiện đại là gì?",
+   "o": [
+    "Chỉ áp dụng được cho các rối loạn đơn gen hiếm gặp",
+    "Nghiên cứu cả bệnh đơn gen, thể rải rác và đa gen phức tạp để tìm đích thuốc và dấu ấn sinh học mới",
+    "Thay thế hoàn toàn thử nghiệm lâm sàng trên người",
+    "Chỉ dùng để đo thể tích não trên phim CT"
+   ],
+   "a": 1,
+   "e": "Các mô hình mới cho phép khảo sát cả rối loạn đơn gen, thể rải rác và đa gen phức tạp, mở ra hướng phát hiện đích thuốc và biomarker chẩn đoán/tiên lượng.",
+   "ev": "Cách tiếp cận này cho phép nghiên cứu không chỉ các rối loạn đơn gen mà còn cả các thể bệnh rải rác và các rối loạn đa gen phức tạp bao gồm cả những bệnh có các locus nguy cơ chưa được xác định."
+  }
+ ],
+ "imgq": []
+}

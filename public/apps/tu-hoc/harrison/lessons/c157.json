@@ -1,0 +1,98 @@
+{
+ "ch": 157,
+ "section": 5,
+ "title_vi": "Uốn ván",
+ "title_en": "Tetanus",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được cơ chế bệnh sinh của Clostridium tetani, gánh nặng tử vong toàn cầu và nguyên nhân tử vong phổ biến nhất trong uốn ván.",
+  "Trình bày nguyên tắc xử trí vết thương ngõ vào và bằng chứng so sánh hiệu quả giữa kháng độc tố ngựa với HTIG."
+ ],
+ "read": [
+  {
+   "t": "Uốn ván là bệnh có thể phòng ngừa được do độc tố thần kinh mạnh của Clostridium tetani, biểu hiện bằng co thắt cơ vân và rối loạn hệ thần kinh tự chủ. Dù tỷ lệ tử vong đã giảm trong hai thập kỷ qua, bệnh vẫn gây khoảng 50.000 ca tử vong hằng năm trên toàn cầu, chủ yếu ở người chưa tiêm chủng hoặc tiêm chủng không đầy đủ. Co thắt thanh quản có thể gây suy hô hấp hoặc ngưng thở và là nguyên nhân tử vong phổ biến nhất nếu không được hỗ trợ hô hấp tức thì."
+  },
+  {
+   "t": "Trong điều trị, nếu có thể cần xác định vết thương ngõ vào, làm sạch và cắt lọc mô hoại tử để loại bỏ ổ nhiễm trùng kỵ khí và ngăn chặn tiếp tục sản xuất độc tố. Đáng chú ý, một thử nghiệm đối chứng ngẫu nhiên gần đây tại Việt Nam cho thấy không có sự khác biệt có ý nghĩa thống kê về kết cục và biến chứng giữa nhóm dùng kháng độc tố nguồn gốc ngựa tiêm bắp và nhóm dùng globulin miễn dịch kháng uốn ván người (HTIG)."
+  }
+ ],
+ "points": [
+  {
+   "q": "Biến cố nào là nguyên nhân tử vong phổ biến nhất trong bệnh uốn ván nếu không hỗ trợ hô hấp kịp thời?",
+   "a": "Co thắt thanh quản gây suy hô hấp hoặc ngưng thở."
+  },
+  {
+   "q": "Mục tiêu của việc làm sạch và cắt lọc vết thương ngõ vào trong điều trị uốn ván là gì?",
+   "a": "Nhằm loại bỏ các ổ nhiễm trùng kỵ khí và ngăn chặn sự tiếp tục sản xuất độc tố."
+  },
+  {
+   "q": "Kết quả từ thử nghiệm đối chứng ngẫu nhiên tại Việt Nam so sánh kháng độc tố ngựa tiêm bắp và HTIG cho thấy điều gì?",
+   "a": "Không có sự khác biệt có ý nghĩa thống kê về kết cục và biến chứng giữa các nhóm sử dụng kháng độc tố nguồn gốc ngựa tiêm bắp hoặc HTIG."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Biến cố nào là nguyên nhân tử vong phổ biến nhất trong bệnh uốn ván nếu bệnh nhân không được hỗ trợ hô hấp tức thì?",
+   "o": [
+    "Co thắt thanh quản gây suy hô hấp hoặc ngưng thở",
+    "Xuất huyết tiêu hóa trên",
+    "Suy thận cấp vô niệu",
+    "Viêm nội tâm mạc nhiễm khuẩn"
+   ],
+   "a": 0,
+   "e": "Co thắt thanh quản có thể gây suy hô hấp hoặc ngưng thở và là nguyên nhân tử vong phổ biến nhất trong bệnh uốn ván nếu không được hỗ trợ hô hấp tức thì.",
+   "ev": "Co thắt thanh quản có thể gây suy hô hấp hoặc ngưng thở và là một biến cố đe dọa tính mạng; nếu không được hỗ trợ hô hấp tức thì, đây là nguyên nhân tử vong phổ biến nhất trong bệnh uốn ván."
+  },
+  {
+   "q": "Ước tính số ca tử vong hằng năm do bệnh uốn ván trên toàn thế giới hiện nay vào khoảng bao nhiêu?",
+   "o": [
+    "Khoảng 50.000 ca",
+    "Khoảng 5.000 ca",
+    "Khoảng 500 ca",
+    "Khoảng 500.000 ca"
+   ],
+   "a": 0,
+   "e": "Mặc dù tỷ lệ tử vong đã giảm đáng kể trong hai thập kỷ qua, uốn ván vẫn gây ra khoảng 50.000 ca tử vong hằng năm trên toàn thế giới.",
+   "ev": "Mặc dù tỷ lệ tử vong đã giảm đáng kể trong hai thập kỷ qua, căn bệnh này vẫn gây ra khoảng 50.000 ca tử vong hằng năm trên toàn thế giới."
+  },
+  {
+   "q": "Vai trò của việc xác định, làm sạch và cắt lọc mô hoại tử ở vết thương ngõ vào trong điều trị uốn ván là gì?",
+   "o": [
+    "Giúp trung hòa ngay độc tố đã gắn vào hệ thần kinh trung ương",
+    "Loại bỏ các ổ nhiễm trùng kỵ khí và ngăn chặn sự tiếp tục sản xuất độc tố",
+    "Thay thế hoàn toàn nhu cầu dùng thuốc an thần và kháng độc tố",
+    "Chỉ nhằm mục đích thẩm mỹ sau khi bệnh nhân xuất viện"
+   ],
+   "a": 1,
+   "e": "Làm sạch và cắt lọc mô hoại tử giúp loại bỏ các ổ nhiễm trùng kỵ khí và ngăn chặn vi khuẩn tiếp tục sản xuất độc tố.",
+   "ev": "Nếu có thể, cần xác định vết thương ngõ vào, làm sạch và cắt lọc mô hoại tử nhằm loại bỏ các ổ nhiễm trùng kỵ khí và ngăn chặn sự tiếp tục sản xuất độc tố."
+  },
+  {
+   "q": "Kết quả của thử nghiệm đối chứng ngẫu nhiên gần đây tại Việt Nam khi so sánh kháng độc tố nguồn gốc ngựa tiêm bắp với HTIG là gì?",
+   "o": [
+    "HTIG giúp giảm tử vong tới 90% so với kháng độc tố ngựa",
+    "Chỉ kháng độc tố ngựa mới cắt được cơn co giật cơ vân",
+    "Kháng độc tố ngựa chống chỉ định tuyệt đối ở mọi lứa tuổi",
+    "Không có sự khác biệt có ý nghĩa thống kê về kết cục và biến chứng giữa hai nhóm"
+   ],
+   "a": 3,
+   "e": "Thử nghiệm đối chứng ngẫu nhiên tại Việt Nam cho thấy không có sự khác biệt có ý nghĩa thống kê về kết cục và biến chứng giữa nhóm dùng kháng độc tố ngựa tiêm bắp và nhóm dùng HTIG.",
+   "ev": "Theo một thử nghiệm đối chứng ngẫu nhiên gần đây tại Việt Nam, không có sự khác biệt có ý nghĩa thống kê về kết cục và biến chứng giữa các nhóm sử dụng kháng độc tố nguồn gốc ngựa tiêm bắp hoặc HTIG."
+  },
+  {
+   "q": "Hai biểu hiện sinh lý bệnh đặc trưng của bệnh uốn ván là gì?",
+   "o": [
+    "Liệt mềm đối xứng hướng xuống và mất phản xạ gân xương",
+    "Phát ban chấm xuất huyết và viêm khớp đối xứng",
+    "Co thắt cơ vân và rối loạn hệ thần kinh tự chủ",
+    "Vàng da ứ mật và xuất huyết dưới da"
+   ],
+   "a": 2,
+   "e": "Uốn ván biểu hiện bằng tình trạng co thắt cơ vân và rối loạn hệ thần kinh tự chủ do độc tố thần kinh của Clostridium tetani.",
+   "ev": "Uốn ván (tetanus) là một bệnh có thể phòng ngừa được, biểu hiện bằng tình trạng co thắt cơ vân (skeletal muscle spasms) và rối loạn hệ thần kinh tự chủ (autonomic nervous system disturbance)."
+  }
+ ],
+ "imgq": []
+}

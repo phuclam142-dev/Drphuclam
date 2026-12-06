@@ -1,0 +1,98 @@
+{
+ "ch": 161,
+ "section": 5,
+ "title_vi": "Nhiễm lậu cầu",
+ "title_en": "Gonococcal Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được xu hướng dịch tễ bệnh lậu tại Hoa Kỳ (2009–2021) và tỷ lệ nhiễm lậu hầu họng, trực tràng ở phụ nữ.",
+  "Trình bày phương pháp chẩn đoán ưu tiên ở trẻ em do hệ lụy pháp lý và lưu ý về kháng quinolone, hạn chế của spectinomycin ở hầu họng."
+ ],
+ "read": [
+  {
+   "t": "Bệnh lậu là bệnh lây truyền qua đường tình dục (STI) ở biểu mô, thường biểu hiện dưới dạng viêm cổ tử cung, viêm niệu đạo, viêm trực tràng và viêm kết mạc. Năm 2021, Hoa Kỳ ghi nhận ~710.000 ca mắc mới — tăng 136% kể từ mức thấp lịch sử năm 2009. Ở phụ nữ, bệnh lậu hầu họng xảy ra ở ~20% người quan hệ bằng miệng với dương vật cùng bạn tình nhiễm bệnh, còn trực tràng là vị trí nhiễm duy nhất ở chỉ 5% phụ nữ mắc lậu."
+  },
+  {
+   "t": "Về chẩn đoán, do các hệ lụy pháp lý, nuôi cấy chuẩn hóa là phương pháp ưu tiên để chẩn đoán nhiễm lậu cầu ở trẻ em. Về điều trị, các phác đồ chứa quinolone không còn được khuyến cáo làm điều trị hàng đầu tại Hoa Kỳ do tình trạng kháng thuốc lan rộng; ngoài ra cần lưu ý spectinomycin có thể không hiệu quả trong điều trị lậu hầu họng."
+  }
+ ],
+ "points": [
+  {
+   "q": "Diễn biến dịch tễ bệnh lậu tại Hoa Kỳ năm 2021 so với năm 2009 như thế nào?",
+   "a": "Năm 2021 có ~710.000 ca mới được báo cáo, tăng 136% kể từ mức thấp lịch sử vào năm 2009."
+  },
+  {
+   "q": "Vì sao nuôi cấy chuẩn hóa lại là phương pháp ưu tiên để chẩn đoán nhiễm lậu cầu ở trẻ em?",
+   "a": "Do các hệ lụy pháp lý (pháp y/lạm dụng tình dục trẻ em), nuôi cấy chuẩn hóa là phương pháp ưu tiên."
+  },
+  {
+   "q": "Những lưu ý quan trọng về quinolone và spectinomycin trong điều trị bệnh lậu là gì?",
+   "a": "Các phác đồ chứa quinolone không còn được khuyến cáo tại Hoa Kỳ làm điều trị hàng đầu do kháng thuốc lan rộng; spectinomycin có thể không hiệu quả trong điều trị lậu hầu họng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Số ca mắc mới bệnh lậu được báo cáo tại Hoa Kỳ năm 2021 và mức thay đổi so với năm 2009 là bao nhiêu?",
+   "o": [
+    "~710.000 ca mới, tăng 136% so với mức thấp năm 2009",
+    "~71.000 ca mới, giảm 50%",
+    "~2,5 triệu ca mới, không đổi so với năm 2009",
+    "~150.000 ca mới, giảm 15%"
+   ],
+   "a": 0,
+   "e": "Vào năm 2021, có ~710.000 ca lậu mới được báo cáo tại Hoa Kỳ, tăng 136% kể từ mức thấp lịch sử vào năm 2009.",
+   "ev": "DỊCH TỄ HỌC Tỷ lệ mắc mới bệnh lậu trước đây giảm đều đặn tại Hoa Kỳ, nhưng vào năm 2021, có ~710.000 ca mới được báo cáo—tăng 136% kể từ mức thấp lịch sử vào năm 2009."
+  },
+  {
+   "q": "Phương pháp nào được ưu tiên để chẩn đoán nhiễm lậu cầu ở trẻ em do các hệ lụy pháp lý?",
+   "o": [
+    "Nuôi cấy chuẩn hóa",
+    "Test nhanh tìm kháng thể máu",
+    "Nhuộm Gram dịch họng đơn thuần",
+    "Chẩn đoán dựa trên lâm sàng không cần xét nghiệm"
+   ],
+   "a": 0,
+   "e": "Do các hệ lụy pháp lý, phương pháp ưu tiên để chẩn đoán nhiễm lậu cầu ở trẻ em là nuôi cấy chuẩn hóa.",
+   "ev": "Do các hệ lụy pháp lý, phương pháp ưu tiên để chẩn đoán nhiễm lậu cầu ở trẻ em là nuôi cấy chuẩn hóa."
+  },
+  {
+   "q": "Nhận định nào đúng về thuốc spectinomycin trong điều trị bệnh lậu?",
+   "o": [
+    "Là thuốc hiệu quả tuyệt đối cho mọi thể lậu hầu họng",
+    "Là kháng sinh đường uống ưu tiên hàng đầu tại Hoa Kỳ",
+    "Có thể không hiệu quả trong điều trị lậu hầu họng",
+    "Thường phối hợp với quinolone để tăng tác dụng ở hầu họng"
+   ],
+   "a": 2,
+   "e": "Spectinomycin có thể không hiệu quả trong điều trị lậu hầu họng dù đôi khi được dùng thay thế cho lậu tiết niệu-sinh dục.",
+   "ev": "<sup>e</sup> Spectinomycin có thể không hiệu quả trong điều trị lậu hầu họng."
+  },
+  {
+   "q": "Vì sao các phác đồ chứa quinolone không còn được khuyến cáo làm điều trị hàng đầu cho bệnh lậu tại Hoa Kỳ?",
+   "o": [
+    "Do thuốc không bài tiết qua đường niệu",
+    "Do chỉ tác dụng trên vi khuẩn Gram dương",
+    "Do gây điếc vĩnh viễn ở đa số bệnh nhân",
+    "Do tình trạng kháng thuốc lan rộng"
+   ],
+   "a": 3,
+   "e": "Các phác đồ chứa quinolone không còn được khuyến cáo làm điều trị hàng đầu tại Hoa Kỳ do tình trạng kháng thuốc lan rộng.",
+   "ev": "Các phác đồ chứa quinolone không còn được khuyến cáo tại Hoa Kỳ làm điều trị hàng đầu do tình trạng kháng thuốc lan rộng."
+  },
+  {
+   "q": "Tỷ lệ bệnh lậu hầu họng ở phụ nữ quan hệ bằng miệng với dương vật cùng bạn tình nhiễm bệnh và tỷ lệ trực tràng là vị trí nhiễm duy nhất ở phụ nữ mắc lậu lần lượt là bao nhiêu?",
+   "o": [
+    "~5% và 20%",
+    "~20% và 5%",
+    "~50% và 30%",
+    "<1% và 50%"
+   ],
+   "a": 1,
+   "e": "Bệnh lậu hầu họng xảy ra ở ~20% phụ nữ thực hành quan hệ bằng miệng với dương vật cùng bạn tình bị nhiễm, còn trực tràng là vị trí nhiễm khuẩn duy nhất ở chỉ 5% phụ nữ mắc lậu.",
+   "ev": "Bệnh lậu hầu họng xảy ra ở ~20% phụ nữ thực hành quan hệ bằng miệng với dương vật (fellatio) cùng bạn tình bị nhiễm. || Trực tràng là vị trí nhiễm khuẩn duy nhất ở chỉ 5% phụ nữ mắc bệnh lậu."
+  }
+ ],
+ "imgq": []
+}

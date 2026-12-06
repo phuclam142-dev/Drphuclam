@@ -1,0 +1,102 @@
+{
+ "ch": 225,
+ "section": 5,
+ "title_vi": "Nhiễm nấm nông",
+ "title_en": "Superficial Fungal Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt tác nhân, đặc điểm lâm sàng và chẩn đoán các nhiễm nấm nông (Malassezia, Candida niêm mạc, vi nấm ngoài da).",
+  "Lựa chọn thuốc kháng nấm cho nhiễm nấm móng, bệnh nấm Sporothrix và nhận diện mô học chromoblastomycosis."
+ ],
+ "read": [
+  {
+   "t": "Nhiễm nấm Malassezia, tưa miệng, VVC và nhiễm vi nấm ngoài da"
+  },
+  {
+   "t": "Bệnh nấm Sporothrix, u nấm thật (eumycetoma) và chromoblastomycosis"
+  }
+ ],
+ "points": [
+  {
+   "q": "Đặc điểm của nhóm nhiễm nấm nông và các tác nhân Malassezia phổ biến là gì?",
+   "a": "Các nấm mốc và nấm men chỉ cư trú ở lớp nông của da, nang lông và móng mà không xâm lấn mô sâu; các loài Malassezia chủ yếu gồm M. furfur và M. pachydermatis."
+  },
+  {
+   "q": "Các yếu tố nguy cơ miễn dịch của tưa miệng (nhiễm Candida hầu họng) và thuốc toàn thân hàng đầu điều trị vi nấm ngoài da?",
+   "a": "Nguy cơ tưa miệng gồm khiếm khuyết con đường IL-17, AIDS và đáp ứng interferon-γ niêm mạc quá mức (như hội chứng đa tuyến tự miễn loại 1). Terbinafine ít tương tác thuốc hơn itraconazole và là thuốc toàn thân hàng đầu cho nhiễm vi nấm ngoài da."
+  },
+  {
+   "q": "Điều trị thể phổi và xương khớp của bệnh nấm Sporothrix kéo dài tối thiểu bao lâu và bằng thuốc gì?",
+   "a": "Được điều trị bằng itraconazole trong ít nhất 1 năm."
+  },
+  {
+   "q": "Đặc điểm mô học chẩn đoán bệnh nấm chromoblastomycosis và tỷ lệ u nấm (mycetoma) thực sự do nấm?",
+   "a": "Chromoblastomycosis chẩn đoán bằng chứng minh mô học các tế bào muriform hoặc “thể xơ cứng” (sclerotic bodies) trong mô; chỉ có ~50% tổng số mycetoma là do nấm (eumycetoma)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khiếm khuyết con đường truyền tín hiệu miễn dịch nào sau đây làm tăng nguy cơ mắc tưa miệng niêm mạc?",
+   "o": [
+    "Thiếu hụt IgE đơn thuần",
+    "Con đường IL-17 và hội chứng đa tuyến tự miễn loại 1 (đáp ứng IFN-γ niêm mạc quá mức)",
+    "Thiếu hụt bổ thể C9",
+    "Đột biến kênh clorid CFTR"
+   ],
+   "a": 1,
+   "e": "Các khiếm khuyết di truyền/do thuốc của con đường IL-17, AIDS và tình trạng đáp ứng IFN-γ niêm mạc quá mức (hội chứng đa tuyến tự miễn loại 1) là yếu tố nguy cơ của tưa miệng.",
+   "ev": "Các yếu tố nguy cơ của tưa miệng bao gồm các khiếm khuyết di truyền và do thuốc của con đường truyền tín hiệu IL-17, AIDS, và các tình trạng có đáp ứng interferon γ niêm mạc quá mức như hội chứng đa tuyến tự miễn loại 1."
+  },
+  {
+   "q": "Thuốc kháng nấm toàn thân hàng đầu trong điều trị nhiễm vi nấm ngoài da nhờ ít tương tác thuốc hơn itraconazole là thuốc nào?",
+   "o": [
+    "Terbinafine",
+    "Fluconazole",
+    "Ketoconazole",
+    "Amphotericin B"
+   ],
+   "a": 0,
+   "e": "Terbinafine tương tác với ít thuốc hơn so với itraconazole và nhìn chung được chọn làm thuốc toàn thân hàng đầu cho nhiễm vi nấm ngoài da.",
+   "ev": "Terbinafine tương tác với ít thuốc hơn so với itraconazole và nhìn chung là thuốc toàn thân hàng đầu."
+  },
+  {
+   "q": "Phác đồ điều trị cho bệnh nấm Sporothrix thể phổi và xương khớp là gì?",
+   "o": [
+    "Fluconazole 4 tuần",
+    "Terbinafine bôi tại chỗ 2 tuần",
+    "Itraconazole trong ít nhất 1 năm",
+    "Natamycin nhỏ tại chỗ"
+   ],
+   "a": 2,
+   "e": "Theo hướng dẫn IDSA, các thể phổi và xương khớp của bệnh nấm Sporothrix được điều trị bằng itraconazole tối thiểu 1 năm.",
+   "ev": "Các thể phổi và xương khớp của bệnh nấm Sporothrix được điều trị bằng itraconazole trong ít nhất 1 year."
+  },
+  {
+   "q": "Tỷ lệ các trường hợp u nấm (mycetoma) trên lâm sàng thực sự có nguyên nhân do nấm (eumycetoma) là khoảng bao nhiêu?",
+   "o": [
+    "~10%",
+    "100%",
+    "~85%",
+    "~50%"
+   ],
+   "a": 3,
+   "e": "Chỉ khoảng ~50% trong số tất cả các ca mycetoma là do nấm (u nấm thật), phần còn lại do vi khuẩn dạng sợi (actinomycetoma).",
+   "ev": "Điều quan trọng cần lưu ý là u nấm thật có thể do các loài nấm mốc hyalin trong suốt và các loài nấm mốc màu nâu đen gây ra và chỉ có ~50% trong số tất cả các mycetomas là do nấm."
+  },
+  {
+   "q": "Cấu trúc mô bệnh học đặc trưng giúp chẩn đoán bệnh nấm chromoblastomycosis là gì?",
+   "o": [
+    "Tế bào muriform hoặc “thể xơ cứng” (sclerotic bodies)",
+    "Nang trứng có hình thoi",
+    "Sợi nấm không vách ngăn phân nhánh 90 độ",
+    "Bào tử đảm có bao dày"
+   ],
+   "a": 0,
+   "e": "Chẩn đoán chromoblastomycosis dựa trên việc tìm thấy các tế bào muriform hay thể xơ cứng trên mô bệnh học, kết hợp nuôi cấy xác định loài nấm mốc có sắc tố.",
+   "ev": "Trong bệnh nấm chromoblastomycosis, chẩn đoán dựa trên việc chứng minh mô học các tế bào muriform hoặc “thể xơ cứng” (sclerotic bodies) trong các mô; nuôi cấy xác lập loài nấm mốc có sắc tố gây bệnh."
+  }
+ ],
+ "imgq": []
+}

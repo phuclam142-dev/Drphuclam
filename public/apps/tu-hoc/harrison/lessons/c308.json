@@ -1,0 +1,98 @@
+{
+ "ch": 308,
+ "section": 7,
+ "title_vi": "Ngưng thở khi ngủ (Sleep Apnea)",
+ "title_en": "Sleep Apnea",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được yếu tố nguy cơ, chênh lệch giới tính và tiêu chuẩn vàng chẩn đoán OSA.",
+  "Hiểu lợi ích của điều trị CPAP trên tim mạch, chuyển hóa, rung nhĩ và năng suất lao động."
+ ],
+ "read": [
+  {
+   "t": "Ngưng thở khi ngủ gồm OSA (tắc nghẽn) và CSA (trung ương). Yếu tố nguy cơ chính của OSA là béo phì, giới tính nam (tỷ lệ mắc cao gấp 2 lần nữ) và tuổi cao."
+  },
+  {
+   "t": "Tiêu chuẩn vàng chẩn đoán OSA là đo đa ký giấc ngủ (PSG) qua đêm. Điều trị bằng CPAP giúp cải thiện kháng insulin, giảm dấu ấn nguy cơ tim mạch, giảm tái phát rung nhĩ và tăng năng suất lao động."
+  }
+ ],
+ "points": [
+  {
+   "q": "Ba yếu tố nguy cơ chính và tỷ lệ mắc theo giới của OSA?",
+   "a": "Béo phì, giới tính nam và tuổi cao; tỷ lệ hiện mắc ở nam cao gấp 2 lần nữ."
+  },
+  {
+   "q": "Tiêu chuẩn vàng để chẩn đoán ngưng thở khi ngủ do tắc nghẽn (OSA)?",
+   "a": "Đo đa ký giấc ngủ (polysomnography - PSG) qua đêm."
+  },
+  {
+   "q": "Các lợi ích đã được chứng minh khi điều trị OSA mức độ trung bình đến nặng bằng CPAP?",
+   "a": "Giảm dấu ấn nguy cơ tim mạch, cải thiện kháng insulin, giảm tỷ lệ tái phát rung nhĩ và cải thiện năng suất làm việc."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tiêu chuẩn vàng để chẩn đoán xác định hội chứng ngưng thở khi ngủ do tắc nghẽn (OSA) là gì?",
+   "o": [
+    "Đo đa ký giấc ngủ (PSG) qua đêm",
+    "Đo SpO2 một lần vào buổi sáng",
+    "Chụp X-quang cổ nghiêng",
+    "Đo hô hấp ký đơn thuần"
+   ],
+   "a": 0,
+   "e": "Đo đa ký giấc ngủ (PSG) qua đêm là tiêu chuẩn vàng chẩn đoán OSA.",
+   "ev": "Tiêu chuẩn vàng để chẩn đoán OSA là đo đa ký giấc ngủ (PSG) qua đêm."
+  },
+  {
+   "q": "So sánh tỷ lệ hiện mắc OSA giữa nam giới và nữ giới?",
+   "o": [
+    "Nữ giới cao gấp 5 lần nam giới",
+    "Nam giới cao gấp 2 lần nữ giới",
+    "Bằng nhau tuyệt đối ở mọi lứa tuổi",
+    "Chỉ gặp ở nữ giới sau mãn kinh"
+   ],
+   "a": 1,
+   "e": "Tỷ lệ hiện mắc OSA ở nam giới cao gấp 2 lần so với nữ giới.",
+   "ev": "Tỷ lệ hiện mắc OSA ở nam giới cao gấp 2 lần so với nữ giới."
+  },
+  {
+   "q": "Điều trị OSA bằng thở áp lực dương liên tục (CPAP) đã được ghi nhận mang lại lợi ích tim mạch-chuyển hóa nào?",
+   "o": [
+    "Giảm dấu ấn nguy cơ tim mạch, cải thiện kháng insulin và giảm tái phát rung nhĩ",
+    "Làm tăng huyết áp tâm thu lên >180 mmHg",
+    "Gây đái tháo đường khởi phát mới",
+    "Tăng nguy cơ nhồi máu cơ tim cấp"
+   ],
+   "a": 0,
+   "e": "Điều trị OSA làm giảm dấu ấn nguy cơ tim mạch, cải thiện kháng insulin và liên quan giảm tái phát rung nhĩ.",
+   "ev": "làm giảm một số dấu ấn nguy cơ tim mạch và cải thiện tình trạng kháng insulin, và trong các nghiên cứu không đối chứng, có liên quan đến việc giảm tỷ lệ tái phát rung nhĩ."
+  },
+  {
+   "q": "Ba yếu tố nguy cơ chính hàng đầu của ngưng thở khi ngủ do tắc nghẽn (OSA) là gì?",
+   "o": [
+    "Suy giáp nhẹ ở trẻ sơ sinh",
+    "Nhẹ cân, thiếu máu và giới tính nữ",
+    "Chạy bộ buổi sáng và uống nhiều nước",
+    "Béo phì, giới tính nam và tuổi cao"
+   ],
+   "a": 3,
+   "e": "Béo phì, giới tính nam và tuổi cao là ba yếu tố nguy cơ kinh điển của OSA.",
+   "ev": "Các yếu tố nguy cơ chính của OSA là béo phì, giới tính nam và tuổi cao."
+  },
+  {
+   "q": "Lựa chọn thay thế không dùng máy CPAP có thể đáp ứng tốt ở một số bệnh nhân OSA mức độ trung bình hoặc nặng là gì?",
+   "o": [
+    "Cắt bỏ toàn bộ lưỡi gà thường quy",
+    "Thuốc ngủ benzodiazepine liều cao",
+    "Khí cụ miệng (oral appliances)",
+    "Thở oxy nguyên chất 100% không CPAP"
+   ],
+   "a": 2,
+   "e": "Một số bệnh nhân OSA trung bình hoặc nặng đáp ứng tốt với khí cụ miệng đẩy hàm dưới ra trước.",
+   "ev": "Một số bệnh nhân mắc OSA trung bình hoặc nặng cũng đáp ứng với khí cụ miệng"
+  }
+ ],
+ "imgq": []
+}

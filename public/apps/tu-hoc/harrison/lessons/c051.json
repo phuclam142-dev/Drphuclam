@@ -1,0 +1,102 @@
+{
+ "ch": 51,
+ "section": 2,
+ "title_vi": "Xuất huyết tiêu hóa",
+ "title_en": "Gastrointestinal Bleeding",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày dịch tễ nhập viện, tỷ lệ tử vong của xuất huyết tiêu hóa (GIB) và ý nghĩa thời gian của đi ngoài phân đen.",
+  "Nắm tỷ lệ tái chảy máu loét không dự phòng, tỷ lệ vết rách Mallory-Weiss và phác đồ điều trị giãn tĩnh mạch thực quản, chảy máu túi thừa kháng trị."
+ ],
+ "read": [
+  {
+   "t": "Xuất huyết tiêu hóa (GIB) biểu hiện dưới dạng đại thể (nôn ra máu đỏ hoặc chất dạng bã cà phê, đi ngoài phân đen) hoặc xuất huyết ẩn. Tại Hoa Kỳ, GIB là bệnh lý tiêu hóa phổ biến nhất dẫn đến nhập viện với khoảng ~530.000 lượt nhập viện hàng năm và tỷ lệ tử vong khoảng ~2%. Khi xuất hiện đi ngoài phân đen (melena), dấu hiệu này cho thấy máu đã hiện diện trong đường tiêu hóa ≥14 giờ và có thể kéo dài 3–5 ngày."
+  },
+  {
+   "t": "Về nguyên nhân và điều trị đặc hiệu: nếu không áp dụng chiến lược dự phòng, khoảng 10–50% bệnh nhân loét chảy máu bị tái chảy máu trong vòng một năm tiếp theo. Vết rách Mallory-Weiss chiếm ~2–10% số ca nhập viện vì xuất huyết tiêu hóa trên (UGIB). Giãn tĩnh mạch thực quản được điều trị bằng thắt vòng cao su nội soi kết hợp một thuốc vận mạch đường tĩnh mạch (octreotide, somatostatin, vapreotide hoặc terlipressin) trong 2–5 ngày cùng kháng sinh giúp giảm nhiễm khuẩn, giảm tái chảy máu và giảm tử vong; còn phẫu thuật cắt đoạn đại tràng được khuyến cáo cho chảy máu túi thừa kháng trị."
+  }
+ ],
+ "points": [
+  {
+   "q": "Gánh nặng nhập viện và tỷ lệ tử vong của xuất huyết tiêu hóa (GIB) tại Hoa Kỳ là bao nhiêu?",
+   "a": "Là bệnh lý tiêu hóa phổ biến nhất gây nhập viện tại Hoa Kỳ với ~530.000 lượt nhập viện hàng năm và tỷ lệ tử vong khoảng ~2%."
+  },
+  {
+   "q": "Đi ngoài phân đen (melena) phản ánh thời gian máu đã lưu lại trong đường tiêu hóa tối thiểu bao lâu?",
+   "a": "Phân đen chỉ ra máu đã hiện diện trong đường tiêu hóa ≥14 giờ và tình trạng phân đen có thể kéo dài từ 3–5 ngày."
+  },
+  {
+   "q": "Phác đồ điều trị chuẩn đối với chảy máu do giãn tĩnh mạch thực quản là gì?",
+   "a": "Thắt vòng cao su nội soi kết hợp thuốc vận mạch đường tĩnh mạch (octreotide, somatostatin, vapreotide, terlipressin) trong 2–5 ngày, kèm kháng sinh để giảm nhiễm khuẩn, tái chảy máu và tử vong."
+  },
+  {
+   "q": "Tỷ lệ tái chảy máu loét trong vòng 1 năm nếu không dự phòng và tỷ lệ nhập viện UGIB do rách Mallory-Weiss là bao nhiêu?",
+   "a": "Khoảng 10–50% bệnh nhân loét chảy máu bị tái chảy máu trong vòng 1 năm nếu không dự phòng; vết rách Mallory-Weiss chiếm ~2–10% ca nhập viện vì UGIB."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tại Hoa Kỳ, xuất huyết tiêu hóa (GIB) chiếm khoảng bao nhiêu lượt nhập viện hàng năm và có tỷ lệ tử vong chung là bao nhiêu?",
+   "o": [
+    "~530.000 lượt nhập viện và tỷ lệ tử vong khoảng ~2%",
+    "~100.000 lượt nhập viện và tỷ lệ tử vong ~20%",
+    "~250.000 lượt nhập viện và tỷ lệ tử vong ~10%",
+    "~1.000.000 lượt nhập viện và tỷ lệ tử vong ~0,1%"
+   ],
+   "a": 0,
+   "e": "GIB là bệnh lý đường tiêu hóa phổ biến nhất gây nhập viện tại Hoa Kỳ với ~530.000 lượt nhập viện mỗi năm và tỷ lệ tử vong ~2%.",
+   "ev": "GIB là bệnh lý đường tiêu hóa phổ biến nhất dẫn đến nhập viện tại Hoa Kỳ, chiếm ~530,000 lượt nhập viện hàng năm và tỷ lệ tử vong khoảng ~2%."
+  },
+  {
+   "q": "Sự xuất hiện của đi ngoài phân đen (melena) chỉ ra máu đã hiện diện trong đường tiêu hóa tối thiểu bao lâu?",
+   "o": [
+    "≥2 giờ",
+    "≥6 giờ",
+    "≥72 giờ",
+    "≥14 giờ"
+   ],
+   "a": 3,
+   "e": "Phân đen cho thấy máu đã hiện diện trong đường tiêu hóa ≥14 giờ và có thể kéo dài 3–5 ngày.",
+   "ev": "Phân đen chỉ ra máu đã hiện diện trong đường tiêu hóa (GI) trong ≥14 h và có thể kéo dài từ 3–5 ngày."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân loét chảy máu bị tái chảy máu trong vòng một năm tiếp theo nếu không áp dụng chiến lược dự phòng là bao nhiêu?",
+   "o": [
+    "10–50%",
+    "2–10%",
+    "1–2%",
+    ">80%"
+   ],
+   "a": 0,
+   "e": "Nếu không áp dụng các chiến lược dự phòng, khoảng 10–50% bệnh nhân loét chảy máu sẽ bị tái chảy máu trong vòng một năm tiếp theo.",
+   "ev": "Khoảng 10–50% bệnh nhân loét chảy máu bị tái chảy máu trong vòng một năm tiếp theo nếu không áp dụng các chiến lược dự phòng."
+  },
+  {
+   "q": "Điều trị chuẩn đối với xuất huyết do giãn tĩnh mạch thực quản bao gồm những biện pháp nào?",
+   "o": [
+    "Phẫu thuật cắt đoạn đại tràng ngay lập tức",
+    "Thắt vòng cao su nội soi và thuốc vận mạch tĩnh mạch (octreotide, somatostatin, vapreotide, terlipressin) trong 2–5 ngày, kết hợp kháng sinh",
+    "Chỉ theo dõi tại nhà bằng lưu lượng đỉnh thở ra",
+    "Chống đông đường uống kéo dài"
+   ],
+   "a": 1,
+   "e": "Giãn tĩnh mạch thực quản được điều trị bằng thắt vòng cao su nội soi và thuốc vận mạch tĩnh mạch trong 2–5 ngày, kèm kháng sinh giúp giảm nhiễm khuẩn, tái chảy máu và tử vong.",
+   "ev": "Giãn tĩnh mạch thực quản được điều trị bằng thắt vòng cao su nội soi và một thuốc vận mạch đường tĩnh mạch (octreotide, somatostatin, vapreotide, terlipressin) trong 2–5 ngày."
+  },
+  {
+   "q": "Vết rách Mallory-Weiss chiếm khoảng bao nhiêu phần trăm số ca nhập viện vì xuất huyết tiêu hóa trên (UGIB) và chỉ định phẫu thuật nào áp dụng cho chảy máu túi thừa kháng trị?",
+   "o": [
+    "~50–80% ca nhập viện UGIB; nong thực quản qua nội soi",
+    "~30–50% ca nhập viện UGIB; phẫu thuật thắt thực quản",
+    "~2–10% ca nhập viện UGIB; phẫu thuật cắt đoạn đại tràng được khuyến cáo cho chảy máu túi thừa kháng trị",
+    "<1% ca nhập viện UGIB; đặt stent xoang ngang"
+   ],
+   "a": 2,
+   "e": "Vết rách Mallory-Weiss chiếm ~2–10% số ca nhập viện vì UGIB, còn phẫu thuật cắt đoạn đại tràng được khuyến cáo cho chảy máu túi thừa kháng trị.",
+   "ev": "Rách hội chứng Mallory-Weiss (Mallory-Weiss Tears) Vết rách Mallory-Weiss chiếm ~2–10% số ca nhập viện vì UGIB."
+  }
+ ],
+ "imgq": []
+}

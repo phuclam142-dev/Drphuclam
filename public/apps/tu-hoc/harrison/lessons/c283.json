@@ -1,0 +1,102 @@
+{
+ "ch": 283,
+ "section": 6,
+ "title_vi": "Chấn thương tim",
+ "title_en": "Cardiac Trauma",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân tầng nguy cơ và xử trí bệnh nhân nghi ngờ chấn thương tim đụng dập (BCI) dựa trên huyết động, điện tâm đồ, troponin nối tiếp và siêu âm tim.",
+  "Nhận diện nguy cơ tổn thương tim tiềm ẩn và xử trí cấp cứu ở bệnh nhân chấn thương tim xuyên thấu (hỏa khí, dao đâm, tràn máu màng ngoài tim)."
+ ],
+ "read": [
+  {
+   "t": "Cơ chế, hạn chế của CK-MB và chiến lược loại trừ, điều trị chấn thương tim đụng dập (BCI)"
+  },
+  {
+   "t": "Tiên lượng, tổn thương tiềm ẩn và chỉ định thăm dò phẫu thuật trong chấn thương tim xuyên thấu"
+  }
+ ],
+ "points": [
+  {
+   "q": "Tại sao không nên dựa vào CK-MB huyết thanh để chẩn đoán xác định chấn thương tim đụng dập (BCI)?",
+   "a": "CK-MB tăng ở ~20% bệnh nhân chấn thương ngực đụng dập nhưng có thể tăng giả khi kèm tổn thương cơ vân ồ ạt, và không có dấu hiệu hay triệu chứng đơn độc nào xác nhận được BCI."
+  },
+  {
+   "q": "Tiêu chuẩn phân tầng nguy cơ thấp trong chấn thương tim đụng dập và chỉ định phẫu thuật khẩn cấp là gì?",
+   "a": "Bệnh nhân huyết động ổn định có ECG bình thường và nồng độ troponin theo dõi nối tiếp bình thường có nguy cơ BCI thấp và thường không cần nhập viện vì vấn đề tim mạch. Ngược lại, biến chứng cơ học (hở van tim cấp, vỡ cơ tim) đòi hỏi phẫu thuật sửa chữa khẩn cấp."
+  },
+  {
+   "q": "So sánh tỷ lệ sống sót và tiên lượng huyết động trong chấn thương tim xuyên thấu?",
+   "a": "Vết thương do hỏa khí tử vong cao hơn dao đâm (20% nạn nhân bị bắn sống sót so với lên đến 65% nạn nhân bị đâm). Bệnh nhân trụy huyết động khi đến cấp cứu có tỷ lệ tử vong ~90%, trong khi ~75% bệnh nhân đủ ổn định để đưa vào phòng mổ sẽ sống sót."
+  },
+  {
+   "q": "Xử trí đối với bệnh nhân vết thương xuyên thấu ngực huyết động ổn định nhưng siêu âm tim thấy dịch màng ngoài tim nhỏ là gì?",
+   "a": "Có tới 20% bệnh nhân vết thương xuyên thấu ngực ổn định không triệu chứng vẫn có chấn thương tim xuyên thấu tiềm ẩn; nếu siêu âm tim phát hiện ngay cả một lượng dịch màng ngoài tim nhỏ, bệnh nhân cần được thăm dò phẫu thuật khẩn cấp để đánh giá thủng tim tiềm ẩn."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một nam thanh niên bị tai nạn ô tô đập ngực vào vô-lăng. Thái độ xử trí nào sau đây phù hợp nhất để loại trừ chấn thương tim đụng dập (BCI) có ý nghĩa?",
+   "o": [
+    "Dựa vào nồng độ CK-MB huyết thanh đơn độc vì không bị ảnh hưởng bởi chấn thương cơ vân",
+    "Nếu huyết động ổn định, ECG bình thường và troponin theo dõi nối tiếp bình thường thì nguy cơ BCI thấp và thường không cần nhập viện vì vấn đề tim mạch",
+    "Mọi bệnh nhân đều phải phẫu thuật mở ngực thăm dò ngay cả khi ECG và troponin bình thường",
+    "Chỉ dựa vào X-quang ngực thẳng để khẳng định hoặc loại trừ hoàn toàn BCI"
+   ],
+   "a": 1,
+   "e": "CK-MB có thể tăng giả khi tổn thương cơ vân ồ ạt; bệnh nhân huyết động ổn định có ECG bình thường và troponin theo dõi nối tiếp bình thường có nguy cơ BCI thấp và thường không cần nhập viện vì tim mạch.",
+   "ev": "Nồng độ isoenzyme creatine kinase cơ tim (CK-MB) huyết thanh tăng ở ~20% bệnh nhân bị chấn thương ngực đụng dập nhưng có thể tăng giả khi có tổn thương cơ vân ồ ạt... Bệnh nhân huyết động ổn định có ECG bình thường và nồng độ troponin theo dõi nối tiếp bình thường có nguy cơ BCI thấp và thường không cần nhập viện vì các vấn đề tim mạch."
+  },
+  {
+   "q": "Trong chấn thương ngực đụng dập nặng, diễn biến tự nhiên của vỡ động mạch chủ và vỡ tim thường biểu hiện như thế nào?",
+   "o": [
+    "Lên đến 40% bệnh nhân vỡ tim sống sót đủ lâu để đến trung tâm chấn thương chuyên khoa; vỡ động mạch chủ vào khoang màng phổi trái gần như luôn gây tử vong nhưng đôi khi được lớp áo ngoài bọc thành túi giả phình",
+    "Vỡ tim luôn gây tử vong 100% tại hiện trường và không ca nào kịp đến trung tâm chấn thương",
+    "Vỡ động mạch chủ vào khoang màng phổi trái thường tự cầm máu hoàn toàn sau 24 giờ nằm nghỉ",
+    "Các biến chứng cơ học như hở van cấp hay vỡ cơ tim nên trì hoãn phẫu thuật ít nhất 4 tuần"
+   ],
+   "a": 0,
+   "e": "Lên đến 40% bệnh nhân vỡ tim được báo cáo sống sót đủ lâu để đến trung tâm chấn thương chuyên khoa; vỡ động mạch chủ vào khoang màng phổi trái gần như luôn gây tử vong, nhưng vết rách đôi khi được lớp áo ngoài bọc thành túi giả phình phát hiện muộn.",
+   "ev": "Mặc dù nhìn chung gây tử vong, lên đến 40% bệnh nhân vỡ tim đã được báo cáo là sống sót đủ lâu để đến được một trung tâm chấn thương chuyên khoa. Vỡ động mạch chủ vào khoang màng phổi trái gần như luôn luôn gây tử vong; tuy nhiên, vết rách đôi khi có thể được bọc kín bởi lớp áo ngoài động mạch chủ, tạo thành một túi giả phình"
+  },
+  {
+   "q": "So sánh tiên lượng giữa vết thương tim do đạn bắn và dao đâm trong chấn thương xuyên thấu, tỷ lệ sống sót được ghi nhận là bao nhiêu?",
+   "o": [
+    "20% ở nạn nhân bị bắn so với lên đến 65% ở nạn nhân bị đâm",
+    "65% ở nạn nhân bị bắn và 20% ở nạn nhân bị đâm",
+    "90% ở cả hai nhóm nếu đến được khoa cấp cứu",
+    "Dưới 5% ở cả hai nhóm bất kể huyết động ban đầu"
+   ],
+   "a": 0,
+   "e": "Vết thương do hỏa khí có tỷ lệ tử vong cao hơn dao đâm: 20% nạn nhân bị bắn sống sót so với lên đến 65% nạn nhân bị đâm.",
+   "ev": "Hai mươi phần trăm (Twenty percent) nạn nhân bị bắn sống sót so với lên đến 65% nạn nhân bị đâm."
+  },
+  {
+   "q": "Một bệnh nhân bị vết thương dao đâm vùng ngực trái nhập cấp cứu trong tình trạng huyết động hoàn toàn ổn định và không có triệu chứng tim mạch. Siêu âm tim tại giường phát hiện một lượng nhỏ dịch màng ngoài tim. Bước xử trí tiếp theo là gì?",
+   "o": [
+    "Cho xuất viện theo dõi ngoại trú vì bệnh nhân huyết động ổn định",
+    "Chọc dịch màng ngoài tim như biện pháp điều trị triệt để duy nhất",
+    "Thăm dò phẫu thuật khẩn cấp để đánh giá khả năng thủng tim tiềm ẩn",
+    "Chỉ lặp lại siêu âm tim sau 7 ngày"
+   ],
+   "a": 2,
+   "e": "Có tới 20% bệnh nhân vết thương xuyên thấu ngực ổn định vẫn có chấn thương tim xuyên thấu tiềm ẩn; khi siêu âm tim thấy ngay cả lượng dịch màng ngoài tim nhỏ, cần thăm dò phẫu thuật khẩn cấp (chọc dịch chỉ là biện pháp tạm thời nếu có ép tim cấp).",
+   "ev": "Những bệnh nhân huyết động ổn định mà siêu âm tim phát hiện ngay cả một lượng dịch màng ngoài tim nhỏ cũng cần được thăm dò phẫu thuật khẩn cấp để đánh giá khả năng thủng tim tiềm ẩn."
+  },
+  {
+   "q": "Ở những người sống sót sau chấn thương tim xuyên thấu có xuất huyết màng ngoài tim, biến chứng muộn nào của màng ngoài tim có thể phát triển và cần phẫu thuật bóc vỏ màng ngoài tim?",
+   "o": [
+    "U nhầy thứ phát màng ngoài tim",
+    "Thuyên tắc mỡ vào xoang vành",
+    "Bóc tách động mạch chủ ngược dòng",
+    "Viêm màng ngoài tim co thắt"
+   ],
+   "a": 3,
+   "e": "Tình trạng xuất huyết màng ngoài tim sau chấn thương tim xuyên thấu tạo điều kiện phát triển viêm màng ngoài tim co thắt, có thể cần phẫu thuật bóc vỏ màng ngoài tim.",
+   "ev": "Ở một số người sống sót sau chấn thương tim xuyên thấu, tình trạng xuất huyết màng ngoài tim tạo điều kiện phát triển viêm co thắt (Chương 281), có thể cần phẫu thuật bóc vỏ màng ngoài tim."
+  }
+ ],
+ "imgq": []
+}

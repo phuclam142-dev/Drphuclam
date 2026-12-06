@@ -1,0 +1,105 @@
+{
+ "ch": 496,
+ "section": 20,
+ "title_vi": "Hiệu ứng Giả dược và Nocebo",
+ "title_en": "Placebo and Nocebo Effects",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt khái niệm giả dược (placebo), đáp ứng giả dược trong thử nghiệm lâm sàng và hiệu ứng giả dược/nocebo thực sự.",
+  "Giải thích các cơ chế tâm lý (kỳ vọng, điều kiện hóa) và bối cảnh điều trị (hình thức thuốc, môi trường, giao tiếp bác sĩ) tạo ra hiệu ứng giả dược/nocebo.",
+  "Áp dụng quy tắc đạo đức khi dùng giả dược trong thử nghiệm lâm sàng (tránh dùng đơn độc khi bệnh nặng đã có điều trị hiệu quả)."
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa Giả dược, Đáp ứng giả dược và Hiệu ứng Nocebo"
+  },
+  {
+   "t": "Vai trò của nhóm chứng giả dược trong thử nghiệm lâm sàng"
+  },
+  {
+   "t": "Các cơ chế tâm lý - sinh học và đặc tính bối cảnh điều trị"
+  },
+  {
+   "t": "Khía cạnh đạo đức trong nghiên cứu và thực hành lâm sàng"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phân biệt giả dược (placebo) và đáp ứng giả dược (placebo response)?",
+   "a": "Giả dược là phiên bản giả không chứa hoạt chất/chức năng mô phỏng thuốc hoặc thủ thuật thật. Đáp ứng giả dược là sự cải thiện quan sát thấy ở nhóm dùng giả dược trong thử nghiệm lâm sàng."
+  },
+  {
+   "q": "Các đặc tính bối cảnh nào làm thay đổi cường độ hiệu ứng giả dược?",
+   "a": "Hình dạng, màu sắc, nhãn mác của điều trị, đường dùng (tiêm vs uống), môi trường vật lý và thái độ giao tiếp của thầy thuốc."
+  },
+  {
+   "q": "Nguyên tắc đạo đức về sử dụng nhóm chứng giả dược trong thử nghiệm lâm sàng?",
+   "a": "Giả dược hiếm khi được sử dụng đơn độc trong các thử nghiệm bệnh lý nghiêm trọng (như ung thư) hoặc khi đã có sẵn một phương pháp điều trị hiệu quả được chứng minh."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong nghiên cứu y học, định nghĩa đúng nhất về 'đáp ứng giả dược' (placebo response) là gì?",
+   "o": [
+    "Sự cải thiện được quan sát thấy ở những bệnh nhân được phân vào nhóm điều trị bằng giả dược trong một thử nghiệm lâm sàng",
+    "Tác dụng phụ độc gan của thuốc mới",
+    "Sự thất bại hoàn toàn của mọi thuốc điều trị",
+    "Chỉ là lỗi nhập liệu thống kê"
+   ],
+   "a": 0,
+   "e": "Đáp ứng giả dược là sự cải thiện lâm sàng ghi nhận được ở nhóm nhận giả dược (gồm cả hiệu ứng giả dược thực sự, diễn tiến tự nhiên và hồi quy về trung bình).",
+   "ev": "Đáp ứng giả dược (Placebo response) Sự cải thiện được quan sát thấy ở những bệnh nhân được phân vào nhóm điều trị bằng giả dược trong một thử nghiệm lâm sàng."
+  },
+  {
+   "q": "Trong thử nghiệm lâm sàng đối với các bệnh lý nghiêm trọng (như ung thư) hoặc bệnh đã có sẵn phương pháp điều trị chuẩn hiệu quả, việc sử dụng giả dược đơn độc tuân theo nguyên tắc nào?",
+   "o": [
+    "Hiếm khi được sử dụng đơn độc vì lý do đạo đức (thay vào đó so sánh thuốc mới với điều trị chuẩn hoặc thêm vào nền chuẩn)",
+    "Bắt buộc dùng giả dược đơn độc cho 50% bệnh nhân ung thư giai đoạn cuối",
+    "Luôn ưu tiên giả dược hơn hóa trị",
+    "Không cần hội đồng đạo đức phê duyệt"
+   ],
+   "a": 0,
+   "e": "Không được phép trì hoãn điều trị hiệu quả ở bệnh nặng; do đó giả dược đơn độc hiếm khi được dùng trong thử nghiệm ung thư hay bệnh có điều trị chuẩn.",
+   "ev": "giả dược hiếm khi được sử dụng trong các thử nghiệm đối với các bệnh lý nghiêm trọng như ung thư hoặc khi đã có sẵn một phương pháp điều trị hiệu quả."
+  },
+  {
+   "q": "Yếu tố nào sau đây thuộc nhóm 'đặc tính của điều trị' có thể làm thay đổi mức độ hiệu ứng giả dược hoặc nocebo?",
+   "o": [
+    "Không bị ảnh hưởng bởi giao tiếp của bác sĩ",
+    "Chỉ phụ thuộc vào nhiệt độ phòng thí nghiệm",
+    "Hình dạng, màu sắc, nhãn mác, đường dùng và môi trường vật lý nơi điều trị",
+    "Chỉ xảy ra khi dùng đường tiêm tĩnh mạch"
+   ],
+   "a": 2,
+   "e": "Các tín hiệu bối cảnh như hình dạng, màu sắc, nhãn mác, đường dùng và môi trường điều trị tác động mạnh đến kỳ vọng và đáp ứng giả dược/nocebo.",
+   "ev": "Các đặc tính cụ thể bao gồm các yếu tố như hình dạng, màu sắc và nhãn mác của phương pháp điều trị; phương pháp dùng; và môi trường vật lý nơi tiến hành điều trị."
+  },
+  {
+   "q": "Để một loại thuốc mới được chứng minh có hiệu quả điều trị đặc hiệu thực sự trong thử nghiệm đối chứng giả dược, điều kiện thống kê bắt buộc là gì?",
+   "o": [
+    "Không cần nhóm đối chứng",
+    "Đáp ứng với thuốc chỉ cần bằng đáp ứng giả dược",
+    "Nhóm giả dược phải nặng hơn trước khi thử nghiệm",
+    "Đáp ứng với thuốc phải lớn hơn có ý nghĩa thống kê so với đáp ứng giả dược"
+   ],
+   "a": 3,
+   "e": "Thuốc thử nghiệm chỉ được xem là có hiệu quả đặc hiệu khi vượt trội có ý nghĩa thống kê so với nhóm giả dược.",
+   "ev": "nếu đáp ứng với thuốc không lớn hơn có ý nghĩa thống kê so với đáp ứng giả dược, phương..."
+  },
+  {
+   "q": "Trong lịch sử y học (cuối thế kỷ 18 – đầu thế kỷ 20), các phương pháp điều trị giả ban đầu còn được dùng vào mục đích nào?",
+   "o": [
+    "Thay thế hoàn toàn vắc-xin",
+    "Vạch trần các phương pháp điều trị không chính thống là trò lừa đảo hoặc không tốt hơn giả dược",
+    "Làm thuốc gây mê phẫu thuật",
+    "Chữa khỏi hoàn toàn bệnh lao"
+   ],
+   "a": 1,
+   "e": "Các thử nghiệm dùng giả dược có kiểm soát lịch sử giúp phân biệt liệu pháp thực sự có tác dụng với các phương pháp ngụy khoa học.",
+   "ev": "Từ cuối thế kỷ mười tám đến đầu thế kỷ hai mươi, các phương pháp điều trị giả cũng được sử dụng để vạch trần một số phương pháp điều trị không chính thống là trò lừa đảo—hoặc ít nhất là không tốt hơn giả dược."
+  }
+ ],
+ "imgq": []
+}

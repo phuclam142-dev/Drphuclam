@@ -1,0 +1,116 @@
+{
+ "ch": 200,
+ "section": 5,
+ "title_vi": "Cytomegalovirus và Các Loại Herpesvirus ở Người Type 6, 7 và 8",
+ "title_en": "Cytomegalovirus and Human Herpesvirus Types 6, 7, and 8",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân tích đặc điểm dịch tễ, biểu hiện lâm sàng và tiêu chuẩn chẩn đoán nhiễm CMV bẩm sinh cũng như ở bệnh nhân suy giảm miễn dịch (ghép tạng, HIV/AIDS).",
+  "Lựa chọn phác đồ dự phòng, điều trị nhiễm CMV (kể cả CMV kháng thuốc) và nhận diện vai trò sinh bệnh học của HHV-6, HHV-7, HHV-8 (KSHV)."
+ ],
+ "read": [
+  {
+   "t": "Cytomegalovirus (CMV) là tác nhân virus phổ biến nhất gây biến chứng ở người nhận ghép tạng và là căn nguyên hàng đầu gây nhiễm trùng bẩm sinh. Tỷ lệ hiện mắc chung của CMV bẩm sinh ước tính 0,67% (cao gấp ba lần ở các nước thu nhập thấp và trung bình [1,42%] so với thu nhập cao [0,48%]). Trong số trẻ sinh ra từ mẹ nhiễm CMV nguyên phát trong thai kỳ, 5–20% có biểu hiện lâm sàng (tử vong ~5%) với tật đầu nhỏ, vôi hóa nội sọ, chậm phát triển trong tử cung và sinh non (30–50%); trong số trẻ nhiễm không triệu chứng, 7–11% xuất hiện mất thính lực thần kinh giác quan trong 5 năm. Ở người nhiễm HIV, CMV thường gây viêm võng mạc hoặc bệnh lan tỏa khi tế bào T CD4+ giảm dưới 50/μL."
+  },
+  {
+   "t": "Chẩn đoán nhiễm CMV hoạt động dựa vào phát hiện CMV NAT hoặc kháng nguyên máu (xét nghiệm hàng tuần để theo dõi đáp ứng virus học); CMV DNA dịch não tủy hữu ích trong viêm não/đa rễ thần kinh, còn IgM có thể dương tính giả do yếu tố dạng thấp. Về điều trị và dự phòng: ở người nhận HSCT, điều trị đón đầu thường được ưu tiên và letermovir mang lại hiệu quả dự phòng tốt; ở ghép thận D+/R−, dự phòng valganciclovir 200 ngày hiệu quả hơn 100 ngày; ở người nhiễm HIV, dự phòng tốt nhất là duy trì CD4+ >100/μL bằng ART (không khuyến cáo dự phòng nguyên phát bằng ganciclovir/valganciclovir). Các thuốc điều trị gồm ganciclovir (hoạt tính mạnh hơn acyclovir), foscarnet (60 mg/kg mỗi 8 giờ hoặc 90 mg/kg mỗi 12 giờ trong 2 tuần), cidofovir (tấn công 5 mg/kg/tuần x 2 tuần, duy trì 3–5 mg/kg mỗi 2 tuần), và maribavir cho CMV kháng trị/khó trị. Ngoài ra, HHV-6 và HHV-7 có tỷ lệ huyết thanh dương tính cao toàn cầu (HHV-6 đạt gần 80% vào lúc 24 tháng tuổi), còn HHV-8 (KSHV) liên quan chặt chẽ với sarcoma Kaposi và u lympho xuất phát từ khoang cơ thể."
+  }
+ ],
+ "points": [
+  {
+   "q": "Khi nào bệnh nhân nhiễm HIV có nguy cơ cao mắc viêm võng mạc hoặc bệnh CMV lan tỏa, và biện pháp dự phòng nguyên phát tối ưu là gì?",
+   "a": "Nguy cơ cao đặc biệt khi số lượng tế bào T CD4+ giảm xuống dưới 50/μL. Biện pháp phòng ngừa tốt nhất là điều trị kháng retrovirus (ART) để duy trì CD4+ >100/μL; không khuyến cáo dự phòng nguyên phát bằng ganciclovir hay valganciclovir."
+  },
+  {
+   "q": "So sánh gánh nặng di chứng giữa trẻ nhiễm CMV bẩm sinh có triệu chứng và không triệu chứng lúc sinh?",
+   "a": "Trẻ từ mẹ nhiễm CMV nguyên phát trong thai kỳ có 5–20% biểu hiện lâm sàng (tử vong ~5%; 30–50% có tật đầu nhỏ, vôi hóa nội sọ, chậm phát triển tử cung, sinh non). Ở nhóm không triệu chứng lúc sinh, 7–11% sẽ phát triển mất thính lực thần kinh giác quan trong vòng 5 năm."
+  },
+  {
+   "q": "Chiến lược dự phòng và điều trị CMV kháng trị ở bệnh nhân ghép tạng gồm những lựa chọn nổi bật nào?",
+   "a": "Ở người nhận ghép thận D+/R−, valganciclovir dự phòng 200 ngày hiệu quả hơn 100 ngày; ở người nhận HSCT có nguy cơ cao, letermovir mang lại hiệu quả dự phòng tuyệt vời tránh độc tính tủy của ganciclovir. Với CMV kháng trị/khó trị, maribavir đã chứng minh hiệu quả cao hơn và độc tính thấp hơn trong thử nghiệm pha 3."
+  },
+  {
+   "q": "HHV-8 (KSHV) liên quan đặc hiệu đến những bệnh lý ác tính nào?",
+   "a": "Các trình tự DNA của HHV-8 (Kaposi’s sarcoma–associated herpesvirus) được phát hiện trong các mô sarcoma Kaposi (KS) và u lympho xuất phát từ khoang cơ thể (body cavity–based lymphoma) ở người nhiễm HIV."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một phụ nữ mang thai bị nhiễm CMV nguyên phát trong thai kỳ. Theo dữ liệu dịch tễ học trong Harrison, tỷ lệ trẻ sinh ra từ nhóm mẹ này sẽ phát triển mất thính lực thần kinh giác quan trong vòng 5 năm dù lúc sinh không có triệu chứng là bao nhiêu?",
+   "o": [
+    "7–11%",
+    "0,67%",
+    "30–50%",
+    "50%"
+   ],
+   "a": 0,
+   "e": "Ở trẻ nhiễm CMV bẩm sinh không triệu chứng lúc sinh, 7–11% sẽ phát triển mất thính lực thần kinh giác quan trong khoảng thời gian 5 năm.",
+   "ev": "Trong số các trẻ bị nhiễm không triệu chứng, 7−11% phát triển mất thính lực thần kinh giác quan trong khoảng thời gian 5 năm."
+  },
+  {
+   "q": "Một bệnh nhân nam nhiễm HIV chưa điều trị ART vào viện vì giảm thị lực. Ở ngưỡng tế bào T CD4+ máu ngoại vi nào dưới đây bệnh nhân đặc biệt có nguy cơ cao bị viêm võng mạc hoặc bệnh CMV lan tỏa?",
+   "o": [
+    "Dưới 350/μL",
+    "Dưới 50/μL",
+    "Dưới 100/μL",
+    "Dưới 200/μL"
+   ],
+   "a": 1,
+   "e": "Ở người nhiễm HIV, CMV dễ gây viêm võng mạc hoặc bệnh lan tỏa đặc biệt khi số lượng tế bào T CD4+ giảm xuống dưới 50/μL.",
+   "ev": "CMV là một tác nhân gây bệnh quan trọng ở những người nhiễm HIV (PWH) (Chương 208), ở đối tượng này virus có thể gây viêm võng mạc hoặc bệnh lan tỏa, đặc biệt khi số lượng tế bào T CD4+ trong máu ngoại vi giảm xuống dưới 50/μL."
+  },
+  {
+   "q": "Một bệnh nhân ghép tế bào gốc tạo máu (HSCT) bị nhiễm CMV kháng trị với ganciclovir. Thuốc nào sau đây hiện được sử dụng cho nhiễm CMV kháng trị/khó trị với bằng chứng từ thử nghiệm pha 3 cho thấy hiệu quả hơn và ít độc tính hơn các liệu pháp thay thế?",
+   "o": [
+    "Acyclovir liều cao",
+    "Foscarnet",
+    "Cidofovir",
+    "Maribavir"
+   ],
+   "a": 3,
+   "e": "Maribavir hiện được dùng cho các trường hợp nhiễm CMV kháng trị/khó trị, đã chứng minh hiệu quả hơn và độc tính thấp hơn trong thử nghiệm pha 3.",
+   "ev": "Maribavir hiện đang được sử dụng cho các trường hợp nhiễm CMV kháng trị/khó trị, vì nó đã được chứng minh trong một thử nghiệm pha 3 là hiệu quả hơn và có độc tính thấp hơn so với các liệu pháp thay thế."
+  },
+  {
+   "q": "Khi sử dụng xét nghiệm huyết thanh IgM đặc hiệu CMV để hỗ trợ chẩn đoán nhiễm CMV gần đây hoặc đang hoạt động, yếu tố nào sau đây có thể gây kết quả IgM dương tính giả?",
+   "o": [
+    "Yếu tố dạng thấp lưu hành",
+    "Kháng thể IgG ái lực cao",
+    "Tăng tiểu cầu phản ứng",
+    "Sử dụng letermovir dự phòng"
+   ],
+   "a": 0,
+   "e": "Các yếu tố dạng thấp (rheumatoid factor) lưu hành có thể dẫn đến kết quả xét nghiệm IgM đặc hiệu CMV dương tính giả.",
+   "ev": "Việc phát hiện IgM đặc hiệu CMV đôi khi hữu ích trong chẩn đoán nhiễm trùng gần đây hoặc đang hoạt động; tuy nhiên, các yếu tố dạng thấp lưu hành có thể dẫn đến các kết quả xét nghiệm IgM dương tính giả đôi khi xảy ra."
+  },
+  {
+   "q": "Một bệnh nhân nhiễm HIV xuất hiện tổn thương sarcoma Kaposi và tràn dịch màng phổi do u lympho xuất phát từ khoang cơ thể. Tác nhân herpesvirus nào liên quan trực tiếp đến hai bệnh lý này?",
+   "o": [
+    "Cytomegalovirus (CMV)",
+    "HHV-6",
+    "HHV-8 (KSHV)",
+    "HHV-7"
+   ],
+   "a": 2,
+   "e": "HHV-8 (còn gọi là KSHV - Kaposi’s sarcoma–associated herpesvirus) được phát hiện trong mô sarcoma Kaposi và u lympho xuất phát từ khoang cơ thể ở người nhiễm HIV.",
+   "ev": "Các trình tự DNA giống herpesvirus độc nhất đã được báo cáo trong các năm 1994 và 1995 trong các mô có nguồn gốc từ sarcoma Kaposi (KS) và u lympho xuất phát từ khoang cơ thể (body cavity–based lymphoma) xảy ra ở những người nhiễm HIV."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c200_01",
+   "q": "Hình ảnh soi đáy mắt của một bệnh nhân mắc AIDS biểu hiện tổn thương võng mạc hình cung kèm xuất huyết và phù gai thị. Biện pháp phòng ngừa nguyên phát tốt nhất đối với tình trạng này ở người nhiễm HIV là gì?",
+   "o": [
+    "Uống valganciclovir dự phòng kéo dài suốt đời khi CD4+ < 200/μL",
+    "Tiêm cidofovir 5 mg/kg mỗi 2 tuần ngay khi chẩn đoán HIV",
+    "Dùng liệu pháp kháng retrovirus (ART) đủ để duy trì tế bào T CD4+ trên 100/μL",
+    "Uống acyclovir dự phòng hàng ngày cho tất cả người bệnh AIDS"
+   ],
+   "a": 2,
+   "e": "Bệnh cơ quan đích do CMV (như viêm võng mạc) ở người nhiễm HIV được phòng ngừa tốt nhất bằng ART duy trì CD4+ >100/μL; dự phòng nguyên phát bằng ganciclovir hoặc valganciclovir không được khuyến cáo.",
+   "ev": "Đối với người nhiễm HIV (PWH), bệnh cơ quan đích do CMV được phòng ngừa tốt nhất bằng cách sử dụng liệu pháp kháng retrovirus đủ để duy trì số lượng tế bào T CD4+ trên 100/μL; dự phòng nguyên phát bằng ganciclovir hoặc valganciclovir không được khuyến cáo."
+  }
+ ]
+}

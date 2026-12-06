@@ -1,0 +1,102 @@
+{
+ "ch": 79,
+ "section": 4,
+ "title_vi": "Nhiễm trùng ở bệnh nhân ung thư",
+ "title_en": "Infections in Patients with Cancer",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Áp dụng chiến lược dự phòng kháng sinh và xử trí kịp thời sốt giảm bạch cầu hạt trung tính (NF) ở bệnh nhân ung thư.",
+  "Nhận diện các tác nhân nhiễm trùng đặc hiệu theo khiếm khuyết miễn dịch và diễn giải kết quả cấy máu, xét nghiệm virus."
+ ],
+ "read": [
+  {
+   "t": "Nhiễm trùng là biến chứng quan trọng làm tăng tỷ lệ nhập viện và tử vong ở bệnh nhân ung thư. Với sốt giảm bạch cầu hạt trung tính (NF), lý tưởng nhất kháng sinh phải được dùng trong vòng 1 giờ kể từ khi khởi phát; đơn trị liệu theo kinh nghiệm tiêu chuẩn áp dụng cho bệnh nhân NF ổn định lâm sàng không rõ nguyên nhân. Dự phòng bằng fluoroquinolone (như levofloxacin) được cân nhắc ở người lớn giảm bạch cầu hạt trung tính kéo dài (ANC <500/µL trong ≥7 ngày), đồng thời bệnh nhân suy giảm miễn dịch nặng cần tránh tiếp xúc công trường xây dựng."
+  },
+  {
+   "t": "Các khiếm khuyết miễn dịch riêng biệt gợi ý nhóm mầm bệnh đặc thù: người không có lách tăng nguy cơ nhiễm babesia, sốt rét, Capnocytophaga canimorsus (vết cắn/cào động vật) và Salmonella; bạch cầu tế bào tóc tăng nguy cơ mycobacteria không lao; còn Bacillus cereus có thể gây viêm màng não và áp xe não khó điều trị ở bệnh nhân giảm bạch cầu trung tính mắc bạch cầu cấp. Khi chỉ có 1 trong nhiều chai cấy máu dương tính với hệ vi sinh da bình thường (nhất là >24 giờ mới dương tính), nên nghĩ đến định cư hoặc nhiễm bẩn; nồng độ HHV-6 cao trong máu ở bối cảnh không điển hình gợi ý tích hợp nhiễm sắc thể (~1% dân số)."
+  }
+ ],
+ "points": [
+  {
+   "q": "Thời gian vàng dùng kháng sinh trong sốt giảm bạch cầu hạt trung tính (NF) và ngưỡng dự phòng fluoroquinolone?",
+   "a": "Lý tưởng nhất kháng sinh nên được dùng trong vòng 1 giờ kể từ khi khởi phát NF; dự phòng bằng fluoroquinolone (như levofloxacin) cân nhắc ở người lớn giảm bạch cầu trung tính kéo dài (ANC <500/µL trong ≥7 ngày)."
+  },
+  {
+   "q": "Các tác nhân nhiễm trùng đặc trưng cần lưu ý ở người không có lách và bệnh nhân bạch cầu tế bào tóc?",
+   "a": "Người không có lách tăng nguy cơ babesiosis, sốt rét, Capnocytophaga canimorsus (vết cắn/cào động vật) và Salmonella; bệnh nhân bạch cầu tế bào tóc có tăng nguy cơ nhiễm mycobacteria không lao."
+  },
+  {
+   "q": "Cách phân biệt nhiễm bẩn cấy máu với nhiễm khuẩn huyết thật sự và lưu ý về siêu âm tim thường quy?",
+   "a": "Giả định định cư hoặc nhiễm bẩn khi chỉ 1 trong nhiều chai cấy máu dương tính với hệ vi sinh da bình thường, đặc biệt nếu >24 giờ mới dương tính; không khuyến cáo siêu âm tim thường quy trong mọi ca nhiễm khuẩn huyết ở bệnh nhân giảm bạch cầu trung tính."
+  },
+  {
+   "q": "Ý nghĩa lâm sàng của việc phát hiện nồng độ cao HHV-6 trong máu hoặc nhiễm trùng do Bacillus cereus ở bệnh nhân bạch cầu cấp?",
+   "a": "Phát hiện HHV-6 nồng độ cao trong máu ở bối cảnh khác gợi ra tích hợp nhiễm sắc thể của HHV-6 (gặp ở ~1% dân số); Bacillus cereus có thể gây viêm màng não và áp xe não khó điều trị ở bệnh nhân bạch cầu cấp giảm bạch cầu trung tính."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong xử trí sốt giảm bạch cầu hạt trung tính (NF) ở bệnh nhân ung thư, thời điểm lý tưởng để bắt đầu dùng kháng sinh là bao lâu kể từ khi khởi phát?",
+   "o": [
+    "Sau khi có kết quả cấy máu sau 24 giờ",
+    "Trong vòng 1 giờ",
+    "Trong vòng 6–12 giờ",
+    "Sau 48 giờ nếu sốt không tự hạ"
+   ],
+   "a": 1,
+   "e": "Lý tưởng nhất, kháng sinh phổ rộng nên được dùng trong vòng 1 giờ kể từ khi khởi phát sốt giảm bạch cầu hạt trung tính.",
+   "ev": "Lý tưởng nhất, kháng sinh nên được dùng trong vòng 1 giờ (1 h) kể từ khi khởi phát NF."
+  },
+  {
+   "q": "Điều trị dự phòng bằng fluoroquinolone (như levofloxacin) được cân nhắc ở người lớn có giảm bạch cầu hạt trung tính kéo dài với ngưỡng nào?",
+   "o": [
+    "ANC <500/µL trong ≥7 ngày",
+    "ANC <1500/µL trong ≥2 ngày",
+    "ANC <1000/µL trong 24 giờ",
+    "Mọi bệnh nhân có sốt nhẹ không giảm bạch cầu"
+   ],
+   "a": 0,
+   "e": "Dự phòng bằng fluoroquinolone như levofloxacin nên cân nhắc khi giảm bạch cầu trung tính kéo dài với ANC <500/µL trong ≥7 ngày.",
+   "ev": "Ví dụ, điều trị dự phòng bằng một fluoroquinolone như levofloxacin nên được cân nhắc ở người lớn có giảm bạch cầu hạt trung tính kéo dài (ví dụ: ANC <500/µL trong ≥7 ngày)."
+  },
+  {
+   "q": "Bệnh nhân không có lách có nguy cơ cao mắc nhiễm trùng do các tác nhân nào sau đây?",
+   "o": [
+    "Tích hợp nhiễm sắc thể HHV-6",
+    "Chỉ nhiễm virus đường hô hấp trên thông thường",
+    "Babesiosis, sốt rét, Capnocytophaga canimorsus và Salmonella",
+    "Viêm màng não do Bacillus cereus là chủ yếu"
+   ],
+   "a": 2,
+   "e": "Cá nhân không có lách tăng nguy cơ babesiosis, sốt rét, nhiễm Capnocytophaga canimorsus (liên quan vết cắn/cào động vật) và các loài Salmonella.",
+   "ev": "Các cá nhân không có lách cũng có tăng nguy cơ mắc bệnh do babesia (babesiosis), sốt rét, và nhiễm trùng do Capnocytophaga canimorsus (liên quan đến vết cắn hoặc vết cào của động vật) và các loài Salmonella."
+  },
+  {
+   "q": "Khi chỉ có một trong số nhiều chai cấy máu dương tính với hệ vi sinh bình thường trên da và mất hơn 24 giờ mới chuyển dương tính, nên nhận định thế nào?",
+   "o": [
+    "Chắc chắn viêm nội tâm mạc nhiễm khuẩn, bắt buộc siêu âm tim ngay",
+    "Ngừng toàn bộ thuốc kháng sinh và chuyển sang corticosteroid liều cao",
+    "Chỉ định sinh thiết phổi qua da khẩn cấp",
+    "Nên giả định là tình trạng định cư hoặc nhiễm bẩn"
+   ],
+   "a": 3,
+   "e": "Một chai duy nhất dương tính với hệ vi sinh da bình thường, nhất là sau >24 giờ ủ, gợi ý định cư hoặc nhiễm bẩn mẫu.",
+   "ev": "Tình trạng định cư hoặc nhiễm bẩn nên được giả định khi chỉ có một trong số nhiều chai cấy máu dương tính với hệ vi sinh bình thường trên da, đặc biệt nếu cấy máu mất hơn 24 giờ (24 h) mới chuyển sang dương tính."
+  },
+  {
+   "q": "Nhận định nào sau đây ĐÚNG về tác nhân nhiễm trùng đặc biệt ở bệnh nhân ung thư?",
+   "o": [
+    "Bệnh bạch cầu tế bào tóc tăng nguy cơ nhiễm mycobacteria không lao",
+    "Tích hợp nhiễm sắc thể của HHV-6 gặp ở khoảng 25% dân số",
+    "Siêu âm tim thường quy được khuyến cáo cho mọi ca nhiễm khuẩn huyết giảm bạch cầu hạt",
+    "Bệnh nhân suy giảm miễn dịch nặng nên sửa chữa nhà cửa để tăng thông khí"
+   ],
+   "a": 0,
+   "e": "Bệnh bạch cầu tế bào tóc tăng nguy cơ nhiễm mycobacteria không lao; tích hợp HHV-6 gặp ở ~1% dân số; không khuyến cáo siêu âm tim thường quy cho mọi ca nhiễm khuẩn huyết giảm bạch cầu hạt và cần tránh công trường xây dựng.",
+   "ev": "Các loạt ca bệnh gợi ý rằng bệnh nhân mắc bệnh bạch cầu tế bào tóc có tăng nguy cơ nhiễm mycobacteria không lao (nontuberculous mycobacterial infections)."
+  }
+ ],
+ "imgq": []
+}

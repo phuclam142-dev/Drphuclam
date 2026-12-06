@@ -1,0 +1,102 @@
+{
+ "ch": 197,
+ "section": 5,
+ "title_vi": "Nhiễm Virus Herpes Simplex",
+ "title_en": "Herpes Simplex Virus Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày mối liên quan giữa HSV-2 và nguy cơ nhiễm HIV-1, tỷ lệ phát hiện HSV DNA huyết thanh trong herpes sinh dục nguyên phát và nguy cơ HSV sơ sinh.",
+  "Nắm được nguyên tắc dùng acyclovir theo kinh nghiệm khi nghi ngờ viêm não do HSV, thời gian điều trị và vai trò valacyclovir giảm lây truyền."
+ ],
+ "read": [
+  {
+   "t": "Các virus herpes simplex (HSV-1, HSV-2) gây nhiễm trùng đa dạng tại da niêm mạc, hệ thần kinh ngoại biên, hệ thần kinh trung ương và đôi khi nội tạng. Việc nhận biết và điều trị kịp thời làm giảm đáng kể tỷ lệ mắc bệnh và tử vong. Trên quy mô dân số, nhiễm HSV-2 làm tăng gấp 2 đến 4 lần nguy cơ nhiễm HIV-1. Trong các ca herpes sinh dục nguyên phát thực sự, DNA của HSV có thể phát hiện trong huyết thanh ở khoảng 30% trường hợp."
+  },
+  {
+   "t": "Về xử trí cấp cứu và sản khoa, cần chỉ định acyclovir ngay cho bệnh nhân nghi ngờ viêm não do HSV cho đến khi xác nhận hoặc có chẩn đoán thay thế; thời gian điều trị HSV có thể kéo dài từ 7 đến 21 ngày (hoặc phác đồ uống famciclovir liều đơn 1500 mg cho một số thể niêm mạc). Nhiễm HSV nguyên phát trong thai kỳ hiếm khi lan tỏa nhưng có thể gây tử vong cho cả mẹ và thai, và 30–50% trẻ mắc HSV sơ sinh được sinh ra từ các bà mẹ có tiền sử herpes sinh dục xác định. Trong phòng ngừa lây truyền, chỉ có valacyclovir có thử nghiệm lâm sàng chứng minh làm giảm lây truyền HSV-2 giữa các bạn tình."
+  }
+ ],
+ "points": [
+  {
+   "q": "Nhiễm HSV-2 tác động thế nào đến nguy cơ nhiễm HIV-1 trên quy mô dân số?",
+   "a": "Nhiễm HSV-2 có liên quan đến sự gia tăng gấp hai đến bốn lần (2–4 lần) nguy cơ nhiễm HIV-1."
+  },
+  {
+   "q": "Tỷ lệ phát hiện DNA của HSV trong huyết thanh ở herpes sinh dục nguyên phát và tiền sử mẹ ở trẻ mắc HSV sơ sinh là bao nhiêu?",
+   "a": "Phát hiện HSV DNA huyết thanh thấy trong ~30% ca herpes sinh dục nguyên phát thực sự; 30–50% trẻ sơ sinh mắc HSV sơ sinh được sinh ra từ các bà mẹ đã có tiền sử herpes sinh dục xác định."
+  },
+  {
+   "q": "Nguyên tắc dùng acyclovir ở bệnh nhân nghi ngờ viêm não do HSV là gì?",
+   "a": "Dùng acyclovir cho những bệnh nhân nghi ngờ viêm não do HSV cho đến khi chẩn đoán được xác nhận hoặc đưa ra chẩn đoán thay thế."
+  },
+  {
+   "q": "Thuốc kháng virus nào duy nhất có thử nghiệm lâm sàng chứng minh làm giảm lây truyền HSV-2 giữa các bạn tình?",
+   "a": "Chỉ có valacyclovir đã trải qua các thử nghiệm lâm sàng chứng minh làm giảm sự lây truyền nhiễm HSV-2 giữa các bạn tình."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trên quy mô dân số, nhiễm HSV-2 có liên quan đến sự gia tăng nguy cơ nhiễm HIV-1 ở mức độ nào?",
+   "o": [
+    "Tăng 10%",
+    "Tăng gấp 20 lần",
+    "Tăng gấp hai đến bốn lần (two- to fourfold)",
+    "Không làm thay đổi nguy cơ"
+   ],
+   "a": 2,
+   "e": "Trên quy mô dân số, nhiễm HSV-2 làm tăng gấp hai đến bốn lần nguy cơ nhiễm HIV-1.",
+   "ev": "Cụ thể hơn, trên quy mô dân số, nhiễm HSV-2 có liên quan đến sự gia tăng gấp hai đến bốn lần (two- to fourfold) nguy cơ nhiễm HIV-1."
+  },
+  {
+   "q": "Tỷ lệ phát hiện DNA của HSV trong huyết thanh ở các trường hợp herpes sinh dục nguyên phát thực sự là xấp xỉ bao nhiêu?",
+   "o": [
+    "~30%",
+    "~3%",
+    "~75%",
+    "~99%"
+   ],
+   "a": 0,
+   "e": "HSV DNA trong huyết thanh được phát hiện ở khoảng ~30% trường hợp herpes sinh dục nguyên phát thực sự.",
+   "ev": "Sự phát hiện DNA của HSV trong huyết thanh được tìm thấy trong ~30% trường hợp herpes sinh dục nguyên phát thực sự."
+  },
+  {
+   "q": "Bao nhiêu phần trăm trẻ sơ sinh mắc HSV sơ sinh được sinh ra từ những bà mẹ đã có tiền sử herpes sinh dục xác định?",
+   "o": [
+    "5–10%",
+    "100%",
+    "80–90%",
+    "30–50%"
+   ],
+   "a": 3,
+   "e": "30–50% trẻ sơ sinh mắc HSV sơ sinh được sinh ra từ những bà mẹ đã có tiền sử herpes sinh dục xác định.",
+   "ev": "Bất chấp tần suất lây truyền HSV thấp trong bối cảnh này, 30–50% trẻ sơ sinh mắc HSV sơ sinh được sinh ra từ những bà mẹ đã có tiền sử herpes sinh dục xác định."
+  },
+  {
+   "q": "Thuốc nào là thuốc duy nhất đã trải qua các thử nghiệm lâm sàng chứng minh làm giảm sự lây truyền nhiễm HSV-2 giữa các bạn tình?",
+   "o": [
+    "Cidofovir bôi tại chỗ",
+    "Valacyclovir",
+    "Ganciclovir",
+    "Baloxavir"
+   ],
+   "a": 1,
+   "e": "Chỉ có valacyclovir đã trải qua các thử nghiệm lâm sàng chứng minh giúp giảm lây truyền HSV-2 giữa các bạn tình.",
+   "ev": "Chỉ có valacyclovir là đã trải qua các thử nghiệm lâm sàng chứng minh làm giảm sự lây truyền nhiễm HSV-2 giữa các bạn tình."
+  },
+  {
+   "q": "Thời gian điều trị HSV (như các thể nặng) có thể dao động trong khoảng nào và khuyến cáo đối với nghi ngờ viêm não do HSV là gì?",
+   "o": [
+    "7 đến 21 ngày; dùng acyclovir cho bệnh nhân nghi ngờ viêm não HSV cho đến khi xác nhận hoặc có chẩn đoán thay thế",
+    "1–2 ngày; chỉ dùng acyclovir sau khi có kết quả PCR dương tính",
+    "6 tháng; dùng doxycycline thay thế",
+    "3 ngày; dùng thuốc bôi tại chỗ đơn thuần"
+   ],
+   "a": 0,
+   "e": "Thời gian điều trị dao động 7–21 ngày, và cần dùng acyclovir cho bệnh nhân nghi ngờ viêm não do HSV cho đến khi chẩn đoán được xác nhận hoặc loại trừ bằng chẩn đoán thay thế.",
+   "ev": "acyclovir cho những bệnh nhân nghi ngờ viêm não do HSV cho đến khi chẩn đoán được xác nhận hoặc đưa ra chẩn đoán thay thế. || Thời gian điều trị có thể dao động từ 7 đến 21 ngày (7 to 21 days)."
+  }
+ ],
+ "imgq": []
+}

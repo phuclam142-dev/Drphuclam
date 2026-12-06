@@ -1,0 +1,102 @@
+{
+ "ch": 394,
+ "section": 12,
+ "title_vi": "Sinh lý học và các xét nghiệm tuyến giáp",
+ "title_en": "Thyroid Gland Physiology and Testing",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày được đặc điểm trọng lượng tuyến giáp, vai trò kênh NIS trong xạ hình/điều trị đồng vị iod và ái lực thụ thể cũng như protein vận chuyển T4, T3.",
+  "Giải thích được sự gia tăng nhu cầu levothyroxine trong thai kỳ, hướng dẫn ngừng biotin trước xét nghiệm và ý nghĩa nhận diện rối loạn protein gắn kết."
+ ],
+ "read": [
+  {
+   "t": "Tuyến giáp bình thường nặng 12–20 g, giàu mạch máu và mật độ mềm; sản xuất T4 và T3 tác động qua thụ thể TRα và TRβ, trong đó T3 gắn thụ thể với ái lực lớn hơn T4 từ 10–15 lần. Biểu hiện chọn lọc của NIS cho phép xạ hình đồng vị, điều trị cường giáp và triệt đốt ung thư tuyến giáp bằng iod phóng xạ."
+  },
+  {
+   "t": "TTR vận chuyển ~10% T4 nhưng rất ít T3; nhu cầu hormone tuyến giáp tăng tới 45% trong thai kỳ ở phụ nữ suy giáp đang điều trị levothyroxine. Cần khuyên bệnh nhân ngừng dùng biotin ít nhất 2 ngày trước khi xét nghiệm chức năng tuyến giáp."
+  }
+ ],
+ "points": [
+  {
+   "q": "Ý nghĩa lâm sàng của sự biểu hiện chọn lọc kênh NIS tại tuyến giáp là gì?",
+   "a": "Sự biểu hiện chọn lọc của NIS trong tuyến giáp cho phép thực hiện xạ hình đồng vị, điều trị cường giáp và triệt đốt ung thư tuyến giáp bằng các đồng vị phóng xạ của iod mà không ảnh hưởng đáng kể đến các cơ quan khác."
+  },
+  {
+   "q": "So sánh ái lực thụ thể giữa T3 và T4, cũng như vai trò vận chuyển của TTR?",
+   "a": "T3 liên kết với thụ thể hormone tuyến giáp (TRα và TRβ) với ái lực lớn hơn 10–15 lần so với T4, giải thích hiệu lực cao hơn của T3; trong huyết tương, TTR vận chuyển ~10% T4 nhưng rất ít T3."
+  },
+  {
+   "q": "Nhu cầu levothyroxine thay đổi thế nào trong thai kỳ và bệnh nhân cần dặn dò gì về biotin?",
+   "a": "Ở phụ nữ suy giáp đang điều trị bằng levothyroxine, nhu cầu hormone tuyến giáp tăng tới 45% trong thai kỳ. Bệnh nhân nên được khuyên ngừng dùng biotin ít nhất 2 ngày trước khi làm xét nghiệm tuyến giáp."
+  },
+  {
+   "q": "Vì sao cần chẩn đoán đúng các rối loạn di truyền protein gắn kết dù không có chỉ định điều trị?",
+   "a": "Ở hầu hết bệnh nhân không cần điều trị; việc thiết lập chẩn đoán chính xác nhằm tránh điều trị nhầm như cường giáp và cung cấp tư vấn di truyền."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trọng lượng của tuyến giáp bình thường ở người trưởng thành nằm trong khoảng nào?",
+   "o": [
+    "12–20 g",
+    "1–2 g",
+    "40–60 g",
+    "80–100 g"
+   ],
+   "a": 0,
+   "e": "Tuyến giáp bình thường có trọng lượng từ 12–20 g, giàu mạch máu và mật độ mềm.",
+   "ev": "Tuyến giáp bình thường có trọng lượng từ 12–20 g, giàu mạch máu và mật độ mềm."
+  },
+  {
+   "q": "Vì sao T3 có hiệu lực sinh học mạnh hơn T4 tại mô đích?",
+   "o": [
+    "T3 liên kết với thụ thể hormone tuyến giáp với ái lực lớn hơn 10–15 lần so với T4",
+    "T3 được TTR vận chuyển với tỷ lệ 90%",
+    "T3 có thời gian bán hủy dài hơn T4 gấp 10 lần",
+    "T4 không thể đi qua màng tế bào đích"
+   ],
+   "a": 0,
+   "e": "T3 liên kết với thụ thể với ái lực lớn hơn 10–15 lần so với T4, điều này giải thích cho hiệu lực tăng lên của nó.",
+   "ev": "T3 liên kết với ái lực lớn hơn 10–15 lần so với T4, điều này giải thích cho hiệu lực tăng lên của nó."
+  },
+  {
+   "q": "Một phụ nữ suy giáp đang điều trị duy trì ổn định bằng levothyroxine khi mang thai thì nhu cầu hormone tuyến giáp có thể tăng tối đa khoảng bao nhiêu?",
+   "o": [
+    "Tăng tới 10%",
+    "Tăng tới 20%",
+    "Không thay đổi hoặc giảm nhẹ",
+    "Tăng tới 45%"
+   ],
+   "a": 3,
+   "e": "Nhu cầu hormone tuyến giáp tăng tới 45% trong thai kỳ ở những phụ nữ suy giáp được điều trị bằng levothyroxine.",
+   "ev": "Nhu cầu hormone tuyến giáp tăng tới 45% trong thai kỳ ở những phụ nữ suy giáp được điều trị bằng levothyroxine."
+  },
+  {
+   "q": "Để tránh nhiễu kết quả xét nghiệm chức năng tuyến giáp, bệnh nhân nên được khuyên ngừng dùng biotin trong thời gian tối thiểu bao lâu?",
+   "o": [
+    "Ít nhất 2 giờ",
+    "Ít nhất 2 tháng",
+    "Ít nhất 2 ngày",
+    "Không cần ngừng biotin trước xét nghiệm"
+   ],
+   "a": 2,
+   "e": "Bệnh nhân nên được khuyên ngừng dùng biotin trong ít nhất 2 ngày trước khi xét nghiệm.",
+   "ev": "Do đó, bệnh nhân nên được khuyên ngừng dùng biotin trong ít nhất 2 ngày trướ"
+  },
+  {
+   "q": "Yếu tố phân tử nào giúp xạ hình tuyến giáp, điều trị cường giáp và triệt đốt ung thư tuyến giáp bằng iod phóng xạ đạt tính chọn lọc cao?",
+   "o": [
+    "Sự hiện diện độc quyền của TTR trong tế bào nang giáp",
+    "Sự biểu hiện chọn lọc của kênh NIS trong tuyến giáp",
+    "Thụ thể TRβ chỉ có ở mô tuyến giáp",
+    "Nồng độ TSH cao ức chế hấp thu ở gan"
+   ],
+   "a": 1,
+   "e": "Sự biểu hiện chọn lọc của NIS trong tuyến giáp cho phép dùng đồng vị phóng xạ iod chẩn đoán và điều trị mà không ảnh hưởng đáng kể các cơ quan khác.",
+   "ev": "Sự biểu hiện chọn lọc của NIS trong tuyến giáp cho phép xạ hình đồng vị, điều trị cường giáp và triệt đốt ung thư tuyến giáp bằng các đồng vị phóng xạ của iod mà không gây ảnh hưởng đáng kể đến các cơ quan khác."
+  }
+ ],
+ "imgq": []
+}

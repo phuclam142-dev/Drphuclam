@@ -1,0 +1,98 @@
+{
+ "ch": 305,
+ "section": 7,
+ "title_vi": "Bệnh màng phổi (Disorders of the Pleura)",
+ "title_en": "Disorders of the Pleura",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu sinh lý áp lực khoang màng phổi (–3 đến –5 cmH2O) và khả năng dẫn lưu của mạch bạch huyết.",
+  "Nắm được ý nghĩa phân biệt dịch thấm và dịch tiết, ý nghĩa LDH >900 IU/L và amylase dịch màng phổi tăng cao."
+ ],
+ "read": [
+  {
+   "t": "Khoang màng phổi duy trì áp lực khoảng –3 đến –5 cmH2O; các mạch bạch huyết có khả năng hấp thu lượng dịch gấp 20 lần lượng dịch hình thành bình thường."
+  },
+  {
+   "t": "Phân biệt dịch thấm và dịch tiết nhằm xác định khi nào cần làm thêm thủ thuật chẩn đoán tìm nguyên nhân. LDH dịch màng phổi >900 IU/L gợi ý cần dẫn lưu/tháo dịch; amylase dịch màng phổi tăng cao gợi ý vỡ thực quản hoặc bệnh lý tụy."
+  }
+ ],
+ "points": [
+  {
+   "q": "Áp lực bình thường trong khoang màng phổi và khả năng hấp thu của mạch bạch huyết?",
+   "a": "Áp lực –3 đến –5 cmH2O; mạch bạch huyết hấp thu được lượng dịch gấp 20 lần mức bình thường."
+  },
+  {
+   "q": "Ý nghĩa của nồng độ LDH dịch màng phổi >900 IU/L trong tràn dịch cận viêm?",
+   "a": "Gợi ý sự cần thiết phải tháo dịch/dẫn lưu màng phổi."
+  },
+  {
+   "q": "Khi nồng độ amylase trong dịch màng phổi tăng cao, cần nghĩ đến hai chẩn đoán chính nào?",
+   "a": "Vỡ thực quản hoặc bệnh lý tuyến tụy."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khả năng hấp thu dịch của các mạch bạch huyết khoang màng phổi lớn gấp bao nhiêu lần so với lượng dịch được hình thành bình thường?",
+   "o": [
+    "Bằng đúng 1 lần",
+    "Gấp 2 lần",
+    "Gấp 20 lần",
+    "Gấp 100 lần"
+   ],
+   "a": 2,
+   "e": "Các mạch bạch huyết có khả năng hấp thu lượng dịch gấp 20 lần lượng dịch sinh lý bình thường.",
+   "ev": "Các mạch bạch huyết có khả năng hấp thu lượng dịch gấp 20 lần (20 times) so với lượng dịch được hình thành bình thường."
+  },
+  {
+   "q": "Nếu nồng độ amylase trong dịch màng phổi tăng cao, hai chẩn đoán có khả năng xảy ra nhất là gì?",
+   "o": [
+    "Suy tim sung huyết hoặc xơ gan",
+    "Vỡ thực quản hoặc bệnh lý tuyến tụy",
+    "Thuyên tắc phổi hoặc tăng áp phổi",
+    "Hội chứng thận hư hoặc suy dinh dưỡng"
+   ],
+   "a": 1,
+   "e": "Amylase dịch màng phổi tăng cao gợi ý vỡ thực quản (amylase nước bọt) hoặc viêm tụy/giả nang tụy.",
+   "ev": "Nếu nồng độ amylase trong dịch màng phổi tăng cao, chẩn đoán vỡ thực quản hoặc bệnh lý tuyến tụy có khả năng xảy ra."
+  },
+  {
+   "q": "Nồng độ LDH dịch màng phổi tăng cao (>900 IU/L) trong bối cảnh tràn dịch màng phổi gợi ý quyết định xử trí nào?",
+   "o": [
+    "Ngưng kháng sinh ngay lập tức",
+    "Chỉ cần theo dõi ngoại trú không can thiệp",
+    "Chống chỉ định chọc dò màng phổi",
+    "Sự cần thiết phải tháo/dẫn lưu dịch màng phổi"
+   ],
+   "a": 3,
+   "e": "LDH dịch màng phổi >900 IU/L phản ánh mức độ viêm nặng, gợi ý cần tháo dịch/dẫn lưu.",
+   "ev": "LDH dịch màng phổi tăng cao (>900 IU/L) là một đặc điểm khác gợi ý sự cần thiết phải tháo dịch màng phổi."
+  },
+  {
+   "q": "Khoang màng phổi bình thường được duy trì ở mức áp lực âm khoảng bao nhiêu?",
+   "o": [
+    "–3 đến –5 cmH2O",
+    "+10 đến +15 cmH2O",
+    "0 cmH2O",
+    "–30 đến –40 cmH2O"
+   ],
+   "a": 0,
+   "e": "Sự cân bằng giữa lực co hồi đàn hồi phổi và thành ngực duy trì áp lực khoang màng phổi khoảng –3 đến –5 cmH2O.",
+   "ev": "Khoang này được duy trì ở áp lực khoảng –3 đến –5 cmH2O"
+  },
+  {
+   "q": "Lý do chính để phân biệt tràn dịch màng phổi dịch thấm và dịch tiết là gì?",
+   "o": [
+    "Dịch tiết cần chỉ định thêm các thủ thuật chẩn đoán bổ sung để xác định nguyên nhân",
+    "Dịch thấm luôn phải phẫu thuật cắt màng phổi",
+    "Dịch tiết không bao giờ do nhiễm trùng",
+    "Để quyết định có cần chụp X-quang ngực hay không"
+   ],
+   "a": 0,
+   "e": "Nếu là dịch thấm, điều trị bệnh nền (như suy tim); nếu là dịch tiết, cần thăm dò chẩn đoán bổ sung tìm nguyên nhân tại chỗ.",
+   "ev": "Lý do chính để thực hiện sự phân biệt này là các thủ thuật chẩn đoán bổ sung được chỉ định đối với dịch tiết để xác định nguyên nhân."
+  }
+ ],
+ "imgq": []
+}

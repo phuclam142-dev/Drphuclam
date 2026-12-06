@@ -1,0 +1,98 @@
+{
+ "ch": 365,
+ "section": 11,
+ "title_vi": "Giải mẫn cảm thuốc (Desensitization)",
+ "title_en": "Desensitization",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được ngưỡng thời gian và nồng độ tryptase chẩn đoán phản ứng type I/hỗn hợp.",
+  "Hiểu tính chất tạm thời của giải mẫn cảm (phải lặp lại nếu gián đoạn ≥2 thời gian bán thải) và vai trò của HLA trong phản ứng da nặng (SCAR)."
+ ],
+ "read": [
+  {
+   "t": "Nồng độ tryptase trên mức bình thường (11,4 ng/mL) hoặc cao hơn mức nền (× 1,6) lấy trong vòng 30 phút đến 4 giờ từ khi khởi phát triệu chứng có giá trị chẩn đoán phản ứng type I và hỗn hợp."
+  },
+  {
+   "t": "Giải mẫn cảm chỉ tạo trạng thái dung nạp tạm thời và phải lặp lại sau mỗi lần tiếp xúc hoặc nếu gián đoạn giữa các liều ≥2 thời gian bán thải của thuốc."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tiêu chuẩn nồng độ tryptase huyết thanh và cửa sổ thời gian lấy mẫu để chẩn đoán phản ứng dị ứng type I?",
+   "a": "Trên 11,4 ng/mL hoặc cao hơn mức nền × 1,6, lấy trong vòng 30 phút đến 4 giờ từ khi có triệu chứng ban đầu."
+  },
+  {
+   "q": "Khi nào cần phải thực hiện lại quy trình giải mẫn cảm thuốc?",
+   "a": "Sau mỗi lần tiếp xúc mới hoặc nếu có sự gián đoạn giữa các liều bằng ≥2 thời gian bán thải (t1/2) của thuốc."
+  },
+  {
+   "q": "Vai trò sàng lọc haplotype HLA trước một số thuốc (như abacavir, allopurinol, thuốc chống co giật, vancomycin)?",
+   "a": "Giúp phát hiện nguy cơ phản ứng da nặng (SCAR) để phòng tránh."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Cửa sổ thời gian tối ưu để lấy mẫu máu định lượng tryptase nhằm chẩn đoán phản ứng dị ứng type I và phản ứng hỗn hợp là bao lâu kể từ khi khởi phát triệu chứng?",
+   "o": [
+    "Sau 72 giờ",
+    "Trong vòng 30 phút đến 4 giờ",
+    "Ngay trước khi dùng thuốc 1 tuần",
+    "Sau 14 ngày"
+   ],
+   "a": 1,
+   "e": "Tryptase đạt đỉnh sớm và cần lấy trong khoảng 30 phút đến 4 giờ từ khi khởi phát triệu chứng.",
+   "ev": "Nồng độ tryptase trên mức bình thường (11.4 ng/mL) hoặc cao hơn mức nền của bệnh nhân (× 1.6) lấy trong vòng 30 min đến 4 h"
+  },
+  {
+   "q": "Ngưỡng tăng nồng độ tryptase huyết thanh có giá trị chẩn đoán phản ứng type I là gì?",
+   "o": [
+    ">11,4 ng/mL hoặc cao hơn mức nền của bệnh nhân ≥1,6 lần",
+    ">1.000 ng/mL",
+    "<2 ng/mL",
+    "Chỉ cần tăng nhẹ 5% so với mức nền"
+   ],
+   "a": 0,
+   "e": "Tryptase >11,4 ng/mL hoặc vượt ≥1,6 lần mức nền của chính bệnh nhân có giá trị chẩn đoán.",
+   "ev": "Nồng độ tryptase trên mức bình thường (11.4 ng/mL) hoặc cao hơn mức nền của bệnh nhân (× 1.6)"
+  },
+  {
+   "q": "Giải mẫn cảm thuốc tạo ra trạng thái dung nạp có đặc điểm nào và cần lặp lại khi nào?",
+   "o": [
+    "Chỉ là hiện tượng tạm thời; phải lặp lại sau mỗi đợt dùng hoặc nếu gián đoạn ≥2 thời gian bán thải của thuốc",
+    "Tạo miễn dịch suốt đời chỉ sau 1 lần làm",
+    "Chỉ cần lặp lại sau 10 năm",
+    "Không bao giờ mất dung nạp dù ngưng thuốc 1 năm"
+   ],
+   "a": 0,
+   "e": "Giải mẫn cảm là tạm thời và mất đi nhanh khi ngừng thuốc; cần lặp lại nếu gián đoạn ≥2 lần thời gian bán thải.",
+   "ev": "Giải mẫn cảm là một hiện tượng tạm thời không dẫn đến tình trạng dung nạp kéo dài và phải được lặp lại sau mỗi lần tiếp xúc hoặc nếu có sự gián đoạn giữa các liều bằng hai thời gian bán thải trở lên của thuốc."
+  },
+  {
+   "q": "Sàng lọc kiểu gen haplotype HLA đặc hiệu trước điều trị giúp phòng ngừa phản ứng da nặng (SCAR) đối với nhóm thuốc nào?",
+   "o": [
+    "Salbutamol dạng hít",
+    "Paracetamol, vitamin C, omeprazole",
+    "Insulin, metformin, sitagliptin",
+    "Abacavir, allopurinol, thuốc chống co giật, vancomycin"
+   ],
+   "a": 3,
+   "e": "Một số haplotype HLA đặt bệnh nhân vào nguy cơ SCAR khi dùng abacavir, thuốc chống co giật, allopurinol, vancomycin.",
+   "ev": "Một số haplotyp HLA nhất định đặt bệnh nhân vào nguy cơ bị SCARS khi tiếp xúc với abacavir, thuốc chống co giật, allopurinol, vancomycin"
+  },
+  {
+   "q": "Phác đồ giải mẫn cảm tiêu chuẩn thường được áp dụng thành công cho phản ứng dị ứng type I với thuốc hóa trị carboplatin là gì?",
+   "o": [
+    "Uống liều gấp đôi trước hóa trị 5 phút",
+    "Tiêm tĩnh mạch nhanh 1 liều duy nhất",
+    "Phác đồ ba túi 12 bước",
+    "Truyền liên tục 30 ngày"
+   ],
+   "a": 2,
+   "e": "Phác đồ 3 túi 12 bước (12-step, 3-bag protocol) được dùng thành công rộng rãi cho dị ứng carboplatin.",
+   "ev": "điều trị thành công bằng phác đồ ba túi 12 bước."
+  }
+ ],
+ "imgq": []
+}

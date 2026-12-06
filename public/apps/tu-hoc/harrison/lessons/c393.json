@@ -1,0 +1,98 @@
+{
+ "ch": 393,
+ "section": 12,
+ "title_vi": "Các rối loạn của tuyến yên sau",
+ "title_en": "Disorders of the Neurohypophysis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày được giải phẫu sinh lý tuyến yên sau, ngưỡng kích thích bài tiết AVP theo huyết áp/thể tích và quá trình tái hấp thu nước ở thận.",
+  "Áp dụng được ngưỡng thể tích nước tiểu, độ thẩm thấu niệu trong tiếp cận chẩn đoán thiếu hụt AVP, chỉ định MRI hố yên và biện pháp 'thoát desmopressin'."
+ ],
+ "read": [
+  {
+   "t": "Tuyến yên sau gồm các sợi trục xa của tế bào thần kinh kích thước lớn vùng dưới đồi; AVP còn được tiết khi giảm huyết áp hoặc giảm thể tích >10–20%. Tại thận, ~144 L (80%) dịch lọc tái hấp thu đẳng trương ở ống lượn gần và 8 L (4–5%) tái hấp thu không kèm chất hòa tan ở nhánh xuống quai Henle."
+  },
+  {
+   "t": "Thể tích nước tiểu >40–50 mL/kg/ngày và/hoặc >3 L/ngày cần thăm dò sâu hơn; nếu >50 mL/kg/ngày kèm độ thẩm thấu niệu <800 mOsm/kg cần đo natri huyết thanh và độ thẩm thấu huyết tương. Chẩn đoán thiếu hụt AVP cần chụp MRI vùng hố yên–trên yên, và lưu ý DDAVP tác dụng dài hơn AVP 3–4 lần cùng chiến lược 'thoát desmopressin'."
+  }
+ ],
+ "points": [
+  {
+   "q": "Ngưỡng huyết động kích thích tiết AVP và tỷ lệ tái hấp thu nước ở ống lượn gần, nhánh xuống quai Henle là gì?",
+   "a": "AVP được tiết đáp ứng với giảm huyết áp hoặc giảm thể tích >10–20%. Khoảng 144 L (80%) được tái hấp thu đẳng trương ở ống lượn gần và 8 L (4–5%) tái hấp thu không kèm chất hòa tan ở nhánh xuống quai Henle."
+  },
+  {
+   "q": "Ngưỡng thể tích nước tiểu và độ thẩm thấu niệu nào gợi ý cần thăm dò sâu hơn đái tháo nhạt?",
+   "a": "Nếu thể tích nước tiểu >40–50 mL/kg/ngày và/hoặc >3 L/ngày, cần thăm dò sâu hơn. Nếu >50 mL/kg/ngày kèm độ thẩm thấu nước tiểu đồng thời <800 mOsm/kg, nên đo natri huyết thanh và độ thẩm thấu huyết tương."
+  },
+  {
+   "q": "Sau khi chẩn đoán thiếu hụt AVP, cần làm chẩn đoán hình ảnh nào và đặc điểm dược lý của DDAVP là gì?",
+   "a": "Cần chụp MRI vùng hố yên và trên yên để xác định bệnh lý căn nguyên. DDAVP kháng thoái biến tốt hơn AVP, có thời gian tác dụng dài hơn 3–4 lần, và có thể dùng biện pháp 'thoát desmopressin' (trì hoãn DDAVP ngắt quãng vài giờ để cho bài niệu nước thoáng qua)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bên cạnh tăng áp lực thẩm thấu, sự giảm thể tích máu ở mức nào kích thích bài tiết arginine vasopressin (AVP)?",
+   "o": [
+    ">1–2%",
+    ">10–20%",
+    ">5%",
+    ">50%"
+   ],
+   "a": 1,
+   "e": "AVP cũng được tiết ra để đáp ứng với sự giảm huyết áp hoặc do giảm thể tích tuần hoàn >10–20%.",
+   "ev": "AVP cũng được tiết ra để đáp ứng với sự giảm huyết áp hoặc do giảm thể tích >10–20%."
+  },
+  {
+   "q": "Một bệnh nhân đi tiểu 4,2 L/ngày (>50 mL/kg/ngày) với độ thẩm thấu nước tiểu đồng thời là 250 mOsm/kg (<800 mOsm/kg). Xét nghiệm nào cần làm ngay tiếp theo?",
+   "o": [
+    "Ngừng hoàn toàn mọi loại dịch uống trong 48 giờ",
+    "Sinh thiết thận dưới hướng dẫn siêu âm",
+    "Đo nồng độ prolactin huyết thanh",
+    "Đo natri huyết thanh và độ thẩm thấu huyết tương"
+   ],
+   "a": 3,
+   "e": "Khi thể tích nước tiểu >50 mL/kg/ngày kèm độ thẩm thấu nước tiểu đồng thời <800 mOsm/kg, nên đo natri huyết thanh và độ thẩm thấu huyết tương.",
+   "ev": "Nếu thể tích >50 mL/kg mỗi ngày kèm theo độ thẩm thấu nước tiểu đồng thời <800 mOsm/kg, nên đo natri huyết thanh và độ thẩm thấu huyết tương."
+  },
+  {
+   "q": "Sau khi chẩn đoán xác định thiếu hụt AVP, thăm dò nào bắt buộc để tìm bệnh lý căn nguyên?",
+   "o": [
+    "Chụp X-quang sọ thẳng nghiêng",
+    "Siêu âm Doppler động mạch thận",
+    "Chụp cộng hưởng từ (MRI) vùng hố yên và trên yên",
+    "Đo điện não đồ 24 giờ"
+   ],
+   "a": 2,
+   "e": "Khi đã chẩn đoán thiếu hụt AVP, bệnh lý căn nguyên phải được xác định bằng chụp MRI vùng hố yên và trên yên.",
+   "ev": "Khi thiếu hụt AVP đã được chẩn đoán, bệnh lý căn nguyên phải được xác định bằng chụp cộng hưởng từ (MRI) vùng hố yên và trên yên."
+  },
+  {
+   "q": "Lượng dịch tái hấp thu đẳng trương ở ống lượn gần và tái hấp thu không kèm chất hòa tan ở nhánh xuống quai Henle lần lượt là bao nhiêu?",
+   "o": [
+    "~144 L (80%) ở ống lượn gần và 8 L (4–5%) ở nhánh xuống quai Henle",
+    "~50 L (30%) ở ống lượn gần và 50 L (30%) ở quai Henle",
+    "~8 L (4–5%) ở ống lượn gần và 144 L (80%) ở nhánh xuống quai Henle",
+    "~180 L (99%) ở ống lượn gần và 0 L ở quai Henle"
+   ],
+   "a": 0,
+   "e": "Trong dịch lọc cầu thận, ~144 L (80%) được tái hấp thu đẳng trương ở ống lượn gần và 8 L (4–5%) tái hấp thu không kèm chất hòa tan ở nhánh xuống quai Henle.",
+   "ev": "Trong số này, ~144 L (80%) được tái hấp thu đẳng trương ở ống lượn gần và 8 L khác (4–5%) được tái hấp thu không kèm chất hòa tan ở nhánh xuống của quai Henle."
+  },
+  {
+   "q": "Mục đích của biện pháp 'thoát desmopressin' (desmopressin escape) và đặc điểm tác dụng của DDAVP so với AVP là gì?",
+   "o": [
+    "DDAVP kháng thoái biến tốt hơn và tác dụng dài hơn AVP 3–4 lần; trì hoãn DDAVP ngắt quãng vài giờ giúp bài niệu nước thoáng qua",
+    "DDAVP tác dụng ngắn hơn AVP 3–4 lần và dùng liên tục không nghỉ để giữ nước tối đa",
+    "DDAVP chỉ tác dụng lên thụ thể V1 gây co mạch và không ảnh hưởng bài niệu",
+    "Thoát desmopressin là ngừng vĩnh viễn DDAVP để chuyển sang thuốc lợi tiểu thiazide"
+   ],
+   "a": 0,
+   "e": "DDAVP kháng thoái biến tốt hơn AVP với thời gian tác dụng dài hơn 3–4 lần; 'thoát desmopressin' trì hoãn DDAVP ngắt quãng vài giờ để cho phép bài niệu nước thoáng qua.",
+   "ev": "Nó cũng có khả năng kháng thoái biến tốt hơn so với AVP và có thời gian tác dụng dài hơn từ 3 đến 4 lần. || Biện pháp \"thoát desmopressin\" (desmopressin escape), bao gồm việc trì hoãn DDAVP ngắt quãng trong một số giờ để cho phép bài niệu nước thoáng q"
+  }
+ ],
+ "imgq": []
+}

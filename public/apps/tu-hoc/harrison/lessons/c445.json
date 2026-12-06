@@ -1,0 +1,102 @@
+{
+ "ch": 445,
+ "section": 13,
+ "title_vi": "Sa sút trí tuệ thể Lewy",
+ "title_en": "Dementia with Lewy Bodies",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt sa sút trí tuệ thể Lewy (DLB) với sa sút trí tuệ trong bệnh Parkinson (PDD) dựa trên trình tự thời gian khởi phát triệu chứng.",
+  "Nắm được ba giai đoạn tiến triển giải phẫu bệnh của bệnh thể Lewy và lưu ý an toàn của pimavanserin."
+ ],
+ "read": [
+  {
+   "t": "Bệnh thể Lewy (LBD), biểu hiện dưới dạng sa sút trí tuệ trong bệnh Parkinson (PDD) hoặc sa sút trí tuệ thể Lewy (DLB), là nguyên nhân phổ biến thứ hai gây sa sút trí tuệ thoái hóa thần kinh. Khoảng 10% bệnh nhân bệnh Parkinson phát triển thành PDD mỗi năm và đa số sẽ tiến triển thành PDD theo thời gian; ngược lại, khi sa sút trí tuệ và triệu chứng tâm thần kinh đi trước hoặc xuất hiện đồng thời với hội chứng parkinson, chẩn đoán là DLB."
+  },
+  {
+   "t": "Các tiêu chuẩn chính thức xác định ba giai đoạn tiến triển của bệnh: (1) ưu thế thân não, (2) vùng viền chuyển tiếp, và (3) vỏ não mới lan tỏa; ngoài ra rối loạn trí nhớ từng đoạn gợi ý bệnh Alzheimer mắc kèm. Trong điều trị triệu chứng tâm thần, pimavanserin (34 mg/ngày) là chất chủ vận nghịch chuyển chọn lọc 5-HT2A không chẹn thụ thể dopamine nhưng mang cảnh báo của FDA về tăng nguy cơ tử vong, đặc biệt ở người cao tuổi."
+  }
+ ],
+ "points": [
+  {
+   "q": "Mối quan hệ dịch tễ và tiêu chuẩn thời gian phân biệt giữa PDD và DLB là gì?",
+   "a": "Khoảng 10% bệnh nhân PD tiến triển thành PDD mỗi năm; còn nếu sa sút trí tuệ và triệu chứng tâm thần kinh đi trước hoặc xuất hiện đồng thời với hội chứng parkinson thì chẩn đoán là DLB."
+  },
+  {
+   "q": "Khi bệnh nhân bệnh thể Lewy có rối loạn trí nhớ từng đoạn nổi bật, điều này gợi ý khả năng gì?",
+   "a": "Rối loạn trí nhớ từng đoạn gợi ý có bệnh Alzheimer (AD) mắc kèm."
+  },
+  {
+   "q": "Ba giai đoạn tiến triển bệnh học chính thức của bệnh thể Lewy là gì?",
+   "a": "(1) Ưu thế thân não; (2) vùng viền chuyển tiếp; và (3) vỏ não mới lan tỏa."
+  },
+  {
+   "q": "Cơ chế, liều dùng và cảnh báo an toàn quan trọng của pimavanserin là gì?",
+   "a": "Pimavanserin (34 mg hàng ngày) là chất chủ vận nghịch chuyển chọn lọc thụ thể serotonin 5-HT2A không ức chế dopamine, nhưng có cảnh báo của FDA về tăng nguy cơ tử vong, đặc biệt ở bệnh nhân cao tuổi."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân xuất hiện sa sút trí tuệ và các triệu chứng tâm thần kinh đồng thời hoặc đi trước hội chứng parkinson. Chẩn đoán nào phù hợp nhất?",
+   "o": [
+    "Sa sút trí tuệ thể Lewy (DLB)",
+    "Sa sút trí tuệ trong bệnh Parkinson (PDD)",
+    "Liệt trên nhân tiến triển đơn thuần",
+    "Sa sút trí tuệ do thiếu vitamin B1"
+   ],
+   "a": 0,
+   "e": "Khi sa sút trí tuệ và các triệu chứng tâm thần kinh đi trước hoặc xuất hiện đồng thời với hội chứng parkinson, bệnh nhân được chẩn đoán mắc DLB.",
+   "ev": "khi sa sút trí tuệ và các triệu chứng tâm thần kinh đi trước hoặc xuất hiện đồng thời với hội chứng parkinson, bệnh nhân được chẩn đoán mắc DLB."
+  },
+  {
+   "q": "Hàng năm, ước tính khoảng bao nhiêu phần trăm bệnh nhân mắc bệnh Parkinson (PD) phát triển thành sa sút trí tuệ trong bệnh Parkinson (PDD)?",
+   "o": [
+    "Khoảng 1%",
+    "Khoảng 75%",
+    "Khoảng 40%",
+    "Khoảng 10%"
+   ],
+   "a": 3,
+   "e": "Khoảng 10% bệnh nhân bệnh Parkinson phát triển thành PDD mỗi năm và đa số bệnh nhân PD sẽ tiến triển thành PDD theo thời gian.",
+   "ev": "Khoảng 10% bệnh nhân mắc bệnh Parkinson (Parkinson’s disease - PD) phát triển thành PDD mỗi năm, với đa số bệnh nhân PD sẽ phát triển thành PDD theo thời gian."
+  },
+  {
+   "q": "Ba giai đoạn tiến triển bệnh học chính thức của bệnh thể Lewy theo trình tự giải phẫu là gì?",
+   "o": [
+    "(1) Vỏ não mới lan tỏa; (2) vùng viền chuyển tiếp; (3) ưu thế thân não",
+    "(1) Tiểu não; (2) tủy sống cổ; (3) hạch nền",
+    "(1) Ưu thế thân não; (2) vùng viền chuyển tiếp; (3) vỏ não mới lan tỏa",
+    "(1) Hồi hải mã; (2) dây thần kinh thị giác; (3) hành khứu"
+   ],
+   "a": 2,
+   "e": "Tiến triển bệnh học chính thức gồm ba giai đoạn: (1) ưu thế thân não; (2) vùng viền chuyển tiếp; và (3) vỏ não mới lan tỏa.",
+   "ev": "Các tiêu chuẩn chính thức xác định ba giai đoạn tiến triển: (1) ưu thế thân não; (2) vùng viền chuyển tiếp; và (3) vỏ não mới lan tỏa."
+  },
+  {
+   "q": "Trong bối cảnh bệnh thể Lewy, sự hiện diện của rối loạn trí nhớ từng đoạn gợi ý điều gì?",
+   "o": [
+    "Gợi ý chẩn đoán bệnh Alzheimer (AD) mắc kèm",
+    "Loại trừ hoàn toàn sa sút trí tuệ thoái hóa",
+    "Khẳng định ngộ độc thuốc kháng cholinergic cấp",
+    "Là biểu hiện đặc hiệu riêng của tổn thương thân não đơn độc"
+   ],
+   "a": 0,
+   "e": "Rối loạn trí nhớ từng đoạn ở bệnh nhân bệnh thể Lewy gợi ý có bệnh Alzheimer mắc kèm.",
+   "ev": "Rối loạn trí nhớ từng đoạn gợi ý chẩn đoán AD mắc kèm."
+  },
+  {
+   "q": "Đặc điểm dược lý và cảnh báo an toàn nào đúng đối với pimavanserin (34 mg/ngày)?",
+   "o": [
+    "Ức chế mạnh thụ thể D2 và gây hội chứng ngoại tháp nặng",
+    "Chủ vận nghịch chuyển chọn lọc 5-HT2A, không ức chế dopamine nhưng có cảnh báo FDA tăng nguy cơ tử vong đặc biệt ở người cao tuổi",
+    "Là thuốc ức chế men cholinesterase thế hệ mới không có cảnh báo FDA",
+    "Chỉ dùng đường tiêm tĩnh mạch trong cấp cứu"
+   ],
+   "a": 1,
+   "e": "Pimavanserin (34 mg hàng ngày) chọn lọc trên 5-HT2A, không chẹn thụ thể dopamine nhưng mang cảnh báo của FDA về tăng nguy cơ tử vong ở bệnh nhân cao tuổi.",
+   "ev": "Pimavanserin (34 mg hàng ngày) là chất chủ vận nghịch chuyển chọn lọc của thụ thể serotonin 5-HT2A, không ức chế thụ thể dopamine nhưng mang cảnh báo của FDA về việc tăng nguy cơ tử vong, đặc biệt ở bệnh nhân cao tuổi."
+  }
+ ],
+ "imgq": []
+}

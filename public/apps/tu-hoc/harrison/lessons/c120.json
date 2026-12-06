@@ -1,0 +1,102 @@
+{
+ "ch": 120,
+ "section": 4,
+ "title_vi": "Rối loạn Tiểu cầu và Thành mạch",
+ "title_en": "Disorders of Platelets and Vessel Wall",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được sinh lý kết dính, đời sống tiểu cầu, cơ chế điều trị xuất huyết giảm tiểu cầu miễn dịch (ITP) và nguyên tắc xử trí cấp cứu xuất huyết giảm tiểu cầu huyết khối (TTP).",
+  "Phân biệt giảm tiểu cầu do thuốc ức chế Gp IIb/IIIa, giảm tiểu cầu do heparin (HIT) và ý nghĩa nguy cơ huyết khối của tăng tiểu cầu phản ứng."
+ ],
+ "read": [
+  {
+   "t": "Trong quá trình cầm máu, tiểu cầu lưu hành với đời sống trung bình là 7–10 ngày và được kích hoạt khi kết dính vào yếu tố von Willebrand (VWF) cùng collagen ở lớp dưới nội mô bộc lộ sau chấn thương. Về các rối loạn do thuốc, giảm tiểu cầu do các thuốc ức chế Gp IIb/IIIa của tiểu cầu như abciximab có điểm khác biệt là có thể xảy ra trong vòng 24 giờ sau lần tiếp xúc đầu tiên; trong khi đó, giảm tiểu cầu do heparin (HIT) vẫn là một chẩn đoán lâm sàng."
+  },
+  {
+   "t": "Điều trị xuất huyết giảm tiểu cầu miễn dịch (ITP) sử dụng các thuốc làm giảm sự bắt giữ tiểu cầu gắn kháng thể của hệ võng nội mô, giảm sản xuất kháng thể và/hoặc tăng sản xuất tiểu cầu; nhiều bệnh nhân đạt đáp ứng hoàn toàn với TPO-RA sẽ duy trì được đáp ứng bền vững sau khi ngừng thuốc. Ngược lại, xuất huyết giảm tiểu cầu huyết khối (TTP) là bệnh tàn khốc nếu không chẩn đoán và điều trị kịp thời, nên điều trị cho bệnh nhân tái phát TTP cần bắt đầu trước khi có kết quả xét nghiệm xác chẩn. Ngoài ra, tăng tiểu cầu đáp ứng với viêm cấp hoặc mạn tính chưa từng được liên hệ rõ ràng với tăng nguy cơ huyết khối."
+  }
+ ],
+ "points": [
+  {
+   "q": "Đời sống trung bình của tiểu cầu lưu hành trong máu và yếu tố kích hoạt kết dính ban đầu sau chấn thương là gì?",
+   "a": "Đời sống trung bình là 7–10 ngày; tiểu cầu được kích hoạt khi kết dính vào yếu tố von Willebrand (VWF) và collagen ở lớp dưới nội mô."
+  },
+  {
+   "q": "Điểm khác biệt về thời gian khởi phát của giảm tiểu cầu do thuốc ức chế Gp IIb/IIIa (như abciximab) là gì?",
+   "a": "Có thể xảy ra trong vòng 24 giờ sau lần tiếp xúc đầu tiên."
+  },
+  {
+   "q": "Ba cơ chế chính của các thuốc điều trị xuất huyết giảm tiểu cầu miễn dịch (ITP) là gì?",
+   "a": "Giảm sự bắt giữ tiểu cầu gắn kháng thể của hệ võng nội mô, giảm sản xuất kháng thể, và/hoặc tăng sản xuất tiểu cầu."
+  },
+  {
+   "q": "Nguyên tắc thời điểm khởi trị đối với bệnh nhân tái phát xuất huyết giảm tiểu cầu huyết khối (TTP)?",
+   "a": "Nên được bắt đầu trước khi có kết quả xét nghiệm xác chẩn trong phòng thí nghiệm."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đời sống trung bình của tiểu cầu lưu hành trong tuần hoàn máu là bao lâu?",
+   "o": [
+    "24 giờ",
+    "30–40 ngày",
+    "7–10 ngày",
+    "120 ngày"
+   ],
+   "a": 2,
+   "e": "Tiểu cầu lưu hành với đời sống trung bình là 7–10 ngày.",
+   "ev": "Tiểu cầu lưu hành với đời sống trung bình là 7–10 ngày."
+  },
+  {
+   "q": "Điểm khác biệt của giảm tiểu cầu do các thuốc ức chế Gp IIb/IIIa của tiểu cầu (như abciximab) là gì?",
+   "o": [
+    "Chỉ xảy ra sau 9 tháng dùng thuốc liên tục",
+    "Có thể xảy ra trong vòng 24 giờ sau lần tiếp xúc đầu tiên",
+    "Không bao giờ xảy ra ở lần tiếp xúc đầu tiên",
+    "Luôn đi kèm tăng hồng cầu nguyên phát"
+   ],
+   "a": 1,
+   "e": "Giảm tiểu cầu do thuốc ức chế Gp IIb/IIIa như abciximab có thể xảy ra trong vòng 24 giờ sau lần tiếp xúc đầu tiên.",
+   "ev": "Giảm tiểu cầu do các thuốc ức chế Gp IIb/IIIa của tiểu cầu, chẳng hạn như abciximab, có điểm khác biệt là có thể xảy ra trong vòng 24 giờ sau lần tiếp xúc đầu tiên."
+  },
+  {
+   "q": "Trong xử trí bệnh nhân tái phát xuất huyết giảm tiểu cầu huyết khối (TTP), quyết định điều trị nên được thực hiện vào thời điểm nào?",
+   "o": [
+    "Chờ kết quả xét nghiệm xác chẩn trong phòng thí nghiệm hoàn tất mới điều trị",
+    "Chỉ điều trị nếu số lượng tiểu cầu tăng cao phản ứng",
+    "Theo dõi không can thiệp trong 7–10 ngày",
+    "Bắt đầu trước khi có kết quả xét nghiệm xác chẩn trong phòng thí nghiệm"
+   ],
+   "a": 3,
+   "e": "TTP là bệnh tàn khốc nếu không xử trí kịp thời; điều trị cho bệnh nhân tái phát TTP nên được bắt đầu trước khi có kết quả xét nghiệm xác chẩn.",
+   "ev": "Điều trị cho bệnh nhân tái phát TTP nên được bắt đầu trước khi có kết quả xét nghiệm xác chẩn trong phòng thí nghiệm."
+  },
+  {
+   "q": "Nhận định nào sau đây đúng về chẩn đoán giảm tiểu cầu do heparin (HIT) và tăng tiểu cầu do phản ứng viêm?",
+   "o": [
+    "HIT vẫn là một chẩn đoán lâm sàng; tăng tiểu cầu do viêm cấp hoặc mạn tính chưa từng được liên hệ rõ ràng với việc tăng nguy cơ huyết khối",
+    "HIT chỉ có thể chẩn đoán bằng sinh thiết tủy xương; tăng tiểu cầu do viêm luôn gây huyết khối nặng",
+    "HIT là bệnh lý tự miễn bẩm sinh; tăng tiểu cầu do viêm đòi hỏi thuốc tiêu sợi huyết ngay",
+    "HIT luôn gây DIC trong vòng 24 giờ sau liều đầu tiên của abciximab"
+   ],
+   "a": 0,
+   "e": "HIT vẫn là một chẩn đoán lâm sàng, và tăng tiểu cầu đáp ứng với tình trạng viêm cấp hoặc mạn tính chưa từng được liên hệ rõ ràng với tăng nguy cơ huyết khối.",
+   "ev": "Tuy nhiên, HIT vẫn là một chẩn đoán lâm sàng."
+  },
+  {
+   "q": "Phát biểu nào sau đây đúng về điều trị xuất huyết giảm tiểu cầu miễn dịch (ITP) với chất chủ vận thụ thể thrombopoietin (TPO-RA)?",
+   "o": [
+    "Ở những người đạt đáp ứng hoàn toàn với TPO-RA, nhiều người sẽ duy trì được đáp ứng bền vững sau khi ngừng điều trị",
+    "Tất cả bệnh nhân phải dùng thuốc kháng histamin suốt đời",
+    "Không có bệnh nhân nào duy trì được đáp ứng sau khi ngừng TPO-RA",
+    "TPO-RA làm tăng bắt giữ tiểu cầu gắn kháng thể tại hệ võng nội mô"
+   ],
+   "a": 0,
+   "e": "Ở những người đạt được đáp ứng hoàn toàn với TPO-RA, nhiều người sẽ duy trì được đáp ứng bền vững sau khi ngừng điều trị.",
+   "ev": "Ở những người đạt được đáp ứng hoàn toàn với TPO-RA, nhiều người sẽ duy trì được đáp ứng bền vững sau khi ngừng điều trị."
+  }
+ ],
+ "imgq": []
+}

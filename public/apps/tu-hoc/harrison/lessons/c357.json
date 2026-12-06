@@ -1,0 +1,102 @@
+{
+ "ch": 357,
+ "section": 10,
+ "title_vi": "Các bệnh túi mật và đường mật",
+ "title_en": "Diseases of the Gallbladder and Bile Ducts",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt các loại sỏi mật (sỏi cholesterol vs sỏi sắc tố đen/nâu) và diễn tiến tự nhiên của sỏi mật không triệu chứng.",
+  "Chẩn đoán và xử trí viêm túi mật cấp (vai trò phẫu thuật cắt túi mật sớm, xạ hình HIDA) và viêm đường mật cấp (tam chứng Charcot)."
+ ],
+ "read": [
+  {
+   "t": "Mật từ gan được cô đặc tại túi mật do tái hấp thu nước, làm tổng nồng độ chất tan tăng từ 3–4 g/dL lên 10–15 g/dL. Sỏi mật được chia làm hai loại chính: sỏi cholesterol (chiếm >90% sỏi mật ở các nước công nghiệp phương Tây) và sỏi sắc tố (chủ yếu calci bilirubinate, chứa <20% cholesterol, gồm sỏi 'đen' và sỏi 'nâu' hình thành thứ phát sau nhiễm khuẩn đường mật mạn tính). Trong diễn tiến tự nhiên, 60–80% người có sỏi mật không triệu chứng vẫn duy trì không triệu chứng suốt thời gian theo dõi lên tới 25 năm; ở người béo phì thắt đai dạ dày, UDCA 500 mg/ngày giúp giảm nguy cơ tạo sỏi từ 30% xuống 8% trong 6 tháng."
+  },
+  {
+   "t": "Khi đau đường mật đi kèm sốt hoặc rét run thường gợi ý biến chứng như viêm túi mật, viêm tụy hoặc viêm đường mật. Xạ hình đường mật (HIDA/DISIDA) có giá trị chẩn đoán viêm túi mật cấp khi ghi hình được ống mật nhưng không ghi hình được túi mật (gợi ý tắc ống túi mật); viêm túi mật cấp được điều trị tốt nhất bằng phẫu thuật cắt túi mật sớm bất cứ khi nào có thể. Viêm đường mật cấp đặc trưng bởi tam chứng Charcot gồm đau đường mật, vàng da và sốt vọt kèm rét run, với cấy mật dương tính vi khuẩn ở ~75% bệnh nhân giai đoạn sớm."
+  }
+ ],
+ "points": [
+  {
+   "q": "Phân biệt thành phần của sỏi cholesterol và sỏi sắc tố (đen và nâu)?",
+   "a": "Sỏi cholesterol chiếm >90% ở phương Tây; sỏi sắc tố chứa chủ yếu calci bilirubinate (<20% cholesterol), chia thành sỏi đen và sỏi nâu (sỏi nâu hình thành thứ phát sau nhiễm khuẩn đường mật mạn tính)."
+  },
+  {
+   "q": "Diễn tiến tự nhiên của sỏi mật không triệu chứng trong dài hạn như thế nào?",
+   "a": "60–80% người có sỏi mật không triệu chứng vẫn không xuất hiện triệu chứng trong suốt thời gian theo dõi lên tới 25 năm."
+  },
+  {
+   "q": "Dấu hiệu trên xạ hình đường mật (HIDA) gợi ý viêm túi mật cấp là gì?",
+   "a": "Thấy rõ hình ảnh các ống mật nhưng không ghi hình được túi mật (do tắc ống túi mật), giúp xác nhận chẩn đoán viêm túi mật cấp."
+  },
+  {
+   "q": "Tam chứng Charcot trong viêm đường mật cấp gồm những triệu chứng nào?",
+   "a": "Đau đường mật, vàng da và các cơn sốt vọt kèm rét run; cấy mật dương tính vi khuẩn ở ~75% ca giai đoạn sớm."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong diễn tiến tự nhiên lâu dài, tỷ lệ bệnh nhân sỏi mật không triệu chứng tiếp tục không có triệu chứng sau thời gian theo dõi lên tới 25 năm là bao nhiêu?",
+   "o": [
+    "10–20%",
+    "60–80%",
+    "30–40%",
+    ">95%"
+   ],
+   "a": 1,
+   "e": "60–80% những người có sỏi mật không triệu chứng vẫn duy trì không triệu chứng trong suốt thời gian theo dõi lên tới 25 năm.",
+   "ev": "Sáu mươi đến 80% (60–80%) những người có sỏi mật không triệu chứng vẫn không có triệu chứng trong suốt thời gian theo dõi lên tới 25 năm (25 years)."
+  },
+  {
+   "q": "Đặc điểm nào sau đây đúng với sỏi sắc tố 'nâu' của đường mật?",
+   "o": [
+    "Thành phần chủ yếu là calci bilirubinate (<20% cholesterol) và hình thành thứ phát sau nhiễm khuẩn đường mật mạn tính",
+    "Chứa >90% tinh thể cholesterol tinh khiết",
+    "Chỉ gặp ở bệnh nhân bệnh hồng cầu hình liềm không nhiễm khuẩn",
+    "Chiếm >90% tổng số sỏi mật ở các nước phương Tây"
+   ],
+   "a": 0,
+   "e": "Sỏi sắc tố chứa chủ yếu calci bilirubinate (<20% cholesterol) gồm sỏi đen và sỏi nâu; sỏi nâu hình thành thứ phát sau nhiễm khuẩn đường mật mạn tính.",
+   "ev": "Sỏi sắc tố có thành phần chủ yếu là calci bilirubinate; chúng chứa <20% cholesterol và được phân loại thành loại “đen” và loại “nâu”, loại sau hình thành thứ phát sau tình trạng nhiễm khuẩn đường mật mạn tính."
+  },
+  {
+   "q": "Trên xạ hình đường mật bằng đồng vị phóng xạ (HIDA), dấu hiệu nào gợi ý tắc ống túi mật trong viêm túi mật cấp?",
+   "o": [
+    "Vẫn thấy hình ảnh các ống mật nhưng không ghi hình được túi mật",
+    "Không thấy cả gan lẫn đường mật trong vòng 4 giờ",
+    "Thuốc phóng xạ ứ đọng quá mức chỉ trong túi mật và không xuống tá tràng",
+    "Xuất hiện hình ảnh sỏi cản quang rõ trên phim"
+   ],
+   "a": 0,
+   "e": "Việc không ghi hình được túi mật trong khi vẫn quan sát thấy các ống mật trên xạ hình HIDA gợi ý tắc ống túi mật trong viêm túi mật cấp.",
+   "ev": "Việc không ghi hình được túi mật trong khi vẫn thấy được hình ảnh các ống mật có thể gợi ý tắc ống túi mật, viêm túi mật cấp hoặc mạn tính, hoặc tình trạng túi mật đã được cắt bỏ phẫu thuật."
+  },
+  {
+   "q": "Tam chứng Charcot kinh điển trong chẩn đoán lâm sàng viêm đường mật cấp tính bao gồm bộ ba triệu chứng nào?",
+   "o": [
+    "Đau đường mật, nôn ra máu và cổ trướng",
+    "Vàng da, tụt huyết áp và rối loạn tri giác",
+    "Sốt nhẹ, tiêu chảy phân mỡ và gan to",
+    "Đau đường mật, vàng da và các cơn sốt vọt kèm rét run"
+   ],
+   "a": 3,
+   "e": "Biểu hiện đặc trưng của viêm đường mật cấp là tam chứng Charcot gồm đau đường mật, vàng da và các cơn sốt vọt kèm rét run.",
+   "ev": "Biểu hiện đặc trưng của viêm đường mật cấp bao gồm đau đường mật, vàng da, và các cơn sốt vọt kèm rét run (tam chứng Charcot [Charcot’s triad])."
+  },
+  {
+   "q": "Chiến lược điều trị tối ưu đối với phần lớn bệnh nhân được chẩn đoán viêm túi mật cấp là gì?",
+   "o": [
+    "Chỉ dùng thuốc kháng sinh và theo dõi ngoại trú suốt đời",
+    "Uống acid ursodeoxycholic đơn thuần trong 2 năm",
+    "Phẫu thuật cắt túi mật sớm bất cứ khi nào có thể",
+    "Tán sỏi ngoài cơ thể bằng sóng xung kích cấp cứu"
+   ],
+   "a": 2,
+   "e": "Trước tiền sử tự nhiên của bệnh, viêm túi mật cấp được điều trị tốt nhất bằng phẫu thuật sớm bất cứ khi nào có thể.",
+   "ev": "Trước tiền sử tự nhiên của bệnh, viêm túi mật cấp được điều trị tốt nhất bằng phẫu thuật sớm bất cứ khi nào có thể."
+  }
+ ],
+ "imgq": []
+}

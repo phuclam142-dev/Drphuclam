@@ -1,0 +1,98 @@
+{
+ "ch": 160,
+ "section": 5,
+ "title_vi": "Nhiễm não mô cầu",
+ "title_en": "Meningococcal Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết dịch tễ học các nhóm vỏ C và W tại vành đai viêm màng não sau chiến dịch tiêm chủng nhóm A.",
+  "Phân biệt hiện tượng sốt/phát ban/viêm khớp tái xuất hiện do miễn dịch với tái phát nhiễm trùng và nắm tỷ lệ di chứng cắt cụt chi."
+ ],
+ "read": [
+  {
+   "t": "Nhiễm Neisseria meningitidis phổ biến nhất là cư trú không triệu chứng ở vùng mũi họng thanh thiếu niên và người lớn khỏe mạnh; bệnh xâm lấn hiếm gặp nhưng gây viêm màng não do vi khuẩn hoặc nhiễm khuẩn huyết do não mô cầu. Tại vành đai viêm màng não giai đoạn 2010–2017 sau chiến dịch tiêm chủng kiểm soát nhóm vỏ A, 65% ổ dịch là do nhóm vỏ C và 35% do nhóm vỏ W."
+  },
+  {
+   "t": "Dù sốt và phát ban chấm xuất huyết là dấu hiệu gợi ý quan trọng, chỉ <10% trẻ em (và <1% bệnh nhân ở một số bối cảnh) có biểu hiện này thực sự mắc bệnh não mô cầu. Cần nhận biết phản ứng tái xuất hiện sốt, phát ban và/hoặc viêm khớp để tránh nhầm với tái phát nhiễm trùng và kéo dài kháng sinh không cần thiết. Trong bệnh nặng, cắt cụt chi cần thiết ở 1–2% ca, còn ở nơi hạn chế nguồn lực có thể dùng một liều duy nhất ceftriaxone hoặc hỗn dịch dầu chloramphenicol."
+  }
+ ],
+ "points": [
+  {
+   "q": "Sự dịch chuyển nhóm huyết thanh gây dịch tại vành đai viêm màng não giai đoạn 2010–2017 sau tiêm chủng nhóm A là gì?",
+   "a": "65% các ổ dịch báo cáo là do não mô cầu nhóm vỏ C và 35% do nhóm vỏ W."
+  },
+  {
+   "q": "Vì sao cần nhận biết sự tái xuất hiện của sốt, phát ban và/hoặc viêm khớp ở bệnh nhân đang hồi phục sau nhiễm não mô cầu?",
+   "a": "Để tránh lo ngại nhầm là tái phát bệnh não mô cầu và dẫn đến việc kéo dài điều trị kháng sinh không cần thiết."
+  },
+  {
+   "q": "Giá trị dự báo của sốt kèm phát ban chấm xuất huyết và tỷ lệ cắt cụt chi trong bệnh não mô cầu là bao nhiêu?",
+   "a": "Chỉ <10% trẻ em (và <1% ở một số bối cảnh) có sốt kèm chấm xuất huyết thực sự mắc bệnh não mô cầu; cắt cụt chi cần thiết ở 1–2% số ca."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tại vành đai viêm màng não giai đoạn 2010–2017 sau chiến dịch tiêm chủng nhóm vỏ A, hai nhóm vỏ nào chiếm 65% và 35% các ổ dịch được báo cáo?",
+   "o": [
+    "Nhóm vỏ C (65%) và nhóm vỏ W (35%)",
+    "Nhóm vỏ B (65%) và nhóm vỏ Y (35%)",
+    "Nhóm vỏ X (65%) và nhóm vỏ B (35%)",
+    "Nhóm vỏ A (65%) và nhóm vỏ C (35%)"
+   ],
+   "a": 0,
+   "e": "Sau chiến dịch kiểm soát nhóm vỏ A, 65% ổ dịch tại vành đai viêm màng não giai đoạn 2010–2017 do nhóm vỏ C và 35% do nhóm vỏ W.",
+   "ev": "Tuy nhiên, 65% các ổ dịch được báo cáo tại vành đai viêm màng não trong giai đoạn 2010– 2017 là do não mô cầu nhóm vỏ C và 35% do nhóm vỏ W gây ra, sau một chiến dịch tiêm chủng nhằm kiểm soát các ổ dịch nhóm vỏ A."
+  },
+  {
+   "q": "Trong số trẻ em có biểu hiện sốt kèm phát ban chấm xuất huyết, tỷ lệ thực sự được phát hiện mắc bệnh não mô cầu là khoảng bao nhiêu?",
+   "o": [
+    "Khoảng 50% trẻ em",
+    "<10% trẻ em (và <1% ở một số bối cảnh lâm sàng)",
+    "Khoảng 75% trẻ em",
+    "Trên 95% trẻ em"
+   ],
+   "a": 1,
+   "e": "Chỉ <10% trẻ em (và trong một số bối cảnh lâm sàng, <1% bệnh nhân) có phát ban chấm xuất huyết và sốt được phát hiện mắc bệnh não mô cầu.",
+   "ev": "Mặc dù phát ban chấm xuất huyết và sốt là những dấu hiệu quan trọng của bệnh não mô cầu, nhưng chỉ <10% trẻ em (và trong một số bối cảnh lâm sàng, <1% bệnh nhân) có biểu hiện này được phát hiện mắc bệnh não mô cầu."
+  },
+  {
+   "q": "Tác hại lâm sàng nếu không nhận biết hiện tượng sốt, phát ban và/hoặc viêm khớp xuất hiện trở lại trong quá trình hồi phục bệnh não mô cầu là gì?",
+   "o": [
+    "Bỏ sót chỉ định cắt cụt chi cấp cứu",
+    "Gây kháng tức thì với ceftriaxone",
+    "Làm giảm hiệu quả của vắc-xin phòng dại",
+    "Gây lo ngại tái phát bệnh và dẫn đến việc kéo dài điều trị kháng sinh không cần thiết"
+   ],
+   "a": 3,
+   "e": "Nhận biết tình trạng này giúp tránh lo ngại nhầm về tái phát bệnh não mô cầu và tránh kéo dài điều trị kháng sinh không cần thiết.",
+   "ev": "Điều quan trọng là phải nhận biết tình trạng này vì sự xuất hiện trở lại của sốt và phát ban, và/hoặc viêm khớp, có thể gây lo ngại về tái phát bệnh não mô cầu và dẫn đến việc kéo dài điều trị kháng sinh không cần thiết."
+  },
+  {
+   "q": "Tại các cơ sở hạn chế về nguồn lực, phác đồ đơn liều nào đã được sử dụng thành công trong điều trị bệnh não mô cầu?",
+   "o": [
+    "Một liều duy nhất vancomycin đường uống",
+    "Một liều duy nhất nitrofurantoin đường uống",
+    "Một liều duy nhất ceftriaxone hoặc hỗn dịch dầu chloramphenicol",
+    "Một liều duy nhất oseltamivir"
+   ],
+   "a": 2,
+   "e": "Một liều duy nhất ceftriaxone hoặc hỗn dịch dầu chloramphenicol đã được sử dụng thành công tại các cơ sở hạn chế về nguồn lực.",
+   "ev": "Hơn nữa, một liều duy nhất ceftriaxone hoặc hỗn dịch dầu chloramphenicol đã được sử dụng thành công tại các cơ sở hạn chế về nguồn lực."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân mắc bệnh não mô cầu xâm lấn cần phải cắt cụt chi là bao nhiêu?",
+   "o": [
+    "1–2%",
+    "15–20%",
+    "35–40%",
+    "0% (không bao giờ xảy ra)"
+   ],
+   "a": 0,
+   "e": "Cắt cụt chi là cần thiết ở 1–2% số ca bệnh não mô cầu.",
+   "ev": "Cắt cụt chi là cần thiết ở 1–2% s"
+  }
+ ],
+ "imgq": []
+}

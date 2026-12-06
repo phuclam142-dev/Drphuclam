@@ -1,0 +1,625 @@
+# Chương 480: Tích hợp di truyền học di truyền vào t
+Lời cảm ơn (Acknowledgment)
+Các phần được lựa chọn và Bảng 479-4 đã được tích hợp từ chương về các rối loạn nhiễm sắc thể
+của TS. Nancy B. Spinner và TS. Laura K. Conlin, được xuất bản trong ấn bản thứ 19 (19th edition)
+của cuốn Harrison’s Principles of Internal Medicine. Tài liệu tham khảo (References — giữ nguyên văn)
+Denny JC, Collins FS: Precision medicine in 2030: Seven ways to transform healthcare. Cell 184:1415, 2021. Doudna JA: The promise and challenge of therapeutic genome editing. Nature 578:229, 2020. High KA, Roncarolo MG: Gene therapy. N Engl J Med 381:455, 2019. Jarvik GP, Evans JP: Mastering genomic terminology. Genet Med 19:491, 2017. Khera AV et al: Genome-wide polygenic scores for common diseases identify individuals with risk equivalent to monogenic mutations. Nat Genet 50:1219, 2018. Khoury MJ et al: Health equity in the implementation of genomics 3 and precision medicine: A public health imperative. Genet Med
+24:1630, 2022. Lalonde E et al: Genomic diagnosis for pediatric disorders: Revolution and evolution. Front Pediatr 8:373, 2020. Liao WW et al: A draft human pangenome reference. Nature 617:312, 2023. Might M, Crouse AB: Why rare disease needs precision medicineand precision medicine needs rare disease. Cell Rep Med 3:100530, 2022. Mighton C et al: From the patient to the population: Use of genomics for population screening. Front Genet 13:893832, 2022. Moore AM, Richer J: Genetic testing and screening in children. Paediatr Child Health 27:243, 2022. Shickh S et al: The clinical utility of exome and genome sequencing across clinical indications: A systematic review. Hum Genet
+140:1403, 2021. Sullivan JA et al: Exome/genome sequencing in undiagnosed syndromes. Annu Rev Med 74:489, 2023. U.S. Food and Drug
+Administration: FDA approves first gene therapies to treat patients with sickle cell disease (December 8, 2023). https://www.fda.gov/news-events/press-announcements/fda-approvesfirst-gene-therapies-treat-patients-sickle-cell-disease. Accessed
+March 1, 2024. Wauters A, Van Hoyweghen I: Global trends on fears and concerns of genetic discrimination: A systematic literature review. J Hum
+Genet 61:275, 2016. World Health Organization: Accelerating access to genomics for global health: Promotion, implementation, collaboration, and ethical, legal, and social issues: A report of the WHO Science Council. 1-46, 2022. https://www.who.int/publications/i/item/9789240052857. Accessed September 28, 2024. Chương 480: Tích hợp di truyền học di truyền vào thực hành lâm
+sàng (The Integration of Inherited Genetics into Clinical Practice)
+Susan M. Domchek, J. Larry Jameson
+Xét nghiệm di truyền (genetic testing) tìm kiếm các bất thường di truyền liên quan đến nguy cơ
+bệnh tật ngày càng được sử dụng nhiều trong thực hành y khoa lâm sàng. Các biến đổi dòng mầm
+(germline alterations) bao gồm các bất thường nhiễm sắc thể, các biến thể sinh bệnh (pathogenic
+variants - còn gọi là đột biến [mutations]) của các gen đặc hiệu với kiểu di truyền trội hoặc lặn trên
+nhiễm sắc thể thường (autosomal dominant or recessive) (Chương 479), và các đa hình đơn
+nucleotide (single nucleotide polymorphisms - SNPs) với các nguy cơ tương đối nhỏ liên quan đến
+bệnh tật. Các biến đổi dòng mầm chịu trách nhiệm cho các rối loạn vượt ra ngoài các tình trạng di
+truyền Mendel kinh điển, tạo ra tính nhạy cảm di truyền đối với các bệnh phổ biến khởi phát ở tuổi
+trưởng thành như hen suyễn, tăng huyết áp, đái tháo đường, thoái hóa hoàng điểm, và một số loại
+ung thư. Đối với nhiều bệnh trong số này, có sự tương tác phức tạp giữa các gen (thường là nhiều
+gen) và các yếu tố môi trường ảnh hưởng đến nguy cơ trọn đời, độ tuổi khởi phát, mức độ nghiêm
+trọng của bệnh và các lựa chọn điều trị. Sự mở rộng tri thức về di truyền học ở người đang thay đổi hiểu biết của chúng ta về sinh lý bệnh
+và ảnh hưởng đến việc phân loại bệnh tật. Nhận thức về căn nguyên di truyền có thể tạo ra tác động
+lên việc quản lý lâm sàng, bao gồm phòng ngừa và sàng lọc hoặc điều trị một loạt các bệnh. Các
+bác sĩ chăm sóc ban đầu (primary care physicians) được trông cậy để giúp bệnh nhân định hướng
+các lựa chọn xét nghiệm và điều trị. Do đó, họ phải hiểu được cơ sở di truyền cho một số lượng lớn
+các bệnh
+chịu ảnh hưởng bởi di truyền, kết hợp tiền sử bản thân và gia đình để xác định nguy cơ đối với một
+biến thể sinh bệnh cụ thể, và ở vị thế có thể cung cấp tư vấn. Ngay cả khi bệnh nhân được khám bởi
+các chuyên gia di truyền học, những người đánh giá nguy cơ di truyền và điều phối việc xét nghiệm, các nhà cung cấp dịch vụ chăm sóc ban đầu vẫn cần có khả năng xác định những bệnh nhân đáp
+ứng các hướng dẫn để xét nghiệm di truyền, đồng thời cung cấp thông tin liên quan đến các chỉ định, hạn chế, nguy cơ và lợi ích của việc tư vấn và xét nghiệm di truyền. Họ cũng phải chuẩn bị sẵn sàng
+để đưa ra biện pháp quản lý dựa trên nguy cơ sau khi đánh giá nguy cơ di truyền. Với tốc độ phát
+triển của di truyền học, đây là một nhiệm vụ ngày càng khó khăn. Lĩnh vực di truyền học lâm sàng
+đã chuyển đổi nhanh chóng từ xét nghiệm đơn gen sang xét nghiệm đa gen (multigene panel
+testing), cùng với các kỹ thuật như giải trình tự toàn bộ vùng mã hóa (whole exome sequencing) và
+toàn bộ hệ gen (whole genome sequencing) hiện cũng đã sẵn có, làm tăng độ phức tạp trong việc
+lựa chọn và phiên giải kết quả xét nghiệm, cũng như giáo dục bệnh nhân và ra quyết định y khoa. CÁC RỐI LOẠN DI TRUYỀN KHỞI PHÁT Ở TUỔI TRƯỞNG THÀNH PHỔ
+## BIẾN (COMMON ADULT-ONSET GENETIC DISORDERS)
+## CÁC KIỂU DI TRUYỀN (INHERITANCE PATTERNS)
+Các bệnh di truyền khởi phát ở tuổi trưởng thành tuân theo nhiều kiểu di truyền khác nhau. Một số
+là các tình trạng trội trên nhiễm sắc thể thường. Chúng bao gồm nhiều hội chứng nhạy cảm với ung
+thư phổ biến như ung thư vú và buồng trứng di truyền (do các biến thể sinh bệnh dòng mầm ở
+BRCA1 và BRCA2) và hội chứng Lynch (gây ra bởi các biến thể sinh bệnh dòng mầm trong các gen
+sửa chữa bắt cặp sai [mismatch repair genes] MLH1, MSH2, MSH6, PMS2 và EPCAM). Trong cả
+hai ví dụ này, các biến thể sinh bệnh di truyền đều liên quan đến độ thâm nhập (penetrance - nguy
+cơ trọn đời) cao đối với ung thư, mặc dù độ thâm nhập là không hoàn toàn (nguy cơ không phải là
+100%). Ở các tình trạng khác, mặc dù có sự di truyền trội trên nhiễm sắc thể thường, độ thâm nhập
+thấp hơn, do đó làm cho các rối loạn khó nhận biết hơn. Ví dụ, các biến thể sinh bệnh dòng mầm ở
+CHEK2 làm tăng nguy cơ ung thư vú nhưng với nguy cơ trọn đời ở mức độ vừa phải trong khoảng
+20–30%, trái ngược với mức 50–70% đối với các biến thể sinh bệnh ở BRCA1 hoặc BRCA2. Các
+bệnh di truyền khởi phát ở tuổi trưởng thành khác được di truyền theo kiểu lặn trên nhiễm sắc thể
+thường, trong đó cần có hai alen đột biến để gây ra biểu hiện đầy đủ của bệnh. Các ví dụ bao gồm
+bệnh ứ sắt (hemochromatosis) và bệnh đa polyp liên quan đến MUTYH (MUTYH-associated
+polyposis). Có nhiều rối loạn lặn trên nhiễm sắc thể thường khởi phát ở trẻ em hơn, chẳng hạn như
+các bệnh tích trữ thể tiêu bào (lysosomal storage diseases) và xơ nang (cystic fibrosis). Nguy cơ di truyền đối với nhiều rối loạn khởi phát ở người trưởng thành mang tính đa yếu tố
+(multifactorial). Nguy cơ có thể do các yếu tố di truyền tại một số locus (đa gen - polygenic), mà
+riêng lẻ từng locus có tác động rất nhỏ (thường với nguy cơ tương đối <1.5). Khi các locus nguy cơ
+như vậy (thường là các SNP) được kết hợp lại với nhau, một điểm số nguy cơ đa gen (polygenic
+risk score - PRS) có thể được cung cấp. Cách thức PRS kết hợp với các gen khác và các yếu tố môi
+trường để tác động đến nguy cơ là một lĩnh vực đang được nghiên cứu tích cực. Mặc dù hiểu biết
+của chúng ta về tương tác gen - môi trường còn chưa đầy đủ, dữ liệu cho thấy lối sống lành mạnh có
+thể giảm thiểu nguy cơ liên quan đến các bệnh có nguy cơ đa gen tăng cao, chẳng hạn như bệnh tim
+mạch. Các bộ bảng SNP (SNP panels), vốn cung cấp điểm số PRS, hiện có sẵn để đánh giá nguy cơ
+mắc bệnh, nhưng cách tối ưu để sử dụng thông tin này trong bối cảnh lâm sàng nhằm cải thiện kết
+quả của bệnh nhân vẫn còn chưa chắc chắn. Nhiều bệnh có nhiều kiểu di truyền, làm tăng thêm độ phức tạp trong việc đánh giá bệnh nhân và
+gia đình đối với các tình trạng này. Ví dụ, ung thư đại tràng có thể liên quan đến một biến thể sinh
+bệnh dòng mầm duy nhất có độ thâm nhập cao trong một gen sửa chữa bắt cặp sai (hội chứng
+Lynch; trội trên nhiễm sắc thể thường), các biến thể sinh bệnh ở cả hai alen trong MUTYH (lặn trên
+nhiễm sắc thể thường), hoặc nhiều SNP (đa gen). Số lượng cá thể có các alen nguy cơ SNP sẽ nhiều
+hơn rất nhiều so với những người có biến thể sinh bệnh dòng mầm ở các gen có độ thâm nhập cao, nhưng nguy cơ trọn đời tích lũy của ung thư đại tràng liên quan đến nhóm đầu là khiêm tốn, trong
+khi nguy cơ liên quan đến nhóm sau là đáng kể. Tiền sử bản thân và gia đình cung cấp những hiểu
+biết quan trọng về phương thức di truyền có thể xảy ra. TIỀN SỬ GIA ĐÌNH (FAMILY HISTORY)
+Khi có từ hai người thân bậc một trở lên mắc bệnh hen suyễn, bệnh tim mạch, đái tháo đường týp 2, ung thư vú, ung thư đại tràng, hoặc u hắc tố (melanoma), nguy cơ tương đối mắc bệnh ở những
+người thân gần dao động từ 2 đến 5 lần (two- to fivefold), nhấn mạnh tầm quan trọng của tiền sử gia
+đình đối với các rối loạn phổ biến này. Trong hầu hết các tình huống, chìa khóa để đánh giá nguy cơ
+di truyền đối với các bệnh khởi phát ở tuổi trưởng thành phổ biến là việc thu thập và phiên giải tiền
+sử bệnh chi tiết của bản thân và gia đình kết hợp với khám thực thể định hướng. Tiền sử gia đình nên được ghi nhận dưới dạng một phả hệ (pedigree), truyền tải dữ liệu liên quan
+đến sức khỏe của những người thân bậc một và bậc hai. Khi các phả hệ như vậy gợi ý bệnh di
+truyền, chúng cần được mở rộng để bao gồm thêm các thành viên khác trong gia đình. Việc xác
+định nguy cơ cho một cá thể không có triệu chứng sẽ thay đổi tùy thuộc vào quy mô gia đình, số
+lượng người thân không bị ảnh hưởng, các loại chẩn đoán và độ tuổi khởi phát bệnh. Ví dụ, một phụ
+nữ có 2 người thân bậc một mắc ung thư vú sẽ có nguy cơ mắc một rối loạn Mendel cụ thể cao hơn
+nếu cô ấy có tổng cộng 3 người thân bậc một là nữ (với chỉ 1 người không bị bệnh) so với trường
+hợp cô ấy có tổng cộng 10 người thân bậc một là nữ (với 8 người không bị bệnh). Các yếu tố như
+việc nhận con nuôi và cấu trúc gia đình bị hạn chế (ít phụ nữ trong gia đình hoặc nhiều trường hợp
+tử vong sớm không liên quan đến bệnh mục tiêu) cần được xem xét cẩn thận khi phiên giải một phả
+hệ. Các cân nhắc bổ sung bao gồm độ tuổi khởi phát bệnh trẻ (ví dụ, một phụ nữ 30 tuổi không hút
+thuốc bị nhồi máu cơ tim), các bệnh bất thường (ví dụ, ung thư vú ở nam giới hoặc ung thư tuyến
+giáp thể tủy), và việc phát hiện nhiều bệnh có khả năng liên quan với nhau trên một cá thể (ví dụ, một phụ nữ có tiền sử mắc cả ung thư đại tràng và ung thư nội mạc tử cung). Một số bệnh khởi phát ở người trưởng thành phổ biến hơn ở một số nhóm dân tộc nhất định. Ví dụ, 2.5% cá thể có tổ tiên là người Do Thái Ashkenazi mang một trong ba biến thể sinh bệnh mang tính
+sáng lập (founder pathogenic variants) ở BRCA1 và BRCA2. Các biến thể sinh bệnh Factor V
+Leiden phổ biến hơn nhiều ở người da trắng so với người gốc Phi hoặc người gốc Á. Các biến số bổ sung cần được ghi nhận là các yếu tố nguy cơ không do di truyền ở những người
+mắc bệnh (chẳng hạn như hút thuốc lá và nhồi máu cơ tim; phơi nhiễm amiăng và bệnh phổi; và xạ
+trị vùng áo choàng [mantle radiation] và ung thư vú). Các phơi nhiễm môi trường hoặc yếu tố lối
+sống liên quan đáng kể làm giảm khả năng xảy ra một rối loạn di truyền cụ thể. Ngược lại, sự vắng
+mặt của các yếu tố nguy cơ không do di truyền thường liên quan đến một bệnh lại làm tăng mối lo
+ngại về một mối liên quan di truyền. Tiền sử bản thân hoặc gia đình bị huyết khối tĩnh mạch sâu khi
+không có các yếu tố nguy cơ y khoa hoặc môi trường đã biết gợi ý một rối loạn huyết khối di truyền. Khám thực thể cũng có thể cung cấp các manh mối quan trọng về nguy cơ của một rối loạn di
+truyền cụ thể. Một bệnh nhân xuất hiện u vàng (xanthomas) ở độ tuổi trẻ cần thúc đẩy việc xem xét
+tình trạng tăng cholesterol máu có tính gia đình. Sự hiện diện của các u bao sợi lông
+(trichilemmomas) ở một phụ nữ bị ung thư vú làm tăng lo ngại về hội chứng Cowden, liên quan đến
+các biến thể sinh bệnh ở PTEN. Khả năng nhớ lại tiền sử gia đình thường không chính xác. Điều này đặc biệt đúng khi tiền sử đã
+xảy ra từ lâu và các gia đình mất liên lạc hoặc chia cắt về mặt địa lý. Có thể hữu ích khi yêu cầu
+bệnh nhân điền vào các mẫu tiền sử gia đình trước hoặc sau buổi khám bệnh của họ, vì điều này
+mang lại cho họ cơ hội liên lạc với người thân. Lý tưởng nhất là thông tin này nên được tích hợp
+vào hồ sơ bệnh án điện tử và cập nhật định kỳ. Cần nỗ lực xác nhận các bệnh tật được báo cáo trong
+tiền sử gia đình trước khi đưa ra các quyết định quản lý quan trọng và trong một số trường hợp nhất
+định là không thể đảo ngược. Quá trình này thường tốn nhiều công sức và lý tưởng nhất là bao gồm
+các cuộc phỏng vấn các thành viên khác trong gia đình hoặc xem xét hồ sơ bệnh án (bao gồm các
+báo cáo giải phẫu bệnh) và giấy chứng tử. Mặc dù nhiều rối loạn di truyền sẽ được gợi ý bởi sự tập hợp của những người thân có cùng tình
+trạng bệnh hoặc các tình trạng liên quan, điều quan trọng cần lưu ý là độ thâm nhập của bệnh là
+không hoàn toàn đối với hầu hết các rối loạn di truyền. Do đó, phả hệ thu được ở các gia đình này
+có thể không biểu hiện kiểu di truyền Mendel rõ ràng vì không phải tất cả các thành viên trong gia
+đình mang các alen liên quan đến bệnh đều biểu hiện bằng chứng lâm sàng của tình trạng này. Hơn
+nữa, các gen liên quan đến một số rối loạn này thường biểu hiện tính biểu hiện bệnh thay đổi
+(variable disease expression). Ví dụ, các biến thể sinh bệnh trong gen liên quan đến ung thư vú
+BRCA2 có thể dẫn đến khuynh hướng mắc một số bệnh ác tính khác nhau trong cùng một gia đình, bao gồm ung thư vú, buồng trứng, tụy và tuyến tiền liệt. Đối với các bệnh phổ biến như ung thư vú, một số thành viên trong gia đình không có alen mẫn cảm (hoặc kiểu gen - genotype) có thể phát
+triển ung thư vú (hoặc kiểu hình - phenotype) một cách lẻ tẻ (sporadically). Những trường hợp kiểu
+hình tương tự (phenocopies) như vậy đại diện cho một biến số gây nhiễu khác trong phân tích phả
+hệ. Một số đặc điểm nói trên của tiền sử gia đình được minh họa trong Hình 480-1. Trong ví dụ này, người cung cấp thông tin/người bệnh đầu tiên được phát hiện (proband - cá thể đóng vai trò là điểm
+xuất phát để đánh giá di truyền trong một gia đình), một
+### Hình 480-1: Một phụ nữ 36 tuổi (mũi tên) đến khám tư vấn vì tiền sử ung thư gia đình. Bệnh
+[c480_01]
+nhân bày tỏ sự lo lắng rằng nhiều trường hợp ung thư ở những người họ hàng gợi ý một
+khuynh hướng di truyền phát triển ung thư. Tiền sử gia đình được ghi nhận, và hồ sơ bệnh án
+của những người họ hàng xác nhận các chẩn đoán đã báo cáo.
+ Nhãn trong sơ đồ: I / 52 / Vú (Breast) / ca 44 / II / 46 56 69 55 / Buồng trứng (Ovarian) Vú
+(Breast) Buồng trứng (Ovarian) / ca 43 ca 44 ca 54 / III / 62 10 40 24 62 / Tai nạn (Accident)
+Buồng trứng (Ovarian) Viêm phổi (Pneumonia) / ca 38 / 2 / IV / 36 40 42 / Vú (Breast) Bảng ký
+hiệu (Symbol key) / ca 38 / Ung thư vú (Breast cancer) / 2 / V / 6 5 2 / Ung thư buồng trứng
+(Ovarian cancer) (xem sơ đồ gốc)
+phụ nữ 36 tuổi (IV-1), có tiền sử gia đình mạnh mẽ về ung thư vú và buồng trứng ở bên nội (phía
+gia đình bố). Độ tuổi khởi phát sớm và sự cùng xuất hiện của ung thư vú và ung thư buồng trứng
+trong gia đình này gợi ý khả năng có một biến thể sinh bệnh di truyền ở BRCA1 hoặc BRCA2. Tuy
+nhiên, nếu không có xét nghiệm di truyền, không rõ liệu bố cô ấy có mang một biến thể sinh bệnh
+như vậy và truyền lại cho cô ấy hay không. Sau khi tư vấn di truyền thích hợp cho proband và gia
+đình cô ấy, cách tiếp cận giàu thông tin nhất và hiệu quả về mặt chi phí nhất đối với phân tích DNA
+trong gia đình này là xét nghiệm người em họ/chị họ 42 tuổi còn sống bị mắc ung thư để tìm sự hiện
+diện của biến thể sinh bệnh trong các gen mẫn cảm ung thư. Nếu tìm thấy một biến thể sinh bệnh, thì có thể xét nghiệm biến đổi cụ thể này ở các thành viên khác trong gia đình, nếu họ mong muốn. Trong ví dụ được trình bày, nếu người chị họ của proband có biến thể sinh bệnh BRCA1, việc xét
+nghiệm biến đổi này sẽ là một lựa chọn cho bố của proband. Nếu ông ấy có kết quả dương tính, sẽ
+có xác suất 50:50 là biến thể sinh bệnh đã được truyền cho cô ấy, và xét nghiệm di truyền có thể
+được sử dụng để xác định sự vắng mặt hay hiện diện của biến đổi này. Ngược lại, nếu ông ấy có kết
+quả âm tính với biến thể sinh bệnh BRCA1 đã biết của gia đình (một kết quả âm tính thực sự), proband và anh/em trai cô ấy không có nguy cơ đã thừa hưởng biến thể này từ bố của họ.
+## XÉT NGHIỆM DI TRUYỀN CHO CÁC RỐI LOẠN KHỞI PHÁT Ở TUỔI
+## TRƯỞNG THÀNH (GENETIC TESTING FOR ADULT-ONSET DISORDERS)
+Một bước đầu tiên quan trọng trước khi bắt đầu xét nghiệm di truyền là đảm bảo rằng chẩn đoán
+lâm sàng chính xác đã được thiết lập, cho dù dựa trên tiền sử gia đình, các phát hiện thực thể đặc
+trưng, giải phẫu bệnh hay xét nghiệm hóa sinh. Việc đánh giá lâm sàng cẩn thận như vậy có thể xác
+định được kiểu hình. Trong mô hình xét nghiệm di truyền truyền thống, xét nghiệm ban đầu được
+hướng tới các gen có khả năng cao nhất (được xác định bởi kiểu hình), điều này giúp ngăn ngừa các
+xét nghiệm không cần thiết. Nhiều rối loạn biểu hiện đặc điểm tính không đồng nhất về locus (locus
+heterogeneity), đề cập đến thực tế là các biến thể sinh bệnh ở các gen khác nhau có thể gây ra các
+rối loạn tương tự nhau về mặt kiểu hình. Ví dụ, bệnh tạo xương bất toàn (osteogenesis imperfecta)
+(Chương 425), hội chứng QT kéo dài (long QT syndrome) (Chương 259), loạn dưỡng cơ (muscular
+dystrophy) (Chương 460), và khuynh hướng di truyền đối với ung thư vú (Chương 84) hoặc đại
+tràng (Chương 86) đều có thể do các biến thể sinh bệnh ở một số gen riêng biệt gây ra. Các kiểu
+truyền bệnh, nguy cơ bệnh tật, diễn tiến lâm sàng và điều trị có thể khác nhau đáng kể tùy thuộc vào
+gen cụ thể bị ảnh hưởng. Trong lịch sử, việc lựa chọn gen nào để xét nghiệm đã được xác định bởi
+các đặc điểm lâm sàng và tiền sử gia đình độc đáo cũng như tỷ lệ hiện mắc tương đối của các rối
+loạn di truyền ứng viên. Tuy nhiên, sự phát triển nhanh chóng của các kỹ thuật xét nghiệm di truyền, như được thảo luận dưới đây, đã thay đổi mô hình này. Hiện nay việc giải trình tự nhiều gen (hoặc
+thậm chí toàn bộ exome) cùng một lúc là hoàn toàn khả thi về mặt kỹ thuật và tài chính. Việc kết
+hợp xét nghiệm mở rộng đối với các biến thể sinh bệnh dòng mầm đã phát triển nhanh chóng cả
+trong bệnh viện/phòng khám cũng như thông qua việc tiếp thị trực tiếp tới người tiêu dùng (direct￾to-consumer) các xét nghiệm di truyền và hệ gen. CÁC TIẾP CẬN PHƯƠNG PHÁP LUẬN ĐỐI VỚI XÉT NGHIỆM DI
+## TRUYỀN (METHODOLOGIC APPROACHES TO GENETIC TESTING)
+Xét nghiệm di truyền được quản lý và thực hiện theo cách phần lớn tương tự như các xét nghiệm
+phòng thí nghiệm chuyên khoa khác. Tại Hoa Kỳ, các phòng xét nghiệm di truyền được chứng nhận
+bởi Các Tu chính án Cải thiện Phòng xét nghiệm Lâm sàng (Clinical Laboratory Improvement
+Amendments - CLIA) để đảm bảo rằng họ đáp ứng các tiêu chuẩn về chất lượng và năng lực
+chuyên môn. Một nguồn thông tin hữu ích cho các xét nghiệm di truyền khác nhau là
+www.genetests.org. Cần lưu ý rằng nhiều xét nghiệm cần phải được chỉ định thông qua các phòng
+xét nghiệm chuyên biệt. Xét nghiệm di truyền được thực hiện phần lớn bằng phân tích trình tự DNA để tìm các biến thể sinh
+bệnh, mặc dù kiểu gen cũng có thể được suy ra thông qua việc nghiên cứu RNA hoặc protein (ví dụ, apolipoprotein E, hemoglobin S, và hóa mô miễn dịch). Ví dụ, sàng lọc hội chứng Lynch phổ quát
+đối với ung thư đại trực tràng và ung thư tử cung thông qua phân tích hóa mô miễn dịch đối với sự
+vắng mặt biểu hiện của các protein sửa chữa bắt cặp sai được khuyến cáo bởi Mạng lưới Ung thư
+Toàn diện Quốc gia (National Comprehensive Cancer Network - NCCN). Việc xác định các biến
+đổi trình tự DNA phụ thuộc nhiều vào việc sử dụng phản ứng chuỗi polymerase (PCR), cho phép
+khuếch đại và phân tích nhanh chóng gen quan tâm. Ngoài ra, PCR cho phép xét nghiệm di truyền
+trên lượng DNA tối thiểu được chiết xuất từ nhiều nguồn mô khác nhau bao gồm bạch cầu (thu
+được từ máu), bạch cầu và tế bào biểu mô niêm mạc (thu được qua nước bọt hoặc que quệt niêm
+mạc má), và khối u (thu được từ sinh thiết hoặc mô lưu trữ). DNA được khuếch đại có thể được
+phân tích trực tiếp bằng giải trình tự DNA, hoặc nó có thể được lai với các chip DNA hoặc màng
+thấm (blots) để phát hiện sự hiện diện của các trình tự DNA bình thường và bị biến đổi. Giải trình
+tự DNA trực tiếp thường xuyên được sử dụng để xác định tính mẫn cảm với bệnh di truyền và chẩn
+đoán trước sinh. Phân tích các biến đổi lớn (ví dụ, mất đoạn, lặp đoạn, tái sắp xếp, chuyển đoạn)
+của bộ gen có thể thực hiện được bằng cách sử dụng di truyền tế bào (cytogenetics), lai huỳnh
+quang tại chỗ (FISH), thấm Southern (Southern blotting), khuếch đại đầu dò phụ thuộc thắt đa mồi
+(multiplex ligation-dependent probe amplification - MLPA), và giải trình tự song song khối lượng
+lớn (massively parallel sequencing). Giải trình tự song song khối lượng lớn đã làm thay đổi đáng kể cách tiếp cận xét nghiệm di truyền
+đối với các rối loạn mẫn cảm di truyền khởi phát ở tuổi trưởng thành. Công nghệ này bao gồm các
+phương pháp tiếp cận thông lượng cao trong phân tích DNA có thể kiểm tra một cách đáng tin cậy
+nhiều gen cùng một lúc. Về mặt kỹ thuật, công nghệ này bao gồm việc giải trình tự đồng thời hàng
+triệu đoạn DNA nhỏ song song. Thông qua tin sinh học, các đoạn này được ghép nối lại với nhau
+bằng cách ánh xạ các đoạn đọc trình tự riêng lẻ vào hệ gen tham chiếu của người, một quy trình rất
+khác so với giải trình tự Sanger truyền thống, vốn tốn nhiều thời gian và tốn kém. Các bảng đa gen (multiplex panels) đối với tính mẫn cảm di truyền hiện có sẵn trên thị trường và
+bao gồm việc xét nghiệm một số gen có liên quan đến tình trạng bệnh quan tâm. Ví dụ, các bộ bảng
+có sẵn cho hội chứng Brugada, bệnh cơ tim phì đại, và bệnh thần kinh Charcot-Marie-Tooth. Đối
+với nhiều hội chứng, loại xét nghiệm bảng này là hợp lý vì các biến thể sinh bệnh ở nhiều gen khác
+nhau có thể dẫn đến cùng một kiểu hình. Một thách thức là thành phần của các bảng gen thương
+mại có sẵn thường chứa các gen không có mối liên quan đã được xác thực với bệnh quan tâm hoặc
+mối liên quan khiêm tốn mà hiệu ích lâm sàng còn chưa chắc chắn. Một vấn đề bổ sung của việc
+giải trình tự nhiều gen, thay vì tập trung vào một bảng hạn chế hơn gồm các gen có liên quan rõ
+ràng, là việc xác định một hoặc nhiều biến thể chưa rõ ý nghĩa (variants of uncertain significance - VUS), được thảo luận dưới đây, hoặc một kết quả bất ngờ nhưng lại có liên quan lâm sàng. Giải trình tự toàn bộ vùng mã hóa (WES) hiện cũng đã có sẵn trên thị trường, mặc dù phần lớn
+được sử dụng ở những cá thể có các hội chứng không giải thích được bằng xét nghiệm di truyền
+truyền thống. Khi chi phí giảm xuống, WES có thể được sử dụng rộng rãi hơn. Giải trình tự toàn bộ
+hệ gen cũng có sẵn trên thị trường. Mặc dù việc giải trình tự toàn bộ hệ gen có thể khá khả thi, nhưng có nhiều vấn đề trong việc thực hiện điều đó, bao gồm nhiệm vụ khó khăn là phân tích lượng
+dữ liệu khổng lồ được tạo ra. Các vấn đề khác bao gồm (1) phiên giải các biến dị trình tự thường
+gặp chưa rõ ý nghĩa, (2) phiên giải các biến đổi trong các gen có mối liên quan không rõ ràng với
+tình trạng cụ thể
+Susan M. Domchek, J. Larry Jameson
+bệnh học ở người, và (3) quản lý các phát hiện di truyền không mong đợi nhưng có ý nghĩa lâm
+sàng. Các chiến lược xét nghiệm đã phát triển như là kết quả của các nền tảng xét nghiệm di truyền mới
+hơn này. Khi chi phí của các bảng đa gen và WES tiếp tục giảm và khi sự phiên giải cùng hiểu biết
+về ý nghĩa lâm sàng của các kết quả xét nghiệm như vậy được cải thiện, đã có sự chuyển dịch sang
+xét nghiệm di truyền dựa trên bảng mở rộng hơn tại phòng khám. Ví dụ, trước đây, một phụ nữ 30
+tuổi bị ung thư vú nhưng không có tiền sử ung thư gia đình và không có các đặc điểm hội chứng sẽ
+được tiến hành xét nghiệm BRCA1/2 và sẽ được đề nghị xét nghiệm TP53 dựa trên bệnh cảnh khởi
+phát sớm của cô ấy. Nếu không có các đặc điểm phù hợp với các tình trạng nguy cơ cao khác liên
+quan đến ung thư vú, người phụ nữ này thường sẽ không được đề nghị phân tích PTEN (liên quan
+đến hội chứng Cowden) hoặc xét nghiệm các gen khác liên quan đến ung thư vú bao gồm PALB2, CHEK2, BARD1, và ATM. Hiện nay có thể phân tích đồng thời tất cả các gen nói trên, cùng với các
+gen như BRIP1, RAD51C, và RAD51D (vốn liên quan đến nguy cơ ung thư buồng trứng mức độ
+trung bình) thay vì chỉ xét nghiệm đơn độc BRCA1/2. Những mối lo ngại về các bộ bảng như vậy
+bao gồm các chiến lược liên quan đến những phát hiện không rõ ràng, bao gồm một hoặc nhiều
+VUS, các kết quả không dự kiến trước, và tính hữu ích lâm sàng chưa chắc chắn của một số gen có
+## trong bảng (Hình 480-2). XÉT NGHIỆM DI TRUYỀN TRỰC TIẾP TỚI NGƯỜI TIÊU DÙNG (DIRECT-TO- CONSUMER GENETIC TESTING)
+Trong lịch sử, xét nghiệm di truyền diễn ra hoàn toàn, hoặc chủ yếu, trong bối cảnh chăm sóc lâm
+sàng. Tuy nhiên, các tiến bộ công nghệ kết hợp với sự thay đổi trong các chuẩn mực xã hội đã tạo ra
+một bức tranh ngày càng phức tạp cho thông tin di truyền, và bệnh nhân đến với các bác sĩ cùng với
+rất nhiều loại thông tin. Xét nghiệm di truyền do bác sĩ chỉ định hiện dựa trên tiền sử y khoa bản thân hoặc gia đình của cá
+nhân. Kết quả được bác sĩ thông báo cùng với một kế hoạch quản lý được xây dựng dựa trên kết
+quả, trong bối cảnh tiền sử y khoa bản thân và gia đình của cá nhân đó. Xét nghiệm di truyền theo
+định hướng người tiêu dùng khác ở chỗ cá nhân chủ động yêu cầu các xét nghiệm được thực hiện
+bởi một công ty trực tiếp tới người tiêu dùng (direct-to-consumer - DTC), gửi mẫu trực tiếp, và kết
+quả được truyền đạt trực tiếp tới người tiêu dùng. Hình 480-2: Tiếp cận xét nghiệm di truyền (Approach to genetic testing).
+ Nhãn trong sơ đồ: Tiếp cận truyền thống đối với xét nghiệm di truyền (Traditional approach to
+genetic testing) / Xét nghiệm di truyền trong kỷ nguyên giải trình tự thế hệ mới (Genetic testing
+in the era of next-generation sequencing) / Bệnh nhân được xác định bởi tiền sử lâm sàng về rối
+### Hình minh họa Chương 480 (trang 9214)
+[c480_02]
+loạn gia đình (Patient identified by clinical history of familial disorder) / Tư vấn trước xét
+nghiệm về các nguy cơ và lợi ích của việc phân tích các gen cụ thể và đồng thuận có thông tin
+(Pretest counseling for risks and benefits of analysis of specific genes and informed consent) /
+Phân tích đột biến các gen có khả năng cao nhất (Mutational analysis of most likely genes) /
+Nếu âm tính xem xét các gen có khả năng tiếp theo (If negative consider next most likely genes)
+/ Phân tích đột biến nhiều gen (hoặc toàn bộ exome) và đồng thuận có thông tin (Mutational
+analysis of multiple genes [or whole exome] and informed consent) / Phiên giải các phát hiện
+bởi bác sĩ trong bối cảnh tiền sử y khoa cá nhân và gia đình của cá nhân (Interpretation of the
+findings by a physician in the context of the individual's personal and family medical history) /
+Tư vấn sau xét nghiệm và ý nghĩa điều trị cho bệnh nhân và các thành viên gia đình (Posttest
+counseling and treatment implications for patient and family members) / Trở lại bác sĩ chăm sóc
+ban đầu để theo dõi (Return to primary care physician for follow-up) (xem sơ đồ gốc)
+Xét nghiệm DTC có thể bao gồm các xét nghiệm đánh giá nguy cơ bệnh tật hoặc tình trạng người
+mang gen bệnh; những xét nghiệm khác kiểm tra nguồn gốc tổ tiên, dược lý di truyền học
+(pharmacogenetics), và di truyền học "giải trí" liên quan đến các đặc điểm như sự ác cảm với rau
+mùi và dạng dái tai. Từ góc độ hữu ích lâm sàng, các công ty xét nghiệm như vậy thường kiểm tra
+các nhóm SNP, các "điểm nóng" (hot spots) phổ biến trong các gen liên quan đến các bệnh cụ thể;
+tuy nhiên, phân tích SNP không cung cấp câu trả lời dứt khoát có nguy cơ hay không có nguy cơ. Ngược lại, xét nghiệm di truyền lâm sàng khảo sát kỹ lưỡng các gen cụ thể đã biết là có liên quan
+đến một bệnh hoặc nguy cơ mắc bệnh của một cá nhân. Tiêu chuẩn chất lượng giữa các phòng xét
+nghiệm DTC và phòng xét nghiệm lâm sàng rất khác nhau. Tại Hoa Kỳ, các phòng xét nghiệm di
+truyền lâm sàng đáp ứng các tiêu chuẩn chất lượng nghiêm ngặt đã được thiết lập, thể hiện qua
+chứng nhận CLIA và sự công nhận của Đại học Bác sĩ Giải phẫu bệnh Hoa Kỳ (College of
+American Pathologists - CAP). Một số phòng xét nghiệm DTC được Cơ quan Quản lý Thực phẩm
+và Dược phẩm Hoa Kỳ (FDA) cấp phép tiếp thị, tuy nhiên những kết quả như vậy thường đi kèm
+với lời từ chối trách nhiệm rằng chúng không nên được sử dụng cho quản lý y khoa. Các khuyến
+cáo từ Đại học Di truyền Y khoa và Hệ gen học Hoa Kỳ (American College of Medical Genetics
+and Genomics - ACMG) được tóm tắt trong Bảng 480-1. Một mô hình thứ ba, mang tính lai tạp (hybrid model) đã được phát triển bởi các phòng xét nghiệm
+di truyền thương mại, đặc biệt tập trung vào phân tích nguy cơ ung thư và bệnh tim mạch. Tại đây, sau khi một cá nhân khởi xướng quy trình xét nghiệm, hoặc bác sĩ riêng của họ hoặc một bác sĩ do
+công ty cung cấp sẽ chỉ định xét nghiệm. Nhiều xét nghiệm trong số này tương tự như những xét
+nghiệm được cung cấp cho bệnh nhân trong bối cảnh lâm sàng; tuy nhiên, chỉ định và kết quả vẫn
+tách biệt khỏi hồ sơ bệnh án trừ khi được tích hợp bởi bác sĩ chăm sóc ban đầu hoặc bác sĩ chuyên
+khoa của bệnh nhân hoặc nhà cung cấp dịch vụ chăm sóc sức khỏe khác. CÁC HẠN CHẾ CỦA XÉT NGHIỆM DI TRUYỀN (LIMITATIONS OF GENETIC TESTING)
+Tồn tại những hạn chế đối với độ chính xác và việc phiên giải xét nghiệm di truyền. Ngoài các sai
+sót kỹ thuật, các xét nghiệm di truyền đôi khi chỉ được thiết kế để phát hiện các biến thể sinh bệnh
+phổ biến nhất. Thêm vào đó, xét nghiệm di truyền đã phát triển theo thời gian. Ví dụ, người ta
+không thể thực hiện xét nghiệm tái sắp xếp hệ gen lớn toàn diện, có sẵn trên thị trường đối với
+BRCA1 và BRCA2 cho đến năm 2006. Do đó, một kết quả âm tính phải được cân nhắc cùng với khả
+năng cá nhân đó có thể có một biến thể không thể phát hiện được trong xét nghiệm. Ngoài ra, cá
+nhân đó có thể có một biến thể sinh bệnh ở một gen liên quan đến ung thư chưa được xét nghiệm
+khác hoặc ở một gen chưa được báo cáo là có liên quan đến nguy cơ mắc bệnh tăng cao. Vì vậy, trừ
+khi đã có một biến thể sinh bệnh đã biết trong gia đình, một kết quả âm tính ở một cá thể có tiền sử
+bản thân hoặc gia đình gợi ý thường được phân loại là âm tính không cung cấp thông tin
+(uninformative negative). Trong hoàn cảnh này, các quyết định quản lý y khoa nên dựa trên tiền sử
+bản thân và gia đình. Ví dụ, một người đàn ông có tiền sử gia đình mạnh mẽ về ung thư đại tràng, người nhận được kết quả xét nghiệm di truyền dựa trên bảng là âm tính không cung cấp thông tin, vẫn có thể đủ điều kiện để được sàng lọc bằng nội soi đại tràng sớm hơn và thường xuyên hơn. Việc phát hiện ra một VUS là một hạn chế khác của xét nghiệm di truyền. Một VUS (còn gọi là
+biến thể chưa phân loại [unclassified variant]) là một biến dị trình tự trong một gen mà tác động của
+biến đổi đó lên chức năng của protein chưa được biết. Nhiều biến thể trong số này là các thay thế
+đơn nucleotide (còn gọi là các biến đổi sai nghĩa [missense alterations]) dẫn đến sự thay đổi một
+axit amin duy nhất. Mặc dù hầu hết các VUS cuối cùng sẽ được phân loại lại thành các biến thể
+lành tính, một số biến thể sẽ chứng minh là có tầm quan trọng về mặt chức năng. Khi ngày càng có
+nhiều gen được giải trình tự (ví dụ, trong một bảng đa gen hoặc thông qua WES), tỷ lệ phần trăm
+các cá thể được phát hiện có một hoặc nhiều VUS tăng lên đáng kể. Việc phát hiện ra một VUS gây khó khăn cho cả bệnh nhân lẫn các nhà cung cấp dịch vụ y tế và
+làm phức tạp các quyết định liên quan đến quản lý y khoa. Trong bối cảnh này, cho đến khi có sự
+phân loại lại thêm về biến thể, việc sàng lọc, giám sát và chăm sóc liên tục thường được xác định
+dựa trên tiền sử bản thân và gia đình. Bảng 480-1: Tóm tắt Tuyên bố Quan điểm của Đại học Di truyền Y khoa và Hệ gen học Hoa Kỳ
+về Xét nghiệm Di truyền Trực tiếp tới Người tiêu dùng (Summary of American College of
+Medical Genetics and Genomics Position Statement on Direct-to-Consumer Genetic Testing)
+Tiêu chuẩn / Yêu cầu Nội dung chi tiết
+Phòng xét nghiệm lâm sàng phải: • Được công nhận bởi chương trình CLIA (Clinical
+Laboratory Improvement Amendments), tiểu bang, và/hoặc
+các cơ quan công nhận hiện hành khác với chứng nhận này
+được ghi rõ trên các báo cáo kết quả xét nghiệm
+Các chuyên gia được đào tạo phù hợp nên chỉ định, phiên
+giải và thông báo kết quả xét nghiệm để tránh: • Đồng thuận có thông tin không đầy đủ hoặc thiếu đồng
+thuận có thông tin
+• Xét nghiệm không có chỉ định thích hợp
+• Lựa chọn phương pháp xét nghiệm không đầy đủ hoặc xét nghiệm không chính xác
+• Phiên giải sai kết quả dẫn đến quản lý lâm sàng không
+đúng đắn Cá nhân trải qua xét nghiệm nên được thông báo đầy đủ về: • Những gì xét nghiệm có thể hoặc không thể xác định về
+sức khỏe hoặc nguy cơ sức khỏe của họ
+• Khả năng nhận được các kết quả không khẳng định cũng
+không loại trừ khả năng mắc bệnh
+• Các kết quả bất ngờ tiềm ẩn, không liên quan đến chỉ định
+xét nghiệm
+• Tác động tiềm tàng của một kết quả xét nghiệm di truyền
+nhất định đối với những người thân Các chuyên gia sẽ xem xét và cung cấp thông tin về: • Tính giá trị và tính hữu ích của một xét nghiệm di truyền, bao gồm các hạn chế của một xét nghiệm nhất định
+• Các vấn đề bảo mật bao gồm việc xem xét ai sẽ có quyền
+truy cập vào kết quả xét nghiệm, các quy trình hiện có để
+bảo vệ kết quả, và việc xử lý các mẫu DNA sau khi phân
+tích hoàn tất • Ý nghĩa đối với cá nhân hoặc gia đình đối với bảo hiểm
+nhân thọ, chăm sóc dài hạn, hoặc bảo hiểm tàn tật • Liệu dữ liệu được tạo ra có được chia sẻ với các bên thứ
+ba hay không
+Nguồn: Phỏng theo Ban Giám đốc ACMG: Direct-to-consumer genetic testing: A revised position
+statement of the American College of Medical Genetics and Genomics. Genet Med 18:207, 2016. Hiệu ích lâm sàng (clinical utility) là một cân nhắc quan trọng bởi vì xét nghiệm di truyền đối với
+tính mẫn cảm với các bệnh mạn tính ngày càng được tích hợp nhiều vào thực hành y học. Trong
+một số tình huống, đã có hiệu ích lâm sàng được chứng minh đối với xét nghiệm di truyền với
+những thay đổi đáng kể dựa trên bằng chứng trong các lựa chọn và khuyến nghị quản lý y khoa dựa
+trên kết quả. Ví dụ, có bằng chứng rõ ràng rằng phẫu thuật cắt buồng trứng - vòi trứng hai bên giảm
+thiểu nguy cơ mang lại lợi ích cho những phụ nữ có biến thể sinh bệnh BRCA1/2 đã được ghi nhận, giúp cải thiện tỷ lệ tử vong. Trong một số trường hợp, việc phát hiện ra các gen liên quan đến bệnh
+đã vượt quá tốc độ của các nghiên cứu đánh giá cách thức thông tin như vậy nên được sử dụng
+trong quản lý lâm sàng đối với bệnh nhân và gia đình. Các nguy cơ liên quan đến gen thường tiến
+triển cùng với các dữ liệu bổ sung. Do đó, xét nghiệm di truyền dự đoán nên được thực hiện sau khi
+có giáo dục tiền xét nghiệm thích hợp. CÁC CHIẾN LƯỢC XÉT NGHIỆM (TESTING STRATEGIES)
+Xét nghiệm di truyền dự đoán (predictive genetic testing) rơi vào hai loại riêng biệt. Xét nghiệm
+tiền triệu chứng (presymptomatic testing) áp dụng cho các bệnh mà một biến đổi di truyền cụ thể có
+liên quan đến khả năng phát triển bệnh gần như 100%. Ngược lại, xét nghiệm khuynh hướng
+(predisposition testing) dự đoán một nguy cơ mắc bệnh <100%. Xét nghiệm tiền triệu chứng có sẵn
+cho những người có nguy cơ mắc bệnh Huntington, trong khi xét nghiệm khuynh hướng được xem
+xét cho những người có nguy cơ mắc ung thư đại tràng di truyền. Điều quan trọng cần lưu ý là đối
+với phần lớn các rối loạn khởi phát ở người trưởng thành, xét nghiệm chỉ mang tính dự đoán. Kết
+quả xét nghiệm không thể tiết lộ một cách chắc chắn liệu bệnh có biểu hiện hay không, khi nào
+hoặc biểu hiện như thế nào. Ví dụ, không phải tất cả những người có alen apolipoprotein ε4 đều sẽ
+phát triển bệnh Alzheimer, và những cá nhân không có dấu ấn di truyền này vẫn có thể phát triển
+rối loạn này. Chiến lược xét nghiệm tối ưu cho một gia đình là bắt đầu xét nghiệm ở một thành viên trong gia
+đình bị mắc bệnh trước tiên. Việc xác định một biến thể sinh bệnh có thể định hướng việc xét
+nghiệm các thành viên khác trong gia đình có nguy cơ (cho dù có triệu chứng hay không). Khi
+không có các yếu tố nguy cơ gia đình hoặc môi trường bổ sung, những cá nhân có kết quả xét
+nghiệm âm tính với biến thể sinh bệnh được tìm thấy ở thành viên gia đình bị bệnh sẽ có nguy cơ
+tương đương với quần thể chung đối với bệnh cụ thể đó. Hơn nữa, họ có thể yên tâm rằng họ không
+có nguy cơ truyền biến thể sinh bệnh cho con cái của họ. Mặt khác, những thành viên gia đình
+không có triệu chứng có kết quả xét nghiệm dương tính với biến thể sinh bệnh đã biết phải được
+thông báo rằng họ có nguy cơ gia tăng phát triển bệnh và truyền biến đổi này cho con cái của họ. Giáo dục trước xét nghiệm là rất quan trọng, cũng như việc đánh giá khả năng hiểu và đương đầu
+của bệnh nhân với kết quả xét nghiệm. Xét nghiệm di truyền có ý nghĩa đối với toàn bộ gia đình, và
+do đó, những cá nhân quan tâm đến việc theo đuổi xét nghiệm di truyền nên xem xét kết quả xét
+nghiệm có thể tác động như thế nào đến mối quan hệ của họ với người thân, bạn đời, vợ/chồng và
+con cái. Trong các gia đình có biến thể sinh bệnh di truyền đã biết, những người có kết quả xét
+nghiệm dương tính phải xem xét tác động của tình trạng mang gen đối với lối sống hiện tại và
+tương lai của họ; những người có kết quả xét nghiệm âm tính có thể biểu hiện cảm giác tội lỗi của
+người sống sót (survivor guilt). Các bậc cha mẹ được phát hiện có biến thể sinh bệnh liên quan đến
+bệnh thường bày tỏ sự lo lắng và tuyệt vọng đáng kể khi họ đối mặt với vấn đề nguy cơ đối với con
+cái của họ. Ngoài ra, một số cá nhân xem xét các lựa chọn như xét nghiệm di truyền tiền làm tổ
+(preimplantation genetic testing - PGT) (cho phép lựa chọn các phôi không có biến thể sinh bệnh
+gia đình đáng lo ngại) trong việc ra quyết định sinh sản của họ. Khi một tình trạng bệnh không biểu hiện cho đến tuổi trưởng thành, các bác sĩ lâm sàng và cha mẹ
+phải đối mặt với câu hỏi liệu trẻ em có nguy cơ có nên được đề nghị xét nghiệm di truyền hay
+không và nếu có thì ở độ tuổi nào. Mặc dù vấn đề này còn đang tranh luận, một số tổ chức chuyên
+môn đã cảnh báo rằng không nên đề nghị xét nghiệm di truyền cho các rối loạn khởi phát ở tuổi
+trưởng thành đối với trẻ em. Nhiều tình trạng trong số này không có can thiệp nào được biết đến
+trong thời thơ ấu để phòng ngừa bệnh; do đó, thông tin như vậy có thể gây ra nguy cơ tâm lý xã hội
+đáng kể cho đứa trẻ. Ngoài ra, có mối lo ngại rằng việc xét nghiệm trong thời thơ ấu vi phạm quyền
+của đứa trẻ trong việc đưa ra quyết định có thông tin liên quan đến xét nghiệm khi đến tuổi trưởng
+thành. Mặt khác, nên đề nghị xét nghiệm trong thời thơ ấu đối với các rối loạn có thể biểu hiện sớm
+trong đời, đặc biệt là khi các lựa chọn quản lý đã sẵn có. Ví dụ, trẻ em mắc đa u tuyến nội tiết týp 2
+(multiple endocrine neoplasia 2 - MEN 2) có thể phát triển ung thư tuyến giáp thể tủy sớm trong đời
+và nên được xem xét phẫu thuật cắt tuyến giáp dự phòng (Chương 400). Tương tự, trẻ em mắc bệnh
+đa polyp tuyến gia đình (familial adenomatous polyposis - FAP) do một biến thể sinh bệnh ở APC
+có thể phát triển polyp ở độ tuổi thiếu niên với sự tiến triển thành ung thư xâm lấn ở độ tuổi hai
+mươi, và do đó, việc sàng lọc bằng nội soi đại tràng được bắt đầu trong khoảng từ 10 đến 15 tuổi
+## (Chương 86). ĐỒNG THUẬN CÓ THÔNG TIN (INFORMED CONSENT)
+Các cá nhân trải qua xét nghiệm di truyền cần hiểu rõ các nguy cơ, lợi ích và hạn chế của xét
+nghiệm di truyền, cũng như các ý nghĩa tiềm tàng của kết quả xét nghiệm. Bởi vì xét nghiệm di
+truyền phân tử ở một cá thể không có triệu chứng thường cho phép dự đoán nguy cơ trong tương lai, bệnh nhân cần hiểu tất cả các ý nghĩa y khoa, tâm lý và xã hội tiềm tàng lâu dài của xét nghiệm. Từ
+lâu đã có những lo ngại về khả năng phân biệt đối xử di truyền. Đạo luật Không phân biệt đối xử về
+Thông tin Di truyền (Genetic Information Nondiscrimination Act - GINA) đã được thông qua vào
+năm 2008 và cung cấp một số biện pháp bảo vệ liên quan đến phân biệt đối xử trong việc làm và
+bảo hiểm y tế, nhưng không đề cập đến bảo hiểm thương tật, chăm sóc dài hạn và bảo hiểm nhân
+thọ. Bệnh nhân cần hiểu rằng các lựa chọn thay thế vẫn sẵn có nếu họ quyết định không theo đuổi
+xét nghiệm di truyền, bao gồm cả lựa chọn trì hoãn xét nghiệm đến một thời điểm sau đó. Lựa chọn
+lưu trữ ngân hàng DNA (DNA banking) nên được trình bày để các mẫu sẵn sàng cho việc sử dụng
+trong tương lai của các thành viên gia đình, nếu cần. CHĂM SÓC THEO DÕI SAU XÉT NGHIỆM (FOLLOW-UP CARE AFTER TESTING)
+Tùy thuộc vào bản chất của rối loạn di truyền, các can thiệp sau xét nghiệm có thể bao gồm (1)
+giám sát thận trọng và nâng cao nhận thức; (2) các can thiệp y khoa cụ thể như tăng cường sàng lọc, hóa dự phòng (chemoprevention), hoặc phẫu thuật giảm thiểu nguy cơ; (3) tránh nguy cơ; và (4)
+giới thiệu đến các dịch vụ hỗ trợ. Ví dụ, bệnh nhân có các biến thể sinh bệnh có hại đã biết ở
+BRCA1 hoặc BRCA2 được khuyến khích mạnh mẽ thực hiện phẫu thuật cắt buồng trứng - vòi trứng
+giảm thiểu nguy cơ ở độ tuổi thích hợp và được đề nghị sàng lọc ung thư vú tích cực với việc bổ
+sung chụp cộng hưởng từ (MRI) có tiêm thuốc đối quang cũng như lựa chọn phẫu thuật cắt tuyến
+vú giảm thiểu nguy cơ. Ngoài ra, những phụ nữ như vậy có thể muốn dùng thuốc hóa dự phòng với
+tamoxifen, raloxifene, hoặc exemestane. Những người có các lựa chọn quản lý y khoa và phòng
+ngừa hạn chế hơn, chẳng
+hạn như bệnh nhân mắc bệnh Huntington, nên được cung cấp các dịch vụ theo dõi và hỗ trợ liên tục, bao gồm vật lý trị liệu, hoạt động trị liệu và các dịch vụ xã hội hoặc các nhóm hỗ trợ theo chỉ định.
+Các can thiệp cụ thể sẽ thay đổi khi nghiên cứu tiếp tục nâng cao hiểu biết của chúng ta về việc
+quản lý y khoa đối với các tình trạng di truyền này và hiểu biết nhiều hơn về các chức năng của các
+sản phẩm gen liên quan. Các cá nhân có kết quả xét nghiệm âm tính với một biến thể sinh bệnh trong một gen liên quan đến
+bệnh được xác định ở một thành viên gia đình bị bệnh phải được nhắc nhở rằng họ vẫn có thể có
+nguy cơ mắc bệnh. Điều này có tầm quan trọng đặc biệt đối với các bệnh phổ biến như đái tháo
+đường, ung thư và bệnh động mạch vành. Ví dụ, một người đàn ông nhận thấy rằng mình không
+mang biến thể sinh bệnh liên quan đến bệnh ở MLH1 đã được phát hiện trước đó trong gia đình cần
+được nhắc nhở rằng ông ấy vẫn cần được sàng lọc ung thư đại tràng giống như khuyến cáo cho
+quần thể chung. SÀNG LỌC QUẦN THỂ ĐỐI VỚI CÁC BIẾN THỂ DÒNG MẦM LIÊN
+## QUAN ĐẾN BỆNH TẬT (POPULATION SCREENING FOR GERMLINE
+## DISEASE–ASSOCIATED VARIANTS)
+Khi chi phí xét nghiệm di truyền giảm xuống, các nguy cơ liên quan đến các biến thể sinh bệnh trở
+nên chính xác hơn, và bằng chứng về hiệu ích lâm sàng của các can thiệp đã gia tăng, cuộc thảo
+luận liên quan đến vai trò của sàng lọc quần thể ngày càng trở nên sôi nổi hơn. Để lập luận ủng hộ
+sàng lọc quần thể, một số nghiên cứu, bao gồm từ các ngân hàng sinh học lớn không chọn lọc, đã
+chứng minh rằng nhiều cá nhân có biến thể sinh bệnh trong các gen nguy cơ đã được thiết lập rõ
+ràng (ví dụ: BRCA1, BRCA2, MLH1, MSH2, TTR, LDLR) không có tiền sử bản thân hoặc gia đình
+đáp ứng các hướng dẫn hiện tại để xét nghiệm di truyền. Tại Israel, điều này đã dẫn đến việc bảo
+hiểm chi trả cho tất cả các cá nhân gốc Do Thái Ashkenazi đối với ba đột biến sáng lập phổ biến ở
+BRCA1 và BRCA2 (vốn được tìm thấy ở 2.5% cá nhân gốc Do Thái Ashkenazi). Các thách thức
+trong việc xem xét sàng lọc quần thể bao gồm, nhưng không
+Bảng 480-2: Các ví dụ về xét nghiệm di truyền và các can thiệp khả thi (Examples of Genetic
+Testing and Possible Interventions)
+## RỐI LOẠN DI TRUYỀN
+## (GENETIC DISORDER)
+## DI TRUYỀN
+## (INHERITANCE)
+## GEN (GENES) CAN THIỆP
+## (INTERVENTIONS)
+Ung thư (Oncologic)
+Hội chứng Lynch (HNPCC) AD MLH1, MSH2, MSH6, PMS2
+Sàng lọc nội soi sớm; phẫu
+thuật giảm thiểu nguy cơ;
+aspirin Bệnh đa polyp tuyến gia
+đình (Familial adenomatous
+polyposis)
+AD APC Nội soi sớm và thường
+xuyên; phẫu thuật cắt đại
+tràng dự phòng; hóa dự
+phòng
+Ung thư vú và buồng trứng
+di truyền (Hereditary breast
+and ovarian cancer)
+AD BRCA1, BRCA2 Cắt buồng trứng - vòi trứng
+giảm thiểu nguy cơ; giám
+sát vú tăng cường bao gồm
+chụp MRI tuyến vú; phẫu
+thuật cắt tuyến vú giảm
+thiểu nguy cơ; các thuốc ức
+chế PARP
+Ung thư dạ dày thể lan tỏa
+di truyền (Hereditary diffuse
+gastric cancer)
+AD CDH1 Cắt dạ dày dự phòng; tăng
+cường giám sát ung thư vú
+Huyết học (Hematologic)
+Factor V Leiden AD F5 Tránh các yếu tố nguy cơ
+sinh huyết khối
+Hemophilia A XL F8 Liệu pháp thay thế Yếu tố
+## VIII
+## RỐI LOẠN DI TRUYỀN
+## (GENETIC DISORDER)
+## DI TRUYỀN
+## (INHERITANCE)
+## GEN (GENES) CAN THIỆP
+## (INTERVENTIONS)
+Hemophilia B XL F9 Liệu pháp thay thế Yếu tố
+IX
+Thiếu hụt glucose-6- phosphate dehydrogenase
+XL G6PD Tránh các thuốc oxy hóa và một số loại thực phẩm
+Bệnh hồng cầu hình liềm
+(Sickle cell disease)
+AR HBB Ghép tủy xương, hydroxyurea, liệu pháp gen Tim mạch (Cardiovascular)
+Bệnh cơ tim phì đại
+(Hypertrophic
+cardiomyopathy)
+AD >10 gen bao gồm MYBPC3, MYH7, TNNT2, TPM1
+Sàng lọc siêu âm tim; can
+thiệp dược lý; phẫu thuật cắt
+bỏ một phần cơ tim
+(myomectomy)
+Hội chứng QT kéo dài
+(Long QT syndrome)
+AD, AR >10 gen bao gồm KCNQ1, SCN5A, KCNE1, KCNE2
+Sàng lọc điện tâm đồ; can
+thiệp dược lý; thiết bị máy
+phá rung tim có thể cấy
+ghép
+Hội chứng Marfan
+(Marfan’s syndrome)
+AD FBN1 Sàng lọc siêu âm tim; thuốc
+chẹn beta dự phòng; thay
+van động mạch chủ khi có
+chỉ định
+Tiêu hóa (Gastrointestinal)
+Sốt Địa Trung Hải có tính
+gia đình (Familial
+Mediterranean fever)
+AR MEFV Colchicine
+Bệnh ứ sắt
+(Hemochromatosis)
+AR HFE Trích máu tĩnh mạch
+(phlebotomy)
+Hô hấp (Pulmonary)
+Thiếu hụt α1 antitrypsin AR SERPINA1 Tránh hút thuốc lá và các
+chất độc nghề nghiệp và môi
+trường
+Xơ nang (Cystic fibrosis) AR CFTR Vật lý trị liệu lồng ngực; các
+thuốc thúc đẩy làm sạch
+chất tiết đường thở; các chất
+điều hòa CFTR; ghép phổi
+Nội tiết (Endocrine)
+Đái tháo nhạt do thần kinh
+tuyến yên
+(Neurohypophyseal diabetes
+insipidus)
+AD AVP Thay thế vasopressin Tăng canxi máu giảm canxi niệu có tính gia đình
+(Familial hypocalciuric
+hypercalcemia)
+AD CASR Tránh phẫu thuật cắt tuyến
+cận giáp; các thuốc bắt
+chước canxi (calcimimetics)
+Đa u tuyến nội tiết týp 2
+(Multiple endocrine neoplasia type 2)
+AD RET Phẫu thuật cắt tuyến giáp dự
+phòng; sàng lọc u tủy
+thượng thận và cường cận
+giáp
+Thận (Renal)
+Bệnh thận đa nang
+(Polycystic kidney disease)
+AD, AR PKD1, PKD2, PKHD1 Phòng ngừa tăng huyết áp;
+phòng ngừa nhiễm trùng
+đường tiết niệu; ghép thận Đái tháo nhạt do thận
+(Nephrogenic diabetes
+insipidus)
+XL, AR AVPR2, AQP2 Bù dịch; các thuốc thiazide
+có hoặc không có amiloride
+Thần kinh (Neurologic)
+Tăng thân nhiệt ác tính
+(Malignant hyperthermia)
+AD RYR1, CACNA1S Tránh các thuốc gây mê
+khởi phát
+Liệt chu kỳ tăng kali máu
+(Hyperkalemic periodic
+paralysis)
+AD SCN4A Chế độ ăn giàu canxi và ít
+kali; các thuốc thiazide hoặc
+acetazolamide
+## RỐI LOẠN DI TRUYỀN
+## (GENETIC DISORDER)
+## DI TRUYỀN
+## (INHERITANCE)
+## GEN (GENES) CAN THIỆP
+## (INTERVENTIONS)
+Loạn dưỡng cơ Duchenne
+(Duchenne’s muscular dystrophy)
+XL DMD Corticosteroid; vật lý trị
+liệu; bỏ qua exon qua trung
+gian oligonucleotide đối mã
+(antisense oligonucleotide mediated exon skipping);
+hủy bỏ sự phân hủy qua
+trung gian đột biến vô nghĩa
+bằng cách đọc qua bộ ba kết
+thúc (stop codon
+readthrough)
+Bệnh Wilson (Wilson’s
+disease)
+AR ATP7B Kẽm, trientine
+Từ viết tắt: AD, trội trên nhiễm sắc thể thường (autosomal dominant); AR, lặn trên nhiễm sắc thể
+thường (autosomal recessive); HNPCC, ung thư đại trực tràng di truyền không polyp (hereditary
+nonpolyposis colorectal cancer); MRI, chụp cộng hưởng từ (magnetic resonance imaging); XL, liên
+kết nhiễm sắc thể X (X-linked). giới hạn ở: độ thâm nhập thay đổi, vốn có thể bị ảnh hưởng đáng kể bởi tiền sử gia đình (do đó, những cá nhân có biến thể sinh bệnh dòng mầm được phát hiện qua sàng lọc quần thể mà không có
+tiền sử gia đình kinh điển có thể có nguy cơ mắc bệnh thấp hơn đáng kể), sự đồng thuận về các gen
+nào nên được đưa vào, quản lý VUS, và các vấn đề thực tiễn trong triển khai bao gồm chi trả bảo
+hiểm, tư vấn liên quan đến các hạn chế của GINA, vai trò của các nhà cung cấp dịch vụ chăm sóc
+ban đầu trong việc chỉ định, và những lo ngại về khả năng làm trầm trọng thêm sự chênh lệch về
+kinh tế xã hội và chủng tộc vốn đã tồn tại trong xét nghiệm di truyền. CÁC CAN THIỆP ĐIỀU TRỊ DỰA TRÊN NGUY CƠ DI TRUYỀN ĐỐI VỚI
+## BỆNH TẬT (THERAPEUTIC INTERVENTIONS BASED ON GENETIC
+## RISK FOR DISEASE)
+Các phương pháp điều trị cụ thể hiện có sẵn cho một số rối loạn di truyền. Các chiến lược phát triển
+các can thiệp điều trị có lịch sử lâu dài trong các bệnh chuyển hóa ở trẻ em; tuy nhiên, các nguyên
+tắc này cũng đã được áp dụng trong chẩn đoán và quản lý các bệnh khởi phát ở người trưởng thành
+(Bảng 480-2). Bệnh ứ sắt di truyền thường do các biến thể sinh bệnh trong HFE gây ra (mặc dù các
+gen khác ít liên quan phổ biến hơn) và biểu hiện như một hội chứng quá tải sắt, có thể dẫn đến bệnh
+gan, tăng sắc tố da, đái tháo đường, bệnh khớp, bất lực ở nam giới, và các vấn đề về tim mạch
+(Chương 426). Khi được xác định sớm, rối loạn này có thể được quản lý hiệu quả bằng thủ thuật
+trích máu tĩnh mạch điều trị. Do đó, khi chẩn đoán bệnh ứ sắt đã được thiết lập ở một proband, điều
+quan trọng là phải tư vấn cho các thành viên khác trong gia đình để giảm thiểu tác động của rối loạn
+này. Các biện pháp phòng ngừa và can thiệp điều trị không chỉ giới hạn ở các rối loạn chuyển hóa. Việc
+xác định các dạng có tính gia đình của hội chứng QT kéo dài, liên quan đến loạn nhịp thất, cho phép
+xét nghiệm điện tâm đồ sớm và sử dụng liệu pháp chống loạn nhịp dự phòng, máy tạo nhịp vượt tần
+số (overdrive pacemakers), hoặc máy phá rung tim. Những cá nhân mắc bệnh cơ tim phì đại có tính
+gia đình có thể được sàng lọc bằng siêu âm, điều trị bằng thuốc chẹn beta hoặc các loại thuốc khác, và được tư vấn về tầm quan trọng của việc tránh tập thể dục gắng sức và mất nước. Những người
+mắc hội chứng Marfan có thể được điều trị bằng thuốc chẹn beta hoặc thuốc chẹn thụ thể
+angiotensin II và được theo dõi về sự phát triển của chứng phình động mạch chủ. Việc xác định các
+bất thường dòng mầm làm tăng nguy cơ mắc các loại ung thư cụ thể đang nhanh chóng làm thay đổi
+quản lý lâm sàng. Việc xác định các thành viên trong gia đình có các biến thể sinh bệnh có khuynh
+hướng gây ra FAP hoặc hội chứng Lynch dẫn đến các khuyến cáo sàng lọc ung thư sớm và phẫu
+thuật dự phòng, cũng như xem xét điều trị hóa dự phòng và chú ý đến các thói quen lối sống lành
+mạnh. Các nguyên tắc tương tự cũng áp dụng cho các dạng u hắc tố có tính gia đình cũng như ung
+thư vú, buồng trứng và tuyến giáp. Đã có sự phát triển đáng kể về số lượng các liệu pháp nhắm trúng đích phân tử cho các bệnh di
+truyền bao gồm các chất ổn định transthyretin đối với thoái hóa tinh bột tim liên quan đến TTR; các
+thuốc ức chế poly (ADP-ribose) polymerase (PARP) để điều trị ung thư vú, buồng trứng, tuyến tiền
+liệt và tuyến tụy liên quan đến BRCA1/2 và PALB2; và các loại thuốc điều trị loạn dưỡng cơ
+Duchenne có thể thúc đẩy việc bỏ qua exon hoặc cho phép đọc vượt qua các đột biến vô nghĩa. Liệu
+pháp gen bằng cách thay thế gen, chẳng hạn như trong bệnh teo cơ tủy sống, hoặc trong bệnh hồng
+cầu hình liềm làm tăng sản xuất hemoglobin thai nhi hoặc hemoglobin A, là một lĩnh vực đầy hứa
+hẹn với những cơ hội to lớn (Chương 483). Lĩnh vực dược lý di truyền học xác định các gen làm thay đổi sự chuyển hóa thuốc hoặc mang lại
+tính mẫn cảm với các phản ứng độc hại của thuốc. Dược lý di truyền học tìm cách cá nhân hóa liệu
+pháp dùng thuốc nhằm nỗ lực cải thiện kết quả điều trị và giảm độc tính. Các ví dụ bao gồm thiếu
+hụt thiopurine methyltransferase (TPMT), thiếu hụt dihydropyrimidine dehydrogenase, tăng thân
+nhiệt ác tính, và thiếu hụt glucose-6-phosphate. Mặc dù có những thành công trong lĩnh vực này, không phải lúc nào cũng rõ ràng về cách kết hợp dược lý di truyền học vào chăm sóc lâm sàng. Ví
+dụ, mặc dù có mối liên quan giữa các kiểu gen CYP2C9 và VKORC1 với việc định liều warfarin, không có bằng chứng nào cho thấy việc kết hợp xác định kiểu gen vào thực hành lâm sàng cải thiện
+kết quả của bệnh nhân so với các thuật toán lâm sàng. Mặc dù vai trò của xét nghiệm di truyền trong bối cảnh lâm sàng tiếp tục phát triển, xét nghiệm như
+vậy hứa hẹn cho phép các can thiệp sớm hơn và có mục tiêu hơn, có thể làm giảm tỷ lệ mắc bệnh và
+tỷ lệ tử vong. Những tiến bộ công nghệ nhanh chóng đang làm thay đổi cách thức thực hiện xét
+nghiệm di truyền. Khi xét nghiệm di truyền trở nên ít tốn kém hơn và dễ thực hiện hơn về mặt kỹ
+thuật, việc sử dụng nó đã được mở rộng đáng kể. Điều này đã tạo ra cả những thách thức lẫn cơ hội. Điều cốt yếu là các bác sĩ và các chuyên gia chăm sóc sức khỏe khác phải luôn cập nhật các tiến bộ
+trong y học di truyền để tạo điều kiện thuận lợi cho việc chuyển tuyến phù hợp để tư vấn di truyền
+và sử dụng xét nghiệm di truyền một cách sáng suốt, cũng như cung cấp dịch vụ chăm sóc hiện đại
+nhất, dựa trên bằng chứng cho các bệnh nhân và thân nhân bị ảnh hưởng hoặc có nguy cơ. Tài liệu tham khảo (References — giữ nguyên văn)
+ACMG Board of Directors: Direct-to-consumer genetic testing: A revised position statement of the American College of Medical
+Genetics and Genomics. Genet Med 18:207, 2016. Anya ER et al: The Goldilocks conundrum: Disclosing discrimination risks in informed consent. J Genet Couns 31:1383, 2022. Dewey FE et al: Distribution and clinical impact of functional variants in 50,726 whole-exome sequences from the DiscovEHR study. Science 354:aaf6814, 2016. Food and Drug Administration. FDA direct to consumer tests. Available at
+https://www.fda.gov/medical-devices/in-vitro-diagnostics/ direct-consumer-tests. Accessed January 1, 2024. Hampel H et al: A practice guideline from the American College of Medical Genetics and Genomics and the National Society of
+Genetic Counselors: Referral indications for cancer predisposition assessment. Genet Med 17:70, 2015. Miller DT et al: ACMG SF v3.2 list for reporting of secondary findings in clinical exome and genome sequencing: A policy
+statement of the American College of Medical Genetics and Genomics (ACMG). Genet Med 25:100866, 2023. Robson ME et al: American Society of Clinical Oncology policy statement update: Genetic and genomic testing for cancer susceptibility. J Clin Oncol 33:3660, 2015. Splinter K et al: Effect of genetic diagnosis on patients with previously undiagnosed disease. N Engl J Med 379:2131, 2018. Turnbull C et al: Population screening requires robust evidencegenomics is no exception. Lancet 403:583, 2024.

@@ -1,0 +1,109 @@
+{
+ "ch": 482,
+ "section": 16,
+ "title_vi": "Bệnh lý Telomere",
+ "title_en": "Telomere Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Giải thích cơ chế bệnh sinh của bệnh lý telomere (tiêu hao telomere gia tốc làm mất đầu tận nhiễm sắc thể).",
+  "Nhận biết bộ ba cơ quan hay tổn thương trong bệnh lý telomere: tủy xương (thiếu máu bất sản), phổi (xơ phổi) và gan (xơ gan).",
+  "Nêu vai trò của đo độ dài telomere trong phân biệt thiếu máu bất sản mắc phải với suy tủy di truyền và tỷ lệ đột biến telomerase trong xơ phổi vô căn/gia đình (10–15%)."
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa và di truyền học bệnh lý telomere (17 gen liên quan)"
+  },
+  {
+   "t": "Rối loạn sừng hóa bẩm sinh (Dyskeratosis Congenita)"
+  },
+  {
+   "t": "Suy tủy xương và đo độ dài telomere"
+  },
+  {
+   "t": "Xơ phổi (10–15% có đột biến telomerase) và bệnh gan"
+  }
+ ],
+ "points": [
+  {
+   "q": "Cơ chế cốt lõi gây rối loạn chức năng cơ quan trong bệnh lý telomere (telomeropathies)?",
+   "a": "Sự mất mát quá mức các đầu tận nhiễm sắc thể ('tiêu hao telomere gia tốc'), ảnh hưởng mạnh nhất các mô tái tạo nhanh và mô có vòng đời tế bào giới hạn."
+  },
+  {
+   "q": "Bệnh lý telomere kinh điển ở thời thơ ấu và các biến chứng nội tạng chính?",
+   "a": "Rối loạn sừng hóa bẩm sinh (Dyskeratosis Congenita - thường chẩn đoán trong 2 thập kỷ đầu đời), kèm xơ phổi ở tới 20% trường hợp và bệnh gan ở 10%."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân xơ phổi vô căn hoặc xơ phổi có tính gia đình mang đột biến gen telomerase?",
+   "a": "Khoảng 10–15% bệnh nhân xơ phổi vô căn hoặc có tính gia đình mang đột biến gen telomerase."
+  },
+  {
+   "q": "Giá trị của xét nghiệm độ dài telomere trong huyết học?",
+   "a": "Là yếu tố dự đoán hàng đầu giúp phân biệt thiếu máu bất sản miễn dịch mắc phải với các hội chứng suy tủy xương di truyền."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong một công cụ học máy phân biệt thiếu máu bất sản miễn dịch mắc phải với các hội chứng suy tủy xương di truyền, yếu tố dự đoán hàng đầu là thông số nào?",
+   "o": [
+    "Độ dài telomere",
+    "Nồng độ ferritin huyết thanh",
+    "Số lượng tiểu cầu ban đầu",
+    "Nồng độ vitamin B12"
+   ],
+   "a": 0,
+   "e": "Đo độ dài telomere bạch cầu là chỉ dấu hàng đầu giúp phân biệt suy tủy di truyền (bệnh lý telomere) với thiếu máu bất sản mắc phải.",
+   "ev": "Trong một công cụ học máy (machine-learning tool) dùng để phân biệt thiếu máu bất sản miễn dịch mắc phải với các hội chứng suy tủy xương di truyền, độ dài telomere là yếu tố dự đoán hàng đầu."
+  },
+  {
+   "q": "Khoảng bao nhiêu phần trăm bệnh nhân mắc xơ phổi vô căn hoặc xơ phổi có tính gia đình mang đột biến gen telomerase?",
+   "o": [
+    "100%",
+    "~0,1%",
+    "~80%",
+    "~10–15%"
+   ],
+   "a": 3,
+   "e": "Khoảng 10–15% bệnh nhân xơ phổi vô căn hoặc xơ phổi gia đình có đột biến gen telomerase.",
+   "ev": "~10–15% bệnh nhân xơ phổi vô căn (Chương 304) hoặc xơ phổi có tính gia đình có đột biến gen telomerase"
+  },
+  {
+   "q": "Trong bệnh rối loạn sừng hóa bẩm sinh (Dyskeratosis Congenita - bệnh lý telomere kinh điển ở trẻ em), tỷ lệ xuất hiện biến chứng xơ phổi và bệnh gan lần lượt là khoảng bao nhiêu?",
+   "o": [
+    "Xơ phổi tới 20%, bệnh gan 10%",
+    "Xơ phổi 90%, bệnh gan 90%",
+    "Không bao giờ ảnh hưởng phổi hoặc gan",
+    "Chỉ gây viêm khớp"
+   ],
+   "a": 0,
+   "e": "Xơ phổi xuất hiện ở tới 20% và bệnh gan ở 10% bệnh nhân rối loạn sừng hóa bẩm sinh (thường bộc lộ sau ghép tủy).",
+   "ev": "Xơ phổi xuất hiện ở tới 20% các trường hợp và bệnh gan ở 10%, thường là sau ghép tủy xương điều trị suy giảm tạo máu."
+  },
+  {
+   "q": "Cơ chế bệnh sinh nền tảng của các bệnh lý telomere (telomeropathies) là gì?",
+   "o": [
+    "Tăng sinh quá mức chiều dài nhiễm sắc thể",
+    "Sự tiêu hao telomere gia tốc làm mất quá mức đầu tận của nhiễm sắc thể",
+    "Nhiễm virus mạn tính tế bào gan",
+    "Thiếu hụt vitamin D nặng"
+   ],
+   "a": 1,
+   "e": "Đột biến ở ít nhất 17 gen liên quan bảo trì telomere gây tiêu hao telomere gia tốc và suy chức năng các cơ quan (tủy xương, phổi, gan).",
+   "ev": "rối loạn chức năng cơ quan là do sự mất mát quá mức các đầu tận của nhiễm sắc thể, một quá trình được gọi là sự tiêu hao telomere gia tốc"
+  },
+  {
+   "q": "Hiện nay có ít nhất bao nhiêu gen đã được xác định liên quan đến căn nguyên của các bệnh lý telomere?",
+   "o": [
+    "2 gen",
+    "1 gen duy nhất",
+    "17 gen",
+    "500 gen"
+   ],
+   "a": 2,
+   "e": "Ít nhất 17 gen liên quan đến phức hợp telomerase và bảo vệ telomere đã được xác định trong bệnh lý telomere.",
+   "ev": "Ít nhất 17 gen đã được xác định có liên quan đến căn nguyên của các bệnh lý telomere (Bảng 482-1)."
+  }
+ ],
+ "imgq": []
+}

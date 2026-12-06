@@ -1,0 +1,102 @@
+{
+ "ch": 112,
+ "section": 4,
+ "title_vi": "Bệnh bạch cầu lympho mạn",
+ "title_en": "Chronic Lymphocytic Leukemia",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được định nghĩa chẩn đoán bệnh bạch cầu lympho mạn (CLL), tần suất đột biến NOTCH1 và nguy cơ tiến triển từ tăng sinh tế bào B đơn dòng (MBL).",
+  "Trình bày sự suy giảm đáp ứng miễn dịch với vắc-xin phế cầu 13 giá ở bệnh nhân CLL và vai trò của sinh học bệnh trong định hướng điều trị."
+ ],
+ "read": [
+  {
+   "t": "Bệnh bạch cầu lympho mạn (CLL) là tình trạng tăng sinh đơn dòng của các tế bào lympho B trưởng thành, được định nghĩa bởi số lượng tuyệt đối các tế bào ác tính trong máu đạt ngưỡng 5 × 10⁹/L. CLL đóng vai trò như một hình mẫu ung thư mà ở đó sự hiểu biết về nền tảng sinh học khi thiếu vắng các đột biến sinh ung hợp nhất đã định hướng cho sự phát triển liệu pháp điều trị. Về di truyền phân tử, đột biến NOTCH1 hiện diện ở ~15% bệnh nhân CLL và thường liên quan đến thể ba nhiễm sắc thể 12."
+  },
+  {
+   "t": "Ở những người có tế bào B ác tính dưới ngưỡng chẩn đoán CLL (MBL), bệnh nhân có MBL số lượng thấp có tỷ lệ tiến triển thành CLL không đáng kể, trong khi những người có số lượng cao tiến triển thành CLL thực sự với tỷ lệ 1–2% mỗi năm, bảo đảm cần phải theo dõi liên tục. Ngoài ra, chức năng miễn dịch bị ảnh hưởng rõ rệt: trong một nghiên cứu, một liều vắc-xin phế cầu 13 giá chỉ tạo ra đáp ứng miễn dịch đầy đủ ở 58% bệnh nhân so với 100% ở nhóm chứng phù hợp theo độ tuổi."
+  }
+ ],
+ "points": [
+  {
+   "q": "Ngưỡng số lượng tuyệt đối tế bào lympho B ác tính trong máu để định nghĩa CLL là bao nhiêu?",
+   "a": "5 × 10⁹/L các tế bào lympho B trưởng thành ác tính trong máu."
+  },
+  {
+   "q": "Đột biến NOTCH1 gặp ở bao nhiêu phần trăm bệnh nhân CLL và thường đi kèm bất thường nhiễm sắc thể nào?",
+   "a": "Hiện diện ở ~15% bệnh nhân CLL và thường liên quan đến thể ba nhiễm sắc thể 12."
+  },
+  {
+   "q": "Nguy cơ tiến triển thành CLL thực sự ở bệnh nhân MBL số lượng thấp và số lượng cao khác nhau như thế nào?",
+   "a": "MBL số lượng thấp có tỷ lệ tiến triển không đáng kể, trong khi MBL số lượng cao tiến triển thành CLL thực sự với tỷ lệ 1–2% mỗi năm và cần theo dõi liên tục."
+  },
+  {
+   "q": "Đáp ứng miễn dịch với một liều vắc-xin phế cầu 13 giá ở bệnh nhân CLL so với nhóm chứng ra sao?",
+   "a": "Chỉ đạt đáp ứng miễn dịch đầy đủ ở 58% bệnh nhân so với 100% ở nhóm chứng phù hợp theo độ tuổi."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh bạch cầu lympho mạn (CLL) được định nghĩa bởi số lượng tuyệt đối các tế bào lympho B ác tính trong máu là bao nhiêu?",
+   "o": [
+    "1 × 10⁹/L",
+    "5 × 10⁹/L",
+    "10 × 10⁹/L",
+    "35% kỳ giữa"
+   ],
+   "a": 1,
+   "e": "CLL là tình trạng tăng sinh đơn dòng của tế bào lympho B trưởng thành được định nghĩa bởi số lượng tuyệt đối các tế bào ác tính trong máu (5 × 10⁹/L).",
+   "ev": "Bệnh bạch cầu lympho mạn (chronic lymphocytic leukemia - CLL) là một tình trạng tăng sinh đơn dòng của các tế bào lympho B trưởng thành được định nghĩa bởi một số lượng tuyệt đối các tế bào ác tính trong máu (5 × 10⁹/L)."
+  },
+  {
+   "q": "Đột biến NOTCH1 hiện diện ở khoảng bao nhiêu bệnh nhân CLL và thường liên quan đến bất thường di truyền tế bào nào?",
+   "o": [
+    "~15% bệnh nhân, liên quan đến chuyển đoạn t(15;17)",
+    "~1–2% bệnh nhân, liên quan đến đột biến CSF3R T618I",
+    "~58% bệnh nhân, liên quan đến gen khảm BCR::ABL1",
+    "~15% bệnh nhân, liên quan đến thể ba nhiễm sắc thể 12"
+   ],
+   "a": 3,
+   "e": "Đột biến NOTCH1 hiện diện ở ~15% bệnh nhân CLL và thường liên quan đến thể ba nhiễm sắc thể 12.",
+   "ev": "Đột biến NOTCH1 hiện diện ở ~15% bệnh nhân CLL và thường liên quan đến thể ba nhiễm sắc thể 12."
+  },
+  {
+   "q": "Tỷ lệ tiến triển thành CLL thực sự ở những bệnh nhân có MBL số lượng cao là bao nhiêu và cần thái độ xử trí gì?",
+   "o": [
+    "1–2% mỗi năm, bảo đảm cần phải theo dõi liên tục",
+    "Không đáng kể, không cần theo dõi",
+    "15% mỗi năm, cần điều trị hóa trị ngay lập tức",
+    "58% trong năm đầu, cần ghép tế bào gốc đồng loài"
+   ],
+   "a": 0,
+   "e": "MBL số lượng thấp có tỷ lệ tiến triển không đáng kể, còn MBL số lượng cao tiến triển thành CLL thực sự 1–2% mỗi năm và cần theo dõi liên tục.",
+   "ev": "Những bệnh nhân có MBL số lượng thấp có tỷ lệ tiến triển thành CLL không đáng kể, trong khi những người có số lượng cao tiến triển thành CLL thực sự với tỷ lệ 1–2% mỗi năm, bảo đảm cần phải theo dõi liên tục."
+  },
+  {
+   "q": "Trong một nghiên cứu trên bệnh nhân CLL, một liều vắc-xin phế cầu 13 giá tạo ra đáp ứng miễn dịch đầy đủ ở tỷ lệ nào?",
+   "o": [
+    "58% bệnh nhân (so với 100% ở nhóm chứng phù hợp độ tuổi)",
+    "80–85% bệnh nhân",
+    "100% bệnh nhân",
+    "15% bệnh nhân"
+   ],
+   "a": 0,
+   "e": "Một liều vắc-xin phế cầu 13 giá chỉ tạo đáp ứng miễn dịch đầy đủ ở 58% bệnh nhân so với 100% ở nhóm chứng phù hợp theo độ tuổi.",
+   "ev": "Trong một nghiên cứu, một liều vắc-xin phế cầu 13 giá chỉ tạo ra đáp ứng miễn dịch đầy đủ ở 58% bệnh nhân so với 100% ở nhóm chứng phù hợp theo độ tuổi."
+  },
+  {
+   "q": "Nhận định nào sau đây đúng về vai trò của nghiên cứu sinh học bệnh sinh trong CLL?",
+   "o": [
+    "Tất cả bệnh nhân CLL đều có cùng một đột biến sinh ung hợp nhất duy nhất",
+    "Sinh học tế bào B không liên quan đến phát triển điều trị CLL",
+    "CLL là hình mẫu ung thư mà hiểu biết nền tảng sinh học khi thiếu đột biến sinh ung hợp nhất đã định hướng phát triển liệu pháp điều trị",
+    "CLL luôn phát sinh từ tế bào T chưa trưởng thành"
+   ],
+   "a": 2,
+   "e": "CLL đóng vai trò như một hình mẫu ung thư mà sự hiểu biết nền tảng sinh học khi thiếu vắng các đột biến sinh ung hợp nhất đã định hướng phát triển điều trị.",
+   "ev": "Theo cách này, CLL đã đóng vai trò như một hình mẫu ung thư mà ở đó sự hiểu biết về nền tảng sinh học khi thiếu vắng các đột biến sinh ung hợp nhất đã định hướng cho sự phát triển của liệu pháp điều trị."
+  }
+ ],
+ "imgq": []
+}

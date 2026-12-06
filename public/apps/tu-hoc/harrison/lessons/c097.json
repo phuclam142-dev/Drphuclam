@@ -1,0 +1,102 @@
+{
+ "ch": 97,
+ "section": 4,
+ "title_vi": "Ung thư biểu mô không rõ nguyên phát",
+ "title_en": "Carcinoma of Unknown Primary",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Định nghĩa CUP và chỉ định chẩn đoán hình ảnh tiêu chuẩn (CT ngực-bụng-chậu, vai trò hạn chế của PET).",
+  "Phân tích vai trò hóa mô miễn dịch (CDX-2, GCDFP-15), hồ sơ methyl hóa DNA, đột biến phổ biến và kết quả hóa trị kinh nghiệm."
+ ],
+ "read": [
+  {
+   "t": "Ung thư biểu mô không rõ nguyên phát (CUP) là bệnh ác tính đã xác minh bằng sinh thiết nhưng chưa tìm được vị trí khởi phát sau đánh giá chuẩn hóa; chiếm 3–5% tổng các bệnh ác tính (thuộc 10 ung thư chẩn đoán thường xuyên nhất toàn cầu) và thường loại trừ u lympho, u hắc tố, sarcoma di căn. Về chẩn đoán hình ảnh, CT ngực, bụng và chậu có tiêm cản quang tĩnh mạch ban đầu là tiêu chuẩn chăm sóc, còn PET không khuyến cáo thường quy ngoài bệnh lý hạch vùng cổ."
+  },
+  {
+   "t": "Về giải phẫu bệnh và phân tử: lệch bội gặp ở 70% ca ung thư biểu mô tuyến di căn/không biệt hóa; các đột biến phổ biến nhất là TP53 (55%), KRAS (20%), CDKN2A (19%) và ARID1A (11%). Dấu ấn CDX-2 gợi ý ung thư biểu mô tuyến tiêu hóa, GCDFP-15 gặp ở 62–72% ung thư biểu mô vú, còn lập hồ sơ methyl hóa DNA dự đoán nguyên phát ở 87% trong 216 ca CUP. Hóa trị kinh nghiệm đạt đáp ứng 25–40% và sống thêm trung vị 6–13 tháng; cắt amiđan khuyến cáo khi đánh giá di căn hạch cổ không rõ nguyên phát."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tần suất của CUP và tiêu chuẩn chẩn đoán hình ảnh ban đầu là gì?",
+   "a": "CUP chiếm 3–5% tổng số bệnh ác tính; CT ngực, bụng và vùng chậu có tiêm thuốc cản quang IV ban đầu là tiêu chuẩn chăm sóc, còn PET không khuyến cáo thường quy (trừ bệnh lý hạch vùng cổ)."
+  },
+  {
+   "q": "Ý nghĩa của dấu ấn hóa mô miễn dịch CDX-2 và GCDFP-15 trong đánh giá CUP?",
+   "a": "CDX-2 hỗ trợ chẩn đoán ung thư biểu mô tuyến đường tiêu hóa; GCDFP-15 là dấu ấn biệt hóa đỉnh tiết phát hiện ở 62–72% ung thư biểu mô vú."
+  },
+  {
+   "q": "Tỷ lệ lệch bội, các đột biến gen hay gặp nhất và hiệu quả lập hồ sơ methyl hóa DNA ở CUP?",
+   "a": "Lệch bội gặp ở 70% ung thư tuyến di căn/không biệt hóa; đột biến phổ biến gồm TP53 (55%), KRAS (20%), CDKN2A (19%), ARID1A (11%); hồ sơ methyl hóa DNA dự đoán ung thư nguyên phát ở 87% trong 216 ca."
+  },
+  {
+   "q": "Hiệu quả của phác đồ hóa trị kinh nghiệm và xử trí triệu chứng hormon ở thể thần kinh nội tiết (2%)?",
+   "a": "Các phác đồ hóa trị kinh nghiệm cho tỷ lệ đáp ứng 25–40% và thời gian sống thêm trung vị 6–13 tháng; thể thần kinh nội tiết (2%) thường điều trị triệu chứng hormon bằng chất đồng vận somatostatin đơn thuần."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ung thư biểu mô không rõ nguyên phát (CUP) chiếm khoảng bao nhiêu phần trăm tổng số các bệnh ác tính trên toàn cầu?",
+   "o": [
+    "0,1–0,5%",
+    "20–25%",
+    "3–5%",
+    "40–50%"
+   ],
+   "a": 2,
+   "e": "CUP nằm trong 10 bệnh ung thư được chẩn đoán thường xuyên nhất toàn cầu, chiếm 3–5% tổng số các bệnh ác tính.",
+   "ev": "CUP là một trong 10 bệnh ung thư được chẩn đoán thường xuyên nhất trên toàn cầu, chiếm 3–5% tổng số các bệnh ác tính."
+  },
+  {
+   "q": "Phương tiện chẩn đoán hình ảnh nào là tiêu chuẩn chăm sóc ban đầu cho bệnh nhân nghi ngờ CUP (nếu không chống chỉ định)?",
+   "o": [
+    "Chụp PET toàn thân thường quy cho mọi bệnh nhân",
+    "Chụp CT ngực, bụng và vùng chậu có tiêm thuốc cản quang tĩnh mạch",
+    "Chỉ chụp X-quang ngực thẳng",
+    "Nội soi phế quản thường quy cho tất cả các ca"
+   ],
+   "a": 1,
+   "e": "CT ngực, bụng và vùng chậu có tiêm cản quang tĩnh mạch ban đầu là tiêu chuẩn chăm sóc; PET còn tranh cãi và không khuyến cáo thường quy ngoài chỉ định hạch vùng cổ.",
+   "ev": "Nếu không có chống chỉ định, chụp CT ngực, bụng và vùng chậu có tiêm thuốc cản quang tĩnh mạch (IV) ban đầu là tiêu chuẩn chăm sóc."
+  },
+  {
+   "q": "Dấu ấn hóa mô miễn dịch nào sau đây thường được sử dụng để hỗ trợ chẩn đoán ung thư biểu mô tuyến đường tiêu hóa trong CUP?",
+   "o": [
+    "GCDFP-15",
+    "Ma2",
+    "BCMA",
+    "CDX-2"
+   ],
+   "a": 3,
+   "e": "CDX-2 (sản phẩm gen homeobox hình thành cơ quan ruột) thường được dùng hỗ trợ chẩn đoán ung thư biểu mô tuyến đường tiêu hóa; còn GCDFP-15 đặc trưng hơn cho vú (62–72%).",
+   "ev": "Yếu tố phiên mã nhân CDX-2, sản phẩm của một gen homeobox cần thiết cho sự hình thành cơ quan ruột, thường được sử dụng để hỗ trợ chẩn đoán ung thư biểu mô tuyến đường tiêu hóa."
+  },
+  {
+   "q": "Trong phân tích bộ gen CUP, tỷ lệ dự đoán ung thư nguyên phát bằng xét nghiệm lập hồ sơ methyl hóa DNA đạt bao nhiêu phần trăm?",
+   "o": [
+    "87% (trong số 216 bệnh nhân)",
+    "55%",
+    "25%",
+    "100%"
+   ],
+   "a": 0,
+   "e": "Lập hồ sơ methyl hóa DNA đã dự đoán được ung thư nguyên phát ở 87% trong số 216 bệnh nhân CUP.",
+   "ev": "Các xét nghiệm khác như lập hồ sơ methyl hóa DNA đã dự đoán một ung thư nguyên phát ở 87% trong số 216 bệnh nhân CUP."
+  },
+  {
+   "q": "Các phác đồ hóa trị kinh nghiệm trong điều trị CUP mang lại tỷ lệ đáp ứng và thời gian sống thêm trung vị khoảng bao nhiêu?",
+   "o": [
+    "Đáp ứng 25–40%, sống thêm trung vị 6–13 tháng",
+    "Đáp ứng 5%, sống thêm trung vị 1 tháng",
+    "Đáp ứng 85%, sống thêm trung vị 60 tháng",
+    "Đáp ứng 0%, không có lợi ích sống thêm"
+   ],
+   "a": 0,
+   "e": "Hóa trị kinh nghiệm đạt tỷ lệ đáp ứng 25–40% với thời gian sống thêm trung vị 6–13 tháng.",
+   "ev": "Những thuốc hóa trị này được sử dụng như các phác đồ kinh nghiệm đã cho thấy tỷ lệ đáp ứng từ 25–40%, và việc sử dụng chúng mang lại thời gian sống thêm trung vị từ 6–13 tháng."
+  }
+ ],
+ "imgq": []
+}

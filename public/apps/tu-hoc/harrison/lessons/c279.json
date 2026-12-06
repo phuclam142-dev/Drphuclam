@@ -1,0 +1,98 @@
+{
+ "ch": 279,
+ "section": 6,
+ "title_vi": "Bệnh nhiều van tim và bệnh van tim hỗn hợp",
+ "title_en": "Multiple and Mixed Valvular Heart Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày nguyên tắc đánh giá tích hợp lâm sàng, TTE, CT tim và chỉ định thông tim xâm lấn trong bệnh nhiều van tim/van hỗn hợp.",
+  "Nêu ý nghĩa tiên lượng của hở cạnh chân van sau AVR, hở hai lá thứ phát tồn lưu và điều trị nội khoa cơ bản."
+ ],
+ "read": [
+  {
+   "t": "Bệnh nhiều van tim hoặc van tim hỗn hợp có thể do nguyên nhân mắc phải (như thấp tim ảnh hưởng đồng thời van hai lá, động mạch chủ, ba lá) hoặc bẩm sinh. Cần đánh giá tích hợp lâm sàng và siêu âm tim qua thành ngực (TTE) để xác định tổn thương chiếm ưu thế; chụp CT tim hỗ trợ đánh giá cấu trúc trong tim ở bệnh nhân có biến chứng viêm nội tâm mạc nhiễm khuẩn (IE)."
+  },
+  {
+   "t": "Thông tim phải và trái được khuyến cáo mạnh mẽ khi có sự khác biệt giữa dấu hiệu lâm sàng và kết quả không xâm lấn ở bệnh nhân có triệu chứng. Hở cạnh chân van có ý nghĩa sau AVR là yếu tố nguy cơ tử vong ngắn đến trung hạn, còn MR thứ phát tồn lưu sau AVR liên quan kết cục chức năng kém và giảm sống còn; điều trị nội khoa gồm lợi tiểu giảm ứ huyết và chống đông phòng đột quỵ khi có chỉ định."
+  }
+ ],
+ "points": [
+  {
+   "q": "Khi nào được khuyến cáo mạnh mẽ tiến hành thông tim phải và tim trái trong bệnh nhiều van tim hoặc van hỗn hợp?",
+   "a": "Đánh giá huyết động xâm lấn bằng thông tim phải và trái được khuyến cáo mạnh mẽ khi có sự khác biệt giữa các dấu hiệu lâm sàng và kết quả cận lâm sàng không xâm lấn ở một bệnh nhân có triệu chứng."
+  },
+  {
+   "q": "Ý nghĩa tiên lượng của hở cạnh chân van và hở hai lá (MR) thứ phát tồn lưu sau thay van động mạch chủ (AVR)?",
+   "a": "Hở cạnh chân van có ý nghĩa là yếu tố nguy cơ đáng kể gây tử vong ngắn đến trung hạn sau thay van động mạch chủ (AVR); sự tồn tại dai dẳng của MR thứ phát có ý nghĩa sau AVR liên quan kết quả chức năng kém và giảm tỷ lệ sống còn."
+  },
+  {
+   "q": "Vai trò của chụp CT tim và điều trị nội khoa trong bệnh nhiều van tim/van hỗn hợp là gì?",
+   "a": "CT tim được dùng đánh giá các cấu trúc trong tim ở bệnh nhân có biến chứng của viêm nội tâm mạc nhiễm khuẩn (IE). Điều trị nội khoa còn hạn chế, gồm thuốc lợi tiểu khi có chỉ định để giảm ứ huyết và thuốc chống đông để phòng ngừa đột quỵ và thuyên tắc huyết khối."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong bệnh nhiều van tim hoặc bệnh van tim hỗn hợp, khi nào đánh giá huyết động xâm lấn bằng thông tim phải và tim trái được khuyến cáo mạnh mẽ?",
+   "o": [
+    "Ở mọi bệnh nhân không triệu chứng có hở van nhẹ",
+    "Khi có sự khác biệt giữa các dấu hiệu lâm sàng và kết quả cận lâm sàng không xâm lấn ở bệnh nhân có triệu chứng",
+    "Thay thế hoàn toàn siêu âm tim qua thành ngực (TTE)",
+    "Chỉ thực hiện sau khi đã thay cả ba van tim"
+   ],
+   "a": 1,
+   "e": "Thông tim phải và trái được khuyến cáo mạnh mẽ khi lâm sàng và kết quả không xâm lấn bất tương xứng ở bệnh nhân có triệu chứng.",
+   "ev": "Đánh giá huyết động xâm lấn bằng thông tim phải và tim trái có thể cần thiết để mô tả đầy đủ hơn sự đóng góp riêng lẻ của từng tổn thương ở những bệnh nhân mắc bệnh nhiều van tim hoặc bệnh van tim hỗn hợp. Phương pháp này được khuyến cáo mạnh mẽ khi có sự khác biệt giữa các dấu hiệu lâm sàng và kết quả cận lâm sàng không xâm lấn ở một bệnh nhân có triệu chứng."
+  },
+  {
+   "q": "Sau thay van động mạch chủ qua ống thông (AVR), biến chứng nào là yếu tố nguy cơ đáng kể dẫn đến tử vong từ ngắn đến trung hạn?",
+   "o": [
+    "Hở cạnh chân van có ý nghĩa",
+    "Nhịp xoang chậm nhẹ 58 lần/phút",
+    "Hở van động mạch phổi sinh lý mức độ vết",
+    "Tăng nhẹ cholesterol máu"
+   ],
+   "a": 0,
+   "e": "Hở cạnh chân van có ý nghĩa sau AVR làm tăng đáng kể nguy cơ tử vong ngắn đến trung hạn.",
+   "ev": "Thật vậy, hở cạnh chân van có ý nghĩa là một yếu tố nguy cơ đáng kể dẫn đến tử vong trong thời gian từ ngắn đến trung hạn sau thay van động mạch chủ qua ống thông (AVR)."
+  },
+  {
+   "q": "Sự tồn tại dai dẳng của hở van hai lá (MR) thứ phát có ý nghĩa sau thay van động mạch chủ (AVR) liên quan đến điều gì?",
+   "o": [
+    "Cải thiện tức thì chức năng thất trái",
+    "Tự khỏi hoàn toàn sau 1 tuần ở mọi bệnh nhân",
+    "Kết quả chức năng kém và giảm tỷ lệ sống còn",
+    "Giảm nhu cầu dùng lợi tiểu"
+   ],
+   "a": 2,
+   "e": "MR thứ phát tồn lưu dai dẳng sau AVR liên quan đến kết cục chức năng kém và giảm sống còn.",
+   "ev": "Sự tồn tại dai dẳng của MR thứ phát có ý nghĩa sau AVR liên quan đến kết quả chức năng kém và giảm tỷ lệ sống còn."
+  },
+  {
+   "q": "Chụp cắt lớp vi tính (CT) tim được sử dụng trong bối cảnh nào được nêu ở chương bệnh nhiều van tim?",
+   "o": [
+    "Sàng lọc trẻ sơ sinh không triệu chứng",
+    "Thay thế điện tâm đồ để chẩn đoán rung nhĩ",
+    "Đo trực tiếp áp lực nhĩ phải",
+    "Đánh giá các cấu trúc trong tim ở những bệnh nhân có biến chứng của viêm nội tâm mạc nhiễm khuẩn (IE)"
+   ],
+   "a": 3,
+   "e": "CT tim hữu ích để đánh giá các cấu trúc trong tim ở bệnh nhân có biến chứng của viêm nội tâm mạc nhiễm khuẩn (IE).",
+   "ev": "Chụp cắt lớp vi tính (CT) tim đã được sử dụng để đánh giá các cấu trúc trong tim ở những bệnh nhân có biến chứng của IE."
+  },
+  {
+   "q": "Các liệu pháp điều trị nội khoa chính (dù còn hạn chế) trong bệnh nhiều van tim và van tim hỗn hợp gồm những thuốc nào?",
+   "o": [
+    "Thuốc lợi tiểu khi có chỉ định để giảm ứ huyết và thuốc chống đông để phòng đột quỵ và thuyên tắc huyết khối",
+    "Kháng sinh dự phòng suốt đời cho mọi bệnh nhân",
+    "Thuốc tăng co bóp đường tĩnh mạch kéo dài tại nhà",
+    "Corticosteroid liều cao kéo dài"
+   ],
+   "a": 0,
+   "e": "Điều trị nội khoa chủ yếu gồm thuốc lợi tiểu giảm ứ huyết và thuốc chống đông phòng đột quỵ/thuyên tắc huyết khối khi có chỉ định.",
+   "ev": "Các liệu pháp điều trị nội khoa còn hạn chế và bao gồm thuốc lợi tiểu khi có chỉ định để làm giảm ứ huyết và thuốc chống đông để phòng ngừa đột quỵ và thuyên tắc huyết khối"
+  }
+ ],
+ "imgq": []
+}

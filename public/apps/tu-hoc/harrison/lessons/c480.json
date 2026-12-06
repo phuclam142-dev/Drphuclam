@@ -1,0 +1,105 @@
+{
+ "ch": 480,
+ "section": 16,
+ "title_vi": "Tích hợp di truyền học vào thực hành lâm sàng",
+ "title_en": "The Integration of Inherited Genetics into Clinical Practice",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "So sánh nguy cơ trọn đời ung thư vú giữa gen độ thâm nhập cao (BRCA1/2: 50–70%) và gen độ thâm nhập trung bình (CHEK2: 20–30%).",
+  "Áp dụng xét nghiệm di truyền cho các rối loạn khởi phát ở tuổi trưởng thành và tư vấn tiền/hậu xét nghiệm.",
+  "Giải thích tương tác gen - môi trường (lối sống lành mạnh giúp giảm thiểu nguy cơ đa gen tim mạch)."
+ ],
+ "read": [
+  {
+   "t": "Các rối loạn di truyền phổ biến khởi phát ở tuổi trưởng thành"
+  },
+  {
+   "t": "Các kiểu di truyền và mức độ thâm nhập (BRCA1/2 vs CHEK2)"
+  },
+  {
+   "t": "Phương pháp tiếp cận xét nghiệm di truyền và đồng thuận có thông tin"
+  },
+  {
+   "t": "Xét nghiệm trực tiếp tới người tiêu dùng (DTC) và sàng lọc quần thể"
+  }
+ ],
+ "points": [
+  {
+   "q": "So sánh nguy cơ trọn đời mắc ung thư vú giữa biến thể sinh bệnh ở BRCA1/2 và ở CHEK2?",
+   "a": "BRCA1 hoặc BRCA2 có nguy cơ trọn đời 50–70% (độ thâm nhập cao), trong khi CHEK2 có nguy cơ vừa phải khoảng 20–30%."
+  },
+  {
+   "q": "Vai trò của lối sống lành mạnh đối với người có điểm nguy cơ đa gen (polygenic risk) cao mắc bệnh tim mạch?",
+   "a": "Dữ liệu cho thấy lối sống lành mạnh có thể giảm thiểu đáng kể nguy cơ ngay cả ở những người có nguy cơ đa gen tăng cao."
+  },
+  {
+   "q": "Ý nghĩa lâm sàng của việc nhận biết căn nguyên di truyền dòng mầm ở người trưởng thành?",
+   "a": "Tác động trực tiếp đến phòng ngừa, sàng lọc sớm (như MRI vú, nội soi đại tràng) hoặc lựa chọn điều trị đặc hiệu."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "So sánh nguy cơ mắc ung thư vú trọn đời giữa người mang biến thể sinh bệnh dòng mầm ở gen CHEK2 so với gen BRCA1/BRCA2, mức nguy cơ nào đúng?",
+   "o": [
+    "Cả hai đều dưới 5%",
+    "CHEK2: 95%; BRCA1/2: 10%",
+    "Cả hai đều là 100%",
+    "CHEK2: 20–30% (mức vừa phải); BRCA1/2: 50–70%"
+   ],
+   "a": 3,
+   "e": "CHEK2 là gen nguy cơ trung bình (nguy cơ trọn đời 20–30%), thấp hơn so với gen nguy cơ cao BRCA1/2 (50–70%).",
+   "ev": "các biến thể sinh bệnh dòng mầm ở CHEK2 làm tăng nguy cơ ung thư vú nhưng với nguy cơ trọn đời ở mức độ vừa phải trong khoảng 20–30%, trái ngược với mức 50–70% đối với các biến thể sinh bệnh ở BRCA1 hoặc BRCA2."
+  },
+  {
+   "q": "Đối với một bệnh nhân có điểm nguy cơ đa gen (polygenic risk) cao đối với bệnh động mạch vành, dữ liệu lâm sàng cho thấy điều gì về vai trò của lối sống?",
+   "o": [
+    "Lối sống lành mạnh vẫn có thể giảm thiểu đáng kể nguy cơ mắc bệnh tim mạch",
+    "Lối sống hoàn toàn không có tác dụng gì trước yếu tố di truyền",
+    "Chỉ cần uống kháng sinh dự phòng",
+    "Chắc chắn 100% sẽ nhồi máu cơ tim trước tuổi 30"
+   ],
+   "a": 0,
+   "e": "Lối sống lành mạnh (ăn uống, vận động, không hút thuốc) làm giảm mạnh biến cố tim mạch ngay cả ở nhóm nguy cơ đa gen cao.",
+   "ev": "dữ liệu cho thấy lối sống lành mạnh có thể giảm thiểu nguy cơ liên quan đến các bệnh có nguy cơ đa gen tăng cao, chẳng hạn như bệnh tim mạch."
+  },
+  {
+   "q": "Xét nghiệm di truyền tìm các biến đổi dòng mầm (germline alterations) mang lại giá trị thực tiễn nào trong chăm sóc người trưởng thành?",
+   "o": [
+    "Định hướng chiến lược phòng ngừa, sàng lọc chuyên biệt hoặc điều trị nhắm đích",
+    "Chỉ phục vụ mục đích nghiên cứu thuần túy, không ảnh hưởng lâm sàng",
+    "Thay thế hoàn toàn khám thực thể",
+    "Chỉ thực hiện được sau khi bệnh nhân tử vong"
+   ],
+   "a": 0,
+   "e": "Nhận thức căn nguyên di truyền tác động trực tiếp đến phòng ngừa, sàng lọc và điều trị nhiều bệnh lý trưởng thành.",
+   "ev": "Nhận thức về căn nguyên di truyền có thể tạo ra tác động lên việc quản lý lâm sàng, bao gồm phòng ngừa và sàng lọc hoặc điều trị một loạt các bệnh."
+  },
+  {
+   "q": "Trước khi chỉ định xét nghiệm di truyền cho các rối loạn khởi phát ở tuổi trưởng thành, yêu cầu đạo đức và chuyên môn quan trọng là gì?",
+   "o": [
+    "Công bố kết quả lên mạng xã hội",
+    "Xét nghiệm bí mật không cần báo cho bệnh nhân",
+    "Thực hiện tư vấn di truyền và đạt được sự đồng thuận có thông tin (informed consent)",
+    "Chỉ định hàng loạt cho mọi người không cần hỏi tiền sử gia đình"
+   ],
+   "a": 2,
+   "e": "Đồng thuận có thông tin và tư vấn tiền/hậu xét nghiệm là bắt buộc để bệnh nhân hiểu ý nghĩa, giới hạn và hệ lụy gia đình của kết quả di truyền.",
+   "ev": "ĐỒNG THUẬN CÓ THÔNG TIN (INFORMED CONSENT)"
+  },
+  {
+   "q": "Khi khai thác tiền sử để cân nhắc xét nghiệm di truyền bệnh lý huyết khối, yếu tố nào cần đặc biệt chú ý?",
+   "o": [
+    "Tiền sử dị ứng phấn hoa",
+    "Tiền sử bản thân hoặc gia đình bị huyết khối tĩnh mạch (đặc biệt tái phát hoặc khởi phát sớm)",
+    "Tiền sử gãy xương do tai nạn",
+    "Nhóm máu Rh dương"
+   ],
+   "a": 1,
+   "e": "Tiền sử bản thân hoặc gia đình có huyết khối tĩnh mạch gợi ý tầm soát rối loạn tăng đông di truyền khi có chỉ định lâm sàng.",
+   "ev": "Tiền sử bản thân hoặc gia đình bị huyết khối tĩnh"
+  }
+ ],
+ "imgq": []
+}

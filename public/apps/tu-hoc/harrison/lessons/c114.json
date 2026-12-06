@@ -1,0 +1,102 @@
+{
+ "ch": 114,
+ "section": 4,
+ "title_vi": "U lympho Hodgkin",
+ "title_en": "Hodgkin’s Lymphoma",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày dịch tễ học, phân bố độ tuổi hai đỉnh và tiêu chuẩn chẩn đoán mô bệnh học của u lympho Hodgkin (HL).",
+  "Phân tích xu hướng điều trị HL giai đoạn sớm tránh xạ trị, vai trò của PET/CT giữa kỳ sớm và kết quả so sánh phác đồ Stanford V/BEACOPP tăng liều ở giai đoạn tiến triển."
+ ],
+ "read": [
+  {
+   "t": "U lympho Hodgkin (HL) là một bệnh lý ác tính của tế bào lympho B trưởng thành, chiếm khoảng 10% tổng số các ca u lympho được chẩn đoán mỗi năm, trong đó đa số là HL kinh điển (cHL). Bệnh có sự phân bố độ tuổi hai đỉnh (bimodal) tại thời điểm chẩn đoán với một đỉnh ở độ tuổi 20 và đỉnh còn lại ở độ tuổi 80. Trước khi xuất hiện xạ trị trường mở rộng vào giữa thế kỷ 20, HL từng là căn bệnh gây tử vong rất cao ở người trẻ tuổi."
+  },
+  {
+   "t": "Chẩn đoán HL được xác lập bằng việc xem xét một mẫu sinh thiết thỏa đáng bởi chuyên gia giải phẫu bệnh huyết học; về mặt mô học, tế bào HRS có giá trị chẩn đoán xác định cHL. Trong điều trị, các nghiên cứu HL giai đoạn sớm hiện nay hướng tới tối đa hóa kết quả mà không cần xạ trị, còn chụp PET/CT giữa kỳ sớm hỗ trợ quyết định thời gian và mức độ điều trị. Ở bệnh giai đoạn tiến triển, Stanford V và BEACOPP tăng liều không cải thiện sống còn toàn bộ nhưng lại làm gia tăng độc tính."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ HL trong tổng số ca u lympho và đặc điểm phân bố độ tuổi hai đỉnh khi chẩn đoán là gì?",
+   "a": "HL chiếm khoảng 10% tổng số ca u lympho chẩn đoán mỗi năm; phân bố hai đỉnh với một đỉnh ở độ tuổi 20 và đỉnh còn lại ở độ tuổi 80."
+  },
+  {
+   "q": "Tiêu chuẩn xác lập chẩn đoán HL và tế bào có giá trị chẩn đoán xác định cHL là gì?",
+   "a": "Xem xét một mẫu sinh thiết thỏa đáng bởi chuyên gia giải phẫu bệnh huyết học; về mô học, tế bào HRS có giá trị chẩn đoán xác định cHL."
+  },
+  {
+   "q": "Xu hướng điều trị HL giai đoạn sớm và vai trò của PET/CT giữa kỳ sớm hiện nay là gì?",
+   "a": "Cố gắng tối đa hóa kết quả điều trị mà không cần xạ trị; chụp PET/CT giữa kỳ sớm giúp hỗ trợ quyết định thời gian và mức độ điều trị."
+  },
+  {
+   "q": "Hiệu quả và độc tính của phác đồ Stanford V và BEACOPP tăng liều trong HL giai đoạn tiến triển?",
+   "a": "Không liên quan đến cải thiện sống còn toàn bộ nhưng lại liên quan đến sự gia tăng độc tính."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Sự phân bố độ tuổi hai đỉnh (bimodal) tại thời điểm chẩn đoán u lympho Hodgkin (HL) xảy ra ở hai nhóm tuổi nào?",
+   "o": [
+    "Chỉ gặp ở trẻ sơ sinh và người >90 tuổi",
+    "Độ tuổi 5 và độ tuổi 50",
+    "Độ tuổi 40 và độ tuổi 60",
+    "Độ tuổi 20 và độ tuổi 80"
+   ],
+   "a": 3,
+   "e": "HL có phân bố độ tuổi hai đỉnh với một đỉnh ở bệnh nhân độ tuổi 20 và đỉnh còn lại ở người độ tuổi 80.",
+   "ev": "Sự phân bố độ tuổi hai đỉnh (bimodal) tại thời điểm chẩn đoán đã được quan sát thấy, với một đỉnh mắc bệnh xảy ra ở những bệnh nhân trong độ tuổi 20 và đỉnh còn lại ở những người trong độ tuổi 80."
+  },
+  {
+   "q": "Về mặt mô học, tế bào nào có giá trị chẩn đoán xác định u lympho Hodgkin kinh điển (cHL)?",
+   "o": [
+    "Nguyên bào có thể Auer",
+    "Tế bào HRS",
+    "Tương bào tiết chuỗi nhẹ đơn thuần",
+    "Bạch cầu đũa chuyển trái"
+   ],
+   "a": 1,
+   "e": "Về mặt mô học, tế bào HRS có giá trị chẩn đoán xác định cHL.",
+   "ev": "Về mặt mô học, tế bào HRS có giá trị chẩn đoán xác định cHL (Hình 114-1)."
+  },
+  {
+   "q": "U lympho Hodgkin (HL) phát sinh từ loại tế bào nào và chiếm khoảng bao nhiêu phần trăm tổng số các ca u lympho chẩn đoán mỗi năm?",
+   "o": [
+    "Tế bào lympho B trưởng thành, chiếm khoảng 10%",
+    "Tế bào T chưa trưởng thành, chiếm khoảng 50%",
+    "Tế bào NK, chiếm <1%",
+    "Tế bào gốc dòng tủy, chiếm 31%"
+   ],
+   "a": 0,
+   "e": "HL là bệnh lý ác tính của tế bào lympho B trưởng thành và chiếm khoảng 10% tổng số ca u lympho chẩn đoán mỗi năm.",
+   "ev": "U lympho Hodgkin (Hodgkin’s lymphoma - HL) là một bệnh lý ác tính của các tế bào lympho B trưởng thành. Nó chiếm khoảng 10% tổng số các ca u lympho được chẩn đoán mỗi năm."
+  },
+  {
+   "q": "Vai trò của chụp PET/CT giữa kỳ sớm và định hướng nghiên cứu hiện nay trong HL giai đoạn sớm là gì?",
+   "o": [
+    "Bắt buộc dùng xạ trị trường mở rộng liều tối đa cho mọi ca giai đoạn sớm",
+    "PET/CT thay thế hoàn toàn sinh thiết hạch trong chẩn đoán ban đầu",
+    "PET/CT hỗ trợ quyết định thời gian và mức độ điều trị; nghiên cứu giai đoạn sớm hướng tới tối đa hóa kết quả mà không cần xạ trị",
+    "PET/CT chỉ dùng cho bệnh nhân từ 80 tuổi trở lên"
+   ],
+   "a": 2,
+   "e": "Chụp PET/CT giữa kỳ sớm hỗ trợ quyết định thời gian và mức độ điều trị, trong khi nghiên cứu giai đoạn sớm nhằm tối đa hóa kết quả không cần xạ trị.",
+   "ev": "Cuối cùng, việc sử dụng chụp PET/CT giữa kỳ sớm có thể hỗ trợ các quyết định liên quan đến thời gian và mức độ điều trị."
+  },
+  {
+   "q": "Đánh giá phác đồ Stanford V và BEACOPP tăng liều trong điều trị HL giai đoạn tiến triển cho thấy kết quả nào sau đây?",
+   "o": [
+    "Không cải thiện sống còn toàn bộ nhưng lại làm gia tăng độc tính",
+    "Cải thiện vượt bậc sống còn toàn bộ và giảm mạnh độc tính",
+    "Chỉ dùng được cho bệnh nhân không có tế bào HRS",
+    "Loại bỏ hoàn toàn nhu cầu hóa trị ở giai đoạn tiến triển"
+   ],
+   "a": 0,
+   "e": "Stanford V và BEACOPP tăng liều trong bệnh giai đoạn tiến triển không liên quan đến cải thiện sống còn toàn bộ nhưng liên quan đến gia tăng độc tính.",
+   "ev": "Một lần nữa, Stanford V và BEACOPP tăng liều đã được đánh giá trong bệnh giai đoạn tiến triển và không liên quan đến sự cải thiện về sống còn toàn bộ nhưng lại liên quan đến sự gia tăng độc tính."
+  }
+ ],
+ "imgq": []
+}

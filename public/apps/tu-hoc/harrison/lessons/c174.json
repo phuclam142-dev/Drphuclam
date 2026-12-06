@@ -1,0 +1,102 @@
+{
+ "ch": 174,
+ "section": 5,
+ "title_vi": "Bệnh do Brucella",
+ "title_en": "Brucellosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận diện đặc điểm dịch tễ học, bệnh cảnh sốt làn sóng kèm tổn thương cơ xương (viêm tủy xương đốt sống, viêm khớp cùng chậu) và phân biệt X-quang cột sống giữa bệnh do Brucella với bệnh lao.",
+  "Áp dụng đúng các xét nghiệm chẩn đoán (cấy máu, PCR, ngưng kết chuẩn và giới hạn với B. canis) cùng phác đồ kháng sinh phối hợp kéo dài 6 tuần và nguyên tắc loại trừ bệnh lao trước khi dùng rifampin."
+ ],
+ "read": [
+  {
+   "t": "Bệnh do Brucella (sốt làn sóng) là bệnh lây truyền từ động vật sang người do cầu trực khuẩn Gram âm nội bào tùy ngộ Brucella (chủ yếu B. melitensis từ cừu/dê, B. abortus từ bò, B. suis từ lợn, B. canis từ chó), lây qua tiêu thụ sản phẩm sữa chưa tiệt trùng (phô mai mềm) hoặc tiếp xúc nghề nghiệp/phòng xét nghiệm. Bệnh biểu hiện với sốt từng đợt kèm đổ mồ hôi đầm đìa ban đêm và triệu chứng cơ xương ở ~40–50% ca (viêm tủy xương đốt sống thắt lưng với bào mòn góc trước trên thân đốt và gai xương 'mỏ vẹt' nhưng hiếm chèn ép ống sống như lao, viêm khớp háng/gối/cùng chậu), kèm viêm mào tinh hoàn-tinh hoàn (tới 10% nam giới) và viêm nội tâm mạc (~1%, nguyên nhân chính gây tử vong)."
+  },
+  {
+   "t": "Chẩn đoán xác định bằng cấy máu/tủy xương (50–70% thành công, cần báo phòng xét nghiệm đề phòng nguy cơ sinh học) hoặc PCR ngoại vi; về huyết thanh học, hiệu giá ngưng kết chuẩn ≥1:320–1:640 tại vùng lưu hành (≥1:160 vùng không lưu hành) có giá trị chẩn đoán nhưng sẽ âm tính giả với B. canis (chủng dạng xù xì) và không dùng theo dõi điều trị do IgG tồn tại >2 năm. Trước khi điều trị phải loại trừ bệnh lao. Điều trị chuẩn ở người lớn không biến chứng là phối hợp 2 thuốc trong 6 tuần: tiêu chuẩn vàng doxycycline (100 mg × 2 lần/ngày × 6 tuần) + streptomycin IM (14–21 ngày) hoặc gentamicin (1–2 tuần), hoặc phác đồ WHO thay thế doxycycline + rifampin (6 tuần)."
+  }
+ ],
+ "points": [
+  {
+   "q": "Cách phân biệt trên X-quang cột sống giữa viêm tủy xương đốt sống do Brucella và bệnh lao cột sống (Pott)?",
+   "a": "Bệnh do Brucella thường gặp ở vùng thắt lưng, viêm đĩa đệm muộn, thân đốt nguyên vẹn đến giai đoạn muộn, tổn thương bào mòn góc trước trên đầu xương kèm gai xương mỏ vẹt trước bên, hiếm chèn ép ống sống và áp xe cơ thắt lưng chậu; ngược lại lao cột sống mất hình thái thân đốt sớm, biến dạng gù hình chêm và thường chèn ép ống sống/áp xe lạnh lớn."
+  },
+  {
+   "q": "Những trường hợp nào xét nghiệm huyết thanh ngưng kết chuẩn Brucella cho kết quả âm tính giả hoặc dương tính chéo?",
+   "a": "Âm tính giả với các chủng dạng xù xì (B. canis, B. ovis) và chủng vắc-xin B. abortus RB51; phản ứng chéo dương tính với chuỗi O của Yersinia enterocolitica O:9, E. coli O157, Francisella tularensis và Vibrio cholerae."
+  },
+  {
+   "q": "Vì sao phải loại trừ bệnh lao trước khi điều trị bệnh do Brucella và so sánh hai phác đồ chuẩn 6 tuần?",
+   "a": "Phải loại trừ lao vì các thuốc điều trị Brucella (rifampin, streptomycin) cũng điều trị lao và dùng không đủ phác đồ lao sẽ gây lao kháng thuốc. Doxycycline 6 tuần + streptomycin 14–21 ngày (hoặc gentamicin 1–2 tuần) là tiêu chuẩn vàng (tái phát 5–10%), trong khi doxycycline + rifampin 6 tuần tiện dùng uống nhưng tái phát cao hơn (~10% đến >20%)."
+  },
+  {
+   "q": "Cách đánh giá đáp ứng điều trị và theo dõi tái phát sau liệu trình bệnh do Brucella?",
+   "a": "Theo dõi lâm sàng lên đến 2 năm; tình trạng sức khỏe chung và cân nặng hữu ích hơn huyết thanh học vì kháng thể IgG ngưng kết có thể duy trì ở mức chẩn đoán >2 năm sau khi điều trị thành công."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bác sĩ thú y 42 tuổi sống ở vùng lưu hành bệnh sốt kéo dài 3 tuần, vã mồ hôi đêm nhiều và đau thắt lưng tăng dần. Xét nghiệm ngưng kết chuẩn tìm kháng thể kháng Brucella sử dụng kháng nguyên dạng nhẵn cho kết quả âm tính, nhưng bệnh nhân thường xuyên tiếp xúc trực tiếp với chó nhập khẩu. Căn nguyên nào cần nghĩ tới và vì sao xét nghiệm lại âm tính?",
+   "o": [
+    "Brucella melitensis — do hiệu giá kháng thể chỉ xuất hiện sau 3 tháng",
+    "Brucella canis — do chủng dạng xù xì không phản ứng trong xét nghiệm huyết thanh học chuẩn dùng kháng nguyên dạng nhẵn",
+    "Brucella abortus — do thuốc ức chế bơm proton làm âm tính giả",
+    "Brucella suis — do vi khuẩn chỉ gây bệnh ở phổi"
+   ],
+   "a": 1,
+   "e": "Các kháng nguyên bề mặt của chủng Brucella dạng xù xì như B. canis (lây từ chó) hoặc B. ovis không phản ứng trong các xét nghiệm huyết thanh học thông thường dùng B. abortus dạng nhẵn, dẫn đến âm tính giả.",
+   "ev": "Các kháng nguyên bề mặt tế bào của các chủng Brucella dạng xù xì chẳng hạn như B. canis hoặc B. ovis không phản ứng trong các xét nghiệm huyết thanh học này, vốn sẽ cho kết quả âm tính giả."
+  },
+  {
+   "q": "Phác đồ nào được coi là 'tiêu chuẩn vàng' trong điều trị bệnh do Brucella cấp tính không khu trú ở người lớn nhằm đạt tỷ lệ tái phát thấp nhất?",
+   "o": [
+    "Ciprofloxacin đường uống đơn trị liệu trong 14 ngày",
+    "Rifampin đơn trị liệu trong 3 tháng",
+    "Amoxicillin/clavulanate đường uống trong 6 tuần",
+    "Streptomycin tiêm bắp (0,75–1 g/ngày trong 14–21 ngày) phối hợp doxycycline (100 mg × 2 lần/ngày trong 6 tuần)"
+   ],
+   "a": 3,
+   "e": "Tiêu chuẩn vàng ở người lớn là streptomycin IM (14–21 ngày) phối hợp doxycycline (100 mg bid × 6 tuần), tỷ lệ tái phát 5–10%; gentamicin có thể thay streptomycin.",
+   "ev": "Tiêu chuẩn vàng để điều trị bệnh do Brucella ở người lớn là streptomycin tiêm bắp (0,75–1 g mỗi ngày trong 14–21 ngày) cùng với doxycycline (100 mg hai lần mỗi ngày trong 6 tuần)."
+  },
+  {
+   "q": "Trên phim X-quang cột sống của một bệnh nhân đau thắt lưng mạn tính và sốt làn sóng, đặc điểm nào giúp phân biệt viêm tủy xương đốt sống do Brucella với bệnh lao cột sống?",
+   "o": [
+    "Bào mòn góc trước trên thân đốt sống kèm gai xương mỏ vẹt trước bên, thân đốt nguyên vẹn tới giai đoạn muộn và hiếm chèn ép ống sống",
+    "Phá hủy thân đốt sớm gây biến dạng gù hình chêm rõ rệt và áp xe cơ thắt lưng chậu lớn",
+    "Luôn chỉ tổn thương vùng cột sống cổ cao C1–C2",
+    "Mất hoàn toàn đĩa đệm trong 48 giờ đầu khởi phát"
+   ],
+   "a": 0,
+   "e": "Theo Bảng 174-1, bệnh do Brucella có viêm đĩa đệm muộn, thân đốt nguyên vẹn đến giai đoạn muộn, bào mòn góc trước trên và gai xương mỏ vẹt trước bên, hiếm chèn ép ống sống và áp xe cơ thắt lưng chậu.",
+   "ev": "Ở các đốt sống, các tổn thương bào mòn phía trước của bản tận phía trên điển hình là những đặc điểm đầu tiên trở nên rõ ràng, cuối cùng dẫn đến tổn thương và xơ cứng toàn bộ đốt sống. Các gai xương phía trước cuối cùng sẽ phát triển, nhưng sự phá hủy đốt sống hoặc chèn ép lên tủy sống là rất hiếm và thường gợi ý đến bệnh lao"
+  },
+  {
+   "q": "Một bệnh nhân hoàn thành phác đồ 6 tuần điều trị bệnh do Brucella, hiện hết sốt, ăn ngon và tăng 3 kg. Chỉ dấu nào sau đây hữu ích nhất để theo dõi xác nhận bệnh nhân không tái phát?",
+   "o": [
+    "Chụp xạ hình đồng vị phóng xạ xương lặp lại sau 6 tuần",
+    "Xét nghiệm ngưng kết chuẩn IgG lặp lại mỗi 3 tháng để chờ âm tính hoàn toàn",
+    "Tình trạng sức khỏe chung và cân nặng của bệnh nhân",
+    "Nồng độ adenosine deaminase trong máu"
+   ],
+   "a": 2,
+   "e": "Tình trạng sức khỏe chung và cân nặng là chỉ dấu hữu ích hơn huyết thanh học, vì nồng độ IgG trong xét nghiệm ngưng kết chuẩn có thể duy trì ở phạm vi chẩn đoán >2 năm sau khi điều trị thành công.",
+   "ev": "Tình trạng sức khỏe chung và cân nặng của bệnh nhân là những chỉ dấu hướng dẫn hữu ích hơn so với huyết thanh học đối với việc không tái phát. Nồng độ kháng thể IgG được phát hiện bởi xét nghiệm ngưng kết chuẩn và các biến thể của nó có thể duy trì trong phạm vi chẩn đoán trong >2 năm sau khi điều trị thành công."
+  },
+  {
+   "q": "Một kỹ thuật viên phòng xét nghiệm thú y vô tình bị kim chứa chủng vắc-xin sống Brucella abortus RB51 đâm vào tay. Lưu ý điều trị dự phòng sau phơi nhiễm nào là chính xác nhất?",
+   "o": [
+    "Bỏ qua rifampin vì chủng RB51 kháng rifampin, thay bằng TMP-SMX kết hợp với doxycycline",
+    "Dùng rifampin phối hợp doxycycline trong 3 tuần vì RB51 rất nhạy cảm với rifampin",
+    "Không cần dự phòng bằng kháng sinh vì chủng vắc-xin không gây bệnh cho người",
+    "Chỉ dùng amoxicillin liều duy nhất"
+   ],
+   "a": 0,
+   "e": "Chủng vắc-xin RB51 kháng với rifampin (và không gây đáp ứng kháng thể trên xét nghiệm ngưng kết dạng nhẵn), nên phải bỏ rifampin và thay bằng thuốc khác như TMP-SMX kết hợp với doxycycline.",
+   "ev": "Rifampin nên được bỏ qua sau khi phơi nhiễm với chủng vắc-xin RB51, vốn kháng với rifampin, và được thay thế bằng một thuốc khác như TMP-SMX kết hợp với doxycycline."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,102 @@
+{
+ "ch": 237,
+ "section": 5,
+ "title_vi": "Đại cương về nhiễm giun sán",
+ "title_en": "Introduction to Helminthic Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt đặc điểm sinh học, chu kỳ sống và gánh nặng ký sinh trùng giữa giun sán đa bào với ký sinh trùng đơn bào.",
+  "Giải thích mối liên hệ giữa tăng bạch cầu ái toan với mức độ xâm lấn mô và các ngoại lệ tự tái nhiễm nội sinh ở người."
+ ],
+ "read": [
+  {
+   "t": "Phân loại giun sán (giun tròn, sán dây, sán lá) và chu kỳ sống ngoài vật chủ"
+  },
+  {
+   "t": "Hai ngoại lệ tự tái nhiễm nội sinh và đáp ứng tăng bạch cầu ái toan"
+  }
+ ],
+ "points": [
+  {
+   "q": "Ký sinh trùng giun sán ở người thuộc hai ngành nào và gồm các lớp chính nào?",
+   "a": "Thuộc ngành Giun tròn (Nemathelminthes: các loài giun tròn - nematodes) và ngành Giun dẹp (Platyhelminthes: sán dây - cestodes và sán lá - trematodes)."
+  },
+  {
+   "q": "Hai loài giun sán duy nhất có khả năng tự tái nhiễm nội sinh ở người là gì và ý nghĩa dịch tễ của quy luật chung là gì?",
+   "a": "Chỉ có Strongyloides stercoralis và Capillaria philippinensis có khả năng tự tái nhiễm nội sinh; đối với tất cả giun sán còn lại, tăng gánh nặng giun sán đòi hỏi phải tái nhiễm ngoại sinh lặp lại nhiều lần."
+  },
+  {
+   "q": "Ba ngoại lệ ký sinh trùng đơn bào có thể gây tăng bạch cầu ái toan ở người?",
+   "a": "Hai đơn bào đường ruột là Cystoisospora belli và Dientamoeba fragilis, cùng các loài Sarcocystis cư trú trong mô."
+  },
+  {
+   "q": "Khi nào tình trạng tăng bạch cầu ái toan máu có thể giảm nhẹ hoặc không có trong nhiễm giun sán?",
+   "a": "Khi nhiễm trùng mạn tính đã xác lập, khi ký sinh trùng được bao bọc tốt trong mô (ví dụ nang sán gai Echinococcus) hoặc khi khu trú thuần túy trong lòng ống tiêu hóa (ví dụ giun đũa Ascaris hoặc sán dây trưởng thành)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Hai loài giun tròn duy nhất có khả năng tự tái nhiễm nội sinh để làm tăng gánh nặng ký sinh trùng bên trong cơ thể người mà không cần phơi nhiễm ngoại sinh thêm là gì?",
+   "o": [
+    "Ascaris lumbricoides và Trichuris trichiura",
+    "Enterobius vermicularis và Ancylostoma duodenale",
+    "Schistosoma mansoni và Taenia solium",
+    "Strongyloides stercoralis và Capillaria philippinensis"
+   ],
+   "a": 3,
+   "e": "Chỉ có S. stercoralis và C. philippinensis có khả năng tự tái nhiễm nội sinh ở người; mọi giun sán khác đều cần tái nhiễm ngoại sinh nhiều lần để tăng số lượng giun.",
+   "ev": "Do đó, chỉ với hai ngoại lệ (Strongyloides stercoralis và Capillaria philippinensis, vốn có khả năng tự tái nhiễm nội sinh ở người), việc gia tăng số lượng giun sán trưởng thành (tức \"gánh nặng giun sán\" [worm burden]) bên trong vật chủ người đòi hỏi phải tái nhiễm ngoại sinh nhiều lần."
+  },
+  {
+   "q": "Nhóm ký sinh trùng đơn bào (protozoa) ngoại lệ nào sau đây có thể gây tăng bạch cầu ái toan ở người bệnh?",
+   "o": [
+    "Plasmodium falciparum và Entamoeba histolytica",
+    "Cystoisospora belli, Dientamoeba fragilis và các loài Sarcocystis",
+    "Giardia lamblia và Cryptosporidium parvum",
+    "Toxoplasma gondii và Trypanosoma cruzi"
+   ],
+   "a": 1,
+   "e": "Hầu hết nhiễm đơn bào không gây tăng bạch cầu ái toan, chỉ có 3 ngoại lệ là Cystoisospora belli, Dientamoeba fragilis và các loài Sarcocystis cư trú trong mô.",
+   "ev": "Rất nhiều bệnh nhiễm đơn bào đặc trưng là không gây tăng bạch cầu ái toan ở người bệnh, chỉ với ba ngoại lệ (hai ký sinh trùng đơn bào đường ruột là Cystoisospora belli và Dientamoeba fragilis, cùng các loài Sarcocystis cư trú trong mô)."
+  },
+  {
+   "q": "Trong trường hợp nhiễm giun sán nào sau đây, tình trạng tăng bạch cầu ái toan trong máu thường KHÔNG xuất hiện?",
+   "o": [
+    "Nang sán gai Echinococcus được bao bọc tốt trong mô hoặc sán dây trưởng thành khu trú trong lòng ruột",
+    "Giai đoạn ấu trùng Ascaris di chuyển qua mô phổi",
+    "Bệnh sán máng cấp tính (hội chứng Katayama)",
+    "Bệnh sán lá phổi giai đoạn sớm"
+   ],
+   "a": 0,
+   "e": "Tăng bạch cầu ái toan tương quan với sự xâm lấn mô; khi ký sinh trùng được bao bọc kín (Echinococcus) hoặc khu trú trong lòng ruột (sán dây trưởng thành, Ascaris trưởng thành), tăng bạch cầu ái toan máu thường vắng mặt.",
+   "ev": "Trong các bệnh nhiễm giun sán mà ký sinh trùng được bao bọc tốt trong các mô (ví dụ: nang sán gai do Echinococcus) hoặc khu trú trong lòng ống tiêu hóa (ví dụ: giun đũa Ascaris hoặc sán dây trưởng thành), tình trạng tăng bạch cầu ái toan thường không xuất hiện."
+  },
+  {
+   "q": "Sán lá trưởng thành nào có giới tính đực và cái riêng biệt (dị hình giới tính) thay vì lưỡng tính như các loài sán lá khác?",
+   "o": [
+    "Sán máng (Schistosomes)",
+    "Clonorchis sinensis",
+    "Fasciola hepatica",
+    "Paragonimus westermani"
+   ],
+   "a": 0,
+   "e": "Trong nhóm sán lá (trematodes), tất cả đều lưỡng tính ngoại trừ sán máng (schistosomes) có giới tính đực cái riêng biệt.",
+   "ev": "Sán lá là loài lưỡng tính ngoại trừ sán máng (schistosomes), loài có dị hình giới tính."
+  },
+  {
+   "q": "Bệnh lý giun sán lây truyền từ động vật nào gây tổn thương hình đồng xu ở phổi (pulmonary coin lesions) qua trung gian muỗi truyền?",
+   "o": [
+    "Baylisascaris procyonis",
+    "Angiostrongylus cantonensis",
+    "Dirofilaria immitis (giun chỉ tim chó)",
+    "Dracunculus medinensis"
+   ],
+   "a": 2,
+   "e": "Dirofilaria immitis truyền qua muỗi ở người có thể tạo các ổ tổn thương dạng đồng xu ở phổi khi ấu trùng di chuyển và chết đi trong vật chủ không thích hợp.",
+   "ev": "Các ví dụ bao gồm tổn thương hình đồng xu ở phổi (pulmonary coin lesions) do nhiễm giun chỉ tim chó Dirofilaria immitis truyền qua muỗi;"
+  }
+ ],
+ "imgq": []
+}

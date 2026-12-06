@@ -1,0 +1,102 @@
+{
+ "ch": 231,
+ "section": 5,
+ "title_vi": "Bệnh sốt rét",
+ "title_en": "Malaria",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết đặc điểm xét nghiệm tiên lượng xấu và nguyên tắc chẩn đoán vi sinh trong sốt rét.",
+  "Xử trí sốt rét nặng bằng artesunate tĩnh mạch, kiểm soát hạ đường huyết và sử dụng primaquine diệt giao bào/thể ngủ an toàn theo tình trạng G6PD."
+ ],
+ "read": [
+  {
+   "t": "Dịch tễ học toàn cầu, đặc điểm lâm sàng và dấu hiệu tiên lượng xấu trên lam máu"
+  },
+  {
+   "t": "Điều trị sốt rét nặng (artesunate IV), biến chứng hạ đường huyết và dự phòng"
+  }
+ ],
+ "points": [
+  {
+   "q": "Vì sao số lượng tiểu cầu bình thường nên khiến bác sĩ nghi ngờ lại chẩn đoán sốt rét falciparum?",
+   "a": "Vì giảm tiểu cầu nhẹ (cùng bất thường đông máu nhẹ) là biểu hiện rất thường gặp trong sốt rét falciparum, nên số lượng tiểu cầu bình thường gợi ý xem xét lại chẩn đoán."
+  },
+  {
+   "q": "Hai dấu hiệu ký sinh trùng học trên lam máu báo hiệu tiên lượng xấu ở bệnh nhân sốt rét nặng?",
+   "a": "Sự hiện diện của sắc tố nhìn thấy được ở >20% ký sinh trùng hoặc sắc tố bị thực bào trong >5% bạch cầu đa nhân (phản ánh quá trình phân liệt ồ ạt gần đây)."
+  },
+  {
+   "q": "Thuốc hàng đầu cho sốt rét nặng, xử trí hạ đường huyết và thuốc chống chỉ định làm điều trị tiếp nối là gì?",
+   "a": "Artesunate tiêm tĩnh mạch là thuốc được phê duyệt cho sốt rét nặng; hạ đường huyết (<2,2 mmol/L hoặc 40 mg/dL) thường gặp trong 24 giờ đầu và cần tiêm bolus glucose tĩnh mạch ngay; tránh dùng mefloquine tiếp nối cho sốt rét nặng vì tăng nguy cơ hội chứng thần kinh sau sốt rét."
+  },
+  {
+   "q": "Liều primaquine diệt giao bào P. falciparum và phác đồ thay thế cho bệnh nhân thiếu hụt G6PD nhẹ?",
+   "a": "Bổ sung liều đơn primaquine 0,25 mg/kg vào ACT để diệt giao bào; nếu bệnh nhân thiếu hụt G6PD nhẹ, có thể dùng primaquine 0,75 mg bazơ/kg (tối đa 45 mg) 1 lần/tuần trong 8 tuần."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Dấu hiệu huyết học nào trên lam máu ngoại vi của bệnh nhân sốt rét nặng báo hiệu tiên lượng xấu do phân liệt ồ ạt gần đây?",
+   "o": [
+    "Tăng tiểu cầu phản ứng >600 G/L",
+    "Sắc tố nhìn thấy ở >20% ký sinh trùng hoặc sắc tố bị thực bào trong >5% bạch cầu đa nhân",
+    "Thiếu máu hồng cầu nhỏ nhược sắc nhẹ",
+    "Tăng bạch cầu ái toan >15%"
+   ],
+   "a": 1,
+   "e": "Tỷ lệ >20% ký sinh trùng có sắc tố hoặc >5% bạch cầu đa nhân chứa sắc tố thực bào phản ánh sinh khối phân liệt lớn và tiên lượng xấu hơn.",
+   "ev": "Ở một bệnh nhân ốm nặng, sự hiện diện của sắc tố nhìn thấy được ở >20% ký sinh trùng hoặc của sắc tố bị thực bào trong >5% bạch cầu đa nhân (chỉ ra quá trình phân liệt ồ ạt gần đây) mang lại tiên lượng xấu hơn."
+  },
+  {
+   "q": "Thuốc điều trị đặc hiệu được FDA phê duyệt cho sốt rét nặng là gì?",
+   "o": [
+    "Chloroquine uống",
+    "Primaquine đơn trị liệu",
+    "Artesunate tiêm tĩnh mạch",
+    "Doxycycline đường uống"
+   ],
+   "a": 2,
+   "e": "Artesunate tiêm tĩnh mạch là thuốc chuẩn được FDA phê duyệt để điều trị sốt rét nặng nhờ tác dụng diệt ký sinh trùng nhanh.",
+   "ev": "Artesunate tiêm tĩnh mạch đã được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) phê duyệt để điều trị sốt rét nặng và có thể nhận được từ các nhà phân phối thuốc lớn tại Hoa Kỳ."
+  },
+  {
+   "q": "Ngưỡng hạ đường huyết cần xử trí cấp cứu bằng tiêm nhanh glucose tĩnh mạch (bolus) trong 24 giờ đầu điều trị sốt rét nặng là bao nhiêu?",
+   "o": [
+    "<2,2 mmol/L (40 mg/dL)",
+    "<4,5 mmol/L (80 mg/dL)",
+    "<3,9 mmol/L (70 mg/dL)",
+    "<1,0 mmol/L (18 mg/dL)"
+   ],
+   "a": 0,
+   "e": "Hạ đường huyết (<2,2 mmol/L hoặc 40 mg/dL) thường xảy ra trong 24 giờ đầu của sốt rét nặng và cần tiêm bolus glucose tĩnh mạch ngay lập tức.",
+   "ev": "Hạ đường huyết (<2,2 mmol/L hoặc 40 mg/dL) thường xảy ra trong vòng 24 giờ đầu và cần được điều trị ngay lập tức bằng tiêm nhanh glucose tĩnh mạch (bolus)."
+  },
+  {
+   "q": "Thuốc nào cần tránh dùng làm điều trị tiếp nối sau sốt rét nặng vì làm tăng nguy cơ hội chứng thần kinh sau sốt rét?",
+   "o": [
+    "Mefloquine",
+    "Artemether-lumefantrine",
+    "Atovaquone-proguanil",
+    "Doxycycline"
+   ],
+   "a": 0,
+   "e": "Cần tránh dùng mefloquine làm liệu pháp tiếp nối sau khi điều trị sốt rét nặng (sốt rét thể não) do nguy cơ gây hội chứng thần kinh sau sốt rét.",
+   "ev": "Nên tránh dùng mefloquine như một điều trị tiếp nối cho sốt rét nặng vì làm tăng nguy cơ mắc hội chứng thần kinh sau sốt rét."
+  },
+  {
+   "q": "Ở bệnh nhân có biến thể thiếu hụt G6PD nhẹ cần điều trị primaquine, phác đồ liều an toàn được khuyến cáo là gì?",
+   "o": [
+    "0,25 mg/kg mỗi ngày trong 14 ngày",
+    "150 mg liều duy nhất",
+    "1,5 mg/kg mỗi ngày trong 7 ngày",
+    "0,75 mg bazơ/kg (tối đa 45 mg) một lần mỗi tuần trong 8 tuần"
+   ],
+   "a": 3,
+   "e": "Bệnh nhân thiếu G6PD nhẹ có thể dùng phác đồ primaquine hàng tuần 0,75 mg bazơ/kg (tối đa 45 mg) trong 8 tuần dưới sự theo dõi.",
+   "ev": "Nếu bệnh nhân có một biến thể thiếu hụt G6PD nhẹ, primaquine có thể được cho ở liều 0,75 mg bazơ/kg (tối đa 45 mg) một lần mỗi tuần trong 8 tuần."
+  }
+ ],
+ "imgq": []
+}

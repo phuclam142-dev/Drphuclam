@@ -1,0 +1,102 @@
+{
+ "ch": 383,
+ "section": 11,
+ "title_vi": "Thoái hóa khớp",
+ "title_en": "Osteoarthritis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày dịch tễ học, gánh nặng tàn phế ở người cao tuổi và các yếu tố nguy cơ toàn thân/tại chỗ của thoái hóa khớp (béo phì, chấn thương nặng, nghề nghiệp lặp đi lặp lại, di truyền).",
+  "So sánh giá trị chẩn đoán của xét nghiệm dịch màng hoạt dịch so với chụp X-quang và mức độ bằng chứng điều trị giữa OA khớp gối với các khớp khác."
+ ],
+ "read": [
+  {
+   "t": "Thoái hóa khớp (OA) là dạng viêm khớp phổ biến nhất và là nguyên nhân hàng đầu gây tàn phế ở người cao tuổi do tỷ lệ hiện mắc cao và tác động tiêu cực lên chức năng thể chất. Tần suất OA ngày càng tăng do sự già hóa dân số phương Tây cùng tình trạng béo phì—một yếu tố nguy cơ chính—đang gia tăng. Các yếu tố nguy cơ hoạt động thông qua cơ chế toàn thân hoặc môi trường khớp tại chỗ và tăng tải lực lên khớp; trong đó lao động lặp đi lặp lại nhiều năm làm tăng nguy cơ OA ở các khớp sử dụng lặp lại."
+  },
+  {
+   "t": "Về yếu tố di truyền, tính di truyền của OA khớp gối nhiều nhất chỉ là 30%, thậm chí một số nghiên cứu gợi ý không có tính di truyền nào. Ngược lại, yếu tố cơ học tại chỗ rất mạnh mẽ: trong Nghiên cứu Framingham, nam giới có tiền sử chấn thương khớp gối nặng nhưng không phẫu thuật có nguy cơ mắc OA khớp gối sau đó tăng gấp 3,5 lần. Về đánh giá và điều trị, xét nghiệm dịch màng hoạt dịch thường hữu ích hơn về mặt chẩn đoán so với chụp X-quang, và các biện pháp điều trị OA khớp gối đã được đánh giá đầy đủ hơn so với OA khớp háng, bàn tay hoặc các khớp khác."
+  }
+ ],
+ "points": [
+  {
+   "q": "Vì sao tần suất thoái hóa khớp (OA) ngày càng tăng và gây gánh nặng lớn ở người cao tuổi?",
+   "a": "OA là dạng viêm khớp phổ biến nhất và là nguyên nhân hàng đầu gây tàn phế ở người cao tuổi; tần suất tăng do già hóa dân số và gia tăng tỷ lệ béo phì."
+  },
+  {
+   "q": "Mức độ đóng góp của tính di truyền trong OA khớp gối là bao nhiêu?",
+   "a": "Tính di truyền của OA khớp gối nhiều nhất chỉ là 30%, với một số nghiên cứu gợi ý không có tính di truyền nào."
+  },
+  {
+   "q": "Nghiên cứu Framingham ghi nhận nguy cơ OA khớp gối ở nam giới từng chấn thương khớp gối nặng không phẫu thuật tăng như thế nào?",
+   "a": "Nguy cơ mắc OA khớp gối sau đó tăng gấp 3,5 lần."
+  },
+  {
+   "q": "So với chụp X-quang, xét nghiệm dịch màng hoạt dịch trong đánh giá OA có giá trị gì?",
+   "a": "Xét nghiệm dịch màng hoạt dịch thường hữu ích hơn về mặt chẩn đoán so với chụp X-quang."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Hai yếu tố chính thúc đẩy tần suất xuất hiện thoái hóa khớp (OA) ngày càng tăng được nêu trong chương là gì?",
+   "o": [
+    "Sự già hóa dân số phương Tây và tình trạng béo phì gia tăng",
+    "Nhiễm liên cầu khuẩn nhóm A và điều trị glucocorticoid kéo dài",
+    "Thuốc ức chế PD-1 và kháng thể kháng topoisomerase I",
+    "Giảm gamma globulin máu và rối loạn giấc ngủ"
+   ],
+   "a": 0,
+   "e": "Sự già hóa dân số phương Tây và gia tăng tỷ lệ hiện mắc béo phì (một yếu tố nguy cơ chính) làm tần suất xuất hiện OA ngày càng tăng.",
+   "ev": "Do sự già hóa dân số phương Tây và tình trạng béo phì—một yếu tố nguy cơ chính—đang gia tăng về tỷ lệ hiện mắc, tần suất xuất hiện của OA ngày càng tăng lên."
+  },
+  {
+   "q": "Tính di truyền của thoái hóa khớp gối được ghi nhận tối đa ở mức nào?",
+   "o": [
+    "Từ 70–90%",
+    "Nhiều nhất chỉ là 30% (một số nghiên cứu gợi ý không có tính di truyền nào)",
+    "Khoảng 50–60%",
+    "100% do di truyền đơn gen"
+   ],
+   "a": 1,
+   "e": "Tính di truyền của OA khớp gối nhiều nhất chỉ là 30%, và thậm chí một số nghiên cứu gợi ý không có tính di truyền nào.",
+   "ev": "Tuy nhiên, tính di truyền của OA khớp gối nhiều nhất chỉ là 30%, với một số nghiên cứu thậm chí gợi ý không có tính di truyền nào."
+  },
+  {
+   "q": "Trong Nghiên cứu Framingham, những người đàn ông có tiền sử chấn thương khớp gối nặng nhưng không phẫu thuật có nguy cơ mắc OA khớp gối sau đó tăng lên bao nhiêu lần?",
+   "o": [
+    "Gấp 3,5 lần",
+    "Gấp 1,2 lần",
+    "Gấp 10 lần",
+    "Không tăng nguy cơ"
+   ],
+   "a": 0,
+   "e": "Theo Nghiên cứu Framingham, nam giới có tiền sử chấn thương khớp gối nặng không phẫu thuật tăng nguy cơ mắc OA khớp gối sau đó gấp 3,5 lần.",
+   "ev": "Ví dụ, ở các đối tượng của Nghiên cứu Framingham, những người đàn ông có tiền sử chấn thương khớp gối nặng nhưng không phẫu thuật có nguy cơ mắc OA khớp gối sau đó tăng gấp 3,5 lần."
+  },
+  {
+   "q": "Nhóm đối tượng lao động nào có nguy cơ cao phát triển OA tại các khớp đặc hiệu?",
+   "o": [
+    "Người sử dụng máy tính dưới 1 tháng",
+    "Người làm công việc văn phòng hoàn toàn không vận động tay chân",
+    "Người lao động thực hiện các công việc lặp đi lặp lại trong nhiều năm ở chính các khớp sử dụng lặp lại đó",
+    "Chỉ những người mang gen HLA-B27"
+   ],
+   "a": 2,
+   "e": "Người lao động thực hiện công việc lặp đi lặp lại nhiều năm có nguy cơ cao phát triển OA ở các khớp mà họ sử dụng lặp lại nhiều lần.",
+   "ev": "Những người lao động thực hiện các công việc lặp đi lặp lại trong nhiều năm như một phần nghề nghiệp của họ có nguy cơ cao phát triển OA ở các khớp mà họ sử dụng lặp lại nhiều lần."
+  },
+  {
+   "q": "Phát biểu nào sau đây đúng về chẩn đoán và nghiên cứu điều trị trong thoái hóa khớp (OA)?",
+   "o": [
+    "OA là dạng viêm khớp hiếm gặp nhất ở người cao tuổi",
+    "Chụp X-quang luôn nhạy và hữu ích hơn xét nghiệm dịch màng hoạt dịch trong mọi tình huống",
+    "OA khớp bàn tay có nhiều bằng chứng thử nghiệm điều trị hơn OA khớp gối",
+    "Xét nghiệm dịch màng hoạt dịch thường hữu ích hơn về mặt chẩn đoán so với chụp X-quang; điều trị OA khớp gối được đánh giá đầy đủ hơn khớp háng và bàn tay"
+   ],
+   "a": 3,
+   "e": "Xét nghiệm dịch màng hoạt dịch thường hữu ích hơn chụp X-quang về mặt chẩn đoán, và các biện pháp điều trị OA khớp gối được đánh giá đầy đủ hơn khớp háng/bàn tay.",
+   "ev": "Xét nghiệm dịch màng hoạt dịch thường hữu ích hơn về mặt chẩn đoán so với chụp X-quang. || Các biện pháp điều trị OA khớp gối đã được đánh giá đầy đủ hơn so với OA khớp háng và bàn tay hoặc bệnh ở các khớp khác."
+  }
+ ],
+ "imgq": []
+}

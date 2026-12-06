@@ -1,0 +1,168 @@
+{
+ "ch": 12,
+ "section": 1,
+ "title_vi": "Các vấn đề đạo đức trong y học lâm sàng",
+ "title_en": "Ethical Issues in Clinical Medicine",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Vận dụng 3 nguyên tắc đạo đức cốt lõi trong y khoa: Tôn trọng người bệnh (Autonomy), Nhân ái / Không gây hại (Beneficence / Nonmaleficence) và Công bằng (Justice).",
+  "Thực hiện quy trình cùng ra quyết định (shared decision-making), đồng thuận sau giải thích đầy đủ (informed consent) và xử lý trường hợp cấp cứu hoặc bệnh nhân mất năng lực ra quyết định.",
+  "Xác định các ngoại lệ hợp pháp và đạo đức đối với tính bảo mật thông tin người bệnh.",
+  "Giải quyết các tình huống đạo đức phức tạp: từ chối điều trị, xung đột lợi ích chi phí, phân bổ nguồn lực khan hiếm và phản đối vì lương tâm."
+ ],
+ "read": [
+  {
+   "t": "Các phương pháp tiếp cận đạo đức: Nguyên tắc, Đạo đức đức hạnh, Lời thề"
+  },
+  {
+   "t": "Tôn trọng người bệnh: Thông tin trung thực, Cùng ra quyết định, Informed consent"
+  },
+  {
+   "t": "Chăm sóc bệnh nhân thiếu năng lực ra quyết định và người đại diện (POLST)"
+  },
+  {
+   "t": "Duy trì tính bảo mật và các ngoại lệ bắt buộc"
+  },
+  {
+   "t": "Lòng nhân ái, Nghĩa vụ ủy thác và Yếu tố chi phí/chính sách"
+  },
+  {
+   "t": "Công bằng phân phối nguồn lực khan hiếm và Phản đối vì lương tâm"
+  }
+ ],
+ "points": [
+  {
+   "q": "3 nguyên tắc đạo đức nền tảng trong y học lâm sàng?",
+   "a": "(1) Tôn trọng bệnh nhân (tự quyết, đồng thuận sau giải thích, bảo mật); (2) Lòng nhân ái / không làm hại (nghĩa vụ ủy thác đặt lợi ích người bệnh lên hàng đầu); (3) Công bằng (không phân biệt đối xử, công bằng phân phối nguồn lực)."
+  },
+  {
+   "q": "Khi nào bác sĩ được phép điều trị cấp cứu mà chưa có sự đồng thuận (informed consent)?",
+   "a": "Trong trường hợp khẩn cấp khi bệnh nhân không thể tự đồng thuận và việc trì hoãn để liên hệ người đại diện sẽ đe dọa tính mạng/sức khỏe — trừ khi bệnh nhân đã có chỉ định từ chối trước đó (như POLST)."
+  },
+  {
+   "q": "Sự tôn trọng quyền tự quyết của bệnh nhân có đồng nghĩa bác sĩ phải đáp ứng mọi yêu cầu điều trị không?",
+   "a": "Không. Bác sĩ không có nghĩa vụ cung cấp các can thiệp không có cơ sở sinh lý hợp lý, đã thất bại, hoặc trái với y học dựa trên bằng chứng và phán đoán lâm sàng đúng đắn."
+  },
+  {
+   "q": "Bệnh nhân từ chối điều trị được khuyến nghị có mặc định bị xem là thiếu năng lực ra quyết định không?",
+   "a": "Không. Tuy nhiên cần tìm hiểu kỹ để đảm bảo quyết định không xuất phát từ hiểu lầm và bệnh nhân hiểu rõ bản chất, rủi ro, lợi ích và hệ quả các phương án."
+  },
+  {
+   "q": "Các ngoại lệ bắt buộc phải gạt bỏ tính bảo mật thông tin bệnh nhân?",
+   "a": "Khi rủi ro cho bên thứ ba hoặc chính bệnh nhân là nghiêm trọng và có khả năng xảy ra cao, không có biện pháp ít hạn chế hơn; ví dụ luật định báo cáo bệnh lao, STI, lạm dụng trẻ em/người cao tuổi và bạo lực gia đình."
+  },
+  {
+   "q": "Nghĩa vụ ủy thác (fiduciary duty) của bác sĩ nghĩa là gì?",
+   "a": "Bác sĩ có bổn phận ưu tiên lợi ích tốt nhất của người bệnh lên trên lợi ích cá nhân của bác sĩ hoặc lợi ích của bên thứ ba (bệnh viện, công ty bảo hiểm)."
+  },
+  {
+   "q": "Nguyên tắc công bằng trong phân bổ nguồn lực y tế khan hiếm?",
+   "a": "Ưu tiên cứu nhiều mạng sống nhất, ưu tiên người có nguy cơ suy giảm nặng không hồi phục nếu thiếu can thiệp, tránh phân biệt đối xử. Nguyên tắc 'đến trước, phục vụ trước' thường không công bằng vì bất lợi cho người gặp rào cản tiếp cận."
+  },
+  {
+   "q": "Quyền phản đối vì lương tâm (conscientious objection) của bác sĩ đi kèm nghĩa vụ gì?",
+   "a": "Bác sĩ không bị ép vi phạm niềm tin đạo đức sâu sắc, nhưng cơ sở y tế và bác sĩ phải đảm bảo bệnh nhân được thông báo trước, đối xử tôn trọng và được chuyển sang nhân viên/cơ sở khác để chăm sóc kịp thời."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân nam 70 tuổi tỉnh táo, có đầy đủ năng lực ra quyết định, sau khi được bác sĩ giải thích cặn kẽ về lợi ích và nguy cơ của phẫu thuật vẫn kiên quyết từ chối mổ. Hành động nào của bác sĩ phù hợp nhất với nguyên tắc đạo đức?",
+   "o": [
+    "Mặc định bệnh nhân mất năng lực hành vi vì dám từ chối lời khuyên bác sĩ",
+    "Từ chối mọi chăm sóc giảm nhẹ hoặc điều trị thay thế khác",
+    "Tiến hành gây mê và mổ theo ý kiến của người nhà",
+    "Tìm hiểu kỹ để chắc chắn bệnh nhân không hiểu lầm thông tin, sau đó tôn trọng quyết định từ chối có hiểu biết của bệnh nhân"
+   ],
+   "a": 3,
+   "e": "Bệnh nhân không đồng ý với khuyến nghị không mặc định là thiếu năng lực; cần kiểm tra lại để đảm bảo không có hiểu lầm và tôn trọng lựa chọn có hiểu biết của bệnh nhân có năng lực.",
+   "ev": "Những bệnh nhân không đồng ý với các khuyến nghị hoặc từ chối điều trị không nên bị mặc định là thiếu năng lực. Tuy nhiên, những quyết định như vậy cần được tìm hiểu kỹ lưỡng để đảm bảo người bệnh không quyết định dựa trên sự hiểu lầm"
+  },
+  {
+   "q": "Một bệnh nhân bất tỉnh sau tai nạn giao thông được đưa vào cấp cứu trong tình trạng sốc mất máu nặng, không có người thân đi cùng và không có chỉ thị trước (POLST). Về mặt đạo đức và pháp lý, bác sĩ nên xử trí thế nào?",
+   "o": [
+    "Chờ tòa án chỉ định người giám hộ hợp pháp rồi mới truyền máu",
+    "Tiến hành cấp cứu cứu mạng ngay lập tức mà không cần chờ đồng thuận vì trì hoãn sẽ đe dọa tính mạng",
+    "Chỉ theo dõi dấu hiệu sinh tồn đến khi bệnh nhân tự tỉnh lại",
+    "Chuyển bệnh nhân sang bệnh viện khác"
+   ],
+   "a": 1,
+   "e": "Trong tình huống khẩn cấp đe dọa tính mạng khi bệnh nhân không thể tự đồng thuận và không có chỉ thị từ chối trước đó, điều trị cấp cứu được thực hiện ngay không cần chờ người đại diện.",
+   "ev": "Trong trường hợp khẩn cấp, việc điều trị có thể được thực hiện mà không cần sự đồng thuận sau khi giải thích nếu bệnh nhân không thể tự đưa ra sự đồng thuận của mình và việc trì hoãn ... sẽ gây nguy hiểm đến tính mạng"
+  },
+  {
+   "q": "Một bệnh nhân mắc cúm nặng yêu cầu bác sĩ kê đơn kháng sinh phổ rộng và thuốc chống nấm đắt tiền dù không có bằng chứng bội nhiễm vi khuẩn hay nấm. Nguyên tắc đạo đức nào định hướng quyết định của bác sĩ?",
+   "o": [
+    "Tôn trọng tự quyết nghĩa là phải kê mọi thuốc bệnh nhân yêu cầu",
+    "Yêu cầu bệnh nhân ký giấy miễn trừ rồi kê đơn",
+    "Kê đơn để bệnh nhân hài lòng và tránh mất khách hàng",
+    "Bác sĩ không có nghĩa vụ cung cấp can thiệp không có cơ sở sinh lý hợp lý hoặc trái với bằng chứng y khoa"
+   ],
+   "a": 3,
+   "e": "Tôn trọng bệnh nhân không đồng nghĩa bệnh nhân có quyền đòi hỏi mọi điều trị; bác sĩ không được cung cấp can thiệp vô ích, không có cơ sở sinh lý hoặc trái với thực hành dựa trên bằng chứng.",
+   "ev": "Sự tôn trọng đối với bệnh nhân không đồng nghĩa với việc bệnh nhân có quyền đòi hỏi bất kỳ sự chăm sóc hay điều trị nào mà họ muốn. Bác sĩ không có nghĩa vụ phải cung cấp các can thiệp không có cơ sở sinh lý hợp lý"
+  },
+  {
+   "q": "Trường hợp nào sau đây biện minh cho việc bác sĩ gạt bỏ tính bảo mật thông tin bệnh nhân theo ngoại lệ đạo đức và pháp lý?",
+   "o": [
+    "Bệnh nhân mắc tăng huyết áp nhưng không tuân thủ ăn nhạt",
+    "Bác sĩ muốn kể chuyện bệnh nhân cho bạn bè nghe",
+    "Bệnh nhân mắc lao phổi hoạt động có nguy cơ lây nhiễm nghiêm trọng cho cộng đồng hoặc có dấu hiệu lạm dụng trẻ em/bạo lực gia đình",
+    "Bệnh nhân chậm thanh toán viện phí"
+   ],
+   "a": 2,
+   "e": "Tính bảo mật chỉ bị gạt bỏ khi rủi ro cho bên thứ ba hoặc bệnh nhân là nghiêm trọng, khả năng xảy ra cao và không có biện pháp ít hạn chế hơn (như báo cáo bệnh lao, STI, lạm dụng trẻ em/người già, bạo lực gia đình).",
+   "ev": "Ví dụ, luật pháp yêu cầu bác sĩ phải báo cáo các trường hợp mắc bệnh lao, các bệnh nhiễm trùng lây truyền qua đường tình dục, lạm dụng người cao tuổi hoặc trẻ em, và bạo lực gia đình."
+  },
+  {
+   "q": "Một thanh niên 22 tuổi bị cơn hen phế quản cấp nguy kịch có thể hồi phục nhanh bằng thở máy ngắn hạn nhưng nói từ chối thở máy vì sợ hãi. Nếu bác sĩ chấp nhận ngay lời từ chối mà không giải thích, thuyết phục thì vi phạm khía cạnh nào?",
+   "o": [
+    "Là sự hạn hẹp về mặt đạo đức đối với nghĩa vụ nhân ái bảo vệ lợi ích tốt nhất của bệnh nhân",
+    "Vi phạm quyền tự do ngôn luận",
+    "Vi phạm nguyên tắc công bằng phân phối",
+    "Không vi phạm gì cả"
+   ],
+   "a": 0,
+   "e": "Chấp nhận đơn thuần lời từ chối ở một ca bệnh trẻ có thể hồi phục nhanh là hạn hẹp đạo đức; bác sĩ cần lắng nghe mối bận tâm, sửa hiểu lầm và nỗ lực thuyết phục bệnh nhân chấp nhận liệu pháp cứu sống.",
+   "ev": "việc đơn thuần chấp nhận lời từ chối thở máy của một người trẻ tuổi bị hen suyễn trong đợt suy hô hấp có thể hồi phục nhanh chóng, nhân danh việc tôn trọng quyền tự quyết, là sự hạn hẹp về mặt đạo đức."
+  },
+  {
+   "q": "Trong khủng hoảng y tế công cộng khi nguồn lực (như máy thở hoặc thuốc) bị khan hiếm, tại sao nguyên tắc phân bổ 'đến trước, phục vụ trước' (first-come, first-served) thường bị đánh giá là KHÔNG công bằng?",
+   "o": [
+    "Vì nó ưu tiên quá mức cho bệnh nhân nặng",
+    "Vì nó làm tăng chi phí quản lý",
+    "Vì nó gây bất lợi cho những bệnh nhân gặp rào cản tiếp cận y tế (giao thông, thu nhập, thông tin)",
+    "Vì nó quá dễ thực hiện"
+   ],
+   "a": 2,
+   "e": "Phân bổ 'đến trước, phục vụ trước' gây bất lợi cho nhóm yếu thế gặp rào cản tiếp cận chăm sóc; phân bổ công bằng cần ưu tiên cứu nhiều mạng sống nhất, giảm bất bình đẳng và tránh phân biệt đối xử.",
+   "ev": "Phân bổ theo nguyên tắc \"đến trước, phục vụ trước\" (first-come, first-served) thường không công bằng, vì nó gây bất lợi cho những bệnh nhân gặp phải rào cản trong việc tiếp cận chăm sóc."
+  },
+  {
+   "q": "Khi một bác sĩ thực hiện quyền phản đối vì lương tâm (conscientious objection) đối với một can thiệp hợp pháp cụ thể, trách nhiệm đạo đức của bác sĩ và cơ sở y tế là gì?",
+   "o": [
+    "Chỉ trích niềm tin của bệnh nhân và từ chối hướng dẫn",
+    "Thông báo trước cho bệnh nhân, đối xử tôn trọng và sắp xếp nhân viên khác hoặc chuyển tuyến kịp thời để bệnh nhân vẫn nhận được chăm sóc y tế phù hợp",
+    "Giữ im lặng đến phút chót rồi hủy lịch khám",
+    "Không cần sự hỗ trợ của cơ sở y tế"
+   ],
+   "a": 1,
+   "e": "Bác sĩ có quyền phản đối vì lương tâm, nhưng bệnh nhân phải được thông báo trước, tôn trọng và cơ sở y tế có nghĩa vụ tập thể sắp xếp người khác hoặc chuyển tuyến kịp thời.",
+   "ev": "Các cơ sở như phòng khám và bệnh viện có nghĩa vụ đạo đức tập thể trong việc cung cấp dịch vụ chăm sóc y tế ... bằng cách sắp xếp cho một nhân viên chuyên môn khác cung cấp dịch vụ đang được đề cập hoặc chuyển tuyến đến một cơ sở khác."
+  },
+  {
+   "q": "Khái niệm 'nghĩa vụ ủy thác' (fiduciary duty) trong nguyên tắc lòng nhân ái đòi hỏi bác sĩ phải hành động như thế nào?",
+   "o": [
+    "Ưu tiên lợi ích tốt nhất của người bệnh lên trên lợi ích cá nhân của bác sĩ hoặc lợi ích tài chính của bệnh viện/bảo hiểm",
+    "Luôn làm theo chỉ tiêu doanh thu của bệnh viện",
+    "Ủy thác toàn bộ quyết định cho công ty bảo hiểm",
+    "Chỉ khám cho bệnh nhân có bảo hiểm tư nhân"
+   ],
+   "a": 0,
+   "e": "Nghĩa vụ ủy thác buộc bác sĩ đặt lợi ích tốt nhất của bệnh nhân lên trên lợi ích cá nhân và lợi ích của bên thứ ba.",
+   "ev": "Bác sĩ ... có nghĩa vụ ủy thác (fiduciary duty) phải hành động vì lợi ích tốt nhất của bệnh nhân, điều này phải được ưu tiên hơn lợi ích cá nhân của bác sĩ hoặc lợi ích của bên thứ ba"
+  }
+ ],
+ "imgq": []
+}

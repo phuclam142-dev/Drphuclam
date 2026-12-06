@@ -1,0 +1,509 @@
+# Chương 505: Các phương pháp tiếp cận mới đối với c
+## CÁC BỆNH TRUYỀN NHIỄM VÀ SỰ MẤT CÂN BẰNG PHẢN ỨNG
+## STRESS TẾ BÀO TRONG LÃO HÓA (INFECTIOUS DISEASES AND
+## IMBALANCED CELL STRESS RESPONSES IN AGING)
+Phản ứng đối với các bệnh truyền nhiễm cùng với tỷ lệ mắc bệnh và tử vong cao không tương xứng
+ở những người lớn tuổi tiếp xúc với stress toàn thân có khả năng liên quan đến sự suy giảm độ bền
+vững của các phản ứng stress tế bào và proteostasis. Mặc dù các tác nhân gây stress này bao gồm
+nhiễm trùng, chấn thương do phẫu thuật hoặc tai nạn, nhiễm trùng huyết và nhồi máu cơ tim, cùng
+các nguyên nhân khác, viêm phổi—nguyên nhân tử vong phổ biến nhất do một bệnh truyền nhiễm ở
+Hoa Kỳ—cung cấp một ví dụ minh họa rõ nét. Như đã thấy rõ trong đại dịch COVID-19, tỷ lệ mắc
+bệnh và tử vong do viêm phổi ảnh hưởng nặng nề không tương xứng đến người cao tuổi. Viêm phổi
+do virus, bao gồm các loại do virus cúm và SAR-CoV-2 (SARS-CoV-2) gây ra, chủ yếu khu trú ở
+phổi, nơi chúng kích hoạt phản ứng viêm tại chỗ và toàn thân và làm tróc lớp niêm mạc phế nang. Tình trạng giảm oxy máu và phản ứng viêm toàn thân sau đó gây tổn thương các cơ quan ở xa độc
+lập với tổn thương do virus. Sự suy giảm chức năng của PN trong thời gian stress có thể cho phép
+sự tạo mầm các mô bằng các đám kết tụ độc hại với những hậu quả lâu dài. Việc sửa chữa phổi và
+các cơ quan ở xa bị tổn thương là một thách thức lớn đối với proteostasis, vốn có thể vượt qua được
+ở những người trẻ tuổi nhưng lại thất bại ở những người lớn tuổi có khả năng phục hồi stress kém. Sự mất khả năng phục hồi proteostasis cần thiết để hạn chế tổn thương và cho phép hồi phục này có
+thể giải thích các quan sát lâm sàng ở những người sống sót sau viêm phổi, những người bị tổn
+thương phổi dai dẳng, rối loạn chức năng cơ xương làm suy giảm khả năng vận động, bệnh thận
+mạn tính, rối loạn chức năng nhận thức và sa sút trí tuệ, cùng nguy cơ gia tăng các biến cố tim mạch
+do thiếu máu cục bộ trong năm sau khi xuất viện. Tài liệu tham khảo (References — giữ nguyên văn)
+Balch WE et al: Adapting proteostasis for disease intervention. Science 319:916, 2008. Balchin D et al: In vivo aspects of protein folding and quality control. Science 353:aac4354, 2016. Chiti F, Dobson CM: Protein misfolding, amyloid formation, and human disease: A summary of progress over the last decade. Annu Rev Biochem 86:27, 2017. Costa-Mattioli M, Walter P: The integrated stress response: From mechanism to disease. Science 368:eaat5314, 2020. Eisele YS et al: Targeting protein aggregation for the treatment of degenerative diseases. Nat Rev Drug Discov 14:759, 2015. Finley D, Prado MA: The proteasome and its network: Engineering for adaptability. Cold Spring Harb Perspect Biol 12:a033985, 2020. Labbadia J, Morimoto RI: The biology of proteostasis in aging and disease. Annu Rev Biochem 84:43, 2015. Levine B, Kroemer G: Biological functions of autophagy genes: A disease perspective. Cell 176:11, 2019. Mallucci GR et al: Developing therapies for neurodegenerative disorders: Insights from protein aggregation and cellular stress
+responses. Annu Rev Cell Dev Biol 36:165, 2020. Song J et al: Quality control of the mitochondrial proteome. Nat Rev Mol Cell Biol 22:54, 2021. Chương 505: Các phương pháp tiếp cận mới đối với các bệnh chưa rõ
+căn nguyên (Novel Approaches to Diseases of Unknown Etiology)
+505 Các phương pháp tiếp cận mới đối với các bệnh chưa rõ căn nguyên (Novel
+Approaches to Diseases of Unknown Etiology)
+David R. Adams, Camilo Toro, Joseph Loscalzo
+## TÌNH TRẠNG BỆNH CHƯA ĐƯỢC CHẨN ĐOÁN
+Thuật ngữ bệnh (disease), về mặt từ nguyên có nghĩa là “sự thiếu thoải mái” hoặc sự hiện diện của
+cảm giác khó chịu, được định nghĩa là một trạng thái bất thường ảnh hưởng tiêu cực đến cấu trúc
+hoặc chức năng của toàn bộ hoặc một phần cơ thể sinh vật và không phải do bất kỳ chấn thương bên
+ngoài tức thời nào gây ra. Khi đề cập đến một người đang trải qua một căn bệnh, từ bệnh nhân
+(patient) được sử dụng theo nghĩa gốc của nó, có nghĩa là “người chịu đựng sự đau khổ”. Những
+thuật ngữ này rất phù hợp với những bệnh nhân mắc các bệnh chưa được chẩn đoán. Một bệnh nhân
+mắc bệnh chưa được chẩn đoán là người mà một chẩn đoán y khoa không được nhận diện sau
+những nỗ lực hợp lý sử dụng các phương pháp và quy trình đã được thiết lập. Nhiều yếu tố có thể
+góp phần vào việc không đạt được chẩn đoán (Bảng 505-1). Những bệnh nhân bị ảnh hưởng bởi
+một căn bệnh chưa được chẩn đoán trong một thời gian kéo dài tồn tại trong một tình trạng chưa
+được chẩn đoán, điều này đặt ra những thách thức đặc trưng cho chính bệnh nhân, gia đình họ và
+các nhân viên y tế của họ. Ý NGHĨA VÀ BỐI CẢNH CỦA MỘT CHẨN ĐOÁN
+Một chẩn đoán thường đòi hỏi các mức độ cụ thể thông tin theo thứ bậc với các mức độ liên quan
+khác nhau đối với người sử dụng (người thụ hưởng) thông tin đó (ví dụ: bệnh nhân và gia đình họ, các nhân viên y tế, các cơ quan y tế chính phủ, các công ty bảo hiểm, các nhà dịch tễ học, các
+chuyên viên tư vấn di truyền, các nhà dược lý học, các nhà sinh học). Ví dụ, chẩn đoán bệnh
+Parkinson ở người trưởng thành dựa trên sự xuất hiện tiến triển của các dấu hiệu và triệu chứng vận
+động chậm, cứng đờ, run khi nghỉ không đối xứng, và mất ổn định tư thế (chẩn đoán lâm sàng), những biểu hiện này thường đáp ứng với việc sử dụng L-dopa (một dấu ấn sinh học đáp ứng điều
+trị). Cùng với nhau, đây là những đặc điểm cơ bản của thoái hóa liềm đen - thể vân (một chẩn đoán
+cơ chế), một quá trình liên quan đến sự lắng đọng α-synuclein ở neuron và bệnh lý thể Lewy (chẩn
+đoán mô bệnh học) thường dựa trên tính nhạy cảm di truyền được tạo ra bởi các đột biến ở các gen
+như synuclein (SYNCA, một chẩn đoán phân tử) và có khả năng chịu ảnh hưởng bởi các phơi nhiễm
+môi trường (ví dụ: mangan hoặc các độc tố thần kinh khác). Với những tiến bộ liên tục trong khoa học và công nghệ y học, tiêu chuẩn cho những gì cấu thành
+một chẩn đoán hợp lý tiếp tục phát triển theo hướng đạt đến các mức độ đặc hiệu cao hơn. Ví dụ, tính hữu ích của một liệu pháp oligonucleotide kháng nghĩa (antisense oligonucleotide) có thể bị
+giới hạn ở một tập hợp con đột biến cụ thể liên quan đến một bệnh di truyền đơn gen nhất định. Những nỗ lực áp dụng các nguyên tắc của y học chính xác bao gồm việc ngày càng chú trọng đến
+bối cảnh của bệnh tật bên trong bối cảnh hệ gen, môi trường, các yếu tố xã hội, tiền sử y tế, dinh
+dưỡng, và hệ vi sinh vật của bất kỳ cá nhân nhất định nào. Các ví dụ bao gồm tính nhạy cảm với
+ung thư, các phản ứng đặc ứng được xác định theo di truyền đối với thuốc, và tính nhạy cảm mầm
+bệnh độc nhất ở các bệnh nhân có những suy giảm miễn dịch nhất định. CÁC BỆNH HIẾM CHƯA ĐƯỢC CHẨN ĐOÁN
+Hầu hết các bệnh mạn tính chưa được chẩn đoán là các bệnh hiếm. Trong khi các bệnh hiếm riêng
+lẻ có tỷ lệ hiện mắc thấp, thì tổng hợp lại chúng rất nhiều. Người ta
+Bảng 505-1: Các yếu tố góp phần vào sự tồn tại của một bệnh chưa được chẩn đoán
+## YẾU TỐ VÍ DỤ
+Thông tin gây hiểu lầm Kết quả xét nghiệm âm tính giả và dương tính giả
+Rối loạn hiếm gặp Nhiều rối loạn di truyền chỉ mới được xác định ở một vài cá nhân. Ví dụ, sialuria, một rối loạn chuyển hóa acid sialic đã
+được hiểu rõ, mới được báo cáo ở 10 cá nhân (OMIM
+269921). Các nguyên nhân bất thường của các bệnh thông thường, bao gồm diễn tiến bệnh không điển hình
+Đái tháo đường phụ thuộc insulin có thể là biểu hiện khởi
+phát của hội chứng đa u nội tiết tự miễn tương đối hiếm
+gặp, loại I (OMIM 240300). Sự hiện diện của nhiều rối loạn (kiểu hình hỗn hợp) Để xem một ví dụ, xem PubMed ID 24863970.
+## YẾU TỐ VÍ DỤ
+Thiếu các triệu chứng đặc trưng của bệnh đã biết Các bệnh thường được xác định thông qua các dấu hiệu
+hoặc triệu chứng cơ bản dẫn đến việc xác định không đầy
+đủ tất cả các biểu hiện bệnh có thể có. Chẳng hạn, không
+phải tất cả những người mắc hội chứng Marfan đều cao so
+với các thành viên khác trong gia đình. Đối với các bệnh
+tiến triển, các dấu hiệu và triệu chứng mang tính bệnh học
+đặc trưng có thể vắng mặt ở các giai đoạn sớm của bệnh. Bệnh mới Chưa có hiểu biết hoặc ghi nhận trước đó về căn bệnh như
+vậy
+Xác định sai tình trạng mắc bệnh trong tiền sử gia đình Một rối loạn có thể di truyền có thể bị loại trừ không thích
+hợp nếu thông tin tiền sử gia đình không chính xác. Các biểu hiện bệnh nguyên phát bị che khuất bởi các yếu tố
+khác
+Hành vi kém thích nghi, tác dụng của thuốc, và các biểu
+hiện bệnh thứ phát có thể che khuất các dấu hiệu và triệu
+chứng của một rối loạn nguyên phát. Bệnh không được dự đoán ở khu vực hoặc quần thể Bệnh xơ nang ở những người có tổ tiên châu Phi, bệnh hồng
+cầu hình liềm ở những người có tổ tiên Bắc Âu; các tác nhân truyền nhiễm với các mô hình tỷ lệ mới mắc theo địa
+lý rõ rệt
+Các bệnh được cho là đã bị thanh toán Bệnh bại liệt
+Các bệnh xuất hiện vào thời điểm bất ngờ trong cuộc đời Bệnh Parkinson ở trẻ em, bệnh ứ đọng lysosome ở người
+trưởng thành
+Giả bệnh Giả mạo các đặc điểm bệnh lý nhằm đạt được lợi ích thứ
+phát (hội chứng Munchausen)
+Các cơ chế bệnh hiếm gặp Bệnh prion truyền nhiễm hoặc lẻ tẻ, các bệnh lây truyền từ
+động vật sang người bất thường
+Từ viết tắt: OMIM, Online Mendelian Inheritance in Man. ước tính rằng >6000 bệnh hiếm ảnh hưởng đến hàng triệu người trên toàn thế giới. Các ước tính về
+tỷ lệ hiện mắc tổng hợp trong dân số dao động từ 6 đến 10%. Nhiều bệnh hiếm có cơ sở di truyền
+và khởi phát từ thời thơ ấu. Khi đám mây không chắc chắn vốn có trong tình trạng bệnh chưa được
+chẩn đoán được xóa bỏ, các cơ hội tư vấn, điều trị, nguồn lực, sự tham gia của cộng đồng, và vận
+động chính sách mới dành riêng cho bệnh tật sẽ trở nên khả thi. ẢNH HƯỞNG CỦA TÌNH TRẠNG BỆNH CHƯA ĐƯỢC CHẨN ĐOÁN ĐỐI VỚI BỆNH
+## NHÂN
+Các bệnh nhân mắc bệnh chưa được chẩn đoán thường xuyên bị thúc đẩy bởi mong muốn hiểu
+được bản chất cơ bản của căn bệnh của họ (cái gì, khi nào, ở đâu, như thế nào, v.v.). Tuy nhiên, các
+cá nhân, gia đình, thầy thuốc và xã hội có thể có mức độ chịu đựng rất khác nhau đối với những
+điều không chắc chắn liên quan đến tình trạng bệnh chưa được chẩn đoán. Tình trạng chưa được
+chẩn đoán gây ra những tác động tiêu cực sâu sắc. Bệnh nhân có thể không được chẩn đoán trong
+nhiều thập kỷ, dẫn đến sự bất an của cá nhân và gia đình, mức độ căng thẳng cao, giảm năng suất
+làm việc, khả năng tiếp cận hạn chế với các nguồn lực và tư vấn đặc hiệu theo bệnh, giảm chất
+lượng cuộc sống, và sử dụng quá mức các dịch vụ y tế. PHƯƠNG PHÁP TIẾP CẬN CÁC BỆNH ĐẦY THÁCH THỨC CHƯA RÕ CĂN NGUYÊN
+Các phương pháp tiếp cận một bệnh nhân mắc bệnh chưa được chẩn đoán có thể được chia thành
+hai nhóm. Nhóm thứ nhất là một sự đánh giá mới bởi một chuyên gia hội chẩn, một nhân viên y tế
+mới, hoặc một trung tâm giới thiệu chẩn đoán. Nhóm thứ hai là việc đánh giá lại định kỳ bởi một
+nhân viên y tế hiện tại đối với một bệnh nhân vẫn chưa được chẩn đoán. Bảng 505-2: Các hồ sơ bệnh án thiết yếu cho bệnh nhân mắc bệnh chưa được chẩn đoán
+Mục / Nhóm Nội dung
+Hồ sơ thiết yếu 1. Bất kỳ bản tóm tắt tự sự nào chi tiết hóa diễn tiến của
+bệnh
+Mục / Nhóm Nội dung
+2. Bản sao kết quả xét nghiệm gốc có tên, ngày tháng, hoàn
+cảnh xét nghiệm, khoảng tham chiếu bình thường, và thông
+tin cơ sở xét nghiệm
+3. Bản sao điện tử của các nghiên cứu chẩn đoán hình ảnh
+4. Các ghi chép hội chẩn
+5. Bản tóm tắt nhập viện và xuất viện
+6. Các ghi chép tiền sử gia đình chính xác và mối quan hệ
+gia đình
+Hồ sơ tùy chọn nhưng có khả năng hữu ích 1. Ảnh chụp và/hoặc video về các biểu hiện bệnh
+2. Dữ liệu theo chiều dọc (biểu đồ tăng trưởng, nhật ký triệu
+chứng, các phép đo xét nghiệm nối tiếp)
+3. Dữ liệu hoặc bệnh phẩm có thể được phân tích lại, bao
+gồm các mẫu bệnh phẩm giải phẫu bệnh và dữ liệu thô giải
+trình tự hệ gen THU THẬP DỮ LIỆU TOÀN DIỆN
+Một bước ban đầu có thể tốn nhiều thời gian nhưng mang tính quyết định là thu thập tất cả các dữ
+liệu y tế hiện có. Các hồ sơ thiết yếu được liệt kê trong Bảng 505-2. Mục tiêu tổng thể của việc thu
+thập dữ liệu là hiểu đầy đủ về diễn tiến của bệnh và xác minh các yếu tố dữ liệu quan trọng được sử
+dụng cho việc ra quyết định chẩn đoán. Các lời kể gián tiếp không chính xác hoặc một phần về kết
+quả xét nghiệm trước đó đóng góp đáng kể vào các chẩn đoán không chính xác hoặc bị bỏ sót. Phân tích các dữ liệu đã thu thập cho phép tái dựng lại quá trình mà qua đó biểu hiện bệnh trước
+đây, các quá trình tư duy chẩn đoán, và việc diễn giải xét nghiệm đã dẫn đến hiểu biết hiện tại về
+bệnh trạng của một bệnh nhân. Sự che khuất không chủ ý về bệnh sử và các phát hiện có thể phát
+sinh từ việc thiếu hồ sơ, sự hồi tưởng không đầy đủ của bệnh nhân và sự phân mảnh, cũng như việc
+lan truyền thông tin (và thông tin sai lệch) trong hồ sơ bệnh án. Một cách tối ưu, sự hiện diện và đặc
+điểm của các đặc điểm chính của bệnh tật sẽ được củng cố bởi các góc nhìn bắt nguồn từ nhiều lần
+đánh giá. XÁC THỰC CÁC PHÁT HIỆN CHỦ QUAN VÀ KHÁCH QUAN
+Việc bóc tách từng lớp biểu hiện của bệnh nhân thường làm bộc lộ nhiều chiến lược đối phó thích
+ứng (và kém thích ứng). Một số chiến lược mang tính đặc ứng với tình trạng bệnh (ví dụ: tránh ánh
+nắng mặt trời ở một bệnh nhân mắc bệnh khô da sắc tố), trong khi những chiến lược khác được thúc
+đẩy bởi các yếu tố tâm lý xã hội và có thể trở thành những yếu tố thúc đẩy chính của kiểu hình. Tuy
+nhiên, điều quan trọng cần xem xét là các bệnh nhân được cho là mắc các rối loạn “chức năng” hoặc “dạng cơ thể” có thể có các căn bệnh tiềm ẩn chưa được nhận biết, ví dụ: các biến cố không do
+động kinh (cơn giả co giật) thường đi kèm với các biến cố động kinh thực sự đồng thời. Việc xem
+xét cẩn thận hiện tượng học lâm sàng và các phát hiện liên quan khi thăm khám thực thể cùng các
+điều tra bổ trợ có thể mang lại sự rõ ràng, khẳng định và chuyển hướng hiệu quả. Các bất thường
+lâm sàng, X-quang và xét nghiệm rõ rệt cung cấp các điểm khởi đầu cho việc tạo ra chẩn đoán phân
+biệt và có thể trở thành các dấu ấn sinh học hiệu quả về sự tiến triển của bệnh và đáp ứng với các
+can thiệp. Các chiến lược xét nghiệm và công nghệ mới Việc loại trừ một giả thuyết chẩn đoán trong quá
+khứ có thể dựa trên các xét nghiệm không còn là hiện đại nhất nữa. Ví dụ, các rối loạn bẩm sinh về
+glycosyl hóa (congenital disorders of glycosylation - CDG) trước đây được chẩn đoán bằng cách sử
+dụng phương pháp hội tụ đẳng điện transferrin. Sau đó người ta phát hiện ra rằng chẩn đoán nhiều
+loại CDG đòi hỏi các phương pháp tiếp cận khối phổ và phân tử. Đánh giá ban đầu một bệnh nhân
+mắc bệnh chưa được chẩn đoán nên bao gồm việc đánh giá lại logic chẩn đoán và dữ liệu được sử
+dụng trong việc ra quyết định trước đây. Khi không có các manh mối chẩn đoán cụ thể, việc sử
+dụng các công cụ sàng lọc phạm vi rộng có thể chứng minh là có lợi trong việc tạo ra các giả thuyết
+chẩn đoán có ý nghĩa (Bảng 505-3). Trong một số trường hợp, các lựa chọn xét nghiệm mới hơn có
+thể khó tiếp cận và/hoặc tốn kém. Xác suất tiền nghiệm của bệnh và các nguồn lực sẵn có sẽ là yếu
+tố quyết định liệu việc xét nghiệm chẩn đoán mới có thực tế hay không. Các phương pháp tiếp cận phân tử, bao gồm hệ gen học Tính sẵn có và sự đa dạng của các
+phương thức phân tử lâm sàng đã biến đổi việc xét nghiệm chẩn đoán trong nhiều bối cảnh. Những
+tiến bộ này phát sinh từ cả
+Bảng 505-3: Các xét nghiệm lâm sàng hiện có với tính hữu ích đáng chú ý đối với các trường
+hợp chưa được chẩn đoán
+## XÉT NGHIỆM KIỂU HÌNH ĐÍCH CƠ SỞ LÝ LUẬN
+Vi mảng đa hình đơn nucleotide và/hoặc bộ nhiễm sắc thể
+Các đặc điểm dị hình, suy giảm nhận
+thức, các rối loạn phát triển thần kinh
+Các bất thường cấu trúc hệ gen có thể
+bị bỏ sót bởi các xét nghiệm khác
+Giải trình tự toàn bộ vùng mã hóa hoặc
+toàn bộ hệ gen Bất kỳ bệnh chưa được chẩn đoán nào mang tính mạn tính và không rõ ràng
+do mắc phải
+Kiểm tra một phạm vi rộng các thực
+thể chẩn đoán có khả năng chưa được xem xét
+Các bệnh ứ đọng lysosome (LSD), các xét nghiệm phân tử hoặc enzym, acid
+hữu cơ niệu, glycosaminoglycan
+(GAG) niệu, oxysterol
+Các rối loạn thần kinh tiến triển, các
+rối loạn tâm thần Một số LSD có biểu hiện không đặc
+hiệu, và các trường hợp khởi phát ở
+người trưởng thành thường bị bỏ sót
+Rối loạn bẩm sinh về glycosyl hóa, khối phổ Apo CIII và N-glycan Các rối loạn khởi phát ở trẻ em, suy
+giảm nhận thức, các kiểu hình thần
+kinh
+Nhóm lớn các rối loạn; các kiểu hình
+đối với nhiều bệnh vẫn đang được mô
+tả đặc điểm
+Các rối loạn sinh hóa, amoniac, polyol
+huyết thanh, purine và pyrimidine niệu, acid amin huyết tương, acid béo
+chuỗi rất dài
+Các kiểu hình thần kinh, đặc biệt với
+diễn tiến tăng giảm thất thường, ảnh
+hưởng chọn lọc đến ngôn ngữ, hoặc
+bệnh nhân với chế độ ăn bất thường tự
+chọn Các rối loạn chuyển hóa có thể có các
+triệu chứng không đặc hiệu, và các
+trường hợp khởi phát ở người trưởng
+thành thường bị bỏ sót
+Giải trình tự ty thể và các nghiên cứu
+suy giảm ty thể; sàng lọc sinh hóa với
+lactate huyết thanh, pyruvate máu, acid
+amin huyết tương, và GDF-15
+Các rối loạn phức tạp đa hệ thống với
+các triệu chứng thần kinh chuyển hóa, nội tiết, và tiêu hóa, rối loạn chức năng
+cơ, và diễn tiến tăng giảm thất thường
+hoặc tiến triển Nhóm lớn các rối loạn với phạm vi
+biểu hiện rộng; hiệu suất được cải
+thiện bằng các nghiên cứu trên mô bị
+ảnh hưởng (ví dụ: gan hoặc cơ)
+Các nghiên cứu dịch não tủy (CSF)
+bao gồm acid amin (AA), lactate, pterin, methyltetrahydrofolate
+(MTHF), hoặc các nghiên cứu dòng
+chảy CSF đặc biệt
+Các khiếm khuyết tổng hợp chất dẫn
+truyền thần kinh ở bệnh nhân có bệnh
+não/rối loạn vận động dao động không
+giải thích được hoặc bệnh nhân có các
+hội chứng viêm thần kinh không điển
+hình
+Các mô hình của hồ sơ chỉ ra những
+thiếu hụt enzym cụ thể trong tổng hợp
+chất dẫn truyền thần kinh hoặc mô tả
+đặc điểm của các hồ sơ miễn dịch độc nhất của các bệnh viêm hệ thần kinh
+trung ương
+phạm vi xét nghiệm, chẳng hạn như giải trình tự trên toàn bộ vùng mã hóa, toàn bộ hệ gen, và hệ
+phiên mã (giải trình tự RNA [RNA-Seq]), và kiến thức y khoa mới, chẳng hạn như các liên kết gen- bệnh mới và mạng lưới tương tác phân tử (y học mạng lưới). Các công cụ sàng lọc bổ sung, chẳng
+hạn như chuyển hóa học, cho thấy nhiều hứa hẹn trong chẩn đoán, đặc biệt khi kết hợp với dữ liệu
+giải trình tự để tạo ra một bức tranh đầy đủ hơn về các biểu hiện bệnh. Việc xem xét đồng thời
+nhiều loại dữ liệu có thể cung cấp một phương tiện để ghi nhận các bằng chứng chồng chéo và củng
+cố lẫn nhau, với tiềm năng cung cấp thông tin cho cả các phương pháp tiếp cận chẩn đoán dựa trên
+giả thuyết và không định kiến. XÉT NGHIỆM PHÂN TỬ DỰA TRÊN GIẢ THUYẾT Xét nghiệm dựa trên giả thuyết ngụ ý
+rằng một tập hợp xác định các rối loạn di truyền (hoặc có khả năng di truyền) là động lực chính cho
+xét nghiệm. Việc lựa chọn một bảng gen giải trình tự có hướng đích, lý tưởng nhất là được tăng
+cường khả năng phát hiện biến thể cấu trúc, có thể cho phép cải thiện độ nhạy, chi phí thấp hơn và ít
+phát hiện không liên quan (thứ phát) hơn so với các nghiên cứu giải trình tự toàn bộ exome hoặc
+genome. Trong bối cảnh đánh giá ban đầu bệnh chưa được chẩn đoán, các bảng giải trình tự trước
+đây có thể không bao gồm các gen mới được phát hiện gần đây. Xét nghiệm với một bảng được cập
+nhật hoặc giải trình tự có hướng đích một gen mới hơn là một lựa chọn cần xem xét. Trong một số
+trường hợp, các bảng giải trình tự được tạo ra bằng cách báo cáo chọn lọc các gen liên quan bên
+trong một bộ dữ liệu exome. Trong những trường hợp như vậy, có thể mở rộng các phân tích sang
+các gen mới quan tâm mà không cần giải trình tự bổ sung. XÉT NGHIỆM PHÂN TỬ KHÔNG ĐỊNH KIẾN Xét nghiệm không định kiến thường sử dụng
+dữ liệu từ một nền tảng xét nghiệm rộng, chẳng hạn như giải trình tự exome hoặc genome, và xem
+xét tất cả các chẩn đoán có thể phát hiện được, ngay cả những chẩn đoán có xác suất tiền nghiệm
+thấp. Phương pháp tiếp cận này cũng có thể tạo ra các giả thuyết cho các liên kết gen-bệnh tiềm
+năng mới. Phân tích dữ liệu giải trình tự thường bao gồm một cuộc tìm kiếm không giới hạn trên
+toàn bộ không gian bộ gen hoặc vùng exome của con người. Các biến thể trình tự DNA có liên quan
+y học tiềm tàng được xác định trước tiên bởi các đặc điểm tin sinh học, bao gồm mối liên quan đã
+biết với bệnh tật, tầm quan trọng dự đoán đối với chức năng protein, mức độ bảo tồn giữa các loài, tần số quần thể, và một danh sách đang phát triển gồm các yếu tố chức năng hoặc liên quan khác. Danh sách các biến thể ứng viên sau đó phải trải qua sự đánh giá của chuyên gia. Việc diễn giải kết
+quả xét nghiệm trong bối cảnh này bị ảnh hưởng lớn bởi cả sự đầy đủ của giao tiếp giữa các nhóm
+lâm sàng và nhóm xét nghiệm cũng như nội dung thông tin của các nguồn dữ liệu được sử dụng để
+chú giải cho từng biến thể trong số hàng nghìn biến thể được tạo ra trong quá trình giải trình tự. Đang có sự gia tăng nhanh chóng các nền tảng xét nghiệm và công cụ phân tích mới với tiềm năng
+đóng góp vào việc giải quyết các bệnh chưa được chẩn đoán, nhưng việc đánh giá tính hữu ích rộng
+rãi của chúng vẫn còn là một thách thức. Trong khi chờ đợi sự xác thực mang tính hệ thống và các
+tiêu chuẩn thực hành, các kỹ thuật mới có thể được xem xét trong các trường hợp đặc biệt nơi một
+giả thuyết chẩn đoán phù hợp chặt chẽ với loại dữ liệu được tạo ra bởi một chiến lược xét nghiệm
+cụ thể (Bảng 505-4). ĐÁNH GIÁ LẠI ĐỊNH KỲ
+Nền tảng cho việc chăm sóc một bệnh nhân trong tình trạng bệnh chưa được chẩn đoán là một kế
+hoạch đánh giá lại định kỳ. Mạng lưới Bệnh Chưa được Chẩn đoán (Undiagnosed Diseases
+Network - UDN), một chương trình quốc gia kéo dài 10 năm do Viện Y tế Quốc gia tài trợ, đã được
+thiết kế đặc biệt để đánh giá các bệnh nhân chưa được chẩn đoán. Tỷ lệ chẩn đoán tổng thể của
+UDN, bao gồm cả việc đánh giá lại định kỳ những người tham gia ban đầu, được báo cáo là ~30%. Phát hiện này
+Bảng 505-4: Các chiến lược xét nghiệm mới nổi hoặc đặc biệt và các câu hỏi chẩn đoán liên
+quan
+## CHIẾN LƯỢC XÉT NGHIỆM CÂU HỎI CHẨN ĐOÁN LIÊN
+## QUAN
+SẴN CÓ TRÊN LÂM SÀNGᵃ Hệ phiên mã học, RNA-Seq Mức độ liên quan của các biến thể
+ghép nối, điều hòa và các biến thể
+không mã hóa khác; những thay đổi
+tương quan trong biểu hiện gen bên
+trong các con đường
+Có
+Chuyển hóa học Tạo giả thuyết thông qua các phương
+pháp tiếp cận không hướng đích, các
+thay đổi con đường tương quan, tương
+quan với các phát hiện phân tử
+Có
+Biểu sinh học Các bệnh đã biết hoặc nghi ngờ do methyl hóa hoặc các hiệu ứng nguồn
+gốc bố mẹ gây ra
+Có
+## CHIẾN LƯỢC XÉT NGHIỆM CÂU HỎI CHẨN ĐOÁN LIÊN
+## QUAN
+SẴN CÓ TRÊN LÂM SÀNGᵃ Lập hồ sơ phiên mã Tìm kiếm hồ sơ đặc thù đối với các
+tình trạng bệnh nhất định, ví dụ: các
+bảng gen cảm ứng interferon (dấu ấn
+interferon) trong một số rối loạn tự
+viêm nhất định
+Một số
+Xét nghiệm chuyên biệt, đặc hiệu theo
+bệnh
+Các bệnh liên quan đến prion, bệnh
+chuyển hóa, và nhiều xét nghiệm khác
+Một số
+Xác thực chức năng Các sinh vật mô hình, sinh học tế bào, và các phương pháp tiếp cận khác để xác thực mối liên quan gen-bệnh được
+giả thuyết
+Không
+Hệ gen học siêu vi Tìm kiếm các dấu vân tay phân tử của
+các sinh vật khác (ví dụ: các tác nhân
+truyền nhiễm) bên trong các mẫu bệnh
+phẩm của người
+Có
+Công nghệ giải trình tự đọc dài Độ phân giải chính xác của các vùng
+có độ phức tạp thấp của hệ gen người
+(các rối loạn giãn nở đoạn lặp) và các
+tái sắp xếp cấu trúc bộ gen phức tạp
+Không
+Giải trình tự sâu Độ phân giải chính xác của các mức độ
+khảm thấp
+Một số
+Lập bản đồ bộ gen quang học Cấu trúc nhiễm sắc thể độ phân giải
+cao
+Có
+ᵃCác xét nghiệm lâm sàng sẵn có thường là một tập hợp con nhỏ của các phương pháp tiếp cận sẵn
+có thông qua sự hợp tác nghiên cứu. Các dịch vụ xét nghiệm lâm sàng đang phát triển nhanh chóng
+và cần được đánh giá lại định kỳ. minh họa một thực tế là nhiều cá nhân bị ảnh hưởng vẫn ở trong tình trạng chưa được chẩn đoán
+trong một thời gian kéo dài. Đối với một nhân viên y tế, việc chăm sóc một bệnh nhân chưa được
+chẩn đoán bao gồm một chương trình chăm sóc triệu chứng, hỗ trợ liên quan đến chính tình trạng
+chưa được chẩn đoán, và các kế hoạch cho một chiến lược đánh giá lại thường xuyên nhằm tìm
+kiếm những hiểu biết mới về chẩn đoán bằng cách theo dõi quỹ đạo thời gian của nó. Việc đánh giá
+lại được hướng dẫn bởi kiến thức mới nổi trong lĩnh vực này, sự tiến triển của bệnh, và sự xuất hiện
+của các dấu hiệu và triệu chứng mới. Sự xuất hiện của một căn bệnh tương tự ở một anh chị em ruột
+hoặc họ hàng gần có thể cung cấp hiểu biết sâu sắc quan trọng. Giao tiếp với bệnh nhân là một
+thành phần thiết yếu. Nhiều cá nhân mắc bệnh chưa được chẩn đoán cho biết họ cảm thấy bị các
+nhân viên y tế bỏ rơi một khi các ý tưởng chẩn đoán ban đầu đã cạn kiệt. Bản thân các nhân viên y
+tế cũng có thể cảm thấy nản lòng khi không thể đưa ra một chẩn đoán. Việc thiết lập và thảo luận về
+một kế hoạch được xác định rõ ràng cho việc đánh giá lại và giao tiếp định kỳ có thể giúp củng cố
+mối quan hệ thầy thuốc-bệnh nhân và đặt ra những kỳ vọng hợp lý. Đánh giá lại chẩn đoán phân biệt Chìa khóa thành công cho một lần tái khám đánh giá lại theo kế
+hoạch là sự chuẩn bị. Danh sách vấn đề và chẩn đoán phân biệt cần phải trải qua sự xem xét cẩn
+thận, dựa trên bằng chứng. Các đặc điểm lâm sàng mới xuất hiện hoặc đã thoái lui có thể thêm vào
+hoặc loại bỏ các cân nhắc chẩn đoán. Thời gian trôi qua có thể dẫn đến sự xuất hiện của các biểu
+hiện kiểu hình mới rõ rệt đóng vai trò là những manh mối mới trong việc xây dựng một chẩn đoán
+xác định. Cần đặc biệt cân nhắc đến tác động của việc đạt đến tuổi trưởng thành và sự lão hóa. Việc
+xác lập một kiểu hình là tĩnh hay tiến triển có giá trị tiên lượng. Việc ghi chép cẩn thận cơ sở lý
+luận cho việc đưa vào hoặc loại trừ các rối loạn riêng lẻ sẽ tinh giản quy trình cho cả các lần đánh
+giá lại trong tương lai và nhu cầu hội chẩn chuyên gia. Sự phát triển đồng thời của các bệnh phổ
+biến cần được xem xét chu đáo như một thành phần có thể có của tình trạng bệnh nguyên phát chưa
+được chẩn đoán. Ví dụ, sự xuất hiện của đái tháo đường phụ thuộc insulin ở một bệnh nhân chưa
+được chẩn đoán có kiểu hình phức tạp có thể là một đặc điểm của bệnh lý đa nội tiết tự miễn hiếm
+gặp liên quan đến đột biến ở gen điều hòa tự miễn AIRE. Tài liệu y văn mới Cập nhật tài liệu y văn hiện tại là một hoạt động quan trọng và đầy thách thức
+đối với tất cả các nhân viên y tế khi khối lượng kiến thức y khoa tiếp tục tăng theo cấp số nhân. Đối
+với các bệnh chưa được chẩn đoán, các rối loạn mới được báo cáo và các liên kết gen-bệnh là một
+nguồn quan trọng giúp giải quyết chẩn đoán. Các công cụ tìm kiếm tài liệu như PubMed có thể
+được tăng cường bởi các nguồn tài nguyên trực tuyến kết nối các dấu hiệu và triệu chứng lâm sàng
+(kiểu hình) với các rối loạn. Ví dụ, việc sử dụng các thuật ngữ tìm kiếm “cardiomyopathy
+arthropathy diabetes hyperpigmentation” trên trang web Di truyền Mendel trực tuyến ở người
+(Online Mendelian Inheritance in Man - https://omim.org) tạo ra một danh sách các rối loạn bao
+gồm bệnh ứ sắt (hemochromatosis). Trong bối cảnh của một bệnh chưa được chẩn đoán, loại
+phương pháp tiếp cận dựa trên kiểu hình này có thể được sử dụng để tìm kiếm các ấn phẩm và rối
+loạn mới có liên quan. Các công cụ tự động hóa tìm kiếm tiếp tục được phát triển trong cả môi
+trường mã nguồn mở và thương mại. Sự thành công của các phương pháp tiếp cận này được gia
+tăng nhờ việc áp dụng lặp đi lặp lại, lý tưởng nhất là một phần của quá trình đánh giá lại định kỳ, chính thức đối với bệnh nhân chưa được chẩn đoán. HỆ GEN HỌC
+Việc sử dụng xét nghiệm y khoa dựa trên việc xác định trình tự và cấu trúc DNA (đôi khi được gọi
+là xét nghiệm phân tử) đã gia tăng nhanh chóng trong những năm gần đây. Một loạt các phương
+pháp tiếp cận đa dạng sẵn có cho bác sĩ lâm sàng, từ giải trình tự đơn gen đến giải trình tự toàn bộ
+exome hoặc genome. Giải trình tự RNA và lập bản đồ bộ gen quang học gần đây đã trở nên sẵn có
+dưới dạng các xét nghiệm lâm sàng. Nhiều bài tổng quan về chủ đề này đã có sẵn (xem Marwaha et
+al., 2022, trong “Đọc thêm”). Hội chẩn với các đồng nghiệp được đào tạo về di truyền học có thể
+hữu ích khi xây dựng một phương pháp tiếp cận xét nghiệm tối ưu. Trong một số trường hợp, các kết quả xét nghiệm di truyền có thể đã tồn tại trong hồ sơ bệnh án
+trong quá trình đánh giá ban đầu một bệnh nhân chưa được chẩn đoán. Điều này ngày càng đúng
+đối với các bệnh nhân trẻ tuổi hơn; giải trình tự exome và genome đang được sử dụng sớm hơn, và
+với tần suất ngày càng tăng, cho các thách thức chẩn đoán phức tạp. Việc phân tích lại dữ liệu
+exome và genome thu được trước đó nên bắt đầu bằng việc xem xét cả độ tuổi và chất lượng của
+nghiên cứu cũng như kiểu hình bệnh nhân được báo cáo tại thời điểm báo cáo nghiên cứu. Đối với
+các kết quả trình tự được tạo ra trong một phòng xét nghiệm lâm sàng, 8 một cuộc thảo luận giữa nhà cung cấp dịch vụ chăm sóc và giám đốc phòng xét nghiệm thường
+giải đáp được các câu hỏi quan trọng về các bước tiếp theo được khuyến cáo. Cuộc thảo luận nên đề
+cập đến việc các tiến bộ công nghệ đã ảnh hưởng như thế nào đến tính hữu ích của dữ liệu cũ hơn
+và liệu phòng xét nghiệm có cung cấp dịch vụ tái phân tích dữ liệu hay không. Ở mức tối thiểu, nhà
+cung cấp, phòng xét nghiệm thực hiện, hoặc một chuyên gia chuyên khoa sâu được xác định nên
+xem xét lại các biến thể DNA chưa rõ ý nghĩa đã được báo cáo trước đó có cân nhắc đến các báo
+cáo định kỳ về gen đang được đề cập. Các chiến lược tái phân tích nâng cao hơn đang xuất hiện và
+có thể được phòng xét nghiệm cung cấp. Một số phòng xét nghiệm cung cấp việc trả dữ liệu giải trình tự DNA thô cho bệnh nhân của họ
+theo yêu cầu. Tính hữu ích của dữ liệu thô thay đổi và phụ thuộc vào việc xác định các cộng tác
+viên tin sinh học sẵn sàng phân tích lại dữ liệu. Dữ liệu giải trình tự thu được như một phần của
+nghiên cứu có thể không phù hợp cho các mục đích chẩn đoán lâm sàng. Trong thực tế, dữ liệu giải
+trình tự thô và được tạo ra từ nghiên cứu hữu ích nhất khi có thể xác định được một nhà nghiên cứu
+cộng tác. Khi xem xét một xét nghiệm giải trình tự mới, việc đưa cha mẹ và anh chị em của người bệnh chỉ
+điểm (proband) vào có tiềm năng mang lại giá trị to lớn trong một số tình huống. Việc thảo luận về
+một phương pháp tiếp cận tối ưu với một đồng nghiệp chuyên gia hoặc phòng xét nghiệm được
+khuyến khích. HỆ PHƠI NHIỄM (EXPOSOME)
+Trong nhiều trường hợp, cần khai thác tiền sử phơi nhiễm nghề nghiệp và môi trường chi tiết. Một
+số kiểu hình bệnh hiếm gặp là dấu hiệu bệnh học đặc trưng (pathognomonic) của các phơi nhiễm
+chất độc cụ thể (ví dụ: u trung biểu mô và phơi nhiễm amiăng, ung thư biểu mô tuyến tế bào sáng
+của âm đạo và phơi nhiễm diethylstilbestrol [DES] trong tử cung, trứng cá do clo và phơi nhiễm
+hydrocarbon thơm bị halogen hóa). Tuy nhiên, phần lớn các trường hợp phơi nhiễm chất độc hóa
+học không tạo ra các kiểu hình duy nhất. Thay vào đó, các phơi nhiễm hóa chất hoạt động cùng với
+các yếu tố lối sống (ví dụ: hút thuốc, uống rượu, và tình trạng dinh dưỡng), tính nhạy cảm khác
+nhau của vật chủ (được xác định bởi tuổi, giới tính, các bệnh đồng mắc, di truyền học, v.v.), và các
+tác nhân gây căng thẳng không phải hóa học (ví dụ: căng thẳng tâm lý xã hội) để tạo ra (1) các bệnh
+lý y khoa phổ biến, dễ chẩn đoán (ví dụ: hen suyễn); (2) các kiểu hình bất thường hoặc không đặc
+hiệu (ví dụ: chứng bồn chồn kích động [erethism] và phơi nhiễm thủy ngân kim loại); hoặc (3) các
+biểu hiện không điển hình của các tình trạng bệnh lý vốn đã được đặc trưng hóa rõ ràng, ban đầu
+được coi là một bệnh chưa được chẩn đoán (ví dụ: hội chứng parkinson do mangan gây ra). Tính
+không đặc hiệu điển hình của nguy cơ bệnh tật do hóa chất gây ra càng phức tạp hơn do thiếu các
+dấu ấn sinh học phơi nhiễm đối với nhiều chất độc môi trường phổ biến (ví dụ: các hợp chất hữu cơ
+dễ bay hơi), thời gian bán hủy ngắn của một số chất gây ô nhiễm (ví dụ: asen), và khả năng có thời
+gian ủ bệnh kéo dài hàng thập kỷ giữa phơi nhiễm và khởi phát bệnh (ví dụ: sinh ung thư do hóa
+chất hoặc phơi nhiễm trong chế độ ăn uống với các yếu tố nguy cơ hóa sinh cụ thể đối với huyết
+khối xơ vữa). Ngoài ra, chúng ta đang sống trong thời đại mà các hóa chất mới được đưa vào các
+sản phẩm tiêu dùng và môi trường với tốc độ vượt xa khả năng xác định đặc tính độc tính của chúng
+ta. Trong bối cảnh này, một trong những công cụ mạnh mẽ nhất để xác định nguy cơ bệnh tật liên
+quan đến hóa chất là tiền sử phơi nhiễm có hệ thống. Mặc dù không có các công cụ tiêu chuẩn hóa
+cho mục đích này, đã có các hướng dẫn được công bố để thực hiện đánh giá phơi nhiễm (Goldman
+và Peters, 1981; xem phần “Đọc thêm” dưới đây). Những hướng dẫn này bao gồm phương pháp
+tiếp cận nhiều bước để đánh giá phơi nhiễm bao gồm tiền sử công việc; xem xét các phơi nhiễm tại
+nơi làm việc và tại nhà hoặc thông qua sở thích và giải trí; xác định bất kỳ mối quan hệ thời gian
+nào của các triệu chứng hoặc khởi phát bệnh với các hoạt động tại nơi làm việc, ở nhà, hoặc giải trí;
+và bảng câu hỏi tần suất thực phẩm. Nếu việc sàng lọc này xác định được một hoặc nhiều phơi
+nhiễm tiềm tàng đáng lo ngại liên quan đến các triệu chứng và kiểu hình của bệnh nhân, bước đánh
+giá thứ hai bao gồm việc khai thác tiền sử chi tiết hơn để xác định các tác nhân nghi ngờ cụ thể, các
+lựa chọn để đánh giá định lượng phơi nhiễm môi trường (ví dụ: lấy mẫu nước máy sinh hoạt, xem
+xét Bảng Dữ liệu An toàn Vật liệu [MSDSs] tại nơi làm việc) và theo dõi sinh học, cùng tính hợp lý
+về căn nguyên đối với ít nhất một số khía cạnh của kiểu hình bệnh nhân. Tuy nhiên, phương pháp tiếp cận truyền thống nhằm đánh giá phơi nhiễm bên ngoài tập trung được
+đề xuất ở trên không cung cấp một thước đo định lượng, tích hợp về tất cả các phơi nhiễm trong
+suốt cuộc đời, một đặc tính phơi nhiễm đặc biệt được quan tâm đối với nguy cơ mắc các bệnh mạn
+tính như ung thư hoặc huyết khối xơ vữa. Hệ phơi nhiễm (exposome) đã được đề xuất như một
+phương tiện đầy hứa hẹn để nắm bắt toàn bộ sự phơi nhiễm của con người trong suốt cuộc đời
+(tương tự như toàn bộ phơi nhiễm di truyền được đánh giá thông qua các phân tích hệ gen), bao
+gồm không chỉ các phơi nhiễm hóa học bên ngoài hoặc chế độ ăn uống/hệ thực phẩm (foodome)
+(Barabasi và cộng sự, 2020; xem phần “Đọc thêm” dưới đây) mà còn cả các ảnh hưởng bên trong
+(ví dụ: chuyển hóa, nội tiết tố, hệ vi sinh vật) và các yếu tố tâm lý xã hội. Tuy nhiên, các kỹ thuật đo
+lường hệ phơi nhiễm đang ở giai đoạn phát triển tương đối sớm, bị hạn chế bởi sự biến thiên đáng
+kể trong trải nghiệm phơi nhiễm của con người, và vẫn chưa được thiết kế để nắm bắt các sự kết
+hợp phức tạp thường gặp trong các bối cảnh phơi nhiễm môi trường hoặc nghề nghiệp (Peters và
+cộng sự, 2012; Wild, 2012; Brunekreef 2013; Barabasi và cộng sự, 2020; xem phần “Đọc thêm” dưới đây). Tuy nhiên, yếu tố quan trọng này trong việc đánh giá bệnh nhân mắc bệnh chưa được
+chẩn đoán đang phát triển nhanh chóng và hứa hẹn sẽ trở thành một phần chính thức hơn trong đánh
+giá nhiều bệnh nhân mắc bệnh chưa được chẩn đoán. THAM GIA VÀO CÁC PHƯƠNG PHÁP TIẾP CẬN NGHIÊN CỨU
+## (ENGAGEMENT OF RESEARCH APPROACHES)
+Thiết lập một sự hợp tác nghiên cứu cho một bệnh nhân mắc bệnh chưa được chẩn đoán có thể vừa
+là thách thức vừa mang lại nhiều phần thưởng. Các nguồn lực về thời gian và công sức có khả năng
+hạn chế phương pháp tiếp cận này ở một nhóm bệnh nhân có biểu hiện lâm sàng đặc biệt thuyết
+phục và có giả thuyết mạnh mẽ về nguyên nhân gây bệnh. Quá trình này phải bao gồm giao tiếp
+sớm và chi tiết với bệnh nhân. Một số phương pháp tiếp cận có thể được xem xét. Y học bệnh chưa
+được chẩn đoán, như một trọng tâm nghiên cứu chuyên sâu, đầu tư và cơ sở hạ tầng, đã gia tăng
+nhanh chóng trên toàn thế giới trong thập kỷ qua, với nhiều trung tâm cung cấp hỗ trợ đánh giá các
+cá nhân và gia đình đủ điều kiện. Tận dụng sự tương đồng về kiểu hình và kiểu gen (Leveraging Phenotypic and Genotypic
+Similarities)
+Đối với một bệnh nhân mắc bệnh hiếm gặp hoặc chưa được chẩn đoán và có các đặc điểm biểu hiện
+rõ rệt, việc tìm kiếm những cá nhân bị ảnh hưởng tương tự sẽ mang lại những lợi ích đáng kể. Điều
+này có thể khuyến khích nghiên cứu, cung cấp một cộng đồng cho các bệnh nhân bị ảnh hưởng, và
+cải thiện cơ hội tìm thấy những điểm tương đồng trong cơ chế sinh bệnh và các chiến lược điều trị. Tập hợp kiểu hình cũng có thể cho phép bệnh nhân kết nối với các tập đoàn liên minh đầu tư vào
+các biểu hiện y khoa liên quan. Các ví dụ bao gồm các tổ chức chuyên nghiên cứu các bệnh liên
+quan như loạn dưỡng chất trắng, các rối loạn tự viêm, và thậm chí cả các bệnh chưa được chẩn đoán;
+NORD, Tổ chức Quốc gia về Rối loạn Hiếm gặp (rarediseases.org), có thể là một điểm khởi đầu
+hữu ích. Văn phòng Nghiên cứu Bệnh Hiếm gặp thuộc Trung tâm Quốc gia về Thúc đẩy Khoa học
+Tịnh tiến hỗ trợ các liên minh thuộc chương trình Mạng lưới Nghiên cứu Lâm sàng Bệnh Hiếm gặp. Việc xây dựng các đoàn hệ bệnh nhân cũng có thể dựa trên các cơ chế hoặc con đường sinh học cụ
+thể, ví dụ, Quỹ Bệnh Ty thể Thống nhất. Chia sẻ dữ liệu (Data Sharing)
+Sự gia tăng của công nghệ giải trình tự DNA và sự tạo ra sau đó của nhiều biến thể DNA chưa rõ ý
+nghĩa lâm sàng đã thúc đẩy việc tạo ra các nguồn tài nguyên chia sẻ dữ liệu được thiết kế đặc biệt
+để khớp các trường hợp tương tự do các bác sĩ lâm sàng và nhà nghiên cứu trên khắp thế giới gửi
+lên. Ví dụ, một báo cáo exome lâm sàng có thể xác định các biến thể trong một gen có mối quan hệ
+tiềm tàng nhưng chưa được chứng minh với bệnh cảnh ban đầu của bệnh nhân. Bác sĩ lâm sàng có
+thể nhập tên gen vào cơ sở dữ liệu đối sánh gen, và nếu cùng một tên gen đã được nhập bởi một
+người gửi khác, cơ sở dữ liệu sẽ gắn cờ khớp và gửi thông tin liên hệ cho cả hai người gửi. Thủ tục
+đối sánh có tiềm năng xác định các trường hợp bổ sung của một tình trạng cực hiếm hoặc mới được
+mô tả, trong khi tránh chia sẻ thông tin sức khỏe cá nhân của bệnh nhân. Các chi tiết bổ sung của
+phương pháp tiếp cận này liên quan đến việc đưa vào các đặc điểm kiểu hình, việc nhập dữ liệu bởi
+các gia đình, và các chi tiết cụ thể của các biến thể trình tự. Các hệ thống ví dụ bao gồm
+GeneMatcher (cơ sở dữ liệu đông đúc nhất đối với các đệ trình đơn gen) và DECIPHER (bổ sung
+thêm tiện ích mở rộng cho các biến thể cấu trúc lớn hơn). Như một minh họa cho việc sử dụng
+chúng tại thời điểm xuất bản chương này, GeneMatcher có các đệ trình đơn gen cho gần 70% tổng
+số các gen mã hóa protein đã biết. Hợp tác (Collaboration)
+Hợp tác xung quanh các bệnh nhân mắc bệnh chưa được chẩn đoán có thể diễn ra dưới nhiều hình
+thức. Các nghiên cứu tập trung vào các tình trạng bệnh lý liên quan đôi khi có thể được xác định
+bằng cách sử dụng trang web https://clinicaltrials.gov, nơi liệt kê nhiều nghiên cứu lâm sàng của
+Hoa Kỳ và ngoài Hoa Kỳ. Các cơ sở dữ liệu thông tin lâm sàng (ví dụ: cuốn sách giáo khoa này, GeneReviews) có thể được sử dụng để xác định các chuyên gia về lĩnh vực chuyên môn cho các
+tình trạng liên quan. Các
+chuyên gia như vậy có thể được truy vấn về các nghiên cứu đang diễn ra. Trong một số trường hợp, sự sẵn sàng làm việc với các gia đình đồng ý cung cấp mẫu bệnh phẩm sinh học có thể mở ra những
+con đường hợp tác bổ sung.
+### Hình 505-1: Tiếp cận bệnh nhân mắc bệnh chưa được chẩn đoán.
+[c505_01]
+ Nhãn trong sơ đồ: Không có chẩn đoán sau khi đánh giá toàn diện (No diagnosis after
+comprehensive evaluation) / Chăm sóc triệu chứng, xem xét các điều trị theo kinh nghiệm
+(Symptomatic care, consider empiric treatments) / Đánh giá tham vấn (Consultative assessment)
+/ Đánh giá lặp lại (Iterative assessment) / Xem xét toàn diện và tái đánh giá bằng chứng cho các
+kết luận trước đó (Comprehensive review and re-evaluation of evidence for prior conclusions) /
+Xem lại các hồ sơ, dấu hiệu, triệu chứng mới và tiền sử môi trường (Review new records, signs, symptoms, and environmental history) / Xét nghiệm để xác thực các kết quả then chốt và đánh
+giá các giả thuyết chẩn đoán mới (Testing to validate key results and evaluate new diagnostic
+hypotheses) / Xem xét y văn mới và tính sẵn có của các chiến lược xét nghiệm mới hoặc cập
+nhật (Consider new literature and availability of new or updated testing strategies) / Xem xét
+các xét nghiệm tạo giả thuyết bao gồm giải trình tự hệ gen (Consider hypothesis-generating tests
+including genomic sequencing) / Định hình lại chẩn đoán phân biệt (Reformulate differential
+diagnosis) / CHẨN ĐOÁN? (DIAGNOSIS?) / Có (Yes) / Không (No) / Ghi chép lập luận và
+bằng chứng hỗ trợ (Document reasoning and supporting evidence) / Xem xét hợp tác để khám
+phá các giả thuyết (Consider collaboration to explore hypotheses) / Làm việc với bệnh nhân để
+xác định kế hoạch theo dõi cụ thể (Work with patient to define concrete follow-up plan) (xem sơ
+đồ gốc)
+## THÁCH THỨC (CHALLENGES)
+Khả năng mang chuyển dữ liệu (Data Portability)
+Việc thu thập bệnh phẩm, dữ liệu, và hồ sơ cho một bệnh nhân chưa được chẩn đoán mạn tính có
+thể tốn nhiều thời gian và đầy thách thức. Các gia đình có thể bị tính phí để có được bản sao của các
+nghiên cứu cũ 3. Mặc dù các tiến bộ liên tục trong việc tiếp cận hồ sơ đang diễn ra, các gia đình nên
+được khuyến khích thu thập và duy trì một bộ hồ sơ bệnh án cập nhật. Những hồ sơ này nên bao
+gồm bản sao các ghi chú hội chẩn, kết quả xét nghiệm ban đầu, và các nghiên cứu chẩn đoán hình
+ảnh (phần sau tốt nhất là ở dạng điện tử). Những bộ hồ sơ này rất hữu ích cho việc hội chẩn, ý kiến
+chuyên môn thứ hai, và sự chuyển tiếp giữa các nhà cung cấp dịch vụ chăm sóc ban đầu. Quản lý hành vi bệnh tật, kỳ vọng và các biểu hiện thứ phát (Managing Illness Behaviors, Expectations, and Secondary Manifestations)
+Bệnh nhân mắc các bệnh chưa được chẩn đoán có thể biểu hiện ở bất kỳ giai đoạn nào của quá trình
+đau buồn. Việc đối phó với sự không chắc chắn, mất đi khả năng, công việc, các mối quan hệ, quyền tự chủ, và an ninh tài chính làm trầm trọng thêm biểu hiện nguyên phát của bệnh. Bệnh nhân
+có thể có nhiều kỳ vọng về những lợi ích có thể có của việc đạt được chẩn đoán, bao gồm cả liệu
+pháp điều trị thành công. Bệnh nhân trong độ tuổi sinh sản có thể thấy rằng sự không chắc chắn lớn
+nhất của họ xoay quanh khả năng di truyền tiềm tàng của rối loạn, những ảnh hưởng của nó đối với
+các quyết định sinh sản trong tương lai, và nguy cơ tiềm ẩn mà nó có thể gây ra cho con cái và
+những người thân còn sống của họ. Những yếu tố này có thể gây tàn tật tương đương hoặc nhiều
+hơn bản thân căn bệnh ban đầu và đòi hỏi một phương pháp tiếp cận cá thể hóa và đa chuyên khoa. KẾT LUẬN (CONCLUSION)
+Các bệnh chưa được chẩn đoán mạn tính đặt ra một thách thức phức tạp cho bệnh nhân, các nhà
+cung cấp dịch vụ y tế, và toàn xã hội. Việc phát triển một kế hoạch toàn diện để đánh giá, đánh giá
+lại, và hỗ trợ đòi hỏi một sự đầu tư đáng kể về thời gian và công sức (Hình 505-1). Đạt được một chẩn đoán chính xác sẽ loại bỏ ít nhất một mức độ không chắc chắn và cho phép tư
+vấn, trị liệu, nguồn lực, sự tham gia của cộng đồng, và các cơ hội vận động chính sách đặc hiệu theo
+bệnh mà thông thường những bệnh nhân chưa được chẩn đoán không có được. Tài liệu tham khảo (References — giữ nguyên văn)
+Barabasi AL et al: The unmapped chemical complexity of our diet. Nat Food 1:33, 2020. Brunekreef B: Commentary: Exposure science, the exposome, and public health. Environ Mol Mutagen 54:596, 2013. Goldman RH, Peters JM: The occupational and environmental health history. JAMA 246:2831, 1981. Lee CE et al: Rare genetic diseases: Nature’s experiments on human development. iScience 23:101123, 2020. Marwaha S et al: A guide for the diagnosis of rare and un-diagnosed disease: Beyond the exome. Genome Med 14:23, 2022. Peters A et al: Understanding the link between environmental exposures and health: Does the exposome promise too much? J
+Epidemiol Community Health 66:103, 2012. Splinter K et al: Effect of genetic diagnosis on patients with previously undiagnosed disease. N Engl J Med 379:2131, 2018. Wild CP: The exposome: From concept to utility. Review. Int J Epidemiol 41:24, 2012. This page intenti onally left blank

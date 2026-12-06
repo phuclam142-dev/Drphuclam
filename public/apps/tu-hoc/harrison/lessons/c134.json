@@ -1,0 +1,98 @@
+{
+ "ch": 134,
+ "section": 5,
+ "title_vi": "Nhiễm trùng da, cơ và mô mềm",
+ "title_en": "Infections of the Skin, Muscles, and Soft Tissues",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết đặc điểm lâm sàng của một số nhiễm trùng da đặc hiệu (bệnh tay-chân-miệng do Coxsackie A16, tổn thương da trong dịch hạch).",
+  "Hiểu giới hạn độ nhạy của cấy dịch chọc hút/sinh thiết mô viêm mô tế bào và tần suất đồng thời hoại tử cơ trong viêm cân hoại tử."
+ ],
+ "read": [
+  {
+   "t": "Nhiễm trùng da, cơ và mô mềm có biểu hiện rất đa dạng theo cấu trúc giải phẫu tổn thương. Ví dụ điển hình ở trẻ em là virus Coxsackie A16 gây mụn nước đặc trưng ở bàn tay, bàn chân và miệng. Trong bệnh dịch hạch, bên cạnh hạch bẹn sưng to (bubo) là biểu hiện da chính, các vết loét có mảng hoại tử khô, sẩn hoặc mụn mủ xuất hiện ở khoảng 25% số ca."
+  },
+  {
+   "t": "Trong thực hành chẩn đoán viêm mô tế bào, ngay cả khi chọc hút bằng kim ở bờ tiến triển hoặc sinh thiết bấm chính mô viêm mô tế bào, kết quả cấy chỉ dương tính trong 20% số ca (kết quả âm tính lên tới ~80% số ca). Đối với các thể nặng đe dọa tính mạng, chẩn đoán sớm có thể khó khăn khi đau hoặc sốt không rõ nguyên nhân là triệu chứng ban đầu duy nhất; đáng chú ý, hoại tử cơ xảy ra đồng thời với viêm cân hoại tử trong ~50% số ca."
+  }
+ ],
+ "points": [
+  {
+   "q": "Độ nhạy của xét nghiệm cấy khi chọc hút bằng kim ở bờ tiến triển hoặc sinh thiết bấm mô viêm mô tế bào là bao nhiêu?",
+   "a": "Cấy chỉ dương tính trong 20% số ca (tỷ lệ kết quả âm tính vào khoảng 80% số ca)."
+  },
+  {
+   "q": "Tần suất xuất hiện đồng thời hoại tử cơ ở bệnh nhân bị viêm cân hoại tử là bao nhiêu?",
+   "a": "Hoại tử cơ xảy ra đồng thời với viêm cân hoại tử trong khoảng 50% số ca."
+  },
+  {
+   "q": "Ngoài hạch bẹn sưng to (bubo), tỷ lệ xuất hiện các tổn thương da khác trong bệnh dịch hạch và tác nhân gây mụn nước tay-chân-miệng là gì?",
+   "a": "Các vết loét có mảng hoại tử khô, sẩn hoặc mụn mủ hiện diện ở 25% số ca dịch hạch; virus Coxsackie A16 gây mụn nước đặc trưng ở bàn tay, bàn chân và miệng trẻ em."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khi chọc hút bằng kim ở bờ tiến triển hoặc sinh thiết bấm chính mô viêm mô tế bào, tỷ lệ cấy dương tính đạt khoảng bao nhiêu?",
+   "o": [
+    "75%",
+    "50%",
+    "20%",
+    "95%"
+   ],
+   "a": 2,
+   "e": "Ngay cả khi chọc hút bằng kim ở bờ tiến triển hoặc sinh thiết bấm chính mô viêm mô tế bào, cấy chỉ dương tính trong 20% số ca.",
+   "ev": "Ngay cả khi chọc hút bằng kim ở bờ tiến triển hoặc sinh thiết bấm chính mô viêm mô tế bào, cấy chỉ dương tính trong 20% số ca."
+  },
+  {
+   "q": "Trong viêm cân hoại tử, tình trạng hoại tử cơ xảy ra đồng thời với tỷ lệ khoảng bao nhiêu phần trăm số ca?",
+   "o": [
+    "~50%",
+    "~25%",
+    "~10%",
+    "~90%"
+   ],
+   "a": 0,
+   "e": "Hoại tử cơ xảy ra đồng thời với viêm cân hoại tử trong khoảng 50% số ca.",
+   "ev": "Hoại tử cơ xảy ra đồng thời với viêm cân hoại tử trong ~50% số ca."
+  },
+  {
+   "q": "Virus nào gây mụn nước đặc trưng ở bàn tay, bàn chân và miệng của trẻ em?",
+   "o": [
+    "Cytomegalovirus",
+    "Virus Coxsackie A16",
+    "Parvovirus B19",
+    "Virus Epstein-Barr"
+   ],
+   "a": 1,
+   "e": "Virus Coxsackie A16 gây mụn nước đặc trưng ở bàn tay, bàn chân và miệng của trẻ em.",
+   "ev": "Virus Coxsackie A16 gây mụn nước đặc trưng ở bàn tay, bàn chân và miệng của trẻ em."
+  },
+  {
+   "q": "Trong bệnh dịch hạch, ngoài hạch bẹn sưng to (bubo), các vết loét có mảng hoại tử khô, sẩn hoặc mụn mủ xuất hiện ở tỷ lệ bao nhiêu?",
+   "o": [
+    "25% số ca",
+    "5% số ca",
+    "60% số ca",
+    "85% số ca"
+   ],
+   "a": 0,
+   "e": "Mặc dù hạch bẹn sưng to (bubo) là biểu hiện da chính, các vết loét có mảng hoại tử khô, sẩn hoặc mụn mủ hiện diện ở 25% số ca.",
+   "ev": "Mặc dù hạch bẹn sưng to (bubo) là biểu hiện da chính của bệnh dịch hạch, các vết loét có mảng hoại tử khô, sẩn hoặc mụn mủ cũng hiện diện ở 25% số ca."
+  },
+  {
+   "q": "Biểu hiện ban đầu nào có thể khiến việc chẩn đoán sớm nhiễm trùng mô mềm nặng trở nên khó khăn?",
+   "o": [
+    "Phát ban dạng mề đay toàn thân kèm ngứa dữ dội",
+    "Tổn thương mảng da hoại tử đen lan rộng ngay từ giờ đầu tiên",
+    "Ban đỏ cánh bướm đối xứng hai gò má",
+    "Đau hoặc sốt không rõ nguyên nhân là biểu hiện ban đầu duy nhất"
+   ],
+   "a": 3,
+   "e": "Chẩn đoán sớm có thể khó khăn khi đau hoặc sốt không rõ nguyên nhân là biểu hiện ban đầu duy nhất.",
+   "ev": "Chẩn đoán sớm có thể khó khăn khi đau hoặc sốt không rõ nguyên nhân là biểu hiện ban đầu duy nhất."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,109 @@
+{
+ "ch": 474,
+ "section": 15,
+ "title_vi": "Biến đổi khí hậu và bệnh truyền nhiễm",
+ "title_en": "Climate Change and Infectious Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Giải thích cơ chế khí hậu ấm lên (tăng 6–7,5% hơi nước mỗi 1°C) làm thay đổi phân bố và tốc độ sao chép của mầm bệnh và véc-tơ truyền bệnh.",
+  "Nêu ví dụ về ảnh hưởng nhiệt độ lên virus sốt xuất huyết dengue và khả năng dự báo dịch sốt Thung lũng Rift theo El Niño.",
+  "Đánh giá nguy cơ ngập lụt ven biển (300 triệu người năm 2050), di dân và bùng phát dịch bệnh."
+ ],
+ "read": [
+  {
+   "t": "Biến đổi khí hậu, chu trình nước và nước biển dâng"
+  },
+  {
+   "t": "Ảnh hưởng nhiệt độ lên véc-tơ truyền bệnh (Dengue, Sốt Thung lũng Rift)"
+  },
+  {
+   "t": "Hạn hán, di dân và dịch bệnh tại trại tị nạn"
+  },
+  {
+   "t": "Mô hình dự báo dịch bệnh dựa trên khí hậu"
+  }
+ ],
+ "points": [
+  {
+   "q": "Mỗi 1°C ấm lên ở tầng khí quyển thấp làm không khí giữ thêm bao nhiêu hơi nước?",
+   "a": "6–7,5% hơi nước mỗi độ Celsius, làm gia tăng mưa cực đoan, lũ lụt và hạn hán."
+  },
+  {
+   "q": "Ảnh hưởng của nhiệt độ lên thời gian sao chép virus sốt xuất huyết dengue?",
+   "a": "Ở >32–35°C virus sao chép trong vòng 7 ngày; ở 30°C mất ≥12 ngày; ở 26°C sự sao chép không xảy ra đáng tin cậy."
+  },
+  {
+   "q": "Ứng dụng dự báo dịch sốt Thung lũng Rift dựa trên hiện tượng El Niño?",
+   "a": "Các đợt bùng phát sốt Thung lũng Rift ở Đông Phi (2006–2007) đã được dự báo chính xác trước 2–6 tuần dựa vào theo dõi El Niño."
+  },
+  {
+   "q": "Ước tính số người sống gần bờ biển có nguy cơ ngập lụt vào năm 2050?",
+   "a": "Ước tính 300 triệu người trên toàn thế giới nếu không nâng cấp đê điều."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong mô hình nghiên cứu sốt xuất huyết dengue nêu ở Chương 474, nhiệt độ môi trường ảnh hưởng đến tốc độ sao chép của virus như thế nào?",
+   "o": [
+    "Virus sao chép nhanh nhất ở 0°C",
+    "Nhiệt độ càng cao virus càng ngừng sao chép",
+    "Ở >32–35°C sao chép trong 7 ngày, ở 30°C mất ≥12 ngày, và ở 26°C không sao chép đáng tin cậy",
+    "Nhiệt độ không ảnh hưởng đến chu kỳ virus"
+   ],
+   "a": 2,
+   "e": "Nhiệt độ cao rút ngắn thời gian ủ bệnh ngoại sinh của virus dengue (>32–35°C chỉ mất 7 ngày so với ≥12 ngày ở 30°C).",
+   "ev": "sự sao chép virus có thể xảy ra trong vòng 7 ngày với nhiệt độ >32–35°C; ở 30°C, sự sao chép mất ≥12 ngày; và sự sao chép không xảy ra đáng tin cậy ở 26°C."
+  },
+  {
+   "q": "Mỗi 1°C ấm lên ở tầng khí quyển thấp làm không khí có khả năng chứa thêm bao nhiêu phần trăm hơi nước, thúc đẩy mưa bão cực đoan và ngập lụt?",
+   "o": [
+    "6–7,5%",
+    "0,1%",
+    "50%",
+    "100%"
+   ],
+   "a": 0,
+   "e": "Không khí giữ thêm 6–7,5% hơi nước cho mỗi 1°C ấm lên, làm tăng cường độ mưa cực đoan và nguy cơ dịch bệnh lây qua nước.",
+   "ev": "không khí chứa thêm 6–7,5% hơi nước mỗi độ (Celsius) ấm lên ở tầng khí quyển thấp hơn."
+  },
+  {
+   "q": "Trong mùa El Niño 2006–2007 tại Đông Phi, việc theo dõi dữ liệu khí hậu đã giúp dự báo chính xác các đợt bùng phát dịch bệnh nào trước 2–6 tuần?",
+   "o": [
+    "Sốt Thung lũng Rift (Rift Valley fever)",
+    "Bệnh đậu mùa",
+    "Bệnh phong",
+    "Bệnh dại"
+   ],
+   "a": 0,
+   "e": "Các vụ bùng phát sốt Thung lũng Rift ở Somalia, Kenya và Tanzania đã được dự báo trước 2–6 tuần nhờ theo dõi El Niño.",
+   "ev": "Trong mùa El Niño 2006–2007, ví dụ, các vụ bùng phát sốt Thung lũng Rift đã được dự báo chính xác 2–6 tuần trước khi xảy ra các vụ dịch"
+  },
+  {
+   "q": "Nếu không có các nâng cấp đê điều bảo vệ, ước tính có khoảng bao nhiêu triệu người sống gần bờ biển trên toàn thế giới có nguy cơ bị ngập lụt vào năm 2050?",
+   "o": [
+    "5 triệu người",
+    "300 triệu người",
+    "2 tỷ người",
+    "500 nghìn người"
+   ],
+   "a": 1,
+   "e": "Ước tính 300 triệu người sống gần bờ biển có nguy cơ ngập lụt vào năm 2050 do nước biển dâng, sụt lún và xói mòn.",
+   "ev": "ước tính 300 triệu người sống gần bờ biển trên toàn thế giới sẽ có nguy cơ bị ngập lụt vào năm 2050"
+  },
+  {
+   "q": "Hạn hán nghiêm trọng (như đợt hạn hán năm 2011 ở Đông Phi) làm gia tăng gánh nặng bệnh truyền nhiễm gián tiếp qua cơ chế nào?",
+   "o": [
+    "Làm tăng miễn dịch cộng đồng",
+    "Làm muỗi truyền sốt rét tuyệt chủng ngay lập tức",
+    "Tiêu diệt toàn bộ vi khuẩn tả",
+    "Gây mất an ninh lương thực, nạn đói và di dân đông đúc vào các trại tị nạn chật chội, thiếu vệ sinh"
+   ],
+   "a": 3,
+   "e": "Hạn hán gây đói nghèo và di dân lớn (1 triệu người tị nạn ở Somalia 2011), tạo điều kiện bùng phát dịch bệnh ở các trại tị nạn.",
+   "ev": "Một đợt hạn hán nghiêm trọng năm 2011 ở Đông Phi có thể đã kích động nạn đói ở Somalia dẫn đến 1 triệu người tị nạn; tỷ lệ tử vong đạt 7,4/10.000 tại một số trại tị nạn."
+  }
+ ],
+ "imgq": []
+}

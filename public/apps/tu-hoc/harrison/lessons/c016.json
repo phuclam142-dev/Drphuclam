@@ -1,0 +1,102 @@
+{
+ "ch": 16,
+ "section": 2,
+ "title_vi": "Đau bụng",
+ "title_en": "Abdominal Pain",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Thực hiện tiếp cận có hệ thống bệnh sử, khám thực thể nhẹ nhàng và theo dõi lặp lại trong đánh giá đau bụng cấp và mạn tính.",
+  "Phân biệt các nguyên nhân đau bụng thường gặp, đau quy chiếu từ lồng ngực, nguyên nhân chuyển hóa và rối loạn chức năng (IBS)."
+ ],
+ "read": [
+  {
+   "t": "Chẩn đoán đau bụng cấp đòi hỏi khai thác bệnh sử chi tiết và thăm khám thực thể tỉ mỉ để phân biệt các tình trạng cần can thiệp khẩn cấp với bệnh cảnh xử trí nội khoa tối ưu; thuật ngữ 'bụng cấp' hay 'bụng ngoại khoa' không được chấp nhận vì dễ gây sai lệch. Các nguyên nhân nhập viện thường gặp nhất gồm đau bụng không đặc hiệu, viêm ruột thừa cấp, đau nguồn gốc tiết niệu và tắc ruột. Vị trí đau giúp thu hẹp chẩn đoán phân biệt, nhưng trình tự thời gian của các triệu chứng trong bệnh sử thường còn quan trọng hơn vị trí đau."
+  },
+  {
+   "t": "Khi thăm khám bụng, động tác nhẹ nhàng là nguyên tắc sống còn: một khi bệnh nhân viêm phúc mạc bị khám thô bạo, bác sĩ khám sau gần như không thể đánh giá chính xác nữa. Không được trì hoãn thuốc giảm đau gây nghiện hay giảm đau thông thường để chờ chẩn đoán vì giảm đau đầy đủ hầu như không làm lu mờ chẩn đoán; đôi khi cần theo dõi có chủ đích trong vài giờ và khám lặp lại. Ngoài bệnh lý tại ổ bụng, luôn phải tầm soát các bệnh lồng ngực giả bụng cấp (nhồi máu cơ tim, nhồi máu phổi, viêm phổi, viêm màng ngoài tim, bệnh thực quản), nguyên nhân chuyển hóa (tăng ure máu, đái tháo đường), tụ máu bao cơ thẳng bụng (liên quan thuốc chống đông) và hội chứng ruột kích thích (IBS) ở đau bụng mạn."
+  }
+ ],
+ "points": [
+  {
+   "q": "Vì sao không nên trì hoãn thuốc giảm đau ở bệnh nhân đau bụng cấp đang chờ chẩn đoán?",
+   "a": "Không được trì hoãn thuốc giảm đau gây nghiện hay giảm đau thông thường để chờ chẩn đoán hoặc kế hoạch điều trị xác định, vì giảm đau đầy đủ hầu như không làm lu mờ chẩn đoán."
+  },
+  {
+   "q": "Yếu tố nào trong bệnh sử và nguyên tắc nào khi khám bụng có giá trị quyết định nhất?",
+   "a": "Trình tự thời gian của các triệu chứng trong bệnh sử thường còn quan trọng hơn vị trí đau; khi khám bụng phải nhẹ nhàng và tỉ mỉ vì nếu khám thô bạo bệnh nhân viêm phúc mạc thì người khám sau gần như không thể đánh giá chính xác nữa."
+  },
+  {
+   "q": "Những bệnh lý lồng ngực nào hay giả bệnh cảnh đau bụng cấp cần chủ động tầm soát?",
+   "a": "Nhồi máu cơ tim, nhồi máu phổi, viêm phổi, viêm màng ngoài tim và bệnh thực quản là những bệnh lồng ngực thường giả bụng cấp nhất; thăm hỏi và khám có hệ thống thường cung cấp đủ manh mối chẩn đoán."
+  },
+  {
+   "q": "Đặc điểm gợi ý tụ máu bao cơ thẳng bụng và thắt nghẹt mạch máu mạc treo là gì?",
+   "a": "Tụ máu bao cơ thẳng bụng thường liên quan điều trị thuốc chống đông và có thể sờ thấy khối ở vùng bụng dưới; thắt nghẹt mạch máu mạc treo có thể gây đau lan ra vùng thắt lưng dưới do co kéo rễ mạc treo."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong xử trí ban đầu bệnh nhân đau bụng cấp chưa có chẩn đoán xác định, thái độ đúng về thuốc giảm đau là gì?",
+   "o": [
+    "Không trì hoãn thuốc giảm đau vì giảm đau đầy đủ hầu như không làm lu mờ chẩn đoán",
+    "Chỉ được dùng giảm đau sau khi có kết quả chụp cắt lớp vi tính ổ bụng",
+    "Tuyệt đối tránh mọi thuốc giảm đau cho tới khi hội chẩn ngoại khoa xong",
+    "Chỉ dùng thuốc giảm đau khi bệnh nhân không có dấu hiệu viêm phúc mạc"
+   ],
+   "a": 0,
+   "e": "Không được trì hoãn thuốc giảm đau gây nghiện hay giảm đau thông thường để chờ chẩn đoán hay kế hoạch điều trị xác định, vì giảm đau đầy đủ hầu như không làm lu mờ chẩn đoán.",
+   "ev": "Không được trì hoãn thuốc giảm đau gây nghiện hay giảm đau thông thường để chờ chẩn đoán hay kế hoạch điều trị xác định, vì giảm đau đầy đủ hầu như không làm lu mờ chẩn đoán."
+  },
+  {
+   "q": "Phát biểu nào sau đây ĐÚNG về tiếp cận chẩn đoán bệnh nhân đau bụng?",
+   "o": [
+    "Đau bụng mạn tính thường dễ xác lập chẩn đoán hơn đau bụng cấp tính",
+    "Thuật ngữ 'bụng ngoại khoa' giúp định hướng xử trí chính xác và được khuyến khích sử dụng",
+    "Xét nghiệm cận lâm sàng thường tự nó xác lập được chẩn đoán xác định",
+    "Trình tự thời gian của các triệu chứng thường còn quan trọng hơn vị trí đau"
+   ],
+   "a": 3,
+   "e": "Trình tự thời gian của các triệu chứng thường quan trọng hơn vị trí đau; thuật ngữ 'bụng cấp' hay 'bụng ngoại khoa' không được chấp nhận; xét nghiệm hiếm khi tự xác lập chẩn đoán; đau bụng cấp thường dễ chẩn đoán hơn đau mạn.",
+   "ev": "Vị trí đau giúp thu hẹp chẩn đoán phân biệt (Bảng 16-3), song trình tự thời gian của các triệu chứng trong bệnh sử thường còn quan trọng hơn vị trí đau."
+  },
+  {
+   "q": "Bệnh nhân đang điều trị thuốc chống đông xuất hiện đau bụng và sờ thấy một khối ở vùng bụng dưới gợi ý bệnh cảnh tương đối hiếm gặp nào?",
+   "o": [
+    "Tụ máu bao cơ thẳng bụng",
+    "Viêm tụy cấp thể hoại tử",
+    "Cơn đau bụng do tăng ure máu",
+    "Hội chứng ruột kích thích"
+   ],
+   "a": 0,
+   "e": "Tụ máu bao cơ thẳng bụng hiện hay gặp nhất liên quan điều trị thuốc chống đông và có thể sờ thấy khối ở vùng bụng dưới.",
+   "ev": "Trong trường hợp tương đối hiếm gặp như tụ máu bao cơ thẳng bụng — hiện hay gặp nhất liên quan điều trị thuốc chống đông — có thể sờ thấy khối ở vùng bụng dưới."
+  },
+  {
+   "q": "Hậu quả chính của việc thăm khám thô bạo một bệnh nhân bị viêm phúc mạc là gì?",
+   "o": [
+    "Làm tăng nguy cơ tụ máu bao cơ thẳng bụng",
+    "Làm mất giá trị của siêu âm và xét nghiệm máu",
+    "Làm cho bác sĩ khám sau gần như không thể đánh giá chính xác nữa",
+    "Gây thắt nghẹt mạch máu mạc treo thứ phát"
+   ],
+   "a": 2,
+   "e": "Lượng thông tin thu được tỷ lệ thuận với sự nhẹ nhàng và tỉ mỉ của người khám: khám thô bạo bệnh nhân viêm phúc mạc khiến người khám sau gần như không thể đánh giá chính xác.",
+   "ev": "Lượng thông tin thu được tỷ lệ thuận với sự nhẹ nhàng và tỉ mỉ của người khám: một khi bệnh nhân viêm phúc mạc bị thăm khám thô bạo, bác sĩ khám sau gần như không thể đánh giá chính xác nữa."
+  },
+  {
+   "q": "Nhóm nguyên nhân nào sau đây KHÔNG nằm trong bốn nguyên nhân nhập viện thường gặp nhất vì đau bụng được nêu trong bài?",
+   "o": [
+    "Đau bụng không đặc hiệu",
+    "Tụ máu bao cơ thẳng bụng",
+    "Đau nguồn gốc tiết niệu và tắc ruột",
+    "Viêm ruột thừa cấp"
+   ],
+   "a": 1,
+   "e": "Bốn nguyên nhân nhập viện thường gặp nhất gồm đau bụng không đặc hiệu, viêm ruột thừa cấp, đau nguồn gốc tiết niệu và tắc ruột; tụ máu bao cơ thẳng bụng tương đối hiếm gặp.",
+   "ev": "Các nguyên nhân thường gặp nhất khi nhập viện là đau bụng không đặc hiệu, viêm ruột thừa cấp, đau nguồn gốc tiết niệu và tắc ruột."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,102 @@
+{
+ "ch": 461,
+ "section": 13,
+ "title_vi": "Viêm não tủy cơ / Hội chứng mệt mỏi mạn tính",
+ "title_en": "Myalgic Encephalomyelitis/Chronic Fatigue Syndrome",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được dịch tễ học của ME/CFS (nữ gấp 3–4 lần nam, ≥80% ca bệnh chưa được chẩn đoán, ~10% tiếp tục bệnh ≥6 tháng sau một số đợt nhiễm trùng).",
+  "Hiểu nguyên tắc điều trị triệu chứng an toàn ở bệnh nhân ME/CFS (khởi đầu liều thấp hơn thông thường, tăng chậm, tránh biện pháp độc hại/đắt đỏ và theo dõi định kỳ)."
+ ],
+ "read": [
+  {
+   "t": "Viêm não tủy cơ/hội chứng mệt mỏi mạn tính (ME/CFS) là bệnh lý mạn tính đa hệ thống gây suy giảm chức năng kéo dài, phổ biến ở phụ nữ nhiều gấp 3–4 lần nam giới. Dù chưa có xét nghiệm đơn giản và không có dấu ấn sinh học nào đủ nhất quán để chẩn đoán, các nghiên cứu cho thấy ≥80% người đáp ứng tiêu chuẩn ME/CFS vẫn chưa được nhân viên y tế chẩn đoán."
+  },
+  {
+   "t": "Sau một số đợt nhiễm trùng nhất định, dù đa số hồi phục nhưng ~10% vẫn tiếp tục bệnh trong ≥6 tháng. Bệnh nhân ME/CFS nhạy cảm hơn với thuốc so với dân số chung, nên mọi thuốc đều phải khởi đầu ở liều thấp hơn thông thường và tăng liều từ từ, đồng thời định hướng tránh các liệu pháp độc hại, đắt đỏ hoặc vô lý."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ giới tính và thực trạng chẩn đoán của bệnh lý ME/CFS hiện nay như thế nào?",
+   "a": "ME/CFS phổ biến ở phụ nữ gấp 3–4 lần nam giới; các nghiên cứu chỉ ra ≥80% người đáp ứng tiêu chuẩn ME/CFS vẫn chưa được nhân viên y tế chẩn đoán."
+  },
+  {
+   "q": "Tỷ lệ người tiếp tục kéo dài tình trạng bệnh ≥6 tháng sau các đợt nhiễm trùng khởi phát tiềm năng là bao nhiêu?",
+   "a": "Khoảng ~10% những người bị nhiễm vẫn tiếp tục bị bệnh trong ≥6 tháng."
+  },
+  {
+   "q": "Nguyên tắc kê đơn thuốc ở bệnh nhân ME/CFS là gì và vì sao?",
+   "a": "Bất kỳ loại thuốc nào cũng nên bắt đầu ở liều thấp hơn thông thường và tăng liều từ từ, vì bệnh nhân ME/CFS nhạy cảm hơn với thuốc so với dân số chung."
+  },
+  {
+   "q": "Vai trò của bác sĩ trong theo dõi và tư vấn phương thức điều trị cho bệnh nhân ME/CFS?",
+   "a": "Định hướng bệnh nhân tránh xa các phương thức điều trị độc hại, đắt đỏ hoặc vô lý, đồng thời đánh giá lại định kỳ theo lịch để điều chỉnh điều trị và phát hiện bệnh lý xen kẽ."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo các nghiên cứu dịch tễ, tỷ lệ người đáp ứng tiêu chuẩn chẩn đoán ME/CFS nhưng vẫn chưa được nhân viên y tế chẩn đoán là bao nhiêu?",
+   "o": [
+    "Khoảng 10%",
+    "Khoảng 25%",
+    "Khoảng 50%",
+    "≥80%"
+   ],
+   "a": 3,
+   "e": "Các nghiên cứu chỉ ra rằng ≥80% những người đáp ứng các tiêu chuẩn của ME/CFS vẫn chưa được chẩn đoán bởi một nhân viên y tế.",
+   "ev": "Tuy nhiên, các nghiên cứu chỉ ra rằng ≥80% những người đáp ứng các tiêu chuẩn của ME/CFS vẫn chưa được chẩn đoán bởi một nhân viên y tế."
+  },
+  {
+   "q": "Tỷ lệ mắc ME/CFS giữa nữ giới và nam giới có đặc điểm gì?",
+   "o": [
+    "Phổ biến ở phụ nữ nhiều gấp 3 đến 4 lần so với nam giới",
+    "Phổ biến ở nam giới gấp 5 lần nữ giới",
+    "Tỷ lệ ngang nhau ở hai giới",
+    "Chỉ xảy ra ở trẻ em nam"
+   ],
+   "a": 0,
+   "e": "ME/CFS phổ biến ở phụ nữ nhiều gấp 3 đến 4 lần so với nam giới.",
+   "ev": "ME/CFS phổ biến ở phụ nữ nhiều gấp 3 đến 4 lần (three to four times) so với nam giới."
+  },
+  {
+   "q": "Sau một số đợt nhiễm trùng cấp tính, khoảng bao nhiêu phần trăm người bệnh vẫn tiếp tục bị bệnh kéo dài trong ≥6 tháng?",
+   "o": [
+    "~10%",
+    "~0,5%",
+    "~45%",
+    "~80%"
+   ],
+   "a": 0,
+   "e": "Dù hồi phục sau các đợt nhiễm trùng là quy luật chung, ~10% những người bị nhiễm vẫn tiếp tục bị bệnh trong ≥6 tháng.",
+   "ev": "Mặc dù hồi phục sau các đợt nhiễm trùng này là quy luật chung, ~10% những người bị nhiễm vẫn tiếp tục bị bệnh trong ≥6 tháng (≥6 months)."
+  },
+  {
+   "q": "Khi sử dụng thuốc điều trị triệu chứng cho bệnh nhân ME/CFS, nguyên tắc liều lượng nào được khuyến cáo?",
+   "o": [
+    "Dùng ngay liều tấn công tối đa để nhanh cắt triệu chứng",
+    "Luôn phối hợp ít nhất 4 thuốc ngay từ đầu",
+    "Bắt đầu ở liều thấp hơn thông thường và chỉ tăng liều từ từ",
+    "Chỉ dùng thuốc khi có xét nghiệm máu khẳng định ME/CFS"
+   ],
+   "a": 2,
+   "e": "Bệnh nhân ME/CFS nhạy cảm hơn với thuốc so với dân số chung, nên mọi thuốc đều nên bắt đầu ở liều thấp hơn thông thường và tăng liều từ từ.",
+   "ev": "Bất kỳ loại thuốc nào cũng nên được bắt đầu ở liều thấp hơn thông thường và chỉ tăng liều từ từ. Bệnh nhân ME/CFS được ghi nhận là nhạy cảm hơn với thuốc so với dân số chung"
+  },
+  {
+   "q": "Nhận định nào đúng về xét nghiệm cận lâm sàng chẩn đoán xác định ME/CFS?",
+   "o": [
+    "Chẩn đoán xác định dựa vào một xét nghiệm máu đơn giản duy nhất",
+    "Không có phát hiện cận lâm sàng nào đủ nhất quán để dùng cho chẩn đoán; cần đánh giá bởi bác sĩ lâm sàng có kinh nghiệm",
+    "Định lượng AQP4-IgG dương tính ở 90% bệnh nhân",
+    "Chẩn đoán bằng tăng acid béo chuỗi rất dài huyết tương"
+   ],
+   "a": 1,
+   "e": "Chưa có xét nghiệm chẩn đoán đơn giản hoặc phát hiện nào đủ nhất quán để chẩn đoán ME/CFS; cần đánh giá bởi bác sĩ lâm sàng có kinh nghiệm.",
+   "ev": "Khi chưa có một xét nghiệm chẩn đoán đơn giản, việc đánh giá bởi một bác sĩ lâm sàng có kinh nghiệm là cần thiết để xác định ca bệnh."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,102 @@
+{
+ "ch": 189,
+ "section": 5,
+ "title_vi": "Bệnh xoắn khuẩn vàng da",
+ "title_en": "Leptospirosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày gánh nặng toàn cầu, các yếu tố phơi nhiễm nước ngọt và phổ lâm sàng của bệnh xoắn khuẩn vàng da.",
+  "Nắm được diễn biến tự nhiên của thể nhẹ, xử trí biến chứng hạ huyết áp kèm hoại tử ống thận cấp và nguyên tắc chẩn đoán lâm sàng."
+ ],
+ "read": [
+  {
+   "t": "Bệnh xoắn khuẩn vàng da (leptospirosis) là bệnh lây truyền từ động vật sang người do các loài Leptospira gây bệnh gây ra, với gánh nặng toàn cầu khoảng 1 triệu ca bệnh nặng mỗi năm và tỷ lệ tử vong trung bình gần 10%. Phổ biểu hiện lâm sàng rất rộng, từ nhiễm trùng không triệu chứng đến thể tối cấp gây tử vong. Các hoạt động giải trí nước ngọt như chèo xuồng, lướt ván buồm, bơi lội và lướt ván nước là yếu tố nguy cơ phơi nhiễm quan trọng; dữ liệu GeoSentinel (1997–2016) trên 180 du khách trở về ghi nhận 74% là nam giới."
+  },
+  {
+   "t": "Ở thể nhẹ, diễn biến tự nhiên thường tự hồi phục trong 7–10 ngày dù một số trường hợp có triệu chứng kéo dài. Trong thể nặng, hạ huyết áp thường liên quan đến hoại tử ống thận cấp, thiểu niệu hoặc vô niệu, đòi hỏi hồi sức dịch tích cực và đôi khi cần thuốc vận mạch. Chẩn đoán lâm sàng nên dựa trên tiền sử phơi nhiễm phù hợp kết hợp với bất kỳ biểu hiện đa dạng nào của bệnh."
+  }
+ ],
+ "points": [
+  {
+   "q": "Gánh nặng ca bệnh nặng hàng năm và tỷ lệ tử vong trung bình của bệnh xoắn khuẩn vàng da trên toàn cầu là bao nhiêu?",
+   "a": "Có ~1 triệu ca bệnh nặng xảy ra mỗi năm, với tỷ lệ tử vong trung bình gần 10%."
+  },
+  {
+   "q": "Những hoạt động giải trí nào làm tăng nguy cơ nhiễm Leptospira và tỷ lệ giới tính ở du khách mắc bệnh theo GeoSentinel là gì?",
+   "a": "Các hoạt động nước ngọt như chèo xuồng, lướt ván buồm, bơi lội và lướt ván nước; trong 180 du khách trở về theo dữ liệu GeoSentinel (1997–2016), chủ yếu là nam giới (74%)."
+  },
+  {
+   "q": "Thời gian tự hồi phục của bệnh xoắn khuẩn vàng da thể nhẹ và xử trí biến chứng hạ huyết áp kèm tổn thương thận là gì?",
+   "a": "Thể nhẹ thường tự hồi phục trong 7–10 ngày; hạ huyết áp liên quan hoại tử ống thận cấp, thiểu niệu hoặc vô niệu đòi hỏi hồi sức dịch và đôi khi dùng thuốc vận mạch."
+  },
+  {
+   "q": "Chẩn đoán lâm sàng bệnh xoắn khuẩn vàng da dựa trên hai yếu tố nền tảng nào?",
+   "a": "Dựa trên tiền sử phơi nhiễm phù hợp kết hợp với bất kỳ biểu hiện đa dạng nào của bệnh."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ước tính toàn cầu hiện nay về số ca bệnh xoắn khuẩn vàng da thể nặng mỗi năm và tỷ lệ tử vong trung bình là bao nhiêu?",
+   "o": [
+    "~1 triệu ca/năm, tử vong gần 10%",
+    "~100.000 ca/năm, tử vong ~1%",
+    "~10 triệu ca/năm, tử vong ~30%",
+    "~50.000 ca/năm, tử vong ~50%"
+   ],
+   "a": 0,
+   "e": "Dữ liệu toàn cầu ước tính có khoảng ~1 triệu ca bệnh nặng mỗi năm với tỷ lệ tử vong trung bình gần 10%.",
+   "ev": "Thông tin hiện tại về bệnh xoắn khuẩn vàng da ở người trên toàn cầu có sự khác nhau nhưng chỉ ra rằng có ~1 triệu ca bệnh nặng xảy ra mỗi năm, với tỷ lệ tử vong trung bình gần 10%."
+  },
+  {
+   "q": "Trong dữ liệu từ Mạng lưới Giám sát Toàn cầu GeoSentinel (1997–2016) về 180 du khách trở về mắc bệnh xoắn khuẩn vàng da, nhóm nào chiếm đa số?",
+   "o": [
+    "Trẻ em dưới 5 tuổi (74%)",
+    "Nam giới (74%)",
+    "Phụ nữ mang thai (74%)",
+    "Người trên 75 tuổi (74%)"
+   ],
+   "a": 1,
+   "e": "Dữ liệu GeoSentinel mô tả 180 du khách trở về mắc bệnh từ 1/1997 đến 12/2016 ghi nhận chủ yếu là nam giới (74%).",
+   "ev": "Dữ liệu gần đây từ Mạng lưới Giám sát Toàn cầu GeoSentinel đã mô tả chi tiết 180 du khách trở về (chủ yếu là nam giới; 74%) mắc bệnh xoắn khuẩn vàng da từ tháng 1 năm 1997 đến tháng 12 năm 2016."
+  },
+  {
+   "q": "Diễn biến tự nhiên của bệnh xoắn khuẩn vàng da thể nhẹ thường tự hồi phục trong khoảng thời gian bao lâu?",
+   "o": [
+    "1–2 ngày",
+    "4–6 tuần",
+    "7–10 ngày",
+    "3–6 tháng"
+   ],
+   "a": 2,
+   "e": "Thể nhẹ thường tự hồi phục trong vòng 7–10 ngày, dù đôi khi các triệu chứng có thể kéo dài.",
+   "ev": "Diễn biến tự nhiên của bệnh xoắn khuẩn vàng da thể nhẹ thường tự hồi phục trong vòng 7–10 ngày, nhưng các triệu chứng kéo dài đã được ghi nhận."
+  },
+  {
+   "q": "Hạ huyết áp trong bệnh xoắn khuẩn vàng da nặng liên quan đến tình trạng thận nào và cần xử trí ra sao?",
+   "o": [
+    "Sỏi niệu quản cấp; chỉ cần dùng lợi tiểu quai",
+    "Hội chứng thận hư đơn thuần; dùng glucocorticoid liều cao",
+    "Viêm cầu thận mạn; chỉ cần hạn chế dịch tuyệt đối",
+    "Hoại tử ống thận cấp, thiểu niệu hoặc vô niệu; cần hồi sức dịch và đôi khi thuốc vận mạch"
+   ],
+   "a": 3,
+   "e": "Hạ huyết áp đi kèm hoại tử ống thận cấp, thiểu niệu hoặc vô niệu, đòi hỏi phải hồi sức dịch và đôi khi dùng thuốc vận mạch.",
+   "ev": "Hạ huyết áp liên quan đến hoại tử ống thận cấp, thiểu niệu hoặc vô niệu, đòi hỏi phải hồi sức dịch và đôi khi điều trị bằng thuốc vận mạch."
+  },
+  {
+   "q": "Các hoạt động nào dưới đây tạo nguy cơ cao phơi nhiễm Leptospira?",
+   "o": [
+    "Các hoạt động giải trí ở nước ngọt như chèo xuồng, lướt ván buồm, bơi lội và lướt ván nước",
+    "Tiếp xúc không khí khô vùng sa mạc",
+    "Ăn thịt nấu chín kỹ ở nhiệt độ cao",
+    "Ngủ trong phòng kín có điều hòa"
+   ],
+   "a": 0,
+   "e": "Các hoạt động giải trí ở nước ngọt (chèo xuồng, lướt ván buồm, bơi lội, lướt ván nước) khiến người tham gia có nguy cơ nhiễm bệnh.",
+   "ev": "Các hoạt động giải trí ở nước ngọt, như chèo xuồng, lướt ván buồm, bơi lội và lướt ván nước, khiến người tham gia có nguy cơ bị nhiễm bệnh."
+  }
+ ],
+ "imgq": []
+}

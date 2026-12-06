@@ -1,0 +1,98 @@
+{
+ "ch": 156,
+ "section": 5,
+ "title_vi": "Nhiễm trùng do Listeria monocytogenes",
+ "title_en": "Listeria monocytogenes Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Xác định các nhóm đối tượng nguy cơ cao mắc bệnh listeriosis xâm lấn và đặc điểm lây truyền sang thai nhi ở phụ nữ mang thai.",
+  "Nắm được tỷ lệ gây viêm màng não cộng đồng ở người lớn và tiên lượng tử vong của bệnh listeriosis thần kinh."
+ ],
+ "read": [
+  {
+   "t": "Listeria monocytogenes là vi sinh vật hoại sinh phân bố rộng rãi trong môi trường và là tác nhân gây bệnh nội bào kích thích đáp ứng miễn dịch qua trung gian tế bào mạnh mẽ. Các nhóm nguy cơ chính đối với bệnh lý xâm lấn bao gồm phụ nữ mang thai và trẻ sơ sinh của họ, người cao tuổi và những người suy giảm miễn dịch."
+  },
+  {
+   "t": "Phụ nữ mang thai là nhóm có nguy cơ nhiễm trùng cao nhất; họ hầu như luôn chỉ có triệu chứng giống cúm nhẹ nhưng có thể truyền nhiễm trùng qua nhau thai sang thai nhi (trong một nghiên cứu, 3% trong số 189 trẻ sinh sống đã tử vong). Ở người lớn, L. monocytogenes gây <5% số ca viêm màng não do vi khuẩn mắc phải tại cộng đồng, song tỷ lệ tử vong sau 3 tháng của bệnh listeriosis thần kinh đạt 30% trong một nghiên cứu đoàn hệ tại Pháp."
+  }
+ ],
+ "points": [
+  {
+   "q": "Những nhóm bệnh nhân nào có nguy cơ chính mắc bệnh listeriosis xâm lấn?",
+   "a": "Phụ nữ mang thai và trẻ sơ sinh của họ, người cao tuổi và những người suy giảm miễn dịch."
+  },
+  {
+   "q": "Biểu hiện lâm sàng điển hình ở phụ nữ mang thai nhiễm L. monocytogenes và hệ quả với thai nhi là gì?",
+   "a": "Phụ nữ mang thai hầu như luôn chỉ có các triệu chứng giống cúm nhẹ nhưng truyền nhiễm trùng sang thai nhi qua nhau thai; bệnh listeriosis thần kinh và tử vong hiếm gặp ở thai phụ không có yếu tố nguy cơ khác."
+  },
+  {
+   "q": "Tỷ lệ L. monocytogenes trong viêm màng não cộng đồng người lớn và tỷ lệ tử vong của thể thần kinh là bao nhiêu?",
+   "a": "Gây <5% số ca viêm màng não do vi khuẩn mắc phải tại cộng đồng ở người lớn; tỷ lệ tử vong sau 3 tháng đối với bệnh listeriosis thần kinh là 30% trong một nghiên cứu đoàn hệ tại Pháp."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nhóm đối tượng nào sau đây thuộc nhóm nguy cơ chính đối với bệnh listeriosis xâm lấn?",
+   "o": [
+    "Thanh niên khỏe mạnh tập thể thao cường độ cao",
+    "Phụ nữ mang thai và trẻ sơ sinh, người cao tuổi, người suy giảm miễn dịch",
+    "Trẻ em lứa tuổi tiểu học khỏe mạnh",
+    "Chỉ riêng người làm nghề nuôi ong"
+   ],
+   "a": 1,
+   "e": "Các nhóm nguy cơ chính đối với bệnh lý xâm lấn do L. monocytogenes là phụ nữ mang thai và trẻ sơ sinh của họ, người cao tuổi và người suy giảm miễn dịch.",
+   "ev": "Các nhóm nguy cơ chính đối với bệnh lý xâm lấn là phụ nữ mang thai và trẻ sơ sinh của họ, người cao tuổi và những người suy giảm miễn dịch."
+  },
+  {
+   "q": "Biểu hiện thường gặp ở người mẹ mang thai khi nhiễm L. monocytogenes là gì?",
+   "o": [
+    "Tỷ lệ cao tiến triển thành bệnh listeriosis thần kinh và tử vong mẹ",
+    "Thường khởi phát ngay bằng liệt mềm hướng xuống và suy hô hấp",
+    "Hầu như luôn chỉ có triệu chứng giống cúm nhẹ nhưng truyền nhiễm trùng qua nhau thai sang thai nhi",
+    "Chỉ gây viêm niệu đạo không triệu chứng và không qua được nhau thai"
+   ],
+   "a": 2,
+   "e": "Phụ nữ mang thai hầu như luôn chỉ có các triệu chứng giống cúm nhẹ nhưng truyền nhiễm trùng sang thai nhi qua nhau thai.",
+   "ev": "Nhóm có nguy cơ nhiễm trùng cao nhất là phụ nữ mang thai, những người hầu như luôn chỉ có các triệu chứng giống cúm nhẹ nhưng truyền nhiễm trùng sang thai nhi qua nhau thai."
+  },
+  {
+   "q": "L. monocytogenes chiếm tỷ lệ khoảng bao nhiêu trong số các ca viêm màng não do vi khuẩn mắc phải tại cộng đồng ở người lớn?",
+   "o": [
+    "<5%",
+    "25%",
+    "50%",
+    "75%"
+   ],
+   "a": 0,
+   "e": "Theo dữ liệu dịch tễ trong chương, L. monocytogenes gây ra <5% số ca viêm màng não do vi khuẩn mắc phải tại cộng đồng ở người lớn.",
+   "ev": "monocytogenes gây ra <5% số ca viêm màng não do vi khuẩn mắc phải tại cộng đồng ở người lớn."
+  },
+  {
+   "q": "Trong nghiên cứu đoàn hệ tại Pháp được trích dẫn, tỷ lệ tử vong sau 3 tháng đối với bệnh listeriosis thần kinh là bao nhiêu?",
+   "o": [
+    "30%",
+    "10%",
+    "3%",
+    "80%"
+   ],
+   "a": 0,
+   "e": "Tỷ lệ tử vong sau 3 tháng đối với bệnh listeriosis thần kinh là 30% trong nghiên cứu đoàn hệ tại Pháp.",
+   "ev": "Nhìn chung, tỷ lệ tử vong sau 3 tháng đối với bệnh listeriosis thần kinh là 30% trong một nghiên cứu đoàn hệ tại Pháp; tử vong có liên quan đến cùng các yếu tố nguy cơ như đã được ghi nhận đối với nhiễm khuẩn huyết."
+  },
+  {
+   "q": "Vì sao các chủng L. monocytogenes giảm độc lực biểu hiện kháng nguyên ngoại lai đang được thử nghiệm làm liệu pháp miễn dịch ung thư?",
+   "o": [
+    "Vì vi khuẩn này tiết độc tố làm tan khối u trực tiếp",
+    "Vì vi khuẩn này sản xuất kháng thể đơn dòng",
+    "Vì vi khuẩn này không xâm nhập vào bên trong tế bào vật chủ",
+    "Vì L. monocytogenes kích thích một đáp ứng miễn dịch qua trung gian tế bào mạnh mẽ"
+   ],
+   "a": 3,
+   "e": "L. monocytogenes kích thích đáp ứng miễn dịch qua trung gian tế bào mạnh mẽ, do đó các chủng giảm độc lực mang kháng nguyên ngoại lai đang được thử nghiệm trong liệu pháp miễn dịch ung thư.",
+   "ev": "monocytogenes kích thích một đáp ứng miễn dịch qua trung gian tế bào mạnh mẽ, các chủng giảm độc lực biểu hiện các kháng nguyên ngoại lai đang được thử nghiệm lâm sàng như một liệu pháp miễn dịch điều trị ung thư."
+  }
+ ],
+ "imgq": []
+}

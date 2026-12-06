@@ -1,0 +1,1054 @@
+# Chương 483: Liệu pháp gen và tế bào trong y học lâ
+Tư vấn di truyền là cần thiết sau khi sàng lọc, vì kiểu di truyền có thể là trội trên nhiễm sắc thể
+thường (autosomal dominant), độ thâm nhập của đột biến rất thay đổi, và kiểu hình có thể đa dạng
+ngay cả trong cùng một phả hệ. Những người hiến tế bào gốc tiềm năng trong gia đình phải được
+sàng lọc trước khi ghép để đảm bảo rằng họ không mang các đột biến. ĐIỀU TRỊ (TREATMENT)
+Bệnh lý Telomere (Telomere Disease)
+Bệnh nhân thiếu máu bất sản nặng do bệnh lý telomere có thể được ghép tế bào gốc tạo máu dị sinh
+(allogeneic hematopoietic stem cell transplant) khi có người hiến phù hợp. Tỷ lệ tử vong liên quan
+đến điều trị có thể tăng lên do các biến chứng ở phổi và gan, mà đối với các biến chứng này, các
+phác đồ điều hòa giảm cường độ (reduced-intensity conditioning regimens) tỏ ra có lợi. Ghép phổi cho xơ phổi là khả thi nhưng thường không được thực hiện do tình trạng giảm các dòng
+tế bào máu và các bệnh đồng mắc khác đi kèm. Bệnh nhân xơ phổi liên quan đến bệnh lý telomere
+có kết cục kém hơn sau ghép phổi và với các liệu pháp không ghép. Tương tự, không có phương
+pháp điều trị đặc hiệu nào cho tổn thương gan trong bệnh lý telomere; ghép gan đã được thực hiện
+trong một số trường hợp với kết cục tốt và không làm tăng quá mức tỷ lệ tử vong sau ghép đồng
+thời cải thiện tình trạng hô hấp. Bệnh nhân mắc bệnh lý telomere nên được khuyên tránh các độc
+chất (bụi kim loại, busulfan, amiodarone), bức xạ ion hóa, khói thuốc lá và rượu, vì những yếu tố
+này có thể gây hại. Liệu pháp điều trị lâu dài bằng các androgen có thể làm giảm bớt sự tiêu hao telomere và thậm chí
+làm kéo dài độ dài telomere bạch cầu ở người. Trong các thử nghiệm nghiên cứu, danazol và
+nandrolone đã cải thiện các chỉ số công thức máu ở bệnh nhân suy tủy và làm giảm nhu cầu truyền
+máu. Tài liệu tham khảo (References — giữ nguyên văn)
+Blackburn EH et al: Human telomere biology: A contributory and interactive factor in aging, disease risks, and protection. Science 350:1193, 2015. Calado RT, Young NS: Telomere diseases. N Engl J Med 361:2353, 2009. Carvalho VS et al: Recent advances in understanding telomere diseases. Fac Rev 11:31, 2022. Clé DV et al: Effects of nandrolone decanoate on telomere length and clinical outcome in patients with telomeropathies: A prospective trial. Haematologica 108:1300, 2023. Collins J, Dokal I: Inherited bone marrow failure syndromes. Hematology 20:433, 2015. DeBoy EA et al: Familial clonal hematopoiesis in a long telomere syndrome. N Engl J Med 388:2422, 2023. Devine MS, Garcia CK: Genetic interstitial lung disease. Clin Chest Med 33:95, 2012. Gutierrez-Rodrigues F et al: Differential diagnosis of bone marrow failure syndromes guided by machine learning. Blood 141:2100, 2023. Townsley DM et al: Danazol treatment for telomere diseases. N Engl J Med 374:1922, 2016. Wang M et al: Liver disease and transplantation in telomere biology disorders: An international multicenter cohort. Hepatol Commun
+8:e0462, 2024. Chương 483: Liệu pháp gen và tế bào trong y học lâm sàng (Gene and
+Cell-Based Therapy in Clinical Medicine)
+Katherine A. High, Marcela V. Maus
+Liệu pháp gen (gene therapy) là một lĩnh vực điều trị mới mẻ, trong đó tác nhân hoạt tính là một
+trình tự axit nucleic chứ không phải một protein hay phân tử nhỏ. Là một trong những khái niệm
+mạnh mẽ nhất trong y học phân tử hiện đại, liệu pháp gen có tiềm năng giải quyết hàng loạt bệnh lý
+mà hiện tại chưa có phương pháp điều trị sẵn có nào. Do việc đưa DNA hoặc RNA trần vào tế bào
+là một quá trình kém hiệu quả, hầu hết các liệu pháp gen được thực hiện bằng cách sử dụng một
+vector, hay phương tiện vận chuyển gen (gene delivery vehicle), thường được biến đổi kỹ thuật từ
+các virus bằng cách xóa bỏ một phần hoặc toàn bộ bộ gen của virus và thay thế nó
+Bảng 483-1: Đặc điểm của các phương tiện vận chuyển gen thường dùng
+## ĐẶC ĐIỂM NỀN TẢNG VIRUS PHI VIRUS
+## RETROVIRUS/LENTIVIRUS ADENOVIRUS AAV HẠT NANO LIPID
+Bộ gen RNA DNA DNA RNA
+Yêu cầu phân chia
+tế bào
+Pha G1 Không Không Không
+Giới hạn đóng gói 8 kb 8–30 kb 5 kb 10 kb trở lên Đáp ứng miễn dịch
+với vector Rộng rãi Ít Ít
+Tích hợp vào bộ gen Có Kém Kém Có thể dùng để đóng
+gói RNA hoặc DNA
+Biểu hiện dài hạn Có Không Có Tạm thời đối với
+RNA
+Ưu điểm chính Chuyển gen bền vững trong
+các mô được tải nạp
+Rất hiệu quả trong
+việc tải nạp vào
+nhiều mô khác nhau Gây ít đáp ứng
+viêm, không gây
+bệnh
+RNA được biểu hiện
+tạm thời
+Nhược điểm chính Có thể gây sinh ung trong một
+số trường hợp; chỉ dùng ex
+vivo
+Vỏ capsid của virus
+gây đáp ứng miễn
+dịch mạnh
+Dung lượng đóng
+gói hạn chế
+Sinh miễn dịch; chủ
+yếu nhắm vào gan;
+quy trình sản xuất
+phức tạp
+bằng gen điều trị quan tâm dưới sự kiểm soát của một promoter thích hợp. Các phương tiện vận
+chuyển phi virus như hạt nano lipid ngày càng được sử dụng nhiều (Bảng 483-1). Do đó, các chiến
+lược liệu pháp gen có thể được mô tả theo ba yếu tố thiết yếu: (1) một phương tiện vận chuyển gen;
+(2) một gen cần được chuyển giao, đôi khi được gọi là gen chuyển (transgene); và (3) một tế bào
+đích có liên quan về mặt sinh lý mà DNA hoặc RNA được chuyển tới. Chuỗi các bước trong đó
+vector và DNA hoặc RNA được hiến tặng xâm nhập vào tế bào đích và biểu hiện gen chuyển được
+gọi là sự tải nạp (transduction). Quá trình vận chuyển gen có thể diễn ra in vivo, trong đó vector
+được tiêm trực tiếp vào người bệnh, hoặc, trong trường hợp tế bào tạo máu, gan, miễn dịch và một
+số tế bào đích khác, diễn ra ex vivo, với việc tách các tế bào đích ra khỏi người bệnh, sau đó đưa
+các tế bào tự thân đã biến đổi gen trở lại cho người bệnh sau khi thao tác trong phòng thí nghiệm. Cách tiếp cận sau kết hợp hiệu quả các kỹ thuật chuyển gen với các liệu pháp tế bào. Trong vài năm qua, liệu pháp gen cho các bệnh di truyền đã chuyển từ việc giải quyết các bệnh di
+truyền cực hiếm sang các bệnh phổ biến hơn bao gồm bệnh hồng cầu hình liềm và hemophilia. Tương tự như vậy, các tế bào T mang thụ thể kháng nguyên dạng khảm (CAR) đã mở rộng ra ngoài
+các bệnh ác tính huyết học để giải quyết các khối u đặc và bệnh tự miễn (hiện là các sản phẩm
+nghiên cứu). Các phương pháp tiếp cận điều trị đã mở rộng từ chuyển gen sang chỉnh sửa gen, và
+các liệu pháp dựa trên RNA đã phát triển nhanh chóng, một phần như một thành phần then chốt của
+chỉnh sửa gen dựa trên CRISPR (các RNA dẫn đường và mRNA mã hóa các enzym chỉnh sửa) và
+như tác nhân hoạt tính trong nhiều loại vắc-xin SARS-CoV-2. Chương này sẽ tập trung chủ yếu vào
+các liệu pháp đã được phê duyệt (Bảng 483-2), cùng một số thảo luận về các liệu pháp nghiên cứu
+đang trong giai đoạn phát triển muộn và các thử nghiệm trước đó có ý nghĩa then chốt đối với sự
+phát triển của lĩnh vực này. Các thử nghiệm lâm sàng về liệu pháp gen đã được tiến hành từ năm 1990; sản phẩm liệu pháp gen
+đầu tiên được cấp phép tại Hoa Kỳ hoặc Châu Âu đã được phê duyệt vào năm 2012 (xem bên dưới). Xét rằng liệu pháp gen qua trung gian vector được cho là một trong những liệu pháp phức tạp nhất
+từng được phát triển, thường bao gồm cả thành phần axit nucleic và protein, mốc thời gian từ thử
+nghiệm lâm sàng đầu tiên đến sản phẩm được cấp phép này rất đáng chú ý vì tương tự như mốc thời
+gian thấy ở các nhóm trị liệu mới khác, nghĩa là kháng thể đơn dòng hoặc ghép tủy xương. Hàng
+ngàn người hiện đã nhận được các sản phẩm được phê duyệt hoặc tham gia vào các nghiên cứu thử
+nghiệm chuyển gen. Các biến cố bất lợi tiềm tàng, được dự đoán dựa trên các nguyên lý cơ bản
+(Bảng 483-3), đã xảy ra nhưng hiếm gặp. Một số thử nghiệm ban đầu có đặc trưng là sự lạc quan
+quá mức và việc thiếu phê phán thích đáng đối với các nghiên cứu tiền lâm sàng trên động vật;
+ngoài ra, đôi khi người ta chưa nhận thức đầy đủ rằng các nghiên cứu trên động vật chỉ là chỉ dẫn
+một phần cho hồ sơ an toàn của sản phẩm ở người (ví dụ: trong bối cảnh đột biến do chèn đoạn
+hoặc đáp ứng miễn dịch của người đối với vector). Kinh nghiệm lâm sàng và nghiên cứu trong
+phòng thí nghiệm đã dẫn đến sự hiểu biết sâu sắc và đa chiều hơn về các nguy cơ thực tế (Bảng
+483-4) cũng như những lợi ích ngoạn mục của các liệu pháp mới này và việc lựa chọn các bệnh lý
+đích tinh vi hơn. Hiện tại, các liệu pháp gen đang được phát triển cho nhiều thực thể bệnh khác
+nhau. Các khía cạnh bệnh sử quan trọng cần được đánh giá khi thăm khám một bệnh nhân đã từng
+nhận một sản phẩm liệu pháp gen (hoặc tác nhân nghiên cứu) được tóm tắt trong Bảng 483-5. CHUYỂN GEN VÀ CHỈNH SỬA GEN ĐỐI VỚI CÁC BỆNH DI TRUYỀN
+Hầu hết các liệu pháp gen được phê duyệt cho các bệnh di truyền đều liên quan đến liệu pháp bổ
+sung gen. Gần đây, các sản phẩm chỉnh sửa gen đầu tiên, dành cho bệnh hồng cầu hình liềm và β￾thalassemia, đã được phê duyệt. Các chiến lược liệu pháp gen nhìn chung liên quan đến việc chuyển
+gen bị khiếm khuyết vào một tế bào đích có liên quan về mặt sinh lý. Tuy nhiên, các chiến lược
+khác cũng khả thi, bao gồm việc cung cấp một dạng cắt ngắn của gen có hoạt tính sinh học tương
+đương (ví dụ: gen mã hóa FVIII bị xóa miền B đối với hemophilia A hoặc microdystrophin đối với
+loạn dưỡng cơ Duchenne); cung cấp một gen đạt được hiệu quả sinh học tương tự thông qua một
+con đường thay thế (ví dụ: utrophin thay cho dystrophin đối với loạn dưỡng cơ Duchenne); hoặc
+điều hòa giảm một tác động có hại thông qua một RNA can thiệp nhỏ (small interfering RNA) hoặc
+RNA kẹp tóc ngắn (short hairpin RNA). Từ quan điểm điều trị, các liệu pháp gen đối với các bệnh
+di truyền rơi vào hai nhóm riêng biệt: (1) chúng có thể cung cấp phương pháp điều trị cho các bệnh
+mà từ trước đến nay thiếu bất kỳ liệu pháp dùng thuốc nào; hoặc (2) chúng có thể cung cấp một giải
+pháp thay thế cho các phác đồ y khoa phức tạp vốn thường có đặc trưng là sự không tuân thủ đáng
+kể do gánh nặng điều trị (ví dụ: truyền hồng cầu hàng tháng và thải sắt trong bệnh β-thalassemia
+phụ thuộc truyền máu). Liệu pháp gen đối với bệnh di truyền đòi hỏi sự biểu hiện lâu dài của gen chuyển. Hai chiến lược
+riêng biệt có sẵn để đạt được mục tiêu này: một là tải nạp các tế bào gốc bằng một vector tích hợp, sao cho tất cả các tế bào thế hệ con cháu sẽ mang gen được chuyển; và chiến lược kia là tải nạp các
+tế bào sống lâu, sau phân bào, chẳng hạn như cơ xương hoặc các nơ-ron. Trong trường hợp các tế
+bào sống lâu, sự tích hợp vào bộ gen của tế bào đích là không cần thiết. Thay vào đó, vì các tế bào
+không phân chia, DNA được đưa vào, ngay cả khi được ổn định chủ yếu ở dạng episome, sẽ đem lại
+sự biểu hiện trong suốt đời sống của tế bào. Cách tiếp cận sau này làm giảm bớt các nguy cơ liên
+quan đến sự tích hợp và đột biến do chèn đoạn. Chỉnh sửa gen dựa trên CRISPR/Cas9 khác với liệu pháp gen ở chỗ thành phần điều trị sử dụng một
+enzym Cas9 của vi khuẩn và một RNA dẫn đường để tạo ra một vết đứt gãy sợi đôi (DSB) tại một
+vị trí cụ thể trong DNA. Khi được đồng chuyển giao với một vector nhắm đích gen được thiết kế
+thích hợp, sự chèn gen có thể diễn ra tại vị trí DSB, dẫn đến một trình tự đã được sửa chữa tại locus
+nội sinh của gen. Do đó, sự sửa chữa vĩnh viễn này trong bộ gen nằm dưới sự kiểm soát của các tín
+hiệu điều hòa nội sinh và sẽ được truyền lại cho mọi tế bào con. Trong thực tế, enzym Cas9 được
+tạo phức với RNA dẫn đường để tạo thành một ribonucleoprotein (RNP), phức hợp này sau đó được
+đưa vào tế bào, tại đây RNA dẫn đường sẽ hướng dẫn phức hợp RNP tới đích trong bộ gen, tạo ra
+vết DSB tại một locus chính xác. Khi không có vector nhắm đích gen, vết DSB sẽ được sửa chữa
+bằng cơ chế nối đầu không tương đồng (NHEJ), cơ chế này thường dẫn đến các đột biến mất đoạn
+hoặc chèn đoạn nhỏ, làm gián đoạn sự biểu hiện của gen đích. Khi có mặt vector nhắm đích, quá
+trình sửa chữa tại vết DSB có thể xảy ra nhờ sửa chữa định hướng tương đồng, dẫn đến việc thay
+thế gen tại locus được nhắm đích. Với các hệ thống hiện có sẵn, bước
+Bảng 483-2: Các sản phẩm liệu pháp gen và tế bào hiện được phê duyệt tại Bắc Mỹ và/hoặc
+châu Âu
+## SẢN PHẨM CHỈ ĐỊNH NHÓM
+## TUỔI
+NĂM
+ĐẦU
+## TIÊN
+## ĐƯỢC
+PHÊ
+## DUYỆT
+NƠI
+## ĐƯỢC
+PHÊ
+## DUYỆT
+## VECTOR CHUYỂN GEN
+## (TRANSGENE)
+MÔ
+## ĐÍCH
+Strimvelis®a ADA-SCID Trẻ em 2016 Châu Âu Retroviral ADA (adenosine
+deaminase)
+Tế bào gốc
+tạo máu
+(HSCs) tự
+thân Kymriah®
+(tisagenlecleucel)
+Bệnh bạch
+cầu nguyên
+bào lympho
+cấp dòng tế
+bào B tái
+phát hoặc
+kháng trị
+(R/R) (trẻ
+em); u
+lympho tế
+bào B lớn R/R (người
+lớn); u
+lympho thể nang bước
+ba
+Trẻ em và người lớn, các chỉ
+định bệnh
+khác nhau
+2017 Hoa Kỳ, Châu Âu, Trung
+Quốc, Nhật Bản Lentiviral CAR hướng tới
+CD19 với miền truyền tín
+hiệu 4-1BB
+Tế bào T tự
+thân
+Yescarta®
+(axicabtagene
+ciloleucel)
+U lympho tế
+bào B lớn R/R và bước
+hai; u
+lympho thể nang bước
+ba
+Người lớn 2017 Hoa Kỳ, Châu Âu, Nhật Bản Retroviral CAR hướng tới
+CD19 với miền truyền tín
+hiệu CD28
+Tế bào T tự
+thân Luxturna®
+(voretigene neparvovec)
+Loạn dưỡng
+võng mạc
+liên quan
+đến đột biến RPE65 hai
+alen đã được xác nhận
+Trẻ em và người lớn
+2017 Hoa Kỳ và
+Châu Âu AAV2 RPE65 (protein
+biểu mô sắc tố
+võng mạc 65 kD)
+Tế bào biểu mô sắc tố
+võng mạc
+bằng một mũi tiêm
+dưới võng mạc duy
+nhất
+Zolgensma®
+(onasemnogene
+abeparvovec)
+Teo cơ tủy
+sống type 1
+do các đột
+biến hai alen ở gen SMN1
+Trẻ em
+<2 tuổi
+2019 Hoa Kỳ và
+Châu Âu AAV9 SMN1 (survival motor neuron 1)
+Nơ-ron vận
+động tủy
+sống bằng một lần
+truyền IV
+duy nhất
+## SẢN PHẨM CHỈ ĐỊNH NHÓM
+## TUỔI
+NĂM
+ĐẦU
+## TIÊN
+## ĐƯỢC
+PHÊ
+## DUYỆT
+NƠI
+## ĐƯỢC
+PHÊ
+## DUYỆT
+## VECTOR CHUYỂN GEN
+## (TRANSGENE)
+MÔ
+## ĐÍCH
+Zynteglo®
+(betibeglogene
+autotemcel)
+β￾thalassemia
+phụ thuộc
+truyền máu;
+bệnh hồng
+cầu hình
+liềm
+Người lớn
+và trẻ em
+≥12 tuổi
+2019 Châu Âu
+và
+Hoa Kỳ
+Lentiviral Gen βA-T87Q
+globin HSCs tự
+thân Libmeldy®b
+(aditarsagene
+autotemcel)
+Loạn dưỡng
+chất trắng dị
+sắc do các
+đột biến hai
+alen ở gen
+arylsulfatase
+A
+Trẻ em 2020 Châu Âu, Hoa Kỳ
+Lentiviral ARSA
+(arylsulfatase A)
+HSCs tự
+thân Tecartus®
+(brexucabtagene
+autoleucel)
+U lympho tế
+bào áo mantle R/R;
+bệnh bạch
+cầu nguyên
+bào lympho
+cấp dòng tế
+bào B R/R
+Người lớn 2020 Hoa Kỳ và
+Châu Âu Retroviral Cấu trúc phân tử
+tương tự
+axicabtagene
+Tế bào T tự
+thân Breyanzi®
+(lisocabtagene maraleucel)
+U lympho tế
+bào B lớn R/R và bước
+hai
+Người lớn 2021 Hoa Kỳ, Châu Âu, và
+Nhật Bản Lentiviral CAR hướng tới
+CD19 với miền truyền tín
+hiệu 4-1BB;
+các sản phẩm tế
+bào T CD4 và
+CD8 được sản
+xuất và truyền
+riêng rẽ
+Tế bào T tự
+thân Abecma®
+(idecabtagene vicleucel)
+Điều trị
+bước năm
+cho đa u tủy
+xương
+Người lớn 2021 Hoa Kỳ và
+Châu Âu Lentiviral CAR hướng tới
+kháng nguyên
+trưởng thành tế
+bào B (BCMA); miền truyền tín
+hiệu 4-1BB
+Tế bào T tự
+thân Carvykti®
+(ciltacabtagene
+autoleucel)
+Điều trị
+bước năm
+cho đa u tủy
+xương
+Người lớn 2022 Hoa Kỳ và
+Châu Âu Lentiviral CAR hướng tới
+BCMA với hai
+kháng thể đơn miền; miền
+truyền tín hiệu 4- 1BB
+Tế bào T tự
+thân Skysona®
+(elivaldogene
+autotemcel)
+Loạn dưỡng
+chất trắng
+thượng thận
+thể não hoạt
+động sớm
+Bé trai độ
+tuổi
+4–17
+2022 Châu Âu
+và
+Hoa Kỳ
+Lentiviral Khung gắn
+adenosine
+triphosphate, phân họ D, thành
+viên 1 (ABCD1)
+HSCs tự
+thân Upstaza®
+(eladocagene
+exuparvovec)
+Thiếu hụt
+AADC đã xác nhận với
+kiểu hình
+nặng
+Trẻ em từ
+18 tháng
+tuổi trở lên
+2022 Châu Âu AAV2 L-amino acid
+decarboxylase
+thơm ở người
+## (AADC)
+Các tế bào
+ở bèo sẫm
+(putamen)
+qua một
+phẫu thuật
+thần kinh
+duy nhất
+## SẢN PHẨM CHỈ ĐỊNH NHÓM
+## TUỔI
+NĂM
+ĐẦU
+## TIÊN
+## ĐƯỢC
+PHÊ
+## DUYỆT
+NƠI
+## ĐƯỢC
+PHÊ
+## DUYỆT
+## VECTOR CHUYỂN GEN
+## (TRANSGENE)
+MÔ
+## ĐÍCH
+Roctavian®
+(valoctocogene
+roxaparvovec)
+Hemophilia
+A nặng và
+không có
+tiền sử chất
+ức chế
+Người lớn 2022 Châu Âu
+và
+Hoa Kỳ
+AAV5 cDNA mã hóa
+yếu tố VIII ở
+người, đã xóa miền B, dạng SQ
+Tế bào gan
+qua một lần
+truyền IV
+duy nhất
+Hemgenix®
+(etranacogene
+dezaparvovec)
+Hemophilia
+B nặng hoặc
+trung bình
+nặng
+Người lớn 2022 Châu Âu
+và
+Hoa Kỳ
+AAV5 cDNA mã hóa
+yếu tố IX Padua
+Tế bào gan
+qua một lần
+truyền IV
+duy nhất
+Vyjuvek®
+(beremagene
+geperpavec)
+Ly biểu bì
+bọng nước
+thể loạn
+dưỡng do
+đột biến ở
+## COL7A1
+Từ 6 tháng
+tuổi trở lên
+2023 Hoa Kỳ Vector virus herpes
+simplex Chuỗi alpha 1
+collagen type VII
+## (COL7A1)
+Tế bào
+sừng và nguyên bào
+sợi tại các vị trí tổn
+thương
+Elevidys®
+(delandistrogene moxeparvovec)
+Loạn dưỡng
+cơ
+Duchenne
+Độ tuổi 4–
+2023 Hoa Kỳ AAVrh74 cDNA mã hóa microdystrophin Cơ xương
+qua một lần
+truyền IV
+duy nhất
+Casgevy®
+(exagamglogene
+autotemcel)
+Thiếu máu
+hồng cầu
+hình liềm và
+β￾thalassemia
+Từ 12 tuổi
+trở lên
+2023 Hoa Kỳ và
+Châu Âu Chỉnh sửa
+gen Bất hoạt BCL11a
+trong RBCs
+HSCs tự
+thân Beqvez®
+(fidanacogene
+elaparvovec)
+Hemophilia
+B nặng hoặc
+trung bình
+nặng
+Người lớn 2024 Canada, Hoa Kỳ và
+Châu Âu Biến thể
+AAVrh74
+cDNA mã hóa
+yếu tố IX Padua
+Tế bào gan
+qua một lần
+truyền IV
+duy nhất
+aPhân đoạn tế bào giàu CD34+ tự thân chứa các tế bào CD34+ được tải nạp bằng vector retrovirus
+mã hóa cho trình tự cDNA ADA ở người. bTế bào CD34+ tự thân mã hóa arylsulfatase A. Từ viết tắt: AAV, virus liên kết adeno (adeno-associated virus); ADA-SCID, suy giảm miễn dịch
+kết hợp trầm trọng do thiếu hụt adenosine deaminase (adenosine deaminase severe combined
+immunodeficiency); CAR, thụ thể kháng nguyên dạng khảm (chimeric antigen receptor); RBC, hồng cầu (red blood cell). Bảng 483-3: Các biến chứng tiềm tàng của liệu pháp gen
+Mục / Biến chứng Nội dung
+Sự bất hoạt gen (Gene silencing) Sự ức chế promoter Độc tính di truyền (Genotoxicity) Các biến chứng phát sinh từ đột biến do chèn đoạn, hoặc sự
+thúc đẩy quá trình chuyển dạng ác tính ở một tế bào đang
+trên con đường sinh ung trước khi tải nạp (nghĩa là CAR
+được đưa vào một tế bào T tiền ác tính)
+Độc tính kiểu hình (Phenotoxicity) Các biến chứng phát sinh từ sự biểu hiện quá mức hoặc biểu
+hiện lạc chỗ của gen chuyển Độc tính miễn dịch (Immunotoxicity) Đáp ứng miễn dịch có hại đối với vector hoặc gen chuyển, hoặc đáp ứng miễn dịch có hại của chính vector (ví dụ: các
+tế bào T CAR)
+Nguy cơ lây truyền ngang (Risks of horizontal
+transmission)
+Sự đào thải vector có khả năng lây nhiễm vào môi trường
+Nguy cơ lây truyền dọc (Risks of vertical transmission) Sự truyền DNA được đưa vào qua dòng mầm
+Từ viết tắt: CAR, thụ thể kháng nguyên dạng khảm (chimeric antigen receptor).
+bước đầu tiên (cắt) hiệu quả hơn nhiều so với bước thứ hai (nhắm đích). Sản phẩm chỉnh sửa gen
+duy nhất được phê duyệt chỉ yêu cầu bước cắt (xem bên dưới), và điều này cũng đúng đối với hầu
+hết các sản phẩm nghiên cứu đã được công bố dưới dạng các nghiên cứu lâm sàng. CHUYỂN GEN EX VIVO
+Những nỗ lực ban đầu nhằm thực hiện việc thay thế gen vào các tế bào gốc tạo máu (HSC) đã bị
+cản trở bởi hiệu suất tải nạp tương đối thấp của các vector retrovirus, vốn đòi hỏi các tế bào đích
+phải phân chia để tích hợp. Bởi vì các HSC thường ở trạng thái tĩnh, chúng là một mục tiêu tải nạp
+đầy thách thức. Tuy nhiên, việc xác định các cytokine kích thích sự phân chia tế bào mà không thúc
+đẩy sự biệt hóa của tế bào gốc, cùng với những cải tiến kỹ thuật trong việc phân lập và tải nạp HSC, đã dẫn đến những tiến bộ khiêm tốn nhưng có thực về hiệu suất tải nạp. Các rối loạn suy giảm miễn dịch: Bằng chứng về nguyên lý Hiệu quả điều trị thuyết phục đầu
+tiên từ việc chuyển gen đã xuất hiện ở những trẻ em mắc bệnh suy giảm miễn dịch kết hợp trầm
+trọng liên kết NST X (SCID), bệnh lý do các đột biến ở gen (IL2RG) mã hóa cho tiểu đơn vị γc của
+các thụ thể cytokine cần thiết cho sự phát triển bình thường của các tế bào T và tế bào giết tự nhiên
+(NK) (Chương 362). Trẻ nhũ nhi bị bệnh biểu hiện trong vài tháng đầu đời với các nhiễm trùng áp
+đảo và/hoặc chậm lớn, không phát triển được. Trong rối loạn này, người ta nhận thấy rằng các tế
+bào được tải nạp thành công, ngay cả khi với số lượng ít, sẽ có ưu thế tăng sinh so với các tế bào
+không được tải nạp vốn thiếu các thụ thể đối với các cytokine cần thiết cho sự phát triển và trưởng
+thành của tế bào lympho. Việc phân lập các tế bào CD34+ tự thân, sau đó tải nạp bằng một vector
+retrovirus mã hóa tiểu đơn vị γc và ghép các tế bào tự thân đã biến đổi gen, đã dẫn đến sự tái thiết
+hoàn toàn hệ thống miễn dịch, bao gồm các đáp ứng được ghi nhận với các vắc-xin tiêu chuẩn thời
+thơ ấu, làm sạch nhiễm trùng, và sự cải thiện đáng kể về phát triển thể chất ở hầu hết trẻ được điều
+trị. Bảng 483-4: Biến cố bất lợi trong liệu pháp gen và chỉnh sửa gen
+## VECTOR HOẶC
+## PHƯƠNG THỨC
+## ĐIỀU TRỊ
+## TRIỆU CHỨNG
+## HOẶC KẾT QUẢ
+## XÉT NGHIỆM
+## CƠ CHẾ PHỤ THUỘC
+## LIỀU
+## CHIẾN LƯỢC GIẢM
+## THIỂU
+Vector retrovirus
+hoặc lentivirus
+Bệnh ác tínha Đột biến do chèn
+đoạna
+Có đối với vector
+retrovirus
+Ít gặp hơn với vector
+lentivirus, có khả năng do
+sự khác biệt trong mô hình
+tích hợp
+AAV Các trình tự vector
+trong tinh dịch, nguy
+cơ truyền qua dòng mầm
+Dựa trên các nghiên
+cứu trên động vật, hiện diện trong dịch
+tuyến tiền liệt nhưng
+không có trong giao
+tử
+Có Biện pháp tránh thai cơ
+học cho đến khi ba mẫu
+tinh dịch liên tiếp âm tính
+với DNA vector Các đáp ứng miễn
+dịch hướng tới
+capsid, đôi khi kèm
+theo mất biểu hiện Các tế bào T nhớ
+hướng tới capsid của vector ở người, vốn
+là vật chủ tự nhiên
+của AAV kiểu dại
+Có Giảm liều Dùng các thuốc điều hòa miễn dịch (ngắn hạn) để
+giảm hoặc triệt tiêu đáp
+ứng
+Bệnh vi mạch huyết
+khối khi truyền toàn
+thân liều cao
+Kháng thể kháng
+AAV tăng nhanh, hình thành phức hợp
+kháng nguyên - kháng thể, kích hoạt
+bổ thể
+Có Đã đáp ứng với điều trị
+bằng các thuốc ức chế bổ
+thể bao gồm eculizumab
+## VECTOR HOẶC
+## PHƯƠNG THỨC
+## ĐIỀU TRỊ
+## TRIỆU CHỨNG
+## HOẶC KẾT QUẢ
+## XÉT NGHIỆM
+## CƠ CHẾ PHỤ THUỘC
+## LIỀU
+## CHIẾN LƯỢC GIẢM
+## THIỂU
+Chỉnh sửa bộ gen ex
+vivo và in vivo
+Cắt chệch mục tiêu
+(off-target) dẫn đến
+làm câm lặng gen
+ngoài ý muốn RNA dẫn đường
+thiếu tính đặc hiệu
+cần thiết
+Có khả năng Đánh giá tiền lâm sàng các
+tác động chệch mục tiêu Theo dõi lâu dài những
+người tham gia thử
+nghiệm và bệnh nhân Chỉnh sửa bộ gen in
+vivo
+Chỉnh sửa in vivo
+nhắm vào gan cho
+thấy men gan tăng
+nhẹ và thoáng qua nhưng hiệu quả xuất
+sắc ở các liều nghiên
+cứu lâm sàng
+Có thể do đáp ứng miễn dịch đối với các
+protein vi khuẩn
+trong bộ máy chỉnh
+sửa, có khả năng dẫn
+đến mất các tế bào đã
+chỉnh sửa
+Có Các nghiên cứu thăm dò
+khoảng liều cẩn thận trong
+thử nghiệm giai đoạn sớm
+Cân nhắc dùng thuốc điều
+hòa miễn dịch ngắn hạn
+nếu cần ở liều cao hơn Liệu pháp CAR-T Hội chứng giải phóng
+cytokine: sốt, tụt
+huyết áp, nhịp tim
+nhanh, thiếu oxy, suy
+đa cơ quan Đáp ứng viêm toàn
+thân do các cytokine
+được giải phóng bởi
+tế bào T CAR gây ra
+Có khả năng Tocilizumab/corticosteroid
+Độc tính thần kinh - phù não và bệnh não
+Hoạt hóa miễn dịch
+ngoại vi quá mức, rối
+loạn chức năng hàng
+rào máu não do hoạt
+hóa nội mô, viêm
+thần kinh trung ương
+Có khả năng Tránh các thuốc làm giảm
+ngưỡng co giật trong giai
+đoạn sớm của điều trị
+Điều trị bằng
+dexamethasone càng sớm
+càng tốt (dùng các hướng
+dẫn xử trí cụ thể)
+Suy giảm miễn dịch
+(giảm gammaglobulin máu và dễ mắc các nhiễm trùng do virus)
+Tác động trúng đích
+chống lại tế bào B
+và/hoặc tương bào
+Phác đồ hóa trị chuẩn
+bị làm suy giảm tế
+bào lympho cũng góp
+phần Không Dự phòng các nhiễm trùng
+cơ hội (PJP, VZV) trong ít nhất 1 năm;
+lịch tiêm chủng (các
+hướng dẫn cụ thể)
+Bệnh ác tính tế bào T mới
+Đột biến do chèn
+đoạn hoặc có khả năng kích hoạt mạn
+tính do gen chuyển mới
+Không Báo cáo cho FDA và nhà
+sản xuất
+Cân nhắc kích hoạt gen tự
+sát nếu có trong cassette
+biểu hiện gen chuyển Điều trị theo các hướng
+dẫn tiêu chuẩn aỞ các tế bào đích, hoặc tế bào gốc tạo máu hoặc tế bào T. Từ viết tắt: AAV, virus liên kết adeno (adeno-associated virus); CAR, thụ thể kháng nguyên dạng
+khảm (chimeric antigen receptor); CAR-T, tế bào T mang thụ thể kháng nguyên dạng khảm
+(chimeric antigen receptor T cell); CNS, hệ thần kinh trung ương (central nervous system); FDA, Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (U.S. Food and Drug Administration); PJP, viêm
+phổi do Pneumocystis jirovecii (Pneumocystis jirovecii pneumonia); VZV, virus varicella-zoster. Bảng 483-5: Khai thác bệnh sử từ bệnh nhân đã nhận liệu pháp gen hoặc chỉnh sửa gen
+Các yếu tố bệnh sử đối với bệnh nhân đã nhận liệu
+pháp gen (hoặc từng tham gia thử nghiệm)
+Nội dung chi tiết
+1. Vector nào đã được sử dụng? Vector đó chủ yếu tích hợp (retroviral, lentiviral, herpesvirus, hoặc chỉnh sửa gen) hay không tích hợp
+(plasmid, adenoviral, adeno-associated viral)?
+2. Liều lượng và đường dùng của vector là gì? Liều lượng và đường dùng của vector được ghi nhận. 3. Mô đích là gì? Mô đích tiếp nhận điều trị. 4. Gen nào đã được chuyển vào? Gen bị khiếm khuyết trong bệnh của bệnh nhân? Một phiên
+bản cắt ngắn? Một gen mã hóa một protein khác có các đặc
+tính tương tự? Hay một phương pháp tiếp cận knockdown?
+Các yếu tố bệnh sử đối với bệnh nhân đã nhận liệu
+pháp gen (hoặc từng tham gia thử nghiệm)
+Nội dung chi tiết
+5. Có bất kỳ biến cố bất lợi nào được ghi nhận sau khi
+chuyển gen không?
+Các biến cố bất lợi xuất hiện sau chuyển gen. Các câu hỏi sàng lọc để theo dõi lâu dài ở các đối tượng
+chuyển gena
+Nội dung hướng dẫn
+1. Có bệnh ác tính mới nào được chẩn đoán không? Nếu có, các bác sĩ lâm sàng nên liên hệ với nhà sản xuất để
+báo cáo biến cố và nhận hướng dẫn về việc thu thập các mẫu bệnh phẩm của bệnh nhân để xét nghiệm. 2. Có rối loạn thần kinh/nhãn khoa mới, hoặc đợt kịch phát
+của một rối loạn đã có từ trước, được chẩn đoán không?
+Khám và đánh giá các rối loạn thần kinh hoặc nhãn khoa mới hoặc nặng lên. 3. Có rối loạn tự miễn hoặc bệnh khớp mới nào được chẩn
+đoán không?
+Khám và phát hiện các rối loạn tự miễn hoặc thấp khớp mới xuất hiện. 4. Có rối loạn huyết học mới nào được chẩn đoán không? Đánh giá và phát hiện các rối loạn huyết học mới. aCác yếu tố ảnh hưởng đến nguy cơ lâu dài bao gồm sự tích hợp của vector vào bộ gen, sự tồn lưu
+của vector mà không tích hợp, và các tác động đặc hiệu của gen chuyển. Tuy nhiên, trong số 20 trẻ được điều trị trong các thử nghiệm ban đầu, cuối cùng có năm trẻ xuất
+hiện một hội chứng tương tự như bệnh bạch cầu lympho cấp dòng tế bào T, với lách to, số lượng
+bạch cầu tăng cao, và sự xuất hiện của một dòng tế bào T đơn dòng. Các nghiên cứu phân tử tiết lộ
+rằng, ở hầu hết những trẻ này, vector retrovirus đã tích hợp vào bên trong một gen, LMO-2 (LIM
+only-2), gen mã hóa một thành phần của phức hợp yếu tố phiên mã tham gia vào quá trình phát triển
+tạo máu. Trình tự lặp lại tận cùng dài (long terminal repeat) của retrovirus đã hoạt động như một
+promoter làm tăng biểu hiện của LMO-2, dẫn đến bệnh bạch cầu tế bào T. Các nghiên cứu SCID liên kết NST X là một bước ngoặt trong sự tiến hóa của liệu pháp gen. Chúng
+đã chứng minh một cách thuyết phục rằng liệu pháp gen có thể chữa khỏi bệnh, với những kết quả
+lâm sàng ngoạn mục và bền vững. Tuy nhiên, chúng cũng chứng minh rằng đột biến do chèn đoạn
+dẫn đến ung thư không chỉ là một khả năng trên lý thuyết (Bảng 483-3). Kết quả từ kinh nghiệm
+trong các thử nghiệm này là tất cả các quy trình sử dụng vector tích hợp trong các tế bào tạo máu
+phải bao gồm một kế hoạch theo dõi các vị trí chèn đoạn và sự tăng sinh dòng tế bào trong 15 năm
+sau điều trị. Các chiến lược ban đầu nhằm khắc phục biến chứng tiềm tàng của đột biến do chèn
+đoạn bao gồm việc sử dụng một cassette gen "tự sát" trong vector, để các dòng tế bào đi chệch
+hướng có thể nhanh chóng bị triệt tiêu, hoặc sử dụng các yếu tố "cách ly" (insulator) trong cassette, có thể hạn chế sự hoạt hóa của các gen xung quanh vị trí chèn đoạn. Tuy nhiên, sự xuất hiện của
+bệnh ác tính trong các thử nghiệm SCID liên kết NST X đã dẫn đến sự chuyển đổi sang các vector
+lentivirus. Các vector này tải nạp hiệu quả các tế bào đích không phân chia và có đặc trưng là một
+mô hình tích hợp vào bộ gen khác biệt dường như an toàn hơn so với các vector retrovirus. Mặc dù
+vậy, những phát triển gần đây trong lĩnh vực liệu pháp CAR-T, đáng chú ý là các báo cáo về sự phát
+triển của u lympho tế bào T, đã nhấn mạnh sự cần thiết phải thận trọng (xem bên dưới). Bệnh thalassemia phụ thuộc truyền máu: Sự mở rộng của nguyên lý Thành công trong điều trị
+các bệnh suy giảm miễn dịch di truyền, dù giải quyết một nhu cầu y tế rõ ràng chưa được đáp ứng, chỉ ảnh hưởng đến một quần thể rất nhỏ. Thành công của liệu pháp gen trong bệnh β-thalassemia, một trong những bệnh di truyền phổ biến nhất ở các quần thể người Châu Á và Địa Trung Hải, và là
+nền tảng cho thành công trong bệnh hồng cầu hình liềm, bệnh di truyền phổ biến nhất ở người gốc
+Phi, đã chứng minh một cách thuyết phục tác động điều trị của liệu pháp gen. Các rối loạn hồng cầu
+gồm β-thalassemia và bệnh hồng cầu hình liềm là những đích đến thách thức hơn đối với liệu pháp
+gen so với các bệnh suy giảm miễn dịch vì một số lý do. Thứ nhất, trong các rối loạn suy giảm miễn
+dịch, các tế bào gốc được tải nạp có ưu thế sống sót so với các tế bào không được tải nạp, điều này
+không xảy ra trong các rối loạn hồng cầu (mặc dù các hồng cầu [RBCs] biến đổi gen đã biệt hóa
+hoàn toàn có ưu thế sống sót so với các hồng cầu thalassemia hoặc hồng cầu liềm). Thứ hai, để đạt được sự độc lập không cần truyền máu hoặc không bị các cơn tắc mạch, người ta
+phải đạt được hiệu suất tải nạp cao hơn cũng như sự gắn mảnh (engraftment) của số lượng tế bào
+gốc lớn hơn. Hiện nay có hai sản phẩm được phê duyệt, một là liệu pháp gen dựa trên lentivirus và
+sản phẩm kia là phương pháp chỉnh sửa gen, cho cả hai tình trạng bệnh lý này (Bảng 483-2). Tiêu chuẩn chăm sóc đối với bệnh β-thalassemia phụ thuộc truyền máu (TDT) bao gồm truyền hồng
+cầu định kỳ suốt đời, thường là hàng tháng, để duy trì nồng độ hemoglobin (Hgb) >9 g/dL, kết hợp
+với một phác đồ thải sắt tích cực để giảm thiểu tình trạng quá tải sắt đối với gan, tim và hệ nội tiết
+(Chương 103). Ghép tế bào gốc đồng loại giải quyết nguyên nhân cơ bản của bệnh nhưng tiềm ẩn
+các nguy cơ làm suy tủy (myeloablation), bệnh ghép chống chủ (GVHD), và thải ghép, do đó chủ
+yếu chỉ dành cho những bệnh nhân có người hiến tặng là anh chị em ruột phù hợp kháng nguyên
+bạch cầu người (HLA) (<25% bệnh nhân). Liệu pháp gen đầu tiên được phê duyệt cho bệnh β￾thalassemia bao gồm một vector lentivirus thúc đẩy sự biểu hiện của một biến thể chống tạo hình
+liềm của β-globin (βT87Q, cùng sản phẩm được sử dụng cho bệnh hồng cầu hình liềm), được đưa
+vào các HSC tự thân, sau đó các tế bào này được ghép trở lại cho bệnh nhân sau khi làm suy tủy. Kết quả từ các thử nghiệm lâm sàng đối với cả kiểu gen β0/β0 (thể nặng nhất) và không phải kiểu
+gen β0/β0 cho thấy sự độc lập truyền máu bền vững, được định nghĩa là Hgb ≥9 g/dL và không phải
+truyền máu trong ≥12 tháng, ở 20 trong số 22 người tham gia có thể đánh giá được trong một
+nghiên cứu pha 3 và 12 trong số 14 bệnh nhân trong một nghiên cứu thứ hai. Tất cả các đối tượng
+còn lại đều cho thấy sự giảm nhu cầu truyền máu, cho phép thực hiện liệu pháp thải sắt bằng trích
+máu tĩnh mạch hoặc dùng thuốc thải sắt và loại bỏ các nguy cơ liên quan đến quá tải sắt. Do đó, liệu
+pháp gen với sự tải nạp lentivirus vào các tế bào tự thân đơn giản hóa đáng kể phác đồ y khoa cho
+những bệnh nhân này, vì nó loại bỏ nhu cầu truyền máu liên tục và thải sắt, đồng thời không mang
+lại nguy cơ GVHD hoặc thải ghép do được tạo ra từ chính tế bào của bệnh nhân. Tương tự, vì các tế
+bào được tải nạp là tự thân, không có yêu cầu về người hiến phù hợp HLA, giúp mở rộng số lượng
+bệnh nhân có thể được điều trị. Tính an toàn trong các thử nghiệm ban đầu là rất xuất sắc, với hầu
+hết các biến cố bất lợi đều liên quan đến các nguy cơ đã biết của phác đồ điều kiện hóa làm suy tủy. Cùng một vector lentivirus này hiện cũng đã được phê duyệt cho bệnh hồng cầu hình liềm; một
+nghiên cứu nhãn mở, đơn nhánh, kéo dài 24 tháng đã đánh giá 36 người tham gia trải qua quá trình
+gạn tách tế bào (apheresis) sau đó là điều kiện hóa làm suy tủy và ghép các tế bào tự thân biến đổi
+gen. Trong số 32 bệnh nhân có thể đánh giá, 30 người đã đạt được sự loại bỏ hoàn toàn các cơn tắc
+mạch trong khoảng thời gian từ 6 đến 18 tháng sau khi truyền, một tiêu chí đánh giá hiệu quả then
+chốt trong nghiên cứu, và 31 trong số 36 người đạt được đáp ứng globin được định nghĩa là
+hemoglobin AT87Q (sản phẩm của gen chuyển) đạt ít nhất 30% tổng lượng Hgb và mức tăng tổng
+Hgb ≥3 g/dL. Khi sử dụng một phiên bản trước đó của sản phẩm này được điều chế bằng quy trình
+sản xuất khác và quy trình ghép khác, hai bệnh nhân đã tử vong sau khi xuất hiện bệnh bạch cầu tủy
+cấp. Việc diễn giải các dữ liệu này không hề đơn giản, vì các bệnh nhân mắc bệnh hồng cầu hình
+liềm có nguy cơ mắc bệnh ác tính huyết học cao hơn so với dân số chung. Sản phẩm mang một
+cảnh báo đóng hộp (boxed warning) tóm tắt nguy cơ này; khuyến cáo nên theo dõi tổng phân tích tế
+bào máu ngoại vi hai lần một năm. Bệnh thoái hóa thần kinh: Mở rộng nguyên lý Các thử nghiệm SCID đã hỗ trợ cho giả thuyết
+rằng việc chuyển gen vào HSC có thể được sử dụng để điều trị bất kỳ bệnh lý nào mà ghép tủy
+xương đồng loại có hiệu quả điều trị. Hơn nữa, việc sử dụng các tế bào tự thân được biến đổi gen
+mang lại những ưu điểm đã nêu ở trên, nghĩa là không có nguy cơ GVHD, đảm bảo luôn có sẵn
+"người hiến" (trừ khi chính căn bệnh làm tổn thương quần thể tế bào gốc của bệnh nhân), và ít có
+khả năng thất bại khi gắn mảnh. Các nhà nghiên cứu tại Paris đã tận dụng nhận thức này để tiến
+hành thử nghiệm đầu tiên về tải nạp vector lentivirus vào HSC đối với một rối loạn thoái hóa thần
+kinh, bệnh loạn dưỡng chất trắng thượng thận liên kết NST X (ALD). Chìa khóa cho cơ chế tác
+dụng là một quần thể phụ của các tế bào biến đổi gen tạo ra các tế bào dòng tủy vượt qua hàng rào
+máu não và cư trú, gắn mảnh như các tế bào vi bọc đệm thường trú ở hệ thần kinh trung ương (CNS)
+và các đại thực bào CNS quanh mạch. Các tế bào được tải nạp mang gen mã hóa protein bị thiếu hụt, trong trường hợp này là một chất vận chuyển khung gắn adenosine triphosphate (Bảng 483-2). Sau
+khi tải nạp lentivirus vào các HSC tự thân ở những bé trai mắc bệnh, sự ổn định bệnh ngoạn mục đã
+diễn ra, chứng minh rằng
+sự tải nạp tế bào gốc có thể phát huy hiệu quả đối với các rối loạn thoái hóa thần kinh cũng như các
+rối loạn miễn dịch. Các nhà nghiên cứu tại Milan đã đưa quan sát này tiến thêm một bước để phát triển phương pháp
+điều trị cho một rối loạn thoái hóa thần kinh ở trẻ em khác mà trước đây đáp ứng kém với ghép tủy
+xương. Loạn dưỡng chất trắng dị sắc là một rối loạn tích trữ thể tiêu bào do các đột biến ở gen mã
+hóa arylsulfatase A (ARSA) gây ra. Thể trẻ nhỏ muộn của bệnh có đặc trưng là suy giảm nhận thức
+và vận động tiến triển và tử vong trong vòng vài năm kể từ khi khởi phát, do sự tích tụ cơ chất của
+ARSA là sulfatide trong các tế bào ít nhánh, tế bào vi bọc đệm và một số nơ-ron. Nhận thấy rằng
+nồng độ sản xuất ARSA nội sinh quá thấp để mang lại sự sửa chữa chéo (cross-correction) bằng
+ghép đồng loại, một vector lentivirus đã được sử dụng để tạo ra nồng độ biểu hiện ARSA vượt mức
+sinh lý trong các tế bào được tải nạp. Việc tải nạp các HSC tự thân từ những trẻ sinh ra mắc căn
+bệnh này, tại thời điểm trẻ vẫn chưa có triệu chứng, đã giúp bảo tồn và tiếp tục đạt được các mốc
+phát triển vận động và nhận thức trong khoảng thời gian kéo dài tới 8 năm sau điều trị, với quá trình
+theo dõi vẫn đang tiếp diễn. Sản phẩm này được phê duyệt tại Châu Âu và Hoa Kỳ cho những bệnh
+nhân mắc các thể bệnh ở trẻ nhỏ muộn hoặc trẻ vị thành niên sớm (Bảng 483-2). Những kết quả này
+minh họa rằng khả năng biến đổi kỹ thuật các mức độ biểu hiện có thể cho phép các phương pháp
+tiếp cận liệu pháp gen thành công ở những nơi mà ghép tủy xương đồng loại không thể thực hiện
+được. Một cách tiếp cận tương tự có thể hữu ích trong các tình trạng thoái hóa thần kinh khác. CHỈNH SỬA BỘ GEN EX VIVO
+Sản phẩm chỉnh sửa bộ gen đầu tiên được phê duyệt, và những sản phẩm tiến xa nhất trong quá
+trình phát triển lâm sàng, đều sử dụng các chiến lược chỉ yêu cầu một biến cố cắt, thay vì cả biến cố
+cắt và biến cố nhắm đích. Đối với bệnh hồng cầu hình liềm (Chương 103), chiến lược chỉnh sửa bộ
+gen được thực hiện ex vivo trong các HSC. Một phức hợp ribonucleoprotein Cas9/RNA dẫn đường
+nhắm vào yếu tố tăng cường dòng hồng cầu (erythroid enhancer) của gen BCL11A, gen vốn ức chế
+γ-globin (globin giống β thời kỳ bào thai) trong quá trình chuyển đổi β-globin từ bào thai sang
+người lớn, được đưa vào các tế bào CD34+ tự thân của các bệnh nhân TDT hoặc bệnh hồng cầu
+hình liềm. Sự giảm biểu hiện BCL11A dẫn đến tăng biểu hiện γ-globin và sản xuất Hgb F trong các
+tế bào dòng hồng cầu, làm giảm nồng độ Hgb S và ngăn ngừa hiện tượng tạo hình liềm. Sản phẩm
+này được phê duyệt dựa trên một nghiên cứu trên 44 trẻ em và người lớn (độ tuổi 12–34 tuổi) mắc
+bệnh hồng cầu hình liềm; trong số này, 31 người đã được theo dõi trong ít nhất 16 tháng sau khi
+chỉnh sửa gen, làm suy tủy và gắn mảnh. Trong số 31 người tham gia có thời gian theo dõi đầy đủ, 29 người đạt tiêu chí đánh giá hiệu quả chính là có ít nhất 12 tháng liên tục không xuất hiện bất kỳ
+cơn tắc mạch nào theo định nghĩa của đề cương nghiên cứu. Nồng độ Hgb toàn phần trung bình tại
+tháng thứ 18 là 13,3 g/dL, so với mức trung bình ban đầu là 7,5 g/dL. Sản phẩm này hiện đã được
+phê duyệt cho trẻ em (từ 12 tuổi trở lên) và người lớn mắc bệnh hồng cầu hình liềm có cơn tắc
+mạch tái phát. Các chiến lược chỉnh sửa bộ gen khác, đang trong các giai đoạn phát triển lâm sàng sớm hơn, sử
+dụng Cas9/RNA dẫn đường để tạo ra một vết cắt bên trong locus β-globin gần vị trí đột biến hình
+liềm và đồng thời cung cấp một vector nhắm đích (trong trường hợp này là vector AAV6) mã hóa
+một trình tự ngắn của gen β-globin kiểu dại. Trong một quá trình phụ thuộc vào con đường sửa
+chữa định hướng tương đồng của tế bào, trình tự này được sử dụng làm khuôn mẫu sửa chữa DNA
+tại vị trí đứt gãy, dẫn đến việc thay thế trình tự βs đột biến bằng trình tự kiểu dại. SỰ BIỂU HIỆN LÂU DÀI TRONG BỆNH DI TRUYỀN: CHUYỂN GEN IN
+## VIVO BẰNG CÁC VECTOR VIRUS LIÊN KẾT ADENO TÁI TỔ HỢP
+Các vector virus liên kết adeno (AAV) tái tổ hợp đã nổi lên như những phương tiện vận chuyển gen
+hấp dẫn đối với các bệnh di truyền. Được thiết kế kỹ thuật từ một loại virus DNA nhỏ khiếm khuyết
+khả năng sao chép, chúng không chứa các trình tự mã hóa của virus và kích hoạt rất ít đáp ứng miễn
+dịch ở động vật thí nghiệm. Chúng có khả năng tải nạp các tế bào đích không phân chia, và DNA
+được đưa vào được ổn định chủ yếu dưới dạng episome, do đó giảm thiểu các nguy cơ phát sinh từ
+đột biến do chèn đoạn. Bởi vì vector có ái tính đối với một số loại tế bào sống lâu, chẳng hạn như
+cơ xương, nơ-ron và tế bào gan, sự biểu hiện lâu dài có thể đạt được ngay cả khi không có sự tích
+hợp. Cần lưu ý rằng, vì DNA được đưa vào chủ yếu không tích hợp, sự biểu hiện lâu dài đòi hỏi
+phải nhắm vào các tế bào không phân chia hoặc phân chia chậm; nếu không, sự biểu hiện sẽ bị mất
+đi khi các tế bào phân chia. Một nhược điểm khác của AAV với vai trò là phương tiện vận chuyển
+gen là nó không thể đóng gói các đoạn chèn lớn hơn ~5 kb, do bộ gen virus kiểu dại chỉ có kích
+thước ~4,7 kb; may mắn thay, ngoại trừ một số trường hợp đáng chú ý, hầu hết các cDNA đều nằm
+dưới giới hạn này. Các sản phẩm đầu tiên được phê duyệt cho các bệnh cực hiếm Giống như trường hợp chuyển
+gen ex vivo, các sản phẩm đầu tiên được phê duyệt cho liệu pháp gen in vivo là dành cho các rối
+loạn cực hiếm. Ở thế giới phương Tây, sản phẩm liệu pháp gen đầu tiên được phê duyệt cho bệnh di
+truyền là một vector AAV, được phê duyệt có điều kiện tại Châu Âu vào năm 2012, để điều trị rối
+loạn lặn trên nhiễm sắc thể thường là thiếu hụt lipoprotein lipase. Nhà tài trợ đã để giấy phép hết
+hạn vào năm 2017 mà không hoàn thành các yêu cầu sau lưu hành, nhưng sự phê duyệt ban đầu này
+là một chất xúc tác quan trọng cho hoạt động mạnh mẽ hiện nay trong lĩnh vực liệu pháp gen, và
+các vector AAV hiện là danh mục lớn nhất trong số các sản phẩm được phê duyệt cho các bệnh di
+truyền, bao gồm các sản phẩm cho bệnh teo cơ tủy sống type 1, một dạng mù di truyền hiếm gặp, hemophilia A và B, và loạn dưỡng cơ Duchenne (Bảng 483-2). Liệu pháp AAV đầu tiên được phê duyệt cho bệnh di truyền tại Hoa Kỳ cũng là dành cho một căn
+bệnh cực hiếm, bệnh loạn dưỡng võng mạc di truyền do các đột biến ở gen mã hóa protein 65-kDa
+liên kết biểu mô sắc tố võng mạc (RPE65). Võng mạc là một đích đến hấp dẫn đối với việc chuyển
+gen qua trung gian AAV. Đây là một khoang tương đối được đặc quyền miễn dịch, giúp tránh được
+các vấn đề liên quan đến đáp ứng miễn dịch, và các tế bào cảm thụ ánh sáng, tế bào hạch võng mạc, cùng các tế bào biểu mô sắc tố võng mạc đều là các tế bào sau phân bào sống lâu. Các đường dùng
+cho những loại tế bào này—hoặc tiêm nội nhãn hoặc tiêm dưới võng mạc—liên quan đến các thủ
+thuật tiêu chuẩn trong nhãn khoa. Với thể tích khoang nhỏ, liều lượng cần thiết tương đối thấp, làm
+giảm bớt gánh nặng sản xuất. Cuối cùng, các mô hình bệnh loạn dưỡng võng mạc di truyền trên loài
+chó đã được đặc trưng hóa rõ ràng và mô phỏng trung thực các bệnh ở người. Công trình được thực
+hiện vào những năm 1990 đã chứng minh rằng căn bệnh ở chó có thể được đảo ngược, với sự phục
+hồi bền vững hành vi thị giác, bằng cách tiêm dưới võng mạc một vector AAV ở những con chó
+mang đột biến ở gen mã hóa RPE65, một enzym then chốt trong chu trình thị giác. Giống như bệnh
+ở chó, bệnh ở người có đặc trưng là suy giảm thị lực khởi phát sớm, với hầu hết bệnh nhân tiến triển
+đến mù lòa theo thời gian. Các thử nghiệm lâm sàng pha 1 của nhiều nhóm nghiên cứu đã xác lập
+tính an toàn của việc tiêm dưới võng mạc một vector AAV biểu hiện RPE65. Một thử nghiệm pha 3
+duy nhất, thử nghiệm đối chứng ngẫu nhiên đầu tiên trong liệu pháp gen ở người, đã chứng minh sự
+cải thiện ở nhiều thước đo chức năng võng mạc và thị giác. Đáng chú ý, và có khả năng là một chủ
+đề lặp lại khi các liệu pháp gen giải quyết các bệnh chưa có phương pháp điều trị hiện hữu, việc
+phát triển lâm sàng thành công đòi hỏi phải xây dựng và thẩm định một tiêu chí đánh giá lâm sàng
+mới có thể đo lường những cải thiện về thị giác chức năng. Sản phẩm này, sản phẩm liệu pháp gen
+AAV đầu tiên được cấp phép tại Hoa Kỳ, hiện đã được phê duyệt trên toàn thế giới (Bảng 483-2). Các thử nghiệm cho cả các rối loạn võng mạc di truyền và mắc phải phức tạp như thoái hóa hoàng
+điểm liên quan đến tuổi tác, ảnh hưởng đến hàng triệu người trên toàn thế giới, hiện đang được tiến
+hành. Hemophilia B: Giải quyết các rối loạn di truyền phổ biến hơn và làm sáng tỏ đáp ứng miễn
+dịch ở người đối với AAV dùng toàn thân Hemophilia là cơ địa chảy máu liên kết NST X gây ra
+bởi các đột biến ở các gen mã hóa yếu tố VIII (hemophilia A) hoặc yếu tố IX (hemophilia B)
+(Chương 121). Điều trị hiện tại dựa vào truyền tĩnh mạch các chế phẩm cô đặc yếu tố đông máu
+hoặc, như một giải pháp thay thế trong hemophilia A, dùng một kháng thể đặc hiệu kép thay thế yếu
+tố đồng vận VIII bằng cách liên kết với enzym (yếu tố IXa) và cơ chất của nó (yếu tố X), tạo ra một
+cấu hình có hoạt tính sinh học. Liệu pháp gen cho bệnh hemophilia bắt đầu với hemophilia B, một
+quần thể bệnh nhân nhỏ hơn so với hemophilia A, nhưng cDNA của F9 nhỏ hơn (2,8 kb) và dễ dàng
+dung nạp hơn trong một vector AAV. Các vector ban đầu đã thành công trong việc chứng minh sự
+biểu hiện lâu dài của yếu tố IX ở mức điều trị ở chuột và chó mắc hemophilia khi vector được
+chuyển tới gan (các tế bào gan là nơi tổng hợp bình thường của yếu tố IX), nhưng các thử nghiệm
+lâm sàng ban đầu đã phát hiện ra vô số vấn đề mà các mô hình động vật không dự đoán được, vốn
+phải được giải quyết để cho phép quá trình phát triển thành công tiếp tục tiến triển. Thuận lợi thay, các giải pháp cho những vấn đề này có thể khái quát hóa trên nhiều
+8 chỉ định điều trị dựa vào việc đưa vector AAV vào toàn thân (xem bên dưới) (Bảng 483-4). Phức
+tạp nhất trong số này là làm sáng tỏ các đáp ứng miễn dịch ở người, cả bẩm sinh và thích ứng, đối
+với vector AAV. Khi dùng đường toàn thân, sự hiện diện của các kháng thể trung hòa, vốn có ở một
+tỷ lệ đáng kể trẻ em và thậm chí còn phổ biến hơn ở người lớn, có thể ngăn cản sự tải nạp trước khi
+vector tiếp cận được các tế bào đích, và đáp ứng miễn dịch qua trung gian tế bào, không được dự
+đoán bởi các mô hình động vật (vốn không phải là vật chủ tự nhiên của AAV và do đó thiếu các tế
+bào T nhớ hướng tới capsid), có thể dẫn đến việc mất các tế bào đã được tải nạp chỉ trong vài tuần
+sau khi tải nạp thành công ban đầu. Các kháng thể có từ trước có thể được sàng lọc trước, đảm bảo
+rằng chỉ những người có khả năng hưởng lợi mới nhận liệu pháp. Đáp ứng miễn dịch tế bào thường
+biểu hiện dưới dạng tăng men gan không triệu chứng và kèm theo mất yếu tố IX (hoặc sản phẩm
+của gen chuyển) trong tuần hoàn. Đáp ứng này phụ thuộc vào liều và có thể được giảm thiểu bằng
+cách sử dụng các thuốc điều hòa miễn dịch như glucocorticoid hoặc bằng các chiến lược làm giảm
+liều vector. Việc sử dụng điều trị bằng steroid đúng thời điểm để làm giảm đáp ứng miễn dịch tế
+bào đã đem lại báo cáo đầu tiên về sự biểu hiện bền vững của yếu tố IX ở những nam giới mắc bệnh
+hemophilia B thể nặng. Giải pháp cuối cùng được áp dụng rộng rãi cho liệu pháp gen hemophilia B
+đến từ di truyền học người, cụ thể là việc sử dụng một biến thể có hoạt tính riêng cao của yếu tố IX, yếu tố IX Padua, cho phép giảm đáng kể liều vector và/hoặc đạt nồng độ yếu tố IX lưu hành cao
+hơn; chiến lược này đã cho thấy sự biểu hiện bền vững. Hai liệu pháp gen hemophilia B hiện được
+phê duyệt cho thấy mức tăng nồng độ yếu tố IX trung bình đạt vào khoảng mức của bệnh
+hemophilia nhẹ; các mức nồng độ này dẫn đến tỷ lệ chảy máu hàng năm không thua kém so với
+điều trị dự phòng bằng các chế phẩm cô đặc yếu tố đông máu ở nam giới mắc bệnh. Sự mở rộng thành công sang hemophilia A đòi hỏi phải sử dụng một phiên bản cắt ngắn của cDNA
+yếu tố VIII. Sản phẩm duy nhất được phê duyệt mang lại nồng độ biểu hiện đạt mức điều trị, nhưng
+tính bền vững kém hơn so với những gì quan sát thấy trong liệu pháp gen cho hemophilia B. Teo cơ tủy sống type 1 Teo cơ tủy sống type 1 là nguyên nhân di truyền phổ biến nhất gây tử vong
+ở trẻ nhũ nhi và ảnh hưởng đến khoảng 1 trong 11.000 ca sinh (1 in 11,000). Căn bệnh này do các
+đột biến lặn trên nhiễm sắc thể thường ở gen SMN1 gây ra, gen mã hóa survival motor neuron 1;
+các trẻ nhũ nhi bị ảnh hưởng sẽ trải qua quá trình thoái hóa và mất các nơ-ron vận động dưới, biểu
+hiện bằng giảm trương lực cơ, yếu cơ nghiêm trọng và không thể ngồi nếu không có nâng đỡ. Trong
+một nghiên cứu diễn tiến tự nhiên lớn trên các trẻ nhũ nhi mắc bệnh không được điều trị, đến 20
+tháng tuổi, chỉ có 8% bệnh nhân còn sống và không cần hỗ trợ máy thở. Trong một nghiên cứu liệu
+pháp gen pha 1, việc truyền tĩnh mạch một vector AAV (loại có ái tính với hệ thần kinh [AAV9])
+biểu hiện SMN1 cho thấy tỷ lệ sống sót không cần hỗ trợ máy thở ở 100% người tham gia (n = 15)
+lúc 20 tháng tuổi. Một thử nghiệm pha 3 đã được khởi động, nhưng phương pháp điều trị đã được
+phê duyệt tại Hoa Kỳ dựa trên dữ liệu hiệu quả từ 21 người tham gia đầu tiên tham gia vào nghiên
+cứu đó, kết hợp với dữ liệu an toàn từ thử nghiệm pha 3 đang diễn ra và nghiên cứu pha 1 đã hoàn
+thành (Bảng 483-2). Mối lo ngại an toàn chính là nguy cơ tổn thương gan nghiêm trọng cấp tính; do
+vector được truyền qua đường tĩnh mạch, có sự phân bố sinh học đáng kể đến gan (và đến các nơ￾ron vận động tủy sống, vốn là đích điều trị). Liều lượng được phê duyệt là 1,1 × 1014 genome
+vector/kg (1.1 × 1014 vector genomes/kg) là khá cao, và dẫn đến tăng rõ rệt men gan nếu không
+được điều trị. Tận dụng các kết quả trong các thử nghiệm hemophilia ban đầu, nghiên cứu pha 1
+cho thấy độc tính trên gan có thể được kiểm soát bằng một đợt corticosteroid bắt đầu từ 1 ngày
+trước khi truyền vector và tiếp tục trong 30 ngày, với việc giảm liều dần bắt đầu từ thời điểm đó và
+được thực hiện cùng với việc theo dõi men gan. Các nghiên cứu sau lưu hành đã phát hiện thêm một
+phản ứng có hại hiếm gặp, bệnh vi mạch huyết khối (TMA). Biểu hiện dưới dạng giảm tiểu cầu, thiếu máu tán huyết vi mạch, và tổn thương thận cấp, tập hợp các phát hiện này trong bối cảnh liệu
+pháp gen AAV lần đầu tiên được mô tả trong các thử nghiệm liệu pháp gen AAV cho bệnh loạn
+dưỡng cơ Duchenne, vốn cũng sử dụng liều vector rất cao. Khi xảy ra, TMA xuất hiện sớm sau khi
+truyền vector, qua trung gian bổ thể, và đã đáp ứng với các thuốc ức chế bổ thể, tức là eculizumab. Các bệnh nhân dùng onasemnogene abeparvovec hiện đang được theo dõi trong một hệ thống đăng
+ký được thiết kế để đánh giá hiệu quả, tính an toàn lâu dài và tỷ lệ sống sót chung của bệnh nhân teo
+cơ tủy sống. CHỈNH SỬA BỘ GEN IN VIVO
+Các thử nghiệm lâm sàng sử dụng phương pháp chỉnh sửa bộ gen ex vivo đối với HSC bằng các hệ
+thống CRISPR/Cas9 đã diễn ra trong nhiều năm và hiện đã dẫn đến sản phẩm chỉnh sửa bộ gen đầu
+tiên được phê duyệt (xem ở trên). Gần đây hơn, các nhà nghiên cứu đã bắt đầu khám phá tính khả
+thi của việc chỉnh sửa bộ gen in vivo, với những kết quả đầy hứa hẹn. Tương tự như trường hợp
+chỉnh sửa ex vivo, các thử nghiệm ban đầu này đều tập trung vào các chiến lược chỉ yêu cầu một
+bước cắt, nghĩa là không phải là một biến cố cắt đi kèm sau đó bởi một biến cố nhắm đích. Đối với
+việc chỉnh sửa tế bào gan in vivo, các hạt nano lipid chứa một mRNA mã hóa protein Cas9 và một
+RNA dẫn đường đơn (single guide RNA) hướng tới gen quan tâm được truyền qua đường tĩnh mạch.
+Mối lo ngại an toàn chính liên quan đến nguy cơ chỉnh sửa chệch mục tiêu (off-target); một mối lo
+ngại bổ sung trước các thử nghiệm lâm sàng là liệu một đáp ứng miễn dịch mạnh mẽ đối với enzym
+Cas9 của vi khuẩn có dẫn đến độc tính không thể chấp nhận được hoặc mất hiệu quả hay không. Kinh nghiệm được công bố cho đến nay cho thấy sự gia tăng men gan nhẹ, thoáng qua, phụ thuộc
+vào liều, nhưng cũng cho thấy hiệu quả mạnh mẽ trong việc làm giảm nồng độ lưu hành của các sản
+phẩm gen chuyển quan tâm, bao gồm transthyretin trong bệnh thoái hóa dạng bột do transthyretin
+và kallikrein B1 huyết tương trong phù mạch di truyền. Các thử nghiệm chỉnh sửa bộ gen in vivo bổ
+sung đang được tiến hành, đáng chú ý là đối với các tình trạng bệnh tim mạch, để làm giảm nồng độ
+lưu hành của lipoprotein(a), proprotein convertase subtilisin/kexin type 9 (PCSK9), hoặc
+angiopoietin-like protein 3, tất cả đều liên quan đến bệnh tim mạch do xơ vữa động mạch. Một ưu
+điểm của các phương pháp chỉnh sửa bộ gen là chỉnh sửa sẽ được truyền cho mọi tế bào con; do đó, các thay đổi sẽ tồn tại bền vững theo thời gian, và phương pháp điều trị này thậm chí có thể được sử
+dụng ở trẻ em mà không sợ chỉnh sửa bị mất đi khi gan tăng kích thước. LIỆU PHÁP GEN CHO UNG THƯ
+Phần lớn kinh nghiệm chuyển gen lâm sàng là ở các đối tượng mắc bệnh ung thư. Ý định là nhằm
+tăng độ chính xác của các liệu pháp ung thư và do đó làm cho chúng ít độc hại hơn và hiệu quả hơn. Hầu hết các phương pháp tiếp cận đều làm biến đổi khối u trực tiếp hoặc làm thay đổi đáp ứng của
+vật chủ đối với bệnh ác tính để tạo ra các tế bào hiệu ứng miễn dịch nhắm đích chính xác vào kiểu
+hình khối u. BIẾN ĐỔI KHỐI UNG THƯ
+Vì ung thư là một rối loạn di truyền (mắc phải), những nỗ lực ban đầu đã hướng vào việc khắc phục
+các khiếm khuyết di truyền của khối u hoặc đưa vào các gen gây chết tế bào. Tuy nhiên, hai trở ngại
+lớn và dai dẳng là sự phân bố sinh học và hiệu suất tải nạp kém của tất cả các vector hiện có sẵn, cùng với tính không đồng nhất và sự không ổn định di truyền của chính các tế bào đích ung thư, sao
+cho việc sửa chữa các đột biến sinh ung khởi phát đơn lẻ không ngăn chặn được sự tiến hóa của một
+quần thể kháng thuốc. Sửa chữa khối u Một phương pháp tiếp cận trực tiếp vào trong khối u được sử dụng rộng rãi là sự
+biểu hiện p53 ức chế khối u qua trung gian adenovirus, vốn bị đột biến trong nhiều loại ung thư
+khác nhau. Các nghiên cứu ban đầu cho thấy một số đáp ứng hoàn toàn và đáp ứng một phần trong
+ung thư biểu mô tế bào vảy ở đầu và cổ, ung thư thực quản, và ung thư phổi không tế bào nhỏ, nhưng cho đến nay, chưa có nghiên cứu cấp phép sản phẩm thành công nào cho phương pháp này
+ngoại trừ tại Trung Quốc. Các gen chuyển hóa tiền thuốc Những nỗ lực nhằm khắc phục các hạn chế trên bao gồm việc đưa
+vào một tiền thuốc hoặc một gen tự sát nhằm làm tăng độ nhạy cảm của các tế bào u đối với các
+thuốc độc tế bào. Một chiến lược được sử dụng từ sớm là tiêm trực tiếp vào trong khối u một vector
+adenovirus biểu hiện gen thymidine kinase (TK). Các tế bào tiếp nhận và biểu hiện gen TK có thể bị
+tiêu diệt sau khi dùng ganciclovir, chất này được phosphoryl hóa thành một nucleoside độc hại bởi
+TK. Ưu điểm của cách tiếp cận này là tác động của việc tải nạp ngay cả một số lượng hạn chế các tế
+bào khối u cũng được khuếch đại nhờ sự lan tỏa của thuốc có hoạt tính sang các tế bào khối u lân
+cận. Mặc dù cách tiếp cận này tiếp tục được xem xét trong các khối u não ác tính và các khối u
+tuyến tiền liệt, vú, và đại tràng tái phát tại chỗ, tiến độ vẫn còn chậm, và các lợi ích toàn thân đối
+với bệnh di căn vẫn chưa được xác lập.
+## BIẾN ĐỔI VẬT CHỦ
+Huy động hệ thống miễn dịch Việc sử dụng thành công các kháng thể đơn dòng tạo ra hoạt tính
+chống u bằng cách kích hoạt đáp ứng
+miễn dịch đã chứng minh tính khả thi của việc điều khiển hệ thống miễn dịch nhận diện mô hình
+biểu hiện kháng nguyên bất thường trên các tế bào u. Các tế bào miễn dịch có khả năng tăng sinh và
+tồn lưu gần như không giới hạn và có thể mang lại sự kiểm soát khối u lâu dài. Chúng cũng có thể
+di chuyển tới các vị trí khối u bất kể vị trí nào và về nguyên tắc có tiềm năng tiến hóa cùng với sự
+thay đổi của kiểu hình và chức năng tế bào u. Các kháng thể nhắm vào các phân tử "điểm kiểm
+soát" (checkpoint), đặc biệt là CTLA-4 và trục PD-1/PD-L1, vốn giới hạn một cách tự nhiên các
+đáp ứng của tế bào T và duy trì sự dung thứ, đã đặc biệt thành công. Tiêm chủng vắc-xin Chiến lược này thúc đẩy sự nhận diện hiệu quả hơn các tế bào u bởi hệ thống
+miễn dịch, nhưng việc phát triển một loại vắc-xin điều trị thay vì vắc-xin phòng ngừa cần thiết để
+chống lại các bệnh truyền nhiễm đã được chứng minh là một thách thức đáng kể. Các phương pháp
+tiếp cận bao gồm tiêm trực tiếp RNA hoặc DNA có nguồn gốc từ khối u hoặc kháng nguyên khối u;
+tải nạp các tế bào u bằng các gen tăng cường miễn dịch mã hóa các cytokine, chemokine hoặc các
+phân tử đồng kích thích; và thao tác ex vivo các tế bào đuôi gai để tăng cường trình diện kháng
+nguyên khối u. Một loại vắc-xin tế bào đuôi gai để điều trị ung thư tuyến tiền liệt tái phát đã nhận
+được sự chấp thuận tại Hoa Kỳ, nhưng hiệu lực hạn chế và chi phí cao đã kìm hãm thành công
+thương mại. Chuyển tế bào nhận nuôi Các tế bào miễn dịch của vật chủ như tế bào T, tế bào NK và các tế bào
+khác có thể được biến đổi để biểu hiện các thụ thể chuyển gen mới nhằm nhận diện các tế bào ung
+thư và vi môi trường của chúng (Hình 483-1). Việc tái nhắm đích có thể sử dụng một sự biến đổi
+chính thụ thể của tế bào hoặc một CAR được tổng hợp về mặt phân tử thường bao gồm phần nhận
+diện kháng nguyên của một kháng thể và các thành phần truyền tín hiệu của thụ thể kháng nguyên
+tự nhiên của tế bào cùng với một hoặc nhiều miền truyền tín hiệu bổ sung giúp tăng cường hoạt hóa
+tế bào T. Cả hai phương pháp tiếp cận đều thành công, với các đáp ứng đáng kể được báo cáo với
+các thụ thể tự nhiên nhắm vào u hắc tố và sarcoma tế bào hoạt dịch và—ấn tượng nhất—với các
+CAR nhắm vào CD19, một kháng nguyên được biểu hiện ở mức cao trên các tế bào B bình thường
+và nhiều tế bào B ác tính, hoặc kháng nguyên trưởng thành tế bào B (BCMA), một kháng nguyên
+biểu hiện ở mức cao trong các tương bào bình thường và đa u tủy xương. Các tế bào CAR T được
+truyền có thể tăng sinh hàng nghìn lần in vivo, tồn lưu lâu dài và tạo ra tỷ lệ đáp ứng hoàn
+toàn >80% khi nhắm vào bệnh bạch cầu nguyên bào lympho cấp dòng tế bào B khó trị; khoảng một
+nửa trong số những bệnh nhân đó vẫn duy trì tình trạng thuyên giảm trong nhiều năm sau đó mà
+không cần điều trị ung thư thêm nữa (nghĩa là đã được "chữa khỏi").
+### Hình 483-1: Các thụ thể của tế bào T.
+[c483_01]
+Một thụ thể tế bào T tự nhiên (TCR) nhận diện các kháng nguyên peptide đã được xử lý liên kết với
+các phân tử phức hợp phù hợp tổ chức chính (MHC) thông qua các chuỗi αβ của nó. Sự truyền tín
+hiệu sau đó diễn ra qua một phức hợp CD3 nội bào đa chuỗi. Một thụ thể kháng nguyên dạng khảm
+(CAR) thường chứa một thành phần thụ thể ngoại bào có nguồn gốc từ phần gắn kháng nguyên (VH
+và VL) của một kháng thể đơn dòng. Điều này tạo ra một thụ thể có thể nhận diện các kháng
+nguyên protein hoặc phi protein độc lập với MHC. Một miền xuyên màng (TM) sau đó kết nối thụ
+thể này với chuỗi ζ của phức hợp CD3 có nguồn gốc từ TCR tự nhiên. Một miền đồng kích thích
+(COSTIM), chẳng hạn như CD28 hoặc 4-1BB, cũng hiện diện.  Nhãn trong sơ đồ: CAR T cells (Tế bào CAR T) / Native T cells (Tế bào T tự nhiên) / VL / CL
+/ Target cell (Tế bào đích) / VH / CH / CH2 / CH3 / Antigenic peptide (Peptide kháng nguyên) /
+Spacer (Đoạn nối) / Monoclonal antibody (Kháng thể đơn dòng) / α β / TM / COSTIM / CD3 ζ /
+TCR complex (Phức hợp TCR) (xem sơ đồ gốc). Cách tiếp cận này cũng đã thành công ở những bệnh nhân người lớn bị u lympho tế bào lớn có
+nguồn gốc từ tế bào B, u lympho tế bào mantle, và đa u tủy xương tái phát hoặc kháng hóa trị. Nhiều đáp ứng được duy trì lâu dài, và một số sản phẩm tế bào CAR T này đã được Cục Quản lý
+Thực phẩm và Dược phẩm Hoa Kỳ (FDA), cũng như các cơ quan quản lý quốc tế phê duyệt và
+được áp dụng như tiêu chuẩn chăm sóc. Vào năm 2021, các báo cáo đầu tiên về u lympho tế bào T
+đã được ghi nhận khi sử dụng liệu pháp CAR-T biến đổi bằng piggyBac (transposon); 2 trong số 10
+bệnh nhân (2 of 10) xuất hiện u lympho CAR-T, nhưng điều này có thể là kết quả của sự biến đổi số
+lượng bản sao lan rộng và nhiều vị trí chèn đoạn, và không có bằng chứng rõ ràng về đột biến do
+chèn đoạn. Vào tháng 11 năm 2023, FDA đã đưa ra cảnh báo đối với hầu hết các liệu pháp CAR-T
+được phê duyệt, tất cả đều sử dụng vector retrovirus hoặc lentivirus để chuyển giao gen CAR, cho
+thấy có tỷ lệ u lympho tế bào T cao hơn dự kiến và các bệnh nhân được điều trị bằng liệu pháp
+CAR-T cần được theo dõi suốt đời về các bệnh ác tính thứ phát. Dẫu vậy, lợi ích tổng thể của các
+sản phẩm này tiếp tục vượt trội so với các nguy cơ tiềm tàng đối với các chỉ định đã được phê duyệt
+của chúng. Mặc dù FDA không liệt kê tần suất, một loạt các báo cáo sau đó ghi nhận rằng tỷ lệ mắc
+các bệnh ác tính tế bào T sau khi điều trị CAR-T cho những bệnh nhân mắc bệnh ác tính huyết học
+tái phát hoặc kháng trị là ~20 trong số 34.000 bệnh nhân (~0,06%) (~20 in 34,000 patients
+(~0.06%)); tuy nhiên, vì việc báo cáo cho FDA về tỷ lệ mắc các bệnh ác tính tế bào T là tự nguyện
+một khi các sản phẩm đã được phê duyệt, đây có thể là một tần suất bị đánh giá thấp. Một cảnh báo
+đóng hộp liệt kê khả năng xuất hiện các bệnh ác tính thứ phát đã được thêm vào nhãn của hầu hết
+các sản phẩm CAR-T vào tháng 1 năm 2024, và FDA đã công bố các hướng dẫn về việc báo cáo
+các bệnh ác tính thứ phát cho cộng đồng nhằm thu thập thêm thông tin. Điều quan trọng cần lưu ý là
+đại đa số các bệnh ác tính thứ phát ở bệnh nhân được điều trị bằng các liệu pháp CAR-T được phê
+duyệt không liên quan đến sự hiện diện của gen chuyển CAR, bao gồm các khối u đặc và các bệnh
+ác tính dòng tủy; những bệnh ác tính thứ phát như vậy có thể liên quan đến tuổi tác, sự hiện diện
+của tình trạng tạo máu dòng vô tính, và việc tiếp xúc với hóa trị liệu trước đó hoặc các phương pháp
+điều trị chống ung thư khác. Cách tiếp cận chung của liệu pháp CAR-T đang trong quá trình phát triển nhanh chóng, bao gồm
+các thử nghiệm với tế bào CAR T nhắm vào các kháng nguyên khác nhau cho khối u đặc và các
+bệnh ác tính huyết học khác cũng như tế bào CAR T với các cấu trúc phân tử khác nhau và các
+vector chuyển gen khác nhau. Những thách thức còn lại trong lĩnh vực và ứng dụng các phương
+pháp tế bào T nhận nuôi bao gồm: (1) vi môi trường ức chế miễn dịch liên quan đến hầu hết các
+khối u đặc, và các nghiên cứu gần đây tiếp tục biến đổi tế bào T bằng các biện pháp đối phó với tín
+hiệu ức chế của khối u; (2) các độc tính thần kinh và viêm toàn thân cấp tính và nghiêm trọng (mặc
+dù hiếm khi gây tử vong) trong giai đoạn tăng sinh tế bào T và tiêu diệt khối u, thường đòi hỏi phải
+tiếp cận chăm sóc tích cực để xử trí lâm sàng; (3) các tác động chệch mục tiêu hoặc trúng đích
+nhưng ngoài khối u có thể làm tổn thương các mô bình thường của vật chủ (ví dụ: các tế bào B bình
+thường sau liệu pháp CAR CD19); và (4) chi phí, thời gian và sự phức tạp của quá trình sản xuất, vốn là những vấn đề đặc biệt nan giải khi nhắm vào các kháng nguyên duy nhất đối với các đột biến
+riêng lẻ của từng khối u (tân kháng nguyên - neoantigen), thay vì các kháng nguyên liên quan đến
+khối u được chia sẻ rộng rãi. Các biến đổi không thuộc miễn dịch đối với vật chủ Việc chuyển gen có thể được sử dụng để bảo
+vệ các tế bào bình thường khỏi độc tính của hóa trị liệu và nhờ đó làm tăng chỉ số điều trị của các
+thuốc này. Phương pháp tiếp cận được nghiên cứu sâu rộng nhất là tải nạp các tế bào tạo máu bằng
+các gen mã hóa tính kháng thuốc hóa trị, bao gồm gen đa kháng thuốc MDRI hoặc gen mã hóa O6- methylguanine DNA methyltransferase (MGMT). Mặc dù các phương pháp tiếp cận này làm giảm
+độc tính huyết học, việc tăng liều độc tế bào nhanh chóng bộc lộ các độc tính giới hạn liều đối với
+các hệ cơ quan khác. Tính kháng hóa trị cũng có thể được thiết kế kỹ thuật vào các tế bào miễn dịch
+được tái định hướng để nhắm vào ung thư, cho phép điều trị kết hợp tế bào với hóa trị liệu. Cuối cùng, chuyển gen có thể được sử dụng để ức chế sự sinh mạch của vật chủ cần thiết cho sự
+phát triển của khối u, ví dụ bằng cách biểu hiện cấu thành các chất ức chế như angiostatin và
+endostatin, hoặc chuyển các tế bào T được biến đổi gen để nhận diện các kháng nguyên đặc hiệu
+cho hệ mạch máu mới hình thành. Những nghiên cứu này đang trong các giai đoạn sớm.
+## CÁC PHƯƠNG PHÁP TIẾP CẬN KẾT HỢP: BIẾN ĐỔI VẬT CHỦ VÀ KHỐI
+## U BẰNG LIỆU PHÁP VIRUS — CÁC VIRUS MIỄN DỊCH - TIÊU KHỐI U
+Những loại virus này được biến đổi gen để nhân lên trong các tế bào ác tính nhưng không nhân lên
+trong các tế bào bình thường. Do đó, các vector tự sao chép sẽ tăng sinh và lan rộng trong khối u, tạo thuận lợi cho việc loại bỏ khối u sau cùng. Tuy nhiên, các giới hạn về mặt vật lý đối với sự lan
+rộng của virus, bao gồm xơ hóa, các tế bào bình thường xen kẽ, màng đáy và các vùng hoại tử bên
+trong khối u, có thể làm giảm hiệu quả lâm sàng, và hoạt tính của chúng chống lại bệnh di căn đã
+được chứng minh là còn hạn chế. Gần đây, FDA đã cấp phép phê duyệt cho talimogene
+laherparepvec, một virus herpes tiêu u có chứa gen yếu tố kích thích khuẩn lạc bạch cầu hạt - đại
+thực bào (GM-CSF) ở người, để điều trị u hắc tố. Thành công này đã dẫn đến sự quan tâm trở lại
+trong việc kết hợp sự phá hủy khối u tại chỗ và giải phóng kháng nguyên khối u do virus tiêu u làm
+trung gian trực tiếp với việc huy động đáp ứng miễn dịch toàn thân qua trung gian các gen kích
+thích miễn dịch có trong virus tiêu u. Về nguyên tắc, các virus miễn dịch - tiêu u như vậy sẽ tạo ra
+đáp ứng ở cả bệnh lý tại chỗ và bệnh di căn. Nhiều tác nhân virus mới hiện đang bước vào các thử
+nghiệm lâm sàng giai đoạn sớm. TÓM TẮT VÀ HƯỚNG ĐI TƯƠNG LAI
+Các liệu pháp tế bào và gen đã tiến triển từ những khởi đầu ngập ngừng để đạt được vị thế hiện tại
+là lĩnh vực phát triển nhanh nhất của y học và ngành công nghiệp chăm sóc sức khỏe. Tốc độ tiến
+hóa kỹ thuật dẫn đến một bức tranh toàn cảnh liên tục thay đổi. Các tiến bộ then chốt có khả năng
+đóng vai trò quan trọng hơn trong thập kỷ tới bao gồm các capsid AAV được thiết kế kỹ thuật sinh
+học chọn lọc theo ái tính và tăng mức độ biểu hiện, dẫn đến liều lượng thấp hơn, ít biến cố bất lợi
+hơn và giảm bớt gánh nặng sản xuất; mở rộng các thử nghiệm điều trị từ các rối loạn đơn gen sang
+các rối loạn mắc phải phức tạp, bao gồm suy tim mạn tính, thoái hóa hoàng điểm liên quan đến tuổi
+tác và bệnh Alzheimer; tiếp tục mở rộng chỉnh sửa bộ gen in vivo; và ứng dụng công nghệ CAR-T
+cho các khối u đặc và các rối loạn tự miễn (ví dụ: lupus ban đỏ hệ thống). Sức mạnh và tính linh
+hoạt của các phương pháp tiếp cận liệu pháp gen đến mức hiện có rất ít thực thể bệnh lý nghiêm
+trọng mà không có liệu pháp gen đang được phát triển. Các sản phẩm được phê duyệt và các ví dụ
+về thành công lâm sàng hiện nay rất phong phú, và các liệu pháp tế bào và gen có khả năng ngày
+càng trở nên quan trọng với tư cách là các phương thức điều trị trong thế kỷ hai mươi mốt. Việc
+hiện thực hóa các lợi ích điều trị của y học phân tử hiện đại sẽ phụ thuộc vào sự tiến bộ không
+ngừng trong công nghệ liệu pháp tế bào và gen. Tài liệu tham khảo (References — giữ nguyên văn)
+Al-Zaidy SA et al: AVXS-101 (onasemnogene abeparvovec) for SMA1: Comparative study with a prospective natural history cohort. J Neuromuscular Dis 6:307, 2019. Frangoul H et al: CRISPR-Cas9 gene editing for sickle cell disease and β-thalassemia. N Engl J Med 384:252, 2021. Fumagalli F et al: Lentiviral haematopoietic stem-cell gene therapy for early-onset metachromatic leukodystrophy: Long-term results
+from a non-randomised, open-label, phase 1/2 trial and expanded access. Lancet 399:372, 2022. High KA, Roncarolo MG: Gene therapy. N Engl J Med 381:455, 2019. June CH, Sadelain M: Chimeric antigen receptor therapy. N Engl J Med 379:64, 2018. Kanter J et al: Biologic and clinical efficacy of LentiGlobin for sickle cell disease. N Engl J Med 386:617, 2022. Larson RC, Maus MV: Recent advances and discoveries in the mechanisms and functions of CAR T cells. Nat Rev Cancer 21:145, 2021. Longhurst HJ et al: CRISPR-Cas9 in vivo gene editing of KLKB1 for hereditary angioedema. N Engl J Med 390:432, 2024. Pipe SW et al: Gene therapy with etranacogene dezaparvovec for hemophilia B. N Engl J Med 388:706, 2023. Ruella M et al: Mechanisms of resistance to chimeric antigen receptor-T cells in haematological malignancies. Nat Rev Drug Discov
+22:976, 2023.
+Tabebordbar M et al: Directed evolution of a family of AAV capsid variants enabling potent muscle-directed gene delivery across
+species. Cell 184:4919, 2021. Verdun N, Marks P: Secondary cancers after chimeric antigen receptor T-cell therapy. N Engl J Med 390:584, 2024.

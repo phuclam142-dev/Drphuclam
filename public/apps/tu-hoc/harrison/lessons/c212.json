@@ -1,0 +1,112 @@
+{
+ "ch": 212,
+ "section": 5,
+ "title_vi": "Bệnh Rubella",
+ "title_en": "Rubella (German Measles)",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Mô tả đặc điểm dịch tễ, thời kỳ ủ bệnh, biểu hiện lâm sàng của rubella mắc phải và tam chứng kinh điển của hội chứng rubella bẩm sinh (CRS).",
+  "Thực hành chẩn đoán huyết thanh học (IgM, IgG cặp đôi, ái lực IgG), RT-PCR ở trẻ CRS và lịch tiêm chủng MMR dự phòng."
+ ],
+ "read": [
+  {
+   "t": "Rubella có thời kỳ ủ bệnh 14 ngày (dao động 12–23 ngày). Ở trẻ lớn và người lớn, thời kỳ tiền triệu 1–5 ngày (sốt nhẹ, mệt mỏi, triệu chứng hô hấp trên) thường đi trước ban dát sẩn nhẹ. Nhờ tiêm chủng thường quy tại Hoa Kỳ từ năm 1969, số ca rubella giảm >99%; trong giai đoạn 2010–2022 chỉ có 66 ca được báo cáo nhưng 71% xảy ra ở người 20–49 tuổi (bao gồm phụ nữ tuổi sinh đẻ). Hậu quả nặng nhất xảy ra khi phụ nữ nhiễm bệnh trong thai kỳ, đặc biệt trong tam cá nguyệt đầu tiên, gây sảy thai, thai chết lưu, sinh non hoặc hội chứng rubella bẩm sinh (CRS). Đặc trưng của nhiễm trùng thai nhi là nhiễm trùng mạn tính kéo dài trong tử cung và lên đến 1 năm sau sinh; tam chứng kinh điển của CRS (đục thủy tinh thể, suy giảm thính lực và dị tật tim) gặp ở ~10% trẻ sơ sinh mắc CRS."
+  },
+  {
+   "t": "Chẩn đoán rubella mắc phải chủ yếu dựa vào huyết thanh học: phát hiện kháng thể IgM (phát hiện được tối đa 6 tuần sau nhiễm) hoặc tăng gấp bốn lần hiệu giá IgG giữa mẫu giai đoạn cấp (lấy trong 7–10 ngày sau khởi phát) và mẫu hồi phục (~14–21 ngày sau mẫu đầu). Kháng thể IgG trưởng thành (ái lực cao) gợi ý đợt nhiễm xảy ra ít nhất 2 tháng trước đó. Với CRS, cần chẩn đoán phòng xét nghiệm vì biểu hiện lâm sàng không đặc hiệu; trẻ mắc CRS có thể bài tiết virus tới 1 năm, nhưng mẫu RT-PCR dương tính cao nhất nếu lấy trong vòng 6 tháng đầu sau sinh. Không có điều trị đặc hiệu cho rubella; dự phòng tại Hoa Kỳ bằng vắc-xin MMR tiêm liều 1 lúc 12–15 tháng tuổi và liều 2 lúc 4–6 tuổi."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tam chứng kinh điển của hội chứng rubella bẩm sinh (CRS) gồm những gì và nguy cơ cao nhất ở giai đoạn nào của thai kỳ?",
+   "a": "Hậu quả nặng nhất xảy ra khi mẹ nhiễm trong tam cá nguyệt đầu tiên. Tam chứng kinh điển của CRS gồm đục thủy tinh thể, suy giảm thính lực và dị tật tim (được ghi nhận ở ~10% trẻ sơ sinh mắc CRS)."
+  },
+  {
+   "q": "Quy chuẩn lấy mẫu huyết thanh cặp đôi IgG và ý nghĩa của xét nghiệm ái lực IgG trong rubella?",
+   "a": "Để tìm hiệu giá IgG tăng gấp 4 lần, lấy mẫu giai đoạn cấp trong vòng 7–10 ngày sau khởi phát và mẫu hồi phục sau mẫu đầu ~14–21 ngày (IgM phát hiện được tối đa 6 tuần). Sự hiện diện của IgG ái lực cao cho thấy nhiễm trùng xảy ra ít nhất 2 tháng trước đó."
+  },
+  {
+   "q": "Thời gian bài tiết virus ở trẻ mắc rubella bẩm sinh và lịch tiêm chủng MMR thường quy tại Hoa Kỳ?",
+   "a": "Trẻ sơ sinh mắc rubella bẩm sinh bài tiết virus kéo dài đến 1 năm, nhưng RT-PCR có khả năng dương tính cao nhất khi lấy mẫu trong 6 tháng đầu sau sinh. Lịch tiêm MMR tại Hoa Kỳ: liều 1 lúc 12–15 tháng tuổi và liều 2 lúc 4–6 tuổi."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tam chứng kinh điển của hội chứng rubella bẩm sinh (CRS), được ghi nhận ở ~10% trẻ sơ sinh mắc CRS, bao gồm ba dị tật nào?",
+   "o": [
+    "Đục thủy tinh thể, suy giảm thính lực và dị tật tim",
+    "Tật đầu nhỏ, vôi hóa nội sọ và điếc tiếp nhận",
+    "Viêm võng mạc, viêm phổi tế bào khổng lồ và xuất huyết tiêu hóa",
+    "Phù thai, cơn bất sản thoáng qua và ban lưới"
+   ],
+   "a": 0,
+   "e": "Tam chứng kinh điển của CRS gồm đục thủy tinh thể, suy giảm thính lực và dị tật tim, gặp ở ~10% trẻ sơ sinh mắc CRS.",
+   "ev": "Hội chứng Rubella bẩm sinh (Congenital Rubella Syndrome) Tam chứng kinh điển của CRS—các biểu hiện lâm sàng gồm đục thủy tinh thể, suy giảm thính lực và dị tật tim—được ghi nhận ở ~10% trẻ sơ sinh mắc CRS."
+  },
+  {
+   "q": "Một phụ nữ mang thai ở tuần thứ 8 có phát ban nghi rubella nhưng xét nghiệm cho thấy kháng thể IgG trưởng thành (ái lực cao). Kết quả này gợi ý điều gì?",
+   "o": [
+    "Đợt nhiễm cấp vừa mới xảy ra trong vòng 7 ngày qua",
+    "Cần dùng ngay tecovirimat để phòng CRS",
+    "Chắc chắn trẻ sinh ra sẽ bài tiết virus trong 10 năm",
+    "Đợt nhiễm trùng đã xảy ra ít nhất 2 tháng trước đó"
+   ],
+   "a": 3,
+   "e": "Sự hiện diện của các kháng thể IgG trưởng thành (ái lực cao) rất có thể cho thấy đợt nhiễm trùng đã xảy ra ít nhất 2 tháng trước đó.",
+   "ev": "Sự hiện diện của các kháng thể IgG trưởng thành (ái lực cao) rất có thể cho thấy một đợt nhiễm trùng đã xảy ra ít nhất 2 tháng trước đó."
+  },
+  {
+   "q": "Để chứng minh hiệu giá kháng thể IgG tăng gấp bốn lần trong chẩn đoán rubella mắc phải cấp tính, thời điểm thu thập hai mẫu huyết thanh chuẩn là khi nào?",
+   "o": [
+    "Mẫu cấp trong vòng 7–10 ngày sau khởi phát; mẫu hồi phục ~14–21 ngày sau mẫu đầu tiên",
+    "Mẫu cấp ngay giờ đầu; mẫu hồi phục sau 48 giờ",
+    "Mẫu cấp sau 1 tháng; mẫu hồi phục sau 6 tháng",
+    "Chỉ cần một mẫu IgM sau 3 tháng"
+   ],
+   "a": 0,
+   "e": "Mẫu giai đoạn cấp thu thập trong vòng 7–10 ngày sau khởi phát bệnh và mẫu giai đoạn hồi phục ~14–21 ngày sau mẫu đầu tiên.",
+   "ev": "Để phát hiện sự gia tăng hiệu giá kháng thể IgG biểu thị bệnh cấp tính, mẫu huyết thanh giai đoạn cấp nên được thu thập trong vòng 7–10 ngày sau khi khởi phát bệnh và mẫu giai đoạn hồi phục ~14–21 ngày sau mẫu đầu tiên."
+  },
+  {
+   "q": "Ở một trẻ sơ sinh nghi mắc hội chứng rubella bẩm sinh, thời điểm nào thu thập bệnh phẩm làm xét nghiệm RT-PCR cho khả năng dương tính cao nhất?",
+   "o": [
+    "Chỉ trong 24 giờ đầu sau sinh",
+    "Sau khi trẻ được 2 tuổi",
+    "Trong vòng 6 tháng đầu sau sinh (trẻ có thể bài tiết virus tối đa 1 năm)",
+    "Sau khi tiêm liều MMR thứ nhất lúc 12–15 tháng"
+   ],
+   "a": 2,
+   "e": "Trẻ sơ sinh mắc rubella bẩm sinh có thể bài tiết virus tới 1 năm, nhưng mẫu bệnh phẩm cho RT-PCR dễ dương tính nhất nếu thu thập trong 6 tháng đầu sau sinh.",
+   "ev": "Trẻ sơ sinh mắc rubella bẩm sinh có thể bài tiết virus trong tối đa 1 năm, nhưng các mẫu bệnh phẩm cho RT-PCR có khả năng dương tính cao nhất nếu thu thập trong vòng 6 tháng đầu sau sinh."
+  },
+  {
+   "q": "Lịch tiêm chủng vắc-xin MMR thường quy tại Hoa Kỳ để phòng ngừa rubella được khuyến cáo vào các độ tuổi nào?",
+   "o": [
+    "Liều 1 lúc sơ sinh; liều 2 lúc 6 tháng tuổi",
+    "Liều 1 lúc 12–15 tháng tuổi; liều 2 lúc 4–6 tuổi",
+    "Chỉ tiêm một liều duy nhất lúc 11–12 tuổi",
+    "Tiêm hai liều cách nhau 28 ngày cho mọi phụ nữ đang mang thai"
+   ],
+   "a": 1,
+   "e": "Lịch tiêm chủng rubella thường quy tại Hoa Kỳ gồm liều MMR đầu tiên lúc 12–15 tháng tuổi và liều thứ hai lúc 4–6 tuổi.",
+   "ev": "Khuyến cáo về lịch tiêm chủng rubella thường quy tại Hoa Kỳ là liều vắc-xin MMR đầu tiên lúc 12–15 tháng tuổi và liều thứ hai lúc 4–6 tuổi."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c212_01",
+   "q": "Một trẻ em xuất hiện ban dát sẩn nhẹ trên da như minh họa, sau thời kỳ ủ bệnh trung bình 14 ngày (12–23 ngày). Trong xét nghiệm huyết thanh học để chẩn đoán nhiễm trùng mắc phải này, kháng thể IgM đặc hiệu thường còn phát hiện được tối đa trong bao lâu sau nhiễm?",
+   "o": [
+    "Tối đa 72 giờ",
+    "Tối đa 6 tuần",
+    "Tối đa 6 tháng",
+    "Suốt đời"
+   ],
+   "a": 1,
+   "e": "Sau khi nhiễm virus rubella, kháng thể IgM có thể phát hiện được trong tối đa 6 tuần.",
+   "ev": "Sau khi nhiễm virus rubella, kháng thể IgM có thể phát hiện được trong tối đa 6 tuần."
+  }
+ ]
+}

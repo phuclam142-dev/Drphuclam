@@ -1,0 +1,116 @@
+{
+ "ch": 455,
+ "section": 13,
+ "title_vi": "Xơ cứng rải rác",
+ "title_en": "Multiple Sclerosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được dịch tễ học (tỷ lệ nữ/nam ~3:1), diễn tiến lâm sàng hiện nay (<1%/năm chuyển sang SPMS) và đặc điểm hình ảnh MRI (>6 mm ở các vị trí đặc trưng), điện thế gợi (EP) trong chẩn đoán MS.",
+  "Biết cách phòng ngừa tác dụng phụ khi dùng glucocorticoid điều trị đợt tái phát và quản lý biến chứng đường tiết niệu, rối loạn cương dương ở bệnh nhân MS."
+ ],
+ "read": [
+  {
+   "t": "Xơ cứng rải rác (MS) là bệnh tự miễn của hệ thần kinh trung ương đặc trưng bởi viêm mạn tính, mất myelin, tăng sinh tế bào đệm và mất sợi trục; phụ nữ mắc nhiều gấp khoảng 3 lần nam giới. Nhờ các liệu pháp điều trị hiệu quả sớm trong giai đoạn tái phát, tỷ lệ tiến triển thành MS tiến triển thứ phát (SPMS) hiện ước tính <1% mỗi năm."
+  },
+  {
+   "t": "Trên MRI, các tổn thương >6 mm tại thể chai, chất trắng quanh não thất, thân não, tiểu não hoặc tủy sống rất hữu ích cho chẩn đoán; bất thường điện thế gợi (EP) gặp ở 80–90% bệnh nhân. Điều trị đợt cấp bằng glucocorticoid cần phối hợp chế độ ăn ít muối, giàu kali và tránh lợi tiểu mất kali. Bệnh nhân có nước tiểu tồn dư >200 mL có nguy cơ cao nhiễm khuẩn tiết niệu."
+  }
+ ],
+ "points": [
+  {
+   "q": "Đặc điểm vị trí và kích thước tổn thương MRI hữu ích cho chẩn đoán MS là gì?",
+   "a": "Các tổn thương >6 mm nằm ở thể chai, chất trắng quanh não thất, thân não, tiểu não hoặc tủy sống."
+  },
+  {
+   "q": "Tần suất bất thường điện thế gợi (EP) ở bệnh nhân MS là bao nhiêu?",
+   "a": "Bất thường trên một hoặc nhiều phương thức EP xảy ra ở 80–90% bệnh nhân MS (thường chậm rõ rệt thời gian tiềm phục)."
+  },
+  {
+   "q": "Cần lưu ý chế độ ăn và thuốc gì khi dùng glucocorticoid ngắn hạn điều trị đợt tái phát MS?",
+   "a": "Áp dụng chế độ ăn ít muối, giàu kali và tránh các thuốc lợi tiểu làm mất kali (có thể dùng lithium carbonate 300 mg BID nếu mất ngủ/rối loạn cảm xúc)."
+  },
+  {
+   "q": "Ngưỡng thể tích nước tiểu tồn dư sau đi tiểu nào làm tăng cao nguy cơ nhiễm khuẩn tiết niệu ở bệnh nhân MS, và điều trị rối loạn cương dương bằng nhóm thuốc nào?",
+   "a": "Nước tiểu tồn dư >200 mL làm tăng nguy cơ nhiễm khuẩn tiết niệu; rối loạn cương dương điều trị chuẩn bằng sildenafil (50–100 mg), tadalafil (5–20 mg) hoặc vardenafil (5–20 mg) uống 1–2 giờ trước quan hệ."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tỷ lệ mắc bệnh xơ cứng rải rác (MS) giữa nữ giới và nam giới là khoảng bao nhiêu?",
+   "o": [
+    "Nam nhiều gấp 3 lần nữ",
+    "Phụ nữ mắc bệnh nhiều gấp khoảng 3 lần nam giới",
+    "Tỷ lệ ngang nhau 1:1",
+    "Phụ nữ mắc nhiều gấp 10 lần nam giới"
+   ],
+   "a": 1,
+   "e": "Phụ nữ mắc bệnh xơ cứng rải rác nhiều gấp khoảng 3 lần so với nam giới.",
+   "ev": "Phụ nữ mắc bệnh nhiều gấp khoảng 3 lần so với nam giới."
+  },
+  {
+   "q": "Trong kỷ nguyên sử dụng rộng rãi các liệu pháp điều trị hiệu quả cho MS, tỷ lệ tiến triển thành thể tiến triển thứ phát (SPMS) mỗi năm được ước tính là bao nhiêu?",
+   "o": [
+    ">50% mỗi năm",
+    "10–15% mỗi năm",
+    "25–30% mỗi năm",
+    "<1% mỗi năm"
+   ],
+   "a": 3,
+   "e": "Các loạt ca gần đây cho thấy tỷ lệ tiến triển thành SPMS thấp hơn nhiều so với trước, ước tính <1% mỗi năm nhờ các liệu pháp điều trị hiệu quả sớm.",
+   "ev": "Tuy nhiên, các loạt ca gần đây hơn đã chỉ ra tỷ lệ tiến triển thành SPMS thấp hơn nhiều, ước tính <1% mỗi năm, có khả năng do việc sử dụng rộng rãi các liệu pháp ngày càng hiệu quả cho MS."
+  },
+  {
+   "q": "Đặc điểm tổn thương trên MRI nào sau đây đặc biệt hữu ích để chẩn đoán bệnh xơ cứng rải rác?",
+   "o": [
+    "Tổn thương đơn độc chỉ khu trú ở vỏ não thùy chẩm",
+    "Vôi hóa đối xứng hai bên hạch nền <2 mm",
+    "Tổn thương >6 mm ở thể chai, chất trắng quanh não thất, thân não, tiểu não hoặc tủy sống",
+    "Tổn thương giảm tín hiệu trên T2 không bao giờ gặp ở tủy sống"
+   ],
+   "a": 2,
+   "e": "Các tổn thương kích thước >6 mm phân bố tại thể chai, chất trắng quanh não thất, thân não, tiểu não hoặc tủy sống có giá trị chẩn đoán cao trong MS.",
+   "ev": "Các tổn thương >6 mm nằm ở thể chai, chất trắng quanh não thất, thân não, tiểu não, hoặc tủy sống đặc biệt hữu ích cho chẩn đoán."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân MS có bất thường trên một hoặc nhiều phương thức điện thế gợi (EP) là bao nhiêu?",
+   "o": [
+    "80–90%",
+    "30–40%",
+    "10–20%",
+    "100%"
+   ],
+   "a": 0,
+   "e": "Bất thường trên một hoặc nhiều phương thức điện thế gợi (EP) xảy ra ở 80–90% bệnh nhân MS.",
+   "ev": "Bất thường trên một hoặc nhiều phương thức EP xảy ra ở 80–90% bệnh nhân MS."
+  },
+  {
+   "q": "Ở bệnh nhân MS có rối loạn chức năng bàng quang, ngưỡng thể tích nước tiểu tồn dư sau khi đi tiểu nào làm tăng nguy cơ nhiễm khuẩn đường tiết niệu?",
+   "o": [
+    ">200 mL",
+    ">50 mL",
+    ">100 mL",
+    ">20 mL"
+   ],
+   "a": 0,
+   "e": "Bệnh nhân MS có thể tích nước tiểu tồn dư sau đi tiểu >200 mL có nguy cơ cao bị nhiễm khuẩn đường tiết niệu.",
+   "ev": "Bệnh nhân có thể tích nước tiểu tồn dư sau khi đi tiểu >200 mL có nguy cơ cao bị nhiễm trùng."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c455_03",
+   "q": "Hình ảnh cộng hưởng từ (MRI) sọ não của một phụ nữ trẻ có đợt giảm thị lực và tê bì nửa người cho thấy nhiều mảng tăng tín hiệu T2 phân bố quanh não thất bên và vuông góc với thể chai. Đây là hình ảnh đặc trưng của bệnh lý nào?",
+   "o": [
+    "Xơ cứng rải rác (MS)",
+    "Máu tụ ngoài màng cứng",
+    "Áp xe não do tụ cầu",
+    "U màng não vôi hóa"
+   ],
+   "a": 0,
+   "e": "MRI trong xơ cứng rải rác điển hình có các tổn thương tăng tín hiệu >6 mm tại chất trắng quanh não thất và thể chai.",
+   "ev": "Hình 455-3: Các dấu hiệu chụp cộng hưởng từ trong bệnh xơ cứng rải rác (MS)"
+  }
+ ]
+}

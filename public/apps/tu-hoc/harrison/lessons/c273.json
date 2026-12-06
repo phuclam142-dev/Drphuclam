@@ -1,0 +1,98 @@
+{
+ "ch": 273,
+ "section": 6,
+ "title_vi": "Hở van động mạch chủ",
+ "title_en": "Aortic Regurgitation",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt đặc điểm huyết động, diễn tiến và thời điểm phẫu thuật giữa hở van động mạch chủ cấp tính và mạn tính.",
+  "Nêu nguyên tắc điều trị nội khoa tạm thời, đánh giá mạch vành trước mổ và điều trị nguyên nhân giang mai trong hở van động mạch chủ."
+ ],
+ "read": [
+  {
+   "t": "Hở van động mạch chủ (AR) có thể do bệnh van nguyên phát, bệnh gốc động mạch chủ hoặc phối hợp cả hai. Trong AR mạn tính, thành thất trái dày đáng kể (tim nặng đôi khi >1000 g); khởi phát triệu chứng hoặc rối loạn chức năng tâm thu thất trái là chỉ định phẫu thuật, còn lợi tiểu và thuốc giãn mạch (ACEI, ARB, chẹn canxi DHP, hydralazine) đóng vai trò tạm thời."
+  },
+  {
+   "t": "Ngược lại, trong AR cấp tính, độ giãn nở thất trái bình thường hoặc giảm làm áp lực tâm trương thất trái tăng nhanh chóng (đôi khi >40 mmHg); phẫu thuật là phương pháp được lựa chọn và thường cần tiến hành trong vòng 24 giờ kể từ khi chẩn đoán. Trước mổ cần chụp mạch vành (hoặc CT mạch vành) ở người có nguy cơ bệnh mạch vành; viêm động mạch chủ do giang mai phải điều trị đủ liệu trình penicillin."
+  }
+ ],
+ "points": [
+  {
+   "q": "Sự khác biệt huyết động thất trái giữa hở van động mạch chủ cấp tính và mạn tính là gì?",
+   "a": "AR mạn tính gây dày thành thất trái đáng kể (tim có thể nặng >1000 g); trong AR cấp tính, độ giãn nở thất trái bình thường hoặc giảm nên áp lực tâm trương thất trái tăng nhanh chóng, đôi khi lên mức >40 mmHg."
+  },
+  {
+   "q": "Chỉ định và khung thời gian phẫu thuật trong AR cấp tính so với AR mạn tính?",
+   "a": "Trong AR cấp tính, phẫu thuật là phương pháp được lựa chọn và thường cần thiết trong vòng 24 giờ kể từ khi chẩn đoán. Trong AR mạn tính, chỉ định phẫu thuật đặt ra khi khởi phát triệu chứng hoặc có rối loạn chức năng tâm thu thất trái."
+  },
+  {
+   "q": "Các thuốc nội khoa dùng tạm thời trong AR mạn tính và điều trị căn nguyên đặc hiệu?",
+   "a": "Thuốc lợi tiểu và thuốc giãn mạch (ACEI, ARB, chẹn kênh canxi nhóm dihydropyridine hoặc hydralazine) có thể hữu ích tạm thời. Bệnh nhân viêm động mạch chủ do giang mai cần được điều trị đủ một liệu trình penicillin."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong hở van động mạch chủ (AR) cấp tính, áp lực tâm trương thất trái tăng nhanh chóng và đôi khi có thể đạt mức nào?",
+   "o": [
+    ">40 mmHg",
+    ">15 mmHg",
+    ">10 mmHg",
+    "Luôn giảm xuống <5 mmHg"
+   ],
+   "a": 0,
+   "e": "Do thất trái chưa kịp thích nghi (độ giãn nở bình thường hoặc giảm), áp lực tâm trương thất trái tăng đột ngột, đôi khi >40 mmHg trong AR cấp.",
+   "ev": "Độ giãn nở của thất trái bình thường hoặc giảm, và áp lực tâm trương thất trái tăng nhanh chóng, đôi khi lên các mức >40 mmHg."
+  },
+  {
+   "q": "Trong hở van động mạch chủ cấp tính, phẫu thuật thường cần được tiến hành trong khoảng thời gian nào kể từ khi có chẩn đoán?",
+   "o": [
+    "Sau 3 tháng điều trị nội khoa tối ưu",
+    "Trong vòng 24 giờ",
+    "Sau 1 năm theo dõi bằng siêu âm tim",
+    "Chỉ mổ khi EF <20%"
+   ],
+   "a": 1,
+   "e": "AR cấp tính là cấp cứu ngoại khoa, phẫu thuật là lựa chọn hàng đầu và thường cần thiết trong vòng 24 giờ sau chẩn đoán.",
+   "ev": "Phẫu thuật là phương pháp điều trị được lựa chọn và thường cần thiết trong vòng 24 giờ kể từ khi có chẩn đoán."
+  },
+  {
+   "q": "Chỉ định phẫu thuật ở bệnh nhân hở van động mạch chủ (AR) mạn tính là gì?",
+   "o": [
+    "Chỉ định ngay khi mới nghe thấy tiếng thổi nhẹ",
+    "Chỉ khi tim nặng >1000 g trên CT",
+    "Khi khởi phát các triệu chứng hoặc có rối loạn chức năng tâm thu thất trái",
+    "Không bao giờ phẫu thuật AR mạn tính"
+   ],
+   "a": 2,
+   "e": "Sự xuất hiện triệu chứng hoặc rối loạn chức năng tâm thu thất trái là chỉ định phẫu thuật trong AR mạn tính.",
+   "ev": "Sự khởi phát các triệu chứng, hoặc rối loạn chức năng tâm thu thất trái, là một chỉ định cho phẫu thuật."
+  },
+  {
+   "q": "Trước phẫu thuật AR ở bệnh nhân có nguy cơ mắc bệnh động mạch vành, xét nghiệm nào được thực hiện thường quy để đánh giá giải phẫu mạch vành?",
+   "o": [
+    "Nghiệm pháp bàn nghiêng",
+    "Chọc dịch màng ngoài tim",
+    "Đo chức năng hô hấp",
+    "Chụp mạch vành (hoặc chụp CT mạch vành ở nhiều bệnh nhân)"
+   ],
+   "a": 3,
+   "e": "Chụp mạch vành (hoặc CT mạch vành) được thực hiện thường quy trước mổ ở bệnh nhân có nguy cơ bệnh mạch vành.",
+   "ev": "Chụp mạch vành được thực hiện thường quy ở những bệnh nhân có nguy cơ mắc bệnh động mạch vành trước khi phẫu thuật, mặc dù thông tin giải phẫu này cũng có thể thu được ở nhiều bệnh nhân bằng chụp CT mạch vành."
+  },
+  {
+   "q": "Bệnh nhân bị hở van động mạch chủ do viêm động mạch chủ giang mai cần được điều trị đặc hiệu bằng thuốc gì?",
+   "o": [
+    "Một liệu trình đầy đủ penicillin",
+    "Colchicine kéo dài 6 tháng",
+    "Corticosteroid liều xung đơn độc",
+    "Isoniazid và rifampicin"
+   ],
+   "a": 0,
+   "e": "Bệnh nhân viêm động mạch chủ do giang mai phải được điều trị đủ một liệu trình penicillin.",
+   "ev": "Bệnh nhân viêm động mạch chủ do giang mai nên được điều trị đủ một liệu trình penicillin (Chương 187)."
+  }
+ ],
+ "imgq": []
+}

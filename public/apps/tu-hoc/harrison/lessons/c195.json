@@ -1,0 +1,102 @@
+{
+ "ch": 195,
+ "section": 5,
+ "title_vi": "Các nguyên lý của virus học y khoa",
+ "title_en": "Principles of Medical Virology",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu bản chất ký sinh nội bào bắt buộc của virus, thời gian ủ bệnh tại vị trí xâm nhập và cơ chế thiết lập tiềm ẩn của HSV-1.",
+  "Nắm được khái niệm liều gây chết LD50, ứng dụng RT-PCR trong chuẩn hóa liều vector vắc-xin và nguyên tắc chung của liệu pháp kháng virus."
+ ],
+ "read": [
+  {
+   "t": "Virus là những ký sinh trùng nội bào bắt buộc, phải xâm nhập tế bào túc chủ để nhân lên và lan truyền, thường gây tổn thương cho tế bào vật chủ. Khi virus làm tổn thương tế bào/mô và gây bệnh ngay tại vị trí xâm nhập, thời gian ủ bệnh từ lúc tiếp xúc đến khởi phát bệnh có thể rất ngắn, chỉ 1 hoặc 2 ngày. Một số virus có khả năng thiết lập trạng thái tiềm ẩn: ví dụ HSV-1 gây nhiễm ban đầu ở bề mặt niêm mạc rồi đi dọc sợi trục nơron cảm giác để ẩn náu trong thân tế bào nơron."
+  },
+  {
+   "t": "Trong định lượng virus học và phát triển vắc-xin, LD50 là liều lượng virus làm chết 50% số động vật thử nghiệm. Khi đo lường bộ gen virus song song bằng RT-PCR cho phép đánh giá chính xác hơn các lô vector vắc-xin, liều dùng trong thử nghiệm đã được điều chỉnh giảm xuống còn một nửa mức ban đầu. Do virus sao chép trong tế bào người và phụ thuộc nhiều bộ máy của tế bào vật chủ, việc phát triển liệu pháp kháng virus đặc hiệu đặt ra nhiều thách thức chọn lọc."
+  }
+ ],
+ "points": [
+  {
+   "q": "Thời gian ủ bệnh có thể ngắn tới mức nào khi virus gây tổn thương tế bào và gây bệnh ngay tại vị trí xâm nhập?",
+   "a": "Thời gian ủ bệnh giữa lúc tiếp xúc và khởi phát bệnh có thể ngắn chỉ 1 hoặc 2 ngày."
+  },
+  {
+   "q": "HSV-1 thiết lập tình trạng nhiễm trùng tiềm ẩn bằng con đường nào?",
+   "a": "HSV-1 gây nhiễm trùng ban đầu tại các bề mặt niêm mạc và sau đó đi vào sợi trục của một nơron cảm giác để thiết lập tình trạng nhiễm trùng tiềm ẩn trong thân tế bào nơron."
+  },
+  {
+   "q": "Ý nghĩa của chỉ số LD50 trong nghiên cứu virus là gì?",
+   "a": "LD50 là liều lượng virus gây chết cho 50% (một nửa số) động vật thí nghiệm vì bệnh do virus."
+  },
+  {
+   "q": "Việc đo lường song song bộ gen virus bằng RT-PCR đã giúp cải thiện việc chuẩn hóa lô vector vắc-xin như thế nào?",
+   "a": "Cho phép đo lường chính xác hơn các lô vector vắc-xin, dẫn đến việc sửa đổi liều dùng xuống còn một nửa mức ban đầu."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nếu một loại virus gây tổn thương tế bào, mô và phát bệnh ngay tại vị trí xâm nhập, thời gian ủ bệnh có thể ngắn khoảng bao lâu?",
+   "o": [
+    "1 hoặc 2 ngày",
+    "2 đến 4 tuần",
+    "3 đến 6 tháng",
+    "Tối thiểu 14 ngày"
+   ],
+   "a": 0,
+   "e": "Khi virus làm tổn thương tế bào và mô tại chỗ và gây bệnh ngay tại vị trí xâm nhập, thời gian ủ bệnh có thể ngắn chỉ 1 hoặc 2 ngày.",
+   "ev": "Nếu nhiễm virus làm tổn thương các tế bào và mô và gây bệnh tại vị trí xâm nhập, thời gian ủ bệnh giữa lúc tiếp xúc và khởi phát bệnh có thể ngắn chỉ 1 hoặc 2 ngày (1 or 2 days)."
+  },
+  {
+   "q": "Sau khi nhiễm trùng ban đầu tại các bề mặt niêm mạc, HSV-1 di chuyển theo cấu trúc nào để thiết lập trạng thái tiềm ẩn?",
+   "o": [
+    "Đi vào mạch bạch huyết đến tủy xương",
+    "Xâm nhập trực tiếp vào hồng cầu trưởng thành",
+    "Đi vào sợi trục của một nơron cảm giác và thiết lập nhiễm trùng tiềm ẩn trong thân tế bào nơron",
+    "Tồn tại tự do ngoại bào trong dịch não tủy"
+   ],
+   "a": 2,
+   "e": "HSV-1 đi vào sợi trục của một nơron cảm giác sau nhiễm trùng niêm mạc ban đầu và thiết lập trạng thái tiềm ẩn trong thân tế bào nơron.",
+   "ev": "HSV-1 gây nhiễm trùng ban đầu tại các bề mặt niêm mạc và sau đó đi vào sợi trục của một nơron cảm giác và thiết lập tình trạng nhiễm trùng tiềm ẩn trong thân tế bào nơron."
+  },
+  {
+   "q": "Trong virus học thực nghiệm, thuật ngữ LD50 biểu thị điều gì?",
+   "o": [
+    "Liều lượng làm 50% tế bào nuôi cấy sản sinh kháng thể",
+    "Thời gian để 50% hạt virus mất vỏ bọc",
+    "Nồng độ thuốc ức chế 50% sao chép RNA",
+    "Liều lượng gây chết cho 50% động vật thử nghiệm vì bệnh do virus"
+   ],
+   "a": 3,
+   "e": "LD50 là liều lượng virus mà tại đó một nửa số động vật thí nghiệm (50%) chết vì bệnh do virus.",
+   "ev": "Một xét nghiệm thay thế có thể xác định ở liều lượng nào một nửa số động vật thí nghiệm chết vì bệnh do virus (liều gây chết cho 50% động vật thử nghiệm, hoặc LD50)."
+  },
+  {
+   "q": "Nhờ áp dụng các phép đo song song bộ gen virus bằng RT-PCR để chuẩn hóa chính xác hơn các lô vector vắc-xin, liều dùng vắc-xin đã được điều chỉnh ra sao?",
+   "o": [
+    "Sửa đổi xuống còn một nửa mức ban đầu",
+    "Tăng gấp 10 lần mức ban đầu",
+    "Giữ nguyên không đổi",
+    "Loại bỏ hoàn toàn liều nhắc lại"
+   ],
+   "a": 0,
+   "e": "Đo song song bộ gen virus bằng RT-PCR giúp định lượng chính xác hơn các lô vector vắc-xin, và liều dùng được sửa đổi xuống còn một nửa mức ban đầu.",
+   "ev": "Các phép đo song song bộ gen virus bằng RT-PCR đã cho phép đo lường chính xác hơn các lô vector vắc-xin, và liều dùng đã được sửa đổi xuống còn một nửa mức ban đầu."
+  },
+  {
+   "q": "Vì sao virus được xếp là ký sinh trùng nội bào bắt buộc và đặt ra thách thức cho thuốc kháng virus?",
+   "o": [
+    "Vì virus tự tổng hợp protein bên ngoài tế bào nhưng kháng mọi kháng sinh",
+    "Vì virus phải xâm nhập tế bào để nhân lên, sử dụng nhiều bộ máy của tế bào vật chủ",
+    "Vì virus chỉ chứa lipid mà không có vật chất di truyền",
+    "Vì virus không bao giờ gây tổn thương tế bào túc chủ"
+   ],
+   "a": 1,
+   "e": "Virus là ký sinh trùng nội bào bắt buộc, sao chép trong tế bào người và sử dụng nhiều bộ máy của tế bào vật chủ.",
+   "ev": "Virus là các ký sinh trùng nội bào bắt buộc, phải xâm nhập vào tế bào để nhân lên và truyền bá nhằm lây lan sang các tế bào khác. || Virus sao chép trong các tế bào người và sử dụng nhiều bộ máy của tế bào vật chủ."
+  }
+ ],
+ "imgq": []
+}

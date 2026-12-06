@@ -1,0 +1,102 @@
+{
+ "ch": 99,
+ "section": 4,
+ "title_vi": "Các hội chứng thần kinh cận ung thư và viêm não tự miễn",
+ "title_en": "Paraneoplastic Neurologic Syndromes and Autoimmune Encephalitis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày dịch tễ học, mối liên hệ thời gian với chẩn đoán ung thư và nguyên tắc chẩn đoán các rối loạn thần kinh cận ung thư (PNDs).",
+  "Phân biệt đặc điểm hình ảnh, tiên lượng đáp ứng điều trị (kháng nguyên nội bào vs bề mặt, kháng Ma2, LEMS, hội chứng người cứng)."
+ ],
+ "read": [
+  {
+   "t": "Hầu hết các rối loạn thần kinh cận ung thư (PNDs) có cơ chế tự miễn kích hoạt bởi khối u tiềm ẩn, và ở 60% bệnh nhân, triệu chứng thần kinh xuất hiện trước khi phát hiện ung thư. Tuy chỉ gặp ở 0,5–1% tổng số bệnh nhân ung thư, PND ảnh hưởng 2–3% bệnh nhân u nguyên bào thần kinh hoặc SCLC và 30–50% bệnh nhân u tuyến ức. Nếu kháng thể tế bào thần kinh âm tính, chẩn đoán dựa vào chứng minh ung thư và loại trừ nguyên nhân khác; riêng LEMS kết hợp SCLC nếu tầm soát ban đầu âm tính cần sàng lọc khối u định kỳ ít nhất 3 năm."
+  },
+  {
+   "t": "Viêm não/viêm não tủy cận ung thư có kháng nguyên nội bào thường đáp ứng kém với điều trị, ngược lại bệnh có kháng thể bề mặt đáp ứng tốt (rituximab ngày càng được dùng như điều trị bước một). Trong viêm não viền, >50% MRI não thấy tăng tín hiệu FLAIR thùy thái dương trong; ~30% viêm não kháng Ma2 đáp ứng điều trị u (thường u tế bào mầm tinh hoàn) và miễn dịch; ~40% có cơn co giật loạn trương lực cơ mặt-cánh tay báo trước. Hội chứng người cứng điều trị bằng xử trí khối u, glucocorticoid và thuốc tăng GABA-ergic (diazepam, baclofen, valproate, tiagabine, vigabatrin)."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tần suất xuất hiện triệu chứng thần kinh trước chẩn đoán ung thư và tỷ lệ PND ở SCLC, u tuyến ức?",
+   "a": "Ở 60% bệnh nhân, triệu chứng thần kinh xuất hiện trước chẩn đoán ung thư; PND ảnh hưởng 0,5–1% tổng số bệnh nhân ung thư, nhưng lên tới 2–3% ở u nguyên bào thần kinh/SCLC và 30–50% ở u tuyến ức."
+  },
+  {
+   "q": "Chiến lược sàng lọc khối u ở bệnh nhân hội chứng nhược cơ Lambert-Eaton (LEMS) và ý nghĩa vị trí kháng nguyên?",
+   "a": "LEMS cần chụp CT ngực-bụng hoặc PET toàn thân và nếu âm tính phải sàng lọc định kỳ ít nhất 3 năm; viêm não kháng nguyên nội bào đáp ứng kém, còn kháng thể bề mặt đáp ứng tốt (rituximab hiệu quả cao)."
+  },
+  {
+   "q": "Đặc điểm MRI não trong viêm não viền và biểu hiện tiền triệu ở ~40% bệnh nhân?",
+   "a": "Trong >50% trường hợp viêm não viền, MRI cho thấy tăng tín hiệu FLAIR thùy thái dương trong đặc trưng; ở ~40% bệnh nhân, triệu chứng được báo trước bởi cơn co giật loạn trương lực cơ mặt-cánh tay."
+  },
+  {
+   "q": "Phác đồ điều trị tối ưu hội chứng người cứng (stiff-person) và đáp ứng của viêm não kháng Ma2?",
+   "a": "Hội chứng người cứng cần điều trị khối u tiềm ẩn, glucocorticoid và thuốc tăng dẫn truyền GABA-ergic (diazepam, baclofen, valproate, tiagabine, vigabatrin); ~30% viêm não kháng Ma2 đáp ứng điều trị khối u (thường u tế bào mầm tinh hoàn) và miễn dịch."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tỷ lệ bệnh nhân mắc rối loạn thần kinh cận ung thư (PND) có triệu chứng thần kinh xuất hiện TRƯỚC khi chẩn đoán ung thư là bao nhiêu?",
+   "o": [
+    "5%",
+    "60%",
+    "15%",
+    "95%"
+   ],
+   "a": 1,
+   "e": "Ở 60% bệnh nhân PND, triệu chứng thần kinh khởi phát trước khi bệnh ung thư tiềm ẩn được chẩn đoán.",
+   "ev": "Ở 60% bệnh nhân, các triệu chứng thần kinh xuất hiện trước khi chẩn đoán ung thư."
+  },
+  {
+   "q": "Nhóm bệnh nhân nào có tỷ lệ mắc các rối loạn thần kinh cận ung thư (PND) cao nhất (30–50%)?",
+   "o": [
+    "U tuyến ức (thymoma)",
+    "Ung thư biểu mô tế bào đáy da",
+    "U màng não lành tính",
+    "Ung thư tuyến tiền liệt giai đoạn sớm"
+   ],
+   "a": 0,
+   "e": "PND xảy ra ở 0,5–1% bệnh nhân ung thư chung, 2–3% ở u nguyên bào thần kinh hoặc SCLC và tới 30–50% ở bệnh nhân u tuyến ức.",
+   "ev": "Các PND gây tàn phế trên lâm sàng xảy ra ở 0,5–1% tổng số bệnh nhân ung thư, nhưng chúng ảnh hưởng đến 2–3 % bệnh nhân u nguyên bào thần kinh hoặc ung thư phổi tế bào nhỏ (SCLC) và 30–50% bệnh nhân u tuyến ức."
+  },
+  {
+   "q": "Nếu chụp CT ngực-bụng hoặc PET toàn thân ban đầu âm tính ở bệnh nhân hội chứng nhược cơ Lambert-Eaton (LEMS), cần sàng lọc khối u định kỳ trong ít nhất bao lâu?",
+   "o": [
+    "3 tháng",
+    "6 tháng",
+    "3 năm sau chẩn đoán thần kinh",
+    "Không cần sàng lọc lại"
+   ],
+   "a": 2,
+   "e": "Do liên quan chặt chẽ với SCLC, bệnh nhân LEMS có hình ảnh ban đầu âm tính cần được sàng lọc khối u định kỳ trong ít nhất 3 năm sau chẩn đoán thần kinh.",
+   "ev": "Ví dụ, sự kết hợp thường xuyên của hội chứng nhược cơ Lambert-Eaton (LEMS) với SCLC sẽ dẫn đến việc chụp CT ngực và bụng hoặc chụp PET toàn thân và, nếu âm tính, sàng lọc khối u định kỳ trong ít nhất 3 năm sau chẩn đoán thần kinh."
+  },
+  {
+   "q": "Đặc điểm hình ảnh MRI não điển hình gặp ở hơn 50% bệnh nhân viêm não viền là gì?",
+   "o": [
+    "Xuất huyết dưới nhện lan tỏa",
+    "Nhồi máu thân não cấp tính",
+    "Nhiều ổ vôi hóa hạch nền đối xứng",
+    "Tăng tín hiệu FLAIR thùy thái dương trong"
+   ],
+   "a": 3,
+   "e": "Trong >50% trường hợp viêm não viền, MRI não cho thấy tăng tín hiệu FLAIR vùng thùy thái dương trong.",
+   "ev": "Trong >50% các trường hợp, MRI cho thấy tăng tín hiệu FLAIR thùy thái dương trong đặc trưng của viêm não viền (tương tự như Hình 99-2A)."
+  },
+  {
+   "q": "Viêm não liên quan đến kháng thể kháng Ma2 thường gắn liền với khối u nào và khoảng bao nhiêu phần trăm bệnh nhân đáp ứng điều trị?",
+   "o": [
+    "Khối u tân sinh tế bào mầm của tinh hoàn; đáp ứng ~30%",
+    "U nguyên bào thần kinh; đáp ứng 95%",
+    "Ung thư biểu mô thận dạng nhú; đáp ứng 0%",
+    "U màng não; đáp ứng 80%"
+   ],
+   "a": 0,
+   "e": "Khoảng 30% bệnh nhân viêm não kháng Ma2 đáp ứng với điều trị khối u (thường là u tế bào mầm tinh hoàn) và liệu pháp miễn dịch.",
+   "ev": "Khoảng 30% bệnh nhân viêm não liên quan đến kháng Ma2 đáp ứng với điều trị khối u (thường là khối u tân sinh tế bào mầm của tinh hoàn) và liệu pháp miễn dịch."
+  }
+ ],
+ "imgq": []
+}

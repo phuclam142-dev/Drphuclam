@@ -1,0 +1,102 @@
+{
+ "ch": 77,
+ "section": 4,
+ "title_vi": "Sinh học Tế bào Ung thư",
+ "title_en": "Cancer Cell Biology",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt đặc điểm sinh học của tân sinh lành tính và ác tính, bao gồm mất lão hóa sao chép và trốn tránh apoptosis.",
+  "Hiểu cơ chế phân tử của p53, con đường tín hiệu RTK/RAS/PI3K, điều hòa biểu sinh, sinh mạch khối u và liệu pháp CAR-T."
+ ],
+ "read": [
+  {
+   "t": "Tân sinh lành tính phát triển không điều hòa nhưng không xâm lấn mô và không di căn, trong khi tân sinh ác tính có tăng trưởng không điều hòa, xâm lấn mô và khả năng di căn. Tế bào bình thường ngừng phân chia in vitro sau 25–50 lần nhân đôi quần thể (lão hóa sao chép), còn tế bào ung thư vượt qua giới hạn này. Protein p53 ngăn tiến trình chu kỳ tế bào bằng cách hoạt hóa chất ức chế CDK như p21 và/hoặc khởi phát apoptosis (liên kết FADD và procaspase-8 qua miền tử vong)."
+  },
+  {
+   "t": "Nhiều ung thư có hoạt hóa thụ thể tyrosine kinase (RTK) và con đường xuôi dòng như PI3K hoặc đột biến KRAS G12C. Ngoài xét nghiệm mô trực tiếp, xét nghiệm máu tìm đột biến/khuếch đại trong DNA khối u lưu hành có ưu điểm không xâm lấn. Các hướng điều trị sinh học gồm chất ức chế PI3K, chất ức chế HDAC (HDACis), nhắm đích tế bào gốc ung thư, bình thường hóa mạch máu (~5–6 ngày trên mô hình chuột) và liệu pháp CAR-T kháng BCMA trong đa u tủy xương."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tiêu chuẩn phân biệt tân sinh lành tính và ác tính cùng giới hạn nhân đôi của tế bào bình thường?",
+   "a": "Tân sinh lành tính tăng trưởng không điều hòa nhưng không xâm lấn mô hay di căn (ác tính có cả hai); tế bào bình thường ngừng phân chia in vitro sau 25–50 lần nhân đôi quần thể."
+  },
+  {
+   "q": "Cơ chế tác động của p53 và vai trò của FADD/procaspase-8 trong apoptosis?",
+   "a": "p53 làm ngừng chu kỳ tế bào bằng cách kích hoạt chất ức chế CDK như p21 và/hoặc khởi động apoptosis; con đường ngoại sinh dẫn đến liên kết FADD và procaspase-8 với các mô típ miền tử vong."
+  },
+  {
+   "q": "Các đích điều trị và phương pháp theo dõi phân tử nổi bật được nêu trong Chương 77?",
+   "a": "Có các thuốc ức chế PI3K, chất ức chế HDAC (HDACis), thuốc nghiên cứu nhắm KRAS12C, CAR-T kháng BCMA cho đa u tủy xương, và xét nghiệm máu tìm DNA khối u lưu hành không xâm lấn."
+  },
+  {
+   "q": "Các gen đích điển hình như p15Ink4b, glutathione-S-transferase và E-cadherin có vai trò gì?",
+   "a": "p15Ink4b là chất ức chế CDK, glutathione-S-transferase giải độc các dạng oxy phản ứng (ROS), còn E-cadherin quan trọng cho sự hình thành mối nối giữa các tế bào biểu mô."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đặc điểm nào phân biệt khối tân sinh ác tính với khối tân sinh lành tính?",
+   "o": [
+    "Chỉ khối tân sinh ác tính mới có sự tăng trưởng không điều hòa",
+    "Khối tân sinh ác tính có khả năng xâm lấn mô và di căn, còn lành tính thì không",
+    "Khối tân sinh lành tính ngừng phân chia sau 5 lần nhân đôi",
+    "Khối tân sinh ác tính luôn biệt hóa tận cùng"
+   ],
+   "a": 1,
+   "e": "Cả hai đều tăng trưởng không điều hòa, nhưng chỉ tân sinh ác tính có xâm lấn mô và khả năng di căn.",
+   "ev": "Một khối tân sinh là lành tính khi nó phát triển theo cách không được điều hòa mà không có sự xâm lấn mô hoặc di căn. Sự hiện diện của tình trạng tăng trưởng không điều hòa, xâm lấn mô và khả năng di căn là đặc trưng của các khối tân sinh ác tính."
+  },
+  {
+   "q": "Các tế bào bình thường ngừng phân chia in vitro sau khoảng bao nhiêu lần nhân đôi quần thể?",
+   "o": [
+    "25–50 lần",
+    "5–10 lần",
+    "100–150 lần",
+    "Không giới hạn số lần phân chia"
+   ],
+   "a": 0,
+   "e": "Tế bào bình thường trải qua lão hóa sao chép và ngừng phân chia in vitro sau 25–50 lần nhân đôi quần thể.",
+   "ev": "Đặc điểm kiểu hình Mô tả Mất sự lão hóa sao chép Các tế bào bình thường ngừng phân chia in vitro sau 25–50 lần nhân đôi quần thể."
+  },
+  {
+   "q": "Liệu pháp tế bào CAR-T nhắm vào kháng nguyên nào đã được chấp thuận để điều trị bệnh đa u tủy xương?",
+   "o": [
+    "BCMA (kháng nguyên trưởng thành tế bào B)",
+    "E-cadherin",
+    "KRAS G12C",
+    "FADD"
+   ],
+   "a": 0,
+   "e": "Các liệu pháp CAR-T kháng BCMA (B-cell maturation antigen) đã được chấp thuận trong điều trị đa u tủy xương.",
+   "ev": "Ngoài ra, các liệu pháp CAR-T kháng kháng nguyên trưởng thành tế bào B (BCMA) đã được chấp thuận để điều trị đa u tủy xương."
+  },
+  {
+   "q": "Protein p53 làm ngừng tiến trình chu kỳ tế bào chủ yếu thông qua việc kích hoạt yếu tố nào?",
+   "o": [
+    "Glutathione-S-transferase",
+    "Các thụ thể tyrosine kinase (RTK)",
+    "Các chất ức chế CDK như p21",
+    "Các enzyme HDAC"
+   ],
+   "a": 2,
+   "e": "p53 dừng chu kỳ tế bào bằng cách kích hoạt các chất ức chế CDK (như p21) và/hoặc khởi phát apoptosis.",
+   "ev": "Sau đó, p53 làm ngừng tiến trình chu kỳ tế bào bằng cách kích hoạt các chất ức chế CDK như p21 và/hoặc khởi động con đường apoptosis."
+  },
+  {
+   "q": "Trên các mô hình chuột nghiên cứu sinh mạch khối u, giai đoạn 'bình thường hóa' mạch máu kéo dài khoảng bao lâu?",
+   "o": [
+    "~1–2 giờ",
+    "~1 năm",
+    "~3–4 tháng",
+    "~5–6 ngày"
+   ],
+   "a": 3,
+   "e": "Trong mô hình chuột, cửa sổ bình thường hóa mạch máu khối u kéo dài khoảng 5–6 ngày.",
+   "ev": "Lưu ý rằng ở các mô hình chuột, giai đoạn bình thường hóa này chỉ kéo dài trong khoảng ~5–6 ngày (~5–6 days)."
+  }
+ ],
+ "imgq": []
+}

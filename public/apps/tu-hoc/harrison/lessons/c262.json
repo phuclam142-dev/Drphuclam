@@ -1,0 +1,102 @@
+{
+ "ch": 262,
+ "section": 6,
+ "title_vi": "Nhanh thất đa hình và rung thất",
+ "title_en": "Polymorphic Ventricular Tachycardia and Ventricular Fibrillation",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu đặc điểm QRS của nhanh thất đa hình, tỷ lệ tiến triển thành rung thất trong nhồi máu cơ tim cấp và điều trị cấp bằng magnesium sulphate.",
+  "Nắm được yếu tố khởi phát của LQTS-2, tỷ lệ đột biến kênh natri (SCN5A, SCN1B, SCN10A) và chỉ định ICD dự phòng thứ phát."
+ ],
+ "read": [
+  {
+   "t": "Nhanh thất đa hình (VT đa hình) kéo dài có hình dạng phức bộ QRS thay đổi liên tục từ nhát này sang nhát khác. Khoảng 10% bệnh nhân nhồi máu cơ tim cấp xuất hiện VT thoái triển thành rung thất (VF); tiêm tĩnh mạch 1–2 g magnesium sulphate thường ức chế được các cơn xoắn đỉnh tái phát."
+  },
+  {
+   "t": "Trong hội chứng QT dài bẩm sinh týp 2 (LQTS-2), kích thích âm thanh đột ngột hoặc xúc động mạnh làm tăng nguy cơ biến cố; đột biến kênh natri tim (SCN5A, SCN1B, SCN10A) gặp trong ~25% trường hợp. ICD được khuyến cáo cho người từng ngừng tim và cân nhắc khi ngất tái phát dù đã dùng thuốc chẹn beta."
+  }
+ ],
+ "points": [
+  {
+   "q": "Đặc điểm nhận dạng của nhanh thất đa hình và tỷ lệ xảy ra trong nhồi máu cơ tim cấp?",
+   "a": "Hình dạng phức bộ QRS thay đổi liên tục từ nhát này sang nhát khác. Khoảng 10% bệnh nhân nhồi máu cơ tim cấp xuất hiện VT thoái triển thành VF (liên quan vào lại qua vùng ranh giới nhồi máu)."
+  },
+  {
+   "q": "Liều magnesium sulphate tĩnh mạch thường dùng để ức chế cơn xoắn đỉnh tái phát là bao nhiêu?",
+   "a": "Tiêm tĩnh mạch 1–2 g magnesium sulphate."
+  },
+  {
+   "q": "Yếu tố khởi kích đặc trưng trong LQTS-2 và chỉ định cấy ICD trong hội chứng QT dài?",
+   "a": "Trong LQTS-2, kích thích âm thanh đột ngột hoặc xúc động mạnh làm tăng nguy cơ biến cố. Ngất tái phát dù đã điều trị chẹn beta hoặc hồ sơ nguy cơ cao đòi hỏi xem xét cấy ICD (ICD cũng khuyến cáo cho người từng ngừng tim)."
+  },
+  {
+   "q": "Tỷ lệ phát hiện đột biến kênh natri tim (SCN5A, SCN1B, SCN10A) và nguy cơ VT/đột tử sau triệt đốt vách liên thất bằng cồn?",
+   "a": "Đột biến kênh natri tim xác định được trong ~25% trường hợp liên quan. Tỷ lệ VT kéo dài hoặc đột tử hàng năm sau triệt đốt vách liên thất bằng cồn dao động từ 1–5%."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khoảng bao nhiêu phần trăm bệnh nhân nhồi máu cơ tim cấp xuất hiện nhanh thất thoái triển thành rung thất (VF)?",
+   "o": [
+    "Khoảng 1%",
+    "Khoảng 40%",
+    "Khoảng 10%",
+    "Khoảng 75%"
+   ],
+   "a": 2,
+   "e": "Khoảng 10% bệnh nhân nhồi máu cơ tim cấp xuất hiện VT thoái triển thành VF, nhiều khả năng liên quan hiện tượng vào lại qua vùng ranh giới nhồi máu.",
+   "ev": "Khoảng 10% bệnh nhân nhồi máu cơ tim cấp xuất hiện VT thoái triển thành VF, nhiều khả năng liên quan đến hiện tượng vào lại qua vùng ranh giới nhồi máu."
+  },
+  {
+   "q": "Liều lượng và đường dùng magnesium sulphate thường có hiệu quả ức chế các cơn nhanh thất xoắn đỉnh tái phát là gì?",
+   "o": [
+    "Tiêm tĩnh mạch 1–2 g magnesium sulphate",
+    "Uống 100 mg magnesium oxide mỗi tuần",
+    "Tiêm bắp 10 g magnesium sulphate",
+    "Tiêm tĩnh mạch 0,1 g magnesium sulphate"
+   ],
+   "a": 0,
+   "e": "Tiêm tĩnh mạch 1–2 g magnesium sulphate thường ức chế được các cơn tái phát.",
+   "ev": "Tiêm tĩnh mạch 1–2 g magnesium sulphate thường ức chế được các cơn tái phát."
+  },
+  {
+   "q": "Yếu tố kích thích nào làm tăng nguy cơ xảy ra biến cố rối loạn nhịp ở bệnh nhân mắc hội chứng QT dài týp 2 (LQTS-2)?",
+   "o": [
+    "Ngủ sâu ban đêm kéo dài",
+    "Tư thế nằm nghiêng trái",
+    "Uống nước lạnh sau bữa ăn",
+    "Các kích thích âm thanh đột ngột hoặc xúc động mạnh"
+   ],
+   "a": 3,
+   "e": "Trong LQTS-2, các kích thích âm thanh đột ngột hoặc xúc động mạnh làm tăng nguy cơ xảy ra biến cố.",
+   "ev": "Trong LQTS-2, các kích thích âm thanh đột ngột hoặc xúc động mạnh làm tăng nguy cơ xảy ra biến cố."
+  },
+  {
+   "q": "Các đột biến liên quan đến kênh natri tim (SCN5A, SCN1B và SCN10A) được xác định trong khoảng bao nhiêu phần trăm trường hợp được đề cập?",
+   "o": [
+    "~2%",
+    "~25%",
+    "~65%",
+    "~95%"
+   ],
+   "a": 1,
+   "e": "Các đột biến liên quan đến các kênh natri tim (SCN5A, SCN1B, và SCN10A) được xác định trong ~25% trường hợp.",
+   "ev": "Các đột biến liên quan đến các kênh natri tim (SCN5A, SCN1B, và SCN10A) được xác định trong ~25% trường hợp."
+  },
+  {
+   "q": "Tỷ lệ VT kéo dài hoặc đột tử hàng năm được báo cáo sau thủ thuật triệt đốt vách liên thất bằng cồn qua đường động mạch vành dao động trong khoảng nào?",
+   "o": [
+    "1–5%",
+    "0,01–0,1%",
+    "15–25%",
+    "40–50%"
+   ],
+   "a": 0,
+   "e": "Tỷ lệ VT kéo dài hoặc đột tử hàng năm sau triệt đốt vách liên thất bằng cồn qua đường động mạch vành dao động trong khoảng 1–5%.",
+   "ev": "Tỷ lệ VT kéo dài hoặc đột tử hàng năm được báo cáo sau triệt đốt vách liên thất bằng cồn qua đường động mạch vành được thực hiện để giải phóng tắc nghẽn đường ra dao động trong khoảng từ 1 và 5% (1–5%)."
+  }
+ ],
+ "imgq": []
+}

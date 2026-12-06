@@ -1,0 +1,129 @@
+{
+ "ch": 179,
+ "section": 5,
+ "title_vi": "Bệnh do Nocardia",
+ "title_en": "Nocardiosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết cơ địa nguy cơ (ghép tạng, corticosteroid, bệnh tích protein phế nang/kháng thể kháng GM-CSF, CGD), biểu hiện phổi - màng phổi, áp xe não nhiều ngăn và thể da (N. brasiliensis).",
+  "Áp dụng phương pháp chẩn đoán vi sinh (nhuộm kháng acid yếu, ủ cấy kéo dài) và phác đồ điều trị kéo dài với TMP-SMX, phối hợp thuốc cho bệnh nặng/CNS."
+ ],
+ "read": [
+  {
+   "t": "Nocardia là trực khuẩn Gram dương dạng sợi phân nhánh, hiếu khí, kháng acid yếu (nhuộm Kinyoun/Ziehl-Neelsen cải tiến) và catalase dương tính, tồn tại trong đất/nước. Nocardiosis toàn thân gặp chủ yếu ở người suy giảm miễn dịch tế bào hoặc thực bào (ghép tạng, corticosteroid, HIV, bệnh u hạt mạn tính [CGD], bệnh tích protein phế nang [PAP] có tự kháng thể kháng GM-CSF). Thể phổi gây nốt/khối thường tạo hang kèm tràn dịch/mủ màng phổi (1/3 ca), và tới 1/3 ca lan tỏa xa—trong đó hệ thần kinh trung ương bị ảnh hưởng ở tới 2/3 ca lan tỏa với áp xe não nhiều thùy/nhiều ngăn ngấm thuốc viền (1/3 không có triệu chứng thần kinh -> bắt buộc chụp MRI não có cản quang cho mọi ca không khu trú ở da/mắt)."
+  },
+  {
+   "t": "Trong phòng xét nghiệm, cần thông báo để ủ cấy lâu (2–4 tuần) và tránh quy trình khử nhiễm mẫu lao vì sẽ tiêu diệt Nocardia. Trimethoprim-sulfamethoxazole (TMP-SMX: khởi đầu 10–20 mg/kg TMP và 50–100 mg/kg SMX/ngày) là thuốc hàng đầu; ca nặng hoặc tổn thương CNS cần phối hợp 2–3 thuốc từ TMP-SMX, linezolid, amikacin và imipenem (hoặc meropenem nếu có tổn thương CNS để giảm nguy cơ co giật; lưu ý N. farcinica kháng ceftriaxone). Thời gian điều trị kéo dài 6–12 tháng cho thể phổi và 12 tháng cho người suy giảm miễn dịch hoặc bệnh CNS."
+  }
+ ],
+ "points": [
+  {
+   "q": "Khi một bệnh nhân khỏe mạnh không có yếu tố nguy cơ rõ rệt bị nocardiosis lan tỏa hoặc phổi, cần tầm soát rối loạn miễn dịch tiềm ẩn nào?",
+   "a": "Cần xét nghiệm tầm soát HIV, bệnh u hạt mạn tính (CGD), thiếu hụt IL-12/IL-12R, và bệnh tích protein phế nang (PAP) hoặc tự kháng thể trung hòa GM-CSF."
+  },
+  {
+   "q": "Chỉ định chụp hình ảnh hệ thần kinh trung ương (CNS) ở bệnh nhân đã chẩn đoán nocardiosis?",
+   "a": "Mọi bệnh nhân mắc nocardiosis ngoài thể da hoặc mắt nguyên phát sau chấn thương, bất kể có triệu chứng thần kinh hay không (vì 1/3 bệnh nhân có áp xe não không triệu chứng), đều cần chụp MRI não có cản quang (ưu tiên hơn CT)."
+  },
+  {
+   "q": "Vì sao phải lựa chọn meropenem thay vì imipenem khi phối hợp điều trị nocardiosis CNS và lưu ý đặc biệt với N. farcinica?",
+   "a": "Meropenem được ưu tiên hơn imipenem khi có tổn thương CNS vì imipenem làm tăng nguy cơ co giật; đồng thời N. farcinica (loài có ái tính mạnh với CNS) kháng với ceftriaxone."
+  },
+  {
+   "q": "Thời gian điều trị tiêu chuẩn của các thể bệnh do Nocardia và chống chỉ định tại chỗ trong viêm giác mạc?",
+   "a": "Phổi/toàn thân miễn dịch bình thường: 6–12 tháng; suy giảm miễn dịch hoặc bệnh CNS: 12 tháng (giảm còn 6 tháng nếu cắt bỏ toàn bộ ổ CNS); da nguyên phát: 2 tháng; xương/khớp: 4 tháng; actinomycetoma: 6–12 tháng sau khỏi lâm sàng. Chống chỉ định nhỏ mắt corticosteroid hỗ trợ trong viêm giác mạc do Nocardia."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân ghép thận đang dùng tacrolimus và prednisone được chẩn đoán viêm phổi tạo hang do Nocardia farcinica, hiện tỉnh táo và hoàn toàn không có triệu chứng thần kinh khu trú. Bước đánh giá tiếp theo nào là bắt buộc?",
+   "o": [
+    "Chụp MRI não có tiêm gadolinium để tầm soát áp xe não thầm lặng",
+    "Không cần khảo sát não vì bệnh nhân không đau đầu hay dấu thần kinh khu trú",
+    "Chọc dò tủy sống đơn thuần mà không cần chẩn đoán hình ảnh",
+    "Khởi đầu corticoid nhỏ mắt dự phòng"
+   ],
+   "a": 0,
+   "e": "1/3 bệnh nhân nocardiosis CNS không có triệu chứng thần kinh, nên tất cả bệnh nhân nocardiosis (ngoài thể da/mắt nguyên phát sau chấn thương) bất kể có triệu chứng hay không đều cần chụp MRI sọ não có cản quang.",
+   "ev": "Bệnh nhân mắc các thể nocardiosis khác, bất kể có triệu chứng hay không, đều nên được chụp hình ảnh hệ thần kinh trung ương (CNS) có tiêm thuốc cản quang để xác định các ổ áp xe não chưa được chẩn đoán. MRI là phương thức chẩn đoán hình ảnh được ưu tiên"
+  },
+  {
+   "q": "Khi lựa chọn phác đồ phối hợp 2–3 thuốc theo kinh nghiệm cho một bệnh nhân nặng mắc nocardiosis có áp xe não nghi do N. farcinica, nhận định nào sau đây về lựa chọn carbapenem và cephalosporin là chính xác?",
+   "o": [
+    "Ưu tiên meropenem hơn imipenem để giảm nguy cơ co giật, và tránh dựa vào ceftriaxone vì N. farcinica không nhạy cảm với ceftriaxone",
+    "Ưu tiên imipenem kết hợp ceftriaxone đơn thuần cho N. farcinica CNS",
+    "Không cần dùng TMP-SMX nếu đã dùng ceftriaxone",
+    "Vancomycin là thuốc hàng đầu thay thế TMP-SMX cho mọi loài Nocardia"
+   ],
+   "a": 0,
+   "e": "Ceftriaxone không có hoạt tính chống N. farcinica; ở bệnh nhân tổn thương CNS, meropenem được ưu tiên hơn imipenem vì imipenem có nguy cơ co giật cao hơn.",
+   "ev": "Ceftriaxone không có hoạt tính chống lại N. farcinica, một trong những loài phổ biến nhất được phân lập trong nocardiosis. Ở những bệnh nhân có tổn thương hệ thần kinh trung ương (CNS), meropenem được ưu tiên hơn imipenem vì imipenem có liên quan đến nguy cơ co giật cao hơn."
+  },
+  {
+   "q": "Một bệnh nhân trẻ trước đây khỏe mạnh không có tiền sử ghép tạng hay dùng thuốc ức chế miễn dịch nhập viện vì viêm phổi và áp xe gan do Nocardia (HIV âm tính). Rối loạn miễn dịch bẩm sinh nào cần được xét nghiệm tầm soát hàng đầu?",
+   "o": [
+    "Thiếu hụt chọn lọc IgA",
+    "Bệnh u hạt mạn tính (chronic granulomatous disease - CGD)",
+    "Bệnh hồng cầu hình liềm",
+    "Thiếu hụt bổ thể giai đoạn cuối C5–C9"
+   ],
+   "a": 1,
+   "e": "Khi không có yếu tố nguy cơ chính nào đối với nhiễm Nocardia, trẻ em và người lớn mắc nocardiosis nên được xét nghiệm tìm bệnh u hạt mạn tính (CGD) (cùng tự kháng thể kháng GM-CSF/PAP nếu phù hợp).",
+   "ev": "Khi không có bất kỳ yếu tố nguy cơ chính nào đối với nhiễm Nocardia, trẻ em và người lớn mắc nocardiosis nên được xét nghiệm tìm CGD."
+  },
+  {
+   "q": "Khi gửi bệnh phẩm đờm hoặc dịch rửa phế quản phế nang nghi ngờ nhiễm Nocardia đến phòng xét nghiệm vi sinh, bác sĩ lâm sàng cần lưu ý điều gì với phòng xét nghiệm?",
+   "o": [
+    "Áp dụng quy trình khử nhiễm mẫu lao mạnh nhất trước khi cấy và chỉ ủ 48 giờ",
+    "Chỉ nuôi cấy trong môi trường kỵ khí tuyệt đối",
+    "Ủ các mẫu cấy kéo dài (tới 2–4 tuần) và KHÔNG sử dụng quy trình khử nhiễm mẫu dành cho nuôi cấy vi khuẩn lao vì có thể tiêu diệt Nocardia",
+    "Không cần làm kháng sinh đồ bằng pha loãng canh thang"
+   ],
+   "a": 2,
+   "e": "Các quy trình khử nhiễm bệnh phẩm dùng cho nuôi cấy lao có thể tiêu diệt Nocardia (không nên dùng), và Nocardia mọc chậm nên cần báo phòng xét nghiệm ủ cấy lâu hơn (2–4 tuần).",
+   "ev": "nhưng các quy trình được sử dụng để khử nhiễm các bệnh phẩm cho nuôi cấy vi khuẩn lao/mycobacteria có thể tiêu diệt Nocardia và không nên sử dụng khi nocardiosis nằm trong chẩn đoán phân biệt. Nocardia phát triển tương đối chậm; các khuẩn lạc có thể mất tới 2 tuần để xuất hiện và có thể không phát triển hình thái đặc trưng của chúng—trắng, vàng hoặc cam, với sợi nấm khí sinh—trong tối đa 4 tuần. Khi chẩn đoán nocardiosis đang được xem xét, các bác sĩ lâm sàng nên thông báo cho phòng xét nghiệm vi sinh để các mẫu cấy có thể được ủ trong thời gian dài hơn."
+  },
+  {
+   "q": "Theo Bảng 179-1, thời gian điều trị khuyến cáo cho bệnh nhân suy giảm miễn dịch mắc nocardiosis phổi hoặc bệnh nhân có tổn thương hệ thần kinh trung ương (chưa cắt bỏ toàn bộ ổ tổn thương) là bao lâu?",
+   "o": [
+    "2 tháng",
+    "4 tháng",
+    "6 tuần",
+    "12 tháng"
+   ],
+   "a": 3,
+   "e": "Thời gian điều trị cho bệnh nhân có hàng rào phòng thủ bị suy giảm (phổi/toàn thân) hoặc bệnh hệ thần kinh trung ương (nếu chưa cắt bỏ toàn bộ ổ tổn thương) là 12 tháng.",
+   "ev": "Hàng rào phòng thủ ký chủ bị suy giảm 12 tháng ... Bệnh hệ thần kinh trung ương (CNS) 12 tháng"
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c179_04",
+   "q": "Hình ảnh MRI sọ não cho thấy ổ áp xe tiểu não trái ngấm thuốc viền nhiều ngăn đặc trưng của nocardiosis hệ thần kinh trung ương. Kháng sinh hàng đầu nào luôn là nền tảng trong phác đồ điều trị và liều khởi đầu theo cân nặng là bao nhiêu?",
+   "o": [
+    "Trimethoprim-sulfamethoxazole (TMP-SMX), khởi đầu 10–20 mg/kg TMP và 50–100 mg/kg SMX mỗi ngày chia 2 lần",
+    "Ceftriaxone 2 g IV mỗi ngày đơn trị liệu",
+    "Metronidazole 500 mg IV mỗi 8 giờ đơn trị liệu",
+    "Fluconazole 400 mg uống hàng ngày"
+   ],
+   "a": 0,
+   "e": "TMP-SMX là thuốc hàng đầu cho hầu hết ca nocardiosis với liều khởi đầu 10–20 mg/kg TMP và 50–100 mg/kg SMX mỗi ngày chia 2 lần (có thể giảm xuống 5/25 mg/kg/ngày sau đó).",
+   "ev": "Trimethoprim-sulfamethoxazole (TMP-SMX) là thuốc được lựa chọn hàng đầu cho hầu hết các trường hợp mắc nocardiosis (Hình 179-1 và Bảng 179-1). Khi bắt đầu, dùng 10–20 mg/kg TMP và 50–100 mg/kg SMX mỗi ngày chia làm hai lần."
+  },
+  {
+   "img": "c179_06",
+   "q": "Quan sát tiêu bản sinh thiết não nhuộm Gram thấy các sợi mảnh phân nhánh bắt màu hạt chuỗi Gram dương, rộng ~1 μm. Nếu thực hiện nhuộm kháng acid cho tác nhân này bằng phương pháp Ziehl-Neelsen cải tiến (dùng acid yếu để tẩy màu), kết quả điển hình sẽ như thế nào?",
+   "o": [
+    "Kháng acid yếu (bắt màu dương tính khi tẩy bằng acid yếu)",
+    "Âm tính hoàn toàn với mọi phương pháp nhuộm kháng acid",
+    "Chỉ bắt màu Gram âm đồng nhất dạng cầu khuẩn",
+    "Xuất hiện nang ngoại bào không bắt màu thuốc nhuộm"
+   ],
+   "a": 0,
+   "e": "Hầu hết các loài Nocardia đều kháng acid yếu trên tiêu bản nhuộm trực tiếp khi dùng acid yếu để tẩy màu (Kinyoun cải tiến, Ziehl-Neelsen cải tiến, Fite-Faraco).",
+   "ev": "Hầu hết Nocardia đều kháng acid trên các tiêu bản nhuộm trực tiếp nếu sử dụng acid yếu để tẩy màu (ví dụ: trong các phương pháp Kinyoun cải tiến, Ziehl-Neelsen cải tiến, và Fite-Faraco)."
+  }
+ ]
+}

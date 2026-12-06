@@ -1,0 +1,98 @@
+{
+ "ch": 322,
+ "section": 9,
+ "title_vi": "Bệnh thận mạn (Chronic Kidney Disease)",
+ "title_en": "Chronic Kidney Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu phân tầng nguy cơ tiến triển của bệnh thận mạn (CKD) và phương trình Nguy cơ Suy thận (KFR).",
+  "Nắm được ngưỡng bicarbonate huyết thanh cần cân nhắc bù kiềm, vai trò thuốc giả canxi (calcimimetics) và chỉ định lọc máu khẩn cấp trong viêm màng ngoài tim do urê huyết cao."
+ ],
+ "read": [
+  {
+   "t": "Bệnh thận mạn (CKD) đặc trưng bởi suy giảm tiến triển GFR. Phương trình Nguy cơ Suy thận (KFR) hỗ trợ dự đoán nguy cơ tiến triển thành bệnh thận giai đoạn 5 phụ thuộc lọc máu."
+  },
+  {
+   "t": "Cần cân nhắc bù kiềm khi bicarbonate huyết thanh giảm dưới 20–23 mmol/L để tránh dị hóa protein. Viêm màng ngoài tim do urê huyết cao là chỉ định tuyệt đối để bắt đầu lọc máu khẩn cấp hoặc tăng cường lọc máu."
+  }
+ ],
+ "points": [
+  {
+   "q": "Ngưỡng bicarbonate huyết thanh cần cân nhắc bù kiềm ở bệnh nhân CKD?",
+   "a": "Khi nồng độ bicarbonate huyết thanh giảm xuống dưới 20–23 mmol/L (nhằm tránh dị hóa protein do toan chuyển hóa nhẹ)."
+  },
+  {
+   "q": "Chỉ định lọc máu khẩn cấp tuyệt đối liên quan biến chứng tim mạch trong CKD?",
+   "a": "Viêm màng ngoài tim do urê huyết cao (uremic pericarditis)."
+  },
+  {
+   "q": "Tác dụng của nhóm thuốc cinacalcet và etelcalcetide trong CKD?",
+   "a": "Làm giảm phụ thuộc liều nồng độ PTH và nồng độ canxi huyết tương ở bệnh nhân cường cận giáp thứ phát."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Biến chứng nào sau đây là chỉ định tuyệt đối để bắt đầu lọc máu khẩn cấp hoặc tăng cường chế độ lọc máu ở bệnh nhân CKD?",
+   "o": [
+    "Tăng huyết áp độ 1",
+    "Viêm màng ngoài tim do urê huyết cao",
+    "Thiếu máu nhẹ Hb 11 g/dL",
+    "Ngứa da nhẹ ban đêm"
+   ],
+   "a": 1,
+   "e": "Viêm màng ngoài tim do urê huyết cao là chỉ định tuyệt đối để lọc máu khẩn cấp hoặc tăng cường lọc máu.",
+   "ev": "Viêm màng ngoài tim do urê huyết cao là một chỉ định tuyệt đối để bắt đầu lọc máu khẩn cấp"
+  },
+  {
+   "q": "Nên xem xét bù kiềm cho bệnh nhân CKD khi nồng độ bicarbonate huyết thanh giảm xuống dưới ngưỡng nào để tránh dị hóa protein?",
+   "o": [
+    "Dưới 20–23 mmol/L",
+    "Dưới 10 mmol/L",
+    "Dưới 28–30 mmol/L",
+    "Chỉ khi pH máu <7,0"
+   ],
+   "a": 0,
+   "e": "Cân nhắc bù kiềm khi bicarbonate huyết thanh <20–23 mmol/L để ngăn dị hóa protein ngay cả ở mức toan chuyển hóa nhẹ.",
+   "ev": "việc bù kiềm này nên được xem xét khi nồng độ bicarbonate huyết thanh giảm xuống dưới 20–23 mmol/L"
+  },
+  {
+   "q": "Nhóm thuốc nào (gồm cinacalcet và etelcalcetide) làm giảm phụ thuộc liều nồng độ PTH và canxi huyết tương trong CKD?",
+   "o": [
+    "Thuốc kích thích thụ thể nhạy cảm canxi (calcimimetics)",
+    "Thuốc ức chế SGLT2",
+    "Thuốc đối kháng thụ thể aldosterone",
+    "Thuốc ức chế men chuyển"
+   ],
+   "a": 0,
+   "e": "Cinacalcet và etelcalcetide là các calcimimetics giúp kiểm soát cường cận giáp thứ phát và giảm PTH, canxi.",
+   "ev": "bao gồm cinacalcet và etelcalcetide, tạo ra sự giảm phụ thuộc liều nồng độ PTH và nồng độ canxi huyết tương"
+  },
+  {
+   "q": "Phương trình Nguy cơ Suy thận (Kidney Failure Risk - KFR) được thiết kế để dự đoán điều gì?",
+   "o": [
+    "Đáp ứng với kháng sinh đường uống",
+    "Nguy cơ sỏi thận tái phát trong 3 tháng",
+    "Nguy cơ tiến triển thành bệnh thận giai đoạn 5 phụ thuộc lọc máu",
+    "Tỷ lệ thải ghép cấp trong 24 giờ"
+   ],
+   "a": 2,
+   "e": "KFR ước tính nguy cơ bệnh nhân CKD tiến triển đến suy thận giai đoạn 5 cần điều trị thay thế thận.",
+   "ev": "Phương trình Nguy cơ Suy thận (Kidney Failure Risk - KFR) đã được thiết kế để dự đoán nguy cơ tiến triển thành bệnh thận giai đoạn 5 phụ thuộc lọc máu."
+  },
+  {
+   "q": "Hai biến chứng tim mạch rất phổ biến đi kèm với bệnh thận mạn (CKD) là gì?",
+   "o": [
+    "Bóc tách động mạch chủ ngực và u nhầy nhĩ",
+    "Hẹp van hai lá hậu thấp và thông liên nhĩ",
+    "Nhịp nhanh xoang bẩm sinh và hội chứng Brugada",
+    "Tăng huyết áp và phì đại thất trái"
+   ],
+   "a": 3,
+   "e": "Tăng huyết áp và phì đại thất trái là các biến chứng tim mạch thường gặp nhất ở bệnh nhân CKD.",
+   "ev": "Tăng huyết áp và phì đại thất trái là những biến chứng phổ biến của CKD."
+  }
+ ],
+ "imgq": []
+}

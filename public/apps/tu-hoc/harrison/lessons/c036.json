@@ -1,0 +1,102 @@
+{
+ "ch": 36,
+ "section": 2,
+ "title_vi": "Các rối loạn thính giác",
+ "title_en": "Disorders of Hearing",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm vững gánh nặng dịch tễ của mất thính lực ở người trưởng thành và người cao tuổi, cũng như định nghĩa đơn vị decibel (dB).",
+  "Phân biệt đặc điểm di truyền của khiếm thính không hội chứng, hiệu quả phẫu thuật tạo hình màng nhĩ và manh mối gợi ý u bao dây thần kinh tiền đình."
+ ],
+ "read": [
+  {
+   "t": "Mất thính lực là một trong những rối loạn cảm giác phổ biến nhất, ảnh hưởng ở mức độ nào đó tới gần 10% dân số trưởng thành và khoảng 1/3 số người >65 tuổi với mức độ đủ để cần máy trợ thính. Ở người cao tuổi, mất thính lực không được điều trị làm giảm chất lượng cuộc sống và đã được chứng minh làm tăng tỷ lệ mắc bệnh cũng như tử vong nói chung do ngã và tai nạn. Về mặt âm học, cơ chế khuếch đại của tai giữa đóng vai trò sống còn vì nếu thiếu cơ chế này, gần 99,9% năng lượng âm học sẽ bị phản xạ."
+  },
+  {
+   "t": "Trong đánh giá thính học, một dB bằng 20 lần logarit của tỷ số giữa áp suất âm thanh cần thiết để đạt ngưỡng ở bệnh nhân so với người nghe bình thường. Khi gặp mất thính lực tiếp nhận không đối xứng mức độ nhẹ, tình trạng suy giảm khả năng phân biệt lời nói lớn hơn mức mong đợi là manh mối gợi ý chẩn đoán u bao dây thần kinh tiền đình. Về di truyền, khoảng 70–80% khiếm thính di truyền không hội chứng (HHI) di truyền lặn trên nhiễm sắc thể thường (DFNB), còn 15–20% là trội trên nhiễm sắc thể thường (DFNA). Phẫu thuật tạo hình màng nhĩ có hiệu quả >90% trong phục hồi lỗ thủng màng nhĩ."
+  }
+ ],
+ "points": [
+  {
+   "q": "Gánh nặng dịch tễ của mất thính lực ở người trưởng thành và người >65 tuổi là bao nhiêu?",
+   "a": "Gần 10% dân số trưởng thành bị mất thính lực ở mức độ nào đó, và 1/3 số người >65 tuổi bị mất thính lực đủ mức cần đến máy trợ thính."
+  },
+  {
+   "q": "Nếu không có cơ chế khớp trở kháng của tai giữa, điều gì xảy ra với năng lượng âm học?",
+   "a": "Gần 99,9% năng lượng âm học sẽ bị phản xạ và do đó không thể nghe được."
+  },
+  {
+   "q": "Manh mối thính học nào gợi ý u bao dây thần kinh tiền đình ở bệnh nhân mất thính lực tiếp nhận không đối xứng mức độ nhẹ?",
+   "a": "Sự hiện diện của tình trạng suy giảm khả năng phân biệt (lời nói) lớn hơn mức mong đợi so với mức độ mất thính lực."
+  },
+  {
+   "q": "Phân bố kiểu di truyền trong khiếm thính không hội chứng (HHI) và hiệu quả của phẫu thuật tạo hình màng nhĩ là bao nhiêu?",
+   "a": "Khoảng 70–80% HHI không hội chứng di truyền lặn trên NST thường (DFNB) và 15–20% di truyền trội trên NST thường (DFNA); phẫu thuật tạo hình màng nhĩ đạt hiệu quả >90% trong phục hồi lỗ thủng màng nhĩ."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tỷ lệ người cao tuổi >65 tuổi bị mất thính lực ở mức độ đủ để cần đến máy trợ thính là bao nhiêu?",
+   "o": [
+    "Khoảng 10%",
+    "Một phần ba (khoảng 33%)",
+    "Một nửa (50%)",
+    "Trên 75%"
+   ],
+   "a": 1,
+   "e": "Gần 10% dân số trưởng thành bị mất thính lực ở mức độ nào đó, và một phần ba số người tuổi >65 có mất thính lực đủ nặng để cần máy trợ thính.",
+   "ev": "Gần 10% dân số trưởng thành có tình trạng mất thính lực ở mức độ nào đó, và một phần ba số người tuổi >65 có mất thính lực với mức độ đủ để cần đến máy trợ thính."
+  },
+  {
+   "q": "Nếu không có cơ chế truyền âm thanh hiệu quả của tai giữa, bao nhiêu phần trăm năng lượng âm học sẽ bị phản xạ?",
+   "o": [
+    "Khoảng 50%",
+    "Khoảng 75%",
+    "Gần 90%",
+    "Gần 99,9%"
+   ],
+   "a": 3,
+   "e": "Nếu không có cơ chế này, gần 99,9% năng lượng âm học sẽ bị phản xạ và không thể nghe được.",
+   "ev": "Nếu không có cơ chế này, gần 99,9% năng lượng âm học sẽ bị phản xạ và do đó không thể nghe được."
+  },
+  {
+   "q": "Ở bệnh nhân mất thính lực tiếp nhận không đối xứng mức độ nhẹ, dấu hiệu nào là manh mối gợi ý u bao dây thần kinh tiền đình?",
+   "o": [
+    "Đồng tử không đều khi thay đổi ánh sáng",
+    "Lỗ thủng màng nhĩ kích thước nhỏ",
+    "Suy giảm khả năng phân biệt lớn hơn mức mong đợi",
+    "Mất hoàn toàn phản xạ ánh sáng"
+   ],
+   "a": 2,
+   "e": "Suy giảm khả năng phân biệt vượt quá mức dự kiến dựa trên ngưỡng nghe đơn âm ở bệnh nhân nghe kém tiếp nhận không đối xứng nhẹ gợi ý tổn thương sau ốc tai như u bao dây thần kinh tiền đình.",
+   "ev": "Ví dụ, ở một bệnh nhân bị mất thính lực tiếp nhận không đối xứng mức độ nhẹ, một manh mối cho chẩn đoán u bao dây thần kinh tiền đình là sự hiện diện của tình trạng suy giảm khả năng phân biệt lớn hơn mức mong đợi."
+  },
+  {
+   "q": "Tỷ lệ các dạng di truyền trong khiếm thính di truyền không hội chứng (HHI) phân bố như thế nào?",
+   "o": [
+    "70–80% lặn trên NST thường (DFNB) và 15–20% trội trên NST thường (DFNA)",
+    "70–80% trội trên NST thường (DFNA) và 15–20% lặn (DFNB)",
+    "50% liên kết NST X và 50% ty thể",
+    "90% do đột biến mới phát sinh không di truyền"
+   ],
+   "a": 0,
+   "e": "Khoảng 70 đến 80% HHI không hội chứng di truyền lặn trên NST thường (DFNB) và 15–20% là trội trên NST thường (DFNA).",
+   "ev": "Khoảng 70 đến 80% (70 and 80%) HHI không hội chứng di truyền theo kiểu lặn trên nhiễm sắc thể thường và được chỉ định là DFNB; 15–20% khác là trội trên nhiễm sắc thể thường (DFNA)."
+  },
+  {
+   "q": "Hiệu quả của phẫu thuật tạo hình màng nhĩ (tympanoplasty) trong phục hồi lỗ thủng màng nhĩ là bao nhiêu?",
+   "o": [
+    ">90%",
+    "Khoảng 60–70%",
+    "<50%",
+    "Chỉ hiệu quả nếu kèm đặt stent nội mạch"
+   ],
+   "a": 0,
+   "e": "Phẫu thuật tạo hình màng nhĩ (tympanoplasty) đạt hiệu quả cao (>90%) trong phục hồi lỗ thủng màng nhĩ.",
+   "ev": "Phẫu thuật tạo hình màng nhĩ (tympanoplasty) có hiệu quả cao (>90%) trong việc phục hồi các lỗ thủng màng nhĩ."
+  }
+ ],
+ "imgq": []
+}

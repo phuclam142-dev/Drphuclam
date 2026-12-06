@@ -1,0 +1,109 @@
+{
+ "ch": 486,
+ "section": 17,
+ "title_vi": "Các Bệnh Truyền nhiễm Mới nổi và Tái nổi",
+ "title_en": "Emerging and Re-Emerging Infectious Diseases",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Định nghĩa và phân loại bệnh truyền nhiễm mới nổi (EID) và tái nổi.",
+  "Giải thích các yếu tố thúc đẩy sự xuất hiện EID (biến đổi nhân khẩu, tiếp xúc động vật, du lịch toàn cầu, biến đổi di truyền virus).",
+  "Nêu các bài học lịch sử từ đại dịch tả 1831–1832 và các đại dịch cúm từ 1918 đến nay."
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa và phân loại bệnh truyền nhiễm mới nổi (EID)"
+  },
+  {
+   "t": "Tầm quan trọng lịch sử và các yếu tố thúc đẩy EID"
+  },
+  {
+   "t": "Các đại dịch cúm từ 1918 và dịch tả 1831–1832"
+  },
+  {
+   "t": "Thách thức ứng phó với bệnh truyền nhiễm mới nổi"
+  }
+ ],
+ "points": [
+  {
+   "q": "Khái niệm bệnh truyền nhiễm mới nổi (EID) và tái nổi?",
+   "a": "EID là bệnh nhiễm trùng mới xuất hiện trong quần thể hoặc đã tồn tại nhưng tăng nhanh về tỷ lệ mắc/phạm vi địa lý; tái nổi là bệnh từng được kiểm soát nay bùng phát trở lại."
+  },
+  {
+   "q": "Vai trò lịch sử của đại dịch tả 1831–1832 đối với dịch tễ học?",
+   "a": "Đại dịch tả 1831–1832 gây tử vong lớn tại châu Âu và mở đầu cho các nghiên cứu hiện đại đầu tiên mô tả bệnh tật và tử vong bằng thuật ngữ dịch tễ học."
+  },
+  {
+   "q": "Nguồn gốc di truyền của ba đại dịch cúm xảy ra sau năm 1918?",
+   "a": "Cả ba đại dịch cúm sau năm 1918 đều do các hậu duệ di truyền của virus cúm năm 1918 gây ra sau khi biến đổi tự nhiên."
+  },
+  {
+   "q": "Tại sao trước khoảng 12.000 năm trước con người ít gặp đại dịch lan rộng?",
+   "a": "Vì con người sống và di chuyển thành các thị tộc/bộ lạc nhỏ, tiếp xúc hạn chế với quần thể khác và động vật nuôi."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Sự kiện lịch sử nào mở đầu cho các nghiên cứu dịch tễ học hiện đại đầu tiên mô tả đặc điểm bệnh tật và tử vong?",
+   "o": [
+    "Đại dịch tả các năm 1831–1832 tại châu Âu",
+    "Phát hiện thuốc penicillin năm 1928",
+    "Chiến dịch xóa bỏ bệnh đậu mùa năm 1980",
+    "Phát minh kính hiển vi điện tử"
+   ],
+   "a": 0,
+   "e": "Đại dịch tả 1831–1832 giết chết nhiều người châu Âu và khởi đầu các nghiên cứu mô tả dịch tễ học hiện đại.",
+   "ev": "Đại dịch tả các năm 1831–1832 đã giết chết một số lượng lớn người dân châu Âu và mở đầu cho các nghiên cứu hiện đại đầu tiên nhằm mô tả đặc điểm bệnh tật và tử vong theo các thuật ngữ dịch tễ học hiện đại."
+  },
+  {
+   "q": "Ba đại dịch cúm xảy ra kể từ sau năm 1918 có đặc điểm nguồn gốc di truyền chung nào?",
+   "o": [
+    "Đều xuất phát từ vi khuẩn gram âm",
+    "Đều do các hậu duệ di truyền của virus cúm năm 1918 biến đổi tự nhiên gây ra",
+    "Hoàn toàn không liên quan đến chủng virus 1918",
+    "Chỉ lây qua đường máu"
+   ],
+   "a": 1,
+   "e": "Ba đại dịch cúm sau 1918 đều bắt nguồn từ các hậu duệ di truyền của virus cúm 1918 qua biến đổi tự nhiên.",
+   "ev": "Ba đại dịch cúm xảy ra kể từ năm 1918 đều do các hậu duệ di truyền của virus năm 1918 gây ra, đã được biến đổi tự nhiên"
+  },
+  {
+   "q": "Yếu tố lịch sử nào giải thích sự gia tăng mạnh các bệnh truyền nhiễm mới nổi (EID) từ khoảng 12.000 năm trước đến nay?",
+   "o": [
+    "Chuyển từ sống bộ lạc nhỏ sang định cư đông đúc, thuần hóa động vật và giao thương toàn cầu",
+    "Con người mất hoàn toàn hệ miễn dịch bẩm sinh",
+    "Sự biến mất của toàn bộ vi khuẩn đường ruột",
+    "Nhiệt độ trái đất giảm xuống -20°C"
+   ],
+   "a": 0,
+   "e": "Trước 12.000 năm trước con người sống thành bộ lạc nhỏ ít tiếp xúc; khi định cư, chăn nuôi và giao lưu tăng, mầm bệnh từ động vật dễ nhảy sang người và lan rộng.",
+   "ev": "cho đến khoảng 12.000 năm trước, con người vẫn sống và di chuyển thành các thị tộc và nhóm bộ lạc nhỏ, tiếp xúc hạn chế với những người khác hoặc động vật."
+  },
+  {
+   "q": "Tác động tổng thể của các bệnh truyền nhiễm mới nổi (EID) trong lịch sử loài người là gì?",
+   "o": [
+    "Chỉ xảy ra ở các phòng thí nghiệm",
+    "Chỉ gây cảm lạnh nhẹ không đáng kể",
+    "Không ảnh hưởng đến kinh tế xã hội",
+    "Nằm trong số những nguyên nhân hàng đầu gây tử vong, tàn tật và xáo trộn xã hội"
+   ],
+   "a": 3,
+   "e": "EID luôn nằm trong những nguyên nhân hàng đầu gây tử vong, tàn tật và xáo trộn xã hội xuyên suốt lịch sử.",
+   "ev": "Các EID từng nằm trong số những nguyên nhân hàng đầu gây tử vong, tàn tật và xáo trộn xã hội trong suốt lịch sử được ghi chép của loài người"
+  },
+  {
+   "q": "Phát biểu nào đúng về nguồn gốc tự nhiên của các mầm bệnh gây EID ở người?",
+   "o": [
+    "Động vật không bao giờ mang mầm bệnh cho người",
+    "Mầm bệnh chỉ mới được tạo ra trong thế kỷ XXI",
+    "Vi sinh vật và virus gây bệnh đã tồn tại hàng triệu năm trong môi trường và nhiều loài động vật",
+    "Mọi EID đều do thiếu vitamin"
+   ],
+   "a": 2,
+   "e": "Các vi sinh vật và virus đã tồn tại hàng triệu năm trong môi trường và động vật, tạo nguồn lây truyền liên loài khi điều kiện sinh thái - xã hội thay đổi.",
+   "ev": "Các vi sinh vật và virus gây bệnh đã tồn tại trong môi trường và ở nhiều loài động vật hàng triệu năm nay."
+  }
+ ],
+ "imgq": []
+}

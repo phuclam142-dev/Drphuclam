@@ -1,0 +1,116 @@
+{
+ "ch": 444,
+ "section": 13,
+ "title_vi": "Sa sút trí tuệ mạch máu",
+ "title_en": "Vascular Dementia",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu được mối liên quan giữa tổn thương mạch máu não trên MRI (ngay cả khi không có đột quỵ triệu chứng) với nguy cơ suy giảm nhận thức.",
+  "Nắm được các yếu tố nguy cơ chính và nguyên tắc điều trị (phòng ngừa đột quỵ nguyên phát so với vai trò chưa xác lập của kháng tiểu cầu/statin cho nhồi máu thầm lặng)."
+ ],
+ "read": [
+  {
+   "t": "Sa sút trí tuệ mạch máu theo truyền thống mô tả sa sút trí tuệ do một hoặc nhiều cơn đột quỵ có triệu chứng. Tuy nhiên, các nghiên cứu quần thể cũng chứng minh nguy cơ suy giảm nhận thức tăng rõ rệt ở người chưa từng có đột quỵ triệu chứng nhưng có bằng chứng bệnh lý mạch máu não trên MRI."
+  },
+  {
+   "t": "Các yếu tố nguy cơ chính của quá trình này là tuổi cao, tăng huyết áp và đái tháo đường. Về xử trí, ở mức tối thiểu người bệnh cần tuân thủ nghiêm ngặt các hướng dẫn phòng ngừa đột quỵ nguyên phát; trong khi đó, lợi ích của liệu pháp kháng tiểu cầu hay statin trong phòng ngừa đột quỵ thứ phát vẫn chưa được xác lập đối với các ổ nhồi máu không triệu chứng."
+  }
+ ],
+ "points": [
+  {
+   "q": "Người không có tiền sử đột quỵ triệu chứng nhưng có tổn thương mạch máu não trên MRI đối mặt nguy cơ gì?",
+   "a": "Các nghiên cứu dựa trên quần thể chứng minh nguy cơ suy giảm nhận thức tăng đáng kể ở nhóm đối tượng này."
+  },
+  {
+   "q": "Ba yếu tố nguy cơ chính thúc đẩy bệnh lý mạch máu não gây suy giảm nhận thức là gì?",
+   "a": "Tuổi tác (tuổi cao), tăng huyết áp và đái tháo đường."
+  },
+  {
+   "q": "Nguyên tắc điều trị tối thiểu đối với bệnh nhân có nguy cơ sa sút trí tuệ mạch máu?",
+   "a": "Tuân thủ nghiêm ngặt các hướng dẫn phòng ngừa đột quỵ nguyên phát."
+  },
+  {
+   "q": "Vai trò của thuốc kháng tiểu cầu và statin ở bệnh nhân chỉ có ổ nhồi máu não không triệu chứng?",
+   "a": "Tính hữu ích của liệu pháp kháng tiểu cầu hoặc statin trong phòng ngừa đột quỵ thứ phát chưa được xác lập cho các ổ nhồi máu không triệu chứng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Các nghiên cứu dựa trên quần thể cho thấy điều gì ở những cá nhân không có đột quỵ triệu chứng nhưng có bằng chứng MRI về bệnh lý mạch máu não?",
+   "o": [
+    "Không có sự gia tăng nguy cơ suy giảm nhận thức",
+    "Nguy cơ suy giảm nhận thức tăng đáng kể",
+    "Chắc chắn tiến triển thành bệnh Parkinson trong 1 năm",
+    "Chỉ ảnh hưởng đến thính lực ngoại biên"
+   ],
+   "a": 1,
+   "e": "Ngay cả khi không có đột quỵ triệu chứng lâm sàng, bằng chứng bệnh lý mạch máu não trên MRI vẫn làm tăng đáng kể nguy cơ suy giảm nhận thức.",
+   "ev": "Các nghiên cứu dựa trên quần thể cũng chứng minh nguy cơ suy giảm nhận thức tăng đáng kể ở những cá nhân không có đột quỵ triệu chứng nhưng có bằng chứng MRI về bệnh lý mạch máu não."
+  },
+  {
+   "q": "Ba yếu tố nguy cơ chính nào được nhấn mạnh trong cơ chế bệnh lý mạch máu não gây suy giảm nhận thức?",
+   "o": [
+    "Tuổi tác, tăng huyết áp và đái tháo đường",
+    "Thiếu vitamin C, cận thị và loãng xương",
+    "Béo phì, viêm khớp dạng thấp và cường giáp",
+    "Hen phế quản, trào ngược dạ dày và sỏi thận"
+   ],
+   "a": 0,
+   "e": "Tuổi tác, tăng huyết áp và đái tháo đường là các yếu tố nguy cơ chính của quá trình tổn thương mạch máu não.",
+   "ev": "Các yếu tố nguy cơ chính cho quá trình này là tuổi tác, tăng huyết áp và đái tháo đường."
+  },
+  {
+   "q": "Ở mức tối thiểu, việc quản lý bệnh nhân có tổn thương mạch máu não liên quan suy giảm nhận thức cần tuân thủ nguyên tắc nào?",
+   "o": [
+    "Dùng corticoid liều cao kéo dài",
+    "Bắt buộc dùng phối hợp hai thuốc chống đông đường uống",
+    "Phẫu thuật bắc cầu động mạch não thường quy",
+    "Tuân thủ nghiêm ngặt các hướng dẫn phòng ngừa đột quỵ nguyên phát"
+   ],
+   "a": 3,
+   "e": "Ở mức tối thiểu, điều trị phải tuân thủ nghiêm ngặt các hướng dẫn phòng ngừa đột quỵ nguyên phát (như kiểm soát tăng huyết áp, đái tháo đường).",
+   "ev": "Ở mức tối thiểu, điều trị nên tuân thủ nghiêm ngặt các hướng dẫn phòng ngừa đột quỵ nguyên phát."
+  },
+  {
+   "q": "Nhận định nào đúng về việc sử dụng liệu pháp kháng tiểu cầu hoặc statin cho các ổ nhồi máu não không triệu chứng?",
+   "o": [
+    "Đã được chứng minh chữa khỏi hoàn toàn sa sút trí tuệ mạch máu",
+    "Chống chỉ định tuyệt đối ở người trên 60 tuổi",
+    "Tính hữu ích của các phương pháp này chưa được xác lập cho các ổ nhồi máu không triệu chứng",
+    "Thay thế hoàn toàn việc kiểm soát huyết áp"
+   ],
+   "a": 2,
+   "e": "Hiệu quả của liệu pháp kháng tiểu cầu hoặc statin trong phòng ngừa thứ phát vẫn chưa được xác lập đối với các ổ nhồi máu không triệu chứng.",
+   "ev": "Tính hữu ích của các phương pháp điều trị khác trong phòng ngừa đột quỵ thứ phát như liệu pháp kháng tiểu cầu hoặc statin chưa được xác lập cho các ổ nhồi máu không triệu chứng."
+  },
+  {
+   "q": "Theo định nghĩa truyền thống, thuật ngữ sa sút trí tuệ mạch máu (vascular dementia) chủ yếu mô tả phân nhóm sa sút trí tuệ do nguyên nhân nào?",
+   "o": [
+    "Một hoặc nhiều cơn đột quỵ có triệu chứng",
+    "Lắng đọng prion tại vỏ não",
+    "Thoái hóa tế bào sừng trước tủy sống",
+    "Thiếu men chuyển hóa đồng bẩm sinh"
+   ],
+   "a": 0,
+   "e": "Theo truyền thống, sa sút trí tuệ mạch máu mô tả phân nhóm sa sút trí tuệ chủ yếu do một hoặc nhiều cơn đột quỵ có triệu chứng gây ra.",
+   "ev": "một phân nhóm các trường hợp sa sút trí tuệ chủ yếu do một hoặc nhiều cơn đột quỵ có triệu chứng."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c444_01",
+   "q": "Các dấu ấn hình ảnh chụp cộng hưởng từ (MRI) như hình minh họa phản ánh quá trình bệnh lý nào làm tăng nguy cơ suy giảm nhận thức ngay cả khi chưa có đột quỵ triệu chứng?",
+   "o": [
+    "Bệnh mạch máu nhỏ ở não",
+    "U màng não lành tính vùng góc cầu tiểu não",
+    "Dị dạng Chiari type I bẩm sinh",
+    "Áp xe não đa ổ do nấm"
+   ],
+   "a": 0,
+   "e": "Hình ảnh MRI thể hiện các dấu ấn của bệnh mạch máu nhỏ ở não—một biểu hiện của bệnh lý mạch máu não làm tăng rõ rệt nguy cơ suy giảm nhận thức.",
+   "ev": "Các dấu ấn chụp cộng hưởng từ (MRI) của bệnh mạch máu nhỏ ở não."
+  }
+ ]
+}

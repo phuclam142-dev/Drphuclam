@@ -1,0 +1,98 @@
+{
+ "ch": 267,
+ "section": 6,
+ "title_vi": "Bệnh cơ tim do di truyền",
+ "title_en": "Genetic Cardiomyopathies",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày tỷ lệ di truyền trong bệnh cơ tim giãn (DCM) và đặc điểm di truyền của bệnh cơ tim phì đại (HCM) thể mỏm.",
+  "Nêu nguyên tắc đánh giá nguy cơ đột tử, chỉ định thuốc ức chế myosin tim và phương pháp can thiệp giảm vách liên thất trong HCM tắc nghẽn."
+ ],
+ "read": [
+  {
+   "t": "Cả ba kiểu hình phì đại, giãn và hạn chế đều có thể do yếu tố di truyền gây ra hoặc biến đổi. Tính di truyền hiện diện ở ít nhất 30% trường hợp bệnh cơ tim giãn (DCM) không có nguyên nhân rõ ràng khác. Trong HCM, thể phì đại giới hạn ở mỏm thất ít có tính gia đình hơn với biến thể sarcomere chỉ hiện diện ở khoảng 15%."
+  },
+  {
+   "t": "Mọi bệnh nhân HCM cần được đánh giá nguy cơ đột tử và rung nhĩ bất kể có cần điều trị triệu chứng hay không. Với HCM tắc nghẽn có triệu chứng, các thuốc ức chế myosin tim phân tử nhỏ như mavacamten (đã được FDA phê duyệt) cho thấy hiệu quả cao; khoảng 5% bệnh nhân có triệu chứng nặng kháng trị thuốc cần phẫu thuật cắt gọt cơ tim hoặc triệt đốt vách liên thất bằng cồn."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ tính di truyền trong bệnh cơ tim giãn (DCM) vô căn tối thiểu là bao nhiêu?",
+   "a": "Tính di truyền hiện diện ở ít nhất 30% trường hợp bệnh cơ tim giãn (DCM) không có nguyên nhân rõ ràng khác, nên cần khai thác kỹ tiền sử gia đình."
+  },
+  {
+   "q": "Bệnh cơ tim phì đại mỏm tim khác gì về mặt di truyền so với thể điển hình?",
+   "a": "Phì đại giới hạn ở mỏm thất ít có tính gia đình hơn và có cơ chất di truyền khác, với các biến thể sarcomere chỉ hiện diện ở khoảng 15%."
+  },
+  {
+   "q": "Vai trò của thuốc ức chế myosin tim phân tử nhỏ (mavacamten) và phương pháp giảm vách liên thất trong HCM tắc nghẽn?",
+   "a": "Mavacamten (đã được FDA phê duyệt) và aficamten hiệu quả cao ở bệnh nhân HCM tắc nghẽn có triệu chứng. Khoảng 5% bệnh nhân có triệu chứng nặng kháng trị thuốc cần phẫu thuật cắt gọt cơ tim hoặc triệt đốt vách liên thất bằng cồn."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tính di truyền hiện diện ở ít nhất bao nhiêu phần trăm trường hợp bệnh cơ tim giãn (DCM) không có nguyên nhân rõ ràng khác?",
+   "o": [
+    "Ít nhất 30%",
+    "Ít nhất 15%",
+    "Ít nhất 5%",
+    "Ít nhất 75%"
+   ],
+   "a": 0,
+   "e": "Ngoài HCM, tính di truyền được ghi nhận ở ít nhất 30% trường hợp DCM không rõ căn nguyên khác.",
+   "ev": "tính di truyền cũng hiện diện ở ít nhất 30% trường hợp bệnh cơ tim giãn (dilated cardiomyopathy - DCM) không có nguyên nhân rõ ràng khác."
+  },
+  {
+   "q": "Trong bệnh cơ tim phì đại mỏm tim (apical HCM), biến thể gen sarcomere chỉ hiện diện ở khoảng bao nhiêu phần trăm trường hợp?",
+   "o": [
+    "~95%",
+    "~45%",
+    "~70%",
+    "~15%"
+   ],
+   "a": 3,
+   "e": "HCM thể mỏm ít có tính gia đình hơn và chỉ có khoảng 15% trường hợp mang biến thể sarcomere.",
+   "ev": "Phì đại giới hạn ở mỏm thất (bệnh cơ tim phì đại mỏm tim) ít có tính gia đình hơn và có cơ chất di truyền khác, với các biến thể sarcomere chỉ hiện diện ở ~15%."
+  },
+  {
+   "q": "Khoảng bao nhiêu phần trăm bệnh nhân HCM có triệu chứng nặng kháng trị bằng thuốc cần cân nhắc phẫu thuật cắt gọt cơ tim hoặc triệt đốt vách liên thất bằng cồn?",
+   "o": [
+    "~5%",
+    "~1%",
+    "~25%",
+    "~50%"
+   ],
+   "a": 0,
+   "e": "Chỉ khoảng 5% bệnh nhân HCM có triệu chứng nghiêm trọng kháng trị điều trị nội khoa cần can thiệp làm giảm vách liên thất.",
+   "ev": "Các triệu chứng nghiêm trọng kháng trị bằng thuốc xuất hiện ở ~5% bệnh nhân, đối với nhóm này, liệu pháp làm giảm vách liên thất bằng phẫu thuật cắt gọt cơ tim hoặc triệt đốt vách liên thất bằng cồn có thể mang lại hiệu quả."
+  },
+  {
+   "q": "Nhóm thuốc mới nào đã được FDA phê duyệt giúp điều trị hiệu quả bệnh cơ tim phì đại tắc nghẽn có triệu chứng?",
+   "o": [
+    "Thuốc đối kháng thụ thể vasopressin",
+    "Thuốc tăng nhạy cảm canxi (levosimendan)",
+    "Thuốc ức chế myosin tim phân tử nhỏ (mavacamten)",
+    "Thuốc ức chế men chuyển liều cao"
+   ],
+   "a": 2,
+   "e": "Mavacamten là thuốc ức chế myosin tim phân tử nhỏ được FDA phê duyệt, giúp cải thiện rõ ở HCM tắc nghẽn có triệu chứng.",
+   "ev": "Các thuốc ức chế myosin tim phân tử nhỏ mới được đưa vào gần đây gồm mavacamten (đã được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ phê duyệt) và aficamten (đang nghiên cứu) đã cho thấy hiệu quả cao trong điều trị bệnh cơ tim phì đại tắc nghẽn có triệu chứng"
+  },
+  {
+   "q": "Tất cả bệnh nhân mắc bệnh cơ tim phì đại (HCM), bất kể có cần điều trị triệu chứng hay không, đều cần được đánh giá thường quy hai vấn đề nào?",
+   "o": [
+    "Hẹp van hai lá và tăng áp phổi nguyên phát",
+    "Rung nhĩ và nguy cơ đột tử",
+    "Viêm màng ngoài tim co thắt và tràn dịch màng phổi",
+    "Suy thận mạn và thiếu máu hồng cầu nhỏ"
+   ],
+   "a": 1,
+   "e": "Mọi bệnh nhân HCM đều phải được đánh giá rung nhĩ và nguy cơ đột tử (để cân nhắc ICD) dù có triệu chứng hay không.",
+   "ev": "tất cả bệnh nhân mắc bệnh cơ tim phì đại cần được đánh giá về rung nhĩ và nguy cơ đột tử, dù họ có cần điều trị triệu chứng hay không."
+  }
+ ],
+ "imgq": []
+}

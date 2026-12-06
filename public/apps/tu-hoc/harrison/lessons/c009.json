@@ -1,0 +1,196 @@
+{
+ "ch": 9,
+ "section": 1,
+ "title_vi": "Sức khỏe thể chất và tinh thần của bác sĩ",
+ "title_en": "Physician Well-Being",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày định nghĩa hội chứng kiệt sức nghề nghiệp (burnout) theo ICD-11 với 3 đặc trưng cốt lõi và dịch tễ học ở bác sĩ/bác sĩ nội trú.",
+  "Giải thích khái niệm Mục tiêu Bốn phần (Quadruple Aim), nỗi thống khổ đạo đức (moral distress) và hệ quả của kiệt sức đối với bác sĩ và hệ thống y tế.",
+  "Phân tích 5 trụ cột giải pháp hệ thống để xây dựng lực lượng bác sĩ phát triển mạnh: bảo vệ khỏi tổn hại, giảm gánh nặng hành chính (GROSS), kết nối cộng đồng, củng cố nhân lực và văn hóa hỗ trợ.",
+  "Nhận diện tác động của 'chương trình giảng dạy ẩn' (hidden curriculum) và vai trò của các yếu tố xã hội quyết định sức khỏe."
+ ],
+ "read": [
+  {
+   "t": "Góc nhìn lịch sử: Từ nội trú Johns Hopkins đến giới hạn giờ làm việc ACGME"
+  },
+  {
+   "t": "Hội chứng kiệt sức (Burnout), Mục tiêu Bốn phần và tổn thương đạo đức"
+  },
+  {
+   "t": "Bảo vệ bác sĩ khỏi tổn hại thể chất, tâm lý và xóa bỏ kỳ thị sức khỏe tâm thần"
+  },
+  {
+   "t": "Giảm bớt gánh nặng hành chính (GROSS, phê duyệt trước, AI lấy con người làm trung tâm)"
+  },
+  {
+   "t": "Xây dựng kết nối, củng cố nhân lực và chuyển đổi văn hóa y khoa"
+  }
+ ],
+ "points": [
+  {
+   "q": "3 đặc trưng cốt lõi của hội chứng kiệt sức (burnout) ở nhân viên y tế?",
+   "a": "Kiệt quệ cảm xúc cao (emotional exhaustion), sự mất nhân hóa / thái độ hoài nghi đối với công việc (depersonalization), và cảm giác suy giảm thành tựu cá nhân trong công việc."
+  },
+  {
+   "q": "Mục tiêu Bốn phần (Quadruple Aim) của Viện Cải tiến Chăm sóc Sức khỏe (2014) gồm những gì?",
+   "a": "Bên cạnh 3 mục tiêu (nâng cao trải nghiệm bệnh nhân, cải thiện sức khỏe quần thể, giảm chi phí), bổ sung mục tiêu thứ tư là cải thiện sức khỏe và hạnh phúc của lực lượng lao động y tế."
+  },
+  {
+   "q": "Tỷ lệ kiệt sức ở bác sĩ trong đại dịch COVID-19 (2021) và dự báo thiếu hụt bác sĩ tại Mỹ?",
+   "a": "Khảo sát Mayo Clinic Proceedings 2021 ghi nhận tới 63% bác sĩ báo cáo kiệt sức (so với 38% năm 2020 và 44% năm 2017); 1/5 bác sĩ có ý định rời bỏ thực hành, góp phần dự báo thiếu hụt tới 86.000 bác sĩ tại Mỹ vào năm 2036."
+  },
+  {
+   "q": "Quy định giới hạn giờ làm việc của bác sĩ nội trú do New York (1989) và ACGME (2003) ban hành sau vụ việc Libby Zion (1984)?",
+   "a": "Giới hạn trung bình không quá 80 giờ/tuần, không quá 24 giờ trực liên tục và ít nhất 24 giờ nghỉ không nhiệm vụ lâm sàng hàng tuần."
+  },
+  {
+   "q": "Tác động của các yếu tố xã hội quyết định sức khỏe (SDOH) lên kết cục sức khỏe bệnh nhân?",
+   "a": "Các yếu tố xã hội quyết định sức khỏe chiếm tới 80–90% các yếu tố có thể thay đổi được đối với các kết cục sức khỏe, nhưng 61% bác sĩ cảm thấy không có đủ thời gian giải quyết chúng."
+  },
+  {
+   "q": "Mô hình 'GROSS' (Getting Rid of Stupid Stuff) trong giảm gánh nặng hành chính là gì?",
+   "a": "Chiến lược rà soát và loại bỏ các nhiệm vụ ghi chép hồ sơ bệnh án hàng ngày không cần thiết đối với bác sĩ và nhóm chăm sóc, trả lại thời gian cho người bệnh."
+  },
+  {
+   "q": "Rào cản lớn nhất khiến bác sĩ ngần ngại tiếp cận dịch vụ chăm sóc sức khỏe tâm thần?",
+   "a": "Sự kỳ thị và nỗi lo ngại các câu hỏi xâm phạm trên đơn từ cấp phép hành nghề/chứng chỉ bệnh viện có thể ảnh hưởng đến giấy phép và sự nghiệp."
+  },
+  {
+   "q": "'Chương trình giảng dạy ẩn' (hidden curriculum) trong đào tạo y khoa là gì?",
+   "a": "Các giá trị bất thành văn và bài học không chủ ý mà sinh viên học được qua quan sát hành vi thực tế của giảng viên, đôi khi mâu thuẫn với những gì được giảng dạy chính thức."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo mô tả trong Chương 9 (phù hợp ICD-11), ba thành phần đặc trưng của hội chứng kiệt sức nghề nghiệp (burnout) ở bác sĩ là gì?",
+   "o": [
+    "Sốt kéo dài, sụt cân và mất ngủ",
+    "Kiệt quệ cảm xúc cao, sự mất nhân hóa (hoài nghi công việc) và suy giảm cảm giác thành tựu cá nhân",
+    "Tăng huyết áp, đái tháo đường và rối loạn lipid máu",
+    "Thiếu kiến thức chuyên môn và sai sót kỹ thuật"
+   ],
+   "a": 1,
+   "e": "Kiệt sức nghề nghiệp đặc trưng bởi mức độ kiệt quệ cảm xúc cao, sự mất nhân hóa (thái độ hoài nghi với công việc) và cảm giác suy giảm thành tựu cá nhân.",
+   "ev": "Nó được đặc trưng bởi mức độ kiệt quệ cảm xúc cao, sự mất nhân hóa (ví dụ: thái độ hoài nghi đối với công việc), và cảm giác suy giảm thành tựu cá nhân trong công việc."
+  },
+  {
+   "q": "So với Ba mục tiêu (Triple Aim), Mục tiêu Bốn phần (Quadruple Aim) do Viện Cải tiến Chăm sóc Sức khỏe đề xuất năm 2014 đã bổ sung trụ cột thứ tư nào?",
+   "o": [
+    "Tăng số lượng giường bệnh nội trú",
+    "Thay thế hoàn toàn bác sĩ bằng trí tuệ nhân tạo",
+    "Cải thiện sức khỏe và hạnh phúc của lực lượng lao động y tế",
+    "Tăng thời gian trực của bác sĩ nội trú lên 100 giờ/tuần"
+   ],
+   "a": 2,
+   "e": "Quadruple Aim bổ sung mục tiêu cải thiện sức khỏe và hạnh phúc của lực lượng lao động y tế vì ba mục tiêu còn lại không thể đạt được nếu thiếu sức khỏe của người thầy thuốc.",
+   "ev": "Mục tiêu Bốn phần (Quadruple Aim), bổ sung mục tiêu thứ tư là cải thiện sức khỏe và hạnh phúc của lực lượng lao động y tế"
+  },
+  {
+   "q": "Theo khảo sát công bố trên Mayo Clinic Proceedings năm 2021 trong đại dịch COVID-19, tỷ lệ bác sĩ báo cáo tình trạng kiệt sức đạt tới mức nào?",
+   "o": [
+    "15%",
+    "38%",
+    "95%",
+    "63%"
+   ],
+   "a": 3,
+   "e": "Tỷ lệ bác sĩ báo cáo kiệt sức tăng lên tới 63% vào năm 2021 (so với 38% vào năm 2020 và 44% vào năm 2017).",
+   "ev": "Một cuộc khảo sát được công bố trên Mayo Clinic Proceedings cho thấy có tới 63% bác sĩ báo cáo tình trạng kiệt sức trong đại dịch vào năm 2021, so với 38% vào năm 2020 và 44% vào năm 2017."
+  },
+  {
+   "q": "Vụ việc bi thảm nào năm 1984 đã thúc đẩy tiểu bang New York (1989) và sau đó là ACGME (2003) ban hành quy định giới hạn giờ làm việc của bác sĩ nội trú ở mức trung bình ≤80 giờ/tuần?",
+   "o": [
+    "Báo cáo Flexner",
+    "Khuyến cáo của Tổng Y sĩ Hoa Kỳ năm 2022",
+    "Nghiên cứu Thực hành Y khoa Harvard",
+    "Cái chết của Libby Zion liên quan đến sự mệt mỏi của bác sĩ nội trú và giám sát không đầy đủ"
+   ],
+   "a": 3,
+   "e": "Cái chết của Libby Zion (1984) liên quan đến mệt mỏi của bác sĩ nội trú và thiếu giám sát đã dẫn đến quy định giới hạn 80 giờ/tuần tại New York (1989) và tiêu chuẩn quốc gia của ACGME (2003).",
+   "ev": "Cái chết bi thảm của Libby Zion vào năm 1984, sau một chẩn đoán sai lầm, có liên quan đến sự mệt mỏi của bác sĩ nội trú và sự giám sát không đầy đủ."
+  },
+  {
+   "q": "Theo Chương 9, các yếu tố xã hội quyết định sức khỏe (SDOH — như nhà ở, thực phẩm, đi lại) ước tính chiếm bao nhiêu phần trăm các yếu tố có thể thay đổi được đối với kết cục sức khỏe?",
+   "o": [
+    "80–90%",
+    "30–40%",
+    "10–20%",
+    "Dưới 5%"
+   ],
+   "a": 0,
+   "e": "Các yếu tố xã hội quyết định sức khỏe ước tính chiếm tới 80–90% các yếu tố có thể thay đổi được đối với kết cục sức khỏe; việc không giải quyết được chúng góp phần gây nỗi thống khổ đạo đức cho bác sĩ.",
+   "ev": "Các yếu tố xã hội quyết định sức khỏe được ước tính chiếm tới 80–90% các yếu tố có thể thay đổi được đối với các kết cục sức khỏe (Chương 11)."
+  },
+  {
+   "q": "Theo khảo sát năm 2022 nêu trong Chương 9, tỷ lệ bác sĩ báo cáo rằng yêu cầu 'phê duyệt trước' (prior authorizations) từ các công ty bảo hiểm đã làm chậm trễ việc tiếp cận chăm sóc cần thiết là bao nhiêu?",
+   "o": [
+    "25%",
+    "50%",
+    "94%",
+    "12%"
+   ],
+   "a": 2,
+   "e": "94% bác sĩ được khảo sát năm 2022 báo cáo các yêu cầu phê duyệt trước làm chậm trễ tiếp cận dịch vụ chăm sóc cần thiết, thậm chí khiến bệnh nhân bỏ điều trị.",
+   "ev": "Vào năm 2022, đa số các bác sĩ được khảo sát (94%) đã báo cáo rằng các yêu cầu phê duyệt trước từ các công ty bảo hiểm đã làm chậm trễ việc tiếp cận dịch vụ chăm sóc cần thiết."
+  },
+  {
+   "q": "Biện pháp cấp tổ chức và cơ quan cấp phép nào được Ủy ban Liên hợp (2020) khuyến cáo nhằm xóa bỏ rào cản khiến bác sĩ ngại tiếp cận dịch vụ sức khỏe tâm thần?",
+   "o": [
+    "Loại bỏ các câu hỏi xâm phạm, mang tính kỳ thị về sức khỏe tâm thần khỏi đơn cấp phép hành nghề và chứng chỉ bệnh viện",
+    "Bắt buộc công khai hồ sơ tâm thần của mọi bác sĩ",
+    "Cấm bác sĩ nội trú sử dụng dịch vụ tư vấn tâm lý",
+    "Chỉ cho phép điều trị nếu bác sĩ tự nghỉ việc"
+   ],
+   "a": 0,
+   "e": "Nhiều bác sĩ ngại tìm hỗ trợ tâm thần vì sợ ảnh hưởng giấy phép hành nghề; cần loại bỏ các câu hỏi xâm phạm, kỳ thị khỏi đơn từ cấp phép và chứng chỉ bệnh viện.",
+   "ev": "loại bỏ các câu hỏi xâm phạm, mang tính kỳ thị trên tất cả các đơn từ và biểu mẫu, đảm bảo sự phù hợp với các khuyến cáo quốc gia do Ủy ban Liên hợp đặt ra vào năm 2020."
+  },
+  {
+   "q": "Khái niệm 'chương trình giảng dạy ẩn' (hidden curriculum) trong giáo dục y khoa đề cập đến điều gì?",
+   "o": [
+    "Các môn học tự chọn về trí tuệ nhân tạo",
+    "Các giá trị bất thành văn và bài học không chủ ý mà sinh viên học qua quan sát hành vi thực tế của giảng viên, có thể mâu thuẫn với bài giảng chính thức",
+    "Tài liệu ôn thi chứng chỉ hành nghề",
+    "Quy trình báo cáo sự cố y khoa"
+   ],
+   "a": 1,
+   "e": "ACP báo cáo hơn một nửa số sinh viên y khoa trải qua sự mất kết nối giữa những gì được dạy chính thức và những gì họ quan sát thấy từ hành vi thực hành của giảng viên ('chương trình giảng dạy ẩn').",
+   "ev": "giải quyết \"chương trình giảng dạy ẩn\" (hidden curriculum) — các giá trị bất thành văn và không chính thức, cùng những bài học không chủ ý mà sinh viên học được qua việc quan sát hành động của người thầy"
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c009_01",
+   "img": "c009_01",
+   "kind": "sodo",
+   "q": "Quan sát sơ đồ các yếu tố liên quan đến kiệt sức nghề nghiệp ở nhân viên y tế (theo Khuyến cáo của Tổng Y sĩ Hoa Kỳ): 4 tầng yếu tố tác động từ ngoài vào trong gồm những nhóm nào?",
+   "o": [
+    "Chỉ do yếu tố tính cách cá nhân của bác sĩ",
+    "Xã hội & văn hóa; Hệ thống y tế; Tổ chức; và Môi trường làm việc & học tập",
+    "Chỉ do thu nhập và giá thuốc",
+    "Chỉ do thiếu trang thiết bị phẫu thuật"
+   ],
+   "a": 1,
+   "e": "Sơ đồ của Tổng Y sĩ Hoa Kỳ chỉ ra kiệt sức bắt nguồn từ 4 tầng yếu tố hệ thống: Xã hội & văn hóa, Hệ thống y tế, Tổ chức, và Môi trường làm việc & học tập — không phải lỗi của riêng cá nhân.",
+   "cap": "Hình 9-1: Các yếu tố liên quan đến tình trạng kiệt sức ở nhân viên y tế."
+  },
+  {
+   "id": "c009_02",
+   "img": "c009_02",
+   "kind": "sodo",
+   "q": "Theo sơ đồ giải pháp 'Cùng nhau phát triển thịnh vượng' của Tổng Y sĩ Hoa Kỳ, thông điệp cốt lõi để giải quyết tình trạng kiệt sức của nhân viên y tế là gì?",
+   "o": [
+    "Yêu cầu mỗi bác sĩ tự chịu trách nhiệm hoàn toàn về căng thẳng của mình",
+    "Chuyển kiệt sức từ vấn đề của 'tôi' thành vấn đề của 'chúng ta', phối hợp hành động từ tổ chức, công nghệ, bảo hiểm đến cộng đồng",
+    "Tăng số giờ trực để rèn luyện sức chịu đựng",
+    "Giảm thời gian giao tiếp giữa bác sĩ và đồng nghiệp"
+   ],
+   "a": 1,
+   "e": "Khuyến cáo nhấn mạnh phải chuyển kiệt sức từ vấn đề cá nhân ('tôi') thành trách nhiệm tập thể ('chúng ta') với sự tham gia của lãnh đạo tổ chức, bên chi trả, cơ quan cấp phép và cộng đồng.",
+   "cap": "Hình 9-2: Cùng nhau phát triển thịnh vượng: các giải pháp cho tình trạng kiệt sức của nhân viên y tế."
+  }
+ ]
+}

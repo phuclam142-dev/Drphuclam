@@ -1,0 +1,102 @@
+{
+ "ch": 238,
+ "section": 5,
+ "title_vi": "Bệnh nhiễm giun xoắn và các bệnh nhiễm giun tròn trong mô khác",
+ "title_en": "Trichinellosis and Other Tissue Nematode Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết tam chứng gợi ý bệnh giun xoắn (Trichinellosis), biến chứng gây tử vong chính và phương pháp chẩn đoán xác định - phòng ngừa.",
+  "Chẩn đoán phân biệt ấu trùng di chuyển nội tạng/mắt (Toxocara) và viêm màng não tăng bạch cầu ái toan do Angiostrongylus cantonensis."
+ ],
+ "read": [
+  {
+   "t": "Bệnh giun xoắn (Trichinellosis): lâm sàng, sinh thiết cơ và dự phòng an toàn thực phẩm"
+  },
+  {
+   "t": "Toxocariasis (ấu trùng di chuyển) và bệnh giun mạch (Angiostrongyliasis)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Các dấu hiệu lâm sàng và cận lâm sàng gợi ý bệnh giun xoắn (Trichinellosis) và nguyên nhân tử vong hàng đầu?",
+   "a": "Sốt, phù quanh hốc mắt, đau cơ (xuất hiện từ 2–3 tuần khi ấu trùng đóng kén trong cơ) kèm tăng bạch cầu ái toan (>90% ca có triệu chứng, đạt đỉnh >50% ở tuần 2–4) và tăng men cơ CPK; viêm cơ tim kèm rối loạn nhịp/suy tim là nguyên nhân gây hầu hết ca tử vong."
+  },
+  {
+   "q": "Tiêu chuẩn sinh thiết cơ chẩn đoán xác định bệnh giun xoắn và điều kiện nhiệt độ diệt ấu trùng trong thịt lợn?",
+   "a": "Sinh thiết phẫu thuật ít nhất 1 g mô cơ tổn thương (hiệu suất cao nhất gần vị trí bám gân của cơ có triệu chứng); tiêu diệt ấu trùng bằng nấu chín thịt đến khi hết màu hồng hoặc đông lạnh ở −15°C trong 3 tuần."
+  },
+  {
+   "q": "Lưu ý chẩn đoán phân biệt quan trọng của thể mắt ấu trùng di chuyển do Toxocara là gì?",
+   "a": "Tổn thương võng mạc do Toxocara có thể bắt chước u nguyên bào võng mạc (retinoblastoma), dễ dẫn đến phẫu thuật khoét bỏ nhãn cầu không cần thiết nếu chẩn đoán nhầm; lưu ý ELISA huyết thanh có thể âm tính trong thể mắt."
+  },
+  {
+   "q": "Đặc điểm dịch não tủy (CSF) đặc trưng của viêm màng não tăng bạch cầu ái toan do Angiostrongylus cantonensis?",
+   "a": "Áp lực mở tăng cao, bạch cầu CSF từ 150–2000/μL với tỷ lệ bạch cầu ái toan trong CSF >20%, protein thường tăng và glucose bình thường."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Biến chứng nào là nguyên nhân gây ra hầu hết các ca tử vong ở bệnh nhân mắc bệnh giun xoắn (Trichinellosis) nặng?",
+   "o": [
+    "Viêm ruột xuất huyết đơn thuần",
+    "Viêm cơ tim kèm theo rối loạn nhịp nhanh hoặc suy tim",
+    "Suy thận cấp trước thận",
+    "Xuất huyết tiêu hóa trên"
+   ],
+   "a": 1,
+   "e": "Trong bệnh giun xoắn nặng, viêm cơ tim kèm rối loạn nhịp nhanh hoặc suy tim (ít gặp hơn là viêm não hoặc viêm phổi) gây ra hầu hết các trường hợp tử vong.",
+   "ev": "Viêm cơ tim kèm theo rối loạn nhịp nhanh hoặc suy tim—và ít phổ biến hơn là viêm não hoặc viêm phổi—có thể phát triển và là nguyên nhân gây ra hầu hết các ca tử vong ở bệnh nhân mắc bệnh giun xoắn."
+  },
+  {
+   "q": "Đặc điểm tăng bạch cầu ái toan trong máu ở bệnh nhân mắc bệnh giun xoắn có triệu chứng diễn tiến như thế nào?",
+   "o": [
+    "Phát triển ở >90% bệnh nhân có triệu chứng và có thể đạt đỉnh >50% vào tuần thứ 2–4 sau khi nhiễm",
+    "Hiếm gặp (<10% bệnh nhân)",
+    "Chỉ xuất hiện sau 6 tháng",
+    "Luôn đi kèm giảm men cơ CPK"
+   ],
+   "a": 0,
+   "e": "Tăng bạch cầu ái toan máu xuất hiện ở >90% bệnh nhân giun xoắn có triệu chứng và đạt đỉnh >50% ở tuần 2–4 sau nhiễm, kèm tăng CPK.",
+   "ev": "Tăng bạch cầu ái toan trong máu phát triển ở >90% bệnh nhân mắc bệnh giun xoắn có triệu chứng và có thể đạt đỉnh ở mức >50% vào tuần thứ 2–4 sau khi nhiễm."
+  },
+  {
+   "q": "Điều kiện đông lạnh nào đủ để tiêu diệt ấu trùng Trichinella trong thịt lợn để phòng ngừa bệnh giun xoắn?",
+   "o": [
+    "Đông lạnh ở 0°C trong 24 giờ",
+    "Làm lạnh ở 4°C trong 7 ngày",
+    "Đông lạnh ở −15°C trong 3 tuần",
+    "Đông lạnh ở −5°C trong 48 giờ"
+   ],
+   "a": 2,
+   "e": "Nấu chín thịt lợn đến khi không còn màu hồng hoặc đông lạnh ở −15°C trong 3 tuần giúp tiêu diệt ấu trùng Trichinella.",
+   "ev": "Ấu trùng thường bị tiêu diệt bằng cách nấu chín thịt lợn cho đến khi không còn màu hồng hoặc bằng cách đông lạnh ở −15°C trong 3 tuần."
+  },
+  {
+   "q": "Nguy cơ lâm sàng nghiêm trọng nhất khi chẩn đoán nhầm tổn thương võng mạc do ấu trùng di chuyển thể mắt (Toxocara) là gì?",
+   "o": [
+    "Gây đục thủy tinh thể nhanh",
+    "Gây lác mắt bẩm sinh",
+    "Gây tăng nhãn áp cấp tính trong 24 giờ",
+    "Bắt chước u nguyên bào võng mạc (retinoblastoma), có thể dẫn đến phẫu thuật khoét bỏ nhãn cầu không cần thiết"
+   ],
+   "a": 3,
+   "e": "Tổn thương võng mạc do Toxocara giống u nguyên bào võng mạc trên lâm sàng, có thể khiến bệnh nhân bị chỉ định khoét bỏ nhãn cầu oan nếu không phân biệt.",
+   "ev": "Tổn thương võng mạc có thể biểu hiện bề ngoài bắt chước u nguyên bào võng mạc (retinoblastoma), và việc chẩn đoán nhầm thành tình trạng này có thể dẫn đến việc phẫu thuật khoét bỏ nhãn cầu không cần thiết."
+  },
+  {
+   "q": "Kết quả xét nghiệm dịch não tủy (CSF) điển hình trong bệnh giun mạch thần kinh (Angiostrongylus cantonensis) là gì?",
+   "o": [
+    "Bạch cầu 150–2000/μL với bạch cầu ái toan >20%, áp lực mở tăng, protein tăng, glucose bình thường",
+    "Bạch cầu >10.000/μL ưu thế đa nhân trung tính, glucose giảm mạnh",
+    "Dịch não tủy hoàn toàn bình thường",
+    "Tăng đơn độc lympho bào kèm đường CSF <1 mmol/L"
+   ],
+   "a": 0,
+   "e": "Viêm màng não tăng bạch cầu ái toan do Angiostrongylus có áp lực mở CSF tăng, bạch cầu 150–2000/μL, ái toan CSF >20%, protein tăng và glucose bình thường.",
+   "ev": "Xét nghiệm dịch não tủy (CSF) là bắt buộc trong các trường hợp nghi ngờ và thường cho thấy áp lực mở tăng cao, số lượng bạch cầu từ 150–2000/μL, và tình trạng tăng bạch cầu ái toan trong dịch não tủy >20%. Nồng độ protein thường tăng và mức glucose bình thường."
+  }
+ ],
+ "imgq": []
+}

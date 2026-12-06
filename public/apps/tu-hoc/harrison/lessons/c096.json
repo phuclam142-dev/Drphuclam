@@ -1,0 +1,102 @@
+{
+ "ch": 96,
+ "section": 4,
+ "title_vi": "Sarcoma mô mềm, sarcoma xương và di căn xương",
+ "title_en": "Soft Tissue and Bone Sarcomas and Bone Metastases",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày dịch tễ học, phân bố tuổi và đặc điểm di căn hạch của sarcoma mô mềm và sarcoma xương.",
+  "Áp dụng nguyên tắc phẫu thuật bảo tồn chi kết hợp xạ-hóa trị, imatinib cho GIST, nirogacestat cho u desmoid và điều trị osteosarcoma/chondrosarcoma."
+ ],
+ "read": [
+  {
+   "t": "Sarcoma là khối u trung mô hiếm gặp (<1% tổng số bệnh ác tính), ảnh hưởng mọi lứa tuổi (15% ở trẻ <15 tuổi và 40% sau 55 tuổi; nguyên nhân tử vong do ung thư đứng thứ 5 ở trẻ em). Sarcoma mô mềm chiếm 0,7% ung thư chung và 6,5% ung thư trẻ em, thường biểu hiện là khối không triệu chứng. Di căn hạch lympho chỉ gặp ở 5% các ca, ngoại trừ sarcoma màng hoạt dịch, dạng biểu mô, tế bào sáng, mạch máu và cơ vân có thể lan tràn hạch tới 17%."
+  },
+  {
+   "t": "Phối hợp bổ trợ xạ trị và/hoặc hóa trị cho phép phẫu thuật bảo tồn chi với kiểm soát tại chỗ 85–90%, tương đương đoạn chi; liệu pháp tân bổ trợ ghi nhận sống thêm 10 năm đạt 61%. FDA đã phê duyệt nirogacestat (ức chế γ-secretase) cho u desmoid, còn với GIST nguy cơ cao, 3 năm imatinib bổ trợ vượt trội hơn 1 năm. Trong nhóm xương, sarcoma tạo xương chiếm gần 45% (quản lý chuẩn: hóa trị trước mổ + bảo tồn chi thực hiện ở >80% ca + hóa trị sau mổ), còn hầu hết sarcoma sụn kháng hóa trị nên phẫu thuật là trụ cột."
+  }
+ ],
+ "points": [
+  {
+   "q": "Phân bố dịch tễ của sarcoma và các thể mô học sarcoma mô mềm có tỷ lệ di căn hạch cao hơn (17%)?",
+   "a": "Sarcoma chiếm <1% bệnh ác tính (15% ở trẻ <15 tuổi, 40% sau 55 tuổi); di căn hạch thường gặp ở 5%, ngoại trừ sarcoma màng hoạt dịch, dạng biểu mô, tế bào sáng, mạch máu và cơ vân lên tới 17%."
+  },
+  {
+   "q": "Hiệu quả của phẫu thuật bảo tồn chi kết hợp xạ/hóa trị bổ trợ và tỷ lệ sống thêm 10 năm khi điều trị tân bổ trợ?",
+   "a": "Bổ trợ xạ trị/hóa trị giúp phẫu thuật bảo tồn chi đạt kiểm soát tại chỗ 85–90% tương đương đoạn chi; theo dõi dài hạn điều trị tân bổ trợ ghi nhận tỷ lệ sống thêm 10 năm là 61%."
+  },
+  {
+   "q": "Thuốc đích được FDA phê duyệt cho u desmoid và thời gian dùng imatinib bổ trợ ở GIST nguy cơ cao?",
+   "a": "Nirogacestat (chất ức chế γ-secretase) được FDA phê duyệt cho u desmoid; với GIST nguy cơ cao, 3 năm imatinib bổ trợ vượt trội hơn so với 1 năm."
+  },
+  {
+   "q": "Nguyên tắc điều trị chuẩn của sarcoma tạo xương (osteosarcoma) so với sarcoma sụn (chondrosarcoma)?",
+   "a": "Osteosarcoma (chiếm gần 45% sarcoma xương) điều trị chuẩn bằng hóa trị trước mổ, phẫu thuật bảo tồn chi (>80% thực hiện được) rồi hóa trị sau mổ; hầu hết sarcoma sụn kháng hóa trị nên phẫu thuật là trụ cột."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tỷ lệ di căn hạch lympho chung trong sarcoma mô mềm là 5%, nhưng có thể lên tới 17% ở nhóm thể mô học nào sau đây?",
+   "o": [
+    "Sarcoma màng hoạt dịch, dạng biểu mô, tế bào sáng, mạch máu và cơ vân",
+    "U desmoid và u mỡ lành tính",
+    "Chỉ riêng sarcoma sụn biệt hóa rõ",
+    "Chỉ gặp ở GIST nguy cơ thấp"
+   ],
+   "a": 0,
+   "e": "Di căn hạch chỉ gặp ở 5% chung, nhưng tăng lên 17% ở sarcoma màng hoạt dịch, dạng biểu mô, tế bào sáng (u hắc tố phần mềm), mạch máu và cơ vân.",
+   "ev": "Di căn hạch lympho xảy ra ở 5%, ngoại trừ sarcoma màng hoạt dịch và sarcoma dạng biểu mô, sarcoma tế bào sáng (u hắc tố của phần mềm), sarcoma mạch máu và sarcoma cơ vân, nơi sự lan tràn hạch có thể thấy ở 17%."
+  },
+  {
+   "q": "Phẫu thuật bảo tồn chi kết hợp xạ trị và/hoặc hóa trị bổ trợ trong sarcoma mô mềm mang lại tỷ lệ kiểm soát tại chỗ là bao nhiêu?",
+   "o": [
+    "25–30%",
+    "50–55%",
+    "100% ở mọi giai đoạn",
+    "85–90% (tương đương đoạn chi)"
+   ],
+   "a": 3,
+   "e": "Xạ trị và/hoặc hóa trị bổ trợ giúp phẫu thuật bảo tồn chi đạt tỷ lệ kiểm soát tại chỗ 85–90%, tương đương phẫu thuật cắt bỏ triệt để và đoạn chi.",
+   "ev": "Việc sử dụng bổ trợ xạ trị và/hoặc hóa trị giúp cải thiện tỷ lệ kiểm soát tại chỗ và cho phép sử dụng phẫu thuật bảo tồn chi với tỷ lệ kiểm soát tại chỗ (85–90%) tương đương với tỷ lệ đạt được bằng phẫu thuật cắt bỏ triệt để và đoạn chi."
+  },
+  {
+   "q": "Thuốc nào sau đây là chất ức chế γ-secretase đã được FDA phê duyệt để điều trị u desmoid?",
+   "o": [
+    "Nirogacestat",
+    "Imatinib",
+    "Methotrexate",
+    "Phenytoin"
+   ],
+   "a": 0,
+   "e": "FDA đã phê duyệt nirogacestat, một chất ức chế γ-secretase, để điều trị u desmoid.",
+   "ev": "FDA đã cấp phép phê duyệt cho nirogacestat, một chất ức chế γ- secretase, để điều trị u desmoid."
+  },
+  {
+   "q": "Đối với khối u mô đệm đường tiêu hóa (GIST) nguy cơ cao, thời gian dùng imatinib bổ trợ nào cho thấy vượt trội hơn?",
+   "o": [
+    "6 tháng vượt trội hơn 3 năm",
+    "3 năm vượt trội hơn 1 năm",
+    "Không cần dùng imatinib bổ trợ",
+    "Chỉ dùng trước phẫu thuật 2 tuần"
+   ],
+   "a": 1,
+   "e": "Dùng imatinib bổ trợ trong 3 năm dường như vượt trội hơn so với 1 năm ở bệnh nhân GIST nguy cơ cao.",
+   "ev": "Ba năm dùng imatinib bổ trợ dường như vượt trội hơn so với 1 năm điều trị đối với các GIST nguy cơ cao, mặc dù thời gian điều trị tối ưu vẫn chưa được biết."
+  },
+  {
+   "q": "Phát biểu nào sau đây ĐÚNG về sarcoma xương (osteosarcoma và chondrosarcoma)?",
+   "o": [
+    "Sarcoma tạo xương chỉ chiếm <5% tổng số các sarcoma xương",
+    "Hầu hết các sarcoma sụn rất nhạy cảm với hóa trị nên không cần phẫu thuật",
+    "Phẫu thuật bảo tồn chi có thể thực hiện ở >80% bệnh nhân sarcoma tạo xương kết hợp hóa trị trước và sau mổ",
+    "Sarcoma không bao giờ xuất hiện ở trẻ em dưới 15 tuổi"
+   ],
+   "a": 2,
+   "e": "Sarcoma tạo xương chiếm gần 45% sarcoma xương và >80% bệnh nhân có thể bảo tồn chi với hóa trị trước và sau phẫu thuật; ngược lại hầu hết sarcoma sụn kháng hóa trị.",
+   "ev": "Hóa trị trước phẫu thuật tiếp theo là phẫu thuật bảo tồn chi (có thể thực hiện được ở >80% bệnh nhân) sau đó là hóa trị sau phẫu thuật là phương pháp quản lý chuẩn."
+  }
+ ],
+ "imgq": []
+}

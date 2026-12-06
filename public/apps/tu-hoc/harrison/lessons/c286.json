@@ -1,0 +1,116 @@
+{
+ "ch": 286,
+ "section": 6,
+ "title_vi": "Nhồi máu cơ tim có đoạn ST chênh lên",
+ "title_en": "ST-Segment Elevation Myocardial Infarction",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được dịch tễ học, các giai đoạn diễn tiến của STEMI, động học dấu ấn sinh học (cTnT/cTnI) và nguyên tắc xử trí cấp cứu ban đầu (tránh nitrat ở nhóm nguy cơ).",
+  "Phân tích được chỉ định ưu tiên PCI tiên phát so với tiêu sợi huyết (liều tenecteplase), thuốc chống huyết khối phối hợp và xử trí rối loạn nhịp tái tưới máu (AIVR)."
+ ],
+ "read": [
+  {
+   "t": "Dịch tễ học, các giai đoạn STEMI, động học dấu ấn sinh học và xử trí ban đầu tại cấp cứu"
+  },
+  {
+   "t": "Chiến lược tái tưới máu (PCI tiên phát, tiêu sợi huyết TNK), chống huyết khối và biến chứng"
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ tử vong bệnh viện và sau 1 năm của nhồi máu cơ tim cấp (AMI), cũng như 3 giai đoạn tiến triển của STEMI?",
+   "a": "Tại Hoa Kỳ có ~605.000 ca AMI mới và 200.000 ca tái phát mỗi năm; ~50% tử vong xảy ra trước khi đến viện; tử vong nội viện giảm còn ~5%, tử vong sau 1 năm ~15% (cao gấp ~4 lần ở người >75 tuổi). STEMI qua 3 giai đoạn: cấp tính (vài giờ đầu–7 ngày), lành vết thương (7–28 ngày), và đã lành (≥29 ngày)."
+  },
+  {
+   "q": "Khi nào cần tránh dùng nitrat và đối kháng calci trong giai đoạn cấp của STEMI?",
+   "a": "Tránh nitrat khi huyết áp tâm thu <90 mmHg hoặc nghi ngờ nhồi máu thất phải (nhồi máu vùng dưới trên ECG, áp lực tĩnh mạch cảnh tăng, phổi trong, hạ huyết áp). Các dihydropyridine tác dụng ngắn ít giá trị và có thể liên quan tăng nguy cơ tử vong."
+  },
+  {
+   "q": "Chỉ định ưu tiên PCI tiên phát và liều chuẩn tenecteplase (TNK) khi tiêu sợi huyết?",
+   "a": "PCI tiên phát được ưu tiên khi chẩn đoán còn nghi ngờ, có sốc tim, nguy cơ chảy máu cao, hoặc triệu chứng đã kéo dài >2–3 giờ (khi cục máu đông ít bị ly giải bởi thuốc tiêu sợi huyết). Nếu dùng TNK, tiêm tĩnh mạch liều duy nhất theo cân nặng 0,53 mg/kg trong 10 giây."
+  },
+  {
+   "q": "Lưu ý về fondaparinux khi làm PCI và ý nghĩa của nhịp tự thất gia tốc (AIVR) trong STEMI?",
+   "a": "Không dùng fondaparinux đơn độc khi chụp mạch và PCI do nguy cơ huyết khối trong ống thông, mà phải phối hợp thuốc chống thrombin như UFH hoặc bivalirudin. AIVR (tần số 60–100 nhịp/phút) thường xuất hiện thoáng qua lúc tái tưới máu và nhìn chung lành tính."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nhồi máu cơ tim có đoạn ST chênh lên (STEMI) tiến triển theo trình tự thời gian nào sau đây?",
+   "o": [
+    "Cấp tính (<6 giờ), bán cấp (6–24 giờ), mạn tính (>24 giờ)",
+    "Tối cấp (<1 giờ), cấp tính (1–30 ngày), và hồi phục (>30 ngày)",
+    "Cấp tính (0–2 ngày), trung gian (3–14 ngày), và xơ sẹo (≥15 ngày)",
+    "Cấp tính (vài giờ đầu–7 ngày), lành vết thương (7–28 ngày), và đã lành (≥29 ngày)"
+   ],
+   "a": 3,
+   "e": "Chương 286 phân chia STEMI qua 3 giai đoạn theo thời gian: (1) cấp tính (vài giờ đầu–7 ngày), (2) lành vết thương (7–28 ngày), và (3) đã lành (≥29 ngày).",
+   "ev": "STEMI tiến triển qua các giai đoạn theo thời gian sau: (1) cấp tính (vài giờ đầu–7 ngày), (2) lành vết thương (7–28 ngày), và (3) đã lành (≥29 ngày)."
+  },
+  {
+   "q": "Một bệnh nhân nam 68 tuổi vào viện vì đau ngực, ECG có ST chênh lên vùng dưới, tĩnh mạch cổ nổi, phổi nghe trong hoàn toàn và huyết áp 82/54 mmHg. Thuốc nào sau đây cần TRÁNH sử dụng?",
+   "o": [
+    "Aspirin nhai ngay",
+    "Nitrat (nitroglycerin)",
+    "Heparin không phân đoạn (UFH) khi chuẩn bị PCI tiên phát",
+    "Liệu pháp tái tưới máu khẩn cấp"
+   ],
+   "a": 1,
+   "e": "Tam chứng hạ huyết áp, áp lực tĩnh mạch cảnh tăng và phổi trong trên nền nhồi máu vùng dưới gợi ý nhồi máu thất phải (RV); cần tránh nitrat khi HATT <90 mmHg hoặc nghi ngờ nhồi máu thất phải.",
+   "ev": "Nên tránh điều trị bằng nitrate ở những bệnh nhân có huyết áp động mạch tâm thu thấp (<90 mmHg) hoặc ở những người có nghi ngờ lâm sàng về nhồi máu thất phải (RV) (nhồi máu vùng dưới trên ECG, áp lực tĩnh mạch cảnh tăng, phổi trong, và hạ huyết áp)."
+  },
+  {
+   "q": "Khi chỉ định tiêu sợi huyết bằng tenecteplase (TNK) ở bệnh nhân STEMI tại cơ sở không có khả năng PCI kịp thời, phác đồ liều dùng chuẩn nào là đúng?",
+   "o": [
+    "Truyền tĩnh mạch liên tục trong 90 phút với tổng liều 100 mg",
+    "Tiêm tĩnh mạch 10 MU hai lần cách nhau 30 phút",
+    "Tiêm tĩnh mạch liều duy nhất dựa trên cân nặng là 0,53 mg/kg trong 10 giây",
+    "Tiêm dưới da 1 mg/kg mỗi 12 giờ"
+   ],
+   "a": 2,
+   "e": "Tenecteplase (TNK) được dùng dưới dạng một liều tiêm tĩnh mạch duy nhất dựa trên trọng lượng cơ thể là 0,53 mg/kg trong 10 giây.",
+   "ev": "TNK được dùng dưới dạng một liều tiêm tĩnh mạch duy nhất dựa trên trọng lượng cơ thể là 0,53 mg/kg trong 10 giây."
+  },
+  {
+   "q": "Tại sao fondaparinux KHÔNG nên được sử dụng đơn độc ở bệnh nhân STEMI khi tiến hành chụp mạch vành và can thiệp PCI?",
+   "o": [
+    "Vì làm tăng nguy cơ hình thành huyết khối trong ống thông, nên phải kết hợp với UFH hoặc bivalirudin",
+    "Vì fondaparinux mất tác dụng hoàn toàn khi phối hợp aspirin",
+    "Vì gây co thắt mạch vành nặng không hồi phục",
+    "Vì chỉ dùng đường uống với sinh khả dụng thấp"
+   ],
+   "a": 0,
+   "e": "Do nguy cơ hình thành huyết khối trong ống thông (catheter thrombosis), fondaparinux không nên dùng đơn độc khi chụp mạch vành và PCI mà cần kết hợp với một thuốc chống thrombin như UFH hoặc bivalirudin.",
+   "ev": "Do nguy cơ hình thành huyết khối trong ống thông, fondaparinux không nên được sử dụng đơn độc tại thời điểm chụp mạch vành và can thiệp PCI mà nên được kết hợp với một thuốc chống đông khác có hoạt tính chống thrombin như UFH hoặc bivalirudin."
+  },
+  {
+   "q": "Một bệnh nhân STEMI đang được truyền thuốc tiêu sợi huyết thì trên monitor xuất hiện nhịp thất đều, tần số 78 nhịp/phút, kéo dài thoáng qua và huyết động ổn định. Nhận định nào sau đây là đúng?",
+   "o": [
+    "Đây là nhịp tự thất gia tốc (AIVR, 60–100 nhịp/phút) thường xảy ra tại thời điểm tái tưới máu và nhìn chung lành tính",
+    "Đây là nhịp nhanh thất ác tính đòi hỏi sốc điện chuyển nhịp khẩn cấp",
+    "Đây là dấu hiệu chắc chắn của vỡ thành tự do thất trái",
+    "Bắt buộc phải ngừng ngay tất cả thuốc kháng tiểu cầu"
+   ],
+   "a": 0,
+   "e": "Nhịp tự thất gia tốc (AIVR) có tần số 60–100 nhịp/phút, thường xảy ra thoáng qua trong điều trị tiêu sợi huyết tại thời điểm tái tưới máu và nhìn chung lành tính.",
+   "ev": "Nhịp tự thất gia tốc (accelerated idioventricular rhythm - AIVR, \"nhịp nhanh thất chậm\"), một nhịp thất với tần số 60–100 nhịp/phút, thường xảy ra thoáng qua trong quá trình điều trị tiêu sợi huyết tại thời điểm tái tưới máu. Phần lớn, AIVR, cho dù xảy ra liên quan đến liệu pháp tiêu sợi huyết hay tự phát, đều lành tính"
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c286_04",
+   "q": "Biểu đồ động học giải phóng dấu ấn sinh học tim cho thấy các protein cấu trúc và bào tương được phóng thích từ vùng cơ tim hoại tử theo thời gian. Dấu ấn sinh học nào hiện nay được ưu tiên lựa chọn hàng đầu để chẩn đoán nhồi máu cơ tim khi đo bằng xét nghiệm độ nhạy cao?",
+   "o": [
+    "Lactate dehydrogenase (LDH) toàn phần",
+    "Troponin tim T hoặc I (cTnT hoặc cTnI)",
+    "Isoenzyme CK-BB",
+    "Aspartate aminotransferase (AST)"
+   ],
+   "a": 1,
+   "e": "Việc đo lường troponin tim cTnT hoặc cTnI có tính hữu ích đáng kể trong chẩn đoán và hiện nay là các dấu ấn sinh hóa được ưu tiên lựa chọn đối với nhồi máu cơ tim khi đo bằng xét nghiệm độ nhạy cao.",
+   "ev": "Việc đo lường cTnT hoặc cTnI có tính hữu ích đáng kể trong chẩn đoán, và hiện nay chúng là các dấu ấn sinh hóa được ưu tiên lựa chọn đối với MI khi được đo bằng các xét nghiệm có độ nhạy cao"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "ch": 175,
+ "section": 5,
+ "title_vi": "Bệnh Tularemia",
+ "title_en": "Tularemia",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt đặc điểm dịch tễ học giữa Francisella tularensis týp A và týp B cùng các thể lâm sàng phụ thuộc đường lây nhiễm (loét - hạch, hạch, hô hấp/viêm phổi, hầu họng, mắt - hạch).",
+  "Áp dụng quy trình chẩn đoán an toàn sinh học (cảnh báo phòng xét nghiệm, PCR, huyết thanh học kép) và lựa chọn kháng sinh hiệu lực cao (tránh β-lactam và clindamycin)."
+ ],
+ "read": [
+  {
+   "t": "Bệnh tularemia do cầu trực khuẩn Gram âm nội bào tùy ngộ Francisella tularensis gây ra, một Tác nhân Chọn lọc Bậc 1 có liều gây nhiễm cực thấp qua da/hít phải (10–50 vi khuẩn). Phân loài tularensis (týp A, chỉ gặp ở Bắc Mỹ, gắn với thỏ và ve, độc lực cao hơn) và holarctica (týp B, phổ biến khắp Bắc Bán cầu, gắn với nước, động vật bán thủy sinh và muỗi/ve) gây các thể lâm sàng tùy đường xâm nhập: thể loét - hạch (47% tại Hoa Kỳ), thể hạch (18%), thể hô hấp/viêm phổi (17%, hạch rốn phổi/trung thất và nốt phổi dễ nhầm ung thư phổi trên CT/PET), thể thương hàn (14%), mắt - hạch và hầu họng."
+  },
+  {
+   "t": "Bệnh không lây truyền từ người sang người nhưng là mối nguy lớn lây qua khí dung trong phòng xét nghiệm (đòi hỏi an toàn sinh học BSL-3 khi nuôi cấy). Chẩn đoán xác định bằng PCR bờ vết loét/đờm/BAL, cấy máu ủ đủ 10 ngày hoặc huyết thanh học cặp cách 2–4 tuần (kháng thể xuất hiện sau 10–20 ngày và tồn tại ≥1 năm). Điều trị ưu tiên bằng ciprofloxacin, levofloxacin, gentamicin hoặc doxycycline (tỷ lệ tái phát sốt cao hơn với doxycycline) trong 14–21 ngày; toàn bộ kháng sinh β-lactam và clindamycin đều không có hiệu quả."
+  }
+ ],
+ "points": [
+  {
+   "q": "So sánh sự khác biệt về phân bố địa lý, sinh thái và độc lực giữa F. tularensis týp A và týp B?",
+   "a": "Týp A (subsp. tularensis) chỉ ghi nhận bệnh ở người tại Bắc Mỹ, liên quan thỏ/ve trong môi trường khô hạn và có tỷ lệ tử vong cao hơn (lên men glycerol, citrulline ureidase dương tính); týp B (subsp. holarctica) lưu hành ở Bắc Mỹ, Châu Âu và Châu Á, liên quan suối/ao hồ/hải ly/chuột xạ và muỗi/ve."
+  },
+  {
+   "q": "Vì sao bệnh tularemia thể hô hấp tản phát dễ bị chẩn đoán nhầm với ung thư phổi và biểu hiện điển hình trên hình ảnh học là gì?",
+   "a": "Thể hô hấp có thể biểu hiện bằng các nốt phổi hoặc khối đông đặc đậm độ cao kèm hạch rốn phổi/trung thất phì đại hoại tử và tăng chuyển hóa trên PET-CT giống hệt ung thư phổi, thoái lui chậm nhiều tháng."
+  },
+  {
+   "q": "Lưu ý quan trọng về xét nghiệm huyết thanh học và an toàn phòng xét nghiệm khi nghi ngờ tularemia?",
+   "a": "Phải báo trước cho phòng xét nghiệm vì F. tularensis dễ gây nhiễm qua khí dung (cần BSL-3 để nuôi cấy) và ủ cấy máu 10 ngày. Kháng thể xuất hiện ngày 10–20 và tồn tại ≥1 năm, nên chẩn đoán cấp tính đáng tin cậy đòi hỏi tăng hiệu giá giữa hai mẫu cách nhau 2–4 tuần."
+  },
+  {
+   "q": "Các nhóm kháng sinh nào hiệu quả và các nhóm nào hoàn toàn không hiệu quả trong điều trị tularemia?",
+   "a": "Lựa chọn ưu tiên gồm ciprofloxacin, levofloxacin, gentamicin hoặc doxycycline (14–21 ngày); dự phòng sau phơi nhiễm khí dung nguy cơ cao bằng doxycycline 14 ngày hoặc ciprofloxacin 10 ngày. Tất cả β-lactam và clindamycin đều thiếu hiệu quả; macrolide không khuyến cáo rộng rãi vì các chủng týp B ở Châu Âu/Châu Á kháng thuốc."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một người thợ săn ở Bắc Mỹ xuất hiện sốt cao, rét run, một vết loét nhỏ ở bàn tay phải và hạch nách cùng bên sưng to đau 4 ngày sau khi lột da thỏ rừng. Nếu xử trí ban đầu bằng amoxicillin/clavulanate hoặc ceftriaxone đơn thuần, kết quả sẽ như thế nào?",
+   "o": [
+    "Điều trị sẽ thất bại vì tất cả các kháng sinh nhóm β-lactam và clindamycin đều thiếu hiệu quả chống F. tularensis",
+    "Bệnh đáp ứng cắt sốt nhanh trong 48 giờ",
+    "Chỉ thất bại nếu bệnh nhân nhiễm chủng týp B",
+    "Đạt hiệu quả tương đương ciprofloxacin nếu dùng đường tĩnh mạch"
+   ],
+   "a": 0,
+   "e": "Các kháng sinh được chọn cho tularemia là ciprofloxacin, levofloxacin, gentamicin hoặc doxycycline; toàn bộ thuốc nhóm β-lactam và clindamycin đều thiếu hiệu quả điều trị chống lại F. tularensis.",
+   "ev": "Một số kháng sinh thường dùng, bao gồm tất cả các thuốc nhóm β-lactam và clindamycin, đều thiếu hiệu quả điều trị chống lại F. tularensis."
+  },
+  {
+   "q": "Một kỹ thuật viên phòng xét nghiệm vô tình thực hiện thao tác mở đĩa thạch nuôi cấy dương tính với Francisella tularensis bên ngoài tủ an toàn sinh học (phơi nhiễm khí dung nguy cơ cao). Khuyến cáo dự phòng sau phơi nhiễm nào là đúng theo Bảng 175-2?",
+   "o": [
+    "Doxycycline 100 mg uống 2 lần/ngày trong 14 ngày hoặc ciprofloxacin 500 mg uống mỗi 12 giờ trong 10 ngày",
+    "Azithromycin 500 mg uống liều duy nhất",
+    "Cách ly bệnh nhân trong phòng áp lực âm 21 ngày để tránh lây cho người nhà",
+    "Ceftriaxone 2 g tiêm tĩnh mạch một liều duy nhất"
+   ],
+   "a": 0,
+   "e": "Với phơi nhiễm khí dung nguy cơ cao (thao tác nuôi cấy F. tularensis ngoài tủ an toàn sinh học), khuyến cáo dự phòng sau phơi nhiễm bằng doxycycline 100 mg PO bid × 14 ngày hoặc ciprofloxacin 500 mg q12h PO × 10 ngày; bệnh nhân không lây truyền từ người sang người.",
+   "ev": "Dự phòng sau phơi nhiễm được khuyến cáo cho các phơi nhiễm nguy cơ cao, bao gồm thực hiện các thủ thuật tạo khí dung với các chủng nuôi cấy F. tularensis bên ngoài tủ an toàn sinh học hoặc tiếp xúc với động vật bị nhiễm bệnh."
+  },
+  {
+   "q": "Bệnh nhân nghi ngờ tularemia có triệu chứng sốt và hạch sưng từ 3 tuần trước; xét nghiệm một mẫu huyết thanh đơn lẻ có hiệu giá kháng thể kháng F. tularensis vượt ngưỡng dương tính. Nhận định nào về kết quả này là chính xác nhất?",
+   "o": [
+    "Một hiệu giá kháng thể dương tính đơn lẻ luôn khẳng định chắc chắn nhiễm trùng cấp tính đang hoạt động",
+    "Vì kháng thể kháng F. tularensis tồn tại dai dẳng ít nhất 1 năm sau nhiễm, chẩn đoán huyết thanh học đáng tin cậy cho giai đoạn cấp nên dựa vào sự tăng hiệu giá giữa hai mẫu cách nhau 2–4 tuần",
+    "Cần làm lại sau 24 giờ vì kháng thể biến mất sau 1 tuần",
+    "Kháng thể chỉ xuất hiện ở thể loét - hạch chứ không xuất hiện ở thể viêm phổi"
+   ],
+   "a": 1,
+   "e": "Kháng thể kháng F. tularensis tồn tại dai dẳng ở mức trên ngưỡng cắt ít nhất 1 năm sau nhiễm trùng cấp, nên chẩn đoán huyết thanh học giai đoạn cấp đáng tin cậy cần hai mẫu huyết thanh lấy cách nhau 2–4 tuần.",
+   "ev": "Điều quan trọng là sự tồn tại dai dẳng của các kháng thể kháng F. tularensis kéo dài, có nghĩa là cho đến ít nhất 1 year (1 năm) sau nhiễm trùng cấp tính, hiệu giá kháng thể đơn lẻ vẫn ở trên ngưỡng cắt do các phòng xét nghiệm đặt ra để phát hiện các nhiễm trùng cấp. Do đó, chẩn đoán huyết thanh học đáng tin cậy của bệnh tularemia trong giai đoạn cấp tính nên dựa trên việc chứng minh sự gia tăng đáng kể hiệu giá kháng thể giữa hai mẫu lấy cách nhau 2–4 weeks (2–4 tuần)."
+  },
+  {
+   "q": "Kỹ thuật lấy mẫu bệnh phẩm nào sau đây được khuyến cáo để xét nghiệm PCR hoặc nuôi cấy từ tổn thương loét da nghi ngờ tularemia?",
+   "o": [
+    "Dùng tăm bông mềm quệt nhẹ lên bề mặt vảy tiết khô bên trên vết loét",
+    "Chỉ lấy mẫu phân và nước tiểu",
+    "Rạch rộng toàn bộ hạch bạch huyết đang sưng để lấy mô",
+    "Loại bỏ vảy tiết nếu có, lấy mẫu từ bờ vết thương bằng tăm bông que hơi cứng chà xát nhẹ vào mô để hơi dính máu"
+   ],
+   "a": 3,
+   "e": "Việc lấy mẫu từ vết loét cần loại bỏ vảy tiết (nếu có) và lấy từ bờ vết thương bằng tăm bông có que hơi cứng chà xát nhẹ vào mô để bệnh phẩm hơi dính máu.",
+   "ev": "Quan trọng là, việc lấy mẫu từ các vết loét nên được thực hiện từ bờ của vết thương, ưu tiên chọn tăm bông có que hơi cứng hơn và chà xát nhẹ vào mô để bệnh phẩm hơi dính máu. Nếu có vảy tiết, cần phải loại bỏ vảy này trước khi lấy mẫu."
+  },
+  {
+   "q": "Một bệnh nhân mắc tularemia thể loét - hạch đến khám muộn sau 3 tuần không điều trị kháng sinh và hiện hạch vùng đùi to phập phồng sắp vỡ tự phát qua da. Xử trí tại chỗ nào được khuyến cáo bên cạnh liệu pháp kháng sinh thích hợp?",
+   "o": [
+    "Tiêm glucocorticoid trực tiếp vào trong hạch",
+    "Chườm nóng chờ hạch vỡ tự nhiên qua da",
+    "Phẫu thuật dẫn lưu mở hoặc chọc hút bằng kim, đồng thời tránh các thủ thuật tạo khí dung áp lực cao mà không có khẩu trang N95",
+    "Không được can thiệp dẫn lưu dưới mọi hình thức"
+   ],
+   "a": 2,
+   "e": "Nếu có nguy cơ rõ ràng và trước mắt về vỡ tự phát qua da/niêm mạc kèm chảy mủ, phẫu thuật dẫn lưu mở hoặc chọc hút bằng kim được khuyến cáo (lưu ý bảo vệ hô hấp bằng N95 nếu thủ thuật tạo khí dung áp lực cao).",
+   "ev": "Nếu bác sĩ lâm sàng nhận định rằng có nguy cơ rõ ràng và trước mắt về việc vỡ tự phát qua da hoặc qua niêm mạc ở hầu họng kèm theo chảy mủ, phẫu thuật dẫn lưu mở hoặc chọc hút bằng kim được khuyến cáo để điều trị."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c175_05",
+   "q": "Phim CT ngực của một bệnh nhân ho và sụt cân kéo dài 3–4 tháng cho thấy đám đông đặc đậm độ cao ở phổi trái kèm tăng mô lympho rốn phổi và tăng chuyển hóa trên chụp PET-CT (sinh thiết chỉ thấy u hạt không ác tính). Nếu xác định căn nguyên là Francisella tularensis týp B bằng huyết thanh học, thuốc uống nào được chọn điều trị và thời gian điều trị chuẩn là bao lâu?",
+   "o": [
+    "Ciprofloxacin đường uống trong 14–21 ngày",
+    "Amoxicillin/clavulanate đường uống trong 10 ngày",
+    "Azithromycin đường uống trong 5 ngày",
+    "Clindamycin đường uống trong 14 ngày"
+   ],
+   "a": 0,
+   "e": "Ca bệnh tổn thương phổi giả ung thư trên CT/PET này được điều trị thành công bằng ciprofloxacin (một trong các lựa chọn ưu tiên trong 14–21 ngày theo Bảng 175-2); macrolide không khuyến cáo cho týp B.",
+   "ev": "Chẩn đoán bệnh tularemia được xác nhận bằng huyết thanh học, bệnh nhân được điều trị bằng ciprofloxacin, và chụp CT được thực hiện 2 tháng sau đó (2 months later) cho thấy tổn thương đông đặc đã thoái lui hoàn toàn."
+  }
+ ]
+}

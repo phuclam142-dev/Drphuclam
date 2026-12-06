@@ -1,0 +1,94 @@
+{
+ "ch": 323,
+ "section": 9,
+ "title_vi": "Lọc máu trong điều trị suy thận",
+ "title_en": "Dialysis in the Treatment of Kidney Failure",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được dịch tễ lọc máu ở bệnh nhân suy thận giai đoạn cuối (ESKD) và phương thức phổ biến nhất.",
+  "Hiểu nguyên tắc cá thể hóa 'liều' lọc máu ngắt quãng vượt ra ngoài chỉ số nitơ urê máu."
+ ],
+ "read": [
+  {
+   "t": "Tại Hoa Kỳ có hơn 800.000 bệnh nhân điều trị ESKD, trong đó lọc máu ngắt quãng tại trung tâm là phương thức phổ biến nhất (>80% bệnh nhân)."
+  },
+  {
+   "t": "Cá thể hóa liều lọc máu ngắt quãng không chỉ dựa vào độ thanh thải nitơ urê mà còn phải đánh giá đầy đủ siêu lọc rút dịch, kiểm soát tăng kali máu, tăng phosphat máu và toan chuyển hóa."
+  }
+ ],
+ "points": [
+  {
+   "q": "Phương thức điều trị thay thế thận phổ biến nhất cho ESKD tại Hoa Kỳ?",
+   "a": "Lọc máu ngắt quãng tại trung tâm (in-center intermittent hemodialysis, >80% bệnh nhân)."
+  },
+  {
+   "q": "Ngoài độ thanh thải nitơ urê, việc đánh giá 'liều' lọc máu đầy đủ cần xem xét những yếu tố nào?",
+   "a": "Sự đầy đủ của siêu lọc/lượng dịch rút bỏ, kiểm soát tăng kali máu, tăng phosphat máu và toan chuyển hóa."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tại Hoa Kỳ, phương thức điều trị phổ biến nhất cho bệnh nhân bệnh thận giai đoạn cuối (ESKD, chiếm >80%) là gì?",
+   "o": [
+    "Lọc máu ngắt quãng tại trung tâm",
+    "Thẩm phân phúc mạc liên tục ngoại trú",
+    "Ghép thận từ người cho sống",
+    "Lọc máu liên tục tại nhà (CRRT)"
+   ],
+   "a": 0,
+   "e": "Lọc máu ngắt quãng tại trung tâm vẫn là phương thức điều trị phổ biến nhất cho ESKD (>80% bệnh nhân).",
+   "ev": "lọc máu ngắt quãng tại trung tâm vẫn là phương thức điều trị phổ biến nhất cho ESKD (>80% bệnh nhân)"
+  },
+  {
+   "q": "Khi cá thể hóa 'liều' lọc máu ngắt quãng, ngoài nitơ urê, yếu tố nào cần được xem xét?",
+   "o": [
+    "Chỉ cần đo chiều cao bệnh nhân mỗi tuần",
+    "Siêu lọc rút dịch và kiểm soát tăng kali, tăng phosphat, toan chuyển hóa",
+    "Nồng độ men gan AST/ALT hàng giờ",
+    "Tốc độ lắng máu (ESR)"
+   ],
+   "a": 1,
+   "e": "Đánh giá liều lọc máu toàn diện bao gồm siêu lọc dịch, kiểm soát kali, phosphat và thăng bằng kiềm toan.",
+   "ev": "bao gồm sự đầy đủ của siêu lọc hoặc lượng dịch rút bỏ và kiểm soát tăng kali máu, tăng phosphat máu và toan chuyển hóa."
+  },
+  {
+   "q": "Trong số bệnh nhân ESKD tại Hoa Kỳ, khoảng bao nhiêu phần trăm được quy kết nguyên nhân do tăng huyết áp?",
+   "o": [
+    "Khoảng 99%",
+    "Khoảng 2%",
+    "Khoảng 85%",
+    "Khoảng 30%"
+   ],
+   "a": 3,
+   "e": "Khoảng 30% bệnh nhân ESKD được cho là liên quan tăng huyết áp (dù đôi khi khó phân biệt nguyên nhân hay hậu quả).",
+   "ev": "Khoảng 30% bệnh nhân mắc ESKD được cho là do tăng huyết áp"
+  },
+  {
+   "q": "Để tiếp cận tuần hoàn khi lọc máu ngắt quãng qua cầu nối, kích thước kim lớn thường được sử dụng là cỡ nào?",
+   "o": [
+    "30 gauge",
+    "25 hoặc 27 gauge",
+    "15 hoặc 16 gauge",
+    "10 gauge"
+   ],
+   "a": 2,
+   "e": "Đường vào trưởng thành tạo thuận lợi cho việc đặt kim lớn cỡ 15 hoặc 16 gauge.",
+   "ev": "đặt các kim lớn (thường là 15 hoặc 16 gauge) để tiếp cận hệ tuần hoàn."
+  },
+  {
+   "q": "Liệu pháp thay thế thận liên tục (CRRT) thường được chỉ định trong bối cảnh nào?",
+   "o": [
+    "Bệnh nhân suy thận cấp hoặc mạn nặng có huyết động không ổn định",
+    "Bệnh nhân CKD giai đoạn 1 ổn định ngoại trú",
+    "Sỏi thận không biến chứng",
+    "Nhiễm trùng tiểu dưới đơn thuần"
+   ],
+   "a": 0,
+   "e": "CRRT giúp rút dịch và chất tan từ từ liên tục, phù hợp bối cảnh hồi sức/huyết động không ổn định.",
+   "ev": "các liệu pháp thay thế thận liên tục (continuous renal replacement therapies - CRRT)"
+  }
+ ],
+ "imgq": []
+}

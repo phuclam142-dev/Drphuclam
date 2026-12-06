@@ -1,0 +1,294 @@
+{
+ "ch": 312,
+ "section": 8,
+ "title_vi": "Hội chứng suy hô hấp cấp",
+ "title_en": "Acute Respiratory Distress Syndrome",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt các nguyên nhân gây tổn thương phổi trực tiếp và gián tiếp dẫn đến ARDS (viêm phổi và nhiễm trùng huyết chiếm >40–60%).",
+  "Áp dụng tiêu chuẩn Berlin 2012 (và các cập nhật đề xuất năm 2023 dùng SpO2/FiO2 và siêu âm) để chẩn đoán và phân độ nặng ARDS.",
+  "Mô tả sinh lý bệnh và diễn tiến 3 giai đoạn của ARDS: xuất tiết, tăng sinh và xơ hóa.",
+  "Thiết lập chiến lược thông khí bảo vệ phổi (Vt ≤6 mL/kg PBW, Pplat ≤30 cmH2O, PEEP thích hợp, nằm sấp khi PaO2/FiO2 <150 mmHg) và quản lý dịch bảo tồn.",
+  "Đánh giá vai trò thực chứng của ECMO cứu vãn, phong bế thần kinh cơ chọn lọc, glucocorticoid và tiên lượng tử vong cũng như hồi phục chức năng sau ARDS."
+ ],
+ "read": [
+  {
+   "t": "Căn nguyên (Tổn thương phổi trực tiếp và gián tiếp)"
+  },
+  {
+   "t": "Tiêu chuẩn chẩn đoán ARDS (Berlin 2012 và cập nhật 2023)"
+  },
+  {
+   "t": "Diễn tiến lâm sàng và sinh lý bệnh (Xuất tiết, Tăng sinh, Xơ hóa)"
+  },
+  {
+   "t": "Điều trị: Nguyên tắc chung và quản lý thông khí cơ học"
+  },
+  {
+   "t": "Các chiến lược hỗ trợ khác (Nằm sấp, ECMO, Dịch, Phong bế thần kinh cơ, Glucocorticoid)"
+  },
+  {
+   "t": "Tiên lượng tử vong và phục hồi chức năng sau ARDS"
+  }
+ ],
+ "points": [
+  {
+   "q": "Hai nguyên nhân hàng đầu gây ARDS và tỷ lệ đóng góp của chúng là gì?",
+   "a": "Viêm phổi và nhiễm trùng huyết chiếm ~40–60% các trường hợp ARDS (cùng với hít sặc dịch vị, chấn thương, truyền nhiều máu, quá liều thuốc tạo nên >80% tổng số ca)."
+  },
+  {
+   "q": "Phân độ nặng ARDS theo tiêu chuẩn Berlin 2012 dựa trên PaO2/FiO2 (với PEEP ≥5 cmH2O)?",
+   "a": "Nhẹ: 200 < PaO2/FiO2 ≤ 300 mmHg; Trung bình: 100 < PaO2/FiO2 ≤ 200 mmHg; Nặng: PaO2/FiO2 ≤ 100 mmHg. Khởi phát cấp tính ≤1 tuần, đám mờ hai bên trên hình ảnh học, không giải thích hoàn toàn bởi phù thủy tĩnh."
+  },
+  {
+   "q": "Ngưỡng SpO2/FiO2 (khi SpO2 ≤97%) trong đề xuất cập nhật Berlin 2023 để phân độ ARDS ở bệnh nhân đặt nội khí quản?",
+   "a": "Nhẹ: 235 < SpO2/FiO2 ≤ 315 mmHg; Trung bình: 148 < SpO2/FiO2 ≤ 235 mmHg; Nặng: SpO2/FiO2 ≤ 148 mmHg (và cho phép dùng siêu âm phổi thay thế ở cơ sở hạn chế nguồn lực)."
+  },
+  {
+   "q": "Ba giai đoạn diễn tiến tự nhiên của ARDS và mốc thời gian tương ứng?",
+   "a": "Giai đoạn xuất tiết (7 ngày đầu: tổn thương nội mô/phế nang loại I, phù giàu protein, màng hyalin, vi huyết khối); Giai đoạn tăng sinh (ngày 7–21: sửa chữa, tăng sinh tế bào phế nang loại II, chuyển sang ưu thế lympho); Giai đoạn xơ hóa (sau 3–4 tuần: xơ hóa ống phế nang/mô kẽ, bóng khí, tăng áp phổi)."
+  },
+  {
+   "q": "Hai cơ chế chính gây tổn thương phổi do máy thở (VILI) trong ARDS là gì?",
+   "a": "Volutrauma (chấn thương do thể tích: căng giãn phế nang quá mức lặp đi lặp lại do Vt cao, kèm barotrauma) và Atelectrauma (tổn thương do phế nang bị xẹp rồi mở ra tái diễn)."
+  },
+  {
+   "q": "Các mục tiêu và giới hạn ban đầu khi thông khí cơ học cho bệnh nhân ARDS theo thuật toán xử trí?",
+   "a": "Vt ≤6 mL/kg trọng lượng cơ thể dự đoán (PBW), áp lực cao nguyên (Pplat) ≤30 cmH2O, tần số thở ≤35 lần/phút, FiO2 ≤0.6, SpO2 mục tiêu 88–95%, pH ≥7.30, và lợi tiểu khi MAP ≥65 mmHg."
+  },
+  {
+   "q": "Chỉ định và hiệu quả của tư thế nằm sấp (prone positioning) trong ARDS?",
+   "a": "Áp dụng sớm cho bệnh nhân ARDS nặng (PaO2/FiO2 <150 mmHg). Thử nghiệm năm 2013 chứng minh nằm sấp giúp giảm đáng kể tỷ lệ tử vong sau 28 ngày từ 32.8% xuống 16.0%."
+  },
+  {
+   "q": "Vai trò của thủ thuật huy động phế nang (recruitment maneuvers) kết hợp PEEP cao trong ARDS?",
+   "a": "Có thể cải thiện oxy hóa máu thoáng qua nhưng chưa chứng minh được lợi ích sống còn, và trên thực tế đã được chứng minh làm TĂNG tỷ lệ tử vong khi kết hợp với cài đặt PEEP ban đầu cao hơn."
+  },
+  {
+   "q": "Nguyên tắc quản lý dịch trong ARDS là gì?",
+   "a": "Hạn chế dịch và dùng thuốc lợi tiểu tích cực để duy trì áp lực làm đầy nhĩ trái thấp nhằm giảm phù phổi, cải thiện cơ học phổi và rút ngắn thời gian thở máy/ICU, chỉ bị giới hạn bởi tụt huyết áp và giảm tưới máu cơ quan (như thận)."
+  },
+  {
+   "q": "Vai trò của glucocorticoid và thuốc giãn mạch phổi dạng hít (NO, epoprostenol) trong ARDS?",
+   "a": "Không khuyến cáo dùng thường quy glucocorticoid cho ARDS đơn thuần (chỉ xem xét hydrocortisone liều thấp 200 mg/24h nếu có sốc nhiễm khuẩn tụt huyết áp kháng trị hoặc viêm phổi cộng đồng nặng kèm theo). Thuốc giãn mạch phổi hít chỉ cải thiện oxy hóa thoáng qua, không giảm tử vong hay thời gian thở máy."
+  },
+  {
+   "q": "Tỷ lệ tử vong bệnh viện theo nghiên cứu LUNG SAFE và nguyên nhân tử vong chính trong ARDS?",
+   "a": "Tỷ lệ tử vong theo LUNG SAFE: 34.9% (nhẹ), 40.3% (trung bình), 46.1% (nặng). Đáng chú ý, >80% trường hợp tử vong trong ARDS là do các nguyên nhân ngoài phổi (nhiễm trùng huyết và suy đa cơ quan)."
+  },
+  {
+   "q": "Thời gian phục hồi chức năng phổi tối đa ở người sống sót sau ARDS và di chứng dài hạn?",
+   "a": "Chức năng phổi thường phục hồi tối đa trong vòng 6 tháng (sau 1 năm hơn 1/3 có phế dung ký và khuếch tán bình thường). Tuy nhiên sau 5 năm vẫn thường gặp giới hạn gắng sức, giảm chất lượng sống thể chất và gánh nặng tâm lý (trầm cảm, PTSD)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân nam 58 tuổi nhập ICU vì viêm phổi nặng. Sau 48 giờ, bệnh nhân khó thở tăng, X-quang ngực có đám mờ hai bên không giải thích được bằng tràn dịch hay xẹp phổi, siêu âm tim loại trừ suy tim/phù thủy tĩnh. Hiện bệnh nhân đang thở máy với PEEP 8 cmH2O, FiO2 0.7, PaO2 91 mmHg. Phân loại mức độ nặng ARDS theo tiêu chuẩn Berlin 2012 là gì?",
+   "o": [
+    "ARDS mức độ nặng",
+    "ARDS mức độ nhẹ",
+    "ARDS mức độ trung bình",
+    "Chưa đủ tiêu chuẩn ARDS vì PEEP chưa đạt 10 cmH2O"
+   ],
+   "a": 2,
+   "e": "Tính tỷ số PaO2/FiO2 = 91 / 0.7 = 130 mmHg ở mức PEEP ≥5 cmH2O (hiện là 8 cmH2O). Theo tiêu chuẩn Berlin 2012, 100 < PaO2/FiO2 ≤ 200 mmHg được phân loại là ARDS mức độ trung bình.",
+   "ev": "Trung bình: 100 mmHg < Pao2/Fio2 ≤ 200 mmHg ... Được đánh giá ở mức áp lực dương cuối kỳ thở ra (PEEP) ít nhất 5 cmH2O."
+  },
+  {
+   "q": "Ở một cơ sở hạn chế nguồn lực chưa làm được khí máu động mạch, một bệnh nhân thở oxy lưu lượng cao 40 L/phút có SpO2 92% với FiO2 0.55 và siêu âm phổi thấy hình ảnh phù phế nang hai bên không do tim. Theo đề xuất cập nhật tiêu chuẩn Berlin năm 2023, bệnh nhân này được đánh giá như thế nào?",
+   "o": [
+    "Không thể chẩn đoán ARDS nếu chưa đặt nội khí quản",
+    "Đủ điều kiện xem xét ARDS vì SpO2/FiO2 = 167 mmHg (≤315 mmHg khi SpO2 ≤97%)",
+    "Chỉ được chẩn đoán ARDS nếu SpO2 <88%",
+    "Phải đo áp lực động mạch phổi bít bằng catheter Swan-Ganz mới loại trừ được phù thủy tĩnh"
+   ],
+   "a": 1,
+   "e": "Bản cập nhật đề xuất năm 2023 cho phép dùng SpO2/FiO2 ≤315 mmHg (khi SpO2 ≤97%) ở bệnh nhân không đặt nội khí quản đang thở HFNC ≥30 L/phút hoặc NIV/CPAP với PEEP ≥5 cmH2O (ở đây 92/0.55 ≈ 167 mmHg), đồng thời cho phép dùng siêu âm như phương thức hình ảnh thay thế.",
+   "ev": "xem xét ARDS ở bệnh nhân không đặt nội khí quản sử dụng Pao2/Fio2 ≤300 mmHg hoặc Spo2/Fio2 (S/F) ≤315 mmHg (nếu Spo2 ≤97%...) khi thở oxy qua ống thông mũi lưu lượng cao với lưu lượng ≥30 L/min... cho phép siêu âm như một phương thức chẩn đoán hình ảnh thay thế."
+  },
+  {
+   "q": "Trong giai đoạn xuất tiết của ARDS (7 ngày đầu), cơ chế bệnh học nào giải thích sự xuất hiện đồng thời cả giảm oxy máu nặng và tăng thán khí?",
+   "o": [
+    "Tăng sản xuất surfactant quá mức làm tắc nghẽn tiểu phế quản tận",
+    "Tăng sinh xơ hóa ống phế nang và hình thành các bóng khí lớn",
+    "Liệt cơ hoành do tăng tổng hợp tế bào phế nang loại II",
+    "Ngập dịch phế nang vùng phụ thuộc trọng lực gây shunt, kèm tắc nghẽn vi mạch do vi huyết khối làm tăng khoảng chết phổi"
+   ],
+   "a": 3,
+   "e": "Trong giai đoạn xuất tiết, tổn thương hàng rào nội mô-phế nang loại I gây phù phế nang giàu protein và xẹp phổi vùng phụ thuộc trọng lực (gây shunt và giảm oxy máu); đồng thời tổn thương mạch máu sớm với vi huyết khối làm giảm tưới máu các vùng còn thông khí, gây tăng khoảng chết phổi và tăng thán khí.",
+   "ev": "Tổn thương mạch máu phổi cũng xảy ra sớm trong ARDS, với tình trạng tắc mạch do các vi huyết khối... Do đó, bên cạnh tình trạng giảm oxy máu nặng, tình trạng tăng thán khí thứ phát do tăng khoảng chết phổi có thể nổi bật trong ARDS."
+  },
+  {
+   "q": "Một bệnh nhân ARDS đang bước vào tuần thứ 2 (ngày thứ 12) của bệnh với dấu hiệu cải thiện dần nhưng vẫn còn khó thở và giảm oxy máu nhẹ. Thay đổi mô học đặc trưng nào diễn ra trong giai đoạn tăng sinh này?",
+   "o": [
+    "Tích tụ ồ ạt màng hyalin và thâm nhiễm chiếm ưu thế bạch cầu trung tính",
+    "Tiêu hủy hoàn toàn màng đáy phế nang và hình thành bóng khí phế thũng",
+    "Tổ chức hóa dịch xuất tiết, chuyển sang ưu thế tế bào lympho và tăng sinh tế bào phế nang loại II để tổng hợp surfactant mới",
+    "Tăng tính thấm nội mô tối đa do leukotriene B4 và TNF-α"
+   ],
+   "a": 2,
+   "e": "Giai đoạn tăng sinh (khoảng ngày 7–21) đặc trưng bởi sự khởi đầu sửa chữa phổi: tổ chức hóa dịch xuất tiết phế nang, chuyển từ ưu thế bạch cầu trung tính sang ưu thế lympho, và tế bào phế nang loại II tăng sinh dọc màng đáy để tổng hợp surfactant mới rồi biệt hóa thành tế bào phế nang loại I.",
+   "ev": "sự tổ chức hóa các dịch xuất tiết phế nang, và sự chuyển dịch từ thâm nhiễm phổi chiếm ưu thế bạch cầu trung tính sang chiếm ưu thế tế bào lympho... các tế bào phế nang loại II tăng sinh dọc theo màng đáy phế nang... tổng hợp chất hoạt động bề mặt phổi mới và biệt hóa thành các tế bào phế nang loại I."
+  },
+  {
+   "q": "Một bệnh nhân nam cao 175 cm (trọng lượng cơ thể dự đoán PBW = 70 kg, cân nặng thực tế 95 kg) được chẩn đoán ARDS nặng và đặt nội khí quản thở máy. Thể tích khí lưu thông (Vt) mục tiêu và áp lực cao nguyên (Pplat) giới hạn nên cài đặt theo thử nghiệm ARDS Network là bao nhiêu?",
+   "o": [
+    "Vt 840 mL (12 mL/kg PBW) và Pplat ≤50 cmH2O",
+    "Vt 570 mL (6 mL/kg cân nặng thực tế) và Pplat ≤35 cmH2O",
+    "Vt ≤420 mL (6 mL/kg PBW) và Pplat ≤30 cmH2O",
+    "Vt 300 mL và không cần giới hạn Pplat nếu SpO2 ≥90%"
+   ],
+   "a": 2,
+   "e": "Thử nghiệm ARDS Network sử dụng thể tích khí lưu thông thấp 6 mL/kg trọng lượng cơ thể dự đoán (PBW, không dùng cân nặng thực tế): 6 × 70 = 420 mL, với mục tiêu áp lực cao nguyên Pplat ≤30 cmH2O (giảm tử vong từ 40% xuống 31%).",
+   "ev": "thông khí VT thấp (6 mL/kg trọng lượng cơ thể dự đoán [predicted body weight - PBW])... với mức áp lực mục tiêu ≤30 cmH2O ở nhóm thể tích khí lưu thông thấp."
+  },
+  {
+   "q": "Một bệnh nhân ARDS nặng (PaO2/FiO2 = 110 mmHg dù đã tối ưu Vt 6 mL/kg PBW và PEEP 14 cmH2O) đang được điều trị ở giai đoạn sớm của bệnh. Can thiệp nào sau đây đã được chứng minh trong thử nghiệm ngẫu nhiên năm 2013 giúp giảm đáng kể tỷ lệ tử vong sau 28 ngày?",
+   "o": [
+    "Thông khí cơ học ở tư thế nằm sấp (prone positioning)",
+    "Thông khí dao động tần số cao (HFOV) thường quy",
+    "Thủ thuật huy động phế nang (recruitment maneuver) kết hợp PEEP rất cao",
+    "Hít nitric oxide (iNO) liên tục"
+   ],
+   "a": 0,
+   "e": "Thử nghiệm năm 2013 chứng minh tư thế nằm sấp sớm ở bệnh nhân ARDS nặng (PaO2/FiO2 <150 mmHg) làm giảm đáng kể tỷ lệ tử vong 28 ngày từ 32.8% xuống 16.0%. Ngược lại, HFOV không có lợi (khuyến cáo D), huy động phế nang kèm PEEP cao làm tăng tử vong, và iNO chỉ cải thiện oxy hóa thoáng qua.",
+   "ev": "một thử nghiệm năm 2013 đã chứng minh sự giảm đáng kể tỷ lệ tử vong sau 28 ngày với tư thế nằm sấp (32.8 to 16.0%) đối với những bệnh nhân ARDS nặng (Pao2/Fio2 <150 mmHg) ở giai đoạn sớm của bệnh."
+  },
+  {
+   "q": "Phát biểu nào sau đây ĐÚNG về việc sử dụng oxy hóa qua màng ngoài cơ thể (ECMO) và phong bế thần kinh cơ sớm trong ARDS nặng?",
+   "o": [
+    "ECMO bắt buộc phải khởi động ngay từ giờ đầu ở mọi ca ARDS trung bình để thay thế hoàn toàn thở máy",
+    "Phong bế thần kinh cơ 48 giờ bắt buộc phải dùng thường quy cho tất cả bệnh nhân ARDS trung bình đến nặng",
+    "Cả ECMO và phong bế thần kinh cơ đều bị chống chỉ định tuyệt đối trong ARDS (khuyến cáo D)",
+    "ECMO hữu ích như liệu pháp cứu vãn ở bệnh nhân ARDS nặng chọn lọc thất bại điều trị chuẩn; phong bế thần kinh cơ nên dùng chọn lọc khi có bất đồng bộ máy thở dù đã an thần"
+   ],
+   "a": 3,
+   "e": "Nghiên cứu cho thấy ECMO ban đầu không vượt trội hơn ECMO cứu vãn ở ca thất bại điều trị chuẩn; do đó ECMO phù hợp làm liệu pháp cứu vãn ở bệnh nhân ARDS nặng chọn lọc. Tương tự, thử nghiệm mới hơn không thấy lợi ích tử vong khi dùng phong bế thần kinh cơ sớm thường quy ở ARDS trung bình-nặng, nên chỉ dùng chọn lọc khi bất đồng bộ máy thở dù đã an thần tối ưu.",
+   "ev": "sử dụng ECMO ban đầu ở bệnh nhân ARDS nặng không vượt trội hơn so với việc sử dụng ECMO như một chiến lược cứu vãn... việc sử dụng có chọn lọc phong bế thần kinh cơ có thể có lợi ở những bệnh nhân ARDS có tình trạng bất đồng bộ máy thở mặc dù đã được dùng an thần."
+  },
+  {
+   "q": "Một bệnh nhân ARDS do viêm tụy cấp đã hết sốc, huyết áp trung bình 76 mmHg không cần vận mạch, nước tiểu tốt, nhưng X-quang phổi còn thâm nhiễm lan tỏa và độ giãn nở phổi giảm. Chiến lược quản lý dịch phù hợp nhất là gì?",
+   "o": [
+    "Hạn chế dịch và dùng thuốc lợi tiểu để giữ áp lực làm đầy nhĩ trái thấp, miễn là không gây tụt huyết áp và giảm tưới máu cơ quan",
+    "Bổ sung albumin ưu trương hàng ngày bất kể áp lực làm đầy tim",
+    "Chống chỉ định hoàn toàn thuốc lợi tiểu ở mọi bệnh nhân ARDS",
+    "Truyền dịch tự do để giữ áp lực nhĩ trái cao nhằm tăng tưới máu phổi"
+   ],
+   "a": 0,
+   "e": "Do tăng tính thấm mạch máu phổi trong ARDS, áp lực nhĩ trái cao làm tăng tích tụ nước ngoài mạch máu phổi. Hạn chế dịch và lợi tiểu giữ áp lực làm đầy nhĩ trái thấp giúp giảm phù phổi, cải thiện oxy hóa, cơ học phổi và rút ngắn thời gian thở máy/ICU, chỉ giới hạn bởi tụt huyết áp và giảm tưới máu thận.",
+   "ev": "những nỗ lực tích cực nhằm làm giảm áp lực làm đầy nhĩ trái bằng hạn chế dịch và thuốc lợi tiểu cần là một khía cạnh quan trọng trong quản lý ARDS, chỉ bị giới hạn bởi tụt huyết áp và giảm tưới máu các cơ quan trọng yếu như thận."
+  },
+  {
+   "q": "Về việc sử dụng glucocorticoid ở bệnh nhân ARDS, quan điểm hiện tại dựa trên bằng chứng trong Harrison 2025 là gì?",
+   "o": [
+    "Không khuyến cáo dùng thường quy cho ARDS đơn thuần, nhưng xem xét hydrocortisone liều thấp (200 mg/24h) nếu có sốc nhiễm khuẩn tụt huyết áp kháng trị hoặc viêm phổi cộng đồng nặng kèm theo",
+    "Khuyến cáo dùng methylprednisolone liều cao 1 g/ngày cho mọi bệnh nhân ARDS giai đoạn xuất tiết",
+    "Glucocorticoid là liệu pháp khuyến cáo mức độ A cho tất cả các thể ARDS",
+    "Chống chỉ định tuyệt đối glucocorticoid ngay cả khi bệnh nhân có sốc nhiễm khuẩn kháng trị"
+   ],
+   "a": 0,
+   "e": "Bằng chứng hiện tại không ủng hộ dùng thường quy glucocorticoid trong ARDS (mức D trong Bảng 312-3). Tuy nhiên, hướng dẫn Surviving Sepsis 2021 và nghiên cứu gần đây ủng hộ xem xét hydrocortisone liều thấp (200 mg/24h) ở hai tình trạng thường đi kèm ARDS là sốc nhiễm khuẩn tụt huyết áp kháng trị và viêm phổi cộng đồng nặng.",
+   "ev": "Bằng chứng hiện tại không ủng hộ việc sử dụng thường quy glucocorticoid trong chăm sóc bệnh nhân ARDS. Các hướng dẫn gần đây hơn đã ủng hộ việc sử dụng hydrocortisone liều thấp (200 mg trong 24 giờ) ở những bệnh nhân nhiễm trùng huyết có tụt huyết áp kháng trị và ở những bệnh nhân viêm phổi nặng mắc phải tại cộng đồng."
+  },
+  {
+   "q": "Theo nghiên cứu quan sát quốc tế LUNG SAFE, ước tính tỷ lệ tử vong tại bệnh viện của ARDS mức độ nhẹ, trung bình và nặng lần lượt là bao nhiêu, và nguyên nhân chính dẫn đến tử vong là gì?",
+   "o": [
+    "10%, 20%, 30%; chủ yếu do suy hô hấp giảm oxy máu trơ",
+    "34.9%, 40.3%, 46.1%; phần lớn (>80%) quy cho nguyên nhân ngoài phổi như nhiễm trùng huyết và suy đa cơ quan",
+    "50%, 60%, 75%; chủ yếu do tràn khí màng phổi",
+    "15%, 25%, 35%; chủ yếu do xơ phổi sớm trong tuần đầu"
+   ],
+   "a": 1,
+   "e": "Trong LUNG SAFE, tử vong bệnh viện của ARDS nhẹ là 34.9%, trung bình 40.3%, nặng 46.1%. Đáng chú ý, >80% trường hợp tử vong do nguyên nhân ngoài phổi (nhiễm trùng huyết và suy cơ quan ngoài phổi).",
+   "ev": "trong thử nghiệm... LUNG SAFE, các ước tính tỷ lệ tử vong tại bệnh viện đối với ARDS là 34,9% đối với ARDS nhẹ, 40,3% đối với ARDS trung bình, và 46,1% đối với ARDS nặng... nhiễm trùng huyết và suy cơ quan ngoài phổi chiếm >80% các trường hợp tử vong."
+  },
+  {
+   "q": "Yếu tố nào sau đây làm tăng nguy cơ tử vong rõ rệt nhất ở bệnh nhân ARDS?",
+   "o": [
+    "Chấn thương ngoại khoa không có tổn thương phổi trực tiếp ở người trẻ",
+    "Cài đặt mức PEEP ≥10 cmH2O đơn độc",
+    "Chức năng phổi giảm nhẹ tại thời điểm 6 tháng sau rút nội khí quản",
+    "Tuổi cao (>75 tuổi có tử vong ~60% so với ~20% ở <45 tuổi), tổn thương phổi trực tiếp và suy cơ quan ngoài phổi"
+   ],
+   "a": 3,
+   "e": "Tuổi cao là yếu tố nguy cơ tử vong rất mạnh (>75 tuổi tử vong ~60% vs ~20% ở <45 tuổi; >60 tuổi kèm nhiễm trùng huyết tăng gấp 3 lần). Tổn thương phổi trực tiếp (viêm phổi, dập phổi, hít sặc) có tử vong gần gấp đôi tổn thương gián tiếp. Ngược lại, thông số phổi đơn lẻ (PEEP ≥10, độ giãn nở ≤40) ít giá trị dự đoán tử vong thêm.",
+   "ev": "Bệnh nhân >75 tuổi có nguy cơ tử vong cao hơn đáng kể (~60%) so với những người <45 tuổi (~20%)... Bệnh nhân mắc ARDS phát sinh từ tổn thương phổi trực tiếp... có khả năng tử vong cao gần gấp đôi so với những người có nguyên nhân tổn thương phổi gián tiếp."
+  },
+  {
+   "q": "Một bệnh nhân sống sót sau ARDS nặng được tái khám sau 1 năm và 5 năm. Diễn tiến phục hồi chức năng lâu dài điển hình được ghi nhận trong Harrison là gì?",
+   "o": [
+    "Hầu hết bệnh nhân bị xơ phổi tiến triển vĩnh viễn và lệ thuộc oxy suốt đời",
+    "Chức năng phổi thường phục hồi tối đa trong 6 tháng (hơn 1/3 bình thường sau 1 năm), nhưng sau 5 năm vẫn thường giới hạn gắng sức và gặp gánh nặng tâm lý (trầm cảm, PTSD)",
+    "Người sống sót sau ARDS không bao giờ gặp vấn đề tâm lý hay giới hạn gắng sức",
+    "Chức năng phổi chỉ bắt đầu hồi phục sau năm thứ 3"
+   ],
+   "a": 1,
+   "e": "Phần lớn người sống sót phục hồi chức năng phổi tối đa trong vòng 6 tháng (sau 1 năm hơn 1/3 có phế dung ký và độ khuếch tán bình thường, số còn lại chỉ bất thường nhẹ). Tuy nhiên, đánh giá sau 5 năm vẫn thường ghi nhận giới hạn gắng sức, giảm chất lượng sống thể chất và gánh nặng tâm lý đáng kể (trầm cảm, PTSD).",
+   "ev": "Bệnh nhân thường phục hồi chức năng phổi tối đa trong vòng 6 tháng. Một năm sau khi rút nội khí quản, hơn một phần ba số người sống sót sau ARDS có các giá trị phế dung ký và độ khuếch tán bình thường... sau 5 năm kể từ ARDS, tình trạng giới hạn gắng sức và giảm chất lượng cuộc sống thể chất thường được ghi nhận."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c312_01",
+   "img": "c312_01",
+   "kind": "sodo",
+   "q": "Quan sát sơ đồ diễn tiến thời gian của hội chứng này, đặc điểm mô học và tế bào học nào đặc trưng cho hai giai đoạn đầu (trước và sau mốc ngày thứ 7)?",
+   "o": [
+    "Giai đoạn xuất tiết (≤7 ngày) nổi bật với phù phế nang, bạch cầu trung tính và màng hyalin; giai đoạn tăng sinh (>7 ngày) có viêm mô kẽ và biến đổi xơ hóa sớm",
+    "Giai đoạn xuất tiết chỉ xuất hiện sau tuần thứ 3 khi các bóng khí đã hình thành",
+    "Giai đoạn tăng sinh đặc trưng bởi sự biến mất hoàn toàn tế bào lympho và tế bào phế nang loại II",
+    "Xơ hóa nặng xảy ra ngay trong 24 giờ đầu tiên ở tất cả bệnh nhân"
+   ],
+   "a": 0,
+   "e": "Sơ đồ minh họa rõ 3 giai đoạn: giai đoạn xuất tiết trong 7 ngày đầu với phù phế nang sớm, thâm nhiễm bạch cầu trung tính và hình thành màng hyalin; từ ngày 7 trở đi là giai đoạn tăng sinh với viêm mô kẽ và sửa chữa/biến đổi xơ hóa sớm; sau khoảng 3 tuần đa số hồi phục hoặc một số chuyển sang giai đoạn xơ hóa tạo bóng khí.",
+   "cap": "Hình 312-1: Sơ đồ minh họa diễn tiến thời gian phát triển và thoái lui của hội chứng suy hô hấp cấp (ARDS)."
+  },
+  {
+   "id": "c312_02",
+   "img": "c312_02",
+   "kind": "cdha",
+   "q": "Trên phim X-quang ngực thẳng ở bệnh nhân suy hô hấp cấp giảm oxy máu này, đặc điểm hình ảnh nổi bật và lưu ý khi phân biệt với phù phổi do tim là gì?",
+   "o": [
+    "Đám mờ khu trú một thùy phổi duy nhất kèm tràn dịch màng phổi lượng nhiều một bên",
+    "Đám mờ lan tỏa hai bên phù hợp phù phổi (thường ≥3/4 phế trường); thường không có bóng tim to, tràn dịch màng phổi lớn hay tái phân bố mạch máu như phù phổi thuần túy do tim",
+    "Khí phế thũng toàn bộ hai phế trường kèm bóng tim hình giọt nước",
+    "Hình ảnh hang lao đỉnh phổi hai bên kèm vôi hóa rốn phổi"
+   ],
+   "a": 1,
+   "e": "Phim X-quang ngực giai đoạn xuất tiết của ARDS cho thấy các đám mờ hai bên lan tỏa phù hợp với phù phổi (thường ≥3/4 phế trường), rất khó phân biệt với suy thất trái, nhưng điển hình thường không kèm bóng tim to, tràn dịch màng phổi đáng kể hoặc tái phân bố mạch máu phổi như phù phổi do tim.",
+   "cap": "Hình 312-2: X-quang ngực thẳng đại diện trong giai đoạn xuất tiết của hội chứng suy hô hấp cấp (ARDS)."
+  },
+  {
+   "id": "c312_04",
+   "img": "c312_04",
+   "kind": "cdha",
+   "q": "Phim chụp cắt lớp vi tính (CT) ngực ở bệnh nhân này minh họa đặc điểm phân bố tổn thương quan trọng nào giải thích cơ chế tổn thương phổi do máy thở?",
+   "o": [
+    "Tổn thương đồng nhất hoàn toàn ở mọi vùng phổi từ trước ra sau",
+    "Chỉ tổn thương vùng đỉnh phổi, vùng đáy phổi hoàn toàn bình thường",
+    "Tính không đồng nhất lan rộng: phù phế nang và xẹp phổi tập trung ưu thế ở vùng phụ thuộc trọng lực (phía sau), trong khi vùng khác tương đối nguyên vẹn",
+    "Tạo hang lan tỏa kèm dày màng phổi vôi hóa"
+   ],
+   "a": 2,
+   "e": "CT ngực cho thấy tổn thương không đồng nhất: đông đặc/phù phế nang và xẹp phổi chiếm ưu thế ở vùng phụ thuộc trọng lực (vùng lưng khi nằm ngửa), còn vùng phổi phía trước tương đối lành. Do đó, thông khí Vt cao có thể làm căng giãn quá mức (volutrauma) chính các vùng phổi lành này.",
+   "cap": "Hình 312-4: Chụp CT ngực đại diện trong giai đoạn xuất tiết của hội chứng suy hô hấp cấp (ARDS)."
+  },
+  {
+   "id": "c312_05",
+   "img": "c312_05",
+   "kind": "sodo",
+   "q": "Theo thuật toán xử trí ban đầu này, các ngưỡng mục tiêu chuẩn về oxy hóa máu, pH và huyết áp động mạch trung bình (MAP) khi bắt đầu lợi tiểu là gì?",
+   "o": [
+    "SpO2 98–100%, pH ≥7.45, MAP ≥85 mmHg",
+    "SpO2 80–85%, pH ≥7.15, MAP ≥55 mmHg",
+    "SpO2 ≥95%, pH ≥7.35, MAP ≥75 mmHg",
+    "SpO2 88–95%, pH ≥7.30 (với RR ≤35 lần/phút), và lợi tiểu khi MAP ≥65 mmHg (tránh giảm tưới máu)"
+   ],
+   "a": 3,
+   "e": "Thuật toán xử trí ban đầu ARDS quy định: Khởi đầu thông khí giới hạn thể tích/áp lực (Vt ≤6 mL/kg PBW, Pplat ≤30 cmH2O, RR ≤35, FiO2 ≤0.6); Oxy hóa máu mục tiêu SpO2 88–95%; Giảm thiểu toan máu pH ≥7.30; Lợi tiểu khi MAP ≥65 mmHg để tránh giảm tưới máu cơ quan.",
+   "cap": "Hình 312-5: Thuật toán xử trí ban đầu hội chứng suy hô hấp cấp (ARDS)."
+  }
+ ]
+}

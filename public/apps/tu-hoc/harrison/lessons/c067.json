@@ -1,0 +1,98 @@
+{
+ "ch": 67,
+ "section": 2,
+ "title_vi": "Các rối loạn của Bạch cầu hạt và Bạch cầu đơn nhân",
+ "title_en": "Disorders of Granulocytes and Monocytes",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm động học tạo và lưu hành bạch cầu trung tính (thời gian tăng sinh, trưởng thành và thời gian bán hủy trong tuần hoàn).",
+  "Biết đặc điểm tế bào trong COVID-19, biến chứng tự miễn trong bệnh u hạt mạn tính (CGD), nguyên nhân giảm tế bào mono và vai trò kháng IL-5."
+ ],
+ "read": [
+  {
+   "t": "Trong quá trình tạo bạch cầu trung tính, giai đoạn tăng sinh qua giai đoạn hậu nguyên tủy bào (metamyelocyte) mất khoảng 1 tuần và giai đoạn trưởng thành thành bạch cầu trung tính trưởng thành mất thêm 1 tuần nữa; khi vào tuần hoàn, bạch cầu trung tính chỉ tồn tại ngắn với thời gian bán hủy 6–7 giờ. Ở bệnh nhân COVID-19 nhập viện, có sự gia tăng các không bào ở ~80% tế bào mono và ~50% bạch cầu trung tính."
+  },
+  {
+   "t": "Về rối loạn chức năng và số lượng bạch cầu, bệnh nhân bệnh u hạt mạn tính (CGD) có sự gia tăng các biến chứng tự miễn như ban xuất huyết giảm tiểu cầu miễn dịch và viêm khớp tự phát thiếu niên. Giảm tế bào mono xảy ra trong nhiễm trùng cấp tính, căng thẳng (stress) và sau điều trị glucocorticoid; còn IL-5 là yếu tố tăng trưởng chủ yếu của bạch cầu ái toan và có thể bị ức chế đặc hiệu bằng kháng thể đơn dòng kháng IL-5 hoặc thụ thể của nó."
+  }
+ ],
+ "points": [
+  {
+   "q": "Thời gian tăng sinh, trưởng thành và thời gian bán hủy trong tuần hoàn của bạch cầu trung tính là bao lâu?",
+   "a": "Giai đoạn tăng sinh qua hậu nguyên tủy bào mất khoảng 1 tuần, giai đoạn trưởng thành mất thêm 1 tuần, và thời gian bán hủy trong tuần hoàn là 6–7 giờ."
+  },
+  {
+   "q": "Những nguyên nhân nào gây giảm tế bào mono và biến đổi tế bào hạt/mono nào ghi nhận ở bệnh nhân COVID-19 nằm viện?",
+   "a": "Giảm tế bào mono xảy ra khi nhiễm trùng cấp tính, căng thẳng (stress) và sau điều trị glucocorticoid; ở bệnh nhân COVID-19 nằm viện ghi nhận tăng không bào ở ~80% tế bào mono và ~50% bạch cầu trung tính."
+  },
+  {
+   "q": "Yếu tố tăng trưởng chủ yếu của bạch cầu ái toan là gì và có thể nhắm trúng đích điều trị như thế nào?",
+   "a": "IL-5 là yếu tố tăng trưởng chủ yếu của bạch cầu ái toan và có thể bị ức chế đặc hiệu bằng các kháng thể đơn dòng chống lại IL-5 hoặc thụ thể của nó."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Thời gian bán hủy bình thường của bạch cầu trung tính trong tuần hoàn là bao lâu?",
+   "o": [
+    "6–7 giờ",
+    "24–48 giờ",
+    "1 tuần",
+    "100–120 ngày"
+   ],
+   "a": 0,
+   "e": "Bạch cầu trung tính tồn tại thời gian ngắn trong tuần hoàn với thời gian bán hủy 6–7 giờ.",
+   "ev": "Thông thường, bạch cầu trung tính tồn tại một thời gian ngắn trong tuần hoàn (thời gian bán hủy, 6–7 giờ [6–7 h])."
+  },
+  {
+   "q": "Quá trình tăng sinh qua giai đoạn hậu nguyên tủy bào và giai đoạn trưởng thành thành bạch cầu trung tính trưởng thành mất tổng cộng khoảng bao lâu?",
+   "o": [
+    "6–7 giờ",
+    "Khoảng 2 tuần (1 tuần tăng sinh + 1 tuần trưởng thành)",
+    "Khoảng 6 tuần",
+    "100–120 ngày"
+   ],
+   "a": 1,
+   "e": "Giai đoạn tăng sinh qua hậu nguyên tủy bào mất khoảng 1 tuần và giai đoạn trưởng thành từ hậu nguyên tủy bào đến bạch cầu trung tính trưởng thành mất thêm 1 tuần.",
+   "ev": "Giai đoạn tăng sinh qua giai đoạn hậu nguyên tủy bào (metamyelocyte) mất khoảng 1 tuần (1 week), trong khi giai đoạn trưởng thành từ hậu nguyên tủy bào đến bạch cầu trung tính trưởng thành mất thêm một tuần nữa."
+  },
+  {
+   "q": "Trong suốt thời gian nằm viện ở bệnh nhân COVID-19, sự gia tăng các không bào được ghi nhận ở tỷ lệ tế bào nào?",
+   "o": [
+    "~80% tế bào mono và ~50% bạch cầu trung tính",
+    "~10% tế bào mono và ~90% bạch cầu trung tính",
+    "~30% hồng cầu và ~70% tiểu cầu",
+    "~5% bạch cầu ái toan"
+   ],
+   "a": 0,
+   "e": "Sự gia tăng không bào được ghi nhận ở ~80% tế bào mono và ~50% bạch cầu trung tính ở bệnh nhân COVID-19 nằm viện.",
+   "ev": "Sự gia tăng các không bào được ghi nhận ở ∼ 80% tế bào mono và ∼ 50% bạch cầu trung tính ở mỗi bệnh nhân COVID-19 trong suốt thời gian họ nằm viện."
+  },
+  {
+   "q": "Tình huống nào sau đây KHÔNG được liệt kê là nguyên nhân gây giảm tế bào mono trong chương?",
+   "o": [
+    "Nhiễm trùng cấp tính",
+    "Căng thẳng (stress)",
+    "Sau điều trị bằng glucocorticoid",
+    "Bổ sung acid béo omega-3"
+   ],
+   "a": 3,
+   "e": "Giảm tế bào mono xảy ra khi nhiễm trùng cấp tính, căng thẳng (stress) và sau điều trị bằng glucocorticoid.",
+   "ev": "Giảm tế bào mono xảy ra khi nhiễm trùng cấp tính, khi căng thẳng (stress), và sau khi điều trị bằng glucocorticoid."
+  },
+  {
+   "q": "Yếu tố tăng trưởng chủ yếu của bạch cầu ái toan có thể bị ức chế đặc hiệu bằng kháng thể đơn dòng là gì?",
+   "o": [
+    "PTHrP",
+    "IL-18",
+    "IL-5",
+    "Vitamin B12"
+   ],
+   "a": 2,
+   "e": "IL-5 là yếu tố tăng trưởng chủ yếu của bạch cầu ái toan và có thể bị ức chế đặc hiệu bằng kháng thể đơn dòng chống lại nó hoặc thụ thể của nó.",
+   "ev": "IL-5 là yếu tố tăng trưởng chủ yếu của bạch cầu ái toan và có thể bị ức chế đặc hiệu bằng các kháng thể đơn dòng chống lại nó hoặc thụ thể của nó"
+  }
+ ],
+ "imgq": []
+}

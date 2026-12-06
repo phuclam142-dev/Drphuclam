@@ -1,0 +1,102 @@
+{
+ "ch": 224,
+ "section": 5,
+ "title_vi": "Bệnh nấm Mucor",
+ "title_en": "Mucormycosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm vững 4 nguyên tắc nền tảng trong điều trị bệnh nấm Mucor đe dọa tính mạng.",
+  "Trình bày lựa chọn chẩn đoán hình ảnh, thuốc kháng nấm polyene lipid và những chống chỉ định/lưu ý về azole trong Mucormycosis."
+ ],
+ "read": [
+  {
+   "t": "Dịch tễ, cơ chế xâm lấn mạch máu và nhận diện lâm sàng sớm"
+  },
+  {
+   "t": "4 bước nguyên tắc điều trị, polyene lipid và vai trò isavuconazole"
+  }
+ ],
+ "points": [
+  {
+   "q": "Bốn bước tối ưu hóa điều trị thành công bệnh nấm Mucor là gì?",
+   "a": "(1) Bắt đầu điều trị sớm; (2) cắt lọc phẫu thuật khi có thể; (3) đảo ngược nhanh các yếu tố nguy cơ thuận lợi (tăng đường huyết, toan hóa máu, quá tải sắt, hạ liều corticosteroid); (4) điều trị bệnh ác tính nền mà không chờ hoàn thành kháng nấm trước."
+  },
+  {
+   "q": "Vì sao voriconazole không được dùng trong nghi ngờ bệnh nấm Mucor và lựa chọn azole thay thế nào hợp lý khi chưa phân biệt được Aspergillus và Mucorales?",
+   "a": "Voriconazole làm trầm trọng thêm bệnh nấm Mucor trong các mô hình nhiễm trùng; nếu nghi ngờ giữa nấm mốc có vách ngăn (Aspergillus) hay Mucorales, cân nhắc đưa isavuconazole vào phác đồ (hoặc dùng polyene lipid kinh nghiệm)."
+  },
+  {
+   "q": "Phương tiện hình ảnh nào nhạy hơn để phát hiện tổn thương ổ mắt và CNS trong bệnh nấm Mucor?",
+   "a": "MRI nhạy hơn (~80%) so với CT để phát hiện bệnh ở ổ mắt và hệ thần kinh trung ương."
+  },
+  {
+   "q": "Liều lượng amphotericin B liposome (LAmB) hợp lý và lý do không nên vượt quá 10 mg/kg/ngày?",
+   "a": "Liều 5 mg/kg mỗi ngày có lẽ là đủ cho các nhiễm trùng ngoài não; không có lợi thế khi tăng liều LAmB lên trên 10 mg/kg/ngày do hiện tượng tự cảm ứng chuyển hóa gây nồng độ thuốc thấp hơn một cách nghịch lý."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Thuốc kháng nấm nào sau đây là liệu pháp hàng đầu cho Aspergillosis nhưng lại làm trầm trọng thêm bệnh nấm Mucor?",
+   "o": [
+    "Amphotericin B dạng liposome",
+    "Isavuconazole",
+    "Voriconazole",
+    "Amphotericin B phức hợp lipid"
+   ],
+   "a": 2,
+   "e": "Voriconazole không có hoạt tính chống Mucorales và đã được chứng minh làm trầm trọng thêm bệnh nấm Mucor trong các mô hình thực nghiệm.",
+   "ev": "Thật vậy, voriconazole—phương pháp điều trị hàng đầu cho bệnh aspergillosis—làm trầm trọng thêm bệnh nấm Mucor trong các mô hình nhiễm trùng trên chuột và ruồi."
+  },
+  {
+   "q": "Thời gian phát triển của các loài Mucorales trên môi trường nuôi cấy thường là bao lâu?",
+   "o": [
+    "4–6 tuần",
+    "48–96 giờ",
+    "2–3 tuần",
+    "6–12 giờ"
+   ],
+   "a": 1,
+   "e": "Các loài Mucorales không khó tính và phát triển nhanh chóng trong vòng 48–96 giờ trên môi trường nuôi cấy.",
+   "ev": "Tuy nhiên, các loài Mucorales không phải là những sinh vật khó tính và có xu hướng phát triển nhanh chóng (tức là trong vòng 48–96 giờ [48–96 h]) trên môi trường nuôi cấy."
+  },
+  {
+   "q": "Kỹ thuật chẩn đoán hình ảnh nào nhạy hơn (~80%) trong phát hiện tổn thương ổ mắt và CNS do bệnh nấm Mucor?",
+   "o": [
+    "MRI",
+    "Siêu âm ổ mắt",
+    "X-quang Blondeau",
+    "CT không tiêm thuốc cản quang"
+   ],
+   "a": 0,
+   "e": "Chụp cộng hưởng từ (MRI) có độ nhạy cao hơn (~80%) so với CT trong phát hiện bệnh nấm Mucor ở ổ mắt và hệ thần kinh trung ương.",
+   "ev": "MRI nhạy hơn (~80%) để phát hiện bệnh ở ổ mắt và hệ thần kinh trung ương (CNS) so với CT."
+  },
+  {
+   "q": "Liều dùng amphotericin B liposome (LAmB) khuyến cáo cho bệnh nấm Mucor ngoài não và giới hạn trên do hiện tượng tự cảm ứng chuyển hóa là gì?",
+   "o": [
+    "1 mg/kg/ngày; không vượt quá 3 mg/kg/ngày",
+    "0.5 mg/kg mỗi tuần",
+    "15 mg/kg/ngày cho mọi thể",
+    "5 mg/kg/ngày; không có lợi thế khi tăng trên 10 mg/kg/ngày"
+   ],
+   "a": 3,
+   "e": "Liều 5 mg/kg/ngày có lẽ đủ cho các nhiễm trùng ngoài não, và tăng LAmB trên 10 mg/kg/ngày không mang lại lợi thế do tự cảm ứng chuyển hóa làm giảm nồng độ thuốc.",
+   "ev": "Do hiện tượng tự cảm ứng chuyển hóa, dẫn đến nồng độ thuốc thấp hơn một cách nghịch lý, không có lợi thế nào khi tăng liều LAmB lên trên 10 mg/kg mỗi ngày, và liều 5 mg/kg mỗi ngày có lẽ là đủ cho các bệnh nhiễm trùng ngoài não."
+  },
+  {
+   "q": "Trong 4 nguyên tắc điều trị bệnh nấm Mucor, cách xử lý bệnh ác tính tiềm ẩn là gì?",
+   "o": [
+    "Tiến hành điều trị bệnh ác tính nền mà không cần chờ hoàn thành liệu pháp kháng nấm trước",
+    "Ngừng mọi điều trị bệnh ác tính trong ít nhất 6 tháng",
+    "Chỉ điều trị bệnh ác tính sau khi âm tính cấy máu 3 tháng",
+    "Chỉ định xạ trị thay thế thuốc kháng nấm"
+   ],
+   "a": 0,
+   "e": "Cần tiến hành điều trị bệnh ác tính nền nếu có mà không chờ hoàn thành liệu pháp kháng nấm trước, vì bệnh nấm Mucor khó chữa khỏi cho đến khi miễn dịch được phục hồi.",
+   "ev": "và (4) tiến hành điều trị bệnh ác tính tiềm ẩn, nếu có, mà không cần chờ đợi hoàn thành liệu pháp kháng nấm trước."
+  }
+ ],
+ "imgq": []
+}

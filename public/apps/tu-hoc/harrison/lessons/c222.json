@@ -1,0 +1,102 @@
+{
+ "ch": 222,
+ "section": 5,
+ "title_vi": "Bệnh nấm Candida",
+ "title_en": "Candidiasis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt các yếu tố nguy cơ của Candida niêm mạc, nhiễm nấm máu và Candida auris đa kháng thuốc.",
+  "Áp dụng nguyên tắc xử trí nhiễm nấm máu Candida, viêm nội tâm mạc và nhiễm C. auris."
+ ],
+ "read": [
+  {
+   "t": "Các loài Candida gây bệnh và thách thức từ Candida auris đa kháng"
+  },
+  {
+   "t": "Quản lý nhiễm nấm máu Candida, tổn thương mắt và viêm nội tâm mạc"
+  }
+ ],
+ "points": [
+  {
+   "q": "Ý nghĩa lâm sàng của việc phân lập Candida từ đờm là gì?",
+   "a": "Hầu như không bao giờ là biểu hiện của nhiễm nấm Candida phổi tiềm ẩn và bản thân kết quả này không đảm bảo cho việc điều trị bằng thuốc kháng nấm."
+  },
+  {
+   "q": "Tại sao mọi bệnh nhân có nhiễm nấm máu do Candida (candidemia) đều phải điều trị kháng nấm toàn thân và hội chẩn truyền nhiễm?",
+   "a": "Vì không thể phân biệt đáng tin cậy giữa nhiễm nấm máu lành tính (liên quan ống thông) với gieo rắc cơ quan sâu; điều trị toàn thân là tiêu chuẩn thực hành và hội chẩn bệnh truyền nhiễm giúp cải thiện kết cục."
+  },
+  {
+   "q": "Đặc điểm nguy cơ, tỷ lệ tử vong và lựa chọn điều trị bậc một đối với Candida auris?",
+   "a": "Liên quan đến ống thông tĩnh mạch trung tâm, thiết bị xâm lấn và viện dưỡng lão; tỷ lệ tử vong thô 30–60%; đa kháng cả 3 nhóm thuốc (azole, echinocandin, polyene). Echinocandin là liệu pháp bậc một; nếu kháng echinocandin có thể xem xét amphotericin B liposomal (5 mg/kg/ngày)."
+  },
+  {
+   "q": "Điều trị thích hợp cho viêm nội tâm mạc do Candida là gì?",
+   "a": "Cắt bỏ van bị nhiễm trùng kết hợp dùng thuốc kháng nấm kéo dài."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Phát biểu nào đúng khi so sánh yếu tố nguy cơ của nhiễm Candida âm hộ-âm đạo (VVC) với nấm miệng (tưa miệng)?",
+   "o": [
+    "Trái ngược với tưa miệng, HIV không được coi là yếu tố nguy cơ lớn đối với VVC",
+    "HIV là yếu tố nguy cơ lớn nhất của cả hai thể",
+    "VVC chỉ xảy ra ở bệnh nhân giảm bạch cầu trung tính nặng",
+    "Tưa miệng không liên quan đến suy giảm miễn dịch tế bào"
+   ],
+   "a": 0,
+   "e": "HIV là yếu tố nguy cơ kinh điển của tưa miệng hầu họng, nhưng không được xem là yếu tố nguy cơ chính của nhiễm nấm Candida âm hộ-âm đạo.",
+   "ev": "Trái ngược với tưa miệng, HIV không được coi là một yếu tố nguy cơ lớn đối với bệnh nấm candidiasis âm hộ-âm đạo."
+  },
+  {
+   "q": "Điều trị nào sau đây được khuyến cáo là liệu pháp bậc một cho nhiễm Candida auris?",
+   "o": [
+    "Echinocandin",
+    "Fluconazole đường uống",
+    "Itraconazole dung dịch uống",
+    "Terbinafine"
+   ],
+   "a": 0,
+   "e": "Mặc dù C. auris có tính đa kháng thuốc, echinocandin vẫn được khuyến cáo là lựa chọn bậc một; khi kháng echinocandin mới cân nhắc amphotericin B liposomal 5 mg/kg/ngày.",
+   "ev": "auris, việc sử dụng echinocandin được khuyến cáo là liệu pháp bậc một cho nhiễm C."
+  },
+  {
+   "q": "Cần xử trí thế nào nếu kết quả cấy đờm của bệnh nhân nội trú phân lập được Candida?",
+   "o": [
+    "Khởi trị ngay amphotericin B truyền tĩnh mạch 14 ngày",
+    "Rút toàn bộ ống thông tĩnh mạch trung tâm ngay lập tức",
+    "Chẩn đoán xác định viêm phổi do Candida và đổi sang voriconazole",
+    "Không tự động điều trị kháng nấm vì phân lập Candida từ đờm hầu như không bao giờ biểu hiện viêm phổi do Candida"
+   ],
+   "a": 3,
+   "e": "Candida thường cư trú ở đường hô hấp trên, do đó phân lập từ đờm hầu như không bao giờ phản ánh nhiễm Candida phổi thực sự và không chỉ định điều trị kháng nấm.",
+   "ev": "Việc phân lập được Candida từ đờm hầu như không bao giờ là biểu hiện của nhiễm nấm Candida phổi tiềm ẩn và bản thân nó không đảm bảo cho việc điều trị bằng thuốc kháng nấm."
+  },
+  {
+   "q": "Khi bệnh nhân nhiễm Candida lan tỏa có tổn thương mắt, có thể cần can thiệp chuyên sâu nào để ngăn ngừa mù lòa vĩnh viễn?",
+   "o": [
+    "Chỉ nhỏ nước mắt nhân tạo",
+    "Chiếu tia laser ngoại nhãn",
+    "Cắt dịch kính một phần hoặc tiêm thuốc kháng nấm nội nhãn",
+    "Dùng corticosteroid nhỏ mắt đơn độc"
+   ],
+   "a": 2,
+   "e": "Viêm nội nhãn do Candida đe dọa thị lực có thể đòi hỏi cắt dịch kính một phần hoặc tiêm thuốc kháng nấm trực tiếp vào nội nhãn.",
+   "ev": "Tổn thương mắt (Hình 222-2) có thể cần điều trị đặc hiệu (ví dụ, cắt dịch kính một phần hoặc tiêm thuốc kháng nấm nội nhãn) để ngăn ngừa mù lòa vĩnh viễn."
+  },
+  {
+   "q": "Phương pháp điều trị thích hợp cho viêm nội tâm mạc do Candida là gì?",
+   "o": [
+    "Fluconazole đơn trị liệu trong 2 tuần",
+    "Cắt bỏ van bị nhiễm trùng và dùng thuốc kháng nấm kéo dài",
+    "Chỉ dùng echinocandin 4 tuần không cần phẫu thuật",
+    "Thay đổi kháng sinh phổ rộng"
+   ],
+   "a": 1,
+   "e": "Viêm nội tâm mạc do Candida cần phối hợp phẫu thuật cắt bỏ van tim bị nhiễm trùng cùng với liệu pháp kháng nấm kéo dài.",
+   "ev": "Cắt bỏ van bị nhiễm trùng và dùng thuốc kháng nấm kéo dài cấu thành nên phương pháp điều trị thích hợp cho viêm nội tâm mạc do Candida."
+  }
+ ],
+ "imgq": []
+}

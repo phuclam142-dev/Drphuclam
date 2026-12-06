@@ -1,0 +1,102 @@
+{
+ "ch": 74,
+ "section": 4,
+ "title_vi": "Kiểm soát triệu chứng ở bệnh nhân ung thư",
+ "title_en": "Symptom Control in Patients with Cancer",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết tác động của việc theo dõi kết cục do bệnh nhân báo cáo (PRO) lên thời gian sống thêm ở bệnh nhân ung thư di căn.",
+  "Lựa chọn biện pháp xử trí dựa trên bằng chứng cho các triệu chứng thường gặp như mệt mỏi, đau, viêm niêm mạc, chán ăn, khó thở và bốc hỏa."
+ ],
+ "read": [
+  {
+   "t": "Ở bệnh nhân ung thư di căn, đánh giá và xử trí triệu chứng kịp thời không chỉ cải thiện chất lượng sống mà còn kéo dài thời gian sống thêm. Trong thử nghiệm ngẫu nhiên của Basch và cộng sự trên 766 bệnh nhân u đặc di căn, nhóm theo dõi 12 triệu chứng hàng tuần qua kết cục do bệnh nhân báo cáo (PRO) đạt thời gian sống thêm toàn bộ trung vị 31,2 tháng so với 26 tháng ở nhóm chăm sóc thông thường (p = 0,03)."
+  },
+  {
+   "t": "Mệt mỏi là triệu chứng phổ biến nhất (tỷ lệ hiện mắc ≥80%), và ít nhất 80% bệnh nhân ung thư sẽ trải qua đau trong suốt cuộc đời. Xử trí từng triệu chứng đòi hỏi chọn đúng thuốc và thời gian đánh giá đáp ứng: thuốc giảm đau thường phát huy tác dụng sau 4–8 ngày; liệu pháp áp lạnh đường miệng khi truyền fluorouracil bolus giảm khoảng 50% viêm niêm mạc; olanzapine giúp 60% bệnh nhân tăng ≥5% cân nặng; và opioid liều thấp an toàn để giảm khó thở."
+  }
+ ],
+ "points": [
+  {
+   "q": "Thử nghiệm theo dõi triệu chứng PRO của Basch tại MSKCC trên bệnh nhân u đặc di căn cho kết quả gì?",
+   "a": "Thời gian sống thêm toàn bộ (OS) trung vị ở nhóm theo dõi 12 triệu chứng hàng tuần (PRO) là 31,2 tháng so với 26 tháng ở nhóm chăm sóc thông thường (p = 0,03)."
+  },
+  {
+   "q": "Các lựa chọn điều trị mệt mỏi và chán ăn ở bệnh nhân ung thư được đề cập trong chương này?",
+   "a": "Với mệt mỏi có thể dùng thử methylphenidate 5 mg lúc 7 và 11 giờ sáng trong 48 giờ (hoặc modafinil) hay steroid; với chán ăn, 60% bệnh nhân dùng olanzapine tăng ít nhất 5% cân nặng so với 9% ở nhóm giả dược."
+  },
+  {
+   "q": "Biện pháp dự phòng viêm niêm mạc do fluorouracil bolus và bệnh thần kinh ngoại biên do hóa trị (CIPN)?",
+   "a": "Ngậm các mảnh đá khi truyền fluorouracil bolus giúp giảm tỷ lệ mắc và độ nặng viêm niêm mạc khoảng 50%; với CIPN, chưa có biện pháp dự phòng xác lập ngoài giảm liều hoặc ngừng thuốc gây độc."
+  },
+  {
+   "q": "Xử trí khó thở và cơn bốc hỏa ở bệnh nhân ung thư như thế nào?",
+   "a": "Opioid liều thấp an toàn và giảm cảm giác đói không khí (kết hợp benzodiazepine liều thấp nếu lo âu); tiêm bắp một liều duy nhất 400–500 mg medroxyprogesterone acetate giúp giảm tốt cơn bốc hỏa ở phụ nữ trong nhiều tháng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong thử nghiệm của Basch và cộng sự trên 766 bệnh nhân u đặc di căn, thời gian sống thêm toàn bộ trung vị của nhóm theo dõi PRO so với chăm sóc thông thường là bao nhiêu?",
+   "o": [
+    "26 tháng so với 18 tháng",
+    "31,2 tháng so với 26 tháng (p = 0,03)",
+    "36,5 tháng so với 31,2 tháng",
+    "24 tháng so với 23,5 tháng (không khác biệt)"
+   ],
+   "a": 1,
+   "e": "Theo dõi 12 triệu chứng phổ biến mỗi tuần một lần (PRO) giúp kéo dài OS trung vị lên 31,2 tháng so với 26 tháng ở nhóm chăm sóc thông thường (p = 0,03).",
+   "ev": "Đáng ngạc nhiên là thời gian sống thêm toàn bộ (OS) trung vị là 31,2 tháng (31.2 months) ở nhóm PRO và 26 tháng ở nhóm chăm sóc thông thường (p = ,03 [p = .03])."
+  },
+  {
+   "q": "Biện pháp nào sau đây giúp giảm khoảng 50% tỷ lệ mắc và mức độ nặng của viêm niêm mạc khi truyền fluorouracil dạng bolus?",
+   "o": [
+    "Ngậm các mảnh đá trong khi truyền dịch (liệu pháp áp lạnh đường miệng)",
+    "Tiêm bắp medroxyprogesterone acetate",
+    "Dùng methylphenidate lúc 7 và 11 giờ sáng",
+    "Uống benzodiazepine liều thấp trước truyền"
+   ],
+   "a": 0,
+   "e": "Liệu pháp áp lạnh đường miệng bằng cách ngậm mảnh đá trong khi truyền fluorouracil bolus làm giảm tỷ lệ mắc và độ nặng viêm niêm mạc khoảng 50%.",
+   "ev": "Điều trị: Đối với những bệnh nhân dùng fluorouracil dạng bolus, việc ngậm các mảnh đá trong khi truyền dịch (liệu pháp áp lạnh đường miệng) làm giảm tỷ lệ mắc và mức độ nghiêm trọng khoảng ~50%."
+  },
+  {
+   "q": "Theo thử nghiệm được trích dẫn, tỷ lệ bệnh nhân dùng olanzapine tăng ít nhất 5% cân nặng so với giả dược là bao nhiêu?",
+   "o": [
+    "30% so với 15%",
+    "45% so với 20%",
+    "80% so với 25%",
+    "60% so với 9% (p < 0,001)"
+   ],
+   "a": 3,
+   "e": "Olanzapine giúp cải thiện chán ăn/cân nặng hiệu quả với 60% bệnh nhân tăng ít nhất 5% cân nặng so với 9% ở nhóm giả dược.",
+   "ev": "Sáu mươi phần trăm (60%) bệnh nhân dùng olanzapine đã tăng cân ít nhất 5% so với 9% bệnh nhân dùng giả dược (p <.001)."
+  },
+  {
+   "q": "Nhận định nào sau đây ĐÚNG về xử trí đau và bệnh thần kinh ngoại biên do hóa trị (CIPN)?",
+   "o": [
+    "Chưa có biện pháp dự phòng CIPN được xác lập rõ ràng ngoài giảm liều hoặc ngừng thuốc gây hại",
+    "Đau chỉ gặp ở dưới 30% bệnh nhân ung thư trong suốt cuộc đời",
+    "Đợt dùng thử thuốc giảm đau cần kéo dài ít nhất 6–8 tuần để đánh giá hiệu quả",
+    "Steroid không có tác dụng giảm đau nhẹ hay cải thiện mệt mỏi ở bệnh nhân ung thư"
+   ],
+   "a": 0,
+   "e": "Ít nhất 80% bệnh nhân ung thư từng bị đau; giảm đau thường xuất hiện sau 4–8 ngày nên thử nghiệm không cần quá 2–3 tuần; hiện chưa có biện pháp dự phòng CIPN được xác lập ngoài giảm liều/ngừng thuốc.",
+   "ev": "Tại thời điểm chương này được viết, không có biện pháp nào được xác lập rõ ràng để ngăn ngừa CIPN từ bất kỳ loại thuốc nào, ngoại trừ việc giảm liều hoặc ngừng loại thuốc gây hại."
+  },
+  {
+   "q": "Liều dùng thử methylphenidate cân nhắc cho triệu chứng mệt mỏi ở bệnh nhân ung thư và liều medroxyprogesterone acetate tiêm bắp một lần cho cơn bốc hỏa lần lượt là:",
+   "o": [
+    "Methylphenidate 50 mg lúc 7h sáng; medroxyprogesterone acetate 1000 mg",
+    "Methylphenidate 20 mg trước ngủ trong 14 ngày; medroxyprogesterone acetate 50 mg",
+    "Methylphenidate 5 mg lúc 7h và 11h sáng trong 48 giờ; medroxyprogesterone acetate 400–500 mg",
+    "Methylphenidate 1 mg lúc 20h tối; medroxyprogesterone acetate 10–20 mg"
+   ],
+   "a": 2,
+   "e": "Có thể thử methylphenidate 5 mg lúc 7 và 11 giờ sáng trong 48 giờ cho mệt mỏi; tiêm bắp một lần 400–500 mg medroxyprogesterone acetate giảm tốt cơn bốc hỏa nhiều tháng.",
+   "ev": "Có thể cân nhắc dùng thử methylphenidate 5 mg vào lúc 7 và 11 giờ sáng (7 and 11 a.m.) trong 48 giờ (48 h), và tiếp tục dùng nếu có lợi ích nào đó, hoặc modafinil hay các thuốc cùng nhóm."
+  }
+ ],
+ "imgq": []
+}

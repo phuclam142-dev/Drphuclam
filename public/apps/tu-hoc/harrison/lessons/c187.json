@@ -1,0 +1,102 @@
+{
+ "ch": 187,
+ "section": 5,
+ "title_vi": "Giang mai",
+ "title_en": "Syphilis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Mô tả đặc điểm ủ bệnh, diễn tiến qua các giai đoạn hoạt động/tiềm ẩn và biểu hiện rụng tóc trong giang mai thứ phát.",
+  "Hiểu nguyên tắc sàng lọc huyết thanh học ở quần thể nguy cơ cao so với nguy cơ thấp và chiến lược ưu tiên benzathine penicillin G khi thiếu thuốc."
+ ],
+ "read": [
+  {
+   "t": "Giang mai là bệnh nhiễm trùng toàn thân mạn tính do Treponema pallidum phân loài pallidum gây ra, chủ yếu lây truyền qua đường tình dục. Bệnh tiến triển qua các đợt hoạt động xen kẽ giai đoạn tiềm ẩn không triệu chứng. Thời kỳ ủ bệnh trung bình 2–6 tuần (trung vị ~21 ngày, tương ứng lượng mầm bệnh tiêm nhiễm trung bình 500–1000 vi sinh vật và hiếm khi quá 6 tuần). Tổn thương nguyên phát thường kèm hạch to vùng rồi tự lành dù không điều trị; ở giai đoạn thứ phát, tổn thương nang tóc có thể gây rụng tóc từng mảng ở đầu, lông mày hoặc râu ở tới 5% ca."
+  },
+  {
+   "t": "Sàng lọc huyết thanh học định kỳ rất hữu ích ở quần thể nguy cơ cao để phát hiện các ca tái nhiễm không triệu chứng. Ngược lại, sàng lọc quần thể có tỷ lệ hiện mắc thấp bằng xét nghiệm đặc hiệu xoắn khuẩn có nguy cơ tạo ra số dương tính giả nhiều hơn dương tính thật, dẫn đến điều trị không cần thiết. Trong bối cảnh thiếu hụt benzathine penicillin G (BPG), nhiều phòng khám sử dụng doxycycline cho bệnh nhân không mang thai để ưu tiên dành BPG cho phụ nữ mang thai có huyết thanh dương tính."
+  }
+ ],
+ "points": [
+  {
+   "q": "Thời kỳ ủ bệnh của giang mai mắc phải tự nhiên là bao lâu và gợi ý lượng mầm bệnh tiêm nhiễm thế nào?",
+   "a": "Thời kỳ ủ bệnh trung bình 2–6 tuần (trung vị ~21 ngày), hiếm khi quá 6 tuần; điều này gợi ý lượng mầm bệnh tiêm nhiễm trung bình 500–1000 vi sinh vật."
+  },
+  {
+   "q": "Biểu hiện rụng tóc từng mảng do tổn thương nang tóc gặp với tần suất nào trong bệnh giang mai?",
+   "a": "Rụng tóc từng mảng ở da đầu, lông mày hoặc râu gặp ở tới 5% số ca."
+  },
+  {
+   "q": "Chiến lược dùng kháng sinh khi thiếu hụt benzathine penicillin G (BPG) là gì?",
+   "a": "Điều trị các bệnh nhân không mang thai bằng doxycycline để dành BPG cho phụ nữ mang thai có huyết thanh dương tính."
+  },
+  {
+   "q": "Hậu quả của việc sàng lọc bằng xét nghiệm đặc hiệu xoắn khuẩn ở quần thể có tỷ lệ hiện mắc thấp là gì?",
+   "a": "Có thể dẫn đến số phản ứng dương tính giả nhiều hơn số dương tính thật, gây ra việc điều trị không cần thiết."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Thời kỳ ủ bệnh trung bình và trung vị của giang mai mắc phải tự nhiên là bao lâu?",
+   "o": [
+    "Trung bình 1–3 ngày, trung vị 2 ngày",
+    "Trung bình 2–6 tuần, trung vị ~21 ngày",
+    "Trung bình 3–6 tháng, trung vị 120 ngày",
+    "Trung bình 1–2 năm, trung vị 18 tháng"
+   ],
+   "a": 1,
+   "e": "Giang mai có thời kỳ ủ bệnh trung bình 2–6 tuần (trung vị ~21 ngày, hiếm khi vượt quá 6 tuần), tương ứng lượng mầm bệnh 500–1000 vi sinh vật.",
+   "ev": "Thời kỳ ủ bệnh trung vị ở người (~21 ngày) gợi ý lượng mầm bệnh tiêm nhiễm trung bình là 500–1000 vi sinh vật gây nhiễm đối với bệnh mắc phải tự nhiên; thời kỳ ủ bệnh hiếm khi vượt quá 6 tuần."
+  },
+  {
+   "q": "Tổn thương nang tóc gây rụng tóc từng mảng ở da đầu, lông mày hoặc râu có thể gặp ở tới bao nhiêu phần trăm số ca giang mai?",
+   "o": [
+    "50%",
+    "25%",
+    "5%",
+    "80%"
+   ],
+   "a": 2,
+   "e": "Tổn thương nang tóc dẫn đến rụng tóc từng mảng ở da đầu, lông mày hoặc râu xảy ra ở tới 5% số ca.",
+   "ev": "Tổn thương nang tóc có thể dẫn đến rụng tóc từng mảng (patchy alopecia) ở da đầu, lông mày hoặc râu ở tới 5% số ca."
+  },
+  {
+   "q": "Trong tình huống thiếu hụt benzathine penicillin G (BPG), cách phân bổ thuốc ưu tiên của các phòng khám là gì?",
+   "o": [
+    "Điều trị bệnh nhân không mang thai bằng doxycycline để dành BPG cho phụ nữ mang thai có huyết thanh dương tính",
+    "Dùng BPG cho nam giới và dùng doxycycline cho phụ nữ mang thai",
+    "Ngừng điều trị hoàn toàn mọi ca tiềm ẩn",
+    "Chỉ dùng doxycycline cho trẻ sơ sinh"
+   ],
+   "a": 0,
+   "e": "Khi thiếu BPG, nhiều phòng khám dùng doxycycline cho bệnh nhân không mang thai nhằm dành BPG cho phụ nữ mang thai có huyết thanh dương tính.",
+   "ev": "Trong đợt thiếu hụt BPG hiện nay, nhiều phòng khám đang điều trị các bệnh nhân không mang thai bằng doxycycline, qua đó dành BPG cho phụ nữ mang thai có huyết thanh dương tính."
+  },
+  {
+   "q": "Nguy cơ chính khi sàng lọc quần thể có tỷ lệ hiện mắc giang mai thấp bằng xét nghiệm đặc hiệu xoắn khuẩn là gì?",
+   "o": [
+    "Bỏ sót 100% các ca giang mai nguyên phát",
+    "Làm tăng tỷ lệ lây truyền qua đường tình dục",
+    "Gây phản ứng Jarisch-Herxheimer ngay khi lấy máu",
+    "Số phản ứng dương tính giả nhiều hơn số dương tính thật, gây điều trị không cần thiết"
+   ],
+   "a": 3,
+   "e": "Ở quần thể tỷ lệ hiện mắc thấp, xét nghiệm đặc hiệu xoắn khuẩn có thể tạo ra nhiều kết quả dương tính giả hơn dương tính thật, dẫn tới điều trị không cần thiết.",
+   "ev": "Việc sàng lọc một quần thể có tỷ lệ hiện mắc thấp bằng xét nghiệm đặc hiệu xoắn khuẩn có thể dẫn đến số phản ứng dương tính giả nhiều hơn số phản ứng dương tính thật, gây ra việc điều trị không"
+  },
+  {
+   "q": "Diễn tiến của tổn thương nguyên phát trong bệnh giang mai (thường kèm hạch to vùng) khi không điều trị là gì?",
+   "o": [
+    "Tự khỏi mà không cần điều trị",
+    "Luôn hoại tử lan rộng không bao giờ lành",
+    "Tiến triển trực tiếp thành gôm giang mai trong 48 giờ",
+    "Gây rụng toàn bộ tóc trong tuần đầu"
+   ],
+   "a": 0,
+   "e": "Sau thời kỳ ủ bệnh, tổn thương nguyên phát xuất hiện kèm hạch to vùng và sau đó tự khỏi mà không cần điều trị.",
+   "ev": "Sau thời kỳ ủ bệnh (incubation period) trung bình 2–6 tuần, một tổn thương nguyên phát xuất hiện—thường kèm theo hạch to vùng (regional lymphadenopathy)—và sau đó tự khỏi mà không cần điều trị."
+  }
+ ],
+ "imgq": []
+}

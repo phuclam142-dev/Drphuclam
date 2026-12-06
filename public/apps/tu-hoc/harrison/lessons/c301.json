@@ -1,0 +1,98 @@
+{
+ "ch": 301,
+ "section": 7,
+ "title_vi": "Giãn phế quản (Bronchiectasis)",
+ "title_en": "Bronchiectasis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân loại 3 hình thái giãn phế quản và nắm được phương thức chẩn đoán hình ảnh được lựa chọn.",
+  "Hiểu nguyên tắc dùng kháng sinh (nhắm Haemophilus influenzae, Pseudomonas, NTM/MAC) và tỷ lệ giãn phế quản vô căn."
+ ],
+ "read": [
+  {
+   "t": "Giãn phế quản là tình trạng giãn đường dẫn khí không hồi phục, kinh điển chia thành dạng hình trụ/ống (phổ biến nhất), dạng chuỗi hạt (varicose) và dạng nang (cystic). Có tới 25–50% ca chuyển đến là vô căn."
+  },
+  {
+   "t": "Chụp CT ngực đặc hiệu hơn X-quang và là phương thức chẩn đoán hình ảnh được lựa chọn để xác nhận chẩn đoán. Hướng dẫn đồng thuận khuyến cáo thử nghiệm nhạy cảm macrolide đối với chủng MAC phân lập có ý nghĩa lâm sàng."
+  }
+ ],
+ "points": [
+  {
+   "q": "Thể hình thái phổ biến nhất của giãn phế quản và tỷ lệ ca vô căn?",
+   "a": "Dạng hình trụ/hình ống (phổ biến nhất); có tới 25–50% bệnh nhân được chuyển đến mắc bệnh vô căn."
+  },
+  {
+   "q": "Phương thức chẩn đoán hình ảnh được lựa chọn để xác nhận giãn phế quản?",
+   "a": "Chụp cắt lớp vi tính (CT) ngực."
+  },
+  {
+   "q": "Khuyến cáo xét nghiệm kháng sinh đồ đối với chủng Mycobacterium avium complex (MAC) phân lập có ý nghĩa lâm sàng?",
+   "a": "Thử nghiệm tính nhạy cảm với macrolide."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Phương thức chẩn đoán hình ảnh được lựa chọn để xác nhận chẩn đoán giãn phế quản là gì?",
+   "o": [
+    "Chụp cắt lớp vi tính (CT) ngực",
+    "Siêu âm màng phổi",
+    "Chụp X-quang ngực tư thế đỉnh ưỡn",
+    "Đo điện tâm đồ"
+   ],
+   "a": 0,
+   "e": "Chụp CT ngực đặc hiệu hơn cho giãn phế quản và là phương tiện được lựa chọn để xác nhận chẩn đoán.",
+   "ev": "Chụp CT ngực đặc hiệu hơn đối với giãn phế quản và là phương thức chẩn đoán hình ảnh được lựa chọn để xác nhận chẩn đoán."
+  },
+  {
+   "q": "Trong các loạt ca bệnh giãn phế quản được chuyển tuyến, tỷ lệ bệnh nhân được xếp vào nhóm vô căn có thể lên tới bao nhiêu?",
+   "o": [
+    "0%",
+    "1–2%",
+    "85–95%",
+    "25–50%"
+   ],
+   "a": 3,
+   "e": "Có tới 25–50% bệnh nhân được chuyển đến vì giãn phế quản không tìm được nguyên nhân (vô căn).",
+   "ev": "có tới 25–50% bệnh nhân được chuyển đến vì giãn phế quản mắc bệnh vô căn."
+  },
+  {
+   "q": "Hình thái giãn phế quản nào là phổ biến nhất theo phân loại kinh điển?",
+   "o": [
+    "Dạng hình trụ hoặc hình ống",
+    "Dạng nang đơn độc",
+    "Dạng tổ ong đáy phổi",
+    "Dạng kén khí màng phổi"
+   ],
+   "a": 0,
+   "e": "Giãn phế quản chia thành dạng hình trụ/ống (phổ biến nhất), chuỗi hạt (varicose) và dạng nang (cystic).",
+   "ev": "phân loại thành dạng hình trụ hoặc hình ống (thể phổ biến nhất), dạng chuỗi hạt (varicose), hoặc dạng nang (cystic)."
+  },
+  {
+   "q": "Đối với các chủng Mycobacterium avium complex (MAC) phân lập có ý nghĩa lâm sàng ở bệnh nhân giãn phế quản, hướng dẫn đồng thuận khuyến cáo làm gì?",
+   "o": [
+    "Ngưng mọi kháng sinh ngay lập tức",
+    "Thử nghiệm tính nhạy cảm với nhóm macrolide",
+    "Tiêm vắc-xin BCG",
+    "Dùng penicillin G đường tĩnh mạch"
+   ],
+   "a": 1,
+   "e": "Khuyến cáo thử nhạy cảm với macrolide vì đây là thuốc trụ cột trong phác đồ điều trị MAC.",
+   "ev": "Các hướng dẫn đồng thuận khuyến cáo thử nghiệm tính nhạy cảm với macrolide đối với các chủng MAC phân lập có ý nghĩa lâm sàng."
+  },
+  {
+   "q": "Vì sao việc quyết định điều trị nhiễm vi khuẩn không lao (NTM) ở bệnh nhân giãn phế quản thường khó khăn?",
+   "o": [
+    "Do không thể nuôi cấy được NTM từ đờm",
+    "Do NTM luôn tự khỏi sau 3 ngày",
+    "Do NTM có thể chỉ là sinh vật cư trú hoặc mầm bệnh thực sự, và liệu trình kéo dài thường khó dung nạp",
+    "Do NTM chỉ gây bệnh ở trẻ sơ sinh"
+   ],
+   "a": 2,
+   "e": "Cần phân biệt cư trú (colonization) với bệnh lý tiến triển vì phác đồ đa thuốc kéo dài nhiều tác dụng phụ.",
+   "ev": "Các quyết định về điều trị nhiễm NTM có thể khó khăn, do các vi sinh vật này có thể là sinh vật cư trú cũng như là mầm bệnh, và liệu trình điều trị kéo dài thường không được dung nạp tốt."
+  }
+ ],
+ "imgq": []
+}

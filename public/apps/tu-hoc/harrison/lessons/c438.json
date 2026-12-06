@@ -1,0 +1,102 @@
+{
+ "ch": 438,
+ "section": 13,
+ "title_vi": "Đột quỵ thiếu máu cục bộ",
+ "title_en": "Ischemic Stroke",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được nguyên tắc tái thông khẩn cấp, mở rộng cửa sổ tiêu sợi huyết bằng hình ảnh học tiên tiến và chỉ định giải áp trong nhồi máu tiểu não.",
+  "Hiểu tỷ lệ đóng góp của xơ vữa động mạch cảnh và mức độ hiệu quả của aspirin trong đột quỵ thiếu máu cục bộ."
+ ],
+ "read": [
+  {
+   "t": "Sau khi xác lập chẩn đoán lâm sàng và chụp CT sọ không cản quang hoặc MRI để loại trừ xuất huyết, việc đảo ngược nhanh chóng tình trạng thiếu máu cục bộ là tối quan trọng. Các kỹ thuật hình ảnh thần kinh tiên tiến có thể giúp lựa chọn những bệnh nhân vượt quá cửa sổ 4,5 giờ nhưng vẫn còn hưởng lợi từ liệu pháp tiêu sợi huyết đường tĩnh mạch."
+  },
+  {
+   "t": "Với nhồi máu tiểu não có suy giảm thần kinh, phẫu thuật giải áp dưới chẩm được khuyến cáo thực hiện trước khi xảy ra chèn ép thân não đáng kể. Về phòng ngừa và căn nguyên, xơ vữa động mạch cảnh ước tính gây ra 10% các ca đột quỵ thiếu máu cục bộ; aspirin giúp giảm nhẹ tỷ lệ tử vong sớm (3,3% so với 3,9%) và đột quỵ thiếu máu cục bộ tái phát (1,6% so với 2,1%)."
+  }
+ ],
+ "points": [
+  {
+   "q": "Ưu tiên hàng đầu ngay sau khi chụp CT/MRI loại trừ xuất huyết ở bệnh nhân đột quỵ thiếu máu cục bộ là gì?",
+   "a": "Nhanh chóng đảo ngược tình trạng thiếu máu cục bộ để cứu vùng mô não còn khả năng hồi phục."
+  },
+  {
+   "q": "Làm thế nào để cân nhắc tiêu sợi huyết cho bệnh nhân đến sau cửa sổ 4,5 giờ?",
+   "a": "Sử dụng các kỹ thuật hình ảnh thần kinh học tiên tiến để lựa chọn những bệnh nhân vượt quá cửa sổ 4,5 giờ mà vẫn hưởng lợi từ tiêu sợi huyết."
+  },
+  {
+   "q": "Chỉ định phẫu thuật giải áp dưới chẩm trong nhồi máu tiểu não?",
+   "a": "Khuyến cáo ở bệnh nhân nhồi máu tiểu não có suy giảm thần kinh và phải thực hiện trước khi xảy ra chèn ép thân não đáng kể."
+  },
+  {
+   "q": "Vai trò căn nguyên của xơ vữa động mạch cảnh và hiệu quả của aspirin sớm?",
+   "a": "Xơ vữa động mạch cảnh ước tính gây 10% đột quỵ thiếu máu cục bộ; aspirin làm giảm nhẹ tử vong sớm (3,3% vs 3,9%), tái phát (1,6% vs 2,1%) và phụ thuộc/tử vong khi xuất viện (30,5% vs 31,6%)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Sau khi xác lập chẩn đoán đột quỵ và thực hiện CT sọ không cản quang hoặc MRI, mục tiêu tối quan trọng tiếp theo trong đột quỵ thiếu máu cục bộ là gì?",
+   "o": [
+    "Chờ 48 giờ để đánh giá lại diễn tiến tự nhiên trước khi can thiệp",
+    "Hạ huyết áp tối đa xuống dưới 90/60 mmHg ngay lập tức",
+    "Nhanh chóng đảo ngược tình trạng thiếu máu cục bộ",
+    "Truyền dịch nhược trương để giảm độ nhớt máu"
+   ],
+   "a": 2,
+   "e": "Việc nhanh chóng tái tưới máu đảo ngược tình trạng thiếu máu cục bộ là yếu tố tối quan trọng ngay sau khi loại trừ xuất huyết trên hình ảnh học.",
+   "ev": "Khi chẩn đoán này đã được xác lập và đã thực hiện chụp cắt lớp vi tính (CT) sọ não không cản quang hoặc chụp cộng hưởng từ (MRI), việc nhanh chóng đảo ngược tình trạng thiếu máu cục bộ là tối quan trọng."
+  },
+  {
+   "q": "Bệnh nhân nhồi máu tiểu não lớn bắt đầu có dấu hiệu suy giảm thần kinh tiến triển. Chỉ định phẫu thuật nào được khuyến cáo và ở thời điểm nào?",
+   "o": [
+    "Phẫu thuật giải áp dưới chẩm, thực hiện trước khi xảy ra chèn ép thân não đáng kể",
+    "Chỉ phẫu thuật giải áp sau khi bệnh nhân đã hôn mê sâu và mất phản xạ thân não",
+    "Mở sọ giải áp vùng thái dương đối bên",
+    "Dẫn lưu não thất đơn thuần và trì hoãn giải áp dưới chẩm"
+   ],
+   "a": 0,
+   "e": "Phẫu thuật giải áp dưới chẩm được khuyến cáo khi nhồi máu tiểu não có suy giảm thần kinh, cần làm trước khi chèn ép thân não đáng kể.",
+   "ev": "Phẫu thuật giải áp dưới chẩm được khuyến cáo ở những bệnh nhân bị nhồi máu tiểu não có biểu hiện suy giảm thần kinh và cần được thực hiện trước khi xảy ra chèn ép thân não đáng kể."
+  },
+  {
+   "q": "Bệnh nhân vượt quá cửa sổ 4,5 giờ kể từ lúc khởi phát triệu chứng đột quỵ thiếu máu cục bộ vẫn có thể được cân nhắc tiêu sợi huyết dựa vào công cụ nào?",
+   "o": [
+    "Điện tâm đồ 12 chuyển đạo",
+    "Đo nồng độ D-dimer huyết tương đơn độc",
+    "Chọc dò dịch não tủy đánh giá áp lực mở",
+    "Các kỹ thuật hình ảnh thần kinh học tiên tiến"
+   ],
+   "a": 3,
+   "e": "Hình ảnh học thần kinh tiên tiến (như tưới máu não) giúp tuyển chọn bệnh nhân ngoài cửa sổ 4,5 giờ vẫn còn mô não cứu được để hưởng lợi từ tiêu sợi huyết.",
+   "ev": "Các kỹ thuật hình ảnh thần kinh học tiên tiến (xem Chương 437) có thể giúp lựa chọn những bệnh nhân vượt quá cửa sổ 4,5 giờ mà vẫn hưởng lợi từ liệu pháp tiêu sợi huyết."
+  },
+  {
+   "q": "Trong các thử nghiệm lâm sàng lớn về dùng aspirin sớm ở bệnh nhân đột quỵ thiếu máu cục bộ, mức giảm tỷ lệ đột quỵ thiếu máu cục bộ tái phát được ghi nhận là bao nhiêu?",
+   "o": [
+    "1,6% ở nhóm aspirin so với 2,1% ở nhóm chứng",
+    "10,0% ở nhóm aspirin so với 25,0% ở nhóm chứng",
+    "0% ở nhóm aspirin so với 15% ở nhóm chứng",
+    "Không có sự khác biệt nào về tỷ lệ tử vong hay tái phát"
+   ],
+   "a": 0,
+   "e": "Nhóm dùng aspirin giảm nhẹ tử vong sớm (3,3% vs 3,9%), tái phát đột quỵ thiếu máu cục bộ (1,6% vs 2,1%) và phụ thuộc/tử vong khi xuất viện (30,5% vs 31,6%).",
+   "ev": "Ở nhóm dùng aspirin, có sự giảm rất nhỏ về tỷ lệ tử vong sớm (3,3 so với 3,9%), đột quỵ thiếu máu cục bộ tái phát (1,6 so với 2,1%), và tình trạng phụ thuộc khi xuất viện hoặc tử vong (30,5 so với 31,6%)."
+  },
+  {
+   "q": "Xơ vữa động mạch cảnh ước tính gây ra khoảng bao nhiêu phần trăm các trường hợp đột quỵ thiếu máu cục bộ?",
+   "o": [
+    "Khoảng 1%",
+    "Khoảng 10%",
+    "Khoảng 45%",
+    "Khoảng 70%"
+   ],
+   "a": 1,
+   "e": "Xơ vữa động mạch cảnh chịu trách nhiệm cho khoảng 10% tổng số ca đột quỵ thiếu máu cục bộ.",
+   "ev": "Xơ vữa động mạch cảnh ước tính gây ra 10% các trường hợp đột quỵ thiếu máu cục bộ."
+  }
+ ],
+ "imgq": []
+}

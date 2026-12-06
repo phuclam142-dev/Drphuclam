@@ -1,0 +1,102 @@
+{
+ "ch": 78,
+ "section": 4,
+ "title_vi": "Nguyên lý Điều trị Ung thư",
+ "title_en": "Principles of Cancer Treatment",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày nguyên lý động học tăng trưởng khối u, xạ trị chữa khỏi, thử nghiệm thuốc pha I và các nhóm điều trị toàn thân.",
+  "Nhận biết độc tính cơ quan đặc trưng và thời điểm giảm bạch cầu trung tính tối đa của các thuốc hóa trị và liệu pháp đích."
+ ],
+ "read": [
+  {
+   "t": "Cơ hội chữa khỏi cao nhất phụ thuộc vào chẩn đoán sớm; khi mục tiêu là giảm nhẹ, giảm thiểu độc tính điều trị là ưu tiên hàng đầu. Tốc độ tăng trưởng tối đa của khối u xảy ra tại điểm 1/e (~37% kích thước tối đa). Trong xạ trị, liều được định lượng theo năng lượng hấp thụ bởi khối u, và hầu hết phác đồ chữa khỏi dùng 1 lần/ngày, 5 ngày/tuần với phân liều 150–200 cGy. Trong phát triển thuốc, liều khởi đầu thường bằng 1/6 đến 1/10 liều vừa gây độc tính hồi phục dễ dàng ở loài động vật nhạy cảm hơn."
+  },
+  {
+   "t": "Điều trị toàn thân gồm ba nhóm lớn (hóa trị, nội tiết/đích phân tử và sinh học/miễn dịch như ức chế CTLA4, PD-1 hay cytokine IFN-α và IL-2). Sinh thiết lỏng DNA huyết tương hỗ trợ lựa chọn chiến lược điều trị. Trên lâm sàng cần lưu ý các độc tính: nadir giảm bạch cầu trung tính 6–14 ngày sau anthracycline, antifolate, antimetabolite; giảm liều bleomycin khi suy thận do tăng độc tính da và phổi; độc tính TKTW của ifosfamide liên quan BSA thấp hoặc giảm thanh thải creatinin; và giảm tế bào máu, loạn nhịp tim hiếm gặp với ruxolitinib (ức chế JAK1/2)."
+  }
+ ],
+ "points": [
+  {
+   "q": "Động học tăng trưởng khối u và phân liều chuẩn trong hầu hết phác đồ xạ trị chữa khỏi?",
+   "a": "Tốc độ tăng trưởng tối đa của khối u xảy ra ở mức 1/e (~37% kích thước tối đa); xạ trị chữa khỏi thường chiếu 1 lần/ngày, 5 ngày/tuần theo phân liều 150–200 cGy, định lượng theo năng lượng khối u hấp thụ."
+  },
+  {
+   "q": "Cách chọn liều khởi đầu ở người trong phát triển thuốc ung thư và hai cytokine còn được chỉ định?",
+   "a": "Liều khởi đầu thường bằng 1/6 đến 1/10 liều vừa gây độc tính hồi phục dễ dàng ở loài động vật nhạy cảm hơn; về cytokine, chỉ còn interferon α (IFN-α) và interleukin 2 (IL-2) cho chỉ định hiện tại."
+  },
+  {
+   "q": "Độc tính thận-liên quan của bleomycin, ifosfamide và thời điểm nadir bạch cầu trung tính của anthracycline/antimetabolite?",
+   "a": "Bleomycin cần giảm liều khi suy thận do tăng độc tính da và phổi; độc tính TKTW của ifosfamide (ngủ gà, lú lẫn, loạn thần) liên quan BSA thấp hoặc giảm thanh thải creatinin; nadir bạch cầu trung tính xảy ra sau 6–14 ngày."
+  },
+  {
+   "q": "Tác dụng phụ cần lưu ý của chất ức chế JAK nguyên mẫu ruxolitinib là gì?",
+   "a": "Sử dụng ruxolitinib trong bệnh tăng sinh tủy có đột biến JAK1/2 đôi khi gặp biến chứng giảm các dòng tế bào máu và loạn nhịp tim hiếm gặp."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tốc độ tăng trưởng tối đa của khối u xảy ra ở thời điểm 1/e, tương ứng khối u đạt khoảng bao nhiêu phần trăm kích thước tối đa?",
+   "o": [
+    "~37%",
+    "~10%",
+    "~50%",
+    "~85%"
+   ],
+   "a": 0,
+   "e": "Theo mô hình tăng trưởng Gompertzian, tốc độ tăng trưởng tối đa xảy ra ở điểm uốn 1/e, khoảng 37% kích thước tối đa của khối u.",
+   "ev": "Tốc độ tăng trưởng tối đa xảy ra ở 1/e, thời điểm mà khối u đạt khoảng 37% kích thước tối đa của nó (được đánh dấu bằng chữ X)."
+  },
+  {
+   "q": "Hầu hết các chương trình xạ trị chữa khỏi được thực hiện với tần suất và phân liều chuẩn nào?",
+   "o": [
+    "1 lần/tuần, phân liều 800–1000 cGy",
+    "1 lần/tháng, phân liều 2000 cGy",
+    "3 lần/ngày liên tục 7 ngày, phân liều 50 cGy",
+    "1 lần/ngày, 5 ngày/tuần, phân liều 150–200 cGy"
+   ],
+   "a": 3,
+   "e": "Xạ trị chữa khỏi thường chiếu 1 lần/ngày, 5 ngày/tuần với mỗi phân liều 150–200 cGy (tính theo năng lượng hấp thụ bởi khối u).",
+   "ev": "Hầu hết các chương trình xạ trị chữa khỏi được thực hiện một lần một ngày, 5 ngày một tuần (5 days a week), theo các phân liều từ 150- đến 200-cGy (150- to 200-cGy)."
+  },
+  {
+   "q": "Giảm bạch cầu trung tính tối đa (nadir) thường xảy ra sau bao lâu kể từ khi dùng liều thông thường các thuốc anthracycline, antifolate và antimetabolite?",
+   "o": [
+    "6–14 ngày",
+    "1–2 ngày",
+    "28–42 ngày",
+    "60–90 ngày"
+   ],
+   "a": 0,
+   "e": "Nadir giảm bạch cầu trung tính xuất hiện sau 6–14 ngày với anthracycline, antifolate và antimetabolite.",
+   "ev": "Tình trạng giảm bạch cầu trung tính tối đa xảy ra 6–14 ngày sau các liều thông thường của anthracycline, antifolate và antimetabolite."
+  },
+  {
+   "q": "Thuốc hóa trị nào cần giảm liều khi có suy thận do tăng nguy cơ độc tính trên da và phổi?",
+   "o": [
+    "Interferon α",
+    "Ruxolitinib",
+    "Bleomycin",
+    "Thuốc ức chế PD-1"
+   ],
+   "a": 2,
+   "e": "Bleomycin dù thanh thải nhanh nhưng suy thận làm tăng độc tính trên da và phổi, bắt buộc phải giảm liều.",
+   "ev": "Bleomycin được thanh thải nhanh chóng, nhưng sự tăng độc tính trên da và phổi khi có suy thận đòi hỏi phải giảm liều trong suy thận."
+  },
+  {
+   "q": "Độc tính lên hệ thần kinh trung ương (ngủ gà, lú lẫn, loạn thần) sau dùng ifosfamide có liên quan đến yếu tố nào?",
+   "o": [
+    "Chỉ xảy ra khi phối hợp với bleomycin",
+    "Diện tích bề mặt cơ thể (BSA) thấp hoặc giảm độ thanh thải creatinin",
+    "Tăng độ thanh thải creatinin và béo phì",
+    "Thiếu hụt JAK1/2 bẩm sinh"
+   ],
+   "a": 1,
+   "e": "Các rối loạn TKTW do ifosfamide liên quan đến diện tích bề mặt cơ thể thấp hoặc suy giảm độ thanh thải creatinin.",
+   "ev": "Các ảnh hưởng lên hệ thần kinh trung ương (CNS), bao gồm ngủ gà, lú lẫn và loạn thần, có thể xảy ra sau khi dùng ifosfamide; tỷ lệ mắc bệnh dường như liên quan đến diện tích bề mặt cơ thể thấp hoặc giảm độ thanh thải creatinin."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,116 @@
+{
+ "ch": 176,
+ "section": 5,
+ "title_vi": "Bệnh Dịch hạch và các Nhiễm khuẩn Yersinia khác",
+ "title_en": "Plague and Other Yersinia Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt ba thể lâm sàng chính của bệnh dịch hạch do Yersinia pestis (thể hạch, thể nhiễm khuẩn huyết nguyên phát, thể phổi), chẩn đoán nhanh (nhuộm lưỡng cực, test F1RDT) và phác đồ điều trị/cách ly/dự phòng.",
+  "Nhận diện bệnh cảnh tiêu hóa và biến chứng đặc thù của Yersinia enterocolitica và Y. pseudotuberculosis (giả viêm ruột thừa, nhiễm khuẩn huyết liên quan quá tải sắt/truyền máu, viêm khớp phản ứng)."
+ ],
+ "read": [
+  {
+   "t": "Dịch hạch là bệnh truyền từ động vật sang người cấp tính do trực cầu khuẩn Gram âm không di động Yersinia pestis gây ra, lây truyền chủ yếu qua bọ chét chuột (Xenopsylla cheopis) hoặc giọt bắn hô hấp. Ba thể chính là thể hạch (82% ca tại Hoa Kỳ, sốt >38°C kèm khối hạch bubo đau căng không kèm viêm mạch bạch huyết hướng lên), thể nhiễm khuẩn huyết nguyên phát (10–25%, sốc Gram âm không có hạch bubo) và thể phổi (ủ bệnh ngắn, ho ra máu sau 24 giờ, tử vong 98% nếu không điều trị nhưng giảm xuống 17% khi điều trị). Test chẩn đoán nhanh kháng nguyên F1 (F1RDT) và nhuộm Wayson/Wright-Giemsa hình ảnh 'ghim băng cài đóng kín' hỗ trợ chẩn đoán sớm; điều trị 10–14 ngày bằng aminoglycoside (gentamicin/streptomycin), fluoroquinolone (WHO 2021 xếp hàng đầu) hoặc doxycycline (phối hợp 2 thuốc cho thể phổi/nhiễm khuẩn huyết nặng)."
+  },
+  {
+   "t": "Nhiễm khuẩn Yersinia đường ruột do Y. enterocolitica (liên quan thịt lợn sống/lòng lợn, có tính ưa lạnh nên có thể nhân lên trong túi máu bảo quản ≤4°C >20 ngày gây sốc nhiễm khuẩn sau truyền máu) và Y. pseudotuberculosis gây viêm đoạn cuối hồi tràng/viêm hạch mạc treo giả viêm ruột thừa (không chỉ định cắt ruột thừa), viêm khớp phản ứng liên quan HLA-B27 và nhiễm khuẩn huyết nặng ở người đái tháo đường hoặc quá tải sắt (hemochromatosis, dùng desferrioxamine). Tiêu chảy do Yersinia thường tự giới hạn và không cần kháng sinh, trừ trẻ <3 tháng hoặc nhiễm trùng toàn thân (điều trị ciprofloxacin hoặc cephalosporin thế hệ 3)."
+  }
+ ],
+ "points": [
+  {
+   "q": "Đặc điểm nhận diện trực quan trên tiêu bản nhuộm và sinh hóa phân biệt Yersinia pestis với các loài Yersinia đường ruột?",
+   "a": "Trên tiêu bản nhuộm Wayson hoặc Wright-Giemsa, Y. pestis có hình ảnh lưỡng cực dạng 'ghim băng cài đóng kín' (closed safety pin). Khác với các loài Yersinia khác di động ở 25°C, Y. pestis hoàn toàn không di động và âm tính với urease."
+  },
+  {
+   "q": "Nguyên tắc điều trị, cách ly và dự phòng sau phơi nhiễm đối với bệnh dịch hạch thể phổi?",
+   "a": "Điều trị 10–14 ngày bằng phối hợp hai thuốc thuộc hai nhóm khác nhau (ví dụ gentamicin + levofloxacin/ciprofloxacin hoặc doxycycline); cách ly giọt bắn (áp lực âm nếu có, khẩu trang N95 khi tạo khí dung) cho đến khi loại trừ viêm phổi hoặc đã điều trị kháng sinh hiệu quả 48 giờ; dự phòng 7 ngày cho người tiếp xúc gần (<2 m)."
+  },
+  {
+   "q": "Vì sao quá tải sắt/thuốc thải sắt desferrioxamine và truyền máu bảo quản lạnh >20 ngày liên quan đến nhiễm khuẩn huyết do Y. enterocolitica?",
+   "a": "Desferrioxamine cung cấp nguồn sắt mà Yersinia tiếp cận được (và ức chế bạch cầu trung tính), dẫn đến nhiễm khuẩn huyết nặng ở người quá tải sắt/hemochromatosis. Ngoài ra, Y. enterocolitica có tính ưa lạnh (psychrotrophy), có thể nhân lên tới nồng độ cao trong túi máu lưu trữ ≤4°C >20 ngày gây sốc nhiễm khuẩn sau truyền máu."
+  },
+  {
+   "q": "Chỉ định điều trị kháng sinh trong nhiễm khuẩn do Y. enterocolitica và Y. pseudotuberculosis?",
+   "a": "Tiêu chảy cấp không biến chứng tự giới hạn, không cần kháng sinh. Chỉ điều trị khi có vãng khuẩn huyết, nhiễm trùng ngoài ruột khu trú hoặc trẻ nhũ nhi <3 tháng tuổi bằng fluoroquinolone (ciprofloxacin) hoặc cephalosporin thế hệ 3 (cefotaxime/ceftriaxone) ≥2 tuần (tránh amoxicillin/amoxicillin-clavulanate do Y. enterocolitica sinh β-lactamase)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân sống tại vùng New Mexico nhập viện với sốt cao, đau đầu, ho ra máu và thâm nhiễm phổi hai bên tiến triển nhanh sau khi chăm sóc một con mèo ốm chết; nghi ngờ dịch hạch thể phổi nguyên phát. Phác đồ kháng sinh và biện pháp cách ly nào được khuyến cáo?",
+   "o": [
+    "Amoxicillin đơn trị liệu và chỉ cần rửa tay thường quy",
+    "Vancomycin phối hợp metronidazole trong 7 ngày",
+    "Ceftriaxone đơn độc trong 5 ngày và không cần dự phòng người tiếp xúc gần",
+    "Phối hợp hai thuốc thuộc hai nhóm kháng khuẩn khác nhau (như gentamicin và levofloxacin/ciprofloxacin) kèm cách ly phòng ngừa giọt bắn cho đến khi điều trị hiệu quả được 48 giờ"
+   ],
+   "a": 3,
+   "e": "Khuyến cáo phối hợp hai thuốc thuộc hai nhóm kháng khuẩn khác nhau cho điều trị ban đầu dịch hạch thể phổi hoặc nhiễm khuẩn huyết nặng; bệnh nhân cần cách ly giọt bắn đến khi loại trừ hoặc đã điều trị hiệu quả 48 giờ.",
+   "ev": "Khuyến cáo điều trị kết hợp hai loại thuốc thuộc hai nhóm kháng khuẩn khác nhau cho điều trị ban đầu ở những bệnh nhân mắc dịch hạch thể phổi hoặc thể nhiễm khuẩn huyết nặng ... Những bệnh nhân nghi ngờ mắc dịch hạch thể phổi nên được quản lý cách ly (với áp lực âm, nếu có sẵn), và tuân thủ các biện pháp phòng ngừa lây truyền qua giọt bắn cho đến khi loại trừ được viêm phổi hoặc đã được điều trị bằng thuốc kháng khuẩn hiệu quả trong 48 giờ."
+  },
+  {
+   "q": "Khi có đợt dịch động vật dịch hạch ở quần thể loài gặm nhấm gần khu dân cư, nguyên tắc kiểm soát môi trường nào sau đây là bắt buộc để tránh làm tăng nguy cơ lây sang người?",
+   "o": [
+    "Mọi nỗ lực giảm số lượng loài gặm nhấm đều phải được đi trước bởi việc triệt tiêu bọ chét bằng thuốc diệt côn trùng",
+    "Tiêu diệt chuột trước rồi mới xử lý bọ chét",
+    "Chỉ tiêm vắc-xin toàn tế bào cho chuột",
+    "Không cần kiểm soát bọ chét vì người chỉ lây qua đường tiêu hóa"
+   ],
+   "a": 0,
+   "e": "Nếu diệt chuột trước khi diệt bọ chét, bọ chét sẽ rời xác chuột chết tìm vật chủ mới là con người; do đó mọi nỗ lực giảm số lượng gặm nhấm phải đi trước bởi triệt tiêu bọ chét.",
+   "ev": "Bất kỳ nỗ lực nào nhằm giảm số lượng loài gặm nhấm đều phải được đi trước bởi việc triệt tiêu bọ chét để làm giảm sự di cư của bọ chét nhiễm bệnh sang các vật chủ là con người."
+  },
+  {
+   "q": "Theo hướng dẫn của WHO tại các cơ sở thiếu xét nghiệm khẳng định, phương pháp nào bằng xét nghiệm chẩn đoán nhanh kháng nguyên F1 (F1RDT) giúp loại trừ chẩn đoán dịch hạch ở một bệnh nhân nghi ngờ có triệu chứng?",
+   "o": [
+    "Hai xét nghiệm F1RDT âm tính trên 2 mẫu bệnh phẩm lâm sàng thu thập cách nhau 24 giờ",
+    "Một xét nghiệm F1RDT âm tính đơn lẻ trên mẫu nước tiểu",
+    "Phản ứng ngưng kết hồng cầu âm tính vào ngày đầu tiên",
+    "Nhuộm Gram đờm không thấy bạch cầu"
+   ],
+   "a": 0,
+   "e": "Theo Bảng 176-1, khi không thể thực hiện xét nghiệm khẳng định, 2 xét nghiệm kháng nguyên nhanh tìm kháng nguyên F1 âm tính trên 2 mẫu bệnh phẩm lâm sàng thu thập cách nhau 24 giờ giúp loại trừ chẩn đoán dịch hạch.",
+   "ev": "Khi không thể thực hiện xét nghiệm khẳng định, 2 xét nghiệm kháng nguyên nhanh tìm kháng nguyên F1 âm tính trên 2 mẫu bệnh phẩm lâm sàng được thu thập cách nhau 24 giờ"
+  },
+  {
+   "q": "Một bệnh nhân mắc bệnh ứ sắt (hemochromatosis) đang được điều trị bằng thuốc thải sắt desferrioxamine nhập viện vì sốt cao và sốc nhiễm khuẩn sau khi ăn món lòng lợn chế biến chưa kỹ. Yếu tố nào làm tăng đột biến nguy cơ nhiễm khuẩn huyết do Yersinia enterocolitica ở bệnh nhân này?",
+   "o": [
+    "Desferrioxamine kích thích ruột non hấp thu toàn bộ độc tố Shiga",
+    "Y. enterocolitica chỉ sống được khi nồng độ canxi huyết thanh giảm thấp",
+    "Desferrioxamine cung cấp nguồn sắt cho Yersinia sử dụng và ức chế chức năng bạch cầu trung tính",
+    "Thuốc thải sắt làm Y. enterocolitica sản sinh kháng nguyên F1"
+   ],
+   "a": 2,
+   "e": "Sử dụng thuốc thải sắt như desferrioxamine cung cấp sắt mà Yersinia có thể tiếp cận và ức chế chức năng bạch cầu trung tính, dẫn đến nhiễm khuẩn huyết do Yersinia ở bệnh nhân quá tải sắt.",
+   "ev": "Việc sử dụng các thuốc thải sắt như desferrioxamine, vốn cung cấp sắt mà Yersinia có thể tiếp cận được (và có tác dụng ức chế chức năng của bạch cầu trung tính), có thể dẫn đến nhiễm khuẩn huyết do Yersinia ở những bệnh nhân bị quá tải sắt"
+  },
+  {
+   "q": "Đặc tính sinh học nào giải thích vì sao Yersinia enterocolitica có thể gây nhiễm khuẩn huyết tử vong liên quan đến truyền khối hồng cầu đã lưu trữ >20 ngày?",
+   "o": [
+    "Khả năng tạo nha bào chịu nhiệt trong quá trình tiệt trùng",
+    "Tính ưa lạnh (psychrotrophy), cho phép vi khuẩn nhân lên đến số lượng rất cao trong túi máu ở nhiệt độ ≤4°C",
+    "Khả năng di động mạnh ở nhiệt độ 37°C xuyên qua thành túi máu",
+    "Sự kháng hoàn toàn với mọi tia cực tím"
+   ],
+   "a": 1,
+   "e": "Nhiễm khuẩn huyết liên quan truyền máu do Y. enterocolitica gắn liền với tính ưa lạnh (psychrotrophy), cho phép lượng nhỏ vi khuẩn nhân lên rất cao trong túi máu lưu trữ >20 ngày ở nhiệt độ ≤4°C.",
+   "ev": "Hiện tượng bất thường của nhiễm khuẩn huyết liên quan đến truyền máu gắn liền với khả năng nhân lên của Y. enterocolitica ở nhiệt độ tủ lạnh (tính ưa lạnh - psychrotrophy). Điển hình là đơn vị máu truyền đã được lưu trữ trong >20 ngày, và người ta tin rằng một số lượng nhỏ vi khuẩn Yersinia từ một người hiến máu có vẻ khỏe mạnh với tình trạng vãng khuẩn huyết dưới lâm sàng đã được nhân lên đến số lượng rất cao do sự phát triển bên trong túi máu ở nhiệt độ ≤4°C"
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c176_04",
+   "q": "Tiêu bản phết máu ngoại vi nhuộm Wright ở bệnh nhân sốc nhiễm khuẩn tử vong cho thấy hình thái vi khuẩn bắt màu nhuộm lưỡng cực hình 'ghim băng cài đóng kín' đặc trưng. Hình ảnh vi khuẩn xuất hiện trực tiếp trên phết máu ngoại vi này có ý nghĩa tiên lượng gì và người tiếp xúc gần (<2 m) với bệnh nhân thể phổi cần được dự phòng trong bao nhiêu ngày?",
+   "o": [
+    "Phản ánh mật độ vi khuẩn lưu hành rất cao và tiên lượng xấu; người tiếp xúc gần cần dự phòng kháng sinh trong 7 ngày",
+    "Cho thấy bệnh đang ở giai đoạn hồi phục; không cần dự phòng người tiếp xúc gần",
+    "Chứng tỏ đây là chủng Y. enterocolitica vô hại; dự phòng 1 ngày bằng amoxicillin",
+    "Chỉ gặp trong thể hạch nhẹ ngoại trú; dự phòng 21 ngày bằng penicillin"
+   ],
+   "a": 0,
+   "e": "Nhìn thấy trực khuẩn lưỡng cực Y. pestis trên phết máu ngoại vi trực tiếp phản ánh số lượng vi khuẩn lưu hành rất cao và tiên lượng xấu; người tiếp xúc gần (<2 m) với dịch hạch thể phổi chưa điều trị cần dự phòng kháng khuẩn 7 ngày.",
+   "ev": "Những vi khuẩn này thậm chí có thể nhìn thấy trên tiêu bản phết máu trực tiếp trong dịch hạch thể nhiễm khuẩn huyết (Hình 176-4); phát hiện này cho thấy số lượng vi khuẩn lưu hành rất cao và tiên lượng xấu. ... Điều trị dự phòng bằng thuốc kháng khuẩn sau phơi nhiễm kéo dài 7 ngày được khuyến cáo sau khi tiếp xúc trong hộ gia đình, bệnh viện hoặc các tiếp xúc gần khác với những người mắc dịch hạch thể phổi chưa được điều trị. (Tiếp xúc gần được định nghĩa là tiếp xúc với bệnh nhân ở khoảng cách <2 m)."
+  }
+ ]
+}

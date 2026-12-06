@@ -1,0 +1,102 @@
+{
+ "ch": 326,
+ "section": 9,
+ "title_vi": "Các bệnh lý cầu thận (Glomerular Diseases)",
+ "title_en": "Glomerular Diseases",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được tổng số búi mao mạch cầu thận và thể tích dịch lọc huyết tương mỗi ngày.",
+  "Hiểu xét nghiệm streptozyme trong viêm cầu thận sau nhiễm liên cầu, tiên lượng lupus nhóm IV-S/IV-G, điều trị FSGS và tỷ lệ bệnh thận đái tháo đường."
+ ],
+ "read": [
+  {
+   "t": "Hai quả thận chứa gần 1,8 triệu búi mao mạch cầu thận, lọc 120–180 L/ngày nước huyết tương."
+  },
+  {
+   "t": "Trong viêm cầu thận sau nhiễm liên cầu, cấy vi khuẩn chỉ dương tính ~25% nhưng streptozyme dương tính ở 80–95%. Điều trị xơ cầu thận ổ cục bộ (FSGS) nên bao gồm thuốc ức chế hệ renin-angiotensin và SGLT2i."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tổng số búi mao mạch cầu thận và thể tích dịch lọc huyết tương mỗi ngày của hai thận?",
+   "a": "Gần 1,8 triệu búi mao mạch cầu thận, lọc 120–180 L/ngày."
+  },
+  {
+   "q": "Tỷ lệ dương tính của cấy vi khuẩn so với xét nghiệm streptozyme trong viêm cầu thận sau nhiễm liên cầu?",
+   "a": "Cấy vi khuẩn dương tính không hằng định (~25%), trong khi streptozyme dương tính ở 80–95% bệnh nhân."
+  },
+  {
+   "q": "Hai nhóm thuốc nền tảng bảo vệ thận được khuyến cáo trong điều trị FSGS?",
+   "a": "Thuốc ức chế hệ renin-angiotensin (RASi) và thuốc ức chế SGLT2 (SGLT2i)."
+  },
+  {
+   "q": "Nhóm tổn thương nào trong viêm thận lupus có tiên lượng thận xấu nhất nếu không điều trị?",
+   "a": "Nhóm IV (đặc biệt nhóm IV-S xấu hơn nhóm IV-G)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Hai quả thận của người bình thường chứa gần 1,8 triệu búi mao mạch cầu thận và lọc khoảng bao nhiêu lít huyết tương mỗi ngày?",
+   "o": [
+    "120–180 L/ngày",
+    "10–20 L/ngày",
+    "40–60 L/ngày",
+    "500–700 L/ngày"
+   ],
+   "a": 0,
+   "e": "Các mao mạch cầu thận lọc 120–180 L/ngày nước huyết tương.",
+   "ev": "Các mao mạch cầu thận lọc 120–180 L/ngày (120–180 L/d) nước huyết tương"
+  },
+  {
+   "q": "Trong viêm cầu thận sau nhiễm liên cầu, xét nghiệm streptozyme cho kết quả dương tính ở khoảng bao nhiêu phần trăm bệnh nhân?",
+   "o": [
+    "25%",
+    "10–15%",
+    "80–95%",
+    "100% ở mọi thể bệnh thận"
+   ],
+   "a": 2,
+   "e": "Cấy vi khuẩn chỉ dương tính ~25%, nhưng xét nghiệm streptozyme dương tính ở 80–95% bệnh nhân.",
+   "ev": "Cấy vi khuẩn tìm nhiễm trùng liên cầu cho kết quả dương tính không hằng định (~25%) nhưng xét nghiệm streptozyme dương tính ở 80–95% bệnh nhân"
+  },
+  {
+   "q": "Điều trị bảo vệ thận cho bệnh nhân xơ cầu thận ổ cục bộ (FSGS) nên bao gồm bộ đôi thuốc nào?",
+   "o": [
+    "Thuốc ức chế hệ renin-angiotensin và thuốc ức chế SGLT2 (SGLT2i)",
+    "Kháng sinh aminoglycoside và NSAIDs",
+    "Lợi tiểu quai liều cao đơn độc",
+    "Vitamin C và canxi uống"
+   ],
+   "a": 0,
+   "e": "Ức chế RAS và SGLT2i giúp giảm áp lực nội cầu thận và giảm protein niệu trong FSGS.",
+   "ev": "Điều trị cho bệnh nhân FSGS nên bao gồm các thuốc ức chế hệ renin-angiotensin và SGLT2i."
+  },
+  {
+   "q": "Trong phân loại viêm thận lupus tăng sinh lan tỏa nhóm IV không được điều trị, phân nhóm nào có tiên lượng thận xấu hơn?",
+   "o": [
+    "Nhóm II",
+    "Nhóm IV-G xấu hơn nhóm IV-S",
+    "Nhóm I",
+    "Nhóm IV-S xấu hơn nhóm IV-G"
+   ],
+   "a": 3,
+   "e": "Nhóm IV có tiên lượng thận xấu nhất nếu không điều trị, trong đó nhóm IV-S (từng phần) xấu hơn nhóm IV-G (toàn bộ).",
+   "ev": "tổn thương tiến triển mạnh này có tiên lượng thận xấu nhất, trong đó nhóm IV-S xấu hơn nhóm IV-G."
+  },
+  {
+   "q": "Các nghiên cứu đương đại ghi nhận có tới bao nhiêu phần trăm bệnh nhân đái tháo đường týp 2 có bệnh thận mạn tính (dù có thể không có albumin niệu điển hình)?",
+   "o": [
+    "Chỉ 1% bệnh nhân đái tháo đường týp 2",
+    "Có tới 50% bệnh nhân đái tháo đường týp 2 (và 24% týp 1)",
+    "95% bệnh nhân đái tháo đường týp 1",
+    "0% nếu đường huyết lúc đói bình thường"
+   ],
+   "a": 1,
+   "e": "Có tới 24% bệnh nhân ĐTĐ týp 1 và 50% bệnh nhân ĐTĐ týp 2 có CKD.",
+   "ev": "có tới 24% bệnh nhân đái tháo đường týp 1 và 50% bệnh nhân đái tháo đường týp 2 có bệnh thận mạn tính"
+  }
+ ],
+ "imgq": []
+}

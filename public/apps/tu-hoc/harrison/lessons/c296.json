@@ -1,0 +1,98 @@
+{
+ "ch": 296,
+ "section": 7,
+ "title_vi": "Rối loạn chức năng hô hấp",
+ "title_en": "Disturbances of Respiratory Function",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Diễn giải PaCO2 trong đánh giá tăng thông khí và giảm thông khí phế nang.",
+  "Hiểu khoảng giá trị bình thường của các thông số chức năng phổi (85–115% giá trị dự đoán) và tính đồng biến của thể tích phổi."
+ ],
+ "read": [
+  {
+   "t": "Hai chức năng chính của hệ hô hấp là cung cấp oxy và thải trừ CO2. Nếu PaCO2 giảm thấp hơn nhiều so với 40 mmHg là tăng thông khí phế nang; nếu PaCO2 vượt quá 40 mmHg là giảm thông khí phế nang."
+  },
+  {
+   "t": "Khoảng 85–115% giá trị dự đoán thường được xem là bình thường cho hầu hết thước đo chức năng phổi, và ở người khỏe mạnh các thể tích phổi đồng biến theo tỷ lệ cùng nhau."
+  }
+ ],
+ "points": [
+  {
+   "q": "Cách phân biệt tăng thông khí phế nang và giảm thông khí phế nang dựa vào PaCO2?",
+   "a": "PaCO2 giảm thấp hơn nhiều so với 40 mmHg là tăng thông khí phế nang; PaCO2 >40 mmHg là giảm thông khí phế nang."
+  },
+  {
+   "q": "Khoảng giá trị phần trăm dự đoán thường được coi là bình thường trong thăm dò chức năng phổi?",
+   "a": "85–115% giá trị dự đoán."
+  },
+  {
+   "q": "Tính đồng biến của các thể tích phổi ở người khỏe mạnh có 'TLC lớn bình thường' (ví dụ 110% dự đoán)?",
+   "a": "Tất cả các thể tích phổi khác và giá trị hô hấp ký cũng sẽ xấp xỉ 110% giá trị dự đoán tương ứng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khi đo khí máu động mạch thấy PaCO2 vượt quá 40 mmHg, tình trạng thông khí phế nang được xác định là gì?",
+   "o": [
+    "Tăng thông khí phế nang",
+    "Giảm thông khí phế nang",
+    "Kiềm hô hấp bù trừ hoàn toàn",
+    "Thông khí phế nang bình thường"
+   ],
+   "a": 1,
+   "e": "PaCO2 >40 mmHg phản ánh tình trạng giảm thông khí phế nang (không thải trừ đủ CO2).",
+   "ev": "nếu Paco2 vượt quá 40 mmHg, thì có tình trạng giảm thông khí phế nang."
+  },
+  {
+   "q": "Đối với hầu hết các thước đo chức năng phổi, khoảng giá trị phần trăm so với giá trị dự đoán nào được xem là bình thường?",
+   "o": [
+    "60–75%",
+    "40–60%",
+    "85–115%",
+    "120–150%"
+   ],
+   "a": 2,
+   "e": "85–115% giá trị dự đoán có thể là bình thường cho hầu hết các thước đo chức năng phổi.",
+   "ev": "Đối với hầu hết các thước đo chức năng phổi, 85–115% giá trị dự đoán có thể là bình thường"
+  },
+  {
+   "q": "Nếu một người khỏe mạnh có tổng dung tích phổi (TLC) đạt 110% giá trị dự đoán ('to lớn bình thường'), các thể tích phổi khác sẽ có xu hướng như thế nào?",
+   "o": [
+    "Đồng biến theo tỷ lệ, đều xấp xỉ 110% giá trị dự đoán",
+    "Giảm xuống còn 70% giá trị dự đoán",
+    "Không liên quan gì đến TLC",
+    "Tăng vọt lên 200%"
+   ],
+   "a": 0,
+   "e": "Ở trạng thái khỏe mạnh, các thể tích phổi khác nhau có xu hướng đồng biến theo tỷ lệ cùng nhau.",
+   "ev": "nếu một người là \"to lớn bình thường\" (normal big) với TLC bằng 110% giá trị dự đoán, thì tất cả các thể tích phổi khác và các giá trị hô hấp ký cũng sẽ xấp xỉ 110%"
+  },
+  {
+   "q": "Trong tình trạng bẫy khí nặng làm thể tích khí cặn (RV) tăng cao trên nền TLC thấp, FVC và FEV1 bị giảm được ví như điều gì?",
+   "o": [
+    "Kết quả của tăng thông khí phế nang",
+    "Dấu hiệu đặc hiệu của liệt cơ hoành",
+    "Bằng chứng của shunt phải-trái trong tim",
+    "Những 'kẻ vô tội qua đường' (innocent bystanders) bị kẹt giữa TLC thấp và RV tăng cao"
+   ],
+   "a": 3,
+   "e": "Khi kẹt giữa TLC thấp và RV tăng cao, FVC và FEV1 giảm như hệ quả gián tiếp ('innocent bystanders').",
+   "ev": "Bị kẹt giữa TLC thấp và RV tăng cao, FVC và thể tích thở ra gắng sức trong 1 giây (FEV1) bị giảm như những \"kẻ vô tội qua đường\""
+  },
+  {
+   "q": "Hai chức năng trao đổi khí nền tảng của hệ hô hấp là gì?",
+   "o": [
+    "Cung cấp oxy cho máu và thải trừ carbon dioxide",
+    "Tổng hợp albumin và dự trữ glycogen",
+    "Lọc nitơ urê và điều hòa kali",
+    "Sản xuất erythropoietin và tiểu cầu"
+   ],
+   "a": 0,
+   "e": "Hệ hô hấp thực hiện cung cấp O2 cho máu và thải trừ CO2 qua màng phế nang-mao mạch.",
+   "ev": "cung cấp oxy cho máu và thải trừ carbon dioxide"
+  }
+ ],
+ "imgq": []
+}

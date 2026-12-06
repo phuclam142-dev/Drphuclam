@@ -1,0 +1,102 @@
+{
+ "ch": 56,
+ "section": 2,
+ "title_vi": "Rối loạn dịch và điện giải",
+ "title_en": "Fluid and Electrolyte Disturbances",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm vững phân bố nước, natri và kali trong các khoang cơ thể và vai trò chủ đạo của thận trong cân bằng kali.",
+  "Nhận diện yếu tố nguy cơ gây hội chứng hủy myelin thẩm thấu (ODS) khi điều chỉnh hạ natri máu và nguy cơ điều chỉnh quá mức khi dùng vaptan."
+ ],
+ "read": [
+  {
+   "t": "Nước chiếm ~50% trọng lượng cơ thể ở phụ nữ và 60% ở nam giới, phân bố thành 55–75% ở dịch nội bào (ICF) và 25–45% ở dịch ngoại bào (ECF). Có tới 85–90% lượng Na+ cơ thể nằm trong dịch ngoại bào nên thể tích dịch ngoại bào (ECFV) phụ thuộc vào lượng Na+ toàn cơ thể. Trong xuất huyết nặng hoặc thiếu máu cần truyền khối hồng cầu nhưng không làm hematocrit vượt quá 35%. Ở trạng thái ổn định, toàn bộ kali ăn vào hàng ngày được bài tiết ~90% qua nước tiểu và 10% qua phân."
+  },
+  {
+   "t": "Tiếp cận hạ natri máu cần tập trung vào nguyên nhân căn bản và khai thác tiền sử dùng thuốc chi tiết. Cần đặc biệt thận trọng ở bệnh nhân chứng cuồng uống bia vì nguy cơ rất cao phát triển hội chứng hủy myelin thẩm thấu (ODS) do hạ kali máu phối hợp, nghiện rượu, suy dinh dưỡng và dễ điều chỉnh quá mức Na+ huyết tương. Ngoài ra, khoảng 10% bệnh nhân điều trị bằng các thuốc vaptan sẽ bị điều chỉnh quá mức, và nguy cơ này tăng lên nếu không nới lỏng lượng nước uống vào."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ tổng lượng nước cơ thể và phân bố giữa dịch nội bào (ICF) với dịch ngoại bào (ECF) là bao nhiêu?",
+   "a": "Nước chiếm ~50% trọng lượng cơ thể ở nữ và 60% ở nam; 55–75% nằm trong ICF và 25–45% nằm trong ECF, với 85–90% Na+ cơ thể ở dịch ngoại bào."
+  },
+  {
+   "q": "Tại sao bệnh nhân chứng cuồng uống bia có nguy cơ rất cao bị hội chứng hủy myelin thẩm thấu (ODS)?",
+   "a": "Do có hạ kali máu phối hợp, nghiện rượu, suy dinh dưỡng và nguy cơ cao điều chỉnh quá mức nồng độ Na+ huyết tương."
+  },
+  {
+   "q": "Tỷ lệ điều chỉnh quá mức natri máu ở bệnh nhân dùng vaptan và lưu ý về lượng nước uống là gì?",
+   "a": "Khoảng 10% bệnh nhân điều trị bằng các vaptan bị điều chỉnh quá mức, và nguy cơ này tăng lên nếu lượng nước uống vào không được nới lỏng."
+  },
+  {
+   "q": "Cơ quan nào đóng vai trò chi phối cân bằng nội môi kali ở người khỏe mạnh trạng thái ổn định?",
+   "a": "Thận đóng vai trò chi phối vì toàn bộ lượng kali ăn vào hàng ngày được bài tiết ~90% qua nước tiểu và chỉ 10% qua phân."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tổng lượng nước cơ thể chiếm khoảng bao nhiêu phần trăm trọng lượng cơ thể ở phụ nữ và nam giới?",
+   "o": [
+    "~40% ở phụ nữ và 50% ở nam giới",
+    "~70% ở cả hai giới",
+    "~60% ở phụ nữ và 75% ở nam giới",
+    "~50% ở phụ nữ và 60% ở nam giới"
+   ],
+   "a": 3,
+   "e": "Nước chiếm ~50% trọng lượng cơ thể ở phụ nữ và 60% ở nam giới.",
+   "ev": "Nước là thành phần phong phú nhất trong cơ thể, chiếm ~50% trọng lượng cơ thể ở phụ nữ và 60% ở nam giới."
+  },
+  {
+   "q": "Trong trạng thái ổn định ở người khỏe mạnh, lượng kali ăn vào hàng ngày được bài tiết qua đường nào là chủ yếu?",
+   "o": [
+    "~90% qua nước tiểu và 10% qua phân",
+    "~50% qua nước tiểu và 50% qua phân",
+    "~90% qua phân và 10% qua nước tiểu",
+    "~95% qua mồ hôi"
+   ],
+   "a": 0,
+   "e": "Khoảng 90% kali ăn vào được bài tiết qua nước tiểu và 10% qua phân, nên thận giữ vai trò chi phối cân bằng kali.",
+   "ev": "Ở một người khỏe mạnh ở trạng thái ổn định, toàn bộ lượng kali ăn vào hàng ngày đều được bài tiết, ~90% qua nước tiểu và 10% qua phân; do đó, thận đóng vai trò chi phối trong cân bằng nội môi kali."
+  },
+  {
+   "q": "Khi truyền khối hồng cầu cho bệnh nhân xuất huyết nặng hoặc thiếu máu, không nên làm tăng hematocrit vượt quá ngưỡng nào?",
+   "o": [
+    "35%",
+    "30%",
+    "25%",
+    "45%"
+   ],
+   "a": 0,
+   "e": "Bệnh nhân xuất huyết nặng hoặc thiếu máu được truyền khối hồng cầu không làm tăng hematocrit vượt quá 35%.",
+   "ev": "Những bệnh nhân bị xuất huyết nặng hoặc thiếu máu nên được truyền khối hồng cầu, mà không làm tăng hematocrit vượt quá 35%."
+  },
+  {
+   "q": "Khoảng bao nhiêu phần trăm bệnh nhân điều trị hạ natri máu bằng các vaptan bị điều chỉnh quá mức?",
+   "o": [
+    "~1%",
+    "~10%",
+    "~35%",
+    "~50%"
+   ],
+   "a": 1,
+   "e": "Khoảng 10% bệnh nhân dùng vaptan bị điều chỉnh quá mức, và nguy cơ tăng lên nếu không nới lỏng lượng nước uống vào.",
+   "ev": "Khoảng 10% bệnh nhân được điều trị bằng các vaptan sẽ bị điều chỉnh quá mức; nguy cơ tăng lên nếu lượng nước uống vào không được nới lỏng."
+  },
+  {
+   "q": "Nhóm bệnh nhân nào được nhấn mạnh có nguy cơ rất cao phát triển ODS khi điều trị hạ natri máu?",
+   "o": [
+    "Bệnh nhân hội chứng Gilbert",
+    "Bệnh nhân viêm bàng quang kẽ",
+    "Bệnh nhân mắc chứng cuồng uống bia",
+    "Bệnh nhân sỏi ống mật chủ"
+   ],
+   "a": 2,
+   "e": "Bệnh nhân mắc chứng cuồng uống bia có nguy cơ rất cao phát triển ODS do hạ kali máu phối hợp, nghiện rượu, suy dinh dưỡng và nguy cơ cao điều chỉnh quá mức Na+ huyết tương.",
+   "ev": "Đáng chú ý, bệnh nhân mắc chứng cuồng uống bia có nguy cơ rất cao phát triển ODS, do hạ kali máu phối hợp, nghiện rượu, suy dinh dưỡng, và nguy cơ cao điều chỉnh quá mức nồng độ Na+ huyết tương."
+  }
+ ],
+ "imgq": []
+}

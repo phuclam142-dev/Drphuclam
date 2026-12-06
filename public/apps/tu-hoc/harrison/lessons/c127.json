@@ -1,0 +1,102 @@
+{
+ "ch": 127,
+ "section": 5,
+ "title_vi": "Tiếp cận bệnh nhân sốt nhiễm trùng nặng cấp tính",
+ "title_en": "Approach to the Acutely Ill Infected Febrile Patient",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận diện các hội chứng nhiễm trùng cấp cứu đe dọa tính mạng cần can thiệp phẫu thuật hoặc kháng sinh khẩn cấp (viêm cân hoại tử, hoại tử cơ do clostridium, dịch hạch thể phổi).",
+  "Nắm được nguyên tắc lựa chọn kháng sinh tối ưu khi có chủng nhạy cảm beta-lactam so với vancomycin, tỷ lệ tử vong khi có hạ huyết áp/nhiễm khuẩn huyết và lịch tiêm vắc-xin não mô cầu liên hợp."
+ ],
+ "read": [
+  {
+   "t": "Ở bệnh nhân sốt có bệnh cảnh cấp tính nặng, việc đánh giá và xử trí thỏa đáng ngay từ tiếp cận ban đầu là tối quan trọng để tránh bỏ lỡ cơ hội thay đổi kết cục bất lợi. Trong các nhiễm trùng hoại tử nặng như viêm cân hoại tử và hoại tử cơ do clostridium, can thiệp phẫu thuật nhanh chóng thậm chí quan trọng hơn các biện pháp chẩn đoán hoặc điều trị khác; nếu không điều trị, vùng da bên trên có thể xuất hiện các mảng màu xanh xám sau 36 giờ, bóng nước và hoại tử da sau 3–5 ngày. Dịch hạch thể phổi cũng tiến triển rất nhanh và gây tử vong nếu không được điều trị."
+  },
+  {
+   "t": "Tỷ lệ tử vong ở các bệnh cảnh nhiễm trùng cấp tính nặng có thể lên tới 35–60%, đặc biệt khi bệnh nhân biểu hiện hạ huyết áp và nhiễm khuẩn huyết. Về điều trị kháng sinh đặc hiệu, nếu phân lập được chủng nhạy cảm với penicillin (4 mU mỗi 4 giờ) hoặc oxacillin (2 g mỗi 4 giờ), các thuốc này ưu việt hơn vancomycin. Về dự phòng, vắc-xin liên hợp não mô cầu bảo vệ chống lại các nhóm huyết thanh A, C, Y và W135, được khuyến cáo cho trẻ 11–12 tuổi kèm liều nhắc lại lúc 16 tuổi và cho các nhóm nguy cơ cao khác."
+  }
+ ],
+ "points": [
+  {
+   "q": "Trong viêm cân hoại tử và hoại tử cơ do clostridium, biện pháp xử trí nào giữ vai trò quan trọng nhất?",
+   "a": "Can thiệp phẫu thuật nhanh chóng quan trọng hơn các biện pháp chẩn đoán hoặc điều trị khác."
+  },
+  {
+   "q": "Diễn tiến tổn thương da theo thời gian trong nhiễm trùng mô mềm nặng không được điều trị như thế nào?",
+   "a": "Vùng da bên trên xuất hiện các mảng màu xanh xám sau 36 giờ, và các bóng nước cùng hoại tử da phát triển sau 3–5 ngày."
+  },
+  {
+   "q": "Khi phân lập được chủng vi khuẩn nhạy cảm với penicillin hoặc oxacillin, lựa chọn kháng sinh so với vancomycin như thế nào?",
+   "a": "Penicillin (4 mU mỗi 4 giờ) hoặc oxacillin (2 g mỗi 4 giờ) ưu việt hơn vancomycin."
+  },
+  {
+   "q": "Đối tượng và nhóm huyết thanh bảo vệ của vắc-xin liên hợp não mô cầu theo khuyến cáo là gì?",
+   "a": "Bảo vệ chống lại các nhóm huyết thanh A, C, Y và W135; khuyến cáo cho trẻ 11–12 tuổi kèm liều nhắc lại lúc 16 tuổi và cho các bệnh nhân nguy cơ cao khác."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đối với các nhiễm trùng như viêm cân hoại tử và hoại tử cơ do clostridium, biện pháp nào quan trọng hơn các biện pháp chẩn đoán hoặc điều trị khác?",
+   "o": [
+    "Chờ kết quả cấy máu 48 giờ trước khi xử trí",
+    "Chụp cộng hưởng từ toàn thân trì hoãn",
+    "Truyền globulin miễn dịch tĩnh mạch đơn thuần",
+    "Can thiệp phẫu thuật nhanh chóng"
+   ],
+   "a": 3,
+   "e": "Đối với viêm cân hoại tử và hoại tử cơ do clostridium, can thiệp phẫu thuật nhanh chóng quan trọng hơn các biện pháp chẩn đoán hoặc điều trị khác.",
+   "ev": "Đối với các nhiễm trùng như viêm cân hoại tử và hoại tử cơ do clostridium, can thiệp phẫu thuật nhanh chóng quan trọng hơn các biện pháp chẩn đoán hoặc điều trị khác."
+  },
+  {
+   "q": "Nếu phân lập được chủng vi khuẩn nhạy cảm với penicillin hoặc oxacillin, phác đồ nào ưu việt hơn vancomycin?",
+   "o": [
+    "Penicillin 4 mU q4h hoặc oxacillin 2 g q4h",
+    "Penicillin 1 mU q12h hoặc oxacillin 500 mg q8h",
+    "Tiếp tục vancomycin vì phổ rộng hơn",
+    "Chuyển sang kháng sinh đường uống ngay lập tức"
+   ],
+   "a": 0,
+   "e": "Nếu phân lập được chủng nhạy cảm với penicillin hoặc oxacillin, các thuốc này ưu việt hơn vancomycin với liều penicillin 4 mU q4h hoặc oxacillin 2 g q4h.",
+   "ev": "Nếu phân lập được chủng nhạy cảm với penicillin hoặc oxacillin, các thuốc này ưu việt hơn vancomycin (penicillin, 4 mU q4h; hoặc oxacillin, 2 g q4h)."
+  },
+  {
+   "q": "Trong bệnh cảnh nhiễm trùng cấp tính nặng, đặc biệt khi có hạ huyết áp và nhiễm khuẩn huyết, tỷ lệ tử vong có thể lên tới mức nào?",
+   "o": [
+    "5–10%",
+    "15–20%",
+    "35–60%",
+    "80–95%"
+   ],
+   "a": 2,
+   "e": "Tỷ lệ tử vong có thể lên tới 35–60%, đặc biệt khi bệnh nhân biểu hiện với hạ huyết áp và nhiễm khuẩn huyết.",
+   "ev": "Tỷ lệ tử vong có thể lên tới 35–60%, đặc biệt khi bệnh nhân biểu hiện với hạ huyết áp và nhiễm khuẩn huyết."
+  },
+  {
+   "q": "Vắc-xin liên hợp não mô cầu bảo vệ chống lại các nhóm huyết thanh A, C, Y và W135 được khuyến cáo tiêm cho trẻ ở độ tuổi nào?",
+   "o": [
+    "11–12 tuổi kèm một liều nhắc lại lúc 16 tuổi",
+    "2–4 tuổi kèm nhắc lại lúc 6 tuổi",
+    "Chỉ tiêm cho người trên 65 tuổi",
+    "6–9 tháng tuổi kèm nhắc lại lúc 12 tháng"
+   ],
+   "a": 0,
+   "e": "Vắc-xin liên hợp não mô cầu bảo vệ chống lại nhóm huyết thanh A, C, Y, W135 và được khuyến cáo cho trẻ 11–12 tuổi kèm một liều nhắc lại lúc 16 tuổi.",
+   "ev": "Các vắc-xin liên hợp não mô cầu có tác dụng bảo vệ chống lại các nhóm huyết thanh A, C, Y và W135 và được khuyến cáo cho trẻ 11–12 tuổi kèm một liều nhắc lại lúc 16 tuổi, và cho các bệnh nhân có nguy cơ cao khác."
+  },
+  {
+   "q": "Trong nhiễm trùng mô mềm nặng không được điều trị, các mảng màu xanh xám và bóng nước/hoại tử da lần lượt xuất hiện sau khoảng thời gian nào?",
+   "o": [
+    "Mảng xanh xám sau 6 giờ; bóng nước và hoại tử sau 12 giờ",
+    "Mảng xanh xám sau 36 giờ; bóng nước và hoại tử da sau 3–5 ngày",
+    "Mảng xanh xám sau 7 ngày; bóng nước sau 14 ngày",
+    "Mảng xanh xám sau 2 giờ; bóng nước sau 24 giờ"
+   ],
+   "a": 1,
+   "e": "Khi không được điều trị, vùng da bên trên xuất hiện mảng màu xanh xám sau 36 giờ, và bóng nước cùng hoại tử da phát triển sau 3–5 ngày.",
+   "ev": "Trong nhiễm trùng không được điều trị, vùng da bên trên xuất hiện các mảng màu xanh xám sau 36 giờ, và các bóng nước cùng hoại tử da phát triển sau 3–5 ng"
+  }
+ ],
+ "imgq": []
+}

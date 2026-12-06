@@ -1,0 +1,98 @@
+{
+ "ch": 319,
+ "section": 9,
+ "title_vi": "Tiếp cận bệnh nhân có bệnh thận hoặc bệnh đường tiết niệu",
+ "title_en": "Approach to the Patient with Renal Disease or Urinary Tract Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt tiếp cận lâm sàng các nhóm nguyên nhân trước thận, tại thận và sau thận.",
+  "Nhận diện bộ ba đặc trưng của hội chứng thận hư và phân biệt lắng đọng C3 trong PIGN với IgAN."
+ ],
+ "read": [
+  {
+   "t": "Đánh giá bệnh thận cần có định hướng lâm sàng rõ ràng thay vì làm xét nghiệm ngẫu nhiên hàng loạt. Chẩn đoán sớm ở các thể phá hủy tiến triển nhanh giúp bảo tồn chức năng thận kịp thời."
+  },
+  {
+   "t": "Hội chứng thận hư xác định bởi phù, giảm albumin máu (<3,5 g/dL) và protein niệu ngưỡng thận hư. Khi >50% cầu thận bị ảnh hưởng lan tỏa, quá trình phá hủy nặng thường dẫn tới xơ hóa cầu thận toàn bộ."
+  }
+ ],
+ "points": [
+  {
+   "q": "Ba đặc điểm xác định của hội chứng thận hư (Nephrotic Syndrome)?",
+   "a": "Phù, giảm albumin máu (<3,5 g/dL) và protein niệu nhiều (kèm tăng lipid máu)."
+  },
+  {
+   "q": "Điểm khác biệt về bổ thể huyết thanh giữa viêm cầu thận sau nhiễm trùng (PIGN) và bệnh thận IgA (IgAN)?",
+   "a": "Cả hai đều có lắng đọng C3 tại cầu thận, nhưng chỉ PIGN mới liên quan đến nồng độ bổ thể thấp trong máu."
+  },
+  {
+   "q": "Ngưỡng tổn thương cầu thận lan tỏa nào thường dẫn đến xơ hóa cầu thận toàn bộ?",
+   "a": "Khi >50% số cầu thận bị ảnh hưởng (tổn thương lan tỏa)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đặc điểm xét nghiệm nào giúp phân biệt viêm cầu thận sau nhiễm trùng (PIGN) với bệnh thận IgA (IgAN) khi sinh thiết đều có lắng đọng C3?",
+   "o": [
+    "Nồng độ bổ thể máu tăng rất cao ở PIGN",
+    "Nồng độ bổ thể trong máu giảm thấp ở PIGN",
+    "IgAN luôn có giảm albumin máu <1,5 g/dL",
+    "PIGN không bao giờ có hồng cầu niệu"
+   ],
+   "a": 1,
+   "e": "Mặc dù C3 lắng đọng ở cả PIGN và IgAN, chỉ có PIGN mới đi kèm hạ bổ thể máu.",
+   "ev": "Mặc dù bổ thể C3 lắng đọng ở cả PIGN và IgAN, nhưng chỉ có PIGN mới liên quan đến nồng độ bổ thể thấp trong máu."
+  },
+  {
+   "q": "Hội chứng thận hư (Nephrotic Syndrome) được xác định bởi ba đặc điểm cốt lõi nào?",
+   "o": [
+    "Phù, giảm albumin máu (<3,5 g/dL) và protein niệu",
+    "Tăng huyết áp, tiểu máu đại thể và thiếu máu",
+    "Vô niệu, tăng kali máu và toan chuyển hóa",
+    "Sốt cao, đau hông lưng và tiểu buốt"
+   ],
+   "a": 0,
+   "e": "Ba đặc điểm xác định của hội chứng thận hư là phù, giảm albumin máu (<3,5 g/dL) và protein niệu.",
+   "ev": "Hội chứng thận hư (Nephrotic Syndrome) NS có ba đặc điểm xác định: phù, giảm albumin máu (<3.5 g/dL)"
+  },
+  {
+   "q": "Khi tỷ lệ cầu thận bị tổn thương vượt quá ngưỡng nào thì được xem là lan tỏa và thường dẫn đến xơ hóa cầu thận toàn bộ?",
+   "o": [
+    ">50% số cầu thận",
+    ">5% số cầu thận",
+    ">10% số cầu thận",
+    "100% số cầu thận"
+   ],
+   "a": 0,
+   "e": "Tổn thương >50% số cầu thận (lan tỏa) thường dẫn tới xơ hóa cầu thận toàn bộ (global glomerulosclerosis).",
+   "ev": "Khi >50% số cầu thận bị ảnh hưởng (lan tỏa), quá trình phá hủy nghiêm trọng này thường dẫn đến xơ hóa cầu thận toàn bộ"
+  },
+  {
+   "q": "Đối với bệnh nhân hồi phục sau tổn thương thận cấp (AKI) do thuốc ức chế điểm kiểm soát miễn dịch (CPI), quyết định điều trị nào có thể cân nhắc?",
+   "o": [
+    "Chỉ định lọc máu vĩnh viễn dù creatinine đã về bình thường",
+    "Chống chỉ định tuyệt đối suốt đời mọi liệu pháp miễn dịch",
+    "Bắt buộc cắt bỏ một bên thận",
+    "Có thể tiếp tục điều trị lại bằng CPI sau khi hồi phục"
+   ],
+   "a": 3,
+   "e": "Bệnh nhân hồi phục sau AKI do CPI có thể cân nhắc tái sử dụng thuốc dưới sự theo dõi chặt chẽ.",
+   "ev": "Những bệnh nhân hồi phục sau tổn thương thận cấp (AKI) do CPI có thể tiếp tục điều trị lại bằng chất ức chế này."
+  },
+  {
+   "q": "Nguyên tắc đầu tiên khi bắt đầu đánh giá bệnh nhân nghi ngờ rối loạn thận là gì?",
+   "o": [
+    "Chụp CT có thuốc cản quang cho mọi bệnh nhân trước khi hỏi bệnh sử",
+    "Chỉ định sinh thiết thận ngay cho mọi trường hợp",
+    "Định hướng lâm sàng có hệ thống thay vì làm xét nghiệm ngẫu nhiên vội vàng",
+    "Bỏ qua tổng phân tích nước tiểu"
+   ],
+   "a": 2,
+   "e": "Làm xét nghiệm ngẫu nhiên vội vàng gây tốn kém và tạo danh sách chẩn đoán nhiễu loạn.",
+   "ev": "việc làm các xét nghiệm ngẫu nhiên một cách vội vàng là tốn thời gian và lãng phí"
+  }
+ ],
+ "imgq": []
+}

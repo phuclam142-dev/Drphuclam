@@ -1,0 +1,102 @@
+{
+ "ch": 375,
+ "section": 11,
+ "title_vi": "Các hội chứng viêm mạch",
+ "title_en": "The Vasculitis Syndromes",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày định nghĩa bệnh lý - lâm sàng của viêm mạch, hậu quả thiếu máu cục bộ mô và tần suất các biểu hiện thần kinh.",
+  "Phân tích nguyên tắc điều trị bằng glucocorticoid (phác đồ giảm liều, dự phòng mất xương) và lưu ý theo dõi khi dùng rituximab kéo dài trên 2 năm."
+ ],
+ "read": [
+  {
+   "t": "Viêm mạch là một quá trình bệnh lý - lâm sàng đặc trưng bởi tình trạng viêm và tổn thương các mạch máu. Lòng mạch máu thường bị tổn hại, dẫn đến thiếu máu cục bộ của các mô được cấp máu bởi mạch máu bị tổn thương. Các hội chứng viêm mạch được chia thành nguyên phát và thứ phát, liên quan đến các cơ chế như hình thành phức hợp miễn dịch gây bệnh hoặc kháng thể ANCA. Biểu hiện thần kinh xuất hiện ở khoảng 23% bệnh nhân, bao gồm viêm dây thần kinh sọ, viêm đa dây thần kinh một bên nhiều ổ, hoặc hiếm khi là viêm mạch não và/hoặc u hạt não."
+  },
+  {
+   "t": "Trong điều trị, việc giải quyết nguy cơ mất xương là rất quan trọng ở tất cả bệnh nhân sử dụng glucocorticoid. Một thử nghiệm ngẫu nhiên cho thấy phác đồ glucocorticoid giảm liều không thua kém phác đồ liều chuẩn và có tỷ lệ nhiễm trùng nặng thấp hơn. Đối với liệu pháp sinh học, sử dụng rituximab dài hạn có thể liên quan đến tình trạng giảm gamma globulin máu (hypogammaglobulinemia), do đó quyết định kéo dài rituximab quá 2 năm phải được cân nhắc kỹ lưỡng trên từng bệnh nhân. Khi được điều trị, tiên lượng thuận lợi hơn, với một nghiên cứu ghi nhận tỷ lệ sống còn thống kê sau 78 tháng là 72%."
+  }
+ ],
+ "points": [
+  {
+   "q": "Hậu quả sinh lý bệnh trực tiếp của tổn thương lòng mạch máu trong viêm mạch là gì?",
+   "a": "Tình trạng viêm và tổn thương mạch máu làm tổn hại lòng mạch, gây thiếu máu cục bộ các mô được cấp máu bởi mạch máu bị tổn thương."
+  },
+  {
+   "q": "Các biểu hiện thần kinh trong viêm mạch gặp ở tỷ lệ bao nhiêu và gồm những thể nào?",
+   "a": "Gặp ở 23% bệnh nhân, bao gồm viêm dây thần kinh sọ, viêm đa dây thần kinh một bên nhiều ổ, hoặc hiếm khi là viêm mạch não và/hoặc u hạt não."
+  },
+  {
+   "q": "Ưu điểm của phác đồ glucocorticoid giảm liều và lưu ý an toàn của glucocorticoid là gì?",
+   "a": "Phác đồ glucocorticoid giảm liều không thua kém phác đồ liều chuẩn và liên quan đến tỷ lệ nhiễm trùng nặng thấp hơn; cần giải quyết nguy cơ mất xương ở tất cả bệnh nhân dùng glucocorticoid."
+  },
+  {
+   "q": "Nguy cơ nào cần lưu ý khi sử dụng rituximab kéo dài quá 2 năm?",
+   "a": "Có thể liên quan đến tình trạng giảm gamma globulin máu (hypogammaglobulinemia), nên quyết định tiếp tục quá 2 năm phải cân nhắc kỹ lưỡng trên từng bệnh nhân."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đặc trưng bệnh lý - lâm sàng cốt lõi của các hội chứng viêm mạch là gì?",
+   "o": [
+    "Lắng đọng tinh thể urate gây viêm khớp bàn ngón chân cái cấp tính",
+    "Tăng sản mô sụn không viêm gây thoái hóa sụn khớp đơn thuần",
+    "Viêm và tổn thương mạch máu làm tổn hại lòng mạch, gây thiếu máu cục bộ mô được cấp máu",
+    "Tăng nhạy cảm đau cơ xương lan tỏa mà không có tổn thương mạch máu"
+   ],
+   "a": 2,
+   "e": "Viêm mạch là quá trình viêm và tổn thương mạch máu, làm tổn hại lòng mạch và dẫn tới thiếu máu cục bộ mô được cấp máu.",
+   "ev": "Viêm mạch là một quá trình bệnh lý - lâm sàng được đặc trưng bởi tình trạng viêm và tổn thương các mạch máu. Lòng mạch máu thường bị tổn hại, và điều này có liên quan đến tình trạng thiếu máu cục bộ của các mô được cấp máu bởi mạch máu bị tổn thương."
+  },
+  {
+   "q": "Biểu hiện thần kinh xuất hiện ở khoảng bao nhiêu phần trăm bệnh nhân và có thể bao gồm tổn thương nào?",
+   "o": [
+    "23% bệnh nhân; gồm viêm dây thần kinh sọ, viêm đa dây thần kinh một bên nhiều ổ, hoặc hiếm khi viêm mạch não/u hạt não",
+    "72% bệnh nhân; chỉ gồm đau cơ xơ hóa và mất ngủ",
+    "2% bệnh nhân; luôn biểu hiện bằng rách chóp xoay vai",
+    "50% bệnh nhân; chỉ gặp xuất huyết khớp gối"
+   ],
+   "a": 0,
+   "e": "Các biểu hiện thần kinh gặp ở 23% bệnh nhân, gồm viêm dây thần kinh sọ, viêm đa dây thần kinh một bên nhiều ổ, hoặc hiếm hơn là viêm mạch não và/hoặc u hạt não.",
+   "ev": "Các biểu hiện thần kinh (23% bệnh nhân) bao gồm viêm dây thần kinh sọ, viêm đa dây thần kinh một bên nhiều ổ, hoặc hiếm khi là viêm mạch não và/hoặc u hạt não."
+  },
+  {
+   "q": "Kết quả từ thử nghiệm ngẫu nhiên so sánh phác đồ glucocorticoid giảm liều với phác đồ liều chuẩn trong điều trị viêm mạch cho thấy điều gì?",
+   "o": [
+    "Phác đồ giảm liều gây tỷ lệ tử vong cao hơn gấp đôi so với liều chuẩn",
+    "Phác đồ giảm liều không thua kém phác đồ liều chuẩn và liên quan đến tỷ lệ nhiễm trùng nặng thấp hơn",
+    "Phác đồ liều chuẩn hoàn toàn không có nguy cơ mất xương",
+    "Phác đồ giảm liều làm tăng tỷ lệ nhiễm trùng nặng rõ rệt"
+   ],
+   "a": 1,
+   "e": "Thử nghiệm ngẫu nhiên chứng minh phác đồ glucocorticoid giảm liều không thua kém liều chuẩn và giúp giảm tỷ lệ nhiễm trùng nặng.",
+   "ev": "Trong một thử nghiệm ngẫu nhiên, việc sử dụng phác đồ glucocorticoid giảm liều không thua kém phác đồ liều chuẩn và có liên quan đến tỷ lệ nhiễm trùng nặng thấp hơn."
+  },
+  {
+   "q": "Khi cân nhắc điều trị rituximab dài hạn quá 2 năm, biến chứng miễn dịch nào sau đây cần được theo dõi và đánh giá kỹ trên từng bệnh nhân?",
+   "o": [
+    "Đông máu nội mạch lan tỏa do thừa yếu tố VIII",
+    "Tăng acid uric máu cấp tính",
+    "Kháng thể kháng calponin-3 tăng cao",
+    "Giảm gamma globulin máu (hypogammaglobulinemia)"
+   ],
+   "a": 3,
+   "e": "Sử dụng rituximab dài hạn có thể gây giảm gamma globulin máu (hypogammaglobulinemia), do đó cần cân nhắc kỹ trên từng bệnh nhân nếu kéo dài quá 2 năm.",
+   "ev": "Sử dụng rituximab dài hạn hơn có thể liên quan đến tình trạng giảm gamma globulin máu (hypogammaglobulinemia), do đó quyết định tiếp tục dùng thuốc này kéo dài quá 2 năm phải được cân nhắc kỹ lưỡng trên từng bệnh nhân."
+  },
+  {
+   "q": "Trong một nghiên cứu về tiên lượng khi bệnh nhân viêm mạch được điều trị, tỷ lệ sống còn thống kê sau 78 tháng được ghi nhận là bao nhiêu?",
+   "o": [
+    "72%",
+    "23%",
+    "15%",
+    "5%"
+   ],
+   "a": 0,
+   "e": "Khi được điều trị, tiên lượng thuận lợi hơn với một nghiên cứu ghi nhận tỷ lệ sống còn thống kê sau 78 tháng đạt 72%.",
+   "ev": "Khi được điều trị, tiên lượng thuận lợi hơn, với một nghiên cứu ghi nhận tỷ lệ sống còn thống kê sau 78 tháng là 72%."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,102 @@
+{
+ "ch": 449,
+ "section": 13,
+ "title_vi": "Các Bệnh Prion",
+ "title_en": "Prion Diseases",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu bản chất tự lan truyền của prion, đường lây truyền trong CJD do điều trị y tế (iCJD) và tính bền vững của prion trong formalin.",
+  "Nắm được đặc điểm thể sCJD phổ biến nhất (MM1/MV1), dịch tễ vCJD và đa hình PrP đề kháng bệnh prion ở vị trí 219."
+ ],
+ "read": [
+  {
+   "t": "Prion là các protein có khả năng chuyển sang cấu hình thay thế và tự nhân đôi (tự lan truyền), gây thoái hóa hệ thần kinh trung ương như bệnh Creutzfeldt-Jakob (CJD). Prion cực kỳ bền vững: prion MSA có khả năng gây nhiễm từng được thu hồi từ mẫu não người ngâm formalin tới 20 năm. CJD do điều trị y tế (iCJD) xảy ra do vô tình truyền prion qua thủ thuật như ghép màng cứng tử thi hoặc hormone tuyến yên người."
+  },
+  {
+   "t": "Trong sCJD, phân nhóm MM1/MV1 là phổ biến nhất (~40–70% ca) với bệnh cảnh nguyên mẫu: sa sút trí tuệ tiến triển nhanh, thất điều, giật cơ và thời gian sống thêm trung bình ~4–7 tháng. Hơn 200 ca vCJD đã được ghi nhận với >90% ở Anh. Đáng chú ý, biến thể thay thế lysine cho glutamine tại vị trí 219 trong PrP gặp ở 12% dân số Nhật Bản có vẻ tạo sự đề kháng với bệnh prion."
+  }
+ ],
+ "points": [
+  {
+   "q": "Cơ chế bệnh sinh đặc thù của prion và bằng chứng về tính bền vững của chúng là gì?",
+   "a": "Prion là protein nhận cấu hình thay thế và tự nhân đôi; prion MSA còn khả năng gây nhiễm đã được thu hồi từ mẫu não ngâm formalin tới 20 năm."
+  },
+  {
+   "q": "Các nguồn lây truyền chính gây bệnh Creutzfeldt-Jakob do điều trị y tế (iCJD)?",
+   "a": "Vô tình tiêm truyền prion qua các thủ thuật y tế như ghép màng cứng lấy từ tử thi và dùng hormone tuyến yên nguồn gốc người."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, tỷ lệ gặp và tiên lượng sống của phân nhóm sCJD MM1/MV1?",
+   "a": "Phổ biến nhất (~40–70% số ca), biểu hiện sa sút trí tuệ tiến triển nhanh, thất điều và giật cơ, thời gian sống thêm trung bình ~4–7 tháng."
+  },
+  {
+   "q": "Dịch tễ học của vCJD và biến thể di truyền bảo vệ ở vị trí 219 của PrP?",
+   "a": "Hơn 200 ca vCJD đã xảy ra với >90% tại Anh; thay thế lysine cho glutamine tại vị trí 219 trong PrP người thấy ở 12% dân số Nhật Bản dường như đề kháng bệnh prion."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong bệnh Creutzfeldt-Jakob rải rác (sCJD), phân nhóm phân tử nào phổ biến nhất (~40–70% ca) và có thời gian sống thêm trung bình bao lâu?",
+   "o": [
+    "VV2, thời gian sống thêm trung bình 5–7 năm",
+    "MM1/MV1, thời gian sống thêm trung bình ~4–7 tháng",
+    "MM2, thời gian sống thêm trung bình 10 năm",
+    "MV2, luôn hồi phục hoàn toàn sau 6 tháng"
+   ],
+   "a": 1,
+   "e": "Phân nhóm MM1/MV1 chiếm ~40–70% ca sCJD với sa sút trí tuệ tiến triển nhanh, thất điều, giật cơ và sống thêm trung bình ~4–7 tháng.",
+   "ev": "Các phân nhóm MM1/MV1 là phổ biến nhất (~40–70% số ca) và thường có dạng sCJD nguyên mẫu nhất với sa sút trí tuệ tiến triển nhanh, thất điều và giật cơ (myoclonus), với thời gian sống thêm trung bình ~4–7 tháng."
+  },
+  {
+   "q": "Hai thủ thuật/nguồn y tế nào được nêu là nguyên nhân gây CJD do điều trị y tế (iCJD)?",
+   "o": [
+    "Tiêm vắc-xin cúm mùa và xét nghiệm dịch não tủy",
+    "Truyền tiểu cầu tổng hợp và chụp MRI có thuốc đối quang từ",
+    "Ghép màng cứng lấy từ tử thi và các hormone tuyến yên của người",
+    "Phẫu thuật nội soi ruột thừa và nội soi dạ dày"
+   ],
+   "a": 2,
+   "e": "iCJD bắt nguồn từ việc vô tình truyền prion qua các thủ thuật y tế như ghép màng cứng từ tử thi và dùng hormone tuyến yên nguồn gốc người.",
+   "ev": "CJD do điều trị y tế (iatrogenic CJD - iCJD) bắt nguồn từ việc vô tình tiêm truyền prion cho bệnh nhân thông qua các thủ thuật y tế như ghép màng cứng lấy từ tử thi và các hormone tuyến yên của người."
+  },
+  {
+   "q": "Bằng chứng nào minh họa khả năng tồn tại bền vững đáng kinh ngạc của prion trước hóa chất cố định mô?",
+   "o": [
+    "Prion mất hoàn toàn khả năng lây nhiễm sau 5 phút ngâm formalin",
+    "Chỉ tồn tại được trong mẫu máu tươi dưới 2 giờ",
+    "Prion bị bất hoạt hoàn toàn ở nhiệt độ phòng sau 24 giờ",
+    "Prion MSA có khả năng gây nhiễm đã được thu hồi từ mẫu não người lưu trữ trong formalin lên tới 20 năm"
+   ],
+   "a": 3,
+   "e": "Prion MSA vẫn giữ được khả năng gây nhiễm khi thu hồi từ mẫu não người ngâm trong formalin tới 20 năm.",
+   "ev": "Prion MSA có khả năng gây nhiễm đã được thu hồi từ các mẫu não người được lưu trữ trong formalin lên tới 20 năm."
+  },
+  {
+   "q": "Đa hình thay thế lysine cho glutamine tại vị trí 219 trong PrP người được phát hiện ở tỷ lệ nào của dân số Nhật Bản và có ý nghĩa gì?",
+   "o": [
+    "12% dân số Nhật Bản, là nhóm dường như đề kháng với bệnh prion",
+    "80% dân số Nhật Bản, gây tử vong chu sinh 100%",
+    "0,1% dân số Nhật Bản, gây vCJD cấp tính",
+    "50% dân số Nhật Bản, không ảnh hưởng đến tính cảm thụ bệnh prion"
+   ],
+   "a": 0,
+   "e": "Biến thể tại vị trí 219 trong PrP có mặt ở 12% dân số Nhật Bản và nhóm này dường như đề kháng với bệnh prion.",
+   "ev": "Sự thay thế lysine cho glutamine tương tự này tại vị trí 219 trong PrP người đã được tìm thấy ở 12% dân số Nhật Bản, một nhóm dường như đề kháng với bệnh prion."
+  },
+  {
+   "q": "Số ca bệnh Creutzfeldt-Jakob biến thể (vCJD) đã ghi nhận và quốc gia chiếm tỷ lệ áp đảo là gì?",
+   "o": [
+    "Hơn 200 ca, với >90% số ca ở Anh",
+    "Khoảng 10.000 ca, phân bố đều toàn cầu",
+    "Dưới 10 ca, chỉ ghi nhận ở Nam Mỹ",
+    "Hơn 5.000 ca, >90% ở Nhật Bản"
+   ],
+   "a": 0,
+   "e": "Hơn 200 ca vCJD đã xảy ra trên toàn cầu, trong đó hơn 90% số ca được ghi nhận tại Anh.",
+   "ev": "Hơn 200 ca vCJD đã xảy ra, với >90% trong số này ở Anh."
+  }
+ ],
+ "imgq": []
+}

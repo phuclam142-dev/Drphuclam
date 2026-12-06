@@ -1,0 +1,125 @@
+{
+ "ch": 210,
+ "section": 5,
+ "title_vi": "Nhiễm Trùng Enterovirus, Parechovirus và Reovirus",
+ "title_en": "Enterovirus, Parechovirus, and Reovirus Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt các hội chứng lâm sàng do enterovirus và parechovirus: bại liệt, viêm tủy liệt mềm cấp (AFM), viêm màng não vô khuẩn, bệnh tay chân miệng (EV-A71, coxsackievirus A6), ban Boston và viêm kết mạc xuất huyết cấp (EV-70).",
+  "Áp dụng kiến thức xét nghiệm dịch não tủy (động học bạch cầu, PCR CSF) và hiện trạng thanh toán poliovirus hoang dại type 2, type 3."
+ ],
+ "read": [
+  {
+   "t": "Enterovirus thuộc họ Picornaviridae; echovirus 22 và 23 đã được phân loại lại thành parechovirus 1 và 2. Về nhiễm poliovirus, virus có thể nuôi cấy từ máu 3–5 ngày sau nhiễm trước khi có kháng thể trung hòa; ~1% bệnh nhân biểu hiện viêm màng não vô khuẩn (bại liệt không liệt). Poliovirus kiểu hoang dại type 2 và type 3 lần lượt được tuyên bố thanh toán vào năm 2015 và 2019; tuy nhiên từ năm 2018 đến tháng 3/2020, 92% các ca bại liệt có nguồn gốc từ vắc-xin là do virus type 2 gây ra. Viêm tủy liệt mềm cấp (AFM) biểu hiện sốt hoặc triệu chứng hô hấp rồi tiến triển trong vài giờ đến vài ngày thành liệt mềm ở một hoặc nhiều chi, điều trị chủ yếu là hỗ trợ và đa số có khiếm khuyết thần kinh dai dẳng."
+  },
+  {
+   "t": "Trong viêm màng não do enterovirus, dịch não tủy (CSF) luôn tăng tế bào với tổng số tế bào không vượt quá 1000/μL và có sự chuyển dịch từ ưu thế bạch cầu trung tính sang ưu thế tế bào lympho trong vòng 1 ngày từ khi nhập viện; xét nghiệm PCR CSF có độ nhạy 70–100% và độ đặc hiệu >80%, nhanh hơn nuôi cấy (PCR huyết thanh cũng hữu ích trong bệnh lan tỏa). Các biểu hiện ngoài thần kinh nổi bật gồm: bệnh tay chân miệng (ủ bệnh 4–6 ngày; dịch EV-A71 tại Đài Loan 1998; coxsackievirus A6 gây bùng phát và có thể bong móng sau ~2 tháng), ban Boston (echovirus 16 gây phát ban dạng đào ban) và viêm kết mạc xuất huyết cấp do enterovirus 70."
+  }
+ ],
+ "points": [
+  {
+   "q": "Đặc điểm biến đổi tế bào dịch não tủy (CSF) và giá trị của PCR CSF trong chẩn đoán viêm màng não do enterovirus?",
+   "a": "CSF luôn tăng tế bào (tổng số ≤1000/μL) với sự chuyển dịch từ ưu thế bạch cầu trung tính sang ưu thế tế bào lympho trong vòng 1 ngày sau nhập viện. PCR CSF có độ nhạy 70–100% và độ đặc hiệu >80%, nhanh hơn nuôi cấy."
+  },
+  {
+   "q": "Thực trạng thanh toán poliovirus hoang dại và nguyên nhân chính gây các ca bại liệt có nguồn gốc từ vắc-xin giai đoạn 2018–2020?",
+   "a": "Poliovirus hoang dại type 2 được tuyên bố thanh toán năm 2015 và type 3 vào năm 2019. Từ năm 2018 đến tháng 3/2020, 92% các ca bại liệt có nguồn gốc từ vắc-xin là do virus type 2 gây ra."
+  },
+  {
+   "q": "Kể tên các hội chứng lâm sàng đặc trưng do enterovirus 70, echovirus 16, và enterovirus 71 / coxsackievirus A6?",
+   "a": "Enterovirus 70 gây viêm kết mạc xuất huyết cấp; echovirus 16 gây ban Boston (phát ban dạng đào ban); enterovirus 71 và coxsackievirus A6 gây bệnh tay chân miệng (ủ bệnh 4–6 ngày, có thể rụng/bong móng sau vài tháng ở ca A6)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân vào viện nghi viêm màng não do enterovirus được chọc dò tủy sống. Đặc điểm xét nghiệm dịch não tủy (CSF) nào sau đây phù hợp nhất với mô tả trong Harrison?",
+   "o": [
+    "Tổng số tế bào >5000/μL và duy trì ưu thế bạch cầu trung tính kéo dài nhiều tuần",
+    "Tổng số tế bào không vượt quá 1000/μL, chuyển dịch từ ưu thế bạch cầu trung tính sang ưu thế lympho trong vòng 1 ngày",
+    "Không bao giờ tăng tế bào trong CSF",
+    "PCR CSF có độ nhạy <20% nên phải chờ nuôi cấy 4 tuần"
+   ],
+   "a": 1,
+   "e": "CSF luôn tăng tế bào nhưng tổng số không vượt quá 1000/μL và chuyển từ ưu thế trung tính sang ưu thế lympho trong vòng 1 ngày kể từ khi nhập viện; PCR CSF có độ nhạy 70–100% và độ đặc hiệu >80%.",
+   "ev": "Xét nghiệm CSF luôn cho thấy tình trạng tăng tế bào; số lượng tế bào CSF cho thấy sự chuyển dịch từ ưu thế bạch cầu trung tính sang ưu thế tế bào lympho trong vòng 1 ngày kể từ khi nhập viện, và tổng số lượng tế bào không vượt quá 1000/μL."
+  },
+  {
+   "q": "Từ năm 2018 đến tháng 3 năm 2020, 92% các trường hợp bại liệt có nguồn gốc từ vắc-xin (vaccine-derived) là do type virus nào gây ra?",
+   "o": [
+    "Poliovirus type 1",
+    "Poliovirus type 3",
+    "Poliovirus type 2",
+    "Parechovirus type 1"
+   ],
+   "a": 2,
+   "e": "Trong khi poliovirus hoang dại type 2 đã được tuyên bố thanh toán năm 2015, từ 2018 đến tháng 3/2020 có 92% ca bại liệt nguồn gốc từ vắc-xin là do virus type 2.",
+   "ev": "Từ năm 2018 đến tháng 3 năm 2020, 92% các ca bại liệt có nguồn gốc từ vaccine là do virus type 2 gây ra."
+  },
+  {
+   "q": "Tác nhân nào đã được phân loại lại từ echovirus 22 và 23 dựa trên độ tương đồng nucleotide thấp và khác biệt protein virus?",
+   "o": [
+    "Parechovirus 1 và 2",
+    "Reovirus 1 và 2",
+    "Coxsackievirus A6 và A21",
+    "Enterovirus 70 và 71"
+   ],
+   "a": 0,
+   "e": "Echovirus 22 và 23 đã được phân loại lại thành parechovirus 1 và 2.",
+   "ev": "Echovirus 22 và 23 đã được phân loại lại thành parechovirus 1 và 2 dựa trên độ tương đồng nucleotide thấp và sự khác biệt về các protein của virus."
+  },
+  {
+   "q": "Hội chứng 'ban Boston' (Boston exanthem) với phát ban dạng đào ban là biểu hiện điển hình của nhiễm virus nào?",
+   "o": [
+    "Enterovirus 70",
+    "Poliovirus type 3",
+    "Coxsackievirus A21",
+    "Echovirus 16"
+   ],
+   "a": 3,
+   "e": "Ban Boston là phát ban dạng đào ban do echovirus 16 gây ra.",
+   "ev": "Ban Boston (Boston exanthem), do echovirus 16 gây ra, là một phát ban dạng đào ban."
+  },
+  {
+   "q": "Đặc điểm nào sau đây đúng về bệnh cảnh viêm tủy liệt mềm cấp (AFM)?",
+   "o": [
+    "Khởi phát sau sốt/triệu chứng hô hấp, tiến triển trong vài giờ đến vài ngày thành liệt mềm một hoặc nhiều chi, thường để lại khiếm khuyết thần kinh dai dẳng",
+    "Luôn hồi phục hoàn toàn sau 3 ngày không cần hỗ trợ",
+    "Điều trị đặc hiệu giúp hồi phục hoàn toàn bằng oseltamivir",
+    "Không bao giờ ảnh hưởng đến vận động chi"
+   ],
+   "a": 0,
+   "e": "Bệnh nhân AFM biểu hiện sốt hoặc triệu chứng hô hấp rồi tiến triển vài giờ đến vài ngày thành liệt mềm một hoặc nhiều chi; điều trị chủ yếu hỗ trợ và hầu hết có khiếm khuyết thần kinh dai dẳng.",
+   "ev": "VIÊM TỦY CẮT NGANG LIỆT MỀM CẤP (ACUTE FLACCID MYELITIS) Các bệnh nhân bị viêm tủy liệt mềm cấp biểu hiện với sốt hoặc các triệu chứng hô hấp và tiến triển trong vòng vài giờ đến vài ngày thành liệt mềm ở một hoặc nhiều chi."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c210_01",
+   "q": "Một bé trai 6 tuổi xuất hiện các tổn thương mụn nước ở bàn tay, đầu gối và niêm mạc miệng sau sốt và mệt mỏi khó chịu. Thời kỳ ủ bệnh điển hình của hội chứng lâm sàng này là bao lâu?",
+   "o": [
+    "1–2 ngày",
+    "4–6 ngày",
+    "14–21 ngày",
+    "3–6 tháng"
+   ],
+   "a": 1,
+   "e": "Bệnh tay chân miệng thường có thời kỳ ủ bệnh từ 4–6 ngày, tiếp theo là sốt, chán ăn, mệt mỏi và tổn thương mụn nước ở miệng, tay, chân/đầu gối.",
+   "ev": "Sau thời kỳ ủ bệnh từ 4–6 ngày, bệnh nhân mắc bệnh tay chân miệng biểu hiện sốt, chán ăn và mệt mỏi khó chịu; những biểu hiện này được tiếp nối bởi sự xuấ"
+  },
+  {
+   "img": "c210_02",
+   "q": "Hình ảnh nhãn khoa minh họa tình trạng viêm kết mạc xuất huyết cấp lan tỏa trong các đợt dịch. Tác nhân enterovirus kinh điển gây bệnh cảnh này là gì?",
+   "o": [
+    "Enterovirus 70",
+    "Echovirus 16",
+    "Poliovirus type 1",
+    "Parechovirus 2"
+   ],
+   "a": 0,
+   "e": "Viêm kết mạc xuất huyết cấp trong các đợt dịch là biểu hiện kinh điển của enterovirus 70.",
+   "ev": "Hình 210-2: Viêm kết mạc xuất huyết cấp do enterovirus 70."
+  }
+ ]
+}

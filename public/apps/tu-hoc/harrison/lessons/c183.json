@@ -1,0 +1,102 @@
+{
+ "ch": 183,
+ "section": 5,
+ "title_vi": "Bệnh lao",
+ "title_en": "Tuberculosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được căn nguyên, gánh nặng tử vong toàn cầu năm 2023 và diễn biến tự nhiên của bệnh lao.",
+  "Nhận biết vị trí tổn thương xương khớp thường gặp, dấu hiệu củ lao màng mạch trong lao kê và vai trò chẩn đoán bước đầu theo khuyến cáo WHO."
+ ],
+ "read": [
+  {
+   "t": "Bệnh lao (TB) do các vi khuẩn thuộc phức hợp Mycobacterium tuberculosis gây ra. Vào năm 2023, sau 3 năm bị COVID-19 vượt qua, bệnh lao có lẽ đã quay trở lại vị trí nguyên nhân hàng đầu gây tử vong do nhiễm trùng từ một tác nhân truyền nhiễm đơn độc. Về diễn biến tự nhiên, trong số những người sống sót sau 5 năm không điều trị, khoảng 60% đạt thuyên giảm tự phát trong khi số còn lại tiếp tục bài xuất trực khuẩn lao."
+  },
+  {
+   "t": "Ở thể lao xương khớp, các khớp chịu trọng lực bị ảnh hưởng nhiều nhất, dẫn đầu là cột sống (40% ca), tiếp theo là khớp háng (13%) và khớp gối (10%). Trong lao kê, khám đáy mắt có thể phát hiện các củ lao màng mạch—dấu hiệu bệnh lý đặc trưng—ở tới 30% trường hợp. Về chẩn đoán, WHO khuyến cáo sử dụng xét nghiệm chẩn đoán phân tử bước đầu cho tất cả người lớn và trẻ em có triệu chứng nghi lao hoạt động, trong khi các công cụ hỗ trợ đọc X-quang bằng máy tính (CAD) hiện vẫn còn hạn chế về độ chính xác và tính khái quát hóa ở vùng lưu hành thấp."
+  }
+ ],
+ "points": [
+  {
+   "q": "Vị thế dịch tễ tử vong của bệnh lao vào năm 2023 là gì?",
+   "a": "Sau khi bị COVID-19 thay thế trong 3 năm trước đó, vào năm 2023 bệnh lao có lẽ đã quay trở lại là nguyên nhân hàng đầu gây tử vong do nhiễm trùng từ một tác nhân truyền nhiễm đơn độc."
+  },
+  {
+   "q": "Trong diễn biến tự nhiên của bệnh lao, số phận của những người còn sống sót sau 5 năm như thế nào?",
+   "a": "Khoảng ~60% có sự thuyên giảm tự phát, trong khi số còn lại vẫn tiếp tục bài xuất trực khuẩn lao."
+  },
+  {
+   "q": "Tỷ lệ phân bố tổn thương ở các khớp chịu trọng lực trong bệnh lao là bao nhiêu?",
+   "a": "Cột sống chiếm 40% ca, khớp háng chiếm 13% và khớp gối chiếm 10%."
+  },
+  {
+   "q": "Dấu hiệu bệnh lý đặc trưng khi khám mắt ở bệnh nhân lao kê và tần suất gặp là gì?",
+   "a": "Khám mắt có thể bộc lộ các củ lao màng mạch, dấu hiệu bệnh lý đặc trưng của lao kê, trong tới 30% trường hợp."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo cập nhật năm 2023 trong Harrison, vị trí dịch tễ của bệnh lao so với COVID-19 về nguyên nhân tử vong do một tác nhân truyền nhiễm đơn độc là gì?",
+   "o": [
+    "Tiếp tục đứng thứ hai sau COVID-19",
+    "Đã giảm xuống dưới 10% tỷ lệ tử vong do nhiễm trùng",
+    "Có lẽ đã quay trở lại thành nguyên nhân hàng đầu gây tử vong",
+    "Chỉ còn gây tử vong ở nhóm trẻ em"
+   ],
+   "a": 2,
+   "e": "Năm 2023, sau 3 năm bị thay thế bởi COVID-19, bệnh lao có lẽ đã quay trở lại thành nguyên nhân hàng đầu gây tử vong từ một tác nhân truyền nhiễm đơn độc.",
+   "ev": "Vào năm 2023, sau khi bị thay thế bởi COVID-19 trong suốt 3 năm trước đó, bệnh lao có lẽ đã quay trở lại trở thành nguyên nhân hàng đầu gây tử vong do nhiễm trùng từ một tác nhân truyền nhiễm đơn độc."
+  },
+  {
+   "q": "Trong số các bệnh nhân lao còn sống sót sau 5 năm (trong diễn biến tự nhiên), tỷ lệ thuyên giảm tự phát là xấp xỉ bao nhiêu?",
+   "o": [
+    "~60%",
+    "~30%",
+    "~10%",
+    "~95%"
+   ],
+   "a": 0,
+   "e": "Trong số người sống sót sau 5 năm, ~60% đạt thuyên giảm tự phát, còn lại tiếp tục bài xuất trực khuẩn lao.",
+   "ev": "Trong số những người còn sống sót sau 5 năm, ~60% đã có sự thuyên giảm tự phát, trong khi số còn lại vẫn tiếp tục bài xuất trực khuẩn lao."
+  },
+  {
+   "q": "Các khớp chịu trọng lực thường bị ảnh hưởng nhất trong lao xương khớp theo thứ tự tỷ lệ nào sau đây?",
+   "o": [
+    "Khớp gối 40%, khớp háng 13%, cột sống 10%",
+    "Cột sống 40%, khớp háng 13%, khớp gối 10%",
+    "Khớp háng 40%, cột sống 13%, khớp gối 10%",
+    "Cột sống 13%, khớp gối 40%, khớp háng 10%"
+   ],
+   "a": 1,
+   "e": "Các khớp chịu trọng lực bị ảnh hưởng nhiều nhất là cột sống (40%), khớp háng (13%) và khớp gối (10%).",
+   "ev": "Các khớp chịu trọng lực (cột sống trong 40% ca, khớp háng trong 13%, và khớp gối trong 10%) thường bị ảnh hưởng nhất."
+  },
+  {
+   "q": "Khi khám mắt cho bệnh nhân nghi ngờ lao kê, dấu hiệu đặc trưng nào có thể thấy ở tới 30% trường hợp?",
+   "o": [
+    "Củ lao màng mạch",
+    "Xuất huyết võng mạc hình ngọn lửa",
+    "Viêm màng bồ đào mủ tiền phòng",
+    "Teo gai thị hai bên"
+   ],
+   "a": 0,
+   "e": "Khám mắt có thể phát hiện các củ lao màng mạch—dấu hiệu bệnh lý đặc trưng của lao kê—trong tới 30% trường hợp.",
+   "ev": "Khám mắt có thể bộc lộ các củ lao màng mạch, vốn là dấu hiệu bệnh lý đặc trưng của lao kê, trong tới 30% trường hợp."
+  },
+  {
+   "q": "Nhận định nào đúng về tổng quan hệ thống đối với công nghệ hỗ trợ đọc X-quang bằng máy tính (CAD) trong chẩn đoán lao?",
+   "o": [
+    "Độ chính xác đã đạt 100% và thay thế hoàn toàn xét nghiệm vi sinh",
+    "WHO khuyến cáo thay thế hoàn toàn xét nghiệm bước đầu bằng CAD",
+    "Chỉ áp dụng cho bệnh nhi dưới 5 tuổi",
+    "Độ chính xác chẩn đoán vẫn còn hạn chế và khả năng khái quát hóa ở cơ sở lưu hành thấp chưa chắc chắn"
+   ],
+   "a": 3,
+   "e": "Tổng quan hệ thống gần đây kết luận độ chính xác chẩn đoán của CAD còn hạn chế và khả năng khái quát hóa cho các cơ sở có tỷ lệ lưu hành thấp vẫn chưa chắc chắn.",
+   "ev": "Một tổng quan hệ thống gần đây về các nghiên cứu CAD đã kết luận rằng độ chính xác chẩn đoán của công nghệ này vẫn còn hạn chế và khả năng khái quát hóa cho các cơ sở có tỷ lệ lưu hành thấp vẫn chưa chắc chắn."
+  }
+ ],
+ "imgq": []
+}

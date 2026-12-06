@@ -1,0 +1,98 @@
+{
+ "ch": 57,
+ "section": 2,
+ "title_vi": "Tăng calci huyết và hạ calci huyết",
+ "title_en": "Hypercalcemia and Hypocalcemia",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết biểu hiện lâm sàng theo mức độ tăng calci huyết và vai trò di truyền trong cường cận giáp nguyên phát (pHPT).",
+  "Nắm được vai trò của PTHrP trong tăng calci huyết do bệnh ác tính và nguyên tắc điều trị cấp cứu tăng calci huyết."
+ ],
+ "read": [
+  {
+   "t": "Calci là khoáng chất phong phú nhất trong cơ thể, tạo cấu trúc vững chắc cho xương dưới dạng hydroxyapatite Ca10(PO4)6(OH)2 và tham gia truyền tín hiệu sinh lý. Tăng calci huyết nhẹ (10,5–11,9 mg/dL) phần lớn không có triệu chứng và thường chỉ phát hiện khi đo calci thường quy. Nguyên nhân di truyền có thể xác định ở khoảng 30% trường hợp cường cận giáp nguyên phát (pHPT) kể cả các ca lẻ tẻ, chủ yếu ảnh hưởng biểu hiện cyclin D1 hoặc menin; đột biến bất hoạt gen ức chế khối u CDC73 làm tăng nguy cơ suốt đời bị ung thư biểu mô tuyến cận giáp (~30%)."
+  },
+  {
+   "t": "Trong đánh giá tăng calci huyết nghi ngờ do bệnh ác tính, định lượng nồng độ PTHrP có thể cần thiết để xác lập chẩn đoán ngay cả khi khối u nguyên phát đã hoặc chưa biểu hiện rõ. Về xử trí, bù dịch đường tĩnh mạch là biện pháp giúp giải quyết nhanh nhất tình trạng tăng calci huyết, sau đó phương pháp điều trị chủ lực là các aminobisphosphonat đường tĩnh mạch."
+  }
+ ],
+ "points": [
+  {
+   "q": "Ngưỡng calci huyết thanh của tăng calci huyết nhẹ và đặc điểm lâm sàng của mức này là gì?",
+   "a": "Tăng calci huyết nhẹ (10,5–11,9 mg/dL) phần lớn không có triệu chứng và thường chỉ được nhận biết khi đo calci thường quy."
+  },
+  {
+   "q": "Yếu tố di truyền liên quan đến cường cận giáp nguyên phát (pHPT) và nguy cơ ung thư biểu mô tuyến cận giáp?",
+   "a": "Khoảng 30% ca pHPT lẻ tẻ vẫn tìm thấy nguyên nhân di truyền (chủ yếu ảnh hưởng cyclin D1 hoặc menin); đột biến bất hoạt gen CDC73 làm tăng nguy cơ suốt đời bị ung thư biểu mô tuyến cận giáp (~30%)."
+  },
+  {
+   "q": "Thứ tự ưu tiên điều trị tăng calci huyết cấp tính là gì?",
+   "a": "Bù dịch đường tĩnh mạch là biện pháp giải quyết nhanh nhất tình trạng tăng calci huyết, tiếp theo điều trị chủ lực là các aminobisphosphonat đường tĩnh mạch."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Mức tăng calci huyết nào phần lớn không có triệu chứng và thường chỉ phát hiện qua xét nghiệm thường quy?",
+   "o": [
+    "10,5–11,9 mg/dL",
+    "8,5–10,0 mg/dL",
+    "12,5–14,0 mg/dL",
+    ">15,0 mg/dL"
+   ],
+   "a": 0,
+   "e": "Tăng calci huyết nhẹ ở khoảng 10,5–11,9 mg/dL phần lớn không có triệu chứng.",
+   "ev": "BIỂU HIỆN LÂM SÀNG (CLINICAL MANIFESTATIONS) Tăng calci huyết nhẹ (10,5–11,9 mg/dL [10.5–11.9 mg/dL]) phần lớn không có triệu chứng và thường chỉ được nhận biết khi đo calci thường quy."
+  },
+  {
+   "q": "Đột biến bất hoạt ở gen ức chế khối u nào làm tăng rõ rệt nguy cơ suốt đời bị ung thư biểu mô tuyến cận giáp (~30%)?",
+   "o": [
+    "PTHrP",
+    "CaSR",
+    "CDC73",
+    "Vaptan"
+   ],
+   "a": 2,
+   "e": "Đột biến bất hoạt gen ức chế khối u CDC73 làm tăng rõ rệt nguy cơ suốt đời bị ung thư biểu mô tuyến cận giáp (~30%).",
+   "ev": "Ở trường hợp thứ hai, các đột biến bất hoạt trong gen ức chế khối u CDC73 gây ra hội chứng pHPT này làm tăng rõ rệt nguy cơ suốt đời bị ung thư biểu mô tuyến cận giáp (~30%)."
+  },
+  {
+   "q": "Ngay cả trong pHPT lẻ tẻ không có tính gia đình, tỷ lệ tìm thấy nguyên nhân di truyền (chủ yếu ảnh hưởng cyclin D1 hoặc menin) là khoảng bao nhiêu?",
+   "o": [
+    "~5%",
+    "~15%",
+    "~75%",
+    "~30%"
+   ],
+   "a": 3,
+   "e": "Nguyên nhân di truyền được xác định ở khoảng 30% các trường hợp pHPT ngay cả trong pHPT lẻ tẻ.",
+   "ev": "Khi được khảo sát, các nguyên nhân di truyền có thể được xác định ở khoảng 30% các trường hợp pHPT ngay cả trong pHPT lẻ tẻ không có tính gia đình, chủ yếu ảnh hưởng đến sự biểu hiện của cyclin D1 hoặc menin."
+  },
+  {
+   "q": "Xét nghiệm nào có thể cần thiết để xác lập chẩn đoán tăng calci huyết do bệnh ác tính?",
+   "o": [
+    "Kháng thể kháng ty thể",
+    "Nồng độ PTHrP",
+    "SAAG dịch màng bụng",
+    "Creatinine niệu 24 giờ"
+   ],
+   "a": 1,
+   "e": "Nồng độ PTHrP có thể cần thiết để xác lập chẩn đoán tăng calci huyết do bệnh ác tính.",
+   "ev": "Mặc dù khối u gây tăng calci huyết thường biểu hiện rõ ràng, nồng độ PTHrP có thể cần thiết để xác lập chẩn đoán tăng calci huyết do bệnh ác tính."
+  },
+  {
+   "q": "Biện pháp giúp giải quyết nhanh nhất tình trạng tăng calci huyết trước khi dùng liệu pháp chủ lực aminobisphosphonat tĩnh mạch là gì?",
+   "o": [
+    "Bù dịch đường tĩnh mạch",
+    "Hạn chế natri 2 g/ngày",
+    "Dùng clonidine uống",
+    "Truyền khối hồng cầu"
+   ],
+   "a": 0,
+   "e": "Bù dịch đường tĩnh mạch giúp giải quyết nhanh nhất tình trạng tăng calci huyết, sau đó aminobisphosphonat đường tĩnh mạch là điều trị chủ lực.",
+   "ev": "Sau khi bù dịch đường tĩnh mạch, biện pháp giúp giải quyết nhanh nhất tình trạng tăng calci huyết, phương pháp điều trị chủ lực là các aminobisphosphonat đường tĩnh mạch."
+  }
+ ],
+ "imgq": []
+}

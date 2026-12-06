@@ -1,0 +1,841 @@
+# Chương 125: Các cơ chế phân tử của sinh bệnh học v
+hoặc có các yếu tố nguy cơ đối với các vi sinh vật đa kháng thuốc. ^e Nồng độ đáy đối với
+gentamicin và tobramycin phải là <1 μg/mL. ^f Nếu lo ngại về P. aeruginosa, liều lượng có thể
+tăng lên 3,375 g IV q4h hoặc 4,5 g IV q6h. ^g Dữ liệu về hiệu quả của TMP-SMX trong nhiễm
+trùng da và mô mềm còn hạn chế. ^h Các bệnh đồng mắc bao gồm bệnh tim, phổi, gan hoặc thận
+mạn tính; đái tháo đường; nghiện rượu; bệnh ác tính; hoặc không có lách (asplenia). Viết tắt: CNS, hệ thần kinh trung ương; ICU, đơn vị chăm sóc tích cực; MRSA, S. aureus kháng
+methicillin; TMP-SMX, trimethoprim-sulfamethoxazole. GÓC NHÌN TOÀN CẢNH
+Nghiên cứu về các bệnh truyền nhiễm thực sự là một nghiên cứu về các tương tác giữa vật chủ và vi
+sinh vật và đại diện cho sự tiến hóa của cả vật chủ lẫn vi sinh vật — một cuộc chiến bất tận mà
+trong đó các vi sinh vật nhìn chung tỏ ra sáng tạo và dễ thích nghi hơn. Do gần một phần sáu số ca
+tử vong trên toàn thế giới vẫn liên quan đến các bệnh truyền nhiễm, rõ ràng cuộc chiến chống lại
+các bệnh truyền nhiễm vẫn chưa giành được thắng lợi. Ví dụ, việc chữa khỏi hoàn toàn cho bệnh
+nhiễm HIV vẫn còn thiếu vắng, chỉ có những cải thiện nhỏ trong các phương pháp phát hiện và điều
+trị bệnh lao sau hơn nửa thế kỷ nghiên cứu, các đợt bùng phát bệnh truyền nhiễm mới (ví dụ: các
+bệnh sốt xuất huyết do virus, SARS-CoV-2, mpox) tiếp tục xuất hiện, và mối đe dọa của khủng bố
+sinh học bằng vi sinh vật vẫn ở mức cao. Các chương tiếp theo trong Phần 5 trình bày chi tiết —
+trên cả cơ sở theo hội chứng lẫn theo từng vi sinh vật — về hiện trạng của kiến thức y khoa về các
+bệnh truyền nhiễm. Về cốt lõi, tất cả các chương này đều mang một thông điệp tương tự: Bất chấp
+nhiều tiến bộ trong chẩn đoán, điều trị và phòng ngừa các bệnh truyền nhiễm, vẫn cần nhiều công
+sức và nghiên cứu trước khi bất kỳ ai có thể tự tin tuyên bố rằng chúng ta đã đạt được "sự loại trừ
+gần như hoàn toàn bệnh truyền nhiễm." Trong thực tế, mục tiêu này sẽ không bao giờ đạt được, do
+khả năng thích ứng nhanh chóng của vi sinh vật. Tài liệu tham khảo (References — giữ nguyên văn)
+Baker RE et al: Infectious disease in an era of global change. Nat Rev Microbiol 20:193, 2022. Bartlett JG: Why infectious diseases. Clin Infect Dis 59:S85, 2014. Khabbaz RF et al: Challenges of infectious diseases in the USA. Lancet 384:53, 2014. Maillard A et al: Can chatbot artificial intelligence replace infectious diseases physicians in the management of bloodstream
+infections? A prospective cohort study. Clin Infect Dis 78:825, 2024. McQuillen DP, MacIntyre AT: The value that infectious disease physicians bring to the healthcare system. J Infect Dis 216:S588, 2017. Rubin EJ et al: Audio interview: Dr. Fauci on infectious disease challenges. N Engl J Med 388:e82, 2023. Verghese A et al: Inadequacies of physical examination as a cause of medical errors and adverse events: A collection of vignettes. Am J Med 128:1322, 2015. Chương 125: Các cơ chế phân tử của sinh bệnh học vi sinh vật
+(Molecular Mechanisms of Microbial Pathogenesis)
+125 Các cơ chế phân tử của sinh bệnh học vi sinh vật
+Jordan B. Jastrab, Marcia B. Goldberg
+Các bệnh truyền nhiễm liên quan đến những tương tác phức tạp giữa vi sinh vật gây bệnh, mô và hệ
+thống miễn dịch của con người, cùng hệ vi sinh vật của vật chủ. Sự cùng tiến hóa của con người và
+vi sinh vật đã dẫn đến sự xuất hiện của các yếu tố vi sinh vật thúc đẩy nhiễm trùng và các đáp ứng
+tế bào tương ứng của con người đối với vi sinh vật. Trong số các yếu tố vi sinh vật thúc đẩy bệnh tật
+có những yếu tố làm thay đổi tế bào người, ức chế đáp ứng miễn dịch của vật chủ, và đáp ứng với
+hệ vi sinh vật. Quá trình nhiễm trùng có thể được chia thành nhiều giai đoạn: vi sinh vật xâm nhập
+vào cơ thể người (sự định cư - colonization), vi sinh vật bám dính vào ổ sinh thái ưa thích của nó và
+né tránh các hàng rào phòng thủ của vật chủ (sự nhiễm trùng - infection), triển khai các yếu tố vi
+sinh vật và các đáp ứng viêm của vật chủ gây tổn thương mô người (bệnh tật - disease), và sự giải
+phóng vi sinh vật vào môi trường, nơi vi sinh vật có thể lây nhiễm cho những người khác (sự lây
+truyền - transmission). Đáng chú ý là đối với hầu hết các mầm bệnh, đáp ứng viêm của vật chủ
+đóng góp đáng kể vào các triệu chứng và tổn thương mô. Hơn nữa, hệ vi sinh vật (tập hợp các vi
+sinh vật cư trú trong và trên cơ thể người) điều hòa, trực tiếp hoặc gián tiếp, mọi giai đoạn của quá
+trình nhiễm trùng (Chương 484). Chương này mô tả các cơ chế phân tử và tế bào được hiểu rõ nhất
+góp phần gây ra bệnh ở người do các vi khuẩn gây bệnh. SỰ XÂM NHẬP VÀO VẬT CHỦ NGƯỜI
+Các bệnh truyền nhiễm xảy ra khi một mầm bệnh sống xâm nhập hoặc khi vật chủ nuốt phải một
+sản phẩm độc tố của mầm bệnh. Sự xâm nhập của một vi sinh vật sống vào vật chủ có thể xảy ra
+bằng cách vượt qua một hàng rào mô, thông qua việc đi vào hoặc xuyên qua da hoặc niêm mạc của
+đường hô hấp, đường tiêu hóa hoặc đường niệu dục. Nếu vi khuẩn sống lan đến mô liên kết xung
+quanh một hàng rào, một ổ tích tụ nhiễm trùng có thể hình thành (ví dụ: áp-xe da hoặc áp-xe trong ổ
+bụng, mủ màng phổi). Sự xâm nhập của vi sinh vật qua các bề mặt hàng rào cũng có thể dẫn đến
+nhiễm trùng huyết, từ đó có thể dẫn đến nhiễm trùng các hệ cơ quan khác. Nhiễm trùng da và mô mềm bên dưới (viêm mô tế bào) thường xảy ra khi vi khuẩn tiếp cận lớp
+trung bì thông qua một sự phá vỡ vật lý của hàng rào biểu bì. Sự phá vỡ này có thể là hậu quả của
+chấn thương, nhiễm nấm, loét tì đè, hoặc loét do ứ trệ tĩnh mạch. Các vi khuẩn đã thường trú trên da
+có nhiều khả năng nhất đi qua khiếm khuyết hàng rào này; do đó, Staphylococcus aureus và liên
+cầu nhóm A là những nguyên nhân phổ biến nhất gây viêm mô tế bào. Ở những bệnh nhân bị loét
+bàn chân đái tháo đường, nhiễm Pseudomonas aeruginosa và vi khuẩn kỵ khí cũng rất thường gặp. Sự xâm nhập vào đường hô hấp xảy ra qua các hạt nhân giọt bắn hô hấp (các hạt lơ lửng trong
+không khí có đường kính 1–5 μm) hoặc qua các vật trung gian truyền bệnh (fomites) được đưa vào
+bởi bàn tay bị nhiễm bẩn. Các hạt nhân giọt bắn nhiễm trùng được tạo ra khi một cá nhân mắc bệnh
+nhiễm trùng hô hấp lây truyền (ví dụ: lao, cúm, nhiễm COVID-19) hắt hơi, ho hoặc nói chuyện, hoặc khi dịch môi trường bị ô nhiễm bởi một tác nhân truyền nhiễm không lây từ người sang người
+bị khí dung hóa (ví dụ: bệnh Legionnaires, bệnh do aspergillus). Một cơn ho có thể tạo ra 3000 hạt, trong khi một cái hắt hơi có thể tạo ra tới 40.000 hạt; các hạt lớn có thể bay hơi thu nhỏ xuống 0,5
+μm, và các hạt hút ẩm có thể tăng kích thước khi chúng đi qua cây hô hấp ẩm ướt. Sự xâm nhập vào đường tiêu hóa xảy ra qua việc ăn uống thực phẩm hoặc nước bị ô nhiễm hoặc
+qua tiếp xúc từ người sang người. Các mầm bệnh mà lượng vi sinh vật gây nhiễm tối thiểu
+(minimum infectious inoculum) lớn (ví dụ: 10^8 vi sinh vật đối với sự lây lan thành dịch của Vibrio
+cholerae, 10^5 vi sinh vật đối với Salmonella enterica serovar Typhimurium) thường mắc phải qua
+thực phẩm hoặc nước bị ô nhiễm, trong khi các mầm bệnh có lượng vi sinh vật gây nhiễm tối thiểu
+nhỏ (ví dụ: 10^1 đến 10^2 vi sinh vật đối với Shigella spp.) thường mắc phải do lây truyền từ người
+sang người. Sự xâm nhập vào đường niệu dục xảy ra qua việc định cư của các vi sinh vật từ phân tại lỗ niệu đạo
+hoặc cửa mình âm đạo, tiếp theo là sự đi lên của các vi sinh vật vào bàng quang hoặc thận hoặc qua
+việc can thiệp thủ thuật. Viêm đài bể thận cũng có thể là hậu quả của việc gieo rắc vi khuẩn qua
+đường máu vào thận.
+## THIẾT LẬP NHIỄM TRÙNG
+## Ổ SINH THÁI
+Mầm bệnh sống Nhiều vi khuẩn gây bệnh thể hiện tính hướng mô (tissue tropism); các vị trí nhiễm
+trùng thường đặc hiệu theo từng mầm bệnh và bị giới hạn, sao cho các mô lân cận có thể không bị
+ảnh hưởng. Ví dụ, liên cầu nhóm A gây viêm họng và nhiễm trùng mô mềm, nhưng hiếm khi gây
+viêm phổi. Bệnh tả là một nhiễm trùng ở ruột non, trong khi Shigella spp. chỉ gây bệnh ở đại tràng
+sigma - trực tràng. Để thiết lập tình trạng nhiễm trùng, mầm bệnh phải tiếp cận và sau đó tồn tại bên
+trong ổ sinh thái của nó (Bảng 125-1). Trong cây hô hấp, vị trí mà mầm bệnh định cư được quyết
+định bởi phương thức lây lan: các hạt nhân giọt bắn tiếp cận cây phế quản hoặc phế nang, trong khi
+các vật trung gian truyền bệnh tiếp cận vùng hầu họng hoặc các đường mũi. Mầm bệnh di chuyển
+qua đường tiêu hóa nhờ vào nhu động ruột bình thường. Sự kết hợp và xâm nhập mô được quyết định bởi sự tương tác của vi khuẩn với các yếu tố vật chủ, chẳng hạn như các thụ thể gắn glycan và chất nền ngoại bào. Các điều kiện môi trường của ổ sinh
+thái kích hoạt sự biểu hiện của các yếu tố độc lực cần thiết để thiết lập nhiễm trùng; ví dụ, muối mật
+trong ruột kích thích sự biểu hiện của các chất bám dính của V. cholerae và sự nảy mầm của các
+bào tử Clostridioides dif icile. Vi khuẩn thường thao túng môi trường ổ sinh thái của chúng theo
+những cách tạo điều kiện thuận lợi cho
+Bảng 125-1: Các vi khuẩn gây bệnh, bệnh và ổ sinh thái
+## TÍNH HƯỚNG CƠ QUAN
+## PHỔ BIẾN NHẤT
+## VI KHUẨN BỆNH
+Da, đường hô hấp, ruột non Bacillus anthracis Bệnh than (Anthrax)
+Đường hô hấp Bordetella pertussis Ho gà (Pertussis)
+Toàn thân Borrelia burgdorferi Bệnh Lyme
+Toàn thân Brucella abortus Bệnh do brucella
+Toàn thân Burkholderia pseudomallei Bệnh melioidosis
+Mắt, hoa liễu Chlamydia trachomatis Các bệnh do chlamydia khác nhau, bao
+gồm bệnh mắt hột
+Đại tràng Clostridioides dif icile Viêm đại tràng
+Hầu họng Corynebacterium diphtheriae Bạch hầu Toàn thân Coxiella burnetii Sốt Q
+Đại tràng Escherichia coli xuất huyết ruột
+Dạ dày Helicobacter pylori Viêm dạ dày, loét dạ dày
+Đường hô hấp Legionella pneumophila Bệnh Legionnaires
+Toàn thân, hệ thần kinh trung ương Listeria monocytogenes Bệnh do listeria
+Đường hô hấp Mycobacterium tuberculosis Lao
+Đường niệu dục Neisseria gonorrhoeae Bệnh lậu Đường hô hấp Pseudomonas aeruginosa Toàn thân Salmonella enterica serovar Typhi Sốt thương hàn Đường tiêu hóa Salmonella enterica serovar Typhimurium
+Đại tràng, trực tràng Shigella spp. Lỵ, bệnh do shigella
+Nhiều vị trí Staphylococcus aureus Mô mềm Liên cầu nhóm A (Group A
+Streptococcus)
+Ruột non Vibrio cholerae Bệnh tả
+Toàn thân Yersinia pestis Dịch hạch
+nhiễm trùng. Ví dụ, mầm bệnh dạ dày - tá tràng Helicobacter pylori chuyển hóa urê thành amoniac, do đó làm tăng pH của môi trường acid dạ dày, tạo ra một môi trường thuận lợi hơn. Độc tố tạo sẵn Một số lượng nhỏ bệnh là do nuốt phải các độc tố vi khuẩn đã được tạo sẵn. Phổ
+biến nhất trong số này là các độc tố ruột của S. aureus và độc tố ruột gây nôn của Bacillus cereus.
+Các độc tố ruột của S. aureus gây nôn mạnh và có thể hiện diện trong các thực phẩm chế biến sẵn
+như sữa, thịt, trứng, salad và nông sản. B. cereus tạo ra độc tố peptide cereulide, hoạt động như một
+chất vận chuyển ion kali (ionophore) và gây nôn; độc tố này thường được tìm thấy nhiều nhất trong
+cơm hoặc thực phẩm giàu tinh bột khác được bảo quản lạnh không đúng cách. Mặc dù các mầm
+bệnh này có thể bị tiêu diệt khi nấu chín thức ăn, các độc tố của chúng lại bền với nhiệt. Ít phổ biến
+hơn nhưng quan trọng là độc tố botulinum, do Clostridium botulinum tạo ra và là nguyên nhân gây
+bệnh botulism. Độc tố botulinum ngăn chặn sự giải phóng chất dẫn truyền thần kinh ở các tế bào
+thần kinh vận động, ức chế hệ thần kinh trung ương và dẫn đến liệt mềm có thể biến chứng bởi suy
+hô hấp tử vong. Mặc dù độc tố botulinum không bền với nhiệt, nhưng các bào tử C. botulinum lại
+bền với nhiệt. SỰ BÁM DÍNH
+Sự bám dính của vi khuẩn vào các bề mặt mô của vật chủ là điều kiện tiên quyết để mầm bệnh thiết
+lập tình trạng nhiễm trùng và được trung gian bởi các tương tác đặc hiệu giữa thụ thể và phối tử
+(ligand). Tính đặc hiệu mô của hệ thụ thể bề mặt tế bào vật chủ là một yếu tố then chốt trong việc
+phân định (các) ổ sinh thái của mầm bệnh. Các liên kết vật lý này còn tạo điều kiện thuận lợi cho
+mầm bệnh né tránh các cơ chế thanh thải của vật chủ (xem phần "Né tránh các đáp ứng miễn dịch
+bẩm sinh" bên dưới) và có thể góp phần vào sự hình thành màng sinh học (biofilm) của mầm bệnh
+(xem phần "Màng sinh học" bên dưới). Do sự bám dính vào các thụ thể tế bào thường kích hoạt sự
+truyền tín hiệu tế bào và tín hiệu miễn dịch bẩm sinh, việc ức chế tương tác này bằng điều trị trong
+một số trường hợp có thể làm trầm trọng thêm tình trạng nhiễm trùng. Chất bám dính (Adhesins) Các vi khuẩn gây bệnh đã tiến hóa một loạt các chiến lược để bám vào
+các cấu trúc tế bào vật chủ đa dạng mà chúng gặp phải. Đối với nhiều vi khuẩn gây bệnh, các phối
+tử hoặc chất bám dính đối với các thụ thể vật chủ cụ thể đã được biết rõ. Các chất bám dính bao
+gồm rất nhiều cấu trúc bề mặt, bao gồm các protein đơn lẻ, carbohydrate, glycoprotein, lipid, lipoprotein và các phức hợp sợi đa protein kéo dài vài micromet từ bề mặt vi khuẩn, mỗi cấu trúc
+được neo vào lớp vỏ tế bào ở bề mặt ngoài. Hầu hết vi khuẩn tạo ra nhiều chất bám dính với tính
+đặc hiệu khác nhau, cho phép mầm bệnh tương tác với nhiều thụ thể, bao gồm các thụ thể trên nhiều
+loại tế bào và mô riêng biệt gặp phải trong quá trình nhiễm trùng. Những tương tác này thường dư
+thừa một phần, biến thiên về mặt huyết thanh học, và đóng góp bổ sung hoặc hiệp đồng với các
+tương tác gắn kết khác. Các lớp chất bám dính phổ biến là pili (còn được gọi là fimbriae), roi (flagella) và các protein tự
+vận chuyển (autotransporter proteins) (Bảng 125-2). Pili là các cấu trúc kéo dài dạng sợi lông bao
+gồm một polymer của tiểu đơn vị pilin chính được bọc đầu bằng các pilin phụ đảm nhận chức năng
+bám dính của cấu trúc. Pili được phân loại theo type và được tạo ra bởi nhiều vi khuẩn Gram âm
+cùng một số lượng nhỏ hơn các vi khuẩn Gram dương. Cho đến nay, các nỗ lực ngăn ngừa nhiễm
+trùng bằng vắc-xin dựa trên pilus đều không thành công. Các loại pili bao gồm type I, type P và
+type IV. Pili type I thường hoạt động tại các bề mặt niêm mạc. Ví dụ, chúng làm trung gian cho sự
+gắn kết chặt chẽ của Escherichia coli gây bệnh đường tiết niệu (UPEC) với các tế bào biểu mô bàng
+quang và khả năng tồn tại dai dẳng của mầm bệnh này, gây nhiễm trùng đường tiết niệu tái phát. UPEC cũng tạo ra pili type P và các chất bám dính không phải fimbriae (afimbrial adhesins). Những chất bám dính này liên kết với các gốc đường trên các glycoprotein bề mặt của vật chủ, với
+tính đặc hiệu khác nhau tùy thuộc vào chất bám dính. Các lectin pilin phụ ở đầu mút của pili thường
+liên kết với các glycan D-mannose, mặc dù có tính đặc hiệu theo chủng. Ví dụ, chất bám dính FimH
+của pili type I ở các chủng E. coli đường ruột thường ưu tiên liên kết với oligomannose, trong khi
+FimH của các chủng UPEC thường liên kết với monomannose. Do đó, cùng các cấu trúc pilus ở các
+chủng vi khuẩn khác nhau có thể quyết định sự bám dính vào các mô riêng biệt. Pili type IV (Tfp)
+phổ biến rộng rãi ở các vi khuẩn Gram âm, và các cấu trúc tương tự cũng tồn tại ở các vi khuẩn
+Gram dương. Chúng có liên quan về mặt tiến hóa với hệ thống bài tiết type II (T2SS) và ngoài việc
+làm trung gian cho sự bám dính, chúng còn cho phép hấp thu
+Bảng 125-2: Các lớp protein bám dính của vi khuẩn và các thụ thể của vật chủ tương ứng
+## CHẤT BÁM DÍNH (ADHESIN) VÍ DỤ THỤ THỂ
+Pili type I Protein Fim, Escherichia coli gây bệnh
+đường tiết niệu Mannose tận cùng của uroplakin N- glycan trong tế bào biểu mô đường tiết niệu Pili type P Protein Pap, E. coli gây bệnh đường
+tiết niệu Disaccharide galactose
+Pili type IV Protein Tfp, Neisseria gonorrhoeae CD64, CR3, các integrin chứa miền I
+MSCRAMM Protein SdrC, Staphylococcus aureus β-Neurexin Opa Protein Opa, Neisseria meningitidis CEACAM^a
+Roi (Flagellum) Protein FliC, Pseudomonas aeruginosa Asialo-GM1 ganglioside
+Tự vận chuyển (Autotransporter) Invasin, Yersinia pseudotuberculosis β1-Integrin Tự vận chuyển (Autotransporter) Ag85, Mycobacterium tuberculosis Fibronectin ^a Các phân tử kết dính tế bào liên quan đến kháng nguyên biểu mô phôi (Carcinoembryonic
+antigen–related cell adhesion molecules). DNA vào vi khuẩn và sự vận động của vi khuẩn trên các bề mặt. Tfp của các loài Neisseria và V. cholerae làm trung gian cho sự kết tập của các vi khuẩn riêng lẻ thành các vi khóm (microcolonies), giúp thúc đẩy sự định cư. Roi (flagella) là các sợi xoắn ốc dạng polymer đẩy vi khuẩn đi qua môi trường lỏng bằng cách quay
+quanh trục dài của chúng. Bởi vì roi mang lại khả năng bơi về phía bề mặt mục tiêu, thường đi theo
+một gradien hóa ứng động nơi cảm nhận hóa học ảnh hưởng đến hướng vận động, chúng là các yếu
+tố độc lực sống còn của nhiều vi khuẩn gây bệnh. Roi có thể khu trú ở một đầu của tế bào vi khuẩn
+(ở cực - polar) hoặc phân bố xung quanh bề mặt vi khuẩn (chu mao - peritrichous). Roi có liên quan
+về mặt tiến hóa với các hệ thống bài tiết type III (T3SS) (xem "Ổ sinh thái nhân lên" và "Sự sống
+sót trong không bào" bên dưới) và trong một số trường hợp đã được chứng minh là chịu trách nhiệm
+cho sự bài tiết độc tố vi khuẩn. Roi cũng có thể hoạt động như chất bám dính, liên kết với mucin
+của các bề mặt niêm mạc trong trường hợp các mầm bệnh đường tiêu hóa E. coli gây bệnh đường
+ruột (EPEC) và E. coli xuất huyết ruột (EHEC). Các protein tự vận chuyển (autotransporter proteins) bao gồm một phân nhóm của các hệ thống bài
+tiết type V (T5SS), vốn rất phổ biến ở vi khuẩn Gram âm
+(Hình 125-1). Là các phần nhô ra có tính bám dính kéo dài được neo trong màng ngoài vi khuẩn, các protein tự vận chuyển là những yếu tố quyết định độc lực then chốt đối với một số mầm bệnh ở
+người, bao gồm ngưng kết tố hồng cầu dạng sợi (filamentous hemagglutinin) của Bordetella
+pertussis (tác nhân căn nguyên của bệnh ho gà) cùng chất bám dính IcsA và yếu tố quyết định vận
+động nội bào của Shigella spp. (chịu trách nhiệm cho các bệnh lỵ). Các protein tự vận chuyển
+intimin và invasin lần lượt cần thiết cho sự gắn kết mật thiết của các mầm bệnh bám dính và phá
+hủy vi nhung mao (adhering and effacing pathogens), chẳng hạn như EPEC, và sự xâm nhập của
+các loài Yersinia. Bên cạnh các lớp chất bám dính chính này, các protein bề mặt vi khuẩn khác tham
+gia vào sự bám dính bao gồm họ protein màng Opa của Neisseria spp. và các thành phần bề mặt vi
+sinh vật nhận biết các phân tử chất nền kết dính (MSCRAMMs) neo ở thành tế bào vi khuẩn Gram
+dương của S. aureus và các cầu khuẩn ruột khác nhau.
+Thụ thể Carbohydrate (glycan) trên bề mặt và được tiết ra bởi các tế bào người đóng vai trò lớn
+trong sự bám dính của các vi khuẩn gây bệnh. Bề mặt của các tế bào người được bao phủ bởi các
+glycoprotein và glycolipid, trong khi khung chất nền ngoại bào (ECM) của các mô chủ yếu bao gồm
+các proteoglycan được tiết ra. Hầu hết các bề mặt niêm mạc được bao phủ bởi một lớp chất nhầy, thành phần chủ yếu gồm mucin, một họ protein được glycosyl hóa nhiều. Trong số các enzyme
+người tham gia vào việc gắn glycan lên các protein tiết ra có FUT2, mà ~20% dân số người mang
+hai alen không có chức năng; tầm quan trọng của glycan người trong nhiễm trùng được nhấn mạnh
+bởi quan sát thấy rằng những cá nhân thiếu FUT2 chức năng thể hiện sự tăng tính nhạy cảm với một
+số bệnh nhiễm khuẩn, giảm tính nhạy cảm với một số bệnh nhiễm virus, và thay đổi tính nhạy cảm
+với các bệnh viêm mạn tính không do nhiễm trùng. Những dữ liệu này bị gây nhiễu bởi sự gia tăng
+tương đối trong bài tiết các glycan sialyl hóa ở những cá nhân thiếu FUT2 chức năng. Glycan tham
+gia vào nhiều tương tác bám dính và đóng vai trò như thụ thể cho một số độc tố vi khuẩn nhất định. Một số vi khuẩn biến đổi enzyme các glycan của vật chủ theo cách cho phép cải thiện sự tiếp cận
+vào bề mặt biểu mô, như trong trường hợp của V. cholerae và mầm bệnh ở miệng Tannerella
+forsythia. Ganglioside GM1, một glycolipid, là thụ thể cho độc tố dịch tả (CTX), roi của Pseudomonas
+aeruginosa, và độc tố α của Clostridium perfringens, đồng thời góp phần vào tính hướng mô của
+mầm bệnh dạ dày H. pylori thông qua các tương tác với các protein màng vi khuẩn BabA và SabA. Các proteoglycan heparan sulfat và các protein liên hợp glycosaminoglycan khác thường liên kết
+với các màng đáy - bên của các lớp biểu mô và đóng vai trò như các phối tử cho
+### Hình 125-1: Các hệ thống bài tiết chính của vi khuẩn liên quan đến sinh bệnh học.
+[c125_01]
+ Nhãn trong sơ đồ: Các protein hiệu ứng (Effector proteins); Bào tương vật chủ (Host cytosol);
+Màng sinh chất vật chủ (Host Plasma membrane); Màng ngoài (Outer membrane);
+Peptidoglycan; Vi khuẩn (Bacterium); Màng trong (Inner membrane); Tế bào chất của vi khuẩn
+(Bacterial cytoplasm); Hệ thống bài tiết type III (Type III secretion system); Hệ thống bài tiết
+type IV (Type IV secretion system); Hệ thống bài tiết type V (Type V secretion system); Hệ
+thống bài tiết type VI (Type VI secretion system) (xem sơ đồ gốc). Sơ đồ các hệ thống bài tiết type III, IV, V và VI (tương ứng là T3SS, T4SS, T5SS và T6SS) của vi
+khuẩn Gram âm. T3SS, T4SS và T6SS vận chuyển các protein hiệu ứng của vi khuẩn vào trong tế
+bào vật chủ, trong khi T5SS tham gia vào quá trình bám dính vào bề mặt tế bào. Cấu trúc của phần
+ngoại bào của T4SS và cách nó chuyển vị các protein hiệu ứng vẫn chưa được xác định rõ ràng. Các
+hình dạng có màu với móc trong màng sinh chất vật chủ đại diện cho các protein màng của vật chủ
+mà người ta cho rằng có thể tham gia vào các quá trình này. protein OmcB của chlamydia và độc tố yếu tố hoại tử gây độc tế bào của E. coli; những tương tác
+này thúc đẩy sự bám dính ban đầu của vi khuẩn ở gần màng sinh chất và dẫn đến sự gắn kết của các
+phân tử bề mặt bổ sung. Ở động vật có vú, ECM và các protein integrin có mặt ở khắp mọi nơi. ECM bao gồm laminin, vimentin và collagen type IV, chúng tương tác qua fibronectin với các thụ thể integrin ở màng sinh
+chất. Do sự tương tác trực tiếp với các integrin gắn trong màng sinh chất, các biến đổi ECM có thể
+dẫn đến sự dẫn truyền tín hiệu ảnh hưởng trực tiếp đến hành vi của tế bào miễn dịch. Nhiều vi
+khuẩn gây bệnh gắn kết với integrin và các phân tử kết dính tế bào liên quan đến kháng nguyên biểu
+mô phôi (CEACAM) có liên quan về mặt chức năng như các thụ thể tế bào vật chủ và như các yếu
+tố kích hoạt sự nội hóa của chúng vào trong tế bào người (xem "Các cơ chế xâm nhập của vi sinh
+vật vào tế bào" bên dưới). Thụ thể đối với E. coli bám dính - xâm lấn (adherent-invasive E. coli), một loại E. coli gây bệnh, là CEACAM6, có nồng độ gia tăng trên các tế bào biểu mô trong bệnh
+viêm ruột; E. coli bám dính - xâm lấn bám dính ở mức độ gia tăng trong bệnh Crohn, và các vị trí
+bám dính vi khuẩn quá mức biểu hiện tình trạng viêm gia tăng. Trong số nhiều protein bề mặt tế bào vật chủ khác đóng vai trò như các thụ thể cho sự bám dính của
+vi khuẩn có chất điều hòa dẫn truyền qua màng trong bệnh xơ nang (CFTR), một kênh clo tham gia
+vào việc duy trì sự hydrat hóa đầy đủ của các bề mặt niêm mạc. Đột biến gen CFTR gây ra bệnh xơ
+nang di truyền. Những bệnh nhân này tăng tính nhạy cảm với nhiễm trùng hô hấp do các lông
+chuyển không thể làm sạch chất nhầy nhớt khỏi bề mặt biểu mô phế quản. Tần suất cao đáng kể của
+bệnh xơ nang (>2,5%) ở các quần thể người da trắng được cho là do sự đề kháng tương đối với
+nhiễm Salmonella enterica serovar Typhi, vì S. Typhi bám dính vào CFTR thông qua pili type IV. Các tế bào biểu mô sử dụng CFTR trong quá trình thanh thải mầm bệnh ngoại bào P. aeruginosa
+qua trung gian nội hóa, có khả năng góp phần làm giảm khả năng thanh thải các nhiễm trùng do
+mầm bệnh này ở bệnh nhân xơ nang. Ổ SINH THÁI NHÂN LÊN
+Một khi các vi khuẩn gây bệnh tìm thấy ổ sinh thái của chúng và liên kết với các tế bào vật chủ đích, chúng phải nhân lên để tồn tại dai dẳng. Một số mầm bệnh chủ yếu liên kết với bề mặt của các tế
+bào biểu mô (ví dụ: các loài Bordetella, Pseudomonas, Vibrio và Clostridium); những mầm bệnh
+khác chủ yếu đi vào bên trong tế bào, nơi chúng có thể sống sót bên trong bào tương (ví dụ: các loài
+Shigella, Francisella và Listeria) hoặc bên trong một khoang có màng bao bọc (không bào - vacuole) bao gồm các lipid có nguồn gốc từ vật chủ (ví dụ: Salmonella, Legionella pneumophila). Các tế bào thực bào chủ động nuốt các mầm bệnh để tiêu hủy (thực bào - phagocytosis); để duy trì
+sự liên kết với bề mặt tế bào, các vi khuẩn ngoại bào phải tránh hoặc ức chế sự thực bào. Nhiều
+mầm bệnh vận chuyển các protein phá vỡ khung xương tế bào làm rối loạn quá trình thực bào. Những mầm bệnh khác tạo ra các cấu trúc, chẳng hạn như màng sinh học của P. aeruginosa và các
+chuỗi tế bào liên cầu, cản trở sự thực bào. Tuy nhiên, một tiểu quần thể của bất kỳ mầm bệnh nào
+cũng sẽ bị thực bào bởi các đại thực bào, bạch cầu trung tính và/hoặc tế bào đuôi gai (các tế bào
+thực bào). Nhiều mầm bệnh đã tiến hóa các cơ chế để tồn tại bên trong các tế bào thực bào; ví dụ, trong quá trình định cư ở vòm họng, Streptococcus pneumoniae sống sót bên trong các không bào ở
+tế bào đuôi gai và đại thực bào. Các tế bào không thực bào, chẳng hạn như tế bào biểu mô, cũng có
+thể nội hóa vi khuẩn trong các quá trình được kích hoạt bởi tế bào vật chủ (như một cơ chế thanh
+thải) hoặc mầm bệnh (để xâm nhập mô).
+Các mầm bệnh ngoại bào Các mầm bệnh ngoại bào nhân lên ở bề mặt tế bào vật chủ. Nhiều loài
+tiết ra các enzyme giải phóng chất dinh dưỡng và các yếu tố khác tạo nên một ổ sinh thái thuận lợi. Ví dụ, V. cholerae tiết ra enzyme mucinase vibriolysin làm thoái hóa hàng rào chất nhầy bao phủ
+các tế bào biểu mô ruột, mang lại cho vi khuẩn khả năng tiếp cận bề mặt tế bào. Khi bị thực bào, V. cholerae ức chế sự thực bào tiếp theo đối với các vi khuẩn ngoại bào. Các loài Yersinia, vốn liên kết
+với bề mặt bạch cầu, vận chuyển vào các tế bào này những protein vi khuẩn gây ức chế thực bào. EPEC và EHEC phá hủy các vi nhung mao của diềm bàn chải tế bào biểu mô ruột và bám vào bề
+mặt của các tế bào này. Những vi khuẩn này kích thích hình thành các bệ đỡ giàu actin ở màng sinh
+chất giúp ức chế sự nội hóa vi khuẩn. Các liên kết vòng bịt (tight junctions) làm trung gian cho các
+liên kết mật thiết giữa các tế bào biểu mô lân cận, nhờ đó duy trì chức năng hàng rào mô; sự phân
+giải các liên kết vòng bịt bởi các mầm bệnh tạo điều kiện cho vi khuẩn xâm nhập vào mô. MÀNG SINH HỌC (BIOFILMS) Một số mầm bệnh ngoại bào, bao gồm S. aureus và P. aeruginosa, thiết lập các nhiễm trùng mạn tính bằng cách tạo ra các chất nền polymer ngoại bào gọi
+là màng sinh học (biofilms), bao bọc lấy vi khuẩn. Màng sinh học thường phát triển ở những nơi
+tính toàn vẹn của mô bị tổn hại, chẳng hạn như trong các vết bỏng và trên vật liệu nhân tạo
+(prosthetic material). Chất nền màng sinh học bao gồm các polysaccharide ngoại bào và DNA, mà
+vi khuẩn bám dính vào đó. Màng sinh học bảo vệ vi khuẩn khỏi sự thực bào đồng thời làm suy giảm
+sự khuếch tán của các kháng thể và kháng sinh, cho phép vi khuẩn tránh bị loại bỏ và tồn tại dai
+dẳng. Các cơ chế xâm nhập của vi sinh vật vào tế bào Các vi khuẩn gây bệnh chủ yếu ở nội bào trong
+quá trình nhiễm trùng có thể kích thích sự nội hóa vào các tế bào vật chủ. Ngay cả những mầm bệnh
+nhân lên bên trong các tế bào thực bào bình thường như đại thực bào (ví dụ: Salmonella spp., L. monocytogenes) cũng sở hữu các cơ chế để kích thích sự nội hóa vào các tế bào này. CƠ CHẾ KÍCH HOẠT (TRIGGER MECHANISM) Các hệ thống vi khuẩn vận chuyển protein
+vào tế bào người đóng vai trò tối quan trọng đối với nhiều khía cạnh của sinh bệnh học (Hình 125- 1). Một ví dụ quan trọng là hệ thống bài tiết type III (T3SS), vận chuyển các protein từ tế bào chất
+của vi khuẩn trực tiếp vào bào tương của các tế bào nhân thực. T3SS bảo tồn về mặt tiến hóa được
+tìm thấy ở nhiều vi khuẩn Gram âm gây bệnh. Việc vận chuyển các protein vi khuẩn (các protein
+hiệu ứng - effector proteins) vào tế bào vật chủ có thể gây ra những tác động mạnh mẽ lên chức
+năng tế bào vật chủ; đối với nhiều mầm bệnh, các tác động này bao gồm kích thích sự thu nhận vi
+khuẩn vào tế bào vật chủ và làm biến đổi các quá trình tế bào theo những cách thúc đẩy nhiễm trùng. T3SS tạo thành một bộ máy trên bề mặt vi khuẩn giống như kim tiêm và bơm tiêm, với một kênh
+dọc theo trục dài của nó (Hình 125-1). Phần đế của bào quan này bắc qua hai màng vi khuẩn. Được
+neo vào đế bào quan và nhô ra từ bề mặt vi khuẩn là một cấu trúc dạng kim dài. Khi đầu kim tiếp
+xúc với màng sinh chất của tế bào nhân thực, hai protein được tiết qua kênh sẽ tạo thành một lỗ trên
+màng sinh chất của tế bào. Đầu kim gắn vào mặt ngoại bào của lỗ, tạo thành một ống dẫn liên tục
+giữa tế bào chất của vi khuẩn, nơi các protein được tổng hợp, và bào tương của tế bào vật chủ. Các
+protein hiệu ứng của vi khuẩn sau đó được vận chuyển vào tế bào qua ống dẫn này. Đối với những mầm bệnh sử dụng T3SS để kích thích sự xâm nhập vào tế bào người (Salmonella, Shigella, và Chlamydia spp.), một vài protein hiệu ứng đầu tiên được chuyển vị sẽ kích hoạt sự
+trùng hợp actin ngay bên dưới điểm vi khuẩn gắn vào màng sinh chất. Actin bị trùng hợp đẩy ra
+ngoài chống lại màng sinh chất, tạo ra các nếp cuộn màng lớn bao bọc vi khuẩn vào trong một
+không bào có màng bao bọc (Hình 125-2). Shigella spp. thoát khỏi không bào và cư trú trong bào
+tương tế bào vật chủ, trong khi Salmonella và Chlamydia spp. chủ yếu cư trú bên trong không bào.
+CƠ CHẾ KÉO KHÓA (ZIPPER MECHANISM) Một số mầm bệnh xâm lấn đi vào tế bào vật
+chủ bằng cách sử dụng cơ chế giống như kéo khóa mà không cần T3SS. Trong những trường hợp
+này, các phân tử bề mặt vi khuẩn gắn kết và kích thích sự kết cụm của các thụ thể tế bào vật chủ, tạo thành các liên kết chặt chẽ với vi khuẩn theo cách thức liên tục cho đến khi màng sinh chất áp
+sát chặt chẽ và bao quanh vi khuẩn (Hình 125-2). Ví dụ, Y. pseudotuberculosis liên kết với các β1-
+integrin; sự liên kết này kích thích các con đường truyền tín hiệu phosphoinositide 3-kinase (PI3K)
+và protein kinase B (Akt), dẫn đến sự xâm nhập qua trung gian kéo khóa. L. monocytogenes gắn kết
+với E-cadherin và thụ thể Met, kích hoạt tín hiệu β-catenin và sự xâm nhập qua trung gian kéo khóa. Các tiểu quần thể vi khuẩn kinh điển được coi là ngoại bào, chẳng hạn như P. aeruginosa và S. aureus, cũng có thể thúc đẩy sự thu nhận vi khuẩn theo cách tương tự. SỰ XÂM NHẬP CỦA VI KHUẨN BÀO TƯƠNG VÀO CÁC TẾ BÀO LÂN CẬN Vi khuẩn
+ban đầu được thu nhận vào một không bào (ở các tế bào không thực bào) hoặc một thể thực bào (ở
+các tế bào thực bào). Tuy nhiên, đối với một số mầm bệnh, sự cư trú trong không bào hoặc thể thực
+bào chỉ là tạm thời; lối sống của những mầm bệnh này bao gồm sự cư trú trong bào tương, chuyển
+động dựa vào actin và sự lây lan từ tế bào sang tế bào. L. monocytogenes, Shigella spp., các loài
+Rickettsia thuộc nhóm sốt phát ban (the
+của những mầm bệnh này; Shigella nhanh chóng thoát khỏi không bào theo cách phụ thuộc vào
+T3SS, trong khi Chlamydia vẫn ở trong khoang không bào (thể vùi - inclusion) và sử dụng các
+protein hiệu ứng để chiếm đoạt sự vận chuyển nội bào và làm rối loạn các đáp ứng miễn dịch bẩm
+sinh. Không bào chứa Salmonella (SCV) và thể vùi của Chlamydia thể hiện các đặc điểm riêng biệt:
+SCV liên kết với các ống màng mỏng hỗ trợ thu nhận chất dinh dưỡng, trong khi thể vùi khu trú tại
+trung tâm tổ chức vi ống, điều được cho là tạo điều kiện thuận lợi cho việc thu hút các túi vận
+chuyển. CÁC HỆ THỐNG BÀI TIẾT TYPE IV
+Đối với các mầm bệnh khác, hệ thống bài tiết type IV (T4SS; Hình 125-1) — các hệ thống vận
+chuyển protein hiệu ứng tương tự về mặt khái niệm nhưng riêng biệt về mặt tiến hóa — là chìa khóa
+cho khả năng tồn tại trong các không bào thực bào của tế bào. Các T4SS này tương tự như các
+### Hình 125-2: Các cơ chế xâm nhập phổ biến của vi khuẩn.
+[c125_02]
+ Nhãn trong sơ đồ: Các protein hiệu ứng của vi khuẩn (Bacterial effector proteins); Các không
+bào chứa mầm bệnh (Pathogen-containing vacuoles); Cơ chế kích hoạt (Trigger); Cơ chế kéo
+khóa (Zipper) (xem sơ đồ gốc). Các cơ chế nội hóa vi khuẩn vào các tế bào không thực bào thường được phân loại thành cơ chế
+kích hoạt (trigger) hoặc cơ chế kéo khóa (zipper). Là các ví dụ về cơ chế kích hoạt, các loài Shigella
+và Salmonella sử dụng T3SS của chúng để vận chuyển vào tế bào vật chủ các protein hiệu ứng làm
+thao túng khung xương tế bào theo những cách dẫn đến sự hình thành các nếp cuộn màng được
+nâng đỡ bởi khung xương tế bào. Các nếp cuộn màng này mở rộng và bao quanh mầm bệnh, dẫn
+đến sự nội nhập bào của vi khuẩn sau đó. Là các ví dụ về cơ chế kéo khóa, các protein màng vi
+khuẩn của các loài Yersinia và Listeria tạo ra sự kết cụm của các thụ thể vật chủ. Sự kết cụm và tín
+hiệu nội bào tiếp theo dẫn đến sự thu nhận vi khuẩn vào trong một không bào áp sát chặt chẽ. tác nhân căn nguyên của sốt đốm Rocky Mountain, bệnh đậu rickettsia [rickettsialpox], và các bệnh
+sốt đốm khác), và Burkholderia pseudomallei (tác nhân căn nguyên của bệnh melioidosis) nhanh
+chóng làm ly giải không bào. L. monocytogenes tạo ra một độc tố tạo lỗ, listeriolysin O, và các
+phospholipase làm trung gian cho sự thoát vào bào tương, trong khi cơ chế thoát khỏi không bào
+của Shigella spp. vẫn chưa chắc chắn ngoại trừ đòi hỏi phải có T3SS của nó. Một khi đã thoát vào bào tương, L. monocytogenes, Shigella spp., B. pseudomallei, và các loài
+Rickettsia nhóm sốt đốm sẽ lan sang các tế bào lân cận nhờ chuyển động dựa trên actin. Những vi
+sinh vật này thu hút các yếu tố vật chủ trùng hợp actin để thúc đẩy quá trình trùng hợp actin tại một
+đầu của vi khuẩn, đẩy vi sinh vật di chuyển qua bào tương tế bào. Chuyển động dựa trên actin đẩy
+vi khuẩn vào màng tế bào vật chủ để tạo thành các phần nhô ra được thu nhận bởi tế bào lân cận, chuyển thành một không bào có màng kép chứa vi khuẩn. Không bào này lại bị ly giải một lần nữa, giải phóng vi khuẩn vào bào tương để bắt đầu một chu kỳ nhân lên khác. Sự lật đổ khung xương tế
+bào của vật chủ hỗ trợ sự sống sót của vi khuẩn trong bào tương và thúc đẩy sự phổ biến qua các
+mô biểu mô. Thay vào đó, các loài Burkholderia kích hoạt tế bào vật chủ bị nhiễm hòa màng của nó
+với các tế bào lân cận theo cách phụ thuộc vào T6SS, tạo thành một tế bào khổng lồ nhiều nhân với
+tế bào chất liên tục. SỰ SỐNG SÓT TRONG KHÔNG BÀO
+Sau khi được đưa vào tế bào, phần lớn các vi khuẩn gây bệnh xâm lấn vẫn nằm trong một không
+bào. Các không bào thu nhận bình thường đi vào con đường nội bào (endosomal pathway), tiếp
+nhận các protein vật chủ thúc đẩy sự trưởng thành của túi, acid hóa và thoái hóa các thành phần bên
+trong. Nhiều vi khuẩn gây bệnh chứa trong các endosome này lật đổ sự vận chuyển nội bào này
+theo những cách ngăn chặn sự trưởng thành của endosome và sự thoái hóa mầm bệnh bởi lysosome. Một phân nhóm riêng biệt của vi khuẩn chủ động phá hủy tính toàn vẹn của màng không bào, nhờ
+đó thoát vào bào tương, nơi chúng nhân lên. Đối với vi khuẩn vẫn ở trong không bào, các protein
+hiệu ứng vi khuẩn khác nhau được vận chuyển bởi các hệ thống bài tiết hoặc vào trong khoang
+không bào hoặc qua màng không bào vào trong bào tương (Hình 125-1), nơi các protein này thao
+túng các quá trình của vật chủ để mang lại lợi ích cho mầm bệnh. CÁC HỆ THỐNG BÀI TIẾT TYPE III
+T3SS (Hình 125-1) là các hệ thống độc lực đa năng, giúp các vi khuẩn như P. aeruginosa duy trì
+trạng thái ngoại bào, nhưng lại thúc đẩy cả sự thu nhận lẫn sự sống sót nội bào của các mầm bệnh
+nội bào S. enterica serovar Typhimurium, các loài Chlamydia, và Shigella spp. S. enterica serovar
+Typhimurium sử dụng các T3SS riêng biệt cho sự xâm lấn và duy trì sau đó của không bào chứa
+Salmonella (SCV), trong khi Chlamydia và Shigella mỗi loài chỉ mã hóa một hệ thống như vậy. Các
+protein hiệu ứng được vận chuyển là những yếu tố quyết định chính đến lối sống
+T3SS được mô tả ở trên ở chỗ chúng tạo thành một bộ máy đa protein chứa một kênh liên tục giữa
+tế bào chất của vi khuẩn và bào tương của tế bào nhân thực. Tuy nhiên, T4SS đa dạng hơn về mặt
+chức năng so với T3SS, ở chỗ (1) chúng hiện diện ở cả vi khuẩn Gram âm và Gram dương cũng
+như một số vi khuẩn cổ, (2) một phân nhóm lớn của T4SS vận chuyển DNA trong một quá trình gọi
+là tiếp hợp (conjugation), và (3) một số T4SS vận chuyển protein, điển hình là độc tố, vào các tế
+bào vi khuẩn chứ không phải tế bào nhân thực. Không ngạc nhiên khi T4SS cũng thể hiện sự đa
+dạng cấu trúc to lớn. Đối với các mầm bệnh ở người L. pneumophila và Coxiella burnetii, các protein hiệu ứng vi khuẩn
+được vận chuyển qua màng không bào vào bào tương tế bào bởi T4SS làm thay đổi sự trưởng thành
+của không bào theo cách làm cho nó trở nên thuận lợi cho sự sống sót của vi khuẩn; không bào tạo
+thành được gọi tương ứng là không bào chứa Legionella hoặc không bào chứa Coxiella (LCV hoặc
+CCV). Các protein hiệu ứng được vận chuyển sẽ ngăn chặn sự dung hợp của lysosome với không
+bào, do đó ngăn chặn sự thoái hóa vi khuẩn bởi các enzyme lysosome; thao túng các con đường vận
+chuyển túi của vật chủ; và tái cấu trúc các màng nội bào để làm thay đổi hàm lượng lipid và protein
+của màng không bào. Ví dụ, phospholipase VipD của L. pneumophila, một cơ chất của T4SS, làm
+giảm nồng độ phosphatidylinositol 3-phosphate trên LCV, nhờ đó ngăn cản sự thu hút protein vật
+chủ Rab5 GTPase, vốn tham gia vào quá trình trưởng thành của endosome. Màng LCV trưởng
+thành chứa nhiều đặc điểm giống với mạng lưới nội chất của tế bào. Trong trường hợp của C. burnetii, không bào thể hiện nhiều đặc tính giống lysosome hơn, bao gồm pH tương đối thấp, kích
+hoạt sự vận chuyển các yếu tố hiệu ứng của T4SS. Các yếu tố hiệu ứng vi khuẩn được vận chuyển
+sẽ kích thích sự thu hút túi hiệu quả từ mạng lưới endosome và tự thực bào (xem "Tự thực bào" bên
+dưới), làm tăng khối lượng lớn màng của CCV cho đến khi nó chiếm phần lớn bào tương. Đối với
+cả L. pneumophila và C. burnetii, các không bào chứa vi khuẩn đã trưởng thành đều thuận lợi cho
+sự nhân lên của vi khuẩn và sự sống sót lâu dài. CÁC HỆ THỐNG BÀI TIẾT KHÁC
+Francisella tularensis, tác nhân căn nguyên của bệnh nhiễm trùng lây truyền từ động vật sang
+người tularemia, là một vi khuẩn nội bào tùy ngộ Gram âm thể hiện tính hướng với đại thực bào. F. tularensis cư trú trong một thể thực bào, mà sự trưởng thành của nó bị vi khuẩn làm chậm lại bằng
+cách tái cấu trúc thành phần lipid của màng không bào thông qua hoạt động của hệ thống bài tiết
+type VI (T6SS; Hình 125-1). F. tularensis sau đó tránh bị phá hủy bởi các enzyme lysosome bằng
+cách thoát vào bào tương, nơi nó nhân lên. Một mầm bệnh khác cũng thoát vào bào tương của đại
+thực bào là mầm bệnh đường hô hấp Mycobacterium tuberculosis. Ở đây, hệ thống bài tiết type VII
+(T7SS) ESX-1 là cần thiết để làm ly giải màng thể thực bào. Đối với cả hai mầm bệnh này, chỉ có
+một vài yếu tố hiệu ứng của hệ thống bài tiết tương ứng được đặc trưng, và quá trình ly giải màng
+thể thực bào vẫn còn chưa được hiểu rõ. THU NHẬN CHẤT DINH DƯỠNG
+Bất kể vị trí nhiễm vi khuẩn là ở đâu, các vi sinh vật đều phải thu nhận chất dinh dưỡng để nhân lên. Cả mầm bệnh ngoại bào và không bào đều phải khắc phục các điều kiện nghèo dinh dưỡng của
+những vị trí này. Cũng tác động đến vi khuẩn ngoại bào là hệ vi sinh vật, vốn đóng góp vào khả
+năng miễn dịch dinh dưỡng thông qua sự cạnh tranh về tài nguyên (Chương 484). Các vi khuẩn gây
+bệnh sở hữu một kho vũ khí gồm các cơ chế thu nhận dinh dưỡng để vượt qua những thách thức
+này. Ví dụ, khi gặp stress oxy hóa, để tối đa hóa sự hấp thu chất dinh dưỡng, một số mầm bệnh tiết
+ra các protein liên kết ion kim loại thông qua T4SS (Hình 125-1) và điều hòa tăng biểu hiện của các
+thụ thể bề mặt tế bào. Nhiều vi khuẩn thao túng sự hạn chế chất dinh dưỡng của vật chủ, trong đó
+các vi khuẩn nội bào thường vận chuyển các yếu tố ức chế dịch mã mRNA của vật chủ để làm tăng
+nguồn dự trữ acid amin có sẵn. Các mầm bệnh bên trong không bào đã tiến hóa các phương pháp
+chuyển hướng vận chuyển chất dinh dưỡng của vật chủ đến các không bào này (xem "Vận chuyển
+nội bào" bên dưới). VẬN CHUYỂN NỘI BÀO (CELLULAR TRAFFICKING)
+Do môi trường không bào nghèo chất dinh dưỡng, vi khuẩn sống sót trong các không bào đã tiến
+hóa các chiến lược tinh vi để thao túng các quá trình của vật chủ nhằm đáp ứng nhu cầu chuyển hóa
+của chúng. Các mầm bệnh trong không bào điều hòa sự vận chuyển endosome để ngăn chặn sự
+thoái hóa bởi các khoang lysosome. Trong khi các sự tái sắp xếp khung xương tế bào được điều hòa
+bởi các GTPase nhỏ thuộc họ Rho, sự vận chuyển các túi qua bào tương tế bào được kiểm soát bởi
+các GTPase Rab và Arf. Sự cùng tiến hóa của vi khuẩn cư trú trong không bào với các vật chủ nhân
+thực của chúng đã thúc đẩy việc thu nhận các miền giống nhân thực trong nhiều protein hiệu ứng vi
+khuẩn được tiết ra. Nhiều protein hiệu ứng này bắt chước các protein vận chuyển tế bào của vật chủ
+như các yếu tố trao đổi nucleotide guanine (GEF), vốn điều hòa sự kích hoạt GTPase, và các thụ thể
+protein gắn yếu tố nhạy cảm với N-ethylmaleimide hòa tan (SNARE), vốn kiểm soát sự hợp nhất
+của túi với màng không bào và các màng khác. Các protein hiệu ứng vi khuẩn này gây ra sự tích tụ
+các dấu ấn protein và lipid của vật chủ trên màng không bào, nhờ đó khiến các không bào giống với
+các khoang khác của vật chủ. Do đó, các túi của vật chủ được chuyển hướng từ mạng lưới nội chất, bộ máy Golgi và các con đường chế tiết đến không bào chứa mầm bệnh, do đó cung cấp chất dinh
+dưỡng cho mầm bệnh. Các loài Chlamydia, vốn là vi khuẩn ký sinh nội bào bắt buộc, thu nhận các
+lipid có nguồn gốc từ vật chủ vào màng vi khuẩn. Việc phân tích các phương thức hoạt động của
+các protein hiệu ứng vi khuẩn đã tiết lộ những biến đổi hóa sinh mới của các chất điều hòa vận
+chuyển vật chủ. Ví dụ, T4SS của L. pneumophila tiết ra hai protein hiệu ứng làm bất hoạt GTPase
+Rab1 của tế bào: AnkX làm bất hoạt Rab1 bằng cách chuyển cho nó phospholipid
+phosphatidylcholine, và SidM làm biến đổi Rab1 bằng cách thêm một phân tử adenosine
+monophosphate vào nó. Vi khuẩn này vận chuyển >300 protein hiệu ứng qua T4SS của nó; một số
+protein này (các protein meta-effector) điều hòa hoạt tính của các protein hiệu ứng khác hơn là các
+yếu tố của vật chủ. Hoạt động phối hợp của nhiều protein hiệu ứng cung cấp sự kiểm soát không
+gian - thời gian chính xác đối với các quá trình của vật chủ.
+## NÉ TRÁNH CÁC ĐÁP ỨNG MIỄN DỊCH BẨM SINH
+Để vật chủ đáp ứng và thanh thải một bệnh nhiễm trùng, trước tiên vật chủ phải có khả năng cảm
+nhận được nó. Đường xâm nhập của nhiễm trùng và các đặc tính của mầm bệnh góp phần xác định
+bản chất của đáp ứng miễn dịch. Hệ thống miễn dịch của con người nhìn chung được coi là bao
+gồm hai nhánh: hệ thống miễn dịch bẩm sinh, được khởi xướng bởi các cảm biến được mã hóa
+trong dòng mầm, và hệ thống miễn dịch thu được (thích ứng), nơi các tế bào lympho được chọn lọc
+theo dòng để đáp ứng với các kháng nguyên đặc hiệu. Các tương tác ban đầu của mầm bệnh là với
+các loại tế bào vật chủ cụ thể, chịu ảnh hưởng bởi tính hướng mô của vi khuẩn; việc giải phóng các
+tín hiệu nguy hiểm và cytokine từ đáp ứng miễn dịch bẩm sinh sẽ định hình đáp ứng miễn dịch thu
+được sau đó. Biểu mô (ví dụ: ở đường ruột và đường hô hấp) thường là những mô đầu tiên mà mầm bệnh gặp
+phải. Các bề mặt niêm mạc của các biểu mô này được bao phủ bởi một lớp chất nhầy dạng gel chứa
+các immunoglobulin tiết, các peptide kháng khuẩn và vi khuẩn cộng sinh, tạo nên tuyến phòng thủ
+đầu tiên mà các mầm bệnh xâm nhiễm phải vượt qua (Chương 484). Trong đường tiêu hóa, hàng
+rào này có thể bị vượt qua thông qua việc chiếm đoạt các tế bào vi nếp gấp (tế bào M - microfold
+cells) ở biểu mô liên kết nang. Tế bào M lấy mẫu các kháng nguyên, bao gồm cả vi khuẩn gây bệnh
+còn nguyên vẹn, từ lòng ruột và vận chuyển chúng đến mô bạch huyết liên kết ruột bên dưới trong
+một quá trình gọi là chuyển bào (transcytosis). Bên trong mô bạch huyết liên kết ruột, các tế bào
+đuôi gai, đại thực bào và bạch cầu trung tính nuốt các vật liệu đã được chuyển bào để tiêu hủy. Sự
+thoái hóa của vi khuẩn gây bệnh trong lysosome ở đại thực bào và tế bào đuôi gai sau đó có thể dẫn
+đến sự trình diện kháng nguyên, nơi các sản phẩm thủy phân được xử lý để hiển thị bởi các phức
+hợp phù hợp tổ chức chính (MHC). Những tế bào trình diện kháng nguyên này di chuyển qua hệ
+bạch huyết đến các hạch bạch huyết, nơi đáp ứng miễn dịch thu được được kích thích thông qua sự
+hoạt hóa của các dòng tế bào B và tế bào T. HỆ THỐNG BỔ THỂ
+Một khi vi khuẩn đã vượt qua các hàng rào biểu mô vào lớp đệm (lamina propria), chúng gặp phải
+các thành phần của miễn dịch dịch thể. Hệ thống bổ thể là một phức hợp gồm các protein huyết
+tương và protein cư trú tại mô có thể trải qua sự kích hoạt từ các dạng tiền protein hoặc zymogen
+của chúng để gắn nhãn mầm bệnh cho sự thực bào (sự opsonin hóa) hoặc trực tiếp ly giải chúng
+(Hình 125-3). Sự kích hoạt bổ thể bắt đầu bằng việc phát hiện mầm bệnh thông qua sự liên kết của
+các kháng thể lưu hành, được nhận diện bởi phức hợp C1 (con đường cổ điển), hoặc của các lectin
+(con đường lectin) với carbohydrate bề mặt. Các con đường này hội tụ tại sự lắng đọng của phức
+hợp C3 convertase trên vi khuẩn. Con đường nhánh (alternative pathway) là con đường kích hoạt bổ
+thể thứ ba, nhờ đó một phức hợp C3 convertase thay thế được hình thành tự phát hoặc bởi hoạt
+động của các yếu tố huyết tương, thúc đẩy sự khuếch đại dòng thác. Sự kích hoạt của các thành
+phần bổ thể tiếp theo dẫn đến việc sản xuất chemokine, sự opsonin hóa vi khuẩn, hoặc sự lắp ráp lỗ
+phức hợp tấn công màng trên bề mặt vi khuẩn, làm ly giải mầm bệnh. Các yếu tố độc lực của vi khuẩn đã được mô tả là có khả năng ức chế từng bước của con đường bổ
+thể, làm nổi bật tầm quan trọng của hệ thống kháng khuẩn này đối với khả năng miễn dịch của vật
+chủ. Các chiến lược can thiệp khác nhau của vi khuẩn bao gồm ngăn chặn sự nhận diện ban đầu
+bằng cách lắp ráp vỏ polysaccharide, biến đổi lipopolysaccharide (LPS) của vi khuẩn, thoái hóa các
+thành phần bổ thể và che giấu các bề mặt bằng các protein của vật chủ. Các liên cầu sử dụng nhiều
+cơ chế để trốn tránh bổ thể. Các protease của liên cầu ScpA và SpeB làm thoái hóa nhiều protein bổ
+thể, trong khi các protein M lộ trên bề mặt vi khuẩn liên kết với chất ức chế bổ thể C4BP, do đó
+ngăn chặn sự lắng đọng C3b. Lớp peptidoglycan dày của vi khuẩn Gram dương mang lại khả năng
+đề kháng khiêm tốn đối với sự ly giải qua trung gian phức hợp tấn công màng. Hơn nữa, liên cầu
+tạo ra một vỏ hyaluronic che chắn bề mặt vi khuẩn khỏi sự nhận diện của bổ thể. Để so sánh, Borrelia burgdorferi, tác nhân căn nguyên của bệnh Lyme, mã hóa một protein giống CD59 ức chế
+sự hoàn thành lắp ráp phức hợp tấn công màng. Trong khi nhiều mầm bệnh ức chế sự opsonin hóa, nhờ đó tránh được sự thực bào, các vi khuẩn khác, bao gồm các loài Francisella và Yersinia, lại
+thúc đẩy quá trình này, dẫn đến sự thu nhận vào khoang thực bào, nơi chúng nhân lên và ngăn chặn
+sự hợp nhất lysosome. LYSOSOME
+Lysosome là các bào quan dạng túi của hệ thống endosome chứa các enzyme thủy phân và kháng
+khuẩn trong một môi trường acid. Các enzyme này rất quan trọng cho việc tái chế vật liệu tế bào
+nhưng cũng tham gia vào việc tiêu diệt trực tiếp vi sinh vật và khởi xướng miễn dịch kháng khuẩn. Lysozyme là một enzyme lysosome thủy phân các chuỗi glycan polymer trong peptidoglycan, dẫn
+đến ly giải vi khuẩn. Các mảnh peptidoglycan được giải phóng sau đó có thể kích thích các thụ thể
+miễn dịch bẩm sinh để thúc đẩy khả năng miễn dịch kháng khuẩn. Lysozyme có hiệu quả cao chống
+lại hầu hết các vi khuẩn Gram dương; tuy nhiên, lớp peptidoglycan của vi khuẩn Gram âm nằm giữa
+màng ngoài và màng trong của vi khuẩn, khiến nó không thể tiếp cận được với lysozyme. Vi khuẩn
+Gram dương có thể làm giảm tính nhạy cảm của chúng đối với lysozyme bằng các biến đổi
+peptidoglycan ngăn chặn sự tiếp cận của lysozyme với chuỗi glycan, chẳng hạn như acetyl hóa các
+phân tử đường trong sợi glycan. Các chất chuyển hóa hiện diện bên trong lysosome cũng có thể góp
+phần vào khả năng miễn dịch; ví dụ, chất chuyển hóa có nguồn gốc từ ty thể itaconate tích tụ bên
+trong lysosome trong quá trình nhiễm đại thực bào với S. enterica serovar Typhimurium, nơi nó hạn
+chế sự phát triển của vi khuẩn.
+### Hình 125-3: Tổng quan về hệ thống bổ thể trong nhiễm khuẩn.
+[c125_03]
+ Nhãn trong sơ đồ: Phức hợp C1 (C1 complex); Con đường cổ điển (Classical pathway); Con
+đường nhánh (Alternative pathway); Các immunoglobulin (Immunoglobulins); Con đường
+lectin (Lectin pathway); C3 convertase; Sự opsonin hóa (Opsonization); Sự phân cắt C3 (C3
+cleavage); C5 convertase; Phức hợp tấn công màng (Membrane attack complex); Sự thực bào
+(Phagocytosis); Sự ly giải (Lysis); Pseudomonas aeruginosa, Streptococcus pyogenes, Francisella tularensis, Neisseria gonorrhoeae, Borrelia burgdorferi (xem sơ đồ gốc). Tổng quan về hệ thống bổ thể trong nhiễm khuẩn. Các con đường cổ điển và con đường lectin của
+sự kích hoạt bổ thể lần lượt được khởi xướng bởi sự gắn kết của phức hợp C1 với các kháng thể liên
+kết với vi khuẩn hoặc bởi các lectin liên kết với các gốc carbohydrate trên bề mặt vi khuẩn. Một
+dòng thác phân cắt protein tạo ra phức hợp C3 convertase trên bề mặt vi khuẩn, phức hợp này khi
+được hoạt hóa sẽ dẫn đến sự hình thành C5 convertase. Trong con đường nhánh, sự phân cắt C3 tự
+phát tạo thành các sản phẩm C3 thay thế dẫn đến sự opsonin hóa vi khuẩn và khuếch đại hoạt hóa
+C3 convertase. Cả ba con đường bổ thể đều hội tụ tại điểm hoạt hóa C3 convertase. Theo cách
+tương tự như đối với vi khuẩn được opsonin hóa bằng immunoglobulin lưu hành, vi khuẩn được
+opsonin hóa liên kết với các thụ thể bề mặt của tế bào thực bào, kích hoạt sự bắt giữ chúng để tiêu
+hủy và kích thích hệ thống miễn dịch thu được. C5 convertase, được tạo ra bởi sự hoạt hóa C3
+convertase thông thường, sẽ thu hút thêm các protein bổ thể để tạo thành phức hợp tấn công màng
+trực tiếp ly giải vi khuẩn. Nhiều vi khuẩn gây bệnh ức chế các điểm cụ thể trong dòng thác bổ thể, một số điểm được hiển thị bằng các mũi tên đầu tù; ngược lại, các vi khuẩn khác, chẳng hạn như
+Francisella spp., lại thúc đẩy sự opsonin hóa của chính chúng và sự thực bào sau đó, cho phép
+chúng tiếp cận ổ sinh thái nhân lên nội bào của mình.
+## CÁC PEPTIDE KHÁNG KHUẨN
+Các peptide kháng khuẩn, chẳng hạn như defensin và cathelicidin mang điện tích dương, tập trung
+nhiều trong các khoang thoái hóa. Các phân tử này liên kết với bề mặt mang điện tích âm của vi
+khuẩn và phá vỡ tính toàn vẹn của LPS ở màng ngoài vi khuẩn Gram âm và acid teichoic ở thành tế
+bào vi khuẩn Gram dương. Nhiều vi khuẩn gây bệnh biến đổi bề mặt của chúng để làm giảm điện
+tích âm thuần, do đó làm giảm sự gắn kết của các peptide kháng khuẩn mang điện tích dương. S. aureus và mầm bệnh đường hô hấp Burkholderia cenocepacia tiết ra các protease phân cắt các
+peptide kháng khuẩn, tạo điều kiện thuận lợi cho sự sống sót tại các bề mặt niêm mạc và bên trong
+các thể thực bào. BÙNG NỔ OXY HÓA (OXIDATIVE BURST)
+Các mầm bệnh bị phơi nhiễm với các gốc oxy phản ứng (ROS) và các gốc nitơ phản ứng (RNS) do
+các tế bào đáp ứng với nhiễm trùng tạo ra. Một ví dụ được đặc trưng rõ là sự bùng nổ oxy hóa của
+bạch cầu trung tính, trong đó phức hợp màng nicotinamide adenine dinucleotide phosphate oxidase
+(NADPH oxidase) tạo ra các gốc tự do superoxide thông qua việc chuyển các electron đến oxy phân
+tử. Sự kích hoạt NADPH oxidase tại vị trí nhiễm trùng tạo ra các gốc oxy phản ứng trong thể thực
+bào của bạch cầu trung tính và/hoặc trong khoang ngoại bào. Các enzyme giải độc của vi khuẩn, bao gồm superoxide dismutase, peroxiredoxin và catalase, cho phép vi khuẩn sống sót qua đợt bùng
+nổ oxy hóa này. Nhiều vi khuẩn cũng có thể ngăn chặn hoạt tính của NADPH oxidase; một số mầm
+bệnh ngăn cản sự lắp ráp của phức hợp NADPH oxidase bằng sự biến đổi sau dịch mã của các
+GTPase nhỏ qua trung gian protein hiệu ứng T3SS. Tầm quan trọng của NADPH oxidase trong
+phòng thủ miễn dịch được làm nổi bật trên lâm sàng bởi tính nhạy cảm rõ rệt đối với một số bệnh
+nhiễm trùng do vi khuẩn và nấm ở những bệnh nhân mắc bệnh u hạt mạn tính, vốn là hậu quả của
+các alen không có chức năng đối với các tiểu đơn vị thiết yếu của phức hợp này. BẪY NGOẠI BÀO CỦA BẠCH CẦU TRUNG TÍNH (NETs)
+Sự bùng nổ oxy hóa cũng kích thích sự giải phóng yếu tố hoại tử khối u α (TNF-α) tiền viêm, các
+hạt bắt màu azur (azurophilic granules) và các bẫy ngoại bào của bạch cầu trung tính (NETs). NET
+là một mạng lưới chất nhiễm sắc bị khử cô đặc được đẩy ra ngoài mà người ta cho rằng sẽ bẫy các
+mầm bệnh, do đó hạn chế sự lây lan của chúng và tiêu diệt chúng. Các liên cầu mã hóa
+deoxyribonuclease (DNase) và nuclease của S. aureus thoái hóa các NET. S. aureus sau đó chuyển
+đổi các sản phẩm nucleotide của quá trình thoái hóa này thành deoxyadenosine, chất này hoạt động
+như một độc tố đại thực bào mạnh. Quá trình này chứng minh cách mà các vi khuẩn gây bệnh có
+thể sử dụng các đáp ứng kháng khuẩn để mang lại lợi ích cho chính chúng. CÁC THỤ THỂ NHẬN DIỆN MẪU, CÁC PROTEIN BẢO VỆ VÀ SỰ NÉ TRÁNH CHÚNG
+Tuyến phòng thủ đầu tiên để phát hiện mầm bệnh của hệ thống miễn dịch bẩm sinh là thông qua
+việc nhận diện các mẫu phân tử biểu thị sự hiện diện của mầm bệnh, được gọi là các mẫu phân tử
+liên quan đến mầm bệnh (PAMPs). Các protein vật chủ được gọi là các thụ thể nhận diện mẫu
+(PRRs) nhận diện PAMP, cho phép các tế bào xác định rằng một bệnh nhiễm trùng đang xảy ra. Các PRR liên kết với màng giám sát môi trường ngoại bào hoặc nội bào (endosomal), trong khi các
+PRR bào tương theo dõi các mối đe dọa bên trong bào tương. Các phối tử trong bào tương có xu
+hướng kích thích các đáp ứng tiền viêm mạnh hơn so với các phối tử ngoại bào, và việc phát hiện
+các PAMP có nguồn gốc từ vi khuẩn có xu hướng gợi ra đáp ứng viêm mạnh mẽ hơn so với việc
+phát hiện các PAMP có nguồn gốc từ virus. Do đó, cả vị trí dưới tế bào và tính đặc hiệu phối tử của
+PRR đều đóng vai trò quan trọng trong việc quyết định đặc tính và biên độ của một đáp ứng miễn
+dịch. Một lớp protein miễn dịch bẩm sinh khác, được gọi là các protein bảo vệ (guards), cũng có thể
+khởi xướng tín hiệu miễn dịch bẩm sinh trong một quá trình gọi là miễn dịch do yếu tố hiệu ứng
+kích hoạt (effector-triggered immunity). Trái ngược với sự liên kết trực tiếp của PRR với PAMP, các protein bảo vệ được kích hoạt khi cảm nhận được các hoạt động hoặc các thay đổi tế bào liên
+quan đến nhiễm trùng. SỰ PHÁT HIỆN CÁC PHỐI TỬ NGOẠI BÀO VÀ THỂ THỰC BÀO BỞI THỤ THỂ GIỐNG
+## TOLL (TLR)
+Các PRR được nghiên cứu rộng rãi nhất đối với các PAMP của vi khuẩn là các thụ thể giống Toll
+(TLRs), vốn liên kết với màng. Trên các tế bào thực bào, TLR có thể sử dụng các thụ thể dọn rác
+(scavenger receptors) làm thụ thể bề mặt đồng kích thích. Các TLR khác nhau nhận diện các phân
+tử bảo tồn riêng biệt bao gồm LPS, peptidoglycan, flagellin và acid nucleic (Bảng 125-3). Khi liên
+kết với các phối tử tương ứng của chúng, TLR kích hoạt sự lắp ráp các trung tâm tổ chức trên phân
+tử (supramolecular organizing centers), là các phức hợp protein lớn đóng vai trò làm nền tảng
+truyền tín hiệu cho sự dẫn truyền tín hiệu. Cuối cùng, tín hiệu TLR dẫn đến sự chuyển vị vào nhân
+của các yếu tố phiên mã, bao gồm yếu tố nhân-κB (NF-κB), AP-1 và các yếu tố điều hòa interferon
+(IRFs), những yếu tố này kích thích biểu hiện của các cytokine, chemokine và các gen khác liên
+quan đến miễn dịch (Hình 125-4). Biến đổi PAMP để ngăn chặn sự nhận diện miễn dịch Các mầm bệnh đã tiến hóa vô số chiến
+lược để tránh miễn dịch; một chiến lược phổ biến là che giấu PAMP. Ví dụ, TLR4 liên kết hiệu quả
+với LPS chứa lipid A bị acyl hóa 6 lần (hexa-acylated lipid A). Y. pestis, tác nhân căn nguyên của
+bệnh dịch hạch, tạo ra LPS acyl hóa 6 lần trong véc-tơ bọ chét, nhưng khi truyền sang vật chủ người
+thì chuyển sang sản xuất LPS acyl hóa 4 lần (tetra-acylated LPS), vốn không kích hoạt TLR4. LPS
+acyl hóa 4 lần cũng được tổng hợp bởi F. tularensis, H. pylori và mầm bệnh nha chu
+Porphyromonas gingivalis. Vi khuẩn cũng có thể che giấu sự nhận diện miễn dịch đối với roi. Roi của H. pylori tạo điều kiện
+thuận lợi cho vi khuẩn tiếp cận biểu mô dạ dày và là yếu tố thiết yếu cho độc lực. Flagellin, tiểu đơn
+vị protein đơn phân của roi, là một phối tử cho TLR5, nhưng H. pylori vượt qua sự nhận diện miễn
+dịch bằng cách tạo ra một epitop flagellin không liên kết với TLR5. Các mô-típ CpG trong DNA của động vật có vú thường bị methyl hóa, nhưng các mô-típ CpG
+Bảng 125-3: Các thụ thể nhận diện mẫu của hệ thống miễn dịch bẩm sinh và các phối tử của
+chúng
+## THỤ THỂ NHẬN DIỆN MẪU PHỐI TỬ HOẶC PHƯƠNG THỨC HOẠT HÓA
+TLR2 (với TLR1 hoặc TLR6) Lipoprotein TLR4 LPS
+TLR5 Flagellin TLR9 CpG DNA
+NLRP1 Sự phân cắt enzyme
+NLRP3 Dòng ion, tổn thương ty thể
+NLRP6 Acid lipoteichoic, RNA
+NAIPs/NLRC4 Flagellin/T3SS
+STING Các dinucleotide vòng
+NOD1 và NOD2 Peptidoglycan
+trong DNA của vi khuẩn thì không; do đó, trạng thái methyl hóa cung cấp một phương pháp phân
+biệt cái tôi (self) với cái không phải tôi (nonself). TLR9 nhận diện DNA không methyl hóa chứa
+CpG trong các khoang màng nội bào của hệ thống endosome. Liên cầu nhóm A tiết ra DNase Sda1
+làm thoái hóa DNA CpG, do đó làm giảm tính sinh miễn dịch của vi khuẩn bị ly giải. Ức chế tín hiệu NF-κB và MAPK Tín hiệu NF-κB đóng vai trò trung tâm trong việc kiểm soát cả
+khả năng miễn dịch kháng khuẩn và miễn dịch trạng thái ổn định. Vô số protein hiệu ứng của vi
+khuẩn nhắm vào các thành phần của con đường NF-κB theo những cách duy trì sự kìm hãm các gen
+tiền viêm phụ thuộc NF-κB, nhờ đó chống lại sự kích hoạt các đáp ứng miễn dịch bẩm sinh được
+kích hoạt bởi các PAMP bảo tồn của chúng. Nhiều vi khuẩn tạo ra các yếu tố độc lực với các miền giống nhân thực cho phép mầm bệnh chiếm
+đoạt sự dẫn truyền tín hiệu của vật chủ, bao gồm cả con đường NF-κB. Sự ubiquitination, một biến
+đổi sau dịch mã trong đó một chuỗi protein nhỏ ubiquitin được liên kết cộng hóa trị với một protein
+đích, là một cơ chế vi khuẩn phổ biến để ức chế tín hiệu của vật chủ. Ubiquitin được thêm vào một
+protein đích bởi một ubiquitin ligase E3, enzyme này chuyển ubiquitin từ một enzyme liên hợp
+ubiquitin E2 sang protein đích. Tùy thuộc vào cấu trúc chính xác của chuỗi ubiquitin, protein bị
+biến đổi sau đó sẽ bị thoái hóa bởi thể phân giải protein (proteasome), bị nhắm đích đến các khoang
+túi cụ thể, hoặc thu hút các protein thích ứng khởi xướng sự dẫn truyền tín hiệu. Sự chuyển vị của NF-κB vào nhân đòi hỏi sự phosphoryl hóa, ubiquitination và thoái hóa liên tiếp
+của IκBα bởi phức hợp IκB kinase (IKK), phức hợp này ở các tế bào nghỉ ngơi sẽ ức chế NF-κB; sự
+phân ly của phức hợp IKK khỏi NF-κB cho phép yếu tố sau chuyển vị vào nhân, nơi nó hoạt động
+như một yếu tố phiên mã (Hình 125-4C). T3SS của Shigella spp. vận chuyển vào tế bào một số
+ubiquitin ligase E3 nhắm vào các thành phần của con đường NF-κB để thoái hóa. Các mầm bệnh
+nội bào C. trachomatis và B. pseudomallei lần lượt tiết ra các deubiquitinase của vi khuẩn qua T3SS
+và T2SS, các enzyme này phân cắt gốc ubiquitin khỏi IκBα, do đó ngăn chặn sự thoái hóa của nó, duy trì NF-κB bị ức chế trong bào tương, và kìm hãm biểu hiện gen tiền viêm. Các hoạt tính enzyme khác của các yếu tố hiệu ứng vi khuẩn cũng có thể ức chế hoạt hóa NF-κB
+bằng các quá trình phụ thuộc hoặc không phụ thuộc ubiquitin. Shigella spp. và L. pneumophila lần
+lượt vận chuyển các yếu tố hiệu ứng qua T3SS và T4SS của chúng làm bất hoạt các enzyme E2 để
+ngăn chặn sự biến đổi và thoái hóa phức hợp IKK. EPEC và Shigella spp. giải phóng các cysteine
+methyltransferase ức chế sự biến đổi IKK, trong khi S. enterica serovar Typhimurium nhắm trực
+tiếp vào NF-κB để thoái hóa thông qua các yếu tố hiệu ứng T3SS có hoạt tính metalloprotease. Một con đường tế bào khác của tín hiệu tiền viêm được kích thích bởi PRR là dòng thác phosphoryl
+hóa mitogen-activated protein kinase (MAPK), kích hoạt yếu tố phiên mã AP-1. Yếu tố gây chết
+(lethal factor) ngoại độc tố metalloprotease của B. anthracis triệt tiêu dòng thác kinase này bằng
+cách phân cắt vùng đầu N của các MAPK. Các yếu tố hiệu ứng T3SS tương đồng của Yersinia spp., S. enterica serovar Typhimurium, và V. parahaemolyticus acetyl hóa các MAPK, ngăn chặn sự
+phosphoryl hóa của chúng. Cuối cùng, Shigella spp. và S. enterica serovar Typhimurium tạo ra các
+phosphothreonine lyase phân cắt các gốc threonine đã được phosphoryl hóa khỏi các MAPK, ngăn
+cản hoạt động của chúng. Phạm vi rộng lớn của các cơ chế protein hiệu ứng mà vi khuẩn sử dụng để lật đổ tín hiệu TLR và
+MAPK nhấn mạnh các vai trò quan trọng của những con đường này trong việc ngăn ngừa các mầm
+bệnh thiết lập tình trạng nhiễm trùng (Hình 125-4). Sự cảm nhận nhiễm trùng trong bào tương của PRR Trong khi môi trường ngoại bào được giám
+sát để tìm dấu hiệu nhiễm trùng bởi các TLR, thì bào tương được theo dõi bởi các PRR khác. Trong
+số các con đường truyền tín hiệu được kích hoạt khi nhận diện các vi khuẩn gây bệnh nội bào có các
+PRR trong bào tương NOD1 và NOD2, các thụ thể này kích hoạt tín hiệu NF-κB khi liên kết với
+các mảnh peptidoglycan bị biến đổi. Các PRR này rất quan trọng để phòng thủ chống lại nhiều vi
+khuẩn gây bệnh, tuy nhiên các đa hình trong các gen NOD1 và NOD2 lại mang lại tính nhạy cảm
+với bệnh viêm ruột. Một hệ thống giám sát miễn dịch bẩm sinh quan trọng khác trong bào tương (và
+đôi khi trong nhân) là con đường cyclic guanosine monophosphate–adenosine
+### Hình 125-4: Tổng quan về nhận diện miễn dịch bẩm sinh và đáp ứng đối với các vi khuẩn gây
+[c125_04]
+bệnh.
+ Nhãn trong sơ đồ: Acid nucleic, Peptidoglycan, LPS, Flagellin, PAMP ngoại bào (Nucleic
+acids Peptidoglycan LPS Flagellin Extracellular PAMPs); GBP, TLR, Miễn dịch bẩm sinh
+(GBPs TLRs Innate immunity); Sự thoái hóa IκBα (IκBα degradation); Các cơ chế
+(mechanisms); Sự thoái hóa (Degradation); Sự ubiquitination (Ubiquitination); NF-κB; Lắp ráp
+SMOC (SMOC assembly); Nhân (Nucleus); A GTPase miễn dịch (Immune GTPases); K+; Cạn
+kiệt chất dinh dưỡng (Nutrient depletion); Biểu hiện gen tiền viêm (Pro-inflammatory gene
+expression); Vỡ không bào (Vacuole rupture); Thể viêm (Inflammasome); Kích hoạt thể viêm
+(Inflammasome activation); PAMP/DAMP bào tương (Cytosolic PAMPs / DAMPs); Giải
+phóng cytokine (Cytokine release); Hình thành thực bào sơ khai (Phagophore formation); Hình
+thành không bào tự thực (Autophagosome formation); Tạo lỗ khí Gasdermin D (Gasdermin D
+pore formation); IL-1β; Thoái hóa (Degradation); Kích hoạt Caspase-1 (Caspase-1 activation);
+Chết tế bào do viêm (Pyroptosis); Lysosome; B Tự thực bào (Autophagy); C Các thể viêm
+(Inflammasomes) (xem sơ đồ gốc). Tổng quan về nhận diện miễn dịch bẩm sinh và đáp ứng đối với vi khuẩn gây bệnh. A. Các GTPase
+miễn dịch. Các protein thuộc họ GBP liên kết với bề mặt vi khuẩn, LPS bong ra từ bề mặt vi khuẩn, hoặc các không bào chứa mầm bệnh, phá vỡ tính toàn vẹn của mầm bệnh và dẫn đến ly giải vi
+khuẩn. Ngoài ra, việc gắn nhãn các mầm bệnh nội bào bằng các GTPase miễn dịch có thể kích thích
+sự ubiquitination của vi khuẩn và tiêu hủy nó bằng các cơ chế miễn dịch tự chủ của tế bào như tự
+thực bào. B. Tự thực bào. Sự nhận diện xâm nhập của vi khuẩn dẫn đến việc vật chủ cô lập mầm
+bệnh trong một không bào tự thực (autophagosome) và tiêu hủy mầm bệnh khi không bào tự thực
+dung hợp với các lysosome. Vi khuẩn có thể được gắn nhãn trực tiếp bằng ubiquitination, các
+không bào bị tổn thương được nhận diện bằng sự gắn kết của các galectin với các glycan bị bộc lộ,
+và/hoặc quá trình tự thực bào của tế bào có thể được kích hoạt để đáp ứng với cảm nhận sự đói dinh
+dưỡng. C. Các thụ thể nhận diện mẫu và truyền tín hiệu miễn dịch bẩm sinh. Các PAMP, DAMP và
+tín hiệu nguy hiểm được bảo tồn được nhận diện bởi tất cả các tế bào, kích hoạt các con đường
+truyền tín hiệu miễn dịch bẩm sinh và biểu hiện gen tiền viêm. Các TLR giám sát bề mặt tế bào và
+bên trong endosome để phát hiện các PAMP bao gồm LPS, acid nucleic và flagellin. Các PRR và
+protein bảo vệ trong bào tương, bao gồm NLR và ALR, nhận diện các phối tử tương tự cũng như
+các kích thích riêng biệt, bao gồm sự rối loạn cân bằng nội môi ion. Hoạt hóa TLR thúc đẩy sự lắp
+ráp trung tâm tổ chức trên phân tử và tín hiệu NF-κB. Trong điều kiện nghỉ, NF-κB bị giữ trong bào
+tương bởi IκBα, nhưng hoạt hóa TLR dẫn đến sự phosphoryl hóa, ubiquitination và thoái hóa IκBα, kéo theo sự giải phóng NF-κB. Sự chuyển vị của NF-κB vào nhân dẫn đến biểu hiện gen tiền viêm
+và sản xuất cũng như giải phóng cytokine. Kích thích các PRR và protein bảo vệ trong bào tương có
+thể dẫn đến sự lắp ráp các trung tâm tổ chức trên phân tử được gọi là thể viêm (inflammasome), dẫn
+đến hoạt hóa các caspase gây viêm. Một ví dụ được đặc trưng rõ là sự hoạt hóa caspase-1 bởi các
+thể viêm kinh điển và không kinh điển, tiếp theo là sự kích hoạt protein tạo lỗ GSDMD, sự trưởng
+thành và giải phóng các cytokine tiền viêm IL-1β và IL-18, và cái chết tế bào do viêm (pyroptosis). monophosphate (cGAMP) synthase-stimulator of interferon genes (cGAS-STING). Để đáp ứng với
+việc nhận diện DNA trong bào tương, cGAS tổng hợp chất truyền tin thứ hai cGAMP. Khi liên kết
+với cGAMP, STING kích hoạt yếu tố điều hòa interferon 3 (IRF3) và NF-κB, những yếu tố này sau
+đó thúc đẩy sự phiên mã của các gen tiền viêm được điều hòa bởi interferon. Các sản phẩm của các
+gen này bao gồm các cytokine cảnh báo các tế bào lân cận và thu hút các tế bào miễn dịch từ tuần
+hoàn, tạo ra một trạng thái miễn dịch nâng cao trong khu vực cục bộ. CÁC THỂ VIÊM (INFLAMMASOMES) Một số PRR trong bào tương, bao gồm các thành viên
+của các họ thụ thể giống NOD và giống AIM2 (tương ứng là NLR và ALR), có thể tạo mầm cho sự
+hình thành các trung tâm tổ chức trên phân tử được gọi là các thể viêm (inflammasomes). Khi liên
+kết với một PAMP, các PRR này oligomer hóa và thu hút tiền enzyme procaspase-1; một số PRR
+thu hút trực tiếp procaspase-1, trong khi các PRR khác liên kết với protein thích ứng ASC, chất này
+sau đó thu hút procaspase-1. Khi được thu hút, procaspase-1 trải qua sự phân cắt tự xúc tác, do đó
+chuyển đổi thành caspase-1 hoạt động và hoàn thành việc hình thành một thể viêm hoạt động. Các
+PRR có khả năng kích hoạt sự lắp ráp thể viêm bao gồm NAIP-NLRC4, AIM2 và NLRP6. Các
+protein bảo vệ chọn lọc cũng có thể kích hoạt sự lắp ráp thể viêm, bao gồm NLRP3, Pyrin và
+NLRP1. Ngoài ra, caspase-4 và caspase-5 (và enzym tương đồng ở chuột là caspase-11) đóng vai
+trò là các PRR thúc đẩy sự lắp ráp thể viêm NLRP3 "không kinh điển" (xem bên dưới). Tầm quan
+trọng của tín hiệu thể viêm được nhấn mạnh bởi vô số đa hình trong các gen liên quan đến thể viêm
+khiến cơ thể dễ mắc các rối loạn tự viêm hoặc tăng tính nhạy cảm với nhiễm trùng. Khi được kích hoạt bên trong một thể viêm, các caspase thúc đẩy khả năng miễn dịch bằng cách
+phân cắt các protein hiệu ứng của thể viêm. Các yếu tố hiệu ứng của thể viêm được mô tả rõ nhất là
+gasdermin D (GSDMD) và các cytokine thuộc họ IL-1, bao gồm interleukin-1β (IL-1β) và IL-18. Sự phân cắt GSDMD giải phóng miền đầu N của nó, tạo thành các lỗ trên màng sinh chất; sự phân
+cắt các dạng zymogen của các cytokine họ IL-1 chuyển đổi chúng thành các cytokine trưởng thành, hoạt động, được giải phóng qua các lỗ GSDMD và liên kết với thụ thể IL-1, từ đó thúc đẩy tình
+trạng viêm mạnh mẽ (Hình 125-4). Sự hình thành các lỗ GSDMD trên màng sinh chất thường liên
+quan đến cái chết tế bào, được gọi là hiện tượng chết tế bào do viêm (pyroptosis). Các PRR tạo mầm thể viêm được kích hoạt bằng cách liên kết với các PAMP. Các NAIP cảm nhận
+protein kim của T3SS hoặc protein flagellin liên quan và sau đó thu hút NLRC4 để tạo mầm hình
+thành thể viêm. Nhiều mầm bệnh đã tiến hóa các cơ chế để vượt qua sự kích hoạt của thể viêm
+NAIP-NLRC4. Ở L. pneumophila, L. monocytogenes, P. aeruginosa và S. enterica serovar
+Typhimurium, sự biểu hiện flagellin bị kìm hãm trong quá trình nhiễm trùng; tương tự, ở S. enterica
+serovar Typhimurium, sự biểu hiện của một T3SS có tính sinh miễn dịch bị kìm hãm và sự biểu
+hiện của một T3SS ít sinh miễn dịch hơn được điều hòa tăng lên. S. enterica serovar Typhimurium
+cũng tạo ra một yếu tố hiệu ứng T3SS làm giảm sự biểu hiện NLRC4. AIM2 được kích hoạt khi
+liên kết với DNA sợi đôi trong bào tương, vốn được giải phóng trong quá trình ly giải vi khuẩn
+trong bào tương. Các biến đổi thành tế bào và màng của vi khuẩn làm giảm sự ly giải vi khuẩn sẽ
+làm giảm sự kích hoạt AIM2 trong quá trình nhiễm trùng trong bào tương. Nhìn chung, sự ức chế các thể viêm bởi các vi khuẩn gây bệnh cho phép các mầm bệnh tránh bị loại bỏ bởi hệ
+thống miễn dịch bẩm sinh. Thể viêm NLRP3 dường như được kích hoạt khi cảm nhận được stress tế bào và sự rối loạn cân
+bằng nội môi, bao gồm thông qua dòng ion, tổn thương ty thể và sự giải phóng DNA ty thể bị oxy
+hóa. Do các quá trình này được kích hoạt bởi tổn thương màng, NLRP3 có thể được kích hoạt bởi
+nhiều độc tố tạo lỗ của vi khuẩn; vi khuẩn có thể tránh kích thích NLRP3 bằng cách điều hòa giảm
+sản xuất độc tố. Thể viêm pyrin được kích hoạt khi có sự bất hoạt của các GTPase Rho, do đó đóng
+vai trò như một cảm biến đối với các rối loạn khung xương tế bào. C. dif icile, C. botulinum và B. cenocepacia đều tạo ra các protein hiệu ứng làm bất hoạt RhoA thông qua các biến đổi cộng hóa trị
+riêng biệt, gây chết tế bào do biến đổi khung xương tế bào actin nhưng cuối cùng lại thúc đẩy kích
+hoạt pyrin. Trong khi đó, NLRP1 hoạt động như một mồi nhử cho sự phân cắt bởi các protease của
+vi sinh vật hoặc các ubiquitin ligase E3; sự thoái hóa một phần của NLRP1 kích thích hoạt tính của
+nó và hiện tượng pyroptosis sau đó. Caspase-4 và caspase-5 kích hoạt sự hình thành thể viêm NLRP3 không kinh điển để đáp ứng với
+LPS. Trong tế bào người, LPS được liên kết bởi PRR NLRP11, chất này tạo điều kiện thuận lợi cho
+sự hoạt hóa caspase-4; ngoài ra, chính caspase-4 và caspase-5 có thể đóng vai trò như các PRR đối
+với LPS. Khi được hoạt hóa, các caspase này phân cắt GSDMD nhưng không phân cắt IL-1β; sự
+hình thành các lỗ màng GSDMD gián tiếp thúc đẩy sự hoạt hóa của thể viêm NLRP3, sau đó thể
+viêm này phân cắt IL-1β. S. flexneri tạo ra một protein hiệu ứng làm bất hoạt caspase-4 thông qua
+quá trình ADP-riboxanation, ngăn chặn các cơ chế ly giải vi khuẩn trong bào tương của tế bào vật
+chủ, do đó ngăn ngừa giải phóng LPS vào bào tương. Mặc dù caspase-4 và caspase-5 đóng vai trò
+quan trọng trong việc phòng thủ của vật chủ, chúng cũng góp phần vào tình trạng viêm bệnh lý
+trong nhiễm khuẩn huyết do vi khuẩn Gram âm, vì enzyme tương đồng ở chuột là caspase-11 làm
+tăng tỷ lệ tử vong trong các mô hình nhiễm khuẩn huyết ở chuột. Các GTPase miễn dịch Trong nhiều đợt nhiễm trùng, tương tác ban đầu của mầm bệnh kích hoạt
+biểu hiện của các gen liên quan đến miễn dịch của vật chủ, giúp chuẩn bị (prime) cho các tế bào vật
+chủ có một đáp ứng mạnh mẽ hơn. Ví dụ, việc phát hiện vi khuẩn có thể thúc đẩy tín hiệu interferon, dẫn đến sản xuất họ protein gắn guanylate (GBP) của các GTPase miễn dịch. Các GBP được thu hút
+đến các không bào chứa mầm bệnh hoặc màng vi khuẩn và thúc đẩy giải phóng PAMP, biến chúng
+thành các phối tử có sẵn cho PRR. Một số GBP chiết xuất LPS từ bề mặt của các vi khuẩn Gram âm
+gây bệnh trong bào tương, tạo điều kiện thuận lợi cho sự kích hoạt thể viêm không kinh điển. Các
+GBP góp phần vào sự ly giải F. novicida (một phân loài của F. tularensis) và Neisseria meningitidis, gây giải phóng DNA vi khuẩn vào bào tương. Việc thu hút GBP đến Shigella spp. ngăn chặn
+chuyển động dựa trên actin của vi khuẩn và thúc đẩy sự ubiquitination vi khuẩn, nhắm đích vi
+khuẩn cho sự thoái hóa bởi proteasome; đồng thời, Shigella spp. tiết ra một protein hiệu ứng làm
+ubiquitinate các GBP, nhắm chúng đến sự thoái hóa.
+Ức chế chết tế bào không do pyroptosis Một số loại chết tế bào có điều hòa (được lập trình) ngoài
+pyroptosis có thể xảy ra, trong đó hoại tử tế bào theo chương trình (necroptosis) có viêm và chết
+theo chương trình không viêm (apoptosis) là được đặc trưng rõ nhất. Trong necroptosis, sự kích
+hoạt bất kỳ con đường truyền tín hiệu miễn dịch bẩm sinh nào (interferon-γ, TLR) đều dẫn đến sự
+lắp ráp phụ thuộc vào kinase của một phức hợp lỗ màng sinh chất gây ly giải tế bào và giải phóng
+các DAMP vào khoang ngoại bào, các sự kiện này gây ra một đáp ứng viêm dữ dội. Necroptosis có
+thể thúc đẩy cả tình trạng viêm bệnh lý và khả năng miễn dịch kháng khuẩn. Trong apoptosis, các tế bào co đặc lại và hình thành các bóng màng (membranous blebs) mà không
+giải phóng các thành phần bào tương và do đó không gây viêm ở các mô lân cận. Các bóng
+apoptosis và tế bào chết được đại thực bào xử lý trong một quá trình gọi là dọn dẹp tế bào chết
+(efferocytosis). Ngoài vai trò trong quá trình nhiễm trùng, apoptosis đóng vai trò then chốt trong sự
+phát triển và cần thiết cho sự đổi mới tế bào bình thường ở nhiều mô biểu mô, bao gồm cả ruột. Apoptosis có thể được khởi xướng bởi các kích thích nội tại hoặc bên ngoài tế bào, dẫn đến việc
+kích hoạt các caspase đặc hiệu cho apoptosis để phá hủy các thành phần tế bào. Con đường nội tại
+xảy ra khi mất điện thế màng ty thể, điều này thường xảy ra trong quá trình nhiễm trùng do stress tế
+bào hoặc hoạt động của các độc tố vi khuẩn. Con đường bên ngoài có thể được kích thích bởi các
+tương tác của các thụ thể chết trên bề mặt tế bào với các phối tử tiền viêm như TNF-α. Các mầm bệnh đường tiêu hóa S. enterica serovar Typhimurium, Yersinia enterocolitica, và E. coli
+gây bệnh ức chế sự dẫn truyền tín hiệu từ các thụ thể chết trên bề mặt tế bào bằng cách làm biến đổi
+hoặc phân cắt các thành phần của các trung tâm tổ chức trên phân tử liên kết với thụ thể chết (Hình
+125-4), do đó ngăn chặn cái chết tế bào. Sự ức chế tín hiệu apoptosis ngoại sinh có thể kích thích
+các con đường chết tế bào gây viêm thay thế, bao gồm necroptosis, làm nổi bật sự dư thừa chức
+năng của các con đường chết tế bào trong một số bối cảnh. Các loài Chlamydia trong không bào kích hoạt các con đường sinh tồn thông qua tín hiệu
+phosphoinositide 3-kinase (PI3K) và Wnt/β-catenin, đồng thời ức chế apoptosis. Các protein hiệu
+ứng T4SS của L. pneumophila và C. burnetii trong không bào ức chế apoptosis bằng cách cô lập
+các yếu tố thúc đẩy apoptosis của vật chủ. Cyclomodulin, một nhóm protein hiệu ứng của vi khuẩn
+làm ngừng chu kỳ tế bào, được vận chuyển vào tế bào bởi EPEC và EHEC. Cyclomodulin Cif khử
+amid ubiquitin và các protein liên quan, làm bất hoạt các ligase E3 của vật chủ tham gia vào sự tiến
+triển chu kỳ tế bào và do đó làm giảm sự thay mới của biểu mô; sự phá vỡ này có thể được cảm
+nhận bởi các tế bào vật chủ và kích hoạt các con đường chết tế bào khác. Sự đa dạng của các cơ chế
+mà vi khuẩn tích lũy để điều hòa các con đường chết của tế bào vật chủ làm nổi bật tầm quan trọng
+của các con đường này trong quá trình nhiễm trùng. Hiện tượng tự thực (Autophagy) Các tế bào vật chủ triển khai các cơ chế miễn dịch tự chủ của tế
+bào để vô hiệu hóa các mối đe dọa từ vi sinh vật. Một cơ chế như vậy là hiện tượng tự thực, giúp tái
+chế các bào quan và phức hợp protein bằng cách tạo ra các khoang màng kép (không bào tự thực - autophagosomes) xung quanh hàng hóa và đưa các thành phần của chúng đến lysosome; hàng hóa
+sau đó bị thoái hóa thành các acid amin và các phân tử khác. Tự thực có thể cô lập và xử lý các
+mầm bệnh trong bào tương; các phân tử liên kết polysaccharide của vật chủ được gọi là galectin có
+thể liên kết với vi sinh vật và kích thích sự ubiquitination bề mặt vi khuẩn, thúc đẩy sự thu hút LC3, một protein vật chủ kích hoạt sự bao bọc vào các không bào tự thực. Các vi khuẩn gây bệnh nội bào phải ức chế hiện tượng tự thực để tồn tại. Các cơ chế phổ biến được
+vi khuẩn sử dụng để can thiệp vào quá trình tự thực bao gồm che giấu các vị trí ubiquitination của
+vi khuẩn, ức chế sự trưởng thành của không bào tự thực và làm thay đổi các con đường điều hòa tự
+thực của vật chủ. L. monocytogenes thu hút yếu tố vật chủ Arp2/3 để che phủ bề mặt vi khuẩn, F. tularensis tạo ra kháng nguyên O của LPS ngăn cản sự tiếp cận bề mặt của các ligase E3, và S. flexneri tạo ra một protein hiệu ứng ngăn chặn sự ubiquitination của protein bề mặt vi khuẩn IcsA. Để ức chế dòng tự thực bào, L. pneumophila tiết ra một protein hiệu ứng phân cắt LC3, S. enterica
+serovar Typhimurium tiết ra các protein hiệu ứng ngăn chặn sự kích hoạt của một kinase cần thiết
+cho sự tạo thành không bào tự thực, và M. tuberculosis cùng C. trachomatis ngăn cản sự dung hợp
+giữa không bào tự thực và lysosome. Một yếu tố kích hoạt chuyển hóa quan trọng của quá trình tự
+thực là sự cạn kiệt acid amin trong tế bào, xảy ra khi các mầm bệnh nội bào hoạt động mạnh về
+chuyển hóa nhân lên và kích hoạt sự bất hoạt của một chất điều hòa tổng thể của quá trình chuyển
+hóa tế bào, đích của rapamycin ở động vật có vú (mTOR). Sự bất hoạt mTOR giải phóng kìm hãm
+đối với quá trình tự thực; các mầm bệnh xâm lấn bao gồm M. tuberculosis, S. enterica serovar
+Typhimurium và Shigella spp. có thể kích hoạt lại tín hiệu mTOR trong quá trình nhiễm trùng, do
+đó làm cùn mòn hiện tượng tự thực. Kiểm soát biểu sinh đối với các đáp ứng miễn dịch bẩm sinh Các đáp ứng miễn dịch bị rối loạn
+điều hòa (ví dụ: nhiễm khuẩn huyết, nhiễm COVID-19 nặng) có thể gây bệnh tật hoặc tử vong, trong khi các đáp ứng miễn dịch yếu có thể dẫn đến bệnh tật và tử vong do mầm bệnh gây ra. Một
+cơ chế tế bào thúc đẩy biên độ thích hợp của đáp ứng miễn dịch là huấn luyện miễn dịch bẩm sinh
+(innate immune training), trong đó các tế bào được chuẩn bị về mặt biểu sinh cho khả năng miễn
+dịch thông qua các biến đổi trong cấu trúc chất nhiễm sắc. Sự biến đổi sau dịch mã của các histone
+ảnh hưởng đến cấu trúc chất nhiễm sắc và sự tiếp cận của các yếu tố phiên mã với các yếu tố điều
+hòa trong DNA. Bằng chứng ngày càng tăng chỉ ra rằng hệ vi sinh vật làm thay đổi trạng thái
+methyl hóa của các promoter của các gen tham gia vào quá trình miễn dịch, tạo điều kiện thuận lợi
+cho các đáp ứng được điều chỉnh phù hợp đối với nhiễm trùng. Mầm bệnh cũng điều hòa các đáp
+ứng của vật chủ ở cấp độ biểu sinh. B. anthracis và L. pneumophila vận chuyển vào tế bào các
+histone methyltransferase kiểm soát tình trạng viêm và hoạt động của ribosome. Listeriolysin O của
+L. monocytogenes, lỗ T3SS của P. aeruginosa, và các độc tố tạo lỗ khác gây ra sự biến đổi biểu sinh
+thông qua
+những thay đổi trong cân bằng nội môi ion, do đó thao túng các hồ sơ biểu hiện gen của các tế bào
+vật chủ bị nhiễm trùng. ỨC CHẾ CÁC ĐÁP ỨNG MIỄN DỊCH THU ĐƯỢC
+Các tương tác sớm của mầm bệnh với tế bào vật chủ kích hoạt đáp ứng miễn dịch bẩm sinh, giải
+phóng các cytokine thu hút thêm các tế bào miễn dịch trình diện kháng nguyên đến vị trí nhiễm
+trùng. Để thiết lập tình trạng nhiễm trùng mạn tính, các vi khuẩn gây bệnh không chỉ cần ức chế hệ
+thống miễn dịch bẩm sinh mà còn phải tránh bị loại bỏ bởi đáp ứng miễn dịch thu được. Hệ thống
+miễn dịch thu được bao gồm các dòng tế bào lympho B và T được mở rộng theo dòng đã được hoạt
+hóa bởi các tế bào trình diện kháng nguyên, được đặc trưng rõ nhất là tế bào đuôi gai và đại thực
+bào. Tế bào B cần thiết cho miễn dịch dịch thể; các bệnh di truyền ảnh hưởng đến chức năng tế bào
+B thường biểu hiện bằng việc không thể sản xuất đủ hiệu giá kháng thể để thanh thải các nhiễm
+khuẩn ngoại bào. Tế bào T nhìn chung làm trung gian cho miễn dịch qua trung gian tế bào, giúp vật
+chủ thanh thải các tế bào bị nhiễm trùng. Sự hoạt hóa của tế bào T xảy ra bằng việc trình diện kháng
+nguyên đã được xử lý trên các phân tử MHC của các tế bào trình diện kháng nguyên. Sự kích hoạt
+của tế bào T được kiểm soát bởi tính đặc hiệu của các phân tử MHC và các thụ thể của chúng. Sự
+đa dạng to lớn của các thụ thể mà tế bào T sở hữu cho phép nhận diện tập thể một loạt các kháng
+nguyên. Các đột biến làm mất sự phát triển của hệ thống miễn dịch thu được dẫn đến suy giảm miễn
+dịch kết hợp nghiêm trọng (SCID), khiến cá thể cực kỳ dễ bị nhiễm trùng. M. tuberculosis khét tiếng với khả năng thiết lập các nhiễm trùng tiềm ẩn, tránh bị hệ thống miễn
+dịch loại bỏ trong nhiều thập kỷ. Sau khi bị thực bào, mầm bệnh kích thích bài tiết các cytokine ức
+chế miễn dịch, bao gồm IL-6, IL-10 và yếu tố phát triển biến đổi β (TGF-β). Kết quả là sự ức chế
+biểu hiện gen phụ thuộc interferon-γ, với sự điều hòa giảm MHC lớp II và các phân tử kích thích
+miễn dịch khác, gây ức chế sự cảm ứng các tế bào lympho T CD4+ hỗ trợ. Tương tự, B. pertussis
+kích thích tế bào đuôi gai tạo ra IL-10, làm lệch hướng sự trưởng thành của tế bào T thành các tế
+bào T điều hòa, làm giảm đáp ứng miễn dịch. Protein hiệu ứng T3SS SteD của S. enterica serovar
+Typhimurium làm cạn kiệt các phân tử MHC lớp II khỏi bề mặt tế bào đuôi gai thông qua việc kích
+hoạt ubiquitin ligase E3 MARCH8. MARCH8 ubiquitinate hóa MHC lớp II, can thiệp vào quá trình
+vận chuyển của nó đến bề mặt tế bào và do đó làm giảm tương tác với tế bào lympho T và sự hoạt
+hóa tiếp theo của chúng. Ngoài việc ngăn chặn các tế bào trình diện kháng nguyên kích thích tế bào lympho, các mầm bệnh
+cũng có thể trực tiếp làm thay đổi hoạt tính của tế bào B và tế bào T. Yếu tố hiệu ứng T3SS của
+Yersinia là YopH, một protein tyrosine phosphatase, khử phosphoryl hóa các thụ thể của tế bào B
+và tế bào T và do đó ngăn chặn cả sự dẫn truyền tín hiệu khi được kích thích bởi các tế bào trình
+diện kháng nguyên lẫn sự hoạt hóa của tế bào lympho. Hội chứng sốc nhiễm độc do tụ cầu được
+gây ra bởi việc sản xuất các siêu kháng nguyên bởi S. aureus. Những ngoại độc tố gây viêm cực
+mạnh này là các chất kích hoạt mạnh mẽ các tế bào T, kích thích việc sản xuất cytokine dữ dội và
+đôi khi gây tử vong. Thay vì liên kết với các vùng biến đổi quyết định tính đặc hiệu của các phân tử
+MHC và thụ thể tế bào T, các siêu kháng nguyên liên kết với các vùng không đổi và do đó có thể
+kích hoạt không đặc hiệu một số lượng lớn tế bào T, kéo theo cơn bão cytokine. CÁC NGOẠI ĐỘC TỐ GÂY ĐỘC TẾ BÀO CỦA VI KHUẨN (BACTERIAL CYTOTOXINS)
+Nhiều vi khuẩn tạo ra các độc tố tế bào — các độc tố kích hoạt cái chết của tế bào vật chủ. Nhóm
+độc tố tế bào của vi khuẩn được đặc trưng rõ nhất là các độc tố AB, bao gồm một tiểu đơn vị có
+hoạt tính enzyme (A) và một tiểu đơn vị liên kết (B), tương tác với thụ thể tế bào. Họ độc tố này
+bao gồm độc tố Shiga của Shigella spp. và một số chủng E. coli gây bệnh, độc tố bạch hầu của
+Corynebacterium diphtheriae, độc tố ho gà của B. pertussis, và CTX của V. cholerae. Nhìn chung, khi liên kết với các thụ thể trên bề mặt tế bào, độc tố được nội nhập bào, sau đó tiểu đơn vị A
+chuyển vị qua màng endosome vào bào tương, nơi hoạt tính enzyme độc hại của nó được kích thích. CTX và độc tố ho gà ADP-ribosyl hóa các protein G điều hòa adenylate cyclase, do đó làm tăng
+nồng độ AMP vòng (cAMP) trong tế bào. Trong tế bào, cAMP tăng làm rối loạn cân bằng nội môi
+ion và apoptosis; ở cấp độ mô, cAMP nội bào tăng kích thích bài tiết clo qua CFTR và ức chế hấp
+thu natri clorua, thúc đẩy sự bài tiết dịch ồ ạt vào lòng ruột non và các triệu chứng tiêu chảy của
+bệnh tả. C. perfringens và P. aeruginosa tạo ra các độc tố không thuộc họ AB thực hiện ADP￾ribosyl hóa yếu tố kéo dài-2 (elongation factor-2), do đó ức chế quá trình dịch mã của vật chủ. S. enterica serovar Typhimurium và C. dif icile tạo ra các độc tố nhắm vào actin, ức chế các tái sắp
+xếp khung xương tế bào bình thường. Theo sự chi phối của các đích vật chủ bị biến đổi, các tác
+động của độc tố vi khuẩn lên tế bào vật chủ nhìn chung rơi vào một vài danh mục rộng về thao túng
+khung xương tế bào, ức chế tín hiệu miễn dịch bẩm sinh và chiếm đoạt sự vận chuyển nội bào. Các độc tố tạo lỗ là các yếu tố độc lực tiết ra được tạo ra bởi nhiều mầm bệnh ngoại bào, bao gồm S. pneumoniae, C. perfringens, B. anthracis và L. monocytogenes, cùng nhiều mầm bệnh khác. S. aureus tạo ra một số loại độc tố tạo lỗ, bao gồm leukocidin, hemolysin và các modulin hòa tan trong
+phenol. Leukocidin và hemolysin α và γ oligomer hóa trong màng sinh chất của vật chủ, dẫn đến ly
+giải tế bào vật chủ. Tính đặc hiệu theo loại tế bào của leukocidin và hemolysin được điều khiển bởi
+sự liên kết của độc tố với các thụ thể bề mặt tế bào cụ thể. Ngược lại, các modulin hòa tan trong
+phenol là các peptide lưỡng ái nhỏ chèn trực tiếp vào màng tế bào. Các độc tố ly giải bảo vệ S. aureus khỏi sự thực bào và ngăn cản vật chủ bị nhiễm phát triển một đáp ứng miễn dịch thu được
+mang tính bảo vệ. Tế bào vật chủ có thể chống lại các cytolysin bằng cách giải phóng exosome, là
+các túi đóng vai trò như mồi nhử bằng cách loại bỏ các cytolysin khỏi môi trường cục bộ. TỔN THƯƠNG MÔ VÀ SỰ PHÁT TÁN CỦA MẦM BỆNH
+Phần lớn bệnh lý liên quan đến nhiễm khuẩn là kết quả của các đáp ứng miễn dịch tiền viêm. Các tế
+bào bị nhiễm trùng có thể liên tục phát tín hiệu theo những cách cảnh báo hệ thống miễn dịch, mặc
+dù như đã mô tả ở trên, nhiều vi khuẩn tránh bị loại bỏ bởi các cơ chế tự chủ của tế bào và do các tế
+bào miễn dịch làm trung gian. Ở ruột, các liên kết vòng bịt làm trung gian cho các liên kết mật thiết
+giữa các tế bào biểu mô nhằm duy trì chức năng hàng rào mô, liên kết mạng lưới khung xương tế
+bào của các tế bào lân cận thông qua sự liên kết mật thiết của các phức hợp protein qua màng tế bào. Nhiều mầm bệnh đường ruột làm rối loạn tính toàn vẹn của biểu mô ruột hoặc bằng cách thao túng
+tính phân cực của tế bào hoặc bằng cách phá vỡ các liên kết giữa các tế bào. C. perfringens, V. cholerae, E. coli gây bệnh, Shigella spp. và S. enterica serovar Typhi đều tạo ra các độc tố trong
+đường tiêu hóa phá vỡ các liên kết vòng bịt, do đó làm gián đoạn chức năng hàng rào của mô và tạo
+điều kiện cho mầm bệnh tiếp cận mô sâu hơn. Độc tố lặp lại đa chức năng trong độc tố (MARTX)
+RtxA của V. cholerae gây biến dạng tròn tế bào và hỏng hàng rào thông qua hoạt tính liên kết chéo
+actin, nhưng lại tránh gợi ra các đáp ứng miễn dịch đáng kể bằng cách đồng thời làm bất hoạt
+phospholipase và các GTPase Rho. Các protease serine tự vận chuyển (SPATEs) của Shigella spp. và một số chủng E. coli gây bệnh thường được tiết vào lòng ruột hoặc lớp chất nhầy, tại đó chúng
+phân cắt các thành phần của liên kết biểu mô và mucin theo những cách tạo điều kiện thuận lợi cho
+sự thâm nhập mô. Tổn thương mô cho phép tiếp cận các lớp niêm mạc bên dưới, hệ bạch huyết và
+dòng máu; đối với một số mầm bệnh, sự tiếp cận này cho phép gieo rắc đến các cơ quan khác. Lây truyền sang vật chủ mới Vật chủ đại diện cho một ổ sinh thái nhân lên đối với các vi khuẩn
+gây bệnh, trong đó chúng nhân lên và được lây truyền sang các vật chủ mới. Phương thức lây
+truyền thường tương ứng với phương thức xâm nhập. Ví dụ, đối với các mầm bệnh đường hô hấp, ho do tổn thương mô ở phổi gây ra khí dung hóa mầm bệnh, cho phép vật chủ mới hít vào và định
+cư. Tương tự, các mầm bệnh đường tiêu hóa gây tiêu chảy và được lây truyền qua đường phân - miệng trực tiếp hoặc qua việc làm ô nhiễm hoa màu hoặc thực phẩm với chất thải từ một cá thể bị
+nhiễm bệnh. Sự hiểu biết về sự lây lan của các bệnh truyền nhiễm cho phép thiết lập các quy trình
+vệ sinh cơ bản giúp làm giảm đáng kể tỷ lệ lây truyền — ví dụ: rửa tay, khử nhiễm các bề mặt dùng
+chung và áp dụng các biện pháp giãn cách xã hội. Thực khuẩn thể và lối sống của mầm bệnh Nơi chứa của V. cholerae là môi trường nước. Bệnh
+mắc phải qua việc ăn uống nước biển hoặc hải sản bị ô nhiễm. Ở các vùng mà bệnh tả lưu hành, bệnh thể hiện các đỉnh theo mùa. Tính thời vụ này có liên quan đến sự bùng nổ của các virus nhắm
+vào vi khuẩn (thực khuẩn thể - bacteriophages), vốn lây nhiễm các cá thể vi khuẩn V. cholerae, nhân lên, rồi ly giải và tiêu diệt vật chủ vi khuẩn. Sự ly giải vi khuẩn giải phóng các hạt virus vào
+môi trường nước, tại đó chúng có thể lây nhiễm các vi khuẩn V. cholerae khác. Do đó, các thực khuẩn thể điều hòa số
+lượng mầm bệnh, với những tác động đối với dịch tễ học của bệnh. Liệu thực khuẩn thể có góp
+phần vào việc kiểm soát mang tính chu kỳ của các mầm bệnh khác hay không hiện vẫn chưa được
+biết. TỔNG KẾT
+Các vi khuẩn gây bệnh thể hiện vô số cơ chế định cư, bám dính, xâm lấn, phát tán và thao túng các
+con đường của vật chủ. Các bệnh truyền nhiễm xảy ra khi mầm bệnh thiết lập thành công bản thân
+chúng bên trong vật chủ. Các triệu chứng thường là kết quả của các cuộc chiến diễn ra sau đó giữa
+mầm bệnh và hệ thống miễn dịch. Sự đa dạng đáng kinh ngạc của các yếu tố quyết định độc lực làm
+nổi bật sự thành công của vật chủ trong việc chống lại nhiễm trùng. Việc làm sáng tỏ hơn nữa cách
+vi khuẩn gây bệnh sẽ giúp nâng cao hiểu biết của chúng ta về cả sinh học người lẫn sinh học vi sinh
+vật và sẽ mang lại những cơ hội mới cho sự can thiệp điều trị thành công chống lại các bệnh truyền
+nhiễm và bệnh lý viêm. Tài liệu tham khảo (References — giữ nguyên văn)
+Costa TRD et al: Secretion systems in gram-negative bacteria: Structural and mechanistic insights. Nat Rev Microbiol 13:343, 2015. Fitzgerald KA, Kagan JC: Toll-like receptors and the control of immunity. Cell 180:1044, 2020. Galluzzi L et al: Molecular mechanisms of cell death: Recommendations of the Nomenclature Committee on Cell Death 2018. Cell
+Death Differ 25:486, 2018. Jastrab JB, Kagan JC: Strategies of bacterial detection by inflammasomes. Cell Chem Biol 31:835, 2024. Lamason RL, Welch MD: Actin-based motility and cell-to-cell spread of bacterial pathogens. Curr Opin Microbiol 35:48, 2017. Remick BC et al: Effector-triggered immunity. Annu Rev Immunol 41:453, 2023. Ribet D, Cossart P: How bacterial pathogens colonize their hosts and invade deeper tissues. Microbes Infect 17:173, 2015. Rivera-Cuevas R et al: Human guanylate-binding proteins in intracellular pathogen detection, destruction, and host cell death
+induction. Curr Opin Immunol 84:102373, 2023. Stones DH, Krachler AM: Against the tide: The role of bacterial adhesion in host colonization. Biochem Soc Trans 44:1571, 2016. Tsolis RM, Bäumler AJ: Gastrointestinal host–pathogen interaction in the age of microbiome research. Curr Opin Microbiol 53:78, 2020. Wu YW, Li F: Bacterial interaction with host autophagy. Virulence 10:352, 2019.

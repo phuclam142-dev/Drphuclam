@@ -1,0 +1,98 @@
+{
+ "ch": 324,
+ "section": 9,
+ "title_vi": "Can thiệp thận học (Interventional Nephrology)",
+ "title_en": "Interventional Nephrology",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu phạm vi của can thiệp thận học trong tạo và bảo trì đường vào lọc máu.",
+  "Nắm được tiêu chuẩn mạch máu tạo lỗ rò động-tĩnh mạch (AVF), lưu lượng dòng chảy và biến chứng muộn của thẩm phân phúc mạc."
+ ],
+ "read": [
+  {
+   "t": "Can thiệp thận học tập trung vào đường vào lọc máu cho thẩm phân phúc mạc (PD) và lọc máu ngắt quãng (HD), sử dụng siêu âm và màn tăng sáng."
+  },
+  {
+   "t": "AVF tạo từ động mạch đường kính ≥2 mm và tĩnh mạch ≥3 mm thường đạt dòng chảy >500 mL/phút khi huyết áp tâm thu >100 mmHg. Xơ hóa phúc mạc dạng kén là biến chứng muộn nặng của PD liên quan viêm phúc mạc tái diễn."
+  }
+ ],
+ "points": [
+  {
+   "q": "Đường kính mạch máu tối thiểu thuận lợi để tạo lỗ rò động-tĩnh mạch (AVF) đạt dòng chảy >500 mL/phút?",
+   "a": "Động mạch đường kính ≥2 mm và tĩnh mạch đường kính ≥3 mm (khi huyết áp tâm thu >100 mmHg)."
+  },
+  {
+   "q": "Lưu lượng dòng chảy điển hình của AVF cẳng tay so với AVF cánh tay trên trưởng thành?",
+   "a": "AVF cẳng tay thường 500–700 mL/phút; AVF cánh tay trên trưởng thành thường 1.400–1.800 mL/phút (có thể tới 2.000–4.000 mL/phút sau vài năm)."
+  },
+  {
+   "q": "Biến chứng giai đoạn muộn đặc trưng của thẩm phân phúc mạc (PD) do viêm phúc mạc tái diễn kích hoạt?",
+   "a": "Xơ hóa phúc mạc dạng kén (encapsulating peritoneal sclerosis)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một lỗ rò động-tĩnh mạch (AVF) thường đạt thể tích dòng chảy >500 mL/phút (khi HATT >100 mmHg) nếu sử dụng mạch máu có đường kính tối thiểu bao nhiêu?",
+   "o": [
+    "Động mạch ≥8 mm và tĩnh mạch ≥10 mm",
+    "Động mạch ≥0,5 mm và tĩnh mạch ≥1 mm",
+    "Động mạch ≥2 mm và tĩnh mạch ≥3 mm",
+    "Chỉ cần tĩnh mạch ≥1,5 mm"
+   ],
+   "a": 2,
+   "e": "Động mạch ≥2 mm và tĩnh mạch ≥3 mm thường tạo AVF có lưu lượng >500 mL/phút khi HATT >100 mmHg.",
+   "ev": "một động mạch có đường kính ≥2 mm và một tĩnh mạch ≥3 mm thường sẽ có thể tích dòng chảy >500 mL/min khi huyết áp tâm thu >100 mmHg."
+  },
+  {
+   "q": "Biến chứng giai đoạn muộn nghiêm trọng của thẩm phân phúc mạc (PD) được cho là do viêm phúc mạc tái diễn kích hoạt là gì?",
+   "o": [
+    "Hẹp động mạch thận hai bên",
+    "Xơ hóa phúc mạc dạng kén (encapsulating peritoneal sclerosis)",
+    "Hội chứng Goodpasture",
+    "Thuyên tắc ối"
+   ],
+   "a": 1,
+   "e": "Xơ hóa phúc mạc dạng kén là biến chứng muộn nặng của PD liên quan viêm phúc mạc tái phát.",
+   "ev": "Xơ hóa phúc mạc dạng kén (encapsulating peritoneal sclerosis) là một biến chứng giai đoạn muộn của PD"
+  },
+  {
+   "q": "Lưu lượng dòng chảy điển hình của một AVF cẳng tay trưởng thành là khoảng bao nhiêu?",
+   "o": [
+    "10–20 mL/phút",
+    "50–100 mL/phút",
+    "3.500–4.500 mL/phút",
+    "500–700 mL/phút"
+   ],
+   "a": 3,
+   "e": "AVF cẳng tay có dòng chảy thấp hơn vùng cánh tay, thường đạt 500–700 mL/phút.",
+   "ev": "AVF cẳng tay thường có thể tích dòng chảy thấp hơn (500–700 mL/min)"
+  },
+  {
+   "q": "Lưu lượng dòng chảy điển hình của một AVF cánh tay trên trưởng thành ban đầu là khoảng bao nhiêu?",
+   "o": [
+    "1.400–1.800 mL/phút",
+    "100–200 mL/phút",
+    "300–400 mL/phút",
+    "6.000 mL/phút"
+   ],
+   "a": 0,
+   "e": "AVF cánh tay trên trưởng thành thường có lưu lượng 1.400–1.800 mL/phút (sau vài năm có thể lên 2.000–4.000 mL/phút).",
+   "ev": "Thể tích dòng chảy trong các AVF cánh tay trên trưởng thành này thường là 1400–1800 mL/min"
+  },
+  {
+   "q": "Tỷ lệ tử vong cao hơn ở bệnh nhân lọc máu tại Hoa Kỳ trong các nghiên cứu quốc tế có liên quan đến yếu tố đường vào nào?",
+   "o": [
+    "Tỷ lệ sử dụng cầu nối tự thân (AVF) thấp hơn",
+    "Tỷ lệ sử dụng AVF đạt 99%",
+    "Không sử dụng siêu âm đánh giá mạch máu",
+    "Chỉ dùng kim 25G"
+   ],
+   "a": 0,
+   "e": "Các nghiên cứu liên hệ tỷ lệ tử vong cao hơn với tỷ lệ hiện mắc AVF thấp hơn (do phụ thuộc AVG hoặc catheter nhiều hơn).",
+   "ev": "liên hệ sự gia tăng tử vong ở bệnh nhân lọc máu Hoa Kỳ với tỷ lệ hiện mắc AVF thấp hơn."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,102 @@
+{
+ "ch": 352,
+ "section": 10,
+ "title_vi": "Viêm gan mạn tính",
+ "title_en": "Chronic Hepatitis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm vững định nghĩa viêm gan mạn tính (viêm và hoại tử gan kéo dài ≥6 tháng) và các thuốc bước một điều trị viêm gan B mạn tính (entecavir, TDF, TAF, PEG IFN).",
+  "Hiểu nguyên tắc lựa chọn phác đồ DAA không chứa IFN điều trị viêm gan C mạn tính (chống chỉ định chất ức chế protease trong xơ gan mất bù, chống chỉ định ribavirin trong thai kỳ) và phác đồ glucocorticoid/azathioprine trong viêm gan tự miễn."
+ ],
+ "read": [
+  {
+   "t": "Viêm gan mạn tính là tình trạng viêm và hoại tử gan kéo dài ít nhất 6 tháng, gồm các nguyên nhân chính là virus (HBV, HCV, HDV), thuốc/độc chất, rượu, rối loạn chuyển hóa và tự miễn (AIH). Với viêm gan B mạn, trong tám thuốc được phê duyệt, PEG IFN, entecavir và tenofovir (TDF và TAF) là các thuốc bước một (các thuốc uống được ưa chuộng hơn PEG IFN dạng tiêm; lamivudine và adefovir đã bị thay thế vì kháng thuốc). Bệnh nhân có HBsAg dương tính chuẩn bị dùng ức chế miễn dịch cần dự phòng kháng virus đón đầu vì nguy cơ tái hoạt cao (~25% đến 68%); khi có kháng thuốc, hướng dẫn AASLD/EASL ưu tiên chuyển sang thuốc mới không kháng chéo."
+  },
+  {
+   "t": "Ở bệnh nhân viêm gan C mạn tính theo dõi 20 năm, khoảng 20–25% tiến triển thành xơ gan. Các phác đồ DAA đường uống không chứa IFN hiện nay (như sofosbuvir-velpatasvir, glecaprevir-pibrentasvir, sofosbuvir-ledipasvir, elbasvir-grazoprevir) đạt tỷ lệ SVR >95% cho hầu hết bệnh nhân có HCV RNA phát hiện được. Lưu ý quan trọng: bất kỳ phác đồ nào chứa chất ức chế protease (glecaprevir, grazoprevir, voxilaprevir) ĐỀU BỊ CHỐNG CHỈ ĐỊNH trong xơ gan mất bù (ưu tiên sofosbuvir phối hợp chất ức chế NS5A), và ribavirin bị chống chỉ định tuyệt đối trong thai kỳ. Với viêm gan tự miễn (AIH), trụ cột điều trị là glucocorticoid (prednisone/prednisolone), thường phối hợp thêm azathioprine sau 7–14 ngày khi đã thấy đáp ứng; sụp đổ nhiều tiểu thùy ban đầu hoặc bilirubin không cải thiện sau 2 tuần là dấu hiệu tiên lượng xấu."
+  }
+ ],
+ "points": [
+  {
+   "q": "Các thuốc bước một hiện nay trong điều trị viêm gan B mạn tính là gì?",
+   "a": "PEG IFN, entecavir và hai chế phẩm tenofovir (TDF và TAF); các thuốc đường uống (entecavir, tenofovir) thường được ưa chuộng hơn PEG IFN dạng tiêm, còn adefovir/lamivudine không còn là bước một."
+  },
+  {
+   "q": "Nhóm thuốc DAA nào bị chống chỉ định tuyệt đối ở bệnh nhân viêm gan C có xơ gan mất bù?",
+   "a": "Bất kỳ phác đồ nào chứa chất ức chế protease (glecaprevir, grazoprevir, voxilaprevir) đều bị chống chỉ định trong xơ gan mất bù; thay vào đó dùng phác đồ sofosbuvir phối hợp chất ức chế NS5A."
+  },
+  {
+   "q": "Tại sao phải điều trị dự phòng kháng virus đón đầu ở bệnh nhân mang HBsAg khi điều trị ức chế miễn dịch?",
+   "a": "Vì nguy cơ tái hoạt HBV rất cao (xảy ra ở ~25% và có khả năng lên tới 68% trường hợp), nên bất kỳ bệnh nhân nào có HBsAg phát hiện được đều được khuyến cáo dự phòng kháng virus đón đầu."
+  },
+  {
+   "q": "Nguyên tắc phối hợp azathioprine với glucocorticoid trong điều trị viêm gan tự miễn (AIH) là gì?",
+   "a": "Glucocorticoid (prednisone hoặc prednisolone) là trụ cột tạo lui bệnh; azathioprine được đưa vào 7–14 ngày sau khi bắt đầu corticosteroid và đã quan sát thấy đáp ứng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Những thuốc đường uống nào hiện được khuyến cáo là lựa chọn bước một cho điều trị viêm gan B mạn tính nhờ hiệu lực ức chế virus mạnh và hàng rào kháng thuốc cao?",
+   "o": [
+    "Lamivudine và adefovir",
+    "Telbivudine và lamivudine",
+    "Entecavir và tenofovir (TDF hoặc TAF)",
+    "Adefovir và sofosbuvir"
+   ],
+   "a": 2,
+   "e": "Entecavir và tenofovir (TDF, TAF) là các thuốc đường uống bước một trong viêm gan B mạn (cùng với PEG IFN dạng tiêm), đã thay thế lamivudine và adefovir.",
+   "ev": "Trong số tám phương pháp điều trị được phê duyệt, PEG IFN, entecavir, và hai chế phẩm tenofovir (TDF và TAF) được khuyến cáo là các thuốc bước một, và nhìn chung, các thuốc đường uống được ưa chuộng hơn PEG IFN dạng tiêm."
+  },
+  {
+   "q": "Một bệnh nhân nam 62 tuổi bị viêm gan C mạn tính kèm xơ gan mất bù Child-Pugh B (cổ trướng, bệnh não gan nhẹ). Nhóm thuốc kháng virus trực tiếp (DAA) nào sau đây BỊ CHỐNG CHỈ ĐỊNH ở bệnh nhân này?",
+   "o": [
+    "Các thuốc ức chế protease (glecaprevir, grazoprevir, voxilaprevir)",
+    "Thuốc ức chế NS5A (velpatasvir, ledipasvir)",
+    "Thuốc ức chế polymerase tương tự nucleoside (sofosbuvir)",
+    "Tất cả DAA đường uống đều chống chỉ định, phải dùng PEG IFN"
+   ],
+   "a": 0,
+   "e": "Bất kỳ phác đồ DAA nào chứa chất ức chế protease (glecaprevir, grazoprevir, voxilaprevir) đều bị chống chỉ định trong xơ gan mất bù; bệnh nhân xơ gan mất bù dùng sofosbuvir phối hợp một thuốc ức chế NS5A.",
+   "ev": "Bất kỳ phác đồ nào chứa chất ức chế protease đều BỊ CHỐNG CHỈ ĐỊNH trong xơ gan mất bù (glecaprevir, grazoprevir, voxilaprevir)."
+  },
+  {
+   "q": "Trong diễn tiến tự nhiên của viêm gan C mạn tính khi theo dõi trong 20 năm, tỷ lệ bệnh nhân tiến triển thành xơ gan vào khoảng bao nhiêu?",
+   "o": [
+    "20–25%",
+    "5–10%",
+    "1–3%",
+    "60–75%"
+   ],
+   "a": 0,
+   "e": "Ở bệnh nhân viêm gan C mạn tính được theo dõi trong 20 năm, tiến triển thành xơ gan xảy ra ở khoảng 20–25%.",
+   "ev": "Ở những bệnh nhân viêm gan C mạn tính được theo dõi trong 20 năm, tiến triển thành xơ gan xảy ra ở khoảng 20−25%."
+  },
+  {
+   "q": "Thuốc nào bị chống chỉ định tuyệt đối trong thai kỳ khi cân nhắc điều trị viêm gan C?",
+   "o": [
+    "Sofosbuvir",
+    "Tenofovir",
+    "Ledipasvir",
+    "Ribavirin"
+   ],
+   "a": 3,
+   "e": "Ribavirin bị chống chỉ định trong thai kỳ do gây quái thai; bất kỳ phác đồ nào chứa ribavirin đều không được sử dụng cho phụ nữ mang thai.",
+   "ev": "Ribavirin bị chống chỉ định trong thai kỳ; do đó, không nên sử dụng bất kỳ phác đồ nào bao gồm ribavirin."
+  },
+  {
+   "q": "Ở bệnh nhân viêm gan tự miễn (AIH) đang điều trị bằng corticosteroid, yếu tố nào sau đây báo hiệu tiên lượng đặc biệt xấu?",
+   "o": [
+    "Tăng IgG đa dòng nhẹ ban đầu nhưng giảm sau 1 tuần",
+    "Sự hiện diện của sụp đổ nhiều tiểu thùy trên mô bệnh học ban đầu và bilirubin huyết thanh không cải thiện sau 2 tuần điều trị",
+    "Nồng độ AST/ALT tăng gấp 5 lần lúc mới chẩn đoán ở bệnh nhân trẻ tuổi",
+    "Bổ sung azathioprine vào ngày thứ 10 sau khi dùng prednisone"
+   ],
+   "a": 1,
+   "e": "Các dấu hiệu tiên lượng đặc biệt xấu ở AIH gồm sụp đổ nhiều tiểu thùy trên mô học tại thời điểm biểu hiện và nồng độ bilirubin huyết thanh không cải thiện sau 2 tuần điều trị.",
+   "ev": "Các dấu hiệu tiên lượng đặc biệt xấu bao gồm sự hiện diện về mặt mô học của sụp đổ nhiều tiểu thùy tại thời điểm biểu hiện ban đầu và nồng độ bilirubin huyết thanh không cải thiện sau 2 tuần điều trị."
+  }
+ ],
+ "imgq": []
+}

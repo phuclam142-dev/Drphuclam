@@ -1,0 +1,102 @@
+{
+ "ch": 335,
+ "section": 10,
+ "title_vi": "Bệnh loét dạ dày tá tràng và các rối loạn liên quan",
+ "title_en": "Peptic Ulcer Disease and Related Disorders",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày định nghĩa bệnh loét dạ dày tá tràng (PUD), tỷ lệ hiện mắc tích lũy suốt đời tại Hoa Kỳ và các nhóm nguyên nhân chính.",
+  "Nêu được nguyên tắc thời gian điều trị phác đồ tiệt trừ H. pylori và lựa chọn thuốc bảo vệ tiêu hóa khi sử dụng NSAID ở người nguy cơ tiêu hóa trung bình không có yếu tố nguy cơ tim mạch."
+ ],
+ "read": [
+  {
+   "t": "Loét dạ dày tá tràng (PUD) được định nghĩa là sự phá vỡ tính toàn vẹn của niêm mạc dạ dày và/hoặc tá tràng dẫn đến một tổn thương khuyết hổng hoặc hốc loét khu trú do tình trạng viêm hoạt động. Tại Hoa Kỳ, tỷ lệ hiện mắc tích lũy suốt đời của PUD vào khoảng 8,4%, trong đó nam giới có tỷ lệ hiện mắc cao hơn một chút. Về mặt sinh bệnh học, bệnh liên quan chặt chẽ đến nhiễm Helicobacter pylori, sử dụng NSAID cũng như các yếu tố không liên quan đến H. pylori và NSAID."
+  },
+  {
+   "t": "Trong điều trị tiệt trừ vi khuẩn, các phác đồ đơn giản hơn (liệu pháp hai thuốc) và ngắn hơn (7 và 10 ngày) không hiệu quả bằng liệu pháp ba thuốc trong 14 ngày; ngoài ra, vonoprazan có thể vượt trội hơn thuốc ức chế bơm proton (PPI) khi phối hợp cùng kháng sinh. Ở những bệnh nhân có nguy cơ tiêu hóa trung bình nhưng không có yếu tố nguy cơ tim mạch khi cần điều trị chống viêm, có thể lựa chọn thuốc ức chế COX-2 đơn độc hoặc dùng một NSAID không chọn lọc kết hợp với PPI hoặc misoprostol."
+  }
+ ],
+ "points": [
+  {
+   "q": "Định nghĩa bệnh loét dạ dày tá tràng (PUD) theo mô bệnh học - hình thái tổn thương là gì?",
+   "a": "Là sự phá vỡ tính toàn vẹn của niêm mạc dạ dày và/hoặc tá tràng dẫn đến một tổn thương khuyết hổng hoặc hốc loét khu trú do tình trạng viêm hoạt động."
+  },
+  {
+   "q": "Tỷ lệ hiện mắc tích lũy suốt đời của PUD ở Hoa Kỳ là bao nhiêu?",
+   "a": "Khoảng ~8,4%, với tỷ lệ hiện mắc ở nam giới cao hơn một chút."
+  },
+  {
+   "q": "So sánh hiệu quả của liệu pháp hai thuốc hoặc phác đồ 7–10 ngày với liệu pháp ba thuốc 14 ngày là gì?",
+   "a": "Các phác đồ đơn giản hơn (liệu pháp hai thuốc) và ngắn hơn (7 và 10 ngày) không hiệu quả bằng liệu pháp ba thuốc trong 14 ngày."
+  },
+  {
+   "q": "Chiến lược dùng thuốc chống viêm ở bệnh nhân có nguy cơ tiêu hóa trung bình nhưng không có yếu tố nguy cơ tim mạch là gì?",
+   "a": "Có thể điều trị bằng thuốc ức chế COX-2 đơn độc hoặc bằng một NSAID không chọn lọc kết hợp với PPI hoặc misoprostol."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh loét dạ dày tá tràng (PUD) được định nghĩa chính xác là gì?",
+   "o": [
+    "Tình trạng xung huyết niêm mạc thực quản thoáng qua không kèm tổn thương sâu",
+    "Viêm mạn tính đại tràng lan tỏa chỉ ở lớp niêm mạc nông",
+    "Tăng sản tế bào thành dạ dày không có ổ loét",
+    "Sự phá vỡ tính toàn vẹn của niêm mạc dạ dày và/hoặc tá tràng tạo tổn thương khuyết hổng hoặc hốc loét khu trú do viêm hoạt động"
+   ],
+   "a": 3,
+   "e": "PUD được định nghĩa là sự phá vỡ tính toàn vẹn của niêm mạc dạ dày và/hoặc tá tràng dẫn đến tổn thương khuyết hổng hoặc hốc loét khu trú do tình trạng viêm hoạt động.",
+   "ev": "Loét dạ dày tá tràng được định nghĩa là sự phá vỡ tính toàn vẹn của niêm mạc dạ dày và/hoặc tá tràng dẫn đến một tổn thương khuyết hổng hoặc hốc loét khu trú do tình trạng viêm hoạt động."
+  },
+  {
+   "q": "Tỷ lệ hiện mắc tích lũy suốt đời của PUD ở Hoa Kỳ và xu hướng theo giới tính là gì?",
+   "o": [
+    "~2,1%, nữ giới cao hơn nhiều so với nam giới",
+    "~25%, hai giới bằng nhau tuyệt đối",
+    "~8,4%, nam giới cao hơn một chút",
+    "~0,5%, chỉ gặp ở nam giới"
+   ],
+   "a": 2,
+   "e": "Tỷ lệ hiện mắc tích lũy suốt đời của PUD ở Hoa Kỳ là ~8,4%, trong đó tỷ lệ hiện mắc ở nam giới cao hơn một chút.",
+   "ev": "Tỷ lệ hiện mắc tích lũy suốt đời của PUD ở Hoa Kỳ là ~8,4%, với tỷ lệ hiện mắc ở nam giới cao hơn một chút."
+  },
+  {
+   "q": "Phát biểu nào đúng về thời gian và cấu trúc phác đồ điều trị tiệt trừ?",
+   "o": [
+    "Các phác đồ đơn giản hơn (liệu pháp hai thuốc) và ngắn hơn (7 và 10 ngày) không hiệu quả bằng liệu pháp ba thuốc trong 14 ngày",
+    "Liệu pháp hai thuốc 7 ngày hiệu quả vượt trội so với liệu pháp ba thuốc 14 ngày",
+    "Phác đồ 10 ngày luôn đạt hiệu quả tương đương 14 ngày",
+    "Chỉ cần dùng kháng sinh đơn độc trong 5 ngày"
+   ],
+   "a": 0,
+   "e": "Các phác đồ đơn giản hơn (liệu pháp hai thuốc) và ngắn hơn (7 và 10 ngày) không hiệu quả bằng liệu pháp ba thuốc trong 14 ngày.",
+   "ev": "Các phác đồ đơn giản hơn (liệu pháp hai thuốc) và ngắn hơn (7 và 10 ngày) không hiệu quả bằng liệu pháp ba thuốc trong 14 ngày."
+  },
+  {
+   "q": "Khi phối hợp với kháng sinh trong điều trị, thuốc ức chế acid nào có thể vượt trội hơn PPI?",
+   "o": [
+    "Vonoprazan",
+    "Misoprostol",
+    "Sucralfate",
+    "Ranitidine"
+   ],
+   "a": 0,
+   "e": "Vonoprazan có thể vượt trội hơn PPI khi kết hợp với kháng sinh trong điều trị.",
+   "ev": "Vonoprazan có thể vượt trội hơn PPI khi kết hợp với kháng sinh trong điều trị"
+  },
+  {
+   "q": "Lựa chọn điều trị phù hợp cho người có nguy cơ tiêu hóa trung bình và không có các yếu tố nguy cơ tim mạch là gì?",
+   "o": [
+    "NSAID không chọn lọc đơn độc liều cao",
+    "Thuốc ức chế COX-2 đơn độc hoặc NSAID không chọn lọc kết hợp với PPI hoặc misoprostol",
+    "Corticosteroid đường uống kết hợp aspirin",
+    "Kháng sinh kết hợp thuốc gắn acid mật"
+   ],
+   "a": 1,
+   "e": "Những cá nhân có nguy cơ tiêu hóa trung bình không có yếu tố nguy cơ tim mạch có thể dùng thuốc ức chế COX-2 đơn độc hoặc NSAID không chọn lọc phối hợp với PPI hay misoprostol.",
+   "ev": "Những cá nhân có nguy cơ tiêu hóa trung bình mà không có các yếu tố nguy cơ tim mạch có thể được điều trị bằng một thuốc ức chế COX-2 đơn độc hoặc bằng một NSAID không chọn lọc kết hợp với PPI hoặc misoprostol."
+  }
+ ],
+ "imgq": []
+}

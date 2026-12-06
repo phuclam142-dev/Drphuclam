@@ -1,0 +1,129 @@
+{
+ "ch": 454,
+ "section": 13,
+ "title_vi": "Chấn động não và các chấn thương sọ não khác",
+ "title_en": "Concussion and Other Traumatic Brain Injuries",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu dịch tễ học phân bố hai đỉnh của chấn thương sọ não (TBI), thang điểm hôn mê Glasgow (GCS) và vai trò của MRI khi CT âm tính ở TBI nhẹ.",
+  "Phân biệt tiên lượng giữa máu tụ ngoài màng cứng với máu tụ dưới màng cứng cấp tính, cũng như nắm được nguyên tắc xử trí tích cực tối thiểu 72 giờ và quản lý triệu chứng sau chấn động não."
+ ],
+ "read": [
+  {
+   "t": "Tần suất TBI tại Hoa Kỳ ước tính 2,5–4,8 triệu ca/năm, phân bố hai đỉnh theo tuổi với nguy cơ cao nhất ở người trẻ và người cao tuổi. Ở bệnh nhân TBI nhẹ có CT âm tính, MRI phát hiện bất thường nội sọ ở 27% trường hợp và có giá trị tiên lượng hồi phục."
+  },
+  {
+   "t": "Trái với máu tụ ngoài màng cứng, máu tụ dưới màng cứng cấp tính cần phẫu thuật có tỷ lệ bệnh tật và tử vong đáng kể; xuất huyết dưới nhện (SAH) lan tỏa sau TBI nặng cũng làm tăng tử vong. Khi không có chết não, điều trị tích cực cần duy trì ít nhất 72 giờ trong giai đoạn cấp. Gánh nặng triệu chứng sau chấn thương là yếu tố dự báo mạnh nhất về hồi phục và triệu chứng kéo dài; tập tiền đình và promethazine liều nhỏ hữu ích khi chóng mặt nổi bật."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ phát hiện bất thường nội sọ trên MRI ở bệnh nhân chấn thương sọ não nhẹ có kết quả chụp CT âm tính là bao nhiêu?",
+   "a": "27% bệnh nhân TBI nhẹ có CT âm tính vẫn phát hiện bất thường nội sọ trên MRI cấp tính, và các phát hiện này có giá trị tiên lượng sự hồi phục."
+  },
+  {
+   "q": "So sánh tiên lượng giữa máu tụ ngoài màng cứng và máu tụ dưới màng cứng cấp tính cần phẫu thuật?",
+   "a": "Trái ngược với máu tụ ngoài màng cứng (thường có tiên lượng tốt nếu mở nắp sọ kịp thời), máu tụ dưới màng cứng cấp tính cần phẫu thuật có tỷ lệ bệnh tật và tử vong đáng kể."
+  },
+  {
+   "q": "Thời gian điều trị tích cực tối thiểu được khuyến cáo ở bệnh nhân chấn thương sọ não nặng khi chưa có tình trạng chết não là bao lâu?",
+   "a": "Ít nhất 72 giờ trong giai đoạn chấn thương cấp tính, do khả năng tiên đoán kết cục dài hạn sớm còn hạn chế."
+  },
+  {
+   "q": "Yếu tố nào dự báo mạnh mẽ nhất nguy cơ kéo dài triệu chứng sau chấn động não và điều trị chóng mặt sau TBI như thế nào?",
+   "a": "Gánh nặng triệu chứng sau chấn thương là yếu tố dự báo mạnh nhất; chóng mặt có thể cải thiện với bài tập tiền đình và liều nhỏ thuốc ức chế tiền đình như promethazine."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Phân bố theo lứa tuổi của chấn thương sọ não (TBI) có đặc điểm gì?",
+   "o": [
+    "Chỉ gặp ở trẻ nhỏ dưới 5 tuổi",
+    "Đỉnh duy nhất ở lứa tuổi 45–55",
+    "Tăng đều từ 20 đến 40 tuổi rồi biến mất",
+    "Phân bố hai đỉnh với nguy cơ cao nhất ở người trẻ tuổi và người cao tuổi"
+   ],
+   "a": 3,
+   "e": "Tỷ lệ TBI theo lứa tuổi cho thấy sự phân bố hai đỉnh, với nguy cơ cao nhất ở người trẻ tuổi và người cao tuổi.",
+   "ev": "Tỷ lệ theo lứa tuổi cho thấy sự phân bố hai đỉnh, với nguy cơ cao nhất ở những người trẻ tuổi và người cao tuổi."
+  },
+  {
+   "q": "Trong chấn thương sọ não nhẹ (mTBI) có kết quả chụp CT sọ não âm tính, tỷ lệ phát hiện các bất thường nội sọ trên MRI là khoảng bao nhiêu?",
+   "o": [
+    "27%",
+    "10%",
+    "3%",
+    "65%"
+   ],
+   "a": 0,
+   "e": "MRI cải thiện độ nhạy phát hiện xuất huyết nhỏ và tổn thương khác ở bệnh nhân TBI nhẹ có CT âm tính, với bất thường nội sọ gặp ở 27% trường hợp.",
+   "ev": "Cụ thể, các bất thường nội sọ khá phổ biến trên MRI (27%) ở những bệnh nhân có CT âm tính."
+  },
+  {
+   "q": "Khi không có tình trạng chết não, các hướng dẫn thực hành tốt nhất khuyến cáo điều trị tích cực trong giai đoạn TBI cấp tính tối thiểu bao lâu?",
+   "o": [
+    "72 giờ",
+    "24 giờ",
+    "12 giờ",
+    "14 ngày"
+   ],
+   "a": 0,
+   "e": "Do tiên đoán kết cục dài hạn sớm còn hạn chế và hồi phục có thể kéo dài nhiều năm, khi không có chết não cần điều trị tích cực ít nhất 72 giờ trong giai đoạn cấp.",
+   "ev": "Các hướng dẫn thực hành tốt nhất khuyến cáo rằng, khi không có tình trạng chết não, việc điều trị tích cực cần được tiến hành trong ít nhất 72 giờ (72 h) trong giai đoạn chấn thương cấp tính."
+  },
+  {
+   "q": "Yếu tố nào được xem là yếu tố dự báo mạnh mẽ nhất về sự hồi phục và nguy cơ có các triệu chứng kéo dài sau chấn động não?",
+   "o": [
+    "Chiều cao của bệnh nhân",
+    "Nhóm máu ABO",
+    "Gánh nặng triệu chứng sau chấn thương",
+    "Liều promethazine sử dụng"
+   ],
+   "a": 2,
+   "e": "Qua nhiều nghiên cứu, gánh nặng triệu chứng sau chấn thương là yếu tố dự báo mạnh mẽ nhất về khả năng hồi phục và nguy cơ kéo dài triệu chứng.",
+   "ev": "Qua nhiều nghiên cứu, gánh nặng triệu chứng sau chấn thương là yếu tố dự báo mạnh mẽ nhất về sự hồi phục và nguy cơ có các triệu chứng kéo dài."
+  },
+  {
+   "q": "Nhận định nào đúng về tiên lượng của máu tụ dưới màng cứng cấp tính cần phẫu thuật và nguy cơ sa sút trí tuệ sau TBI?",
+   "o": [
+    "Máu tụ dưới màng cứng cấp tính cần phẫu thuật có tỷ lệ bệnh tật và tử vong thấp hơn máu tụ ngoài màng cứng",
+    "Máu tụ dưới màng cứng cấp tính cần phẫu thuật có tỷ lệ bệnh tật và tử vong đáng kể; nguy cơ sa sút trí tuệ cao nhất ở TBI nặng",
+    "Xuất huyết dưới nhện sau TBI nặng làm giảm tỷ lệ tử vong",
+    "Chấn thương sọ não nhẹ có nguy cơ sa sút trí tuệ cao hơn chấn thương nặng"
+   ],
+   "a": 1,
+   "e": "Trái ngược với máu tụ ngoài màng cứng, máu tụ dưới màng cứng cấp tính cần phẫu thuật có tỷ lệ bệnh tật và tử vong đáng kể; mức độ nguy cơ sa sút trí tuệ tỷ lệ theo mức độ nặng của TBI.",
+   "ev": "Trái ngược với máu tụ ngoài màng cứng, có tỷ lệ bệnh tật và tử vong đáng kể liên quan đến máu tụ dưới màng cứng cấp tính cần phẫu thuật."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c454_01",
+   "q": "Hình ảnh cắt lớp vi tính (CT) sọ não sau chấn thương cho thấy khối máu tụ tăng tỷ trọng hình thấu kính hai mặt lồi giới hạn bởi các đường khớp sọ. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Máu tụ ngoài màng cứng cấp tính",
+    "Máu tụ dưới màng cứng cấp tính",
+    "Máu tụ dưới màng cứng mạn tính hai bên",
+    "Dập não do chấn thương"
+   ],
+   "a": 0,
+   "e": "Máu tụ ngoài màng cứng cấp tính điển hình có dạng thấu kính hai mặt lồi do bị giới hạn bởi sự bám chặt của màng cứng tại các đường khớp sọ.",
+   "ev": "Hình 454-1: Máu tụ ngoài màng cứng cấp tính (Acute epidural hematoma)"
+  },
+  {
+   "img": "c454_02",
+   "q": "Hình ảnh CT sọ não cho thấy khối máu tụ tăng tỷ trọng hình liềm trải rộng dọc theo bán cầu não, gây đẩy lệch đường giữa đáng kể. Đây là hình ảnh của tổn thương nào?",
+   "o": [
+    "Máu tụ dưới màng cứng cấp tính",
+    "Máu tụ ngoài màng cứng cấp tính",
+    "Khí nội sọ đơn thuần",
+    "Não úng thủy bẩm sinh"
+   ],
+   "a": 0,
+   "e": "Máu tụ dưới màng cứng cấp tính có dạng hình liềm dọc theo vòm sọ và thường đi kèm phù não, đẩy lệch đường giữa cùng tỷ lệ bệnh tật - tử vong cao.",
+   "ev": "Hình 454-2: Máu tụ dưới màng cứng cấp tính (Acute subdural hematoma)"
+  }
+ ]
+}

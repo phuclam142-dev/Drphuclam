@@ -1,0 +1,267 @@
+{
+ "ch": 318,
+ "section": 8,
+ "title_vi": "Các rối loạn hệ thần kinh trong chăm sóc tích cực",
+ "title_en": "Nervous System Disorders in Critical Care",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt phù não do căn nguyên mạch vs phù do độc tế bào và cơ chế tự điều hòa lưu lượng máu não (CBF, CPP = MAP - ICP).",
+  "Áp dụng phác đồ xử trí từng bước tăng áp lực nội sọ (ICP <20 mmHg, CPP ≥60 mmHg) và phòng ngừa tổn thương não thứ phát.",
+  "Đánh giá tổn thương não thiếu oxy – thiếu máu cục bộ sau ngừng tim, kiểm soát nhiệt độ mục tiêu và tiên lượng thần kinh đa mô thức.",
+  "Chẩn đoán và xử trí các bệnh não chuyển hóa đặc thù tại ICU: bệnh não nhiễm khuẩn huyết, hội chứng hủy myelin do thẩm thấu (ODS), bệnh Wernicke và hội chứng bệnh não sau có thể phục hồi (PRES)."
+ ],
+ "read": [
+  {
+   "t": "Sinh lý bệnh: Phù não, dòng thác thiếu máu cục bộ và tự điều hòa não"
+  },
+  {
+   "t": "Tiếp cận bệnh nhân rối loạn chức năng não nặng tại ICU"
+  },
+  {
+   "t": "Điều trị từng bước tăng áp lực nội sọ (ICP) và phòng ngừa tổn thương thứ phát"
+  },
+  {
+   "t": "Tổn thương não thiếu oxy – thiếu máu cục bộ sau ngừng tim"
+  },
+  {
+   "t": "Các bệnh não chuyển hóa và bệnh não liên quan nhiễm khuẩn huyết"
+  },
+  {
+   "t": "Hội chứng hủy myelin do thẩm thấu (ODS)"
+  },
+  {
+   "t": "Bệnh não Wernicke"
+  },
+  {
+   "t": "Hội chứng bệnh não sau có thể phục hồi (PRES)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phân biệt hai loại phù não chính: phù do căn nguyên mạch (vasogenic) và phù do độc tế bào (cytotoxic)?",
+   "a": "Phù do căn nguyên mạch xảy ra do tổn thương hàng rào máu - não (BBB) làm dịch thoát vào mô kẽ; phù do độc tế bào là hậu quả của sưng tế bào, vỡ màng và chết tế bào do suy giảm ATP."
+  },
+  {
+   "q": "Công thức áp lực tưới máu não (CPP) và ngưỡng mục tiêu điều trị tăng ICP?",
+   "a": "CPP = MAP − ICP. Mục tiêu chung là duy trì ICP <20 mmHg và CPP ≥60 mmHg."
+  },
+  {
+   "q": "Liều liệu pháp thẩm thấu và lưu ý dùng glucocorticoid trong điều trị tăng ICP?",
+   "a": "Mannitol 25–100 g mỗi 4 giờ (giữ áp lực thẩm thấu máu <320 mosmol) hoặc NaCl 23,4% bolus 30 mL. Dexamethasone 4 mg mỗi 6 giờ chỉ dùng cho phù mạch quanh u não/áp xe; TRÁNH dùng glucocorticoid trong chấn thương đầu, đột quỵ thiếu máu cục bộ và xuất huyết não."
+  },
+  {
+   "q": "Tác dụng và giới hạn của tăng thông khí trong cấp cứu tăng ICP?",
+   "a": "Hạ PaCO2 xuống 30–35 mmHg gây co mạch não, hạ nhanh ICP nhưng tác dụng chỉ kéo dài vài giờ và có nguy cơ gây thiếu máu cục bộ não hoặc tăng ICP dội ngược nếu ngừng đột ngột."
+  },
+  {
+   "q": "4 yếu tố tổn thương não thứ phát cần phòng ngừa tích cực tại ICU?",
+   "a": "Hạ huyết áp (tránh HATT <90 mmHg), thiếu oxy máu (tránh SpO2 <90%), sốt (duy trì thân nhiệt bình thường) và tăng đường huyết (duy trì glucose <10,0 mmol/L [<180 mg/dL] bằng insulin IV, tránh hạ đường huyết)."
+  },
+  {
+   "q": "Các dấu hiệu tiên lượng thần kinh xấu sau tổn thương não thiếu oxy – thiếu máu cục bộ (ngừng tim)?",
+   "a": "Mất phản xạ đồng tử với ánh sáng hoặc duỗi cứng/mất đáp ứng vận động với đau ở ngày 5–7 (sau khi hết nhiễu an thần/hạ thân nhiệt), mất sóng N20 hai bên trên SSEP, trạng thái động kinh giật cơ / burst-suppression trên EEG, và NSE huyết thanh >60 μg/L trong 1–3 ngày đầu."
+  },
+  {
+   "q": "Tốc độ điều chỉnh hạ natri máu nặng tối đa để phòng ngừa hội chứng hủy myelin do thẩm thấu (ODS)?",
+   "a": "Điều chỉnh từ từ ≤8 mmol/L (8 mEq/L) trong 24 giờ và ≤15 mmol/L trong 48 giờ."
+  },
+  {
+   "q": "Tam chứng lâm sàng và phác đồ điều trị cấp cứu bệnh Wernicke?",
+   "a": "Tam chứng (chỉ gặp đầy đủ ở 1/3 ca): liệt vận nhãn, thất điều và lú lẫn toàn thể. Điều trị cấp cứu: Thiamine 500 mg IV × 3 lần/ngày trong 2–3 ngày (bắt đầu TRƯỚC khi truyền dung dịch glucose IV), sau đó 250 mg IV/IM/ngày × 5 ngày rồi 100 mg uống/ngày."
+  },
+  {
+   "q": "Đặc điểm lâm sàng, hình ảnh MRI và xử trí Hội chứng bệnh não sau có thể phục hồi (PRES)?",
+   "a": "Đau đầu, co giật, lú lẫn, mù vỏ não (tổn thương chất trắng thùy chẩm hai bên trên MRI FLAIR). Xử trí: hạ MAP thận trọng ~20% ban đầu bằng labetalol hoặc nicardipine IV, ngừng thuốc gây bệnh (như cyclosporine/tacrolimus), dùng MgSO4 nếu là sản giật."
+  },
+  {
+   "q": "Lựa chọn thuốc an thần giúp giảm mê sảng và rút ngắn thời gian thở máy tại ICU?",
+   "a": "Chất chủ vận α2 trung ương dexmedetomidine giúp giảm mê sảng và rút ngắn thời gian thở máy so với benzodiazepine (lorazepam, midazolam)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân chấn thương sọ não nặng (GCS 7 điểm) đang theo dõi áp lực nội sọ (ICP) có huyết áp trung bình (MAP) 78 mmHg và ICP 26 mmHg kéo dài >5 phút. Giá trị áp lực tưới máu não (CPP) hiện tại là bao nhiêu và đạt mục tiêu chưa?",
+   "o": [
+    "CPP = 26 mmHg; chỉ cần hạ MAP thêm",
+    "CPP = 104 mmHg; đạt mục tiêu",
+    "CPP = 52 mmHg; đạt mục tiêu bình thường",
+    "CPP = 52 mmHg; chưa đạt mục tiêu (cần duy trì ICP <20 mmHg và CPP ≥60 mmHg)"
+   ],
+   "a": 3,
+   "e": "CPP = MAP − ICP = 78 − 26 = 52 mmHg, thấp hơn ngưỡng mục tiêu tối thiểu ≥60 mmHg trong khi ICP >20 mmHg, đòi hỏi can thiệp hạ ICP và/hoặc nâng MAP ngay.",
+   "ev": "Áp lực tưới máu não (CPP), được định nghĩa là huyết áp động mạch toàn thân trung bình (MAP) trừ đi ICP... Duy trì ICP <20 mmHg và CPP ≥60 mmHg."
+  },
+  {
+   "q": "Trong xử trí tăng áp lực nội sọ (ICP), tình huống nào sau đây được chỉ định dùng Dexamethasone 4 mg IV mỗi 6 giờ?",
+   "o": [
+    "Phù não do căn nguyên mạch xung quanh u não hoặc áp xe não",
+    "Đột quỵ thiếu máu cục bộ bán cầu lớn",
+    "Chấn thương sọ não nặng kèm tụ máu dưới màng cứng",
+    "Xuất huyết trong nhu mô não do tăng huyết áp"
+   ],
+   "a": 0,
+   "e": "Glucocorticoid (dexamethasone 4 mg q6h) chỉ có lợi cho phù do căn nguyên mạch quanh u não hoặc áp xe; cần tránh dùng glucocorticoid trong chấn thương đầu, đột quỵ thiếu máu cục bộ và xuất huyết não.",
+   "ev": "Dexamethasone 4 mg q6h đối với phù do căn nguyên mạch từ u não, áp xe (tránh dùng glucocorticoid trong chấn thương đầu, đột quỵ thiếu máu cục bộ và đột quỵ xuất huyết)"
+  },
+  {
+   "q": "Một bệnh nhân đột ngột tăng ICP kèm giãn đồng tử một bên đang chờ phẫu thuật giải áp. Nếu áp dụng tăng thông khí cơ học để hạ nhanh ICP xuống mục tiêu PaCO2 30–35 mmHg, điều cần lưu ý nhất là gì?",
+   "o": [
+    "Duy trì tăng thông khí kéo dài nhiều tuần để giữ ICP thấp vĩnh viễn",
+    "Chỉ sử dụng ngắn hạn vì tác dụng chỉ kéo dài vài giờ, dễ gây thiếu máu cục bộ não và tăng ICP dội ngược nếu ngừng đột ngột",
+    "Cần đưa PaCO2 xuống dưới 15 mmHg để đạt hiệu quả tối đa",
+    "Tăng thông khí làm giãn mạch não nên làm tăng thể tích máu não"
+   ],
+   "a": 1,
+   "e": "Tăng thông khí gây co mạch não làm giảm nhanh ICP nhưng chỉ có tác dụng ngắn (vài giờ) do đệm mô kẽ não, có nguy cơ làm nặng thiếu máu cục bộ não và gây tăng dội ngược ICP khi ngừng đột ngột.",
+   "ev": "tăng thông khí, nếu được sử dụng, tốt nhất chỉ nên thực hiện trong thời gian ngắn... tác dụng của tăng thông khí lên ICP diễn ra ngắn, thường chỉ kéo dài vài giờ... và sự tăng dội ngược của ICP có thể đi kèm với việc ngừng tăng thông khí đột ngột."
+  },
+  {
+   "q": "Để phòng ngừa tổn thương não thứ phát ở bệnh nhân chấn thương sọ não hoặc đột quỵ nặng tại ICU, mục tiêu kiểm soát đường huyết bằng insulin truyền tĩnh mạch hợp lý là bao nhiêu?",
+   "o": [
+    "Không cần điều trị trừ khi glucose >20 mmol/L (>360 mg/dL)",
+    "Giữ glucose <4,0 mmol/L (<72 mg/dL) bằng mọi giá",
+    "Duy trì glucose huyết thanh <10,0 mmol/L (<180 mg/dL) và tránh hạ đường huyết",
+    "Chỉ dùng insulin tác dụng chậm tiêm dưới da mỗi 24 giờ"
+   ],
+   "a": 2,
+   "e": "Insulin IV được khuyến khích để điều chỉnh đường huyết ổn định với mục tiêu <10,0 mmol/L (<180 mg/dL), đồng thời tránh các đợt hạ đường huyết vì hạ đường huyết cũng gây hại không kém.",
+   "ev": "Một mục tiêu hợp lý là duy trì nồng độ glucose huyết thanh ở mức <10.0 mmol/L (<180 mg/dL), mặc dù các đợt hạ đường huyết dường như cũng gây hại không kém"
+  },
+  {
+   "q": "Một bệnh nhân nam 50 tuổi nghiện rượu mạn tính nhập ICU vì hạ natri máu nặng (Na+ = 108 mmol/L). Nếu điều chỉnh natri máu quá nhanh, bệnh nhân có nguy cơ cao mắc biến chứng nào sau đây sau vài ngày?",
+   "o": [
+    "Hội chứng hủy myelin do thẩm thấu (ODS) với liệt tứ chi và liệt giả hành",
+    "Bệnh não tăng thán khí cấp",
+    "Nhồi máu vùng giáp ranh hai bên",
+    "Xuất huyết thể vú cấp tính"
+   ],
+   "a": 0,
+   "e": "Điều chỉnh quá nhanh hạ natri máu nặng gây hội chứng hủy myelin do thẩm thấu (tiêu myelin cầu não trung tâm), biểu hiện liệt tứ chi, liệt giả hành. Cần bù chậm ≤8 mmol/L trong 24 giờ và ≤15 mmol/L trong 48 giờ.",
+   "ev": "Liệu pháp phục hồi hạ natri máu nặng cần nhằm mục tiêu điều chỉnh từ từ, nghĩa là ≤8 mmol/L (8 meq/L) trong vòng 24 h và 15 mmol/L (15 meq/L) trong vòng 48 h."
+  },
+  {
+   "q": "Một bệnh nhân nghiện rượu nặng nhập viện trong tình trạng lú lẫn, rung giật nhãn cầu ngang, liệt cơ thẳng ngoài hai bên và thất điều dáng đi. Xử trí cấp cứu đúng nhất trước khi truyền dung dịch glucose tĩnh mạch là gì?",
+   "o": [
+    "Truyền dung dịch glucose 10% tĩnh mạch trước rồi bổ sung vitamin B1 đường uống sau 24 giờ",
+    "Dùng dexamethasone 4 mg IV ngay lập tức",
+    "Tiêm truyền ngay thiamine 500 mg IV trước khi truyền glucose, sau đó lặp lại 3 lần/ngày trong 2–3 ngày",
+    "Chờ kết quả chụp MRI não rồi mới dùng thiamine"
+   ],
+   "a": 2,
+   "e": "Bệnh Wernicke là cấp cứu nội khoa; truyền glucose trước có thể khởi phát hoặc làm nặng nhanh bệnh não Wernicke. Phải dùng ngay thiamine 500 mg IV trước glucose, tiếp tục 3 lần/ngày trong 2–3 ngày.",
+   "ev": "Bệnh Wernicke là một cấp cứu y khoa và đòi hỏi phải dùng ngay thiamine liều cao, với liều 500 mg IV. Liều thuốc này nên được bắt đầu trước khi điều trị bằng các dung dịch glucose IV và tiếp tục ba lần mỗi ngày trong 2–3 ngày."
+  },
+  {
+   "q": "Một bệnh nhân sau ghép gan đang dùng tacrolimus đột ngột xuất hiện đau đầu dữ dội, co giật toàn thể và mất thị lực vỏ não hai bên; huyết áp 195/115 mmHg. Bước xử trí huyết áp ban đầu hợp lý nhất là gì?",
+   "o": [
+    "Hạ nhanh MAP xuống 60 mmHg trong 10 phút đầu",
+    "Hạ huyết áp thận trọng bằng labetalol hoặc nicardipine IV với mục tiêu giảm MAP khoảng ~20% ban đầu, kèm ngừng tacrolimus",
+    "Không hạ huyết áp vì có thể làm tăng phù não",
+    "Truyền NaCl 23,4% và giữ nguyên tacrolimus"
+   ],
+   "a": 1,
+   "e": "Trong PRES, cần hạ huyết áp thận trọng bằng labetalol hoặc nicardipine IV (giảm MAP ~20% ban đầu để tránh thiếu máu cục bộ do tụt dưới ngưỡng tự điều hòa), ngừng thuốc gây độc nội mô và kiểm soát co giật.",
+   "ev": "Điều trị bao gồm hạ huyết áp một cách thận trọng bằng các thuốc đường IV như labetalol hoặc nicardipine, ngừng dùng loại thuốc gây bệnh... Nếu huyết áp tăng rất cao, việc hạ huyết áp động mạch trung bình (MAP) khoảng ~20% lúc ban đầu là hợp lý"
+  },
+  {
+   "q": "Trong chăm sóc bệnh nhân thở máy cần an thần tại ICU, thuốc nào sau đây được chứng minh giúp giảm tỷ lệ mê sảng và rút ngắn thời gian thở máy so với các thuốc benzodiazepine (lorazepam, midazolam)?",
+   "o": [
+    "Phenobarbital",
+    "Dexmedetomidine (chất chủ vận α2 tác dụng trung ương)",
+    "Diazepam truyền tĩnh mạch liên tục",
+    "Haloperidol liều cao dự phòng"
+   ],
+   "a": 1,
+   "e": "Sử dụng chất chủ vận α2 trung ương dexmedetomidine giúp giảm mê sảng và rút ngắn thời gian thở máy so với benzodiazepine.",
+   "ev": "việc sử dụng chất chủ vận α2 tác dụng trung ương dexmedetomidine có thể làm giảm mê sảng và rút ngắn thời gian thở máy so với việc sử dụng các benzodiazepine như lorazepam hoặc midazolam."
+  },
+  {
+   "q": "Sau ngừng tim, loại tế bào thần kinh nào đặc biệt nhạy cảm và dễ bị tổn thương ngay cả sau những đợt thiếu oxy – thiếu máu cục bộ ngắn, giải thích cho tình trạng suy giảm trí nhớ gần chọn lọc?",
+   "o": [
+    "Tế bào Purkinje tiểu não chỉ bị ở người cao tuổi",
+    "Tế bào nhân dây thần kinh sọ số VII",
+    "Tế bào vận động sừng trước tủy sống",
+    "Tế bào thần kinh vùng CA1 của hồi hải mã (hippocampus)"
+   ],
+   "a": 3,
+   "e": "Các tế bào thần kinh vùng CA1 ở hồi hải mã rất dễ bị tổn thương ngay cả với đợt thiếu oxy – thiếu máu cục bộ ngắn, dẫn đến khiếm khuyết trí nhớ chọn lọc.",
+   "ev": "Các tế bào thần kinh CA1 ở hồi hải mã dễ bị tổn thương ngay cả với những đợt thiếu oxy - thiếu máu cục bộ ngắn, điều này có lẽ giải thích tại sao các khiếm khuyết trí nhớ dai dẳng có chọn lọc có thể xảy ra"
+  },
+  {
+   "q": "Một bệnh nhân có bệnh não liên quan nhiễm khuẩn huyết nặng dẫn đến hôn mê (đã loại trừ viêm màng não và đột quỵ). Nhận định nào sau đây đúng về bệnh lý này?",
+   "o": [
+    "Biểu hiện rối loạn chức năng não lan tỏa không có dấu khu trú nổi bật, và thường cải thiện đáng kể khi điều trị thành công nhiễm khuẩn huyết nền",
+    "Luôn có dấu hiệu liệt khu trú rõ rệt như liệt nửa người và giãn đồng tử một bên",
+    "Chống chỉ định đo điện não đồ (EEG)",
+    "Tử vong chủ yếu do thoát vị hạnh nhân tiểu não"
+   ],
+   "a": 0,
+   "e": "Bệnh não liên quan nhiễm khuẩn huyết biểu hiện rối loạn chức năng não lan tỏa không có dấu khu trú nổi bật; tỷ lệ tử vong ~50% ở ca hôn mê phản ánh độ nặng bệnh nền, và điều trị thành công nhiễm khuẩn huyết thường giúp bệnh não hồi phục.",
+   "ev": "Bệnh não liên quan đến nhiễm khuẩn huyết biểu hiện trên lâm sàng như một rối loạn chức năng lan tỏa của não mà không có các dấu hiệu khu trú nổi bật... Điều trị thành công bệnh lý nguy kịch tiềm ẩn hầu như luôn dẫn đến sự cải thiện đáng kể của bệnh não."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c318_01",
+   "img": "c318_01",
+   "kind": "sodo",
+   "q": "Quan sát hai đường cong biểu diễn mối liên hệ giữa huyết áp động mạch trung bình (MAP) và lưu lượng máu não (CBF): đường B minh họa hiện tượng gì trong tổn thương não nặng?",
+   "o": [
+    "Cơ chế tự điều hòa được tăng cường mạnh mẽ hơn bình thường",
+    "Cơ chế tự điều hòa bị suy giảm, khiến lưu lượng máu não phụ thuộc trực tiếp vào huyết áp toàn thân trên toàn bộ dải huyết áp",
+    "Lưu lượng máu não luôn bằng 0 khi MAP >80 mmHg",
+    "Tiểu động mạch não co thắt vĩnh viễn không phụ thuộc huyết áp"
+   ],
+   "a": 1,
+   "e": "Bình thường (đường A), CBF giữ hằng định trên dải rộng MAP nhờ co/giãn tiểu động mạch. Khi tổn thương não nặng (đường B), tự điều hòa mất, CBF phụ thuộc tuyến tính vào MAP (dễ thiếu máu khi tụt HA và tăng tưới máu khi tăng HA).",
+   "cap": "Hình 318-1: Tự điều hòa lưu lượng máu não theo áp lực (A: bình thường; B: suy giảm tự điều hòa trong tổn thương não nặng)."
+  },
+  {
+   "id": "c318_03",
+   "img": "c318_03",
+   "kind": "chandoan",
+   "q": "Bản ghi điện não đồ (EEG) này ở một bệnh nhân hôn mê sau ngừng tim (kèm các cơn giật toàn thân tương ứng mỗi đợt sóng kịch phát) thể hiện dấu hiệu nào?",
+   "o": [
+    "Nhịp alpha bình thường khi nhắm mắt",
+    "Dạng bùng nổ - ức chế (burst-suppression) của trạng thái động kinh giật cơ, gợi ý tiên lượng thần kinh xấu",
+    "Sóng nhọn 3 Hz điển hình của cơn vắng ý thức lành tính",
+    "Giấc ngủ sóng chậm giai đoạn N3"
+   ],
+   "a": 1,
+   "e": "Dạng burst-suppression kèm giật cơ toàn thân là trạng thái động kinh giật cơ sau ngừng tim, báo hiệu tổn thương não thiếu oxy – thiếu máu cục bộ nặng và tiên lượng xấu.",
+   "cap": "Hình 318-3: Điện não đồ (EEG) dạng bùng nổ - ức chế (burst-suppression) ở bệnh nhân trạng thái động kinh giật cơ sau ngừng tim."
+  },
+  {
+   "id": "c318_05",
+   "img": "c318_05",
+   "kind": "cdha",
+   "q": "Hình ảnh MRI sọ não cắt ngang chuỗi xung T2 cho thấy vùng tăng tín hiệu đối xứng đặc trưng ở phần nền cầu não (bảo tồn các dải vỏ gai đi xuống). Tổn thương này thường xảy ra sau sai sót điều trị nào?",
+   "o": [
+    "Điều chỉnh quá nhanh tình trạng hạ natri máu nặng",
+    "Truyền mannitol liều chuẩn trong chấn thương sọ não",
+    "Dùng thiamine đường tĩnh mạch liều cao",
+    "Hạ thân nhiệt nhẹ 36°C sau ngừng tim"
+   ],
+   "a": 0,
+   "e": "Tăng tín hiệu T2 đối xứng tại cầu não (liên quan sợi ngang cầu não) là hình ảnh kinh điển của hội chứng hủy myelin do thẩm thấu (ODS) do điều chỉnh hạ natri máu quá nhanh.",
+   "cap": "Hình 318-5: MRI T2 cắt ngang cho thấy tổn thương tăng tín hiệu đối xứng tại cầu não trong hội chứng hủy myelin do thẩm thấu (ODS)."
+  },
+  {
+   "id": "c318_07",
+   "img": "c318_07",
+   "kind": "cdha",
+   "q": "Hình chụp MRI sọ não chuỗi xung FLAIR ở một bệnh nhân sau ghép tạng đang dùng cyclosporine, vào viện vì đau đầu, co giật và mù vỏ não, cho thấy tăng tín hiệu chất trắng đối xứng hai bên thùy chẩm. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Hội chứng bệnh não sau có thể phục hồi (PRES)",
+    "Nhồi máu toàn bộ động mạch não giữa bên trái",
+    "Hội chứng hủy myelin trung tâm cầu não",
+    "Tụ máu ngoài màng cứng cấp tính"
+   ],
+   "a": 0,
+   "e": "Tăng tín hiệu T2/FLAIR đối xứng ở chất trắng thùy chẩm hai bên trên bệnh nhân dùng thuốc ức chế calcineurin kèm đau đầu, co giật, mù vỏ não là hình ảnh kinh điển của PRES.",
+   "cap": "Hình 318-7: MRI FLAIR cắt ngang cho thấy tăng tín hiệu chất trắng thùy chẩm hai bên trong hội chứng bệnh não sau có thể phục hồi (PRES) do cyclosporine."
+  }
+ ]
+}

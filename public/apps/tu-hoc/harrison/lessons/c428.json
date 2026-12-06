@@ -1,0 +1,98 @@
+{
+ "ch": 428,
+ "section": 12,
+ "title_vi": "Các rối loạn porphyrin",
+ "title_en": "The Porphyrias",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu bản chất enzym học của các rối loạn porphyrin trong con đường sinh tổng hợp heme và lý do chẩn đoán thường bị trì hoãn.",
+  "Nhận diện nguy cơ biến chứng gan trong EPP, vai trò xét nghiệm HMBS gia đình, ALA/PBG nước tiểu trong cơn cấp và nguy cơ ung thư biểu mô tế bào gan."
+ ],
+ "read": [
+  {
+   "t": "Các rối loạn porphyrin (porphyrias) là các bệnh chuyển hóa phát sinh từ sự thiếu hụt hoặc tăng hoạt tính của một enzym đặc hiệu trong con đường sinh tổng hợp heme. Do nhiều triệu chứng không đặc hiệu, việc chẩn đoán thường bị trì hoãn; trong cơn cấp, nồng độ ALA và PBG trong nước tiểu tăng lên (nhưng ở một số thể có thể trở về bình thường nhanh hơn so với AIP)."
+  },
+  {
+   "t": "Phát hiện đột biến HMBS của gia đình giúp chẩn đoán các thành viên mang dị hợp tử không triệu chứng, còn điều trị đợt cấp của ADP tương tự điều trị AIP. Khoảng 20% bệnh nhân EPP có bất thường chức năng gan nhẹ và tối đa ~5% gặp biến chứng gan có thể dẫn tới suy gan cần ghép gan; ngoài ra cần chẩn đoán hình ảnh gan để tầm soát ung thư biểu mô tế bào gan khi có bất thường chức năng gan mạn tính."
+  }
+ ],
+ "points": [
+  {
+   "q": "Cơ chế chung gây nên các rối loạn porphyrin và lý do khiến chẩn đoán thường chậm trễ là gì?",
+   "a": "Mỗi rối loạn là kết quả của thiếu hụt hoặc tăng hoạt tính một enzym đặc hiệu trong con đường sinh tổng hợp heme. Do nhiều triệu chứng không đặc hiệu, việc chẩn đoán thường bị trì hoãn."
+  },
+  {
+   "q": "Tỷ lệ bất thường và biến chứng suy gan ở bệnh nhân EPP là bao nhiêu?",
+   "a": "Khoảng 20% bệnh nhân EPP phát triển các bất thường nhẹ về chức năng gan, với tối đa ~5% phát triển biến chứng ở gan có thể dẫn đến suy gan cần phải ghép gan."
+  },
+  {
+   "q": "Vai trò của việc xác định đột biến gen HMBS trong gia đình và theo dõi hình ảnh học gan là gì?",
+   "a": "Phát hiện đột biến HMBS của gia đình giúp chẩn đoán các thành viên mang dị hợp tử không triệu chứng. Chẩn đoán hình ảnh gan giúp chẩn đoán hoặc loại trừ biến chứng ung thư biểu mô tế bào gan khi nguy cơ này gia tăng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Cơ chế bệnh sinh chung của các rối loạn porphyrin (porphyrias) là gì?",
+   "o": [
+    "Khiếm khuyết vận chuyển cystine tại ống lượn gần",
+    "Rối loạn hấp thu sắt nguyên phát tại tá tràng",
+    "Thiếu hụt hoặc tăng hoạt tính của một enzym đặc hiệu trong con đường sinh tổng hợp heme",
+    "Thiếu hụt bẩm sinh enzyme cắt nhánh glycogen"
+   ],
+   "a": 2,
+   "e": "Các rối loạn porphyrin là kết quả của sự thiếu hụt hoặc tăng hoạt tính của một enzym đặc hiệu trong con đường sinh tổng hợp heme.",
+   "ev": "Các rối loạn porphyrin (porphyrias) là các rối loạn chuyển hóa, mỗi rối loạn là kết quả của sự thiếu hụt hoặc tăng hoạt tính của một enzym đặc hiệu trong con đường sinh tổng hợp heme (Hình 428-1 và Bảng 428-1)."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân EPP phát triển các bất thường nhẹ chức năng gan và tỷ lệ tối đa có thể tiến triển đến biến chứng gan cần ghép gan lần lượt là bao nhiêu?",
+   "o": [
+    "20% bất thường nhẹ và tối đa ~5% biến chứng gan có thể dẫn đến suy gan cần ghép gan",
+    "5% bất thường nhẹ và 1% suy gan",
+    "50% bất thường nhẹ và 25% suy gan",
+    "80% bất thường nhẹ và 40% suy gan"
+   ],
+   "a": 0,
+   "e": "Khoảng 20% bệnh nhân EPP phát triển bất thường nhẹ chức năng gan, với tối đa ~5% phát triển biến chứng gan có thể dẫn đến suy gan cần ghép gan.",
+   "ev": "Khoảng 20% bệnh nhân EPP phát triển các bất thường nhẹ về chức năng gan, với tối đa ~5% phát triển các biến chứng ở gan có thể dẫn đến suy gan cần phải ghép gan."
+  },
+  {
+   "q": "Việc phát hiện đột biến HMBS của gia đình mang lại giá trị lâm sàng nào sau đây?",
+   "o": [
+    "Giúp chẩn đoán các thành viên trong gia đình mang dị hợp tử không triệu chứng",
+    "Thay thế hoàn toàn nhu cầu xét nghiệm chức năng gan",
+    "Dự báo chính xác nồng độ protoporphyrin IX trong phân",
+    "Loại trừ hoàn toàn nguy cơ nhiễm trùng vi khuẩn"
+   ],
+   "a": 0,
+   "e": "Việc phát hiện đột biến HMBS của gia đình sẽ giúp chẩn đoán các thành viên trong gia đình mang dị hợp tử không triệu chứng.",
+   "ev": "Do đó, việc phát hiện đột biến HMBS của gia đình sẽ giúp chẩn đoán các thành viên trong gia đình mang dị hợp tử không triệu chứng."
+  },
+  {
+   "q": "Chẩn đoán hình ảnh gan được sử dụng nhằm mục đích chính gì ở bệnh nhân có bất thường xét nghiệm chức năng gan mạn tính trong bệnh cảnh porphyrin?",
+   "o": [
+    "Định lượng trực tiếp enzym sinh tổng hợp heme",
+    "Theo dõi nồng độ ALA và PBG trong mật",
+    "Đánh giá mức độ lắng đọng đồng trong tế bào nhu mô",
+    "Giúp chẩn đoán hoặc loại trừ biến chứng ung thư biểu mô tế bào gan"
+   ],
+   "a": 3,
+   "e": "Nguy cơ ung thư biểu mô tế bào gan gia tăng, và chẩn đoán hình ảnh gan có thể giúp chẩn đoán hoặc loại trừ biến chứng này.",
+   "ev": "Chẩn đoán hình ảnh gan có thể giúp chẩn đoán hoặc loại trừ biến chứng ung thư biểu mô tế bào gan."
+  },
+  {
+   "q": "Vì sao việc chẩn đoán các rối loạn porphyrin trên lâm sàng thường bị trì hoãn?",
+   "o": [
+    "Do chưa có xét nghiệm đo porphyrin trong huyết tương và nước tiểu",
+    "Vì nhiều triệu chứng của các rối loạn porphyrin là không đặc hiệu",
+    "Do bệnh chỉ biểu hiện ở giai đoạn sau 70 tuổi",
+    "Vì tất cả các thể đều hoàn toàn không có biểu hiện lâm sàng"
+   ],
+   "a": 1,
+   "e": "Nhiều triệu chứng của các rối loạn porphyrin là không đặc hiệu nên việc chẩn đoán thường bị trì hoãn.",
+   "ev": "Vì nhiều triệu chứng của các rối loạn porphyrin là không đặc hiệu, nên việc chẩn đoán thường bị trì hoãn."
+  }
+ ],
+ "imgq": []
+}

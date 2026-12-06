@@ -1,0 +1,102 @@
+{
+ "ch": 403,
+ "section": 12,
+ "title_vi": "Các rối loạn của tinh hoàn và hệ sinh dục nam",
+ "title_en": "Disorders of the Testes and Male Reproductive System",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày được vai trò điều hòa trục dưới đồi - tuyến yên - tinh hoàn, nhịp xung LH sinh lý và dịch tễ học vô sinh nam.",
+  "Phân tích được cơ chế suy sinh dục do đột biến gen DAX1, ngưỡng liều bức xạ gây tổn thương tế bào Leydig và chỉ định liệu pháp hormone."
+ ],
+ "read": [
+  {
+   "t": "Điều hòa trục dưới đồi - tuyến yên - tinh hoàn và đo lường gonadotropin, inhibin"
+  },
+  {
+   "t": "Suy sinh dục do suy tuyến sinh dục, nguyên nhân di truyền - bức xạ và điều trị"
+  }
+ ],
+ "points": [
+  {
+   "q": "Nhịp xung LH sinh lý ở nam giới bình thường và tỷ lệ mắc vô sinh ở nam giới là bao nhiêu?",
+   "a": "Các xung LH xảy ra khoảng mỗi 1–3 giờ ở nam giới bình thường. Vô sinh xảy ra ở ~5% nam giới và ngày càng có thể điều trị bằng liệu pháp thay thế hormone hoặc kỹ thuật chuyển tinh trùng."
+  },
+  {
+   "q": "Đột biến gen nào gây suy sinh dục do suy tuyến sinh dục liên kết X kèm giảm sản thượng thận bẩm sinh?",
+   "a": "Đột biến ở gen DAX1, gen này mã hóa một thụ thể nhân biểu hiện ở tuyến thượng thận và trục sinh sản."
+  },
+  {
+   "q": "Ngưỡng liều bức xạ nào gây rối loạn chức năng tế bào Leydig và biến đổi gonadotropin?",
+   "a": "Tế bào Leydig tương đối đề kháng với bức xạ; chỉ liều >20 Gy mới kết hợp với rối loạn chức năng tế bào Leydig và làm tăng nồng độ FSH và LH."
+  },
+  {
+   "q": "Liệu pháp testosterone có cải thiện nhận thức ở nam giới không bị suy giảm nhận thức không, và hàm lượng chuẩn của ống tiêm hFSH tái tổ hợp là bao nhiêu?",
+   "a": "Điều trị bằng testosterone không cải thiện trí nhớ hoặc các biện pháp nhận thức khác ở nam giới không bị suy giảm nhận thức. hFSH tái tổ hợp có sẵn trong các ống tiêm chứa 75 IU (~7,5 μg FSH)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ở nam giới trưởng thành bình thường, tần suất xuất hiện các xung bài tiết LH từ tuyến yên là khoảng bao lâu một lần?",
+   "o": [
+    "Mỗi 15–30 phút",
+    "Mỗi 12–24 giờ",
+    "Mỗi 6–8 giờ",
+    "Mỗi 1–3 giờ"
+   ],
+   "a": 3,
+   "e": "Ở nam giới bình thường, trục dưới đồi - tuyến yên bài tiết LH theo nhịp xung với tần suất khoảng mỗi 1–3 giờ.",
+   "ev": "Các xung LH xảy ra khoảng mỗi 1– 3 giờ ở nam giới bình thường."
+  },
+  {
+   "q": "Một bệnh nhân nam được chẩn đoán suy sinh dục do suy tuyến sinh dục liên kết X kèm giảm sản thượng thận bẩm sinh. Đột biến ở gen nào sau đây là nguyên nhân gây ra rối loạn này?",
+   "o": [
+    "Gen SRY kiểm soát biệt hóa tinh hoàn nguyên thủy",
+    "Gen DAX1 mã hóa một thụ thể nhân ở tuyến thượng thận và trục sinh sản",
+    "Gen AR mã hóa thụ thể androgen ở mô ngoại biên",
+    "Gen CFTR liên quan đến bất sản ống dẫn tinh"
+   ],
+   "a": 1,
+   "e": "Giảm sản thượng thận bẩm sinh kèm suy sinh dục do suy tuyến sinh dục liên kết X do các đột biến ở gen DAX1 gây ra; gen này mã hóa một thụ thể nhân tại tuyến thượng thận và trục sinh sản.",
+   "ev": "Suy sinh dục do suy tuyến sinh dục liên kết X cũng xảy ra trong giảm sản thượng thận bẩm sinh, một rối loạn do các đột biến ở gen DAX1 gây ra, gen này mã hóa một thụ thể nhân ở tuyến thượng thận và trục sinh sản."
+  },
+  {
+   "q": "Một nam bệnh nhân chuẩn bị xạ trị vùng chậu. Khi tư vấn về nguy cơ suy chức năng tế bào Leydig do tia xạ, ngưỡng liều bức xạ nào bắt đầu kết hợp với rối loạn chức năng tế bào Leydig và tăng FSH, LH?",
+   "o": [
+    ">20 Gy",
+    ">5 Gy",
+    ">10 Gy",
+    ">2 Gy"
+   ],
+   "a": 0,
+   "e": "Tế bào Leydig tương đối đề kháng với tác động của bức xạ; chỉ liều >20 Gy mới kết hợp với rối loạn chức năng tế bào Leydig và tăng nồng độ FSH và LH.",
+   "ev": "Tế bào Leydig tương đối đề kháng với tác động của bức xạ và chỉ liều >20 Gy mới kết hợp với rối loạn chức năng tế bào Leydig và tăng nồng độ FSH và LH."
+  },
+  {
+   "q": "Một người đàn ông 62 tuổi không bị suy giảm nhận thức hỏi bác sĩ về việc dùng testosterone để tăng cường trí nhớ. Khuyến cáo dựa trên bằng chứng là gì?",
+   "o": [
+    "Điều trị bằng testosterone không cải thiện trí nhớ hoặc các biện pháp nhận thức khác ở nam giới không bị suy giảm nhận thức",
+    "Testosterone liều thấp cải thiện trí nhớ ngắn hạn ở mọi nam giới lớn tuổi",
+    "Testosterone chỉ cải thiện nhận thức khi phối hợp với hFSH tái tổ hợp",
+    "Testosterone giúp phòng ngừa suy giảm trí nhớ nếu duy trì liên tục trên 1 năm"
+   ],
+   "a": 0,
+   "e": "Bằng chứng cho thấy điều trị bằng testosterone không mang lại lợi ích cải thiện trí nhớ hoặc các biện pháp nhận thức khác ở nam giới không bị suy giảm nhận thức.",
+   "ev": "Điều trị bằng testosterone không cải thiện trí nhớ hoặc các biện pháp nhận thức khác ở nam giới không bị suy giảm nhận thức."
+  },
+  {
+   "q": "Phát biểu nào sau đây đúng về dịch tễ học vô sinh nam và chế phẩm hFSH tái tổ hợp trong điều trị?",
+   "o": [
+    "Vô sinh xảy ra ở ~5% nam giới và hoàn toàn không đáp ứng với liệu pháp thay thế hormone",
+    "Vô sinh xảy ra ở ~25% nam giới; hFSH tái tổ hợp có sẵn trong ống tiêm chứa 750 IU (~75 μg FSH)",
+    "Vô sinh xảy ra ở ~5% nam giới; hFSH tái tổ hợp có sẵn trong ống tiêm chứa 75 IU (~7,5 μg FSH)",
+    "hFSH tái tổ hợp chỉ có dạng uống chứa 75 IU cho mỗi viên nén"
+   ],
+   "a": 2,
+   "e": "Vô sinh xảy ra ở ~5% nam giới và ngày càng có thể điều trị bằng liệu pháp thay thế hormone hoặc kỹ thuật chuyển tinh trùng; hFSH tái tổ hợp có sẵn trong các ống tiêm chứa 75 IU (~7,5 μg FSH).",
+   "ev": "Vô sinh xảy ra ở ~5% nam giới và ngày càng có khả năng điều trị được bằng liệu pháp thay thế hormone hoặc sử dụng các kỹ thuật chuyển tinh trùng. || hFSH tái tổ hợp có sẵn trong các ống tiêm chứa 75 IU (~7,5 μg FSH)"
+  }
+ ],
+ "imgq": []
+}

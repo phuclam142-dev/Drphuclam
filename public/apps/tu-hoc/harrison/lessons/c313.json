@@ -1,0 +1,256 @@
+{
+ "ch": 313,
+ "section": 8,
+ "title_vi": "Hỗ trợ thông khí cơ học",
+ "title_en": "Mechanical Ventilatory Support",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày nguyên lý sinh lý của thông khí áp lực dương, độ giãn nở phổi, PEEP và chiến lược bảo vệ phổi trong ARDS.",
+  "Phân biệt biến số độc lập và biến số phụ thuộc giữa các phương thức thở máy: AC-VC, PCV, PRVC, PSV và NIV.",
+  "Áp dụng các chiến lược tối ưu hóa oxy hóa máu và xử trí tăng CO2 máu (tăng CO2 máu cho phép trong ARDS vs chống ứ khí trong hen/COPD).",
+  "Nhận diện, điều trị và dự phòng các biến chứng của thông khí cơ học, đặc biệt là viêm phổi liên quan thở máy (VAP).",
+  "Thực hiện đánh giá sàng lọc sẵn sàng cai máy, thử nghiệm tự thở (SBT) và lựa chọn chỉ định ECMO/ECCO2R."
+ ],
+ "read": [
+  {
+   "t": "Các nguyên lý của thông khí cơ học"
+  },
+  {
+   "t": "Thông khí hỗ trợ - điều khiển (AC) và kiểm soát áp lực (PCV)"
+  },
+  {
+   "t": "Kiểm soát thể tích điều chỉnh theo áp lực (PRVC)"
+  },
+  {
+   "t": "Thông khí hỗ trợ áp lực (PSV)"
+  },
+  {
+   "t": "Thông khí áp lực dương không xâm lấn (NIV)"
+  },
+  {
+   "t": "Chiến lược tối ưu hóa oxy hóa máu và xử trí tăng CO2 máu"
+  },
+  {
+   "t": "Các biến chứng của thông khí cơ học và phòng ngừa VAP"
+  },
+  {
+   "t": "Cai và cai ngừng thông khí cơ học (SBT)"
+  },
+  {
+   "t": "Trao đổi khí ngoài cơ thể (VA-ECMO, VV-ECMO, ECCO2R)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Mục tiêu thể tích khí lưu thông (VT) và áp lực cao nguyên trong thông khí bảo vệ phổi ở bệnh nhân ARDS?",
+   "a": "VT thấp 6 mL/kg trọng lượng cơ thể lý tưởng và giữ áp lực cao nguyên cuối thì hít vào <30 cmH2O để giảm thiểu chấn thương áp lực và chấn thương thể tích."
+  },
+  {
+   "q": "Sự khác biệt cốt lõi giữa thông khí kiểm soát thể tích (VC) và kiểm soát áp lực (PCV)?",
+   "a": "Trong VC, VT là biến số độc lập (do bác sĩ cài đặt) còn áp lực cao nguyên là biến số phụ thuộc. Trong PCV, áp lực đẩy thì hít vào là biến số độc lập còn VT và tốc độ dòng là biến số phụ thuộc (cần theo dõi sát VT khi độ giãn nở phổi thay đổi hoặc bệnh nhân tự thở)."
+  },
+  {
+   "q": "Chỉ định và chống chỉ định chính của thông khí không xâm lấn (NIV)?",
+   "a": "Có lợi trong đợt kịch phát COPD tăng thán khí vừa (pH 7,25–7,35) và phù phổi cấp do tim. Chống chỉ định: không bảo vệ được đường thở (bệnh não nặng), nguy cơ hít sặc cao (nôn, XHTH trên nặng), khó tống thải đờm, chấn thương/phẫu thuật hàm mặt, tắc nghẽn đường thở trên, rối loạn huyết động nặng."
+  },
+  {
+   "q": "Ngưỡng chỉ số xem xét can thiệp bổ sung khi giảm oxy máu trơ ở bệnh nhân thở máy?",
+   "a": "Khi nhu cầu FiO2 >0,6 hoặc tỷ số PaO2:FiO2 <150 mmHg, cân nhắc tối ưu PEEP, phong bế thần kinh-cơ khi bất đồng bộ nặng, nằm sấp kéo dài trong ARDS, giãn mạch phổi dạng hít (epoprostenol, NO) hoặc ECMO."
+  },
+  {
+   "q": "Chiến lược thông khí xử trí tăng CO2 máu trong đợt kịch phát hen ác tính / COPD nặng khác với ARDS như thế nào?",
+   "a": "Ở hen/COPD nặng, tăng thông khí phút làm nặng thêm bẫy khí và khoảng chết; chiến lược tối ưu là tần số thở thấp (9–12 lần/phút) và VT vừa phải (7–9 mL/kg) để duy trì VE ~10 L/phút. Trong ARDS dùng VT thấp 6 mL/kg và tần số tới 30 lần/phút, chấp nhận tăng CO2 máu cho phép tới pH ≥7,2."
+  },
+  {
+   "q": "Các biện pháp phòng ngừa viêm phổi liên quan thở máy (VAP) có bằng chứng lâm sàng mạnh nhất?",
+   "a": "Nâng cao đầu giường 30–45° (giảm 70% VAP so với nằm ngửa), dùng ống nội khí quản có cổng hút trên bóng chèn (giảm 50% VAP), hạn chế thay dây máy thở và vệ sinh tay trước khi thao tác dây thở."
+  },
+  {
+   "q": "Kháng sinh kinh nghiệm và thời gian điều trị khuyến cáo khi nghi ngờ VAP?",
+   "a": "Dùng β-lactam tĩnh mạch phổ rộng trên trực khuẩn gram âm (piperacillin-tazobactam, cefepime hoặc ceftazidime), cân nhắc thêm vancomycin/linezolid (nghi MRSA) hoặc carbapenem (đa kháng); xuống thang theo kết quả cấy và điều trị tổng cộng 7 ngày."
+  },
+  {
+   "q": "Tiêu chuẩn sẵn sàng thực hiện thử nghiệm tự thở (SBT) và tiêu chuẩn vượt qua SBT?",
+   "a": "Sẵn sàng khi bệnh nền cải thiện, tỉnh/ngừng an thần, FiO2 ≤0,5, PEEP <8 cmH2O, SaO2 >88%, huyết động ổn định, kiểm soát được dịch tiết và ho tốt. Vượt qua SBT (30–120 phút với PS 5–7 cmH2O) khi thoải mái, thở <35 lần/phút, SaO2 >90%, HATT 90–180 mmHg, nhịp tim đổi <20%."
+  },
+  {
+   "q": "Nghiệm pháp rò bóng chèn (cuff leak test) dùng để đánh giá nguy cơ gì trước rút nội khí quản?",
+   "a": "Đánh giá nguy cơ thở rít sau rút ống (PES) ở bệnh nhân đặt ống >7 ngày, đặt ống chấn thương hoặc ống cỡ lớn; nếu không có rò khí qua bóng chèn, nguy cơ PES khoảng 30%."
+  },
+  {
+   "q": "Phân biệt VA-ECMO, VV-ECMO và ECCO2R?",
+   "a": "VA-ECMO (tĩnh-động mạch, 2–6 L/phút) hỗ trợ cả tuần hoàn và hô hấp khi có sốc; VV-ECMO (tĩnh-tĩnh mạch, 2–5 L/phút) chỉ hỗ trợ hô hấp; ECCO2R (tĩnh-tĩnh mạch dòng thấp 0,25–2 L/phút, cannula nhỏ 14–18 Fr) chỉ đào thải CO2 cho tăng CO2 máu trơ."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhân nam 62 tuổi bị ARDS nặng đang thở máy phương thức kiểm soát thể tích (AC-VC) với VT 6 mL/kg trọng lượng cơ thể lý tưởng. Áp lực cao nguyên đo được là 34 cmH2O. Để giảm thiểu chấn thương áp lực và chấn thương thể tích theo nguyên lý thông khí bảo vệ phổi, mục tiêu áp lực cao nguyên cần giữ ở mức nào?",
+   "o": [
+    "<30 cmH2O",
+    "<35 cmH2O",
+    "<40 cmH2O",
+    "<20 cmH2O"
+   ],
+   "a": 0,
+   "e": "Thông khí bảo vệ phổi ở bệnh nhân ARDS nhắm tới VT thấp (6 mL/kg trọng lượng lý tưởng) nhằm giữ áp lực cuối thì hít vào (áp lực cao nguyên) dưới 30 cmH2O, tránh vùng căng giãn phổi quá mức.",
+   "ev": "có thể giúp ngăn ngừa áp lực cuối thì hít vào, hoặc áp lực “cao nguyên” ... vượt quá 30 cmH2O; phương pháp tiếp cận này giảm thiểu tổn thương phổi"
+  },
+  {
+   "q": "Một bệnh nhân tự thở đang được thông khí ở phương thức kiểm soát áp lực (PCV) với PEEP 10 cmH2O và áp lực đẩy (driving pressure) cài đặt 15 cmH2O. Nếu bệnh nhân tạo ra nỗ lực hít vào âm tính tương đương -10 cmH2O, áp lực xuyên phế nang thực sự ở cuối thì hít vào là bao nhiêu?",
+   "o": [
+    "15 cmH2O",
+    "35 cmH2O",
+    "25 cmH2O",
+    "5 cmH2O"
+   ],
+   "a": 1,
+   "e": "Áp lực xuyên phế nang thực sự bằng áp lực dương hiển thị trên máy thở (PEEP 10 + driving pressure 15 = 25 cmH2O) cộng với giá trị tuyệt đối áp lực âm do bệnh nhân kéo (10 cmH2O), tổng là 35 cmH2O, làm tăng nguy cơ chấn thương thể tích.",
+   "ev": "nỗ lực của bệnh nhân (áp lực “kéo” âm tính), 10 cmH2O; áp lực cuối thì hít vào hiển thị trên máy thở, 25 cmH2O; áp lực cuối thì hít vào thực sự (xuyên phế nang), 35 cmH2O"
+  },
+  {
+   "q": "Bệnh nhân nữ 68 tuổi tiền sử COPD nhập viện vì đợt kịch phát cấp tính với khó thở tăng, pH máu động mạch 7,30 và PaCO2 62 mmHg, tỉnh táo, huyết động ổn định. Chiến lược hỗ trợ hô hấp ban đầu phù hợp nhất là gì?",
+   "o": [
+    "Đặt nội khí quản ngay và thở máy AC-VC",
+    "Thở oxy lưu lượng cao qua mặt nạ không thở lại",
+    "Thông khí áp lực dương không xâm lấn (NIV)",
+    "Đặt VV-ECMO cấp cứu"
+   ],
+   "a": 2,
+   "e": "Đối với tăng thán khí cấp mức độ vừa trong đợt kịch phát COPD (pH 7,25–7,35) khi bệnh nhân tỉnh táo, huyết động ổn định và bảo vệ được đường thở, NIV giúp giảm nhu cầu đặt nội khí quản và rút ngắn thời gian nằm viện.",
+   "ev": "đối với tình trạng tăng thán khí cấp tính mức độ vừa, pH máu từ 7,25 đến 7,35, do đợt kịch phát của bệnh phổi tắc nghẽn mạn tính (COPD), NIV làm giảm nhu cầu đặt ống nội khí quản"
+  },
+  {
+   "q": "Tình huống nào sau đây là CHỐNG CHỈ ĐỊNH sử dụng thông khí không xâm lấn (NIV)?",
+   "o": [
+    "Phù phổi cấp do tim kèm suy hô hấp cấp ở bệnh nhân tỉnh táo",
+    "Bệnh nhân nôn ói nhiều hoặc xuất huyết tiêu hóa trên nặng có nguy cơ hít sặc cao",
+    "Đợt kịch phát COPD có pH máu động mạch 7,28",
+    "Suy hô hấp mạn tính do vẹo cột sống nặng"
+   ],
+   "a": 1,
+   "e": "Nguy cơ hít sặc cao (nôn ói, xuất huyết tiêu hóa trên nặng), bệnh não nặng không bảo vệ được đường thở, rối loạn huyết động nặng và khó kiểm soát đờm dãi là các chống chỉ định của NIV.",
+   "ev": "Nguy cơ cao hít sặc, chẳng hạn như nôn ói hoặc xuất huyết tiêu hóa trên nặng"
+  },
+  {
+   "q": "Một bệnh nhân cơn hen phế quản ác tính đang thở máy có PaCO2 68 mmHg và pH 7,18 kèm ứ khí phổi nặng (bẫy khí). Điều chỉnh máy thở nào sau đây là hợp lý nhất để cải thiện tình trạng bẫy khí và tránh tụt huyết áp/chấn thương áp lực?",
+   "o": [
+    "Tăng tần số thở lên 28–30 lần/phút",
+    "Tăng VT lên 12 mL/kg để tăng thông khí phút",
+    "Tăng PEEP lên 20 cmH2O",
+    "Giảm tần số thở xuống 9–12 lần/phút và dùng VT vừa phải (7–9 mL/kg)"
+   ],
+   "a": 3,
+   "e": "Trong bệnh phổi tắc nghẽn nặng (hen ác tính, COPD), tăng tần số thở hoặc VT làm nặng thêm bẫy khí và khoảng chết, gây tăng CO2 nghịch thường. Cần tần số thở thấp (9–12 lần/phút) để kéo dài thời gian thở ra.",
+   "ev": "Chiến lược thở máy tối ưu đối với sinh lý bệnh phổi tắc nghẽn nặng đòi hỏi phải sử dụng tần số thở thấp hơn, thường từ 9–12 nhịp thở/phút, và thể tích khí lưu thông vừa phải (7–9 mL/kg)"
+  },
+  {
+   "q": "Tác dụng phụ huyết động quan trọng cần theo dõi khi áp dụng mức PEEP cao ở bệnh nhân có bệnh tim phải nặng là gì?",
+   "o": [
+    "Hạ huyết áp và làm nặng suy thất phải do giảm hồi lưu tĩnh mạch và tăng sức cản mạch máu phổi",
+    "Tăng hồi lưu tĩnh mạch về tâm thất phải",
+    "Giảm hậu tải tâm thất phải",
+    "Tăng cung lượng tim nhờ giảm áp lực trong lồng ngực"
+   ],
+   "a": 0,
+   "e": "Áp lực dương trong lồng ngực cao (PEEP cao) làm giảm hồi lưu tĩnh mạch về thất phải và tăng hậu tải thất phải (sức cản mạch máu phổi), có thể gây tụt huyết áp và làm nặng suy tim phải.",
+   "ev": "suy thất phải và tăng áp lực động mạch phổi có thể trở nên tồi tệ hơn do tiền gánh thất phải không đầy đủ cùng sự gia tăng hậu tải thất phải"
+  },
+  {
+   "q": "Biện pháp đơn lẻ nào sau đây trong gói chăm sóc ICU được chứng minh làm giảm tới 70% tỷ lệ viêm phổi liên quan thở máy (VAP) so với tư thế nằm ngửa?",
+   "o": [
+    "Thay dây máy thở mỗi 24 giờ",
+    "Nâng cao đầu giường lên ít nhất 30–45°",
+    "Dùng kháng sinh dự phòng toàn thân thường quy",
+    "Hút đờm khí quản sâu mỗi 2 giờ"
+   ],
+   "a": 1,
+   "e": "Nâng cao đầu giường lên 30–45° làm giảm 70% nguy cơ VAP so với nằm ngửa; ống nội khí quản có cổng hút trên bóng chèn giảm 50% VAP.",
+   "ev": "nâng cao đầu giường lên ít nhất 30–45° (giảm 70% VAP so với tư thế nằm ngửa)"
+  },
+  {
+   "q": "Một bệnh nhân thở máy ngày thứ 5 xuất hiện sốt 38,8°C, tăng đờm mủ, bạch cầu tăng và thâm nhiễm mới ở thùy dưới phổi phải trên X-quang ngực. Cấy dịch hút nội khí quản cho thấy tác nhân gram âm không đa kháng, chưa có yếu tố nguy cơ MRSA tại đơn vị. Sau khi xuống thang kháng sinh phù hợp, tổng thời gian điều trị kháng sinh cho VAP nên là bao lâu?",
+   "o": [
+    "3 ngày",
+    "21 ngày",
+    "14 ngày",
+    "7 ngày"
+   ],
+   "a": 3,
+   "e": "Dựa trên kết quả cấy bệnh phẩm đường hô hấp, phác đồ kháng sinh kinh nghiệm nên được xuống thang thu hẹp phổ và tổng thời gian điều trị VAP khuyến cáo là 7 ngày.",
+   "ev": "các phác đồ kháng sinh kinh nghiệm nên được xuống thang thu hẹp phổ và tổng thời gian điều trị nên là 7 ngày"
+  },
+  {
+   "q": "Bệnh nhân thở máy 4 ngày đã ổn định bệnh nền, tỉnh táo, FiO2 0,4, PEEP 5 cmH2O, SaO2 95%. Khi thực hiện thử nghiệm tự thở (SBT) trong 30–120 phút, dấu hiệu nào sau đây cho thấy bệnh nhân KHÔNG vượt qua SBT?",
+   "o": [
+    "Tần số thở 22 lần/phút",
+    "SaO2 duy trì 93%",
+    "Tần số thở tăng lên 38 lần/phút kèm vã mồ hôi",
+    "Huyết áp tâm thu 135 mmHg và nhịp tim tăng 10%"
+   ],
+   "a": 2,
+   "e": "Tiêu chuẩn vượt qua SBT gồm: bệnh nhân thoải mái (không lo âu/vã mồ hôi), tần số thở <35 lần/phút, SaO2 >90%, HATT 90–180 mmHg và thay đổi nhịp tim <20%.",
+   "ev": "“vượt qua” SBT nếu họ nhìn chung có vẻ thoải mái (không có lo âu rõ rệt hoặc vã mồ hôi) và có tần số thở <35 nhịp/phút, Sao2 >90%, huyết áp tâm thu trong khoảng từ 90 đến 180 mmHg"
+  },
+  {
+   "q": "Một bệnh nhân ARDS nặng (PaO2/FiO2 55 mmHg) không đáp ứng với thông khí bảo vệ phổi, nằm sấp và thuốc giãn mạch phổi dạng hít, kèm sốc tim nặng cần hỗ trợ tuần hoàn cơ học. Phương thức trao đổi khí ngoài cơ thể nào phù hợp nhất?",
+   "o": [
+    "VA-ECMO",
+    "ECCO2R",
+    "VV-ECMO",
+    "CPAP qua mặt nạ"
+   ],
+   "a": 0,
+   "e": "Khi bệnh nhân vừa có suy hô hấp nặng vừa có sốc cần hỗ trợ tuần hoàn cơ học, VA-ECMO (tĩnh mạch - động mạch, lưu lượng 2–6 L/phút) hỗ trợ đồng thời cả tuần hoàn và hô hấp.",
+   "ev": "Ở một bệnh nhân vừa bị sốc vừa cần hỗ trợ hô hấp hoàn toàn, chu trình ECMO sẽ bao gồm một ống thông tĩnh mạch trung tâm (V) ... và một ống thông động mạch trung tâm (A) ... được gọi là VA-ECMO."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c313_01",
+   "img": "c313_01",
+   "kind": "sodo",
+   "q": "Quan sát hai đường cong áp lực - thể tích giả định: để đạt cùng một thể tích khí lưu thông 0,5 L, đường cong bên phải đòi hỏi mức áp lực 28 cmH2O so với 8 cmH2O ở người bình thường. Sự dịch chuyển đường cong này phản ánh đặc điểm sinh lý bệnh nào?",
+   "o": [
+    "Tăng độ giãn nở phổi trong khí phế thũng",
+    "Giảm độ giãn nở phổi (phổi 'cứng') điển hình trong ARDS",
+    "Tăng sức cản đường thở đơn thuần trong hen phế quản",
+    "Liệt cơ hoành hai bên"
+   ],
+   "a": 1,
+   "e": "Trong ARDS, phổi bị 'cứng' (giảm độ giãn nở hệ hô hấp), nên để đạt cùng thể tích khí lưu thông 0,5 L cần mức áp lực xuyên phổi cao hơn nhiều (28 cmH2O so với 8 cmH2O bình thường).",
+   "cap": "Hình 313-1: Các đường cong áp lực - thể tích giả định ở bệnh nhân có chức năng phổi bình thường và hội chứng suy hô hấp cấp tiến triển (ARDS)."
+  },
+  {
+   "id": "c313_02",
+   "img": "c313_02",
+   "kind": "sodo",
+   "q": "Trên đường cong áp lực - thể tích của bệnh nhân suy hô hấp giảm oxy máu nặng, vị trí B được khuyến cáo để cài đặt PEEP nhằm mục đích gì?",
+   "o": [
+    "Khởi đầu nhịp thở ở vùng có độ giãn nở tốt nhất, phía trên vùng xẹp phế nang (A) và kết thúc trước vùng căng giãn quá mức (D)",
+    "Đưa áp lực cao nguyên lên trên 35 cmH2O để mở toàn bộ phổi",
+    "Loại bỏ hoàn toàn nhu cầu sử dụng FiO2",
+    "Giảm thể tích khí lưu thông xuống dưới 2 mL/kg"
+   ],
+   "a": 0,
+   "e": "Đặt PEEP tại vùng B (điểm uốn dưới, khoảng 20 cmH2O trong ví dụ minh họa) giúp tránh xẹp phế nang cuối thì thở ra (vùng A) và giữ cuối thì hít vào ở vùng C (<30 cmH2O), trước vùng căng giãn quá mức (D).",
+   "cap": "Hình 313-2: Đường cong áp lực - thể tích giả định của một bệnh nhân mắc ARDS, minh họa PEEP tối ưu và thông khí bảo vệ."
+  },
+  {
+   "id": "c313_04",
+   "img": "c313_04",
+   "kind": "sodo",
+   "q": "Theo lưu đồ đánh giá cai ngừng thông khí cơ học, bước sàng lọc hằng ngày giúp giảm 25% số ngày thở máy tập trung vào việc đánh giá điều gì trước khi rút nội khí quản?",
+   "o": [
+    "Mức độ sẵn sàng tự thở dựa trên sự cải thiện bệnh nền và thử nghiệm tự thở (SBT)",
+    "Chỉ dựa duy nhất vào chỉ số Tobin và áp lực hít vào âm tối đa",
+    "Giảm dần tần số thở trong 7 ngày liên tiếp mà không làm SBT",
+    "Bắt buộc mở khí quản cho mọi bệnh nhân thở máy >48 giờ"
+   ],
+   "a": 0,
+   "e": "Việc tiếp cận chủ động bằng sàng lọc mức độ sẵn sàng hằng ngày kết hợp thử nghiệm tự thở (SBT) giúp giảm 25% số ngày thở máy và 10% thời gian nằm ICU so với cai máy truyền thống.",
+   "cap": "Hình 313-4: Thuật toán cai ngừng thông khí cơ học."
+  }
+ ]
+}

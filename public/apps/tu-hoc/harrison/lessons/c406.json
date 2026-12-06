@@ -1,0 +1,102 @@
+{
+ "ch": 406,
+ "section": 12,
+ "title_vi": "Rậm lông",
+ "title_en": "Hirsutism",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt được lông tơ và lông trưởng thành, tỷ lệ hiện mắc rậm lông và ngưỡng điểm đánh giá lâm sàng bình thường.",
+  "Lựa chọn được xét nghiệm tầm soát phù hợp (như nghiệm pháp ức chế dexamethasone 1 mg qua đêm) và liệu pháp điều trị bước một cho rậm lông."
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa rậm lông, phân loại lông cơ thể và đánh giá lâm sàng"
+  },
+  {
+   "t": "Chẩn đoán phân biệt nguồn gốc androgen và điều trị không dùng thuốc - nội tiết"
+  }
+ ],
+ "points": [
+  {
+   "q": "Rậm lông (hirsutism) được định nghĩa như thế nào và tỷ lệ hiện mắc ở phụ nữ trong độ tuổi sinh sản là bao nhiêu?",
+   "a": "Rậm lông là tình trạng mọc quá mức lông trưởng thành (terminal - dài, thô và có sắc tố; phân biệt với lông tơ vellus - mịn, mềm và không có sắc tố), ảnh hưởng khoảng 10% phụ nữ trong độ tuổi sinh sản."
+  },
+  {
+   "q": "Ngưỡng điểm số bình thường trên thang đánh giá rậm lông và ý nghĩa của thiểu kinh (<8 chu kỳ/năm) sau 2 năm đầu có kinh là gì?",
+   "a": "Khoảng 95% phụ nữ da trắng không phải gốc Tây Ban Nha và phụ nữ Mỹ gốc Phi có điểm số <8 trên thang điểm này. Thiểu kinh (<8 chu kỳ trong một năm dương lịch) sau 2 năm đầu có kinh nhiều khả năng do dư thừa androgen buồng trứng hơn là từ thượng thận."
+  },
+  {
+   "q": "Vì sao không khuyến cáo đo ngẫu nhiên LH/FSH và khi nào chỉ định nghiệm pháp ức chế bằng dexamethasone 1 mg qua đêm?",
+   "a": "Do tính chất bài tiết theo xung của gonadotropin, đo ngẫu nhiên LH và FSH có thể gây hiểu lầm và không được khuyến cáo. Nghiệm pháp ức chế bằng dexamethasone 1 mg qua đêm (đo cortisol huyết thanh lúc 8:00 sáng) hữu ích khi nghi ngờ lâm sàng hội chứng Cushing."
+  },
+  {
+   "q": "Phương pháp điều trị nội tiết bước một và vai trò của điều trị không dùng thuốc trong rậm lông là gì?",
+   "a": "Các phương pháp điều trị không dùng thuốc nên được xem xét ở tất cả bệnh nhân (đơn độc hoặc hỗ trợ). Liệu pháp phối hợp estrogen-progestin dưới dạng thuốc tránh thai đường uống thường là điều trị nội tiết bước một cho rậm lông và mụn trứng cá sau khi đã quản lý da liễu."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Rậm lông (hirsutism) ảnh hưởng khoảng bao nhiêu phần trăm phụ nữ trong độ tuổi sinh sản và được định nghĩa bởi sự phát triển quá mức loại lông nào?",
+   "o": [
+    "~10%; lông trưởng thành (terminal - dài, thô, có sắc tố)",
+    "~1%; lông tơ (vellus - mịn, mềm, không sắc tố)",
+    "~30%; lông tơ (vellus - dài, thô, có sắc tố)",
+    "~50%; lông trưởng thành (terminal - mịn, mềm, không sắc tố)"
+   ],
+   "a": 0,
+   "e": "Khoảng 10% phụ nữ trong độ tuổi sinh sản bị rậm lông, được định nghĩa là tình trạng mọc quá mức lông trưởng thành (dài, thô và có sắc tố).",
+   "ev": "Lông cơ thể có thể được phân loại thành lông tơ (vellus - mịn, mềm và không có sắc tố) hoặc lông trưởng thành (terminal - dài, thô và có sắc tố). Khoảng 10% phụ nữ trong độ tuổi sinh sản bị rậm lông (hirsutism), được định nghĩa bởi sự hiện diện của tình trạng mọc quá mức lông trưởng thành."
+  },
+  {
+   "q": "Một phụ nữ trẻ đã có kinh lần đầu cách đây 5 năm, hiện có thiểu kinh (<8 chu kỳ trong một năm dương lịch) kèm rậm lông. Nguồn gốc dư thừa androgen nào có khả năng cao nhất?",
+   "o": [
+    "Do tăng tiết oxytocin tuyến yên sau",
+    "Dư thừa androgen thượng thận luôn chiếm ưu thế tuyệt đối",
+    "Do thiếu hụt hormone tăng trưởng đơn thuần",
+    "Dư thừa androgen buồng trứng nhiều khả năng hơn từ thượng thận"
+   ],
+   "a": 3,
+   "e": "Kinh nguyệt có thể không đều trong 2 năm đầu sau có kinh lần đầu; thiểu kinh (<8 chu kỳ/năm dương lịch) sau đó nhiều khả năng do dư thừa androgen buồng trứng hơn là từ thượng thận.",
+   "ev": "Kinh nguyệt có thể không đều trong 2 năm đầu sau khi có kinh lần đầu; thiểu kinh (<8 chu kỳ trong một năm dương lịch) sau đó nhiều khả năng là do dư thừa androgen buồng trứng hơn là từ thượng thận."
+  },
+  {
+   "q": "Khoảng 95% phụ nữ da trắng không phải gốc Tây Ban Nha và phụ nữ Mỹ gốc Phi có điểm số đánh giá rậm lông ở mức nào?",
+   "o": [
+    "<8 điểm",
+    "<4 điểm",
+    "<15 điểm",
+    "<20 điểm"
+   ],
+   "a": 0,
+   "e": "Khoảng 95% phụ nữ da trắng không phải gốc Tây Ban Nha và phụ nữ Mỹ gốc Phi có điểm số <8 trên thang điểm đánh giá rậm lông.",
+   "ev": "~95% phụ nữ da trắng không phải gốc Tây Ban Nha và phụ nữ Mỹ gốc Phi có điểm số <8 trên thang điểm này."
+  },
+  {
+   "q": "Khi đánh giá một bệnh nhân rậm lông có dấu hiệu gợi ý hội chứng Cushing trên lâm sàng, xét nghiệm sàng lọc nào rất hữu ích và lưu ý gì về đo LH/FSH?",
+   "o": [
+    "Đo ngẫu nhiên LH và FSH là xét nghiệm ưu tiên số một để loại trừ hội chứng Cushing",
+    "Nghiệm pháp ức chế dexamethasone 1 mg qua đêm (đo cortisol lúc 8:00 sáng); không khuyến cáo đo ngẫu nhiên LH và FSH",
+    "Nghiệm pháp ức chế dexamethasone 10 mg trong 7 ngày liên tiếp",
+    "Đo cortisol lúc 12 giờ trưa không cần dùng dexamethasone"
+   ],
+   "a": 1,
+   "e": "Không khuyến cáo đo ngẫu nhiên LH và FSH vì gonadotropin bài tiết theo xung; khi nghi ngờ hội chứng Cushing, nghiệm pháp ức chế dexamethasone 1 mg qua đêm với đo cortisol huyết thanh lúc 8:00 sáng rất hữu ích.",
+   "ev": "Tuy nhiên, do tính chất bài tiết theo xung của gonadotropin, việc đo ngẫu nhiên LH và FSH có thể gây hiểu lầm và không được khuyến cáo. || Nghiệm pháp ức chế bằng dexamethasone 1 mg qua đêm, với việc đo cortisol huyết thanh lúc 8:00 sáng, rất hữu ích khi có nghi ngờ lâm sàng về hội chứng Cushing (Chương 398)."
+  },
+  {
+   "q": "Phương pháp điều trị nội tiết bước một thường được lựa chọn cho rậm lông và mụn trứng cá sau khi đã quản lý da liễu là gì?",
+   "o": [
+    "Dexamethasone duy trì kéo dài",
+    "Liệu pháp thay thế testosterone liều thấp",
+    "Thuốc tránh thai đường uống phối hợp estrogen-progestin",
+    "Tiêm hFSH tái tổ hợp hàng ngày"
+   ],
+   "a": 2,
+   "e": "Liệu pháp phối hợp estrogen-progestin dưới dạng thuốc tránh thai đường uống thường là phương pháp điều trị nội tiết bước một cho rậm lông và mụn trứng cá sau khi đã quản lý da liễu.",
+   "ev": "Liệu pháp phối hợp estrogen-progestin dưới dạng thuốc tránh thai đường uống thường là phương pháp điều trị nội tiết bước một cho rậm lông và mụn trứng cá, sau khi đã quản lý da liễu."
+  }
+ ],
+ "imgq": []
+}

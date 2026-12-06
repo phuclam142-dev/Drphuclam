@@ -1,0 +1,102 @@
+{
+ "ch": 391,
+ "section": 12,
+ "title_vi": "Suy tuyến yên",
+ "title_en": "Hypopituitarism",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết được nguyên nhân di truyền (đột biến Pit-1), liên quan HLA DQ0602 với viêm tuyến yên do thuốc ức chế điểm kiểm soát và nguy cơ tử vong dài hạn trong suy tuyến yên.",
+  "Áp dụng được nguyên tắc theo dõi nội tiết định kỳ, điều chỉnh liều glucocorticoid khi stress và liều GH tái tổ hợp ở trẻ em thiếu GH."
+ ],
+ "read": [
+  {
+   "t": "Suy tuyến yên là tình trạng giảm sản xuất một hoặc nhiều hormone hướng dinh dưỡng thùy trước tuyến yên (ví dụ đột biến Pit-1 gây thiếu phối hợp GH, PRL và TSH). Bệnh nhân tổn thương tuyến yên lâu năm có tỷ lệ tử vong tăng, chủ yếu do bệnh tim mạch và mạch máu não."
+  },
+  {
+   "t": "Cần theo dõi nội tiết định kỳ lâu dài vì rối loạn chức năng vùng dưới đồi hoặc tuyến yên phát triển ở 25–40% bệnh nhân có nguy cơ; người thay thế glucocorticoid phải chỉnh liều cẩn thận khi stress, còn trẻ thiếu GH đáp ứng với GH tái tổ hợp 0.02–0.05 mg/kg/ngày SC."
+  }
+ ],
+ "points": [
+  {
+   "q": "Đột biến gen Pit-1 gây ra thiếu hụt phối hợp những hormone tuyến yên nào?",
+   "a": "Đột biến Pit-1 gây ra thiếu hụt phối hợp hormone tăng trưởng (GH), prolactin (PRL) và hormone kích thích tuyến giáp (TSH)."
+  },
+  {
+   "q": "Vì sao phải theo dõi nội tiết định kỳ lâu dài và cảnh giác biến cố tim mạch ở bệnh nhân tổn thương tuyến yên?",
+   "a": "Vì rối loạn chức năng vùng dưới đồi hoặc tuyến yên sẽ phát triển ở 25–40% những bệnh nhân có nguy cơ; đồng thời, bệnh nhân tổn thương tuyến yên lâu năm có tỷ lệ tử vong gia tăng, chủ yếu do gia tăng bệnh lý tim mạch và mạch máu não."
+  },
+  {
+   "q": "Mối liên quan miễn dịch di truyền của viêm tuyến yên do chất ức chế điểm kiểm soát là gì?",
+   "a": "Kiểu hình HLA DQ0602 liên quan đến viêm tuyến yên do chất ức chế điểm kiểm soát ở 39% những bệnh nhân này."
+  },
+  {
+   "q": "Nguyên tắc thay thế glucocorticoid khi có stress và thay thế GH tái tổ hợp ở trẻ thiếu hụt GH là gì?",
+   "a": "Bệnh nhân thay thế glucocorticoid cần điều chỉnh liều đặc biệt cẩn thận khi gặp stress (bệnh cấp tính, thủ thuật nha khoa, chấn thương, nhập viện). Trẻ thiếu GH dùng GH tái tổ hợp 0.02–0.05 mg/kg mỗi ngày tiêm dưới da giúp khôi phục tốc độ tăng trưởng lên ~10 cm/năm."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đột biến Pit-1 điển hình gây ra tình trạng thiếu hụt phối hợp bộ ba hormone nào của thùy trước tuyến yên?",
+   "o": [
+    "TSH, ACTH và LH",
+    "ACTH, LH và FSH",
+    "AVP, oxytocin và ACTH",
+    "GH, PRL và TSH"
+   ],
+   "a": 3,
+   "e": "Đột biến Pit-1 gây thiếu hụt phối hợp hormone tăng trưởng (GH), prolactin (PRL) và hormone kích thích tuyến giáp (TSH).",
+   "ev": "Ví dụ, đột biến Pit-1 gây ra thiếu hụt phối hợp hormone tăng trưởng (GH), prolactin (PRL) và hormone kích thích tuyến giáp (TSH)."
+  },
+  {
+   "q": "Nguyên nhân chủ yếu làm gia tăng tỷ lệ tử vong ở những bệnh nhân bị tổn thương tuyến yên lâu năm là gì?",
+   "o": [
+    "Suy gan tối cấp",
+    "Gia tăng bệnh lý tim mạch và mạch máu não",
+    "Ung thư biểu mô tuyến giáp thể không biệt hóa",
+    "Suy tủy xương cấp tính"
+   ],
+   "a": 1,
+   "e": "Các nghiên cứu dịch tễ học ghi nhận tỷ lệ tử vong gia tăng ở bệnh nhân tổn thương tuyến yên lâu năm, chủ yếu do gia tăng bệnh lý tim mạch và mạch máu não.",
+   "ev": "Ở những bệnh nhân bị tổn thương tuyến yên lâu năm, các nghiên cứu dịch tễ học ghi nhận tỷ lệ tử vong gia tăng, chủ yếu do gia tăng bệnh lý tim mạch và mạch máu não."
+  },
+  {
+   "q": "Liều GH tái tổ hợp tiêm dưới da và tốc độ tăng trưởng đạt được ở trẻ em thiếu hụt GH là bao nhiêu?",
+   "o": [
+    "0.02–0.05 mg/kg mỗi ngày, khôi phục tốc độ tăng trưởng lên ~10 cm/năm",
+    "0.2–0.5 mg/kg mỗi tuần, khôi phục tốc độ tăng trưởng lên ~2 cm/năm",
+    "1–2 mg/kg mỗi ngày, khôi phục tốc độ tăng trưởng lên ~20 cm/năm",
+    "0.001–0.005 mg/kg mỗi tháng, chỉ dùng ở người trưởng thành"
+   ],
+   "a": 0,
+   "e": "Liệu pháp thay thế GH tái tổ hợp liều 0.02–0.05 mg/kg/ngày SC giúp khôi phục tốc độ tăng trưởng ở trẻ thiếu hụt GH lên ~10 cm/năm.",
+   "ev": "Liệu pháp thay thế bằng GH tái tổ hợp (0.02–0.05 mg/kg mỗi ngày tiêm dưới da SC) giúp khôi phục tốc độ tăng trưởng ở trẻ em thiếu hụt GH lên ~10 cm/năm."
+  },
+  {
+   "q": "Trong tình huống nào bệnh nhân suy tuyến yên đang dùng glucocorticoid thay thế bắt buộc phải điều chỉnh liều đặc biệt cẩn thận?",
+   "o": [
+    "Chỉ khi tăng cân nhẹ",
+    "Khi tập thể dục nhẹ hằng ngày",
+    "Trong các biến cố stress như bệnh cấp tính, thủ thuật nha khoa, chấn thương và nhập viện",
+    "Ngay trước khi làm xét nghiệm nước tiểu thường quy"
+   ],
+   "a": 2,
+   "e": "Bệnh nhân thay thế glucocorticoid đòi hỏi điều chỉnh liều cẩn thận trong các biến cố stress như bệnh cấp tính, thủ thuật nha khoa, chấn thương và nhập viện.",
+   "ev": "Những bệnh nhân cần thay thế glucocorticoid đòi hỏi phải điều chỉnh liều đặc biệt cẩn thận trong các biến cố stress như bệnh cấp tính, các thủ thuật nha khoa, chấn thương và nhập viện."
+  },
+  {
+   "q": "Kiểu hình HLA nào liên quan đến viêm tuyến yên do chất ức chế điểm kiểm soát miễn dịch ở 39% bệnh nhân mắc biến chứng này?",
+   "o": [
+    "HLA DQ0602",
+    "HLA B27",
+    "HLA DR4",
+    "HLA A2"
+   ],
+   "a": 0,
+   "e": "Kiểu hình HLA DQ0602 có liên quan đến viêm tuyến yên do chất ức chế điểm kiểm soát ở 39% bệnh nhân.",
+   "ev": "Kiểu hình HLA DQ0602 liên quan đến viêm tuyến yên do chất ức chế điểm kiểm soát ở 39% những bệnh nhân này."
+  }
+ ],
+ "imgq": []
+}

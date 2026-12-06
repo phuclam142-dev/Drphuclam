@@ -1,0 +1,98 @@
+{
+ "ch": 243,
+ "section": 6,
+ "title_vi": "Tiếp cận bệnh nhân có khả năng mắc bệnh tim mạch",
+ "title_en": "Approach to the Patient with Possible Cardiovascular Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được gánh nặng dịch tễ học và xu hướng tử vong do bệnh tim mạch theo giới tính.",
+  "Hiểu nguyên tắc phát hiện sớm nguy cơ và các yếu tố cốt lõi của một chẩn đoán tim mạch hoàn chỉnh theo NYHA."
+ ],
+ "read": [
+  {
+   "t": "Bệnh tim mạch là nguyên nhân gây tử vong hàng đầu (gần 700.000 ca tử vong/năm) và có tỷ lệ lưu hành ở gần một nửa dân số trưởng thành; trong khi số ca tử vong tuyệt đối ở nam giới giảm qua các thập kỷ, con số này lại tăng lên ở nữ giới."
+  },
+  {
+   "t": "Bác sĩ cảnh giác có thể nhận diện sớm nguy cơ và chỉ định siêu âm tim để điều trị kịp thời trước biến cố cấp. Theo Hội Tim mạch New York (NYHA), chẩn đoán tim mạch hoàn chỉnh đòi hỏi xem xét có hệ thống các yếu tố gồm nguyên nhân tiềm ẩn và bất thường giải phẫu."
+  }
+ ],
+ "points": [
+  {
+   "q": "Gánh nặng tử vong và tỷ lệ lưu hành hiện nay của bệnh tim mạch như thế nào?",
+   "a": "Là nguyên nhân gây tử vong phổ biến nhất (~700.000 ca tử vong mỗi năm) và được chẩn đoán ở gần một nửa dân số trưởng thành."
+  },
+  {
+   "q": "Xu hướng tử vong tuyệt đối do bệnh tim mạch khác nhau ra sao giữa nam và nữ trong những thập kỷ qua?",
+   "a": "Số ca tử vong tuyệt đối thứ phát do bệnh tim mạch đã giảm ở nam giới nhưng thực tế lại tăng lên ở nữ giới."
+  },
+  {
+   "q": "Giá trị của thái độ lâm sàng cảnh giác và siêu âm tim sớm ở bệnh nhân nghi ngờ bệnh tim mạch là gì?",
+   "a": "Giúp nhận diện sớm bệnh nhân có nguy cơ, phát hiện bệnh lý và điều trị thích hợp từ lâu trước khi xảy ra biểu hiện cấp tính nghiêm trọng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ước tính số ca tử vong hàng năm do các bệnh tim mạch là bao nhiêu?",
+   "o": [
+    "Gần 150.000 ca mỗi năm",
+    "Gần 350.000 ca mỗi năm",
+    "Gần 700.000 ca mỗi năm",
+    "Gần 1.500.000 ca mỗi năm"
+   ],
+   "a": 2,
+   "e": "Các bệnh tim mạch vẫn là nguyên nhân gây tử vong phổ biến nhất, chịu trách nhiệm cho gần 700.000 ca tử vong mỗi năm.",
+   "ev": "các bệnh tim mạch vẫn là nguyên nhân gây tử vong phổ biến nhất, chịu trách nhiệm cho gần 700.000 ca tử vong mỗi năm."
+  },
+  {
+   "q": "Tỷ lệ lưu hành của các bệnh tim mạch trong dân số trưởng thành là khoảng bao nhiêu?",
+   "o": [
+    "Gần một phần mười dân số trưởng thành",
+    "Gần một nửa dân số trưởng thành",
+    "Gần một phần tư dân số trưởng thành",
+    "Hơn ba phần tư dân số trưởng thành"
+   ],
+   "a": 1,
+   "e": "Các bệnh tim mạch có tỷ lệ lưu hành rất cao, được chẩn đoán ở gần một nửa dân số trưởng thành.",
+   "ev": "các bệnh tim mạch có tỷ lệ lưu hành rất cao, được chẩn đoán ở gần một nửa dân số trưởng thành."
+  },
+  {
+   "q": "Nhận định nào đúng về xu hướng số ca tử vong tuyệt đối thứ phát do bệnh tim mạch trong những thập kỷ qua?",
+   "o": [
+    "Giảm ở nam giới nhưng thực tế lại tăng lên ở nữ giới",
+    "Tăng đều ở cả nam giới và nữ giới",
+    "Giảm ở nữ giới nhưng tăng mạnh ở nam giới",
+    "Không thay đổi ở cả hai giới"
+   ],
+   "a": 0,
+   "e": "Mặc dù số ca tử vong tuyệt đối do bệnh tim mạch đã giảm trong những thập kỷ qua ở nam giới, con số này thực tế lại tăng lên ở nữ giới.",
+   "ev": "mặc dù số ca tử vong tuyệt đối thứ phát do bệnh tim mạch đã giảm trong những thập kỷ qua ở nam giới, con số này thực tế lại tăng lên ở nữ giới."
+  },
+  {
+   "q": "Thăm dò cận lâm sàng nào được nhấn mạnh có thể giúp nhận biết bệnh lý và điều trị thích hợp từ lâu trước khi xảy ra biểu hiện cấp tính nghiêm trọng?",
+   "o": [
+    "Chụp động mạch vành xâm lấn thường quy cho mọi người trưởng thành",
+    "Sinh thiết nội mạc cơ tim",
+    "Thăm dò điện sinh lý xâm lấn",
+    "Kiểm tra siêu âm tim"
+   ],
+   "a": 3,
+   "e": "Phát hiện sớm các dấu hiệu nghi ngờ dẫn đến kiểm tra siêu âm tim giúp nhận biết bệnh lý và điều trị thích hợp trước khi xảy ra biến cố cấp nặng.",
+   "ev": "Những phát hiện này có thể đã dẫn đến kiểm tra siêu âm tim, nhận biết bệnh lý và điều trị thích hợp từ lâu trước khi xảy ra một biểu hiện cấp tính nghiêm trọng."
+  },
+  {
+   "q": "Tổ chức nào phác thảo các yếu tố của một chẩn đoán tim mạch hoàn chỉnh đòi hỏi xem xét có hệ thống (bao gồm phân độ hoạt động thể lực và triệu chứng)?",
+   "o": [
+    "Hội Tim mạch New York (NYHA)",
+    "Hội Phổi Hoa Kỳ (ALA)",
+    "Hội Huyết học Hoa Kỳ (ASH)",
+    "Tổ chức Đột quỵ Thế giới (WSO)"
+   ],
+   "a": 0,
+   "e": "Theo phác thảo của Hội Tim mạch New York (NYHA), một chẩn đoán tim mạch hoàn chỉnh đòi hỏi xem xét có hệ thống các yếu tố bệnh học và phân độ chức năng.",
+   "ev": "Theo phác thảo của Hội Tim mạch New York (NYHA), các yếu tố của một chẩn đoán tim mạch hoàn chỉnh bao gồm việc xem xét có hệ thống"
+  }
+ ],
+ "imgq": []
+}

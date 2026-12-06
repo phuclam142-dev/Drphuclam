@@ -1,0 +1,98 @@
+{
+ "ch": 367,
+ "section": 11,
+ "title_vi": "Tự miễn và các bệnh tự miễn",
+ "title_en": "Autoimmunity and Autoimmune Diseases",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận thức gánh nặng bệnh tật và tử vong của nhóm bệnh tự miễn (đặc biệt ở phụ nữ).",
+  "Hiểu sự chồng lấp di truyền giữa các bệnh tự miễn và vai trò yếu tố môi trường như hút thuốc lá."
+ ],
+ "read": [
+  {
+   "t": "Các bệnh tự miễn nhìn chung là tình trạng mạn tính không thể chữa khỏi hoàn toàn. Xét theo nhóm, các bệnh tự miễn nằm trong top 10 nguyên nhân gây tử vong hàng đầu ở phụ nữ."
+  },
+  {
+   "t": "Có sự chồng lấp đáng kể các biến thể gen nguy cơ giữa nhiều bệnh tự miễn khác nhau. Hút thuốc lá là yếu tố nguy cơ đã biết đối với RA, bệnh Graves, SLE và đa xơ cứng (MS)."
+  }
+ ],
+ "points": [
+  {
+   "q": "Xếp hạng gánh nặng tử vong của nhóm bệnh tự miễn ở phụ nữ?",
+   "a": "Nằm trong top 10 nguyên nhân gây tử vong hàng đầu ở phụ nữ."
+  },
+  {
+   "q": "Bốn bệnh tự miễn tiêu biểu có liên quan chặt chẽ với yếu tố nguy cơ hút thuốc lá?",
+   "a": "Viêm khớp dạng thấp (RA), bệnh Graves, lupus ban đỏ hệ thống (SLE) và đa xơ cứng (MS)."
+  },
+  {
+   "q": "Ý nghĩa của sự chồng lấp biến thể gen giữa nhiều bệnh tự miễn?",
+   "a": "Cho thấy có các con đường di truyền chung làm tăng nguy cơ đồng mắc hoặc mắc nhiều bệnh tự miễn khác nhau."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Xét theo nhóm bệnh lý, các bệnh tự miễn đứng ở vị trí nào trong các nguyên nhân gây tử vong ở phụ nữ?",
+   "o": [
+    "Hiếm gặp, đứng ngoài top 100",
+    "Nằm trong top 10 nguyên nhân gây tử vong hàng đầu ở phụ nữ",
+    "Chỉ gây tử vong ở nam giới",
+    "Không bao giờ ảnh hưởng đến tuổi thọ"
+   ],
+   "a": 1,
+   "e": "Xét theo nhóm, các bệnh tự miễn nằm trong top 10 nguyên nhân gây tử vong hàng đầu ở phụ nữ.",
+   "ev": "Xét theo nhóm, các bệnh tự miễn nằm trong top 10 nguyên nhân gây tử vong hàng đầu ở phụ nữ."
+  },
+  {
+   "q": "Hút thuốc lá là yếu tố nguy cơ môi trường đã được xác định rõ đối với nhóm bốn bệnh tự miễn nào?",
+   "o": [
+    "Chỉ duy nhất bệnh gút",
+    "Bệnh Celiac, đái tháo đường týp 1, bạch biến và nhược cơ",
+    "Viêm khớp dạng thấp (RA), bệnh Graves, SLE và đa xơ cứng (MS)",
+    "Chỉ duy nhất viêm tuyến giáp Hashimoto"
+   ],
+   "a": 2,
+   "e": "Hút thuốc lá là yếu tố nguy cơ đã biết đối với RA, bệnh Graves, SLE và MS.",
+   "ev": "Hút thuốc lá là một yếu tố nguy cơ đã biết đối với một số bệnh tự miễn, bao gồm RA, bệnh Graves, SLE và MS."
+  },
+  {
+   "q": "Sự chồng lấp đáng kể giữa các biến thể gen cụ thể ở nhiều bệnh tự miễn khác nhau gợi ý điều gì?",
+   "o": [
+    "Các con đường di truyền chung có thể giải thích tính nhạy cảm đối với nhiều hơn một bệnh tự miễn",
+    "Tất cả bệnh tự miễn đều do một đột biến điểm duy nhất gây ra",
+    "Yếu tố di truyền không đóng vai trò gì trong bệnh tự miễn",
+    "Không thể có hai bệnh tự miễn trên cùng một bệnh nhân"
+   ],
+   "a": 0,
+   "e": "Sự chồng lấp biến thể gen cho thấy các con đường miễn dịch di truyền chung chi phối nhiều bệnh tự miễn.",
+   "ev": "Có sự chồng lấp đáng kể giữa các biến thể gen cụ thể và một số bệnh tự miễn khác nhau, cho thấy các con đường di truyền chung"
+  },
+  {
+   "q": "Đặc điểm diễn tiến chung của đa số các bệnh tự miễn hiện nay là gì?",
+   "o": [
+    "Là các tình trạng mạn tính, chưa thể chữa khỏi hoàn toàn và ảnh hưởng lớn đến chất lượng sống",
+    "Tự khỏi vĩnh viễn sau 7 ngày không cần điều trị",
+    "Chỉ xuất hiện cấp tính một lần duy nhất trong đời",
+    "Chữa khỏi hoàn toàn bằng kháng sinh đường uống"
+   ],
+   "a": 0,
+   "e": "Các bệnh tự miễn nhìn chung là tình trạng mạn tính, cần kiểm soát lâu dài để bảo vệ cơ quan đích.",
+   "ev": "Nhìn chung, các bệnh tự miễn là những tình trạng mạn tính và không thể chữa khỏi"
+  },
+  {
+   "q": "Ví dụ về nhóm bệnh tự miễn hệ thống điển hình so với bệnh tự miễn đặc hiệu cơ quan?",
+   "o": [
+    "Tất cả bệnh tự miễn chỉ ảnh hưởng khớp",
+    "Cả SLE và ĐTĐ týp 1 đều chỉ tổn thương da",
+    "Hen phế quản là bệnh tự miễn hệ thống duy nhất",
+    "SLE và RA là bệnh hệ thống; viêm tuyến giáp tự miễn hay ĐTĐ týp 1 là bệnh đặc hiệu cơ quan"
+   ],
+   "a": 3,
+   "e": "Bệnh tự miễn được phân nhóm thành đặc hiệu cơ quan (organ-specific) và hệ thống (systemic như SLE, RA).",
+   "ev": "BỆNH TỰ MIỄN ĐẶC HIỆU CƠ QUAN BỆNH TỰ MIỄN HỆ THỐNG"
+  }
+ ],
+ "imgq": []
+}

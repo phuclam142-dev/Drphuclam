@@ -1,0 +1,116 @@
+{
+ "ch": 162,
+ "section": 5,
+ "title_vi": "Nhiễm Haemophilus và Moraxella",
+ "title_en": "Haemophilus and Moraxella Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt đặc điểm vi sinh, sinh bệnh học và biểu hiện lâm sàng giữa Haemophilus influenzae týp b (Hib), các chủng không định týp được, H. ducreyi và Moraxella catarrhalis.",
+  "Vận dụng phác đồ điều trị kháng sinh, corticosteroid bổ trợ và chỉ định hóa dự phòng rifampin hoặc tiêm chủng phòng ngừa bệnh xâm lấn do Haemophilus và Moraxella."
+ ],
+ "read": [
+  {
+   "t": "Haemophilus influenzae là cầu trực khuẩn Gram âm đa hình thái cần môi trường thạch sô-cô-la cùng yếu tố X (hemin) và yếu tố V (NAD) để tăng trưởng hiếu khí. Các chủng týp b (Hib) mang vỏ ribosyl-ribitol phosphate (PRP) gây bệnh xâm lấn theo đường máu như viêm màng não ở trẻ <2 tuổi và viêm nắp thanh quản, trong khi các chủng không định týp được không có vỏ gây nhiễm khuẩn niêm mạc như viêm tai giữa, viêm xoang và là nguyên nhân vi khuẩn phổ biến nhất gây đợt cấp COPD."
+  },
+  {
+   "t": "Haemophilus ducreyi gây bệnh hạ cam mềm (loét sinh dục đau, không thâm nhiễm cứng kèm viêm hạch bẹn hóa mủ ở ~50% trường hợp) và loét da không lây truyền qua đường tình dục. Moraxella catarrhalis là song cầu khuẩn Gram âm không vỏ có dấu hiệu 'đĩa khúc côn cầu' khi đẩy khuẩn lạc trên thạch, gây 15–20% ca viêm tai giữa cấp và đứng thứ hai sau H. influenzae về căn nguyên vi khuẩn gây đợt cấp COPD, với >90% chủng sinh β-lactamase kháng amoxicillin."
+  }
+ ],
+ "points": [
+  {
+   "q": "Yêu cầu dinh dưỡng và môi trường nuôi cấy đặc trưng của Haemophilus influenzae là gì?",
+   "a": "Mọc trên thạch sô-cô-la (máu đun nóng đến 80°C) chứ không mọc trên thạch máu thông thường; tăng trưởng hiếu khí đòi hỏi cả yếu tố X (hemin) và yếu tố V (NAD)."
+  },
+  {
+   "q": "Phác đồ điều trị viêm màng não do Hib và vai trò của dexamethasone như thế nào?",
+   "a": "Khởi đầu bằng ceftriaxone (trẻ em 75–100 mg/kg/ngày chia 2 lần; người lớn 2 g mỗi 12 giờ) hoặc cefotaxime trong 1–2 tuần; phối hợp dexamethasone (0,6 mg/kg/ngày chia 4 lần trong 2 ngày) ở trẻ >2 tháng tuổi giúp giảm di chứng thần kinh."
+  },
+  {
+   "q": "Chỉ định hóa dự phòng rifampin cho người tiếp xúc với ca bệnh Hib xâm lấn là gì?",
+   "a": "Dùng rifampin uống cho tất cả trẻ em và người lớn (trừ phụ nữ có thai) trong hộ gia đình có ca bệnh chỉ điểm và có ít nhất một người tiếp xúc <4 tuổi chưa tiêm chủng đầy đủ, hoặc tại cơ sở giữ trẻ có ≥2 ca xâm lấn trong vòng 60 ngày."
+  },
+  {
+   "q": "Đặc điểm nhận diện khuẩn lạc và mô hình kháng kháng sinh của Moraxella catarrhalis?",
+   "a": "Khuẩn lạc đẩy trượt nguyên vẹn trên bề mặt thạch ('dấu hiệu đĩa khúc côn cầu') và chuyển màu hồng sau 48 giờ; >90% chủng sinh β-lactamase kháng amoxicillin nhưng thường nhạy với amoxicillin/clavulanate, cephalosporin phổ rộng và macrolide."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một trẻ 14 tháng tuổi chưa tiêm vắc-xin nhập viện vì viêm màng não do Haemophilus influenzae týp b. Sau 3 ngày điều trị kháng sinh phù hợp, trẻ vẫn lơ mơ và xuất hiện cơn co giật khu trú. Biến chứng nào cần được nghi ngờ hàng đầu?",
+   "o": [
+    "Viêm nội tâm mạc nhiễm khuẩn",
+    "Viêm tủy xương sọ",
+    "Áp xe phổi thứ phát",
+    "Tràn dịch dưới màng cứng"
+   ],
+   "a": 3,
+   "e": "Tràn dịch dưới màng cứng là biến chứng thường gặp nhất của viêm màng não do Hib, cần nghi ngờ khi trẻ vẫn co giật, liệt nửa người hoặc lơ mơ sững sờ sau 2–3 ngày điều trị kháng sinh thích hợp.",
+   "ev": "Tràn dịch dưới màng cứng (subdural effusion), biến chứng thường gặp nhất, được nghi ngờ khi mặc dù đã điều trị kháng sinh thích hợp 2 hoặc 3 ngày, trẻ vẫn có co giật, liệt nửa người (hemiparesis) hoặc tiếp tục lơ mơ sững sờ (obtundation)."
+  },
+  {
+   "q": "Khi phân lập mẫu đờm của bệnh nhân COPD có đợt cấp trên thạch sô-cô-la, sự tăng trưởng hiếu khí của Haemophilus influenzae đòi hỏi đồng thời hai yếu tố nào?",
+   "o": [
+    "Cả yếu tố X (hemin) và yếu tố V (NAD)",
+    "Chỉ cần yếu tố V (NAD)",
+    "Chỉ cần yếu tố X (hemin)",
+    "Cysteine và sắt pyrophosphate"
+   ],
+   "a": 0,
+   "e": "Sự tăng trưởng hiếu khí của H. influenzae đòi hỏi cả yếu tố X (hemin) và yếu tố V (nicotinamide adenine dinucleotide).",
+   "ev": "Sự tăng trưởng hiếu khí của vi khuẩn đòi hỏi hai yếu tố: hemin (được đặt tên là yếu tố X) và nicotinamide adenine dinucleotide (yếu tố V)."
+  },
+  {
+   "q": "Đối tượng nào trong hộ gia đình có ca bệnh Hib xâm lấn KHÔNG được dùng rifampin uống để hóa dự phòng dù đáp ứng tiêu chuẩn tiếp xúc?",
+   "o": [
+    "Phụ nữ có thai",
+    "Trẻ em 3 tuổi đã tiêm đủ vắc-xin",
+    "Người lớn >65 tuổi",
+    "Trẻ sơ sinh <2 tháng tuổi"
+   ],
+   "a": 0,
+   "e": "Tất cả trẻ em và người lớn (trừ phụ nữ có thai) trong hộ gia đình có ca bệnh chỉ điểm và có ít nhất một người tiếp xúc <4 tuổi chưa tiêm chủng đầy đủ nên được dự phòng bằng rifampin đường uống.",
+   "ev": "tất cả trẻ em và người lớn (trừ phụ nữ có thai) trong các hộ gia đình có ca bệnh chỉ điểm (index case) và có ít nhất một người tiếp xúc <4 tuổi chưa được tiêm chủng đầy đủ nên được điều trị dự phòng bằng rifampin đường uống."
+  },
+  {
+   "q": "Bệnh nhân nam 28 tuổi có vết loét sinh dục rất đau, bờ rõ, nền không thâm nhiễm cứng và hạch bẹn trái sưng đau hóa lỏng; soi nền đen tìm giang mai và xét nghiệm HSV đều âm tính. Phác đồ đơn liều đường uống nào được khuyến cáo điều trị?",
+   "o": [
+    "Doxycycline 100 mg uống một liều duy nhất",
+    "Azithromycin 1 g uống một liều duy nhất",
+    "Amoxicillin 1 g uống một liều duy nhất",
+    "Levofloxacin 500 mg uống một liều duy nhất"
+   ],
+   "a": 1,
+   "e": "Bệnh cảnh phù hợp hạ cam mềm do Haemophilus ducreyi; các phác đồ khuyến cáo gồm một liều duy nhất azithromycin 1 g đường uống hoặc ceftriaxone 250 mg tiêm bắp.",
+   "ev": "Các phác đồ điều trị cho cả nhiễm trùng sinh dục và nhiễm trùng da bao gồm một trong các lựa chọn sau: (1) một liều duy nhất azithromycin 1 g đường uống; (2) ceftriaxone (250 mg tiêm bắp một liều duy nhất)"
+  },
+  {
+   "q": "Đặc điểm nào sau đây đúng nhất khi nói về dịch tễ học và tính nhạy cảm kháng sinh của Moraxella catarrhalis?",
+   "o": [
+    "Hầu hết chủng nhạy cảm hoàn toàn với amoxicillin đơn độc",
+    "Là nguyên nhân vi khuẩn phổ biến nhất gây đợt cấp COPD, vượt trên H. influenzae",
+    "Trên 90% chủng hiện nay sinh β-lactamase và kháng amoxicillin",
+    "Khuẩn lạc tan máu hoàn toàn trên thạch máu cừu sau 24 giờ"
+   ],
+   "a": 2,
+   "e": "Hơn 90% chủng M. catarrhalis sinh β-lactamase nên kháng amoxicillin; vi khuẩn này đứng hàng thứ hai sau H. influenzae về nguyên nhân vi khuẩn gây đợt cấp COPD.",
+   "ev": "với >90% các chủng hiện nay sinh β-lactamase và do đó kháng amoxicillin."
+  }
+ ],
+ "imgq": [
+  {
+   "img": "c162_03",
+   "q": "Quan sát tổn thương loét dương vật đau kèm hạch bẹn sưng to ở bên trái trên hình ảnh lâm sàng. Bạn tình có quan hệ tình dục trong khoảng thời gian nào trước khi khởi phát triệu chứng cần được điều trị dự phòng bất kể triệu chứng?",
+   "o": [
+    "Trong vòng 10 ngày trước khi khởi phát triệu chứng",
+    "Trong vòng 30 ngày trước khi khởi phát triệu chứng",
+    "Trong vòng 60 ngày trước khi khởi phát triệu chứng",
+    "Chỉ điều trị khi bạn tình có vết loét sinh dục rõ"
+   ],
+   "a": 0,
+   "e": "Trong bệnh hạ cam mềm do H. ducreyi, những người tiếp xúc cần được xác định và điều trị bất kể có triệu chứng hay không nếu đã quan hệ tình dục trong vòng 10 ngày trước khi bệnh nhân khởi phát triệu chứng.",
+   "ev": "Những người tiếp xúc với bệnh nhân hạ cam mềm cần được xác định và điều trị, bất kể có triệu chứng hay không, nếu họ đã có quan hệ tình dục với bệnh nhân trong vòng 10 ngày trước khi bệnh nhân khởi phát triệu chứng."
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "ch": 11,
+ "section": 1,
+ "title_vi": "Sự chênh lệch về chủng tộc và sắc tộc trong chăm sóc sức khỏe",
+ "title_en": "Racial and Ethnic Disparities in Health Care",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày thực trạng chênh lệch tuổi thọ, tử vong (nhất là bệnh tim mạch, đái tháo đường, COVID-19) và chất lượng chăm sóc giữa các nhóm chủng tộc/sắc tộc.",
+  "Giải thích cơ chế sinh học của căng thẳng tâm lý xã hội ('hiệu ứng hao mòn' - weathering effect) và khái niệm phân biệt chủng tộc mang tính cấu trúc.",
+  "Phân tích thiên kiến trong các thuật toán lâm sàng (hệ số chủng tộc trong CKD-EPI eGFR và thuật toán AI dự đoán chi phí) và giải pháp khắc phục (eGFR theo cystatin C).",
+  "Áp dụng mô hình các yếu tố quyết định xã hội của sức khỏe (SDOH) và Chỉ số Tính dễ bị tổn thương Xã hội (SVI) của CDC."
+ ],
+ "read": [
+  {
+   "t": "Bản chất và mức độ chênh lệch tuổi thọ và chất lượng chăm sóc (Báo cáo AHRQ 2022)"
+  },
+  {
+   "t": "Chủng tộc như một phạm trù xã hội, căng thẳng tâm lý xã hội và 'hiệu ứng hao mòn'"
+  },
+  {
+   "t": "Phân biệt chủng tộc mang tính cấu trúc và định kiến trong thuật toán lâm sàng (CKD-EPI, AI)"
+  },
+  {
+   "t": "Các yếu tố quyết định xã hội của sức khỏe (SDOH) và Chỉ số SVI của CDC"
+  },
+  {
+   "t": "Các nguyên nhân gốc rễ từ hệ thống y tế, nhân viên y tế và giải pháp"
+  }
+ ],
+ "points": [
+  {
+   "q": "Sự khác biệt giữa khái niệm 'chủng tộc' về mặt sinh học và xã hội theo Chương 11?",
+   "a": "Chủng tộc là một phạm trù xã hội không có nền tảng sinh học đáng tin cậy; tuy nhiên nạn phân biệt chủng tộc tạo ra tác động sinh học thực sự thông qua căng thẳng tâm lý xã hội mạn tính."
+  },
+  {
+   "q": "'Hiệu ứng hao mòn' (weathering effect) là gì?",
+   "a": "Tình trạng tăng nguy cơ bệnh tật, lão hóa sớm và tử vong sớm do căng thẳng tâm lý xã hội kéo dài kích thích quá mức hệ giao cảm - tủy thượng thận và trục HPA, gây viêm mạch máu và rối loạn nội mô."
+  },
+  {
+   "q": "Vấn đề của hệ số chủng tộc da đen trong phương trình CKD-EPI ước tính eGFR và giải pháp?",
+   "a": "Hệ số chủng tộc làm tăng giả tạo eGFR thêm 15,9% ở người da đen, có thể làm chậm chuyển tuyến chuyên khoa thận và ghép thận. Giải pháp thay thế chính xác hơn và không dùng chủng tộc là ước tính eGFR dựa trên cystatin C."
+  },
+  {
+   "q": "Định kiến thuật toán (algorithmic bias) trong mô hình AI y tế dùng dữ liệu chi phí lịch sử?",
+   "a": "Do người da đen lịch sử ít tiếp cận y tế và chi phí chi trả thấp hơn dù bệnh nặng hơn, thuật toán dùng chi phí để dự đoán nguy cơ đã chấm điểm nguy cơ thấp hơn cho người da đen, làm giảm phân bổ dịch vụ cho họ."
+  },
+  {
+   "q": "Phát hiện chính của Báo cáo Chất lượng và Bất bình đẳng Chăm sóc Sức khỏe Quốc gia 2022 (AHRQ)?",
+   "a": "Đối với ~45% thước đo chất lượng, người da đen và người Da đỏ/Bản địa Alaska nhận chăm sóc kém hơn người da trắng; >90% các thước đo có chênh lệch từ năm 2000 không cải thiện qua hai thập kỷ."
+  },
+  {
+   "q": "4 chủ đề lớn trong Chỉ số Tính dễ bị tổn thương Xã hội (SVI) của CDC gồm 15 yếu tố?",
+   "a": "(1) Tình trạng kinh tế xã hội; (2) Thành phần hộ gia đình và khuyết tật; (3) Tình trạng thiểu số và ngôn ngữ; (4) Loại hình nhà ở và phương tiện di chuyển."
+  },
+  {
+   "q": "Tác động của đại dịch COVID-19 (2019–2021) lên chênh lệch tuổi thọ tại Hoa Kỳ?",
+   "a": "Tuổi thọ chung Mỹ giảm 2,7 năm, nhưng người Da đỏ/Bản địa Alaska giảm 6,6 năm, người gốc La-tinh giảm 4,2 năm và người da đen giảm 4,0 năm (so với 2,4 năm ở người da trắng và 2,1 năm ở người gốc Á)."
+  },
+  {
+   "q": "Bằng chứng chênh lệch chất lượng chăm sóc ngay cả khi đã kiểm soát bảo hiểm, thu nhập và bệnh đồng mắc?",
+   "a": "Người da đen ít được chuyển tuyến vào danh sách chờ ghép thận, ít được thông tim/bắc cầu mạch vành, ít được phẫu thuật triệt căn ung thư phổi và nhận ít thuốc giảm đau hơn khi gãy xương dài/ung thư."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong chuyên khoa thận học, việc sử dụng hệ số hiệu chỉnh cho người da đen trong phương trình CKD-EPI truyền thống gây ra hệ quả bất lợi nào trên lâm sàng?",
+   "o": [
+    "Làm giảm giả tạo eGFR khiến mọi người da đen bị chẩn đoán nhầm suy thận",
+    "Làm tăng giả tạo eGFR thêm 15,9% ở cùng mức creatinin, có thể làm chậm trễ chuyển tuyến chuyên khoa thận và ghép thận",
+    "Làm tăng độ chính xác tuyệt đối lên 100%",
+    "Không ảnh hưởng gì đến quyết định lâm sàng"
+   ],
+   "a": 1,
+   "e": "Hệ số chủng tộc da đen trong CKD-EPI làm tăng eGFR thêm 15,9% so với người không phải da đen cùng creatinin, tuổi, giới, gây bất lợi trong chuyển tuyến sớm và ghép thận. Giải pháp thay thế là dùng cystatin C.",
+   "ev": "phương trình này sử dụng một hệ số liên quan đến chủng tộc da đen, làm tăng eGFR cho bất kỳ mức creatinin huyết thanh nhất định nào thêm 15,9% ... Sự gia tăng eGFR này có khả năng gây bất lợi cho người da đen trong việc được chuyển tuyến sớm"
+  },
+  {
+   "q": "Thuật ngữ 'hiệu ứng hao mòn' (weathering effect) trong Chương 11 mô tả cơ chế nào dẫn đến chênh lệch sức khỏe?",
+   "o": [
+    "Sự mài mòn khớp gối do lao động chân tay",
+    "Sự biến đổi khí hậu theo mùa",
+    "Tác dụng phụ của thuốc hạ huyết áp",
+    "Lão hóa sớm, tăng nguy cơ bệnh tim mạch và tử vong sớm do căng thẳng tâm lý xã hội mạn tính kích thích quá mức hệ giao cảm và trục hạ đồi - tuyến yên - thượng thận"
+   ],
+   "a": 3,
+   "e": "Nạn phân biệt chủng tộc tạo ra căng thẳng tâm lý xã hội kéo dài, kích thích quá mức hệ giao cảm - tủy thượng thận và trục HPA, gây viêm mạch máu, rối loạn nội mô và lão hóa sớm ('hiệu ứng hao mòn').",
+   "ev": "Nguy cơ bệnh tật tăng nhanh, lão hóa sớm và tử vong sớm này được gọi là \"hiệu ứng hao mòn\" (weathering effect)."
+  },
+  {
+   "q": "Tại sao một thuật toán dự đoán nguy cơ lâm sàng cấp quốc gia dùng 'dữ liệu chi phí y tế lịch sử' lại vô tình tạo ra định kiến chủng tộc đối với bệnh nhân da đen?",
+   "o": [
+    "Vì người da đen không có mã số bảo hiểm",
+    "Vì dữ liệu chi phí lịch sử phản ánh việc người da đen ít tiếp cận chăm sóc hơn nên chi phí chi trả thấp hơn dù bệnh nặng hơn, khiến thuật toán đánh giá thấp nguy cơ của họ",
+    "Vì thuật toán chỉ chạy trên máy tính cũ",
+    "Vì chi phí điều trị của người da đen luôn cao gấp đôi"
+   ],
+   "a": 1,
+   "e": "Dùng chi phí lịch sử làm đại diện cho nhu cầu sức khỏe khiến nhóm ít được tiếp cận y tế nhận điểm nguy cơ thấp hơn một cách sai lệch; khắc phục bằng cách dùng các thước đo trực tiếp về bệnh tật và mức độ nặng.",
+   "ev": "Định kiến thuật toán nảy sinh do bệnh nhân da đen trong lịch sử có ít khả năng tiếp cận chăm sóc sức khỏe hơn và do đó ít tiền được chi trả cho việc chăm sóc họ hơn... nhận được điểm nguy cơ lâm sàng thấp hơn"
+  },
+  {
+   "q": "Theo Báo cáo Chất lượng và Bất bình đẳng Chăm sóc Sức khỏe Quốc gia năm 2022 (AHRQ), xu hướng của các thước đo chất lượng có sự chênh lệch ở thời điểm ban đầu kể từ năm 2000 đến 2020 như thế nào?",
+   "o": [
+    "Hơn 90% đã được xóa bỏ hoàn toàn",
+    "Tất cả các nhóm đều đạt chất lượng ngang nhau vào năm 2015",
+    "Hơn 90% các thước đo có chênh lệch ban đầu không cho thấy sự cải thiện nào kể từ năm 2000",
+    "Chỉ có 5% thước đo còn chênh lệch"
+   ],
+   "a": 2,
+   "e": "Báo cáo AHRQ 2022 cho thấy đối với những thước đo chất lượng có sự chênh lệch ban đầu, >90% không cho thấy sự cải thiện nào kể từ năm 2000.",
+   "ev": "Đáng chú ý, đối với những thước đo chất lượng thể hiện sự chênh lệch ở thời điểm ban đầu, >90% các thước đo này không cho thấy sự cải thiện nào kể từ năm 2000"
+  },
+  {
+   "q": "Hai nhóm nguyên nhân bệnh lý nào cộng lại chiếm tới 35% (ở nam) và 52% (ở nữ) khoảng cách tuổi thọ giữa người da đen và người da trắng tại Hoa Kỳ?",
+   "o": [
+    "Bệnh truyền nhiễm và tai nạn giao thông",
+    "Ung thư da và bệnh lý tuyến giáp",
+    "Bệnh phổi tắc nghẽn mạn tính và hen phế quản",
+    "Các bệnh lý tim mạch và bệnh đái tháo đường"
+   ],
+   "a": 3,
+   "e": "Các bệnh lý tim mạch là nguyên nhân hàng đầu, và khi gộp chung bệnh tim mạch cùng đái tháo đường thì chiếm 35% (nam) và 52% (nữ) khoảng cách tuổi thọ giữa người da đen và người da trắng.",
+   "ev": "Nếu xem xét chung tất cả các nguyên nhân tim mạch và bệnh đái tháo đường, chúng chiếm lần lượt 35% và 52% khoảng cách này ở nam và nữ."
+  },
+  {
+   "q": "Chỉ số Tính dễ bị tổn thương Xã hội (SVI) của CDC gồm 15 yếu tố xã hội được nhóm thành 4 chủ đề lớn nào?",
+   "o": [
+    "Di truyền, nhóm máu, chiều cao và cân nặng",
+    "Số lượng bệnh viện, số bác sĩ, giá thuốc và bảo hiểm tư nhân",
+    "Tình trạng kinh tế xã hội; Thành phần hộ gia đình & khuyết tật; Tình trạng thiểu số & ngôn ngữ; Loại hình nhà ở & phương tiện di chuyển",
+    "Chế độ ăn, giấc ngủ, tập luyện và tiêm chủng"
+   ],
+   "a": 2,
+   "e": "SVI của CDC gồm 4 chủ đề: (1) Kinh tế xã hội; (2) Thành phần hộ gia đình & khuyết tật; (3) Thiểu số & ngôn ngữ; (4) Nhà ở & phương tiện di chuyển.",
+   "ev": "15 yếu tố xã hội được nhóm lại thành bốn chủ đề lớn: (1) tình trạng kinh tế xã hội ...; (2) thành phần hộ gia đình và tình trạng khuyết tật ...; (3) tình trạng thiểu số và ngôn ngữ ...; và (4) loại hình nhà ở và phương tiện di chuyển"
+  },
+  {
+   "q": "Khái niệm 'phân biệt chủng tộc mang tính cấu trúc' (structural racism) khác với định kiến cá nhân ở điểm cốt lõi nào?",
+   "o": [
+    "Là cách xã hội duy trì sự tiếp cận khác biệt đối với nguy cơ, cơ hội và nguồn lực thông qua các cấu trúc chính trị-xã hội, pháp lý, kinh tế và y tế ngay cả khi không có cá nhân hành động định kiến rõ ràng",
+    "Chỉ xảy ra ở các phòng khám tư nhân nhỏ",
+    "Hoàn toàn do yếu tố đột biến gen quy định",
+    "Chỉ tồn tại trước năm 1960"
+   ],
+   "a": 0,
+   "e": "Phân biệt chủng tộc mang tính cấu trúc tồn tại trong chính sách, pháp lý, cư trú, kinh tế và hệ thống y tế tạo ra bất bình đẳng kéo dài qua nhiều thế hệ ngay cả khi không có hành vi định kiến cá nhân lộ liễu.",
+   "ev": "Phân biệt chủng tộc mang tính cấu trúc giải thích cách cấu trúc và hệ tư tưởng của nạn phân biệt chủng tộc có thể tồn tại dai dẳng trong các chính sách của chính phủ và thể chế ngay cả khi không có các cá nhân hành động mang định kiến chủng tộc rõ ràng."
+  },
+  {
+   "q": "Để tránh bất bình đẳng do dùng hệ số chủng tộc trong đánh giá chức năng thận, phương pháp ước tính eGFR nào được nêu trong Chương 11 là chính xác hơn và không cần biến số chủng tộc?",
+   "o": [
+    "Ước tính eGFR dựa trên cystatin C",
+    "Chỉ dựa vào tổng phân tích nước tiểu",
+    "Nhân đôi giá trị creatinin huyết thanh",
+    "Ước tính theo huyết áp tâm thu"
+   ],
+   "a": 0,
+   "e": "Ước tính eGFR dựa trên cystatin C đã được chứng minh là chính xác hơn CKD-EPI truyền thống và không đòi hỏi yếu tố chủng tộc trong công thức.",
+   "ev": "Kịch bản gây ra sự chênh lệch này có thể tránh được thông qua việc sử dụng ước tính eGFR dựa trên cystatin C, vốn đã được chứng minh là chính xác hơn phương trình CKD-EPI và không đòi hỏi yếu tố chủng tộc trong công thức ước tính."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c011_01",
+   "img": "c011_01",
+   "kind": "sodo",
+   "q": "Quan sát biểu đồ tuổi thọ trung bình khi sinh tại Hoa Kỳ năm 2020 theo chủng tộc/sắc tộc và giới tính: nhóm nào có tuổi thọ trung bình cao nhất và nhóm nào thấp nhất?",
+   "o": [
+    "Cao nhất: Nữ người Mỹ gốc Á phi La-tinh (85,9 tuổi); Thấp nhất: Nam người Da đỏ/Bản địa Alaska phi La-tinh (63,8 tuổi) và Nam da đen (67,8 tuổi)",
+    "Cao nhất: Nam da trắng (85,9 tuổi); Thấp nhất: Nữ gốc Á (63,8 tuổi)",
+    "Tất cả các nhóm đều có tuổi thọ 80 tuổi",
+    "Cao nhất: Nam gốc La-tinh; Thấp nhất: Nữ da trắng"
+   ],
+   "a": 0,
+   "e": "Biểu đồ năm 2020 cho thấy Nữ người Mỹ gốc Á phi La-tinh đạt 85,9 tuổi, trong khi Nam Da đỏ/Bản địa Alaska chỉ đạt 63,8 tuổi và Nam da đen đạt 67,8 tuổi.",
+   "cap": "Hình 11-1: Tuổi thọ trung bình khi sinh theo nguồn gốc La-tinh, chủng tộc và giới tính tại Hoa Kỳ năm 2020."
+  },
+  {
+   "id": "c011_04",
+   "img": "c011_04",
+   "kind": "sodo",
+   "q": "Biểu đồ tổng hợp từ Báo cáo Chất lượng và Bất bình đẳng Chăm sóc Sức khỏe Quốc gia 2022 cho thấy tỷ lệ các thước đo chất lượng mà người da đen (n=190) và người Da đỏ/Bản địa Alaska (n=110) nhận được chăm sóc KÉM HƠN người da trắng là khoảng bao nhiêu?",
+   "o": [
+    "Khoảng 5%",
+    "Khoảng 45%",
+    "Khoảng 90%",
+    "0%"
+   ],
+   "a": 1,
+   "e": "Đối với khoảng 45% thước đo chất lượng (85/190 ở người da đen; 47/110 ở AI/AN), chất lượng chăm sóc kém hơn người da trắng.",
+   "cap": "Hình 11-4: Tỷ lệ các thước đo chất lượng chăm sóc tốt hơn, tương đương hoặc kém hơn so với người da trắng (AHRQ 2022)."
+  }
+ ]
+}

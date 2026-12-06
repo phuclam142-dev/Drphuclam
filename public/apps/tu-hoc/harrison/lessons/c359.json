@@ -1,0 +1,102 @@
+{
+ "ch": 359,
+ "section": 10,
+ "title_vi": "Viêm tụy cấp và mạn",
+ "title_en": "Acute and Chronic Pancreatitis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu sinh lý tiết tụy ngoại tiết (bicarbonat, colipase-lipase) và phân loại diễn tiến viêm tụy cấp theo tiêu chuẩn Atlanta sửa đổi.",
+  "Nắm nguyên tắc hồi sức dịch (Ringer lactat, theo dõi BUN), thời điểm chụp CT đánh giá hoại tử (ngày 3–5), không dùng kháng sinh dự phòng trong viêm tụy cấp nặng, nguyên nhân tăng triglycerid máu (>1000 mg/dL) và đánh giá suy tụy ngoại tiết bằng FE-1."
+ ],
+ "read": [
+  {
+   "t": "Tụy bình thường bài tiết 1500–3000 mL dịch kiềm đẳng trương (pH >8) mỗi ngày chứa ~20 loại enzym và bicarbonat (ion sinh lý hàng đầu giúp trung hòa acid dạ dày và duy trì pH tối ưu cho enzym tiêu hóa); trong lòng ruột, colipase gắn với lipase để ngăn muối mật ức chế hoạt động của lipase. Trong viêm tụy cấp, tăng triglycerid máu là nguyên nhân ở 1–4% ca với nồng độ huyết thanh thường >1000 mg/dL (đa số có đái tháo đường chưa kiểm soát hoặc chưa chẩn đoán); ngoài ra thuốc ức chế DPP4 làm tăng nguy cơ viêm tụy cấp trong các thử nghiệm kết cục tim mạch."
+  },
+  {
+   "t": "Theo tiêu chuẩn Atlanta sửa đổi, khoảng 5–10% bệnh nhân viêm tụy cấp có giảm oxy máu (PaO2 ≤60 mmHg) báo trước ARDS. Về điều trị, hồi sức dịch bằng dung dịch Ringer lactat được chứng minh làm giảm phản ứng viêm toàn thân (CRP thấp hơn) tốt hơn nước muối sinh lý, và sự gia tăng BUN khi nằm viện phản ánh bù dịch chưa đủ kèm tăng tử vong nội viện. Chụp CT cản quang tĩnh mạch đánh giá hoại tử tốt nhất vào ngày thứ 3–5 nếu không đáp ứng điều trị hỗ trợ; kháng sinh dự phòng KHÔNG còn được khuyến cáo cho viêm tụy cấp mức độ nặng. Ở viêm tụy mạn, giảm hoạt độ elastase-1 trong phân (FE-1) giúp phát hiện suy tụy ngoại tiết (EPI) nặng."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tại sao dung dịch Ringer lactat được ưu tiên hơn nước muối sinh lý trong hồi sức viêm tụy cấp, và ý nghĩa của chỉ số BUN?",
+   "a": "Ringer lactat giúp giảm phản ứng viêm toàn thân (nồng độ CRP thấp hơn). Sự gia tăng BUN trong khi nằm viện liên quan đến bù dịch không đủ và tỷ lệ tử vong trong bệnh viện cao hơn."
+  },
+  {
+   "q": "Thời điểm tối ưu chụp CT bụng cản quang tĩnh mạch trong viêm tụy cấp và vai trò của kháng sinh dự phòng?",
+   "a": "Chụp CT cản quang tĩnh mạch tốt nhất vào ngày thứ 3–5 của đợt nằm viện nếu bệnh nhân không đáp ứng điều trị hỗ trợ để đánh giá hoại tử/biến chứng tại chỗ. Kháng sinh dự phòng không còn được khuyến cáo cho viêm tụy cấp nặng."
+  },
+  {
+   "q": "Ngưỡng triglycerid huyết thanh gây viêm tụy cấp là bao nhiêu và bệnh nền thường gặp là gì?",
+   "a": "Chiếm 1–4% ca viêm tụy cấp với nồng độ triglycerid huyết thanh thường >1000 mg/dL; hầu hết bệnh nhân mắc đái tháo đường chưa chẩn đoán hoặc chưa kiểm soát."
+  },
+  {
+   "q": "Xét nghiệm phân nào được dùng để phát hiện suy tụy ngoại tiết (EPI) nặng ở bệnh nhân viêm tụy mạn?",
+   "a": "Đo hoạt độ elastase-1 trong phân (FE-1); hoạt độ FE-1 giảm giúp phát hiện suy tụy ngoại tiết nặng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Dung dịch tinh thể nào được chứng minh làm giảm phản ứng viêm toàn thân (giảm nồng độ CRP) tốt hơn nước muối sinh lý trong bù dịch sớm viêm tụy cấp?",
+   "o": [
+    "Dung dịch natri clorid ưu trương 3%",
+    "Dung dịch glucose 5%",
+    "Dung dịch Ringer lactat",
+    "Dung dịch albumin 20%"
+   ],
+   "a": 2,
+   "e": "Dung dịch Ringer lactat làm giảm phản ứng viêm toàn thân (nồng độ CRP thấp hơn) và có thể là dung dịch tinh thể tốt hơn nước muối sinh lý.",
+   "ev": "Dung dịch Ringer lactat đã được chứng minh là làm giảm phản ứng viêm toàn thân (nồng độ protein phản ứng C [CRP] thấp hơn so với lúc nhập viện) và có thể là một dung dịch tinh thể tốt hơn so với nước muối sinh lý (normal saline)."
+  },
+  {
+   "q": "Ở bệnh nhân viêm tụy cấp nặng không đáp ứng với điều trị hỗ trợ ban đầu, thời điểm tối ưu để chụp CT bụng có tiêm thuốc cản quang tĩnh mạch đánh giá hoại tử và biến chứng tại chỗ là khi nào?",
+   "o": [
+    "Ngày thứ 3–5 của đợt nằm viện",
+    "Ngay trong 2 giờ đầu nhập viện cho mọi bệnh nhân",
+    "Sau 4 tuần ra viện",
+    "Chỉ chụp sau khi đã dùng kháng sinh phổ rộng đủ 14 ngày"
+   ],
+   "a": 0,
+   "e": "Chụp CT có tiêm thuốc cản quang tĩnh mạch được đánh giá tốt nhất vào ngày thứ 3–5 của đợt nằm viện nếu bệnh nhân không đáp ứng điều trị hỗ trợ.",
+   "ev": "Chụp CT có tiêm thuốc cản quang tĩnh mạch được đánh giá tốt nhất vào ngày thứ 3–5 của đợt nằm viện nếu bệnh nhân không đáp ứng với điều trị hỗ trợ để đánh giá các biến chứng"
+  },
+  {
+   "q": "Khuyến cáo hiện nay về việc sử dụng kháng sinh dự phòng thường quy ở bệnh nhân viêm tụy cấp mức độ nặng (chưa có bằng chứng nhiễm trùng) là gì?",
+   "o": [
+    "Bắt buộc dùng imipenem dự phòng ngay ngày đầu tiên",
+    "Chỉ định cho mọi bệnh nhân có amylase >1000 U/L",
+    "Dùng metronidazole đường uống trong 10 ngày",
+    "Không còn được khuyến cáo sử dụng kháng sinh dự phòng"
+   ],
+   "a": 3,
+   "e": "Kháng sinh dự phòng hiện không còn được khuyến cáo cho viêm tụy cấp mức độ nặng.",
+   "ev": "Kháng sinh dự phòng hiện không còn được khuyến cáo cho viêm tụy cấp mức độ nặng."
+  },
+  {
+   "q": "Một bệnh nhân đái tháo đường kiểm soát kém nhập viện vì viêm tụy cấp. Để quy kết tăng triglycerid máu là nguyên nhân trực tiếp gây viêm tụy cấp, nồng độ triglycerid huyết thanh thường vượt quá ngưỡng nào?",
+   "o": [
+    ">150 mg/dL",
+    ">1000 mg/dL",
+    ">400 mg/dL",
+    ">250 mg/dL"
+   ],
+   "a": 1,
+   "e": "Tăng triglycerid máu gây viêm tụy cấp trong 1–4% trường hợp với nồng độ triglycerid huyết thanh thường >1000 mg/dL, phần lớn ở bệnh nhân đái tháo đường chưa kiểm soát.",
+   "ev": "Tăng triglycerid máu là nguyên nhân gây viêm tụy cấp trong 1–4% trường hợp; nồng độ triglycerid huyết thanh thường >1000 mg/dL."
+  },
+  {
+   "q": "Xét nghiệm không xâm lấn nào trên mẫu phân giúp phát hiện suy tụy ngoại tiết (EPI) nặng ở bệnh nhân viêm tụy mạn và xơ nang?",
+   "o": [
+    "Đo hoạt độ elastase-1 trong phân (FE-1)",
+    "Tìm hồng cầu ẩn trong phân (FOBT)",
+    "Đo calprotectin trong phân",
+    "Cấy phân tìm vi khuẩn kỵ khí"
+   ],
+   "a": 0,
+   "e": "Hoạt độ elastase-1 trong phân (FE-1) giảm là xét nghiệm để phát hiện suy tụy ngoại tiết (EPI) nặng ở bệnh nhân viêm tụy mạn và xơ nang.",
+   "ev": "Hoạt độ elastase-1 trong phân (FE-1) giảm là một xét nghiệm để phát hiện suy tụy ngoại tiết (EPI) nặng ở bệnh nhân viêm tụy mạn và xơ nang."
+  }
+ ],
+ "imgq": []
+}

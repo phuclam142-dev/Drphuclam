@@ -1,0 +1,102 @@
+{
+ "ch": 82,
+ "section": 4,
+ "title_vi": "Ung thư đầu cổ",
+ "title_en": "Head and Neck Cancer",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt đặc điểm dịch tễ, căn nguyên (thuốc lá/rượu, HPV-16, EBV) và mô bệnh học của ung thư đầu cổ.",
+  "Nắm vững nguy cơ tái phát, nguyên nhân ung thư thứ hai và các phác đồ hóa trị cảm ứng, miễn dịch điều trị bệnh tiến xa."
+ ],
+ "read": [
+  {
+   "t": "Ung thư biểu mô đầu và cổ chủ yếu có nguồn gốc tế bào vảy từ bề mặt niêm mạc các xoang cạnh mũi, khoang miệng, vòm họng, khẩu hầu, hạ hầu và thanh quản, với tỷ lệ mắc toàn cầu vượt nửa triệu ca mỗi năm. Niêm mạc toàn bộ đường hô hấp-tiêu hóa trên phơi nhiễm rượu và thuốc lá có nguy cơ xuất hiện tổn thương ác tính thứ hai (không phải do điều trị gây ra). Trong khi đó, HPV-16 là phân type ưu thế gây bệnh ở nhóm tuổi trẻ hơn (40–50 tuổi), còn ung thư vòm họng liên quan EBV gặp ở mọi lứa tuổi kể cả thanh thiếu niên."
+  },
+  {
+   "t": "Xét nghiệm HPV nên thực hiện cho các khối u vùng hầu mới chẩn đoán; theo hệ thống phân giai đoạn, bệnh nhân có giai đoạn hạch tiến xa liên quan HPV vẫn có thể xếp giai đoạn tổng thể sớm và tiên lượng tốt. Đột biến HRAS gặp ở 4–8% ca tái phát. Phần lớn tái phát xảy ra trong 2 năm đầu (thường tại chỗ). Phác đồ hóa trị cảm ứng tiêu chuẩn gồm docetaxel, cisplatin và 5-FU; ở bệnh tái phát/di căn, pembrolizumab đơn trị hoặc phối hợp cisplatin và 5-FU được đánh giá so với cisplatin, 5-FU và cetuximab."
+  }
+ ],
+ "points": [
+  {
+   "q": "Khác biệt về độ tuổi và tác nhân virus giữa ung thư khẩu hầu liên quan HPV và ung thư vòm họng liên quan EBV?",
+   "a": "Bệnh ác tính liên quan HPV (ưu thế HPV-16) thường chẩn đoán ở người trẻ hơn (40–50 tuổi), trong khi ung thư vòm họng liên quan EBV có thể xảy ra ở mọi lứa tuổi kể cả thanh thiếu niên."
+  },
+  {
+   "q": "Tại sao bệnh nhân ung thư đầu cổ thường xuất hiện khối u ác tính thứ hai ở vùng đầu cổ?",
+   "a": "Các bệnh ác tính đầu và cổ thứ hai thường không phải do điều trị gây ra mà phản ánh sự phơi nhiễm của toàn bộ niêm mạc đường hô hấp-tiêu hóa trên với cùng các chất sinh ung (rượu, thuốc lá)."
+  },
+  {
+   "q": "Thời điểm tái phát điển hình và tần suất đột biến HRAS trong ung thư đầu cổ tái phát?",
+   "a": "Hầu hết các trường hợp tái phát xảy ra trong vòng 2 năm đầu sau chẩn đoán và thường là tái phát tại chỗ; đột biến HRAS phát hiện ở 4–8% bệnh nhân ung thư đầu cổ tái phát."
+  },
+  {
+   "q": "Phác đồ hóa trị cảm ứng ba thuốc tiêu chuẩn và vai trò của pembrolizumab là gì?",
+   "a": "Hóa trị cảm ứng tiêu chuẩn gồm docetaxel, cisplatin và fluorouracil (5-FU) trước phẫu thuật và xạ trị; pembrolizumab đơn trị hoặc kết hợp cisplatin và 5-FU được so sánh với cisplatin, 5-FU và cetuximab."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Phân type HPV nào chiếm ưu thế trong các ung thư vùng đầu và cổ liên quan đến HPV?",
+   "o": [
+    "HPV-6",
+    "HPV-11",
+    "HPV-31",
+    "HPV-16"
+   ],
+   "a": 3,
+   "e": "HPV-16 là phân type virus ưu thế trong ung thư đầu cổ liên quan đến HPV (nhóm bệnh nhân thường trẻ hơn ở độ tuổi 40–50).",
+   "ev": "HPV-16 là phân type virus ưu thế, mặc dù HPV-18 và các phân type gây ung thư khác cũng được ghi nhận."
+  },
+  {
+   "q": "Phát biểu nào sau đây ĐÚNG về sự khác biệt tuổi mắc và tiên lượng giữa ung thư liên quan HPV và EBV ở đầu cổ?",
+   "o": [
+    "Ung thư vòm họng liên quan EBV chỉ gặp ở người trên 70 tuổi",
+    "Phác đồ điều trị cho khối u liên quan HPV hoàn toàn khác biệt ngay từ đầu so với khối u do chất sinh ung",
+    "Ung thư liên quan HPV thường gặp ở tuổi 40–50, còn ung thư vòm họng liên quan EBV gặp ở mọi lứa tuổi kể cả thanh thiếu niên",
+    "Vaccine HPV 9 giá làm giảm ngay lập tức tỷ lệ mắc trong vòng 1–2 năm"
+   ],
+   "a": 2,
+   "e": "Bệnh liên quan HPV thường gặp ở độ tuổi 40 hoặc 50, còn ung thư vòm họng liên quan EBV xảy ra ở mọi lứa tuổi kể cả thanh thiếu niên; vaccine HPV cần vài thập kỷ mới làm giảm tỷ lệ mắc.",
+   "ev": "Các bệnh ác tính liên quan đến HPV thường được chẩn đoán ở những bệnh nhân trẻ hơn, thường ở độ tuổi 40 hoặc 50, trong khi ung thư vòm họng liên quan đến EBV có thể xảy ra ở mọi lứa tuổi, kể cả ở thanh thiếu niên."
+  },
+  {
+   "q": "Phần lớn các trường hợp tái phát ung thư đầu cổ xảy ra vào thời điểm nào và ở vị trí nào?",
+   "o": [
+    "Sau 10 năm và thường di căn xương đơn độc",
+    "Trong vòng 2 năm đầu sau chẩn đoán và thường là tái phát tại chỗ",
+    "Trong tháng đầu tiên và luôn di căn não",
+    "Hiếm khi tái phát tại chỗ nếu chỉ điều trị bằng xạ trị"
+   ],
+   "a": 1,
+   "e": "Hầu hết trường hợp tái phát xảy ra trong 2 năm đầu sau chẩn đoán và thường là tái phát tại chỗ.",
+   "ev": "Hầu hết các trường hợp tái phát xảy ra trong vòng 2 năm đầu sau khi chẩn đoán và thường là tái phát tại chỗ."
+  },
+  {
+   "q": "Phác đồ hóa trị cảm ứng ba thuốc tiêu chuẩn hiện tại trước phẫu thuật và xạ trị trong ung thư đầu cổ là gì?",
+   "o": [
+    "Docetaxel, cisplatin và fluorouracil (5-FU)",
+    "Pembrolizumab, imatinib và bleomycin",
+    "Ruxolitinib, methotrexate và cyclophosphamide",
+    "Abemaciclib, tamoxifen và paclitaxel"
+   ],
+   "a": 0,
+   "e": "Tiêu chuẩn hiện tại của hóa trị cảm ứng gồm 3 thuốc: docetaxel, cisplatin và fluorouracil (5-FU).",
+   "ev": "Hóa trị cảm ứng (Induction Chemotherapy) Trong chiến lược này, bệnh nhân được hóa trị (tiêu chuẩn hiện tại là phác đồ ba thuốc gồm docetaxel, cisplatin, và fluorouracil [5-FU]) trước khi phẫu thuật và xạ trị."
+  },
+  {
+   "q": "Đột biến HRAS có thể trở thành mục tiêu điều trị đích được phát hiện ở tỷ lệ bao nhiêu phần trăm bệnh nhân ung thư đầu cổ tái phát?",
+   "o": [
+    "4–8%",
+    "40–50%",
+    "70%",
+    ">95%"
+   ],
+   "a": 0,
+   "e": "Đột biến HRAS được tìm thấy ở 4–8% bệnh nhân ung thư đầu và cổ tái phát.",
+   "ev": "Các đột biến HRAS được phát hiện ở 4–8% bệnh nhân ung thư đầu và cổ tái phát và có thể là mục tiêu nhắm trúng đích về mặt điều trị ở một phân nhóm nhỏ bệnh nhân."
+  }
+ ],
+ "imgq": []
+}

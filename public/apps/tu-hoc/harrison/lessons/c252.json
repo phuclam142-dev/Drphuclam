@@ -1,0 +1,102 @@
+{
+ "ch": 252,
+ "section": 6,
+ "title_vi": "Rối loạn nhịp chậm: Các rối loạn của nút nhĩ thất",
+ "title_en": "The Bradyarrhythmias: Disorders of the Atrioventricular Node",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt đặc điểm ECG của blốc AV Mobitz I và ý nghĩa tiên lượng của blốc AV trong nhồi máu cơ tim cấp.",
+  "Hiểu các nguyên nhân do thủ thuật, vai trò chẩn đoán hình ảnh và đáp ứng thuốc (atropine, isoproterenol) theo vị trí blốc."
+ ],
+ "read": [
+  {
+   "t": "Blốc nhĩ thất (AV) có thể gây mệt mỏi, ngất và tử vong do vô tâm thu nếu thiếu nhịp thoát đáng tin cậy. Để nhận diện rõ nhất blốc AV Mobitz I, cần so sánh khoảng PR cuối cùng trước nhát QRS bị mất với khoảng PR đầu tiên ngay sau nhát bị mất (sẽ thấy chênh lệch lớn nhất)."
+  },
+  {
+   "t": "Blốc AV thoáng qua gặp ở 10–25% bệnh nhân nhồi máu cơ tim cấp (thường gặp nhất là độ I hoặc độ II, nhưng có thể blốc hoàn toàn); blốc AV độ cao trong MI vùng trước phản ánh nhồi máu diện rộng, vị trí tổn thương xa nút AV và tăng tỷ lệ tử vong. Nếu vị trí blốc tại nút AV, atropine hoặc isoproterenol có thể hữu ích."
+  }
+ ],
+ "points": [
+  {
+   "q": "Cách so sánh khoảng PR nào giúp làm rõ nhất chẩn đoán blốc AV Mobitz I trên ECG?",
+   "a": "So sánh khoảng PR cuối cùng trước phức bộ QRS bị mất với khoảng PR đầu tiên ngay sau phức bộ QRS bị vắng mặt (sẽ thấy sự khác biệt lớn nhất)."
+  },
+  {
+   "q": "Tần suất và ý nghĩa tiên lượng của blốc AV trong nhồi máu cơ tim cấp (MI)?",
+   "a": "Blốc AV thoáng qua xảy ra ở 10–25% bệnh nhân MI cấp (chủ yếu độ I hoặc II, đôi khi blốc tim hoàn toàn). Blốc AV độ cao trong MI vùng trước thường do nhồi máu diện rộng, ở đoạn xa nút AV và liên quan đến tăng tử vong."
+  },
+  {
+   "q": "Thủ thuật tim mạch nào có thể gây nguy cơ blốc AV do can thiệp trực tiếp vùng vách?",
+   "a": "Phẫu thuật cắt cơ vách liên thất và triệt đốt vách liên thất bằng cồn."
+  },
+  {
+   "q": "Khi nào điều trị thuốc bổ trợ bằng atropine hoặc isoproterenol có thể hữu ích trong blốc AV?",
+   "a": "Khi vị trí blốc nằm ở tại nút AV (trong nút AV)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Để chẩn đoán blốc AV Mobitz I trở nên rõ ràng nhất trên điện tâm đồ, nên so sánh hai khoảng PR nào?",
+   "o": [
+    "Hai khoảng PR liên tiếp đầu tiên của chuỗi dẫn truyền",
+    "Khoảng PR cuối cùng trước và khoảng PR đầu tiên sau phức bộ QRS bị vắng mặt",
+    "Khoảng PR dài nhất trong chu kỳ và khoảng RR tương ứng",
+    "Khoảng PR lúc nghỉ và khoảng PR khi gắng sức tối đa"
+   ],
+   "a": 1,
+   "e": "So sánh khoảng PR cuối cùng trước và khoảng PR đầu tiên sau phức bộ QRS bị vắng mặt thường cho thấy sự khác biệt lớn nhất, giúp nhận diện rõ blốc AV Mobitz I.",
+   "ev": "việc so sánh khoảng PR cuối cùng trước và khoảng PR đầu tiên sau phức bộ QRS bị vắng mặt thường sẽ cho thấy sự khác biệt lớn nhất về khoảng PR, làm cho chẩn đoán blốc AV Mobitz I trở nên rõ ràng nhất."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân nhồi máu cơ tim cấp (MI) phát triển blốc AV thoáng qua là khoảng bao nhiêu?",
+   "o": [
+    "10–25%",
+    "1–3%",
+    "40–60%",
+    "70–85%"
+   ],
+   "a": 0,
+   "e": "Trong nhồi máu cơ tim cấp, blốc AV phát triển thoáng qua ở 10–25% bệnh nhân, phổ biến nhất là blốc AV độ I hoặc độ II.",
+   "ev": "Trong nhồi máu cơ tim cấp (MI), blốc AV phát triển thoáng qua ở 10–25% bệnh nhân; phổ biến nhất là blốc AV độ I hoặc độ II, nhưng blốc tim hoàn toàn (CHB) cũng có thể xảy ra."
+  },
+  {
+   "q": "Blốc AV độ cao xuất hiện trong bối cảnh nhồi máu cơ tim vùng trước có ý nghĩa gì?",
+   "o": [
+    "Thường là tổn thương khu trú nhẹ tại nút xoang và tự hồi phục nhanh",
+    "Chỉ do tăng trương lực phế vị thoáng qua, tiên lượng lành tính",
+    "Thường là nhồi máu diện rộng, ở đoạn xa nút AV hơn và liên quan đến tăng tỷ lệ tử vong",
+    "Luôn đáp ứng hoàn toàn với nghiệm pháp xoa xoang cảnh"
+   ],
+   "a": 2,
+   "e": "Blốc AV độ cao trong MI vùng trước điển hình là biểu hiện của nhồi máu diện rộng, thường ở đoạn xa nút AV hơn và liên quan đến tăng tử vong.",
+   "ev": "Blốc AV độ cao trong bối cảnh nhồi máu cơ tim vùng trước điển hình là biểu hiện của nhồi máu diện rộng, thường ở đoạn xa nút AV hơn, và liên quan đến tăng tỷ lệ tử vong."
+  },
+  {
+   "q": "Những thủ thuật can thiệp cơ tim nào được đề cập là mang lại nguy cơ gây blốc AV?",
+   "o": [
+    "Chọc dò màng ngoài tim và đặt ống thông động mạch phổi",
+    "Sinh thiết tĩnh mạch hiển lớn",
+    "Nong van hai lá bằng bóng qua da",
+    "Cắt cơ vách liên thất và triệt đốt vách liên thất bằng cồn"
+   ],
+   "a": 3,
+   "e": "Cả phẫu thuật cắt cơ vách liên thất và triệt đốt vách liên thất bằng cồn đều mang lại nguy cơ blốc AV.",
+   "ev": "cắt cơ vách liên thất và triệt đốt vách liên thất bằng cồn cũng mang lại nguy cơ blốc AV."
+  },
+  {
+   "q": "Điều trị bằng thuốc bổ trợ với atropine hoặc isoproterenol có thể hữu ích nhất khi vị trí blốc nằm ở đâu?",
+   "o": [
+    "Tại nút AV",
+    "Tại thành tự do thất trái",
+    "Tại hai nhánh bó His-Purkinje ngoại vi",
+    "Tại chỗ nối xoang nhĩ"
+   ],
+   "a": 0,
+   "e": "Atropine hoặc isoproterenol có thể hữu ích nếu vị trí blốc nằm tại nút AV.",
+   "ev": "Điều trị bằng thuốc bổ trợ với atropine hoặc isoproterenol có thể hữu ích nếu vị trí blốc nằm ở nút AV."
+  }
+ ],
+ "imgq": []
+}

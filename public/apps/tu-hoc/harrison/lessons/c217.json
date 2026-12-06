@@ -1,0 +1,98 @@
+{
+ "ch": 217,
+ "section": 5,
+ "title_vi": "Sinh Bệnh Học, Chẩn Đoán và Điều Trị Nhiễm Nấm",
+ "title_en": "Pathogenesis, Diagnosis, and Treatment of Fungal Infections",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày cơ chế đáp ứng miễn dịch chống nấm (IL-12/STAT4/IFN-γ, nguy cơ từ thuốc ức chế SYK), thách thức từ các chủng nấm kháng thuốc (Candida auris, C. glabrata, Aspergillus fumigatus) và tầm quan trọng của khởi trị kháng nấm sớm.",
+  "So sánh phổ tác dụng, đường dùng và chỉ định ưu tiên của các nhóm thuốc kháng nấm chính: Amphotericin B dạng lipid, nhóm Azole (fluconazole, voriconazole, posaconazole, isavuconazole, oteseconazole) và Echinocandin."
+ ],
+ "read": [
+  {
+   "t": "Bệnh nhiễm nấm xâm lấn gia tăng mạnh cùng đại dịch AIDS và các liệu pháp ức chế miễn dịch (như thuốc ức chế SYK điều trị bệnh tự miễn/ung thư có thể thúc đẩy nấm cơ hội). Trong miễn dịch chống nấm, đại thực bào sau thực bào nấm tiết IL-12 gắn thụ thể trên tế bào T kích hoạt STAT4 và giải phóng IFN-γ. Bệnh nhân AIDS có nguy cơ cao mắc Candida niêm mạc nhưng không phải Candida xâm lấn. Đáng lo ngại là sự gia tăng các chủng kháng thuốc như Candida glabrata và Candida auris kháng azole/echinocandin, cùng Aspergillus fumigatus kháng azole. Khởi đầu sớm liệu pháp kháng nấm thích hợp là yếu tố quyết định kết cục thuận lợi trong candida huyết, aspergillosis và mucormycosis."
+  },
+  {
+   "t": "Các nhóm thuốc kháng nấm chính gồm: (1) Amphotericin B với hai dạng bào chế lipid thường dùng (AmB liposome và phức hợp lipid AmB) có hiệu quả, độc tính và thâm nhập mô tương đương; (2) Azole đường uống/IV: fluconazole (ưu tiên cho viêm màng não do Coccidioides, củng cố/duy trì viêm màng não cryptococcus, Candida niêm mạc, dự phòng ghép gan nguy cơ cao); voriconazole (phổ rộng hơn fluconazole, ưu tiên hàng đầu cho aspergillosis, cũng dùng trị scedosporiosis và giảm bước bệnh nấm lưỡng hình, nhưng nhiều tương tác thuốc); posaconazole (thường dùng dự phòng ở bệnh nhân giảm bạch cầu hạt nhờ có thêm hoạt tính chống nấm mốc) và isavuconazole (phổ rộng tương tự posaconazole); oteseconazole không gây độc gan/tương tác P450 nhưng chống chỉ định ở phụ nữ có tiềm năng mang thai do độc tính mắt thai nhi; (3) Echinocandin (caspofungin, anidulafungin, micafungin, rezafungin) chỉ có dạng IV, ức chế enzym β-1,3-glucan synthase tổng hợp thành tế bào nấm."
+  }
+ ],
+ "points": [
+  {
+   "q": "Cơ chế tác dụng và đường dùng của nhóm echinocandin (caspofungin, anidulafungin, micafungin, rezafungin)?",
+   "a": "Các echinocandin chỉ có sẵn dưới dạng bào chế tiêm tĩnh mạch (IV) và hoạt động bằng cách ức chế enzym β-1,3-glucan synthase, một enzym thiết yếu cho quá trình tổng hợp thành tế bào nấm."
+  },
+  {
+   "q": "So sánh chỉ định lâm sàng nổi bật của fluconazole, voriconazole, posaconazole và chống chỉ định đặc biệt của oteseconazole?",
+   "a": "Fluconazole ưu tiên cho viêm màng não do Coccidioides, duy trì viêm màng não Cryptococcus và Candida niêm mạc. Voriconazole ưu tiên điều trị aspergillosis (và giảm bước cho histoplasmosis/blastomycosis/coccidioidomycosis). Posaconazole thường dùng dự phòng ở bệnh nhân giảm bạch cầu hạt nhờ hoạt tính chống nấm mốc. Oteseconazole chống chỉ định ở phụ nữ có tiềm năng mang thai vì gây độc tính cho mắt thai nhi."
+  },
+  {
+   "q": "Những thách thức kháng thuốc kháng nấm đang nổi lên và vai trò của khởi trị sớm?",
+   "a": "Gia tăng nhiễm nấm kháng thuốc như Candida glabrata và Candida auris kháng azole và/hoặc echinocandin, cùng Aspergillus fumigatus kháng azole. Khởi đầu sớm liệu pháp kháng nấm thích hợp là yếu tố quyết định kết cục thuận lợi trong candida huyết, aspergillosis và mucormycosis."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nhóm thuốc kháng nấm echinocandin (caspofungin, micafungin, anidulafungin, rezafungin) có cơ chế tác dụng và đường dùng đặc trưng nào?",
+   "o": [
+    "Chỉ có dạng tiêm tĩnh mạch (IV), ức chế enzym β-1,3-glucan synthase tổng hợp thành tế bào nấm",
+    "Chỉ có dạng uống, gắn vào ergosterol tạo lỗ thủng màng tế bào",
+    "Dùng dạng hít bột khô, ức chế neuraminidase",
+    "Chỉ có dạng kem bôi ngoài da 5%, ức chế DNA polymerase"
+   ],
+   "a": 0,
+   "e": "Các echinocandin chỉ có sẵn dạng bào chế IV và ức chế enzym β-1,3-glucan synthase thiết yếu cho tổng hợp thành tế bào nấm.",
+   "ev": "IN Các echinocandin bao gồm các thuốc được FDA phê chuẩn là caspofungin, anidulafungin, micafungin, và rezafungin, những thuốc này chỉ có sẵn dưới dạng bào chế tiêm tĩnh mạch (IV) và ức chế enzym β-1,3-glucan synthase, một enzym tối quan trọng cho sự tổng hợp thành tế bà"
+  },
+  {
+   "q": "Thuốc kháng nấm azole nào được ưu tiên hàng đầu để điều trị bệnh nấm Aspergillus xâm lấn (aspergillosis), và cũng được dùng cho scedosporiosis?",
+   "o": [
+    "Fluconazole",
+    "Voriconazole",
+    "Oteseconazole",
+    "Griseofulvin"
+   ],
+   "a": 1,
+   "e": "Voriconazole là thuốc được ưu tiên để điều trị aspergillosis và cũng được dùng điều trị scedosporiosis cũng như liệu pháp giảm bước cho bệnh nấm lưỡng hình.",
+   "ev": "Đây là thuốc được ưu tiên để điều trị aspergillosis và cũng đã được sử dụng để điều trị scedosporiosis cũng như làm liệu pháp giảm bước (nhưng không phải điều trị ban đầu) cho bệnh coccidioidomycosis, blastomycosis, và histoplasmosis."
+  },
+  {
+   "q": "Vì sao nhiều trung tâm hiện nay ưu tiên sử dụng posaconazole thay vì fluconazole để dự phòng nhiễm nấm ở bệnh nhân giảm bạch cầu hạt nặng?",
+   "o": [
+    "Posaconazole không cần theo dõi tương tác thuốc",
+    "Posaconazole chống chỉ định ở mọi bệnh nhân ung thư nên an toàn hơn",
+    "Fluconazole chỉ có dạng tiêm tĩnh mạch",
+    "Posaconazole có thêm hoạt tính chống nấm mốc (ngoài nấm men)"
+   ],
+   "a": 3,
+   "e": "Nhiều trung tâm sử dụng posaconazole ở bệnh nhân giảm bạch cầu hạt do thuốc này có thêm hoạt tính chống nấm mốc (mà fluconazole không có).",
+   "ev": "Fluconazole có hiệu quả trong điều trị dự phòng ở những người ghép gan có nguy cơ cao và ghép tủy xương đồng loại, mặc dù nhiều trung tâm hiện nay sử dụng posaconazole ở những bệnh nhân giảm bạch cầu hạt, do thuốc này có thêm hoạt tính chống nấm mốc."
+  },
+  {
+   "q": "Thuốc kháng nấm azole thế hệ mới nào tuy không gây độc gan hay tương tác qua P450 nhưng bị chống chỉ định ở phụ nữ có tiềm năng mang thai do nguy cơ độc tính cho mắt thai nhi?",
+   "o": [
+    "Isavuconazole",
+    "Voriconazole",
+    "Oteseconazole",
+    "Fluconazole"
+   ],
+   "a": 2,
+   "e": "Oteseconazole không gây độc gan hay tương tác thuốc qua P450, nhưng chống chỉ định ở phụ nữ có tiềm năng mang thai vì có thể gây độc tính cho mắt của thai nhi.",
+   "ev": "Oteseconazole dường như không gây độc cho gan hoặc tương tác thuốc liên quan đến P450, nhưng chống chỉ định ở phụ nữ có tiềm năng mang thai vì thuốc có thể gây độc tính cho mắt của thai nhi."
+  },
+  {
+   "q": "Phát biểu nào sau đây đúng về vai trò của fluconazole và hai dạng bào chế lipid của amphotericin B (AmB)?",
+   "o": [
+    "Fluconazole là thuốc ưu tiên cho viêm màng não do Coccidioides; AmB liposome và phức hợp lipid AmB có hiệu quả, độc tính và thâm nhập mô tương đương nhau",
+    "Fluconazole là lựa chọn đầu tay điều trị aspergillosis xâm lấn",
+    "Bệnh nhân AIDS dễ mắc Candida xâm lấn máu hơn Candida niêm mạc",
+    "Phức hợp lipid AmB hoàn toàn không thể thâm nhập vào mô"
+   ],
+   "a": 0,
+   "e": "Fluconazole là thuốc ưu tiên cho viêm màng não do Coccidioides (và củng cố/duy trì viêm màng não cryptococcus); hai dạng AmB liposome và phức hợp lipid AmB có hiệu quả, độc tính và thâm nhập mô tương đương nhau.",
+   "ev": "Hai dạng bào chế lipid thường được sử dụng trên lâm sàng là AmB liposome và phức hợp lipid AmB, hai dạng này thể hiện hiệu quả, độc tính và đặc tính thâm nhập mô tương đương nhau."
+  }
+ ],
+ "imgq": []
+}

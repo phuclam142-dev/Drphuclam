@@ -1,0 +1,102 @@
+{
+ "ch": 344,
+ "section": 10,
+ "title_vi": "Thiếu hụt và Dư thừa Vitamin cùng Khoáng chất Vi lượng",
+ "title_en": "Vitamin and Trace Mineral Deficiency and Excess",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết nhóm đối tượng sau phẫu thuật giảm béo có nguy cơ thiếu đa vi chất và đặc điểm hấp thu - độc tính của riboflavin.",
+  "Nêu được ngưỡng chẩn đoán thiếu hụt vitamin B6 qua PLP huyết tương, vai trò của vitamin C liều cao trong nhiễm trùng hô hấp trên và cơ sở đề xuất điều trị bằng choline."
+ ],
+ "read": [
+  {
+   "t": "Vitamin là thành phần bắt buộc trong chế độ ăn do cơ thể không tổng hợp được hoặc tổng hợp không đủ. Một nhóm nguy cơ đặc biệt trên lâm sàng là bệnh nhân sau phẫu thuật giảm béo (bariatric surgery), vốn có nguy cơ cao thiếu hụt đồng thời nhiều chất dinh dưỡng. Về từng vi chất cụ thể, riboflavin có khả năng hấp thu qua đường tiêu hóa bị giới hạn (~27 mg sau một liều uống hoặc bữa ăn) kết hợp bài tiết tức thời qua nước tiểu, nên chưa từng ghi nhận độc tính."
+  },
+  {
+   "t": "Chẩn đoán xét nghiệm tình trạng thiếu hụt vitamin B6 thường dựa trên nồng độ pyridoxal phosphate (PLP) huyết tương thấp (<20 nmol/L). Bổ sung vitamin C liều cao (từ 0,2 g đến vài gram mỗi ngày) có thể làm giảm nhẹ triệu chứng và thời gian mắc nhiễm trùng đường hô hấp trên. Ngoài ra, nhờ khả năng làm giảm nồng độ cholesterol và homocysteine, điều trị bằng choline đã được đề xuất cho bệnh nhân sa sút trí tuệ và nhóm có nguy cơ mắc bệnh tim mạch cao."
+  }
+ ],
+ "points": [
+  {
+   "q": "Vì sao độc tính của riboflavin chưa từng được mô tả?",
+   "a": "Do khả năng hấp thu riboflavin của đường tiêu hóa có hạn (~27 mg sau một liều uống hoặc bữa ăn) và sự bài tiết tức thời qua nước tiểu."
+  },
+  {
+   "q": "Ngưỡng xét nghiệm thường dùng để chẩn đoán thiếu hụt vitamin B6 là gì?",
+   "a": "Dựa trên giá trị PLP huyết tương thấp (<20 nmol/L)."
+  },
+  {
+   "q": "Tác dụng của bổ sung vitamin C liều cao đối với nhiễm trùng đường hô hấp trên là gì?",
+   "a": "Bổ sung vitamin C liều cao (ví dụ 0,2 g đến vài gram mỗi ngày) có thể làm giảm nhẹ các triệu chứng và thời gian mắc nhiễm trùng đường hô hấp trên."
+  },
+  {
+   "q": "Cơ sở và đối tượng được đề xuất điều trị bằng choline là gì?",
+   "a": "Do khả năng làm giảm nồng độ cholesterol và homocysteine, choline được đề xuất cho bệnh nhân sa sút trí tuệ và bệnh nhân có nguy cơ tim mạch cao."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Nhóm bệnh nhân nào sau đây được nhấn mạnh có nguy cơ cao bị thiếu hụt nhiều chất dinh dưỡng?",
+   "o": [
+    "Bệnh nhân sau phẫu thuật giảm béo (bariatric surgery)",
+    "Người khỏe mạnh ăn chế độ có 14% calo từ protein",
+    "Bệnh nhân chỉ bổ sung riboflavin đường uống",
+    "Người trẻ tuổi làm nội soi đại tràng sigma"
+   ],
+   "a": 0,
+   "e": "Sau phẫu thuật giảm béo (bariatric surgery), bệnh nhân có nguy cơ cao bị thiếu hụt nhiều chất dinh dưỡng.",
+   "ev": "Sau phẫu thuật giảm béo (bariatric surgery), bệnh nhân có nguy cơ cao bị thiếu hụt nhiều chất dinh dưỡng."
+  },
+  {
+   "q": "Khả năng hấp thu riboflavin tối đa của đường tiêu hóa sau một liều uống hoặc bữa ăn là khoảng bao nhiêu và liên quan thế nào đến độc tính?",
+   "o": [
+    "~27 mg; chưa từng mô tả độc tính nhờ giới hạn hấp thu và bài tiết tức thời qua nước tiểu",
+    "~500 mg; thường gây ngộ độc gan cấp",
+    "~2 mg; tích lũy gây tăng áp lực nội sọ",
+    "~1000 mg; gây suy thận cấp do kết tinh ở ống thận"
+   ],
+   "a": 0,
+   "e": "Do đường tiêu hóa chỉ hấp thu khoảng ~27 mg riboflavin mỗi liều/bữa ăn và bài tiết nhanh qua nước tiểu nên độc tính của riboflavin chưa từng được mô tả.",
+   "ev": "Do khả năng hấp thu riboflavin của đường tiêu hóa có hạn (~27 mg sau một liều uống hoặc bữa ăn) cũng như sự bài tiết tức thời qua nước tiểu, nên độc tính của riboflavin chưa từng được mô tả."
+  },
+  {
+   "q": "Chẩn đoán xét nghiệm tình trạng thiếu hụt vitamin B6 thường dựa trên ngưỡng PLP huyết tương nào?",
+   "o": [
+    ">200 nmol/L",
+    "<100 nmol/L",
+    "<20 nmol/L",
+    ">500 nmol/L"
+   ],
+   "a": 2,
+   "e": "Chẩn đoán xét nghiệm thiếu hụt vitamin B6 thường dựa vào giá trị PLP huyết tương thấp (<20 nmol/L).",
+   "ev": "Chẩn đoán xét nghiệm tình trạng thiếu hụt vitamin B6 thường dựa trên giá trị PLP huyết tương thấp (<20 nmol/L)."
+  },
+  {
+   "q": "Bổ sung vitamin C liều cao (0,2 g đến vài gram mỗi ngày) có tác dụng gì trong nhiễm trùng đường hô hấp trên?",
+   "o": [
+    "Ngăn ngừa tuyệt đối 100% các đợt cảm lạnh",
+    "Thay thế hoàn toàn kháng sinh trong viêm phổi nặng",
+    "Làm kéo dài thời gian sốt và ho",
+    "Có thể làm giảm nhẹ các triệu chứng và thời gian mắc nhiễm trùng đường hô hấp trên"
+   ],
+   "a": 3,
+   "e": "Bổ sung vitamin C liều cao (0,2 g đến vài gram/ngày) có thể làm giảm nhẹ triệu chứng và thời gian mắc nhiễm trùng đường hô hấp trên.",
+   "ev": "Bổ sung vitamin C liều cao (ví dụ: 0,2 g (0.2 g) cho đến vài gram mỗi ngày) có thể làm giảm nhẹ các triệu chứng và thời gian mắc nhiễm trùng đường hô hấp trên."
+  },
+  {
+   "q": "Vì lý do nào choline được đề xuất điều trị cho bệnh nhân sa sút trí tuệ và bệnh nhân có nguy cơ tim mạch cao?",
+   "o": [
+    "Khả năng kích thích tiết insulin trực tiếp",
+    "Khả năng làm giảm nồng độ cholesterol và homocysteine",
+    "Khả năng gắn acid mật trong đại tràng",
+    "Khả năng tăng hấp thu vitamin B12 ở dạ dày"
+   ],
+   "a": 1,
+   "e": "Do có khả năng làm giảm nồng độ cholesterol và homocysteine, điều trị bằng choline đã được đề xuất cho bệnh nhân sa sút trí tuệ và bệnh nhân nguy cơ tim mạch cao.",
+   "ev": "Do khả năng làm giảm nồng độ cholesterol và homocysteine, điều trị bằng choline đã được đề xuất cho các bệnh nhân sa sút trí tuệ và những bệnh nhân có nguy cơ mắc bệnh tim mạch cao."
+  }
+ ],
+ "imgq": []
+}

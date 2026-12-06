@@ -1,0 +1,102 @@
+{
+ "ch": 467,
+ "section": 13,
+ "title_vi": "Các Rối loạn Liên quan đến Opioid",
+ "title_en": "Opioid-Related Disorders",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu cơ chế dung nạp/cai qua thụ thể mu ở locus coeruleus, thời gian diễn tiến hội chứng cai cấp (7–10 ngày) và tương tác CYP3A4 trong điều trị duy trì.",
+  "Nắm được nguyên tắc giải độc quá liều fentanyl bằng naloxone (có thể cần liều gấp đôi, lặp lại/truyền liên tục) và các thuốc điều trị duy trì/giải độc (methadone, buprenorphine, clonidine/lofexidine)."
+ ],
+ "read": [
+  {
+   "t": "Khi liều opioid lớn bão hòa và kích hoạt các thụ thể mu tại nhân xanh (locus coeruleus - LC), điện thế hoạt động của các neuron noradrenergic ngừng lại, kích hoạt thích nghi thứ phát gây dung nạp và hội chứng cai (diễn tiến cấp kéo dài 7–10 ngày). Trong quá liều fentanyl, liều naloxone có thể phải gấp đôi so với opioid khác và có thể cần lặp lại hoặc truyền liên tục để phục hồi hô hấp."
+  },
+  {
+   "t": "Methadone (thay thế heroin 3–4 lần/ngày bằng 1 liều uống/ngày) và buprenorphine là hai thuốc chủ yếu điều trị rối loạn sử dụng opioid; cần lưu ý tương tác với chất cảm ứng CYP3A4 như rifampin và carbamazepine. Clonidine hoặc lofexidine (chia 3–4 lần/ngày) giúp giảm triệu chứng cai nhưng gây chóng mặt, an thần, ngủ lịm và khô miệng."
+  }
+ ],
+ "points": [
+  {
+   "q": "Diễn tiến cấp tính của hội chứng cai opioid thường kéo dài trong bao lâu?",
+   "a": "Diễn tiến cấp tính của hội chứng cai opioid có thể kéo dài 7–10 ngày."
+  },
+  {
+   "q": "Xử trí quá liều fentanyl bằng naloxone có điểm gì cần lưu ý đặc biệt so với các opioid truyền thống?",
+   "a": "Liều naloxone cần thiết trong quá liều fentanyl có thể gấp đôi liều dùng cho các opioid khác; cần lặp lại liều hoặc truyền naloxone liên tục để phục hồi hô hấp đầy đủ."
+  },
+  {
+   "q": "Hai thuốc chủ yếu điều trị duy trì rối loạn sử dụng opioid và các tương tác thuốc đáng ngại qua CYP3A4 là gì?",
+   "a": "Methadone và buprenorphine là hai thuốc chủ yếu; cần cảnh giác các chất cảm ứng CYP3A4 như rifampin và carbamazepine làm giảm nồng độ thuốc duy trì."
+  },
+  {
+   "q": "Tác dụng bất lợi chủ yếu của clonidine và lofexidine khi dùng hỗ trợ cai nghiện opioid là gì?",
+   "a": "Chóng mặt, an thần, ngủ lịm và khô miệng (thường dùng đường uống chia 3–4 lần/ngày)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Diễn tiến cấp tính của hội chứng cai opioid thường kéo dài trong khoảng thời gian bao lâu?",
+   "o": [
+    "7–10 ngày",
+    "1–2 ngày",
+    "6–12 giờ",
+    "6–12 tháng"
+   ],
+   "a": 0,
+   "e": "Diễn tiến cấp tính của hội chứng cai opioid có thể kéo dài 7–10 ngày.",
+   "ev": "Diễn tiến cấp tính của hội chứng cai có thể kéo dài 7–10 ngày (7–10 days)."
+  },
+  {
+   "q": "Trong trường hợp quá liều fentanyl, việc sử dụng thuốc giải độc naloxone cần lưu ý điểm nào?",
+   "o": [
+    "Liều naloxone có thể cần gấp đôi liều của các opioid khác, lặp lại hoặc truyền liên tục để phục hồi hô hấp",
+    "Chỉ cần một nửa liều thông thường",
+    "Naloxone chống chỉ định tuyệt đối trong quá liều fentanyl",
+    "Chỉ có tác dụng khi uống kèm carbamazepine"
+   ],
+   "a": 0,
+   "e": "Với quá liều fentanyl, liều naloxone có thể gấp đôi liều cần thiết cho các opioid khác và cần lặp lại hoặc truyền liên tục để phục hồi hô hấp.",
+   "ev": "Với các trường hợp quá liều fentanyl, liều naloxone có thể gấp đôi liều cần thiết cho các opioid khác, và các chế phẩm cứu hộ gần đây chứa lượng thuốc gấp đôi liều lượng truyền thống."
+  },
+  {
+   "q": "Trong quá trình điều trị duy trì opioid (như methadone), nhóm thuốc nào gây lo ngại vì làm cảm ứng CYP3A4 dẫn đến giảm nồng độ thuốc duy trì?",
+   "o": [
+    "Pyridostigmine và edrophonium",
+    "Rifampin và carbamazepine",
+    "Desmopressin và midodrine",
+    "Duloxetine và nortriptyline"
+   ],
+   "a": 1,
+   "e": "Tương tác với các chất gây cảm ứng hệ cytochrome P450 (thường là CYP3A4) như rifampin và carbamazepine là điều đáng lo ngại trong điều trị duy trì opioid.",
+   "ev": "Trong quá trình điều trị duy trì opioid, tương tác với các thuốc khác là điều đáng lo ngại; chúng bao gồm các chất gây cảm ứng hệ cytochrome P450 (thường là CYP3A4) như rifampin và carbamazepine."
+  },
+  {
+   "q": "Hai thuốc chủ yếu được sử dụng để điều trị duy trì rối loạn sử dụng opioid là gì?",
+   "o": [
+    "Naloxone và diazepam",
+    "Clonidine và promethazine",
+    "Methadone và buprenorphine",
+    "Topiramate và lamotrigine"
+   ],
+   "a": 2,
+   "e": "Methadone (thay thế heroin 3–4 lần/ngày bằng 1 liều uống/ngày) và buprenorphine là hai thuốc chủ yếu điều trị rối loạn sử dụng opioid.",
+   "ev": "Methadone và buprenorphine là hai thuốc chủ yếu được sử dụng để điều trị rối loạn sử dụng opioid."
+  },
+  {
+   "q": "Tác dụng phụ bất lợi chủ yếu của clonidine hoặc lofexidine khi dùng chia 3–4 lần/ngày để hỗ trợ cai opioid là gì?",
+   "o": [
+    "Tăng huyết áp kịch phát và hưng cảm",
+    "Rụng tóc và suy giáp",
+    "Nhược cơ và sụp mi",
+    "Chóng mặt, an thần, ngủ lịm và khô miệng"
+   ],
+   "a": 3,
+   "e": "Clonidine hoặc lofexidine dùng chia 3–4 lần/ngày gây các tác dụng phụ chủ yếu là chóng mặt, an thần, ngủ lịm và khô miệng.",
+   "ev": "Clonidine hoặc lofexidine thường được dùng qua đường uống, chia ba hoặc bốn liều mỗi ngày, với chóng mặt, an thần, ngủ lịm, và khô miệng là những tác dụng phụ bất lợi chủ yếu."
+  }
+ ],
+ "imgq": []
+}

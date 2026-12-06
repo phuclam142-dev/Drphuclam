@@ -1,0 +1,102 @@
+{
+ "ch": 181,
+ "section": 5,
+ "title_vi": "Bệnh Whipple",
+ "title_en": "Whipple Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày đặc điểm căn nguyên, dịch tễ huyết thanh học và thách thức trong chẩn đoán bệnh Whipple.",
+  "Nhận biết tỷ lệ tổn thương sùi van tim trên siêu âm tim và nguyên tắc lựa chọn bệnh phẩm, xét nghiệm hỗ trợ chẩn đoán bệnh Whipple."
+ ],
+ "read": [
+  {
+   "t": "Bệnh Whipple (WD), được George Whipple mô tả lần đầu năm 1907, là một bệnh nhiễm trùng mạn tính do Tropheryma whipplei gây ra. Việc chẩn đoán bệnh thường bị trì hoãn nhiều năm kể từ khi khởi phát triệu chứng vì bệnh hiếm gặp, biểu hiện lâm sàng đa dạng bắt chước nhiều bệnh lý khác và đòi hỏi các xét nghiệm chẩn đoán không thường quy. Ngoài tái nhiễm và tái phát, bệnh nhân còn có thể gặp hội chứng viêm phục hồi miễn dịch (IRIS)."
+  },
+  {
+   "t": "Về dịch tễ học, tỷ lệ phơi nhiễm T. whipplei khá cao với khoảng 50% người Tây Âu và 75% người dân nông thôn Senegal có huyết thanh dương tính; PCR máu phát hiện T. whipplei ở 4,6% bệnh nhân sốt (75% dưới 15 tuổi) tại nông thôn Senegal so với 0,25% ở nhóm chứng khỏe mạnh. Trên lâm sàng, sùi van tim được phát hiện qua siêu âm tim ở 50–75% trường hợp. Việc lựa chọn bệnh phẩm phụ thuộc bệnh cảnh lâm sàng, có thể nhuộm mô hoặc dịch (như hút dịch mắt) tìm thể vùi dương tính PAS trong đại thực bào, trong khi phác đồ và thời gian điều trị tối ưu vẫn đang tiếp tục được xác định."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tác nhân gây bệnh Whipple là gì và tại sao bệnh thường chậm được chẩn đoán?",
+   "a": "Bệnh do Tropheryma whipplei gây ra; thường mất nhiều năm mới chẩn đoán được do bệnh hiếm gặp, biểu hiện đa dạng bắt chước các tình trạng khác và cần các xét nghiệm chẩn đoán không thường quy."
+  },
+  {
+   "q": "Tỷ lệ hiện mắc huyết thanh đối với Tropheryma whipplei ở Tây Âu và nông thôn Senegal là bao nhiêu?",
+   "a": "Khoảng ~50% người Tây Âu và ~75% người châu Phi từ vùng nông thôn Senegal đã từng phơi nhiễm với T. whipplei."
+  },
+  {
+   "q": "Tỷ lệ phát hiện sùi van tim trên siêu âm tim ở bệnh nhân mắc bệnh Whipple là bao nhiêu?",
+   "a": "Sùi được xác định bằng siêu âm tim trong 50–75% các trường hợp."
+  },
+  {
+   "q": "Xét nghiệm mô bệnh học/dịch cơ thể nào hỗ trợ chẩn đoán bệnh Whipple?",
+   "a": "Nhuộm các mô hoặc dịch khác (ví dụ: hút dịch mắt) để tìm thể vùi dương tính với PAS trong đại thực bào; bệnh cảnh lâm sàng sẽ quyết định một phần loại bệnh phẩm có khả năng chẩn đoán cao nhất."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tác nhân gây ra bệnh Whipple (được George Whipple mô tả năm 1907) là vi sinh vật nào?",
+   "o": [
+    "Mycobacterium leprae",
+    "Treponema pallidum",
+    "Tropheryma whipplei",
+    "Borrelia burgdorferi"
+   ],
+   "a": 2,
+   "e": "Bệnh Whipple là một bệnh nhiễm trùng mạn tính do vi khuẩn Tropheryma whipplei gây ra, được George Whipple mô tả vào năm 1907.",
+   "ev": "Bệnh Whipple (WD), được George Whipple mô tả vào năm 1907, là một bệnh nhiễm trùng mạn tính do Tropheryma whipplei gây ra."
+  },
+  {
+   "q": "Các nghiên cứu tỷ lệ hiện mắc huyết thanh cho thấy tỷ lệ người từng phơi nhiễm với T. whipplei ở Tây Âu và vùng nông thôn Senegal lần lượt xấp xỉ bao nhiêu?",
+   "o": [
+    "~50% và ~75%",
+    "~10% và ~25%",
+    "~25% và ~50%",
+    "~75% và ~90%"
+   ],
+   "a": 0,
+   "e": "Nghiên cứu huyết thanh học ghi nhận khoảng ~50% người Tây Âu và ~75% người châu Phi tại vùng nông thôn Senegal đã từng phơi nhiễm với T. whipplei.",
+   "ev": "Các nghiên cứu về tỷ lệ hiện mắc huyết thanh chỉ ra rằng ~50% người Tây Âu và ~75% người châu Phi từ vùng nông thôn Senegal đã từng phơi nhiễm với T."
+  },
+  {
+   "q": "Trong nghiên cứu tại hai ngôi làng nông thôn ở Senegal, tỷ lệ phát hiện T. whipplei qua PCR máu ở bệnh nhân sốt và tỷ lệ dưới 15 tuổi trong nhóm này là bao nhiêu?",
+   "o": [
+    "0,25% bệnh nhân sốt, trong đó 50% <15 tuổi",
+    "50% bệnh nhân sốt, trong đó 75% <15 tuổi",
+    "10% bệnh nhân sốt, trong đó 25% <15 tuổi",
+    "4,6% bệnh nhân sốt, trong đó 75% <15 tuổi"
+   ],
+   "a": 3,
+   "e": "PCR máu dương tính với T. whipplei gặp ở 4,6% bệnh nhân sốt (75% trong số đó <15 tuổi), cao hơn hẳn mức 0,25% ở nhóm chứng khỏe mạnh.",
+   "ev": "Nó cũng được phát hiện qua PCR trong máu của 4,6% bệnh nhân sốt (75% trong số đó <15 tuổi) từ hai ngôi làng nông thôn ở Senegal, trái ngược với 0,25% ở nhóm chứng khỏe mạnh."
+  },
+  {
+   "q": "Siêu âm tim phát hiện tổn thương sùi ở tỷ lệ bao nhiêu trong các trường hợp bệnh Whipple được đánh giá?",
+   "o": [
+    "5–10%",
+    "50–75%",
+    "15–25%",
+    "90–100%"
+   ],
+   "a": 1,
+   "e": "Sùi van tim được xác định bằng siêu âm tim trong 50–75% các trường hợp.",
+   "ev": "Sùi được xác định bằng siêu âm tim trong 50–75% các trường hợp."
+  },
+  {
+   "q": "Đặc điểm mô học hoặc tế bào học nào khi nhuộm mô hay dịch (ví dụ: hút dịch mắt) giúp hỗ trợ chẩn đoán bệnh Whipple?",
+   "o": [
+    "Thể vùi dương tính với PAS trong đại thực bào",
+    "Trực khuẩn kháng toan ngoại bào",
+    "Tế bào lympho không điển hình >10%",
+    "Xoắn khuẩn bắt màu bạc trong tế bào nội mô"
+   ],
+   "a": 0,
+   "e": "Nhuộm mô hoặc dịch tìm thể vùi dương tính với nhuộm PAS bên trong đại thực bào giúp hỗ trợ chẩn đoán bệnh Whipple.",
+   "ev": "Nhuộm các mô hoặc dịch khác (ví dụ: hút dịch mắt) tìm thể vùi dương tính với PAS trong đại thực bào có thể được thực hiện để hỗ trợ chẩn đoán."
+  }
+ ],
+ "imgq": []
+}

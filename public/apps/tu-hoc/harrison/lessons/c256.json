@@ -1,0 +1,102 @@
+{
+ "ch": 256,
+ "section": 6,
+ "title_vi": "Cơn nhịp nhanh kịch phát trên thất",
+ "title_en": "Paroxysmal Supraventricular Tachycardias",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt xử trí cấp tính và dự phòng trong các cơn PSVT phụ thuộc nút AV (AVNRT, AVRT) so với nhịp nhanh tiền kích thích.",
+  "Nhận biết các ngưỡng phân tầng nguy cơ đột tử trong hội chứng Wolff-Parkinson-White và rung nhĩ tiền kích thích."
+ ],
+ "read": [
+  {
+   "t": "Cơn nhịp nhanh kịch phát trên thất (PSVT) phụ thuộc nút AV gồm AVNRT và các nhịp nhanh qua đường phụ (hội chứng WPW, AVRT). Khi rung nhĩ tiền kích thích nhanh dẫn truyền qua đường phụ, cần xử trí bằng sốc điện chuyển nhịp hoặc procainamide / ibutilide tĩnh mạch để cắt cơn hoặc làm chậm tần số thất."
+  },
+  {
+   "t": "Khoảng R-R ngắn nhất giữa các phức bộ QRS tiền kích thích <250 ms trong rung nhĩ chỉ ra nguy cơ đột tử cao. Ở người lớn, nguy cơ ngừng tim khoảng 2 trên 1000 bệnh nhân (có thể lớn hơn ở trẻ em), còn người lớn có tiền kích thích nhưng không có triệu chứng rối loạn nhịp có nguy cơ đột tử ước tính 1 trên 1000 bệnh nhân-năm."
+  }
+ ],
+ "points": [
+  {
+   "q": "Xử trí cấp cứu cơn nhịp nhanh tiền kích thích nhanh (như rung nhĩ qua đường phụ) là gì?",
+   "a": "Điều trị bằng sốc điện chuyển nhịp hoặc dùng procainamide hay ibutilide đường tĩnh mạch để cắt rối loạn nhịp hoặc làm chậm tần số thất."
+  },
+  {
+   "q": "Chỉ số điện tâm đồ nào trong rung nhĩ tiền kích thích báo hiệu nguy cơ đột tử cao?",
+   "a": "Khoảng R-R ngắn nhất giữa các phức bộ QRS tiền kích thích <250 ms."
+  },
+  {
+   "q": "Nguy cơ ngừng tim và đột tử ở bệnh nhân có đường phụ tiền kích thích được ước tính như thế nào?",
+   "a": "Nguy cơ ngừng tim khoảng 2 trên 1000 bệnh nhân ở người lớn (có thể cao hơn ở trẻ em). Người lớn có tiền kích thích không triệu chứng có nguy cơ đột tử ước tính 1 trên 1000 bệnh nhân-năm."
+  },
+  {
+   "q": "Định hướng điều trị mạn tính đối với đường phụ ẩn hoặc đường phụ nguy cơ thấp gây AVRT xuôi chiều?",
+   "a": "Điều trị mạn tính được định hướng bởi các triệu chứng và tần suất của các biến cố (flecainide là một lựa chọn nếu cần dự phòng)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Liệu pháp nào được khuyến cáo để xử trí cấp tính cơn nhịp nhanh tiền kích thích nhanh (như rung nhĩ dẫn truyền qua đường phụ)?",
+   "o": [
+    "Sốc điện chuyển nhịp hoặc procainamide hay ibutilide đường tĩnh mạch",
+    "Tiêm tĩnh mạch verapamil liều cao hoặc digoxin",
+    "Xoa xoang cảnh kết hợp uống chẹn beta liều thấp",
+    "Theo dõi đơn thuần mà không cần can thiệp"
+   ],
+   "a": 0,
+   "e": "Cơn nhịp nhanh tiền kích thích nhanh nên được điều trị bằng sốc điện chuyển nhịp hoặc procainamide hoặc ibutilide đường tĩnh mạch để cắt cơn hoặc làm chậm tần số thất.",
+   "ev": "Cơn nhịp nhanh tiền kích thích nhanh nên được điều trị bằng sốc điện chuyển nhịp hoặc procainamide hoặc ibutilide đường tĩnh mạch, những thuốc này có thể cắt rối loạn nhịp hoặc làm chậm tần số thất."
+  },
+  {
+   "q": "Trong rung nhĩ tiền kích thích, khoảng R-R ngắn nhất giữa các phức bộ QRS tiền kích thích ở ngưỡng nào chỉ ra nguy cơ đột tử cao?",
+   "o": [
+    "<450 ms",
+    "<350 ms",
+    "<250 ms",
+    ">500 ms"
+   ],
+   "a": 2,
+   "e": "Các khoảng R-R ngắn nhất giữa các phức bộ QRS tiền kích thích <250 ms chỉ ra nguy cơ đột tử cao với rối loạn nhịp này.",
+   "ev": "Các khoảng R-R ngắn nhất giữa các phức bộ QRS tiền kích thích <250 ms, như trong trường hợp này, chỉ ra nguy cơ đột tử với rối loạn nhịp này."
+  },
+  {
+   "q": "Nguy cơ ngừng tim ở bệnh nhân trưởng thành có đường phụ dẫn truyền xuôi nhanh được ước tính vào khoảng bao nhiêu?",
+   "o": [
+    "Bằng không ở người trưởng thành",
+    "Khoảng 20 trên 100 bệnh nhân ở người lớn",
+    "Khoảng 50% bệnh nhân trong năm đầu tiên",
+    "Khoảng 2 trên 1000 bệnh nhân ở người lớn (có thể lớn hơn ở trẻ em)"
+   ],
+   "a": 3,
+   "e": "Nguy cơ ngừng tim vào khoảng 2 trên 1000 bệnh nhân ở người lớn nhưng có thể lớn hơn ở trẻ em.",
+   "ev": "Nguy cơ ngừng tim vào khoảng 2 trên 1000 bệnh nhân ở người lớn nhưng có thể lớn hơn ở trẻ em."
+  },
+  {
+   "q": "Đối với những bệnh nhân có đường phụ ẩn hoặc đường phụ nguy cơ thấp đã biết gây AVRT xuôi chiều, việc điều trị mạn tính được định hướng chủ yếu bởi yếu tố nào?",
+   "o": [
+    "Các triệu chứng và tần suất của các biến cố",
+    "Mức độ dài khoảng PR lúc nghỉ",
+    "Tuổi khởi phát cơn đầu tiên",
+    "Chỉ định bắt buộc triệt đốt ngay cả khi không bao giờ có triệu chứng"
+   ],
+   "a": 0,
+   "e": "Với đường phụ ẩn hoặc nguy cơ thấp gây AVRT xuôi chiều, điều trị mạn tính được định hướng bởi các triệu chứng và tần suất của các biến cố.",
+   "ev": "Đối với những bệnh nhân có đường phụ ẩn hoặc các đường phụ nguy cơ thấp đã biết gây ra AVRT xuôi chiều, điều trị mạn tính được định hướng bởi các triệu chứng và tần suất của các biến cố."
+  },
+  {
+   "q": "Thuốc chống loạn nhịp nào được đề cập là một lựa chọn điều trị dự phòng mạn tính nếu cần ở bệnh nhân PSVT?",
+   "o": [
+    "Procainamide đường uống hàng ngày suốt đời",
+    "Flecainide",
+    "Atropine uống kéo dài",
+    "Adenosine truyền liên tục ngoại trú"
+   ],
+   "a": 1,
+   "e": "Điều trị mạn tính bằng flecainide (hoặc các thuốc kiểm soát cơn) là một lựa chọn nếu cần điều trị dự phòng.",
+   "ev": "Điều trị mạn tính bằng các loại thuốc này hoặc flecainide là một lựa chọn nếu cần điều trị dự phòng."
+  }
+ ],
+ "imgq": []
+}

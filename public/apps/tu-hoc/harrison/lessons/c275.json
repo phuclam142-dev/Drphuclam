@@ -1,0 +1,98 @@
+{
+ "ch": 275,
+ "section": 6,
+ "title_vi": "Hở van hai lá",
+ "title_en": "Mitral Regurgitation",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày ba thông số định lượng định nghĩa hở van hai lá (MR) nặng mạn tính.",
+  "Nêu nguyên tắc lựa chọn giữa sửa van hai lá, thay van và sửa van mép-nối-mép qua ống thông (TEER) trong MR nguyên phát."
+ ],
+ "read": [
+  {
+   "t": "Đánh giá bệnh nhân, phương pháp điều trị và tiên lượng dài hạn khác nhau đáng kể giữa hở van hai lá (MR) nguyên phát và thứ phát. MR nặng, mạn tính được định nghĩa bởi ba tiêu chí định lượng: thể tích phụt ngược ≥60 mL/nhịp, phân suất phụt ngược (RF) ≥50% và diện tích lỗ phụt ngược hiệu dụng (ERO) ≥0,40 cm2."
+  },
+  {
+   "t": "Trong điều trị ngoại khoa MR nguyên phát, sửa van hai lá được ưu tiên mạnh mẽ hơn thay van bất cứ khi nào khả thi vì các nguy cơ tức thì và dài hạn thấp hơn đáng kể. Sửa van mép-nối-mép qua ống thông (TEER) được dành riêng cho các bệnh nhân có nguy cơ phẫu thuật cao hoặc chống chỉ định phẫu thuật với giải phẫu phù hợp trên siêu âm thực quản."
+  }
+ ],
+ "points": [
+  {
+   "q": "Các tiêu chuẩn định lượng chẩn đoán hở van hai lá (MR) nặng, mạn tính là gì?",
+   "a": "Thể tích phụt ngược ≥60 mL/nhịp, phân suất phụt ngược (RF) ≥50%, và diện tích lỗ phụt ngược hiệu dụng (ERO) ≥0,40 cm2."
+  },
+  {
+   "q": "Trong điều trị ngoại khoa MR nguyên phát, phương pháp nào được ưu tiên hơn và vì sao?",
+   "a": "Sửa van hai lá được ưu tiên mạnh mẽ hơn so với thay van bất cứ khi nào khả thi vì các nguy cơ tức thì và dài hạn liên quan đến cuộc mổ thấp hơn đáng kể ở sửa van nguyên phát."
+  },
+  {
+   "q": "Đối tượng bệnh nhân nào được chỉ định sửa van mép-nối-mép qua ống thông (TEER) trong MR nguyên phát?",
+   "a": "TEER được dành riêng cho các bệnh nhân có nguy cơ phẫu thuật cao hoặc chống chỉ định phẫu thuật, có giải phẫu van phù hợp trên siêu âm tim qua thực quản."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ngưỡng định nghĩa hở van hai lá (MR) nặng, mạn tính bao gồm tất cả các thông số nào sau đây?",
+   "o": [
+    "Thể tích phụt ngược ≥30 mL/nhịp, RF ≥30%, ERO ≥0,20 cm2",
+    "Thể tích phụt ngược ≥60 mL/nhịp, RF ≥50%, ERO ≥0,40 cm2",
+    "Thể tích phụt ngược ≥100 mL/nhịp, RF ≥75%, ERO ≥0,80 cm2",
+    "Thể tích phụt ngược ≥15 mL/nhịp, RF ≥20%, ERO ≥0,10 cm2"
+   ],
+   "a": 1,
+   "e": "MR nặng mạn tính được xác định khi thể tích phụt ngược ≥60 mL/nhịp, RF ≥50% và ERO ≥0,40 cm2.",
+   "ev": "MR nặng, mạn tính được định nghĩa bởi thể tích phụt ngược ≥60 mL/nhịp, RF ≥50%, và diện tích lỗ phụt ngược hiệu dụng ≥0,40 cm2 (≥0.40 cm 2)."
+  },
+  {
+   "q": "Trong điều trị ngoại khoa hở van hai lá nguyên phát, nhận định nào sau đây đúng?",
+   "o": [
+    "Thay van cơ học luôn ưu tiên hơn sửa van",
+    "Không cần phân biệt MR nguyên phát và thứ phát khi chọn phẫu thuật",
+    "Sửa van có tỷ lệ nguy cơ tức thì và dài hạn cao hơn thay van",
+    "Sửa van hai lá được ưu tiên mạnh mẽ hơn thay van bất cứ khi nào khả thi"
+   ],
+   "a": 3,
+   "e": "Sửa van hai lá được ưu tiên mạnh mẽ hơn thay van trong MR nguyên phát vì nguy cơ mổ tức thì và dài hạn thấp hơn đáng kể.",
+   "ev": "Sửa van hai lá được ưu tiên mạnh mẽ hơn so với thay van bất cứ khi nào khả thi trong điều trị ngoại khoa MR nguyên phát."
+  },
+  {
+   "q": "Kỹ thuật sửa van mép-nối-mép qua ống thông (TEER) trong MR nguyên phát được dành riêng cho đối tượng nào?",
+   "o": [
+    "Mọi bệnh nhân trẻ tuổi có MR nhẹ",
+    "Bệnh nhân hẹp van hai lá do thấp nặng",
+    "Bệnh nhân có nguy cơ phẫu thuật cao hoặc cấm chỉ định với giải phẫu phù hợp trên siêu âm thực quản",
+    "Thay thế hoàn toàn phẫu thuật ở bệnh nhân nguy cơ thấp"
+   ],
+   "a": 2,
+   "e": "TEER dành cho bệnh nhân có nguy cơ phẫu thuật cao hoặc chống chỉ định phẫu thuật kèm giải phẫu phù hợp trên TEE.",
+   "ev": "Sửa van mép-nối-mép qua ống thông (TEER) được dành riêng cho các bệnh nhân có nguy cơ phẫu thuật cao hoặc cấm chỉ định với giải phẫu phù hợp trên siêu âm thực quản."
+  },
+  {
+   "q": "So sánh nguy cơ tức thì và dài hạn liên quan đến cuộc mổ giữa sửa van nguyên phát và thay van hai lá?",
+   "o": [
+    "Thấp hơn đáng kể đối với sửa van nguyên phát so với thay van",
+    "Cao hơn gấp đôi ở sửa van nguyên phát",
+    "Hoàn toàn giống nhau giữa hai phương pháp",
+    "Chỉ thấp hơn ở thay van sinh học"
+   ],
+   "a": 0,
+   "e": "Các nguy cơ tức thì và dài hạn của phẫu thuật thấp hơn đáng kể khi sửa van nguyên phát so với thay van.",
+   "ev": "Những nguy cơ này thấp hơn đáng kể đối với sửa van nguyên phát so với thay van (Bảng 275-2)."
+  },
+  {
+   "q": "Yếu tố nào quyết định mạnh mẽ đến đánh giá bệnh nhân, lựa chọn điều trị và tiên lượng dài hạn trong hở van hai lá?",
+   "o": [
+    "Sự phân biệt giữa MR nguyên phát và MR thứ phát",
+    "Chỉ số BMI của bệnh nhân",
+    "Nhóm máu ABO",
+    "Chiều cao của người bệnh"
+   ],
+   "a": 0,
+   "e": "MR nguyên phát và MR thứ phát khác nhau đáng kể về đánh giá, phương pháp điều trị và tiên lượng dài hạn.",
+   "ev": "Đánh giá bệnh nhân, phương pháp điều trị và tiên lượng dài hạn khác nhau đáng kể giữa MR nguyên phát và thứ phát."
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,199 @@
+{
+ "ch": 7,
+ "section": 1,
+ "title_vi": "An toàn và chất lượng chăm sóc y tế",
+ "title_en": "The Safety and Quality of Health Care",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt hai loại sai sót nhận thức (sơ suất/slip vs sai lầm/mistake) và mô hình 'phô mai Thụy Sĩ' trong lý thuyết hệ thống an toàn.",
+  "Trình bày dịch tễ học các biến cố bất lợi (ADE) trong bệnh viện và ngoại trú cùng các yếu tố làm tăng sai sót (mệt mỏi, chuyển giao, gián đoạn).",
+  "Áp dụng các giải pháp phòng ngừa sai sót đã được chứng minh: bảng kiểm (checklists), CPOE có hỗ trợ quyết định, mã vạch, bơm tiêm thông minh và đọc lại y lệnh miệng.",
+  "Phân tích bộ ba đo lường chất lượng Donabedian (Cấu trúc – Quy trình – Kết cục), chu trình PDCA và Mô hình Chăm sóc Bệnh Mạn tính (Chronic Care Model)."
+ ],
+ "read": [
+  {
+   "t": "An toàn trong chăm sóc y tế: Lý thuyết hệ thống và sơ đồ Phô mai Thụy Sĩ"
+  },
+  {
+   "t": "Các yếu tố làm tăng sai sót: mệt mỏi, gián đoạn, chuyển giao"
+  },
+  {
+   "t": "Tần suất biến cố bất lợi (Nghiên cứu Harvard, ADE nội/ngoại trú)"
+  },
+  {
+   "t": "Chiến lược phòng ngừa: Bảng kiểm, CPOE, mã vạch, bơm tiêm thông minh"
+  },
+  {
+   "t": "Chất lượng chăm sóc: Bộ ba Donabedian và chu trình PDCA"
+  },
+  {
+   "t": "Mô hình Chăm sóc Bệnh Mạn tính và Chi trả theo hiệu suất"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phân biệt 'sơ suất' (slip) và 'sai lầm' (mistake) trong lý thuyết an toàn?",
+   "a": "Sơ suất (slip) là sai sót trong hành vi bán tự động thường ngày (ví dụ: định viết y lệnh nhưng quên vì bị gián đoạn). Sai lầm (mistake) là sai sót ở cấp độ cao hơn khi ra quyết định có ý thức trong tình huống mới lạ (ví dụ: kê sai liều một thuốc chưa quen thuộc)."
+  },
+  {
+   "q": "Nội dung cốt lõi của mô hình 'phô mai Thụy Sĩ' (Reason)?",
+   "a": "Hầu hết tai nạn xảy ra khi một chuỗi các 'lỗi tiềm tàng' và 'thất bại chủ động' (lỗ hổng ở nhiều lớp bảo vệ) tình cờ xếp thẳng hàng; cần thiết kế hệ thống nhiều lớp rào cản để giảm sai sót và phát hiện sớm."
+  },
+  {
+   "q": "Tác động của ca trực kéo dài 24 giờ đối với sai sót của bác sĩ nội trú ICU?",
+   "a": "Bác sĩ nội trú ICU có nguy cơ mắc sai sót cao hơn khoảng một phần ba (1/3) khi làm ca trực 24 giờ so với lịch trình được ngủ đủ 8 giờ đêm trước."
+  },
+  {
+   "q": "Kết quả chính của Nghiên cứu Thực hành Y khoa Harvard và tỷ lệ ADE?",
+   "a": "Tỷ lệ biến cố bất lợi là 3,7% (58% có thể phòng ngừa); ADE là biến cố phổ biến nhất (19% tổng số biến cố, và 37% trong nhóm không phẫu thuật). Hiện nay, ADE gặp ở 6–10% bệnh nhân nhập viện tại Mỹ và ~21 ADE/100 bệnh nhân-năm ngoại trú."
+  },
+  {
+   "q": "Hiệu quả của CPOE (nhập y lệnh trên máy tính) có hỗ trợ quyết định lâm sàng?",
+   "a": "Làm giảm 55% tỷ lệ sai sót thuốc nghiêm trọng, giúp điều chỉnh liều theo chức năng thận (tăng tỷ lệ liều đúng từ 1/3 lên 2/3) và rút ngắn thời gian nằm viện nửa ngày."
+  },
+  {
+   "q": "Độ nhạy của hệ thống báo cáo tự nguyện trong phát hiện biến cố bất lợi do thuốc (ADE)?",
+   "a": "Rất thấp, chỉ khoảng 1 trong 20 ADE được báo cáo tự nguyện."
+  },
+  {
+   "q": "Ba thành phần đo lường chất lượng chăm sóc theo Donabedian?",
+   "a": "Cấu trúc (Structure: cơ sở vật chất, EHR, phòng thông tim), Quy trình (Process: cách thực hành như dùng aspirin trong NMCT, làm Pap smear đúng hạn) và Kết cục (Outcome: tỷ lệ tử vong)."
+  },
+  {
+   "q": "Kết quả nghiên cứu RAND (2006) về chất lượng chăm sóc y tế tại Hoa Kỳ và các chiến lược cải thiện HbA1c hiệu quả nhất?",
+   "a": "Nghiên cứu RAND cho thấy bệnh nhân Mỹ chỉ nhận được 55% dịch vụ chăm sóc được khuyến cáo. Trong đái tháo đường, áp dụng thay đổi theo nhóm và sử dụng người quản lý ca bệnh (case manager) giúp giảm HbA1c hiệu quả nhất."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bác sĩ đang định kê y lệnh bổ sung kali cho bệnh nhân nhưng bị tiếng chuông báo tin khẩn cấp làm gián đoạn nên quay sang xử lý việc khác và quên luôn y lệnh kali. Theo lý thuyết an toàn trong Chương 7, loại sai sót này được gọi là gì?",
+   "o": [
+    "Sai lầm (Mistake)",
+    "Sự sơ suất / trượt chân (Slip)",
+    "Biến cố bất khả kháng do bệnh nền",
+    "Thiên kiến neo giữ"
+   ],
+   "a": 1,
+   "e": "Sơ suất (slip) xảy ra trong các hành động thường quy, bán tự động (như quên hoàn thành một y lệnh do bị gián đoạn); trong khi sai lầm (mistake) xảy ra khi ra quyết định có ý thức ở tình huống mới lạ.",
+   "ev": "loại sai sót này được gọi là sự sơ suất hay trượt chân (slip). Các sơ suất thường xảy ra ... ví dụ: khi người ta định viết một y lệnh nhưng lại quên vì phải hoàn thành một hành động khác trước."
+  },
+  {
+   "q": "Theo nghiên cứu trên các bác sĩ nội trú tại khoa Hồi sức tích cực (ICU), nguy cơ mắc sai sót y khoa thay đổi như thế nào khi làm việc trong ca trực kéo dài 24 giờ so với lịch trình được ngủ đủ 8 giờ đêm trước?",
+   "o": [
+    "Không thay đổi",
+    "Thấp hơn nhờ quen áp lực",
+    "Cao hơn gấp 10 lần",
+    "Cao hơn khoảng một phần ba (1/3)"
+   ],
+   "a": 3,
+   "e": "Bác sĩ nội trú tại ICU có nguy cơ mắc sai sót cao hơn khoảng 1/3 khi làm ca trực 24 giờ so với khi ngủ đủ 8 giờ đêm hôm trước.",
+   "ev": "Một nghiên cứu trên các bác sĩ nội trú tại khoa hồi sức tích cực (ICU) đã chứng minh rằng họ có nguy cơ mắc sai sót cao hơn khoảng một phần ba khi làm việc trong một ca kéo dài 24 giờ"
+  },
+  {
+   "q": "Trong Nghiên cứu Thực hành Y khoa Harvard, nhóm biến cố bất lợi nào chiếm tỷ lệ phổ biến nhất trong tổng số các biến cố bất lợi (19% chung và 37% trong nhóm không phẫu thuật)?",
+   "o": [
+    "Té ngã trong bệnh viện",
+    "Nhiễm trùng vết mổ",
+    "Biến cố bất lợi do thuốc (Adverse Drug Events - ADE)",
+    "Sự cố chẩn đoán"
+   ],
+   "a": 2,
+   "e": "ADE là loại biến cố bất lợi phổ biến nhất (19% tổng số biến cố; 37% ở các ca không phẫu thuật), tiếp theo là nhiễm trùng vết mổ (14%).",
+   "ev": "Trong Nghiên cứu Thực hành Y khoa Harvard, các biến cố bất lợi do thuốc (adverse drug events - ADE) là phổ biến nhất, chiếm 19% tổng số các biến cố bất lợi... Trong số các biến cố không liên quan đến phẫu thuật, 37% là ADE"
+  },
+  {
+   "q": "Việc triển khai hệ thống nhập y lệnh của bác sĩ trên máy tính (CPOE) có hỗ trợ ra quyết định lâm sàng đã được chứng minh giúp giảm bao nhiêu phần trăm tỷ lệ sai sót thuốc nghiêm trọng?",
+   "o": [
+    "55%",
+    "25%",
+    "10%",
+    "95%"
+   ],
+   "a": 0,
+   "e": "Một nghiên cứu cho thấy CPOE (ngay cả khi chỉ có hỗ trợ quyết định hạn chế) làm giảm 55% tỷ lệ sai sót thuốc nghiêm trọng nhờ kiểm tra liều, dị ứng, tương tác thuốc và chỉnh liều theo chức năng thận.",
+   "ev": "Trong một nghiên cứu, CPOE, ngay cả khi chỉ có hỗ trợ ra quyết định hạn chế, đã làm giảm 55% tỷ lệ sai sót thuốc nghiêm trọng."
+  },
+  {
+   "q": "Hạn chế lớn nhất của việc chỉ dựa vào hệ thống báo cáo tự nguyện (tự phát) để đo lường tần suất biến cố bất lợi do thuốc (ADE) tại bệnh viện là gì?",
+   "o": [
+    "Độ nhạy rất thấp, chỉ khoảng 1 trong số 20 ADE được báo cáo",
+    "Gây quá tải hệ thống vì báo cáo nhầm quá nhiều",
+    "Chi phí phần mềm đắt đỏ hơn nghiên cứu lâm sàng",
+    "Chỉ phát hiện được ADE ở khoa ngoại"
+   ],
+   "a": 0,
+   "e": "Báo cáo tự nguyện có độ nhạy rất thấp, chỉ phát hiện khoảng 1/20 ADE thực tế; các hệ thống giám sát kích hoạt (triggers) trên bệnh án điện tử phát hiện được nhiều biến cố hơn.",
+   "ev": "Hầu hết các bệnh viện dựa vào báo cáo tự nguyện (tự phát) để xác định các sai sót và biến cố bất lợi, nhưng độ nhạy của phương pháp tiếp cận này là rất thấp, chỉ có khoảng 1 trong số 20 ADE được báo cáo."
+  },
+  {
+   "q": "Theo phân loại chất lượng chăm sóc của Donabedian, việc đo lường 'tỷ lệ bệnh nhân nghi ngờ nhồi máu cơ tim được dùng aspirin kịp thời' thuộc nhóm thước đo nào?",
+   "o": [
+    "Cấu trúc (Structure)",
+    "Kết cục (Outcome)",
+    "Quy trình (Process)",
+    "Hiệu quả chi phí"
+   ],
+   "a": 2,
+   "e": "Trong mô hình Donabedian: Cấu trúc là điều kiện cơ sở (phòng thông tim, EHR); Quy trình là cách chăm sóc được thực hiện (dùng aspirin trong NMCT, làm Pap smear); Kết cục là kết quả sức khỏe (tỷ lệ tử vong).",
+   "ev": "Quy trình đề cập đến cách thức cung cấp dịch vụ chăm sóc; các ví dụ về thước đo quy trình là liệu xét nghiệm Pap smear có được thực hiện ... hoặc liệu aspirin có được dùng cho một bệnh nhân nghi ngờ nhồi máu cơ tim hay không."
+  },
+  {
+   "q": "Theo kết quả nghiên cứu của Tập đoàn RAND (2006) đánh giá chất lượng chăm sóc y tế tại Hoa Kỳ, tỷ lệ trung bình các dịch vụ chăm sóc được khuyến cáo mà bệnh nhân thực sự nhận được là bao nhiêu?",
+   "o": [
+    "90%",
+    "75%",
+    "25%",
+    "55%"
+   ],
+   "a": 3,
+   "e": "Nghiên cứu RAND cho thấy bệnh nhân tại Mỹ nhìn chung chỉ nhận được 55% dịch vụ chăm sóc được khuyến cáo (54% phòng ngừa, 54% cấp tính, 56% bệnh mạn tính).",
+   "ev": "nhìn chung các bệnh nhân tại Hoa Kỳ chỉ nhận được 55% dịch vụ chăm sóc được khuyến cáo; có rất ít sự khác biệt theo từng phân loại phụ, với điểm số là 54% đối với chăm sóc phòng ngừa, 54% đối với chăm sóc cấp tính, và 56% đối với chăm sóc các bệnh mạn tính."
+  },
+  {
+   "q": "Để tránh sai sót đọc nhầm liều lượng thuốc khi ghi y lệnh (ví dụ: viết '7U' có thể bị đọc nhầm thành '70'), thực hành an toàn nào được khuyến cáo cho y lệnh miệng và viết y lệnh?",
+   "o": [
+    "Ghi càng nhiều chữ viết tắt càng tốt để tiết kiệm thời gian",
+    "Thực hiện 'đọc lại' (readback) xác minh y lệnh miệng và dùng nhất quán ký hiệu liều lượng chuẩn không viết tắt dễ nhầm",
+    "Giao hoàn toàn cho điều dưỡng tự ước lượng liều",
+    "Không cần ghi đường dùng và tần suất"
+   ],
+   "a": 1,
+   "e": "Diễn đàn Chất lượng Quốc gia khuyến cáo thực hành 'đọc lại' (readback) y lệnh miệng ngay lập tức để xác minh và chuẩn hóa ký hiệu liều lượng, tránh các chữ viết tắt dễ nhầm như 'U' (đọc nhầm thành số 0).",
+   "ev": "Một ví dụ là \"đọc lại\" (readback), việc ghi lại tất cả các y lệnh miệng và đọc lại ngay lập tức cho bác sĩ nghe để xác minh tính chính xác... Một thực hành khác là sử dụng nhất quán các từ viết tắt và ký hiệu liều lượng chuẩn; một số từ viết tắt ... đặc biệt dễ gây sai sót (ví dụ: 7U có thể bị đọc nhầm thành 70)."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "c007_01",
+   "img": "c007_01",
+   "kind": "sodo",
+   "q": "Trong mô hình lý thuyết hệ thống an toàn được minh họa bởi hình vẽ các lát cắt có lỗ hổng này, tai nạn y khoa xảy ra khi nào?",
+   "o": [
+    "Chỉ cần một nhân viên y tế mắc một sai sót nhỏ duy nhất",
+    "Khi các lỗ hổng (lỗi tiềm tàng và thất bại chủ động) qua nhiều lớp bảo vệ tình cờ xếp thẳng hàng cho phép mối nguy cơ xuyên qua",
+    "Khi bệnh viện có quá nhiều lớp kiểm tra",
+    "Chỉ xảy ra ở các phòng khám tư nhân không có EHR"
+   ],
+   "a": 1,
+   "e": "Theo mô hình 'phô mai Thụy Sĩ' của James Reason, tai nạn xảy ra khi nhiều lỗ hổng từ thất bại chủ động và điều kiện tiềm tàng trong các lớp rào cản bảo vệ tình cờ xếp thẳng hàng.",
+   "cap": "Hình 7-1: Sơ đồ 'phô mai Thụy Sĩ' (Swiss cheese diagram) của Reason."
+  },
+  {
+   "id": "c007_03",
+   "img": "c007_03",
+   "kind": "sodo",
+   "q": "Theo mô hình cải thiện chăm sóc bệnh mạn tính được trình bày trong sơ đồ, hai yếu tố cốt lõi nào tương tác hiệu quả với nhau để tạo ra kết cục lâm sàng tốt hơn?",
+   "o": [
+    "Bệnh nhân thụ động và bác sĩ làm việc độc lập",
+    "Bệnh nhân được thông tin, chủ động và nhóm thực hành đa chuyên khoa được chuẩn bị, hành động đón đầu",
+    "Chỉ tập trung vào xử phạt bác sĩ khi kết cục kém",
+    "Loại bỏ hoàn toàn hệ thống thông tin lâm sàng"
+   ],
+   "a": 1,
+   "e": "Mô hình Chăm sóc Bệnh Mạn tính của Wagner nhấn mạnh sự tương tác hiệu quả giữa Bệnh nhân được thông tin/chủ động với Nhóm thực hành được chuẩn bị/đón đầu, dựa trên hỗ trợ tự quản lý, thiết kế hệ thống và hỗ trợ quyết định.",
+   "cap": "Hình 7-3: Mô hình chăm sóc bệnh mạn tính (The Chronic Care Model)."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "ch": 29,
+ "section": 2,
+ "title_vi": "Lú lẫn và Mê sảng",
+ "title_en": "Confusion and Delirium",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Chẩn đoán mê sảng tại giường bệnh dựa trên diễn tiến dao động và nhận diện thể giảm động dễ bị bỏ sót.",
+  "Xác định các yếu tố nguy cơ nội viện, vai trò hạn chế của chẩn đoán hình ảnh não và nguyên tắc phòng ngừa, chăm sóc hỗ trợ mê sảng."
+ ],
+ "read": [
+  {
+   "t": "Lú lẫn là sự suy giảm khả năng hiểu, tính mạch lạc và năng lực suy luận, còn mê sảng (delirium) là trạng thái lú lẫn cấp tính — một cấp cứu nội khoa có tỷ lệ bệnh tật và tử vong đáng kể, thường là biểu hiện đầu tiên của một bệnh lý nền nghiêm trọng. Mê sảng là chẩn đoán lâm sàng chỉ được đưa ra tại giường bệnh; vì có diễn tiến dao động theo giờ hoặc ngày (thường nặng lên về đêm — hội chứng hoàng hôn), chẩn đoán rất dễ bị bỏ sót nếu chỉ đánh giá tại một thời điểm duy nhất hoặc ở bệnh nhân thể giảm động trầm lặng tại khoa nội và ICU."
+  },
+  {
+   "t": "Các yếu tố nguy cơ nội viện quan trọng của mê sảng gồm cố định cơ học, đặt thông tiểu bàng quang, thiếu ngủ, thiếu hụt giác quan và thêm từ ba loại thuốc mới trở lên (lưu ý người cao tuổi có sa sút trí tuệ nền có thể mê sảng ngay ở liều thuốc thấp, và thuốc dopaminergic ở bệnh nhân Parkinson có thể gây trạng thái giống mê sảng kèm ảo giác thị giác). Điện não đồ thường cho thấy sóng chậm đối xứng không đặc hiệu, còn nhiều nghiên cứu chứng minh chẩn đoán hình ảnh não ở bệnh nhân mê sảng thường ít giúp ích. Phòng ngừa và điều trị bệnh nền kết hợp chăm sóc điều dưỡng chuẩn (duy trì dinh dưỡng, dịch thể, xử trí đau, đại tiểu tiện không tự chủ và tổn thương da) giúp giảm rõ rệt tình trạng lú lẫn."
+  }
+ ],
+ "points": [
+  {
+   "q": "Vì sao mê sảng dễ bị bỏ sót trên lâm sàng ở bệnh nhân nội trú?",
+   "a": "Mê sảng là chẩn đoán lâm sàng tại giường có diễn tiến dao động trong nhiều giờ hoặc ngày (nên có thể bị bỏ sót nếu chỉ đánh giá tại một thời điểm duy nhất), và đặc biệt nhóm bệnh nhân thể giảm động trầm lặng thường bị bỏ sót tại các khoa nội và trong ICU."
+  },
+  {
+   "q": "Các yếu tố nguy cơ nội viện chính gây khởi phát mê sảng là gì?",
+   "a": "Bao gồm sử dụng biện pháp cố định cơ học, đặt thông tiểu bàng quang, thiếu ngủ, thiếu hụt giác quan và việc thêm từ ba loại thuốc mới trở lên."
+  },
+  {
+   "q": "Giá trị của điện não đồ (EEG) và chẩn đoán hình ảnh não trong đánh giá mê sảng?",
+   "a": "EEG thường cho thấy sóng chậm đối xứng (dấu hiệu không đặc hiệu ủng hộ rối loạn chức năng não lan tỏa). Nhiều nghiên cứu chứng minh chẩn đoán hình ảnh não ở bệnh nhân mê sảng thường không giúp ích nhiều."
+  },
+  {
+   "q": "Vai trò của các thực hành điều dưỡng chuẩn và bệnh lý nền trong xử trí mê sảng?",
+   "a": "Điều trị các nguyên nhân nền thường giúp mê sảng hồi phục nhanh chóng; đồng thời thực hành điều dưỡng đơn giản như duy trì dinh dưỡng, thể tích dịch thích hợp, xử trí đau, đại tiểu tiện không tự chủ và tổn thương da giúp giảm khó chịu và lú lẫn đi kèm."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Thể lâm sàng nào của mê sảng thường bị bỏ sót và chẩn đoán thiếu nhiều nhất tại các khoa nội và trong ICU?",
+   "o": [
+    "Thể kích động nặng vào ban đêm",
+    "Thể giảm động trầm lặng",
+    "Thể kèm co giật toàn thể",
+    "Thể chỉ có ảo giác thính giác"
+   ],
+   "a": 1,
+   "e": "Những bệnh nhân giảm động trầm lặng thường bị bỏ sót và chẩn đoán thiếu hơn tại các khoa nội và trong ICU.",
+   "ev": "Những bệnh nhân giảm động trầm lặng thường bị bỏ sót và chẩn đoán thiếu hơn tại các khoa nội và trong ICU."
+  },
+  {
+   "q": "Yếu tố nội viện nào sau đây KHÔNG được liệt kê là nguy cơ thúc đẩy mê sảng?",
+   "o": [
+    "Duy trì dinh dưỡng và xử trí đau kịp thời",
+    "Đặt thông tiểu bàng quang",
+    "Thêm từ ba loại thuốc mới trở lên",
+    "Sử dụng biện pháp cố định cơ học"
+   ],
+   "a": 0,
+   "e": "Nguy cơ nội viện gây mê sảng gồm cố định cơ học, đặt thông tiểu, thiếu ngủ, thiếu hụt giác quan và thêm ≥3 thuốc mới; duy trì dinh dưỡng và xử trí đau là biện pháp điều dưỡng chuẩn giúp giảm lú lẫn.",
+   "ev": "Các nguy cơ nội viện đối với mê sảng bao gồm việc sử dụng biện pháp cố định cơ học (physical restraints), đặt thông tiểu bàng quang, thiếu ngủ và thiếu hụt giác quan, và việc thêm từ ba loại thuốc mới trở lên."
+  },
+  {
+   "q": "Hình ảnh điện não đồ (EEG) thường gặp ở bệnh nhân mê sảng là gì?",
+   "o": [
+    "Sóng chậm đối xứng, không đặc hiệu",
+    "Hoạt động nhanh beta lan tỏa đặc hiệu cho mọi nguyên nhân",
+    "Đường điện não đẳng điện",
+    "Ổ gai nhọn khu trú vùng chẩm"
+   ],
+   "a": 0,
+   "e": "EEG thường cho thấy sóng chậm đối xứng, một dấu hiệu không đặc hiệu ủng hộ tình trạng rối loạn chức năng não lan tỏa.",
+   "ev": "Điện não đồ (electroencephalogram — EEG) thường cho thấy sóng chậm đối xứng, một dấu hiệu không đặc hiệu ủng hộ tình trạng rối loạn chức năng não lan tỏa."
+  },
+  {
+   "q": "Về chẩn đoán mê sảng, phát biểu nào sau đây ĐÚNG?",
+   "o": [
+    "Hội chứng hoàng hôn là tiêu chuẩn bắt buộc để chẩn đoán mê sảng",
+    "Mê sảng là chẩn đoán hình ảnh học dựa chủ yếu vào CT/MRI sọ não",
+    "Mê sảng là chẩn đoán lâm sàng chỉ được đưa ra tại giường bệnh và có thể bị bỏ sót nếu khám một lần duy nhất",
+    "Liều thuốc thấp không bao giờ gây mê sảng ở người cao tuổi có sa sút trí tuệ nền"
+   ],
+   "a": 2,
+   "e": "Mê sảng là chẩn đoán lâm sàng tại giường có diễn tiến dao động (hội chứng hoàng hôn điển hình nhưng không bắt buộc), dễ bỏ sót nếu chỉ đánh giá một thời điểm; người sa sút trí tuệ nền có thể mê sảng ở liều thuốc tương đối thấp.",
+   "ev": "Mê sảng là một chẩn đoán lâm sàng chỉ được đưa ra tại giường bệnh."
+  },
+  {
+   "q": "Bệnh nhân mắc bệnh Parkinson điều trị bằng thuốc dopaminergic có thể phát triển trạng thái giống mê sảng với đặc điểm nổi bật nào?",
+   "o": [
+    "Mất cảm giác phân ly nửa thân mình",
+    "Hôn mê sâu kèm mất toàn bộ phản xạ thân não",
+    "Sốt cực cao >41,5°C và ban xuất huyết",
+    "Ảo giác thị giác, dao động và lú lẫn"
+   ],
+   "a": 3,
+   "e": "Sự gia tăng dopamine có thể dẫn đến mê sảng; bệnh nhân Parkinson dùng thuốc dopaminergic có thể xuất hiện trạng thái giống mê sảng với ảo giác thị giác, dao động và lú lẫn.",
+   "ev": "Ví dụ, sự gia tăng dopamine có thể dẫn đến mê sảng, và bệnh nhân mắc bệnh Parkinson được điều trị bằng các thuốc dopaminergic có thể phát triển một trạng thái giống mê sảng với các đặc điểm ảo giác thị giác, dao động và lú lẫn."
+  }
+ ],
+ "imgq": []
+}

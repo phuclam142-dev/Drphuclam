@@ -1,0 +1,94 @@
+{
+ "ch": 297,
+ "section": 7,
+ "title_vi": "Các thủ thuật chẩn đoán trong bệnh lý hô hấp",
+ "title_en": "Diagnostic Procedures in Respiratory Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm được ưu điểm của lấy mẫu nội soi phế quản so với đờm khạc thông thường.",
+  "Hiểu độ nhạy của siêu âm nội soi phế quản chọc hút kim nhỏ (EBUS-TBNA) trong ác tính biểu mô và u lympho."
+ ],
+ "read": [
+  {
+   "t": "Các thủ thuật chẩn đoán hô hấp bao gồm từ lấy mẫu qua nội soi phế quản, chọc dò màng phổi, sinh thiết màng phổi kín đến chẩn đoán hình ảnh (CT, PET, siêu âm Doppler)."
+  },
+  {
+   "t": "Lấy mẫu qua nội soi tránh nhiễm bẩn nước bọt và tiếp cận đúng thùy/phân thùy đích. EBUS-TBNA có độ nhạy ~90% đối với khối u ác tính biểu mô và ~70% đối với u lympho."
+  }
+ ],
+ "points": [
+  {
+   "q": "Độ nhạy của EBUS-TBNA đối với khối u ác tính biểu mô và u lympho là bao nhiêu?",
+   "a": "~90% đối với khối u ác tính biểu mô và ~70% đối với u lympho (cao hơn ở u lympho tái phát so với mới mắc)."
+  },
+  {
+   "q": "Ưu điểm của lấy bệnh phẩm hô hấp qua nội soi so với mẫu đờm khạc?",
+   "a": "Tránh nhiễm bẩn nước bọt và cho phép lấy mẫu chọn lọc tại một thùy hoặc phân thùy phổi cụ thể."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Độ nhạy của chọc hút xuyên thành phế quản dưới hướng dẫn siêu âm nội soi (EBUS-TBNA) đối với các khối u ác tính biểu mô đạt khoảng bao nhiêu?",
+   "o": [
+    "~10%",
+    "~25%",
+    "~45%",
+    "~90%"
+   ],
+   "a": 3,
+   "e": "EBUS-TBNA có độ nhạy ~90% đối với các khối u ác tính biểu mô và ~70% đối với u lympho.",
+   "ev": "EBUS-TBNA có độ nhạy ~90% đối với các khối u ác tính biểu mô và ~70% đối với u lympho"
+  },
+  {
+   "q": "Độ nhạy của EBUS-TBNA trong chẩn đoán u lympho là khoảng bao nhiêu và khác nhau thế nào giữa thể mới mắc với tái phát?",
+   "o": [
+    "~99%, cao hơn ở u lympho mới mắc",
+    "~70%, cao hơn ở u lympho tái phát so với mới mắc",
+    "~15%, chỉ dùng cho u lành tính",
+    "~50%, không phụ thuộc giai đoạn"
+   ],
+   "a": 1,
+   "e": "EBUS-TBNA đạt độ nhạy ~70% với u lympho và nhạy hơn trong phát hiện u lympho tái phát so với mới mắc.",
+   "ev": "~70% đối với u lympho (cao hơn trong việc phát hiện các trường hợp u lympho tái phát so với u lympho mới mắc)."
+  },
+  {
+   "q": "Lợi thế chính của việc lấy mẫu bệnh phẩm đường hô hấp dưới qua nội soi phế quản so với lấy đờm thông thường là gì?",
+   "o": [
+    "Tránh nhiễm bẩn nước bọt và lấy được mẫu ở thùy/phân thùy phổi cụ thể",
+    "Không cần chuẩn bị bệnh nhân",
+    "Luôn rẻ hơn xét nghiệm máu",
+    "Chỉ phát hiện được virus đường ruột"
+   ],
+   "a": 0,
+   "e": "Lấy mẫu nội soi tránh nhiễm bẩn nước bọt, hữu ích khi không khạc được đờm hoặc cần định khu thùy phổi tổn thương.",
+   "ev": "Phương pháp này tránh được nguy cơ nhiễm bẩn nước bọt, điều có thể thấy trong mẫu đờm, và đặc biệt hữu ích khi không thể lấy được đờm hoặc khi muốn lấy mẫu của một thùy hoặc phân thùy phổi cụ thể."
+  },
+  {
+   "q": "Phương thức chẩn đoán hình ảnh nào được ghi nhận có độ nhạy, độ đặc hiệu cao cùng tỷ lệ biến chứng thấp trong đánh giá mạch máu/huyết khối lồng ngực hoặc hướng dẫn thủ thuật?",
+   "o": [
+    "Nội soi dạ dày ống mềm",
+    "Chụp X-quang bụng không chuẩn bị",
+    "Siêu âm Doppler màu",
+    "Đo điện não đồ"
+   ],
+   "a": 2,
+   "e": "Chẩn đoán hình ảnh bằng siêu âm Doppler màu chứng minh độ nhạy, độ đặc hiệu cao và tỷ lệ biến chứng thấp.",
+   "ev": "Chẩn đoán hình ảnh bằng siêu âm Doppler màu đã được chứng minh là có độ nhạy và độ đặc hiệu cao cùng tỷ lệ biến chứng thấp"
+  },
+  {
+   "q": "Trong bệnh lý màng phổi, thủ thuật lấy dịch chẩn đoán cơ bản đầu tiên thường được chỉ định là gì?",
+   "o": [
+    "Chọc dò màng phổi (Thoracentesis)",
+    "Mở ngực thám sát ngay lập tức",
+    "Cắt thùy phổi",
+    "Ghép phổi"
+   ],
+   "a": 0,
+   "e": "Chọc dò màng phổi (Thoracentesis) là thủ thuật nền tảng để phân tích dịch màng phổi.",
+   "ev": "CHỌC DÒ MÀNG PHỔI (THORACENTESIS)"
+  }
+ ],
+ "imgq": []
+}

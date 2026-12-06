@@ -1,0 +1,105 @@
+{
+ "ch": 473,
+ "section": 15,
+ "title_vi": "Tác động sức khỏe của biến đổi khí hậu",
+ "title_en": "Health Effects of Climate Change",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân tích cơ chế biến đổi khí hậu và ô nhiễm không khí (đặc biệt hạt bụi mịn PM2.5) tác động lên bệnh tim mạch, hô hấp và chuyển hóa.",
+  "Nêu sự gia tăng nguy cơ tử vong từ nhà máy điện đốt than so với các nguồn PM2.5 khác.",
+  "Nhận diện tác động bất bình đẳng lên sức khỏe bà mẹ và an ninh lương thực."
+ ],
+ "read": [
+  {
+   "t": "Khí nhà kính, biến đổi khí hậu và ô nhiễm không khí"
+  },
+  {
+   "t": "Tác động của PM2.5 lên bệnh tim mạch và hô hấp"
+  },
+  {
+   "t": "An ninh lương thực, tài nguyên đại dương và tiêu chảy"
+  },
+  {
+   "t": "Các giải pháp giảm thiểu và thích ứng"
+  }
+ ],
+ "points": [
+  {
+   "q": "Yếu tố nguy cơ môi trường quan trọng nhất đối với bệnh tim mạch và chuyển hóa?",
+   "a": "Nồng độ bụi mịn PM2.5 — yếu tố nguy cơ môi trường hàng đầu đối với nhồi máu cơ tim, đột quỵ, suy tim, tăng huyết áp, đái tháo đường, loạn nhịp tim và VTE."
+  },
+  {
+   "q": "Nguy cơ tử vong từ ô nhiễm không khí của nhà máy điện đốt than so với các nguồn PM2.5 khác?",
+   "a": "Liên quan đến việc tăng gấp đôi nguy cơ tử vong khi so sánh với các nguồn phát thải PM2.5 khác."
+  },
+  {
+   "q": "Tác động của phơi nhiễm PM2.5 dài hạn lên nguy cơ biến cố?",
+   "a": "Phơi nhiễm dài hạn làm khuếch đại nguy cơ (~10%) do làm trầm trọng thêm các bệnh mạn tính như tăng huyết áp và đái tháo đường."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo Chương 473, yếu tố nguy cơ môi trường quan trọng nhất đối với nhồi máu cơ tim, bệnh mạch máu não, suy tim, tăng huyết áp, đái tháo đường, loạn nhịp tim và thuyên tắc huyết khối tĩnh mạch là gì?",
+   "o": [
+    "Nồng độ hạt bụi mịn PM2.5",
+    "Tiếng ồn giao thông ban đêm",
+    "Ánh sáng xanh từ màn hình",
+    "Độ ẩm không khí thấp đơn thuần"
+   ],
+   "a": 0,
+   "e": "Nồng độ PM2.5 là yếu tố nguy cơ môi trường quan trọng nhất cho hàng loạt bệnh tim mạch và chuyển hóa.",
+   "ev": "Nồng độ PM2.5 là yếu tố nguy cơ môi trường quan trọng nhất đối với nhồi máu cơ tim, bệnh mạch máu não, suy tim, tăng huyết áp, đái tháo đường, rối loạn nhịp tim và thuyên tắc huyết khối tĩnh mạch."
+  },
+  {
+   "q": "Ô nhiễm không khí từ các nhà máy điện đốt than khác biệt thế nào so với các nguồn phát thải PM2.5 khác về nguy cơ tử vong?",
+   "o": [
+    "Giảm 50% nguy cơ tử vong",
+    "Hoàn toàn vô hại đối với tim mạch",
+    "Liên quan đến việc tăng gấp đôi nguy cơ tử vong so với các nguồn PM2.5 khác",
+    "Chỉ ảnh hưởng đến hệ tiêu hóa"
+   ],
+   "a": 2,
+   "e": "Phát thải từ nhiệt điện than liên quan đến nguy cơ tử vong cao gấp đôi so với các nguồn PM2.5 khác.",
+   "ev": "ô nhiễm không khí từ các nhà máy điện đốt than có liên quan đến việc tăng gấp đôi nguy cơ tử vong khi so sánh với các nguồn phát thải PM2.5 khác."
+  },
+  {
+   "q": "Phơi nhiễm dài hạn với bụi mịn PM2.5 làm khuếch đại nguy cơ tim mạch thêm khoảng bao nhiêu phần trăm thông qua việc làm nặng các bệnh mạn tính (tăng huyết áp, đái tháo đường)?",
+   "o": [
+    "~0,1%",
+    "~10%",
+    "~90%",
+    "Không có tác động dài hạn"
+   ],
+   "a": 1,
+   "e": "Phơi nhiễm dài hạn khuếch đại nguy cơ ~10% một phần do làm nặng các bệnh mạn tính nền.",
+   "ev": "Phơi nhiễm dài hạn hơn mang lại nguy cơ được khuếch đại (~10%), một phần là do sự trầm trọng thêm của các tình trạng bệnh lý mạn tính"
+  },
+  {
+   "q": "Biến chứng tim mạch của biến đổi khí hậu có đặc điểm cơ chế nào so với bệnh lý hô hấp nhạy cảm với khí hậu?",
+   "o": [
+    "Không liên quan đến nhiệt độ hay không khí",
+    "Hoàn toàn độc lập không liên quan",
+    "Chỉ xảy ra ở trẻ sơ sinh",
+    "Chia sẻ các cơ chế sinh lý bệnh tương tự (viêm hệ thống, stress oxy hóa do PM2.5 và nhiệt độ cực đoan)"
+   ],
+   "a": 3,
+   "e": "Biến chứng tim mạch và hô hấp do biến đổi khí hậu có chung các cơ chế trung gian liên quan đến PM2.5 và stress nhiệt.",
+   "ev": "Các biến chứng tim mạch (cardiovascular - CV) của biến đổi khí hậu có chung các cơ chế tương tự với bệnh lý hô hấp nhạy cảm với khí hậu."
+  },
+  {
+   "q": "Nhóm đối tượng nào phải gánh chịu không cân xứng các nguy cơ sức khỏe thai sản liên quan đến biến đổi khí hậu tại Hoa Kỳ được nêu trong Chương 473?",
+   "o": [
+    "Các bà mẹ da đen",
+    "Nam giới trẻ khỏe mạnh",
+    "Chỉ người sống ở vùng núi cao",
+    "Không có sự khác biệt giữa các nhóm"
+   ],
+   "a": 0,
+   "e": "Các nguy cơ bất lợi thai sản do phơi nhiễm nhiệt và ô nhiễm không khí tác động không cân xứng lên các bà mẹ da đen.",
+   "ev": "Những nguy cơ này do các bà mẹ da đen gánh chịu một cách không"
+  }
+ ],
+ "imgq": []
+}

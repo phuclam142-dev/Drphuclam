@@ -1,0 +1,102 @@
+{
+ "ch": 426,
+ "section": 12,
+ "title_vi": "Bệnh ứ sắt",
+ "title_en": "Hemochromatosis",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày đặc điểm di truyền, dịch tễ của đột biến gây bệnh ứ sắt ở người gốc Bắc Âu so với quần thể Địa Trung Hải và vị trí lắng đọng sắt giai đoạn tiến triển.",
+  "Áp dụng ngưỡng độ bão hòa transferrin huyết thanh lúc đói >45% trong sàng lọc và xác định nguyên tắc điều trị bệnh ứ sắt."
+ ],
+ "read": [
+  {
+   "t": "Bệnh ứ sắt (hemochromatosis) là rối loạn chuyển hóa sắt di truyền tương đối phổ biến, lưu hành nhiều hơn ở người gốc châu Âu, liên quan đến rối loạn điều hòa hepcidin và tích trữ sắt không đồng nhất về di truyền. Đột biến đồng hợp tử gây quá tải sắt chiếm 80–90% trường hợp ở người gốc Bắc Âu (xác định ở 85–90% bệnh nhân gốc Bắc Âu nhưng chỉ 60% ở quần thể Địa Trung Hải)."
+  },
+  {
+   "t": "Ở giai đoạn tiến triển, cơ thể có thể chứa 20 g sắt trở lên lắng đọng chủ yếu ở tế bào nhu mô gan, tụy và tim; bệnh khớp gặp ở 25–50% bệnh nhân có triệu chứng và tổn thương tim có thể bị chẩn đoán nhầm là bệnh cơ tim vô căn. Độ bão hòa transferrin lúc đói >45% gợi ý tình trạng đồng hợp tử; điều trị gồm loại bỏ sắt dư thừa và nâng đỡ cơ quan tổn thương."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tần suất đột biến đồng hợp tử gây bệnh ứ sắt khác nhau thế nào giữa quần thể Bắc Âu và Địa Trung Hải?",
+   "a": "Người đồng hợp tử đột biến chiếm 80–90% (xác định ở 85–90%) trường hợp bệnh ứ sắt di truyền ở người gốc Bắc Âu, nhưng chỉ được tìm thấy ở 60% các trường hợp thuộc quần thể Địa Trung Hải."
+  },
+  {
+   "q": "Ở giai đoạn tiến triển, lượng sắt tích trữ trong cơ thể đạt mức nào và lắng đọng ở đâu?",
+   "a": "Cơ thể có thể chứa 20 g sắt trở lên, chủ yếu lắng đọng trong các tế bào nhu mô của gan, tụy và tim."
+  },
+  {
+   "q": "Ngưỡng độ bão hòa transferrin huyết thanh lúc đói nào gợi ý tình trạng đồng hợp tử đối với bệnh ứ sắt?",
+   "a": "Ở người bình thường khỏe mạnh, độ bão hòa transferrin huyết thanh lúc đói >45% là bất thường và gợi ý tình trạng đồng hợp tử đối với bệnh ứ sắt."
+  },
+  {
+   "q": "Tỷ lệ bệnh khớp, nguy cơ chẩn đoán nhầm tim mạch và nguyên tắc điều trị bệnh ứ sắt là gì?",
+   "a": "Bệnh khớp phát triển ở 25–50% bệnh nhân có triệu chứng, và bệnh lý tim có thể bị chẩn đoán nhầm là bệnh cơ tim vô căn. Điều trị gồm loại bỏ lượng sắt dư thừa và điều trị nâng đỡ các cơ quan bị tổn thương."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ở người bình thường khỏe mạnh, giá trị độ bão hòa transferrin huyết thanh lúc đói nào sau đây được coi là bất thường và gợi ý tình trạng đồng hợp tử đối với bệnh ứ sắt?",
+   "o": [
+    ">45%",
+    ">35%",
+    ">25%",
+    ">75%"
+   ],
+   "a": 0,
+   "e": "Ở người bình thường khỏe mạnh, độ bão hòa transferrin huyết thanh lúc đói >45% là bất thường và gợi ý tình trạng đồng hợp tử đối với bệnh ứ sắt.",
+   "ev": "Ở những người bình thường khỏe mạnh, độ bão hòa transferrin huyết thanh lúc đói >45% là bất thường và gợi ý tình trạng đồng hợp tử đối với bệnh ứ sắt."
+  },
+  {
+   "q": "Trong bệnh ứ sắt giai đoạn tiến triển, lượng sắt trong cơ thể có thể lên tới bao nhiêu và lắng đọng chủ yếu ở tế bào nhu mô của những cơ quan nào?",
+   "o": [
+    "20 g trở lên; lắng đọng chủ yếu ở gan, tụy và tim",
+    "5 g trở lên; lắng đọng ở lách, hạch bạch huyết và da",
+    "50 g trở lên; lắng đọng chủ yếu ở phổi và thận",
+    "10 g trở lên; lắng đọng chủ yếu ở tủy xương và tuyến giáp"
+   ],
+   "a": 0,
+   "e": "Ở giai đoạn bệnh tiến triển, cơ thể có thể chứa 20 g sắt trở lên, chủ yếu lắng đọng trong các tế bào nhu mô của gan, tụy và tim.",
+   "ev": "Ở giai đoạn bệnh tiến triển, cơ thể có thể chứa 20 g sắt trở lên, chủ yếu lắng đọng trong các tế bào nhu mô của gan, tụy và tim."
+  },
+  {
+   "q": "Đột biến liên quan đến bệnh ứ sắt di truyền được tìm thấy ở tỷ lệ khoảng bao nhiêu trong các quần thể Địa Trung Hải so với Bắc Âu?",
+   "o": [
+    "95% ở Địa Trung Hải so với 40% ở Bắc Âu",
+    "60% ở Địa Trung Hải so với 85–90% ở Bắc Âu",
+    "15% ở Địa Trung Hải so với 50% ở Bắc Âu",
+    "85–90% ở cả hai quần thể"
+   ],
+   "a": 1,
+   "e": "Đột biến này được xác định ở 85–90% bệnh nhân gốc Bắc Âu nhưng chỉ tìm thấy ở 60% các trường hợp thuộc các quần thể Địa Trung Hải.",
+   "ev": "Đột biến này đã được xác định ở 85–90% bệnh nhân mắc bệnh ứ sắt di truyền trong các quần thể gốc Bắc Âu nhưng chỉ được tìm thấy ở 60% các trường hợp thuộc các quần thể Địa Trung Hải."
+  },
+  {
+   "q": "Biểu hiện bệnh khớp phát triển ở khoảng bao nhiêu phần trăm bệnh nhân bệnh ứ sắt có triệu chứng?",
+   "o": [
+    "5–10%",
+    "70–85%",
+    "25–50%",
+    "95–100%"
+   ],
+   "a": 2,
+   "e": "Bệnh khớp phát triển ở 25–50% bệnh nhân có triệu chứng.",
+   "ev": "Bệnh khớp phát triển ở 25–50% bệnh nhân có triệu chứng."
+  },
+  {
+   "q": "Khi không có các biểu hiện lâm sàng rõ rệt khác, tổn thương tim do bệnh ứ sắt có thể dễ bị chẩn đoán nhầm thành tình trạng nào?",
+   "o": [
+    "Tăng áp phổi nguyên phát",
+    "Viêm màng ngoài tim co thắt do lao",
+    "Hẹp van động mạch chủ bẩm sinh",
+    "Bệnh cơ tim vô căn"
+   ],
+   "a": 3,
+   "e": "Tình trạng này có thể bị chẩn đoán nhầm là bệnh cơ tim vô căn nếu không có các biểu hiện rõ rệt khác.",
+   "ev": "Tình trạng này có thể bị chẩn đoán nhầm là bệnh cơ tim vô căn nếu không có các biểu hiện rõ rệt khác."
+  }
+ ],
+ "imgq": []
+}

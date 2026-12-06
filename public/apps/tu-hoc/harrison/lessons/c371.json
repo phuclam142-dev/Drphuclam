@@ -1,0 +1,102 @@
+{
+ "ch": 371,
+ "section": 11,
+ "title_vi": "Sốt thấp khớp cấp",
+ "title_en": "Acute Rheumatic Fever",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Trình bày cơ chế phát sinh sốt thấp khớp cấp (ARF) sau nhiễm liên cầu khuẩn nhóm A, thời kỳ tiềm tàng điển hình và tỷ lệ tiến triển thành bệnh tim do thấp (RHD).",
+  "Nêu các lưu ý quan trọng trong chẩn đoán RHD (hẹp van động mạch chủ do thấp) và điều kiện xem đau đa khớp là một biểu hiện chính."
+ ],
+ "read": [
+  {
+   "t": "Sốt thấp khớp cấp (ARF) là một bệnh lý đa cơ quan phát sinh từ phản ứng tự miễn đối với nhiễm liên cầu khuẩn nhóm A (group A Streptococcus). Có một thời kỳ tiềm tàng kéo dài khoảng 3 tuần (dao động 1–5 tuần) giữa đợt nhiễm liên cầu khuẩn nhóm A khởi phát và thời điểm xuất hiện các đặc điểm lâm sàng của ARF. Mặc dù nhiều cơ quan có thể bị ảnh hưởng, hầu như tất cả các biểu hiện của ARF đều thoái lui hoàn toàn, ngoại trừ tổn thương tim."
+  },
+  {
+   "t": "Lên đến 75% bệnh nhân ARF tiến triển thành bệnh tim do thấp (RHD). Tại các nước thu nhập thấp và trung bình (LMIC), RHD là nguyên nhân phổ biến nhất gây bệnh tim mắc phải ở trẻ em và cũng là nguyên nhân chính gây tử vong, bệnh tật ở người trưởng thành. Về mặt chẩn đoán lâm sàng, đau đa khớp chỉ nên được xem là một biểu hiện chính ở các quần thể nguy cơ trung bình đến cao sau khi đã loại trừ các nguyên nhân khác; đồng thời, chẩn đoán hẹp van động mạch chủ do thấp đòi hỏi phải loại trừ van động mạch chủ hai lá van và hẹp van động mạch chủ do thoái hóa vôi hóa."
+  }
+ ],
+ "points": [
+  {
+   "q": "Thời kỳ tiềm tàng điển hình từ khi nhiễm liên cầu khuẩn nhóm A đến khi khởi phát ARF là bao lâu?",
+   "a": "Khoảng ~3 tuần (dao động từ 1–5 tuần)."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân ARF tiến triển thành bệnh tim do thấp (RHD) và gánh nặng dịch tễ của RHD là gì?",
+   "a": "Lên đến 75% bệnh nhân ARF tiến triển thành RHD; RHD là nguyên nhân phổ biến nhất của bệnh tim mắc phải ở trẻ em tại các LMIC và là nguyên nhân chính gây tử vong, bệnh tật ở người trưởng thành."
+  },
+  {
+   "q": "Chẩn đoán hẹp van động mạch chủ do thấp đòi hỏi phải loại trừ những nguyên nhân nào?",
+   "a": "Phải loại trừ các nguyên nhân khác, bao gồm van động mạch chủ hai lá van và hẹp van động mạch chủ do thoái hóa vôi hóa."
+  },
+  {
+   "q": "Khi nào đau đa khớp được coi là một biểu hiện chính của ARF?",
+   "a": "Chỉ ở các quần thể nguy cơ trung bình đến cao sau khi đã loại trừ các nguyên nhân khác."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khoảng thời gian tiềm tàng điển hình giữa đợt nhiễm liên cầu khuẩn nhóm A khởi phát và sự xuất hiện các triệu chứng lâm sàng của sốt thấp khớp cấp (ARF) là bao lâu?",
+   "o": [
+    "6–12 tháng",
+    "24–48 giờ",
+    "Khoảng ~3 tuần (1–5 tuần)",
+    "5–14 năm"
+   ],
+   "a": 2,
+   "e": "ARF khởi phát sau đợt nhiễm liên cầu khuẩn nhóm A với thời kỳ tiềm tàng khoảng ~3 tuần (1–5 tuần).",
+   "ev": "Có một thời kỳ tiềm tàng khoảng ~3 tuần (1–5 tuần) (~3 weeks [1–5 weeks]) giữa đợt nhiễm liên cầu khuẩn nhóm A khởi phát và sự xuất hiện các đặc điểm lâm sàng của ARF."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân sốt thấp khớp cấp (ARF) có thể tiến triển thành bệnh tim do thấp (RHD) lên đến bao nhiêu phần trăm?",
+   "o": [
+    "Lên đến 75%",
+    "Khoảng 1–5%",
+    "Khoảng 10–15%",
+    "Khoảng 20%"
+   ],
+   "a": 0,
+   "e": "Tổn thương tim là di chứng lâu dài lớn nhất của ARF, với tỷ lệ tiến triển thành RHD lên đến 75%.",
+   "ev": "TỔN THƯƠNG TIM (HEART INVOLVEMENT) Lên đến 75% bệnh nhân ARF tiến triển thành RHD."
+  },
+  {
+   "q": "Nhận định nào sau đây đúng về dịch tễ và diễn tiến của ARF/RHD?",
+   "o": [
+    "RHD chỉ gặp ở người cao tuổi tại các nước phát triển và hiếm khi gây tử vong",
+    "Viêm khớp trong ARF luôn gây bào mòn sụn khớp và dính khớp vĩnh viễn",
+    "ARF phát sinh do phản ứng tự miễn sau nhiễm virus gây suy giảm miễn dịch",
+    "Hầu như mọi biểu hiện của ARF đều thoái lui hoàn toàn ngoại trừ tim; RHD là nguyên nhân phổ biến nhất gây bệnh tim mắc phải ở trẻ em tại các LMIC"
+   ],
+   "a": 3,
+   "e": "ARF do phản ứng tự miễn đối với liên cầu khuẩn nhóm A; hầu hết biểu hiện tự hồi phục trừ tổn thương tim (RHD), vốn là nguyên nhân hàng đầu gây bệnh tim mắc phải ở trẻ em tại LMIC.",
+   "ev": "RHD là nguyên nhân phổ biến nhất của bệnh tim mắc phải ở trẻ em tại các LMIC và cũng là nguyên nhân chính gây tử vong và bệnh tật ở người trưởng thành."
+  },
+  {
+   "q": "Để chẩn đoán hẹp van động mạch chủ do thấp, bác sĩ bắt buộc phải loại trừ các nguyên nhân nào sau đây?",
+   "o": [
+    "Van động mạch chủ hai lá van và hẹp van động mạch chủ do thoái hóa vôi hóa",
+    "Hở van ba lá cơ năng và tăng áp động mạch phổi tiên phát",
+    "Viêm màng ngoài tim co thắt và bệnh cơ tim phì đại",
+    "Hội chứng kháng phospholipid và viêm mạch máu lớn"
+   ],
+   "a": 0,
+   "e": "Chẩn đoán hẹp van động mạch chủ do thấp đòi hỏi loại trừ các nguyên nhân thường gặp khác như van động mạch chủ hai lá van và hẹp van động mạch chủ do thoái hóa vôi hóa.",
+   "ev": "Chẩn đoán hẹp van động mạch chủ do thấp đòi hỏi phải loại trừ các nguyên nhân khác, bao gồm van động mạch chủ hai lá van và hẹp van động mạch chủ do thoái hóa vôi hóa."
+  },
+  {
+   "q": "Trong tiêu chuẩn chẩn đoán ARF, điều kiện nào áp dụng cho triệu chứng đau đa khớp (polyarthralgia) để được coi là một biểu hiện chính?",
+   "o": [
+    "Được coi là biểu hiện chính ở mọi quần thể nguy cơ thấp mà không cần chẩn đoán loại trừ",
+    "Chỉ áp dụng ở các quần thể nguy cơ trung bình đến cao sau khi đã loại trừ các nguyên nhân khác",
+    "Chỉ được tính khi có bằng chứng bào mòn khớp trên phim X-quang",
+    "Chỉ được tính nếu kèm theo kháng thể anti-Sm dương tính"
+   ],
+   "a": 1,
+   "e": "Đau đa khớp chỉ nên được xem là một biểu hiện chính ở các quần thể nguy cơ trung bình đến cao sau khi đã loại trừ các nguyên nhân khác.",
+   "ev": "^c Đau đa khớp chỉ nên được coi là một biểu hiện chính ở các quần thể nguy cơ trung bình đến cao sau khi đã loại trừ các nguyên nhân khác."
+  }
+ ],
+ "imgq": []
+}

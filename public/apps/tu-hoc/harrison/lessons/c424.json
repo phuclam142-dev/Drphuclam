@@ -1,0 +1,102 @@
+{
+ "ch": 424,
+ "section": 12,
+ "title_vi": "Bệnh Paget và các loạn sản xương khác",
+ "title_en": "Paget’s Disease and Other Dysplasias of Bone",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Mô tả cơ chế bệnh sinh tăng hoạt hủy cốt bào, xu hướng dịch tễ và nguyên tắc chẩn đoán bệnh Paget xương.",
+  "Nắm vững biến chứng do bất động, phác đồ truyền tĩnh mạch 5 mg điều trị và các biến chứng nặng của loạn sản xương."
+ ],
+ "read": [
+  {
+   "t": "Bệnh Paget là rối loạn tái cấu trúc xương khu trú ảnh hưởng đến các vùng lan rộng không liên tục của bộ xương, khởi đầu bởi sự tiêu xương với các hủy cốt bào hoạt động quá mức làm tăng gấp 7 lần diện tích bề mặt tiêu xương và tốc độ xói mòn đạt 9 μg/ngày (bình thường 1 μg/ngày). Hiện nay tỷ lệ hiện mắc và mức độ nặng đang giảm dần trong khi tuổi chẩn đoán tăng lên; bệnh thường được chẩn đoán dựa trên bất thường X-quang và sinh hóa (như phosphatase kiềm - ALP)."
+  },
+  {
+   "t": "Bất động ở bệnh nhân Paget hoạt động hiếm khi có thể gây tăng canxi máu, tăng canxi niệu và tăng nguy cơ sỏi thận. Trong điều trị, thuốc được dùng với liều 5 mg truyền tĩnh mạch trong 20 phút (truyền chậm hơn ở người cao tuổi hoặc suy thận nhẹ); cần chú ý các loạn sản xương có thể gây biến chứng nặng như mất thị lực, điếc, chậm phát triển tâm thần vận động và viêm tủy xương hàm dưới."
+  }
+ ],
+ "points": [
+  {
+   "q": "Đặc điểm tế bào học của quá trình tiêu xương trong bệnh Paget là gì?",
+   "a": "Các hủy cốt bào hoạt động quá mức có thể tạo ra sự gia tăng gấp 7 lần diện tích bề mặt tiêu xương với tốc độ xói mòn là 9 μg/ngày (so với bình thường là 1 μg/ngày)."
+  },
+  {
+   "q": "Bệnh Paget xương thường được chẩn đoán dựa trên cơ sở nào và xu hướng dịch tễ hiện nay ra sao?",
+   "a": "Bệnh thường được chẩn đoán dựa trên các bất thường về X-quang và sinh hóa. Tỷ lệ hiện mắc và mức độ nghiêm trọng đang giảm dần, còn độ tuổi khi chẩn đoán đang tăng lên."
+  },
+  {
+   "q": "Biến chứng chuyển hóa nào có thể xảy ra khi bệnh nhân mắc bệnh Paget hoạt động bị bất động?",
+   "a": "Tình trạng bất động ở bệnh nhân Paget hoạt động hiếm khi có thể gây tăng canxi máu và tăng canxi niệu, đồng thời làm tăng nguy cơ sỏi thận."
+  },
+  {
+   "q": "Lưu ý về liều dùng truyền tĩnh mạch 5 mg và các biến chứng nặng trong loạn sản xương là gì?",
+   "a": "Thuốc được dùng với liều 5 mg truyền tĩnh mạch trong 20 phút (truyền chậm hơn cho người cao tuổi hoặc suy thận nhẹ). Các biến chứng nặng có thể gặp kèm gãy xương gồm mất thị lực, điếc, chậm phát triển tâm thần vận động và viêm tủy xương hàm dưới."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong bệnh Paget xương, các hủy cốt bào hoạt động quá mức tạo ra mức tăng diện tích bề mặt tiêu xương và tốc độ xói mòn như thế nào?",
+   "o": [
+    "Tăng gấp 2 lần diện tích bề mặt, tốc độ xói mòn 3 μg/ngày",
+    "Tăng gấp 7 lần diện tích bề mặt, tốc độ xói mòn 9 μg/ngày (bình thường 1 μg/ngày)",
+    "Tăng gấp 10 lần diện tích bề mặt, tốc độ xói mòn 20 μg/ngày",
+    "Không thay đổi diện tích bề mặt tiêu xương"
+   ],
+   "a": 1,
+   "e": "Hủy cốt bào hoạt động quá mức tạo ra sự gia tăng gấp 7 lần diện tích bề mặt tiêu xương và tốc độ xói mòn 9 μg/ngày (bình thường 1 μg/ngày).",
+   "ev": "Các hủy cốt bào hoạt động quá mức có thể tạo ra sự gia tăng gấp 7 lần diện tích bề mặt tiêu xương và tốc độ xói mòn là 9 μg/ngày (bình thường là 1 μg/ngày)."
+  },
+  {
+   "q": "Bệnh Paget xương thường được chẩn đoán chủ yếu dựa trên phương pháp nào?",
+   "o": [
+    "Sinh thiết tủy xương bắt buộc ở mọi trường hợp",
+    "Giải trình tự toàn bộ hệ gen",
+    "Đo điện cơ và tốc độ dẫn truyền thần kinh",
+    "Các bất thường về X-quang và sinh hóa"
+   ],
+   "a": 3,
+   "e": "Bệnh Paget thường được chẩn đoán dựa trên các bất thường về X-quang và sinh hóa.",
+   "ev": "Bệnh Paget thường được chẩn đoán dựa trên các bất thường về X-quang và sinh hóa."
+  },
+  {
+   "q": "Tình trạng bất động ở một bệnh nhân mắc bệnh Paget hoạt động có thể dẫn đến biến chứng nào sau đây?",
+   "o": [
+    "Tăng canxi máu, tăng canxi niệu và tăng nguy cơ sỏi thận",
+    "Hạ canxi máu nặng và co giật",
+    "Tăng phosphat máu và hạ canxi niệu",
+    "Nhiễm toan lactic cấp tính"
+   ],
+   "a": 0,
+   "e": "Bất động ở bệnh nhân mắc bệnh Paget hoạt động hiếm khi có thể gây tăng canxi máu, tăng canxi niệu và tăng nguy cơ sỏi thận.",
+   "ev": "Tình trạng bất động ở một bệnh nhân mắc bệnh Paget hoạt động hiếm khi có thể gây tăng canxi máu và tăng canxi niệu, đồng thời làm tăng nguy cơ sỏi thận."
+  },
+  {
+   "q": "Phác đồ truyền tĩnh mạch 5 mg trong điều trị bệnh lý xương được khuyến cáo điều chỉnh ra sao ở người cao tuổi hoặc suy giảm chức năng thận nhẹ?",
+   "o": [
+    "Dùng tốc độ truyền chậm hơn so với mức chuẩn 20 phút",
+    "Tăng tốc độ truyền nhanh hơn 10 phút",
+    "Tăng gấp đôi liều lên 10 mg",
+    "Chuyển sang tiêm bắp liều duy nhất"
+   ],
+   "a": 0,
+   "e": "Thuốc dùng liều 5 mg truyền tĩnh mạch trong 20 phút, nhưng tốc độ truyền chậm hơn được khuyến cáo cho người cao tuổi hoặc suy giảm chức năng thận nhẹ.",
+   "ev": "Thuốc được dùng với liều 5 mg dưới dạng truyền tĩnh mạch trong 20 phút, mặc dù tốc độ truyền chậm hơn được khuyến cáo cho người cao tuổi hoặc những người có suy giảm chức năng thận nhẹ."
+  },
+  {
+   "q": "Xu hướng dịch tễ học hiện nay của bệnh Paget xương được ghi nhận như thế nào?",
+   "o": [
+    "Mức độ nghiêm trọng tăng gấp đôi trong thập kỷ qua",
+    "Tỷ lệ hiện mắc tăng nhanh ở người trẻ dưới 20 tuổi",
+    "Tỷ lệ hiện mắc và mức độ nghiêm trọng đang giảm dần, tuổi chẩn đoán đang tăng lên",
+    "Không có bất kỳ sự thay đổi nào về tỷ lệ mắc hay độ tuổi"
+   ],
+   "a": 2,
+   "e": "Tỷ lệ hiện mắc và mức độ nghiêm trọng của bệnh Paget đang giảm dần, và độ tuổi khi chẩn đoán đang tăng lên.",
+   "ev": "Vì những lý do chưa rõ ràng, tỷ lệ hiện mắc và mức độ nghiêm trọng của bệnh Paget đang giảm dần, và độ tuổi khi chẩn đoán đang tăng lên."
+  }
+ ],
+ "imgq": []
+}

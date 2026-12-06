@@ -1,0 +1,102 @@
+{
+ "ch": 358,
+ "section": 10,
+ "title_vi": "Tiếp cận bệnh nhân có bệnh lý tụy",
+ "title_en": "Approach to the Patient with Pancreatic Disease",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nắm vững hạn chế của xét nghiệm amylase/lipase trong suy thận và viêm tụy mạn, cũng như vai trò của nghiệm pháp kích thích secretin.",
+  "Phân biệt các phương thức hình ảnh tụy (EUS + FNA/B, sMRCP/MRCP) và đặc điểm mô học của các tổn thương nang tụy tiền ung thư (IPMN, MCN)."
+ ],
+ "read": [
+  {
+   "t": "Trong khoảng 30% ca viêm tụy cấp và 25–40% ca viêm tụy mạn, căn nguyên ban đầu không được giải thích rõ. Nhiều bệnh nhân viêm tụy mạn không có tình trạng tăng amylase hoặc lipase máu; mặt khác, nồng độ amylase huyết thanh chỉ tăng do rối loạn chức năng thận khi độ thanh thải creatinine <0,8 mL/s (<50 mL/phút). Các xét nghiệm trực tiếp đánh giá chức năng tiết của tụy (như nghiệm pháp kích thích secretin) là xét nghiệm nhạy nhất và đặc hiệu nhất để phát hiện viêm tụy mạn giai đoạn sớm khi chẩn đoán hình ảnh còn bình thường hoặc mơ hồ."
+  },
+  {
+   "t": "Về chẩn đoán hình ảnh, siêu âm nội soi (EUS) kết hợp chọc hút/sinh thiết bằng kim nhỏ (FNA/B) và chụp MRI kết hợp mật tụy cộng hưởng từ có kích thích secretin (sMRCP/MRCP) là lựa chọn thay thế thích hợp cho ERCP trong đánh giá viêm tụy mạn, khối tụy và nang tụy. Các nang tụy ngày càng được phát hiện tình cờ nhiều hơn: phổ biến nhất là u tân sinh nhầy nhú trong ống tụy (IPMN - nang nhầy tiền ung thư), trong khi u tân sinh nang nhầy (MCN) ít gặp hơn, hầu như chỉ xảy ra ở phụ nữ và có mô đệm buồng trứng dương tính lan tỏa với thụ thể progesterone và dương tính khu trú với CD10."
+  }
+ ],
+ "points": [
+  {
+   "q": "Khi nào suy thận làm tăng nồng độ amylase huyết thanh và giá trị của amylase/lipase trong viêm tụy mạn ra sao?",
+   "a": "Amylase huyết thanh chỉ tăng do rối loạn chức năng thận khi độ thanh thải creatinine <0,8 mL/s (<50 mL/phút). Nhiều bệnh nhân viêm tụy mạn không hề tăng amylase hoặc lipase máu."
+  },
+  {
+   "q": "Xét nghiệm nào nhạy nhất và đặc hiệu nhất để phát hiện bệnh tụy mạn tính giai đoạn sớm khi hình ảnh học còn bình thường?",
+   "a": "Các xét nghiệm trực tiếp xâm lấn đánh giá chức năng tiết của tụy (ví dụ nghiệm pháp kích thích secretin)."
+  },
+  {
+   "q": "Vai trò của EUS và sMRCP/MRCP so với ERCP trong chẩn đoán bệnh lý tụy là gì?",
+   "a": "EUS (có thể kèm FNA/B) và MRI/sMRCP là phương án chẩn đoán thay thế thích hợp cho ERCP để đánh giá sỏi, viêm tụy mạn, khối tụy và u nang tân sinh."
+  },
+  {
+   "q": "Phân biệt hai loại u nang nhầy tụy chính: IPMN và MCN?",
+   "a": "IPMN là loại nang nhầy tiền ung thư phổ biến nhất. MCN ít gặp hơn, hầu như chỉ xảy ra ở phụ nữ, với mô đệm nang (mô đệm buồng trứng) dương tính lan tỏa thụ thể progesterone và dương tính khu trú CD10."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong bệnh lý rối loạn chức năng thận, nồng độ amylase huyết thanh chỉ bắt đầu tăng do giảm độ thanh thải qua thận khi độ thanh thải creatinine giảm xuống dưới ngưỡng nào?",
+   "o": [
+    "<0,8 mL/s (<50 mL/phút)",
+    "<1,0 mL/s (<60 mL/phút)",
+    "<1,5 mL/s (<90 mL/phút)",
+    "<0,25 mL/s (<15 mL/phút)"
+   ],
+   "a": 0,
+   "e": "Một nghiên cứu cho thấy amylase huyết thanh chỉ tăng ở bệnh nhân rối loạn chức năng thận khi độ thanh thải creatinine <0,8 mL/s (<50 mL/phút).",
+   "ev": "Một nghiên cứu phát hiện rằng nồng độ amylase huyết thanh chỉ tăng ở những bệnh nhân rối loạn chức năng thận khi độ thanh thải creatinine <0.8 mL/s (<50 mL/min)."
+  },
+  {
+   "q": "Xét nghiệm nào sau đây có độ nhạy và độ đặc hiệu cao nhất để phát hiện bệnh tụy mạn tính giai đoạn sớm khi hình ảnh học còn mơ hồ hoặc bình thường?",
+   "o": [
+    "Nghiệm pháp kích thích secretin trực tiếp đánh giá chức năng tiết tụy",
+    "X-quang bụng không chuẩn bị",
+    "Định lượng amylase nước tiểu 24 giờ",
+    "Siêu âm bụng qua thành bụng"
+   ],
+   "a": 0,
+   "e": "Các xét nghiệm trực tiếp đánh giá chức năng tiết tụy (như nghiệm pháp kích thích secretin) là nhạy nhất và đặc hiệu nhất cho viêm tụy mạn giai đoạn sớm.",
+   "ev": "Các xét nghiệm trực tiếp, xâm lấn đánh giá chức năng tiết của tụy (ví dụ: nghiệm pháp kích thích secretin) là những xét nghiệm nhạy nhất và đặc hiệu nhất để phát hiện bệnh tụy mạn tính giai đoạn sớm khi chẩn đoán hình ảnh còn mơ hồ hoặc bình thường."
+  },
+  {
+   "q": "Loại u nang tụy tiền ung thư nào thường gặp nhất trong thực hành lâm sàng hiện nay?",
+   "o": [
+    "U tuyến thanh dịch nang (SCA)",
+    "U tân sinh nhầy nhú trong ống tụy (IPMN)",
+    "U giả nhú đặc tụy (SPN)",
+    "Nang bẩm sinh đơn thuần"
+   ],
+   "a": 1,
+   "e": "Loại nang tụy tân sinh thường gặp nhất là u tân sinh nhầy nhú trong ống tụy (IPMN), được phân loại là nang nhầy tiền ung thư.",
+   "ev": "Loại nang thường gặp nhất là u tân sinh nhầy nhú trong ống tụy (IPMN - intraductal papillary mucinous neoplasm), được phân loại là nang nhầy tiền ung thư."
+  },
+  {
+   "q": "Một phụ nữ trung niên được phát hiện khối nang đơn độc ở đuôi tụy. Chọc hút và giải phẫu bệnh cho thấy mô đệm buồng trứng dương tính lan tỏa với thụ thể progesterone và dương tính khu trú với CD10. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Nang giả tụy sau viêm tụy cấp",
+    "Viêm tụy tự miễn khu trú",
+    "U tân sinh nang nhầy (MCN)",
+    "Ung thư biểu mô ống tụy dạng nang"
+   ],
+   "a": 2,
+   "e": "U tân sinh nang nhầy (MCN) hầu như chỉ xảy ra ở phụ nữ và đặc trưng bởi mô đệm kiểu buồng trứng dương tính lan tỏa với thụ thể progesterone và dương tính khu trú với CD10.",
+   "ev": "Mô đệm của nang cho thấy dương tính lan tỏa với thụ thể progesterone và dương tính khu trú với CD10 (mô đệm buồng trứng), khẳng định chẩn đoán. || U tân sinh nang nhầy (MCN - mucinous cystic neoplasms) tương đối ít gặp hơn và hầu như chỉ xảy ra ở phụ nữ."
+  },
+  {
+   "q": "Thủ thuật nào hiện được xem là lựa chọn thay thế thích hợp cho ERCP trong đánh giá viêm tụy mạn, khối tụy và u nang tụy kèm khả năng lấy bệnh phẩm chọc hút tế bào/sinh thiết?",
+   "o": [
+    "Nội soi đại tràng toàn bộ",
+    "Chụp X-quang đường tiêu hóa trên có baryt",
+    "Chụp xạ hình gan mật HIDA",
+    "Siêu âm nội soi (EUS) kết hợp FNA/B"
+   ],
+   "a": 3,
+   "e": "EUS kết hợp FNA/B (cùng với MRI/sMRCP) là phương án thay thế thích hợp cho ERCP, giúp đánh giá sỏi mật, viêm tụy mạn, khối tụy và u nang tân sinh.",
+   "ev": "Có thể dùng để đánh giá sỏi túi mật, sỏi ống mật chủ, viêm tụy mạn, khối ở tụy và u nang tân sinh; FNA/B tạo điều kiện thuận lợi cho quản lý chẩn đoán và điều trị các bệnh lý tụy."
+  }
+ ],
+ "imgq": []
+}

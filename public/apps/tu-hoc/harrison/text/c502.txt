@@ -1,0 +1,434 @@
+# Chương 502: Chuyển hóa học (Metabolomics)
+Tài liệu tham khảo (References — giữ nguyên văn)
+Gulshan V et al: Development and validation of a deep learning algorithm for detection of diabetic retinopathy in retinal fundus photographs. JAMA 316:2402, 2016. Haug CJ, Drazen JM: Artificial intelligence and machine learning in clinical medicine. N Engl J Med 388:1201, 2023. Kanjee Z et al: Accuracy of a generative artificial intelligence model in a complex diagnostic challenge. JAMA 330:78, 2023. Krizhevsky A et al: 2012 NeurIPS paper: Imagenet classification with deep convolutional neural networks. Adv Neural Inf Process Syst 2012. LeCun YA et al: Deep learning. Nature 521:436, 2015. Olah C et al: Feature visualization. Distill. 2017. https://distill. pub/2017/feature-visualization/. Rajkomar A et al: Machine learning in medicine. N Engl J Med 380:1347, 2019. Ronneberger O et al: U-Net: Convolutional networks for biomedical image augmentation, in Medical Image Computing and
+Computer- Assisted Intervention – MICCAI 2015. Springer International Publishing, 2015, pp. 234–241. Topol EJ: High-performance medicine: The convergence of human and artificial intelligence. Nat Med 25:44, 2019. Chương 502: Chuyển hóa học (Metabolomics)
+502 Chuyển hóa học (Metabolomics)
+Jared R. Mayers, Mathew G. Vander Heiden
+Chuyển hóa (metabolism), theo định nghĩa khái quát, đại diện cho tổng thể tất cả các phản ứng sinh
+hóa liên quan đến các phân tử nhỏ có khối lượng phân tử ≤1000 Da bên trong một mô, tế bào hoặc
+dịch thể nhất định. Các phân tử nhỏ này được gọi chung là chất chuyển hóa (metabolite) và tham
+gia vào các quá trình sinh hóa được dùng để tạo ra các đại phân tử và đáp ứng nhu cầu năng lượng
+của một tế bào hoặc cơ thể sinh vật. Do đó, chuyển hóa học (metabolomics) đại diện cho việc đo
+lường các chất chuyển hóa, hoặc định tính hoặc định lượng, thường là một cách để hiểu sâu hơn về
+chuyển hóa của một tế bào, mô hoặc cơ thể sinh vật. Không có một phương pháp tiếp cận thực
+nghiệm đơn lẻ nào có thể mô tả toàn bộ quá trình chuyển hóa; thay vào đó, chuyển hóa học nỗ lực
+đo lường một phần của hệ chất chuyển hóa (metabolome), bao gồm tất cả các chất chuyển hóa trong
+một mẫu sinh học nhất định tại một thời điểm nhất định. Mối liên hệ với một bối cảnh đặc thù theo thời gian là điểm chung cho tất cả các kỹ thuật "-omics", nhưng lại đặc biệt quan trọng trong chuyển hóa học. Vì các quá trình chuyển hóa có tính kết nối cao
+và phụ thuộc lẫn nhau, với các chất chuyển hóa riêng lẻ thường tham gia vào nhiều con đường
+chuyển hóa, nên nồng độ của một chất chuyển hóa cụ thể có thể thay đổi để đáp ứng với sự biến đổi
+trong quá trình sản xuất hoặc tiêu thụ chất chuyển hóa đó. Do những thay đổi đáng kể về nồng độ
+chất chuyển hóa có thể diễn ra trong một khoảng thời gian rất ngắn, các mức đo lường được có thể
+nhạy cảm với những nhiễu loạn ở phía thượng nguồn hoặc hạ nguồn của chất chuyển hóa được đo
+trong một con đường. Độ nhạy này có thể khiến việc đo lường trở nên thách thức, nhưng nó cũng
+làm cho chuyển hóa học trở thành một công cụ mạnh mẽ để đánh giá những thay đổi cấp tính hoặc
+mạn tính trong tế bào hoặc mô. Quả thực, hệ chất chuyển hóa có thể khá năng động và phản ánh
+tình trạng hiện tại của vật liệu đang được đánh giá, vì xét cho cùng nó đại diện cho sự tích hợp các
+đầu ra từ hệ gen (genome), hệ biểu sinh (epigenome), hệ phiên mã (transcriptome) và hệ protein
+(proteome) (Hình 502-1). CÁC PHƯƠNG PHÁP TIẾP CẬN VÀ CÂN NHẮC VỀ LẤY MẪU
+## CHUYỂN HÓA HỌC KHÔNG HƯỚNG ĐÍCH VÀ CÓ HƯỚNG ĐÍCH
+Có hai phương pháp tiếp cận riêng biệt để đo lường các chất chuyển hóa trong vật liệu sinh học:
+chuyển hóa học không hướng đích (untargeted metabolomics) và có hướng đích (targeted
+metabolomics). Các chiến lược này khác nhau ở chỗ liệu một tập hợp con xác định trước của các
+chất chuyển hóa có được chủ ý tìm kiếm trong mẫu hay không, với sự lựa chọn phương pháp tiếp
+cận do câu hỏi nghiên cứu quyết định. Bất kể phương pháp nào được sử dụng, điều quan trọng cần
+nhận ra là không có kỹ thuật chuyển hóa học đơn lẻ nào mang tính toàn diện. Các cân nhắc về mặt
+kỹ thuật ảnh hưởng nặng nề đến việc đo lường chất chuyển hóa, ngay cả với chuyển hóa học không
+hướng đích, và không có phương pháp đơn lẻ nào có khả năng nắm bắt được toàn bộ hệ chất chuyển
+hóa. Về phương diện này, chuyển hóa học tương phản với một số kỹ thuật -omics khác, chẳng hạn
+như hệ gen học (genomics) hoặc hệ phiên mã học (transcriptomics)—nghĩa là trong chuyển hóa học, nếu một chất không được đo lường, thì sự vắng mặt của nó chưa hẳn đã có thể được giả định. Hình 502-1: Hệ chất chuyển hóa nằm ở hạ nguồn của các đầu ra được đo bởi các công nghệ “- omics” khác. Do đó, trạng thái của hệ chất chuyển hóa có thể phản ánh sát hơn các kiểu hình
+lâm sàng và thực nghiệm.  Nhãn trong sơ đồ: Genome Epigenome Transcriptome Proteome Metabolome Phenotype 3975
+(xem sơ đồ gốc)
+Chuyển hóa học không hướng đích Chuyển hóa học không hướng đích là phân tích toàn diện
+càng nhiều chất phân tích có thể đo lường được trong một mẫu càng tốt, bất kể danh tính của chúng
+(Hình 502-2). Trong số các lợi ích của phương pháp này là nó không thiên vị trong việc đo lường hệ
+chất chuyển hóa. Do đó, nó cho phép phát hiện các phân tử mới lạ hoặc bất ngờ để nghiên cứu sâu
+hơn. Độ bao phủ của hệ chất chuyển hóa trong một phương pháp tiếp cận không hướng đích bị ảnh
+hưởng bởi các kỹ thuật được sử dụng để chuẩn bị mẫu, sự phân tách chất chuyển hóa trước khi phát
+hiện, và độ nhạy cũng như độ đặc hiệu nội tại của (các) kỹ thuật phân tích được sử dụng (xem “Các
+công nghệ chuyển hóa học”, bên dưới). Một nhược điểm lớn của chuyển hóa học không hướng đích là các phân tử quan tâm có thể được đo
+lường với độ tin cậy thấp hơn hoặc bị bỏ sót hoàn toàn vì phương pháp tiếp cận này mang một sự
+thiên vị cố hữu hướng tới việc phát hiện các phân tử có độ phong phú cao. Việc xử lý và diễn giải
+dữ liệu cũng đại diện cho một thách thức lớn, vì mỗi lần chạy mẫu đều tạo ra lượng dữ liệu lớn mà
+việc phân tích chúng có thể vừa phức tạp vừa tốn thời gian. Việc xác định danh tính từng chất
+chuyển hóa được đo đòi hỏi phải tìm kiếm cơ sở dữ liệu, và nghiên cứu thực nghiệm sâu hơn
+thường là cần thiết để xác nhận danh tính chính xác của một tín hiệu quan tâm. Cuối cùng, trong
+hầu hết các trường hợp, kỹ thuật này chỉ mang lại định lượng chất chuyển hóa tương đối, do đó làm
+cho nó hữu ích nhất cho các so sánh giữa các mẫu sinh học. Chuyển hóa học có hướng đích Chuyển hóa học có hướng đích liên quan đến việc đo lường một
+nhóm xác định trước gồm các chất chuyển hóa đã được đặc trưng hóa về mặt hóa học—thường
+được quyết định bởi một giả thuyết hoặc nền tảng định trước—với mục đích bao phủ một phần
+chọn lọc của hệ chất chuyển hóa. Các chất chuyển hóa được đo chỉ đại diện cho một tập hợp con
+của những chất sẽ được đo bằng một phương pháp tiếp cận không hướng đích; do đó, một phương
+pháp tiếp cận có hướng đích tạo ra một bộ dữ liệu nhỏ hơn nhiều, trong đó các chất chuyển hóa
+riêng lẻ được phát hiện với độ tin cậy cao hơn (Hình 502-2). Vì danh tính của từng tín hiệu đã được
+biết trước, các chất chuẩn có thể được thêm vào để cung cấp định lượng tuyệt đối cho từng chất
+chuyển hóa được đo trong mẫu, mặc dù việc sử dụng chuyển hóa học có hướng đích để so sánh
+nồng độ chất chuyển hóa tương đối giữa các mẫu là phổ biến. Ngoài ra, việc chuẩn bị mẫu và tách
+sắc ký trước khi đo có thể được tối ưu hóa để cải thiện việc phát hiện các chất chuyển hóa cụ thể, cho phép đánh giá các phân tử ít phong phú hơn.
+### Hình minh họa Chương 502 (trang 9628)
+[c502_01]
+Mặt hạn chế chính của chuyển hóa học có hướng đích là thông tin chỉ thu được về những chất
+chuyển hóa được nhắm đích bởi phương pháp phân tích. CÂN NHẮC VỀ LẤY MẪU
+Bất kể phương pháp tiếp cận nào được sử dụng, điều quan trọng là phải xem xét các nguồn sai số
+tiềm ẩn có thể ảnh hưởng đến các kết luận rút ra từ một phân tích chuyển hóa học. Do tính chất
+động của hệ chất chuyển hóa, nhiều yếu tố gây nhiễu sinh học vốn có trong chính các mẫu có thể
+ảnh hưởng đến nồng độ của các chất chuyển hóa được đo. Vì lý do này, việc đưa vào các nhóm
+chứng hoặc quần thể tham chiếu để giải thích cho những yếu tố gây nhiễu này có thể mang tính
+quyết định cho việc diễn giải dữ liệu. Các yếu tố gây nhiễu sinh học đã được xác lập đối với vật liệu
+có nguồn gốc từ bệnh nhân bao gồm tuổi tác, giới tính, chỉ số khối cơ thể, thời điểm thu thập trong
+ngày, tình trạng nhịn ăn và/hoặc sự khác biệt về chế độ ăn, và các bệnh đồng mắc như đái tháo
+đường hoặc hút thuốc. Ví dụ, các chất chuyển hóa thường bị biến đổi liên quan đến lão hóa là
+những chất trong các con đường chống oxy hóa và khử oxy hóa cũng như các sản phẩm thoái giáng
+của các đại phân tử. Sự khác biệt về giới tính ảnh hưởng đến nhiều chất chuyển hóa khác nhau, nổi
+bật nhất là những chất liên quan đến chuyển hóa steroid và lipid. Có lẽ không có gì đáng ngạc nhiên
+khi chế độ ăn cũng có thể ảnh hưởng đến hệ chất chuyển hóa, và nhịn ăn đã được chứng minh là tác
+động đến hầu như mọi nhóm chất chuyển hóa thường xuyên được đo trong các dịch sinh học. Sự khác biệt trong việc bảo quản và xử lý mẫu cũng ảnh hưởng đến các phép đo chất chuyển hóa. Các công trình nghiên cứu sử dụng chuyển hóa học để phân tích vật liệu từ các nghiên cứu đoàn hệ
+tiến cứu lớn đã chỉ ra rằng những thay đổi về nồng độ chất chuyển hóa do việc xử lý mẫu gây ra có
+thể dẫn đến các mối liên quan dương tính giả giữa những thay đổi chất chuyển hóa cụ thể và nguy
+cơ bệnh tật. Những cân nhắc cụ thể bao gồm khu vực phân bố địa lý rộng lớn mà từ đó bệnh nhân
+được thu nhận—ví dụ: một mẫu, chẳng hạn như máu, được thu thập tại địa phương và sau đó tiếp
+xúc với các điều kiện thay đổi trước khi được gửi đến phòng xét nghiệm trung tâm để xử lý thêm. Hơn nữa, do chi phí liên quan đến việc thu thập và lưu trữ mẫu, thường chỉ có một mẫu duy nhất
+cho mỗi cá nhân. Thời gian là một biến số then chốt trong các phép đo chất chuyển hóa, và những nỗ lực đánh giá tác
+động của việc bảo quản và xử lý mẫu đã dẫn đến các quy trình phân tích cải tiến. Ví dụ, việc so
+sánh các chất chuyển hóa được đo trong các mẫu trải qua quá trình xử lý ngay lập tức so với xử lý
+chậm trễ có thể cung cấp cái nhìn sâu sắc về những chất chuyển hóa bị ảnh hưởng nhiều nhất bởi
+việc bảo quản trước xử lý dưới các điều kiện khác nhau. Cụ thể hơn, vì quá trình chuyển hóa diễn ra
+trên thang thời gian rất nhanh, một số nồng độ chất chuyển hóa sẽ tiếp tục thay đổi sau khi thu thập
+mẫu ngay cả khi mẫu được bảo quản trên đá. Do đó, quá trình chuyển hóa lý tưởng nhất là được
+dừng lại hoặc “dập tắt”
+### Hình 502-2: Chuyển hóa học không hướng đích nỗ lực đo lường càng nhiều hệ chất chuyển hóa
+[c502_02]
+càng tốt trong một mẫu sinh học nhất định, trong khi chuyển hóa học có hướng đích tập trung
+vào việc đo lường một tập hợp con xác định trước của hệ chất chuyển hóa. Trong chuyển hóa
+học không hướng đích, một số lượng lớn các tín hiệu tương ứng với các chất chuyển hóa được
+tạo ra, và nghiên cứu sâu hơn thường là cần thiết để gán một tín hiệu cụ thể cho một chất
+chuyển hóa xác định. Chuyển hóa học có hướng đích cho phép các nhà nghiên cứu đo lường
+dứt khoát các tín hiệu tương ứng với các chất chuyển hóa cụ thể được quan tâm.
+ Nhãn trong sơ đồ: Chuyển hóa học không hướng đích (Untargeted metabolomics) / Chuyển
+hóa học có hướng đích (Targeted metabolomics) (xem sơ đồ gốc)
+ngay lập tức thông qua cấp đông nhanh hoặc chiết xuất hóa học, nhưng các cân nhắc thực tế liên
+quan đến việc thu thập vật liệu từ bệnh nhân đôi khi có thể khiến việc dập tắt nhanh chóng trở nên
+bất khả thi. Do đó, việc tập trung phân tích chỉ vào những chất chuyển hóa ít nhạy cảm với sự thay
+đổi do sự chậm trễ trong thời gian xử lý có thể là quan trọng để thu được hiểu biết sinh học. Các phân tích chuyển hóa học tuần tự trên cùng một loại vật liệu sinh học từ một bệnh nhân có thể
+khám phá cách thức nồng độ chất chuyển hóa thay đổi theo thời gian. Điều thú vị là, khi được đo
+lường, nhiều chất chuyển hóa được nhận thấy là tương đối ổn định. Tuy nhiên, tính biến thiên lớn
+do một số chất chuyển hóa thể hiện chỉ ra rằng các phát hiện liên quan đến những chất chuyển hóa
+đó nên được diễn giải một cách thận trọng. Cuối cùng, phương pháp xử lý mẫu có thể ảnh hưởng đến những chất chuyển hóa nào được chiết
+xuất từ vật liệu và do đó ảnh hưởng đến những gì được đo lường. CÁC CÔNG NGHỆ CHUYỂN HÓA HỌC
+Chuyển hóa học phụ thuộc nhiều vào sự giao thoa của thiết bị đo đạc, phần mềm, cũng như các
+phương pháp thống kê và tính toán để đo lường nồng độ chất chuyển hóa và phân tích dữ liệu xuôi
+dòng. Mặc dù sự phát triển của các kỹ thuật mới và mới nổi để đánh giá hệ chất chuyển hóa đang
+diễn ra liên tục, các phương pháp tiếp cận hiện tại có thể áp dụng trên lâm sàng có thể được tách
+thành hai nhóm lớn: các phương pháp tiếp cận dựa trên cộng hưởng từ hạt nhân (nuclear magnetic
+resonance - NMR) và các phương pháp tiếp cận dựa trên sắc ký/khối phổ (mass spectrometry - MS). Mỗi phương pháp trong hai phương pháp tiếp cận này đều có một tập hợp ưu điểm và nhược điểm
+riêng.
+## CỘNG HƯỞNG TỪ HẠT NHÂN
+NMR về bản chất là một kỹ thuật khai thác các đặc tính từ tính nội tại của hạt nhân nguyên tử để tạo
+ra dữ liệu. Các hạt nhân có tổng số proton và neutron lẻ (chẳng hạn như 1H, 13C, 15N và 31P) có
+một spin khác không, và spin này tạo ra một từ trường có thể tương tác với các từ trường điện từ
+được áp dụng từ bên ngoài. NMR đặt các hợp chất vào một từ trường để cảm ứng các từ trường nhỏ
+hơn thẳng hàng với từ trường lớn hơn. Sau đó, các mẫu được tiếp xúc với một từ trường điện từ
+vuông góc; tần số bức xạ điện từ cần thiết để lật spin của một hạt nhân theo hướng hoàn toàn ngược
+lại đại diện cho tần số mà tại đó một nguyên tử “cộng hưởng” và có thể đo lường được. Tần số cộng
+hưởng của một nguyên tử nhất định bị ảnh hưởng bởi các nguyên tử liền kề và cuối cùng là độc
+nhất cho một sự sắp xếp nguyên tử nhất định (nghĩa là mỗi chất chuyển hóa). Sự phân bố hoặc
+“phổ” của các tín hiệu này được đo và ghi lại trong một thí nghiệm NMR. Liên quan đến các ứng dụng lâm sàng, những lợi ích chính của các phương pháp tiếp cận dựa trên
+NMR là chúng không phá hủy mẫu và có thể được thực hiện trên các mẫu sống, chẳng hạn như
+bệnh nhân, tế bào hoặc mô. Chúng cũng có khả năng tái lập cao và đòi hỏi sự chuẩn bị mẫu tối thiểu. Các phép đo nhất thiết mang tính định lượng vì tín hiệu đo được phản ánh trực tiếp nồng độ. Những
+đặc điểm này đảm bảo rằng nhiều phép đo có thể so sánh được có thể được thực hiện trong một mẫu
+nhất định hoặc tại một thời điểm đơn lẻ hoặc qua thời gian. Ngoài ra, do spin của các nguyên tố
+khác nhau đòi hỏi các tần số vô tuyến cảm ứng cộng hưởng đủ khác biệt để có thể phân biệt hoàn
+toàn, nhiều nguyên tố có thể được đánh giá trong một mẫu; tính năng này cho phép tham chiếu chéo
+đa chiều
+Bảng 502-1: So sánh các phương pháp tiếp cận dựa trên cộng hưởng từ hạt nhân (NMR) và dựa
+trên khối phổ (MS) đối với các phân tích chuyển hóa học
+## ĐẶC ĐIỂM NMR MS
+Độ tái lập Cao Thấp hơn Độ nhạy Thấp (μM thấp) Cao (nM thấp)
+Độ chọn lọc Không hướng đích Có hướng đích >> không hướng đích
+Chuẩn bị mẫu Tối thiểu Phức tạp
+Đo lường mẫu Đơn giản: một lần chuẩn bị Nhiều lần chuẩn bị
+Số chất chuyển hóa trên mỗi mẫu 50–200 >1000
+Nhận diện Dễ dàng, sử dụng các cơ sở dữ liệu một hoặc hai chiều Phức tạp; cần chất chuẩn và các phân
+tích bổ sung
+Định lượng Vốn mang tính định lượng;
+cường độ tỷ lệ với nồng độ
+Cần chất chuẩn vì hiệu suất ion hóa
+thay đổi
+Thu hồi mẫu Dễ dàng, không phá hủy mẫu Không
+Mẫu sống Có Không
+các tín hiệu như hydro và carbon. Trong một phân tích không hướng đích, những dữ liệu đa chiều
+này sau đó có thể được sử dụng để nhận diện chất chuyển hóa một cách dứt khoát, với việc so sánh
+các kết quả với các cơ sở dữ liệu đã biết, trong đó phổ của nhiều chất chuyển hóa trong hệ chất
+chuyển hóa người đã được ghi lại một cách có hệ thống. Bất chấp tất cả những lợi ích này, thách thức chính của các phương pháp tiếp cận dựa trên NMR là
+thiếu độ nhạy. Do thời gian cần thiết để phát hiện một tín hiệu tỷ lệ thuận với nồng độ, việc đánh
+giá các dạng ít phong phú hơn là không thể hoặc không thực tế. Ví dụ, trong khi một phân tích
+chuyển hóa học dựa trên NMR điển hình sẽ trả về dữ liệu của tối đa khoảng hai trăm chất chuyển
+hóa ở nồng độ >1 μM, thì các phương pháp tiếp cận dựa trên MS được thảo luận dưới đây có thể
+phân biệt hơn 1000 chất chuyển hóa ở các nồng độ thấp hơn từ một đến hai bậc độ lớn (Bảng 502- 1).
+## SẮC KÝ/KHỐI PHỔ
+Một đặc điểm nổi bật của các phương pháp tiếp cận dựa trên sắc ký/MS là một quy trình nhiều bước
+phá hủy vật liệu là cần thiết để tạo ra mẫu cho phân tích. Ngoài ra, mỗi bước của quy trình chuẩn bị
+mẫu đều liên quan đến các quyết định ảnh hưởng đến các chất chuyển hóa được đo tại thời điểm
+phân tích. Nhìn chung, khi một mẫu cần phân tích được chuẩn bị, vật liệu đó trải qua một sự phân
+tách hóa học và thời gian kết hợp của các hợp chất thông qua sắc ký, với đầu ra được phân phối đến
+một thiết bị để thực hiện phát hiện dựa trên khối lượng (về mặt kỹ thuật là đo tỷ số khối lượng trên
+điện tích [m/z])—nghĩa là khối phổ. Cuối cùng, dữ liệu do máy khối phổ thu thập được đem đi phân
+tích (Hình 502-3). Chuẩn bị mẫu Mặc dù đôi khi là một phần của các quy trình phát hiện chất chuyển hóa dựa trên
+NMR, các phương pháp tiếp cận dựa trên MS hầu như đồng nhất đòi hỏi một giai đoạn chuẩn bị
+mẫu ban đầu được gọi là chiết xuất. Kỹ thuật này phá hủy mẫu ban đầu bằng cách phân chia các
+chất chuyển hóa vào các pha không thể trộn lẫn riêng biệt, chẳng hạn như phân cực và không phân
+cực. Những
+### Hình 502-3: Đo lường chất chuyển hóa bằng các phương pháp tiếp cận dựa trên sắc ký/khối phổ
+[c502_03]
+liên quan đến nhiều bước, và các quyết định được đưa ra ở mỗi bước ảnh hưởng đến những gì
+được đo lường. Đầu tiên, các chất chuyển hóa được chiết xuất từ một mẫu sinh học theo cách
+phá hủy mẫu ban đầu. Quá trình này dừng hoạt tính sinh hóa và tạo ra các mẫu chất chuyển
+hóa có thể phân tích được, đôi khi sau một bước tạo dẫn xuất hóa học làm biến đổi một tập hợp
+con các chất chuyển hóa theo cách tạo điều kiện thuận lợi cho việc phân tích xuôi dòng của
+chúng. Thứ hai, các chất chuyển hóa trong mẫu được phân tách thông qua sắc ký. Cuối cùng, các hợp chất được phân tách bằng sắc ký được phân tích bằng khối phổ. Mỗi tín hiệu được phát
+hiện tương ứng với khối lượng đặc trưng trên mỗi đơn vị điện tích của một chất chuyển hóa
+trong khi biên độ của tín hiệu đó phản ánh độ phong phú.
+ Nhãn trong sơ đồ: Chiết xuất (Extraction) Tạo dẫn xuất (Derivatization) Sắc ký
+(Chromatography) Khối phổ / phân tích dữ liệu (Mass spectrometry / data analysis) (xem sơ đồ
+gốc)
+pha sau đó được tách cơ học và xử lý thêm để phân tích. Với bản chất của quá trình chiết xuất này, việc xác định trước nhóm chất chuyển hóa chung cần đo là rất quan trọng. Thông tin này sẽ giúp
+xác định quy trình chiết xuất tối ưu cho các loại chất chuyển hóa cụ thể được quan tâm và định hình
+các quyết định xuôi dòng tiếp theo liên quan đến kỹ thuật sắc ký/MS mà cũng ảnh hưởng đến việc
+phát hiện chất chuyển hóa. Ngoài ra, tùy thuộc vào các chất chuyển hóa cần phân tích và phương
+pháp tách và/hoặc phân tích được sử dụng, các mẫu chiết xuất đôi khi được xử lý thêm trong một
+bước chuẩn bị gọi là tạo dẫn xuất (derivatization): các chất chuyển hóa được chiết xuất được biến
+đổi hóa học bằng cách thêm vào hoặc thay thế các nhóm hóa học xác định, đã biết nhằm tạo điều
+kiện thuận lợi cho việc tách hoặc phát hiện các loại chất chuyển hóa. Bằng cách thay đổi các đặc
+tính hóa học của các chất chuyển hóa, quá trình tạo dẫn xuất có thể cải thiện độ ổn định, độ hòa tan, hoặc độ bay hơi hoặc tạo điều kiện thuận lợi cho việc tách khỏi các hợp chất liên quan chặt chẽ, tăng cường khả năng đo lường các chất chuyển hóa cụ thể. Sắc ký Sắc ký (chromatography) là một phương pháp tiếp cận phổ biến được sử dụng trong hóa học
+để tách các hỗn hợp phức tạp. Hỗn hợp quan tâm trong một pha động được dẫn qua một pha tĩnh
+sao cho các hợp chất trong hỗn hợp tương tác với pha tĩnh và di chuyển qua pha tĩnh đó ở các tốc độ
+khác nhau, cho phép tách chúng ra sau đó. Hai loại sắc ký chung thường được sử dụng trong chuyển
+hóa học. SẮC KÝ LỎNG Sắc ký lỏng–khối phổ (liquid chromatography–mass spectrometry - LC-MS) là
+phương pháp tiếp cận được sử dụng phổ biến nhất trong chuyển hóa học dựa trên MS. Trong trường
+hợp này, sắc ký được đặc trưng bởi một pha động là chất lỏng và một pha tĩnh là chất rắn. Đặc biệt
+trong sắc ký lỏng, sự lựa chọn các pha rắn và lỏng có thể ảnh hưởng đáng kể đến các loại hợp chất
+được tách để đưa vào máy khối phổ. Nhìn chung, chuyển hóa học bằng LC-MS có độ nhạy cao và
+linh hoạt trong việc cho phép phát hiện một phổ rộng các chất chuyển hóa. Tuy nhiên, một nhược
+điểm là sự biến thiên về thời gian phân tách chính xác, đặc biệt là giữa các thiết bị khác nhau;
+những chất chuyển hóa nào được đo bị tác động bởi loại sắc ký được sử dụng và mức độ phân tách
+các phân tử tốt ra sao. SẮC KÝ KHÍ Sắc ký khí–khối phổ (gas chromatography–mass spectrometry - GC-MS) liên quan
+đến phương pháp sắc ký trong đó pha động là chất khí. Trái ngược với LC-MS, các phương pháp
+tiếp cận dựa trên GC có phạm vi ứng dụng hẹp hơn vì chỉ các chất chuyển hóa bay hơi đi vào pha
+khí mới được phân tách. Khi kết hợp với việc tạo dẫn xuất thích hợp, GC-MS là một phương pháp
+mạnh mẽ để phát hiện nhiều acid hữu cơ, bao gồm các acid amin, và các phân tử có độ phân cực
+thấp, chẳng hạn như lipid. GC-MS có khả năng tái lập cao hơn LC-MS qua các nền tảng và đòi hỏi
+thiết bị ít tốn kém hơn cũng như đào tạo ít chuyên sâu hơn, nhưng nó cũng thường đo lường một
+phạm vi chất chuyển hóa hạn chế hơn nhiều trong một mẫu so với LC-MS. Khối phổ Khi các chất chuyển hóa trong một mẫu đã được phân tách bằng sắc ký, chúng được đưa
+vào máy khối phổ để phân tích và đo lường. Bước đầu tiên trong giai đoạn này của quy trình là tạo
+ra các ion mang điện tích, vì máy khối phổ đo các hợp chất trên cơ sở tỷ số m/z của chúng. Điện
+tích có thể được truyền qua nhiều kỹ thuật khác nhau, mặc dù phổ biến nhất là đạt được bằng cách
+đặt một điện áp cao vào mẫu hoặc bắn phá mẫu bằng tia laser. Một số loại máy khối phổ khác nhau có thể được sử dụng cho chuyển hóa học. Ba trong số các loại
+phổ biến nhất được thảo luận dưới đây. KHỐI PHỔ LIÊN HỢP Khối phổ liên hợp (tandem MS) dựa trên ba bộ nam châm tứ cực
+(quadrupole) được bố trí nối tiếp nhau. Sức mạnh của cách sắp xếp này nằm ở tính đặc hiệu của nó
+thông qua hai lần phân tích khối lượng tuần tự của cùng một hợp chất ban đầu. Trong tứ cực thứ
+nhất, ion "mẹ" (parent) hoặc ion đầy đủ được đo trước khi bị bắn phá bởi một khí trơ trong tứ cực
+thứ hai; quá trình này phân mảnh hợp chất thành các ion "con" (daughter) nhỏ hơn mang tính đặc
+trưng. Tứ cực thứ ba sau đó sẽ đo các ion con này. KHỐI PHỔ THỜI GIAN BAY Mặc dù có nhiều loại máy khối phổ thời gian bay (time-of-flight - TOF), tất cả chúng đều hoạt động trên các nguyên lý tương tự. Đơn giản nhất là các chất chuyển
+hóa nhẹ hơn di chuyển nhanh hơn và các chất chuyển hóa nặng hơn di chuyển chậm hơn. Các máy
+TOF có độ chính xác khối lượng và độ nhạy cao đồng thời thu nhận dữ liệu nhanh chóng. KHỐI PHỔ BẪY ION Máy khối phổ bẫy ion (ion trap mass spectrometer), trong đó bẫy quỹ đạo
+(orbital trap) là một phân nhóm, có lẽ mang lại mức độ linh hoạt cao nhất khi nói đến chuyển hóa
+học dựa trên MS. Nhìn chung, các máy này có thể chọn lọc một dải khối lượng cụ thể của các chất
+chuyển hóa ở nhiều cấp độ, trước tiên bằng cách lọc với một tứ cực đơn lẻ và sau đó bằng cách bẫy
+và tích lũy các chất chuyển hóa có một khối lượng hoặc dải khối lượng cụ thể. Sự tích lũy này có
+thể được áp dụng cho các hợp chất có độ phong phú thấp, cho phép tăng độ nhạy. Nó cũng cho
+phép phân mảnh lặp đi lặp lại các chất chuyển hóa (được gọi là MSn) để tạo ra các ion "con" đặc
+trưng, làm tăng tính đặc hiệu của phân tích. Với tính linh hoạt này kết hợp với độ chính xác khối
+lượng cao, sự phát triển của các máy này đang tiến triển nhanh chóng; tuy nhiên, việc tiếp cận các
+phiên bản mới nhất thường có thể bị hạn chế bởi chi phí. CÁC ỨNG DỤNG LÂM SÀNG HIỆN TẠI
+Các xét nghiệm để đánh giá các phân tử nhỏ là phổ biến và đã được thiết lập vững chắc trong toàn
+bộ y học. Chúng bao gồm các xét nghiệm đo lường các chất chuyển hóa chọn lọc có liên quan lâm
+sàng đã biết, chẳng hạn như glucose, lactate, và amoniac. Đáng chú ý, nhiều xét nghiệm tiêu chuẩn
+đánh giá các chất chuyển hóa này từng chất một; tuy nhiên, chuyển hóa học có thể cho phép đánh
+giá nhiều chất chuyển hóa trong một mẫu và cung cấp thêm thông tin về trạng thái chuyển hóa tại
+một thời điểm nhất định. Trong một số trường hợp, chuyển hóa học được sử dụng để phát hiện các
+phân tử mà không có xét nghiệm đơn chất phân tích mạnh mẽ hoặc khi nhiều dạng phân tử được đo
+trong một mẫu có thể cung cấp thông tin mới. Ở đây chúng tôi sẽ tập trung cụ thể vào một số ứng
+dụng của các kỹ thuật chuyển hóa học trong thực hành lâm sàng hiện tại. QUANG PHỔ CỘNG HƯỞNG TỪ
+Quang phổ cộng hưởng từ (magnetic resonance spectroscopy - MRS) là một sự thích ứng của chụp
+cộng hưởng từ (magnetic resonance imaging - MRI), một công nghệ được sử dụng rộng rãi trong
+thực hành lâm sàng. MRI, về bản chất, cốt lõi là NMR proton (1H) với dữ liệu kết quả được dựng
+theo không gian để tạo ra hình ảnh. Hãy nhớ lại rằng NMR không phá hủy mẫu và có thể áp dụng
+cho các mẫu sống. Do đó, MRS là một khả năng được tích hợp vào hầu hết các máy MRI. Trong
+thực hành, các bác sĩ chẩn đoán hình ảnh có thể tập trung vào các thể tích quan tâm cụ thể trong
+hình ảnh của bệnh nhân và thực hiện các chuỗi xung bổ sung để thu được phổ NMR trong không
+gian đó, điều này có thể cho phép xác định và định lượng các chất chuyển hóa cụ thể trong không
+gian đó. Với phương pháp tiếp cận này, một số chất chuyển hóa khác nhau thuộc các nhóm đa dạng, bao gồm lipid, đường, và acid amin, có thể được đo tại một thời điểm nhất định. Nhiều công trình nghiên cứu sâu rộng đã tương quan các quá trình sinh học khác nhau với sự thay
+đổi nồng độ và/hoặc tỷ lệ của các chất chuyển hóa được đo qua MRS. Một ứng dụng đã được thiết
+lập vững chắc là trong chẩn đoán các khối u não. Cụ thể hơn, N-acetylaspartate (NAA) là một dẫn
+xuất acid amin phong phú trong các neuron, trong khi choline là một chất chuyển hóa có nồng độ, khi đo bằng MRS, tương quan với mật độ tế bào và/hoặc sự tăng sinh. Do đó, sự gia tăng tỷ lệ
+choline trên NAA (và thậm chí mất hoàn toàn tín hiệu NAA) tương quan với ung thư; các khối u về
+mặt sinh học có liên quan đến các đặc tính tăng mật độ tế bào do tăng sinh và sự loại trừ đồng thời
+các neuron bình thường. Một quá trình khác—chẳng hạn như áp xe não—không dẫn đến tăng nồng
+độ choline (thay vào đó thực sự có thể giảm), nhưng lại loại trừ các neuron, dẫn đến giảm NAA đơn
+độc. Các chất chuyển hóa như lactate cũng có thể hữu ích, tùy thuộc vào bối cảnh lâm sàng, trong
+việc cung cấp hiểu biết sâu sắc về chuyển hóa của một khối u hoặc xác định các vùng tổn thương
+não do thiếu oxy sớm sau đột quỵ. Cuối cùng, trong số một số acid amin có thể đo được, nồng độ
+cao của glutamine/glutamate có thể hữu ích ở một bệnh nhân có tình trạng tâm thần thay đổi vì
+những thay đổi ở các acid amin này có liên quan đến tăng amoniac máu. (Glutamate đóng vai trò là
+bể chứa amoniac của hệ thần kinh trung ương, tạo ra glutamine trong quá trình này.)
+## CÁC CHƯƠNG TRÌNH SÀNG LỌC SƠ SINH
+Các chương trình sàng lọc sơ sinh được sử dụng để xác định các bệnh tật trong vài ngày đầu đời để
+chúng có thể được điều trị hoặc quản lý bằng can thiệp sớm. Trong số các nhóm bệnh được nhắm
+tới bởi các chương trình sàng lọc sơ sinh có nhiều rối loạn chuyển hóa bẩm sinh, vốn thường dẫn
+đến những thay đổi về nồng độ của các chất chuyển hóa cụ thể trong máu hoặc nước tiểu. Một
+trong những chương trình sàng lọc sơ sinh đầu tiên đã xét nghiệm phenylketonuria, bệnh lý bắt
+nguồn từ việc không có khả năng chuyển hóa phenylalanine dẫn đến nồng độ cao của các chất
+chuyển hóa cụ thể trong máu và nước tiểu. Kể từ thời điểm đó, danh mục xét nghiệm được sử dụng
+bởi các chương trình trên khắp Hoa Kỳ và trên toàn thế giới đã mở rộng đáng kể. Quy trình chung
+là thu thập một mẫu máu từ trẻ sơ sinh trong vài ngày đầu đời (thường bằng cách chích gót chân lên
+một mảnh giấy thấm). Các mẫu này được gửi đến phòng xét nghiệm trung tâm để phân tích, thường
+bao gồm các phép đo chuyển hóa học với LC–tandem MS có hướng đích. Các rối loạn chuyển hóa
+bẩm sinh cụ thể được gợi ý bởi nồng độ bất thường của một chất chuyển hóa nhất định hoặc một tập
+hợp các chất chuyển hóa. CÁC PHÉP ĐO CHẤT CHUYỂN HÓA Ở TRẺ EM VÀ NGƯỜI LỚN
+Bên ngoài khoảng thời gian sàng lọc sơ sinh, việc đo lường trực tiếp nồng độ chất chuyển hóa trên
+lâm sàng cũng được sử dụng ở bệnh nhân nhi và người lớn. Trong những trường hợp này, các mẫu
+lâm sàng như huyết thanh, dịch não tủy, hoặc nước tiểu thường được phân tích bằng LC–tandem
+MS có hướng đích để đo các chất chuyển hóa như acid amin, acylcarnitine, và acid béo. Những
+phép đo này có thể giúp chẩn đoán các trường hợp rối loạn chuyển hóa bẩm sinh nhẹ hơn có thể đã
+bị bỏ sót bởi sàng lọc sơ sinh. Chúng cũng có thể giúp xác định các khiếm khuyết chuyển hóa thứ
+phát, chẳng hạn như những khiếm khuyết liên quan đến thiếu hụt dinh dưỡng hoặc mắc phải trong
+bối cảnh bệnh lý bổ sung. Ví dụ, những phép đo này hữu ích trong việc xác định căn nguyên của
+tăng amoniac máu không do xơ gan được bộc lộ bởi một yếu tố gây căng thẳng dị hóa như nhiễm
+trùng huyết ở một bệnh nhân có khiếm khuyết chu trình urê dưới lâm sàng hoặc mắc phải chưa
+được biết trước đó. Chuyển hóa học dựa trên MS được sử dụng bởi nhiều tổ chức thể thao khác nhau để phát hiện các
+chất chuyển hóa liên quan đến các chất bị cấm và bởi ngành công nghiệp dược phẩm để đánh giá
+nồng độ của dược phẩm và các chất chuyển hóa của chúng trong cả máu và mô. Các phân tích như
+vậy có thể cung cấp thông tin dược động học then chốt để hướng dẫn liều dùng thuốc và làm sáng
+tỏ độc tính học. Những phương pháp tiếp cận này cũng có thể hữu ích trong thực hành lâm sàng. Ví
+dụ, đau mạn tính và việc kiểm soát đau vẫn là một thách thức, và các di chứng của việc sử dụng và
+lạm dụng thuốc phiện/opioid là mối quan tâm của nhiều người hành nghề y, bệnh nhân của họ và
+gia đình bệnh nhân. Do đó, nhiều hệ thống bệnh án điện tử cố gắng đảm bảo bệnh nhân tiếp cận phù
+hợp và nhất quán với các thuốc giảm đau, trong khi người hành nghề y có thể cần một phương tiện
+để đảm bảo rằng bệnh nhân đang tuân thủ phác đồ được kê đơn. Một cách để theo dõi việc sử dụng
+thuốc là thực hiện LC–tandem MS có hướng đích để phát hiện các chất chuyển hóa thuốc cụ thể
+trong nước tiểu của bệnh nhân. Phương pháp tiếp cận này nhạy hơn các xét nghiệm miễn dịch thế
+hệ thứ nhất và có thể phát hiện một loạt các chất chuyển hóa liên quan đến các loại thuốc khác
+ngoài loại thuốc được kê đơn. Do các xét nghiệm miễn dịch thế hệ thứ nhất cũng thường dựa vào
+xét nghiệm MS khẳng định, chuyển hóa học thực hiện ngay từ đầu giúp giảm thời gian trả kết quả
+xét nghiệm và cũng có thể giảm chi phí bằng cách hạn chế nhiều xét nghiệm trên cùng một mẫu. CÁC ỨNG DỤNG LÂM SÀNG MỚI NỔI VÀ THỰC NGHIỆM
+Các ứng dụng lâm sàng hiện tại của chuyển hóa học phần lớn chỉ giới hạn ở các chỉ định được mô
+tả ở trên. Tuy nhiên, các nỗ lực liên tục đang nhằm mục đích mở rộng việc sử dụng chuyển hóa học
+để phát hiện các dấu ấn sinh học có thể giúp chẩn đoán bệnh hoặc tiên lượng. CÁC CHẤT CHUYỂN HÓA LÀ DẤU ẤN SINH HỌC CỦA BỆNH TẬT
+Đang ngày càng có nhiều công trình nghiên cứu trong các nghiên cứu đoàn hệ tiến cứu ở người về
+việc sử dụng chuyển hóa học, chủ yếu là các phương pháp tiếp cận dựa trên MS, để xác định theo
+kinh nghiệm các nhóm nhỏ chất chuyển hóa có nồng độ bị biến đổi liên quan đến sự phát triển hoặc
+tiến triển của bệnh tật. Các nỗ lực nhằm mô tả đặc điểm của các "dấu ấn chuyển hóa" (metabolic
+signature) này đã tập trung chủ yếu vào các bệnh phổ biến, đa yếu tố như đái tháo đường, bệnh tim
+mạch, và nhiều loại ung thư khác nhau vốn được đại diện tốt trong các nghiên cứu đoàn hệ tiến cứu
+lớn. Ví dụ, các nghiên cứu này đã xác định nồng độ bị biến đổi của các acid amin có liên quan đến
+chẩn đoán trong tương lai về đái tháo đường hoặc ung thư tụy. Các nỗ lực tương tự đã tăng nhanh
+trên nhiều bệnh lý khác nhau, từ các bệnh phổi mạn tính đến các rối loạn thần kinh/phát triển. Các nỗ lực bổ sung đã được thực hiện để đánh giá hệ chất chuyển hóa trong các mẫu bệnh nhân tại
+thời điểm biểu hiện cấp tính. Bởi vì nồng độ chất chuyển hóa bị biến đổi có thể liên quan đến một
+chẩn đoán lâm sàng và/hoặc kết cục cụ thể, ý tưởng là xác định một dấu ấn chất chuyển hóa giúp
+tạo thuận lợi cho chẩn đoán hoặc cung cấp thông tin tiên lượng. Phương pháp tiếp cận này đã được
+nghiên cứu, ví dụ, trong bối cảnh nhiễm trùng huyết và sốc nhiễm trùng, trong đó nồng độ lactate
+máu được đánh giá kết hợp với việc sử dụng các công cụ lâm sàng như Đánh giá Sinh lý Cấp tính
+và Sức khỏe Mạn tính (APACHE II) hoặc Thang điểm Đánh giá Suy cơ quan Liên tiếp (SOFA). Các nỗ lực gần đây hơn đã xác định một mối liên quan mạnh mẽ giữa tỷ lệ tử vong và một số acid
+amin bị biến đổi liên kết với rối loạn chức năng ty thể, làm nổi bật một mối liên hệ cơ chế tiềm năng
+giữa sinh bệnh học của nhiễm trùng huyết và các biến đổi chuyển hóa. Một hạn chế then chốt trong tất cả các nghiên cứu này là các nhà nghiên cứu chủ yếu đánh giá các
+mối tương quan giữa nồng độ chất chuyển hóa trong huyết tương máu và các bệnh lý phức tạp, đa
+hệ thống. Vẫn còn khó khăn để thu được hiểu biết sinh học về các cơ chế thúc đẩy những thay đổi
+này hoặc, thậm chí đơn giản hơn, (các) nguồn mô chính của những biến đổi này chỉ từ dữ liệu ở
+người, mà không có các thực nghiệm sâu hơn trong các hệ thống mô hình. TINH CHỈNH CHẨN ĐOÁN VÀ DỰ ĐOÁN ĐỘ NHẠY CẢM VỚI THUỐC
+Trái ngược với việc sử dụng các phương pháp tiếp cận dựa trên chuyển hóa học được mô tả ở trên
+trong các bệnh lý đa yếu tố, việc áp dụng các phương pháp này trong một số bối cảnh cụ thể có thể
+mang lại chẩn đoán ngay lập tức và gợi ý các can thiệp điều trị có thể hành động được. Một ví dụ cụ
+thể trong ung thư học liên quan đến sự hiểu biết về sinh bệnh học của các đột biến gây ung thư
+trong các đồng phân enzym chuyển hóa isocitrate dehydrogenase (IDH) 1 và 2. Chức năng bình
+thường của các enzym này là chuyển đổi lẫn nhau giữa isocitrate và α-ketoglutarate; tuy nhiên, các
+đột biến điểm đặc hiệu cho ung thư ở các enzym này làm biến đổi chức năng của enzym theo cách
+tạo ra hoạt tính mới (neomorphic) chuyển đổi isocitrate thành 2-hydroxyglutarate (2-HG). 2-HG là
+một chất chuyển hóa thường chỉ hiện diện ở mức rất thấp trong tế bào, nhưng khi có protein IDH
+đột biến, 2-HG được tạo ra và tích lũy đến mức cao. Sự gia tăng 2-HG có thể thúc đẩy những thay
+đổi trực tiếp góp phần vào sự ác tính; các đột biến IDH và sự tích lũy 2-HG được tìm thấy trong
+một số bệnh ung thư ở người, bao gồm các phân nhóm lâm sàng cụ thể của bệnh bạch cầu tủy cấp
+và u thần kinh đệm. Với sự tích lũy độc đáo và cụ thể của 2-HG trong các khối u đột biến này, việc
+phát hiện chất chuyển hóa này bằng các phương pháp tiếp cận dựa trên LC-MS và NMR đã được
+nghiên cứu cho cả mục đích chẩn đoán và như một phương tiện để đánh giá đáp ứng với thuốc. Ví
+dụ, các nhà nghiên cứu đã áp dụng các phương pháp tiếp cận dựa trên MRS để đánh giá sự tích lũy
+của 2-HG trong u thần kinh đệm, vì phát hiện này có thể xác định không xâm lấn các bệnh nhân có
+phân nhóm đột biến IDH của bệnh ung thư này (Hình 502-4). Chẩn đoán này cung cấp thông tin
+tiên lượng và xác định xem bệnh nhân có thể hưởng lợi từ các thuốc nhắm đích IDH đột biến vốn
+đã được chứng minh là có lợi cho các bệnh nhân có u thần kinh đệm đột biến IDH hay không. Về
+nguyên tắc, chuyển hóa học có thể xác định các dấu ấn sinh học bệnh tật khác để hỗ trợ chẩn đoán
+hoặc đánh giá điều trị theo những cách tương tự. DƯỢC CHUYỂN HÓA HỌC
+Ví dụ trước định vị chuyển hóa học như một cơ chế khả thi để đạt được một phương pháp tiếp cận
+cá nhân hóa hơn đối với y học. Lĩnh vực mới nổi là dược chuyển hóa học (pharmacometabolomics)
+nhằm mục đích đưa tính cá nhân hóa đi xa hơn bằng cách làm cho phương pháp tiếp cận này có thể
+áp dụng rộng rãi hơn trên các loại thuốc và tình trạng bệnh tật. Ý tưởng chung là liên kết dữ liệu
+dược động học (PK) và dược lực học (PD) với hồ sơ chuyển hóa học cơ bản, với mục tiêu tạo ra
+một mô hình dự đoán cho các đáp ứng PK và PD của từng cá nhân dựa trên hồ sơ chuyển hóa học
+của một bệnh nhân chưa từng dùng thuốc (naïve patient). Lý tưởng nhất, phương pháp tiếp cận này
+sẽ cho phép các bác sĩ lâm sàng lấy một bộ đo lường cơ bản và sau đó—ngay từ đầu (a priori)—
+chọn một liều cụ thể của một loại thuốc cụ thể để tạo ra hiệu quả mong muốn ở bệnh nhân cụ thể đó. Nếu thành công, phương pháp này có thể hạn chế cả việc chỉnh liều kéo dài của thuốc và việc
+chuyển đổi thuốc, rút ngắn và đơn giản hóa đáng kể phương pháp tiếp cận hiện tại đối với điều trị y
+khoa. CÁC KỸ THUẬT MỚI NỔI
+Trong khi các nỗ lực cải thiện các khả năng hiện có được thảo luận ở trên đang diễn ra liên tục, các
+đổi mới trong thiết bị đo đạc và tính toán đang cho phép thu thập và phân tích thông tin chất chuyển
+hóa mà trước đây là không thể.
+### Hình 502-4: Phổ 1H in vivo và phân tích chứng minh sự phát hiện 2-hydroxyglutarate (2-HG)
+[c502_04]
+trong các khối u não đột biến isocitrate dehydrogenase (IDH). A–C. Các phổ in vivo từ não bình
+thường (A) và các khối u (B–C) được hiển thị. Các thành phần của 2-HG, acid γ-aminobutyric
+(GABA), glutamate, và glutamine được hiển thị. Vị trí đo được chỉ ra bằng hộp màu vàng (voxel). 2-HG chỉ được nhìn thấy trong các khối u não đột biến IDH, nhưng không thấy ở não bình
+thường hoặc các khối u loại hoang dã. Được hiển thị trong ngoặc đơn là nồng độ chất chuyển
+hóa ước tính (mM) ± độ lệch chuẩn (s.d.). Cho, choline; Cr, creatine; Glu, glutamate; Gln, glutamine; Gly, glycine; Lac, lactate; Lip, lipid. Thước đo tỷ lệ, 1 cm. (Tái bản với sự cho phép từ
+C Choi et al: 2012.)
+ Nhãn trong sơ đồ: 3979 / A B C (xem sơ đồ gốc)
+## HÌNH ẢNH HỌC KHỐI PHỔ
+Hầu hết chuyển hóa học lâm sàng dựa trên phân tích vật liệu hàng loạt, nhưng ở một bệnh nhân
+riêng lẻ, có những vùng mô bình thường và mô bệnh lý, và việc hiểu được sự khác biệt về chuyển
+hóa ở những vùng này đòi hỏi cả độ phân giải nhạy cảm về không gian (hình ảnh học) và sự thẩm
+vấn (chuyển hóa học). Trong khi MRS có thể thực hiện một số chức năng này, nó bị giới hạn ở hình
+ảnh học đại thể (MRI) và các phương pháp tiếp cận chuyển hóa học tương đối kém nhạy (NMR). Ngược lại, các phương pháp tiếp cận dựa trên MS, mặc dù nhạy hơn, theo bản chất của chúng lại
+dựa vào sự phá hủy và đồng nhất hóa bệnh phẩm. Tiền đề của hình ảnh học khối phổ (mass
+spectrometry imaging - MSI) là khắc phục những hạn chế này của MRS và khối phổ. MSI kết hợp
+đánh giá mô học của mô với các phương pháp tiếp cận dựa trên MS để đánh giá sự khác biệt về
+không gian của các chất chuyển hóa. MSI như một kỹ thuật đã được tinh chỉnh cao nhất trong khoa
+học thần kinh và có thể cung cấp độ phân giải dưới mức tế bào. Nhìn chung, các lát mô mỏng được
+gắn trên một lam kính, và chuyển hóa học được thực hiện tại các điểm xác định trên khắp lam kính, mang lại thông tin không gian về vị trí trong lát cắt mô nơi các chất chuyển hóa được đo lường. Một
+phương pháp tiếp cận cụ thể sử dụng kỹ thuật giải hấp/ion hóa laser hỗ trợ bởi chất nền (matrix- assisted laser desorption/ionization - MALDI) kết hợp với MS. Trong MALDI, các mô được phủ
+một chất nền đặc biệt và tia laser MALDI quét từng điểm trên một lát mô, ion hóa các chất chuyển
+hóa tại từng vị trí để phân tích bằng máy khối phổ. Dữ liệu này sau đó có thể được tham chiếu trở
+lại hình ảnh của lát mô ban đầu (Hình 502-5). Phương pháp tiếp cận này đang được thử nghiệm để
+xác định các bờ khối u trong thời gian thực trong quá trình cắt bỏ và nhờ đó cung cấp cái nhìn sâu
+sắc về ranh giới giữa các mô bình thường và bất thường. TÍCH HỢP VỚI CÁC KỸ THUẬT “-OMICS” BỔ SUNG
+Ngày càng có nhiều mối quan tâm trong việc tích hợp dữ liệu chuyển hóa học với dữ liệu bắt nguồn
+từ các kỹ thuật “-omics” khác đánh giá, chẳng hạn như, hệ phiên mã hoặc hệ protein (Hình 502-1),
+một phương pháp tiếp cận được gọi là “phân tích đa omics” (multi-omics analysis). Đa omics tích
+hợp có thể cung cấp sự hiểu biết đầy đủ hơn về các cơ chế sinh học làm nền tảng cho các kiểu hình
+quan sát được và đang được sử dụng để nghiên cứu tính không đồng nhất trên các quần thể tế bào
+được xác định thông qua các phương pháp tiếp cận không gian và đơn tế bào. Ngoài ra, khi áp dụng
+cho các quần xã phức tạp như hệ vi sinh vật đường ruột, các phương pháp tiếp cận này có thể hỗ trợ
+phát hiện các con đường chuyển hóa chưa từng được mô tả đặc điểm trước đây mà có tác động đến
+sức khỏe con người. CẢI THIỆN CHUYỂN HÓA HỌC KHÔNG HƯỚNG ĐÍCH
+Việc nhận diện các tín hiệu chưa biết trong một phân tích chuyển hóa học không hướng đích vẫn là
+một trong những thách thức trung tâm trong lĩnh vực này. Như đã thảo luận ở trên, NMR có thể
+nhận diện dứt khoát các tín hiệu chưa biết nhưng lại kém hơn các phương pháp tiếp cận dựa trên
+MS về độ nhạy của nó và do đó về số lượng tín hiệu mà nó có thể phát hiện trong một mẫu nhất
+định. Để tận dụng độ nhạy của phát hiện dựa trên MS và vượt qua thách thức nhận diện chất chuyển
+hóa, các nhà nghiên cứu đang áp dụng các kỹ thuật tính toán, sử dụng các phân tích kiểu mạng lưới
+và các phương pháp tiếp cận dựa trên học máy để tinh giản quy trình. Phương pháp tiếp cận chung
+là kết hợp thông tin từ các nhiễu loạn sinh học đã biết (ví dụ: những thay đổi trong điều kiện thực
+nghiệm hoặc trạng thái bệnh tật), thông tin khối lượng và cấu trúc theo kinh nghiệm từ phân tích
+MS, và các mối tương quan với các chất chuyển hóa/con đường đã biết để đặt các chất chuyển hóa
+chưa biết vào bên trong các mạng lưới chuyển hóa hiện có. Mối quan tâm ngày càng tăng đối với học máy (một tập hợp con của trí tuệ nhân tạo), vốn tập trung
+vào việc huấn luyện các thuật toán để phân tích lượng lớn dữ liệu, đã dẫn đến việc nó được áp dụng
+để tạo thuận lợi cho việc phân tích và diễn giải dữ liệu chuyển hóa học. Các thuật toán này có thể
+được sử dụng để xác định các chất chưa biết trong các bộ dữ liệu chuyển hóa học không hướng đích
+và tìm ra các mô hình của các chất chuyển hóa liên kết, hoặc giữa các chất chuyển hóa và các dữ
+liệu khác, mà nếu không có thể bị bỏ sót bởi các phương pháp tiếp cận truyền thống. Hình 502-5: Hình ảnh học khối phổ cung cấp thông tin không gian xung quanh các chất chuyển
+hóa trong các mô. Mô được gắn lên một lam kính, và tia laser hoặc một phương pháp khác được
+sử dụng để ion hóa các chất chuyển hóa trong một phần riêng biệt của mô để phát hiện bằng
+khối phổ. Quá trình này được lặp lại khi tia laser quét qua mô, tạo ra một “hình ảnh” dựa trên
+nồng độ của một chất chuyển hóa được phát hiện tại mỗi điểm trong lát cắt mô.
+ Nhãn trong sơ đồ: Ionization (Ion hóa) (xem sơ đồ gốc)
+## TÓM TẮT
+Chuyển hóa học là một phần trong danh sách ngày càng tăng các kỹ thuật "-omics" có vai trò ngày
+càng tăng trong cả nghiên cứu và y học lâm sàng. Mặc dù còn non trẻ so với hệ gen học, sức mạnh
+### Hình minh họa Chương 502 (trang 9639)
+[c502_05]

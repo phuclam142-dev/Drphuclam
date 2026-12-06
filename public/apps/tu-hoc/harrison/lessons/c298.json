@@ -1,0 +1,98 @@
+{
+ "ch": 298,
+ "section": 7,
+ "title_vi": "Hen phế quản (Asthma)",
+ "title_en": "Asthma",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu định nghĩa hen phế quản (tắc nghẽn đường dẫn khí từng đợt, tăng đáp ứng và viêm đường dẫn khí).",
+  "Nắm được tỷ lệ hen nghề nghiệp ở người lớn và vai trò nền tảng của corticosteroid dạng hít (ICS)."
+ ],
+ "read": [
+  {
+   "t": "Hen phế quản đặc trưng bởi tắc nghẽn đường dẫn khí từng đợt (thường hồi phục), tăng đáp ứng phế quản và viêm đường dẫn khí (type 2 hoặc không phải type 2)."
+  },
+  {
+   "t": "Hen nghề nghiệp ước tính chiếm 10–25% các ca hen khởi phát ở người lớn. Corticosteroid dạng hít (ICS) là nền tảng của điều trị hen."
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ ước tính của hen nghề nghiệp trong các trường hợp hen khởi phát ở người lớn?",
+   "a": "Khoảng 10–25% các trường hợp."
+  },
+  {
+   "q": "Thuốc nền tảng trong điều trị kiểm soát hen phế quản?",
+   "a": "Corticosteroid dạng hít (ICS)."
+  },
+  {
+   "q": "Hiệu quả của liệu pháp miễn dịch dị nguyên dưới lưỡi (SLIT) trong điều trị hen hiện nay?",
+   "a": "Cơ sở bằng chứng về hiệu quả còn chưa đáng kể."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Hen nghề nghiệp được ước tính chiếm khoảng bao nhiêu phần trăm các trường hợp hen khởi phát ở người lớn?",
+   "o": [
+    "60–75%",
+    "0,5–1%",
+    "10–25%",
+    "90–95%"
+   ],
+   "a": 2,
+   "e": "Phơi nhiễm nghề nghiệp là nguyên nhân quan trọng, chiếm 10–25% các ca hen khởi phát tuổi trưởng thành.",
+   "ev": "Hen nghề nghiệp được ước tính chiếm 10– 25% các trường hợp hen khởi phát ở người lớn."
+  },
+  {
+   "q": "Nhóm thuốc nào đóng vai trò nền tảng trong điều trị kiểm soát lâu dài bệnh hen phế quản?",
+   "o": [
+    "Corticosteroid dạng hít (ICS)",
+    "Kháng sinh nhóm quinolone",
+    "Thuốc ức chế beta không chọn lọc",
+    "Lợi tiểu giữ kali"
+   ],
+   "a": 0,
+   "e": "ICS là nền tảng của điều trị hen nhờ kiểm soát tình trạng viêm đường dẫn khí.",
+   "ev": "ICS là nền tảng của điều tr"
+  },
+  {
+   "q": "Đánh giá của Harrison về cơ sở bằng chứng hiện tại của liệu pháp miễn dịch dị nguyên dưới lưỡi trong điều trị hen là gì?",
+   "o": [
+    "Là lựa chọn đầu tay thay thế hoàn toàn ICS",
+    "Cơ sở bằng chứng về hiệu quả còn chưa đáng kể",
+    "Chữa khỏi hoàn toàn 100% hen nặng",
+    "Gây tử vong ở 50% bệnh nhân"
+   ],
+   "a": 1,
+   "e": "Cơ sở bằng chứng về hiệu quả của liệu pháp miễn dịch dị nguyên dưới lưỡi trong hen là chưa đáng kể.",
+   "ev": "Cơ sở bằng chứng về hiệu quả của liệu pháp miễn dịch dị nguyên dưới lưỡi trong điều trị hen là chưa đáng kể."
+  },
+  {
+   "q": "Ba đặc trưng sinh lý bệnh cốt lõi của hen phế quản là gì?",
+   "o": [
+    "Tắc nghẽn tĩnh mạch chủ trên và phù áo khoác",
+    "Xơ hóa kẽ không hồi phục, tăng áp phổi và giãn phế nang toàn bộ",
+    "Tràn dịch màng phổi mủ, hoại tử nhu mô và hang lao",
+    "Tắc nghẽn đường dẫn khí từng đợt, tăng đáp ứng đường dẫn khí và viêm đường dẫn khí"
+   ],
+   "a": 3,
+   "e": "Hen đặc trưng bởi tắc nghẽn đường dẫn khí từng đợt (thường hồi phục), tăng đáp ứng và viêm đường dẫn khí.",
+   "ev": "tắc nghẽn đường dẫn khí từng đợt và tăng đáp ứng đường dẫn khí (airway hyperresponsiveness), thường đi kèm với viêm đường dẫn khí."
+  },
+  {
+   "q": "Phân loại kiểu nội hình viêm đường dẫn khí chính trong hen phế quản hiện nay gồm những nhóm nào?",
+   "o": [
+    "Viêm Type 2 và Không phải Type 2",
+    "Viêm mủ và Viêm hoại tử bã đậu",
+    "Viêm hạt và Viêm xuất tiết fibrin",
+    "Chỉ có viêm do bạch cầu đơn nhân"
+   ],
+   "a": 0,
+   "e": "Viêm đường dẫn khí trong hen được chia thành nhóm Type 2 (tăng ái toan/IgE) và Không phải Type 2.",
+   "ev": "VIÊM ĐƯỜNG DẪN KHÍ (VIÊM TYPE 2 VÀ KHÔNG PHẢI TYPE 2)"
+  }
+ ],
+ "imgq": []
+}

@@ -1,0 +1,102 @@
+{
+ "ch": 336,
+ "section": 10,
+ "title_vi": "Rối loạn hấp thu",
+ "title_en": "Disorders of Absorption",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Hiểu được khái niệm chung về các giai đoạn xử lý chất dinh dưỡng qua đường ruột và tầm quan trọng của thước đo khách quan khi đánh giá tiêu chảy.",
+  "Nêu được cơ chế điều trị tiêu chảy bằng chất gắn acid mật, cách tiếp cận ban đầu với không dung nạp lactose và hậu quả của biến thể mất chức năng SLC5A1."
+ ],
+ "read": [
+  {
+   "t": "Các hội chứng kém hấp thu phát sinh khi một bệnh lý đường tiêu hóa ảnh hưởng đến một hoặc nhiều giai đoạn trong ba giai đoạn xử lý chất dinh dưỡng qua đường ruột. Do thói quen đại tiện bình thường dao động rất rộng — từ 2 đến 4 lần mỗi ngày cho tới 1 lần mỗi tuần — việc sử dụng một thước đo khách quan về tiêu chảy là rất quan trọng để định hướng đánh giá lâm sàng."
+  },
+  {
+   "t": "Trong xử trí một số rối loạn hấp thu cụ thể, các chất gắn acid mật giúp giảm tiêu chảy nhờ liên kết với acid mật để ngăn sự tràn vào đại tràng. Khi nghi ngờ không dung nạp lactose, bước tiếp cận ban đầu phổ biến là thiết lập chế độ ăn loại trừ lactose và theo dõi sự thuyên giảm triệu chứng. Về mặt di truyền phân tử, SLC5A1 chủ động vận chuyển glucose hoặc galactose kết cặp với đồng vận chuyển natri; những bệnh nhân đồng hợp tử biến thể mất chức năng gen này sẽ bị tiêu chảy bẩm sinh nghiêm trọng và có thể tử vong nếu không được nhận biết."
+  }
+ ],
+ "points": [
+  {
+   "q": "Vì sao cần dùng thước đo khách quan khi đánh giá tiêu chảy thay vì chỉ dựa vào số lần đi tiêu?",
+   "a": "Vì thói quen đi tiêu bình thường rất dao động, từ 2 đến 4 lần mỗi ngày cho đến 1 lần mỗi tuần, nên cần thước đo khách quan để định hướng đánh giá chính xác."
+  },
+  {
+   "q": "Cơ chế tác dụng của các chất gắn acid mật trong điều trị tiêu chảy là gì?",
+   "a": "Liên kết với acid mật trong lòng ruột để ngăn ngừa sự tràn acid mật vào đại tràng, từ đó làm giảm tiêu chảy."
+  },
+  {
+   "q": "Cách tiếp cận ban đầu phổ biến khi nghi ngờ bệnh nhân không dung nạp lactose là gì?",
+   "a": "Thiết lập một chế độ ăn loại trừ lactose và đánh giá sự thuyên giảm của các triệu chứng."
+  },
+  {
+   "q": "Vai trò sinh lý của SLC5A1 và biểu hiện khi mang biến thể mất chức năng đồng hợp tử là gì?",
+   "a": "SLC5A1 chủ động vận chuyển glucose hoặc galactose kết cặp với đồng vận chuyển natri; bệnh nhân đồng hợp tử biến thể mất chức năng bị tiêu chảy bẩm sinh nghiêm trọng và tử vong nếu không được nhận biết."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Các rối loạn hấp thu đường tiêu hóa ảnh hưởng đến cấu trúc quá trình sinh lý nào sau đây?",
+   "o": [
+    "Duy nhất giai đoạn bài tiết dịch mật tại túi mật",
+    "Một hoặc nhiều giai đoạn trong ba giai đoạn xử lý chất dinh dưỡng qua đường ruột",
+    "Duy nhất sự co bóp của cơ thắt thực quản trên",
+    "Quá trình lọc cầu thận và tái hấp thu ống thận"
+   ],
+   "a": 1,
+   "e": "Các rối loạn hấp thu ảnh hưởng đến một hoặc nhiều giai đoạn trong ba giai đoạn xử lý chất dinh dưỡng qua đường ruột.",
+   "ev": "Những rối loạn này ảnh hưởng đến một hoặc nhiều giai đoạn trong ba giai đoạn xử lý chất dinh dưỡng qua đường ruột."
+  },
+  {
+   "q": "Thói quen đi tiêu bình thường có thể dao động trong khoảng nào, khiến việc đánh giá tiêu chảy cần một thước đo khách quan?",
+   "o": [
+    "Từ 1 lần/ngày đến 1 lần/tháng",
+    "Từ 5 đến 8 lần mỗi ngày cho đến 1 lần mỗi 2 tuần",
+    "Luôn cố định 1 lần mỗi ngày ở mọi người",
+    "Từ 2 đến 4 lần mỗi ngày cho đến 1 lần mỗi tuần"
+   ],
+   "a": 3,
+   "e": "Vì thói quen đi tiêu bình thường dao động từ 2 đến 4 lần/ngày đến 1 lần/tuần nên cần sử dụng thước đo khách quan về tiêu chảy để định hướng đánh giá.",
+   "ev": "Vì thói quen đi tiêu bình thường có thể dao động từ 2 đến 4 lần đi tiêu mỗi ngày cho đến 1 lần đi tiêu mỗi tuần, nên việc sử dụng một thước đo khách quan về tiêu chảy để giúp định hướng đánh giá là rất quan trọng."
+  },
+  {
+   "q": "Các chất gắn acid mật làm giảm tiêu chảy thông qua cơ chế nào?",
+   "o": [
+    "Liên kết với acid mật để ngăn ngừa sự tràn vào đại tràng",
+    "Ức chế bơm Na+/K+-ATPase ở tế bào biểu mô ruột non",
+    "Kích thích trực tiếp tái hấp thu glucose qua SLC5A1",
+    "Làm chậm tháo rỗng dạ dày bằng cơ chế kháng cholinergic"
+   ],
+   "a": 0,
+   "e": "Các chất gắn acid mật có hiệu quả làm giảm tiêu chảy bằng cách liên kết với acid mật để ngăn ngừa sự tràn vào đại tràng.",
+   "ev": "Điều trị Các chất gắn acid mật có hiệu quả trong việc làm giảm tiêu chảy bằng cách liên kết với acid mật để ngăn ngừa sự tràn vào đại tràng."
+  },
+  {
+   "q": "Bước tiếp cận ban đầu phổ biến khi nghi ngờ bệnh nhân không dung nạp lactose là gì?",
+   "o": [
+    "Thiết lập chế độ ăn loại trừ lactose và đánh giá sự thuyên giảm triệu chứng",
+    "Sinh thiết tá tràng ngay lập tức",
+    "Dùng chất gắn acid mật liều cao kéo dài",
+    "Nội soi đại tràng toàn bộ kèm cắt polyp"
+   ],
+   "a": 0,
+   "e": "Khi nghi ngờ không dung nạp lactose, cách tiếp cận ban đầu phổ biến là thiết lập chế độ ăn loại trừ lactose và đánh giá sự cải thiện triệu chứng.",
+   "ev": "Chẩn đoán Khi nghi ngờ không dung nạp lactose, một cách tiếp cận ban đầu phổ biến là thiết lập một chế độ ăn loại trừ lactose và đánh giá sự thuyên giảm của các triệu chứng."
+  },
+  {
+   "q": "Biến thể mất chức năng đồng hợp tử ở gen SLC5A1 gây ra hậu quả lâm sàng nào?",
+   "o": [
+    "Táo bón mạn tính mức độ nhẹ ở tuổi trưởng thành",
+    "Ợ nóng và thoát vị khe hoành thể trượt",
+    "Tiêu chảy bẩm sinh nghiêm trọng và tử vong nếu không được nhận biết",
+    "Tăng hấp thu lipid gây gan nhiễm mỡ cấp"
+   ],
+   "a": 2,
+   "e": "SLC5A1 chủ động vận chuyển glucose/galactose kết cặp với đồng vận chuyển natri; đồng hợp tử biến thể mất chức năng gây tiêu chảy bẩm sinh nghiêm trọng và tử vong nếu không được nhận biết.",
+   "ev": "SLC5A1 chủ động vận chuyển glucose hoặc galactose kết cặp với đồng vận chuyển natri; những bệnh nhân đồng hợp tử về các biến thể mất chức năng này bị tiêu chảy bẩm sinh nghiêm trọng và tử vong nếu không được nhận biết."
+  }
+ ],
+ "imgq": []
+}

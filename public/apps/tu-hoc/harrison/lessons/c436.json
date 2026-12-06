@@ -1,0 +1,102 @@
+{
+ "ch": 436,
+ "section": 13,
+ "title_vi": "Cơn co giật và Động kinh",
+ "title_en": "Seizures and Epilepsy",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Phân biệt khái niệm cơn co giật (seizure) với bệnh động kinh (epilepsy) và các nguyên nhân co giật sơ sinh sớm.",
+  "Nắm vững nguyên tắc khai thác bệnh sử và khởi trị thuốc chống cơn co giật (ASD)."
+ ],
+ "read": [
+  {
+   "t": "Cơn co giật (seizure) là sự xuất hiện thoáng qua các dấu hiệu hoặc triệu chứng do hoạt động nơ-ron quá mức hoặc đồng bộ bất thường trong não. Trong khi đó, động kinh (epilepsy) mô tả tình trạng người bệnh có nguy cơ tái phát cơn co giật do một quá trình bệnh lý mạn tính tiềm ẩn. Các cơn co giật được phân loại theo khởi phát cục bộ (có thể tiến triển thành toàn thể) hoặc toàn thể."
+  },
+  {
+   "t": "Ở trẻ sơ sinh, hạ đường huyết và hạ canxi máu thứ phát sau tổn thương chu sinh là các nguyên nhân gây co giật sớm sau sinh cần lưu ý. Trong thực hành, điều trị bằng thuốc chống cơn co giật là trụ cột cho hầu hết người bệnh động kinh; cần tránh các thuốc có chống chỉ định theo tố bẩm của bệnh nhân và thường khởi đầu bằng liều thấp nhất khuyến cáo."
+  }
+ ],
+ "points": [
+  {
+   "q": "Sự khác biệt cơ bản giữa cơn co giật (seizure) và động kinh (epilepsy) là gì?",
+   "a": "Cơn co giật là biểu hiện thoáng qua do hoạt động nơ-ron quá mức/đồng bộ bất thường; động kinh là tình trạng có nguy cơ tái phát cơn do bệnh lý mạn tính tiềm ẩn."
+  },
+  {
+   "q": "Hai rối loạn chuyển hóa nào thường gây co giật sớm sau sinh liên quan đến tổn thương chu sinh?",
+   "a": "Hạ đường huyết và hạ canxi máu xảy ra như biến chứng thứ phát của tổn thương chu sinh."
+  },
+  {
+   "q": "Khai thác bệnh sử ở bệnh nhân co giật cần chú trọng yếu tố nào?",
+   "a": "Tập trung vào các yếu tố nguy cơ, biến cố tiền triệu/thuận lợi và phân biệt với các hội chứng không do động kinh."
+  },
+  {
+   "q": "Nguyên tắc chọn liều khởi đầu thuốc chống cơn co giật (ASD)?",
+   "a": "Thuốc chống cơn co giật là trụ cột điều trị; tránh thuốc chống chỉ định ở người có tố bẩm nguy cơ và thường khởi đầu bằng mức liều thấp nhất trong bảng liều lượng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Định nghĩa chính xác nhất về cơn co giật (seizure) là gì?",
+   "o": [
+    "Sự xuất hiện thoáng qua của dấu hiệu/triệu chứng do hoạt động nơ-ron quá mức hoặc đồng bộ bất thường trong não",
+    "Tình trạng mất ý thức kéo dài trên 24 giờ do hạ huyết áp tư thế",
+    "Mọi cơn co cứng cơ ngoại biên không có nguồn gốc thần kinh trung ương",
+    "Tình trạng có ít nhất 5 cơn động kinh trong cùng một năm"
+   ],
+   "a": 0,
+   "e": "Cơn co giật được định nghĩa là biểu hiện lâm sàng thoáng qua do hoạt động nơ-ron quá mức hoặc đồng bộ bất thường ở não.",
+   "ev": "là sự xuất hiện thoáng qua của các dấu hiệu hoặc triệu chứng do hoạt động nơ-ron quá mức hoặc đồng bộ bất thường trong não bộ."
+  },
+  {
+   "q": "Đặc điểm nào phân biệt bệnh động kinh (epilepsy) với một cơn co giật đơn lẻ do kích thích cấp tính?",
+   "o": [
+    "Cơn chỉ xảy ra khi sốt cao trên 40°C",
+    "Người bệnh có nguy cơ bị các cơn co giật tái phát do một quá trình bệnh lý mạn tính tiềm ẩn",
+    "Luôn khởi phát cục bộ và không bao giờ toàn thể hóa",
+    "Không đáp ứng với bất kỳ thuốc chống cơn co giật nào"
+   ],
+   "a": 1,
+   "e": "Động kinh phản ánh khuynh hướng tái phát cơn co giật bắt nguồn từ một quá trình bệnh lý mạn tính tiềm ẩn.",
+   "ev": "Động kinh mô tả một tình trạng trong đó một người có nguy cơ bị các cơn co giật tái phát do một quá trình bệnh lý mạn tính tiềm ẩn."
+  },
+  {
+   "q": "Hai nguyên nhân chuyển hóa nào sau đây thường xảy ra thứ phát sau tổn thương chu sinh và gây co giật sớm sau sinh?",
+   "o": [
+    "Tăng natri máu và tăng magie máu",
+    "Tăng kali máu và nhiễm kiềm chuyển hóa",
+    "Hạ đường huyết và hạ canxi máu",
+    "Hạ acid uric máu và tăng phospho máu"
+   ],
+   "a": 2,
+   "e": "Hạ đường huyết và hạ canxi máu có thể xuất hiện thứ phát sau tổn thương chu sinh và gây co giật sớm ở trẻ sơ sinh.",
+   "ev": "Hạ đường huyết và hạ canxi máu, có thể xảy ra như các biến chứng thứ phát của tổn thương chu sinh, cũng là các nguyên nhân gây co giật sớm sau sinh."
+  },
+  {
+   "q": "Khi bắt đầu kê đơn thuốc chống cơn co giật (ASD) cho bệnh nhân động kinh, nguyên tắc chọn liều khởi đầu thường gặp là gì?",
+   "o": [
+    "Luôn dùng ngay liều tối đa dung nạp trong ngày đầu",
+    "Chỉ dùng thuốc khi cơn kéo dài trên 30 phút",
+    "Dùng phối hợp ít nhất ba thuốc ngay từ đầu",
+    "Thường chọn giá trị thấp nhất trong khoảng liều lượng khuyến cáo"
+   ],
+   "a": 3,
+   "e": "Điều trị ASD là trụ cột cho hầu hết bệnh nhân và liều khởi đầu thường là giá trị thấp nhất được liệt kê trong bảng liều lượng.",
+   "ev": "Liều khởi đầu thường là giá trị thấp nhất được liệt kê trong cột liều lượng ở Bảng 436-9."
+  },
+  {
+   "q": "Ngoài các yếu tố nguy cơ, việc khai thác bệnh sử bệnh nhân nghi ngờ cơn co giật cần chú trọng nội dung nào?",
+   "o": [
+    "Các biến cố tiền triệu hoặc yếu tố thuận lợi khởi phát cơn",
+    "Chỉ cần hỏi tiền sử phẫu thuật răng hàm mặt",
+    "Chỉ cần ghi nhận nhóm máu ABO",
+    "Bỏ qua chẩn đoán phân biệt với các hội chứng không do động kinh"
+   ],
+   "a": 0,
+   "e": "Bệnh sử cần tập trung vào các yếu tố nguy cơ, biến cố tiền triệu/thuận lợi và phân biệt với các hội chứng không do động kinh.",
+   "ev": "Bệnh sử cũng nên tập trung vào các yếu tố nguy cơ và các biến cố tiền triệu/thuận lợi."
+  }
+ ],
+ "imgq": []
+}

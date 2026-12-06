@@ -1,0 +1,102 @@
+{
+ "ch": 450,
+ "section": 13,
+ "title_vi": "Các Rối loạn Thất điều",
+ "title_en": "Ataxic Disorders",
+ "src": "Harrison 2025 (bản dịch VN)",
+ "status": "authored",
+ "updated": "2026-12-06",
+ "objectives": [
+  "Nhận biết bộ triệu chứng lâm sàng điển hình của thất điều tiểu não và giá trị của tốc độ tiến triển trong định hướng căn nguyên.",
+  "Nắm được cơ chế mở rộng đoạn lặp trong một số SCA (SCA8, SCA10, SCA12), vai trò của Ataxin-2 với ALS, đột biến mtDNA và tổn thương tim trong thất điều di truyền."
+ ],
+ "read": [
+  {
+   "t": "Biểu hiện của thất điều bao gồm suy giảm dáng đi, giọng nói không rõ kiểu \"ngắt quãng\" (scanning), nhìn mờ do rung giật nhãn cầu, mất phối hợp động tác tay và run khi vận động. Việc đánh giá tốc độ và kiểu hình phát triển triệu chứng tiểu não giúp thu hẹp chẩn đoán phân biệt; đồng thời phải nhận diện và xử trí kịp thời các tổn thương dạng khối."
+  },
+  {
+   "t": "Về di truyền học, nhiều thể thất điều tiểu não gai (SCA) do mở rộng đoạn lặp không dịch mã: SCA8 (CTG), SCA12 (CAG) và SCA10 (pentanucleotide); Ataxin-2 cũng là yếu tố nguy cơ quan trọng của ALS rải rác. Ngoài ra, có 30 đột biến điểm mtDNA và 60 đột biến mất đoạn mtDNA gây bệnh liên quan thất điều; một thể thất điều đồng hợp tử đoạn lặp GAA mở rộng (>95% ca) có tổn thương tim ở tới 90% bệnh nhân."
+  }
+ ],
+ "points": [
+  {
+   "q": "Các triệu chứng cơ năng và thực thể đặc trưng của hội chứng thất điều là gì?",
+   "a": "Suy giảm dáng đi, giọng nói không rõ (\"ngắt quãng\" / scanning), nhìn mờ do rung giật nhãn cầu, mất phối hợp động tác tay và run khi vận động."
+  },
+  {
+   "q": "Đoạn lặp không dịch mã nào gây ra SCA8, SCA10 và SCA12, và vai trò của Ataxin-2?",
+   "a": "SCA8 do đoạn lặp CTG không dịch mã, SCA12 do CAG không dịch mã, SCA10 do pentanucleotide không dịch mã; Ataxin-2 còn là yếu tố nguy cơ quan trọng của ALS rải rác."
+  },
+  {
+   "q": "Tần suất đột biến mtDNA liên quan bệnh lý ty thể và thất điều được ghi nhận ra sao?",
+   "a": "Đã biết 30 đột biến điểm mtDNA gây bệnh và 60 loại đột biến mất đoạn mtDNA khác nhau, một vài trong số đó gây hoặc liên quan đến thất điều."
+  },
+  {
+   "q": "Tỷ lệ đồng hợp tử đoạn lặp GAA và tổn thương tim trong thể thất điều di truyền lặn điển hình?",
+   "a": "Đồng hợp tử đoạn lặp GAA mở rộng gặp ở >95% bệnh nhân, và tổn thương tim xảy ra ở 90% bệnh nhân."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tập hợp biểu hiện lâm sàng nào sau đây mô tả đúng các triệu chứng cơ năng và thực thể của thất điều?",
+   "o": [
+    "Suy giảm dáng đi, giọng nói ngắt quãng (scanning), nhìn mờ do rung giật nhãn cầu, mất phối hợp tay và run khi vận động",
+    "Yếu cơ gốc chi đối xứng kèm mất cảm giác đau nhiệt kiểu áo khoác",
+    "Run khi nghỉ tần số thấp kèm mất khứu giác và cứng đờ",
+    "Đau đầu nửa bên kèm sợ ánh sáng và ám điểm lấp lánh"
+   ],
+   "a": 0,
+   "e": "Các triệu chứng điển hình của thất điều gồm rối loạn dáng đi, nói ngắt quãng (scanning), nhìn mờ do rung giật nhãn cầu, mất phối hợp tay và run khi vận động.",
+   "ev": "Các triệu chứng cơ năng và thực thể của thất điều bao gồm suy giảm dáng đi, giọng nói không rõ (\"ngắt quãng\" [scanning]), nhìn mờ do rung giật nhãn cầu, mất phối hợp động tác tay và run khi vận động."
+  },
+  {
+   "q": "Các thể thất điều tiểu não gai SCA8, SCA12 và SCA10 lần lượt do sự mở rộng các đoạn lặp không dịch mã nào gây ra?",
+   "o": [
+    "SCA8: CGG; SCA12: GAA; SCA10: hexanucleotide",
+    "SCA8: CTG; SCA12: CAG; SCA10: pentanucleotide",
+    "SCA8: CAG mã hóa; SCA12: CTG; SCA10: trinucleotide",
+    "Cả ba đều do mất đoạn lớn trên nhiễm sắc thể X"
+   ],
+   "a": 1,
+   "e": "SCA8 do đoạn lặp CTG không dịch mã, SCA12 liên kết đoạn lặp CAG không dịch mã, và SCA10 do đoạn lặp pentanucleotide không dịch mã.",
+   "ev": "SCA8 là do sự mở rộng đoạn lặp CTG không dịch mã, SCA12 liên kết với đoạn lặp CAG không dịch mã, và SCA10 là do đoạn lặp pentanucleotide không dịch mã gây ra."
+  },
+  {
+   "q": "Protein tiểu não nào đồng thời là một yếu tố nguy cơ quan trọng đối với bệnh xơ cứng cột bên teo cơ (ALS) rải rác?",
+   "o": [
+    "PrPSc",
+    "Ataxin-7",
+    "Ataxin-2",
+    "Dystrophin"
+   ],
+   "a": 2,
+   "e": "Bên cạnh liên quan tới thất điều, Ataxin-2 cũng là một yếu tố nguy cơ quan trọng đối với ALS rải rác.",
+   "ev": "Ataxin-2 cũng là một yếu tố nguy cơ quan trọng đối với bệnh xơ cứng cột bên teo cơ (ALS) rải rác."
+  },
+  {
+   "q": "Trong thể thất điều di truyền đặc trưng bởi đồng hợp tử đoạn lặp GAA mở rộng (>95% bệnh nhân), tỷ lệ xảy ra tổn thương tim là bao nhiêu?",
+   "o": [
+    "90% bệnh nhân",
+    "Khoảng 25%",
+    "Khoảng 5%",
+    "Chưa từng ghi nhận tổn thương tim"
+   ],
+   "a": 0,
+   "e": "Thể bệnh có đồng hợp tử đoạn lặp GAA mở rộng (>95% bệnh nhân) gây tổn thương tim ở tới 90% bệnh nhân.",
+   "ev": "Tổn thương tim xảy ra ở 90% bệnh nhân. || Có tình trạng đồng hợp tử về các đoạn lặp GAA mở rộng ở >95% bệnh nhân."
+  },
+  {
+   "q": "Số lượng đột biến điểm và đột biến mất đoạn mtDNA gây bệnh đã được biết đến (trong đó một số gây hoặc liên quan thất điều) là bao nhiêu?",
+   "o": [
+    "Chỉ có duy nhất 1 đột biến điểm mtDNA",
+    "3 đột biến điểm và 6 đột biến mất đoạn",
+    "300 đột biến điểm và không có đột biến mất đoạn",
+    "30 đột biến điểm mtDNA gây bệnh và 60 loại đột biến mất đoạn mtDNA khác nhau"
+   ],
+   "a": 3,
+   "e": "Đã biết 30 đột biến điểm mtDNA gây bệnh và 60 loại đột biến mất đoạn mtDNA khác nhau, một số liên quan đến thất điều.",
+   "ev": "Ba mươi đột biến điểm mtDNA gây bệnh và 60 loại đột biến mất đoạn mtDNA khác nhau đã được biết đến, một vài trong số đó gây ra hoặc liên quan đến thất điều"
+  }
+ ],
+ "imgq": []
+}

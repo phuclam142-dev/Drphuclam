@@ -1,0 +1,1223 @@
+# Chương 126: Hệ gen học vi sinh vật và bệnh truyền
+Chương 126: Hệ gen học vi sinh vật và bệnh truyền nhiễm (Microbial
+Genomics and Infectious Disease)
+126 Hệ gen học vi sinh vật và bệnh truyền nhiễm
+Roby P. Bhattacharyya, Yonatan H. Grad, Deborah T. Hung
+Cũng giống như kính hiển vi đã mở ra thế giới vi sinh học bằng cách cung cấp một công cụ để quan
+sát các vi sinh vật, những tiến bộ công nghệ trong hệ gen học (genomics) cung cấp cho các nhà vi
+sinh vật học những phương pháp mạnh mẽ để mô tả bản đồ di truyền làm nền tảng cho mọi vi sinh
+vật với độ phân giải chưa từng có, qua đó làm sáng tỏ các tương tác phức tạp và động học của
+chúng với nhau, với môi trường và với sức khỏe con người. Lĩnh vực hệ gen học bệnh truyền nhiễm
+bao gồm một ranh giới nghiên cứu chủ động rộng lớn đang làm biến đổi sức khỏe cộng đồng và
+thực hành lâm sàng các bệnh truyền nhiễm. Mặc dù di truyền học từ lâu đã đóng vai trò then chốt
+trong việc làm sáng tỏ quá trình nhiễm trùng và tác động đến lâm sàng bệnh truyền nhiễm, khả năng
+mở rộng tư duy và phương pháp tiếp cận của chúng ta vượt ra ngoài việc nghiên cứu các gen đơn lẻ
+sang khảo sát trình tự, cấu trúc và chức năng của toàn bộ hệ gen cho phép chúng ta xác định các khả
+năng mới cho nghiên cứu và các cơ hội để thay đổi thực hành lâm sàng cùng việc giám sát bệnh tật. Từ việc phát triển các công cụ chẩn đoán có độ nhạy, độ đặc hiệu và tốc độ chưa từng có cho đến
+việc thiết kế các công cụ giám sát và can thiệp y tế công cộng mới, những đổi mới kỹ thuật và thống
+kê trong hệ gen học đang định hình lại sự hiểu biết của chúng ta về ảnh hưởng của thế giới vi sinh
+vật đối với sức khỏe con người, đồng thời cung cấp cho chúng ta những công cụ mới để chẩn đoán, theo dõi và chống lại nhiễm trùng. Trong chương này, chúng tôi khám phá việc ứng dụng các
+phương pháp hệ gen học vào các mầm bệnh vi sinh vật và các bệnh nhiễm trùng do chúng gây ra. Chúng tôi thảo luận về những đổi mới đang thúc đẩy sự phát triển của các phương pháp tiếp cận
+chẩn đoán cũng như việc phát hiện các mầm bệnh mới, mang lại hiểu biết sâu sắc về các phương
+pháp và mô hình điều trị mới, đồng thời thúc đẩy các phương pháp trong dịch tễ học bệnh truyền
+nhiễm và nghiên cứu sự tiến hóa của mầm bệnh có thể định hướng cho các biện pháp kiểm soát
+nhiễm khuẩn, các đáp ứng y tế công cộng đối với các đợt bùng phát và sự phát triển vắc-xin. Chúng
+tôi dựa trên các ví dụ trong thực hành hiện tại và từ các y văn khoa học gần đây như những cột mốc
+chỉ ra cách mà hệ gen học mầm bệnh có thể ảnh hưởng đến các bệnh truyền nhiễm trong ngắn hạn
+và dài hạn, đồng thời chúng tôi nhấn mạnh các ứng dụng đối với SARS-CoV-2 và đại dịch COVID- 19. Bảng 126-1 cung cấp các định nghĩa cho một số thuật ngữ quan trọng được sử dụng trong hệ
+gen học. CHẨN ĐOÁN VI SINH VẬT
+Các mục tiêu cơ bản của một phòng xét nghiệm vi sinh lâm sàng là xác định sự hiện diện của một
+mầm bệnh trong mẫu bệnh phẩm lâm sàng, định danh mầm bệnh đó và, khi có thể, cung cấp các
+thông tin khác có thể giúp hướng dẫn xử trí lâm sàng và ảnh hưởng đến tiên lượng, chẳng hạn như
+hồ sơ nhạy cảm kháng sinh hoặc sự hiện diện của các yếu tố độc lực. Cho đến nay, các phòng xét
+nghiệm vi sinh lâm sàng phần lớn tiếp cận các mục tiêu này theo kiểu hình thông qua các xét
+nghiệm dựa trên sự phát triển (nuôi cấy) và các thử nghiệm sinh hóa. Chẳng hạn, vi khuẩn trước đây
+được phân nhóm theo thuật toán thành các loài dựa trên hình thái vi thể đặc trưng, nhu cầu dinh
+dưỡng để phát triển và khả năng xúc tác một số phản ứng nhất định. Tính nhạy cảm với kháng sinh
+trong hầu hết các trường hợp vẫn được xác định bằng cách đánh giá sự phát triển của vi khuẩn khi
+có mặt kháng sinh.
+Với cuộc cách mạng giải trình tự mở đường cho việc tiếp cận dễ dàng toàn bộ hệ gen của mầm bệnh, chúng ta có thể xác định một cách có hệ thống hơn cơ sở di truyền cho các kiểu hình có thể quan sát
+được này. So với các phương pháp dựa trên nuôi cấy truyền thống cho chẩn đoán vi khuẩn đang
+chiếm ưu thế trong phòng xét nghiệm vi sinh lâm sàng, các chẩn đoán dựa trên axit nucleic được
+xây dựng trên thông tin hệ gen này hứa hẹn cải thiện tốc độ, độ nhạy, độ đặc hiệu và bề rộng thông
+tin. Cầu nối giữa các phòng xét nghiệm lâm sàng và nghiên cứu, những sự thích ứng của các công
+nghệ hệ gen đã bắt đầu thực hiện lời hứa này (Bảng 126-2). CÁC HẠN CHẾ TRONG LỊCH SỬ VÀ TIẾN BỘ THÔNG QUA CÁC
+## PHƯƠNG PHÁP DI TRUYỀN HỌC
+Cuộc cách mạng chẩn đoán phân tử trong phòng xét nghiệm vi sinh lâm sàng đang diễn ra mạnh mẽ, ra đời từ sự cần thiết trong nỗ lực định danh và mô tả các vi sinh vật khó nuôi cấy bằng các phương
+pháp truyền thống. Trong lịch sử, việc chẩn đoán nhiều mầm bệnh được gọi là không thể nuôi cấy
+phần lớn dựa vào huyết thanh học và phát hiện kháng nguyên. Tuy nhiên, các phương pháp này chỉ
+cung cấp thông tin lâm sàng hạn chế do độ nhạy và độ đặc hiệu dưới mức tối ưu, và đối với huyết
+thanh học là sự chậm trễ kéo dài làm giảm tính hữu dụng của chúng trong xử trí bệnh nhân theo thời
+gian thực cùng với việc không thể mô tả mầm bệnh vượt ra ngoài việc xác định sự phơi nhiễm trong
+quá khứ. Các xét nghiệm mới hơn để phát hiện mầm bệnh dựa trên thành phần axit nucleic đã mang
+lại những cải tiến trong các trường hợp được chọn lọc khi áp dụng. Không giống như phát hiện mầm bệnh trực tiếp, chẩn đoán huyết thanh học—đo lường đáp ứng của
+vật chủ đối với sự phơi nhiễm mầm bệnh—thường chỉ có thể được thực hiện hồi cứu, đòi hỏi cả
+mẫu huyết thanh giai đoạn cấp và giai đoạn hồi phục. Đối với các bệnh nhiễm trùng mạn tính, việc
+phân biệt nhiễm trùng thể hoạt động với thể tiềm ẩn hoặc xác định sự phơi nhiễm lặp lại chỉ dựa
+vào huyết thanh học có thể khó khăn hoặc không thể thực hiện được, tùy thuộc vào hội chứng. Ngoài ra, chẩn đoán huyết thanh học có độ nhạy thay đổi, tùy thuộc vào sinh vật và tình trạng miễn
+dịch của bệnh nhân. Ví dụ, bệnh lao nổi tiếng là khó xác định bằng các phương pháp huyết thanh
+học; thử nghiệm lao qua da bằng dẫn xuất protein tinh chế (PPD) đặc biệt kém nhạy trong
+Bảng 126-1: Bảng giải thích các thuật ngữ được chọn lọc trong hệ gen học
+## THUẬT NGỮ ĐỊNH NGHĨA
+Contig Một trình tự DNA đại diện cho một phân đoạn liên tục của
+hệ gen, được lắp ráp từ các trình tự chồng lấp; có ý nghĩa
+trong việc lắp ráp de novo (từ đầu) dữ liệu trình tự không
+gióng hàng với các hệ gen đã giải trình tự trước đó
+Genome (Hệ gen) Toàn bộ tập hợp vật chất di truyền có thể di truyền được
+bên trong một sinh vật
+Horizontal gene transfer (Chuyển gen ngang) Sự chuyển giao các gen giữa các sinh vật thông qua các cơ
+chế khác ngoài truyền dòng vô tính (clonal descent), chẳng
+hạn như biến nạp (transformation), tiếp hợp (conjugation)
+hoặc tải nạp (transduction)
+Genomic epidemiology (Dịch tễ học hệ gen) Một phương pháp suy luận và tái dựng các biến cố lây
+truyền, động lực học quần thể và các mô hình dịch tễ học
+bằng cách sử dụng phân tích so sánh các trình tự hệ gen vi
+sinh vật
+Metagenomics (Hệ gen học siêu tổng hợp / Metagenomics) Phân tích vật chất di truyền từ nhiều loài trực tiếp từ các mẫu bệnh phẩm ban đầu mà không cần các bước nuôi cấy
+trước đó
+Microarray (Vi mảng) Tập hợp các đoạn oligonucleotide DNA ("oligo") được bố
+trí theo không gian trên một bề mặt rắn và được dùng để
+phát hiện hoặc định lượng các trình tự trong mẫu cần quan
+tâm có tính bổ sung (và do đó liên kết) với một hoặc nhiều
+oligo trên mảng
+## THUẬT NGỮ ĐỊNH NGHĨA
+Microbial genomewide association study (GWAS) (Nghiên
+cứu tương quan toàn hệ gen vi sinh vật)
+Khung phân tích nhằm kiểm định các mối liên quan thống
+kê giữa kiểu gen của vi sinh vật và các kiểu hình quan tâm, chẳng hạn như tính kháng kháng sinh và độc lực
+Mobile genetic elements (Yếu tố di truyền di động) Các yếu tố DNA có thể di chuyển trong một hệ gen và có
+thể được chuyển giữa các hệ gen thông qua chuyển gen
+ngang (ví dụ: plasmid, thực khuẩn thể [bacteriophage] và
+transposon)
+Multilocus sequence typing (Định type trình tự đa locus - MLST)
+Phương pháp định type sinh vật dựa trên các đoạn trình tự
+DNA từ một tập hợp gen xác định trước
+Next-generation sequencing (Giải trình tự thế hệ mới - NGS)
+Giải trình tự thông lượng cao bằng quy trình giải trình tự
+song song hóa tạo ra hàng triệu trình tự đồng thời, vượt xa
+công suất của các phương pháp kết thúc chuỗi bằng chất nhuộm (dye-terminator) trước đây
+Nucleic acid amplification test (NAAT) (Xét nghiệm
+khuếch đại axit nucleic)
+Một xét nghiệm sinh hóa đánh giá sự hiện diện của một
+chuỗi axit nucleic cụ thể thông qua khuếch đại bằng một
+trong nhiều phương pháp, bao gồm phản ứng chuỗi
+polymerase (PCR) và ligase
+Polymerase chain reaction (PCR) (Phản ứng chuỗi
+polymerase)
+Một dạng NAAT dùng để khuếch đại một vùng DNA đặc
+hiệu nhờ các mồi oligonucleotide đặc hiệu và một enzym
+DNA polymerase
+Single-nucleotide polymorphism (SNP) (Đa hình đơn
+nucleotide)
+Các đột biến điểm trong DNA, số lượng đột biến này ở các
+chủng phân lập vi sinh vật khác nhau là thước đo khoảng
+cách di truyền của chúng với nhau Transcriptome (Hệ phiên mã) Danh mục toàn bộ các bản phiên mã RNA thông tin
+(mRNA) từ một tế bào hoặc sinh vật, thường được đo bằng
+vi mảng hoặc giải trình tự thế hệ mới của DNA bổ sung
+(cDNA) thông qua một quy trình gọi là RNA-Seq
+Whole genome sequencing (WGS) (Giải trình tự toàn bộ hệ
+gen)
+Quy trình xác định toàn bộ trình tự DNA của hệ gen một
+sinh vật; đã được tạo điều kiện thuận lợi rất nhiều nhờ công
+nghệ giải trình tự thế hệ mới
+bệnh đang hoạt động và có thể phản ứng chéo với vắc-xin hoặc các trực khuẩn kháng cồn kháng
+toan (mycobacteria) khác. Ngay cả các xét nghiệm giải phóng interferon γ (IGRAs) mới hơn, đo
+lường sự giải phóng cytokine từ các tế bào lympho T để đáp ứng với các kháng nguyên đặc hiệu
+của Mycobacterium tuberculosis in vitro, cũng có độ nhạy hạn chế ở những vật chủ suy giảm miễn
+dịch. Cả xét nghiệm PPD và IGRA đều không thể phân biệt giữa nhiễm trùng tiềm ẩn và hoạt động. Các chẩn đoán bệnh Lyme bằng huyết thanh học cũng gặp những hạn chế tương tự: ở những bệnh
+nhân từ các vùng lưu hành, sự hiện diện của kháng thể IgG đối với Borrelia burgdorferi có thể phản
+ánh sự phơi nhiễm trước đó hơn là bệnh đang hoạt động, trong khi kháng thể IgM lại có độ nhạy và
+độ đặc hiệu không hoàn hảo (tương ứng là 50% và 80% trong giai đoạn bệnh sớm). Bản chất phức
+tạp của các xét nghiệm này, đặc biệt là khi xem xét các triệu chứng không đặc hiệu có thể đi kèm
+với bệnh Lyme, đã có những tác động đáng kể đến nhận thức của công chúng về bệnh Lyme và tình
+trạng lạm dụng kháng sinh ở các vùng lưu hành. Tương tự, bệnh giang mai, một bệnh nhiễm trùng
+mạn tính do Treponema pallidum gây ra, nổi tiếng là khó phân giai đoạn chỉ bằng huyết thanh học, đòi hỏi nhiều xét nghiệm không phải treponema và xét nghiệm treponema khác nhau (ví dụ: tương
+ứng là xét nghiệm reagin huyết tương nhanh [RPR] và kháng thể treponema huỳnh quang [FTA- ABS]) kết hợp với nghi ngờ lâm sàng. Bổ sung cho huyết thanh học, việc phát hiện kháng nguyên có thể cải thiện độ nhạy và độ đặc hiệu
+trong một số trường hợp chọn lọc nhưng chỉ mới được xác nhận giá trị cho một nhóm hạn chế các
+bệnh nhiễm trùng. Thông thường, các thành phần cấu trúc của mầm bệnh được phát hiện, bao gồm
+các thành phần của vỏ bọc virus (ví dụ: kháng nguyên bề mặt viêm gan B [HBsAg], kháng nguyên
+p24 của HIV, protein gai của SARS-CoV-2), các dấu ấn bề mặt tế bào ở một số vi khuẩn nhất định
+(ví dụ: Streptococcus pneumoniae, Legionella pneumophila huyết thanh nhóm 1) hoặc vi nấm (ví
+dụ: Cryptococcus, Histoplasma), và các thành phần vách tế bào nấm kém đặc hiệu hơn như
+galactomannan và β-glucan (ví dụ: Aspergillus và các loại nấm khác). Trước tính không thực tế của việc nuôi cấy và sự thiếu nhạy cảm hoặc thiếu thông tin lâm sàng thỏa
+đáng do các phương pháp huyết thanh học và kháng nguyên mang lại, động lực hướng tới các chẩn
+đoán dựa trên axit nucleic bắt nguồn từ việc tìm kiếm các virus và vi khuẩn khó nuôi cấy, trở thành
+một phần của tiêu chuẩn chăm sóc đối với các vi sinh vật được chọn lọc tại các bệnh viện Hoa Kỳ. Các xét nghiệm như vậy, bao gồm phản ứng chuỗi polymerase (PCR) và các xét nghiệm khuếch đại
+axit nucleic (NAAT) khác, hiện được sử dụng rộng rãi cho nhiều bệnh nhiễm virus, cả mạn tính (ví
+dụ: nhiễm HIV, viêm gan C) và cấp tính (ví dụ: cúm, SARS-CoV-2, virus hợp bào hô hấp). Các xét
+nghiệm NAAT cung cấp thông tin thiết yếu về cả chẩn đoán ban đầu và đáp ứng với điều trị, và
+trong một số trường hợp, dự đoán kiểu gen kháng thuốc. Thật vậy, sự tiến triển từ phát hiện kháng
+nguyên sang PCR đã làm biến đổi hiểu biết của chúng ta về diễn tiến tự nhiên của tình trạng nhiễm
+HIV, với những tác động sâu sắc đối với điều trị (Hình 126-1A). Trong những năm đầu của đại dịch
+AIDS, tình trạng kháng nguyên p24 trong máu (p24 antigenemia) đã được phát hiện trong nhiễm
+HIV cấp tính nhưng sau đó biến mất trong nhiều năm trước khi xuất hiện trở lại khi tiến triển thành
+AIDS (Hình 126-1B). Nếu không có một dấu ấn chứng minh tình trạng virus trong máu (viremia), vai trò của điều trị trong thời gian nhiễm HIV trước khi phát triển thành AIDS trên lâm sàng là
+không chắc chắn, và việc đánh giá hiệu quả điều trị gặp nhiều thách thức. Với sự xuất hiện của PCR
+như một xét nghiệm ngày càng nhạy hơn (hiện có thể phát hiện ít nhất là 20 bản sao virus trên mỗi
+mililit máu), tình trạng virus huyết được công nhận là một đặc điểm gần như phổ biến của nhiễm
+HIV. Trước những thách thức của các xét nghiệm kiểu hình, xét nghiệm kháng thuốc kháng virus
+theo kiểu gen cũng đã được áp dụng sớm cho HIV và hiện là tiêu chuẩn chăm sóc trước khi bắt đầu
+điều trị tại các quốc gia phát triển. Những bước phát triển này đã mang tính biến đổi trong việc định
+hướng điều trị ở giai đoạn bệnh sớm và cùng với sự phát triển của các liệu pháp ít độc tính hơn, đã
+giúp định hình chính sách hướng tới việc đưa liệu pháp kháng retrovirus vào áp dụng ngày càng
+sớm hơn trong nhiễm HIV. Các xét nghiệm PCR phiên mã ngược (RT-PCR) là phương pháp cốt lõi
+để phát hiện virus SARS-CoV-2 trong giai đoạn cấp tính, tạo thành một thành phần then chốt trong
+đáp ứng lâm sàng và y tế công cộng đối với COVID-19, giống như chúng đã từng thực hiện ở quy
+mô nhỏ hơn đối với các coronavirus liên quan là SARS-CoV và MERS-CoV. Các xét nghiệm cho
+SARS-CoV-2 đại diện cho việc triển khai xét nghiệm phân tử bệnh truyền nhiễm lớn nhất từ trước
+đến nay và đóng vai trò quan trọng trong cả chẩn đoán lâm sàng lẫn các biện pháp y tế công cộng
+nhằm ngăn chặn đại dịch COVID-19. Tương tự như đối với xét nghiệm virus, các xét nghiệm dựa trên axit nucleic đã trở thành xét
+nghiệm chẩn đoán được lựa chọn cho các vi khuẩn khó nuôi cấy, bao gồm các mầm bệnh vi khuẩn
+lây truyền qua đường tình dục phổ biến như Neisseria gonorrhoeae và Chlamydia trachomatis, cũng như Ehrlichia chaf eensis và Anaplasma phagocytophilum do bọ ve truyền. Gần đây hơn, việc
+phát hiện dựa trên khuếch đại axit nucleic đã mang lại độ nhạy được cải thiện cho chẩn đoán mầm
+bệnh nhiễm trùng bệnh viện quan trọng là Clostridioides dif icile, và các xét nghiệm NAAT đã cung
+cấp thông tin liên quan về mặt lâm sàng về sự hiện diện của độc tố tế bào A và B cũng như các dấu
+ấn phân tử của độc lực cao, chẳng hạn như chủng pulsotype 1 Bắc Mỹ (NAP1) vốn tập trung nhiều
+trong bệnh cảnh nặng. Tầm quan trọng của hệ gen học trong việc lựa chọn locus cho các xét nghiệm
+chẩn đoán và trong việc theo dõi độ nhạy của xét nghiệm đã được nêu bật bởi sự xuất hiện tại Thụy
+Điển của một biến thể mới được ghi nhận của C. trachomatis với một đột biến mất đoạn bao gồm
+gen là mục tiêu của một bộ xét nghiệm NAAT thương mại. Bằng cách né tránh sự phát hiện thông
+qua đột biến mất đoạn này (và do đó tránh được điều trị), chủng này đã trở nên lưu hành phổ biến ở
+một số khu vực của Thụy Điển. Mặc dù các xét nghiệm dựa trên axit nucleic vẫn là phương pháp
+tiếp cận chẩn đoán được lựa chọn cho các vi khuẩn khó nuôi cấy, ví dụ này về "sự thoát khỏi chẩn
+đoán" đóng vai trò như một lời nhắc nhở về sự cần thiết phải phát triển cẩn thận và liên tục giám sát
+các chẩn đoán phân tử. Ngược lại, đối với các mầm bệnh vi khuẩn điển hình mà các phương pháp nuôi cấy đã được thiết
+lập tốt, các xét nghiệm dựa trên sự phát triển (nuôi cấy) vẫn chiếm ưu thế trong
+Bảng 126-2: Các ứng dụng lâm sàng được chọn lọc của hệ gen học bệnh truyền nhiễm
+## ỨNG DỤNG CÔNG NGHỆ GHI CHÚ / VÍ DỤ
+Định danh sinh vật (Organism Identification)
+Phát hiện virus PCR, RT-PCR Định danh HIV, HBV, HCV, virus hô
+hấp bao gồm SARS-CoV-2 và cúm, cùng các virus khác để chẩn đoán và
+theo dõi đáp ứng điều trị
+Phát hiện lao (TB) PCR Khuếch đại gen rpoB để định danh đặc
+hiệu loài Mycobacterium tuberculosis Phát hiện mầm bệnh PCR, RT-PCR, NAAT Định danh đa mồi (multiplexed) hàng
+chục loại virus, vi khuẩn, nấm men và
+ký sinh trùng từ nhiều loại bệnh phẩm
+lâm sàng khác nhau Phát hiện vi khuẩn Giải trình tự gen ribosome 16S Khuếch đại mục tiêu và giải trình tự
+các vùng của gen 16S rRNA để định
+danh các trường hợp nghi ngờ nhiễm
+khuẩn chưa chẩn đoán được bằng
+phương pháp thông thường
+Phát hiện mầm bệnh Giải trình tự DNA tự do (Cell-free
+DNA sequencing)
+Khuếch đại và giải trình tự không
+chệch (unbiased) axit nucleic tự do từ máu, so sánh phân tích các trình tự
+không phải của người thu được với hệ
+gen của các mầm bệnh và chất tạp
+nhiễm đã biết, nhằm định danh DNA mầm bệnh lưu hành; sử dụng lâm sàng
+theo từng ca để xác định căn nguyên
+nhiễm trùng toàn thân hoặc khu trú, dù
+hiệu ích lâm sàng và các tình huống sử
+dụng tối ưu vẫn đang tiếp tục hoàn
+thiện Phát hiện mầm bệnh mới (Pathogen Discovery)
+Mầm bệnh vi khuẩn Giải trình tự, lắp ráp metagenome Giải trình tự ngẫu nhiên toàn bộ
+("shotgun") không chệch từ axit nucleic phân lập từ mẫu bệnh nhân để
+định danh các mầm bệnh liên quan;
+các bằng chứng thực nghiệm (proofs- of-concept): loài Bradyrhizobium mới
+liên quan đến viêm đại tràng do ghép
+tế bào gốc dây rốn (cord colitis);
+Escherichia coli O104:H4 từ đợt bùng
+phát tiêu chảy năm 2011 tại Đức; loài
+Leptospira từ dịch não tủy của một
+bệnh nhân; hiện tại chỉ dùng trong
+nghiên cứu Mầm bệnh virus Vi mảng, giải trình tự Lai các mẫu lâm sàng với vi mảng từ
+các virus đã biết đa dạng về mặt phát
+sinh loài đã định danh coronavirus
+SARS đầu tiên và các virus khác. Giải
+trình tự trực tiếp đã định danh SARS- CoV-2, virus West Nile và MERS- CoV, cùng nhiều virus khác. Sử dụng
+chủ yếu trong nghiên cứu. Kháng kháng sinh (Antibiotic Resistance)
+## ỨNG DỤNG CÔNG NGHỆ GHI CHÚ / VÍ DỤ
+Phát hiện MRSA PCR Phát hiện gen mecA, nguyên nhân kiểu
+gen gây kháng methicillin ở
+Staphylococcus aureus Phát hiện VRE PCR Phát hiện gen vanA hoặc vanB, các nguyên nhân kiểu gen chính gây kháng
+vancomycin ở Enterococcus Phát hiện MDR-TB PCR, NAAT Phát hiện các đa hình trong gen rpoB
+của M. tuberculosis, chiếm 95% tình
+trạng kháng rifampin. Các đầu dò khác
+có sẵn cho gen inhA và katG có thể
+phát hiện tới 85% tình trạng kháng
+isoniazid. Phát hiện carbapenemase PCR Phát hiện các gen mã hóa một trong
+nhiều loại enzym (KPC, NDM, OXA- 48, IMP, VIM) thủy phân carbapenem, chiếm phần lớn nhưng không phải tất
+cả các trường hợp kháng
+carbapenemase ở Enterobacteriaceae
+Phát hiện kháng thuốc HIV Giải trình tự mục tiêu Giải trình tự mục tiêu các gen đặc hiệu
+có các đột biến đã biết gây kháng
+thuốc; hiện là tiêu chuẩn chăm sóc
+trước khi bắt đầu điều trị ban đầu tại
+Hoa Kỳ và Châu Âu Dịch tễ học (Epidemiology)
+Theo dõi bùng phát và dịch bệnh Giải trình tự Ứng dụng trong việc theo dõi các đợt
+bùng phát và dịch bệnh ở quy mô địa
+phương và quốc tế, bao gồm sự lây lan
+của Klebsiella sinh carbapenemase, S. aureus, M. tuberculosis, E. coli, Vibrio
+cholerae, virus Ebola, virus Zika và virus cúm
+Tiến hóa và lan truyền mầm bệnh Giải trình tự Giải trình tự các bộ sưu tập mầm bệnh
+từ từng bệnh nhân riêng lẻ hoặc các ổ
+chứa môi trường như nước thải để làm
+sáng tỏ sự phát tán mầm bệnh, các yếu
+tố độc lực và các yếu tố quyết định
+kháng kháng sinh; vô số ví dụ, bao
+gồm V. cholerae, virus cúm, virus
+Ebola, virus Zika và SARS-CoV-2
+Từ viết tắt: HBV, virus viêm gan B (hepatitis B virus); HCV, virus viêm gan C (hepatitis C virus);
+MDR, đa kháng thuốc (multidrug-resistant); MERS, hội chứng hô hấp Trung Đông (Middle East
+respiratory syndrome); MRSA, S. aureus kháng methicillin (methicillin-resistant S. aureus); NAAT, xét nghiệm khuếch đại axit nucleic (nucleic acid amplification test); PCR, phản ứng chuỗi
+polymerase (polymerase chain reaction); RT, phiên mã ngược (reverse transcriptase); SARS, hội
+chứng hô hấp cấp tính nặng (severe acute respiratory syndrome); TB, lao (tuberculosis); VRE, enterococci kháng vancomycin (vancomycin-resistant enterococci). phòng xét nghiệm lâm sàng. Được đúc kết bởi nhiều thập kỷ vi sinh lâm sàng, các xét nghiệm này
+đã phục vụ tốt cho các bác sĩ lâm sàng, tuy nhiên những hạn chế của các xét nghiệm dựa trên sự
+phát triển—đặc biệt là sự chậm trễ gắn liền với việc chờ đợi vi sinh vật phát triển—đã để lại những
+cơ hội để cải tiến. Xuất phát từ nhu cầu này, các xét nghiệm dựa trên quang phổ khối cung cấp khả
+năng định danh sinh vật rất chính xác trong vòng vài giờ sau khi cấy máu dương tính đã được áp
+dụng rộng rãi tại các phòng xét nghiệm vi sinh lâm sàng, phần lớn thay thế các thử nghiệm sinh hóa
+để định danh sinh vật ở các khu vực có đầy đủ nguồn lực. Nhìn về phía trước, các chẩn đoán phân tử, được cung cấp thông tin rất nhiều bởi số lượng khổng lồ
+các trình tự hệ gen vi sinh vật được tạo ra trong những năm gần đây, mang lại một con đường tiến
+lên phía trước. Thứ nhất, các nghiên cứu giải trình tự có thể dễ dàng xác định các gen quan trọng
+(hoặc các axit nucleic không mã hóa) có thể được phát triển thành các mục tiêu cho các xét nghiệm
+lâm sàng sử dụng các nền tảng xét nghiệm PCR hoặc lai ghép. Thứ hai, bản thân việc giải trình tự
+đang trở nên rẻ và đủ nhanh để thực hiện trên các mẫu bệnh phẩm lâm sàng trong một số trường
+hợp nhất định, với việc phát hiện hoặc mô tả đặc điểm mầm bệnh một cách không chệch (unbiased). Một trong những động lực lớn nhất cho việc triển khai các công nghệ phân tử mới trong chẩn đoán
+các bệnh truyền nhiễm là mong muốn định danh mầm bệnh nhanh hơn—hoặc thậm chí theo thời
+gian thực—lý tưởng nhất là kèm theo thông tin về độ nhạy cảm với kháng sinh đối với các vi sinh
+vật mà tình trạng kháng lại kho vũ khí chống nhiễm trùng hiện tại đang là mối lo ngại. Các xét
+nghiệm thời gian thực như vậy có tiềm năng biến đổi việc quản lý bệnh truyền nhiễm, tác động đến
+việc quản lý kháng sinh (antimicrobial stewardship) ở môi trường ngoại trú, nguy cơ tử vong ở
+những bệnh nhân nguy kịch (tức là những bệnh nhân mà việc sử dụng kháng sinh hiệu quả sớm là
+yếu tố quan trọng nhất làm giảm nguy cơ tử vong), việc nhập viện và thời gian nằm viện; mức độ
+của tác động này sẽ phụ thuộc vào các lực lượng kinh tế giúp xác định bề rộng của việc triển khai
+chúng. Ở cấp độ y tế công cộng, các xét nghiệm như vậy có thể sẽ đóng một vai trò trong việc cải
+thiện quản lý kháng sinh, do đó ảnh hưởng đến sự gia tăng đề kháng kháng sinh và cho phép giám
+sát các đợt bùng phát thông qua các mạng lưới địa phương, quốc gia và quốc tế. Ví dụ, tại Hoa Kỳ
+và Vương quốc Anh, các cơ quan y tế công cộng sử dụng giải trình tự hệ gen để theo dõi các mầm
+bệnh truyền qua thực phẩm và xác định các đợt bùng phát, đồng thời đã nhanh chóng mở rộng việc
+sử dụng thường quy hệ gen học trong việc định danh và mô tả các mầm bệnh khác, từ mycobacteria
+(cả M. tuberculosis và mycobacteria không lao) đến N. gonorrhoeae. Hơn nữa, các nỗ lực quốc tế
+nhằm theo dõi sự lây lan của các bệnh do virus, đặc biệt là các nỗ lực to lớn nhằm giải trình tự
+SARS-CoV-2 và theo dõi sự xuất hiện cũng như lây lan của các biến thể của nó, cũng như các công
+trình gần đây về các đợt bùng phát bệnh đậu mùa khỉ (mpox), Ebola và Zika cùng các nghiên cứu
+liên tục về bệnh cúm mùa, mang lại cơ hội cải thiện các can thiệp, giám sát và nỗ lực phòng ngừa, từ việc lựa chọn chính xác hơn các chủng đưa vào phát triển vắc-xin đến thiết kế cải tiến các thử
+nghiệm để đánh giá các vắc-xin và liệu pháp mới. Các đổi mới công nghệ đang hạ thấp một số rào cản quan trọng đối với việc áp dụng rộng rãi hệ gen
+học và các phương pháp phân tử khác. Cụ thể, đối với NAAT, nhu cầu về chu trình nhiệt nhanh và
+bảo quản chuỗi lạnh cho các thuốc thử đã cản trở đáng kể việc triển khai
+Chương 126: Hệ gen học vi sinh vật và bệnh truyền nhiễm (Microbial
+Genomics and Infectious Disease)
+### Hình 126-1: Các mốc quan trọng và động học virus trong quản lý nhiễm HIV
+[c126_01]
+ Nhãn trong sơ đồ: CÁC MỐC QUAN TRỌNG CHUNG: Giải trình tự hệ gen HIV; Công bố
+loạt ca AIDS đầu tiên; Báo cáo các ca lâm sàng đầu tiên trên toàn thế giới; Phân lập HIV lần
+đầu tiên; Phê duyệt AZT (NRTI); Phê duyệt Nevirapine (NNRTI); Phê duyệt Saquinavir (PI);
+Phê duyệt phác đồ ARV phối hợp 1 lần/ngày đầu tiên; 1980, 1985, 1990, 1995, 2000, 2005, 2010. CÁC MỐC QUAN TRỌNG CHẨN ĐOÁN: Phê duyệt xét nghiệm kháng thể HIV; Sẵn
+có xét nghiệm kháng nguyên p24; Phê duyệt tải lượng virus HIV; Khảo sát kiểu hình kháng
+thuốc; Phê duyệt xét nghiệm kiểu gen kháng thuốc HIV; Khuyến cáo làm kiểu gen HIV trước
+khi bắt đầu ARV; Ranh giới mới: tác động lâm sàng của các biến thể trình tự hiếm gặp. B. Động
+học virus: Nhiễm HIV cấp tính, Nhiễm HIV mạn tính, AIDS; VL (tải lượng virus), Ab (kháng
+thể), p24 (kháng nguyên p24); tuần, năm, Thời gian (xem sơ đồ gốc). A. Dòng thời gian của các mốc quan trọng được chọn lọc trong quản lý HIV. Các tiến bộ hệ gen
+học được hiển thị bằng chữ in đậm. Các phê duyệt và khuyến cáo được chỉ ra áp dụng cho Hoa Kỳ. ARV, thuốc kháng retrovirus (antiretroviral); AZT, zidovudine; NRTI, thuốc ức chế men phiên mã
+ngược (RT) nucleoside; NNRTI, thuốc ức chế men phiên mã ngược nonnucleoside; PI, thuốc ức chế
+protease. B. Động học của virus trong diễn tiến tự nhiên của nhiễm HIV. Ba dấu ấn chẩn đoán được
+hiển thị: kháng thể kháng HIV (Ab), kháng nguyên p24 (p24) và tải lượng virus (VL). Đường đứt
+nét màu xám đại diện cho giới hạn phát hiện. (Phỏng theo dữ liệu trong HH Fiebig et al: Dynamics
+of HIV viremia and antibody seroconversion in plasma donors: Implications for diagnosis and
+staging of primary HIV infection. AIDS 17:1871, 2003.)
+trong các điều kiện hạn chế nguồn lực. Những nỗ lực gần đây nhằm vượt qua những thách thức này
+bằng cách phát triển các quy trình khuếch đại đẳng nhiệt và các thuốc thử đông khô không đòi hỏi
+làm lạnh hoặc các thiết bị tinh vi. Đối với giải trình tự lâm sàng, (1) chi phí và thời gian của các
+phương pháp giải trình tự và phân tích tiếp tục giảm mạnh; (2) sự tự động hóa và thu nhỏ quá trình
+chuẩn bị mẫu cho giải trình tự hứa hẹn làm giảm chi phí và giảm thiểu chuyên môn kỹ thuật cần
+thiết; và (3) các công nghệ giải trình tự trực tiếp loại bỏ các bước sinh học phân tử phức tạp cần
+thiết để chuẩn bị bệnh phẩm lâm sàng cho giải trình tự đang ngày càng cải thiện về độ chính xác và
+tính mạnh mẽ (robustness). Các rào cản khác vẫn tồn tại, bao gồm nhu cầu xử lý cẩn thận các bệnh
+phẩm lâm sàng để giảm thiểu tạp nhiễm, và các đường ống (pipeline) chuẩn hóa để xử lý dữ liệu và
+trình bày cho các bác sĩ lâm sàng những kết quả dễ diễn giải và có thể hành động ngay được. Tuy
+nhiên, khi những tiến bộ này tạo ra các xét nghiệm chẩn đoán nhanh, chính xác, mục tiêu cuối cùng
+là thông báo cho bác sĩ lâm sàng theo thời gian thực liệu kháng sinh có được chỉ định hay không và
+nếu có thì loại nào sẽ hiệu quả. Các chẩn đoán theo thời gian thực sẽ cho phép triển khai hiệu quả
+hơn kho vũ khí kháng sinh quý giá của chúng ta, do đó cải thiện cả kết cục của xã hội và của từng
+bệnh nhân cụ thể, gần như theo cùng một cách mà một xét nghiệm troponin nhanh, có độ nhạy cao
+đã làm biến đổi việc xử trí đau ngực tại giường bệnh. ĐỊNH DANH SINH VẬT
+Để điều chỉnh việc phát hiện axit nucleic thành các xét nghiệm chẩn đoán và do đó định danh mầm
+bệnh trên quy mô rộng, các trình tự phải được tìm thấy sao cho đủ bảo tồn bên trong một loài để
+định danh được sự đa dạng của các chủng có thể gặp phải trong các bối cảnh lâm sàng khác nhau, nhưng cũng phải đủ phân kỳ để phân biệt loài này với loài khác. Cho đến gần đây, vấn đề này đã
+được giải quyết đối với vi khuẩn bằng cách nhắm mục tiêu vào yếu tố của hệ gen vi khuẩn vốn
+được bảo tồn cao nhất bên trong một loài, tiểu đơn vị RNA ribosome 16S (16S rRNA). Trong số
+nhiều ví dụ, phương pháp này hiện đã được sử dụng để xác nhận các trường hợp nhiễm
+Mycobacterium chimaera ở nhiều bệnh nhân sau phẫu thuật lồng ngực - tim, cuối cùng dẫn đến việc
+nhận ra một đợt bùng phát trên diện rộng. Hiện tại, việc khuếch đại PCR 16S từ các bệnh phẩm mô
+có thể được thực hiện bởi các phòng xét nghiệm chuyên sâu, mặc dù độ nhạy và hiệu ích lâm sàng
+của nó cho đến nay vẫn còn phần nào hạn chế, một phần là do sự khan hiếm và tính tương đối dễ vỡ
+của axit nucleic mầm bệnh trong mô được lấy mẫu, điều đòi hỏi sự khuếch đại axit nucleic nhạy và
+đáng tin cậy. Khi những rào cản như vậy được giảm bớt thông qua các tiến bộ công nghệ và khi
+nguyên nhân của các nhiễm trùng cấy âm tính được làm sáng tỏ (có lẽ một phần thông qua các nỗ
+lực giải trình tự), các xét nghiệm này có thể trở nên vừa dễ tiếp cận hơn vừa hữu ích hơn. Với lượng dữ liệu giải trình tự phong phú hiện có, các vùng khác ngoài 16S rRNA có thể được
+nhắm mục tiêu để định danh loài vi khuẩn. Các locus hệ gen khác này có thể cung cấp thêm thông
+tin về một chủng phân lập lâm sàng có liên quan đến việc xử trí bệnh nhân. Ví dụ, việc phát hiện sự
+hiện diện, hoặc thậm chí có khả năng là sự biểu hiện, của các gen độc tố như độc tố A và B của C. dif icile hoặc độc tố Shiga có thể cung cấp cho các bác sĩ lâm sàng thêm thông tin giúp phân biệt vi
+khuẩn hội sinh hoặc vi khuẩn cư trú với mầm bệnh, và do đó hỗ trợ tiên lượng và xử trí cũng như
+chẩn đoán. Ngoài vi khuẩn, một phương pháp thường được sử dụng để phát hiện mầm bệnh dựa trên PCR là
+cái gọi là "bộ xét nghiệm hội chứng" (syndromic panels) của PCR đa mồi (multiplexed PCR) để
+định danh các nguyên nhân phổ biến của các hội chứng nhiễm trùng lâm sàng, bao gồm nhiễm
+trùng đường hô hấp trên, viêm dạ dày ruột và viêm màng não - não. Bộ xét nghiệm hội chứng được
+triển khai thường xuyên nhất là bộ xét nghiệm virus hô hấp, thường bao gồm các bộ mồi nhắm mục
+tiêu vào sự kết hợp của virus cúm, á cúm, virus hợp bào hô hấp, adenovirus, rhinovirus, enterovirus, metapneumovirus và các coronavirus gây cảm lạnh thông thường, đôi khi kết hợp với các vi khuẩn
+khó nuôi cấy như các loài Mycoplasma, Chlamydophila và Bordetella. Với sự xuất hiện của đại
+dịch COVID-19, SARS-CoV-2 đã nhanh chóng được thêm vào bộ xét nghiệm PCR đa mồi này chỉ
+trong vòng vài tháng sau khi được phát triển như một xét nghiệm PCR độc lập. Mục tiêu của các bộ
+xét nghiệm như vậy là nắm bắt các nguyên nhân truyền nhiễm phổ biến của các hội chứng này trong
+một xét nghiệm chẩn đoán duy nhất, được tiêu chuẩn hóa, lý tưởng nhất là tinh giản hóa quy trình
+đánh giá chẩn đoán. Việc định danh sẵn sàng một tác nhân căn nguyên hợp lý có thể mang lại sự rõ
+ràng trong chẩn đoán nếu được sử dụng một cách thận trọng và được xem xét cẩn thận trong bối
+cảnh lâm sàng của từng bệnh nhân. Việc áp dụng rộng rãi xét nghiệm PCR SARS-CoV-2 trong
+những ngày đầu của đại dịch COVID-19 đã nhấn mạnh vai trò cốt yếu của chẩn đoán chính xác
+mầm bệnh căn nguyên trong chăm sóc bệnh nhân, phân loại, kiểm soát nhiễm khuẩn và dịch tễ học. Một thách thức đối với các xét nghiệm dựa trên PCR là tính phức tạp tương đối của sinh học phân
+tử và nhu cầu do đó đối với công nghệ tiên tiến để triển khai, bao gồm các thiết bị và thuốc thử. Một
+số phương pháp tiếp cận gần đây đã thúc đẩy sinh học phân tử của việc phát hiện axit nucleic với
+mục đích tăng khả năng triển khai các NAAT để sử dụng trong các điều kiện hạn chế nguồn lực
+hoặc thậm chí tại thực địa. Các phương pháp này kết hợp việc phát hiện axit nucleic với một kết quả
+đọc enzym (enzymatic readout), cho phép khuếch đại tín hiệu xúc tác. Một số phương pháp tiếp cận
+như vậy được xây dựng dựa trên độ nhạy, độ đặc hiệu và sự khuếch đại nội tại của các yếu tố tác
+động CRISPR (clustered, regularly interspaced short palindromic repeats) Cas12a và Cas13a như
+các cảm biến axit nucleic. Khác biệt với yếu tố tác động CRISPR Cas9 nổi tiếng trong chỉnh sửa
+gen, các enzym mạnh mẽ và linh hoạt này nhận diện các mục tiêu axit nucleic ngắn với độ đặc hiệu
+cao và chuyển đổi biến cố gắn kết này thành sự "cắt bàng hệ" (collateral cleavage) các axit nucleic
+lân cận, vốn có thể được biến đổi để tạo ra một tín hiệu bằng cách sử dụng các cấu trúc báo cáo
+huỳnh quang. Điều cốt yếu là công nghệ sinh học này có thể được chế tạo để hoạt động kết hợp với
+các bước tiền khuếch đại enzym đẳng nhiệt nhằm đạt được độ nhạy đáng kể, tất cả đều đủ mạnh mẽ
+để chịu được quá trình đông khô, cho phép bảo quản lâu dài trước khi hoàn nguyên tại thực địa. Các
+xét nghiệm như vậy vẫn đang trong giai đoạn phát triển ban đầu, nhưng chúng đã cho thấy nhiều
+hứa hẹn và có thể đóng một vai trò quan trọng trong các chẩn đoán và giám sát toàn cầu. Trong khi các xét nghiệm khuếch đại như PCR và các NAAT khác minh họa cho một phương pháp
+phát hiện axit nucleic, các phương pháp tiếp cận khác cũng tồn tại, bao gồm phát hiện bằng lai phân
+tử (hybridization). Mặc dù hiện chưa được sử dụng trong lĩnh vực lâm sàng, các kỹ thuật phát hiện
+và định danh đa mồi mầm bệnh bằng lai với vi mảng hoặc trong dung dịch đang được phát triển cho
+các mục đích khác. Đáng lưu ý, các kỹ thuật phát hiện khác nhau này đòi hỏi mức độ bảo tồn khác
+nhau. Các phương pháp khuếch đại có độ nhạy cao đòi hỏi mức độ tương đồng trình tự cao giữa các
+cặp mồi PCR và các trình tự đích ngắn, đặc hiệu của chúng; ngay cả một đột biến sai lệch
+(mismatch) một cặp bazơ duy nhất (đặc biệt là gần đầu 3′ của mồi) cũng có thể cản trở sự phát hiện. Ngược lại, các xét nghiệm dựa trên lai phân tử dung nạp tốt hơn với các bắt cặp sai lệch và do đó có
+thể được sử dụng để phát hiện các vùng quan trọng có thể ít được bảo tồn một cách chính xác bên
+trong một loài, do đó có tiềm năng cho phép phát hiện các chủng phân lập lâm sàng từ một loài nhất
+định với sự đa dạng lớn hơn giữa các chủng phân lập. Các xét nghiệm như vậy tận dụng các tương
+tác gắn kết có thể dự đoán được của các axit nucleic và không đòi hỏi enzym học, mở rộng phạm vi
+các điều kiện mà theo đó các xét nghiệm này là khả thi, bao gồm thực hiện trực tiếp trên các bệnh
+phẩm
+### Hình 126-2: Quy trình lắp ráp hệ gen học siêu tổng hợp (metagenomic assembly) để phát hiện
+[c126_02]
+mầm bệnh
+ Nhãn trong sơ đồ: Bệnh phẩm lâm sàng; Chiết tách DNA DNA của vật chủ +/- vi sinh vật;
+Giải trình tự thông lượng cao; Các đoạn đọc hỗn hợp; Gán phân loại học của các đoạn đọc; Vi
+sinh vật 1; Vi sinh vật 2; Mầm bệnh "mới"; Vật chủ; Các đoạn đọc chưa gióng hàng; Lắp ráp de
+novo các đoạn đọc chưa gióng hàng; Các đoạn hệ gen ("contig"); So sánh với các hệ gen đã biết;
+Các đoạn đọc đã gióng hàng; Cây phát sinh loài (xem sơ đồ gốc). Quy trình lắp ráp hệ gen học siêu tổng hợp (metagenomic assembly) để phát hiện mầm bệnh. DNA
+được phân lập từ một bệnh phẩm quan tâm (ví dụ: mô, dịch cơ thể) chứa hỗn hợp DNA của vật chủ
+và axit nucleic từ các vi sinh vật cùng tồn tại, hoặc là vi khuẩn hội sinh hoặc là mầm bệnh. Toàn bộ
+DNA (và RNA, nếu có thêm bước phiên mã ngược) sau đó được giải trình tự, thu được một hỗn
+hợp các đoạn trình tự DNA ("reads") từ các sinh vật hiện diện. Ngoại trừ các đoạn đọc không gióng
+hàng ("map") với bất kỳ trình tự đã biết nào, các đoạn đọc này được gióng hàng với các hệ gen
+tham chiếu hiện có của vật chủ hoặc bất kỳ vi sinh vật nào đã biết. Các đoạn đọc chưa được gióng
+hàng sẽ được tính toán lắp ráp de novo thành các đoạn DNA liên tục lớn nhất có thể ("contigs"), đại
+diện cho các mảnh của các hệ gen chưa từng được giải trình tự trước đây. Các phân đoạn hệ gen này
+(contig) sau đó được ánh xạ lên một cây phát sinh loài dựa trên trình tự của chúng. Một số đoạn có
+thể đại diện cho các sinh vật đã biết nhưng chưa được giải trình tự, trong khi những đoạn khác sẽ
+đại diện cho các loài mới. (Hình ảnh được chuẩn bị với sự đóng góp ý kiến quý báu từ TS. Ami S. Bhatt, trao đổi cá nhân.)
+lâm sàng ban đầu. Khả năng áp dụng của các phương pháp dựa trên lai đối với cả DNA hoặc RNA
+mở ra tiềm năng thiết lập hồ sơ biểu hiện gen (expression profiling), có thể làm sáng tỏ thông tin
+kiểu hình từ hàm lượng axit nucleic. Cả phương pháp PCR và lai phân tử đều nhắm vào các sinh vật đặc hiệu đã biết. Ở một thái cực
+khác, khi chi phí giải trình tự giảm xuống, giải trình tự hệ gen siêu tổng hợp (metagenomic
+sequencing) từ các mẫu bệnh nhân ngày càng trở nên khả thi. Phương pháp tiếp cận giải trình tự
+ngẫu nhiên toàn bộ (shotgun sequencing) này là không chệch (unbiased)—nghĩa là có thể phát hiện
+bất kỳ trình tự vi sinh vật nào, dù có phân kỳ hay bất ngờ đến đâu. Trong một ví dụ, một mẫu bệnh
+phẩm dịch não tủy từ một bệnh nhân suy giảm miễn dịch có các dấu hiệu và triệu chứng của viêm
+màng não mạn tính đã được phát hiện thông qua giải trình tự và phân tích metagenomic là chứa một
+lượng nhỏ DNA của Leptospira. Dựa trên thông tin này, xét nghiệm PCR hồi cứu đã xác nhận chẩn
+đoán bệnh xoắn khuẩn leptospira thần kinh (neuroleptospirosis), vốn đã bị bỏ sót trước khi có kết
+quả giải trình tự. Bệnh nhân được điều trị bằng penicillin G và hồi phục trên lâm sàng. Ngày càng
+có nhiều nỗ lực nhằm đưa giải trình tự toàn bộ hệ gen vào các mẫu bệnh phẩm lâm sàng khác, bao
+gồm đờm và máu, để định danh mầm bệnh một cách dễ dàng hơn. Một xét nghiệm như vậy đã được
+chứng nhận cho sử dụng lâm sàng tại Hoa Kỳ—phương pháp giải trình tự metagenomic shotgun áp
+dụng cho DNA tự do lưu hành trong máu nhằm định danh mầm bệnh cả trong máu và ở các vị trí
+khác của cơ thể—đang ngày càng được áp dụng trong các trường hợp mà các phương pháp nuôi cấy
+truyền thống không xác định được mầm bệnh ở những bệnh nhân có triệu chứng phù hợp với nhiễm
+trùng. Tuy nhiên, phương pháp tiếp cận mới này mang lại một loạt thách thức riêng, bao gồm nhu
+cầu nhận diện các trình tự gây bệnh trên nền các trình tự dự kiến của vật chủ và vi sinh vật hội sinh, đồng thời phân biệt mầm bệnh thực sự với các vi sinh vật cư trú hoặc chất tạp nhiễm từ phòng xét
+nghiệm. Lĩnh vực nghiên cứu hệ vi sinh vật (microbiome) đang phát triển nhanh chóng đang thúc
+đẩy việc phát triển công nghệ giải trình tự và phân tích các quần xã vi sinh vật phức tạp. Những bài
+học từ lĩnh vực này sẽ cung cấp thông tin quý báu cho các nỗ lực chẩn đoán. PHÁT HIỆN MẦM BỆNH MỚI
+Ngoài các ứng dụng chẩn đoán lâm sàng, các công nghệ hệ gen mới, bao gồm giải trình tự toàn bộ
+hệ gen, đang được áp dụng cho các mẫu bệnh phẩm nghiên cứu lâm sàng với mục tiêu định danh
+các mầm bệnh mới trong nhiều hoàn cảnh khác nhau. Độ nhạy phi thường và bản chất không thiên
+lệch của giải trình tự cũng rất lý tưởng trong việc tìm kiếm các mầm bệnh chưa biết hoặc chưa ngờ
+tới từ các mẫu lâm sàng. Suy luận nhân quả trong các bệnh truyền nhiễm đã tiến triển kể từ thời của Koch, người có các giả
+thuyết lịch sử cung cấp một khuôn khổ nghiêm ngặt để quy kết một căn bệnh cho một vi sinh vật. Để hiện đại hóa các giả thuyết của Koch, một sinh vật, dù có thể nuôi cấy được hay không, phải gây
+ra bệnh khi đưa vào một vật chủ khỏe mạnh nếu nó được coi là một mầm bệnh gây bệnh. Các công
+nghệ giải trình tự hiện tại rất lý tưởng để thúc đẩy phiên bản hiện đại này của các giả thuyết Koch vì
+chúng có thể định danh các mầm bệnh gây bệnh ứng viên với độ nhạy chưa từng có và theo cách
+không chệch, không bị cản trở bởi các hạn chế như khả năng nuôi cấy. Tuy nhiên, khi việc giải trình
+tự trực tiếp trên các mẫu ban đầu của bệnh nhân mở rộng đáng kể khả năng của chúng ta trong việc
+nhận ra các mối liên quan giữa vi sinh vật và các trạng thái bệnh lý, tư duy phản biện và thử nghiệm
+thực nghiệm sẽ vẫn là điều thiết yếu trong việc thiết lập mối quan hệ nhân quả. Đặc biệt, việc phát hiện virus đã được tạo điều kiện rất thuận lợi nhờ công nghệ axit nucleic mới. Những ranh giới này lần đầu tiên được khám phá đáng kể bằng các vi mảng mật độ cao chứa các
+trình tự được bố trí theo không gian từ một bộ sưu tập virus đa dạng về mặt phát sinh loài. Bất chấp
+sự thiên lệch đối với những virus có tính tương đồng với các virus đã biết, các virus mới trong các
+mẫu lâm sàng đã được định danh thành công dựa trên khả năng lai của chúng với các trình tự được
+chỉ định trước này. Phương pháp này nổi tiếng vì đã góp phần định danh coronavirus gây hội chứng
+hô hấp cấp tính nặng (SARS). Sau khi được phát hiện, coronavirus SARS đã nhanh chóng được giải
+trình tự: toàn bộ hệ gen đã được lắp ráp vào tháng 4 năm 2003, <6 tháng sau khi ca bệnh đầu tiên
+được ghi nhận. Với sự ra đời của giải trình tự thế hệ mới, việc phát hiện mầm bệnh không chệch hiện được giải
+quyết thông qua một quy trình gọi là lắp ráp metagenome (Hình 126-2), phần lớn thay thế các
+phương pháp khác. Các trình tự của các phân đoạn nucleotide ngẫu nhiên có thể được tạo ra từ các
+bệnh phẩm lâm sàng mà không cần biết trước về danh tính của mầm bệnh thông qua một quy trình
+gọi là giải trình tự shotgun. Tập hợp các trình tự này sau đó có thể được gióng hàng bằng máy tính
+với các trình tự của vật chủ (tức là người), với các trình tự đã gióng hàng được loại bỏ và các trình
+tự còn lại được so sánh với các hệ gen đã biết khác để phát hiện sự hiện diện của các vi sinh vật đã
+biết. Các phân đoạn trình tự vẫn chưa được gióng hàng gợi ý sự hiện diện của một sinh vật bổ sung
+không thể khớp với một hệ gen đã biết, đã được mô tả đặc điểm; các đoạn đọc này có thể được lắp
+ráp thành các đoạn axit nucleic liên tục có thể so sánh với các trình tự đã biết để xây dựng hệ gen
+của một sinh vật có tiềm năng mới. Các hệ gen được lắp ráp (hoặc các phần của hệ gen) sau đó có
+thể được so sánh với các hệ gen đã biết để suy luận phát sinh loài của các sinh vật mới và định danh
+các lớp hoặc tính trạng liên quan. Do đó, quá trình này không chỉ có thể định danh các mầm bệnh
+không ngờ tới, mà thậm chí có thể định danh cả các sinh vật chưa từng được phát hiện. Sự xuất hiện của COVID-19 cung cấp một ví dụ ấn tượng minh họa cho những tiến bộ trong công
+nghệ phát hiện mầm bệnh trong suốt 16 năm kể từ khi SARS-CoV được phát hiện: coronavirus gây
+bệnh, SARS-CoV-2, đã được định danh thông qua giải trình tự metagenomic trong vòng khoảng 1
+tháng kể từ ca bệnh đầu tiên được biết đến và chỉ vài tuần sau khi đợt bùng phát lần đầu tiên được
+công nhận. Việc giải trình tự và lắp ráp đã được hoàn thành trong vòng 5 ngày kể từ khi phát hiện ra
+virus mới, và một xét nghiệm NAAT đã được công bố 1 ngày sau đó. Trước những tàn phá sau đó
+của COVID-19 và cái giá của sự chậm trễ thậm chí chỉ vài tuần trong việc triển khai xét nghiệm
+chẩn đoán mới này ở một số địa phương, thật đáng suy ngẫm về tác hại gia tăng nếu đợt bùng phát
+này xảy ra sớm hơn dù chỉ một thập kỷ. Dòng thời gian này minh họa sức mạnh và tốc độ ngày
+càng tăng của các công nghệ chẩn đoán mới nhưng cũng nhấn mạnh nhu cầu cấp thiết về sự tiến bộ
+không ngừng. Khi các kỹ thuật giải trình tự và lắp ráp metagenome trở nên mạnh mẽ hơn, công nghệ này nắm giữ
+nhiều hứa hẹn trong việc định danh các vi sinh vật có liên quan đến các tình trạng lâm sàng không
+rõ căn nguyên. Các phương pháp thông thường vốn đã bất ngờ liên kết nhiều tình trạng với các tác
+nhân gây nhiễm trùng cụ thể—ví dụ: ung thư cổ tử cung và ung thư hầu họng với virus u nhú ở
+người (HPV), sarcom Kaposi với virus herpes ở người 8, và một số u lympho và gần đây hơn là
+bệnh xơ cứng rải rác với virus Epstein-Barr. Gần đây, virus Zika, được mô tả lần đầu tiên vào
+những năm 1940, đã được phát hiện ngày càng gia tăng tỷ lệ mắc như một nguyên nhân gây ra các
+hội chứng sốt, đặc biệt là ở Trung và Nam Mỹ. Sự gia tăng đồng thời tỷ lệ tật đầu nhỏ
+(microcephaly) đã được ghi nhận trùng hợp về mặt thời gian và địa lý với các đợt dịch Zika. Zika bị
+nghi ngờ là có ái tính thần kinh vì mối liên quan đã được công nhận trước đó với hội chứng
+Guillain-Barré, nhưng mối liên hệ mạnh mẽ nhất giữa virus Zika và tật đầu nhỏ xuất hiện khi chính
+virus này được phát hiện bằng cả PCR phiên mã ngược định lượng (RT-qPCR) và giải trình tự toàn
+bộ hệ gen trong mô não thai nhi sau tử vong từ những trẻ sơ sinh bị tật đầu nhỏ. Một lập luận về
+mối quan hệ nhân quả đã được xây dựng trên nền tảng của bằng chứng dịch tễ học và sự phát hiện
+trực tiếp virus, cả hai đều được xây dựng dựa trên sự phát hiện axit nucleic và giải trình tự hệ gen. Các kỹ thuật giải trình tự mang lại độ nhạy và độ đặc hiệu chưa từng có để định danh các trình tự
+axit nucleic ngoại lai có thể gợi ý các tình trạng liên quan đến mầm bệnh khác—từ các bệnh ác tính
+đến các tình trạng viêm cho đến sốt không rõ nguyên nhân hoặc các hội chứng lâm sàng khác—liên
+quan đến các sinh vật từ virus đến vi khuẩn đến ký sinh trùng. Tuy nhiên, cần thận trọng: khi không
+thể đáp ứng các giả thuyết của Koch, việc định danh dựa trên trình tự của một vi sinh vật từ các
+mẫu bệnh nhân tự nó không đủ để quy kết tính gây bệnh. Độ nhạy ngày càng tăng của các phương
+pháp này đòi hỏi sự nghiêm ngặt và cẩn trọng hơn trong việc xác định cái gì là "nhiễu" và cái gì đại
+diện cho một mầm bệnh. Khi việc phát hiện dựa trên giải trình tự mở rộng, các vi sinh vật có thể được tìm thấy là có liên
+quan đến các tình trạng theo kinh điển không được xem là truyền nhiễm, chẳng hạn như mối liên hệ
+giữa nhiễm virus Zika ở người mẹ và tật đầu nhỏ ở thai nhi. Các nghiên cứu về hệ vi khuẩn chí
+đường ruột ở động vật thí nghiệm và thậm chí ở người đã gợi ý mối tương quan giữa thành phần vi
+sinh vật và các khía cạnh khác nhau của sức khỏe chuyển hóa và tim mạch. Các phương pháp cải
+tiến để phát hiện mầm bệnh sẽ tiếp tục phát hiện ra những mối tương quan bất ngờ giữa vi sinh vật
+và các trạng thái bệnh tật, nhưng sự hiện diện đơn thuần của một vi sinh vật không thiết lập mối
+quan hệ nhân quả. May mắn thay, một khi các nỗ lực giải trình tự và lắp ráp metagenome tương đối
+tốn công sức và đòi hỏi tính toán chuyên sâu đã định danh được một mầm bệnh, việc phát hiện tiếp
+theo có thể được thực hiện dễ dàng hơn bằng các phương pháp mục tiêu như PCR hoặc lai phân tử, vốn có thể mở rộng quy mô hơn và thích hợp cho việc xác nhận tại chỗ (in situ). Khả năng này sẽ
+tạo điều kiện thuận lợi cho các cuộc điều tra cẩn thận bổ sung vốn sẽ cần thiết để tiến xa hơn mối
+tương quan và đưa ra suy luận nhân quả. KHÁNG KHÁNG SINH
+Hiện tại, tình trạng kháng kháng sinh ở vi khuẩn và vi nấm theo quy ước được xác định bằng cách
+phân lập một khuẩn lạc đơn lẻ từ bệnh phẩm lâm sàng được nuôi cấy và thử nghiệm sự phát triển
+của nó khi có mặt thuốc. Yêu cầu về nhiều bước phát triển (nuôi cấy) trong các xét nghiệm thông
+thường này dẫn đến một số hệ quả. Thứ nhất, chỉ những mầm bệnh có thể nuôi cấy được mới có thể
+được xử lý dễ dàng. Thứ hai, quá trình này đòi hỏi cơ sở hạ tầng đáng kể để hỗ trợ môi trường vô
+trùng cần thiết cho việc thử nghiệm dựa trên nuôi cấy đối với các sinh vật đa dạng. Cuối cùng, và có
+lẽ quan trọng nhất, ngay cả những sinh vật phát triển nhanh nhất cũng cần 1–2 ngày xử lý để định
+danh và 2–3 ngày để xác định tính nhạy cảm. Một số sinh vật phát triển chậm thậm chí còn mất
+nhiều thời gian hơn; chẳng hạn, nhiều tuần phải trôi qua trước khi
+M. tuberculosis kháng thuốc có thể được xác định bằng kiểu hình phát triển. Trước đòi hỏi lâm sàng
+cấp thiết trong các bệnh nặng là phải bắt đầu điều trị hiệu quả sớm, sự chậm trễ cố hữu này trong
+việc xác định tính nhạy cảm có những tác động rõ ràng đối với việc sử dụng kháng sinh theo kinh
+nghiệm: kháng sinh phổ rộng thường phải được lựa chọn ngay từ đầu trong những tình huống mà
+sau đó cho thấy các thuốc phổ hẹp ưu tiên hơn sẽ có hiệu quả hoặc thậm chí không cần dùng kháng
+sinh (tức là trong các trường hợp nhiễm virus). Ngay cả với chiến lược này, khi các vi sinh vật
+kháng thuốc trở nên phổ biến hơn, sự lựa chọn theo kinh nghiệm có thể không chính xác, thường để
+lại những hậu quả nặng nề. Việc định danh tác nhân gây bệnh theo thời gian thực và thông tin về hồ
+sơ nhạy cảm của nó sẽ hướng dẫn điều trị ban đầu và hỗ trợ việc sử dụng kháng sinh hợp lý, lý
+tưởng nhất là cải thiện kết cục của bệnh nhân đồng thời hỗ trợ cuộc chiến ngày càng leo thang
+chống lại tình trạng kháng kháng sinh bằng cách dành riêng việc sử dụng các thuốc phổ rộng cho
+những trường hợp thực sự cần thiết. Chẩn đoán phân tử và giải trình tự mang lại một phương pháp để thúc đẩy nhanh chóng việc phát
+hiện hồ sơ nhạy cảm kháng sinh của mầm bệnh. Nếu một kiểu gen quy định tính kháng thuốc có thể
+được xác định, kiểu gen này có thể được nhắm mục tiêu để phát hiện bằng phân tử. Trong bệnh
+truyền nhiễm, phương pháp tiếp cận này đã đơm hoa kết trái toàn diện nhất đối với HIV (Hình 126- 1A). (Trong một ứng dụng song song về mặt khái niệm của phân tích hệ gen, việc phát hiện phân tử
+một số yếu tố quyết định kháng thuốc nhất định trong ung thư định hướng cho việc lựa chọn hóa trị
+trúng đích.) Việc giải trình tự sâu rộng các chủng HIV và các mối tương quan được rút ra giữa kiểu
+gen của virus và kiểu hình kháng thuốc đã mô tả phần lớn các đột biến trong các gen then chốt của
+HIV, chẳng hạn như men phiên mã ngược, protease và integrase, vốn quy định tính kháng với các
+thuốc kháng retrovirus nhắm vào các protein này. Chẳng hạn, sự thay thế axit amin đơn lẻ K103N
+trong gen men phiên mã ngược của HIV dự đoán tính kháng với thuốc ức chế men phiên mã ngược
+nonnucleoside bước một là efavirenz, và việc phát hiện ra nó thông báo cho bác sĩ lâm sàng lựa
+chọn một thuốc khác. Tác động của các đột biến phổ biến này đối với tính nhạy cảm của HIV với
+các loại thuốc khác nhau—cũng như đối với độ thích nghi của virus (viral fitness)—được lưu trữ
+trong các cơ sở dữ liệu công khai. Do đó, các kiểu gen hiện nay được sử dụng thường quy để dự
+đoán tính kháng thuốc ở HIV, vì các xét nghiệm kiểu hình kháng thuốc cồng kềnh hơn nhiều so với
+giải trình tự mục tiêu. Mặc dù không được triển khai ở cấp độ từng bệnh nhân riêng lẻ, việc phát
+hiện dựa trên giải trình tự các biến thể SARS-CoV-2 lưu hành đã dự đoán tính nhạy cảm với các
+kháng thể đơn dòng do những thay đổi trong protein gai, và do đó định hướng cho các quyết định
+của Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) về việc cấp và thu hồi phê duyệt
+cho các liệu pháp COVID-19 như vậy khi đại dịch tiến triển. Khi các liệu pháp mới được đưa vào
+sử dụng, phương pháp tiếp cận kháng thuốc dựa trên giải trình tự mục tiêu này có thể sẽ chứng tỏ
+tầm quan trọng trong các bệnh nhiễm virus khác. Thách thức trong việc dự đoán độ nhạy cảm với thuốc từ kiểu gen khó khăn hơn nhiều đối với vi
+khuẩn so với HIV, tuy nhiên đã có những tiến bộ đáng kể hướng tới việc xác định tính nhạy cảm
+kháng sinh của vi khuẩn dựa trên giải trình tự. Vi khuẩn có hệ gen phức tạp hơn nhiều so với virus, với hàng nghìn gen trên nhiễm sắc thể của chúng (nhiều gen trong số đó có thể tương tác chức năng
+theo những cách vượt ra ngoài dự đoán tiên nghiệm) và khả năng thu nhận thêm nhiều gen khác
+thông qua chuyển gen ngang của plasmid và các yếu tố di truyền di động trong cùng loài và giữa
+các loài. Do đó, nhiệm vụ xác định toàn diện tất cả các cơ chế kháng thuốc di truyền có thể có ở vi
+khuẩn phức tạp hơn nhiều bậc độ lớn so với ở virus, vốn thường có hệ gen hạn chế hơn nhiều. Bất chấp những thách thức này, những tiến bộ đáng kể đã đạt được trong những năm gần đây. Trong các trường hợp chọn lọc mà các yếu tố sinh học dường như đã hạn chế cơ sở kiểu gen của
+tính kháng thuốc vào một tập hợp đột biến nhỏ, được xác định rõ ràng, các xét nghiệm kiểu gen về
+tính kháng kháng sinh đã được tích hợp vào thực hành lâm sàng. Một ví dụ quan trọng là việc phát
+hiện Staphylococcus aureus kháng methicillin (MRSA). S. aureus là một trong những mầm bệnh vi
+khuẩn phổ biến và nghiêm trọng nhất ở người, đặc biệt là trong các cơ sở chăm sóc y tế. Kháng với
+methicillin—nhóm kháng sinh chống tụ cầu hiệu quả nhất—là phổ biến, ngay cả ở các chủng mắc
+phải tại cộng đồng. Vancomycin—một thuốc thay thế cho methicillin—có hiệu quả chống lại
+MRSA nhưng kém hơn rõ rệt so với methicillin đối với S. aureus nhạy cảm với methicillin (MSSA). Phân tích các chủng phân lập MRSA trên lâm sàng đã chứng minh rằng cơ sở phân tử của tính
+kháng methicillin về bản chất trong mọi trường hợp đều xuất phát từ sự biểu hiện của một protein
+gắn penicillin thay thế (PBP2A) được mã hóa bởi gen mecA, nằm trong một yếu tố di truyền có thể
+chuyển giao gọi là mec. Đoạn cassette di động này đã lan truyền nhanh chóng trong quần thể S. aureus thông qua chuyển gen ngang và chọn lọc từ việc sử dụng kháng sinh rộng rãi. Bởi vì tính
+kháng methicillin về cơ bản luôn luôn do sự hiện diện của gen mecA, MRSA đặc biệt thích hợp cho
+việc phát hiện bằng phân tử. Một xét nghiệm PCR tìm gen mecA, giúp tiết kiệm từ nhiều giờ đến
+nhiều ngày so với các phương pháp dựa trên nuôi cấy tiêu chuẩn, đã được FDA phê duyệt để hỗ trợ
+(nhưng không thay thế) thử nghiệm tính nhạy cảm dựa trên nuôi cấy truyền thống. Tương tự như
+MRSA, các enterococci kháng vancomycin (VRE) mang một trong một số lượng hạn chế các gen
+van chịu trách nhiệm cho tính kháng với loại kháng sinh quan trọng này, vốn xảy ra thông qua sự
+thay đổi cơ chế liên kết chéo thành tế bào mà vancomycin ức chế. Việc phát hiện một trong những
+gen này bằng PCR cho thấy tính kháng thuốc. Gần đây hơn, các xét nghiệm PCR đa mồi nhắm vào
+các gen carbapenemase (những gen mã hóa các carbapenemase KPC, NDM, OXA-48, IMP-1 và
+VIM), chịu trách nhiệm cho một phần đáng kể tính kháng carbapenem (mặc dù không phải tất cả
+các trường hợp), có thể dự đoán một số tình trạng kháng với nhóm kháng sinh cốt yếu này, mặc dù
+chúng không đủ toàn diện để xác nhận tính nhạy cảm nếu vắng mặt các gen đó. Bất chấp những lưu
+ý này, các xét nghiệm như vậy để phát hiện ngay cả một tập hợp hạn chế các gen kháng thuốc có
+giá trị cao đang ngày càng được sử dụng tại các cơ sở có nguồn lực dồi dào. Cuối cùng, một xét
+nghiệm PCR nhắm vào gen RNA polymerase được bảo tồn cao không chỉ phục vụ cho việc phát
+hiện M. tuberculosis trực tiếp trong các mẫu đờm mà còn để phát hiện tính kháng với rifampin, vì
+các yếu tố quyết định tính kháng với chất ức chế RNA polymerase này hầu như chỉ tập trung ở một
+vùng ngắn của gen này. Do tính kháng rifampin có liên quan về mặt dịch tễ học với tính đa kháng
+thuốc (mặc dù không phải là nguyên nhân trực tiếp), xét nghiệm này xác định các chủng có nguy cơ
+cao bị đa kháng thuốc, làm tăng thêm giá trị của nó. Xét nghiệm này đã làm biến đổi việc xét
+nghiệm bệnh lao ở những nơi có sẵn, cải thiện độ nhạy và cung cấp một mức độ thử nghiệm tính
+nhạy cảm hạn chế để hướng dẫn điều trị. Mặc dù việc nhận diện và phát hiện nhanh chóng các yếu tố quyết định tính kháng thuốc đơn gen đã
+được cải thiện, vi khuẩn thường tiến hóa nhiều cơ chế kháng thuốc đa dạng đối với hầu hết các
+kháng sinh; do đó, bên ngoài các trường hợp đặc biệt này, việc dự đoán tính kháng thuốc thường
+đòi hỏi phải thăm dò và tích hợp nhiều tổn thương di truyền, mục tiêu hoặc cơ chế. Chẳng hạn, ít
+nhất năm phương thức kháng fluoroquinolone riêng biệt đã được biết đến: giảm thu nhận thuốc, tăng bơm tống thuốc, đột biến vị trí đích, biến đổi thuốc và che chắn các vị trí đích bằng cách biểu
+hiện một protein khác. Các cơ chế này thường hiện diện kết hợp trong các chủng phân lập kháng
+thuốc trên lâm sàng; do đó, vấn đề phát hiện tính kháng thuốc di truyền thường là một bài toán tổ
+hợp. Trong một ví dụ quan trọng khác về mặt lâm sàng, trong khi tính kháng carbapenem ở
+Enterobacteriaceae thường được giải thích bởi sự hiện diện của carbapenemase, tính kháng cũng có
+thể phát triển khi các β-lactamase khác có phổ hẹp hơn hiện diện kết hợp với các đột biến porin
+hoặc các bơm tống thuốc được điều hòa tăng. Các cơ chế phức tạp hơn này ngăn cản các xét nghiệm
+phát hiện carbapenemase dựa trên PCR nhận diện các cơ chế kháng carbapenem khác. Ngoài ra, plasmid và các yếu tố chuyển vị (transposable elements), vốn thường giàu các yếu tố quyết định
+tính kháng kháng sinh, có thể gặp nhiều thách thức hơn về mặt kỹ thuật và phân tích khi giải trình
+tự, mặc dù các công nghệ giải trình tự đoạn đọc dài (long-read sequencing) mới hơn đang bắt đầu
+giải quyết những thách thức này. Để làm phức tạp thêm dự đoán di truyền, những thay đổi trong
+biểu hiện gen (có thể phát hiện được thông qua các đột biến ở vùng khởi động [promoter] hoặc các
+gen điều hòa mà không có đột biến mã hóa trong các yếu tố quyết định kháng thuốc đã biết) và
+thậm chí số lượng bản sao gen (có thể xảy ra mà không có thay đổi trong trình tự bậc một) của các
+yếu tố quyết định kháng thuốc đóng vai trò then chốt trong một số trường hợp kháng thuốc di
+truyền. Do đó, trong khi việc dự đoán tính kháng khi tìm thấy các yếu tố quyết định đang nhanh
+chóng trở nên khả thi, nhiệm vụ liên quan nhiều hơn về mặt lâm sàng là dự đoán tính nhạy cảm khi
+không tìm thấy yếu tố quyết định kháng thuốc nào đã biết vẫn còn khó khăn hơn. Để phát huy những thành công ban đầu với mục tiêu tiến xa hơn việc phát hiện nhị phân các yếu tố
+quyết định kháng thuốc đơn gen, ranh giới tối hậu cho dự đoán di truyền về tính kháng kháng sinh
+của vi khuẩn nằm ở việc dự đoán toàn diện hơn kiểu hình kháng thuốc từ thông tin trình tự—một
+nhiệm vụ tương tự như dự đoán kháng thuốc ở HIV. Tuy nhiên, vẫn chưa có một bản tóm lược toàn
+diện về các yếu tố di truyền quy định tính kháng và các tương tác theo cặp cũng như bậc cao hơn
+của chúng với nhau và với nền tảng di truyền của mầm bệnh vi khuẩn. Các hệ gen không phải của
+virus lớn hơn nhiều so với hệ gen của virus, và sự phong phú
+và sự đa dạng của chúng đến mức hàng nghìn sự khác biệt di truyền thường tồn tại giữa các chủng
+phân lập lâm sàng của cùng một loài, trong đó có lẽ chỉ một hoặc một vài khác biệt có thể đóng góp
+vào tính kháng thuốc. Ngoài ra, các cơ chế mới có thể xuất hiện trước việc triển khai kháng sinh
+hoặc khi phát hành các loại thuốc mới, và dự đoán di truyền về tính kháng thuốc chắc chắn sẽ chậm
+hơn sự xuất hiện của các cơ chế không lường trước được. Mặc dù việc dự đoán đáng tin cậy tính
+kháng kháng sinh của vi khuẩn từ các yếu tố quyết định trình tự do đó có vẻ nan giải, sự mở rộng to
+lớn của công suất giải trình tự vi sinh vật, kết hợp với các phương pháp phân tích như nghiên cứu
+tương quan toàn hệ gen vi sinh vật (microbial GWAS) và các thuật toán học máy, cung cấp những
+phương pháp tiếp cận phân tích mạnh mẽ cho vấn đề "tìm kim đáy bể" này và đã cho phép đạt được
+những tiến bộ vượt bậc về sức mạnh dự đoán của các yếu tố quyết định trình tự cho đến nay. Đặc
+biệt ở M. tuberculosis, nơi mà sự chuyển gen ngang là tối thiểu và mầm bệnh về cơ bản bị giới hạn
+ở vật chủ là người để tạo điều kiện thuận lợi cho việc lấy mẫu đại diện hơn, một tỷ lệ đáng kể kiểu
+hình kháng thuốc có thể được giải thích bằng các yếu tố quyết định di truyền đã biết. Do những lợi
+thế sinh học này, cũng như quá trình phát triển chậm chạp và tốn công sức cản trở đánh giá kiểu
+hình truyền thống, giải trình tự toàn bộ hệ gen đã chứng tỏ khá hiệu quả trong việc dự đoán hồ sơ
+nhạy cảm ở sinh vật này, đến mức Vương quốc Anh hiện nay thường quy thực hiện giải trình tự
+toàn bộ hệ gen song song với thử nghiệm độ nhạy cảm kháng sinh theo kiểu hình cho M. tuberculosis trong điều mà một số người hy vọng sẽ là tiền đề cho thử nghiệm độ nhạy cảm kháng
+sinh hoàn toàn dựa trên giải trình tự toàn bộ hệ gen. Ngay cả ở những mầm bệnh biến thiên cao hơn, với việc giải trình tự đủ số lượng mầm bệnh nhạy cảm và kháng thuốc cùng các thuật toán phân tích
+tinh vi hơn, các phương pháp dự đoán dựa trên trình tự đang cải thiện về độ chính xác dự đoán, ít
+nhất là trong phạm vi vùng địa lý nơi các mẫu thử nghiệm đã được giải trình tự. Điều quan trọng cần lưu ý là các phương pháp phân tích dựa trên kiểu gen phần lớn xác định các
+mối tương quan, không nhất thiết là các đại diện thay thế (surrogates) hoặc các yếu tố quyết định
+tính kháng thuốc. Trong chẩn đoán HIV, các đại diện thay thế (tức là các yếu tố quyết định nguyên
+nhân gây kháng thuốc) được phát hiện là những yếu tố dự đoán đáng tin cậy hơn so với các mối
+tương quan đơn thuần trong việc mở rộng dự đoán kháng thuốc dựa trên giải trình tự sang quần thể
+nói chung. Nếu không có sự hiểu biết mang tính cơ chế về tính kháng thuốc di truyền, một mối
+quan hệ tương quan có thể chỉ mang tính đặc hiệu dòng (lineage-specific) và kém khái quát hóa hơn. Đặc biệt là với nhiều cơ chế kháng có thể có đối với một loại kháng sinh nhất định và áp lực tiến
+hóa liên tục dẫn đến sự phát triển và thu nhận các phương thức kháng thuốc mới, một phương pháp
+tiếp cận theo kiểu gen để chẩn đoán kháng kháng sinh có khả năng vẫn còn đầy thách thức và đòi
+hỏi sự cảnh giác liên tục trong việc luôn luôn tương quan các phương pháp kiểu gen với các phương
+pháp kiểu hình truyền thống hơn. Một lợi ích bổ sung quan trọng của phương pháp tiếp cận hệ gen
+đối với dự đoán kháng thuốc, được neo vào sự xác nhận giá trị theo kiểu hình, có thể là việc xác
+định có hệ thống các trường hợp ngoại lai có tình trạng kháng thuốc không giải thích được. Các
+chủng này có thể tạo thành cơ sở để tìm hiểu các cơ chế kháng thuốc mới nổi, từ đó có thể định
+hướng cho những nỗ lực phát triển thuốc mới. Hiểu biết về các cơ chế kháng thuốc cũng có thể giúp
+định hướng các nỗ lực kiểm soát nhiễm khuẩn. Ví dụ, lần đầu tiên xác định được gen mcr-1 (kháng
+colistin được huy động [mobilized colistin resistance]) trên một plasmid, cùng với các yếu tố quyết
+định kháng kháng sinh khác, đã làm dấy lên mối lo ngại gia tăng về các chủng Enterobacterales
+kháng colistin được xác định đầu tiên tại Trung Quốc và sau đó ở những nơi khác vì nó ngụ ý tính
+đa kháng thuốc có thể chuyển giao được. Sự nhận biết sớm các chủng nguy hiểm tiềm tàng này đã
+làm sáng tỏ nhu cầu cấp thiết về các quy trình ngăn chặn nghiêm ngặt. Hơn nữa, các nghiên cứu
+metagenomic đã nêu bật tình trạng mang gen kháng thuốc thầm lặng trong hệ vi sinh vật của những
+người du lịch trở về và sự lây lan tiếp theo của chúng sang các thành viên tiếp xúc trong gia đình. Song song với các công nghệ giải trình tự tiên tiến, sự tiến bộ trong các kỹ thuật tính toán, tin sinh
+học và thống kê, và lưu trữ dữ liệu, cũng như thử nghiệm thực nghiệm khẳng định các giả thuyết, sẽ
+cần thiết để tiến tới mục tiêu đầy tham vọng là một bản tóm lược toàn diện về các yếu tố quyết định
+kháng kháng sinh toàn cầu. Việc chia sẻ cởi mở và đối chiếu cẩn thận thông tin trình tự mới sẽ có
+tầm quan trọng tối cao, cũng như việc so sánh lặp đi lặp lại hoặc thậm chí liên tục các dự đoán với
+thử nghiệm kiểu hình đang diễn ra để đánh giá hiệu quả hoạt động và cho phép các thuật toán dự
+đoán bắt kịp với các cơ chế kháng thuốc mới tiến hóa hoặc mới xuất hiện. Chúng ta liên tục quan sát thấy sự tích lũy các phương thức kháng thuốc mới hoặc bất ngờ từ áp lực
+tiến hóa liên tục gây ra bởi việc sử dụng kháng sinh rộng rãi trên lâm sàng. Ngay cả với MRSA, có
+lẽ là trường hợp kháng kháng sinh được nghiên cứu kỹ nhất và là mô hình tương đối đơn giản với
+một yếu tố quyết định kháng thuốc đơn gen duy nhất đã biết (mecA), phương pháp tiếp cận dựa trên
+kiểu gen để phát hiện kháng thuốc đã chứng minh là không hoàn hảo. Một hạn chế là việc thu hồi
+xét nghiệm kháng thuốc theo kiểu gen thương mại ban đầu được triển khai để định danh MRSA. Một chủng phân lập lâm sàng của S. aureus xuất hiện ở Bỉ đã biểu hiện một biến thể của cassette
+mec không được phát hiện bởi các mồi PCR của xét nghiệm này. Các mồi mới đã được thêm vào để
+phát hiện biến thể mới này, và xét nghiệm đã được tái phê duyệt để sử dụng. Ví dụ này minh họa sự
+cần thiết phải theo dõi liên tục bất kỳ xét nghiệm kháng thuốc theo kiểu gen nào. Hạn chế thứ hai là
+sự mâu thuẫn có thể xảy ra giữa bằng chứng kiểu gen và kiểu hình về tính kháng thuốc. Có tới 5%
+các chủng MSSA được báo cáo là mang một bản sao của gen mecA nhưng không có chức năng
+hoặc không được biểu hiện. Do đó, việc định danh sai lầm các chủng này là MRSA bằng cách phát
+hiện kiểu gen sẽ dẫn đến việc sử dụng loại kháng sinh kém hơn là vancomycin thay vì liệu pháp β￾lactam ưu tiên. Những ví dụ này minh họa một trong những thách thức hàng đầu của việc vượt ra ngoài các xét
+nghiệm dựa trên sự phát triển (nuôi cấy): kiểu gen chỉ đơn thuần là một đại diện thay thế cho kiểu
+hình kháng thuốc vốn trực tiếp định hướng chăm sóc bệnh nhân. Các phương pháp tiếp cận thay thế
+hiện đang được phát triển cố gắng vượt qua các hạn chế của xét nghiệm kháng thuốc theo kiểu gen
+bằng cách quay trở lại các xét nghiệm kiểu hình, mặc dù là những xét nghiệm nhanh hơn. Một
+phương pháp tiếp cận như vậy được cung cấp thông tin bởi các phương pháp hệ gen: hồ sơ phiên
+mã (transcriptional profiles) đóng vai trò như một dấu ấn kiểu hình nhanh chóng cho đáp ứng kháng
+sinh. Về mặt khái niệm, vì các tế bào sắp chết có sự khác biệt về mặt phiên mã so với các tế bào
+được định sẵn là sẽ sống sót, các vi khuẩn nhạy cảm thể hiện các hồ sơ phiên mã khác sau khi tiếp
+xúc với kháng sinh so với các vi khuẩn kháng thuốc, độc lập với cơ chế kháng thuốc. Những khác
+biệt này có thể được đo lường và vì quá trình phiên mã là một trong những đáp ứng nhanh nhất đối
+với stress tế bào (tính bằng phút đến hàng giờ), chúng có thể được sử dụng để xác định xem các tế
+bào là kháng thuốc hay nhạy cảm nhanh hơn nhiều so với việc chờ đợi sự phát triển khi có mặt
+kháng sinh (tính bằng ngày). Giống như DNA, RNA có thể dễ dàng được phát hiện thông qua các
+quy tắc dự đoán chi phối sự bắt cặp bazơ bằng phương pháp khuếch đại hoặc phương pháp dựa trên
+lai. Những thay đổi trong một tập hợp bản phiên mã được lựa chọn cẩn thận tạo thành một dấu ấn
+biểu hiện có thể đại diện cho toàn bộ đáp ứng tế bào đối với kháng sinh mà không cần phải mô tả
+đặc điểm toàn bộ hệ phiên mã. Các nghiên cứu sơ bộ chứng minh nguyên lý gợi ý rằng phương
+pháp này có thể xác định tính nhạy cảm kháng sinh dựa trên kiểu hình phiên mã nhanh hơn nhiều so
+với các xét nghiệm dựa trên nuôi cấy. Các phương pháp tiếp cận nhanh khác dựa trên kiểu hình để
+thử nghiệm độ nhạy cảm kháng sinh, bao gồm kính hiển vi tự động, các phép đo siêu mịn về dao
+động khối lượng và các phương pháp khác, cũng đang được phát triển, trong đó phương pháp đầu
+tiên đã được phê duyệt cho sử dụng lâm sàng. Do độ nhạy trong việc phát hiện ngay cả những đoạn axit nucleic rất hiếm, việc giải trình tự cung
+cấp một chiều sâu nghiên cứu chưa từng có vào các quần thể tế bào và mô phức tạp. Sức mạnh của
+chiều sâu và độ nhạy này không chỉ áp dụng cho việc phát hiện các mầm bệnh mới, hiếm gặp trong
+một biển tín hiệu của vật chủ mà còn cho việc định danh các tiểu quần thể mầm bệnh không đồng
+nhất trong một vật chủ duy nhất có thể khác nhau, ví dụ, về hồ sơ kháng thuốc hoặc các yếu tố
+quyết định bệnh sinh. Chẳng hạn, các nghiên cứu gần đây đã nhấn mạnh sự đa dạng hóa của các
+mầm bệnh trong các nhiễm trùng vi khuẩn mạn tính, chẳng hạn như Pseudomonas trong phổi của
+bệnh nhân xơ nang hoặc M. tuberculosis trong nhiễm trùng lan tỏa, có lẽ cho phép chuyên biệt hóa
+ổ sinh thái (niche specialization) bên trong vật chủ. Sự đa dạng hóa như vậy từ lâu đã được công
+nhận trong các quần thể virus mạn tính, như được minh họa bởi HIV. Các nghiên cứu trong tương
+lai sẽ cần thiết để làm sáng tỏ ý nghĩa lâm sàng của các tiểu quần thể biến thiên này, ngay cả khi
+giải trình tự sâu hiện đang cung cấp mức độ chi tiết chưa từng có về các thành viên đa số và thiểu số
+của quần thể này. CHẨN ĐOÁN DỰA TRÊN VẬT CHỦ
+Trong khi các chẩn đoán dựa trên mầm bệnh tiếp tục là trụ cột để xác nhận nhiễm trùng, xét nghiệm
+huyết thanh học và các dấu ấn sinh học không đặc hiệu—chẳng hạn như tốc độ máu lắng, nồng độ
+protein phản ứng C (CRP), và thậm chí tổng số lượng bạch cầu và bạch cầu đa nhân trung tính—từ
+lâu đã là cơ sở của một chiến lược đo lường các đáp ứng của vật chủ để hỗ trợ chẩn đoán nhiễm
+trùng. Ngay cả các dấu ấn sinh học vật chủ mới được xác định gần đây của nhiễm khuẩn, chẳng hạn
+như procalcitonin, cũng đã bộc lộ sự thiếu hụt về tính linh hoạt của chúng, với
+giá trị dự đoán dương tính và âm tính cho đến nay chỉ thỏa đáng cho một vài ứng dụng hẹp nhưng
+không thỏa đáng cho việc sử dụng lâm sàng tổng quát. Ở đây cũng vậy, việc ứng dụng hệ gen học
+hiện đang được khám phá để cải thiện phương pháp tiếp cận này, trước những hạn chế đã được mô
+tả trước đó của xét nghiệm huyết thanh học và sự thiếu độ đặc hiệu của các dấu ấn sinh học protein
+được xác định cho đến nay. Thay vì sử dụng các đáp ứng kháng thể như một dấu ấn sinh học hồi
+cứu cho tình trạng nhiễm trùng, những nỗ lực gần đây đã tập trung vào phân tích hệ phiên mã
+(transcriptomic analysis) về đáp ứng của vật chủ như một hướng đi mới có ý nghĩa chẩn đoán đối
+với bệnh tật ở người. Chẳng hạn, trong khi các xét nghiệm chẩn đoán dựa trên mầm bệnh để phân biệt nhiễm lao hoạt
+động với tiềm ẩn đã chứng minh là khó nắm bắt, hồ sơ phiên mã của các bạch cầu lưu hành thể hiện
+một mô hình biểu hiện khác biệt của gần 400 bản phiên mã giúp phân biệt lao hoạt động với lao
+tiềm ẩn; mô hình biểu hiện này được thúc đẩy một phần bởi những thay đổi trong các gen cảm ứng
+interferon thuộc dòng tủy. Trong một đoàn hệ xác nhận, dấu ấn phiên mã này đã có thể phân biệt
+bệnh nhân mắc bệnh thể hoạt động so với thể tiềm ẩn, phân biệt nhiễm lao với các tình trạng viêm
+hoặc nhiễm trùng phổi khác, và theo dõi các đáp ứng đối với điều trị chỉ trong vòng 2 tuần, với sự
+bình thường hóa biểu hiện hướng tới mức của những bệnh nhân không mắc bệnh thể hoạt động sau
+6 tháng điều trị hiệu quả. Một xét nghiệm như vậy có thể đóng một vai trò quan trọng không chỉ
+trong việc quản lý bệnh nhân mà còn như một dấu ấn về hiệu quả trong các thử nghiệm lâm sàng
+của các tác nhân điều trị mới. Gần đây hơn, một dấu ấn chưng cất gồm ba bản phiên mã đã cho thấy
+nhiều hứa hẹn trong việc phân biệt lao hoạt động với lao tiềm ẩn, làm dấy lên hy vọng về một xét
+nghiệm có thể triển khai trong tương lai gần. Tương tự, những tiến bộ đáng kể đã đạt được hướng tới việc xác định các dấu ấn phiên mã của vật
+chủ trong các tế bào máu lưu hành giúp phân biệt nguyên nhân do virus với vi khuẩn gây nhiễm
+trùng đường hô hấp trên, với các đặc tính hoạt động tốt hơn các thông số lâm sàng hiện tại hoặc các
+dấu ấn sinh học protein hiện có. Các dấu ấn bổ sung của vật chủ đã được báo cáo giúp phân biệt
+giữa nhiễm khuẩn, nhiễm virus và các trạng thái viêm; định danh bệnh Lyme; định danh bệnh cúm;
+và thậm chí phân biệt giữa nhiễm khuẩn gram dương và gram âm. Trong một số trường hợp, các kết
+quả đã được mở rộng cho các quần thể vật chủ khác nhau—bao gồm người lớn và trẻ em, và những
+người có chức năng miễn dịch khác nhau—điều này rõ ràng sẽ rất quan trọng để khái quát hóa
+phương pháp tiếp cận như vậy. Do đó, việc lập hồ sơ động học phiên mã của vật chủ có thể làm gia
+tăng thông tin thu được từ các nghiên cứu về mầm bệnh, vừa nâng cao khả năng chẩn đoán vừa theo
+dõi sự tiến triển của bệnh và đáp ứng với điều trị. Ranh giới của các ứng dụng hệ gen học nhằm tìm
+hiểu đáp ứng của vật chủ đối với nhiễm trùng, với tiềm năng xác định các dấu ấn sinh học hoặc
+thậm chí sinh học bệnh lý tiềm ẩn, tiếp tục tiến triển nhanh chóng, kết hợp các phương pháp tiếp
+cận công nghệ và tính toán mới chẳng hạn như lập hồ sơ phiên mã tế bào đơn lẻ của vật chủ ở
+những bệnh nhân bị nhiễm bệnh, để tìm hiểu các quá trình phức tạp như nhiễm khuẩn huyết (sepsis). Trong kỷ nguyên này của các nghiên cứu tương quan toàn hệ gen và các nỗ lực hướng tới y học cá
+thể hóa, các phương pháp tiếp cận hệ gen cũng đang được áp dụng để xác định các locus và yếu tố
+di truyền của vật chủ đóng góp vào tính nhạy cảm với nhiễm trùng. Các locus như vậy sẽ trải qua sự
+chọn lọc mạnh mẽ giữa các quần thể mà căn bệnh này lưu hành. Thông qua việc xác định các alen
+di truyền có lợi ở những cá nhân sống sót trong những bối cảnh như vậy, các dấu ấn cho tính nhạy
+cảm hoặc tính đề kháng đang được phát hiện; các dấu ấn này có thể được chuyển thành các xét
+nghiệm chẩn đoán để xác định những cá nhân dễ mắc bệnh nhằm thực hiện các can thiệp phòng
+ngừa hoặc dự phòng. Hơn nữa, các nghiên cứu như vậy có thể cung cấp hiểu biết sâu sắc mang tính
+cơ chế về cơ chế bệnh sinh của nhiễm trùng và định hướng các phương pháp can thiệp điều trị mới. Những mối liên quan di truyền có lợi như vậy đã được công nhận từ lâu trước khi hệ gen học ra đời, như tác dụng bảo vệ của nhóm máu Duffy âm tính hoặc các bất thường hemoglobin dị hợp tử chống
+lại nhiễm Plasmodium. Các phương pháp tiếp cận hệ gen cho phép áp dụng nguyên lý này một cách
+có hệ thống và rộng rãi hơn để xác định không chỉ những người có tính nhạy cảm tăng lên đối với
+các bệnh phổ biến (ví dụ: nhiễm HIV, bệnh lao và bệnh tả) mà còn cả các yếu tố vật chủ đóng góp
+vào và do đó có thể dự đoán mức độ nghiêm trọng của bệnh. Trong một ví dụ gần đây, các đa hình
+ở một số locus di truyền nhất định, hoặc các tự kháng thể lưu hành đặc hiệu, đã được phát hiện là có
+liên quan đến bệnh COVID-19 nặng. ĐIỀU TRỊ
+Hệ gen học có tiềm năng tác động đến điều trị bệnh truyền nhiễm theo hai cách. Bằng cách biến đổi
+tốc độ hoặc loại thông tin chẩn đoán có thể đạt được, nó có thể ảnh hưởng đến việc đưa ra quyết
+định điều trị. Ngoài ra, bằng cách mở ra những con đường mới để hiểu rõ hơn về cơ chế bệnh sinh, cung cấp những phương thức mới để phá vỡ sự nhiễm trùng, và phác thảo các phương pháp tiếp cận
+mới để khám phá kháng sinh hoặc mô tả đặc điểm các mục tiêu vắc-xin, nó có tiềm năng tạo điều
+kiện thuận lợi cho sự phát triển của các tác nhân điều trị mới. CHẨN ĐOÁN HỆ GEN ĐỊNH HƯỚNG ĐIỀU TRỊ
+Những nỗ lực khám phá kháng sinh đang suy giảm, với rất ít tác nhân mới trong đường ống phát
+triển (pipeline) và thậm chí còn ít loại thuốc mới hơn (đặc biệt là ít tác nhân có cơ chế tác dụng mới)
+được đưa ra thị trường. Hiện tượng này một phần là do thiếu các khuyến khích kinh tế cho khu vực
+tư nhân; tuy nhiên, nó cũng một phần là do những thách thức to lớn liên quan đến việc khám phá và
+phát triển kháng sinh. Hầu hết các nỗ lực gần đây đã tập trung vào các kháng sinh phổ rộng; việc
+phát triển một thực thể hóa học có tác dụng trên một tập hợp vi sinh vật cực kỳ đa dạng (tức là các
+loài phân kỳ với nhau nhiều hơn mức độ phân kỳ giữa một người và một con amip) khó khăn hơn
+nhiều so với việc phát triển một tác nhân được thiết kế để nhắm vào một loài vi khuẩn duy nhất. Tuy nhiên, khái niệm về kháng sinh phổ hẹp cho đến nay đã bị từ chối vì thiếu thông tin chẩn đoán
+sớm để hướng dẫn việc lựa chọn các tác nhân này. Do đó, các chẩn đoán nhanh cung cấp thông tin
+về độ nhạy cảm kháng sinh có thể hướng dẫn lựa chọn kháng sinh theo thời gian thực có tiềm năng
+làm thay đổi và đơn giản hóa các chiến lược kháng sinh bằng cách cho phép một sự thay đổi mô
+hình (paradigm shift) từ các thuốc phổ rộng sang các thuốc phổ hẹp. Một sự thay đổi mô hình như
+vậy rõ ràng sẽ có thêm những tác động đối với tình trạng kháng kháng sinh, giúp hạn chế áp lực
+chọn lọc áp đặt lên các mầm bệnh và vi khuẩn hội sinh trong quá trình điều trị. Trong một mô hình chẩn đoán khác có tiềm năng tác động đến các can thiệp điều trị, hệ gen học
+đang mở ra những con đường mới để hiểu rõ hơn không chỉ về các tính nhạy cảm khác nhau của vật
+chủ đối với nhiễm trùng mà còn về các đáp ứng khác nhau của vật chủ đối với điều trị. Ví dụ, vai
+trò của glucocorticoid trong viêm màng não do lao từ lâu đã được tranh luận. Gần đây, các đa hình
+ở locus di truyền LTA4H của người, mã hóa một enzym biến đổi leukotriene, đã được phát hiện là
+điều hòa đáp ứng viêm đối với bệnh lao. Những bệnh nhân bị viêm màng não do lao đồng hợp tử về
+alen LTA4H tiền viêm được trợ giúp nhiều nhất bởi điều trị bổ trợ bằng glucocorticoid, trong khi
+những người đồng hợp tử về alen kháng viêm lại bị ảnh hưởng tiêu cực bởi điều trị bằng steroid. Steroid đã trở thành một phần của tiêu chuẩn chăm sóc trong viêm màng não do lao, nhưng nghiên
+cứu này gợi ý rằng có lẽ chỉ một phân nhóm bệnh nhân được hưởng lợi từ liệu pháp bổ trợ chống
+viêm này (trong khi những người khác có thể bị tổn hại) và hơn nữa gợi ý một phương tiện di
+truyền để xác định trước phân nhóm này. Do đó, các xét nghiệm chẩn đoán hệ gen cuối cùng có thể
+tiếp cận mục tiêu của y học cá thể hóa, định hướng các quyết định chẩn đoán, tiên lượng và điều trị
+bằng cách tiết lộ tiềm năng gây bệnh của vi sinh vật và bằng cách phát hiện các đáp ứng cá thể hóa
+của vật chủ đối với cả nhiễm trùng và điều trị. HỆ GEN HỌC TRONG PHÁT TRIỂN THUỐC VÀ VẮC-XIN
+Các công nghệ hệ gen đang làm thay đổi đáng kể nghiên cứu về tương tác giữa vật chủ và mầm
+bệnh, với mục tiêu ngày càng tác động đến quá trình khám phá và phát triển điều trị. Giải trình tự
+mang lại một số con đường khả thi để khám phá điều trị kháng khuẩn. Thứ nhất, các phương pháp
+phân tử ở quy mô hệ gen đã mở đường cho việc nhận diện toàn diện tất cả các gen thiết yếu được
+mã hóa bởi một mầm bệnh, từ đó xác định có hệ thống các điểm yếu chí mạng bên trong mầm bệnh
+có thể được nhắm mục tiêu điều trị. Thứ hai, các phương pháp học ở quy mô hệ gen cung cấp các
+phương thức nhanh chóng để giải quyết cơ chế tác dụng của các hợp chất trúng đích mới được xác
+định từ các sàng lọc hợp chất. Giải trình tự toàn bộ hệ gen cung cấp một phương thức nhanh chóng, không chệch để phát hiện các đột biến phát sinh ở các thể đột biến kháng thuốc trong quá trình chọn
+lọc. Tương tự, việc lập hồ sơ phiên mã có thể cung cấp những hiểu biết sâu sắc về các cơ chế tác
+dụng của các loại thuốc ứng viên mới. Chẳng hạn, dấu ấn phiên mã của các tác nhân phá vỡ thành tế bào (ví dụ: β-lactam) khác biệt rõ rệt với dấu ấn
+của các tác nhân gây tổn thương DNA (ví dụ: fluoroquinolone) hoặc các chất ức chế tổng hợp
+protein (ví dụ: aminoglycoside). Do đó, một trong hai phương pháp tiếp cận đều có thể gợi ý cơ chế
+tác dụng hoặc đánh dấu các hợp chất cần ưu tiên vì có hoạt tính mới tiềm năng. Trong một chiến
+lược thay thế để xác định cơ chế tác dụng, các sàng lọc can thiệp RNA (RNAi) hoặc CRISPR trên
+toàn hệ gen có thể được sử dụng để xác định các gen cần thiết cho hiệu lực kháng khuẩn. Phương
+pháp tiếp cận này đã cung cấp những hiểu biết mới về cơ chế tác dụng của các loại thuốc đã được
+sử dụng trong nhiều thập kỷ cho bệnh do trypanosoma ở người tại châu Phi (human African
+trypanosomiasis). Thứ ba, việc giải trình tự có thể dễ dàng xác định các vùng bảo tồn cao nhất trong
+hệ gen của mầm bệnh và các sản phẩm gen tương ứng; thông tin này vô giá trong việc thu hẹp các
+ứng viên kháng nguyên trong phát triển vắc-xin. Các protein bề mặt này có thể được biểu hiện tái tổ
+hợp và thử nghiệm khả năng tạo ra đáp ứng huyết thanh và miễn dịch bảo vệ. Quá trình này, được
+gọi là vắc-xin học đảo ngược (reverse vaccinology), đã chứng minh đặc biệt hữu ích đối với các
+mầm bệnh khó nuôi cấy hoặc có tính sinh miễn dịch kém. Sau nhiều thập kỷ phát triển, tính hữu ích
+của phương pháp này đã trở nên rõ ràng một cách ấn tượng với sự phát triển nhanh chóng của các
+vắc-xin mRNA nhắm vào các vùng bảo tồn của hệ gen SARS-CoV-2, thúc đẩy sự phát triển nhanh
+nhất của một loại vắc-xin trong lịch sử. Hệ gen học so sánh được cung cấp thông tin từ các trình tự
+coronavirus trước đây đã cho phép việc thiết kế vắc-xin mRNA đầu tiên bắt đầu chỉ trong vài ngày
+kể từ khi trình tự SARS-CoV-2 đầu tiên được công bố công khai, và hiện nay các cập nhật hàng
+năm được định hướng bởi việc giải trình tự liên tục các biến thể lưu hành, như được thảo luận chi
+tiết dưới đây. Hệ gen học đã được sử dụng trong cả việc phát triển vắc-xin và xác định tác động của chúng đối với
+dịch tễ học và sinh thái học vi sinh vật. Các ví dụ bao gồm các nghiên cứu gần đây về bệnh cúm, sốt
+rét, S. pneumoniae và HPV sau khi đưa vắc-xin vào sử dụng. Việc giải trình tự sâu rộng các virus
+cúm đã có giá trị trong việc tìm hiểu hiệu quả khiêm tốn của việc tiêm vắc-xin cúm mùa, và sự kết
+hợp giữa hệ gen học và bản đồ học kháng nguyên (antigenic cartography) được sử dụng để lựa chọn
+các chủng đưa vào các vắc-xin cúm tiếp theo. Ngoài ra, sự bảo tồn trình tự cung cấp thông tin cho
+các nỗ lực thiết kế các vắc-xin toàn diện hơn chống lại toàn bộ cúm (pan-influenza) hoặc toàn bộ
+coronavirus (pan-coronavirus). Vắc-xin sốt rét RTS,S/AS01 đã được phân tích bằng giải trình tự
+mục tiêu các ký sinh trùng từ các quần thể được tiêm vắc-xin và đối chứng trong một thử nghiệm
+pha 3 được tiến hành tại 11 địa điểm ở châu Phi; những phân tích này đã tiết lộ hiệu quả vắc-xin bị
+giảm đối với các ký sinh trùng có đột biến axit amin trong protein circumsporozoite mà vắc-xin
+nhắm tới. Tương tự, các nghiên cứu về các vắc-xin phế cầu khuẩn đã được thiết lập tốt hơn (các
+vắc-xin liên hợp polysaccharide 7 giá và 13 giá, PCV-7 và PCV-13) đã ghi nhận hiện tượng thay
+thế týp huyết thanh (serotype replacement): các chủng là mục tiêu của vắc-xin đã giảm đáng kể về
+tỷ lệ lưu hành sau các chiến dịch tiêm chủng rộng rãi. Do các týp huyết thanh cụ thể của HPV (ví dụ:
+týp 16 và 18) rõ ràng có liên quan mạnh mẽ hơn những týp khác với quá trình sinh ung thư, các
+vắc-xin HPV đã tận dụng hiện tượng thay thế týp huyết thanh, nhắm mục tiêu vào các chủng vắc- xin để ngăn ngừa đặc hiệu sự lây nhiễm các týp huyết thanh nguy hiểm hơn. Một chiến lược như
+vậy, được cung cấp thông tin bởi hệ gen học mầm bệnh, nhằm bảo vệ các cá nhân và lý tưởng nhất
+là làm giảm gánh nặng lưu hành của các chủng có độc lực cao hơn trong xã hội. Phân tích hàm lượng gen quy mô lớn từ giải trình tự hoặc lập hồ sơ biểu hiện gen cho phép các
+hướng nghiên cứu mới cung cấp những hiểu biết mới lạ về sự tương tác giữa mầm bệnh và vật chủ
+trong quá trình nhiễm trùng hoặc cư trú. Một mục tiêu quan trọng của nghiên cứu như vậy là gợi ý
+các phương pháp tiếp cận điều trị mới để phá vỡ sự tương tác này theo hướng có lợi cho vật chủ. Thật vậy, một trong những ứng dụng trực tiếp nhất của công nghệ giải trình tự thế hệ mới đến từ
+việc đơn thuần mô tả đặc điểm của các mầm bệnh ở người và các chủng hội sinh hoặc môi trường
+liên quan, sau đó tìm kiếm các mối tương quan hệ gen đối với khả năng gây bệnh. Ví dụ, khi
+Escherichia coli thay đổi từ một chủng đơn giản, không gây bệnh, thích nghi trong phòng thí
+nghiệm (K-12) thành một mầm bệnh đường tiêu hóa gây xuất huyết ruột sinh độc tố Shiga
+(O157:H7), nó thể hiện sự khác biệt lên tới 25% về hàm lượng gen, mặc dù nó vẫn được phân loại
+là cùng một loài. Tương tự, một số chủng phân lập của Enterococcus—một chi nổi tiếng với tỷ lệ
+kháng ngày càng tăng đối với các kháng sinh thông thường như ampicillin, vancomycin và
+aminoglycoside—cũng chứa vật chất di truyền mới thu nhận gần đây chiếm tới 25% hệ gen trên các
+yếu tố di truyền di động. Thực tế này gợi ý rằng chuyển gen ngang đóng một vai trò quan trọng
+trong sự thích nghi của các vi sinh vật này như những mầm bệnh bệnh viện. Khi nghiên cứu kỹ hơn, sự mở rộng hệ gen này có liên quan đến sự mất đi các yếu tố CRISPR, vốn bảo vệ hệ gen vi khuẩn
+khỏi sự xâm nhập của một số vật chất di truyền ngoại lai nhất định, và do đó có thể tạo điều kiện
+thuận lợi cho việc thu nhận các yếu tố di truyền quy định tính kháng kháng sinh. Mặc dù sự mất
+điều hòa này dường như gây ra một bất lợi cạnh tranh trong các môi trường không có kháng sinh, các chủng kháng thuốc này lại phát triển mạnh mẽ khi có mặt ngay cả một số liệu pháp chống
+enterococcus tốt nhất. Ngoài những hiểu biết thu được từ việc giải trình tự hệ gen, việc lập hồ sơ hệ
+phiên mã và hệ protein của các mầm bệnh dưới các điều kiện khác nhau mô phỏng sự cư trú hoặc
+nhiễm trùng, bao gồm sự tồn tại dưới dạng màng sinh học (biofilm) hoặc trong các quần xã đa vi
+sinh vật, các mô hình nhiễm trùng nội bào, tiếp xúc với kháng sinh và tình trạng đói chất dinh
+dưỡng, đã bắt đầu tiết lộ các đặc điểm sinh học mới có thể được nhắm mục tiêu bởi thế hệ điều trị
+tiếp theo. Ở mũi nhọn của giao diện giữa vật chủ và mầm bệnh, các phương pháp luận hệ phiên mã
+đơn tế bào đang nhanh chóng gia tăng về tính khả thi và phạm vi, tiết lộ tính không đồng nhất chưa
+từng được biết đến trước đây trong các kết cục tiềm tàng của nhiễm trùng nội bào. Do đó, các nghiên cứu hệ gen đang làm biến đổi hiểu biết của chúng ta về nhiễm trùng, đưa ra bằng
+chứng về các yếu tố độc lực hoặc độc tố và cung cấp cái nhìn sâu sắc về sự tiến hóa liên tục của khả
+năng gây bệnh và tính kháng thuốc. Một mục tiêu của các nghiên cứu như vậy là xác định các tác
+nhân điều trị có thể phá vỡ quá trình gây bệnh. Hiện tại có nhiều sự quan tâm đến khái niệm lý
+thuyết về các loại thuốc chống độc lực (antivirulence drugs) nhằm ức chế các yếu tố độc lực thay vì
+tiêu diệt hoàn toàn mầm bệnh như một phương tiện can thiệp vào nhiễm trùng. Hơn nữa, với việc
+giải trình tự ngày càng dễ tiếp cận và hiệu quả hơn, các nghiên cứu quy mô lớn đang diễn ra có sức
+mạnh thống kê chưa từng có để liên kết các kết cục lâm sàng với kiểu gen của mầm bệnh và vật chủ, và do đó bộc lộ thêm các điểm yếu trong quá trình nhiễm trùng có thể được nhắm mục tiêu để phá
+vỡ. Mặc dù đây chỉ là bước khởi đầu, các nghiên cứu như vậy chỉ ra một tương lai hấp dẫn, trong đó
+bác sĩ lâm sàng được trang bị các yếu tố dự đoán hệ gen về kết cục nhiễm trùng và đáp ứng điều trị
+để hướng dẫn việc đưa ra quyết định lâm sàng. DỊCH TỄ HỌC CÁC BỆNH TRUYỀN NHIỄM
+Các nghiên cứu dịch tễ học về các bệnh truyền nhiễm có một số mục tiêu chính: xác định và mô tả
+các đợt bùng phát, mô tả mô hình và động lực học của một bệnh truyền nhiễm khi nó lây lan qua
+các quần thể, và xác định các biện pháp can thiệp có thể hạn chế hoặc làm giảm gánh nặng bệnh tật. Một ví dụ kinh điển mang tính khuôn mẫu là việc John Snow làm sáng tỏ nguồn gốc của đợt bùng
+phát dịch tả ở London năm 1854. Snow đã sử dụng bản đồ địa lý cẩn thận về các ca bệnh để xác
+định rằng nguồn gốc có khả năng xảy ra của đợt bùng phát là nước bị ô nhiễm từ máy bơm ở phố
+Broad, và bằng cách tháo tay cầm máy bơm, ông đã dập tắt đợt bùng phát. Trong khi nỗ lực đó
+được thực hiện mà không biết về tác nhân gây bệnh tả, những tiến bộ trong vi sinh học và hệ gen
+học đã mở rộng phạm vi của dịch tễ học để không chỉ xem xét căn bệnh mà còn cả mầm bệnh và
+các biến thể di truyền của nó, các yếu tố độc lực của nó, và các mối quan hệ phức tạp giữa các quần
+thể vi sinh vật và vật chủ. Thông qua việc sử dụng các công cụ hệ gen học như giải trình tự thông lượng cao, sự đa dạng của
+một quần thể vi sinh vật có thể được mô tả nhanh chóng với độ phân giải chưa từng có, với sự phân
+biệt giữa các chủng phân lập có sự khác biệt đơn nucleotide trên toàn bộ hệ gen và tiến bộ vượt bậc
+so với các phương pháp trước đây vốn dựa vào kiểu hình (chẳng hạn như hồ sơ nhạy cảm kháng
+sinh) hoặc các dấu ấn di truyền (chẳng hạn như định type trình tự đa locus - MLST). Sự phát triển
+của các phương pháp thống kê dựa trên di truyền học phân tử và lý thuyết tiến hóa đã thiết lập các
+phương pháp phân tích chuyển đổi các mô tả về cấu trúc và sự đa dạng của quần thể vi sinh vật
+thành các mô tả về nguồn gốc và lịch sử lây lan của mầm bệnh. Bằng cách liên kết việc tái dựng
+phát sinh loài với dữ liệu dịch tễ học và nhân khẩu học, dịch tễ học hệ gen mang lại cơ hội theo dõi
+sự lây truyền từ người sang người và qua các ranh giới nhân khẩu học cũng như địa lý, để suy luận
+các mô hình lây truyền của cả mầm bệnh và các yếu tố trình tự quy định kiểu hình quan tâm, và ước
+tính động lực lây truyền của các đợt bùng phát. MẠNG LƯỚI LÂY TRUYỀN
+Giải trình tự toàn bộ hệ gen của các mầm bệnh có thể được sử dụng để suy luận sự lây truyền và xác
+định các đợt bùng phát từ nguồn điểm. Như đã được báo cáo trong một bài báo mang tính bước
+ngoặt năm 2010, một nghiên cứu về MRSA tại một bệnh viện Thái Lan đã chứng minh
+việc sử dụng giải trình tự toàn bộ hệ gen trong việc tái dựng sự lây truyền của một mầm bệnh từ
+bệnh nhân này sang bệnh nhân khác bằng cách tích hợp việc phân tích sự tích lũy các đột biến theo
+thời gian với ngày tháng và các vị trí bệnh viện của những cá nhân bị nhiễm. Kể từ đó, nhiều trường
+hợp sử dụng giải trình tự toàn bộ hệ gen để xác định và thúc đẩy các can thiệp nhằm làm gián đoạn
+chuỗi lây truyền đã được báo cáo. Trong một đợt bùng phát MRSA khác tại một đơn vị chăm sóc
+trẻ sơ sinh đặc biệt ở Cambridge, Vương quốc Anh, giải trình tự toàn bộ hệ gen đã mở rộng phân
+tích kiểm soát nhiễm khuẩn truyền thống, vốn dựa vào việc định type sinh vật theo tính nhạy cảm
+kháng sinh của chúng, sang giải trình tự các chủng phân lập từ các mẫu lâm sàng. Phương pháp tiếp
+cận này đã xác định một đợt bùng phát chưa được nhận biết của một chủng MRSA cụ thể đang xảy
+ra trên nền của mô hình nhiễm trùng thông thường gây ra bởi một quần thể lưu hành đa dạng của
+các chủng MRSA. Phân tích cho thấy bằng chứng về sự lây truyền giữa các bà mẹ trong đơn vị
+chăm sóc trẻ sơ sinh đặc biệt và trong cộng đồng, đồng thời chứng minh vai trò then chốt của tình
+trạng mang MRSA ở một nhân viên y tế duy nhất trong sự dai dẳng của đợt bùng phát. Trong một
+ví dụ khác, để đáp ứng với sự quan sát 18 trường hợp nhiễm Klebsiella pneumoniae sinh
+carbapenemase trong 6 tháng tại Trung tâm Nghiên cứu Lâm sàng thuộc Viện Y tế Quốc gia Hoa
+Kỳ (NIH), giải trình tự hệ gen của các chủng phân lập đã được sử dụng để phân biệt giữa các khả
+năng rằng những trường hợp này đại diện cho nhiều sự xâm nhập độc lập vào hệ thống chăm sóc
+sức khỏe hay một sự xâm nhập duy nhất với sự lây truyền tiếp theo sau đó. Dựa trên phân tích mạng
+lưới và phát sinh loài của dữ liệu hệ gen và dịch tễ học, các tác giả đã tái dựng các mối quan hệ có
+khả năng xảy ra giữa các chủng phân lập từ bệnh nhân này sang bệnh nhân khác, chứng minh sự lây
+lan trong bệnh viện của một chủng Klebsiella kháng thuốc duy nhất. Các phương pháp tiếp cận
+tương tự đã làm sáng tỏ mức độ mà các trường hợp được cho là nhiễm C. dif icile, VRE và
+Enterobacterales kháng carbapenem mắc phải trong bệnh viện đại diện cho sự lây truyền bên trong
+bệnh viện—của các chủng vi khuẩn hoặc của các plasmid và yếu tố di truyền di động—so với việc
+thu nhận độc lập các mầm bệnh không liên quan. Với những minh chứng này về đóng góp tiềm
+năng của hệ gen học đối với các nỗ lực kiểm soát nhiễm khuẩn bệnh viện, một hướng nghiên cứu
+quan trọng tìm cách phát triển các phương pháp thống kê để xác định khi nào các công cụ này hữu
+ích và hiệu quả chi phí của chúng khi so sánh với các phương pháp tiếp cận phi hệ gen hiện tại. Giải trình tự hệ gen các bệnh phẩm lâm sàng của virus đã được sử dụng để tìm hiểu các mô hình lây
+lan của chúng cũng như các tác động lâm sàng và dịch tễ học của các biến thể di truyền. Do virus
+RNA sử dụng một RNA polymerase phụ thuộc RNA dễ mắc lỗi, chúng tích lũy đột biến với tốc độ
+nhanh chóng, tạo điều kiện thuận lợi cho việc suy luận về động lực và mô hình lây lan. Các công cụ
+này đã được áp dụng để nghiên cứu các đợt bùng phát của các virus nổi tiếng, chẳng hạn như các
+đợt bùng phát sốt vàng gần đây ở Nam Mỹ và quai bị ở Hoa Kỳ, cũng như các mầm bệnh lây truyền
+từ động vật sang người gần đây, chẳng hạn như các coronavirus MERS-CoV và SARS-CoV. Việc
+giải trình tự SARS-CoV-2 trong bối cảnh đại dịch đã đưa ra một ví dụ mạnh mẽ về những đóng góp
+mà dịch tễ học hệ gen có thể mang lại cho, và vai trò ngày càng trung tâm của nó trong, việc theo
+dõi sự lây lan của một mầm bệnh cả cục bộ và toàn cầu, đồng thời định hướng cho việc ra quyết
+định chính sách và y tế công cộng. Hơn nữa, việc theo dõi các biến thể và kết hợp các trình tự hệ
+gen với dữ liệu danh sách ca bệnh dịch tễ học cho phép điều tra mức độ mà các biến thể mới gây ra
+các hồ sơ triệu chứng và mức độ nghiêm trọng của bệnh khác nhau. Việc phát hiện ra các biến cố lây truyền bất ngờ nhờ các nghiên cứu dịch tễ học hệ gen đang thúc
+đẩy các cuộc điều tra về sinh thái học mầm bệnh và các phương thức lây truyền. Giải trình tự toàn
+bộ hệ gen đã thiết lập tính đơn dòng (clonality) của một số đợt bùng phát nổi bật, cho phép phát
+hiện các chất tạp nhiễm nguy hiểm như Burkholderia pseudomallei trong bình xịt tinh dầu thơm, Pseudomonas trong thuốc nhỏ mắt, Exserohilum trong corticosteroid dạng tiêm, Fusarium trong các
+chế phẩm gây tê ngoài màng cứng, E. coli O157:H7 trong thịt bò, và Mycobacterium chimaera
+trong các hệ thống kiểm soát nhiệt độ được sử dụng trong phẫu thuật bắc cầu tim. Mỗi đợt bùng
+phát này đã gây ra tỷ lệ mắc bệnh đáng kể và trong một số trường hợp là tử vong trước khi được
+khoanh vùng và ngăn chặn dựa trên các cuộc điều tra được cung cấp thông tin và thúc đẩy bởi dịch
+tễ học hệ gen. Khi ngày càng có nhiều nghiên cứu nhằm mục đích xác định cẩn thận nguồn gốc và sự lây lan của
+các tác nhân truyền nhiễm bằng cách sử dụng lăng kính phân giải cao của giải trình tự toàn bộ hệ
+gen, các câu hỏi cơ bản nảy sinh về sự đa dạng của các quần thể vi sinh vật gây nhiễm và cư trú. Các phương pháp vi sinh truyền thống bao gồm việc lấy một khuẩn lạc đơn lẻ từ một đĩa nuôi cấy
+làm đại diện cho quần thể. Tuy nhiên, quần thể mầm bệnh cư trú hoặc gây nhiễm càng đa dạng thì
+các chủng phân lập riêng lẻ này càng ít tính đại diện và khả năng đưa sai số vào các phương pháp
+dựa trên giải trình tự toàn bộ hệ gen trong khi tái dựng sự lây truyền càng lớn. Các nghiên cứu giải
+trình tự nhiều khuẩn lạc của một chủng S. aureus cư trú trên một cá nhân duy nhất đã cho thấy một "đám mây" đa dạng. Ý nghĩa lâm sàng của sự đa dạng này là gì? Các quá trình nào tạo ra và giới
+hạn nó? Lượng đa dạng nào được truyền qua các điều kiện và con đường lây truyền khác nhau? Câu
+trả lời cho những câu hỏi này thay đổi như thế nào theo từng sinh vật truyền nhiễm, loại nhiễm
+trùng, vật chủ và đáp ứng với điều trị? Các mô tả toàn diện hơn về tính đa dạng, động lực học quần
+thể, các nút cổ chai lây truyền (transmission bottlenecks) và các lực định hình và ảnh hưởng đến sự
+phát triển và lây lan của các quần thể vi sinh vật sẽ là trọng tâm cực kỳ quan trọng của các cuộc
+điều tra trong tương lai. NGUỒN GỐC VÀ ĐỘNG LỰC HỌC CỦA SỰ LAN TRUYỀN MẦM BỆNH
+Ngoài việc tái dựng các chuỗi lây truyền của các đợt bùng phát cục bộ, các phương pháp dịch tễ học
+dựa trên hệ gen học bộc lộ sự lan truyền rộng rãi theo địa lý và thời gian của các mầm bệnh. Bốn ví
+dụ bao gồm nguồn gốc của bệnh tả ở Haiti, lịch sử của HIV-1 nhóm M, sự lây lan của Ebola ở Tây
+Phi, và thời điểm cũng như bản chất của sự lây lan của đại dịch COVID-19 có nguồn gốc từ động
+vật, vốn đã đưa việc theo dõi hệ gen của các biến thể mầm bệnh lên hàng đầu trong nhận thức của
+công chúng trong một thời gian. Bệnh tả, một bệnh tiêu chảy mất nước do nhiễm Vibrio cholerae, lần đầu tiên lan rộng ra toàn thế giới từ tiểu lục địa Ấn Độ vào những năm 1800 và kể từ đó đã gây
+ra bảy trận đại dịch; trận đại dịch thứ bảy đã diễn ra liên tục từ những năm 1960. Một cuộc điều tra
+về các mô hình địa lý của sự lây lan bệnh tả trong đại dịch thứ bảy đã sử dụng các trình tự hệ gen từ
+một bộ sưu tập toàn cầu gồm 154 chủng phân lập V. cholerae đại diện cho các chủng từ năm 1957
+đến năm 2010. Cuộc điều tra này tiết lộ rằng đại dịch thứ bảy bao gồm ít nhất ba làn sóng chồng lấp
+lan ra từ tiểu lục địa Ấn Độ (Hình 126-3A). Hơn nữa, phân tích hệ gen của một chủng phân lập V. cholerae từ đợt bùng phát bệnh tả năm 2010 ở Haiti cho thấy nó có mối quan hệ gần gũi hơn với
+các chủng phân lập từ Nam Á so với các chủng phân lập từ khu vực lân cận ở Mỹ Latinh, ủng hộ
+giả thuyết rằng đợt bùng phát bắt nguồn từ V. cholerae được đưa vào Haiti qua sự đi lại của con
+người (có khả năng từ Nepal) hơn là do các nguồn từ môi trường hoặc có vị trí địa lý gần hơn. Một
+nghiên cứu sau đó xác định thời gian đến tổ tiên chung gần đây nhất của một quần thể các chủng
+phân lập V. cholerae từ Haiti đã cung cấp thêm bằng chứng ủng hộ cho một sự xâm nhập từ một
+nguồn điểm duy nhất từ Nepal. Việc áp dụng các phương pháp tương tự tích hợp các trình tự hệ gen
+của mầm bệnh, tốc độ đột biến, các vị trí địa lý và suy luận phát sinh loài đối với HIV-1 nhóm M đã
+xác định niên đại nguồn gốc của virus vào những năm 1920 và tại thành phố Kinshasa (khi đó gọi là
+Leopoldville), thủ đô của Cộng hòa Dân chủ Congo (khi đó gọi là Congo thuộc Bỉ). Công trình này
+đã thiết lập một sự hiểu biết về cách mà sự bùng nổ công nghiệp và một thành phố có các kết nối
+đường sắt rộng khắp đã cung cấp một giàn giáo để theo đó một loại virus có thể lan truyền nhanh
+chóng về mặt địa lý. Giải trình tự hệ gen đã chứng minh là vô giá trong việc tìm hiểu các yếu tố địa lý, nhân khẩu học, khí hậu và hành chính đã thúc đẩy, duy trì và hạn chế đợt bùng phát Ebola năm 2013–2016 tàn phá
+Tây Phi (Hình 126-3B) cũng như các yếu tố và mô hình lây truyền của virus Zika ở châu Mỹ và gần
+đây nhất là thời điểm và nguồn gốc của sự lây truyền SARS-CoV-2 trong các quần thể người. Với
+sự sẵn có nhanh chóng của trình tự hệ gen virus SARS-CoV-2, dữ liệu từ một tập hợp các ca bệnh
+từ giai đoạn đầu của đại dịch đã cho phép suy luận về thời gian đến tổ tiên chung gần đây nhất, ủng
+hộ rằng SARS-CoV-2 đã bắt đầu lưu hành trong các quần thể người ở Vũ Hán, Trung Quốc, vào
+khoảng cuối tháng 11 đến đầu tháng 12 năm 2019. Sau đó, các mạng lưới giải trình tự lớn, phối hợp
+đã có thể tái tạo các mô hình lây lan toàn cầu của nó, phát hiện các biến thể mới và theo dõi khi các
+biến thể này phổ biến. Lần đầu tiên, các nhà khoa học và thậm chí cả công chúng có thể chứng kiến
+sự tiến hóa của virus qua một quần thể gần như theo thời gian thực. Đầu tiên, một đột biến đa hình
+đơn nucleotide (D614G trong protein gai của virus) đã thay thế chủng ban đầu vào đầu năm 2020, tiếp theo trong những năm sau đó bởi các biến thể khác như Alpha, Delta, Omicron, và sau đó là
+các dòng phụ khác nhau của Omicron trở nên chiếm ưu thế hoặc
+### Hình 126-3: Suy luận phát sinh loài và theo dõi biến thể dịch tễ học của các đợt bùng phát
+[c126_03]
+truyền nhiễm
+ Nhãn trong sơ đồ: A; B; C; 1.00; 0.75; 0.50; 0.25; 0.00; Delta; Chủng gốc (Founder strain);
+Alpha; Omicron (và các biến thể phụ); Tháng 10/2020; Tháng 4/2021; Tháng 10/2021; Tháng
+4/2022; Tháng 10/2022; Tháng 4/2023; Tháng 10/2023 (xem sơ đồ gốc). A. Các biến cố lây truyền được suy luận từ tái dựng phát sinh loài của 154 chủng phân lập Vibrio
+cholerae từ đại dịch tả thứ bảy. Các khoảng thời gian đại diện cho thời gian ước tính đến tổ tiên
+chung gần đây nhất đối với các chủng lây truyền từ các vị trí nguồn đến đích, dựa trên một mô hình
+Bayes của phát sinh loài. (Được tái bản với sự cho phép từ Nature Publishing Group, Nature
+477:462. Evidence for several waves of global transmission in the seventh cholera pandemic, A
+Mutreja et al © 2011.) B. Sự lây lan được suy luận của virus Ebola ở Tây Phi (Liberia, màu đỏ;
+Guinea, màu xanh lá cây; và Sierra Leone, màu xanh dương) bằng các phương pháp địa lý phát sinh
+loài sử dụng các trình tự hệ gen virus, ngày tháng và một mô hình tiến hóa. Các đường phản ánh sự
+lây lan giữa các tâm điểm dân cư của từng vùng hành chính, đi từ đầu mỏng đến đầu dày và được tô
+màu theo thang thời gian. (Được tái bản với sự cho phép từ Nature Publishing Group, Nature
+544:309. Virus genomes reveal factors that spread and sustained the Ebola epidemic, G Dudas et al
+© 2017.) C. Tỷ lệ các biến thể SARS-CoV-2 tại Hoa Kỳ từ đầu đại dịch COVID-19 đến ngày 6
+tháng 3 năm 2024. Mỗi họ biến thể chính vươn lên chiếm ưu thế tại Hoa Kỳ đều được dán nhãn. (Tỷ
+lệ biến thể được lấy từ https://covariants.org, truy cập ngày 21 tháng 4 năm 2024, vốn lấy dữ liệu
+biến thể cơ bản từ Sáng kiến Toàn cầu về Chia sẻ Dữ liệu Cúm [GISAID].)
+trong khu vực hoặc trên toàn cầu (Hình 126-3C) khi hồ sơ đột biến của chúng mang lại lợi thế trong
+các quần thể ngày càng có miễn dịch. Một lĩnh vực đổi mới hấp dẫn trong dịch tễ học phân tử là sự phát triển của việc giám sát dựa trên
+nước thải. Giám sát nước thải đã được sử dụng để theo dõi sự xuất hiện của virus bại liệt
+(poliovirus), cùng nhiều virus khác, nhưng việc sử dụng rộng rãi và được công bố rộng rãi của nó
+đối với SARS-CoV-2 trong việc "dự báo tức thời" (nowcasting) các ước tính định lượng về các xu
+hướng dịch bệnh đã khích lệ sự quan tâm đến việc sử dụng nước thải để theo dõi các xu hướng bệnh
+tật cùng các mầm bệnh và các đặc tính của chúng. Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh
+Hoa Kỳ (CDC) đã tìm cách thiết lập một hệ thống giám sát nước thải quốc gia, dựa trên công trình
+nghiên cứu về SARS-CoV-2. Các công cụ này có thể giúp cung cấp một cái nhìn ở cấp độ quần thể
+về sự xuất hiện lần đầu tiên của một mầm bệnh, biến thể hoặc yếu tố quyết định tính kháng kháng
+sinh và cũng có thể giúp theo dõi gánh nặng quần thể và do đó là đường cong dịch bệnh. Vẫn còn
+việc cần làm để phát triển các phương pháp mạnh mẽ, có thể lặp lại và chính xác trên nhiều mầm
+bệnh, đặc biệt là những mầm bệnh có thể nhân lên hoặc trao đổi DNA trong môi trường nước thải. Dẫu vậy, nguồn dữ liệu này có nhiều hứa hẹn trong việc cung cấp các tín hiệu sớm cho các nhà
+hoạch định quyết định để giúp định hướng các hành động y tế công cộng. Những nỗ lực này minh họa lời hứa đáng chú ý của giải trình tự hệ gen trong việc cải thiện các
+chiến lược ứng phó với đợt bùng phát bằng cách làm sáng tỏ các nguồn gốc và con đường lây lan
+bệnh tật vốn trước đây bị che giấu cùng các chi tiết về những yếu tố định hình các dịch bệnh. Sự kết
+hợp giữa giải trình tự tại thực địa với các nền tảng giải trình tự di động, chia sẻ dữ liệu nhanh chóng
+và phân tích mở nhanh chóng thông qua các trang web như nextstrain.org mang lại một mô hình mà
+theo đó dịch tễ học hệ gen thời gian thực, bao gồm dịch tễ học dựa trên nước thải, có thể đóng góp
+vào các "bản đồ thời tiết", cho phép dự đoán các mô hình dịch bệnh trong không gian và thời gian
+và do đó cung cấp hướng dẫn cho các can thiệp y tế công cộng nhằm làm chậm hoặc kiểm soát sự
+lây lan của chúng. Số lượng ngày càng tăng các cuộc điều tra về sự lây lan của nhiều mầm bệnh đang đóng góp vào
+một tập bản đồ ngày càng phát triển mô tả các lộ trình, mô hình và nhịp độ đa dạng hóa và phát tán
+của vi sinh vật, không chỉ đối với các tác nhân gây bệnh truyền nhiễm mới nổi mà còn đối với cả các mầm bệnh
+thông thường. Các nghiên cứu như vậy sẽ tạo ra một lượng dữ liệu khổng lồ có thể được sử dụng để
+điều tra tính đa dạng và các mối liên hệ vi sinh vật bên trong các ổ sinh thái riêng biệt cùng các mô
+hình lây lan từ ổ sinh thái này sang ổ sinh thái khác. Việc các tổ chức y tế và y tế công cộng ngày càng áp dụng rộng rãi giải trình tự hệ gen đảm bảo
+rằng danh mục các trình tự hệ gen hiện có và dữ liệu dịch tễ học liên quan sẽ phát triển rất nhanh
+chóng. Ví dụ, nâng cấp từ các kỹ thuật điện di trên gel trường xung vốn đã được sử dụng để xác
+định các chủng mầm bệnh truyền qua thực phẩm kể từ cuối những năm 1980, PulseNet—mạng lưới
+giám sát các mầm bệnh này của Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ—đã thiết
+lập quy trình giải trình tự hệ gen thường quy. Đại dịch COVID-19 càng nhấn mạnh thêm tầm quan
+trọng của việc xây dựng một cơ sở hạ tầng y tế công cộng toàn cầu mới, trong đó giải trình tự đóng
+vai trò trung tâm nhằm tạo điều kiện phát hiện bệnh sớm, theo dõi sự lây lan nhanh chóng và chặt
+chẽ, đồng thời phát triển các công cụ chẩn đoán và các can thiệp hiệu quả có mục tiêu. Với mô tả độ
+phân giải cao hơn về sự đa dạng của vi sinh vật và động lực học của sự đa dạng đó theo thời gian
+cũng như qua các ranh giới dịch tễ học, nhân khẩu học và các ổ sinh thái tiến hóa, chúng ta sẽ có
+được những hiểu biết sâu sắc hơn nữa về các mối quan hệ của các con đường lây truyền và các mô
+hình lây lan trong lịch sử. TIỀM NĂNG GÂY DỊCH
+Xác định khả năng lây truyền của mầm bệnh là một bước quan trọng trong việc phát triển các chiến
+lược can thiệp và giám sát y tế công cộng vì thông tin này có thể giúp dự đoán tiềm năng gây dịch
+của một đợt bùng phát. Khả năng lây truyền có thể được ước tính bằng nhiều phương pháp khác
+nhau, bao gồm suy luận từ tốc độ phát triển của một vụ dịch và thời gian thế hệ (generation time)
+của một nhiễm trùng (khoảng thời gian trung bình giữa thời điểm nhiễm trùng của một ca bệnh chỉ
+điểm và thời điểm nhiễm trùng của những người bị lây nhiễm bởi ca bệnh chỉ điểm đó). Giải trình
+tự hệ gen và phân tích một quần thể được lấy mẫu tốt cung cấp một phương pháp khác để rút ra các
+thông số dịch tễ học cơ bản tương tự. Một thước đo then chốt về khả năng lây truyền là hệ số lây
+nhiễm cơ bản (basic reproduction number, R0), được định nghĩa là số ca nhiễm thứ phát được tạo ra
+từ một ca nhiễm trùng nguyên phát duy nhất. Khi hệ số lây nhiễm cơ bản >1, một đợt bùng phát có
+tiềm năng gây dịch; khi nó <1, đợt bùng phát sẽ tự lụi tàn. Dựa trên các trình tự từ các mẫu virus
+cúm thu được từ các bệnh nhân bị nhiễm rất sớm trong đại dịch cúm H1N1 năm 2009, hệ số lây
+nhiễm cơ bản được ước tính thông qua phân tích hệ gen quần thể là 1,2; kết quả này mang lại độ tin
+cậy cao hơn cho các ước tính rút ra từ dữ liệu dịch tễ học truyền thống, vốn dao động từ 1,4 đến 1,6. Ngoài ra, với giả định về một mô hình đồng hồ phân tử, các trình tự của các mẫu H1N1 cùng với
+thông tin về thời gian và địa điểm thu thập mẫu đã được sử dụng để ước tính ngày tháng và địa
+điểm khởi phát của đại dịch, cung cấp cái nhìn sâu sắc về nguồn gốc và động lực học của bệnh tật. Việc tích hợp hệ gen học virus với các loại dữ liệu khác—chẳng hạn như thời điểm và bản chất của
+các nỗ lực giảm thiểu cùng tác động của những nỗ lực đó đối với sự di chuyển—sẽ mở rộng bộ
+công cụ để đánh giá tác động của các can thiệp y tế công cộng trong việc làm chậm và kiểm soát sự
+lây lan của bệnh. Các công cụ này cũng có thể được áp dụng cho kiểm soát nhiễm khuẩn tại các cơ
+sở: với việc phát triển các quy trình trở lại làm việc, giải trình tự mang lại một lựa chọn để giúp biết
+được mức độ mà các ca nhiễm phát sinh từ sự lây lan bên trong cơ sở. Bởi vì quy mô và cường độ
+của đáp ứng y tế công cộng được định hướng bởi quy mô dự đoán của một đợt bùng phát, khả năng
+của các phương pháp hệ gen trong việc làm sáng tỏ nguồn gốc và tiềm năng gây dịch của mầm bệnh
+bổ sung thêm một khía cạnh quan trọng vào những đóng góp của các phương pháp này đối với dịch
+tễ học bệnh truyền nhiễm. TIẾN HÓA CỦA MẦM BỆNH
+Vượt ra ngoài việc mô tả sự lây truyền và động lực học, hệ gen học mầm bệnh có thể cung cấp cái
+nhìn sâu sắc về sự tiến hóa của mầm bệnh và các tương tác của các áp lực chọn lọc, vật chủ và các
+quần thể mầm bệnh, vốn có thể có ý nghĩa đối với việc đưa ra quyết định lâm sàng và sự phát triển
+của vắc-xin cùng các liệu pháp điều trị. Từ góc độ lâm sàng, quá trình này là trung tâm của việc thu
+nhận tính kháng kháng sinh, sự hình thành khả năng gây bệnh ngày càng tăng hoặc các đặc tính độc
+lực mới, sự lẩn tránh miễn dịch và sự thanh thải của vật chủ (dẫn đến nhiễm trùng mạn tính), và
+hiệu quả của vắc-xin. Hệ gen vi sinh vật tiến hóa thông qua nhiều cơ chế khác nhau, bao gồm đột biến, nhân đoạn, chèn
+đoạn, mất đoạn, tái tổ hợp và chuyển gen ngang. Các virus có hệ gen phân đoạn (ví dụ: virus cúm)
+có thể tái sắp xếp các phân đoạn gen bên trong các tế bào bị đồng nhiễm nhiều chủng. Ví dụ, virus
+cúm A H1N1 đại dịch năm 2009 dường như đã được tạo ra thông qua sự tái sắp xếp của một số
+chủng cúm gia cầm, lợn và người. Tiềm năng như vậy đối với sự tiến hóa của các chủng đại dịch
+mới đã làm dấy lên mối lo ngại về khả năng tiến hóa thành các chủng có độc lực cao có thể lây
+truyền được, vốn có liên quan đến tỷ lệ tử vong cao nhưng chưa biểu hiện khả năng lây nhiễm hiệu
+quả sang người. Ví dụ, các thí nghiệm với cúm gia cầm H5N1 đã xác định được năm đột biến khiến
+nó có thể lây truyền được, ít nhất là ở loài chồn sương—hệ thống mô hình động vật cho bệnh cúm ở
+người. Các nghiên cứu kiểm tra hệ gen của các mầm bệnh được thu thập theo chiều dọc từ các ca
+nhiễm trùng riêng lẻ cũng đã chứng minh sự tiến hóa của chúng khi chúng thích nghi với môi
+trường vật chủ và các áp lực miễn dịch cũng như điều trị mới.
+Sự tiến hóa kháng nguyên liên tục của cúm mùa cung cấp một ví dụ về cách các nghiên cứu tiến hóa
+mầm bệnh có thể tác động đến việc giám sát và phát triển vắc-xin. Cần phải cập nhật thường xuyên
+vắc-xin cúm hàng năm để đảm bảo khả năng bảo vệ chống lại các chủng ưu thế. Những cập nhật
+này dựa trên việc dự đoán quần thể virus nào từ một nhóm các virus lưu hành đa dạng đáng kể tại
+địa phương và toàn cầu sẽ chiếm ưu thế trong mùa tới. Để đạt được mục tiêu đó, các nghiên cứu
+dựa trên giải trình tự về động lực học của virus cúm đã làm sáng tỏ sự lây lan toàn cầu của bệnh
+cúm, cung cấp dữ liệu cụ thể về các mô hình lây lan và giúp làm sáng tỏ nguồn gốc, sự xuất hiện và
+lưu hành của các chủng mới. Thông qua phân tích >1000 chủng phân lập virus cúm A H3N2 trong
+các mùa cúm 2002–2007, Đông Nam Á đã được xác định là vị trí thông thường mà từ đó sự đa
+dạng bắt nguồn và lan rộng ra toàn thế giới. Các nghiên cứu sâu hơn về các bộ sưu tập chủng phân
+lập toàn cầu đã làm sáng tỏ thêm sự đa dạng của virus lưu hành, cho thấy một số chủng vẫn tồn tại
+dai dẳng và lưu hành bên ngoài châu Á trong nhiều mùa. Các nghiên cứu tương tự với SARS-CoV- 2, bao gồm các trình tự hệ gen từ số lượng bệnh phẩm lâm sàng nhiều hơn hàng bậc độ lớn so với
+nghiên cứu cúm nói trên, đã giúp xác định nơi các biến thể SARS-CoV-2 mới xuất hiện và định
+hướng thành phần vắc-xin. Các nghiên cứu dịch tễ học hệ gen không chỉ có tiềm năng giúp hướng dẫn lựa chọn và phát triển
+vắc-xin, mà chúng còn giúp theo dõi những gì xảy ra với các mầm bệnh lưu hành trong quần thể để
+đáp ứng với việc tiêm chủng. Bằng cách mô tả sự tiến hóa của mầm bệnh dưới áp lực chọn lọc của
+một quần thể được tiêm vắc-xin, các nghiên cứu như vậy có thể đóng một vai trò then chốt trong
+việc giám sát và xác định các yếu tố quyết định độc lực và có lẽ thậm chí có thể giúp dự đoán sự
+tiến hóa trong tương lai của việc thoát khỏi sự bảo vệ của vắc-xin. Vắc-xin liên hợp phế cầu khuẩn
+7 giá (PCV-7) nhắm vào bảy týp huyết thanh của S. pneumoniae chịu trách nhiệm cho phần lớn các
+bệnh xâm lấn tại thời điểm nó được đưa vào sử dụng năm 2000; kể từ đó, PCV-7 đã làm giảm đáng
+kể tỷ lệ mắc bệnh phế cầu khuẩn và tỷ lệ tử vong. Tuy nhiên, việc giải trình tự >600 chủng phân lập
+phế cầu khuẩn tại Massachusetts từ năm 2001 đến năm 2007 đã cho thấy rằng, trong quần thể phế
+cầu khuẩn, các týp huyết thanh không có trong vắc-xin trước đây hiếm gặp đang thay thế các týp
+huyết thanh có trong vắc-xin và một số chủng vắc-xin vẫn tồn tại dai dẳng bất chấp việc tiêm chủng
+bằng cách tái tổ hợp locus vỏ capsule là mục tiêu của vắc-xin với một cassette chứa các gen vỏ
+capsule từ các týp huyết thanh không phải là mục tiêu của vắc-xin. Việc nghiên cứu độc lực của các
+chủng lưu hành dai dẳng này có thể giúp cập nhật hợp lý thành phần vắc-xin. Các bộ sưu tập lớn các trình tự hệ gen mầm bệnh đang thúc đẩy sự phát triển của các công cụ để
+giải mã cơ sở di truyền cho tính kháng kháng sinh, độc lực và nguy cơ nhiễm trùng. Một số mầm
+bệnh có các dạng biểu hiện lâm sàng riêng biệt, mà cơ sở của chúng chúng ta mới chỉ bắt đầu làm
+sáng tỏ với sự trợ giúp của hệ gen học. Ví dụ, Listeria là một mầm bệnh truyền qua thực phẩm có
+thể gây ra cả nhiễm trùng hệ thần kinh trung ương và nhiễm trùng ở mẹ/trẻ sơ sinh. Mặc dù tất cả
+các chủng phân lập Listeria đều được xử lý như nhau từ góc độ y tế công cộng, sự khác biệt về kết
+cục vẫn tồn tại và dường như có mối liên hệ với nền tảng hệ gen của các chủng. Phân tích phân tử
+các bộ sưu tập mẫu bệnh phẩm được mô tả đặc điểm tốt của một phòng xét nghiệm tham chiếu quốc
+gia, dựa trên tỷ lệ người có miễn dịch bình thường mà chúng gây bệnh, đã tiết lộ rằng một số phức
+hợp dòng (clonal complexes) của Listeria dường như có độc lực cao hơn những phức hợp khác. Việc liên kết dịch tễ học và hệ gen học so sánh sau đó đã cho phép liệt kê
+các yếu tố độc lực giả định đóng góp vào các kiểu hình lâm sàng cũng như xác định và xác nhận
+một cụm gen mới làm trung gian cho ái tính với hệ thần kinh trung ương. Phương pháp tiếp cận này
+minh họa sự tiến bộ hướng tới một tương lai trong đó chúng ta có thể liên kết việc định danh mầm
+bệnh với nguy cơ, từ đó định hướng việc sử dụng và phân bổ nguồn lực.
+## CÁC CÂN NHẮC TOÀN CẦU
+Trong khi các công nghệ hệ gen tiên tiến phần lớn được triển khai ở các nước phát triển, việc ứng
+dụng chúng vào các bệnh truyền nhiễm có lẽ mang lại tác động tiềm năng lớn nhất ở các khu vực
+kém phát triển hơn, nơi gánh nặng của các bệnh nhiễm trùng này là nặng nề nhất. Sự toàn cầu hóa
+công nghệ hệ gen này và các phần mở rộng của nó đã bắt đầu ở từng lĩnh vực trọng tâm được nhấn
+mạnh trong chương này; nó đã diễn ra cả thông qua việc áp dụng các công nghệ tiên tiến vào các
+mẫu thu thập tại các nước đang phát triển và thông qua việc điều chỉnh và nhập khẩu công nghệ trực
+tiếp vào các nước đang phát triển để triển khai tại chỗ khi chúng ngày càng trở nên dễ tiếp cận hơn
+trên toàn cầu. Việc mô tả đặc điểm hệ gen của các mầm bệnh chịu trách nhiệm cho các bệnh tật toàn cầu quan
+trọng như bệnh lao, sốt rét, bệnh do trypanosoma, bệnh tả và COVID-19 đã mang lại những hiểu
+biết sâu sắc trong chẩn đoán, điều trị và kiểm soát nhiễm khuẩn. Chẳng hạn, với gánh nặng ngày
+càng gia tăng của bệnh lao kháng thuốc ở các nước đang phát triển, một xét nghiệm chẩn đoán phân
+tử đã được phát triển để phát hiện lao kháng rifampin. Cơ sở di truyền của tính kháng rifampin đã
+được xác định rõ ràng bằng giải trình tự mục tiêu: các đột biến đặc trưng trong mục tiêu phân tử của
+rifampin, RNA polymerase, chiếm đại đa số các trường hợp kháng rifampin. Ít nhất là ở những khu
+vực có đủ khả năng triển khai, một xét nghiệm PCR tự động, nhanh chóng có thể phát hiện cả M. tuberculosis và một alen kháng rifampin của RNA polymerase trực tiếp trong các mẫu lâm sàng đã
+được triển khai ở nhiều nơi tại châu Phi và châu Á, làm biến đổi việc nhận biết và quản lý bệnh lao
+mới mắc và tình trạng đa kháng thuốc ở nơi mà chúng lưu hành phổ biến nhất. Vì tính kháng
+rifampin thường đi kèm với tính kháng các loại kháng sinh khác, xét nghiệm này có thể gợi ý sự
+hiện diện của M. tuberculosis đa kháng thuốc trong vòng vài giờ thay vì vài tuần, mà không cần cơ
+sở hạ tầng cần thiết cho việc nuôi cấy. Việc theo dõi hệ gen độ phân giải cao về sự lan truyền của các dịch bệnh—từ bệnh tả đến Ebola, Zika đến COVID-19—đã mang lại những hiểu biết sâu sắc về những biện pháp y tế công cộng nào
+có thể chứng minh là hiệu quả nhất trong việc kiểm soát các dịch bệnh tại địa phương. Nhiều nỗ lực
+theo dõi hệ gen đã có sự hợp tác chặt chẽ với các nhà khoa học và các quan chức y tế công cộng địa
+phương, và sự đầu tư đáng kể vào cơ sở hạ tầng giải trình tự ở vùng cận Sahara châu Phi đã giúp
+cho việc theo dõi dịch bệnh tại chỗ trở nên khả thi trong trường hợp xảy ra một đợt bùng phát khác
+như vậy. Sự đầu tư này không chỉ có thể cho phép nhận biết và theo dõi đợt bùng phát theo thời
+gian thực mà còn cung cấp cơ sở hạ tầng cần thiết để tận dụng nhiều lợi ích khác của giải trình tự
+thông lượng cao khi chúng được phát triển. Những lợi ích ban đầu của những khoản đầu tư như vậy
+được minh họa bằng việc báo cáo nhanh chóng các trình tự hệ gen cho SARS-CoV-2, với những
+hiểu biết sâu sắc đáng kể từ các nỗ lực giải trình tự trên khắp thế giới; có lẽ đáng chú ý nhất là biến
+thể Omicron lần đầu tiên được xác định ở Nam Phi, cho phép chuẩn bị cho những gì đã trở thành
+một cuộc càn quét toàn cầu trong những tuần tiếp theo. Nhìn chung, các nỗ lực giải trình tự đã trở
+nên rẻ hơn và tiến gần hơn đến điểm chăm sóc (point-of-care) sau mỗi năm trôi qua. Khi các công
+nghệ này hiệp đồng với các nỗ lực toàn cầu hóa các nguồn lực công nghệ thông tin, việc triển khai
+toàn cầu các phương pháp hệ gen hứa hẹn sẽ phổ biến các phương pháp hiện đại nhất để chẩn đoán, điều trị và theo dõi dịch bệnh nhiễm trùng đến những khu vực cần các năng lực này nhất. HỆ GEN HỌC VÀ ĐẠI DỊCH COVID-19
+Đại dịch COVID-19, bắt đầu vào năm 2019 và lan rộng ra toàn thế giới vào năm 2020, đã dẫn đến
+hàng trăm triệu ca nhiễm được ghi nhận và hàng triệu ca tử vong, và đóng vai trò như một ví dụ
+hàng đầu về tiềm năng gây đại dịch của các mầm bệnh truyền nhiễm. Nó cũng chứng minh vai trò
+trung tâm mà các công cụ hệ gen hiện nay đảm nhiệm trong việc ứng phó với các đợt bùng phát
+truyền nhiễm, từ việc cho phép chẩn đoán và vắc-xin đến theo dõi sự tiến hóa, độc lực và khả năng
+lây truyền của mầm bệnh. Việc phát hiện nhanh chóng SARS-CoV-2 và giải trình tự hệ gen của nó
+đã hoàn thành chỉ trong vòng vài tuần sau khi nhận biết hội chứng lâm sàng. Việc chia sẻ công khai
+nhanh chóng trình tự hệ gen này đã dẫn trực tiếp đến hai can thiệp then chốt: phát triển xét nghiệm
+chẩn đoán thông qua RT-qPCR và thiết kế vắc-xin. Điều cốt yếu là việc phát triển vắc-xin được
+cung cấp thông tin bởi tính tương đồng của trình tự SARS-CoV-2 với các coronavirus SARS và
+MERS. Kháng nguyên ưu thế của các virus đó, protein bề mặt Gai (Spike), đã được mô tả đặc điểm
+tốt, cho phép thiết kế các vắc-xin SARS-CoV-2 đầu tiên bắt đầu ngay ngày hôm sau khi trình tự hệ
+gen được chia sẻ. Sự tiến triển của loại vắc-xin được phát triển và xác nhận giá trị nhanh nhất trong
+lịch sử loài người chắc chắn đã được thúc đẩy bởi công nghệ hệ gen. Giải trình tự toàn bộ hệ gen
+cũng đóng một vai trò lớn trong việc theo dõi đợt bùng phát và xác nhận các chùm ca bệnh tại các
+cơ sở tập trung như bệnh viện hoặc các cơ sở sống tập trung, giúp phân biệt tái nhiễm với tái phát
+(recrudescence) hoặc tình trạng thải virus kéo dài, theo dõi sự lây lan trong xã hội và theo dõi sự
+tiến hóa của mầm bệnh, bao gồm sự xuất hiện của các biến thể đáng lo ngại mới với khả năng lây
+truyền, mức độ nghiêm trọng bị biến đổi và/hoặc sự lẩn tránh một phần đáp ứng miễn dịch được tạo
+ra đối với các phiên bản trước của virus, vắc-xin hoặc các liệu pháp kháng thể đơn dòng. Cuối cùng, các phương pháp hệ gen tiên tiến nhất bao gồm lập hồ sơ phiên mã đơn tế bào và các nghiên cứu
+tương quan toàn hệ gen đang đóng góp vào hiểu biết của chúng ta về tính biến thiên rộng rãi trong
+kết cục của nhiễm SARS-CoV-2, từ người mang mầm bệnh không triệu chứng đến tử vong. Nhìn
+chung, cũng như đáp ứng toàn cầu đối với đại dịch COVID-19 nhấn mạnh vai trò không thể thiếu
+mà các phương pháp hệ gen đã đóng góp vào việc quản lý lâm sàng và y tế công cộng đối với các
+bệnh truyền nhiễm, tác động tàn khốc của đại dịch này bộc lộ nhu cầu cấp thiết đối với việc phát
+triển và triển khai hơn nữa các công cụ giám sát và ứng phó dịch bệnh. TỔNG KẾT
+Bằng cách làm sáng tỏ thông tin di truyền mã hóa cho các quá trình cơ bản nhất của sự sống, các
+công nghệ hệ gen đang làm biến đổi nhiều khía cạnh của y học. Trong các bệnh truyền nhiễm, các
+phương pháp như giải trình tự thế hệ mới và phân tích biểu hiện ở quy mô hệ gen cung cấp thông
+tin có chiều sâu chưa từng có về từng vi sinh vật riêng lẻ cũng như các quần xã vi sinh vật. Thông
+tin này đang mở rộng hiểu biết của chúng ta về các tương tác của vi sinh vật với nhau, với vật chủ là
+con người và với môi trường. Bất chấp những rào cản về công nghệ và tài chính làm chậm sự chấp
+nhận rộng rãi việc giải trình tự mầm bệnh quy mô lớn trong môi trường lâm sàng và y tế công cộng, các phương pháp luận hệ gen đã biến đổi hoàn toàn cục diện nghiên cứu trong bệnh truyền nhiễm
+và đang bắt đầu có những bước tiến có ý nghĩa vào thực hành lâm sàng. Khi lượng dữ liệu thậm chí
+còn khổng lồ hơn được tạo ra, những đổi mới trong lưu trữ dữ liệu, sự phát triển của các công cụ tin
+sinh học để xử lý dữ liệu, chuẩn hóa các phương pháp và đào tạo người dùng cuối trong cả lĩnh vực
+nghiên cứu và lâm sàng sẽ là điều bắt buộc. Hiệu quả chi phí và khả năng áp dụng của giải trình tự
+toàn bộ hệ gen, đặc biệt là tại phòng khám, vẫn cần được nghiên cứu, và các nghiên cứu về tác động
+của giải trình tự hệ gen đối với kết cục của bệnh nhân sẽ cần thiết để làm rõ các bối cảnh mà theo
+đó các phương pháp luận mới này có thể đóng góp lớn nhất cho sức khỏe của người bệnh. Những
+nỗ lực liên tục nhằm vượt qua các hạn chế thông qua sự hợp tác, giảng dạy và giảm bớt các trở ngại
+tài chính cần được hoan nghênh và mở rộng. Với những tiến bộ trong các công nghệ hệ gen và phân
+tích tính toán, khả năng của chúng ta trong việc phát hiện, mô tả đặc điểm, điều trị, theo dõi, phòng
+ngừa và kiểm soát các bệnh nhiễm trùng đã tiến triển nhanh chóng trong những năm gần đây và sẽ
