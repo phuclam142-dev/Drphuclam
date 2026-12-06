@@ -1,0 +1,232 @@
+{
+ "ch": 147,
+ "section": 21,
+ "title_vi": "Vạt da",
+ "title_en": "Flaps",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Nắm vững nguyên tắc cơ bản trong thiết kế và kỹ thuật khâu vạt da (bóc tách rộng, lộn mép vết mổ, cầm máu tỉ mỉ).",
+  "Phân loại và hiểu rõ cơ chế động học của các nhóm vạt da chính: vạt dịch chuyển tam giác Burow, vạt tái cấu trúc khuyết hổng, vạt tái định hướng mô và vạt chuyển mô từ xa.",
+  "Chỉ định và kỹ thuật thực hiện các vạt chuyển vị thông dụng như vạt hình thoi (Limberg, Dufourmentel, Webster) và vạt hai thùy (Zitelli).",
+  "Nắm vững đặc điểm và ứng dụng của các vạt có cuống mạch và vạt chuyển mô hai thì (vạt trán cận đường giữa, vạt sau tai, vạt cuống đảo).",
+  "Nhận biết và xử trí các biến chứng sớm (chảy máu, tụ máu, hoại tử vạt, nhiễm trùng) và biến chứng muộn (hiệu ứng lồi nệm pincushioning, sẹo phì đại) sau phẫu thuật vạt da."
+ ],
+ "read": [
+  {
+   "t": "Nguyên tắc cơ bản và ghi nhớ STARTS (Basic Concepts & STARTS Mnemonic)"
+  },
+  {
+   "t": "Kỹ thuật bóc tách và khâu lộn mép phòng ngừa biến dạng sẹo (Undermining & Wound Edge Eversion)"
+  },
+  {
+   "t": "Các vạt dịch chuyển tam giác Burow và vạt xoay (Burow's Triangle Displacement & Rotation Flaps)"
+  },
+  {
+   "t": "Vạt tái cấu trúc khuyết hổng: Vạt cuống đảo (Island Pedicle Advancement Flap)"
+  },
+  {
+   "t": "Vạt tái định hướng mô: Tạo hình chữ Z và vạt hình thoi (Z-Plasty & Rhombic Flaps)"
+  },
+  {
+   "t": "Vạt hai thùy cải tiến Zitelli trong tái tạo đầu mũi (Bilobed Transposition Flap - Zitelli Modification)"
+  },
+  {
+   "t": "Vạt chuyển mô từ xa: Vạt trán cận đường giữa và vạt rãnh mũi má (Paramedian Forehead & Nasolabial Flaps)"
+  },
+  {
+   "t": "Chăm sóc hậu phẫu và xử trí biến chứng vạt da (Postoperative Care & Complications)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Mục tiêu quan trọng hàng đầu trong phẫu thuật tái tạo khuyết hổng da là gì?",
+   "a": "Mục tiêu quan trọng nhất là thẩm mỹ chức năng (functional aesthetics), nghĩa là tái tạo trước hết phải bảo tồn toàn bộ các chức năng sống và cấu trúc giải phẫu quan trọng, đồng thời đạt được kết quả thẩm mỹ tối ưu."
+  },
+  {
+   "q": "Quy tắc ghi nhớ STARTS trong việc lựa chọn các phương án đóng khuyết hổng bao gồm những kỹ thuật nào?",
+   "a": "STARTS đại diện cho: Khâu đóng trực tiếp hai mép (Simple side-to-side closure), Vạt chuyển vị (Transposition flaps), Vạt trượt (Advancement flaps), Vạt xoay (Rotation flaps), Vạt chuyển mô từ xa (Tissue importation flaps), và Ghép da (Skin grafts)."
+  },
+  {
+   "q": "Tại sao kỹ thuật bóc tách rộng lớp dưới da (wide undermining) lại có vai trò quyết định trong việc phòng ngừa biến dạng sẹo lồi nệm (pincushioning)?",
+   "a": "Bóc tách rộng tạo ra một mảng sẹo phẳng rộng bên dưới, giúp phân tán lực co rút sẹo trên toàn bộ diện tích xung quanh thay vì tập trung lực co kéo tại các đường viền mép vạt, ngăn ngừa sẹo co rúm đội vạt lên."
+  },
+  {
+   "q": "Phương pháp khâu nào được ưu tiên để đạt được sự lộn mép vết thương (wound edge eversion) lâu dài khi đóng vạt?",
+   "a": "Khâu đệm dọc vùi dưới da (subcutaneous buried vertical mattress suture) được ưu tiên vì duy trì lực nâng và lộn mép vết mổ bền vững hơn nhiều so với chỉ khâu thượng bì thông thường."
+  },
+  {
+   "q": "Đặc điểm chính của nhóm vạt dịch chuyển tam giác Burow (Burow's triangle displacement flaps) là gì?",
+   "a": "Nhóm này di dời tam giác mô thừa Burow dọc theo đường rạch tiếp tuyến với khuyết hổng sang một vị trí thuận lợi hơn nhằm tránh biến dạng cấu trúc giải phẫu lân cận (như lông mày hoặc bờ mi)."
+  },
+  {
+   "q": "Nguyên lý gia tăng chiều dài mô trong kỹ thuật tạo hình chữ Z (Z-plasty) cổ điển diễn ra theo hướng nào?",
+   "a": "Sự gia tăng chiều dài mô diễn ra dọc theo phương của nhánh giữa chữ Z (middle arm), đồng thời làm giảm chiều dài mô theo phương vuông góc với nhánh này, với độ dài tăng thêm tỷ lệ thuận với góc của các nhánh chữ Z."
+  },
+  {
+   "q": "Vạt hình thoi (rhombic flap) có những biến thể kinh điển nào và sự khác biệt góc giữa chúng ra sao?",
+   "a": "Vạt Limberg nguyên bản có góc 60°; biến thể Dufourmentel đặt khuyết hổng thứ phát ở góc nhọn hơn giúp cung xoay ngắn hơn; biến thể Webster thu hẹp góc khuyết hổng thứ phát xuống 30° giúp đóng vị trí cho dễ dàng hơn."
+  },
+  {
+   "q": "Cải tiến quan trọng của Zitelli (1989) đối với vạt hai thùy (bilobed flap) cổ điển của Esser là gì?",
+   "a": "Zitelli đã thu hẹp tổng cung xoay từ 180° xuống còn khoảng 90–100°, giúp giảm thiểu đáng kể tình trạng lồi nệm (pincushioning) ở thùy thứ nhất và hạn chế nón đứng mô thừa (standing cones) tại điểm xoay."
+  },
+  {
+   "q": "Khuyết hổng ở vị trí 1/3 dưới mũi có kích thước bao nhiêu là chỉ định lý tưởng nhất cho vạt hai thùy?",
+   "a": "Kích thước lý tưởng cho vạt hai thùy ở 1/3 dưới mũi là từ 0,5 đến 1,5 cm; khuyết hổng nhỏ hơn có thể đóng trực tiếp, trong khi khuyết hổng lớn hơn thường cần ghép da hoặc vạt trán hai thì."
+  },
+  {
+   "q": "Mặt phẳng bóc tách bắt buộc khi tạo vạt sống mũi (dorsal nasal flap / Rieger flap) để đảm bảo cuống mạch nuôi là gì?",
+   "a": "Thân vạt bắt buộc phải được bóc tách sát trên màng sụn và màng xương (submuscular/perichondrial/periosteal plane) để bảo tồn các nhánh động mạch xuyên từ đám rối mạch góc khóe mắt trong."
+  },
+  {
+   "q": "Vạt trán cận đường giữa (paramedian forehead flap) được nuôi dưỡng bởi mạch máu chính nào?",
+   "a": "Vạt trán cận đường giữa được cấp máu bởi động mạch trên ròng rọc (supratrochlear artery), cho phép chuyển vạt an toàn với cuống mạch hẹp khoảng 1,2 đến 1,5 cm tại vùng gian mày."
+  },
+  {
+   "q": "Trong phẫu thuật cắt hình chêm ở môi (wedge closure of the lip), mũi khâu nào giữ vai trò then chốt nhất để tái tạo gờ môi?",
+   "a": "Mũi khâu số 8 (figure-of-eight suture) khép các bó cơ vòng miệng (orbicularis oris) ở bờ trước giữ vai trò then chốt nhất giúp tái tạo gờ cơ tự nhiên và căn chỉnh chuẩn xác đường viền môi đỏ."
+  },
+  {
+   "q": "Thời gian thông thường để cắt cuống mạch trong các phẫu thuật vạt chuyển mô từ xa hai thì (tissue importation flaps) là bao lâu?",
+   "a": "Thời gian chờ mạch máu tân tạo từ nền khuyết hổng bò vào vạt là từ 2 đến 6 tuần, trong đó mốc thời gian phổ biến nhất được áp dụng để cắt cuống vạt là 3 tuần."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Trong quy tắc ghi nhớ STARTS dùng để tiếp cận khuyết hổng phẫu thuật da, chữ cái 'A' đại diện cho nhóm phương pháp nào?",
+   "o": [
+    "Vạt trượt (Advancement flaps)",
+    "Vạt chuyển vị (Angular transposition)",
+    "Cắt tạo hình chữ A (A-to-T closure)",
+    "Ghép da tự thân (Autologous grafts)"
+   ],
+   "a": 0,
+   "e": "Quy tắc STARTS gồm: S = Simple side-to-side closure, T = Transposition flaps, A = Advancement flaps, R = Rotation flaps, T = Tissue importation flaps, S = Skin grafts."
+  },
+  {
+   "q": "Yếu tố kỹ thuật nào sau đây được xem là quan trọng nhất để ngăn ngừa hiện tượng lồi nệm (pincushioning) sau phẫu thuật vạt da?",
+   "o": [
+    "Khâu ép chặt mép vết thương bằng chỉ thép",
+    "Bóc tách mô mỡ rộng rãi xung quanh vết mổ",
+    "Cắt bỏ toàn bộ mỡ dưới da của thân vạt",
+    "Đặt dẫn lưu áp lực âm liên tục 48 giờ"
+   ],
+   "a": 1,
+   "e": "Bóc tách mô rộng rãi xung quanh (wide undermining) tạo ra mảng sẹo đáy phẳng rộng, giúp phân tán đều lực co rút sẹo trên diện rộng, tránh tập trung lực kéo vào mép vạt gây biến dạng lồi nệm."
+  },
+  {
+   "q": "Trong kỹ thuật tạo hình chữ Z (Z-plasty) kinh điển, sự gia tăng chiều dài mô đạt được theo phương nào sau đây?",
+   "o": [
+    "Song song với nhánh bên dài nhất của vạt",
+    "Vuông góc hoàn toàn với trục nhánh giữa",
+    "Theo phương của nhánh giữa chữ Z ban đầu",
+    "Theo hướng đường phân giác của góc ngoài"
+   ],
+   "a": 2,
+   "e": "Tạo hình chữ Z giúp tăng chiều dài mô theo phương của nhánh giữa (middle arm) và đồng thời làm co ngắn mô theo phương vuông góc với nhánh này."
+  },
+  {
+   "q": "Cải tiến mấu chốt của Zitelli đối với vạt hai thùy (bilobed flap) nhằm giảm thiểu biến dạng lồi nệm và mô thừa là gì?",
+   "o": [
+    "Tăng kích thước thùy thứ hai gấp đôi thùy đầu",
+    "Kéo dài cuống vạt sang tận cánh mũi đối bên",
+    "Cắt bỏ hoàn toàn lớp sụn cánh mũi bên dưới",
+    "Giảm tổng góc xoay của vạt xuống còn 90–100°"
+   ],
+   "a": 3,
+   "e": "Zitelli đã thu hẹp cung xoay của vạt hai thùy từ 180° xuống còn khoảng 90–100°, giúp giảm biến dạng gồ mô tại điểm bản lề và hạn chế nguy cơ lồi nệm."
+  },
+  {
+   "q": "Vạt trán cận đường giữa (paramedian forehead flap) dùng trong tái tạo mũi được cấp máu chính bởi nhánh động mạch nào?",
+   "o": [
+    "Động mạch trên ròng rọc (supratrochlear)",
+    "Động mạch mặt đoạn trước hàm dưới bên",
+    "Động mạch thái dương nông nhánh trán",
+    "Động mạch lưng mũi tách từ nhánh mắt"
+   ],
+   "a": 0,
+   "e": "Vạt trán cận đường giữa là vạt động mạch trục dựa vào động mạch trên ròng rọc (supratrochlear artery) chạy dọc từ bờ trên ổ mắt lên trán."
+  },
+  {
+   "q": "Biến thể Webster của vạt hình thoi (rhombic flap) có đặc điểm góc của khuyết hổng thứ phát được thiết kế là bao nhiêu độ?",
+   "o": [
+    "Thiết kế với góc khuyết hổng rộng 60 độ",
+    "Thiết kế với góc nhọn thu nhỏ còn 30 độ",
+    "Thiết kế với góc tù mở rộng tới 90 độ",
+    "Thiết kế với góc bẹt kéo dài bằng 45 độ"
+   ],
+   "a": 1,
+   "e": "Biến thể Webster thu nhỏ góc của khuyết hổng thứ phát xuống 30° (so với 60° của Limberg), giúp việc đóng khuyết hổng cho trở nên dễ dàng hơn nhiều."
+  },
+  {
+   "q": "Trong phẫu thuật cắt hình chêm ở môi (wedge closure of the lip), loại mũi khâu nào được khuyến cáo để khép bờ cơ vòng miệng?",
+   "o": [
+    "Mũi khâu vắt liên tục có khóa mép vết mổ",
+    "Mũi khâu vòng tròn khép kín quanh chu vi",
+    "Mũi khâu số 8 ôm lấy các bó cơ vòng miệng",
+    "Mũi khâu đệm ngang xuyên qua lớp biểu mô"
+   ],
+   "a": 2,
+   "e": "Mũi khâu số 8 (figure-of-eight suture) giúp khép chặt và căn chỉnh hai đầu cơ vòng miệng (orbicularis oris), tái tạo lại gờ phồng tự nhiên ở viền môi đỏ."
+  },
+  {
+   "q": "Bệnh nhân sau phẫu thuật vạt da 12 giờ xuất hiện căng phồng vùng mổ, tím tái và đau nhức dữ dội do khối tụ máu. Xử trí đúng đắn nhất là gì?",
+   "o": [
+    "Chườm ấm liên tục kết hợp dùng thuốc tan máu",
+    "Tiêm corticoid tại chỗ liều cao quanh cuống",
+    "Kê cao đầu giường và ép chặt bằng băng thun",
+    "Mở vết khâu ngay để dẫn lưu máu và cầm máu"
+   ],
+   "a": 3,
+   "e": "Tụ máu dưới vạt làm tăng áp lực mô và cản trở tuần hoàn vi mạch. Cần lập tức đưa bệnh nhân vào phòng mổ, cắt chỉ tháo bỏ máu tụ, tìm và cầm máu điểm chảy rồi khâu lại để cứu vạt da."
+  },
+  {
+   "q": "Bệnh nhân nam 62 tuổi có khuyết hổng da đường kính 1,0 cm tại 1/3 dưới sống mũi sát đỉnh mũi sau phẫu thuật Mohs. Lựa chọn vạt tại chỗ nào phù hợp nhất?",
+   "o": [
+    "Vạt hai thùy cải tiến theo kỹ thuật Zitelli",
+    "Vạt trượt chữ H từ hai bên cánh mũi kéo vào",
+    "Vạt xoay diện rộng từ toàn bộ vùng má dưới",
+    "Vạt chuyển mô vi phẫu nối mạch tự do cẳng tay"
+   ],
+   "a": 0,
+   "e": "Khuyết hổng 1/3 dưới mũi kích thước 0,5–1,5 cm có chỉ định kinh điển và cho kết quả thẩm mỹ tốt nhất với vạt hai thùy cải tiến Zitelli nhờ tận dụng da lỏng lẻo ở sống mũi và thành bên mũi."
+  },
+  {
+   "q": "Khi bóc tách vạt sống mũi (dorsal nasal flap / Rieger flap) để che phủ khuyết hổng đỉnh mũi, phẫu thuật viên cần đi ở mặt phẳng nào?",
+   "o": [
+    "Lớp trung bì nông ngay dưới màng đáy thượng bì",
+    "Mặt phẳng sát màng sụn và màng xương mũi",
+    "Lớp mỡ dưới da nông phía trên cơ mũi nông",
+    "Mặt phẳng dưới niêm mạc lót trong khoang mũi"
+   ],
+   "a": 1,
+   "e": "Thân vạt sống mũi bắt buộc phải được bóc tách sát trên màng sụn và màng xương để bảo tồn các nhánh động mạch xuyên từ đám rối mạch góc khóe mắt trong cấp máu cho vạt."
+  },
+  {
+   "q": "Trong các vạt chuyển mô từ xa hai thì (tissue importation flaps) như vạt trán cận đường giữa, thời điểm cắt cuống vạt thường là bao lâu?",
+   "o": [
+    "Ngay sau 24 đến 48 giờ sau khi hoàn tất thì đầu",
+    "Khoảng 7 đến 10 ngày sau khi tháo toàn bộ chỉ",
+    "Khoảng 3 tuần sau phẫu thuật chuyển vạt thì đầu",
+    "Sau 3 đến 6 tháng khi sẹo đã trưởng thành hoàn toàn"
+   ],
+   "a": 2,
+   "e": "Thời gian tân tạo mạch máu từ nền nhận đủ để nuôi vạt thường dao động từ 2 đến 6 tuần, trong đó mốc 3 tuần là thời điểm cắt cuống vạt phổ biến và an toàn nhất."
+  },
+  {
+   "q": "Bệnh nhân xuất hiện biến dạng lồi nệm (pincushioning) và sẹo phì đại 6 tuần sau mổ vạt cuống đảo. Biện pháp điều trị nội khoa thích hợp ban đầu là gì?",
+   "o": [
+    "Chấm dung dịch phenol 88% lên toàn bộ vùng sẹo",
+    "Áp lạnh nitơ lỏng sâu 2 chu kỳ kéo dài 1 phút",
+    "Uống kháng sinh cephalexin liên tục trong 4 tuần",
+    "Mát xa mô sẹo kết hợp tiêm triamcinolone tại chỗ"
+   ],
+   "a": 3,
+   "e": "Ở giai đoạn 4–8 tuần sau mổ, mát xa tích cực nhiều lần mỗi ngày kết hợp tiêm triamcinolone acetonide tại chỗ (nồng độ 5–40 mg/ml tùy vị trí và độ dày) là phương pháp điều trị bảo tồn hiệu quả giúp tái cấu trúc mô sẹo."
+  }
+ ],
+ "imgq": [],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

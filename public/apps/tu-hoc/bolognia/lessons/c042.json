@@ -1,0 +1,310 @@
+{
+ "ch": 42,
+ "section": 7,
+ "title_vi": "Viêm da cơ",
+ "title_en": "Dermatomyositis",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân tích tiêu chuẩn chẩn đoán viêm da cơ theo Bohan và Peter cùng hệ thống phân loại cập nhật bao gồm viêm da cơ không viêm cơ (CADM).",
+  "Nhận biết các thương tổn da đặc hiệu của viêm da cơ bao gồm sẩn Gottron, dấu hiệu Gottron, dấu hiệu heliotrope, dấu hiệu khăn choàng và dấu hiệu chữ V.",
+  "Đánh giá mối liên quan giữa viêm da cơ ở người lớn với bệnh lý ác tính nội tạng và các chỉ định tầm soát ung thư tương ứng.",
+  "Xác định ý nghĩa tiên lượng và lâm sàng của các tự kháng thể đặc hiệu viêm cơ (anti-Mi-2, anti-TIF1-γ/p155, anti-MDA5, anti-Jo-1, anti-SRP).",
+  "Xây dựng phác đồ điều trị đa mô thức cho bệnh cơ và bệnh da, nhận biết sự bất tương đồng giữa đáp ứng của cơ và da trong quá trình điều trị."
+ ],
+ "read": [
+  {
+   "t": "Đại cương và cơ chế sinh bệnh học (Introduction and pathogenesis)"
+  },
+  {
+   "t": "Hệ thống phân loại viêm da cơ và viêm cơ vô căn (Classification of dermatomyositis)"
+  },
+  {
+   "t": "Biểu hiện da đặc hiệu và ít gặp (Characteristic and less common cutaneous manifestations)"
+  },
+  {
+   "t": "Tự kháng thể đặc hiệu và tự kháng thể kết hợp (Myositis-specific and myositis-associated autoantibodies)"
+  },
+  {
+   "t": "Mối liên quan với ung thư nội tạng (Malignancy association in adult dermatomyositis)"
+  },
+  {
+   "t": "Chẩn đoán cận lâm sàng: men cơ, EMG, MRI và sinh thiết cơ (Diagnostic evaluation: enzymes, EMG, MRI and muscle biopsy)"
+  },
+  {
+   "t": "Phác đồ bậc thang điều trị viêm da cơ (Therapeutic ladder for dermatomyositis)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Tiêu chuẩn kinh điển Bohan và Peter chẩn đoán viêm da cơ xác định đòi hỏi bao nhiêu tiêu chí?",
+   "a": "Đòi hỏi tổn thương da đặc hiệu (heliotrope hoặc Gottron) cộng với ít nhất 3 trong 4 tiêu chí cơ: yếu cơ gốc chi đối xứng, tăng men cơ, biến đổi điện cơ dạng bệnh cơ và kết quả sinh thiết cơ phù hợp."
+  },
+  {
+   "q": "Viêm da cơ không viêm cơ (clinically amyopathic dermatomyositis, CADM) được định nghĩa như thế nào?",
+   "a": "Bệnh nhân có tổn thương da kinh điển của viêm da cơ kéo dài từ 6 tháng trở lên mà không có bằng chứng lâm sàng hay cận lâm sàng của tổn thương viêm cơ."
+  },
+  {
+   "q": "Sẩn Gottron (Gottron's papules) và dấu hiệu Gottron (Gottron's sign) khác nhau như thế nào về mặt hình thái học?",
+   "a": "Sẩn Gottron là các sẩn dẹt màu hồng tím nổi gờ trên mặt da mu khớp bàn ngón và liên đốt; còn dấu hiệu Gottron là dát hoặc mảng phẳng màu đỏ tím ở mặt duỗi khớp khuỷu, khớp gối hoặc mắt cá trong."
+  },
+  {
+   "q": "Dấu hiệu heliotrope biểu hiện trên lâm sàng như thế nào và màu sắc ánh tím đặc trưng của nó là gì?",
+   "a": "Ban dát màu hồng tím hoặc tím hoa cà (viola tricolor) xuất hiện ở bờ mi mắt trên, thường đi kèm phù nề quanh hốc mắt lan xuống má và sống mũi."
+  },
+  {
+   "q": "Dấu hiệu khăn choàng (shawl sign) và dấu hiệu chữ V (V-sign) có vị trí phân bố đặc trưng ở đâu?",
+   "a": "Dấu hiệu khăn choàng nằm ở vùng gáy, vai và lưng trên; dấu hiệu chữ V nằm ở phần trước ngực và cổ theo diện áo chữ V, cả hai đều liên quan đến phơi nhiễm ánh sáng."
+  },
+  {
+   "q": "Tổn thương bàn tay thợ máy (mechanic's hands) biểu hiện như thế nào và thường gắn liền với hội chứng nào?",
+   "a": "Dày sừng, nứt nẻ, bong vảy thô ráp dọc bờ bên các ngón tay và lòng bàn tay, thường gắn liền với hội chứng kháng synthetase có viêm phổi kẽ."
+  },
+  {
+   "q": "Ở người lớn mắc viêm da cơ điển hình, nguy cơ phát hiện ung thư nội tạng tăng khoảng bao nhiêu lần và tập trung cao nhất vào thời điểm nào?",
+   "a": "Nguy cơ ung thư tăng gấp 3 đến 6 lần so với dân số chung (thường gặp ung thư buồng trứng, phổi, tiêu hóa, vòm họng), nguy cơ cao nhất trong vòng 2 đến 3 năm đầu sau khi phát bệnh."
+  },
+  {
+   "q": "Tự kháng thể nào liên quan chặt chẽ nhất với nguy cơ ung thư ở bệnh nhân viêm da cơ người lớn?",
+   "a": "Kháng thể kháng p155 hay yếu tố phiên mã trung gian gamma (anti-TIF1-γ), gặp ở 60-80% bệnh nhân viêm da cơ kết hợp với bệnh lý ác tính."
+  },
+  {
+   "q": "Bệnh nhân viêm da cơ mang kháng thể kháng MDA5 (CADM-140) có kiểu hình lâm sàng đặc thù nào?",
+   "a": "Thường là thể viêm da cơ không viêm cơ kèm sẩn lòng bàn tay, loét da đau đớn do viêm tắc mạch và biến chứng viêm phổi kẽ tiến triển tối cấp đe dọa tính mạng."
+  },
+  {
+   "q": "Vị trí giải phẫu cơ vân nào được khuyến cáo ưu tiên sinh thiết để xác định tổn thương cơ trong viêm da cơ?",
+   "a": "Ưu tiên sinh thiết cơ tam đầu cánh tay (triceps) hoặc sinh thiết dưới hướng dẫn MRI; tránh sinh thiết cơ delta vì cơ này thường bị tổn thương rất muộn."
+  },
+  {
+   "q": "Đặc điểm mô bệnh học điển hình trên sinh thiết cơ của bệnh nhân viêm da cơ là gì?",
+   "a": "Teo sợi cơ vùng quanh bó cơ (perifascicular atrophy) và thâm nhiễm viêm lympho bào ở quanh mạch máu cùng khoảng gian bó cơ (perimysium), kèm lắng đọng phức hợp tấn công màng C5b-9 ở mao mạch nội cơ."
+  },
+  {
+   "q": "Khái niệm 'bất tương đồng đáp ứng điều trị' (discordance of response) giữa cơ và da trong viêm da cơ có ý nghĩa gì?",
+   "a": "Tổn thương cơ và các chỉ số men cơ thường đáp ứng nhanh và thoái lui tốt với corticosteroid, trong khi tổn thương da và triệu chứng ngứa da đầu lại rất dai dẳng và khó kiểm soát."
+  },
+  {
+   "q": "Liệu pháp globulin miễn dịch truyền tĩnh mạch liều cao (IVIG) có vai trò gì trong điều trị viêm da cơ?",
+   "a": "Liều 2 g/kg mỗi tháng được chứng minh rất hiệu quả trong các thử nghiệm có đối chứng, giúp kiểm soát tốt cả tổn thương cơ lẫn tổn thương da kháng trị với corticosteroid."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh nhân nữ 52 tuổi có ban đỏ ánh tím phù nề ở mi mắt trên và nhiều sẩn phẳng màu đỏ tím ở mu các khớp bàn ngón tay. Yếu tố chẩn đoán nào sau đây là đặc hiệu bệnh (pathognomonic) nhất cho viêm da cơ?",
+   "o": [
+    "Sự hiện diện của các sẩn dẹt Gottron nằm ở mặt mu khớp liên đốt",
+    "Hiện tượng tăng nồng độ enzym creatine kinase huyết thanh lên gấp ba",
+    "Sự xuất hiện của tình trạng yếu cơ gốc chi đối xứng hai bên cơ thể",
+    "Biến đổi bất thường dạng bệnh cơ trên bản ghi điện cơ đồ kim đồng tâm"
+   ],
+   "a": 0,
+   "e": "Sẩn Gottron và dấu hiệu heliotrope là các tổn thương da đặc hiệu bệnh (pathognomonic) của viêm da cơ. Tăng CK, yếu cơ gốc chi và điện cơ bệnh cơ là các tiêu chuẩn cơ quan trọng nhưng có thể gặp trong các bệnh cơ tự miễn khác hoặc bệnh cơ nhiễm độc."
+  },
+  {
+   "q": "Tiêu chuẩn chẩn đoán thể viêm da cơ không viêm cơ (CADM) theo phân loại của tác giả Sontheimer đòi hỏi thời gian biểu hiện tổn thương da đặc hiệu tối thiểu là bao lâu mà không có bằng chứng viêm cơ?",
+   "o": [
+    "Tối thiểu từ 3 tháng trở lên kể từ khi khởi phát bệnh",
+    "Tối thiểu từ 6 tháng trở lên kể từ khi khởi phát bệnh",
+    "Tối thiểu từ 12 tháng trở lên kể từ khi khởi phát bệnh",
+    "Tối thiểu từ 24 tháng trở lên kể từ khi khởi phát bệnh"
+   ],
+   "a": 1,
+   "e": "Viêm da cơ không viêm cơ (clinically amyopathic dermatomyositis, CADM) được định nghĩa khi bệnh nhân có tổn thương da kinh điển của viêm da cơ kéo dài từ 6 tháng trở lên mà không có bằng chứng lâm sàng hay xét nghiệm của tổn thương cơ."
+  },
+  {
+   "q": "Một bệnh nhân nữ 58 tuổi mới được chẩn đoán viêm da cơ kinh điển với sẩn Gottron và yếu cơ gốc chi. Bác sĩ chỉ định tầm soát ung thư toàn diện vì nguy cơ ác tính ở nhóm bệnh nhân này cao gấp bao nhiêu lần người bình thường?",
+   "o": [
+    "Nguy cơ tương đương với người khỏe mạnh cùng độ tuổi",
+    "Nguy cơ tăng gấp 1,5 đến 2 lần so với người cùng độ tuổi",
+    "Nguy cơ tăng gấp 3 đến 6 lần so với người cùng độ tuổi",
+    "Nguy cơ tăng gấp 15 đến 20 lần so với người cùng độ tuổi"
+   ],
+   "a": 2,
+   "e": "Ở người lớn tuổi mắc viêm da cơ kinh điển, tỷ lệ phát hiện ung thư nội tạng chiếm khoảng 20-30%, tương đương mức tăng nguy cơ từ 3 đến 6 lần so với dân số chung (phổ biến nhất là ung thư buồng trứng, phổi, đại tràng, vòm họng)."
+  },
+  {
+   "q": "Tự kháng thể nào sau đây có mối liên quan mạnh mẽ nhất với nguy cơ phát triển khối u ác tính nội tạng ở người lớn mắc bệnh viêm da cơ?",
+   "o": [
+    "Kháng thể kháng phức hợp phân tử helicase nhân tế bào (anti-Mi-2)",
+    "Kháng thể kháng enzym histidyl vận chuyển ribonucleic (anti-Jo-1)",
+    "Kháng thể kháng tiểu phần nhận diện tín hiệu peptide (anti-SRP)",
+    "Kháng thể kháng yếu tố phiên mã trung gian 1 gamma (anti-TIF1-γ)"
+   ],
+   "a": 3,
+   "e": "Kháng thể kháng p155/TIF1-γ (transcriptional intermediary factor 1 gamma) gặp ở 60-80% bệnh nhân viêm da cơ có kết hợp ung thư ở người lớn, là dấu ấn huyết thanh học dự báo nguy cơ ác tính quan trọng nhất."
+  },
+  {
+   "q": "Bệnh nhân nam 46 tuổi xuất hiện dày sừng nứt nẻ ở bờ bên các ngón tay (bàn tay thợ máy), sốt nhẹ, đau nhiều khớp và khó thở khi gắng sức. Hội chứng kháng synthetase ở bệnh nhân này thường đi kèm kháng thể nào?",
+   "o": [
+    "Kháng thể kháng enzym histidyl-tRNA synthetase (anti-Jo-1)",
+    "Kháng thể kháng protein cảm ứng phân hóa khối u (anti-MDA5)",
+    "Kháng thể kháng thành phần kháng nguyên màng hạch nhân (anti-Ku)",
+    "Kháng thể kháng enzym mở xoắn chuỗi đôi tế bào (anti-Scl-70)"
+   ],
+   "a": 0,
+   "e": "Hội chứng kháng synthetase đặc trưng bởi sự phối hợp giữa viêm cơ, bệnh phổi kẽ, ngón tay thợ máy, hiện tượng Raynaud và viêm đa khớp, thường liên quan chặt chẽ nhất với kháng thể anti-Jo-1 (anti-histidyl-tRNA synthetase)."
+  },
+  {
+   "q": "Khi phẫu thuật viên lấy mẫu sinh thiết cơ vân để hỗ trợ chẩn đoán viêm da cơ, cơ nào sau đây thường được khuyến cáo ưu tiên lựa chọn?",
+   "o": [
+    "Cơ delta cánh tay vì vị trí nông và thao tác kỹ thuật thuận lợi nhất",
+    "Cơ tam đầu cánh tay hoặc nhóm cơ đùi có tín hiệu viêm trên chụp MRI",
+    "Cơ thẳng bụng hai bên thành bụng trước vì ít bị ảnh hưởng bởi sẹo mổ",
+    "Cơ ức đòn chũm ở vùng cổ trước để khảo sát sự liên quan nuốt nghẹn"
+   ],
+   "a": 1,
+   "e": "Mặc dù phẫu thuật viên thường chọn cơ delta vì tiện lợi, cơ delta lại ít bị ảnh hưởng cho đến giai đoạn muộn của bệnh. Do đó, khuyến cáo nên sinh thiết cơ tam đầu cánh tay (triceps) hoặc cơ đùi có phát hiện tăng tín hiệu viêm trên MRI."
+  },
+  {
+   "q": "Đặc điểm mô bệnh học kinh điển nào trên sinh thiết cơ giúp phân biệt rõ nét giữa bệnh viêm da cơ và bệnh viêm đa cơ (polymyositis)?",
+   "o": [
+    "Sự lắng đọng tinh thể urat monosodium ở khoảng gian bào quanh sợi cơ",
+    "Hiện tượng hoại tử mỡ dạng màng hạt trong mô liên kết lỏng lẻo quanh cơ",
+    "Hiện tượng teo các sợi cơ ở vùng rìa chu vi quanh bó cơ (perifascicular)",
+    "Sự tích tụ glycogen dạng hạt đậm đặc bên trong bào tương tế bào cơ vân"
+   ],
+   "a": 2,
+   "e": "Viêm da cơ là bệnh lý vi mạch do bổ thể qua trung gian dịch thể gây tổn thương nội mạc mao mạch, dẫn đến thiếu máu cục bộ vùng ngoại vi bó cơ và tạo nên hình ảnh teo sợi cơ quanh bó (perifascicular atrophy) rất đặc trưng. Polymyositis có thâm nhiễm T CD8+ trực tiếp vào nội cơ mà không có teo quanh bó."
+  },
+  {
+   "q": "Hiện tượng 'bất tương đồng đáp ứng' (discordance of response) trong quá trình điều trị viêm da cơ bằng corticosteroid toàn thân biểu hiện như thế nào?",
+   "o": [
+    "Tổn thương cơ vân hoàn toàn không thay đổi nhưng men gan tăng vọt",
+    "Bệnh phổi kẽ thoái lui hoàn toàn nhưng biến chứng tim mạch nặng lên",
+    "Tổn thương da lành rất nhanh nhưng sức cơ gốc chi yếu tăng dần",
+    "Sức cơ và men cơ cải thiện rõ nhưng ban da và ngứa vẫn dai dẳng"
+   ],
+   "a": 3,
+   "e": "Trong điều trị viêm da cơ, đáp ứng của cơ và da thường không đồng bộ: men cơ và sức cơ đáp ứng rất tốt với corticosteroid toàn thân (75-85% hồi phục cơ sau 24-48 tháng), nhưng tổn thương da và ngứa (đặc biệt da đầu) thường kháng trị và tồn tại dai dẳng."
+  },
+  {
+   "q": "Biến chứng lắng đọng canxi ở da và mô dưới da (calcinosis cutis) trong bệnh viêm da cơ có đặc điểm dịch tễ lâm sàng nào sau đây?",
+   "o": [
+    "Gặp phổ biến ở trẻ em mắc thể viêm da cơ vị thành niên (25-70%)",
+    "Chỉ gặp ở người lớn tuổi mắc thể viêm da cơ kết hợp với khối u",
+    "Chủ yếu xuất hiện ở những bệnh nhân mang kháng thể kháng phân tử Mi-2",
+    "Chỉ xuất hiện sau khi bệnh nhân đã được điều trị bằng cyclophosphamide"
+   ],
+   "a": 0,
+   "e": "Lắng đọng canxi da (calcinosis cutis) rất phổ biến ở viêm da cơ thiếu niên (juvenile DM), ảnh hưởng từ 25% đến 70% bệnh nhi, thường dẫn đến loét da chảy dịch canxi và co rút khớp, trong khi rất hiếm gặp ở người lớn."
+  },
+  {
+   "q": "Loại thuốc chống sốt rét nào thường được dùng để điều trị tổn thương da trong viêm da cơ nhưng cần thận trọng vì nguy cơ gây phát ban dị ứng thuốc lên đến 30%?",
+   "o": [
+    "Quinacrine hydroclorid đường uống dùng phối hợp",
+    "Hydroxychloroquine sulfat đường uống đơn độc",
+    "Artemisinin chiết xuất thảo dược thiên nhiên",
+    "Primaquine phosphate dùng theo đợt ngắn ngày"
+   ],
+   "a": 1,
+   "e": "Hydroxychloroquine thường là lựa chọn đầu tay cho tổn thương da trong viêm da cơ, tuy nhiên bệnh nhân viêm da cơ có tỷ lệ bị phát ban dị ứng do thuốc chống sốt rét cao bất thường (lên đến 30%), cao hơn nhiều so với bệnh nhân lupus."
+  },
+  {
+   "q": "Phương pháp điều trị toàn thân nào đã được chứng minh hiệu quả qua thử nghiệm lâm sàng mù đôi có đối chứng đối với cả tổn thương cơ lẫn tổn thương da kháng trị trong viêm da cơ?",
+   "o": [
+    "Liệu pháp chiếu tia cực tím bước sóng ngắn dải hẹp",
+    "Sử dụng thuốc kháng sinh nhóm tetracycline liều cao",
+    "Truyền globulin miễn dịch tĩnh mạch liều cao (IVIG)",
+    "Bổ sung vitamin E liều cao kết hợp cùng colchicine"
+   ],
+   "a": 2,
+   "e": "Globulin miễn dịch tĩnh mạch liều cao (IVIG, 2 g/kg/tháng) đã được chứng minh qua thử nghiệm lâm sàng mù đôi đối chứng giả dược có hiệu quả vượt trội trong cải thiện sức cơ và tổn thương da ở bệnh nhân viêm da cơ kháng trị."
+  },
+  {
+   "q": "Một bệnh nhân nữ 45 tuổi có các dát sẩn màu đỏ tím ở mặt duỗi hai khớp khuỷu tay và khớp gối, không gồ cao dạng sẩn phẳng. Dấu hiệu lâm sàng này được gọi là gì?",
+   "o": [
+    "Dấu hiệu mắt cá đỏ của bệnh viêm mạch dị ứng",
+    "Dấu hiệu đốm xuất huyết vùng tì đè kéo dài",
+    "Dấu hiệu nốt thấp khớp ở màng ngoài xương",
+    "Dấu hiệu Gottron tại các khớp lớn mặt duỗi"
+   ],
+   "a": 3,
+   "e": "Dấu hiệu Gottron (Gottron's sign) là các dát hoặc mảng phẳng màu đỏ ánh tím xuất hiện trên mặt duỗi các khớp lớn như khớp khuỷu, khớp gối và mắt cá trong. Khác với sẩn Gottron (Gottron's papules) là các sẩn nổi gồ trên mu khớp bàn ngón và liên đốt tay."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "42.1",
+   "img": "c042/42.1.jpg",
+   "kind": "dauhieu",
+   "q": "Bệnh nhân có biến đổi nếp gấp móng với các quai mao mạch giãn xen kẽ vùng mất mạch máu và biểu bì cutin thô ráp nứt nẻ. Dấu hiệu này gặp trong bệnh lý nào?",
+   "o": [
+    "Viêm da tiếp xúc dị ứng mạn tính",
+    "Viêm da cơ tự miễn (dermatomyositis)",
+    "Bệnh vảy nến móng thể mảng dày sừng",
+    "Hội chứng dày móng bẩm sinh có sừng"
+   ],
+   "a": 1,
+   "e": "Giãn quai mao mạch nếp gấp móng xen kẽ vùng vô mạch cùng với loạn dưỡng cutin thô ráp (dấu hiệu Samitz) là các dấu hiệu đặc trưng thường gặp ở bệnh nhân viêm da cơ hoặc xơ cứng bì hệ thống. Viêm da tiếp xúc và dày móng không có hình ảnh vi mạch đặc hiệu này.",
+   "cap": "Hình 42.1: Viêm da cơ – loạn dưỡng biểu bì cutin và giãn mạch nếp gấp móng.",
+   "cap_en": "Fig. 42.1 Dermatomyositis – cuticular dystrophy and nail fold telangiectasias."
+  },
+  {
+   "id": "42.2",
+   "img": "c042/42.2.jpg",
+   "kind": "dauhieu",
+   "q": "Bệnh nhân có ban đỏ ánh tím kèm phù nề mi mắt trên lan sang gốc mũi và hai gò má. Dấu hiệu tổn thương đặc trưng này có tên gọi là gì?",
+   "o": [
+    "Dấu hiệu cánh bướm của lupus ban đỏ",
+    "Dấu hiệu vòng ban của viêm mô tế bào",
+    "Dấu hiệu heliotrope trong viêm da cơ",
+    "Dấu hiệu mi mắt sưng trong bệnh mắt giáp"
+   ],
+   "a": 2,
+   "e": "Dấu hiệu heliotrope là ban đỏ ánh tím đặc trưng ở mi mắt trên, thường đi kèm phù nề quanh mắt lan xuống gốc mũi và má, là một dấu hiệu điển hình có tính chất quyết định chẩn đoán viêm da cơ.",
+   "cap": "Hình 42.2: Viêm da cơ – phù mi mắt và dấu hiệu heliotrope.",
+   "cap_en": "Fig. 42.2 Dermatomyositis – eyelid edema and heliotrope sign."
+  },
+  {
+   "id": "42.3",
+   "img": "c042/42.3.jpg",
+   "kind": "dauhieu",
+   "q": "Tổn thương sẩn dẹt màu hồng tím có vảy mỏng xuất hiện đặc hiệu ở mặt mu các khớp bàn ngón tay và khớp liên đốt ngón tay có tên gọi là gì?",
+   "o": [
+    "Hạt Heberden trong thoái hóa khớp bàn",
+    "Hạt nốt dạng thấp ở các khớp ngón tay",
+    "Hạt tophi lắng đọng trong bệnh gút",
+    "Sẩn Gottron trong bệnh lý viêm da cơ"
+   ],
+   "a": 3,
+   "e": "Sẩn Gottron (Gottron's papules) là các sẩn dẹt dạng lichen màu hồng tím nằm ngay phía trên các khớp liên đốt gần và khớp bàn ngón tay, là thương tổn đặc hiệu bệnh (pathognomonic) của viêm da cơ.",
+   "cap": "Hình 42.3: Viêm da cơ – sẩn Gottron.",
+   "cap_en": "Fig. 42.3 Dermatomyositis – Gottron’s papules."
+  },
+  {
+   "id": "42.5",
+   "img": "c042/42.5.jpg",
+   "kind": "dauhieu",
+   "q": "Bệnh nhân có mảng dát đỏ ánh tím ngứa ngáy nhiều phân bố đối xứng ở vùng gáy, vai và lưng trên. Tổn thương da này được gọi là dấu hiệu gì?",
+   "o": [
+    "Dấu hiệu khăn choàng (shawl sign)",
+    "Dấu hiệu chữ V vùng trước xương ức",
+    "Dấu hiệu bao súng ở mặt ngoài khớp háng",
+    "Dấu hiệu vệt roi da ở sau thân mình"
+   ],
+   "a": 0,
+   "e": "Dấu hiệu khăn choàng (shawl sign) là tổn thương ban đỏ hoặc dát màu tím phân bố đối xứng ở vùng gáy, vai và lưng trên theo diện khoác khăn choàng, thường rất ngứa, đặc trưng cho viêm da cơ.",
+   "cap": "Hình 42.5: Viêm da cơ – tổn thương vùng lưng trên.",
+   "cap_en": "Fig. 42.5 Dermatomyositis – involvement of the upper back."
+  },
+  {
+   "id": "42.6",
+   "img": "c042/42.6.jpg",
+   "kind": "dauhieu",
+   "q": "Hình ảnh các dải ban đỏ thành đường dài song song ở lưng do bệnh nhân cào gãi vì ngứa dữ dội được gọi là biểu hiện gì?",
+   "o": [
+    "Hồng ban đa dạng dạng chấm xuất huyết",
+    "Hồng ban dạng vệt roi da (flagellate)",
+    "Hồng ban hình nhẫn ly tâm lan rộng nhanh",
+    "Mày đay vẽ nổi đỏ lan tỏa toàn thân"
+   ],
+   "a": 1,
+   "e": "Hồng ban dạng vệt roi da (flagellate erythema) gồm các dải ban đỏ dạng đường thẳng do phản ứng cào gãi tại vùng da ngứa dữ dội, là một biểu hiện ít gặp nhưng đặc trưng ở bệnh nhân viêm da cơ.",
+   "cap": "Hình 42.6: Viêm da cơ – các biểu hiện ít gặp hơn.",
+   "cap_en": "Fig. 42.6 Dermatomyositis – less common presentations. Flagellate erythema of the posterior trunk."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

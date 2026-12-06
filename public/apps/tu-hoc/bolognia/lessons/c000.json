@@ -1,0 +1,332 @@
+{
+ "ch": 0,
+ "section": 1,
+ "title_vi": "Các nguyên lý cơ bản của Da liễu",
+ "title_en": "Basic Principles of Dermatology",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Dùng khung phân loại dạng cây (viêm/u, nhiễm trùng/không nhiễm trùng) để xây dựng chẩn đoán phân biệt, và nhận ra các bệnh bắt chước nhau.",
+  "Mô tả tổn thương theo thứ tự: hình thái nguyên phát/thứ phát, màu sắc, hình dạng sắp xếp, vị trí phân bố và diễn tiến thời gian.",
+  "Chọn vị trí và kỹ thuật sinh thiết da phù hợp với bệnh nghi ngờ, và xử lý bệnh phẩm đúng cách.",
+  "Nhận biết 10 mô hình mô bệnh học viêm theo Ackerman cùng các nhóm u hạt, viêm mạch, viêm mô mỡ dưới da, và biết khi nào cần nhuộm đặc biệt/hóa mô miễn dịch.",
+  "Hiểu nguyên lý soi da: phân tích mẫu hình hai bước, quy tắc ABCD, Menzies, 7 điểm, 3 điểm và các cấu trúc mạch máu."
+ ],
+ "read": [
+  {
+   "t": "Khung phân loại bệnh da và bệnh bắt chước (Classification scheme, inflammatory vs neoplastic)"
+  },
+  {
+   "t": "Hình thái tổn thương nguyên phát và thứ phát; sờ nắn (Morphology, palpation)"
+  },
+  {
+   "t": "Màu sắc và biến đổi theo màu da, phân loại Fitzpatrick (Color, skin phototypes)"
+  },
+  {
+   "t": "Hình dạng sắp xếp, vị trí phân bố và diễn tiến thời gian (Configuration, distribution, temporal course)"
+  },
+  {
+   "t": "Sinh thiết da: chọn vị trí, kỹ thuật, xử lý bệnh phẩm (The skin biopsy)"
+  },
+  {
+   "t": "Phân tích mô hình mô bệnh học viêm theo Ackerman (Pattern analysis, 10 patterns)"
+  },
+  {
+   "t": "Bệnh da vô hình, lắng đọng chất, nhuộm đặc biệt và hóa mô miễn dịch (Invisible dermatoses, stains, IHC)"
+  },
+  {
+   "t": "Soi da: mẫu hình hai bước, ABCD, Menzies, 7 điểm, 3 điểm, mạch máu (Dermoscopy)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Vì sao mycosis fungoides và sarcoidosis là ví dụ cho việc phải xét nhiều nhánh trong chẩn đoán phân biệt?",
+   "a": "Mycosis fungoides là u (lymphoma tế bào T ở da, tăng sinh dòng đơn) nhưng lâm sàng giống bệnh viêm, nhất là giai đoạn sớm. Sarcoidosis là bệnh viêm nhưng có thể là mảng/sẩn cục đơn độc giống u. Vì vậy phải xét nhiều nhánh trước khi thu hẹp chẩn đoán."
+  },
+  {
+   "q": "Phân biệt dát/mảng phẳng với sẩn/mảng gồ cao; kích thước các tổn thương nguyên phát.",
+   "a": "Dát (macule) và mảng phẳng (patch) ngang mặt da, không sờ thấy; dát <1 cm, patch >1 cm. Sẩn (papule) <1 cm và mảng (plaque) >1 cm thì gồ cao, sờ được. Nốt (nodule) thể tích lớn hơn sẩn, thường >2 cm, có thể sâu đến hạ bì. Mụn nước <1 cm, bọng nước >1 cm, chứa dịch trong; mụn mủ chứa mủ."
+  },
+  {
+   "q": "Vai trò của sờ nắn và các đặc điểm thứ phát khi sinh thiết.",
+   "a": "Sờ nắn giúp phân biệt hình thái nguyên phát và phát hiện bệnh ít thay đổi nhìn thấy, ví dụ morphea thì da cứng (induration) trong khi chỉ tăng sắc tố không đặc hiệu. Ban xuất huyết sờ được gợi ý viêm mạch mạch máu nhỏ. Nên sinh thiết tổn thương trưởng thành nhưng còn mới, tránh bị trợt, loét, sẹo, dày sừng hóa thứ phát."
+  },
+  {
+   "q": "Phân biệt trợt (erosion) và loét (ulceration); vảy da và vảy tiết.",
+   "a": "Trợt là mất một phần thượng bì; loét là mất toàn bộ bề dày thượng bì, có thể mất cả bì hoặc mô dưới da. Vảy tiết (crust) là huyết thanh, máu hoặc mủ khô, còn vảy da (scale) là tăng sừng/tích tụ lớp sừng. Lichen hóa (lichenification) là dày thượng bì với các đường da hằn rõ, cần vài tuần đến vài tháng nên chứng tỏ tổn thương không cấp tính."
+  },
+  {
+   "q": "Phân biệt ban đỏ blanchable với xuất huyết (purpura) và ý nghĩa màu sắc.",
+   "a": "Ban đỏ biến mất khi ấn do giãn mạch; ban xuất huyết do hồng cầu thoát mạch nên không biến mất khi ấn. Màu tổn thương gợi ý bệnh, ví dụ tím (violaceous) gặp lichen phẳng, vàng gặp xanthoma, trắng gặp bạch biến. Chất sắc tố ngoại sinh (thuốc, tattoo) cũng có thể gây đổi màu."
+  },
+  {
+   "q": "Phân loại Fitzpatrick và cơ sở của màu da.",
+   "a": "Type I: luôn cháy nắng, không rám; II: dễ cháy, rám khó; III: cháy nhẹ, rám dần; IV: hiếm cháy, rám dễ; V: rất hiếm cháy, rám rất dễ; VI: không bao giờ cháy. Màu da do lượng và phân bố melanin trong tế bào sắc tố và tế bào sừng, không phải do số lượng tế bào sắc tố; tỷ lệ eumelanin so với pheomelanin cũng ảnh hưởng."
+  },
+  {
+   "q": "Điểm quan trọng nhất khi khám da sẫm màu.",
+   "a": "Ban đỏ khó thấy vì thượng bì nhiều sắc tố che màu oxyhemoglobin, nên bệnh vốn đỏ (viêm da) hoặc tím (lichen phẳng) có thể tinh tế hơn, thường nâu đen. Patch test và phát hiện tím tái (cyanosis) cũng khó đánh giá hơn. Da sẫm màu hay gặp hơn: tăng sắc tố sau viêm kéo dài, đường ranh sắc tố, lupus dạng đĩa, sẹo lồi."
+  },
+  {
+   "q": "Các kiểu sắp xếp (configuration) và các dạng tuyến tính.",
+   "a": "Dạng vòng (tinea corporis, granuloma annulare), bò ngoằn ngoèo (larva migrans), chùm (mụn nước dạng herpes), lưới (erythema ab igne), retiform (purpura fulminans, calciphylaxis; do tắc mạch). Tuyến tính có thể theo đường Blaschko (epidermal nevus), theo khoanh da (zona) với ranh giới đường giữa, do hiện tượng Koebner (bạch biến, lichen phẳng, vảy nến) hoặc tự lây (sùi mào gà dẹt, mụn cóc)."
+  },
+  {
+   "q": "Dùng dấu hiệu để đánh giá tính cấp/mạn của tổn thương, và các cấp cứu da liễu có sốt, phát ban.",
+   "a": "Vảy da thường cần ~2 tuần để hình thành (parakeratosis), bọng nước căng nguyên vẹn hiếm khi quá 1 tuần, lichenification cần nhiều tuần đến tháng. Cấp cứu có sốt và ban gồm SJS/TEN, Kawasaki, não mô cầu (purpura fulminans), Rocky Mountain spotted fever, viêm cân hoại tử, viêm nội tâm mạc."
+  },
+  {
+   "q": "Chọn vị trí sinh thiết trong các nhóm bệnh khác nhau.",
+   "a": "Thường chọn trung tâm tổn thương nguyên phát tươi, nhưng có ngoại lệ: viêm mạch mạch máu nhỏ sinh thiết tổn thương <24 giờ (và IF trực tiếp); loét thì sinh thiết bờ chủ động, gồm cả viêm xung quanh, tránh đáy loét; bọng nước tự miễn sinh thiết bờ bọng nước tươi, DIF lấy da quanh tổn thương (dermatitis herpetiformis lấy da lành lân cận). Viêm mô mỡ cần sinh thiết sâu đủ mỡ; rụng tóc chọn bờ chủ động, sẹo chỉ còn xơ giai đoạn cuối."
+  },
+  {
+   "q": "Chọn kỹ thuật và xử lý bệnh phẩm sinh thiết.",
+   "a": "Cạo nông cho bệnh thượng bì; cạo sâu (saucerization) cho u; punch cho bệnh ở bì (đường kính 1,5 đến 8,0 mm); sinh thiết rạch/cắt bỏ cho viêm mô mỡ hoặc nghi u hắc tố xâm lấn. Cố định formalin 10% đệm, thể tích gấp 10–20 lần mô; cấy vi sinh dùng ống vô trùng với vài giọt saline không kháng khuẩn; DIF cần đông lạnh nhanh hoặc môi trường Michel; kính hiển vi điện tử dùng paraformaldehyde và glutaraldehyde. Kẹp mạnh gây tổn thương nghiền (crush artifact), nhất là tế bào lympho."
+  },
+  {
+   "q": "Mười mô hình viêm theo Ackerman và nguyên tắc dùng chúng.",
+   "a": "Quanh mạch; viêm giao diện (vacuolar, lichenoid); xốp bào; dạng vảy nến; bọng nước/mụn mủ (trong thượng bì, dưới thượng bì); viêm mạch/giả viêm mạch; nốt và lan tỏa (kể cả u hạt); viêm nang lông; xơ hóa/xơ cứng; viêm mô mỡ dưới da (dạng thùy, dạng vách). Phương pháp có tính thuật toán và tái lập, nhưng dựa trên phân loại nhân tạo và vẫn cần tương quan lâm sàng."
+  },
+  {
+   "q": "Bốn loại u hạt và các dấu hiệu mô học của viêm mạch.",
+   "a": "Dạng lao: tế bào dạng biểu mô vây quanh bởi nhiều lympho, có thể hoại tử bã đậu, tế bào khổng lồ Langhans. Dạng sarcoid: u hạt 'trần', ít lympho ở rìa. Dạng hàng rào (palisaded): đại thực bào xếp quanh vùng hoại tử dạng tơ (necrobiosis). Dạng mủ: có bạch cầu đa nhân trong u hạt. Viêm mạch bạch cầu vỡ nhân (leukocytoclastic) do bạch cầu đa nhân, tĩnh mạch sau mao mạch, lắng đọng phức hợp miễn dịch."
+  },
+  {
+   "q": "Soi da: nguyên lý, hiệu quả và các quy tắc chấm điểm.",
+   "a": "Dermatoscope thường độ phóng đại 10 lần; dùng dịch/gel hoặc ánh sáng phân cực. So với mắt thường, nhạy cảm phát hiện u hắc tố tăng từ 74% lên 90% mà không giảm độ đặc hiệu. Mẫu hình hai bước (phân biệt tổn thương sắc tố và không sắc tố, rồi lành và ác) cho kết quả tốt nhất. ABCD: (A×1,3)+(B×0,1)+(C×0,5)+(D×0,5), <4,75 lành, 4,75–5,45 nghi ngờ, >5,45 rất nghi u hắc tố. 7 điểm: cần tổng ≥3; 3 điểm: bất đối xứng, mạng không điển hình, cấu trúc xanh-trắng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh nhân có mảng thâm nhiễm đơn độc trông giống u. Sinh thiết cho thấy u hạt không hoại tử, ít lympho rìa. Nhận định nào đúng với ví dụ về bắt chước giữa viêm và u trong chương?",
+   "o": [
+    "Sarcoidosis là bệnh viêm nhưng có thể giống một khối u",
+    "Sarcoidosis là một u tăng sinh dòng đơn, giống bệnh viêm",
+    "Mycosis fungoides là bệnh viêm vô căn, giống một khối u",
+    "Calciphylaxis là bệnh viêm tự miễn, giống một khối u"
+   ],
+   "a": 0,
+   "e": "Sách dùng sarcoidosis (viêm, có thể giống u) và mycosis fungoides (u, giống viêm) làm ví dụ cho việc cần xét nhiều nhánh."
+  },
+  {
+   "q": "Tổn thương nào sau đây được định nghĩa là gồ cao, đường kính lớn hơn 1 cm và sờ thấy được?",
+   "o": [
+    "Dát (macule)",
+    "Mảng (plaque)",
+    "Mảng phẳng (patch)",
+    "Sẩn (papule)"
+   ],
+   "a": 1,
+   "e": "Plaque: gồ cao >1 cm. Patch >1 cm nhưng phẳng; sẩn và dát <1 cm."
+  },
+  {
+   "q": "Một bác sĩ muốn sinh thiết bọng nước tự miễn để làm DIF trong bệnh nghi pemphigoid bọng nước. Vị trí lấy bệnh phẩm DIF phù hợp nhất là gì?",
+   "o": [
+    "Giữa bọng nước lớn đã vỡ và đóng vảy tiết",
+    "Da lành ở xa, cách tổn thương nhiều centimet",
+    "Da quanh tổn thương, ngay cạnh bọng nước",
+    "Đáy vết loét mạn tính đã tái biểu mô hóa"
+   ],
+   "a": 2,
+   "e": "Với pemphigoid bọng nước và pemphigus vulgaris, DIF lấy da quanh tổn thương. Chỉ dermatitis herpetiformis lấy da lành lân cận. Bọng nước muộn đã tái biểu mô hóa có thể gây chẩn đoán sai."
+  },
+  {
+   "q": "Một bệnh nhân da type V bị lichen phẳng. So với da sáng màu, đặc điểm nào thường gặp hơn?",
+   "o": [
+    "Tím rực rỡ, vân Wickham rất rõ nét",
+    "Đỏ tươi, dễ nhận biết ban đỏ",
+    "Hoàn toàn không đổi màu sắc",
+    "Nâu đen, tím mờ, vân Wickham khó thấy"
+   ],
+   "a": 3,
+   "e": "Thượng bì nhiều sắc tố che sắc đỏ-tím nên bệnh đỏ hoặc tím trông tinh tế, nâu-đen hơn; vân Wickham thấy rõ hơn ở da sáng."
+  },
+  {
+   "q": "Nhận định nào đúng về phân loại Fitzpatrick (skin phototype)?",
+   "o": [
+    "Type VI: không bao giờ cháy, rám rất dễ",
+    "Type II: luôn cháy, không bao giờ rám",
+    "Type IV: dễ cháy nắng, rám nắng khó",
+    "Type I: hiếm cháy, rám nắng rất dễ"
+   ],
+   "a": 0,
+   "e": "Type I luôn cháy, không rám; II dễ cháy, rám khó; IV hiếm cháy, rám dễ; VI không cháy, rám rất dễ."
+  },
+  {
+   "q": "Trên da bệnh nhân xuất hiện các sẩn xếp thành một đường thẳng sau chấn thương cào xước, và bệnh nhân có tiền sử lichen phẳng. Hiện tượng nào giải thích điều này?",
+   "o": [
+    "Phân bố theo khoanh da (dermatomal)",
+    "Hiện tượng Koebner (đáp ứng đồng hình)",
+    "Đường Blaschko theo phát triển phôi",
+    "Hiện tượng tự lây qua tiếp xúc trực tiếp"
+   ],
+   "a": 1,
+   "e": "Koebner: tổn thương mới xuất hiện ở vị trí chấn thương, gặp ở bạch biến, lichen phẳng, vảy nến. Khoanh da và Blaschko đều có ranh giới đường giữa; tự lây gặp ở mụn cóc."
+  },
+  {
+   "q": "Một bé có ban dạng sẩn xuất hiện ở nách và bẹn, mảng bầu dục trục dài song song đường Langer, kèm mảng đầu tiên lớn nhất và có cổ áo vảy. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Vảy nến thể mảng điển hình",
+    "Lang ben (pityriasis versicolor)",
+    "Pityriasis rosea (thể đảo ngược)",
+    "Giang mai thứ phát lan tỏa"
+   ],
+   "a": 2,
+   "e": "Pityriasis rosea: mảng herald lớn nhất, vảy cổ áo, trục dài theo đường cleavage; thể đảo ngược ở nách và bẹn. Cần loại trừ giang mai thứ phát, nhưng mô tả điển hình hơn cho pityriasis rosea."
+  },
+  {
+   "q": "Bệnh nhân nghi viêm mô mỡ dưới da (panniculitis). Kỹ thuật sinh thiết nào phù hợp nhất?",
+   "o": [
+    "Cạo nông (shave) vùng tổn thương trung tâm",
+    "Punch nhỏ 2 mm chỉ lấy thượng bì",
+    "Cạo sâu (saucerization) lấy hạ bì nông",
+    "Sinh thiết rạch sâu, có đủ mô mỡ"
+   ],
+   "a": 3,
+   "e": "Viêm mô mỡ cần mẫu sâu và rộng chứa mỡ; shave không đủ mô. Cũng cần tránh kẹp mạnh vì gây tổn thương nghiền."
+  },
+  {
+   "q": "Cố định mô cho xét nghiệm miễn dịch huỳnh quang trực tiếp (DIF) thường dùng cách nào?",
+   "o": [
+    "Đông lạnh nhanh hoặc dùng môi trường Michel",
+    "Ngâm formalin 10% đệm với thể tích 10 đến 20 lần",
+    "Cho vào ống vô trùng với vài giọt saline",
+    "Cố định bằng paraformaldehyde và glutaraldehyde"
+   ],
+   "a": 0,
+   "e": "Formalin cho mô học thường; saline cho cấy vi sinh; paraformaldehyde + glutaraldehyde cho kính hiển vi điện tử."
+  },
+  {
+   "q": "Mô học thấy tế bào sừng mất liên kết giữa các tế bào ở lớp sâu thượng bì, tạo bọng trong thượng bì. Phù hợp nhất với bệnh nào?",
+   "o": [
+    "Pemphigus foliaceus (tiêu gai lớp sừng)",
+    "Pemphigus vulgaris (tiêu gai lớp sâu)",
+    "Bullous pemphigoid (tách dưới thượng bì)",
+    "Porphyria cutanea tarda (tách dưới thượng bì)"
+   ],
+   "a": 1,
+   "e": "Tiêu gai (acantholysis) lớp nông gợi pemphigus foliaceus, lớp sâu gợi pemphigus vulgaris. BP và PCT là bọng nước dưới thượng bì."
+  },
+  {
+   "q": "Sinh thiết cho thấy u hạt gồm đại thực bào dạng biểu mô tụ thành đám rời rạc, rất ít lympho ở rìa ('u hạt trần'). Loại u hạt nào?",
+   "o": [
+    "U hạt dạng lao (tuberculoid)",
+    "U hạt dạng hàng rào (palisaded)",
+    "U hạt dạng sarcoid (sarcoidal)",
+    "U hạt dạng mủ (suppurative)"
+   ],
+   "a": 2,
+   "e": "Sarcoidal = u hạt trần. Tuberculoid có nhiều lympho và có thể hoại tử bã đậu; palisaded quanh necrobiosis; suppurative có bạch cầu đa nhân."
+  },
+  {
+   "q": "Một bệnh nhân có khối sắc tố nghi u hắc tố. Soi da thấy mạng sắc tố không điển hình, cấu trúc xanh-trắng và bất đối xứng. Quy tắc nào đang được áp dụng?",
+   "o": [
+    "Quy tắc ABCD của Stolz",
+    "Danh sách 7 điểm có điểm số ≥3",
+    "Phương pháp Menzies hai đặc điểm âm tính",
+    "Quy tắc 3 điểm (3-point checklist)"
+   ],
+   "a": 3,
+   "e": "3 tiêu chí: bất đối xứng, mạng không điển hình, cấu trúc xanh-trắng; hữu ích để phân loại cho bác sĩ chưa có kinh nghiệm soi da (độ nhạy chuyển tuyến 79% so với 54%). Các quy tắc khác có tiêu chí khác."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "0.2",
+   "img": "c000/0.2.jpg",
+   "kind": "chandoan",
+   "q": "Chẩn đoán nào phù hợp nhất với tổn thương trong hình?",
+   "o": [
+    "Vảy nến thể mảng",
+    "Mycosis fungoides",
+    "Viêm da dạng đồng tiền (nummular)",
+    "Nấm da thân (tinea corporis)"
+   ],
+   "a": 1,
+   "e": "Sách mô tả mycosis fungoides là u lympho tế bào T tăng sinh dòng đơn nhưng lâm sàng giống bệnh viêm, nhất là giai đoạn sớm, nên dễ nhầm với vảy nến, viêm da dạng đồng tiền hoặc nấm da; cần sinh thiết và tương quan lâm sàng-mô học. Chương không mô tả chi tiết hình ảnh riêng.",
+   "cap": "Hình 0.2: Mycosis fungoides, thể phổ biến nhất của u lympho tế bào T ở da (cutaneous T-cell lymphoma)",
+   "cap_en": "Mycosis fungoides, the most common form of cutaneous T-cell lymphoma."
+  },
+  {
+   "id": "0.3",
+   "img": "c000/0.3.jpg",
+   "kind": "chandoan",
+   "q": "Chẩn đoán nào phù hợp nhất với tổn thương trong hình?",
+   "o": [
+    "Mycosis fungoides",
+    "Lichen phẳng",
+    "U lympho tế bào B ở da",
+    "Sarcoidosis"
+   ],
+   "a": 3,
+   "e": "Sarcoidosis là bệnh viêm không rõ nguyên nhân, có thể biểu hiện sẩn-nốt hoặc mảng thâm nhiễm đơn độc giống u; mô học là u hạt dạng sarcoid ('trần'). Cần phân biệt với u (mycosis fungoides, lymphoma). Chương không mô tả chi tiết hình ảnh riêng.",
+   "cap": "Hình 0.3: Sarcoidosis, bệnh viêm chưa rõ nguyên nhân, có thể biểu hiện sẩn-nốt hoặc mảng thâm nhiễm giống u.",
+   "cap_en": "Sarcoidosis: inflammatory disorder of uncertain cause, may mimic a neoplasm as papulonodule or infiltrated plaque."
+  },
+  {
+   "id": "0.6",
+   "img": "c000/0.6.jpg",
+   "kind": "dauhieu",
+   "q": "Kiểu phân bố tổn thương trong hình phù hợp nhất với bệnh nào?",
+   "o": [
+    "Zona (phân bố theo khoanh da)",
+    "Viêm da tiếp xúc dị ứng do thực vật",
+    "Pemphigoid bọng nước lan tỏa",
+    "Epidermal nevus theo đường Blaschko"
+   ],
+   "a": 0,
+   "e": "Zona có tổn thương theo một khoanh da, ranh giới rõ ở đường giữa. Epidermal nevus theo Blaschko cũng có ranh giới đường giữa nhưng là nốt sừng, không phải mụn nước dạng chùm; viêm da tiếp xúc cây thường tuyến tính; pemphigoid lan tỏa.",
+   "cap": "Hình 0.6: Phân bố theo khoanh da (dermatomal) của zona, lưu ý ranh giới ở đường giữa.",
+   "cap_en": "Dermatomal pattern of herpes zoster with midline demarcation."
+  },
+  {
+   "id": "0.7",
+   "img": "c000/0.7.jpg",
+   "kind": "chandoan",
+   "q": "Chẩn đoán nào phù hợp nhất với tổn thương trong hình?",
+   "o": [
+    "Viêm mạch bạch cầu vỡ nhân",
+    "Pyoderma gangrenosum",
+    "Calciphylaxis",
+    "Purpura fulminans"
+   ],
+   "a": 2,
+   "e": "Chương mô tả ban xuất huyết dạng mạng lưới (retiform), hình dạng bất thường, kèm hoại tử da thứ phát do lắng đọng canxi thành mạch. Retiform phản ánh tắc mạch, gặp cả ở purpura fulminans; viêm mạch mạch nhỏ gây ban xuất huyết sờ được, còn pyoderma gangrenosum là loét.",
+   "cap": "Hình 0.7: Ban xuất huyết dạng mạng lưới và hoại tử da thứ phát do lắng đọng calci thành mạch (calciphylaxis)",
+   "cap_en": "Retiform purpura and skin necrosis from calciphylaxis; note irregular purpura shape."
+  },
+  {
+   "id": "0.8",
+   "img": "c000/0.8.jpg",
+   "kind": "dauhieu",
+   "q": "Cấu hình tuyến tính của tổn thương trong hình do cơ chế nào?",
+   "o": [
+    "Tự lây do gãi",
+    "Hiện tượng Koebner",
+    "Phân bố theo khoanh da",
+    "Phân bố theo đường Blaschko"
+   ],
+   "a": 1,
+   "e": "Chấn thương làm xuất hiện thương tổn lichen phẳng mới dọc đường chấn thương, tạo cấu hình tuyến tính. Khoanh da và Blaschko do thần kinh/phôi; tự lây gặp ở mụn cóc.",
+   "cap": "Hình 0.8: Hiện tượng Koebner (đáp ứng đồng hình) của lichen phẳng thứ phát sau chấn thương",
+   "cap_en": "Koebner (isomorphic) response of lichen planus after trauma, giving a linear arrangement."
+  },
+  {
+   "id": "0.9",
+   "img": "c000/0.9.jpg",
+   "kind": "chandoan",
+   "q": "Chẩn đoán nào phù hợp nhất với tổn thương trong hình?",
+   "o": [
+    "Viêm da tiếp xúc kích ứng",
+    "Phản ứng nhạy sáng do thuốc",
+    "Viêm da tiếp xúc dị ứng",
+    "Zona thể khu trú"
+   ],
+   "a": 2,
+   "e": "Hình dạng tổn thương 'không tự nhiên' gợi tác nhân ngoại sinh. Hình xăm tạm thời bằng PPD ('henna đen') gây viêm da tiếp xúc dị ứng (cần nhạy cảm trước). Phản ứng nhạy sáng thì theo vùng phơi sáng, zona theo khoanh da.",
+   "cap": "Hình 0.9: Viêm da tiếp xúc dị ứng với hình xăm tạm thời bằng para-phenylenediamine (\"henna đen\")",
+   "cap_en": "Allergic contact dermatitis to a para-phenylenediamine 'black henna' temporary tattoo; lesion shape suggests an exogenous cause."
+  }
+ ],
+ "checked": "2026-11-21"
+}

@@ -1,0 +1,254 @@
+{
+ "ch": 153,
+ "section": 22,
+ "title_vi": "Mỹ phẩm và dược mỹ phẩm",
+ "title_en": "Cosmetics and Cosmeceuticals",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt các loại chất làm sạch da gồm xà phòng thật, syndet và combar theo thành phần hóa học và pH",
+  "Trình bày cơ chế hoạt động của chất dưỡng ẩm dạng khóa ẩm (occlusive) và hút ẩm (humectant)",
+  "Nhận biết thành phần hóa học, chỉ định và phản ứng bất lợi thường gặp của mỹ phẩm chăm sóc tóc và móng",
+  "Phân tích sự khác biệt về cấu trúc hóa học và tác dụng sinh học giữa alpha-hydroxy acid (AHA) và beta-hydroxy acid (BHA)",
+  "Đánh giá vai trò của các chất chống oxy hóa nội sinh, chiết xuất thực vật và chất làm sáng da trong dược mỹ phẩm"
+ ],
+ "read": [
+  {
+   "t": "Sản phẩm làm sạch da (Skin cleansers)"
+  },
+  {
+   "t": "Sản phẩm dưỡng ẩm và cơ chế phục hồi hàng rào da (Moisturizers and barrier repair)"
+  },
+  {
+   "t": "Mỹ phẩm chăm sóc tóc và dầu gội (Hair care products and shampoos)"
+  },
+  {
+   "t": "Mỹ phẩm chăm sóc móng và biến chứng (Nail cosmetics and complications)"
+  },
+  {
+   "t": "Mỹ phẩm trang điểm và viêm da tiếp xúc (Colored cosmetics and contact dermatitis)"
+  },
+  {
+   "t": "Dược mỹ phẩm Hydroxy Acid: AHA và BHA (Hydroxy acid cosmeceuticals)"
+  },
+  {
+   "t": "Chất chống oxy hóa trong dược mỹ phẩm (Antioxidants in cosmeceuticals)"
+  },
+  {
+   "t": "Chất làm sáng da và các hoạt chất sinh học khác (Skin lighteners and bioactive ingredients)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Xà phòng thật (true soap) khác với chất tẩy rửa tổng hợp (syndet) về thành phần và độ pH như thế nào?",
+   "a": "Xà phòng thật là muối kiềm của acid béo chuỗi dài có pH từ 9-10; syndet chứa chất tẩy rửa tổng hợp (như sodium cocoyl isethionate) với pH trung tính hoặc toan nhẹ từ 5,5-7,0."
+  },
+  {
+   "q": "Cơ chế hoạt động thực sự của kem dưỡng ẩm trên hàng rào sừng của da là gì?",
+   "a": "Chất dưỡng ẩm không đưa nước từ ngoài vào lớp sừng mà làm giảm mất nước qua thượng bì (TEWL), tạo môi trường tối ưu cho da tự phục hồi hàng rào lipid nội bào."
+  },
+  {
+   "q": "Chất khóa ẩm (occlusive) hiệu quả nhất hiện nay là gì và có khả năng làm giảm mất nước qua thượng bì (TEWL) bao nhiêu?",
+   "a": "Petrolatum là chất khóa ẩm hiệu quả nhất, có khả năng giảm mất nước qua thượng bì lên tới 99% mà vẫn cho phép tín hiệu phục hồi hàng rào da hoạt động."
+  },
+  {
+   "q": "Chất hút ẩm (humectant) hoạt động như thế nào và trong điều kiện môi trường nào chúng hút ẩm từ không khí?",
+   "a": "Chất hút ẩm (glycerin, urea, hyaluronic acid) hút nước từ lớp bì sâu lên lớp sừng; chúng chỉ hút được nước từ không khí vào da khi độ ẩm môi trường vượt quá 70%."
+  },
+  {
+   "q": "Thành phần tạo màng chính trong sơn móng tay là gì và nó ảnh hưởng đến sự thoát hơi nước của móng ra sao?",
+   "a": "Nitrocellulose là chất tạo màng chính; màng này cho oxy đi qua và giảm tốc độ mất hơi nước của móng từ 1,6 xuống 0,4 mg/cm2/giờ, giúp móng không bị khô giòn."
+  },
+  {
+   "q": "Nguyên nhân gây vàng móng có hồi phục sau khi dùng sơn móng tay là do đâu?",
+   "a": "Do sự lắng đọng sắc tố đỏ và cam đậm ngấm trực tiếp vào lớp keratin của bản móng sau một thời gian dài sơn móng liên tục mà không có lớp lót bảo vệ."
+  },
+  {
+   "q": "Mang móng nhân tạo (nail sculpture/prosthesis) liên tục kéo dài 2-4 tháng gây ra tổn thương móng nào?",
+   "a": "Bản móng tự nhiên trở nên ố vàng, mỏng, khô, giòn và dễ uốn cong do cản trở trao đổi hơi nước tự nhiên, chấn thương khi tháo và phản ứng viêm giường móng."
+  },
+  {
+   "q": "Cấu trúc hóa học và tính chất hòa tan của alpha-hydroxy acid (AHA) khác beta-hydroxy acid (BHA) như thế nào?",
+   "a": "AHA có nhóm hydroxy gắn ở vị trí carbon alpha của mạch aliphatic thẳng nên tan trong nước (ưa nước); BHA (salicylic acid) là acid carboxylic thơm có nhóm OH vị trí beta nên ưa lipid."
+  },
+  {
+   "q": "Cơ chế tác động tức thì của AHA trên biểu bì là gì?",
+   "a": "AHA làm lỏng lẻo và phá vỡ liên kết cầu nối desmosome giữa các tế bào sừng (corneocyte disadhesion), dẫn đến bong sừng nhẹ nhàng và kích thích chu chuyển tế bào mới."
+  },
+  {
+   "q": "Tại sao salicylic acid đặc biệt hiệu quả trong điều trị mụn trứng cá và da nhờn?",
+   "a": "Nhờ đặc tính ưa lipid (lipophilic), salicylic acid dễ dàng thâm nhập vào đơn vị nang lông - tuyến bã bị tắc nghẽn để hòa tan bã nhờn và tiêu hủy nhân mụn."
+  },
+  {
+   "q": "Hệ thống chất chống oxy hóa nội sinh bảo vệ da chống lại stress oxy hóa gồm những thành phần chủ chốt nào?",
+   "a": "Vitamin E (alpha-tocopherol) là chất chống oxy hóa bậc một trong lipid màng; Vitamin C (L-ascorbic acid) là chất bậc hai tan trong nước; Ubiquinone (CoQ10) là chất bậc ba."
+  },
+  {
+   "q": "Chiết xuất trà xanh trong dược mỹ phẩm chứa các polyphenol chống oxy hóa quan trọng nào?",
+   "a": "Chứa các polyphenol catechin gồm: epicatechin, epicatechin-3-gallate, epigallocatechin và đặc biệt là epigallocatechin-3-gallate (EGCG) có hoạt tính kháng viêm và chống oxy hóa mạnh."
+  },
+  {
+   "q": "Các hoạt chất làm sáng da phổ biến trong dược mỹ phẩm gồm những chất nào và chúng ức chế enzym nào?",
+   "a": "Gồm hydroquinone, kojic acid, arbutin, licorice extract (chiết xuất cam thảo) và vitamin C; hầu hết hoạt động thông qua cơ chế ức chế cạnh tranh với men tyrosinase."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đặc điểm hóa học nào phân biệt bánh làm sạch dạng syndet (như bánh Dove hoặc Cetaphil) với bánh xà phòng truyền thống?",
+   "o": [
+    "Syndet luôn chứa hạt mài mòn polyethylen để tẩy tế bào chết cơ học mạnh",
+    "Syndet chứa muối kiềm của acid béo chuỗi dài với độ pH kiềm mạnh từ 9 đến 10",
+    "Syndet không bao giờ chứa nước và chỉ hòa tan hoàn toàn trong dầu khoáng",
+    "Syndet sử dụng chất tẩy rửa tổng hợp có pH toan nhẹ hoặc trung tính từ 5,5 đến 7,0"
+   ],
+   "a": 3,
+   "e": "Syndet (synthetic detergent) chứa chất hoạt động bề mặt tổng hợp với pH từ 5,5 - 7,0, giúp giảm thiểu sự kiềm hóa bề mặt da so với xà phòng thật (pH 9-10)."
+  },
+  {
+   "q": "Chất khóa ẩm (occlusive) nào sau đây được xem là có hiệu quả ngăn ngừa mất nước qua thượng bì (TEWL) cao nhất trong da liễu?",
+   "o": [
+    "Dầu đậu nành tự nhiên",
+    "Squalene chiết xuất từ dầu olive",
+    "Glycerin thực vật nguyên chất",
+    "Petrolatum (sáp dầu khoáng tinh khiết)"
+   ],
+   "a": 3,
+   "e": "Petrolatum là chất khóa ẩm hiệu quả nhất hiện nay, có khả năng làm giảm lượng nước bốc hơi qua thượng bì lên tới 99% mà vẫn cho phép da tái tạo hàng rào sinh học."
+  },
+  {
+   "q": "Điều kiện môi trường nào là cần thiết để một chất hút ẩm (humectant) có thể trực tiếp hút hơi ẩm từ không khí vào lớp sừng của da?",
+   "o": [
+    "Độ ẩm tương đối của không khí xung quanh phải đạt trên 70%",
+    "Nhiệt độ phòng phải duy trì ổn định dưới 20 độ C",
+    "Bề mặt da phải được bôi phủ kín hoàn toàn bằng màng dầu khoáng",
+    "Lớp màng bảo vệ hydrolipid trên da phải bị loại bỏ hoàn toàn trước đó"
+   ],
+   "a": 0,
+   "e": "Các chất hút ẩm chỉ có khả năng hút nước từ môi trường không khí vào lớp sừng khi độ ẩm tương đối của môi trường vượt quá 70%; ở độ ẩm thấp hơn, chúng hút nước từ lớp bì lên."
+  },
+  {
+   "q": "Bệnh nhân nữ nhận thấy móng tay bị ngả màu vàng sẫm sau vài tháng liên tục sơn móng tay màu đỏ đậm mà không có tổn thương mô mềm quanh móng. Nguyên nhân phù hợp nhất là gì?",
+   "o": [
+    "Nhiễm nấm sợi móng nông do Trichophyton rubrum",
+    "Nhuộm màu trực tiếp bản móng do sắc tố hữu cơ trong sơn móng",
+    "Hội chứng móng vàng kết hợp với tràn dịch màng phổi",
+    "Viêm quanh móng mạn tính do vi khuẩn Pseudomonas aeruginosa"
+   ],
+   "a": 1,
+   "e": "Sơn móng tay màu đỏ hoặc cam đậm chứa sắc tố ngấm trực tiếp vào lớp keratin của bản móng, gây hiện tượng ố vàng móng lành tính và có thể hồi phục dần khi ngừng sơn."
+  },
+  {
+   "q": "Thành phần polyme tạo màng cơ bản phổ biến nhất trong các công thức nước sơn móng tay là chất nào?",
+   "o": [
+    "Methyl methacrylate monomer",
+    "Nitrocellulose",
+    "Formaldehyde nguyên chất",
+    "Polyethylene glycol"
+   ],
+   "a": 1,
+   "e": "Nitrocellulose là thành phần tạo màng chính trong sơn móng; chất này tạo màng bóng bền vững bám chắc vào keratin và cho phép trao đổi khí oxy nhẹ nhàng."
+  },
+  {
+   "q": "Đặc tính hóa học nổi bật nào giúp salicylic acid (BHA) thâm nhập sâu vào các bã nhờn trong nang lông tốt hơn so với glycolic acid (AHA)?",
+   "o": [
+    "Bản chất ưa lipid (lipophilic) do là một acid thơm hydroxy",
+    "Trọng lượng phân tử nhỏ hơn gấp mười lần so với glycolic acid",
+    "Bản chất tích điện dương mạnh ở mọi độ pH sinh lý của da",
+    "Khả năng ức chế enzym elastase mạnh gấp nhiều lần ở thượng bì"
+   ],
+   "a": 0,
+   "e": "Salicylic acid là một BHA có cấu trúc nhân thơm (aromatic carboxylic acid) mang đặc tính ưa lipid (lipophilic), cho phép thâm nhập sâu vào chất bã trong nang lông."
+  },
+  {
+   "q": "Chất nào sau đây được phân loại là chất chống oxy hóa bậc một (primary antioxidant) tự nhiên bảo vệ màng tế bào da trong cơ thể?",
+   "o": [
+    "Coenzyme Q10 (Ubiquinone)",
+    "Acid ascorbic (Vitamin C)",
+    "Alpha-tocopherol (Vitamin E)",
+    "Chiết xuất trà xanh EGCG"
+   ],
+   "a": 2,
+   "e": "Theo sinh lý da học trong sách, Vitamin E là chất chống oxy hóa bậc một (primary antioxidant) của màng lipid tế bào da, Vitamin C là bậc hai và Ubiquinone là bậc ba."
+  },
+  {
+   "q": "Thành phần hoạt chất nào trong chiết xuất đậu nành (soy extract) có tác dụng như phytoestrogen và giúp chống lại quá trình peroxy hóa lipid màng?",
+   "o": [
+    "Tetrahydrocurcumin",
+    "Genistein và daidzein",
+    "Epicatechin gallate",
+    "Silybin và silychristin"
+   ],
+   "a": 1,
+   "e": "Chiết xuất đậu nành chứa các isoflavone như genistein và daidzein đóng vai trò là phytoestrogen tự nhiên giúp ngăn chặn quá trình peroxy hóa lipid màng tế bào."
+  },
+  {
+   "q": "Sau 3 tháng liên tục gắn móng giả bằng acrylic resin, móng tự nhiên của bệnh nhân bị mỏng, giòn, uốn cong và bong tách nhẹ khỏi giường móng. Tác động giải phẫu - sinh lý nào là nguyên nhân chính?",
+   "o": [
+    "Cản trở trao đổi hơi nước tự nhiên và sang chấn cơ học khi tháo móng giả",
+    "Sự thiếu hụt canxi cấp tính và giảm tưới máu động mạch đầu ngón",
+    "Hiện tượng đột biến gen tổng hợp keratin type I của đĩa móng",
+    "Nhiễm độc chì toàn thân ngấm qua bản móng vào tuần hoàn chung"
+   ],
+   "a": 0,
+   "e": "Móng giả bọc kín đĩa móng làm cản trở quá trình trao đổi hơi nước tự nhiên của móng, cộng với sang chấn hóa chất và cơ học khi cạo tháo móng làm tổn thương cấu trúc bản móng."
+  },
+  {
+   "q": "Hoạt chất nào sau đây thuộc nhóm Alpha-hydroxy acid (AHA) có nguồn gốc phân tử là một acid dicarboxylic?",
+   "o": [
+    "Glycolic acid",
+    "Lactic acid",
+    "Malic acid",
+    "Citric acid"
+   ],
+   "a": 2,
+   "e": "Malic acid (và tartaric acid) là dicarboxylic AHA; trong khi glycolic, lactic và mandelic là monocarboxylic AHA, còn citric acid là tricarboxylic AHA."
+  },
+  {
+   "q": "Một bệnh nhân đến khám vì tăng sắc tố dạng đốm nâu vùng má sau tiếp xúc ánh nắng nhiều năm. Bác sĩ kê một công thức bôi làm sáng da phối hợp. Cơ chế tác dụng chính của kojic acid và arbutin trong công thức này là gì?",
+   "o": [
+    "Phá hủy trực tiếp toàn bộ tế bào hắc tố melanocyte ở lớp đáy",
+    "Ức chế hoạt tính enzym tyrosinase trong quá trình tổng hợp melanin",
+    "Tẩy sạch hoàn toàn lớp sừng biểu bì sâu bằng phản ứng đông vón protein",
+    "Kích thích tăng sinh sắc tố pheomelanin màu sáng ở biểu bì"
+   ],
+   "a": 1,
+   "e": "Kojic acid và arbutin là các chất làm sáng da tác động qua cơ chế ức chế cạnh tranh với enzym tyrosinase, ngăn chặn bước chuyển đổi tyrosine thành dopaquinone."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "153.6",
+   "img": "c153/153.6.jpg",
+   "kind": "dauhieu",
+   "q": "Bệnh nhân nữ xuất hiện tình trạng đổi màu vàng trên các bản móng tay sau khi dùng mỹ phẩm kéo dài. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Nhiễm nấm móng do nấm men Candida",
+    "Móng ố vàng do sắc tố sơn móng tay màu đậm",
+    "Vảy nến thể móng có giọt dầu",
+    "Bệnh móng trắng từng phần do chấn thương"
+   ],
+   "a": 1,
+   "e": "Hình 153.6 cho thấy móng bị ố vàng do sơn móng tay màu đỏ và cam đậm (yellow nail staining). Tình trạng nhuộm màu này phổ biến và có tính chất lành tính, hồi phục sau khi ngừng sơn.",
+   "cap": "Hình 153.6: Móng bị ố vàng do sơn móng tay màu đỏ và cam đậm (Yellow nail staining due to wearing deeply pigmented red and orange nail polishes).",
+   "cap_en": "Yellow nail staining due to wearing deeply pigmented red and orange nail polishes; common and reversible."
+  },
+  {
+   "id": "153.7",
+   "img": "c153/153.7.jpg",
+   "kind": "dauhieu",
+   "q": "Bản móng tự nhiên ở vùng trung tâm bị nứt tách, mỏng dẹt và loạn dưỡng sau thời gian dài làm đẹp móng. Nguyên nhân thường gặp nhất là gì?",
+   "o": [
+    "Loạn dưỡng móng do mang móng giả kéo dài",
+    "U cuộn mạch dưới giường móng",
+    "Liken phẳng thể móng ăn mòn",
+    "Nhiễm trùng vi khuẩn gram âm mạn tính"
+   ],
+   "a": 0,
+   "e": "Hình 153.7 thể hiện loạn dưỡng móng vùng trung tâm móng do mang móng giả (nail prosthesis) liên tục 2-4 tháng, làm bản móng bị mỏng giòn và biến dạng.",
+   "cap": "Hình 153.7: Loạn dưỡng móng vùng trung tâm móng do mang móng giả (Onychodystrophy of the central nail due to wearing a nail prosthesis).",
+   "cap_en": "Onychodystrophy of the central nail due to wearing a nail prosthesis."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

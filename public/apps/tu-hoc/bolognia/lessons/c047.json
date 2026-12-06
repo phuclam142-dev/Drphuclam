@@ -1,0 +1,297 @@
+{
+ "ch": 47,
+ "section": 8,
+ "title_vi": "Bệnh thoái hóa dạng bột",
+ "title_en": "Amyloidosis",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Trình bày cấu trúc hóa học, tính chất vật lý và phương pháp nhuộm phát hiện chất thoái hóa dạng bột (amyloid)",
+  "Phân biệt ba thể lâm sàng chính của thoái hóa dạng bột nguyên phát ở da (thể đốm, thể lichen, thể nốt)",
+  "Nhận biết nguồn gốc protein tiền chất khác nhau giữa thể da nông (keratin) và thể nốt/hệ thống (chuỗi nhẹ globulin miễn dịch)",
+  "Chẩn đoán các biểu hiện da và niêm mạc đặc trưng của thoái hóa dạng bột hệ thống nguyên phát (AL amyloidosis)",
+  "Nắm vững các bước thăm dò chẩn đoán và nguyên tắc điều trị thoái hóa dạng bột tiên phát và thứ phát"
+ ],
+ "read": [
+  {
+   "t": "Cấu trúc vi thể và đặc tính nhuộm của amyloid (Histologic criteria and structure)"
+  },
+  {
+   "t": "Phân loại thoái hóa dạng bột theo lâm sàng và hóa học (Classification of amyloidosis)"
+  },
+  {
+   "t": "Thoái hóa dạng bột nguyên phát ở da: thể đốm và lichen (Macular and lichen amyloidosis)"
+  },
+  {
+   "t": "Thoái hóa dạng bột thể nốt ở da (Nodular amyloidosis)"
+  },
+  {
+   "t": "Thoái hóa dạng bột hệ thống nguyên phát (Primary systemic AL amyloidosis)"
+  },
+  {
+   "t": "Thoái hóa dạng bột hệ thống thứ phát (Secondary systemic AA amyloidosis)"
+  },
+  {
+   "t": "Các thể thoái hóa dạng bột di truyền (Hereditary forms of amyloidosis)"
+  },
+  {
+   "t": "Tiếp cận chẩn đoán và điều trị (Diagnosis and treatment of amyloidosis)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Cấu trúc không gian đặc trưng của tất cả các loại sợi amyloid trên nhiễu xạ tia X là gì?",
+   "a": "Cấu trúc phiến gấp beta bắt chéo (cross-beta-pleated sheet), chịu trách nhiệm cho hiện tượng lưỡng chiết màu xanh táo khi nhuộm đỏ Congo."
+  },
+  {
+   "q": "Đặc điểm hình thái siêu vi của sợi thoái hóa dạng bột trên kính hiển vi điện tử là gì?",
+   "a": "Các sợi mảnh thẳng, không phân nhánh, đường kính từ 7 đến 10 nm."
+  },
+  {
+   "q": "Thoái hóa dạng bột thể đốm (macular amyloidosis) và thể lichen (lichen amyloidosis) có nguồn gốc protein tiền chất từ đâu?",
+   "a": "Từ các tế bào sừng (keratinocyte-derived), cụ thể là các tonofilament của tế bào đáy thoái hóa dạng sợi (Aker)."
+  },
+  {
+   "q": "Protein tiền chất trong thoái hóa dạng bột thể nốt (nodular amyloidosis) là gì và khác gì so với thể đốm/lichen?",
+   "a": "Là chuỗi nhẹ globulin miễn dịch (AL) do tương bào tại chỗ sản xuất, lắng đọng lan tỏa khắp trung bì, mô mỡ và mạch máu."
+  },
+  {
+   "q": "Bệnh nhân thoái hóa dạng bột thể nốt tiên phát ở da có nguy cơ tiến triển thành bệnh hệ thống khoảng bao nhiêu?",
+   "a": "Khoảng 7% (thấp hơn nhiều so với ước tính 50% trước đây), nhưng vẫn cần theo dõi lâu dài."
+  },
+  {
+   "q": "Triệu chứng lâm sàng điển hình của thoái hóa dạng bột thể đốm (macular amyloidosis) là gì?",
+   "a": "Dát tăng sắc tố có hình ảnh dạng gợn sóng (rippled pattern) hoặc hợp lưu, ngứa, vị trí thường gặp nhất là vùng lưng trên liên bả vai."
+  },
+  {
+   "q": "Tổn thương da và vị trí ưu thế của thoái hóa dạng bột thể lichen (lichen amyloidosis) là gì?",
+   "a": "Các sẩn chắc tăng sắc tố, bề mặt dày sừng xếp thành hàng hoặc dạng gợn sóng, thường xuất hiện ở mặt duỗi cẳng chân (vùng trước xương chày)."
+  },
+  {
+   "q": "Hai dấu hiệu kinh điển kết hợp gợi ý mạnh thoái hóa dạng bột hệ thống nguyên phát (AL amyloidosis) là gì?",
+   "a": "Lưỡi to (macroglossia với dấu ấn răng) kèm hội chứng ống cổ tay."
+  },
+  {
+   "q": "Dấu hiệu 'xuất huyết do véo' (pinch purpura) và xuất huyết quanh mắt trong AL amyloidosis xuất hiện do cơ chế nào?",
+   "a": "Lắng đọng amyloid làm tăng tính mong manh của thành mạch máu nông, chỉ cần sang chấn nhẹ là vỡ mạch gây xuất huyết."
+  },
+  {
+   "q": "Phương pháp sinh thiết nào đơn giản, an toàn và có độ nhạy cao để sàng lọc thoái hóa dạng bột hệ thống nguyên phát khi không có tổn thương da đặc hiệu?",
+   "a": "Hút chọc sinh thiết mô mỡ dưới da thành bụng (độ nhạy 80-90%), an toàn hơn nhiều so với sinh thiết trực tràng."
+  },
+  {
+   "q": "Thoái hóa dạng bột hệ thống thứ phát (AA amyloidosis) có protein tiền chất là gì và thường xảy ra trong bối cảnh nào?",
+   "a": "Protein tiền chất là serum amyloid A (SAA) do gan tổng hợp trong các bệnh viêm mạn tính (như viêm khớp dạng thấp) hoặc nhiễm trùng mạn tính."
+  },
+  {
+   "q": "Tổn thương thoái hóa dạng bột ở da có thể xuất hiện sớm ở bệnh nhân mắc hội chứng ung thư nội tiết nào?",
+   "a": "Hội chứng đa u tân sinh nội tiết týp 2A (MEN 2A hoặc Sipple), liên quan đến đột biến codon 634 của gen RET."
+  },
+  {
+   "q": "Bệnh thoái hóa dạng bột thể gia đình kiểu Phần Lan (Finnish type) do đột biến gen nào và có tam chứng lâm sàng gì?",
+   "a": "Đột biến gen gelsolin, biểu hiện tam chứng loạn dưỡng giác mạc dạng lưới, bệnh lý dây thần kinh sọ và da lỏng lẻo dễ vỡ."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Dưới ánh sáng phân cực sau khi nhuộm đỏ Congo, lắng đọng amyloid biểu hiện hiện tượng quang học nào sau đây?",
+   "o": [
+    "Hiện tượng lưỡng chiết màu xanh táo đặc trưng",
+    "Phát huỳnh quang màu vàng cam rực rỡ",
+    "Mất hoàn toàn tính chất cản quang và trong suốt",
+    "Chuyển sang màu đỏ thẫm không thay đổi hướng"
+   ],
+   "a": 0,
+   "e": "Nhuộm kiềm đỏ Congo dưới ánh sáng phân cực cho hiện tượng lưỡng chiết màu xanh táo (apple-green birefringence), đặc trưng của cấu trúc phiến gấp beta chéo."
+  },
+  {
+   "q": "Lắng đọng chất dạng bột trong thoái hóa dạng bột thể đốm và thể lichen có nguồn gốc bắt nguồn từ đâu?",
+   "o": [
+    "Chuỗi nhẹ tự do của globulin miễn dịch lưu hành",
+    "Tế bào sừng thượng bì thoái hóa dạng sợi",
+    "Protein tiền chất SAA được tiết ra từ mô gan",
+    "Lắng đọng phức hợp miễn dịch collagen týp VII"
+   ],
+   "a": 1,
+   "e": "Amyloid trong thể đốm và thể lichen có nguồn gốc từ keratin của tế bào sừng (Aker), do thoái hóa sợi tonofilament của tế bào đáy lọt vào trung bì nhú."
+  },
+  {
+   "q": "Vị trí lắng đọng của chất amyloid trong thoái hóa dạng bột thể lichen trên lát cắt mô bệnh học là ở đâu?",
+   "o": [
+    "Bao quanh các mạch máu lớn ở ranh giới bì - mỡ",
+    "Lan tỏa toàn bộ bè sợi collagen ở trung bì lưới sâu",
+    "Giới hạn chủ yếu bên trong các nhú trung bì nông",
+    "Lắng đọng dọc màng bao biểu mô của tuyến bã nhờn"
+   ],
+   "a": 2,
+   "e": "Trong thể lichen và thể đốm, lắng đọng amyloid chỉ giới hạn ở trung bì nhú, làm giãn rộng nhú bì và đẩy bè mào thượng bì sang hai bên."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân thoái hóa dạng bột hệ thống nguyên phát (AL amyloidosis) có biểu hiện tổn thương da - niêm mạc là bao nhiêu?",
+   "o": [
+    "Dưới 5% tổng số trường hợp",
+    "Khoảng 10-15% tổng số trường hợp",
+    "Khoảng 70-80% tổng số trường hợp",
+    "Khoảng 30-40% tổng số trường hợp"
+   ],
+   "a": 3,
+   "e": "Khoảng 30-40% bệnh nhân AL amyloidosis có tổn thương da hoặc niêm mạc, như sẩn mảng sáp, xuất huyết quanh mắt, lưỡi to."
+  },
+  {
+   "q": "Xét nghiệm ban đầu nào có giá trị cao, ít xâm lấn để tìm lắng đọng amyloid khi nghi ngờ AL amyloidosis mà không có tổn thương da?",
+   "o": [
+    "Chọc hút mô mỡ dưới da thành bụng nhuộm đỏ Congo",
+    "Sinh thiết xuyên thành đại tràng qua ngả nội soi",
+    "Sinh thiết toàn phần vùng da niêm mạc môi dưới",
+    "Sinh thiết mở cơ tim qua đường mở ngực tối thiểu"
+   ],
+   "a": 0,
+   "e": "Hút chọc sinh thiết mỡ dưới da thành bụng có độ nhạy 80-90%, an toàn, ít nguy cơ chảy máu hơn sinh thiết trực tràng."
+  },
+  {
+   "q": "Biểu hiện nào sau đây trên lâm sàng là đặc trưng nhất của thoái hóa dạng bột thể đốm (macular amyloidosis)?",
+   "o": [
+    "Dát tăng sắc tố dạng gợn sóng ở vùng lưng trên",
+    "Bóng nước căng xuất huyết ở hai cẳng chân đối xứng",
+    "Nốt màu vàng sáp có loét trung tâm ở mặt duỗi khớp",
+    "Mảng sừng hóa hình đa giác màu tím ở vùng cổ tay"
+   ],
+   "a": 1,
+   "e": "Dát tăng sắc tố dạng gợn sóng (rippled pattern) ở vùng lưng trên (liên bả vai) là đặc điểm kinh điển của macular amyloidosis."
+  },
+  {
+   "q": "Khác biệt cơ bản giữa thoái hóa dạng bột thể nốt (nodular) và thể đốm/lichen ở da là gì?",
+   "o": [
+    "Thể nốt không bao giờ tái phát sau khi cắt bỏ",
+    "Thể nốt có protein tiền chất bắt nguồn từ keratin",
+    "Thể nốt do lắng đọng chuỗi nhẹ globulin miễn dịch",
+    "Thể nốt chỉ xảy ra ở trẻ sơ sinh và trẻ nhỏ dưới 2 tuổi"
+   ],
+   "a": 2,
+   "e": "Khác với thể đốm và lichen (keratinocyte-derived), amyloid trong thể nốt là chuỗi nhẹ globulin miễn dịch do dòng tương bào tại chỗ tiết ra."
+  },
+  {
+   "q": "Protein amyloid lắng đọng trong bệnh thoái hóa dạng bột hệ thống thứ phát (AA) có đặc tính nào sau đây?",
+   "o": [
+    "Bắt nguồn từ sự đột biến cấu trúc gen transthyretin",
+    "Không bị biến tính bởi dung dịch thuốc tím kali pemanganat",
+    "Có nguồn gốc từ chuỗi nhẹ đơn dòng của tương bào tủy xương",
+    "Mất ái lực với nhuộm đỏ Congo sau xử lý thuốc tím pemanganat"
+   ],
+   "a": 3,
+   "e": "AA amyloid mất ái lực bắt màu đỏ Congo sau khi tiếp xúc với kali pemanganat (potassium permanganate), trong khi AL amyloid vẫn giữ nguyên ái lực."
+  },
+  {
+   "q": "Bệnh thoái hóa dạng bột gia đình đa dây thần kinh (FAP) thường do đột biến ở gen mã hóa phân tử nào?",
+   "o": [
+    "Transthyretin (ATTR) trên cánh dài nhiễm sắc thể 18",
+    "Gelsolin dẫn đến thoái hóa giác mạc dạng mạng lưới",
+    "Cystatin C gây bệnh mạch máu não amyloid xuất huyết",
+    "Calcitonin liên quan đến ung thư tuyến giáp thể tủy"
+   ],
+   "a": 0,
+   "e": "Familial amyloid polyneuropathy (FAP) chủ yếu do đột biến gen transthyretin (ATTR), gây bệnh thần kinh cảm giác vận động và tự chủ."
+  },
+  {
+   "q": "Biểu hiện thoái hóa dạng bột dạng lichen ở vùng lưng trên xuất hiện từ lúc nhỏ có thể liên quan đột biến gen nào trong hội chứng Sipple (MEN 2A)?",
+   "o": [
+    "Đột biến gen PTEN tại nhiễm sắc thể số 10",
+    "Đột biến gen sinh ung RET ở vị trí codon 634",
+    "Đột biến gen NF1 trên nhiễm sắc thể số 17",
+    "Đột biến gen FLCN trên cánh ngắn nhiễm sắc thể 17"
+   ],
+   "a": 1,
+   "e": "Bệnh nhân hội chứng Sipple (MEN 2A) có lichen amyloidosis liên quan chặt chẽ với đột biến đặc hiệu tại codon 634 của gen sinh ung RET."
+  },
+  {
+   "q": "Triệu chứng lưỡi to (macroglossia) trong AL amyloidosis có thể gây ra dấu ấn đặc trưng nào?",
+   "o": [
+    "Mất hoàn toàn các gai chỉ và gai đài trên bề mặt",
+    "Các vết nứt sâu chạy ngang chia cắt thân lưỡi thành múi",
+    "Dấu ấn hình răng hằn rõ dọc theo bờ bên của lưỡi",
+    "Mảng bạch sản dày sừng không cạo tróc ở mặt dưới"
+   ],
+   "a": 2,
+   "e": "Macroglossia do thâm nhiễm amyloid làm lưỡi to bè, ấn chặt vào cung răng tạo dấu ấn hình răng rất rõ ở bờ bên lưỡi."
+  },
+  {
+   "q": "Biện pháp ban đầu quan trọng nhất trong quản lý thoái hóa dạng bột thể đốm và thể lichen là gì?",
+   "o": [
+    "Cắt lọc ngoại khoa rộng kết hợp ghép da tự thân ngọn chi",
+    "Hóa trị liệu đường toàn thân bằng thuốc ức chế proteasome",
+    "Dùng thuốc kháng thể đơn dòng ức chế thụ thể interleukin-6",
+    "Kiểm soát ngứa và phá vỡ chu kỳ gãi chà xát mạn tính"
+   ],
+   "a": 3,
+   "e": "Chà xát và cọ xát mạn tính (dùng khăn, bàn chải nilon gãi) là yếu tố kích phát chính, do đó phá vỡ chu kỳ ngứa-gãi là nguyên tắc then chốt."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "47.2",
+   "img": "c047/47.2.jpg",
+   "kind": "gpb",
+   "q": "Lát cắt mô bệnh học nhuộm đỏ Congo quan sát dưới kính hiển vi phân cực (hình A) cho thấy đặc điểm quang học nào của chất amyloid?",
+   "o": [
+    "Hiện tượng lưỡng chiết màu xanh lục táo đặc trưng",
+    "Phát huỳnh quang màu vàng sáng đồng nhất",
+    "Mất màu hoàn toàn và trở nên trong suốt",
+    "Chuyển sang màu đỏ tươi không phụ thuộc góc quay"
+   ],
+   "a": 0,
+   "e": "Nhuộm đỏ Congo dưới ánh sáng phân cực cho hiện tượng lưỡng chiết màu xanh lục đặc trưng (apple-green birefringence) của các lắng đọng chất amyloid ở trung bì nhú.",
+   "cap": "Hình 47.2: Nhuộm đặc biệt phát hiện lắng đọng amyloid ở trung bì nhú trong lichen amyloidosis. A Nhuộm đỏ Congo cho lưỡng chiết xanh lục dưới ánh sáng phân cực. B Nhuộm Thioflavin T huỳnh quang sáng.",
+   "cap_en": "Fig. 47.2 Amyloid in lichenoid amyloidosis. A Congo red shows green birefringence. B Thioflavin T fluoresces brightly."
+  },
+  {
+   "id": "47.7",
+   "img": "c047/47.7.jpg",
+   "kind": "chandoan",
+   "q": "Nhiều sẩn sừng hóa tăng sắc tố, một số xếp thành hàng thẳng ở cẳng chân một bệnh nhân xơ cứng bì. Chẩn đoán tổn thương sẩn là gì?",
+   "o": [
+    "Lichen phẳng sùi phì đại cẳng chân",
+    "Thoái hóa dạng bột dạng lichen ở da",
+    "Sẩn cục ngứa mạn tính vùng ngọn chi",
+    "Lắng đọng calci hóa sẩn ở da"
+   ],
+   "a": 1,
+   "e": "Hình ảnh các sẩn tăng sắc tố gồ cao xếp thành hàng thẳng ở da chân là tổn thương của thoái hóa dạng bột thể lichen (lichen amyloidosis) nguyên phát ở da.",
+   "cap": "Hình 47.7: Thoái hóa dạng bột nguyên phát ở da ở một bệnh nhân mắc bệnh xơ cứng bì hệ thống. Nhiều sẩn chắc, một số xếp thành hàng thẳng.",
+   "cap_en": "Fig. 47.7 Primary cutaneous amyloidosis in a patient with systemic sclerosis. Note multiple papules, some in a linear array."
+  },
+  {
+   "id": "47.10",
+   "img": "c047/47.10.jpg",
+   "kind": "chandoan",
+   "q": "Ban xuất huyết màu tím kèm các mảng màu vàng nâu phân bố quanh hai hốc mắt. Bệnh cảnh hệ thống nào phù hợp nhất?",
+   "o": [
+    "Viêm da cơ có dấu hiệu tím quanh mắt",
+    "Xuất huyết giảm tiểu cầu miễn dịch",
+    "Thoái hóa dạng bột hệ thống nguyên phát",
+    "Viêm mạch hoại tử do lắng đọng IgA"
+   ],
+   "a": 2,
+   "e": "Ban xuất huyết quanh mắt (raccoon eyes / pinch purpura) phối hợp các mảng thâm nhiễm màu vàng nâu như sáp là biểu hiện kinh điển của thoái hóa dạng bột hệ thống nguyên phát (AL amyloidosis).",
+   "cap": "Hình 47.10: Thoái hóa dạng bột hệ thống nguyên phát. Ban xuất huyết và các mảng màu vàng-nâu phân bố quanh ổ mắt.",
+   "cap_en": "Fig. 47.10 Primary systemic amyloidosis. Purpura and yellow-brown plaques in a periorbital distribution."
+  },
+  {
+   "id": "47.13",
+   "img": "c047/47.13.jpg",
+   "kind": "gpb",
+   "q": "Mô bệnh học da cho thấy chất lắng đọng vô định hình ái toan quanh thành mạch máu nông. Bệnh lý nào phù hợp nhất?",
+   "o": [
+    "Thoái hóa dạng bột thể đốm ở da",
+    "Viêm mao mạch hoại tử dị ứng da",
+    "Lichen amyloidosis thể sẩn ngọn chi",
+    "Thoái hóa dạng bột hệ thống nguyên phát"
+   ],
+   "a": 3,
+   "e": "Trong AL amyloidosis hệ thống, chất dạng bột lắng đọng rõ rệt quanh thành mạch máu trung bì (perivascular amyloid deposits), làm mạch máu dễ vỡ gây xuất huyết.",
+   "cap": "Hình 47.13: Thoái hóa dạng bột hệ thống nguyên phát – đặc điểm mô bệnh học. Các lắng đọng chất dạng bột ở vị trí quanh thành mạch máu.",
+   "cap_en": "Fig. 47.13 Primary systemic amyloidosis - histologic features. Amyloid deposits are seen in a perivascular location."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

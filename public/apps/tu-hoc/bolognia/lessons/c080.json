@@ -1,0 +1,318 @@
+{
+ "ch": 80,
+ "section": 12,
+ "title_vi": "Vi-rút Herpes ở người",
+ "title_en": "Human Herpesviruses",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân loại 8 loại vi-rút herpes ở người (HHV-1 đến HHV-8) theo ba phân họ alpha, beta và gamma cùng đặc điểm gây bệnh.",
+  "Mô tả bệnh sinh, biểu hiện lâm sàng kinh điển và không điển hình của nhiễm HSV-1, HSV-2 và VZV trên cơ địa bình thường cũng như suy giảm miễn dịch.",
+  "Nhận biết các hội chứng lâm sàng da và niêm mạc do EBV, CMV, HHV-6, HHV-7 và HHV-8 (bao gồm bệnh sùi dạng lông ở miệng, hội chứng blueberry muffin và sarcoma Kaposi).",
+  "Nắm vững các phương pháp chẩn đoán xác định từ tế bào học Tzanck, kháng thể huỳnh quang trực tiếp (DFA) đến phản ứng chuỗi polymerase (PCR) và mô bệnh học.",
+  "Chỉ định liệu pháp kháng vi-rút phù hợp cho HSV, VZV, CMV và chiến lược xử trí các chủng đề kháng acyclovir."
+ ],
+ "read": [
+  {
+   "t": "Tổng quan và phân loại Human Herpesviruses (Overview and classification)"
+  },
+  {
+   "t": "Vi-rút Herpes simplex HSV-1 và HSV-2 (Herpes simplex viruses)"
+  },
+  {
+   "t": "Vi-rút Varicella-Zoster HHV-3 (Varicella–zoster virus)"
+  },
+  {
+   "t": "Vi-rút Epstein-Barr HHV-4 (Epstein–Barr virus)"
+  },
+  {
+   "t": "Cytomegalovirus HHV-5 (Cytomegalovirus)"
+  },
+  {
+   "t": "Human Herpesvirus chủng 6 và 7 (HHV-6 and HHV-7)"
+  },
+  {
+   "t": "Human Herpesvirus chủng 8 và Sarcoma Kaposi (HHV-8 and Kaposi sarcoma)"
+  },
+  {
+   "t": "Điều trị và phòng ngừa bệnh do Herpesvirus (Treatment and prevention)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Tám loại herpesvirus ở người được phân loại vào các phân họ nào?",
+   "a": "Phân họ Alphaherpesvirinae gồm HSV-1, HSV-2, VZV; Betaherpesvirinae gồm CMV, HHV-6, HHV-7; Gammaherpesvirinae gồm EBV và HHV-8."
+  },
+  {
+   "q": "Chu trình sinh bệnh học chung của tất cả các vi-rút herpes ở người diễn ra như thế nào?",
+   "a": "Tuân theo chuỗi ba giai đoạn nối tiếp: nhiễm trùng nguyên phát (primary infection), tiềm tàng (latency) và tái hoạt động (reactivation)."
+  },
+  {
+   "q": "Xét nghiệm Tzanck smear tìm thấy đặc điểm tế bào học nào trong nhiễm HSV và VZV?",
+   "a": "Tế bào biểu mô khổng lồ đa nhân (multinucleated giant cells) và thoái hóa phồng bóng (ballooning degeneration), nhưng không phân biệt được HSV-1, HSV-2 hay VZV."
+  },
+  {
+   "q": "Xét nghiệm nhanh nào giúp phân biệt được giữa HSV và VZV trong bệnh phẩm mụn nước?",
+   "a": "Xét nghiệm kháng thể huỳnh quang trực tiếp (direct fluorescent antibody - DFA) sử dụng kháng thể gắn huỳnh quang đặc hiệu kháng nguyên."
+  },
+  {
+   "q": "Thuốc nào được FDA phê duyệt duy nhất cho điều trị nhiễm trùng HSV đề kháng acyclovir?",
+   "a": "Foscarnet đường tĩnh mạch (liều 40 mg/kg mỗi 8-12 giờ trong 2-3 tuần), cơ chế ức chế chọn lọc DNA polymerase của vi-rút."
+  },
+  {
+   "q": "Thuốc kháng vi-rút tại chỗ nào được CDC ủng hộ điều trị thay thế cho HSV kháng acyclovir dù chưa được FDA phê duyệt?",
+   "a": "Cidofovir dạng bôi (kem hoặc gel 1%) bôi một lần mỗi ngày trong 2-3 tuần."
+  },
+  {
+   "q": "Biến chứng Ramsay Hunt syndrome trong zona thần kinh bao gồm những dấu hiệu lâm sàng nào?",
+   "a": "Liệt dây thần kinh mặt ngoại biên kết hợp mụn nước ở ống tai ngoài, vành tai và/hoặc mất vị giác ở 2/3 trước lưỡi."
+  },
+  {
+   "q": "Dấu hiệu Hutchinson trong bệnh zona mắt (herpes zoster ophthalmicus) có ý nghĩa gì?",
+   "a": "Mụn nước ở đỉnh hoặc cánh mũi (thương tổn nhánh mũi mi của dây V1), cảnh báo nguy cơ cao biến chứng viêm giác mạc và hoại tử võng mạc."
+  },
+  {
+   "q": "Phát ban dạng dát sẩn sau khi uống kháng sinh aminopenicillin (ampicillin/amoxicillin) là đặc trưng của nhiễm vi-rút nào?",
+   "a": "Nhiễm vi-rút Epstein-Barr (EBV) trong bệnh lý tăng bạch cầu đơn nhân nhiễm trùng (infectious mononucleosis)."
+  },
+  {
+   "q": "Tổn thương da 'blueberry muffin' ở trẻ sơ sinh phản ánh hiện tượng gì trong hội chứng TORCH do CMV?",
+   "a": "Các sẩn cục màu tím thẫm do sinh máu ngoài tủy tại lớp trung bì (dermal erythropoiesis/hematopoiesis)."
+  },
+  {
+   "q": "Thời điểm xuất hiện phát ban kinh điển trong bệnh ban đào đột phát (exanthem subitum/roseola infantum do HHV-6) là khi nào?",
+   "a": "Các dát sẩn màu hồng xuất hiện ở thân mình và cổ ngay khi trẻ hạ sốt đột ngột (defervescence) sau 3-5 ngày sốt cao liên tục."
+  },
+  {
+   "q": "Đốm Nagayama (Nagayama spots) gặp trong nhiễm trùng nào và xuất hiện ở vị trí nào?",
+   "a": "Gặp trong ban đào đột phát do HHV-6, biểu hiện bằng các sẩn màu đỏ hồng ở vòm khẩu cái mềm và lưỡi gà."
+  },
+  {
+   "q": "Bốn biến thể lâm sàng kinh điển của sarcoma Kaposi (KS do HHV-8) gồm những thể nào?",
+   "a": "Thể kinh điển (ở nam giới lớn tuổi Địa Trung Hải), thể dịch tễ/liên quan AIDS, thể lưu hành ở châu Phi và thể liên quan ghép tạng/ức chế miễn dịch."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một võ sĩ đấu vật 19 tuổi xuất hiện các mụn nước mọc thành chùm đau rát trên nền dát đỏ ở vùng cổ và góc hàm. Chẩn đoán lâm sàng phù hợp nhất là gì?",
+   "o": [
+    "Herpes gladiatorum (scrum pox)",
+    "Chốc bọng nước do tụ cầu vàng",
+    "Viêm nang lông do Malassezia",
+    "Bệnh zona thần kinh cổ C3-C4"
+   ],
+   "a": 0,
+   "e": "Herpes gladiatorum (còn gọi là scrum pox) là nhiễm HSV-1 lây truyền qua tiếp xúc da kề da trực tiếp ở các vận động viên thể thao đối kháng như đấu vật hoặc bóng bầu dục, hay gặp ở cổ và mặt."
+  },
+  {
+   "q": "Kháng thể huỳnh quang trực tiếp (DFA) có ưu điểm nổi bật nào so với phết tế bào Tzanck trong chẩn đoán ban mụn nước nghi do vi-rút?",
+   "o": [
+    "Độ nhạy và độ đặc hiệu cao hơn việc nuôi cấy tế bào truyền thống",
+    "Phân biệt chính xác giữa HSV-1, HSV-2 và vi-rút varicella-zoster",
+    "Chi phí rẻ hơn và có thể đọc ngay tại giường bệnh bằng kính thường",
+    "Có khả năng định lượng tải lượng vi-rút trong dịch tiết mụn nước"
+   ],
+   "a": 1,
+   "e": "Phết tế bào Tzanck chỉ thấy tế bào biểu mô khổng lồ đa nhân chung cho nhóm herpesvirinae mà không phân biệt được HSV và VZV; xét nghiệm DFA dùng kháng thể đặc hiệu gắn huỳnh quang giúp phân biệt chính xác HSV-1, HSV-2 và VZV."
+  },
+  {
+   "q": "Bệnh nhân nam 40 tuổi nhiễm HIV tiến triển có vết loét sâu quanh hậu môn kéo dài 6 tuần, nuôi cấy HSV-2 và phân lập chủng đột biến gen thymidine kinase. Phác đồ điều trị được FDA phê chuẩn đầu tay là gì?",
+   "o": [
+    "Chuyển sang valacyclovir uống liều cao phối hợp famciclovir",
+    "Cidofovir bôi tại chỗ 1% một lần mỗi ngày kết hợp thuốc uống",
+    "Foscarnet truyền tĩnh mạch 40 mg/kg mỗi 8-12 giờ trong 2-3 tuần",
+    "Ganciclovir tĩnh mạch kết hợp globulin miễn dịch đặc hiệu kháng thể"
+   ],
+   "a": 2,
+   "e": "Chủng HSV kháng acyclovir hầu hết do đột biến enzym thymidine kinase. Foscarnet ức chế trực tiếp DNA polymerase mà không cần thymidine kinase hoạt hóa, và là thuốc duy nhất được FDA phê chuẩn cho chỉ định này."
+  },
+  {
+   "q": "Bệnh nhân nam 65 tuổi biểu hiện đau rát dữ dội vùng trán và quanh mắt trái, kèm theo mụn nước mọc ở đỉnh và cánh mũi trái. Nguy cơ biến chứng nghiêm trọng nào cần được khám chuyên khoa mắt khẩn cấp?",
+   "o": [
+    "Hội chứng Ramsay Hunt và điếc tiếp nhận thần kinh",
+    "Liệt dây thần kinh vận nhãn ngoài số VI đơn độc",
+    "Viêm mống mắt thể mi và tắc nghẽn tĩnh mạch võng mạc",
+    "Viêm giác mạc và hoại tử võng mạc cấp tính do VZV"
+   ],
+   "a": 3,
+   "e": "Dấu hiệu Hutchinson (mụn nước ở chóp và cánh mũi) phản ánh thương tổn nhánh mũi mi của dây V1, có liên quan chặt chẽ đến thương tổn nội nhãn nghiêm trọng như viêm giác mạc và hoại tử võng mạc cấp tính."
+  },
+  {
+   "q": "Chỉ định dùng globulin miễn dịch kháng varicella-zoster (VariZIG) dự phòng sau phơi nhiễm thủy đậu cần được thực hiện tối ưu trong khung thời gian nào?",
+   "o": [
+    "Trong vòng 96 giờ sau khi tiếp xúc nguồn lây",
+    "Trong vòng 24 giờ ngay sau khi tiếp xúc mụn nước",
+    "Trong khoảng từ 5 đến 7 ngày sau khi phơi nhiễm",
+    "Bất cứ lúc nào trước khi có biểu hiện sốt xuất hiện"
+   ],
+   "a": 0,
+   "e": "VariZIG (125 U/10 kg, tối đa 625 U) được khuyến cáo dùng trong vòng 96 giờ sau phơi nhiễm cho người suy giảm miễn dịch, phụ nữ có thai chưa có kháng thể hoặc trẻ sơ sinh có mẹ mắc bệnh."
+  },
+  {
+   "q": "Một bé gái 16 tuổi sốt nhẹ, đau họng, nổi hạch cổ và được bác sĩ cho uống amoxicillin. Ba ngày sau toàn thân xuất hiện ban dạng dát sẩn màu đỏ đồng dạng ngứa nhiều. Bệnh lý nền thực sự nhiều khả năng nhất là gì?",
+   "o": [
+    "Dị ứng thuốc qua trung gian kháng thể IgE thực sự",
+    "Nhiễm khuẩn ban đỏ do Streptococcus nhóm A độc tố",
+    "Nhiễm Epstein-Barr virus gây tăng bạch cầu đơn nhân",
+    "Nhiễm trùng huyết do vi khuẩn não mô cầu Neisseria"
+   ],
+   "a": 2,
+   "e": "Phát ban dạng dát sẩn xuất hiện ở 90-100% bệnh nhân bị nhiễm trùng tăng bạch cầu đơn nhân (mononucleosis) do EBV khi dùng ampicillin hoặc amoxicillin, đây là phản ứng miễn dịch qua trung gian tế bào thoáng qua chứ không phải dị ứng penicillin vĩnh viễn."
+  },
+  {
+   "q": "Bệnh bạch sản dạng lông ở miệng (oral hairy leukoplakia) là tổn thương mảng trắng gờ nhẹ dạng nếp gấp ở bờ bên lưỡi liên quan trực tiếp đến sự nhân lên của vi-rút nào?",
+   "o": [
+    "Cytomegalovirus (HHV-5)",
+    "Human Herpesvirus 8 (HHV-8)",
+    "Epstein-Barr virus (EBV/HHV-4)",
+    "Herpes simplex virus týp 1 (HSV-1)"
+   ],
+   "a": 2,
+   "e": "Oral hairy leukoplakia thường gặp ở bệnh nhân HIV hoặc suy giảm miễn dịch nặng khác, do sự sao chép của Epstein-Barr virus (EBV/HHV-4) trong tế bào biểu mô gai của niêm mạc miệng."
+  },
+  {
+   "q": "Bé trai 8 tháng tuổi sốt cao 39.5°C liên tục 4 ngày nhưng vẫn tỉnh táo. Sang ngày thứ năm, sốt cắt đột ngột và xuất hiện ban dát sẩn màu hồng sáng tập trung ở thân mình và cổ. Tác nhân gây bệnh phổ biến nhất là gì?",
+   "o": [
+    "Enterovirus nhóm A gây hội chứng chân tay miệng",
+    "Vi-rút Rubella gây bệnh sởi Đức thời kỳ sơ sinh",
+    "Parvovirus B19 gây hội chứng má tát đặc trưng",
+    "Human herpesvirus 6 (HHV-6) gây ban đào đột phát"
+   ],
+   "a": 3,
+   "e": "Ban đào đột phát (exanthem subitum, roseola infantum) do HHV-6 gây ra, điển hình bởi sốt cao vài ngày rồi hết sốt đột ngột đồng thời phát ban dạng dát màu hồng ở thân mình và cổ."
+  },
+  {
+   "q": "Kháng nguyên nhân tiềm tàng LANA-1 (latent-associated nuclear antigen-1) được sử dụng trong nhuộm hóa mô miễn dịch để chẩn đoán xác định bệnh lý nào?",
+   "o": [
+    "Sarcoma Kaposi liên quan đến nhiễm HHV-8",
+    "Bạch sản sùi niêm mạc do vi-rút Epstein-Barr",
+    "U hạch lympho Hodgkin xâm lấn da nguyên phát",
+    "Tăng sinh hồng cầu trung bì bẩm sinh do vi-rút"
+   ],
+   "a": 0,
+   "e": "LANA-1 là kháng nguyên đặc hiệu nhân tế bào của HHV-8. Nhuộm hóa mô miễn dịch kháng LANA-1 biểu lộ dương tính hạt nhân trong các tế bào nội mô và tế bào hình thoi của sarcoma Kaposi."
+  },
+  {
+   "q": "Một bé sơ sinh 2 tuần tuổi xuất hiện chùm mụn nước rải rác trên đầu và thân mình. Mẹ bé có tiền sử mụn rộp sinh dục không triệu chứng. Thuốc điều trị kháng vi-rút chuẩn bắt buộc phải dùng ngay là gì?",
+   "o": [
+    "Valacyclovir đường uống theo cân nặng sơ sinh",
+    "Acyclovir truyền tĩnh mạch liều 60 mg/kg/ngày",
+    "Ganciclovir tĩnh mạch kết hợp cidofovir tại chỗ",
+    "Famciclovir dạng dung dịch uống nhỏ giọt chia đều"
+   ],
+   "a": 1,
+   "e": "Nhiễm HSV sơ sinh (neonatal herpes) là tình trạng cấp cứu nội khoa đe dọa tính mạng, bắt buộc phải điều trị bằng acyclovir truyền tĩnh mạch liều cao (60 mg/kg/ngày chia 3 lần, kéo dài 14-21 ngày)."
+  },
+  {
+   "q": "Thể tổn thương da mạn tính dạng sùi (chronic verrucous zoster) kháng acyclovir ở bệnh nhân nhiễm HIV thường biểu hiện dưới hình thái nào?",
+   "o": [
+    "Các mảng sùi tăng sừng hoặc nốt loét dai dẳng",
+    "Các bọng nước xuất huyết căng bóng trên thân mình",
+    "Dát tăng sắc tố thâm nhiễm không teo da cục bộ",
+    "Vết trợt nông dạng đồng xu viền bờ nham nhở rộng"
+   ],
+   "a": 0,
+   "e": "Ở bệnh nhân nhiễm HIV suy giảm miễn dịch nặng, tái hoạt VZV mạn tính có thể không tạo mụn nước điển hình mà biểu hiện thành các sẩn hoặc mảng sùi dày sừng (verrucous/hyperkeratotic plaques) tồn tại dai dẳng nhiều tháng."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "80.5",
+   "img": "c080/80.5.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhi có tiền sử viêm da cơ địa xuất hiện tổn thương trợt nông hình tròn ranh giới rõ, bờ đa cung lõm giữa như hình đột lỗ. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Chốc lây lan tỏa do tụ cầu",
+    "Eczema herpeticum do HSV",
+    "Viêm da tiếp xúc dị ứng trợt",
+    "Thủy đậu bội nhiễm vi khuẩn"
+   ],
+   "a": 1,
+   "e": "Eczema herpeticum (phát ban dạng thủy đậu Kaposi) biểu hiện bằng các vết trợt hình tròn lõm giữa nông đồng dạng 'đột lỗ' (punched-out erosions) trên nền da viêm da cơ địa từ trước.",
+   "cap": "Eczema herpeticum. Các vết trợt hình tròn lõm giữa đồng dạng với bờ hình vỏ sò ở trẻ nhũ nhi có tiền sử viêm da cơ địa mặt.",
+   "cap_en": "Fig. 80.5 Eczema herpeticum. Monomorphic punched-out erosions with scalloped borders in an infant."
+  },
+  {
+   "id": "80.17",
+   "img": "c080/80.17.jpg",
+   "kind": "lamsang",
+   "q": "Tổn thương sẩn sùi dày sừng phân bố theo khoanh da tồn tại dai dẳng ở bệnh nhân nhiễm HIV tiến triển như hình gợi ý thực thể nào?",
+   "o": [
+    "Herpes zoster sùi mạn tính",
+    "Sùi mào gà khổng lồ Buschke",
+    "Lao da dạng sùi thượng bì sâu",
+    "Ung thư biểu mô tế bào gai da"
+   ],
+   "a": 0,
+   "e": "Herpes zoster mạn tính dạng sùi (chronic verrucous zoster) là biểu hiện không điển hình của tái hoạt VZV ở bệnh nhân suy giảm miễn dịch nặng như nhiễm HIV, tổn thương sùi tăng sừng dai dẳng.",
+   "cap": "Zona dạng sùi mạn tính ở bệnh nhân nhiễm HIV.",
+   "cap_en": "Fig. 80.17 Chronic verrucous zoster in an HIV-infected patient."
+  },
+  {
+   "id": "80.23",
+   "img": "c080/80.23.jpg",
+   "kind": "giaiphaubenh",
+   "q": "Hình ảnh mô bệnh học từ bờ vết loét da cho thấy tế bào nội mô phì đại chứa thể vùi lớn ái kiềm trong nhân có quầng sáng bao quanh (mắt cú). Chẩn đoán vi-rút nào?",
+   "o": [
+    "Herpes simplex virus týp 2",
+    "Cytomegalovirus (CMV/HHV-5)",
+    "Human herpesvirus chủng 8",
+    "Epstein-Barr virus thể tiềm tàng"
+   ],
+   "a": 1,
+   "e": "Tế bào khổng lồ phì đại (cytomegaly) chứa thể vùi nội nhân lớn ưa bazơ bao quanh bởi quầng sáng (hình mắt cú - owl's eye inclusion) trong tế bào nội mô mạch máu là dấu hiệu mô học điển hình của nhiễm CMV.",
+   "cap": "Mô bệnh học nhiễm cytomegalovirus (CMV). Các tế bào nội mô phì đại với thể vùi trong nhân nổi bật (các mũi tên) là điển hình của nhiễm CMV.",
+   "cap_en": "Fig. 80.23 CMV infection histology. Enlarged endothelial cells with prominent intranuclear inclusion."
+  },
+  {
+   "id": "80.24",
+   "img": "c080/80.24.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhi 9 tháng tuổi xuất hiện các dát và sẩn màu hồng đỏ ở thân mình và cổ ngay sau khi hết sốt cao kéo dài 5 ngày. Hình ảnh lâm sàng này đặc trưng cho bệnh gì?",
+   "o": [
+    "Ban đỏ nhiễm khuẩn do Parvo",
+    "Sởi thể không điển hình sớm",
+    "Ban đào đột phát (HHV-6)",
+    "Hội chứng Kawasaki giai đoạn cấp"
+   ],
+   "a": 2,
+   "e": "Ban đào đột phát (exanthem subitum/roseola infantum) do HHV-6 biểu hiện bằng các dát sẩn nhỏ màu hồng đỏ mọc ở thân mình và cổ xuất hiện ngay khi hạ sốt đột ngột sau đợt sốt cao 3-5 ngày.",
+   "cap": "Ban đào đột phát (roseola infantum). Các dát và sẩn nhỏ màu hồng đỏ phát triển trên thân mình và cổ của bé trai 9 tháng tuổi này trong thời gian hạ sốt sau một cơn sốt cao kéo dài 5 ngày.",
+   "cap_en": "Fig. 80.24 Exanthem subitum. Small pink-red macules and papules on the trunk and neck."
+  },
+  {
+   "id": "80.25",
+   "img": "c080/80.25.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân nam cao tuổi người gốc Địa Trung Hải có các cục và mảng màu đỏ tím đóng vảy tiết xuất huyết ở cổ chân và bàn chân. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Viêm da ứ trệ có loét trợt",
+    "U hắc tố ác tính thể nốt lan",
+    "Sarcoma Kaposi thể kinh điển",
+    "U mạch dạng anh đào kết cụm"
+   ],
+   "a": 2,
+   "e": "Sarcoma Kaposi thể kinh điển (classic Kaposi sarcoma) liên quan HHV-8 điển hình xuất hiện ở cẳng chân và bàn chân nam giới lớn tuổi vùng Địa Trung Hải với các mảng hoặc cục màu đỏ tím tiến triển chậm.",
+   "cap": "Sarcoma Kaposi kinh điển. Nhiều nốt màu đỏ tím có vảy tiết xuất huyết và mảng ở cổ chân và bàn chân.",
+   "cap_en": "Fig. 80.25 Classic Kaposi sarcoma. Multiple red-violet nodules and plaques on ankle and foot."
+  },
+  {
+   "id": "80.26",
+   "img": "c080/80.26.jpg",
+   "kind": "giaiphaubenh",
+   "q": "Nhuộm hóa mô miễn dịch dương tính với kháng nguyên nhân tiềm tàng LANA-1 trong tiêu bản sinh thiết tổn thương mạch máu da giúp xác định bệnh lý nào?",
+   "o": [
+    "Sarcoma Kaposi (HHV-8)",
+    "U tế bào nội mô mạch máu ác",
+    "U hạt nhiễm khuẩn sinh mạch",
+    "Bệnh tích tụ tế bào bón da"
+   ],
+   "a": 0,
+   "e": "Nhuộm hóa mô miễn dịch với kháng thể kháng kháng nguyên nhân tiềm tàng LANA-1 (LNA-1) chứng minh sự hiện diện của HHV-8 trong nhân tế bào khối u sarcoma Kaposi.",
+   "cap": "Sarcoma Kaposi. Nhuộm hóa mô miễn dịch sử dụng kháng thể kháng kháng nguyên nhân tiềm tàng (LNA-1) chứng minh sự hiện diện của HHV-8.",
+   "cap_en": "Fig. 80.26 Kaposi sarcoma. Immunohistochemical staining against HHV-8 latent nuclear antigen."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

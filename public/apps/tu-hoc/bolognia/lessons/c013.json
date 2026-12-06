@@ -1,0 +1,338 @@
+{
+ "ch": 13,
+ "section": 3,
+ "title_vi": "Các phát ban dạng chàm khác",
+ "title_en": "Other Eczematous Eruptions",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt viêm da tiết bã ở trẻ nhũ nhi và người lớn, và nhận ra khi nào cần nghĩ đến HIV",
+  "Nhận biết viêm da khô (chàm khô da) và viêm da ứ trệ theo vị trí, giai đoạn và cơ chế",
+  "Hiểu cơ chế và vị trí của viêm da lan tỏa thứ phát (tự mẫn cảm) và chàm đồng xu",
+  "Nhận diện chàm tổ đỉa, viêm da bàn chân thiếu niên, viêm da tã và viêm da nhiễm trùng HTLV-1",
+  "Chọn phương pháp điều trị phù hợp cho từng thể và biết các chẩn đoán phân biệt quan trọng"
+ ],
+ "read": [
+  {
+   "t": "Viêm da tiết bã (Seborrheic dermatitis)"
+  },
+  {
+   "t": "Viêm da khô (Asteatotic eczema)"
+  },
+  {
+   "t": "Viêm da ứ trệ (Stasis dermatitis)"
+  },
+  {
+   "t": "Viêm da lan tỏa do tự mẫn cảm (Disseminated eczema)"
+  },
+  {
+   "t": "Chàm đồng xu (Nummular dermatitis)"
+  },
+  {
+   "t": "Vảy phấn trắng (Pityriasis alba)"
+  },
+  {
+   "t": "Viêm da nhiễm trùng liên quan HTLV-1 (Infective dermatitis)"
+  },
+  {
+   "t": "Chàm tổ đỉa (Dyshidrotic eczema)"
+  },
+  {
+   "t": "Viêm da bàn chân thiếu niên (Juvenile plantar dermatosis)"
+  },
+  {
+   "t": "Viêm da tã (Diaper dermatitis)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Viêm da tiết bã ở trẻ nhũ nhi khác viêm da cơ địa ở điểm nào?",
+   "a": "Khởi phát sớm (khoảng một tuần sau sinh), ít ngứa, trẻ bú tốt và ít quấy khóc; viêm da cơ địa thì ngứa nhiều, trẻ bứt rứt và mất ngủ."
+  },
+  {
+   "q": "Malassezia furfur có vai trò gì trong viêm da tiết bã?",
+   "a": "Là nấm men thường trú trên da, phân lập được từ tổn thương; số lượng nấm không tỉ lệ đơn giản với mức độ bệnh, và giảm theo đáp ứng với thuốc kháng nấm."
+  },
+  {
+   "q": "Vì sao lượng bã nhờn nhiều không phải là yếu tố quyết định trong viêm da tiết bã?",
+   "a": "Người tiết bã nhiều thường không bị bệnh, còn người tiết bã bình thường vẫn có thể bị; thành phần lipid bề mặt da (triglycerid và cholesterol tăng, squalen và acid béo tự do giảm) được cho là quan trọng hơn."
+  },
+  {
+   "q": "Khi nào viêm da tiết bã người lớn cần gợi ý nhiễm HIV?",
+   "a": "Khi tổn thương rộng, nặng và kháng trị với điều trị tại chỗ; ngoài ra viêm da tiết bã còn thường gặp ở người bị Parkinson hoặc rối loạn khí sắc."
+  },
+  {
+   "q": "Điều trị nền tảng viêm da tiết bã người lớn gồm những gì?",
+   "a": "Azole tại chỗ (ketoconazole dạng kem hoặc dầu gội) là lựa chọn chính với tỉ lệ đáp ứng 75–90%; vì bệnh dễ tái phát nên cần điều trị lặp lại theo chu kỳ vài tuần, kết hợp corticosteroid liều thấp và emollient giai đoạn đầu."
+  },
+  {
+   "q": "Chàm khô da (eczema craquelé) khác khô da đơn thuần ở điểm nào?",
+   "a": "Da khô đơn thuần không có viêm rõ; khi nặng hơn thì xuất hiện mạng lưới vết nứt nông hình 'lòng sông khô', đỏ nhạt, có thể rỉ dịch, đóng vảy và lichen hóa khi có kích ứng hoặc tiếp xúc dị ứng chồng lên."
+  },
+  {
+   "q": "Cơ chế nào làm lớp sừng của da lão hóa mất khả năng giữ ẩm?",
+   "a": "Không phải thiếu bã nhờn mà là rối loạn chức năng lớp sừng: giảm lipid gian bào, giảm yếu tố giữ ẩm tự nhiên (chứa urê và sản phẩm thoái hóa filaggrin), làm lớp sừng khô, mất đàn hồi và nứt."
+  },
+  {
+   "q": "Viêm da ứ trệ tiến triển qua các giai đoạn nào?",
+   "a": "Đầu tiên là phù ấn lõm ở mặt trong cẳng chân quanh mắt cá, nặng hơn buổi chiều; sau đó xơ cứng mô dưới da và cân mạc (lipodermatosclerosis) tạo viền cứng quanh cẳng chân; cuối cùng là viêm da chồng lên, lichen hóa và loét tĩnh mạch."
+  },
+  {
+   "q": "Vì sao viêm da ứ trệ thường kèm tiếp xúc dị ứng?",
+   "a": "Bệnh nhân ngứa và khô da nên tự bôi nhiều loại thuốc, kem và dược phẩm tại nhà; các chất hay gây mẫn cảm gồm kháng sinh bôi, lanolin, chất nhũ hóa, sát khuẩn iod, paraben, Peru balsam, hương liệu và corticosteroid bôi."
+  },
+  {
+   "q": "Viêm da lan tỏa thứ phát (autosensitization) có đặc điểm nào?",
+   "a": "Tổn thương xuất hiện xa vị trí tiếp xúc ban đầu, muộn hơn vài ngày đến vài tuần, phân bố đối xứng và ưu tiên các vị trí tương ứng như mặt duỗi chi, lòng bàn tay và lòng bàn chân."
+  },
+  {
+   "q": "Cơ chế hiện được chấp nhận của viêm da lan tỏa thứ phát là gì?",
+   "a": "Chưa hoàn toàn rõ, nhưng viêm ở da (dị ứng, kích ứng hoặc nhiễm trùng) làm hạ ngưỡng đáp ứng của vùng da xa, cùng với vai trò của tế bào T nhớ hoạt hóa; giả thuyết tự kháng thể do lan tỏa qua máu chưa được chứng minh."
+  },
+  {
+   "q": "Chàm đồng xu được điều trị bằng những lựa chọn nào?",
+   "a": "Corticosteroid bôi tại chỗ hiệu lực trung bình đến mạnh, tacrolimus hoặc pimecrolimus, emollient và hắc in; nhiều bệnh nhân cần quang trị liệu để khỏi tổn thương."
+  },
+  {
+   "q": "Viêm da nhiễm trùng liên quan HTLV-1 (infective dermatitis) có đặc điểm gì quan trọng?",
+   "a": "Gặp ở trẻ nhỏ và thiếu niên, chảy dịch và đóng vảy ở da đầu, nách, bẹn, tai và quanh mắt; đáp ứng nhanh với kháng sinh nhưng tái phát khi ngừng; chẩn đoán cần huyết thanh dương tính với HTLV-1 cùng các tiêu chí chính và phụ."
+  },
+  {
+   "q": "Chàm tổ đỉa khác biệt với rối loạn tuyến mồ hôi như thế nào?",
+   "a": "Mụn nước chắc, sâu dưới da ở lòng bàn tay, bên ngón tay và bàn chân; mụn nước hình thành do xốp bào trong biểu bì chứ không liên quan đến tuyến mồ hôi, dù tăng tiết mồ hôi có thể làm nặng thêm."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ở người lớn, viêm da tiết bã thường khu trú nhiều nhất ở vùng nào?",
+   "o": [
+    "Da đầu và mặt",
+    "Mặt duỗi cẳng tay",
+    "Lòng bàn tay và bàn chân",
+    "Đầu gối và khuỷu tay"
+   ],
+   "a": 0,
+   "e": "Viêm da tiết bã ưu tiên các vùng nhiều tuyến bã như da đầu, mặt, tai và ngực giữa; mặt duỗi chi, lòng bàn tay và bàn chân không phải vị trí điển hình."
+  },
+  {
+   "q": "Tác nhân nấm men nào được cho là có vai trò trong viêm da tiết bã?",
+   "o": [
+    "Candida albicans",
+    "Malassezia furfur",
+    "Trichophyton rubrum",
+    "Cryptococcus neoformans"
+   ],
+   "a": 1,
+   "e": "Malassezia furfur (Pityrosporum ovale) là nấm men thường trú liên quan trực tiếp đến viêm da tiết bã; các nấm còn lại không thuộc nhóm này."
+  },
+  {
+   "q": "Nam 38 tuổi bị viêm da tiết bã lan rộng, dai dẳng và kháng trị với điều trị tại chỗ. Cần cân nhắc thêm bệnh nào?",
+   "o": [
+    "Vảy nến thể mảng",
+    "Lupus da đĩa",
+    "Nhiễm HIV tiềm ẩn",
+    "Hội chứng Leiner"
+   ],
+   "a": 2,
+   "e": "Viêm da tiết bã nặng, lan rộng và kháng trị với điều trị tại chỗ là dấu hiệu da gợi ý nhiễm HIV; vảy nến thể mảng và lupus da đĩa không được sách nêu là dấu hiệu này, còn hội chứng Leiner là bệnh của trẻ nhũ nhi."
+  },
+  {
+   "q": "Đặc điểm hình ảnh nổi bật nhất của chàm khô da (eczema craquelé) là gì?",
+   "o": [
+    "Mụn nước sâu ở lòng bàn tay",
+    "Mảng sẩn có vảy bạc dày",
+    "Sẩn giả sùi quanh hậu môn",
+    "Mạng vết nứt nông trên nền da khô"
+   ],
+   "a": 3,
+   "e": "Chàm khô da có mạng vết nứt nông đan chéo trên nền da khô, đỏ nhạt, được ví như lòng sông khô; mảng vảy bạc dày gợi ý vảy nến."
+  },
+  {
+   "q": "Vị trí ưa thích của chàm khô da là?",
+   "o": [
+    "Cẳng chân, mạn sườn dưới và nách sau",
+    "Mặt, cổ và lòng bàn tay",
+    "Mí mắt và quanh miệng",
+    "Vùng bẹn và vùng mông"
+   ],
+   "a": 0,
+   "e": "Chàm khô da hay gặp ở mặt trước cẳng chân, mạn sườn dưới và đường nách sau; mặt, cổ và lòng bàn tay thường được chừa lại."
+  },
+  {
+   "q": "Yếu tố khởi phát ban đầu của viêm da ứ trệ là gì?",
+   "o": [
+    "Tăng acid uric máu",
+    "Tăng áp lực tĩnh mạch chi dưới",
+    "Thiếu hụt yếu tố đông máu",
+    "Tắc động mạch ngoại vi"
+   ],
+   "a": 1,
+   "e": "Tăng áp lực tĩnh mạch chi dưới, chủ yếu do suy van tĩnh mạch sâu, là nguyên nhân khởi đầu của viêm da ứ trệ; các lựa chọn còn lại không liên quan trực tiếp."
+  },
+  {
+   "q": "Bệnh nhân có loét tĩnh mạch, bên cạnh viêm da ứ trệ còn có tổn thương chàm ở mặt duỗi cẳng tay và đùi trước. Cơ chế nào giải thích tốt nhất?",
+   "o": [
+    "Nhiễm nấm lan tỏa",
+    "Vi khuẩn lan theo đường máu",
+    "Lan tỏa thứ phát do tự mẫn cảm",
+    "Ban đỏ đa dạng"
+   ],
+   "a": 2,
+   "e": "Đây là viêm da lan tỏa thứ phát (autosensitization), thường gặp khi có viêm da tiếp xúc dị ứng kèm viêm da ứ trệ; nhiễm nấm hay ban đỏ đa dạng không phải cơ chế này."
+  },
+  {
+   "q": "Vảy phấn trắng thường gặp nhất ở đâu?",
+   "o": [
+    "Má và mặt của trẻ em, thanh thiếu niên",
+    "Lòng bàn chân của người lớn",
+    "Da đầu và nếp bẹn",
+    "Ngực và bụng của người cao tuổi"
+   ],
+   "a": 0,
+   "e": "Vảy phấn trắng là giảm sắc tố mờ ở mặt trẻ em và thanh thiếu niên, rõ hơn ở da sẫm màu; các vị trí còn lại không phải vị trí điển hình."
+  },
+  {
+   "q": "Chàm đồng xu thường biểu hiện như thế nào?",
+   "o": [
+    "Mụn nước nhỏ dạng bột sago ở lòng bàn tay",
+    "Mảng vảy phấn trắng ở má trẻ em",
+    "Dát đỏ có viền vảy dạng cổ áo",
+    "Các mảng tròn 1–3 cm, ngứa rõ ở chi"
+   ],
+   "a": 3,
+   "e": "Chàm đồng xu là các mảng tròn, bờ rõ, kích thước khoảng 1–3 cm, chủ yếu ở chi và thường ngứa nhiều; mụn nước dạng sago gợi ý chàm tổ đỉa."
+  },
+  {
+   "q": "Chàm tổ đỉa thường khu trú ở vị trí nào?",
+   "o": [
+    "Mặt duỗi cẳng tay và khuỷu",
+    "Lòng bàn tay, bên ngón tay và bàn chân",
+    "Mặt trước cẳng chân",
+    "Nếp nách và nếp bẹn"
+   ],
+   "a": 1,
+   "e": "Chàm tổ đỉa đối xứng ở lòng bàn tay, hai bên ngón tay và ít hơn ở lòng và mu bàn chân; các vị trí còn lại không thuộc nhóm này."
+  },
+  {
+   "q": "Viêm da bàn chân thiếu niên (juvenile plantar dermatosis) thường gặp ở đối tượng nào?",
+   "o": [
+    "Người lớn có lớp sừng bàn chân dày",
+    "Thanh niên đi giày da kéo dài",
+    "Trẻ tiền dậy thì, thường có cơ địa dị ứng",
+    "Người cao tuổi có đái tháo đường"
+   ],
+   "a": 2,
+   "e": "Bệnh gặp ở trẻ tiền dậy thì từ khoảng 3 tuổi trở đi (khi mang giày nhiều giờ), thường có cơ địa dị ứng và nặng hơn vào mùa đông; người lớn hiếm mắc vì lớp sừng lòng bàn chân dày hơn."
+  },
+  {
+   "q": "Nguyên nhân phổ biến nhất gây viêm da tã ở trẻ nhũ nhi là?",
+   "o": [
+    "Nhiễm Trichophyton vùng bẹn",
+    "Thuốc kháng sinh toàn thân",
+    "Nhiễm giun kim vùng hậu môn",
+    "Tiếp xúc lâu với nước tiểu và phân"
+   ],
+   "a": 3,
+   "e": "Viêm da tã phần lớn là viêm da kích ứng do ẩm và tiếp xúc kéo dài với nước tiểu và phân; nấm, thuốc hay giun kim là các nguyên nhân ít gặp hơn."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "13.3",
+   "img": "c013/13.3.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhân nữ đến khám vì ngứa dữ dội da đầu. Ảnh cho thấy tổn thương da đầu và một số tổn thương khác. Chẩn đoán nào phù hợp nhất?",
+   "o": [
+    "Viêm da tiết bã",
+    "Viêm da cơ (dermatomyositis)",
+    "Vảy nến da đầu",
+    "Viêm da cơ địa"
+   ],
+   "a": 1,
+   "e": "Tổn thương da đầu giống viêm da tiết bã nhưng ảnh còn có sẩn Gottron ở khớp và biến đổi sắc tố teo da ở vùng tiếp xúc ánh sáng; các dấu hiệu này gợi ý viêm da cơ, không phải viêm da tiết bã đơn thuần.",
+   "cap": "Hình 13.3: Viêm da giống tiết bã do viêm cơ bì (dermatomyositis). Bệnh nhân này đến khám vì ngứa dữ dội ở da đầu. Ngoài thương tổn da đầu, bệnh nhân còn có các sẩn Gottron và tổn thương biến đổi sắc tố teo da (poikiloderma) ở vùng phân bố tiếp xúc ánh sáng. (Ảnh: BS. Jeffrey P Callen).",
+   "cap_en": "Seborrheic-like dermatitis due to dermatomyositis; scalp involvement, Gottron papules and photodistributed poikiloderma."
+  },
+  {
+   "id": "13.4",
+   "img": "c013/13.4.jpg",
+   "kind": "chandoan",
+   "q": "Ảnh tổn thương ở cẳng chân, vùng ngọn chi dưới. Chẩn đoán nào phù hợp nhất?",
+   "o": [
+    "Chàm khô da (eczema craquelé)",
+    "Vảy nến thể mảng",
+    "Viêm da tiết bã",
+    "Nấm bàn chân"
+   ],
+   "a": 0,
+   "e": "Mạng vết nứt nông đan chéo trên nền da khô, vảy trắng bám, ưu tiên cẳng chân và đường nách sau là đặc trưng của chàm khô da; vảy nến có mảng dày, bờ rõ và vảy bạc hơn.",
+   "cap": "Hình 13.4: Chàm khô da (eczema craquelé). A Phần xa của chi dưới có tình trạng viêm và khô da rõ rệt với các vảy trắng bám dính (giả vảy cá) cũng như mạng lưới các vết nứt và rãnh nứt nông đan chéo nhau được mô tả là giống như một lòng sông cạn đáy. B Khi lan rộng, có thể có tổn thương ở thân mình và phần gốc chi. Cùng với phần ngọn chi dưới, đường nách sau là một vị trí thường gặp của chàm khô da. (A: Ảnh: BS. Louis A Fragola, Jr; B: Ảnh: BS. Thomas Schwarz).",
+   "cap_en": "Asteatotic eczema: dry, scaly distal lower legs with a crazy-paving network of fissures resembling a dried riverbed."
+  },
+  {
+   "id": "13.6",
+   "img": "c013/13.6.jpg",
+   "kind": "gpb",
+   "q": "Ảnh mô bệnh học của một tổn thương viêm da mạn tính. Chẩn đoán nào phù hợp nhất với các đặc điểm này?",
+   "o": [
+    "Viêm da tiếp xúc dị ứng",
+    "Viêm da ứ trệ",
+    "Vảy nến thể mảng",
+    "Viêm da cơ địa"
+   ],
+   "a": 1,
+   "e": "Tăng số mạch máu ở trung bì nhú hơi xơ hóa, thoát hồng cầu và thâm nhiễm lympho nhẹ gợi ý viêm da ứ trệ do tăng áp lực tĩnh mạch; các đặc điểm này không đặc hiệu cho viêm da tiếp xúc hay vảy nến.",
+   "cap": "Hình 13.6: Viêm da ứ trệ – các đặc điểm mô bệnh học. Gia tăng số lượng mạch máu trong lớp trung bì nhú bị xơ hóa nhẹ. Chú ý thêm hiện tượng thoát mạch của hồng cầu và thâm nhiễm lympho bào mức độ nhẹ. (Ảnh: BS. Lorenzo Cerroni).",
+   "cap_en": "Stasis dermatitis histology: increased vessels in fibrotic papillary dermis, extravasated red cells, mild lymphocytic infiltrate."
+  },
+  {
+   "id": "13.8",
+   "img": "c013/13.8.jpg",
+   "kind": "chandoan",
+   "q": "Các tổn thương tròn có bờ tương đối rõ, ngứa rõ rệt, phân bố ở chi. Chẩn đoán nào phù hợp nhất?",
+   "o": [
+    "Vảy nến thể giọt",
+    "Viêm da tiết bã",
+    "Nấm da thân",
+    "Viêm da dạng đồng xu"
+   ],
+   "a": 3,
+   "e": "Các mảng tròn, bờ tương đối rõ, ngứa rõ rệt và ưu tiên chi là đặc trưng của chàm đồng xu; nấm da thân cũng là chẩn đoán phân biệt trong sách, nhưng bài không mô tả đặc điểm hình ảnh riêng để tách hai bệnh trên ảnh.",
+   "cap": "Hình 13.8: Viêm da dạng đồng xu. Các tổn thương hình đồng xu của viêm da cấp tính và bán cấp giới hạn tương đối rõ. Thường đi kèm ngứa rõ rệt. (Ảnh: BS. Kalman Watsky).",
+   "cap_en": "Nummular dermatitis: relatively well-demarcated coin-shaped acute/subacute lesions, usually markedly pruritic."
+  },
+  {
+   "id": "13.10",
+   "img": "c013/13.10.jpg",
+   "kind": "chandoan",
+   "q": "Ảnh lâm sàng và mô bệnh học của một bệnh nhân có tổn thương ở lòng bàn tay và bên ngón tay cái. Chẩn đoán nào phù hợp nhất?",
+   "o": [
+    "Viêm da tiếp xúc kích ứng",
+    "Vảy nến mụn mủ",
+    "Chàm tổ đỉa",
+    "Ghẻ"
+   ],
+   "a": 2,
+   "e": "Mụn nước chắc, nằm sâu ở lòng bàn tay và bên ngón tay, mô bệnh học có xốp bào trong biểu bì và đại mụn nước là đặc trưng của chàm tổ đỉa; không liên quan tuyến mồ hôi.",
+   "cap": "Hình 13.10: Chàm tổ đỉa (Dyshidrotic eczema). A Trên lâm sàng, các mụn nước chắc được quan sát thấy dọc theo bờ ngón tay cái và ụ mô cái (thenar). Một số mụn nước nằm sâu dưới da. B Về mặt mô bệnh học, hiện tượng xốp bào trong biểu bì đi kèm với các đại mụn nước; lớp sừng dày chỉ điểm vị trí đầu chi. (A: Ảnh: BS. Louis A Fragola, Jr; B: Ảnh: BS. Lorenzo Cerroni).",
+   "cap_en": "Dyshidrotic eczema: firm deep-seated vesicles on thumb edge and thenar; histology shows spongiosis, large vesicles, thick stratum corneum."
+  },
+  {
+   "id": "13.11",
+   "img": "c013/13.11.jpg",
+   "kind": "chandoan",
+   "q": "Trẻ em trước tuổi dậy thì, tổn thương đỏ và bong vảy đối xứng ở lòng bàn chân hai bên. Chẩn đoán nào phù hợp nhất?",
+   "o": [
+    "Viêm da bàn chân thiếu niên",
+    "Nấm kẽ chân",
+    "Vảy nến lòng bàn chân",
+    "Dày sừng do cơ học"
+   ],
+   "a": 0,
+   "e": "Tổn thương đối xứng ở đệm và ngón cái, ngón thứ năm, bề mặt bóng và nứt; mu bàn chân và kẽ ngón thường được chừa lại, khác với nấm kẽ chân.",
+   "cap": "Hình 13.11: Viêm da bàn chân thiếu niên ở một trẻ em. Ban đỏ và tróc vảy ở bề mặt lòng bàn chân của các ngón chân cái và các ngón thứ năm cũng như đệm gan bàn chân (ball of foot) ở cả hai bên. Chú ý vẻ ngoài sáng bóng như quét vecni của làn da ở bàn chân trái. (Ảnh: BS. Kalman Watsky).",
+   "cap_en": "Juvenile plantar dermatosis: symmetric erythema and scaling of great and fifth toes and ball of foot, glazed varnish-like skin."
+  }
+ ],
+ "checked": "2026-11-21"
+}

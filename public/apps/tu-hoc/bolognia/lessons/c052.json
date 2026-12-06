@@ -1,0 +1,294 @@
+{
+ "ch": 52,
+ "section": 8,
+ "title_vi": "Bệnh ghép chống chủ",
+ "title_en": "Graft-versus-Host Disease",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Trình bày ba điều kiện tiên quyết của Billingham và cơ chế miễn dịch bệnh sinh của bệnh ghép chống chủ (GVHD)",
+  "Phân biệt bệnh ghép chống chủ cấp tính (aGVHD) và mạn tính (cGVHD) theo tiêu chuẩn đồng thuận NIH",
+  "Nắm vững các giai đoạn lâm sàng (stages 1-4) và phân độ mô bệnh học (grades 1-4) của aGVHD ở da",
+  "Nhận biết các thể lâm sàng ngoài da của cGVHD: thể dạng lichen, thể dạng xơ cứng bì (morpheaform) và thể viêm cân mạc",
+  "Hiểu rõ chiến lược dự phòng và phác đồ điều trị bước đầu cũng như bước hai cho aGVHD và cGVHD"
+ ],
+ "read": [
+  {
+   "t": "Dịch tễ và cơ chế miễn dịch bệnh sinh (Epidemiology and pathogenesis)"
+  },
+  {
+   "t": "Tiêu chuẩn phân loại GVHD theo đồng thuận NIH (NIH consensus classification)"
+  },
+  {
+   "t": "Bệnh ghép chống chủ cấp tính ở da (Acute cutaneous GVHD)"
+  },
+  {
+   "t": "Phân độ mô bệnh học của GVHD cấp tính (Histologic grading of aGVHD)"
+  },
+  {
+   "t": "Biểu hiện da và niêm mạc của GVHD mạn tính (Mucocutaneous chronic GVHD)"
+  },
+  {
+   "t": "Thể xơ cứng bì và viêm cân mạc trong GVHD mạn (Sclerotic and fasciitis variants)"
+  },
+  {
+   "t": "Nguyên tắc dự phòng và điều trị (Prophylaxis and treatment of GVHD)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Ba bước trong cơ chế bệnh sinh của bệnh ghép chống chủ cấp tính (aGVHD) là gì?",
+   "a": "Bước 1: phác đồ điều kiện hóa gây tổn thương mô kích hoạt APC vật chủ; Bước 2: tế bào T người cho tăng sinh; Bước 3: tế bào lympho T độc, NK và cytokin (TNF-alpha, IFN-gamma) phá hủy mô đích (da, gan, tiêu hóa)."
+  },
+  {
+   "q": "Tiêu chuẩn đồng thuận NIH phân loại các thể lâm sàng của GVHD như thế nào?",
+   "a": "Bao gồm: GVHD cấp tính kinh điển (khởi phát <= 100 ngày), GVHD cấp tính muộn (> 100 ngày nhưng chỉ có triệu chứng cấp), GVHD mạn tính kinh điển, và hội chứng chồng lấp (overlap syndrome mang cả đặc điểm cấp và mạn)."
+  },
+  {
+   "q": "Ba cơ quan đích chính bị tổn thương trong bệnh ghép chống chủ cấp tính (aGVHD) là gì?",
+   "a": "Da (phát ban dạng sởi), gan (tăng bilirubin ứ mật) và đường tiêu hóa (tiêu chảy phân nước lượng lớn, đau bụng)."
+  },
+  {
+   "q": "Phân độ giai đoạn lâm sàng (clinical stages 1-4) của tổn thương da trong aGVHD được tính như thế nào?",
+   "a": "Giai đoạn 1: phát ban dát sẩn < 25% diện tích cơ thể (BSA); giai đoạn 2: 25-50% BSA; giai đoạn 3: đỏ da toàn thân > 50% BSA; giai đoạn 4: đỏ da toàn thân kèm hình thành bọng nước và bong tróc thượng bì > 5% BSA."
+  },
+  {
+   "q": "Hiện tượng 'hoại tử tế bào vệ tinh' (satellite cell necrosis) trên mô học aGVHD là gì?",
+   "a": "Tế bào lympho T độc áp sát và gây chết theo chương trình (apoptosis) của từng tế bào sừng riêng lẻ ở lớp đáy thượng bì."
+  },
+  {
+   "q": "Bốn mức độ mô bệnh học của aGVHD ở da (grades 1-4) được xác định như thế nào?",
+   "a": "Độ 1: thoái hóa không bào lớp đáy; độ 2: thoái hóa đáy kèm các tế bào sừng apoptosis rải rác; độ 3: hình thành khe nứt dưới biểu bì; độ 4: hoại tử và tách rời hoàn toàn thượng bì giống TEN."
+  },
+  {
+   "q": "Hai thể tổn thương da chẩn đoán đặc hiệu nhất của bệnh ghép chống chủ mạn tính (cGVHD) là gì?",
+   "a": "Thể dạng lichen (lichenoid - sẩn màu tím phẳng giống lichen phẳng) và thể dạng xơ cứng bì (sclerotic/morpheaform - mảng da dày xơ cứng chắc dính vào mô dưới)."
+  },
+  {
+   "q": "Dấu hiệu 'rãnh tĩnh mạch' (groove sign) trong thể viêm cân mạc của cGVHD xuất hiện như thế nào?",
+   "a": "Rãnh lõm sâu chạy dọc theo đường đi của các tĩnh mạch nông khi giơ cao chi, do sự dày cứng co rút của mô mỡ dưới da và cân mạc bao quanh."
+  },
+  {
+   "q": "Tổn thương niêm mạc miệng trong cGVHD có biểu hiện đặc trưng nào?",
+   "a": "Các dải vân trắng dạng mạng lưới (Wickham striae), viêm loét niêm mạc trợt đau, khô miệng do xơ teo tuyến nước bọt và sẹo co rút hạn chế mở miệng."
+  },
+  {
+   "q": "Tổn thương móng đặc trưng trong cGVHD mạn tính tiến triển nặng là gì?",
+   "a": "Mộng thịt ở móng (pterygium unguis), khía dọc, tách móng và teo hủy móng không hồi phục."
+  },
+  {
+   "q": "Nhóm thuốc nào là nền tảng trong phác đồ điều trị ức chế miễn dịch dự phòng GVHD sau ghép tế bào gốc đồng loài?",
+   "a": "Các thuốc ức chế calcineurin đường toàn thân (như tacrolimus hoặc cyclosporine)."
+  },
+  {
+   "q": "Lựa chọn điều trị toàn thân bước đầu kinh điển cho bệnh nhân bị aGVHD từ độ II trở lên là gì?",
+   "a": "Methylprednisolone đường tĩnh mạch liều 2 mg/kg/ngày (hoặc prednisone tương đương), đánh giá đáp ứng sau 3-5 ngày."
+  },
+  {
+   "q": "Biện pháp điều trị bước hai nào có hiệu quả cao và tương đối an toàn cho bệnh nhân cGVHD kháng corticoid?",
+   "a": "Liệu pháp quang hóa ngoài cơ thể (extracorporeal photopheresis - ECP), kết hợp thuốc rituximab hoặc imatinib mesylate cho thể xơ cứng bì."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo tiêu chuẩn đồng thuận NIH, trường hợp nào sau đây được phân loại là hội chứng chồng lấp (overlap syndrome) của GVHD?",
+   "o": [
+    "Đồng thời có cả đặc điểm của GVHD cấp và mạn tính",
+    "Xuất hiện viêm da bọng nước cấp tính trước ngày thứ 30",
+    "Tái phát các triệu chứng cấp tính sau khi đã ghép hơn 1 năm",
+    "Tổn thương xơ cứng bì đơn độc không kèm theo tổn thương tạng"
+   ],
+   "a": 0,
+   "e": "Hội chứng chồng lấp (overlap syndrome) theo NIH được định nghĩa khi bệnh nhân có đồng thời các biểu hiện của cả aGVHD (như phát ban sẩn đỏ) và cGVHD (như xơ cứng, lichenoid)."
+  },
+  {
+   "q": "Vùng da nào thường là vị trí xuất hiện đầu tiên của phát ban trong bệnh ghép chống chủ cấp tính (aGVHD)?",
+   "o": [
+    "Vùng da niêm mạc sinh dục ngoài và quanh hậu môn",
+    "Lòng bàn tay, lòng bàn chân, vành tai và mặt",
+    "Vùng da dày ở lưng trên và sau gáy người bệnh",
+    "Mặt trước hai cẳng chân vùng quanh xương chày"
+   ],
+   "a": 1,
+   "e": "aGVHD ở da khởi phát ưu thế ở vùng ngọn chi: lòng bàn tay, lòng bàn chân, mu bàn tay chân, tai và mặt trước khi lan tỏa ra thân mình."
+  },
+  {
+   "q": "Bệnh nhân có phát ban dát sẩn đỏ chiếm 35% diện tích cơ thể sau ghép tủy ngày 25, giai đoạn da của aGVHD là bao nhiêu?",
+   "o": [
+    "Giai đoạn 1 lâm sàng",
+    "Giai đoạn 3 lâm sàng",
+    "Giai đoạn 2 lâm sàng",
+    "Giai đoạn 4 lâm sàng"
+   ],
+   "a": 2,
+   "e": "Theo bảng phân giai đoạn lâm sàng da aGVHD: Stage 1 là <25% BSA; Stage 2 là 25-50% BSA; Stage 3 là >50% BSA (đỏ da toàn thân); Stage 4 là đỏ da kèm bọng nước bong tróc."
+  },
+  {
+   "q": "Đặc điểm mô bệnh học phân biệt độ 2 (Grade 2) của aGVHD ở da so với độ 1 là gì?",
+   "o": [
+    "Xuất hiện hoại tử toàn bộ bề dày của lớp thượng bì",
+    "Hình thành các khe nứt bọng nước lớn dưới màng đáy",
+    "Thâm nhiễm dày đặc tế bào bạch cầu đa nhân trung tính",
+    "Sự hiện diện của các tế bào sừng chết theo chương trình"
+   ],
+   "a": 3,
+   "e": "Độ 1 chỉ có thoái hóa không bào lớp đáy; độ 2 có thêm các tế bào sừng chết theo chương trình (apoptotic/dyskeratotic keratinocytes) với hiện tượng hoại tử tế bào vệ tinh."
+  },
+  {
+   "q": "Dấu hiệu 'rãnh tĩnh mạch' (groove sign) khi giơ cao chi gợi ý thể lâm sàng nào của bệnh ghép chống chủ mạn tính (cGVHD)?",
+   "o": [
+    "Thể viêm cân mạc tăng bạch cầu ái toan",
+    "Thể dạng lichen sẩn phẳng vùng cẳng tay",
+    "Thể dạng xơ cứng bì khu trú vùng ngực bụng",
+    "Thể viêm da tróc vảy khô toàn thân lan tỏa"
+   ],
+   "a": 0,
+   "e": "Groove sign (rãnh lõm dọc các tĩnh mạch nông khi giơ chi lên cao) là dấu hiệu kinh điển của thể viêm cân mạc (fasciitis) trong cGVHD."
+  },
+  {
+   "q": "Tổn thương móng đặc trưng trong bệnh ghép chống chủ mạn tính (cGVHD) tiến triển nặng là gì?",
+   "o": [
+    "Dấu hiệu giọt dầu màu vàng ở phiến móng",
+    "Hình thành mộng thịt ở móng (pterygium unguis)",
+    "Rỗ bề mặt phiến móng dạng chấm kim đều đặn",
+    "Dày sừng móng quá mức kèm đổi màu xanh đen"
+   ],
+   "a": 1,
+   "e": "Pterygium unguis (mộng thịt móng, dính nếp gấp móng gần vào giường móng chia đôi phiến móng) là biến chứng điển hình của cGVHD mạn tính ở móng."
+  },
+  {
+   "q": "Thuốc nào sau đây là lựa chọn hàng đầu điều trị toàn thân cho bệnh nhân ghép tủy bị aGVHD độ II đến IV?",
+   "o": [
+    "Methotrexate đường uống liều cao hàng tuần",
+    "Kháng thể đơn dòng ức chế thụ thể interleukin-2",
+    "Methylprednisolone truyền tĩnh mạch 2 mg/kg/ngày",
+    "Kháng sinh nhóm macrolide phối hợp truyền dịch"
+   ],
+   "a": 2,
+   "e": "Methylprednisolone tĩnh mạch liều 2 mg/kg/ngày là phác đồ chuẩn hàng đầu cho aGVHD từ độ II trở lên."
+  },
+  {
+   "q": "Biện pháp điều trị không ức chế tủy nào sau đây được chứng minh hiệu quả cao trong cGVHD thể xơ cứng bì kháng corticoid?",
+   "o": [
+    "Truyền globulin miễn dịch tĩnh mạch hàng tháng",
+    "Dùng thuốc ức chế thụ thể yếu tố hoại tử u alpha",
+    "Hóa trị liệu liều cao chuẩn bị ghép tủy lần hai",
+    "Liệu pháp quang hóa ngoài cơ thể (quang tách bào ECP)"
+   ],
+   "a": 3,
+   "e": "Extracorporeal photopheresis (ECP - quang tách bào ngoài cơ thể) là liệu pháp điều hòa miễn dịch bước hai hàng đầu cho cGVHD ở da, đặc biệt thể xơ cứng bì."
+  },
+  {
+   "q": "Tế bào miễn dịch đóng vai trò trung tâm khởi phát và trực tiếp thực hiện phản ứng thải ghép trong aGVHD là loại nào?",
+   "o": [
+    "Tế bào lympho T của mảnh ghép người cho",
+    "Tế bào lympho B của chính người nhận mảnh ghép",
+    "Tế bào bạch cầu ái toan từ tủy xương người nhận",
+    "Đại thực bào đơn nhân lưu hành của người nhận"
+   ],
+   "a": 0,
+   "e": "Tế bào lympho T có thẩm quyền miễn dịch của người cho (donor T cells) nhận diện kháng nguyên mô lạ của người nhận (host APC) là nguyên nhân gây aGVHD."
+  },
+  {
+   "q": "Một trong những biểu hiện niêm mạc miệng nguy hiểm của cGVHD dẫn đến biến chứng khó ăn uống và suy dinh dưỡng là gì?",
+   "o": [
+    "Phì đại lợi xuất huyết tự phát che phủ mặt răng",
+    "Xơ teo niêm mạc làm hẹp và co rút khẩu độ miệng",
+    "Các nốt sùi dạng nhú phủ khắp mặt lưng của lưỡi",
+    "Viêm tuyến nước bọt mang tai có mủ cấp tính hai bên"
+   ],
+   "a": 1,
+   "e": "Xơ hóa sâu niêm mạc miệng và da quanh miệng trong cGVHD làm xơ cứng và co rút hạn chế mở miệng nghiêm trọng (restriction of oral opening)."
+  },
+  {
+   "q": "Phân độ mô học Grade 4 của aGVHD ở da có hình ảnh tổn thương tương tự như bệnh lý nào?",
+   "o": [
+    "Hội chứng vảy phấn hồng Gibert cấp tính",
+    "Bệnh vảy nến mủ toàn thân bùng phát cấp",
+    "Hoại tử thượng bì nhiễm độc (hội chứng TEN)",
+    "Lupus ban đỏ dưới cấp thể bọng nước nông"
+   ],
+   "a": 2,
+   "e": "Grade 4 của aGVHD ở da đặc trưng bởi hoại tử toàn bộ bề dày thượng bì và bong tróc diện rộng, không thể phân biệt được với hoại tử thượng bì nhiễm độc (TEN)."
+  },
+  {
+   "q": "Thuốc ức chế tyrosine kinase nào đã được nghiên cứu áp dụng cho thể cGVHD dày xơ dạng xơ cứng bì nhờ ức chế tín hiệu PDGF?",
+   "o": [
+    "Thuốc ức chế chọn lọc men JAK ruxolitinib",
+    "Thuốc ức chế proteasome bortezomib tĩnh mạch",
+    "Thuốc ức chế enzym mTOR sirolimus uống",
+    "Thuốc ức chế thụ thể PDGFR imatinib mesylate"
+   ],
+   "a": 3,
+   "e": "Imatinib mesylate ức chế thụ thể yếu tố tăng trưởng có nguồn gốc tiểu cầu (PDGFR) và c-Abl, giúp ngăn chặn quá trình xơ hóa trong cGVHD thể xơ cứng bì."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "52.1",
+   "img": "c052/52.1.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhân sau ghép tủy đồng loài xuất hiện phát ban dát sẩn đỏ ở mặt, thân mình và lòng bàn tay bàn chân. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Bệnh ghép chống chủ cấp tính ở da (aGVHD)",
+    "Hội chứng dị ứng do thuốc tăng bạch cầu ái toan",
+    "Bệnh sởi cấp tính ở bệnh nhân suy giảm miễn dịch",
+    "Viêm mô tế bào liên cầu lan tỏa toàn thân"
+   ],
+   "a": 0,
+   "e": "Hình ảnh phát ban dát sẩn dạng sởi phân bố ở mặt, thân mình và lòng bàn tay bàn chân ở bệnh nhân sau ghép tế bào gốc tạo máu là biểu hiện kinh điển của aGVHD ở da.",
+   "cap": "Hình 52.1: Phổ lâm sàng của bệnh ghép chống chủ ở da thể cấp tính. Phát ban dát sẩn ở mặt, lòng bàn tay và thân mình.",
+   "cap_en": "Fig. 52.1 Clinical spectrum of acute cutaneous graft-versus-host disease. Maculopapular exanthem with predilection for acral areas and face."
+  },
+  {
+   "id": "52.3",
+   "img": "c052/52.3.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhân sau ghép tủy có da cẳng tay sần sùi dạng gợn sóng, sờ chắc sâu và hạn chế duỗi khớp khuỷu. Chẩn đoán tổn thương là gì?",
+   "o": [
+    "Bệnh xơ cứng bì hệ thống thể lan tỏa",
+    "Viêm cân mạc tăng bạch cầu ái toan trong cGVHD",
+    "Phù niêm xơ cứng kèm bệnh lý gamma",
+    "Viêm da cơ thể xơ cứng mạc cơ sâu"
+   ],
+   "a": 1,
+   "e": "Hình ảnh da dạng gợn sóng và thâm nhiễm dạng nốt ở mô dưới da kèm hạn chế duỗi khớp khuỷu là biểu hiện dạng viêm cân mạc tăng bạch cầu ái toan trong bệnh ghép chống chủ mạn tính (cGVHD).",
+   "cap": "Hình 52.3: Biểu hiện dạng viêm cân mạc tăng bạch cầu ái toan của bệnh ghép chống chủ ở da thể mạn tính. Da dạng gợn sóng thâm nhiễm sâu, hạn chế duỗi khớp.",
+   "cap_en": "Fig. 52.3 Eosinophilic fasciitis-like presentation of chronic cutaneous graft-versus-host disease. Rippled appearance and irregular nodular texture."
+  },
+  {
+   "id": "52.5",
+   "img": "c052/52.5.jpg",
+   "kind": "gpb",
+   "q": "Lát cắt mô bệnh học da cho thấy hiện tượng thoái hóa không bào lớp đáy và hoại tử tế bào sừng vệ tinh rải rác. Tổn thương này là gì?",
+   "o": [
+    "Thoái hóa hóa lỏng đáy trong bệnh vảy nến",
+    "Mô bệnh học ban đỏ đa dạng thể nhẹ",
+    "Mô bệnh học bệnh ghép chống chủ cấp tính ở da",
+    "Hiện tượng hoại tử mỡ nông trong viêm tụy"
+   ],
+   "a": 2,
+   "e": "Mô bệnh học aGVHD ở da đặc trưng bởi thoái hóa không bào lớp tế bào đáy, các tế bào sừng chết theo chương trình (apoptosis) kèm thâm nhiễm lympho bào vệ tinh.",
+   "cap": "Hình 52.5: Bệnh ghép chống chủ ở da thể cấp tính – các phân độ mô học. Thoái hóa không bào lớp đáy và tế bào sừng apoptosis kèm lympho bào vệ tinh.",
+   "cap_en": "Fig. 52.5 Acute cutaneous graft-versus-host disease - histologic grades. Basal vacuolization and apoptotic keratinocytes with satellite lymphocytes."
+  },
+  {
+   "id": "52.6",
+   "img": "c052/52.6.jpg",
+   "kind": "gpb",
+   "q": "Mô bệnh học trung bì dày đặc các bó collagen to bè xếp song song, xơ hóa sâu làm teo các phần phụ da. Bệnh lý nào phù hợp nhất?",
+   "o": [
+    "Lichen phẳng sùi mạn tính vùng ngọn chi",
+    "U vàng phát ban thâm nhiễm collagen nông",
+    "Viêm mô mỡ dưới da hoại tử tế bào mỡ",
+    "Mô bệnh học cGVHD thể dày xơ dạng morphea"
+   ],
+   "a": 3,
+   "e": "Mô bệnh học cGVHD thể dày xơ (morpheaform) đặc trưng bởi trung bì dày lên rõ rệt với các bó collagen to bè dày đặc, đồng nhất hóa và xơ hóa lan xuống mỡ, teo phần phụ da.",
+   "cap": "Hình 52.6: Bệnh ghép chống chủ ở da thể mạn tính (thể dạng morphea) – các đặc điểm mô học. Xơ hóa dày đặc trung bì và teo tuyến bã phần phụ.",
+   "cap_en": "Fig. 52.6 Chronic cutaneous graft-versus-host disease (morpheaform type) - histologic features. Thickened sclerotic dermis and atrophy of adnexal structures."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

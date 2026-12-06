@@ -1,0 +1,270 @@
+{
+ "ch": 87,
+ "section": 13,
+ "title_vi": "Các bệnh da do ánh sáng",
+ "title_en": "Photodermatologic Disorders",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân loại các bệnh da do ánh sáng thành 4 nhóm chính: qua trung gian miễn dịch, do thuốc/hóa chất, khiếm khuyết sửa chữa DNA và bệnh tăng nặng do ánh sáng",
+  "Mô tả đặc điểm lâm sàng, mô bệnh học và nguyên tắc điều trị của phát ban đa dạng do ánh sáng (polymorphic light eruption - PMLE)",
+  "Nhận biết sẩn ngứa do ánh sáng (actinic prurigo), mối liên quan HLA-DRB1*0407 và hiệu quả điều trị của thalidomide",
+  "Nắm tiêu chuẩn chẩn đoán, thử nghiệm quang học và xử trí viêm da ánh sáng mạn tính (chronic actinic dermatitis - CAD)",
+  "Phân biệt phản ứng độc tính ánh sáng (phototoxicity) và dị ứng ánh sáng (photoallergy) về cơ chế, biểu hiện lâm sàng và test áp quang"
+ ],
+ "read": [
+  {
+   "t": "Phân loại và tiếp cận bệnh da do ánh sáng (Classification and approach to photodermatoses)"
+  },
+  {
+   "t": "Phát ban đa dạng do ánh sáng (Polymorphic light eruption)"
+  },
+  {
+   "t": "Sẩn ngứa do ánh sáng (Actinic prurigo)"
+  },
+  {
+   "t": "Viêm da dạng đậu mùa (Hydroa vacciniformis) và mối liên quan EBV"
+  },
+  {
+   "t": "Viêm da ánh sáng mạn tính (Chronic actinic dermatitis)"
+  },
+  {
+   "t": "Mày đay do ánh sáng (Solar urticaria)"
+  },
+  {
+   "t": "Nhạy cảm ánh sáng do thuốc và hóa chất ngoại sinh (Exogenous phototoxicity and photoallergy)"
+  },
+  {
+   "t": "Lão hóa da do ánh sáng (Photoaging / Dermatoheliosis)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Bệnh da do ánh sáng qua trung gian miễn dịch phổ biến nhất là bệnh nào và đặc điểm dịch tễ ra sao?",
+   "a": "Phát ban đa dạng do ánh sáng (PMLE) là bệnh phổ biến nhất, chiếm 10–20% dân số da trắng, nữ gặp nhiều hơn nam, thường khởi phát vào mùa xuân hoặc đầu mùa hè."
+  },
+  {
+   "q": "Hiện tượng 'chai da' (hardening) trong phát ban đa dạng do ánh sáng (PMLE) có ý nghĩa lâm sàng gì?",
+   "a": "Là tình trạng bệnh nhân giảm dần độ nhạy cảm với ánh sáng vào cuối mùa hè sau những lần phơi nắng lặp lại; hiện tượng này được ứng dụng để điều trị giải mẫn cảm bằng quang trị liệu dự phòng."
+  },
+  {
+   "q": "Đặc điểm mô bệnh học điển hình giúp phân biệt PMLE với lupus ban đỏ da là gì?",
+   "a": "PMLE có phù nề trung bì nhú rõ rệt kèm thâm nhiễm lympho quanh mạch máu nhưng không có viêm giao diện hóa lỏng lớp đáy và không hoại tử tế bào đáy như trong lupus."
+  },
+  {
+   "q": "Kiểu hình HLA nào liên quan rất mạnh với bệnh sẩn ngứa do ánh sáng (actinic prurigo)?",
+   "a": "HLA-DR4, đặc biệt là alen phân nhóm HLA-DRB1*0407, gặp ở phần lớn bệnh nhân người Mỹ bản địa và người Mestizo."
+  },
+  {
+   "q": "Tổn thương niêm mạc nào là dấu hiệu đặc trưng thường gặp ở bệnh nhân sẩn ngứa do ánh sáng?",
+   "a": "Viêm môi (cheilitis), ưu thế môi dưới hơn môi trên, có thể kèm theo viêm kết mạc và đôi khi là biểu hiện duy nhất ở khoảng 30% bệnh nhân Mestizo."
+  },
+  {
+   "q": "Thuốc nào có hiệu quả điều trị vượt trội đối với sẩn ngứa do ánh sáng kháng trị?",
+   "a": "Thalidomide đường uống mang lại hiệu quả đáp ứng xuất sắc trong điều trị sẩn ngứa do ánh sáng, cần kiểm soát chặt chẽ nguy cơ sinh quái thai và bệnh thần kinh ngoại biên."
+  },
+  {
+   "q": "Viêm da dạng đậu mùa (hydroa vacciniformis) liên quan chặt chẽ với tác nhân nhiễm trùng nào?",
+   "a": "Virus Epstein-Barr (EBV); các trường hợp thể nặng ở châu Á và châu Mỹ Latinh có nguy cơ tiến triển thành u lympho tế bào T/NK liên quan đến EBV."
+  },
+  {
+   "q": "Viêm da ánh sáng mạn tính (CAD) thường gặp ở đối tượng nào và có kết quả thử nghiệm liều đỏ da tối thiểu (MED) ra sao?",
+   "a": "Thường gặp ở nam giới lớn tuổi (>50 tuổi), với liều đỏ da tối thiểu (MED) đối với tia UVB giảm rõ rệt, nhiều trường hợp giảm cả với UVA và ánh sáng nhìn thấy."
+  },
+  {
+   "q": "Vùng da nào thường được bảo tồn (sparing) điển hình trong viêm da ánh sáng mạn tính?",
+   "a": "Các nếp gấp tự nhiên như rãnh mũi má, vùng sau tai, nếp gấp mi mắt trên, vùng dưới cằm và các vùng được che chở bởi quần áo."
+  },
+  {
+   "q": "Khác biệt cơ bản giữa phản ứng độc tính ánh sáng (phototoxicity) và dị ứng ánh sáng (photoallergy) là gì?",
+   "a": "Độc quang hóa là phản ứng không qua miễn dịch, phụ thuộc liều, xảy ra ngay lần đầu tiếp xúc; quang dị ứng là phản ứng quá mẫn typ IV qua trung gian tế bào, cần mẫn cảm trước đó."
+  },
+  {
+   "q": "Biểu hiện lâm sàng của phản ứng ngộ độc ánh sáng do thuốc đường toàn thân thường giống bệnh cảnh nào?",
+   "a": "Thường biểu hiện giống phản ứng bỏng nắng mức độ nặng kèm cảm giác nóng rát, xuất hiện cấp tính tại các vùng da phơi bày sau khi dùng thuốc như doxycycline, thiazide, NSAID."
+  },
+  {
+   "q": "Hội chứng Favre-Racouchot trong lão hóa da do ánh sáng bao gồm những tổn thương đặc trưng nào?",
+   "a": "Thoái hóa chun do ánh sáng dạng nốt kèm theo nhiều mụn đầu đen (comedones) lớn và nang bã ở vùng gò má và quanh hốc mắt của người cao tuổi."
+  },
+  {
+   "q": "Thử nghiệm áp quang (photopatch test) được chỉ định chủ yếu nhằm mục đích chẩn đoán tình trạng nào?",
+   "a": "Xác định viêm da tiếp xúc dị ứng ánh sáng (photoallergic contact dermatitis) do các hóa chất bôi ngoài da như kem chống nắng, thuốc giảm đau NSAID bôi hoặc hương liệu."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh da do ánh sáng nào sau đây có cơ chế sinh bệnh qua trung gian quá mẫn muộn với kháng nguyên nội sinh do tia UV tạo ra?",
+   "o": [
+    "Phát ban đa dạng do ánh sáng (PMLE)",
+    "Mày đay do ánh sáng qua trung gian IgE",
+    "Phản ứng độc quang hóa do doxycycline",
+    "Bệnh da chuyển hóa porphyrin cắt chậm"
+   ],
+   "a": 0,
+   "e": "Phát ban đa dạng do ánh sáng (PMLE) được xem là phản ứng quá mẫn qua trung gian tế bào (typ IV) đối với các tân kháng nguyên da do tia tử ngoại kích thích tạo thành."
+  },
+  {
+   "q": "Đặc điểm lâm sàng nào sau đây thường gợi ý sẩn ngứa do ánh sáng (actinic prurigo) hơn là phát ban đa dạng do ánh sáng?",
+   "o": [
+    "Tổn thương chỉ xuất hiện vào mùa xuân rồi tự biến mất hoàn toàn",
+    "Kèm viêm môi nứt nẻ dai dẳng và tồn tại cả ở vùng da che phủ quanh năm",
+    "Tổn thương lành hoàn toàn không bao giờ để lại sẹo hoặc vết thâm",
+    "Thường khởi phát lần đầu tiên ở phụ nữ mãn kinh trên 60 tuổi"
+   ],
+   "a": 1,
+   "e": "Sẩn ngứa do ánh sáng thường khởi phát từ thời thơ ấu, tổn thương có thể xuất hiện cả ở vùng che phủ, kéo dài quanh năm và có kèm viêm môi (cheilitis) ở tỷ lệ cao."
+  },
+  {
+   "q": "Trẻ em có các bọng nước hoại tử ở mặt sau phơi nắng, lành để lại sẹo lõm dạng đậu mùa và phát hiện nhiễm EBV tiềm ẩn phù hợp với bệnh gì?",
+   "o": [
+    "Porphyria thể hồng cầu tạo bọng nước",
+    "Lupus ban đỏ dạng đĩa khởi phát trẻ em",
+    "Viêm da dạng đậu mùa (Hydroa vacciniformis)",
+    "Phát ban dạng sẩn đa dạng do ánh sáng"
+   ],
+   "a": 2,
+   "e": "Viêm da dạng đậu mùa (hydroa vacciniformis) đặc trưng bởi sẩn mụn nước hoại tử để lại sẹo lõm kiểu thủy đậu ở vùng hở trẻ em, liên quan mật thiết với nhiễm virus EBV."
+  },
+  {
+   "q": "Thử nghiệm quang học (phototesting) ở bệnh nhân viêm da ánh sáng mạn tính (CAD) cho thấy kết quả đặc trưng nào?",
+   "o": [
+    "Liều đỏ da tối thiểu với mọi dải bước sóng hoàn toàn bình thường",
+    "Chỉ có phản ứng ban đỏ bất thường duy nhất với tia UVC",
+    "Liều đỏ da tối thiểu (MED) đối với tia UVB giảm rõ rệt",
+    "Chỉ xuất hiện phản ứng sẩn phù mề đay sau 5 phút chiếu sáng"
+   ],
+   "a": 2,
+   "e": "Tiêu chuẩn chẩn đoán cốt lõi của CAD là ngưỡng đỏ da tối thiểu (MED) với tia UVB giảm rất sâu, nhiều bệnh nhân còn nhạy cảm lan sang cả dải UVA và ánh sáng khả kiến."
+  },
+  {
+   "q": "Dấu hiệu nào sau đây giúp phân biệt phản ứng quang dị ứng (photoallergy) với phản ứng độc quang hóa (phototoxicity)?",
+   "o": [
+    "Biểu hiện dát đỏ phù nề giới hạn tuyệt đối ở vùng phơi sáng",
+    "Tổn thương dạng chàm có thể lan ra các vùng da được che chở",
+    "Xảy ra ngay ở 100% đối tượng khi tiếp xúc liều thuốc đủ cao",
+    "Hình thành mụn nước rộp nông tương tự như một vết bỏng nắng"
+   ],
+   "a": 1,
+   "e": "Quang dị ứng là phản ứng miễn dịch qua trung gian tế bào nên có hình thái chàm hóa và có thể lan tỏa ra ngoài diện tích tiếp xúc ánh sáng trực tiếp, khác với độc quang."
+  },
+  {
+   "q": "Bệnh nhân nam 65 tuổi có tổn thương thoái hóa chun kèm nhiều mụn trứng cá bọc, comedo lớn vùng gò má hai bên là dấu hiệu của hội chứng gì?",
+   "o": [
+    "Hội chứng Werner lão hóa da sớm",
+    "Hội chứng Blooms nhạy cảm ánh sáng",
+    "Hội chứng Rothmund-Thomson bẩm sinh",
+    "Hội chứng Favre-Racouchot do ánh sáng"
+   ],
+   "a": 3,
+   "e": "Hội chứng Favre-Racouchot (nodular elastosis with cysts and comedones) đặc trưng bởi dày sừng thoái hóa sợi chun kèm nhân trứng cá to và nang thượng bì ở gò má người già."
+  },
+  {
+   "q": "Thuốc bôi tại chỗ nào sau đây là nguyên nhân thường gặp nhất gây viêm da tiếp xúc quang dị ứng qua thử nghiệm photopatch?",
+   "o": [
+    "Mỡ kháng sinh mupirocin bôi tại chỗ",
+    "Gel chống viêm không steroid ketoprofen bôi da",
+    "Kem dưỡng ẩm chứa vaseline tinh khiết",
+    "Thuốc mỡ kháng nấm clotrimazole dùng ngoài"
+   ],
+   "a": 1,
+   "e": "Ketoprofen dạng gel bôi ngoài da là một trong những tác nhân hàng đầu gây viêm da tiếp xúc quang dị ứng nặng và có thể phản ứng chéo với benzophenone."
+  },
+  {
+   "q": "Hiện tượng mày đay do ánh sáng (solar urticaria) có đặc điểm diễn tiến lâm sàng nào sau đây?",
+   "o": [
+    "Sẩn phù xuất hiện sau vài phút phơi sáng và biến mất sau 1-2 giờ",
+    "Ban đỏ sưng nề xuất hiện sau 24 giờ và tồn tại kéo dài nhiều tuần",
+    "Xuất hiện mụn mủ hoại tử sau 3 ngày chiếu đèn cực tím phòng khám",
+    "Tạo mảng thâm nhiễm dày sừng tồn tại vĩnh viễn không tự thoái lui"
+   ],
+   "a": 0,
+   "e": "Mày đay do ánh sáng xuất hiện sẩn phù ngứa rất nhanh trong vòng vài phút khi tiếp xúc nguồn sáng và thường thoái lui hoàn toàn trong vòng 1 đến 2 giờ sau khi tránh sáng."
+  },
+  {
+   "q": "Bệnh lý nào sau đây thuộc nhóm bệnh da tăng nặng do ánh sáng (photoaggravated dermatoses)?",
+   "o": [
+    "Bệnh vảy nến thể giọt kinh điển do liên cầu",
+    "Lupus ban đỏ bán cấp dạng dát sẩn hình bia",
+    "Bệnh Darier và bệnh dày sừng nang lông Grover",
+    "Viêm da dạng herpes Duhring-Brocq toàn thân"
+   ],
+   "a": 2,
+   "e": "Bệnh Darier và bệnh Grover (thoái hóa ly gai thoáng qua) là các bệnh da khiếm khuyết liên kết tế bào sừng rất dễ bị bùng phát hoặc tăng nặng rõ rệt sau khi tiếp xúc tia UV."
+  },
+  {
+   "q": "Trong các tổn thương lão hóa da do ánh sáng, vùng da nào đặc trưng được bảo tồn không bị tổn thương trong Poikiloderma of Civatte?",
+   "o": [
+    "Vùng tam giác dưới cằm được che bóng mát",
+    "Vùng rãnh sau tai hai bên xương chũm",
+    "Toàn bộ vùng mu bàn tay và cẳng tay trước",
+    "Vùng trán và sống mũi phơi sáng trực tiếp"
+   ],
+   "a": 0,
+   "e": "Poikiloderma of Civatte gây teo da, giãn mạch và đổi màu sắc tố hai bên cổ nhưng đặc trưng chừa lại vùng tam giác dưới cằm vì được bóng của cằm che chắn khỏi ánh nắng."
+  },
+  {
+   "q": "Phương pháp điều trị nào thường được áp dụng vào đầu mùa xuân nhằm mục đích dự phòng phát ban đa dạng do ánh sáng (PMLE)?",
+   "o": [
+    "Sử dụng kháng sinh tetracycline đường uống liều ức chế",
+    "Tiêm kháng thể kháng IgE omalizumab liều cao định kỳ",
+    "Bôi kem 5-fluorouracil liên tục trong suốt 4 tuần lễ",
+    "Liệu pháp quang trị liệu giải mẫn cảm bằng NB-UVB"
+   ],
+   "a": 3,
+   "e": "Quang trị liệu liều tăng dần (hardening) bằng dải hẹp UVB (NB-UVB) hoặc PUVA vào đầu mùa xuân giúp da thích nghi và ngăn ngừa đợt bùng phát PMLE khi hè đến."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "87.2",
+   "img": "c087/87.2.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân nữ trẻ tuổi xuất hiện các mảng ban đỏ phù nề kèm ngứa dữ dội ở vùng má hai bên vài giờ sau khi đi biển vào đầu mùa hè. Tổn thương này phù hợp nhất với chẩn đoán nào?",
+   "o": [
+    "Phát ban đa dạng do ánh sáng (Polymorphic light eruption)",
+    "Lupus ban đỏ hệ thống thể cấp tính ở mặt",
+    "Viêm bì cơ có hồng ban vùng quanh hốc mắt",
+    "Mày đay do ánh sáng biến mất sau vài giờ"
+   ],
+   "a": 0,
+   "e": "Hình ảnh phát ban đa dạng do ánh sáng (PMLE) dạng mảng phù nề ở mặt sau phơi nắng đầu hè. Bệnh có đặc điểm khởi phát sau vài giờ đến vài ngày, sẩn hoặc mảng phù ngứa nhiều.",
+   "cap": "Hình 87.2: Phát ban đa dạng do ánh sáng (Polymorphic light eruption).",
+   "cap_en": "Fig. 87.2 Polymorphic light eruption. Edematous erythematous plaques on the cheeks in a young child."
+  },
+  {
+   "id": "87.8",
+   "img": "c087/87.8.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân nam có biểu hiện viêm môi bong vảy nứt nẻ mạn tính ưu thế rõ ở môi dưới, kèm ngứa và liên quan mật thiết với phơi nhiễm ánh nắng mặt trời. Bệnh cảnh gợi ý nhiều nhất đến tình trạng nào?",
+   "o": [
+    "Viêm môi bong vảy do thói quen liếm môi",
+    "Sẩn ngứa do ánh sáng (Actinic prurigo)",
+    "Ung thư biểu mô tế bào gai tại chỗ ở môi",
+    "Hội chứng Peutz-Jeghers có dát sắc tố môi"
+   ],
+   "a": 1,
+   "e": "Hình ảnh viêm môi điển hình trong bệnh sẩn ngứa do ánh sáng (actinic prurigo cheilitis), ưu thế ở môi dưới. Viêm môi có thể là biểu hiện duy nhất ở 30% bệnh nhân gốc Mỹ bản địa/Mestizo.",
+   "cap": "Hình 87.8: Sẩn ngứa do ánh sáng (Actinic prurigo).",
+   "cap_en": "Fig. 87.8 Actinic prurigo. Significant cheilitis, more severe on the lower lip, in a Peruvian man."
+  },
+  {
+   "id": "87.13",
+   "img": "c087/87.13.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân nam cao tuổi xuất hiện dày da lichen hóa mạn tính và tăng sắc tố ở vùng gáy phơi nắng, ranh giới ngừng đột ngột tại đường viền cổ áo. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Viêm da cơ địa người lớn thể lan tỏa",
+    "Viêm da ánh sáng mạn tính (Chronic actinic dermatitis)",
+    "Vảy nến mảng vùng gáy và da đầu",
+    "Dày sừng ánh sáng dạng lan tỏa toàn thân"
+   ],
+   "a": 1,
+   "e": "Hình ảnh viêm da ánh sáng mạn tính (CAD) với tổn thương chàm lichen hóa sẫm màu ở vùng hở (vùng sau cổ gáy) với đường ranh giới sắc nét tại cổ áo sơ mi che chở.",
+   "cap": "Hình 87.13: Viêm da ánh sáng mạn tính (Chronic actinic dermatitis).",
+   "cap_en": "Fig. 87.13 Chronic actinic dermatitis. Chronic eczematous changes with lichenification and sharp cut-off at the collar line."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

@@ -1,0 +1,297 @@
+{
+ "ch": 104,
+ "section": 17,
+ "title_vi": "Dị dạng mạch máu",
+ "title_en": "Vascular Malformations",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt dị dạng mạch máu với u mạch máu về bản chất sinh học, huyết động học dòng chảy chậm hoặc nhanh và diễn tiến suốt đời",
+  "Nắm rõ đặc điểm lâm sàng và các hội chứng liên quan đến dị dạng mao mạch, đặc biệt là hội chứng Sturge–Weber và chỉ định hình ảnh học não",
+  "Nhận diện dị dạng tĩnh mạch, dị dạng cuộn mạch tĩnh mạch, hội chứng bớt bóng cao su màu xanh và hội chứng Maffucci cùng các đột biến gen liên quan",
+  "Hiểu rõ các phân nhóm dị dạng mạch bạch huyết thể nang lớn và thể nang nhỏ, các biến chứng viêm nhiễm và tiếp cận điều trị",
+  "Đánh giá dị dạng động tĩnh mạch theo 4 giai đoạn tiến triển Schobinger và nắm nguyên tắc điều trị phối hợp nút mạch và phẫu thuật trọn khối"
+ ],
+ "read": [
+  {
+   "t": "Đại cương và phân loại dị dạng mạch máu (Classification of vascular malformations)"
+  },
+  {
+   "t": "Cơ chế bệnh sinh và di truyền phân tử (Pathogenesis and molecular genetics)"
+  },
+  {
+   "t": "Dị dạng mao mạch và hội chứng Sturge–Weber (Capillary malformations and Sturge–Weber syndrome)"
+  },
+  {
+   "t": "Dị dạng tĩnh mạch và các hội chứng liên quan (Venous malformations and associated syndromes)"
+  },
+  {
+   "t": "Giãn mao mạch xuất huyết di truyền (Hereditary hemorrhagic telangiectasia)"
+  },
+  {
+   "t": "Dị dạng mạch bạch huyết và phù mạch bạch huyết nguyên phát (Lymphatic anomalies and primary lymphedema)"
+  },
+  {
+   "t": "Dị dạng động tĩnh mạch và phân giai đoạn Schobinger (Arteriovenous malformations and Schobinger staging)"
+  },
+  {
+   "t": "Chiến lược quản lý và các phương pháp can thiệp (Management and interventional treatments)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Bản chất sinh học và diễn tiến tự nhiên của dị dạng mạch máu khác với u mạch máu như thế nào?",
+   "a": "Dị dạng mạch máu là bất thường phát triển hình thái học bẩm sinh với lớp tế bào nội mô tĩnh lặng (quiescent endothelium, không tăng sinh tế bào). Tổn thương hiện diện từ khi sinh, lớn lên tương ứng theo sự phát triển của cơ thể, tồn tại suốt đời và không bao giờ tự thoái triển."
+  },
+  {
+   "q": "Hệ thống ISSVA phân loại dị dạng mạch máu dựa trên đặc điểm huyết động học như thế nào?",
+   "a": "Chia làm hai nhóm: Dòng chảy chậm (slow-flow: dị dạng mao mạch CM, dị dạng tĩnh mạch VM, dị dạng mạch bạch huyết LM và các thể phối hợp) và Dòng chảy nhanh (fast-flow: dị dạng động tĩnh mạch AVM có luồng thông động - tĩnh mạch)."
+  },
+  {
+   "q": "Bớt rượu vang (PWS) có đặc điểm lâm sàng gì khác biệt với bớt cá hồi (salmon patch)?",
+   "a": "PWS là dát đỏ đậm giới hạn rõ, một bên hoặc phân đoạn, không tự mất đi mà dày dần và đậm màu theo tuổi. Bớt cá hồi (nevus simplex) nằm ở đường giữa (trán, mi mắt, gáy) và thường mờ dần tự nhiên sau 1–3 năm tuổi (nhất là tổn thương ở mặt)."
+  },
+  {
+   "q": "Hội chứng Sturge–Weber biểu hiện các bất thường then chốt nào và cần đánh giá hình ảnh ra sao?",
+   "a": "Gồm bớt rượu vang ở nhánh V1 dây thần kinh sinh ba (trán, mi mắt trên) kết hợp dị dạng mạch máu màng mềm não cùng bên gây co giật, thoái hóa thần kinh và tăng nhãn áp (glaucoma). Đánh giá bằng MRI não có gadolinium hoặc xung SWI và khám nhãn khoa định kỳ."
+  },
+  {
+   "q": "Dị dạng tĩnh mạch (VM) có triệu chứng lâm sàng và hình ảnh X-quang/MRI đặc trưng gì?",
+   "a": "Là tổn thương màu xanh tím, mềm, xẹp khi đè ép và căng to khi hạ thấp chi hoặc làm nghiệm pháp Valsalva. Dễ hình thành huyết khối cục bộ gây đau, chụp X-quang hoặc CT/MRI thường phát hiện sỏi tĩnh mạch (phleboliths)."
+  },
+  {
+   "q": "Đột biến gen TEK (TIE-2) đóng vai trò bệnh sinh như thế nào trong dị dạng tĩnh mạch?",
+   "a": "Đột biến tăng chức năng của gen TEK mã hóa thụ thể tyrosine kinase TIE-2 nội mô gây hoạt hóa thụ thể liên tục, là nguyên nhân của bệnh dị dạng tĩnh mạch da niêm di truyền gia đình (VMCM) và tìm thấy dưới dạng đột biến sinh dưỡng trong ~50% ca VM đơn phát."
+  },
+  {
+   "q": "Dị dạng cuộn mạch tĩnh mạch (GVM) có điểm gì khác biệt về lâm sàng và di truyền so với VM thông thường?",
+   "a": "GVM có các lớp tế bào cuộn mạch bao quanh tĩnh mạch, tổn thương dạng mảng cuội chắc, đau khi sờ nắn và chỉ xẹp một phần khi đè ép; bệnh có tính gia đình cao do đột biến mất chức năng gen GLMN (glomulin) kèm đột biến soma lần hai."
+  },
+  {
+   "q": "Hội chứng bớt bóng cao su màu xanh (Bean / BRBNS) đặc trưng bởi tổn thương ở những cơ quan nào?",
+   "a": "Đặc trưng bởi nhiều nốt tĩnh mạch màu xanh đen hình vòm, bóp xẹp dạng bóng cao su ở da và niêm mạc, kết hợp dị dạng tĩnh mạch đường tiêu hóa gây chảy máu rỉ rả dẫn đến thiếu máu thiếu sắt mạn tính."
+  },
+  {
+   "q": "Hội chứng Maffucci bao gồm những tổn thương phối hợp nào và có nguy cơ ác tính gì?",
+   "a": "Kết hợp giữa các nốt dị dạng tĩnh mạch ở da (mô học có u mạch máu tế bào thoi) với nhiều u nội sụn (enchondromas) ở các xương bàn ngón tay chân, có nguy cơ cao chuyển dạng ác tính thành sarcoma sụn (chondrosarcoma)."
+  },
+  {
+   "q": "Phân biệt dị dạng mạch bạch huyết thể nang lớn (cystic hygroma) và thể nang nhỏ (lymphangioma circumscriptum)?",
+   "a": "Thể nang lớn gồm các khoang nang bạch huyết lớn, mềm, thấu quang ở cổ, nách hoặc ngực. Thể nang nhỏ gồm đám mụn nước trong suốt hoặc lẫn máu trông như trứng ếch trên bề mặt da và niêm mạc, hay rỉ dịch bạch huyết và nhiễm khuẩn tái phát."
+  },
+  {
+   "q": "Bốn giai đoạn lâm sàng của dị dạng động tĩnh mạch (AVM) theo thang phân loại Schobinger là gì?",
+   "a": "Giai đoạn 1 (yên lặng): dát hồng ấm giống CM; Giai đoạn 2 (giãn rộng): khối phồng ấm đập nảy có rung miu; Giai đoạn 3 (phá hủy): đau dữ dội, loét, hoại tử mô hoặc tiêu xương; Giai đoạn 4 (mất bù): suy tim cung lượng cao."
+  },
+  {
+   "q": "Bệnh giãn mao mạch xuất huyết di truyền (HHT / Osler–Weber–Rendu) có các nguy cơ biến chứng nội tạng nguy hiểm nào?",
+   "a": "Do đột biến gen ENG hoặc ACVRL1, gây chảy máu cam tái diễn, giãn mao mạch da niêm và AVM nội tạng; AVM ở phổi có thể gây shunt phải - trái dẫn đến áp xe não hoặc đột quỵ tắc mạch do thuyên tắc nghịch thường."
+  },
+  {
+   "q": "Các nguyên tắc điều trị can thiệp cơ bản đối với từng loại dị dạng mạch máu là gì?",
+   "a": "PWS điều trị bằng laser màu xung (PDL); VM và LM nang lớn điều trị hiệu quả bằng tiêm xơ (sclerotherapy); AVM cần nút mạch chọn lọc phối hợp phẫu thuật cắt trọn ổ dị dạng, chống chỉ định thắt động mạch nuôi đơn thuần."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Vị trí phân bố nào của bớt rượu vang ở mặt có nguy cơ cao nhất kết hợp với tổn thương màng mềm não và mắt trong hội chứng Sturge–Weber?",
+   "o": [
+    "Nhánh V1 dây V vùng trán và mi mắt trên",
+    "Nhánh V2 dây V vùng má và gò má cùng bên",
+    "Nhánh V3 dây V vùng góc hàm và cằm dưới",
+    "Vùng quanh miệng và môi trên hai bên"
+   ],
+   "a": 0,
+   "e": "Bớt rượu vang (PWS) nằm trong vùng phân bố của nhánh mắt V1 dây thần kinh sinh ba (trán và mi mắt trên) có nguy cơ cao nhất liên quan đến hội chứng Sturge–Weber với tổn thương mạch máu màng mềm não cùng bên và tăng nhãn áp."
+  },
+  {
+   "q": "Đột biến gen nào sau đây liên quan đến bệnh dị dạng tĩnh mạch da niêm mạc có tính gia đình cũng như khoảng 50% dị dạng tĩnh mạch đơn phát?",
+   "o": [
+    "Đột biến mất chức năng của gen RASA1",
+    "Đột biến tăng chức năng của gen TEK (TIE-2)",
+    "Đột biến mất chức năng của gen GLMN",
+    "Đột biến hoạt hóa khảm của gen PIK3CA"
+   ],
+   "a": 1,
+   "e": "Đột biến gen TEK mã hóa thụ thể tyrosine kinase TIE-2 nội mô gây hoạt hóa thụ thể liên tục mà không cần phối tử, là nguyên nhân gây dị dạng tĩnh mạch da niêm di truyền gia đình (VMCM) và gặp trong phân nửa các ca dị dạng tĩnh mạch đơn phát."
+  },
+  {
+   "q": "Đặc điểm lâm sàng nào sau đây giúp phân biệt dị dạng cuộn mạch tĩnh mạch (GVM) với dị dạng tĩnh mạch thông thường?",
+   "o": [
+    "GVM xẹp hoàn toàn khi ấn và không đau",
+    "GVM thường đi kèm với sỏi tĩnh mạch nội mạch",
+    "GVM đau khi sờ nắn và chỉ xẹp một phần khi ép",
+    "GVM luôn luôn tự thoái triển ở tuổi dậy thì"
+   ],
+   "a": 2,
+   "e": "Khác với dị dạng tĩnh mạch thông thường (mềm, không đau, xẹp hoàn toàn khi ấn), dị dạng cuộn mạch tĩnh mạch (GVM) có các lớp tế bào cuộn mạch bao quanh nên thường đau nhức khi sờ nắn, chắc hơn và chỉ xẹp một phần khi bị đè ép."
+  },
+  {
+   "q": "Bệnh nhân có nhiều bớt tĩnh mạch dạng bóng cao su màu xanh ở da kèm thiếu máu thiếu sắt mạn tính do xuất huyết tiêu hóa tái diễn là biểu hiện của hội chứng nào?",
+   "o": [
+    "Hội chứng Klippel–Trenaunay phức hợp",
+    "Hội chứng Proteus phì đại mô mềm",
+    "Hội chứng Maffucci kèm u sụn",
+    "Hội chứng bớt bóng cao su màu xanh (Bean)"
+   ],
+   "a": 3,
+   "e": "Hội chứng bớt bóng cao su màu xanh (Blue rubber bleb nevus syndrome / Bean syndrome) đặc trưng bởi các nốt tĩnh mạch màu xanh đen hình vòm bóp xẹp dạng cao su trên da và dị dạng tĩnh mạch đường ruột gây chảy máu và thiếu máu thiếu sắt."
+  },
+  {
+   "q": "Hội chứng Maffucci đặc trưng bởi sự phối hợp giữa dị dạng tĩnh mạch ngoài da với tổn thương nào sau đây?",
+   "o": [
+    "Nhiều u nội sụn (enchondromas) ở xương",
+    "Tật không có móng và xương bánh chè",
+    "U xơ thần kinh dạng đám rối vùng cổ",
+    "Dị dạng động tĩnh mạch khổng lồ ở não"
+   ],
+   "a": 0,
+   "e": "Hội chứng Maffucci là bệnh lý không di truyền kết hợp giữa các nốt dị dạng tĩnh mạch ở mô mềm (có hình ảnh mô học của u mạch máu tế bào thoi) với nhiều u nội sụn (enchondromas) ở xương, có nguy cơ tiến triển thành sarcoma sụn."
+  },
+  {
+   "q": "Theo thang phân loại Schobinger, dị dạng động tĩnh mạch ở giai đoạn 3 (phá hủy) có đặc điểm lâm sàng nào sau đây?",
+   "o": [
+    "Chỉ biểu hiện dát đỏ ấm giống bớt mao mạch",
+    "Đau nhức dữ dội kèm loét da và tiêu xương",
+    "Khối phồng đập nảy có rung miu nhưng không đau",
+    "Suy tim cung lượng cao gây khó thở khi gắng sức"
+   ],
+   "a": 1,
+   "e": "Giai đoạn 3 (destruction) theo Schobinger đặc trưng bởi sự phá hủy mô tiến triển: đau nhức dữ dội, loét da hoại tử khó lành, chảy máu tái diễn hoặc ăn mòn tiêu xương; trong khi giai đoạn 4 mới có suy tim cung lượng cao mất bù."
+  },
+  {
+   "q": "Cơ chế gây áp xe não hoặc đột quỵ tắc mạch ở bệnh nhân mắc bệnh giãn mao mạch xuất huyết di truyền (HHT) có AVM ở phổi là gì?",
+   "o": [
+    "Nhiễm khuẩn huyết từ ổ áp xe quanh cuống răng",
+    "Vỡ túi phình động mạch thông trước trong sọ",
+    "Huyết khối hoặc vi khuẩn đi tắt qua shunt AVM phổi",
+    "Thiếu oxy não mạn tính do đa hồng cầu bù trừ"
+   ],
+   "a": 2,
+   "e": "Ở bệnh nhân HHT có AVM ở phổi, luồng thông động - tĩnh mạch làm mất đi màng lọc mao mạch phổi bình thường, khiến cho cục huyết khối hoặc mảnh sùi vi khuẩn từ tĩnh mạch ngoại vi đi thẳng sang tuần hoàn não gây đột quỵ hoặc áp xe não do thuyên tắc nghịch thường."
+  },
+  {
+   "q": "Tình trạng đông máu nội mạch khu trú (LIC) thường gặp trong dị dạng tĩnh mạch diện tích lớn được đặc trưng bởi xét nghiệm nào?",
+   "o": [
+    "Giảm sâu tiểu cầu và INR kéo dài nghiêm trọng",
+    "Tăng vọt nồng độ kháng thể kháng phospholipid",
+    "Thời gian máu chảy kéo dài nhưng D-dimer bình thường",
+    "Tăng cao nồng độ D-dimer và fibrinogen giảm nhẹ"
+   ],
+   "a": 3,
+   "e": "LIC trong dị dạng tĩnh mạch diện tích lớn là quá trình đông máu tiêu thụ chậm tại chỗ, đặc trưng bởi nồng độ D-dimer tăng rất cao, fibrinogen bình thường hoặc giảm nhẹ, trong khi số lượng tiểu cầu thường bình thường hoặc chỉ giảm nhẹ."
+  },
+  {
+   "q": "Trong điều trị dị dạng động tĩnh mạch (AVM) ngoài da, hành động can thiệp nào sau đây bị chống chỉ định vì làm tổn thương tiến triển trầm trọng hơn?",
+   "o": [
+    "Thắt động mạch nuôi đơn thuần không lấy ổ dị dạng",
+    "Nút mạch chọn lọc bằng cồn tuyệt đối trước mổ",
+    "Phẫu thuật cắt trọn toàn bộ khối dị dạng mạch",
+    "Chăm sóc bảo tồn và theo dõi định kỳ giai đoạn 1"
+   ],
+   "a": 0,
+   "e": "Thắt động mạch nuôi đơn thuần là một sai lầm nghiêm trọng trong điều trị AVM vì sẽ gây thiếu máu cục bộ kích thích tăng sinh mạch bàng hệ dữ dội và làm mất đường tiếp cận nội mạch để can thiệp nút mạch sau này."
+  },
+  {
+   "q": "Phương pháp điều trị tiêu chuẩn hàng đầu hiện nay đối với bớt rượu vang ở vùng mặt nhằm làm mờ tổn thương và ngừa phì đại da là gì?",
+   "o": [
+    "Phẫu thuật ghép da dày toàn bộ vùng mặt",
+    "Laser màu xung vi điểm bước sóng chọn lọc (PDL)",
+    "Áp lạnh bằng nitơ lỏng nhiều chu kỳ liên tiếp",
+    "Tiêm xơ nội tổn thương bằng dung dịch bọt polidocanol"
+   ],
+   "a": 1,
+   "e": "Laser màu xung (PDL, pulsed dye laser bước sóng 585 hoặc 595 nm) là tiêu chuẩn vàng trong điều trị bớt rượu vang, giúp quang đông chọn lọc các mao mạch ectatic nông mà không gây sẹo, nên tiến hành sớm từ tuổi nhũ nhi."
+  },
+  {
+   "q": "Dị dạng mạch bạch huyết thể nang nhỏ (lymphangioma circumscriptum) thường biểu hiện thương tổn cơ bản nào trên da?",
+   "o": [
+    "Các mảng sẩn sùi tăng sừng màu nâu đen thô ráp",
+    "Khối u nang dưới da thấu quang kích thước lớn",
+    "Đám mụn nước nhỏ trong suốt hoặc lẫn máu dạng trứng ếch",
+    "Dát hồng ban đồng nhất biến mất khi dùng kính đè"
+   ],
+   "a": 2,
+   "e": "Dị dạng mạch bạch huyết thể nang nhỏ đặc trưng bởi từng đám mụn nước nhỏ chứa dịch trong suốt hoặc màu đỏ tím do lẫn máu, xếp san sát giống trứng ếch, dễ rỉ dịch khi va chạm và tái phát từng đợt viêm quầng."
+  },
+  {
+   "q": "Dị tật nào sau đây ở chi dưới là đặc trưng của hội chứng Proteus giúp phân biệt với các hội chứng phì đại khác?",
+   "o": [
+    "Dị dạng động tĩnh mạch dòng chảy cao gây cụt chi",
+    "Giãn tĩnh mạch nông dọc mặt ngoài chân từ nhỏ",
+    "Phù bạch huyết cứng ngắc không để lại vết lõm",
+    "Bớt mô liên kết dạng nếp gấp não ở lòng bàn chân"
+   ],
+   "a": 3,
+   "e": "Bớt mô liên kết dạng nếp gấp não ở lòng bàn chân hoặc bàn tay (cerebriform connective tissue nevus) là dấu hiệu lâm sàng mang tính đặc hiệu rất cao cho hội chứng Proteus do đột biến khảm gen AKT1."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "104.10",
+   "img": "c104/104.10.jpg",
+   "kind": "dauhieu",
+   "q": "Thương tổn dày sừng dạng nếp gấp não ở lòng bàn chân của một bệnh nhân có phì đại không cân xứng các chi như hình ảnh. Dấu hiệu này đặc trưng cho hội chứng nào?",
+   "o": [
+    "Hội chứng Proteus",
+    "Hội chứng Klippel–Trenaunay",
+    "Hội chứng CLOVES",
+    "Hội chứng Maffucci"
+   ],
+   "a": 0,
+   "e": "Hình 104.10 thể hiện bớt mô liên kết dạng nếp gấp não (cerebriform connective tissue nevus) ở lòng bàn chân, là dấu hiệu lâm sàng đặc trưng gần như bệnh sinh cho hội chứng Proteus (do đột biến khảm hoạt hóa gen AKT1).",
+   "cap": "Hình 104.10: Bớt mô liên kết dạng nếp gấp não ở lòng bàn chân ở một người đàn ông mắc hội chứng Proteus",
+   "cap_en": "Plantar cerebriform connective tissue nevus in a man with Proteus syndrome."
+  },
+  {
+   "id": "104.15",
+   "img": "c104/104.15.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhân có nhiều nốt sẩn màu xanh đậm dạng vòm, bóp xẹp như cao su trên da và kèm dị dạng tĩnh mạch sâu như hình ảnh. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Hội chứng Gardner đa polyp",
+    "Hội chứng bớt bóng cao su màu xanh",
+    "Bệnh Rendu–Osler–Weber",
+    "Hội chứng Sturge–Weber"
+   ],
+   "a": 1,
+   "e": "Hình 104.15 mô tả hội chứng bớt bóng cao su màu xanh (Blue rubber bleb nevus syndrome / Bean syndrome) với các nốt tĩnh mạch màu xanh đen hình vòm bóp xẹp dạng bóng cao su trên da, hay đi kèm dị dạng tĩnh mạch đường ruột gây chảy máu và thiếu máu mạn tính.",
+   "cap": "Hình 104.15: Hội chứng bớt bóng cao su màu xanh",
+   "cap_en": "Blue rubber bleb nevus syndrome. Small blue venous nodules are superimposed on a large subcutaneous venous malformation in this girl."
+  },
+  {
+   "id": "104.16",
+   "img": "c104/104.16.jpg",
+   "kind": "chandoan",
+   "q": "Tổn thương dạng mảng gồ ghề màu xanh tím, đau khi sờ nắn và chỉ xẹp một phần khi đè ép ở đoạn xa chi dưới như hình ảnh. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Dị dạng mao mạch vết rượu vang",
+    "Dị dạng động tĩnh mạch phá hủy",
+    "Dị dạng cuộn mạch tĩnh mạch",
+    "Bệnh lý mạch máu dạng mạng lưới"
+   ],
+   "a": 2,
+   "e": "Hình 104.16 minh họa dị dạng cuộn mạch tĩnh mạch (glomuvenous malformation / GVM) dạng mảng ở cẳng chân; tổn thương gồm các tĩnh mạch giãn được bao quanh bởi các lớp tế bào cuộn mạch, có tính chất đau khi chạm vào và chỉ xẹp một phần khi ấn đè do đột biến gen GLMN.",
+   "cap": "Hình 104.16: Dị dạng cuộn mạch tĩnh mạch dạng mảng ở đoạn xa chi dưới",
+   "cap_en": "Plaque-type glomuvenous malformation on the distal lower extremity."
+  },
+  {
+   "id": "104.17",
+   "img": "c104/104.17.jpg",
+   "kind": "chandoan",
+   "q": "Bàn tay biến dạng do kết hợp giữa các nốt dị dạng tĩnh mạch dưới da và nhiều u nội sụn (enchondromas) có sỏi tĩnh mạch trên phim X-quang như hình. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Hội chứng Ollier đơn thuần",
+    "Hội chứng Klippel–Trenaunay",
+    "Bệnh xơ cứng củ Bourneville",
+    "Hội chứng Maffucci"
+   ],
+   "a": 3,
+   "e": "Hình 104.17 thể hiện hội chứng Maffucci với sự kết hợp kinh điển giữa các khối dị dạng tĩnh mạch dạng nốt (mô học thường là u mạch tế bào thoi) và các u nội sụn (enchondromas) gây biến dạng xương bàn ngón tay kèm nhiều sỏi tĩnh mạch vôi hóa trên X-quang.",
+   "cap": "Hình 104.17: Hội chứng Maffucci",
+   "cap_en": "Maffucci syndrome. Nodular venous malformations and enchondromas distort the hand; radiograph demonstrates an enchondroma and multiple phleboliths."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

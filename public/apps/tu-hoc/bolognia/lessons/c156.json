@@ -1,0 +1,238 @@
+{
+ "ch": 156,
+ "section": 22,
+ "title_vi": "Hút mỡ",
+ "title_en": "Liposuction",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Trình bày chỉ định và chống chỉ định của hút mỡ bằng kỹ thuật gây tê phồng (tumescent liposuction)",
+  "Xác định thành phần công thức gây tê phồng của Klein và liều an toàn tối đa của lidocaine",
+  "Mô tả các loại dụng cụ ống hút mỡ (cannula) đường kính nhỏ và kỹ thuật tạo đường hầm bắt chéo",
+  "Phân tích các phương pháp hỗ trợ hút mỡ gồm năng lượng siêu âm (UAL), năng lượng cơ học (PAL) và laser (LAL)",
+  "Nhận biết các biến chứng tiềm tàng của hút mỡ và quy trình chăm sóc, băng ép hậu phẫu"
+ ],
+ "read": [
+  {
+   "t": "Tổng quan và lịch sử phát triển hút mỡ (Introduction and history)"
+  },
+  {
+   "t": "Chỉ định thẩm mỹ và ngoài thẩm mỹ (Indications and non-cosmetic uses)"
+  },
+  {
+   "t": "Đánh giá tiền phẫu và chống chỉ định (Preoperative assessment and contraindications)"
+  },
+  {
+   "t": "Kỹ thuật gây tê phồng Klein và dược lý học (Tumescent technique and pharmacology)"
+  },
+  {
+   "t": "Dụng cụ và các loại ống thông hút mỡ (Instrumentation and microcannulas)"
+  },
+  {
+   "t": "Các công nghệ hút mỡ hỗ trợ năng lượng (Energy-assisted liposuction: UAL, PAL, LAL)"
+  },
+  {
+   "t": "Chăm sóc hậu phẫu và băng ép (Postoperative care and compression)"
+  },
+  {
+   "t": "Phát hiện và phòng ngừa biến chứng (Complications and prevention)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Kỹ thuật hút mỡ gây tê phồng (tumescent liposuction) do ai phát minh và phát triển vào năm nào?",
+   "a": "Do bác sĩ da liễu Jeffrey Klein phát minh vào năm 1985, cho phép hút mỡ hoàn toàn dưới gây tê tại chỗ an toàn với lượng mất máu tối thiểu."
+  },
+  {
+   "q": "Liều an toàn tối đa của lidocaine khi sử dụng trong kỹ thuật gây tê phồng là bao nhiêu?",
+   "a": "Liều an toàn tối đa cho phép lên tới 35 mg/kg thể trọng (hoặc tới 45-55 mg/kg trong một số hướng dẫn chuyên sâu), cao hơn nhiều so với nồng độ chuẩn thương mại."
+  },
+  {
+   "q": "Thành phần kinh điển trong 1 lít dung dịch gây tê phồng chuẩn theo công thức của Klein gồm những gì?",
+   "a": "Gồm 1 lít nước muối sinh lý 0,9%, 50 ml lidocaine 1% (500 mg), 1 ml epinephrine 1:1.000 (1 mg) và 10 ml sodium bicarbonate 8,4%."
+  },
+  {
+   "q": "Vai trò của việc bổ sung sodium bicarbonate 8,4% vào dung dịch gây tê phồng là gì?",
+   "a": "Trung hòa tính toan của dung dịch lidocaine, đưa pH gần tới pKa của thuốc giúp giảm đau rát khi tiêm và tăng tỷ lệ dạng base tự do ngấm nhanh vào tế bào thần kinh."
+  },
+  {
+   "q": "Lượng máu mất trung bình cho mỗi lít mỡ nguyên chất hút ra bằng kỹ thuật gây tê phồng là bao nhiêu?",
+   "a": "Nhờ tác dụng co mạch mạnh mẽ kéo dài của epinephrine nồng độ loãng, lượng máu toàn phần mất đi chỉ dưới 12 ml cho mỗi lít mỡ nguyên chất hút ra."
+  },
+  {
+   "q": "Tại sao bupivacaine tuyệt đối không được dùng thay thế cho lidocaine trong dung dịch gây tê phồng?",
+   "a": "Vì bupivacaine có khoảng cách an toàn hẹp và độc tính trên tim cực kỳ nguy hiểm, có thể gây ức chế cơ tim và loạn nhịp thất khó hồi phục khi ngấm liều cao."
+  },
+  {
+   "q": "Các chỉ định điều trị ngoài thẩm mỹ (non-cosmetic indications) được chấp thuận của hút mỡ là gì?",
+   "a": "Bao gồm điều trị u mỡ (lipoma) kích thước lớn, bệnh tăng tiết mồ hôi nách (axillary hyperhidrosis), phì đại tuyến vú ở nam (gynecomastia) và loạn dưỡng mỡ do thuốc HIV."
+  },
+  {
+   "q": "Ưu điểm của việc sử dụng ống thông hút mỡ đường kính nhỏ (microcannula ≤ 3 mm) là gì?",
+   "a": "Tạo các đường hầm mịn bắt chéo trong khoang mỡ, bảo tồn tối đa mạng mạch máu và thần kinh bì, giảm đau, giảm nguy cơ gồ ghề lồi lõm bề mặt da."
+  },
+  {
+   "q": "Nguyên lý và ưu điểm của hút mỡ hỗ trợ năng lượng cơ học (Power-Assisted Liposuction - PAL) là gì?",
+   "a": "Đầu cannula dao động tịnh tiến nhanh nhờ động cơ điện hoặc khí nén, giúp phá vỡ các bè xơ mỡ dai dẳng dễ dàng mà không làm mỏi tay phẫu thuật viên."
+  },
+  {
+   "q": "Tại sao hút mỡ nông (superficial liposuction) ở nách lại có thể điều trị hiệu quả bệnh tăng tiết mồ hôi nách?",
+   "a": "Các lỗ hút và cạnh của cannula khi di chuyển sát mặt dưới lớp bì sẽ nạo bỏ và phá hủy cơ học các tuyến mồ hôi eccrine và apocrine khu trú ở ranh giới bì - mỡ."
+  },
+  {
+   "q": "Dấu hiệu sớm của ngộ độc toàn thân do thuốc tê lidocaine bao gồm những triệu chứng nào?",
+   "a": "Tê bì quanh miệng, vị kim loại trong miệng, ù tai, hoa mắt chóng mặt, nói lắp, run giật cơ, lú lẫn và có thể tiến triển thành co giật rồi ngừng tim."
+  },
+  {
+   "q": "Những nhóm thuốc nào cần ngừng trước phẫu thuật hút mỡ do tương tác chuyển hóa làm tăng nồng độ lidocaine máu qua enzym CYP3A4?",
+   "a": "Các thuốc ức chế enzym cytochrom P450 3A4 như kháng sinh macrolid (erythromycin), kháng nấm azole, thuốc ức chế protease điều trị HIV và thuốc ức chế kênh canxi."
+  },
+  {
+   "q": "Tại sao không nên khâu kín hoàn toàn các lỗ rạch da đưa cannula sau khi hút mỡ gây tê phồng?",
+   "a": "Để hở hoặc khâu lỏng cho phép lượng dịch tê thừa và máu huyết thanh thoát tự nhiên ra ngoài trong 24-48 giờ đầu, giúp giảm phù nề, bầm tím và giảm đau nhanh chóng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tác giả nào là người đã phát minh và công bố kỹ thuật hút mỡ gây tê phồng (tumescent liposuction) vào năm 1985?",
+   "o": [
+    "Arpad Fischer",
+    "Pierre Fournier",
+    "Yves-Gerard Illouz",
+    "Jeffrey Klein"
+   ],
+   "a": 3,
+   "e": "Jeffrey Klein là bác sĩ da liễu người Mỹ đã phát minh ra kỹ thuật gây tê phồng (tumescent anesthesia) vào năm 1985, tạo nên cuộc cách mạng về độ an toàn trong hút mỡ."
+  },
+  {
+   "q": "Liều an toàn tối đa của lidocaine được khuyến cáo cho phép trong kỹ thuật hút mỡ gây tê phồng chuẩn theo Klein là bao nhiêu?",
+   "o": [
+    "7 mg/kg thể trọng",
+    "15 mg/kg thể trọng",
+    "35 mg/kg thể trọng",
+    "70 mg/kg thể trọng"
+   ],
+   "a": 2,
+   "e": "Dung dịch nồng độ loãng kết hợp epinephrine hấp thu rất chậm vào tuần hoàn, cho phép liều an toàn tối đa của lidocaine trong gây tê phồng lên tới 35 mg/kg."
+  },
+  {
+   "q": "Thành phần kinh điển trong 1 lít dung dịch gây tê phồng của Klein bao gồm những chất nào sau đây?",
+   "o": [
+    "1 lít Ringer lactat phối hợp với 20 ml bupivacaine 0,5% và 2 mg adrenaline",
+    "1 lít nước cất pha loãng với 100 ml dung dịch lidocaine 2% có chất bảo quản",
+    "1 lít nước muối sinh lý 0,9% kết hợp 500 mg lidocaine, 1 mg epinephrine và 10 ml NaHCO3 8,4%",
+    "1 lít dung dịch glucose 5% hòa tan 1.000 mg lidocaine và 50 ml hyaluronidase"
+   ],
+   "a": 2,
+   "e": "Công thức chuẩn: 1 lít NaCl 0,9% + 50 ml lidocaine 1% (500 mg) + 1 ml epinephrine 1:1.000 (1 mg) + 10 ml sodium bicarbonate 8,4%."
+  },
+  {
+   "q": "Vai trò chủ yếu của việc thêm sodium bicarbonate (NaHCO3) 8,4% vào dung dịch gây tê phồng là gì?",
+   "o": [
+    "Tăng áp lực thẩm thấu giúp làm vỡ trực tiếp màng tế bào mỡ",
+    "Nâng pH dung dịch toan của lidocaine về mức sinh lý giúp giảm đau rát khi tiêm",
+    "Ức chế hoạt động của enzym gan CYP3A4 để kéo dài thời gian tê",
+    "Tiêu diệt vi khuẩn Gram âm có khả năng nhiễm trùng vết mổ"
+   ],
+   "a": 1,
+   "e": "Lidocaine đóng lọ thường có tính toan (pH ~ 4,5); thêm NaHCO3 giúp nâng pH gần tới pKa của lidocaine (~7,9), làm giảm cảm giác bỏng rát khi tiêm và tăng tốc độ khởi phát tê."
+  },
+  {
+   "q": "Nhờ tác dụng co mạch kéo dài của epinephrine trong dung dịch tê phồng, lượng máu toàn phần mất đi trung bình cho mỗi lít mỡ hút ra là bao nhiêu?",
+   "o": [
+    "Dưới 12 ml",
+    "Khoảng 100 đến 150 ml",
+    "Khoảng 250 đến 350 ml",
+    "Hơn 500 ml"
+   ],
+   "a": 0,
+   "e": "Kỹ thuật tumescent làm giảm lượng máu mất xuống mức cực thấp, trung bình dưới 12 ml máu toàn phần cho mỗi 1.000 ml mỡ nguyên chất hút ra."
+  },
+  {
+   "q": "Tại sao thuốc tê bupivacaine (Marcaine) tuyệt đối không bao giờ được dùng thay thế lidocaine trong kỹ thuật gây tê phồng diện rộng?",
+   "o": [
+    "Thời gian tác dụng của bupivacaine quá ngắn dưới 15 phút",
+    "Gây co mạch ngoại biên quá mức dẫn đến hoại tử toàn bộ vạt da",
+    "Nguy cơ độc tính cơ tim rất cao và khó hồi phục khi dùng liều lượng lớn",
+    "Làm đông vón tức thì lipid trong mô mỡ làm nghẽn ống hút"
+   ],
+   "a": 2,
+   "e": "Bupivacaine gắn kết mạnh và chậm tách khỏi kênh natri cơ tim, gây độc tính tim nặng nề (loạn nhịp thất khó hồi phục) nên chống chỉ định dùng trong gây tê phồng."
+  },
+  {
+   "q": "Chỉ định điều trị nào sau đây là một ứng dụng ngoài thẩm mỹ (non-cosmetic) đã được chứng minh hiệu quả cao của kỹ thuật hút mỡ?",
+   "o": [
+    "Bệnh béo phì bệnh lý toàn thân với chỉ số BMI > 40",
+    "Hội chứng cushing do u tuyến yên tăng tiết ACTH",
+    "Bệnh tăng tiết mồ hôi nách khu trú (axillary hyperhidrosis)",
+    "Phù bạch huyết giai đoạn muộn có xơ hóa cứng toàn bộ chi"
+   ],
+   "a": 2,
+   "e": "Hút mỡ nông vùng nách (superficial axillary liposuction) giúp nạo bỏ các tuyến mồ hôi nách, là phương pháp điều trị ngoại khoa hiệu quả cho chứng tăng tiết mồ hôi nách đề kháng."
+  },
+  {
+   "q": "Bệnh nhân đang chuẩn bị hút mỡ có thể tăng nguy cơ ngộ độc lidocaine nếu đang dùng đồng thời thuốc nào ức chế enzym CYP3A4 sau đây?",
+   "o": [
+    "Dung dịch sát khuẩn chlorhexidine",
+    "Vitamin C liều cao",
+    "Thuốc giảm đau paracetamol",
+    "Kháng sinh erythromycin"
+   ],
+   "a": 3,
+   "e": "Lidocaine được chuyển hóa chủ yếu qua men gan cytochrome P450 3A4; các chất ức chế enzym này như erythromycin, clarithromycin, ketoconazole làm chậm chuyển hóa và tăng độc tính lidocaine."
+  },
+  {
+   "q": "Triệu chứng sớm nào trên hệ thần kinh gợi ý bệnh nhân bắt đầu bị ngộ độc nồng độ lidocaine máu?",
+   "o": [
+    "Tê râm ran quanh miệng, vị kim loại ở lưỡi, hoa mắt và ù tai",
+    "Mất toàn bộ thị lực hai mắt đột ngột kèm xuất huyết võng mạc",
+    "Liệt mềm hai chi dưới đột ngột không kèm rối loạn cảm giác",
+    "Hôn mê sâu kèm ngừng thở hoàn toàn ngay trong phút đầu tiên"
+   ],
+   "a": 0,
+   "e": "Dấu hiệu ngộ độc sớm của lidocaine xuất hiện trên hệ thần kinh trung ương gồm: tê bì quanh miệng, cảm giác có vị kim loại, ù tai, chóng mặt, run cơ trước khi tiến triển co giật."
+  },
+  {
+   "q": "Tại sao trong kỹ thuật hút mỡ bằng ống thông vi thể (microcannula), phẫu thuật viên cần di chuyển cannula theo các hướng bắt chéo nhau (criss-crossing)?",
+   "o": [
+    "Làm đứt hoàn toàn toàn bộ các vách xơ và mạng lưới thần kinh bì sâu",
+    "Đảm bảo hút mỡ đều đặn ở nhiều góc độ và ngăn ngừa rãnh lõm lồi bề mặt da",
+    "Tăng tối đa lượng máu chảy vào ống hút để rửa sạch tế bào mỡ thừa",
+    "Đẩy nhanh tốc độ phẫu thuật để hoàn thành ca mổ trong vòng mười phút"
+   ],
+   "a": 1,
+   "e": "Kỹ thuật tạo đường hầm bắt chéo (criss-crossing) giúp phân bố đều thể tích mỡ được lấy ra, tạo đường nét mượt mà và ngăn ngừa các biến dạng lồi lõm không mong muốn."
+  },
+  {
+   "q": "Ngay sau khi kết thúc ca hút mỡ gây tê phồng, phác đồ xử trí vết rạch và chăm sóc được khuyến cáo nhằm giảm bầm tím và phù nề là gì?",
+   "o": [
+    "Khâu kín khít hai lớp chỉ không tiêu và bất động bệnh nhân tại giường 7 ngày",
+    "Để hở hoặc khâu lỏng lỗ rạch, đặt gạc thấm hút và mặc quần áo băng ép chuyên dụng",
+    "Chiếu đèn sưởi hồng ngoại cường độ cao liên tục lên vùng da vừa hút",
+    "Bơm dung dịch cồn sát trùng vào khoang mỡ để tiệt trùng mô ngầm"
+   ],
+   "a": 1,
+   "e": "Để hở hoặc khâu lỏng vết rạch giúp thoát tự do lượng dịch tê thừa trong 24-48 giờ đầu, kết hợp băng ép giúp giảm phù nề, bầm tím và đẩy nhanh tốc độ phục hồi."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "156.6",
+   "img": "c156/156.6.jpg",
+   "kind": "dauhieu",
+   "q": "Kỹ thuật hút mỡ nông vùng nách được minh họa trong hình nhằm mục đích điều trị bệnh lý nào?",
+   "o": [
+    "U mỡ khổng lồ lành tính vùng hố nách",
+    "Bệnh tăng tiết mồ hôi nách (axillary hyperhidrosis)",
+    "Viêm tuyến mồ hôi mủ giai đoạn tạo đường rò",
+    "Nhiễm nấm sợi da nách mạn tính"
+   ],
+   "a": 1,
+   "e": "Hình 156.6 thể hiện thủ thuật hút mỡ nông vùng nách (superficial axillary liposuction) nhằm phá hủy và nạo bỏ tuyến mồ hôi để điều trị bệnh tăng tiết mồ hôi nách kháng trị.",
+   "cap": "Hình 156.6: Hút mỡ nông vùng nách được thực hiện để cải thiện bệnh tăng tiết mồ hôi nách (Superficial axillary liposuction performed to improve axillary hyperhidrosis).",
+   "cap_en": "Superficial liposuction of the axilla is performed for improvement of hyperhidrosis."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

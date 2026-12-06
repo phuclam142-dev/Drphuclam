@@ -1,0 +1,313 @@
+{
+ "ch": 103,
+ "section": 17,
+ "title_vi": "U mạch máu ở trẻ nhũ nhi",
+ "title_en": "Infantile Hemangiomas",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt u mạch máu ở trẻ nhũ nhi (IH) với dị dạng mạch máu và các u mạch máu khác về dịch tễ học, diễn tiến và hóa mô miễn dịch GLUT-1",
+  "Nắm rõ các giai đoạn phát triển tự nhiên (tiền triệu, tăng sinh sớm/muộn, bình nguyên, thoái triển) và hình thái khu trú, sâu hoặc phân đoạn",
+  "Nhận diện các biến chứng tại chỗ (loét, đau, cản trở thị giác, tắc nghẽn đường thở) và các hội chứng phối hợp như PHACE(S) và LUMBAR",
+  "Đánh giá nguy cơ và chỉ định tầm soát tổn thương nội tạng (đặc biệt u máu gan, suy giáp tiêu thụ, suy tim) khi có từ năm u da trở lên",
+  "Nắm vững phác đồ điều trị bằng propranolol đường uống (chỉ định, liều lượng, theo dõi hạ đường huyết/nhịp chậm) và các liệu pháp bổ trợ"
+ ],
+ "read": [
+  {
+   "t": "Phân loại sinh học các bớt mạch máu (Biologic classification of vascular birthmarks)"
+  },
+  {
+   "t": "Dịch tễ học và cơ chế bệnh sinh (Epidemiology and pathogenesis)"
+  },
+  {
+   "t": "Đặc điểm lâm sàng và diễn tiến tự nhiên (Clinical features and natural history)"
+  },
+  {
+   "t": "Các biến chứng và tổn thương phối hợp: Hội chứng PHACE(S) và LUMBAR (Complications and associated syndromes)"
+  },
+  {
+   "t": "Tổn thương nội tạng và u mạch máu bẩm sinh: RICH và NICH (Visceral involvement and congenital hemangiomas)"
+  },
+  {
+   "t": "Hiện tượng Kasabach–Merritt và u máu liên quan (Kasabach–Merritt phenomenon)"
+  },
+  {
+   "t": "Chẩn đoán hình ảnh và hóa mô miễn dịch GLUT-1 (Imaging and GLUT-1 immunohistochemistry)"
+  },
+  {
+   "t": "Quản lý và điều trị: propranolol, timolol tại chỗ và chăm sóc loét (Management and treatment)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Hệ thống phân loại bớt mạch máu của ISSVA phân chia các tổn thương mạch máu ra sao?",
+   "a": "Phân chia thành hai nhóm chính: U mạch máu (vascular tumors - có sự tăng sinh tế bào nội mô như u máu nhũ nhi, u máu bẩm sinh, u mạch chùm, KHE) và Dị dạng mạch máu (vascular malformations - bất thường cấu trúc không tăng sinh tế bào, lớn lên tỷ lệ theo cơ thể và tồn tại vĩnh viễn)."
+  },
+  {
+   "q": "Những yếu tố dịch tễ học nào liên quan chặt chẽ đến sự xuất hiện của u mạch máu trẻ nhũ nhi?",
+   "a": "Là u lành tính phổ biến nhất ở nhũ nhi (tỷ lệ 4–5%). Bệnh ưu thế rõ ở trẻ gái (tỷ lệ 2–5:1, ca nặng lên tới 7:1), trẻ sinh non nhẹ cân dưới 1000g (23–30%), mẹ lớn tuổi, đa thai và tiền sử sinh thiết gai nhau (CVS)."
+  },
+  {
+   "q": "Diễn tiến tự nhiên kinh điển của u mạch máu ở trẻ nhũ nhi diễn ra như thế nào?",
+   "a": "Khởi phát sau sinh vài tuần từ tổn thương tiền triệu (dát giảm sắc tố, giãn mạch hoặc quầng tái), tăng sinh mạnh nhất trong 3–5 tháng đầu (đạt 80% thể tích tối đa lúc 3,2 tháng tuổi), sau đó bước vào giai đoạn thoái triển chậm kéo dài nhiều năm (50% thoái triển lúc 5 tuổi, 70% lúc 7 tuổi, 90% lúc 9 tuổi)."
+  },
+  {
+   "q": "Các thể lâm sàng theo độ sâu của u mạch máu ở trẻ nhũ nhi gồm những dạng nào?",
+   "a": "Gồm thể nông (chiếm 50–60%, mảng gồ màu đỏ tươi, bề mặt múi mịn dạng quả dâu), thể sâu (khoảng 15%, khối gồ chắc ở hạ bì màu xanh nhạt hoặc màu da, có thể nghe âm thổi) và thể hỗn hợp (chiếm 25–35%, kết hợp cả thành phần nông và sâu)."
+  },
+  {
+   "q": "Dấu ấn hóa mô miễn dịch GLUT-1 có giá trị chẩn đoán phân biệt như thế nào?",
+   "a": "Tế bào nội mô của u mạch máu trẻ nhũ nhi dương tính mạnh và đồng nhất với GLUT-1 ở tất cả các giai đoạn (tăng sinh và thoái triển). Ngược lại, tất cả các dị dạng mạch máu, u mạch máu bẩm sinh (RICH, NICH), u mạch chùm và KHE đều âm tính với GLUT-1."
+  },
+  {
+   "q": "Hội chứng PHACE(S) bao gồm những bất thường lâm sàng phối hợp then chốt nào?",
+   "a": "Kết hợp giữa u máu phân đoạn lớn vùng mặt (≥5 cm) với: Dị tật hố sau (Posterior fossa), U mạch máu (Hemangiomas), Dị dạng động mạch não (Arterial anomalies), Dị tật tim/hẹp eo động mạch chủ (Cardiac/coarctation), Dị tật mắt (Eye anomalies) và Khe hở xương ức (Sternal cleft)."
+  },
+  {
+   "q": "Hội chứng LUMBAR (SACRAL/PELVIS) có các biểu hiện đặc trưng nào cần tầm soát?",
+   "a": "Gồm u máu phân đoạn vùng thắt lưng cùng kết hợp với tật nứt đốt sống (spinal dysraphism), u mỡ tủy, bất thường niệu dục, dị tật hậu môn trực tràng, bất thường động mạch và biến dạng xương chi dưới."
+  },
+  {
+   "q": "U mạch máu vùng phân bố dạng râu (beard distribution) cảnh báo nguy cơ biến chứng gì?",
+   "a": "Tổn thương ở cằm, môi dưới, cổ trước và góc hàm có nguy cơ rất cao kèm u mạch máu hạ thanh môn (subglottic hemangioma), gây thở rít thanh quản và suy hô hấp tắc nghẽn, cần chỉ định nội soi thanh quản sớm."
+  },
+  {
+   "q": "U mạch máu bẩm sinh (RICH và NICH) có đặc điểm lâm sàng và hóa mô miễn dịch gì khác với u máu nhũ nhi?",
+   "a": "Đã phát triển hoàn chỉnh ngay khi sinh và đều âm tính với GLUT-1. RICH thoái triển nhanh trong năm đầu đời để lại mô xơ mỡ chùng nhão; NICH không thoái triển mà lớn lên tương ứng theo sự phát triển của cơ thể trẻ."
+  },
+  {
+   "q": "Hiện tượng Kasabach–Merritt (KMP) xuất hiện trên nền những u mạch máu nào?",
+   "a": "KMP đặc trưng bởi giảm tiểu cầu sâu và đông máu nội mạch tiêu thụ do bẫy tiểu cầu. Tình trạng này không xảy ra ở u mạch máu nhũ nhi thông thường mà chỉ gặp ở u nội mô mạch máu dạng Kaposi (KHE) hoặc u mạch chùm (tufted angioma)."
+  },
+  {
+   "q": "Chỉ định và phương tiện tầm soát u mạch máu nội tạng ở trẻ nhũ nhi là gì?",
+   "a": "Trẻ có từ 5 u mạch máu ngoài da trở lên cần được siêu âm bụng tầm soát u máu gan. U máu gan lớn hoặc lan tỏa có thể gây suy tim cung lượng cao và suy giáp tiêu thụ do enzyme type 3 iodothyronine deiodinase làm bất hoạt hormone tuyến giáp."
+  },
+  {
+   "q": "Các nguyên tắc chính trong xử trí biến chứng loét của u mạch máu trẻ nhũ nhi là gì?",
+   "a": "Chăm sóc vết thương ẩm với băng dán hydrocolloid, kiểm soát đau bằng paracetamol/opioid, kháng sinh bôi mupirocin hoặc gel metronidazole cho vùng nếp kẽ để giảm mùi và nhiễm khuẩn, kết hợp propranolol hoặc laser màu xung (PDL)."
+  },
+  {
+   "q": "Phác đồ sử dụng propranolol đường uống trong điều trị u mạch máu trẻ nhũ nhi được khuyến cáo ra sao?",
+   "a": "Là lựa chọn hàng đầu cho các tổn thương đe dọa chức năng, thẩm mỹ hoặc loét nặng. Khởi đầu 0,5–1 mg/kg/ngày, tăng dần đến liều đích 2 mg/kg/ngày chia 2–3 lần. Duy trì đến 9–15 tháng tuổi và giảm liều từ từ 2–4 tuần trước khi ngưng; dặn cha mẹ cho trẻ bú no trước uống thuốc để ngừa hạ đường huyết."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Dấu ấn hóa mô miễn dịch nào sau đây dương tính chọn lọc ở tế bào nội mô u mạch máu trẻ nhũ nhi nhưng âm tính ở dị dạng mạch máu và u máu bẩm sinh?",
+   "o": [
+    "Chất vận chuyển glucose-1 (GLUT-1)",
+    "Kháng nguyên bề mặt CD31 nội mô",
+    "Yếu tố von Willebrand nội mạch",
+    "Kháng nguyên bề mặt CD34 mạch máu"
+   ],
+   "a": 0,
+   "e": "GLUT-1 là dấu ấn hóa mô miễn dịch đặc hiệu cao cho u mạch máu trẻ nhũ nhi (dương tính ở cả giai đoạn tăng sinh và thoái triển), trong khi âm tính ở dị dạng mạch máu, u máu bẩm sinh (RICH, NICH) và u mạch chùm."
+  },
+  {
+   "q": "Yếu tố dịch tễ học nào sau đây làm tăng nguy cơ mắc u mạch máu ở trẻ nhũ nhi cao nhất?",
+   "o": [
+    "Trẻ nam sinh đủ tháng cân nặng lớn",
+    "Trẻ sinh non có cân nặng dưới 1000 g",
+    "Trẻ sinh mổ không can thiệp tiền sản",
+    "Mẹ mang thai ở độ tuổi dưới hai mươi"
+   ],
+   "a": 1,
+   "e": "U mạch máu trẻ nhũ nhi có tỷ lệ mắc lên đến 23–30% ở trẻ sinh non nhẹ cân dưới 1000 g, cao hơn rõ rệt so với trẻ đủ tháng (4–5%). Trẻ gái, mẹ lớn tuổi và sinh thiết gai nhau cũng là yếu tố nguy cơ."
+  },
+  {
+   "q": "Ở một trẻ nhũ nhi có u mạch máu phân đoạn lớn vùng mặt diện tích trên 5 cm, hội chứng dị tật bẩm sinh nào cần được tầm soát đầu tiên?",
+   "o": [
+    "Hội chứng Sturge–Weber mạch máu",
+    "Hội chứng Klippel–Trenaunay chi",
+    "Hội chứng PHACE(S) bẩm sinh",
+    "Hội chứng Proteus phì đại mô mềm"
+   ],
+   "a": 2,
+   "e": "U mạch máu phân đoạn lớn vùng mặt (≥5 cm) có nguy cơ cao phối hợp hội chứng PHACE(S), bao gồm dị tật hố sau não, bất thường động mạch não, tim mạch (hẹp eo động mạch chủ), mắt và xương ức."
+  },
+  {
+   "q": "Hiện tượng Kasabach–Merritt đặc trưng bởi giảm tiểu cầu sâu và rối loạn đông máu tiêu thụ xảy ra trên nền u mạch máu nào sau đây?",
+   "o": [
+    "U mạch máu nông trẻ nhũ nhi thể dâu",
+    "U mạch máu sâu vùng tuyến mang tai",
+    "U máu bẩm sinh thoái triển nhanh",
+    "U nội mô mạch máu dạng Kaposi (KHE)"
+   ],
+   "a": 3,
+   "e": "Hiện tượng Kasabach–Merritt (KMP) không xảy ra ở u mạch máu nhũ nhi kinh điển mà liên quan chặt chẽ với u nội mô mạch máu dạng Kaposi (KHE) và u mạch chùm (tufted angioma)."
+  },
+  {
+   "q": "Một trẻ nhũ nhi có bao nhiêu tổn thương u mạch máu ở da thì có chỉ định siêu âm bụng tầm soát tổn thương nội tạng?",
+   "o": [
+    "Từ năm tổn thương ngoài da trở lên",
+    "Từ ba tổn thương ngoài da trở lên",
+    "Từ mười tổn thương ngoài da trở lên",
+    "Chỉ khi có trên hai mươi tổn thương"
+   ],
+   "a": 0,
+   "e": "Trẻ nhũ nhi có từ 5 tổn thương u mạch máu da trở lên cần được siêu âm bụng tầm soát u mạch máu ở gan, nhằm phát hiện sớm nguy cơ suy tim cung lượng cao hoặc suy giáp tiêu thụ."
+  },
+  {
+   "q": "Cơ chế sinh học gây suy giáp tiêu thụ ở trẻ mắc u mạch máu thể tích lớn hoặc bệnh u mạch máu gan lan tỏa là gì?",
+   "o": [
+    "Kháng thể tự miễn kháng peroxidase giáp",
+    "Tăng enzym type 3 iodothyronine deiodinase",
+    "Thiếu hụt iod thứ phát do bẫy mạch máu",
+    "Phá hủy mô tuyến giáp do thâm nhiễm u máu"
+   ],
+   "a": 1,
+   "e": "Mô u mạch máu đang tăng sinh có thể biểu hiện nồng độ cao enzyme type 3 iodothyronine deiodinase, enzyme này khử iod và bất hoạt hormone tuyến giáp (chuyển T4 thành rT3 và T3 thành T2), dẫn đến suy giáp tiêu thụ nặng."
+  },
+  {
+   "q": "Đặc điểm nào sau đây giúp phân biệt u mạch máu bẩm sinh thoái triển nhanh (RICH) với u mạch máu ở trẻ nhũ nhi (IH)?",
+   "o": [
+    "RICH phát triển mạnh thêm trong năm đầu",
+    "RICH chỉ gặp ở trẻ gái sinh non tháng",
+    "RICH đã phát triển hoàn chỉnh ngay khi sinh",
+    "RICH có nhuộm hóa mô miễn dịch GLUT-1 dương"
+   ],
+   "a": 2,
+   "e": "RICH đã phát triển tối đa ngay khi sinh (không có giai đoạn tăng sinh sau sinh), tỷ lệ nam nữ ngang nhau, âm tính với GLUT-1 và thoái triển nhanh chóng trong năm đầu đời."
+  },
+  {
+   "q": "U mạch máu nhũ nhi phân bố ở vị trí giải phẫu nào sau đây có nguy cơ cao nhất liên quan đến tắc nghẽn đường thở do u máu hạ thanh môn?",
+   "o": [
+    "Vùng trán và mí mắt trên của trẻ",
+    "Vùng da đầu đỉnh và chẩm hai bên",
+    "Vùng má và cánh mũi cùng bên mặt",
+    "Vùng phân bố dạng râu ở cằm và cổ"
+   ],
+   "a": 3,
+   "e": "U mạch máu phân bố ở vùng râu (beard distribution: cằm, môi dưới, cổ trước, góc hàm) có nguy cơ cao đồng mắc u mạch máu đường thở (hạ thanh môn), có thể gây khó thở thanh quản dữ dội."
+  },
+  {
+   "q": "Liều đích khuyến cáo thông thường của propranolol đường uống trong điều trị u mạch máu ở trẻ nhũ nhi là bao nhiêu?",
+   "o": [
+    "2 mg/kg/ngày chia làm hai đến ba lần",
+    "0,5 mg/kg/ngày chia làm một lần duy nhất",
+    "5 mg/kg/ngày chia làm hai đến ba lần",
+    "10 mg/kg/ngày chia làm nhiều lần uống"
+   ],
+   "a": 0,
+   "e": "Liều khởi đầu của propranolol thường là 0,5–1 mg/kg/ngày, sau đó tăng dần đến liều đích 2 mg/kg/ngày chia làm 2 hoặc 3 lần uống, theo dõi sát nhịp tim và huyết áp."
+  },
+  {
+   "q": "Hướng dẫn quan trọng nhất cần dặn dò cha mẹ để phòng ngừa tác dụng phụ hạ đường huyết nguy hiểm khi trẻ uống propranolol là gì?",
+   "o": [
+    "Cho trẻ uống thuốc vào lúc đói sáng sớm",
+    "Cho trẻ bú sữa no trước khi uống thuốc",
+    "Bổ sung nước điện giải liên tục cả ngày",
+    "Uống thuốc kèm theo vitamin C liều cao"
+   ],
+   "a": 1,
+   "e": "Propranolol ức chế phân giải glycogen và che lấp các dấu hiệu cảnh báo hạ đường huyết giao cảm (như run, tim nhanh). Do đó, bắt buộc phải cho trẻ bú hoặc ăn no trước mỗi cữ uống thuốc và ngưng thuốc tạm thời khi trẻ ốm nôn trớ."
+  },
+  {
+   "q": "Biến chứng tại chỗ thường gặp nhất của u mạch máu trẻ nhũ nhi trong giai đoạn tăng sinh là gì?",
+   "o": [
+    "Thoái hóa ác tính thành sarcoma mạch",
+    "Chảy máu ồ ạt đe dọa tính mạng trẻ",
+    "Loét bề mặt gây đau đớn và sẹo xấu",
+    "Nhiễm trùng huyết do vi khuẩn kỵ khí"
+   ],
+   "a": 2,
+   "e": "Loét là biến chứng tại chỗ thường gặp nhất (khoảng 15% ca đến khám), hay gặp ở môi, cổ và vùng đáy chậu, gây đau đớn dữ dội, nguy cơ bội nhiễm vi khuẩn và để lại sẹo vĩnh viễn."
+  },
+  {
+   "q": "Một trẻ sơ sinh có dát hồng ban phân đoạn vùng thắt lưng cùng kèm lỗ rò nhỏ ở rãnh liên mông. Khảo sát hình ảnh học ban đầu thích hợp nhất trước 3 tháng tuổi là gì?",
+   "o": [
+    "Chụp cắt lớp vi tính toàn thân có cản quang",
+    "Xạ hình xương bằng technetium toàn thân",
+    "Chụp mạch máu xóa nền can thiệp tủy sống",
+    "Siêu âm tủy sống và siêu âm bụng đáy chậu"
+   ],
+   "a": 3,
+   "e": "Ở trẻ dưới 3 tháng tuổi, các cung đốt sống chưa cốt hóa hoàn toàn nên siêu âm tủy sống và siêu âm bụng đáy chậu là phương tiện không xâm lấn lý tưởng ban đầu để tầm soát nứt đốt sống và các bất thường trong hội chứng LUMBAR."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "103.20",
+   "img": "c103/103.20.jpg",
+   "kind": "chandoan",
+   "q": "Khối u mạch máu màu tím gồ cao ở chi trên của trẻ sơ sinh đã phát triển tối đa ngay khi sinh và thoái triển tự nhiên nhanh chóng trong năm đầu đời. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "U mạch máu bẩm sinh thoái triển nhanh (RICH)",
+    "U mạch máu trẻ nhũ nhi kinh điển (IH)",
+    "U mạch máu bẩm sinh không thoái triển (NICH)",
+    "Dị dạng tĩnh mạch bẩm sinh dạng búi nông"
+   ],
+   "a": 0,
+   "e": "Hình 103.20 minh họa u mạch máu bẩm sinh thoái triển nhanh (RICH). U đã phát triển hoàn chỉnh từ trong tử cung, có màu tím với các mao mạch giãn thô trên bề mặt và thoái triển nhanh trong năm đầu đời, để lại di chứng mô xơ mỡ chùng nhão; u âm tính với GLUT-1.",
+   "cap": "Hình 103.20: U mạch máu bẩm sinh thoái triển nhanh (Rapidly involuting congenital hemangioma - RICH)",
+   "cap_en": "Rapidly involuting congenital hemangioma (RICH). Violaceous tumor on upper extremity with surface telangiectasias; spontaneous involution at 5 months."
+  },
+  {
+   "id": "103.21",
+   "img": "c103/103.21.jpg",
+   "kind": "chandoan",
+   "q": "Tổn thương dạng mảng màu hồng tím, ấm khi sờ, bao quanh bởi quầng sáng và nhiều mao mạch giãn thô, xuất hiện từ khi sinh và không hề thoái triển ở trẻ tuổi đi học này. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "U hạt sinh mủ ở da trẻ em",
+    "U mạch máu bẩm sinh không thoái triển (NICH)",
+    "U mạch máu bẩm sinh thoái triển nhanh (RICH)",
+    "Dị dạng động tĩnh mạch dòng chảy cao"
+   ],
+   "a": 1,
+   "e": "Hình 103.21 mô tả u mạch máu bẩm sinh không thoái triển (NICH). Tổn thương biểu hiện như một khối gồ hoặc mảng màu hồng tím giới hạn rõ, có quầng nhạt màu bao quanh và nhiều mạch máu giãn thô trên bề mặt, phát triển tương ứng theo sự lớn lên của trẻ và âm tính với GLUT-1.",
+   "cap": "Hình 103.21: U mạch máu bẩm sinh không thoái triển (Non-involuting congenital hemangioma - NICH) ở một trẻ tuổi đi học",
+   "cap_en": "Non-involuting congenital hemangioma (NICH) in school-aged child. Pink to blue-violet plaque with coarse telangiectasias and pale rim."
+  },
+  {
+   "id": "103.14",
+   "img": "c103/103.14.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhi có u mạch máu phân đoạn diện tích lớn vùng mặt kết hợp với rãnh lõm xương ức như hình ảnh. Hội chứng phối hợp nào phù hợp nhất?",
+   "o": [
+    "Hội chứng Sturge–Weber điển hình",
+    "Hội chứng Klippel–Trenaunay chi",
+    "Hội chứng PHACE(S) bẩm sinh",
+    "Hội chứng Proteus mô mềm phì đại"
+   ],
+   "a": 2,
+   "e": "Hình 103.14 thể hiện các dấu hiệu kinh điển của hội chứng PHACE(S), trong đó u mạch máu phân đoạn lớn ở mặt đi kèm rãnh lõm xương ức (sternal cleft/pit) và có thể kèm bất thường động mạch não hoặc hẹp eo động mạch chủ.",
+   "cap": "Hình 103.14: Hội chứng PHACE(S) (PHACE(S) syndrome)",
+   "cap_en": "PHACE(S) syndrome. Major clinical features including large segmental facial hemangioma and sternal cleft are illustrated."
+  },
+  {
+   "id": "103.17",
+   "img": "c103/103.17.jpg",
+   "kind": "dauhieu",
+   "q": "U mạch máu dạng phân đoạn khu trú ở vùng thắt lưng cùng của bệnh nhi này gợi ý nguy cơ cao nhất mắc hội chứng nào sau đây?",
+   "o": [
+    "Hội chứng Sturge–Weber thần kinh",
+    "Hội chứng Maffucci xương sụn",
+    "Hội chứng Proteus đa cơ quan",
+    "Hội chứng LUMBAR đáy chậu"
+   ],
+   "a": 3,
+   "e": "Hình 103.17 cho thấy u mạch máu phân đoạn vùng thắt lưng cùng, đặt bệnh nhi vào nhóm nguy cơ cao mắc hội chứng LUMBAR (hoặc SACRAL/PELVIS), đòi hỏi phải chụp MRI hoặc siêu âm tủy sống để phát hiện tật nứt đốt sống ẩn.",
+   "cap": "Hình 103.17: U mạch máu thắt lưng cùng dạng phân đoạn (Segmental lumbosacral hemangioma)",
+   "cap_en": "Segmental lumbosacral hemangioma. This child is at risk for LUMBAR syndrome."
+  },
+  {
+   "id": "103.23",
+   "img": "c103/103.23.jpg",
+   "kind": "gpb",
+   "q": "Hình ảnh mô bệnh học với sự tăng sinh dày đặc của các thùy tế bào nội mô và tế bào quanh mạch tạo nhiều lòng mạch nhỏ như hình tương ứng với tổn thương nào?",
+   "o": [
+    "U mạch máu trẻ nhũ nhi giai đoạn tăng sinh",
+    "Dị dạng mao mạch tĩnh mạch thành mỏng",
+    "Sarcoma Kaposi mảng tiến triển xâm lấn",
+    "U mạch dạng cuộn lành tính ở hạ bì"
+   ],
+   "a": 0,
+   "e": "Hình 103.23 là vi thể của u mạch máu trẻ nhũ nhi giai đoạn tăng sinh, với các đám tế bào nội mô phì đại và tế bào quanh mạch xếp thành cấu trúc tiểu thùy tạo nhiều lòng mao mạch nhỏ, nhuộm hóa mô miễn dịch GLUT-1 dương tính mạnh.",
+   "cap": "Hình 103.23: Đặc điểm mô học của một u mạch máu đang tăng sinh (Histologic features of a proliferating hemangioma)",
+   "cap_en": "Histologic features of a proliferating hemangioma. Proliferating endothelial cells, pericytes, and small vascular lumens are present."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

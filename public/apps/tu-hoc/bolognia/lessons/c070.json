@@ -1,0 +1,313 @@
+{
+ "ch": 70,
+ "section": 11,
+ "title_vi": "Tăng lông và Rậm lông",
+ "title_en": "Hypertrichosis and Hirsutism",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt rõ ràng khái niệm, cơ chế sinh bệnh và phân bố giữa tăng lông (hypertrichosis) và rậm lông (hirsutism)",
+  "Nhận biết các thể tăng lông bẩm sinh, tăng lông do thuốc (cyclosporine, minoxidil) và hội chứng cận ung thư (tóc tơ mắc phải)",
+  "Nắm vững các nguyên nhân gây rậm lông ở phụ nữ, đặc biệt hội chứng buồng trứng đa nang (PCOS) và tăng sản thượng thận bẩm sinh",
+  "Đánh giá mức độ rậm lông bằng thang điểm Ferriman–Gallwey và phát hiện các dấu hiệu nam hóa (virilization) cảnh báo u tiết androgen",
+  "Xây dựng phác đồ điều trị toàn diện: thuốc tránh thai phối hợp, kháng androgen (spironolactone), eflornithine và triệt lông laser"
+ ],
+ "read": [
+  {
+   "t": "Định nghĩa và phân biệt tăng lông với rậm lông (Definitions and differentiation)"
+  },
+  {
+   "t": "Tăng lông lan tỏa bẩm sinh và mắc phải (Generalized hypertrichosis)"
+  },
+  {
+   "t": "Tăng lông khu trú và tăng lông mi (Localized hypertrichosis and trichomegaly)"
+  },
+  {
+   "t": "Sinh bệnh học và các nguồn androgen gây rậm lông (Pathogenesis of hirsutism)"
+  },
+  {
+   "t": "Hội chứng buồng trứng đa nang và hội chứng SAHA (PCOS and SAHA syndrome)"
+  },
+  {
+   "t": "Đánh giá lâm sàng, cận lâm sàng và dấu hiệu nam hóa (Clinical evaluation and virilization)"
+  },
+  {
+   "t": "Điều trị nội khoa rậm lông (Medical management of hirsutism)"
+  },
+  {
+   "t": "Các biện pháp triệt lông cơ học và quang học (Physical and optical hair removal)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Khác biệt bản chất giữa chứng tăng lông (hypertrichosis) và chứng rậm lông (hirsutism) là gì?",
+   "a": "Tăng lông là lông mọc quá mức không phụ thuộc androgen; rậm lông là phụ nữ mọc lông tận dày đen ở vùng nhạy cảm androgen kiểu nam."
+  },
+  {
+   "q": "Tình trạng lông tơ mọc dài nhanh lan tỏa khắp mặt và cơ thể (hypertrichosis lanuginosa acquisita) cảnh báo điều gì?",
+   "a": "Là dấu hiệu cận ung thư da kinh điển cảnh báo ung thư nội tạng ác tính tiềm ẩn (đặc biệt ung thư phổi, đường tiêu hóa)."
+  },
+  {
+   "q": "Bốn loại thuốc dùng đường toàn thân phổ biến nhất gây tác dụng phụ tăng lông lan tỏa là gì?",
+   "a": "Cyclosporine, minoxidil, phenytoin và diazoxide (ngoài ra còn có corticosteroid và thuốc ức chế EGFR)."
+  },
+  {
+   "q": "Bệnh rối loạn chuyển hóa porphyrin nào gây tăng lông nhiều ở vùng thái dương và gò má kèm bọng nước phơi nắng?",
+   "a": "Porphyria cắt cụt da muộn (porphyria cutanea tarda - PCT), do thiếu hụt enzyme uroporphyrinogen decarboxylase."
+  },
+  {
+   "q": "Thuốc nhỏ mắt tương tự prostaglandin (latanoprost, bimatoprost) gây biến đổi lông và sắc tố nào tại mắt?",
+   "a": "Gây lông mi dài dày sẫm màu (trichomegaly) và tăng sắc tố nâu mống mắt cũng như da quanh hốc mắt một bên."
+  },
+  {
+   "q": "Thang điểm Ferriman–Gallwey đánh giá rậm lông ở phụ nữ bao gồm mấy vị trí giải phẫu và ngưỡng chẩn đoán là bao nhiêu?",
+   "a": "Đánh giá 9 vị trí cơ thể phụ thuộc androgen (mỗi vị trí chấm từ 0 đến 4 điểm); tổng điểm từ 8 trở lên xác định có rậm lông."
+  },
+  {
+   "q": "Nguyên nhân nội tiết phổ biến nhất gây rậm lông ở phụ nữ trong độ tuổi sinh đẻ là gì?",
+   "a": "Hội chứng buồng trứng đa nang (PCOS), chiếm khoảng 70% đến 80% tổng số các trường hợp rậm lông."
+  },
+  {
+   "q": "Các dấu hiệu nam hóa (virilization) cảnh báo khối u buồng trứng hoặc thượng thận tiết androgen ác tính gồm những gì?",
+   "a": "Phì đại âm vật (clitoromegaly), giọng nói trầm ồm, tăng khối cơ bắp, teo tuyến vú và hói đầu tiến triển nhanh kiểu nam."
+  },
+  {
+   "q": "Nồng độ testosterone toàn phần hoặc DHEAS trong huyết thanh tăng cao trên mức nào gợi ý khối u tiết androgen?",
+   "a": "Testosterone toàn phần trên 200 ng/dL (hoặc trên 7 nmol/L) hoặc DHEAS trên 700-800 microgram/dL."
+  },
+  {
+   "q": "Cơ chế điều trị rậm lông của thuốc tránh thai đường uống kết hợp (COC) chứa estrogen và progestin là gì?",
+   "a": "Ức chế tuyến yên tiết LH làm giảm sản xuất androgen ở buồng trứng, đồng thời tăng tổng hợp SHBG tại gan giúp giảm testosterone tự do."
+  },
+  {
+   "q": "Spironolactone điều trị rậm lông theo cơ chế nào và cần lưu ý thận trọng quan trọng gì?",
+   "a": "Đối kháng cạnh tranh tại thụ thể androgen; bắt buộc phải dùng biện pháp tránh thai tin cậy vì nguy cơ gây nữ hóa thai nhi nam."
+  },
+  {
+   "q": "Kem bôi eflornithine hydrochloride 13,9% ức chế enzyme nào để làm chậm quá trình mọc lông mặt ở phụ nữ?",
+   "a": "Ức chế không thuận nghịch enzyme ornithine decarboxylase (ODC) tại nang lông, làm giảm tổng hợp polyamine cần cho lông phát triển."
+  },
+  {
+   "q": "Bớt Becker (Becker's nevus) biểu hiện lâm sàng bằng những tổn thương phối hợp nào?",
+   "a": "Mảng tăng sắc tố màu nâu nhạt ranh giới bản đồ, thường ở vai ngực nam thanh niên kèm tăng lông tận rải rác và quá sản cơ trơn bì."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Dấu hiệu da nào sau đây xuất hiện đột ngột là một biểu hiện cận ung thư kinh điển của bệnh ác tính nội tạng?",
+   "o": [
+    "Lông tơ mềm mịn mọc dài lan tỏa khắp cơ thể",
+    "Tăng sắc tố dạng mảng sẫm màu vùng nếp gấp kẽ",
+    "Nhiều sẩn dày sừng nang lông ở mặt ngoài hai chi",
+    "Rụng lông mi và lông mày hai bên một cách từ từ"
+   ],
+   "a": 0,
+   "e": "Tăng lông tơ mắc phải (hypertrichosis lanuginosa acquisita / 'malignant down') xuất hiện nhanh chóng với lớp lông tơ dài mịn toàn thân là dấu hiệu cận ung thư kinh điển của ung thư nội tạng."
+  },
+  {
+   "q": "Loại thuốc ức chế miễn dịch nào dùng sau ghép tạng thường gây tác dụng phụ tăng lông rõ rệt nhất?",
+   "o": [
+    "Thuốc chống chuyển hóa dòng tế bào azathioprine",
+    "Thuốc ức chế calcineurin đường uống cyclosporine",
+    "Thuốc ức chế tổng hợp nucleotide mycophenolate",
+    "Kháng thể đơn dòng ức chế miễn dịch rituximab"
+   ],
+   "a": 1,
+   "e": "Cyclosporine gây tăng lông (hypertrichosis) ở 80% bệnh nhân sau ghép tạng, bắt đầu ở mặt rồi lan ra lưng và tứ chi, phụ thuộc liều và hồi phục sau khi ngừng thuốc."
+  },
+  {
+   "q": "Bệnh nhân nữ 22 tuổi bị rậm lông, mụn trứng cá bọc, kinh nguyệt thưa không đều và thừa cân béo phì. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "U tế bào leydig buồng trứng tiết hormon nam",
+    "Hội chứng cushing nguyên phát do u thượng thận",
+    "Hội chứng buồng trứng đa nang (PCOS thường gặp)",
+    "Suy giáp trạng tiên phát do viêm tuyến giáp"
+   ],
+   "a": 2,
+   "e": "Rậm lông kèm kinh nguyệt thưa, mụn trứng cá, béo phì và đề kháng insulin ở phụ nữ trẻ là biểu hiện lâm sàng kinh điển của hội chứng buồng trứng đa nang (PCOS)."
+  },
+  {
+   "q": "Dấu hiệu thực thể nào sau đây phân biệt rậm lông đơn thuần với tình trạng nam hóa (virilization) nặng nề?",
+   "o": [
+    "Tăng tiết chất bã nhờn vùng trán và mũi",
+    "Phì đại âm vật và biến đổi trầm giọng nói",
+    "Xuất hiện nhiều mụn trứng cá viêm ở mặt",
+    "Lông mu mọc nhiều lan lên đường trắng rốn"
+   ],
+   "a": 1,
+   "e": "Phì đại âm vật (clitoromegaly), giọng trầm sâu, tăng khối cơ bắp và hói đầu kiểu nam là những dấu hiệu của hội chứng nam hóa (virilization), cảnh báo nồng độ androgen rất cao từ khối u."
+  },
+  {
+   "q": "Chỉ số xét nghiệm huyết thanh nào tăng cao vượt trội định hướng trực tiếp tới nguồn gốc androgen từ vỏ thượng thận?",
+   "o": [
+    "Dehydroepiandrosterone sulfate (DHEAS) máu",
+    "Luteinizing hormone (LH) bài tiết từ tuyến yên",
+    "Estradiol tự do trong tuần hoàn huyết tương",
+    "Sex hormone-binding globulin (SHBG) gan sản xuất"
+   ],
+   "a": 0,
+   "e": "DHEAS hầu như chỉ được sản xuất bởi tuyến thượng thận (>98%), nên nồng độ DHEAS tăng cao rõ rệt phản ánh bệnh lý tăng tiết androgen từ vỏ tuyến thượng thận."
+  },
+  {
+   "q": "Thể tăng sản thượng thận bẩm sinh không kinh điển (khởi phát muộn) thường do thiếu hụt enzyme chuyển hóa nào?",
+   "o": [
+    "Enzyme chuyển hóa steroid 11-beta hydroxylase",
+    "Enzyme tổng hợp hormone 21-hydroxylase thượng thận",
+    "Enzyme khử oxy hóa 17-alpha hydroxylase tế bào",
+    "Enzyme liên kết phân tử 3-beta hydroxysteroid"
+   ],
+   "a": 1,
+   "e": "Tăng sản thượng thận bẩm sinh thể không kinh điển (non-classic CAH) phần lớn do đột biến gen CYP21A2 gây thiếu hụt bán phần enzyme 21-hydroxylase, làm tăng 17-hydroxyprogesterone."
+  },
+  {
+   "q": "Nguyên tắc bắt buộc khi kê đơn spironolactone điều trị rậm lông cho phụ nữ trong độ tuổi sinh đẻ là gì?",
+   "o": [
+    "Bổ sung kali liều cao hàng ngày trong khẩu phần ăn",
+    "Kết hợp biện pháp tránh thai hiệu quả và an toàn",
+    "Kiểm tra đường huyết lúc đói mỗi tuần một lần",
+    "Ngừng hoàn toàn tất cả các loại mỹ phẩm dưỡng ẩm"
+   ],
+   "a": 1,
+   "e": "Spironolactone là chất kháng androgen qua thụ thể. Nếu bệnh nhân mang thai thai nhi nam, thuốc có thể gây dị tật cơ quan sinh dục ngoài (nữ hóa thai nam), do đó bắt buộc phải tránh thai hiệu quả."
+  },
+  {
+   "q": "Laser triệt lông có bước sóng nào sau đây được xem là an toàn và ít nguy cơ gây rối loạn sắc tố nhất trên người có tuýp da tối màu (Fitzpatrick IV-VI)?",
+   "o": [
+    "Laser màu xung nhuộm bước sóng 595 nm",
+    "Laser ruby xung dài bước sóng 694 nm",
+    "Laser Nd:YAG xung dài bước sóng 1064 nm",
+    "Laser alexandrite bước sóng ngắn 755 nm"
+   ],
+   "a": 2,
+   "e": "Laser Nd:YAG xung dài 1064 nm có độ xuyên sâu tốt và ít bị hấp thu bởi melanin ở thượng bì hơn các laser bước sóng ngắn, giúp triệt lông an toàn trên bệnh nhân da tối màu (Fitzpatrick IV-VI)."
+  },
+  {
+   "q": "Thuốc bôi tại chỗ eflornithine làm chậm sự phát triển của lông mặt thông qua cơ chế ức chế enzyme nào?",
+   "o": [
+    "Enzyme chuyển hóa khử 5-alpha reductase nang lông",
+    "Enzyme ornithine decarboxylase (ODC) tại mầm lông",
+    "Enzyme tổng hợp hắc tố tyrosinase trong tế bào",
+    "Enzyme thủy phân collagenase gian bào trung bì nông"
+   ],
+   "a": 1,
+   "e": "Eflornithine ức chế không hồi phục ornithine decarboxylase (ODC), enzyme then chốt trong tổng hợp polyamine cần thiết cho sự phân chia và phát triển nhanh của tế bào mầm nang lông."
+  },
+  {
+   "q": "Một phụ nữ 50 tuổi bị mụn nước trợt da vùng mu bàn tay khi ra nắng kèm tăng lông sẫm màu rõ ở gò má hai bên. Xét nghiệm nào giúp xác định chẩn đoán?",
+   "o": [
+    "Định lượng nồng độ porphyrin trong nước tiểu và phân",
+    "Đo nồng độ hormone prolactin và testosterone huyết thanh",
+    "Nhuộm soi trực tiếp tìm vi nấm sợi tại tổn thương da",
+    "Điện di protein huyết thanh phát hiện chuỗi nhẹ tự do"
+   ],
+   "a": 0,
+   "e": "Lâm sàng bọng nước ở mu tay kèm tăng lông mặt ở vùng phơi nắng là dấu hiệu kinh điển của porphyria cắt cụt da muộn (PCT); chẩn đoán xác định dựa vào định lượng tăng cao uroporphyrin trong nước tiểu."
+  },
+  {
+   "q": "Hội chứng Cornelia de Lange đặc trưng bởi bất thường hình thái lông tóc nào sau đây?",
+   "o": [
+    "Lông mi và lông mày rụng toàn bộ ngay sau khi sinh",
+    "Lông mày rậm giao nhau ở giữa và đường chân tóc thấp",
+    "Tóc bạc trắng toàn bộ kèm theo mất thính lực thần kinh",
+    "Thân tóc gãy vụn dạng chuỗi hạt kèm dày sừng nang lông"
+   ],
+   "a": 1,
+   "e": "Hội chứng Cornelia de Lange có đặc trưng kiểu hình khuôn mặt rất điển hình gồm hai lông mày rậm dính liền nhau ở đường giữa (synophrys), lông mi dài uốn cong và đường chân tóc trán rất thấp."
+  },
+  {
+   "q": "Chùm lông mọc bất thường ở vùng thắt lưng cùng (faun tail nevus) ở trẻ nhỏ cần được thăm dò hình ảnh học để loại trừ dị tật gì?",
+   "o": [
+    "Tật nứt đốt sống ẩn hoặc tật loạn sản tủy sống kín",
+    "Bệnh thận đa nang bẩm sinh di truyền trội sơ sinh",
+    "U quái vùng cùng cụt thể nang dịch chèn ép thần kinh",
+    "Dị tật teo hẹp hậu môn trực tràng bẩm sinh phức tạp"
+   ],
+   "a": 0,
+   "e": "Tăng lông khu trú vùng thắt lưng cùng dạng đuôi cừu/đuôi dê (faun tail nevus) là dấu hiệu chỉ điểm ngoài da quan trọng của tật nứt đốt sống ẩn (spina bifida occulta) hoặc dị tật ống thần kinh kín."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "70.3",
+   "img": "c070/70.3.jpg",
+   "kind": "chandoan",
+   "q": "Hình ảnh mảng tăng sắc tố màu nâu nhạt ranh giới bản đồ có nhiều lông tận dài dày mọc kèm ở vùng vai ngực một nam thiếu niên. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Bớt hắc tố bẩm sinh kích thước lớn",
+    "Bớt Becker kèm tăng lông khu trú",
+    "Bớt sắc tố Ota ở vùng bả vai ngực",
+    "Dát cà phê sữa u sợi thần kinh"
+   ],
+   "a": 1,
+   "e": "Hình 70.3 mô tả tăng lông khu trú kết hợp trong bớt Becker (Becker's nevus) với mảng dát tăng sắc tố nâu nhạt và các sợi lông tận dày mọc rải rác trên tổn thương.",
+   "cap": "Hình 70.3: Tăng lông kết hợp với bớt Becker (Hypertrichosis in association with a Becker's nevus)",
+   "cap_en": "Fig. 70.3 Hypertrichosis in association with a Becker's nevus."
+  },
+  {
+   "id": "70.5",
+   "img": "c070/70.5.jpg",
+   "kind": "chandoan",
+   "q": "Hình ảnh lông mặt mọc rậm rạp màu sẫm ở vùng thái dương và gò má của một phụ nữ mắc bệnh rối loạn chuyển hóa bọng nước. Nguyên nhân phù hợp nhất?",
+   "o": [
+    "Tăng lông mặt do porphyria cắt cụt da muộn",
+    "Rậm lông do hội chứng buồng trứng đa nang",
+    "Rậm lông do u tuyến thượng thận bài tiết",
+    "Tăng lông do uống thuốc hạ huyết áp dài ngày"
+   ],
+   "a": 0,
+   "e": "Hình 70.5 mô tả tình trạng tăng lông ở mặt (thái dương, má) của một phụ nữ do bệnh porphyria cắt cụt da muộn (porphyria cutanea tarda), một dấu hiệu da đặc trưng của bệnh này.",
+   "cap": "Hình 70.5: Tăng lông mặt ở một phụ nữ do porphyria cắt cụt da muộn (Facial hypertrichosis in a woman due to porphyria cutanea tarda)",
+   "cap_en": "Fig. 70.5 Facial hypertrichosis in a woman due to porphyria cutanea tarda."
+  },
+  {
+   "id": "70.6",
+   "img": "c070/70.6.jpg",
+   "kind": "dauhieu",
+   "q": "Hình ảnh lông mọc dài và dày kèm tăng sắc tố nhẹ tại vị trí thường xuyên chịu lực tì đè ma sát cơ học liên tục. Dấu hiệu này là gì?",
+   "o": [
+    "Tăng lông khu trú do ma sát cơ học tì đè",
+    "Bớt Becker bẩm sinh vùng lưng bả vai",
+    "U sợi thần kinh dạng đám rối có lông",
+    "Chàm thể tạng dày sừng lichen hóa mạn"
+   ],
+   "a": 0,
+   "e": "Hình 70.6 mô tả tăng lông khu trú mắc phải (acquired localized hypertrichosis) tại vị trí bị ma sát và tì đè cơ học mạn tính, kèm dày biểu bì và tăng sắc tố nhẹ.",
+   "cap": "Hình 70.6: Tăng lông khu trú mắc phải (Acquired localized hypertrichosis)",
+   "cap_en": "Fig. 70.6 Acquired localized hypertrichosis. Hypertrichosis, hyperpigmentation and epidermal hyperplasia at the site of friction."
+  },
+  {
+   "id": "70.7",
+   "img": "c070/70.7.jpg",
+   "kind": "dauhieu",
+   "q": "Hình ảnh lông mi ở một bên mắt dài và dày vượt trội sau thời gian nhỏ thuốc điều trị bệnh lý nhãn khoa. Thuốc nào gây nên tác dụng này?",
+   "o": [
+    "Dung dịch nhỏ mắt kháng sinh nhóm quinolone",
+    "Dung dịch nhỏ mắt bimatoprost trị glôcôm",
+    "Thuốc nhỏ mắt chống viêm chứa corticosteroid",
+    "Dung dịch nhỏ mắt co đồng tử trị tăng nhãn áp"
+   ],
+   "a": 1,
+   "e": "Hình 70.7 mô tả chứng lông mi dài một bên (unilateral trichomegaly) sau khi sử dụng dung dịch nhỏ mắt bimatoprost 0,03% điều trị bệnh glôcôm.",
+   "cap": "Hình 70.7: Lông mi dài một bên (Unilateral trichomegaly). Dung dịch nhỏ mắt bimatoprost (0,03%)",
+   "cap_en": "Fig. 70.7 Unilateral trichomegaly. Bimatoprost ophthalmic solution (0.03%) was applied to one eye to treat glaucoma."
+  },
+  {
+   "id": "70.12",
+   "img": "c070/70.12.jpg",
+   "kind": "chandoan",
+   "q": "Hình ảnh rậm lông tận màu đen ở cằm và vùng ria mép của một phụ nữ trẻ kèm kinh nguyệt không đều và mụn trứng cá. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Tăng lông tơ do chán ăn tâm thần mạn tính",
+    "Bệnh porphyria cắt cụt da muộn thể bọng nước",
+    "Rậm lông trong hội chứng buồng trứng đa nang",
+    "Rậm lông do u tuyến thượng thận tiết androgen"
+   ],
+   "a": 2,
+   "e": "Hình 70.12 mô tả rậm lông (hirsutism) ở mặt của một phụ nữ trẻ mắc hội chứng buồng trứng đa nang (PCOS), nguyên nhân phổ biến nhất gây rậm lông ở nữ.",
+   "cap": "Hình 70.12: Rậm lông ở một phụ nữ trẻ mắc hội chứng buồng trứng đa nang",
+   "cap_en": "Fig. 70.12 Hirsutism in a young woman with polycystic ovary syndrome."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

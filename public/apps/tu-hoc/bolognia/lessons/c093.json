@@ -1,0 +1,270 @@
+{
+ "ch": 93,
+ "section": 14,
+ "title_vi": "U hạt không nhiễm trùng",
+ "title_en": "Non-infectious Granulomas",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Nhận biết các tổn thương da đặc hiệu (lupus pernio, sẩn, mảng thạch táo) và không đặc hiệu (hồng ban nút, hội chứng Löfgren) của bệnh sarcoid",
+  "Mô tả đặc điểm mô bệnh học u hạt trần (naked granulomas), thể sao (asteroid bodies) và rối loạn chuyển hóa canxi trong bệnh sarcoid",
+  "Phân loại các thể lâm sàng của u hạt hình nhẫn (GA) và phân biệt mô bệnh học dạng hàng rào, dạng kẽ giàu chất nhầy mucin",
+  "Nắm đặc điểm lâm sàng, mối liên quan đái tháo đường và mô học xếp tầng (layer cake) của hoại tử mỡ liên kết (necrobiosis lipoidica - NLD)",
+  "Hiểu cơ chế hiện tượng thực bào sợi chun (elastophagocytosis) trong u hạt tế bào khổng lồ tiêu chun hình nhẫn (AEGCG) và loét dạng dao cứa trong bệnh Crohn da"
+ ],
+ "read": [
+  {
+   "t": "Tiếp cận và phân loại u hạt không nhiễm trùng (Approach to non-infectious granulomas)"
+  },
+  {
+   "t": "Bệnh Sarcoid: Biểu hiện da đặc hiệu và lupus pernio (Cutaneous sarcoidosis)"
+  },
+  {
+   "t": "Bệnh Sarcoid: Biểu hiện không đặc hiệu và hội chứng Löfgren (Systemic sarcoidosis)"
+  },
+  {
+   "t": "Mô bệnh học sarcoid và rối loạn canxi/ACE (Histopathology and immunology)"
+  },
+  {
+   "t": "U hạt hình nhẫn: Các thể lâm sàng và mô bệnh học (Granuloma annulare)"
+  },
+  {
+   "t": "Hoại tử mỡ liên kết và đái tháo đường (Necrobiosis lipoidica)"
+  },
+  {
+   "t": "U hạt tế bào khổng lồ tiêu chun hình nhẫn (Annular elastolytic giant cell granuloma)"
+  },
+  {
+   "t": "Bệnh Crohn ngoài da và u hạt miệng-mặt (Cutaneous Crohn's and orofacial granulomatosis)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Tổn thương da đặc hiệu có tiên lượng xơ phổi mạn tính nặng nề nhất trong bệnh sarcoid là gì?",
+   "a": "Lupus pernio, biểu hiện bằng các mảng xơ cứng tím thẫm ở mũi, má, dái tai, liên quan chặt chẽ với thâm nhiễm đường hô hấp trên và xơ hóa phổi kéo dài."
+  },
+  {
+   "q": "Hội chứng Löfgren trong bệnh sarcoid bao gồm các triệu chứng nào và tiên lượng ra sao?",
+   "a": "Bao gồm hồng ban nút (erythema nodosum), phì đại hạch rốn phổi hai bên trên X-quang, sốt và viêm đa khớp; bệnh thường tự thoái lui lành tính trong vòng 2 năm."
+  },
+  {
+   "q": "Dấu hiệu 'thạch táo' (apple-jelly sign) khi khám da bằng kính đè (diascopy) gặp ở tổn thương nào?",
+   "a": "Gặp ở các sẩn hoặc mảng thâm nhiễm của bệnh sarcoid da và lao da lupus vulgaris, do các u hạt biểu mô làm mất màu hồng của mạng mao mạch."
+  },
+  {
+   "q": "Đặc điểm mô bệnh học kinh điển 'u hạt trần' (naked granulomas) trong bệnh sarcoid là gì?",
+   "a": "Các ổ u hạt tế bào biểu mô và tế bào khổng lồ đa nhân Langerhans giới hạn rất rõ, hoàn toàn không có hoại tử bã đậu và chỉ có rất ít tế bào lympho bao quanh viền."
+  },
+  {
+   "q": "Tại sao bệnh nhân mắc bệnh sarcoid hoạt động có nguy cơ bị tăng canxi máu và tăng canxi niệu?",
+   "a": "Do các đại thực bào phế nang và tế bào biểu mô trong ổ u hạt tự sản xuất enzym 1-alpha-hydroxylase chuyển hóa vitamin D thành dạng hoạt tính 1,25-(OH)2D3 không chịu ức chế."
+  },
+  {
+   "q": "Dấu ấn mô bệnh học then chốt giúp phân biệt u hạt hình nhẫn (GA) với các u hạt hoại tử collagen khác là gì?",
+   "a": "Sự lắng đọng dồi dào chất nhầy mucin bắt màu xanh Alcian (Alcian blue +) ở trung tâm ổ thoái hóa collagen và hoàn toàn vắng bóng chất béo lipid."
+  },
+  {
+   "q": "U hạt hình nhẫn thể xuyên thủng (perforating GA) có biểu hiện lâm sàng đặc biệt nào?",
+   "a": "Các sẩn nhỏ có rốn lõm trung tâm chứa nút sừng hoại tử nhỏ ở mu bàn tay ngón tay, do hiện tượng thải loại collagen hoại tử qua màng đáy thượng bì."
+  },
+  {
+   "q": "Hoại tử mỡ liên kết (necrobiosis lipoidica - NLD) thường khu trú ở vị trí nào và có biểu hiện bề mặt ra sao?",
+   "a": "Ưu thế trên 80% ở vùng cẳng chân trước (shins) hai bên, mảng teo da bóng láng màu vàng nâu như sáp hoặc sứ, giãn mạch máu rõ rệt và bờ gồ màu đỏ tím."
+  },
+  {
+   "q": "Tỷ lệ bệnh nhân mắc hoại tử mỡ liên kết (NLD) có kèm bệnh đái tháo đường là bao nhiêu?",
+   "a": "Dao động từ 15% đến 65% (khoảng hai phần ba bệnh nhân có đái tháo đường hoặc rối loạn dung nạp glucose), nhưng chỉ có 0,03% người đái tháo đường mắc NLD."
+  },
+  {
+   "q": "Hình ảnh mô bệnh học 'bánh nhiều tầng' (layer cake pattern) là đặc trưng của bệnh u hạt nào?",
+   "a": "Hoại tử mỡ liên kết (NLD), biểu hiện bằng các dải hoại tử collagen thoái hóa mỡ nằm xen kẽ song song với các dải thâm nhiễm u hạt trải dài từ trung bì đến vách mỡ."
+  },
+  {
+   "q": "U hạt tế bào khổng lồ tiêu chun hình nhẫn (AEGCG / actinic granuloma) có cơ chế mô học nổi bật nào?",
+   "a": "Hiện tượng thực bào sợi chun (elastophagocytosis), trong đó các tế bào khổng lồ đa nhân nuốt và tiêu hủy các sợi chun thoái hóa do ánh nắng ở vùng rìa tổn thương."
+  },
+  {
+   "q": "Tổn thương loét dạng 'vết dao cứa' (knife-cut ulcers) ở các nếp gấp da cảnh báo bệnh lý u hạt nào?",
+   "a": "Bệnh Crohn ngoài da di căn (cutaneous metastatic Crohn disease), xuất hiện các vết loét thẳng sâu như vết cắt rạch ở rãnh bẹn, nếp dưới vú hoặc quanh hậu môn."
+  },
+  {
+   "q": "Hội chứng Heerfordt (sốt viêm màng bồ đào - tuyến mang tai) trong bệnh sarcoid bao gồm những dấu hiệu gì?",
+   "a": "Viêm màng bồ đào mắt, phì đại hai tuyến nước bọt mang tai, sốt kéo dài và liệt dây thần kinh mặt ngoại biên (dây thần kinh số VII)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Biểu hiện da nào sau đây của bệnh sarcoid thuộc nhóm tổn thương không đặc hiệu và có tiên lượng lui bệnh tự nhiên rất tốt?",
+   "o": [
+    "Hồng ban nút trong hội chứng Lofgren",
+    "Lupus pernio ở vùng tháp mũi và má",
+    "U hạt sarcoid dạng mảng thạch táo",
+    "U hạt sarcoid bùng phát trên sẹo cũ"
+   ],
+   "a": 0,
+   "e": "Hồng ban nút là tổn thương không đặc hiệu (mô học là viêm mô mỡ dưới da không có u hạt trần), nằm trong hội chứng Löfgren với tiên lượng tự khỏi rất cao."
+  },
+  {
+   "q": "Hình ảnh 'u hạt trần' (naked granulomas) trên tiêu bản mô bệnh học da có đặc điểm cốt lõi nào sau đây?",
+   "o": [
+    "Ổ hoại tử bã đậu rộng bao quanh bởi rất nhiều tương bào",
+    "U hạt tế bào biểu mô có viền lympho bào rất thưa thớt",
+    "Lắng đọng dồi dào chất nhầy mucin nhuộm Alcian blue",
+    "Tế bào khổng lồ chứa đầy các tinh thể lưỡng chiết quang"
+   ],
+   "a": 1,
+   "e": "U hạt trong bệnh sarcoid được gọi là 'u hạt trần' vì được tạo bởi các tế bào dạng biểu mô và tế bào khổng lồ nhưng chỉ có một viền rất mỏng tế bào lympho bao quanh."
+  },
+  {
+   "q": "Rối loạn chuyển hóa khoáng chất nào sau đây thường phát hiện ở bệnh nhân mắc bệnh sarcoid hoạt động lan tỏa?",
+   "o": [
+    "Hạ canxi máu nặng kèm co giật kiểu tetani",
+    "Tăng nồng độ phốt phát máu do suy cận giáp",
+    "Tăng canxi máu và tăng nồng độ canxi niệu",
+    "Hạ bài tiết canxi niệu tuyệt đối qua đường tiểu"
+   ],
+   "a": 2,
+   "e": "Đại thực bào u hạt sarcoid tự sản sinh 1-alpha-hydroxylase chuyển hóa vitamin D thành dạng có hoạt tính mạnh 1,25-(OH)2D3, dẫn đến tăng hấp thu canxi gây tăng canxi máu/niệu."
+  },
+  {
+   "q": "Đặc điểm mô bệnh học nào sau đây là tiêu chuẩn quyết định để chẩn đoán u hạt hình nhẫn (granuloma annulare)?",
+   "o": [
+    "Lắng đọng sợi huyết fibrin lan tỏa vách tiểu động mạch",
+    "Hoại tử dạng bã đậu kèm trực khuẩn bắt màu Ziehl-Neelsen",
+    "Chất nhầy mucin bắt màu xanh Alcian ở ổ thoái hóa collagen",
+    "Lắng đọng tinh thể cholesterol dạng khe nứt trong mô mỡ"
+   ],
+   "a": 2,
+   "e": "Chất nhầy mucin trung tâm (bắt màu Alcian blue hoặc Colloidal iron) là đặc điểm phân biệt then chốt giữa u hạt hình nhẫn với hoại tử mỡ liên kết và nốt dạng thấp."
+  },
+  {
+   "q": "Bệnh nhân nữ 30 tuổi có mảng teo da màu vàng nâu viền đỏ tím ở mặt trước hai cẳng chân, giãn mạch mạng nhện rõ, dễ loét khi va chạm. Đây là: ",
+   "o": [
+    "Viêm da ứ trệ mạch máu chi dưới giai đoạn muộn",
+    "Hoại tử mỡ liên kết (Necrobiosis lipoidica)",
+    "Xơ cứng bì khu trú thể mảng ở cẳng chân",
+    "Bệnh phù niêm trước xương chày do basedow"
+   ],
+   "a": 1,
+   "e": "Hoại tử mỡ liên kết (NLD) kinh điển xuất hiện ở mặt trước xương chày, mảng teo da màu vàng cam trung tâm, bờ tím, lộ rõ mạch máu và liên quan mật thiết với đái tháo đường."
+  },
+  {
+   "q": "Hình ảnh mô bệnh học 'bánh nhiều tầng' (layer cake) với các dải hoại tử xen kẽ thâm nhiễm u hạt từ trung bì đến hạ bì đặc trưng cho: ",
+   "o": [
+    "Bệnh u hạt hình nhẫn thể sâu dưới da",
+    "U hạt tế bào khổng lồ tiêu chun hình nhẫn",
+    "Hoại tử mỡ liên kết (Necrobiosis lipoidica)",
+    "U hạt do dị vật phấn rôm tiêm ngầm"
+   ],
+   "a": 2,
+   "e": "Mô học NLD biểu hiện bằng hiện tượng thoái hóa hoại tử mỡ liên kết trải rộng toàn bộ chiều dày trung bì dạng phân tầng nằm ngang xen kẽ các dải u hạt và tương bào."
+  },
+  {
+   "q": "Hiện tượng các tế bào khổng lồ đa nhân nuốt và phân giải các mảnh sợi chun (elastophagocytosis) gặp trong bệnh nào sau đây?",
+   "o": [
+    "U hạt tế bào khổng lồ tiêu chun hình nhẫn (AEGCG)",
+    "U vàng củ do tăng cholesterol máu gia đình",
+    "Bệnh mô bào tế bào Langerhans thể xương sọ",
+    "Bệnh viêm bì cơ có lắng đọng canxi mô mềm"
+   ],
+   "a": 0,
+   "e": "U hạt tế bào khổng lồ tiêu chun hình nhẫn (AEGCG / Actinic granuloma) có đặc trưng là elastophagocytosis ở bờ tiến triển và biến mất hoàn toàn sợi chun ở trung tâm."
+  },
+  {
+   "q": "Tổn thương loét sâu dạng rãnh nứt 'vết dao cứa' ở nếp bẹn và nếp dưới vú ở bệnh nhân có rối loạn tiêu hóa mạn tính gợi ý bệnh gì?",
+   "o": [
+    "Lao da dạng loét sùi vùng lỗ tự nhiên ngoài",
+    "Bệnh viêm tuyến mồ hôi mủ đảo ngược tái phát",
+    "Viêm loét da hoại thư kết hợp viêm đại tràng",
+    "Bệnh Crohn ngoài da (Cutaneous Crohn's disease)"
+   ],
+   "a": 3,
+   "e": "Bệnh Crohn da di căn không liên tục với ống tiêu hóa thường biểu hiện bằng các vết loét thẳng sâu như vết dao rạch (knife-cut ulcers) ở các nếp kẽ lớn."
+  },
+  {
+   "q": "Thể u hạt hình nhẫn nào có các sẩn nhỏ lõm rốn ở mu bàn tay và ngón tay do hiện tượng bài xuất collagen thoái hóa qua thượng bì?",
+   "o": [
+    "U hạt hình nhẫn thể sẩn dát lan tỏa",
+    "U hạt hình nhẫn thể sâu ở trẻ em",
+    "U hạt hình nhẫn thể mảng bám phẳng",
+    "U hạt hình nhẫn thể xuyên thủng (Perforating GA)"
+   ],
+   "a": 3,
+   "e": "U hạt hình nhẫn thể xuyên thủng (perforating GA) đặc trưng bởi các sẩn nhỏ có nút vảy sừng rốn lõm ở ngón tay, biểu hiện sự bài xuất collagen hoại tử qua biểu bì."
+  },
+  {
+   "q": "Tam chứng lâm sàng của hội chứng Heerfordt trong bệnh sarcoid hệ thống bao gồm những biểu hiện nào sau đây?",
+   "o": [
+    "Viêm màng bồ đào, sưng tuyến mang tai và liệt mặt",
+    "Hồng ban nút, sưng khớp gối và đau cơ lan tỏa",
+    "Lồi mắt hai bên, đái tháo nhạt và khuyết xương sọ",
+    "Loét vách ngăn mũi, viêm cầu thận và ho ra máu"
+   ],
+   "a": 0,
+   "e": "Hội chứng Heerfordt (sốt viêm màng bồ đào - mang tai) là thể sarcoid cấp gồm viêm màng bồ đào, phì đại tuyến mang tai hai bên, sốt nhẹ và liệt dây thần kinh mặt số VII."
+  },
+  {
+   "q": "Thể sao (asteroid bodies) và thể Schaumann quan sát thấy trong bệnh sarcoid da là những cấu trúc vi thể nằm ở đâu?",
+   "o": [
+    "Lắng đọng tự do ngoại bào giữa các bó collagen",
+    "Thể vùi nằm trong bào tương tế bào khổng lồ u hạt",
+    "Nằm bên trong lòng của các vi mạch mao mạch phù nề",
+    "Nằm ở khoang gian bào của các tế bào gai biểu bì"
+   ],
+   "a": 1,
+   "e": "Thể sao (hình hoa sao bắt màu hồng) và thể Schaumann (thể vùi canxi đồng tâm) là các thể vùi nằm trong bào tương của các tế bào đại thực bào khổng lồ đa nhân."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "93.5",
+   "img": "c093/93.5.jpg",
+   "kind": "lamsang",
+   "q": "Các cục nốt đỏ đau ấn nhức xuất hiện ở mặt trước hai cẳng chân kèm sốt và sưng hạch rốn phổi hai bên ở bệnh nhân sarcoid. Tổn thương da này là gì?",
+   "o": [
+    "Hồng ban nút (Erythema nodosum)",
+    "Viêm mạch hoại tử dạng nốt nông",
+    "Hồng ban đa dạng thể bọng nước chi",
+    "Huyết khối tĩnh mạch nông nông chi dưới"
+   ],
+   "a": 0,
+   "e": "Hình ảnh hồng ban nút (erythema nodosum) với các cục nốt đỏ đau ở cẳng chân trước, biểu hiện da không đặc hiệu nhưng có tiên lượng lành tính trong sarcoid (hội chứng Löfgren).",
+   "cap": "Hình 93.5: Hồng ban nút ở bệnh nhân mắc bệnh sarcoid (Erythema nodosum in a patient with sarcoidosis).",
+   "cap_en": "Fig. 93.5 Erythema nodosum in a patient with sarcoidosis. These patients often have hilar lymphadenopathy."
+  },
+  {
+   "id": "93.9",
+   "img": "c093/93.9.jpg",
+   "kind": "lamsang",
+   "q": "Vô số các sẩn nhỏ màu hồng và các mảng hình nhẫn nhỏ phân bố đối xứng lan tỏa ở thân mình và các chi của bệnh nhân trung niên. Chẩn đoán phù hợp là gì?",
+   "o": [
+    "Bệnh vảy phấn hồng Gibert thể lan tỏa",
+    "U hạt hình nhẫn rải rác (Disseminated GA)",
+    "Phát ban dạng sẩn do ánh sáng mặt trời",
+    "Bệnh mô bào phát ban toàn thân ở người lớn"
+   ],
+   "a": 1,
+   "e": "Hình ảnh u hạt hình nhẫn thể rải rác / lan tỏa (disseminated granuloma annulare) với nhiều sẩn và mảng nhẫn nhỏ ở thân mình và chi, thường gặp ở người lớn tuổi.",
+   "cap": "Hình 93.9: U hạt hình nhẫn rải rác (Disseminated granuloma annulare).",
+   "cap_en": "Fig. 93.9 Disseminated granuloma annulare. Numerous papules and small annular plaques."
+  },
+  {
+   "id": "93.10",
+   "img": "c093/93.10.jpg",
+   "kind": "lamsang",
+   "q": "Các sẩn nhỏ sừng hóa có rốn lõm trung tâm chứa nút sừng hoại tử nhỏ khu trú ở mu bàn tay và các ngón tay. Tổn thương này đại diện cho thể bệnh nào?",
+   "o": [
+    "Hạt cơm phẳng mu tay do nhiễm virus HPV",
+    "Bệnh dày sừng nang lông Darier thể sẩn nhỏ",
+    "U hạt hình nhẫn thể xuyên thủng (Perforating GA)",
+    "Bệnh Kyrle đào thải collagen qua biểu bì"
+   ],
+   "a": 2,
+   "e": "Hình ảnh u hạt hình nhẫn thể xuyên thủng (perforating GA) với các sẩn lõm rốn có vảy sừng trung tâm do hoại tử collagen bị bài xuất qua màng đáy thượng bì.",
+   "cap": "Hình 93.10: U hạt hình nhẫn thể xuyên thủng (Perforating granuloma annulare).",
+   "cap_en": "Fig. 93.10 Perforating granuloma annulare. Papules can have a central keratotic plug or umbilication."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

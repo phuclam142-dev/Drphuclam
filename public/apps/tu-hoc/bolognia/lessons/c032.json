@@ -1,0 +1,286 @@
+{
+ "ch": 32,
+ "section": 5,
+ "title_vi": "Ly thượng bì bọng nước",
+ "title_en": "Epidermolysis Bullosa",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân loại bốn nhóm chính của ly thượng bì bọng nước di truyền (EB) theo vị trí mặt phẳng phân tách siêu cấu trúc.",
+  "Xác định các gen đột biến đặc trưng tương ứng với từng thể EB đơn giản, EB tiếp hợp, EB loạn dưỡng và hội chứng Kindler.",
+  "Mô tả các biến chứng ngoài da nặng nề, đặc biệt là hẹp thực quản, dính ngón dạng bao tay và nguy cơ ung thư tế bào gai (SCC) trong RDEB.",
+  "Trình bày các kỹ thuật chẩn đoán xác định gồm lập bản đồ kháng nguyên huỳnh quang (IFM) và giải trình tự gen đột biến.",
+  "Nêu nguyên tắc chăm sóc vết thương, kiểm soát biến chứng dinh dưỡng và nâng đỡ thể trạng toàn diện cho bệnh nhân EB."
+ ],
+ "read": [
+  {
+   "t": "Phân loại và dịch tễ học ly thượng bì bọng nước (Classification and epidemiology)"
+  },
+  {
+   "t": "Cơ chế bệnh sinh và mức độ phân tách siêu cấu trúc (Pathogenesis and cleavage levels)"
+  },
+  {
+   "t": "Ly thượng bì bọng nước đơn giản (Epidermolysis bullosa simplex - EBS)"
+  },
+  {
+   "t": "Ly thượng bì bọng nước tiếp hợp (Junctional epidermolysis bullosa - JEB)"
+  },
+  {
+   "t": "Ly thượng bì bọng nước loạn dưỡng (Dystrophic epidermolysis bullosa - DEB)"
+  },
+  {
+   "t": "Hội chứng Kindler và các thể hiếm gặp (Kindler syndrome and rare variants)"
+  },
+  {
+   "t": "Các biến chứng ngoài da và nguy cơ ung thư (Extracutaneous complications and SCC risk)"
+  },
+  {
+   "t": "Chăm sóc vết thương và tiếp cận điều trị đa chuyên khoa (Wound care and management)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Bốn nhóm lớn của bệnh ly thượng bì bọng nước di truyền (EB) được phân chia dựa trên tiêu chí nào?",
+   "a": "Dựa trên vị trí mặt phẳng phân tách siêu cấu trúc: (1) EB đơn giản (trong biểu bì); (2) EB tiếp hợp (trong lá trong); (3) EB loạn dưỡng (dưới lá đặc); (4) Hội chứng Kindler (nhiều mức độ phân tách phối hợp)."
+  },
+  {
+   "q": "Thể EB đơn giản (EBS) kinh điển phổ biến nhất do đột biến ở những gen nào?",
+   "a": "Đa số di truyền trội do đột biến trội-âm tính ở gen KRT5 hoặc KRT14 mã hóa keratin 5 và keratin 14 của khung xương tế bào sừng đáy thượng bì."
+  },
+  {
+   "q": "Thể Dowling-Meara của EB đơn giản (EBS-DM) có đặc điểm di truyền và lâm sàng gì nổi bật?",
+   "a": "Do đột biến ở vùng khởi đầu hoặc kết thúc của đoạn xoắn helix của K5 hoặc K14. Biểu hiện bọng nước nặng mọc thành chùm dạng hoa thị, kèm dày sừng lòng bàn tay chân lan tỏa."
+  },
+  {
+   "q": "Thể EBS nào liên quan đến đột biến gen PLEC mã hóa plectin?",
+   "a": "Gồm EBS kết hợp loạn dưỡng cơ (EBS-MD), EBS kèm teo môn vị (EBS-PA), và thể Ogna. Plectin là phân tử cytolinker hiện diện ở cả thể bán liên kết da và cơ vân."
+  },
+  {
+   "q": "Thể EB tiếp hợp Herlitz (JEB-H) có nguyên nhân di truyền và tiên lượng ra sao?",
+   "a": "Do đột biến vô nghĩa làm mất hoàn toàn laminin 332 (đột biến gen LAMA3, LAMB3 hoặc LAMC2). Bệnh nhân có mô hạt sùi quanh miệng, tắc nghẽn thanh quản và thường tử vong trong 1–2 năm đầu đời."
+  },
+  {
+   "q": "Đột biến gen COL17A1 mã hóa collagen type XVII (BP180) gây ra thể bệnh nào?",
+   "a": "Gây thể EB tiếp hợp không phải Herlitz (JEB-non-Herlitz), biểu hiện da mỏng giòn, bọng nước lành không sẹo, kèm rụng tóc sẹo, loạn dưỡng móng và thiểu sản men răng."
+  },
+  {
+   "q": "Tất cả các thể của ly thượng bì bọng nước loạn dưỡng (DEB) đều bắt nguồn từ đột biến ở gen nào?",
+   "a": "Đều do đột biến ở gen COL7A1 mã hóa collagen type VII, làm giảm số lượng hoặc mất hoàn toàn các quai sợi neo (anchoring fibrils) ở vùng dưới lá đặc."
+  },
+  {
+   "q": "Biến dạng bàn tay dạng bao tay (mitten deformity) đặc trưng cho thể EB nào?",
+   "a": "Đặc trưng cho EB loạn dưỡng di truyền lặn thể lan tỏa nặng (severe generalized RDEB / thể Hallopeau-Siemens), do tổn thương bọng nước và sẹo xơ tái diễn làm dính liền các ngón tay."
+  },
+  {
+   "q": "Biến chứng ác tính đe dọa tính mạng hàng đầu ở bệnh nhân trưởng thành mắc RDEB thể nặng là gì?",
+   "a": "Ung thư tế bào gai (squamous cell carcinoma - SCC) di căn tiến triển nhanh, khởi phát trên nền các vết loét mạn tính và mô sẹo xơ hóa lâu năm."
+  },
+  {
+   "q": "Hội chứng Kindler được phân loại là nhóm EB thứ tư với khiếm khuyết phân tử nào?",
+   "a": "Do đột biến đồng hợp tử ở gen FERMT1 (trước đây là KIND1) mã hóa protein kindlin-1, biểu hiện nhạy cảm ánh sáng, da loang lổ (poikiloderma), bọng nước sau sang chấn và viêm nha chu teo."
+  },
+  {
+   "q": "Kỹ thuật lập bản đồ kháng nguyên huỳnh quang (IFM) sử dụng nguyên lý nào để chẩn đoán thể EB?",
+   "a": "Sử dụng các kháng thể đơn dòng kháng keratin, laminin 332, collagen type IV và VII trên lát cắt da bọng nước để xác định chính xác tầng phân tách nằm trên, trong hay dưới màng đáy."
+  },
+  {
+   "q": "Các biến chứng đường tiêu hóa phổ biến cần can thiệp ngoại khoa ở bệnh nhân RDEB là gì?",
+   "a": "Hẹp thực quản (esophageal strictures) do sẹo xơ cần nong thực quản định kỳ bằng bóng, và dính cứng lưỡi (ankyloglossia) hoặc hẹp miệng gây suy dinh dưỡng cần mở dạ dày nuôi dưỡng."
+  },
+  {
+   "q": "Nguyên tắc vàng trong thay băng và chăm sóc da cho bệnh nhân EB là gì?",
+   "a": "Sử dụng băng gạc không dính (non-adherent dressings như silicon hoặc hydrogel), cố định nhẹ nhàng bằng gạc quấn, chọc tháo dịch bọng nước sớm bằng kim vô khuẩn nhưng giữ nguyên vòm bọng nước che phủ nền loét."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh nhân ly thượng bì bọng nước đơn giản (EBS) có mặt phẳng phân tách bọng nước xảy ra tại vị trí siêu cấu trúc nào sau đây?",
+   "o": [
+    "Tại khoang gian bào lớp gai của thượng bì",
+    "Bên trong tế bào sừng đáy của lớp biểu bì",
+    "Tại khoảng trống lá trong của màng đáy",
+    "Tại vùng dưới lá đặc chứa các quai sợi neo"
+   ],
+   "a": 1,
+   "e": "Trong EB đơn giản (EBS), mặt phẳng phân tách xảy ra trong tế bào sừng (intraepidermal), phổ biến nhất là ly giải tế bào đáy (basal cytolysis) do khiếm khuyết keratin 5 hoặc 14."
+  },
+  {
+   "q": "Bệnh nhân mắc EB loạn dưỡng di truyền lặn thể lan tỏa nặng (RDEB) có nguy cơ tử vong hàng đầu ở tuổi thanh niên do nguyên nhân nào?",
+   "o": [
+    "Suy hô hấp cấp tính do tắc nghẽn thanh khí quản",
+    "Nhiễm trùng huyết lan tỏa do tụ cầu đa kháng thuốc",
+    "Ung thư biểu mô tế bào gai phát triển trên mô sẹo",
+    "Suy tim xung huyết thứ phát do thiếu máu mạn tính"
+   ],
+   "a": 2,
+   "e": "Bệnh nhân RDEB có nguy cơ rất cao phát triển ung thư biểu mô tế bào gai (SCC) ác tính di căn sớm trên các tổn thương loét và sẹo mạn tính. SCC là nguyên nhân gây tử vong hàng đầu ở bệnh nhân RDEB trên 20 tuổi."
+  },
+  {
+   "q": "Biểu hiện dính liền các ngón tay và ngón chân tạo thành dạng 'bàn tay bao tay' (mitten deformity) là biến chứng điển hình của thể EB nào?",
+   "o": [
+    "Ly thượng bì bọng nước loạn dưỡng di truyền lặn",
+    "Ly thượng bì bọng nước đơn giản thể Weber-Cockayne",
+    "Ly thượng bì bọng nước tiếp hợp thể Herlitz ác tính",
+    "Hội chứng Kindler kèm loang lổ sắc tố da bẩm sinh"
+   ],
+   "a": 0,
+   "e": "Biến dạng dính ngón dạng bao tay (mitten hands/feet) do sẹo co rút mạn tính sau nhiều đợt bọng nước liên tiếp ở kẽ ngón, đặc trưng cho thể EB loạn dưỡng di truyền lặn (RDEB)."
+  },
+  {
+   "q": "Thể EB tiếp hợp Herlitz (JEB-H) dẫn đến tử vong sớm ở trẻ sơ sinh và nhũ nhi thường do đột biến vô nghĩa ở gen mã hóa đại phân tử nào?",
+   "o": [
+    "Gen COL4A1 mã hóa collagen type IV mạng lưới lá đặc",
+    "Gen DST mã hóa kháng nguyên bọng nước plakin BP230",
+    "Gen LAMA3, LAMB3 hoặc LAMC2 mã hóa laminin 332",
+    "Gen PLEC mã hóa phân tử cytolinker nối thể bán liên kết"
+   ],
+   "a": 2,
+   "e": "JEB thể Herlitz (JEB-H) do đột biến vô nghĩa làm mất hoàn toàn biểu hiện của laminin 332 (chuỗi α3, β3, hoặc γ2 mã hóa bởi LAMA3, LAMB3, LAMC2), gây tử vong sớm do tắc thở, mô hạt sùi và suy kiệt."
+  },
+  {
+   "q": "Đột biến ở gen FERMT1 (trước đây là KIND1) mã hóa protein kindlin-1 gây ra kiểu hình lâm sàng nào?",
+   "o": [
+    "Ly thượng bì bọng nước tiếp hợp kèm teo môn vị bẩm sinh",
+    "Hội chứng Kindler phối hợp nhạy cảm ánh sáng và da loang lổ",
+    "Ly thượng bì bọng nước đơn giản kèm loạn dưỡng cơ vân",
+    "Bệnh da bọng nước do IgA dải mạn tính ở lứa tuổi trẻ nhỏ"
+   ],
+   "a": 1,
+   "e": "Hội chứng Kindler do đột biến gen FERMT1 mã hóa kindlin-1, đặc trưng bởi bọng nước sang chấn ở đầu chi, nhạy cảm ánh sáng từ nhỏ, biến đổi sắc tố da dạng da loang lổ (poikiloderma) và teo da tiến triển."
+  },
+  {
+   "q": "Bệnh nhân mắc EB loạn dưỡng di truyền trội (DDEB) và lặn (RDEB) đều có chung khiếm khuyết trên cùng một gen nào sau đây?",
+   "o": [
+    "Gen KRT14 mã hóa chuỗi sợi trung gian keratin số 14",
+    "Gen ITGB4 mã hóa tiểu đơn vị integrin beta 4 xuyên màng",
+    "Gen COL7A1 mã hóa chuỗi collagen type VII của sợi neo",
+    "Gen PLEC mã hóa phân tử liên kết khung tế bào plectin"
+   ],
+   "a": 2,
+   "e": "Tất cả các thể EB loạn dưỡng (cả trội DDEB và lặn RDEB) đều do đột biến ở gen COL7A1 mã hóa collagen type VII, thành phần chính của các quai sợi neo ở vùng dưới lá đặc."
+  },
+  {
+   "q": "Trẻ sơ sinh có bọng nước quanh các lỗ tự nhiên kèm mô hạt sùi (exuberant granulation tissue) ở quanh miệng, rãnh mũi má và móng là dấu hiệu chỉ điểm của thể EB nào?",
+   "o": [
+    "Ly thượng bì bọng nước đơn giản thể khu trú bàn chân",
+    "Ly thượng bì bọng nước tiếp hợp thể Herlitz nặng",
+    "Ly thượng bì bọng nước loạn dưỡng di truyền trội mảng",
+    "Bệnh ly thượng bì bọng nước thể nối kèm hẹp tá tràng"
+   ],
+   "a": 1,
+   "e": "Mô hạt sùi đối xứng (exuberant granulation tissue) đặc biệt quanh miệng, mũi, sau gáy, nếp nách và quanh móng là dấu hiệu đặc trưng xuất hiện sớm ở bệnh nhân EB tiếp hợp thể Herlitz (JEB-H)."
+  },
+  {
+   "q": "Bệnh nhân nam 18 tuổi có bọng nước xuất hiện ở lòng bàn chân sau khi hành quân đường dài vào mùa hè, không có sẹo và không có milia. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Ly thượng bì bọng nước tiếp hợp thể non-Herlitz",
+    "Ly thượng bì bọng nước đơn giản thể khu trú",
+    "Hội chứng bọng nước do rối loạn porphyrin muộn",
+    "Bệnh bọng nước tự miễn pemphigoid cẳng chân"
+   ],
+   "a": 1,
+   "e": "EBS thể khu trú (trước đây gọi là thể Weber-Cockayne) biểu hiện bọng nước chủ yếu ở bàn chân và bàn tay, thường bùng phát vào mùa hè hoặc sau ma sát mạnh như đi bộ dài, bọng nước lành không để lại sẹo teo."
+  },
+  {
+   "q": "Đột biến ở gen PLEC gây ra thể ly thượng bì bọng nước đơn giản kèm theo biến chứng ngoài da nào sau đây?",
+   "o": [
+    "Loạn dưỡng cơ tiến triển xuất hiện muộn ở tuổi thiếu niên",
+    "Viêm teo teo gai nhú lưỡi kèm mất hoàn toàn vị giác giác quan",
+    "Xơ cứng toàn bộ khớp ngón tay chân tạo dáng co quắp vĩnh viễn",
+    "Dị tật điếc tiếp nhận thần kinh giác quan kèm đục thủy tinh thể"
+   ],
+   "a": 0,
+   "e": "Plectin (gen PLEC) hiện diện ở thể bán liên kết da và màng tế bào cơ vân. Đột biến gây thể EBS-MD (EBS kèm loạn dưỡng cơ), yếu cơ thường biểu hiện rõ từ thời thơ ấu hoặc tuổi thiếu niên."
+  },
+  {
+   "q": "Kỹ thuật lập bản đồ kháng nguyên huỳnh quang (IFM) sử dụng trên mẫu sinh thiết da của bệnh nhân EBS sẽ cho thấy collagen type IV khu trú ở đâu?",
+   "o": [
+    "Lắng đọng ở nóc bọng nước thuộc phần biểu bì bị tách",
+    "Khu trú ở đáy bọng nước thuộc phần trung bì bên dưới",
+    "Bắt màu huỳnh quang ở toàn bộ bề dày của lớp tế bào gai",
+    "Biến mất hoàn toàn không bắt màu thuốc nhuộm đặc hiệu"
+   ],
+   "a": 1,
+   "e": "Trong EBS, mặt phẳng tách bọng nước nằm bên trong lớp tế bào sừng đáy (trên màng đáy). Do đó, màng đáy gồm collagen type IV và lá đặc vẫn gắn liền với trung bì ở sàn/đáy bọng nước."
+  },
+  {
+   "q": "Trong nguyên tắc chăm sóc tổn thương da cho bệnh nhân mắc ly thượng bì bọng nước, thao tác xử trí bọng nước mới nổi đúng cách là gì?",
+   "o": [
+    "Cắt bỏ toàn bộ vòm bọng nước để vết loét mau khô thoáng",
+    "Bôi cồn iod nồng độ cao trực tiếp vào xoang bọng nước",
+    "Chọc kim vô khuẩn ở phần thấp tháo dịch nhưng giữ nguyên vòm",
+    "Băng ép thật chặt bằng băng thun co giãn để ngăn dịch tiết"
+   ],
+   "a": 2,
+   "e": "Bọng nước mới cần được chọc tháo dịch bằng kim vô khuẩn ở phần thấp nhất để giảm áp lực ngăn bọng lan rộng, nhưng phải giữ nguyên vòm bọng nước biểu bì làm lớp băng sinh học tự nhiên bảo vệ nền da bên dưới."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "32.2",
+   "img": "c032/32.2.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân có các bọng nước khu trú chủ yếu ở lòng bàn chân và ngón chân xuất hiện sau đi bộ hoặc ma sát cơ học kéo dài. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Ly thượng bì bọng nước đơn giản thể khu trú",
+    "Hội chứng dày sừng lòng bàn chân di truyền",
+    "Bệnh mụn nước lòng bàn chân do nhiễm nấm",
+    "Bọng nước do chấn thương nhiệt ma sát cấp tính"
+   ],
+   "a": 0,
+   "e": "EBS thể khu trú (thể Weber-Cockayne) biểu hiện bọng nước tại các vị trí tì đè và ma sát ngang ở bàn chân và ngón chân, thường lành không để lại sẹo.",
+   "cap": "Hình 32.2: Ly thượng bì bọng nước đơn giản thể khu trú.",
+   "cap_en": "Fig. 32.2: Localized epidermolysis bullosa simplex. Bullae arising on the toes and plantar surfaces at sites of lateral or rotary."
+  },
+  {
+   "id": "32.4",
+   "img": "c032/32.4.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân có bọng nước trợt da vùng ngón và khớp cùi chỏ, lành để lại sẹo teo, u nang kê milia và bong rụng một phần móng chân. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Bệnh vảy phấn đỏ chân tóc thể mảng da",
+    "Ly thượng bì bọng nước loạn dưỡng di truyền trội",
+    "Hội chứng dày sừng đa phát kèm biến dạng móng",
+    "Lupus ban đỏ bán cấp dạng bọng nước ngón tay"
+   ],
+   "a": 1,
+   "e": "DDEB đặc trưng bởi tổn thương trợt loét sau sang chấn ở các khớp ngón, khuỷu tay, lành để lại sẹo teo, hạt u nang kê milia và loạn dưỡng hoặc rụng móng.",
+   "cap": "Hình 32.4: Ly thượng bì bọng nước loạn dưỡng di truyền trội.",
+   "cap_en": "Fig. 32.4: Dominant dystrophic epidermolysis bullosa. Erosions, scarring and milia on the digits, partial shedding of toenail, discrete scarring on."
+  },
+  {
+   "id": "32.7",
+   "img": "c032/32.7.jpg",
+   "kind": "lamsang",
+   "q": "Trẻ nhỏ có các bọng nước căng mọc thành chùm dạng hoa thị hoặc hình vòng cung tại thân mình và chi kèm dày sừng lòng bàn tay chân. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Bệnh chốc bọng nước nhiễm khuẩn tụ cầu",
+    "Viêm da dạng herpes ở trẻ sơ sinh bú mẹ",
+    "Ly thượng bì bọng nước đơn giản Dowling-Meara",
+    "Hội chứng bong vảy da thượng bì do tụ cầu"
+   ],
+   "a": 2,
+   "e": "EBS thể Dowling-Meara (EBS-DM) đặc trưng bởi bọng nước xếp thành chùm hoặc hình vòng đa cung (polycyclic/herpetiform array) rất gợi ý, thường xuất hiện từ sơ sinh kèm theo dày sừng bàn tay bàn chân tiến triển.",
+   "cap": "Hình 32.7: Ly thượng bì bọng nước đơn giản, Dowling–Meara.",
+   "cap_en": "Fig. 32.7: Epidermolysis bullosa simplex, Dowling–Meara. Grouped or polycyclic array of blisters highly characteristic of EBS-DM."
+  },
+  {
+   "id": "32.10",
+   "img": "c032/32.10.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân bị dính các ngón tay và ngón chân thành khối dạng bao tay (mitten deformity) kèm tiêu biến móng và teo cơ biến dạng xương. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Bệnh phong thể củ tiến triển co rút bàn tay",
+    "Xơ cứng bì hệ thống thể lan tỏa biến dạng",
+    "Hội chứng Apert dính ngón bẩm sinh nhiều ngón",
+    "Ly thượng bì bọng nước loạn dưỡng di truyền lặn"
+   ],
+   "a": 3,
+   "e": "RDEB thể lan tỏa nặng (Hallopeau-Siemens) dẫn đến xơ sẹo co rút liên tục khiến các ngón tay dính liền nhau bọc trong một khối mô sẹo giống chiếc bao tay (mitten deformity), kèm tiêu xương và teo cơ.",
+   "cap": "Hình 32.10: Ly thượng bì bọng nước loạn dưỡng di truyền lặn thể lan tỏa nặng.",
+   "cap_en": "Fig. 32.10: Recessive dystrophic epidermolysis bullosa. Mitten deformity with fused digits encased by scar tissue, resorption and muscular atrophy."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

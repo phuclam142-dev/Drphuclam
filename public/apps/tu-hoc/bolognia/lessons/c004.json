@@ -1,0 +1,258 @@
+{
+ "ch": 4,
+ "section": 1,
+ "title_vi": "Miễn dịch học",
+ "title_en": "Immunology",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt đáp ứng miễn dịch bẩm sinh (innate) và thích nghi (adaptive), nêu các thành phần chính của mỗi loại",
+  "Mô tả đặc điểm, dấu ấn và vai trò của tế bào Langerhans cùng các tế bào trình diện kháng nguyên khác ở da",
+  "Giải thích cơ chế trình diện kháng nguyên qua MHC lớp I và lớp II, tín hiệu đồng kích thích và sự phát triển của tế bào T",
+  "Phân biệt các tiểu nhóm Th1, Th2, Th17, Th22, Treg và tế bào T độc (Tc) về cytokine, yếu tố phiên mã và bệnh liên quan",
+  "Hiểu cấu trúc, các lớp immunoglobulin, hoạt hóa tế bào B và cơ chế sinh bệnh của viêm da tiếp xúc dị ứng, vai trò miễn dịch của keratinocyte"
+ ],
+ "read": [
+  {
+   "t": "Đáp ứng miễn dịch bẩm sinh: bổ thể, TLR, peptide kháng khuẩn, cytokine (Innate immune response)"
+  },
+  {
+   "t": "Đại thực bào, bạch cầu trung tính, dưỡng bào, bạch cầu ái toan, tế bào NK (Macrophages, neutrophils, mast cells, eosinophils, NK cells)"
+  },
+  {
+   "t": "Tế bào Langerhans và các tế bào đuôi gai (Langerhans cells and dendritic cells)"
+  },
+  {
+   "t": "Trình diện kháng nguyên: MHC lớp I và II (Antigen presentation)"
+  },
+  {
+   "t": "Tế bào T: chọn lọc ở tuyến ức, TCR, tín hiệu đồng kích thích (T cells, TCR, costimulation)"
+  },
+  {
+   "t": "Tế bào T hỗ trợ Th1/Th2/Th17/Th22 và T độc (T helper and cytotoxic T cells)"
+  },
+  {
+   "t": "Tế bào T điều hòa và tế bào NK T (Regulatory T cells, NK T cells)"
+  },
+  {
+   "t": "Tuần hoàn của lympho bào và CLA (Lymphocyte recruitment, CLA)"
+  },
+  {
+   "t": "Immunoglobulin và hoạt hóa tế bào B (Immunoglobulins, B-cell activation)"
+  },
+  {
+   "t": "Viêm da tiếp xúc dị ứng và vai trò của keratinocyte (Allergic contact hypersensitivity, keratinocytes)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Ba đường hoạt hóa bổ thể (complement) là gì và điểm hội tụ?",
+   "a": "Đường cổ điển (phức hợp kháng nguyên–kháng thể), đường thay thế (polysaccharide thành tế bào vi khuẩn) và đường lectin (carbohydrate vi sinh vật gắn protein gắn mannose). Cả ba hội tụ ở C3. C3b opsonin hóa vi sinh vật; C3a, C4a, C5a là anaphylatoxin gây dưỡng bào giải phóng chất trung gian; C5a hấp dẫn bạch cầu trung tính mạnh; C5b-C9 tạo phức hợp tấn công màng (MAC)."
+  },
+  {
+   "q": "Tế bào người tự bảo vệ khỏi bổ thể bằng những phân tử nào?",
+   "a": "CR1 (CD35), DAF (CD55) và MCP (CD46) ức chế C3 convertase; CD59 gắn C8 và ngăn C9 cắm vào màng tế bào."
+  },
+  {
+   "q": "Các TLR chính nhận diện gì và truyền tín hiệu ra sao?",
+   "a": "TLR2 (với TLR1 hoặc TLR6): lipoprotein, peptidoglycan; TLR4: LPS; TLR5: flagellin; TLR9: CpG DNA; TLR3: dsRNA; TLR7/8: ssRNA. Mọi TLR trừ TLR3 dùng MyD88 (qua IRAK, TRAF6) để hoạt hóa NF-κB; TLR3 và TLR4 dùng TRIF để hoạt hóa IRF3 và tạo interferon. TLR là cầu nối giữa miễn dịch bẩm sinh và thích nghi."
+  },
+  {
+   "q": "Peptide kháng khuẩn của da: ví dụ và ý nghĩa lâm sàng?",
+   "a": "Peptide đầu tiên phát hiện ở da là human β-defensin-2 (từ vảy vẩy nến). LL-37 (cathelicidin) gắn DNA tự thân, kích thích TLR9 và tạo IFN trong vẩy nến. Giảm peptide ở viêm da cơ địa có thể giải thích dễ bội nhiễm, tăng ở vẩy nến giải thích ít bội nhiễm; UVB cũng cảm ứng các peptide này."
+  },
+  {
+   "q": "Dưỡng bào và bạch cầu ái toan: đặc điểm chính?",
+   "a": "Dưỡng bào/basophil mang FcεRI ái lực cao với IgE; giải phóng histamine, serotonin, prostaglandin, leukotriene, PAF; dưỡng bào da có thụ thể C5a (CD88). Bạch cầu ái toan chống ký sinh trùng (nhất là giun tròn), gắn IgE qua FcεRII (CD23), thực bào yếu, chứa major basic protein, ECP."
+  },
+  {
+   "q": "Treg: marker, loại và cơ chế ức chế?",
+   "a": "Treg tự nhiên (nTreg) CD4+CD25+FoxP3+ sinh ra ở tuyến ức; Treg cảm ứng (iTreg) và Tr1 (tiết nhiều IL-10) sinh ở ngoại biên. Đột biến FoxP3 gây hội chứng IPEX. Cơ chế: IL-10, IL-35, TGF-β; perforin/granzyme; tước IL-2; cAMP; adenosine (CD39/CD73); CTLA-4 và LAG-3 tác động lên DC; IDO."
+  },
+  {
+   "q": "Đặc điểm nhận diện tế bào Langerhans (LC)?",
+   "a": "Không thấy trên HE thường; cần hiển vi điện tử hoặc hóa mô miễn dịch. Có hạt Birbeck hình que (như vợt tennis), do langerin (CD207, lectin gắn mannose phụ thuộc Ca2+) tạo thành. CD1a là dấu ấn đặc hiệu LC trong thượng bì; cũng có ATPase, MHC II, S100, vimentin, FcεRI. Số lượng giảm ở lòng bàn tay/chân, sinh dục, niêm mạc má, và da phơi nắng mạn tính."
+  },
+  {
+   "q": "Nguồn gốc LC và vai trò trong cảm ứng?",
+   "a": "Ở chuột, LC xuất phát từ tiền thân tạo máu kháng xạ ở da thời phôi, phụ thuộc TGF-β1 và M-CSFR (M-CSF, IL-34), tự bổ sung tại chỗ. Langerin+ DC ở trung bì xuất phát từ tiền thân tuần hoàn nhạy xạ, phụ thuộc CCR2, E- và P-selectin. Vai trò LC còn tranh luận: có thể dung nạp ở trạng thái ổn định, gây mẫn cảm khi bị kích thích viêm; DC trung bì có thể quan trọng không kém."
+  },
+  {
+   "q": "LC thay đổi gì khi hoạt hóa và di cư?",
+   "a": "Giảm E-cadherin, hạt Birbeck và thụ thể Fc; tăng CD44 (CD44v6), integrin α6β1/α6β4, MMP-9; tăng MHC I/II, CD40, CD54, CD58, CD80, CD86; di cư đến hạch theo CCR7 và thành DC trưởng thành."
+  },
+  {
+   "q": "So sánh trình diện kháng nguyên qua MHC I và MHC II?",
+   "a": "MHC I: kháng nguyên nội sinh (virus, u), proteasome cắt, peptide 8-12 aa vào ER qua TAP, trình diện cho CD8+. MHC II: kháng nguyên ngoại sinh qua nội bào, peptide 15-22 aa, chuỗi bất biến (invariant chain) bị cắt để lại CLIP, trình diện cho CD4+; chủ yếu ở DC, B, mono/đại thực bào. Trình diện chéo (cross-presentation) cho DC đưa kháng nguyên ngoại sinh vào MHC I."
+  },
+  {
+   "q": "Chọn lọc T ở tuyến ức và các marker liên quan?",
+   "a": "Chọn lọc dương ở vỏ tuyến ức: tế bào nhận MHC tự thân được sống (>95% chết). Chọn lọc âm ở tủy: tế bào ái lực quá cao với phức hợp peptide tự thân–MHC bị loại. Giai đoạn đầu CD4+CD8+ (double-positive), sau đó thành đơn dương CD4+ (MHC II) hoặc CD8+ (MHC I)."
+  },
+  {
+   "q": "Sự đa dạng TCR được tạo ra thế nào?",
+   "a": "Tái tổ hợp gen V, D, J, C (TCRα và γ không có đoạn D), cùng sai sót ở chỗ nối và thêm nucleotide bởi TdT. TCR α/β chiếm đa số, γ/δ <10%. Đột biến RAG1/RAG2 gây suy giảm miễn dịch kết hợp nặng (SCID). Lưu ý: sách ghi vị trí locus ở NST 7 và 14 nhưng không khớp sinh học chuẩn (β, γ ở NST 7; α, δ ở NST 14), nên không cần học thuộc phần này."
+  },
+  {
+   "q": "Hai tín hiệu hoạt hóa tế bào T và các phân tử đồng kích thích?",
+   "a": "Tín hiệu 1: TCR–peptide/MHC (xác định tính đặc hiệu). Tín hiệu 2: đồng kích thích, ví dụ CD28 với B7-1/B7-2 (CD80/CD86). Thiếu tín hiệu 2 gây anergy hoặc apoptosis. CTLA-4 (CD152) gắn B7 ái lực cao hơn và ức chế hoạt hóa (nền tảng thuốc ức chế điểm kiểm soát)."
+  },
+  {
+   "q": "Th1, Th2, Th17: cytokine, cytokine định hướng và bệnh liên quan?",
+   "a": "Th1: IFN-γ, IL-2, TNF-β; định hướng bởi IL-12 (T-bet, STAT4); liên quan viêm da tiếp xúc dị ứng, u hạt lao/phong. Th2: IL-4, IL-5, IL-10; định hướng bởi IL-4 (GATA3, STAT6); IL-4 chuyển lớp IgE, IL-5 tăng bạch cầu ái toan; liên quan viêm da cơ địa. Th17: IL-17, IL-21, IL-22; cần IL-23, TGF-β+IL-6, ROR-γt, STAT3; liên quan vẩy nến; ustekinumab chặn p40 chung của IL-12/IL-23. Đột biến STAT3 gây hội chứng tăng IgE."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Cấu trúc nào đặc hiệu cho tế bào Langerhans khi xem dưới hiển vi điện tử?",
+   "o": [
+    "Hạt Birbeck hình que",
+    "Thể Odland hình lá",
+    "Melanosome hình bầu dục",
+    "Thể Weibel-Palade hình que"
+   ],
+   "a": 0,
+   "e": "Hạt Birbeck (hình vợt tennis) do langerin tạo ra. Các cấu trúc còn lại thuộc tế bào khác."
+  },
+  {
+   "q": "Dấu ấn nào chỉ biểu hiện trên tế bào Langerhans trong thượng bì, kể cả khi da bị viêm?",
+   "o": [
+    "HLA-DR",
+    "CD1a",
+    "CD45",
+    "Vimentin"
+   ],
+   "a": 1,
+   "e": "CD1a chỉ có trên LC trong thượng bì; HLA-DR còn xuất hiện trên keratinocyte viêm, CD45 và vimentin không đặc hiệu."
+  },
+  {
+   "q": "Bệnh nhân bị nhiễm Candida và tụ cầu vàng tái phát ở da, phổi, IgE huyết thanh rất cao. Đột biến gen nào gây rối loạn đáp ứng Th17 trong bệnh cảnh này?",
+   "o": [
+    "FOXP3",
+    "RAG1",
+    "CD40L",
+    "STAT3"
+   ],
+   "a": 3,
+   "e": "Đột biến STAT3 làm Th17 khiếm khuyết, gây hội chứng tăng IgE. FOXP3 gây IPEX, RAG gây SCID, CD40L gây tăng IgM."
+  },
+  {
+   "q": "Con đường bổ thể nào được kích hoạt bởi phức hợp kháng nguyên–kháng thể?",
+   "o": [
+    "Đường lectin",
+    "Đường thay thế",
+    "Đường cổ điển",
+    "Đường tận cùng"
+   ],
+   "a": 2,
+   "e": "Đường cổ điển do phức hợp miễn dịch; thay thế do polysaccharide vi khuẩn; lectin do MBP gắn carbohydrate."
+  },
+  {
+   "q": "Cytokine nào là chìa khóa định hướng Th0 thành Th2?",
+   "o": [
+    "IL-12",
+    "IL-23",
+    "IFN-γ",
+    "IL-4"
+   ],
+   "a": 3,
+   "e": "IL-4 (GATA3, STAT6) định hướng Th2; IL-12 định hướng Th1; IL-23 duy trì Th17."
+  },
+  {
+   "q": "Phân tử nào trên tế bào T gắn B7 với ái lực cao hơn CD28 và ức chế hoạt hóa T?",
+   "o": [
+    "CTLA-4",
+    "CD40L",
+    "ICOS",
+    "CD2"
+   ],
+   "a": 0,
+   "e": "CTLA-4 giảm IL-2 và chu kỳ tế bào; chặn CTLA-4 kéo dài hoạt hóa T."
+  },
+  {
+   "q": "Một bệnh nhi nhiễm khuẩn nặng, IgG, IgA, IgE thấp nhưng IgM cao. Cặp phân tử nào bị đột biến gây hội chứng tăng IgM này?",
+   "o": [
+    "CD28 và B7",
+    "CD40 và CD40L",
+    "TCR và CD3",
+    "FcεRI và IgE"
+   ],
+   "a": 1,
+   "e": "CD40–CD40L cần cho chuyển lớp từ IgM sang IgG; đột biến gây hội chứng tăng IgM."
+  },
+  {
+   "q": "Khi tế bào T độc (CD8+) tiêu diệt tế bào đích nhiễm virus, cơ chế trực tiếp nào sau đây đúng?",
+   "o": [
+    "Tiết IL-4 gây chuyển lớp",
+    "Giải phóng histamine",
+    "Gắn C3b lên đích",
+    "Perforin và granzyme"
+   ],
+   "a": 3,
+   "e": "Tc tạo lỗ bằng perforin, granzyme kích hoạt caspase gây apoptosis; ngoài ra còn qua Fas/FasL và cytokine."
+  },
+  {
+   "q": "Kháng thể nào là loại chính của đáp ứng miễn dịch tiên phát, dạng pentamer có chuỗi J?",
+   "o": [
+    "IgM",
+    "IgG",
+    "IgA",
+    "IgE"
+   ],
+   "a": 0,
+   "e": "IgM là pentamer, xuất hiện đầu tiên và hoạt hóa bổ thể đường cổ điển."
+  },
+  {
+   "q": "Một bệnh nhân bị viêm da tiếp xúc dị ứng với nickel. Ở giai đoạn cảm ứng (sensitization), sự kiện nào xảy ra?",
+   "o": [
+    "Tc tiêu diệt keratinocyte tại da",
+    "IgE gắn lên dưỡng bào ở da",
+    "APC mang hapten đến hạch tại chỗ",
+    "Neutrophil thực bào hapten ở hạch"
+   ],
+   "a": 2,
+   "e": "Hapten gắn protein, APC da di cư đến hạch vùng, trình diện cho T naive; T hiệu ứng mang CLA sau đó về da."
+  },
+  {
+   "q": "Trong viêm da tiếp xúc dị ứng do hapten, loại tế bào T hiệu ứng chiếm ưu thế là gì, khác với phần lớn phản ứng type muộn khác?",
+   "o": [
+    "CD4+ Th2",
+    "CD8+ độc tế bào",
+    "CD4+ Th3",
+    "Tế bào B nhớ"
+   ],
+   "a": 1,
+   "e": "Hầu hết hapten gây đáp ứng chủ yếu CD8+, khác với các phản ứng type muộn thường qua CD4+."
+  },
+  {
+   "q": "Phân tử CLA trên tế bào T nhớ gắn với phối tử nào ở nội mô mạch da?",
+   "o": [
+    "ICAM-1",
+    "VCAM-1",
+    "L-selectin",
+    "E-selectin"
+   ],
+   "a": 3,
+   "e": "CLA gắn E-selectin giúp bắt giữ ban đầu; sau đó LFA-1/ICAM-1 và VLA-4/VCAM-1 tạo bám chặt."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "4.2",
+   "img": "c004/4.2.jpg",
+   "kind": "gpb",
+   "q": "Ảnh hiển vi điện tử của một tế bào đuôi gai trong thượng bì. Các mũi tên chỉ cấu trúc nào?",
+   "o": [
+    "Hạt Birbeck",
+    "Thể Odland (lamellar body)",
+    "Melanosome",
+    "Desmosome"
+   ],
+   "a": 0,
+   "e": "Hạt Birbeck là bào quan hình que, đặc hiệu cho tế bào Langerhans, được mô tả giống vợt tennis, do langerin tạo ra. Thể Odland là cấu trúc lớp ở tế bào hạt; melanosome hình bầu dục ở tế bào sắc tố; desmosome là cầu nối giữa keratinocyte.",
+   "cap": "Hình 4.2: Hình ảnh kính hiển vi điện tử của tế bào Langerhans. Các mũi tên chỉ hạt Birbeck, được mô tả giống vợt tennis.",
+   "cap_en": "Electron micrograph of a Langerhans cell; arrows mark Birbeck granules, said to resemble tennis rackets."
+  }
+ ],
+ "checked": "2026-11-21"
+}

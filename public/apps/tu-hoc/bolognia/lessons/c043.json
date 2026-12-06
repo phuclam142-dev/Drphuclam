@@ -1,0 +1,326 @@
+{
+ "ch": 43,
+ "section": 7,
+ "title_vi": "Xơ cứng bì hệ thống và các rối loạn liên quan",
+ "title_en": "Systemic Sclerosis (Scleroderma) and Related Disorders",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt hai phân nhóm chính của xơ cứng bì hệ thống: xơ cứng bì thể khu trú da (lcSSc/CREST) và thể lan tỏa da (dcSSc) về lâm sàng, tự kháng thể và tiên lượng.",
+  "Phân biệt hiện tượng Raynaud nguyên phát và thứ phát dựa trên bệnh sử, triệu chứng lâm sàng và soi mao mạch nếp gấp móng.",
+  "Đánh giá các biến chứng nội tạng chính trong xơ cứng bì hệ thống bao gồm xơ phổi kẽ, tăng áp động mạch phổi, rối loạn nhu động thực quản và cơn tăng huyết áp do thận (SRC).",
+  "Phân tích vai trò của thuốc ức chế men chuyển (ACEI) trong xử trí cấp cứu cơn suy thận tăng huyết áp do xơ cứng bì và nguy cơ khi dùng corticosteroid liều cao.",
+  "Chẩn đoán phân biệt xơ cứng bì hệ thống với các bệnh lý xơ cứng bì giả như viêm cân mạc tăng bạch cầu ái toan (hội chứng Shulman) và xơ hóa hệ thống do thận (NSF)."
+ ],
+ "read": [
+  {
+   "t": "Cơ chế bệnh sinh và phân loại xơ cứng bì hệ thống (Pathogenesis and classification of systemic sclerosis)"
+  },
+  {
+   "t": "Thể khu trú và thể lan tỏa da (Limited vs diffuse cutaneous systemic sclerosis)"
+  },
+  {
+   "t": "Hiện tượng Raynaud và biến đổi mao mạch nếp gấp móng (Raynaud phenomenon and nail fold capillaroscopy)"
+  },
+  {
+   "t": "Biểu hiện nội tạng và phác đồ theo dõi (Internal organ involvement and monitoring)"
+  },
+  {
+   "t": "Cơn tăng huyết áp kịch phát do thận và nguyên tắc điều trị (Scleroderma renal crisis and management)"
+  },
+  {
+   "t": "Viêm cân mạc tăng bạch cầu ái toan (Eosinophilic fasciitis / Shulman syndrome)"
+  },
+  {
+   "t": "Xơ hóa hệ thống do thận và các hội chứng dạng xơ cứng bì (Nephrogenic systemic fibrosis and sclerodermoid disorders)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Ranh giới giải phẫu phân định giữa xơ cứng bì hệ thống thể khu trú da (lcSSc) và thể lan tỏa da (dcSSc) là gì?",
+   "a": "Thể khu trú có xơ cứng da chỉ giới hạn ở ngọn chi (dưới khuỷu tay và dưới đầu gối) và vùng mặt cổ; thể lan tỏa có tổn thương xơ cứng lan lên gốc chi (trên khuỷu, trên gối) hoặc vùng thân mình."
+  },
+  {
+   "q": "Hội chứng CREST là tên viết tắt của 5 biểu hiện lâm sàng kinh điển nào trong thể xơ cứng bì khu trú?",
+   "a": "Gồm Calcinosis (lắng đọng canxi da), Raynaud's phenomenon (hiện tượng Raynaud), Esophageal dysmotility (rối loạn nhu động thực quản), Sclerodactyly (xơ cứng ngón tay), Telangiectasias (giãn mạch mạng nhện)."
+  },
+  {
+   "q": "Kháng thể anti-Scl-70 (kháng topoisomerase I) và anti-centromere (CENP-B) đặc trưng cho thể lâm sàng nào của xơ cứng bì?",
+   "a": "Anti-Scl-70 đặc trưng cho thể lan tỏa da (dcSSc) và báo hiệu nguy cơ cao xơ phổi kẽ sớm; anti-centromere đặc trưng cho thể khu trú (lcSSc/CREST) và liên quan đến tăng áp động mạch phổi muộn."
+  },
+  {
+   "q": "Những đặc điểm nào giúp phân biệt hiện tượng Raynaud thứ phát do bệnh tự miễn với hiện tượng Raynaud nguyên phát?",
+   "a": "Khởi phát muộn sau 30 tuổi, cơn co mạch không đối xứng, có loét hoại tử hoặc sẹo lõm đầu ngón, soi nếp gấp móng thấy quai mao mạch khổng lồ hoặc vùng vô mạch và xét nghiệm ANA dương tính."
+  },
+  {
+   "q": "Dấu hiệu 'muối tiêu' (salt and pepper sign) trong xơ cứng bì hệ thống có đặc điểm hình thái học như thế nào?",
+   "a": "Tình trạng mất sắc tố da dạng bạch biến nhưng đặc biệt vẫn bảo tồn các đốm tăng sắc tố quanh lỗ chân lông nang lông, thường thấy ở trán, da đầu và ngực trên."
+  },
+  {
+   "q": "Tự kháng thể nào là yếu tố nguy cơ hàng đầu dẫn đến cơn tăng huyết áp kịch phát do thận (scleroderma renal crisis, SRC)?",
+   "a": "Kháng thể kháng các tiểu đơn vị của RNA polymerase III (anti-RNA polymerase III), gặp ở 15-20% bệnh nhân thể lan tỏa có tổn thương da tiến triển nhanh."
+  },
+  {
+   "q": "Thuốc nào là lựa chọn hàng đầu có tính chất cứu mạng trong xử trí cấp cứu cơn tăng huyết áp kịch phát do thận (SRC)?",
+   "a": "Thuốc ức chế men chuyển angiotensin (ACEI, đặc biệt là captopril tác dụng ngắn) dùng ngay lập tức và tăng liều nhanh để kiểm soát huyết áp và bảo tồn chức năng thận."
+  },
+  {
+   "q": "Thuốc nào chống chỉ định dùng liều cao ở bệnh nhân xơ cứng bì thể lan tỏa vì nguy cơ thúc đẩy cơn suy thận cấp tăng huyết áp (SRC)?",
+   "a": "Corticosteroid toàn thân liều cao (đặc biệt liều prednisone > 15 mg/ngày) có thể kích hoạt cơn bão renin và làm bùng phát cơn tăng huyết áp kịch phát do thận."
+  },
+  {
+   "q": "Viêm cân mạc tăng bạch cầu ái toan (hội chứng Shulman) có đặc điểm phân bố tổn thương nào giúp phân biệt với xơ cứng bì?",
+   "a": "Xơ cứng dày da đối xứng ở cẳng tay và cẳng chân nhưng đặc trưng là luôn chừa lại bàn tay và bàn chân, đồng thời không bao giờ có hiện tượng Raynaud đi kèm."
+  },
+  {
+   "q": "Dấu hiệu 'đường rãnh' (groove sign) trong viêm cân mạc tăng bạch cầu ái toan được hình thành như thế nào?",
+   "a": "Khi giơ cao chi bị tổn thương, các tĩnh mạch nông xẹp xuống tạo thành các rãnh lõm tuyến tính chạy dọc giữa các vùng da và cân mạc bị xơ cứng bao quanh."
+  },
+  {
+   "q": "Xơ hóa hệ thống do thận (NSF) có mối liên quan căn nguyên với yếu tố phơi nhiễm nào ở bệnh nhân suy thận nặng?",
+   "a": "Liên quan trực tiếp đến việc sử dụng các thuốc đối quang từ chứa kim loại gadolinium trong chụp cộng hưởng từ ở bệnh nhân có mức lọc cầu thận giảm nặng (dưới 30 ml/phút)."
+  },
+  {
+   "q": "Đặc điểm tổn thương da phân bố của xơ hóa hệ thống do thận (NSF) có điểm gì đặc biệt?",
+   "a": "Các mảng dày cứng chắc như gỗ ở cẳng chân, đùi và cẳng tay, thường đi kèm co rút khớp nhưng đặc trưng kinh điển là luôn chừa lại vùng da mặt."
+  },
+  {
+   "q": "Các tế bào hình thoi tăng sinh trong mô bệnh học của xơ hóa hệ thống do thận (NSF) bộc lộ các dấu ấn hóa mô miễn dịch nào?",
+   "a": "Đồng bộc lộ phân tử CD34 và procollagen type I, phản ánh nguồn gốc từ các tế bào xơ lưu hành (circulating fibrocytes) trong máu lắng đọng tại mô."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ranh giới giải phẫu phân định giữa xơ cứng bì hệ thống thể khu trú da (lcSSc) và thể lan tỏa da (dcSSc) được xác định như thế nào?",
+   "o": [
+    "Thể khu trú chỉ ở ngọn chi dưới khuỷu tay và đầu gối; thể lan tỏa vượt lên trên",
+    "Thể khu trú chỉ ở một bên cơ thể; thể lan tỏa ảnh hưởng đối xứng hai bên",
+    "Thể khu trú chỉ tổn thương niêm mạc; thể lan tỏa tổn thương toàn bộ da",
+    "Thể khu trú chỉ xuất hiện ở mặt; thể lan tỏa xuất hiện ở toàn bộ thân mình"
+   ],
+   "a": 0,
+   "e": "Theo phân loại quốc tế của LeRoy, xơ cứng bì khu trú da (lcSSc) giới hạn tổn thương xơ cứng ở ngọn chi (dưới khuỷu tay, dưới khớp gối) và mặt cổ. Thể lan tỏa da (dcSSc) có xơ cứng lan lên phần gốc chi (cánh tay, đùi) hoặc thân mình."
+  },
+  {
+   "q": "Một phụ nữ 45 tuổi có hiện tượng Raynaud, giãn mao mạch mạng nhện ở mặt và xơ cứng ngón tay. Kháng thể nào sau đây có mối liên quan đặc hiệu nhất với hội chứng CREST này?",
+   "o": [
+    "Kháng thể kháng chuỗi ribonucleoprotein nhân tế bào (anti-U1RNP)",
+    "Kháng thể kháng protein tâm động nhiễm sắc thể người (anti-centromere)",
+    "Kháng thể kháng enzym mở xoắn chuỗi đôi tế bào (anti-topoisomerase I)",
+    "Kháng thể kháng phức hợp tiểu phần hạt nhân ty thể (anti-Th/To)"
+   ],
+   "a": 1,
+   "e": "Kháng thể kháng tâm động (anti-centromere / CENP-B) gặp ở 70-80% bệnh nhân hội chứng CREST (xơ cứng bì thể khu trú da), báo hiệu diễn tiến xơ cứng da chậm nhưng có nguy cơ tăng áp động mạch phổi đơn độc muộn."
+  },
+  {
+   "q": "Bệnh nhân nam 50 tuổi mắc xơ cứng bì thể lan tỏa tiến triển nhanh. Xét nghiệm kháng thể kháng chuỗi đôi topoisomerase I (anti-Scl-70) dương tính. Bệnh nhân có nguy cơ cao nhất đối với biến chứng nội tạng nào?",
+   "o": [
+    "Tăng áp động mạch phổi tiên phát đơn độc không tổn thương nhu mô",
+    "Viêm màng ngoài tim co thắt kèm tràn dịch màng phổi lượng lớn",
+    "Xơ phổi kẽ tiến triển sớm làm giảm khả năng khuếch tán khí DLCO",
+    "Cơn bão tăng huyết áp kịch phát do thận gây hoại tử ống thận"
+   ],
+   "a": 2,
+   "e": "Anti-Scl-70 (anti-topoisomerase I) gặp ở khoảng 30% bệnh nhân xơ cứng bì thể lan tỏa da, là dấu ấn tiên lượng nguy cơ rất cao phát triển xơ phổi kẽ sớm và nặng dẫn đến suy hô hấp hạn chế."
+  },
+  {
+   "q": "Đặc điểm nào sau đây gợi ý một hiện tượng Raynaud là thứ phát do bệnh mô liên kết tự miễn tiềm ẩn thay vì hiện tượng Raynaud nguyên phát lành tính?",
+   "o": [
+    "Khởi phát ở độ tuổi vị thành niên và tiền sử gia đình có nhiều người bị",
+    "Các cơn co mạch tái diễn hoàn toàn đối xứng ở cả mười ngón hai bàn tay",
+    "Hình ảnh soi mao mạch nếp gấp móng hoàn toàn bình thường không mất quai",
+    "Khởi phát sau 30 tuổi kèm sự xuất hiện của các sẹo lõm ở đệm ngón tay"
+   ],
+   "a": 3,
+   "e": "Raynaud thứ phát thường khởi phát sau tuổi 30, cơn co mạch không đối xứng, có tổn thương thiếu máu cục bộ thực thể (loét hoặc sẹo lõm đệm ngón tay), biến đổi bất thường trên soi vi mạch quanh móng và tự kháng thể dương tính."
+  },
+  {
+   "q": "Một bệnh nhân nữ 48 tuổi mắc xơ cứng bì thể lan tỏa có kháng thể anti-RNA polymerase III dương tính. Bệnh nhân đột ngột tăng huyết áp 190/110 mmHg kèm thiểu niệu và tăng creatinin. Thuốc nào cần dùng cấp cứu ngay?",
+   "o": [
+    "Thuốc ức chế men chuyển angiotensin đường uống tác dụng ngắn (captopril)",
+    "Thuốc chẹn kênh canxi nhóm dihydropyridine đường tĩnh mạch kéo dài",
+    "Thuốc chẹn thụ thể beta giao cảm không chọn lọc liều cao ngắt quãng",
+    "Thuốc lợi tiểu quai furosemide tiêm tĩnh mạch liều cao ngắt quãng"
+   ],
+   "a": 0,
+   "e": "Cơn tăng huyết áp kịch phát do thận (SRC) trong xơ cứng bì là tình trạng cấp cứu nội khoa do tăng renin ác tính. Thuốc ức chế men chuyển (ACEI, đặc biệt là captopril uống) là lựa chọn cứu mạng giúp kiểm soát huyết áp và bảo tồn chức năng thận."
+  },
+  {
+   "q": "Yếu tố điều trị nào sau đây đã được ghi nhận có nguy cơ cao thúc đẩy sự bùng phát cơn tăng huyết áp kịch phát do thận (SRC) ở bệnh nhân xơ cứng bì?",
+   "o": [
+    "Sử dụng thuốc chống viêm không steroid kéo dài để giảm đau khớp",
+    "Sử dụng corticosteroid toàn thân liều cao (prednisone > 15 mg/ngày)",
+    "Sử dụng thuốc kháng thể đơn dòng ức chế thụ thể interleukin-6",
+    "Sử dụng thuốc giãn mạch nhóm ức chế phosphodiesterase type 5"
+   ],
+   "a": 1,
+   "e": "Sử dụng corticosteroid liều cao (prednisone > 15 mg/ngày hoặc tương đương) là yếu tố nguy cơ kích hoạt cơn bão renin dẫn đến cơn bùng phát suy thận tăng huyết áp kịch phát do thận (SRC) ở bệnh nhân xơ cứng bì lan tỏa."
+  },
+  {
+   "q": "Một nam giới 35 tuổi xuất hiện xơ cứng da cẳng tay và cẳng chân sau đợt tập thể lực nặng. Da có bề mặt sần sùi dạng vỏ cam và rãnh lõm dọc tĩnh mạch nông (groove sign). Bàn tay không bị tổn thương. Bệnh lý phù hợp nhất là gì?",
+   "o": [
+    "Xơ cứng bì hệ thống thể lan tỏa da tiến triển nhanh",
+    "Xơ phù da liên quan bệnh lý rối loạn chuyển hóa đạm",
+    "Viêm cân mạc tăng bạch cầu ái toan (hội chứng Shulman)",
+    "Bệnh mô liên kết hỗn hợp có tổn thương xơ cứng cơ vân"
+   ],
+   "a": 2,
+   "e": "Viêm cân mạc tăng bạch cầu ái toan (eosinophilic fasciitis / Shulman syndrome) đặc trưng bởi xơ cứng đối xứng vùng cẳng tay, cẳng chân sau gắng sức thể lực, có dấu hiệu đường rãnh tĩnh mạch (groove sign), bề mặt vỏ cam và kinh điển luôn chừa lại bàn tay, bàn chân."
+  },
+  {
+   "q": "Kỹ thuật sinh thiết nào là tiêu chuẩn vàng để xác định chẩn đoán viêm cân mạc tăng bạch cầu ái toan (hội chứng Shulman)?",
+   "o": [
+    "Sinh thiết bấm nông 3 mm lấy thượng bì và trung bì nông",
+    "Sinh thiết cạo lớp sừng lấy tế bào biểu mô bề mặt da",
+    "Chọc hút kim nhỏ lấy dịch khoảng gian bào mô liên kết",
+    "Sinh thiết sâu trọn khối (en bloc) lấy toàn bộ mô đến màng cân cơ"
+   ],
+   "a": 3,
+   "e": "Do tổn thương viêm và xơ hóa nằm chủ yếu ở cân mạc sâu (deep fascia), chẩn đoán xác định viêm cân mạc tăng bạch cầu ái toan bắt buộc phải thực hiện sinh thiết sâu trọn khối (full-thickness en bloc biopsy) lấy toàn bộ da, mô mỡ dưới da và màng cân cơ vân."
+  },
+  {
+   "q": "Bệnh nhân suy thận giai đoạn cuối có chỉ định chụp cộng hưởng từ mạch máu. Để phòng ngừa biến chứng xơ hóa hệ thống do thận (NSF), bác sĩ cần lưu ý điều gì?",
+   "o": [
+    "Tránh tuyệt đối sử dụng các thuốc đối quang từ có chứa gốc gadolinium",
+    "Bổ sung dung dịch kiềm hóa nước tiểu trước và sau khi làm thủ thuật",
+    "Dùng trước corticosteroid toàn thân liều cao để dự phòng dị ứng thuốc",
+    "Chỉ thực hiện chụp cộng hưởng từ sau khi đã truyền albumin đầy đủ"
+   ],
+   "a": 0,
+   "e": "NSF có liên quan trực tiếp đến việc lắng đọng gadolinium tự do giải phóng từ thuốc đối quang từ ở bệnh nhân suy thận nặng (GFR < 30 ml/phút). Biện pháp phòng bệnh quan trọng nhất là tránh dùng thuốc tương phản từ chứa gadolinium ở nhóm nguy cơ cao này."
+  },
+  {
+   "q": "Đặc điểm phân bố tổn thương xơ cứng da nào sau đây là tiêu chí quan trọng giúp nghĩ tới xơ hóa hệ thống do thận (NSF) thay vì xơ cứng bì hệ thống?",
+   "o": [
+    "Xơ cứng da tập trung chủ yếu ở vùng mặt tạo nên diện mạo mặt nạ",
+    "Tổn thương xơ cứng da dày như gỗ ở các chi nhưng luôn chừa lại vùng mặt",
+    "Xơ cứng da chỉ phân bố đơn độc ở vùng niêm mạc khoang miệng và lưỡi",
+    "Tổn thương xơ cứng chỉ xuất hiện đơn độc quanh các khớp ngón bàn tay"
+   ],
+   "a": 1,
+   "e": "Trong xơ hóa hệ thống do thận (NSF), tổn thương xơ cứng mảng dày như gỗ phân bố ở cẳng chân, đùi, cẳng tay và thân mình nhưng đặc trưng kinh điển là luôn chừa lại vùng mặt, khác với xơ cứng bì hệ thống hầu như luôn có xơ cứng vùng mặt."
+  },
+  {
+   "q": "Dấu hiệu 'muối tiêu' (salt and pepper sign) trên da của bệnh nhân xơ cứng bì hệ thống đặc trưng bởi hiện tượng biến đổi sắc tố nào sau đây?",
+   "o": [
+    "Tăng sắc tố dạng đốm nâu đen xen kẽ các dát xuất huyết dưới da",
+    "Mất sắc tố hoàn toàn không còn bất kỳ nang lông nào chứa melanin",
+    "Mất sắc tố dạng bạch biến nhưng giữ lại đốm sắc tố quanh các nang lông",
+    "Tăng sắc tố lan tỏa dạng mạng lưới hình mắt lưới ở hai cẳng chân"
+   ],
+   "a": 2,
+   "e": "Dấu hiệu muối tiêu (salt and pepper sign) biểu hiện bởi tình trạng mất sắc tố da (leukoderma) nhưng các tế bào hắc tố ở quanh nang lông được bảo tồn tạo thành các chấm đen nhỏ nổi bật trên nền da mất sắc tố, thường thấy ở trán, da đầu và ngực trên."
+  },
+  {
+   "q": "Thuốc nào sau đây được chứng minh có hiệu quả tốt trong việc cải thiện triệu chứng hiện tượng Raynaud nặng và thúc đẩy lành loét ngón tay do thiếu máu cục bộ trong xơ cứng bì?",
+   "o": [
+    "Thuốc ức chế thụ thể giao cảm beta chọn lọc trên tim kéo dài",
+    "Thuốc ức chế bơm proton dạ dày kết hợp cùng kháng sinh macrolide",
+    "Thuốc chống đông kháng vitamin K duy trì chỉ số đông máu INR cao",
+    "Thuốc ức chế phosphodiesterase type 5 đường uống (như sildenafil)"
+   ],
+   "a": 3,
+   "e": "Thuốc ức chế men phosphodiesterase type 5 (PDE5 inhibitors, ví dụ sildenafil, tadalafil) có tác dụng giãn mạch mạnh, được chứng minh cải thiện rõ rệt tần số và mức độ cơn Raynaud nặng cũng như hỗ trợ làm lành các vết loét ngón tay do thiếu máu cục bộ trong xơ cứng bì."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "43.3",
+   "img": "c043/43.3.jpg",
+   "kind": "dauhieu",
+   "q": "Bệnh nhân xơ cứng bì hệ thống có các sẹo lõm nhỏ ở đệm đầu ngón tay do thiếu máu cục bộ. Dấu hiệu này được gọi là gì?",
+   "o": [
+    "Sẹo lõm đệm ngón tay (pitted scars)",
+    "Hạt tophi lắng đọng ở mô mềm ngón tay",
+    "Nốt Osler đau do viêm nội tâm mạc",
+    "Tổn thương sẩn Janeway không đau"
+   ],
+   "a": 0,
+   "e": "Sẹo lõm đệm đầu ngón tay (digital pitted scars) là hậu quả của thiếu máu cục bộ vi mạch đầu chi tái diễn do hiện tượng Raynaud nặng trong xơ cứng bì hệ thống. Nốt Osler và Janeway gặp trong viêm nội tâm mạc nhiễm khuẩn.",
+   "cap": "Hình 43.3: Sẹo lõm ở đệm đầu ngón tay ở một bệnh nhân xơ cứng bì hệ thống",
+   "cap_en": "Fig. 43.3 Pitted scars of the digital pulp in a patient with systemic sclerosis."
+  },
+  {
+   "id": "43.4",
+   "img": "c043/43.4.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân có phù ấn lõm lan tỏa ở các ngón tay tạo hình ảnh ngón tay xúc xích (puffy fingers). Đây là biểu hiện của giai đoạn nào trong xơ cứng bì hệ thống?",
+   "o": [
+    "Giai đoạn teo da mỏng xơ cứng muộn",
+    "Giai đoạn phù nề sớm (edematous phase)",
+    "Giai đoạn vôi hóa da kèm loét hoại tử",
+    "Giai đoạn viêm mạch hoại tử bán cấp"
+   ],
+   "a": 1,
+   "e": "Giai đoạn phù nề sớm (early edematous phase) của xơ cứng bì đặc trưng bởi ngón tay sưng nề hình xúc xích (puffy fingers) có thể ấn lõm, trước khi chuyển sang giai đoạn xơ cứng chắc (indurated phase) và cuối cùng là giai đoạn teo da (atrophic phase).",
+   "cap": "Hình 43.4: Giai đoạn phù nề sớm của xơ cứng bì hệ thống",
+   "cap_en": "Fig. 43.4 Early, edematous phase of systemic sclerosis. Note demonstration of pitting edema on two digits."
+  },
+  {
+   "id": "43.5",
+   "img": "c043/43.5.jpg",
+   "kind": "dauhieu",
+   "q": "Hiện tượng mất sắc tố da kèm bảo tồn sắc tố quanh các nang lông ở bệnh nhân xơ cứng bì hệ thống được gọi là dấu hiệu gì?",
+   "o": [
+    "Dấu hiệu vết rạn da quanh nang lông",
+    "Dấu hiệu vòng halo quanh nốt ruồi",
+    "Dấu hiệu muối tiêu (salt and pepper sign)",
+    "Dấu hiệu mạng lưới sắc tố dạng tổ ong"
+   ],
+   "a": 2,
+   "e": "Dấu hiệu 'muối tiêu' (salt and pepper sign) trong xơ cứng bì hệ thống biểu hiện bởi tình trạng mất sắc tố da dạng bạch biến xen kẽ với những đốm tăng sắc tố được bảo tồn xung quanh các lỗ chân lông, thường thấy ở trán, da đầu và ngực trên.",
+   "cap": "Hình 43.5: Dấu hiệu \"muối tiêu\" (The \"salt and pepper\" sign)",
+   "cap_en": "Fig. 43.5 The salt and pepper sign. Leukoderma with retention of perifollicular pigmentation in systemic sclerosis."
+  },
+  {
+   "id": "43.12",
+   "img": "c043/43.12.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân có da cẳng tay xơ cứng sần sùi dạng vỏ cam và rãnh lõm dọc theo đường đi của tĩnh mạch nông khi giơ tay cao (dấu hiệu đường rãnh). Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Bệnh lý xơ phù da do đái tháo đường",
+    "Xơ cứng bì khu trú thể dải ở chi trên",
+    "Phù bạch huyết mạn tính giai đoạn muộn",
+    "Viêm cân mạc tăng bạch cầu ái toan (EF)"
+   ],
+   "a": 3,
+   "e": "Viêm cân mạc tăng bạch cầu ái toan (eosinophilic fasciitis hay hội chứng Shulman) đặc trưng bởi xơ cứng da cẳng tay hoặc cẳng chân có bề mặt sần sùi dạng vỏ cam (pseudo-cellulite), dấu hiệu đường rãnh tĩnh mạch (groove sign), tăng bạch cầu ái toan máu và đặc biệt chừa lại bàn tay, bàn chân.",
+   "cap": "Hình 43.12: Viêm cân mạc tăng bạch cầu ái toan – các đặc điểm lâm sàng",
+   "cap_en": "Fig. 43.12 Eosinophilic fasciitis – clinical features. Induration of the skin with a dimpled or pseudo-cellulite appearance."
+  },
+  {
+   "id": "43.14",
+   "img": "c043/43.14.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân suy thận giai đoạn cuối sau chụp cộng hưởng từ có thuốc cản từ xuất hiện mảng da dày cứng như gỗ ở hai cẳng chân và đùi, kèm mảng vàng củng mạc mắt. Bệnh lý nào phù hợp nhất?",
+   "o": [
+    "Xơ hóa hệ thống do thận (NSF)",
+    "Xơ phù da liên quan bệnh đái tháo đường",
+    "Phù niêm phù cứng do nhược giáp trạng",
+    "Xơ cứng bì hệ thống thể lan tỏa da"
+   ],
+   "a": 0,
+   "e": "Xơ hóa hệ thống do thận (nephrogenic systemic fibrosis, NSF) xuất hiện ở bệnh nhân suy thận nặng sau tiếp xúc với thuốc đối quang từ chứa gadolinium, biểu hiện mảng da xơ cứng như gỗ ở chi dưới, thân mình (kinh điển chừa lại mặt), co rút khớp và mảng vàng củng mạc ở người dưới 45 tuổi.",
+   "cap": "Hình 43.14: Xơ hóa hệ thống do thận (NSF) – các đặc điểm lâm sàng",
+   "cap_en": "Fig. 43.14 Nephrogenic systemic fibrosis. Thickening and induration of skin presenting as purple-brown plaques."
+  },
+  {
+   "id": "43.15",
+   "img": "c043/43.15.jpg",
+   "kind": "giaiphaubenh",
+   "q": "Hình ảnh mô bệnh học sinh thiết da của bệnh nhân suy thận cho thấy tăng sinh tế bào hình thoi dương tính với CD34 và procollagen I kèm bó sợi collagen dày đặc lan vào vách mỡ dưới da. Đây là tổn thương của bệnh nào?",
+   "o": [
+    "U xơ da đa ổ thể tăng sinh mạch máu",
+    "Xơ hóa hệ thống do thận (NSF)",
+    "Xơ cứng bì khu trú thể sâu dưới da",
+    "Viêm mô mỡ teo xơ màng đáy mạn tính"
+   ],
+   "a": 1,
+   "e": "Mô học của xơ hóa hệ thống do thận (NSF) đặc trưng bởi tăng sinh các tế bào hình thoi nguồn gốc tế bào xơ lưu hành (circulating fibrocytes) đồng bộc lộ CD34 và procollagen I, kèm dày đặc các bó collagen thâm nhiễm sâu vào vách tiểu thùy mỡ và tăng chất nhầy mucin.",
+   "cap": "Hình 43.15: Xơ hóa hệ thống do thận – các đặc điểm mô học",
+   "cap_en": "Nephrogenic systemic fibrosis: increased dermal collagen and CD34-positive spindle cells."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

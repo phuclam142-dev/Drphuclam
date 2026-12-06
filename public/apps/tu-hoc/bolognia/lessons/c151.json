@@ -1,0 +1,265 @@
+{
+ "ch": 151,
+ "section": 21,
+ "title_vi": "Biến chứng phẫu thuật và tối ưu hoá kết quả",
+ "title_en": "Surgical Complications and Optimizing Outcomes",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Đánh giá toàn diện các yếu tố nguy cơ tiền phẫu (tiền sử dùng thuốc chống đông máu, tiền sử dị ứng, mang máy tạo nhịp tim/phá rung, bệnh van tim và thay khớp nhân tạo).",
+  "Phân tích chỉ định dùng kháng sinh dự phòng chống viêm nội tâm mạc nhiễm khuẩn và nhiễm trùng khớp nhân tạo trong phẫu thuật da liễu.",
+  "Xác định và bảo vệ các vùng giải phẫu nguy hiểm của các nhánh vận động dây thần kinh mặt (nhánh thái dương, nhánh gò má, nhánh bờ hàm dưới) và dây thần kinh phụ (dây XI).",
+  "Nắm vững tiến trình hồi phục độ bền kéo của da vết thương (tensile strength) và kỹ thuật cầm máu, phòng ngừa và xử trí khối máu tụ (hematoma).",
+  "Nhận diện và xử trí các biến chứng sẹo muộn (sẹo giãn, sẹo phì đại, sẹo lồi, vết sẹo đường ray do chỉ khâu, phản ứng viêm u hạt và đùn chỉ vùi)."
+ ],
+ "read": [
+  {
+   "t": "Đánh giá bệnh nhân tiền phẫu và quản lý thuốc chống đông (Preoperative Assessment & Antithrombotic Management)"
+  },
+  {
+   "t": "Chỉ định kháng sinh dự phòng nhiễm khuẩn toàn thân (Antibiotic Prophylaxis: Endocarditis & Joint Replacement)"
+  },
+  {
+   "t": "Kiểm soát an toàn trên bệnh nhân mang máy tạo nhịp và máy phá rung (Pacemakers & Implantable Defibrillators)"
+  },
+  {
+   "t": "Các vùng nguy hiểm của dây thần kinh vận động vùng đầu cổ (Motor Nerve Danger Zones: Facial & Spinal Accessory)"
+  },
+  {
+   "t": "Tiến trình hồi phục độ bền kéo của da và nguyên lý cầm máu (Tensile Strength & Hemostasis)"
+  },
+  {
+   "t": "Phòng ngừa và xử trí khối máu tụ cấp tính và mạn tính (Hematoma Prevention & Management)"
+  },
+  {
+   "t": "Nhiễm trùng vết mổ và viêm da tiếp xúc dị ứng do thuốc bôi (Wound Infection & Contact Dermatitis)"
+  },
+  {
+   "t": "Xử trí biến chứng sẹo và phản ứng với vật liệu chỉ khâu (Scar Complications & Suture Reactions)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Cơ chế và thời gian tác động ức chế chức năng tiểu cầu của một liều aspirin thông thường kéo dài bao lâu?",
+   "a": "Aspirin acetyl hóa không hồi phục enzym cyclooxygenase của tiểu cầu, làm suy giảm chức năng kết tập tiểu cầu trong suốt toàn bộ đời sống của tiểu cầu kéo dài từ 6 đến 10 ngày."
+  },
+  {
+   "q": "Tại sao bệnh nhân có tiền sử dị ứng với acid para-aminobenzoic (PABA) lại có nguy cơ dị ứng chéo với thuốc tê nhóm ester?",
+   "a": "Các thuốc tê nhóm ester (như procaine, tetracaine) khi chuyển hóa trong cơ thể sẽ tạo ra sản phẩm phụ PABA, dẫn đến phản ứng quá mẫn chéo ở người nhạy cảm với PABA."
+  },
+  {
+   "q": "Dấu hiệu lâm sàng then chốt giúp phân biệt phản ứng phế vị (vasovagal reaction) với sốc phản vệ hoặc độc tính thuốc tê là gì?",
+   "a": "Trong phản ứng phế vị, bệnh nhân có mạch đập chậm và đều, nhịp thở và huyết áp duy trì bình thường, hồi phục nhanh khi được đặt nằm đầu thấp (tư thế Trendelenburg)."
+  },
+  {
+   "q": "Tại sao mỡ kháng sinh neomycin không còn được khuyến cáo sử dụng thường quy để bôi vết thương sau phẫu thuật da?",
+   "a": "Neomycin là dị nguyên gây viêm da tiếp xúc dị ứng phổ biến nhất trong các loại kháng sinh bôi; hiện nay mỡ petrolatum nguyên chất được ưu tiên nhờ hiệu quả giữ ẩm tương đương mà không gây dị ứng."
+  },
+  {
+   "q": "Vùng nguy hiểm của nhánh thái dương (temporal branch) thuộc dây thần kinh mặt nằm ở vị trí giải phẫu nào?",
+   "a": "Nhánh thái dương chạy rất nông khi bắt chéo qua cung gò má vào vùng thái dương, nằm ngay dưới lớp cân thái dương nông và sâu hơn động mạch thái dương nông, được đệm rất ít mỡ dưới da."
+  },
+  {
+   "q": "Tổn thương nhánh bờ hàm dưới (marginal mandibular branch) của dây thần kinh mặt biểu hiện bằng triệu chứng gì?",
+   "a": "Tổn thương làm liệt các cơ hạ môi dưới, dẫn đến mất cân xứng mép miệng rõ rệt khi bệnh nhân cười hoặc biểu lộ cảm xúc nét mặt, có thể kèm theo chảy nước dãi."
+  },
+  {
+   "q": "Dây thần kinh phụ (spinal accessory nerve - dây XI) dễ bị tổn thương tại mốc giải phẫu nào ở vùng cổ và để lại di chứng gì?",
+   "a": "Dây XI đi ra tại điểm Erb ở bờ sau cơ ức đòn chũm trong tam giác cổ sau; tổn thương làm liệt cơ thang gây đau vai, biến dạng xương bả vai hình cánh (scapular winging) và không thể giang tay quá 90°."
+  },
+  {
+   "q": "Tại thời điểm cắt chỉ phẫu thuật (khoảng ngày thứ 7), độ bền kéo (tensile strength) của vết thương da đạt bao nhiêu phần trăm?",
+   "a": "Tại ngày thứ 7, độ bền kéo của vết thương da chỉ đạt khoảng 3% đến 5% (hoặc tối đa dưới 10%) so với da lành ban đầu; đạt khoảng 20% sau 3 tuần và đạt tối đa khoảng 70% đến 80% sau 3 tháng."
+  },
+  {
+   "q": "Thời điểm xuất hiện phổ biến nhất của biến chứng chảy máu và tụ máu vết mổ (hematoma) là khi nào?",
+   "a": "Hầu hết các trường hợp chảy máu và tụ máu xảy ra trong vòng 24 giờ đầu sau phẫu thuật, trong đó cao điểm tập trung chủ yếu trong 6 giờ đầu khi cục máu đông còn lỏng lẻo và tác dụng co mạch của epinephrine hết dần."
+  },
+  {
+   "q": "Xử trí cấp cứu đối với một khối máu tụ lớn, đang tiến triển phồng to trong những giờ đầu sau mổ là gì?",
+   "a": "Phải gây tê, cắt chỉ tháo mở vết thương ngay lập tức, tống sạch toàn bộ máu tụ, bơm rửa nước muối, tìm và đốt điện hoặc khâu thắt mạch máu đang chảy rồi mới đóng lại vết mổ kèm đặt dẫn lưu nếu cần."
+  },
+  {
+   "q": "Nguyên nhân hình thành vết sẹo hình 'đường ray' (railroad tracking / suture tracks) dọc theo đường mổ là gì?",
+   "a": "Do các mũi khâu thượng bì bị buộc thắt quá chặt gây hoại tử thiếu máu cục bộ mô quanh sợi chỉ và việc lưu giữ chỉ khâu ngoài da quá lâu (thường quá 7–10 ngày)."
+  },
+  {
+   "q": "Hiện tượng đùn trồi chỉ vùi (spitting suture) và mụn mủ vô trùng dọc đường khâu thường xuất hiện vào thời điểm nào sau mổ?",
+   "a": "Thường xảy ra từ 1 đến 4 tháng sau mổ trong quá trình các tế bào viêm và đại thực bào của cơ thể thực bào tiêu hủy các sợi chỉ tự tiêu dưới da."
+  },
+  {
+   "q": "Phác đồ kháng sinh dự phòng viêm nội tâm mạc nhiễm khuẩn chuẩn theo hướng dẫn của Hội Tim mạch Hoa Kỳ (AHA) khi có can thiệp niêm mạc miệng là gì?",
+   "a": "Amoxicillin 2,0 g uống một liều duy nhất trước phẫu thuật từ 30 đến 60 phút (hoặc clindamycin 600 mg đường uống đối với bệnh nhân có tiền sử dị ứng với penicillin)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tác dụng ức chế kết tập tiểu cầu không hồi phục của một liều aspirin thông thường kéo dài trong bao lâu?",
+   "o": [
+    "Kéo dài suốt chu kỳ sống của tiểu cầu khoảng 6–10 ngày",
+    "Chỉ kéo dài trong khoảng thời gian từ 12 đến 24 giờ đầu",
+    "Kéo dài từ 1 đến 2 ngày tương ứng thời gian bán thải",
+    "Kéo dài khoảng 3 đến 4 tuần cho đến khi hồi phục tủy"
+   ],
+   "a": 0,
+   "e": "Aspirin acetyl hóa không hồi phục enzym cyclooxygenase (COX-1) của tiểu cầu. Vì tiểu cầu không có nhân để tổng hợp enzym mới nên chức năng kết tập tiểu cầu bị ức chế suốt đời sống của nó (6–10 ngày)."
+  },
+  {
+   "q": "Bệnh nhân có tiền sử viêm da tiếp xúc dị ứng với kem chống nắng chứa acid para-aminobenzoic (PABA) có nguy cơ dị ứng chéo với thuốc tê nào?",
+   "o": [
+    "Thuốc tê lidocaine nhóm amide hòa tan",
+    "Thuốc tê procaine thuộc phân nhóm ester",
+    "Thuốc tê bupivacaine tác dụng kéo dài",
+    "Thuốc tê mepivacaine không có chất co mạch"
+   ],
+   "a": 1,
+   "e": "Thuốc tê nhóm ester (như procaine, tetracaine) chuyển hóa tạo ra acid para-aminobenzoic (PABA), do đó người dị ứng PABA có nguy cơ phản ứng dị ứng chéo với các thuốc tê nhóm ester."
+  },
+  {
+   "q": "Dấu hiệu lâm sàng nào sau đây là đặc trưng giúp phân biệt phản ứng vận mạch thể phế vị (vasovagal) với sốc phản vệ thực sự?",
+   "o": [
+    "Nhịp thở nhanh nông kèm theo tiếng rít thanh quản",
+    "Huyết áp tụt sâu kèm theo nổi mày đay phù mạch lan tỏa",
+    "Mạch đập chậm đều với huyết áp và hô hấp ổn định",
+    "Co giật cục bộ toàn thân kèm mất kiểm soát cơ vòng"
+   ],
+   "a": 2,
+   "e": "Trong phản ứng phế vị (vasovagal reaction), bệnh nhân xanh tái, vã mồ hôi nhưng mạch đập chậm và đều, huyết áp và nhịp thở cơ bản bình thường; đặt nằm tư thế Trendelenburg sẽ hồi phục nhanh chóng."
+  },
+  {
+   "q": "Kháng sinh bôi tại chỗ nào sau đây có tỷ lệ gây viêm da tiếp xúc dị ứng cao nhất sau phẫu thuật da liễu?",
+   "o": [
+    "Dung dịch cồn bôi erythromycin 2%",
+    "Mỡ bôi ngoài da mupirocin 2% nguyên chất",
+    "Dung dịch thuốc bôi kháng nấm nystatin",
+    "Mỡ kháng sinh phối hợp chứa neomycin"
+   ],
+   "a": 3,
+   "e": "Neomycin là dị nguyên gây viêm da tiếp xúc dị ứng phổ biến nhất trong các loại kháng sinh bôi ngoài da (thường kèm dị ứng chéo với bacitracin), do đó petrolatum trắng tinh khiết hiện là lựa chọn bôi vết thương ưu tiên."
+  },
+  {
+   "q": "Tổn thương nhánh thái dương (temporal branch) của dây thần kinh mặt trong quá trình phẫu thuật vùng thái dương sẽ dẫn đến di chứng nào?",
+   "o": [
+    "Liệt cơ trán cùng bên làm mất nếp nhăn trán và sa cung mày",
+    "Mất cảm giác xúc giác hoàn toàn toàn bộ vùng da thái dương",
+    "Liệt cơ vòng mi dưới dẫn đến mắt không thể nhắm kín được",
+    "Lệch nhân trung và mép miệng sang bên đối diện khi cười"
+   ],
+   "a": 0,
+   "e": "Nhánh thái dương dây VII bắt chéo cung gò má chạy nông dưới cân thái dương nông chi phối cơ trán (frontalis muscle). Cắt phải nhánh này gây liệt cơ trán cùng bên, mất khả năng nhướng mày và làm sa lông mày."
+  },
+  {
+   "q": "Tổn thương phẫu thuật đối với nhánh gò má (zygomatic branch) của dây thần kinh mặt tiềm ẩn nguy cơ biến chứng nghiêm trọng nào cho mắt?",
+   "o": [
+    "Mất khả năng tiết nước mắt dẫn đến hội chứng khô mắt",
+    "Mắt không nhắm kín được dẫn đến khô và loét giác mạc",
+    "Liệt cơ nâng mi trên dẫn đến sụp mi mắt hoàn toàn",
+    "Giảm thị lực tiến triển do đụng dập nhánh thần kinh thị giác"
+   ],
+   "a": 1,
+   "e": "Nhánh gò má chi phối cơ vòng mi (orbicularis oculi). Tổn thương nhánh này khiến mi mắt không thể khép kín hoàn toàn (lagophthalmos), dẫn đến nguy cơ khô và loét trợt giác mạc đe dọa thị lực."
+  },
+  {
+   "q": "Điểm Erb nằm ở bờ sau cơ ức đòn chũm trong tam giác cổ sau là mốc giải phẫu nông nguy hiểm của dây thần kinh vận động nào?",
+   "o": [
+    "Dây thần kinh hoành chi phối cơ hoành vận động",
+    "Dây thần kinh phế vị nhánh quặt ngược thanh quản",
+    "Dây thần kinh phụ (dây thần kinh sọ số XI)",
+    "Nhánh bờ hàm dưới của dây thần kinh mặt số VII"
+   ],
+   "a": 2,
+   "e": "Dây thần kinh phụ (spinal accessory nerve - CN XI) chạy nông ở tam giác cổ sau, thoát ra tại điểm Erb ở bờ sau cơ ức đòn chũm. Tổn thương dây XI làm liệt cơ thang, gây đau vai dữ dội và biến dạng xương bả vai hình cánh."
+  },
+  {
+   "q": "Tại thời điểm cắt chỉ phẫu thuật ngoài da (ngày thứ 7 sau mổ), độ bền kéo (tensile strength) của vết sẹo đạt khoảng bao nhiêu % so với da lành?",
+   "o": [
+    "Đạt khoảng 70% đến 80% độ bền ban đầu",
+    "Đạt khoảng 40% đến 50% độ bền ban đầu",
+    "Đạt khoảng 20% đến 25% độ bền ban đầu",
+    "Chỉ đạt khoảng 3% đến 5% độ bền ban đầu"
+   ],
+   "a": 3,
+   "e": "Tại thời điểm cắt chỉ ngày thứ 7, vết thương chỉ mới ở giai đoạn đầu của pha tăng sinh, độ bền kéo chỉ đạt khoảng 3% đến 5% (dưới 10%) so với da bình thường, do đó các mũi khâu vùi sâu có vai trò nâng đỡ sống còn."
+  },
+  {
+   "q": "Bệnh nhân nam 62 tuổi sau mổ vạt da vùng má 4 giờ xuất hiện khối phồng to căng tức dữ dội tại vết mổ, máu tươi thấm ướt đẫm gạc. Xử trí cấp cứu đúng nhất là gì?",
+   "o": [
+    "Tháo chỉ khâu ngay, lấy sạch máu tụ và cầm máu điểm chảy",
+    "Tiếp tục băng ép chặt tăng cường bằng nhiều lớp băng thun",
+    "Chườm túi đá lạnh liên tục và tiêm thuốc giảm đau tĩnh mạch",
+    "Cho uống kháng sinh liều cao kết hợp thuốc cầm máu toàn thân"
+   ],
+   "a": 0,
+   "e": "Khối máu tụ lớn tiến triển trong 24 giờ đầu cần được đưa vào phòng thủ thuật mở chỉ khâu lập tức, giải phóng toàn bộ máu tụ để cứu vạt da khỏi hoại tử do chèn ép vi mạch, sau đó tìm đốt hoặc buộc mạch máu rồi đóng lại."
+  },
+  {
+   "q": "Một khối máu tụ nhỏ sau phẫu thuật 10 ngày đã tổ chức hóa và dịch hóa tạo thành khối phập phồng dưới da. Biện pháp can thiệp thích hợp là gì?",
+   "o": [
+    "Phẫu thuật rạch mở rộng toàn bộ sẹo để nạo bỏ ổ xơ",
+    "Dùng kim lớn 16–18G chọc hút dịch phối hợp chườm ấm",
+    "Tiêm trực tiếp kháng sinh gentamycin đậm đặc vào lòng ổ dịch",
+    "Chiếu tia laser vi điểm fractional CO2 để phá vỡ bọc dịch"
+   ],
+   "a": 1,
+   "e": "Khối máu tụ sau 1–2 tuần sẽ dịch hóa (liquefaction) tạo thành khối chứa dịch lỏng; chọc hút bằng kim lớn 16–18 gauge kết hợp chườm ấm hàng ngày là biện pháp can thiệp nhẹ nhàng và hiệu quả nhất."
+  },
+  {
+   "q": "Phương pháp không xâm lấn nào sau đây đã được kiểm chứng lâm sàng có hiệu quả cải thiện sẹo phì đại khi dán liên tục 12–24 giờ/ngày trong ít nhất 2 tháng?",
+   "o": [
+    "Bôi kem chiết xuất từ củ hành tây nồng độ cao",
+    "Đắp lá cây thảo dược tự nhiên khử trùng hàng ngày",
+    "Dán tấm gel silicone y tế đè ép trực tiếp lên sẹo",
+    "Bôi mỡ hydroquinone kết hợp tretinoin nồng độ thấp"
+   ],
+   "a": 2,
+   "e": "Tấm dán gel silicone (silicone gel sheeting) dán liên tục 12–24 giờ mỗi ngày trong tối thiểu 2 tháng đã được chứng minh qua nhiều nghiên cứu giúp làm mềm, phẳng và mờ sẹo phì đại nhờ cơ chế giữ ẩm và đè ép liên tục."
+  },
+  {
+   "q": "Bệnh nhân có van tim nhân tạo cơ học cần phẫu thuật cắt ung thư da xâm lấn ranh giới niêm mạc môi miệng. Phác đồ kháng sinh dự phòng đường uống chuẩn là gì?",
+   "o": [
+    "Ciprofloxacin 500 mg uống một liều trước phẫu thuật 2 giờ",
+    "Doxycycline 100 mg uống liên tục 3 ngày trước cuộc phẫu thuật",
+    "Metronidazole 500 mg uống phối hợp ampicillin tiêm bắp",
+    "Amoxicillin 2,0 g uống một liều duy nhất trước mổ 30–60 phút"
+   ],
+   "a": 3,
+   "e": "Theo khuyến cáo của AHA và Mayo Clinic, bệnh nhân có van tim nhân tạo (nguy cơ cao viêm nội tâm mạc) khi phẫu thuật có rách niêm mạc miệng cần uống amoxicillin 2,0 g một liều duy nhất trước phẫu thuật 30–60 phút."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "151.21",
+   "img": "c151/151.21.jpg",
+   "kind": "dauhieu",
+   "q": "Vết sẹo giãn rộng sau phẫu thuật với các vết sẹo nhỏ nằm ngang hai bên trông như 'đường ray xe lửa' (hình ảnh). Biến chứng thẩm mỹ này hình thành chủ yếu do nguyên nhân nào?",
+   "o": [
+    "Chỉ khâu biểu bì thắt quá chặt và để quá lâu",
+    "Nhiễm nấm sâu Candida tại đường rạch mổ",
+    "Phản ứng dị vật u hạt với chỉ tự tiêu dưới da",
+    "Bóc tách mô không đủ rộng ở lớp mỡ dưới da"
+   ],
+   "a": 0,
+   "e": "Hình ảnh các vết 'đường ray' (railroad tracking / suture tracks) do chỉ khâu thượng bì bị buộc quá chặt và lưu giữ quá lâu trên da. Biến chứng này có thể phòng tránh bằng cách khâu vùi giảm lực căng mép vết thương và cắt chỉ thượng bì sớm đúng thời hạn.",
+   "cap": "Hình 151.21: Các vết \"đường ray\" do chỉ khâu trong một vết sẹo giãn rộng.",
+   "cap_en": "Suture tracks in a spread scar caused by tight sutures left in place too long."
+  },
+  {
+   "id": "151.18",
+   "img": "c151/151.18.jpg",
+   "kind": "dauhieu",
+   "q": "Tổn thương dạng nốt mụn mủ vô trùng xuất hiện dọc theo đường rạch phẫu thuật từ 1 đến 4 tháng sau mổ (hình ảnh). Hiện tượng này biểu hiện cho phản ứng nào sau đây?",
+   "o": [
+    "Nhiễm khuẩn tụ cầu vàng kháng methicillin (MRSA)",
+    "Phản ứng viêm u hạt do chỉ khâu vùi tự tiêu",
+    "Tái phát sớm của ung thư da thể biểu mô dạng nốt",
+    "Hội chứng hoại thư sinh hơi do vi khuẩn kỵ khí"
+   ],
+   "a": 1,
+   "e": "Hình ảnh mụn mủ vô trùng và phản ứng u hạt (sterile pustule and granulomatous reaction) hình thành trong quá trình cơ thể thực bào tiêu hủy chỉ khâu vùi tự tiêu, thường xảy ra từ 1 đến 4 tháng sau mổ. Tổn thương có thể kèm theo đùn trồi chỉ khâu ra ngoài da (spitting suture).",
+   "cap": "Hình 151.18: Mụn mủ vô trùng và phản ứng u hạt với chỉ khâu.",
+   "cap_en": "Sterile pustule and granulomatous reaction to suture placement."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

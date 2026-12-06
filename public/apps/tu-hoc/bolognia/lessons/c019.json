@@ -1,0 +1,298 @@
+{
+ "ch": 19,
+ "section": 4,
+ "title_vi": "Ban đỏ hình vòng",
+ "title_en": "Figurate Erythemas",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt bốn ban đỏ hình vòng kinh điển (classic figurate erythemas): ban đỏ ly tâm hình nhẫn, ban đỏ viền, ban đỏ di chuyển và ban đỏ uốn lượn lan tỏa.",
+  "Mô tả đặc điểm lâm sàng và mô bệnh học của dạng nông và dạng sâu của ban đỏ ly tâm hình nhẫn (erythema annulare centrifugum).",
+  "Trình bày tiêu chuẩn Jones để chẩn đoán sốt thấp cấp và vai trò của ban đỏ viền (erythema marginatum).",
+  "Nêu biểu hiện, chẩn đoán và điều trị ban đỏ di chuyển trong bệnh Lyme (erythema migrans).",
+  "Nhận biết ban đỏ uốn lượn lan tỏa (erythema gyratum repens) như một hội chứng cận ung thư và kể tên các chẩn đoán phân biệt chính."
+ ],
+ "read": [
+  {
+   "t": "Giới thiệu và tổng quan ban đỏ hình vòng (Introduction)"
+  },
+  {
+   "t": "Ban đỏ ly tâm hình nhẫn: dịch tễ, bệnh sinh, lâm sàng và mô bệnh học (Erythema annulare centrifugum)"
+  },
+  {
+   "t": "Ban đỏ viền trong sốt thấp cấp (Erythema marginatum)"
+  },
+  {
+   "t": "Ban đỏ di chuyển trong bệnh Lyme: lâm sàng, mô bệnh học và huyết thanh học (Erythema migrans)"
+  },
+  {
+   "t": "Điều trị bệnh Lyme và dự phòng sau cắn ve (Treatment)"
+  },
+  {
+   "t": "Ban đỏ uốn lượn lan tỏa và hội chứng cận ung thư (Erythema gyratum repens)"
+  },
+  {
+   "t": "Chẩn đoán phân biệt các ban đỏ hình vòng (Table 19.1)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Bốn ban đỏ hình vòng kinh điển (classic figurate erythemas) là những bệnh nào?",
+   "a": "Ban đỏ ly tâm hình nhẫn (erythema annulare centrifugum), ban đỏ viền (erythema marginatum), ban đỏ di chuyển (erythema migrans) và ban đỏ uốn lượn lan tỏa (erythema gyratum repens)."
+  },
+  {
+   "q": "Dạng nông và dạng sâu của ban đỏ ly tâm hình nhẫn khác nhau thế nào?",
+   "a": "Dạng nông có vảy trắng mảnh bong ở bờ trong của bờ đang tiến triển. Dạng sâu có bờ nổi cao rõ và thường không có vảy. Mô bệnh học dạng sâu cho thấy thâm nhiễm tế bào đơn nhân quanh mạch ở trung bì và hạ bì, thượng bì thường bình thường."
+  },
+  {
+   "q": "Ban đỏ ly tâm hình nhẫn thường gặp ở độ tuổi nào, và một tổn thương có thể lớn đến mức nào?",
+   "a": "Đỉnh mắc ở thập kỷ thứ năm của cuộc đời, không có khác biệt giới. Một tổn thương có thể lớn hơn 6 cm trong khoảng 1 đến 2 tuần."
+  },
+  {
+   "q": "Điều trị ban đỏ ly tâm hình nhẫn gồm những gì?",
+   "a": "Nếu có bệnh nền, da thường hết khi điều trị bệnh nền thành công. Corticosteroid bôi ở bờ tiến triển có thể có lợi. Corticosteroid toàn thân gây thuyên giảm nhưng tái phát hay gặp khi ngừng thuốc."
+  },
+  {
+   "q": "Năm tiêu chuẩn chính theo Jones sửa đổi (AHA 1992) gồm những gì?",
+   "a": "Viêm tim, viêm đa khớp di chuyển, múa giật Sydenham, ban đỏ viền và nốt dưới da."
+  },
+  {
+   "q": "Điều kiện chẩn đoán sốt thấp cấp theo tiêu chuẩn Jones là gì?",
+   "a": "Hai tiêu chuẩn chính, hoặc một tiêu chuẩn chính và hai tiêu chuẩn phụ, kèm bằng chứng nhiễm liên cầu nhóm A trước đó."
+  },
+  {
+   "q": "Ban đỏ viền có đặc điểm lâm sàng nào?",
+   "a": "Ban đỏ không vảy, di chuyển khoảng 2 đến 12 mm trong 12 giờ, thường ở thân, nách và phần gần chi, tránh mặt. Mỗi đợt thường kéo dài vài giờ đến vài ngày và chủ yếu xuất hiện trong giai đoạn tích cực của thấp tim, cùng với viêm tim."
+  },
+  {
+   "q": "Mô bệnh học của ban đỏ viền và hướng điều trị ra sao?",
+   "a": "Thâm nhiễm quanh mạch và kẽ ở nhú bì chủ yếu là bạch cầu trung tính, không có viêm mạch; miễn dịch huỳnh quang trực tiếp âm tính. Không có điều trị đặc hiệu, tổn thương thường tự hết và diễn tiến da không thay đổi khi điều trị sốt thấp cấp."
+  },
+  {
+   "q": "Ban đỏ di chuyển là biểu hiện da ban đầu của bệnh nào, và tổn thương điển hình có đặc điểm gì?",
+   "a": "Bệnh Lyme do Borrelia burgdorferi. Tổn thương hình nhẫn xuất hiện tại vị trí ve đốt, đường kính thường từ 5 cm trở lên, bờ ngoại vi rộng khoảng 1 đến 2 cm; gặp ở 60 đến 90% bệnh nhân được chẩn đoán Lyme."
+  },
+  {
+   "q": "Ve phải bám bao lâu để truyền bệnh, và dự phòng doxycycline sau cắn ve được chỉ định khi nào?",
+   "a": "Ve phải bám ít nhất 24 giờ. Dự phòng đơn liều 200 mg doxycycline chỉ áp dụng ở vùng có trên 20% ve nhiễm, với ve I. scapularis giai đoạn nymph hoặc trưởng thành đã bám trên 36 giờ, và bắt đầu trong vòng 72 giờ sau khi gỡ ve. Điều trị kháng sinh thường quy 2 đến 3 tuần sau mọi cắn ve không được khuyến nghị."
+  },
+  {
+   "q": "Xét nghiệm huyết thanh trong bệnh Lyme giai đoạn sớm có những hạn chế gì?",
+   "a": "Kháng thể IgM đặc hiệu đạt đỉnh sau 3 đến 6 tuần; bệnh nhân ban đỏ di chuyển giai đoạn sớm có thể âm tính giả tới 60%. Western blot âm tính thì không hỗ trợ chẩn đoán. Kháng thể tồn tại nhiều tháng đến nhiều năm nên không phân biệt được nhiễm đang hoạt động với nhiễm cũ."
+  },
+  {
+   "q": "Nếu không điều trị, ban đỏ di chuyển có thể dẫn đến biến chứng nào?",
+   "a": "Khoảng 60% viêm khớp (thường ở gối), khoảng 10% biến chứng thần kinh (thường liệt dây VII) và khoảng 5% biến chứng tim (thường block nhĩ thất các mức độ)."
+  },
+  {
+   "q": "Ban đỏ uốn lượn lan tỏa có bản chất gì và liên quan bệnh nền nào?",
+   "a": "Phần lớn là phản ứng cận ung thư. Ít nhất 80% trường hợp có khối u nền, thường gặp ở phổi, vú, thực quản hoặc dạ dày; tổn thương có thể xuất hiện từ 1 năm trước đến 1 năm sau khi chẩn đoán khối u."
+  },
+  {
+   "q": "Ban đỏ uốn lượn lan tỏa có đặc điểm lan tỏa và các dấu hiệu da nào?",
+   "a": "Các tổn thương lan rất nhanh, đến khoảng 1 cm mỗi ngày, tạo hình vân gỗ. Có thể ngứa và có vảy; các dấu hiệu đi kèm gồm vảy cá mắc phải, dày sừng lòng bàn tay chân và tăng bạch cầu ưa acid."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Người bệnh có các tổn thương ban đỏ dạng vòng, bờ đang tiến triển có vảy trắng mảnh bong ở phía trong. Vị trí thường gặp là đùi và hông. Chẩn đoán nào phù hợp nhất?",
+   "o": [
+    "Ban đỏ ly tâm hình nhẫn (dạng nông)",
+    "Ban đỏ di chuyển (erythema migrans)",
+    "Ban đỏ uốn lượn lan tỏa",
+    "Mày đay hình nhẫn dị ứng"
+   ],
+   "a": 0,
+   "e": "Dạng nông của ban đỏ ly tâm hình nhẫn có vảy bong ở bờ trong (trailing scale), hay gặp đùi và hông. Ban đỏ di chuyển liên quan vết ve đốt, còn ban đỏ uốn lượn có vân gỗ và liên quan khối u."
+  },
+  {
+   "q": "Đặc điểm nào đúng với dạng sâu của ban đỏ ly tâm hình nhẫn?",
+   "o": [
+    "Có vảy trắng bong ở bờ trong tổn thương",
+    "Bờ tiến triển nổi cao rõ, thường không có vảy",
+    "Thường khởi phát ở lòng bàn tay và bàn chân",
+    "Phần lớn tổn thương gây ngứa dữ dội"
+   ],
+   "a": 1,
+   "e": "Dạng sâu có bờ tiến triển nổi cao và thường không có vảy; phần lớn tổn thương không ngứa. Lòng bàn tay, bàn chân hiếm khi bị tổn thương."
+  },
+  {
+   "q": "Mỗi tổn thương ban đỏ ly tâm hình nhẫn thường tồn tại trong bao lâu?",
+   "o": [
+    "Vài giờ",
+    "Vài phút",
+    "Vài ngày đến vài tháng",
+    "Trên 5 năm"
+   ],
+   "a": 2,
+   "e": "Từng tổn thương thường tồn tại từ vài ngày đến vài tháng, và khi lành không để lại sẹo."
+  },
+  {
+   "q": "Theo tiêu chuẩn Jones sửa đổi (AHA 1992), điều kiện nào cần để chẩn đoán sốt thấp cấp?",
+   "o": [
+    "Một tiêu chuẩn chính đơn độc, kèm liên cầu nhóm A",
+    "Hai tiêu chuẩn phụ, kèm viêm khớp di chuyển",
+    "Ba tiêu chuẩn phụ, không cần bằng chứng nhiễm",
+    "Hai chính, hoặc một chính cộng hai phụ, kèm liên cầu"
+   ],
+   "a": 3,
+   "e": "Cần hai tiêu chuẩn chính, hoặc một chính và hai phụ, cùng bằng chứng nhiễm liên cầu nhóm A trước đó."
+  },
+  {
+   "q": "Vị trí thường gặp nhất của ban đỏ viền (erythema marginatum) là?",
+   "o": [
+    "Thân mình, nách và gốc chi, hiếm khi ở mặt",
+    "Khuôn mặt, vùng cổ và toàn bộ da đầu",
+    "Bàn tay, bàn chân và các đầu ngón chi",
+    "Vùng sinh dục, nếp bẹn và quanh hậu môn"
+   ],
+   "a": 0,
+   "e": "Ban đỏ viền hay gặp thân mình, nách và phần gần chi, và thường tránh mặt."
+  },
+  {
+   "q": "Ban đỏ di chuyển thường xuất hiện sau khi gỡ ve khoảng bao lâu?",
+   "o": [
+    "Trong vòng 24 đến 48 giờ sau khi bị cắn",
+    "Từ 7 đến 15 ngày (dao động 2 đến 28 ngày)",
+    "Từ 2 đến 3 tháng sau khi nốt cắn tự lành",
+    "Từ 6 tháng đến 1 năm sau khi nhiễm khuẩn"
+   ],
+   "a": 1,
+   "e": "Thường 7 đến 15 ngày sau khi gỡ ve (khoảng 2 đến 28 ngày). Tổn thương xuất hiện ngay trong vài giờ sau cắn không được xem là ban đỏ di chuyển."
+  },
+  {
+   "q": "Doxycycline nên tránh dùng ở nhóm đối tượng nào trong điều trị bệnh Lyme?",
+   "o": [
+    "Người trên 60 tuổi",
+    "Người dị ứng penicillin",
+    "Trẻ dưới 8 tuổi, phụ nữ mang thai",
+    "Người đang bị tiểu đường"
+   ],
+   "a": 2,
+   "e": "Chú thích bảng điều trị: tránh doxycycline ở trẻ dưới 8 tuổi và phụ nữ mang thai."
+  },
+  {
+   "q": "Trong vùng có trên 20% ve nhiễm, ve I. scapularis đã bám trên 36 giờ, dự phòng đơn liều doxycycline được khuyến nghị với liều nào?",
+   "o": [
+    "50 mg một lần",
+    "100 mg mỗi 12 giờ trong 14 ngày",
+    "400 mg mỗi ngày trong 3 ngày",
+    "200 mg liều duy nhất"
+   ],
+   "a": 3,
+   "e": "Một liều 200 mg doxycycline làm giảm nguy cơ bệnh Lyme từ 3,2% xuống 0,4% trong một nghiên cứu, khi bắt đầu trong vòng 72 giờ sau khi gỡ ve."
+  },
+  {
+   "q": "Dấu hiệu da đặc trưng của ban đỏ uốn lượn lan tỏa là?",
+   "o": [
+    "Các vòng đồng tâm chồng lên nhau, giống vân gỗ",
+    "Mảng ban đỏ có mụn mủ viền quanh",
+    "Các sẩn trắng bong vảy thành hình cây thông",
+    "Mảng ban đỏ có bọng nước căng"
+   ],
+   "a": 0,
+   "e": "Các tổn thương tạo thành những vòng trong vòng, giống vân gỗ (wood-grain pattern)."
+  },
+  {
+   "q": "Người lớn có ban đỏ uốn lượn lan tỏa tiến triển khoảng 1 cm mỗi ngày, nghi hội chứng cận ung. Hướng xử trí quan trọng nhất là?",
+   "o": [
+    "Corticosteroid toàn thân liều cao kéo dài",
+    "Điều trị khối u nền được phát hiện",
+    "Doxycycline kéo dài nhiều tháng",
+    "Kháng histamin liều cao hằng ngày"
+   ],
+   "a": 1,
+   "e": "Tổn thương thoái lui khi khối u nền được điều trị thành công và có thể tái phát khi có di căn hoặc tái phát tại chỗ của ung thư."
+  },
+  {
+   "q": "Ung thư nào thường liên quan nhất với ban đỏ uốn lượn lan tỏa?",
+   "o": [
+    "Ung thư tuyến tiền liệt",
+    "Ung thư đại tràng",
+    "Ung thư phổi",
+    "Ung thư tế bào hắc tố"
+   ],
+   "a": 2,
+   "e": "Ung thư phổi là khối u nền thường gặp nhất; ngoài ra còn vú, thực quản và dạ dày."
+  },
+  {
+   "q": "Ban đỏ hình nhẫn ở nhũ nhi (annular erythema of infancy) thường gặp ở lứa tuổi nào?",
+   "o": [
+    "Dưới 1 tháng tuổi",
+    "1 đến 2 tuổi",
+    "Trên 5 tuổi",
+    "3 đến 11 tháng tuổi"
+   ],
+   "a": 3,
+   "e": "Các mảng mày đay hình nhẫn tái phát, thường kéo dài vài ngày, hay gặp ở trẻ 3 đến 11 tháng tuổi."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "19.1",
+   "img": "c019/19.1.jpg",
+   "kind": "lamsang",
+   "q": "Tổn thương ban đỏ dạng vòng, bờ tiến triển theo chu vi. Chẩn đoán phù hợp nhất với hình là?",
+   "o": [
+    "Ban đỏ ly tâm hình nhẫn",
+    "Ban đỏ di chuyển (erythema migrans)",
+    "Ban đỏ uốn lượn lan tỏa",
+    "Mày đay hình nhẫn"
+   ],
+   "a": 0,
+   "e": "Hình 19.1 là ban đỏ ly tâm hình nhẫn, gồm phần A dạng nông (bờ tiến triển có vảy mỏng ở bờ trong) và phần B dạng sâu (bờ tiến triển nổi cao, thường không vảy). Phân biệt với mày đay hình nhẫn: tổn thương mày đay thoáng qua, còn ban đỏ ly tâm tồn tại từ vài ngày đến vài tháng. Chương lưu ý không phải mọi tổn thương dạng nông đều có vảy (Hình 19.2A).",
+   "cap": "Hình 19.1: Ban đỏ ly tâm hình nhẫn (Erythema annulare centrifugum)",
+   "cap_en": "Erythema annulare centrifugum with delicate trailing scale on inner advancing edge."
+  },
+  {
+   "id": "19.4",
+   "img": "c019/19.4.jpg",
+   "kind": "lamsang",
+   "q": "Trẻ nhũ nhi có các mảng tổn thương lan rộng ở thân và chi. Chẩn đoán phù hợp nhất với hình là?",
+   "o": [
+    "Mày đay hình nhẫn",
+    "Ban đỏ ly tâm hình nhẫn",
+    "Ban đỏ hình nhẫn ở nhũ nhi",
+    "Ban đỏ viền (erythema marginatum)"
+   ],
+   "a": 2,
+   "e": "Chương mô tả ban đỏ hình nhẫn ở nhũ nhi là các mảng hình nhẫn tái phát, thường kéo dài vài ngày, gặp ở trẻ 3 đến 11 tháng. Ban đỏ ly tâm hình nhẫn thường gặp ở người lớn (đỉnh thập kỷ thứ năm).",
+   "cap": "Hình 19.4: Ban đỏ hình nhẫn ở nhũ nhi (Annular erythema of infancy). Các mảng mày đay hình nhẫn đang lan rộng ở một bé trai 6 tháng tuổi (6-month-old boy). Ảnh do BS. Julie V Schaffer cung cấp.",
+   "cap_en": "Annular erythema of infancy with expanding annular urticarial plaques in a 6-month-old boy."
+  },
+  {
+   "id": "19.5",
+   "img": "c019/19.5.jpg",
+   "kind": "lamsang",
+   "q": "Tổn thương ban đỏ hình nhẫn đơn độc lan rộng ly tâm với quầng trung tâm sáng màu hơn như trong hình là đặc trưng của:",
+   "o": [
+    "Phản ứng quá mẫn do côn trùng cắn",
+    "Ban đỏ di chuyển (erythema migrans)",
+    "Mày đay hình nhẫn",
+    "Nấm da thân (tinea corporis)"
+   ],
+   "a": 1,
+   "e": "Chương mô tả bờ ngoại vi thường rộng 1 đến 2 cm, đường kính thường từ 5 cm trở lên, trung tâm có thể sáng màu hoặc dạng bull's-eye. Phân biệt bằng bối cảnh: ban đỏ di chuyển xuất hiện sau 2 đến 28 ngày từ khi gỡ ve; tổn thương quá mẫn do cắn xuất hiện trong vài giờ và không được xem là ban đỏ di chuyển.",
+   "cap": "Hình 19.5: Ban đỏ di chuyển (Erythema migrans). Ban đỏ hình nhẫn lan rộng ly tâm. Bờ ban đỏ ngoại vi có thể có hoặc không có ranh giới rõ và thường rộng 1–2 cm (1–2 cm in width).",
+   "cap_en": "Erythema migrans: annular erythema spreading centrifugally with peripheral border 1-2 cm wide."
+  },
+  {
+   "id": "19.8",
+   "img": "c019/19.8.jpg",
+   "kind": "lamsang",
+   "q": "Các dải ban đỏ đồng tâm xếp lớp lan nhanh tạo hình ảnh vân gỗ như trong hình là dấu hiệu cận ung kinh điển của bệnh nào?",
+   "o": [
+    "Ban đỏ uốn lượn lan tỏa",
+    "Ban đỏ ly tâm hình nhẫn",
+    "Vảy phấn đỏ nang lông",
+    "Pemphigoid bóng nước"
+   ],
+   "a": 0,
+   "e": "Chương mô tả các vòng trong vòng tạo hình vân gỗ, lan khoảng 1 cm mỗi ngày, bờ có thể có vảy. Phân biệt với vảy phấn đỏ nang lông đang thoái lui (có thể giống, chương nêu) và pemphigoid bóng nước (bọng nước căng, chương không mô tả thêm trong hình này).",
+   "cap": "Hình 19.8: Ban đỏ uốn lượn bò (Erythema gyratum repens). Nhiều mảng ban đỏ lượn sóng, thể hiện hình ảnh vân gỗ (wood-grain pattern). Ảnh do BS. Agustin Alomar cung cấp.",
+   "cap_en": "Erythema gyratum repens: multiple gyrate erythematous plaques showing a wood-grain pattern."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

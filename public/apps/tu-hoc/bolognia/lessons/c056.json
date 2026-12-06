@@ -1,0 +1,218 @@
+{
+ "ch": 56,
+ "section": 9,
+ "title_vi": "Sinh học tế bào sừng",
+ "title_en": "Biology of Keratinocytes",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Mô tả quá trình biệt hóa thượng bì từng bước từ lớp đáy lên lớp sừng và sự thay đổi biểu hiện các cặp keratin đặc hiệu theo từng lớp",
+  "Hiểu cấu trúc và cơ chế lắp ráp của sợi trung gian keratin, nhận diện các vị trí đột biến điểm nóng gây rối loạn bộ khung tế bào",
+  "Nắm vững cơ chế hình thành vỏ tế bào sừng (cornified cell envelope) và vai trò xúc tác liên kết đồng hóa trị của các enzyme transglutaminase",
+  "Hiểu chu trình sinh học của profilaggrin và filaggrin, từ sự kết tụ bó sợi keratin đến thoái giáng tạo thành yếu tố dưỡng ẩm tự nhiên (NMF)",
+  "Phân tích cấu trúc thể liên kết (desmosome) và liên kết vòng bịt (tight junction), liên hệ khiếm khuyết gen với các bệnh lý da tương ứng"
+ ],
+ "read": [
+  {
+   "t": "Cấu trúc và chức năng thượng bì (Epidermis: structure and function)"
+  },
+  {
+   "t": "Sợi trung gian keratin và cơ chế lắp ráp (Keratin intermediate filaments and assembly)"
+  },
+  {
+   "t": "Biểu hiện keratin đặc hiệu mô và các bệnh lý keratin (Keratin expression and keratinopathies)"
+  },
+  {
+   "t": "Quá trình biệt hóa thượng bì và hình thành vỏ tế bào sừng (Epidermal differentiation and cornified cell envelope)"
+  },
+  {
+   "t": "Hạt keratohyalin, profilaggrin và yếu tố dưỡng ẩm tự nhiên (Keratohyalin granules, filaggrin and NMF)"
+  },
+  {
+   "t": "Thể liên kết và các bệnh lý liên kết tế bào (Desmosomes and cell adhesion disorders)"
+  },
+  {
+   "t": "Liên kết vòng bịt và liên kết khe (Tight junctions and gap junctions)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Hai cặp keratin nào là dấu ấn đặc trưng của tế bào lớp đáy và tế bào lớp trên đáy của thượng bì liên tục?",
+   "a": "Lớp đáy (stratum basale) biểu hiện đặc hiệu cặp keratin type II K5 và type I K14. Khi tế bào sừng rút lui khỏi chu kỳ phân bào và di chuyển lên lớp trên đáy (lớp gai và lớp hạt), chúng ngừng tổng hợp K5/K14 và chuyển sang biểu hiện cặp keratin biệt hóa K1 và K10 (cùng với K2 ở các lớp nông)."
+  },
+  {
+   "q": "Sợi trung gian keratin được cấu tạo từ các phân tử nào và có kích thước đường kính bao nhiêu?",
+   "a": "Keratin là heterodimer tạo bởi một chuỗi keratin type I (tính acid) và một chuỗi keratin type II (tính kiềm - trung tính) theo tỷ lệ 1:1. Các dimer liên kết thành tetramer đối song song, tiếp tục lắp ráp thành protofilament và protofibril, cuối cùng tạo thành sợi trung gian hoàn chỉnh có đường kính xấp xỉ 10 nm."
+  },
+  {
+   "q": "Các đột biến gây bệnh ở gen keratin thường tập trung tại vị trí nào và gây bệnh theo cơ chế gì?",
+   "a": "Đột biến tập trung nhiều nhất ở các motif ranh giới vùng xoắn alpha (helix boundary motifs: peptide khởi đầu helix 1A và peptide kết thúc helix 2B). Đây là những đoạn acid amin bảo tồn nghiêm ngặt; đột biến tại đây phá vỡ liên kết giữa các phân tử keratin theo cơ chế trội âm tính (dominant-negative effect), làm sụp đổ mạng lưới sợi trung gian và gây ly giải tế bào (cytolysis) khi chịu lực cơ học."
+  },
+  {
+   "q": "Đột biến ở gen keratin KRT1 hoặc KRT10 gây ra bệnh lý nào trên lâm sàng?",
+   "a": "Đột biến dị hợp tử trội ở KRT1 hoặc KRT10 gây bệnh vảy cá ly gai thượng bì (epidermolytic ichthyosis, trước đây gọi là đỏ da vảy cá dạng bọng nước bẩm sinh). Trẻ sinh ra có đỏ da và bọng nước lan tỏa, sau đó tiến triển thành các mảng dày sừng xù xì dạng gờ vân sóng ở các nếp gấp; tổn thương mô học điển hình là hiện tượng thoái hóa ly gai tế bào sừng lớp gai và lớp hạt."
+  },
+  {
+   "q": "Đột biến ở gen keratin KRT9 biểu hiện tổn thương khu trú ở vùng giải phẫu nào và vì sao?",
+   "a": "Đột biến KRT9 chỉ gây bệnh dày sừng lòng bàn tay bàn chân thể ly gai (epidermolytic palmoplantar keratoderma thể Vörner), bởi vì gen KRT9 chỉ được phiên mã và dịch mã biểu hiện chọn lọc ở các tế bào sừng lớp trên đáy của da lòng bàn tay và lòng bàn chân (da dày)."
+  },
+  {
+   "q": "Bệnh dày móng bẩm sinh (pachyonychia congenita) do đột biến ở những gen keratin nào?",
+   "a": "Bệnh dày móng bẩm sinh do đột biến dị hợp tử ở một trong năm gen keratin: KRT6A, KRT6B, KRT6C, KRT16 hoặc KRT17. Bệnh nhân có loạn dưỡng dày móng đối xứng nghiêm trọng kèm dày sừng lòng bàn chân gây đau đớn, u nang da nhờn (steatocystoma) và bạch sản niêm mạc miệng."
+  },
+  {
+   "q": "Vỏ tế bào sừng (cornified cell envelope - CE) được hình thành thế nào và protein nào chiếm tỷ lệ lớn nhất?",
+   "a": "Vỏ tế bào sừng hình thành bên dưới màng bào tương ở giai đoạn cuối của quá trình biệt hóa, được kích hoạt bởi sự gia tăng nồng độ ion Ca2+ nội bào. Loricrin là protein chiếm tỷ lệ khối lượng lớn nhất (trên 70% tổng khối lượng protein vỏ sừng), cùng với involucrin, envoplakin, periplakin và các protein nhỏ giàu proline (SPRRs)."
+  },
+  {
+   "q": "Các enzyme transglutaminase (đặc biệt TGase-1) xúc tác phản ứng tạo liên kết hóa học nào giữa các protein vỏ sừng?",
+   "a": "Enzyme transglutaminase 1 (TGase-1, mã hóa bởi gen TGM1) phụ thuộc Ca2+ xúc tác phản ứng tạo liên kết isopeptide N-epsilon-(gamma-glutamyl)lysine bền vững giữa gốc glutamine và lysine của các tiền chất protein, đồng thời gắn lipid omega-hydroxyceramide vào vỏ protein để tạo lớp vỏ lipid kỵ nước bao bọc tế bào sừng."
+  },
+  {
+   "q": "Quá trình xử lý profilaggrin thành filaggrin và thoái giáng tiếp theo tạo ra những sản phẩm nào?",
+   "a": "Profilaggrin là một đại phân tử polyprotein bị phosphoryl hóa cao được lưu giữ trong các hạt keratohyalin. Khi tế bào chuyển lên lớp sừng, profilaggrin được khử phosphoryl và cắt bởi protease thành các monomer filaggrin giúp kết tụ các sợi keratin thành bó sợi dày đặc. Ở lớp sừng nông, filaggrin tiếp tục bị phân giải thành các acid amin tự do tạo nên yếu tố dưỡng ẩm tự nhiên (NMF), trong đó histidine chuyển thành acid urocanic và glutamine chuyển thành PCA."
+  },
+  {
+   "q": "Đột biến mất chức năng gen filaggrin (FLG) liên quan đến những bệnh lý da thường gặp nào?",
+   "a": "Đột biến mất chức năng gen FLG là nguyên nhân gây bệnh vảy cá thông thường (ichthyosis vulgaris) và là yếu tố nguy cơ di truyền quan trọng nhất dẫn đến viêm da cơ địa (atopic dermatitis), dị ứng thức ăn, hen phế quản và tăng mất nước qua thượng bì (TEWL)."
+  },
+  {
+   "q": "Bệnh Naxos khác với hội chứng Carvajal như thế nào về gen đột biến và biểu hiện tim mạch?",
+   "a": "Cả hai đều là rối loạn thể liên kết di truyền lặn có tóc len và dày sừng lòng bàn tay bàn chân. Bệnh Naxos do đột biến gen plakoglobin (JUP) và gây bệnh cơ tim thất phải sinh loạn nhịp (ARVD). Hội chứng Carvajal do đột biến gen desmoplakin (DSP) và gây bệnh cơ tim giãn thất trái (dilated cardiomyopathy)."
+  },
+  {
+   "q": "Hội chứng loạn sản ngoại bì kèm mỏng manh da (EDSF) do đột biến ở gen desmosome nào?",
+   "a": "Hội chứng EDSF (ectodermal dysplasia with skin fragility) do đột biến lặn mất chức năng ở gen PKP1 mã hóa plakophilin 1. Mất plakophilin 1 làm mảng gắn thể liên kết bị tách rời khỏi bộ khung sợi trung gian keratin, gây nứt tách ly gai biểu bì, trợt da bọng nước tái phát, loạn dưỡng móng và thưa tóc."
+  },
+  {
+   "q": "Hội chứng NISCH (neonatal ichthyosis-sclerosing cholangitis) do khiếm khuyết phân tử nào của liên kết tế bào?",
+   "a": "Hội chứng NISCH do đột biến mất chức năng ở gen CLDN1 mã hóa claudin-1, một protein xuyên màng chủ chốt của liên kết vòng bịt (tight junction). Khiếm khuyết claudin-1 phá hủy hàng rào thấm chọn lọc ở da và biểu mô đường mật, dẫn đến vảy cá sơ sinh kết hợp viêm xơ đường mật tiến triển và rụng tóc."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Cặp keratin trung gian nào sau đây được biểu hiện đặc hiệu và duy nhất ở các tế bào sừng sinh dưỡng của lớp đáy thượng bì?",
+   "o": [
+    "K5 và K14",
+    "K1 và K10",
+    "K2 và K10",
+    "K8 và K18"
+   ],
+   "a": 0,
+   "e": "Lớp đáy thượng bì (stratum basale) chứa các tế bào có khả năng phân chia tế bào, biểu hiện đặc hiệu cặp keratin type II K5 và type I K14. Khi tế bào rời lớp đáy biệt hóa lên lớp gai và lớp hạt, biểu hiện chuyển sang cặp K1 và K10. Cặp K2 và K10 xuất hiện ở các lớp nông; cặp K8 và K18 đặc trưng cho biểu mô đơn tầng."
+  },
+  {
+   "q": "Đột biến dị hợp tử trội trên các đoạn bảo tồn đầu tận chuỗi xoắn của gen KRT1 hoặc KRT10 là nguyên nhân gây ra bệnh da di truyền nào sau đây?",
+   "o": [
+    "Bệnh tiêu thượng bì bóng nước đơn giản",
+    "Bệnh vảy cá ly gai thượng bì bẩm sinh",
+    "Dày sừng lòng bàn tay bàn chân thể chấm",
+    "Bạch sản niêm mạc xốp dạng bọt biển"
+   ],
+   "a": 1,
+   "e": "Đột biến ở gen KRT1 hoặc KRT10 làm gián đoạn lắp ráp bộ khung sợi trung gian ở lớp trên đáy, gây ly giải tế bào sừng (epidermolysis) và biểu hiện bệnh vảy cá ly gai thượng bì (epidermolytic ichthyosis). Đột biến K5/K14 gây tiêu thượng bì bóng nước đơn giản; K4/K13 gây bệnh bạch sản xốp niêm mạc trắng."
+  },
+  {
+   "q": "Thành phần protein nào chiếm tỷ lệ khối lượng lớn nhất (trên 70%) trong cấu trúc vỏ tế bào sừng (cornified cell envelope) của lớp sừng thượng bì?",
+   "o": [
+    "Involucrin",
+    "Envoplakin",
+    "Loricrin",
+    "Periplakin"
+   ],
+   "a": 2,
+   "e": "Loricrin là protein không tan, giàu glycine, serine và cysteine, chiếm trên 70% tổng khối lượng protein của vỏ tế bào sừng (cornified cell envelope). Loricrin được tổng hợp tại lớp hạt, dự trữ trong các hạt keratohyalin và sau đó được transglutaminase 1 liên kết chéo với các protein vỏ sừng khác."
+  },
+  {
+   "q": "Enzyme transglutaminase 1 (mã hóa bởi gen TGM1) liên kết chéo các protein vỏ tế bào sừng nhờ xúc tác tạo thành loại liên kết hóa học bền vững nào sau đây?",
+   "o": [
+    "Cầu nối disulfid giữa hai gốc cysteine",
+    "Liên kết phosphodiester giữa các nucleotide",
+    "Cầu nối hydro giữa các chuỗi polypeptide",
+    "Liên kết isopeptide N-epsilon-(gamma-glutamyl)lysine"
+   ],
+   "a": 3,
+   "e": "Các enzyme transglutaminase phụ thuộc canxi (đặc biệt TGase-1) xúc tác phản ứng hình thành liên kết isopeptide N-epsilon-(gamma-glutamyl)lysine giữa gốc glutamine và lysine của các tiền chất protein, tạo mạng lưới protein không tan cực kỳ bền vững của vỏ tế bào sừng."
+  },
+  {
+   "q": "Các monomer filaggrin sau khi kết tụ sợi keratin ở lớp sừng nông sẽ bị thoái hóa hoàn toàn thành các acid amin tự do để hình thành thành phần quan trọng nào của da?",
+   "o": [
+    "Yếu tố dưỡng ẩm tự nhiên (natural moisturizing factor - NMF)",
+    "Lớp lipid kép kỵ nước của màng đáy thượng bì",
+    "Lưới sợi neo liên kết collagen type VII ở chân bì",
+    "Màng bọc lipid ngoại bào giàu acid béo tự do"
+   ],
+   "a": 0,
+   "e": "Tại các lớp ngoài cùng của lớp sừng, phân tử filaggrin bị phân giải thành các acid amin tự do tạo nên yếu tố dưỡng ẩm tự nhiên (NMF). Đặc biệt, histidine được chuyển hóa thành acid urocanic (hấp thu tia cực tím), còn glutamine chuyển hóa thành acid pyrrolidone carboxylic (PCA - chất giữ ẩm nội sinh chủ đạo)."
+  },
+  {
+   "q": "Bệnh dày sừng lòng bàn tay bàn chân thể ly gai (epidermolytic palmoplantar keratoderma thể Vörner) chỉ biểu hiện tổn thương khu trú ở lòng bàn tay và lòng bàn chân là do đột biến ở gen KRT9, bởi vì gen này có đặc điểm nào sau đây?",
+   "o": [
+    "Chỉ bị kích hoạt khi có lực tỳ đè ma sát cơ học",
+    "Chỉ biểu hiện biểu mô ở da lòng bàn tay bàn chân",
+    "Đột biến chỉ xảy ra ở các tế bào tuyến mồ hôi",
+    "Bị ức chế hoàn toàn bởi ánh sáng mặt trời ở da"
+   ],
+   "a": 1,
+   "e": "Keratin 9 (KRT9) là keratin đặc thù chỉ được phiên mã và dịch mã biểu hiện ở tế bào sừng lớp trên đáy của da lòng bàn tay và lòng bàn chân (da dày). Do đó, đột biến dị hợp tử gen KRT9 chỉ gây tiêu thượng bì và dày sừng giới hạn ở lòng bàn tay và lòng bàn chân mà không ảnh hưởng đến các vùng da khác."
+  },
+  {
+   "q": "Bệnh Naxos và hội chứng Carvajal đều là các hội chứng di truyền lặn có dày sừng lòng bàn tay bàn chân kèm tóc len, nhưng bệnh Naxos do đột biến ở gen plakoglobin (JUP) có biểu hiện tim mạch đặc trưng là gì?",
+   "o": [
+    "Hở van hai lá bẩm sinh tiến triển nhanh",
+    "Hẹp phễu động mạch phổi kèm thông liên nhĩ",
+    "Bệnh cơ tim thất phải sinh loạn nhịp (ARVD)",
+    "Hẹp eo động mạch chủ kèm dày thất trái"
+   ],
+   "a": 2,
+   "e": "Bệnh Naxos do đột biến gen plakoglobin (JUP), đặc trưng bởi tam chứng: dày sừng lòng bàn tay bàn chân lan tỏa không ly gai, tóc len (woolly hair), và bệnh cơ tim thất phải sinh loạn nhịp (arrhythmogenic right ventricular dysplasia/cardiomyopathy - ARVD). Hội chứng Carvajal do đột biến gen desmoplakin (DSP) gây bệnh cơ tim giãn thất trái."
+  },
+  {
+   "q": "Bệnh nhân có tổn thương niêm mạc miệng dày màu trắng dạng xốp, bề mặt nhăn nheo mềm, không đau và có tính gia đình di truyền trội trên nhiễm sắc thể thường. Bệnh này do đột biến ở cặp gen keratin nào?",
+   "o": [
+    "KRT5 và KRT14",
+    "KRT1 và KRT10",
+    "KRT8 và KRT18",
+    "KRT4 và KRT13"
+   ],
+   "a": 3,
+   "e": "Bạch sản xốp niêm mạc trắng (white sponge nevus) là bệnh di truyền trội trên NST thường do đột biến ở gen KRT4 hoặc KRT13. Hai keratin này biểu hiện chọn lọc ở các tế bào biểu mô tầng không sừng hóa của niêm mạc miệng, thực quản và hậu môn sinh dục."
+  },
+  {
+   "q": "Hội chứng loạn sản ngoại bì kèm mỏng manh da (ectodermal dysplasia with skin fragility syndrome - EDSF) là bệnh ly gai di truyền lặn trên NST thường đầu tiên liên quan đến thể liên kết, gây ra do khiếm khuyết ở gen nào sau đây?",
+   "o": [
+    "PKP1 mã hóa plakophilin 1",
+    "DSG1 mã hóa desmoglein 1",
+    "CDSN mã hóa corneodesmosin",
+    "CLDN1 mã hóa claudin 1"
+   ],
+   "a": 0,
+   "e": "Hội chứng EDSF do đột biến mất chức năng lặn trên NST thường ở gen PKP1 mã hóa plakophilin 1 (thành phần thuộc họ armadillo trong mảng gắn thể liên kết). Mất plakophilin 1 làm mất kết nối giữa mảng thể liên kết với bộ khung sợi trung gian keratin, dẫn đến nứt tách ly gai biểu bì, trợt da và loạn dưỡng móng."
+  },
+  {
+   "q": "Bào quan nội bào nào trong tế bào lớp hạt thượng bì có vai trò bài xuất các tiền chất lipid (glucosylceramide, sphingomyelin, cholesterol) và enzyme thủy phân vào khoảng gian bào để hoàn thiện hàng rào thẩm thấu?",
+   "o": [
+    "Hạt keratohyalin giàu profilaggrin",
+    "Thể tấm Odland (lamellar granules)",
+    "Phức hợp ribosome liên kết màng",
+    "Thể tiêu bào lysosome thứ cấp"
+   ],
+   "a": 1,
+   "e": "Thể tấm Odland (lamellar granules) xuất hiện ở lớp gai nông và lớp hạt, chứa các lipid phân cực (glucosylceramide, sphingomyelin, cholesterol tự do) cùng các enzyme thủy phân lipid. Chúng bài xuất chất chứa vào khoang gian bào qua cơ chế xuất bào, biến đổi thành các phiến lipid gian bào kỵ nước ngăn ngừa mất nước qua biểu bì."
+  },
+  {
+   "q": "Khiếm khuyết phân tử ở protein claudin-1 (mã hóa bởi gen CLDN1) của liên kết vòng bịt (tight junctions) gây ra hội chứng di truyền nào sau đây ở trẻ sơ sinh?",
+   "o": [
+    "Hội chứng tróc da toàn thể type B",
+    "Bệnh tiêu thượng bì bóng nước simplex",
+    "Hội chứng vảy cá sơ sinh kèm viêm xơ đường mật",
+    "Bệnh dày móng bẩm sinh kèm u nang nhờn"
+   ],
+   "a": 2,
+   "e": "Hội chứng NISCH (neonatal ichthyosis-sclerosing cholangitis syndrome) do đột biến gen CLDN1 mã hóa claudin-1, thành phần cốt lõi của liên kết vòng bịt (tight junction). Khiếm khuyết này phá vỡ tính thấm chọn lọc ở cả hàng rào biểu mô thượng bì và đường mật, gây vảy cá sơ sinh kết hợp viêm xơ chai đường mật tiến triển và rụng tóc."
+  }
+ ],
+ "imgq": [],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

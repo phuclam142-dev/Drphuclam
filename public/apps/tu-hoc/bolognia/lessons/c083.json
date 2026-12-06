@@ -1,0 +1,318 @@
+{
+ "ch": 83,
+ "section": 12,
+ "title_vi": "Động vật nguyên sinh và giun sán",
+ "title_en": "Protozoa and Worms",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân loại các thể lâm sàng chính của bệnh Leishmania (thể da, niêm mạc, lan tỏa và nội tạng/kala-azar) cùng phương pháp chẩn đoán và điều trị.",
+  "Mô tả bệnh sinh, véc-tơ truyền bệnh và biểu hiện ngoài da của bệnh Chagas (dấu hiệu Romaña) và bệnh buồn ngủ châu Phi (African trypanosomiasis).",
+  "Nhận biết và chẩn đoán tổn thương ấu trùng di chuyển ở da (cutaneous larva migrans - CLM) và phân biệt với ấu trùng di chuyển nhanh của giun lươn (larva currens).",
+  "Nắm vững các biểu hiện da, tổn thương mắt (mù do giun chỉ sông) và thuốc điều trị đặc hiệu trong bệnh Onchocerciasis.",
+  "Trình bày biểu hiện lâm sàng da của bệnh giun chỉ bạch huyết (phù chân voi), bệnh sán máng (viêm da người bơi lội) và ấu trùng sán lợn."
+ ],
+ "read": [
+  {
+   "t": "Bệnh Leishmania và các thể lâm sàng (Leishmaniasis)"
+  },
+  {
+   "t": "Chẩn đoán và điều trị bệnh Leishmania (Diagnosis and management of leishmaniasis)"
+  },
+  {
+   "t": "Bệnh amip ở da và amip tự do Balamuthia (Amebiasis and Balamuthia)"
+  },
+  {
+   "t": "Bệnh Trypanosoma: Chagas và bệnh ngủ (Trypanosomiasis: Chagas and African sleeping sickness)"
+  },
+  {
+   "t": "Ấu trùng di chuyển ở da và giun lươn (Cutaneous larva migrans and strongyloidiasis)"
+  },
+  {
+   "t": "Bệnh giun chỉ Onchocerca volvulus (Onchocerciasis)"
+  },
+  {
+   "t": "Bệnh giun chỉ bạch huyết và bệnh phù chân voi (Lymphatic filariasis and elephantiasis)"
+  },
+  {
+   "t": "Bệnh sán máng và ngứa người bơi lội (Schistosomiasis and swimmer's itch)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Véc-tơ truyền bệnh và dạng hình thái gây nhiễm của đơn bào Leishmania là gì?",
+   "a": "Truyền qua vết đốt của muỗi cát cái (Phlebotomus ở Cựu Thế giới, Lutzomyia ở Tân Thế giới); dạng truyền nhiễm vào người là trùng roi promastigote."
+  },
+  {
+   "q": "Hình thái của đơn bào Leishmania tồn tại trong tế bào đại thực bào của người là gì?",
+   "a": "Dạng không roi amastigote (thể Leishman-Donovan), kích thước 2-4 µm nằm trong không bào thực bào của đại thực bào mô."
+  },
+  {
+   "q": "Thể loét Chiclero (chiclero ulcer) trong bệnh Leishmania da Tân Thế giới hay gặp ở đâu và do loài nào?",
+   "a": "Loét phá hủy sụn vành tai ở những người khai thác nhựa cây chicle tại Trung Mỹ, căn nguyên chủ yếu do Leishmania mexicana."
+  },
+  {
+   "q": "Bệnh Leishmania niêm mạc-da (thể Espundia) ở Nam Mỹ do loài Leishmania nào gây ra và gây hậu quả gì?",
+   "a": "Do phân chi Viannia (đặc biệt là Leishmania braziliensis); gây viêm loét phá hủy nặng nề vách ngăn mũi, vòm miệng, thanh quản và biến dạng mặt."
+  },
+  {
+   "q": "Bệnh Leishmania da sau sốt đen (post-kala-azar dermal leishmaniasis - PKDL) có biểu hiện đặc trưng gì?",
+   "a": "Xuất hiện các dát giảm sắc tố tiến triển thành các sẩn cục thâm nhiễm ở mặt và thân mình sau khi điều trị khỏi hoặc mắc sốt đen (visceral leishmaniasis)."
+  },
+  {
+   "q": "Dấu hiệu Romaña trong bệnh Chagas (nhiễm Trypanosoma cruzi) biểu hiện như thế nào?",
+   "a": "Phù nề quanh mắt và mi mắt một bên không đau, kèm viêm kết mạc và hạch trước tai to khi phân bọ xít triatomine xâm nhập qua kết mạc mắt."
+  },
+  {
+   "q": "Tác nhân phổ biến nhất gây hội chứng ấu trùng di chuyển ở da (cutaneous larva migrans - CLM) là gì?",
+   "a": "Ấu trùng giun móc của chó mèo (Ancylostoma braziliense hoặc Ancylostoma caninum) xâm nhập qua da khi tiếp xúc với cát/đất nhiễm bẩn."
+  },
+  {
+   "q": "Tốc độ di chuyển của đường hầm ngoằn ngoèo trong CLM khác như thế nào so với ấu trùng giun lươn di chuyển (larva currens)?",
+   "a": "Ấu trùng giun móc (CLM) bò chậm khoảng 1-2 cm mỗi ngày; trong khi ấu trùng giun lươn (larva currens) bò cực nhanh từ 5-10 cm mỗi giờ."
+  },
+  {
+   "q": "Phác đồ điều trị đầu tay cho hội chứng ấu trùng di chuyển ở da (CLM) là gì?",
+   "a": "Ivermectin uống liều duy nhất 200 µg/kg hoặc Albendazole uống 400 mg/ngày trong 3-7 ngày liên tục."
+  },
+  {
+   "q": "Bệnh mù sông (river blindness) trong nhiễm Onchocerca volvulus lây truyền qua véc-tơ nào?",
+   "a": "Ruồi đen thuộc chi Simulium (blackfly) sinh sống và sinh sản dọc theo các dòng sông suối chảy xiết."
+  },
+  {
+   "q": "Dấu hiệu da 'vỏ báo' (leopard skin) trong bệnh Onchocerciasis mạn tính có đặc điểm gì?",
+   "a": "Các dát giảm sắc tố loang lổ xen kẽ các chấm tăng sắc tố còn sót lại quanh lỗ nang lông ở vùng cẳng chân trước (pretibial areas)."
+  },
+  {
+   "q": "Hiện tượng ngứa người bơi lội (swimmer's itch hay cercarial dermatitis) do căn nguyên nào gây ra?",
+   "a": "Do ấu trùng đuôi (cercariae) của các loài sán máng ký sinh ở chim và vịt hoang dã xâm nhập vào da người tắm ở hồ nước ngọt."
+  },
+  {
+   "q": "Nhóm thuốc cổ điển có chứa antimon hóa trị năm dùng trong điều trị Leishmania toàn thân gồm những thuốc nào?",
+   "a": "Sodium stibogluconate (Pentostam) và Meglumine antimoniate (Glucantime)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một du khách trở về từ vùng Trung Đông có vết loét đơn độc bờ nổi gồ như miệng núi lửa ở cẳng tay kéo dài 3 tháng không lành. Sinh thiết bờ vết loét tìm thấy amastigote nội bào. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Bệnh Leishmania thể da Cựu Thế giới",
+    "Loét do trực khuẩn Mycobacterium mạn",
+    "U nấm sâu Sporothrix schenckii cổ điển",
+    "Nhiễm khuẩn hoại thư Ecthyma gangrenosum"
+   ],
+   "a": 0,
+   "e": "Bệnh Leishmania thể da Cựu Thế giới (Old World cutaneous leishmaniasis do L. major hoặc L. tropica) gây nốt sẩn loét dạng miệng núi lửa ở vùng da hở, sinh thiết thấy các thể amastigote nằm trong đại thực bào mô."
+  },
+  {
+   "q": "Bệnh nhân làm nghề khai hoang tại rừng nhiệt đới Peru có vết loét sâu phá hủy sụn vách ngăn mũi và vòm miệng gây khàn tiếng và tắc mũi nặng. Chẩn đoán bệnh lý nào?",
+   "o": [
+    "Bệnh hủi thể u thâm nhiễm nặng",
+    "Leishmania niêm mạc-da (Espundia)",
+    "U hạt Wegener thể viêm mạch hoại tử",
+    "Ung thư biểu mô vảy vòm mũi xoang"
+   ],
+   "a": 1,
+   "e": "Bệnh Leishmania thể niêm mạc da (mucocutaneous leishmaniasis hay Espundia) đặc hữu ở rừng rậm Nam Mỹ (do Leishmania braziliensis) gây tổn thương phá hủy tiến triển sụn mũi, môi và niêm mạc hầu họng."
+  },
+  {
+   "q": "Một đứa trẻ ở vùng nông thôn Nam Mỹ xuất hiện sưng phù nề mi mắt và quanh mắt một bên không đau, kèm viêm kết mạc và hạch trước tai to. Dấu hiệu Romaña này chỉ điểm bệnh lý nào?",
+   "o": [
+    "Bệnh trùng roi trichomoniasis cấp",
+    "Bệnh do vi nấm Histoplasma capsulatum",
+    "Bệnh Chagas do Trypanosoma cruzi",
+    "Nhiễm Toxoplasma thể hạch mắt bẩm sinh"
+   ],
+   "a": 2,
+   "e": "Dấu hiệu Romaña (phù mi mắt và quanh mắt một bên không đau) xuất hiện khi phân bọ xít hút máu triatomine mang Trypanosoma cruzi nhiễm vào màng kết mạc mắt trong bệnh Chagas cấp tính."
+  },
+  {
+   "q": "Bệnh nhân đi nghỉ mát ở bãi biển nhiệt đới về thấy ở mu bàn chân xuất hiện đường gồ màu đỏ hình ngoằn ngoèo, ngứa dữ dội và dài thêm khoảng 1-2 cm mỗi ngày. Thuốc điều trị tối ưu nhất là gì?",
+   "o": [
+    "Metronidazole uống trong 7 ngày",
+    "Fluconazole liều duy nhất mỗi tuần",
+    "Permethrin kem 5% bôi toàn thân",
+    "Ivermectin uống một liều duy nhất"
+   ],
+   "a": 3,
+   "e": "Hội chứng ấu trùng di chuyển ở da (CLM do Ancylostoma braziliense) điều trị hiệu quả nhất bằng Ivermectin uống liều duy nhất (200 µg/kg) hoặc Albendazole uống trong 3-7 ngày."
+  },
+  {
+   "q": "Đặc điểm nào sau đây giúp phân biệt tổn thương ấu trùng di chuyển của giun lươn (larva currens) với ấu trùng di chuyển ở da do giun móc chó mèo (CLM)?",
+   "o": [
+    "Tốc độ di chuyển rất nhanh từ 5-10 cm mỗi giờ",
+    "Đường hầm mụn nước đóng vảy tiết dày màu vàng",
+    "Thương tổn chỉ xuất hiện chọn lọc ở lòng bàn chân",
+    "Không bao giờ kèm theo cảm giác ngứa ngáy khó chịu"
+   ],
+   "a": 0,
+   "e": "Larva currens do ấu trùng Strongyloides stercoralis di chuyển cực kỳ nhanh với tốc độ 5-10 cm/giờ (thường ở vùng mông, đùi hoặc quanh hậu môn), nhanh hơn rất nhiều so với CLM (1-2 cm/ngày)."
+  },
+  {
+   "q": "Biểu hiện ngoài da 'da thằn lằn' (lizard skin hay lichen hóa dày sừng kèm ngứa dữ dội) và 'da báo' (leopard skin) là dấu hiệu kinh điển của bệnh ký sinh trùng nào?",
+   "o": [
+    "Bệnh sán máng đường niệu mạn tính",
+    "Bệnh giun chỉ Onchocerca volvulus",
+    "Bệnh giun xoắn Trichinella xoắn ốc",
+    "Bệnh sán dây echinococcus nang gan"
+   ],
+   "a": 1,
+   "e": "Bệnh Onchocerciasis mạn tính đặc trưng bởi phản ứng viêm xơ dày da liken hóa ngứa dữ dội ('da thằn lằn') và hiện tượng giảm sắc tố loang lổ xen kẽ chấm sắc tố quanh nang lông cẳng chân ('da báo')."
+  },
+  {
+   "q": "Một người đàn ông tắm tại hồ nước ngọt ở Bắc Mỹ, vài giờ sau ở vùng da ngập nước xuất hiện hàng loạt sẩn phù màu đỏ sẫm ngứa dữ dội, còn vùng da mặc đồ bơi được che chắn thì ít bị. Chẩn đoán là gì?",
+   "o": [
+    "Viêm nang lông do Pseudomonas",
+    "Ấu trùng giun lươn bơi qua da",
+    "Ngứa người bơi lội (Swimmer's itch)",
+    "Bệnh giun chỉ bạch huyết cấp tính"
+   ],
+   "a": 2,
+   "e": "Ngứa người bơi lội (swimmer's itch hay cercarial dermatitis) do ấu trùng đuôi của sán máng chim xâm nhập da người tắm hồ nước ngọt, gây phản ứng dị ứng sẩn đỏ ngứa dữ dội ở vùng da hở tiếp xúc với nước."
+  },
+  {
+   "q": "Ấu trùng giun chỉ Loa loa di chuyển dưới kết mạc mắt hoặc gây ra các khối sưng phù nề thoáng qua không đau ở mô dưới da được gọi là tổn thương gì?",
+   "o": [
+    "Sưng phù Calabar (Calabar swellings)",
+    "Khối u hạt do giun Onchocerca",
+    "Nang sán bã đậu dưới da mô mềm",
+    "Phù chân voi mạch bạch huyết sâu"
+   ],
+   "a": 0,
+   "e": "Bệnh do giun chỉ Loa loa (loiasis) lây qua ruồi Chrysops, đặc trưng bởi giun trưởng thành bò dưới kết mạc nhãn cầu và các khối phù nề mạch bạch huyết dị ứng tái phát thoáng qua ở chi gọi là phù Calabar."
+  },
+  {
+   "q": "Chẩn đoán xác định bệnh Leishmania trên phết lam áp hoặc nhuộm Giemsa bệnh phẩm sinh thiết da dựa vào hình ảnh nào?",
+   "o": [
+    "Trùng roi promastigote chuyển động nhanh ngoài tế bào",
+    "Các amastigote hình tròn bầu dục có nhân và kinetoplast trong đại thực bào",
+    "Các ấu trùng giun chỉ có bao bọc lượn sóng trong lòng mạch",
+    "Bào nang đơn bào chứa nhiều thoái trùng hình lưỡi liềm"
+   ],
+   "a": 1,
+   "e": "Hình ảnh chẩn đoán bệnh Leishmania là các amastigote (kích thước 2-4 µm, có nhân tròn và thể động kinetoplast hình que nhỏ vuông góc) nằm bên trong tế bào chất của đại thực bào."
+  },
+  {
+   "q": "Thuốc kháng sinh nhóm aminoglycoside dạng uống hoặc bôi nào đã được chứng minh hiệu quả điều trị bệnh Leishmania thể da tại chỗ?",
+   "o": [
+    "Gentamicin bôi mỡ nồng độ cao",
+    "Neomycin sulfat phối hợp kẽm",
+    "Streptomycin tiêm bắp hàng ngày",
+    "Paromomycin mỡ phối hợp tá dược"
+   ],
+   "a": 3,
+   "e": "Paromomycin (aminosidine) dạng thuốc mỡ bôi tại chỗ kết hợp với tá dược methylbenzethonium chloride là một liệu pháp điều trị tại chỗ đã được chứng minh hiệu quả đối với Leishmania thể da."
+  },
+  {
+   "q": "Hội chứng phù chân voi (elephantiasis) trong bệnh giun chỉ bạch huyết mạn tính chủ yếu là hậu quả của tình trạng bệnh lý nào?",
+   "o": [
+    "Viêm tắc và xơ hóa mạn tính mạch bạch huyết",
+    "Huyết khối tĩnh mạch sâu chi dưới tái phát",
+    "Thiếu hụt protein huyết tương kéo dài do suy gan",
+    "Lắng đọng phức hợp miễn dịch màng đáy mao mạch"
+   ],
+   "a": 0,
+   "e": "Phù chân voi trong bệnh giun chỉ (do Wuchereria bancrofti hoặc Brugia malayi) là kết quả của phản ứng viêm mạn tính và xơ hóa tắc nghẽn hệ thống mạch bạch huyết do xác giun chỉ trưởng thành."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "83.5",
+   "img": "c083/83.5.jpg",
+   "kind": "lamsang",
+   "q": "Vết loét sâu mạn tính bờ gồ cao như miệng núi lửa xuất hiện ở cẳng chân của công nhân nông nghiệp vùng nhiệt đới gợi ý bệnh lý nào?",
+   "o": [
+    "Bệnh Leishmania da thể loét",
+    "Loét tĩnh mạch ứ trệ chi dưới",
+    "Viêm mủ da hoại thư mạn tính",
+    "Ung thư biểu mô tế bào đáy loét"
+   ],
+   "a": 0,
+   "e": "Thể loét của bệnh Leishmania da biểu hiện bằng tổn thương loét tiến triển chậm, bờ nổi gờ sắc nét dạng miệng núi lửa, đáy có tổ chức hạt rớm dịch xuất hiện ở các vị trí da hở phơi nhiễm.",
+   "cap": "Thể loét của bệnh leishmania da. Nhiều vết loét ở chi dưới ở một công nhân nông nghiệp.",
+   "cap_en": "Fig. 83.5 Cutaneous leishmaniasis. Multiple lower extremity ulcers in a rural worker."
+  },
+  {
+   "id": "83.11",
+   "img": "c083/83.11.jpg",
+   "kind": "giaiphaubenh",
+   "q": "Tiêu bản mô bệnh học trung bì phát hiện nhiều đại thực bào chứa đầy các thể vi sinh vật nhỏ hình bầu dục có nhân và kinetoplast (thể amastigote). Chẩn đoán bệnh gì?",
+   "o": [
+    "Bệnh nấm Histoplasma capsulatum",
+    "Bệnh Leishmania (thể amastigote)",
+    "Nhiễm Toxoplasma gondii mô mềm",
+    "Nhiễm Penicillium marneffei da"
+   ],
+   "a": 1,
+   "e": "Hình ảnh mô bệnh học các đại thực bào bị ký sinh chứa đầy các thể amastigote (kích thước 2-4 µm có cấu trúc nhân và kinetoplast đặc trưng) trong bào tương là tiêu chuẩn xác định bệnh Leishmania.",
+   "cap": "Mô bệnh học của bệnh leishmania. Các đại thực bào bị ký sinh có chứa các thể amastigote được nhìn thấy trong lớp trung bì.",
+   "cap_en": "Fig. 83.11 Histopathology of leishmaniasis. Macrophages containing amastigotes in the dermis."
+  },
+  {
+   "id": "83.13",
+   "img": "c083/83.13.jpg",
+   "kind": "lamsang",
+   "q": "Mảng thâm nhiễm dày cứng mạn tính tiến triển phá hủy một phần lớn cấu trúc mũi và vùng giữa mặt do amip sống tự do nào gây ra?",
+   "o": [
+    "Entamoeba histolytica",
+    "Balamuthia mandrillaris",
+    "Acanthamoeba castellanii",
+    "Naegleria fowleri não"
+   ],
+   "a": 1,
+   "e": "Balamuthia mandrillaris là amip sống tự do gây viêm não hạt và mảng thâm nhiễm hạt mạn tính ở da vùng giữa mặt (đặc biệt là tháp mũi) trước khi xâm lấn hệ thần kinh trung ương.",
+   "cap": "Nhiễm Balamuthia mandrillaris. Mảng thâm nhiễm dày cứng trên mũi.",
+   "cap_en": "Fig. 83.13 Balamuthia mandrillaris infection. Indurated plaque on the nose."
+  },
+  {
+   "id": "83.16",
+   "img": "c083/83.16.jpg",
+   "kind": "lamsang",
+   "q": "Trẻ nhỏ ở Nam Mỹ xuất hiện phù nề quanh mắt và mi mắt một bên không đau (dấu hiệu Romaña) là dấu hiệu kinh điển của bệnh nào?",
+   "o": [
+    "Bệnh ngủ châu Phi thể cấp",
+    "Bệnh Leishmania thể niêm mạc",
+    "Bệnh Chagas (Trypanosoma cruzi)",
+    "Hội chứng ấu trùng di chuyển nội tạng"
+   ],
+   "a": 2,
+   "e": "Dấu hiệu Romaña (phù nề quanh ổ mắt và mi mắt một bên) xuất hiện khi phân bọ xít truyền Trypanosoma cruzi xâm nhập qua niêm mạc kết mạc trong bệnh Chagas cấp tính.",
+   "cap": "Bệnh Chagas. Trẻ nhỏ với phù nề quanh mắt một bên đặc trưng của bệnh này (dấu hiệu Romaña) khi màng kết mạc là ngõ vào.",
+   "cap_en": "Fig. 83.16 Chagas disease. Unilateral periorbital edema (Romaña sign)."
+  },
+  {
+   "id": "83.22",
+   "img": "c083/83.22.jpg",
+   "kind": "lamsang",
+   "q": "Đường gồ màu hồng đỏ ngoằn ngoèo ngoằn ngoèo dạng đường hầm kèm ngứa dữ dội ở mu bàn chân bệnh nhân sau khi đi bộ trên cát bãi biển nhiệt đới là tổn thương của bệnh gì?",
+   "o": [
+    "Bệnh ghẻ rãnh ghẻ kẽ ngón chân",
+    "Viêm mạch dạng đường bò nông ngón",
+    "Bệnh nấm da chân Tinea pedis sẩn",
+    "Ấu trùng di chuyển ở da (CLM)"
+   ],
+   "a": 3,
+   "e": "Hội chứng ấu trùng di chuyển ở da (cutaneous larva migrans - CLM do Ancylostoma braziliense) biểu hiện bằng các đường sẩn hồng ban ngoằn ngoèo dạng đường hầm (serpiginous tracks) tiến triển chậm vài cm mỗi ngày.",
+   "cap": "Ấu trùng di chuyển ở da. Lưu ý các đường gồ hồng ban ngoằn ngoèo đặc trưng trên mặt ngoài bàn chân.",
+   "cap_en": "Fig. 83.22 Cutaneous larva migrans. Serpiginous erythematous tracks on lateral foot."
+  },
+  {
+   "id": "83.37",
+   "img": "c083/83.37.jpg",
+   "kind": "lamsang",
+   "q": "Nhiều sẩn phù màu đỏ sẫm ngứa dữ dội ở bàn chân và cẳng chân xuất hiện sau khi lội nước hồ nước ngọt như hình phản ánh tình trạng nào?",
+   "o": [
+    "Ngứa người bơi lội (Swimmer's itch)",
+    "Viêm da do ấu trùng sán lá gan",
+    "Viêm da tiếp xúc kích ứng tảo biển",
+    "Ấu trùng giun lươn bò da cấp tính"
+   ],
+   "a": 0,
+   "e": "Ngứa người bơi lội (swimmer's itch / cercarial dermatitis) do ấu trùng đuôi cercariae của sán máng gia cầm xâm nhập da người tắm ở hồ nước ngọt gây phản ứng quá mẫn sẩn đỏ phù nề dữ dội.",
+   "cap": "Ngứa người bơi lội. Nhiều sẩn phù màu đỏ sẫm trên bàn chân và cổ chân.",
+   "cap_en": "Fig. 83.37 Swimmer’s itch. Numerous edematous dark red papules on feet and ankles."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

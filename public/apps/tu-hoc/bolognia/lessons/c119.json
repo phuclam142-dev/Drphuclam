@@ -1,0 +1,308 @@
+{
+ "ch": 119,
+ "section": 18,
+ "title_vi": "U lympho tế bào B ở da",
+ "title_en": "B-Cell Lymphomas of the Skin",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt được ba thể chính của u lympho tế bào B nguyên phát ở da (PCFCL, PCMZL, PCDLBCL loại ở chân) về lâm sàng và tiên lượng.",
+  "Trình bày được đặc điểm mô học và các dấu ấn hóa mô miễn dịch đặc trưng (bcl-2, bcl-6, MUM-1, FOXP1) phân biệt PCFCL với PCDLBCL loại ở chân.",
+  "Nêu được vai trò căn nguyên của vi khuẩn Borrelia burgdorferi trong u lympho tế bào B vùng rìa ở da (PCMZL) và chỉ định kháng sinh.",
+  "Trình bày được quy trình phân giai đoạn bằng PET-CT và sinh thiết tủy xương để phân biệt tổn thương nguyên phát tại da với di căn từ hạch.",
+  "Nhận diện các thể u lympho tế bào B đặc biệt ở da gồm u lympho tế bào B lớn trong lòng mạch (IVLBCL) và bạch cầu cấp nguyên bào B."
+ ],
+ "read": [
+  {
+   "t": "Phân loại WHO-EORTC các u lympho tế bào B ở da (WHO-EORTC classification)"
+  },
+  {
+   "t": "U lympho trung tâm nang ở da (Cutaneous follicle center lymphoma)"
+  },
+  {
+   "t": "U lympho tế bào B vùng rìa ở da và Borrelia burgdorferi (PCMZL)"
+  },
+  {
+   "t": "U lympho tế bào B lớn lan tỏa ở da, loại ở chân (PCDLBCL, leg type)"
+  },
+  {
+   "t": "U lympho tế bào B lớn lan tỏa trong lòng mạch (IVLBCL)"
+  },
+  {
+   "t": "U lympho và bạch cầu cấp nguyên bào lympho B tiền thân (Precursor B-ALL/LBL)"
+  },
+  {
+   "t": "Các rối loạn tăng sinh tương bào và đa u tủy xương (Plasma cell dyscrasias)"
+  },
+  {
+   "t": "Chẩn đoán phân biệt mô bệnh học và hóa mô miễn dịch (Differential diagnosis)"
+  },
+  {
+   "t": "Đánh giá toàn thân, phân chia giai đoạn và tiên lượng (Staging and prognosis)"
+  },
+  {
+   "t": "Chiến lược điều trị: xạ trị khu trú, kháng thể đơn dòng và phác đồ R-CHOP (Treatment)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Ba thể chính của u lympho tế bào B nguyên phát ở da theo phân loại của WHO-EORTC là gì?",
+   "a": "Gồm u lympho trung tâm nang ở da (PCFCL), u lympho tế bào B vùng rìa ở da (PCMZL) và u lympho tế bào B lớn lan tỏa ở da loại ở chân (PCDLBCL, leg type)."
+  },
+  {
+   "q": "Tiên lượng sống còn 5 năm của hai thể u lympho tế bào B diễn tiến âm thầm (PCFCL và PCMZL) là bao nhiêu?",
+   "a": "Cả hai thể đều có tiên lượng xuất sắc với tỷ lệ sống thêm sau 5 năm vượt quá 95% và hiếm khi lan tràn ra các hạch hoặc tạng toàn thân."
+  },
+  {
+   "q": "Hội chứng Crosti trong u lympho trung tâm nang ở da (PCFCL) có đặc điểm lâm sàng như thế nào?",
+   "a": "Các dát đỏ, sẩn mảng hoặc khối u đỏ tập trung thành cụm ở vùng lưng của người trưởng thành, có thể kèm các sẩn vệ tinh xung quanh."
+  },
+  {
+   "q": "Dấu ấn hóa mô miễn dịch nào giúp phân biệt PCFCL nguyên phát ở da với u lympho thể nang ở hạch di căn da?",
+   "a": "PCFCL nguyên phát ở da thường âm tính hoặc chỉ dương tính yếu với bcl-2 và không mang chuyển đoạn t(14;18), trong khi thể ở hạch dương tính mạnh với bcl-2."
+  },
+  {
+   "q": "Tác nhân nhiễm trùng nào liên quan đến u lympho tế bào B vùng rìa ở da (PCMZL) tại khu vực châu Âu?",
+   "a": "Nhiễm khuẩn xoắn khuẩn Borrelia burgdorferi qua vết ve đốt, việc điều trị kháng sinh (doxycycline hoặc ceftriaxone) có thể giúp tổn thương thoái lui hoàn toàn."
+  },
+  {
+   "q": "Đặc điểm dịch tễ và vị trí tổn thương kinh điển của u lympho tế bào B lớn lan tỏa ở da loại ở chân là gì?",
+   "a": "Thường gặp ở phụ nữ cao tuổi (trên 70 tuổi) với các khối u màu đỏ tím tiến triển nhanh, dễ loét định khu ở một hoặc hai cẳng chân."
+  },
+  {
+   "q": "Dấu ấn hóa mô miễn dịch mấu chốt nào đặc trưng cho u lympho tế bào B lớn lan tỏa ở da loại ở chân?",
+   "a": "Tế bào u biểu hiện dương tính mạnh lan tỏa với bcl-2, MUM-1/IRF4 và FOXP1, nhưng thường âm tính hoàn toàn với kháng nguyên CD10."
+  },
+  {
+   "q": "Đặc điểm giải phẫu bệnh độc đáo của u lympho tế bào B lớn lan tỏa trong lòng mạch (IVLBCL) là gì?",
+   "a": "Các tế bào lympho B ác tính kích thước lớn chỉ tăng sinh khu trú bên trong lòng các mao mạch và tiểu tĩnh mạch mà không xâm lấn ra mô đệm."
+  },
+  {
+   "q": "Sự khác biệt về biểu hiện lâm sàng giữa thể phương Tây và thể châu Á của u lympho trong lòng mạch (IVLBCL) là gì?",
+   "a": "Thể phương Tây chủ yếu biểu hiện tổn thương da và triệu chứng thần kinh, trong khi thể châu Á hay gặp hội chứng thực bào tế bào máu và suy tủy."
+  },
+  {
+   "q": "Dấu ấn hóa mô miễn dịch đặc trưng để xác định u lympho nguyên bào lympho B tiền thân (B-ALL/LBL) là gì?",
+   "a": "Dương tính với kháng nguyên nhân TdT (terminal deoxynucleotidyl transferase), CD19 và CD10, trong khi CD20 thường chỉ biểu hiện biến đổi hoặc âm tính."
+  },
+  {
+   "q": "Tại sao việc chụp PET-CT và sinh thiết tủy xương là bắt buộc trong tiếp cận u lympho tế bào B ở da?",
+   "a": "Để phân định chính xác tổn thương là u lympho nguyên phát tại da hay chỉ là biểu hiện thâm nhiễm da thứ phát của một u lympho hạch hệ thống."
+  },
+  {
+   "q": "Phương pháp điều trị bước đầu tối ưu cho u lympho trung tâm nang (PCFCL) hoặc vùng rìa (PCMZL) tổn thương đơn độc là gì?",
+   "a": "Xạ trị khu trú bằng chùm tia điện tử (liều 24-30 Gy) hoặc phẫu thuật cắt bỏ tổn thương trọn vẹn, cho tỷ lệ đáp ứng hoàn toàn gần như tuyệt đối."
+  },
+  {
+   "q": "Phác đồ điều trị toàn thân chuẩn cho u lympho tế bào B lớn lan tỏa ở da loại ở chân (leg type) là gì?",
+   "a": "Phác đồ đa hóa trị kết hợp kháng thể đơn dòng R-CHOP (Rituximab phối hợp Cyclophosphamide, Doxorubicin, Vincristine và Prednisone) kèm xạ trị bổ trợ."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh nhân nam 55 tuổi có khối u màu đỏ tím chắc đơn độc ở vùng lưng tiến triển chậm 1 năm. Sinh thiết cho thấy u lympho trung tâm nang ở da (PCFCL). Kết quả nhuộm hóa mô miễn dịch nào sau đây ủng hộ tổn thương nguyên phát tại da hơn là từ hạch di căn tới?",
+   "o": [
+    "Protein bcl-2 âm tính hoặc biểu hiện yếu",
+    "Protein bcl-6 âm tính hoàn toàn trong u",
+    "Kháng nguyên CD20 âm tính trên tế bào u",
+    "Kháng thể kháng MUM-1 dương tính mạnh lan tỏa"
+   ],
+   "a": 0,
+   "e": "PCFCL nguyên phát ở da thường âm tính hoặc chỉ dương tính yếu với bcl-2 và thiếu chuyển đoạn t(14;18), trong khi u lympho thể nang ở hạch di căn da hầu như luôn dương tính mạnh với bcl-2."
+  },
+  {
+   "q": "Một bệnh nhân ở vùng dịch tễ Trung Âu được chẩn đoán u lympho tế bào B vùng rìa ở da (PCMZL). Tác nhân vi sinh vật nào cần được tầm soát và điều trị thử nghiệm bằng kháng sinh đường uống?",
+   "o": [
+    "Vi khuẩn xoắn Helicobacter pylori dạ dày",
+    "Vi khuẩn lao không điển hình Mycobacterium",
+    "Xoắn khuẩn giang mai Treponema pallidum",
+    "Vi khuẩn xoắn Borrelia burgdorferi lây qua ve"
+   ],
+   "a": 3,
+   "e": "Tại châu Âu, một tỷ lệ đáng kể các ca PCMZL có liên quan đến nhiễm khuẩn Borrelia burgdorferi, và các tổn thương da có thể đáp ứng thoái lui hoàn toàn sau điều trị với kháng sinh như doxycycline."
+  },
+  {
+   "q": "Bệnh nhân nữ 78 tuổi xuất hiện nhiều khối u màu đỏ tím tiến triển nhanh, dễ loét ở cẳng chân trái. Sinh thiết và hóa mô miễn dịch cho thấy thâm nhiễm tế bào lớn dương tính mạnh với bcl-2 và MUM-1. Tiên lượng sống thêm 5 năm của bệnh lý này là khoảng bao nhiêu?",
+   "o": [
+    "Tiên lượng rất tốt trên 95%",
+    "Tiên lượng cực kỳ xấu dưới 10%",
+    "Tiên lượng trung bình khoảng 50%",
+    "Tiên lượng tuyệt đối đạt 100%"
+   ],
+   "a": 2,
+   "e": "U lympho tế bào B lớn lan tỏa ở da, loại ở chân (PCDLBCL, leg type) là u lympho trung gian/ác tính cao với tỷ lệ sống sót sau 5 năm chỉ vào khoảng 50%, đòi hỏi điều trị hóa trị toàn thân tích cực."
+  },
+  {
+   "q": "Cặp dấu ấn hóa mô miễn dịch nào sau đây biểu hiện dương tính mạnh lan tỏa ở hầu hết các trường hợp u lympho tế bào B lớn lan tỏa ở da loại ở chân, giúp phân biệt với PCFCL?",
+   "o": [
+    "Dấu ấn CD10 kết hợp với CD3",
+    "Dấu ấn bcl-2 kết hợp với MUM-1",
+    "Dấu ấn Cyclin D1 kết hợp CD5",
+    "Dấu ấn TdT kết hợp với CD34"
+   ],
+   "a": 1,
+   "e": "PCDLBCL loại ở chân đặc trưng bởi sự đồng biểu hiện mạnh của bcl-2, MUM-1 (IRF4) và FOXP1, trong khi PCFCL thường âm tính với bcl-2 và MUM-1."
+  },
+  {
+   "q": "Bệnh nhân nam 68 tuổi nhập viện vì sốt kéo dài, lú lẫn, yếu nửa người và xuất hiện các mảng dát đỏ tím dạng mạng nhện ở hai đùi. Sinh thiết da thấy tế bào B ác tính lớn chỉ nằm trong lòng mao mạch. Bệnh lý này là gì?",
+   "o": [
+    "Viêm đa mạch vi thể tiến triển cấp",
+    "Viêm mao mạch dị ứng Henoch-Schonlein",
+    "Hội chứng kháng phospholipid thứ phát",
+    "U lympho tế bào B lớn lan tỏa trong lòng mạch"
+   ],
+   "a": 3,
+   "e": "U lympho tế bào B lớn lan tỏa trong lòng mạch (IVLBCL) đặc trưng bởi sự tăng sinh của các tế bào B ác tính bị giam giữ bên trong lòng mạch máu, biểu hiện lâm sàng bằng tổn thương da và triệu chứng thần kinh."
+  },
+  {
+   "q": "Dấu ấn hóa mô miễn dịch nào sau đây là đặc hiệu nhất để khẳng định bản chất nguyên bào chưa trưởng thành trong u lympho/bạch cầu cấp nguyên bào lympho B tiền thân (precursor B-ALL/LBL)?",
+   "o": [
+    "Enzym TdT (terminal transferase)",
+    "Kháng thể bề mặt CD20 trưởng thành",
+    "Kháng nguyên chuỗi nhẹ globulin miễn dịch",
+    "Kháng thể kháng men Myeloperoxidase"
+   ],
+   "a": 0,
+   "e": "Enzym TdT (terminal deoxynucleotidyl transferase) là dấu ấn trong nhân tế bào đặc hiệu cho các nguyên bào lympho chưa trưởng thành (lymphoblasts), dương tính ở cả B-ALL và T-ALL."
+  },
+  {
+   "q": "Phác đồ điều trị toàn thân chuẩn được khuyến cáo hàng đầu cho bệnh nhân mắc u lympho tế bào B lớn lan tỏa ở da loại ở chân là gì?",
+   "o": [
+    "Kháng sinh Doxycycline uống kéo dài 3 tuần",
+    "Phác đồ hóa miễn dịch R-CHOP toàn thân",
+    "Interferon-alpha tiêm nội tổn thương",
+    "Quang hóa trị liệu bằng PUVA đơn thuần"
+   ],
+   "a": 1,
+   "e": "PCDLBCL loại ở chân là một thể u lympho ác tính diễn tiến nhanh, phác đồ điều trị chuẩn là hóa miễn dịch toàn thân R-CHOP (Rituximab phối hợp Cyclophosphamide, Doxorubicin, Vincristine, Prednisone)."
+  },
+  {
+   "q": "Trong u lympho tế bào B vùng rìa ở da (PCMZL), thành phần tế bào nào thường phân bố ở vùng rìa ngoài của các ổ thâm nhiễm và cho thấy hiện tượng hạn chế chuỗi nhẹ globulin miễn dịch?",
+   "o": [
+    "Các tế bào lympho T độc CD8",
+    "Các đại thực bào chứa sắc tố",
+    "Các tương bào (plasma cells)",
+    "Các tế bào lưới tua nang lông"
+   ],
+   "a": 2,
+   "e": "Trong PCMZL, quần thể tương bào thường tập trung ở ngoại vi của các đám thâm nhiễm hoặc dưới biểu bì, biểu hiện hiện tượng đơn dòng với sự hạn chế chuỗi nhẹ kappa hoặc lambda."
+  },
+  {
+   "q": "Phương pháp điều trị bước đầu được ưu tiên lựa chọn cho bệnh nhân có một tổn thương u lympho trung tâm nang ở da (PCFCL) đơn độc kích thước 2 cm ở da đầu là gì?",
+   "o": [
+    "Xạ trị khu trú bằng chùm tia điện tử",
+    "Hóa trị truyền tĩnh mạch phác đồ CHOP",
+    "Ghép tế bào gốc tủy xương tự thân",
+    "Dùng thuốc kháng sinh phổ rộng kéo dài"
+   ],
+   "a": 0,
+   "e": "PCFCL đơn độc có độ ác tính thấp và cực kỳ nhạy cảm với phóng xạ; xạ trị khu trú (24-30 Gy) là biện pháp điều trị chuẩn hàng đầu mang lại tỷ lệ lui bệnh hoàn toàn rất cao."
+  },
+  {
+   "q": "Đặc điểm lâm sàng nào sau đây thường gặp trong u lympho tế bào B lớn lan tỏa trong lòng mạch (IVLBCL) thể châu Á, khác biệt so với thể phương Tây?",
+   "o": [
+    "Tổn thương mảng xơ cứng ở đầu chi",
+    "Loét hoại tử sâu các ngón tay và ngón chân",
+    "Rất nhiều sẩn mụn nước ở lòng bàn chân",
+    "Hội chứng thực bào tế bào máu và giảm tế bào máu"
+   ],
+   "a": 3,
+   "e": "Thể châu Á của IVLBCL thường ít có tổn thương da hơn nhưng lại đặc trưng bởi gan lách to, giảm các dòng tế bào máu và hội chứng thực bào máu (hemophagocytic syndrome)."
+  },
+  {
+   "q": "Một xét nghiệm tủy đồ và sinh thiết tủy xương ở bệnh nhân có tổn thương u lympho tế bào B ở da nhằm mục đích chính là gì?",
+   "o": [
+    "Đánh giá trữ lượng sắt dự trữ trong tủy",
+    "Xác định nhóm kháng nguyên bạch cầu HLA",
+    "Loại trừ u lympho hệ thống giai đoạn IV thâm nhiễm da",
+    "Tìm kiếm sự hiện diện của virus Epstein-Barr"
+   ],
+   "a": 2,
+   "e": "U lympho nguyên phát tại da đòi hỏi không có bằng chứng tổn thương hạch hoặc cơ quan nội tạng tại thời điểm chẩn đoán; sinh thiết tủy xương giúp loại trừ bệnh lý u lympho hệ thống di căn da."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "119.1",
+   "img": "c119/119.1.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhân nam có các khối u lớn màu đỏ tím gồ cao loét bề mặt ở vùng lưng và thân mình như trong hình. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "U lympho trung tâm nang ở da (PCFCL)",
+    "Sarcoma Kaposi thể kinh điển ở thân",
+    "Lupus ban đỏ dạng đĩa mạn tính thể phì đại",
+    "Ung thư biểu mô tế bào đáy thể nốt loét"
+   ],
+   "a": 0,
+   "e": "Hình 119.1 minh họa u lympho trung tâm nang ở da (cutaneous follicle center lymphoma) với khối u lớn gồ cao loét ở thân mình. Khối u cấu tạo bởi tế bào tâm mầm gồm centrocytes và centroblasts.",
+   "cap": "Hình 119.1: U lympho trung tâm nang ở da",
+   "cap_en": "Fig. 119.1 Cutaneous follicle center lymphoma. Large ulcerated tumors on the back."
+  },
+  {
+   "id": "119.4",
+   "img": "c119/119.4.jpg",
+   "kind": "chandoan",
+   "q": "Một nốt hình vòm màu đỏ bóng chắc đơn độc xuất hiện ở cánh tay của người trưởng thành như trong hình. Chẩn đoán hướng tới là gì?",
+   "o": [
+    "U xơ da giàu mạch máu ở chi trên",
+    "U lympho tế bào B vùng rìa ở da (PCMZL)",
+    "U mạch máu dạng búi ở người lớn",
+    "U hạt mủ sau chấn thương ngoài da"
+   ],
+   "a": 1,
+   "e": "Hình 119.4 cho thấy u lympho tế bào B vùng rìa ở da (cutaneous marginal zone B-cell lymphoma) biểu hiện dưới dạng nốt hình vòm màu đỏ hồng bề mặt nhẵn bóng, diễn tiến âm thầm.",
+   "cap": "Hình 119.4: U lympho tế bào B vùng rìa ở da",
+   "cap_en": "Fig. 119.4 Cutaneous marginal zone B-cell lymphoma. Dome-shaped erythematous nodule with smooth surface."
+  },
+  {
+   "id": "119.6",
+   "img": "c119/119.6.jpg",
+   "kind": "chandoan",
+   "q": "Trẻ nhỏ xuất hiện khối u thâm nhiễm màu đỏ gồ cao phát triển nhanh ở vùng đầu cổ như trong hình. Khối u này là gì?",
+   "o": [
+    "U hạt tế bào toan hóa dạng nốt ở mặt",
+    "U máu trẻ em thể tăng sinh nhanh",
+    "Bạch cầu cấp nguyên bào lympho B tiền thân",
+    "Sarcoma cơ vân thể phôi vùng đầu mặt"
+   ],
+   "a": 2,
+   "e": "Hình 119.6 minh họa u lympho/bạch cầu cấp nguyên bào lympho B tiền thân (precursor B lymphoblastic lymphoma/leukemia) biểu hiện khối u màu đỏ lớn ở vùng đầu mặt trẻ nhỏ, tế bào dương tính với TdT.",
+   "cap": "Hình 119.6: U lympho/bạch cầu cấp nguyên bào lympho B tiền thân",
+   "cap_en": "Fig. 119.6 Precursor B lymphoblastic lymphoma/leukemia. Large erythematous tumor in a young child."
+  },
+  {
+   "id": "119.12",
+   "img": "c119/119.12.jpg",
+   "kind": "gpb",
+   "q": "Hình ảnh mô bệnh học của khối u ở cẳng chân cho thấy các tế bào lympho ác tính kích thước lớn dạng tròn (chủ yếu là immunoblasts) xếp thành mảng lan tỏa. Khối u này là gì?",
+   "o": [
+    "U lympho thể nang hạch độ ác tính thấp",
+    "U lympho tế bào B vùng rìa mạn tính",
+    "Tăng sản lympho phản ứng lành tính ở da",
+    "U lympho tế bào B lớn lan tỏa loại ở chân"
+   ],
+   "a": 3,
+   "e": "Hình 119.12 mô tả mô bệnh học của u lympho tế bào B lớn lan tỏa ở da, loại ở chân (cutaneous diffuse large B-cell lymphoma, leg type) với ưu thế các tế bào lớn hình tròn dạng immunoblast thâm nhiễm lan tỏa.",
+   "cap": "Hình 119.12: U lympho tế bào B lớn lan tỏa ở da, loại ở chân",
+   "cap_en": "Fig. 119.12 Cutaneous diffuse large B-cell lymphoma, leg type. Large cells with a round morphology (mainly immunoblasts) predominate."
+  },
+  {
+   "id": "119.15",
+   "img": "c119/119.15.jpg",
+   "kind": "gpb",
+   "q": "Tiêu bản mô học cho thấy các tế bào lympho B kích thước lớn dị dạng nhân tăng sắc tăng sinh khu trú hoàn toàn bên trong lòng mạch máu trung bì. Chẩn đoán là gì?",
+   "o": [
+    "U mạch máu thể chùm ở lớp trung bì nông",
+    "U lympho tế bào B lớn lan tỏa trong lòng mạch",
+    "Sarcoma nội mô mạch máu độ ác tính cao",
+    "Hiện tượng huyết khối thành mạch do xơ vữa"
+   ],
+   "a": 1,
+   "e": "Hình 119.15 thể hiện u lympho tế bào B lớn lan tỏa trong lòng mạch (cutaneous diffuse intravascular large B-cell lymphoma), các tế bào B lớn ác tính lấp đầy lòng các mao mạch mà không xâm lấn mô đệm.",
+   "cap": "Hình 119.15: U lympho tế bào B lớn lan tỏa trong lòng mạch ở da",
+   "cap_en": "Fig. 119.15 Cutaneous diffuse intravascular large B-cell lymphoma. A Intravascular proliferation of large atypical lymphoid cells."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

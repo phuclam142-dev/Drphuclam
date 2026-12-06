@@ -1,0 +1,262 @@
+{
+ "ch": 65,
+ "section": 10,
+ "title_vi": "Sinh học Tế bào hắc tố",
+ "title_en": "Melanocyte Biology",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Trình bày nguồn gốc từ mào thần kinh, sự di cư và các yếu tố phiên mã chủ chốt (PAX3, SOX10, MITF) của tế bào hắc tố",
+  "Mô tả cấu trúc đơn vị hắc tố thượng bì và 4 giai đoạn phát triển sinh học của melanosome",
+  "Phân biệt con đường sinh tổng hợp, đặc tính hóa học và vai trò sinh học giữa eumelanin và pheomelanin",
+  "Giải thích cơ chế điều hòa sắc tố qua thụ thể melanocortin-1 (MC1R), alpha-MSH và protein truyền tín hiệu agouti (ASIP)",
+  "Nhận biết các hội chứng di truyền suy giảm sắc tố liên quan đến khiếm khuyết melanosome và vận chuyển hạt (HPS, CHS, GS, OCA)"
+ ],
+ "read": [
+  {
+   "t": "Nguồn gốc và chức năng của tế bào hắc tố (Origin and function of the melanocyte)"
+  },
+  {
+   "t": "Đơn vị hắc tố thượng bì (The epidermal melanin unit)"
+  },
+  {
+   "t": "Sự hình thành và các giai đoạn của melanosome (Formation and stages of the melanosome)"
+  },
+  {
+   "t": "Vận chuyển và chuyển giao melanosome (Melanosome movement and transfer)"
+  },
+  {
+   "t": "Sinh tổng hợp melanin: Eumelanin và Pheomelanin (Melanin biosynthesis)"
+  },
+  {
+   "t": "Điều hòa sắc tố qua thụ thể MC1R và tín hiệu tế bào (Regulation of pigmentation and MC1R)"
+  },
+  {
+   "t": "Các rối loạn di truyền giảm sắc tố bẩm sinh (Disorders of diffuse pigmentary dilution)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Tế bào hắc tố (melanocyte) có nguồn gốc phôi thai học từ cấu trúc nào và di chuyển theo con đường nào?",
+   "a": "Có nguồn gốc từ mào thần kinh (neural crest) và di cư theo hướng lưng - bên (dorsolateral pathway) vào trung bì rồi thượng bì."
+  },
+  {
+   "q": "Tỷ lệ tế bào hắc tố so với tế bào sừng (keratinocyte) ở lớp đáy thượng bì người bình thường là bao nhiêu?",
+   "a": "Khoảng 1 tế bào hắc tố trên mỗi 10 tế bào sừng ở lớp đáy (tỷ lệ 1:10)."
+  },
+  {
+   "q": "Một đơn vị hắc tố thượng bì (epidermal melanin unit) gồm cấu tạo như thế nào?",
+   "a": "Gồm một tế bào hắc tố liên kết và cung cấp melanosome cho khoảng 30 đến 40 tế bào sừng xung quanh."
+  },
+  {
+   "q": "Điểm khác biệt chính về mật độ tế bào hắc tố giữa các chủng tộc có màu da khác nhau là gì?",
+   "a": "Mật độ tế bào hắc tố tương đương nhau ở mọi chủng tộc; màu da khác nhau do số lượng, kích thước, loại melanin và sự phân tán melanosome."
+  },
+  {
+   "q": "Protein nào đóng vai trò giàn khung dạng sợi (fibrillar matrix) thiết yếu trong giai đoạn đầu hình thành melanosome?",
+   "a": "Protein gp100 (còn gọi là Pmel17), bị cắt gọt phân giải để tạo mạng lưới vi sợi bên trong melanosome."
+  },
+  {
+   "q": "Melanosome giai đoạn II (stage II melanosome) có đặc điểm hình thái và sinh hóa nổi bật gì?",
+   "a": "Có hình bầu dục với hệ thống giàn sợi dọc hoàn chỉnh nhưng chưa có sự lắng đọng melanin, tyrosinase đã hiện diện."
+  },
+  {
+   "q": "Bộ ba phân tử (tripartite complex) nào chịu trách nhiệm bắt giữ và cố định melanosome vào sợi actin ở ngoại vi tế bào?",
+   "a": "Phức hợp gồm Rab27a, melanophilin (Mlph) và myosin Va (Myo5a)."
+  },
+  {
+   "q": "Thụ thể nào trên bề mặt tế bào sừng tham gia tích cực vào quá trình thực bào và tiếp nhận melanosome?",
+   "a": "Thụ thể kích hoạt bởi protease-2 (protease-activated receptor-2 hay PAR-2)."
+  },
+  {
+   "q": "Enzyme đóng vai trò giới hạn tốc độ (rate-limiting enzyme) then chốt trong sinh tổng hợp melanin là gì?",
+   "a": "Tyrosinase (chứa đồng), xúc tác chuyển đổi L-tyrosine thành L-DOPA và tiếp tục thành dopaquinone."
+  },
+  {
+   "q": "Phân biệt bản chất và độc tính tiềm tàng giữa eumelanin và pheomelanin?",
+   "a": "Eumelanin màu nâu đen không tan giúp che chắn tia cực tím; pheomelanin màu đỏ vàng chứa lưu huỳnh dễ sinh gốc oxy hóa (ROS) khi gặp tia UV."
+  },
+  {
+   "q": "Tác động của hormone alpha-MSH khi gắn vào thụ thể MC1R là gì?",
+   "a": "Kích hoạt protein Gs, tăng tổng hợp cAMP nội bào, phosphoryl hóa CREB kích thích yếu tố MITF và tăng tạo eumelanin."
+  },
+  {
+   "q": "Biến thể gen MC1R kiểu hình tóc đỏ (RHC phenotype) dẫn đến hệ quả lâm sàng nào?",
+   "a": "Da trắng khó bắt nắng, dễ bỏng nắng, nhiều tàn nhang, tăng tổng hợp pheomelanin và tăng nguy cơ ung thư da cũng như u hắc tố."
+  },
+  {
+   "q": "Tam chứng kinh điển của hội chứng Hermansky–Pudlak (HPS) bao gồm những biểu hiện gì?",
+   "a": "Bạch tạng mắt da (OCA), rối loạn chảy máu do khiếm khuyết hạt đặc tiểu cầu, và xơ hóa phổi hoặc viêm đại tràng dạng u hạt."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đặc điểm nào sau đây về melanosome ở người có làn da sẫm màu là chính xác so với người da sáng?",
+   "o": [
+    "Kích thước lớn hơn, chuyển giao đơn độc từng hạt và thoái giáng chậm hơn",
+    "Kích thước nhỏ hơn, kết tụ thành từng cụm và thoái giáng rất nhanh chóng",
+    "Số lượng tế bào hắc tố ở lớp đáy thượng bì nhiều hơn gấp ba đến bốn lần",
+    "Tập trung chủ yếu melanosome giai đoạn I và II bên trong tế bào sừng hóa"
+   ],
+   "a": 0,
+   "e": "Ở da sẫm màu, melanosome to hơn, giàu eumelanin giai đoạn IV, phân bố riêng lẻ từng hạt vào tế bào sừng và chậm thoái giáng. Số lượng tế bào hắc tố ở mọi màu da là như nhau."
+  },
+  {
+   "q": "Sự khác biệt căn bản giữa melanosome giai đoạn III và melanosome giai đoạn IV là gì?",
+   "o": [
+    "Giai đoạn III chứa pheomelanin, còn giai đoạn IV chỉ chứa hạt eumelanin",
+    "Giai đoạn III lắng đọng melanin một phần trên sợi, giai đoạn IV phủ kín hoàn toàn",
+    "Giai đoạn III hoàn toàn chưa có melanin, còn giai đoạn IV bắt đầu có melanin",
+    "Giai đoạn III nằm ở trung tâm tế bào, giai đoạn IV gắn chặt vào màng nhân tế bào"
+   ],
+   "a": 1,
+   "e": "Ở giai đoạn III, melanin bắt đầu lắng đọng trên các sợi giàn nhưng cấu trúc sợi vẫn còn thấy được; sang giai đoạn IV melanin che phủ đậm đặc toàn bộ khiến cấu trúc sợi bên trong bị che lấp hoàn toàn."
+  },
+  {
+   "q": "Đột biến gen mã hóa protein nào sau đây dẫn đến hội chứng Griscelli type 2 (GS2) kèm suy giảm miễn dịch nặng?",
+   "o": [
+    "Đột biến mất chức năng thụ thể c-Kit",
+    "Đột biến gen vận chuyển Rab27a",
+    "Đột biến chuỗi nặng myosin Va",
+    "Đột biến protein liên kết melanophilin"
+   ],
+   "a": 1,
+   "e": "GS1 do đột biến MYO5A (khiếm khuyết thần kinh), GS2 do RAB27A (kèm suy giảm miễn dịch và hội chứng thực bào máu), GS3 do MLPH (chỉ có khiếm khuyết sắc tố đơn thuần)."
+  },
+  {
+   "q": "Hội chứng Chédiak–Higashi đặc trưng bởi bất thường nổi bật nào trên xét nghiệm tế bào học?",
+   "o": [
+    "Hạt lysosome khổng lồ bên trong bạch cầu hạt",
+    "Mất hoàn toàn chuỗi hạt melanin lớp biểu bì",
+    "Tăng sinh dòng bạch cầu lympho bất thường",
+    "Biến dạng hình đĩa của các tiểu cầu ngoại vi"
+   ],
+   "a": 0,
+   "e": "Hội chứng Chédiak-Higashi do đột biến gen LYST (CHS1) gây rối loạn hòa màng túi nội bào, dẫn đến các hạt khổng lồ (giant lysosomal granules) trong bạch cầu và melanosome khổng lồ."
+  },
+  {
+   "q": "Yếu tố hòa tan nào do tế bào sừng tiết ra có vai trò chủ chốt kích thích thụ thể KIT duy trì sự sống còn của tế bào hắc tố?",
+   "o": [
+    "Yếu tố tăng trưởng nguyên bào sợi cơ bản",
+    "Yếu tố tế bào gốc (stem cell factor)",
+    "Hormone kích thích tế bào hắc tố alpha",
+    "Yếu tố chuyển dạng hoại tử mô beta 1"
+   ],
+   "a": 1,
+   "e": "SCF (stem cell factor / KIT ligand) do tế bào sừng tiết ra gắn vào thụ thể tyrosine kinase c-KIT trên tế bào hắc tố, đóng vai trò sống còn cho sự phát triển, di cư và tồn tại của tế bào hắc tố."
+  },
+  {
+   "q": "Phân tử nào sau đây ức chế con đường truyền tín hiệu MC1R và kích thích tế bào hắc tố chuyển sang tạo pheomelanin?",
+   "o": [
+    "Endothelin-1 nguồn gốc nội mô mạch máu",
+    "Hormone vỏ thượng thận dạng tự do ACTH",
+    "Protein truyền tín hiệu agouti (ASIP)",
+    "Yếu tố kích thích dòng hạt bạch cầu GM-CSF"
+   ],
+   "a": 2,
+   "e": "ASIP (agouti signaling protein) là chất đối kháng cạnh tranh/chất chủ vận nghịch của MC1R, làm giảm cAMP nội bào và chuyển hướng tổng hợp melanin từ eumelanin sang pheomelanin."
+  },
+  {
+   "q": "Đột biến gen TYR gây bệnh bạch tạng mắt da týp 1 (OCA1) dẫn đến khiếm khuyết enzyme nào?",
+   "o": [
+    "Enzyme chuyển hóa dopachrome tautomerase",
+    "Enzyme tổng hợp sắc tố da tyrosinase",
+    "Enzyme oxy hóa bề mặt màng tế bào TYRP1",
+    "Enzyme phân giải protein melanosome Pmel17"
+   ],
+   "a": 1,
+   "e": "OCA1 do đột biến gen TYR mã hóa enzyme tyrosinase. OCA1A mất hoàn toàn hoạt tính enzyme, OCA1B giảm một phần hoạt tính enzyme."
+  },
+  {
+   "q": "Thụ thể màng nào kích hoạt sự hòa màng và thực bào melanosome vào tế bào sừng khi tiếp xúc với tia cực tím?",
+   "o": [
+    "Thụ thể tiếp nhận melanin bề mặt thượng bì",
+    "Thụ thể gắn kết lectin màng tế bào sừng",
+    "Thụ thể kích hoạt bởi protease-2 (PAR-2)",
+    "Thụ thể tích hợp thụ cảm thần kinh EDNRB"
+   ],
+   "a": 2,
+   "e": "PAR-2 trên màng tế bào sừng được hoạt hóa bởi protease, thúc đẩy sự hòa màng và bắt giữ melanosome. Tia UV làm tăng biểu hiện của PAR-2 trên tế bào sừng."
+  },
+  {
+   "q": "Cấu trúc bảo vệ vi thể dạng mũ trên nhân tế bào sừng (supranuclear caps) có chức năng sinh học cốt lõi nào?",
+   "o": [
+    "Bảo vệ nhân tế bào khỏi tác hại đứt gãy DNA do tia tử ngoại",
+    "Hỗ trợ phân chia thoi vô sắc trong quá trình nhân đôi tế bào",
+    "Ngăn cản sự mất nước xuyên biểu bì của lớp tế bào gai thượng bì",
+    "Tổng hợp dự trữ vitamin D chuyển hóa cho hệ tuần hoàn cơ thể"
+   ],
+   "a": 0,
+   "e": "Melanosome tạo thành mũ trên nhân (microparasols) đóng vai trò lá chắn quang học hấp thu và tán xạ tia cực tím, bảo vệ trực tiếp bộ máy di truyền DNA của tế bào đáy thượng bì."
+  },
+  {
+   "q": "Hội chứng Waardenburg týp 2 (WS2) thường phát sinh do đột biến ở gen điều hòa phiên mã nào?",
+   "o": [
+    "Gen mã hóa thụ thể bề mặt màng tế bào KIT",
+    "Gen điều hòa biểu hiện chu kỳ tế bào TP53",
+    "Gen cấu trúc màng vận chuyển hạt SLC45A2",
+    "Gen yếu tố phiên mã sắc tố dòng tế bào MITF"
+   ],
+   "a": 3,
+   "e": "Hội chứng Waardenburg týp 2 đặc trưng bởi điếc tiếp nhận thần kinh và biến đổi sắc tố mống mắt, da, thường do đột biến dị hợp tử của gen MITF hoặc SOX10."
+  },
+  {
+   "q": "Trong quá trình sinh tổng hợp eumelanin, enzyme TRP-2 (TYRP2) xúc tác cho phản ứng chuyển hóa nào?",
+   "o": [
+    "Chuyển L-tyrosine thành phân tử trung gian L-DOPA",
+    "Chuyển dopaquinone kết hợp acid amin L-cysteine",
+    "Chuyển dopachrome thành dẫn xuất acid DHICA",
+    "Chuyển indole-5,6-quinone thành phức hợp sắc tố"
+   ],
+   "a": 2,
+   "e": "TRP-2 (dopachrome tautomerase hay DCT) xúc tác biến đổi dopachrome thành 5,6-dihydroxyindole-2-carboxylic acid (DHICA), sau đó TRP-1 (DHICA oxidase) oxy hóa tiếp thành eumelanin carboxyl hóa."
+  },
+  {
+   "q": "Một đứa trẻ có tóc trắng bạc, giảm sắc tố da toàn thân, suy giảm thị lực nặng kèm nystagmus bẩm sinh nhưng không có rối loạn đông máu hay nhiễm trùng tái phát. Chẩn đoán nghĩ đến nhiều nhất?",
+   "o": [
+    "Hội chứng suy tủy phối hợp Hermansky–Pudlak",
+    "Hội chứng khiếm khuyết miễn dịch Chédiak–Higashi",
+    "Bệnh lý thoái hóa sắc tố Griscelli type 2",
+    "Bạch tạng mắt da týp 1 (OCA1A do thiếu tyrosinase)"
+   ],
+   "a": 3,
+   "e": "Lâm sàng giảm sắc tố toàn thân ở da, lông tóc và mắt kèm rung giật nhãn cầu mà không có triệu chứng toàn thân (chảy máu ở HPS, nhiễm trùng ở CHS, GS2) là biểu hiện kinh điển của OCA, đặc biệt OCA1A với hoạt tính tyrosinase bằng 0."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "65.5",
+   "img": "c065/65.5.jpg",
+   "kind": "chandoan",
+   "q": "Hình vẽ sơ đồ mô tả một tế bào hắc tố cư trú ở lớp đáy thượng bì với các nhánh đuôi gai vươn dài. Cấu trúc chức năng gồm tế bào này và các tế bào sừng lân cận được gọi là gì?",
+   "o": [
+    "Phức hợp thụ cảm xúc giác Merkel",
+    "Đơn vị hắc tố thượng bì",
+    "Hệ thống tế bào tua trình diện kháng nguyên",
+    "Hàng rào bảo vệ chống tia xạ xuyên biểu bì"
+   ],
+   "a": 1,
+   "e": "Hình 65.5 mô tả tế bào hắc tố cư trú ở lớp đáy thượng bì. Tế bào hắc tố vươn các đuôi gai tiếp xúc với 30-40 tế bào sừng xung quanh để vận chuyển melanosome, tạo thành đơn vị hắc tố thượng bì (epidermal melanin unit).",
+   "cap": "Hình 65.5: Một tế bào hắc tố cư trú ở lớp đáy của thượng bì",
+   "cap_en": "Fig. 65.5 A melanocyte residing in the basal layer of the epidermis."
+  },
+  {
+   "id": "65.9",
+   "img": "c065/65.9.jpg",
+   "kind": "chandoan",
+   "q": "Hình ảnh vi thể điện tử và sơ đồ mô tả 4 giai đoạn tiến triển của melanosome eumelanin. Giai đoạn nào bắt đầu có sự lắng đọng melanin trên các vi sợi bên trong?",
+   "o": [
+    "Melanosome giai đoạn I",
+    "Melanosome giai đoạn II",
+    "Melanosome giai đoạn III",
+    "Melanosome giai đoạn IV"
+   ],
+   "a": 2,
+   "e": "Hình 65.9 minh họa 4 giai đoạn melanosome eumelanin. Giai đoạn I là túi hình cầu; giai đoạn II có cấu trúc sợi dọc hoàn chỉnh nhưng chưa có melanin; giai đoạn III bắt đầu có sự lắng đọng melanin trên khung sợi; giai đoạn IV lắng đọng đậm đặc hoàn toàn che lấp cấu trúc sợi.",
+   "cap": "Hình 65.9: Bốn giai đoạn chính của melanosome eumelanin",
+   "cap_en": "Fig. 65.9 Four major stages of eumelanin melanosomes."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

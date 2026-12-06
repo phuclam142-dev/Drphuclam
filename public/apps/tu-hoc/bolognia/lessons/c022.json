@@ -1,0 +1,291 @@
+{
+ "ch": 22,
+ "section": 4,
+ "title_vi": "Ban xuất huyết",
+ "title_en": "Purpura",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân loại ban xuất huyết theo sáu nhóm hình thái và nêu chẩn đoán phân biệt chính của từng nhóm.",
+  "Phân biệt ban xuất huyết có viêm với ban xuất huyết không viêm dựa vào diễn tiến theo thời gian và tuổi tổn thương.",
+  "Trình bày vai trò của con đường đông máu và các cơ chế chống đông tự nhiên trong kiểm soát cục máu đông.",
+  "Diễn giải kết quả PT, APTT và phép trộn 1:1, đồng thời nắm các thuốc chống đông mới.",
+  "Nhận biết các hội chứng ban xuất huyết đặc hiệu: ban xuất huyết sắc tố, Waldenström, Gardner–Diamond và Mondor."
+ ],
+ "read": [
+  {
+   "t": "Phân loại ban xuất huyết theo hình thái (Morphologic subsets of purpura)"
+  },
+  {
+   "t": "Diễn tiến theo thời gian của ban xuất huyết (The time course of purpura)"
+  },
+  {
+   "t": "Đông máu cầm máu (Coagulation)"
+  },
+  {
+   "t": "Các con đường chống đông tự nhiên (Natural anticoagulant control)"
+  },
+  {
+   "t": "Xét nghiệm đông máu (Tests for coagulation)"
+  },
+  {
+   "t": "Thuốc chống đông mới (New anticoagulant agents)"
+  },
+  {
+   "t": "Ban xuất huyết sắc tố (Pigmented purpuric eruptions)"
+  },
+  {
+   "t": "Ban xuất huyết tăng gammaglobulin máu Waldenström (Hypergammaglobulinemic purpura of Waldenström)"
+  },
+  {
+   "t": "Hội chứng Gardner–Diamond (Gardner–Diamond syndrome)"
+  },
+  {
+   "t": "Hội chứng Mondor (Mondor's syndrome of superficial thrombophlebitis)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Ban xuất huyết (purpura) được định nghĩa thế nào?",
+   "a": "Là tình trạng chảy máu nhìn thấy được vào da hoặc niêm mạc. Chương chỉ bàn các ban xuất huyết nguyên phát, nơi chảy máu là một phần của chính tổn thương."
+  },
+  {
+   "q": "Chương chia ban xuất huyết theo hình thái thành bao nhiêu nhóm và gồm những nhóm nào?",
+   "a": "Sáu nhóm: chấm xuất huyết; ban xuất huyết macular; mảng bầm máu macular; ban xuất huyết sờ thấy được; ban xuất huyết dạng lưới không viêm; ban xuất huyết dạng lưới có viêm. Ba nhóm đầu phân loại theo kích thước."
+  },
+  {
+   "q": "Ban xuất huyết macular (không sờ thấy) gây ra theo cơ chế nào?",
+   "a": "Chủ yếu do chảy máu đơn thuần, hồng cầu thoát mạch và ít viêm trên sinh thiết. Tổn thương thường nhạt dần, chuyển màu từ đỏ–xanh tím sang xanh lá, vàng rồi nâu."
+  },
+  {
+   "q": "Hai nhóm bệnh lý nào có diễn tiến phức tạp hơn và cần được phân biệt khi đọc tổn thương?",
+   "a": "Viêm mạch máu nhỏ ở da do phức hợp miễn dịch (viêm có chảy máu) và tắc vi mạch. Hai quá trình này có tiến triển khác nhau nên mô bệnh học của một tổn thương cần đọc cùng tuổi tổn thương và lâm sàng."
+  },
+  {
+   "q": "Vì sao cùng một tổn thương sinh thiết có thể gây hiểu nhầm giữa viêm mạch và tắc vi mạch?",
+   "a": "Tổn thương viêm mạch đã muộn có thể giống tổn thương tắc vi mạch còn sớm về mô học, và ngược lại một tổn thương tắc vi mạch có hoại tử da có thể mang đặc điểm viêm mạch bạch cầu mảnh."
+  },
+  {
+   "q": "Tổn thương tắc vi mạch thường có dạng hình thái nào và ban đỏ sớm có đặc điểm gì?",
+   "a": "Ban xuất huyết dạng lưới không viêm (non-inflammatory retiform purpura). Ban đỏ sớm hiếm gặp; nếu có thì ban xuất huyết hoặc hoại tử chiếm ít nhất hai phần ba tổn thương."
+  },
+  {
+   "q": "Vai trò của TFPI và antithrombin III (ATIII) trong kiểm soát đông máu là gì?",
+   "a": "Cả hai gắn lên heparan sulfat của tế bào nội mô để bắt giữ các yếu tố hoạt hóa ngay tại vị trí cần cầm máu. TFPI bất hoạt yếu tố Xa rồi ức chế phức hợp VIIa–tissue factor; ATIII trung hòa thrombin và các yếu tố IXa, Xa, XIIa."
+  },
+  {
+   "q": "Hệ thrombomodulin – protein C – protein S có chức năng gì và vì sao quan trọng ở vi mạch?",
+   "a": "Thrombin gắn thrombomodulin sẽ mất khả năng hoạt hóa đông máu và thay vào đó hoạt hóa protein C (phụ thuộc vitamin K). Protein C hoạt hóa bất hoạt yếu tố Va và VIIIa. Chương nhấn mạnh hệ này đặc biệt quan trọng với vi mạch hơn là với mạch lớn."
+  },
+  {
+   "q": "Đột biến factor V Leiden và đột biến prothrombin 20210A khác nhau ở điểm nào?",
+   "a": "Factor V Leiden thay đổi một axit amin tại vị trí bị protein C hoạt hóa cắt, khiến yếu tố V kháng bất hoạt. Prothrombin 20210A không đổi cấu trúc prothrombin nhưng làm tăng mức prothrombin, tạo khuynh hướng huyết khối."
+  },
+  {
+   "q": "Phép trộn 1:1 huyết tương bệnh nhân với huyết tương bình thường dùng để làm gì khi PT hoặc APTT kéo dài?",
+   "a": "Phân biệt thiếu hụt yếu tố với chất ức chế. Nếu thiếu yếu tố, thời gian thường trở về bình thường; nếu có chất ức chế, thời gian vẫn kéo dài."
+  },
+  {
+   "q": "Thiếu hụt yếu tố XII, HMWK hoặc prekallikrein thường biểu hiện như thế nào?",
+   "a": "APTT có thể kéo dài nhưng bệnh nhân không chảy máu nhiều và có thể dễ bị huyết khối. Chương cho rằng hệ tiếp xúc (contact activation) chủ yếu hướng tới các chức năng sinh lý khác ngoài cầm máu."
+  },
+  {
+   "q": "Ban xuất huyết tăng gammaglobulin máu Waldenström thường gặp ở ai và biểu hiện ở đâu?",
+   "a": "Thường gặp ở phụ nữ, các đợt chấm và mảng xuất huyết ở chi dưới, hay kèm cảm giác ngứa hoặc bỏng rát. Gammaglobulin tăng đa dòng và yếu tố dạng thấp IgG hoặc IgA có tiềm năng cao; bệnh mô liên kết tự miễn hay gặp nhất là hội chứng Sjögren."
+  },
+  {
+   "q": "Hội chứng Gardner–Diamond có đặc điểm gì?",
+   "a": "Là bệnh da do tự gây thương tích (factitial), thường ở phụ nữ có bệnh tâm thần đi kèm. Bầm đau và sưng xuất hiện đột ngột tại chỗ chấn thương, thường khỏi trong khoảng 2 tuần rồi tái phát."
+  },
+  {
+   "q": "Hội chứng Mondor có vị trí và nguyên nhân nào thường gặp?",
+   "a": "Viêm huyết khối tĩnh mạch nông ở thành ngực trước bên. Chấn thương, phẫu thuật vú, viêm vú, áp xe vú và ung thư vú là các yếu tố thường gặp; có thể liên quan đến tăng đông và cần tìm ung thư vú nền."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ban xuất huyết macular có đường kính 5–9 mm thuộc nhóm chẩn đoán nào trong cách phân loại theo hình thái?",
+   "o": [
+    "Ban xuất huyết macular trung gian",
+    "Chấm xuất huyết dạng macular",
+    "Mảng bầm máu dạng macular lớn",
+    "Ban xuất huyết sờ thấy được"
+   ],
+   "a": 0,
+   "e": "Bảng 22.2 gọi nhóm này là ban xuất huyết macular trung gian (5–9 mm). Chấm xuất huyết được xếp ≤4 mm trong bảng 22.1, nhưng hình 22.1A ghi <3 mm; mảng bầm máu macular thì ≥1 cm."
+  },
+  {
+   "q": "Một người đàn ông trung niên có nhiều đợt chấm xuất huyết ở chi dưới, nền vàng–nâu. Chương ghi nhận liệu pháp nào được mô tả là hiệu quả với ban xuất huyết sắc tố lan rộng?",
+   "o": [
+    "Heparin hạ phân tử liều dự phòng",
+    "Liệu pháp PUVA hoặc UVB băng hẹp",
+    "Truyền tiểu cầu thường quy",
+    "Thuốc kháng histamin đường uống"
+   ],
+   "a": 1,
+   "e": "Chương nêu PUVA và UVB băng hẹp cho ban xuất huyết sắc tố lan rộng; corticoid bôi chỉ đôi khi hữu ích. Ascorbic acid 500 mg hai lần mỗi ngày kết hợp rutoside 50 mg hai lần mỗi ngày cũng đã được báo cáo."
+  },
+  {
+   "q": "Xét nghiệm cho thấy PT kéo dài nhưng APTT bình thường. Nguyên nhân nào phù hợp nhất theo chương?",
+   "o": [
+    "Dùng heparin liều điều trị kéo dài ở người lớn tuổi",
+    "Kháng thể ức chế yếu tố VIII mắc phải ở người lớn tuổi",
+    "Thiếu yếu tố VII hoặc thuốc chống đông uống liều thấp",
+    "Thiếu hụt yếu tố XII bẩm sinh không gây triệu chứng chảy máu"
+   ],
+   "a": 2,
+   "e": "Theo chương, PT kéo dài với APTT bình thường gợi ý thiếu yếu tố VII hoặc dùng thuốc chống đông uống liều tương đối thấp. Heparin, chất ức chế và thiếu yếu tố XII làm kéo dài APTT chứ không phải PT."
+  },
+  {
+   "q": "Một phụ nữ đột ngột đau ngực, sau đó sờ thấy một dây cứng dưới da ở thành ngực trước bên. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Viêm tắc tĩnh mạch sâu cẳng chân",
+    "Viêm mạch bạch cầu mảnh ở da",
+    "Đau dây thần kinh liên sườn",
+    "Viêm tĩnh mạch nông Mondor"
+   ],
+   "a": 3,
+   "e": "Hội chứng Mondor khởi đầu đột ngột bằng đau ngực, sau đó xuất hiện một hoặc nhiều dây tĩnh mạch huyết khối nổi ở thành ngực trước bên. Các lựa chọn còn lại không khớp với mô tả này trong chương."
+  },
+  {
+   "q": "Ngưỡng tiểu cầu nào được chương dùng để xác định giảm tiểu cầu có liên quan đến cầm máu (hemostatically relevant)?",
+   "o": [
+    "Dưới 50 000/mm3",
+    "Dưới 100 000/mm3",
+    "Dưới 150 000/mm3",
+    "Dưới 20 000/mm3"
+   ],
+   "a": 0,
+   "e": "Bảng 22.3 ghi giảm tiểu cầu liên quan đến cầm máu là dưới 50 000/mm3. Chú thích bảng nêu phần lớn bệnh nhân chưa có chấm xuất huyết cho đến khi tiểu cầu ≤20 000/mm3."
+  },
+  {
+   "q": "Một phụ nữ có ban chấm xuất huyết và mảng xuất huyết tái phát ở chi dưới, kèm bỏng rát. Xét nghiệm có gammaglobulin tăng đa dòng. Kháng thể nào thường gặp và có thể dự báo bệnh mô liên kết tự miễn?",
+   "o": [
+    "Anti-dsDNA",
+    "Anti-Ro (SS-A) và anti-La (SS-B)",
+    "ANCA kháng myeloperoxidase",
+    "Kháng thể kháng cardiolipin"
+   ],
+   "a": 1,
+   "e": "Chương ghi anti-Ro (SS-A) và anti-La (SS-B) thường gặp và có thể dự báo nguy cơ bệnh mô liên kết tự miễn cao hơn. Xét nghiệm yếu tố dạng thấp chuẩn chỉ phát hiện IgM, nên không bắt được IgG và IgA RF."
+  },
+  {
+   "q": "Đặc điểm lâm sàng điển hình của hội chứng Gardner–Diamond là gì?",
+   "o": [
+    "Chấm xuất huyết đối xứng ở chi dưới, kéo dài nhiều tháng không thay đổi",
+    "Mảng vàng–nâu hình bầu dục đơn độc ở cẳng chân, không có triệu chứng",
+    "Mảng bầm đau, sưng đột ngột tại chỗ chấn thương, khỏi rồi tái phát",
+    "Dát đỏ ngứa có vảy ở chi dưới, thường gặp ở người lớn tuổi"
+   ],
+   "a": 2,
+   "e": "Chương mô tả bầm đau và sưng đột ngột ở bất kỳ vị trí nào, thường tự khỏi trong khoảng 2 tuần rồi tái phát, hay gặp ở phụ nữ có bệnh tâm thần đi kèm. Các lựa chọn khác mô tả các bệnh ban xuất huyết khác trong chương."
+  },
+  {
+   "q": "Cần phân biệt bệnh Schamberg với ban xuất huyết do ứ trệ tĩnh mạch. Đặc điểm nào đúng với bệnh Schamberg?",
+   "o": [
+    "Chấm xuất huyết nằm trên lắng đọng hemosiderin lan tỏa ở bệnh Schamberg",
+    "Mảng vàng–nâu riêng rẽ ở bệnh do ứ trệ tĩnh mạch, thường kèm phù",
+    "Đau, sưng và bầm sau chấn thương ở bệnh do ứ trệ tĩnh mạch",
+    "Mảng vàng–nâu riêng rẽ với chấm xuất huyết ở bệnh Schamberg"
+   ],
+   "a": 3,
+   "e": "Hình 22.5 và bảng 22.9 mô tả bệnh Schamberg là các mảng riêng rẽ có chấm xuất huyết chồng lên. Ứ trệ tĩnh mạch thì chấm xuất huyết nằm trên lắng đọng hemosiderin lan tỏa, không phải mảng riêng rẽ."
+  },
+  {
+   "q": "Rivaroxaban có chống chỉ định khi độ thanh thải creatinine dưới bao nhiêu ml/phút?",
+   "o": [
+    "30 ml/phút",
+    "15 ml/phút",
+    "60 ml/phút",
+    "50 ml/phút"
+   ],
+   "a": 0,
+   "e": "Bảng 22.8 ghi rivaroxaban chống chỉ định khi độ thanh thải creatinine <30 ml/phút. Thời bán thải 4–9 giờ, và có thể lên đến 12 giờ ở người trên 75 tuổi."
+  },
+  {
+   "q": "Tổn thương viêm mạch bạch cầu mảnh do phức hợp miễn dịch thường đạt đỉnh trong khoảng thời gian nào?",
+   "o": [
+    "6–12 giờ",
+    "24–48 giờ",
+    "3–4 ngày",
+    "7–10 ngày"
+   ],
+   "a": 1,
+   "e": "Hình 22.3A ghi tổn thương viêm mạch do phức hợp miễn dịch qua trung gian đạt đỉnh sau 24–48 giờ. Tổn thương tắc vi mạch có diễn tiến khác và có thể kéo dài đến 3–4 ngày."
+  },
+  {
+   "q": "Hoại tử da do warfarin được chương gắn với rối loạn chức năng của hệ nào?",
+   "o": [
+    "Yếu tố von Willebrand trong huyết tương",
+    "Kháng thể kháng phospholipid trên tiểu cầu",
+    "Hệ protein C kháng đông (phụ thuộc vitamin K)",
+    "Chất hoạt hóa plasminogen mô (tPA) trong máu"
+   ],
+   "a": 2,
+   "e": "Bảng 22.5 ghi hoại tử do warfarin liên quan đến rối loạn chức năng protein C. Warfarin làm giảm quá trình gamma-carboxyl hóa các yếu tố đông máu phụ thuộc vitamin K và các chất kháng đông protein C và S."
+  },
+  {
+   "q": "Theo chương, hội chứng Mondor có liên quan tối đa với bao nhiêu phần trăm bệnh nhân có ung thư vú nền?",
+   "o": [
+    "Khoảng 1%",
+    "Khoảng 5%",
+    "Khoảng 25%",
+    "Đến khoảng 10%"
+   ],
+   "a": 3,
+   "e": "Chương ghi có thể lên đến 10% bệnh nhân Mondor có ung thư vú nền. Tỷ lệ tái phát khoảng 5%, và NSAID hoặc heparin trọng lượng phân tử thấp giảm mở rộng hoặc tái phát khoảng 70%."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "22.6",
+   "img": "c022/22.6.jpg",
+   "kind": "chandoan",
+   "q": "Các tổn thương dạng mảng với chấm xuất huyết rải rác kiểu hạt tiêu cayenne ở bờ tiến triển trên chi dưới như trong hình là đặc trưng của:",
+   "o": [
+    "Bệnh Schamberg",
+    "U mạch dạng uốn lượn (angioma serpiginosum)",
+    "Ban xuất huyết giãn mạch hình nhẫn của Majocchi",
+    "Lichen aureus (lichen purpuricus)"
+   ],
+   "a": 2,
+   "e": "Chương mô tả mảng hình nhẫn 1–3 cm, có chấm xuất huyết và giãn mạch nhỏ dạng chấm trong viền, hay gặp ở thiếu niên và thanh niên, đặc biệt nữ, vùng thân và đoạn gần chi dưới. Schamberg là các mảng vàng–nâu không mô tả hình nhẫn. Angioma serpiginosum thường ở một chi và đôi khi bị nhầm với ban xuất huyết sắc tố (chương không mô tả thêm). Lichen aureus là một mảng đơn độc, thường ở chi dưới gần tĩnh mạch xuyên.",
+   "cap": "Hình 22.6: Ban xuất huyết giãn mạch hình nhẫn của Majocchi (Purpura annularis telangiectodes of Majocchi). Các mảng hình nhẫn với các chấm xuất huyết kiểu hạt tiêu cayenne ở bờ tổn thương.",
+   "cap_en": "Purpura annularis telangiectodes of Majocchi with annular plaques and cayenne pepper petechiae in border."
+  },
+  {
+   "id": "22.7",
+   "img": "c022/22.7.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhi có các dát mảng màu vàng–nâu kèm chấm xuất huyết phân bố dọc theo một chi như trong hình. Tổn thương này phù hợp nhất với:",
+   "o": [
+    "Ban xuất huyết do ứ trệ tĩnh mạch",
+    "Lichen aureus (lichen purpuricus)",
+    "Bệnh Schamberg (ban xuất huyết sắc tố tiến triển)",
+    "Bệnh da xuất huyết nhiễm sắc dạng dải"
+   ],
+   "a": 3,
+   "e": "Chương ghi bệnh da xuất huyết nhiễm sắc dạng dải có tổn thương xếp thành dải, thường một bên và một chi, gặp ở trẻ em và thanh thiếu niên; từng tổn thương riêng lẻ giống lichen aureus hoặc Schamberg. Lichen aureus là mảng đơn độc, thường ở chi dưới gần tĩnh mạch xuyên. Schamberg hay gặp ở chi dưới dưới dạng mảng vàng–nâu hình bầu dục. Ứ trệ tĩnh mạch là chấm xuất huyết nằm trên lắng đọng hemosiderin lan tỏa.",
+   "cap": "Hình 22.7: Bệnh da xuất huyết nhiễm sắc dạng dải (Linear pigmented purpuric dermatosis). Sự sắp xếp dạng dải của các dát và mảng màu vàng–nâu kèm theo các chấm xuất huyết và các sẩn xuất huyết nhỏ màu đỏ–nâu trên cánh tay của một trẻ em. Đợt phát ban đã xuất hiện trong vài tháng và chỉ giới hạn ở đoạn da này.",
+   "cap_en": "Linear pigmented purpuric dermatosis showing linear array of yellow-brown macules with petechiae on arm of child."
+  },
+  {
+   "id": "22.8",
+   "img": "c022/22.8.jpg",
+   "kind": "gpb",
+   "q": "Hình ảnh mô bệnh học của một tổn thương xuất huyết trên da. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Viêm mạch bạch cầu mảnh do phức hợp miễn dịch",
+    "Bệnh da xuất huyết nhiễm sắc (pigmented purpura)",
+    "Ban xuất huyết do tắc vi mạch không viêm",
+    "Viêm mạch IgA (Henoch–Schönlein)"
+   ],
+   "a": 1,
+   "e": "Chương ghi nhận mô bệnh học của ban xuất huyết nhiễm sắc gồm thoát hồng cầu, nội mô sưng, thâm nhiễm lympho quanh mạch ở mức tối thiểu và đại thực bào chứa hemosiderin. Viêm mạch bạch cầu mảnh có bạch cầu đa nhân và mảnh nhân nhiều hơn. Tắc vi mạch không viêm có nhiều hồng cầu nhưng hầu như không có bạch cầu đa nhân. Viêm mạch IgA thuộc nhóm viêm mạch bạch cầu mảnh trong bảng 22.4.",
+   "cap": "Hình 22.8: Phát ban xuất huyết nhiễm sắc – đặc điểm mô bệnh học. Thâm nhiễm tế bào lympho quanh mạch máu ở mức tối thiểu kèm theo sự thoát mạch của các hồng cầu (mũi tên) và các ổ lắng đọng hemosiderin. Ảnh do BS. Lorenzo Cerroni cung cấp.",
+   "cap_en": "Pigmented purpuric eruption: perivascular lymphocytic infiltrate with extravasation of red blood cells and hemosiderin deposition."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

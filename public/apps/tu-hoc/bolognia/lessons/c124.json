@@ -1,0 +1,232 @@
+{
+ "ch": 124,
+ "section": 19,
+ "title_vi": "Hàng rào da và Phân phối thuốc qua da",
+ "title_en": "Skin Barrier and Transdermal Drug Delivery",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Mô tả cấu trúc vi thể hai ngăn 'gạch và vữa' của lớp sừng và thành phần màng phiến lipid ngoại bào",
+  "Trình bày con đường chuyển hóa, bài tiết thể phiến và quá trình chế biến enzym của ba lipid chính tạo hàng rào da",
+  "Hiểu vai trò của lớp áo acid (acid mantle) và chuyển hóa phân giải filaggrin thành yếu tố dưỡng ẩm tự nhiên (NMF)",
+  "Phân tích định luật khuếch tán Fick và các yếu tố dược học, tá dược ảnh hưởng đến tính thấm thuốc qua da",
+  "So sánh các chiến lược tăng cường hấp thu thuốc qua da bằng hóa học, sinh hóa và các phương pháp vật lý hiện đại"
+ ],
+ "read": [
+  {
+   "t": "Cấu trúc và nguồn gốc hàng rào da: Mô hình 'gạch và vữa' (Structure and origin of skin barrier: 'bricks and mortar' model)"
+  },
+  {
+   "t": "Chuyển hóa lipid thượng bì và bài tiết thể phiến (Epidermal lipid metabolism and lamellar body secretion)"
+  },
+  {
+   "t": "Quá trình acid hóa lớp sừng và các enzym chế biến màng phiến (Stratum corneum acidification and processing enzymes)"
+  },
+  {
+   "t": "Động học thấm qua da và định luật khuếch tán Fick (Parameters affecting skin permeability and Fick's law)"
+  },
+  {
+   "t": "Ảnh hưởng của tá dược lên hiệu lực và sinh khả dụng (Role of the vehicle on drug potency)"
+  },
+  {
+   "t": "Miếng dán phân phối thuốc qua da thông thường (Conventional transdermal drug delivery patches)"
+  },
+  {
+   "t": "Tăng cường tính thấm bằng biện pháp hóa học và sinh hóa (Chemical and biochemical penetration enhancement)"
+  },
+  {
+   "t": "Tăng cường tính thấm bằng các biện pháp vật lý tiên tiến (Physical penetration enhancement strategies)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Mô hình 'gạch và vữa' (bricks and mortar) miêu tả cấu trúc hai ngăn của lớp sừng như thế nào?",
+   "a": "Lớp sừng gồm các tế bào sừng (corneocytes) đóng vai trò là 'viên gạch' giàu protein và cạn kiệt lipid, được bao bọc bởi chất nền lipid ngoại bào sắp xếp thành các màng phiến đóng vai trò là 'vữa'."
+  },
+  {
+   "q": "Ba thành phần lipid chính cấu tạo màng phiến lớp sừng và tỷ lệ mol sinh lý của chúng là gì?",
+   "a": "Ba thành phần lipid chính là ceramide (chiếm khoảng 50% khối lượng lipid), cholesterol (~25%) và acid béo tự do (~15%), tồn tại theo tỷ lệ mol xấp xỉ 1 : 1 : 1 rất nghiêm ngặt để đảm bảo tính toàn vẹn của hàng rào."
+  },
+  {
+   "q": "Thể phiến (lamellar bodies / thể Odland) có nguồn gốc và chức năng bài tiết như thế nào?",
+   "a": "Được tạo ra ở lớp gai trên và lớp hạt, bài tiết các tiền chất lipid (glucosylceramide, sphingomyelin), enzym thủy phân (β-glucocerebrosidase, sphingomyelinase acid, phospholipase A2) và peptide kháng khuẩn ra khoang ngoại bào."
+  },
+  {
+   "q": "Các enzym nào tham gia vào quá trình chế biến lipid ngoại bào sau khi thể phiến xuất bào?",
+   "a": "β-glucocerebrosidase chuyển hóa glucosylceramide thành ceramide; sphingomyelinase acid chuyển sphingomyelin thành ceramide; phospholipase A2 chế tiết (sPLA2) thủy phân phospholipid tạo acid béo tự do và giải phóng proton acid."
+  },
+  {
+   "q": "Cơ chế tạo lập và ý nghĩa sinh lý của 'lớp áo acid' (acid mantle) ở bề mặt lớp sừng?",
+   "a": "Được tạo bởi acid béo tự do từ sPLA2, chất vận chuyển Na+/H+ (NHE1) và acid urocanic từ giáng hóa filaggrin; pH acid (4,5–5,5) tối ưu hóa hoạt động của β-glucocerebrosidase và ức chế các men serine protease gây bong vảy quá mức."
+  },
+  {
+   "q": "Sự giáng hóa filaggrin tạo ra các sản phẩm nào và đóng góp gì cho chức năng hàng rào da?",
+   "a": "Filaggrin bị proteolyse ở lớp sừng trên tạo các yếu tố dưỡng ẩm tự nhiên (NMF) gồm amino acid tự do, pyrrolidone carboxylic acid (PCA) giúp giữ nước nội bào và acid urocanic (UCA) có vai trò acid hóa bề mặt và hấp thu tia UV."
+  },
+  {
+   "q": "Định luật Fick thứ nhất chi phối tốc độ khuếch tán thuốc qua da (flux J) được biểu diễn bằng công thức nào?",
+   "a": "J = (Km * D * Cv) / L; trong đó Km là hệ số phân bố giữa tá dược và lớp sừng, D là hệ số khuếch tán trong màng, Cv là nồng độ thuốc hòa tan trong tá dược, và L là chiều dài đường dẫn truyền khuếch tán qua lớp sừng."
+  },
+  {
+   "q": "Tá dược (vehicle) ảnh hưởng đến sinh khả dụng và hiệu lực của thuốc bôi tại chỗ qua những cơ chế nào?",
+   "a": "Tá dược quyết định nồng độ thuốc ở trạng thái hòa tan tự do (Cv) và thúc đẩy sự phân chia hoạt chất rời khỏi tá dược để thâm nhập vào lớp sừng (Km); thay đổi tá dược có thể chuyển một hoạt chất sang nhóm hiệu lực hoàn toàn khác."
+  },
+  {
+   "q": "Các ưu điểm lý thuyết nổi bật của phương thức phân phối thuốc qua da (transdermal drug delivery)?",
+   "a": "Tránh hiện tượng chuyển hóa bước đầu qua gan, tránh thoái giáng và kích ứng đường tiêu hóa, cung cấp nồng độ thuốc hằng định liên tục trong máu (tránh đỉnh gây độc và đáy mất hiệu lực), và tăng cường tuân thủ điều trị."
+  },
+  {
+   "q": "Đặc điểm lý hóa lý tưởng của hoạt chất dùng trong các miếng dán phân phối thuốc qua da thông thường?",
+   "a": "Liều dùng hàng ngày thấp (<10 mg/ngày), khối lượng phân tử nhỏ (<400 Da), độ ưa lipid vừa phải (hệ số phân bố octanol-nước cân bằng) để vừa tan trong lipid lớp sừng vừa khuếch tán được vào mô sống bên dưới."
+  },
+  {
+   "q": "Biện pháp băng bịt (occlusion) kéo dài tăng cường tính thấm của thuốc qua da theo cơ chế nào?",
+   "a": "Băng bịt ngăn cản bốc hơi nước làm ứ dịch hydration lớp sừng, khiến tế bào sừng trương to, các khoang khuyết hổng (lacunae) gian bào giãn rộng và kết nối với nhau tạo thành các 'lỗ thấm' (pores) liên tục cho thuốc khuếch tán."
+  },
+  {
+   "q": "Cơ chế vận chuyển thuốc qua da của kỹ thuật điện di ion (iontophoresis) và mở lỗ xung điện (electroporation)?",
+   "a": "Iontophoresis dùng dòng điện thế thấp liên tục (<10 V) đẩy phân tử tích điện bằng lực điện chuyển (electromigration) và kéo nước (electroosmosis); Electroporation dùng xung điện thế cao ngắn (>100 V) tạo lỗ thủng tạm thời trên màng đôi lipid."
+  },
+  {
+   "q": "Nguyên lý hoạt động và ưu điểm của hệ thống vi kim (microneedles) trong phân phối dược phẩm đại phân tử?",
+   "a": "Các kim siêu nhỏ (100–1000 μm) xuyên thủng cơ học lớp sừng để đưa trực tiếp peptide, vaccine, insulin vào biểu bì/trung bì nhú mà không chạm tới đầu tận thần kinh cảm giác tự do ở sâu nên hoàn toàn không gây đau."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Để duy trì chức năng hàng rào thấm bình thường của lớp sừng, ba loại lipid chủ chốt phải hiện diện theo tỷ lệ mol xấp xỉ là bao nhiêu?",
+   "o": [
+    "1 : 1 : 1 giữa ceramide, cholesterol và acid béo tự do",
+    "3 : 1 : 1 giữa ceramide, cholesterol và acid béo tự do",
+    "1 : 2 : 1 giữa ceramide, cholesterol và acid béo tự do",
+    "2 : 2 : 1 giữa ceramide, cholesterol và acid béo tự do"
+   ],
+   "a": 0,
+   "e": "Ba thành phần lipid chính của màng phiến gian bào lớp sừng gồm ceramide, cholesterol và acid béo tự do phải tồn tại theo tỷ lệ mol cân bằng xấp xỉ 1:1:1. Bất kỳ sự xáo trộn đáng kể nào của tỷ lệ mol này đều làm suy giảm cấu trúc phiến và phá vỡ hàng rào bảo vệ."
+  },
+  {
+   "q": "Bào quan nội bào nào ở lớp hạt chịu trách nhiệm tổng hợp, đóng gói và xuất bào tiền chất lipid cùng enzym vào khoang gian bào thượng bì?",
+   "o": [
+    "Lysosome thứ cấp biểu bì",
+    "Thể phiến (thể Odland)",
+    "Bộ máy Golgi bề mặt",
+    "Không bào tự thực tế bào"
+   ],
+   "a": 1,
+   "e": "Thể phiến (lamellar bodies / thể Odland) là các bào quan hình trứng chuyên biệt có nguồn gốc từ bộ máy Golgi ở lớp tế bào gai trên và tế bào hạt, chứa lipid tiền chất, enzym chế biến và các peptide kháng khuẩn chuẩn bị xuất bào."
+  },
+  {
+   "q": "Enzym nào sau đây hoạt động tối ưu trong môi trường acid ngoại bào để chuyển hóa glucosylceramide thành ceramide cấu trúc?",
+   "o": [
+    "Steroid sulfatase thượng bì",
+    "Phospholipase A2 chế tiết",
+    "β-glucocerebrosidase acid",
+    "Sphingomyelinase trung tính"
+   ],
+   "a": 2,
+   "e": "β-glucocerebrosidase là enzym chế biến lipid ngoại bào được bài tiết từ thể phiến, hoạt động tối ưu ở pH acid (khoảng 5,6) để thủy phân glucosylceramide thành ceramide, thành phần không thể thiếu của màng phiến lớp sừng."
+  },
+  {
+   "q": "Yếu tố dưỡng ẩm tự nhiên (Natural Moisturizing Factor - NMF) có nguồn gốc nội sinh chủ yếu từ quá trình phân giải protein nào?",
+   "o": [
+    "Sự phân cắt desmoglein-1",
+    "Thoái giáng chuỗi keratin 1",
+    "Sự phân giải loricrin bì",
+    "Quá trình phân giải filaggrin"
+   ],
+   "a": 3,
+   "e": "Profilaggrin trong các hạt keratohyalin được phân cắt thành các đơn vị filaggrin giúp kết tụ các bó sợi keratin. Tại các lớp sừng phía trên, filaggrin bị phân giải hoàn toàn thành các acid amin tự do và dẫn xuất như pyrrolidone carboxylic acid (PCA) tạo nên NMF giữ ẩm."
+  },
+  {
+   "q": "Theo định luật khuếch tán Fick thứ nhất, đại lượng nào sau đây tỷ lệ nghịch với tốc độ thấm qua da (flux J) của một hoạt chất bôi tại chỗ?",
+   "o": [
+    "Chiều dày đường dẫn truyền qua lớp sừng",
+    "Nồng độ bão hòa của thuốc trong tá dược",
+    "Hệ số phân bố hoạt chất tá dược - mô da",
+    "Hệ số khuếch tán của thuốc trong chất nền"
+   ],
+   "a": 0,
+   "e": "Phương trình Fick: J = (Km * D * Cv) / L. Tốc độ thấm qua da (J) tỷ lệ thuận với hệ số phân bố (Km), hệ số khuếch tán (D) và nồng độ thuốc hòa tan trong tá dược (Cv), nhưng tỷ lệ nghịch với chiều dài đường khuếch tán (L), tức chiều dày lớp sừng."
+  },
+  {
+   "q": "Đặc tính lý hóa nào sau đây là tiêu chuẩn lý tưởng nhất của một phân tử thuốc để phân phối qua da bằng miếng dán thông thường?",
+   "o": [
+    "Khối lượng phân tử >1000 Da và rất ưa nước",
+    "Khối lượng phân tử <400 Da và ưa lipid vừa phải",
+    "Khối lượng phân tử <100 Da và mang điện tích cao",
+    "Khối lượng phân tử >5000 Da và cấu trúc xoắn peptid"
+   ],
+   "a": 1,
+   "e": "Để thâm nhập thụ động qua lớp sừng trong miếng dán thông thường, phân tử thuốc cần có kích thước phân tử nhỏ (<400–500 Da), hoạt lực mạnh đòi hỏi liều hàng ngày thấp (<10 mg/ngày) và tính ưa lipid vừa phải để vượt qua cả chất nền lipid lẫn pha nước bên dưới."
+  },
+  {
+   "q": "Biện pháp băng bịt kín (occlusion) kéo dài giúp tăng cường đáng kể tính thấm qua da của các hoạt chất tại chỗ chủ yếu thông qua hiện tượng nào?",
+   "o": [
+    "Làm giảm sản xuất acid béo tự do ngoại bào",
+    "Làm tăng nhiệt độ da kích hoạt men phân giải",
+    "Gây ứ nước làm giãn nở mạng lưới lỗ thấm gian bào",
+    "Hòa tan hoàn toàn màng bao cornified envelope"
+   ],
+   "a": 2,
+   "e": "Băng bịt ngăn cản bốc hơi nước bề mặt làm ứ nước (hydration) lớp sừng sau 24–48 giờ. Hiện tượng này làm tế bào sừng phù to và làm giãn nở các khoang khuyết hổng (lacunar domains), tạo thành mạng lưới kênh lỗ thấm liên tục giúp thuốc dễ khuếch tán."
+  },
+  {
+   "q": "Kỹ thuật điện di ion (iontophoresis) vận chuyển các phân tử hoạt chất qua da chủ yếu dựa trên nguyên lý dẫn truyền vật lý nào?",
+   "o": [
+    "Tạo sóng xung kích phá vỡ màng đôi lipid bì",
+    "Đốt cháy bốc hơi tức thì các tế bào lớp sừng",
+    "Dùng áp lực cơ học đẩy thuốc qua lỗ chân lông",
+    "Dùng dòng điện thế thấp đẩy phân tử mang điện tích"
+   ],
+   "a": 3,
+   "e": "Điện di ion (iontophoresis) sử dụng dòng điện một chiều liên tục có điện thế thấp (<10 V) để đẩy các ion hoạt chất mang điện cùng dấu vào sâu trong mô da qua lực điện chuyển (electromigration), đồng thời vận chuyển các phân tử trung hòa qua dòng đối lưu electroosmosis."
+  },
+  {
+   "q": "Điểm khác biệt then chốt về mặt nguyên lý kỹ thuật giữa phương pháp mở lỗ bằng xung điện (electroporation) và điện di ion (iontophoresis) là gì?",
+   "o": [
+    "Dùng các xung điện thế cao ngắn tạo lỗ thủng màng",
+    "Chỉ dùng dòng điện xoay chiều với tần số siêu âm cao",
+    "Không thể áp dụng đối với các phân tử peptide lớn",
+    "Chỉ tác động chọn lọc trên nang lông và tuyến mồ hôi"
+   ],
+   "a": 0,
+   "e": "Khác với iontophoresis (dòng điện liên tục điện thế thấp <10 V đẩy điện tích), electroporation áp dụng các xung điện thế rất cao (>100 V) trong thời gian siêu ngắn (mili-giây) để gây rối loạn cấu trúc và tạo các lỗ vi thể thoáng qua trên màng lipid thượng bì."
+  },
+  {
+   "q": "Khi một vị trí da bị tổn thương hàng rào thấm được ngâm trong dung dịch đệm có pH trung tính (pH ~7,4), hiện tượng gì sẽ xảy ra?",
+   "o": [
+    "Hàng rào da tăng tốc độ hồi phục nhanh hơn bình thường",
+    "Quá trình phục hồi tính toàn vẹn của hàng rào bị chậm trễ",
+    "Các enzym chế biến thể phiến hoạt động với hiệu suất tối đa",
+    "Sự bài tiết filaggrin và tạo hạt keratohyalin được thúc đẩy"
+   ],
+   "a": 1,
+   "e": "Sự acid hóa ngoại bào là điều kiện tiên quyết cho cân bằng nội môi hàng rào. Khi da bị tổn thương được tiếp xúc với môi trường đệm trung tính (pH 7,4), hoạt tính của các men β-glucocerebrosidase và aSMase bị ức chế, dẫn đến làm chậm trễ quá trình phục hồi hàng rào."
+  },
+  {
+   "q": "Sóng siêu âm tần số thấp (low-frequency sonophoresis, <100 kHz) làm tăng mạnh tính thấm của da qua cơ chế vật lý chủ yếu nào?",
+   "o": [
+    "Gia nhiệt trực tiếp làm tan chảy keratin lớp sừng",
+    "Phân cực điện trường bề mặt tế bào biểu bì sừng",
+    "Tạo các bọt khí xâm thực cơ học làm xáo trộn lipid",
+    "Kích thích giãn mạch mao mạch trung bì tức thì"
+   ],
+   "a": 2,
+   "e": "Siêu âm tần số thấp (<100 kHz) tác động chủ yếu thông qua hiện tượng tạo lỗ rỗng âm học (acoustic cavitation): sự hình thành và sụp đổ dữ dội của các vi bọt khí trong môi trường chất lỏng tạo sóng xung kích cơ học làm xáo trộn và mất trật tự màng phiến lipid."
+  },
+  {
+   "q": "Hệ thống vi kim (microneedles) mang lại ưu thế vượt trội nào trong kỹ thuật phân phối các hoạt chất sinh học (insulin, hormone, vaccine)?",
+   "o": [
+    "Tăng thời gian bán hủy của thuốc trong huyết tương",
+    "Kéo dài thời gian phóng thích thuốc lên tới nhiều tháng",
+    "Tự tiêu biến trong mô mỡ dưới da mà không cần rút ra",
+    "Xuyên qua lớp sừng vận chuyển thuốc mà không kích thích đau"
+   ],
+   "a": 3,
+   "e": "Vi kim có chiều dài thiết kế chính xác (thường 100–1000 μm) đủ để xuyên qua lớp sừng bất thấm nhưng không chạm tới các đầu tận dây thần kinh cảm giác tự do ở trung bì sâu, giúp đưa các đại phân tử như protein hay vaccine vào da hiệu quả mà hoàn toàn không đau."
+  }
+ ],
+ "imgq": [],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

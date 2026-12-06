@@ -1,0 +1,221 @@
+{
+ "ch": 144,
+ "section": 21,
+ "title_vi": "Dụng cụ và vật liệu đóng vết thương",
+ "title_en": "Wound Closure Materials and Instruments",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt được các đặc tính vật lý và sinh học của các loại chỉ khâu phẫu thuật (đơn sợi so với bện, tự tiêu so với không tiêu, tính đàn hồi, độ dẻo và tính nhớ).",
+  "Lựa chọn được loại chỉ và cỡ chỉ khâu phù hợp cho từng lớp mô (trung bì, biểu bì, niêm mạc) và từng vùng giải phẫu (mặt, thân mình, chi).",
+  "Mô tả được các đặc điểm giải phẫu kim khâu phẫu thuật (độ cong, thân kim, đầu cắt thường so với cắt ngược/reverse cutting).",
+  "Nhận biết và xử trí đúng các biến chứng liên quan đến chỉ khâu (phản ứng dị vật, áp xe vô khuẩn do chỉ, chỉ trồi/spitting suture).",
+  "Trình bày được công dụng và nguyên tắc sử dụng các dụng cụ phẫu thuật da cơ bản (dao mổ, kìm mang kim, nhíp phẫu tích, kéo bóc tách và keo sinh học)."
+ ],
+ "read": [
+  {
+   "t": "Các đặc tính kỹ thuật của chỉ khâu theo USP (Suture Attributes and USP Definitions)"
+  },
+  {
+   "t": "Chỉ phẫu thuật tự tiêu (Absorbable Sutures)"
+  },
+  {
+   "t": "Chỉ phẫu thuật không tiêu (Non-Absorbable Sutures)"
+  },
+  {
+   "t": "Lựa chọn chỉ khâu theo vùng giải phẫu (Suture Selection by Site)"
+  },
+  {
+   "t": "Biến chứng liên quan đến chỉ khâu và xử trí (Suture Reactions and Complications)"
+  },
+  {
+   "t": "Cấu tạo và phân loại kim phẫu thuật (Needle Anatomy and Shapes)"
+  },
+  {
+   "t": "Vật liệu đóng da thay thế: Keo dán mô và băng dán vết thương (Tissue Adhesives and Closure Tapes)"
+  },
+  {
+   "t": "Dụng cụ phẫu thuật da: Dao mổ, kìm mang kim, nhíp và kéo (Surgical Instruments)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Độ bền kéo nội tại (tensile strength) của vết thương phục hồi như thế nào sau phẫu thuật?",
+   "a": "Trong 1-2 tuần đầu sau phẫu thuật, độ bền kéo tự thân của vết thương chỉ đạt khoảng 7-10% so với độ bền của da lành nguyên vẹn; sau 5 tuần đạt khoảng 60%. Do đó, chỉ khâu tự tiêu vùi trung bì là yếu tố chịu lực cơ học chủ yếu để phòng ngừa bục vết thương trong giai đoạn này."
+  },
+  {
+   "q": "Ưu điểm và nhược điểm chính của chỉ đơn sợi (monofilament) so với chỉ đa sợi bện (braided multifilament) là gì?",
+   "a": "Chỉ đơn sợi có hệ số ma sát thấp, trượt êm qua mô và ít mao dẫn nên giảm nguy cơ ứ đọng vi khuẩn (thích hợp cho vết thương nhiễm bẩn); tuy nhiên chỉ đơn sợi cứng hơn, có tính nhớ cao và độ giữ nút buộc kém hơn nên cần buộc thêm nhiều vòng khóa nút. Chỉ bện mềm mại, dễ thao tác và nút buộc chắc nhưng có tính mao dẫn cao hơn."
+  },
+  {
+   "q": "Đặc tính của chỉ khâu polypropylene (Prolene) và chỉ định ưu tiên của nó trong phẫu thuật da là gì?",
+   "a": "Polypropylene là chỉ đơn sợi tổng hợp không tiêu, phản ứng mô cực thấp, có hệ số ma sát rất thấp và tính dẻo cao. Nhờ khả năng trượt rút qua mô rất nhẹ nhàng mà không làm rách mô, đây là lựa chọn số một cho mũi khâu luồn dưới biểu bì liên tục (running subcuticular suture)."
+  },
+  {
+   "q": "Sự khác biệt về thời gian giữ độ bền kéo giữa polyglactin 910 (Vicryl) và polydioxanone (PDS II) là gì?",
+   "a": "Vicryl (chỉ bện tự tiêu tổng hợp) giữ khoảng 75% độ bền kéo ở ngày 14 và 50% ở ngày 21, tiêu hoàn toàn sau 60-90 ngày. PDS II (chỉ đơn sợi tự tiêu tổng hợp) giữ độ bền kéo lâu hơn nhiều (khoảng 70% ở tuần thứ 2 và 50% ở tuần thứ 4, tiêu hoàn toàn sau 180 ngày), rất thích hợp cho vết mổ chịu lực căng lớn ở thân mình hoặc gốc chi."
+  },
+  {
+   "q": "Chỉ catgut phẫu thuật (surgical gut) có nguồn gốc từ đâu và tại sao catgut thường (plain gut) hiện nay ít được dùng?",
+   "a": "Catgut được chế tạo từ lớp dưới niêm mạc ruột cừu hoặc thanh mạc ruột bò. Catgut thường tiêu nhanh qua hiện tượng thực bào enzyme (mất độ bền trong 7-10 ngày) và gây phản ứng viêm mô rất mạnh. Catgut chromic được xử lý muối crom để làm chậm tiêu hóa và giảm phản ứng mô, thường chỉ dùng khâu niêm mạc miệng hoặc cố định mảnh ghép da."
+  },
+  {
+   "q": "Kim khâu cắt ngược (reverse cutting needle) có cấu tạo đầu kim như thế nào và ưu điểm vượt trội gì so với kim cắt thường (conventional cutting)?",
+   "a": "Kim cắt ngược có mặt cắt tam giác với bờ cắt sắc nằm ở mặt lồi phía ngoài của vòng cung kim, mặt phẳng tì vào mặt lõm phía trong lòng vết thương. Cấu tạo này giúp ngăn ngừa hiện tượng cạnh sắc cắt xé mép mép mô khi kéo chỉ căng lên, giảm tối đa nguy cơ rách mép da."
+  },
+  {
+   "q": "Ý nghĩa của ký hiệu cỡ chỉ USP (như 3-0, 5-0, 6-0) là gì?",
+   "a": "Hệ thống USP biểu thị đường kính chỉ khâu bằng các bội số của số không; càng nhiều số không thì đường kính sợi chỉ càng nhỏ (ví dụ 6-0 nhỏ và mảnh hơn 5-0, và 5-0 nhỏ hơn 3-0). Nguyên tắc là chọn cỡ chỉ nhỏ nhất vẫn đảm bảo đủ lực giữ vết mổ để hạn chế tối đa sẹo chân chỉ."
+  },
+  {
+   "q": "Nguyên nhân và xử trí một trường hợp tạo áp xe chỉ khâu (suture abscess) hoặc chỉ trồi (spitting suture) là gì?",
+   "a": "Đây thường là phản ứng đào thải dị vật vô khuẩn của cơ thể đối với nút chỉ khâu vùi dưới da (đặc biệt là chỉ tiêu chậm hoặc chỉ đa sợi bện). Xử trí căn bản là gắp rút bỏ nút chỉ khâu nguyên nhân (bằng nhíp mịn hoặc chích nhẹ da bằng lưỡi dao số 11 để lấy chỉ), không cần dùng kháng sinh toàn thân trừ khi có bằng chứng nhiễm khuẩn thứ phát."
+  },
+  {
+   "q": "Kéo bóc tách Metzenbaum (Metzenbaum scissors) có đặc điểm cấu tạo gì và phù hợp cho thao tác nào?",
+   "a": "Kéo Metzenbaum có cán dài và lưỡi cắt ngắn tù ở đầu (tỷ lệ cán trên lưỡi cao), giúp kiểm soát độ mở góc cắt tinh vi và an toàn, là công cụ tiêu chuẩn để bóc tách giải phóng tổ chức (undermining) sắc hoặc tù dưới da mà không làm thủng rách mạch máu lớn."
+  },
+  {
+   "q": "Tại sao nhíp có mấu (toothed tissue forceps như Adson 1x2 mấu) lại ít gây dập nát mô hơn nhíp không mấu có khía (serrated thumb forceps)?",
+   "a": "Nhíp có mấu nhọn đối xứng giữ chặt mô chắc chắn chỉ với lực ép ngón tay rất nhẹ tại điểm mấu tiếp xúc nhỏ. Ngược lại, nhíp không mấu đòi hỏi phẫu thuật viên phải bóp lực rất mạnh mới kẹp giữ được mô da trơn trượt, gây dập nát thiếu máu cục bộ lan rộng ở mép da."
+  },
+  {
+   "q": "Vật liệu keo dán mô octylcyanoacrylate (Dermabond) có chỉ định và lưu ý kỹ thuật gì khi sử dụng?",
+   "a": "Keo dán mô octylcyanoacrylate dùng để khép kín lớp biểu bì cho các vết thương thẳng, sạch và hầu như không còn lực căng (đã được triệt tiêu lực căng bằng các mũi khâu vùi trung bì tốt). Cần ép sát mép da và tuyệt đối không để keo chảy lọt vào bên trong lòng vết thương vì sẽ cản trở quá trình liền thương."
+  },
+  {
+   "q": "Đặc tính của lưỡi dao mổ số 15, số 10 và số 11 trong phẫu thuật da là gì?",
+   "a": "Lưỡi số 15 có bụng cong nhỏ tinh tế, vùng cắt sắc nhất là phần bụng dao, là lưỡi dao phổ biến nhất trong phẫu thuật da thông thường và vùng mặt; lưỡi số 10 có bụng cong lớn dùng cho các đường rạch dài ở lưng hoặc thân mình; lưỡi số 11 mũi nhọn thẳng dùng để chích rạch dẫn lưu mủ, rạch nang milia hoặc cắt chỉ."
+  },
+  {
+   "q": "Loại chỉ nào thường được chọn cho khâu vùi trung bì và khâu bề mặt biểu bì ở vùng mặt?",
+   "a": "Ở vùng mặt, lớp trung bì thường khâu bằng chỉ tự tiêu tổng hợp cỡ 4-0 hoặc 5-0 (như polyglactin 910 hoặc poliglecaprone 25); lớp biểu bì thường khâu bằng chỉ đơn sợi không tiêu 5-0 hoặc 6-0 (nylon hoặc polypropylene) và cắt chỉ sớm sau 5-7 ngày để tránh sẹo chân chỉ."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tại sao kim khâu có đầu cắt ngược (reverse cutting needle) lại là loại kim được sử dụng phổ biến nhất trong phẫu thuật da?",
+   "o": [
+    "Bờ cắt sắc nằm ở mặt lồi phía ngoài giúp giảm nguy cơ rách đứt mép vết thương khi siết chỉ.",
+    "Thân kim tròn hoàn toàn giúp đi xuyên qua mô liên kết mà không tạo vết rạch.",
+    "Cạnh sắc nằm ở mặt lõm bên trong giúp cắt xuyên qua màng xương dễ dàng.",
+    "Đầu kim có ngạnh đặc biệt giúp giữ cố định nút chỉ khâu không bị tuột trượt."
+   ],
+   "a": 0,
+   "e": "Kim cắt ngược có cạnh sắc nằm ở mặt ngoài cung cong, mặt trong tì vào mép vết thương là một mặt phẳng rộng, nhờ đó khi kéo chỉ lên lực ép phân tán đều và không làm xé đứt mép vạt mô như kim cắt thường."
+  },
+  {
+   "q": "Loại chỉ khâu nào sau đây có hệ số ma sát thấp nhất và là lựa chọn hàng đầu cho kỹ thuật khâu luồn liên tục dưới biểu bì (running subcuticular suture)?",
+   "o": [
+    "Chỉ tơ tự nhiên (Silk).",
+    "Chỉ bện polyglactin 910 (Vicryl).",
+    "Chỉ đơn sợi polypropylene (Prolene).",
+    "Chỉ bện polyglycolic acid (Dexon)."
+   ],
+   "a": 2,
+   "e": "Polypropylene (Prolene) có hệ số ma sát cực thấp, trơn bóng và không dính mô, cho phép rút sợi chỉ sau 10-14 ngày một cách êm ái mà không gây đau hay rách toác vết mổ khâu vùi."
+  },
+  {
+   "q": "So với các loại chỉ tự tiêu khác, ưu điểm vượt trội nhất của chỉ đơn sợi polydioxanone (PDS II) khi sử dụng trong phẫu thuật da là gì?",
+   "o": [
+    "Duy trì độ bền kéo kéo dài (giữ khoảng 50% độ bền kéo sau 4 tuần).",
+    "Tự tiêu hoàn toàn trong vòng chưa đầy 10 ngày sau phẫu thuật.",
+    "Độ mềm mại và khả năng giữ nút buộc xuất sắc như chỉ tơ tự nhiên.",
+    "Có tính mao dẫn cao giúp dẫn lưu dịch vết thương ra bên ngoài."
+   ],
+   "a": 0,
+   "e": "PDS II là chỉ tự tiêu đơn sợi có thời gian duy trì lực giữ mô kéo dài nhất (còn ~70% ở tuần thứ 2 và ~50% ở tuần thứ 4), rất thích hợp cho vết khâu chịu lực căng cao ở thân mình hoặc các khớp."
+  },
+  {
+   "q": "Trong một ca phẫu thuật da có nguy cơ nhiễm bẩn cao, tại sao phẫu thuật viên nên ưu tiên lựa chọn chỉ đơn sợi (monofilament) hơn chỉ đa sợi bện (braided)?",
+   "o": [
+    "Chỉ đơn sợi có độ đàn hồi kém hơn giúp cố định vết thương bất động.",
+    "Chỉ đơn sợi tan nhanh hơn nên không để lại dị vật lâu trong cơ thể.",
+    "Chỉ đơn sợi không có các khe kẽ mao dẫn nên hạn chế nơi trú ẩn và phát triển của vi khuẩn.",
+    "Chỉ đơn sợi có khả năng tiết ra các chất kháng khuẩn ion hóa trực tiếp."
+   ],
+   "a": 2,
+   "e": "Chỉ đa sợi bện có cấu trúc mao dẫn cao, vi khuẩn dễ dàng chui lọt vào các khoảng trống giữa các sợi tơ và được bảo vệ khỏi sự thực bào của bạch cầu. Chỉ đơn sợi bề mặt nhẵn bóng không có khe kẽ nên an toàn hơn nhiều trong môi trường nhiễm khuẩn."
+  },
+  {
+   "q": "Một bệnh nhân sau mổ 3 tuần xuất hiện nốt sẩn đỏ có mụn mủ nhỏ ngay tại vị trí vết mổ ở lưng, xung quanh không sưng nóng đỏ đau lan tỏa. Khám thấy một đầu nút chỉ khâu nhô lên nhẹ. Xử trí thích hợp nhất là gì?",
+   "o": [
+    "Kê đơn kháng sinh cephalosporin thế hệ một uống liên tục trong 14 ngày.",
+    "Rút hoặc cắt bỏ nút chỉ khâu kích thích mà không cần dùng kháng sinh toàn thân.",
+    "Rạch mở toang toàn bộ vết mổ để dẫn lưu và để sẹo liền thương thì hai.",
+    "Tiêm triamcinolone acetonide trực tiếp vào tổn thương để giảm viêm."
+   ],
+   "a": 1,
+   "e": "Đây là phản ứng áp xe vô khuẩn do chỉ khâu đào thải (suture spitting). Biện pháp căn bản và dứt điểm là rút bỏ dị vật sợi chỉ; phản ứng viêm sẽ tự thoái lui nhanh chóng mà không cần kháng sinh nếu không có nhiễm trùng mô bào kèm theo."
+  },
+  {
+   "q": "Kẹp phẫu tích kẹp mô nào sau đây được thiết kế tinh tế với đầu cực nhỏ (≤0.6 mm), đặc biệt thích hợp cho thao tác khâu da vùng mặt và mi mắt?",
+   "o": [
+    "Kẹp phẫu tích Adson 1x2 mấu tiêu chuẩn.",
+    "Kẹp phẫu tích Bishop-Harmon.",
+    "Kẹp phẫu tích Russian.",
+    "Kẹp kẹp ruột non Doyen."
+   ],
+   "a": 1,
+   "e": "Nhíp Bishop-Harmon là dụng cụ phẫu tích vi phẫu cực kỳ tinh tế, đầu rất nhỏ và nhẹ, chuyên dùng cho phẫu thuật mi mắt và da mặt mỏng manh."
+  },
+  {
+   "q": "Kéo phẫu thuật có đặc điểm cán dài và lưỡi ngắn đầu tù, được sử dụng rộng rãi nhất để bóc tách giải phóng tổ chức (undermining) trong phẫu thuật tạo hình da là loại nào?",
+   "o": [
+    "Kéo cắt chỉ chuyên dụng Spencer.",
+    "Kéo phẫu thuật vạt da Gradle Supercut.",
+    "Kéo bóc tách chuyên dụng Baby Metzenbaum.",
+    "Kéo cắt băng vải đầu tù chuẩn Lister."
+   ],
+   "a": 2,
+   "e": "Kéo Metzenbaum (đặc biệt là Baby Metzenbaum trong phẫu thuật da) có tỷ lệ chiều dài cán trên lưỡi lớn và đầu lưỡi cong tù nhẹ, là thiết kế lý tưởng cho phẫu tích bóc tách giải phóng vạt da an toàn."
+  },
+  {
+   "q": "Lưỡi dao mổ nào sau đây có hình dạng mũi nhọn thẳng thon nhọn, thường được dùng để rạch dẫn lưu ổ áp xe, rạch túi milia hoặc chích cắt chỉ khâu vùi?",
+   "o": [
+    "Lưỡi dao mổ số 10.",
+    "Lưỡi dao mổ số 15.",
+    "Lưỡi dao mổ số 11.",
+    "Lưỡi dao mổ số 20."
+   ],
+   "a": 2,
+   "e": "Lưỡi dao số 11 có hình tam giác thẳng nhọn hoắt, lý tưởng cho động tác đâm chích chính xác (stab incision) để mở áp xe, chích nang milia hoặc chích da lấy sợi chỉ vùi."
+  },
+  {
+   "q": "Chỉ phẫu thuật Vicryl Rapide (polyglactin 910 bị thủy phân một phần) có đặc tính lâm sàng nổi bật nào khiến nó rất tiện lợi khi dùng cho trẻ em?",
+   "o": [
+    "Tự rụng và tiêu biến trong vòng 7 đến 14 ngày nên không cần phải cắt chỉ.",
+    "Có độ bền kéo vĩnh viễn không bao giờ bị cơ thể hấp thu.",
+    "Không gây ra bất kỳ phản ứng viêm nào ở cả mô mỡ và cơ vân.",
+    "Có tính nhớ rất cao giúp giữ nút chỉ mở rộng khi có phù nề mô."
+   ],
+   "a": 0,
+   "e": "Vicryl Rapide được chiếu xạ để làm giảm trọng lượng phân tử, làm sợi chỉ phân rã rất nhanh và tự bong tróc khỏi bề mặt da trong vòng 7-14 ngày, tránh được nỗi sợ hãi và đau đớn khi phải cắt chỉ ở trẻ em hoặc người khó hợp tác."
+  },
+  {
+   "q": "Lớp trung bì của vết mổ lớn tại vùng lưng (nơi có lực căng rất cao và trung bì dày) nên được ưu tiên đóng bằng loại chỉ khâu nào sau đây?",
+   "o": [
+    "Chỉ catgut thường 5-0 (plain gut) tiêu nhanh.",
+    "Chỉ tơ tự nhiên 6-0 (silk) phản ứng viêm cao.",
+    "Chỉ tự tiêu tổng hợp 3-0 (Vicryl hay PDS II).",
+    "Chỉ thép không gỉ bện 1-0 chịu lực rất cao."
+   ],
+   "a": 2,
+   "e": "Vùng lưng có trung bì rất dày và chịu lực căng cơ thể rất lớn, do đó khâu vùi trung bì cần dùng chỉ tự tiêu cỡ 3-0 bền vững (như Vicryl, PDS II hoặc Maxon) kết hợp với kim thân khỏe như PS-2 để không bị cong gãy khi xuyên qua lớp trung bì xơ chắc."
+  },
+  {
+   "q": "Khi dán keo sinh học 2-octylcyanoacrylate (Dermabond) để đóng mép biểu bì sau khi đã khâu vùi trung bì, thao tác kỹ thuật nào sau đây là BẮT BUỘC để tránh biến chứng?",
+   "o": [
+    "Bơm keo trực tiếp vào sâu trong khoang đáy vết mổ trước khi khâu trung bì.",
+    "Phải khép sát hai mép da phẳng khít trước khi quét keo lên trên bề mặt lớp biểu bì.",
+    "Đắp gạc ướt tẩm cồn lên ngay sau khi quét keo để làm đông khô keo.",
+    "Kéo căng tách rộng hai mép da khoảng 2 mm để keo tạo thành cầu nối dẻo."
+   ],
+   "a": 1,
+   "e": "Hai mép da phải được giữ áp sát hoàn hảo với nhau trước khi quét keo trên bề mặt; tuyệt đối không để keo lọt vào khoảng hở giữa hai mép vết thương vì keo sẽ đông cứng tạo thành dị vật ngăn cản tế bào sừng di cư liền thương."
+  }
+ ],
+ "imgq": [],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

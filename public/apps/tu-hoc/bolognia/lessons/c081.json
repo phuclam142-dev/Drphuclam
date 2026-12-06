@@ -1,0 +1,318 @@
+{
+ "ch": 81,
+ "section": 12,
+ "title_vi": "Các bệnh do vi-rút khác",
+ "title_en": "Other Viral Diseases",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt đặc điểm dịch tễ, hình thái ban da và niêm mạc của các bệnh ngoại ban do vi-rút thường gặp ở trẻ em (sởi, rubella, ban đỏ nhiễm khuẩn, enterovirus).",
+  "Nắm vững tiêu chuẩn chẩn đoán lâm sàng, biến chứng phình động mạch vành và phác đồ điều trị chuẩn của bệnh Kawasaki.",
+  "Mô tả bệnh cảnh lâm sàng và tác nhân của hội chứng Gianotti-Crosti, ban một bên ngực (unilateral laterothoracic exanthem) và hội chứng đi găng đi tất (PPGSS).",
+  "Nhận biết các bệnh da do Poxvirus bao gồm bệnh đậu bò giả (pseudocowpox), ecthyma lây (orf), u mềm lây và các biến chứng của tiêm vắc-xin đậu mùa.",
+  "Xác định biểu hiện ngoài da của các bệnh sốt xuất huyết do vi-rút nguy hiểm (dengue, chikungunya, West Nile) và các vi-rút viêm gan A, B, C."
+ ],
+ "read": [
+  {
+   "t": "Nhiễm Enterovirus và bệnh tay chân miệng (Enterovirus infections)"
+  },
+  {
+   "t": "Bệnh sởi và bệnh Rubella (Measles and Rubella)"
+  },
+  {
+   "t": "Nhiễm Parvovirus B19 và hội chứng PPGSS (Parvovirus B19 and PPGSS)"
+  },
+  {
+   "t": "Hội chứng Gianotti-Crosti và ban một bên ngực (Gianotti–Crosti syndrome and laterothoracic exanthem)"
+  },
+  {
+   "t": "Nhiễm Poxvirus: Orf, Milker nodule và Molluscum (Poxvirus infections)"
+  },
+  {
+   "t": "Sốt xuất huyết do vi-rút, Dengue và Chikungunya (Viral hemorrhagic fevers, dengue and chikungunya)"
+  },
+  {
+   "t": "Biểu hiện da của nhiễm vi-rút viêm gan (Cutaneous manifestations of hepatitis)"
+  },
+  {
+   "t": "Bệnh Kawasaki (Kawasaki disease)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Tác nhân vi-rút phổ biến nhất gây bệnh tay-chân-miệng (HFMD) kinh điển và thể bùng phát nặng có biến chứng thần kinh là gì?",
+   "a": "Coxsackievirus A16 là tác nhân kinh điển phổ biến nhất; Enterovirus 71 (EV71) liên quan đến các đợt dịch lớn kèm biến chứng viêm não, phù phổi và tử vong."
+  },
+  {
+   "q": "Hạt Koplik (Koplik spots) trong bệnh sởi có đặc điểm hình thái và vị trí xuất hiện như thế nào?",
+   "a": "Các chấm nhỏ màu trắng xanh như hạt cát trên nền niêm mạc má đỏ rực, đối diện răng hàm dưới, xuất hiện 1-2 ngày trước phát ban toàn thân."
+  },
+  {
+   "q": "Đốm Forchheimer trong bệnh sởi Đức (Rubella) xuất hiện ở vị trí nào và có tính chất đặc hiệu không?",
+   "a": "Các chấm xuất huyết hoặc dát đỏ nhỏ ở khẩu cái mềm xuất hiện trong giai đoạn tiền triệu hoặc ngày đầu phát ban, nhưng không đặc hiệu cho riêng rubella."
+  },
+  {
+   "q": "Hội chứng má bị tát ('slapped cheek' appearance) là biểu hiện lâm sàng giai đoạn đầu của bệnh lý nào do vi-rút gì?",
+   "a": "Bệnh ban đỏ nhiễm khuẩn (erythema infectiosum hay bệnh thứ năm) do Parvovirus B19."
+  },
+  {
+   "q": "Hội chứng sẩn - ban xuất huyết đi găng và tất (PPGSS) có biểu hiện kinh điển do vi-rút nào gây ra?",
+   "a": "Do Parvovirus B19 (đôi khi liên quan EBV, CMV), biểu hiện ban sẩn - xuất huyết đau rát giới hạn rõ ở cổ tay và cổ chân trở xuống."
+  },
+  {
+   "q": "Nhiễm Parvovirus B19 ở phụ nữ mang thai có thể gây biến chứng nghiêm trọng nào cho thai nhi?",
+   "a": "Gây ức chế sinh hồng cầu dẫn đến thiếu máu nặng, suy tim cung lượng cao, phù thai (hydrops fetalis) và sảy thai tự nhiên."
+  },
+  {
+   "q": "Hội chứng Gianotti-Crosti (viêm da đầu chi dạng sẩn ở trẻ em) có phân bố tổn thương đặc trưng ở đâu?",
+   "a": "Các sẩn đồng dạng màu đỏ hoặc hồng đối xứng ở mặt, mông và mặt duỗi tứ chi, thường hoàn toàn chừa lại vùng thân mình."
+  },
+  {
+   "q": "Ban một bên ngực (unilateral laterothoracic exanthem / APEC) có đặc điểm lan rộng như thế nào?",
+   "a": "Khởi phát một bên gần nếp gấp nách hoặc bẹn, sau đó lan ly tâm tại chỗ và có thể lan nhẹ sang bên đối diện sau 1-2 tuần nhưng vẫn giữ ưu thế rõ rệt một bên."
+  },
+  {
+   "q": "Bệnh Orf (ecthyma contagiosum) lây truyền sang người từ loài động vật nào và do vi-rút thuộc chi nào?",
+   "a": "Lây truyền từ cừu và dê non qua tiếp xúc trực tiếp, do vi-rút Parapoxvirus thuộc họ Poxviridae."
+  },
+  {
+   "q": "Tiêu chuẩn chẩn đoán bệnh Kawasaki kinh điển gồm sốt kéo dài ít nhất 5 ngày kèm bao nhiêu trong số 5 tiêu chuẩn lâm sàng chính?",
+   "a": "Kèm ít nhất 4 trong 5 tiêu chuẩn: viêm kết mạc hai bên không tiết mủ, thay đổi niêm mạc môi miệng, biến đổi đầu chi, ban đa dạng toàn thân và hạch cổ >1.5 cm."
+  },
+  {
+   "q": "Dấu hiệu da nào ở vùng đáy chậu có giá trị gợi ý chẩn đoán sớm bệnh Kawasaki ở trẻ nhỏ?",
+   "a": "Ban đỏ đậm màu và bong vảy da sớm ở vùng bẹn đáy chậu (perineal erythema and desquamation) ngay trong những ngày đầu sốt."
+  },
+  {
+   "q": "Biến chứng nguy hiểm nhất của bệnh Kawasaki nếu không được điều trị kịp thời là gì và tỷ lệ xuất hiện bao nhiêu?",
+   "a": "Phình giãn hoặc phình động mạch vành (coronary artery aneurysms), xảy ra ở 15-25% trẻ không được điều trị."
+  },
+  {
+   "q": "Phác đồ điều trị chuẩn để phòng ngừa biến chứng tim mạch trong bệnh Kawasaki gồm những thuốc nào?",
+   "a": "Immunoglobulin truyền tĩnh mạch (IVIG) liều duy nhất 2 g/kg truyền trong 10-12 giờ phối hợp aspirin liều cao (80-100 mg/kg/ngày) trong giai đoạn cấp."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bé 3 tuổi sốt nhẹ, chảy nước bọt, lòng bàn tay và mặt lòng bàn chân có nhiều mụn nước hình bầu dục trục song song nếp da, viền chỉ đỏ xung quanh. Chẩn đoán lâm sàng phù hợp nhất là gì?",
+   "o": [
+    "Bệnh tay-chân-miệng (HFMD)",
+    "Hồng ban đa dạng thể nhỏ",
+    "Thủy đậu giai đoạn sớm",
+    "Herpes simplex tái phát"
+   ],
+   "a": 0,
+   "e": "Bệnh tay-chân-miệng điển hình bởi các mụn nước nhỏ hình elip/bầu dục có quầng đỏ bao quanh ở lòng bàn tay, lòng bàn chân và các vết trợt đau ở miệng, thường do Coxsackievirus A16 hoặc Enterovirus 71."
+  },
+  {
+   "q": "Dấu hiệu lâm sàng nào xuất hiện trong khoang miệng 24 đến 48 giờ trước khi phát ban toàn thân được coi là dấu hiệu chỉ điểm đặc hiệu của bệnh sởi?",
+   "o": [
+    "Chấm xuất huyết ở lưỡi gà",
+    "Hạt Koplik ở niêm mạc má",
+    "Các vết loét nông aphthoid",
+    "Đốm Forchheimer khẩu cái"
+   ],
+   "a": 1,
+   "e": "Hạt Koplik (các đốm màu trắng xanh nhỏ trên nền niêm mạc má sung huyết đỏ đối diện răng hàm) là dấu hiệu nội ban bệnh lý đặc hiệu của bệnh sởi."
+  },
+  {
+   "q": "Bé gái 6 tuổi sau sốt nhẹ 2 ngày xuất hiện má đỏ ửng hai bên như 'má bị tát', vài ngày sau ở đùi và cánh tay xuất hiện mạng ban đỏ dạng ren hoa đăng. Vi-rút gây bệnh nào chịu trách nhiệm?",
+   "o": [
+    "Human Herpesvirus 6",
+    "Vi-rút Epstein-Barr",
+    "Vi-rút Parvovirus B19",
+    "Coxsackievirus nhóm B"
+   ],
+   "a": 2,
+   "e": "Bệnh ban đỏ nhiễm khuẩn (erythema infectiosum) do Parvovirus B19 có diễn tiến kinh điển: giai đoạn 1 má đỏ rực như bị tát, giai đoạn 2 ban đỏ dạng lưới/ren hoa văn (lacy/reticulated) ở chi và thân mình."
+  },
+  {
+   "q": "Bệnh nhân nam 24 tuổi xuất hiện sốt, phù nề đau rát kèm sẩn và xuất huyết giới hạn rất sắc nét ở hai bàn tay và hai bàn chân giống như đeo găng và mang tất. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Viêm mạch mề đay do bổ thể",
+    "Nhiễm khuẩn huyết do lậu cầu",
+    "Hội chứng PPGSS do Parvovirus",
+    "Bệnh Kawasaki khởi phát ở người lớn"
+   ],
+   "a": 2,
+   "e": "Hội chứng sẩn - ban xuất huyết đi găng và tất (papular-purpuric gloves and socks syndrome - PPGSS) có ranh giới phân bố cắt ngang sắc nét ở cổ tay và cổ chân, căn nguyên hàng đầu là Parvovirus B19."
+  },
+  {
+   "q": "Bé 2 tuổi nổi nhiều sẩn màu hồng đỏ dạng lichen đồng dạng phân bố đối xứng ở má, mông và mặt duỗi hai cẳng tay cẳng chân, thân mình hoàn toàn không có tổn thương. Hội chứng nào phù hợp nhất?",
+   "o": [
+    "Vảy phấn hồng Gibert",
+    "Dị ứng tiếp xúc toàn thân",
+    "Bệnh sởi Đức giai đoạn lui",
+    "Hội chứng Gianotti-Crosti"
+   ],
+   "a": 3,
+   "e": "Hội chứng Gianotti-Crosti (viêm da đầu chi dạng sẩn ở trẻ em) đặc trưng bởi các sẩn đồng dạng phân bố chọn lọc đối xứng ở mặt duỗi các chi, má và mông, hoàn toàn chừa vùng thân mình."
+  },
+  {
+   "q": "Một người chăn cừu xuất hiện một tổn thương sẩn đơn độc ở mu ngón tay trỏ, tiến triển thành nốt phồng nước loét trung tâm có quầng đỏ tím bao quanh. Chẩn đoán vi-rút nào nhiều khả năng nhất?",
+   "o": [
+    "Herpes simplex týp 1",
+    "Nốt của người vắt sữa",
+    "Bệnh do vi khuẩn than da",
+    "Bệnh Orf (Ecthyma lây)"
+   ],
+   "a": 3,
+   "e": "Bệnh Orf (ecthyma contagiosum) do Parapoxvirus truyền từ cừu hoặc dê bị nhiễm, tổn thương thường đơn độc ở bàn tay hoặc ngón tay tiến triển qua các giai đoạn sẩn đỏ, mụn nước dạng bia bắn rồi loét đóng vảy tiết."
+  },
+  {
+   "q": "Bé trai 18 tháng tuổi sốt 39.5°C liên tục 6 ngày, mắt đỏ không gỉ mủ, môi đỏ nứt nẻ, lưỡi dâu tây, bàn tay bàn chân phù nề đỏ và có ban đỏ bong vảy vùng bẹn. Chẩn đoán cấp thiết là gì?",
+   "o": [
+    "Sốc độc tố do liên cầu tụ cầu",
+    "Hội chứng bong vảy da SSSS",
+    "Bệnh Kawasaki thể điển hình",
+    "Hội chứng Stevens-Johnson cấp"
+   ],
+   "a": 2,
+   "e": "Bệnh nhân thỏa mãn tiêu chuẩn chẩn đoán bệnh Kawasaki (sốt kéo dài >5 ngày kèm đủ các tiêu chuẩn phụ: viêm kết mạc hai bên, thay đổi môi lưỡi, phù đỏ đầu chi và ban vùng bẹn)."
+  },
+  {
+   "q": "Để giảm thiểu tối đa nguy cơ hình thành túi phình động mạch vành ở bệnh nhân mắc bệnh Kawasaki, liệu pháp IVIG nên được bắt đầu trong khoảng thời gian nào?",
+   "o": [
+    "Trong vòng 10 ngày đầu từ khi khởi sốt",
+    "Ngay sau khi tiểu cầu tăng trên 1000 G/L",
+    "Chỉ khi siêu âm tim phát hiện giãn mạch vành",
+    "Sau khi cắt cơn sốt hoàn toàn bằng aspirin"
+   ],
+   "a": 0,
+   "e": "IVIG liều duy nhất 2 g/kg nên được dùng trong vòng 10 ngày đầu kể từ khi khởi phát sốt (tối ưu là trước ngày thứ 7) để giảm tỷ lệ tổn thương động mạch vành từ 20-25% xuống dưới 3-5%."
+  },
+  {
+   "q": "Bệnh nhân trở về từ vùng dịch châu Phi sốt cao đột ngột, đau nhức các khớp dữ dội kèm phát ban dát sẩn đỏ và tăng sắc tố da sau viêm nổi bật ở mặt. Căn nguyên nào nghĩ đến nhiều nhất?",
+   "o": [
+    "Sốt xuất huyết Dengue",
+    "Sốt phát ban Chikungunya",
+    "Nhiễm khuẩn rickettsia cắn",
+    "Sốt vàng thể xuất huyết đen"
+   ],
+   "a": 1,
+   "e": "Sốt Chikungunya lây qua muỗi Aedes, đặc trưng bởi sốt cao, viêm đa khớp đau dữ dội kéo dài và phát ban kèm theo tăng sắc tố sắc tố da dạng dát hoặc mảng nổi bật ở mặt và thân mình."
+  },
+  {
+   "q": "Dị dạng phát ban một bên ngực ở trẻ nhỏ (unilateral laterothoracic exanthem / APEC) có đặc điểm lâm sàng điển hình nào sau đây?",
+   "o": [
+    "Ban mụn nước đau rát chạy dọc theo khoanh da T4-T5",
+    "Mảng xơ cứng da giới hạn một bên có viền tím hoa cà",
+    "Ban dát sẩn bắt đầu từ hố nách một bên rồi lan ly tâm",
+    "Tổn thương mụn mủ nang lông hoại tử thành sẹo rỗ sâu"
+   ],
+   "a": 2,
+   "e": "Unilateral laterothoracic exanthem (APEC) thường khởi phát bằng dát sẩn đỏ ở vùng nếp gấp một bên (thường là nách), lan dần ra thành ngực cùng bên và tồn tại tự giới hạn trong 4-6 tuần."
+  },
+  {
+   "q": "Tác dụng phụ ngoài da nào có thể gặp sau khi tiêm vắc-xin ngừa đậu mùa (vaccinia virus) ở những người có tiền sử viêm da cơ địa?",
+   "o": [
+    "Eczema vaccinatum lan tỏa nặng",
+    "Hội chứng Lyell hoại tử biểu bì",
+    "Viêm mao mạch dị ứng xuất huyết",
+    "Lao da lan tỏa dạng kê cấp tính"
+   ],
+   "a": 0,
+   "e": "Eczema vaccinatum là biến chứng nặng, nguy cơ tử vong do tiêm vắc-xin đậu mùa trên bệnh nhân có tiền sử viêm da cơ địa, biểu hiện mụn nước bọng nước lan tỏa dữ dội khắp bề mặt da."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "81.4",
+   "img": "c081/81.4.jpg",
+   "kind": "lamsang",
+   "q": "Mụn nước nhỏ hình bầu dục có quầng đỏ bao quanh ở mặt lòng bàn chân trẻ nhỏ như trong hình là tổn thương đặc trưng của bệnh nào?",
+   "o": [
+    "Thủy đậu bội nhiễm tụ cầu",
+    "Bệnh tay-chân-miệng (HFMD)",
+    "Hồng ban đa dạng do herpes",
+    "Viêm da đầu chi mụn mủ dịch"
+   ],
+   "a": 1,
+   "e": "Mụn nước hình elip bầu dục có trục song song với vân da kèm quầng đỏ bao quanh ở lòng bàn chân là thương tổn kinh điển của bệnh tay-chân-miệng do enterovirus.",
+   "cap": "Bệnh tay-chân-miệng. Lưu ý mụn nước hình bầu dục và các dát đỏ trên mặt lòng bàn chân.",
+   "cap_en": "Fig. 81.4 Hand-foot-and-mouth disease. Oval vesicles and erythematous macules on plantar surface."
+  },
+  {
+   "id": "81.5",
+   "img": "c081/81.5.jpg",
+   "kind": "lamsang",
+   "q": "Hình ảnh phát ban dát sẩn màu hồng đỏ liên kết thành mảng bắt đầu từ vùng chân tóc sau tai lan dần xuống mặt và thân mình kèm sốt cao gợi ý bệnh gì?",
+   "o": [
+    "Bệnh sởi (Measles/Rubeola)",
+    "Bệnh ban đỏ nhiễm khuẩn parvo",
+    "Bệnh sởi Đức (Rubella)",
+    "Phát ban dị ứng thuốc thể sởi"
+   ],
+   "a": 0,
+   "e": "Bệnh sởi (measles/rubeola) biểu hiện bằng các dát sẩn màu hồng đỏ có xu hướng liên kết thành đám lớn, bắt đầu xuất hiện từ sau tai chân tóc rồi lan xuống thân mình và các chi theo thứ tự đầu mặt thân chi.",
+   "cap": "Bệnh sởi. Các dát màu hồng và các sẩn hơi gồ nhẹ.",
+   "cap_en": "Fig. 81.5 Measles. Pink macules and minimally elevated papules."
+  },
+  {
+   "id": "81.8",
+   "img": "c081/81.8.jpg",
+   "kind": "lamsang",
+   "q": "Mảng dát đỏ sung huyết kèm các chấm xuất huyết giới hạn sắc nét ở mặt lòng bàn chân kèm cảm giác đau rát như hình tương ứng với hội chứng nào?",
+   "o": [
+    "Hội chứng PPGSS (găng và tất)",
+    "Hội chứng sốc nhiễm độc tụ cầu",
+    "Viêm da tiếp xúc kích ứng giày",
+    "Viêm mạch xuất huyết Schonlein"
+   ],
+   "a": 0,
+   "e": "Hội chứng sẩn - ban xuất huyết đi găng và tất (papular-purpuric gloves and socks syndrome - PPGSS) biểu hiện bằng mảng dát đỏ phù nề kèm chấm xuất huyết giới hạn sắc nét ở bàn chân và bàn tay.",
+   "cap": "Hội chứng sẩn - ban xuất huyết đi găng và tất. Các mảng hồng ban với các chấm xuất huyết trên mặt lòng bàn chân.",
+   "cap_en": "Fig. 81.8 Papular-purpuric gloves and socks syndrome. Erythematous patches with petechiae on sole."
+  },
+  {
+   "id": "81.9",
+   "img": "c081/81.9.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhi có các dát sẩn màu hồng đỏ phân bố tập trung chủ yếu một bên hõm nách và vùng mạn sườn trái. Tình trạng này phù hợp nhất với chẩn đoán nào?",
+   "o": [
+    "Herpes zoster khoanh ngực",
+    "Ban một bên ngực (APEC)",
+    "Bệnh ấu trùng di chuyển da",
+    "Viêm da tiếp xúc dị ứng nách"
+   ],
+   "a": 1,
+   "e": "Ban một bên ngực (unilateral laterothoracic exanthem / asymmetric periflexural exanthem of childhood - APEC) biểu hiện bằng các dát sẩn đỏ khởi phát và chiếm ưu thế một bên vùng nách và mạn sườn.",
+   "cap": "Ban một bên ngực. Các dát và sẩn hồng ban liên quan đến nách trái và phần trên mạn sườn.",
+   "cap_en": "Fig. 81.9 Unilateral laterothoracic exanthem. Erythematous macules and papules in axilla and flank."
+  },
+  {
+   "id": "81.10",
+   "img": "c081/81.10.jpg",
+   "kind": "lamsang",
+   "q": "Các sẩn màu hồng đỏ kích thước đồng dạng phân bố đối xứng ở mặt duỗi đùi và cẳng chân ở trẻ nhỏ như hình ảnh là đặc trưng của hội chứng nào?",
+   "o": [
+    "Dày sừng nang lông viêm cấp",
+    "Hội chứng Gianotti-Crosti",
+    "Viêm nang lông do tụ cầu vàng",
+    "Sẩn ngứa do côn trùng đốt"
+   ],
+   "a": 1,
+   "e": "Hội chứng Gianotti-Crosti (viêm da đầu chi dạng sẩn ở trẻ em) đặc trưng bởi các sẩn đồng dạng màu đỏ hồng mọc đối xứng ở mặt duỗi tứ chi, mông và mặt.",
+   "cap": "Hội chứng Gianotti–Crosti. Các sẩn hồng ban đồng dạng trên đùi.",
+   "cap_en": "Fig. 81.10 Gianotti-Crosti syndrome. Monomorphic erythematous papules on the thigh."
+  },
+  {
+   "id": "81.12",
+   "img": "c081/81.12.jpg",
+   "kind": "lamsang",
+   "q": "Tổn thương sẩn mụn nước mủ đơn độc dạng bia bắn có ranh giới rõ và hoại tử trung tâm ở ngón tay người chăn cừu như hình gợi ý bệnh lý nào?",
+   "o": [
+    "Bệnh Orf (Ecthyma contagiosum)",
+    "Nốt của người vắt sữa (Milker)",
+    "Nhiễm nấm Sporothrix sâu ngón",
+    "Chín mé mủ do tụ cầu vàng"
+   ],
+   "a": 0,
+   "e": "Bệnh Orf (ecthyma contagiosum) do parapoxvirus từ cừu dê, tổn thương kinh điển ở ngón tay có dạng bia bắn với trung tâm đỏ tím hoại tử trợt mụn nước, viền trắng mờ và quầng đỏ ngoài cùng.",
+   "cap": "Orf. Mụn nước mủ và loét trên ngón tay.",
+   "cap_en": "Orf: vesiculopustule and ulceration on finger (A); histology (B)."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

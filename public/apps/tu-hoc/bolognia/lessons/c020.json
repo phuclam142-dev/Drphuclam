@@ -1,0 +1,285 @@
+{
+ "ch": 20,
+ "section": 4,
+ "title_vi": "Hồng ban đa dạng, hội chứng Stevens–Johnson và hoại tử thượng bì nhiễm độc",
+ "title_en": "Erythema Multiforme, Stevens–Johnson Syndrome and Toxic Epidermal Necrolysis",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt hồng ban đa dạng (erythema multiforme, EM) với SJS và TEN dựa trên loại tổn thương da, phân bố, tổn thương niêm mạc và triệu chứng toàn thân",
+  "Nhận biết tổn thương bia điển hình và các yếu tố khởi phát của EM, đặc biệt virus herpes simplex (HSV)",
+  "Phân biệt EM với mày đay và các bệnh bắt chước EM",
+  "Hiểu cách phân loại SJS, SJS–TEN và TEN theo diện tích bong biểu bì, và cơ chế apoptosis tế bào sừng",
+  "Nắm nguyên tắc xử trí SJS/TEN: ngừng thuốc sớm, chăm sóc hỗ trợ như bỏng, IVIg và tiên lượng bằng SCORTEN"
+ ],
+ "read": [
+  {
+   "t": "Hồng ban đa dạng (Erythema multiforme)"
+  },
+  {
+   "t": "Phân biệt hồng ban đa dạng và mày đay (Differences between urticaria and EM)"
+  },
+  {
+   "t": "Hội chứng Stevens–Johnson và hoại tử thượng bì nhiễm độc (SJS and TEN)"
+  },
+  {
+   "t": "Dịch tễ và yếu tố nguy cơ (Epidemiology and risk factors)"
+  },
+  {
+   "t": "Bệnh sinh: apoptosis tế bào sừng, Fas/FasL và granulysin (Pathogenesis)"
+  },
+  {
+   "t": "Lâm sàng và phân loại theo diện tích bong (Clinical features)"
+  },
+  {
+   "t": "Chẩn đoán phân biệt (Differential diagnosis)"
+  },
+  {
+   "t": "Điều trị và tiên lượng (Treatment and prognosis)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Bốn tiêu chí lâm sàng nào dùng để phân biệt EM với SJS/TEN?",
+   "a": "Loại tổn thương da nguyên phát, phân bố tổn thương, có hay không tổn thương niêm mạc rõ và có hay không triệu chứng toàn thân."
+  },
+  {
+   "q": "Hồng ban đa dạng có nguy cơ tiến triển thành TEN không?",
+   "a": "Không. EM là bệnh riêng biệt, tự giới hạn, khác với SJS và TEN về lâm sàng, tiên lượng và nguyên nhân."
+  },
+  {
+   "q": "Tổn thương bia điển hình của EM có đặc điểm gì?",
+   "a": "Đường kính dưới 3 cm, hình tròn đều, bờ rõ, có ít nhất ba vùng đổi màu; vùng trung tâm thường có tổn thương biểu bì dạng bọng nước hoặc vảy tiết."
+  },
+  {
+   "q": "Tổn thương EM và mày đay khác nhau như thế nào về thời gian và trung tâm tổn thương?",
+   "a": "Mày đay tồn tại dưới 24 giờ tại một vị trí và trung tâm là da bình thường; EM cố định ít nhất 7 ngày và trung tâm có tổn thương biểu bì (vảy hoặc bọng nước)."
+  },
+  {
+   "q": "Herpes simplex (HSV) liên quan thế nào với EM?",
+   "a": "HSV là yếu tố khởi phát thường gặp nhất; khoảng một nửa số bệnh nhân có herpes môi đi trước, thường 3–14 ngày trước tổn thương da. Acyclovir hoặc valacyclovir bắt đầu sau khi bệnh khởi phát thì không hiệu quả."
+  },
+  {
+   "q": "Triệu chứng khởi đầu thường gặp của SJS/TEN là gì và chúng xuất hiện trước tổn thương da bao lâu?",
+   "a": "Sốt, đau rát mắt và đau khi nuốt, có thể xuất hiện trước tổn thương da khoảng 1–3 ngày."
+  },
+  {
+   "q": "Cơ chế gây chết tế bào sừng trong SJS/TEN gồm những phân tử nào?",
+   "a": "Fas ligand (FasL) biểu hiện mạnh trên tế bào sừng và granulysin từ tế bào T gây độc, NK và NKT; cả hai gây apoptosis tế bào sừng."
+  },
+  {
+   "q": "Dấu Nikolsky và dấu Asboe–Hansen được dùng để làm gì?",
+   "a": "Nikolsky dương tính khi lực cọ tiếp tuyến gây tách lớp biểu bì–bì; dấu Asboe–Hansen là bóng nước lan rộng khi dùng áp lực của ngón tay đẩy lớp biểu bì hoại tử."
+  },
+  {
+   "q": "Khi ước lượng diện tích bong biểu bì để phân loại, cần tính những vùng nào?",
+   "a": "Vùng đã bong và vùng có thể bong (Nikolsky dương tính); không tính vùng chỉ có ban đỏ (Nikolsky âm tính)."
+  },
+  {
+   "q": "Hội chứng bong vảy da do tụ cầu (SSSS) khác TEN ở điểm nào?",
+   "a": "SSSS thường gặp ở trẻ nhỏ, tách ngay dưới lớp sừng, không có tổn thương niêm mạc và không có bong lòng bàn tay, bàn chân; TEN hoại tử toàn bộ chiều dày biểu bì."
+  },
+  {
+   "q": "Vì sao TEN được gọi là 'dermal silence' và khác EM ở mô bệnh học ra sao?",
+   "a": "TEN có ít viêm ở bì (dermal silence), trong khi EM có viêm bì nổi bật hơn và hoại tử sừng rời rạc hơn so với SJS; EM không có hoại tử lớn từng mảng biểu bì."
+  },
+  {
+   "q": "Viêm da dạng mụn mủ cấp toàn thân (AGEP) khác TEN ở những điểm nào?",
+   "a": "AGEP có nhiều mụn mủ không nang nhỏ dưới 3 mm, bạch cầu trung tính và eosinophil tăng; mô bệnh có mụn mủ trong và dưới lớp sừng nhưng không hoại tử toàn bộ chiều dày biểu bì; niêm mạc tổn thương khoảng 20%."
+  },
+  {
+   "q": "Điểm khác biệt của Kawasaki với SJS trên lâm sàng là gì?",
+   "a": "Kawasaki có môi đỏ khô nứt, không có vảy xuất huyết và không bong niêm mạc; kết mạc đỏ nhưng không có dịch tiết như trong SJS."
+  },
+  {
+   "q": "Liều IVIg theo khuyến cáo hiện tại của tác giả trong TEN là gì và tổng liều bao nhiêu?",
+   "a": "1 g/kg mỗi ngày trong 3 ngày, tổng 3 g/kg; sách ghi thêm rằng tổng liều dưới hoặc bằng 2 g/kg có thể chưa đủ hiệu quả, và thử nghiệm đầu tiên dùng 0,75 g/kg/ngày trong 4 ngày."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tổn thương đặc trưng (elementary lesion) của hồng ban đa dạng là loại nào?",
+   "o": [
+    "Tổn thương bia điển hình, có ít nhất ba vùng đổi màu",
+    "Mảng phẳng sẫm màu, không nổi sẩn, có thể bong biểu bì",
+    "Mảng đỏ phù nề, tồn tại dưới 24 giờ",
+    "Mụn nước căng ở lòng bàn tay và bàn chân"
+   ],
+   "a": 0,
+   "e": "Tổn thương bia điển hình có ít nhất ba vùng đổi màu đồng tâm là đặc trưng của EM. Mảng phẳng sẫm màu là tổn thương SJS/TEN; mảng phù nề dưới 24 giờ là mày đay."
+  },
+  {
+   "q": "Yếu tố khởi phát thường gặp nhất của hồng ban đa dạng là gì?",
+   "o": [
+    "Thuốc nhóm NSAID",
+    "Virus herpes simplex",
+    "Mycoplasma pneumoniae",
+    "Nấm Histoplasma capsulatum"
+   ],
+   "a": 1,
+   "e": "HSV là nguyên nhân thường gặp nhất, chiếm phần lớn trường hợp ở trẻ em và người trẻ. Thuốc chỉ là nguyên nhân hiếm gặp của EM."
+  },
+  {
+   "q": "Herpes môi thường xuất hiện trước tổn thương hồng ban đa dạng khoảng bao lâu?",
+   "o": [
+    "Dưới 24 giờ",
+    "Trên 1 tháng",
+    "3–14 ngày",
+    "Sau khi tổn thương da đã lành"
+   ],
+   "a": 2,
+   "e": "Herpes môi thường đi trước tổn thương EM khoảng 3–14 ngày, nhưng cũng có thể xuất hiện cùng lúc hoặc sau khi tổn thương bia đã có."
+  },
+  {
+   "q": "Khi phân biệt hồng ban đa dạng với mày đay khổng lồ, đặc điểm nào gợi ý hồng ban đa dạng?",
+   "o": [
+    "Tổn thương tồn tại dưới 24 giờ tại một vị trí",
+    "Phù mặt, bàn tay và bàn chân",
+    "Trung tâm tổn thương là da lành, không bong",
+    "Tổn thương cố định ít nhất 7 ngày tại cùng vị trí"
+   ],
+   "a": 3,
+   "e": "EM có sẩn cố định ít nhất 7 ngày tại cùng vị trí, trung tâm có tổn thương biểu bì, và thường không phù mặt hay tay chân. Mày đay thì ngược lại."
+  },
+  {
+   "q": "Theo phân loại dựa trên diện tích bong biểu bì, TEN được xác định khi diện tích bong vượt ngưỡng nào?",
+   "o": [
+    ">30% diện tích da",
+    "10–30% diện tích da",
+    "<10% diện tích da",
+    "Trên 50% diện tích da"
+   ],
+   "a": 0,
+   "e": "SJS dưới 10%, SJS–TEN chồng lấp 10–30%, TEN trên 30% diện tích da cơ thể."
+  },
+  {
+   "q": "Bệnh nhân nam 58 tuổi được chẩn đoán TEN với diện tích bong trên 30% da. Tỷ lệ tử vong trung bình của TEN theo sách là bao nhiêu?",
+   "o": [
+    "1–5%",
+    "25–35%",
+    "45–55%",
+    "Dưới 1%"
+   ],
+   "a": 1,
+   "e": "Tỷ lệ tử vong trung bình của TEN là 25–35%. Con số 1–5% là của SJS."
+  },
+  {
+   "q": "Khoảng thời gian thường gặp từ khi bắt đầu dùng thuốc đến khi khởi phát SJS/TEN lần đầu là bao lâu?",
+   "o": [
+    "Trong vòng 24 giờ",
+    "1–3 ngày",
+    "7–21 ngày",
+    "Trên 2 tháng"
+   ],
+   "a": 2,
+   "e": "SJS và TEN thường xuất hiện 7–21 ngày sau khi bắt đầu thuốc gây bệnh khi phơi nhiễm lần đầu."
+  },
+  {
+   "q": "Bệnh nhân từng bị TEN do một kháng sinh sulfonamid, nay dùng lại cùng thuốc. Sau bao lâu thường tái khởi phát?",
+   "o": [
+    "7–21 ngày",
+    "Sau 2 tháng",
+    "Sau 6 tháng",
+    "Trong vòng 2 ngày"
+   ],
+   "a": 3,
+   "e": "Khi tái phơi nhiễm, khoảng thời gian ghi nhớ miễn dịch rút ngắn, SJS/TEN có thể xuất hiện trong vòng 2 ngày."
+  },
+  {
+   "q": "Allele HLA-B*1502 làm tăng nguy cơ SJS/TEN với thuốc nào ở người châu Á?",
+   "o": [
+    "Carbamazepine",
+    "Allopurinol",
+    "Trimethoprim–sulfamethoxazole",
+    "Lamotrigine"
+   ],
+   "a": 0,
+   "e": "HLA-B*1502 liên quan carbamazepine ở người châu Á và Ấn Độ; HLA-B*5801 liên quan allopurinol ở người Hán."
+  },
+  {
+   "q": "Bệnh nhân nữ 35 tuổi, 9 ngày sau khi bắt đầu dùng carbamazepine, có sốt, đau rát da và niêm mạc miệng, mắt. Ban sẫm không điển hình, bong biểu bì khoảng 5% diện tích da. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Hồng ban đa dạng thể nhẹ",
+    "Hội chứng Stevens–Johnson",
+    "Mày đay khổng lồ",
+    "Hội chứng bong vảy da do tụ cầu"
+   ],
+   "a": 1,
+   "e": "Ban sẫm không điển hình, tổn thương niêm mạc, sốt và bong dưới 10% da, khởi phát 7–21 ngày sau thuốc gợi ý SJS. Hồng ban đa dạng không có ban sẫm phẳng và ít niêm mạc; SSSS không tổn thương niêm mạc."
+  },
+  {
+   "q": "Liều IVIg được khuyến cáo hiện nay trong TEN theo tác giả là gì?",
+   "o": [
+    "0,75 g/kg/ngày × 4 ngày",
+    "0,4 g/kg/ngày × 5 ngày",
+    "1 g/kg/ngày × 3 ngày",
+    "2 g/kg/ngày × 1 ngày"
+   ],
+   "a": 2,
+   "e": "Tác giả khuyến cáo 1 g/kg/ngày trong 3 ngày, tổng 3 g/kg. Liều 0,75 g/kg/ngày × 4 ngày là liều của thử nghiệm thí điểm."
+  },
+  {
+   "q": "Bệnh nhân 62 tuổi bị TEN, có ung thư huyết học, nhịp tim 130 lần/phút và bong 15% da trong ngày đầu. Chỉ xét các thông tin đã nêu, điểm SCORTEN là bao nhiêu?",
+   "o": [
+    "2",
+    "3",
+    "5",
+    "4"
+   ],
+   "a": 3,
+   "e": "Tuổi trên 40, nhịp tim trên 120, ung thư huyết học và bong trên 10% ngày đầu, mỗi mục 1 điểm, tổng 4 điểm, tương ứng tỷ lệ tử vong 58,3%."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "20.2",
+   "img": "c020/20.2.jpg",
+   "kind": "chandoan",
+   "q": "Hình ảnh nhiều tổn thương ở thân mình của một bệnh nhân. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Phát ban dạng sởi do thuốc",
+    "Mày đay khổng lồ",
+    "Hồng ban đa dạng",
+    "Lupus ban đỏ dưới cấp"
+   ],
+   "a": 2,
+   "e": "Chú thích sách gắn hình với hồng ban đa dạng. Trung tâm sẫm màu hoặc đóng vảy của sẩn giúp phân biệt với phát ban dạng sởi do thuốc. Mày đay có trung tâm là da bình thường hoặc ban đỏ, không có tổn thương biểu bì, và tổn thương tồn tại dưới 24 giờ tại một vị trí.",
+   "cap": "Hình 20.2: Nhiều tổn thương hồng ban đa dạng trên thân mình",
+   "cap_en": "Multiple lesions of erythema multiforme on trunk with dusky or crusted centers."
+  },
+  {
+   "id": "20.8",
+   "img": "c020/20.8.jpg",
+   "kind": "chandoan",
+   "q": "Hình ảnh tổn thương niêm mạc ở kết mạc mắt và niêm mạc sinh dục. Bệnh nào trong các lựa chọn phù hợp nhất?",
+   "o": [
+    "Hội chứng bong vảy da do tụ cầu",
+    "Hội chứng Stevens–Johnson",
+    "Kawasaki",
+    "Hồng ban đa dạng thể nhẹ"
+   ],
+   "a": 1,
+   "e": "Chú thích sách ghi tổn thương niêm mạc trong SJS, gồm ban đỏ và trợt kết mạc, trợt niêm mạc sinh dục. SSSS không có tổn thương niêm mạc; Kawasaki không có vảy xuất huyết và bong niêm mạc; EM thể nhẹ ít hoặc không có tổn thương niêm mạc. Chương không cho phép phân biệt SJS với TEN chỉ qua hình này, vì cần diện tích bong.",
+   "cap": "Hình 20.8 Tổn thương niêm mạc trong hội chứng Stevens–Johnson.",
+   "cap_en": "Mucosal involvement in Stevens-Johnson syndrome with conjunctival and genital erosions."
+  },
+  {
+   "id": "20.9",
+   "img": "c020/20.9.jpg",
+   "kind": "chandoan",
+   "q": "Hình ảnh các đặc điểm ngoài da của một bệnh nhân. Đây là bệnh nào?",
+   "o": [
+    "Hội chứng Stevens–Johnson",
+    "Hồng ban đa dạng thể nặng",
+    "Hoại tử thượng bì nhiễm độc",
+    "Hội chứng bong vảy da do tụ cầu"
+   ],
+   "a": 2,
+   "e": "Chương mô tả ban đỏ sẫm, màu xám, dễ hợp nhất và dấu Nikolsky dương tính trong TEN ở giai đoạn sớm. Hình không ghi diện tích bong, nên không phân biệt được TEN với SJS từ hình này. SSSS bong nông và không có tổn thương niêm mạc; EM thể nặng có tổn thương bia điển hình.",
+   "cap": "Hình 20.9 Các đặc điểm ngoài da của hoại tử thượng bì nhiễm độc (TEN).",
+   "cap_en": "Cutaneous features of toxic epidermal necrolysis showing characteristic dusky red macular eruption."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

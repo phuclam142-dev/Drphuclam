@@ -1,0 +1,281 @@
+{
+ "ch": 125,
+ "section": 19,
+ "title_vi": "Glucocorticosteroid",
+ "title_en": "Glucocorticosteroids",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Hiểu cấu trúc hóa học, phân loại dược lý và dược động học của các glucocorticosteroid đường toàn thân",
+  "Giải thích cơ chế tác dụng phân tử qua thụ thể nội bào bao gồm phiên mã trực tiếp (transactivation) và ức chế phiên mã (transrepression)",
+  "Phân loại 7 nhóm hiệu lực của corticosteroid bôi tại chỗ và nguyên tắc lựa chọn hoạt chất, dạng tá dược phù hợp lâm sàng",
+  "Nhận biết và dự phòng các tác dụng phụ toàn thân nghiêm trọng như loãng xương, hoại tử vô mạch, suy trục HPA và bệnh cơ do steroid",
+  "Nắm vững chỉ định, tương tác thuốc, phác đồ giảm liều và quản lý an toàn khi điều trị corticosteroid dài hạn"
+ ],
+ "read": [
+  {
+   "t": "Dược lý học và cấu trúc hóa học của glucocorticosteroid (Pharmacology and chemical structure of glucocorticosteroids)"
+  },
+  {
+   "t": "Cơ chế tác dụng ở mức độ tế bào và phân tử (Molecular mechanisms of glucocorticosteroid action)"
+  },
+  {
+   "t": "Tác động lên tế bào viêm và trung gian miễn dịch (Effects on inflammatory cells and cytokines)"
+  },
+  {
+   "t": "Chỉ định lâm sàng và chế độ dùng thuốc toàn thân (Clinical indications, dosages, and regimens)"
+  },
+  {
+   "t": "Phân loại 7 nhóm hiệu lực corticosteroid bôi tại chỗ (Potency ranking of topical glucocorticosteroids)"
+  },
+  {
+   "t": "Tác dụng phụ cơ xương: Loãng xương và hoại tử vô mạch (Musculoskeletal side effects: Osteoporosis and osteonecrosis)"
+  },
+  {
+   "t": "Ức chế trục hạ đồi - tuyến yên - thượng thận và phác đồ ngừng thuốc (HPA axis suppression and withdrawal)"
+  },
+  {
+   "t": "Các biến chứng chuyển hóa, mắt, da và nhiễm trùng (Metabolic, ocular, cutaneous, and infectious side effects)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Cấu trúc hóa học cơ bản của glucocorticosteroid và vai trò của nhóm hydroxyl tại vị trí C11?",
+   "a": "Gồm khung 4 vòng cyclopentanoperhydrophenanthrene; nhóm hydroxyl (-OH) tại vị trí C11 quyết định hoạt tính sinh học trực tiếp (như hydrocortisone, prednisolone). Dạng có nhóm ceton tại C11 (cortisone, prednisone) phải qua gan khử thành hydroxyl mới có tác dụng."
+  },
+  {
+   "q": "Vì sao bệnh nhân suy giảm chức năng gan nặng không nên dùng cortisone hay prednisone?",
+   "a": "Vì cortisone và prednisone là tiền chất bất hoạt, cần enzym 11β-hydroxysteroid dehydrogenase tại gan để chuyển thành hydrocortisone và prednisolone có hoạt tính; ở người suy gan nên dùng trực tiếp prednisolone hoặc methylprednisolone."
+  },
+  {
+   "q": "Phân nhóm thời gian bán hủy sinh học của glucocorticosteroid toàn thân và ứng dụng trong phác đồ cách nhật?",
+   "a": "Nhóm tác dụng ngắn (8–12 giờ: hydrocortisone); nhóm tác dụng trung bình (24–36 giờ: prednisone, methylprednisolone, triamcinolone); nhóm tác dụng kéo dài (>36–54 giờ: dexamethasone, betamethasone). Phác đồ cách nhật bắt buộc dùng nhóm tác dụng trung bình để trục HPA kịp phục hồi."
+  },
+  {
+   "q": "Cơ chế phân tử của hiện tượng ức chế phiên mã (transrepression) mang lại tác dụng kháng viêm chủ yếu của glucocorticosteroid?",
+   "a": "Phức hợp glucocorticoid - thụ thể GR sau khi vào nhân tương tác trực tiếp với các yếu tố phiên mã tiền viêm như NF-κB và AP-1, ức chế sự gắn kết của chúng lên promoter, làm giảm tổng hợp các cytokine (IL-1, IL-2, IL-6, TNF-α), chemokine và men COX-2."
+  },
+  {
+   "q": "Glucocorticosteroid toàn thân làm biến đổi số lượng các dòng bạch cầu trong máu ngoại vi như thế nào?",
+   "a": "Làm tăng bạch cầu trung tính do giảm gắn kết thành mạch (demargination) và giải phóng từ tủy xương; đồng thời làm giảm nhanh bạch cầu lympho, bạch cầu đơn nhân và bạch cầu ái toan do tái phân bố vào tủy xương và tổ chức lympho."
+  },
+  {
+   "q": "Hệ thống phân loại Stoughton-Cornell chia corticosteroid bôi tại chỗ thành mấy nhóm và dựa trên thử nghiệm gì?",
+   "a": "Chia thành 7 nhóm (Nhóm 1 siêu mạnh đến Nhóm 7 nhẹ nhất) dựa trên thử nghiệm gây co mạch qua da của McKenzie-Stoughton; hiệu lực tại chỗ phụ thuộc chặt chẽ vào cấu trúc phân tử và dạng tá dược (mỡ thường mạnh hơn kem cùng nồng độ)."
+  },
+  {
+   "q": "Corticosteroid bôi tại chỗ nhóm 1 (siêu mạnh) có giới hạn liều lượng và thời gian sử dụng an toàn như thế nào?",
+   "a": "Tổng lượng bôi tối đa không quá 50 g mỗi tuần và thời gian dùng liên tục không quá 2 đến 4 tuần nhằm phòng ngừa biến chứng ức chế trục hạ đồi - tuyến yên - thượng thận toàn thân và teo da tại chỗ không hồi phục."
+  },
+  {
+   "q": "Cơ chế sinh bệnh học của loãng xương do glucocorticosteroid và các biện pháp dự phòng chuẩn mực?",
+   "a": "Steroid ức chế tạo xương do thúc đẩy hủy cốt bào, ức chế tạo cốt bào và giảm hấp thu calci ở ruột; dự phòng bằng bổ sung calci (1200–1500 mg/ngày), vitamin D (800–1000 IU/ngày) và điều trị sớm thuốc nhóm bisphosphonate cho bệnh nhân có nguy cơ cao."
+  },
+  {
+   "q": "Biến chứng hoại tử vô mạch (osteonecrosis / avascular necrosis) thường xảy ra ở xương nào và phát hiện sớm bằng phương tiện gì?",
+   "a": "Thường gặp nhất ở chỏm xương đùi, biểu hiện đau khớp háng tăng dần khi vận động; chụp X-quang thường quy hoàn toàn bình thường ở giai đoạn sớm, chụp cộng hưởng từ (MRI) là phương tiện nhạy nhất để chẩn đoán xác định sớm tổn thương."
+  },
+  {
+   "q": "Làm thế nào để phân biệt bệnh cơ do steroid (steroid myopathy) với viêm da cơ (dermatomyositis) tiến triển?",
+   "a": "Bệnh cơ do steroid gây yếu cơ gốc chi không kèm đau cơ, nồng độ enzym cơ (CK, aldolase) trong huyết thanh bình thường, điện cơ không có dấu hiệu thoái hóa thần kinh, và sinh thiết cơ chỉ thấy teo chọn lọc sợi cơ type II mà không có thâm nhiễm viêm."
+  },
+  {
+   "q": "Các tác dụng phụ phổ biến trên mắt của liệu pháp glucocorticosteroid dùng toàn thân kéo dài?",
+   "a": "Đục thủy tinh thể dưới bao sau (posterior subcapsular cataract, không hồi phục khi ngưng thuốc), tăng nhãn áp góc mở (glaucoma, thường hồi phục sau ngừng thuốc) và bệnh hắc võng mạc trung tâm thanh dịch; cần khám mắt định kỳ mỗi 6–12 tháng."
+  },
+  {
+   "q": "Tiêu chuẩn xác định bệnh nhân có nguy cơ suy trục HPA và nguyên tắc giảm liều corticosteroid toàn thân?",
+   "a": "Bệnh nhân dùng prednisone >20 mg/ngày kéo dài trên 3 tuần; giảm liều dần theo bậc thang để vỏ thượng thận tự phục hồi sản xuất nội sinh, có thể dùng nghiệm pháp kích thích bằng ACTH (cosyntropin) để kiểm tra chức năng trước khi ngừng hẳn."
+  },
+  {
+   "q": "Chỉ định điều trị dự phòng viêm phổi do Pneumocystis jirovecii (PJP/PCP) ở bệnh nhân dùng corticosteroid?",
+   "a": "Chỉ định dự phòng bằng trimethoprim-sulfamethoxazole (TMP-SMX) khi dùng liều prednisone tương đương ≥20 mg/ngày kéo dài trên 1 tháng, đặc biệt khi phối hợp đồng thời với một thuốc ức chế miễn dịch thứ hai."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Ở bệnh nhân có xơ gan mất bù, việc chỉ định trực tiếp prednisolone thay vì prednisone đường uống dựa trên lý do dược lý nào?",
+   "o": [
+    "Prednisone là tiền chất cần gan chuyển hóa để thành dạng có hoạt tính",
+    "Prednisolone ít gắn kết với protein huyết tương hơn ở bệnh nhân suy gan",
+    "Prednisone gây độc trực tiếp lên nhu mô gan nặng nề hơn prednisolone",
+    "Prednisolone có thời gian bán thải dài hơn gấp nhiều lần so với prednisone"
+   ],
+   "a": 0,
+   "e": "Prednisone là một tiền chất trơ về mặt sinh học, phải trải qua quá trình 11-hydroxyl hóa bởi enzym 11β-HSD-1 tại gan để biến đổi thành prednisolone có hoạt tính sinh học. Ở bệnh nhân suy gan nặng, quá trình chuyển hóa này bị suy giảm nên cần dùng trực tiếp prednisolone."
+  },
+  {
+   "q": "Khi cần sử dụng glucocorticosteroid toàn thân cho bệnh nhân suy tim ứ huyết nặng, thuốc nào sau đây là lựa chọn tối ưu nhất vì hoàn toàn không có hoạt tính giữ muối nước?",
+   "o": [
+    "Thuốc hydrocortisone viên",
+    "Thuốc methylprednisolone",
+    "Thuốc cortisone acetate",
+    "Thuốc prednisolone đường uống"
+   ],
+   "a": 1,
+   "e": "Methylprednisolone (cũng như triamcinolone và dexamethasone) có hoạt tính mineralocorticoid (giữ muối nước) bằng 0, trong khi hydrocortisone và cortisone có hoạt tính giữ muối nước đáng kể, còn prednisone/prednisolone vẫn còn một phần tác dụng khoáng nhẹ."
+  },
+  {
+   "q": "Cơ chế phân tử then chốt mang lại hiệu quả kháng viêm và ức chế miễn dịch vượt trội của glucocorticosteroid được gọi là ức chế phiên mã (transrepression) thông qua quá trình nào?",
+   "o": [
+    "Gắn trực tiếp vào chuỗi xoắn kép DNA để ngăn chặn RNA polymerase",
+    "Kích thích phân hủy nhanh chóng các thụ thể cytokine trên màng tế bào",
+    "Phức hợp thụ thể GR tương tác ức chế trực tiếp các yếu tố NF-κB và AP-1",
+    "Kích hoạt dòng thác men caspase gây thoái hóa toàn bộ ribosome tế bào"
+   ],
+   "a": 2,
+   "e": "Tác dụng kháng viêm chính của corticosteroid diễn ra qua hiện tượng transrepression: thụ thể GR dạng đơn phân gắn trực tiếp và bất hoạt các yếu tố sao chép tiền viêm quan trọng như NF-κB và AP-1, từ đó ức chế biểu hiện gen mã hóa cytokine, chemokine và enzym gây viêm."
+  },
+  {
+   "q": "Sự thay đổi đặc trưng trên công thức máu ngoại vi ngay sau khi bắt đầu dùng một liều cao glucocorticosteroid đường toàn thân là gì?",
+   "o": [
+    "Tăng số lượng tế bào lympho và giảm số lượng bạch cầu trung tính",
+    "Giảm số lượng toàn bộ các dòng bạch cầu hạt trong máu ngoại vi",
+    "Tăng sinh bạch cầu ái toan kèm theo giảm đáng kể bạch cầu đơn nhân",
+    "Tăng bạch cầu trung tính kèm theo giảm lympho bào và bạch cầu ái toan"
+   ],
+   "a": 3,
+   "e": "Glucocorticosteroid gây tăng bạch cầu đa nhân trung tính ngoại vi do làm giảm bám dính tế bào vào thành mạch (demargination) và huy động từ tủy, đồng thời gây giảm nhanh số lượng tế bào lympho, tế bào đơn nhân và bạch cầu ái toan do tái phân bố vào hạch và tủy xương."
+  },
+  {
+   "q": "Trong chế độ dùng thuốc cách nhật (alternate-day therapy) nhằm giảm thiểu ức chế trục hạ đồi - tuyến yên - thượng thận, nhóm glucocorticosteroid nào sau đây là chỉ định bắt buộc?",
+   "o": [
+    "Nhóm có thời gian tác dụng sinh học trung bình (như prednisone)",
+    "Nhóm có thời gian tác dụng sinh học kéo dài (như dexamethasone)",
+    "Nhóm có thời gian tác dụng sinh học cực ngắn (như cortisone)",
+    "Bất kỳ nhóm nào phối hợp cùng một hoạt chất kháng mineralocorticoid"
+   ],
+   "a": 0,
+   "e": "Phác đồ cách nhật bắt buộc phải dùng các steroid có thời gian ức chế ACTH trung bình (24–36 giờ) như prednisone hoặc methylprednisolone. Nếu dùng nhóm tác dụng dài (>36–54 giờ như dexamethasone), trục HPA sẽ bị ức chế liên tục không có khoảng trống để phục hồi."
+  },
+  {
+   "q": "Hoạt chất corticosteroid bôi ngoài da nào sau đây được xếp vào Nhóm 1 (siêu mạnh - superpotent) theo bảng phân loại hiệu lực Stoughton-Cornell?",
+   "o": [
+    "Triamcinolone acetonide 0,1% dạng mỡ",
+    "Clobetasol propionate 0,05% dạng mỡ",
+    "Hydrocortisone butyrate 0,1% dạng kem",
+    "Fluocinolone acetonide 0,025% dạng mỡ"
+   ],
+   "a": 1,
+   "e": "Clobetasol propionate 0,05% (cùng với betamethasone dipropionate tăng cường 0,05% và halobetasol propionate 0,05%) thuộc Nhóm 1 (siêu mạnh). Triamcinolone acetonide 0,1% thường thuộc Nhóm 3–4, hydrocortisone butyrate thuộc Nhóm 5."
+  },
+  {
+   "q": "Bệnh nhân dùng prednisone liều cao 60 mg/ngày trong 4 tháng bắt đầu xuất hiện đau nhức sâu vùng khớp háng bên phải khi đi lại. Phương tiện chẩn đoán hình ảnh nhạy nhất để phát hiện sớm tổn thương hoại tử vô mạch chỏm xương đùi là: ",
+   "o": [
+    "Chụp X-quang thường quy khung chậu tư thế thẳng",
+    "Chụp cắt lớp vi tính độ phân giải cao khớp háng",
+    "Chụp cộng hưởng từ (MRI) khớp háng hai bên",
+    "Đo mật độ khoáng chất xương bằng phương pháp DEXA"
+   ],
+   "a": 2,
+   "e": "Trong giai đoạn sớm của hoại tử xương vô mạch (osteonecrosis / avascular necrosis), chụp X-quang quy ước hoàn toàn bình thường cho đến khi tổn thương tiến triển nặng làm sụp chỏm xương. Chụp cộng hưởng từ (MRI) là tiêu chuẩn nhạy nhất và đặc hiệu nhất để phát hiện sớm."
+  },
+  {
+   "q": "Bệnh nhân mắc viêm da cơ đang điều trị prednisone liều 40 mg/ngày xuất hiện yếu cơ gốc chi tăng dần. Yếu tố nào sau đây ủng hộ mạnh mẽ chẩn đoán bệnh cơ do steroid (steroid myopathy) hơn là đợt bùng phát viêm da cơ?",
+   "o": [
+    "Tăng nồng độ men creatine kinase (CK) và aldolase huyết thanh gấp nhiều lần",
+    "Điện cơ đồ ghi nhận tình trạng khử cực tự phát và sóng rung sợi cơ lan tỏa",
+    "Sinh thiết cơ cho thấy hoại tử tế bào cơ và thâm nhiễm tế bào viêm quanh mạch",
+    "Nồng độ các men cơ huyết thanh bình thường và sinh thiết teo chọn lọc sợi type II"
+   ],
+   "a": 3,
+   "e": "Bệnh cơ do steroid đặc trưng bởi nồng độ enzym cơ (CK, aldolase) trong huyết thanh hoàn toàn bình thường, điện cơ đồ bình thường hoặc có biến đổi không viêm, và sinh thiết cơ chỉ cho thấy teo sợi cơ type II mà không có hoại tử hay thâm nhiễm viêm tế bào."
+  },
+  {
+   "q": "Biến chứng tổn thương mắt điển hình và đặc trưng nhất có thể dẫn đến suy giảm thị lực vĩnh viễn ở bệnh nhân điều trị corticosteroid toàn thân kéo dài là gì?",
+   "o": [
+    "Đục thủy tinh thể thể dưới bao sau hai bên",
+    "Thoái hóa biểu mô sắc tố hoàng điểm tuổi già",
+    "Tắc tĩnh mạch trung tâm võng mạc xuất huyết",
+    "Viêm kết mạc bọng nước có loét giác mạc thủng"
+   ],
+   "a": 0,
+   "e": "Đục thủy tinh thể dưới bao sau (posterior subcapsular cataract) là biến chứng nhãn khoa kinh điển không hồi phục khi dùng glucocorticosteroid toàn thân kéo dài. Bệnh nhân cần được kiểm tra mắt định kỳ mỗi 6–12 tháng để phát hiện sớm."
+  },
+  {
+   "q": "Theo khuyến cáo thực hành lâm sàng, việc chỉ định dùng kháng sinh trimethoprim-sulfamethoxazole (TMP-SMX) để dự phòng viêm phổi do Pneumocystis jirovecii (PJP) được đặt ra khi: ",
+   "o": [
+    "Bệnh nhân bôi corticosteroid nhóm 1 trên diện tích da trên 30% diện tích cơ thể",
+    "Dùng prednisone liều tương đương ≥20 mg/ngày kéo dài trên 1 tháng phối hợp thuốc ức chế miễn dịch",
+    "Bắt đầu liệu trình xung methylprednisolone 1 g/ngày đường tĩnh mạch trong 3 ngày cấp cứu",
+    "Bệnh nhân dùng prednisone liều thấp 5 mg/ngày kéo dài để điều trị viêm khớp dạng thấp"
+   ],
+   "a": 1,
+   "e": "Dự phòng PJP bằng TMP-SMX được chỉ định cho bệnh nhân dùng glucocorticosteroid liều tương đương prednisone ≥20 mg/ngày trong thời gian trên 1 tháng, đặc biệt khi dùng đồng thời với một thuốc ức chế miễn dịch thứ hai hoặc ở bệnh nhân có suy giảm miễn dịch nền."
+  },
+  {
+   "q": "Chiến lược phòng ngừa loãng xương cho bệnh nhân người lớn bắt đầu điều trị glucocorticosteroid toàn thân với thời gian dự kiến kéo dài trên 3 tháng bao gồm biện pháp nào?",
+   "o": [
+    "Chỉ cần đo mật độ xương sau 2 năm điều trị và hạn chế vận động thể lực tối đa",
+    "Bổ sung hormon tuyến cận giáp liều cao ngay từ ngày đầu tiên bắt đầu liệu trình",
+    "Bổ sung calci 1200–1500 mg/ngày, vitamin D 800–1000 IU/ngày và cân nhắc dùng bisphosphonate",
+    "Ngừng hoàn toàn việc bổ sung calci để tránh nguy cơ sỏi đường tiết niệu thứ phát"
+   ],
+   "a": 2,
+   "e": "Mọi bệnh nhân điều trị glucocorticosteroid kéo dài ≥3 tháng cần được bổ sung calci (1200–1500 mg/ngày), vitamin D (800–1000 IU/ngày), đo mật độ xương ban đầu bằng DEXA, và bắt đầu ngay thuốc nhóm bisphosphonate cho nhóm có nguy cơ gãy xương trung bình đến cao."
+  },
+  {
+   "q": "Để đánh giá sự phục hồi chức năng của trục hạ đồi - tuyến yên - thượng thận (HPA) sau khi đã giảm liều prednisone xuống dưới liều sinh lý (5 mg/ngày), xét nghiệm nào là chuẩn vàng?",
+   "o": [
+    "Định lượng cortisol tự do trong nước tiểu 24 giờ liên tiếp",
+    "Định lượng nồng độ hormone ACTH huyết tương vào lúc 16 giờ chiều",
+    "Đo nồng độ aldosterone và renin huyết tương ở tư thế nằm nghỉ",
+    "Nghiệm pháp kích thích vỏ thượng thận bằng cosyntropin (ACTH) liều chuẩn"
+   ],
+   "a": 3,
+   "e": "Nghiệm pháp kích thích bằng cosyntropin (synthetic ACTH stimulation test) là tiêu chuẩn vàng để xác định sự phục hồi chức năng bài tiết cortisol của tuyến thượng thận trước khi quyết định ngưng hẳn liệu pháp glucocorticosteroid ngoại sinh."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "125.8",
+   "img": "c125/125.8.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân dùng prednisone đường uống kéo dài xuất hiện các dải dát teo màu đỏ tím hình đường lượn sóng ở vùng đùi và bụng như trên hình. Tổn thương da đặc trưng này là gì?",
+   "o": [
+    "Rạn da (striae rubrae / distensae) do steroid",
+    "Viêm mô mỡ dưới da dạng dải xơ hóa teo bì",
+    "Hội chứng giãn mao mạch mạng tím hình cành cây",
+    "Dát teo da vô căn Pasini-Pierini vùng thân mình"
+   ],
+   "a": 0,
+   "e": "Tổn thương dạng dải teo dài màu hồng tím (striae rubrae) xuất hiện do corticosteroid ức chế nguyên bào sợi tổng hợp collagen và glycosaminoglycan ở trung bì kết hợp với sự kéo giãn cơ học của mô da, tạo thành các vệt rạn teo da không hồi phục.",
+   "cap": "Hình 125.8: Rạn da ở bệnh nhân điều trị prednisone đường uống mạn tính (Striae in a patient on chronic oral prednisone therapy).",
+   "cap_en": "Striae in a patient on chronic oral prednisone therapy."
+  },
+  {
+   "q": "Vùng da cẳng tay của bệnh nhân sau thời gian dài bôi corticosteroid nhóm mạnh trở nên mỏng quắt, nhăn nheo và lộ rõ mạng lưới mạch máu như trên hình. Tác dụng phụ tại chỗ này là:",
+   "id": "125.9",
+   "img": "c125/125.9.jpg",
+   "kind": "lamsang",
+   "o": [
+    "Viêm da tiếp xúc dị ứng mạn tính có lichen hóa",
+    "Teo da (cutaneous atrophy) do corticosteroid",
+    "Bệnh lắng đọng chất thoái hóa bột ở trung bì",
+    "Hội chứng tăng sinh xơ biểu mô da do ánh sáng"
+   ],
+   "a": 1,
+   "e": "Teo da do corticosteroid bôi tại chỗ thể hiện qua biểu bì mỏng manh, nhăn nheo mất nếp vân da, trung bì giảm độ dày và suy giảm chất nền gian bào làm lộ rõ mạng lưới mạch máu nông bên dưới mô liên kết.",
+   "cap": "Hình 125.9: Teo da do corticosteroid bôi tại chỗ (Cutaneous atrophy due to topical corticosteroids).",
+   "cap_en": "Cutaneous atrophy due to topical corticosteroids. Note the prominent vascular pattern."
+  },
+  {
+   "id": "125.11",
+   "img": "c125/125.11.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân xuất hiện đợt bùng phát rầm rộ các sẩn viêm và mụn mủ màu hồng có kích thước và hình thái đồng dạng, phân bố chủ yếu ở vùng ngực và lưng như trên hình sau khi dùng thuốc toàn thân. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Trứng cá thông thường đa hình thái có nhân mở",
+    "Viêm nang lông do nấm men Malassezia cục bộ",
+    "Phát ban trứng cá do steroid (steroid acne)",
+    "Dị ứng thuốc thể hồng ban đa dạng bọng nước"
+   ],
+   "a": 2,
+   "e": "Phát ban trứng cá do corticosteroid (steroid acne / steroid folliculitis) có đặc điểm lâm sàng kinh điển là tổn thương dạng sẩn và sẩn mủ viêm màu hồng có kích thước đồng đều (monomorphic), không có cồi mụn mở hay đóng (comedones), thường khởi phát đột ngột ở ngực và lưng.",
+   "cap": "Hình 125.11: Mụn trứng cá do glucocorticosteroid toàn thân (Systemic glucocorticosteroid-induced acne).",
+   "cap_en": "Systemic glucocorticosteroid-induced acne. Note the monomorphic pink papulopustules."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

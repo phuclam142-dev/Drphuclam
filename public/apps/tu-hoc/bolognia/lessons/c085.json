@@ -1,0 +1,314 @@
+{
+ "ch": 85,
+ "section": 12,
+ "title_vi": "Vết cắn và vết đốt",
+ "title_en": "Bites and Stings",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Trình bày cơ chế bệnh sinh, hình thái tổn thương da (sẩn mề đay, mụn nước, phản ứng giả u lympho) và xử trí cấp cứu phản vệ do côn trùng đốt (Hymenoptera).",
+  "Nhận biết biểu hiện lâm sàng kinh điển của vết đốt kiến lửa nhập cư (Solenopsis invicta) và vết cắn của rệp giường (Cimex lectularius).",
+  "Phân biệt độc tính nọc độc, biểu hiện hoại tử da (loxoscelism) do nhện nâu ẩn dật và hội chứng nhiễm độc thần kinh (latrodectism) do nhện góa phụ đen.",
+  "Mô tả các bệnh truyền nhiễm nguy hiểm do ve cứng (Ixodidae) truyền (bệnh Lyme, RMSF, ehrlichiosis, babesiosis) và tê liệt do ve.",
+  "Xử trí các thương tổn do động vật biển gây ra: vết đốt của sứa biển (nematocysts), sứa hộp, viêm da do ấu trùng sứa (seabather's eruption) và gai cá độc đâm."
+ ],
+ "read": [
+  {
+   "t": "Tổng quan và cơ chế sinh bệnh học vết cắn côn trùng (Pathogenesis of insect bites)"
+  },
+  {
+   "t": "Các chất xua đuổi côn trùng và phòng ngừa (Insect repellents: DEET and picaridin)"
+  },
+  {
+   "t": "Vết cắn của kiến lửa, bọ chét và rệp giường (Fire ants, fleas and bedbugs)"
+  },
+  {
+   "t": "Vết cắn của bọ xít hút máu và ve cứng (Kissing bugs and ticks)"
+  },
+  {
+   "t": "Độc tính của nhện: Nhện nâu ẩn dật và nhện góa phụ đen (Spider bites)"
+  },
+  {
+   "t": "Vết đốt của bọ cạp và rết (Scorpion and centipede stings)"
+  },
+  {
+   "t": "Vết cắn của động vật có vú và đỉa (Mammalian bites and leeches)"
+  },
+  {
+   "t": "Thương tổn do sinh vật biển: Sứa và gai độc cá biển (Marine injuries)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Thành phần xua đuổi côn trùng (repellent) tiêu chuẩn vàng được sử dụng rộng rãi nhất trên thế giới là chất nào?",
+   "a": "DEET (N,N-diethyl-3-methylbenzamide); nồng độ tối đa khuyến cáo cho trẻ em theo AAP là 30%."
+  },
+  {
+   "q": "Tổn thương da đặc trưng xuất hiện 24 giờ sau khi bị kiến lửa (Solenopsis invicta) đốt là gì?",
+   "a": "Mụn mủ vô trùng (sterile pustules) mọc thành chùm trên nền phù nề đỏ do độc tố alkaloid solenopsin A."
+  },
+  {
+   "q": "Dấu hiệu phân bố tổn thương 'bữa sáng, bữa trưa và bữa tối' (breakfast, lunch and dinner) gợi ý vết cắn của loài côn trùng nào?",
+   "a": "Vết cắn của rệp giường (Cimex lectularius); các sẩn mề đay hoặc mụn nước xếp thẳng hàng 3-4 nốt tương ứng với các lần hút máu liên tiếp."
+  },
+  {
+   "q": "Cơ chế gây hoại tử da (dermonecrosis) trong vết cắn của nhện nâu ẩn dật (Loxosceles reclusa) do enzym nào trong nọc độc?",
+   "a": "Enzym sphingomyelinase D; gây kích hoạt bổ thể, kết tập tiểu cầu và thu hút bạch cầu đa nhân trung tính gây huyết khối vi mạch và hoại tử mô."
+  },
+  {
+   "q": "Triệu chứng toàn thân kinh điển của hội chứng nhiễm độc nọc nhện góa phụ đen (Latrodectus mactans) là gì?",
+   "a": "Nọc độc alpha-latrotoxin phóng thích ồ ạt acetylcholine gây co cứng cơ bụng dữ dội như bụng ngoại khoa, đau cơ ngực, tăng huyết áp và vã mồ hôi."
+  },
+  {
+   "q": "Tình trạng tê liệt do ve (tick paralysis) phát triển như thế nào và phục hồi bằng cách nào?",
+   "a": "Liệt mềm hai bên gốc chi tiến triển tăng dần từ dưới lên trên do độc tố thần kinh trong tuyến nước bọt của ve cái đang hút máu; hồi phục nhanh chóng sau khi loại bỏ hoàn toàn con ve."
+  },
+  {
+   "q": "Viêm da người tắm biển (seabather's eruption) khác với ngứa người bơi lội (swimmer's itch) ở những điểm cốt lõi nào?",
+   "a": "Seabather's eruption xảy ra ở nước mặn (biển) do ấu trùng sứa biển (Linuche unguiculata) bị kẹt dưới đồ bơi nên tổn thương tập trung ở vùng da mặc đồ tắm."
+  },
+  {
+   "q": "Sơ cứu bước đầu kinh điển đối với vết đốt của hầu hết các loài sứa biển thông thường nhằm bất hoạt nematocyst là gì?",
+   "a": "Rửa vết thương bằng giấm ăn (acid acetic 5%) hoặc nước muối biển, tuyệt đối không dùng nước ngọt vì áp suất thẩm thấu thấp sẽ kích hoạt phóng thích nọc độc từ các nang trâm (nematocysts)."
+  },
+  {
+   "q": "Nhiễm khuẩn mô bào sau vết cắn của chó hoặc mèo thường do vi khuẩn nào gây ra?",
+   "a": "Pasteurella multocida (chiếm ưu thế trong vết cắn của mèo) và Capnocytophaga canimorsus (từ vết cắn của chó, có thể gây sốc nhiễm khuẩn hoại tử ở người cắt lách)."
+  },
+  {
+   "q": "Phản ứng da dạng giả u lympho (pseudolymphoma) sau vết côn trùng cắn có đặc điểm gì?",
+   "a": "Các sẩn hoặc cục chắc màu nâu đỏ tồn tại dai dẳng nhiều tháng, trên mô bệnh học thấy thâm nhiễm tế bào lympho B hoặc T dạng nang lành tính."
+  },
+  {
+   "q": "Sơ cứu khi bị đâm bởi gai của cá biển có độc (như cá mặt quỷ s stonefish, cá đuối stingray) là gì?",
+   "a": "Ngâm ngay chi bị thương vào nước nóng (khoảng 45°C hoặc ấm nhất có thể chịu đựng được trong 30-90 phút) để làm biến tính độc tố protein không bền với nhiệt."
+  },
+  {
+   "q": "Bọ xít hút máu triatomine (kissing bugs) thường gây phản ứng gì trên da và truyền bệnh lý nào?",
+   "a": "Vết cắn thường không đau ở mặt hoặc chi tạo mảng sẩn đỏ mề đay lớn, truyền đơn bào Trypanosoma cruzi gây bệnh Chagas."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một trẻ 4 tuổi chơi ngoài sân cỏ bị kiến cắn ở bàn chân, 24 giờ sau xuất hiện cụm mụn mủ nhỏ vô trùng trên nền hồng ban sưng nề. Loài kiến nào gây ra phản ứng này?",
+   "o": [
+    "Kiến thợ mộc Camponotus",
+    "Kiến đen vườn Lasius niger",
+    "Kiến sư tử Myrmeleontidae",
+    "Kiến lửa Solenopsis invicta"
+   ],
+   "a": 3,
+   "e": "Vết đốt của kiến lửa (Solenopsis invicta) đặc trưng bởi sự hình thành mụn mủ vô trùng (sterile pustules) xuất hiện trong vòng 24 giờ do độc tố solenopsin gây độc tế bào và thu hút bạch cầu."
+  },
+  {
+   "q": "Một du khách ở khách sạn thức dậy thấy trên cánh tay và lưng có nhiều sẩn phù ngứa xếp thành hàng 3 nốt liên tiếp dạng 'bữa sáng, bữa trưa, bữa tối'. Loài côn trùng nào là thủ phạm?",
+   "o": [
+    "Muỗi vằn Aedes aegypti",
+    "Rận bẹn mu Pthirus pubis",
+    "Rệp giường Cimex lectularius",
+    "Bọ chét cát Tunga penetrans"
+   ],
+   "a": 2,
+   "e": "Rệp giường (Cimex lectularius) hút máu vào ban đêm và thường tạo các vết cắn phân bố thành dải thẳng 3-4 sẩn mề đay kinh điển gọi là dấu hiệu 'breakfast, lunch and dinner'."
+  },
+  {
+   "q": "Bệnh nhân dọn dẹp nhà kho ở miền nam Hoa Kỳ bị nhện cắn vào cẳng tay. Sau vài ngày, vết cắn chuyển màu xanh tím có bọng nước xuất huyết trung tâm và viền đỏ xung quanh (hình mắt bò), rồi hoại tử loét sâu. Loài nhện nào chịu trách nhiệm?",
+   "o": [
+    "Nhện góa phụ đen Latrodectus",
+    "Nhện nhảy Phidippus audax",
+    "Nhện nâu ẩn dật Loxosceles reclusa",
+    "Nhện lưới phễu Atrax robustus"
+   ],
+   "a": 2,
+   "e": "Nhện nâu ẩn dật (Loxosceles reclusa) chứa men sphingomyelinase D gây co mạch, huyết khối và hoại tử da trung tâm tạo hình ảnh 'đỏ - trắng - xanh' (red, white and blue sign) tiến triển thành loét hoại tử sâu."
+  },
+  {
+   "q": "Khoảng 1 giờ sau khi bị một con nhện màu đen có chấm đỏ hình đồng hồ cát ở bụng cắn, bệnh nhân đau nhức dữ dội, co cứng thành bụng như gỗ kèm vã mồ hôi và tăng huyết áp. Chẩn đoán là gì?",
+   "o": [
+    "Hội chứng ngộ độc Latrodectism",
+    "Thủng tạng rỗng viêm phúc mạc",
+    "Hội chứng hoại tử da Loxoscelism",
+    "Sốc phản vệ do nọc ong vò vẽ"
+   ],
+   "a": 0,
+   "e": "Nhện góa phụ đen (Latrodectus mactans) mang độc tố alpha-latrotoxin gây giải phóng ồ ạt acetylcholine tại synap thần kinh cơ, dẫn đến co cứng cơ bụng dữ dội mô phỏng bụng ngoại khoa, tăng huyết áp và vã mồ hôi."
+  },
+  {
+   "q": "Một bé gái 5 tuổi ở vùng rừng núi xuất hiện yếu hai chân tăng dần rồi liệt mềm vận động hai chi dưới đối xứng kèm mất phản xạ gân xương, không sốt. Khám kỹ phát hiện một con ve cứng đang hút máu căng phồng ở da đầu chẩm. Biện pháp xử trí quyết định là gì?",
+   "o": [
+    "Tiêm immunoglobulin liều cao tĩnh mạch",
+    "Loại bỏ hoàn toàn con ve bám trên da đầu",
+    "Dùng kháng sinh Ceftriaxone truyền tĩnh mạch",
+    "Chọc dịch não tủy và dùng thuốc kháng virus"
+   ],
+   "a": 1,
+   "e": "Chứng tê liệt do ve (tick paralysis do Dermacentor hoặc Ixodes) là do độc tố thần kinh trong nước bọt ve cái; khi phát hiện và gắp bỏ hoàn toàn con ve ra khỏi da đầu, chức năng vận động thường hồi phục hoàn toàn trong vòng 24-48 giờ."
+  },
+  {
+   "q": "Sau khi tắm biển ở vùng biển Caribe, bệnh nhân xuất hiện nhiều sẩn phù đỏ ngứa dữ dội phân bố giới hạn hoàn toàn bên dưới vùng quần áo bơi và nếp bẹn. Tình trạng này là gì?",
+   "o": [
+    "Ngứa người bơi lội (swimmer's itch)",
+    "Viêm nang lông nước nóng Pseudomonas",
+    "Dị ứng chất liệu vải thun nhân tạo",
+    "Viêm da người tắm biển (seabather's eruption)"
+   ],
+   "a": 3,
+   "e": "Seabather's eruption (chấy biển) do ấu trùng sứa Linuche unguiculata bị giữ lại bên trong bộ đồ tắm; áp lực cơ học hoặc rửa nước ngọt làm nang trâm phóng độc tố tạo các sẩn ngứa ở vùng da bị đồ bơi che phủ."
+  },
+  {
+   "q": "Khi xử trí vết đốt của sứa biển thông thường, hành động nào sau đây là SAI và làm tăng phóng thích nọc độc từ các nang trâm (nematocysts)?",
+   "o": [
+    "Rửa vết thương bằng nước ngọt hoặc chà xát mạnh",
+    "Ngâm rửa tổn thương bằng dung dịch giấm ăn 5%",
+    "Dùng mép thẻ nhựa gạt nhẹ các xúc tu bám ngoài da",
+    "Rửa nhẹ nhàng vết thương bằng nước muối biển mặn"
+   ],
+   "a": 0,
+   "e": "Nước ngọt (freshwater) có áp suất thẩm thấu thấp làm các tế bào gai (cnidocytes) trương to và vỡ hàng loạt, kích hoạt phóng thích nọc độc ồ ạt từ các nang trâm (nematocysts); do đó tuyệt đối không dùng nước ngọt rửa vết sứa đốt."
+  },
+  {
+   "q": "Một người đi biển vô tình giẫm phải gai của cá đuối hoặc cá mặt quỷ (stonefish) gây đau buốt dữ dội vùng gót chân. Biện pháp sơ cứu giảm đau và vô hiệu hóa độc tố nhanh nhất là gì?",
+   "o": [
+    "Bọc đá lạnh chườm liên tục trong 2 giờ",
+    "Bôi cồn iod nồng độ cao bít kín gạc",
+    "Ngâm chân ngay vào nước nóng 45°C",
+    "Rạch rộng vết thương hút máu giải độc"
+   ],
+   "a": 2,
+   "e": "Độc tố trong gai của các loài cá độc (cá mặt quỷ, cá sư tử, cá đuối) là các protein cao phân tử không bền với nhiệt (heat-labile). Ngâm ngay chi bị tổn thương vào nước nóng (khoảng 45°C hoặc mức nóng nhất chịu được) trong 30-90 phút giúp làm biến tính độc tố và giảm đau tức thì."
+  },
+  {
+   "q": "Vết cắn của mèo có nguy cơ nhiễm trùng mô mềm sâu và viêm bao gân gấp rất cao do răng sắc nhọn cắm sâu. Kháng sinh đường uống kinh nghiệm đầu tay tốt nhất là gì?",
+   "o": [
+    "Amoxicillin-clavulanate",
+    "Cephalexin đơn độc",
+    "Erythromycin base",
+    "Ciprofloxacin uống"
+   ],
+   "a": 0,
+   "e": "Vết cắn của mèo thường xuyên bị nhiễm trực khuẩn Pasteurella multocida (nhạy cảm với penicillin nhưng kháng cephalosporin thế hệ 1, macrolide và clindamycin). Amoxicillin-clavulanate là kháng sinh lựa chọn đầu tay bao phủ tốt cả Pasteurella và vi khuẩn kỵ khí vùng miệng."
+  },
+  {
+   "q": "Chất xua đuổi côn trùng DEET được Viện Hàn lâm Nhi khoa Hoa Kỳ (AAP) khuyến cáo nồng độ an toàn tối đa cho trẻ em trên 2 tháng tuổi là bao nhiêu?",
+   "o": [
+    "Nồng độ tối đa là 10%",
+    "Nồng độ tối đa là 30%",
+    "Nồng độ tối đa là 50%",
+    "Nồng độ tối đa là 70%"
+   ],
+   "a": 1,
+   "e": "AAP khuyến cáo sử dụng các sản phẩm DEET có nồng độ từ 10% đến tối đa 30% cho trẻ em từ 2 tháng tuổi trở lên, giúp bảo vệ chống muỗi và côn trùng hiệu quả từ 2 đến 5 giờ mà không làm tăng độc tính thần kinh."
+  },
+  {
+   "q": "Một bệnh nhân xuất hiện tổn thương cục chắc màu đỏ tím ở dái tai sau khi bị ve cắn vài tuần, sinh thiết thấy tổ chức hạt lymphoid nang B tăng sinh lành tính. Tình trạng này là gì?",
+   "o": [
+    "U lympho tế bào B ác tính vùng rìa",
+    "Giả u lympho do ve cắn (Lymphocytoma cutis)",
+    "Bệnh sarcôm Kaposi thể nốt đơn độc",
+    "Bệnh hủi thể u u hạt thâm nhiễm nông"
+   ],
+   "a": 1,
+   "e": "Lymphocytoma cutis (giả u lympho tế bào B ở da) là một phản ứng quá mẫn u hạt lympho lành tính kinh điển sau vết cắn của ve cứng mang Borrelia burgdorferi, hay gặp ở dái tai, núm vú hoặc bìu."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "85.1",
+   "img": "c085/85.1.jpg",
+   "kind": "lamsang",
+   "q": "Nhiều sẩn phù, sẩn mụn nước và sẩn bị trầy xước có vảy tiết xuất huyết ở các vị trí da hở sau khi đi dã ngoại phản ánh tình trạng nào?",
+   "o": [
+    "Bệnh thủy đậu bội nhiễm tụ cầu",
+    "Phản ứng do côn trùng cắn (sẩn ngứa)",
+    "Hồng ban đa dạng thể bọng nước",
+    "Viêm da tiếp xúc do độc tố thực vật"
+   ],
+   "a": 1,
+   "e": "Phản ứng do côn trùng cắn (insect bite reactions) biểu hiện bằng các sẩn mề đay, sẩn mụn nước và sẩn trầy xước đóng vảy tiết xuất huyết (papular urticaria) rải rác trên nền da hở.",
+   "cap": "Phản ứng do côn trùng cắn. Có các sẩn mụn nước cũng như các sẩn bị trầy xước kèm theo vảy tiết xuất huyết.",
+   "cap_en": "Fig. 85.1 Insect bite reactions. Papulovesicles and excoriated papules with hemorrhagic crusts."
+  },
+  {
+   "id": "85.3",
+   "img": "c085/85.3.jpg",
+   "kind": "lamsang",
+   "q": "Các cụm mụn mủ nhỏ vô trùng trên nền hồng ban phù nề ở mu bàn chân xuất hiện 24 giờ sau khi bị côn trùng đốt như hình là đặc trưng của loài nào?",
+   "o": [
+    "Bọ chét chó Ctenocephalides",
+    "Bọ xít hút máu Triatoma",
+    "Rệp giường Cimex lectularius",
+    "Kiến lửa Solenopsis invicta"
+   ],
+   "a": 3,
+   "e": "Vết đốt của kiến lửa (fire ant stings do Solenopsis invicta) đặc trưng bởi các cụm mụn mủ vô trùng (sterile pustules) hình thành trong vòng 24 giờ sau phản ứng phù nề cấp tính do độc tố piperidine alkaloid.",
+   "cap": "Vết cắn của kiến lửa biểu hiện dưới dạng các cụm mụn mủ vô trùng ở bàn chân.",
+   "cap_en": "Fig. 85.3 Fire ant bites. Clusters of sterile pustules on the foot."
+  },
+  {
+   "id": "85.12",
+   "img": "c085/85.12.jpg",
+   "kind": "lamsang",
+   "q": "Nhiều sẩn ngứa màu hồng ban có vảy tiết xuất huyết ở thân mình của người sống trong nhà có chim bồ câu làm tổ trên mái như hình là do căn nguyên nào?",
+   "o": [
+    "Vết cắn của mạt gia cầm (chim)",
+    "Bệnh ghẻ người lây từ chăn chiếu",
+    "Ấu trùng mò đỏ sốt mò chui cắn",
+    "Bọ chét mèo cắn lan tỏa toàn thân"
+   ],
+   "a": 0,
+   "e": "Vết cắn của mạt chim/gia cầm (avian mite bites do Dermanyssus gallinae hoặc Ornithonyssus sylviarum) gây phát ban sẩn ngứa dạng mề đay có vảy tiết xuất huyết ở người tiếp xúc với chim bồ câu hoặc tổ chim trên mái nhà.",
+   "cap": "Vết cắn của mạt gia cầm. Nhiều sẩn ngứa màu ban đỏ, một vài sẩn trong đó có vảy tiết xuất huyết.",
+   "cap_en": "Fig. 85.12 Avian mite bites. Erythematous pruritic papules with crusts."
+  },
+  {
+   "id": "85.14",
+   "img": "c085/85.14.jpg",
+   "kind": "lamsang",
+   "q": "Loài nhện có 6 mắt xếp thành 3 cặp và hoa văn hình chiếc đàn vĩ cầm đặc trưng ở mặt lưng phần đầu ngực như hình ảnh là loài nào?",
+   "o": [
+    "Nhện góa phụ đen Latrodectus",
+    "Nhện nâu ẩn dật (Loxosceles)",
+    "Nhện chó sói Lycosidae",
+    "Nhện lưới phễu Sydney"
+   ],
+   "a": 1,
+   "e": "Nhện nâu ẩn dật (brown recluse spider - Loxosceles reclusa) được nhận dạng bởi kích thước nhỏ, chân dài, 3 cặp mắt (6 mắt) và vệt hoa văn sẫm màu hình đàn vĩ cầm (violin pattern) trên mai lưng đầu ngực.",
+   "cap": "Nhện nâu ẩn dật (Loxosceles reclusa). Loài nhện này có thân nhỏ, chân dài, ba cặp mắt và hoa văn hình đàn vĩ cầm ở mặt lưng phần đầu ngực.",
+   "cap_en": "Fig. 85.14 Brown recluse spider (Loxosceles reclusa) with violin pattern."
+  },
+  {
+   "id": "85.16",
+   "img": "c085/85.16.jpg",
+   "kind": "lamsang",
+   "q": "Vết cắn có vùng da hoại tử tím đen ở trung tâm bao quanh bởi quầng thiếu máu trắng và viền hồng ban bên ngoài (dấu hiệu đỏ-trắng-xanh) là do loài nhện nào?",
+   "o": [
+    "Nhện nâu ẩn dật (Loxosceles)",
+    "Nhện góa phụ đen Latrodectus",
+    "Nhện nhảy màu sặc sỡ hoa cỏ",
+    "Nhện bẫy cửa hang đất sâu"
+   ],
+   "a": 0,
+   "e": "Vết cắn của nhện nâu ẩn dật (Loxosceles reclusa) gây phản ứng hoại tử da (dermonecrotic arachnidism) với trung tâm thiếu máu hoại tử tím đen đóng vảy tiết khô bao quanh bởi quầng viêm đỏ.",
+   "cap": "Vết cắn của nhện nâu ẩn dật với vùng hoại tử sẫm màu ở trung tâm.",
+   "cap_en": "Fig. 85.16 Brown recluse spider bite. Central dusky necrosis with surrounding ischemia and erythema."
+  },
+  {
+   "id": "85.18",
+   "img": "c085/85.18.jpg",
+   "kind": "lamsang",
+   "q": "Các sẩn và sẩn mụn nước đau rát mọc thành cụm xếp theo hình dải thẳng vệt roi da trên vai thanh niên sau khi bơi biển như hình phản ánh thương tổn gì?",
+   "o": [
+    "Viêm da tiếp xúc độc tố kiến khoang",
+    "Vết đốt của sứa biển (chai xanh)",
+    "Cào xước do cành san hô cứng cọ",
+    "Ấu trùng giun lươn bò da cấp tính"
+   ],
+   "a": 1,
+   "e": "Vết đốt của sứa biển (như sứa chai xanh Physalia utriculus / sứa lửa) đặc trưng bởi các sẩn và mụn nước xếp thành vệt dài dạng dải thẳng roi quất tương ứng với đường tiếp xúc của xúc tu sứa mang hàng ngàn nang trâm phóng độc.",
+   "cap": "Vết đốt của sứa chai xanh. Các sẩn và sẩn mụn nước mọc thành cụm gây đau xếp theo hình dải thẳng trên vai phải của một nam thanh niên.",
+   "cap_en": "Fig. 85.18 Blue bottle jellyfish sting. Linear painful grouped papulovesicles."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

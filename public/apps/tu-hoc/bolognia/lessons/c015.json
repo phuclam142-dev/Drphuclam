@@ -1,0 +1,303 @@
+{
+ "ch": 15,
+ "section": 3,
+ "title_vi": "Viêm Da Tiếp Xúc Kích Ứng",
+ "title_en": "Irritant Contact Dermatitis",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt viêm da tiếp xúc kích ứng (ICD) với viêm da tiếp xúc dị ứng dựa trên cơ chế và biểu hiện lâm sàng.",
+  "Nêu các yếu tố quyết định mức độ tổn thương và tiên lượng của ICD, gồm chất kích ứng, điều kiện tiếp xúc và cơ địa người bệnh.",
+  "Mô tả các thể lâm sàng của ICD: cấp, chậm cấp, tích lũy, mạn và các thể đặc biệt.",
+  "Nhận diện các nhóm chất kích ứng thường gặp (axit, kiềm, muối kim loại, dung môi, chất tẩy rửa, chất khử trùng, nước) và tổn thương đặc trưng của từng nhóm.",
+  "Trình bày nguyên tắc điều trị và phòng ngừa ICD, đặc biệt tại nơi làm việc."
+ ],
+ "read": [
+  {
+   "t": "Đặt vấn đề và định nghĩa (Introduction and key features)"
+  },
+  {
+   "t": "Dịch tễ học (Epidemiology)"
+  },
+  {
+   "t": "Yếu tố thuận lợi ở người bệnh và điều kiện tiếp xúc (Predisposing factors)"
+  },
+  {
+   "t": "Cơ chế bệnh sinh (Pathogenesis)"
+  },
+  {
+   "t": "Các thể lâm sàng của ICD (Clinical forms of ICD)"
+  },
+  {
+   "t": "Các nhóm chất kích ứng: axit, kiềm, dung môi, chất tẩy rửa, chất khử trùng, nước (Irritant groups)"
+  },
+  {
+   "t": "Chẩn đoán phân biệt (Differential diagnosis)"
+  },
+  {
+   "t": "Tiên lượng (Prognosis)"
+  },
+  {
+   "t": "Điều trị và phòng ngừa (Treatment and prevention)"
+  }
+ ],
+ "points": [
+  {
+   "q": "ICD khác viêm da tiếp xúc dị ứng về cơ chế như thế nào?",
+   "a": "ICD do tác động độc trực tiếp của chất hoặc tác nhân vật lý, hoạt hóa miễn dịch bẩm sinh và không cần mẫn cảm trước. Viêm da dị ứng là quá mẫn týp muộn qua tế bào T đặc hiệu với hapten."
+  },
+  {
+   "q": "Vì sao ICD thường được chẩn đoán theo phương pháp loại trừ?",
+   "a": "Chất gây bệnh, nồng độ và thời gian tiếp xúc thường không rõ, còn lâm sàng lại giống viêm da dị ứng, nhất là thể mạn. Chẩn đoán ICD được đặt ra khi không giải thích được bằng test áp dương tính với một dị nguyên đã biết."
+  },
+  {
+   "q": "Những yếu tố nào quyết định mức độ đáp ứng với chất kích ứng?",
+   "a": "Nồng độ, pH, nhiệt độ, độ ẩm, tình trạng tắc nghẽn (occlusion), số lần và thời gian tiếp xúc."
+  },
+  {
+   "q": "Tuổi và cơ địa ảnh hưởng đến ICD ra sao?",
+   "a": "Trẻ nhỏ và người cao tuổi dễ bị hơn vì hàng rào biểu bì yếu hơn, triệu chứng cũng nặng hơn. Tiền sử viêm da cơ địa làm tăng nguy cơ ICD nghề nghiệp khoảng 13,5 lần."
+  },
+  {
+   "q": "Vùng cơ thể nào thường bị ICD nhất?",
+   "a": "Các vùng hở, trong đó bàn tay chiếm khoảng 80% số bệnh nhân và mặt khoảng 10%."
+  },
+  {
+   "q": "ICD cấp có đặc điểm lâm sàng nào?",
+   "a": "Tổn thương đạt đỉnh trong vài phút đến vài giờ sau tiếp xúc rồi lành dần. Ranh giới tổn thương rõ theo vùng tiếp xúc, và nếu không tổn thương sâu tới chân bì thì không để lại sẹo."
+  },
+  {
+   "q": "Axit và kiềm gây tổn thương khác nhau như thế nào?",
+   "a": "Axit gây biến tính protein và tế bào chết, thường tạo bọng nước rồi hoại tử. Kiềm phá hủy lipid hàng rào và biến tính protein, tổn thương thường không có bọng nước mà hoại tử sẫm màu rồi đen, khô, nứt, và đau hơn hầu hết axit (trừ axit flohydric)."
+  },
+  {
+   "q": "Cơ chế chủ yếu của ICD mạn khác ICD cấp ra sao?",
+   "a": "ICD cấp là tổn thương trực tiếp tế bào sừng. ICD mạn do tiếp xúc lặp lại với dung môi và chất hoạt động bề mặt, làm mất lipid và chất giữ ẩm của sừng, tăng mất nước qua da, khiến biểu bì quay vòng nhanh, dày sừng và lichen hóa."
+  },
+  {
+   "q": "ICD tích lũy hình thành như thế nào?",
+   "a": "Nhiều tác nhân dưới ngưỡng gây tổn thương liên tiếp, không đủ thời gian để hàng rào phục hồi. Ngưỡng biểu hiện có thể giảm khi bệnh tiến triển, ví dụ ở người đang có viêm da cơ địa."
+  },
+  {
+   "q": "Những nghề nào có nguy cơ ICD cao?",
+   "a": "Các ngành hóa dầu, cao su, nhựa, kim loại và ô tô, cùng nhóm làm việc trong môi trường ướt như thợ làm tóc, nhân viên vệ sinh, nhân viên chế biến thực phẩm và bartender."
+  },
+  {
+   "q": "Hiện tượng thích nghi (accommodation) trong ICD là gì?",
+   "a": "Một số người tự cải thiện dù vẫn tiếp xúc, nhờ hàng rào dày lên, mạch máu đáp ứng nhanh hơn để loại bỏ chất kích ứng và phản ứng viêm trở nên ôn hòa. Thời gian thích nghi khác nhau giữa từng người."
+  },
+  {
+   "q": "Những yếu tố nào làm tiên lượng ICD xấu hơn?",
+   "a": "Tiền sử cơ địa (atopy), giới nữ và đồng thời có viêm da tiếp xúc dị ứng. Chẩn đoán sớm, điều trị kịp thời và hiểu biết của người bệnh về bệnh giúp cải thiện tiên lượng."
+  },
+  {
+   "q": "Nguyên tắc điều trị quan trọng nhất của ICD là gì?",
+   "a": "Tránh tiếp xúc với tác nhân gây kích ứng ở nhà và nơi làm việc, đồng thời phục hồi hàng rào biểu bì bằng chất làm mềm và chất bảo vệ da. Corticosteroid toàn thân không hữu ích trong ICD mạn nếu chưa loại bỏ nguyên nhân."
+  },
+  {
+   "q": "Vì sao các chương trình giáo dục phòng ngừa quan trọng?",
+   "a": "Nghiên cứu ở Phần Lan cho thấy người lao động được hướng dẫn trong lớp học về eczema do điều dưỡng chuyên khoa phụ trách có kết quả tốt hơn nhóm đối chứng. Người lao động cũng cần nhận biết dấu hiệu sớm như đỏ nhẹ và bong vảy ở kẽ ngón để điều chỉnh bảo vệ da kịp thời."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Điểm khác biệt cơ bản giữa viêm da tiếp xúc kích ứng và viêm da tiếp xúc dị ứng là gì?",
+   "o": [
+    "ICD cần đã được mẫn cảm trước, còn viêm da dị ứng thì không cần",
+    "ICD do quá mẫn tế bào T đặc hiệu với hapten, còn dị ứng do độc tính trực tiếp",
+    "ICD do tác động độc trực tiếp của chất hoặc tác nhân vật lý, không cần mẫn cảm đặc hiệu",
+    "ICD luôn có ranh giới rõ, còn viêm da dị ứng thì không bao giờ có ranh giới rõ"
+   ],
+   "a": 2,
+   "e": "ICD là phản ứng viêm do độc tính trực tiếp, hoạt hóa miễn dịch bẩm sinh. Viêm da dị ứng là quá mẫn týp IV qua tế bào T đặc hiệu. Lâm sàng hai thể có thể giống nhau, nhất là thể mạn."
+  },
+  {
+   "q": "Nhân viên y tế rửa tay rất nhiều lần mỗi ngày bằng xà phòng và dung dịch sát khuẩn. Hai bàn tay đỏ, dày, khô và nứt kéo dài nhiều tháng, test áp dị nguyên thông thường âm tính. Chẩn đoán nhiều khả năng nhất là gì?",
+   "o": [
+    "Viêm da tiếp xúc dị ứng do nickel",
+    "Viêm da tiếp xúc kích ứng mạn tính",
+    "Nấm kẽ bàn tay",
+    "Vảy nến lòng bàn tay"
+   ],
+   "a": 1,
+   "e": "Tiếp xúc lặp lại với xà phòng và chất sát khuẩn gây ICD mạn với ban đỏ, dày sừng, nứt và lichen hóa. ICD được chẩn đoán theo loại trừ khi test áp âm tính. Nấm và vảy nến cần loại trừ bằng KOH hoặc khám các vị trí khác."
+  },
+  {
+   "q": "Bỏng hóa chất do kiềm mạnh so với bỏng do axit thường có đặc điểm nổi bật nào?",
+   "o": [
+    "Hoại tử sẫm màu, khô, nứt, ít bọng nước",
+    "Bọng nước lớn, rỉ dịch và không gây đau",
+    "Vảy trắng dày với ranh giới không rõ",
+    "Ban đỏ thoáng qua, không để lại tổn thương"
+   ],
+   "a": 0,
+   "e": "Kiềm phá hủy lipid hàng rào, biến tính protein và xà phòng hóa chất béo, gây tổn thương đau và nặng hơn đa số axit, thường không có bọng nước mà là hoại tử sẫm rồi đen, khô, nứt. Axit flohydric là ngoại lệ vì cũng gây bỏng rất nặng."
+  },
+  {
+   "q": "Nữ thợ làm tóc rửa tay nhiều lần mỗi ngày. Tổn thương bắt đầu quanh vòng nhẫn, lan dần lên ngón tay với vảy, đỏ, mụn nước nhỏ và xói mòn. Thể ICD nào nhiều khả năng nhất?",
+   "o": [
+    "Viêm da tiếp xúc dị ứng cấp tính",
+    "Zona thần kinh",
+    "Chàm dạng đồng tiền",
+    "Irritant reaction (ICD dưới lâm sàng)"
+   ],
+   "a": 3,
+   "e": "Irritant reaction gặp ở người làm nghề ướt, thường khởi phát dưới đồ trang sức và lan dần đến ngón, bàn tay, cẳng tay. Nếu tiếp xúc kéo dài sẽ tiến triển thành ICD tích lũy; khi ngừng tiếp xúc thì thường tự lành."
+  },
+  {
+   "q": "Thể ICD nào có viêm rõ muộn sau tiếp xúc, thường khoảng 8 đến 24 giờ, và triệu chứng chủ yếu là rát?",
+   "o": [
+    "ICD chậm cấp (acute delayed ICD)",
+    "ICD cấp tính điển hình",
+    "ICD tích lũy",
+    "Viêm da khô (asteatotic dermatitis)"
+   ],
+   "a": 0,
+   "e": "Anthralin, benzalkonium chloride và ethylene oxide gây ICD chậm cấp. Triệu chứng chủ yếu là rát, đau khi chạm và nhạy cảm với nước, nên thể này hay gặp khi làm test áp."
+  },
+  {
+   "q": "Benzalkonium chloride là chất khử trùng thường gặp. Đặc điểm nào sau đây là đúng?",
+   "o": [
+    "Chỉ gây kích ứng khi dùng ở nồng độ trên 10%",
+    "Là chất cation, có thể gây kích ứng và cũng có thể là dị nguyên",
+    "Gây bỏng hóa chất nặng ngay ở nồng độ thường dùng",
+    "Không gây kích ứng trong test áp vì nồng độ test rất thấp"
+   ],
+   "a": 1,
+   "e": "Benzalkonium chloride là cation có tác dụng biến tính protein và tiêu diệt vi sinh vật. Kích ứng phụ thuộc nồng độ, có thể gặp phản ứng kích ứng khi test áp ở nồng độ 0,1%, và nó cũng có thể là dị nguyên ở nhân viên y tế."
+  },
+  {
+   "q": "Người cao tuổi, mùa khô, tắm thường xuyên nhưng không dưỡng ẩm, ngứa dữ dội, da khô vảy kiểu ichthyosis và rạn nứt dạng craquelé ở chân. Chẩn đoán nhiều khả năng nhất là gì?",
+   "o": [
+    "Vảy nến thể mảng",
+    "Viêm da tiếp xúc dị ứng do nước hoa",
+    "Viêm da khô (asteatotic dermatitis)",
+    "Ichthyosis bẩm sinh"
+   ],
+   "a": 2,
+   "e": "Viêm da khô là thể ICD đặc biệt hay gặp mùa đông ở người lớn tuổi tắm nhiều mà không dưỡng ẩm. Vảy nến có mảng đỏ và vảy bạc dày ở nhiều vị trí; viêm da dị ứng do nước hoa cần test áp để xác định."
+  },
+  {
+   "q": "Chất nào sau đây có thể gây bạch biến do hóa chất (chemical leukoderma)?",
+   "o": [
+    "Sorbic acid",
+    "Propylene glycol",
+    "Benzoyl peroxide",
+    "p-tert-Butylphenol"
+   ],
+   "a": 3,
+   "e": "Các phenol như p-tert-amylphenol và p-tert-butylphenol gây bạch biến do hóa chất. Sorbic acid và propylene glycol có thể gây cảm giác rát (ICD cảm giác), còn benzoyl peroxide gây kích ứng; không phải nguyên nhân bạch biến."
+  },
+  {
+   "q": "Yếu tố nào sau đây gợi ý tiên lượng xấu hơn cho viêm da tiếp xúc kích ứng?",
+   "o": [
+    "Tiền sử cơ địa kèm viêm da tiếp xúc dị ứng",
+    "Chỉ tiếp xúc với nước một lần duy nhất",
+    "Da bình thường, không có bệnh da nền",
+    "Tiếp xúc với chất kích ứng nhẹ, cách quãng đủ lâu"
+   ],
+   "a": 0,
+   "e": "Tiền sử cơ địa, giới nữ và viêm da dị ứng kèm theo làm tiên lượng xấu hơn. Chẩn đoán sớm, điều trị và giáo dục bệnh nhân giúp cải thiện tiên lượng."
+  },
+  {
+   "q": "Triệu chứng cơ năng nào sau đây gợi ý nhiều hơn đến ICD thay vì viêm da tiếp xúc dị ứng?",
+   "o": [
+    "Ngứa dữ dội ở vùng tiếp xúc",
+    "Cảm giác rát và châm chích là chủ yếu",
+    "Test áp dương tính với nickel",
+    "Ngứa khi tiếp xúc với hương liệu"
+   ],
+   "a": 1,
+   "e": "ICD thường gây rát, châm chích và đau; viêm da tiếp xúc dị ứng thường gây ngứa. Đây chỉ là gợi ý và không đủ để kết luận, vì cả hai có thể có biểu hiện giống nhau."
+  },
+  {
+   "q": "Một bệnh nhân viêm da kích ứng mạn đã tránh tác nhân nhưng vẫn không đáp ứng với thuốc bôi tại chỗ. Lựa chọn nào được cân nhắc tiếp theo?",
+   "o": [
+    "Corticosteroid toàn thân liều cao kéo dài",
+    "Thuốc kháng histamin uống đơn độc",
+    "Quang trị liệu PUVA hoặc UVB dải hẹp",
+    "Kháng sinh bôi phổ rộng"
+   ],
+   "a": 2,
+   "e": "Corticosteroid toàn thân không hữu ích cho ICD mạn nếu chưa loại bỏ nguyên nhân. Quang trị liệu PUVA hoặc UVB dải hẹp được cân nhắc khi viêm da mạn không đáp ứng các điều trị khác."
+  },
+  {
+   "q": "Bệnh nhân viêm da tay mạn có khô, nứt, dày sừng và cảm giác rát khi tiếp xúc nước. Để phân biệt với viêm da dị ứng, cần làm xét nghiệm nào?",
+   "o": [
+    "Chụp X-quang bàn tay",
+    "Sinh thiết vùng dày sừng nhiều lần",
+    "Test áp với dị nguyên đã biết",
+    "Xét nghiệm công thức máu"
+   ],
+   "a": 2,
+   "e": "Viêm da tiếp xúc dị ứng được xác định bằng test áp với dị nguyên. Trong ICD, test áp dương tính với dị nguyên đã biết giúp loại trừ dị ứng, còn nếu không giải thích được bằng test áp thì ICD được đặt ra theo loại trừ."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "15.1",
+   "img": "c015/15.1.jpg",
+   "kind": "dauhieu",
+   "q": "Ảnh cho thấy viêm da mạn hai bên ở bàn chân và mắt cá chân. Yếu tố nhiều khả năng nhất gây ra tình trạng này là gì?",
+   "o": [
+    "Mang giày dép bít bùng kéo dài",
+    "Dị ứng với cao su trong đế giày",
+    "Nhiễm nấm da chân",
+    "Ứ trệ tĩnh mạch chi dưới"
+   ],
+   "a": 0,
+   "e": "Hình được sách mô tả là viêm da kích ứng hai bên bàn chân và mắt cá do giày dép bít bùng mạn tính (chân bị ẩm, ma sát, bít). Nấm cần KOH xác nhận, dị ứng cần test áp, ứ trệ tĩnh mạch liên quan tĩnh mạch chi dưới và thường ở cẳng chân.",
+   "cap": "Hình 15.1: Viêm da tiếp xúc kích ứng hai bên ở bàn chân và mắt cá chân do giày dép bít bùng mạn tính.",
+   "cap_en": "Bilateral irritant contact dermatitis of feet and ankles due to chronic occlusive footwear."
+  },
+  {
+   "id": "15.2",
+   "img": "c015/15.2.jpg",
+   "kind": "chandoan",
+   "q": "Hình cho thấy tổn thương hai bên ở lòng bàn tay. Chẩn đoán nhiều khả năng nhất là gì?",
+   "o": [
+    "Viêm da cơ địa bàn tay",
+    "Nấm kẽ bàn tay",
+    "Chàm bọng nước dạng dyshidrotic",
+    "Viêm da tiếp xúc kích ứng"
+   ],
+   "a": 3,
+   "e": "Tiếp xúc lặp lại với dung môi gây ban đỏ, khô, vảy và cuối cùng là chàm ở lòng bàn tay. ICD có thể giống chàm dyshidrotic, nên cần khai thác tiếp xúc nghề nghiệp. Test áp mở rộng đã loại trừ viêm da dị ứng.",
+   "cap": "Hình 15.2: Viêm da tiếp xúc kích ứng hai bên ở lòng bàn tay thứ phát sau tiếp xúc lặp lại với dung môi pha sơn. Test áp mở rộng đã loại trừ viêm da tiếp xúc dị ứng ở họa sĩ sơn này. (Ảnh: BS. Kalman Watsky).",
+   "cap_en": "Bilateral palmar irritant dermatitis from repeated paint-solvent contact; extensive patch testing excluded allergy."
+  },
+  {
+   "id": "15.3",
+   "img": "c015/15.3.jpg",
+   "kind": "dauhieu",
+   "q": "Một nha sĩ đang hành nghề có viêm da bàn tay mức độ vừa đến nặng; test áp, test kích thích latex và RAST đều âm tính. Yếu tố nào nhiều khả năng nhất gây bệnh?",
+   "o": [
+    "Dị ứng type I với protein latex",
+    "Tiếp xúc mạn tính với dung dịch khử trùng và sát khuẩn",
+    "Dị ứng type IV với chất tăng tốc cao su",
+    "Viêm da cơ địa bàn tay khởi phát ở người lớn"
+   ],
+   "a": 1,
+   "e": "Test áp, test kích thích latex và RAST âm tính loại trừ dị ứng latex và dị ứng cao su; sách ghi đây là ICD mạn do tiếp xúc lặp lại với chất khử trùng và sát khuẩn. Viêm da cơ địa cần tiền sử atopy.",
+   "cap": "Hình 15.3: Viêm da tiếp xúc kích ứng mức độ vừa đến nặng ở bàn tay do phơi nhiễm mạn tính với dung dịch khử trùng và sát khuẩn. Test áp, test kích thích latex và RAST đều âm tính ở nha sĩ đang hành nghề này.",
+   "cap_en": "Moderate-to-severe hand irritant dermatitis from chronic disinfectants and antiseptics; patch, latex challenge and RAST negative in a dentist."
+  },
+  {
+   "id": "15.4",
+   "img": "c015/15.4.jpg",
+   "kind": "chandoan",
+   "q": "Ảnh cho thấy tổn thương ở môi và quanh miệng của một bệnh nhân có thói quen liếm môi. Chẩn đoán nhiều khả năng nhất là gì?",
+   "o": [
+    "Viêm môi do nấm Candida",
+    "Viêm môi do viêm da tiếp xúc kích ứng",
+    "Viêm môi do viêm da tiếp xúc dị ứng",
+    "Viêm môi u hạt (granulomatous cheilitis)"
+   ],
+   "a": 1,
+   "e": "Chương ghi nhận ICD là nguyên nhân thường gặp nhất của viêm môi trong nhóm được test áp, và thói quen liếm môi là nguyên nhân hàng đầu. Chú thích cho biết tổn thương ở bờ môi đỏ, da môi và vùng quanh miệng. Candida thường có nấm miệng đi kèm; viêm môi u hạt có sưng lan tỏa của môi; viêm da dị ứng thường có ngứa và dị nguyên như hương liệu hoặc kim loại.",
+   "cap": "Hình 15.4: Viêm môi do viêm da tiếp xúc kích ứng. Bệnh nhân có thói quen liếm môi; tổn thương lan cả bờ môi đỏ, phần da của môi và vùng quanh miệng. (Ảnh: BS. Jeffrey P Callen).",
+   "cap_en": "Cheilitis from irritant contact dermatitis in a lip-licker, involving vermilion, cutaneous lip and perioral skin."
+  }
+ ],
+ "checked": "2026-11-21"
+}

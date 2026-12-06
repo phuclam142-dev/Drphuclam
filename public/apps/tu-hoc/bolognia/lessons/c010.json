@@ -1,0 +1,276 @@
+{
+ "ch": 10,
+ "section": 3,
+ "title_vi": "Đỏ da toàn thân",
+ "title_en": "Erythroderma",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Định nghĩa đỏ da toàn thân và phân biệt dạng nguyên phát với dạng thứ phát",
+  "Nêu các nhóm nguyên nhân thường gặp ở người lớn, trẻ sơ sinh và nhũ nhi",
+  "Nhận biết các dấu hiệu lâm sàng và mô bệnh học gợi ý từng nguyên nhân",
+  "Nêu các biến chứng toàn thân cần theo dõi và xử trí ban đầu",
+  "Trình bày hướng tiếp cận chẩn đoán phân biệt đỏ da toàn thân ở người lớn"
+ ],
+ "read": [
+  {
+   "t": "Dịch tễ học (Epidemiology)"
+  },
+  {
+   "t": "Sinh bệnh học (Pathogenesis)"
+  },
+  {
+   "t": "Biểu hiện lâm sàng ở da (Cutaneous manifestations)"
+  },
+  {
+   "t": "Biểu hiện toàn thân (Systemic manifestations)"
+  },
+  {
+   "t": "Các nguyên nhân thường gặp: vảy nến, viêm da cơ địa, thuốc, vô căn, CTCL, vảy phấn đỏ nang lông (Specific findings of the underlying disease)"
+  },
+  {
+   "t": "Đỏ da toàn thân ở trẻ sơ sinh và nhũ nhi (Causes in neonates and infants)"
+  },
+  {
+   "t": "Mô bệnh học (Pathology)"
+  },
+  {
+   "t": "Chẩn đoán phân biệt (Differential diagnosis)"
+  },
+  {
+   "t": "Điều trị (Treatment)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Đỏ da toàn thân là gì?",
+   "a": "Là tình trạng đỏ da và bong vảy lan tỏa, thường chiếm trên 90% bề mặt da. Đây không phải một bệnh riêng biệt mà là biểu hiện lâm sàng chung của nhiều bệnh khác nhau."
+  },
+  {
+   "q": "Đỏ da toàn thân nguyên phát khác thứ phát ở điểm nào?",
+   "a": "Dạng nguyên phát bắt đầu bằng ban đỏ ở thân, lan ra toàn thân trong vài ngày đến vài tuần rồi mới bong vảy. Dạng thứ phát là bệnh da có sẵn, như vảy nến hay viêm da cơ địa, lan rộng ra toàn thân."
+  },
+  {
+   "q": "Ban đỏ xuất hiện trước bong vảy bao lâu?",
+   "a": "Thường khoảng 2–6 ngày. Ngoại lệ là dạng thứ phát tiến triển rất chậm."
+  },
+  {
+   "q": "Nguyên nhân nào gặp nhiều nhất ở người lớn?",
+   "a": "Các bệnh da có sẵn (viêm da, vảy nến), phản ứng do thuốc và u lympho tế bào T ở da (CTCL). Khoảng 25–30% bệnh nhân không tìm ra nguyên nhân và được gọi là đỏ da vô căn (một số đoạn trong chương ghi xấp xỉ một phần ba)."
+  },
+  {
+   "q": "Vì sao đỏ da toàn thân đe dọa tính mạng?",
+   "a": "Da đỏ rộng làm tăng lưu lượng máu và mất nước qua da, dẫn đến mất dịch, protein, phù ngoại biên, nhịp tim nhanh và nguy cơ suy tim. Bệnh nhân còn dễ hạ thân nhiệt và suy kiệt."
+  },
+  {
+   "q": "Đỏ da toàn thân do thuốc có đặc điểm gì?",
+   "a": "Thường khởi đầu bằng phát ban dạng sởi hoặc dạng tinh hồng nhiệt (scarlatiniform), ở vùng có áp lực thủy tĩnh cao như mắt cá và bàn chân, tổn thương có thể thứ phát thành ban xuất huyết. Phần lớn hết trong 2–6 tuần sau khi ngừng thuốc nghi ngờ, nhưng cần loại trừ hội chứng DRESS/DIHS."
+  },
+  {
+   "q": "Vì sao đỏ da vô căn cần theo dõi dài hạn?",
+   "a": "Khoảng một phần ba bệnh nhân đỏ da không tìm ra bệnh nền; nhóm này chủ yếu là nam cao tuổi, đỏ da mạn tính tái phát kèm ngứa, hạch ngoại vi và dày sừng lòng bàn tay chân (red man syndrome). Một số bệnh nhân về sau phát triển CTCL nên cần theo dõi dọc."
+  },
+  {
+   "q": "Tam chứng của hội chứng Sézary gồm những gì?",
+   "a": "Đỏ da toàn thân, có tế bào lympho T ác tính lưu hành trong máu và nổi hạch toàn thân."
+  },
+  {
+   "q": "Vảy nến có thể khởi phát đỏ da toàn thân khi nào?",
+   "a": "Thường sau khi ngừng đột ngột corticosteroid toàn thân, cyclosporin hoặc methotrexate. Đôi khi do kích ứng nặng (như hắc ín), phản ứng quang độc hoặc nhiễm trùng toàn thân."
+  },
+  {
+   "q": "Tổn thương móng có giá trị gì trong đỏ da do vảy nến?",
+   "a": "Các dấu hiệu như giọt dầu, rỗ móng, bong móng vẫn còn sau khi da đã đỏ toàn thân vì móng thay đổi chậm. Đây là manh mối chẩn đoán có giá trị."
+  },
+  {
+   "q": "Trẻ sơ sinh 'bọc keo' (collodion baby) thường mắc thể bệnh nào?",
+   "a": "Phần lớn (khoảng 90%) là đỏ da bẩm sinh không bọng (CIE). Da đỏ kèm vảy trắng mịn xuất hiện trong vài ngày đầu sau sinh."
+  },
+  {
+   "q": "Hội chứng bong da do tụ cầu gặp ở ai và do đâu?",
+   "a": "Chủ yếu gặp ở trẻ dưới 5 tuổi, do độc tố ngoại tiết của Staphylococcus aureus. Độc tố ET-A phân hủy desmoglein 1 nên biểu hiện giống pemphigus lá."
+  },
+  {
+   "q": "Hội chứng Omenn là gì và tiên lượng ra sao?",
+   "a": "Là một thể suy giảm miễn dịch kết hợp nặng (SCID) di truyền lặn, biểu hiện từ sơ sinh bằng ban đỏ tróc vảy và rụng tóc lan tỏa. Nếu không ghép tủy hoặc tế bào gốc, bệnh tiến triển nhanh và tử vong do nhiễm trùng tái phát."
+  },
+  {
+   "q": "Liều prednisone toàn thân khởi đầu và lưu ý khi giảm liều?",
+   "a": "Khởi đầu khoảng 1–2 mg/kg/ngày, duy trì không quá 0,5 mg/kg/ngày. Khi giảm liều cần thận trọng vì có thể tái phát đỏ da (rebound)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo định nghĩa lâm sàng, đỏ da toàn thân được xác định khi nào?",
+   "o": [
+    "Ban đỏ và bong vảy trên hơn 90% diện tích da",
+    "Ban đỏ khu trú ở mặt kèm bong vảy mịn",
+    "Mảng đỏ có vảy bạc, chiếm dưới 10% da",
+    "Phù chi dưới kèm mụn nước ở bàn chân"
+   ],
+   "a": 0,
+   "e": "Đỏ da toàn thân là ban đỏ và bong vảy lan rộng trên hơn 90% bề mặt da. Các lựa chọn còn lại mô tả tổn thương khu trú hoặc không đủ mức lan tỏa."
+  },
+  {
+   "q": "Trong một loạt 746 bệnh nhân đỏ da toàn thân, nhóm nguyên nhân nào gặp nhiều nhất?",
+   "o": [
+    "U lympho tế bào T ở da",
+    "Nhóm viêm da (dermatitis)",
+    "Lupus ban đỏ hệ thống",
+    "Pemphigus lá"
+   ],
+   "a": 1,
+   "e": "Nhóm viêm da chiếm khoảng 24%, cao hơn vảy nến (20%), phản ứng thuốc (19%) và CTCL (8%)."
+  },
+  {
+   "q": "Đỏ da toàn thân do thuốc thường cải thiện trong khoảng thời gian nào sau khi ngừng thuốc nghi ngờ (không kể DRESS/DIHS)?",
+   "o": [
+    "1–2 ngày",
+    "1–2 tháng",
+    "2–6 tuần",
+    "6–12 tháng"
+   ],
+   "a": 2,
+   "e": "Đỏ da do thuốc thường hết trong 2–6 tuần sau khi ngừng thuốc, trừ DRESS/DIHS là thể cần theo dõi kỹ hơn."
+  },
+  {
+   "q": "Đỏ da toàn thân vô căn (red man syndrome) thường gặp nhất ở nhóm nào?",
+   "o": [
+    "Trẻ gái sơ sinh có tiền sử dị ứng",
+    "Phụ nữ trẻ sau sinh",
+    "Thanh thiếu niên nam có vảy nến",
+    "Nam giới cao tuổi, diễn tiến mạn tính"
+   ],
+   "a": 3,
+   "e": "Đỏ da vô căn chủ yếu gặp ở nam cao tuổi, diễn tiến mạn tính, tái phát, kèm hạch và dày sừng lòng bàn tay chân (chiếm khoảng 25–30% hoặc một phần ba số ca đỏ da)."
+  },
+  {
+   "q": "Nam 60 tuổi có vảy nến nhiều năm, vừa ngừng methotrexate và nay bị đỏ da toàn thân. Dấu hiệu móng nào hỗ trợ chẩn đoán vảy nến?",
+   "o": [
+    "Rỗ móng và bong móng có viền viêm ở gốc móng",
+    "Móng ngả vàng, dày do nấm dày sừng",
+    "Đường kẻ ngang trên móng do viêm da cơ địa",
+    "Móng mềm, rụng hoàn toàn không kèm viêm"
+   ],
+   "a": 0,
+   "e": "Rỗ móng, bong móng và viền viêm ở gốc móng là dấu hiệu gợi ý vảy nến. Kẻ ngang móng gặp trong viêm da cơ địa, còn móng nấm hay móng rụng không có viền viêm không đặc hiệu cho vảy nến."
+  },
+  {
+   "q": "Đặc điểm nào gợi ý vảy phấn đỏ nang lông trong bệnh cảnh đỏ da toàn thân?",
+   "o": [
+    "Bọng nước căng trên nền ban đỏ tươi",
+    "Vùng da lành xen kẽ trong ban đỏ màu cam-hồng",
+    "Mảng vảy bạc khu trú ở khuỷu và gối",
+    "Vảy tiết vàng dày ở da đầu và thân"
+   ],
+   "a": 1,
+   "e": "Ban đỏ màu cam-hồng với các vùng da lành (nappes claires) và sẩn nang lông sừng hóa là đặc điểm gợi ý vảy phấn đỏ nang lông. Bọng nước gợi ý bệnh bọng."
+  },
+  {
+   "q": "Ngoài đỏ da toàn thân và có dòng tế bào T ác tính trong máu, tiêu chuẩn nào sau đây đủ để chẩn đoán hội chứng Sézary theo tiêu chí gần đây?",
+   "o": [
+    "Tăng IgE huyết thanh và tăng bạch cầu ái toan",
+    "Tỷ lệ CD4:CD8 trong máu dưới 1:1",
+    "Có ít nhất 1000 tế bào Sézary/mm³ trong máu",
+    "Dày sừng lòng bàn tay bàn chân và nứt đau"
+   ],
+   "a": 2,
+   "e": "Tiêu chí gồm ≥1000 tế bào Sézary/mm³, tỷ lệ CD4:CD8 ≥10:1, hoặc tỷ lệ CD4+ với kiểu hình bất thường. Tỷ lệ CD4:CD8 dưới 1:1 không phải tiêu chí. Dày sừng và tăng IgE là đặc điểm lâm sàng hoặc xét nghiệm chung, không phải tiêu chí chẩn đoán."
+  },
+  {
+   "q": "Trẻ 3 tuổi sốt nhẹ, quấy khóc, da đỏ đau lan rộng, sau đó xuất hiện bọng nông rồi bong vảy; có ổ nhiễm tụ cầu. Chẩn đoán nhiều khả năng nhất?",
+   "o": [
+    "Vảy phấn đỏ nang lông ở trẻ nhỏ",
+    "Hội chứng Omenn",
+    "Pemphigus lá khởi phát ở trẻ",
+    "Hội chứng bong da do tụ cầu"
+   ],
+   "a": 3,
+   "e": "Bệnh cảnh ở trẻ dưới 5 tuổi, sốt, ban đỏ đau, bọng nông và ổ nhiễm tụ cầu phù hợp hội chứng bong da do tụ cầu (độc tố ngoại tiết phân hủy desmoglein 1). Pemphigus lá gặp chủ yếu ở người lớn."
+  },
+  {
+   "q": "Trẻ sơ sinh có đỏ da toàn thân, rụng tóc lan tỏa, to hạch, tiêu chảy, giảm gammaglobulin máu và IgE tăng. Chẩn đoán gợi ý nhất?",
+   "o": [
+    "Hội chứng Omenn",
+    "Hội chứng Netherton",
+    "Vảy nến khởi phát sớm",
+    "Đỏ da toàn thân do thuốc"
+   ],
+   "a": 0,
+   "e": "Đỏ da toàn thân sơ sinh kèm rụng tóc lan tỏa, to hạch, tiêu chảy, giảm gammaglobulin và IgE tăng gợi ý hội chứng Omenn. Netherton có tóc đốt tre nhưng không kèm giảm gammaglobulin đặc trưng như vậy."
+  },
+  {
+   "q": "Dấu hiệu nào gợi ý hội chứng Netherton ở trẻ đỏ da toàn thân?",
+   "o": [
+    "Rụng tóc lan tỏa không sẹo",
+    "Tóc hình đốt tre (trichorrhexis invaginata)",
+    "Mảng vảy có ranh giới rõ ở khuỷu và gối",
+    "Sốt kèm bọng nước quanh rốn"
+   ],
+   "a": 1,
+   "e": "Tóc đốt tre, IgE máu tăng và tăng nhiễm trùng là dấu hiệu gợi ý Netherton. Rụng tóc lan tỏa gặp nhiều hơn trong Omenn hoặc CTCL."
+  },
+  {
+   "q": "Trong điều trị đỏ da toàn thân do vảy nến, chương này khuyên ưu tiên nhóm thuốc nào hơn corticosteroid toàn thân?",
+   "o": [
+    "Kháng histamin uống liều cao",
+    "Kem dưỡng ẩm và tránh tắm nóng",
+    "Methotrexate, acitretin, cyclosporine hoặc thuốc sinh học",
+    "Hắc ín than đá bôi toàn thân"
+   ],
+   "a": 2,
+   "e": "Với vảy nến, methotrexate, acitretin, cyclosporine hoặc thuốc sinh học được ưu tiên vì corticosteroid khi giảm liều dễ gây đợt mụn mủ. Hắc ín có thể làm nặng thêm bệnh."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "10.4",
+   "img": "c010/10.4.jpg",
+   "kind": "dauhieu",
+   "q": "Ảnh chụp tổn thương móng ở một bệnh nhân đỏ da toàn thân. Tổn thương móng này gợi ý nguyên nhân nào nhất?",
+   "o": [
+    "Viêm da cơ địa",
+    "Vảy nến",
+    "Vảy phấn đỏ nang lông",
+    "Hội chứng Sézary"
+   ],
+   "a": 1,
+   "e": "Rỗ móng và bong móng có viền viêm ở gốc móng là dấu hiệu được chương nêu cho vảy nến. Viêm da cơ địa thường gặp kẻ ngang móng (horizontal ridging); vảy phấn đỏ nang lông và Sézary không được chương mô tả dấu hiệu móng này.",
+   "cap": "Hình 10.4: Đỏ da toàn thân do vảy nến (Psoriatic erythroderma). Các dấu hiệu ở móng (rỗ móng và bong móng với viền viêm ở gốc móng) hướng tới chẩn đoán bệnh vảy nến.",
+   "cap_en": "Psoriatic erythroderma: nail pitting and onycholysis with proximal inflammatory rim suggest psoriasis."
+  },
+  {
+   "id": "10.6",
+   "img": "c010/10.6.jpg",
+   "kind": "chandoan",
+   "q": "Ảnh cho thấy đỏ da toàn thân màu cam-hồng với các vùng da lành xen kẽ trên lưng và thân. Chẩn đoán nhiều khả năng nhất?",
+   "o": [
+    "Vảy nến",
+    "Viêm da cơ địa",
+    "Vảy phấn đỏ nang lông",
+    "Pemphigus lá"
+   ],
+   "a": 2,
+   "e": "Màu cam-hồng, vùng da lành (nappes claires) và sẩn nang lông sừng hóa ở gối, khuỷu, mu ngón gợi ý vảy phấn đỏ nang lông. Vảy nến thường có mảng vảy nến trước đó và không có kiểu vùng da lành này; viêm da cơ địa khu trú ở nếp gấp và ngứa nhiều; pemphigus lá có bọng và trợt.",
+   "cap": "Hình 10.6: Đỏ da toàn thân thứ phát sau vảy phấn đỏ nang lông (Pityriasis rubra pilaris).",
+   "cap_en": "Erythroderma secondary to pityriasis rubra pilaris, with islands of sparing on the upper back."
+  },
+  {
+   "id": "10.8",
+   "img": "c010/10.8.jpg",
+   "kind": "chandoan",
+   "q": "Ảnh cho thấy ban đỏ toàn thân với vảy tiết và vảy đóng mảng lan rộng, kèm các vùng trợt da lớn. Nguyên nhân nào phù hợp nhất?",
+   "o": [
+    "Hội chứng bong da do tụ cầu",
+    "Vảy nến",
+    "Pemphigus lá",
+    "Hội chứng Sézary"
+   ],
+   "a": 2,
+   "e": "Ban đỏ toàn thân với vảy tiết lan rộng và trợt lớn là hình ảnh đỏ da do pemphigus lá. Hội chứng bong da do tụ cầu chủ yếu gặp ở trẻ dưới 5 tuổi; Sézary và vảy nến không có dạng vảy tiết kèm trợt rộng này.",
+   "cap": "Hình 10.8: Đỏ da toàn thân do pemphigus vảy lá (Pemphigus foliaceus). Ban đỏ toàn thân kèm vảy tiết lan rộng và các vùng trợt da lớn.",
+   "cap_en": "Erythroderma from pemphigus foliaceus: generalized erythema, widespread scale-crusts, large erosions."
+  }
+ ],
+ "checked": "2026-11-21"
+}

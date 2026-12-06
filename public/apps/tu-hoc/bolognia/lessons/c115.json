@@ -1,0 +1,308 @@
+{
+ "ch": 115,
+ "section": 18,
+ "title_vi": "U thần kinh và thần kinh nội tiết (ngoài bệnh u xơ thần kinh)",
+ "title_en": "Neural and Neuroendocrine Neoplasms (Other than Neurofibromatosis)",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt được các đặc điểm lâm sàng và mô bệnh học của các u thần kinh lành tính thường gặp: u dây thần kinh chấn thương, u dây thần kinh có vỏ bọc tạo hàng rào, u tế bào Schwann và u sợi thần kinh.",
+  "Trình bày được bản chất mô học, hóa mô miễn dịch và chẩn đoán phân biệt của u tế bào hạt và u màng quanh thần kinh.",
+  "Phân tích được vai trò của virus polyoma tế bào Merkel (MCPyV) và các dấu ấn hóa mô miễn dịch đặc trưng (CK20 dạng chấm cạnh nhân, TTF-1) trong chẩn đoán ung thư biểu mô tế bào Merkel (MCC).",
+  "Nêu được các bước đánh giá giai đoạn ban đầu, chỉ định sinh thiết hạch gác và nguyên tắc điều trị đa mô thức cho ung thư biểu mô tế bào Merkel.",
+  "Nhận diện các tổn thương bất thường phát triển thần kinh bẩm sinh ở da như u đệm mũi và u nguyên bào thần kinh di căn da ở trẻ nhỏ."
+ ],
+ "read": [
+  {
+   "t": "Phân loại và cấu trúc dây thần kinh ngoại biên (Classification and peripheral nerve structure)"
+  },
+  {
+   "t": "U dây thần kinh do chấn thương và u dây thần kinh có vỏ bọc tạo hàng rào (Traumatic neuroma and palisaded encapsulated neuroma)"
+  },
+  {
+   "t": "U tế bào Schwann và bệnh u tế bào Schwann (Schwannoma and schwannomatosis)"
+  },
+  {
+   "t": "U sợi thần kinh và u nhầy vỏ thần kinh (Neurofibroma and nerve sheath myxoma)"
+  },
+  {
+   "t": "U vỏ bao thần kinh giàu tế bào (Cellular neurothekeoma)"
+  },
+  {
+   "t": "U tế bào hạt: lâm sàng, mô bệnh học và giả tăng sản biểu mô (Granular cell tumor)"
+  },
+  {
+   "t": "U màng quanh thần kinh (Perineurioma)"
+  },
+  {
+   "t": "U bao thần kinh ngoại biên ác tính (Malignant peripheral nerve sheath tumor)"
+  },
+  {
+   "t": "Ung thư biểu mô tế bào Merkel: sinh bệnh học, hóa mô miễn dịch và điều trị (Merkel cell carcinoma)"
+  },
+  {
+   "t": "U đệm mũi và u nguyên bào thần kinh ở trẻ em (Nasal glioma and neuroblastoma)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Bản chất của u dây thần kinh sau chấn thương (traumatic neuroma) là gì?",
+   "a": "Là tổn thương phản ứng tăng sinh không sinh u của các sợi trục, tế bào Schwann và mô xơ quanh thần kinh sau khi dây thần kinh bị đứt hoặc tổn thương."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và mô học điển hình của u dây thần kinh có vỏ bọc tạo hàng rào (palisaded encapsulated neuroma) là gì?",
+   "a": "Sẩn đơn độc cùng màu da ở vùng mặt người trưởng thành, mô học là nốt trung bì có vỏ bọc một phần chứa tế bào Schwann và rất nhiều sợi trục thần kinh."
+  },
+  {
+   "q": "Cấu trúc mô bệnh học kinh điển của u tế bào Schwann (schwannoma) gồm những thành phần nào?",
+   "a": "Tổn thương lưỡng pha gồm vùng Antoni A giàu tế bào xếp hàng rào quanh thể Verocay và vùng Antoni B thưa tế bào trên nền mô nhầy thoái hóa."
+  },
+  {
+   "q": "U tế bào Schwann khác biệt với u sợi thần kinh (neurofibroma) ở điểm mấu chốt nào về thành phần tế bào và sợi trục?",
+   "a": "U tế bào Schwann cấu tạo hoàn toàn bởi tế bào Schwann với sợi trục bị đẩy ra ngoài vỏ bọc, còn u sợi thần kinh gồm hỗn hợp nhiều loại tế bào và có sợi trục xen kẽ bên trong."
+  },
+  {
+   "q": "Bệnh u tế bào Schwann (schwannomatosis) liên quan đến các đột biến gen nào?",
+   "a": "Đột biến dòng mầm ở gen ức chế khối u SMARCB1 (còn gọi là INI1) hoặc gen LZTR1, hoàn toàn không kèm u dây thần kinh thính giác hai bên."
+  },
+  {
+   "q": "Cách phân biệt u nhầy vỏ thần kinh (nerve sheath myxoma) và u vỏ bao thần kinh giàu tế bào (cellular neurothekeoma) trên hóa mô miễn dịch?",
+   "a": "U nhầy vỏ thần kinh dương tính mạnh với protein S100 và GFAP, trong khi u vỏ bao thần kinh giàu tế bào âm tính với S100 nhưng dương tính với NKI-C3 và CD68."
+  },
+  {
+   "q": "Đặc điểm mô học và hiện tượng biểu bì phủ đặc trưng trong u tế bào hạt (granular cell tumor) là gì?",
+   "a": "Tế bào lớn hình đa diện chứa nhiều hạt ưa acid trong bào tương (dương tính với S100 và PAS kháng diastase), biểu bì phía trên thường có giả tăng sản biểu mô."
+  },
+  {
+   "q": "Hóa mô miễn dịch đặc trưng để xác định u màng quanh thần kinh (perineurioma) là gì?",
+   "a": "Khối u dương tính với kháng nguyên màng biểu mô (EMA), Claudin-1 và GLUT-1, nhưng âm tính với protein S100."
+  },
+  {
+   "q": "Khối u ác tính nào bắt nguồn từ tế bào bao thần kinh và thường liên quan đến hội chứng NF1?",
+   "a": "U bao thần kinh ngoại biên ác tính (MPNST), thường phát sinh từ u sợi thần kinh dạng đám rối (plexiform neurofibroma) từ trước hoặc sau xạ trị."
+  },
+  {
+   "q": "Đặc điểm lâm sàng kinh điển của ung thư biểu mô tế bào Merkel (MCC) được tóm tắt qua quy tắc AEIOU như thế nào?",
+   "a": "Asymptomatic (không triệu chứng), Expanding rapidly (phát triển nhanh), Immune suppressed (suy giảm miễn dịch), Older >50 tuổi và UV-exposed site (vùng phơi bày ánh sáng)."
+  },
+  {
+   "q": "Dấu ấn hóa mô miễn dịch mấu chốt giúp chẩn đoán ung thư biểu mô tế bào Merkel và phân biệt với ung thư phổi tế bào nhỏ di căn là gì?",
+   "a": "CK20 dương tính dạng chấm cạnh nhân đặc trưng (paranuclear dot-like) và TTF-1 âm tính; trong khi ung thư phổi tế bào nhỏ di căn thường TTF-1 dương tính và CK20 âm tính."
+  },
+  {
+   "q": "Tại sao sinh thiết hạch gác (SLNB) được chỉ định thường quy cho ung thư biểu mô tế bào Merkel giai đoạn cN0?",
+   "a": "Do tỷ lệ di căn vi thể tiềm ẩn tại hạch lympho vùng lên đến khoảng 30% ngay cả khi thăm khám hạch trên lâm sàng và chẩn đoán hình ảnh hoàn toàn bình thường."
+  },
+  {
+   "q": "Nghiệm pháp Furstenberg được ứng dụng như thế nào trong thăm khám u đệm mũi (nasal glioma)?",
+   "a": "Khối u đệm mũi không căng phồng hay đập khi ép tĩnh mạch cảnh trong hai bên (nghiệm pháp âm tính), giúp phân biệt với thoát vị màng não-não (encephalocele)."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh nhân nam 45 tuổi xuất hiện sẩn chắc cùng màu da đơn độc ở đầu mũi, sinh thiết thấy tổn thương giới hạn rõ có nhiều sợi trục thần kinh xen kẽ tế bào Schwann. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "U màng quanh thần kinh mô mềm đơn độc",
+    "U sợi thần kinh dạng đám rối bẩm sinh",
+    "Ung thư biểu mô tế bào Merkel nguyên phát",
+    "U dây thần kinh có vỏ bọc tạo hàng rào"
+   ],
+   "a": 3,
+   "e": "U dây thần kinh có vỏ bọc tạo hàng rào (palisaded encapsulated neuroma) thường là sẩn đơn độc ở vùng giữa mặt người lớn tuổi, chứa nhiều sợi trục thần kinh và tế bào Schwann có vỏ bọc một phần."
+  },
+  {
+   "q": "Về mặt mô bệnh học, thể Verocay kinh điển được quan sát thấy trong bệnh lý nào sau đây?",
+   "o": [
+    "U tế bào Schwann (schwannoma)",
+    "U vỏ bao thần kinh giàu tế bào",
+    "U dây thần kinh do chấn thương",
+    "U màng quanh thần kinh"
+   ],
+   "a": 0,
+   "e": "Thể Verocay là cấu trúc gồm hai hàng nhân tế bào Schwann xếp song song bao quanh vùng bào tương vô bào ưa acid, đặc trưng trong vùng Antoni A của u tế bào Schwann (schwannoma)."
+  },
+  {
+   "q": "Hiện tượng giả tăng sản biểu mô (pseudoepitheliomatous hyperplasia) ở lớp thượng bì phủ phía trên thường gặp nhất trong tổn thương nào?",
+   "o": [
+    "U dây thần kinh sau chấn thương",
+    "U tế bào hạt (granular cell tumor)",
+    "U nhầy vỏ thần kinh dạng thùy",
+    "U sợi thần kinh khu trú nông"
+   ],
+   "a": 1,
+   "e": "U tế bào hạt thường kích thích biểu bì bên trên tăng sinh mạnh dạng giả ung thư gai (pseudoepitheliomatous hyperplasia), nếu sinh thiết nông rất dễ chẩn đoán nhầm thành ung thư biểu mô tế bào gai."
+  },
+  {
+   "q": "Để phân biệt u vỏ bao thần kinh giàu tế bào (cellular neurothekeoma) với u nhầy vỏ thần kinh thực sự (nerve sheath myxoma), dấu ấn hóa mô miễn dịch nào sau đây có giá trị phân định mấu chốt?",
+   "o": [
+    "CD34 dương tính lan tỏa ở khối u neurothekeoma",
+    "Protein S100 âm tính ở u vỏ bao thần kinh giàu tế bào",
+    "Cytokeratin 20 dương tính dạng chấm cạnh nhân tế bào",
+    "Kháng nguyên actin cơ trơn và desmin biểu hiện mạnh"
+   ],
+   "a": 1,
+   "e": "U nhầy vỏ thần kinh có nguồn gốc tế bào Schwann nên S100 dương tính mạnh, trong khi u vỏ bao thần kinh giàu tế bào âm tính hoàn toàn với S100 và dương tính với NKI-C3 (CD63), PG-M1 (CD68)."
+  },
+  {
+   "q": "Đặc điểm hóa mô miễn dịch nào sau đây giúp khẳng định bản chất của u màng quanh thần kinh (perineurioma)?",
+   "o": [
+    "S100 dương tính mạnh lan tỏa",
+    "HMB-45 và Melan-A dương tính",
+    "EMA dương tính và S100 âm tính",
+    "CK20 dương tính dạng chấm"
+   ],
+   "a": 2,
+   "e": "Tế bào màng quanh thần kinh biểu hiện kháng nguyên màng biểu mô (EMA), Claudin-1, GLUT-1 dương tính nhưng âm tính với protein S100."
+  },
+  {
+   "q": "Tác nhân vi sinh vật nào liên quan chặt chẽ đến sự sinh bệnh học của khoảng 80% trường hợp ung thư biểu mô tế bào Merkel (MCC)?",
+   "o": [
+    "Human Papillomavirus type 16",
+    "Epstein-Barr virus thể tiềm ẩn",
+    "Human Herpesvirus type 8 (HHV-8)",
+    "Merkel cell polyomavirus (MCPyV)"
+   ],
+   "a": 3,
+   "e": "Merkel cell polyomavirus (MCPyV) tích hợp đoạn DNA vô tính vào bộ gen tế bào chủ được tìm thấy trong khoảng 80% các trường hợp ung thư biểu mô tế bào Merkel."
+  },
+  {
+   "q": "Dấu ấn hóa mô miễn dịch nào có giá trị cao nhất giúp loại trừ ung thư biểu mô tế bào nhỏ của phổi di căn đến da khi nghi ngờ ung thư biểu mô tế bào Merkel?",
+   "o": [
+    "TTF-1 âm tính và CK20 dạng chấm",
+    "Chromogranin A dương tính mạnh",
+    "Synaptophysin dương tính lan tỏa",
+    "NSE và CD56 biểu hiện cao"
+   ],
+   "a": 0,
+   "e": "Ung thư biểu mô tế bào Merkel có CK20 dương tính kiểu chấm cạnh nhân (paranuclear dot) và TTF-1 âm tính. Ngược lại, ung thư phổi tế bào nhỏ di căn da thường có TTF-1 dương tính và CK20 âm tính."
+  },
+  {
+   "q": "Bệnh nhân nữ 72 tuổi có tổn thương u tế bào Merkel kích thước 1,5 cm ở má, khám hạch vùng âm tính trên lâm sàng (cN0). Bước xử trí tiếp theo chuẩn xác nhất là gì?",
+   "o": [
+    "Hóa trị toàn thân đơn thuần phối hợp hóa trị tại chỗ",
+    "Cắt rộng tổn thương và sinh thiết hạch lympho gác",
+    "Chỉ theo dõi định kỳ bằng thăm khám lâm sàng mỗi 3 tháng",
+    "Nạo vét toàn bộ hạch lympho vùng cổ hai bên lập tức"
+   ],
+   "a": 1,
+   "e": "Theo hướng dẫn NCCN, bệnh nhân MCC cN0 cần được phẫu thuật cắt rộng tổn thương nguyên phát (hoặc Mohs) kết hợp sinh thiết hạch lympho gác (SLNB) do nguy cơ di căn vi thể hạch tiềm ẩn khoảng 30%."
+  },
+  {
+   "q": "Đặc điểm nào sau đây KHÔNG phải là tiêu chuẩn gợi ý u tế bào hạt ác tính theo tiêu chuẩn của Fanburg-Smith?",
+   "o": [
+    "Có hoại tử tế bào u",
+    "Tế bào u dạng hình thoi hóa",
+    "Chỉ số phân bào >2 trên 10 HPF",
+    "Tỷ lệ nhân trên bào tương thấp"
+   ],
+   "a": 3,
+   "e": "Tiêu chuẩn Fanburg-Smith cho u tế bào hạt ác tính đòi hỏi tỷ lệ nhân/bào tương cao (high N:C ratio), đa hình thái nhân, hoại tử, hình thoi hóa, hạch nhân lớn và phân bào >2/10 HPF."
+  },
+  {
+   "q": "Một trẻ sơ sinh có khối nốt chắc màu đỏ tím ở gốc mũi bẩm sinh. Nghiệm pháp Furstenberg âm tính và khối u không đập theo mạch. Thao tác bắt buộc đầu tiên trước khi can thiệp phẫu thuật là gì?",
+   "o": [
+    "Chụp CT hoặc MRI vùng sọ não mặt",
+    "Chọc hút tế bào bằng kim nhỏ",
+    "Sinh thiết trọn tổn thương ngay",
+    "Tiêm xơ hóa nội tổn thương"
+   ],
+   "a": 0,
+   "e": "Khối u đệm mũi (nasal glioma) có thể có dải xơ liên kết nội sọ trong 15-20% trường hợp, do đó bắt buộc phải chụp CT/MRI sọ mặt để loại trừ thoát vị màng não hoặc thông nối nội sọ trước khi sinh thiết."
+  },
+  {
+   "q": "Tổn thương da dạng sẩn cục màu xanh xám lan tỏa (blueberry muffin baby) ở trẻ sơ sinh mắc u nguyên bào thần kinh di căn có hình ảnh mô học đặc trưng nào?",
+   "o": [
+    "Thể Verocay và vùng Antoni A điển hình",
+    "Các hạt Birbeck quan sát dưới kính hiển vi",
+    "Hoa hồng Homer Wright quanh trục tơ thần kinh",
+    "Tế bào bọt mỡ Touton đa nhân dạng vòng tròn"
+   ],
+   "a": 2,
+   "e": "U nguyên bào thần kinh (neuroblastoma) gồm các tế bào nhỏ tròn màu xanh xếp thành các cấu trúc hoa hồng dạng Homer Wright với chất tơ thần kinh ở trung tâm."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "115.3",
+   "img": "c115/115.3.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhân xuất hiện sẩn chắc gây đau tại vị trí vết thương đâm xuyên cũ ở ngón tay. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Hạt cơm thông thường lòng bàn tay",
+    "U dây thần kinh do chấn thương",
+    "U hạt mủ do chấn thương mô mềm",
+    "U tế bào khổng lồ bao gân"
+   ],
+   "a": 1,
+   "e": "Hình 115.3 minh họa u dây thần kinh do chấn thương (traumatic neuroma) biểu hiện dưới dạng sẩn chắc, đau nhức xuất hiện sau vết thương đâm sâu. Chương mô tả đây là tăng sinh sợi trục và tế bào Schwann phản ứng sau tổn thương cơ học.",
+   "cap": "Hình 115.3: U dây thần kinh do chấn thương (Traumatic neuroma)",
+   "cap_en": "Fig. 115.3 Traumatic neuroma. A painful, firm papule that appeared after a deep puncture injury."
+  },
+  {
+   "id": "115.7",
+   "img": "c115/115.7.jpg",
+   "kind": "chandoan",
+   "q": "Khối nốt cùng màu da đơn độc tiến triển chậm ở mặt gan ngón chân cái như trong hình. Chẩn đoán hướng tới nhiều nhất là gì?",
+   "o": [
+    "U tế bào Schwann đơn độc",
+    "U hạt hình nhẫn dạng nốt",
+    "Nốt thấp khớp nông dưới da",
+    "U mỡ dưới da vùng tỳ đè"
+   ],
+   "a": 0,
+   "e": "Hình 115.7 mô tả u tế bào Schwann đơn độc (solitary schwannoma), biểu hiện là nốt màu da ở mặt lòng ngón chân cái. Khối u lành tính này bắt nguồn từ tế bào Schwann của dây thần kinh ngoại biên.",
+   "cap": "Hình 115.7: U tế bào Schwann đơn độc (Solitary schwannoma)",
+   "cap_en": "Fig. 115.7 Solitary schwannoma. Skin-colored nodule on the plantar surface of the great toe."
+  },
+  {
+   "id": "115.8",
+   "img": "c115/115.8.jpg",
+   "kind": "gpb",
+   "q": "Hình ảnh mô bệnh học của một khối u dưới da cho thấy vùng giàu tế bào có các nhân xếp hàng rào bao quanh thể Verocay. Khối u này là gì?",
+   "o": [
+    "U sợi bì dạng tế bào thoi",
+    "U sợi thần kinh lan tỏa",
+    "U bao thần kinh ngoại biên ác tính",
+    "U tế bào Schwann ở da"
+   ],
+   "a": 3,
+   "e": "Hình 115.8 minh họa vùng giàu tế bào của u tế bào Schwann ở da (solitary cutaneous schwannoma) với hình ảnh nhân xếp hàng rào tạo thành các thể Verocay kinh điển (insert).",
+   "cap": "Hình 115.8: U tế bào Schwann ở da đơn độc (Solitary cutaneous schwannoma)",
+   "cap_en": "Fig. 115.8 Solitary cutaneous schwannoma. Hypercellular areas often show nuclear palisading and Verocay bodies. Detail of Verocay bodies (insert)."
+  },
+  {
+   "id": "115.15",
+   "img": "c115/115.15.jpg",
+   "kind": "gpb",
+   "q": "Tiêu bản mô học cho thấy các tế bào lớn hình đa diện có bào tương chứa nhiều hạt ưa acid mịn và nhân tròn. Chẩn đoán mô bệnh học là gì?",
+   "o": [
+    "U tế bào hạt (granular cell tumor)",
+    "U vàng củ giàu tế bào bọt",
+    "U nguyên bào sợi mô bào dạng biểu mô",
+    "Bệnh tích protein dạng keo ở da"
+   ],
+   "a": 0,
+   "e": "Hình 115.15 thể hiện u tế bào hạt (granular cell tumor). Các tế bào hình đa diện lớn với bào tương nhiều hạt mịn ưa acid và nhân tròn, dương tính với protein S100 và kháng men diastase trên nhuộm PAS.",
+   "cap": "Hình 115.15: U tế bào hạt (Granular cell tumor)",
+   "cap_en": "Fig. 115.15 Granular cell tumor. Large polygonal cells with finely granular cytoplasm and round nuclei."
+  },
+  {
+   "id": "115.21",
+   "img": "c115/115.21.jpg",
+   "kind": "chandoan",
+   "q": "Khối nốt mềm màu hồng tím bẩm sinh ở sống mũi của trẻ sơ sinh, không đập theo nhịp thở hoặc mạch. Chẩn đoán nghĩ đến hàng đầu là gì?",
+   "o": [
+    "U máu thể hang ở trẻ nhỏ",
+    "U đệm mũi ở trẻ sơ sinh",
+    "U nang dạng biểu bì bẩm sinh",
+    "Dị dạng tĩnh mạch gốc mũi"
+   ],
+   "a": 1,
+   "e": "Hình 115.21 cho thấy u đệm mũi ở trẻ sơ sinh (nasal glioma in a newborn) biểu hiện bằng nốt mềm màu hồng tím ở gốc mũi, là mô não lạc chỗ bẩm sinh không còn khoang chứa dịch não tủy lưu thông.",
+   "cap": "Hình 115.21: U đệm mũi ở trẻ sơ sinh (Nasal glioma in a newborn)",
+   "cap_en": "Fig. 115.21 Nasal glioma in a newborn. Pink to violet soft nodule."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

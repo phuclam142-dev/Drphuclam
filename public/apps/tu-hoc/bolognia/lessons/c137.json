@@ -1,0 +1,265 @@
+{
+ "ch": 137,
+ "section": 20,
+ "title_vi": "Trị liệu bằng laser",
+ "title_en": "Laser Therapy",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Nắm vững chỉ định, bước sóng và thông số phát xung của các loại laser điều trị mạch máu (KTP, PDL, Nd:YAG).",
+  "Trình bày nguyên lý xóa xăm và điều trị tổn thương sắc tố bằng laser xung cực ngắn Q-switched.",
+  "Nhận biết hiện tượng hóa trắng mô tức thì và nguy cơ đen sẫm nghịch thường của hình xăm thẩm mỹ chứa oxit kim loại.",
+  "Mô tả các loại laser triệt lông, cơ chế theo chu kỳ nang tóc và các lưu ý an toàn trên các type da sẫm màu (Fitzpatrick IV–VI).",
+  "Phân biệt laser bóc tách toàn phần và laser vi điểm (fractional photothermolysis bóc tách và không bóc tách) trong tái tạo bề mặt và sẹo."
+ ],
+ "read": [
+  {
+   "t": "Tổng quan các loại laser và nguồn ánh sáng xung mạnh (Types of Lasers & IPL)"
+  },
+  {
+   "t": "Laser điều trị các tổn thương mạch máu: Bớt rượu vang và u máu (Vascular Lesions)"
+  },
+  {
+   "t": "Xóa hình xăm bằng laser xung ngắn Q-switched (Tattoo Removal Using Q-Switched Lasers)"
+  },
+  {
+   "t": "Điều trị các tổn thương sắc tố thượng bì và trung bì (Treatment of Pigmented Lesions)"
+  },
+  {
+   "t": "Công nghệ laser vi điểm bóc tách và không bóc tách (Fractionated Lasers: Ablative & Non-Ablative)"
+  },
+  {
+   "t": "Tái tạo bề mặt da và điều trị sẹo lõm (Laser Resurfacing & Acne Scar Remodeling)"
+  },
+  {
+   "t": "Triệt lông bằng laser và các biến chứng (Laser Hair Removal & Complications)"
+  },
+  {
+   "t": "Ứng dụng laser trong trứng cá đỏ và các bệnh viêm da (Rosacea & Inflammatory Dermatoses)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Laser nhuộm màu xung (PDL, 585–595 nm) hoạt động theo nguyên lý nào trong điều trị bớt rượu vang (PWS)?",
+   "a": "PDL phát bước sóng hấp thu chọn lọc bởi oxyhemoglobin với độ rộng xung mili-giây phù hợp thời gian làm nguội nhiệt của mao mạch (TRT 1–10 ms), làm đông vón và phá hủy chọn lọc mạch máu mà không để lại sẹo."
+  },
+  {
+   "q": "Các vị trí bớt rượu vang (PWS) nào trên mặt đáp ứng kém nhất và khó làm sạch nhất với laser PDL?",
+   "a": "Các tổn thương nằm ở vùng đường giữa mặt gồm môi trên, cánh mũi và phần trong của má thường đề kháng điều trị hơn, đòi hỏi số buổi chiếu nhiều hơn so với các tổn thương ở vùng má ngoài và trán."
+  },
+  {
+   "q": "Sự khác biệt về phản ứng mô tức thì giữa laser KTP (532 nm) và laser PDL (585–595 nm) xung ngắn khi điều trị giãn mạch mặt là gì?",
+   "a": "PDL xung ngắn (<6 ms) làm vỡ mao mạch tạo thành các nốt xuất huyết bầm tím (purpura) kéo dài 7–14 ngày, trong khi KTP hoặc PDL xung dài làm đông mạch chậm chỉ gây ban đỏ nhẹ phù nề tức thì mà không có ban xuất huyết."
+  },
+  {
+   "q": "Hiện tượng hóa trắng mô tức thì (immediate tissue whitening) khi bắn laser Q-switched xóa xăm là gì?",
+   "a": "Là phản ứng quang cơ sinh nhiệt cực nhanh làm bốc hơi nước tạo thành các bọt khí vi thể (water vapor/cavitation) trong lớp biểu bì, làm đổi hướng tán xạ ánh sáng khiến mô có màu trắng phấn; hiện tượng này tự biến mất sau 15–30 phút."
+  },
+  {
+   "q": "Biến chứng sẫm màu nghịch thường (paradoxical darkening) của hình xăm thẩm mỹ xảy ra do đâu?",
+   "a": "Xảy ra khi bắn laser Q-switched vào mực xăm màu da, màu trắng, nâu hoặc hồng (xăm viền môi, chân mày) chứa sắt oxit (Fe3+) hoặc titan dioxit (TiO2); năng lượng laser khử Fe3+ thành Fe2+ màu đen hoặc xám than không thể đảo ngược."
+  },
+  {
+   "q": "Lựa chọn bước sóng laser Q-switched tối ưu cho từng màu mực xăm như thế nào?",
+   "a": "Mực đen và xanh đậm: QS Nd:YAG 1064 nm (an toàn cho da sẫm màu), QS Ruby 694 nm, QS Alex 755 nm; mực đỏ và cam: QS 532 nm (KTP); mực xanh lá cây: QS Ruby 694 nm hoặc QS Alex 755 nm."
+  },
+  {
+   "q": "Vì sao laser Nd:YAG xung dài 1064 nm là lựa chọn an toàn nhất cho triệt lông và mạch máu ở bệnh nhân type da Fitzpatrick V–VI?",
+   "a": "Bước sóng 1064 nm thâm nhập sâu vào trung bì và ít bị melanin ở lớp đáy thượng bì hấp thu nhất, do đó tránh được hiện tượng hấp thu cạnh tranh gây bỏng thượng bì và tăng sắc tố sau viêm."
+  },
+  {
+   "q": "Cơ chế nào giải thích việc triệt lông bằng laser bắt buộc phải thực hiện nhiều chu kỳ cách nhau 4–8 tuần?",
+   "a": "Tia laser chỉ phá hủy hiệu quả nang tóc khi nang tóc đang ở pha phát triển tích cực (anagen), nơi có nhiều melanin nhất ở bầu và hành tóc; các nang lông ở pha thoái triển (catagen) hoặc nghỉ (telogen) không bị tiêu hủy hoàn toàn."
+  },
+  {
+   "q": "Hiện tượng rậm lông nghịch thường (paradoxical hypertrichosis) là gì và hay gặp ở đối tượng nào?",
+   "a": "Là tình trạng lông mọc nhiều, đen và dày hơn ở vùng chiếu hoặc xung quanh sau khi triệt lông bằng laser/IPL năng lượng thấp dưới ngưỡng; thường gặp nhất ở phụ nữ trẻ gốc Địa Trung Hải có lông tơ vùng mặt, cổ và vai."
+  },
+  {
+   "q": "Học thuyết quang nhiệt vi điểm (Fractional photothermolysis) hoạt động theo nguyên lý nào?",
+   "a": "Thiết bị phát ra chùm tia tạo các vi cột tổn thương nhiệt vi thể (microscopic treatment zones - MTZs) xuyên qua da, được bao quanh bởi các vùng mô lành hoàn toàn; các tế bào biểu bì lành xung quanh di chuyển nhanh chóng giúp biểu mô hóa tái tạo da chỉ sau 24–48 giờ."
+  },
+  {
+   "q": "So sánh laser vi điểm bóc tách (Ablative fractional: CO2 10600 nm) và không bóc tách (Non-ablative fractional: Er:glass 1550 nm)?",
+   "a": "Laser vi điểm không bóc tách làm đông vón nhiệt ở trung bì trong khi lớp sừng vẫn nguyên vẹn (thời gian nghỉ dưỡng ngắn 1–3 ngày); laser vi điểm bóc tách làm bốc bay mô thượng bì và trung bì sâu tạo lỗ vi thể kèm quầng đông nhiệt, hiệu quả cao hơn cho sẹo rỗ sâu và nếp nhăn nặng."
+  },
+  {
+   "q": "Vai trò của laser PDL trong điều trị trứng cá đỏ thể đỏ da giãn mạch (Erythematotelangiectatic rosacea) là gì?",
+   "a": "PDL làm giảm chọn lọc mạng lưới mao mạch giãn nở nông ở trung bì, giúp cải thiện bền vững tình trạng ban đỏ dai dẳng và giảm tần suất các cơn đỏ bừng mặt (flushing)."
+  },
+  {
+   "q": "Tại sao điều trị rám má (melasma) bằng laser đòi hỏi sự thận trọng đặc biệt?",
+   "a": "Melasma là rối loạn sắc tố phức tạp và bất ổn định; chiếu laser cường độ cao có thể kích hoạt tế bào hắc tố phản ứng gây tăng sắc tố sau viêm nặng nề hơn hoặc tạo các đốm giảm sắc tố dạng giọt (confetti-like hypopigmentation) rất khó điều trị."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Laser nhuộm màu xung (Pulsed Dye Laser - PDL, bước sóng 585–595 nm) được xem là tiêu chuẩn vàng trong điều trị dị tật mạch máu nào sau đây?",
+   "o": [
+    "Bớt rượu vang (Port-wine stain / mao mạch)",
+    "Dị tật thông động tĩnh mạch áp lực cao",
+    "U hạt sinh mủ tái phát vùng đầu chi",
+    "Hồ tĩnh mạch sâu ở môi dưới người già"
+   ],
+   "a": 0,
+   "e": "Laser PDL là tiêu chuẩn vàng kinh điển để điều trị dị tật mạch máu bớt rượu vang (PWS) nhờ bước sóng hấp thu chọn lọc bởi oxyhemoglobin và xung mili-giây phù hợp kích thước mạch máu."
+  },
+  {
+   "q": "Khi điều trị bớt rượu vang ở vùng mặt bằng laser PDL, vị trí giải phẫu nào thường đề kháng điều trị nhất và cần nhiều buổi chiếu laser nhất để cải thiện?",
+   "o": [
+    "Vùng má ngoài sát bờ góc hàm dưới",
+    "Đường giữa mặt, môi trên và cánh mũi",
+    "Vùng trán sát đường chân tóc mai",
+    "Vùng cung gò má hai bên ngoại vi"
+   ],
+   "a": 1,
+   "e": "Các thương tổn bớt rượu vang nằm ở vùng đường giữa mặt (vùng nhân trung, môi trên, cánh mũi) thường đáp ứng chậm và kém hơn các vị trí ngoại vi như vùng má ngoài hoặc trán."
+  },
+  {
+   "q": "Hiện tượng hóa trắng mô tức thì (immediate tissue whitening) quan sát thấy ngay sau khi bắn laser Q-switched xóa xăm bản chất là do hiện tượng gì gây ra?",
+   "o": [
+    "Sợi collagen trung bì bị hoại tử hoàn toàn",
+    "Các hạt mực xăm bị oxy hóa thành dạng tro",
+    "Tế bào sắc tố phóng thích sắc tố melanin",
+    "Bọt hơi nước hình thành nhanh ở thượng bì"
+   ],
+   "a": 3,
+   "e": "Nhiệt lượng giải phóng tức thì cực lớn tại hạt mực làm sôi bốc hơi nước tạo các bọt khí vi thể (water vapor/steam) ở thượng bì gây tán xạ ánh sáng trắng đục."
+  },
+  {
+   "q": "Bệnh nhân có hình xăm xăm viền môi thẩm mỹ màu da/màu nâu nhạt muốn xóa. Nguy cơ biến chứng sắc tố nghịch thường (paradoxical darkening) ngay sau khi bắn laser Q-switched là do phản ứng khử chất nào sau đây có trong hạt mực?",
+   "o": [
+    "Khử titan dioxide thành phức hợp lưu huỳnh",
+    "Phân rã hợp chất chì oxide thành kim loại chì",
+    "Khử sắt oxide (Fe3+) thành sắt ferrous (Fe2+)",
+    "Phản ứng biến tính protein gắn kết phẩm nhuộm"
+   ],
+   "a": 2,
+   "e": "Mực xăm thẩm mỹ màu da hoặc nâu chứa oxit sắt ferric (Fe2O3) bị laser khử thành oxit sắt ferrous (FeO) màu đen hoặc xám than không hồi phục."
+  },
+  {
+   "q": "Bước sóng laser nào sau đây là lựa chọn tối ưu nhất và an toàn nhất để xóa các hạt mực xăm màu xanh lá cây (green ink)?",
+   "o": [
+    "Laser Nd:YAG xung dài bước sóng 1064 nm",
+    "Laser KTP nhân đôi tần số bước sóng 532 nm",
+    "Laser Er:YAG bóc tách bước sóng 2940 nm",
+    "Laser Ruby (694 nm) hoặc Alexandrite (755 nm)"
+   ],
+   "a": 3,
+   "e": "Mực xăm màu xanh lá cây hấp thu tốt nhất các bước sóng đỏ 694 nm (Ruby) và 755 nm (Alexandrite)."
+  },
+  {
+   "q": "Bệnh nhân có type da Fitzpatrick V (da sẫm màu) có nhu cầu triệt lông vùng cằm và nách. Loại laser triệt lông nào được xem là lựa chọn an toàn nhất nhằm giảm thiểu nguy cơ bỏng thượng bì và tăng sắc tố sau viêm?",
+   "o": [
+    "Laser Nd:YAG xung dài bước sóng 1064 nm",
+    "Laser Ruby xung bình thường bước sóng 694 nm",
+    "Laser Alexandrite xung dài bước sóng 755 nm",
+    "Ánh sáng xung mạnh với kính lọc 590 nm"
+   ],
+   "a": 0,
+   "e": "Laser Nd:YAG 1064 nm xung dài có độ thâm nhập sâu và ít bị melanin ở thượng bì hấp thu nhất so với các bước sóng ngắn hơn, là tiêu chuẩn an toàn cho da sẫm màu (type IV–VI)."
+  },
+  {
+   "q": "Vì sao trong triệt lông bằng laser, bệnh nhân bắt buộc phải trải qua một liệu trình gồm nhiều buổi điều trị (thường từ 4 đến 8 buổi) cách nhau 4–8 tuần?",
+   "o": [
+    "Vì laser chỉ có tác dụng tiêu hủy nang tóc ở giai đoạn thoái triển catagen",
+    "Vì chỉ các nang tóc đang ở pha phát triển anagen mới có melanin hấp thu tia",
+    "Vì nang lông chỉ mở rộng cổ nang tiếp nhận năng lượng sau khi cạo 4 tuần",
+    "Vì mỗi lần bắn laser chỉ kích hoạt các đại thực bào đến dọn dẹp tế bào sừng"
+   ],
+   "a": 1,
+   "e": "Nang lông chỉ chứa lượng melanin tối đa và nhạy cảm với laser khi ở pha anagen; vì các nang lông mọc không đồng thì nên cần nhiều buổi để bắt trúng các đợt anagen khác nhau."
+  },
+  {
+   "q": "Nguyên lý vi điểm quang nhiệt (Fractional photothermolysis) mang lại ưu điểm vượt trội nào so với laser bóc tách toàn phần truyền thống?",
+   "o": [
+    "Loại bỏ hoàn toàn nhu cầu phải gây tê tại chỗ cho bệnh nhân",
+    "Không gây ra bất kỳ phản ứng viêm đỏ hay đóng mài sau làm",
+    "Tạo vi cột tổn thương để lại mô lành xung quanh giúp lành nhanh",
+    "Tiêu diệt triệt để các tế bào tiền ung thư ở trung bì sâu"
+   ],
+   "a": 2,
+   "e": "Laser vi điểm tạo các vi cột điều trị nhiệt (MTZs) nằm xen kẽ giữa các vùng mô lành nguyên vẹn, nhờ đó tế bào biểu bì lành tái tạo biểu mô hóa rất nhanh chỉ sau 24–48 giờ."
+  },
+  {
+   "q": "Bệnh nhân có tổn thương giãn tĩnh mạch sâu ở chi dưới (đường kính 1–3 mm, màu xanh tím). Loại laser nào có độ sâu thâm nhập tốt nhất và hấp thu phù hợp nhất để điều trị?",
+   "o": [
+    "Laser Potassium Titanyl Phosphate bước sóng 532 nm",
+    "Laser Argon phát ánh sáng xanh dương bước sóng 488 nm",
+    "Laser Nd:YAG xung dài với bước sóng 1064 nm",
+    "Laser nhuộm màu xung PDL xung ngắn bước sóng 585 nm"
+   ],
+   "a": 2,
+   "e": "Các tĩnh mạch chi dưới nằm sâu và có đường kính lớn cần bước sóng có độ xuyên sâu cao và TRT dài, do đó laser Nd:YAG xung dài 1064 nm là lựa chọn tối ưu."
+  },
+  {
+   "q": "Hiện tượng rậm lông nghịch thường (paradoxical hypertrichosis) sau khi triệt lông bằng laser hoặc IPL thường xảy ra nhất ở nhóm đối tượng và điều kiện nào sau đây?",
+   "o": [
+    "Nam giới da trắng bắn laser Nd:YAG năng lượng cực cao",
+    "Vùng da đầu sau khi điều trị laser bóc tách vi điểm CO2",
+    "Người cao tuổi điều trị triệt lông vùng chân bằng laser Diode",
+    "Nữ giới trẻ vùng Địa Trung Hải bắn tia với mật độ năng lượng thấp"
+   ],
+   "a": 3,
+   "e": "Rậm lông nghịch thường hay gặp nhất ở phụ nữ trẻ có cơ địa da Địa Trung Hải/Trung Đông khi điều trị triệt lông tơ ở mặt cổ với mức năng lượng dưới ngưỡng (low fluence)."
+  },
+  {
+   "q": "Laser tái tạo bề mặt bóc tách vi điểm (Fractional CO2 laser 10600 nm) được chỉ định ưu tiên và đạt hiệu quả rõ rệt nhất trong bệnh cảnh nào sau đây?",
+   "o": [
+    "Sẹo rỗ lõm sau mụn trứng cá và lão hóa da do ánh sáng",
+    "Bớt sắc tố Ota sâu ở vùng phân nhánh dây thần kinh V",
+    "Dị tật mao mạch bớt rượu vang lan tỏa toàn bộ nửa mặt",
+    "Bạch biến thể từng mảng kháng trị với thuốc bôi ngoài"
+   ],
+   "a": 0,
+   "e": "Laser CO2 vi điểm bóc tách là tiêu chuẩn điều trị hàng đầu cho sẹo rỗ sau mụn trứng cá, nếp nhăn sâu và lão hóa da nặng do ánh sáng nhờ kích thích tái tạo collagen mạnh mẽ."
+  },
+  {
+   "q": "Khi sử dụng laser Potassium Titanyl Phosphate (KTP 532 nm) điều trị giãn mao mạch nông ở mặt, phản ứng tức thì sau chiếu tia thường gặp khác với laser PDL xung ngắn ở điểm nào?",
+   "o": [
+    "Xuất hiện dát xuất huyết bầm tím hình tròn đậm màu tức thì",
+    "Tổn thương chỉ đỏ nhẹ phù nề mà không xuất hiện ban bầm tím",
+    "Hóa trắng mô thượng bì tạo thành bóng nước chứa dịch mủ",
+    "Bong vảy hoại tử sâu để lại sẹo lõm vĩnh viễn trên da má"
+   ],
+   "a": 1,
+   "e": "KTP 532 nm làm đông tụ mạch máu từ từ mà không làm vỡ thành mạch nên chỉ gây ban đỏ và phù nhẹ mà không tạo ban bầm tím (purpura-free) như PDL xung ngắn."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "137.6",
+   "img": "c137/137.6.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhân nữ có ban đỏ vùng mặt kèm các cơn bốc hỏa đỏ bừng và giãn mao mạch nông (hình ảnh A). Tổn thương cải thiện rõ sau điều trị bằng laser màu xung (PDL) (hình B). Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Lupus ban đỏ hệ thống hình bướm",
+    "Trứng cá đỏ thể đỏ da giãn mạch",
+    "Viêm da tiếp xúc kích ứng mặt",
+    "Viêm da dầu vùng mặt kháng trị"
+   ],
+   "a": 1,
+   "e": "Hình 137.6 mô tả bệnh trứng cá đỏ thể đỏ da giãn mạch (Erythematotelangiectatic rosacea). Tình trạng ban đỏ mặt và các cơn đỏ bừng mặt cải thiện rõ rệt sau 2 tháng điều trị bằng laser nhuộm màu xung (PDL). Lupus ban đỏ thường có tổn thương dạng mảng gồ và kháng thể ANA dương tính; viêm da tiếp xúc khởi phát đột ngột sau dị nguyên; viêm da dầu có vảy mỡ ở rãnh mũi má.",
+   "cap": "Hình 137.6: Trứng cá đỏ thể đỏ da giãn mạch (Erythematotelangiectatic rosacea). Tình trạng ban đỏ mặt và đỏ bừng mặt cải thiện 2 tháng sau khi điều trị bằng laser màu xung (PDL).",
+   "cap_en": "Erythematotelangiectatic rosacea. Improvement of facial erythema and flushing 2 months following pulsed dye laser (PDL) therapy."
+  },
+  {
+   "id": "137.8",
+   "img": "c137/137.8.jpg",
+   "kind": "dauhieu",
+   "q": "Sau khi chiếu tia laser Q-switched để xóa hình xăm, bề mặt da xuất hiện mảng màu trắng đục tức thì (hình ảnh). Hiện tượng này được giải thích do cơ chế nào?",
+   "o": [
+    "Các hạt sắc tố xăm bị thoái biến",
+    "Bỏng hoại tử toàn bộ lớp thượng bì",
+    "Tạo bọt hơi nước trong lớp thượng bì",
+    "Co thắt tức thì các mao mạch trung bì"
+   ],
+   "a": 2,
+   "e": "Hình 137.8 minh họa hiện tượng hóa trắng mô tức thì sau khi điều trị hình xăm bằng laser Q-switched alexandrite. Năng lượng xung cực ngắn nano-giây làm bay hơi nước cực nhanh tạo bọt hơi nước (water vapor) trong thượng bì làm thay đổi độ tán xạ ánh sáng; hiện tượng này mờ dần sau 15–30 phút và không phải hoại tử bỏng mô.",
+   "cap": "Hình 137.8: Hiện tượng hóa trắng mô tức thì sau khi điều trị hình xăm bằng laser alexandrite Q-switched.",
+   "cap_en": "Immediate tissue whitening following treatment of a tattoo with the Q-switched alexandrite laser."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

@@ -1,0 +1,249 @@
+{
+ "ch": 135,
+ "section": 20,
+ "title_vi": "Liệu pháp quang động học",
+ "title_en": "Photodynamic Therapy",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Trình bày ba thành phần thiết yếu và cơ chế quang động học loại II tạo oxy đơn phân tử (singlet oxygen).",
+  "Mô tả chu trình sinh tổng hợp heme và cơ chế tích tụ chọn lọc protoporphyrin IX (PpIX) trong tế bào tân sinh.",
+  "So sánh đặc tính dược lý, phổ hấp thu và độ thâm nhập mô giữa ALA/ánh sáng xanh và mALA/ánh sáng đỏ.",
+  "Nắm vững các chỉ định lâm sàng chính của PDT trong da liễu bao gồm dày sừng ánh sáng, bệnh Bowen và ung thư tế bào đáy nông.",
+  "Nhận biết và xử trí các tác dụng phụ cấp tính của PDT cũng như hướng dẫn chăm sóc bảo vệ tránh nắng sau thủ thuật."
+ ],
+ "read": [
+  {
+   "t": "Lịch sử và nguyên lý cơ bản của PDT (History & Fundamental Principles)"
+  },
+  {
+   "t": "Hóa học quang học và cơ chế tác dụng tế bào (Photochemistry & Mechanisms: Type I vs Type II)"
+  },
+  {
+   "t": "So sánh liệu pháp quang động học và PUVA (Photodynamic Therapy vs PUVA)"
+  },
+  {
+   "t": "Các tiền chất nhạy cảm ánh sáng bôi tại chỗ ALA và mALA (Topical Photosensitizer Prodrugs)"
+  },
+  {
+   "t": "Các nguồn phát ánh sáng trong PDT: Ánh sáng xanh và ánh sáng đỏ (Light Sources for PDT)"
+  },
+  {
+   "t": "Chỉ định lâm sàng: Dày sừng ánh sáng, bệnh Bowen và ung thư tế bào đáy (Clinical Indications)"
+  },
+  {
+   "t": "Các bước tiến hành thủ thuật và lưu ý thực hành (Steps in Administering Topical PDT)"
+  },
+  {
+   "t": "Tác dụng không mong muốn và chăm sóc sau điều trị (Adverse Effects & Postoperative Care)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Ba thành phần cốt lõi không thể thiếu để tạo nên phản ứng quang động học là gì?",
+   "a": "Gồm chất nhạy cảm ánh sáng (photosensitizer), bức xạ ánh sáng có bước sóng tương ứng với phổ hấp thu của chất đó, và oxy phân tử hòa tan trong mô."
+  },
+  {
+   "q": "Cơ chế gây độc tế bào chủ yếu của PDT trong da liễu diễn ra theo phản ứng loại nào?",
+   "a": "Chủ yếu theo phản ứng quang hóa loại II (Type II reaction), trong đó chất nhạy cảm ánh sáng ở trạng thái triplet kích thích truyền năng lượng trực tiếp sang oxy phân tử ở trạng thái cơ bản để tạo thành oxy đơn phân tử (singlet oxygen, 1O2) cực kỳ hoạt động."
+  },
+  {
+   "q": "Đặc tính sinh học của oxy đơn phân tử (singlet oxygen) trong tế bào là gì?",
+   "a": "Singlet oxygen có đời sống cực ngắn (dưới 0,04 microgiây) và bán kính khuếch tán rất nhỏ (dưới 0,02 micromet), gây tổn thương oxy hóa trực tiếp màng tế bào, ty thể, lysosome và mạch máu nuôi khối u dẫn đến hoại tử và chết tế bào theo chương trình (apoptosis)."
+  },
+  {
+   "q": "Vì sao protoporphyrin IX (PpIX) lại tích tụ chọn lọc trong các tế bào tân sinh hoặc tế bào viêm?",
+   "a": "Tế bào tổn thương có tính thấm biểu bì tăng, tăng hoạt tính enzym porphobilinogen deaminase (PBGD) và đặc biệt là giảm hoạt tính men ferrochelatase (men gắn sắt vào PpIX để tạo heme), dẫn đến tích tụ nồng độ PpIX nội bào cao hơn nhiều so với mô lành."
+  },
+  {
+   "q": "Phổ hấp thu của protoporphyrin IX (PpIX) gồm những đỉnh bước sóng nào?",
+   "a": "PpIX có dải hấp thu cực đại chính là dải Soret ở vùng ánh sáng xanh dương (405–410 nm) với hệ số hấp thu mol cao nhất, và 4 dải hấp thu phụ (dải Q) ở vùng xanh lá đến đỏ, đáng chú ý nhất là đỉnh hấp thu ở vùng ánh sáng đỏ (630–635 nm)."
+  },
+  {
+   "q": "Khi nào nên sử dụng nguồn ánh sáng đỏ (630–635 nm) thay cho ánh sáng xanh (405–410 nm)?",
+   "a": "Ánh sáng đỏ thâm nhập sâu vào mô da hơn (khoảng 2–6 mm so với khoảng 1 mm của ánh sáng xanh), do đó được chỉ định cho các tổn thương dày hoặc thâm nhiễm trung bì như ung thư biểu mô tế bào đáy nông hoặc bệnh Bowen."
+  },
+  {
+   "q": "So sánh tính chất dược học giữa 5-aminolevulinic acid (ALA) và methyl aminolevulinate (mALA)?",
+   "a": "mALA là dẫn xuất ester hóa của ALA, có tính thân dầu (lipophilic) cao hơn, thâm nhập qua lớp sừng và màng tế bào chọn lọc hơn, ít gây đau rát tại chỗ hơn và thường được ủ dưới băng bịt trong 3 giờ trước khi chiếu đèn đỏ LED."
+  },
+  {
+   "q": "Thời gian ủ thuốc khuyến cáo chuẩn của ALA và mALA trước khi chiếu sáng là bao lâu?",
+   "a": "Dung dịch ALA thường được ủ từ 1–4 giờ (hoặc 14–18 giờ theo nhãn ban đầu không băng bịt), trong khi mALA thường được ủ trong 3 giờ dưới lớp băng kín (occlusion) sau khi đã nạo bớt vảy bề mặt."
+  },
+  {
+   "q": "Vì sao liệu pháp quang động học PDT không làm tăng nguy cơ sinh ung thư da như PUVA?",
+   "a": "Chất nhạy cảm ánh sáng trong PDT (như PpIX) không chèn vào chuỗi xoắn DNA và không tạo liên kết chéo cộng hóa trị với DNA như psoralen; cơ chế tiêu diệt tế bào hoàn toàn qua stress oxy hóa bề mặt màng và bào quan nên không gây đột biến sinh ung."
+  },
+  {
+   "q": "Hiệu quả và ưu thế thẩm mỹ của PDT trong điều trị dày sừng ánh sáng (AK) biểu hiện ra sao?",
+   "a": "PDT đạt tỷ lệ làm sạch tổn thương dày sừng ánh sáng lên đến 85–90%, điều trị được toàn bộ vùng tổn thương do ánh sáng (field cancerization), loại bỏ các tổn thương tiền lâm sàng và cho kết quả thẩm mỹ vượt trội không để lại sẹo so với áp lạnh."
+  },
+  {
+   "q": "Chỉ định của PDT trong bệnh lý ung thư biểu mô tế bào đáy (BCC) được khuyến cáo như thế nào?",
+   "a": "PDT rất hiệu quả cho ung thư biểu mô tế bào đáy thể nông (tỷ lệ sạch khoảng 87%) và thể nốt mỏng sau khi nạo giảm thể tích u, đặc biệt ở các vị trí giải phẫu khó phẫu thuật hoặc cần bảo tồn thẩm mỹ cao."
+  },
+  {
+   "q": "Tác dụng phụ phổ biến nhất trong lúc chiếu đèn PDT là gì và cách giảm thiểu?",
+   "a": "Đau rát và châm chích buốt dữ dội tại chỗ trong khi chiếu đèn; có thể giảm thiểu bằng cách thổi luồng khí lạnh (cooling fan), xịt nước khoáng làm mát, tạm dừng ngắt quãng chiếu tia hoặc gây tê tại chỗ."
+  },
+  {
+   "q": "Bệnh nhân sau điều trị PDT cần tuân thủ hướng dẫn tránh nắng như thế nào?",
+   "a": "Cần tránh tuyệt đối ánh nắng mặt trời trực tiếp và ánh sáng đèn trong nhà cường độ mạnh trong vòng 40–48 giờ sau khi bôi thuốc vì hiện tượng tăng nhạy cảm ánh sáng tạm thời vẫn còn tồn tại."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Yếu tố nào sau đây là một trong ba thành phần thiết yếu bắt buộc phải có đồng thời để liệu pháp quang động học (PDT) phát huy tác dụng sinh học?",
+   "o": [
+    "Phân tử chất nhạy cảm ánh sáng (Photosensitizer)",
+    "Kháng thể đơn dòng gắn độc tố tế bào đặc hiệu",
+    "Thuốc ức chế men tổng hợp chuỗi kép DNA tế bào",
+    "Bức xạ ion hóa năng lượng cao có nguồn gốc cobalt"
+   ],
+   "a": 0,
+   "e": "Ba thành phần cốt lõi của PDT gồm: chất nhạy cảm ánh sáng (photosensitizer), ánh sáng có bước sóng kích hoạt phù hợp, và oxy phân tử trong mô."
+  },
+  {
+   "q": "Trong liệu pháp PDT da liễu, phản ứng quang hóa loại II (Type II photochemical reaction) tạo ra chất trung gian hóa học chính nào có hoạt tính gây độc tế bào mục tiêu?",
+   "o": [
+    "Gốc anion superoxide nội bào (O2•-)",
+    "Oxy đơn phân tử (Singlet oxygen - 1O2)",
+    "Gốc hydroxyl tự do trong bào tương (•OH)",
+    "Phức hợp hydrogen peroxide phân tử (H2O2)"
+   ],
+   "a": 1,
+   "e": "Phản ứng loại II truyền năng lượng từ phân tử nhạy cảm ánh sáng ở trạng thái triplet kích thích sang oxy phân tử tạo ra oxy đơn phân tử (singlet oxygen), là tác nhân gây độc chính của PDT."
+  },
+  {
+   "q": "Chất nhạy cảm ánh sáng thực sự có hoạt tính sinh học được tích tụ nội bào sau khi bôi acid 5-aminolevulinic (ALA) hoặc methyl aminolevulinate (mALA) là phân tử nào?",
+   "o": [
+    "Coproporphyrinogen III",
+    "Uroporphyrinogen I",
+    "Protoporphyrin IX (PpIX)",
+    "Porphobilinogen tự do"
+   ],
+   "a": 2,
+   "e": "ALA và mALA là tiền chất đi vào chu trình tổng hợp heme nội sinh và chuyển hóa thành protoporphyrin IX (PpIX), là chất nhạy cảm ánh sáng có hoạt tính."
+  },
+  {
+   "q": "Bệnh nhân nam 62 tuổi có nhiều thương tổn dày sừng ánh sáng (AK) rải rác vùng trán và da đầu. Bác sĩ chỉ định PDT với dung dịch ALA bôi tại chỗ kết hợp nguồn sáng xanh dương. Bước sóng của dải hấp thu cực đại chính (dải Soret) của PpIX tương ứng với ánh sáng xanh này là bao nhiêu?",
+   "o": [
+    "Khoảng 290 đến 320 nm",
+    "Khoảng 340 đến 400 nm",
+    "Khoảng 500 đến 540 nm",
+    "Khoảng 405 đến 410 nm"
+   ],
+   "a": 3,
+   "e": "Dải hấp thu Soret chính của PpIX nằm ở vùng ánh sáng xanh dương khoảng 405–410 nm, có hệ số hấp thu mol cao nhất."
+  },
+  {
+   "q": "Điểm khác biệt căn bản về mặt cơ chế và tính an toàn lâu dài giữa liệu pháp quang động học (PDT) và liệu pháp PUVA là gì?",
+   "o": [
+    "PDT không cần có mặt oxy mô còn PUVA bắt buộc phải có oxy phân tử",
+    "PDT gây đột biến gen mạnh và tăng nguy cơ sinh ung thư da hơn PUVA",
+    "PDT tạo liên kết chéo DNA tế bào còn PUVA chỉ phá hủy màng tế bào",
+    "PDT phụ thuộc oxy và không xen vào DNA nên không làm tăng ung thư da"
+   ],
+   "a": 3,
+   "e": "PDT bắt buộc phải có oxy để tạo singlet oxygen và không gắn xen vào DNA nên không gây đột biến gen hay tăng nguy cơ ung thư da; ngược lại PUVA không phụ thuộc oxy nhưng liên kết chéo DNA và gây ung thư da."
+  },
+  {
+   "q": "Phân tử methyl aminolevulinate (mALA) có đặc tính dược lý nào nổi bật so với acid 5-aminolevulinic (ALA) nguyên bản?",
+   "o": [
+    "Ít tan trong lipid nên chỉ tác động ở bề mặt lớp sừng",
+    "Tính thân dầu cao hơn giúp thâm nhập mô sâu tốt hơn",
+    "Tự phát huỳnh quang màu xanh lá cây dưới ánh sáng",
+    "Không chuyển hóa qua chu trình sinh tổng hợp heme"
+   ],
+   "a": 1,
+   "e": "mALA là dạng ester hóa của ALA nên có tính thân dầu cao hơn, cho phép thâm nhập qua lớp sừng và màng tế bào sâu hơn và tích tụ chọn lọc hơn."
+  },
+  {
+   "q": "Bệnh nhân sau khi thực hiện liệu pháp quang động học với ALA bôi tại chỗ cần được dặn dò tránh phơi nhiễm với ánh nắng mặt trời và ánh sáng mạnh trong khoảng thời gian bao lâu?",
+   "o": [
+    "Trong vòng 40 đến 48 giờ sau điều trị",
+    "Trong vòng 2 đến 4 giờ sau khi chiếu đèn",
+    "Kéo dài liên tục suốt 7 đến 10 ngày sau",
+    "Không cần tránh nắng nếu bôi kem chống nắng"
+   ],
+   "a": 0,
+   "e": "Bệnh nhân cần tránh nắng mặt trời và ánh sáng mạnh trong vòng 40–48 giờ sau khi bôi ALA tại chỗ vì PpIX còn tích tụ trong mô có thể gây độc quang nếu tiếp xúc ánh sáng."
+  },
+  {
+   "q": "Tổn thương da nào sau đây được xem là chỉ định phù hợp nhất với tỷ lệ đáp ứng sạch tổn thương cao và kết quả thẩm mỹ vượt trội khi điều trị bằng PDT tại chỗ?",
+   "o": [
+    "Ung thư biểu mô tế bào đáy thể nốt thâm nhiễm sâu",
+    "Dày sừng ánh sáng nông lan tỏa và bệnh Bowen tại chỗ",
+    "Ung thư biểu mô tế bào vảy xâm lấn có loét hoại tử",
+    "Ung thư hắc tố nông lan rộng ở vùng mặt và cổ ngực"
+   ],
+   "a": 1,
+   "e": "Dày sừng ánh sáng (AK) và bệnh Bowen (SCC tại chỗ) là các chỉ định hàng đầu của PDT với tỷ lệ sạch tổn thương khoảng 85–90% và thẩm mỹ xuất sắc."
+  },
+  {
+   "q": "Vì sao ánh sáng đỏ (bước sóng khoảng 630–635 nm) thường được ưu tiên lựa chọn hơn ánh sáng xanh khi điều trị các tổn thương ung thư biểu mô tế bào đáy nông hoặc bệnh Bowen bằng PDT?",
+   "o": [
+    "Vì ánh sáng đỏ có năng lượng photon cao hơn ánh sáng xanh",
+    "Vì hệ số hấp thu mol của PpIX ở ánh sáng đỏ là cao nhất",
+    "Vì ánh sáng đỏ có độ thâm nhập vào mô da sâu hơn ánh sáng xanh",
+    "Vì ánh sáng đỏ không kích hoạt giải phóng các cytokine gây đau"
+   ],
+   "a": 2,
+   "e": "Ánh sáng đỏ bước sóng 630–635 nm thâm nhập sâu vào trung bì (đạt 2–6 mm so với chỉ khoảng 1 mm của ánh sáng xanh), giúp điều trị hiệu quả các tổn thương dày hơn như BCC nông hay Bowen."
+  },
+  {
+   "q": "Bệnh nhân nữ 55 tuổi có một mảng ung thư biểu mô tế bào đáy thể nông kích thước 2 cm ở vùng ngực trước. Bác sĩ lựa chọn điều trị bằng mALA-PDT. Thời gian ủ thuốc mALA dưới băng bịt (occlusion) theo phác đồ chuẩn trước khi chiếu đèn đỏ LED là bao lâu?",
+   "o": [
+    "Từ 10 đến 15 phút không cần băng bịt",
+    "Khoảng 1 đến 2 giờ không có băng bịt",
+    "Đúng 14 đến 18 giờ liên tục qua đêm",
+    "Khoảng 3 giờ dưới lớp băng kín hoàn toàn"
+   ],
+   "a": 3,
+   "e": "Theo phác đồ chuẩn của mALA (Metvix), sau khi nạo nhẹ vảy bề mặt, kem mALA được bôi và ủ kín dưới băng bịt trong 3 giờ trước khi chiếu đèn đỏ LED."
+  },
+  {
+   "q": "Tác dụng không mong muốn cấp tính tức thì phổ biến nhất xảy ra trong khi chiếu đèn trong liệu pháp quang động học PDT là gì?",
+   "o": [
+    "Cảm giác đau rát, châm chích buốt tại vùng chiếu tia",
+    "Tụt huyết áp tư thế kèm theo hoa mắt chóng mặt",
+    "Khó thở co thắt thanh quản do phản ứng phản vệ",
+    "Xuất huyết dưới da và bầm tím rải rác xung quanh"
+   ],
+   "a": 0,
+   "e": "Đau rát, châm chích tại vùng chiếu sáng là tác dụng phụ tức thì thường gặp nhất và đôi khi rất dữ dội trong lúc chiếu đèn PDT."
+  },
+  {
+   "q": "Trong cơ chế tích tụ chọn lọc protoporphyrin IX (PpIX) ở các tế bào tăng sinh bất thường (như dày sừng ánh sáng, ung thư tế bào đáy), biến đổi enzym nào đóng vai trò then chốt?",
+   "o": [
+    "Tăng hoạt tính men ferrochelatase gắn sắt vào porphyrin",
+    "Giảm hoạt tính men tổng hợp porphobilinogen deaminase",
+    "Giảm hoạt tính men ferrochelatase trong tế bào tân sinh",
+    "Mất hoàn toàn hoạt tính của men coproporphyrinogen oxidase"
+   ],
+   "a": 2,
+   "e": "Tế bào tân sinh có sự suy giảm hoạt tính enzym ferrochelatase (enzym gắn ion Fe2+ vào PpIX để chuyển thành heme), dẫn đến ứ đọng nồng độ cao PpIX nội bào."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "135.7",
+   "img": "c135/135.7.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhân có tổn thương dạng mảng đỏ giới hạn rõ hơi bong vảy nhẹ ở vùng thân mình (hình ảnh A). Sau khi điều trị bằng PDT với mALA và đèn LED đỏ thì tổn thương sạch hoàn toàn (hình B). Chẩn đoán ban đầu phù hợp nhất?",
+   "o": [
+    "Bệnh vảy nến thể mảng khu trú",
+    "Ung thư biểu mô tế bào đáy nông",
+    "Bệnh viêm da thể đồng tiền ngực",
+    "Bệnh Bowen tại chỗ thể vảy mỏng"
+   ],
+   "a": 1,
+   "e": "Hình 135.7 mô tả liệu pháp quang động học (PDT) của ung thư biểu mô tế bào đáy (BCC) thể nông. Mảng đỏ bờ rõ ở thân mình sạch hoàn toàn sau 2 năm theo dõi sau khi bôi mALA ủ 3 giờ dưới băng bịt kết hợp chiếu ánh sáng đỏ từ LED (37 J/cm2). Vảy nến mảng thường có vảy trắng bạc và phân bố đối xứng tỳ đè; viêm da tiếp xúc ngứa nhiều và liên quan phơi nhiễm; nấm da thân có bờ tiến triển ly tâm viền mụn nước.",
+   "cap": "Hình 135.7: Liệu pháp quang động học (PDT) của một ung thư biểu mô tế bào đáy (BCC) thể nông. A Ung thư tế bào đáy thể nông trước điều trị. B Hai năm sau khi điều trị bằng PDT sử dụng mALA tại chỗ (3 giờ băng bịt) phối hợp chiếu ánh sáng đỏ từ LED (37 J/cm2), tổn thương thoái triển hoàn toàn.",
+   "cap_en": "Superficial basal cell carcinoma prior to treatment and 2 years after topical mALA-PDT with red LED light."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

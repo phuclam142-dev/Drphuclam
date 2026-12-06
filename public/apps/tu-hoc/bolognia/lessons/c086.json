@@ -1,0 +1,238 @@
+{
+ "ch": 86,
+ "section": 13,
+ "title_vi": "Ánh sáng tử ngoại",
+ "title_en": "Ultraviolet Light",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt các dải bước sóng tia cực tím (UVA1, UVA2, UVB, UVC) về độ xuyên sâu vào da và hấp thụ tại khí quyển",
+  "Mô tả các phản ứng cấp tính của da với ánh sáng UV bao gồm ban đỏ (erythema), hiện tượng sạm da tức thì và muộn",
+  "Hiểu các tác động điều hòa miễn dịch đối lập (gây viêm và ức chế miễn dịch) qua trung gian tế bào và cytokine",
+  "Giải thích cơ chế tổn thương DNA do UV, đặc biệt là các dimer pyrimidine, đột biến đặc trưng (signature mutations) và cơ chế sửa chữa NER",
+  "Nắm cơ chế bệnh sinh của quá trình lão hóa da do ánh sáng (photoaging) và sinh ung thư da (photocarcinogenesis)"
+ ],
+ "read": [
+  {
+   "t": "Quang phổ tia cực tím và độ xuyên thấu (Spectrum of UV light and skin penetration)"
+  },
+  {
+   "t": "Phản ứng cấp tính: Ban đỏ và sạm da (Erythema and tanning responses)"
+  },
+  {
+   "t": "Tác động trên hệ miễn dịch da (Effects on the cutaneous immune system)"
+  },
+  {
+   "t": "Lão hóa do ánh sáng và sinh ung thư do ánh sáng (Photoaging and photocarcinogenesis)"
+  },
+  {
+   "t": "Tổn thương DNA do tia UV (UV-induced DNA damage)"
+  },
+  {
+   "t": "Các cơ chế sửa chữa DNA: NER, BER và TLS (DNA repair pathways)"
+  },
+  {
+   "t": "Sự hình thành đột biến và đột biến dấu ấn (Mutation formation and signature mutations)"
+  },
+  {
+   "t": "Các cơ chế bảo vệ nội tại và ngoại sinh (Intrinsic and extrinsic photoprotection)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phần lớn bức xạ UV đến bề mặt Trái Đất thuộc dải sóng nào và độ xuyên sâu vào da khác nhau ra sao?",
+   "a": "Hơn 95% bức xạ UV chạm bề mặt Trái Đất là UVA; UVA xuyên sâu đến tận trung bì sâu, trong khi hầu hết UVB bị hấp thụ ở thượng bì và chỉ một phần nhỏ tới trung bì nông."
+  },
+  {
+   "q": "Cơ chế và đỉnh xuất hiện của hiện tượng sạm da muộn (delayed tanning) sau phơi nhiễm UVB là gì?",
+   "a": "Sạm da muộn đạt đỉnh sau khoảng 3 ngày, qua cơ chế tăng sinh tế bào hắc tố, tăng tổng hợp melanin và tăng chuyển giao melanosome sang tế bào sừng."
+  },
+  {
+   "q": "Hiện tượng sạm da do giường tắm nắng nhân tạo (chủ yếu UVA) khác gì so với sạm da do UVB?",
+   "a": "Sạm da do UVA tạo ra hiệu quả bảo vệ chống bỏng nắng kém hơn 5–10 lần so với sạm da do UVB, do UVA ít kích thích dày lớp sừng và quá sản thượng bì."
+  },
+  {
+   "q": "Các chất cảm nhận ánh sáng (photoreceptors) trung gian cho đáp ứng miễn dịch do UV gồm những gì?",
+   "a": "Gồm DNA (tạo sản phẩm quang hóa), axit urocanic ở lớp sừng (đồng phân hóa từ dạng trans sang cis) và lipid màng (thay đổi thế oxy hóa khử màng tế bào)."
+  },
+  {
+   "q": "Tại sao bệnh nhân ghép tạng dùng thuốc ức chế miễn dịch lại có tỷ lệ SCC cao hơn BCC?",
+   "a": "Tia UV vừa gây đột biến DNA vừa ức chế miễn dịch chống khối u và giảm giám sát virus gây ung thư (HPV); khi mất miễn dịch tế bào, ung thư biểu mô tế bào gai phát triển mạnh hơn ung thư biểu mô tế bào đáy."
+  },
+  {
+   "q": "Dạng tổn thương DNA phổ biến nhất do tia UV tạo ra trực tiếp là gì?",
+   "a": "Dimer cyclobutane–pyrimidine (CPD), trong đó dạng dimer thymine–thymine (T-T) chiếm tỷ lệ cao nhất do tạo vòng cyclobutyl giữa hai pyrimidine kế cận."
+  },
+  {
+   "q": "Bước sóng nào hiệu quả nhất trong việc gây dimer thymine ở lớp đáy của thượng bì in vivo?",
+   "a": "Bước sóng 300 nm (thuộc dải UVB) là bước sóng hiệu quả nhất in vivo để tạo dimer thymine tại lớp đáy, do bước sóng ngắn hơn (290 nm) bị cản trở ở các lớp trên thượng bì."
+  },
+  {
+   "q": "Tổn thương quang hóa dạng pyrimidine–pyrimidone 6,4-photoproduct khác gì so với CPD?",
+   "a": "Được tạo thành do liên kết cộng hóa trị giữa vị trí C-6 của một pyrimidine và vị trí C-4 của pyrimidine kế tiếp ở đầu 3'; có thể chuyển thành đồng phân hóa trị Dewar khi tiếp tục chiếu UV."
+  },
+  {
+   "q": "Cơ chế sửa chữa nucleotide (NER) gồm những giai đoạn chính nào và thiếu hụt protein nào dẫn đến XP nhóm C?",
+   "a": "NER gồm nhận diện tổn thương, tháo xoắn bởi TFIIH, cắt đoạn bởi XPG và ERCC1/XPF, tổng hợp bù và hàn gắn; XPC cần thiết chuyên biệt cho quá trình sửa chữa toàn bộ bộ gen (global genome repair)."
+  },
+  {
+   "q": "Bệnh nhân khô da sắc tố thể biến thể (XP variant) bị khiếm khuyết phân tử nào dù NER vẫn bình thường?",
+   "a": "Đột biến mất chức năng gen polymerase-η (DNA polymerase eta), làm mất khả năng sao chép vượt qua dimer T-T một cách chính xác trong pha S."
+  },
+  {
+   "q": "Loại đột biến điểm nào trên gen p53 được coi là 'đột biến dấu ấn' (signature mutation) đặc thù của tia UV?",
+   "a": "Đột biến chuyển tiếp đơn C→T tại các vị trí dipyrimidine và đột biến chuyển tiếp song song CC→TT (gặp ở khoảng 10% trường hợp SCC da)."
+  },
+  {
+   "q": "Liệu pháp thoa tại chỗ nào đã được chứng minh giúp hỗ trợ sửa chữa tổn thương DNA ở bệnh nhân khô da sắc tố (XP)?",
+   "a": "Thoa tại chỗ các enzym sửa chữa DNA (DNA repair enzymes) giúp tăng tốc dọn dẹp các sản phẩm quang hóa của DNA và giảm tần suất xuất hiện dày sừng ánh sáng (actinic keratoses)."
+  },
+  {
+   "q": "Đột biến dòng mầm ở locus CDKN2A (mã hóa p16 và p14ARF) làm tăng nguy cơ mắc bệnh ác tính nào ở da?",
+   "a": "U hắc tố ác tính (melanoma) có tính chất gia đình, do p16 mất ức chế CDK4/6 làm tế bào không dừng chu kỳ ở G1 sau khi bị tổn thương DNA bởi tia UV."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bức xạ mặt trời chiếu tới bề mặt Trái Đất có tỷ lệ thành phần tia cực tím nào lớn nhất?",
+   "o": [
+    "Tia UVC chiếm khoảng 60%",
+    "Tia UVB chiếm khoảng 40%",
+    "Tia UVA chiếm trên 95%",
+    "Tia UVA và UVB tỷ lệ ngang nhau"
+   ],
+   "a": 2,
+   "e": "Hơn 95% bức xạ cực tím tới được bề mặt Trái Đất là tia UVA. Hầu hết UVC và phần lớn UVB bị tầng khí quyển và tầng ozone hấp thụ triệt để."
+  },
+  {
+   "q": "Hiện tượng sạm da tức thì (immediate pigment darkening) sau khi phơi nắng có đặc điểm sinh học nào?",
+   "o": [
+    "Xảy ra chủ yếu do UVA và làm biến đổi, phân bố lại melanin sẵn có",
+    "Đạt đỉnh sau 3 ngày và kích hoạt tăng sinh các tế bào hắc tố mới",
+    "Phụ thuộc hoàn toàn vào quá trình tổng hợp melanosome mới từ tế bào đáy",
+    "Có khả năng bảo vệ da chống bỏng nắng tốt hơn hẳn so với sạm da do UVB"
+   ],
+   "a": 0,
+   "e": "Sạm da tức thì xuất hiện ngay trong và sau khi phơi nắng, chủ yếu do tia UVA oxy hóa và tái phân bố melanin đã có sẵn, không do tăng sinh tế bào."
+  },
+  {
+   "q": "Axit urocanic ở lớp sừng đóng vai trò là chất cảm thụ ánh sáng tạo đáp ứng miễn dịch qua phản ứng nào?",
+   "o": [
+    "Phản ứng khử carboxyl chuyển histidine thành histamine gây ngứa",
+    "Đồng phân hóa quang học chuyển từ dạng trans sang đồng phân cis",
+    "Phản ứng peroxy hóa lipid làm phá hủy hàng rào bảo vệ biểu bì",
+    "Tạo phức hợp với protein keratin gây viêm da tiếp xúc ánh sáng"
+   ],
+   "a": 1,
+   "e": "Dưới tác dụng của tia UV, trans-urocanic acid ở lớp sừng bị đồng phân hóa thành cis-urocanic acid, một chất trung gian gây ức chế miễn dịch tại chỗ và toàn thân."
+  },
+  {
+   "q": "Tại sao tế bào hắc tố (melanocyte) ít hình thành 'tế bào cháy nắng' (sunburn cells) chết theo chương trình hơn tế bào sừng?",
+   "o": [
+    "Không hấp thụ bất kỳ bước sóng nào của tia UVB",
+    "Có nồng độ cao các protein kháng apoptosis như Bcl-2",
+    "Có tốc độ phân chia tế bào nhanh hơn biểu bì sừng hóa",
+    "Sở hữu enzym sửa chữa quang hóa photolyase nội sinh"
+   ],
+   "a": 1,
+   "e": "Tế bào hắc tố biểu hiện hàm lượng cao các protein chống chết tế bào như Bcl-2, khiến chúng đề kháng với hiện tượng apoptosis sau phơi nhiễm UV liều cao so với tế bào sừng."
+  },
+  {
+   "q": "Dimer thymine–thymine (T-T) thuộc nhóm sản phẩm quang hóa DNA nào sau đây?",
+   "o": [
+    "Dimer cyclobutane–pyrimidine (CPD)",
+    "Sản phẩm cộng pyrimidine–pyrimidone (6-4)",
+    "Guanine bị oxy hóa (8-oxo-7,8-dihydroguanine)",
+    "Gãy đứt sợi đôi DNA do các gốc tự do"
+   ],
+   "a": 0,
+   "e": "CPD là dạng tổn thương DNA phổ biến nhất do tia UV tạo ra, hình thành vòng bốn cạnh cyclobutyl bão hòa liên kết đôi 5,6 giữa hai pyrimidine liền kề (thường gặp nhất là T-T)."
+  },
+  {
+   "q": "Trong cơ chế sửa chữa cắt bỏ nucleotide (NER), phức hợp protein nào đảm nhiệm vai trò tháo xoắn chuỗi đôi DNA quanh tổn thương?",
+   "o": [
+    "Phức hợp endonuclease XPG và XPF",
+    "Phức hợp ligase 1 và DNA polymerase eta",
+    "Protein XPC liên kết với phân tử HR23B",
+    "Tiểu đơn vị helicase XPB và XPD của TFIIH"
+   ],
+   "a": 3,
+   "e": "XPB (helicase 3'->5') và XPD (helicase 5'->3') là hai tiểu đơn vị của yếu tố phiên mã TFIIH thực hiện chức năng tháo xoắn chuỗi xoắn kép quanh vị trí tổn thương DNA."
+  },
+  {
+   "q": "Bệnh nhân mắc hội chứng Li–Fraumeni có nguy cơ ung thư cao do đột biến dòng mầm ở gen nào?",
+   "o": [
+    "Gen XPA mã hóa protein nhận diện tổn thương",
+    "Gen PTCH1 mã hóa thụ thể patched-1",
+    "Gen p53 mã hóa protein ức chế khối u",
+    "Gen RET mã hóa thụ thể tyrosine kinase"
+   ],
+   "a": 2,
+   "e": "Hội chứng Li-Fraumeni đặc trưng bởi đột biến dòng mầm gen p53, dẫn đến khiếm khuyết ngừng chu kỳ tế bào và apoptosis sau tổn thương DNA, tăng nguy cơ nhiều khối u kể cả u hắc tố."
+  },
+  {
+   "q": "Tổn thương DNA do stress oxy hóa qua trung gian tia UVA như 8-oxoguanine được xử lý chủ yếu bởi cơ chế nào?",
+   "o": [
+    "Cơ chế sửa chữa cắt đoạn nucleotide (NER)",
+    "Cơ chế sửa chữa cắt bỏ base (BER) nhờ glycosylase",
+    "Sửa chữa tái tổ hợp trao đổi chromatid chị em",
+    "Tổng hợp vượt tổn thương nhờ DNA polymerase delta"
+   ],
+   "a": 1,
+   "e": "Các bazơ nitơ bị oxy hóa không cồng kềnh như 8-oxoG được nhận diện và cắt bỏ bởi men glycosylase chuyên biệt (như OGG1) trong con đường sửa chữa cắt bỏ base (Base Excision Repair - BER)."
+  },
+  {
+   "q": "Đột biến nào sau đây được xem là đột biến dấu ấn (signature mutation) đặc hiệu nhất của tia cực tím trong ung thư biểu mô da?",
+   "o": [
+    "Đột biến đảo đoạn nhiễm sắc thể t(9;22)",
+    "Chuyển đoạn ngang giữa các bazơ purine A→G",
+    "Đột biến mất đoạn nhỏ ở khung đọc mở exon 2",
+    "Chuyển vị bazơ song song CC→TT tại vị trí dipyrimidine"
+   ],
+   "a": 3,
+   "e": "Đột biến chuyển tiếp song song CC->TT tại vị trí dipyrimidine là đột biến dấu ấn đặc trưng cho tia UV, xuất hiện ở khoảng 10% các ung thư biểu mô tế bào gai của da."
+  },
+  {
+   "q": "Hội chứng Cockayne khác với bệnh khô da sắc tố (XP) điển hình ở đặc điểm quan trọng nào sau đây?",
+   "o": [
+    "Không tăng nguy cơ phát triển các ung thư da",
+    "Có khiếm khuyết hoàn toàn ở men polymerase-eta",
+    "Khả năng sửa chữa toàn bộ bộ gen (GGR) bị suy giảm nặng",
+    "Đáp ứng hoàn toàn bình thường khi phơi nhiễm ánh sáng UV"
+   ],
+   "a": 0,
+   "e": "Hội chứng Cockayne (khiếm khuyết CSA hoặc CSB chỉ trong nhánh sửa chữa liên kết phiên mã TCR) gây nhạy cảm ánh sáng và lão hóa sớm nhưng không có khuynh hướng tăng sinh ung thư da như XP."
+  },
+  {
+   "q": "Phản ứng ban đỏ do UVB (sunburn) ở người thường đạt mức độ viêm cực đại sau khoảng thời gian bao lâu?",
+   "o": [
+    "Từ 15 đến 30 phút ngay sau khi chiếu xạ",
+    "Từ 1 đến 2 giờ kèm theo rộp nước lan tỏa",
+    "Từ 6 đến 24 giờ sau khi phơi nhiễm tia cực tím",
+    "Từ 48 đến 72 giờ cùng lúc với sạm da hoàn toàn"
+   ],
+   "a": 2,
+   "e": "Phản ứng bỏng nắng do UVB là phản ứng viêm muộn, thường bắt đầu sau vài giờ và đạt cực đại trong khoảng 6 đến 24 giờ sau khi phơi nhiễm."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "86.2",
+   "img": "c086/86.2.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân xuất hiện ban đỏ ranh giới rõ và cảm giác bỏng rát trên da 24 giờ sau khi chiếu tia cực tím liều cao. Tổn thương này phù hợp nhất với chẩn đoán nào?",
+   "o": [
+    "Phát ban đa dạng do ánh sáng",
+    "Bỏng nắng (Sunburn)",
+    "Viêm da tiếp xúc quang dị ứng",
+    "Lupus ban đỏ bán cấp dạng dát sẩn"
+   ],
+   "a": 1,
+   "e": "Hình ảnh bỏng nắng cấp tính (sunburn) sau 24 giờ phơi nhiễm quá liều UVB phototherapy, biểu hiện bằng ban đỏ đồng đều, ranh giới rõ tương ứng vùng chiếu tia kèm cảm giác đau rát.",
+   "cap": "Hình 86.2: Bỏng nắng (Sunburn).",
+   "cap_en": "Fig. 86.2 Sunburn. Twenty-four hours after an accidental 10-fold overdose of UVB prescribed as phototherapy."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

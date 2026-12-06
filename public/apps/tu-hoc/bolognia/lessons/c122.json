@@ -1,0 +1,286 @@
+{
+ "ch": 122,
+ "section": 18,
+ "title_vi": "Di căn da",
+ "title_en": "Cutaneous Metastases",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân tích được dịch tễ học và các khối u nguyên phát gây di căn da phổ biến nhất ở nam giới và nữ giới.",
+  "Phân biệt được các hình thái lâm sàng đặc trưng của di căn da do ung thư vú gồm nốt di căn, viêm quầng và thể áo giáp.",
+  "Nhận diện các dấu hiệu lâm sàng chỉ điểm di căn da đặc biệt gồm nốt Sister Mary Joseph và rụng tóc do ung thư.",
+  "Áp dụng được thuật toán hóa mô miễn dịch CK7 và CK20 kết hợp các dấu ấn chuyên biệt (TTF-1, CDX2, GATA3, PAX8) để truy tìm khối u nguyên phát.",
+  "Nêu được tiên lượng sống còn trung bình và các nguyên tắc chăm sóc giảm nhẹ cho bệnh nhân có tổn thương di căn da."
+ ],
+ "read": [
+  {
+   "t": "Dịch tễ học và tần suất khối u nguyên phát theo giới (Epidemiology and primary sites)"
+  },
+  {
+   "t": "Các hình thái lâm sàng của di căn da do ung thư vú (Clinical variants of breast cancer)"
+  },
+  {
+   "t": "Viêm quầng do ung thư và thể áo giáp (Carcinoma erysipeloides and en cuirasse)"
+  },
+  {
+   "t": "Nốt rốn Sister Mary Joseph và rụng tóc do ung thư (Specific clinical signs)"
+  },
+  {
+   "t": "Đặc điểm mô bệnh học và vùng ranh giới Grenz (Histopathologic features)"
+  },
+  {
+   "t": "Thuật toán hóa mô miễn dịch CK7 và CK20 (Immunohistochemical algorithm)"
+  },
+  {
+   "t": "Dấu ấn hóa mô miễn dịch chuyên biệt theo cơ quan (Organ-specific markers)"
+  },
+  {
+   "t": "Tiên lượng sống còn và quản lý chăm sóc giảm nhẹ (Prognosis and management)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Tỷ lệ xuất hiện di căn da ở các bệnh nhân mắc bệnh ung thư di căn là khoảng bao nhiêu?",
+   "a": "Xuất hiện ở khoảng 1% đến 10% bệnh nhân có bệnh lý di căn (tới bất kỳ cơ quan nào), phản ánh ung thư ở giai đoạn muộn (thường là giai đoạn III hoặc IV)."
+  },
+  {
+   "q": "Khối u nguyên phát nào phổ biến nhất gây di căn da ở phụ nữ và chiếm tỷ lệ khoảng bao nhiêu?",
+   "a": "Ung thư biểu mô vú là nguyên nhân hàng đầu gây di căn da ở nữ giới, chiếm tới khoảng 70% tổng số các ca di căn da ở phụ nữ."
+  },
+  {
+   "q": "Các khối u ác tính nguyên phát nào phổ biến nhất gây di căn da ở nam giới?",
+   "a": "Ở nam giới có di căn da, melanoma là phổ biến nhất (chiếm 32%), tiếp theo là ung thư biểu mô vùng đầu cổ (16,5%), phổi (12%) và đại trực tràng (11%)."
+  },
+  {
+   "q": "Tỷ lệ di căn da xuất hiện như là dấu hiệu chỉ điểm đầu tiên bộc lộ ung thư tiềm ẩn là bao nhiêu?",
+   "a": "Di căn da hiếm khi là dấu hiệu chỉ điểm đầu tiên của ung thư nội tạng (<1% tổng số ca ung thư mới chẩn đoán), hay gặp nhất từ ung thư phổi và thận."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và cơ chế của viêm quầng do ung thư (carcinoma erysipeloides) là gì?",
+   "a": "Mảng đỏ phù nề ấm giống viêm quầng nhưng không sốt, không đáp ứng kháng sinh, do tế bào ung thư gây tắc nghẽn hệ bạch huyết trung bì."
+  },
+  {
+   "q": "Hình thái di căn thể áo giáp (carcinoma en cuirasse) có biểu hiện tổn thương da như thế nào?",
+   "a": "Mảng da xơ cứng thô ráp như đá bao bọc chặt toàn bộ lồng ngực tựa như áo giáp sắt, gây co kéo biến dạng và cản trở cử động hô hấp."
+  },
+  {
+   "q": "Rụng tóc sẹo do ung thư (alopecia neoplastica) có hình ảnh lâm sàng đặc trưng như thế nào?",
+   "a": "Mảng rụng tóc có sẹo teo kèm các sẩn cục đỏ bóng thâm nhiễm chắc ở da đầu, thường do tế bào ung thư vú di căn qua đường máu."
+  },
+  {
+   "q": "Nốt rốn Sister Mary Joseph là dấu hiệu chỉ điểm kinh điển của các bệnh ác tính nào?",
+   "a": "Là khối nốt di căn tại rốn chỉ điểm ung thư tiến triển trong ổ bụng hoặc chậu hông, hay gặp nhất là ung thư dạ dày, đại tràng và buồng trứng."
+  },
+  {
+   "q": "Kiểu hình nhuộm CK7 dương tính và CK20 âm tính (CK7+/CK20-) điển hình cho các ung thư nguyên phát nào?",
+   "a": "Điển hình cho di căn từ ung thư biểu mô tuyến của vú (GATA3+), ung thư biểu mô tuyến của phổi (TTF-1+) và ung thư biểu mô buồng trứng."
+  },
+  {
+   "q": "Bộ đôi dấu ấn hóa mô miễn dịch đặc trưng kinh điển giúp xác định di căn từ ung thư đại trực tràng là gì?",
+   "a": "Kiểu hình nhuộm Cytokeratin CK7 âm tính và CK20 dương tính (CK7-/CK20+) kết hợp biểu hiện dương tính mạnh trong nhân của yếu tố phiên mã CDX2."
+  },
+  {
+   "q": "Ung thư biểu mô tế bào thận (RCC) di căn da có hình thái lâm sàng và dấu ấn miễn dịch thế nào?",
+   "a": "Thường là nốt màu đỏ tím giàu mạch máu dễ nhầm u mạch máu, có kiểu hình CK7-/CK20- và dương tính mạnh với CD10, PAX8 và Vimentin."
+  },
+  {
+   "q": "Dấu ấn hóa mô miễn dịch chuyên biệt nào giúp nhận diện di căn da có nguồn gốc từ tuyến tiền liệt?",
+   "a": "Kháng nguyên đặc hiệu tuyến tiền liệt (PSA), Phosphatase acid tuyến tiền liệt (PSAP) và yếu tố phiên mã đặc hiệu tuyến tiền liệt NKX3.1."
+  },
+  {
+   "q": "Thời gian sống thêm trung bình của bệnh nhân sau khi được chẩn đoán di căn da là khoảng bao lâu?",
+   "a": "Tiên lượng rất xấu với thời gian sống thêm trung bình khoảng 7,5 tháng và một nửa số bệnh nhân tử vong trong vòng 6 tháng đầu."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh nhân nam 62 tuổi có tiền sử hút thuốc lá nặng xuất hiện nốt chắc không đau phát triển nhanh ở da đầu. Sinh thiết cho thấy ung thư biểu mô tuyến di căn. Cơ quan nguyên phát có khả năng cao nhất là gì?",
+   "o": [
+    "Ung thư tuyến tiền liệt",
+    "Ung thư biểu mô tuyến phổi",
+    "Ung thư biểu mô tế bào gan",
+    "Ung thư biểu mô tuyến giáp"
+   ],
+   "a": 1,
+   "e": "Ở nam giới, ung thư phổi là nguyên nhân hàng đầu gây di căn da (chiếm khoảng 24%), và di căn da có thể là biểu hiện đầu tiên phát hiện khối u phổi tiềm ẩn."
+  },
+  {
+   "q": "Người phụ nữ 55 tuổi có tiền sử ung thư vú xuất hiện mảng ban đỏ phù nề, ấm và cứng chắc ở vùng ngực và nách phải. Tổn thương không cải thiện sau 2 đợt kháng sinh toàn thân. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Bệnh viêm quầng do nhiễm khuẩn liên cầu da",
+    "Bệnh viêm mô tế bào nhiễm trùng thành ngực",
+    "Thể viêm quầng do ung thư vú di căn đến da",
+    "Hội chứng viêm mô mỡ hoại tử thành ngực mạn"
+   ],
+   "a": 2,
+   "e": "Carcinoma erysipeloides là hình thái di căn da dạng viêm của ung thư vú, do tế bào u làm tắc nghẽn các mạch bạch huyết trung bì, biểu hiện bằng mảng đỏ phù nề giả viêm nhưng không sốt."
+  },
+  {
+   "q": "Khối u nốt chắc nổi gồ ở vùng rốn (nốt Sister Mary Joseph) trên một bệnh nhân nữ 60 tuổi gầy sút cân nhanh thường gợi ý tổn thương di căn từ cơ quan nào sau đây?",
+   "o": [
+    "Ung thư biểu mô tuyến dạ dày hoặc buồng trứng",
+    "Ung thư biểu mô tế bào gai thanh quản",
+    "Melanoma ác tính vùng gót chân",
+    "U tế bào Schwann của dây thần kinh tủy"
+   ],
+   "a": 0,
+   "e": "Nốt rốn Sister Mary Joseph là dấu hiệu chỉ điểm di căn của các khối u ác tính nội tạng trong ổ bụng hoặc chậu hông, phổ biến nhất là ung thư dạ dày, đại tràng và ung thư buồng trứng."
+  },
+  {
+   "q": "Kết quả nhuộm hóa mô miễn dịch của một nốt di căn da cho thấy CK7 dương tính mạnh và CK20 âm tính (CK7+/CK20-). Đồng thời tế bào u dương tính mạnh với GATA3 và thụ thể Estrogen (ER). Vị trí khối u nguyên phát phù hợp nhất là gì?",
+   "o": [
+    "Ung thư biểu mô tế bào thận",
+    "Ung thư biểu mô tuyến của vú",
+    "Ung thư biểu mô tuyến đại tràng",
+    "Ung thư biểu mô tuyến tiền liệt"
+   ],
+   "a": 1,
+   "e": "Kiểu hình CK7+/CK20- kết hợp dương tính với GATA3, mammaglobin và thụ thể nội tiết (ER, PR) là bằng chứng xác định di căn từ ung thư biểu mô vú."
+  },
+  {
+   "q": "Một nốt di căn da cho kết quả hóa mô miễn dịch CK7 âm tính và CK20 dương tính mạnh (CK7-/CK20+). Yếu tố phiên mã nào sau đây biểu hiện dương tính trong nhân sẽ xác nhận nguồn gốc từ đường tiêu hóa dưới?",
+   "o": [
+    "Yếu tố phiên mã TTF-1 nhân",
+    "Yếu tố phiên mã PAX8 chọn lọc",
+    "Yếu tố phiên mã CDX2 trong nhân",
+    "Yếu tố phiên mã SOX10 sắc tố"
+   ],
+   "a": 2,
+   "e": "Kiểu hình CK7-/CK20+ kết hợp CDX2 dương tính mạnh trong nhân tế bào là tiêu chuẩn vàng khẳng định nguồn gốc từ ung thư biểu mô tuyến đại trực tràng."
+  },
+  {
+   "q": "Một khối nốt màu đỏ tím nhiều mạch máu phát triển nhanh ở da đầu người lớn, sinh thiết thấy các tế bào có bào tương sáng dạng tế bào bọt và dương tính với CD10, PAX8 và vimentin. Nguồn gốc nguyên phát có khả năng nhất là gì?",
+   "o": [
+    "Ung thư biểu mô tế bào thận (RCC)",
+    "Ung thư biểu mô tuyến tụy di căn",
+    "Ung thư tế bào sáng của cổ tử cung",
+    "Sarcoma mỡ thể tế bào tròn đa hình"
+   ],
+   "a": 0,
+   "e": "Ung thư tế bào thận (RCC) di căn da thường biểu hiện nốt đỏ tím giàu mạch máu ở vùng đầu cổ, tế bào sáng chứa glycogen dương tính với CD10, PAX8 và Vimentin nhưng thường âm tính với CK7 và CK20."
+  },
+  {
+   "q": "Dấu ấn hóa mô miễn dịch nào sau đây biểu hiện dương tính đặc hiệu trong ung thư tuyến của phổi di căn da, giúp phân biệt rõ rệt với ung thư di căn từ đường tiêu hóa?",
+   "o": [
+    "Kháng nguyên CDX2 đường ruột",
+    "Kháng nguyên tế bào B CD20",
+    "Protein S100 thần kinh hắc tố",
+    "Yếu tố phiên mã TTF-1 và Napsin A"
+   ],
+   "a": 3,
+   "e": "TTF-1 (thyroid transcription factor-1) và Napsin A biểu hiện dương tính mạnh trong ung thư biểu mô tuyến của phổi, giúp loại trừ ung thư di căn từ đường tiêu hóa."
+  },
+  {
+   "q": "Tình trạng rụng tóc có sẹo teo da kèm sẩn nốt màu đỏ chắc ở da đầu của người phụ nữ có tiền sử ung thư vú được gọi là gì?",
+   "o": [
+    "Rụng tóc từng vùng thể mảng tiến triển",
+    "Rụng tóc sẹo ung thư (alopecia neoplastica)",
+    "Lichen phẳng nang lông thể rụng tóc sẹo",
+    "Rụng tóc telogen do hóa trị liệu toàn thân"
+   ],
+   "a": 1,
+   "e": "Alopecia neoplastica là tình trạng rụng tóc có sẹo do tế bào ung thư di căn đường máu đến mô đệm nang tóc da đầu gây phá hủy nang lông, thường gặp nhất trong ung thư vú."
+  },
+  {
+   "q": "Hình thái di căn da nào của ung thư vú đặc trưng bởi sự xơ hóa cứng ngắc lan tỏa bó chặt toàn bộ lồng ngực tựa như mặc giáp sắt?",
+   "o": [
+    "Viêm quầng do ung thư biểu mô",
+    "Carcinoma dạng giãn mạch ngực",
+    "Thể áo giáp (carcinoma en cuirasse)",
+    "Nốt di căn rải rác dưới da ngực"
+   ],
+   "a": 2,
+   "e": "Carcinoma en cuirasse đặc trưng bởi mảng xơ cứng dày cộm bao bọc thành ngực như áo giáp sắt, xảy ra do phản ứng xơ hóa dày đặc khi tế bào ung thư vú xâm nhập trung bì."
+  },
+  {
+   "q": "Dấu hiệu mô bệnh học nào sau đây thường được bảo tồn nguyên vẹn ngăn cách giữa khối u di căn trong trung bì và lớp thượng bì bình thường phía trên?",
+   "o": [
+    "Lớp màng đáy dày gấp đôi bình thường",
+    "Vi áp-xe Munro chứa bạch cầu hạt",
+    "Các dải hoại tử dạng tơ huyết rộng",
+    "Vùng ranh giới Grenz (Grenz zone)"
+   ],
+   "a": 3,
+   "e": "Trong hầu hết các trường hợp di căn da theo đường máu hoặc bạch huyết, một dải mô liên kết trung bì nông bình thường (vùng Grenz zone) được bảo tồn giữa khối u và lớp thượng bì."
+  },
+  {
+   "q": "Về mặt tiên lượng lâm sàng, thời gian sống thêm trung bình của bệnh nhân sau khi xuất hiện tổn thương di căn da nói chung là khoảng bao lâu?",
+   "o": [
+    "Kéo dài trên 5 năm sau chẩn đoán",
+    "Thời gian sống thêm trung bình khoảng 10 năm",
+    "Tiên lượng hoàn toàn không bị ảnh hưởng xấu",
+    "Trung bình khoảng 7,5 tháng (50% mất trong 6 tháng)"
+   ],
+   "a": 3,
+   "e": "Di căn da phản ánh tình trạng ung thư nội tạng đã ở giai đoạn muộn (giai đoạn III hoặc IV), thời gian sống thêm trung bình là khoảng 7,5 tháng và một nửa số bệnh nhân tử vong trong vòng 6 tháng đầu."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "122.1",
+   "img": "c122/122.1.jpg",
+   "kind": "chandoan",
+   "q": "Khối nốt sùi loét màu đỏ tím xuất hiện đơn độc tại vùng rốn của bệnh nhân (nốt Sister Mary Joseph) như trong hình. Nguồn gốc nguyên phát có khả năng cao nhất là gì?",
+   "o": [
+    "Ung thư biểu mô đại tràng hoặc tiêu hóa",
+    "Ung thư biểu mô tế bào đáy nguyên phát rốn",
+    "U hạt rốn lành tính sau nhiễm khuẩn",
+    "Lạc nội mạc tử cung nông ở thành bụng"
+   ],
+   "a": 0,
+   "e": "Hình 122.1 minh họa di căn da của ung thư biểu mô đại tràng (cutaneous metastasis of colon carcinoma) biểu hiện dưới dạng nốt rốn Sister Mary Joseph, là dấu hiệu chỉ điểm ung thư tiêu hóa giai đoạn muộn.",
+   "cap": "Hình 122.1: Di căn da của ung thư biểu mô đại tràng.",
+   "cap_en": "Fig. 122.1 Cutaneous metastasis of colon carcinoma. A Sister Mary Joseph nodule."
+  },
+  {
+   "id": "122.2",
+   "img": "c122/122.2.jpg",
+   "kind": "chandoan",
+   "q": "Khối u nốt màu đỏ tím nhiều mạch máu dễ chảy máu phát triển nhanh ở da của bệnh nhân như trong hình. Khối u nguyên phát gợi ý hàng đầu là gì?",
+   "o": [
+    "U hạt mủ lành tính sau chấn thương",
+    "Ung thư biểu mô tế bào thận (RCC)",
+    "Sarcoma Kaposi thể kinh điển chi dưới",
+    "U cuộn mạch lành tính vùng hạ bì"
+   ],
+   "a": 1,
+   "e": "Hình 122.2 thể hiện di căn da của ung thư biểu mô tế bào thận (renal cell carcinoma), thường biểu hiện bằng các nốt màu đỏ tím giàu mạch máu dễ nhầm lẫn với u mạch máu trên lâm sàng.",
+   "cap": "Hình 122.2: Di căn da của ung thư biểu mô tế bào thận.",
+   "cap_en": "Fig. 122.2 Cutaneous metastasis of renal cell carcinoma."
+  },
+  {
+   "id": "122.3",
+   "img": "c122/122.3.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhân nữ có các tổn thương nốt đỏ trợt loét ở nách và mảng đỏ phù nề dạng viêm quầng ở thành ngực như trong hình. Khối u nguyên phát là gì?",
+   "o": [
+    "Bệnh Paget ngoài vú vùng nếp gấp",
+    "Ung thư biểu mô tuyến bã nhờn nách",
+    "Ung thư biểu mô tuyến của vú",
+    "Nhiễm khuẩn tụ cầu da diện rộng"
+   ],
+   "a": 2,
+   "e": "Hình 122.3 minh họa các biểu hiện khác nhau của di căn da do ung thư biểu mô vú (cutaneous metastases of breast carcinoma), bao gồm nốt loét ở nách và dạng viêm quầng (carcinoma erysipeloides) trên thành ngực.",
+   "cap": "Hình 122.3: Các biểu hiện khác nhau của di căn da do ung thư biểu mô vú.",
+   "cap_en": "Fig. 122.3 Presentations of cutaneous breast carcinoma metastases: eroded nodules (axilla) and inflammatory form (carcinoma erysipeloides)."
+  },
+  {
+   "id": "122.4",
+   "img": "c122/122.4.jpg",
+   "kind": "gpb",
+   "q": "Hình ảnh vi thể cho thấy các đám phức hợp tế bào ung thư ác tính nằm tắc nghẽn bên trong các khoang mạch bạch huyết giãn rộng ở trung bì. Tổn thương di căn từ ung thư nào?",
+   "o": [
+    "Sarcoma sụn ngoài xương độ cao",
+    "Ung thư tế bào gan thể sợi lá",
+    "U mô bào sợi ác tính của mô mềm",
+    "Ung thư biểu mô vi nhú bàng quang"
+   ],
+   "a": 3,
+   "e": "Hình 122.4 mô tả đặc điểm mô bệnh học của di căn da từ ung thư biểu mô vi nhú bàng quang (urothelial micropapillary bladder carcinoma), với các đám phức hợp tế bào ung thư lấp đầy trong lòng mạch bạch huyết trung bì.",
+   "cap": "Hình 122.4: Các đặc điểm mô bệnh học của di căn da từ ung thư biểu mô vi nhú bàng quang (urothelial micropapillary bladder carcinoma).",
+   "cap_en": "Fig. 122.4 Cutaneous metastasis of micropapillary bladder carcinoma. Neoplastic cells within dilated dermal lymphatic spaces."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

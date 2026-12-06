@@ -1,0 +1,302 @@
+{
+ "ch": 111,
+ "section": 18,
+ "title_vi": "U phần phụ của da",
+ "title_en": "Adnexal Neoplasms",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân loại các u phần phụ của da theo bốn dòng biệt hóa chính: nang lông, tuyến bã, tuyến mồ hôi apocrine và eccrine.",
+  "Nắm vững các hội chứng di truyền đặc trưng liên quan đến nhiều sẩn u phần phụ ở mặt (Cowden, Birt–Hogg–Dubé, Brooke–Spiegler, Muir–Torre).",
+  "Mô tả lâm sàng và mô bệnh học của các khối u biệt hóa nang lông thường gặp (u mầm tóc, u nang chân lông, u biểu mô lông, u bao ngoài chân lông).",
+  "Nhận biết các tổn thương biệt hóa tuyến bã (quá sản tuyến bã, bớt tuyến bã Jadassohn, u tuyến bã) và ý nghĩa chỉ điểm ác tính nội tạng.",
+  "Phân tích đặc điểm của các khối u tuyến mồ hôi lành tính (syringoma, poroma, spiradenoma, cylindroma) và ung thư biểu mô phần phụ vi nang."
+ ],
+ "read": [
+  {
+   "t": "Hội chứng di truyền liên quan u phần phụ mặt (Inherited syndromes with facial adnexal neoplasms)"
+  },
+  {
+   "t": "U biệt hóa nang lông: u nang chân lông và u mầm tóc (Trichofolliculoma and pilomatricoma)"
+  },
+  {
+   "t": "U biểu mô lông và u bao ngoài chân lông (Trichoepithelioma and trichilemmoma)"
+  },
+  {
+   "t": "Bớt tuyến bã Jadassohn và quá sản tuyến bã (Nevus sebaceus and sebaceous hyperplasia)"
+  },
+  {
+   "t": "U tuyến bã và hội chứng Muir–Torre (Sebaceous neoplasms and Muir–Torre syndrome)"
+  },
+  {
+   "t": "U ống tuyến mồ hôi và u lỗ tuyến mồ hôi (Syringoma and poroma)"
+  },
+  {
+   "t": "U cuộn, u trụ và hội chứng Brooke–Spiegler (Spiradenoma, cylindroma and Brooke–Spiegler)"
+  },
+  {
+   "t": "Ung thư biểu mô phần phụ vi nang (Microcystic adnexal carcinoma)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Hội chứng Cowden đặc trưng bởi tổn thương u phần phụ nào ở da và có nguy cơ ung thư nội tạng nào?",
+   "a": "Nhiều u bao ngoài chân lông (trichilemmomas) ở mặt, u nhú niêm mạc miệng; tăng nguy cơ ung thư vú, ung thư tuyến giáp và ung thư nội mạc tử cung."
+  },
+  {
+   "q": "Hội chứng Birt–Hogg–Dubé do đột biến ở gen nào và biểu hiện các bất thường lâm sàng gì?",
+   "a": "Đột biến gen FLCN (folliculin); biểu hiện nhiều u xơ nang lông ở mặt, kén khí phổi gây tràn khí màng phổi tự phát và ung thư biểu mô thận."
+  },
+  {
+   "q": "Hội chứng Brooke–Spiegler do đột biến ở gen nào và có biểu hiện phối hợp những u phần phụ nào?",
+   "a": "Đột biến gen CYLD di truyền trội; biểu hiện phối hợp nhiều u biểu mô lông (trichoepitheliomas), u trụ (cylindromas) và u cuộn (spiradenomas)."
+  },
+  {
+   "q": "Hội chứng Muir–Torre là một biến thể của hội chứng Lynch đặc trưng bởi các khối u nào và do đột biến ở gen nào?",
+   "a": "Đột biến ở các gen sửa chữa DNA ghép cặp sai (MSH2, MLH1, MSH6); đặc trưng bởi u tuyến bã phối hợp với ung thư nội tạng (đại trực tràng, tiết niệu)."
+  },
+  {
+   "q": "U mầm tóc (pilomatricoma) liên quan đến đột biến ở gen nào và có hình ảnh mô bệnh học đặc thù gì?",
+   "a": "Đột biến gen CTNNB1 (beta-catenin); mô học gồm tế bào mầm đáy ưa kiềm và các tế bào bóng ma (shadow cells) mất nhân ở trung tâm kèm lắng đọng calci."
+  },
+  {
+   "q": "Dấu hiệu lâm sàng đặc thù của u mầm tóc (pilomatricoma) khi thăm khám bằng tay trên bề mặt da là gì?",
+   "a": "Dấu hiệu dựng lều (tent sign): khi dùng ngón tay kéo căng da phủ bên trên, khối u gồ lên tạo nhiều góc cạnh phẳng gập khúc giống mái lều."
+  },
+  {
+   "q": "Đặc điểm lâm sàng kinh điển giúp nhận diện một u nang chân lông (trichofolliculoma) ở mặt là gì?",
+   "a": "Nốt sẩn đơn độc ở mặt có lỗ mở trung tâm và mọc ra một chùm sợi lông tơ mảnh màu trắng hoặc nhạt màu (bó lông tơ)."
+  },
+  {
+   "q": "Bớt tuyến bã Jadassohn thường tiến triển qua các giai đoạn nào và nguy cơ u thứ phát lành tính phổ biến nhất là gì?",
+   "a": "Từ mảng nhẵn sơ sinh dày lên sần sùi ở tuổi dậy thì; u thứ phát lành tính phổ biến nhất là u mầm tóc (trichoblastoma) và u nhú ống tuyến mồ hôi."
+  },
+  {
+   "q": "Sự khác biệt soi da quan trọng nhất giữa quá sản tuyến bã (sebaceous hyperplasia) và BCC thể nốt là gì?",
+   "a": "Quá sản tuyến bã có mạch máu bao quanh các thùy mỡ không vượt qua lỗ lõm rốn; BCC thể nốt có mạch máu phân nhánh hình cành cây cắt ngang trung tâm."
+  },
+  {
+   "q": "Hình ảnh mô bệnh học kinh điển của u ống tuyến mồ hôi (syringoma) là gì?",
+   "a": "Các ống dẫn nhỏ lót bởi hai lớp tế bào biểu mô có đuôi bào tương kéo dài tạo hình dáng đuôi nòng nọc nằm trong chất đệm xơ hóa đặc."
+  },
+  {
+   "q": "Khối u phần phụ nào thường biểu hiện dưới dạng nốt màu xanh đỏ ở thân mình kèm cảm giác đau nhức khi chạm vào?",
+   "a": "U cuộn tuyến mồ hôi (spiradenoma), thuộc nhóm các u da gây đau kinh điển cùng với u cơ trơn, u cuộn mạch và u thần kinh."
+  },
+  {
+   "q": "Cấu trúc vi thể đặc trưng của u trụ (cylindroma) trên tiêu bản nhuộm giáp mô học là gì?",
+   "a": "Các đảo tế bào đáy lồng ghép khít khao vào nhau dạng mảnh ghép hình (jigsaw puzzle), bao quanh bởi dải màng đáy dày ưa eosin bắt màu PAS."
+  },
+  {
+   "q": "Đặc điểm sinh học và mô bệnh học nguy hiểm của ung thư biểu mô phần phụ vi nang (MAC) là gì?",
+   "a": "Xâm lấn sâu vào mô mỡ và cơ, mô đệm xơ hóa dày đặc, có hai hướng biệt hóa (nang sừng và ống tuyến), và tỷ lệ xâm lấn quanh bao thần kinh rất cao."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh nhân có nhiều u xơ nang lông (fibrofolliculomas) ở mặt kèm tiền sử tràn khí màng phổi tự phát gợi ý đột biến ở gen nào sau đây?",
+   "o": [
+    "Gen FLCN (folliculin) trong hội chứng Birt–Hogg–Dubé",
+    "Gen PTEN phosphatase trong hội chứng Cowden đa hamartoma",
+    "Gen CYLD deubiquitinase trong hội chứng Brooke–Spiegler",
+    "Gen MSH2 sửa chữa ghép cặp sai trong hội chứng Muir–Torre"
+   ],
+   "a": 0,
+   "e": "Hội chứng Birt–Hogg–Dubé do đột biến dòng mầm ở gen FLCN (folliculin), đặc trưng bởi nhiều u xơ nang lông ở mặt, kén khí phổi gây tràn khí màng phổi tự phát, và tăng nguy cơ ung thư biểu mô tế bào thận."
+  },
+  {
+   "q": "Sự hiện diện của nhiều u bao ngoài chân lông (trichilemmomas) ở mặt kết hợp với u nhú niêm mạc miệng là dấu chỉ điểm của hội chứng nào?",
+   "o": [
+    "Hội chứng đa polyp túi mật có tính chất gia đình",
+    "Hội chứng Cowden (tăng nguy cơ ung thư vú và tuyến giáp)",
+    "Hội chứng Schöpf–Schulz–Passarge loạn sản ngoại bì",
+    "Hội chứng Gardner đa u xương hàm và nang thượng bì"
+   ],
+   "a": 1,
+   "e": "Nhiều trichilemmomas ở mặt và u nhú niêm mạc miệng là tiêu chuẩn chẩn đoán quan trọng của hội chứng Cowden (đột biến PTEN), có nguy cơ rất cao mắc ung thư vú, ung thư tuyến giáp và ung thư niêm mạc tử cung."
+  },
+  {
+   "q": "Một bệnh nhân xuất hiện khối u tuyến bã (sebaceous adenoma) ở da cần được tầm soát sàng lọc kỹ lưỡng bệnh lý ác tính nội tạng nào sau đây?",
+   "o": [
+    "U tế bào thần kinh đệm ít nhánh tại tiểu não",
+    "Ung thư biểu mô hắc tố ác tính tại võng mạc",
+    "Ung thư biểu mô đại trực tràng và ung thư niệu dục",
+    "Sarcoma xương ác tính ở các xương đầu mặt cổ"
+   ],
+   "a": 2,
+   "e": "U tuyến bã hoặc ung thư biểu mô tuyến bã là dấu ấn của hội chứng Muir–Torre (thể lâm sàng của hội chứng Lynch do đột biến MMR), liên quan chặt chẽ với ung thư đại trực tràng không polyp di truyền và ung thư niệu dục."
+  },
+  {
+   "q": "Hội chứng Brooke–Spiegler đặc trưng bởi sự xuất hiện phối hợp của các loại u phần phụ nào sau đây?",
+   "o": [
+    "Nhiều u mầm tóc kết hợp với đa u nang tuyến bã",
+    "Nhiều u ống tuyến mồ hôi và u mạch máu chùm",
+    "Nhiều u tuyến bã kết hợp với ung thư tế bào đáy",
+    "U biểu mô lông, u trụ da đầu và u cuộn mồ hôi"
+   ],
+   "a": 3,
+   "e": "Hội chứng Brooke–Spiegler (đột biến gen CYLD) đặc trưng bởi sự kết hợp của nhiều u biểu mô lông (trichoepitheliomas), u trụ (cylindromas, có thể phủ kín da đầu tạo u turban) và u cuộn (spiradenomas)."
+  },
+  {
+   "q": "Đặc điểm mô bệnh học kinh điển của u mầm tóc (pilomatricoma) bao gồm thành phần nào sau đây?",
+   "o": [
+    "Các tế bào bóng ma mất nhân ở trung tâm và tế bào mầm đáy",
+    "Các cấu trúc lốc xoáy tế bào gai trong lòng khối phát triển",
+    "Các dải tế bào vảy sừng hóa tạo cầu sừng biệt hóa rất cao",
+    "Khoảng co rút nhân tạo giữa bờ biểu mô và mô đệm xung quanh"
+   ],
+   "a": 0,
+   "e": "U mầm tóc (pilomatricoma) đặc trưng bởi hai quần thể tế bào: tế bào dạng mầm đáy ưa kiềm ở vùng chu vi và tế bào bóng ma (shadow cells hay ghost cells) mất nhân ở trung tâm, thường kèm thoái hóa calci hóa hoặc tạo xương."
+  },
+  {
+   "q": "Khối u thứ phát lành tính thường gặp nhất phát sinh trên nền một tổn thương bớt tuyến bã Jadassohn (nevus sebaceus) là gì?",
+   "o": [
+    "Ung thư biểu mô tế bào đáy thể thâm nhiễm",
+    "U mầm tóc (trichoblastoma) lành tính",
+    "Ung thư biểu mô tuyến bã kém biệt hóa",
+    "U xơ nang lông thể thoái triển dạng sẹo"
+   ],
+   "a": 1,
+   "e": "Nghiên cứu mô học hiện đại cho thấy u mầm tóc (trichoblastoma) là khối u thứ phát thường gặp nhất trên nền bớt tuyến bã Jadassohn, trước đây hay bị chẩn đoán nhầm là BCC. Nguy cơ ung thư ác tính thật sự rất thấp (<1%)."
+  },
+  {
+   "q": "Trên hình ảnh soi da (dermoscopy), đặc điểm mạch máu nào sau đây giúp phân biệt tổn thương quá sản tuyến bã với ung thư biểu mô tế bào đáy?",
+   "o": [
+    "Mạch máu dạng dấu chấm phân bố đều đặn toàn bộ bề mặt u",
+    "Mạch máu dạng kẹp tóc bao quanh bởi viền sừng dày cùi",
+    "Mạch máu phân nhánh quanh thùy nhưng không vượt qua rốn",
+    "Mạch máu hình cành cây sắc nét bắc ngang qua tâm khối u"
+   ],
+   "a": 2,
+   "e": "Trong quá sản tuyến bã, các mạch máu vành (crown vessels) bò xung quanh các thùy mỡ màu vàng nhạt nhưng không bao giờ cắt ngang qua rốn lõm trung tâm; trái lại BCC thể nốt có các mạch máu phân nhánh dạng cành cây cắt qua u."
+  },
+  {
+   "q": "Hình ảnh vi thể cho thấy các ống nhỏ lót bởi hai hàng biểu mô dẹt có đuôi tế bào kéo dài hình nòng nọc (tadpole appearance) là đặc trưng của u nào?",
+   "o": [
+    "U lỗ tuyến mồ hôi eccrine",
+    "U mầm tóc dạng nang nhỏ",
+    "U tuyến bã thể đặc",
+    "U ống tuyến mồ hôi (syringoma)"
+   ],
+   "a": 3,
+   "e": "U ống tuyến mồ hôi (syringoma) có hình ảnh mô học kinh điển gồm các ống tuyến nhỏ có lòng chứa chất vô định hình, thành lót hai lớp biểu mô với một đầu thon dài tạo hình dáng đuôi nòng nọc trong mô đệm xơ đặc."
+  },
+  {
+   "q": "Ung thư biểu mô phần phụ vi nang (microcystic adnexal carcinoma) có đặc điểm giải phẫu bệnh nào sau đây?",
+   "o": [
+    "Xâm lấn quanh bao sợi thần kinh và có hai hướng biệt hóa",
+    "Các tế bào u nhạt màu chứa đầy glycogen bắt màu PAS mạnh",
+    "Các dải biểu mô xếp thành hình chiếc khăn xếp trùm đầu",
+    "Tập hợp tế bào bóng ma hoại tử đông kèm vôi hóa bề mặt"
+   ],
+   "a": 0,
+   "e": "MAC là khối u ác tính xâm lấn tại chỗ sâu và rất nguy hiểm, có đặc điểm mô học nổi bật là xâm lấn quanh bao thần kinh (perineural invasion), mô đệm xơ cứng và biệt hóa hai dòng (nang sừng ở nông, ống tuyến ở sâu)."
+  },
+  {
+   "q": "Mô bệnh học của u trụ (cylindroma) được đặc trưng bởi cấu trúc sắp xếp tế bào nào sau đây?",
+   "o": [
+    "Các ống tuyến lớn phân nhánh lót bởi tế bào bài tiết decapitation",
+    "Các đảo tế bào lồng khít dạng mảnh ghép hình viền màng đáy dày",
+    "Các đám tế bào đa diện chứa nhiều không bào mỡ nhỏ ở bào tương",
+    "Các cấu trúc nhú biểu mô phân nhánh nằm trong khoang nang rộng"
+   ],
+   "a": 1,
+   "e": "U trụ (cylindroma) có cấu trúc vi thể kinh điển gồm các đảo tế bào biểu mô dạng đáy ghép chặt chẽ vào nhau như các mảnh ghép hình (jigsaw puzzle pattern), được bao quanh bởi dải màng đáy dày ưa eosin bắt màu PAS."
+  },
+  {
+   "q": "Một nốt đơn độc màu xanh hoặc hơi đỏ ở chi, sờ nắn thấy rất đau nhức, vi thể gồm hai quần thể tế bào biểu mô nhỏ ưa kiềm và tế bào lớn nhạt màu. Tổn thương này là gì?",
+   "o": [
+    "U nang chân lông mặt",
+    "U tuyến lông đa ổ",
+    "U cuộn mồ hôi (spiradenoma)",
+    "U xơ nang lông Birt–Hogg"
+   ],
+   "a": 2,
+   "e": "U cuộn tuyến mồ hôi (spiradenoma) thường biểu hiện dưới dạng sẩn hoặc nốt đơn độc màu xanh hoặc hồng tím, gây đau nhức tự nhiên hoặc khi chạm vào, vi thể gồm hai loại tế bào đáy nhỏ ở ngoại vi và tế bào biểu mô lớn nhạt màu ở trung tâm."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "111.1",
+   "img": "c111/111.1.jpg",
+   "kind": "lamsang",
+   "q": "Một sẩn màu da đơn độc ở mặt có một chùm sợi lông tơ nhỏ nhô ra từ một lỗ mở trung tâm như hình ảnh lâm sàng. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "U nang chân lông (trichofolliculoma)",
+    "Quá sản tuyến bã thể nốt đơn độc",
+    "Ung thư biểu mô tế bào đáy có sừng",
+    "U xơ nang lông có kèm viêm dày"
+   ],
+   "a": 0,
+   "e": "Hình ảnh lâm sàng cho thấy sẩn màu da ở mặt với các sợi lông tơ mảnh nhô ra từ lỗ mở trung tâm là dấu hiệu đặc trưng của u nang chân lông (trichofolliculoma). Quá sản tuyến bã có lỗ lõm trung tâm nhưng không có chùm lông tơ nhô ra; BCC thể nốt có bờ cuộn bóng ngọc trai và giãn mạch; u xơ nang lông là sẩn nhẵn mịn không có chùm lông.",
+   "cap": "Hình 111.1: U nang chân lông (Trichofolliculoma)",
+   "cap_en": "Trichofolliculoma. Wispy vellus hairs emerge from a skin-colored papule on the face."
+  },
+  {
+   "id": "111.5",
+   "img": "c111/111.5.jpg",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng cho thấy một mảng màu vàng cam không có tóc trên da đầu của một trẻ nhỏ. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Bớt sắc tố tế bào bẩm sinh",
+    "Bớt tuyến bã (nevus sebaceus)",
+    "U vàng sùi dạng sẩn mảng",
+    "Bệnh vảy phấn đỏ chân lông"
+   ],
+   "a": 1,
+   "e": "Bớt hắc tố bẩm sinh có màu nâu đen và thường có lông rậm; u vàng sùi hiếm gặp ở da đầu; vảy phấn đỏ chân lông có sẩn sừng nang lông và ban đỏ vảy sáp.",
+   "cap": "Hình 111.5: Bớt tuyến bã (Nevus sebaceus)",
+   "cap_en": "Nevus sebaceus. Characteristic yellowish, hairless plaque on the scalp."
+  },
+  {
+   "id": "111.14",
+   "img": "c111/111.14.jpg",
+   "kind": "lamsang",
+   "q": "Một khối nốt dưới da chắc, màu xanh đỏ ở vùng mặt của bệnh nhân trẻ tuổi, khi kéo căng da bộc lộ các diện phẳng gấp góc (dấu hiệu lều). Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "U máu trẻ em thể nốt sâu",
+    "U bao thần kinh thể lành tính",
+    "U mầm tóc (pilomatricoma)",
+    "Dị dạng tĩnh mạch nông mặt"
+   ],
+   "a": 2,
+   "e": "U máu trẻ em thường mềm và có giai đoạn tăng sinh sớm; u bao thần kinh mềm hơn và không đổi màu xanh đỏ đặc trưng; dị dạng tĩnh mạch có thể ép xẹp được.",
+   "cap": "Hình 111.14: U mầm tóc (Pilomatricoma)",
+   "cap_en": "Pilomatricoma. Characteristic bluish-red, firm subcutaneous nodule on the face."
+  },
+  {
+   "id": "111.20",
+   "img": "c111/111.20.jpg",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng cho thấy nhiều sẩn nhỏ màu hơi vàng có rốn lõm ở trung tâm phân bố trên trán của một người đàn ông lớn tuổi. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Bệnh da sẩn đen hai má",
+    "U mỡ vàng quanh hốc mắt",
+    "Mụn cóc phẳng lan tỏa trán",
+    "Quá sản tuyến bã (sebaceous)"
+   ],
+   "a": 3,
+   "e": "Hình ảnh nhiều sẩn nhỏ màu vàng nhạt có rốn lõm trung tâm trên trán là biểu hiện kinh điển của quá sản tuyến bã (sebaceous hyperplasia). Bệnh da sẩn đen có màu nâu đen; u mỡ vàng là mảng phẳng mềm màu vàng ở khóe mắt trong; mụn cóc phẳng có bề mặt phẳng màu da hoặc vàng nhạt không có rốn lõm.",
+   "cap": "Hình 111.20: Quá sản tuyến bã (Sebaceous hyperplasia)",
+   "cap_en": "Sebaceous hyperplasia. Multiple yellowish umbilicated papules on the forehead."
+  },
+  {
+   "id": "111.23",
+   "img": "c111/111.23.jpg",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng cho thấy nhiều sẩn nhỏ màu da đến vàng nhạt nằm đối xứng trên vùng mi mắt dưới của một phụ nữ. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "U ống tuyến mồ hôi (syringomas)",
+    "Hạt cơm phẳng mi dưới mí mắt",
+    "U vàng sẩn nhỏ quanh hốc mắt",
+    "Nang thượng bì nhỏ thể sẩn kê"
+   ],
+   "a": 0,
+   "e": "Hạt cơm phẳng thường có bề mặt nhẵn bóng đa giác; u vàng thường tạo mảng mềm; nang kê (milia) là các sẩn nhỏ màu trắng ngà chứa nhân sừng chắc.",
+   "cap": "Hình 111.23: U ống tuyến mồ hôi (Syringomas)",
+   "cap_en": "Syringomas. Multiple small, skin-colored to yellowish papules on the lower eyelids."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

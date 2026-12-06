@@ -1,0 +1,305 @@
+{
+ "ch": 118,
+ "section": 18,
+ "title_vi": "Bệnh tăng dưỡng bào",
+ "title_en": "Mastocytosis",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt được các thể lâm sàng của bệnh tăng dưỡng bào tại da (u dưỡng bào, mày đay sắc tố, bệnh lan tỏa, TMEP) và dấu hiệu Darier.",
+  "Trình bày được sự khác biệt về sinh bệnh học, tiên lượng và đột biến gen c-KIT giữa thể khởi phát ở trẻ em và người lớn.",
+  "Nêu được các tiêu chuẩn chẩn đoán bệnh tăng dưỡng bào toàn thân (SM) của WHO gồm tiêu chuẩn chính và 4 tiêu chuẩn phụ.",
+  "Nhận diện các chất trung gian hóa học của dưỡng bào (histamine, tryptase, prostaglandin D2) và các triệu chứng toàn thân tương ứng.",
+  "Trình bày được các nguyên tắc điều trị triệu chứng, các yếu tố kích hoạt cần tránh và tính kháng Imatinib của đột biến c-KIT D816V."
+ ],
+ "read": [
+  {
+   "t": "Dịch tễ học và sinh bệnh học của thụ thể c-KIT (Pathogenesis and KIT receptor)"
+  },
+  {
+   "t": "Các chất trung gian hóa học và triệu chứng toàn thân (Mast cell mediators)"
+  },
+  {
+   "t": "Mày đay sắc tố và u dưỡng bào ở trẻ em (Childhood-onset mastocytosis)"
+  },
+  {
+   "t": "Bệnh tăng dưỡng bào tại da lan tỏa (Diffuse cutaneous mastocytosis)"
+  },
+  {
+   "t": "Giãn mạch dạng dát phát ban dai dẳng (TMEP)"
+  },
+  {
+   "t": "Dấu hiệu lâm sàng Darier trong bệnh tăng dưỡng bào (Darier sign)"
+  },
+  {
+   "t": "Tiêu chuẩn chẩn đoán bệnh tăng dưỡng bào toàn thân của WHO (WHO criteria for SM)"
+  },
+  {
+   "t": "Mô bệnh học và các phương pháp nhuộm đặc biệt (Histopathology and special stains)"
+  },
+  {
+   "t": "Quản lý điều trị, các yếu tố khởi phát cần tránh và liệu pháp nhắm trúng đích (Treatment)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Dấu hiệu Darier trong bệnh tăng dưỡng bào được kích hoạt như thế nào và có biểu hiện gì?",
+   "a": "Khi dùng vật tù chà xát nhẹ lên bề mặt tổn thương da sẽ xuất hiện sẩn phù và quầng đỏ kèm ngứa ngáy sau vài phút do dưỡng bào phóng thích chất trung gian."
+  },
+  {
+   "q": "Bệnh tăng dưỡng bào khởi phát ở trẻ em có tiên lượng tự nhiên và diễn biến ra sao?",
+   "a": "Đa số chỉ khu trú tại da với tiên lượng rất tốt, khoảng 50-70% trường hợp sẽ tự thoái lui hoàn toàn khi người bệnh bước vào tuổi dậy thì."
+  },
+  {
+   "q": "Bệnh tăng dưỡng bào khởi phát ở người lớn thường mang đột biến gen đặc trưng nào?",
+   "a": "Hơn 80% trường hợp mang đột biến c-KIT D816V ở exon 17 của thụ thể tyrosine kinase KIT, thường kèm thâm nhiễm cơ quan toàn thân."
+  },
+  {
+   "q": "Tiêu chuẩn chính của WHO để chẩn đoán bệnh tăng dưỡng bào toàn thân (SM) là gì?",
+   "a": "Hiện diện các đám thâm nhiễm dưỡng bào dày đặc đa ổ chứa từ 15 dưỡng bào trở lên trên tiêu bản sinh thiết tủy xương hoặc cơ quan ngoài da."
+  },
+  {
+   "q": "Bốn tiêu chuẩn phụ của WHO dùng trong chẩn đoán bệnh tăng dưỡng bào toàn thân (SM) gồm những gì?",
+   "a": "Gồm: trên 25% dưỡng bào không điển hình, có đột biến c-KIT codon 816, dưỡng bào tủy xương biểu hiện CD2 hoặc CD25, và tryptase huyết thanh trên 20 ng/ml."
+  },
+  {
+   "q": "Quy tắc phối hợp tiêu chuẩn của WHO để xác lập chẩn đoán bệnh tăng dưỡng bào toàn thân (SM) là gì?",
+   "a": "Đòi hỏi phải thỏa mãn ít nhất một tiêu chuẩn chính kèm một tiêu chuẩn phụ, hoặc thỏa mãn từ ba tiêu chuẩn phụ trở lên khi không có tiêu chuẩn chính."
+  },
+  {
+   "q": "Chất trung gian hóa học nào của dưỡng bào chịu trách nhiệm chính gây đỏ bừng mặt và tụt huyết áp kịch phát?",
+   "a": "Histamine và prostaglandin D2 (PGD2), gây giãn mạch hệ thống mạnh mẽ kèm tăng tính thấm thành mạch và kích thích co thắt cơ trơn đường ruột."
+  },
+  {
+   "q": "Giãn mạch dạng dát phát ban dai dẳng (TMEP) có hình ảnh lâm sàng đặc trưng như thế nào?",
+   "a": "Các dát màu nâu đỏ chứa nhiều mạch máu giãn ngoằn ngoèo trên thân mình ở người lớn, thường ít ngứa và rất hiếm khi hình thành bọng nước."
+  },
+  {
+   "q": "Bệnh tăng dưỡng bào tại da lan tỏa (DCM) ở trẻ sơ sinh có biểu hiện lâm sàng như thế nào?",
+   "a": "Toàn bộ bề mặt da dày cộm màu vàng cam như vỏ cam hoặc da thuộc, rất dễ hình thành các bọng nước lớn xuất huyết khi va chạm nhẹ."
+  },
+  {
+   "q": "Các phương pháp nhuộm mô học đặc biệt nào được sử dụng để phát hiện hạt dưỡng bào ở trung bì?",
+   "a": "Nhuộm Giemsa hoặc Toluidine blue cho hạt dị sắc màu tím đỏ, và nhuộm Leder (chloroacetate esterase) làm nổi bật các hạt bào tương màu đỏ tươi."
+  },
+  {
+   "q": "Những nhóm thuốc và tác nhân phổ biến nào người bệnh tăng dưỡng bào bắt buộc phải tránh?",
+   "a": "Rượu, thay đổi nhiệt độ đột ngột, thuốc giảm đau NSAID, thuốc nhóm morphin/codein, thuốc cản quang có chứa iod và vết đốt của côn trùng màng cánh."
+  },
+  {
+   "q": "Tại sao thuốc ức chế tyrosine kinase Imatinib mesylate không có tác dụng trên bệnh nhân mang đột biến c-KIT D816V?",
+   "a": "Đột biến D816V làm thay đổi không gian vị trí gắn kinase của thụ thể KIT, khiến thuốc Imatinib bị cản trở lập thể và mất hoàn toàn hoạt tính ức chế."
+  },
+  {
+   "q": "Chỉ định quan trọng nhất của bút tiêm bắp tự động Epinephrine (EpiPen) ở bệnh nhân tăng dưỡng bào là gì?",
+   "a": "Trang bị sẵn cho bệnh nhân có tiền sử sốc phản vệ, cơn đỏ bừng kịch phát kèm tụt huyết áp hoặc có nguy cơ cao để cấp cứu tính mạng kịp thời."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khi thăm khám một trẻ nhỏ có nhiều dát sẩn màu nâu đỏ ở thân mình nghi do bệnh tăng dưỡng bào, thao tác lâm sàng đơn giản nào sau đây giúp khẳng định chẩn đoán?",
+   "o": [
+    "Dùng tăm bông chà xát nhẹ lên tổn thương tìm dấu Darier",
+    "Dùng kim vô trùng chọc kiểm tra dịch mụn nước",
+    "Soi tổn thương dưới nguồn ánh sáng đèn Wood",
+    "Bóp mạnh hai bên mép sẩn tìm dấu lúm đồng tiền"
+   ],
+   "a": 0,
+   "e": "Dấu hiệu Darier được kích hoạt bằng cách chà xát nhẹ lên tổn thương, gây phóng thích histamine từ dưỡng bào tạo thành sẩn phù và quầng ban đỏ ngứa trong vòng vài phút."
+  },
+  {
+   "q": "Đột biến gen hoạt hóa nào sau đây chiếm tỷ lệ trên 80% ở các bệnh nhân người lớn mắc bệnh tăng dưỡng bào toàn thân (SM)?",
+   "o": [
+    "Đột biến chuyển đoạn gen BCR-ABL",
+    "Đột biến điểm c-KIT D816V ở exon 17",
+    "Đột biến hoạt hóa gen BRAF V600E",
+    "Đột biến xóa đoạn nhiễm sắc thể 5q"
+   ],
+   "a": 1,
+   "e": "Hầu hết bệnh nhân người lớn mắc bệnh tăng dưỡng bào toàn thân mang đột biến c-KIT D816V ở vùng kinase catalytic domain (exon 17), dẫn đến thụ thể KIT tự hoạt hóa liên tục."
+  },
+  {
+   "q": "Theo tiêu chuẩn phân loại của Tổ chức Y tế Thế giới (WHO), tiêu chuẩn chính duy nhất để chẩn đoán bệnh tăng dưỡng bào toàn thân (SM) là gì?",
+   "o": [
+    "Nồng độ men tryptase huyết thanh lúc đói vượt quá 20 ng/ml",
+    "Đám thâm nhiễm từ 15 dưỡng bào trở lên ở tủy xương hoặc tạng",
+    "Tồn tại đột biến gen c-KIT codon 816 trong máu ngoại vi",
+    "Dưỡng bào biểu hiện kháng nguyên bất thường CD2 hoặc CD25"
+   ],
+   "a": 1,
+   "e": "Tiêu chuẩn chính của WHO là sự hiện diện của các đám thâm nhiễm dưỡng bào dày đặc đa ổ (>=15 dưỡng bào trong một đám) trên sinh thiết tủy xương hoặc cơ quan ngoài da khác."
+  },
+  {
+   "q": "Một bệnh nhân nghi ngờ mắc bệnh tăng dưỡng bào toàn thân nhưng sinh thiết tủy xương không thấy các ổ thâm nhiễm dày đặc >=15 tế bào. Bệnh nhân cần thỏa mãn tối thiểu bao nhiêu tiêu chuẩn phụ để xác lập chẩn đoán SM?",
+   "o": [
+    "Chỉ cần thỏa mãn đúng 1 tiêu chuẩn phụ",
+    "Cần thỏa mãn ít nhất 2 tiêu chuẩn phụ",
+    "Cần thỏa mãn tối thiểu 3 tiêu chuẩn phụ",
+    "Bắt buộc phải có đủ cả 4 tiêu chuẩn phụ"
+   ],
+   "a": 2,
+   "e": "Nếu không đạt tiêu chuẩn chính, tiêu chuẩn chẩn đoán bệnh tăng dưỡng bào toàn thân của WHO đòi hỏi bệnh nhân phải thỏa mãn tối thiểu 3 trong số 4 tiêu chuẩn phụ."
+  },
+  {
+   "q": "Chất trung gian hóa học nào được sản xuất mới từ màng lipid của dưỡng bào và là tác nhân chính gây ra các cơn đỏ bừng bốc hỏa kèm tụt huyết áp?",
+   "o": [
+    "Enzym tryptase hạt dưỡng bào",
+    "Chất kháng đông heparin nội sinh",
+    "Prostaglandin D2 (PGD2)",
+    "Yếu tố hoại tử u alpha (TNF-alpha)"
+   ],
+   "a": 2,
+   "e": "Prostaglandin D2 (PGD2) là chất trung gian lipid chính được tổng hợp và giải phóng bởi dưỡng bào hoạt hóa, gây giãn mạch ngoại vi dữ dội, tụt huyết áp và co thắt phế quản."
+  },
+  {
+   "q": "Thể bệnh tăng dưỡng bào tại da nào ở người lớn có tổn thương đặc trưng gồm các dát màu nâu đỏ với mạng lưới mao mạch giãn ngoằn ngoèo nổi bật?",
+   "o": [
+    "U dưỡng bào đơn độc ở da nguyên phát",
+    "Mày đay sắc tố thể sẩn mảng lan tỏa",
+    "Bệnh tăng dưỡng bào tại da lan tỏa mạn tính",
+    "Giãn mạch dạng dát phát ban dai dẳng (TMEP)"
+   ],
+   "a": 3,
+   "e": "TMEP (telangiectasia macularis eruptiva perstans) là thể hiếm gặp ở người lớn, biểu hiện bằng các dát nâu đỏ chứa nhiều mạch máu giãn trên thân mình, thường ít ngứa và hiếm có bóng nước."
+  },
+  {
+   "q": "Phương pháp nhuộm mô bệnh học đặc biệt nào sau đây giúp phát hiện hạt bào tương của dưỡng bào nhờ hiện tượng chuyển màu dị sắc (metachromasia)?",
+   "o": [
+    "Nhuộm Fontana-Masson sắc tố melanin",
+    "Nhuộm Alcian blue ở pH thấp",
+    "Nhuộm Von Kossa phát hiện calci",
+    "Nhuộm Giemsa hoặc xanh Toluidine"
+   ],
+   "a": 3,
+   "e": "Các hạt nội bào của dưỡng bào chứa heparin mang điện tích âm mạnh, khi nhuộm xanh Toluidine hoặc Giemsa sẽ làm biến đổi quang phổ hấp thụ tạo hiện tượng dị sắc màu tím hồng."
+  },
+  {
+   "q": "Thuốc giảm đau hạ sốt nào sau đây có nguy cơ cao kích hoạt phản ứng giải phóng bùng phát dưỡng bào và cần thận trọng tối đa ở bệnh nhân tăng dưỡng bào?",
+   "o": [
+    "Paracetamol ở liều điều trị",
+    "Kháng sinh nhóm beta-lactam thông thường",
+    "Corticosteroid đường bôi tại chỗ",
+    "Thuốc chống viêm phi steroid như Aspirin"
+   ],
+   "a": 3,
+   "e": "Aspirin và các thuốc NSAID ức chế COX-1 làm chuyển hướng chuyển hóa acid arachidonic sang con đường 5-lipoxygenase, làm tăng tạo leukotriene và kích hoạt bùng phát dưỡng bào."
+  },
+  {
+   "q": "Kháng nguyên bề mặt bất thường nào sau đây được xem là tiêu chuẩn phụ của WHO khi xuất hiện đồng thời trên dưỡng bào ở tủy xương?",
+   "o": [
+    "Kháng nguyên CD3 hoặc CD4 tế bào T",
+    "Kháng nguyên CD19 hoặc CD20 tế bào B",
+    "Kháng nguyên CD2 hoặc CD25 bất thường",
+    "Kháng nguyên CD34 tế bào đầu dòng tủy"
+   ],
+   "a": 2,
+   "e": "Dưỡng bào bình thường chỉ biểu hiện CD117 và CD68. Sự đồng biểu hiện bất thường của CD2 và/hoặc CD25 trên bề mặt dưỡng bào là một tiêu chuẩn phụ quan trọng để chẩn đoán SM."
+  },
+  {
+   "q": "Một bệnh nhân tăng dưỡng bào toàn thân có đột biến c-KIT D816V. Bác sĩ KHÔNG nên lựa chọn thuốc nào sau đây vì khối u đã đề kháng hoàn toàn?",
+   "o": [
+    "Thuốc ức chế tyrosine kinase Imatinib",
+    "Thuốc kháng histamin H1 kết hợp H2",
+    "Thuốc hóa trị Cladribine đường truyền",
+    "Thuốc ức chế đa kinase Midostaurin"
+   ],
+   "a": 0,
+   "e": "Đột biến D816V gây biến đổi cấu hình không gian tại vị trí gắn ATP của thụ thể KIT, làm Imatinib mất hoàn toàn khả năng ức chế; trong khi Midostaurin vẫn có hiệu quả."
+  },
+  {
+   "q": "Trẻ sơ sinh 2 tháng tuổi xuất hiện tình trạng da toàn thân dày cộm dạng da thuộc màu vàng cam, dễ nổi các bọng nước xuất huyết lớn khi tỳ đè nhẹ. Bệnh lý phù hợp nhất là gì?",
+   "o": [
+    "Bệnh vảy cá dạng bọng nước bẩm sinh",
+    "Bệnh tăng dưỡng bào tại da lan tỏa (DCM)",
+    "Hội chứng bong vảy da do tụ cầu (SSSS)",
+    "Ly biểu bì bọng nước bẩm sinh thể loạn dưỡng"
+   ],
+   "a": 1,
+   "e": "Bệnh tăng dưỡng bào tại da lan tỏa (diffuse cutaneous mastocytosis) đặc trưng bởi sự thâm nhiễm dưỡng bào lan tỏa khắp toàn bộ bề mặt da, da dày như da thuộc kèm hình thành bọng nước xuất huyết."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "118.5",
+   "img": "c118/118.5.jpg",
+   "kind": "chandoan",
+   "q": "Trẻ nhỏ có nhiều dát sẩn màu nâu đỏ phân bố rải rác đối xứng khắp thân mình như trong hình. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Mày đay sắc tố (urticaria pigmentosa)",
+    "Phát ban dạng sởi do virus cấp tính",
+    "U vàng phát ban do rối loạn mỡ máu",
+    "Bệnh vảy phấn hồng Gibert lan tỏa"
+   ],
+   "a": 0,
+   "e": "Hình 118.5 minh họa mày đay sắc tố (urticaria pigmentosa) ở trẻ em, là thể lâm sàng phổ biến nhất của bệnh tăng dưỡng bào tại da, biểu hiện bởi nhiều dát sẩn màu nâu đỏ có dấu Darier dương tính.",
+   "cap": "Hình 118.5: Mày đay sắc tố (urticaria pigmentosa) ở trẻ em.",
+   "cap_en": "Fig. 118.5 Urticaria pigmentosa in children. Both papular (A) and papulonodular (B) lesions are present."
+  },
+  {
+   "id": "118.6",
+   "img": "c118/118.6.jpg",
+   "kind": "chandoan",
+   "q": "Trẻ nhũ nhi có tổn thương da thâm nhiễm lan tỏa toàn thân dày cộm kèm các bọng nước trợt loét như trong hình. Bệnh lý tương ứng là gì?",
+   "o": [
+    "Bệnh viêm da cơ địa nặng toàn thân",
+    "Bệnh tăng dưỡng bào tại da lan tỏa (DCM)",
+    "Hội chứng sốc nhiễm độc do tụ cầu",
+    "Hội chứng Lyell hoại tử thượng bì"
+   ],
+   "a": 1,
+   "e": "Hình 118.6 thể hiện bệnh tăng dưỡng bào tại da lan tỏa (diffuse cutaneous mastocytosis) ở trẻ nhũ nhi, đặc trưng bởi da thâm nhiễm dày như vỏ cam kèm các bọng nước và phỏng nước trợt loét.",
+   "cap": "Hình 118.6: Bệnh tăng dưỡng bào tại da lan tỏa (diffuse cutaneous mastocytosis) ở trẻ nhũ nhi.",
+   "cap_en": "Fig. 118.6 Diffuse cutaneous mastocytosis in infants. A Diffuse infiltration with multiple bullae. B Characteristic peau d’orange appearance."
+  },
+  {
+   "id": "118.8",
+   "img": "c118/118.8.jpg",
+   "kind": "chandoan",
+   "q": "Người lớn xuất hiện nhiều dát màu nâu đỏ kèm mạng lưới mạch máu giãn ngoằn ngoèo rải rác trên thân mình. Chẩn đoán là gì?",
+   "o": [
+    "U máu dạng búi ở trung bì",
+    "Mày đay sắc tố kinh điển ở da",
+    "Giãn mạch dạng dát dai dẳng (TMEP)",
+    "Đỏ bừng hội chứng carcinoid da"
+   ],
+   "a": 2,
+   "e": "Hình 118.8 minh họa giãn mạch dạng dát phát ban dai dẳng (telangiectasia macularis eruptiva perstans - TMEP), một thể lâm sàng hiếm của bệnh tăng dưỡng bào ở người lớn với các mạch máu giãn trên nền dát nâu.",
+   "cap": "Hình 118.8: Giãn mạch dạng dát phát ban dai dẳng (Telangiectasia macularis eruptiva perstans).",
+   "cap_en": "Fig. 118.8 Telangiectasia macularis eruptiva perstans. Multiple lesions composed of telangiectasias are present."
+  },
+  {
+   "id": "118.9",
+   "img": "c118/118.9.jpg",
+   "kind": "dauhieu",
+   "q": "Hình ảnh tổn thương da nổi sẩn phù gồ lên kèm quầng đỏ sau khi dùng que đè chà xát nhẹ tương ứng với dấu hiệu lâm sàng nào?",
+   "o": [
+    "Dấu hiệu Nikolsky dương tính",
+    "Dấu hiệu Darier trong bệnh tăng dưỡng bào",
+    "Dấu hiệu lúm đồng tiền Fitzpatrick",
+    "Dấu hiệu bấm kính dương tính mạnh"
+   ],
+   "a": 1,
+   "e": "Hình 118.9 minh họa dấu hiệu Darier trong bệnh tăng dưỡng bào. Khi chà xát nhẹ lên bề mặt tổn thương chứa dưỡng bào, sự giải phóng tức thì các chất trung gian hóa học tạo nên sẩn phù mày đay tại chỗ.",
+   "cap": "Hình 118.9: Dấu hiệu Darier trong bệnh tăng dưỡng bào.",
+   "cap_en": "Fig. 118.9 Darier’s sign in mastocytosis. An urticarial wheal and flare response is seen after gentle rubbing of a macule."
+  },
+  {
+   "id": "118.13",
+   "img": "c118/118.13.jpg",
+   "kind": "gpb",
+   "q": "Tiêu bản nhuộm đặc biệt trung bì cho thấy các hạt nội bào của dưỡng bào bắt màu đỏ tươi với phương pháp Leder hoặc màu tím dị sắc với Giemsa. Mục đích chính là gì?",
+   "o": [
+    "Đánh giá các tế bào hắc tố ác tính xâm lấn",
+    "Phát hiện lắng đọng sợi collagen trung bì",
+    "Xác định các bó sợi thần kinh ngoại vi",
+    "Phát hiện thâm nhiễm hạt dưỡng bào trung bì"
+   ],
+   "a": 3,
+   "e": "Hình 118.13 thể hiện các phương pháp nhuộm mô hóa học đặc biệt (Leder với chloroacetate esterase nhuộm hạt màu đỏ; Giemsa nhuộm hạt màu tím dị sắc) để nhận diện dưỡng bào trong trung bì.",
+   "cap": "Hình 118.13: Các phương pháp nhuộm đặc biệt để phát hiện dưỡng bào ở trung bì.",
+   "cap_en": "Fig. 118.13 Special stains for dermal mast cells: Leder stain (red granules) and Giemsa stain (metachromatically purple granules)."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

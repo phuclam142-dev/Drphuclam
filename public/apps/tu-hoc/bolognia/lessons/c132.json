@@ -1,0 +1,249 @@
+{
+ "ch": 132,
+ "section": 19,
+ "title_vi": "Kem chống nắng",
+ "title_en": "Sunscreens",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Trình bày định nghĩa, công thức tính toán và ý nghĩa lâm sàng của chỉ số bảo vệ ánh nắng (SPF)",
+  "Phân tích tiêu chuẩn bước sóng tới hạn và các phương pháp xác định hệ số bảo vệ chống tia UVA",
+  "Phân biệt cơ chế tác dụng, phổ hấp thu và độ bền quang học giữa màng lọc vô cơ và màng lọc hữu cơ",
+  "Trình bày đặc tính quang học của avobenzone, oxybenzone, ecamsule và các hoạt chất ổn định quang",
+  "Đánh giá các biến chứng ngoại ý của kem chống nắng và tác động đối với nồng độ vitamin D trong máu"
+ ],
+ "read": [
+  {
+   "t": "Lịch sử và quy chế quản lý kem chống nắng (Sunscreen regulation and history)"
+  },
+  {
+   "t": "Xác định chỉ số SPF và khả năng bảo vệ tia UVB (Determination of SPF and UVB protection)"
+  },
+  {
+   "t": "Bảo vệ chống tia UVA và bước sóng tới hạn (UVA protection and critical wavelength)"
+  },
+  {
+   "t": "Độ bám dính và khả năng kháng nước (Substantivity and water resistance)"
+  },
+  {
+   "t": "Cơ chế tác dụng của các màng lọc vô cơ và hữu cơ (Mechanisms of inorganic and organic sunscreen agents)"
+  },
+  {
+   "t": "Hiệu quả lâm sàng và độ bền quang học (Sunscreen efficacy and photostability)"
+  },
+  {
+   "t": "Các phản ứng ngoại ý và viêm da tiếp xúc quang dị ứng (Adverse reactions and photoallergic contact dermatitis)"
+  },
+  {
+   "t": "Khuyến cáo sử dụng kem chống nắng trên lâm sàng (Sunscreen clinical recommendations)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Chỉ số bảo vệ ánh nắng (SPF - Sun Protection Factor) được định nghĩa và tính toán theo công thức nào?",
+   "a": "SPF là tỷ số giữa liều gây đỏ da tối thiểu trên da có thoa kem so với da không thoa: SPF = MED (có kem) / MED (không kem), và chủ yếu phản ánh khả năng bảo vệ chống tia UVB."
+  },
+  {
+   "q": "Định lượng kem chống nắng tiêu chuẩn trong thử nghiệm SPF là bao nhiêu và thực tế người dùng bôi lượng bao nhiêu?",
+   "a": "Liều thử nghiệm chuẩn là 2 mg/cm2 da; tuy nhiên người tiêu dùng thực tế chỉ bôi khoảng 0,5–1,0 mg/cm2 (bằng 1/4 đến 1/2 liều chuẩn), làm giảm đáng kể mức bảo vệ thực tế nhận được."
+  },
+  {
+   "q": "Tỷ lệ phần trăm bức xạ UVB gây đỏ da bị ngăn chặn bởi các loại kem có chỉ số SPF 15, SPF 30 và SPF 50 là bao nhiêu?",
+   "a": "SPF 15 ngăn chặn khoảng 93,3% bức xạ UVB; SPF 30 ngăn được 96,7%; và SPF 50 ngăn được 98% bức xạ UVB (tính theo công thức phần trăm ngăn chặn = 1 - 1/SPF)."
+  },
+  {
+   "q": "Tiêu chuẩn phổ rộng (broad spectrum) theo quy định của FDA năm 2011 yêu cầu bước sóng tới hạn phải đạt mức nào?",
+   "a": "Bước sóng tới hạn (bước sóng mà tại đó diện tích tích phân của phổ hấp thu đạt 90% tổng độ hấp thu từ 290–400 nm) phải đạt giá trị từ 370 nm trở lên."
+  },
+  {
+   "q": "Khái niệm kháng nước (water resistant) trên nhãn kem chống nắng được kiểm định theo quy trình ngâm nước như thế nào?",
+   "a": "Water resistant 40 duy trì chỉ số SPF sau 40 phút ngâm nước (2 lần ngâm 20 phút), và Water resistant 80 duy trì sau 80 phút (4 lần ngâm 20 phút); các từ như waterproof hay sunblock bị cấm."
+  },
+  {
+   "q": "Cơ chế bảo vệ quang học thực sự của các hạt màng lọc vô cơ vi hạt hóa như titan dioxit và kẽm oxit là gì?",
+   "a": "Khi được nghiền mịn thành kích thước vi hạt hoặc hạt nano, cơ chế bảo vệ chủ yếu (>90%) là hấp thu năng lượng photon tia cực tím, chỉ tán xạ một phần nhỏ ánh sáng nhìn thấy."
+  },
+  {
+   "q": "Kẽm oxit (zinc oxide) và titan dioxit (titanium dioxide) khác nhau như thế nào về phổ hấp thu tia cực tím?",
+   "a": "Kẽm oxit bảo vệ phổ rộng liên tục từ UVB qua UVA2 đến tận UVA1 (tới 370–380 nm); titan dioxit bảo vệ rất tốt UVB và UVA2 nhưng hiệu quả bảo vệ UVA1 bước sóng dài (>350 nm) kém hơn."
+  },
+  {
+   "q": "Nhược điểm lớn nhất về mặt hóa lý của hoạt chất chống UVA avobenzone (Parsol 1789) là gì và được khắc phục ra sao?",
+   "a": "Avobenzone rất kém bền quang học, có thể mất 50–90% hoạt tính sau 1 giờ phơi nắng; được khắc phục bằng cách phối hợp chất ổn định quang như octocrylene hoặc bemotrizinol."
+  },
+  {
+   "q": "Hoạt chất màng lọc hóa học hữu cơ nào là nguyên nhân phổ biến nhất gây viêm da tiếp xúc quang dị ứng hiện nay?",
+   "a": "Oxybenzone (benzophenone-3), tiếp theo là avobenzone, padimate O và octocrylene; trong quá khứ PABA là thủ phạm hàng đầu nhưng hiện nay rất ít được sử dụng."
+  },
+  {
+   "q": "Ecamsule (Mexoryl SX) thuộc nhóm màng lọc nào và có những ưu điểm dược học nổi bật gì?",
+   "a": "Ecamsule là màng lọc hữu cơ tan trong nước bảo vệ chọn lọc vùng tia UVA2 (đỉnh hấp thu 345 nm), có tính bền vững quang học rất cao và không bị suy thoái dưới ánh sáng."
+  },
+  {
+   "q": "Phương pháp đo lường PPD (Persistent Pigment Darkening) được sử dụng để xác định thông số bảo vệ nào?",
+   "a": "PPD là phương pháp in vivo đo lường mức độ sạm da bền vững (2 đến 24 giờ sau khi chiếu tia UVA) để tính hệ số bảo vệ chống tia cực tím UVA (UVA-PF)."
+  },
+  {
+   "q": "Việc bôi kem chống nắng đều đặn hàng ngày có dẫn đến tình trạng thiếu hụt vitamin D trên thực tế lâm sàng không?",
+   "a": "Mặc dù trên lý thuyết kem chống nắng ức chế tạo vitamin D3 ở da, nhưng các nghiên cứu thực nghiệm lâm sàng cho thấy việc dùng kem hàng ngày không gây thiếu hụt vitamin D trong máu."
+  },
+  {
+   "q": "Đối với trẻ nhỏ dưới 6 tháng tuổi, khuyến cáo bảo vệ chống nắng an toàn và tối ưu nhất là gì?",
+   "a": "Tránh phơi nắng trực tiếp vào buổi trưa, sử dụng quần áo dài tay che chắn, đội mũ rộng vành và che bóng râm; hạn chế bôi kem chống nắng hóa học do nguy cơ hấp thu qua da."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Theo định nghĩa chuẩn, chỉ số bảo vệ ánh nắng (SPF) phản ánh khả năng bảo vệ của kem chống nắng chủ yếu chống lại dải bức xạ nào sau đây?",
+   "o": [
+    "Bức xạ cực tím dải sóng B (UVB, bước sóng 290–320 nm)",
+    "Bức xạ cực tím dải sóng A1 (UVA1, bước sóng 340–400 nm)",
+    "Bức xạ cực tím dải sóng C (UVC, bước sóng 200–290 nm)",
+    "Bức xạ ánh sáng nhìn thấy được (Visible light, 400–700 nm)"
+   ],
+   "a": 0,
+   "e": "SPF đo lường tỷ số MED (liều gây đỏ da tối thiểu) trên da được bảo vệ so với không bảo vệ. Vì ban đỏ do ánh sáng mặt trời gây ra chủ yếu bởi bức xạ UVB (290–320 nm), nên SPF phản ánh chủ yếu khả năng chống UVB."
+  },
+  {
+   "q": "Liều lượng bôi kem chống nắng chuẩn được Tổ chức FDA và quốc tế quy định trong các thử nghiệm xác định chỉ số SPF là bao nhiêu?",
+   "o": [
+    "0,5 mg kem trên mỗi cm2 diện tích bề mặt da thử nghiệm",
+    "2,0 mg kem trên mỗi cm2 diện tích bề mặt da thử nghiệm",
+    "4,0 mg kem trên mỗi cm2 diện tích bề mặt da thử nghiệm",
+    "5,0 mg kem trên mỗi cm2 diện tích bề mặt da thử nghiệm"
+   ],
+   "a": 1,
+   "e": "Quy chuẩn quốc tế và FDA xác định SPF bằng cách thoa sản phẩm với liều 2 mg/cm2 (hoặc 2 microL/cm2). Người tiêu dùng thực tế thường chỉ bôi 0,5–1,0 mg/cm2, khiến mức bảo vệ đạt được thấp hơn nhiều so với ghi nhãn."
+  },
+  {
+   "q": "Để được dán nhãn 'Phổ rộng' (Broad Spectrum) theo quy định của FDA năm 2011, sản phẩm kem chống nắng bắt buộc phải đáp ứng tiêu chí thử nghiệm nào?",
+   "o": [
+    "Có chỉ số chống nắng SPF tối thiểu từ 50 trở lên khi thử in vivo",
+    "Chứa cả hai thành phần khoáng chất vi hạt titan và kẽm oxit",
+    "Đạt giá trị bước sóng tới hạn (critical wavelength) từ 370 nm trở lên",
+    "Không suy giảm độ hấp thu quá 5% sau 120 phút chiếu đèn mô phỏng"
+   ],
+   "a": 2,
+   "e": "FDA quy định thử nghiệm in vitro phổ rộng: sản phẩm phải có bước sóng tới hạn (critical wavelength) đạt từ 370 nm trở lên, bảo đảm độ che phủ quang phổ kéo dài sang vùng UVA bước sóng dài."
+  },
+  {
+   "q": "Thuật ngữ dán nhãn nào sau đây về khả năng chống nước đã bị FDA NGHIÊM CẤM sử dụng trên bao bì vì gây hiểu lầm cho người tiêu dùng?",
+   "o": [
+    "Kháng nước trong 40 phút (Water resistant 40 minutes)",
+    "Kháng nước trong 80 phút (Water resistant 80 minutes)",
+    "Rất kháng nước (Very water resistant theo chuẩn cũ)",
+    "Chống nước tuyệt đối không trôi (Waterproof/Sunblock)"
+   ],
+   "a": 3,
+   "e": "FDA cấm hoàn toàn các tuyên bố sai lệch hoặc phóng đại như 'waterproof' (chống thấm nước), 'sweatproof' (chống mồ hôi) hoặc 'sunblock' (chắn nắng hoàn toàn), vì không có sản phẩm nào ngăn chặn được 100% tia bức xạ hay không bị trôi."
+  },
+  {
+   "q": "Màng lọc hữu cơ nào sau đây là màng lọc bảo vệ bước sóng dài UVA1 (đạt đỉnh khoảng 357–360 nm) được phê duyệt phổ biến tại Hoa Kỳ nhưng lại rất kém bền quang học?",
+   "o": [
+    "Avobenzone (butyl methoxydibenzoylmethane)",
+    "Octinoxate (ethylhexyl methoxycinnamate)",
+    "Padimate O (octyl dimethyl PABA)",
+    "Ensulizole (phenylbenzimidazole sulfonic acid)"
+   ],
+   "a": 0,
+   "e": "Avobenzone (Parsol 1789) là màng lọc UVA1 hữu cơ chính tại Mỹ, hấp thu tốt tới 400 nm nhưng rất kém bền dưới nắng (mất tới 50–90% hoạt tính sau 1 giờ), cần phối hợp với chất ổn định quang như octocrylene."
+  },
+  {
+   "q": "Màng lọc chống nắng hữu cơ nào sau đây hiện là nguyên nhân thường gặp nhất gây viêm da tiếp xúc dị ứng ánh sáng (photoallergic contact dermatitis)?",
+   "o": [
+    "Octisalate trong các công thức chống nắng dạng xịt",
+    "Oxybenzone (benzophenone-3) trong kem bôi phổ rộng",
+    "Titanium dioxide dạng nano vi hạt trong sữa chống nắng",
+    "Mexoryl SX dạng nhũ tương trong gel chống nắng nước"
+   ],
+   "a": 1,
+   "e": "Oxybenzone (benzophenone-3) là tác nhân hàng đầu gây viêm da tiếp xúc dị ứng và viêm da tiếp xúc quang dị ứng trong các màng lọc hóa học hiện đại; chẩn đoán xác định dựa vào nghiệm pháp dán đèn chiếu (photopatch test)."
+  },
+  {
+   "q": "Màng lọc vô cơ kẽm oxit (ZnO) có ưu điểm vượt trội hơn so với titan dioxit (TiO2) ở đặc điểm quang học nào sau đây?",
+   "o": [
+    "Khả năng tán xạ ánh sáng nhìn thấy mạnh hơn tạo độ che phủ dày",
+    "Độ tan trong dầu khoáng cao hơn giúp dễ dàng bào chế dạng gel",
+    "Khả năng bảo vệ dải sóng dài UVA1 rộng hơn và đồng đều hơn",
+    "Khả năng hấp thu năng lượng dải sóng ngắn UVC hoàn toàn tuyệt đối"
+   ],
+   "a": 2,
+   "e": "Kẽm oxit (ZnO) có đường cong hấp thu phẳng và trải rộng liên tục từ UVB qua UVA2 và UVA1 (lên tới 380 nm), trong khi titan dioxit (TiO2) giảm hiệu quả nhanh chóng ở các bước sóng UVA1 trên 350 nm."
+  },
+  {
+   "q": "Một loại kem chống nắng có chỉ số SPF 30 được thoa đúng tiêu chuẩn 2 mg/cm2. Về mặt lý thuyết, lượng bức xạ UVB gây đỏ da truyền qua da là bao nhiêu phần trăm?",
+   "o": [
+    "Khoảng 1,0% tổng lượng bức xạ UVB chiếu tới bề mặt da",
+    "Khoảng 6,7% tổng lượng bức xạ UVB chiếu tới bề mặt da",
+    "Khoảng 10,0% tổng lượng bức xạ UVB chiếu tới bề mặt da",
+    "Khoảng 3,3% tổng lượng bức xạ UVB chiếu tới bề mặt da"
+   ],
+   "a": 3,
+   "e": "Tỷ lệ bức xạ truyền qua được tính bằng 1/SPF. Với SPF 30, tỷ lệ truyền qua là 1/30 = 3,33% (tức là ngăn chặn được 96,67% bức xạ UVB gây đỏ da). Với SPF 15 truyền qua 6,7%, SPF 50 truyền qua 2%."
+  },
+  {
+   "q": "Phương pháp PPD (Persistent Pigment Darkening) được tiến hành trên cơ thể sống (in vivo) nhằm định lượng thông số bảo vệ nào của kem chống nắng?",
+   "o": [
+    "Hệ số bảo vệ chống tia cực tím UVA (UVA protection factor)",
+    "Khả năng chống oxy hóa bề mặt da chống lại gốc tự do nội sinh",
+    "Thời gian duy trì độ ẩm của lớp sừng dưới nguồn nhiệt bức xạ",
+    "Khả năng kháng rửa trôi của lớp màng gel trong nước mặn biển"
+   ],
+   "a": 0,
+   "e": "Phương pháp PPD đo lường phản ứng sạm da bền vững (xảy ra 2 đến 24 giờ sau chiếu tia UVA), từ đó xác định tỷ số giữa liều UVA tối thiểu gây sạm da có bảo vệ so với không bảo vệ (UVA-PF)."
+  },
+  {
+   "q": "Ecamsule (Mexoryl SX) là một hoạt chất màng lọc chống nắng sở hữu đặc tính nổi trội nào sau đây?",
+   "o": [
+    "Chất tan trong dầu, hấp thu chọn lọc UVB và dễ bị quang thoái hóa",
+    "Chất tan trong nước, hấp thu chủ yếu UVA2 và có độ bền quang rất cao",
+    "Chất dạng bột vô cơ không tan, phản xạ toàn bộ quang phổ ánh sáng",
+    "Chất bay hơi tự nhiên, kích thích tổng hợp sắc tố melanin bảo vệ da"
+   ],
+   "a": 1,
+   "e": "Ecamsule (Mexoryl SX, acid terephthalylidene dicamphor sulfonic) là màng lọc hữu cơ tan trong nước có đỉnh hấp thu ở 345 nm (UVA2), đặc biệt rất bền vững quang học và không bị suy giảm hoạt tính khi chiếu xạ."
+  },
+  {
+   "q": "Phản ứng khó chịu thường gặp nhất được bệnh nhân báo cáo khi sử dụng các loại kem chống nắng hóa học là gì?",
+   "o": [
+    "Cảm giác ngứa ngáy và nổi mề đay do giải phóng histamine tức thì",
+    "Bùng phát các mụn nước chốc lở do bít tắc lỗ chân lông bề mặt",
+    "Cảm giác châm chích nóng rát chủ quan quanh vùng mi mắt mà không có sẩn đỏ",
+    "Hội chứng đỏ da toàn thân kèm theo sốt cao và sưng hạch ngoại vi"
+   ],
+   "a": 2,
+   "e": "Kích ứng chủ quan (subjective irritation) với cảm giác châm chích, cay mắt và nóng rát quanh vùng mi mắt mà không có tổn thương thực thể nhìn thấy là phàn nàn phổ biến nhất của người dùng kem chống nắng hóa học."
+  },
+  {
+   "q": "Khuyến cáo y khoa phù hợp nhất về bảo vệ chống nắng cho trẻ sơ sinh và nhũ nhi dưới 6 tháng tuổi là gì?",
+   "o": [
+    "Thoa kem chống nắng hữu cơ chỉ số SPF 50 toàn thân mỗi 2 giờ",
+    "Cho trẻ tắm nắng buổi trưa 15 phút để kích hoạt sản sinh vitamin D",
+    "Chỉ dùng kem chống nắng dạng xịt phun sương chứa avobenzone đơn thuần",
+    "Sử dụng biện pháp che chắn cơ học, quần áo, mũ và ở trong bóng râm"
+   ],
+   "a": 3,
+   "e": "Viện Hàn lâm Nhi khoa Hoa Kỳ (AAP) khuyến cáo giữ trẻ dưới 6 tháng tuổi tránh tiếp xúc trực tiếp với ánh nắng mặt trời, ưu tiên dùng quần áo dài, mũ rộng vành và bóng râm; hạn chế bôi kem hóa học do tỷ lệ diện tích da/cân nặng lớn dễ hấp thu."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "132.4",
+   "img": "c132/132.4.jpg",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng cho thấy hiện tượng nào sau đây trên làn da vùng lưng sau khi phơi nhiễm với ánh nắng mặt trời?",
+   "o": [
+    "Vùng da được bảo vệ không bị cháy nắng do bôi kem chống nắng",
+    "Bệnh lý giảm sắc tố sau viêm do nhiễm nấm men Malassezia",
+    "Bạch biến khu trú khởi phát sau chấn thương hiện tượng Koebner",
+    "Dát mất sắc tố bẩm sinh do đột biến gen c-kit dạng piebaldism"
+   ],
+   "a": 0,
+   "e": "Hình 132.4 minh họa hiện tượng da không bị đỏ cháy nắng (sunburn) ở vùng được thoa kem chống nắng bảo vệ, với đường viền xung quanh tương ứng với dấu ngón tay khi bôi kem lên da.",
+   "cap": "Hình 132.4: Không bị cháy nắng ở những vùng bôi kem chống nắng (Lack of sunburn in areas of sunscreen application)",
+   "cap_en": "Lack of sunburn in areas of sunscreen application. Peripheral edge represents outline of fingers."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

@@ -1,0 +1,309 @@
+{
+ "ch": 57,
+ "section": 9,
+ "title_vi": "Bệnh vảy cá, đỏ da dày sừng và các rối loạn liên quan",
+ "title_en": "Ichthyoses, Erythrokeratodermas and Related Disorders",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt các thể bệnh vảy cá di truyền đơn thuần phổ biến (vảy cá thông thường, vảy cá liên kết X, vảy cá ly gai thượng bì, vảy cá lá màng) dựa trên kiểu di truyền, vị trí thương tổn và mô bệnh học",
+  "Nhận biết các biểu hiện ngoài da quan trọng cần tầm soát ở bệnh vảy cá liên kết X (tinh hoàn ẩn, đục giác mạc) và vảy cá ly gai thượng bì (đột biến KRT1 so với KRT10)",
+  "Hiểu nguyên tắc đánh giá lâm sàng và chăm sóc hồi sức cấp cứu sơ sinh cho trẻ bọc màng collodion và trẻ mắc thể vảy cá Harlequin",
+  "Chẩn đoán các hội chứng vảy cá có triệu chứng ngoài da (hội chứng Netherton, Sjögren–Larsson, Chanarin–Dorfman, Refsum, KID) dựa trên các dấu hiệu sinh học và thần kinh giác quan đặc hiệu",
+  "Phân biệt các rối loạn đỏ da dày sừng (EKV, PSEK) và các hội chứng liên kết NST X trội (hội chứng CHILD, Conradi–Hünermann–Happle)"
+ ],
+ "read": [
+  {
+   "t": "Tổng quan và phân loại bệnh vảy cá (Overview and classification of ichthyoses)"
+  },
+  {
+   "t": "Bệnh vảy cá thông thường (Ichthyosis vulgaris)"
+  },
+  {
+   "t": "Thiếu hụt steroid sulfatase / Vảy cá liên kết X (Steroid sulfatase deficiency / X-linked ichthyosis)"
+  },
+  {
+   "t": "Bệnh vảy cá ly gai thượng bì và ly gai nông (Epidermolytic and superficial epidermolytic ichthyosis)"
+  },
+  {
+   "t": "Bệnh vảy cá bẩm sinh lặn: Trẻ collodion, thể lá màng và Harlequin (ARCI: Collodion baby, lamellar and Harlequin ichthyosis)"
+  },
+  {
+   "t": "Hội chứng Netherton và các bất thường thân tóc (Netherton syndrome and hair shaft defects)"
+  },
+  {
+   "t": "Các hội chứng vảy cá kèm rối loạn chuyển hóa lipid và thần kinh (Sjögren–Larsson, Chanarin–Dorfman, Refsum)"
+  },
+  {
+   "t": "Các bệnh đỏ da dày sừng: EKV, PSEK và hội chứng KID (Erythrokeratodermas: EKV, PSEK and KID syndrome)"
+  },
+  {
+   "t": "Các hội chứng vảy cá liên kết NST X trội: CHILD và Conradi–Hünermann (X-linked dominant ichthyosiform syndromes)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Bệnh vảy cá thông thường (ichthyosis vulgaris) do đột biến gen nào và có đặc điểm phân bố tổn thương ra sao?",
+   "a": "Bệnh do đột biến gen FLG (filaggrin) di truyền bán trội (semidominant). Tổn thương xuất hiện sau tháng thứ 2 sau sinh, gồm các vảy nhỏ mịn màu trắng xám ưu thế mặt duỗi cẳng chân, cẳng tay và lưng, kinh điển là chừa hoàn toàn các nếp gấp lớn (khuỷu, khoeo, bẹn, nách) và mặt; thường kèm tăng đường chỉ lòng bàn tay chân và dày sừng nang lông."
+  },
+  {
+   "q": "Đặc điểm mô bệnh học đặc trưng nhất của bệnh vảy cá thông thường là gì?",
+   "a": "Mô bệnh học cho thấy hiện tượng tăng sừng thoái biến dạng dẹt nhưng điểm mấu chốt để phân biệt là lớp hạt (stratum granulosum) bị tiêu biến hoặc chỉ còn lại một lớp tế bào không liên tục với các hạt keratohyalin nhỏ và biến dạng, phản ánh sự thiếu hụt đại phân tử profilaggrin."
+  },
+  {
+   "q": "Bệnh vảy cá liên kết NST X (X-linked ichthyosis) do thiếu hụt enzyme nào và có đặc điểm vảy da gì?",
+   "a": "Bệnh di truyền lặn liên kết NST X do thiếu hụt enzyme steroid sulfatase (STS trên nhánh Xp22.3). Vảy da to, dày, dính chặt, màu nâu sẫm hoặc xám bẩn, phân bố ưu thế ở hai bên cổ (dấu hiệu 'dirty neck') và mặt duỗi chi, thân mình, nhưng chừa lòng bàn tay bàn chân và tương đối chừa nếp gấp so với thể lá màng."
+  },
+  {
+   "q": "Những biểu hiện ngoài da nào cần tầm soát ở bệnh nhân nam mắc bệnh vảy cá liên kết X?",
+   "a": "Cần tầm soát tật tinh hoàn ẩn (cryptorchidism, gặp ở 20% bệnh nhân nam, làm tăng nguy cơ ung thư tinh hoàn); khám sinh hiển vi mắt phát hiện các đám đục giác mạc sâu hình dấu phẩy (ở 50% bệnh nhân nam trưởng thành, không giảm thị lực); ngoài ra mẹ của bệnh nhân thường có tiền sử chuyển dạ kéo dài do thiếu estriol nhau thai."
+  },
+  {
+   "q": "Sự khác biệt lâm sàng cơ bản giữa đột biến KRT1 và KRT10 trong bệnh vảy cá ly gai thượng bì là gì?",
+   "a": "Cả hai đều gây bệnh vảy cá ly gai thượng bì (epidermolytic ichthyosis) với bọng nước sơ sinh và dày sừng xù xì dạng gờ vân sóng ở nếp gấp. Tuy nhiên, đột biến gen KRT1 luôn đi kèm với dày sừng lòng bàn tay bàn chân nghiêm trọng (do KRT1 bắt cặp KRT9 ở da dày), trong khi đột biến gen KRT10 hoàn toàn chừa da lòng bàn tay và lòng bàn chân."
+  },
+  {
+   "q": "Hiện tượng bong tróc 'Mauserung' đặc trưng cho thể bệnh vảy cá nào và do gen nào gây ra?",
+   "a": "Hiện tượng 'Mauserung' (bong lột da từng mảng để lộ vùng da bình thường ở trung tâm viền quanh bởi bờ dày sừng bong vảy) là dấu hiệu kinh điển của bệnh vảy cá ly gai thượng bì nông (superficial epidermolytic ichthyosis / thể Siemens), gây ra do đột biến ở gen keratin KRT2 (trước đây gọi là KRT2e)."
+  },
+  {
+   "q": "Trẻ bọc màng collodion (collodion baby) cần được chăm sóc cấp cứu sơ sinh như thế nào để phòng ngừa tử vong?",
+   "a": "Trẻ cần được chăm sóc tại phòng chăm sóc tích cực sơ sinh (NICU) trong lồng ấp có độ ẩm cao (80-90%), theo dõi sát điện giải và thể dịch để phòng mất nước tăng natri máu và hạ thân nhiệt; thoa chất dưỡng ẩm làm mềm da nhẹ nhàng (như petrolatum mỡ), tuyệt đối tránh dùng các thuốc bôi chứa acid salicylic hoặc retinoid vì nguy cơ ngộ độc toàn thân do hấp thu qua da."
+  },
+  {
+   "q": "Bệnh vảy cá Harlequin (Harlequin ichthyosis) có đặc điểm lâm sàng và đột biến gen chủ đạo nào?",
+   "a": "Bệnh do đột biến mất chức năng nghiêm trọng ở gen vận chuyển lipid ABCA12 di truyền lặn trên NST thường. Trẻ sơ sinh được bao bọc bởi các khối mảng sừng dày xơ cứng như mai rùa hình thoi/đa giác ngăn cách bởi các vết nứt sâu rớm máu, kèm lộn mi mắt và lộn môi dữ dội, vành tai teo ép và suy hô hấp cấp do hạn chế lồng ngực."
+  },
+  {
+   "q": "Tam chứng kinh điển của hội chứng Netherton là gì và khiếm khuyết phân tử nào gây bệnh?",
+   "a": "Hội chứng Netherton di truyền lặn do đột biến gen SPINK5 mã hóa chất ức chế protease LEKTI. Tam chứng kinh điển bao gồm: (1) Bệnh vảy cá bẩm sinh (đỏ da toàn thân sau đó chuyển sang vảy cá hình cung vằn vèo ichthyosis linearis circumflexa có bờ vảy kép); (2) Bất thường thân tóc (tóc hình đốt tre trichorrhexis invaginata); và (3) Cơ địa dị ứng nặng (viêm da cơ địa, tăng nồng độ IgE huyết thanh rất cao)."
+  },
+  {
+   "q": "Dấu hiệu tổn thương thân tóc đặc hiệu trong hội chứng Netherton có tên là gì và hình ảnh soi kính ra sao?",
+   "a": "Dấu hiệu đặc hiệu duy nhất là tóc hình đốt tre (trichorrhexis invaginata hay bamboo hair). Dưới kính hiển vi quang học, đoạn thân tóc ở xa lộn ngược và lồng vào trong đoạn phình chén của thân tóc ở gần tạo hình ảnh ổ khớp - chỏm cầu (ball-and-socket defect), làm thân tóc giòn gãy ngắn sát da đầu."
+  },
+  {
+   "q": "Hội chứng Sjögren–Larsson biểu hiện tam chứng nào và do khiếm khuyết enzyme gì?",
+   "a": "Hội chứng Sjögren–Larsson di truyền lặn trên NST thường do đột biến gen ALDH3A2 gây thiếu hụt enzyme fatty aldehyde dehydrogenase (FALDH). Tam chứng kinh điển gồm: (1) Bệnh vảy cá màu nâu vàng ở cổ, thân và nếp gấp; (2) Liệt cứng hai chi dưới hoặc tứ chi (spastic diplegia); và (3) Chậm phát triển trí tuệ. Đáy mắt có các điểm sáng lấp lánh (glistening white dots) quanh hoàng điểm."
+  },
+  {
+   "q": "Dấu hiệu bất thường Jordan (Jordan's anomaly) trong hội chứng Chanarin–Dorfman là gì?",
+   "a": "Bất thường Jordan là sự hiện diện của các không bào mỡ nhỏ chứa triglyceride trong bào tương của các bạch cầu hạt trung tính và bạch cầu đơn nhân khi quan sát tiêu bản phết máu ngoại vi, là dấu ấn đặc trưng của hội chứng tích tụ lipid trung tính kèm vảy cá (Chanarin–Dorfman) do đột biến gen ABHD5 (CGI-58)."
+  },
+  {
+   "q": "Hai dạng thương tổn da đặc trưng của bệnh đỏ da dày sừng biến đổi (EKV - Mendes da Costa) là gì?",
+   "a": "EKV (do đột biến gen GJB3 hoặc GJB4 mã hóa connexin) đặc trưng bởi sự cùng tồn tại của: (1) Các dát đỏ thoáng qua (transient migratory erythema) thay đổi kích thước, hình dạng và di chuyển trong vài giờ đến vài ngày; và (2) Các mảng dày sừng cố định (fixed hyperkeratotic plaques) màu nâu ranh giới hình bản đồ đối xứng ở chi và mông."
+  },
+  {
+   "q": "Hội chứng KID (keratitis-ichthyosis-deafness) do đột biến gen nào và có những biến chứng nguy hiểm nào?",
+   "a": "Hội chứng KID do đột biến dị hợp tử trội ở gen GJB2 mã hóa connexin 26. Bệnh nhân có tam chứng: viêm giác mạc tân mạch dẫn đến mù lòa, dày sừng sần sùi dạng mắt cóc quanh miệng và điếc tiếp nhận bẩm sinh. Biến chứng nguy hiểm nhất là nguy cơ cao phát triển ung thư biểu mô tế bào gai (SCC) ở da và lưỡi/niêm mạc miệng, cùng nhiễm trùng nặng tái phát."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Một bệnh nhi 6 tuổi có tổn thương vảy da nhỏ màu trắng xám mịn ở mặt duỗi cẳng chân, cẳng tay và lưng, nhưng các nếp gấp (khuỷu tay, khoeo chân), mặt và lòng bàn tay hoàn toàn không có vảy. Lòng bàn tay có dấu hiệu tăng đường chỉ (hyperlinear palms). Bệnh nhi có tiền sử viêm da cơ địa. Chẩn đoán nào phù hợp nhất?",
+   "o": [
+    "Bệnh vảy cá thông thường (ichthyosis vulgaris)",
+    "Bệnh vảy cá liên kết NST X (X-linked ichthyosis)",
+    "Bệnh vảy cá thể lá màng (lamellar ichthyosis)",
+    "Bệnh vảy cá ly gai thượng bì (epidermolytic ichthyosis)"
+   ],
+   "a": 0,
+   "e": "Bệnh vảy cá thông thường do đột biến gen FLG khởi phát sau 2 tháng tuổi, tổn thương là vảy da mịn màu trắng xám ưu thế mặt duỗi các chi, đặc biệt kinh điển là CHỪA các nếp gấp lớn (khuỷu, khoeo). Bệnh nhân thường kèm tăng đường chỉ lòng bàn tay chân và dày sừng nang lông, liên quan chặt chẽ với viêm da cơ địa."
+  },
+  {
+   "q": "Một bé trai 4 tuổi được chẩn đoán vảy cá liên kết X với các vảy da to, dày màu nâu sẫm ở cổ và thân mình. Bác sĩ chuyên khoa cần tư vấn cho gia đình tầm soát biểu hiện ngoài da nào sau đây?",
+   "o": [
+    "Đo thính lực đồ kiểm tra điếc tiếp nhận",
+    "Khám tinh hoàn phát hiện tật tinh hoàn ẩn",
+    "Chụp MRI não phát hiện dị tật gai sống chẻ đôi",
+    "Siêu âm tim sàng lọc hẹp van động mạch phổi"
+   ],
+   "a": 1,
+   "e": "Bệnh vảy cá liên kết X do thiếu hụt steroid sulfatase (STS) có tỷ lệ kết hợp cao với tinh hoàn ẩn (cryptorchidism, gặp ở khoảng 20% bệnh nhân nam), làm tăng nguy cơ ung thư tinh hoàn về sau. Do đó, tất cả bệnh nhân nam mắc bệnh này cần được thăm khám tinh hoàn định kỳ."
+  },
+  {
+   "q": "Khi phân tích đột biến gen ở bệnh nhân vảy cá ly gai thượng bì (epidermolytic ichthyosis), sự hiện diện của đột biến gen KRT1 khác biệt với đột biến gen KRT10 ở đặc điểm lâm sàng nào?",
+   "o": [
+    "Không bao giờ xuất hiện bọng nước trợt da lúc mới sinh",
+    "Tổn thương da chỉ phân bố chọn lọc ở thân mình và mặt",
+    "Luôn đi kèm với dày sừng lòng bàn tay bàn chân nghiêm trọng",
+    "Di truyền theo kiểu lặn trên nhiễm sắc thể thường"
+   ],
+   "a": 2,
+   "e": "Cả KRT1 và KRT10 đều gây vảy cá ly gai thượng bì di truyền trội. Tuy nhiên, ở lòng bàn tay bàn chân, KRT1 bắt cặp với KRT9, do đó đột biến KRT1 gây dày sừng lòng bàn tay bàn chân nặng nề. Ngược lại, KRT10 không biểu hiện ở lòng bàn tay bàn chân nên đột biến KRT10 hoàn toàn chừa da lòng bàn tay và lòng bàn chân."
+  },
+  {
+   "q": "Bệnh vảy cá Harlequin (Harlequin ichthyosis) là thể bệnh vảy cá sơ sinh nặng nề và đe dọa tính mạng nhất, do đột biến gen ABCA12 gây ra khiếm khuyết trong quá trình nào sau đây?",
+   "o": [
+    "Quá trình khử phosphoryl của đại phân tử profilaggrin",
+    "Phản ứng tạo liên kết isopeptide bởi men transglutaminase 1",
+    "Sự phân hủy của hạt keratohyalin trong tế bào sừng",
+    "Quá trình vận chuyển lipid vào trong các thể tấm Odland"
+   ],
+   "a": 3,
+   "e": "Gen ABCA12 mã hóa một protein vận chuyển cassette gắn ATP (ABC transporter) có chức năng vận chuyển lipid vào trong các thể tấm Odland. Đột biến mất chức năng nghiêm trọng của ABCA12 khiến thể tấm không thể tiết lipid gian bào, dẫn đến hàng rào lipid thượng bì sụp đổ hoàn toàn và tạo nên các mảng sừng dày như áo giáp nứt toác đặc trưng của thể Harlequin."
+  },
+  {
+   "q": "Hội chứng Netherton do đột biến mất chức năng gen SPINK5 dẫn đến thiếu hụt protein nào sau đây, làm các enzyme protease serine kallikrein hoạt động quá mức?",
+   "o": [
+    "LEKTI (lympho-epithelial Kazal-type-related inhibitor)",
+    "FALDH (fatty aldehyde dehydrogenase)",
+    "Steroid sulfatase (microsomal enzyme STS)",
+    "ABHD5 (comparative gene identification-58)"
+   ],
+   "a": 0,
+   "e": "Gen SPINK5 mã hóa protein ức chế protease LEKTI. Sự thiếu vắng LEKTI làm các enzyme kallikrein (KLK5, KLK7) mất kiểm soát và phân giải ồ ạt các thể liên kết ở lớp sừng, gây bong tróc thượng bì nghiêm trọng, viêm da đỏ toàn thân dạng vảy cá hình cung vằn vèo (ichthyosis linearis circumflexa) và tổn thương thân tóc."
+  },
+  {
+   "q": "Hội chứng Sjögren–Larsson là bệnh di truyền lặn trên NST thường do khiếm khuyết enzyme fatty aldehyde dehydrogenase (FALDH), đặc trưng bởi tam chứng kinh điển gồm vảy cá và hai biểu hiện nào sau đây?",
+   "o": [
+    "Rụng tóc từng mảng và đục thủy tinh thể hai mắt",
+    "Co cứng liệt hai chi dưới và chậm phát triển trí tuệ",
+    "U xơ thần kinh dưới da và điếc thần kinh giác quan",
+    "Bệnh cơ tim phì đại và dị tật đốt sống bẩm sinh"
+   ],
+   "a": 1,
+   "e": "Hội chứng Sjögren–Larsson do đột biến gen ALDH3A2 gây thiếu hụt FALDH, biểu hiện tam chứng kinh điển: (1) Bệnh vảy cá mảng màu nâu vàng tập trung ở cổ, thân mình và nếp gấp; (2) Liệt cứng hai chi dưới hoặc tứ chi (spastic diplegia); (3) Chậm phát triển trí tuệ. Đáy mắt có các điểm sáng lấp lánh đặc trưng ở quanh hoàng điểm."
+  },
+  {
+   "q": "Xét nghiệm phết máu ngoại vi của bệnh nhân nghi ngờ mắc hội chứng tích tụ lipid trung tính kèm vảy cá (Chanarin–Dorfman) phát hiện dấu hiệu dị thường Jordan (Jordan's anomaly) là gì?",
+   "o": [
+    "Các hạt sắc tố melanin thô bên trong tế bào lympho B",
+    "Các thể vùi hình gậy trong bào tương của hồng cầu lưới",
+    "Các không bào chứa hạt mỡ lipid trong bạch cầu hạt",
+    "Hiện tượng kết tụ bất thường của các cụm tiểu cầu"
+   ],
+   "a": 2,
+   "e": "Dị thường Jordan (Jordan's anomaly) là dấu hiệu chẩn đoán sinh học đặc hiệu của hội chứng Chanarin–Dorfman: sự xuất hiện của các không bào nhỏ chứa lipid trung tính (triglycerides) trong bào tương của các bạch cầu hạt trung tính và bạch cầu đơn nhân trên tiêu bản máu ngoại vi."
+  },
+  {
+   "q": "Hai biểu hiện thương tổn da cùng tồn tại và là dấu ấn đặc trưng của bệnh đỏ da dày sừng biến đổi (EKV - hội chứng Mendes da Costa) là gì?",
+   "o": [
+    "Bọng nước nông tái phát và các mảng teo da dạng dải",
+    "Dát giảm sắc tố hình lá và các u xơ quanh móng",
+    "Dày sừng nang lông và sẹo teo da hình bầu dục",
+    "Dát đỏ di chuyển thay đổi và mảng dày sừng cố định"
+   ],
+   "a": 3,
+   "e": "EKV đặc trưng bởi sự phối hợp của hai loại tổn thương da: (1) Các dát đỏ thoáng qua (transient erythema) có thể xuất hiện, thay đổi hình dạng và di chuyển vị trí trong vòng vài giờ đến vài ngày; và (2) Các mảng dày sừng cố định (fixed hyperkeratotic plaques) hình bản đồ, phân bố đối xứng ở chi và mông."
+  },
+  {
+   "q": "Hiện tượng lột da nông 'Mauserung' (molting) tạo ra các vùng da trung tâm có màu sắc bình thường viền quanh bởi bờ dày sừng bong vảy là dấu hiệu lâm sàng đặc trưng của bệnh nào?",
+   "o": [
+    "Bệnh vảy cá ly gai thượng bì nông (thể Siemens)",
+    "Bệnh vảy cá hình cung vằn vèo Comèl",
+    "Bệnh vảy cá liên kết nhiễm sắc thể X",
+    "Bệnh vảy cá thông thường tự miễn"
+   ],
+   "a": 0,
+   "e": "Bệnh vảy cá ly gai thượng bì nông (superficial epidermolytic ichthyosis / thể Siemens do đột biến KRT2) có dấu hiệu lâm sàng rất đặc trưng gọi là hiện tượng 'Mauserung' (bong lột da từng mảng để lộ vùng da lành ở trung tâm được bao quanh bởi gờ dày sừng viền), do hiện tượng ly gai khu trú ở tầng nông của thượng bì."
+  },
+  {
+   "q": "Bệnh nhân mắc hội chứng KID (viêm giác mạc – vảy cá – điếc do đột biến gen GJB2 mã hóa connexin 26) cần được theo dõi sát và khám định kỳ suốt đời do có nguy cơ rất cao phát triển khối u ác tính nào sau đây?",
+   "o": [
+    "U hắc tố ác tính thể nốt xâm lấn sâu",
+    "Ung thư biểu mô tế bào gai (SCC) ở da và niêm mạc",
+    "U lympho tế bào T ở da dạng u sùi sùi mào gà",
+    "Ung thư biểu mô tế bào đáy thể xơ hóa xơ chai"
+   ],
+   "a": 1,
+   "e": "Bệnh nhân mắc hội chứng KID có nguy cơ rất cao (khoảng 10–15% hoặc cao hơn) phát triển ung thư biểu mô tế bào gai (squamous cell carcinoma - SCC) của da và niêm mạc miệng/lưỡi, thường xuất hiện ở độ tuổi trẻ và có độ ác tính cao, di căn sớm."
+  },
+  {
+   "q": "Đặc điểm hình thái tổn thương da nổi bật nhất giúp định hướng chẩn đoán hội chứng CHILD (di truyền trội liên kết NST X gây chết ở thai nam) là gì?",
+   "o": [
+    "Tổn thương phân bố đối xứng hoàn toàn ở hai nửa thân mình",
+    "Các dát tăng sắc tố xoắn ốc đối xứng quanh rốn và cổ",
+    "Đỏ da dày sừng nửa người giới hạn rõ rệt đúng đường giữa",
+    "Bọng nước căng xuất hiện chỉ ở lòng bàn tay bàn chân"
+   ],
+   "a": 2,
+   "e": "Hội chứng CHILD do đột biến gen NSDHL liên quan tổng hợp cholesterol. Dấu hiệu kinh điển là tổn thương đỏ da vảy cá dày sừng phân bố hoàn toàn ở MỘT NỬA cơ thể, có ranh giới phân cách thẳng tắp và rõ rệt đúng theo đường giữa cơ thể (strict midline demarcation), kết hợp với teo nhỏ hoặc cụt ngắn chi cùng bên."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "57.4",
+   "img": "c057/57.4.jpg",
+   "kind": "chandoan",
+   "q": "Hình ảnh một bệnh nhân nam có các mảng vảy da to, dính chặt màu nâu sẫm ở cổ và mặt duỗi hai cẳng chân nhưng chừa nếp gấp. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Bệnh vảy cá thông thường",
+    "Thiếu hụt steroid sulfatase",
+    "Bệnh vảy nến thể mảng",
+    "Bệnh Darier thể nang lông"
+   ],
+   "a": 1,
+   "e": "Hình ảnh thể hiện bệnh vảy cá do thiếu hụt steroid sulfatase (bệnh vảy cá liên kết X). Đặc trưng là các vảy da to, dày màu nâu bẩn hoặc nâu sẫm dính chặt ở cổ (dấu hiệu dirty neck) và cẳng chân, chừa các nếp gấp lớn và lòng bàn tay bàn chân. Bệnh vảy cá thông thường có vảy nhỏ màu trắng xám; vảy nến có mảng đỏ phủ vảy trắng bạc.",
+   "cap": "Hình 57.4: Thiếu hụt steroid sulfatase.",
+   "cap_en": "Fig. 57.4 Steroid sulfatase deficiency with dark-brown adherent scales."
+  },
+  {
+   "id": "57.8",
+   "img": "c057/57.8.jpg",
+   "kind": "dauhieu",
+   "q": "Hình ảnh trẻ sơ sinh vừa chào đời được bao bọc bởi một màng sừng căng bóng, trong suốt như giấy da bóng kèm lộn mi và lộn môi. Tình trạng này là gì?",
+   "o": [
+    "Hội chứng bong vảy da tụ cầu",
+    "Bệnh bọng nước tự miễn bẩm sinh",
+    "Trẻ bọc màng collodion",
+    "Bệnh ly thượng bì bọng nước"
+   ],
+   "a": 2,
+   "e": "Hình ảnh minh họa trẻ bọc màng collodion (collodion baby). Trẻ sơ sinh được bao bọc bởi lớp màng sừng căng bóng như giấy bóng kính hoặc màng keo khô, gây co kéo lộn mi mắt (ectropion), lộn môi (eclabium) và biến dạng vành tai. Sau vài tuần màng sừng sẽ bong ra để lộ kiểu hình vảy cá lá màng hoặc đỏ da dạng vảy cá bẩm sinh.",
+   "cap": "Hình 57.8: Trẻ bọc màng collodion (Collodion baby).",
+   "cap_en": "Fig. 57.8 Collodion baby encased in a taut, shiny membrane."
+  },
+  {
+   "id": "57.9",
+   "img": "c057/57.9.jpg",
+   "kind": "chandoan",
+   "q": "Hình ảnh bệnh nhân có các vảy da lớn hình phiến, dày màu nâu đen bao phủ toàn bộ cơ thể tạo dạng mai rùa kèm lộn mi hai mắt. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Bệnh vảy cá thể lá màng",
+    "Bệnh vảy cá thông thường",
+    "Bệnh viêm da tiết bã nhờn",
+    "Hội chứng tróc da đầu chi"
+   ],
+   "a": 0,
+   "e": "Hình ảnh tương ứng với bệnh vảy cá thể lá màng (lamellar ichthyosis) do đột biến gen TGM1 hoặc các gen ARCI khác. Tổn thương da là các vảy sừng lớn hình phiến mảng to màu nâu đen, dính chặt và bao phủ khắp toàn thân kể cả các nếp gấp lớn, kèm lộn mi (ectropion) và giảm tiết mồ hôi gây không dung nạp nhiệt độ.",
+   "cap": "Hình 57.9: Bệnh vảy cá lá màng (Lamellar ichthyosis).",
+   "cap_en": "Fig. 57.9 Lamellar ichthyosis with large, plate-like dark scales."
+  },
+  {
+   "id": "57.14",
+   "img": "c057/57.14.jpg",
+   "kind": "dauhieu",
+   "q": "Hình ảnh soi kính hiển vi quang học sợi tóc cho thấy phần ngọn của thân tóc lồng tụt vào trong đoạn gốc phình rộng như khớp cầu trong ổ khớp. Dấu hiệu này là gì?",
+   "o": [
+    "Tóc đứt đoạn Monilethrix",
+    "Tóc bẹp vặn xoắn Pili torti",
+    "Tóc hình đốt tre",
+    "Tóc bện rối bẩm sinh"
+   ],
+   "a": 2,
+   "e": "Hình ảnh hiển vi cho thấy dấu hiệu tóc hình đốt tre (trichorrhexis invaginata hay bamboo hair) với hình ảnh đoạn thân tóc xa lồng vào đoạn gần tạo dạng khớp cầu trong ổ (ball-and-socket). Đây là dấu hiệu bệnh học đặc hiệu duy nhất của hội chứng Netherton do đột biến gen SPINK5.",
+   "cap": "Hình 57.14: Bất thường thân tóc trong hội chứng Netherton.",
+   "cap_en": "Fig. 57.14 Trichorrhexis invaginata (bamboo hair) in Netherton syndrome."
+  },
+  {
+   "id": "57.20",
+   "img": "c057/57.20.jpg",
+   "kind": "chandoan",
+   "q": "Hình ảnh bệnh nhân có các mảng dày sừng màu nâu gờ cao ranh giới ngoằn ngoèo hình bản đồ đối xứng ở chi kết hợp các dát đỏ thay đổi vị trí. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Hội chứng Sjögren–Larsson",
+    "Bệnh vảy cá bẩm sinh lặn",
+    "Hội chứng Netherton thể nhẹ",
+    "Đỏ da dày sừng biến đổi"
+   ],
+   "a": 3,
+   "e": "Hình ảnh tương ứng với bệnh đỏ da dày sừng biến đổi (erythrokeratodermia variabilis - EKV) do đột biến gen GJB3 hoặc GJB4 mã hóa connexin. Bệnh có đặc trưng gồm các mảng dày sừng cố định màu nâu ranh giới hình bản đồ (geographic borders) đối xứng ở mông và chi phối hợp với các dát đỏ di chuyển thoáng qua.",
+   "cap": "Hình 57.20: Đỏ da dày sừng biến đổi.",
+   "cap_en": "Fig. 57.20 Erythrokeratodermia variabilis with geographic hyperkeratotic plaques."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

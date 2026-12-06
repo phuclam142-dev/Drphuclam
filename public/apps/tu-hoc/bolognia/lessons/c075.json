@@ -1,0 +1,313 @@
+{
+ "ch": 75,
+ "section": 12,
+ "title_vi": "Nhiễm trùng do Mycobacteria",
+ "title_en": "Mycobacterial Infections",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân loại phổ miễn dịch và lâm sàng của bệnh phong theo phân loại Ridley-Jopling từ thể củ (TT) đến thể u (LL).",
+  "Phân biệt cơ chế bệnh sinh, triệu chứng lâm sàng và phác đồ điều trị phản ứng phong loại 1 và phản ứng phong loại 2 (ENL).",
+  "Nắm vững phác đồ đa hóa trị liệu của WHO đối với bệnh phong thể ít vi khuẩn (PB) và thể nhiều vi khuẩn (MB).",
+  "Nhận biết các hình thái lâm sàng của lao da ngoại sinh, nội sinh và các thể dị ứng lao (tuberculid).",
+  "Mô tả đặc điểm lâm sàng, phương thức lây truyền và điều trị các nhiễm trùng do Mycobacteria không điển hình thường gặp (M. marinum, M. ulcerans)."
+ ],
+ "read": [
+  {
+   "t": "Phổ lâm sàng và miễn dịch học của bệnh phong (Clinical and immunologic spectrum of leprosy)"
+  },
+  {
+   "t": "Phân loại Ridley-Jopling và khám thần kinh trong bệnh phong (Ridley-Jopling classification & nerve examination)"
+  },
+  {
+   "t": "Các phản ứng phong loại 1 và loại 2 (Leprosy reactions type 1 and type 2)"
+  },
+  {
+   "t": "Phác đồ điều trị đa hóa trị liệu của WHO đối với bệnh phong (WHO multidrug therapy for leprosy)"
+  },
+  {
+   "t": "Sinh bệnh học và các hình thái lâm sàng của lao da (Pathogenesis and clinical presentations of cutaneous tuberculosis)"
+  },
+  {
+   "t": "Các thể phản ứng dị ứng lao (Tuberculids: Papulonecrotic tuberculid & Erythema induratum)"
+  },
+  {
+   "t": "Chẩn đoán và các nhóm thuốc điều trị lao (Diagnosis and antituberculous therapy)"
+  },
+  {
+   "t": "Nhiễm Mycobacteria không điển hình: M. marinum, M. ulcerans và nhóm phát triển nhanh (Non-tuberculous mycobacterial infections)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Sự khác biệt về miễn dịch tế bào giữa thể phong củ (TT) và thể phong u (LL) theo Ridley-Jopling là gì?",
+   "a": "Thể TT có đáp ứng miễn dịch qua trung gian tế bào Th1 mạnh (tiết IFN-gamma, IL-2) giúp ức chế vi khuẩn; thể LL suy giảm miễn dịch tế bào đặc hiệu với kiểu hình Th2 (tiết IL-4, IL-10) dẫn đến trực khuẩn nhân lên ồ ạt trong mô."
+  },
+  {
+   "q": "Tổn thương da điển hình của bệnh phong thể củ cực (polar tuberculoid - TT) có đặc điểm gì?",
+   "a": "Số lượng tổn thương ít (1-3 mảng), hình tròn hoặc đa cung giới hạn rất rõ với gờ nổi cao, trung tâm teo hoặc giảm sắc tố, kèm mất cảm giác hoàn toàn (nhiệt, đau, xúc giác) và phì đại dây thần kinh ngoại biên lân cận."
+  },
+  {
+   "q": "Các dấu hiệu lâm sàng muộn đặc trưng của bệnh phong thể u (LL) là gì?",
+   "a": "Thâm nhiễm lan tỏa đối xứng gây bộ mặt sư tử (leonine facies), rụng lông mày phần ba ngoài (madarosis), dái tai dày xệ, sụp sống mũi hình yên ngựa và da khô vảy cá ở cẳng chân."
+  },
+  {
+   "q": "Phản ứng phong loại 1 (reversal reaction) xảy ra ở những thể nào và cơ chế là gì?",
+   "a": "Gặp ở các thể trung gian (BT, BB, BL) do sự gia tăng đáp ứng quá mẫn muộn kiểu tế bào (loại IV), biểu hiện bởi tổn thương cũ sưng phù đỏ rực và viêm dây thần kinh cấp tính gây liệt vận động đột ngột."
+  },
+  {
+   "q": "Cơ chế sinh bệnh học và biểu hiện toàn thân của phản ứng phong loại 2 (hồng ban nút do phong - ENL) là gì?",
+   "a": "Là phản ứng quá mẫn qua trung gian phức hợp miễn dịch (loại III) xảy ra ở thể BL và LL, biểu hiện bằng các nốt cục dưới da đỏ đau xuất hiện từng đợt kèm sốt cao, đau khớp, viêm mống mắt thể mi và viêm tinh hoàn."
+  },
+  {
+   "q": "Thuốc được coi là lựa chọn ưu tiên hàng đầu trong điều trị phản ứng phong loại 2 mức độ nặng ở nam giới là gì?",
+   "a": "Thalidomide với liều 100-400 mg/ngày mang lại hiệu quả chống viêm ức chế TNF-alpha ngoạn mục, tuy nhiên tuyệt đối chống chỉ định cho phụ nữ trong độ tuổi sinh đẻ do nguy cơ sinh quái thai nghiêm trọng."
+  },
+  {
+   "q": "Phác đồ điều trị đa hóa trị liệu chuẩn của WHO cho người lớn mắc bệnh phong nhiều vi khuẩn (MB) gồm những thuốc gì và thời gian bao lâu?",
+   "a": "Điều trị trong 12 tháng với Rifampicin 600 mg/tháng (có kiểm soát), Clofazimine 300 mg/tháng (có kiểm soát) cộng Clofazimine 50 mg/ngày (tự uống) và Dapsone 100 mg/ngày (tự uống)."
+  },
+  {
+   "q": "Lao da sùi (tuberculosis verrucosa cutis - TVC) mắc phải theo cơ chế nào và biểu hiện ra sao?",
+   "a": "Xảy ra do cấy trực tiếp vi khuẩn từ ngoài vào da ở người đã có miễn dịch trung gian tế bào mạnh trước đó, tổn thương là mảng sùi dày sừng hình hoa súp lơ cứng chắc ở bàn tay hoặc bàn chân."
+  },
+  {
+   "q": "Đặc điểm lâm sàng và nguồn gốc lây lan của lao giả loét / lao hoại tử da (scrofuloderma) là gì?",
+   "a": "Tổn thương hình thành do vi khuẩn lao lan trực tiếp từ một ổ nhiễm trùng bên dưới (thường là hạch lympho, xương hoặc khớp) lên da, tạo các ổ áp xe lạnh vỡ loét với bờ lỗ đục và để lại dải sẹo co kéo nhăn nheo."
+  },
+  {
+   "q": "Dấu hiệu 'thạch táo' (apple-jelly nodules) khi ấn kính là đặc trưng của hình thái lao da nào?",
+   "a": "Lupus thông thường (lupus vulgaris), khi ép kính thủy tinh lên dát hoặc mảng sẩn đỏ nâu vùng mặt sẽ làm xẹp mạch máu để lộ ra các nốt thâm nhiễm u hạt màu nâu vàng trong suốt."
+  },
+  {
+   "q": "Hồng ban rắn Bazin (erythema induratum of Bazin) có đặc điểm lâm sàng và giải phẫu bệnh như thế nào?",
+   "a": "Là thể dị ứng lao biểu hiện bằng các cục dưới da màu đỏ tím ấn đau ở mặt sau bắp chân của phụ nữ trẻ, hay hoại tử loét mạn tính; giải phẫu bệnh cho thấy viêm mạch máu mỡ hoại tử kèm u hạt tế bào khổng lồ."
+  },
+  {
+   "q": "Phương thức lây nhiễm và hình thái tổn thương kinh điển của Mycobacterium marinum là gì?",
+   "a": "Lây qua vết trầy xước tiếp xúc với nước bể bơi hoặc bể nuôi cá cảnh, tạo nốt sần loét hoại tử đơn độc ở bàn tay hoặc lan tỏa theo đường bạch huyết dạng chuỗi hạt giống nấm Sporothrix."
+  },
+  {
+   "q": "Đặc điểm loét và độc tố chịu trách nhiệm gây tổn thương trong loét Buruli do Mycobacterium ulcerans là gì?",
+   "a": "Độc tố lipid mycolactone có độc tính tế bào và ức chế miễn dịch tại chỗ, gây hoại tử mỡ rộng lớn tạo vết loét sâu không đau có bờ hầm hàm ếch (undermined border) rất rộng."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh nhân nam 35 tuổi có 2 tổn thương dát giảm sắc tố mất cảm giác hoàn toàn ở cẳng tay kèm phì đại dây thần kinh trụ cùng bên. Phân loại theo Ridley-Jopling phù hợp nhất là gì?",
+   "o": [
+    "Bệnh phong thể củ cực (polar tuberculoid - TT)",
+    "Bệnh phong thể u cực (polar lepromatous - LL)",
+    "Bệnh phong thể u trung gian (borderline lepromatous - BL)",
+    "Bệnh phong thể bất định chưa phân loại (indeterminate)"
+   ],
+   "a": 0,
+   "e": "Phong thể củ cực (TT) đặc trưng bởi số lượng tổn thương rất ít (1-3 tổn thương), giới hạn rõ, mất cảm giác nhiệt/đau/xúc giác hoàn toàn và phì đại thần kinh ngoại vi sớm không đối xứng."
+  },
+  {
+   "q": "Loại phản ứng phong nào đặc trưng bởi sự bùng phát các cục dưới da màu đỏ đau từng đợt kèm sốt cao và tổn thương đa cơ quan ở bệnh nhân phong thể u?",
+   "o": [
+    "Phản ứng phong loại 1 do tăng miễn dịch tế bào",
+    "Phản ứng phong loại 2 (hồng ban nút do phong - ENL)",
+    "Hiện tượng Lucio hoại tử mạch máu nông do viêm tắc",
+    "Phản ứng thải ghép bán cấp qua trung gian kháng thể"
+   ],
+   "a": 1,
+   "e": "Phản ứng phong loại 2 (ENL) là phản ứng quá mẫn type III (phức hợp miễn dịch) xảy ra trên thể LL và BL, biểu hiện bằng hồng ban nút dưới da đỏ đau, sốt cao, viêm tinh hoàn, viêm màng bồ đào."
+  },
+  {
+   "q": "Thời gian điều trị chuẩn theo khuyến cáo của Tổ chức Y tế Thế giới (WHO) đối với bệnh phong nhiều vi khuẩn (MB) ở người lớn là bao lâu?",
+   "o": [
+    "Điều trị liên tục trong 6 tháng",
+    "Điều trị liên tục trong 9 tháng",
+    "Điều trị liên tục trong 12 tháng",
+    "Điều trị kéo dài suốt 24 tháng"
+   ],
+   "a": 2,
+   "e": "Theo hướng dẫn của WHO, phác đồ đa hóa trị liệu (MDT) cho phong thể nhiều vi khuẩn (MB) bao gồm Rifampicin, Clofazimine và Dapsone được chỉ định dùng đủ trong vòng 12 tháng."
+  },
+  {
+   "q": "Hình thái lao da nào sau đây xuất hiện do sự lan truyền trực tiếp vi khuẩn lao từ một ổ nhiễm trùng hạch, xương hoặc khớp nằm ngay bên dưới lên bề mặt da?",
+   "o": [
+    "Săng lao nguyên phát sau cấy nhiễm trực tiếp",
+    "Lupus thông thường thể mảng thâm nhiễm mặt",
+    "Lao da sùi ở người có tiền sử tiếp xúc mầm bệnh",
+    "Lao hoại tử da xuất phát từ mô sâu (scrofuloderma)"
+   ],
+   "a": 3,
+   "e": "Lao hoại tử da (scrofuloderma) hình thành do vi khuẩn Mycobacterium tuberculosis lan liên tục từ ổ lao xương, khớp hoặc hạch lympho bên dưới làm thủng da tạo lỗ dò và sẹo co kéo."
+  },
+  {
+   "q": "Khi khám lâm sàng một mảng đỏ nâu ở má bằng phương pháp ấn kính (diascopy), bác sĩ quan sát thấy các nốt thâm nhiễm u hạt màu 'thạch táo'. Dấu hiệu này gợi ý nhiều nhất bệnh lý nào?",
+   "o": [
+    "Lupus thông thường (lupus vulgaris do lao da)",
+    "Sarcoidosis thể u hạt mạn tính vùng mặt",
+    "Lupus ban đỏ dạng đĩa mạn tính vùng đầu mặt",
+    "U hạt do nấm sâu thể hạt nang thâm nhiễm trung bì"
+   ],
+   "a": 0,
+   "e": "Dấu hiệu 'thạch táo' (apple-jelly nodules) khi ấn kính là hình ảnh lâm sàng kinh điển của lupus thông thường (lupus vulgaris), do chất thâm nhiễm u hạt lao màu nâu vàng lộ ra khi ép hết máu mao mạch."
+  },
+  {
+   "q": "Một nhân viên phòng xét nghiệm giải phẫu bệnh xuất hiện tổn thương mảng sùi dày sừng đơn độc ở ngón tay sau khi khám nghiệm tử thi bệnh nhân lao phổi. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Lao da sùi (tuberculosis verrucosa cutis - TVC)",
+    "Săng lao nguyên phát có hạch vệ tinh sưng to",
+    "Mụn cóc thông thường do HPV típ 1 hoặc 2",
+    "Lao trợt sẩn hoại tử thể sẩn hoại tử chi trên"
+   ],
+   "a": 0,
+   "e": "Lao da sùi (tuberculosis verrucosa cutis) xảy ra do vi khuẩn lao cấy trực tiếp vào da người đã có miễn dịch tế bào mạnh (bác sĩ giải phẫu bệnh, đồ tể), tạo mảng sùi dày sừng giống mụn cóc ở bàn ngón tay."
+  },
+  {
+   "q": "Độc tố nào sau đây do Mycobacterium ulcerans tiết ra chịu trách nhiệm chính gây hoại tử mô rộng và ức chế miễn dịch tại chỗ trong bệnh loét Buruli?",
+   "o": [
+    "Ngoại độc tố hoại tử dermonecrotic toxin",
+    "Độc tố lipid macrolide mycolactone",
+    "Yếu tố dây diệt bạch cầu cord factor trehalose",
+    "Độc tố bong vảy biểu bì epidermolytic toxin"
+   ],
+   "a": 1,
+   "e": "Mycobacterium ulcerans sản xuất mycolactone - một độc tố nhóm polyketide/macrolide có hoạt tính gây độc tế bào mỡ/nguyên bào sợi và ức chế miễn dịch, gây hoại tử không đau tạo vết loét Buruli rộng lớn."
+  },
+  {
+   "q": "Bệnh nhân nam có sở thích nuôi cá cảnh biển xuất hiện tổn thương sẩn đỏ loét ở ngón trỏ phải, sau đó xuất hiện thêm chuỗi các nốt sần dọc theo đường dẫn lưu bạch huyết cẳng tay. Tác nhân nào phù hợp nhất?",
+   "o": [
+    "Mycobacterium fortuitum xâm nhập từ nước máy",
+    "Mycobacterium leprae lây qua tiếp xúc da trầy xước",
+    "Mycobacterium marinum lây từ môi trường nước hồ cá",
+    "Mycobacterium kansasii gây tổn thương thể phổi da"
+   ],
+   "a": 2,
+   "e": "Mycobacterium marinum sống trong môi trường nước ngọt và nước mặn, lây nhiễm qua vết trầy xước khi dọn bể cá ('u hạt bể cá'), thường tạo tổn thương đơn độc hoặc lan tỏa dạng chuỗi hạt (sporotrichoid)."
+  },
+  {
+   "q": "Đặc điểm nào sau đây là tiêu chuẩn phân biệt quan trọng giữa lao trợt sẩn hoại tử (papulonecrotic tuberculid) và viêm mao mạch hoại tử?",
+   "o": [
+    "Tổn thương sẩn hoại tử có cấy tìm thấy vi khuẩn mọc dày đặc",
+    "Bệnh nhân luôn có xét nghiệm kháng thể kháng nhân dương tính",
+    "Phản ứng Mantoux (tuberculin skin test) thường âm tính hoàn toàn",
+    "Tổn thương lành tự nhiên để lại sẹo lõm nhỏ dạng thủy đậu (varioliform)"
+   ],
+   "a": 3,
+   "e": "Lao trợt sẩn hoại tử (papulonecrotic tuberculid) là phản ứng dị ứng lao biểu hiện bằng sẩn đỏ hoại tử ở mặt duỗi các chi, lành để lại sẹo lõm dạng thủy đậu (varioliform scars), cấy vi khuẩn âm tính nhưng đáp ứng thuốc lao."
+  },
+  {
+   "q": "Thuốc kháng lao hàng một nào sau đây có cơ chế tác dụng thông qua ức chế men arabinosyl transferase tham gia tổng hợp vách tế bào vi khuẩn?",
+   "o": [
+    "Ethambutol (EMB)",
+    "Isoniazid (INH)",
+    "Rifampicin (RIF)",
+    "Pyrazinamide (PZA)"
+   ],
+   "a": 0,
+   "e": "Ethambutol ức chế men arabinosyl transferase (mã hóa bởi gen embB), ngăn cản quá trình tổng hợp arabinogalactan của vách tế bào vi khuẩn lao. Độc tính quan trọng nhất là viêm thần kinh thị hậu nhãn."
+  },
+  {
+   "q": "Xét nghiệm chẩn đoán miễn dịch giải phóng interferon-gamma (IGRA) có ưu điểm nổi bật nào so với nghiệm pháp tiêm trong da tuberculin (TST/Mantoux)?",
+   "o": [
+    "Cho phép đánh giá chính xác mức độ vi khuẩn sống trong mô",
+    "Không bị dương tính giả do tiền sử tiêm phòng vắc-xin BCG",
+    "Có khả năng phân biệt chắc chắn giữa lao tiềm ẩn và lao hoạt động",
+    "Kết quả đọc được ngay sau 15 phút tại phòng khám ngoại trú"
+   ],
+   "a": 1,
+   "e": "Xét nghiệm IGRA (như QuantiFERON-TB Gold) sử dụng các kháng nguyên đặc hiệu của M. tuberculosis (ESAT-6, CFP-10) không có ở chủng BCG và hầu hết Mycobacteria không điển hình, nên không bị dương tính giả do vắc-xin BCG."
+  },
+  {
+   "q": "Tổn thương thần kinh trong bệnh phong thể u cực (LL) có đặc điểm nào sau đây khác biệt so với thể phong củ cực (TT)?",
+   "o": [
+    "Tổn thương thần kinh xuất hiện rất sớm và không đối xứng",
+    "Chỉ ảnh hưởng duy nhất đến các nhánh thần kinh cảm giác nông",
+    "Tổn thương đối xứng lan tỏa hai bên theo kiểu 'găng tay, đi tất'",
+    "Luôn gây đau nhức dữ dội kèm co giật cơ cục bộ từng cơn"
+   ],
+   "a": 2,
+   "e": "Trong phong thể u (LL), vi khuẩn xâm nhập đều đặn vào tế bào Schwann trên toàn cơ thể do thiếu hụt đáp ứng miễn dịch tế bào, dẫn đến mất cảm giác từ từ, đối xứng lan tỏa theo kiểu đi găng và đi tất ở các chi."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "75.8",
+   "img": "c075/75.8.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhân có mảng giảm sắc tố ranh giới rõ kèm giảm cảm giác xúc giác và nhiệt độ tại tổn thương như hình. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Bệnh phong thể củ (tuberculoid leprosy)",
+    "Bạch biến thể từng mảng giai đoạn ổn định",
+    "Lang ben thể dát giảm sắc tố do Malassezia",
+    "Vảy phấn trắng ở trẻ em kèm viêm da cơ địa"
+   ],
+   "a": 0,
+   "e": "Tổn thương mảng giảm sắc tố đơn độc giới hạn rõ với gờ nổi nhẹ, mất hoàn toàn cảm giác và giảm tiết mồ hôi là dấu hiệu kinh điển của bệnh phong thể củ (tuberculoid leprosy, TT/BT).",
+   "cap": "Hình 75.8: Bệnh phong thể củ (Tuberculoid leprosy).",
+   "cap_en": "Fig. 75.8 Tuberculoid leprosy. Well-demarcated hypopigmented anesthetic plaque."
+  },
+  {
+   "id": "75.14",
+   "img": "c075/75.14.jpg",
+   "kind": "chandoan",
+   "q": "Bác sĩ khám nghiệm tử thi xuất hiện mảng sùi dày sừng cứng chắc tiến triển ly tâm ở mu bàn tay. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Lao da sùi (tuberculosis verrucosa cutis)",
+    "Ung thư biểu mô tế bào vảy thể sùi biệt hóa tốt",
+    "Mụn cóc thông thường thể hoa súp lơ do HPV",
+    "Nấm sâu thể sùi do vi nấm Chromoblastomycosis"
+   ],
+   "a": 0,
+   "e": "Mảng sùi sừng hóa gồ cao giới hạn rõ tiến triển chậm ở vị trí hở dễ sang chấn trên người có miễn dịch chống lao cao là hình thái kinh điển của lao da sùi (tuberculosis verrucosa cutis - TVC).",
+   "cap": "Hình 75.14: Lao da sùi (Tuberculosis verrucosa cutis).",
+   "cap_en": "Fig. 75.14 Tuberculosis verrucosa cutis. Firm reddish-brown verrucous plaque on the extremity."
+  },
+  {
+   "id": "75.15",
+   "img": "c075/75.15.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhân có khối hạch cổ mềm vỡ mủ tạo ổ loét da mạn tính với đường dò và dải sẹo nhăn nhúm như hình. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Bệnh mèo cào có hạch mủ thể mạn tính",
+    "Lao hoại tử da xuất phát từ hạch (scrofuloderma)",
+    "Áp xe do tụ cầu vàng kháng methicillin",
+    "Bệnh nấm tia vùng cổ mặt có lỗ rò lưu huỳnh"
+   ],
+   "a": 1,
+   "e": "Tổn thương loét da bờ màu tím nhạt, đáy có mô hạt mềm kèm đường dò mủ xuất phát từ hạch bạch huyết hoại tử bã đậu bên dưới là bệnh cảnh đặc trưng của scrofuloderma (lao da do vỡ ổ áp xe lạnh sâu).",
+   "cap": "Hình 75.15: Lao giả loét / lao hoại tử da (Scrofuloderma).",
+   "cap_en": "Fig. 75.15 Scrofuloderma. Ulcers with undermined blue margins and draining sinus tracts secondary to lymph node involvement."
+  },
+  {
+   "id": "75.17",
+   "img": "c075/75.17.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhân nữ có mảng đỏ nâu thâm nhiễm mạn tính ở vùng mũi má, ấn kính thấy các nốt màu thạch táo. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Lupus ban đỏ dạng đĩa mạn tính vùng mặt",
+    "Ung thư biểu mô tế bào đáy thể nông trên mặt",
+    "Lupus thông thường thể mảng thâm nhiễm (lupus vulgaris)",
+    "Bệnh phong thể u thâm nhiễm cánh mũi đối xứng"
+   ],
+   "a": 2,
+   "e": "Mảng thâm nhiễm đỏ nâu tiến triển chậm ở vùng đầu mặt, có nốt màu thạch táo (apple-jelly nodules) khi ấn kính và để lại sẹo teo ở trung tâm là dấu hiệu đặc trưng của lupus vulgaris (thể lao da mạn tính phổ biến nhất).",
+   "cap": "Hình 75.17: Lupus thông thường (Lupus vulgaris).",
+   "cap_en": "Fig. 75.17 Lupus vulgaris. Reddish-brown plaque on the face with apple-jelly nodules on diascopy."
+  },
+  {
+   "id": "75.22",
+   "img": "c075/75.22.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhân có vết thương trầy xước ở tay khi dọn bể cá cảnh, sau đó xuất hiện nốt sần loét hoại tử rải rác dọc cẳng tay. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Nhiễm trực khuẩn mủ xanh gây viêm nang lông bể bơi",
+    "Nhiễm Mycobacterium marinum (u hạt bể cá)",
+    "Bệnh leishmania thể da lây truyền qua cát biển",
+    "Nhiễm tụ cầu vàng thể loét hoại thư ngoài da"
+   ],
+   "a": 1,
+   "e": "Nốt u hạt sùi hoặc loét ở bàn tay lan dọc theo đường bạch huyết (dạng sporotrichoid) sau khi tiếp xúc bể cá hoặc bể bơi là biểu hiện kinh điển của nhiễm trực khuẩn Mycobacterium marinum.",
+   "cap": "Hình 75.22: Nhiễm Mycobacterium marinum (Mycobacterium marinum infections).",
+   "cap_en": "Fig. 75.22 Mycobacterium marinum infection. Sporotrichoid nodular and ulcerative lesions on the upper extremity."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

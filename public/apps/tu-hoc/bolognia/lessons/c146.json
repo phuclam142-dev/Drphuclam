@@ -1,0 +1,227 @@
+{
+ "ch": 146,
+ "section": 21,
+ "title_vi": "Kỹ thuật sinh thiết và cắt bỏ cơ bản",
+ "title_en": "Biopsy Techniques and Basic Excisions",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Lựa chọn đúng vị trí và kỹ thuật sinh thiết da thích hợp (cắt bằng kéo, sinh thiết cạo, sinh thiết đĩa, sinh thiết bấm, sinh thiết rạch và cắt bỏ trọn) tùy theo loại tổn thương.",
+  "Mô tả được kỹ thuật thực hiện sinh thiết bấm (punch biopsy) đạt hiệu quả chẩn đoán cao và tạo vết thương hình bầu dục dễ đóng kín.",
+  "Nắm vững các nguyên tắc hình học của cắt bỏ hình thoi (fusiform excision) với tỷ lệ chiều dài trên chiều rộng 3:1 đến 4:1 và góc đỉnh 30 độ.",
+  "Phân tích được nguyên nhân sinh học và hình học hình thành nón đứng/tai chó (standing cones/dog-ears) và các phương pháp sửa chữa (quy tắc chia đôi, cắt tam giác Burow, tạo hình chữ M).",
+  "Áp dụng thành thạo các kỹ thuật khâu cơ bản (mũi rời, đệm dọc, đệm ngang, vùi trung bì, luồn dưới biểu bì) và nguyên tắc bóc tách giải phóng vạt da (undermining)."
+ ],
+ "read": [
+  {
+   "t": "Lựa chọn vị trí và kỹ thuật sinh thiết da (Biopsy Site and Technique Selection)"
+  },
+  {
+   "t": "Xử lý và vận chuyển bệnh phẩm giải phẫu bệnh (Specimen Handling)"
+  },
+  {
+   "t": "Sát khuẩn và kỹ thuật gây tê vô cảm (Antisepsis and Anesthesia)"
+  },
+  {
+   "t": "Phương pháp cầm máu tại chỗ và khâu số 8 (Methods of Hemostasis and Figure-of-Eight Suture)"
+  },
+  {
+   "t": "Các kỹ thuật sinh thiết: Cạo, đĩa, bấm và rạch (Shave, Saucerization, Punch, and Incisional Biopsy)"
+  },
+  {
+   "t": "Kỹ thuật cắt bỏ hình thoi chuẩn (Fusiform Excision Technique)"
+  },
+  {
+   "t": "Nguyên lý bóc tách giải phóng vạt mô (The Role and Depth of Undermining)"
+  },
+  {
+   "t": "Nguyên nhân và cách xử trí nón đứng - tai chó (Standing Cone / Dog-Ear Repair)"
+  },
+  {
+   "t": "Tạo hình chữ M và chuyển dịch tai chó (M-Plasty and Displacement of Dog-Ears)"
+  },
+  {
+   "t": "Các mũi khâu thông dụng và thời điểm cắt chỉ (Common Suturing Techniques)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Vị trí lý tưởng để lấy bệnh phẩm sinh thiết đối với tổn thương bọng nước, vết loét và tổn thương nghi u hạt là gì?",
+   "a": "Với bọng nước, cần sinh thiết ở bờ thương tổn bao gồm một phần bọng nước nguyên vẹn và một phần da lành quanh thương tổn (hoặc bọng nước nguyên vẹn mới xuất hiện < 24 giờ); với vết loét hoặc tổn thương hoại tử, lấy ở bờ tiến triển của vết loét kèm vùng da liền kề; với khối u, chọn phần dày nhất và tránh vùng hoại tử trung tâm."
+  },
+  {
+   "q": "Sự khác biệt căn bản giữa sinh thiết cạo nông (shave biopsy) và sinh thiết cạo đĩa (saucerization biopsy) là gì?",
+   "a": "Sinh thiết cạo nông chỉ lấy lớp thượng bì và trung bì nhú nông (phù hợp u sừng seborrhea, dày sừng ánh sáng). Sinh thiết đĩa (saucerization) dùng lưỡi dao cạo cong hoặc dao mổ uốn cong đi sâu vào trung bì lưới sâu hoặc mỡ dưới da nông, rất hữu ích cho các thương tổn sắc tố nghi ngờ nốt ruồi không điển hình hoặc u hắc tố nông khi không thể cắt trọn ngay."
+  },
+  {
+   "q": "Thao tác căng da khi thực hiện sinh thiết bấm (punch biopsy) giúp ích gì cho việc đóng vết thương?",
+   "a": "Khi dùng hai ngón tay căng kéo da theo hướng vuông góc với đường căng da khi nghỉ (RSTL) rồi ấn xoay kim bấm tròn, sau khi thả tay ra vết khuyết tròn sẽ tự biến thành hình elip thuôn dài song song với RSTL, giúp đóng vết mổ thành đường thẳng phẳng phiu mà không tạo tai chó."
+  },
+  {
+   "q": "Tại sao sinh thiết bấm lấy mẫu viêm mô mỡ (panniculitis) thường thất bại và cần thay thế bằng kỹ thuật nào?",
+   "a": "Kim bấm tròn thông thường đường kính nhỏ khó lấy đủ mô mỡ sâu và đáy mẫu sinh thiết dễ bị đứt cụt tại ranh giới trung bì - hạ bì. Chẩn đoán các bệnh viêm mô mỡ hoặc viêm mạch sâu bắt buộc phải làm sinh thiết rạch hình thoi (incisional biopsy) sâu qua toàn bộ trung bì và lấy trọn vẹn khối mỡ dưới da đến lớp cân cơ."
+  },
+  {
+   "q": "Các thông số hình học tiêu chuẩn của một đường cắt bỏ hình thoi (fusiform/elliptical excision) là gì?",
+   "a": "Tỷ lệ chiều dài trên chiều rộng lý tưởng là 3:1 đến 4:1, với góc ở hai đỉnh nhọn khoảng 30 độ (dao động từ 30 đến 45 độ). Tỷ lệ này đảm bảo mép da hai bên có độ dài tương đương nhau và góc đỉnh đủ hẹp để khi kéo sát hai mép không tạo thành khối mô dư thừa hình chóp (tai chó)."
+  },
+  {
+   "q": "Bốn yếu tố hình học chính dẫn đến sự hình thành nón đứng / tai chó (standing cones) là gì?",
+   "a": "Bao gồm: (1) Góc đỉnh vết mổ quá lớn (tù > 30-45 độ); (2) Chiều dài hai bên mép cắt không đều nhau; (3) Vết mổ nằm trên bề mặt lồi (như trán, cẳng chân, mũi); và (4) Mô dưới da ở hai góc đỉnh còn quá dày so với trung tâm (gọi là hiện tượng boating hay giả tai chó)."
+  },
+  {
+   "q": "Quy tắc chia đôi (rule of halves) trong khâu đóng vết thương giúp giải quyết nón đứng nhỏ như thế nào?",
+   "a": "Mũi khâu đầu tiên đặt tại điểm giữa vết mổ chia vết thương làm hai nửa; sau đó mỗi nửa lại được đặt một mũi khâu ở điểm chính giữa tiếp theo. Thao tác chia đôi liên tiếp giúp phân tán đều lượng da dư thừa dọc theo toàn bộ chiều dài đường khâu, triệt tiêu các nón đứng nhỏ mà không cần cắt thêm da."
+  },
+  {
+   "q": "Kỹ thuật tạo hình chữ M (M-plasty) được chỉ định trong tình huống nào và có ưu điểm gì?",
+   "a": "Chỉ định khi góc đỉnh của đường cắt hình thoi tiến sát tới một mốc thẩm mỹ tự nhiên hoặc cấu trúc tự do (như bờ mi, viền môi, nếp mũi má) mà nếu kéo dài vết rạch sẽ phạm vào cấu trúc đó. M-plasty biến một đỉnh nhọn đơn độc thành hai góc đỉnh nhỏ ngắn hơn, giúp rút ngắn tổng chiều dài sẹo phẫu thuật khoảng 1/3."
+  },
+  {
+   "q": "Mục đích chính của thao tác bóc tách giải phóng vạt mô (undermining) quanh vết mổ là gì và bình diện bóc tách tối ưu ở đâu?",
+   "a": "Bóc tách giúp giải phóng da khỏi các vách xơ cố định bên dưới để giảm sức căng mép mổ, tạo điều kiện lộn mép da lên trên (eversion) và phân tán lực co kéo. Bình diện bóc tách tiêu chuẩn là nằm trong lớp mỡ dưới da nông hoặc ngay trên lớp cân cơ, cùng độ sâu với đáy vết khuyết."
+  },
+  {
+   "q": "Mũi khâu đệm dọc (vertical mattress suture) có tác dụng cơ học vượt trội gì trong phẫu thuật da?",
+   "a": "Mũi đệm dọc (nguyên lý xa-xa, gần-gần) đi sâu qua đáy trung bì rồi vòng nông qua mép biểu bì; nó tạo lực ép cầm máu tốt, triệt tiêu khoảng chết ở đáy vết mổ và đặc biệt tạo độ lộn mép da (wound edge eversion) hoàn hảo nhất, chống hiện tượng sẹo lõm co rút."
+  },
+  {
+   "q": "Mũi khâu số 8 (figure-of-eight suture) thường được áp dụng nhằm mục đích gì trong lúc mổ?",
+   "a": "Mũi khâu số 8 được dùng chủ yếu để cầm máu nhanh và chắc chắn cho các mạch máu đang phun máu hoặc điểm rỉ máu khó cầm ở trung bì/dưới da mà dao điện khó đốt triệt để, hoặc dùng đóng các vết sinh thiết bấm chịu lực căng nhẹ."
+  },
+  {
+   "q": "Dung dịch cố định tiêu chuẩn cho mẫu mô bệnh học thông thường là gì và cần lưu ý gì về thể tích dung dịch?",
+   "a": "Dung dịch formalin đệm trung tính 10% (10% neutral buffered formalin). Thể tích dung dịch cố định trong lọ tối thiểu phải gấp 10 đến 20 lần thể tích của mẫu mô sinh thiết để đảm bảo ngấm đều và cố định hoàn toàn mẫu bệnh phẩm."
+  },
+  {
+   "q": "Thời điểm cắt chỉ khâu biểu bì tiêu chuẩn ở vùng mặt so với vùng thân mình và chi là bao nhiêu ngày?",
+   "a": "Ở vùng mặt vết thương lành nhanh và yêu cầu thẩm mỹ cao nên cắt chỉ sau 5 đến 7 ngày để tránh sẹo chân chỉ hình bậc thang; ở vùng thân mình, da đầu và các chi nơi lực căng lớn và biểu mô hóa chậm hơn, chỉ khâu ngoài da thường được lưu từ 10 đến 14 ngày."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Để giảm thiểu tối đa nguy cơ hình thành nón đứng (standing cone hay tai chó) khi thiết kế đường rạch hình thoi (fusiform excision), thông số hình học tiêu chuẩn cần tuân thủ là gì?",
+   "o": [
+    "Tỷ lệ chiều dài trên chiều rộng 3:1 đến 4:1 với góc ở hai đỉnh khoảng 30 độ.",
+    "Tỷ lệ chiều dài trên chiều rộng 1:1 tạo hình vuông bo tròn với góc 90 độ.",
+    "Tỷ lệ chiều dài trên chiều rộng 2:1 với góc ở hai đỉnh tù rộng 60 độ.",
+    "Tỷ lệ chiều dài trên chiều rộng 6:1 với góc đỉnh cực nhọn dưới 10 độ."
+   ],
+   "a": 0,
+   "e": "Theo Bolognia chương 146, để hai mép cắt khép sát phẳng mà không đùn ép mô ở hai góc đỉnh, đường cắt hình thoi cần có tỷ lệ chiều dài gấp 3 đến 4 lần chiều rộng và góc tạo bởi hai đỉnh nhọn khoảng 30 độ (30-45 độ)."
+  },
+  {
+   "q": "Khi một tổn thương nghi ngờ nốt ruồi không điển hình (atypical melanocytic nevus) cần sinh thiết chẩn đoán nhưng không thể cắt trọn ngay, kỹ thuật nào sau đây được ưu tiên lựa chọn để bảo đảm đánh giá được chiều sâu mô học của tổn thương?",
+   "o": [
+    "Sinh thiết nạo nông bằng thìa nạo curette.",
+    "Sinh thiết cạo nông chỉ lấy lớp thượng bì.",
+    "Sinh thiết cạo đĩa sâu (saucerization/deep shave).",
+    "Đốt điện phá hủy toàn bộ tổn thương bề mặt."
+   ],
+   "a": 2,
+   "e": "Sinh thiết cạo đĩa sâu (saucerization) sử dụng lưỡi dao uốn cong cắt sâu xuống trung bì lưới hoặc mỡ nông dưới tổn thương, cho phép nhà giải phẫu bệnh đánh giá toàn diện cấu trúc vi thể và độ sâu xâm lấn nếu có u hắc tố."
+  },
+  {
+   "q": "Một bệnh nhân có nốt đỏ nghi ngờ viêm mô mỡ (erythema nodosum) ở cẳng chân cần sinh thiết xác định chẩn đoán. Phương pháp sinh thiết nào sau đây là chuẩn xác nhất?",
+   "o": [
+    "Sinh thiết cạo nông lớp thượng bì và trung bì nhú.",
+    "Sinh thiết bấm nhỏ đường kính 2 mm đến hết trung bì.",
+    "Sinh thiết rạch hình thoi sâu lấy trọn vẹn mô mỡ dưới da.",
+    "Chọc hút tế bào học bằng kim nhỏ (FNA) mô dưới da."
+   ],
+   "a": 2,
+   "e": "Viêm mô mỡ (panniculitis) tổn thương nằm sâu ở các tiểu thùy hoặc vách mỡ hạ bì; kim bấm nông thường chỉ lấy được trung bì xơ. Kỹ thuật bắt buộc là sinh thiết rạch (incisional biopsy) lấy đủ trung bì và mảng mỡ dưới da sâu đến tận cân cơ."
+  },
+  {
+   "q": "Khi thực hiện sinh thiết bấm (punch biopsy), động tác kỹ thuật nào sau đây giúp tạo ra khuyết hổng hình elip dễ khâu đóng theo đường căng da RSTL?",
+   "o": [
+    "Dùng tay căng da theo hướng vuông góc với đường căng da RSTL khi ấn bấm kim.",
+    "Kéo căng da song song tuyệt đối với đường căng da RSTL trước khi xoay kim.",
+    "Xoay tròn lưỡi dao bấm ngược chiều kim đồng hồ liên tục 360 độ.",
+    "Ấn dập thẳng đứng lưỡi kim bấm mà không được xoay tròn cổ tay."
+   ],
+   "a": 0,
+   "e": "Khi căng kéo da vuông góc với RSTL rồi bấm một lỗ tròn, khi thả tay ra lực đàn hồi tự nhiên của da sẽ kéo lỗ tròn dẹt lại thành hình oval thuôn dài song song với RSTL, giúp đóng mép bằng một mũi khâu rất phẳng và đẹp."
+  },
+  {
+   "q": "Kỹ thuật tạo hình chữ M (M-plasty) ở một đầu của đường cắt hình thoi nhằm mục đích chính nào sau đây?",
+   "o": [
+    "Tăng gấp đôi lực căng kéo mép mổ để tránh bung chỉ.",
+    "Rút ngắn tổng chiều dài của vết sẹo mổ và tránh lấn vào ranh giới giải phẫu tự nhiên kề cận.",
+    "Tạo đường rạch uốn lượn để sẹo lộ rõ và dễ theo dõi u tái phát.",
+    "Loại bỏ hoàn toàn yêu cầu phải bóc tách giải phóng vạt da dưới đáy vết mổ."
+   ],
+   "a": 1,
+   "e": "M-plasty thay thế một đỉnh nhọn dài vươn xa bằng hai đỉnh nhọn ngắn hơn tạo thành hình chữ M, giúp rút ngắn chiều dài đường sẹo khoảng 30% và ngăn ngừa đường mổ lấn qua các mốc giải phẫu tự do như viền môi hay bờ mi."
+  },
+  {
+   "q": "Mũi khâu nào sau đây đi sâu qua đáy vết thương rồi quay nông lại sát bờ mép da, có tác dụng lộn mép da (eversion) mạnh nhất và xóa bỏ khoảng chết hiệu quả?",
+   "o": [
+    "Mũi khâu vắt liên tục đơn giản (simple running).",
+    "Mũi khâu đệm dọc (vertical mattress suture).",
+    "Mũi khâu luồn dưới biểu bì liên tục (running subcuticular).",
+    "Mũi khâu túi rút quanh chu vi (pursestring suture)."
+   ],
+   "a": 1,
+   "e": "Mũi đệm dọc với kỹ thuật xa-xa (sâu) và gần-gần (nông) tạo ra lực đẩy hướng tâm ở đáy và kéo lộn mép biểu bì nhô cao lên (eversion), giúp hai mép tiếp xúc diện rộng và sẹo liền phẳng đẹp sau khi cắt chỉ."
+  },
+  {
+   "q": "Trong quá trình phẫu thuật cắt u da, việc bóc tách giải phóng vạt mô (undermining) quanh mép khuyết hổng nên được tiến hành ở tầng giải phẫu nào để vừa an toàn vừa hiệu quả?",
+   "o": [
+    "Nằm ngay sát màng đáy giữa lớp biểu bì và trung bì nhú.",
+    "Nằm sâu bên dưới các nhánh dây thần kinh vận động mặt.",
+    "Nằm trong lớp mỡ dưới da nông hoặc ngay trên bình diện cân cơ.",
+    "Nằm sát lớp màng xương của tất cả các xương bản sọ."
+   ],
+   "a": 2,
+   "e": "Bình diện bóc tách tối ưu và tương đối vô mạch là nằm trong lớp mỡ dưới da (subcutaneous fat) hoặc ngay trên mặt phẳng cân cơ (fascial plane), ngang với bình diện đáy của vết cắt hình thoi."
+  },
+  {
+   "q": "Khi đóng một vết mổ hình thoi có hai bên mép cắt dài ngắn không đều nhau, phương pháp khâu đơn giản nào giúp dàn đều mô thừa để tránh tạo tai chó lớn?",
+   "o": [
+    "Khâu liên tục từ một góc đỉnh nhọn ép dồn sang đầu đỉnh đối diện.",
+    "Áp dụng quy tắc chia đôi (rule of halves) đặt mũi khâu ở điểm giữa liên tiếp.",
+    "Cắt bỏ hoàn toàn bên mép ngắn để hai bên cùng thụt sâu vào trong.",
+    "Kéo căng cực đại mép ngắn bằng kìm bấm ghim kim loại không tiêu."
+   ],
+   "a": 1,
+   "e": "Quy tắc chia đôi (rule of halves): đặt mũi khâu chính giữa vết thương, sau đó tiếp tục chia đôi từng đoạn còn lại giúp chia nhỏ và phân tán đều độ chênh lệch chiều dài dọc theo mép khâu, tạo đường sẹo cong nhẹ tự nhiên."
+  },
+  {
+   "q": "Để cầm máu khẩn cấp một điểm mạch máu đang phun máu ở đáy vết mổ mà việc đốt điện tại chỗ không hiệu quả hoặc có nguy cơ cháy mô xung quanh, mũi khâu cầm máu nào sau đây là chuẩn mực?",
+   "o": [
+    "Mũi khâu số 8 (figure-of-eight stitch).",
+    "Mũi khâu luồn dưới biểu bì liên tục (subcuticular).",
+    "Mũi khâu đệm ngang ngoài da nông.",
+    "Mũi dán keo sinh học trên bề mặt da."
+   ],
+   "a": 0,
+   "e": "Mũi khâu số 8 xuyên qua mô quanh mạch máu và thắt lại tạo lực ép chéo bốn phía bao quanh mạch máu, là phương pháp thắt cầm máu đáng tin cậy nhất trong phẫu thuật da."
+  },
+  {
+   "q": "Một bệnh nhân vừa được phẫu thuật cắt bỏ tổn thương u da lành tính ở giữa má. Thời điểm thích hợp nhất để hẹn bệnh nhân đến cắt chỉ khâu biểu bì là khi nào?",
+   "o": [
+    "Sau phẫu thuật 2 đến 3 ngày.",
+    "Sau phẫu thuật 5 đến 7 ngày.",
+    "Sau phẫu thuật 14 đến 21 ngày.",
+    "Sau phẫu thuật 28 ngày."
+   ],
+   "a": 1,
+   "e": "Vết khâu ở mặt có tuần hoàn nuôi dưỡng dồi dào nên liền nhanh; chỉ khâu da vùng mặt được cắt vào ngày thứ 5 đến thứ 7 để ngăn ngừa biến chứng sẹo bậc thang và vết hằn chân chỉ vĩnh viễn."
+  },
+  {
+   "q": "Dung dịch sát trùng nào sau đây có hoạt tính diệt khuẩn kéo dài rất tốt nhưng cần tuyệt đối tránh để tiếp xúc trực tiếp với giác mạc và tai giữa vì nguy cơ gây độc giác mạc và điếc tiếp nhận?",
+   "o": [
+    "Dung dịch cồn y tế Isopropyl alcohol 70%.",
+    "Dung dịch povidone-iodine nồng độ 10%.",
+    "Dung dịch chlorhexidine gluconate (Hibiclens).",
+    "Dung dịch oxy già hydrogen peroxide 3%."
+   ],
+   "a": 2,
+   "e": "Chlorhexidine là chất sát khuẩn phổ rộng cực tốt nhưng có độc tính cao trên biểu mô giác mạc (viêm giác mạc hoại tử) và độc thần kinh thính giác nếu lọt vào tai giữa qua màng nhĩ thủng (ototoxicity)."
+  }
+ ],
+ "imgq": [],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

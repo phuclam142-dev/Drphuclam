@@ -1,0 +1,297 @@
+{
+ "ch": 61,
+ "section": 9,
+ "title_vi": "U xơ thần kinh và Xơ cứng củ",
+ "title_en": "Neurofibromatosis and Tuberous Sclerosis",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Trình bày tiêu chuẩn chẩn đoán lâm sàng và cơ chế di truyền của bệnh u xơ thần kinh týp 1 (NF1).",
+  "Phân biệt các dạng u xơ thần kinh (dưới da, dạng đám rối) và đánh giá nguy cơ ác tính hóa thành MPNST.",
+  "Phân biệt NF1 với hội chứng Legius, u xơ thần kinh týp 2 (NF2) và bệnh schwannoma (schwannomatosis).",
+  "Nắm vững các tiêu chuẩn chính và tiêu chuẩn phụ trong chẩn đoán phức hợp xơ cứng củ (tuberous sclerosis complex - TSC).",
+  "Mô tả các biến chứng nội tạng quan trọng (SEGA, rhabdomyoma, angiomyolipoma, LAM) và vai trò của thuốc ức chế mTOR trong điều trị xơ cứng củ."
+ ],
+ "read": [
+  {
+   "t": "Tổng quan và phân loại u xơ thần kinh (Introduction and classification of neurofibromatosis)"
+  },
+  {
+   "t": "Gen NF1, neurofibromin và cơ chế sinh u (The NF1 gene, neurofibromin, and pathogenesis)"
+  },
+  {
+   "t": "Đặc điểm lâm sàng và tiêu chuẩn chẩn đoán NF1 (Clinical features and diagnostic criteria of NF1)"
+  },
+  {
+   "t": "Các thể u xơ thần kinh đặc biệt, hội chứng Legius và NF2 (Variants of NF, Legius syndrome, and NF2)"
+  },
+  {
+   "t": "Gen TSC1, TSC2 và con đường dẫn truyền tín hiệu mTOR (TSC genes, hamartin/tuberin, and mTOR pathway)"
+  },
+  {
+   "t": "Tổn thương da và niêm mạc trong xơ cứng củ (Cutaneous and mucocutaneous findings in tuberous sclerosis)"
+  },
+  {
+   "t": "Tổn thương hệ thần kinh, mắt và nội tạng trong xơ cứng củ (Systemic and organ involvement in tuberous sclerosis)"
+  },
+  {
+   "t": "Tiêu chuẩn chẩn đoán và hướng dẫn điều trị xơ cứng củ (Diagnostic criteria and management of tuberous sclerosis)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Cơ chế tác động phân tử của protein neurofibromin (được mã hóa bởi gen NF1 trên nhiễm sắc thể 17q11.2) là gì?",
+   "a": "Neurofibromin là protein kích hoạt GTPase (GAP), có vai trò điều hòa ức chế con đường Ras bằng cách thúc đẩy quá trình thủy phân Ras-GTP hoạt động thành Ras-GDP bất hoạt."
+  },
+  {
+   "q": "Kể tên 7 tiêu chuẩn chẩn đoán lâm sàng của bệnh u xơ thần kinh týp 1 (NF1) theo tiêu chuẩn của Viện Sức khỏe Quốc gia Hoa Kỳ (NIH)?",
+   "a": "Từ 6 dát cà phê sữa trở lên, từ 2 u xơ thần kinh bất kỳ hoặc 1 u xơ thần kinh dạng đám rối, tàn nhang nách/bẹn, u thần kinh đệm thị giác, từ 2 nốt Lisch ở mống mắt, tổn thương xương đặc trưng, và có người thân bậc một mắc bệnh."
+  },
+  {
+   "q": "Kích thước tối thiểu của các dát cà phê sữa để đạt tiêu chuẩn chẩn đoán bệnh NF1 ở trẻ trước và sau dậy thì là bao nhiêu?",
+   "a": "Đường kính lớn nhất phải trên 5 mm ở trẻ em trước tuổi dậy thì và trên 15 mm ở người sau tuổi dậy thì (cần ít nhất 6 tổn thương)."
+  },
+  {
+   "q": "Dấu hiệu lâm sàng đặc trưng khi thăm khám sờ nắn u xơ thần kinh ở da (cutaneous neurofibroma) là gì?",
+   "a": "Dấu hiệu lọt khuyết (buttonholing sign): khi dùng ngón tay ấn nhẹ trực tiếp vào khối u, tổn thương mềm và tụt sâu vào bên trong lớp trung bì."
+  },
+  {
+   "q": "Đặc điểm giải phẫu và nguy cơ chuyển dạng ác tính của u xơ thần kinh dạng đám rối (plexiform neurofibroma) là gì?",
+   "a": "Tổn thương chạy dọc theo các nhánh thần kinh sờ như 'túi giun' (bag of worms), có thể xâm lấn sâu và có nguy cơ tiến triển thành u vỏ bao thần kinh ngoại biên ác tính (MPNST) với tỷ lệ tích lũy khoảng 8–13% trọn đời."
+  },
+  {
+   "q": "Điểm phân biệt then chốt giữa hội chứng Legius (đột biến SPRED1) và bệnh u xơ thần kinh týp 1 (NF1) là gì?",
+   "a": "Hội chứng Legius có dát cà phê sữa và tàn nhang vùng nếp kẽ, nhưng hoàn toàn không xuất hiện u xơ thần kinh, nốt Lisch hay u thần kinh đệm thị giác."
+  },
+  {
+   "q": "U xơ thần kinh týp 2 (NF2) do đột biến gen nào trên nhiễm sắc thể nào và biểu hiện khối u kinh điển nhất là gì?",
+   "a": "Đột biến gen NF2 mã hóa protein merlin (schwannomin) trên nhiễm sắc thể 22q12; đặc trưng kinh điển nhất là u schwannoma thần kinh tiền đình ốc tai hai bên."
+  },
+  {
+   "q": "Cơ chế phân tử dẫn đến sự hình thành các khối u mô thừa (hamartoma) trong bệnh xơ cứng củ (TSC) là gì?",
+   "a": "Đột biến mất chức năng gen TSC1 (hamartin, 9q34) hoặc TSC2 (tuberin, 16p13.3) làm mất phức hợp ức chế Rheb, dẫn đến hoạt hóa liên tục và quá mức phức hợp mTORC1."
+  },
+  {
+   "q": "Các dát giảm sắc tố hình lá tần bì (ash-leaf spots) trong xơ cứng củ thường xuất hiện ở thời điểm nào và cần bao nhiêu dát để đạt tiêu chuẩn chính?",
+   "a": "Thường hiện diện ngay từ lúc mới sinh hoặc trong vài tháng đầu đời; cần ít nhất 3 dát giảm sắc tố với đường kính tối thiểu 5 mm để tính là một tiêu chuẩn chính."
+  },
+  {
+   "q": "Mảng da sần da heo (shagreen patch) trong xơ cứng củ về bản chất mô học là loại tổn thương gì và thường khu trú ở đâu?",
+   "a": "Là bớt mô liên kết collagen (collagenoma); biểu hiện bằng mảng da nổi gờ màu da hoặc vàng nhạt, bề mặt sần sùi lỗ rỗ như da heo, thường gặp nhất ở vùng thắt lưng cùng."
+  },
+  {
+   "q": "U xơ quanh móng và dưới móng (u Koenen) trong xơ cứng củ thường xuất hiện vào giai đoạn nào và ở vị trí nào ưu thế?",
+   "a": "Thường bắt đầu xuất hiện vào tuổi dậy thì hoặc thanh thiếu niên, hiếm khi thấy ở trẻ nhỏ sơ sinh; gặp ở ngón chân nhiều hơn rõ rệt so với ngón tay."
+  },
+  {
+   "q": "Khối u tim bẩm sinh thường gặp nhất ở trẻ sơ sinh mắc bệnh xơ cứng củ là gì và diễn tiến tự nhiên của u ra sao?",
+   "a": "U cơ vân tim (cardiac rhabdomyoma); phát hiện từ giai đoạn bào thai hoặc sơ sinh ở 50–65% bệnh nhân, phần lớn khối u có xu hướng tự thoái triển dần theo tuổi."
+  },
+  {
+   "q": "Hai tổn thương thận đặc trưng và nguy cơ biến chứng cấp cứu của khối u thận trong xơ cứng củ là gì?",
+   "a": "U cơ mỡ mạch thận (angiomyolipoma - AML) và nang thận; nguy cơ cấp cứu là vỡ khối u AML gây xuất huyết lớn khoang sau phúc mạc (hội chứng Wunderlich) khi kích thước u vượt quá 4 cm."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Khám đèn khe ở một thiếu niên 14 tuổi nghi ngờ mắc bệnh u xơ thần kinh týp 1 phát hiện các nốt sẩn màu vàng nâu nhô nhẹ trên bề mặt mống mắt. Bản chất của các nốt này là gì?",
+   "o": [
+    "U mô thừa lành tính của mống mắt",
+    "Khối u tế bào hắc tố ác tính thể nốt",
+    "U xơ thần kinh phát triển trong tiền phòng",
+    "Lắng đọng phức hợp canxi thể vi thể"
+   ],
+   "a": 0,
+   "e": "Nốt Lisch là các u mô thừa tế bào hắc tố lành tính (melanocytic hamartomas) ở mống mắt, hiện diện ở hơn 90% bệnh nhân NF1 sau tuổi dậy thì, quan sát rõ nhất qua sinh hiển vi khám đèn khe."
+  },
+  {
+   "q": "Một trẻ nhỏ có nhiều dát cà phê sữa kèm u vàng dạng hạt (juvenile xanthogranuloma - JXG). Bệnh nhân này cần được tầm soát biến chứng huyết học ác tính nào sau đây?",
+   "o": [
+    "Bệnh bạch cầu tủy mạn tính thể người lớn",
+    "Bệnh bạch cầu tủy thanh thiếu niên",
+    "U lympho Hodgkin thể xơ nốt điển hình",
+    "Hội chứng suy tủy giảm tế bào toàn bộ"
+   ],
+   "a": 1,
+   "e": "Sự kết hợp giữa bệnh u xơ thần kinh týp 1 và u vàng dạng hạt ở trẻ nhỏ làm tăng nguy cơ phát triển bệnh bạch cầu tủy thanh thiếu niên (juvenile myelomonocytic leukemia - JMML)."
+  },
+  {
+   "q": "Dị tật cấu trúc xương đặc trưng thường gặp nhất ở trẻ sơ sinh hoặc trẻ nhỏ mắc bệnh u xơ thần kinh týp 1 là bất thường nào sau đây?",
+   "o": [
+    "Tiêu chỏm xương đùi vô mạch hai bên",
+    "Gãy lún đốt sống thắt lưng đa tầng",
+    "Cong xương chày kèm khớp giả bẩm sinh",
+    "Loạn sản cánh lớn xương bướm đơn độc"
+   ],
+   "a": 2,
+   "e": "Bất thường xương điển hình của NF1 bao gồm mỏng vỏ các xương dài dẫn đến cong xương chày bẩm sinh và hình thành khớp giả (pseudarthrosis), cùng với loạn sản cánh xương bướm."
+  },
+  {
+   "q": "Thuốc điều trị trúng đích toàn thân nào đã được chứng minh hiệu quả làm thu nhỏ kích thước khối u xơ thần kinh dạng đám rối không mổ được ở bệnh nhân NF1?",
+   "o": [
+    "Thuốc ức chế tyrosine kinase imatinib",
+    "Thuốc ức chế thụ thể VEGF bevacizumab",
+    "Thuốc kháng thể đơn dòng kháng CD20",
+    "Thuốc ức chế MEK như selumetinib"
+   ],
+   "a": 3,
+   "e": "Selumetinib là thuốc ức chế enzym MEK1/2 thuộc con đường truyền tín hiệu Ras-MAPK, giúp giảm thể tích u xơ thần kinh dạng đám rối không thể phẫu thuật ở trẻ em mắc NF1."
+  },
+  {
+   "q": "Đột biến mất đoạn lớn liên quan đến cả gen TSC2 và gen PKD1 lân cận trên nhiễm sắc thể 16p13.3 dẫn đến hội chứng gen liền kề với biểu hiện nào sau đây?",
+   "o": [
+    "Bệnh thận đa nang nặng khởi phát sớm ở trẻ sơ sinh",
+    "Bất sản thận bẩm sinh hai bên kèm suy hô hấp sơ sinh",
+    "Ung thư biểu mô tế bào thận thể tủy xâm lấn nhanh",
+    "Nhiễm toan ống thận đoạn xa kèm lắng đọng sỏi canxi"
+   ],
+   "a": 0,
+   "e": "Hội chứng gen liền kề TSC2/PKD1 gây ra bệnh thận đa nang nặng xuất hiện ngay giai đoạn sơ sinh hoặc thời thơ ấu, dẫn đến suy thận tiến triển nhanh chóng."
+  },
+  {
+   "q": "Trong các tiêu chuẩn chẩn đoán bệnh xơ cứng củ (TSC), tổn thương da nào sau đây được xếp vào nhóm tiêu chuẩn phụ (minor feature)?",
+   "o": [
+    "Bớt mô liên kết mảng da sần vùng lưng thắt lưng",
+    "Nhiều dát giảm sắc tố dạng giọt mưa confetti",
+    "Khối u xơ mạch phân bố đối xứng hai bên má",
+    "Các u xơ quanh móng không do chấn thương ngón"
+   ],
+   "a": 1,
+   "e": "Các dát giảm sắc tố dạng giọt mưa ('confetti' skin lesions) là tiêu chuẩn phụ. Các tổn thương: u xơ mạch mặt, u xơ quanh móng, mảng shagreen và từ 3 dát lá tần bì trở lên đều là tiêu chuẩn chính."
+  },
+  {
+   "q": "Biến chứng phổi nguy hiểm đặc trưng xuất hiện chủ yếu ở phụ nữ trẻ trong độ tuổi sinh đẻ mắc bệnh xơ cứng củ là bệnh lý nào?",
+   "o": [
+    "Bệnh xơ phổi vô căn lan tỏa kèm tạo kén khí",
+    "Viêm phổi kẽ tăng bạch cầu ái toan cấp tính",
+    "Tăng sinh cơ trơn mạch bạch huyết ở phổi",
+    "Thuyên tắc huyết khối động mạch phổi tái diễn"
+   ],
+   "a": 2,
+   "e": "Bệnh tăng sinh cơ trơn mạch bạch huyết (lymphangioleiomyomatosis - LAM) ở phổi gặp gần như tuyệt đối ở phụ nữ trưởng thành mắc TSC, gây khó thở tiến triển và tràn khí màng phổi tự phát."
+  },
+  {
+   "q": "Khối u nội sọ nằm cạnh lỗ Monro có thể phát triển gây tắc nghẽn lưu thông dịch não tủy và tràn dịch não thất ở bệnh nhân xơ cứng củ là gì?",
+   "o": [
+    "U nguyên bào thần kinh đệm đa hình ác tính",
+    "U màng não nội tủy thất có vôi hóa rải rác",
+    "U sọ hầu cuống phễu xâm lấn cấu trúc thần kinh",
+    "U tế bào hình sao khổng lồ dưới màng nội tủy"
+   ],
+   "a": 3,
+   "e": "U tế bào hình sao khổng lồ dưới màng nội tủy (SEGA) thường xuất hiện gần lỗ Monro, có thể to lên gây tắc nghẽn dẫn lưu não thất và tăng áp lực nội sọ cấp tính."
+  },
+  {
+   "q": "Nhóm thuốc ức chế phân tử đích nào được phê duyệt điều trị khối u SEGA và u cơ mỡ mạch thận (AML) ở bệnh nhân xơ cứng củ?",
+   "o": [
+    "Thuốc ức chế phức hợp mTOR toàn thân",
+    "Các thuốc ức chế thụ thể tyrosine kinase",
+    "Kháng thể đơn dòng ức chế yếu tố TNF-alpha",
+    "Thuốc ức chế phân bào nhóm alkyl hóa mạnh"
+   ],
+   "a": 0,
+   "e": "Thuốc ức chế mTOR (như everolimus và sirolimus) nhắm trúng cơ chế sinh bệnh học quá hoạt mTORC1 trong TSC, giúp làm thoái triển khối u SEGA, u cơ mỡ mạch thận và u xơ mạch mặt."
+  },
+  {
+   "q": "Một trẻ 2 tuổi có tiền sử co thắt co giật sơ sinh kiểu gập người (hội chứng West). Dấu hiệu khám da bằng đèn Wood quan trọng nhất để gợi ý nguyên nhân là gì?",
+   "o": [
+    "Phát hiện các dát sẫm màu bờ viền vỏ sò răng cưa",
+    "Tìm các dát giảm sắc tố hình lá tần bì rải rác",
+    "Xác định các vết trợt đỏ bóng sáng phát huỳnh quang",
+    "Đánh giá tình trạng giãn mao mạch dạng mạng nhện"
+   ],
+   "a": 1,
+   "e": "Hội chứng West (co thắt cơ trẻ nhũ nhi) thường là biểu hiện thần kinh đầu tiên của xơ cứng củ. Chiếu đèn Wood giúp phát hiện rõ các dát giảm sắc tố hình lá tần bì (ash-leaf spots) ở trẻ sơ sinh da sáng."
+  },
+  {
+   "q": "Đặc điểm dịch tễ và di truyền của bệnh xơ cứng củ (tuberous sclerosis complex) là gì?",
+   "o": [
+    "Di truyền lặn liên kết nhiễm sắc thể giới tính X",
+    "Tất cả trường hợp đều có bố mẹ biểu hiện bệnh",
+    "Di truyền trội NST thường, khoảng hai phần ba là đột biến mới",
+    "Di truyền qua ty thể theo dòng mẹ với biểu hiện biến thiên"
+   ],
+   "a": 2,
+   "e": "TSC di truyền trội trên nhiễm sắc thể thường với độ thấm cao nhưng tính biểu hiện rất đa dạng. Khoảng hai phần ba (60–70%) các ca bệnh xuất hiện do đột biến gen mới ngẫu nhiên (spontaneous new mutations)."
+  },
+  {
+   "q": "Dấu hiệu bất thường ở răng miệng được tính vào tiêu chuẩn phụ trong chẩn đoán xác định phức hợp xơ cứng củ là gì?",
+   "o": [
+    "Răng cửa hình xẻng kèm dị tật thiếu răng bẩm sinh",
+    "Tình trạng mọc răng chậm toàn bộ hai hàm trên dưới",
+    "Phì đại lợi lan tỏa bao phủ toàn bộ cung răng hàm",
+    "Có từ ba vết lõm rỗ men răng trở lên ở hàm răng"
+   ],
+   "a": 3,
+   "e": "Sự hiện diện từ ba vết lõm khuyết men răng trở lên (>=3 dental enamel pits) hoặc từ 2 u xơ trong miệng trở lên là các tiêu chuẩn phụ trong hệ thống tiêu chuẩn chẩn đoán quốc tế TSC."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "61.4",
+   "img": "c061/61.4.jpg",
+   "kind": "lamsang",
+   "q": "Hình ảnh nhiều nốt sẩn mềm, màu da và hồng nhạt nổi gờ trên thân mình của một bệnh nhân có nhiều dát màu nâu nhạt. Chẩn đoán tổn thương phù hợp nhất là gì?",
+   "o": [
+    "Nhiều u xơ thần kinh ở da",
+    "Các u hạt vàng phát ban lan tỏa",
+    "Nhiều u mỡ lành tính dưới da",
+    "U mềm lây tiến triển thành nốt"
+   ],
+   "a": 0,
+   "e": "Hình 61.4 minh họa nhiều u xơ thần kinh ở da (cutaneous neurofibromas) hình vòm hoặc có cuống, màu da hoặc hồng nhạt ở bệnh nhân NF1. Sờ mềm và có dấu hiệu ấn lọt khuyết đặc trưng.",
+   "cap": "Hình 61.4: Nhiều u xơ thần kinh ở da.",
+   "cap_en": "Fig. 61.4 Multiple cutaneous neurofibromas."
+  },
+  {
+   "id": "61.6",
+   "img": "c061/61.6.jpg",
+   "kind": "lamsang",
+   "q": "Hình ảnh một khối phì đại mềm lớn thâm nhiễm lan tỏa ở mô dưới da chi, sờ nắn có cảm giác như túi giun. Chẩn đoán tổn thương phù hợp nhất là gì?",
+   "o": [
+    "Dị tật tĩnh mạch bạch huyết bẩm sinh",
+    "U xơ thần kinh dạng đám rối",
+    "U mỡ xâm lấn cơ vân kích thước lớn",
+    "Bướu máu trẻ em thể thâm nhiễm sâu"
+   ],
+   "a": 1,
+   "e": "Hình 61.6 thể hiện u xơ thần kinh dạng đám rối (plexiform neurofibroma) thâm nhiễm dọc theo thân thần kinh, sờ nắn kinh điển như 'túi giun' (bag of worms), là tổn thương đặc thù của NF1 và có nguy cơ hóa ác tính.",
+   "cap": "Hình 61.6: U xơ thần kinh dạng đám rối.",
+   "cap_en": "Fig. 61.6 Plexiform neurofibroma."
+  },
+  {
+   "id": "61.16",
+   "img": "c061/61.16.jpg",
+   "kind": "lamsang",
+   "q": "Hình ảnh mảng thâm nhiễm nổi gờ màu vàng nhạt, bề mặt sần sùi lỗ rỗ dạng da heo ở vùng thắt lưng cùng của một trẻ vị thành niên. Chẩn đoán tổn thương phù hợp nhất là gì?",
+   "o": [
+    "Bớt hắc tố bẩm sinh kích thước lớn",
+    "Mảng u vàng củ vùng tì đè kéo dài",
+    "Bớt mô liên kết mảng shagreen",
+    "Xơ cứng bì khu trú thể mảng dày sừng"
+   ],
+   "a": 2,
+   "e": "Hình 61.16 là bớt mô liên kết collagen (mảng shagreen) điển hình ở vùng thắt lưng cùng trong bệnh xơ cứng củ, với bề mặt sần bì lõm lỗ chân lông giống da heo hoặc vỏ quả cam.",
+   "cap": "Hình 61.16: Bớt mô liên kết (mảng shagreen) trong bệnh xơ cứng củ.",
+   "cap_en": "Fig. 61.16 Connective tissue nevus (shagreen patch) in tuberous sclerosis."
+  },
+  {
+   "id": "61.17",
+   "img": "c061/61.17.jpg",
+   "kind": "lamsang",
+   "q": "Hình ảnh các khối u sần màu hồng chắc xuất phát từ nếp gấp quanh móng chân làm biến dạng phiến móng ở một thiếu nữ. Chẩn đoán tổn thương phù hợp nhất là gì?",
+   "o": [
+    "Hạt cơm thông thường quanh móng ngón chân",
+    "U xơ thần kinh đơn độc vùng đầu chi",
+    "U hạt mủ tái phát dưới phiến móng",
+    "U xơ quanh móng hay khối u Koenen"
+   ],
+   "a": 3,
+   "e": "Hình 61.17 minh họa các khối u xơ quanh móng (u Koenen) ở ngón chân của bệnh nhân xơ cứng củ, xuất hiện từ rãnh hoặc nếp gấp quanh móng, thường phát triển từ tuổi thanh thiếu niên.",
+   "cap": "Hình 61.17: U xơ quanh móng của bệnh xơ cứng củ.",
+   "cap_en": "Fig. 61.17 Periungual fibromas (Koenen tumors) of tuberous sclerosis."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

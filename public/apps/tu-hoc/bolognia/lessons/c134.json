@@ -1,0 +1,249 @@
+{
+ "ch": 134,
+ "section": 20,
+ "title_vi": "Trị liệu bằng tia cực tím",
+ "title_en": "Ultraviolet Therapy",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt được phổ bước sóng, đặc tính sinh học và chỉ định của UVB dải rộng (BB-UVB) so với UVB dải hẹp (NB-UVB).",
+  "Trình bày cơ chế phân tử và tế bào của liệu pháp quang hóa phối hợp psoralen và UVA (PUVA).",
+  "Nắm vững phác đồ, theo dõi và xử trí tác dụng phụ cấp tính và mạn tính của PUVA đường uống và PUVA ngâm tắm.",
+  "Mô tả chỉ định, liều lượng và cơ chế tác dụng của quang trị liệu tia UVA1 trong bệnh da liễu.",
+  "Hiểu rõ nguyên lý, quy trình kỹ thuật và các chỉ định chính của liệu pháp quang hóa ngoài cơ thể (ECP)."
+ ],
+ "read": [
+  {
+   "t": "Tổng quan và phổ tác dụng quang trị liệu (Introduction & Action Spectra)"
+  },
+  {
+   "t": "Quang trị liệu bằng tia UVB (Phototherapy with UVB: Broadband vs Narrowband)"
+  },
+  {
+   "t": "Laser Excimer 308 nm (Phototherapy with 308 nm Excimer Laser)"
+  },
+  {
+   "t": "Quang trị liệu bằng tia UVA1 (Phototherapy with UVA1)"
+  },
+  {
+   "t": "Liệu pháp quang hóa Psoralen kết hợp UVA (Photochemotherapy with Psoralens - PUVA)"
+  },
+  {
+   "t": "Các phác đồ PUVA đường uống và PUVA ngâm tắm (Oral and Bath PUVA Protocols)"
+  },
+  {
+   "t": "Độc tính và nguy cơ sinh ung thư da của PUVA (Side Effects & Carcinogenicity of PUVA)"
+  },
+  {
+   "t": "Liệu pháp quang hóa ngoài cơ thể (Extracorporeal Photochemotherapy - ECP)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Phổ UVB dải hẹp (NB-UVB) có bước sóng phát xạ đỉnh ở bao nhiêu và ưu điểm so với UVB dải rộng (BB-UVB)?",
+   "a": "NB-UVB sử dụng bóng đèn Philips TL-01 với bước sóng phát xạ đỉnh tại 311–313 nm, đúng đỉnh phổ tác dụng điều trị của bệnh vảy nến, ít gây đỏ da bỏng rát hơn và hiệu quả làm sạch tổn thương cao hơn BB-UVB."
+  },
+  {
+   "q": "Cơ chế tác động tế bào và miễn dịch của tia cực tím B (UVB) trong điều trị bệnh da là gì?",
+   "a": "UVB tạo các sản phẩm quang hóa DNA (cyclobutane pyrimidine dimer, 6-4 photoproduct), kích hoạt p53 gây ngưng chu kỳ tế bào và chết tế bào theo chương trình (apoptosis) ở tế bào lympho T và tế bào sừng, ức chế trục cytokine gây viêm Th1/Th17 (IL-12, IL-23, IFN-gamma) và làm suy giảm chức năng trình diện kháng nguyên của tế bào Langerhans."
+  },
+  {
+   "q": "Liều đỏ da tối thiểu (Minimal Erythema Dose - MED) được định nghĩa và đánh giá như thế nào trong quang trị liệu UVB?",
+   "a": "MED là liều bức xạ tia cực tím thấp nhất tạo ra ban đỏ bờ rõ rệt trên diện tích da chiếu thử, được đọc kết quả sau 24 giờ chiếu tia."
+  },
+  {
+   "q": "Laser excimer 308 nm có ưu điểm gì nổi bật so với buồng chiếu NB-UVB toàn thân?",
+   "a": "Laser excimer 308 nm phát tia UVB đơn sắc hội tụ cho phép chiếu liều cao gấp nhiều lần MED vào trực tiếp từng mảng tổn thương khu trú (vảy nến dai dẳng, bạch biến khu trú, da đầu) mà không gây phơi nhiễm tia cho vùng da lành xung quanh."
+  },
+  {
+   "q": "Phổ bước sóng của tia UVA1 là bao nhiêu và độ sâu thâm nhập mô da ra sao?",
+   "a": "Tia UVA1 có bước sóng 340–400 nm, thâm nhập sâu qua toàn bộ lớp thượng bì đến trung bì giữa và trung bì sâu, tác động trực tiếp lên mạch máu, nguyên bào sợi, dưỡng bào và tế bào lympho T thâm nhiễm ở trung bì."
+  },
+  {
+   "q": "Cơ chế đặc hiệu giúp tia UVA1 mang lại hiệu quả điều trị trong bệnh xơ cứng bì khu trú (morphea) là gì?",
+   "a": "Tia UVA1 tạo ra các gốc oxy hóa hoạt tính (ROS), kích thích giải phóng IL-1 và IL-6 từ nguyên bào sợi, qua đó làm tăng mạnh biểu hiện của men collagenase (matrix metalloproteinase-1 / MMP-1) giúp tiêu biến các bó sợi collagen dư thừa."
+  },
+  {
+   "q": "Cơ chế quang hóa học của thuốc 8-methoxypsoralen (8-MOP) khi kết hợp với tia UVA diễn ra như thế nào?",
+   "a": "Trong bóng tối psoralen xen vào giữa các cặp base DNA; khi hấp thu photon tia UVA đầu tiên nó tạo liên kết cộng hóa trị đơn chức (monoadduct) với thymine; khi hấp thu tiếp photon UVA thứ hai, 8-MOP tạo liên kết chéo hai sợi (bifunctional interstrand cross-link) ức chế sao chép và phân chia tế bào."
+  },
+  {
+   "q": "Thời điểm đạt đỉnh và đặc điểm của phản ứng đỏ da do PUVA (PUVA erythema) khác gì so với ban đỏ do UVB?",
+   "a": "Ban đỏ do UVB đạt đỉnh sau 12–24 giờ, trong khi phản ứng đỏ da do PUVA đạt đỉnh muộn sau 48–72 giờ; do đó việc tăng liều PUVA phải thận trọng và không được chiếu hai ngày liên tiếp nếu chưa theo dõi đủ thời gian phản ứng."
+  },
+  {
+   "q": "So sánh ưu nhược điểm của PUVA ngâm tắm (bath PUVA) so với PUVA đường uống?",
+   "a": "PUVA ngâm tắm mang lại nồng độ thuốc đồng đều tại da, nồng độ thuốc trong huyết tương gần như bằng không, loại trừ hoàn toàn buồn nôn và độc tính mắt (không cần đeo kính chống UV suốt 24 giờ), nhưng nguy cơ bỏng rát tại da có thể tăng nếu không bắt đầu từ liều thấp."
+  },
+  {
+   "q": "Vì sao phối hợp PUVA và cyclosporine bị chống chỉ định tuyệt đối?",
+   "a": "Phối hợp đồng thời hoặc sử dụng cyclosporine ngay sau PUVA làm tăng vọt theo cấp số nhân nguy cơ xuất hiện các ung thư da ác tính, đặc biệt là ung thư biểu mô tế bào vảy (SCC)."
+  },
+  {
+   "q": "Nguy cơ sinh ung thư da mạn tính của liệu pháp PUVA kéo dài biểu hiện cụ thể như thế nào?",
+   "a": "PUVA làm tăng rõ rệt nguy cơ ung thư biểu mô tế bào vảy da (SCC) phụ thuộc chặt chẽ vào liều tích lũy (làm đảo ngược tỷ lệ SCC:BCC thông thường), và làm tăng nguy cơ ung thư hắc tố (melanoma) sau thời gian tiềm phục trên 15 năm ở nhóm bệnh nhân chiếu trên 200–250 lần."
+  },
+  {
+   "q": "Quy trình và chỉ định điều trị cơ bản của liệu pháp quang hóa ngoài cơ thể (Photopheresis / ECP) là gì?",
+   "a": "ECP tiến hành tách chiết bạch cầu đơn nhân máu ngoại vi qua máy gạn tách (leukapheresis), ủ với thuốc 8-MOP ở điều kiện ngoại cơ thể, chiếu xạ tia UVA rồi truyền trả lại cho bệnh nhân; chỉ định chủ yếu cho u lympho tế bào T ở da (hội chứng Sézary/mycosis fungoides đỏ da toàn thân) và bệnh ghép chống chủ (GVHD)."
+  },
+  {
+   "q": "Dấu hiệu vòng Woronoff (Woronoff ring) trong điều trị vảy nến bằng ánh sáng là gì?",
+   "a": "Là một viền da nhạt màu giảm sắc tố bao quanh mảng vảy nến, ngăn cách mảng vảy nến với vùng da lành xung quanh bị đỏ do độc tính ánh sáng sau khi chiếu tia cực tím."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh nhân nữ 28 tuổi mắc bạch biến thể lan tỏa tiến triển chậm. Liệu pháp quang học toàn thân nào hiện nay được khuyến cáo ưu tiên lựa chọn hàng đầu nhờ hiệu quả tương đương PUVA nhưng ít tác dụng phụ và màu sắc tái sắc tố phù hợp hơn?",
+   "o": [
+    "Liệu pháp tia cực tím B dải hẹp (NB-UVB) toàn thân",
+    "Liệu pháp PUVA đường uống phối hợp corticosteroid",
+    "Chiếu tia cực tím A1 (UVA1) liều cao mỗi ngày",
+    "Liệu pháp PUVA ngâm tắm với trioxsalen (TMP)"
+   ],
+   "a": 0,
+   "e": "Theo sách giáo khoa, NB-UVB là liệu pháp lựa chọn hàng đầu cho bạch biến lan tỏa vì hiệu quả tương đương PUVA đường uống, ít tác dụng phụ hơn và màu sắc da tái sắc tố tiệp màu tự nhiên hơn."
+  },
+  {
+   "q": "Bước sóng phát xạ đỉnh của bóng đèn UVB dải hẹp (NB-UVB, bóng Philips TL-01) thường được sử dụng trong quang trị liệu da liễu là bao nhiêu?",
+   "o": [
+    "Từ 290 đến 295 nm",
+    "Từ 311 đến 313 nm",
+    "Từ 320 đến 340 nm",
+    "Từ 340 đến 400 nm"
+   ],
+   "a": 1,
+   "e": "Bóng đèn NB-UVB (Philips TL-01) phát xạ đỉnh ở bước sóng 311–313 nm, nằm sát đỉnh phổ tác dụng điều trị của bệnh vảy nến nhưng tránh được các bước sóng ngắn gây bỏng rát đỏ da."
+  },
+  {
+   "q": "Cơ chế quang hóa chính của thuốc 8-methoxypsoralen (8-MOP) khi kết hợp với bức xạ tia UVA trong liệu pháp PUVA là gì?",
+   "o": [
+    "Cắt đứt hoàn toàn chuỗi kép DNA của tế bào",
+    "Ức chế chọn lọc men dihydrofolate reductase",
+    "Tạo liên kết chéo cộng hóa trị giữa hai sợi DNA",
+    "Kích hoạt trực tiếp thụ thể prostaglandin E2"
+   ],
+   "a": 2,
+   "e": "Thuốc 8-MOP xen vào DNA và khi hấp thu 2 photon tia UVA sẽ tạo liên kết chéo cộng hóa trị hai sợi (bifunctional cross-links), ức chế phân chia tế bào."
+  },
+  {
+   "q": "Bệnh nhân vảy nến xuất hiện hồng ban sưng đỏ đau sau điều trị PUVA đường uống. Thời điểm đỉnh điểm của phản ứng đỏ da do PUVA (PUVA erythema) thường xảy ra khi nào sau chiếu tia?",
+   "o": [
+    "Từ 6 đến 8 giờ",
+    "Từ 12 đến 24 giờ",
+    "Từ 48 đến 72 giờ",
+    "Từ 96 đến 120 giờ"
+   ],
+   "a": 2,
+   "e": "Phản ứng đỏ da do PUVA đạt đỉnh rất muộn sau 48–72 giờ, khác biệt rõ với đỏ da do UVB đạt đỉnh sau 12–24 giờ."
+  },
+  {
+   "q": "Liệu pháp quang hóa ngoài cơ thể (Extracorporeal photochemotherapy - ECP / photopheresis) được chỉ định và chấp thuận điều trị chủ yếu cho bệnh lý nào sau đây?",
+   "o": [
+    "Vảy nến thể mủ toàn thân bùng phát cấp tính",
+    "Bệnh u hạt đồng tâm (granuloma annulare)",
+    "Viêm da thể đồng tiền kháng corticoid bôi",
+    "U lympho tế bào T ở da (hội chứng Sézary)"
+   ],
+   "a": 3,
+   "e": "ECP được FDA phê duyệt và ứng dụng chủ yếu trong điều trị u lympho tế bào T ở da (CTCL, đặc biệt thể đỏ da toàn thân và hội chứng Sézary) cũng như bệnh ghép chống chủ (GVHD)."
+  },
+  {
+   "q": "Phối hợp điều trị nào sau đây với PUVA bị chống chỉ định tuyệt đối (categorically discouraged) do làm tăng vọt nguy cơ sinh ung thư da (carcinogenesis)?",
+   "o": [
+    "Acitretin đường uống",
+    "Corticosteroid tại chỗ",
+    "Calcipotriol bôi ngoài",
+    "Cyclosporine toàn thân"
+   ],
+   "a": 3,
+   "e": "Sử dụng phối hợp hoặc nối tiếp cyclosporine với PUVA làm tăng vọt nguy cơ sinh ung thư da ác tính, do đó bị chống chỉ định tuyệt đối."
+  },
+  {
+   "q": "Bệnh nhân điều trị bằng PUVA ngâm tắm (bath PUVA) với 8-MOP có đặc điểm dược động học nào khác biệt so với PUVA đường uống?",
+   "o": [
+    "Không gây độc tính mắt và nồng độ thuốc trong huyết tương rất thấp",
+    "Đòi hỏi bệnh nhân phải đeo kính chống tia UVA bảo vệ mắt suốt 24 giờ",
+    "Thời gian tăng nhạy cảm ánh sáng kéo dài liên tục trên 24 đến 48 giờ",
+    "Liều tích lũy tia UVA cần thiết để sạch tổn thương cao hơn nhiều lần"
+   ],
+   "a": 0,
+   "e": "Trong bath PUVA, psoralen ngấm trực tiếp tại da, nồng độ trong huyết tương không đáng kể, không gây buồn nôn hay nguy cơ độc mắt nên không cần đeo kính chống nắng 24 giờ."
+  },
+  {
+   "q": "Liệu pháp tia cực tím A1 (UVA1, 340–400 nm) đặc biệt có hiệu quả trong bệnh xơ cứng bì khu trú (morphea) chủ yếu nhờ cơ chế nào?",
+   "o": [
+    "Ức chế bài tiết mồ hôi và giảm lắng đọng sắc tố thượng bì",
+    "Làm tăng biểu hiện enzym collagenase (MMP-1) ở mô trung bì",
+    "Kích thích tăng sinh nguyên bào sợi và tăng tổng hợp collagen",
+    "Diệt trừ chọn lọc vi khuẩn kỵ khí Propionibacterium acnes"
+   ],
+   "a": 1,
+   "e": "Chiếu tia UVA1 kích thích nguyên bào sợi tăng tổng hợp enzym collagenase (MMP-1), giúp thoái biến và làm mềm các dải xơ collagen trong xơ cứng bì khu trú."
+  },
+  {
+   "q": "Nguy cơ ung thư da lâu dài nổi bật nhất và phụ thuộc liều tích lũy rõ rệt nhất ở những bệnh nhân tiếp nhận liệu pháp PUVA kéo dài là loại ung thư nào?",
+   "o": [
+    "Ung thư biểu mô tế bào đáy thể nông",
+    "Ung thư hắc tố nông lan tỏa ở lưng",
+    "Ung thư biểu mô tế bào vảy da (SCC)",
+    "Sarcoma mạch máu da vùng đầu mặt"
+   ],
+   "a": 2,
+   "e": "Nguy cơ sinh ung thư da lớn nhất của PUVA là ung thư biểu mô tế bào vảy (SCC), tăng gấp hàng chục lần và làm đảo ngược tỷ lệ SCC:BCC."
+  },
+  {
+   "q": "Bệnh nhân nam 45 tuổi mắc viêm da cơ địa đợt cấp nặng lan tỏa kháng trị với corticoid bôi. Liệu pháp quang trị liệu nào với chu trình ngắn ngày (10–15 buổi) được chứng minh hiệu quả nhanh cho các đợt bùng phát cấp tính này?",
+   "o": [
+    "PUVA đường uống phối hợp psoralen nồng độ cao",
+    "Liệu pháp tia cực tím B dải rộng liều tăng dần",
+    "Chiếu tia laser excimer 308 nm toàn thân từng vùng",
+    "Liệu pháp tia cực tím A1 (UVA1) liều trung bình đến cao"
+   ],
+   "a": 3,
+   "e": "UVA1 liều trung bình đến cao (với chu trình ngắn 10–15 buổi) đặc biệt hiệu quả trong việc cắt cơn bùng phát nặng cấp tính của viêm da cơ địa."
+  },
+  {
+   "q": "Thuốc psoralen nào sau đây dùng đường uống ít gây buồn nôn, ít ngứa và ít gây phản ứng độc quang cấp tính hơn 8-MOP, nhưng đòi hỏi liều tích lũy tia UVA cao hơn để làm sạch tổn thương?",
+   "o": [
+    "5-methoxypsoralen (5-MOP, bergapten)",
+    "8-methoxypsoralen (8-MOP, methoxsalen)",
+    "4,5',8-trimethylpsoralen (TMP, trioxsalen)",
+    "Khellin dẫn xuất chiết xuất từ thảo dược"
+   ],
+   "a": 0,
+   "e": "Thuốc 5-MOP (bergapten) ít gây độc quang hơn, không gây nôn ói và ít gây ngứa hơn 8-MOP, nhưng do tiềm năng độc quang thấp hơn nên đòi hỏi liều tích lũy UVA cao hơn để làm sạch tổn thương vảy nến."
+  },
+  {
+   "q": "Trong xác định liều đỏ da tối thiểu (MED) hoặc liều độc quang tối thiểu (MPD), thời điểm đánh giá kết quả đỏ da lần lượt là bao lâu sau khi chiếu UVB và PUVA?",
+   "o": [
+    "Đánh giá sau 1 đến 2 giờ đối với UVB và 6 đến 12 giờ đối với PUVA",
+    "Đánh giá sau 24 giờ đối với UVB và sau 48 đến 72 giờ đối với PUVA",
+    "Đánh giá sau 48 giờ đối với UVB và sau 24 đến 36 giờ đối với PUVA",
+    "Đánh giá sau 72 giờ đối với UVB và sau 96 đến 120 giờ đối với PUVA"
+   ],
+   "a": 1,
+   "e": "MED của UVB được đọc sau 24 giờ, trong khi MPD của PUVA được đọc sau 48 đến 72 giờ do phản ứng độc quang của psoralen phát triển chậm hơn."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "134.6",
+   "img": "c134/134.6.jpg",
+   "kind": "dauhieu",
+   "q": "Bệnh nhân vảy nến sau chiếu tia UVB xuất hiện ban đỏ bao quanh mảng tổn thương với một viền nhạt màu ngăn cách ở giữa (hình ảnh). Dấu hiệu viền nhạt màu này là gì?",
+   "o": [
+    "Vòng Darier nhạt màu",
+    "Vòng Woronoff (Woronoff ring)",
+    "Vòng Koebner quanh tổn thương",
+    "Vòng ban đỏ quanh sẩn mụn mủ"
+   ],
+   "a": 1,
+   "e": "Chú thích hình mô tả dạng hình bia bắn của tổn thương vảy nến thứ phát sau độc tính ánh sáng do UVB. Ban đỏ hình nhẫn ngăn cách với mảng vảy nến bởi vòng Woronoff (vùng da nhạt màu giảm sắc tố bao quanh). Hiện tượng Koebner là xuất hiện tổn thương mới tại vị trí chấn thương; dấu hiệu Auspitz là các giọt máu nhỏ khi cạo vảy nến.",
+   "cap": "Hình 134.6: Dạng hình bia bắn của các tổn thương vảy nến thứ phát sau độc tính ánh sáng do UVB. Ban đỏ hình nhẫn được ngăn cách khỏi mảng vảy nến bởi vòng Woronoff.",
+   "cap_en": "Target-like appearance of psoriatic lesions secondary to UVB phototoxicity, with annular erythema separated by Woronoff ring."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

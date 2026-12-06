@@ -1,0 +1,238 @@
+{
+ "ch": 3,
+ "section": 1,
+ "title_vi": "Sinh học Phân tử",
+ "title_en": "Molecular Biology",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Mô tả các cách xử lý mô sinh thiết và vi phẫu thu giữ bằng laser (LCM), nêu ưu nhược điểm từng cách",
+  "Giải thích nguyên lý và ứng dụng của PCR, giải trình tự DNA, RT-PCR và PCR định lượng thời gian thực",
+  "Phân biệt Western blot, ELISA, miễn dịch hóa mô, vi mảng acid nucleic và proteomics bằng khối phổ",
+  "Phân biệt chuột chuyển gen, chuột loại bỏ gen (knockout) và knockout có điều kiện (Cre-lox)",
+  "Trình bày liệu pháp gen cho da (in vivo, ex vivo, vector virus) và các phương pháp làm câm gen nhắm vào RNA (siRNA, ribozyme)"
+ ],
+ "read": [
+  {
+   "t": "Xử lý mô sinh thiết và vi phẫu thu giữ bằng laser (Tissue processing, Laser capture microdissection)"
+  },
+  {
+   "t": "Phản ứng chuỗi polymerase (Polymerase chain reaction - PCR)"
+  },
+  {
+   "t": "Giải trình tự DNA (DNA sequencing)"
+  },
+  {
+   "t": "PCR phiên mã ngược và PCR định lượng thời gian thực (RT-PCR, real-time quantitative PCR)"
+  },
+  {
+   "t": "Western blot và các kỹ thuật liên quan (Western blot, ELISA, immunoprecipitation)"
+  },
+  {
+   "t": "Vi mảng acid nucleic, tin sinh học và proteomics (Nucleic acid arrays, Bioinformatics, Mass spectrometry)"
+  },
+  {
+   "t": "Chuột chuyển gen, knockout và knockout có điều kiện (Transgenic, knockout, conditional knockout mice)"
+  },
+  {
+   "t": "Liệu pháp gen cho da và vector virus (Skin gene therapy, viral vectors)"
+  },
+  {
+   "t": "Liệu pháp nhắm vào RNA (siRNA, ribozyme, miRNA)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Sinh thiết u hắc tố có thể xử lý theo những cách nào và hạn chế của từng cách?",
+   "a": "Bốn cách: nuôi cấy mô tươi (nhiều tế bào hơn, nhưng đặc tính tế bào có thể thay đổi); chiết DNA, RNA, protein từ mô tươi (chất lượng cao nhưng không phải quần thể tế bào thuần); cố định bằng formalin (soi quang học) hoặc glutaraldehyde (soi điện tử) (cấu trúc bảo tồn tốt nhưng tế bào chết, hạn chế phân tích DNA/RNA/protein); đông lạnh nhanh (snap-freeze) rồi chiết sau hoặc cắt lạnh."
+  },
+  {
+   "q": "Vi phẫu thu giữ bằng laser (LCM) hoạt động thế nào, ưu và nhược điểm?",
+   "a": "Đặt nắp phủ màng nhiệt dẻo lên lát cắt đã nhuộm, xung laser hồng ngoại năng lượng thấp làm tan màng dính vào tế bào cần lấy, nhấc nắp để tách tế bào. Ưu điểm: quần thể tế bào rất thuần, xác định chính xác dưới kính. Nhược điểm: số tế bào ít nên quy trình chiết DNA/RNA/protein phải rất nhạy."
+  },
+  {
+   "q": "Nguyên lý và các bước của PCR?",
+   "a": "Khuếch đại một đoạn DNA đặc hiệu, cần biết trình tự (ít nhất hai đầu). Mỗi chu kỳ gồm: biến tính (>90°C), gắn mồi (50–65°C), kéo dài mồi nhờ DNA polymerase chịu nhiệt (72°C); lặp lại 30–40 chu kỳ. Sau n chu kỳ lượng sản phẩm tăng 2^n lần (35 chu kỳ khoảng 34 tỷ bản sao)."
+  },
+  {
+   "q": "Hạn chế của PCR và cách khắc phục?",
+   "a": "Do rất nhạy nên nhiễm lượng vết sản phẩm PCR gây kết quả sai. Mồi có thể gắn vào trình tự tương tự nhưng không giống hệt; khắc phục bằng hot start (polymerase chỉ hoạt động sau lần biến tính đầu) hoặc nested PCR (dùng bộ mồi thứ hai nằm bên trong bộ mồi đầu). Polymerase đôi khi gắn sai nucleotide; dùng polymerase có hoạt tính hiệu đính, tạo được sản phẩm dài đến khoảng 50 kb."
+  },
+  {
+   "q": "Nguyên lý giải trình tự DNA bằng chain termination?",
+   "a": "Dùng các analog ddATP, ddCTP, ddGTP, ddTTP gắn huỳnh quang khác màu; khi polymerase gắn analog thì tổng hợp dừng lại vì không nối được nucleotide kế tiếp. Các đoạn DNA có độ dài khác nhau được điện di (gel polyacrylamide hoặc ống mao dẫn), qua máy dò huỳnh quang để đọc thứ tự trình tự. Mỗi lần chạy thường được khoảng 500 base; khó với vùng giàu G+C; DNA phải tinh khiết, chất lượng cao."
+  },
+  {
+   "q": "RT-PCR là gì, có mấy loại mồi và cần kiểm soát lỗi nào?",
+   "a": "mRNA được reverse transcriptase (DNA polymerase phụ thuộc RNA) chuyển thành cDNA rồi khuếch đại bằng PCR. Ba loại mồi: random hexamer (6-mer, 4^6 tổ hợp), oligo dT (bám đuôi poly A) và mồi đặc hiệu gen. RNA dễ thoái hóa hơn DNA nên thường chuyển sang cDNA trước. Lỗi cần kiểm soát: Nếu mẫu RNA nhiễm DNA chứa gen quan tâm, vẫn có sản phẩm dù không có mRNA; kiểm soát bằng cách làm RT-PCR có và không có reverse transcriptase. RNA dễ thoái hóa nên kết quả âm tính có thể do mất RNA; kiểm tra chất lượng RNA bằng điện di hoặc RT-PCR gen housekeeping (gen biểu hiện ở mọi tế bào)."
+  },
+  {
+   "q": "PCR định lượng thời gian thực (real-time quantitative PCR) hoạt động thế nào?",
+   "a": "Máy chu trình nhiệt đo lượng sản phẩm sau mỗi chu kỳ. Mẫu có càng nhiều DNA/mRNA ban đầu thì tín hiệu tăng theo hàm mũ càng sớm (ít chu kỳ hơn). Dùng để đo khuếch đại gen trong ung thư, lượng ung thư tồn dư sau điều trị, lượng tác nhân gây bệnh, so sánh mức mRNA giữa các tế bào, và có thể phân biệt các dạng ghép nối (splicing) khác nhau."
+  },
+  {
+   "q": "Western blot dùng để làm gì, các bước chính và hạn chế?",
+   "a": "Đo kích thước và lượng protein trong hỗn hợp: tách protein bằng điện di gel polyacrylamide, chuyển sang màng, ủ kháng thể (sơ cấp rồi kháng thể thứ cấp), phát hiện bằng phản ứng tạo màu hoặc phát quang hóa học. Cần kháng thể đặc hiệu nhận ra protein biến tính; protein có thể thoái hóa (dùng chất ức chế protease); nền không đặc hiệu giảm bằng BSA hoặc protein sữa."
+  },
+  {
+   "q": "Phân biệt kháng thể đa dòng và đơn dòng; các kỹ thuật miễn dịch liên quan?",
+   "a": "Đa dòng nhận nhiều epitope, thu từ huyết thanh động vật được tiêm protein; đơn dòng chỉ nhận một epitope, tạo từ dung hợp lympho bào với dòng u tủy bất tử. Dot blot không có bước tách kích thước. Immunoprecipitation giữ protein ở dạng gần tự nhiên. ELISA định lượng protein bằng kháng thể đơn dòng bắt giữ; miễn dịch hóa mô cho thấy vị trí protein trong tế bào/mô."
+  },
+  {
+   "q": "Vi mảng acid nucleic (nucleic acid arrays) dùng để làm gì, nguyên lý, hạn chế?",
+   "a": "Phân tích biểu hiện hàng nghìn gen (transcriptome) trong một thí nghiệm: cRNA hoặc cDNA đánh dấu lai với các probe cố định trên bead, chip hoặc lam kính; cường độ tín hiệu phản ánh mức biểu hiện. Hạn chế: gen biểu hiện thấp có thể không phát hiện, một số cRNA không lai được, RNA phải chất lượng rất cao. Biến thể: array CGH và SNP array đo thay đổi số bản sao DNA, hỗ trợ phân loại tổn thương hắc tố không rõ về mô học (ví dụ u dạng Spitz không điển hình)."
+  },
+  {
+   "q": "Proteomics bằng khối phổ (mass spectrometry) hoạt động thế nào?",
+   "a": "Protein/peptid được tách bằng điện di gel hai chiều (điểm đẳng điện rồi kích thước) hoặc sắc ký lỏng, sau đó ion hóa mang điện dương và đo thời gian bay (time-of-flight) đến đầu dò; peptid nhỏ bay nhanh hơn. Ghi tỷ lệ khối lượng/điện tích; phần mềm tin sinh học xác định protein. Rất nhạy nhưng định lượng khó hơn đo khối lượng. Vi mảng mRNA không luôn tương ứng mức protein nên proteomics có giá trị bổ sung."
+  },
+  {
+   "q": "Chuột chuyển gen (transgenic) được tạo thế nào và giới hạn?",
+   "a": "Vi tiêm cấu trúc gen (gen + promoter/enhancer) vào trứng thụ tinh; gen tích hợp ngẫu nhiên, thường ở một vị trí, nên chuột sáng lập (founder) dị hợp tử. Biểu hiện giới hạn ở mô nhờ promoter đặc hiệu (tyrosinase cho tế bào hắc tố, keratin cho tế bào sừng). Giao hai chuột dị hợp tử để có đồng hợp tử. Hạn chế: khó điều hòa mức và thời điểm biểu hiện, gen người có thể tác dụng khác ở chuột, chỉ thêm gen nên không nghiên cứu được mất chức năng."
+  },
+  {
+   "q": "Chuột knockout và knockout có điều kiện khác nhau thế nào?",
+   "a": "Knockout dùng tế bào gốc phôi (ES cell) và tái tổ hợp tương đồng để làm mất cả hai allele ở mọi tế bào, giao hai chuột dị hợp tử thì khoảng 25% con thiếu gen; phù hợp nghiên cứu gen ức chế u. Knockout có điều kiện (Cre-lox): Cre recombinase cắt đoạn DNA giữa hai vị trí loxP, chuột mang Cre gắn promoter đặc hiệu mô lai với chuột có gen nằm giữa hai loxP; xóa gen riêng ở một mô, thêm vùng gắn tamoxifen để kiểm soát thời điểm; tránh gây chết phôi."
+  },
+  {
+   "q": "Liệu pháp gen cho da: in vivo so với ex vivo và vector virus?",
+   "a": "In vivo (tiêm trong da hoặc súng bắn gen, có thể kèm điện xung): đơn giản nhưng biểu hiện thường thoáng qua, tỷ lệ tế bào nhận gen thấp. Ex vivo: nuôi cấy keratinocyte, đưa gen (thường bằng virus), tạo da tương đương rồi ghép lại; biểu hiện lâu dài, tỷ lệ cao, có thể nhắm tế bào gốc (khoảng 1–3% keratinocyte, tập trung ở vùng bulge) nhưng phức tạp. Vector: retrovirus tích hợp (chỉ tế bào đang nhân đôi, nguy cơ sinh ung), adenovirus thoáng qua và kháng nguyên mạnh, AAV khoảng 4,5 kb."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Sau n chu kỳ PCR, lượng sản phẩm tăng bao nhiêu lần so với lượng DNA khuôn ban đầu?",
+   "o": [
+    "n lần",
+    "2n lần",
+    "2^n lần",
+    "n^2 lần"
+   ],
+   "a": 2,
+   "e": "Mỗi chu kỳ tăng gấp đôi nên sau n chu kỳ là 2^n lần (35 chu kỳ khoảng 34 tỷ bản sao)."
+  },
+  {
+   "q": "Thứ tự đúng các bước trong một chu kỳ PCR là gì?",
+   "o": [
+    "Biến tính >90°C, gắn mồi 50–65°C, kéo dài 72°C",
+    "Gắn mồi >90°C, biến tính 50–65°C, kéo dài 72°C",
+    "Kéo dài >90°C, gắn mồi 72°C, biến tính 50–65°C",
+    "Biến tính 72°C, gắn mồi >90°C, kéo dài 50–65°C"
+   ],
+   "a": 0,
+   "e": "Tách hai sợi ở trên 90°C, hạ xuống 50–65°C để mồi gắn, rồi 72°C để polymerase kéo dài."
+  },
+  {
+   "q": "Một nhóm nghiên cứu làm RT-PCR từ mẫu RNA và nghi mẫu nhiễm DNA chứa gen quan tâm. Cách kiểm soát phù hợp là gì?",
+   "o": [
+    "Tăng số chu kỳ PCR lên gấp đôi",
+    "Chuyển sang dùng mồi gắn đuôi poly A",
+    "Chạy thêm Western blot với kháng thể",
+    "Chạy mẫu có và không có reverse transcriptase"
+   ],
+   "a": 3,
+   "e": "Nếu có sản phẩm ở mẫu không có reverse transcriptase thì sản phẩm đến từ DNA nhiễm, không phải từ mRNA."
+  },
+  {
+   "q": "Trong giải trình tự DNA bằng chain termination, vì sao tổng hợp mạch dừng lại?",
+   "o": [
+    "Polymerase bị biến tính ở nhiệt độ cao",
+    "Polymerase gắn ddNTP và không nối được nucleotide kế tiếp",
+    "Mồi tách khỏi khuôn DNA sau vài chu kỳ",
+    "Gel điện di giữ các đoạn DNA lại tại chỗ"
+   ],
+   "a": 1,
+   "e": "Analog ddNTP khi được gắn vào sẽ chặn việc nối nucleotide tiếp theo, tạo các đoạn dài khác nhau."
+  },
+  {
+   "q": "Nhà nghiên cứu muốn biết mức protein và kích thước của một protein trong tế bào u hắc tố. Kỹ thuật nào phù hợp nhất?",
+   "o": [
+    "Western blot",
+    "PCR thời gian thực",
+    "Giải trình tự chuỗi kết thúc",
+    "Vi mảng acid nucleic"
+   ],
+   "a": 0,
+   "e": "Western blot dùng kháng thể đặc hiệu, cho biết cả lượng và kích thước protein."
+  },
+  {
+   "q": "Trong PCR định lượng thời gian thực, mẫu chứa nhiều mRNA ban đầu hơn sẽ cho kết quả nào?",
+   "o": [
+    "Tín hiệu chỉ xuất hiện sau nhiều chu kỳ hơn",
+    "Tín hiệu chỉ xuất hiện ở các chu kỳ cuối",
+    "Tín hiệu tăng theo hàm mũ sau ít chu kỳ hơn",
+    "Tín hiệu giữ nguyên không đổi qua các chu kỳ"
+   ],
+   "a": 2,
+   "e": "Mẫu nhiều bản sao ban đầu đạt ngưỡng phát hiện sớm hơn, sau ít chu kỳ hơn."
+  },
+  {
+   "q": "Hạn chế nào sau đây đúng với vi mảng acid nucleic?",
+   "o": [
+    "Chỉ đo được vài gen mỗi thí nghiệm",
+    "Gen biểu hiện ở mức thấp có thể không được phát hiện",
+    "Không cần RNA chất lượng cao",
+    "Không so sánh được hai mẫu trên cùng một mảng"
+   ],
+   "a": 1,
+   "e": "Vi mảng đo hàng nghìn gen, cần RNA chất lượng rất cao và có thể bỏ sót gen biểu hiện thấp."
+  },
+  {
+   "q": "Bệnh nhân có u hắc tố đầu chi (lòng bàn tay) có biến đổi gen KIT. Thuốc nhắm đích nào nêu trong chương phù hợp?",
+   "o": [
+    "Vemurafenib",
+    "Tamoxifen",
+    "Methotrexate",
+    "Imatinib"
+   ],
+   "a": 3,
+   "e": "Imatinib là thuốc ức chế KIT; vemurafenib là thuốc ức chế BRAF dùng khi có đột biến BRAF hoạt hóa."
+  },
+  {
+   "q": "Muốn gen chuyển chỉ biểu hiện ở tế bào sừng của chuột chuyển gen, nên ghép gen với thành phần nào?",
+   "o": [
+    "Promoter/enhancer của keratin",
+    "Promoter/enhancer của tyrosinase",
+    "Promoter/enhancer của melanin",
+    "Promoter/enhancer của collagen"
+   ],
+   "a": 0,
+   "e": "Promoter đặc hiệu tế bào sừng (keratin) giới hạn biểu hiện ở tế bào sừng; tyrosinase dùng cho tế bào hắc tố."
+  },
+  {
+   "q": "Giao hai chuột knockout dị hợp tử với nhau, khoảng bao nhiêu phần trăm con mất hoàn toàn gen ở mọi tế bào?",
+   "o": [
+    "10%",
+    "50%",
+    "25%",
+    "75%"
+   ],
+   "a": 2,
+   "e": "Theo quy luật Mendel, hai bố mẹ dị hợp tử cho khoảng 25% con đồng hợp tử bị mất gen."
+  },
+  {
+   "q": "Trong mô hình knockout có điều kiện Cre-lox, Cre recombinase tác động lên đâu?",
+   "o": [
+    "Promoter đặc hiệu mô của chuột",
+    "Đoạn DNA nằm giữa hai vị trí loxP",
+    "Mồi oligonucleotide của phản ứng",
+    "Đoạn mRNA nằm giữa hai ribosome"
+   ],
+   "a": 1,
+   "e": "Cre cắt và tái tổ hợp tại hai vị trí loxP, loại đoạn DNA giữa chúng, nên gen bị xóa riêng ở mô có Cre."
+  },
+  {
+   "q": "Một nhóm muốn sửa khiếm khuyết gen ở keratinocyte với biểu hiện lâu dài trong biểu bì. Cách tiếp cận phù hợp nhất là gì?",
+   "o": [
+    "Tiêm plasmid mang gen trực tiếp vào trong da người bệnh",
+    "Bắn gen bằng súng gen vào thượng bì kèm xung điện",
+    "Tiêm trực tiếp vector adenovirus vào trong da bệnh nhân",
+    "Ex vivo: đưa gen vào tế bào gốc keratinocyte rồi ghép lại"
+   ],
+   "a": 3,
+   "e": "Ex vivo cho phép nhắm tế bào gốc và đạt biểu hiện lâu dài ở tỷ lệ tế bào cao; các cách in vivo thường chỉ cho biểu hiện thoáng qua."
+  }
+ ],
+ "imgq": [],
+ "checked": "2026-11-21"
+}

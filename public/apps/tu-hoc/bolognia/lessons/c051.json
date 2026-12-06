@@ -1,0 +1,329 @@
+{
+ "ch": 51,
+ "section": 8,
+ "title_vi": "Bệnh da do dinh dưỡng",
+ "title_en": "Nutritional Diseases",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân biệt hai thể suy dinh dưỡng protein-năng lượng chính: Kwashiorkor và Marasmus về cơ chế, triệu chứng da và phù",
+  "Nhận biết các triệu chứng lâm sàng kinh điển của thiếu hụt các vitamin tan trong dầu (A, D, E, K)",
+  "Chẩn đoán các bệnh lý do thiếu hụt vitamin nhóm B hòa tan trong nước (đặc biệt B1, B2, B3/Pellagra, B6, B7/Biotin, B12)",
+  "Phát hiện sớm các dấu hiệu xuất huyết quanh nang lông và sợi tóc hình đinh ốc trong bệnh scorbut do thiếu vitamin C",
+  "Nắm vững biểu hiện da của thiếu hụt khoáng chất và nguyên tố vi lượng (kẽm, đồng trong bệnh Menkes, sắt và acid béo thiết yếu)"
+ ],
+ "read": [
+  {
+   "t": "Suy dinh dưỡng protein-năng lượng: Marasmus và Kwashiorkor"
+  },
+  {
+   "t": "Thiếu hụt acid béo thiết yếu (Essential fatty acid deficiency - EFAD)"
+  },
+  {
+   "t": "Thiếu hụt và ngộ độc vitamin tan trong dầu (Vitamins A, D, E, K)"
+  },
+  {
+   "t": "Bệnh Pellagra và thiếu hụt phức hợp vitamin B (Pellagra and B-complex vitamins)"
+  },
+  {
+   "t": "Bệnh Scorbut do thiếu hụt vitamin C (Scurvy)"
+  },
+  {
+   "t": "Viêm da đầu chi ruột và thiếu hụt kẽm (Zinc deficiency and acrodermatitis enteropathica)"
+  },
+  {
+   "t": "Bệnh Menkes và rối loạn chuyển hóa đồng (Menkes kinky hair disease)"
+  },
+  {
+   "t": "Chẩn đoán phân biệt viêm da dinh dưỡng và bệnh da ở người béo phì"
+  }
+ ],
+ "points": [
+  {
+   "q": "Điểm khác biệt lâm sàng cơ bản giữa thể suy dinh dưỡng Kwashiorkor và Marasmus là gì?",
+   "a": "Kwashiorkor do thiếu hụt protein tương đối dẫn đến phù mềm giảm albumin, bong da dạng 'sơn tróc' (flaky paint) và dấu hiệu 'cờ hiệu' ở tóc; Marasmus do thiếu hụt toàn bộ năng lượng/calo, gây teo cơ mỡ tối đa dạng 'mặt khỉ' và không có phù."
+  },
+  {
+   "q": "Dấu hiệu 'cờ hiệu' (flag sign) ở tóc trong bệnh Kwashiorkor phản ánh điều gì?",
+   "a": "Các dải màu sáng và tối xen kẽ nhau trên thân tóc tương ứng với các giai đoạn dinh dưỡng kém xen kẽ với các giai đoạn được cung cấp đủ dưỡng chất."
+  },
+  {
+   "q": "Tổn thương da dày sừng nang lông do thiếu vitamin A (phrynoderma hay bệnh da cóc) phân bố ưu thế ở đâu?",
+   "a": "Mặt duỗi của các chi (khuỷu tay, cẳng tay, đùi) và vùng mông, biểu hiện sẩn sừng nút nang lông sần sùi kèm khô da toàn thân."
+  },
+  {
+   "q": "Làm thế nào để phân biệt tăng carotene máu (carotenemia) với bệnh vàng da ứ mật trên lâm sàng?",
+   "a": "Tăng carotene máu chỉ làm vàng da ở lòng bàn tay, lòng bàn chân và rãnh mũi má, hoàn toàn không làm vàng củng mạc mắt (trong khi vàng da ứ mật làm vàng củng mạc)."
+  },
+  {
+   "q": "Bốn chữ D (4Ds) kinh điển tóm tắt các biểu hiện của bệnh Pellagra là gì?",
+   "a": "Dermatitis (viêm da nhạy cảm ánh sáng), Diarrhea (tiêu chảy), Dementia (sa sút trí tuệ/rối loạn tâm thần) và Death (tử vong nếu không điều trị)."
+  },
+  {
+   "q": "Tổn thương da đặc trưng của bệnh Pellagra ở vùng cổ và bàn tay được gọi là gì?",
+   "a": "Vòng cổ Casal (Casal necklace) ở cổ ngực và 'găng tay pellagra' ở mu bàn tay, đặc trưng bởi ban đỏ đối xứng có giới hạn rõ sau phơi nắng."
+  },
+  {
+   "q": "Hội chứng miệng - mắt - sinh dục (oral-ocular-genital syndrome) do thiếu hụt vitamin nào?",
+   "a": "Thiếu hụt vitamin B2 (riboflavin), biểu hiện viêm nứt kẽ mép (angular cheilitis), viêm teo nhú lưỡi (glossitis), viêm kết mạc và viêm da tróc vảy vùng bìu/âm hộ."
+  },
+  {
+   "q": "Tam chứng kinh điển của thiếu hụt kẽm (hoặc viêm da đầu chi ruột di truyền) là gì?",
+   "a": "Viêm da bọng nước/trợt da quanh các lỗ tự nhiên và ngọn chi, rụng tóc (alopecia) và tiêu chảy."
+  },
+  {
+   "q": "Gen nào bị đột biến trong bệnh viêm da đầu chi ruột di truyền (acrodermatitis enteropathica)?",
+   "a": "Gen SLC39A4 (mã hóa protein vận chuyển kẽm ZIP4 ở niêm mạc ruột non), di truyền lặn trên nhiễm sắc thể thường."
+  },
+  {
+   "q": "Cơ chế sinh hóa gây ra các triệu chứng của bệnh scorbut (scurvy) do thiếu vitamin C là gì?",
+   "a": "Vitamin C là coenzyme cần thiết cho enzym prolyl và lysyl hydroxylase, thiếu hụt làm giảm tổng hợp và kém bền vững sợi collagen của thành mạch và mô liên kết."
+  },
+  {
+   "q": "Hình ảnh sợi tóc đặc trưng quan sát thấy trong bệnh scorbut là gì?",
+   "a": "Sợi tóc xoắn hình đinh ốc (corkscrew hairs) và tóc gập khúc hình thiên nga (swan-neck hairs) mọc giữa các sẩn sừng xuất huyết quanh nang lông."
+  },
+  {
+   "q": "Bệnh tóc xoắn Menkes (Menkes kinky hair disease) do đột biến gen nào và có đặc điểm tóc gì?",
+   "a": "Đột biến gen ATP7A liên kết nhiễm sắc thể X làm khiếm khuyết vận chuyển đồng, sợi tóc thưa, ngắn, giòn dễ gãy và xoắn vặn (pili torti) giống sợi thép."
+  },
+  {
+   "q": "Ăn nhiều lòng trắng trứng sống có thể gây thiếu hụt vitamin nào và vì sao?",
+   "a": "Thiếu hụt biotin (vitamin B7), do chất avidin trong lòng trắng trứng sống liên kết không thuận nghịch với biotin ngăn cản hấp thu qua ruột non."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Biểu hiện da bong tróc mảng lớn từng lớp giống 'sơn tróc' (flaky paint dermatosis) là dấu hiệu kinh điển của bệnh nào?",
+   "o": [
+    "Hội chứng suy dinh dưỡng Kwashiorkor",
+    "Bệnh suy kiệt năng lượng Marasmus",
+    "Hội chứng viêm da đầu chi ruột bẩm sinh",
+    "Bệnh vảy nến đỏ da toàn thân thể mủ"
+   ],
+   "a": 0,
+   "e": "Bong da dạng sơn tróc (flaky paint hoặc enamel paint dermatosis) kết hợp phù mềm ngoại vi là dấu hiệu ngoài da đặc trưng của Kwashiorkor."
+  },
+  {
+   "q": "Vết Bitot (Bitot spots) là các đám bọt màu xám trắng trên kết mạc nhãn cầu liên quan đến thiếu hụt vitamin nào?",
+   "o": [
+    "Thiếu hụt acid béo chuỗi ngắn tự do",
+    "Thiếu hụt vitamin A (retinol)",
+    "Thiếu hụt vitamin D dạng hoạt tính",
+    "Thiếu hụt phức hợp vitamin B nhóm 1"
+   ],
+   "a": 1,
+   "e": "Vết Bitot là các mảng tích tụ sừng bọt xám trắng trên kết mạc mắt, cùng với quáng gà và khô mắt là biểu hiện kinh điển của thiếu hụt vitamin A."
+  },
+  {
+   "q": "Bệnh nhân có ban đỏ đối xứng giới hạn rõ quanh cổ hình vòng ('vòng cổ Casal') sau phơi nắng. Bệnh nhân đang thiếu vitamin gì?",
+   "o": [
+    "Thiếu hụt vitamin B1 (thiamine)",
+    "Thiếu hụt vitamin B6 (pyridoxine)",
+    "Thiếu hụt vitamin B3 (niacin)",
+    "Thiếu hụt vitamin B12 (cobalamin)"
+   ],
+   "a": 2,
+   "e": "Vòng cổ Casal (Casal necklace) ở vùng cổ ngực hở là dấu hiệu tổn thương da đặc hiệu của bệnh Pellagra do thiếu hụt vitamin B3 (niacin) hoặc tiền chất tryptophan."
+  },
+  {
+   "q": "Hội chứng miệng - mắt - sinh dục với viêm lưỡi màu đỏ tím (magenta tongue) và viêm da bìu là do thiếu vitamin nào?",
+   "o": [
+    "Thiếu hụt vitamin B12 thể thiếu máu ác tính",
+    "Thiếu hụt acid folic trong chế độ ăn kiêng",
+    "Thiếu hụt vitamin C dẫn đến chảy máu lợi",
+    "Thiếu hụt vitamin B2 hay còn gọi riboflavin"
+   ],
+   "a": 3,
+   "e": "Hội chứng miệng - mắt - sinh dục (viêm môi nứt kẽ mép, lưỡi đỏ tím magenta, viêm da tiết bã ở bìu/âm hộ) là biểu hiện đặc trưng của thiếu vitamin B2 (riboflavin)."
+  },
+  {
+   "q": "Dấu hiệu sợi tóc xoắn hình đinh ốc (corkscrew hairs) và xuất huyết quanh nang lông là đặc trưng của bệnh nào?",
+   "o": [
+    "Bệnh scorbut do thiếu vitamin C",
+    "Bệnh dày sừng nang lông Darier",
+    "Bệnh viêm da cơ có sẩn Gottron",
+    "Bệnh da cóc do thiếu hụt vitamin A"
+   ],
+   "a": 0,
+   "e": "Tóc hình đinh ốc (corkscrew hairs), tóc hình cổ thiên nga và xuất huyết bao quanh các nang lông là tam chứng da kinh điển của bệnh scorbut (scurvy) do thiếu vitamin C."
+  },
+  {
+   "q": "Bệnh viêm da đầu chi ruột (acrodermatitis enteropathica) di truyền liên quan đến đột biến ở gen nào?",
+   "o": [
+    "Đột biến gen SLC39A4 mã hóa protein ZIP4",
+    "Đột biến gen ATP7A gây rối loạn phân phối đồng",
+    "Đột biến gen ABCC6 vận chuyển qua màng tế bào",
+    "Đột biến gen GNAS1 liên quan adenyl cyclase"
+   ],
+   "a": 0,
+   "e": "Acrodermatitis enteropathica di truyền lặn trên NST thường do đột biến gen SLC39A4 mã hóa protein vận chuyển kẽm ZIP4 ở bờ bàn chải ruột non."
+  },
+  {
+   "q": "Men huyết thanh nào phụ thuộc kẽm và thường bị giảm hoạt tính rõ rệt trong hội chứng thiếu kẽm?",
+   "o": [
+    "Enzym alanine aminotransferase (ALT)",
+    "Enzym phosphatase kiềm (alkaline phosphatase)",
+    "Enzym lactate dehydrogenase (LDH)",
+    "Enzym creatine phosphokinase (CK)"
+   ],
+   "a": 1,
+   "e": "Alkaline phosphatase là enzym phụ thuộc kẽm; giảm nồng độ alkaline phosphatase huyết thanh là dấu hiệu cận lâm sàng hỗ trợ chẩn đoán thiếu kẽm."
+  },
+  {
+   "q": "Bệnh tóc xoắn Menkes (Menkes kinky hair disease) gây ra bởi sự khiếm khuyết trong chuyển hóa của khoáng chất nào?",
+   "o": [
+    "Rối loạn hấp thu khoáng chất calci qua ruột",
+    "Ứ đọng quá mức sắt tự do trong tế bào mỡ",
+    "Khiếm khuyết vận chuyển và phân phối đồng",
+    "Rối loạn tích tụ khoáng chất kẽm ở xương"
+   ],
+   "a": 2,
+   "e": "Bệnh Menkes do đột biến gen ATP7A liên kết NST giới tính X gây khiếm khuyết vận chuyển đồng, dẫn đến thiếu hụt đồng trong các enzym như lysyl oxidase, tyrosinase."
+  },
+  {
+   "q": "Tăng carotene máu (carotenemia) có đặc điểm lâm sàng nào sau đây giúp phân biệt rõ với bệnh vàng da do tăng bilirubin?",
+   "o": [
+    "Bệnh nhân có phân bạc màu và nước tiểu sẫm",
+    "Có biểu hiện ngứa toàn thân dữ dội về đêm",
+    "Da lòng bàn tay và bàn chân hoàn toàn bình thường",
+    "Củng mạc mắt hoàn toàn trắng và bình thường"
+   ],
+   "a": 3,
+   "e": "Carotene lắng đọng ở lớp sừng dày như lòng bàn tay, bàn chân và rãnh mũi má nhưng không có ái lực với niêm mạc hay củng mạc, nên mắt bệnh nhân không bị vàng."
+  },
+  {
+   "q": "Nguyên nhân gây bệnh Pellagra thứ phát do chuyển hóa chệch hướng acid amin tryptophan là bệnh cảnh nào?",
+   "o": [
+    "Hội chứng u tế bào ưa crôm tiết catecholamine",
+    "Hội chứng carcinoid tiết quá mức chất serotonin",
+    "Bệnh u tuyến tụy nội tiết tiết hormon gastrin",
+    "U tế bào đảo tụy sản xuất quá mức glucagon"
+   ],
+   "a": 1,
+   "e": "Trong hội chứng carcinoid, khối u sử dụng tới 99% lượng tryptophan trong cơ thể để tổng hợp serotonin, làm suy kiệt trầm trọng nguồn tổng hợp niacin nội sinh gây Pellagra."
+  },
+  {
+   "q": "Thiếu hụt nguyên tố vi lượng nào có thể gây bệnh cơ tim (cardiomyopathy), đau cơ và giảm hoạt tính enzym glutathione peroxidase?",
+   "o": [
+    "Thiếu hụt vi lượng kẽm",
+    "Thiếu hụt vi lượng đồng",
+    "Thiếu hụt vi lượng selen",
+    "Thiếu hụt vi lượng calci"
+   ],
+   "a": 2,
+   "e": "Thiếu hụt selen (selenium) làm giảm hoạt tính của enzyme chống oxy hóa glutathione peroxidase, dẫn đến bệnh cơ tim, đau cơ, rụng tóc và trắng móng."
+  },
+  {
+   "q": "Thiếu hụt acid béo thiết yếu (EFAD) được chẩn đoán xác định dựa vào sự gia tăng nồng độ của chất nào trong huyết tương?",
+   "o": [
+    "Gia tăng nồng độ phân tử acid linoleic tự do",
+    "Gia tăng nồng độ phân tử acid arachidonic huyết thanh",
+    "Gia tăng phân tử triglyceride chuỗi trung bình",
+    "Gia tăng nồng độ acid eicosatrienoic huyết tương"
+   ],
+   "a": 3,
+   "e": "Chẩn đoán xác định thiếu hụt acid béo thiết yếu (EFAD) dựa vào nồng độ acid linoleic và arachidonic huyết tương giảm kết hợp nồng độ acid eicosatrienoic huyết tương tăng cao."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "51.5",
+   "img": "c051/51.5.jpg",
+   "kind": "chandoan",
+   "q": "Trẻ nhỏ suy dinh dưỡng có biểu hiện phù mềm ngọn chi kèm hoại tử nông và bong da dạng sơn tróc. Chẩn đoán là gì?",
+   "o": [
+    "Hội chứng Kwashiorkor (thiếu hụt protein)",
+    "Hội chứng suy dinh dưỡng thể khô Marasmus",
+    "Bệnh ly biểu bì bọng nước bẩm sinh thể đơn giản",
+    "Viêm da tiếp xúc kích ứng nặng toàn thân"
+   ],
+   "a": 0,
+   "e": "Hình ảnh phù chi và hoại tử biểu bì nông bong vảy mảng lớn dạng 'sơn tróc' (enamel paint / flaky paint dermatosis) là biểu hiện kinh điển của thể suy dinh dưỡng Kwashiorkor.",
+   "cap": "Hình 51.5: Kwashiorkor. Cánh tay của trẻ có biểu hiện phù nề và hoại tử thượng bì nông với diện mạo 'sơn tróc'.",
+   "cap_en": "Fig. 51.5 Kwashiorkor. This child's arm has edema and superficial epidermal necrosis with an 'enamel paint' appearance."
+  },
+  {
+   "id": "51.6",
+   "img": "c051/51.6.jpg",
+   "kind": "chandoan",
+   "q": "Các sẩn sừng hóa nút nang lông sần sùi ở mặt duỗi cẳng tay và đùi ở bệnh nhân suy dinh dưỡng. Chẩn đoán phù hợp nhất?",
+   "o": [
+    "Dày sừng nang lông thông thường vùng chi",
+    "Bệnh da cóc do thiếu hụt vitamin A",
+    "Sẩn ngứa sừng hóa vùng tỳ đè mạn tính",
+    "Lichen phẳng dạng sẩn nang lông rải rác"
+   ],
+   "a": 1,
+   "e": "Hình ảnh các sẩn nút sừng nang lông phân bố ở mặt duỗi của các chi (phrynoderma hay bệnh da cóc) đi kèm khô da toàn thân là tổn thương đặc trưng của thiếu hụt vitamin A.",
+   "cap": "Hình 51.6: Bệnh dày sừng nang lông (phrynoderma) do thiếu vitamin A. Nhiều cụm sẩn nang lông có nút sừng trung tâm.",
+   "cap_en": "Fig. 51.6 Phrynoderma of vitamin A deficiency. Multiple clusters of follicular papules with central keratotic plugs."
+  },
+  {
+   "id": "51.7",
+   "img": "c051/51.7.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhân có nhiều chấm xuất huyết quanh chân lông kèm sợi tóc xoắn hình đinh ốc ở cẳng chân và lợi chảy máu. Chẩn đoán là gì?",
+   "o": [
+    "Viêm mạch máu nhỏ hoại tử tự miễn",
+    "Bệnh ban xuất huyết giảm tiểu cầu",
+    "Bệnh scorbut do thiếu vitamin C",
+    "Nhiễm khuẩn huyết do não mô cầu"
+   ],
+   "a": 2,
+   "e": "Xuất huyết quanh các nang lông đi kèm tóc xoắn hình đinh ốc (corkscrew hairs) và sưng phì đại chảy máu lợi là các dấu hiệu đặc hiệu của bệnh scorbut (scurvy) do thiếu hụt vitamin C.",
+   "cap": "Hình 51.7: Bệnh scorbut (Scurvy). A Tóc xoắn hình đinh ốc và xuất huyết quanh nang lông. B Viêm loét lợi.",
+   "cap_en": "Fig. 51.7 Scurvy. A Corkscrew hairs and perifollicular hemorrhage. B Gingival erosions."
+  },
+  {
+   "id": "51.8",
+   "img": "c051/51.8.jpg",
+   "kind": "chandoan",
+   "q": "Mảng ban đỏ tăng sắc tố đóng vảy tiết giới hạn rõ đối xứng ở vùng mu bàn tay và cổ tay sau khi tiếp xúc nắng. Chẩn đoán là gì?",
+   "o": [
+    "Viêm da dị ứng tiếp xúc với hóa chất",
+    "Lupus ban đỏ dưới cấp tính vùng da hở",
+    "Phát ban đa dạng do ánh nắng mặt trời",
+    "Bệnh Pellagra do thiếu hụt vitamin B3"
+   ],
+   "a": 3,
+   "e": "Ban đỏ tăng sắc tố đóng vảy đối xứng ở mu bàn tay (găng tay Pellagra) xuất hiện sau khi ra nắng là biểu hiện ngoài da kinh điển của bệnh Pellagra do thiếu vitamin B3 (niacin).",
+   "cap": "Hình 51.8: Bệnh Pellagra. Tăng sắc tố kèm tróc vảy ở mu bàn tay và cẳng tay.",
+   "cap_en": "Fig. 51.8 Pellagra. Hyperpigmentation with desquamation of dorsal hands and forearms."
+  },
+  {
+   "id": "51.9",
+   "img": "c051/51.9.jpg",
+   "kind": "chandoan",
+   "q": "Vùng da chân của bệnh nhân đổi màu vàng cam rõ rệt khi so sánh với bàn tay người khám bình thường. Tình trạng này gợi ý chẩn đoán gì?",
+   "o": [
+    "Tăng carotene máu lành tính",
+    "Vàng da do tắc mật cơ học",
+    "Viêm gan virus thể vàng da cấp",
+    "Ngộ độc kim loại nặng cấp tính"
+   ],
+   "a": 0,
+   "e": "Tăng carotene máu (carotenemia) biểu hiện da màu vàng cam do tích tụ carotenoid ở lớp sừng sau khi ăn nhiều thực phẩm giàu carotene; củng mạc mắt hoàn toàn bình thường.",
+   "cap": "Hình 51.9: Tăng carotene máu. Da chân bệnh nhân có màu cam rõ rệt khi so với bàn tay người chụp.",
+   "cap_en": "Fig. 51.9 Carotenemia. The patient's legs are noticeably orange when compared to the photographer's hand."
+  },
+  {
+   "id": "51.11",
+   "img": "c051/51.11.jpg",
+   "kind": "chandoan",
+   "q": "Trẻ nhỏ bú mẹ cai sữa xuất hiện các mảng trợt da ban đỏ vảy tiết bao quanh miệng, hậu môn sinh dục và ngọn chi kèm tiêu chảy. Chẩn đoán là gì?",
+   "o": [
+    "Hội chứng Stevens-Johnson dị ứng thuốc",
+    "Viêm da ngọn chi do thiếu hụt kẽm",
+    "Hội chứng bong vảy da do độc tố tụ cầu",
+    "Viêm da tiết bã nhờn thể trẻ nhũ nhi"
+   ],
+   "a": 1,
+   "e": "Tổn thương ban đỏ, mụn nước trợt đóng vảy tiết quanh các lỗ tự nhiên (miệng, hậu môn sinh dục) và đầu chi kèm tiêu chảy và rụng tóc là tam chứng điển hình của thiếu kẽm.",
+   "cap": "Hình 51.11: Thiếu kẽm. Ban đỏ kèm trợt loét, vảy tiết và tróc vảy ưu thế ở đầu chi và quanh các lỗ tự nhiên.",
+   "cap_en": "Fig. 51.11 Zinc deficiency. Erythema with erosions, crusting and desquamation favoring acral and periorificial sites."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

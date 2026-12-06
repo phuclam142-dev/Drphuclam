@@ -1,0 +1,302 @@
+{
+ "ch": 29,
+ "section": 5,
+ "title_vi": "Pemphigus",
+ "title_en": "Pemphigus",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân loại các thể pemphigus chính và nêu các tự kháng nguyên đặc hiệu tương ứng.",
+  "Giải thích thuyết bù trừ desmoglein (desmoglein compensation theory) trong giải thích vị trí bọng nước.",
+  "Mô tả đặc điểm lâm sàng, dấu hiệu Nikolsky và Asboe-Hansen trong chẩn đoán pemphigus vulgaris.",
+  "Phân tích hình ảnh mô bệnh học và tiêu chuẩn miễn dịch huỳnh quang trực tiếp, gián tiếp của từng thể.",
+  "Trình bày bậc thang điều trị pemphigus vulgaris từ corticosteroid toàn thân đến các thuốc ức chế miễn dịch và sinh học."
+ ],
+ "read": [
+  {
+   "t": "Phân loại và dịch tễ học pemphigus (Classification and epidemiology)"
+  },
+  {
+   "t": "Cơ chế bệnh sinh và tự kháng thể kháng cadherin (Pathogenesis and anti-cadherin antibodies)"
+  },
+  {
+   "t": "Thuyết bù trừ desmoglein (Desmoglein compensation theory)"
+  },
+  {
+   "t": "Biểu hiện lâm sàng pemphigus vulgaris và các biến thể (Clinical features of pemphigus vulgaris)"
+  },
+  {
+   "t": "Pemphigus vảy lá và các thể liên quan (Pemphigus foliaceus and related variants)"
+  },
+  {
+   "t": "Pemphigus cận ung thư và pemphigus IgA (Paraneoplastic and IgA pemphigus)"
+  },
+  {
+   "t": "Mô bệnh học và tế bào học Tzanck (Pathology and Tzanck smear)"
+  },
+  {
+   "t": "Bậc thang điều trị pemphigus vulgaris (Therapeutic ladder for pemphigus vulgaris)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Cơ chế cơ bản gây hiện tượng tiêu gai (acantholysis) và bọng nước trong pemphigus là gì?",
+   "a": "Do tự kháng thể IgG (hoặc IgA) gắn đặc hiệu vào các phân tử bám dính desmoglein hoặc desmocollin của thể liên kết desmosome, gây cản trở không gian và kích hoạt tín hiệu nội bào làm tan rã liên kết tế bào gai."
+  },
+  {
+   "q": "Tự kháng nguyên trong pemphigus vulgaris và pemphigus foliaceus là những phân tử nào?",
+   "a": "Pemphigus vulgaris thể niêm mạc nhắm vào desmoglein 3 (Dsg3, 130 kDa); thể da niêm nhắm vào cả Dsg3 và desmoglein 1 (Dsg1, 160 kDa). Pemphigus foliaceus chỉ nhắm vào Dsg1."
+  },
+  {
+   "q": "Thuyết bù trừ desmoglein giải thích hiện tượng bọng nước nông ở da và không có tổn thương niêm mạc trong pemphigus foliaceus như thế nào?",
+   "a": "Dsg1 biểu hiện nhiều ở lớp nông của thượng bì và rất ít ở niêm mạc; trong khi Dsg3 biểu hiện toàn bộ bề dày niêm mạc và lớp sâu của biểu bì da. Khi chỉ có kháng thể kháng Dsg1, Dsg3 sẽ bù trừ ở niêm mạc và lớp đáy da, chỉ gây nứt tách ở lớp hạt thượng bì."
+  },
+  {
+   "q": "Fogo selvagem là gì và có yếu tố dịch tễ học nào đáng chú ý?",
+   "a": "Là thể pemphigus vảy lá lưu hành địa phương tại vùng nông thôn Brazil. Bệnh liên quan đến vết đốt của ruồi đen Simulium spp. sống gần sông suối; hơn 50% người bình thường tại đây mang kháng thể kháng Dsg1 không gây bệnh."
+  },
+  {
+   "q": "Dấu hiệu Nikolsky và dấu hiệu Asboe-Hansen được thực hiện như thế nào và có ý nghĩa gì trong pemphigus?",
+   "a": "Nikolsky: miết nhẹ ngón tay lên vùng da bình thường cạnh bọng nước gây trợt biểu bì; Asboe-Hansen: ấn trực tiếp lên đỉnh bọng nước làm dịch lan rộng sang vùng da lành xung quanh. Cả hai phản ánh sự tiêu gai lỏng lẻo của biểu bì."
+  },
+  {
+   "q": "Đặc điểm mô học kinh điển của bọng nước trong pemphigus vulgaris là gì?",
+   "a": "Hiện tượng tiêu gai trên lớp đáy (suprabasilar acantholysis). Các tế bào đáy vẫn bám dính vào màng đáy qua thể bán liên kết tạo hình ảnh 'hàng bia mộ' (row of tombstones)."
+  },
+  {
+   "q": "Khác biệt về mô học giữa pemphigus vulgaris và pemphigus foliaceus là gì?",
+   "a": "Pemphigus vulgaris có vị trí tách biểu bì ngay trên lớp đáy; pemphigus foliaceus có vị trí tách rất nông trong lớp hạt hoặc dưới lớp sừng của thượng bì."
+  },
+  {
+   "q": "Pemphigus cận ung thư (paraneoplastic pemphigus) nhận diện các kháng nguyên nào?",
+   "a": "Nhận diện đồng thời Dsg3, Dsg1 và các thành phần thuộc họ plakin gồm desmoplakin I (250 kDa), desmoplakin II (210 kDa), BPAG1 (230 kDa), envoplakin (210 kDa), periplakin (190 kDa), plectin (500 kDa) và alpha-2-macroglobulin-like-1 (170 kDa)."
+  },
+  {
+   "q": "Xét nghiệm miễn dịch huỳnh quang gián tiếp trên cơ chất biểu mô bàng quang chuột có ý nghĩa gì?",
+   "a": "Biểu mô bàng quang là biểu mô chuyển tiếp không có Dsg1/Dsg3 nhưng giàu kháng nguyên plakin. Chỉ huyết thanh pemphigus cận ung thư mới bắt màu dương tính, giúp phân biệt rõ với pemphigus vulgaris và foliaceus."
+  },
+  {
+   "q": "Pemphigus thể IgA gồm hai phân nhóm chính nào và kháng nguyên tương ứng là gì?",
+   "a": "Gồm thể bệnh da mụn mủ dưới lớp sừng (SPD type) có kháng thể IgA1 kháng desmocollin 1 (110/100 kDa); và thể bạch cầu trung tính trong biểu bì (IEN type) với tự kháng nguyên chưa được xác định rõ."
+  },
+  {
+   "q": "Liều prednisone đường uống khởi đầu chuẩn trong điều trị pemphigus vulgaris là bao nhiêu?",
+   "a": "Liều khởi đầu chuẩn là 1,0 mg/kg/ngày (thường tương đương 60 mg/ngày). Nếu không đáp ứng sau 3–7 ngày, có thể cân nhắc tăng liều hoặc truyền methylprednisolone tĩnh mạch liều xung 1 g/ngày trong 3–5 ngày."
+  },
+  {
+   "q": "Các thuốc ức chế miễn dịch phối hợp giúp giảm liều steroid thường dùng gồm những thuốc nào và liều ra sao?",
+   "a": "Azathioprine (2–4 mg/kg/ngày, thường 100–300 mg/ngày) hoặc mycophenolate mofetil (2–3 g/ngày), hoặc cyclophosphamide (1–3 mg/kg/ngày)."
+  },
+  {
+   "q": "Kháng thể đơn dòng Rituximab được chỉ định với phác đồ liều như thế nào trong pemphigus vulgaris kháng trị?",
+   "a": "Phác đồ chuẩn là 375 mg/m2 diện tích cơ thể truyền tĩnh mạch một lần mỗi tuần trong liên tục 4 tuần, nhắm vào thụ thể CD20 làm cạn kiệt dòng tế bào lympho B."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Bệnh nhân pemphigus vulgaris thể chỉ có tổn thương niêm mạc miệng mà không có bọng nước ngoài da thường mang tự kháng thể IgG chống lại kháng nguyên nào?",
+   "o": [
+    "Chỉ chống lại chuỗi desmoplakin I trọng lượng 250 kDa",
+    "Chỉ chống lại phân tử desmoglein 3 trọng lượng 130 kDa",
+    "Đồng thời chống lại cả hai phân tử desmoglein 1 và 3",
+    "Chỉ chống lại phân tử desmocollin 1 trọng lượng 110 kDa"
+   ],
+   "a": 1,
+   "e": "Theo thuyết bù trừ desmoglein, thể pemphigus vulgaris ưu thế niêm mạc (mucosal-dominant) chỉ có kháng thể kháng Dsg3 (130 kDa); Dsg1 ở da bù trừ nên không gây tổn thương da. Thể da niêm (mucocutaneous) có cả kháng Dsg3 và kháng Dsg1."
+  },
+  {
+   "q": "Hình ảnh mô bệnh học kinh điển của bọng nước trong bệnh pemphigus vulgaris có đặc điểm nào sau đây?",
+   "o": [
+    "Bọng nước dưới thượng bì kèm thâm nhiễm dày đặc bạch cầu ái toan",
+    "Vi áp xe bạch cầu trung tính khu trú ở đỉnh các nhú bì",
+    "Tiêu gai trên lớp tế bào đáy tạo hình ảnh hàng bia mộ",
+    "Nứt tách nông ngay dưới lớp sừng chứa đầy tế bào lympho thoái hóa"
+   ],
+   "a": 2,
+   "e": "Pemphigus vulgaris biểu hiện tiêu gai trên lớp đáy (suprabasilar acantholysis). Tế bào đáy vẫn giữ liên kết với màng đáy qua thể bán liên kết tạo hình ảnh 'hàng bia mộ' (row of tombstones). Nứt tách dưới lớp sừng gặp trong pemphigus vảy lá."
+  },
+  {
+   "q": "Tự kháng thể IgG trong bệnh pemphigus cận ung thư (paraneoplastic pemphigus) KHÔNG phản ứng với phân tử nào sau đây?",
+   "o": [
+    "Thành phần collagen type VII cấu tạo quai sợi neo",
+    "Kháng nguyên desmoplakin I và desmoplakin II",
+    "Kháng nguyên thể bán liên kết BPAG1 230 kDa",
+    "Protein màng tế bào envoplakin và periplakin"
+   ],
+   "a": 0,
+   "e": "Pemphigus cận ung thư nhận diện desmoglein 1, 3 và toàn bộ các thành phần họ plakin (desmoplakin I/II, BPAG1, envoplakin, periplakin, plectin) cùng A2ML1. Collagen type VII là thành phần sợi neo vùng dưới lá đặc, là kháng nguyên của EBA và bullous SLE."
+  },
+  {
+   "q": "Bệnh nhân có mảng vảy tiết trợt da ở vùng mặt và ngực, không có tổn thương niêm mạc, sinh thiết cho thấy nứt tách lớp hạt. Bệnh cảnh này gợi ý chẩn đoán nào?",
+   "o": [
+    "Pemphigus vảy lá tự miễn ở bề mặt da",
+    "Pemphigoid bọng nước thể mày đay da",
+    "Pemphigus thể sùi vùng nếp kẽ sinh dục",
+    "Bệnh da bọng nước do IgA dải biểu bì"
+   ],
+   "a": 0,
+   "e": "Pemphigus vảy lá (pemphigus foliaceus) đặc trưng bởi tổn thương nông vùng tiết bã nhờn, không loét niêm mạc, nứt tách thượng bì ở lớp hạt (subcorneal/intragranular) do kháng thể IgG kháng Dsg1 gây tiêu gai tầng nông."
+  },
+  {
+   "q": "Đặc điểm miễn dịch huỳnh quang gián tiếp đặc hiệu giúp phân biệt pemphigus cận ung thư với pemphigus vulgaris là gì?",
+   "o": [
+    "Kháng thể bám vào nóc bọng nước trên nền da chẻ muối 1 M NaCl",
+    "Kháng thể bắt màu bề mặt tế bào trên cơ chất biểu mô bàng quang",
+    "Lắng đọng dạng hạt ngắt quãng của IgA dọc màng đáy nhú bì",
+    "Bắt màu huỳnh quang tế bào biểu mô tuyến giáp bình thường"
+   ],
+   "a": 1,
+   "e": "Huyết thanh pemphigus cận ung thư chứa kháng thể kháng các protein plakin hiện diện trong biểu mô chuyển tiếp (bàng quang chuột). Các thể pemphigus thông thường chỉ phản ứng với biểu mô vảy tầng nên âm tính trên biểu mô bàng quang."
+  },
+  {
+   "q": "Trong pemphigus thể IgA dưới lớp sừng (SPD type), tự kháng nguyên đích đặc hiệu đã được xác định là phân tử nào?",
+   "o": [
+    "Chuỗi phân tử desmoglein 1 bề mặt thượng bì",
+    "Kháng nguyên desmoglein 3 màng tế bào gai",
+    "Protein xuyên màng desmocollin 1 của thể liên kết",
+    "Chuỗi protein envoplakin thuộc gia đình plakin"
+   ],
+   "a": 2,
+   "e": "Thể SPD của pemphigus IgA có kháng thể IgA1 nhận diện phân tử desmocollin 1 (110/100 kDa). Trong khi đó, thể IEN có kháng nguyên phân tử chưa được xác định chắc chắn."
+  },
+  {
+   "q": "Độc tố bong vảy (exfoliative toxin) do vi khuẩn Staphylococcus aureus tiết ra gây hội chứng bong vảy da do tụ cầu (SSSS) thông qua cơ chế nào?",
+   "o": [
+    "Tiêu hủy cấu trúc collagen type IV của lá đặc",
+    "Bất hoạt chọn lọc phân tử desmoglein 3 tầng đáy",
+    "Cắt đứt đặc hiệu chuỗi ngoại bào của desmoglein 1",
+    "Ức chế gắn kết plectin với các sợi keratin biểu bì"
+   ],
+   "a": 2,
+   "e": "Ngoại độc tố bong vảy của tụ cầu là men protease phân cắt đặc hiệu miền ngoại bào của desmoglein 1, gây tiêu gai nông lớp hạt tương tự cơ chế trong bệnh pemphigus vảy lá."
+  },
+  {
+   "q": "Liều khởi đầu thông thường của prednisone đường uống trong điều trị chuẩn bệnh nhân pemphigus vulgaris là bao nhiêu?",
+   "o": [
+    "Khoảng 0,25 mg/kg/ngày chia làm hai lần uống",
+    "Khoảng 0,5 mg/kg/ngày uống một lần vào buổi sáng",
+    "Liều 1,0 mg/kg/ngày thường tương đương 60 mg/ngày",
+    "Liều cao 2,5 mg/kg/ngày kết hợp kháng sinh dự phòng"
+   ],
+   "a": 2,
+   "e": "Theo khuyến cáo của Bolognia, liều khởi đầu chuẩn của prednisone trong pemphigus vulgaris là 1,0 mg/kg/ngày (thường là 60 mg/ngày). Nếu không đáp ứng sau 3–7 ngày, có thể nâng liều hoặc dùng methylprednisolone liều xung 1 g/ngày trong 3–5 ngày."
+  },
+  {
+   "q": "Thuốc kháng thể đơn dòng Rituximab kháng CD20 được sử dụng trong pemphigus kháng trị với phác đồ liều nào sau đây?",
+   "o": [
+    "Truyền liều 500 mg tĩnh mạch một lần duy nhất trong năm",
+    "Liều 100 mg/m2 truyền mỗi ngày liên tục trong 14 ngày",
+    "Liều 375 mg/m2 mỗi tuần một lần trong 4 tuần liên tiếp",
+    "Tiêm dưới da 50 mg mỗi tháng kết hợp truyền IVIg định kỳ"
+   ],
+   "a": 2,
+   "e": "Phác đồ rituximab chuẩn được ghi nhận trong Bolognia là 375 mg/m2 diện tích cơ thể truyền tĩnh mạch mỗi tuần một lần trong 4 tuần liên tiếp, giúp loại bỏ tế bào B sinh tự kháng thể."
+  },
+  {
+   "q": "Bệnh nhân nam 55 tuổi có bọng nước nhẽo dễ vỡ ở thân mình. Khi dùng ngón tay ấn trực tiếp lên đỉnh bọng nước thì thấy bọng nước lan rộng sang vùng da lành bên cạnh. Đây là dấu hiệu lâm sàng nào?",
+   "o": [
+    "Dấu hiệu Darier dương tính do phóng thích histamin",
+    "Dấu hiệu Nikolsky do lực ma sát trượt biểu bì",
+    "Dấu hiệu Koebner kích hoạt tổn thương sau sang chấn",
+    "Dấu hiệu Asboe-Hansen phản ánh hiện tượng tiêu gai"
+   ],
+   "a": 3,
+   "e": "Dấu hiệu Asboe-Hansen (hoặc dấu hiệu bọng nước lan rộng) được thực hiện bằng cách ấn vào đỉnh bọng nước, áp lực chất dịch bóc tách biểu bì tiêu gai xung quanh làm bọng nước lan rộng. Dấu hiệu Nikolsky miết trượt trên da lành gây trợt."
+  },
+  {
+   "q": "Hiện tượng xốp bào kèm thâm nhiễm bạch cầu ái toan trong biểu bì (eosinophilic spongiosis) có thể là dấu hiệu mô bệnh học rất sớm của bệnh lý nào?",
+   "o": [
+    "Pemphigus vulgaris giai đoạn sớm trước khi tiêu gai",
+    "Lao da dạng sùi quanh các hốc tự nhiên cơ thể",
+    "Viêm da mủ hoại thư nông thể loét bờ tím tái",
+    "Ly thượng bì bọng nước loạn dưỡng di truyền trội"
+   ],
+   "a": 0,
+   "e": "Bảng 29.4 liệt kê các nguyên nhân gây eosinophilic spongiosis, trong đó pemphigus vulgaris, pemphigus foliaceus và pemphigoid bọng nước là những bệnh da bọng nước tự miễn điển hình có thể có hiện tượng này ở giai đoạn sớm trước khi xuất hiện tiêu gai rõ."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "29.6",
+   "img": "c029/29.6.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân có các mảng sùi sẩn nhú tiến triển tại vùng nếp gấp kẽ và quanh các lỗ tự nhiên. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Pemphigus thể sùi (Pemphigus vegetans)",
+    "Lao da dạng sùi (Tuberculosis verrucosa cutis)",
+    "Sùi mào gà khổng lồ Buschke-Löwenstein",
+    "Bệnh Darier thể phì đại sùi vùng nếp gấp"
+   ],
+   "a": 0,
+   "e": "Pemphigus vegetans là một biến thể của pemphigus vulgaris, đặc trưng bởi các mảng sùi dạng nhú u hạt nổi gồ lên tại vùng nếp kẽ như nách, bẹn, quanh hậu môn.",
+   "cap": "Hình 29.6: Pemphigus sùi (Pemphigus vegetans).",
+   "cap_en": "Fig. 29.6: Pemphigus vegetans. Extensive vegetating papillomatous lesions are noted."
+  },
+  {
+   "id": "29.7",
+   "img": "c029/29.7.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân có các mảng vảy tiết mỏng phân bố ưu thế ở vùng tiết bã nhờn, không có tổn thương niêm mạc miệng. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Viêm da dầu tiết bã nhờn mức độ nặng",
+    "Pemphigus vảy lá (Pemphigus foliaceus)",
+    "Chốc hóa bọng nước nông bề mặt",
+    "Lupus ban đỏ dạng đĩa mạn tính"
+   ],
+   "a": 1,
+   "e": "Pemphigus foliaceus có bọng nước rất nông dễ vỡ trong lớp hạt, tạo thành mảng vảy tiết mỏng ưu thế ở vùng tiết bã như ngực, lưng, mặt, không có loét niêm mạc miệng.",
+   "cap": "Hình 29.7: Pemphigus vảy lá (Pemphigus foliaceus).",
+   "cap_en": "Fig. 29.7: Pemphigus foliaceus. Well-demarcated crusted and scaly plaques in a seborrheic distribution."
+  },
+  {
+   "id": "29.8",
+   "img": "c029/29.8.jpg",
+   "kind": "lamsang",
+   "q": "Tổn thương mảng đỏ có vảy mỏng phân bố hình cánh bướm đối xứng qua sống mũi và hai má. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Lupus ban đỏ dạng bán cấp toàn thân",
+    "Viêm da tiếp xúc kích ứng ánh sáng",
+    "Pemphigus đỏ da (Pemphigus erythematosus)",
+    "Trứng cá đỏ thể giãn mạch đỏ da"
+   ],
+   "a": 2,
+   "e": "Pemphigus erythematosus (hội chứng Senear-Usher) là thể khu trú của pemphigus foliaceus kết hợp biểu hiện lupus, tổn thương ban đỏ vảy tiết phân bố dạng cánh bướm trên mặt.",
+   "cap": "Hình 29.8: Pemphigus đỏ da (Pemphigus erythematosus).",
+   "cap_en": "Fig. 29.8: Pemphigus erythematosus. Erythematous plaques with scaling in a butterfly distribution over the nose and malar areas."
+  },
+  {
+   "id": "29.9",
+   "img": "c029/29.9.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân có tiền sử u lympho xuất hiện viêm loét miệng hoại tử nặng trợt lan ra viền môi kèm vảy tiết xuất huyết. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Viêm miệng hoại tử do virus Herpes lan tỏa",
+    "Hội chứng Stevens-Johnson do dùng thuốc",
+    "Hội chứng miệng bỏng rát không rõ nguyên nhân",
+    "Pemphigus cận ung thư (Paraneoplastic pemphigus)"
+   ],
+   "a": 3,
+   "e": "Pemphigus cận ung thư đặc trưng bởi viêm loét miệng dai dẳng, trợt loét sâu chảy máu lan ra viền môi kèm vảy tiết xuất huyết trên nền bệnh lý tân sinh huyết học ẩn hoặc đã biết.",
+   "cap": "Hình 29.9: Pemphigus cận ung thư (Paraneoplastic pemphigus).",
+   "cap_en": "Fig. 29.9: Paraneoplastic pemphigus. Severe intractable stomatitis extending onto the vermilion lip with erosions and hemorrhagic crusts."
+  },
+  {
+   "id": "29.10",
+   "img": "c029/29.10.jpg",
+   "kind": "lamsang",
+   "q": "Bệnh nhân có các mụn mủ nhỏ liên kết thành hình vòng cung, ly tâm với vảy tiết ở trung tâm và mủ đọng ở phần thấp. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Pemphigus thể IgA (IgA pemphigus)",
+    "Vảy nến thể mủ toàn thân Zumbusch",
+    "Hội chứng viêm da mủ hoại thư nông",
+    "Bệnh da mụn mủ dưới lớp sừng Sneddon-Wilkinson"
+   ],
+   "a": 0,
+   "e": "Pemphigus IgA thể bệnh da mụn mủ dưới sừng (SPD) biểu hiện mụn mủ liên kết thành hình vòng hoặc hình cung, lắng mủ ở phần thấp của bóng nước kèm vảy tiết trung tâm. Miễn dịch huỳnh quang cho thấy kháng thể IgA bám màng tế bào sừng.",
+   "cap": "Hình 29.10: Pemphigus IgA (IgA pemphigus).",
+   "cap_en": "Fig. 29.10: IgA pemphigus. Subcorneal pustular dermatosis type with pustules coalescing in an annular pattern with central crusts."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

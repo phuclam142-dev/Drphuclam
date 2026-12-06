@@ -1,0 +1,249 @@
+{
+ "ch": 138,
+ "section": 20,
+ "title_vi": "Phẫu thuật lạnh",
+ "title_en": "Cryosurgery",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Trình bày cơ chế vật lý và sinh học tế bào của tổn thương lạnh (đông băng nhanh, rã đông chậm, tắc mạch thứ phát).",
+  "Nắm vững ngưỡng nhiệt độ tiêu hủy các loại tế bào da (tế bào hắc tố, tế bào sừng, tế bào ung thư ác tính).",
+  "Mô tả các kỹ thuật áp lạnh (xịt hở, nón che chắn, tăm bông, đầu áp lạnh) và các thông số điều trị (thời gian đông, thời gian rã đông, quầng đông băng).",
+  "Nêu các chỉ định, chống chỉ định tuyệt đối và thận trọng khi tiến hành phẫu thuật lạnh cho tổn thương lành tính, tiền ác tính và ác tính.",
+  "Nhận biết diễn tiến liền thương bình thường và các biến chứng cấp tính, muộn của phẫu thuật lạnh (bóng nước xuất huyết, giảm sắc tố vĩnh viễn, tổn thương thần kinh)."
+ ],
+ "read": [
+  {
+   "t": "Đại cương và cơ chế sinh học lạnh (Introduction & Cryobiology)"
+  },
+  {
+   "t": "Các quan sát và nguyên tắc then chốt trong phẫu thuật lạnh (Key Observations)"
+  },
+  {
+   "t": "Chỉ định và chống chỉ định của phẫu thuật lạnh (Indications & Contraindications)"
+  },
+  {
+   "t": "Các kỹ thuật phẫu thuật lạnh: Xịt hở và áp que (Description of Techniques)"
+  },
+  {
+   "t": "Điều trị tổn thương lành tính và tiền ác tính (Treatment of Benign & Premalignant Lesions)"
+  },
+  {
+   "t": "Phẫu thuật lạnh trong điều trị các khối u ác tính da (Cryosurgery for Malignant Lesions)"
+  },
+  {
+   "t": "Phản ứng mô bình thường và chăm sóc sau thủ thuật (Tissue Reactions & Postoperative Care)"
+  },
+  {
+   "t": "Biến chứng cấp tính và mạn tính của áp lạnh (Complications & Management)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Tác nhân làm lạnh (cryogen) chuẩn trong da liễu là gì và nhiệt độ sôi là bao nhiêu?",
+   "a": "Nitơ lỏng (liquid nitrogen) là tác nhân chuẩn được sử dụng rộng rãi nhất nhờ điểm sôi cực thấp đạt –195,8°C (khoảng –196°C), tạo chênh lệch nhiệt độ lớn giúp rút nhiệt nhanh chóng khỏi mô da."
+  },
+  {
+   "q": "Tại sao quy trình đông băng nhanh kết hợp rã đông chậm (fast freeze and slow thaw) lại gây chết tế bào tối đa?",
+   "a": "Hạ nhiệt cực nhanh tạo các tinh thể đá nội bào phá rách màng tế bào và bào quan; để mô tan băng từ từ kéo dài thời gian tế bào tiếp xúc với môi trường ưu trương độc hại và tạo hiện tượng tái kết tinh các khối đá lớn gây vỡ tế bào."
+  },
+  {
+   "q": "Cơ chế tắc mạch thứ phát trong phẫu thuật lạnh diễn ra như thế nào?",
+   "a": "Sau giai đoạn rã đông, nội mô mao mạch bị hủy hoại dẫn đến phù nề tế bào, kết tập tiểu cầu, hình thành huyết khối vi mạch và ứ trệ tuần hoàn hoàn toàn, gây hoại tử thiếu máu cục bộ thứ phát cho khối u."
+  },
+  {
+   "q": "So sánh độ nhạy cảm với nhiệt độ lạnh giữa tế bào hắc tố (melanocyte) và tế bào sừng (keratinocyte)?",
+   "a": "Tế bào hắc tố cực kỳ nhạy cảm với lạnh và bị tiêu hủy ở nhiệt độ chỉ từ –4°C đến –7°C, trong khi tế bào sừng đòi hỏi nhiệt độ thấp hơn nhiều từ –20°C đến –30°C mới bị phá hủy."
+  },
+  {
+   "q": "Nhiệt độ mô đích tối thiểu cần đạt ở đáy tổn thương khi điều trị ung thư da ác tính là bao nhiêu?",
+   "a": "Cần đạt nhiệt độ từ –50°C đến –60°C tại đáy của khối u ác tính (có thể kiểm tra bằng kim đo nhiệt ngắt thermocouple) để đảm bảo tiêu diệt tế bào ung thư triệt để."
+  },
+  {
+   "q": "Phác đồ chu kỳ áp lạnh nào được áp dụng cho tổn thương lành tính/tiền ung thư so với tổn thương ác tính?",
+   "a": "Tổn thương lành tính và dày sừng ánh sáng chỉ cần 1 chu kỳ đông – rã đông đơn thuần (thời gian đông 5–15 giây); tổn thương ác tính bắt buộc phải dùng chu kỳ đông – rã đông kép (double freeze-thaw cycle) với thời gian rã đông hoàn toàn thường kéo dài trên 60 giây."
+  },
+  {
+   "q": "Quầng đông băng mở rộng sang bên (lateral spread of freeze) được khuyến cáo bao nhiêu cho từng nhóm bệnh?",
+   "a": "Với dày sừng ánh sáng và tổn thương lành tính là 1–2 mm; với ung thư biểu mô tế bào đáy hoặc tế bào vảy nguy cơ thấp là 3–5 mm; với lentigo maligna rìa đông băng cần mở rộng tới 1 cm ra ngoài bờ tổn thương."
+  },
+  {
+   "q": "Kể tên các chống chỉ định tuyệt đối của phẫu thuật lạnh?",
+   "a": "Bao gồm mày đay do lạnh (cold urticaria), bệnh không dung nạp lạnh, bệnh cryoglobulin máu (cryoglobulinemia) và bệnh cryofibrinogen máu (cryofibrinogenemia)."
+  },
+  {
+   "q": "Những vị trí giải phẫu nào có nguy cơ liệt hoặc tổn thương thần kinh ngoại vi khi áp lạnh sâu?",
+   "a": "Các vùng có dây thần kinh nông chạy sát bề mặt xương: dây thần kinh ngón tay ở mặt bên các ngón, dây thần kinh mác chung ở cổ xương mác, nhánh nông thần kinh quay ở cổ tay và nhánh thái dương của thần kinh mặt."
+  },
+  {
+   "q": "Diễn tiến lành thương bình thường sau khi áp lạnh diễn ra như thế nào?",
+   "a": "Phù nề đỏ da xuất hiện ngay tức thì; hình thành bóng nước (thường là bóng nước xuất huyết) trong 24–48 giờ; sau đó tiết dịch, đóng mài và bong vảy; biểu mô hóa liền sẹo theo cơ chế liền thương thì hai sau 2–4 tuần (lành tính/mặt) hoặc 4–6 tuần (ác tính)."
+  },
+  {
+   "q": "Tại sao phẫu thuật lạnh rất có giá trị ở các vị trí mi mắt, cánh mũi và vành tai?",
+   "a": "Vì các mô liên kết sợi và sụn nâng đỡ có khả năng kháng lạnh tốt hơn tế bào biểu mô, khung nâng đỡ được bảo tồn giúp vết thương liền sẹo tự nhiên rất đẹp, hiếm khi gây lật mi (ectropion) hay tắc ống lệ."
+  },
+  {
+   "q": "Biến chứng lâu dài không hồi phục phổ biến nhất của phẫu thuật lạnh là gì?",
+   "a": "Mất sắc tố hoặc giảm sắc tố vĩnh viễn (depigmentation/hypopigmentation) tại vị trí áp lạnh do tế bào hắc tố bị phá hủy không phục hồi, đặc biệt nổi bật và gây mất thẩm mỹ ở người da sẫm màu."
+  },
+  {
+   "q": "Kỹ thuật phun xịt hở (open-spray technique) được thực hiện với các thông số chuẩn nào?",
+   "a": "Đầu vòi xịt nitơ lỏng được giữ vuông góc 90 độ so với bề mặt da, khoảng cách từ đầu vòi đến bề mặt tổn thương duy trì từ 1 đến 1,5 cm, xịt tập trung vào trung tâm rồi lan dần ra ngoại vi."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Tác nhân làm lạnh (cryogen) tiêu chuẩn và được sử dụng phổ biến nhất trong phẫu thuật lạnh da liễu là nitơ lỏng với điểm sôi ở nhiệt độ bao nhiêu?",
+   "o": [
+    "–195,8°C (hoặc khoảng –196°C)",
+    "–89,5°C (khí nitrous oxide lỏng)",
+    "–78,5°C (tuyết carbon dioxide)",
+    "–20,0°C (dung dịch muối đậm đặc)"
+   ],
+   "a": 0,
+   "e": "Nitơ lỏng có nhiệt độ sôi cực thấp đạt –195,8°C (xấp xỉ –196°C), là chất làm lạnh chuẩn mực nhất được lựa chọn trong phẫu thuật lạnh da liễu."
+  },
+  {
+   "q": "Trong cơ chế sinh học phá hủy tế bào bằng áp lạnh, quy trình phối hợp tốc độ đông và tan băng nào sau đây tạo ra hiệu quả tiêu diệt tế bào tối đa?",
+   "o": [
+    "Làm lạnh cực chậm kết hợp với sưởi ấm tan băng thật nhanh",
+    "Làm lạnh thật nhanh kết hợp với để mô tan băng thật chậm",
+    "Làm lạnh chậm nhiều lần và sưởi ấm bằng nước ấm ngay lập tức",
+    "Làm lạnh nhanh và chiếu ngay tia laser hồng ngoại để rã đông"
+   ],
+   "a": 1,
+   "e": "Quy trình chuẩn để tối ưu hóa sự phá hủy tế bào là làm đông băng nhanh (tạo tinh thể đá nội bào phá màng) và tan băng chậm (gây độc ưu trương kéo dài và tái kết tinh đá lớn)."
+  },
+  {
+   "q": "Loại tế bào nào trong cấu trúc da có độ nhạy cảm cao nhất với nhiệt độ lạnh và dễ bị tiêu hủy vĩnh viễn ngay cả ở mức nhiệt độ lạnh nhẹ (từ –4°C đến –7°C)?",
+   "o": [
+    "Tế bào sừng thượng bì (keratinocyte)",
+    "Nguyên bào sợi trung bì (fibroblast)",
+    "Tế bào hắc tố biểu bì (melanocyte)",
+    "Tế bào nội mô mao mạch (endothelium)"
+   ],
+   "a": 2,
+   "e": "Tế bào hắc tố (melanocyte) rất nhạy cảm với nhiệt độ lạnh và dễ bị tiêu diệt vĩnh viễn ở nhiệt độ chỉ từ –4°C đến –7°C, giải thích lý do vì sao giảm sắc tố là biến chứng rất thường gặp."
+  },
+  {
+   "q": "Để đảm bảo phá hủy hoàn toàn và giảm thiểu tái phát đối với các khối u da ác tính (như BCC hoặc SCC), nhiệt độ mô tại đáy tổn thương cần đạt mức tối thiểu là bao nhiêu?",
+   "o": [
+    "Từ 0°C đến –10°C",
+    "Từ –15°C đến –25°C",
+    "Từ –30°C đến –35°C",
+    "Từ –50°C đến –60°C"
+   ],
+   "a": 3,
+   "e": "Nhiệt độ tại đáy khối u ác tính phải hạ xuống mức từ –50°C đến –60°C để đảm bảo tiêu diệt hoàn toàn tế bào ung thư."
+  },
+  {
+   "q": "Bệnh lý nào sau đây là chống chỉ định tuyệt đối đối với can thiệp phẫu thuật lạnh trong thực hành da liễu?",
+   "o": [
+    "Mày đay do lạnh hoặc bệnh cryoglobulin máu",
+    "Dày sừng ánh sáng vùng mặt ở người cao tuổi",
+    "Sẹo lồi phì đại kháng corticoid tiêm tại chỗ",
+    "Ung thư tế bào đáy nông vùng ngực trước"
+   ],
+   "a": 0,
+   "e": "Mày đay do lạnh, bệnh cryoglobulin máu và bệnh cryofibrinogen máu là những chống chỉ định tuyệt đối vì áp lạnh có thể kích hoạt biến cố tắc mạch hoặc sốc phản vệ toàn thân."
+  },
+  {
+   "q": "Phác đồ áp lạnh chuẩn được khuyến cáo áp dụng cho các tổn thương da ác tính (như ung thư biểu mô tế bào đáy) là gì?",
+   "o": [
+    "Một chu kỳ đông tan đơn thuần với thời gian đông 5 giây",
+    "Chu kỳ đông – tan băng kép (double freeze-thaw cycle)",
+    "Ba chu kỳ đông liên tiếp không cho mô có thời gian tan",
+    "Xịt ngắt quãng nhiều lần với thời gian xịt 1 giây mỗi lần"
+   ],
+   "a": 1,
+   "e": "Chu kỳ đông – tan băng kép (double freeze-thaw cycle) là phác đồ bắt buộc khi điều trị các tổn thương ác tính để gia tăng tối đa tỷ lệ hủy hoại tế bào ung thư."
+  },
+  {
+   "q": "Bệnh nhân sau khi áp lạnh thương tổn dày sừng ánh sáng thường xuất hiện phản ứng mô nào rất điển hình trong vòng 24 đến 48 giờ đầu?",
+   "o": [
+    "Loét sâu lộ màng xương kèm chảy máu dữ dội",
+    "Hoại tử khô đóng vảy đen lõm sâu vĩnh viễn",
+    "Hình thành bóng nước chứa dịch trong hoặc dịch máu",
+    "Teo lõm mô mỡ dưới da kèm theo mất cảm giác vĩnh viễn"
+   ],
+   "a": 2,
+   "e": "Hình thành bóng nước (bóng nước thanh dịch hoặc bóng nước xuất huyết) trong 24–48 giờ đầu sau áp lạnh là phản ứng mô bình thường và dự đoán được của quá trình bóc tách thượng bì do lạnh."
+  },
+  {
+   "q": "Vị trí giải phẫu nào sau đây khi tiến hành áp lạnh cần đặc biệt lưu ý nguy cơ gây tổn thương dây thần kinh vận động hoặc cảm giác nông chạy ngay dưới da?",
+   "o": [
+    "Vùng giữa lưng và thắt lưng",
+    "Vùng trước xương ức và ngực",
+    "Vùng bờ dưới xương bả vai hai bên",
+    "Vùng mặt bên ngón tay và chỏm xương mác"
+   ],
+   "a": 3,
+   "e": "Mặt bên các ngón tay (thần kinh ngón) và chỏm xương mác (thần kinh mác chung) có các dây thần kinh nằm nông sát màng xương, dễ bị tổn thương lạnh gây tê bì hoặc liệt vận động."
+  },
+  {
+   "q": "Biến chứng mạn tính kéo dài và thường không hồi phục phổ biến nhất sau phẫu thuật lạnh, đặc biệt ở bệnh nhân có type da sẫm màu là gì?",
+   "o": [
+    "Giảm sắc tố hoặc mất sắc tố vĩnh viễn tại chỗ",
+    "Nhiễm trùng máu do vi khuẩn kỵ khí phát triển",
+    "Xơ cứng co rút biến dạng hoàn toàn sụn vành tai",
+    "Liệt nửa mặt vĩnh viễn do tổn thương thân thần kinh VII"
+   ],
+   "a": 0,
+   "e": "Mất sắc tố hoặc giảm sắc tố vĩnh viễn là biến chứng mạn tính thường gặp nhất do tế bào hắc tố bị phá hủy ở nhiệt độ lạnh nhẹ và khó tái tạo ở sẹo thì hai."
+  },
+  {
+   "q": "Bệnh nhân nam 75 tuổi có tổn thương lentigo maligna kích thước 3 cm ở vùng trán, không đồng ý phẫu thuật cắt rộng. Khi áp lạnh điều trị thay thế bằng kỹ thuật xịt hở, khoảng cách rìa an toàn đông băng mở rộng sang bên (lateral spread of freeze) được khuyến cáo là bao nhiêu?",
+   "o": [
+    "Khoảng 1 đến 2 mm ra ngoài bờ thương tổn",
+    "Khoảng 1 cm ra ngoài bờ tổn thương lâm sàng",
+    "Đúng 3 đến 4 cm bao quanh toàn bộ trán",
+    "Không cần tạo rìa ngoài chỉ cần đông đúng tâm"
+   ],
+   "a": 1,
+   "e": "Đối với lentigo maligna, để đảm bảo tiêu diệt tế bào hắc tố ác tính lan rộng vi thể, rìa đông băng sang bên cần đạt khoảng 1 cm ra ngoài bờ tổn thương có thể nhìn thấy."
+  },
+  {
+   "q": "Ưu điểm nổi bật nhất của phẫu thuật lạnh khi điều trị các khối u ở vùng mi mắt hoặc cánh mũi so với phẫu thuật cắt bỏ rộng hay xạ trị là gì?",
+   "o": [
+    "Tỷ lệ tái phát hoàn toàn bằng không đối với mọi kích thước u",
+    "Không gây đau và không cần bất kỳ sự chuẩn bị nào trước mổ",
+    "Bảo tồn cấu trúc sụn và mô liên kết nâng đỡ, ít gây lật mi",
+    "Vết thương liền sẹo hoàn toàn chỉ trong vòng 24 đến 48 giờ"
+   ],
+   "a": 2,
+   "e": "Khung liên kết sụn và tấm sụn mi mắt có tính kháng lạnh cao hơn tế bào u, nên áp lạnh bảo tồn tốt khung nâng đỡ giải phẫu, ít gây biến chứng lật mi (ectropion) hay sụp cánh mũi."
+  },
+  {
+   "q": "Trong kỹ thuật phun xịt nitơ lỏng hở (open spray technique), đầu vòi xịt nên được giữ ở vị trí nào so với bề mặt tổn thương da?",
+   "o": [
+    "Nghiêng góc 15 độ và cách mặt da khoảng 10 cm",
+    "Đặt áp sát tiếp xúc trực tiếp đè nén lên mặt da",
+    "Di chuyển liên tục hình zíc zắc cách mặt da 20 cm",
+    "Vuông góc 90 độ và cách mặt da từ 1 đến 2 cm"
+   ],
+   "a": 3,
+   "e": "Trong kỹ thuật phun nitơ lỏng hở, đầu xịt được giữ vuông góc và cách bề mặt thương tổn khoảng 1 đến 2 cm để luồng khí lạnh tập trung hiệu quả nhất."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "138.4",
+   "img": "c138/138.4.jpg",
+   "kind": "chandoan",
+   "q": "Bệnh nhân nam 72 tuổi có dát tăng sắc tố loang lổ không đều, kích thước 3,1 × 2,5 cm ở vùng trán phơi bày ánh sáng nhiều năm (hình A). Tổn thương được điều trị áp lạnh diện rộng (hình B) và liền sẹo tốt (hình C). Chẩn đoán ban đầu phù hợp nhất?",
+   "o": [
+    "Dày sừng ánh sáng sắc tố",
+    "Lentigo maligna (u hắc tố tại chỗ)",
+    "Ung thư biểu mô tế bào đáy sắc tố",
+    "Dát sắc tố dạng đồi mồi lành tính"
+   ],
+   "a": 1,
+   "e": "Hình 138.4 mô tả tổn thương Lentigo maligna ở trán của bệnh nhân nam 72 tuổi. Dát sắc tố loang lổ không đều ở vùng da phơi bày ánh sáng mạn tính được điều trị áp lạnh kỹ thuật xịt hở với nhiệt độ mô –40°C đến –50°C và rìa đông rộng 1 cm cho kết quả lành sẹo tốt. Dày sừng tiết bã có bờ rõ rệt như dán lên da và bề mặt bóng mỡ; bớt Ota có sắc tố xanh xám ở nhánh dây V; dát cà phê sữa có màu nâu đồng nhất và xuất hiện từ nhỏ.",
+   "cap": "Hình 138.4: Lentigo maligna trên trán của một người đàn ông 72 tuổi. A Tổn thương có kích thước 3,1 × 2,5 cm. B Phẫu thuật lạnh toàn bộ tổn thương với rìa đông băng bên rộng. C Vùng điều trị liền sẹo sau 5 tháng.",
+   "cap_en": "Lentigo maligna on the forehead of a 72-year-old man, treated with cryosurgery, healed at 5 months."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

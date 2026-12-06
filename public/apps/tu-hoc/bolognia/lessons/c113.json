@@ -1,0 +1,302 @@
+{
+ "ch": 113,
+ "section": 18,
+ "title_vi": "U hắc tố",
+ "title_en": "Melanoma",
+ "updated": "2026-11-21",
+ "src": "Bolognia 3rd ed",
+ "objectives": [
+  "Phân tích cơ chế bệnh sinh phân tử của u hắc tố (đột biến BRAF, NRAS, KIT, GNAQ/GNA11 và gen di truyền gia đình CDKN2A).",
+  "Nhận biết các thể lâm sàng chính của u hắc tố nguyên phát (lan tỏa nông, thể nốt, lentigo ác tính, thể ngọn chi, thể xơ hóa).",
+  "Nắm vững quy tắc lâm sàng ABCDE, dấu hiệu vịt con xấu xí và dấu hiệu Hutchinson trong u hắc tố mầm móng.",
+  "Đánh giá các yếu tố vi giai đoạn tiên lượng theo AJCC (độ dày Breslow, loét, chỉ số phân bào), chỉ định sinh thiết hạch gác và bờ cắt phẫu thuật.",
+  "Trình bày các tiến bộ trong điều trị toàn thân trúng đích (thuốc ức chế BRAF vemurafenib) và liệu pháp miễn dịch kháng CTLA-4 (ipilimumab)."
+ ],
+ "read": [
+  {
+   "t": "Sinh bệnh học phân tử và di truyền của melanoma (Molecular pathogenesis and genetics)"
+  },
+  {
+   "t": "Dịch tễ học và các yếu tố nguy cơ (Epidemiology and risk factors)"
+  },
+  {
+   "t": "Các thể lâm sàng của u hắc tố ở da (Clinical variants of cutaneous melanoma)"
+  },
+  {
+   "t": "U hắc tố thể ngọn chi và mầm móng (Acral lentiginous and subungual melanoma)"
+  },
+  {
+   "t": "Các yếu tố vi giai đoạn mô bệnh học (Microstaging and histopathologic criteria)"
+  },
+  {
+   "t": "Bờ phẫu thuật cắt rộng và sinh thiết hạch gác (Excision margins and sentinel lymph node biopsy)"
+  },
+  {
+   "t": "Phân loại giai đoạn TNM và tiên lượng sống còn (TNM staging and prognosis)"
+  },
+  {
+   "t": "Liệu pháp điều trị trúng đích và miễn dịch toàn thân (Targeted therapy and immunotherapy)"
+  }
+ ],
+ "points": [
+  {
+   "q": "Đột biến gen BRAF (chủ yếu là V600E) gặp ở tỷ lệ bao nhiêu trong u hắc tố da và liên quan đến kiểu phơi nắng nào?",
+   "a": "Gặp ở khoảng 50% u hắc tố da, phổ biến nhất ở vùng da phơi nắng ngắt quãng (thân mình, chi) ở bệnh nhân trẻ và trung niên."
+  },
+  {
+   "q": "Đột biến gen thụ thể KIT thường được phát hiện ưu thế trong các thể lâm sàng u hắc tố nào?",
+   "a": "Được tìm thấy trong u hắc tố thể ngọn chi (acral lentiginous), u hắc tố niêm mạc và u hắc tố trên da tổn thương do ánh nắng mạn tính."
+  },
+  {
+   "q": "Đột biến dòng mầm ở gen nào là nguyên nhân di truyền phổ biến nhất trong u hắc tố có tính chất gia đình?",
+   "a": "Gen CDKN2A trên nhiễm sắc thể 9p21, mã hóa hai protein ức chế khối u p16 và p14ARF (chiếm 20–40% các gia đình có yếu tố di truyền)."
+  },
+  {
+   "q": "Thể lâm sàng phổ biến nhất của u hắc tố da là thể nào và có mô hình tăng trưởng thời gian đầu ra sao?",
+   "a": "U hắc tố lan tỏa nông (SSM, chiếm 60–70%); có giai đoạn phát triển lan rộng theo chiều ngang (radial growth phase) kéo dài trước khi xâm lấn sâu."
+  },
+  {
+   "q": "Điểm khác biệt sinh học và lâm sàng cơ bản của u hắc tố thể nốt (nodular melanoma) là gì?",
+   "a": "Chiếm 15–30%, phát triển nhanh theo chiều dọc (vertical growth phase) ngay từ khởi đầu mà không qua giai đoạn phát triển ngang, thường loét sớm."
+  },
+  {
+   "q": "Dấu hiệu Hutchinson (Hutchinson sign) trong chẩn đoán u hắc tố mầm móng được xác định như thế nào?",
+   "a": "Hiện tượng sắc tố đen sẫm lan rộng từ giường móng hoặc mầm móng ra vùng da nếp gấp móng gần hoặc nếp gấp móng bên cạnh."
+  },
+  {
+   "q": "Chỉ số mô bệnh học độc lập có giá trị tiên lượng sống còn quan trọng nhất ở bệnh nhân u hắc tố khu trú là gì?",
+   "a": "Độ dày Breslow (đo bằng milimét từ đỉnh lớp hạt thượng bì đến tế bào u hắc tố xâm lấn sâu nhất ở chân bì)."
+  },
+  {
+   "q": "Theo AJCC (phiên bản 7), hai tiêu chuẩn vi thể nào phân định một u hắc tố có Breslow ≤ 1.0 mm chuyển từ T1a sang T1b?",
+   "a": "Sự hiện diện của loét mô học (ulceration), HOẶC chỉ số phân bào (mitotic rate) đạt từ 1 phân bào/mm² trở lên."
+  },
+  {
+   "q": "Khuyến cáo bờ phẫu thuật cắt rộng tiêu chuẩn (wide excision margins) đối với các nhóm độ dày Breslow là bao nhiêu?",
+   "a": "U hắc tố tại chỗ: 0.5 cm; Breslow ≤ 1.0 mm: 1 cm; Breslow 1.01–2.0 mm: 1–2 cm; Breslow > 2.0 mm: 2 cm."
+  },
+  {
+   "q": "Chỉ định sinh thiết hạch gác (sentinel lymph node biopsy) được đặt ra cho những đối tượng bệnh nhân nào?",
+   "a": "Bệnh nhân melanoma nguyên phát có Breslow ≥ 1.0 mm, hoặc Breslow 0.75–1.0 mm kèm yếu tố nguy cơ cao (loét, phân bào ≥ 1/mm²)."
+  },
+  {
+   "q": "Cơ chế tác dụng dược lý và chỉ định của thuốc vemurafenib trong điều trị u hắc tố là gì?",
+   "a": "Là thuốc ức chế chọn lọc enzym kinase BRAF đột biến V600E, chỉ định cho bệnh nhân u hắc tố giai đoạn muộn hoặc di căn có đột biến này."
+  },
+  {
+   "q": "Thuốc kháng thể đơn dòng ipilimumab phát huy hiệu quả điều trị u hắc tố qua cơ chế miễn dịch nào?",
+   "a": "Kháng thể gắn và phong bế thụ thể CTLA-4 trên bề mặt lympho T, giúp giải phóng và kích hoạt lympho T tiêu diệt tế bào u hắc tố."
+  },
+  {
+   "q": "Đặc điểm mô bệnh học và hóa mô miễn dịch đặc thù của u hắc tố thể xơ hóa (desmoplastic melanoma) là gì?",
+   "a": "Gồm các tế bào hình thoi len lỏi giữa mô đệm xơ dày đặc, tính hướng thần kinh cao; nhuộm protein S100 dương tính mạnh nhưng HMB-45 âm tính."
+  }
+ ],
+ "mcq": [
+  {
+   "q": "Đột biến gen hoạt hóa sinh ung BRAF (chủ yếu là V600E) gặp phổ biến nhất trong thể lâm sàng u hắc tố nào sau đây?",
+   "o": [
+    "U hắc tố lan tỏa nông ở vùng da thân mình phơi nắng ngắt quãng",
+    "U hắc tố thể ngọn chi tại vùng da dày lòng bàn tay bàn chân",
+    "U hắc tố niêm mạc trực tràng và niêm mạc miệng của người già",
+    "U hắc tố trên nền da mặt tổn thương do ánh nắng mạn tính"
+   ],
+   "a": 0,
+   "e": "Đột biến BRAF V600E gặp ở khoảng 50% u hắc tố da, chủ yếu trên vùng da phơi nắng ngắt quãng (non-CSD như thân mình, cẳng chân); ngược lại u hắc tố ngọn chi, niêm mạc và da phơi nắng mạn (CSD) thường mang đột biến KIT."
+  },
+  {
+   "q": "Các khối u hắc tố ở vị trí ngọn chi (lòng bàn tay, lòng bàn chân) và niêm mạc có tỷ lệ cao mang đột biến gen nào sau đây?",
+   "o": [
+    "Đột biến chuyển đoạn tương hỗ EML4-ALK",
+    "Đột biến kích hoạt soma ở gen thụ thể KIT",
+    "Đột biến bất hoạt gen đè nén khối u CYLD",
+    "Đột biến khuếch đại gen thụ thể EGFR ở màng"
+   ],
+   "a": 1,
+   "e": "U hắc tố thể ngọn chi (ALM) và u hắc tố niêm mạc (mucosal melanoma) có tỷ lệ đột biến gen KIT cao hơn hẳn (khoảng 15-20%), cho phép ứng dụng các thuốc ức chế c-Kit như imatinib."
+  },
+  {
+   "q": "Gen đè nén khối u nào sau đây là vị trí đột biến dòng mầm phổ biến nhất ở các gia đình mắc u hắc tố có tính chất di truyền?",
+   "o": [
+    "Gen PTCH1 trên nhiễm sắc thể số 9q22",
+    "Gen TP53 trên nhiễm sắc thể số 17p13",
+    "Gen CDKN2A trên nhiễm sắc thể số 9p21",
+    "Gen APC trên nhiễm sắc thể số 5q21"
+   ],
+   "a": 2,
+   "e": "Khoảng 20–40% các gia đình mắc u hắc tố di truyền mang đột biến dòng mầm ở locus CDKN2A trên nhiễm sắc thể 9p21, mã hóa hai protein điều hòa chu kỳ tế bào quan trọng là p16INK4a và p14ARF."
+  },
+  {
+   "q": "Đặc điểm phát triển sinh học nào sau đây là dấu hiệu phân biệt quan trọng của u hắc tố thể nốt (nodular melanoma)?",
+   "o": [
+    "Luôn có giai đoạn tăng sinh tế bào theo chiều ngang kéo dài",
+    "Chỉ xuất hiện ở bệnh nhân mang đột biến thể khảm GNAQ",
+    "Tự thoái triển hoàn toàn sau khi bộc lộ kháng nguyên S100",
+    "Phát triển xâm lấn theo chiều dọc ngay từ khi mới khởi phát"
+   ],
+   "a": 3,
+   "e": "U hắc tố thể nốt (nodular melanoma) đặc trưng bởi sự thiếu vắng giai đoạn phát triển ngang (radial growth phase); khối u đi thẳng vào giai đoạn phát triển theo chiều dọc (vertical growth phase), tăng kích thước rất nhanh và xâm lấn sâu."
+  },
+  {
+   "q": "Dấu hiệu Hutchinson trong u hắc tố mầm móng (subungual melanoma) được định nghĩa là hiện tượng nào sau đây?",
+   "o": [
+    "Dải sắc tố lan ra nếp gấp móng gần hoặc nếp gấp móng bên",
+    "Bản móng bị nứt tách đôi kèm theo rãnh lõm sâu ở trung tâm",
+    "Xuất hiện các đốm xuất huyết dạng vệt sợi ở bờ tự do móng",
+    "Móng bị mủn vụn và dày sừng nhiều ở phần dưới phiến móng"
+   ],
+   "a": 0,
+   "e": "Dấu hiệu Hutchinson là hiện tượng sắc tố melanin đen hoặc nâu lan từ giường móng hoặc chất nền móng sang vùng da quanh móng (nếp gấp móng gần hoặc nếp gấp móng bên), là dấu hiệu lâm sàng chỉ điểm u hắc tố mầm móng ác tính."
+  },
+  {
+   "q": "Độ dày Breslow của một khối u hắc tố trên tiêu bản mô bệnh học được đo lường chính xác từ mốc giải phẫu nào?",
+   "o": [
+    "Từ lớp sừng ngoài cùng đến đáy của lớp hạ bì sâu",
+    "Từ lớp tế bào hạt đến tế bào u hắc tố sâu nhất trong bì",
+    "Từ màng đáy thượng bì đến hết lớp trung bì lưới sâu",
+    "Từ bờ trên của khối u đến vách các sợi thần kinh lớn"
+   ],
+   "a": 1,
+   "e": "Độ dày Breslow được đo bằng thước đo thị kính chuyên dụng từ đỉnh lớp tế bào hạt của thượng bì phủ (hoặc đáy vết loét nếu thượng bì bị loét) đến tế bào u hắc tố xâm lấn sâu nhất trong chân bì hoặc hạ bì."
+  },
+  {
+   "q": "Theo hệ thống phân loại giai đoạn TNM của AJCC (phiên bản 7), một tổn thương u hắc tố có độ dày Breslow 0.8 mm được xếp vào bậc T1b khi có tiêu chuẩn nào?",
+   "o": [
+    "Đường kính tổn thương trên lâm sàng lớn hơn 6 mm",
+    "Bệnh nhân có màu tóc đỏ và mang đột biến gen MC1R",
+    "Có loét trên vi thể hoặc chỉ số phân bào từ 1/mm² trở lên",
+    "Khối u xuất hiện ở vùng đầu mặt cổ của người cao tuổi"
+   ],
+   "a": 2,
+   "e": "Theo AJCC bản 7, tổn thương T1 (Breslow <= 1.00 mm) được chia thành: T1a (không loét VÀ chỉ số phân bào < 1/mm²) và T1b (có hiện tượng loét HOẶC chỉ số phân bào >= 1/mm²)."
+  },
+  {
+   "q": "Theo hướng dẫn phẫu thuật tiêu chuẩn, một khối u hắc tố xâm lấn có độ dày Breslow 1.5 mm cần được cắt rộng với bờ an toàn là bao nhiêu?",
+   "o": [
+    "Bờ cắt phẫu thuật cách rìa tổn thương tối thiểu 0.5 cm",
+    "Bờ cắt phẫu thuật cách rìa tổn thương tối thiểu 3.0 cm",
+    "Bờ cắt phẫu thuật cách rìa tổn thương tối thiểu 5.0 cm",
+    "Bờ cắt phẫu thuật cách rìa tổn thương từ 1 đến 2 cm"
+   ],
+   "a": 3,
+   "e": "Khuyến cáo bờ cắt an toàn theo độ dày Breslow: In situ là 0.5 cm; <= 1.0 mm là 1 cm; 1.01-2.0 mm là 1-2 cm; > 2.0 mm là 2 cm. Do đó Breslow 1.5 mm cần bờ cắt 1-2 cm."
+  },
+  {
+   "q": "Chỉ định sinh thiết hạch gác (sentinel lymph node biopsy) thường được xem xét đặt ra trong trường hợp nào sau đây?",
+   "o": [
+    "Melanoma nguyên phát có độ dày Breslow từ 1.0 mm trở lên",
+    "Mọi trường hợp u hắc tố tại chỗ (melanoma in situ) ở mặt",
+    "Bệnh nhân đã có hạch nách to sờ thấy rõ ràng trên lâm sàng",
+    "Khối u hắc tố màng bồ đào nhãn cầu chưa từng có di căn xa"
+   ],
+   "a": 0,
+   "e": "Sinh thiết hạch gác (SLNB) được chỉ định tiêu chuẩn cho các tổn thương melanoma có độ dày Breslow >= 1.0 mm, hoặc các trường hợp Breslow 0.75-1.0 mm có đặc điểm mô học nguy cơ cao (như có loét hoặc phân bào >= 1/mm²)."
+  },
+  {
+   "q": "Thuốc ipilimumab mang lại lợi ích kéo dài sống còn trong điều trị u hắc tố di căn thông qua cơ chế nào?",
+   "o": [
+    "Ức chế chọn lọc enzym tyrosine kinase của thụ thể c-Kit",
+    "Kháng thể đơn dòng gắn và ức chế phối tử điểm kiểm soát CTLA-4",
+    "Bất hoạt thụ thể yếu tố tăng trưởng nội mô mạch máu VEGF",
+    "Thúc đẩy thoái giáng protein beta-catenin nội bào qua proteasome"
+   ],
+   "a": 1,
+   "e": "Ipilimumab là kháng thể đơn dòng kháng CTLA-4 (kháng nguyên lympho T độc 4). Phong bế CTLA-4 giúp xóa bỏ tín hiệu ức chế, cho phép lympho T tăng sinh và hoạt hóa mạnh mẽ để tiêu diệt các tế bào u hắc tố."
+  },
+  {
+   "q": "Đặc điểm hóa mô miễn dịch nào sau đây là điển hình của u hắc tố thể xơ hóa (desmoplastic melanoma)?",
+   "o": [
+    "Protein S100 âm tính nhưng HMB-45 và Melan-A dương tính mạnh",
+    "Cytokeratin 20 dương tính dạng chấm cạnh nhân tế bào u",
+    "Protein S100 dương tính mạnh nhưng HMB-45 và Melan-A thường âm tính",
+    "Dương tính mạnh với desmin và kháng nguyên màng biểu mô EMA"
+   ],
+   "a": 2,
+   "e": "U hắc tố thể xơ hóa (desmoplastic melanoma) có hình thái tế bào hình thoi xâm lấn mô sợi dày đặc, nhuộm S100 dương tính mạnh và đồng nhất nhưng các dấu ấn biệt hóa hắc tố khác như HMB-45 và Melan-A hầu như luôn âm tính."
+  }
+ ],
+ "imgq": [
+  {
+   "id": "113.9",
+   "img": "c113/113.9.jpg",
+   "kind": "lamsang",
+   "q": "Một mảng sắc tố màu nâu đen không đồng nhất, bờ không đều, không đối xứng ở vùng thân mình của bệnh nhân như hình gợi ý chẩn đoán nào?",
+   "o": [
+    "U hắc tố lan tỏa nông (SSM)",
+    "Dày sừng tiết bã sắc tố sẫm",
+    "Bớt xanh tế bào vùng lưng",
+    "Ung thư biểu mô tế bào đáy"
+   ],
+   "a": 0,
+   "e": "Hình ảnh lâm sàng cho thấy một mảng sắc tố màu nâu đen không đồng nhất, ranh giới bờ gồ ghề không đều, bất đối xứng rõ rệt ở vùng thân mình, điển hình của u hắc tố lan tỏa nông (superficial spreading melanoma - SSM). Dày sừng tiết bã có bờ dán dính và nang giả sừng; bớt xanh tế bào có màu xanh đen đồng nhất; BCC có bờ cuộn ngọc trai.",
+   "cap": "Hình 113.9: U hắc tố lan tỏa nông (Superficial spreading melanoma - SSM)",
+   "cap_en": "Superficial spreading melanoma (SSM). Plaque with irregular borders and asymmetric pigmentation on the trunk."
+  },
+  {
+   "id": "113.14",
+   "img": "c113/113.14.jpg",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng cho thấy một nốt màu đen sẫm, chắc, phát triển nhanh với đường kính trên 15 mm ở lưng của một nam bệnh nhân. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "U hạt sinh mủ có huyết khối",
+    "U hắc tố thể nốt (NM)",
+    "Huyết khối tĩnh mạch nông",
+    "Nơ-vi Spitz sắc tố lành tính"
+   ],
+   "a": 1,
+   "e": "Hình ảnh nốt màu đen sẫm, nhô cao chắc, kích thước phát triển nhanh > 15 mm ở lưng nam giới là biểu hiện kinh điển của u hắc tố thể nốt (nodular melanoma - NM). U hạt sinh mủ thường có màu đỏ tươi dễ chảy máu; huyết khối tĩnh mạch nhỏ hơn và đau; nơ-vi Spitz thường có màu hồng đỏ hình vòm ở người trẻ.",
+   "cap": "Hình 113.14: U hắc tố thể nốt (Nodular melanoma - NM)",
+   "cap_en": "Nodular melanoma (NM). Rapidly growing black nodule that was >15 mm in diameter on the back of a male patient."
+  },
+  {
+   "id": "113.16",
+   "img": "c113/113.16.jpg",
+   "kind": "lamsang",
+   "q": "Một dát sắc tố lớn, màu sắc đa dạng từ nâu nhạt đến đen, ranh giới không đều trên nền da mặt tổn thương do ánh nắng mạn tính ở người cao tuổi như hình. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Dát lentigo do ánh nắng",
+    "Dày sừng tiết bã thể lưới",
+    "U hắc tố lentigo ác tính (LMM)",
+    "Bệnh hắc tố Riehl vùng mặt"
+   ],
+   "a": 2,
+   "e": "Hình ảnh dát sắc tố rộng, bờ nham nhở không đều, biến đổi màu sắc phức tạp trên nền da mặt lão hóa do ánh nắng nặng nề ở người già là hình ảnh kinh điển của u hắc tố dạng lentigo ác tính (lentigo maligna melanoma - LMM). Dát lentigo lành tính có màu nâu nhạt đồng nhất; dày sừng tiết bã có vảy dày; bệnh Riehl là tăng sắc tố dạng mạng lưới lan tỏa.",
+   "cap": "Hình 113.16: U hắc tố dạng lentigo ác tính (Lentigo maligna melanoma - LMM)",
+   "cap_en": "Lentigo maligna melanoma (LMM). Asymmetric pigmented macule with irregular borders and color variation on chronically sun-damaged facial skin."
+  },
+  {
+   "id": "113.17",
+   "img": "c113/113.17.jpg",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng cho thấy một tổn thương sắc tố loang lổ, bờ không đều nằm ở vùng da dày lòng bàn chân. Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "Mụn cóc lòng bàn chân dày sừng",
+    "U hắc tố ngọn chi (ALM)",
+    "Huyết khối gót chân đen",
+    "Nơ-vi hắc tố lòng bàn chân"
+   ],
+   "a": 1,
+   "e": "Tổn thương tăng sắc tố loang lổ không đều, kích thước lớn ở lòng bàn chân là biểu hiện kinh điển của u hắc tố dạng lentigo ở ngọn chi (acral lentiginous melanoma - ALM). Mụn cóc có điểm đen mao mạch tắc nhưng không loang sắc tố dạng mảng; gót chân đen do tụ máu vi chấn thương tự thoái lui; nơ-vi lòng bàn chân thường nhỏ hơn và có kiểu hình song song đường rãnh.",
+   "cap": "Hình 113.17: U hắc tố dạng lentigo ở ngọn chi (Acral lentiginous melanoma - ALM)",
+   "cap_en": "Acral lentiginous melanoma (ALM). Irregularly pigmented lesion on the plantar surface of the foot."
+  },
+  {
+   "id": "113.18",
+   "img": "c113/113.18.jpg",
+   "kind": "lamsang",
+   "q": "Hình ảnh lâm sàng cho thấy một dải sắc tố dọc bản móng ngón tay với sắc tố đen lan rộng ra vùng da nếp gấp móng gần (dấu hiệu Hutchinson). Chẩn đoán phù hợp nhất là gì?",
+   "o": [
+    "U hắc tố mầm móng",
+    "Tụ máu dưới móng do đụng dập",
+    "Nhiễm nấm móng do nấm mốc",
+    "Nơ-vi mầm móng lành tính"
+   ],
+   "a": 0,
+   "e": "Dải sắc tố dọc bản móng kèm hiện tượng sắc tố lan rộng ra vùng da quanh móng (dấu hiệu Hutchinson dương tính) là dấu hiệu kinh điển của u hắc tố mầm móng (melanoma of the nail matrix). Tụ máu dưới móng mọc dài ra cùng bản móng và không lan da quanh móng; nấm móng có dày sừng và tiêu móng; nơ-vi lành tính có ranh giới rõ và không có dấu hiệu Hutchinson.",
+   "cap": "Hình 113.18: U hắc tố mầm móng (Melanoma of the nail matrix)",
+   "cap_en": "Melanoma of the nail matrix. Pigmented longitudinal nail band with Hutchinson sign."
+  }
+ ],
+ "checked": "2026-11-21",
+ "imgq_clean": "2026-11-22"
+}

@@ -1,0 +1,400 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Học Fitzpatrick</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one reading column (max 860px); sticky header with tab row; each view is a stack of plain sections, cards only for the things you act on. Palette borrowed from the H&E stain: hematoxylin indigo for structure, eosin pink for what needs attention. */
+:root{
+  --bg:#f5f5fa; --surface:#ffffff; --ink:#1d1b3a; --muted:#62607f; --line:#dcdcec;
+  --accent:#3d3a9e; --accent-ink:#ffffff; --accent-soft:#e8e7fa;
+  --eosin:#c2306a; --eosin-soft:#fbe5ee;
+  --good:#1c7550; --good-soft:#dcf2e8; --warn:#96590a; --warn-soft:#fbedd3; --bad:#b0273d; --bad-soft:#fbe2e5;
+  --body:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#121120; --surface:#1c1b2f; --ink:#ecebfa; --muted:#a3a1c2; --line:#34334f;
+  --accent:#a19ef7; --accent-ink:#121120; --accent-soft:#2a2952;
+  --eosin:#f27ea8; --eosin-soft:#3b1c2b;
+  --good:#62d2a2; --good-soft:#143427; --warn:#e8b560; --warn-soft:#3a2c11; --bad:#f28d9a; --bad-soft:#3e1a22;
+  color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#121120; --surface:#1c1b2f; --ink:#ecebfa; --muted:#a3a1c2; --line:#34334f;
+  --accent:#a19ef7; --accent-ink:#121120; --accent-soft:#2a2952;
+  --eosin:#f27ea8; --eosin-soft:#3b1c2b;
+  --good:#62d2a2; --good-soft:#143427; --warn:#e8b560; --warn-soft:#3a2c11; --bad:#f28d9a; --bad-soft:#3e1a22;
+  color-scheme:dark }
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding-block:12px 6px}
+.brand h1{font-size:18px;font-weight:700;margin:0;letter-spacing:-.01em}
+.brand h1 span{color:var(--eosin)}
+.brand .sub{color:var(--muted);font-size:12.5px}
+.save{margin-left:auto;font-size:12px;color:var(--muted);font-family:var(--mono)}
+.save.err{color:var(--bad)}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
+nav.tabs a{flex:none;padding:6px 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-weight:500;font-size:14px}
+nav.tabs a.on{background:var(--accent);color:var(--accent-ink)}
+nav.tabs a .n{font-family:var(--mono);font-size:11px;background:var(--eosin);color:#fff;border-radius:999px;padding:1px 6px;margin-left:5px}
+main{padding-block:20px 60px;display:flex;flex-direction:column;gap:22px}
+h2{font-size:22px;line-height:1.25;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h3{font-size:15px;margin:0;font-weight:600}
+.eyebrow{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.muted{color:var(--muted)} .small{font-size:13px} .mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+p{margin:0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card.hero{border-color:var(--accent)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.stack{display:flex;flex-direction:column;gap:10px;min-width:0}
+button,.btn{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:8px 14px;border-radius:8px;font-weight:500}
+button:hover{border-color:var(--accent)}
+button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.pri{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600}
+button.ghost{border-color:transparent;background:transparent;color:var(--accent);padding:6px 8px}
+button.sm{padding:5px 10px;font-size:13px}
+button:disabled{opacity:.5;cursor:default}
+.pill{display:inline-block;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.pill.good{background:var(--good-soft);color:var(--good)} .pill.warn{background:var(--warn-soft);color:var(--warn)}
+.pill.bad{background:var(--bad-soft);color:var(--bad)} .pill.eos{background:var(--eosin-soft);color:var(--eosin)} .pill.none{background:transparent;border:1px solid var(--line);color:var(--muted)}
+.banner{background:var(--warn-soft);color:var(--warn);border-radius:8px;padding:10px 12px;font-size:13.5px}
+.bar{height:6px;border-radius:999px;background:var(--line);overflow:hidden;flex:1;min-width:60px}
+.bar i{display:block;height:100%;background:var(--accent)}
+.stat{display:flex;flex-direction:column;gap:2px}
+.stat b{font-family:var(--mono);font-size:24px;font-weight:600;font-variant-numeric:tabular-nums}
+.stat span{font-size:12.5px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:14px}
+ul.plain{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.sess{display:flex;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line)}
+.sess:last-child{border-bottom:0}
+.sess .no{font-family:var(--mono);font-size:12px;color:var(--muted);width:44px;flex:none}
+.sess .ti{flex:1;min-width:0}
+details.part{border-bottom:1px solid var(--line)}
+details.part summary{cursor:pointer;list-style:none;display:flex;gap:10px;align-items:center;padding:12px 0}
+details.part summary::-webkit-details-marker{display:none}
+details.part summary .pn{font-family:var(--mono);font-size:12px;color:var(--eosin);width:28px;flex:none;font-weight:600}
+details.part summary .pt{flex:1;min-width:0}
+details.part summary .pt b{display:block;font-weight:600}
+details.part summary .pt span{font-size:12.5px;color:var(--muted)}
+details.part summary .cnt{font-family:var(--mono);font-size:12px;color:var(--muted);flex:none}
+a.chrow{display:flex;gap:10px;align-items:baseline;padding:8px 0 8px 38px;color:inherit;text-decoration:none;border-top:1px dashed var(--line)}
+a.chrow:hover .ti{color:var(--accent)}
+a.chrow .no{font-family:var(--mono);font-size:12px;color:var(--muted);width:30px;flex:none}
+a.chrow .ti{flex:1;min-width:0}
+a.chrow .pg{font-family:var(--mono);font-size:11.5px;color:var(--muted);flex:none}
+.dot{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--muted);flex:none;align-self:center}
+.dot.doing{border-color:var(--warn);background:var(--warn)} .dot.done{border-color:var(--good);background:var(--good)}
+input[type=search],input[type=text],select,textarea{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:9px 11px;width:100%}
+textarea{min-height:120px;resize:vertical;line-height:1.55}
+label.f{display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:13.5px}
+label.f small{font-weight:400;color:var(--muted)}
+.sec{display:flex;flex-direction:column;gap:12px}
+.sec>.h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:6px}
+.sec>.h .step{font-family:var(--mono);font-size:12px;color:var(--eosin);font-weight:600}
+ol.obj{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+table.read{border-collapse:collapse;width:100%;font-size:14px}
+table.read td{padding:6px 0;border-bottom:1px solid var(--line);vertical-align:top}
+table.read td:last-child{text-align:right;font-family:var(--mono);font-size:12.5px;color:var(--muted);white-space:nowrap;padding-left:12px}
+.pt{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.pt .q{font-weight:600}
+.pt .a{border-left:3px solid var(--accent);padding-left:10px;white-space:pre-wrap}
+.rate{display:flex;gap:6px;flex-wrap:wrap}
+.rate button.on0{background:var(--bad-soft);color:var(--bad);border-color:var(--bad)}
+.rate button.on1{background:var(--warn-soft);color:var(--warn);border-color:var(--warn)}
+.rate button.on2{background:var(--good-soft);color:var(--good);border-color:var(--good)}
+.mc{display:flex;flex-direction:column;gap:8px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.mc:last-child{border-bottom:0}
+.mc .q{font-weight:600}
+.mc .q .i{font-family:var(--mono);color:var(--muted);font-weight:400;margin-right:6px}
+.opt{text-align:left;display:flex;gap:10px;align-items:baseline;width:100%;font-weight:400}
+.opt .l{font-family:var(--mono);font-size:12.5px;color:var(--muted);flex:none}
+.opt.ok{background:var(--good-soft);border-color:var(--good);color:var(--good)} .opt.no{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.opt.ok .l,.opt.no .l{color:inherit}
+.exp{font-size:14px;background:var(--accent-soft);border-radius:8px;padding:9px 12px}
+.score{font-family:var(--mono);font-size:28px;font-weight:600}
+.nb{border-bottom:1px solid var(--line);padding:12px 0;display:flex;flex-direction:column;gap:6px}
+.nb .body{white-space:pre-wrap;font-size:14px;overflow-wrap:anywhere}
+.empty{color:var(--muted);padding:18px 0;text-align:left}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;font-size:13.5px;z-index:20;max-width:calc(100% - 32px)}
+a.back{color:var(--accent);text-decoration:none;font-weight:500;font-size:14px}
+@media (prefers-reduced-motion:no-preference){ .bar i{transition:width .3s} }
+</style>
+
+<header class="top"><div class="wrap">
+  <div class="brand"><h1>Học <span>Fitzpatrick</span></h1><span class="sub">Dermatology, 9th ed. · 31 phần · 217 chương</span><span class="save" id="save"></span></div>
+  <nav class="tabs" id="tabs" aria-label="Điều hướng"></nav>
+</div></header>
+<div class="wrap"><main id="main"></main></div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const PARTS=[[1,"Foundations of Clinical Dermatology",[[1,"Fundamentals of Clinical Dermatology: Morphology and Special Clinical Considerations",30,17],[2,"Pathology of Skin Lesions",47,22],[3,"Epidemiology and Public Health in Dermatology",69,9]]],[2,"Structure and Function of Skin",[[4,"Developmental Biology of the Skin",78,13],[5,"Growth and Differentiation of the Epidermis",91,8],[6,"Skin Glands: Sebaceous, Eccrine, and Apocrine Glands",99,19],[7,"Biology of Hair Follicles",118,17],[8,"Nail",135,10],[9,"Cutaneous Vasculature",145,14],[10,"The Immunological Structure of the Skin",159,13],[11,"Cellular Components of the Cutaneous Immune System",172,16],[12,"Soluble Mediators of the Cutaneous Immune System",188,33],[13,"Basic Principles of Immunologic Diseases in Skin (Pathophysiology of Immunologic/Inflammatory Skin Diseases)",221,14],[14,"Skin Barrier",235,26],[15,"Epidermal and Dermal Adhesion",261,21],[16,"Microbiome of the Skin",282,12],[17,"Cutaneous Photobiology",294,24],[18,"Genetics in Relation to the Skin",318,21],[19,"Carcinogenesis and Skin",339,18],[20,"Pigmentation and Melanocyte Biology",357,23],[21,"Neurobiology of the Skin",380,12]]],[3,"Dermatitis",[[22,"Atopic Dermatitis",392,22],[23,"Nummular Eczema, Lichen Simplex Chronicus, and Prurigo Nodularis",414,10],[24,"Allergic Contact Dermatitis",424,19],[25,"Irritant Dermatitis",443,14],[26,"Seborrheic Dermatitis",457,10],[27,"Occupational Skin Diseases",467,19]]],[4,"Psoriasiform Disorders",[[28,"Psoriasis",486,41],[29,"Pityriasis Rubra Pilaris",527,7],[30,"Parapsoriasis and Pityriasis Lichenoides",534,13],[31,"Pityriasis Rosea",547,9]]],[5,"Lichenoid and Granulomatous Disorders",[[32,"Lichen Planus",556,27],[33,"Lichen Nitidus and Lichen Striatus",583,10],[34,"Granuloma Annulare",593,8],[35,"Sarcoidosis",601,15]]],[6,"Neutrophilic, Eosinophilic, and Mast Cell Disorders",[[36,"Sweet Syndrome",616,18],[37,"Pyoderma Gangrenosum",634,12],[38,"Subcorneal Pustular Dermatosis (Sneddon-Wilkinson Disease)",646,4],[39,"Autoinflammatory Disorders",650,28],[40,"Eosinophilic Diseases",678,35],[41,"Urticaria and Angioedema",713,26],[42,"Mastocytosis",739,13]]],[7,"Reactive Erythemas",[[43,"Erythema Multiforme",752,10],[44,"Epidermal Necrolysis (Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis)",762,16],[45,"Cutaneous Reactions to Drugs",778,16],[46,"Erythema Annulare Centrifugum and Other Figurate Erythemas",794,10]]],[8,"Disorders of Cornification",[[47,"The Ichthyoses",804,41],[48,"Inherited Palmoplantar Keratodermas",845,51],[49,"Keratosis Pilaris and Other Follicular Keratotic Disorders",896,10],[50,"Acantholytic Disorders of the Skin",906,24],[51,"Porokeratosis",930,8]]],[9,"Vesiculobullous Disorders",[[52,"Pemphigus",938,25],[53,"Paraneoplastic Pemphigus",963,10],[54,"Bullous Pemphigoid",973,16],[55,"Mucous Membrane Pemphigoid",989,11],[56,"Epidermolysis Bullosa Acquisita",1000,10],[57,"Intercellular Immunoglobulin (Ig) A Dermatosis (IgA Pemphigus)",1010,11],[58,"Linear Immunoglobulin A Dermatosis and Chronic Bullous Disease of Childhood",1021,10],[59,"Dermatitis Herpetiformis",1031,9],[60,"Inherited Epidermolysis Bullosa",1040,26]]],[10,"Autoimmune Connective Tissue and Rheumatologic Disorders",[[61,"Lupus Erythematosus",1066,24],[62,"Dermatomyositis",1090,25],[63,"Systemic Sclerosis",1115,20],[64,"Morphea and Lichen Sclerosus",1135,21],[65,"Psoriatic Arthritis and Reactive Arthritis",1156,19],[66,"Rheumatoid Arthritis, Juvenile Idiopathic Arthritis, Adult-Onset Still Disease, and Rheumatic Fever",1175,17],[67,"Scleredema and Scleromyxedema",1192,7],[68,"Sjögren Syndrome",1199,16],[69,"Relapsing Polychondritis",1215,7]]],[11,"Dermal Connective Tissue Disorders",[[70,"Anetoderma and Other Atrophic Disorders of the Skin",1222,10],[71,"Acquired Perforating Disorders",1232,9],[72,"Genetic Disorders Affecting Dermal Connective Tissue",1241,39]]],[12,"Subcutaneous Tissue Disorders",[[73,"Panniculitis",1280,44],[74,"Lipodystrophy",1324,14]]],[13,"Melanocytic Disorders",[[75,"Albinism and Other Genetic Disorders of Pigmentation",1338,21],[76,"Vitiligo",1359,21],[77,"Hypermelanoses",1380,40]]],[14,"Acneiform Disorders",[[78,"Acne Vulgaris",1420,28],[79,"Rosacea",1448,29],[80,"Acne Variants and Acneiform Eruptions",1477,11]]],[15,"Disorders of Eccrine and Apocrine Sweat Glands",[[81,"Hyperhidrosis and Anhidrosis",1488,10],[82,"Bromhidrosis and Chromhidrosis",1498,6],[83,"Fox-Fordyce Disease",1504,5],[84,"Hidradenitis Suppurativa",1509,15]]],[16,"Disorders of the Hair and Nails",[[85,"Androgenetic Alopecia",1524,12],[86,"Telogen Effluvium",1536,10],[87,"Alopecia Areata",1546,7],[88,"Cicatricial Alopecias",1553,13],[89,"Hair Shaft Disorders",1566,18],[90,"Hirsutism and Hypertrichosis",1584,13],[91,"Nail Disorders",1597,43]]],[17,"Disorders Due to the Environment",[[92,"Polymorphic Light Eruption",1640,17],[93,"Actinic Prurigo",1657,6],[94,"Hydroa Vacciniforme",1663,5],[95,"Actinic Dermatitis",1668,11],[96,"Solar Urticaria",1679,7],[97,"Phototoxicity and Photoallergy",1686,9],[98,"Cold Injuries",1695,13],[99,"Burns",1708,14]]],[18,"Psychosocial Skin Disease",[[100,"Delusional, Obsessive-Compulsive, and Factitious Skin Diseases",1722,12],[101,"Drug Abuse",1734,12],[102,"Physical Abuse",1746,10]]],[19,"Skin Changes Across the Span of Life",[[103,"Neonatal Dermatology",1756,23],[104,"Pediatric and Adolescent Dermatology",1779,15],[105,"Skin Changes and Diseases in Pregnancy",1794,14],[106,"Skin Aging",1808,13],[107,"Caring for LGBT Persons in Dermatology",1821,7]]],[20,"Neoplasia",[[108,"Benign Epithelial Tumors, Hamartomas, and Hyperplasias",1828,21],[109,"Appendage Tumors of the Skin",1849,37],[110,"Epithelial Precancerous Lesions",1886,27],[111,"Basal Cell Carcinoma and Basal Cell Nevus Syndrome",1913,17],[112,"Squamous Cell Carcinoma and Keratoacanthoma",1930,19],[113,"Merkel Cell Carcinoma",1949,14],[114,"Paget’s Disease",1963,10],[115,"Melanocytic Nevi",1973,38],[116,"Melanoma",2011,36],[117,"Histiocytosis",2047,24],[118,"Vascular Tumors",2071,30],[119,"Cutaneous Lymphoma",2101,36],[120,"Cutaneous Pseudolymphoma",2137,22],[121,"Neoplasias and Hyperplasias of Muscular and Neural Origin",2159,42],[122,"Lipogenic Neoplasms",2201,27]]],[21,"Metabolic, Genetic, and Systemic Diseases",[[123,"Cutaneous Changes in Nutritional Disease",2228,35],[124,"The Porphyrias",2263,24],[125,"Amyloidosis",2287,15],[126,"Xanthomas and Lipoprotein Disorders",2302,19],[127,"Fabry Disease",2321,15],[128,"Calcium and Other Mineral Deposition Disorders",2336,13],[129,"Graft-Versus-Host Disease",2349,22],[130,"Hereditary Disorders of Genome Instability and DNA Repair",2371,30],[131,"Ectodermal Dysplasias",2401,22],[132,"Genetic Immunodeficiency Diseases",2423,31],[133,"Skin Manifestations of Internal Organ Disorders",2454,16],[134,"Cutaneous Paraneoplastic Syndromes",2470,24],[135,"The Neurofibromatoses",2494,15],[136,"Tuberous Sclerosis Complex",2509,13],[137,"Diabetes and Other Endocrine Diseases",2522,34]]],[22,"Vascular Diseases",[[138,"Cutaneous Necrotizing Venulitis",2556,12],[139,"Systemic Necrotizing Arteritis",2568,23],[140,"Erythema Elevatum Diutinum",2591,5],[141,"Adamantiades–Behçet Disease",2596,13],[142,"Kawasaki Disease",2609,10],[143,"Pigmented Purpuric Dermatoses",2619,9],[144,"Cryoglobulinemia and Cryofibrinogenemia",2628,14],[145,"Raynaud Phenomenon",2642,17],[146,"Malignant Atrophic Papulosis (Degos Disease)",2659,6],[147,"Vascular Malformations",2665,33],[148,"Cutaneous Changes in Arterial, Venous, and Lymphatic Dysfunction",2698,31],[149,"Wound Healing",2729,19]]],[23,"Bacterial Diseases",[[150,"Superficial Cutaneous Infections and Pyodermas",2748,27],[151,"Cellulitis and Erysipelas",2775,11],[152,"Gram-Positive Infections Associated with Toxin Production",2786,13],[153,"Necrotizing Fasciitis, Necrotizing Cellulitis, and Myonecrosis",2799,12],[154,"Gram-Negative Coccal and Bacillary Infections",2811,33],[155,"The Skin in Infective Endocarditis, Sepsis, Septic Shock, and Disseminated Intravascular Coagulation",2844,12],[156,"Miscellaneous Bacterial Infections with Cutaneous Manifestations",2856,31],[157,"Tuberculosis and Infections with Atypical Mycobacteria",2887,18],[158,"Actinomycosis, Nocardiosis, and Actinomycetoma",2905,16],[159,"Leprosy",2921,33]]],[24,"Fungal Diseases",[[160,"Superficial Fungal Infection",2954,27],[161,"Yeast Infections",2981,13],[162,"Deep Fungal Infections",2994,24]]],[25,"Viral Diseases",[[163,"Exanthematous Viral Diseases",3018,32],[164,"Herpes Simplex",3050,14],[165,"Varicella and Herpes Zoster",3064,30],[166,"Poxvirus Infections",3094,30],[167,"Human Papillomavirus Infections",3124,12],[168,"Cutaneous Manifestations of HIV and Human T-Lymphotropic Virus",3136,28],[169,"Mosquito-Borne Viral Diseases",3164,10]]],[26,"Sexually Transmitted Diseases",[[170,"Syphilis",3174,28],[171,"Endemic (Nonvenereal) Treponematoses",3202,13],[172,"Chancroid",3215,7],[173,"Lymphogranuloma Venereum",3222,9],[174,"Granuloma Inguinale",3231,5],[175,"Gonorrhea, Mycoplasma, and Vaginosis",3236,16]]],[27,"Infestations, Bites, and Stings",[[176,"Leishmaniasis and Other Protozoan Infections",3252,28],[177,"Helminthic Infections",3280,23],[178,"Scabies, Other Mites, and Pediculosis",3303,13],[179,"Lyme Borreliosis",3316,19],[180,"The Rickettsioses, Ehrlichioses, and Anaplasmoses",3335,18],[181,"Arthropod Bites and Stings",3353,14],[182,"Bites and Stings of Terrestrial and Aquatic Life",3367,25]]],[28,"Topical and Systemic Treatments",[[183,"Principles of Topical Therapy",3392,19],[184,"Glucocorticoids",3411,13],[185,"Retinoids",3424,12],[186,"Systemic and Topical Antibiotics",3436,16],[187,"Dapsone",3452,13],[188,"Antifungals",3465,15],[189,"Antihistamines",3480,12],[190,"Cytotoxic and Antimetabolic Agents",3492,30],[191,"Antiviral Drugs",3522,24],[192,"Immunosuppressive and Immunomodulatory Drugs",3546,14],[193,"Immunobiologics: Targeted Therapy Against Cytokines, Cytokine Receptors, and Growth Factors in Dermatology",3560,27],[194,"Molecular Targeted Therapies",3587,32],[195,"Antiangiogenic Agents",3619,20],[196,"Other Topical Medications",3639,13],[197,"Photoprotection",3652,12]]],[29,"Physical Treatments",[[198,"Phototherapy",3664,29],[199,"Photochemotherapy and Photodynamic Therapy",3693,23],[200,"Radiotherapy",3716,10]]],[30,"Dermatologic Surgery",[[201,"Cutaneous Surgical Anatomy",3726,9],[202,"Perioperative Considerations in Dermatologic Surgery",3735,20],[203,"Excisional Surgery and Repair, Flaps, and Grafts",3755,35],[204,"Mohs Micrographic Surgery",3790,13],[205,"Nail Surgery",3803,17],[206,"Cryosurgery and Electrosurgery",3820,12]]],[31,"Cosmetic Dermatology",[[207,"Cosmeceuticals and Skin Care in Dermatology",3832,17],[208,"Fundamentals of Laser and Light-Based Treatments",3849,14],[209,"Laser Skin Resurfacing: Cosmetic and Medical Applications",3863,12],[210,"Nonablative Laser and Light-Based Therapy: Cosmetic and Medical Indications",3875,11],[211,"Noninvasive Body Contouring",3886,14],[212,"Treatment of Varicose Veins and Telangiectatic Lower-Extremity Vessels",3900,24],[213,"Chemical Peels and Dermabrasion",3924,11],[214,"Liposuction Using Tumescent Local Anesthesia",3935,5],[215,"Soft-Tissue Augmentation",3940,10],[216,"Botulinum Toxin",3950,10],[217,"Hair Transplantation",3960,20]]]];
+const VN={1:"Nền tảng da liễu lâm sàng",2:"Cấu trúc và chức năng da",3:"Viêm da",4:"Bệnh dạng vảy nến",5:"Bệnh dạng lichen và u hạt",6:"Bệnh bạch cầu trung tính, ái toan và dưỡng bào",7:"Hồng ban phản ứng",8:"Rối loạn sừng hóa",9:"Bệnh bọng nước",10:"Bệnh mô liên kết tự miễn và thấp khớp",11:"Bệnh mô liên kết lớp bì",12:"Bệnh mô dưới da",13:"Rối loạn sắc tố",14:"Bệnh dạng trứng cá",15:"Bệnh tuyến mồ hôi",16:"Bệnh tóc và móng",17:"Bệnh da do môi trường",18:"Bệnh da tâm thể",19:"Da theo các giai đoạn cuộc đời",20:"U da",21:"Bệnh chuyển hóa, di truyền và hệ thống",22:"Bệnh mạch máu",23:"Bệnh do vi khuẩn",24:"Bệnh do nấm",25:"Bệnh do virus",26:"Bệnh lây truyền qua đường tình dục",27:"Ký sinh trùng, vết cắn và vết đốt",28:"Điều trị tại chỗ và toàn thân",29:"Điều trị vật lý",30:"Phẫu thuật da",31:"Da liễu thẩm mỹ"};
+const ORDER_CLIN=[1,3,4,5,7,14,24,25,27,6,9,10,13,15,16,23,26,28,29,21,22,17,19,18,8,11,12,20,2,30,31];
+const IV=[1,3,7,14,30,90], OFFSET=29, TOTAL=217;
+const PART={}, CH={};
+PARTS.forEach(p=>{PART[p[0]]={n:p[0],en:p[1],vn:VN[p[0]],chs:p[2].map(c=>(CH[c[0]]={n:c[0],title:c[1],pdf:c[2],pages:c[3],part:p[0]}))}});
+
+const S={study:{},lessons:{},tests:{},nb:{},settings:{order:"clin",split:true},log:{days:{}},got:{},mode:"load",slow:false,data:"load"};
+const V={name:"today",ch:null,part:null,reveal:{},quiz:null,rev:null,q:"",nbFilter:"all",nbEdit:null,delArm:null};
+let db=null, dl=null; const dirty={},timers={},chains={};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const clone=o=>JSON.parse(JSON.stringify(o));
+const pad=n=>String(n).padStart(2,"0");
+const fmt=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const today=()=>fmt(new Date());
+const addDays=(s,n)=>{const d=new Date(s+"T12:00:00");d.setDate(d.getDate()+n);return fmt(d)};
+const vnDate=s=>{const d=new Date(s+"T12:00:00");return d.toLocaleDateString("vi-VN",{weekday:"long",day:"numeric",month:"numeric",year:"numeric"})};
+function toast(m){const t=$("toast");t.textContent=m;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>t.hidden=true,2600)}
+function setSave(s){const e=$("save");e.className="save"+(s==="err"?" err":"");e.textContent=s==="saving"?"đang lưu…":s==="ok"?"đã lưu":s==="err"?"lưu lỗi, thử lại sau":s==="local"?"đã lưu trên trình duyệt":""}
+
+/* ---------- bản dịch tiếng Việt (Google Drive, mỗi chương 1 file .docx) ---------- */
+const VI={1:"19_PH2wwjDO1Qh1eyquH-8sNyloyKCN5F",2:"1CU9nvtaXyKLoTGsYdM4XzqOxuW_x71MN",3:"116arEtOiec-y-1NuxA0YJWxYpctSRvvk",4:"1TTBbgoSIVg3vJJAMhA3hDU3gdDZ5C2SD",5:"1_ymjBgZOeGoC_e4VmkRSWcF0rSiLOPWs",6:"1iLcPnP7j9y8VjIAjBq66gI-D3P8wRE2o",7:"12mMp99RFjvLhQJHKBmQX2pXpuD4k4gNO",8:"1ySHXBI7FEHuqKd4Zh_165iUlaWnV0n-L",9:"1YIsQkONLFfp-hlSUXnDoarxmHc9u3Yzm",10:"1F0yD2H2BxE6S0n8o1FEK5F6120TJ4RiS",11:"1QkW6Tf2nYz461-TipeA6K1aW8DZZWiLA",12:"1BUJe5KELwuLXPBPIqg10_sfQaAw2WGua",13:"1OhpKbTU_bc4M_a4zDNy1HmXygjr2io8c",14:"1zLWMZgCuzHWGRM8FNiT9IfYXaYsQBjY1",15:"1A8Or9jn6I1_x4wLMqcOlK19EC3uAHCGI",16:"12NmYAPIEEAoy1bzNO9k4QW3YdwqZudjz",17:"1lEuk_tO4G6FEqyYHk1yyuPgZBWUeBNUc",18:"167dBuTbfx5UC9Fm-laynV5Ox_yqbzxkO",19:"1UfKSAXHgFSOZ36Q7m_nFPrWwg8m3o0Xq",20:"1AdVLfpTBLSKTI_5IcKQhJjfF0KO4WHgo",21:"1L3ESUgVXavTcifqT1OdaJWZa688-zWfA",22:"1dNk3TDopglav-iGZqtdZqFCZsbeU5A21",23:"1Tv0i4k08vbaH1nXTZ2ezNJ4zcNMgnldt",24:"1th5kkRKaBENhhRAmL7MnYXgf4_f-9e5y",25:"1Q3JMQrASLoNuIAOFGf_opF3JwLgH-jCT",26:"1PpFQXIF29xJg3DCP1N-_mUemrS1HUTQO",27:"1S00SwBerMxvmrUb5YQPc6qD68DPP10mt",28:"1odaYDr1EUkUepy5MEdVvFgrW0FMUhlGk",29:"1MUxgG9UpgtuzM4AzR8B9k602yvk-ux1-",30:"1UK34v8b8zKpao16e8HWCe8czTf__6qyK",31:"1IflqSuAksip_EdVTKyW2Ipmb_xNu-O5y",32:"1HeW9VNkNFLpP881Y87uFzD_4Zkez3JwS",33:"1-KLZsrPvxNokPgTViappEdr0JQUmbwrJ",34:"1GSxSbhG1ezRSb--m_WWJtneiIm_haJLx",35:"1mDPeYEbXan2LgtfknzcXysS0cNZCK4Yd",36:"1cm5gKsHVKzBiOCZ6t_n_sjGZwSsScpNK",37:"1xRKPI6AIceAL1yyz7CxqHqsqoJ9KWKK6",38:"1GJXhyb8TfS7AIs07pRyMy9OlExvExqID",39:"1APYt3unCzlcVcrB3UTTeKb3slfmmRgS7",40:"1rytnurtemDUWmJz849KRNhGNOVtxVSHI",41:"1HEwDSoELjuUXojIw7qXpvZa_CmgdmrU8",42:"1M-65hi6oVx22Fi86xPK97WS3i4HVKVJX",43:"1BZmP6viTwEV1yuSVQ1WIx7wO186fmMkT",44:"1g6GVKULrzq7NcCPR6d4Q7sLFhR04pSii",45:"180Xi0LdcLp3QCRqRtm91Bguit6bKPsyx",46:"1LbK3uUqtE65LMDaDICPJnJjVLaXBLXI4",47:"1sgAy7of3KxdBoVF6gGB0DX4WCpYybpf1",48:"1LIk4cwqwBI5cgf2RIpLqoHUar_D7Tz8N",49:"1tuHIbjI3gszRZdXuors-MYEQWI-zRu2Z",50:"1QSMXa9yE1EDtz-rTe67E6YXBZViqqEGn",51:"1-iBeMrrpVScV9opraxX67oh2o8fFZmy3",52:"1BqGIiDvRoowEvm37E83TgWCcnWuHs3nv",53:"1HFb0sRT3oJySKgbn7vrpO82_iTlz76DH",54:"1dIGqPVnOo3kYhMWcRsr9jsirQPTf4YRO",55:"1cDZ8YY4zAwVWuVf0ZdLVvWEHCskVHF8y",56:"13YF6c3SAhztC1jXsnkwAj9DM2rqWZ5n6",57:"1mOQRLuKjKaQElVAemc9Jk9Vo7iXVsKvH",58:"1dDnI9jG8DS41ZOqVzVnoEqXYD3mFHZ6C",59:"1CiUyX-JmlGLpIthNYWTIhA5I2y5ESYpl",60:"1UH5A-e8lQqb6A1kfasGehCPOH85buSQg",61:"1cAyl2aux85Gzn3XcklAmM-FTRhN0VOCa",62:"1_2EVJ6v-WhER-ZmCAC6Vaxqb_levcSal",63:"1Ti_mkQDbDTPmWWWc25wWsUmqVYZgnLUA",64:"1U_FySJVWLnwwiML91lO-AAfqetymW9Up",65:"1q7UtpoyovfVjbLD-bj_ymDI4yP9ABEQp",66:"1BFOetTkokDG6M38OF4dBk9g2KU1HJCic",67:"1ZLfFDloRC_gCPwiTOJyfgywqX1RDNXsb",68:"1hrxlHgyxfI9MkpQ3EO7od-SiFs_t0emE",69:"1UBeAjzheRpnR3bkNGTVJEbg8gpfsrkmp",70:"1SQ1_gqGywinLdTwvNPya27ymUaoEmd3Y",71:"1P7PQm0MzsVAWg0cjQ71jSSRyOJ4gaxj0",72:"1w9WcxgtXZKpwS6oK7vvL5GBEqnFl_tMB",73:"1sx6fefhI1WpS77vhqwB7VDyiZC2uQIk5",74:"1cmFi0JnsiGepgwX2c-fRIDkVgq8o3jYf",76:"1mRvlsnK7pBpbZTgbnKffRr8MmJPJzqMk",77:"1SQsOWoHGa8e2rSSbuOHU0cC78TE1ZWyo",75:"1geSi4CWoA4wzvjsU8WNuvBszujMVmECM",78:"13NdDkqj21Lj0QFRU9WXewPyksRTGAkBy",79:"1ZxNRPpxj8qbBSR8EEpTNJpZosSZgW4HD",80:"1bAIPAUCO0BqjnEOajqsDCQEXp-9WxXNo",81:"1fkbbqCXlPDAPfIujb3uxc0tY4Mcafpr4",82:"1GmUcHskJ6HvyfQhaaZz1hyLwURYtsawK",83:"1wIC1hxKAeoof7Y5SPVB1L1uGWgGVQAOs",84:"1GYRaFlAgAr_b3EnFnZ_zfR0d_cC7-UTC",85:"1jMfCGaWmvrDCCG9LZble0CirBjn-EBEw",86:"1dhA-DHwWmubuYhiyVZoE6stAOl5KdemJ",87:"1Jkc3vluZcv_KicnQkzX0NJHNF-Mu3V7R",88:"1OTfO_BL_0Y4FfD13WcG-jvMBdy-2Oga_",89:"1zvwXsmVBCrTCFylZXawtzm9tNyJftfeX",90:"1gbJumroyc5Jjy4IsiQgDpeuneKfBpiVK",91:"1PU4WOe7UBk1k_1d9kVBZdUdrKddEycgw",92:"1Mx_GFasRZue4YvWm6UtGhIsxDX3snsPT",93:"1s6D6NOgMFxsxCeL-A0MufQ5wLvhIqfKA",94:"1JpmhpgCF9Ngjo9gFNP5ccuYi-pcHQNQb",95:"1D1rD3kPCGNrvWwbl6CTx8Mhb_ZXLRQnY",96:"1icHEioJnBubmLgIxm1ZHKz-HcboUuOgz",97:"1gv-aDqoE19JlSSVrsEAyhul-g1Hol9Wn",98:"1__ge7j1yK9fJGTVH5SOce00VKFQhVa9G",99:"1ePoiKoJGT83cC9BcSEfcb7IdG3NqmK5n",100:"1zeHxdZO_KXheKVy3MGE_TDO1Efo7fgmA",101:"1Yb07rJmmNIqPcCjyvrzcBayrV2E4keUE",102:"1_H4s3yYZDQTbKnW-TM5ucUPIY9LyaIca",103:"1DUtiGGPOW6UR7UAXlfEOr1R67iJ_HhzG",104:"1kVLu9uq9TtUJwubVOWmdoO2S93pR2XDM",105:"1yfDZMZCscTtgE2ORpglJ5cO8GJYA_0if",106:"1zko8OZF3VAKS-Tr4Tn0u9o1YsS3I77or",107:"1CWEvGaSIdqwToD8eDf7EICrM1sOJsMBA",108:"1lNjyhquLnI1CzXb0Qm5jjGQmrUeO54mx",109:"1HDOi7NdFzxMYgGOKrXAR1Y_meRU6WlQG",110:"1zQokzR91z--umiYHIZVOksth92HT2w3h",111:"1ujrZDA5Hp7_k8L15Cc-dpWehpG910BDZ",112:"1CVLCUWdVsHsJ6l1kBDT_XWkXUm6ieq9b",113:"1HNjY7RiRfVV30zIs41S0YT_2I6kkXO5u",114:"1q41_zb6xyi_NP72PvSgRD90QI1OgFynX",115:"1LXXo80qVWrmKXY5VPATdmzitl6XoX89l",116:"12gWClwrKG8jgYG45kCQt5S6NABMTV1w2",117:"11whli0WiDXCoRN1Ks4gr9DwfQMlYqqT_",118:"1AiRWOweSMMRNuimkoi5IlzP4fmdOlXbS",119:"1ZQ12ycVt_uy8LkO3Rm4zNK3s3_k4VbBM",120:"1VGEKDfBHXA5kGvnOBH96fVy7nqc7eimf",121:"1KNhrTGRUlJA7PYKAb50WeEdy3UXC2W7C",122:"13o3CLvKkW90F7LTN6ko9LhoIxucnWtqY",123:"1Sn_czvRi4bhonWEB4zpQtb7klf_y8foD",124:"1_xn3Es-mp00jrx-VvDq-I-cDwi36Nh1v",125:"1_Dj7dvaztYTbcdlo0DWXf8swsJTSvFKl",126:"11tJgSX77pH7Hg1bpSKoPbRi3xLvWxU8S",127:"17KEBG0b_vbuP4C9NQIK2GopUimne7cPc",128:"1vzqA7c9r3iLceUnPnuognUo-Vt2K5T4m",129:"1wPG1KyeCt9aSkx2gbrpz0tkKSkPOX9Jk",130:"1vOY7EKRUIdC5Btxybfx12Il3zGNz18fX",131:"10A27C5pU1ZVxXe0ln-7SqRDv7GXaa4eY",132:"1caglsqCHz2cRz8ThLApP-2gFY4Q246Xf",133:"1cURbEWaFqEp4A5tOllIrCXJoV1XB7CqI",134:"1RTQl7grxgDpY2qm1NUiTT3nVS4ya8w2H",135:"1v3y9sDVNvZNabOKODzLpbAXS-yoSIycn",136:"1MURktjpHnuZYx5USpMXT4-rHHUAFLVEu",137:"1D1VCMaCs6UyJz8FswB7Mc85LKvBMT3v7",138:"115JOnWqCAqCe-FwvkbZ-Yvqvv1sgEaUm",139:"10zZ27AoiggYkj_BUbj7XbsATTlidcWkE",140:"1BCTVciXt1RZn2su47F1zbAKYfbjJZEYz",141:"14nl3YdNyNenSAbLphjBWzDtKcy7jfll3",142:"1_m5lddQz9LhdZ4rmEHQZDGY19j49eJCc",143:"1lwawjEEWTdtWutelhwEPos2LoQSS48pM",144:"1HHUQtrBGiH1ybN6w2icudxqY8WtY9Gf0",145:"1Ie0IiCqoDtL8Wp3o1flpUUrud-D8hIW2",146:"1kZfHcfXdNwTPx45ahbMo5zbPxqU408ey",147:"1Z5QAkwKMB6ffMCtJU9fnFgOBTtIC4vBa",148:"1NBpcu1yaOTLLayalHGfkDOODalAs0DS2",149:"1xrxkwGF3pdXq91ufhD9_tjxErIDz-wzn",150:"1HrZRhO1AcClVcYbRnxMrFWnEqwDQ2vSt",151:"1_pN7n-GyK14w-WqJFElHEbfPbiws0PIE",152:"1WTu1hhfMxe8xcDrKwKnokhIrdBymaJXB",153:"1Y_YaMNLPvYFp5UxJurXdvijEIbo-s3DD",154:"1Dp8CaIG09gtBjjV0yfS2JiWu3SaDDURg",155:"1Sq3KztMP4mpw_jeypcHInpQK8ObHxqDi",156:"13w65nI5y5mmnX-g0u03nuEv70nuEk2VU",157:"1pvYCSyFajbrfHT39zjIV2xprZMgtxaCT",158:"1qlnNkONrAEvnRP9Ql8dkMisHYkfpMKpm",159:"1QES0lPzHkOUmZflaMKhA7OnNqPdX9HRt",160:"1OJeHDNzJzsLJNrC7cTS2DjtjTVkAyXn8",161:"1J-2-5996WmVujC2RJF4mpKb3X86NLLpr",162:"16ELfol3PVhYuYtaIM8EEII2Q5J91idvN",163:"1xh1DWDdtKI8Ng2BAyLsLNdLMcyh4t83s",164:"15bmpfhQulv9gVgU2hFo9RQQWnrKjk6Yq",165:"1ynY6Y_b9qKoLVwwm6LlrAk47I-JDeJ_l",166:"1ESxLUS9Vwu137nJNIKHuH5K9_crxf76T",167:"1qgvheqlleXXJGYknafYshEoTx-TNRi5Y",168:"1fYCZiXCs8TC87WJz_kq2LHjrvIBhPB4V",169:"1VlfRtD3NaHzmYuc9hW5vqOwGaWUEm-mb",170:"1YflnDqS6U0Tzcvu9Jvw8DmbJ36rCZgA_",171:"16lMPnggNhGd466we5a38D72MhtS59uOB",172:"1m-0rVzPB-V0WcgkTheApdRN3pe65hZsY",173:"1U3yEFdOqVGITFt7GgE5e4VrcyJrfGqU8",174:"1FN_gzAuoCIRzTqqOq_VpES-hDgBKKf50",175:"1cY-DDeC3j1MyoAlebg3N3CgaoM7Uyiue",176:"1JLedVJDeKwlrPZ8172cjIXePC28RMYYI",177:"11Bocq-sNibmVdPwndbeTdgN1b8P45tDc",178:"1ie3erMOfDQ8MK0rcZDmUmVfzn4smeuwo",179:"13jn38L7Hqct9ubsDJ0T2ENL74EO_VHng",180:"1BeHJAdzc-N_OiZ_rhIB7okeVTpNwViNV",181:"1KrTQtd95dzpDTlJ4yq2qQlMoJyzythEu",182:"1pv9z7Gq1ZNEe78-dmmEbluMsKZkjnSEK",183:"1AjDjTHIwnIfn9X1_XGX2aOVzLLkd3bqx",184:"1syL_biBNQZfyGBZIQEKFDkZk-hnlwqaP",185:"1tPIjjd9LsYOKqCT-2V2Lld9X3HXhbC75",186:"1vriDy9QoiNNP52lmQ9czvyK1hKefn83u",187:"1NeQ7en1bwdktIYsTh051dmGgYCr7s69z",188:"1bx5eyrde5vwDqYDaprvgvP2aDMUt1iek",189:"1S9CU5wU9FelhSGpKxtbBxmksD1y1Pr72",190:"1mvk_cnUia9ES2C45uH10vUHq9Ha56bzS",191:"19UWIzxl8a2A-tQLRIAvCvYrc-O9_FMuO",192:"1SiV_RmaJmKxud43sagmK3tYJZ0EyhvqW",193:"1MMSqCpnbKuH7SsD52fGcYqMQ-_2Retx0",194:"1Xg9Bf_Z-DyCfHUq2NdIIQ8fahCj7L-J_",195:"1utHvL4wI_O4arMItZ-4rUv1QurDwKwyE",196:"1gnHEqCIR66SeyvwLrYg0E6H66xs8lML3",197:"1Wki2HakNwjusws_Fm8VXvU2TQ2YO2o24",198:"1YIAaruXgSAIqhtEY_oiS8M_zX8mhkfqO",199:"1RVEDE3se1wwJhrra-Cnd681D87SMd2Vr",200:"10svhSYbtxiIJO7h6U-QOSz185OrFAdMa",201:"1MZekP0iVYS7lWT--7AjTtMtznREZbh3L",202:"13LBe4Xe4S0dfzA_aZwjJ4cTVYxsTTw1k",203:"1dJzhz7TJyINAuCrtkgm89Zb0l2ddvFxC",204:"1Ts2ZsN_2BDgUO8XTgfup5XcOjBBOP8YY",205:"1k0LVj_Z2vfwPsX9n-K5jwfEFI7rv4laB",206:"1Pnu2qzcgTlgos6eGGOfgC9GdRs4hNpG8",207:"1rrAwNdjURKjCKw_cGx17djWB9Ll6zKYq",208:"14wx-zsHpgl-R0Nw7W3ibUB7ygvRj2BwA",209:"1nsXEet1HuxOrod7pTnTh-guYVqh-Na52",210:"1QPt4ANdxZCJYsXpAl-96LbCFkDXyZXG0",211:"1nGYye56lx0bzpgXIBjtAdiMv6oHeIy_y",212:"1zbZg_C-4-wZgvsmCv8DU8jrGLtg-685V",213:"1vkQ95t7pUs8vQfhTEwAwM-lBdZhQMz-b",214:"1rQI6pHFfXYTpft67_VlNLUunBPCVuKCw",215:"1NcppkJCuaojlq9tJCL_UDcy3ZdRvi71j",216:"1iD3FXPs6WPaRvnNiUsEWBCYgtAmmxodj",217:"1zcIjQ7g9T0bNvOPyxGDtdwxQoClB-M-P"};
+const viUrl=ch=>VI[ch]?"https://drive.google.com/file/d/"+VI[ch]+"/view":"";
+const viBtn=ch=>VI[ch]?`<a href="${viUrl(ch)}" target="_blank" rel="noopener" style="text-decoration:none;display:inline-block;padding:8px 14px;border-radius:8px;border:1px solid var(--accent);color:var(--accent);font-weight:600">📖 Đọc bản dịch tiếng Việt</a>`:"";
+
+/* ---------- storage ---------- */
+function localSave(){try{localStorage.setItem("fitz-local",JSON.stringify({study:S.study,tests:S.tests,nb:S.nb,settings:S.settings,log:S.log}))}catch(e){}}
+function localLoad(){try{const d=JSON.parse(localStorage.getItem("fitz-local")||"null");if(d)["study","tests","nb","settings","log"].forEach(k=>{if(d[k])S[k]=d[k]})}catch(e){}}
+function put(path,get){
+  dirty[path]=1; setSave("saving"); clearTimeout(timers[path]);
+  timers[path]=setTimeout(()=>{ timers[path]=null;
+    if(!db){ localSave(); dirty[path]=0; setSave("local"); return }
+    const data=clone(get());
+    chains[path]=(chains[path]||Promise.resolve()).then(()=>db.doc(path).set(data)).then(()=>{ if(!timers[path]) dirty[path]=0; setSave("ok") },e=>{ setSave("err"); console.error(e) });
+  },600);
+}
+function remove(path){ if(!db){localSave();return} dirty[path]=1; chains[path]=(chains[path]||Promise.resolve()).then(()=>db.doc(path).delete()).then(()=>{dirty[path]=0;setSave("ok")},()=>setSave("err")) }
+const st=ch=>S.study["c"+ch]||(S.study["c"+ch]={});
+const saveSt=ch=>put("study/c"+ch,()=>S.study["c"+ch]);
+function touchDay(){const t=today();S.log.days=S.log.days||{};S.log.days[t]=(S.log.days[t]||0)+1;put("meta/log",()=>S.log)}
+function typing(){const a=document.activeElement;return a&&(a.tagName==="TEXTAREA"||(a.tagName==="INPUT"&&a.type!=="checkbox"))}
+function got(k){S.got[k]=1;if(!typing())render()}
+function subCol(name,target){
+  db.collection(name).onSnapshot(snap=>{const seen={};
+    snap.docs.forEach(d=>{seen[d.id]=1;if(!dirty[name+"/"+d.id])target[d.id]=clone(d.data())});
+    if(!snap.metadata.fromCache)Object.keys(target).forEach(k=>{if(!seen[k]&&!dirty[name+"/"+k])delete target[k]});
+    got(name)},e=>{S.err=e&&e.code;render()});
+}
+function subDoc(path,key){
+  db.doc(path).onSnapshot(d=>{if(d.exists&&!dirty[path])S[key]=Object.assign(key==="settings"?{order:"clin",split:true}:{days:{}},clone(d.data()));got(key)},e=>{S.err=e&&e.code;render()});
+}
+async function init(){
+  dl={save:({filename,data})=>new Promise(resolve=>{const blob=new Blob([data],{type:filename.endsWith(".json")?"application/json;charset=utf-8":"text/markdown;charset=utf-8"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);resolve()})};
+  S.mode="local"; S.got.study=1; localLoad(); setSave("local"); route(); render();
+  try{
+    const r=await fetch("data/lessons.json");
+    if(!r.ok)throw new Error("HTTP "+r.status);
+    S.lessons=await r.json();
+    S.data="ok";
+  }catch(e){
+    S.data="err"; console.error(e);
+  }
+  if(!typing())render();
+}
+
+/* ---------- schedule ---------- */
+function order(){return S.settings.order==="book"?PARTS.map(p=>p[0]):ORDER_CLIN}
+function need(c){return (S.settings.split!==false&&c.pages>=30)?2:1}
+function sessions(){const out=[];order().forEach(pn=>{PART[pn].chs.forEach(c=>{const n=need(c);for(let k=1;k<=n;k++)out.push({t:"l",ch:c.n,k,n})});out.push({t:"t",part:pn})});return out}
+function sessDone(s){return s.t==="l"?((S.study["c"+s.ch]||{}).prog||0)>=s.k:!!(S.tests["p"+s.part]||{}).done}
+function chStatus(c){const x=S.study["c"+c.n];if(!x)return"none";if((x.prog||0)>=need(c))return"done";return (x.prog||x.pts||x.hist||x.n1||x.n2||x.n3)?"doing":"none"}
+function lastScore(ch){const h=(S.study["c"+ch]||{}).hist;return h&&h.length?h[h.length-1]:null}
+function pages(c,k,n){let a=c.pdf,b=c.pdf+c.pages-1;if(n===2){const mid=c.pdf+Math.ceil(c.pages/2)-1;if(k===1)b=mid;else a=mid+1}
+  return {pdf:a+"–"+b,print:(a-OFFSET)+"–"+(b-OFFSET),count:b-a+1}}
+function dueItems(){const t=today(),out=[];Object.keys(S.study).forEach(id=>{const ch=+id.slice(1),x=S.study[id],L=S.lessons[id];if(!L||!CH[ch])return;
+  Object.keys(x.pts||{}).forEach(i=>{if(x.pts[i].d<=t&&L.points&&L.points[i])out.push({k:"pt",ch,i:+i})});
+  Object.keys(x.wr||{}).forEach(i=>{if(x.wr[i].d<=t&&L.mcq&&L.mcq[i])out.push({k:"mc",ch,i:+i})})});return out}
+function streak(){const d=S.log.days||{};let t=today(),n=0;if(!d[t])t=addDays(t,-1);while(d[t]){n++;t=addDays(t,-1)}return n}
+function doneCount(){let n=0;Object.values(CH).forEach(c=>{if(chStatus(c)==="done")n++});return n}
+
+/* ---------- spaced repetition ---------- */
+function rate(ch,i,r){const x=st(ch);x.pts=x.pts||{};const o=x.pts[i],s0=o?o.s:-1;const s=r===2?Math.min(s0+1,5):r===1?Math.max(s0,0):0;
+  x.pts[i]={s,r,d:addDays(today(),IV[s])};saveSt(ch)}
+function markWrong(ch,i){const x=st(ch);x.wr=x.wr||{};x.wr[i]={s:0,d:addDays(today(),1)};saveSt(ch)}
+function markRight(ch,i){const x=st(ch);if(!x.wr||!x.wr[i])return;const s=x.wr[i].s+1;if(s>5)delete x.wr[i];else x.wr[i]={s,d:addDays(today(),IV[s])};saveSt(ch)}
+
+/* ---------- routing ---------- */
+function route(){const h=(location.hash||"").slice(1);let m;
+  if((m=/^bai-(\d+)$/.exec(h))&&CH[+m[1]]){if(V.name!=="lesson"||V.ch!==+m[1]){V.reveal={};V.quiz=null}V.name="lesson";V.ch=+m[1]}
+  else if((m=/^test-(\d+)$/.exec(h))&&PART[+m[1]]){if(V.name!=="test"||V.part!==+m[1])V.quiz=null;V.name="test";V.part=+m[1]}
+  else if(["today","toc","review","notebook","stats"].includes(h)){if(h==="review"&&V.name!=="review")V.rev=null;V.name=h}
+  else V.name="today"}
+window.addEventListener("hashchange",()=>{route();render();window.scrollTo(0,0)});
+
+/* ---------- views ---------- */
+function tabs(){const due=S.got.study||S.mode==="local"?dueItems().length:0;const T=[["today","Hôm nay"],["toc","Mục lục"],["review","Ôn tập"],["notebook","Sổ tay"],["stats","Tiến độ"]];
+  const cur=V.name==="lesson"||V.name==="test"?"toc":V.name;
+  $("tabs").innerHTML=T.map(t=>`<a href="#${t[0]}" class="${cur===t[0]?"on":""}">${t[1]}${t[0]==="review"&&due?`<span class="n">${due}</span>`:""}</a>`).join("")}
+function banners(){let b="";
+  if(S.mode==="load")b+=`<p class="muted small">Đang tải dữ liệu học của bạn…</p>`;
+  if(S.slow)b+=`<div class="banner">Chưa kết nối được dữ liệu. Trang sẽ tự cập nhật khi có mạng.</div>`;
+  if(S.data==="err")b+=`<div class="banner">Không tải được dữ liệu bài học (data/lessons.json). Hãy kiểm tra mạng rồi tải lại trang.</div>`;
+  return b}
+function sessLabel(s){if(s.t==="t")return{no:"Test",ti:"Post-test Phần "+s.part+": "+PART[s.part].vn,sub:PART[s.part].en,href:"#test-"+s.part};
+  const c=CH[s.ch],p=pages(c,s.k,s.n);return{no:"Ch."+c.n,ti:c.title+(s.n===2?` (buổi ${s.k}/2)`:""),sub:`Phần ${c.part} · ${PART[c.part].vn} · sách tr. ${p.print} · PDF tr. ${p.pdf}`,href:"#bai-"+c.n,pg:p}}
+function vToday(){const all=sessions(),i=all.findIndex(s=>!sessDone(s)),due=dueItems();let h=banners();
+  h+=`<div class="stack"><span class="eyebrow">${esc(vnDate(today()))}</span><h2>${i<0?"Bạn đã học hết 217 chương":"Buổi học hôm nay"}</h2></div>`;
+  if(i>=0){const s=all[i],L=sessLabel(s);const has=s.t==="l"?!!S.lessons["c"+s.ch]:PART[s.part].chs.some(c=>S.lessons["c"+c.n]);
+    h+=`<div class="card hero"><div class="row"><span class="pill eos">Buổi ${i+1}/${all.length}</span>${s.t==="l"?`<span class="pill none mono">${L.pg.count} trang</span>`:""}${has?`<span class="pill good">Đã soạn bài</span>`:`<span class="pill warn">Chưa soạn bài</span>`}</div>
+      <h3 style="font-size:18px">${esc(L.ti)}</h3><p class="muted small">${esc(L.sub)}</p>
+      ${has?"":`<p class="small">Bài này chưa có điểm cốt yếu và trắc nghiệm. Bạn vẫn đọc sách và ghi chú được; hoặc nhắn Claude trong dự án để soạn bài.</p>`}
+      <div class="row"><a class="btn pri" href="${L.href}" style="text-decoration:none;background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600;padding:8px 14px;border-radius:8px">Bắt đầu học</a>${s.t==="l"?viBtn(s.ch):""}</div></div>`}
+  h+=`<div class="grid2"><div class="card"><h3>Cần ôn hôm nay</h3><p><span class="score">${due.length}</span> <span class="muted">thẻ đến hạn</span></p>${due.length?`<div class="row"><a href="#review" class="back">Ôn ngay →</a></div>`:`<p class="muted small">Thẻ ôn xuất hiện sau khi bạn tự chấm điểm cốt yếu hoặc làm sai trắc nghiệm.</p>`}</div>
+    <div class="card"><h3>Tiến độ</h3><div class="stats"><div class="stat"><b>${doneCount()}<span class="muted" style="font-size:14px">/${TOTAL}</span></b><span>chương đã học</span></div><div class="stat"><b>${streak()}</b><span>ngày liên tục</span></div></div></div></div>`;
+  if(i>=0){const next=all.slice(i+1,i+7);if(next.length)h+=`<div class="sec"><div class="h"><h3>Các buổi tiếp theo</h3></div><ul class="plain">${next.map((s,j)=>{const L=sessLabel(s);return `<li class="sess"><span class="no">+${j+1}</span><span class="ti"><a href="${L.href}" style="color:inherit;text-decoration:none">${esc(L.ti)}</a><br><span class="muted small">${s.t==="l"?"Phần "+CH[s.ch].part+" · "+L.pg.count+" trang":esc(L.sub)}</span></span></li>`}).join("")}</ul></div>`}
+  return h}
+function tocList(){const q=V.q.trim().toLowerCase(),cur=(()=>{const a=sessions().find(s=>!sessDone(s));return a?(a.t==="l"?CH[a.ch].part:a.part):0})();let h="";
+  order().forEach(pn=>{const p=PART[pn];let chs=p.chs;
+    if(q)chs=chs.filter(c=>{const x=S.study["c"+c.n]||{};return (c.n+" "+c.title+" "+p.vn+" "+p.en+" "+(x.n1||"")+" "+(x.n2||"")+" "+(x.n3||"")).toLowerCase().includes(q)});
+    if(!chs.length)return;const dn=p.chs.filter(c=>chStatus(c)==="done").length;
+    h+=`<details class="part" ${q||pn===cur?"open":""}><summary><span class="pn">${pad(pn)}</span><span class="pt"><b>${esc(p.vn)}</b><span>${esc(p.en)}</span></span><span class="cnt">${dn}/${p.chs.length}</span></summary>
+    ${chs.map(c=>{const sc=lastScore(c.n);return `<a class="chrow" href="#bai-${c.n}"><span class="dot ${chStatus(c)}"></span><span class="no">${c.n}</span><span class="ti">${esc(c.title)}${S.lessons["c"+c.n]?"":` <span class="muted small">· chưa soạn</span>`}</span>${sc?`<span class="pill ${sc.s/sc.t>=.8?"good":sc.s/sc.t>=.6?"warn":"bad"} mono">${sc.s}/${sc.t}</span>`:""}<span class="pg">${c.pages} tr.</span></a>`}).join("")}
+    ${q?"":`<a class="chrow" href="#test-${pn}"><span class="dot ${(S.tests["p"+pn]||{}).done?"done":""}"></span><span class="no">T</span><span class="ti">Post-test Phần ${pn}</span></a>`}</details>`});
+  return h||`<p class="empty">Không tìm thấy chương hay ghi chú nào khớp.</p>`}
+function vToc(){return banners()+`<div class="stack"><h2>Mục lục</h2><p class="muted small">Thứ tự học: ${S.settings.order==="book"?"theo sách":"bệnh hay gặp trước"}. Đổi ở tab Tiến độ.</p></div>
+  <input type="search" id="q" placeholder="Tìm chương hoặc ghi chú…" value="${esc(V.q)}" aria-label="Tìm"><div id="toclist">${tocList()}</div>`}
+
+function quizHtml(){const Q=V.quiz;if(!Q||!Q.items.length)return"";const n=Q.items.length,ans=Object.keys(Q.ans).length;let h="";
+  Q.items.forEach((it,qi)=>{const m=S.lessons["c"+it.ch].mcq[it.i],a=Q.ans[qi];
+    h+=`<div class="mc"><p class="q"><span class="i">${qi+1}.</span>${esc(m.q)}</p>${m.o.map((o,oi)=>`<button class="opt ${a!=null&&oi===m.a?"ok":a===oi?"no":""}" data-a="ans" data-q="${qi}" data-o="${oi}" ${a!=null?"disabled":""}><span class="l">${"ABCDE"[oi]}</span><span>${esc(o)}</span></button>`).join("")}
+    ${a!=null?`<div class="exp"><b>${a===m.a?"Đúng.":"Chưa đúng."}</b> ${esc(m.e||"")}${Q.key[0]==="p"?` <span class="muted">(Ch. ${it.ch})</span>`:""}</div>`:""}</div>`});
+  if(ans===n){const s=Q.items.filter((it,qi)=>Q.ans[qi]===S.lessons["c"+it.ch].mcq[it.i].a).length;
+    h+=`<div class="card"><p><span class="score">${s}/${n}</span> <span class="muted">(${Math.round(s/n*100)}%)</span></p><p class="small muted">${s===n?"Không sai câu nào.":"Các câu sai đã vào lịch ôn, sẽ quay lại từ ngày mai."}</p><div class="row"><button data-a="requiz">Làm lại</button></div></div>`}
+  else h+=`<p class="muted small">Đã trả lời ${ans}/${n} câu.</p>`;
+  return h}
+function mkQuiz(key,items){V.quiz={key,items,ans:{},saved:false}}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+
+function vLesson(){const c=CH[V.ch],p=PART[c.part],L=S.lessons["c"+c.n],x=S.study["c"+c.n]||{},n=need(c),prog=x.prog||0;
+  if(L&&L.mcq&&L.mcq.length&&(!V.quiz||V.quiz.key!=="c"+c.n))mkQuiz("c"+c.n,L.mcq.map((m,i)=>({ch:c.n,i})));
+  const pg=pages(c,1,1);let h=banners();
+  h+=`<a class="back" href="#toc">← Mục lục</a><div class="stack"><span class="eyebrow">Phần ${c.part} · ${esc(p.vn)} · Chương ${c.n}</span><h2>${esc(c.title)}</h2>
+    <div class="row"><span class="pill none mono">sách tr. ${pg.print}</span><span class="pill none mono">PDF tr. ${pg.pdf}</span><span class="pill none mono">${c.pages} trang</span>${prog>=n?`<span class="pill good">Đã học xong</span>`:n===2?`<span class="pill warn">Buổi ${Math.min(prog+1,2)}/2</span>`:""}</div></div>`;
+  if(!L)h+=`<div class="card"><h3>Bài này chưa được soạn</h3><p class="small">Mục tiêu, điểm cốt yếu và trắc nghiệm sẽ hiện ở đây sau khi Claude đọc chương này trong file sách. Nhắn câu dưới đây trong dự án "học da liễu" (cần mở MacBook có file sách):</p>
+    <p class="exp mono" id="ask1">Soạn bài chương ${c.n} (${esc(c.title)}) và nạp vào app Học Fitzpatrick.</p><div class="row"><button class="sm" data-a="copy" data-t="ask1">Sao chép câu nhắn</button></div></div>`;
+  h+=`<div class="card"><h3>Bước 0 · Đọc bản dịch trước</h3>${VI[c.n]?`<p class="small muted">Mở file Word chương ${c.n} trên Google Drive, đọc hết rồi quay lại đây làm phần tự kiểm tra và post-test.</p><div class="row">${viBtn(c.n)}</div>`:`<p class="small muted">Chương này chưa có link bản dịch tiếng Việt.</p>`}</div>`;
+  h+=`<section class="sec"><div class="h"><span class="step">1</span><h3>Mục tiêu và đọc sách</h3></div>`;
+  if(L&&L.objectives)h+=`<ol class="obj">${L.objectives.map(o=>`<li>${esc(o)}</li>`).join("")}</ol>`;
+  if(L&&L.read)h+=`<table class="read"><tbody>${L.read.map(r=>`<tr><td>${esc(r.t)}</td><td>tr. ${esc(r.p)}</td></tr>`).join("")}</tbody></table>`;
+  if(n===2){const a=pages(c,1,2),b=pages(c,2,2);h+=`<p class="small muted">Chương dài, chia 2 buổi: buổi 1 đọc sách tr. ${a.print} (PDF ${a.pdf}), buổi 2 đọc tr. ${b.print} (PDF ${b.pdf}).</p>`}
+  else h+=`<p class="small muted">Mở sách ở trang ${pg.print} (trang ${c.pdf} của file PDF) và đọc hết chương trước khi làm phần dưới.</p>`;
+  h+=`</section>`;
+  if(L&&L.points&&L.points.length){h+=`<section class="sec"><div class="h"><span class="step">2</span><h3>Tự kiểm tra điểm cốt yếu</h3><span class="muted small">Tự trả lời trong đầu, rồi mở đáp án và tự chấm.</span></div>`;
+    L.points.forEach((pt,i)=>{const r=(x.pts||{})[i],open=V.reveal[i];
+      h+=`<div class="pt"><p class="q">${esc(pt.q)}</p>${open?`<p class="a">${esc(pt.a)}</p><div class="rate"><button class="sm ${r&&r.r===0?"on0":""}" data-a="rate" data-i="${i}" data-r="0">Quên</button><button class="sm ${r&&r.r===1?"on1":""}" data-a="rate" data-i="${i}" data-r="1">Nhớ một phần</button><button class="sm ${r&&r.r===2?"on2":""}" data-a="rate" data-i="${i}" data-r="2">Nhớ</button>${r?`<span class="muted small" style="align-self:center">ôn lại ${esc(r.d.slice(8)+"/"+r.d.slice(5,7))}</span>`:""}</div>`:`<div class="row"><button class="sm" data-a="reveal" data-i="${i}">Hiện đáp án</button>${r?`<span class="pill ${["bad","warn","good"][r.r]}">${["Quên","Nhớ một phần","Nhớ"][r.r]}</span>`:""}</div>`}</div>`});
+    h+=`</section>`}
+  if(L&&L.mcq&&L.mcq.length){h+=`<section class="sec"><div class="h"><span class="step">3</span><h3>Post-test</h3>${(x.hist||[]).length?`<span class="muted small">Các lần trước: ${x.hist.slice(-4).map(k=>k.s+"/"+k.t).join(", ")}</span>`:""}</div>${quizHtml()}</section>`}
+  h+=`<section class="sec"><div class="h"><span class="step">${L?4:2}</span><h3>Ghi chú của tôi</h3></div>
+    <label class="f" for="n1">Tổng hợp theo cách của tôi<textarea id="n1" data-n="n1" placeholder="Viết lại kiến thức cốt yếu của chương bằng lời của bạn…">${esc(x.n1||"")}</textarea></label>
+    <label class="f" for="n2">Ý kiến cá nhân và kinh nghiệm lâm sàng<small>Ca đã gặp, điều khác với thực hành của bạn, điều bạn chưa đồng ý với sách</small><textarea id="n2" data-n="n2">${esc(x.n2||"")}</textarea></label>
+    <label class="f" for="n3">Câu hỏi còn thắc mắc<textarea id="n3" data-n="n3" style="min-height:80px">${esc(x.n3||"")}</textarea></label>
+    <p class="exp small" id="ask2">Đọc ghi chú chương ${c.n} của tôi trong app Học Fitzpatrick, góp ý bản tổng hợp (thiếu ý nào, sai chỗ nào) và trả lời các câu tôi còn thắc mắc.</p>
+    <div class="row"><button class="sm" data-a="copy" data-t="ask2">Sao chép câu nhờ Claude góp ý</button><button class="sm" data-a="mdcopy">Sao chép Markdown cho Obsidian</button>${dl?`<button class="sm" data-a="mdsave">Tải file .md</button>`:""}</div></section>`;
+  h+=`<div class="card"><div class="row"><button class="pri" data-a="done" ${prog>=n?"disabled":""}>${prog>=n?"Đã hoàn thành chương này":n===2?`Hoàn thành buổi ${prog+1}/2`:"Hoàn thành bài học"}</button>${prog>0?`<button class="ghost sm" data-a="undone">Đánh dấu chưa học</button>`:""}</div><p class="muted small">Hoàn thành xong, buổi kế tiếp sẽ hiện ở tab Hôm nay.</p></div>`;
+  return h}
+
+function vTest(){const p=PART[V.part],T=S.tests["p"+p.n]||{};
+  const pool=[];p.chs.forEach(c=>{const L=S.lessons["c"+c.n];if(L&&L.mcq)L.mcq.forEach((m,i)=>pool.push({ch:c.n,i}))});
+  if(pool.length&&(!V.quiz||V.quiz.key!=="p"+p.n))mkQuiz("p"+p.n,shuffle(pool).slice(0,25));
+  const ready=p.chs.filter(c=>S.lessons["c"+c.n]).length;
+  let h=`<a class="back" href="#toc">← Mục lục</a><div class="stack"><span class="eyebrow">Post-test chương lớn</span><h2>Phần ${p.n}: ${esc(p.vn)}</h2><p class="muted small">${esc(p.en)} · ${p.chs.length} chương · đã soạn ${ready}/${p.chs.length} chương${(T.hist||[]).length?" · các lần trước: "+T.hist.slice(-4).map(k=>k.s+"/"+k.t).join(", "):""}</p></div>`;
+  if(!pool.length)h+=`<div class="card"><p>Chưa có câu hỏi cho Phần này vì chưa chương nào được soạn.</p><div class="row"><button data-a="tdone" ${T.done?"disabled":""}>${T.done?"Đã đánh dấu xong":"Bỏ qua và đánh dấu xong"}</button></div></div>`;
+  else h+=`<section class="sec"><div class="h"><h3>${V.quiz.items.length} câu, trộn từ các chương đã soạn</h3></div>${quizHtml()}</section>`;
+  h+=`<label class="f" for="tn">Tổng hợp cả chương lớn<small>Các ý xuyên suốt, cách phân biệt các bệnh trong Phần này</small><textarea id="tn" data-tn="1">${esc(T.note||"")}</textarea></label>`;
+  return h}
+
+function vReview(){if(!V.rev){V.rev={items:shuffle(dueItems()),idx:0,open:false,ans:null,n:0}}const R=V.rev;let h=banners()+`<div class="stack"><h2>Ôn tập</h2><p class="muted small">Lặp lại ngắt quãng: 1, 3, 7, 14, 30, 90 ngày. Thẻ nhớ tốt sẽ giãn dần, thẻ quên quay về ngày mai.</p></div>`;
+  if(!R.items.length)return h+`<p class="empty">Hôm nay không có thẻ nào đến hạn.</p>`;
+  if(R.idx>=R.items.length)return h+`<div class="card"><p><span class="score">${R.items.length}</span> <span class="muted">thẻ đã ôn xong</span></p><div class="row"><a class="back" href="#today">← Về Hôm nay</a></div></div>`;
+  const it=R.items[R.idx],c=CH[it.ch],L=S.lessons["c"+it.ch];
+  h+=`<p class="muted small mono">Thẻ ${R.idx+1}/${R.items.length} · Ch. ${c.n} ${esc(c.title)}</p>`;
+  if(it.k==="pt"){const pt=L.points[it.i];h+=`<div class="pt"><p class="q">${esc(pt.q)}</p>${R.open?`<p class="a">${esc(pt.a)}</p><div class="rate"><button data-a="rrate" data-r="0">Quên</button><button data-a="rrate" data-r="1">Nhớ một phần</button><button data-a="rrate" data-r="2">Nhớ</button></div>`:`<div class="row"><button class="pri" data-a="ropen">Hiện đáp án</button></div>`}</div>`}
+  else{const m=L.mcq[it.i],a=R.ans;h+=`<div class="mc"><p class="q">${esc(m.q)}</p>${m.o.map((o,oi)=>`<button class="opt ${a!=null&&oi===m.a?"ok":a===oi?"no":""}" data-a="rans" data-o="${oi}" ${a!=null?"disabled":""}><span class="l">${"ABCDE"[oi]}</span><span>${esc(o)}</span></button>`).join("")}${a!=null?`<div class="exp"><b>${a===m.a?"Đúng.":"Chưa đúng."}</b> ${esc(m.e||"")}</div><div class="row"><button class="pri" data-a="rnext">Thẻ tiếp</button></div>`:""}</div>`}
+  return h}
+
+const NBT={ddx:"Chẩn đoán phân biệt",drug:"Thuốc",note:"Ghi chú khác"};
+function vNotebook(){const ids=Object.keys(S.nb).filter(id=>V.nbFilter==="all"||S.nb[id].type===V.nbFilter).sort((a,b)=>(S.nb[b].upd||"").localeCompare(S.nb[a].upd||""));
+  let h=banners()+`<div class="stack"><h2>Sổ tay</h2><p class="muted small">Bảng chẩn đoán phân biệt, liều thuốc và những ghi chú nối nhiều chương với nhau.</p></div>
+  <div class="row">${[["all","Tất cả"],["ddx",NBT.ddx],["drug",NBT.drug],["note",NBT.note]].map(f=>`<button class="sm ${V.nbFilter===f[0]?"pri":""}" data-a="nbf" data-f="${f[0]}">${f[1]}</button>`).join("")}<button class="sm" data-a="nbnew" style="margin-left:auto">+ Thêm mục</button></div>`;
+  if(V.nbEdit){const e=V.nbEdit==="new"?{type:V.nbFilter==="all"?"ddx":V.nbFilter,title:"",body:"",tags:""}:S.nb[V.nbEdit];
+    h+=`<div class="card"><label class="f" for="nb-type">Loại<select id="nb-type">${Object.keys(NBT).map(k=>`<option value="${k}" ${e.type===k?"selected":""}>${NBT[k]}</option>`).join("")}</select></label>
+    <label class="f" for="nb-title">Tiêu đề<input type="text" id="nb-title" value="${esc(e.title)}" placeholder="Ví dụ: Ban sẩn vảy toàn thân; Isotretinoin"></label>
+    <label class="f" for="nb-body">Nội dung<textarea id="nb-body" style="min-height:160px" placeholder="Ví dụ: Bệnh | Điểm phân biệt chính | Xét nghiệm">${esc(e.body)}</textarea></label>
+    <label class="f" for="nb-tags">Thẻ tag<small>Cách nhau bằng dấu phẩy</small><input type="text" id="nb-tags" value="${esc(e.tags||"")}"></label>
+    <div class="row"><button class="pri" data-a="nbsave">Lưu</button><button data-a="nbcancel">Hủy</button></div></div>`}
+  if(!ids.length&&!V.nbEdit)h+=`<p class="empty">Chưa có mục nào. Bấm "Thêm mục" để lập bảng chẩn đoán phân biệt hoặc ghi liều thuốc đầu tiên.</p>`;
+  ids.forEach(id=>{const e=S.nb[id];h+=`<div class="nb"><div class="row"><span class="pill ${e.type==="drug"?"eos":""}">${NBT[e.type]||""}</span><b>${esc(e.title||"(không tiêu đề)")}</b></div><div class="body">${esc(e.body)}</div>${e.tags?`<p class="muted small">${esc(e.tags)}</p>`:""}<div class="row"><button class="ghost sm" data-a="nbedit" data-id="${id}">Sửa</button><button class="ghost sm" data-a="nbdel" data-id="${id}">${V.delArm===id?"Bấm lần nữa để xóa":"Xóa"}</button></div></div>`});
+  return h}
+
+function vStats(){const all=sessions(),left=all.filter(s=>!sessDone(s)).length,dn=doneCount();const sc=Object.values(CH).map(c=>lastScore(c.n)).filter(Boolean);
+  const avg=sc.length?Math.round(sc.reduce((a,k)=>a+k.s/k.t,0)/sc.length*100):null;const ready=Object.keys(S.lessons).length;
+  let h=banners()+`<div class="stack"><h2>Tiến độ</h2></div><div class="stats">
+    <div class="stat"><b>${dn}/${TOTAL}</b><span>chương đã học</span></div><div class="stat"><b>${avg==null?"–":avg+"%"}</b><span>điểm post-test trung bình</span></div>
+    <div class="stat"><b>${streak()}</b><span>ngày liên tục</span></div><div class="stat"><b>${left}</b><span>buổi còn lại</span></div><div class="stat"><b>${ready}</b><span>chương đã soạn bài</span></div></div>
+    <p class="muted small">${left?`Học mỗi tối một buổi thì xong vào khoảng ${esc(vnDate(addDays(today(),left)))}.`:""}</p>
+    <section class="sec"><div class="h"><h3>Theo từng Phần</h3></div><ul class="plain">${order().map(pn=>{const p=PART[pn],d=p.chs.filter(c=>chStatus(c)==="done").length;return `<li class="sess"><span class="no">${pad(pn)}</span><span class="ti">${esc(p.vn)}</span><span class="bar"><i style="width:${d/p.chs.length*100}%"></i></span><span class="mono small muted" style="width:44px;text-align:right">${d}/${p.chs.length}</span></li>`}).join("")}</ul></section>
+    <section class="sec"><div class="h"><h3>Cài đặt</h3></div>
+    <label class="f" for="set-order">Thứ tự học<select id="set-order"><option value="clin" ${S.settings.order!=="book"?"selected":""}>Bệnh hay gặp trước, khoa học cơ bản và thủ thuật sau</option><option value="book" ${S.settings.order==="book"?"selected":""}>Theo đúng thứ tự sách (Phần 1 đến 31)</option></select></label>
+    <label class="row" for="set-split" style="font-weight:500"><input type="checkbox" id="set-split" ${S.settings.split!==false?"checked":""} style="width:auto"> Tách chương dài từ 30 trang thành 2 buổi</label>
+    <div class="row"><button type="button" data-a="backup">Tải bản sao lưu toàn bộ (.json)</button><button type="button" data-a="restore">Khôi phục từ file (.json)</button></div></section>`;
+  return h}
+
+function render(){tabs();const m=$("main");m.innerHTML=({today:vToday,toc:vToc,lesson:vLesson,test:vTest,review:vReview,notebook:vNotebook,stats:vStats}[V.name])()}
+
+/* ---------- markdown export ---------- */
+function md(ch){const c=CH[ch],p=PART[c.part],L=S.lessons["c"+ch],x=S.study["c"+ch]||{},pg=pages(c,1,1),sc=lastScore(ch);
+  let s=`---\ntags: [fitzpatrick, phan-${c.part}]\nchuong: ${c.n}\nphan: "${p.vn}"\ntrang: "${pg.print}"\n---\n\n# Ch. ${c.n} ${c.title}\n\nPhần ${c.part}: ${p.vn} (${p.en}) · sách tr. ${pg.print}${sc?` · post-test ${sc.s}/${sc.t}`:""}\n`;
+  if(L&&L.points){s+="\n## Điểm cốt yếu\n";L.points.forEach(q=>{s+=`\n**${q.q}**\n${q.a}\n`})}
+  s+=`\n## Tổng hợp của tôi\n\n${x.n1||""}\n\n## Ý kiến cá nhân và kinh nghiệm lâm sàng\n\n${x.n2||""}\n\n## Câu hỏi còn thắc mắc\n\n${x.n3||""}\n`;return s}
+async function copyText(t){try{await navigator.clipboard.writeText(t);toast("Đã sao chép")}catch(e){toast("Không sao chép được, hãy chọn và chép tay")}}
+
+/* ---------- quiz completion ---------- */
+function quizFinish(){const Q=V.quiz;if(Q.saved)return;Q.saved=true;const d=today();let s=0;
+  Q.items.forEach((it,qi)=>{const ok=Q.ans[qi]===S.lessons["c"+it.ch].mcq[it.i].a;if(ok){s++;if(Q.key[0]==="p")markRight(it.ch,it.i)}else markWrong(it.ch,it.i)});
+  if(Q.key[0]==="c"){const ch=+Q.key.slice(1),x=st(ch);x.hist=(x.hist||[]).concat([{d,s,t:Q.items.length}]).slice(-20);saveSt(ch)}
+  else{const k=Q.key,T=S.tests[k]||(S.tests[k]={});T.hist=(T.hist||[]).concat([{d,s,t:Q.items.length}]).slice(-20);T.done=true;put("tests/"+k,()=>S.tests[k])}
+  touchDay()}
+
+/* ---------- events ---------- */
+const A={
+  reveal:d=>{V.reveal[d.i]=1},
+  rate:d=>{rate(V.ch,+d.i,+d.r);touchDay()},
+  ans:d=>{const Q=V.quiz;if(Q.ans[d.q]!=null)return;Q.ans[d.q]=+d.o;if(Object.keys(Q.ans).length===Q.items.length)quizFinish()},
+  requiz:()=>{V.quiz=null},
+  done:()=>{const x=st(V.ch);x.prog=Math.min((x.prog||0)+1,need(CH[V.ch]));x.doneAt=today();saveSt(V.ch);touchDay();toast("Đã ghi nhận buổi học")},
+  undone:()=>{const x=st(V.ch);x.prog=0;saveSt(V.ch)},
+  tdone:()=>{const k="p"+V.part,T=S.tests[k]||(S.tests[k]={});T.done=true;put("tests/"+k,()=>S.tests[k])},
+  copy:d=>{copyText($(d.t).textContent)},
+  mdcopy:()=>{copyText(md(V.ch))},
+  mdsave:()=>{dl.save({filename:"Fitz-Ch"+pad(V.ch)+".md",data:md(V.ch)}).then(()=>toast("Đã lưu file"),()=>{})},
+  restore:()=>{const inp=document.createElement("input");inp.type="file";inp.accept=".json,application/json";inp.onchange=async()=>{const f=inp.files&&inp.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(!d||typeof d!=="object")throw 0;if(d.study)S.study=d.study;if(d.tests)S.tests=d.tests;if(d.notebook||d.nb)S.nb=d.notebook||d.nb;if(d.settings)S.settings=Object.assign(S.settings,d.settings);if(d.log)S.log=d.log;localSave();render();toast("Đã khôi phục dữ liệu học")}catch(e){toast("File sao lưu không hợp lệ")}};inp.click();return false},
+  backup:()=>{dl.save({filename:"hoc-fitzpatrick-"+today()+".json",data:JSON.stringify({study:S.study,tests:S.tests,notebook:S.nb,settings:S.settings,log:S.log},null,1)}).then(()=>toast("Đã lưu bản sao lưu"),()=>{})},
+  ropen:()=>{V.rev.open=true},
+  rrate:d=>{const it=V.rev.items[V.rev.idx];rate(it.ch,it.i,+d.r);touchDay();V.rev.idx++;V.rev.open=false},
+  rans:d=>{const R=V.rev,it=R.items[R.idx];R.ans=+d.o;if(R.ans===S.lessons["c"+it.ch].mcq[it.i].a)markRight(it.ch,it.i);else markWrong(it.ch,it.i);touchDay()},
+  rnext:()=>{V.rev.idx++;V.rev.ans=null},
+  nbf:d=>{V.nbFilter=d.f},
+  nbnew:()=>{V.nbEdit="new"},
+  nbedit:d=>{V.nbEdit=d.id},
+  nbcancel:()=>{V.nbEdit=null},
+  nbsave:()=>{const e={type:$("nb-type").value,title:$("nb-title").value.trim(),body:$("nb-body").value,tags:$("nb-tags").value.trim(),upd:new Date().toISOString()};
+    if(!e.title&&!e.body.trim()){toast("Hãy nhập tiêu đề hoặc nội dung");return}
+    const id=V.nbEdit==="new"?"n"+Date.now().toString(36):V.nbEdit;S.nb[id]=e;put("notebook/"+id,()=>S.nb[id]);V.nbEdit=null},
+  nbdel:d=>{if(V.delArm!==d.id){V.delArm=d.id;return}delete S.nb[d.id];V.delArm=null;remove("notebook/"+d.id)}
+};
+document.addEventListener("click",ev=>{const el=ev.target.closest("[data-a]");if(!el||el.disabled)return;const f=A[el.dataset.a];if(!f)return;f(el.dataset);render()});
+document.addEventListener("input",ev=>{const t=ev.target;
+  if(t.dataset.n&&V.name==="lesson"){st(V.ch)[t.dataset.n]=t.value;saveSt(V.ch)}
+  else if(t.dataset.tn&&V.name==="test"){const k="p"+V.part,T=S.tests[k]||(S.tests[k]={});T.note=t.value;put("tests/"+k,()=>S.tests[k])}
+  else if(t.id==="q"){V.q=t.value;$("toclist").innerHTML=tocList()}});
+document.addEventListener("change",ev=>{const t=ev.target;
+  if(t.id==="set-order"){S.settings.order=t.value;put("meta/settings",()=>S.settings);render()}
+  if(t.id==="set-split"){S.settings.split=t.checked;put("meta/settings",()=>S.settings);render()}});
+init();
+</script>
+
+</body></html>
