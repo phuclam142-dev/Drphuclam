@@ -52,7 +52,12 @@ async function startServer() {
   }));
 
   app.use('/apps/tu-hoc', express.static(path.join(__dirname, 'public', 'apps', 'tu-hoc'), {
-    maxAge: '1d'
+    maxAge: '1d',
+    setHeaders: (res, filePath) => {
+      if (filePath.endsWith('.html')) {
+        res.setHeader('Cache-Control', 'no-cache');
+      }
+    }
   }));
 
   app.use(express.static(path.join(__dirname, 'public')));

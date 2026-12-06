@@ -194,7 +194,7 @@ const AESTHETIC_STUDY_MODULES = [
     badge: 'Thẩm mỹ nội khoa · Benedetto 3E',
     accent: '#6d28d9',
     stats: '22 chương/phụ lục · 18 ca Giả lập Khám–Tiêm · 172 MCQ (24 Giải phẫu cơ + 24 Mẹo tiêm) · 60 Slide · 19 Tự luận · 107 Thuật ngữ',
-    appUrl: '/apps/tu-hoc/botulinum-toxin/index.html',
+    appUrl: '/apps/tu-hoc/botulinum-toxin/index.html?v=2',
     articleUrl: '/post/giai-phau-vung-mat-trong-tiem-botulinum-toxin',
     articleLabel: '← Đọc bài Giải phẫu tiêm BoNT',
     description: 'Ứng dụng tự học toàn diện 2 tập sách Botulinum Toxins in Clinical Aesthetic Practice 3E (Anthony V. Benedetto): hệ thống giả lập khám bệnh nhân, chọn vị trí & độ sâu trên bản đồ giải phẫu SVG tương tác, tính liều Ona/Abo/IncoBTX-A và phòng tránh vùng nguy hiểm.',
