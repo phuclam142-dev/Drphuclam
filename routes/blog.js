@@ -59,6 +59,27 @@ const DERM_STUDY_BOOKS = [
   }
 ];
 
+const INTERNAL_MED_MODULES = [
+  {
+    slug: 'acls',
+    title: 'Thực hành Hồi sinh tim phổi nâng cao (ACLS 2025–2026)',
+    shortTitle: 'Thực hành ACLS',
+    subtitle: 'ILCOR CoSTR 2025 · AHA 2025 · ERC 2025',
+    badge: 'Cấp cứu · Hồi sức',
+    accent: '#0f4c81',
+    stats: 'Cốt lõi ACLS · 12 ca lâm sàng thực chiến · Sổ tay tự suy ngẫm',
+    appUrl: '/apps/acls-trainer.html',
+    articleUrl: '/post/hoi-sinh-tim-phoi-nang-cao-acls-cap-nhat-2025-2026',
+    articleLabel: '← Đọc bài tổng quan ACLS',
+    description: 'Phần mềm tương tác học cốt lõi Hồi sinh tim phổi nâng cao (ACLS 2025–2026): lưu đồ phân nhánh nhịp sốc được/không sốc được, 5H–5T, thực chiến 12 ca lâm sàng mô phỏng và sổ tay tự suy ngẫm.',
+    highlights: [
+      'Hệ thống hóa cốt lõi ACLS 2025–2026 (BLS chất lượng cao, thuốc, lưu đồ & 5H–5T)',
+      '12 ca lâm sàng thực chiến tương tác có phản hồi và giải thích chi tiết',
+      'Sổ tay tự suy ngẫm lâm sàng có thể lưu trên trình duyệt và xuất Markdown'
+    ]
+  }
+];
+
 const asyncHandler = fn => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
 
 function resolveUploadFilePath(req, urlPath) {
@@ -138,7 +159,8 @@ router.get('/sitemap.xml', asyncHandler(async (req, res) => {
     { loc: `${baseUrl}/gioi-thieu`, priority: '0.8' },
     { loc: `${baseUrl}/hoi-dap`, priority: '0.8' },
     { loc: `${baseUrl}/documents`, priority: '0.8' },
-    { loc: `${baseUrl}/acls-trainer`, priority: '0.8' },
+    { loc: `${baseUrl}/tu-hoc-noi-khoa`, priority: '0.8' },
+    ...INTERNAL_MED_MODULES.map(m => ({ loc: `${baseUrl}/tu-hoc-noi-khoa/${m.slug}`, priority: '0.8' })),
     { loc: `${baseUrl}/tu-hoc`, priority: '0.8' },
     ...DERM_STUDY_BOOKS.map(b => ({ loc: `${baseUrl}/tu-hoc/${b.slug}`, priority: '0.8' }))
   ];
@@ -427,11 +449,30 @@ router.get('/documents/:id/download', asyncHandler(async (req, res) => {
   res.status(404).send('File not found');
 }));
 
-// Standalone interactive ACLS trainer page
+// Legacy ACLS trainer URL redirect to Internal Medicine self-study hub
 router.get('/acls-trainer', (req, res) => {
-  res.render('blog/acls-trainer', {
-    title: 'Thực hành ACLS 2025–2026',
-    metaDescription: 'Phần mềm tương tác học cốt lõi ACLS 2025–2026, thực chiến 12 ca lâm sàng và sổ tay tự suy ngẫm.'
+  res.redirect(301, '/tu-hoc-noi-khoa/acls');
+});
+
+// Public Internal Medicine self-study hub & viewer pages
+router.get('/tu-hoc-noi-khoa', (req, res) => {
+  res.render('blog/tu-hoc-noi-khoa', {
+    title: 'Trung tâm Tự học Nội khoa',
+    metaDescription: 'Không gian tự học Nội khoa tương tác dành cho bác sĩ và nhân viên y tế: Thực hành Hồi sinh tim phổi nâng cao (ACLS 2025–2026) và các chuyên đề Nội khoa chuyên sâu.',
+    modules: INTERNAL_MED_MODULES
+  });
+});
+
+router.get('/tu-hoc-noi-khoa/:slug', (req, res) => {
+  const mod = INTERNAL_MED_MODULES.find(m => m.slug === req.params.slug);
+  if (!mod) {
+    return res.status(404).render('error', { title: 'Không tìm thấy', message: 'Chuyên đề tự học Nội khoa không tồn tại.' });
+  }
+  res.render('blog/tu-hoc-noi-khoa-viewer', {
+    title: mod.title,
+    metaDescription: mod.description,
+    mod,
+    modules: INTERNAL_MED_MODULES
   });
 });
 

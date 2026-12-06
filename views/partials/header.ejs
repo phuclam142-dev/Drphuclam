@@ -98,7 +98,7 @@
           <% }) %>
         <% } %>
         <li><a href="/documents" class="<%= currentPath === '/documents' ? 'active' : '' %>">Tài liệu</a></li>
-        <li><a href="/acls-trainer" class="<%= currentPath === '/acls-trainer' ? 'active' : '' %>">Thực hành ACLS</a></li>
+        <li><a href="/tu-hoc-noi-khoa" class="<%= (currentPath.startsWith('/tu-hoc-noi-khoa') || currentPath === '/acls-trainer') ? 'active' : '' %>">Tự học Nội khoa</a></li>
         <li><a href="/tu-hoc" class="<%= currentPath.startsWith('/tu-hoc') ? 'active' : '' %>">Tự học Da liễu</a></li>
         <li><a href="/hoi-dap" class="<%= currentPath === '/hoi-dap' ? 'active' : '' %>">Hỏi đáp</a></li>
         <li><a href="/gioi-thieu" class="<%= currentPath === '/gioi-thieu' ? 'active' : '' %>">Giới thiệu</a></li>
