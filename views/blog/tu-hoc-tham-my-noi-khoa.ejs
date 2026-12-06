@@ -1,0 +1,222 @@
+<%- include('../partials/header') %>
+
+<style>
+  .tuhoc-tm-hero {
+    background: linear-gradient(135deg, #1e293b 0%, #6d28d9 100%);
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 24px 26px;
+    margin: 20px 0 22px;
+    box-shadow: 0 6px 20px rgba(30, 41, 59, 0.14);
+  }
+  .tuhoc-tm-hero h1 {
+    margin: 0 0 8px;
+    font-size: 1.55rem;
+    line-height: 1.3;
+    color: #ffffff;
+  }
+  .tuhoc-tm-hero p {
+    margin: 0 0 14px;
+    color: #e2e8f0;
+    font-size: 0.95rem;
+    max-width: 860px;
+  }
+  .tuhoc-tm-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .tuhoc-tm-pill {
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+  .tuhoc-tm-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 460px));
+    gap: 18px;
+    margin-bottom: 24px;
+  }
+  .tuhoc-tm-card {
+    background: #ffffff;
+    border: 1px solid #d8e2e7;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 10px rgba(15, 41, 66, 0.05);
+  }
+  .tuhoc-tm-badge {
+    display: inline-block;
+    align-self: flex-start;
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  .tuhoc-tm-card h2 {
+    margin: 0 0 4px;
+    font-size: 1.18rem;
+    color: #0f2942;
+  }
+  .tuhoc-tm-subtitle {
+    font-size: 0.84rem;
+    color: #64748b;
+    margin-bottom: 10px;
+  }
+  .tuhoc-tm-stats {
+    background: #f5f3ff;
+    border: 1px solid #ddd6fe;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #5b21b6;
+    margin-bottom: 12px;
+  }
+  .tuhoc-tm-desc {
+    font-size: 0.9rem;
+    color: #334155;
+    margin: 0 0 10px;
+    line-height: 1.5;
+  }
+  .tuhoc-tm-list {
+    margin: 0 0 16px;
+    padding-left: 18px;
+    font-size: 0.86rem;
+    color: #475569;
+    flex: 1;
+  }
+  .tuhoc-tm-list li {
+    margin-bottom: 5px;
+  }
+  .tuhoc-tm-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: auto;
+  }
+  .tuhoc-tm-btn-primary {
+    flex: 1;
+    text-align: center;
+    padding: 9px 14px;
+    border-radius: 6px;
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 0.88rem;
+    text-decoration: none !important;
+  }
+  .tuhoc-tm-btn-secondary {
+    padding: 9px 12px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #0f2942 !important;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-decoration: none !important;
+  }
+  .tuhoc-tm-btn-secondary:hover {
+    background: #f8fafc;
+  }
+  .tuhoc-tm-empty {
+    background: #ffffff;
+    border: 1px solid #d8e2e7;
+    border-top: 4px solid #6d28d9;
+    border-radius: 10px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 10px rgba(15, 41, 66, 0.05);
+  }
+  .tuhoc-tm-empty h2 {
+    margin: 0 0 8px;
+    font-size: 1.18rem;
+    color: #1e293b;
+  }
+  .tuhoc-tm-empty p {
+    margin: 0 0 16px;
+    font-size: 0.92rem;
+    color: #475569;
+    line-height: 1.6;
+  }
+  .tuhoc-tm-footer-note {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    background: #f8fafc;
+    border: 1px solid #d8e2e7;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 28px;
+    font-size: 0.88rem;
+    color: #475569;
+  }
+  .tuhoc-tm-crosslinks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+</style>
+
+<div class="wrapper-page">
+  <div class="tuhoc-tm-hero">
+    <h1>Trung tâm Tự học Thẩm mỹ nội khoa</h1>
+    <p>Không gian tự học Thẩm mỹ nội khoa dựa trên bằng chứng y khoa dành cho bác sĩ: hệ thống hóa giải phẫu vùng mặt theo lớp, cơ chế tác dụng, chỉ định an toàn và xử trí biến chứng trong thực hành lâm sàng.</p>
+    <div class="tuhoc-tm-pills">
+      <span class="tuhoc-tm-pill">Giải phẫu thẩm mỹ</span>
+      <span class="tuhoc-tm-pill">Botulinum Toxin &amp; HA</span>
+      <span class="tuhoc-tm-pill">Biostimulators &amp; Mesotherapy</span>
+      <span class="tuhoc-tm-pill">An toàn &amp; Xử trí biến chứng</span>
+    </div>
+  </div>
+
+  <% if (modules && modules.length > 0) { %>
+    <div class="tuhoc-tm-grid">
+      <% modules.forEach(mod => { %>
+        <article class="tuhoc-tm-card" style="border-top: 4px solid <%= mod.accent %>;">
+          <span class="tuhoc-tm-badge" style="background: <%= mod.accent %>;"><%= mod.badge %></span>
+          <h2><%= mod.shortTitle %></h2>
+          <div class="tuhoc-tm-subtitle"><%= mod.subtitle %></div>
+          <div class="tuhoc-tm-stats"><%= mod.stats %></div>
+          <p class="tuhoc-tm-desc"><%= mod.description %></p>
+          <ul class="tuhoc-tm-list">
+            <% mod.highlights.forEach(h => { %>
+              <li><%= h %></li>
+            <% }) %>
+          </ul>
+          <div class="tuhoc-tm-actions">
+            <a href="/tu-hoc-tham-my-noi-khoa/<%= mod.slug %>" class="tuhoc-tm-btn-primary" style="background: <%= mod.accent %>;">Vào học ngay →</a>
+            <a href="<%= mod.appUrl %>" target="_blank" rel="noopener" class="tuhoc-tm-btn-secondary">Toàn màn hình ↗</a>
+          </div>
+        </article>
+      <% }) %>
+    </div>
+  <% } else { %>
+    <div class="tuhoc-tm-empty">
+      <h2>Các chuyên đề Tự học Thẩm mỹ nội khoa đang được biên soạn</h2>
+      <p>Hệ thống ứng dụng tương tác (tổng hợp kiến thức cốt lõi, câu hỏi trắc nghiệm MCQ, tình huống lâm sàng và xử trí biến chứng) cho chuyên ngành Thẩm mỹ nội khoa đang được hoàn thiện và sẽ sớm cập nhật tại đây. Trong thời gian chờ đợi, bạn có thể tham khảo các chuyên mục tự học hiện có hoặc đọc bài viết chuyên sâu trên blog.</p>
+      <div class="tuhoc-tm-crosslinks">
+        <a href="/tu-hoc" style="padding:8px 14px;background:#0d7377;border-radius:6px;color:#ffffff;font-weight:700;font-size:0.86rem;text-decoration:none;">Khám phá Tự học Da liễu →</a>
+        <a href="/tu-hoc-noi-khoa" style="padding:8px 14px;background:#0f4c81;border-radius:6px;color:#ffffff;font-weight:700;font-size:0.86rem;text-decoration:none;">Khám phá Tự học Nội khoa →</a>
+      </div>
+    </div>
+  <% } %>
+
+  <div class="tuhoc-tm-footer-note">
+    <div>💡 <strong>Mẹo sử dụng:</strong> Bạn có thể chuyển nhanh giữa các trung tâm tự học chuyên khoa để ôn tập đồng bộ kiến thức Nội khoa, Da liễu và Thẩm mỹ nội khoa.</div>
+    <div class="tuhoc-tm-crosslinks">
+      <a href="/tu-hoc" style="padding:7px 12px;border:1px solid #0d7377;border-radius:5px;color:#0d7377;font-weight:600;text-decoration:none;white-space:nowrap;">Tự học Da liễu ↗</a>
+      <a href="/tu-hoc-noi-khoa" style="padding:7px 12px;border:1px solid #0f4c81;border-radius:5px;color:#0f4c81;font-weight:600;text-decoration:none;white-space:nowrap;">Tự học Nội khoa ↗</a>
+    </div>
+  </div>
+</div>
+
+<%- include('../partials/footer') %>

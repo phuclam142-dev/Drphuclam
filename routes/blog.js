@@ -80,6 +80,10 @@ const INTERNAL_MED_MODULES = [
   }
 ];
 
+// Danh sách chuyên đề Tự học Thẩm mỹ nội khoa
+// Cấu trúc mỗi mục: { slug, title, shortTitle, subtitle, badge, accent, stats, appUrl, articleUrl?, articleLabel?, description, highlights: [] }
+const AESTHETIC_STUDY_MODULES = [];
+
 const asyncHandler = fn => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
 
 function resolveUploadFilePath(req, urlPath) {
@@ -161,6 +165,8 @@ router.get('/sitemap.xml', asyncHandler(async (req, res) => {
     { loc: `${baseUrl}/documents`, priority: '0.8' },
     { loc: `${baseUrl}/tu-hoc-noi-khoa`, priority: '0.8' },
     ...INTERNAL_MED_MODULES.map(m => ({ loc: `${baseUrl}/tu-hoc-noi-khoa/${m.slug}`, priority: '0.8' })),
+    { loc: `${baseUrl}/tu-hoc-tham-my-noi-khoa`, priority: '0.8' },
+    ...AESTHETIC_STUDY_MODULES.map(m => ({ loc: `${baseUrl}/tu-hoc-tham-my-noi-khoa/${m.slug}`, priority: '0.8' })),
     { loc: `${baseUrl}/tu-hoc`, priority: '0.8' },
     ...DERM_STUDY_BOOKS.map(b => ({ loc: `${baseUrl}/tu-hoc/${b.slug}`, priority: '0.8' }))
   ];
@@ -473,6 +479,28 @@ router.get('/tu-hoc-noi-khoa/:slug', (req, res) => {
     metaDescription: mod.description,
     mod,
     modules: INTERNAL_MED_MODULES
+  });
+});
+
+// Public Aesthetic Medicine self-study hub & viewer pages
+router.get('/tu-hoc-tham-my-noi-khoa', (req, res) => {
+  res.render('blog/tu-hoc-tham-my-noi-khoa', {
+    title: 'Trung tâm Tự học Thẩm mỹ nội khoa',
+    metaDescription: 'Không gian tự học Thẩm mỹ nội khoa tương tác dành cho bác sĩ: giải phẫu vùng mặt, botulinum toxin, chất làm đầy HA, biostimulators, mesotherapy, peel hóa học và thiết bị năng lượng.',
+    modules: AESTHETIC_STUDY_MODULES
+  });
+});
+
+router.get('/tu-hoc-tham-my-noi-khoa/:slug', (req, res) => {
+  const mod = AESTHETIC_STUDY_MODULES.find(m => m.slug === req.params.slug);
+  if (!mod) {
+    return res.status(404).render('error', { title: 'Không tìm thấy', message: 'Chuyên đề tự học Thẩm mỹ nội khoa không tồn tại.' });
+  }
+  res.render('blog/tu-hoc-tham-my-noi-khoa-viewer', {
+    title: mod.title,
+    metaDescription: mod.description,
+    mod,
+    modules: AESTHETIC_STUDY_MODULES
   });
 });
 
