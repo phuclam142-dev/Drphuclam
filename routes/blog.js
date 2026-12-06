@@ -185,7 +185,26 @@ const INTERNAL_MED_MODULES = [
 
 // Danh sách chuyên đề Tự học Thẩm mỹ nội khoa
 // Cấu trúc mỗi mục: { slug, title, shortTitle, subtitle, badge, accent, stats, appUrl, articleUrl?, articleLabel?, description, highlights: [] }
-const AESTHETIC_STUDY_MODULES = [];
+const AESTHETIC_STUDY_MODULES = [
+  {
+    slug: 'botulinum-toxin-benedetto',
+    title: 'Botulinum Toxin Lâm Sàng (Benedetto 3E) — Tự học & Giả lập Tiêm',
+    shortTitle: 'Botulinum Toxin (Benedetto 3E)',
+    subtitle: 'Trọn bộ Tập 1 & Tập 2 · 22 chương/phụ lục · 18 ca Giả lập Khám–Tiêm Botox',
+    badge: 'Thẩm mỹ nội khoa · Benedetto 3E',
+    accent: '#6d28d9',
+    stats: '22 chương/phụ lục · 18 ca Giả lập Khám–Tiêm · 172 MCQ (24 Giải phẫu cơ + 24 Mẹo tiêm) · 60 Slide · 19 Tự luận · 107 Thuật ngữ',
+    appUrl: '/apps/tu-hoc/botulinum-toxin/index.html',
+    articleUrl: '/post/giai-phau-vung-mat-trong-tiem-botulinum-toxin',
+    articleLabel: '← Đọc bài Giải phẫu tiêm BoNT',
+    description: 'Ứng dụng tự học toàn diện 2 tập sách Botulinum Toxins in Clinical Aesthetic Practice 3E (Anthony V. Benedetto): hệ thống giả lập khám bệnh nhân, chọn vị trí & độ sâu trên bản đồ giải phẫu SVG tương tác, tính liều Ona/Abo/IncoBTX-A và phòng tránh vùng nguy hiểm.',
+    highlights: [
+      '18 ca Giả lập Khám & Tiêm Botox các vùng (Mặt trên, Mặt giữa, Mặt dưới–Cổ, Châu Á, Tăng tiết mồ hôi & Biến chứng) + Bảng tra nhanh phác đồ',
+      '172 câu MCQ bám sát sách, gồm bộ chuyên sâu 24 câu Giải phẫu cơ & 24 câu Mẹo/Lưu ý an toàn khi tiêm',
+      '60 Slide bài giảng 16:9, 19 Case tự luận kèm Rubric 10 điểm và 107 Flashcards 3D thuật ngữ Anh–Việt'
+    ]
+  }
+];
 
 const asyncHandler = fn => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
 

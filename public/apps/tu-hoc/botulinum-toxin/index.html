@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Botulinum Toxin Lâm Sàng (Benedetto 3E) – Tự Học & Giả Lập Tiêm</title>
+<style>
+  :root {
+    --bg: #f5f6fa;
+    --surface: #ffffff;
+    --surface-alt: #f8fafc;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --navy: #0f2942;
+    --primary: #6d28d9;
+    --primary-hover: #5b21b6;
+    --primary-soft: #f3e8ff;
+    --teal: #0d7377;
+    --amber-bg: #fef3c7;
+    --amber-bd: #d97706;
+    --amber-text: #92400e;
+    --success-bg: #dcfce7;
+    --success-bd: #16a34a;
+    --success-text: #166534;
+    --danger-bg: #fee2e2;
+    --danger-bd: #dc2626;
+    --danger-text: #991b1b;
+    --shadow: 0 4px 16px rgba(15, 41, 66, 0.06);
+    --radius: 12px;
+  }
+  html.dark {
+    --bg: #0b1120;
+    --surface: #131c31;
+    --surface-alt: #1a2640;
+    --border: #263450;
+    --text: #e2e8f0;
+    --text-muted: #94a3b8;
+    --navy: #1e3a5f;
+    --primary: #8b5cf6;
+    --primary-hover: #7c3aed;
+    --primary-soft: rgba(139, 92, 246, 0.16);
+    --amber-bg: rgba(217, 119, 6, 0.16);
+    --amber-bd: #f59e0b;
+    --amber-text: #fcd34d;
+    --success-bg: rgba(22, 163, 74, 0.16);
+    --success-bd: #22c55e;
+    --success-text: #86efac;
+    --danger-bg: rgba(220, 38, 38, 0.16);
+    --danger-bd: #ef4444;
+    --danger-text: #fca5a5;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    font-size: 15px;
+  }
+  button, input, select, textarea { font-family: inherit; font-size: inherit; }
+  button { cursor: pointer; }
+
+  .topbar {
+    position: sticky; top: 0; z-index: 40;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+  .topbar-inner {
+    max-width: 1440px; margin: 0 auto; padding: 10px 18px;
+    display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15.5px; margin-right: auto; }
+  .brand-badge { background: linear-gradient(135deg, #0f2942, #6d28d9); color: #fff; padding: 5px 10px; border-radius: 8px; font-size: 12.5px; letter-spacing: 0.3px; }
+  .search-wrap { position: relative; flex: 1 1 240px; max-width: 360px; }
+  .search-input {
+    width: 100%; padding: 8px 12px 8px 34px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--surface-alt); color: var(--text); outline: none;
+  }
+  .search-input:focus { border-color: var(--primary); }
+  .search-icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 14px; pointer-events: none; }
+  .search-results {
+    position: absolute; top: 110%; left: 0; right: 0; max-height: 420px; overflow-y: auto;
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    box-shadow: var(--shadow); display: none; z-index: 60;
+  }
+  .search-results.open { display: block; }
+  .search-item { padding: 10px 14px; border-bottom: 1px solid var(--border); cursor: pointer; }
+  .search-item:hover { background: var(--primary-soft); }
+  .search-item-type { font-size: 11px; font-weight: 700; color: var(--primary); text-transform: uppercase; }
+  .search-item-title { font-weight: 600; font-size: 14px; }
+  .search-item-snip { font-size: 12.5px; color: var(--text-muted); }
+
+  .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .btn {
+    padding: 7px 13px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--surface-alt); color: var(--text); font-weight: 600; font-size: 13.5px; transition: all 0.15s;
+  }
+  .btn:hover { border-color: var(--primary); color: var(--primary); }
+  .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .btn-primary:hover { background: var(--primary-hover); color: #fff; }
+  .btn-sm { padding: 5px 10px; font-size: 12.5px; }
+
+  .nav-tabs {
+    background: var(--surface); border-bottom: 1px solid var(--border);
+  }
+  .nav-tabs-inner {
+    max-width: 1440px; margin: 0 auto; padding: 0 18px;
+    display: flex; gap: 6px; overflow-x: auto;
+  }
+  .tab-btn {
+    padding: 12px 15px; border: none; background: transparent; color: var(--text-muted);
+    font-weight: 600; font-size: 14px; border-bottom: 3px solid transparent; white-space: nowrap; transition: all 0.15s;
+  }
+  .tab-btn:hover { color: var(--text); }
+  .tab-btn.active { color: var(--primary); border-bottom-color: var(--primary); }
+
+  .main { max-width: 1440px; margin: 0 auto; padding: 20px 18px 48px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 20px; box-shadow: var(--shadow); margin-bottom: 16px;
+  }
+  .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 18px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; }
+  .stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; box-shadow: var(--shadow); }
+  .stat-label { font-size: 12.5px; color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; }
+  .stat-val { font-size: 26px; font-weight: 800; color: var(--primary); margin: 4px 0; }
+  .progress-bar { height: 8px; background: var(--border); border-radius: 999px; overflow: hidden; }
+  .progress-fill { height: 100%; background: linear-gradient(90deg, #6d28d9, #0d7377); transition: width 0.3s; }
+
+  .pill {
+    display: inline-block; padding: 4px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+    background: var(--surface-alt); border: 1px solid var(--border); color: var(--text-muted); cursor: pointer;
+  }
+  .pill.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+  /* Reader layout */
+  .reader-layout { display: grid; grid-template-columns: 300px 1fr; gap: 18px; align-items: start; }
+  @media (max-width: 960px) { .reader-layout { grid-template-columns: 1fr; } }
+  .ch-list { max-height: 75vh; overflow-y: auto; }
+  .ch-item {
+    padding: 10px 12px; border-radius: 8px; cursor: pointer; border: 1px solid transparent; margin-bottom: 4px; font-size: 13.5px;
+  }
+  .ch-item:hover { background: var(--surface-alt); }
+  .ch-item.active { background: var(--primary-soft); border-color: var(--primary); font-weight: 700; color: var(--primary); }
+  .pearl-box {
+    background: var(--amber-bg); border-left: 4px solid var(--amber-bd); color: var(--amber-text);
+    padding: 12px 15px; border-radius: 8px; margin: 12px 0; font-size: 14px;
+  }
+  .table-wrap { overflow-x: auto; margin: 12px 0; }
+  table.book-tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  table.book-tbl th, table.book-tbl td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  table.book-tbl th { background: var(--navy); color: #fff; font-weight: 700; }
+  table.book-tbl tr:nth-child(even) td { background: var(--surface-alt); }
+
+  /* Simulator styles */
+  .sim-layout { display: grid; grid-template-columns: 310px 1fr; gap: 18px; align-items: start; }
+  @media (max-width: 980px) { .sim-layout { grid-template-columns: 1fr; } }
+  .sim-case-item {
+    padding: 11px 13px; border: 1px solid var(--border); border-radius: 10px; margin-bottom: 8px; cursor: pointer;
+    background: var(--surface-alt); transition: all 0.15s;
+  }
+  .sim-case-item:hover { border-color: var(--primary); }
+  .sim-case-item.active { border-color: var(--primary); background: var(--primary-soft); }
+  .sim-steps { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+  .sim-step-pill {
+    flex: 1 1 130px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--surface-alt); font-size: 13px; font-weight: 700; text-align: center; cursor: pointer;
+  }
+  .sim-step-pill.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .sim-step-pill.done { background: var(--success-bg); color: var(--success-text); border-color: var(--success-bd); }
+
+  .exam-check-item {
+    display: flex; align-items: flex-start; gap: 10px; padding: 11px 14px; border-radius: 10px;
+    border: 1.5px solid var(--border); background: var(--surface-alt); margin-bottom: 8px; cursor: pointer;
+  }
+  .exam-check-item.correct-hit { border-color: var(--success-bd); background: var(--success-bg); }
+  .exam-check-item.wrong-hit { border-color: var(--danger-bd); background: var(--danger-bg); }
+  .exam-check-item.missed-hit { border-color: var(--amber-bd); background: var(--amber-bg); }
+
+  .svg-board {
+    background: linear-gradient(180deg, #fdfbf7 0%, #f3efe6 100%);
+    border: 2px solid var(--border); border-radius: 14px; padding: 10px; text-align: center; position: relative;
+  }
+  html.dark .svg-board { background: linear-gradient(180deg, #1b2438 0%, #131b2e 100%); }
+  .lm-dot { cursor: pointer; transition: transform 0.15s; }
+  .lm-dot:hover { transform: scale(1.12); transform-box: fill-box; transform-origin: center; }
+
+  /* Options & Quiz */
+  .opt-btn {
+    width: 100%; text-align: left; padding: 11px 14px; margin-bottom: 8px; border-radius: 10px;
+    border: 1.5px solid var(--border); background: var(--surface-alt); color: var(--text);
+    display: flex; gap: 10px; align-items: flex-start; transition: all 0.15s;
+  }
+  .opt-btn:hover:not(:disabled) { border-color: var(--primary); background: var(--primary-soft); }
+  .opt-btn.correct { border-color: var(--success-bd); background: var(--success-bg); color: var(--success-text); font-weight: 600; }
+  .opt-btn.wrong { border-color: var(--danger-bd); background: var(--danger-bg); color: var(--danger-text); }
+  .opt-letter {
+    display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px;
+    border-radius: 50%; background: var(--border); font-weight: 700; font-size: 13px; flex-shrink: 0;
+  }
+  .opt-btn.correct .opt-letter { background: var(--success-bd); color: #fff; }
+  .opt-btn.wrong .opt-letter { background: var(--danger-bd); color: #fff; }
+
+  .explain-box {
+    margin-top: 12px; padding: 13px 15px; border-radius: 10px;
+    background: var(--primary-soft); border-left: 4px solid var(--primary); font-size: 14px;
+  }
+  .danger-box {
+    margin-top: 10px; padding: 12px 14px; border-radius: 10px;
+    background: var(--danger-bg); border-left: 4px solid var(--danger-bd); color: var(--danger-text); font-size: 13.5px;
+  }
+  .success-box {
+    margin-top: 10px; padding: 12px 14px; border-radius: 10px;
+    background: var(--success-bg); border-left: 4px solid var(--success-bd); color: var(--success-text); font-size: 13.5px;
+  }
+
+  /* Slides */
+  .slide-stage {
+    aspect-ratio: 16 / 9; background: var(--surface); border: 1px solid var(--border);
+    border-radius: 14px; box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column;
+  }
+  .slide-hdr { background: linear-gradient(135deg, #0f2942, #4c1d95); color: #fff; padding: 18px 26px; border-bottom: 4px solid #8b5cf6; }
+  .slide-hdr h2 { margin: 0; font-size: 21px; }
+  .slide-hdr p { margin: 4px 0 0; font-size: 13.5px; color: #cbd5e1; }
+  .slide-body { flex: 1; padding: 22px 26px; overflow-y: auto; }
+  .slide-pearl { background: var(--amber-bg); color: var(--amber-text); border-top: 2px solid var(--amber-bd); padding: 10px 24px; font-size: 13.5px; font-weight: 600; }
+
+  /* Flashcards */
+  .fc-scene { perspective: 1000px; height: 240px; margin: 14px 0; cursor: pointer; }
+  .fc-card { width: 100%; height: 100%; position: relative; transition: transform 0.55s; transform-style: preserve-3d; }
+  .fc-card.flipped { transform: rotateY(180deg); }
+  .fc-face {
+    position: absolute; inset: 0; backface-visibility: hidden; border-radius: 14px; border: 1px solid var(--border);
+    background: var(--surface); box-shadow: var(--shadow); padding: 24px;
+    display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+  }
+  .fc-back { transform: rotateY(180deg); background: var(--primary-soft); }
+
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-badge">BENEDETTO 3E</span>
+      <span id="appTitle">Botulinum Toxin Lâm Sàng – Tự Học & Giả Lập Tiêm</span>
+    </div>
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input id="globalSearch" class="search-input" type="text" placeholder="Tìm cơ, vùng tiêm, liều, MCQ... (Ctrl+K)" />
+      <div id="searchResults" class="search-results"></div>
+    </div>
+    <div class="top-actions">
+      <button class="btn btn-sm" id="btnTheme" title="Đổi giao diện Sáng/Tối">🌙 Tối</button>
+      <button class="btn btn-sm" id="btnExport">⬇ Xuất tiến độ</button>
+      <label class="btn btn-sm" style="margin:0;">⬆ Nhập <input id="inpImport" type="file" accept=".json" hidden /></label>
+    </div>
+  </div>
+</header>
+
+<nav class="nav-tabs">
+  <div class="nav-tabs-inner">
+    <button class="tab-btn active" data-tab="overview">🏠 Tổng quan</button>
+    <button class="tab-btn" data-tab="simulator">💉 Giả lập Khám &amp; Tiêm Botox</button>
+    <button class="tab-btn" data-tab="reader">📖 Đọc sách (Tập 1 &amp; 2)</button>
+    <button class="tab-btn" data-tab="mcq">📝 Trắc nghiệm MCQ</button>
+    <button class="tab-btn" data-tab="slides">🎞️ Slide bài giảng</button>
+    <button class="tab-btn" data-tab="essay">✍️ Tự luận &amp; Flashcards</button>
+  </div>
+</nav>
+
+<main class="main">
+  <!-- OVERVIEW -->
+  <section id="tab-overview"></section>
+  <!-- SIMULATOR -->
+  <section id="tab-simulator" class="hidden"></section>
+  <!-- READER -->
+  <section id="tab-reader" class="hidden"></section>
+  <!-- MCQ -->
+  <section id="tab-mcq" class="hidden"></section>
+  <!-- SLIDES -->
+  <section id="tab-slides" class="hidden"></section>
+  <!-- ESSAY & FLASHCARDS -->
+  <section id="tab-essay" class="hidden"></section>
+</main>
+
+<script src="./data/book_content.js"></script>
+<script src="./data/simulator_data.js"></script>
+<script src="./data/slides_data.js"></script>
+<script src="./data/mcq_data.js"></script>
+<script src="./data/essay_data.js"></script>
+<script src="./data/glossary_data.js"></script>
+<script>
+(function() {
+  const META = window.BOOK_META || {};
+  const CHAPTERS = window.BOOK_CHAPTERS || [];
+  const SIMS = window.SIM_CASES || [];
+  const MATRIX = window.SIM_PROTOCOL_MATRIX || [];
+  const SLIDES = window.SLIDES_DATA || [];
+  const MCQS = window.MCQ_DATA || [];
+  const ESSAYS = window.ESSAY_DATA || [];
+  const GLOSSARY = window.GLOSSARY_DATA || [];
+  const STORAGE_KEY = META.storageKey || 'benedetto_botox_3e_progress_v1';
+
+  let state = {
+    tab: 'overview',
+    dark: false,
+    readChapters: {},
+    simCompleted: {}, // { [caseId]: scorePct }
+    mcqAnswers: {},   // { [mcqId]: chosenIdx }
+    essayChecks: {},  // { [essayId]: { [idx]: true } }
+    // UI transient
+    activeChapterId: CHAPTERS[0] ? CHAPTERS[0].id : 'P',
+    readerVolFilter: 'all',
+    simMode: 'cases', // 'cases' | 'matrix'
+    simRegionFilter: 'all',
+    activeSimId: SIMS[0] ? SIMS[0].id : '',
+    simStep: 1,
+    simSession: {}, // { examChecked: bool, examSelected: {}, clickedLandmarks: {}, depthPicked: null, dosePicked: null }
+    mcqFilter: 'all', // 'all' | 'anatomy' | 'tips' | 'vol1' | 'vol2' | 'wrong' | chapterId
+    mcqChapter: 'all',
+    mcqMode: 'practice', // 'practice' | 'exam'
+    mcqPage: 0,
+    examQuestions: [],
+    examSubmitted: false,
+    slideIdx: 0,
+    slideChapterFilter: 'all',
+    showSlideNotes: false,
+    fcIdx: 0,
+    fcFlipped: false
+  };
+
+  function loadProgress() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed.readChapters) state.readChapters = parsed.readChapters;
+        if (parsed.simCompleted) state.simCompleted = parsed.simCompleted;
+        if (parsed.mcqAnswers) state.mcqAnswers = parsed.mcqAnswers;
+        if (parsed.essayChecks) state.essayChecks = parsed.essayChecks;
+        if (typeof parsed.dark === 'boolean') state.dark = parsed.dark;
+      }
+    } catch (e) {}
+    applyTheme();
+  }
+
+  function saveProgress() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        dark: state.dark,
+        readChapters: state.readChapters,
+        simCompleted: state.simCompleted,
+        mcqAnswers: state.mcqAnswers,
+        essayChecks: state.essayChecks
+      }));
+    } catch (e) {}
+  }
+
+  function applyTheme() {
+    document.documentElement.classList.toggle('dark', state.dark);
+    document.getElementById('btnTheme').textContent = state.dark ? '☀️ Sáng' : '🌙 Tối';
+  }
+
+  function esc(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function switchTab(tab) {
+    state.tab = tab;
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+    ['overview', 'simulator', 'reader', 'mcq', 'slides', 'essay'].forEach(t => {
+      document.getElementById('tab-' + t).classList.toggle('hidden', t !== tab);
+    });
+    renderCurrentTab();
+  }
+
+  function renderCurrentTab() {
+    if (state.tab === 'overview') renderOverview();
+    else if (state.tab === 'simulator') renderSimulator();
+    else if (state.tab === 'reader') renderReader();
+    else if (state.tab === 'mcq') renderMcq();
+    else if (state.tab === 'slides') renderSlides();
+    else if (state.tab === 'essay') renderEssay();
+  }
+
+  // ==================== 1. OVERVIEW ====================
+  function renderOverview() {
+    const el = document.getElementById('tab-overview');
+    const readCnt = Object.keys(state.readChapters).filter(k => state.readChapters[k]).length;
+    const simCnt = Object.keys(state.simCompleted).length;
+    const mcqDone = Object.keys(state.mcqAnswers).length;
+    let mcqCorrect = 0;
+    MCQS.forEach(q => { if (state.mcqAnswers[q.id] === q.correctIndex) mcqCorrect++; });
+    const mcqAcc = mcqDone ? Math.round((mcqCorrect / mcqDone) * 100) : 0;
+    const anatCnt = MCQS.filter(q => (q.tags || []).includes('anatomy')).length;
+    const tipsCnt = MCQS.filter(q => (q.tags || []).includes('tips')).length;
+
+    el.innerHTML = `
+      <div class="card" style="background:linear-gradient(135deg,#0f2942 0%,#5b21b6 100%);color:#fff;border:none;">
+        <div style="font-size:12px;font-weight:700;letter-spacing:0.6px;opacity:0.85;">${esc(META.badge || 'BENEDETTO 3E')}</div>
+        <h1 style="margin:6px 0 8px;font-size:1.55rem;">${esc(META.appTitle || '')}</h1>
+        <p style="margin:0 0 14px;color:#e2e8f0;font-size:14px;max-width:920px;">${esc(META.bookCitation || '')}</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <button class="btn" style="background:#fff;color:#4c1d95;border:none;" onclick="window.__goSim()">💉 Thực hành Giả lập Khám &amp; Tiêm (${SIMS.length} ca)</button>
+          <button class="btn" style="background:rgba(255,255,255,0.16);color:#fff;border-color:rgba(255,255,255,0.3);" onclick="window.__goMcq('anatomy')">🦴 Luyện Giải phẫu cơ (${anatCnt} câu)</button>
+          <button class="btn" style="background:rgba(255,255,255,0.16);color:#fff;border-color:rgba(255,255,255,0.3);" onclick="window.__goMcq('tips')">💡 Mẹo &amp; Lưu ý tiêm (${tipsCnt} câu)</button>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <div class="stat-card">
+          <div class="stat-label">Giả lập Khám &amp; Tiêm</div>
+          <div class="stat-val">${simCnt} / ${SIMS.length}</div>
+          <div class="progress-bar"><div class="progress-fill" style="width:${SIMS.length ? (simCnt/SIMS.length*100) : 0}%"></div></div>
+          <div style="font-size:12.5px;color:var(--text-muted);margin-top:6px;">Bản đồ giải phẫu SVG + liều lượng</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Chương đã đọc</div>
+          <div class="stat-val">${readCnt} / ${CHAPTERS.length}</div>
+          <div class="progress-bar"><div class="progress-fill" style="width:${CHAPTERS.length ? (readCnt/CHAPTERS.length*100) : 0}%"></div></div>
+          <div style="font-size:12.5px;color:var(--text-muted);margin-top:6px;">Trọn bộ Tập 1 &amp; Tập 2</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Trắc nghiệm MCQ</div>
+          <div class="stat-val">${mcqDone} / ${MCQS.length}</div>
+          <div class="progress-bar"><div class="progress-fill" style="width:${MCQS.length ? (mcqDone/MCQS.length*100) : 0}%"></div></div>
+          <div style="font-size:12.5px;color:var(--text-muted);margin-top:6px;">Độ chính xác: <strong>${mcqAcc}%</strong></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Slide · Tự luận · Thuật ngữ</div>
+          <div class="stat-val">${SLIDES.length} · ${ESSAYS.length} · ${GLOSSARY.length}</div>
+          <div style="font-size:12.5px;color:var(--text-muted);margin-top:10px;">Rubric 10 điểm &amp; Flashcards 3D</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin:0 0 12px;">🎯 Truy cập nhanh Giả lập Khám &amp; Tiêm theo vùng</h3>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          ${SIMS.map(c => {
+            const done = state.simCompleted[c.id];
+            return `<button class="btn btn-sm" onclick="window.__openSimCase('${c.id}')" style="${done != null ? 'border-color:var(--success-bd);background:var(--success-bg);color:var(--success-text);' : ''}">
+              ${done != null ? '✓ ' : '💉 '}${esc(c.title)} ${done != null ? `(${done}%)` : ''}
+            </button>`;
+          }).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  // ==================== 2. SIMULATOR ====================
+  function getSimSession(caseId) {
+    if (!state.simSession[caseId]) {
+      state.simSession[caseId] = {
+        examSelected: {},
+        examChecked: false,
+        clickedLandmarks: {},
+        depthPicked: null,
+        dosePicked: null
+      };
+    }
+    return state.simSession[caseId];
+  }
+
+  function renderSvgMap(c, sess) {
+    const t = c.svgMapType || 'full_face';
+    let bgPaths = '';
+    if (t === 'upper_face') {
+      bgPaths = `
+        <path d="M85,380 Q75,230 95,120 Q135,40 200,38 Q265,40 305,120 Q325,230 315,380" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+        <path d="M112,182 Q145,158 182,174" fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+        <path d="M218,174 Q255,158 288,182" fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="145" cy="215" rx="34" ry="15" fill="#fff" stroke="#64748b" stroke-width="2"/>
+        <circle cx="145" cy="215" r="8" fill="#475569"/>
+        <ellipse cx="255" cy="215" rx="34" ry="15" fill="#fff" stroke="#64748b" stroke-width="2"/>
+        <circle cx="255" cy="215" r="8" fill="#475569"/>
+        <path d="M105,195 Q145,165 186,195 M214,195 Q255,165 295,195" fill="none" stroke="#94a3b8" stroke-dasharray="4 4" stroke-width="1.5"/>
+        <path d="M185,215 L178,295 Q200,310 222,295 L215,215" fill="none" stroke="#94a3b8" stroke-width="2"/>
+        <text x="200" y="60" text-anchor="middle" font-size="11" fill="#64748b">Vùng trán (Frontalis)</text>
+        <text x="200" y="148" text-anchor="middle" font-size="10" fill="#94a3b8">--- Giới hạn an toàn ≥2 cm trên cung mày ---</text>
+      `;
+    } else if (t === 'mid_face') {
+      bgPaths = `
+        <path d="M75,390 Q70,220 95,100 Q140,45 200,45 Q260,45 305,100 Q330,220 325,390" fill="none" stroke="#cbd5e1" stroke-width="2.5"/>
+        <ellipse cx="142" cy="155" rx="32" ry="13" fill="#fff" stroke="#64748b" stroke-width="2"/>
+        <circle cx="142" cy="155" r="7" fill="#475569"/>
+        <ellipse cx="258" cy="155" rx="32" ry="13" fill="#fff" stroke="#64748b" stroke-width="2"/>
+        <circle cx="258" cy="155" r="7" fill="#475569"/>
+        <path d="M186,155 L172,252 Q200,275 228,252 L214,155" fill="none" stroke="#64748b" stroke-width="2.2"/>
+        <path d="M168,262 Q145,300 135,335 M232,262 Q255,300 265,335" fill="none" stroke="#94a3b8" stroke-dasharray="4 4" stroke-width="1.5"/>
+        <path d="M150,318 Q200,305 250,318 Q200,342 150,318 Z" fill="none" stroke="#64748b" stroke-width="2"/>
+        <text x="200" y="395" text-anchor="middle" font-size="11" fill="#64748b">Bản đồ giải phẫu tầng mặt giữa</text>
+      `;
+    } else if (t === 'lower_neck') {
+      bgPaths = `
+        <path d="M80,50 Q78,180 115,242 Q155,280 200,282 Q245,280 285,242 Q322,180 320,50" fill="none" stroke="#64748b" stroke-width="2.5"/>
+        <path d="M135,275 L125,405 M265,275 L275,405" fill="none" stroke="#94a3b8" stroke-width="2"/>
+        <path d="M150,145 Q200,132 250,145 Q200,168 150,145 Z" fill="none" stroke="#64748b" stroke-width="2.2"/>
+        <line x1="150" y1="146" x2="250" y2="146" stroke="#94a3b8" stroke-width="1.5"/>
+        <path d="M145,155 Q138,205 135,245 M255,155 Q262,205 265,245" fill="none" stroke="#94a3b8" stroke-dasharray="4 4" stroke-width="1.5"/>
+        <path d="M170,285 Q165,345 155,395 M230,285 Q235,345 245,395" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+        <path d="M130,315 Q200,330 270,315 M128,350 Q200,365 272,350" fill="none" stroke="#cbd5e1" stroke-dasharray="3 3" stroke-width="1.5"/>
+        <text x="200" y="220" text-anchor="middle" font-size="10.5" fill="#64748b">Cằm (Mentalis)</text>
+        <text x="200" y="388" text-anchor="middle" font-size="10.5" fill="#64748b">Cổ (Platysma) &amp; Ngực trên</text>
+      `;
+    } else if (t === 'masseter_side') {
+      bgPaths = `
+        <path d="M100,45 Q245,40 290,120 Q315,175 295,215 L315,245 L285,260 Q285,295 270,320 Q230,360 155,355 Q115,340 105,270" fill="none" stroke="#64748b" stroke-width="2.5"/>
+        <ellipse cx="110" cy="210" rx="18" ry="34" fill="none" stroke="#64748b" stroke-width="2"/>
+        <line x1="115" y1="230" x2="285" y2="275" stroke="#dc2626" stroke-dasharray="5 4" stroke-width="2"/>
+        <text x="200" y="236" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">Đường dái tai – khóe miệng (giới hạn trên)</text>
+        <polygon points="150,245 245,268 235,340 140,325" fill="rgba(109,40,217,0.08)" stroke="#6d28d9" stroke-dasharray="4 3" stroke-width="1.8"/>
+        <text x="192" y="302" text-anchor="middle" font-size="11" fill="#6d28d9" font-weight="bold">Khối cơ cắn (Masseter)</text>
+      `;
+    } else if (t === 'axilla') {
+      bgPaths = `
+        <path d="M80,100 Q150,150 200,130 Q260,150 320,100" fill="none" stroke="#64748b" stroke-width="2.5"/>
+        <path d="M90,330 Q130,220 135,145 M310,330 Q270,220 265,145" fill="none" stroke="#64748b" stroke-width="2"/>
+        <ellipse cx="200" cy="225" rx="95" ry="75" fill="rgba(109,40,217,0.07)" stroke="#6d28d9" stroke-dasharray="5 4" stroke-width="2"/>
+        <g stroke="#cbd5e1" stroke-width="1">
+          <line x1="130" y1="180" x2="270" y2="180"/><line x1="115" y1="215" x2="285" y2="215"/>
+          <line x1="120" y1="250" x2="280" y2="250"/><line x1="160" y1="155" x2="160" y2="295"/>
+          <line x1="200" y1="150" x2="200" y2="300"/><line x1="240" y1="155" x2="240" y2="295"/>
+        </g>
+        <text x="200" y="330" text-anchor="middle" font-size="11" fill="#6d28d9">Vùng hố nách dương tính Minor Iod-Tinh bột (lưới 1–2 cm)</text>
+      `;
+    } else {
+      bgPaths = `
+        <ellipse cx="200" cy="215" rx="125" ry="165" fill="none" stroke="#64748b" stroke-width="2.2"/>
+        <path d="M125,165 Q155,148 185,160 M215,160 Q245,148 275,165" fill="none" stroke="#64748b" stroke-width="3"/>
+        <ellipse cx="152" cy="185" rx="22" ry="10" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+        <ellipse cx="248" cy="185" rx="22" ry="10" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+        <path d="M190,185 L182,250 Q200,262 218,250 L210,185" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
+        <path d="M160,295 Q200,285 240,295 Q200,315 160,295 Z" fill="none" stroke="#64748b" stroke-width="1.8"/>
+      `;
+    }
+
+    const lms = c.step2_anatomy.landmarks || [];
+    const dots = lms.map((l, idx) => {
+      const clicked = !!sess.clickedLandmarks[l.id];
+      const isDanger = l.type === 'danger';
+      let fill = '#6d28d9';
+      let stroke = '#fff';
+      if (clicked) {
+        fill = isDanger ? '#dc2626' : '#16a34a';
+      } else if (isDanger) {
+        fill = '#f59e0b';
+      }
+      return `
+        <g class="lm-dot" onclick="window.__clickLandmark('${c.id}','${l.id}')">
+          <circle cx="${l.x}" cy="${l.y}" r="${clicked ? 14 : 12}" fill="${fill}" stroke="${stroke}" stroke-width="2.5" opacity="0.93"/>
+          <text x="${l.x}" y="${l.y + 4}" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff">${isDanger ? '!' : (idx + 1)}</text>
+        </g>
+      `;
+    }).join('');
+
+    return `
+      <div class="svg-board">
+        <svg viewBox="0 0 400 440" style="width:100%;max-width:390px;height:auto;">
+          ${bgPaths}
+          ${dots}
+        </svg>
+        <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">
+          <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#6d28d9;margin-right:4px;"></span>Điểm cần chọn
+          <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#16a34a;margin:0 4px 0 10px;"></span>Đã chọn đúng
+          <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#f59e0b;margin:0 4px 0 10px;"></span>Vùng lưu ý / nguy hiểm (!)
+        </div>
+      </div>
+    `;
+  }
+
+  function renderSimulator() {
+    const el = document.getElementById('tab-simulator');
+    const regionTabs = [
+      { id: 'all', label: `Tất cả (${SIMS.length})` },
+      { id: 'upper', label: 'Mặt trên' },
+      { id: 'mid', label: 'Mặt giữa' },
+      { id: 'lower_neck', label: 'Mặt dưới & Cổ' },
+      { id: 'asian_body', label: 'Châu Á & Tăng tiết mồ hôi' },
+      { id: 'special_safety', label: 'Nam giới & Biến chứng' }
+    ];
+
+    if (state.simMode === 'matrix') {
+      const filteredM = state.simRegionFilter === 'all' ? MATRIX : MATRIX.filter(m => m.regionGroup === state.simRegionFilter);
+      el.innerHTML = `
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
+            <div>
+              <h2 style="margin:0;">📋 Bảng tra nhanh Phác đồ Khám &amp; Tiêm Botox các vùng (Benedetto 3E)</h2>
+              <div style="font-size:13.5px;color:var(--text-muted);">Tổng hợp cơ mục tiêu, mục cần khám, vị trí/độ sâu tiêm, liều quy đổi và vùng nguy hiểm.</div>
+            </div>
+            <button class="btn btn-primary" onclick="window.__setSimMode('cases')">← Quay lại Thực hành Ca bệnh</button>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+            ${regionTabs.map(rt => `<span class="pill ${state.simRegionFilter===rt.id?'active':''}" onclick="window.__setSimRegion('${rt.id}')">${rt.label}</span>`).join('')}
+          </div>
+          <div class="table-wrap">
+            <table class="book-tbl">
+              <thead>
+                <tr>
+                  <th>Vùng / Tình huống</th>
+                  <th>Cơ mục tiêu</th>
+                  <th>Cần chú ý khám</th>
+                  <th>Vị trí &amp; Độ sâu</th>
+                  <th>Liều tham khảo (Ona / Abo / Inco)</th>
+                  <th>Vùng nguy hiểm / Biến chứng</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${filteredM.map(m => `
+                  <tr>
+                    <td><strong>${esc(m.title)}</strong><br><span style="font-size:12px;color:var(--text-muted);">${esc(m.chapterRef)}</span><br><button class="btn btn-sm" style="margin-top:4px;" onclick="window.__openSimCase('${m.id}')">Thực hành ca →</button></td>
+                    <td>${esc(m.targetMuscles)}</td>
+                    <td>${esc(m.keyExam)}</td>
+                    <td>${esc(m.sitesAndDepth)}</td>
+                    <td><strong>Ona:</strong> ${esc(m.onaDose)}<br><strong>Abo:</strong> ${esc(m.aboDose)}<br><strong>Inco:</strong> ${esc(m.incoDose)}</td>
+                    <td style="color:var(--danger-text);">${esc(m.dangerZones)}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+      return;
+    }
+
+    const filteredSims = state.simRegionFilter === 'all' ? SIMS : SIMS.filter(c => c.regionGroup === state.simRegionFilter);
+    let activeCase = filteredSims.find(c => c.id === state.activeSimId) || filteredSims[0] || SIMS[0];
+    if (activeCase) state.activeSimId = activeCase.id;
+    const sess = getSimSession(activeCase.id);
+
+    // Calculate live step completion
+    const targets = (activeCase.step2_anatomy.landmarks || []).filter(l => l.type === 'target');
+    const targetsFound = targets.filter(l => sess.clickedLandmarks[l.id]).length;
+    const step2Done = targetsFound === targets.length && sess.depthPicked !== null;
+    const step3Done = sess.dosePicked !== null;
+
+    let stepContent = '';
+    if (state.simStep === 1) {
+      stepContent = `
+        <h3 style="margin:0 0 8px;">Bước 1: Đánh giá lâm sàng — Cần chú ý khám gì trước tiêm?</h3>
+        <p style="font-size:13.5px;color:var(--text-muted);margin:0 0 12px;">Chọn các mục khám &amp; sàng lọc <strong>BẮT BUỘC</strong> phải thực hiện cho bệnh nhân này trước khi cầm kim tiêm:</p>
+        <div>
+          ${activeCase.step1_exam.map(e => {
+            const checked = !!sess.examSelected[e.id];
+            let cls = '';
+            if (sess.examChecked) {
+              if (e.required && checked) cls = 'correct-hit';
+              else if (!e.required && checked) cls = 'wrong-hit';
+              else if (e.required && !checked) cls = 'missed-hit';
+            }
+            return `
+              <div class="exam-check-item ${cls}" onclick="window.__toggleExam('${activeCase.id}','${e.id}')">
+                <input type="checkbox" ${checked ? 'checked' : ''} onclick="event.stopPropagation();window.__toggleExam('${activeCase.id}','${e.id}')" style="margin-top:4px;"/>
+                <div style="flex:1;">
+                  <div style="font-weight:600;">${esc(e.text)}</div>
+                  ${sess.examChecked ? `<div style="font-size:12.5px;margin-top:4px;color:var(--text-muted);">
+                    <strong>${e.required ? '✓ Bắt buộc:' : '• Không trọng tâm:'}</strong> ${esc(e.rationale)}
+                  </div>` : ''}
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+        <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;">
+          <button class="btn btn-primary" onclick="window.__checkExam('${activeCase.id}')">Kiểm tra mục khám</button>
+          ${sess.examChecked ? `<button class="btn" onclick="window.__setSimStep(2)">Sang Bước 2: Vị trí &amp; Độ sâu tiêm →</button>` : ''}
+        </div>
+      `;
+    } else if (state.simStep === 2) {
+      const dq = activeCase.step2_anatomy.depthQuestion;
+      const clickedList = (activeCase.step2_anatomy.landmarks || []).filter(l => sess.clickedLandmarks[l.id]);
+      stepContent = `
+        <h3 style="margin:0 0 8px;">Bước 2: Chọn Vị trí tiêm trên Bản đồ Giải phẫu &amp; Độ sâu kim</h3>
+        <p style="font-size:13.5px;color:var(--text-muted);margin:0 0 12px;">${esc(activeCase.step2_anatomy.prompt)} (Đã chọn đúng <strong>${targetsFound}/${targets.length}</strong> điểm mục tiêu)</p>
+        <div class="grid-2">
+          <div>
+            ${renderSvgMap(activeCase, sess)}
+          </div>
+          <div>
+            <div style="font-weight:700;margin-bottom:8px;">Chi tiết các mốc đã chọn:</div>
+            ${clickedList.length === 0 ? `<div style="font-size:13px;color:var(--text-muted);padding:10px;border:1px dashed var(--border);border-radius:8px;margin-bottom:14px;">Nhấn vào các điểm số trên sơ đồ giải phẫu bên trái để chọn vị trí tiêm.</div>` : clickedList.map(l => `
+              <div class="${l.type === 'danger' ? 'danger-box' : 'success-box'}" style="margin-top:0;margin-bottom:8px;">
+                <strong>${l.type === 'danger' ? '⚠️ CẢNH BÁO VÙNG NGUY HIỂM:' : '✓'} ${esc(l.label)}</strong><br>
+                <span>${esc(l.detail)}</span>
+              </div>
+            `).join('')}
+
+            <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border);">
+              <div style="font-weight:700;margin-bottom:8px;">Độ sâu &amp; Góc kim tiêm chuẩn:</div>
+              <p style="margin:0 0 10px;font-size:14px;">${esc(dq.question)}</p>
+              ${dq.options.map((opt, idx) => {
+                let cls = '';
+                if (sess.depthPicked !== null) {
+                  if (idx === dq.correctIndex) cls = 'correct';
+                  else if (idx === sess.depthPicked) cls = 'wrong';
+                }
+                return `<button class="opt-btn ${cls}" ${sess.depthPicked !== null ? 'disabled' : ''} onclick="window.__pickDepth('${activeCase.id}',${idx})">
+                  <span class="opt-letter">${'ABCD'[idx]}</span><span>${esc(opt)}</span>
+                </button>`;
+              }).join('')}
+              ${sess.depthPicked !== null ? `<div class="explain-box">${esc(dq.explanation)}</div>` : ''}
+            </div>
+            ${step2Done ? `<button class="btn btn-primary" style="margin-top:14px;" onclick="window.__setSimStep(3)">Sang Bước 3: Pha loãng &amp; Liều lượng →</button>` : ''}
+          </div>
+        </div>
+      `;
+    } else if (state.simStep === 3) {
+      const doseq = activeCase.step3_dosing.doseQuestion;
+      const tx = activeCase.step3_dosing.toxinEquivalents;
+      stepContent = `
+        <h3 style="margin:0 0 8px;">Bước 3: Pha loãng thuốc &amp; Tính Liều tiêm từng điểm</h3>
+        <div class="pearl-box"><strong>🧪 Chuẩn pha loãng:</strong> ${esc(activeCase.step3_dosing.reconstitution)}</div>
+        <p style="font-weight:700;margin:12px 0 10px;">${esc(doseq.question)}</p>
+        <div>
+          ${doseq.options.map((opt, idx) => {
+            let cls = '';
+            if (sess.dosePicked !== null) {
+              if (idx === doseq.correctIndex) cls = 'correct';
+              else if (idx === sess.dosePicked) cls = 'wrong';
+            }
+            return `<button class="opt-btn ${cls}" ${sess.dosePicked !== null ? 'disabled' : ''} onclick="window.__pickDose('${activeCase.id}',${idx})">
+              <span class="opt-letter">${'ABCD'[idx]}</span><span>${esc(opt)}</span>
+            </button>`;
+          }).join('')}
+        </div>
+        ${sess.dosePicked !== null ? `
+          <div class="explain-box">${esc(doseq.explanation)}</div>
+          <div class="card" style="margin-top:14px;background:var(--surface-alt);">
+            <div style="font-weight:700;margin-bottom:8px;">⚖️ Đối chiếu liều các chế phẩm BoNT-A (Benedetto 3E)</div>
+            <ul style="margin:0;padding-left:18px;font-size:13.5px;">
+              <li><strong>OnabotulinumtoxinA (Botox):</strong> ${esc(tx.ona)}</li>
+              <li><strong>AbobotulinumtoxinA (Dysport):</strong> ${esc(tx.abo)}</li>
+              <li><strong>IncobotulinumtoxinA (Xeomin):</strong> ${esc(tx.inco)}</li>
+            </ul>
+            <div style="font-size:12.5px;color:var(--text-muted);margin-top:6px;"><em>${esc(tx.note)}</em></div>
+          </div>
+          <button class="btn btn-primary" style="margin-top:10px;" onclick="window.__finishSimCase('${activeCase.id}')">Hoàn tất &amp; Xem Phác đồ tổng kết →</button>
+        ` : ''}
+      `;
+    } else {
+      const d = activeCase.step4_debrief;
+      const score = state.simCompleted[activeCase.id] != null ? state.simCompleted[activeCase.id] : 100;
+      const curIdx = SIMS.findIndex(x => x.id === activeCase.id);
+      const nextCase = SIMS[(curIdx + 1) % SIMS.length];
+      stepContent = `
+        <div class="success-box" style="margin-top:0;margin-bottom:14px;">
+          <strong style="font-size:16px;">🎉 Hoàn thành ca giả lập — Điểm thực hành: ${score}%</strong>
+        </div>
+        <h3 style="margin:0 0 10px;">📌 Phác đồ Chuẩn Benedetto 3E: ${esc(activeCase.title)}</h3>
+        <div class="grid-2">
+          <div class="card" style="margin:0;background:var(--surface-alt);">
+            <div><strong>🎯 Cơ mục tiêu:</strong> ${esc(d.targetMuscles)}</div>
+            <hr style="border:none;border-top:1px solid var(--border);margin:10px 0;">
+            <div><strong>🔎 Checklist khám trước tiêm:</strong>
+              <ul style="margin:6px 0 0;padding-left:18px;font-size:13.5px;">
+                ${(d.keyExamChecklist || []).map(x => `<li>${esc(x)}</li>`).join('')}
+              </ul>
+            </div>
+          </div>
+          <div class="card" style="margin:0;background:var(--surface-alt);">
+            <div><strong>💉 Điểm tiêm &amp; Độ sâu:</strong> ${esc(d.exactSitesAndDepth)}</div>
+            <hr style="border:none;border-top:1px solid var(--border);margin:10px 0;">
+            <div><strong>💊 Tóm tắt liều lượng:</strong> ${esc(d.dosingSummary)}</div>
+          </div>
+        </div>
+        <div class="danger-box"><strong>⚠️ Vùng nguy hiểm &amp; Biến chứng cần tránh:</strong> ${esc(d.dangerZonesAndComplications)}</div>
+        <div class="pearl-box"><strong>📝 Dặn dò sau tiêm &amp; Theo dõi:</strong> ${esc(d.aftercareAndFollowup)}</div>
+        <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;">
+          <button class="btn" onclick="window.__resetSimCase('${activeCase.id}')">🔄 Thực hành lại ca này</button>
+          <button class="btn btn-primary" onclick="window.__openSimCase('${nextCase.id}')">Ca tiếp theo: ${esc(nextCase.title)} →</button>
+        </div>
+      `;
+    }
+
+    el.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          ${regionTabs.map(rt => `<span class="pill ${state.simRegionFilter===rt.id?'active':''}" onclick="window.__setSimRegion('${rt.id}')">${rt.label}</span>`).join('')}
+        </div>
+        <button class="btn btn-primary btn-sm" onclick="window.__setSimMode('matrix')">📋 Bảng tra nhanh Phác đồ các vùng</button>
+      </div>
+
+      <div class="sim-layout">
+        <div class="card" style="padding:14px;max-height:78vh;overflow-y:auto;">
+          <div style="font-weight:700;margin-bottom:10px;">Danh sách Ca lâm sàng (${filteredSims.length})</div>
+          ${filteredSims.map(c => {
+            const done = state.simCompleted[c.id];
+            return `
+              <div class="sim-case-item ${c.id === activeCase.id ? 'active' : ''}" onclick="window.__openSimCase('${c.id}')">
+                <div style="font-size:11.5px;font-weight:700;color:var(--primary);">${esc(c.chapterRef)} · ${esc(c.difficulty)}</div>
+                <div style="font-weight:700;font-size:13.5px;">${done != null ? '✅ ' : '💉 '}${esc(c.title)}</div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+
+        <div>
+          <div class="card" style="border-top:4px solid var(--primary);">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;">
+              <div>
+                <span class="pill active" style="font-size:11.5px;">${esc(activeCase.chapterRef)}</span>
+                <span class="pill" style="font-size:11.5px;">${esc(activeCase.difficulty)}</span>
+                <h2 style="margin:8px 0 4px;">${esc(activeCase.title)}</h2>
+              </div>
+            </div>
+            <div style="background:var(--surface-alt);border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin-top:8px;font-size:13.5px;">
+              <div><strong>👤 Bệnh nhân:</strong> ${esc(activeCase.patient.name)} — <strong>Lý do đến khám:</strong> ${esc(activeCase.patient.chiefComplaint)}</div>
+              <div style="margin-top:4px;"><strong>📋 Tiền sử:</strong> ${esc(activeCase.patient.history)}</div>
+              <div style="margin-top:4px;"><strong>🔍 Khám tĩnh / Khám động:</strong> ${esc(activeCase.patient.staticExam)} ${activeCase.patient.dynamicExam ? ' | ' + esc(activeCase.patient.dynamicExam) : ''}</div>
+            </div>
+          </div>
+
+          <div class="sim-steps">
+            <div class="sim-step-pill ${state.simStep===1?'active':(sess.examChecked?'done':'')}" onclick="window.__setSimStep(1)">1. Khám lâm sàng</div>
+            <div class="sim-step-pill ${state.simStep===2?'active':(step2Done?'done':'')}" onclick="window.__setSimStep(2)">2. Vị trí &amp; Độ sâu</div>
+            <div class="sim-step-pill ${state.simStep===3?'active':(step3Done?'done':'')}" onclick="window.__setSimStep(3)">3. Pha loãng &amp; Liều</div>
+            <div class="sim-step-pill ${state.simStep===4?'active':(state.simCompleted[activeCase.id]!=null?'done':'')}" onclick="window.__setSimStep(4)">4. Phác đồ tổng kết</div>
+          </div>
+
+          <div class="card">${stepContent}</div>
+        </div>
+      </div>
+    `;
+  }
+
+  // ==================== 3. READER ====================
+  function renderReader() {
+    const el = document.getElementById('tab-reader');
+    const filteredCh = state.readerVolFilter === 'all' ? CHAPTERS : CHAPTERS.filter(c => String(c.vol) === state.readerVolFilter);
+    const ch = CHAPTERS.find(c => c.id === state.activeChapterId) || filteredCh[0] || CHAPTERS[0];
+    if (ch) state.activeChapterId = ch.id;
+    const isRead = !!state.readChapters[ch.id];
+
+    el.innerHTML = `
+      <div class="reader-layout">
+        <div class="card" style="padding:14px;">
+          <div style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap;">
+            <span class="pill ${state.readerVolFilter==='all'?'active':''}" onclick="window.__setReaderVol('all')">Tất cả (${CHAPTERS.length})</span>
+            <span class="pill ${state.readerVolFilter==='1'?'active':''}" onclick="window.__setReaderVol('1')">Tập 1</span>
+            <span class="pill ${state.readerVolFilter==='2'?'active':''}" onclick="window.__setReaderVol('2')">Tập 2</span>
+          </div>
+          <div class="ch-list">
+            ${filteredCh.map(c => `
+              <div class="ch-item ${c.id===ch.id?'active':''}" onclick="window.__openChapter('${c.id}')">
+                ${state.readChapters[c.id] ? '✅ ' : ''}<span style="opacity:0.75;">[T${c.vol}] ${esc(c.numLabel)}:</span> ${esc(c.title)}
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;">
+            <div>
+              <div style="font-size:12.5px;font-weight:700;color:var(--primary);">TẬP ${ch.vol} · ${esc(ch.numLabel).toUpperCase()}</div>
+              <h2 style="margin:4px 0 8px;">${esc(ch.title)}</h2>
+            </div>
+            <button class="btn ${isRead?'btn-primary':''}" onclick="window.__toggleRead('${ch.id}')">${isRead ? '✅ Đã hoàn thành' : '☐ Đánh dấu đã học'}</button>
+          </div>
+          <p style="background:var(--surface-alt);padding:12px 14px;border-radius:8px;border:1px solid var(--border);margin:0 0 14px;">${esc(ch.summary)}</p>
+          ${(ch.keyPoints && ch.keyPoints.length) ? `
+            <div style="margin-bottom:16px;">
+              <strong>🎯 Điểm cốt lõi:</strong>
+              <ul style="margin:6px 0 0;padding-left:20px;">
+                ${ch.keyPoints.map(kp => `<li>${esc(kp)}</li>`).join('')}
+              </ul>
+            </div>
+          ` : ''}
+          ${(ch.sections || []).map(sec => `
+            <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border);">
+              <h3 style="margin:0 0 8px;color:var(--primary);">${esc(sec.heading)}</h3>
+              ${(sec.paragraphs || []).map(p => `<p style="margin:0 0 10px;">${esc(p)}</p>`).join('')}
+              ${(sec.bullets && sec.bullets.length) ? `<ul style="margin:0 0 10px;padding-left:20px;">${sec.bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>` : ''}
+              ${(sec.tables || []).map(tb => `
+                <div class="table-wrap"><table class="book-tbl">
+                  <thead><tr>${(tb.headers || []).map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
+                  <tbody>${(tb.rows || []).map(r => `<tr>${r.map(cell => `<td>${esc(cell)}</td>`).join('')}</tr>`).join('')}</tbody>
+                </table></div>
+              `).join('')}
+              ${sec.pearl ? `<div class="pearl-box"><strong>💎 Ghi nhớ lâm sàng:</strong> ${esc(sec.pearl)}</div>` : ''}
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  // ==================== 4. MCQ ====================
+  function getFilteredMcqs() {
+    let list = MCQS;
+    if (state.mcqFilter === 'anatomy') list = list.filter(q => (q.tags || []).includes('anatomy'));
+    else if (state.mcqFilter === 'tips') list = list.filter(q => (q.tags || []).includes('tips'));
+    else if (state.mcqFilter === 'vol1') {
+      const v1 = new Set(CHAPTERS.filter(c => c.vol === 1).map(c => c.id));
+      list = list.filter(q => v1.has(String(q.chapter)));
+    } else if (state.mcqFilter === 'vol2') {
+      const v2 = new Set(CHAPTERS.filter(c => c.vol === 2).map(c => c.id));
+      list = list.filter(q => v2.has(String(q.chapter)));
+    } else if (state.mcqFilter === 'wrong') {
+      list = list.filter(q => state.mcqAnswers[q.id] != null && state.mcqAnswers[q.id] !== q.correctIndex);
+    }
+    if (state.mcqChapter !== 'all') {
+      list = list.filter(q => String(q.chapter) === state.mcqChapter);
+    }
+    return list;
+  }
+
+  function renderMcq() {
+    const el = document.getElementById('tab-mcq');
+    const anatCnt = MCQS.filter(q => (q.tags || []).includes('anatomy')).length;
+    const tipsCnt = MCQS.filter(q => (q.tags || []).includes('tips')).length;
+    const wrongCnt = MCQS.filter(q => state.mcqAnswers[q.id] != null && state.mcqAnswers[q.id] !== q.correctIndex).length;
+
+    const list = state.mcqMode === 'exam' ? state.examQuestions : getFilteredMcqs();
+    const pageSize = 10;
+    const totalPages = Math.max(1, Math.ceil(list.length / pageSize));
+    if (state.mcqPage >= totalPages) state.mcqPage = 0;
+    const slice = list.slice(state.mcqPage * pageSize, (state.mcqPage + 1) * pageSize);
+
+    el.innerHTML = `
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+          <div style="display:flex;flex-wrap:wrap;gap:6px;">
+            <span class="pill ${state.mcqFilter==='all'?'active':''}" onclick="window.__setMcqFilter('all')">Tất cả (${MCQS.length})</span>
+            <span class="pill ${state.mcqFilter==='anatomy'?'active':''}" onclick="window.__setMcqFilter('anatomy')">🦴 Giải phẫu cơ (${anatCnt})</span>
+            <span class="pill ${state.mcqFilter==='tips'?'active':''}" onclick="window.__setMcqFilter('tips')">💡 Mẹo &amp; Lưu ý tiêm (${tipsCnt})</span>
+            <span class="pill ${state.mcqFilter==='vol1'?'active':''}" onclick="window.__setMcqFilter('vol1')">Tập 1</span>
+            <span class="pill ${state.mcqFilter==='vol2'?'active':''}" onclick="window.__setMcqFilter('vol2')">Tập 2</span>
+            <span class="pill ${state.mcqFilter==='wrong'?'active':''}" onclick="window.__setMcqFilter('wrong')">❌ Câu sai (${wrongCnt})</span>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <select class="btn btn-sm" onchange="window.__setMcqChapter(this.value)">
+              <option value="all">Lọc theo chương (Tất cả)</option>
+              ${CHAPTERS.map(c => `<option value="${c.id}" ${state.mcqChapter===c.id?'selected':''}>${esc(c.numLabel)}: ${esc(c.title).slice(0,38)}</option>`).join('')}
+            </select>
+            ${state.mcqMode === 'practice'
+              ? `<button class="btn btn-primary btn-sm" onclick="window.__startExam()">⏱️ Thi thử 20 câu</button>`
+              : `<button class="btn btn-sm" onclick="window.__exitExam()">← Về Luyện tập</button>`}
+          </div>
+        </div>
+        <div style="font-size:13px;color:var(--text-muted);">Đang hiển thị <strong>${list.length}</strong> câu hỏi · Trang ${state.mcqPage + 1}/${totalPages}</div>
+      </div>
+
+      ${slice.length === 0 ? `<div class="card">Không có câu hỏi nào khớp bộ lọc hiện tại.</div>` : slice.map((q, i) => {
+        const chosen = state.mcqAnswers[q.id];
+        const showExp = (state.mcqMode === 'practice' && chosen != null) || (state.mcqMode === 'exam' && state.examSubmitted);
+        const tagBadges = (q.tags || []).map(t => t === 'anatomy' ? '<span class="pill active" style="font-size:11px;">Giải phẫu cơ</span>' : (t === 'tips' ? '<span class="pill active" style="font-size:11px;background:#0d7377;border-color:#0d7377;">Mẹo tiêm</span>' : '')).join(' ');
+        return `
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
+              <div style="font-size:12.5px;font-weight:700;color:var(--primary);">Câu ${state.mcqPage * pageSize + i + 1} · Chương ${esc(q.chapter)} · ${esc(q.difficulty || 'Trung bình')}</div>
+              <div>${tagBadges}</div>
+            </div>
+            <div style="font-weight:600;margin-bottom:12px;">${esc(q.question)}</div>
+            ${q.options.map((opt, idx) => {
+              let cls = '';
+              if (showExp) {
+                if (idx === q.correctIndex) cls = 'correct';
+                else if (idx === chosen) cls = 'wrong';
+              } else if (idx === chosen) {
+                cls = 'selected';
+              }
+              return `<button class="opt-btn ${cls}" onclick="window.__answerMcq('${q.id}',${idx})">
+                <span class="opt-letter">${'ABCD'[idx]}</span><span>${esc(opt)}</span>
+              </button>`;
+            }).join('')}
+            ${showExp ? `<div class="explain-box"><strong>Giải thích:</strong> ${esc(q.explanation)}</div>` : ''}
+          </div>
+        `;
+      }).join('')}
+
+      ${state.mcqMode === 'exam' && !state.examSubmitted && list.length > 0 ? `
+        <div class="card" style="text-align:center;">
+          <button class="btn btn-primary" onclick="window.__submitExam()">Nộp bài &amp; Xem điểm</button>
+        </div>
+      ` : ''}
+
+      ${totalPages > 1 ? `
+        <div style="display:flex;justify-content:center;gap:10px;margin-top:12px;">
+          <button class="btn" ${state.mcqPage===0?'disabled':''} onclick="window.__setMcqPage(${state.mcqPage - 1})">← Trang trước</button>
+          <span style="padding:7px 12px;font-weight:600;">${state.mcqPage + 1} / ${totalPages}</span>
+          <button class="btn" ${state.mcqPage>=totalPages-1?'disabled':''} onclick="window.__setMcqPage(${state.mcqPage + 1})">Trang sau →</button>
+        </div>
+      ` : ''}
+    `;
+  }
+
+  // ==================== 5. SLIDES ====================
+  function renderSlides() {
+    const el = document.getElementById('tab-slides');
+    const list = state.slideChapterFilter === 'all' ? SLIDES : SLIDES.filter(s => String(s.chapter) === state.slideChapterFilter);
+    if (state.slideIdx >= list.length) state.slideIdx = 0;
+    const sl = list[state.slideIdx] || SLIDES[0];
+    if (!sl) { el.innerHTML = '<div class="card">Chưa có dữ liệu slide.</div>'; return; }
+
+    let bodyHtml = '';
+    if (sl.layout === 'table' && sl.table) {
+      bodyHtml = `
+        <div class="table-wrap"><table class="book-tbl">
+          <thead><tr>${(sl.table.headers || []).map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
+          <tbody>${(sl.table.rows || []).map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody>
+        </table></div>
+      `;
+    } else {
+      bodyHtml = `<ul style="margin:0;padding-left:22px;font-size:16px;line-height:1.7;">${(sl.bullets || []).map(b => `<li style="margin-bottom:8px;">${esc(b)}</li>`).join('')}</ul>`;
+    }
+
+    el.innerHTML = `
+      <div class="card" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:12px 16px;">
+        <div style="display:flex;gap:8px;align-items:center;">
+          <button class="btn btn-sm" ${state.slideIdx===0?'disabled':''} onclick="window.__moveSlide(-1)">← Trước</button>
+          <strong>Slide ${state.slideIdx + 1} / ${list.length}</strong>
+          <button class="btn btn-sm" ${state.slideIdx>=list.length-1?'disabled':''} onclick="window.__moveSlide(1)">Sau →</button>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <select class="btn btn-sm" onchange="window.__filterSlides(this.value)">
+            <option value="all">Tất cả chương (${SLIDES.length} slides)</option>
+            ${CHAPTERS.map(c => `<option value="${c.id}" ${state.slideChapterFilter===c.id?'selected':''}>${esc(c.numLabel)}</option>`).join('')}
+          </select>
+          <button class="btn btn-sm" onclick="window.__toggleSlideNotes()">📝 Ghi chú giảng viên</button>
+        </div>
+      </div>
+
+      <div class="slide-stage">
+        <div class="slide-hdr">
+          <h2>${esc(sl.title)}</h2>
+          <p>${esc(sl.subtitle || ('Chương ' + sl.chapter))}</p>
+        </div>
+        <div class="slide-body">${bodyHtml}</div>
+        ${sl.pearl ? `<div class="slide-pearl">💎 ${esc(sl.pearl)}</div>` : ''}
+      </div>
+
+      ${state.showSlideNotes && sl.notes ? `<div class="card" style="margin-top:12px;"><strong>Ghi chú giảng viên:</strong> ${esc(sl.notes)}</div>` : ''}
+    `;
+  }
+
+  // ==================== 6. ESSAY & FLASHCARDS ====================
+  function renderEssay() {
+    const el = document.getElementById('tab-essay');
+    const fc = GLOSSARY[state.fcIdx] || GLOSSARY[0];
+
+    el.innerHTML = `
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+          <h3 style="margin:0;">🃏 Flashcards 3D Thuật ngữ Anh–Việt (${GLOSSARY.length} thẻ)</h3>
+          <div style="display:flex;gap:8px;">
+            <button class="btn btn-sm" onclick="window.__moveFc(-1)">← Thẻ trước</button>
+            <span style="padding:4px 8px;font-weight:700;">${state.fcIdx + 1} / ${GLOSSARY.length}</span>
+            <button class="btn btn-sm" onclick="window.__moveFc(1)">Thẻ sau →</button>
+            <button class="btn btn-sm" onclick="window.__randFc()">🔀 Ngẫu nhiên</button>
+          </div>
+        </div>
+        ${fc ? `
+          <div class="fc-scene" onclick="window.__flipFc()">
+            <div class="fc-card ${state.fcFlipped ? 'flipped' : ''}">
+              <div class="fc-face">
+                <div style="font-size:12px;color:var(--primary);font-weight:700;margin-bottom:8px;">CHƯƠNG ${esc(fc.chapter || '')} · Bấm để lật</div>
+                <div style="font-size:24px;font-weight:800;">${esc(fc.term)}</div>
+              </div>
+              <div class="fc-face fc-back">
+                <div style="font-size:20px;font-weight:800;color:var(--primary);margin-bottom:8px;">${esc(fc.vi)}</div>
+                <div style="font-size:14px;color:var(--text-muted);max-width:640px;">${esc(fc.note)}</div>
+              </div>
+            </div>
+          </div>
+        ` : ''}
+      </div>
+
+      <h3 style="margin:18px 0 10px;">✍️ Tự luận &amp; Case lâm sàng tự chấm theo Rubric 10 điểm (${ESSAYS.length} câu)</h3>
+      ${ESSAYS.map((es, idx) => {
+        const checks = state.essayChecks[es.id] || {};
+        let score = 0;
+        (es.rubricItems || []).forEach((r, ri) => { if (checks[ri]) score += Number(r.point); });
+        return `
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+              <div style="font-size:12.5px;font-weight:700;color:var(--primary);">Case ${idx + 1} · Chương ${esc(es.chapter)}</div>
+              <div style="font-weight:800;color:var(--primary);">Tự chấm: ${score.toFixed(1)} / 10.0 điểm</div>
+            </div>
+            <h4 style="margin:6px 0 8px;">${esc(es.title)}</h4>
+            <p style="margin:0 0 12px;">${esc(es.question)}</p>
+            <details style="margin-bottom:10px;">
+              <summary style="cursor:pointer;font-weight:700;color:var(--primary);">📋 Mở Bảng Rubric 10 điểm &amp; Đáp án chuẩn</summary>
+              <div style="margin-top:10px;">
+                ${(es.rubricItems || []).map((r, ri) => `
+                  <label style="display:flex;gap:8px;align-items:flex-start;padding:6px 8px;border-bottom:1px solid var(--border);cursor:pointer;">
+                    <input type="checkbox" ${checks[ri] ? 'checked' : ''} onchange="window.__toggleRubric('${es.id}',${ri})" style="margin-top:4px;"/>
+                    <span><strong>[${Number(r.point).toFixed(1)}đ]</strong> ${esc(r.criterion)}</span>
+                  </label>
+                `).join('')}
+                <div class="explain-box" style="margin-top:10px;"><strong>Đáp án chuẩn tham khảo:</strong> ${esc(es.sampleAnswer)}</div>
+              </div>
+            </details>
+          </div>
+        `;
+      }).join('')}
+    `;
+  }
+
+  // ==================== GLOBAL HANDLERS ====================
+  window.__goSim = () => switchTab('simulator');
+  window.__goMcq = (filter) => { state.mcqFilter = filter; state.mcqChapter = 'all'; state.mcqMode = 'practice'; state.mcqPage = 0; switchTab('mcq'); };
+  window.__openSimCase = (id) => { state.simMode = 'cases'; state.activeSimId = id; state.simStep = 1; switchTab('simulator'); };
+  window.__setSimMode = (m) => { state.simMode = m; renderSimulator(); };
+  window.__setSimRegion = (r) => { state.simRegionFilter = r; renderSimulator(); };
+  window.__setSimStep = (s) => { state.simStep = s; renderSimulator(); };
+  window.__toggleExam = (cid, eid) => {
+    const s = getSimSession(cid);
+    if (s.examChecked) return;
+    s.examSelected[eid] = !s.examSelected[eid];
+    renderSimulator();
+  };
+  window.__checkExam = (cid) => {
+    const s = getSimSession(cid);
+    s.examChecked = true;
+    renderSimulator();
+  };
+  window.__clickLandmark = (cid, lid) => {
+    const s = getSimSession(cid);
+    s.clickedLandmarks[lid] = true;
+    renderSimulator();
+  };
+  window.__pickDepth = (cid, idx) => {
+    const s = getSimSession(cid);
+    s.depthPicked = idx;
+    renderSimulator();
+  };
+  window.__pickDose = (cid, idx) => {
+    const s = getSimSession(cid);
+    s.dosePicked = idx;
+    renderSimulator();
+  };
+  window.__finishSimCase = (cid) => {
+    const c = SIMS.find(x => x.id === cid);
+    const s = getSimSession(cid);
+    let earned = 0, total = 0;
+    c.step1_exam.forEach(e => {
+      total++;
+      if ((!!s.examSelected[e.id]) === (!!e.required)) earned++;
+    });
+    total++;
+    if (s.depthPicked === c.step2_anatomy.depthQuestion.correctIndex) earned++;
+    total++;
+    if (s.dosePicked === c.step3_dosing.doseQuestion.correctIndex) earned++;
+    state.simCompleted[cid] = Math.round((earned / total) * 100);
+    saveProgress();
+    state.simStep = 4;
+    renderSimulator();
+  };
+  window.__resetSimCase = (cid) => {
+    delete state.simSession[cid];
+    state.simStep = 1;
+    renderSimulator();
+  };
+
+  window.__setReaderVol = (v) => { state.readerVolFilter = v; renderReader(); };
+  window.__openChapter = (id) => { state.activeChapterId = id; switchTab('reader'); };
+  window.__toggleRead = (id) => { state.readChapters[id] = !state.readChapters[id]; saveProgress(); renderReader(); };
+
+  window.__setMcqFilter = (f) => { state.mcqFilter = f; state.mcqPage = 0; state.mcqMode = 'practice'; renderMcq(); };
+  window.__setMcqChapter = (ch) => { state.mcqChapter = ch; state.mcqPage = 0; renderMcq(); };
+  window.__setMcqPage = (p) => { state.mcqPage = p; renderMcq(); window.scrollTo(0, 0); };
+  window.__answerMcq = (id, idx) => {
+    if (state.mcqMode === 'practice' && state.mcqAnswers[id] != null) return;
+    state.mcqAnswers[id] = idx;
+    saveProgress();
+    renderMcq();
+  };
+  window.__startExam = () => {
+    const pool = getFilteredMcqs().slice();
+    for (let i = pool.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [pool[i], pool[j]] = [pool[j], pool[i]];
+    }
+    state.examQuestions = pool.slice(0, 20);
+    state.examQuestions.forEach(q => { delete state.mcqAnswers[q.id]; });
+    state.examSubmitted = false;
+    state.mcqMode = 'exam';
+    state.mcqPage = 0;
+    renderMcq();
+  };
+  window.__submitExam = () => { state.examSubmitted = true; saveProgress(); renderMcq(); };
+  window.__exitExam = () => { state.mcqMode = 'practice'; state.mcqPage = 0; renderMcq(); };
+
+  window.__moveSlide = (d) => { state.slideIdx += d; renderSlides(); };
+  window.__filterSlides = (ch) => { state.slideChapterFilter = ch; state.slideIdx = 0; renderSlides(); };
+  window.__toggleSlideNotes = () => { state.showSlideNotes = !state.showSlideNotes; renderSlides(); };
+
+  window.__moveFc = (d) => { state.fcIdx = (state.fcIdx + d + GLOSSARY.length) % GLOSSARY.length; state.fcFlipped = false; renderEssay(); };
+  window.__randFc = () => { state.fcIdx = Math.floor(Math.random() * GLOSSARY.length); state.fcFlipped = false; renderEssay(); };
+  window.__flipFc = () => { state.fcFlipped = !state.fcFlipped; renderEssay(); };
+  window.__toggleRubric = (eid, ri) => {
+    if (!state.essayChecks[eid]) state.essayChecks[eid] = {};
+    state.essayChecks[eid][ri] = !state.essayChecks[eid][ri];
+    saveProgress();
+    renderEssay();
+  };
+
+  // Search
+  const searchInp = document.getElementById('globalSearch');
+  const searchBox = document.getElementById('searchResults');
+  searchInp.addEventListener('input', () => {
+    const q = searchInp.value.trim().toLowerCase();
+    if (q.length < 2) { searchBox.classList.remove('open'); return; }
+    const hits = [];
+    SIMS.forEach(c => {
+      if ((c.title + ' ' + c.step4_debrief.targetMuscles + ' ' + c.step4_debrief.dosingSummary).toLowerCase().includes(q)) {
+        hits.push({ type: 'Giả lập Tiêm', title: c.title, snip: c.step4_debrief.targetMuscles, act: () => window.__openSimCase(c.id) });
+      }
+    });
+    CHAPTERS.forEach(c => {
+      if ((c.title + ' ' + c.summary).toLowerCase().includes(q)) {
+        hits.push({ type: 'Chương sách', title: `${c.numLabel}: ${c.title}`, snip: c.summary, act: () => window.__openChapter(c.id) });
+      }
+    });
+    GLOSSARY.forEach((g, idx) => {
+      if ((g.term + ' ' + g.vi).toLowerCase().includes(q)) {
+        hits.push({ type: 'Thuật ngữ', title: g.term, snip: g.vi, act: () => { state.fcIdx = idx; state.fcFlipped = true; switchTab('essay'); } });
+      }
+    });
+    if (hits.length === 0) {
+      searchBox.innerHTML = '<div class="search-item">Không tìm thấy kết quả phù hợp.</div>';
+    } else {
+      searchBox.innerHTML = hits.slice(0, 14).map((h, i) => `
+        <div class="search-item" data-hit="${i}">
+          <div class="search-item-type">${esc(h.type)}</div>
+          <div class="search-item-title">${esc(h.title)}</div>
+          <div class="search-item-snip">${esc(h.snip).slice(0, 110)}</div>
+        </div>
+      `).join('');
+      searchBox.querySelectorAll('.search-item[data-hit]').forEach(el => {
+        el.addEventListener('click', () => {
+          hits[Number(el.dataset.hit)].act();
+          searchBox.classList.remove('open');
+        });
+      });
+    }
+    searchBox.classList.add('open');
+  });
+  document.addEventListener('click', e => {
+    if (!e.target.closest('.search-wrap')) searchBox.classList.remove('open');
+  });
+  document.addEventListener('keydown', e => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); searchInp.focus(); }
+    if (state.tab === 'slides') {
+      if (e.key === 'ArrowRight') window.__moveSlide(1);
+      if (e.key === 'ArrowLeft') window.__moveSlide(-1);
+    }
+  });
+
+  // Tabs & Theme & Export/Import
+  document.querySelectorAll('.tab-btn').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
+  document.getElementById('btnTheme').addEventListener('click', () => { state.dark = !state.dark; applyTheme(); saveProgress(); });
+  document.getElementById('btnExport').addEventListener('click', () => {
+    const blob = new Blob([localStorage.getItem(STORAGE_KEY) || '{}'], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = META.exportFilename || 'tien_do_botox.json';
+    a.click();
+  });
+  document.getElementById('inpImport').addEventListener('change', e => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const rd = new FileReader();
+    rd.onload = () => {
+      try {
+        JSON.parse(rd.result);
+        localStorage.setItem(STORAGE_KEY, rd.result);
+        loadProgress();
+        renderCurrentTab();
+        alert('Đã khôi phục tiến độ học thành công!');
+      } catch (err) { alert('File JSON không hợp lệ.'); }
+    };
+    rd.readAsText(file);
+  });
+
+  loadProgress();
+  renderCurrentTab();
+})();
+</script>
+</body>
+</html>
