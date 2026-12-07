@@ -229,8 +229,8 @@ const AESTHETIC_STUDY_MODULES = [
     badge: 'Thẩm mỹ nội khoa · Dermal Fillers',
     accent: '#0d7377',
     stats: '19 chương · 16 ca Giả lập Tiêm · 188 MCQ · 87 Slide · 55 Spot Test · 36 Tự luận · 81 Thuật ngữ · 515 hình',
-    appUrl: '/apps/tu-hoc/chat-lam-day-filler/index.html?v=3',
-    description: 'Ứng dụng tự học toàn diện sách Dermal Fillers – Facial Anatomy and Injection Techniques (bản dịch Bs. Trương Tấn Minh Vũ): giải phẫu vùng mặt, đặc tính HA, kỹ thuật tiêm từng vùng, biến chứng và vùng nguy hiểm, kèm hệ thống giả lập bệnh nhân: khám gì, đánh giá gì, chọn filler gì, tiêm như thế nào.',
+    appUrl: '/apps/tu-hoc/chat-lam-day-filler/index.html?v=4',
+    description: 'Ứng dụng tự học toàn diện sách Dermal Fillers – Facial Anatomy and Injection Techniques: giải phẫu vùng mặt, đặc tính HA, kỹ thuật tiêm từng vùng, biến chứng và vùng nguy hiểm, kèm hệ thống giả lập bệnh nhân: khám gì, đánh giá gì, chọn filler gì, tiêm như thế nào.',
     highlights: [
       '16 ca Giả lập lâm sàng theo từng vùng mặt (thái dương, cung mày, trán, gian mày, má, rãnh lệ, mũi, môi, cằm, biến chứng...) theo 4 bước Khám → Đánh giá → Chọn filler → Tiêm',
       '188 câu MCQ, 55 ca Spot Test OSCE và Atlas 515 hình giải phẫu & kỹ thuật tiêm',
