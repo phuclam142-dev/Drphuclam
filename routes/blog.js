@@ -78,6 +78,57 @@ const DERM_STUDY_BOOKS = [
     ]
   },
   {
+    slug: 'nail-disorders-singal',
+    group: 'specialized',
+    title: 'Tự học Bệnh Lý Móng: Tiếp Cận Toàn Diện (Singal)',
+    shortTitle: 'Bệnh Lý Móng (Singal)',
+    subtitle: 'Nail Disorders: A Comprehensive Approach — Singal, Neema & Kumar (12 Phần · 38 Chương)',
+    badge: 'Móng · Singal',
+    accent: '#0f766e',
+    stats: '12 phần (38 chương) · 85 slide · 184 MCQ · 52 Spot Test · 24 Tự luận · 110 Flashcards · 102 ảnh gốc',
+    appUrl: '/apps/tu-hoc/nail-disorders-singal/index.html?v=1',
+    description: 'Ứng dụng tự học toàn diện 12 phần (38 chương) sách Nail Disorders: A Comprehensive Approach (Singal, Neema & Kumar): giải phẫu, onychoscopy, giải phẫu bệnh móng, vảy nến, lichen phẳng, nấm móng, bệnh toàn thân, u móng và phẫu thuật móng.',
+    highlights: [
+      'Đọc trọn bộ 12 phần (38 chương) kèm 102 hình ảnh lâm sàng & onychoscopy phóng to Lightbox',
+      '184 câu MCQ chuẩn Sau đại học cân bằng 4 đáp án & 52 câu Spot Test OSCE ẩn chú thích gốc',
+      '85 Slide bài giảng 16:9, 24 câu Tự luận/Case Rubric 10 điểm và 110 Flashcards Anh–Việt'
+    ]
+  },
+  {
+    slug: 'phau-thuat-mong-richert',
+    group: 'specialized',
+    title: 'Tự học Phẫu Thuật Móng (Bertrand Richert)',
+    shortTitle: 'Phẫu Thuật Móng (Richert)',
+    subtitle: 'Nail Surgery — Bertrand Richert, Nilton Di Chiacchio & Eckart Haneke (15 Chương)',
+    badge: 'Phẫu thuật Móng · Richert',
+    accent: '#0369a1',
+    stats: '15 chương · 73 slide · 135 MCQ · 42 Spot Test · 24 Tự luận · 91 Flashcards · 90 ảnh gốc',
+    appUrl: '/apps/tu-hoc/phau-thuat-mong-richert/index.html?v=1',
+    description: 'Ứng dụng tự học chuyên sâu 15 chương Phẫu thuật Móng (Bertrand Richert): giải phẫu phẫu thuật, dụng cụ, vô cảm đơn vị móng, phẫu thuật bản móng, nếp móng, giường móng, mầm móng, xương đốt xa, chấn thương cấp và tạo hình thẩm mỹ.',
+    highlights: [
+      'Đọc đủ 15 chương kỹ thuật ngoại khoa móng kèm 90 hình ảnh minh họa phẫu thuật gốc',
+      '135 câu MCQ phân tích chỉ định, đường mổ & biến chứng + 42 câu Spot Test OSCE ẩn chú thích',
+      '73 Slide bài giảng 16:9, 24 câu Tự luận/Case Rubric 10 điểm và 91 Flashcards Anh–Việt'
+    ]
+  },
+  {
+    slug: 'benh-ly-mong-nhi-khoa-baran',
+    group: 'specialized',
+    title: 'Tự học Bệnh Lý Móng Nhi Khoa (Baran)',
+    shortTitle: 'Móng Nhi Khoa (Baran)',
+    subtitle: 'Pediatric Nail Disorders — Robert Baran, Smail Hadj-Rabia & Robert Silverman (21 Chương)',
+    badge: 'Móng Nhi khoa · Baran',
+    accent: '#0e7490',
+    stats: '21 chương · 88 slide · 156 MCQ · 48 Spot Test · 24 Tự luận · 101 Flashcards · 100 ảnh gốc',
+    appUrl: '/apps/tu-hoc/benh-ly-mong-nhi-khoa-baran/index.html?v=1',
+    description: 'Ứng dụng tự học chuyên sâu 21 chương Bệnh lý Móng Nhi khoa (Baran, Hadj-Rabia & Silverman): phôi thai và rối loạn di truyền, nấm móng trẻ em, melanonychia dọc & soi da, u móng nhi, điều trị không xâm lấn móng chọc thịt, siêu âm & MRI móng.',
+    highlights: [
+      'Đọc đủ 21 chương bệnh lý móng trẻ em kèm 100 hình ảnh lâm sàng, dermoscopy, siêu âm & MRI',
+      '156 câu MCQ chuẩn Sau đại học & 48 câu Spot Test hình ảnh OSCE ẩn chú thích gốc',
+      '88 Slide bài giảng 16:9, 24 câu Tự luận/Case Rubric 10 điểm và 101 Flashcards Anh–Việt'
+    ]
+  },
+  {
     slug: 'benh-ly-toc-da-dau',
     group: 'specialized',
     title: 'Tự học Bệnh Lý Tóc & Da Đầu (Dawber & Van Neste)',
