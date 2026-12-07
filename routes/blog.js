@@ -112,6 +112,23 @@ const DERM_STUDY_BOOKS = [
     ]
   },
   {
+    slug: 'harper-da-lieu-nhi',
+    group: 'specialized',
+    title: "Tự học Da Liễu Nhi Khoa (Harper's 4e)",
+    shortTitle: 'Da Liễu Nhi Khoa',
+    subtitle: "Harper's Textbook of Pediatric Dermatology, 4th ed. — 40 phần · 177 chương",
+    badge: 'Da liễu Nhi · Harper 4e',
+    accent: '#0e7490',
+    stats: '40 phần · 177 chương · 141 slide · 267 MCQ · 60 Spot Test · 48 Tự luận · 91 Flashcards · 164 ảnh gốc',
+    appUrl: '/apps/tu-hoc/harper-da-lieu-nhi/index.html?v=1',
+    description: "Ứng dụng tự học toàn diện đại giáo trình Da liễu Nhi khoa Harper's 4th Edition (40 phần, 177 chương): bệnh lý da trẻ sơ sinh, viêm da cơ địa, nhiễm trùng da, ly thượng bì bọng nước, u máu trẻ nhũ nhi, rối loạn sắc tố – sừng hóa di truyền, viêm mạch và điều trị nhi khoa.",
+    highlights: [
+      'Đọc tóm tắt tiếng Việt đủ 40 phần (177 chương) kèm 164 hình ảnh lâm sàng phóng to Lightbox',
+      '267 câu MCQ chuẩn Sau đại học có giải thích chi tiết & 60 ca Spot Test OSCE ẩn chú thích gốc',
+      '141 Slide bài giảng 16:9, 48 câu Tự luận/Case kèm Rubric 10 điểm và 91 Flashcards Anh–Việt'
+    ]
+  },
+  {
     slug: 'dermatology-diaries',
     group: 'specialized',
     title: 'Tự học 100 Ca Lâm Sàng Da Liễu (Dermatology Diaries)',
