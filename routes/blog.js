@@ -321,6 +321,22 @@ const AESTHETIC_STUDY_MODULES = [
       '188 câu MCQ, 55 ca Spot Test OSCE và Atlas 515 hình giải phẫu & kỹ thuật tiêm',
       '87 Slide bài giảng, 36 câu Tự luận kèm Rubric 10 điểm và 81 Flashcards thuật ngữ Anh–Việt'
     ]
+  },
+  {
+    slug: 'dieu-chinh-filler-chao-cotofana',
+    title: 'Điều chỉnh Chất làm đầy trong Thực hành Lâm sàng (Chao & Cotofana 2022) — Tự học',
+    shortTitle: 'Điều chỉnh Chất làm đầy (Chao & Cotofana)',
+    subtitle: 'Trọn bộ 14 chương (1–10, 11A–11C, 12) · Giải phẫu phân lớp, Kỹ thuật tiêm & Biến chứng',
+    badge: 'Thẩm mỹ nội khoa · Chao & Cotofana',
+    accent: '#0369a1',
+    stats: '14 chương · 97 slide · 178 MCQ · 55 Spot Test · 29 Tự luận · 111 Thuật ngữ · 256 hình',
+    appUrl: '/apps/tu-hoc/dieu-chinh-filler-chao-cotofana/index.html?v=1',
+    description: 'Ứng dụng tự học toàn diện giáo trình Adapting Dermal Fillers in Clinical Practice (Chao, Cotofana & cs., 2022): nguyên lý chuẩn bị vật liệu, kỹ thuật tiêm cơ bản–nâng cao–mới, điều chỉnh theo 26 vùng giải phẫu, chỉ định đặc biệt, vật liệu, giới tính, độ tuổi, dân tộc (Âu–Á–Phi–Ấn) và phòng ngừa – xử trí biến chứng.',
+    highlights: [
+      'Đọc trọn bộ 14 chương tiếng Việt y khoa chuẩn xác kèm 256 hình phẫu tích xác, sơ đồ phân lớp & ảnh lâm sàng phóng to Lightbox',
+      '178 câu MCQ chuẩn Sau đại học cân bằng 4 đáp án & 55 ca Spot Test OSCE ẩn chú thích gốc',
+      '97 Slide bài giảng 16:9, 29 câu Tự luận/Case kèm Rubric 10 điểm và 111 Flashcards thuật ngữ Anh–Việt'
+    ]
   }
 ];
 
