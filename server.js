@@ -13,6 +13,8 @@ const UPLOAD_ROOT = process.env.UPLOAD_DIR
   const p = sub ? path.join(UPLOAD_ROOT, sub) : UPLOAD_ROOT;
   if (!fs.existsSync(p)) fs.mkdirSync(p, { recursive: true });
 });
+const MUSIC_ROOT = path.join(__dirname, 'public', 'music');
+if (!fs.existsSync(MUSIC_ROOT)) fs.mkdirSync(MUSIC_ROOT, { recursive: true });
 
 const { initDb } = require('./db/database');
 const SqliteSessionStore = require('./db/sessionStore');

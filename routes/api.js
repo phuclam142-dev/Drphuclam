@@ -1,10 +1,54 @@
 const express = require('express');
+const fs = require('fs');
+const path = require('path');
 const { getDb } = require('../db/database');
 const db = getDb();
 const { publicSubmissionLimiter } = require('../middleware/security');
 const router = express.Router();
 
+const AUDIO_EXTS = new Set(['.mp3', '.m4a', '.ogg', '.wav']);
+const collator = new Intl.Collator('vi', { numeric: true, sensitivity: 'base' });
 const asyncHandler = fn => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
+
+function formatTrackTitle(filename) {
+  const stem = path.basename(filename, path.extname(filename));
+  let m = stem.match(/^\d+-Calm-Piano-Rainy-Shibuya-P(\d)$/i);
+  if (m) return `🎹 Calm Piano – Rainy Shibuya (P.${m[1]}/3)`;
+  m = stem.match(/^\d+-Cozy-Midnight-Lofi-Quiet-Study-P(\d)$/i);
+  if (m) return `☕ Cozy Midnight Lofi (P.${m[1]}/3)`;
+  m = stem.match(/^\d+-ADHD-Focus-Pomodoro-50-10-50-P(\d)$/i);
+  if (m) return `🧠 ADHD Focus – Pomodoro 50-10 (P.${m[1]}/3)`;
+  const cleaned = stem
+    .replace(/^\d+[-_.\s]+/, '')
+    .replace(/[_-]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return cleaned || stem;
+}
+
+router.get('/focus-music', asyncHandler(async (req, res) => {
+  const musicDir = path.join(__dirname, '..', 'public', 'music');
+  let tracks = [];
+  if (fs.existsSync(musicDir)) {
+    const entries = await fs.promises.readdir(musicDir, { withFileTypes: true });
+    const audioFiles = entries
+      .filter(e => e.isFile() && AUDIO_EXTS.has(path.extname(e.name).toLowerCase()))
+      .map(e => e.name)
+      .sort(collator.compare);
+
+    tracks = await Promise.all(audioFiles.map(async name => {
+      const st = await fs.promises.stat(path.join(musicDir, name));
+      return {
+        title: formatTrackTitle(name),
+        file: name,
+        url: '/music/' + encodeURIComponent(name),
+        sizeBytes: st.size
+      };
+    }));
+  }
+  res.setHeader('Cache-Control', 'no-store');
+  res.json({ tracks });
+}));
 
 function isJsonRequest(req) {
   return (req.headers['content-type'] || '').includes('application/json');
