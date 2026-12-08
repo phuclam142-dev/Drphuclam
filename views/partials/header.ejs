@@ -66,6 +66,7 @@
   <link rel="stylesheet" href="/css/style.css">
   <script type="application/ld+json"><%- JSON.stringify(physicianSchema).replace(/<\//g, '<\\/') %></script>
   <% if (websiteSchema) { %><script type="application/ld+json"><%- JSON.stringify(websiteSchema).replace(/<\//g, '<\\/') %></script><% } %>
+  <script src="/js/snow-effect.js" defer></script>
 </head>
 <body>
   <% if (typeof maintenanceBanner !== 'undefined' && maintenanceBanner) { %>

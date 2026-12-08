@@ -164,6 +164,7 @@
       ".fm-pill { pointer-events: auto; display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: #0f2942; color: #fff; border: 1px solid rgba(255,255,255,0.2); box-shadow: 0 4px 14px rgba(15,41,66,0.25); cursor: pointer; font-size: 12.5px; font-weight: 600; }",
       ":host(.dark) .fm-pill { background: #0d7377; }",
       ".fm-hidden { display: none !important; }",
+      ":host(.dock) .fm-wrap { position: static; left: auto; right: auto; max-width: none; margin: 0; pointer-events: auto; }",
       ".fm-btn { appearance: none; border: 1px solid #cbd5e1; background: #f8fafc; color: #0f172a; border-radius: 8px; height: 30px; min-width: 30px; padding: 0 7px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; font-size: 12.5px; font-weight: 600; flex: 0 0 auto; transition: border-color .15s, background .15s; }",
       ".fm-btn:hover { border-color: #0d7377; color: #0d7377; }",
       ".fm-btn.pri { background: #0d7377; color: #fff; border-color: #0d7377; width: 32px; padding: 0; }",
@@ -223,7 +224,13 @@
       '  </div>' +
       '</div>';
 
-    document.body.appendChild(host);
+    var dock = document.getElementById("focusMusicDock");
+    if (dock) {
+      host.classList.add("dock");
+      dock.appendChild(host);
+    } else {
+      document.body.appendChild(host);
+    }
 
     var elPill = shadow.getElementById("fmPill");
     var elBar = shadow.getElementById("fmBar");
@@ -260,11 +267,13 @@
     function applyCollapsed() {
       elBar.classList.toggle("fm-hidden", !!prefs.collapsed);
       elPill.classList.toggle("fm-hidden", !prefs.collapsed);
-      if (prefs.collapsed) {
+      if (dock) {
+        // gắn cố định dưới khung học, không phủ lên nội dung
+      } else if (prefs.collapsed) {
         document.body.style.paddingBottom = baseBodyPad;
       } else {
         var curPad = parseInt(window.getComputedStyle(document.body).paddingBottom || "0", 10);
-        if (curPad < 64) document.body.style.paddingBottom = "64px";
+        if (curPad < 72) document.body.style.paddingBottom = "72px";
       }
     }
 
