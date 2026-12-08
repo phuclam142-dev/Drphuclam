@@ -1,0 +1,1492 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Giảm Sắc Tố Da (Hypopigmentation – Nicolaidou & Dessinioti) – Hệ Thống Tự Học</title>
+<style>
+  :root {
+    --bg: #f4f7fb;
+    --surface: #ffffff;
+    --surface-alt: #f8fafc;
+    --sidebar: #ffffff;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --navy: #0f2942;
+    --primary: #0d7377;
+    --primary-hover: #09585b;
+    --primary-soft: #e6f4f4;
+    --amber-bg: #fef3c7;
+    --amber-bd: #d97706;
+    --amber-text: #92400e;
+    --success-bg: #dcfce7;
+    --success-bd: #16a34a;
+    --success-text: #166534;
+    --danger-bg: #fee2e2;
+    --danger-bd: #dc2626;
+    --danger-text: #991b1b;
+    --shadow: 0 4px 16px rgba(15, 41, 66, 0.06);
+    --radius: 12px;
+  }
+  html.dark {
+    --bg: #0b1120;
+    --surface: #131c31;
+    --surface-alt: #1a2640;
+    --sidebar: #11192c;
+    --border: #263450;
+    --text: #e2e8f0;
+    --text-muted: #94a3b8;
+    --navy: #1e3a5f;
+    --primary: #14b8a6;
+    --primary-hover: #0d9488;
+    --primary-soft: rgba(20, 184, 166, 0.14);
+    --amber-bg: rgba(217, 119, 6, 0.15);
+    --amber-bd: #f59e0b;
+    --amber-text: #fcd34d;
+    --success-bg: rgba(22, 163, 74, 0.16);
+    --success-bd: #22c55e;
+    --success-text: #86efac;
+    --danger-bg: rgba(220, 38, 38, 0.16);
+    --danger-bd: #ef4444;
+    --danger-text: #fca5a5;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    font-size: 15px;
+  }
+  button, input, select, textarea { font-family: inherit; font-size: inherit; }
+  button { cursor: pointer; }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+  .topbar-inner {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 10px 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--text);
+    margin-right: auto;
+  }
+  .brand-badge {
+    background: var(--navy);
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    letter-spacing: 0.3px;
+  }
+  .search-wrap {
+    position: relative;
+    flex: 1 1 260px;
+    max-width: 380px;
+  }
+  .search-input {
+    width: 100%;
+    padding: 8px 12px 8px 34px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface-alt);
+    color: var(--text);
+    outline: none;
+  }
+  .search-input:focus { border-color: var(--primary); }
+  .search-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+    font-size: 14px;
+    pointer-events: none;
+  }
+  .search-results {
+    position: absolute;
+    top: 110%;
+    left: 0;
+    right: 0;
+    max-height: 420px;
+    overflow-y: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    display: none;
+    z-index: 60;
+  }
+  .search-results.open { display: block; }
+  .search-item {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+  }
+  .search-item:hover { background: var(--primary-soft); }
+  .search-item-type { font-size: 11px; font-weight: 700; color: var(--primary); text-transform: uppercase; }
+  .search-item-title { font-weight: 600; font-size: 14px; }
+  .search-item-snip { font-size: 12.5px; color: var(--text-muted); }
+
+  .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .btn {
+    padding: 7px 13px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface-alt);
+    color: var(--text);
+    font-weight: 600;
+    font-size: 13.5px;
+    transition: all 0.15s;
+  }
+  .btn:hover { border-color: var(--primary); color: var(--primary); }
+  .btn-primary {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  .btn-primary:hover { background: var(--primary-hover); color: #fff; }
+  .btn-sm { padding: 5px 10px; font-size: 12.5px; }
+
+  .nav-tabs {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 18px;
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    border-top: 1px solid var(--border);
+  }
+  .nav-tab {
+    padding: 10px 15px;
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    color: var(--text-muted);
+    font-weight: 600;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  .nav-tab:hover { color: var(--text); }
+  .nav-tab.active {
+    color: var(--primary);
+    border-bottom-color: var(--primary);
+  }
+
+  .container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 20px 18px 48px;
+  }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: var(--shadow);
+  }
+  .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 18px; }
+
+  .stat-val { font-size: 28px; font-weight: 800; color: var(--primary); line-height: 1.2; }
+  .stat-lbl { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
+  .progress-bar {
+    height: 8px;
+    background: var(--border);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 10px;
+  }
+  .progress-fill { height: 100%; background: var(--primary); transition: width 0.3s; }
+
+  .chip {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    background: var(--primary-soft);
+    color: var(--primary);
+    border: 1px solid transparent;
+  }
+  .chip-btn { cursor: pointer; }
+  .chip-btn:hover { border-color: var(--primary); }
+
+  .reader-layout {
+    display: grid;
+    grid-template-columns: 310px 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+  @media (max-width: 920px) {
+    .reader-layout { grid-template-columns: 1fr; }
+  }
+  .reader-sidebar {
+    position: sticky;
+    top: 112px;
+    max-height: calc(100vh - 130px);
+    overflow-y: auto;
+    padding: 14px;
+  }
+  .chap-btn {
+    width: 100%;
+    text-align: left;
+    padding: 9px 11px;
+    border-radius: 8px;
+    border: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 13.5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .chap-btn:hover { background: var(--surface-alt); }
+  .chap-btn.active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+  .sec-list { padding-left: 14px; margin-bottom: 8px; border-left: 2px solid var(--border); }
+  .sec-link {
+    display: block;
+    padding: 4px 8px;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    text-decoration: none;
+    border-radius: 6px;
+  }
+  .sec-link:hover { color: var(--primary); background: var(--surface-alt); }
+
+  .book-content h2 { color: var(--primary); border-bottom: 2px solid var(--border); padding-bottom: 8px; margin-top: 0; }
+  .book-content h3 { color: var(--text); margin-top: 26px; font-size: 18px; }
+  .book-content h4 { color: var(--primary); margin: 16px 0 6px; font-size: 15.5px; }
+  .book-bullet { margin: 5px 0; padding-left: 18px; position: relative; }
+  .book-bullet::before { content: "•"; position: absolute; left: 4px; color: var(--primary); font-weight: 700; }
+  .book-bullet.lvl2 { padding-left: 36px; }
+  .book-bullet.lvl2::before { content: "◦"; left: 22px; color: var(--text-muted); }
+  .book-callout {
+    background: var(--amber-bg);
+    border-left: 4px solid var(--amber-bd);
+    color: var(--amber-text);
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 14px 0;
+    font-weight: 600;
+  }
+  .book-figure {
+    margin: 18px auto;
+    text-align: center;
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px;
+    max-width: 560px;
+  }
+  .book-figure img {
+    max-width: 100%;
+    max-height: 360px;
+    border-radius: 6px;
+    cursor: zoom-in;
+  }
+  .book-figure figcaption {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 8px;
+    font-style: italic;
+  }
+  .table-wrap { overflow-x: auto; margin: 16px 0; }
+  table.book-tbl {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+  }
+  table.book-tbl th, table.book-tbl td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  table.book-tbl tr:first-child td, table.book-tbl tr:first-child th {
+    background: var(--navy);
+    color: #fff;
+    font-weight: 700;
+  }
+  table.book-tbl tr:nth-child(even) td { background: var(--surface-alt); }
+
+  .slide-stage {
+    aspect-ratio: 16 / 9;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .slide-stage.dark-slide { background: #0f2942; color: #f8fafc; }
+  .slide-hdr {
+    background: #0f2942;
+    color: #fff;
+    padding: 16px 26px;
+    border-bottom: 4px solid #0d7377;
+  }
+  .slide-hdr h2 { margin: 0; font-size: 22px; }
+  .slide-hdr p { margin: 4px 0 0; font-size: 13.5px; color: #cbd5e1; }
+  .slide-body {
+    flex: 1;
+    padding: 22px 26px;
+    display: flex;
+    gap: 24px;
+    overflow-y: auto;
+    align-items: center;
+  }
+  .slide-bullets { flex: 1.3; margin: 0; padding-left: 20px; }
+  .slide-bullets li { margin-bottom: 10px; font-size: 16px; }
+  .slide-img-box { flex: 1; text-align: center; }
+  .slide-img-box img { max-width: 100%; max-height: 310px; border-radius: 8px; border: 1px solid var(--border); cursor: zoom-in; }
+  .slide-pearl {
+    background: var(--amber-bg);
+    color: var(--amber-text);
+    border-top: 2px solid var(--amber-bd);
+    padding: 10px 24px;
+    font-size: 13.5px;
+    font-weight: 600;
+  }
+
+  .opt-btn {
+    width: 100%;
+    text-align: left;
+    padding: 12px 15px;
+    margin-bottom: 9px;
+    border-radius: 10px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-alt);
+    color: var(--text);
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    transition: all 0.15s;
+  }
+  .opt-btn:hover:not(:disabled) { border-color: var(--primary); background: var(--primary-soft); }
+  .opt-btn.selected { border-color: var(--primary); background: var(--primary-soft); font-weight: 600; }
+  .opt-btn.correct { border-color: var(--success-bd); background: var(--success-bg); color: var(--success-text); font-weight: 600; }
+  .opt-btn.wrong { border-color: var(--danger-bd); background: var(--danger-bg); color: var(--danger-text); }
+  .opt-letter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--border);
+    font-weight: 700;
+    font-size: 13px;
+    flex-shrink: 0;
+  }
+  .opt-btn.correct .opt-letter { background: var(--success-bd); color: #fff; }
+  .opt-btn.wrong .opt-letter { background: var(--danger-bd); color: #fff; }
+  .opt-btn.selected .opt-letter { background: var(--primary); color: #fff; }
+
+  .explain-box {
+    margin-top: 14px;
+    padding: 14px 16px;
+    border-radius: 10px;
+    background: var(--primary-soft);
+    border-left: 4px solid var(--primary);
+    font-size: 14px;
+  }
+
+  .fc-scene {
+    perspective: 1000px;
+    max-width: 620px;
+    height: 280px;
+    margin: 20px auto;
+    cursor: pointer;
+  }
+  .fc-card {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.55s;
+    transform-style: preserve-3d;
+  }
+  .fc-card.flipped { transform: rotateY(180deg); }
+  .fc-face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 28px;
+    text-align: center;
+  }
+  .fc-back { transform: rotateY(180deg); background: var(--surface-alt); border-color: var(--primary); }
+
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    flex-direction: column;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 92vw; max-height: 80vh; border-radius: 8px; }
+  .lightbox-cap { color: #e2e8f0; margin-top: 12px; max-width: 780px; text-align: center; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-badge" id="brandBadge">SÁCH Y KHOA</span>
+      <span id="brandTitle">Hệ Thống Tự Học</span>
+    </div>
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input id="globalSearch" class="search-input" type="text" placeholder="Tìm nhanh bệnh, thuốc, thuật ngữ... (Ctrl+K)" />
+      <div id="searchResults" class="search-results"></div>
+    </div>
+    <div class="top-actions">
+      <button id="btnTheme" class="btn" title="Đổi giao diện Sáng/Tối">🌙 Tối</button>
+      <button id="btnExport" class="btn" title="Xuất tiến độ học JSON">⬇ Xuất tiến độ</button>
+      <label class="btn" title="Nhập tiến độ học JSON" style="cursor:pointer;">
+        ⬆ Nhập
+        <input id="fileImport" type="file" accept=".json" style="display:none;" />
+      </label>
+      <button id="btnReset" class="btn" title="Đặt lại tiến độ">↺ Đặt lại</button>
+    </div>
+  </div>
+  <nav class="nav-tabs" id="mainTabs">
+    <button class="nav-tab active" data-tab="dashboard">📊 Tổng quan</button>
+    <button class="nav-tab" data-tab="book" id="tabLblBook">📖 Nội dung Sách</button>
+    <button class="nav-tab" data-tab="slides" id="tabLblSlides">🎞 Slide Bài Giảng</button>
+    <button class="nav-tab" data-tab="mcq" id="tabLblMcq">📝 Trắc Nghiệm</button>
+    <button class="nav-tab" data-tab="spot" id="tabLblSpot">🖼 Spot Test & Atlas</button>
+    <button class="nav-tab" data-tab="essay" id="tabLblEssay">✍️ Tự Luận & Flashcards</button>
+  </nav>
+</header>
+
+<main class="container">
+  <section id="tab-dashboard" class="tab-panel active">
+    <div id="disclaimerWrap"></div>
+    <div class="grid-4" id="dashStats"></div>
+
+    <div class="card" style="margin-top:18px;" id="quickTopicsCard">
+      <h3 style="margin-top:0;">🎯 Truy cập nhanh theo Chủ đề Trọng tâm</h3>
+      <div style="display:flex; flex-wrap:wrap; gap:10px;" id="quickTopics"></div>
+    </div>
+
+    <div class="card" style="margin-top:18px;">
+      <h3 style="margin-top:0;" id="dashChapHeading">📚 Tiến độ chi tiết theo Chương / Bài</h3>
+      <div class="grid-3" id="chapProgressGrid"></div>
+    </div>
+  </section>
+
+  <section id="tab-book" class="tab-panel">
+    <div class="reader-layout">
+      <aside class="card reader-sidebar" id="bookSidebar"></aside>
+      <article class="card book-content" id="bookMain"></article>
+    </div>
+  </section>
+
+  <section id="tab-slides" class="tab-panel">
+    <div class="card" style="margin-bottom:14px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between;">
+      <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+        <select id="slideChapFilter" class="btn"></select>
+        <span id="slideCounter" style="font-weight:700; color:var(--primary);"></span>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button id="btnPrevSlide" class="btn">← Trước</button>
+        <button id="btnNextSlide" class="btn btn-primary">Sau →</button>
+        <button id="btnToggleNotes" class="btn">🗒 Ghi chú giảng viên</button>
+        <button id="btnFullscreenSlide" class="btn">⛶ Toàn màn hình</button>
+      </div>
+    </div>
+    <div id="slideStageWrap"></div>
+    <div id="slideNotesBox" class="card" style="margin-top:14px; display:none;">
+      <strong style="color:var(--primary);">Ghi chú giảng viên (Speaker Notes):</strong>
+      <p id="slideNotesText" style="margin:6px 0 0;"></p>
+    </div>
+  </section>
+
+  <section id="tab-mcq" class="tab-panel">
+    <div class="card" style="margin-bottom:16px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between;">
+      <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+        <select id="mcqChapFilter" class="btn"></select>
+        <select id="mcqStatusFilter" class="btn">
+          <option value="all">Tất cả câu hỏi</option>
+          <option value="wrong">Chỉ câu làm sai</option>
+          <option value="flagged">Chỉ câu đánh dấu sao ⭐</option>
+          <option value="unanswered">Chưa làm</option>
+        </select>
+        <button id="btnMcqPractice" class="btn btn-primary">Chế độ Luyện tập</button>
+        <button id="btnMcqExam20" class="btn">⏱ Thi thử 20 câu (20p)</button>
+        <button id="btnMcqExam40" class="btn">⏱ Thi thử 40 câu (40p)</button>
+      </div>
+      <div id="mcqTimerBox" style="font-weight:700; color:var(--danger-text); display:none;"></div>
+    </div>
+    <div id="mcqWorkspace"></div>
+  </section>
+
+  <section id="tab-spot" class="tab-panel">
+    <div class="card" style="margin-bottom:16px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between;">
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button id="btnModeSpot" class="btn btn-primary">🔬 Spot Test OSCE</button>
+        <button id="btnModeGallery" class="btn">🖼 Thư viện Atlas</button>
+        <select id="spotChapFilter" class="btn"></select>
+      </div>
+      <div id="spotExtraControls" style="display:flex; gap:8px;"></div>
+    </div>
+    <div id="spotWorkspace"></div>
+  </section>
+
+  <section id="tab-essay" class="tab-panel">
+    <div class="card" style="margin-bottom:16px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between;">
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button id="btnSubEssay" class="btn btn-primary">✍️ Tự luận & Case Lâm sàng</button>
+        <button id="btnSubFlash" class="btn">🗂 Flashcards Thuật ngữ</button>
+      </div>
+      <div id="sub6FilterWrap"></div>
+    </div>
+    <div id="sub6Workspace"></div>
+  </section>
+</main>
+
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+  <img id="lightboxImg" src="" alt="" />
+  <div id="lightboxCap" class="lightbox-cap"></div>
+  <div style="color:#94a3b8; font-size:12px; margin-top:8px;">Nhấn bất kỳ đâu để đóng</div>
+</div>
+
+<script src="./data/book_meta.js"></script>
+<script src="./data/book_content.js"></script>
+<script src="./data/glossary_data.js"></script>
+<script src="./data/slides_data.js"></script>
+<script src="./data/mcq_data.js"></script>
+<script src="./data/image_quiz_data.js"></script>
+<script src="./data/essay_data.js"></script>
+
+<script>
+(function() {
+  const META = window.BOOK_META || {};
+  const CHAPTERS = window.BOOK_CHAPTERS || [];
+  const GLOSSARY = window.GLOSSARY_DATA || [];
+  const SLIDES = window.SLIDES_DATA || [];
+  const MCQS = window.MCQ_DATA || [];
+  const SPOTS = window.IMAGE_QUIZ_DATA || [];
+  const ESSAYS = window.ESSAY_DATA || [];
+  const LETTERS = ["A", "B", "C", "D"];
+  function imgSrc(f) {
+    return (window.EMBEDDED_IMAGES && window.EMBEDDED_IMAGES[f]) ? window.EMBEDDED_IMAGES[f] : ("images/" + f);
+  }
+
+  const CHAP_MAP = {};
+  let totalImages = 0;
+  CHAPTERS.forEach(c => {
+    const cid = String(c.id);
+    CHAP_MAP[cid] = c;
+    c.sections.forEach(s => s.blocks.forEach(b => { if (b.type === "image") totalImages++; }));
+  });
+
+  function chapLabel(id) {
+    const key = String(id);
+    if (CHAP_MAP[key]) return CHAP_MAP[key].label;
+    return key === "0" ? "Tổng quan" : ("Bài " + key);
+  }
+  function chapShort(id) {
+    const key = String(id);
+    if (CHAP_MAP[key]) return CHAP_MAP[key].shortLabel;
+    return key === "0" ? "Bìa" : ("B." + key);
+  }
+
+  // Apply metadata to UI
+  if (META.appTitle) document.title = META.appTitle;
+  document.getElementById("brandBadge").textContent = META.badge || "STUDY APP";
+  document.getElementById("brandTitle").textContent = META.appTitle || "Hệ Thống Tự Học";
+  document.getElementById("tabLblBook").textContent = `📖 Sách (${CHAPTERS.length} Bài)`;
+  document.getElementById("tabLblSlides").textContent = `🎞 Slide (${SLIDES.length})`;
+  document.getElementById("tabLblMcq").textContent = `📝 Trắc Nghiệm (${MCQS.length})`;
+  document.getElementById("tabLblSpot").textContent = `🖼 Spot Test (${SPOTS.length}) & Atlas (${totalImages})`;
+  document.getElementById("tabLblEssay").textContent = `✍️ Tự Luận (${ESSAYS.length}) & Flashcards (${GLOSSARY.length})`;
+  document.getElementById("btnModeSpot").textContent = `🔬 Spot Test OSCE (${SPOTS.length} Ca)`;
+  document.getElementById("btnModeGallery").textContent = `🖼 Thư viện Atlas (${totalImages} Hình)`;
+  document.getElementById("btnSubEssay").textContent = `✍️ Tự luận & Case (${ESSAYS.length})`;
+  document.getElementById("btnSubFlash").textContent = `🗂 Flashcards Thuật ngữ (${GLOSSARY.length})`;
+  document.getElementById("dashChapHeading").textContent = `📚 Tiến độ chi tiết theo ${META.unitLabelPlural || (CHAPTERS.length + " Chương / Bài")}`;
+
+  if (META.disclaimerBanner) {
+    document.getElementById("disclaimerWrap").innerHTML = `<div class="book-callout" style="margin-top:0; margin-bottom:16px;">${String(META.disclaimerBanner)}</div>`;
+  }
+
+  const firstChapId = CHAPTERS.length ? String(CHAPTERS[0].id) : "1";
+  const STORE_KEY = META.storageKey || "study_app_progress_v1";
+  const defaultState = () => ({
+    dark: false,
+    readChapters: {},
+    mcqAnswers: {},
+    mcqFlagged: {},
+    spotAnswers: {},
+    essayScores: {},
+    flashKnown: {},
+    lastChapter: firstChapId
+  });
+
+  let state = defaultState();
+  try {
+    const saved = localStorage.getItem(STORE_KEY);
+    if (saved) state = Object.assign(defaultState(), JSON.parse(saved));
+  } catch (e) {}
+
+  function saveState() {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {}
+  }
+
+  function applyTheme() {
+    document.documentElement.classList.toggle("dark", !!state.dark);
+    document.getElementById("btnTheme").textContent = state.dark ? "☀️ Sáng" : "🌙 Tối";
+  }
+  applyTheme();
+  document.getElementById("btnTheme").onclick = () => {
+    state.dark = !state.dark;
+    saveState();
+    applyTheme();
+  };
+
+  document.getElementById("btnExport").onclick = () => {
+    const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = META.exportFilename || "tien_do_hoc_tap.json";
+    a.click();
+  };
+  document.getElementById("fileImport").onchange = (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        state = Object.assign(defaultState(), JSON.parse(reader.result));
+        saveState();
+        applyTheme();
+        renderAll();
+        alert("Đã nhập tiến độ học thành công!");
+      } catch (err) { alert("File JSON không hợp lệ."); }
+    };
+    reader.readAsText(file);
+  };
+  document.getElementById("btnReset").onclick = () => {
+    if (confirm("Bạn có chắc muốn xóa toàn bộ tiến độ làm bài và đọc sách?")) {
+      state = defaultState();
+      saveState();
+      applyTheme();
+      renderAll();
+    }
+  };
+
+  window.openLightbox = (src, cap) => {
+    document.getElementById("lightboxImg").src = src;
+    document.getElementById("lightboxCap").textContent = cap || "";
+    document.getElementById("lightbox").classList.add("open");
+  };
+  window.closeLightbox = () => {
+    document.getElementById("lightbox").classList.remove("open");
+  };
+
+  function switchTab(tabId) {
+    document.querySelectorAll(".nav-tab").forEach(b => b.classList.toggle("active", b.dataset.tab === tabId));
+    document.querySelectorAll(".tab-panel").forEach(p => p.classList.toggle("active", p.id === "tab-" + tabId));
+    if (tabId === "dashboard") renderDashboard();
+  }
+  document.querySelectorAll(".nav-tab").forEach(b => {
+    b.onclick = () => switchTab(b.dataset.tab);
+  });
+
+  function esc(str) {
+    return String(str || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  }
+
+  // Global Search (Ctrl+K)
+  const searchInput = document.getElementById("globalSearch");
+  const searchBox = document.getElementById("searchResults");
+  document.addEventListener("keydown", (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+      e.preventDefault();
+      searchInput.focus();
+    }
+    if (e.key === "Escape") searchBox.classList.remove("open");
+  });
+  searchInput.oninput = () => {
+    const q = searchInput.value.trim().toLowerCase();
+    if (q.length < 2) { searchBox.classList.remove("open"); return; }
+    const hits = [];
+    for (const c of CHAPTERS) {
+      const cid = String(c.id);
+      for (const s of c.sections) {
+        const secHead = [s.code, s.title].filter(Boolean).join(" ");
+        if (secHead.toLowerCase().includes(q)) {
+          hits.push({ type: c.label, title: secHead, snip: c.title, action: () => { switchTab("book"); openChapter(cid, s.id); } });
+        } else {
+          for (const blk of s.blocks) {
+            if (blk.text && blk.text.toLowerCase().includes(q)) {
+              const i = blk.text.toLowerCase().indexOf(q);
+              const snip = blk.text.slice(Math.max(0, i - 30), i + 70);
+              hits.push({ type: c.shortLabel, title: secHead, snip: "..." + snip + "...", action: () => { switchTab("book"); openChapter(cid, s.id); } });
+              break;
+            }
+          }
+        }
+        if (hits.length >= 12) break;
+      }
+      if (hits.length >= 12) break;
+    }
+    for (const g of GLOSSARY) {
+      if (g.en.toLowerCase().includes(q) || g.vi.toLowerCase().includes(q)) {
+        hits.push({ type: "Thuật ngữ", title: g.en, snip: g.vi, action: () => { switchTab("essay"); openFlashcards(g.en); } });
+      }
+      if (hits.length >= 20) break;
+    }
+    searchBox.innerHTML = hits.length
+      ? hits.map((h, i) => `<div class="search-item" data-idx="${i}"><div class="search-item-type">${esc(h.type)}</div><div class="search-item-title">${esc(h.title)}</div><div class="search-item-snip">${esc(h.snip)}</div></div>`).join("")
+      : `<div class="search-item"><div class="search-item-snip">Không tìm thấy kết quả cho "${esc(q)}"</div></div>`;
+    searchBox.classList.add("open");
+    searchBox.querySelectorAll(".search-item[data-idx]").forEach(el => {
+      el.onclick = () => {
+        hits[Number(el.dataset.idx)].action();
+        searchBox.classList.remove("open");
+      };
+    });
+  };
+
+  // TAB 1: DASHBOARD
+  const QUICK_TOPICS = META.quickTopics || [];
+
+  function renderDashboard() {
+    const readCount = CHAPTERS.filter(c => !!state.readChapters[String(c.id)]).length;
+    const mcqDone = Object.keys(state.mcqAnswers).length;
+    const mcqCorrect = MCQS.filter(q => state.mcqAnswers[q.id] === q.correctIndex).length;
+    const spotDone = Object.keys(state.spotAnswers).length;
+    const spotCorrect = SPOTS.filter(q => state.spotAnswers[q.id] === q.correctIndex).length;
+    const fcKnown = Object.values(state.flashKnown).filter(v => v === "known").length;
+
+    document.getElementById("dashStats").innerHTML = `
+      <div class="card">
+        <div class="stat-val">${readCount} / ${CHAPTERS.length}</div>
+        <div class="stat-lbl">Chương / bài đã hoàn thành</div>
+        <div class="progress-bar"><div class="progress-fill" style="width:${(readCount/Math.max(1,CHAPTERS.length))*100}%"></div></div>
+      </div>
+      <div class="card">
+        <div class="stat-val">${mcqCorrect} / ${MCQS.length}</div>
+        <div class="stat-lbl">MCQ trả lời đúng (${mcqDone} đã làm)</div>
+        <div class="progress-bar"><div class="progress-fill" style="width:${(mcqCorrect/Math.max(1,MCQS.length))*100}%"></div></div>
+      </div>
+      <div class="card">
+        <div class="stat-val">${spotCorrect} / ${SPOTS.length}</div>
+        <div class="stat-lbl">Spot Test hình ảnh đúng (${spotDone} đã làm)</div>
+        <div class="progress-bar"><div class="progress-fill" style="width:${(spotCorrect/Math.max(1,SPOTS.length))*100}%"></div></div>
+      </div>
+      <div class="card">
+        <div class="stat-val">${fcKnown} / ${GLOSSARY.length}</div>
+        <div class="stat-lbl">Thuật ngữ Anh–Việt đã thuộc</div>
+        <div class="progress-bar"><div class="progress-fill" style="width:${(fcKnown/Math.max(1,GLOSSARY.length))*100}%"></div></div>
+      </div>
+    `;
+
+    if (QUICK_TOPICS.length) {
+      document.getElementById("quickTopicsCard").style.display = "block";
+      document.getElementById("quickTopics").innerHTML = QUICK_TOPICS.map(t =>
+        `<button class="chip chip-btn" onclick="jumpToChapter('${esc(String(t.ch))}')">${esc(t.label)}</button>`
+      ).join("");
+    } else {
+      document.getElementById("quickTopicsCard").style.display = "none";
+    }
+
+    document.getElementById("chapProgressGrid").innerHTML = CHAPTERS.map(c => {
+      const cid = String(c.id);
+      const chMcq = MCQS.filter(q => String(q.chapter) === cid);
+      const chOk = chMcq.filter(q => state.mcqAnswers[q.id] === q.correctIndex).length;
+      const isRead = !!state.readChapters[cid];
+      return `
+        <div class="card" style="padding:14px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+            <span class="chip">${esc(c.label)}</span>
+            <span style="font-size:12px; color:${isRead ? "var(--success-text)" : "var(--text-muted)"}; font-weight:600;">
+              ${isRead ? "✅ Đã đọc" : "Chưa xong"}
+            </span>
+          </div>
+          <div style="font-weight:700; margin:8px 0 4px; font-size:14.5px;">${esc(c.title)}</div>
+          <div style="font-size:12.5px; color:var(--text-muted); margin-bottom:10px;">MCQ đúng: ${chOk}/${chMcq.length}</div>
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
+            <button class="btn btn-sm" onclick="jumpToChapter('${esc(cid)}')">📖 Đọc</button>
+            <button class="btn btn-sm" onclick="jumpToMcq('${esc(cid)}')">📝 Trắc nghiệm</button>
+            <button class="btn btn-sm" onclick="jumpToSlides('${esc(cid)}')">🎞 Slide</button>
+          </div>
+        </div>
+      `;
+    }).join("");
+  }
+
+  window.jumpToChapter = (id) => { switchTab("book"); openChapter(String(id)); };
+  window.jumpToMcq = (id) => {
+    switchTab("mcq");
+    document.getElementById("mcqChapFilter").value = String(id);
+    startMcqPractice();
+  };
+  window.jumpToSlides = (id) => {
+    switchTab("slides");
+    document.getElementById("slideChapFilter").value = String(id);
+    filterSlides();
+  };
+
+  // TAB 2: BOOK READER
+  let currentChap = String(state.lastChapter || firstChapId);
+  function openChapter(chapId, scrollToId) {
+    if (!CHAPTERS.length) return;
+    const cid = CHAP_MAP[String(chapId)] ? String(chapId) : firstChapId;
+    currentChap = cid;
+    state.lastChapter = cid;
+    saveState();
+
+    document.getElementById("bookSidebar").innerHTML = CHAPTERS.map(c => {
+      const idStr = String(c.id);
+      const active = idStr === cid;
+      const done = state.readChapters[idStr] ? "✅" : "";
+      const secs = active ? `<div class="sec-list">${c.sections.map(s => `<a class="sec-link" href="#${esc(s.id)}">${esc([s.code, s.title].filter(Boolean).join(" "))}</a>`).join("")}</div>` : "";
+      return `
+        <button class="chap-btn ${active ? "active" : ""}" onclick="window._openChap('${esc(idStr)}')">
+          <span>${esc(c.shortLabel)}. ${esc(c.title.split("(")[0].trim())}</span>
+          <span>${done}</span>
+        </button>
+        ${secs}
+      `;
+    }).join("");
+
+    const chapIdx = CHAPTERS.findIndex(c => String(c.id) === cid);
+    const chap = CHAPTERS[chapIdx >= 0 ? chapIdx : 0];
+    const isRead = !!state.readChapters[String(chap.id)];
+    const chMcqCount = MCQS.filter(q => String(q.chapter) === String(chap.id)).length;
+    const prevChap = chapIdx > 0 ? CHAPTERS[chapIdx - 1] : null;
+    const nextChap = chapIdx < CHAPTERS.length - 1 ? CHAPTERS[chapIdx + 1] : null;
+
+    let html = `
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">
+        <span class="chip">${esc(chap.label.toUpperCase())} (${chapIdx + 1} / ${CHAPTERS.length})</span>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn btn-sm ${isRead ? "btn-primary" : ""}" onclick="window._toggleRead('${esc(String(chap.id))}')">
+            ${isRead ? "✅ Đã hoàn thành bài" : "☐ Đánh dấu đã đọc xong"}
+          </button>
+          ${chMcqCount ? `<button class="btn btn-sm" onclick="jumpToMcq('${esc(String(chap.id))}')">📝 Luyện ${chMcqCount} câu MCQ bài này</button>` : ""}
+        </div>
+      </div>
+      <h2>${esc(chap.label.toUpperCase())}. ${esc(chap.title)}</h2>
+      ${chap.meta ? `<p style="color:var(--text-muted); font-style:italic;">${esc(chap.meta)}</p>` : ""}
+    `;
+
+    for (const s of chap.sections) {
+      const secTitle = [s.code, s.title].filter(Boolean).join(" ");
+      html += `<h3 id="${esc(s.id)}">${esc(secTitle)}</h3>`;
+      for (const b of s.blocks) {
+        if (b.type === "paragraph") {
+          html += `<p>${esc(b.text)}</p>`;
+        } else if (b.type === "subheading") {
+          html += `<h4>${esc(b.text)}</h4>`;
+        } else if (b.type === "bullet") {
+          html += `<div class="book-bullet ${b.level === 2 ? "lvl2" : ""}">${esc(b.text)}</div>`;
+        } else if (b.type === "callout") {
+          html += `<div class="book-callout">${esc(b.text)}</div>`;
+        } else if (b.type === "image") {
+          const cap = [b.caption, b.source].filter(Boolean).join(" — ");
+          html += `
+            <figure class="book-figure">
+              <img src="${imgSrc(b.file)}" alt="${esc(b.figureCode)}" onclick="openLightbox(this.src, '${esc(cap).replace(/'/g,"\\'")}')">
+              <figcaption>${esc(b.caption)}${b.source ? `<br><small>${esc(b.source)}</small>` : ""}</figcaption>
+            </figure>
+          `;
+        } else if (b.type === "table") {
+          html += `<div class="table-wrap">`;
+          if (b.title) html += `<div style="font-weight:700; margin-bottom:6px; color:var(--primary);">${esc(b.title)}</div>`;
+          html += `<table class="book-tbl">`;
+          for (const row of b.rows) {
+            html += `<tr>`;
+            for (const cell of row) {
+              html += `<td colspan="${cell.colspan || 1}">${esc(cell.text).replace(/\n/g,"<br>")}</td>`;
+            }
+            html += `</tr>`;
+          }
+          html += `</table>`;
+          if (b.source) html += `<div style="font-size:12px; color:var(--text-muted); margin-top:4px;">${esc(b.source)}</div>`;
+          html += `</div>`;
+        }
+      }
+    }
+
+    html += `
+      <div style="display:flex; justify-content:space-between; margin-top:28px; padding-top:16px; border-top:1px solid var(--border);">
+        ${prevChap ? `<button class="btn" onclick="window._openChap('${esc(String(prevChap.id))}')">← ${esc(prevChap.label)}</button>` : `<span></span>`}
+        ${nextChap ? `<button class="btn btn-primary" onclick="window._openChap('${esc(String(nextChap.id))}')">${esc(nextChap.label)} →</button>` : `<span></span>`}
+      </div>
+    `;
+    document.getElementById("bookMain").innerHTML = html;
+    if (scrollToId) {
+      setTimeout(() => {
+        const el = document.getElementById(scrollToId);
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 60);
+    } else {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  }
+  window._openChap = (id) => openChapter(id);
+  window._toggleRead = (id) => {
+    state.readChapters[id] = !state.readChapters[id];
+    saveState();
+    openChapter(id);
+  };
+
+  // TAB 3: SLIDE DECK
+  let filteredSlides = SLIDES.slice();
+  let slideIdx = 0;
+
+  function initSlideControls() {
+    const sel = document.getElementById("slideChapFilter");
+    sel.innerHTML = `<option value="all">Tất cả Slide (${SLIDES.length})</option>` +
+      CHAPTERS.map(c => `<option value="${esc(String(c.id))}">${esc(c.label)}: ${esc(c.title.split("(")[0].trim())}</option>`).join("");
+    sel.onchange = filterSlides;
+    document.getElementById("btnPrevSlide").onclick = () => { if (slideIdx > 0) { slideIdx--; renderSlide(); } };
+    document.getElementById("btnNextSlide").onclick = () => { if (slideIdx < filteredSlides.length - 1) { slideIdx++; renderSlide(); } };
+    document.getElementById("btnToggleNotes").onclick = () => {
+      const box = document.getElementById("slideNotesBox");
+      box.style.display = box.style.display === "none" ? "block" : "none";
+    };
+    document.getElementById("btnFullscreenSlide").onclick = () => {
+      const el = document.getElementById("slideStageWrap");
+      if (el.requestFullscreen) el.requestFullscreen();
+    };
+    document.addEventListener("keydown", (e) => {
+      if (!document.getElementById("tab-slides").classList.contains("active")) return;
+      if (e.key === "ArrowLeft" && slideIdx > 0) { slideIdx--; renderSlide(); }
+      if (e.key === "ArrowRight" && slideIdx < filteredSlides.length - 1) { slideIdx++; renderSlide(); }
+    });
+  }
+  function filterSlides() {
+    const v = document.getElementById("slideChapFilter").value;
+    filteredSlides = v === "all" ? SLIDES.slice() : SLIDES.filter(s => String(s.chapter) === v);
+    slideIdx = 0;
+    renderSlide();
+  }
+  function renderSlide() {
+    if (!filteredSlides.length) {
+      document.getElementById("slideStageWrap").innerHTML = `<div class="card">Không có slide cho mục này.</div>`;
+      return;
+    }
+    const s = filteredSlides[slideIdx];
+    const chStr = String(s.chapter);
+    document.getElementById("slideCounter").textContent = `Slide ${slideIdx + 1} / ${filteredSlides.length}`;
+    document.getElementById("slideNotesText").textContent = s.speakerNotes || "Không có ghi chú.";
+
+    const isDark = s.layout === "title" || s.layout === "chapter_divider";
+    const imgHtml = s.imageFile ? `
+      <div class="slide-img-box">
+        <img src="${imgSrc(s.imageFile)}" onclick="openLightbox(this.src, '${esc(s.imageCaption).replace(/'/g,"\\'")}')" />
+        <div style="font-size:12px; color:${isDark ? "#cbd5e1" : "var(--text-muted)"}; margin-top:6px; font-style:italic;">${esc(s.imageCaption)}</div>
+      </div>` : "";
+    let tblHtml = "";
+    if (s.table && s.table.headers && s.table.rows) {
+      tblHtml = `<div class="table-wrap" style="flex:1;"><table class="book-tbl"><tr>${s.table.headers.map(h => `<th>${esc(h)}</th>`).join("")}</tr>${s.table.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</table></div>`;
+    }
+
+    document.getElementById("slideStageWrap").innerHTML = `
+      <div class="slide-stage ${isDark ? "dark-slide" : ""}">
+        <div class="slide-hdr">
+          <h2>${chStr !== "0" ? `[${esc(chapShort(chStr))}] ` : ""}${esc(s.title)}</h2>
+          ${s.subtitle ? `<p>${esc(s.subtitle)}</p>` : ""}
+        </div>
+        <div class="slide-body">
+          ${s.bullets && s.bullets.length ? `<ul class="slide-bullets">${s.bullets.map(b => `<li>${esc(b)}</li>`).join("")}</ul>` : ""}
+          ${tblHtml}
+          ${imgHtml}
+        </div>
+        ${s.pearl ? `<div class="slide-pearl">💡 GHI NHỚ LÂM SÀNG: ${esc(s.pearl)}</div>` : ""}
+      </div>
+    `;
+  }
+
+  // TAB 4: MCQ ENGINE
+  let mcqMode = "practice";
+  let mcqList = MCQS.slice();
+  let mcqExamAnswers = {};
+  let mcqTimer = null;
+  let mcqSecondsLeft = 0;
+
+  function initMcqControls() {
+    const sel = document.getElementById("mcqChapFilter");
+    sel.innerHTML = `<option value="all">Tất cả ${CHAPTERS.length} bài (${MCQS.length} câu)</option>` +
+      CHAPTERS.map(c => {
+        const cnt = MCQS.filter(q => String(q.chapter) === String(c.id)).length;
+        return `<option value="${esc(String(c.id))}">${esc(c.label)}: ${esc(c.title.split("(")[0].trim())} (${cnt} câu)</option>`;
+      }).join("");
+    sel.onchange = startMcqPractice;
+    document.getElementById("mcqStatusFilter").onchange = startMcqPractice;
+    document.getElementById("btnMcqPractice").onclick = startMcqPractice;
+    document.getElementById("btnMcqExam20").onclick = () => startMcqExam(20);
+    document.getElementById("btnMcqExam40").onclick = () => startMcqExam(40);
+  }
+
+  function startMcqPractice() {
+    clearInterval(mcqTimer);
+    document.getElementById("mcqTimerBox").style.display = "none";
+    mcqMode = "practice";
+    const ch = document.getElementById("mcqChapFilter").value;
+    const st = document.getElementById("mcqStatusFilter").value;
+    mcqList = MCQS.filter(q => {
+      if (ch !== "all" && String(q.chapter) !== ch) return false;
+      const ans = state.mcqAnswers[q.id];
+      if (st === "wrong") return ans !== undefined && ans !== q.correctIndex;
+      if (st === "flagged") return !!state.mcqFlagged[q.id];
+      if (st === "unanswered") return ans === undefined;
+      return true;
+    });
+    renderMcqList();
+  }
+
+  function startMcqExam(count) {
+    clearInterval(mcqTimer);
+    mcqMode = "exam";
+    mcqExamAnswers = {};
+    const actualCount = Math.min(count, MCQS.length);
+    const shuffled = MCQS.slice().sort(() => Math.random() - 0.5);
+    mcqList = shuffled.slice(0, actualCount);
+    mcqSecondsLeft = actualCount * 60;
+    const tBox = document.getElementById("mcqTimerBox");
+    tBox.style.display = "block";
+    const updateTimer = () => {
+      const m = Math.floor(mcqSecondsLeft / 60);
+      const s = mcqSecondsLeft % 60;
+      tBox.textContent = `⏱ Còn lại: ${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;
+      if (mcqSecondsLeft <= 0) {
+        clearInterval(mcqTimer);
+        submitMcqExam();
+      }
+      mcqSecondsLeft--;
+    };
+    updateTimer();
+    mcqTimer = setInterval(updateTimer, 1000);
+    renderMcqList();
+  }
+
+  function renderMcqList() {
+    const wrap = document.getElementById("mcqWorkspace");
+    if (!mcqList.length) {
+      wrap.innerHTML = `<div class="card"><p>Không có câu hỏi nào khớp bộ lọc hiện tại.</p></div>`;
+      return;
+    }
+    let html = "";
+    if (mcqMode === "exam") {
+      html += `<div class="card" style="margin-bottom:14px; display:flex; justify-content:space-between; align-items:center;">
+        <strong>Đề thi thử ngẫu nhiên ${mcqList.length} câu</strong>
+        <button class="btn btn-primary" onclick="window._submitExam()">Nộp bài & Chấm điểm</button>
+      </div>`;
+    }
+    html += mcqList.map((q, idx) => {
+      const userAns = mcqMode === "exam" ? mcqExamAnswers[q.id] : state.mcqAnswers[q.id];
+      const answered = userAns !== undefined;
+      const flagged = !!state.mcqFlagged[q.id];
+      return `
+        <div class="card" style="margin-bottom:14px;" id="card-${q.id}">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;">
+            <div>
+              <span class="chip">Câu ${idx + 1} • ${esc(chapShort(q.chapter))}</span>
+              <span style="font-size:12px; color:var(--text-muted); margin-left:6px;">${esc(q.difficulty)}</span>
+            </div>
+            <button class="btn btn-sm" onclick="window._toggleFlag('${q.id}')">${flagged ? "⭐ Đã gắn sao" : "☆ Gắn sao"}</button>
+          </div>
+          <div style="font-weight:700; margin-bottom:12px; font-size:15.5px;">${esc(q.question)}</div>
+          <div>
+            ${q.options.map((opt, oi) => {
+              let cls = "opt-btn";
+              if (mcqMode === "exam") {
+                if (userAns === oi) cls += " selected";
+              } else if (answered) {
+                if (oi === q.correctIndex) cls += " correct";
+                else if (oi === userAns) cls += " wrong";
+              }
+              return `<button class="${cls}" onclick="window._pickMcq('${q.id}', ${oi})">
+                <span class="opt-letter">${LETTERS[oi]}</span>
+                <span>${esc(opt)}</span>
+              </button>`;
+            }).join("")}
+          </div>
+          ${(mcqMode === "practice" && answered) ? `
+            <div class="explain-box">
+              <strong>Đáp án đúng: ${LETTERS[q.correctIndex]}</strong> (Mục ${esc(q.sectionRef)} [${esc(q.pageRef)}])<br>
+              ${esc(q.explanation)}
+            </div>
+          ` : ""}
+        </div>
+      `;
+    }).join("");
+    wrap.innerHTML = html;
+  }
+
+  window._pickMcq = (id, oi) => {
+    if (mcqMode === "exam") {
+      mcqExamAnswers[id] = oi;
+      renderMcqList();
+    } else {
+      state.mcqAnswers[id] = oi;
+      saveState();
+      renderMcqList();
+    }
+  };
+  window._toggleFlag = (id) => {
+    state.mcqFlagged[id] = !state.mcqFlagged[id];
+    saveState();
+    renderMcqList();
+  };
+  function submitMcqExam() {
+    clearInterval(mcqTimer);
+    document.getElementById("mcqTimerBox").style.display = "none";
+    let ok = 0;
+    mcqList.forEach(q => {
+      if (mcqExamAnswers[q.id] !== undefined) state.mcqAnswers[q.id] = mcqExamAnswers[q.id];
+      if (mcqExamAnswers[q.id] === q.correctIndex) ok++;
+    });
+    saveState();
+    mcqMode = "practice";
+    const pct = Math.round((ok / Math.max(1, mcqList.length)) * 100);
+    const summary = `
+      <div class="card" style="margin-bottom:16px; border-color:var(--primary);">
+        <h3 style="margin-top:0; color:var(--primary);">Kết quả thi thử: ${ok} / ${mcqList.length} câu đúng (${pct}%)</h3>
+        <p>Tất cả đáp án và giải thích chi tiết đã được mở khóa bên dưới để bạn xem lại.</p>
+      </div>
+    `;
+    renderMcqList();
+    document.getElementById("mcqWorkspace").insertAdjacentHTML("afterbegin", summary);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+  window._submitExam = submitMcqExam;
+
+  // TAB 5: SPOT TEST & ATLAS GALLERY
+  let spotMode = "spot";
+  let blindGallery = false;
+  let spotIdx = 0;
+
+  function initSpotControls() {
+    const sel = document.getElementById("spotChapFilter");
+    sel.innerHTML = `<option value="all">Tất cả bài</option>` +
+      CHAPTERS.map(c => `<option value="${esc(String(c.id))}">${esc(c.label)}: ${esc(c.title.split("(")[0].trim())}</option>`).join("");
+    sel.onchange = () => { spotIdx = 0; renderSpot(); };
+    document.getElementById("btnModeSpot").onclick = () => {
+      spotMode = "spot";
+      document.getElementById("btnModeSpot").classList.add("btn-primary");
+      document.getElementById("btnModeGallery").classList.remove("btn-primary");
+      renderSpot();
+    };
+    document.getElementById("btnModeGallery").onclick = () => {
+      spotMode = "gallery";
+      document.getElementById("btnModeGallery").classList.add("btn-primary");
+      document.getElementById("btnModeSpot").classList.remove("btn-primary");
+      renderSpot();
+    };
+  }
+
+  function renderSpot() {
+    const ch = document.getElementById("spotChapFilter").value;
+    const wrap = document.getElementById("spotWorkspace");
+    const extra = document.getElementById("spotExtraControls");
+
+    if (spotMode === "gallery") {
+      extra.innerHTML = `<button class="btn ${blindGallery ? "btn-primary" : ""}" onclick="window._toggleBlind()">${blindGallery ? "🙈 Đang che chú thích" : "👁 Chế độ tự kiểm (Che chú thích)"}</button>`;
+      const imgs = [];
+      CHAPTERS.forEach(c => {
+        const cid = String(c.id);
+        if (ch !== "all" && cid !== ch) return;
+        c.sections.forEach(s => s.blocks.forEach(b => {
+          if (b.type === "image") imgs.push({ ...b, chapter: cid });
+        }));
+      });
+      if (!imgs.length) { wrap.innerHTML = `<div class="card">Bài này không có hình minh họa.</div>`; return; }
+      wrap.innerHTML = `<div class="grid-3">${imgs.map(im => `
+        <div class="card" style="padding:14px;">
+          <span class="chip">${esc(chapLabel(im.chapter))} • ${esc(im.figureCode)}</span>
+          <div style="text-align:center; margin:10px 0;">
+            <img src="${imgSrc(im.file)}" style="max-width:100%; max-height:220px; border-radius:8px; cursor:zoom-in;" onclick="openLightbox(this.src, '${blindGallery ? "Đang bật chế độ che chú thích" : esc(im.caption).replace(/'/g,"\\'")}')">
+          </div>
+          <div style="font-size:13px; color:var(--text-muted);">
+            ${blindGallery ? `<button class="btn btn-sm" onclick="this.outerHTML='${esc(im.caption).replace(/'/g,"\\'")}'">Hiện chú thích</button>` : esc(im.caption)}
+          </div>
+        </div>
+      `).join("")}</div>`;
+      return;
+    }
+
+    extra.innerHTML = "";
+    const list = ch === "all" ? SPOTS : SPOTS.filter(s => String(s.chapter) === ch);
+    if (!list.length) { wrap.innerHTML = `<div class="card">Bài này không có ca Spot Test hình ảnh.</div>`; return; }
+    if (spotIdx >= list.length) spotIdx = 0;
+    const q = list[spotIdx];
+    const userAns = state.spotAnswers[q.id];
+    const answered = userAns !== undefined;
+
+    wrap.innerHTML = `
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
+          <span class="chip">Ca #${spotIdx + 1} / ${list.length} • ${esc(chapLabel(q.chapter))}</span>
+          <div style="display:flex; gap:8px;">
+            <button class="btn btn-sm" onclick="window._stepSpot(-1, ${list.length})">← Ca trước</button>
+            <button class="btn btn-sm btn-primary" onclick="window._stepSpot(1, ${list.length})">Ca tiếp →</button>
+          </div>
+        </div>
+        <div class="grid-2" style="align-items:start;">
+          <div style="text-align:center; background:var(--surface-alt); padding:16px; border-radius:12px; border:1px solid var(--border);">
+            <img src="${imgSrc(q.imageFile)}" style="max-width:100%; max-height:360px; border-radius:8px; cursor:zoom-in;" onclick="openLightbox(this.src, 'Ca #${spotIdx+1} – Bấm vào đáp án để xem giải thích')" />
+            <div style="font-size:12.5px; color:var(--text-muted); margin-top:8px;">Bấm vào ảnh để phóng to (Kính lúp)</div>
+            <div style="margin-top:10px;">
+              <button class="btn btn-sm" onclick="document.getElementById('spotClue').style.display='block'">💡 Xem gợi ý hình thái</button>
+              <div id="spotClue" style="display:none; margin-top:8px; font-size:13px; color:var(--amber-text); background:var(--amber-bg); padding:8px 12px; border-radius:8px; text-align:left;">
+                ${esc(q.morphologicalClues)}
+              </div>
+            </div>
+          </div>
+          <div>
+            <p style="color:var(--text-muted); margin-top:0;"><em>${esc(q.clinicalStem)}</em></p>
+            <h3 style="margin:6px 0 14px;">${esc(q.question)}</h3>
+            ${q.options.map((opt, oi) => {
+              let cls = "opt-btn";
+              if (answered) {
+                if (oi === q.correctIndex) cls += " correct";
+                else if (oi === userAns) cls += " wrong";
+              }
+              return `<button class="${cls}" onclick="window._pickSpot('${q.id}', ${oi})">
+                <span class="opt-letter">${LETTERS[oi]}</span>
+                <span>${esc(opt)}</span>
+              </button>`;
+            }).join("")}
+            ${answered ? `
+              <div class="explain-box">
+                <strong>Đáp án đúng: ${LETTERS[q.correctIndex]}</strong> (${esc(q.originalFigureCode)}, [${esc(q.pageRef)}])<br>
+                ${esc(q.explanation)}
+                ${q.followUpQuestion ? `<hr style="border:none; border-top:1px solid var(--border); margin:10px 0;"><strong>Câu hỏi mở rộng:</strong> ${esc(q.followUpQuestion)}<br><em>→ ${esc(q.followUpAnswer)}</em>` : ""}
+              </div>
+            ` : ""}
+          </div>
+        </div>
+      </div>
+    `;
+  }
+  window._toggleBlind = () => { blindGallery = !blindGallery; renderSpot(); };
+  window._stepSpot = (d, total) => { spotIdx = (spotIdx + d + total) % total; renderSpot(); };
+  window._pickSpot = (id, oi) => { state.spotAnswers[id] = oi; saveState(); renderSpot(); };
+
+  // TAB 6: ESSAY & FLASHCARDS
+  let sub6Mode = "essay";
+  let flashFilter = "all";
+  let flashIdx = 0;
+  let flashReverse = false;
+
+  function initSub6Controls() {
+    document.getElementById("btnSubEssay").onclick = () => {
+      sub6Mode = "essay";
+      document.getElementById("btnSubEssay").classList.add("btn-primary");
+      document.getElementById("btnSubFlash").classList.remove("btn-primary");
+      renderSub6();
+    };
+    document.getElementById("btnSubFlash").onclick = () => {
+      sub6Mode = "flash";
+      document.getElementById("btnSubFlash").classList.add("btn-primary");
+      document.getElementById("btnSubEssay").classList.remove("btn-primary");
+      renderSub6();
+    };
+    document.addEventListener("keydown", (e) => {
+      if (!document.getElementById("tab-essay").classList.contains("active") || sub6Mode !== "flash") return;
+      if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA") return;
+      if (e.code === "Space") { e.preventDefault(); document.getElementById("fcCard")?.classList.toggle("flipped"); }
+      if (e.key === "1") window._markFlash("review");
+      if (e.key === "2") window._markFlash("known");
+    });
+  }
+
+  function openFlashcards(termEn) {
+    sub6Mode = "flash";
+    document.getElementById("btnSubFlash").classList.add("btn-primary");
+    document.getElementById("btnSubEssay").classList.remove("btn-primary");
+    flashFilter = "all";
+    const i = GLOSSARY.findIndex(g => g.en === termEn);
+    flashIdx = i >= 0 ? i : 0;
+    renderSub6();
+  }
+
+  function renderSub6() {
+    const fWrap = document.getElementById("sub6FilterWrap");
+    const ws = document.getElementById("sub6Workspace");
+
+    if (sub6Mode === "essay") {
+      fWrap.innerHTML = `<select id="essayChapSel" class="btn"><option value="all">Tất cả ${CHAPTERS.length} bài (${ESSAYS.length} câu)</option>${CHAPTERS.map(c => `<option value="${esc(String(c.id))}">${esc(c.label)}</option>`).join("")}</select>`;
+      const sel = document.getElementById("essayChapSel");
+      const drawEssays = () => {
+        const ch = sel.value;
+        const list = ch === "all" ? ESSAYS : ESSAYS.filter(e => String(e.chapter) === ch);
+        ws.innerHTML = list.map((e) => {
+          const saved = state.essayScores[e.id] || { text: "", checked: [] };
+          const score = e.rubricItems.reduce((acc, it, ri) => acc + (saved.checked[ri] ? it.point : 0), 0);
+          return `
+            <div class="card" style="margin-bottom:16px;">
+              <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+                <span class="chip">${esc(chapLabel(e.chapter))} • ${esc(e.type)}</span>
+                <strong style="color:var(--primary);">Tự chấm: ${score.toFixed(1)} / 10.0 điểm</strong>
+              </div>
+              <h3 style="margin:10px 0 6px;">${esc(e.title)} <small style="color:var(--text-muted);">[${esc(e.pageRef)}]</small></h3>
+              <p>${esc(e.prompt)}</p>
+              <textarea rows="4" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border); background:var(--surface-alt); color:var(--text);" placeholder="Ghi nhanh dàn ý hoặc câu trả lời của bạn tại đây..." oninput="window._saveEssayText('${e.id}', this.value)">${esc(saved.text)}</textarea>
+              <div style="margin-top:10px;">
+                <button class="btn btn-sm btn-primary" onclick="const el=document.getElementById('rubric-${e.id}'); el.style.display=el.style.display==='none'?'block':'none'">📋 Đối chiếu Đáp án & Tự chấm Rubric</button>
+              </div>
+              <div id="rubric-${e.id}" style="display:none; margin-top:12px; padding:14px; background:var(--surface-alt); border-radius:10px; border:1px solid var(--border);">
+                <strong style="color:var(--primary);">Tích chọn các ý bạn đã trả lời đúng để tính điểm:</strong>
+                <div style="margin:8px 0 12px;">
+                  ${e.rubricItems.map((it, ri) => `
+                    <label style="display:flex; gap:8px; align-items:flex-start; margin-bottom:6px; cursor:pointer;">
+                      <input type="checkbox" ${saved.checked[ri] ? "checked" : ""} onchange="window._toggleRubric('${e.id}', ${ri}, this.checked)" />
+                      <span><strong>(${it.point.toFixed(1)} đ)</strong> ${esc(it.criteria)}</span>
+                    </label>
+                  `).join("")}
+                </div>
+                <div class="explain-box" style="margin-top:8px;">
+                  <strong>Đáp án chuẩn tham khảo:</strong><br>${esc(e.modelAnswer)}
+                </div>
+              </div>
+            </div>
+          `;
+        }).join("");
+      };
+      sel.onchange = drawEssays;
+      drawEssays();
+      return;
+    }
+
+    const cats = [...new Set(GLOSSARY.map(g => g.category))];
+    fWrap.innerHTML = `
+      <select id="fcCatSel" class="btn">
+        <option value="all">Tất cả chủ đề (${GLOSSARY.length})</option>
+        <option value="review">Chỉ thẻ cần ôn lại</option>
+        ${cats.map(c => `<option value="${esc(c)}" ${flashFilter === c ? "selected" : ""}>${esc(c)}</option>`).join("")}
+      </select>
+      <button class="btn" onclick="window._flipDir()">${flashReverse ? "Đảo: Việt → Anh" : "Chiều: Anh → Việt"}</button>
+    `;
+    document.getElementById("fcCatSel").onchange = (ev) => { flashFilter = ev.target.value; flashIdx = 0; renderSub6(); };
+
+    const deck = GLOSSARY.filter(g => {
+      if (flashFilter === "all") return true;
+      if (flashFilter === "review") return state.flashKnown[g.en] !== "known";
+      return g.category === flashFilter;
+    });
+    if (!deck.length) {
+      ws.innerHTML = `<div class="card">🎉 Bạn đã thuộc hết tất cả thẻ trong nhóm này!</div>`;
+      return;
+    }
+    if (flashIdx >= deck.length) flashIdx = 0;
+    const card = deck[flashIdx];
+    const st = state.flashKnown[card.en] || "new";
+
+    ws.innerHTML = `
+      <div class="card" style="text-align:center;">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span class="chip">${esc(card.category)}</span>
+          <span style="font-size:13px; color:var(--text-muted);">Thẻ ${flashIdx + 1} / ${deck.length} • Trạng thái: <strong>${st === "known" ? "Đã thuộc ✅" : st === "review" ? "Cần ôn 🔄" : "Mới"}</strong></span>
+        </div>
+        <div class="fc-scene" onclick="document.getElementById('fcCard').classList.toggle('flipped')">
+          <div class="fc-card" id="fcCard">
+            <div class="fc-face">
+              <div style="font-size:12px; color:var(--text-muted); margin-bottom:10px;">BẤM HOẶC NHẤN SPACE ĐỂ LẬT THẺ</div>
+              <div style="font-size:26px; font-weight:800; color:var(--primary);">${esc(flashReverse ? card.vi : card.en)}</div>
+            </div>
+            <div class="fc-face fc-back">
+              <div style="font-size:12px; color:var(--primary); margin-bottom:10px;">NGHĨA THUẬT NGỮ</div>
+              <div style="font-size:22px; font-weight:700;">${esc(flashReverse ? card.en : card.vi)}</div>
+            </div>
+          </div>
+        </div>
+        <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
+          <button class="btn" onclick="window._stepFlash(-1, ${deck.length})">← Trước</button>
+          <button class="btn" style="border-color:var(--amber-bd); color:var(--amber-text);" onclick="window._markFlash('review')">🔄 Cần ôn lại (Phím 1)</button>
+          <button class="btn btn-primary" onclick="window._markFlash('known')">✅ Đã thuộc (Phím 2)</button>
+          <button class="btn" onclick="window._stepFlash(1, ${deck.length})">Sau →</button>
+        </div>
+      </div>
+    `;
+  }
+  window._saveEssayText = (id, val) => {
+    if (!state.essayScores[id]) state.essayScores[id] = { text: "", checked: [] };
+    state.essayScores[id].text = val;
+    saveState();
+  };
+  window._toggleRubric = (id, ri, checked) => {
+    if (!state.essayScores[id]) state.essayScores[id] = { text: "", checked: [] };
+    state.essayScores[id].checked[ri] = checked;
+    saveState();
+    renderSub6();
+    const el = document.getElementById("rubric-" + id);
+    if (el) el.style.display = "block";
+  };
+  window._flipDir = () => { flashReverse = !flashReverse; renderSub6(); };
+  window._stepFlash = (d, total) => { flashIdx = (flashIdx + d + total) % total; renderSub6(); };
+  window._markFlash = (status) => {
+    const deck = GLOSSARY.filter(g => flashFilter === "all" ? true : flashFilter === "review" ? state.flashKnown[g.en] !== "known" : g.category === flashFilter);
+    if (!deck.length) return;
+    const card = deck[flashIdx];
+    state.flashKnown[card.en] = status;
+    saveState();
+    flashIdx = (flashIdx + 1) % deck.length;
+    renderSub6();
+  };
+
+  function renderAll() {
+    renderDashboard();
+    openChapter(currentChap);
+    filterSlides();
+    startMcqPractice();
+    renderSpot();
+    renderSub6();
+  }
+
+  initSlideControls();
+  initMcqControls();
+  initSpotControls();
+  initSub6Controls();
+  renderAll();
+})();
+</script>
+</body>
+</html>

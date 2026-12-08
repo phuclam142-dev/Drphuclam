@@ -195,6 +195,40 @@ const DERM_STUDY_BOOKS = [
       '100 câu Spot Test hình ảnh OSCE (1 câu/ca) ẩn chú thích gốc + 200 câu MCQ',
       '101 Slide bài giảng + 20 câu Tự luận Rubric 10đ + 250 Flashcards Anh–Việt'
     ]
+  },
+  {
+    slug: 'tang-sac-to-rigopoulos',
+    group: 'specialized',
+    title: 'Tự học Tăng Sắc Tố Da (Rigopoulos & Katoulis)',
+    shortTitle: 'Tăng Sắc Tố Da',
+    subtitle: 'Hyperpigmentation — Dimitris Rigopoulos & Alexander C. Katoulis (4 Phần · 35 Chương)',
+    badge: 'Sắc tố · Rigopoulos',
+    accent: '#9a3412',
+    stats: '35 chương (4 phần) · 132 slide · 246 MCQ · 60 Spot Test · 37 Tự luận · 148 Flashcards · 136 ảnh gốc',
+    appUrl: '/apps/tu-hoc/tang-sac-to-rigopoulos/index.html?v=1',
+    description: 'Ứng dụng tự học toàn diện 35 chương (4 phần) sách Hyperpigmentation (Rigopoulos & Katoulis): sinh tổng hợp melanin, rám má, tăng sắc tố sau viêm, tăng sắc tố do thuốc, bớt sắc tố, đèn Wood, soi da, mô bệnh học, kính hiển vi đồng tiêu, lưu đồ chẩn đoán và điều trị nội khoa – lột da – laser/IPL.',
+    highlights: [
+      'Đọc trọn bộ 35 chương tiếng Việt chuẩn Da liễu kèm 136 hình ảnh lâm sàng, soi da & mô bệnh học phóng to Lightbox',
+      '246 câu MCQ chuẩn Sau đại học cân bằng 4 đáp án & 60 ca Spot Test OSCE ẩn chú thích gốc',
+      '132 Slide bài giảng 16:9, 37 câu Tự luận/Case Rubric 10 điểm và 148 Flashcards Anh–Việt'
+    ]
+  },
+  {
+    slug: 'giam-sac-to-nicolaidou',
+    group: 'specialized',
+    title: 'Tự học Giảm Sắc Tố Da (Nicolaidou & Dessinioti)',
+    shortTitle: 'Giảm Sắc Tố Da',
+    subtitle: 'Hypopigmentation — Electra Nicolaidou, Clio Dessinioti & Andreas D. Katsambas (25 Chương)',
+    badge: 'Sắc tố · Nicolaidou',
+    accent: '#0284c7',
+    stats: '25 chương · 93 slide · 174 MCQ · 51 Spot Test · 29 Tự luận · 125 Flashcards · 69 ảnh gốc',
+    appUrl: '/apps/tu-hoc/giam-sac-to-nicolaidou/index.html?v=1',
+    description: 'Ứng dụng tự học chuyên sâu 25 chương sách Hypopigmentation (Nicolaidou, Dessinioti & Katsambas): sinh học tế bào hắc tố, tiếp cận giảm sắc tố, bạch biến (nội khoa, ngoại khoa, quang trị liệu & liệu pháp mới), xơ cứng củ, bạch tạng, thể khảm, nhiễm trùng – phong, bớt halo và giảm sắc tố do thuốc/hóa chất.',
+    highlights: [
+      'Đọc đủ 25 chương tiếng Việt chuẩn xác kèm 69 hình ảnh lâm sàng, đèn Wood & sơ đồ tiếp cận phóng to Lightbox',
+      '174 câu MCQ chuẩn Sau đại học cân bằng 4 đáp án & 51 ca Spot Test OSCE ẩn chú thích gốc',
+      '93 Slide bài giảng 16:9, 29 câu Tự luận/Case Rubric 10 điểm và 125 Flashcards Anh–Việt'
+    ]
   }
 ];
 
