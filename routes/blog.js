@@ -246,6 +246,23 @@ const DERM_STUDY_BOOKS = [
       '256 câu MCQ chuẩn Sau đại học cân bằng 4 đáp án & 64 ca Spot Test OSCE ẩn chú thích gốc',
       '147 Slide bài giảng 16:9, 32 câu Tự luận/Case Rubric 10 điểm và 180 Flashcards Anh–Việt'
     ]
+  },
+  {
+    slug: '100-ca-lam-sang-da-lieu',
+    group: 'specialized',
+    title: 'Trắc nghiệm 100 Ca lâm sàng Da liễu (Morris-Jones)',
+    shortTitle: '100 Ca Da liễu',
+    subtitle: '100 Cases in Dermatology — Rachael Morris-Jones, Ann-Marie Powell & Emma Benton (100 Ca · 200 MCQ)',
+    badge: 'Trắc nghiệm Ca lâm sàng · 100 Ca',
+    accent: '#0d7377',
+    stats: '100 ca lâm sàng · 9 nhóm chuyên đề · 200 MCQ kèm 122 ảnh lâm sàng · Luyện tập & Thi thử',
+    appUrl: '/apps/tu-hoc/100-ca-lam-sang-da-lieu/index.html?v=1',
+    description: 'Ứng dụng trắc nghiệm hình ảnh lâm sàng chuyên sâu trọn bộ 100 ca bệnh từ sách 100 Cases in Dermatology (Morris-Jones, Powell & Benton): 200 câu hỏi trắc nghiệm (Chẩn đoán & Xử trí/Cơ chế) đi kèm đầy đủ bệnh sử, thăm khám, bảng cận lâm sàng, 122 ảnh lâm sàng phóng to Lightbox và giải thích chi tiết.',
+    highlights: [
+      'Đủ 100/100 ca lâm sàng Da liễu chia thành 9 nhóm chuyên đề kèm 122 ảnh lâm sàng phóng to Lightbox (ẩn chú thích chống lộ đề)',
+      '200 câu hỏi trắc nghiệm cân bằng 4 đáp án (Chẩn đoán + Xử trí/Cơ chế) với mô tả bệnh sử, thăm khám và bảng cận lâm sàng đầy đủ',
+      '2 chế độ Luyện tập chấm tức thì & Thi thử tính giờ (20/50/100/200 câu), lưu tiến độ tự động và Xuất/Nhập JSON'
+    ]
   }
 ];
 
