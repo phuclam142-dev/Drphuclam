@@ -229,6 +229,23 @@ const DERM_STUDY_BOOKS = [
       '174 câu MCQ chuẩn Sau đại học cân bằng 4 đáp án & 51 ca Spot Test OSCE ẩn chú thích gốc',
       '93 Slide bài giảng 16:9, 29 câu Tự luận/Case Rubric 10 điểm và 125 Flashcards Anh–Việt'
     ]
+  },
+  {
+    slug: 'da-lieu-std-sardana',
+    group: 'specialized',
+    title: 'Tự học Da liễu & Bệnh lây truyền qua đường tình dục (Sardana)',
+    shortTitle: 'Da liễu & STD (Sardana)',
+    subtitle: 'Textbook of Dermatology and Sexually Transmitted Diseases — Kabir Sardana & Pooja Agarwal (2e · 32 Chương)',
+    badge: 'Da liễu & STD · Sardana 2e',
+    accent: '#0f766e',
+    stats: '32 chương (9 phần) · 147 slide · 256 MCQ · 64 Spot Test · 32 Tự luận · 180 Flashcards · 160 ảnh gốc',
+    appUrl: '/apps/tu-hoc/da-lieu-std-sardana/index.html?v=1',
+    description: 'Ứng dụng tự học toàn diện 32 chương (9 phần) Giáo trình Da liễu & Bệnh lây truyền qua đường tình dục (Kabir Sardana & Pooja Agarwal, 2e): cấu trúc da, nhiễm trùng da (vi khuẩn, virus, nấm, lao, phong, ký sinh trùng), bệnh da viêm, bọng nước, sắc tố, u da, bệnh mạch máu, phần phụ, bệnh toàn thân, HIV và STI.',
+    highlights: [
+      'Đọc trọn bộ 32 chương (9 phần) tiếng Việt chuẩn y khoa kèm 160 hình ảnh lâm sàng & sơ đồ phóng to Lightbox',
+      '256 câu MCQ chuẩn Sau đại học cân bằng 4 đáp án & 64 ca Spot Test OSCE ẩn chú thích gốc',
+      '147 Slide bài giảng 16:9, 32 câu Tự luận/Case Rubric 10 điểm và 180 Flashcards Anh–Việt'
+    ]
   }
 ];
 
