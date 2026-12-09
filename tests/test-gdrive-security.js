@@ -113,6 +113,9 @@ async function run() {
     cwd: PROJECT_DIR,
     env: {
       ...process.env,
+      // Never touch production Turso Cloud from tests (empty string blocks .env loading)
+      TURSO_DATABASE_URL: '',
+      TURSO_AUTH_TOKEN: '',
       PORT: String(TEST_PORT),
       DB_PATH: TEMP_DB,
       UPLOAD_DIR: TEMP_UPLOAD_DIR,
