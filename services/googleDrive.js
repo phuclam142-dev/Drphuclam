@@ -159,6 +159,8 @@ async function getAccessToken(cfg) {
   return data.access_token;
 }
 
+const RESUMABLE_THRESHOLD = 5 * 1024 * 1024;
+
 async function uploadFileToDrive(db, { localFilePath, fileName, mimeType }) {
   const cfg = await getDriveConfig(db);
   if (!cfg.clientId || !cfg.clientSecret || !cfg.refreshToken) {
@@ -169,29 +171,58 @@ async function uploadFileToDrive(db, { localFilePath, fileName, mimeType }) {
   const metadata = { name: fileName || path.basename(localFilePath) };
   if (cfg.folderId) metadata.parents = [cfg.folderId];
 
-  const boundary = '-------doctorblogdrive' + Date.now().toString(36);
-  const fileBuffer = fs.readFileSync(localFilePath);
+  const mime = mimeType || 'application/octet-stream';
+  const fileSize = fs.statSync(localFilePath).size;
+  const fields = 'id,name,webViewLink,webContentLink';
+  let uploadRes;
 
-  const part1 = Buffer.from(
-    `--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify(metadata)}\r\n`
-  );
-  const part2Header = Buffer.from(
-    `--${boundary}\r\nContent-Type: ${mimeType || 'application/octet-stream'}\r\n\r\n`
-  );
-  const closing = Buffer.from(`\r\n--${boundary}--`);
-  const multipartBody = Buffer.concat([part1, part2Header, fileBuffer, closing]);
-
-  const uploadRes = await fetch(
-    `${cfg.apiBase}/upload/drive/v3/files?uploadType=multipart&fields=id,name,webViewLink,webContentLink`,
-    {
-      method: 'POST',
-      headers: {
-        Authorization: `Bearer ${accessToken}`,
-        'Content-Type': `multipart/related; boundary=${boundary}`
-      },
-      body: multipartBody
+  if (fileSize > RESUMABLE_THRESHOLD) {
+    const initRes = await fetch(
+      `${cfg.apiBase}/upload/drive/v3/files?uploadType=resumable&fields=${fields}`,
+      {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${accessToken}`,
+          'Content-Type': 'application/json; charset=UTF-8',
+          'X-Upload-Content-Type': mime,
+          'X-Upload-Content-Length': String(fileSize)
+        },
+        body: JSON.stringify(metadata)
+      }
+    );
+    if (!initRes.ok) {
+      const text = await initRes.text();
+      throw new Error(`Google Drive resumable init failed (${initRes.status}): ${text}`);
     }
-  );
+    const sessionUrl = initRes.headers.get('location');
+    if (!sessionUrl) throw new Error('Google Drive resumable init returned no session URL');
+    uploadRes = await fetch(sessionUrl, {
+      method: 'PUT',
+      headers: { 'Content-Type': mime, 'Content-Length': String(fileSize) },
+      body: fs.createReadStream(localFilePath),
+      duplex: 'half'
+    });
+  } else {
+    const boundary = '-------doctorblogdrive' + Date.now().toString(36);
+    const fileBuffer = fs.readFileSync(localFilePath);
+    const part1 = Buffer.from(
+      `--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify(metadata)}\r\n`
+    );
+    const part2Header = Buffer.from(`--${boundary}\r\nContent-Type: ${mime}\r\n\r\n`);
+    const closing = Buffer.from(`\r\n--${boundary}--`);
+    const multipartBody = Buffer.concat([part1, part2Header, fileBuffer, closing]);
+    uploadRes = await fetch(
+      `${cfg.apiBase}/upload/drive/v3/files?uploadType=multipart&fields=${fields}`,
+      {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${accessToken}`,
+          'Content-Type': `multipart/related; boundary=${boundary}`
+        },
+        body: multipartBody
+      }
+    );
+  }
 
   if (!uploadRes.ok) {
     const text = await uploadRes.text();

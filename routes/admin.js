@@ -63,6 +63,10 @@ async function persistMediaIfCloud(file, urlPath, originalName) {
   }
 }
 
+function shouldUseDrive(file, driveCfg, driveReady) {
+  return Boolean(driveReady && file && ((driveCfg && driveCfg.uploadImages) || file.size > 4 * 1024 * 1024));
+}
+
 function safeAdminReferer(req, fallback) {
   const ref = req.headers.referer;
   if (!ref) return fallback;
@@ -225,14 +229,18 @@ router.get('/posts/new', asyncHandler(async (req, res) => {
 async function resolveCoverImageInput(req, existingCover = '') {
   if (req.file) {
     const driveCfg = await getDriveConfig(db);
-    if (driveCfg.uploadImages && (await isDriveDirectUploadReady(db))) {
-      const driveRes = await uploadFileToDrive(db, {
-        localFilePath: req.file.path,
-        fileName: req.file.originalname,
-        mimeType: req.file.mimetype
-      });
-      try { if (fs.existsSync(req.file.path)) fs.unlinkSync(req.file.path); } catch (e) { /* ignore */ }
-      return driveRes.imageUrl;
+    if (shouldUseDrive(req.file, driveCfg, await isDriveDirectUploadReady(db))) {
+      try {
+        const driveRes = await uploadFileToDrive(db, {
+          localFilePath: req.file.path,
+          fileName: req.file.originalname,
+          mimeType: req.file.mimetype
+        });
+        try { if (fs.existsSync(req.file.path)) fs.unlinkSync(req.file.path); } catch (e) { /* ignore */ }
+        return driveRes.imageUrl;
+      } catch (err) {
+        console.warn('Drive upload failed, falling back to local save:', err.message);
+      }
     }
     const urlPath = '/uploads/images/' + req.file.filename;
     await persistMediaIfCloud(req.file, urlPath);
@@ -421,12 +429,19 @@ router.post('/documents', uploadDoc.single('file'), asyncHandler(async (req, res
 
   if (req.file) {
     const originalName = Buffer.from(req.file.originalname, 'latin1').toString('utf8');
+    let driveRes = null;
     if (await isDriveDirectUploadReady(db)) {
-      const driveRes = await uploadFileToDrive(db, {
-        localFilePath: req.file.path,
-        fileName: originalName,
-        mimeType: req.file.mimetype
-      });
+      try {
+        driveRes = await uploadFileToDrive(db, {
+          localFilePath: req.file.path,
+          fileName: originalName,
+          mimeType: req.file.mimetype
+        });
+      } catch (err) {
+        console.warn('Drive upload failed, falling back to local save:', err.message);
+      }
+    }
+    if (driveRes) {
       try { if (fs.existsSync(req.file.path)) fs.unlinkSync(req.file.path); } catch (e) { /* ignore */ }
       await db.prepare(`
         INSERT INTO documents (title, description, file_path, file_name, file_size, file_type, external_url, category, author_id)
@@ -729,15 +744,20 @@ router.post('/settings/profile', uploadImage.single('avatar'), asyncHandler(asyn
   let avatar = null;
   if (req.file) {
     const driveCfg = await getDriveConfig(db);
-    if (driveCfg.uploadImages && (await isDriveDirectUploadReady(db))) {
-      const driveRes = await uploadFileToDrive(db, {
-        localFilePath: req.file.path,
-        fileName: req.file.originalname,
-        mimeType: req.file.mimetype
-      });
-      try { if (fs.existsSync(req.file.path)) fs.unlinkSync(req.file.path); } catch (e) { /* ignore */ }
-      avatar = driveRes.imageUrl;
-    } else {
+    if (shouldUseDrive(req.file, driveCfg, await isDriveDirectUploadReady(db))) {
+      try {
+        const driveRes = await uploadFileToDrive(db, {
+          localFilePath: req.file.path,
+          fileName: req.file.originalname,
+          mimeType: req.file.mimetype
+        });
+        try { if (fs.existsSync(req.file.path)) fs.unlinkSync(req.file.path); } catch (e) { /* ignore */ }
+        avatar = driveRes.imageUrl;
+      } catch (err) {
+        console.warn('Drive upload failed, falling back to local save:', err.message);
+      }
+    }
+    if (!avatar) {
       avatar = '/uploads/images/' + req.file.filename;
       await persistMediaIfCloud(req.file, avatar);
     }
@@ -760,14 +780,18 @@ router.post('/settings/profile', uploadImage.single('avatar'), asyncHandler(asyn
 router.post('/upload-image', uploadImage.single('image'), asyncHandler(async (req, res) => {
   if (!req.file) return res.status(400).json({ error: 'No file uploaded' });
   const driveCfg = await getDriveConfig(db);
-  if (driveCfg.uploadImages && (await isDriveDirectUploadReady(db))) {
-    const driveRes = await uploadFileToDrive(db, {
-      localFilePath: req.file.path,
-      fileName: req.file.originalname,
-      mimeType: req.file.mimetype
-    });
-    try { if (fs.existsSync(req.file.path)) fs.unlinkSync(req.file.path); } catch (e) { /* ignore */ }
-    return res.json({ url: driveRes.imageUrl });
+  if (shouldUseDrive(req.file, driveCfg, await isDriveDirectUploadReady(db))) {
+    try {
+      const driveRes = await uploadFileToDrive(db, {
+        localFilePath: req.file.path,
+        fileName: req.file.originalname,
+        mimeType: req.file.mimetype
+      });
+      try { if (fs.existsSync(req.file.path)) fs.unlinkSync(req.file.path); } catch (e) { /* ignore */ }
+      return res.json({ url: driveRes.imageUrl });
+    } catch (err) {
+      console.warn('Drive upload failed, falling back to local save:', err.message);
+    }
   }
   const urlPath = '/uploads/images/' + req.file.filename;
   await persistMediaIfCloud(req.file, urlPath);
