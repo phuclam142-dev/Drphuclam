@@ -7,8 +7,13 @@
   if (window.__bslamGeminiLoaded) return;
   window.__bslamGeminiLoaded = true;
 
-  // Trang khung (viewer) chỉ nhúng app Tự học qua iframe: nút sẽ nằm trong app, không gắn ở trang ngoài
-  if (document.querySelector('iframe[src^="/apps/"]')) return;
+  // Trang xem sách (/tu-hoc/..., /tu-hoc-noi-khoa/..., ...) nhúng app sách qua iframe:
+  // nút đặt ở đầu trang, cạnh tên sách, và đọc nội dung đang mở trong app sách.
+  var bookFrame = document.querySelector('iframe[src^="/apps/"]');
+  // App sách đang nằm trong trang xem sách: trang ngoài đã có nút, không hiện thêm nút thứ hai
+  try {
+    if (window.top !== window.self && window.parent.document.querySelector('iframe[src^="/apps/"]')) return;
+  } catch (e) { /* khác nguồn: vẫn hiện nút */ }
 
   var style = document.createElement('style');
   style.textContent = [
@@ -67,13 +72,26 @@
     return (clone.textContent || '').replace(/\s+/g, ' ').trim();
   }
 
+  function frameDoc() {
+    try { return bookFrame && bookFrame.contentDocument; } catch (e) { return null; }
+  }
+
   function buildLessonPrompt(modeTask) {
-    var titleEl = document.querySelector('h1, .lesson-title, .chapter-title, h2');
+    var doc = frameDoc() || document;
+    var bookTitleEl = bookFrame && document.querySelector('.wrapper-page h1');
+    var titleEl = doc.querySelector('main h1, main h2, h1, .lesson-title, .chapter-title, h2');
     var lessonTitle = titleEl ? textWithoutButton(titleEl) : document.title;
-    var selectedText = (window.getSelection && window.getSelection().toString().trim()) || '';
+    if (bookTitleEl) {
+      var bt = textWithoutButton(bookTitleEl);
+      lessonTitle = lessonTitle && lessonTitle !== bt ? bt + ' — ' + lessonTitle : bt;
+    }
+    var win = doc.defaultView || window;
+    var selectedText =
+      ((win.getSelection && win.getSelection().toString().trim()) ||
+        (window.getSelection && window.getSelection().toString().trim()) || '');
 
     var container =
-      document.querySelector('article, main, .lesson-content, .chapter-content, .content, #app') || document.body;
+      doc.querySelector('article, main, .lesson-content, .chapter-content, .content, #app') || doc.body;
     var rawText = textWithoutButton(container).slice(0, 3800);
     // innerText bỏ qua phần ẩn (display:none) nên sát với nội dung đang hiển thị hơn
     if (container.innerText) {
@@ -189,7 +207,10 @@
   // Trả về [phần tử, cách gắn]. App Tự học: luôn đặt ở thanh trên cùng của sách (không đổi khi chuyển chương/tab).
   function findTarget() {
     if (!isStudyApp) {
-      var h = document.querySelector('#content-wrapper-box h1#default-header, .wrapper-page h1');
+      // Trang bài viết, hoặc trang xem sách (đầu trang, cạnh tên sách). Trang danh sách mục Tự học: không hiện.
+      var h = bookFrame
+        ? document.querySelector('.wrapper-page h1')
+        : document.querySelector('#content-wrapper-box h1#default-header');
       return h ? [h, 'append'] : null;
     }
     var act = document.querySelector('header .top-actions, .topbar .top-actions');
