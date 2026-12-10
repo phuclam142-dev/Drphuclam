@@ -1,0 +1,8 @@
+{
+  "name": "Dịch Sách PDF Y Khoa",
+  "description": "Ứng dụng dịch sách PDF tiếng Anh y khoa sang tiếng Việt giữ nguyên hình ảnh, bảng biểu, bố cục 2 cột, mục lục và hỗ trợ xuất bản song ngữ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

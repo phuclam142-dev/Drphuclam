@@ -7,6 +7,7 @@
     "start": "node server.js",
     "dev": "node server.js",
     "sync-turso": "node scripts/sync-to-turso.js",
+    "build:dich-sach": "npm --prefix dich-sach install --include=dev && npm --prefix dich-sach run build",
     "test": "node tests/verify.js && node tests/test-turso.js && node tests/test-gdrive-security.js"
   },
   "dependencies": {
