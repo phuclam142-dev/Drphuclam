@@ -1,5 +1,6 @@
 HUONG DAN THEM NHAC TAP TRUNG (WEB APP)
 ========================================
-1. Chep them file .mp3 / .m4a / .ogg / .wav vao thu muc nay (D:\web app\public\music).
-2. Tai lai trang hoc (F5) — trinh phat nhac o day trang tu dong quet va hien thi cac bai moi.
-3. Neu day len GitHub (deploy-cloud.bat), giu moi file < 95 MB.
+Nhac da chuyen sang kho GitHub rieng: phuclam142-dev/drphuclam-assets (thu muc music/).
+1. Them file .mp3 vao music/ cua kho do va them dong vao music/tracks.json.
+2. Web chinh tu lay nhac tu kho do (services/assetProxy.js), khong can sua code.
+Van co the chep file vao thu muc nay de dung tai cho, nhung se lam kho chinh nang len.
