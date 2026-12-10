@@ -23,10 +23,8 @@
     (function () {
       var box = document.getElementById('donate-box');
       if (!box) return;
-      try { if (sessionStorage.getItem('donateHidden') === '1') box.style.display = 'none'; } catch (e) {}
       document.getElementById('donate-close').addEventListener('click', function () {
         box.style.display = 'none';
-        try { sessionStorage.setItem('donateHidden', '1'); } catch (e) {}
       });
     })();
   </script>
