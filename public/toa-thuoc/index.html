@@ -117,7 +117,7 @@ footer{font-size:12px;color:var(--mute);text-align:center;padding:20px}
   </div>
   <div class="card">
     <h2>Nguồn dữ liệu</h2>
-    <p class="muted">Tương tác: (1) bộ quy tắc biên soạn sẵn, ưu tiên da liễu, cần BS duyệt; (2) DDInter 2.0, Đại học Trung Nam, giấy phép CC BY-NC-SA 4.0, chỉ dùng phi thương mại, ghi nguồn. Chỉ có mức độ, không có cơ chế.</p>
+    <p class="muted">Tương tác: (0) nhãn thuốc FDA qua openFDA (miễn phí, giới hạn khoảng 1.000 lượt tra/ngày mỗi máy); (1) bộ quy tắc biên soạn sẵn, ưu tiên da liễu, cần BS duyệt; (2) DDInter 2.0, Đại học Trung Nam, giấy phép CC BY-NC-SA 4.0, chỉ dùng phi thương mại, ghi nguồn. Chỉ có mức độ, không có cơ chế.</p>
   </div>
 </section>
 </main>
@@ -229,7 +229,71 @@ $("#ttChips").onclick = e => { if(e.target.dataset.i!==undefined){ ttList.splice
 function ttAdd(){ const v=$("#ttIn").value.trim(); if(v && !ttList.includes(v)){ ttList.push(v); drawChips(); } $("#ttIn").value=""; $("#ttIn").focus(); }
 $("#ttAdd").onclick = ttAdd; $("#ttIn").onkeydown = e => { if(e.key==="Enter"){ e.preventDefault(); ttAdd(); } };
 $("#ttClear").onclick = () => { ttList=[]; drawChips(); $("#ttOut").innerHTML=""; };
-$("#ttCheck").onclick = () => { if(ttList.length<2){ $("#ttOut").innerHTML=`<div class="card muted">Cần ít nhất 2 thuốc.</div>`; return; } $("#ttOut").innerHTML = `<div class="card">${renderInteractions(checkInteractions(ttList))}</div>`; };
+$("#ttCheck").onclick = () => runCheck(ttList, $("#ttOut"));
+
+// ---------- Lớp bổ sung: chuẩn hóa tên bằng AI, nhãn FDA (openFDA), AI cho cặp chưa có dữ liệu ----------
+const isKnown = n => DD.names.has(n) || groupsOf(n).length || PREGNANCY_AVOID[n] || LOCAL_RULES.some(r=>[...r.a,...r.b].includes(n));
+const NAME_SCHEMA = { type:"OBJECT", properties:{ items:{ type:"ARRAY", items:{ type:"OBJECT", properties:{ input:{type:"STRING"}, inn:{type:"STRING", description:"Hoạt chất INN tiếng Anh, nhiều hoạt chất cách nhau ' + '; để trống nếu không biết"} }, required:["input","inn"] } } }, required:["items"] };
+async function aiNormalize(names){
+  const t = await gemini([{text:"Quy đổi các tên thuốc sau (có thể là biệt dược bán ở Việt Nam, tên tiếng Việt, viết sai chính tả) về hoạt chất theo tên INN tiếng Anh. Không chắc thì để trống, không đoán.\n"+JSON.stringify(names)}], NAME_SCHEMA);
+  const m = {}; (parseJSON(t).items||[]).forEach(x => { if(x.inn) m[x.input] = x.inn; }); return m;
+}
+const FDA_FIELDS = ["boxed_warning","contraindications","drug_interactions","warnings_and_cautions","warnings","precautions","general_precautions"];
+const CLASS_TERMS = { tetracycline:["tetracyclines"], nsaid:["NSAIDs","nonsteroidal anti-inflammatory"], azole:["azole antifungals"], macrolide:["macrolides"], statin:["statins","HMG-CoA reductase inhibitors"], corticosteroid_systemic:["corticosteroids"], ppi:["proton pump inhibitors"], systemic_retinoid:["retinoids"], penicillin:["penicillins"], qt_prolonging:["QT prolong"], sedative_cns:["CNS depressants"] };
+const fdaCache = new Map();
+async function fdaPair(a, b){ // nhãn của a có nhắc tới b?
+  const key = a+"|"+b; if(fdaCache.has(key)) return fdaCache.get(key);
+  const terms = [b, b+"s", ...groupsOf(b).flatMap(g=>CLASS_TERMS[g]||[])];
+  const q = `openfda.generic_name:"${a}"+AND+(${terms.map(t=>`"${t}"`).join("+OR+")})`;
+  let out = null;
+  try{
+    const r = await fetch("https://api.fda.gov/drug/label.json?search="+encodeURI(q).replace(/%2B/g,"+")+"&limit=3");
+    if(r.ok){ const j = await r.json();
+      for(const lab of j.results||[]){
+        for(const f of FDA_FIELDS){ const txt = (lab[f]||[]).join(" "); const lo = txt.toLowerCase();
+          const hit = terms.map(t=>lo.indexOf(t.toLowerCase())).filter(i=>i>=0).sort((x,y)=>x-y)[0];
+          if(hit!==undefined){ out = { field:f, snippet:"…"+txt.slice(Math.max(0,hit-220), hit+280).trim()+"…", setid:lab.set_id }; break; } }
+        if(out) break; } }
+  }catch(e){}
+  fdaCache.set(key, out); return out;
+}
+const FIELD_VI = { boxed_warning:"Cảnh báo đóng khung", contraindications:"Chống chỉ định", drug_interactions:"Tương tác thuốc", warnings_and_cautions:"Cảnh báo & thận trọng", warnings:"Cảnh báo", precautions:"Thận trọng", general_precautions:"Thận trọng" };
+const PAIR_SCHEMA = { type:"OBJECT", properties:{ pairs:{ type:"ARRAY", items:{ type:"OBJECT", properties:{ a:{type:"STRING"}, b:{type:"STRING"}, severity:{type:"INTEGER", description:"0 không đáng kể/không rõ, 1 nhẹ, 2 trung bình, 3 nặng, 4 chống chỉ định"}, mechanism:{type:"STRING"}, management:{type:"STRING"}, reference:{type:"STRING"} }, required:["a","b","severity"] } } }, required:["pairs"] };
+
+async function runCheck(list, box){
+  if(list.length<2){ box.innerHTML=`<div class="card muted">Cần ít nhất 2 thuốc.</div>`; return; }
+  let names = [...list], note = "";
+  const unk = expand(names).map(x=>x.name).filter(n=>!isKnown(n));
+  if(unk.length && hasAI()){
+    box.innerHTML = `<div class="card muted">Đang quy đổi tên thuốc chưa nhận ra bằng AI...</div>`;
+    try{ const m = await aiNormalize([...new Set(unk)]);
+      names = names.map(n => { const e = norm(n); return m[e] ? m[e] : n; });
+      const pairs = Object.entries(m); if(pairs.length) note = `<div class="warn">AI quy đổi tên: ${pairs.map(([k,v])=>`<b>${esc(k)}</b> → ${esc(v)}`).join("; ")}. Kiểm tra lại cho đúng.</div>`;
+    }catch(e){ note = `<div class="warn">Không quy đổi tên bằng AI được: ${esc(e.message)}</div>`; }
+  }
+  const r = checkInteractions(names);
+  box.innerHTML = `<div class="card">${note}${renderInteractions(r)}<h3>Nhãn thuốc FDA (openFDA)</h3><div id="fdaOut" class="muted">Đang tra nhãn thuốc...</div><div id="aiPairs"></div></div>`;
+  // openFDA cho mọi cặp, cả 2 chiều
+  const ns = [...new Set(r.items.map(x=>x.name))], jobs = [];
+  for(const a of ns) for(const b of ns) if(a!==b) jobs.push(fdaPair(a,b).then(h=>h&&{a,b,h}));
+  const hits = (await Promise.all(jobs)).filter(Boolean);
+  $("#fdaOut").innerHTML = hits.length ? hits.map(x=>`<div class="res l0"><span class="tag">Nhãn FDA</span>Nhãn <b>${esc(x.a)}</b> nhắc tới <b>${esc(x.b)}</b> — mục ${FIELD_VI[x.h.field]||x.h.field}<div style="font-size:13px">${esc(x.h.snippet)}</div><div class="src">openFDA${x.h.setid?` · <a target="_blank" rel="noopener" href="https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=${encodeURIComponent(x.h.setid)}">xem nhãn trên DailyMed</a>`:""}</div></div>`).join("")
+    : "Không thấy nhãn FDA nào nhắc tới cặp thuốc này (hoặc thuốc không có nhãn ở Mỹ).";
+  // Cặp chưa có ở nguồn nào
+  const covered = new Set([...r.inter.map(x=>[x.a.name,x.b.name].sort().join("|")), ...hits.map(x=>[x.a,x.b].sort().join("|"))]);
+  const rest = []; for(let i=0;i<ns.length;i++) for(let j=i+1;j<ns.length;j++){ const k=[ns[i],ns[j]].sort().join("|"); if(!covered.has(k)) rest.push([ns[i],ns[j]]); }
+  if(rest.length && hasAI()){
+    $("#aiPairs").innerHTML = `<h3>Cặp chưa có trong dữ liệu (${rest.length})</h3><button class="btn sec" id="btnAiPairs">Hỏi AI về các cặp này</button>`;
+    $("#btnAiPairs").onclick = async () => {
+      $("#aiPairs").innerHTML = `<p class="muted">AI đang đánh giá ${rest.length} cặp...</p>`;
+      try{
+        const t = await gemini([{text:"Bạn là dược sĩ lâm sàng. Đánh giá tương tác từng cặp thuốc sau. Chỉ nêu tương tác có cơ sở, ghi nguồn tham chiếu (nhãn thuốc, Dược thư, Stockley...). Không có tương tác đáng kể thì severity 0. Không bịa nguồn. Trả lời tiếng Việt.\n"+JSON.stringify(rest)}], PAIR_SCHEMA);
+        const ps = (parseJSON(t).pairs||[]).sort((x,y)=>y.severity-x.severity);
+        $("#aiPairs").innerHTML = `<h3>Nhận định của AI (Gemini) — cần kiểm chứng</h3>` + ps.map(p=>{ const l=Math.min(4,Math.max(0,p.severity|0)); return `<div class="res l${l}"><span class="tag t${l}">${l?LV[l]:"Không đáng kể"}</span><b>${esc(p.a)}</b> ↔ <b>${esc(p.b)}</b>${p.mechanism?`<div>${esc(p.mechanism)}</div>`:""}${p.management?`<div><b>Xử trí:</b> ${esc(p.management)}</div>`:""}<div class="src">AI · ${esc(p.reference||"không ghi nguồn")}</div></div>`; }).join("");
+      }catch(e){ $("#aiPairs").innerHTML = `<p class="muted">Lỗi AI: ${esc(e.message)}</p>`; }
+    };
+  }
+}
 $("#ttCopy").onclick = async () => { const t = expand(ttList).map(x=>x.name).join("\n"); try{ await navigator.clipboard.writeText(t); $("#ttCopy").textContent="Đã sao chép ✓"; }catch(e){ prompt("Sao chép danh sách:", t); } };
 
 // ---------- CÀI ĐẶT ----------
