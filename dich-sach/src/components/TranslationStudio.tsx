@@ -112,6 +112,21 @@ export function TranslationStudio({
         pollRef.current = window.setInterval(async () => {
           try {
             const res = await fetch(`api/jobs/${encodeURIComponent(jobId)}`);
+            if (res.status === 404) {
+              // Tiến trình dịch đã khởi động lại (thường do thiếu bộ nhớ) nên mất phiên dịch: báo rõ thay vì chờ mãi
+              setActiveJob((prev) =>
+                prev
+                  ? {
+                      ...prev,
+                      status: 'error',
+                      message:
+                        'Phiên dịch bị gián đoạn do máy chủ khởi động lại. Hãy bấm dịch lại; các đoạn đã dịch được lưu đệm nên lần sau nhanh hơn.',
+                    }
+                  : prev
+              );
+              stopTracking();
+              return;
+            }
             if (!res.ok) return;
             const data = (await res.json()) as { job: TranslationJob };
             handleUpdate(data.job);

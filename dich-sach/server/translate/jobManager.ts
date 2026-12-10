@@ -276,7 +276,13 @@ class TranslationJobManager {
       job.message = 'Đang nhúng font tiếng Việt và vẽ đè giữ nguyên bố cục PDF…';
       this.emitUpdate(job);
 
-      const viBytes = await renderTranslatedPdf(originalBytes, pagePayloads, false);
+      let lastEmit = 0;
+      const viBytes = await renderTranslatedPdf(originalBytes, pagePayloads, false, (done, total) => {
+        job.percent = 85 + Math.round((done / total) * 7);
+        job.message = `Đang vẽ bản dịch lên trang ${done}/${total}…`;
+        if (Date.now() - lastEmit > 1000 || done === total) { lastEmit = Date.now(); this.emitUpdate(job); }
+      });
+      pagePayloads.length = 0; // giải phóng bộ nhớ trước bước song ngữ
       const viPath = path.join(bookDir, 'translated_vi.pdf');
       fs.writeFileSync(viPath, viBytes);
 
@@ -289,7 +295,11 @@ class TranslationJobManager {
         job.message = 'Đang ghép trang Song ngữ (EN trái — VI phải)…';
         this.emitUpdate(job);
 
-        const bilingualBytes = await createBilingualPdf(originalBytes, viBytes, job.pageNumbers);
+        const bilingualBytes = await createBilingualPdf(originalBytes, viBytes, job.pageNumbers, (done, total) => {
+          job.percent = 93 + Math.round((done / total) * 6);
+          job.message = `Đang ghép trang Song ngữ ${done}/${total}…`;
+          if (Date.now() - lastEmit > 1000) { lastEmit = Date.now(); this.emitUpdate(job); }
+        });
         fs.writeFileSync(bilingualPath, bilingualBytes);
       } else if (fs.existsSync(bilingualPath)) {
         try {

@@ -59,13 +59,21 @@ function pickFont(fonts: FontSet, block: ExtractedBlock): PDFFont {
   return fonts.get(family, style);
 }
 
+export type RenderProgress = (done: number, total: number) => void;
+
+/** Nhường event loop để SSE/ping/polling vẫn trả lời được trong lúc dựng sách dài */
+const yieldToLoop = () => new Promise<void>((resolve) => setImmediate(resolve));
+
 /**
- * Vẽ đè bản dịch tiếng Việt lên PDF gốc theo lô an toàn bộ nhớ (25 trang/lô cho sách dài 300+ trang).
+ * Vẽ đè bản dịch tiếng Việt lên PDF gốc.
+ * Dựng thẳng vào MỘT tài liệu đích: font nhúng đúng 1 lần cho cả sách, chép trang gốc theo lô 25 trang,
+ * không còn bước "ghép" các PDF con (trước đây giữ ~12 PDF con + bản ghép cùng lúc → tràn RAM/treo với sách 300+ trang).
  */
 export async function renderTranslatedPdf(
   originalPdfBytes: Uint8Array,
   pagePayloads: PageTranslationPayload[],
-  includeUntranslatedPages = false
+  includeUntranslatedPages = false,
+  onProgress?: RenderProgress
 ): Promise<Uint8Array> {
   const payloadMap = new Map<number, PageTranslationPayload>();
   for (const p of pagePayloads) {
@@ -79,18 +87,19 @@ export async function renderTranslatedPdf(
     ? Array.from({ length: totalPages }, (_, i) => i + 1)
     : pagePayloads.map((p) => p.pageNumber).sort((a, b) => a - b);
 
-  const renderBatch = async (pageNums: number[]) => {
-    const doc = await PDFDocument.create();
-    const fonts = new FontSet(doc);
-    // Chuẩn bị đúng những kiểu chữ cần dùng trong lô trang này
-    const needed = new Set<string>();
-    for (const n of pageNums) {
-      for (const e of payloadMap.get(n)?.entries ?? []) needed.add(fontKindFor(e.block).join(':'));
-    }
-    for (const k of needed) {
-      const [family, style] = k.split(':') as [FontFamilyKind, FontStyleKind];
-      await fonts.prepare(family, style);
-    }
+  const doc = await PDFDocument.create();
+  const fonts = new FontSet(doc);
+  const needed = new Set<string>();
+  for (const n of targetPageNumbers) {
+    for (const e of payloadMap.get(n)?.entries ?? []) needed.add(fontKindFor(e.block).join(':'));
+  }
+  for (const k of needed) {
+    const [family, style] = k.split(':') as [FontFamilyKind, FontStyleKind];
+    await fonts.prepare(family, style);
+  }
+
+  for (let start = 0; start < targetPageNumbers.length; start += BATCH_SIZE) {
+    const pageNums = targetPageNumbers.slice(start, start + BATCH_SIZE);
     const copied = await doc.copyPages(srcDoc, pageNums.map((n) => n - 1));
     for (let i = 0; i < copied.length; i++) {
       const page = copied[i];
@@ -98,32 +107,16 @@ export async function renderTranslatedPdf(
       const payload = payloadMap.get(pageNums[i]);
       if (payload) {
         drawTranslatedPage(page, payload, fonts);
+        payloadMap.delete(pageNums[i]); // giải phóng dữ liệu trang đã vẽ
       }
+      if (i % 5 === 4) await yieldToLoop();
     }
-    return doc;
-  };
-
-  if (targetPageNumbers.length <= BATCH_SIZE) {
-    const doc = await renderBatch(targetPageNumbers);
-    return doc.save();
+    onProgress?.(Math.min(start + BATCH_SIZE, targetPageNumbers.length), targetPageNumbers.length);
+    await yieldToLoop();
   }
 
-  // Xử lý theo lô 25 trang để an toàn bộ nhớ cho sách 300+ trang
-  const batchBuffers: Uint8Array[] = [];
-  for (let start = 0; start < targetPageNumbers.length; start += BATCH_SIZE) {
-    const doc = await renderBatch(targetPageNumbers.slice(start, start + BATCH_SIZE));
-    batchBuffers.push(await doc.save());
-  }
-
-  const finalDoc = await PDFDocument.create();
-  for (const buf of batchBuffers) {
-    const partDoc = await PDFDocument.load(buf);
-    const pages = await finalDoc.copyPages(partDoc, partDoc.getPageIndices());
-    for (const p of pages) {
-      finalDoc.addPage(p);
-    }
-  }
-  return finalDoc.save();
+  await yieldToLoop();
+  return doc.save({ objectsPerTick: 50 });
 }
 
 /**
@@ -132,41 +125,53 @@ export async function renderTranslatedPdf(
 export async function createBilingualPdf(
   originalPdfBytes: Uint8Array,
   translatedPdfBytes: Uint8Array,
-  translatedPageNumbers: number[]
+  translatedPageNumbers: number[],
+  onProgress?: RenderProgress
 ): Promise<Uint8Array> {
   const origDoc = await PDFDocument.load(originalPdfBytes, { ignoreEncryption: true });
-  const viDoc = await PDFDocument.load(translatedPdfBytes, { ignoreEncryption: true });
-  const outDoc = await PDFDocument.create();
-
-  const viCount = viDoc.getPageCount();
+  const outDoc = await PDFDocument.load(translatedPdfBytes, { ignoreEncryption: true });
+  // Dùng chính trang tiếng Việt làm nền: dời nội dung sang phải, nới khổ trang, rồi vẽ trang gốc bên trái.
+  // Không embed lại trang tiếng Việt → font chỉ nằm 1 lần trong file (trước đây mỗi trang chép lại cả bộ font).
+  const viCount = outDoc.getPageCount();
   const gap = 22;
+  const origCount = origDoc.getPageCount();
 
-  for (let i = 0; i < viCount; i++) {
-    const origIdx = (translatedPageNumbers[i] ?? i + 1) - 1;
-    if (origIdx < 0 || origIdx >= origDoc.getPageCount()) continue;
-
-    const origPage = origDoc.getPage(origIdx);
-    const viPage = viDoc.getPage(i);
-    const { width: w, height: h } = origPage.getSize();
-
-    const embeddedOrig = await outDoc.embedPage(origPage);
-    const embeddedVi = await outDoc.embedPage(viPage);
-
-    const spread = outDoc.addPage([w * 2 + gap, h]);
-    spread.drawRectangle({ x: 0, y: 0, width: w * 2 + gap, height: h, color: rgb(0.99, 0.99, 0.985) });
-    spread.drawPage(embeddedOrig, { x: 0, y: 0, width: w, height: h });
-    spread.drawPage(embeddedVi, { x: w + gap, y: 0, width: w, height: h });
-
-    const midX = w + gap / 2;
-    spread.drawLine({
-      start: { x: midX, y: 18 },
-      end: { x: midX, y: h - 18 },
-      thickness: 0.75,
-      color: rgb(0.8, 0.84, 0.86),
+  for (let start = 0; start < viCount; start += BATCH_SIZE) {
+    const idx: number[] = [];
+    for (let i = start; i < Math.min(start + BATCH_SIZE, viCount); i++) idx.push(i);
+    const origPages = idx.map((i) => {
+      const o = (translatedPageNumbers[i] ?? i + 1) - 1;
+      return o >= 0 && o < origCount ? origDoc.getPage(o) : null;
     });
+    const embedded = await outDoc.embedPages(origPages.filter((p): p is PDFPage => p !== null));
+    let k = 0;
+    for (let j = 0; j < idx.length; j++) {
+      const origPage = origPages[j];
+      if (!origPage) continue;
+      const emb = embedded[k++];
+      const page = outDoc.getPage(idx[j]);
+      const { width: w, height: h } = origPage.getSize();
+      // Mở rộng khổ trang sang TRÁI (gốc toạ độ âm) thay vì dời nội dung: nội dung tiếng Việt giữ nguyên chỗ (bên phải)
+      const box = page.getMediaBox();
+      const left = box.x - (w + gap);
+      page.setMediaBox(left, box.y, w * 2 + gap, h);
+      page.setCropBox(left, box.y, w * 2 + gap, h);
+      page.drawRectangle({ x: left, y: box.y, width: w + gap, height: h, color: rgb(0.99, 0.99, 0.985) });
+      page.drawPage(emb, { x: left, y: box.y, width: w, height: h });
+      const midX = left + w + gap / 2;
+      page.drawLine({
+        start: { x: midX, y: box.y + 18 },
+        end: { x: midX, y: box.y + h - 18 },
+        thickness: 0.75,
+        color: rgb(0.8, 0.84, 0.86),
+      });
+    }
+    onProgress?.(Math.min(start + BATCH_SIZE, viCount), viCount);
+    await yieldToLoop();
   }
 
-  return outDoc.save();
+  await yieldToLoop();
+  return outDoc.save({ objectsPerTick: 50 });
 }
 
 // ===========================================================================

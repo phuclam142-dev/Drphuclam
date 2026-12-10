@@ -46,7 +46,9 @@ function start() {
     return;
   }
   const tsxCli = path.join(APP_DIR, 'node_modules', 'tsx', 'dist', 'cli.mjs');
-  child = spawn(process.execPath, [tsxCli, 'server.ts'], {
+  // Giới hạn heap để V8 tự dọn rác sớm thay vì bị hệ điều hành giết (Render free 512MB dùng chung với web chính)
+  const heapMb = process.env.DICHSACH_HEAP_MB || '320';
+  child = spawn(process.execPath, [`--max-old-space-size=${heapMb}`, tsxCli, 'server.ts'], {
     cwd: APP_DIR,
     env: {
       ...process.env,
