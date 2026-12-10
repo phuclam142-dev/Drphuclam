@@ -157,28 +157,33 @@ const matchSide = (side, name) => side.some(x => x[0]==="@" ? DRUG_GROUPS[x.slic
 // ---------- DDInter ----------
 // Đặt các file ddinter_downloads_code_*.csv (tải từ DDInter) vào thư mục data/
 const DD = { names:new Map(), pairs:new Map(), loaded:false };
-const DD_FILES = ["A","B","D","H","L","P","R","V"].map(c => `data/ddinter_downloads_code_${c}.csv`);
+const DD_CODES = ["A","B","D","H","L","P","R","V"];
 const DD_LV = {major:3, moderate:2, minor:1, unknown:0};
 function parseCSVLine(line){ const r=[];let cur="",q=false; for(let i=0;i<line.length;i++){const c=line[i]; if(q){ if(c==='"'){ if(line[i+1]==='"'){cur+='"';i++} else q=false } else cur+=c } else if(c==='"') q=true; else if(c===','){r.push(cur);cur=""} else cur+=c } r.push(cur); return r; }
+async function loadOne(f){
+  try{
+    const res = await fetch(f); if(!res.ok) return false;
+    const lines = (await res.text()).split(/\r?\n/);
+    const h = parseCSVLine(lines[0]).map(x=>x.trim().toLowerCase());
+    const iA=h.indexOf("drug_a"), iB=h.indexOf("drug_b"), iL=h.indexOf("level");
+    if(iA<0||iB<0) return false;
+    for(let i=1;i<lines.length;i++){
+      if(!lines[i]) continue; const c = parseCSVLine(lines[i]);
+      const a=c[iA]?.trim(), b=c[iB]?.trim(); if(!a||!b) continue;
+      const ka=a.toLowerCase(), kb=b.toLowerCase();
+      DD.names.set(ka,a); DD.names.set(kb,b);
+      DD.pairs.set(ka<kb? ka+"|"+kb : kb+"|"+ka, DD_LV[(c[iL]||"").trim().toLowerCase()] ?? 0);
+    }
+    return true;
+  }catch(e){ return false; }
+}
 async function loadDD(){
-  let rows = 0;
-  await Promise.all(DD_FILES.map(async f => {
-    try{
-      const res = await fetch(f); if(!res.ok) return;
-      const lines = (await res.text()).split(/\r?\n/);
-      const h = parseCSVLine(lines[0]).map(x=>x.trim().toLowerCase());
-      const iA=h.indexOf("drug_a"), iB=h.indexOf("drug_b"), iL=h.indexOf("level");
-      for(let i=1;i<lines.length;i++){
-        if(!lines[i]) continue; const c = parseCSVLine(lines[i]);
-        const a=c[iA]?.trim(), b=c[iB]?.trim(); if(!a||!b) continue;
-        const ka=a.toLowerCase(), kb=b.toLowerCase();
-        DD.names.set(ka,a); DD.names.set(kb,b);
-        DD.pairs.set(ka<kb? ka+"|"+kb : kb+"|"+ka, DD_LV[(c[iL]||"").trim().toLowerCase()] ?? 0); rows++;
-      }
-    }catch(e){}
+  $("#dbStat").textContent = "Đang tải dữ liệu DDInter (lần đầu có thể mất 1–2 phút)...";
+  await Promise.all(DD_CODES.map(async code => {
+    for (const f of [`data/ddinter_downloads_code_${code}.csv`, `/api/toa-thuoc/ddinter/${code}`]) { if (await loadOne(f)) break; }
   }));
   DD.loaded = DD.names.size>0;
-  $("#dbStat").textContent = DD.loaded ? `DDInter: ${DD.names.size} hoạt chất, ${DD.pairs.size} cặp tương tác.` : "Chưa có dữ liệu DDInter (thư mục data/). Đang chỉ dùng bộ quy tắc biên soạn sẵn.";
+  $("#dbStat").textContent = DD.loaded ? `DDInter: ${DD.names.size} hoạt chất, ${DD.pairs.size} cặp tương tác.` : "Chưa tải được dữ liệu DDInter. Đang chỉ dùng bộ quy tắc biên soạn sẵn.";
   const all = new Set([...DD.names.values(), ...Object.values(DRUG_GROUPS).flat()]);
   $("#dl").innerHTML = [...all].sort().map(n=>`<option value="${esc(n)}">`).join("");
 }

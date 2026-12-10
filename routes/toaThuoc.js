@@ -42,4 +42,43 @@ router.post('/gemini', limiter, express.json({ limit: '8mb' }), async (req, res)
   }
 });
 
+// Dữ liệu DDInter (CC BY-NC-SA 4.0): máy chủ tự tải từ ddinter.scbdd.com lần đầu, lưu tạm ở thư mục tmp.
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const DD_BASE = process.env.DDINTER_BASE || 'https://ddinter.scbdd.com/static/media/download/';
+const DD_DIR = path.join(os.tmpdir(), 'ddinter-cache');
+const DD_CODES = new Set(['A', 'B', 'D', 'H', 'L', 'P', 'R', 'V']);
+const pending = new Map();
+
+async function getDdFile(code) {
+  const file = path.join(DD_DIR, `ddinter_downloads_code_${code}.csv`);
+  if (fs.existsSync(file)) return file;
+  if (!pending.has(code)) {
+    pending.set(code, (async () => {
+      const r = await fetch(`${DD_BASE}ddinter_downloads_code_${code}.csv`, { signal: AbortSignal.timeout(120000) });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const text = await r.text();
+      if (!/^DDInterID_A/i.test(text.slice(0, 40))) throw new Error('Định dạng không đúng');
+      fs.mkdirSync(DD_DIR, { recursive: true });
+      fs.writeFileSync(file + '.tmp', text);
+      fs.renameSync(file + '.tmp', file);
+      return file;
+    })().finally(() => pending.delete(code)));
+  }
+  return pending.get(code);
+}
+
+router.get('/ddinter/:code', async (req, res) => {
+  const code = String(req.params.code).toUpperCase();
+  if (!DD_CODES.has(code)) return res.status(404).end();
+  try {
+    const file = await getDdFile(code);
+    res.set('Cache-Control', 'public, max-age=86400');
+    res.type('text/csv').sendFile(file);
+  } catch (e) {
+    res.status(502).json({ error: { message: 'Không tải được dữ liệu DDInter: ' + e.message } });
+  }
+});
+
 module.exports = router;
