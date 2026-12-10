@@ -27,6 +27,14 @@
     '.bslam-gemini-fixed-menu .bslam-gemini-menu,.bslam-gemini-wrap.bslam-fixed .bslam-gemini-menu{top:auto;bottom:calc(100% + 6px);left:0;right:auto;}',
     '.bslam-gemini-wrap.bslam-inactions{margin-left:0;margin-right:8px;}',
     '.bslam-gemini-wrap.bslam-inbar{margin-left:auto;margin-right:8px;}',
+    '.bslam-gemini-guide{position:fixed;right:16px;top:16px;width:min(380px,calc(100vw - 32px));background:#fff;color:#0f292c;border:1px solid #9fd3d7;border-left:5px solid #136870;border-radius:10px;box-shadow:0 14px 34px rgba(15,29,31,.22);padding:14px 16px 12px;z-index:99998;font:13.5px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;transition:opacity .3s;}',
+    '.bslam-gemini-guide-dim{opacity:.55;}.bslam-gemini-guide-dim:hover{opacity:1;}',
+    '.bslam-gemini-guide-h{font-weight:700;color:#136870;margin:0 22px 6px 0;}',
+    '.bslam-gemini-guide ol{margin:0 0 8px;padding-left:20px;}.bslam-gemini-guide li{margin:3px 0;}',
+    '.bslam-gemini-guide kbd{display:inline-block;padding:0 6px;border:1px solid #c5d6d8;border-bottom-width:2px;border-radius:4px;background:#f4f9f9;font:600 12px/1.6 ui-monospace,Consolas,monospace;color:#0f292c;}',
+    '.bslam-gemini-guide-note{font-size:12px;color:#527074;margin-bottom:8px;}.bslam-gemini-guide code{font-size:11.5px;background:#f0f4f4;padding:0 4px;border-radius:3px;}',
+    '.bslam-gemini-guide-alt{width:100%;border:1px solid #136870;background:#fff;color:#136870;border-radius:6px;padding:7px 10px;font:600 12.5px system-ui,sans-serif;cursor:pointer;}.bslam-gemini-guide-alt:hover{background:#f0f7f8;}',
+    '.bslam-gemini-guide-x{position:absolute;top:6px;right:8px;border:none;background:none;font-size:20px;line-height:1;color:#7d8c8c;cursor:pointer;}',
     '.bslam-gemini-menu.open{display:flex;}',
     '.bslam-gemini-item{display:flex;flex-direction:column;padding:8px 10px;border-radius:6px;border:none;background:transparent;cursor:pointer;text-align:left;transition:background .12s;font-family:inherit;}',
     '.bslam-gemini-item:hover{background:#f0f7f8;}',
@@ -134,19 +142,77 @@
     ta.remove();
   }
 
-  function launchGeminiWithLesson(mode) {
-    var promptText = buildLessonPrompt(mode.task);
-    var done = function () {
-      showToast('✅ <b>Đã chép nội dung bài học!</b><br/>Trong cửa sổ Gemini, bấm <b>Ctrl + V</b> (điện thoại: giữ ô chat → <b>Dán</b>) rồi gửi.');
-    };
-    // Chép trước (trang còn đang được chọn), rồi mở Gemini ngay trong cú bấm để không bị chặn cửa sổ bật lên
+  var IS_MAC = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
+  var IS_MOBILE = /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
+  // Chrome máy tính chính hãng (không tính Edge, Cốc Cốc, Opera, Brave...) mới có "Gemini trong Chrome"
+  function isDesktopChrome() {
+    if (IS_MOBILE) return false;
+    var brands = (navigator.userAgentData && navigator.userAgentData.brands) || [];
+    if (brands.length) return brands.some(function (b) { return b.brand === 'Google Chrome'; });
+    return /Chrome\//.test(navigator.userAgent) && !/Edg\/|OPR\/|CocCoc|YaBrowser|Brave/.test(navigator.userAgent);
+  }
+
+  // Mở trang Gemini thành cửa sổ hẹp đặt cạnh phải màn hình (máy tính) hoặc tab mới (điện thoại)
+  function openGeminiBeside() {
+    var url = 'https://gemini.google.com/app';
+    if (IS_MOBILE) { window.open(url, '_blank', 'noopener'); return; }
+    var sw = window.screen.availWidth || 1440, sh = window.screen.availHeight || 900;
+    var w = Math.max(420, Math.min(560, Math.round(sw * 0.36)));
+    var left = (window.screen.availLeft || 0) + sw - w;
+    var win = window.open(url, 'bslamGemini', 'popup=yes,width=' + w + ',height=' + sh + ',left=' + left + ',top=0');
+    if (!win) window.open(url, '_blank', 'noopener');
+  }
+
+  function closeGuide() {
+    var g = document.querySelector('.bslam-gemini-guide');
+    if (g) g.remove();
+  }
+
+  function showChromeGuide() {
+    closeGuide();
+    var key = IS_MAC ? 'Ctrl + G' : 'Alt + G';
+    var paste = IS_MAC ? '⌘ + V' : 'Ctrl + V';
+    var g = document.createElement('div');
+    g.className = 'bslam-gemini-guide';
+    g.innerHTML =
+      '<button type="button" class="bslam-gemini-guide-x" aria-label="Đóng">×</button>' +
+      '<div class="bslam-gemini-guide-h">✅ Đã chép câu hỏi + nội dung bài học</div>' +
+      '<ol>' +
+      '<li>Mở <b>Gemini trong Chrome</b>: bấm <kbd>' + key + '</kbd> hoặc biểu tượng <b>Gemini ✦</b> ở góc trên bên phải Chrome. Bảng Gemini mở <b>song song bên phải</b> trang này.</li>' +
+      '<li>Bấm vào ô chat, nhấn <kbd>' + paste + '</kbd> rồi <kbd>Enter</kbd>.</li>' +
+      '<li>Vừa đọc sách vừa hỏi tiếp. Gemini trong Chrome còn tự xem được trang đang mở.</li>' +
+      '</ol>' +
+      '<div class="bslam-gemini-guide-note">Chưa thấy biểu tượng Gemini? Chrome cần cập nhật bản mới và đăng nhập tài khoản Google; bật ở <code>chrome://settings/ai</code>. Tính năng này có thể chưa có ở một số tài khoản hoặc khu vực.</div>' +
+      '<button type="button" class="bslam-gemini-guide-alt">Không có Gemini trong Chrome? Mở Gemini ở cửa sổ bên cạnh ↗</button>';
+    document.body.appendChild(g);
+    g.querySelector('.bslam-gemini-guide-x').addEventListener('click', closeGuide);
+    g.querySelector('.bslam-gemini-guide-alt').addEventListener('click', function () {
+      openGeminiBeside();
+      closeGuide();
+    });
+    setTimeout(function () { if (g.isConnected) g.classList.add('bslam-gemini-guide-dim'); }, 30000);
+  }
+
+  function copyText(text, done) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(promptText).then(done, function () { copyFallback(promptText); done(); });
+      navigator.clipboard.writeText(text).then(done, function () { copyFallback(text); done(); });
     } else {
-      copyFallback(promptText);
+      copyFallback(text);
       done();
     }
-    window.open('https://gemini.google.com/app', '_blank', 'noopener,noreferrer');
+  }
+
+  function launchGeminiWithLesson(mode) {
+    var promptText = buildLessonPrompt(mode.task);
+    if (isDesktopChrome()) {
+      // Trang web không tự mở được bảng Gemini của Chrome: chép sẵn rồi hướng dẫn bấm Alt+G
+      copyText(promptText, showChromeGuide);
+      return;
+    }
+    copyText(promptText, function () {
+      showToast('✅ <b>Đã chép nội dung bài học!</b><br/>Trong cửa sổ Gemini, bấm <b>' + (IS_MOBILE ? 'giữ ô chat → Dán' : 'Ctrl + V') + '</b> rồi gửi.');
+    });
+    openGeminiBeside();
   }
 
   var wrap = null;
