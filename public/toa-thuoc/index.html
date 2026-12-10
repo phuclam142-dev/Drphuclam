@@ -157,35 +157,24 @@ const matchSide = (side, name) => side.some(x => x[0]==="@" ? DRUG_GROUPS[x.slic
 // ---------- DDInter ----------
 // Đặt các file ddinter_downloads_code_*.csv (tải từ DDInter) vào thư mục data/
 const DD = { names:new Map(), pairs:new Map(), loaded:false };
-const DD_CODES = ["A","B","D","H","L","P","R","V"];
-const DD_LV = {major:3, moderate:2, minor:1, unknown:0};
-function parseCSVLine(line){ const r=[];let cur="",q=false; for(let i=0;i<line.length;i++){const c=line[i]; if(q){ if(c==='"'){ if(line[i+1]==='"'){cur+='"';i++} else q=false } else cur+=c } else if(c==='"') q=true; else if(c===','){r.push(cur);cur=""} else cur+=c } r.push(cur); return r; }
-async function loadOne(f){
-  try{
-    const res = await fetch(f); if(!res.ok) return false;
-    const lines = (await res.text()).split(/\r?\n/);
-    const h = parseCSVLine(lines[0]).map(x=>x.trim().toLowerCase());
-    const iA=h.indexOf("drug_a"), iB=h.indexOf("drug_b"), iL=h.indexOf("level");
-    if(iA<0||iB<0) return false;
-    for(let i=1;i<lines.length;i++){
-      if(!lines[i]) continue; const c = parseCSVLine(lines[i]);
-      const a=c[iA]?.trim(), b=c[iB]?.trim(); if(!a||!b) continue;
-      const ka=a.toLowerCase(), kb=b.toLowerCase();
-      DD.names.set(ka,a); DD.names.set(kb,b);
-      DD.pairs.set(ka<kb? ka+"|"+kb : kb+"|"+ka, DD_LV[(c[iL]||"").trim().toLowerCase()] ?? 0);
-    }
-    return true;
-  }catch(e){ return false; }
-}
 async function loadDD(){
-  $("#dbStat").textContent = "Đang tải dữ liệu DDInter (lần đầu có thể mất 1–2 phút)...";
-  await Promise.all(DD_CODES.map(async code => {
-    for (const f of [`data/ddinter_downloads_code_${code}.csv`, `/api/toa-thuoc/ddinter/${code}`]) { if (await loadOne(f)) break; }
-  }));
+  $("#dbStat").textContent = "Đang tải danh sách thuốc DDInter...";
+  try{
+    const j = await (await fetch("/api/toa-thuoc/ddinter-names")).json();
+    (j.names||[]).forEach(n => DD.names.set(n.toLowerCase(), n)); DD.pairCount = j.pairCount||0;
+  }catch(e){}
   DD.loaded = DD.names.size>0;
-  $("#dbStat").textContent = DD.loaded ? `DDInter: ${DD.names.size} hoạt chất, ${DD.pairs.size} cặp tương tác.` : "Chưa tải được dữ liệu DDInter. Đang chỉ dùng bộ quy tắc biên soạn sẵn.";
+  $("#dbStat").textContent = DD.loaded ? `DDInter: ${DD.names.size} hoạt chất, ${DD.pairCount} cặp tương tác.` : "Chưa tải được dữ liệu DDInter. Đang chỉ dùng bộ quy tắc biên soạn sẵn.";
   const all = new Set([...DD.names.values(), ...Object.values(DRUG_GROUPS).flat()]);
   $("#dl").innerHTML = [...all].sort().map(n=>`<option value="${esc(n)}">`).join("");
+}
+// Lấy các cặp DDInter của danh sách thuốc từ máy chủ, trước khi kiểm tra
+async function ddPrefetch(names){
+  const ns = [...new Set(expand(names).map(x=>x.name))]; if(ns.length<2) return;
+  try{
+    const r = await fetch("/api/toa-thuoc/interactions", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({names:ns})});
+    const j = await r.json(); (j.pairs||[]).forEach(p => DD.pairs.set(p.key, p.level));
+  }catch(e){}
 }
 loadDD();
 
@@ -260,6 +249,15 @@ async function fdaPair(a, b){ // nhãn của a có nhắc tới b?
 const FIELD_VI = { boxed_warning:"Cảnh báo đóng khung", contraindications:"Chống chỉ định", drug_interactions:"Tương tác thuốc", warnings_and_cautions:"Cảnh báo & thận trọng", warnings:"Cảnh báo", precautions:"Thận trọng", general_precautions:"Thận trọng" };
 const PAIR_SCHEMA = { type:"OBJECT", properties:{ pairs:{ type:"ARRAY", items:{ type:"OBJECT", properties:{ a:{type:"STRING"}, b:{type:"STRING"}, severity:{type:"INTEGER", description:"0 không đáng kể/không rõ, 1 nhẹ, 2 trung bình, 3 nặng, 4 chống chỉ định"}, mechanism:{type:"STRING"}, management:{type:"STRING"}, reference:{type:"STRING"} }, required:["a","b","severity"] } } }, required:["pairs"] };
 
+async function renderFda(ns, el){
+  const jobs = [];
+  for(const a of ns) for(const b of ns) if(a!==b) jobs.push(fdaPair(a,b).then(h=>h&&{a,b,h}));
+  const hits = (await Promise.all(jobs)).filter(Boolean);
+  el.innerHTML = hits.length ? hits.map(x=>`<div class="res l0"><span class="tag">Nhãn FDA</span>Nhãn <b>${esc(x.a)}</b> nhắc tới <b>${esc(x.b)}</b> — mục ${FIELD_VI[x.h.field]||x.h.field}<div style="font-size:13px">${esc(x.h.snippet)}</div><div class="src">openFDA${x.h.setid?` · <a target="_blank" rel="noopener" href="https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=${encodeURIComponent(x.h.setid)}">xem nhãn trên DailyMed</a>`:""}</div></div>`).join("")
+    : "Không thấy nhãn FDA nào nhắc tới các cặp thuốc này (hoặc thuốc không có nhãn ở Mỹ).";
+  el.classList.remove("muted"); return hits;
+}
+
 async function runCheck(list, box){
   if(list.length<2){ box.innerHTML=`<div class="card muted">Cần ít nhất 2 thuốc.</div>`; return; }
   let names = [...list], note = "";
@@ -271,14 +269,11 @@ async function runCheck(list, box){
       const pairs = Object.entries(m); if(pairs.length) note = `<div class="warn">AI quy đổi tên: ${pairs.map(([k,v])=>`<b>${esc(k)}</b> → ${esc(v)}`).join("; ")}. Kiểm tra lại cho đúng.</div>`;
     }catch(e){ note = `<div class="warn">Không quy đổi tên bằng AI được: ${esc(e.message)}</div>`; }
   }
+  await ddPrefetch(names);
   const r = checkInteractions(names);
   box.innerHTML = `<div class="card">${note}${renderInteractions(r)}<h3>Nhãn thuốc FDA (openFDA)</h3><div id="fdaOut" class="muted">Đang tra nhãn thuốc...</div><div id="aiPairs"></div></div>`;
-  // openFDA cho mọi cặp, cả 2 chiều
-  const ns = [...new Set(r.items.map(x=>x.name))], jobs = [];
-  for(const a of ns) for(const b of ns) if(a!==b) jobs.push(fdaPair(a,b).then(h=>h&&{a,b,h}));
-  const hits = (await Promise.all(jobs)).filter(Boolean);
-  $("#fdaOut").innerHTML = hits.length ? hits.map(x=>`<div class="res l0"><span class="tag">Nhãn FDA</span>Nhãn <b>${esc(x.a)}</b> nhắc tới <b>${esc(x.b)}</b> — mục ${FIELD_VI[x.h.field]||x.h.field}<div style="font-size:13px">${esc(x.h.snippet)}</div><div class="src">openFDA${x.h.setid?` · <a target="_blank" rel="noopener" href="https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=${encodeURIComponent(x.h.setid)}">xem nhãn trên DailyMed</a>`:""}</div></div>`).join("")
-    : "Không thấy nhãn FDA nào nhắc tới cặp thuốc này (hoặc thuốc không có nhãn ở Mỹ).";
+  const ns = [...new Set(r.items.map(x=>x.name))];
+  const hits = await renderFda(ns, $("#fdaOut"));
   // Cặp chưa có ở nguồn nào
   const covered = new Set([...r.inter.map(x=>[x.a.name,x.b.name].sort().join("|")), ...hits.map(x=>[x.a,x.b].sort().join("|"))]);
   const rest = []; for(let i=0;i<ns.length;i++) for(let j=i+1;j<ns.length;j++){ const k=[ns[i],ns[j]].sort().join("|"); if(!covered.has(k)) rest.push([ns[i],ns[j]]); }
@@ -382,6 +377,7 @@ const EVAL_SCHEMA = { type:"OBJECT", properties:{
 $("#btnEval").onclick = async () => {
   const rows = readRows(); if(!rows.length){ $("#evalOut").innerHTML = `<p class="muted">Chưa có thuốc nào.</p>`; return; }
   const ingr = rows.map(r => r.active_ingredients || r.name_on_rx);
+  await ddPrefetch(ingr);
   const local = checkInteractions(ingr);
   const pregSel = $("#preg").value; let h = "";
   // Lớp 1: quy tắc cố định
@@ -390,7 +386,8 @@ $("#btnEval").onclick = async () => {
     const pr = [...new Set(local.items.map(x=>x.name))].filter(n=>PREGNANCY_AVOID[n]);
     if(pr.length){ h += `<h3>Thai kỳ</h3>` + pr.map(n=>`<div class="res l4"><span class="tag t4">Thai kỳ</span><b>${esc(n)}</b>: ${esc(PREGNANCY_AVOID[n])}${pregSel==="fertile"?" — cần loại trừ có thai và tư vấn tránh thai":""}</div>`).join(""); }
   }
-  h += `</div>`; $("#evalOut").innerHTML = h;
+  h += `<h3>Nhãn thuốc FDA (openFDA)</h3><div id="evalFda" class="muted">Đang tra nhãn thuốc...</div></div>`; $("#evalOut").innerHTML = h;
+  renderFda([...new Set(local.items.map(x=>x.name))], $("#evalFda"));
   // Lớp 2: Gemini
   if(!hasAI()){ $("#evalOut").innerHTML += `<div class="card muted">Chưa cài khóa Gemini nên chưa có đánh giá AI (liều, chỉ định, chống chỉ định theo bệnh nhân).</div>`; return; }
   $("#evalMsg").innerHTML = `<span class="spin" style="border-color:#1f6feb;border-top-color:transparent"></span> AI đang đánh giá...`;

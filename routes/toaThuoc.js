@@ -90,4 +90,59 @@ router.get('/ddinter/:code', async (req, res) => {
   }
 });
 
+// Tra DDInter ngay trên máy chủ: trình duyệt chỉ gửi danh sách thuốc, không phải tải ~13 MB CSV
+const DD_LV = { major: 3, moderate: 2, minor: 1, unknown: 0 };
+let ddIndex = null, ddLoading = null;
+function parseCsvLine(line) {
+  const r = []; let cur = '', q = false;
+  for (let i = 0; i < line.length; i++) {
+    const c = line[i];
+    if (q) { if (c === '"') { if (line[i + 1] === '"') { cur += '"'; i++; } else q = false; } else cur += c; }
+    else if (c === '"') q = true; else if (c === ',') { r.push(cur); cur = ''; } else cur += c;
+  }
+  r.push(cur); return r;
+}
+async function loadDdIndex() {
+  if (ddIndex) return ddIndex;
+  if (!ddLoading) ddLoading = (async () => {
+    const names = new Map(), pairs = new Map();
+    await Promise.all([...DD_CODES].map(async code => {
+      try {
+        const lines = fs.readFileSync(await getDdFile(code), 'utf8').split(/\r?\n/);
+        const h = parseCsvLine(lines[0]).map(x => x.trim().toLowerCase());
+        const iA = h.indexOf('drug_a'), iB = h.indexOf('drug_b'), iL = h.indexOf('level');
+        for (let i = 1; i < lines.length; i++) {
+          if (!lines[i]) continue;
+          const c = parseCsvLine(lines[i]); const a = c[iA]?.trim(), b = c[iB]?.trim();
+          if (!a || !b) continue;
+          const ka = a.toLowerCase(), kb = b.toLowerCase();
+          names.set(ka, a); names.set(kb, b);
+          pairs.set(ka < kb ? ka + '|' + kb : kb + '|' + ka, DD_LV[(c[iL] || '').trim().toLowerCase()] ?? 0);
+        }
+      } catch (e) { console.warn('[toa-thuoc] DDInter', code, e.message); }
+    }));
+    if (names.size) ddIndex = { names, pairs };
+    return { names, pairs };
+  })().finally(() => { ddLoading = null; });
+  return ddLoading;
+}
+
+router.get('/ddinter-names', async (req, res) => {
+  const { names, pairs } = await loadDdIndex();
+  res.set('Cache-Control', 'public, max-age=86400');
+  res.json({ names: [...names.values()], pairCount: pairs.size });
+});
+
+router.post('/interactions', express.json({ limit: '20kb' }), async (req, res) => {
+  const list = Array.isArray(req.body?.names) ? req.body.names : [];
+  const ns = [...new Set(list.filter(x => typeof x === 'string').map(x => x.trim().toLowerCase()).filter(Boolean))].slice(0, 40);
+  const { names, pairs } = await loadDdIndex();
+  const out = [];
+  for (let i = 0; i < ns.length; i++) for (let j = i + 1; j < ns.length; j++) {
+    const k = ns[i] < ns[j] ? ns[i] + '|' + ns[j] : ns[j] + '|' + ns[i];
+    if (pairs.has(k)) out.push({ key: k, level: pairs.get(k) });
+  }
+  res.json({ known: ns.filter(n => names.has(n)), pairs: out });
+});
+
 module.exports = router;
