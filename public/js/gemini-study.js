@@ -15,16 +15,20 @@
     '.bslam-gemini-wrap{position:relative;display:inline-flex;align-items:center;vertical-align:middle;margin-left:12px;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;z-index:50;line-height:1.4;}',
     '.bslam-gemini-wrap.bslam-fixed{position:fixed;left:16px;bottom:16px;margin:0;z-index:9990;}',
     '.bslam-gemini-btn{display:inline-flex;align-items:center;gap:6px;background:#136870;color:#fff!important;border:1px solid #0e5258;padding:6px 13px;border-radius:6px;font-size:13px;font-weight:600;line-height:1.4;cursor:pointer;box-shadow:0 2px 6px rgba(19,104,112,.22);transition:background .15s ease,transform .1s ease;text-decoration:none!important;white-space:nowrap;font-family:inherit;letter-spacing:normal;text-transform:none;}',
+    '.bslam-gemini-btn span{color:#fff!important;font:inherit;background:none!important;-webkit-text-fill-color:#fff;}',
+    '.bslam-gemini-item strong,.bslam-gemini-item span{-webkit-text-fill-color:currentColor;}',
     '.bslam-gemini-btn:hover{background:#0e5258;transform:translateY(-1px);}',
     '.bslam-gemini-menu{position:absolute;top:calc(100% + 6px);right:0;width:310px;max-width:calc(100vw - 24px);background:#fff;border:1px solid #d5e3e5;border-radius:8px;box-shadow:0 12px 28px rgba(15,29,31,.16);padding:6px;display:none;flex-direction:column;gap:3px;text-align:left;z-index:9999;}',
     '.bslam-gemini-fixed-menu .bslam-gemini-menu,.bslam-gemini-wrap.bslam-fixed .bslam-gemini-menu{top:auto;bottom:calc(100% + 6px);left:0;right:auto;}',
+    '.bslam-gemini-wrap.bslam-inactions{margin-left:0;margin-right:8px;}',
+    '.bslam-gemini-wrap.bslam-inbar{margin-left:auto;margin-right:8px;}',
     '.bslam-gemini-menu.open{display:flex;}',
     '.bslam-gemini-item{display:flex;flex-direction:column;padding:8px 10px;border-radius:6px;border:none;background:transparent;cursor:pointer;text-align:left;transition:background .12s;font-family:inherit;}',
     '.bslam-gemini-item:hover{background:#f0f7f8;}',
     '.bslam-gemini-item strong{font-size:13px;color:#0f292c;font-weight:600;}',
     '.bslam-gemini-item span{font-size:11.5px;color:#527074;margin-top:2px;font-weight:400;}',
     '.bslam-gemini-toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f292c;color:#fff;padding:12px 16px;border-radius:8px;font-size:13px;font-family:system-ui,-apple-system,sans-serif;box-shadow:0 10px 25px rgba(0,0,0,.25);z-index:99999;max-width:min(360px,calc(100vw - 32px));line-height:1.45;}',
-    '@media (max-width:640px){.bslam-gemini-wrap{display:flex;margin-left:0;margin-top:8px;}.bslam-gemini-wrap.bslam-fixed{display:inline-flex;margin:0;}.bslam-gemini-menu{left:0;right:auto;width:280px;}}'
+    '@media (max-width:640px){.bslam-gemini-wrap{display:flex;margin-left:0;margin-top:8px;}.bslam-gemini-wrap.bslam-fixed,.bslam-gemini-wrap.bslam-inbar,.bslam-gemini-wrap.bslam-inactions{display:inline-flex;margin-top:0;}.bslam-gemini-wrap.bslam-inbar{margin-left:auto;}.bslam-gemini-menu{width:280px;}.bslam-gemini-wrap:not(.bslam-inactions):not(.bslam-inbar) .bslam-gemini-menu{left:0;right:auto;}.bslam-gemini-btn{padding:6px 10px;font-size:12.5px;}}'
   ].join('\n');
   document.head.appendChild(style);
 
@@ -160,6 +164,13 @@
       e.stopPropagation();
       e.preventDefault();
       menu.classList.toggle('open');
+      if (menu.classList.contains('open')) {
+        // Mở menu về phía còn chỗ trống để không tràn ra ngoài màn hình
+        var r = btn.getBoundingClientRect();
+        var mw = menu.offsetWidth || 300;
+        if (r.left + mw <= window.innerWidth - 8) { menu.style.left = '0'; menu.style.right = 'auto'; }
+        else { menu.style.left = 'auto'; menu.style.right = '0'; }
+      }
     });
     document.addEventListener('click', function () { menu.classList.remove('open'); });
 
@@ -171,27 +182,45 @@
   // App Tự học (/apps/...): gắn cạnh tiêu đề bài học. Trang blog: chỉ gắn ở trang bài viết / trang xem bài học.
   var isStudyApp = location.pathname.indexOf('/apps/') === 0;
 
-  function findHeading() {
+  function visible(el) {
+    return !!(el && (el.offsetWidth || el.offsetHeight || el.getClientRects().length));
+  }
+
+  // Trả về [phần tử, cách gắn]. App Tự học: luôn đặt ở thanh trên cùng của sách (không đổi khi chuyển chương/tab).
+  function findTarget() {
     if (!isStudyApp) {
-      return document.querySelector('#content-wrapper-box h1#default-header, .wrapper-page h1');
+      var h = document.querySelector('#content-wrapper-box h1#default-header, .wrapper-page h1');
+      return h ? [h, 'append'] : null;
     }
-    return document.querySelector(
-      'main h1, article h1, .lesson-header h1, .post-title, main h2, h1'
-    );
+    var act = document.querySelector('header .top-actions, .topbar .top-actions');
+    if (visible(act)) return [act, 'prepend'];
+    var hh = document.querySelector('header h1');
+    if (visible(hh)) return [hh, 'append'];
+    var hdr = document.querySelector('header#topbar, header.topbar, body > header, header');
+    if (visible(hdr)) return [hdr, 'bar'];
+    var hs = document.querySelectorAll('main h1, article h1, main h2, h1, h2');
+    for (var i = 0; i < hs.length; i++) if (visible(hs[i])) return [hs[i], 'append'];
+    return null;
   }
 
   function mountButton(allowFallback) {
     if (wrap && wrap.isConnected) return true;
     if (!wrap) wrap = buildWidget();
-    var heading = findHeading();
-    if (heading) {
-      wrap.classList.remove('bslam-fixed');
-      heading.appendChild(wrap);
+    var t = findTarget();
+    wrap.classList.remove('bslam-fixed', 'bslam-inbar', 'bslam-inactions');
+    if (t) {
+      if (t[1] === 'prepend') {
+        wrap.classList.add('bslam-inactions');
+        t[0].insertBefore(wrap, t[0].firstChild);
+      } else {
+        if (t[1] === 'bar') wrap.classList.add('bslam-inbar');
+        t[0].appendChild(wrap);
+      }
       wrap.dataset.mounted = '1';
       return true;
     }
     if (allowFallback) {
-      // Không có tiêu đề phù hợp: nút nổi góc dưới bên trái (bên phải đã có hộp ủng hộ & nút lên đầu trang)
+      // Không có chỗ phù hợp: nút nổi góc dưới bên trái (bên phải đã có hộp ủng hộ & nút lên đầu trang)
       wrap.classList.add('bslam-fixed');
       document.body.appendChild(wrap);
       wrap.dataset.mounted = '1';
