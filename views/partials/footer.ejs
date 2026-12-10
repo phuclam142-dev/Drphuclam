@@ -14,6 +14,23 @@
     </div>
   </footer>
 
+  <div id="donate-box" aria-label="Ủng hộ tác giả">
+    <button type="button" id="donate-close" title="Ẩn" aria-label="Ẩn">&times;</button>
+    <div class="donate-title">Nếu bổ ích, ủng hộ tôi ly cf nhé!</div>
+    <img src="/images/donate-qr.jpg" alt="Mã QR ủng hộ BS Lâm" width="120" height="120" loading="lazy">
+  </div>
+  <script>
+    (function () {
+      var box = document.getElementById('donate-box');
+      if (!box) return;
+      try { if (sessionStorage.getItem('donateHidden') === '1') box.style.display = 'none'; } catch (e) {}
+      document.getElementById('donate-close').addEventListener('click', function () {
+        box.style.display = 'none';
+        try { sessionStorage.setItem('donateHidden', '1'); } catch (e) {}
+      });
+    })();
+  </script>
+
   <button type="button" id="back-top" title="Lên đầu trang" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">↑</button>
 </body>
 </html>
