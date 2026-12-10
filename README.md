@@ -41,3 +41,11 @@ Phù hợp khi muốn web online liên tục 24/7 kể cả lúc tắt máy tín
 ## Kết nối Google Drive (15GB miễn phí)
 - **Cách đơn giản nhất:** Dán trực tiếp link chia sẻ Google Drive / Docs / Slides vào mục **Tài liệu** hoặc nút **☁️ Chèn Drive** khi viết bài — web tự động nhúng khung xem trực tiếp.
 - **Tự động tải thẳng từ web lên Drive:** Vào **Quản trị → Cài đặt → Kết nối Google Drive** (dùng quyền hẹp `drive.file`, tuyệt đối không đọc các file cá nhân khác trên Drive của bạn).
+
+## App Dịch sách PDF y khoa (`/dich-sach/`)
+- Mã nguồn nằm trong thư mục `dich-sach/` (React + Node, chuyển từ app Google AI Studio "Dịch Sách PDF Y Khoa").
+- Web chính tự khởi động app này như tiến trình con (chỉ nghe `127.0.0.1:3311`) và chuyển tiếp mọi yêu cầu `/dich-sach/*` sang nó (`services/dichSachApp.js`). Menu trên cùng có mục **Dịch sách**.
+- Cài & build lần đầu trên máy: `npm run build:dich-sach` (Render tự chạy trong `buildCommand`). Tắt app: đặt `DICHSACH_DISABLED=1`.
+- Font tiếng Việt Noto Serif / Noto Sans (SIL OFL) đi kèm trong `dich-sach/fonts/`, nhúng nguyên bộ để không mất chữ.
+- Thao tác xoá sách, xoá thuật ngữ, nhập CSV hàng loạt, xoá cache chỉ dành cho bác sĩ đã đăng nhập `/admin`. Khách vẫn thêm/sửa được thuật ngữ.
+- Lưu ý: dữ liệu của app dịch (sách đã dịch, thuật ngữ thêm mới, cache) nằm trong `dich-sach/data/` trên ổ đĩa máy chủ; trên Render gói miễn phí ổ đĩa bị xoá mỗi lần khởi động lại.

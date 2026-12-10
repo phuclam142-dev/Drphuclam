@@ -17,6 +17,7 @@ const UPLOAD_ROOT = process.env.UPLOAD_DIR
 const { initDb } = require('./db/database');
 const SqliteSessionStore = require('./db/sessionStore');
 const { securityHeaders, ensureCsrfToken } = require('./middleware/security');
+const dichSachApp = require('./services/dichSachApp');
 
 async function startServer() {
   const db = await initDb();
@@ -38,8 +39,26 @@ async function startServer() {
   app.set('view engine', 'ejs');
   app.set('views', path.join(__dirname, 'views'));
 
+  const sessionMiddleware = session({
+    store: new SqliteSessionStore(db),
+    secret: process.env.SESSION_SECRET || 'doctor-blog-secret-key-change-in-production',
+    resave: false,
+    saveUninitialized: false,
+    cookie: {
+      maxAge: 7 * 24 * 60 * 60 * 1000,
+      httpOnly: true,
+      sameSite: 'lax',
+      secure: process.env.NODE_ENV === 'production' && process.env.COOKIE_SECURE === '1'
+    }
+  });
+
   // Security headers & body parsers
   app.use(securityHeaders);
+
+  // App Dịch sách PDF Y khoa tại /dich-sach/ (đặt trước body parser để không làm hỏng luồng upload PDF)
+  dichSachApp.start();
+  app.use(dichSachApp.MOUNT, sessionMiddleware, dichSachApp.proxy);
+
   app.use(express.json());
   app.use(express.urlencoded({ extended: true }));
 
@@ -69,18 +88,7 @@ async function startServer() {
     }
   });
 
-  app.use(session({
-    store: new SqliteSessionStore(db),
-    secret: process.env.SESSION_SECRET || 'doctor-blog-secret-key-change-in-production',
-    resave: false,
-    saveUninitialized: false,
-    cookie: {
-      maxAge: 7 * 24 * 60 * 60 * 1000,
-      httpOnly: true,
-      sameSite: 'lax',
-      secure: process.env.NODE_ENV === 'production' && process.env.COOKIE_SECURE === '1'
-    }
-  }));
+  app.use(sessionMiddleware);
 
   // CSRF & session locals available in all templates
   app.use(ensureCsrfToken);
