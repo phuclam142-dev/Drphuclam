@@ -61,6 +61,9 @@ async function startServer() {
   dichSachApp.start();
   app.use(dichSachApp.MOUNT, sessionMiddleware, dichSachApp.proxy);
 
+  // Đánh giá toa thuốc: proxy Gemini (tự đặt giới hạn body 8mb nên mount trước express.json)
+  app.use('/api/toa-thuoc', require('./routes/toaThuoc'));
+
   app.use(express.json());
   app.use(express.urlencoded({ extended: true }));
 

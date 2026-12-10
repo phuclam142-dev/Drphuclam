@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đánh giá toa thuốc & Tra tương tác</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2430;--mute:#647084;--line:#dde2ea;--pri:#1f6feb;
+--ci:#8b0000;--major:#d1242f;--mod:#d97706;--minor:#2f81f7;--unk:#8b949e;--ok:#1a7f37}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:#0d2a4a;color:#fff;padding:14px 16px}header h1{margin:0;font-size:18px}header p{margin:2px 0 0;font-size:12px;opacity:.8}
+nav{display:flex;gap:4px;padding:8px 12px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;overflow-x:auto}
+nav button{border:0;background:none;padding:8px 12px;border-radius:8px;font-weight:600;color:var(--mute);cursor:pointer;white-space:nowrap}
+nav button.on{background:#e8f0fe;color:var(--pri)}
+main{max-width:920px;margin:0 auto;padding:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}
+h2{font-size:16px;margin:0 0 10px}h3{font-size:14px;margin:12px 0 6px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,select,textarea{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;width:100%}
+.btn{border:0;background:var(--pri);color:#fff;padding:9px 14px;border-radius:8px;font-weight:600;cursor:pointer}
+.btn.sec{background:#eef1f5;color:var(--ink)}.btn:disabled{opacity:.5;cursor:default}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{background:#eef1f5;border-radius:16px;padding:4px 6px 4px 12px;display:flex;align-items:center;gap:4px}
+.chip button{border:0;background:none;cursor:pointer;font-size:16px;color:var(--mute)}
+.chip.unk{background:#fff4e5}
+.res{border-left:4px solid var(--unk);padding:8px 10px;margin:8px 0;background:#fafbfc;border-radius:0 8px 8px 0}
+.l4{border-color:var(--ci)}.l3{border-color:var(--major)}.l2{border-color:var(--mod)}.l1{border-color:var(--minor)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 8px;border-radius:10px;color:#fff;background:var(--unk);margin-right:6px}
+.t4{background:var(--ci)}.t3{background:var(--major)}.t2{background:var(--mod)}.t1{background:var(--minor)}
+.src{font-size:12px;color:var(--mute)}.muted{color:var(--mute);font-size:13px}
+.warn{background:#fff8e1;border:1px solid #f0d58c;border-radius:8px;padding:8px 10px;font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}
+td input{padding:5px 6px}.low{background:#fff4c2}
+.hide{display:none}#prev{max-width:100%;max-height:320px;border-radius:8px;margin-top:8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}@media(max-width:600px){.grid2{grid-template-columns:1fr}table{font-size:13px}}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid #fff;border-top-color:transparent;border-radius:50%;animation:s 1s linear infinite;vertical-align:-2px}
+@keyframes s{to{transform:rotate(360deg)}}
+@media(max-width:600px){#rxTable thead{display:none}#rxTable tr{display:block;border:1px solid var(--line);border-radius:8px;margin-bottom:8px;padding:6px}#rxTable td{display:block;border:0;padding:3px}#rxTable td[data-l]:before{content:attr(data-l);font-size:12px;color:var(--mute)}}
+footer{font-size:12px;color:var(--mute);text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header><h1>Đánh giá toa thuốc & Tra tương tác thuốc</h1><p>Công cụ hỗ trợ dành cho nhân viên y tế, không thay thế quyết định lâm sàng.</p></header>
+<nav>
+  <button data-tab="toa" class="on">📷 Đánh giá toa</button>
+  <button data-tab="tt">💊 Tra tương tác</button>
+  <button data-tab="cd">⚙️ Cài đặt</button>
+</nav>
+<main>
+
+<!-- ============ TAB ĐÁNH GIÁ TOA ============ -->
+<section id="tab-toa">
+  <div id="noKey" class="warn hide">Chưa cài khóa Gemini API. Vào <b>Cài đặt</b> để nhập khóa. Vẫn có thể nhập thuốc thủ công ở bước 2.</div>
+  <div class="card">
+    <h2>1. Tải ảnh toa thuốc</h2>
+    <input type="file" id="img" accept="image/*">
+    <img id="prev" class="hide" alt="">
+    <div class="row" style="margin-top:8px"><button class="btn" id="btnRead" disabled>Đọc toa bằng AI</button><span id="readMsg" class="muted"></span></div>
+  </div>
+
+  <div class="card">
+    <h2>2. Kiểm tra & sửa thông tin đọc được</h2>
+    <p class="muted">AI có thể đọc sai chữ viết tay. Ô tô vàng là chỗ AI không chắc.</p>
+    <div class="grid2">
+      <label>Chẩn đoán<input id="dx"></label>
+      <label>Tuổi / Cân nặng (kg)<div class="row" style="flex-wrap:nowrap"><input id="age" placeholder="tuổi"><input id="wt" placeholder="kg"></div></label>
+      <label>Giới / thai kỳ<select id="preg"><option value="">Không rõ</option><option value="no">Nam / không có thai</option><option value="preg">Đang có thai</option><option value="lact">Đang cho con bú</option><option value="fertile">Nữ trong tuổi sinh đẻ</option></select></label>
+      <label>Chức năng gan/thận<input id="organ" placeholder="VD: eGFR 40, men gan tăng..."></label>
+    </div>
+    <div style="overflow-x:auto;margin-top:10px">
+    <table id="rxTable"><thead><tr><th>Thuốc (trên toa)</th><th>Hoạt chất (INN)</th><th>Hàm lượng</th><th>Liều / cách dùng</th><th>Đường</th><th>Số ngày</th><th></th></tr></thead>
+    <tbody id="rxBody"></tbody></table></div>
+    <div class="row" style="margin-top:8px"><button class="btn sec" id="btnAddRow">+ Thêm thuốc</button></div>
+  </div>
+
+  <div class="card">
+    <h2>3. Đánh giá</h2>
+    <div class="row"><button class="btn" id="btnEval">Đánh giá toa</button><span id="evalMsg" class="muted"></span></div>
+    <div id="evalOut"></div>
+  </div>
+</section>
+
+<!-- ============ TAB TRA TƯƠNG TÁC ============ -->
+<section id="tab-tt" class="hide">
+  <div class="card">
+    <h2>Tra tương tác thuốc</h2>
+    <div class="row" style="flex-wrap:nowrap"><input id="ttIn" list="dl" placeholder="Gõ tên hoạt chất, Enter để thêm"><button class="btn" id="ttAdd">Thêm</button></div>
+    <datalist id="dl"></datalist>
+    <div class="chips" id="ttChips"></div>
+    <div class="row"><button class="btn" id="ttCheck">Kiểm tra tương tác</button><button class="btn sec" id="ttClear">Xóa hết</button></div>
+    <p class="muted" id="dbStat"></p>
+  </div>
+  <div id="ttOut"></div>
+  <div class="card">
+    <h3>Tra chéo trên công cụ khác</h3>
+    <p class="muted">Bấm "Sao chép danh sách" rồi mở công cụ và dán từng thuốc.</p>
+    <div class="row">
+      <button class="btn sec" id="ttCopy">Sao chép danh sách</button>
+      <a class="btn sec" target="_blank" rel="noopener" href="https://reference.medscape.com/drug-interactionchecker">Medscape</a>
+      <a class="btn sec" target="_blank" rel="noopener" href="https://www.drugs.com/drug_interactions.html">Drugs.com</a>
+      <a class="btn sec" target="_blank" rel="noopener" href="https://ddinter2.scbdd.com/">DDInter 2.0</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TAB CÀI ĐẶT ============ -->
+<section id="tab-cd" class="hide">
+  <div class="card">
+    <h2>Khóa Gemini API</h2>
+    <p id="srvStat" class="warn"></p>
+    <p class="muted">Không bắt buộc nếu máy chủ đã cài khóa. Khóa riêng (nếu nhập) được ưu tiên dùng. Lấy khóa miễn phí tại aistudio.google.com → Get API key. Khóa chỉ lưu trong trình duyệt của máy này, không gửi về máy chủ web.</p>
+    <input id="key" type="password" placeholder="AIza...">
+    <h3>Model</h3>
+    <input id="model" placeholder="gemini-flash-latest">
+    <div class="row" style="margin-top:10px"><button class="btn" id="saveKey">Lưu</button><button class="btn sec" id="testKey">Thử kết nối</button><button class="btn sec" id="delKey">Xóa khóa</button><span id="keyMsg" class="muted"></span></div>
+    <div class="warn" style="margin-top:10px">Lưu ý dữ liệu: ở gói miễn phí, Google có thể dùng nội dung gửi lên (kể cả ảnh toa) để cải tiến sản phẩm. Nên che tên bệnh nhân trước khi chụp, hoặc bật thanh toán (gói trả phí) để dữ liệu không bị dùng. Kiểm tra lại điều khoản Gemini API về việc dùng trong y tế.</div>
+  </div>
+  <div class="card">
+    <h2>Nguồn dữ liệu</h2>
+    <p class="muted">Tương tác: (1) bộ quy tắc biên soạn sẵn, ưu tiên da liễu, cần BS duyệt; (2) DDInter 2.0, Đại học Trung Nam, giấy phép CC BY-NC-SA 4.0, chỉ dùng phi thương mại, ghi nguồn. Chỉ có mức độ, không có cơ chế.</p>
+  </div>
+</section>
+</main>
+<footer>Dữ liệu tương tác một phần từ DDInter (ddinter2.scbdd.com), CC BY-NC-SA 4.0. Kết quả chỉ mang tính tham khảo.</footer>
+
+<script src="rules.js"></script>
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const LV = {4:"Chống chỉ định",3:"Nặng",2:"Trung bình",1:"Nhẹ",0:"Chưa rõ mức độ"};
+const store = { get:k=>{try{return localStorage.getItem(k)}catch(e){return null}}, set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}, del:k=>{try{localStorage.removeItem(k)}catch(e){}} };
+
+// ---------- Tabs ----------
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach(x => x.classList.toggle("on", x === b));
+  ["toa","tt","cd"].forEach(t => $("#tab-"+t).classList.toggle("hide", t !== b.dataset.tab));
+});
+
+// ---------- Chuẩn hóa tên ----------
+const COMBOS = { "co-trimoxazole":["sulfamethoxazole","trimethoprim"], "sulfamethoxazole/trimethoprim":["sulfamethoxazole","trimethoprim"] };
+function norm(n){
+  let s = String(n||"").toLowerCase().trim().replace(/\s+/g," ");
+  if (ALIASES[s]) s = ALIASES[s];
+  const plain = s.normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/đ/g,"d");
+  if (ALIASES[plain]) s = ALIASES[plain];
+  return s;
+}
+function expand(names){ // -> mảng {orig, name}
+  const out = [];
+  names.forEach(o => { const n = norm(o); (COMBOS[n] || n.split(/\s*(?:\+|\/| and | và )\s*/)).forEach(x => x && out.push({orig:o, name:norm(x)})); });
+  return out;
+}
+const groupsOf = name => Object.keys(DRUG_GROUPS).filter(g => DRUG_GROUPS[g].includes(name));
+const matchSide = (side, name) => side.some(x => x[0]==="@" ? DRUG_GROUPS[x.slice(1)]?.includes(name) : x===name);
+
+// ---------- DDInter ----------
+// Đặt các file ddinter_downloads_code_*.csv (tải từ DDInter) vào thư mục data/
+const DD = { names:new Map(), pairs:new Map(), loaded:false };
+const DD_FILES = ["A","B","D","H","L","P","R","V"].map(c => `data/ddinter_downloads_code_${c}.csv`);
+const DD_LV = {major:3, moderate:2, minor:1, unknown:0};
+function parseCSVLine(line){ const r=[];let cur="",q=false; for(let i=0;i<line.length;i++){const c=line[i]; if(q){ if(c==='"'){ if(line[i+1]==='"'){cur+='"';i++} else q=false } else cur+=c } else if(c==='"') q=true; else if(c===','){r.push(cur);cur=""} else cur+=c } r.push(cur); return r; }
+async function loadDD(){
+  let rows = 0;
+  await Promise.all(DD_FILES.map(async f => {
+    try{
+      const res = await fetch(f); if(!res.ok) return;
+      const lines = (await res.text()).split(/\r?\n/);
+      const h = parseCSVLine(lines[0]).map(x=>x.trim().toLowerCase());
+      const iA=h.indexOf("drug_a"), iB=h.indexOf("drug_b"), iL=h.indexOf("level");
+      for(let i=1;i<lines.length;i++){
+        if(!lines[i]) continue; const c = parseCSVLine(lines[i]);
+        const a=c[iA]?.trim(), b=c[iB]?.trim(); if(!a||!b) continue;
+        const ka=a.toLowerCase(), kb=b.toLowerCase();
+        DD.names.set(ka,a); DD.names.set(kb,b);
+        DD.pairs.set(ka<kb? ka+"|"+kb : kb+"|"+ka, DD_LV[(c[iL]||"").trim().toLowerCase()] ?? 0); rows++;
+      }
+    }catch(e){}
+  }));
+  DD.loaded = DD.names.size>0;
+  $("#dbStat").textContent = DD.loaded ? `DDInter: ${DD.names.size} hoạt chất, ${DD.pairs.size} cặp tương tác.` : "Chưa có dữ liệu DDInter (thư mục data/). Đang chỉ dùng bộ quy tắc biên soạn sẵn.";
+  const all = new Set([...DD.names.values(), ...Object.values(DRUG_GROUPS).flat()]);
+  $("#dl").innerHTML = [...all].sort().map(n=>`<option value="${esc(n)}">`).join("");
+}
+loadDD();
+
+// ---------- Kiểm tra tương tác (dùng chung) ----------
+function checkInteractions(names){
+  const items = expand(names), out = [], seen = new Set();
+  for(let i=0;i<items.length;i++) for(let j=i+1;j<items.length;j++){
+    const A=items[i].name, B=items[j].name; if(A===B) continue;
+    const key = A<B? A+"|"+B : B+"|"+A; if(seen.has(key)) continue; seen.add(key);
+    const hits = [];
+    LOCAL_RULES.forEach(r => { if((matchSide(r.a,A)&&matchSide(r.b,B))||(matchSide(r.a,B)&&matchSide(r.b,A))) hits.push({level:r.level, mech:r.mech, manage:r.manage, src:"Quy tắc biên soạn — "+r.src}); });
+    if(DD.pairs.has(key)) hits.push({level:DD.pairs.get(key), mech:"", manage:"", src:"DDInter 2.0"});
+    if(hits.length) out.push({a:items[i], b:items[j], level:Math.max(...hits.map(h=>h.level)), hits});
+  }
+  // Trùng nhóm điều trị
+  const dups = [];
+  DUP_GROUPS.forEach(g => { const m = [...new Set(items.filter(x=>DRUG_GROUPS[g].includes(x.name)).map(x=>x.name))]; if(m.length>1) dups.push({group:GROUP_LABEL[g]||g, drugs:m}); });
+  const ruleNames = new Set(LOCAL_RULES.flatMap(r=>[...r.a,...r.b]).filter(x=>x[0]!=="@"));
+  const known = items.filter(x => DD.names.has(x.name) || ruleNames.has(x.name) || groupsOf(x.name).length || PREGNANCY_AVOID[x.name]);
+  const unknown = items.filter(x => !known.includes(x)).map(x=>x.name);
+  return { inter: out.sort((x,y)=>y.level-x.level), dups, unknown, items };
+}
+function renderInteractions(r){
+  let h = "";
+  if(r.unknown.length && DD.loaded) h += `<div class="warn">Không tìm thấy trong dữ liệu: <b>${esc(r.unknown.join(", "))}</b>. Kiểm tra lại tên hoạt chất (dùng tên INN tiếng Anh).</div>`;
+  h += `<h3>Tương tác thuốc–thuốc (${r.inter.length})</h3>`;
+  if(!r.inter.length) h += `<p class="muted">Không phát hiện tương tác trong dữ liệu hiện có. Điều này không có nghĩa là chắc chắn an toàn.</p>`;
+  r.inter.forEach(x => {
+    h += `<div class="res l${x.level}"><span class="tag t${x.level}">${LV[x.level]}</span><b>${esc(x.a.name)}</b> ↔ <b>${esc(x.b.name)}</b>`;
+    x.hits.forEach(t => { h += `<div style="margin-top:4px">${t.mech?esc(t.mech)+" ":""}${t.manage?"<br><b>Xử trí:</b> "+esc(t.manage):""}<div class="src">${esc(t.src)}${t.src==="DDInter 2.0"?" — mức "+LV[t.level]:""}</div></div>`; });
+    h += `</div>`;
+  });
+  if(r.dups.length){ h += `<h3>Trùng nhóm điều trị</h3>`; r.dups.forEach(d => h += `<div class="res l2"><span class="tag t2">Trùng nhóm</span>${esc(d.group)}: <b>${esc(d.drugs.join(", "))}</b></div>`); }
+  return h;
+}
+
+// ---------- TAB TRA TƯƠNG TÁC ----------
+let ttList = [];
+function drawChips(){ $("#ttChips").innerHTML = ttList.map((n,i)=>`<span class="chip">${esc(n)}<button data-i="${i}" aria-label="xóa">×</button></span>`).join(""); }
+$("#ttChips").onclick = e => { if(e.target.dataset.i!==undefined){ ttList.splice(+e.target.dataset.i,1); drawChips(); } };
+function ttAdd(){ const v=$("#ttIn").value.trim(); if(v && !ttList.includes(v)){ ttList.push(v); drawChips(); } $("#ttIn").value=""; $("#ttIn").focus(); }
+$("#ttAdd").onclick = ttAdd; $("#ttIn").onkeydown = e => { if(e.key==="Enter"){ e.preventDefault(); ttAdd(); } };
+$("#ttClear").onclick = () => { ttList=[]; drawChips(); $("#ttOut").innerHTML=""; };
+$("#ttCheck").onclick = () => { if(ttList.length<2){ $("#ttOut").innerHTML=`<div class="card muted">Cần ít nhất 2 thuốc.</div>`; return; } $("#ttOut").innerHTML = `<div class="card">${renderInteractions(checkInteractions(ttList))}</div>`; };
+$("#ttCopy").onclick = async () => { const t = expand(ttList).map(x=>x.name).join("\n"); try{ await navigator.clipboard.writeText(t); $("#ttCopy").textContent="Đã sao chép ✓"; }catch(e){ prompt("Sao chép danh sách:", t); } };
+
+// ---------- CÀI ĐẶT ----------
+$("#key").value = store.get("gemKey")||""; $("#model").value = store.get("gemModel")||"gemini-flash-latest";
+const getKey = () => store.get("gemKey")||"";
+const getModel = () => store.get("gemModel")||"gemini-flash-latest";
+function refreshKeyWarn(){ $("#noKey").classList.toggle("hide", hasAI()); $("#btnRead").disabled = !hasAI() || !imgData; }
+$("#saveKey").onclick = () => { store.set("gemKey",$("#key").value.trim()); store.set("gemModel",$("#model").value.trim()||"gemini-flash-latest"); $("#keyMsg").textContent="Đã lưu."; refreshKeyWarn(); };
+$("#delKey").onclick = () => { store.del("gemKey"); $("#key").value=""; $("#keyMsg").textContent="Đã xóa."; refreshKeyWarn(); };
+$("#testKey").onclick = async () => { $("#keyMsg").textContent="Đang thử..."; try{ const t = await gemini([{text:"Trả lời đúng một từ: OK"}]); $("#keyMsg").textContent="Kết nối được ✓ ("+t.slice(0,20)+")"; }catch(e){ $("#keyMsg").textContent="Lỗi: "+e.message; } };
+
+// ---------- Gọi Gemini ----------
+let SERVER_AI = false;
+fetch("/api/toa-thuoc/status").then(r=>r.ok?r.json():{}).then(j=>{ SERVER_AI=!!j.server; if(j.model && !store.get("gemModel")) $("#model").value=j.model; refreshKeyWarn(); $("#srvStat").textContent = SERVER_AI ? "Máy chủ đã cài khóa Gemini — người dùng không cần nhập khóa." : "Máy chủ chưa cài khóa Gemini (biến GEMINI_API_KEY trên Render)."; }).catch(()=>{});
+const hasAI = () => !!getKey() || SERVER_AI;
+async function gemini(parts, schema){
+  const key = getKey(); let res;
+  if(key){
+    const body = { contents:[{role:"user", parts}] };
+    if(schema) body.generationConfig = { responseMimeType:"application/json", responseSchema:schema };
+    res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(getModel())}:generateContent`, {
+      method:"POST", headers:{"Content-Type":"application/json","x-goog-api-key":key}, body:JSON.stringify(body) });
+  } else if(SERVER_AI){
+    res = await fetch("/api/toa-thuoc/gemini", { method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({parts, schema}) });
+  } else throw new Error("Chưa có khóa API");
+  const j = await res.json().catch(()=>({}));
+  if(!res.ok) throw new Error(j.error?.message || ("HTTP "+res.status));
+  const txt = (j.candidates?.[0]?.content?.parts||[]).filter(p=>!p.thought).map(p=>p.text||"").join("");
+  if(!txt) throw new Error("AI không trả kết quả ("+(j.candidates?.[0]?.finishReason||j.promptFeedback?.blockReason||"không rõ")+")");
+  return txt;
+}
+const parseJSON = t => JSON.parse(t.replace(/^```(?:json)?\s*|\s*```$/g,""));
+
+// ---------- TAB ĐÁNH GIÁ TOA ----------
+let imgData = null;
+$("#img").onchange = async e => {
+  const f = e.target.files[0]; if(!f) return;
+  const url = URL.createObjectURL(f); const im = new Image(); im.src = url; await im.decode();
+  const sc = Math.min(1, 1600/Math.max(im.width, im.height)); const c = document.createElement("canvas");
+  c.width = Math.round(im.width*sc); c.height = Math.round(im.height*sc); c.getContext("2d").drawImage(im,0,0,c.width,c.height);
+  const d = c.toDataURL("image/jpeg",0.85); imgData = d.split(",")[1];
+  $("#prev").src = d; $("#prev").classList.remove("hide"); URL.revokeObjectURL(url); refreshKeyWarn();
+};
+
+const EXTRACT_SCHEMA = { type:"OBJECT", properties:{
+  diagnosis:{type:"STRING"}, age:{type:"STRING"}, weight:{type:"STRING"}, sex:{type:"STRING"},
+  drugs:{type:"ARRAY", items:{type:"OBJECT", properties:{
+    name_on_rx:{type:"STRING"}, active_ingredients:{type:"STRING", description:"Hoạt chất INN tiếng Anh, nhiều hoạt chất cách nhau bằng ' + '"},
+    strength:{type:"STRING"}, dosage:{type:"STRING", description:"liều mỗi lần, số lần/ngày, thời điểm"}, route:{type:"STRING"},
+    duration_days:{type:"STRING"}, confidence:{type:"NUMBER", description:"0-1, độ chắc chắn khi đọc dòng này"} },
+    required:["name_on_rx","active_ingredients","confidence"] } } },
+  required:["drugs"] };
+
+$("#btnRead").onclick = async () => {
+  const b = $("#btnRead"); b.disabled = true; $("#readMsg").innerHTML = `<span class="spin" style="border-color:#1f6feb;border-top-color:transparent"></span> Đang đọc toa...`;
+  try{
+    const prompt = "Bạn là dược sĩ lâm sàng. Đọc ảnh toa thuốc (có thể viết tay, tiếng Việt). Trích xuất từng thuốc: tên ghi trên toa, hoạt chất (INN tiếng Anh; biệt dược Việt Nam thì quy về hoạt chất; thuốc phối hợp thì liệt kê đủ hoạt chất), hàm lượng, liều dùng, đường dùng, số ngày. Trích chẩn đoán, tuổi, cân nặng, giới nếu có. KHÔNG trích họ tên, địa chỉ, số điện thoại hay mã định danh của bệnh nhân. Chỗ nào đọc không chắc thì ghi đúng như thấy và cho confidence thấp, không tự đoán thêm.";
+    const r = parseJSON(await gemini([{text:prompt},{inline_data:{mime_type:"image/jpeg", data:imgData}}], EXTRACT_SCHEMA));
+    $("#dx").value = r.diagnosis||""; $("#age").value = r.age||""; $("#wt").value = r.weight||"";
+    $("#rxBody").innerHTML = ""; (r.drugs||[]).forEach(addRow);
+    $("#readMsg").textContent = `Đọc được ${(r.drugs||[]).length} thuốc. Hãy đối chiếu với ảnh.`;
+  }catch(e){ $("#readMsg").textContent = "Lỗi: "+e.message; }
+  b.disabled = false;
+};
+
+function addRow(d={}){
+  const tr = document.createElement("tr"); const low = (d.confidence??1) < 0.7 ? "low" : "";
+  const L={name_on_rx:"Thuốc (trên toa)",active_ingredients:"Hoạt chất (INN)",strength:"Hàm lượng",dosage:"Liều / cách dùng",route:"Đường dùng",duration_days:"Số ngày"};
+  tr.innerHTML = Object.keys(L).map(k=>`<td data-l="${L[k]}"><input class="${low}" data-k="${k}" value="${esc(d[k]||"")}"></td>`).join("") + `<td><button class="btn sec" title="Xóa">×</button></td>`;
+  tr.querySelector("button").onclick = () => tr.remove();
+  $("#rxBody").appendChild(tr);
+}
+$("#btnAddRow").onclick = () => addRow();
+function readRows(){ return [...$("#rxBody").rows].map(tr => { const o={}; tr.querySelectorAll("input").forEach(i=>o[i.dataset.k]=i.value.trim()); return o; }).filter(o=>o.active_ingredients||o.name_on_rx); }
+
+const EVAL_SCHEMA = { type:"OBJECT", properties:{
+  summary:{type:"STRING"},
+  issues:{type:"ARRAY", items:{type:"OBJECT", properties:{
+    type:{type:"STRING", description:"Tương tác | Chống chỉ định | Liều | Đường dùng | Trùng nhóm | Thời gian dùng | Chỉ định | Khác"},
+    severity:{type:"INTEGER", description:"4 chống chỉ định, 3 nặng, 2 trung bình, 1 nhẹ"},
+    drugs:{type:"STRING"}, detail:{type:"STRING"}, recommendation:{type:"STRING"}, reference:{type:"STRING"} },
+    required:["type","severity","drugs","detail"] } },
+  per_drug:{type:"ARRAY", items:{type:"OBJECT", properties:{ drug:{type:"STRING"}, dose_ok:{type:"STRING", description:"Phù hợp | Cao | Thấp | Không đủ thông tin"}, note:{type:"STRING"} }, required:["drug","dose_ok"] } } },
+  required:["summary","issues"] };
+
+$("#btnEval").onclick = async () => {
+  const rows = readRows(); if(!rows.length){ $("#evalOut").innerHTML = `<p class="muted">Chưa có thuốc nào.</p>`; return; }
+  const ingr = rows.map(r => r.active_ingredients || r.name_on_rx);
+  const local = checkInteractions(ingr);
+  const pregSel = $("#preg").value; let h = "";
+  // Lớp 1: quy tắc cố định
+  h += `<div class="card"><h2>Lớp 1 — Dữ liệu tương tác (cố định)</h2>${renderInteractions(local)}`;
+  if(pregSel==="preg" || pregSel==="fertile"){
+    const pr = [...new Set(local.items.map(x=>x.name))].filter(n=>PREGNANCY_AVOID[n]);
+    if(pr.length){ h += `<h3>Thai kỳ</h3>` + pr.map(n=>`<div class="res l4"><span class="tag t4">Thai kỳ</span><b>${esc(n)}</b>: ${esc(PREGNANCY_AVOID[n])}${pregSel==="fertile"?" — cần loại trừ có thai và tư vấn tránh thai":""}</div>`).join(""); }
+  }
+  h += `</div>`; $("#evalOut").innerHTML = h;
+  // Lớp 2: Gemini
+  if(!hasAI()){ $("#evalOut").innerHTML += `<div class="card muted">Chưa cài khóa Gemini nên chưa có đánh giá AI (liều, chỉ định, chống chỉ định theo bệnh nhân).</div>`; return; }
+  $("#evalMsg").innerHTML = `<span class="spin" style="border-color:#1f6feb;border-top-color:transparent"></span> AI đang đánh giá...`;
+  try{
+    const ctx = { chan_doan:$("#dx").value, tuoi:$("#age").value, can_nang_kg:$("#wt").value, thai_ky:$("#preg").selectedOptions[0].text, gan_than:$("#organ").value, toa:rows,
+      ket_qua_du_lieu_co_dinh: local.inter.map(x=>`${x.a.name} + ${x.b.name}: ${LV[x.level]}`) };
+    const prompt = "Bạn là dược sĩ lâm sàng hỗ trợ bác sĩ. Đánh giá toa thuốc sau (JSON). Kiểm tra: tương tác thuốc–thuốc, chống chỉ định theo chẩn đoán/tuổi/thai kỳ/gan thận, liều từng thuốc (theo tuổi, cân nặng), đường dùng, trùng nhóm, thời gian dùng, thuốc có hợp chẩn đoán không. Chỉ nêu vấn đề có cơ sở; với mỗi vấn đề ghi nguồn tham chiếu (nhãn thuốc FDA/EMA, Dược thư Quốc gia Việt Nam, hướng dẫn chuyên môn). Không bịa nguồn; nếu không chắc thì ghi 'cần kiểm chứng'. Nếu kết quả dữ liệu cố định khác nhận định của bạn, nói rõ. Trả lời tiếng Việt.\n\n" + JSON.stringify(ctx);
+    const r = parseJSON(await gemini([{text:prompt}], EVAL_SCHEMA));
+    let a = `<div class="card"><h2>Lớp 2 — Nhận định của AI (Gemini)</h2><div class="warn">AI có thể sai. Đối chiếu với lớp 1 và nguồn chính thống trước khi quyết định.</div><p>${esc(r.summary)}</p>`;
+    (r.issues||[]).sort((x,y)=>y.severity-x.severity).forEach(i => {
+      const l = Math.min(4,Math.max(1,i.severity|0));
+      a += `<div class="res l${l}"><span class="tag t${l}">${LV[l]}</span><b>${esc(i.type)}</b> — ${esc(i.drugs)}<div>${esc(i.detail)}</div>${i.recommendation?`<div><b>Đề xuất:</b> ${esc(i.recommendation)}</div>`:""}${i.reference?`<div class="src">Nguồn AI nêu: ${esc(i.reference)}</div>`:""}</div>`;
+    });
+    if(r.per_drug?.length) a += `<h3>Liều từng thuốc</h3><table><tr><th>Thuốc</th><th>Liều</th><th>Ghi chú</th></tr>${r.per_drug.map(p=>`<tr><td>${esc(p.drug)}</td><td>${esc(p.dose_ok)}</td><td>${esc(p.note)}</td></tr>`).join("")}</table>`;
+    a += `<p class="src">Model: ${esc(getModel())} · ${new Date().toLocaleString("vi-VN")}</p><button class="btn sec" onclick="window.print()">In / lưu PDF</button></div>`;
+    $("#evalOut").innerHTML += a; $("#evalMsg").textContent = "";
+  }catch(e){ $("#evalMsg").textContent = "Lỗi AI: "+e.message; }
+};
+refreshKeyWarn();
+</script>
+</body>
+</html>
