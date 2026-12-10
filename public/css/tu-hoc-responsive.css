@@ -1,0 +1,14 @@
+/*
+ * Sửa bố cục khung đọc sách của các app Tự học khi màn hình hẹp
+ * (ví dụ khi mở Gemini trong Chrome hoặc thu nhỏ cửa sổ): mục lục bên trái từng dính (sticky)
+ * phủ kín cột nội dung. Nạp sau CSS của app nên ghi đè được.
+ */
+@media (max-width: 920px) and (min-width: 641px) {
+  .reader-layout { grid-template-columns: 220px minmax(0, 1fr) !important; gap: 14px !important; }
+  .reader-sidebar { padding: 10px !important; }
+  .reader-sidebar .chap-btn { font-size: 12.5px; padding: 7px 8px; }
+}
+@media (max-width: 640px) {
+  .reader-layout { grid-template-columns: minmax(0, 1fr) !important; }
+  .reader-sidebar { position: static !important; max-height: 260px !important; }
+}
