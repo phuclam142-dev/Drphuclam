@@ -91,7 +91,7 @@
       <div class="admin-card">
         <h2>Ảnh bìa</h2>
         <% if (post && post.cover_image) { %>
-          <img src="<%= post.cover_image %>" alt="Cover" style="width: 100%; border-radius: 8px; margin-bottom: 0.75rem;">
+          <img loading="lazy" decoding="async" src="<%= post.cover_image %>" alt="Cover" style="width: 100%; border-radius: 8px; margin-bottom: 0.75rem;">
         <% } %>
         <div class="form-group">
           <input type="file" name="cover_image" accept="image/jpeg,image/png,image/gif,image/webp">

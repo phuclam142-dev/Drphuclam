@@ -75,7 +75,7 @@
         <% recentPosts.forEach(rp => { %>
           <li>
             <a href="/post/<%= rp.slug %>">
-              <img src="<%= rp.cover_image || '/images/cover-internal-med.jpg' %>" alt="<%= rp.title %>" class="sidebar-thumb">
+              <img loading="lazy" decoding="async" src="<%= rp.cover_image || '/images/cover-internal-med.webp' %>" alt="<%= rp.title %>" class="sidebar-thumb">
             </a>
             <div class="sidebar-news-info">
               <a href="/post/<%= rp.slug %>"><%= rp.title %></a>
@@ -99,7 +99,7 @@
         <% popularPosts.forEach(pp => { %>
           <li>
             <a href="/post/<%= pp.slug %>">
-              <img src="<%= pp.cover_image || '/images/cover-dermatology.jpg' %>" alt="<%= pp.title %>" class="sidebar-thumb">
+              <img loading="lazy" decoding="async" src="<%= pp.cover_image || '/images/cover-dermatology.webp' %>" alt="<%= pp.title %>" class="sidebar-thumb">
             </a>
             <div class="sidebar-news-info">
               <a href="/post/<%= pp.slug %>"><%= pp.title %></a>

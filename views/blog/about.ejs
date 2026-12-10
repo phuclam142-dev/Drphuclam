@@ -11,7 +11,7 @@
 
       <div id="content-wrapper-box">
         <div style="display: flex; gap: 18px; align-items: flex-start; flex-wrap: wrap; padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 16px;">
-          <img src="<%= author && author.avatar ? author.avatar : '/images/doctor-avatar.jpg' %>" alt="<%= author ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %>" style="width: 130px; height: 158px; object-fit: cover; object-position: top center; border: 1px solid #ccc; padding: 3px; background: #fff;">
+          <img loading="lazy" decoding="async" src="<%= author && author.avatar ? author.avatar : '/images/doctor-avatar.webp' %>" alt="<%= author ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %>" style="width: 130px; height: 158px; object-fit: cover; object-position: top center; border: 1px solid #ccc; padding: 3px; background: #fff;">
           <div style="flex: 1; min-width: 240px;">
             <h1 id="default-header" style="margin-bottom: 6px;"><%= author ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %></h1>
             <p style="font-weight: 700; color: var(--teal); font-size: 13.5px; margin-bottom: 8px;">

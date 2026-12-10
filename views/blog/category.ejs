@@ -19,7 +19,7 @@
           <% posts.forEach(post => { %>
             <article class="category-detail">
               <a href="/post/<%= post.slug %>">
-                <img src="<%= post.cover_image || '/images/cover-internal-med.jpg' %>" alt="<%= post.title %>" class="category-detail-thumb">
+                <img loading="lazy" decoding="async" src="<%= post.cover_image || '/images/cover-internal-med.webp' %>" alt="<%= post.title %>" class="category-detail-thumb">
               </a>
               <div class="category-detail-body">
                 <h2>

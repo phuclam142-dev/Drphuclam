@@ -134,7 +134,7 @@
       <h2>👤 Hồ sơ cá nhân</h2>
       <form method="POST" action="/admin/settings/profile?_csrf=<%= encodeURIComponent(csrfToken) %>" enctype="multipart/form-data">
         <% if (profile.avatar) { %>
-          <img src="<%= profile.avatar %>" alt="Avatar" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; margin-bottom: 0.75rem;">
+          <img loading="lazy" decoding="async" src="<%= profile.avatar %>" alt="Avatar" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; margin-bottom: 0.75rem;">
         <% } %>
         <div class="form-group">
           <label>Ảnh đại diện</label>

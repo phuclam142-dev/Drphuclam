@@ -17,7 +17,7 @@
     const pageRobots = (typeof metaRobots !== 'undefined' && metaRobots) ? metaRobots : 'index, follow, max-image-preview:large, max-snippet:-1';
     const gscCode = ((typeof settings !== 'undefined' && settings.google_site_verification) ? settings.google_site_verification : (process.env.GOOGLE_SITE_VERIFICATION || '')).trim();
     const siteBaseUrl = (typeof baseUrl !== 'undefined' && baseUrl) ? baseUrl : '';
-    const avatarPath = (typeof author !== 'undefined' && author && author.avatar) ? author.avatar : '/images/doctor-avatar.jpg';
+    const avatarPath = (typeof author !== 'undefined' && author && author.avatar) ? author.avatar : '/images/doctor-avatar.webp';
     const physicianImg = /^https?:\/\//i.test(avatarPath) ? avatarPath : (siteBaseUrl ? siteBaseUrl + avatarPath : pageOgImage);
     const sameAsLinks = [];
     if (typeof settings !== 'undefined' && settings.facebook_page_url) sameAsLinks.push(settings.facebook_page_url);
@@ -79,7 +79,7 @@
       <div class="banner-top">
         <div class="banner-overlay"></div>
         <div class="doctor-avatar-box">
-          <img src="<%= (typeof author !== 'undefined' && author && author.avatar) ? author.avatar : '/images/doctor-avatar.jpg' %>" alt="<%= (typeof author !== 'undefined' && author) ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %>">
+          <img src="<%= (typeof author !== 'undefined' && author && author.avatar) ? author.avatar : '/images/doctor-avatar.webp' %>" alt="<%= (typeof author !== 'undefined' && author) ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %>">
         </div>
         <div class="banner-brand">
           <div class="brand-title"><%= siteName %></div>

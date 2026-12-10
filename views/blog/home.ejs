@@ -6,7 +6,7 @@
   <section id="resultTop">
     <% if (spotlight) { %>
       <a href="/post/<%= spotlight.slug %>" class="hero-spotlight">
-        <img src="<%= spotlight.cover_image || '/images/cover-internal-med.jpg' %>" alt="<%= spotlight.title %>">
+        <img src="<%= spotlight.cover_image || '/images/cover-internal-med.webp' %>" alt="<%= spotlight.title %>">
         <div class="hero-spotlight-caption">
           <span class="hero-spotlight-label"><%= pinnedPosts.length > 0 ? 'Tiêu điểm y khoa' : 'Bài viết mới' %></span>
           <h2><%= spotlight.title %></h2>
@@ -15,7 +15,7 @@
       </a>
     <% } else { %>
       <div class="hero-spotlight">
-        <img src="/images/cover-internal-med.jpg" alt="Doctor Blog">
+        <img src="/images/cover-internal-med.webp" alt="Doctor Blog">
         <div class="hero-spotlight-caption">
           <span class="hero-spotlight-label">Chuyên môn y khoa</span>
           <h2><%= settings.blog_name || 'BS. Ngô Văn Phúc Lâm' %></h2>
@@ -30,7 +30,7 @@
       </div>
       <div class="hero-specialty-body">
         <div class="hero-doctor-row">
-          <img src="<%= author && author.avatar ? author.avatar : '/images/doctor-avatar.jpg' %>" alt="<%= author ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %>">
+          <img loading="lazy" decoding="async" src="<%= author && author.avatar ? author.avatar : '/images/doctor-avatar.webp' %>" alt="<%= author ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %>">
           <div>
             <h3><%= author ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %></h3>
             <span>Nội khoa · Da liễu · Thẩm mỹ nội khoa</span>
@@ -76,7 +76,7 @@
             <div class="category-split">
               <div class="hot-news">
                 <a href="/post/<%= leadPost.slug %>">
-                  <img src="<%= leadPost.cover_image || '/images/cover-internal-med.jpg' %>" alt="<%= leadPost.title %>" class="hot-news-thumb">
+                  <img loading="lazy" decoding="async" src="<%= leadPost.cover_image || '/images/cover-internal-med.webp' %>" alt="<%= leadPost.title %>" class="hot-news-thumb">
                 </a>
                 <h3>
                   <a href="/post/<%= leadPost.slug %>"><%= leadPost.title %></a>
@@ -90,7 +90,7 @@
                   <% sidePosts.forEach(p => { %>
                     <li>
                       <a href="/post/<%= p.slug %>">
-                        <img src="<%= p.cover_image || '/images/cover-dermatology.jpg' %>" alt="<%= p.title %>" class="item-news-thumb">
+                        <img loading="lazy" decoding="async" src="<%= p.cover_image || '/images/cover-dermatology.webp' %>" alt="<%= p.title %>" class="item-news-thumb">
                       </a>
                       <div class="item-news-text">
                         <h4>
@@ -124,7 +124,7 @@
               <% uncategorizedPosts.forEach(p => { %>
                 <li>
                   <a href="/post/<%= p.slug %>">
-                    <img src="<%= p.cover_image || '/images/cover-internal-med.jpg' %>" alt="<%= p.title %>" class="item-news-thumb">
+                    <img loading="lazy" decoding="async" src="<%= p.cover_image || '/images/cover-internal-med.webp' %>" alt="<%= p.title %>" class="item-news-thumb">
                   </a>
                   <div class="item-news-text">
                     <h4><a href="/post/<%= p.slug %>"><%= p.title %></a></h4>

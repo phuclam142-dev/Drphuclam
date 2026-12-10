@@ -1,6 +1,7 @@
 require('./db/loadEnv');
 const express = require('express');
 const session = require('express-session');
+const compression = require('compression');
 const path = require('path');
 const fs = require('fs');
 
@@ -50,7 +51,7 @@ async function startServer() {
       maxAge: 7 * 24 * 60 * 60 * 1000,
       httpOnly: true,
       sameSite: 'lax',
-      secure: process.env.NODE_ENV === 'production' && process.env.COOKIE_SECURE === '1'
+      secure: process.env.NODE_ENV === 'production' && process.env.COOKIE_SECURE !== '0'
     }
   });
 
@@ -60,6 +61,14 @@ async function startServer() {
   // App Dịch sách PDF Y khoa tại /dich-sach/ (đặt trước body parser để không làm hỏng luồng upload PDF)
   dichSachApp.start();
   app.use(dichSachApp.MOUNT, sessionMiddleware, dichSachApp.proxy);
+
+  // Gzip (mounted after dich-sach proxy so proxied streams are untouched)
+  app.use(compression({
+    filter: (req, res) => {
+      if (res.getHeader('x-no-compression') || req.headers['x-no-compression']) return false;
+      return compression.filter(req, res);
+    }
+  }));
 
   // Đánh giá toa thuốc: proxy Gemini (tự đặt giới hạn body 8mb nên mount trước express.json)
   app.use('/api/toa-thuoc', require('./routes/toaThuoc'));
@@ -84,7 +93,18 @@ async function startServer() {
     }
   }));
 
-  app.use(express.static(path.join(__dirname, 'public')));
+  app.use(express.static(path.join(__dirname, 'public'), {
+    setHeaders: (res, filePath) => {
+      const ext = path.extname(filePath).toLowerCase();
+      if (ext === '.html' || ext === '.htm') {
+        res.setHeader('Cache-Control', 'no-cache');
+      } else if (['.css', '.js', '.mjs'].includes(ext)) {
+        res.setHeader('Cache-Control', 'public, max-age=86400');
+      } else if (['.png', '.jpg', '.jpeg', '.gif', '.webp', '.avif', '.svg', '.ico', '.woff', '.woff2', '.ttf', '.otf', '.mp3'].includes(ext)) {
+        res.setHeader('Cache-Control', 'public, max-age=604800');
+      }
+    }
+  }));
 
   // Fallback for uploaded images/files stored in Turso media_files (survives cloud container restarts)
   app.get('/uploads/*', async (req, res, next) => {
