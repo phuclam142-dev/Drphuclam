@@ -65,3 +65,9 @@ d:\web app\
   - `middleware/security.js`: CSRF token, khóa IP đăng nhập sai 5 lần/15 phút, rate-limit + honeypot chống spam, sanitize Markdown/HTML & lọc đuôi file upload.
   - `services/googleDrive.js`: Hỗ trợ kép (nhúng/xem trực tiếp link Google Drive/Docs/Slides và OAuth2 upload trực tiếp quyền hẹp `drive.file`).
   - Cầu dao kiểm soát nhanh (`site_maintenance_mode`, `allow_comments`, `allow_questions`, `allow_social_sharing`), sao lưu 1 chạm `/admin/backup/json` & `/admin/backup/sqlite`, `deploy-cloud.bat`, Open Graph đầy đủ + `/sitemap.xml` & `/robots.txt`.
+
+## Cập nhật 10/12/2026
+- **Nhạc (`public/music/*.mp3`) và sách Tự học (`public/apps/tu-hoc/`) đã chuyển sang kho riêng `phuclam142-dev/drphuclam-assets`** (GitHub Pages: https://phuclam142-dev.github.io/drphuclam-assets). `services/assetProxy.js` phục vụ chúng dưới địa chỉ cũ (`/music/...`, `/apps/tu-hoc/...`): file nào còn trong `public/` thì dùng tại chỗ, thiếu thì lấy từ kho assets. Thêm sách/nhạc mới: đẩy vào kho assets (nhạc thì thêm dòng vào `music/tracks.json`).
+- **Trang `/toa-thuoc/`**: đánh giá toa từ ảnh (Gemini, khóa ở biến `GEMINI_API_KEY` trên Render) + tra tương tác (quy tắc `public/toa-thuoc/rules.js`, DDInter tải phía server, nhãn FDA qua openFDA). Route: `routes/toaThuoc.js`.
+- Tối ưu: nén gzip, cache file tĩnh, ảnh WebP + lazy load, HSTS/COOP/Permissions-Policy, cookie Secure ở production, file tải lên > 4MB đi Google Drive khi đã kết nối.
+- Render đang deploy THỦ CÔNG (Manual Deploy → Deploy latest commit).
