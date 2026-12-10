@@ -23,7 +23,7 @@
     '.bslam-gemini-btn span{color:#fff!important;font:inherit;background:none!important;-webkit-text-fill-color:#fff;}',
     '.bslam-gemini-item strong,.bslam-gemini-item span{-webkit-text-fill-color:currentColor;}',
     '.bslam-gemini-btn:hover{background:#0e5258;transform:translateY(-1px);}',
-    '.bslam-gemini-menu{position:absolute;top:calc(100% + 6px);right:0;width:310px;max-width:calc(100vw - 24px);background:#fff;border:1px solid #d5e3e5;border-radius:8px;box-shadow:0 12px 28px rgba(15,29,31,.16);padding:6px;display:none;flex-direction:column;gap:3px;text-align:left;z-index:9999;}',
+    '.bslam-gemini-menu{max-height:min(72vh,600px);overflow-y:auto;position:absolute;top:calc(100% + 6px);right:0;width:310px;max-width:calc(100vw - 24px);background:#fff;border:1px solid #d5e3e5;border-radius:8px;box-shadow:0 12px 28px rgba(15,29,31,.16);padding:6px;display:none;flex-direction:column;gap:3px;text-align:left;z-index:9999;}',
     '.bslam-gemini-fixed-menu .bslam-gemini-menu,.bslam-gemini-wrap.bslam-fixed .bslam-gemini-menu{top:auto;bottom:calc(100% + 6px);left:0;right:auto;}',
     '.bslam-gemini-wrap.bslam-inactions{margin-left:0;margin-right:8px;}',
     '.bslam-gemini-wrap.bslam-inbar{margin-left:auto;margin-right:8px;}',
@@ -35,6 +35,10 @@
     '.bslam-gemini-guide-note{font-size:12px;color:#527074;margin-bottom:8px;}.bslam-gemini-guide code{font-size:11.5px;background:#f0f4f4;padding:0 4px;border-radius:3px;}',
     '.bslam-gemini-guide-alt{width:100%;border:1px solid #136870;background:#fff;color:#136870;border-radius:6px;padding:7px 10px;font:600 12.5px system-ui,sans-serif;cursor:pointer;}.bslam-gemini-guide-alt:hover{background:#f0f7f8;}',
     '.bslam-gemini-guide-x{position:absolute;top:6px;right:8px;border:none;background:none;font-size:20px;line-height:1;color:#7d8c8c;cursor:pointer;}',
+    '.bslam-gemini-custom{margin-top:4px;padding:8px 4px 2px;border-top:1px solid #e2ecee;display:flex;flex-direction:column;gap:6px;}',
+    '.bslam-gemini-custom input{width:100%;box-sizing:border-box;padding:7px 9px;font:13px system-ui,sans-serif;border:1px solid #c5d6d8;border-radius:6px;color:#0f292c;background:#fff;outline:none;}',
+    '.bslam-gemini-custom input:focus{border-color:#136870;}',
+    '.bslam-gemini-custom button{border:none;border-radius:6px;background:#136870;color:#fff;padding:7px 10px;font:600 12.5px system-ui,sans-serif;cursor:pointer;}',
     '.bslam-gemini-menu.open{display:flex;}',
     '.bslam-gemini-item{display:flex;flex-direction:column;padding:8px 10px;border-radius:6px;border:none;background:transparent;cursor:pointer;text-align:left;transition:background .12s;font-family:inherit;}',
     '.bslam-gemini-item:hover{background:#f0f7f8;}',
@@ -47,29 +51,29 @@
 
   var MODES = [
     {
-      title: '📖 Học cùng & Tóm tắt bài học này',
-      desc: 'Tóm tắt trọng tâm lâm sàng & giải thích đoạn đang đọc',
-      task: 'Hãy đóng vai Trợ lý Học thuật Y khoa đồng hành cùng học viên trên nền tảng Tự học của BS. Ngô Văn Phúc Lâm. Hãy tóm tắt cấu trúc giải phẫu/cơ chế bệnh sinh trọng tâm của bài học này và giải thích dễ hiểu các điểm mấu chốt cần nhớ trên lâm sàng.'
+      title: '📖 Đồng hành đọc & Giải thích sâu bài này',
+      desc: 'Tóm tắt trọng tâm, Clinical Pearls, sẵn sàng giải thích tiếp',
+      task: 'Hãy đọc nội dung bài học đang mở và đóng vai Trợ lý Học thuật Y khoa (website BS. Ngô Văn Phúc Lâm) đồng hành cùng tôi: (1) Tóm tắt hệ thống các mốc giải phẫu / cơ chế sinh lý bệnh cốt lõi, (2) Nêu các lưu ý an toàn lâm sàng (Clinical Pearls), (3) Sẵn sàng giải thích sâu theo hướng tôi hỏi tiếp.'
+    },
+    {
+      title: '🧠 Vấn đáp Socratic: hỏi tôi từng câu',
+      desc: 'Gemini hỏi tình huống lâm sàng từng câu, chờ bạn trả lời rồi nhận xét',
+      task: 'Dựa trên nội dung bài học đang mở, hãy đóng vai Giảng viên Y khoa hỏi vấn đáp (Socratic Tutor) để kiểm tra mức độ hiểu bài của tôi: đặt từng câu hỏi tình huống lâm sàng một (từ cơ bản đến nâng cao), chờ tôi trả lời rồi mới nhận xét đúng/sai và đưa ra câu hỏi tiếp theo.'
     },
     {
       title: '📝 Giải thích câu hỏi Trắc nghiệm MCQ',
-      desc: 'Phân tích vì sao đáp án đúng và vì sao các câu kia sai',
-      task: 'Dựa trên nội dung câu hỏi trắc nghiệm và bài học đang mở, hãy phân tích chi tiết cơ chế vì sao đáp án đúng là chính xác và giải thích lý do loại trừ từng phương án gây nhiễu.'
+      desc: 'Vì sao đáp án đúng, vì sao từng phương án nhiễu sai',
+      task: 'Hãy đọc các câu hỏi trắc nghiệm MCQ đang hiển thị trong bài: phân tích chi tiết vì sao đáp án chuẩn là chính xác về mặt cơ chế giải phẫu/sinh lý bệnh, đồng thời giải thích lý do loại trừ từng phương án nhiễu.'
     },
     {
       title: '💉 Phân tích Ca giả lập & Vùng nguy hiểm',
-      desc: 'Đánh giá vị trí giải phẫu, độ sâu, liều lượng & mạch máu cần tránh',
-      task: 'Hãy phân tích ca lâm sàng / quy trình thủ thuật trong bài học này: chỉ rõ lớp mô đích, độ sâu kim/cannula, liều lượng khuyến cáo, các cấu trúc mạch máu - thần kinh nguy hiểm cần tránh và cách xử trí biến chứng.'
+      desc: 'Mặt phẳng đích, độ sâu, liều, mạch máu - thần kinh cần tránh',
+      task: 'Hãy đọc ca giả lập khám & tiêm / quy trình lâm sàng đang mở: phân tích rõ mặt phẳng giải phẫu đích, độ sâu kim/cannula, liều lượng khuyến cáo, các cấu trúc mạch máu - thần kinh vùng nguy hiểm (Danger Zones) cần tránh và phác đồ xử trí biến chứng.'
     },
     {
       title: '✍️ Chấm Tự luận theo Rubric 10 điểm',
-      desc: 'Chấm điểm câu trả lời tự luận & chỉ ra ý còn thiếu so với sách',
-      task: 'Hãy đóng vai Giám khảo Y khoa chấm câu trả lời tự luận của tôi theo thang điểm Rubric 10 điểm dựa trên nội dung bài học chuẩn bên dưới. Chỉ rõ những ý tôi đã nắm vững, những ý còn thiếu và gợi ý câu trả lời chuẩn xác.'
-    },
-    {
-      title: '🧠 Đặt 3 câu hỏi tự kiểm tra bài này',
-      desc: 'Gemini hỏi vấn đáp từng câu để ôn luyện phản xạ lâm sàng',
-      task: 'Dựa trên nội dung bài học này, hãy đặt 3 câu hỏi tình huống lâm sàng (từ cơ bản đến nâng cao) để kiểm tra mức độ hiểu bài của tôi. Hãy hỏi từng câu một và chờ tôi trả lời rồi mới nhận xét.'
+      desc: 'Chỉ ra ý đúng, ý còn thiếu và gợi ý bài mẫu',
+      task: 'Hãy đọc đề bài tự luận và nội dung chuẩn trong bài, sau đó đóng vai Giám khảo chấm câu trả lời tự luận của tôi theo thang Rubric 10 điểm: chỉ rõ những từ khóa lâm sàng tôi đã nêu đúng, những ý quan trọng còn thiếu và gợi ý câu trả lời mẫu hoàn chỉnh.'
     }
   ];
 
@@ -257,6 +261,28 @@
       }
     });
     document.addEventListener('click', function () { menu.classList.remove('open'); });
+
+    // Ô tự nhập hướng muốn Gemini đồng hành
+    var custom = document.createElement('div');
+    custom.className = 'bslam-gemini-custom';
+    custom.innerHTML =
+      '<input type="text" maxlength="500" placeholder="✏️ Hoặc nhập hướng bạn muốn Gemini đồng hành..." />' +
+      '<button type="button">Gửi cho Gemini ↗</button>';
+    var input = custom.querySelector('input');
+    var go = function () {
+      var t = input.value.trim();
+      if (!t) { input.focus(); return; }
+      menu.classList.remove('open');
+      launchGeminiWithLesson({ task: t });
+      input.value = '';
+    };
+    custom.addEventListener('click', function (e) { e.stopPropagation(); });
+    custom.querySelector('button').addEventListener('click', function (e) { e.preventDefault(); go(); });
+    input.addEventListener('keydown', function (e) {
+      e.stopPropagation();
+      if (e.key === 'Enter') { e.preventDefault(); go(); }
+    });
+    menu.appendChild(custom);
 
     w.appendChild(btn);
     w.appendChild(menu);
