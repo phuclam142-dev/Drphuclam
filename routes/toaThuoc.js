@@ -31,10 +31,15 @@ router.post('/gemini', limiter, express.json({ limit: '8mb' }), async (req, res)
   if (schema && typeof schema === 'object') body.generationConfig = { responseMimeType: 'application/json', responseSchema: schema };
 
   try {
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-      method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify(body),
-      signal: AbortSignal.timeout(90000)
-    });
+    let r;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify(body),
+        signal: AbortSignal.timeout(90000)
+      });
+      if (r.status !== 503 && r.status !== 429) break; // quá tải tạm thời: chờ rồi thử lại
+      await new Promise(ok => setTimeout(ok, 2000 * (attempt + 1)));
+    }
     const j = await r.json().catch(() => ({}));
     res.status(r.status).json(j);
   } catch (e) {
