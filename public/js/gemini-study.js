@@ -1,0 +1,220 @@
+/*
+ * Nút "✨ Mời Gemini học cùng" — website BS. Ngô Văn Phúc Lâm.
+ * Chép ngữ cảnh bài học đang mở (+ đoạn đang bôi đen) vào clipboard rồi mở Gemini để học viên dán vào.
+ * Được nạp ở cuối mọi trang (partials/footer.ejs) và trong các app Tự học (public/apps/**).
+ */
+(function () {
+  if (window.__bslamGeminiLoaded) return;
+  window.__bslamGeminiLoaded = true;
+
+  // Trang khung (viewer) chỉ nhúng app Tự học qua iframe: nút sẽ nằm trong app, không gắn ở trang ngoài
+  if (document.querySelector('iframe[src^="/apps/"]')) return;
+
+  var style = document.createElement('style');
+  style.textContent = [
+    '.bslam-gemini-wrap{position:relative;display:inline-flex;align-items:center;vertical-align:middle;margin-left:12px;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;z-index:50;line-height:1.4;}',
+    '.bslam-gemini-wrap.bslam-fixed{position:fixed;left:16px;bottom:16px;margin:0;z-index:9990;}',
+    '.bslam-gemini-btn{display:inline-flex;align-items:center;gap:6px;background:#136870;color:#fff!important;border:1px solid #0e5258;padding:6px 13px;border-radius:6px;font-size:13px;font-weight:600;line-height:1.4;cursor:pointer;box-shadow:0 2px 6px rgba(19,104,112,.22);transition:background .15s ease,transform .1s ease;text-decoration:none!important;white-space:nowrap;font-family:inherit;letter-spacing:normal;text-transform:none;}',
+    '.bslam-gemini-btn:hover{background:#0e5258;transform:translateY(-1px);}',
+    '.bslam-gemini-menu{position:absolute;top:calc(100% + 6px);right:0;width:310px;max-width:calc(100vw - 24px);background:#fff;border:1px solid #d5e3e5;border-radius:8px;box-shadow:0 12px 28px rgba(15,29,31,.16);padding:6px;display:none;flex-direction:column;gap:3px;text-align:left;z-index:9999;}',
+    '.bslam-gemini-fixed-menu .bslam-gemini-menu,.bslam-gemini-wrap.bslam-fixed .bslam-gemini-menu{top:auto;bottom:calc(100% + 6px);left:0;right:auto;}',
+    '.bslam-gemini-menu.open{display:flex;}',
+    '.bslam-gemini-item{display:flex;flex-direction:column;padding:8px 10px;border-radius:6px;border:none;background:transparent;cursor:pointer;text-align:left;transition:background .12s;font-family:inherit;}',
+    '.bslam-gemini-item:hover{background:#f0f7f8;}',
+    '.bslam-gemini-item strong{font-size:13px;color:#0f292c;font-weight:600;}',
+    '.bslam-gemini-item span{font-size:11.5px;color:#527074;margin-top:2px;font-weight:400;}',
+    '.bslam-gemini-toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f292c;color:#fff;padding:12px 16px;border-radius:8px;font-size:13px;font-family:system-ui,-apple-system,sans-serif;box-shadow:0 10px 25px rgba(0,0,0,.25);z-index:99999;max-width:min(360px,calc(100vw - 32px));line-height:1.45;}',
+    '@media (max-width:640px){.bslam-gemini-wrap{display:flex;margin-left:0;margin-top:8px;}.bslam-gemini-wrap.bslam-fixed{display:inline-flex;margin:0;}.bslam-gemini-menu{left:0;right:auto;width:280px;}}'
+  ].join('\n');
+  document.head.appendChild(style);
+
+  var MODES = [
+    {
+      title: '📖 Học cùng & Tóm tắt bài học này',
+      desc: 'Tóm tắt trọng tâm lâm sàng & giải thích đoạn đang đọc',
+      task: 'Hãy đóng vai Trợ lý Học thuật Y khoa đồng hành cùng học viên trên nền tảng Tự học của BS. Ngô Văn Phúc Lâm. Hãy tóm tắt cấu trúc giải phẫu/cơ chế bệnh sinh trọng tâm của bài học này và giải thích dễ hiểu các điểm mấu chốt cần nhớ trên lâm sàng.'
+    },
+    {
+      title: '📝 Giải thích câu hỏi Trắc nghiệm MCQ',
+      desc: 'Phân tích vì sao đáp án đúng và vì sao các câu kia sai',
+      task: 'Dựa trên nội dung câu hỏi trắc nghiệm và bài học đang mở, hãy phân tích chi tiết cơ chế vì sao đáp án đúng là chính xác và giải thích lý do loại trừ từng phương án gây nhiễu.'
+    },
+    {
+      title: '💉 Phân tích Ca giả lập & Vùng nguy hiểm',
+      desc: 'Đánh giá vị trí giải phẫu, độ sâu, liều lượng & mạch máu cần tránh',
+      task: 'Hãy phân tích ca lâm sàng / quy trình thủ thuật trong bài học này: chỉ rõ lớp mô đích, độ sâu kim/cannula, liều lượng khuyến cáo, các cấu trúc mạch máu - thần kinh nguy hiểm cần tránh và cách xử trí biến chứng.'
+    },
+    {
+      title: '✍️ Chấm Tự luận theo Rubric 10 điểm',
+      desc: 'Chấm điểm câu trả lời tự luận & chỉ ra ý còn thiếu so với sách',
+      task: 'Hãy đóng vai Giám khảo Y khoa chấm câu trả lời tự luận của tôi theo thang điểm Rubric 10 điểm dựa trên nội dung bài học chuẩn bên dưới. Chỉ rõ những ý tôi đã nắm vững, những ý còn thiếu và gợi ý câu trả lời chuẩn xác.'
+    },
+    {
+      title: '🧠 Đặt 3 câu hỏi tự kiểm tra bài này',
+      desc: 'Gemini hỏi vấn đáp từng câu để ôn luyện phản xạ lâm sàng',
+      task: 'Dựa trên nội dung bài học này, hãy đặt 3 câu hỏi tình huống lâm sàng (từ cơ bản đến nâng cao) để kiểm tra mức độ hiểu bài của tôi. Hãy hỏi từng câu một và chờ tôi trả lời rồi mới nhận xét.'
+    }
+  ];
+
+  function textWithoutButton(el) {
+    var clone = el.cloneNode(true);
+    var w = clone.querySelectorAll('.bslam-gemini-wrap');
+    for (var i = 0; i < w.length; i++) w[i].remove();
+    return (clone.textContent || '').replace(/\s+/g, ' ').trim();
+  }
+
+  function buildLessonPrompt(modeTask) {
+    var titleEl = document.querySelector('h1, .lesson-title, .chapter-title, h2');
+    var lessonTitle = titleEl ? textWithoutButton(titleEl) : document.title;
+    var selectedText = (window.getSelection && window.getSelection().toString().trim()) || '';
+
+    var container =
+      document.querySelector('article, main, .lesson-content, .chapter-content, .content, #app') || document.body;
+    var rawText = textWithoutButton(container).slice(0, 3800);
+    // innerText bỏ qua phần ẩn (display:none) nên sát với nội dung đang hiển thị hơn
+    if (container.innerText) {
+      rawText = container.innerText.replace(/✨ Mời Gemini học cùng ▾/g, '').replace(/\s+/g, ' ').trim().slice(0, 3800);
+    }
+
+    return [
+      '=== NGỮ CẢNH BÀI HỌC (WEBSITE BS. NGÔ VĂN PHÚC LÂM) ===',
+      '• Bài học / Chương sách: ' + lessonTitle,
+      '• Đường dẫn: ' + window.location.href,
+      selectedText ? '• Đoạn văn / Câu hỏi học viên đang bôi đen: "' + selectedText + '"' : '',
+      '',
+      '=== YÊU CẦU HỖ TRỢ HỌC TẬP ===',
+      modeTask,
+      '',
+      '=== NỘI DUNG BÀI HỌC ĐANG MỞ TRÊN MÀN HÌNH ===',
+      rawText
+    ].filter(Boolean).join('\n');
+  }
+
+  function showToast(msg) {
+    var old = document.querySelector('.bslam-gemini-toast');
+    if (old) old.remove();
+    var toast = document.createElement('div');
+    toast.className = 'bslam-gemini-toast';
+    toast.innerHTML = msg;
+    document.body.appendChild(toast);
+    setTimeout(function () { toast.remove(); }, 5500);
+  }
+
+  function copyFallback(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) { /* ignore */ }
+    ta.remove();
+  }
+
+  function launchGeminiWithLesson(mode) {
+    var promptText = buildLessonPrompt(mode.task);
+    var done = function () {
+      showToast('✅ <b>Đã chép nội dung bài học!</b><br/>Trong cửa sổ Gemini, bấm <b>Ctrl + V</b> (điện thoại: giữ ô chat → <b>Dán</b>) rồi gửi.');
+    };
+    // Chép trước (trang còn đang được chọn), rồi mở Gemini ngay trong cú bấm để không bị chặn cửa sổ bật lên
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(promptText).then(done, function () { copyFallback(promptText); done(); });
+    } else {
+      copyFallback(promptText);
+      done();
+    }
+    window.open('https://gemini.google.com/app', '_blank', 'noopener,noreferrer');
+  }
+
+  var wrap = null;
+
+  function buildWidget() {
+    var w = document.createElement('span');
+    w.className = 'bslam-gemini-wrap';
+
+    var btn = document.createElement('button');
+    btn.id = 'bslam-gemini-btn';
+    btn.type = 'button';
+    btn.className = 'bslam-gemini-btn';
+    btn.innerHTML = '<span>✨ Mời Gemini học cùng ▾</span>';
+
+    var menu = document.createElement('div');
+    menu.className = 'bslam-gemini-menu';
+
+    MODES.forEach(function (m) {
+      var item = document.createElement('button');
+      item.type = 'button';
+      item.className = 'bslam-gemini-item';
+      item.innerHTML = '<strong>' + m.title + '</strong><span>' + m.desc + '</span>';
+      item.addEventListener('click', function (e) {
+        e.stopPropagation();
+        e.preventDefault();
+        menu.classList.remove('open');
+        launchGeminiWithLesson(m);
+      });
+      menu.appendChild(item);
+    });
+
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      e.preventDefault();
+      menu.classList.toggle('open');
+    });
+    document.addEventListener('click', function () { menu.classList.remove('open'); });
+
+    w.appendChild(btn);
+    w.appendChild(menu);
+    return w;
+  }
+
+  // App Tự học (/apps/...): gắn cạnh tiêu đề bài học. Trang blog: chỉ gắn ở trang bài viết / trang xem bài học.
+  var isStudyApp = location.pathname.indexOf('/apps/') === 0;
+
+  function findHeading() {
+    if (!isStudyApp) {
+      return document.querySelector('#content-wrapper-box h1#default-header, .wrapper-page h1');
+    }
+    return document.querySelector(
+      'main h1, article h1, .lesson-header h1, .post-title, main h2, h1'
+    );
+  }
+
+  function mountButton(allowFallback) {
+    if (wrap && wrap.isConnected) return true;
+    if (!wrap) wrap = buildWidget();
+    var heading = findHeading();
+    if (heading) {
+      wrap.classList.remove('bslam-fixed');
+      heading.appendChild(wrap);
+      wrap.dataset.mounted = '1';
+      return true;
+    }
+    if (allowFallback) {
+      // Không có tiêu đề phù hợp: nút nổi góc dưới bên trái (bên phải đã có hộp ủng hộ & nút lên đầu trang)
+      wrap.classList.add('bslam-fixed');
+      document.body.appendChild(wrap);
+      wrap.dataset.mounted = '1';
+      return true;
+    }
+    return false;
+  }
+
+  function start() {
+    var tries = 0;
+    // App Tự học vẽ nội dung bằng JavaScript: chờ tiêu đề xuất hiện tối đa ~3 giây
+    var timer = setInterval(function () {
+      tries++;
+      if (mountButton(isStudyApp && tries >= 10) || tries >= 10) clearInterval(timer);
+    }, 300);
+    if (mountButton(false)) clearInterval(timer);
+    // Nếu app vẽ lại tiêu đề làm mất nút, gắn lại
+    setInterval(function () { if (wrap && wrap.dataset.mounted && !wrap.isConnected) mountButton(isStudyApp); }, 2000);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', start);
+  } else {
+    start();
+  }
+})();

@@ -428,6 +428,55 @@ export function importGlossaryCsv(csvContent: string): {
 }
 
 /**
+ * Nạp bộ thuật ngữ mặc định của BS Lâm (seed/glossary_en_vi_full.csv, 16.422 thuật ngữ) cho mọi người dùng.
+ * - Dòng curated=YES (bộ chuẩn đã chốt) được ÁP DỤNG khi dịch.
+ * - Các dòng còn lại lưu dạng "gợi ý" (curated=NO): tra cứu được trong mục Thuật ngữ, chưa ép vào bản dịch
+ *   vì có dòng trích tự động chưa chuẩn; ai sửa/lưu lại một thuật ngữ thì nó thành curated=YES và được áp dụng.
+ * - Không ghi đè thuật ngữ người dùng đã tự thêm/sửa (source='manual'), không hạ cấp YES xuống NO.
+ */
+export function seedGlossaryFromCsv(csvContent: string): { seeded: number; curated: number } {
+  const records = parseCsvRecords(csvContent);
+  if (records.length < 2) return { seeded: 0, curated: 0 };
+  const header = records[0].map((c) => c.replace(/^\uFEFF/, '').toLowerCase().trim());
+  const enIdx = Math.max(0, header.indexOf('en'));
+  const viIdx = header.indexOf('vi') >= 0 ? header.indexOf('vi') : 1;
+  const curIdx = header.indexOf('curated');
+  const catIdx = header.indexOf('domain') >= 0 ? header.indexOf('domain') : header.indexOf('category');
+
+  const upsert = db.prepare(
+    `INSERT INTO GlossaryTerms (en, en_lower, vi, category, curated, source)
+     VALUES (?, ?, ?, ?, ?, 'seed')
+     ON CONFLICT(en_lower) DO UPDATE SET
+       en = excluded.en,
+       vi = excluded.vi,
+       category = excluded.category,
+       curated = excluded.curated,
+       source = 'seed'
+     WHERE GlossaryTerms.source <> 'manual'
+       AND NOT (UPPER(GlossaryTerms.curated) = 'YES' AND excluded.curated = 'NO')`
+  );
+
+  let seeded = 0;
+  let curated = 0;
+  const tx = db.transaction(() => {
+    for (let i = 1; i < records.length; i++) {
+      const cols = records[i];
+      const en = (cols[enIdx] ?? '').trim();
+      const vi = (cols[viIdx] ?? '').trim();
+      if (!en || !vi) continue;
+      const isYes = curIdx >= 0 && (cols[curIdx] ?? '').trim().toUpperCase() === 'YES';
+      const category = (catIdx >= 0 && cols[catIdx] ? cols[catIdx].trim() : '') || 'Thuật ngữ BS Lâm';
+      upsert.run(en, en.toLowerCase(), vi, category, isYes ? 'YES' : 'NO');
+      seeded++;
+      if (isYes) curated++;
+    }
+  });
+  tx();
+  glossaryEngine.reload();
+  return { seeded, curated };
+}
+
+/**
  * Nhập `term_fixes.csv` (định dạng `wrong,right[,note]`).
  */
 export function importTermFixesCsv(csvContent: string): {

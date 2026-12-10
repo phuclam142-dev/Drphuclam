@@ -20,6 +20,7 @@ import {
   glossaryEngine,
   importGlossaryCsv,
   importTermFixesCsv,
+  seedGlossaryFromCsv,
 } from './server/text/glossary.ts';
 import { jobManager } from './server/translate/jobManager.ts';
 import { translationEngine } from './server/translate/translateEngine.ts';
@@ -72,7 +73,24 @@ function buildContentDisposition(filename: string, inline: boolean): string {
   return `${type}; filename="${safeAscii || 'document.pdf'}"; filename*=UTF-8''${encodedUtf8}`;
 }
 
+function seedDefaultGlossary() {
+  // Bộ thuật ngữ mặc định đi kèm mã nguồn: nạp lại mỗi khi CSDL trống (Render xoá ổ đĩa khi khởi động lại)
+  try {
+    const seedPath = path.resolve(process.cwd(), 'seed', 'glossary_en_vi_full.csv');
+    if (!fs.existsSync(seedPath)) return;
+    const already = (
+      db.prepare("SELECT COUNT(*) as c FROM GlossaryTerms WHERE source = 'seed'").get() as { c: number }
+    ).c;
+    if (already > 0) return;
+    const r = seedGlossaryFromCsv(fs.readFileSync(seedPath, 'utf8'));
+    console.log(`[DichSachPDF] Đã nạp ${r.seeded} thuật ngữ mặc định (${r.curated} thuật ngữ chuẩn áp dụng khi dịch).`);
+  } catch (err) {
+    console.error('[DichSachPDF] Không nạp được bộ thuật ngữ mặc định:', err);
+  }
+}
+
 async function startServer() {
+  seedDefaultGlossary();
   const app = express();
   app.use(express.json({ limit: '2mb' }));
 

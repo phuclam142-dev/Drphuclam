@@ -454,6 +454,14 @@ export function GlossarySystemView() {
                       </td>
                       <td className="py-2.5 px-4 text-xs text-[#5C6B6B] dark:text-[#8EA09E]">
                         {item.category}
+                        {String(item.curated).toUpperCase() !== 'YES' && (
+                          <span
+                            className="ml-1.5 inline-block rounded px-1.5 py-0.5 text-[10px] font-medium bg-[#FFF4DC] text-[#8A5A00] dark:bg-[#3A2E14] dark:text-[#E8C27A]"
+                            title="Thuật ngữ gợi ý, chưa áp dụng khi dịch. Thêm lại thuật ngữ này ở ô phía trên để chốt chuẩn và áp dụng."
+                          >
+                            gợi ý
+                          </span>
+                        )}
                       </td>
                       <td className="py-2.5 px-4 text-right">
                         <button
