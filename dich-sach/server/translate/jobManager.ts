@@ -13,6 +13,7 @@ import {
 import { shouldSkipTranslation } from '../text/textFix.ts';
 import '../pdf/fontLoader.ts'; // nạp font từ ổ đĩa cho việc dựng PDF phía máy chủ
 import { translationEngine, type TranslationProvider } from './translateEngine.ts';
+import { RemoteTranslator } from './remoteTranslator.ts';
 
 export type JobStatus =
   | 'queued'
@@ -39,6 +40,8 @@ export interface TranslationJobState {
   activeProvider: TranslationProvider;
   providerCounts: Record<TranslationProvider, number>;
   hasBilingual: boolean;
+  /** Đang dịch qua trình duyệt người dùng */
+  clientTranslate: boolean;
   message: string;
   startedAt: number;
   finishedAt: number | null;
@@ -53,6 +56,8 @@ export interface StartJobOptions {
   useGlossary: boolean;
   /** Dựng PDF trên trình duyệt người dùng (máy chủ chỉ tách chữ + dịch) */
   clientRender?: boolean;
+  /** Gọi Google Dịch từ trình duyệt người dùng (máy chủ bị Google chặn/giới hạn) */
+  clientTranslate?: boolean;
 }
 
 export function parsePageRange(
@@ -111,6 +116,23 @@ class TranslationJobManager {
   private cancelledIds = new Set<string>();
   /** Phiên đã dịch xong, đang chờ trình duyệt dựng PDF */
   private awaiting = new Map<string, { bookDir: string; options: StartJobOptions }>();
+  /** Cầu nối dịch qua trình duyệt cho từng phiên */
+  private remotes = new Map<string, RemoteTranslator>();
+
+  public async takeRemoteWork(jobId: string, max: number, waitMs: number) {
+    const r = this.remotes.get(jobId);
+    if (!r) return null;
+    return r.take(max, waitMs);
+  }
+
+  public resolveRemoteWork(jobId: string, results: Array<{ id: number; text?: string; error?: string }>) {
+    this.remotes.get(jobId)?.resolve(results);
+  }
+
+  private closeRemote(jobId: string) {
+    this.remotes.get(jobId)?.close();
+    this.remotes.delete(jobId);
+  }
   public events = new EventEmitter();
 
   constructor() {
@@ -128,6 +150,7 @@ class TranslationJobManager {
       return false;
     }
     this.cancelledIds.add(jobId);
+    this.closeRemote(jobId);
     job.status = 'cancelled';
     job.message = 'Đã hủy tiến trình dịch theo yêu cầu.';
     job.finishedAt = Date.now();
@@ -164,6 +187,7 @@ class TranslationJobManager {
       activeProvider: 'google',
       providerCounts: { google: 0, edge: 0, cache: 0, glossary: 0, fallback: 0 },
       hasBilingual: options.bilingual,
+      clientTranslate: Boolean(options.clientTranslate),
       message: 'Đang khởi tạo tiến trình trích xuất PDF…',
       startedAt: Date.now(),
       finishedAt: null,
@@ -171,6 +195,8 @@ class TranslationJobManager {
     };
 
     this.jobs.set(jobId, job);
+    // Tạo cầu nối ngay từ đầu để trình duyệt bắt đầu hỏi việc cả trong lúc máy chủ còn tách chữ
+    if (options.clientTranslate) this.remotes.set(jobId, new RemoteTranslator());
     this.emitUpdate(job);
 
     // Chạy bất đồng bộ không chặn HTTP request
@@ -230,7 +256,9 @@ class TranslationJobManager {
 
       // Bước 2: Dịch từng trang (xử lý song song 3 khối mỗi nhịp để nhanh và tránh 429)
       const pagePayloads: PageTranslationPayload[] = [];
-      const CONCURRENCY = 3;
+      // Dịch qua trình duyệt: mỗi nhịp gửi nhiều khối hơn để bù độ trễ mạng
+      const remote = this.remotes.get(job.id) ?? null;
+      const CONCURRENCY = remote ? 16 : 3;
 
       for (let pIdx = 0; pIdx < extractedPages.length; pIdx++) {
         if (this.isCancelled(job.id)) return;
@@ -248,7 +276,7 @@ class TranslationJobManager {
           await Promise.all(
             slice.map(async (blk, localIdx) => {
               const sourceText = blk.role === 'toc' ? (blk.tocTitle ?? blk.text) : blk.text;
-              const res = await translationEngine.translateBlock(sourceText, options.useGlossary);
+              const res = await translationEngine.translateBlock(sourceText, options.useGlossary, remote?.translate);
 
               entries[bStart + localIdx] = {
                 block: blk,
@@ -276,6 +304,8 @@ class TranslationJobManager {
 
       if (this.isCancelled(job.id)) return;
 
+      this.closeRemote(job.id);
+
       if (options.clientRender) {
         // Bước 3 (mới): lưu kết quả dịch, để trình duyệt người dùng tự dựng PDF (không tốn RAM máy chủ)
         fs.writeFileSync(
@@ -293,6 +323,7 @@ class TranslationJobManager {
 
       await this.renderOnServerFrom(job, bookDir, options, originalBytes, pagePayloads);
     } catch (err) {
+      this.closeRemote(job.id);
       if (this.isCancelled(job.id)) return;
       const msg = err instanceof Error ? err.message : 'Đã xảy ra lỗi không xác định khi dịch PDF';
       job.status = 'error';

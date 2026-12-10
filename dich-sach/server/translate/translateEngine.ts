@@ -7,6 +7,9 @@ import {
   shouldSkipTranslation,
 } from '../text/textFix.ts';
 
+/** Hàm dịch qua trình duyệt người dùng (tùy chọn) */
+export type RemoteTranslateFn = (text: string) => Promise<string>;
+
 export type TranslationProvider = 'google' | 'edge' | 'cache' | 'glossary' | 'fallback';
 
 export interface TranslateResult {
@@ -87,7 +90,7 @@ class FreeTranslationEngine {
    * Dịch hoàn chỉnh 1 khối văn bản y khoa với toàn bộ quy trình:
    * TextFix -> Direct Academic Heading -> Numbered Heading -> SQLite Cache -> Glossary Protect -> Google/Edge Failover -> Term Fixes -> SQLite Cache.
    */
-  public async translateBlock(rawText: string, useGlossary = true): Promise<TranslateResult> {
+  public async translateBlock(rawText: string, useGlossary = true, remote?: RemoteTranslateFn): Promise<TranslateResult> {
     const cleaned = cleanPdfEnglishText(rawText);
     if (shouldSkipTranslation(cleaned)) {
       return { text: cleaned, provider: 'cache', cleanedSource: cleaned };
@@ -105,7 +108,7 @@ class FreeTranslationEngine {
       if (!numbered.remainderEn) {
         return { text: numbered.prefixVi, provider: 'glossary', cleanedSource: cleaned };
       }
-      const sub = await this.translateCoreText(numbered.remainderEn, useGlossary);
+      const sub = await this.translateCoreText(numbered.remainderEn, useGlossary, remote);
       const formattedSub =
         sub.text.length > 0 ? sub.text.charAt(0).toUpperCase() + sub.text.slice(1) : '';
       return {
@@ -115,12 +118,13 @@ class FreeTranslationEngine {
       };
     }
 
-    return this.translateCoreText(cleaned, useGlossary);
+    return this.translateCoreText(cleaned, useGlossary, remote);
   }
 
   private async translateCoreText(
     cleaned: string,
-    useGlossary: boolean
+    useGlossary: boolean,
+    remote?: RemoteTranslateFn
   ): Promise<TranslateResult> {
     const lower = cleaned.toLowerCase();
     if (SHORT_ACADEMIC_PHRASES[lower]) {
@@ -162,7 +166,7 @@ class FreeTranslationEngine {
     let finalProvider: TranslationProvider = 'google';
 
     for (const chunk of chunks) {
-      const res = await this.translateChunkWithFailover(chunk);
+      const res = await this.translateChunkWithFailover(chunk, remote);
       translatedChunks.push(res.text);
       finalProvider = res.provider;
     }
@@ -182,8 +186,19 @@ class FreeTranslationEngine {
   }
 
   private async translateChunkWithFailover(
-    chunk: string
+    chunk: string,
+    remote?: RemoteTranslateFn
   ): Promise<{ text: string; provider: TranslationProvider }> {
+    // Ưu tiên dịch qua trình duyệt người dùng (Google Dịch bằng IP của họ, không bị chặn như máy chủ)
+    if (remote) {
+      try {
+        const text = await remote(chunk);
+        if (text && text.trim()) return { text, provider: 'google' };
+      } catch {
+        // trình duyệt không dịch được → máy chủ tự dịch như cũ
+      }
+    }
+
     const order: Array<'google' | 'edge'> = this.getProviderOrder();
 
     for (const provider of order) {

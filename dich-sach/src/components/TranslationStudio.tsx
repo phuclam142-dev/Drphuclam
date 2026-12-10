@@ -46,6 +46,7 @@ export function TranslationStudio({
   const [useGlossary, setUseGlossary] = useState(true);
   const [clientRender, setClientRender] = useState(true);
   const browserRenderingRef = useRef<string | null>(null);
+  const translateLoopRef = useRef<string | null>(null);
 
   const [activeJob, setActiveJob] = useState<TranslationJob | null>(null);
   const [startingJob, setStartingJob] = useState(false);
@@ -69,6 +70,7 @@ export function TranslationStudio({
     return () => {
       sseRef.current?.close();
       if (pollRef.current) window.clearInterval(pollRef.current);
+      translateLoopRef.current = null;
     };
   }, []);
 
@@ -226,6 +228,7 @@ export function TranslationStudio({
           customRange: pageMode === 'custom' ? customRange : undefined,
           bilingual,
           clientRender,
+          clientTranslate: clientRender,
           useGlossary,
         }),
       });
@@ -235,6 +238,17 @@ export function TranslationStudio({
       }
       setActiveJob(data.job);
       trackJob(data.job.id, selectedBook.id);
+      if (data.job.clientTranslate) {
+        // Trình duyệt tự gọi Google Dịch cho máy chủ (máy chủ hay bị Google chặn)
+        const jobId = data.job.id as string;
+        translateLoopRef.current = jobId;
+        import('../lib/browserTranslate.ts')
+          .then(({ runBrowserTranslateLoop }) => runBrowserTranslateLoop(jobId, () => translateLoopRef.current !== jobId))
+          .catch(() => {})
+          .finally(() => {
+            if (translateLoopRef.current === jobId) translateLoopRef.current = null;
+          });
+      }
     } catch (err) {
       setUploadError(err instanceof Error ? err.message : 'Lỗi khởi chạy tiến trình dịch');
     } finally {
@@ -616,10 +630,10 @@ export function TranslationStudio({
           <div className="flex items-start justify-between gap-4">
             <div>
               <div className="text-sm font-semibold text-[#172121] dark:text-[#EEF3F2]">
-                Dựng sách trên máy của tôi
+                Dịch & dựng sách trên máy của tôi
               </div>
               <p className="mt-0.5 text-xs text-[#5C6B6B] dark:text-[#8EA09E]">
-                Máy chủ chỉ dịch chữ; bước vẽ bản dịch và ghép sách chạy trên trình duyệt của bạn, không bị đứng với sách dày. Lần đầu tải khoảng 5 MB font.
+                Trình duyệt của bạn tự gọi Google Dịch (không bị chặn như máy chủ) và tự ghép sách, nên dịch đủ chữ và không bị đứng với sách dày. Giữ tab mở đến khi xong. Lần đầu tải khoảng 2–5 MB font.
               </p>
             </div>
             <button

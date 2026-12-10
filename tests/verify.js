@@ -336,6 +336,9 @@ async function run() {
       '/apps/tu-hoc/fitzpatrick/index.html',
       '/apps/tu-hoc/fitzpatrick/data/lessons.json'
     ]) {
+      // Sách Tự học đã chuyển sang kho drphuclam-assets (GitHub Pages); chỉ kiểm khi có bản tại chỗ
+      // hoặc khi đặt TEST_REMOTE_ASSETS=1 (cần mạng tới github.io)
+      if (!fs.existsSync(path.join(__dirname, '..', 'public', staticPath)) && process.env.TEST_REMOTE_ASSETS !== '1') continue;
       r = await req(readerJar, staticPath);
       assert.strictEqual(r.status, 200, `Static asset ${staticPath} returned ${r.status}`);
       if (staticPath.endsWith('/index.html')) {

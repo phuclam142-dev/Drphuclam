@@ -256,7 +256,7 @@ async function startServer() {
 
   app.post('/api/translate', (req, res) => {
     try {
-      const { bookId, pageMode, customRange, bilingual, useGlossary, clientRender } = req.body ?? {};
+      const { bookId, pageMode, customRange, bilingual, useGlossary, clientRender, clientTranslate } = req.body ?? {};
       if (typeof bookId !== 'string' || !bookId.trim()) {
         return res.status(400).json({ error: 'Thiếu mã sách PDF cần dịch' });
       }
@@ -270,6 +270,7 @@ async function startServer() {
         bilingual: Boolean(bilingual),
         useGlossary: useGlossary !== false,
         clientRender: clientRender === true,
+        clientTranslate: clientTranslate === true,
       });
 
       res.json({ job });
@@ -338,6 +339,31 @@ async function startServer() {
   app.post('/api/jobs/:jobId/cancel', (req, res) => {
     const ok = jobManager.cancelJob(req.params.jobId);
     res.json({ ok });
+  });
+
+  // ---- Dịch qua trình duyệt người dùng ----
+  // Trình duyệt lấy các đoạn cần dịch (chờ tối đa 8 giây nếu chưa có); done=true khi hết bước dịch
+  app.get('/api/jobs/:jobId/translate-queue', async (req, res) => {
+    const max = Math.min(40, Math.max(1, Number(req.query.max) || 20));
+    const items = await jobManager.takeRemoteWork(req.params.jobId, max, 8000);
+    res.setHeader('Cache-Control', 'no-store');
+    if (items === null) return res.json({ done: true, items: [] });
+    res.json({ done: false, items });
+  });
+
+  app.post('/api/jobs/:jobId/translate-results', (req, res) => {
+    const results = Array.isArray(req.body?.results) ? req.body.results : [];
+    jobManager.resolveRemoteWork(
+      req.params.jobId,
+      results
+        .filter((r: unknown) => r && typeof (r as { id?: unknown }).id === 'number')
+        .map((r: { id: number; text?: unknown; error?: unknown }) => ({
+          id: r.id,
+          text: typeof r.text === 'string' ? r.text : undefined,
+          error: typeof r.error === 'string' ? r.error : undefined,
+        }))
+    );
+    res.json({ ok: true });
   });
 
   // ---- Dựng PDF trên trình duyệt người dùng ----
