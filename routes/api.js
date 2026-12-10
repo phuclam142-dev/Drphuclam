@@ -1,4 +1,5 @@
 const express = require('express');
+const { remoteTracks } = require('../services/assetProxy');
 const fs = require('fs');
 const path = require('path');
 const { getDb } = require('../db/database');
@@ -46,6 +47,14 @@ router.get('/focus-music', asyncHandler(async (req, res) => {
       };
     }));
   }
+  // Bài nhạc nằm ở kho drphuclam-assets (không còn trong public/music)
+  const have = new Set(tracks.map(t => t.file));
+  for (const t of await remoteTracks()) {
+    if (t && t.file && !have.has(t.file)) {
+      tracks.push({ title: formatTrackTitle(t.file), file: t.file, url: '/music/' + encodeURIComponent(t.file), sizeBytes: t.sizeBytes || 0 });
+    }
+  }
+  tracks.sort((a, b) => collator.compare(a.file, b.file));
   res.setHeader('Cache-Control', 'no-store');
   res.json({ tracks });
 }));

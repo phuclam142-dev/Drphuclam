@@ -92,6 +92,10 @@ async function startServer() {
       }
     }
   }));
+  // Sách Tự học và nhạc không còn trong kho chính thì lấy từ kho drphuclam-assets (GitHub Pages)
+  const { assetProxy } = require('./services/assetProxy');
+  app.use('/apps/tu-hoc', assetProxy('/apps/tu-hoc'));
+  app.use('/music', express.static(path.join(__dirname, 'public', 'music'), { maxAge: '7d' }), assetProxy('/music'));
 
   app.use(express.static(path.join(__dirname, 'public'), {
     setHeaders: (res, filePath) => {
