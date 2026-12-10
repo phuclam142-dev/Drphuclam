@@ -429,10 +429,8 @@ export function importGlossaryCsv(csvContent: string): {
 
 /**
  * Nạp bộ thuật ngữ mặc định của BS Lâm (seed/glossary_en_vi_full.csv, 16.422 thuật ngữ) cho mọi người dùng.
- * - Dòng curated=YES (bộ chuẩn đã chốt) được ÁP DỤNG khi dịch.
- * - Các dòng còn lại lưu dạng "gợi ý" (curated=NO): tra cứu được trong mục Thuật ngữ, chưa ép vào bản dịch
- *   vì có dòng trích tự động chưa chuẩn; ai sửa/lưu lại một thuật ngữ thì nó thành curated=YES và được áp dụng.
- * - Không ghi đè thuật ngữ người dùng đã tự thêm/sửa (source='manual'), không hạ cấp YES xuống NO.
+ * Theo yêu cầu của BS Lâm: áp dụng TOÀN BỘ khi dịch (curated=YES cho mọi dòng).
+ * Không ghi đè thuật ngữ người dùng đã tự thêm/sửa (source='manual').
  */
 export function seedGlossaryFromCsv(csvContent: string): { seeded: number; curated: number } {
   const records = parseCsvRecords(csvContent);
@@ -440,7 +438,6 @@ export function seedGlossaryFromCsv(csvContent: string): { seeded: number; curat
   const header = records[0].map((c) => c.replace(/^\uFEFF/, '').toLowerCase().trim());
   const enIdx = Math.max(0, header.indexOf('en'));
   const viIdx = header.indexOf('vi') >= 0 ? header.indexOf('vi') : 1;
-  const curIdx = header.indexOf('curated');
   const catIdx = header.indexOf('domain') >= 0 ? header.indexOf('domain') : header.indexOf('category');
 
   const upsert = db.prepare(
@@ -452,8 +449,7 @@ export function seedGlossaryFromCsv(csvContent: string): { seeded: number; curat
        category = excluded.category,
        curated = excluded.curated,
        source = 'seed'
-     WHERE GlossaryTerms.source <> 'manual'
-       AND NOT (UPPER(GlossaryTerms.curated) = 'YES' AND excluded.curated = 'NO')`
+     WHERE GlossaryTerms.source <> 'manual'`
   );
 
   let seeded = 0;
@@ -464,11 +460,11 @@ export function seedGlossaryFromCsv(csvContent: string): { seeded: number; curat
       const en = (cols[enIdx] ?? '').trim();
       const vi = (cols[viIdx] ?? '').trim();
       if (!en || !vi) continue;
-      const isYes = curIdx >= 0 && (cols[curIdx] ?? '').trim().toUpperCase() === 'YES';
+      if (en.length < 3) continue;
       const category = (catIdx >= 0 && cols[catIdx] ? cols[catIdx].trim() : '') || 'Thuật ngữ BS Lâm';
-      upsert.run(en, en.toLowerCase(), vi, category, isYes ? 'YES' : 'NO');
+      upsert.run(en, en.toLowerCase(), vi, category, 'YES');
       seeded++;
-      if (isYes) curated++;
+      curated++;
     }
   });
   tx();

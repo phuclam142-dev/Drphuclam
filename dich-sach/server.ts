@@ -78,12 +78,15 @@ function seedDefaultGlossary() {
   try {
     const seedPath = path.resolve(process.cwd(), 'seed', 'glossary_en_vi_full.csv');
     if (!fs.existsSync(seedPath)) return;
-    const already = (
-      db.prepare("SELECT COUNT(*) as c FROM GlossaryTerms WHERE source = 'seed'").get() as { c: number }
-    ).c;
-    if (already > 0) return;
+    // Nạp khi chưa có, hoặc khi bản nạp cũ còn dòng chưa áp dụng (bản trước chỉ áp dụng dòng đã chốt)
+    const st = db
+      .prepare(
+        "SELECT COUNT(*) as c, SUM(CASE WHEN UPPER(curated) <> 'YES' THEN 1 ELSE 0 END) as notApplied FROM GlossaryTerms WHERE source = 'seed'"
+      )
+      .get() as { c: number; notApplied: number | null };
+    if (st.c > 0 && !st.notApplied) return;
     const r = seedGlossaryFromCsv(fs.readFileSync(seedPath, 'utf8'));
-    console.log(`[DichSachPDF] Đã nạp ${r.seeded} thuật ngữ mặc định (${r.curated} thuật ngữ chuẩn áp dụng khi dịch).`);
+    console.log(`[DichSachPDF] Đã nạp ${r.seeded} thuật ngữ mặc định (áp dụng toàn bộ khi dịch).`);
   } catch (err) {
     console.error('[DichSachPDF] Không nạp được bộ thuật ngữ mặc định:', err);
   }
