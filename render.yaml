@@ -3,7 +3,7 @@ services:
     name: bs-ngo-van-phuc-lam-blog
     runtime: node
     plan: free
-    buildCommand: npm install && npm run build:dich-sach
+    buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /health
     envVars:

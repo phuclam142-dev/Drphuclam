@@ -45,7 +45,7 @@ Phù hợp khi muốn web online liên tục 24/7 kể cả lúc tắt máy tín
 ## App Dịch sách PDF y khoa (`/dich-sach/`)
 - Mã nguồn nằm trong thư mục `dich-sach/` (React + Node, chuyển từ app Google AI Studio "Dịch Sách PDF Y Khoa").
 - Web chính tự khởi động app này như tiến trình con (chỉ nghe `127.0.0.1:3311`) và chuyển tiếp mọi yêu cầu `/dich-sach/*` sang nó (`services/dichSachApp.js`). Menu trên cùng có mục **Dịch sách**.
-- Cài & build lần đầu trên máy: `npm run build:dich-sach` (Render tự chạy trong `buildCommand`). Tắt app: đặt `DICHSACH_DISABLED=1`.
+- App tự cài & build sau mỗi lần `npm install` (script `postinstall` → `scripts/build-dich-sach.js`), nên Render chỉ cần Build Command `npm install`. Tắt app: đặt `DICHSACH_DISABLED=1`.
 - Font tiếng Việt Noto Serif / Noto Sans (SIL OFL) đi kèm trong `dich-sach/fonts/`, nhúng nguyên bộ để không mất chữ.
 - Thao tác xoá sách, xoá thuật ngữ, nhập CSV hàng loạt, xoá cache chỉ dành cho bác sĩ đã đăng nhập `/admin`. Khách vẫn thêm/sửa được thuật ngữ.
 - Lưu ý: dữ liệu của app dịch (sách đã dịch, thuật ngữ thêm mới, cache) nằm trong `dich-sach/data/` trên ổ đĩa máy chủ; trên Render gói miễn phí ổ đĩa bị xoá mỗi lần khởi động lại.
