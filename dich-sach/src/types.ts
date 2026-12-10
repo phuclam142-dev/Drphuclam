@@ -12,7 +12,8 @@ export type JobStatus =
   | 'bilingual'
   | 'completed'
   | 'cancelled'
-  | 'error';
+  | 'error'
+  | 'awaiting_render';
 
 export interface BookItem {
   id: string;

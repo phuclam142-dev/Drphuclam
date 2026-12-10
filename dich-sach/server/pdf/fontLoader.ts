@@ -9,23 +9,8 @@ import path from 'path';
  */
 const FONT_DIR = path.resolve(process.cwd(), 'fonts');
 
-export type FontFamilyKind = 'serif' | 'sans';
-export type FontStyleKind = 'regular' | 'bold' | 'italic' | 'boldItalic';
-
-const FILES: Record<FontFamilyKind, Record<FontStyleKind, string>> = {
-  serif: {
-    regular: 'NotoSerif_400Regular.ttf',
-    bold: 'NotoSerif_700Bold.ttf',
-    italic: 'NotoSerif_400Regular_Italic.ttf',
-    boldItalic: 'NotoSerif_700Bold_Italic.ttf',
-  },
-  sans: {
-    regular: 'NotoSans_400Regular.ttf',
-    bold: 'NotoSans_700Bold.ttf',
-    italic: 'NotoSans_400Regular_Italic.ttf',
-    boldItalic: 'NotoSans_700Bold_Italic.ttf',
-  },
-};
+import { FONT_FILES as FILES, setFontProvider, type FontFamilyKind, type FontStyleKind } from './fontRegistry.ts';
+export type { FontFamilyKind, FontStyleKind } from './fontRegistry.ts';
 
 const SYSTEM_FALLBACK: Record<FontStyleKind, string[]> = {
   regular: [
@@ -77,3 +62,6 @@ export function getVietnameseFontBytes(): VietnameseFontSet {
   }
   return out;
 }
+
+// Máy chủ: bộ dựng PDF lấy font từ ổ đĩa
+setFontProvider((family, style) => loadFont(family, style));

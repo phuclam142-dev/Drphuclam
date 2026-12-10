@@ -11,6 +11,7 @@ import {
   type TranslatedBlockEntry,
 } from '../pdf/pdfOverlayRenderer.ts';
 import { shouldSkipTranslation } from '../text/textFix.ts';
+import '../pdf/fontLoader.ts'; // nạp font từ ổ đĩa cho việc dựng PDF phía máy chủ
 import { translationEngine, type TranslationProvider } from './translateEngine.ts';
 
 export type JobStatus =
@@ -19,6 +20,7 @@ export type JobStatus =
   | 'translating'
   | 'rendering'
   | 'bilingual'
+  | 'awaiting_render'
   | 'completed'
   | 'cancelled'
   | 'error';
@@ -49,6 +51,8 @@ export interface StartJobOptions {
   customRange?: string;
   bilingual: boolean;
   useGlossary: boolean;
+  /** Dựng PDF trên trình duyệt người dùng (máy chủ chỉ tách chữ + dịch) */
+  clientRender?: boolean;
 }
 
 export function parsePageRange(
@@ -105,6 +109,8 @@ export function parsePageRange(
 class TranslationJobManager {
   private jobs = new Map<string, TranslationJobState>();
   private cancelledIds = new Set<string>();
+  /** Phiên đã dịch xong, đang chờ trình duyệt dựng PDF */
+  private awaiting = new Map<string, { bookDir: string; options: StartJobOptions }>();
   public events = new EventEmitter();
 
   constructor() {
@@ -270,84 +276,154 @@ class TranslationJobManager {
 
       if (this.isCancelled(job.id)) return;
 
-      // Bước 3: Vẽ đè tiếng Việt lên PDF bằng pdf-lib + Noto Sans
-      job.status = 'rendering';
-      job.percent = 85;
-      job.message = 'Đang nhúng font tiếng Việt và vẽ đè giữ nguyên bố cục PDF…';
-      this.emitUpdate(job);
-
-      let lastEmit = 0;
-      const viBytes = await renderTranslatedPdf(originalBytes, pagePayloads, false, (done, total) => {
-        job.percent = 85 + Math.round((done / total) * 7);
-        job.message = `Đang vẽ bản dịch lên trang ${done}/${total}…`;
-        if (Date.now() - lastEmit > 1000 || done === total) { lastEmit = Date.now(); this.emitUpdate(job); }
-      });
-      pagePayloads.length = 0; // giải phóng bộ nhớ trước bước song ngữ
-      const viPath = path.join(bookDir, 'translated_vi.pdf');
-      fs.writeFileSync(viPath, viBytes);
-
-      // Bước 4: Xuất thêm bản Song ngữ nếu người dùng bật
-      const bilingualPath = path.join(bookDir, 'bilingual.pdf');
-      if (options.bilingual) {
-        if (this.isCancelled(job.id)) return;
-        job.status = 'bilingual';
-        job.percent = 93;
-        job.message = 'Đang ghép trang Song ngữ (EN trái — VI phải)…';
+      if (options.clientRender) {
+        // Bước 3 (mới): lưu kết quả dịch, để trình duyệt người dùng tự dựng PDF (không tốn RAM máy chủ)
+        fs.writeFileSync(
+          path.join(bookDir, 'payloads.json'),
+          JSON.stringify({ pageNumbers: job.pageNumbers, bilingual: options.bilingual, payloads: pagePayloads })
+        );
+        pagePayloads.length = 0;
+        this.awaiting.set(job.id, { bookDir, options });
+        job.status = 'awaiting_render';
+        job.percent = 85;
+        job.message = 'Đã dịch xong. Trình duyệt của bạn đang dựng sách PDF…';
         this.emitUpdate(job);
-
-        const bilingualBytes = await createBilingualPdf(originalBytes, viBytes, job.pageNumbers, (done, total) => {
-          job.percent = 93 + Math.round((done / total) * 6);
-          job.message = `Đang ghép trang Song ngữ ${done}/${total}…`;
-          if (Date.now() - lastEmit > 1000) { lastEmit = Date.now(); this.emitUpdate(job); }
-        });
-        fs.writeFileSync(bilingualPath, bilingualBytes);
-      } else if (fs.existsSync(bilingualPath)) {
-        try {
-          fs.unlinkSync(bilingualPath);
-        } catch {
-          // ignore
-        }
+        return;
       }
 
-      // Cập nhật bản ghi sách trong SQLite
-      const rangeLabel =
-        options.pageMode === 'all'
-          ? `Toàn bộ (${job.pageNumbers.length} trang)`
-          : options.pageMode === 'sample3'
-            ? `Thử 3 trang (1–${job.pageNumbers.length})`
-            : options.customRange || `${job.pageNumbers.length} trang`;
-
-      const summaryParts: string[] = [];
-      if (job.providerCounts.google > 0) summaryParts.push(`Google: ${job.providerCounts.google}`);
-      if (job.providerCounts.edge > 0) summaryParts.push(`Edge: ${job.providerCounts.edge}`);
-      if (job.providerCounts.cache > 0) summaryParts.push(`Cache: ${job.providerCounts.cache}`);
-      if (job.providerCounts.glossary > 0) summaryParts.push(`Thuật ngữ: ${job.providerCounts.glossary}`);
-      if (job.providerCounts.fallback > 0) summaryParts.push(`Dự phòng: ${job.providerCounts.fallback}`);
-
-      if (book) {
-        upsertBook({
-          id: book.id,
-          title: book.title,
-          original_filename: book.original_filename,
-          total_pages: book.total_pages,
-          translated_pages: job.pageNumbers.length,
-          page_range: rangeLabel,
-          has_bilingual: options.bilingual ? 1 : 0,
-          is_sample: book.is_sample,
-          status: 'completed',
-          provider_summary: summaryParts.join(' · '),
-        });
-      }
-
-      job.status = 'completed';
-      job.percent = 100;
-      job.finishedAt = Date.now();
-      const secs = ((job.finishedAt - job.startedAt) / 1000).toFixed(1);
-      job.message = `Hoàn tất dịch ${job.pageNumbers.length} trang trong ${secs} giây.`;
-      this.emitUpdate(job);
+      await this.renderOnServerFrom(job, bookDir, options, originalBytes, pagePayloads);
     } catch (err) {
       if (this.isCancelled(job.id)) return;
       const msg = err instanceof Error ? err.message : 'Đã xảy ra lỗi không xác định khi dịch PDF';
+      job.status = 'error';
+      job.error = msg;
+      job.message = msg;
+      job.finishedAt = Date.now();
+      this.emitUpdate(job);
+    }
+  }
+
+  /** Dựng PDF trên máy chủ (cách cũ, dùng làm dự phòng) */
+  private async renderOnServerFrom(
+    job: TranslationJobState,
+    bookDir: string,
+    options: StartJobOptions,
+    originalBytes: Uint8Array,
+    pagePayloads: PageTranslationPayload[]
+  ) {
+    job.status = 'rendering';
+    job.percent = 85;
+    job.message = 'Đang nhúng font tiếng Việt và vẽ đè giữ nguyên bố cục PDF…';
+    this.emitUpdate(job);
+
+    let lastEmit = 0;
+    const viBytes = await renderTranslatedPdf(originalBytes, pagePayloads, false, (done, total) => {
+      job.percent = 85 + Math.round((done / total) * 7);
+      job.message = `Đang vẽ bản dịch lên trang ${done}/${total}…`;
+      if (Date.now() - lastEmit > 1000 || done === total) { lastEmit = Date.now(); this.emitUpdate(job); }
+    });
+    pagePayloads.length = 0;
+
+    let bilingualBytes: Uint8Array | null = null;
+    if (options.bilingual) {
+      if (this.isCancelled(job.id)) return;
+      job.status = 'bilingual';
+      job.percent = 93;
+      job.message = 'Đang ghép trang Song ngữ (EN trái — VI phải)…';
+      this.emitUpdate(job);
+      bilingualBytes = await createBilingualPdf(originalBytes, viBytes, job.pageNumbers, (done, total) => {
+        job.percent = 93 + Math.round((done / total) * 6);
+        job.message = `Đang ghép trang Song ngữ ${done}/${total}…`;
+        if (Date.now() - lastEmit > 1000) { lastEmit = Date.now(); this.emitUpdate(job); }
+      });
+    }
+    this.saveAndFinalize(job, bookDir, options, viBytes, bilingualBytes);
+  }
+
+  /** Ghi file PDF kết quả, cập nhật thư viện và đánh dấu hoàn tất */
+  private saveAndFinalize(
+    job: TranslationJobState,
+    bookDir: string,
+    options: StartJobOptions,
+    viBytes: Uint8Array,
+    bilingualBytes: Uint8Array | null
+  ) {
+    fs.writeFileSync(path.join(bookDir, 'translated_vi.pdf'), viBytes);
+    const bilingualPath = path.join(bookDir, 'bilingual.pdf');
+    if (bilingualBytes) {
+      fs.writeFileSync(bilingualPath, bilingualBytes);
+    } else if (fs.existsSync(bilingualPath)) {
+      try { fs.unlinkSync(bilingualPath); } catch { /* ignore */ }
+    }
+    try { fs.unlinkSync(path.join(bookDir, 'payloads.json')); } catch { /* ignore */ }
+
+    const rangeLabel =
+      options.pageMode === 'all'
+        ? `Toàn bộ (${job.pageNumbers.length} trang)`
+        : options.pageMode === 'sample3'
+          ? `Thử 3 trang (1–${job.pageNumbers.length})`
+          : options.customRange || `${job.pageNumbers.length} trang`;
+
+    const summaryParts: string[] = [];
+    if (job.providerCounts.google > 0) summaryParts.push(`Google: ${job.providerCounts.google}`);
+    if (job.providerCounts.edge > 0) summaryParts.push(`Edge: ${job.providerCounts.edge}`);
+    if (job.providerCounts.cache > 0) summaryParts.push(`Cache: ${job.providerCounts.cache}`);
+    if (job.providerCounts.glossary > 0) summaryParts.push(`Thuật ngữ: ${job.providerCounts.glossary}`);
+    if (job.providerCounts.fallback > 0) summaryParts.push(`Dự phòng: ${job.providerCounts.fallback}`);
+
+    const book = getBookById(job.bookId);
+    if (book) {
+      upsertBook({
+        id: book.id,
+        title: book.title,
+        original_filename: book.original_filename,
+        total_pages: book.total_pages,
+        translated_pages: job.pageNumbers.length,
+        page_range: rangeLabel,
+        has_bilingual: bilingualBytes ? 1 : 0,
+        is_sample: book.is_sample,
+        status: 'completed',
+        provider_summary: summaryParts.join(' · '),
+      });
+    }
+
+    this.awaiting.delete(job.id);
+    job.hasBilingual = Boolean(bilingualBytes);
+    job.status = 'completed';
+    job.percent = 100;
+    job.finishedAt = Date.now();
+    const secs = ((job.finishedAt - job.startedAt) / 1000).toFixed(1);
+    job.message = `Hoàn tất dịch ${job.pageNumbers.length} trang trong ${secs} giây.`;
+    this.emitUpdate(job);
+  }
+
+  /** Đường dẫn file kết quả dịch (JSON) cho trình duyệt dựng PDF */
+  public getPayloadsPath(jobId: string): string | null {
+    const w = this.awaiting.get(jobId);
+    if (!w) return null;
+    const p = path.join(w.bookDir, 'payloads.json');
+    return fs.existsSync(p) ? p : null;
+  }
+
+  /** Trình duyệt gửi PDF đã dựng xong */
+  public acceptClientResult(jobId: string, viBytes: Uint8Array, bilingualBytes: Uint8Array | null) {
+    const job = this.jobs.get(jobId);
+    const w = this.awaiting.get(jobId);
+    if (!job || !w || job.status !== 'awaiting_render') throw new Error('Phiên dịch không ở trạng thái chờ dựng PDF');
+    this.saveAndFinalize(job, w.bookDir, w.options, viBytes, w.options.bilingual ? bilingualBytes : null);
+  }
+
+  /** Trình duyệt không dựng được (máy yếu, lỗi): chuyển sang dựng trên máy chủ */
+  public async renderOnServer(jobId: string) {
+    const job = this.jobs.get(jobId);
+    const w = this.awaiting.get(jobId);
+    if (!job || !w || job.status !== 'awaiting_render') throw new Error('Phiên dịch không ở trạng thái chờ dựng PDF');
+    try {
+      const data = JSON.parse(fs.readFileSync(path.join(w.bookDir, 'payloads.json'), 'utf8'));
+      const originalBytes = new Uint8Array(fs.readFileSync(path.join(w.bookDir, 'original.pdf')));
+      await this.renderOnServerFrom(job, w.bookDir, w.options, originalBytes, data.payloads);
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : 'Lỗi khi dựng PDF trên máy chủ';
       job.status = 'error';
       job.error = msg;
       job.message = msg;

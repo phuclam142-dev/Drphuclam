@@ -44,6 +44,8 @@ export function TranslationStudio({
   const [customRange, setCustomRange] = useState('1-5, 10');
   const [bilingual, setBilingual] = useState(true);
   const [useGlossary, setUseGlossary] = useState(true);
+  const [clientRender, setClientRender] = useState(true);
+  const browserRenderingRef = useRef<string | null>(null);
 
   const [activeJob, setActiveJob] = useState<TranslationJob | null>(null);
   const [startingJob, setStartingJob] = useState(false);
@@ -83,6 +85,34 @@ export function TranslationStudio({
     stopTracking();
 
     const handleUpdate = (job: TranslationJob) => {
+      if (job.status === 'awaiting_render') {
+        // Máy chủ đã dịch xong: trình duyệt tự dựng PDF (bỏ qua bản tin lặp khi đang dựng)
+        if (browserRenderingRef.current === job.id) return;
+        browserRenderingRef.current = job.id;
+        setActiveJob(job);
+        // Tải mã dựng PDF (pdf-lib) khi cần, không làm nặng trang lúc mở
+        import('../lib/browserRender.ts')
+          .then(({ renderJobInBrowser }) =>
+            renderJobInBrowser(job.id, bookId, (percent, message) =>
+              setActiveJob((prev) => (prev && prev.id === job.id ? { ...prev, percent, message } : prev))
+            )
+          )
+          .catch(async (err) => {
+            setActiveJob((prev) =>
+              prev && prev.id === job.id
+                ? {
+                    ...prev,
+                    message: `Máy của bạn không dựng được (${err instanceof Error ? err.message : 'lỗi'}). Chuyển sang dựng trên máy chủ…`,
+                  }
+                : prev
+            );
+            await fetch(`api/jobs/${encodeURIComponent(job.id)}/render-on-server`, { method: 'POST' });
+          })
+          .finally(() => {
+            if (browserRenderingRef.current === job.id) browserRenderingRef.current = null;
+          });
+        return;
+      }
       setActiveJob(job);
       if (job.status === 'completed' || job.status === 'error' || job.status === 'cancelled') {
         stopTracking();
@@ -195,6 +225,7 @@ export function TranslationStudio({
           pageMode,
           customRange: pageMode === 'custom' ? customRange : undefined,
           bilingual,
+          clientRender,
           useGlossary,
         }),
       });
@@ -218,7 +249,7 @@ export function TranslationStudio({
 
   const isRunning =
     activeJob !== null &&
-    ['queued', 'extracting', 'translating', 'rendering', 'bilingual'].includes(activeJob.status);
+    ['queued', 'extracting', 'translating', 'rendering', 'bilingual', 'awaiting_render'].includes(activeJob.status);
 
   return (
     <div className="space-y-6">
@@ -576,6 +607,34 @@ export function TranslationStudio({
               <span
                 className={`inline-block h-5 w-5 transform rounded-full bg-white shadow transition-transform mt-0.5 ${
                   bilingual ? 'translate-x-5.5' : 'translate-x-0.5'
+                }`}
+              />
+            </button>
+          </div>
+
+          {/* Công tắc Dựng PDF trên máy người dùng */}
+          <div className="flex items-start justify-between gap-4">
+            <div>
+              <div className="text-sm font-semibold text-[#172121] dark:text-[#EEF3F2]">
+                Dựng sách trên máy của tôi
+              </div>
+              <p className="mt-0.5 text-xs text-[#5C6B6B] dark:text-[#8EA09E]">
+                Máy chủ chỉ dịch chữ; bước vẽ bản dịch và ghép sách chạy trên trình duyệt của bạn, không bị đứng với sách dày. Lần đầu tải khoảng 5 MB font.
+              </p>
+            </div>
+            <button
+              type="button"
+              role="switch"
+              aria-checked={clientRender}
+              disabled={isRunning}
+              onClick={() => setClientRender((v) => !v)}
+              className={`relative inline-flex h-6 w-11 shrink-0 rounded-full transition-colors cursor-pointer ${
+                clientRender ? 'bg-[#0D5C5C] dark:bg-[#2FA3A3]' : 'bg-[#D3CEC5] dark:bg-[#31413F]'
+              }`}
+            >
+              <span
+                className={`inline-block h-5 w-5 transform rounded-full bg-white shadow transition-transform mt-0.5 ${
+                  clientRender ? 'translate-x-5.5' : 'translate-x-0.5'
                 }`}
               />
             </button>

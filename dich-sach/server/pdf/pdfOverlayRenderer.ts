@@ -1,6 +1,6 @@
 import fontkit from '@pdf-lib/fontkit';
 import { PDFDocument, PDFFont, PDFPage, rgb } from 'pdf-lib';
-import { getVietnameseFontBytes, type FontFamilyKind, type FontStyleKind } from './fontLoader.ts';
+import { getFontBytes, type FontFamilyKind, type FontStyleKind } from './fontRegistry.ts';
 import type { ExtractedBlock, ExtractedPage, LineRect, RgbColor } from './pdfExtractor.ts';
 
 export interface TranslatedBlockEntry {
@@ -36,8 +36,7 @@ class FontSet {
   async prepare(family: FontFamilyKind, style: FontStyleKind) {
     const key = `${family}:${style}`;
     if (!this.cache.has(key)) {
-      const bytes = getVietnameseFontBytes();
-      this.cache.set(key, await this.doc.embedFont(bytes[family][style], { subset: false }));
+      this.cache.set(key, await this.doc.embedFont(await getFontBytes(family, style), { subset: false }));
     }
   }
   get(family: FontFamilyKind, style: FontStyleKind): PDFFont {
@@ -62,7 +61,8 @@ function pickFont(fonts: FontSet, block: ExtractedBlock): PDFFont {
 export type RenderProgress = (done: number, total: number) => void;
 
 /** Nhường event loop để SSE/ping/polling vẫn trả lời được trong lúc dựng sách dài */
-const yieldToLoop = () => new Promise<void>((resolve) => setImmediate(resolve));
+const yieldToLoop = () =>
+  new Promise<void>((resolve) => (typeof setImmediate === 'function' ? setImmediate(resolve) : setTimeout(resolve, 0)));
 
 /**
  * Vẽ đè bản dịch tiếng Việt lên PDF gốc.

@@ -256,7 +256,7 @@ async function startServer() {
 
   app.post('/api/translate', (req, res) => {
     try {
-      const { bookId, pageMode, customRange, bilingual, useGlossary } = req.body ?? {};
+      const { bookId, pageMode, customRange, bilingual, useGlossary, clientRender } = req.body ?? {};
       if (typeof bookId !== 'string' || !bookId.trim()) {
         return res.status(400).json({ error: 'Thiếu mã sách PDF cần dịch' });
       }
@@ -269,6 +269,7 @@ async function startServer() {
         customRange: typeof customRange === 'string' ? customRange : undefined,
         bilingual: Boolean(bilingual),
         useGlossary: useGlossary !== false,
+        clientRender: clientRender === true,
       });
 
       res.json({ job });
@@ -337,6 +338,56 @@ async function startServer() {
   app.post('/api/jobs/:jobId/cancel', (req, res) => {
     const ok = jobManager.cancelJob(req.params.jobId);
     res.json({ ok });
+  });
+
+  // ---- Dựng PDF trên trình duyệt người dùng ----
+  // Font tiếng Việt cho trình duyệt (tải 1 lần, trình duyệt lưu đệm)
+  app.use('/fonts', express.static(path.resolve(process.cwd(), 'fonts'), { maxAge: '30d', immutable: true }));
+
+  // Kết quả dịch (vị trí khối chữ + bản dịch) để trình duyệt dựng PDF
+  app.get('/api/jobs/:jobId/payloads', (req, res) => {
+    const p = jobManager.getPayloadsPath(req.params.jobId);
+    if (!p) return res.status(404).json({ error: 'Không có dữ liệu chờ dựng PDF cho phiên này' });
+    res.setHeader('Cache-Control', 'no-store');
+    res.type('application/json').sendFile(p);
+  });
+
+  const renderResultUpload = multer({
+    storage: multer.memoryStorage(),
+    limits: { fileSize: 400 * 1024 * 1024, files: 2 },
+  }).fields([{ name: 'vi', maxCount: 1 }, { name: 'bilingual', maxCount: 1 }]);
+
+  // Trình duyệt gửi PDF đã dựng xong
+  app.post('/api/jobs/:jobId/render-result', renderResultUpload, (req, res) => {
+    try {
+      const files = (req.files ?? {}) as Record<string, Express.Multer.File[]>;
+      const vi = files.vi?.[0];
+      if (!vi || vi.buffer.subarray(0, 5).toString() !== '%PDF-') {
+        return res.status(400).json({ error: 'Thiếu file PDF bản dịch' });
+      }
+      const bi = files.bilingual?.[0];
+      if (bi && bi.buffer.subarray(0, 5).toString() !== '%PDF-') {
+        return res.status(400).json({ error: 'File song ngữ không hợp lệ' });
+      }
+      jobManager.acceptClientResult(
+        req.params.jobId,
+        new Uint8Array(vi.buffer),
+        bi ? new Uint8Array(bi.buffer) : null
+      );
+      res.json({ ok: true, job: jobManager.getJob(req.params.jobId) });
+    } catch (err) {
+      res.status(400).json({ error: err instanceof Error ? err.message : 'Không lưu được kết quả' });
+    }
+  });
+
+  // Trình duyệt không dựng được: chuyển sang dựng trên máy chủ (cách cũ)
+  app.post('/api/jobs/:jobId/render-on-server', (req, res) => {
+    const job = jobManager.getJob(req.params.jobId);
+    if (!job || job.status !== 'awaiting_render') {
+      return res.status(400).json({ error: 'Phiên dịch không ở trạng thái chờ dựng PDF' });
+    }
+    void jobManager.renderOnServer(req.params.jobId);
+    res.json({ ok: true });
   });
 
   // =========================================================================
