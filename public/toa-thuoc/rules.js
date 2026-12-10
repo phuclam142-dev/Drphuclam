@@ -92,3 +92,15 @@ window.ALIASES = {
   "clarithromycine": "clarithromycin", "erythromycine": "erythromycin", "glucosamin": "glucosamine", "vitamin c": "ascorbic acid",
   "vitamin e": "tocopherol", "vitamin b6": "pyridoxine", "kẽm": "zinc", "sắt": "iron", "canxi": "calcium"
 };
+
+// Biệt dược thường gặp ở Việt Nam → hoạt chất
+Object.assign(window.ALIASES, {
+  acnotin:"isotretinoin", roaccutane:"isotretinoin", neotigason:"acitretin", soriatane:"acitretin",
+  zyrtec:"cetirizine", xyzal:"levocetirizine", aerius:"desloratadine", telfast:"fexofenadine", clarityne:"loratadine", atarax:"hydroxyzine", bilaxten:"bilastine",
+  sporal:"itraconazole", lamisil:"terbinafine", diflucan:"fluconazole", nizoral:"ketoconazole",
+  medrol:"methylprednisolone", solupred:"prednisolone",
+  augmentin:"amoxicillin + clavulanic acid", klacid:"clarithromycin", zithromax:"azithromycin",
+  valtrex:"valaciclovir", zovirax:"aciclovir", neoral:"cyclosporine", sandimmun:"cyclosporine",
+  plaquenil:"hydroxychloroquine", imuran:"azathioprine", celebrex:"celecoxib", mobic:"meloxicam", voltaren:"diclofenac",
+  efferalgan:"acetaminophen", panadol:"acetaminophen", nexium:"esomeprazole", losec:"omeprazole"
+});

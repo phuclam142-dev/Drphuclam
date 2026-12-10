@@ -31,14 +31,18 @@ router.post('/gemini', limiter, express.json({ limit: '8mb' }), async (req, res)
   if (schema && typeof schema === 'object') body.generationConfig = { responseMimeType: 'application/json', responseSchema: schema };
 
   try {
+    // Model chính quá tải (503/429) thì thử lại, rồi chuyển sang model dự phòng
+    const fallbacks = (process.env.GEMINI_FALLBACK_MODELS || 'gemini-flash-lite-latest,gemini-2.5-flash')
+      .split(',').map(x => x.trim()).filter(x => MODEL_RE.test(x));
+    const models = [model, model, ...fallbacks];
     let r;
-    for (let attempt = 0; attempt < 3; attempt++) {
-      r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+    for (let i = 0; i < models.length; i++) {
+      r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${models[i]}:generateContent`, {
         method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify(body),
         signal: AbortSignal.timeout(90000)
       });
-      if (r.status !== 503 && r.status !== 429) break; // quá tải tạm thời: chờ rồi thử lại
-      await new Promise(ok => setTimeout(ok, 2000 * (attempt + 1)));
+      if (r.ok || ![503, 429, 404].includes(r.status) || (r.status === 404 && i < 2)) break;
+      if (i === 0) await new Promise(ok => setTimeout(ok, 2000));
     }
     const j = await r.json().catch(() => ({}));
     res.status(r.status).json(j);
