@@ -1,0 +1,421 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-024",
+  "tieu_de": "Bệnh nhân nằm viện 6 tuần sốt cao, mặt phù đỏ, nổi hạch",
+  "chuyen_de": "G3",
+  "do_kho": 3,
+  "thoi_gian_phut": 9,
+  "tu_khoa": [
+    "DRESS",
+    "phenytoin",
+    "bạch cầu ái toan",
+    "viêm gan do thuốc"
+  ],
+  "chan_doan_cuoi": "Hội chứng DRESS do phenytoin",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 24,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "28 tuổi",
+    "gioi": "nữ",
+    "ly_do_kham": "Ban ngứa, đau toàn thân kèm sốt liên tục khi đang nằm viện"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nang-len",
+    "ghi_chu": "Sốt cao liên tục, mệt.",
+    "chi_so": {
+      "Nhiệt độ": "39,1 °C",
+      "INR": "2,44 (đang dùng chống đông)"
+    }
+  },
+  "benh_su": "Phụ nữ 28 tuổi nhập viện vì viêm não do virus, sau đó huyết khối xoang tĩnh mạch dọc gây động kinh, được dùng thuốc chống đông và phenytoin. Sáu tuần sau nhập viện xuất hiện ban ngứa và đau ở mặt, thân, tứ chi, sốt liên tục, đau đầu, mệt. Trước đó khỏe.",
+  "kham": "Sốt 39,1 °C. Mặt và tai đỏ, phù rõ; nơi khác ban dát sẩn lan rộng. Hạch to ở cổ, nách, bẹn. Niêm mạc bình thường, không có bọng nước.",
+  "can_lam_sang": {
+    "ghi_chu": "Xét nghiệm:",
+    "cot": [
+      "Xét nghiệm",
+      "Kết quả"
+    ],
+    "dong": [
+      [
+        "Bạch cầu",
+        "30,66 × 10⁹/L"
+      ],
+      [
+        "Bạch cầu ái toan",
+        "3,29 × 10⁹/L (tăng rõ)"
+      ],
+      [
+        "Tiểu cầu",
+        "485 × 10⁹/L"
+      ],
+      [
+        "CRP",
+        "13,8 mg/L"
+      ],
+      [
+        "AST",
+        "144 IU/L"
+      ],
+      [
+        "GGT",
+        "876 IU/L"
+      ],
+      [
+        "ALP",
+        "196 IU/L"
+      ],
+      [
+        "INR",
+        "2,44 (đang dùng chống đông)"
+      ]
+    ],
+    "hien_tu_buoc": "b2"
+  },
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-024-1.jpg",
+      "mo_ta": "Mặt đỏ, phù rõ kèm ban dát sẩn lan rộng.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bác sĩ nội trú nghĩ nhiễm khuẩn bệnh viện và đã chuẩn bị kháng sinh phổ rộng.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Bạn nghĩ gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Phản ứng thuốc nặng kiểu DRESS, nghi phenytoin",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Khởi phát sau vài tuần dùng thuốc chống động kinh, sốt, phù mặt, hạch, niêm mạc bình thường.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Nhiễm khuẩn huyết bệnh viện, kháng sinh phổ rộng, giữ phenytoin",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "DRESS dễ nhầm nhiễm khuẩn; giữ thuốc gây bệnh làm tổn thương gan nặng thêm.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "5 ngày sau: vàng da, AST, GGT tăng thêm, sốt không giảm."
+          },
+          "tiep": "b1x"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Mụn mủ ngoại ban toàn thân cấp (AGEP)",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "AGEP khởi phát 1–3 ngày sau thuốc với nhiều mụn mủ nhỏ vô khuẩn; ở đây không có mụn mủ.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Lupus ban đỏ hệ thống bùng phát",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không giải thích phù mặt, hạch và liên quan thời gian với phenytoin.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "DRESS: khởi phát muộn (vài tuần đến 8–12 tuần) sau thuốc, sốt, phù mặt và tai, ban lan rộng, hạch, niêm mạc thường bình thường, tăng bạch cầu ái toan, tổn thương gan. Thuốc hay gặp: chống động kinh, kháng sinh.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b1x",
+      "loai": "chan-doan",
+      "tinh_huong": "Bệnh nặng lên dù kháng sinh. Công thức máu: bạch cầu ái toan 3,29 × 10⁹/L.",
+      "hinh_anh": [],
+      "cau_hoi": "Bạn làm gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Nhận ra DRESS, ngưng phenytoin, chuyển thuốc chống động kinh khác",
+          "muc": "toi-uu",
+          "diem": 1,
+          "phan_hoi": "Đã chậm 5 ngày nhưng kịp chuyển hướng.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Nâng bậc kháng sinh, tiếp tục phenytoin",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Gan tiếp tục tổn thương.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich"
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Chờ kết quả cấy máu thêm 3 ngày",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Trì hoãn ngưng thuốc gây bệnh.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich"
+          },
+          "tiep": "kt-xau"
+        }
+      ],
+      "giai_thich": "Bạch cầu ái toan tăng cao và tổn thương gan trên bệnh nhân dùng thuốc chống động kinh: nghĩ DRESS.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Kết quả (xem bảng). Bệnh nhân đang dùng chống đông nên INR cao.",
+      "hinh_anh": [],
+      "cau_hoi": "Đánh giá nào quan trọng nhất lúc này?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Đánh giá tổn thương cơ quan: gan, thận, phổi; lưu ý gan (AST, GGT, ALP tăng)",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Gan là cơ quan tổn thương hay gặp nhất, có thể dẫn tới suy gan.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chỉ cấy máu, chờ kết quả",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bạch cầu tăng ở đây là phản ứng quá mẫn; cần đánh giá cơ quan.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Test áp với phenytoin ngay",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Test áp có thể làm sau khi hồi phục, không phải lúc cấp.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Sinh thiết hạch loại trừ lymphoma trước khi điều trị",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Hạch to là một phần của DRESS; không nên trì hoãn điều trị.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Tổn thương nội tạng hay gặp trong DRESS: gan, phổi, thận. Tử vong khoảng 10%.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "xu-tri",
+      "tinh_huong": "Phenytoin đã ngưng và thay thuốc chống động kinh khác.",
+      "hinh_anh": [],
+      "cau_hoi": "Điều trị chính?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Corticoid toàn thân: methylprednisolone tĩnh mạch liều xung rồi prednisolone uống giảm dần trong khoảng 6 tuần",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng theo nguồn.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Hết sốt sau 48 giờ, bạch cầu ái toan giảm nhanh.",
+            "chi_so": {
+              "Nhiệt độ": "37,0 °C"
+            }
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Kháng histamine uống và corticoid bôi mạnh toàn thân, theo dõi men gan hằng tuần",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không đủ cho phản ứng toàn thân có tổn thương gan.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Corticoid uống liều cao 5 ngày rồi ngưng hẳn khi hết sốt để tránh tác dụng phụ",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Ngưng nhanh dễ bùng phát lại; DRESS cần giảm liều từ từ.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Một tuần sau ngưng: sốt lại, ban tái phát."
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Kháng sinh phổ rộng kéo dài kèm thuốc hạ sốt cho đến khi cấy máu âm tính",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không điều trị phản ứng quá mẫn.",
+          "tac_dong": {},
+          "tiep": "b4"
+        }
+      ],
+      "giai_thich": "Ngưng thuốc gây bệnh và corticoid toàn thân giảm liều từ từ là nền tảng điều trị DRESS.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b4",
+      "loai": "theo-doi",
+      "tinh_huong": "Tuần 2: hết sốt, ban nhạt, nhưng AST và GGT cao hơn tuần trước.",
+      "hinh_anh": [],
+      "cau_hoi": "Diễn giải và xử trí?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Viêm gan trong DRESS có thể xấu đi tạm thời; tiếp tục corticoid, theo dõi sát chức năng gan, đông máu",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Trường hợp nặng có thể cần ghép gan.",
+          "tac_dong": {
+            "ghi_chu": "Men gan đạt đỉnh tuần 3 rồi giảm dần."
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Coi là thất bại điều trị, ngưng corticoid và chuyển sang thuốc ức chế miễn dịch khác",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Ngưng sớm dễ làm bệnh bùng lại.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Dùng lại phenytoin vì men gan tăng có lẽ do viêm não chứ không phải do thuốc",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Tái phơi nhiễm thuốc gây DRESS có thể gây phản ứng nặng hơn.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Sốt cao, ban bùng phát toàn thân trong 24 giờ."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Cho ra viện vì đã hết sốt, hẹn xét nghiệm chức năng gan sau 3 tháng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Cần theo dõi sát khi men gan còn tăng.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Sốt và bạch cầu ái toan giảm nhanh sau corticoid nhưng viêm gan có thể kéo dài hoặc xấu đi trước khi hồi phục.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 6,
+      "mo_ta": "Bệnh nhân hồi phục, chức năng gan về bình thường; ghi dị ứng phenytoin vào hồ sơ và thẻ cảnh báo.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Bệnh nhân hồi phục nhưng thời gian nằm viện kéo dài do chậm chẩn đoán hoặc giảm thuốc quá nhanh.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Viêm gan tối cấp do phản ứng thuốc. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "DRESS: khởi phát muộn, sốt, phù mặt, hạch, bạch cầu ái toan, tổn thương gan.",
+    "Dễ nhầm nhiễm khuẩn; nhìn bạch cầu ái toan và tiền sử thuốc.",
+    "Ngưng thuốc, corticoid giảm liều chậm; viêm gan có thể xấu đi tạm thời."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Liều corticoid (methylprednisolone 1 g/ngày × 3 ngày, prednisolone 40 mg/ngày) có trong nguồn nhưng không ghi vào lựa chọn: xác nhận có ghi hay không.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 24."
+      }
+    ]
+  }
+}

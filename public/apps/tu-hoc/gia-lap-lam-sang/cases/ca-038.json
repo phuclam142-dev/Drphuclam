@@ -1,0 +1,390 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-038",
+  "tieu_de": "Phụ nữ 59 tuổi sụt cân, ban quanh mắt và mu tay",
+  "chuyen_de": "G5",
+  "do_kho": 3,
+  "thoi_gian_phut": 9,
+  "tu_khoa": [
+    "viêm da cơ",
+    "sẩn Gottron",
+    "heliotrope",
+    "cận ung thư"
+  ],
+  "chan_doan_cuoi": "Viêm da cơ cận ung thư (ung thư biểu mô phế quản)",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 38,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "59 tuổi",
+    "gioi": "nữ",
+    "ly_do_kham": "Sụt cân không rõ nguyên nhân"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nang-len",
+    "ghi_chu": "Khó đứng dậy khỏi ghế, ho khan kéo dài.",
+    "chi_so": {
+      "Thuốc lá": "hút suốt đời",
+      "Sức cơ gốc chi": "giảm"
+    }
+  },
+  "benh_su": "Phụ nữ 59 tuổi lo lắng vì sụt cân không rõ nguyên nhân. Bác sĩ để ý ban đỏ quanh mắt và mu tay. Hỏi kỹ: khó đứng dậy khỏi ghế, khó leo cầu thang, ho khan kéo dài. Hút thuốc lá suốt đời, uống rượu xã giao.",
+  "kham": "Sẩn đỏ hơi dẹt ở mặt duỗi các khớp liên đốt và bàn ngón tay. Quanh mắt đỏ tím nhẹ, hơi phù. Dát đỏ không vảy ở cổ và lưng trên. Yếu cơ gốc chi.",
+  "can_lam_sang": null,
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-038-1.jpg",
+      "mo_ta": "Sẩn đỏ tím dẹt ở mặt duỗi khớp ngón tay.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    },
+    {
+      "id": "img2",
+      "file": "images/ca-038-2.jpg",
+      "mo_ta": "Đỏ tím quanh mắt, hơi phù.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bạn khám da, khám cơ.",
+      "hinh_anh": [
+        "img1",
+        "img2"
+      ],
+      "cau_hoi": "Chẩn đoán bệnh da phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Viêm da cơ: sẩn Gottron, ban heliotrope, dấu Shawl, yếu cơ gốc chi",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Lupus ban đỏ hệ thống",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Lupus ở tay thường ở giữa các khớp, ít yếu cơ gốc chi kiểu này.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Viêm da tiếp xúc với mỹ phẩm và chất tẩy",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không giải thích yếu cơ, sụt cân.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Bệnh nhược cơ kèm viêm da tiết bã",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không giải thích sẩn Gottron và ban heliotrope.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Sẩn Gottron là dấu hiệu đặc hiệu của viêm da cơ; kèm heliotrope quanh mắt, dấu Shawl, giãn mao mạch quanh móng, yếu cơ gốc chi.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Bạn cần xác nhận tổn thương cơ.",
+      "hinh_anh": [],
+      "cau_hoi": "Thăm dò ưu tiên?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Men cơ (CK, LDH), điện cơ, MRI cơ; cân nhắc sinh thiết cơ; ANA",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. MRI hữu ích phát hiện tổn thương cơ khu trú.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chỉ sinh thiết da",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Mô bệnh học da không đặc hiệu, không đánh giá được cơ.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Kháng thể kháng thụ thể acetylcholine",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Dùng cho nhược cơ, không phải viêm cơ.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Chờ xem diễn tiến 3 tháng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Điều trị sớm giúp tiên lượng tốt hơn.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Viêm da cơ: thường tăng CK, LDH; điện cơ bất thường; MRI cơ là thăm dò ưu tiên; ANA dương tính không đặc hiệu ở nhiều bệnh nhân.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Men cơ tăng, MRI có phù cơ đùi hai bên.",
+      "hinh_anh": [],
+      "cau_hoi": "Ở bệnh nhân 59 tuổi, hút thuốc, sụt cân, ho khan, bạn làm gì thêm?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Tầm soát ung thư: X-quang/CT ngực và các vị trí hay gặp (buồng trứng, vú, tiêu hóa)",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. CT ngực phát hiện khối u phế quản; sinh thiết: ung thư biểu mô phế quản.",
+          "tac_dong": {
+            "ghi_chu": "Ung thư biểu mô phế quản được phát hiện."
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Bắt đầu corticoid, không cần tầm soát vì triệu chứng da đã giải thích được",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Bỏ sót ung thư nền ở người trên 50 tuổi.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Bốn tháng sau: ho ra máu, phát hiện ung thư phổi giai đoạn muộn."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Chỉ làm ANA, kháng thể đặc hiệu viêm cơ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Giúp phân loại nhưng không thay tầm soát ung thư.",
+          "tac_dong": {},
+          "tiep": "b4"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Nội soi dạ dày đơn thuần",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Thiếu sót khi bệnh nhân hút thuốc, ho khan kéo dài.",
+          "tac_dong": {},
+          "tiep": "b4"
+        }
+      ],
+      "giai_thich": "Viêm da cơ ở người trên 50 tuổi hay kèm ung thư tiềm ẩn (buồng trứng, vú, phổi, tiêu hóa).",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b4",
+      "loai": "xu-tri",
+      "tinh_huong": "Bệnh nhân được chuyển ung bướu. Yếu cơ đang ảnh hưởng sinh hoạt.",
+      "hinh_anh": [],
+      "cau_hoi": "Điều trị viêm da cơ ban đầu?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Corticoid uống liều trung bình đến cao, chống nắng, phối hợp điều trị ung thư",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Điều trị sớm giúp tiên lượng tốt hơn.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Đứng dậy khỏi ghế dễ hơn sau 6 tuần."
+          },
+          "tiep": "b5"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Corticoid bôi mạnh lên các vùng ban da và chống nắng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không điều trị viêm cơ.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b5"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Hydroxychloroquine đơn trị liều chuẩn, tái khám sau 3 tháng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không phải điều trị ban đầu cho viêm cơ có yếu cơ.",
+          "tac_dong": {},
+          "tiep": "b5"
+        },
+        {
+          "id": "d",
+          "noi_dung": "IVIG liều cao ngay từ đầu, chưa cần corticoid",
+          "muc": "chap-nhan",
+          "diem": 1,
+          "phan_hoi": "Là lựa chọn bước hai; ban đầu dùng corticoid.",
+          "tac_dong": {},
+          "tiep": "b5"
+        }
+      ],
+      "giai_thich": "Ban đầu: corticoid uống liều trung bình–cao; bước hai: methotrexate, azathioprine, ciclosporin, mycophenolate, cyclophosphamide, IVIG. Chống nắng.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b5",
+      "loai": "theo-doi",
+      "tinh_huong": "Tháng thứ 4, bệnh nhân khó nuốt và sặc khi uống nước.",
+      "hinh_anh": [],
+      "cau_hoi": "Bạn xử trí thế nào?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Xem là viêm da cơ hoạt động hoặc ung thư tiến triển; đánh giá nuốt, hội chẩn, cân nhắc thuốc bước hai",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Khó nuốt là dấu hiệu nặng (cơ hầu họng), nguy cơ hít sặc.",
+          "tac_dong": {
+            "ghi_chu": "Đánh giá nuốt, thêm thuốc bước hai."
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Cho thuốc giảm tiết acid dạ dày vì nghi trào ngược, hẹn tái khám sau 2 tháng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bỏ qua tổn thương cơ hầu họng.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Ngưng corticoid đột ngột vì nghi khó nuốt là tác dụng phụ của thuốc",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Có thể làm bệnh bùng phát và suy thượng thận.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Viêm phổi hít, nhập hồi sức."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Khuyên ăn thức ăn mềm, chia nhỏ bữa, theo dõi cân nặng tại nhà",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không đánh giá nguyên nhân.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Theo dõi viêm da cơ cận ung thư: diễn tiến song song với ung thư; khó nuốt là dấu hiệu nặng.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 8,
+      "mo_ta": "Ung thư được điều trị, viêm da cơ kiểm soát; bệnh nhân theo dõi định kỳ cả ung bướu và da liễu.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Viêm da cơ đỡ một phần; tầm soát hoặc theo dõi chưa đầy đủ.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Ung thư bị bỏ sót hoặc biến chứng nặng. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Sẩn Gottron, heliotrope, yếu cơ gốc chi: viêm da cơ.",
+    "Trên 50 tuổi: luôn tầm soát ung thư.",
+    "Corticoid uống ban đầu; khó nuốt là dấu hiệu nặng."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Bước 5 (khó nuốt tháng thứ 4) là tình huống giả lập: xác nhận nội dung.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 38."
+      }
+    ]
+  }
+}

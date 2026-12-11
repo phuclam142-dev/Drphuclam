@@ -83,4 +83,4 @@ d:\web app\
 - App: `public/apps/tu-hoc/gia-lap-lam-sang/` (index.html + `cases/*.json` + `images/`), phục vụ tại chỗ, không nằm ở kho assets.
 - Quy tắc & schema: `docs/gia-lap-lam-sang/QUY-TAC-BIEN-SOAN.md`; hướng dẫn chạy lặp 100 ca: `docs/gia-lap-lam-sang/HUONG-DAN-ANTIGRAVITY.md`.
 - Kiểm định: `node scripts/validate-gia-lap.js` (đã nằm trong `npm test`). Lấy tư liệu/ảnh ca N: `node scripts/gia-lap-tach-anh.js N`.
-- Đã có ca 1–12 (chờ thẩm định). Còn 88 ca (13–100).
+- Đã có 22 ca (chờ thẩm định): 1–12, 17, 23, 24, 31, 38, 72, 82, 92, 98, 99. Ca khó có bước rẽ nhánh hệ quả ("branch", id dạng b1x).

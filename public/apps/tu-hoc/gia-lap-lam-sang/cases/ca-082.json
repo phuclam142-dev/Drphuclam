@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-082",
+  "tieu_de": "Nam 56 tuổi sau ghép gan nổi mảng tím ở chân, tay",
+  "chuyen_de": "G8",
+  "do_kho": 3,
+  "thoi_gian_phut": 8,
+  "tu_khoa": [
+    "Kaposi",
+    "HHV-8",
+    "ghép tạng",
+    "sirolimus"
+  ],
+  "chan_doan_cuoi": "Sarcoma Kaposi liên quan ức chế miễn dịch sau ghép tạng (HHV-8)",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 82,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "56 tuổi",
+    "gioi": "nam",
+    "ly_do_kham": "Tổn thương tím không triệu chứng 2 năm, lan dần"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nang-len",
+    "ghi_chu": "Tổn thương mới ở tay và thân.",
+    "chi_so": {
+      "Thuốc": "prednisolone + tacrolimus",
+      "HIV": "âm tính",
+      "CT ngực": "bình thường"
+    }
+  },
+  "benh_su": "Nam 56 tuổi, gốc Albania, 2 năm nay có các tổn thương màu tím không đau, không ngứa. Đầu tiên ở bàn chân, 4 tháng sau ghép gan vì viêm gan B; vài tháng gần đây lan lên chân, tay, thân. Đang dùng prednisolone và tacrolimus.",
+  "kham": "Dát tím bờ rõ ở vai, cẳng tay, mu tay, bắp chân phải, bàn chân trái; ở bàn chân trái và mặt trong cẳng chân là mảng chắc, thâm nhiễm. Miệng, sinh dục, da đầu, móng bình thường. HIV âm tính, CT ngực bình thường.",
+  "can_lam_sang": null,
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-082-1.jpg",
+      "mo_ta": "Mảng tím chắc, thâm nhiễm ở bàn chân trái và cẳng chân.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bệnh nhân hỏi có phải \"bầm tím do thuốc chống thải ghép\".",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Chẩn đoán lâm sàng phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Sarcoma Kaposi liên quan ức chế miễn dịch",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Dát và mảng tím chắc kéo dài, sau ghép tạng, gốc Địa Trung Hải.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Viêm mạch da do thuốc",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Viêm mạch không tạo mảng tăng sinh mạch chắc kéo dài 2 năm.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Ban xuất huyết do corticoid",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Xuất huyết phẳng, không thâm nhiễm chắc.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "U lympho da sau ghép",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Cần nghĩ tới ở người ghép tạng, nhưng màu tím mạch máu và vị trí bàn chân gợi ý Kaposi hơn; sinh thiết sẽ phân biệt.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Kaposi do thầy thuốc (sau ghép): dát, mảng, nốt màu tím; hay gặp ở người gốc Địa Trung Hải; HIV có thể âm tính.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Bạn muốn xác nhận và đánh giá lan rộng.",
+      "hinh_anh": [],
+      "cau_hoi": "Bước tiếp theo?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Sinh thiết da (tế bào hình thoi, khe mạch chứa hồng cầu, nhuộm HHV-8); đánh giá niêm mạc, nội tạng",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. HIV và CT ngực đã âm tính.",
+          "tac_dong": {
+            "ghi_chu": "Sinh thiết: sarcoma Kaposi, HHV-8 dương tính."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chụp ảnh tổn thương và theo dõi 6 tháng, sinh thiết nếu lan thêm",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Cần xác nhận mô học và điều chỉnh điều trị sớm.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Xét nghiệm PCR HPV từ tổn thương và tầm soát mụn cóc sinh dục",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "HPV không phải căn nguyên.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Định lượng nồng độ tacrolimus và chức năng gan ghép là đủ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Hữu ích cho ghép tạng nhưng không xác nhận chẩn đoán.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Xác nhận Kaposi bằng sinh thiết: tăng sinh tế bào hình thoi, khoang mạch chứa hồng cầu, HHV-8 (+).",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "xu-tri",
+      "tinh_huong": "Đã xác nhận Kaposi do HHV-8. Bệnh nhân hỏi có ngưng thuốc chống thải ghép được không.",
+      "hinh_anh": [],
+      "cau_hoi": "Điều chỉnh ức chế miễn dịch phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Phối hợp đơn vị ghép: chuyển tacrolimus sang sirolimus",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Sirolimus vừa chống thải ghép vừa có tác dụng kháng u, giúp tổn thương thoái triển.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Sau 6 tháng nhiều mảng xẹp, nhạt màu."
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Ngưng toàn bộ thuốc ức chế miễn dịch",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Gây thải ghép gan, đe dọa tính mạng.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Men gan tăng, thải ghép cấp."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Tăng liều tacrolimus để tránh thải ghép",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Tăng ức chế miễn dịch làm Kaposi tiến triển.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Tổn thương mới xuất hiện ở đùi."
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Aciclovir uống kéo dài",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không làm thoái triển khối u.",
+          "tac_dong": {},
+          "tiep": "b4"
+        }
+      ],
+      "giai_thich": "Kaposi sau ghép: HHV-8 tái hoạt do ức chế miễn dịch. Chuyển sang sirolimus (rapamycin) có tác dụng kháng u.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b4",
+      "loai": "theo-doi",
+      "tinh_huong": "Sau chuyển thuốc, vài mảng ở bàn chân vẫn dày, đau khi đi giày.",
+      "hinh_anh": [],
+      "cau_hoi": "Bạn làm gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Điều trị tại chỗ các mảng gây triệu chứng, tiếp tục theo dõi niêm mạc, nội tạng",
+          "muc": "chap-nhan",
+          "diem": 1,
+          "phan_hoi": "Hợp lý; nguồn không nêu chi tiết phương pháp tại chỗ, cần hội chẩn ung bướu da.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Hội chẩn ung bướu da về điều trị tại chỗ hoặc toàn thân, giữ sirolimus, theo dõi tổn thương nội tạng",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Quyết định đa chuyên khoa, vẫn giữ nền ức chế miễn dịch phù hợp.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Chuyển lại tacrolimus vì sirolimus \"không hiệu quả\"",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Quay lại thuốc làm Kaposi tiến triển.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Cắt cụt chi để loại bỏ khối u",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Quá mức, không phù hợp.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Theo dõi Kaposi sau ghép: đa chuyên khoa (ghép tạng, ung bướu, da liễu), theo dõi niêm mạc và nội tạng.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 6,
+      "mo_ta": "Tổn thương thoái triển, gan ghép ổn định; bệnh nhân theo dõi định kỳ đa chuyên khoa.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Bệnh ổn định một phần, còn tổn thương gây triệu chứng.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Thải ghép hoặc Kaposi tiến triển do điều chỉnh thuốc sai. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Mảng tím chắc ở người ghép tạng: nghĩ Kaposi (HHV-8), kể cả khi HIV âm tính.",
+    "Không ngưng hết thuốc chống thải ghép.",
+    "Chuyển tacrolimus sang sirolimus."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Bước 4 là tình huống giả lập; phương pháp tại chỗ cụ thể không có trong nguồn nên không ghi.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 82."
+      }
+    ]
+  }
+}

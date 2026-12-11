@@ -1,0 +1,338 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-072",
+  "tieu_de": "Bé gái 4 tuổi đau da, đỏ và bong trợt ở nách, bẹn, cổ",
+  "chuyen_de": "G8",
+  "do_kho": 2,
+  "thoi_gian_phut": 8,
+  "tu_khoa": [
+    "SSSS",
+    "tụ cầu",
+    "độc tố tróc da",
+    "TEN"
+  ],
+  "chan_doan_cuoi": "Hội chứng bong vảy da do tụ cầu (SSSS)",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 72,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "4 tuổi",
+    "gioi": "nữ",
+    "ly_do_kham": "Da đỏ, đau, bong trợt ở nách, cổ, bẹn trong 24 giờ"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nang-len",
+    "ghi_chu": "Trẻ đau, dang tay tránh chạm nách.",
+    "chi_so": {
+      "Nhiệt độ": "38,3 °C",
+      "Niêm mạc": "bình thường"
+    }
+  },
+  "benh_su": "Bé gái 4 tuổi nhập viện vì vùng da đau rát ở nách, cổ, bẹn tiến triển trong 24 giờ: da đỏ trước rồi bong để lại mảng trợt nông rộng. Có chàm cơ địa. Mẹ từng bị nhọt tái phát ở chân 1 năm trước, nay đã khỏi.",
+  "kham": "Trẻ mệt, đau, sốt 38,3 °C, giữ hai tay dang xa thân. Đỏ da và bong ở nách, bẹn, quanh cổ; chàm mức độ trung bình ở các nếp gấp chi. Niêm mạc bình thường.",
+  "can_lam_sang": null,
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-072-1.jpg",
+      "mo_ta": "Đỏ da, bong trợt nông đau ở nếp nách.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    },
+    {
+      "id": "img2",
+      "file": "images/ca-072-2.jpg",
+      "mo_ta": "Tổn thương tương tự ở bẹn.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bác sĩ cấp cứu lo TEN và muốn chuyển hồi sức bỏng.",
+      "hinh_anh": [
+        "img1",
+        "img2"
+      ],
+      "cau_hoi": "Chẩn đoán phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Hội chứng bong vảy da do tụ cầu (SSSS)",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Trẻ dưới 5 tuổi, đau da, bong trợt nông ở nếp gấp, niêm mạc bình thường.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Hoại tử thượng bì nhiễm độc (TEN)",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "TEN gần như luôn có tổn thương niêm mạc nặng và liên quan thuốc; ở đây niêm mạc bình thường, không dùng thuốc.",
+          "tac_dong": {
+            "ghi_chu": "Chuyển nhầm hướng, mất thời gian."
+          },
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Chàm dạng herpes",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Chàm dạng herpes là tổn thương tròn đục lỗ trên vùng chàm, không phải bong mảng rộng ở nếp gấp.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Chốc thông thường",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Chốc không gây đỏ da bong vảy nếp gấp kèm đau dữ dội.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "SSSS: trẻ nhỏ, sốt, đau da, đỏ và bong trợt nông ưu thế nếp gấp; niêm mạc bình thường. TEN: có niêm mạc, liên quan thuốc, hoại tử toàn bề dày.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Bạn muốn tìm ổ tụ cầu.",
+      "hinh_anh": [],
+      "cau_hoi": "Lấy bệnh phẩm ở đâu?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Phết cấy ở các ổ nghi nhiễm (nếp gấp, mũi, vùng chàm), cân nhắc phết người nhà",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Độc tố lan theo máu nên vùng bong thường vô khuẩn; cấy máu ở trẻ thường âm tính.",
+          "tac_dong": {
+            "ghi_chu": "Cấy mọc S. aureus; sau đó mọc thêm Pseudomonas."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chỉ cấy máu, chờ kết quả định danh rồi mới bắt đầu kháng sinh",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Cấy máu thường âm tính ở trẻ; không nên chờ.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Sinh thiết da cấp cứu làm cắt lạnh trước mọi điều trị",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Có thể làm cắt lạnh khi nghi TEN, nhưng không trì hoãn kháng sinh.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Không cần xét nghiệm vì chẩn đoán lâm sàng đã rõ ràng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Cần xác định vi khuẩn và độ nhạy kháng sinh.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "SSSS do độc tố tróc da của S. aureus lan theo máu; cấy máu thường âm tính ở trẻ em.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "xu-tri",
+      "tinh_huong": "Điều dưỡng chuẩn bị đặt đường truyền tĩnh mạch qua vùng da bong.",
+      "hinh_anh": [],
+      "cau_hoi": "Kế hoạch điều trị?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Kháng sinh chống tụ cầu đường uống nếu được (flucloxacillin), thuốc bôi, tắm sát khuẩn dịu; tránh đặt kim trên da tổn thương",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng theo nguồn. Giảm nguy cơ nhiễm khuẩn qua da mỏng manh.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Hết sốt, bong da khô dần."
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Corticoid toàn thân liều cao như xử trí TEN, chuyển đơn vị bỏng và đặt đường truyền trung tâm",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "SSSS là nhiễm khuẩn; corticoid không điều trị và có thể làm nặng.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Sốt cao, lan rộng, nghi nhiễm khuẩn huyết."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Chỉ bôi kem kháng sinh lên vùng bong, không dùng toàn thân, tắm nước ấm hằng ngày",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bệnh qua độc tố lan theo máu cần kháng sinh toàn thân.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Bôi corticoid mạnh lên vùng chàm và vùng bong, kèm kháng histamine buổi tối",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không điều trị tụ cầu.",
+          "tac_dong": {},
+          "tiep": "b4"
+        }
+      ],
+      "giai_thich": "Điều trị SSSS: flucloxacillin (uống nếu được), thuốc bôi phối hợp, tắm chlorhexidine dịu; tránh đặt truyền trên da tổn thương nếu có thể.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b4",
+      "loai": "theo-doi",
+      "tinh_huong": "Hai tháng sau trẻ tái phát. Cấy lần trước có thêm Pseudomonas.",
+      "hinh_anh": [],
+      "cau_hoi": "Điều chỉnh phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Flucloxacillin kéo dài hơn, thêm clindamycin ức chế tổng hợp độc tố; xử trí Pseudomonas theo kháng sinh đồ; tiệt trừ tụ cầu cả nhà",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Clindamycin ức chế sản xuất độc tố; mẹ từng bị nhọt nên cần xử trí nguồn lây.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Lặp lại đúng đợt flucloxacillin cũ, không cần tìm nguồn lây hay đổi phác đồ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Tái phát cần thay đổi chiến lược và tìm nguồn lây.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Chuyển sang aciclovir tĩnh mạch vì nghi bội nhiễm virus herpes trên nền chàm",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không có bằng chứng nhiễm virus.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Ngưng mọi thuốc bôi chàm để da \"thở\", chỉ tắm nước muối loãng hằng ngày",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Chàm không kiểm soát là cửa ngõ cho tụ cầu.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Tái phát: kéo dài flucloxacillin, thêm clindamycin ức chế độc tố; điều trị vi khuẩn thứ phát theo kháng sinh đồ; xử trí nguồn lây trong gia đình.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 6,
+      "mo_ta": "Trẻ khỏi không để sẹo; gia đình được tiệt trừ tụ cầu, chàm kiểm soát tốt, không tái phát.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Trẻ khỏi nhưng tái phát hoặc phải điều trị kéo dài.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Điều trị sai hướng làm nhiễm khuẩn lan rộng. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "SSSS: trẻ nhỏ, bong trợt nông nếp gấp, niêm mạc bình thường.",
+    "Cấy máu thường âm tính; cấy ổ nhiễm.",
+    "Flucloxacillin; thêm clindamycin khi tái phát; xử trí nguồn lây."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Nguồn ghi tên chế phẩm bôi (fusidic acid + hydrocortisone) và ciprofloxacin cho Pseudomonas; ca này ghi chung \"theo kháng sinh đồ\": xác nhận.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 72."
+      }
+    ]
+  }
+}

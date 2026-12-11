@@ -1,0 +1,406 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-031",
+  "tieu_de": "Thai phụ 21 tuần ngứa dữ dội, nổi mảng đỏ và bọng nước",
+  "chuyen_de": "G4",
+  "do_kho": 3,
+  "thoi_gian_phut": 8,
+  "tu_khoa": [
+    "pemphigoid thai kỳ",
+    "PUPPP",
+    "ứ mật thai kỳ",
+    "miễn dịch huỳnh quang"
+  ],
+  "chan_doan_cuoi": "Pemphigoid thai kỳ (pemphigoid gestationis)",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 31,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "31 tuổi",
+    "gioi": "nữ",
+    "ly_do_kham": "Ngứa dữ dội 8 ngày, ban đau lan từ lòng bàn tay; thai lần 2, 21 tuần"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nang-len",
+    "ghi_chu": "Mất ngủ vì ngứa.",
+    "chi_so": {
+      "Tuổi thai": "21 tuần",
+      "Huyết áp": "bình thường"
+    }
+  },
+  "benh_su": "Phụ nữ 31 tuổi, mang thai lần 2, tuần 21. Tám ngày nay ngứa dữ dội lan tỏa kèm ban đau, bắt đầu ở lòng bàn tay rồi lan dọc mặt trong cánh tay ra thân mình. Lần sinh đầu 2 năm trước, 2 ngày sau sinh bị ban ngứa nổi bọng nước ở nách và cánh tay, khỏi hẳn với corticoid bôi mạnh 10 ngày. Chỉ uống sắt và folate.",
+  "kham": "Huyết áp bình thường, tăng cân đều. Mảng mày đay lan tỏa ở lòng bàn tay, mặt trong cánh tay, nách, mặt trong đùi, thân mình. Hai bọng nước căng trên nền đỏ ở nách trái. Không tổn thương niêm mạc. Siêu âm thai bình thường.",
+  "can_lam_sang": {
+    "ghi_chu": "Xét nghiệm (que thử nước tiểu âm tính):",
+    "cot": [
+      "Xét nghiệm",
+      "Kết quả"
+    ],
+    "dong": [
+      [
+        "Bilirubin",
+        "12 µmol/L"
+      ],
+      [
+        "ALT",
+        "18 IU/L"
+      ],
+      [
+        "ALP",
+        "285 IU/L (bình thường trong thai kỳ)"
+      ],
+      [
+        "Albumin",
+        "32 g/L"
+      ],
+      [
+        "Điện giải, ure, glucose",
+        "Trong giới hạn"
+      ]
+    ],
+    "hien_tu_buoc": "b2"
+  },
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-031-1.jpg",
+      "mo_ta": "Mảng mày đay lan tỏa kèm bọng nước căng trên nền đỏ ở nách và cánh tay.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bác sĩ sản hỏi có phải \"ngứa do bầu\" thường gặp không.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Chẩn đoán phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Pemphigoid thai kỳ (tái phát, khởi phát sớm hơn lần trước)",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Mảng mày đay kèm bọng nước căng, tái phát và sớm hơn ở lần mang thai sau.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Sẩn và mảng mày đay ngứa thai kỳ (PUPPP)",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "PUPPP không có bọng nước, hay gặp ở con so, bắt đầu ở vết rạn bụng.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Ứ mật trong gan thai kỳ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Ứ mật gây ngứa không có ban nguyên phát; bilirubin, men gan ở đây bình thường.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Viêm da tiếp xúc với thuốc bôi",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không giải thích tiền sử tái phát theo thai kỳ và bọng nước căng tự miễn.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Pemphigoid thai kỳ: bệnh bọng nước tự miễn dưới thượng bì; mảng mày đay kèm bọng nước căng; tái phát sớm và nặng hơn ở lần mang thai sau.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Bạn muốn xác nhận chẩn đoán.",
+      "hinh_anh": [],
+      "cau_hoi": "Thăm dò quyết định?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Sinh thiết da: mô bệnh học và miễn dịch huỳnh quang trực tiếp; miễn dịch huỳnh quang gián tiếp huyết thanh",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Kết quả: bọng nước dưới thượng bì; IgG và C3 lắng đọng dọc màng đáy, có kháng thể lưu hành.",
+          "tac_dong": {
+            "ghi_chu": "DIF: IgG, C3 dọc màng đáy."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Định lượng acid mật, bilirubin và men gan để chẩn đoán bệnh ngứa thai kỳ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Giúp loại trừ ứ mật, nhưng không xác nhận pemphigoid.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Phết Tzanck từ đáy bọng nước tìm tế bào gai tiêu và tế bào đa nhân khổng lồ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Dùng cho pemphigus/herpes, không phải pemphigoid.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Không cần xét nghiệm vì chẩn đoán lâm sàng đã đủ rõ, điều trị ngay theo kinh nghiệm",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bệnh tự miễn ở thai phụ cần xác nhận để điều trị toàn thân hợp lý.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Xác nhận: bọng nước dưới thượng bì; IgG và bổ thể C3 hướng vào vùng màng đáy (miễn dịch huỳnh quang trực tiếp và gián tiếp).",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "xu-tri",
+      "tinh_huong": "Đã xác nhận. Bệnh nhân ngứa không ngủ được, bọng nước lan rộng.",
+      "hinh_anh": [],
+      "cau_hoi": "Điều trị phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Corticoid bôi rất mạnh kèm corticoid toàn thân; phối hợp sản khoa theo dõi thai",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Ngứa và bọng nước ảnh hưởng nặng người mẹ nên cần kiểm soát.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Ngứa giảm, không bọng nước mới."
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Methotrexate để tiết kiệm corticoid",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Methotrexate chống chỉ định tuyệt đối trong thai kỳ.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Hội chẩn sản khoa khẩn vì phơi nhiễm thuốc gây quái thai."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Tư vấn đình chỉ thai vì bệnh tự miễn nguy hiểm",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Không có chỉ định; tiên lượng thai nhìn chung tốt.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich"
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Chỉ dùng kem dưỡng ẩm, chờ sau sinh tự khỏi",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bệnh tự giới hạn sau sinh nhưng người mẹ cần được kiểm soát triệu chứng ngay.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b4"
+        }
+      ],
+      "giai_thich": "Điều trị: corticoid bôi rất mạnh và corticoid toàn thân. Methotrexate, thalidomide chống chỉ định; không cần đình chỉ thai.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b4",
+      "loai": "tu-van",
+      "tinh_huong": "Bệnh nhân hỏi về em bé và những lần mang thai sau.",
+      "hinh_anh": [],
+      "cau_hoi": "Tư vấn đúng nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Thai nhìn chung tiên lượng tốt; bệnh thường giảm sau sinh; lần mang thai sau có thể tái phát sớm và nặng hơn",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng theo nguồn.",
+          "tac_dong": {},
+          "tiep": "b5"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Bệnh chắc chắn không tái phát ở lần mang thai sau vì đã có miễn dịch từ lần này",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Ngược lại, xu hướng khởi phát sớm và nặng hơn.",
+          "tac_dong": {},
+          "tiep": "b5"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Em bé chắc chắn bị bệnh da bọng nước nặng suốt đời do nhận kháng thể từ mẹ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không đúng; tiên lượng thai nhìn chung tốt.",
+          "tac_dong": {},
+          "tiep": "b5"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Phải mổ lấy thai sớm ngay khi thai đủ sống để chấm dứt bệnh cho người mẹ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không có chỉ định chỉ vì bệnh này.",
+          "tac_dong": {},
+          "tiep": "b5"
+        }
+      ],
+      "giai_thich": "Pemphigoid thai kỳ tự giới hạn, giảm sau sinh; tiên lượng thai nhìn chung tốt; dễ tái phát sớm hơn ở lần sau.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b5",
+      "loai": "theo-doi",
+      "tinh_huong": "Tuần 30, ngứa toàn thân tăng nhưng không có ban mới; bệnh nhân hỏi có phải bệnh tái phát.",
+      "hinh_anh": [],
+      "cau_hoi": "Bạn làm gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Khám kỹ da và kiểm tra acid mật, men gan để không bỏ sót ứ mật thai kỳ",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Ngứa không ban ở thai phụ cần loại trừ ứ mật, bệnh có nguy cơ cho thai.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Tăng liều corticoid toàn thân ngay",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Chưa có bằng chứng tái phát; cần đánh giá nguyên nhân ngứa khác.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Giải thích là bình thường, không làm gì",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Có thể bỏ sót ứ mật thai kỳ.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Sinh thiết da lần nữa",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không có tổn thương mới để sinh thiết; ưu tiên xét nghiệm máu.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Phân biệt ứ mật thai kỳ: ngứa không ban nguyên phát, tăng acid mật/bilirubin, nguy cơ sinh non.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 8,
+      "mo_ta": "Mẹ được kiểm soát tốt tới khi sinh, em bé khỏe; bệnh giảm sau sinh và có kế hoạch cho lần mang thai sau.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Mẹ qua khỏi nhưng ngứa kéo dài hoặc bỏ sót một chẩn đoán phân biệt.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Một quyết định điều trị gây nguy hiểm cho thai. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Thai phụ có mảng mày đay kèm bọng nước căng: nghĩ pemphigoid thai kỳ.",
+    "PUPPP không có bọng nước; ứ mật không có ban, tăng acid mật.",
+    "Xác nhận bằng miễn dịch huỳnh quang (IgG, C3 dọc màng đáy).",
+    "Corticoid bôi và toàn thân; tránh methotrexate, thalidomide."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Bước 5 (ngứa tuần 30, kiểm tra acid mật) là tình huống giả lập dựa trên ý phân biệt ứ mật thai kỳ của nguồn.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 31."
+      }
+    ]
+  }
+}

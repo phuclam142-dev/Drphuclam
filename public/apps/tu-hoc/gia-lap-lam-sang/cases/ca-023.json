@@ -1,0 +1,421 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-023",
+  "tieu_de": "Thai phụ 24 tuần sốt, loét miệng, bong da lan nhanh",
+  "chuyen_de": "G3",
+  "do_kho": 3,
+  "thoi_gian_phut": 10,
+  "tu_khoa": [
+    "TEN",
+    "SJS",
+    "SCORTEN",
+    "nevirapine",
+    "thai kỳ",
+    "HIV"
+  ],
+  "chan_doan_cuoi": "Hoại tử thượng bì nhiễm độc (TEN) do nevirapine",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 23,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "34 tuổi",
+    "gioi": "nữ",
+    "ly_do_kham": "Sốt, viêm miệng, bọng nước lan nhanh trong 24 giờ; thai 24 tuần"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nguy-kich",
+    "ghi_chu": "Đau nhiều, bong da lan rộng theo giờ.",
+    "chi_so": {
+      "Nhiệt độ": "38,2 °C",
+      "Mạch": "110 lần/phút",
+      "Huyết áp": "180/100 mmHg",
+      "Diện tích bong da": "> 30%"
+    }
+  },
+  "benh_su": "Phụ nữ 34 tuổi, thai 24 tuần, phát hiện HIV khi sàng lọc trước sinh và bắt đầu điều trị kháng virus (Combivir và nevirapine) 2 tuần trước. Trong 24 giờ qua: mệt, sốt, đau họng, cộm rát mắt, viêm miệng đau; lúc đầu vài bọng nước ở mặt và thân trên, rồi lan nhanh ra thân và tứ chi trong vài giờ.",
+  "kham": "Mệt, đau nhiều. Môi đóng mài, chảy máu; kết mạc sung huyết nặng; viêm niêm mạc mũi; vùng sinh dục đỏ viêm. Mặt, thân, tứ chi có nhiều bọng nước nhão và căng hợp lại, kèm vùng da hoại tử toàn bộ và mất da hơn 30% diện tích cơ thể. Nikolsky dương tính. Monitor tim thai bình thường.",
+  "can_lam_sang": {
+    "ghi_chu": "Xét nghiệm ban đầu (ure, bicarbonate, glucose bình thường):",
+    "cot": [
+      "Xét nghiệm",
+      "Kết quả"
+    ],
+    "dong": [
+      [
+        "Bạch cầu",
+        "11,15 × 10⁹/L"
+      ],
+      [
+        "Hemoglobin",
+        "9,7 g/dL"
+      ],
+      [
+        "Bạch cầu ái toan",
+        "0,88 × 10⁹/L (tăng)"
+      ],
+      [
+        "CRP",
+        "147 mg/L"
+      ],
+      [
+        "Tải lượng HIV",
+        "79 869 bản sao/mL"
+      ],
+      [
+        "CD4",
+        "229"
+      ]
+    ],
+    "hien_tu_buoc": "b3"
+  },
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-023-1.jpg",
+      "mo_ta": "Bọng nước hợp lưu, hoại tử và mất thượng bì diện rộng.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bạn được gọi khám ngay tại khoa sản.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Chẩn đoán phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Hoại tử thượng bì nhiễm độc (TEN) do thuốc, nghi nevirapine",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Mất da > 30%, tổn thương nhiều niêm mạc, Nikolsky (+), mới dùng nevirapine 2 tuần.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Hội chứng Stevens–Johnson do thuốc",
+          "muc": "chap-nhan",
+          "diem": 1,
+          "phan_hoi": "Đúng hướng (phổ SJS/TEN), nhưng SJS là bong da dưới 10%; ở đây > 30% là TEN. Mức độ quyết định tiên lượng.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Pemphigoid thai kỳ, tiếp tục thuốc kháng virus",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Pemphigoid thai kỳ là bọng nước căng trên mảng mày đay, không hoại tử toàn bề dày, không viêm niêm mạc rầm rộ. Tiếp tục nevirapine làm bệnh lan thêm.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "12 giờ sau mất da lan lên 60%, tụt huyết áp."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Hội chứng bong vảy da do tụ cầu",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "SSSS thường ở trẻ nhỏ, bong lớp nông, không tổn thương niêm mạc nặng.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "TEN: hoại tử toàn bề dày thượng bì > 30% diện tích, Nikolsky (+), tổn thương niêm mạc nặng. SJS < 10%; 10–30% là thể chồng lấp. Nevirapine là thuốc nguy cơ cao.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "xu-tri",
+      "tinh_huong": "Chẩn đoán đã rõ. Sản khoa hỏi có tiếp tục thuốc kháng virus không.",
+      "hinh_anh": [],
+      "cau_hoi": "Hành động đầu tiên quan trọng nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Ngưng ngay nevirapine; chuyển hồi sức đa chuyên khoa (da liễu, sản, HIV, mắt)",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Ngưng thuốc gây bệnh càng sớm tiên lượng càng tốt; chuyên khoa HIV sẽ chọn phác đồ thay thế.",
+          "tac_dong": {
+            "ghi_chu": "Đã ngưng nevirapine, chuyển ICU."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Giữ nevirapine vì cần ngừa lây truyền mẹ con, thêm corticoid",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Tiếp tục thuốc gây TEN làm bệnh tiến triển và tăng tử vong.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich"
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Ngưng toàn bộ thuốc kháng virus vô thời hạn",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Cần ngưng thuốc gây bệnh, nhưng việc điều trị HIV và dự phòng lây truyền cần được chuyên khoa thay thế, không bỏ hẳn.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Chuyển khoa da liễu thường, theo dõi",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "TEN cần hồi sức tích cực (thường an thần, thở máy, bù dịch).",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich"
+          },
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Xử trí TEN: ngưng ngay thuốc nghi ngờ, điều trị tại ICU đa chuyên khoa, chăm sóc da, bù dịch, dinh dưỡng.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Kết quả ban đầu (xem bảng). Ure, bicarbonate, glucose bình thường.",
+      "hinh_anh": [],
+      "cau_hoi": "Điểm SCORTEN của bệnh nhân là bao nhiêu?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "1 điểm: chỉ tiêu chí diện tích tổn thương > 10%",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. 34 tuổi, mạch 110 (< 120), không ung thư, ure, bicarbonate, glucose bình thường. Tử vong ước tính khoảng 3%.",
+          "tac_dong": {},
+          "tiep": "b4"
+        },
+        {
+          "id": "b",
+          "noi_dung": "2 điểm: diện tích > 10% và mạch nhanh",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Ngưỡng mạch trong SCORTEN là > 120 lần/phút.",
+          "tac_dong": {},
+          "tiep": "b4"
+        },
+        {
+          "id": "c",
+          "noi_dung": "3 điểm: thêm điểm cho mang thai và HIV",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Mang thai, HIV, CRP không nằm trong 7 tiêu chí SCORTEN.",
+          "tac_dong": {},
+          "tiep": "b4"
+        },
+        {
+          "id": "d",
+          "noi_dung": "0 điểm vì bệnh nhân dưới 40 tuổi",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Diện tích tổn thương > 10% vẫn tính 1 điểm.",
+          "tac_dong": {},
+          "tiep": "b4"
+        }
+      ],
+      "giai_thich": "SCORTEN (7 tiêu chí, mỗi tiêu chí 1 điểm): tuổi > 40, mạch > 120, bệnh ác tính, diện tích > 10%, ure > 10 mmol/L, bicarbonate < 20 mmol/L, glucose > 14 mmol/L.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b4",
+      "loai": "xu-tri",
+      "tinh_huong": "Bệnh nhân nằm ICU. Điều dưỡng hỏi về chăm sóc da.",
+      "hinh_anh": [],
+      "cau_hoi": "Cách chăm sóc da phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Bôi hỗn hợp vaselin trắng – paraffin lỏng 50:50 thường xuyên, gạc không dính, thao tác vô khuẩn nhẹ nhàng",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Giữ hàng rào da, giảm đau và nhiễm khuẩn.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Da ổn định, không lan thêm."
+          },
+          "tiep": "b5"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Băng dính trực tiếp lên vết trợt, thay băng mạnh tay mỗi ngày",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Băng dính làm bong thêm thượng bì còn lại.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Mất thêm da khi thay băng, sốt cao."
+          },
+          "tiep": "b5"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Bôi kem kháng sinh phổ rộng toàn thân dự phòng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bôi kháng sinh diện rộng không phải chăm sóc chuẩn và có thể gây thêm phản ứng.",
+          "tac_dong": {},
+          "tiep": "b5"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Để hở hoàn toàn cho da khô",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Mất nước, đau và nguy cơ nhiễm khuẩn tăng.",
+          "tac_dong": {},
+          "tiep": "b5"
+        }
+      ],
+      "giai_thich": "Chăm sóc da TEN: chất làm mềm (vaselin trắng – paraffin lỏng 50:50), gạc không dính, thao tác vô khuẩn; bù dịch, dinh dưỡng.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b5",
+      "loai": "theo-doi",
+      "tinh_huong": "Ngày 3, bệnh nhân than cộm mắt, sợ ánh sáng; môi và sinh dục vẫn trợt.",
+      "hinh_anh": [],
+      "cau_hoi": "Bước theo dõi nào cần làm ngay?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Khám mắt hằng ngày; chăm sóc niêm mạc miệng, sinh dục; theo dõi sản khoa và nhiễm khuẩn",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Tổn thương mắt có thể để lại di chứng; cần chăm sóc đa niêm mạc.",
+          "tac_dong": {
+            "ghi_chu": "Bác sĩ mắt theo dõi; không dính mi."
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chờ da ổn định và ra viện rồi mới mời chuyên khoa mắt khám",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Di chứng mắt (dính kết mạc) phòng được nếu chăm sóc sớm.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Dính kết mạc một bên."
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Nhỏ nước muối sinh lý và thuốc nhỏ mắt kháng sinh, điều dưỡng tự theo dõi",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không đủ cho tổn thương mắt trong TEN.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Cho kháng sinh tĩnh mạch phổ rộng dự phòng thường quy cho mọi vùng trợt",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Dùng khi có bằng chứng nhiễm khuẩn, không thường quy.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "TEN tử vong khoảng 20–40%; cần theo dõi đa cơ quan, đặc biệt mắt, niêm mạc và nhiễm khuẩn.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 8,
+      "mo_ta": "Bệnh nhân qua khỏi, da tái tạo sau 2–3 tuần, thai tiếp tục phát triển; được ghi dị ứng nevirapine suốt đời và đổi phác đồ kháng virus.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Bệnh nhân qua khỏi nhưng để lại di chứng mắt hoặc nằm hồi sức kéo dài.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Bệnh tiến triển nặng, suy đa cơ quan. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "TEN: bong da > 30%, Nikolsky (+), nhiều niêm mạc; SJS < 10%.",
+    "Ngưng ngay thuốc gây bệnh, hồi sức đa chuyên khoa.",
+    "Tính SCORTEN đúng 7 tiêu chí.",
+    "Chăm sóc da bằng chất làm mềm, gạc không dính; theo dõi mắt sớm."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Tên thuốc thương mại (Combivir) giữ theo nguồn; xác nhận cách ghi.",
+      "Phác đồ kháng virus thay thế không ghi trong ca: chuyên khoa HIV quyết định.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 23."
+      }
+    ]
+  }
+}

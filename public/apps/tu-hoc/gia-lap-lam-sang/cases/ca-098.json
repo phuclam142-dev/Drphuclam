@@ -1,0 +1,408 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-098",
+  "tieu_de": "Bà 68 tuổi đau lưng, mệt, lưỡi \"dày lên\" dần",
+  "chuyen_de": "G9",
+  "do_kho": 3,
+  "thoi_gian_phut": 9,
+  "tu_khoa": [
+    "amyloidosis",
+    "đa u tủy",
+    "lưỡi to",
+    "paraprotein"
+  ],
+  "chan_doan_cuoi": "Đa u tủy xương kèm thoái hóa dạng bột chuỗi nhẹ toàn thân (amyloidosis AL)",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 98,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "68 tuổi",
+    "gioi": "nữ",
+    "ly_do_kham": "Đau lưng 3 tuần, mệt 3 tháng, lưỡi dày lên"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nang-len",
+    "ghi_chu": "Da xanh, đau lưng nhiều.",
+    "chi_so": {
+      "Protein niệu (que thử)": "++"
+    }
+  },
+  "benh_su": "Phụ nữ 68 tuổi, đau lưng nặng dần 3 tuần, mệt 3 tháng, thấy lưỡi \"dày lên\" từ từ. Trước đây khỏe, hơn 5 năm không đi khám, không dùng thuốc.",
+  "kham": "Da xanh. Ấn đau rõ vài điểm cột sống thắt lưng. Lưỡi to, thâm nhiễm sẩn nốt hồng trơn láng, mất gai lưỡi; mặt trong môi trên có tổn thương tương tự lan ra viền môi. Tim phổi, bụng bình thường, không hạch.",
+  "can_lam_sang": {
+    "ghi_chu": "Xét nghiệm (que thử nước tiểu: protein ++; phết máu: thiếu máu hồng cầu nhỏ):",
+    "cot": [
+      "Xét nghiệm",
+      "Kết quả"
+    ],
+    "dong": [
+      [
+        "Hemoglobin",
+        "9,7 g/dL"
+      ],
+      [
+        "MCV",
+        "77 fL"
+      ],
+      [
+        "Tiểu cầu",
+        "138 × 10⁹/L"
+      ],
+      [
+        "Tốc độ máu lắng",
+        "103 mm/h"
+      ],
+      [
+        "Creatinine",
+        "72 µmol/L"
+      ],
+      [
+        "Albumin",
+        "38 g/L"
+      ]
+    ],
+    "hien_tu_buoc": "b2"
+  },
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-098-1.jpg",
+      "mo_ta": "Lưỡi to, thâm nhiễm sẩn nốt hồng trơn láng, mất gai lưỡi.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bạn thấy lưỡi to bất thường và đau cột sống khu trú.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Giả thuyết thống nhất nào giải thích nhiều nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Bệnh tương bào ác tính (đa u tủy) kèm lắng đọng dạng bột chuỗi nhẹ",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Lưỡi to thâm nhiễm, đau xương, thiếu máu, máu lắng rất cao, protein niệu.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Suy giáp gây lưỡi to",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Suy giáp không gây máu lắng 103 mm/h, thâm nhiễm sẩn nốt và protein niệu.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Thoái hóa cột sống và viêm lưỡi do thiếu vitamin",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Viêm lưỡi thiếu vitamin làm lưỡi teo nhẵn, không to thâm nhiễm nốt.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Bệnh to đầu chi (acromegaly)",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không giải thích thiếu máu, máu lắng cao, protein niệu, đau điểm cột sống.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Lưỡi to thâm nhiễm, mất gai lưỡi ở người cao tuổi kèm thiếu máu, máu lắng rất cao, protein niệu, đau xương: nghĩ amyloidosis AL trên nền đa u tủy.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Kết quả ban đầu (xem bảng).",
+      "hinh_anh": [],
+      "cau_hoi": "Thăm dò xác định?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Điện di protein máu và nước tiểu tìm paraprotein; tủy đồ/sinh thiết tủy tìm dòng tương bào; sinh thiết tổn thương nhuộm Congo đỏ",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Chứng minh dòng tương bào và paraprotein là chẩn đoán xác định.",
+          "tac_dong": {
+            "ghi_chu": "Paraprotein (+), tủy có dòng tương bào; Congo đỏ (+)."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chụp MRI cột sống thắt lưng và xạ hình xương tìm tổn thương di căn",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Đánh giá tổn thương xương nhưng không xác định bệnh tương bào.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Định lượng hormone tuyến giáp và kháng thể kháng giáp, siêu âm tuyến giáp",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không giải thích bệnh cảnh.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Sinh thiết lưỡi nhuộm HE thông thường là đủ để kết luận, chưa cần thêm xét nghiệm máu",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Cần nhuộm đặc hiệu amyloid và chứng minh bệnh tương bào nền.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Chẩn đoán: dòng tương bào trong tủy và paraprotein trong máu và/hoặc nước tiểu; amyloid xác nhận bằng sinh thiết.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Đã xác nhận đa u tủy kèm amyloidosis AL.",
+      "hinh_anh": [],
+      "cau_hoi": "Tầm soát lắng đọng ở đâu?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Tim, thận, thần kinh ngoại biên, tiêu hóa, hô hấp",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Lắng đọng tim và thận quyết định tiên lượng.",
+          "tac_dong": {
+            "ghi_chu": "Siêu âm tim: dày thành thất nhẹ."
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chỉ da và niêm mạc",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bỏ sót tổn thương nội tạng nguy hiểm.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Không cần, vì protein niệu đã đủ đánh giá",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Protein niệu chỉ phản ánh thận.",
+          "tac_dong": {},
+          "tiep": "b4"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Chỉ chụp X-quang toàn bộ xương",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Đánh giá u tủy nhưng không đánh giá lắng đọng amyloid.",
+          "tac_dong": {},
+          "tiep": "b4"
+        }
+      ],
+      "giai_thich": "Amyloidosis AL toàn thân: tầm soát tim, thận, thần kinh ngoại biên, tiêu hóa, hô hấp.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b4",
+      "loai": "tu-van",
+      "tinh_huong": "Gia đình hỏi bệnh có chữa khỏi được không.",
+      "hinh_anh": [],
+      "cau_hoi": "Tư vấn trung thực nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Điều trị (do huyết học chỉ định) giúp cải thiện triệu chứng, nhưng hiện chưa có cách chữa khỏi hoàn toàn",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng theo nguồn.",
+          "tac_dong": {},
+          "tiep": "b5"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Phẫu thuật cắt bớt lưỡi là khỏi bệnh, không cần điều trị gì thêm",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không giải quyết bệnh nền toàn thân.",
+          "tac_dong": {},
+          "tiep": "b5"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Bệnh lành tính tiến triển chậm, chỉ cần theo dõi, không cần điều trị",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Sai; bệnh toàn thân nguy hiểm.",
+          "tac_dong": {},
+          "tiep": "b5"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Chắc chắn khỏi hoàn toàn sau một đợt hóa trị, không cần theo dõi lâu dài",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không trung thực.",
+          "tac_dong": {},
+          "tiep": "b5"
+        }
+      ],
+      "giai_thich": "Đa u tủy và amyloidosis toàn thân: điều trị cải thiện triệu chứng, chưa chữa khỏi hoàn toàn.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b5",
+      "loai": "theo-doi",
+      "tinh_huong": "Trong lúc chờ huyết học, bệnh nhân khó thở khi gắng sức, phù chân.",
+      "hinh_anh": [],
+      "cau_hoi": "Bạn làm gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Đánh giá tim cấp (amyloid tim), chuyển nội tim mạch và huyết học khẩn",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Amyloid tim là biến chứng đe dọa tính mạng.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Được nhập viện theo dõi tim."
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Cho lợi tiểu tại nhà, hẹn tuần sau",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bỏ lỡ đánh giá biến chứng tim.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich"
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Giải thích là do thiếu máu, chỉ bổ sung sắt",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bỏ sót nguyên nhân tim.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Tăng vận động để cải thiện thể lực",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không phù hợp khi nghi suy tim do amyloid.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Lắng đọng amyloid ở tim gây suy tim; cần đánh giá chuyên khoa sớm.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 8,
+      "mo_ta": "Bệnh nhân được chẩn đoán đầy đủ, điều trị huyết học và theo dõi tim; gia đình hiểu rõ mục tiêu điều trị.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Chẩn đoán đúng nhưng đánh giá cơ quan chưa đầy đủ.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Biến chứng tim do amyloid bị bỏ sót. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Lưỡi to thâm nhiễm ở người cao tuổi: nghĩ amyloidosis AL.",
+    "Chứng minh paraprotein và dòng tương bào.",
+    "Tầm soát tim, thận, thần kinh, tiêu hóa, hô hấp."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Bước 5 (triệu chứng suy tim) là tình huống giả lập.",
+      "Phác đồ huyết học cụ thể không ghi trong ca.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 98."
+      }
+    ]
+  }
+}

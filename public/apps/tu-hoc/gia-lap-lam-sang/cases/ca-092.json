@@ -1,0 +1,326 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-092",
+  "tieu_de": "Nam 37 tuổi da căng cứng như sáp, co rút khớp sau ghép tủy",
+  "chuyen_de": "G9",
+  "do_kho": 3,
+  "thoi_gian_phut": 8,
+  "tu_khoa": [
+    "GVHD",
+    "ghép tủy",
+    "xơ cứng bì",
+    "quang tách ngoài cơ thể"
+  ],
+  "chan_doan_cuoi": "Bệnh mảnh ghép chống ký chủ mạn tính thể giống xơ cứng bì",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 92,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "37 tuổi",
+    "gioi": "nam",
+    "ly_do_kham": "Ban da và tiêu chảy; da cứng, khó duỗi khớp 6 tháng"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nang-len",
+    "ghi_chu": "Không duỗi thẳng được khuỷu và gối.",
+    "chi_so": {
+      "Thời gian sau ghép": "1 năm",
+      "Tiêu chảy": "có"
+    }
+  },
+  "benh_su": "Nam 37 tuổi, ghép tủy đồng loài không cùng huyết thống, phù hợp HLA, cách đây 1 năm vì bạch cầu cấp dòng tủy. Sáu tháng nay da có mảng đỏ rồi nhạt dần, trở nên chắc và căng, cứng khuỷu tay và gối, khó duỗi. Có tiêu chảy. Đang dùng aciclovir, co-trimoxazole, penicillin V, itraconazole, omeprazole.",
+  "kham": "Thân và chi: mảng đỏ có giữa giảm sắc tố, tăng sắc tố lốm đốm, da dày lan tỏa, bóng như sáp, sờ căng cứng. Co rút gấp cố định ở khuỷu và gối.",
+  "can_lam_sang": null,
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-092-1.jpg",
+      "mo_ta": "Mảng da dày, căng cứng như sáp, tăng giảm sắc tố lốm đốm.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bạn khám da và hỏi lại tiền sử ghép.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Chẩn đoán phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Bệnh mảnh ghép chống ký chủ mạn tính thể giống xơ cứng bì",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Sau ghép tủy đồng loài hơn 100 ngày, da cứng như sáp, co rút khớp, kèm tiêu chảy.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Xơ cứng bì hệ thống",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không giải thích bối cảnh ghép tủy và tiêu chảy; thiếu dấu hiệu Raynaud, mao mạch móng điển hình.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Xơ cứng bì khu trú (morphoea) lan tỏa",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bối cảnh sau ghép đồng loài hướng mạnh tới GVHD.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Phản ứng thuốc với co-trimoxazole",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không tạo xơ cứng da và co rút khớp như vậy.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "GVHD mạn tính: xảy ra hơn 100 ngày sau ghép tủy đồng loài; thể giống xơ cứng bì gây da dày cứng như sáp, co rút khớp, hay kèm tổn thương tiêu hóa.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Bệnh nhân hơi sốt, mệt hơn mấy ngày nay.",
+      "hinh_anh": [],
+      "cau_hoi": "Ưu tiên đánh giá gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Tầm soát nhiễm khuẩn (cấy máu, khám ổ nhiễm) và đánh giá tổn thương cơ quan khác",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Nhiễm khuẩn tái phát và nhiễm khuẩn huyết là nguyên nhân tử vong chính ở GVHD.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Sinh thiết da để xác nhận chẩn đoán trước khi làm gì khác",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Có thể cần, nhưng sốt ở bệnh nhân này cần tầm soát nhiễm khuẩn trước.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Hạ sốt, cho về theo dõi tại nhà và hẹn tái khám tuần sau",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Nguy cơ nhiễm khuẩn huyết.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Hai ngày sau sốc nhiễm khuẩn."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Xét nghiệm kháng thể xơ cứng bì (Scl-70, kháng tâm động)",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không giúp xử trí tình huống sốt cấp.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "GVHD mạn làm tăng nhạy cảm nhiễm trùng; nhiễm khuẩn tái phát và nhiễm khuẩn huyết là nguyên nhân tử vong chính.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "xu-tri",
+      "tinh_huong": "Đã loại trừ nhiễm khuẩn cấp. Da và khớp tiếp tục cứng thêm.",
+      "hinh_anh": [],
+      "cau_hoi": "Điều trị bệnh lan rộng phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Phối hợp huyết học: thêm corticoid toàn thân liều cao vào phác đồ ức chế miễn dịch; cân nhắc quang trị liệu (PUVA, UVA1) hoặc quang tách ngoài cơ thể",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Quang trị liệu và quang tách giúp giảm nặng và giảm lượng thuốc ức chế miễn dịch.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Da mềm dần sau 3 tháng."
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Corticoid bôi rất mạnh dưới băng kín và dưỡng ẩm nhiều lần mỗi ngày, giữ nguyên phác đồ toàn thân",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không đủ cho thể lan rộng có co rút khớp.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Ngưng kháng sinh, kháng nấm và kháng virus dự phòng để giảm tương tác thuốc, rồi tăng ức chế miễn dịch",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Tăng nguy cơ nhiễm trùng, nguyên nhân tử vong chính.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Nhiễm khuẩn huyết."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Hydroxychloroquine đơn trị liều chuẩn, tái khám sau 3 tháng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không phải điều trị chính được nêu cho thể lan rộng.",
+          "tac_dong": {},
+          "tiep": "b4"
+        }
+      ],
+      "giai_thich": "GVHD mạn lan rộng: thêm corticoid liều cao vào phác đồ ức chế miễn dịch (ciclosporin, mycophenolate, tacrolimus); PUVA, UVA1, quang tách ngoài cơ thể.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b4",
+      "loai": "theo-doi",
+      "tinh_huong": "Bệnh nhân vẫn không duỗi thẳng được khuỷu và gối.",
+      "hinh_anh": [],
+      "cau_hoi": "Cần thêm gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Vật lý trị liệu tích cực phòng co rút, tiếp tục dự phòng nhiễm trùng, theo dõi đa cơ quan",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Giữ chức năng vận động và giảm nguy cơ tử vong do nhiễm trùng.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Bất động khớp bằng nẹp liên tục để giảm đau và viêm",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Làm co rút nặng thêm.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Chờ da mềm hẳn sau điều trị rồi mới bắt đầu tập vận động",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Co rút có thể thành cố định.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Phẫu thuật giải phóng co rút khớp khuỷu và gối ngay",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Chưa phải bước đầu khi bệnh còn hoạt động.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Chăm sóc GVHD mạn cần đa chuyên khoa: huyết học, da liễu, phục hồi chức năng, dự phòng nhiễm trùng.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 6,
+      "mo_ta": "Da mềm dần, tầm vận động cải thiện, không nhiễm trùng nặng; bệnh nhân được theo dõi đa chuyên khoa.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Bệnh ổn định một phần, còn co rút khớp.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Nhiễm khuẩn huyết đe dọa tính mạng. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "GVHD mạn: hơn 100 ngày sau ghép đồng loài; thể giống xơ cứng bì gây da cứng, co rút khớp.",
+    "Nhiễm khuẩn là nguyên nhân tử vong chính: luôn tầm soát khi sốt.",
+    "Corticoid liều cao thêm vào phác đồ; PUVA, UVA1, quang tách ngoài cơ thể."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Bước 4 (vật lý trị liệu) là kiến thức chung, nguồn không ghi: xác nhận.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 92."
+      }
+    ]
+  }
+}

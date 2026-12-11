@@ -1,0 +1,416 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-099",
+  "tieu_de": "Phụ nữ 59 tuổi ban ngứa hình vân gỗ, sụt 8 kg",
+  "chuyen_de": "G9",
+  "do_kho": 3,
+  "thoi_gian_phut": 9,
+  "tu_khoa": [
+    "erythema gyratum repens",
+    "cận ung thư",
+    "hạch Virchow"
+  ],
+  "chan_doan_cuoi": "Ban đỏ uốn lượn bò (erythema gyratum repens) cận ung thư biểu mô tuyến dạ dày",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 99,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "59 tuổi",
+    "gioi": "nữ",
+    "ly_do_kham": "Ban ngứa nặng dần 7 tuần, không đỡ với corticoid bôi"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nang-len",
+    "ghi_chu": "Ăn kém, ngứa nhiều.",
+    "chi_so": {
+      "Sụt cân": "8 kg / 3 tháng",
+      "Mạch": "76 lần/phút"
+    }
+  },
+  "benh_su": "Phụ nữ 59 tuổi, ban ngứa nặng dần 7 tuần, không đỡ với kem làm mềm và corticoid bôi trung bình. Ăn kém, sụt 8 kg trong 3 tháng. Không dùng thuốc, uống khoảng 10 đơn vị rượu/tuần, bỏ thuốc lá 4 năm.",
+  "kham": "Mạch 76, huyết áp 128/76. Ban ở thân, tứ chi, cổ: các dải đỏ dạng dát tạo hình vân gỗ và các vòng đồng tâm, vảy mịn dọc bờ. Bụng mềm, không sờ thấy u; không u vú. Hạch thượng đòn trái chắc 1,5 × 2 cm.",
+  "can_lam_sang": {
+    "ghi_chu": "Xét nghiệm (ENA, ANA, ANCA âm tính):",
+    "cot": [
+      "Xét nghiệm",
+      "Kết quả"
+    ],
+    "dong": [
+      [
+        "Hemoglobin / MCV",
+        "10,3 g/dL / 75 fL"
+      ],
+      [
+        "Bạch cầu",
+        "3,7 × 10⁹/L"
+      ],
+      [
+        "Albumin",
+        "30 g/L"
+      ],
+      [
+        "ALT",
+        "63 IU/L"
+      ],
+      [
+        "ALP",
+        "865 IU/L"
+      ],
+      [
+        "Creatinine",
+        "123 µmol/L"
+      ],
+      [
+        "CEA",
+        "23 ng/mL"
+      ],
+      [
+        "CA 125",
+        "26 U/mL"
+      ]
+    ],
+    "hien_tu_buoc": "b2"
+  },
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-099-1.jpg",
+      "mo_ta": "Dải đỏ tạo hình vân gỗ, vòng đồng tâm, vảy mịn dọc bờ.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Hình thái ban rất đặc biệt.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Tên hình thái ban này?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Ban đỏ uốn lượn bò (erythema gyratum repens)",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Dải đỏ đồng tâm hình vân gỗ, vảy mịn dọc bờ gần như đặc hiệu.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Ban đỏ hình nhẫn ly tâm",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không tạo hình vân gỗ đồng tâm lan tỏa như vậy.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Lupus ban đỏ da bán cấp thể vòng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Cần nghĩ tới; nhưng kháng thể ENA, ANA âm tính và hình thái không phù hợp.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Ban đỏ di chuyển (bệnh Lyme)",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Là mảng lan rộng từ chỗ ve đốt, không phải nhiều vòng đồng tâm toàn thân.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Erythema gyratum repens: dải đỏ đồng tâm hình vân gỗ, vảy mịn dọc bờ; khoảng 80% có ung thư tiềm ẩn.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Bạn biết ban này thường đi kèm ung thư. Bệnh nhân có hạch thượng đòn trái.",
+      "hinh_anh": [],
+      "cau_hoi": "Bước tiếp theo hợp lý nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Chọc hút kim nhỏ hạch thượng đòn trái, kèm xét nghiệm máu cơ bản và chất chỉ điểm",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Kết quả (xem bảng): hạch có tế bào ung thư biểu mô tuyến; thiếu máu hồng cầu nhỏ, ALP và CEA tăng.",
+          "tac_dong": {
+            "ghi_chu": "FNA hạch: ung thư biểu mô tuyến."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Đổi sang corticoid bôi rất mạnh, thêm kháng histamine, hẹn 2 tháng",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Ban này không đáp ứng điều trị tại da; trì hoãn chẩn đoán ung thư.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Hai tháng sau sụt thêm 5 kg, vàng da."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Sinh thiết da làm mô bệnh học trước, chưa cần quan tâm hạch",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Mô bệnh học da không đặc hiệu; hạch là manh mối quan trọng hơn.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Chụp nhũ ảnh và siêu âm vú tìm ung thư vú",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không có u vú; bỏ qua manh mối hạch thượng đòn trái.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Hạch thượng đòn trái (Virchow) gợi ý ung thư ổ bụng, nhất là dạ dày.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Hạch có ung thư biểu mô tuyến, CEA 23 ng/mL, thiếu máu hồng cầu nhỏ.",
+      "hinh_anh": [],
+      "cau_hoi": "Tìm u nguyên phát bằng cách nào?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Nội soi thực quản–dạ dày–tá tràng và CT ngực–bụng",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Phát hiện ung thư biểu mô tuyến dạ dày dạng polyp di căn hạch.",
+          "tac_dong": {
+            "ghi_chu": "Ung thư dạ dày, di căn hạch."
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chỉ siêu âm vùng chậu tìm ung thư buồng trứng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "CA 125 bình thường; hạch Virchow và thiếu máu thiếu sắt hướng về tiêu hóa trên.",
+          "tac_dong": {},
+          "tiep": "b4"
+        },
+        {
+          "id": "c",
+          "noi_dung": "PET-CT toàn thân trước mọi thăm dò khác",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Có thể hữu ích nhưng nội soi cho phép sinh thiết trực tiếp.",
+          "tac_dong": {},
+          "tiep": "b4"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Chụp X-quang ngực là đủ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không phát hiện ung thư dạ dày.",
+          "tac_dong": {},
+          "tiep": "b4"
+        }
+      ],
+      "giai_thich": "Hạch Virchow, thiếu máu hồng cầu nhỏ, CEA tăng: hướng ung thư tiêu hóa trên → nội soi và CT.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b4",
+      "loai": "xu-tri",
+      "tinh_huong": "Bệnh nhân hỏi làm sao hết ngứa và ban.",
+      "hinh_anh": [],
+      "cau_hoi": "Điều gì giúp ban thoái lui?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Điều trị ung thư nền (phẫu thuật cắt u, nạo hạch theo ung bướu); điều trị ngứa hỗ trợ",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Ban thoái lui nhanh khi khối u được giải quyết.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Sau phẫu thuật, ban mờ dần trong vài tuần."
+          },
+          "tiep": "b5"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Corticoid toàn thân liều cao kéo dài cho đến khi hết ban",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Ban không đáp ứng tốt với điều trị tại da hoặc corticoid; nguy cơ tác dụng phụ.",
+          "tac_dong": {},
+          "tiep": "b5"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Quang trị liệu UVB dải hẹp 3 lần mỗi tuần trong 3 tháng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không xử lý nguyên nhân.",
+          "tac_dong": {},
+          "tiep": "b5"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Kháng histamine liều gấp đôi, phối hợp kem làm mềm da là đủ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Chỉ giảm ngứa phần nào.",
+          "tac_dong": {},
+          "tiep": "b5"
+        }
+      ],
+      "giai_thich": "Ban cận ung thư chỉ thoái lui khi điều trị khối u nền.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b5",
+      "loai": "theo-doi",
+      "tinh_huong": "Một năm sau mổ, ban vân gỗ xuất hiện lại ở thân.",
+      "hinh_anh": [],
+      "cau_hoi": "Ý nghĩa và xử trí?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Nghi ung thư tái phát hoặc di căn; đánh giá lại ung bướu ngay",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Ban cận ung thư thường diễn tiến song song với khối u.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Bệnh da tái phát lành tính, bôi corticoid",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Có thể bỏ lỡ tái phát ung thư.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich"
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Dị ứng thuốc sau mổ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không phù hợp với hình thái đặc hiệu.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Chờ 6 tháng xem có tự hết",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Trì hoãn đánh giá tái phát.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Ban cận ung thư xuất hiện lại là dấu hiệu cảnh báo khối u tái phát.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 8,
+      "mo_ta": "Ung thư được phát hiện và điều trị, ban thoái lui; bệnh nhân biết ban tái xuất hiện là dấu hiệu cần tái khám ngay.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Ung thư được điều trị nhưng chẩn đoán hoặc theo dõi bị chậm.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Ung thư nền bị chậm phát hiện hoặc bỏ lỡ tái phát. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Ban vân gỗ đồng tâm, vảy mịn dọc bờ: erythema gyratum repens; khoảng 80% có ung thư.",
+    "Hạch Virchow: tìm ung thư dạ dày bằng nội soi, CT.",
+    "Ban chỉ thoái lui khi điều trị khối u."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Bước 5 (ban tái xuất hiện) là tình huống giả lập dựa trên tính chất cận ung thư.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 99."
+      }
+    ]
+  }
+}

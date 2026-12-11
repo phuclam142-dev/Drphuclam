@@ -1,0 +1,379 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-017",
+  "tieu_de": "Nam 49 tuổi nổi bọng nước, sẹo ở mu tay từ đầu xuân",
+  "chuyen_de": "G2",
+  "do_kho": 3,
+  "thoi_gian_phut": 10,
+  "tu_khoa": [
+    "porphyria",
+    "PCT",
+    "UROD",
+    "bọng nước",
+    "rượu"
+  ],
+  "chan_doan_cuoi": "Porphyria da muộn (porphyria cutanea tarda, PCT)",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 17,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "49 tuổi",
+    "gioi": "nam",
+    "ly_do_kham": "Bọng nước, sẹo ở mu hai bàn tay 6 tháng"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nang-len",
+    "ghi_chu": "Da tay dễ trầy, bọng nước mới liên tục.",
+    "chi_so": {
+      "Rượu": "uống nhiều sau khi mất việc",
+      "Mùa khởi phát": "đầu xuân"
+    }
+  },
+  "benh_su": "Nam 49 tuổi, 6 tháng nay mu hai bàn tay nổi bọng nước nhỏ, bắt đầu từ đầu mùa xuân, ngày càng nhiều, lành để lại sẹo. Gần đây mất việc và uống rượu bia nhiều. Không bệnh da trước đây, không cơ địa dị ứng, không dùng thuốc thường xuyên.",
+  "kham": "Mu hai bàn tay: mụn nước, bọng nước căng, vết trợt, sẹo teo, hạt kê (milia), tăng sắc tố. Mặt có vài sẹo nhỏ tương tự và rậm lông nhẹ ở gò má. Da nơi khác bình thường.",
+  "can_lam_sang": null,
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-017-1.jpg",
+      "mo_ta": "Mu tay: bọng nước căng, trợt, sẹo teo, hạt kê, tăng sắc tố.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bọng nước chỉ ở vùng hở, da dễ trầy, có hạt kê và rậm lông mặt.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Hướng chẩn đoán đầu tiên của bạn?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Bệnh da do porphyrin, nghĩ nhiều porphyria da muộn",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Da mỏng dễ vỡ vùng hở, bọng nước, sẹo, hạt kê, rậm lông, kèm uống rượu.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Pemphigoid bọng nước, cho corticoid uống liều cao",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Pemphigoid ít khi khu trú mu tay với hạt kê, rậm lông; corticoid toàn thân không có chỉ định và có hại.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Sau 3 tuần corticoid: bọng nước vẫn mọc, đường huyết tăng."
+          },
+          "tiep": "b1x"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Bọng nước ở người đái tháo đường (bullosis diabeticorum)",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không có đái tháo đường; không giải thích hạt kê, sẹo, rậm lông.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Ly thượng bì bọng nước mắc phải, cần sinh thiết",
+          "muc": "chap-nhan",
+          "diem": 1,
+          "phan_hoi": "Là chẩn đoán phân biệt thật (cũng có da dễ vỡ, hạt kê), nhưng rậm lông và rượu gợi ý PCT hơn; xét nghiệm porphyrin sẽ phân biệt.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "PCT: da dễ vỡ ở vùng phơi nắng (mu tay, mặt), bọng nước căng, sẹo teo, hạt kê, rậm lông; khởi phát do rượu, estrogen, viêm gan C. Phân biệt: ly thượng bì bọng nước mắc phải, giả porphyria do thuốc.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b1x",
+      "loai": "chan-doan",
+      "tinh_huong": "Ba tuần dùng corticoid không đỡ. Bệnh nhân hỏi vì sao nước tiểu buổi sáng sẫm màu.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Bạn làm gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Ngưng corticoid, xét nghiệm porphyrin nước tiểu và soi đèn Wood",
+          "muc": "toi-uu",
+          "diem": 1,
+          "phan_hoi": "Kịp sửa hướng. Nước tiểu sẫm màu là manh mối porphyrin.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Tăng liều corticoid và thêm azathioprine",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Leo thang ức chế miễn dịch khi chẩn đoán sai.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich"
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Giữ nguyên, hẹn 3 tháng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bệnh tiếp tục để lại sẹo.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "kt-xau"
+        }
+      ],
+      "giai_thich": "Khi bọng nước vùng hở không đáp ứng như dự kiến, hãy nghĩ lại tới bệnh do porphyrin.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Bạn cần xác nhận chẩn đoán.",
+      "hinh_anh": [],
+      "cau_hoi": "Thăm dò phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Porphyrin nước tiểu (soi đèn Wood, định lượng uroporphyrin), porphyrin phân; sinh thiết da",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Nước tiểu phát huỳnh quang đỏ cam dưới đèn Wood, uroporphyrin tăng; sinh thiết: bọng nước dưới thượng bì.",
+          "tac_dong": {
+            "ghi_chu": "Nước tiểu huỳnh quang đỏ cam; uroporphyrin tăng."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Sinh thiết da làm miễn dịch huỳnh quang trực tiếp và mô bệnh học, chưa cần xét nghiệm khác",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Hữu ích để phân biệt nhưng không xác nhận rối loạn porphyrin.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Định lượng protoporphyrin tự do trong hồng cầu và soi huỳnh quang hồng cầu",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Đây là xét nghiệm chính cho porphyria tạo hồng cầu, không phải PCT.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Test áp với bộ dị nguyên chuẩn để tìm nguyên nhân tiếp xúc ở bàn tay",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không phù hợp với bệnh cảnh bọng nước vùng hở.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "PCT: thiếu enzyme uroporphyrinogen decarboxylase (UROD); nước tiểu huỳnh quang đỏ cam dưới đèn Wood, tăng uroporphyrin I nước tiểu, isocoproporphyrin phân.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Đã xác nhận PCT.",
+      "hinh_anh": [],
+      "cau_hoi": "Cần tìm thêm yếu tố khởi phát nào?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Đánh giá rượu, thuốc chứa estrogen, tầm soát viêm gan C; đánh giá dự trữ sắt",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Loại bỏ yếu tố khởi phát là nền tảng; sắt liên quan cơ chế và điều trị.",
+          "tac_dong": {},
+          "tiep": "b4"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Tầm soát ung thư toàn thân bằng CT và chất chỉ điểm khối u",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không phải yếu tố khởi phát kinh điển của PCT trong nguồn.",
+          "tac_dong": {},
+          "tiep": "b4"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Định lượng kháng thể kháng nhân và kháng thể kháng màng đáy",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không giúp tìm yếu tố khởi phát PCT.",
+          "tac_dong": {},
+          "tiep": "b4"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Không cần tìm thêm, chỉ điều trị triệu chứng da và theo dõi",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bỏ sót viêm gan C hoặc yếu tố khởi phát có thể điều chỉnh.",
+          "tac_dong": {},
+          "tiep": "b4"
+        }
+      ],
+      "giai_thich": "Yếu tố khởi phát PCT mắc phải: rượu, estrogen, viêm gan C.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b4",
+      "loai": "xu-tri",
+      "tinh_huong": "Bệnh nhân muốn \"thuốc bôi chống nắng loại tốt nhất\" là đủ.",
+      "hinh_anh": [],
+      "cau_hoi": "Kế hoạch điều trị phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Kiêng rượu; che chắn cả UV lẫn ánh sáng nhìn thấy; trích máu tĩnh mạch giảm sắt hoặc hydroxychloroquine liều thấp",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Porphyrin hấp thụ ánh sáng 400–405 nm nên kem chống UV thông thường không đủ.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Sau vài tháng: hết bọng nước mới, porphyrin nước tiểu giảm."
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Kem chống nắng chỉ lọc UVB chỉ số cao, tiếp tục uống rượu điều độ, tái khám sau 6 tháng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không chặn ánh sáng nhìn thấy; rượu là yếu tố khởi phát.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Hydroxychloroquine liều thường dùng cho lupus ngay từ đầu, kèm che nắng và kiêng rượu",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Nguồn ghi liều thấp; liều cao ở PCT có thể gây tổn thương gan cấp.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Men gan tăng vọt, sốt, phải nhập viện."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Bổ sung sắt và vitamin nhóm B vì bệnh nhân hay mệt, kèm kem chống nắng phổ rộng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Sắt làm nặng PCT.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Điều trị PCT: bỏ yếu tố khởi phát (rượu, estrogen, viêm gan C), che chắn UV và ánh sáng nhìn thấy, trích máu tĩnh mạch giảm sắt hoặc chloroquine/hydroxychloroquine liều thấp.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 6,
+      "mo_ta": "Bệnh nhân kiêng rượu, được trích máu định kỳ; bọng nước ngưng xuất hiện, da tay lành dần.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Bệnh cải thiện chậm do yếu tố khởi phát chưa được kiểm soát hết.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Điều trị sai hướng gây biến chứng nặng. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "PCT: bọng nước, da dễ vỡ, hạt kê, rậm lông ở vùng hở.",
+    "Xác nhận bằng porphyrin nước tiểu (đèn Wood: huỳnh quang đỏ cam).",
+    "Tìm rượu, estrogen, viêm gan C.",
+    "Che chắn cả ánh sáng nhìn thấy; trích máu hoặc hydroxychloroquine liều thấp."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Nhánh \"hydroxychloroquine liều cao gây tổn thương gan\" là kiến thức chung, nguồn chỉ ghi \"liều thấp\": xác nhận giữ nhánh này.",
+      "Lựa chọn \"ly thượng bì bọng nước mắc phải\" và \"porphyrin hồng cầu\" là chẩn đoán phân biệt do người biên soạn thêm.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 17."
+      }
+    ]
+  }
+}
