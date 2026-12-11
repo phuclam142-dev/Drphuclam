@@ -427,9 +427,9 @@ async function initDb() {
       return (await wrapper.prepare('SELECT id FROM categories WHERE slug = ?').get(slug)).id;
     };
 
-    const noiKhoaId = await ensureCat('Nội khoa', 'noi-khoa', 'Kiến thức bệnh lý Nội khoa tổng quát, tim mạch, chuyển hóa và phòng ngừa', '#23818b', 1);
-    const daLieuId = await ensureCat('Da liễu', 'da-lieu', 'Bệnh lý da liễu thường gặp, chăm sóc và phục hồi hàng rào bảo vệ da', '#059669', 2);
-    const thamMyId = await ensureCat('Thẩm mỹ nội khoa', 'tham-my-noi-khoa', 'Trẻ hóa da khoa học, thủ thuật thẩm mỹ nội khoa an toàn và chuẩn y khoa', '#61bb95', 3);
+    const noiKhoaId = await ensureCat('Nội khoa', 'noi-khoa', 'Kiến thức bệnh lý Nội khoa tổng quát, tim mạch, chuyển hóa và phòng ngừa', '#23818b', 3);
+    const daLieuId = await ensureCat('Da liễu', 'da-lieu', 'Bệnh lý da liễu thường gặp, chăm sóc và phục hồi hàng rào bảo vệ da', '#059669', 1);
+    const thamMyId = await ensureCat('Thẩm mỹ nội khoa', 'tham-my-noi-khoa', 'Trẻ hóa da khoa học, thủ thuật thẩm mỹ nội khoa an toàn và chuẩn y khoa', '#61bb95', 2);
     const tanManId = await ensureCat('Tản mạn cuộc sống', 'tan-man-cuoc-song', 'Những câu chuyện nghề y, góc nhìn cuộc sống và chiêm nghiệm sau giờ trực', '#7c3aed', 4);
 
     const oldMedCat = await wrapper.prepare("SELECT id FROM categories WHERE slug = 'kien-thuc-y-khoa'").get();
