@@ -182,6 +182,14 @@
     const specializedBooks = books.filter(b => b.group !== 'core');
   %>
 
+  <% const simBook = books.find(b => b.slug === 'gia-lap-lam-sang'); %>
+  <% if (simBook) { %>
+    <a href="/tu-hoc/<%= simBook.slug %>" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:16px 0;padding:14px 18px;border-radius:8px;background:<%= simBook.accent %>;color:#fff;text-decoration:none;">
+      <span><strong style="font-size:1.05rem;">Mới: <%= simBook.title %></strong><br><span style="font-size:0.9rem;opacity:.9;"><%= simBook.subtitle %></span></span>
+      <span style="background:#fff;color:<%= simBook.accent %>;padding:7px 14px;border-radius:6px;font-weight:700;">Vào giả lập →</span>
+    </a>
+  <% } %>
+
   <% if (coreBooks.length > 0) { %>
     <div class="tuhoc-section-title">
       <h2>Bộ 3 Đại Giáo Trình Bệnh Học Da Liễu Nền Tảng (Bolognia · Rook · Fitzpatrick)</h2>

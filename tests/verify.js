@@ -313,7 +313,7 @@ async function run() {
     // 12. Dermatology self-study hub & 3 foundation textbook apps (Bolognia, Rook, Fitzpatrick)
     r = await req(readerJar, '/tu-hoc');
     assert.strictEqual(r.status, 200);
-    for (const expected of ['Học Bolognia', 'Học Rook', 'Học Fitzpatrick', 'Bệnh Lý Móng', 'Tóc &amp; Da Đầu', 'Nhiễm Trùng Da', 'Dermatology Diaries']) {
+    for (const expected of ['/tu-hoc/gia-lap-lam-sang', 'Học Bolognia', 'Học Rook', 'Học Fitzpatrick', 'Bệnh Lý Móng', 'Tóc &amp; Da Đầu', 'Nhiễm Trùng Da', 'Dermatology Diaries']) {
       assert(r.text.includes(expected), `/tu-hoc should list ${expected}`);
     }
 

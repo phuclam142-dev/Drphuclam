@@ -112,7 +112,8 @@
           <a href="/tu-hoc-noi-khoa" class="<%= studyActive ? 'active' : '' %>">Tự học ▾</a>
           <ul class="nav-dropdown">
             <li><a href="/tu-hoc-noi-khoa" class="<%= (inPath('/tu-hoc-noi-khoa') || currentPath === '/acls-trainer') ? 'active' : '' %>">Tự học Nội khoa</a></li>
-            <li><a href="/tu-hoc" class="<%= inPath('/tu-hoc') ? 'active' : '' %>">Tự học Da liễu</a></li>
+            <li><a href="/tu-hoc" class="<%= (inPath('/tu-hoc') && !inPath('/tu-hoc/gia-lap-lam-sang')) ? 'active' : '' %>">Tự học Da liễu</a></li>
+            <li><a href="/tu-hoc/gia-lap-lam-sang" class="<%= inPath('/tu-hoc/gia-lap-lam-sang') ? 'active' : '' %>">Giả lập lâm sàng Da liễu</a></li>
             <li><a href="/tu-hoc-tham-my-noi-khoa" class="<%= inPath('/tu-hoc-tham-my-noi-khoa') ? 'active' : '' %>">Tự học Thẩm mỹ nội khoa</a></li>
           </ul>
         </li>
