@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giả lập lâm sàng Da liễu</title>
+<style>
+  :root { --ac:#0d7377; --ac2:#14919b; --bg:#f4f7fb; --card:#fff; --tx:#1e293b; --mu:#64748b; --bd:#d8e2ea;
+    --ok:#15803d; --okb:#dcfce7; --acc:#0369a1; --accb:#e0f2fe; --sub:#b45309; --subb:#fef3c7; --bad:#b91c1c; --badb:#fee2e2; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--tx); line-height:1.55; font-size:15px; }
+  header { background:var(--ac); color:#fff; padding:12px 18px; display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  header h1 { margin:0; font-size:1.1rem; }
+  header small { opacity:.85; }
+  main { max-width:1180px; margin:0 auto; padding:16px; }
+  button, select, input { font:inherit; }
+  .btn { background:var(--ac); color:#fff; border:0; border-radius:6px; padding:8px 14px; cursor:pointer; font-weight:600; }
+  .btn:disabled { opacity:.45; cursor:default; }
+  .btn.ghost { background:#fff; color:var(--ac); border:1px solid var(--ac); }
+  .card { background:var(--card); border:1px solid var(--bd); border-radius:8px; padding:14px 16px; margin-bottom:14px; }
+  .muted { color:var(--mu); font-size:.88rem; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:999px; font-size:.75rem; font-weight:700; }
+  .st-nhap, .st-ngung { background:#e2e8f0; color:#334155; }
+  .st-cho-tham-dinh, .st-can-sua { background:var(--subb); color:var(--sub); }
+  .st-da-tham-dinh { background:var(--okb); color:var(--ok); }
+  .filters { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
+  .filters select, .filters input { padding:7px 10px; border:1px solid var(--bd); border-radius:6px; background:#fff; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:12px; }
+  .case-item { cursor:pointer; transition: box-shadow .15s; margin:0; }
+  .case-item:hover { box-shadow:0 4px 14px rgba(13,115,119,.15); }
+  .case-item h3 { margin:6px 0 4px; font-size:1rem; }
+  .layout { display:grid; grid-template-columns: minmax(0,1fr) 330px; gap:14px; align-items:start; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } .side { order:-1; } }
+  .side { position:sticky; top:10px; }
+  .monitor { border-left:6px solid #94a3b8; }
+  .monitor.on-dinh { border-color:#0369a1; } .monitor.cai-thien { border-color:var(--ok); }
+  .monitor.nang-len { border-color:#d97706; } .monitor.nguy-kich { border-color:var(--bad); } .monitor.khoi { border-color:#16a34a; }
+  .tt { font-weight:800; font-size:1.05rem; }
+  .tt.on-dinh { color:#0369a1; } .tt.cai-thien, .tt.khoi { color:var(--ok); } .tt.nang-len { color:#d97706; } .tt.nguy-kich { color:var(--bad); }
+  .flash { animation: flash 1s ease; }
+  @keyframes flash { 0% { background:#fff7cc; } 100% { background:#fff; } }
+  table.kv { width:100%; border-collapse:collapse; font-size:.88rem; }
+  table.kv td, table.kv th { border-bottom:1px solid #edf2f7; padding:4px 6px; text-align:left; vertical-align:top; }
+  .imgs { display:flex; gap:10px; flex-wrap:wrap; }
+  .imgs figure { margin:0; width:180px; }
+  .imgs img { width:180px; height:140px; object-fit:cover; border-radius:6px; border:1px solid var(--bd); cursor:zoom-in; }
+  .imgs figcaption { font-size:.78rem; color:var(--mu); }
+  .opt { display:block; width:100%; text-align:left; background:#fff; border:1.5px solid var(--bd); border-radius:7px; padding:10px 12px; margin:8px 0; cursor:pointer; }
+  .opt:hover:not(:disabled) { border-color:var(--ac2); }
+  .opt.sel { border-color:var(--ac); background:#ecfeff; }
+  .opt:disabled { cursor:default; }
+  .opt .k { font-weight:800; color:var(--ac); margin-right:6px; }
+  .m-toi-uu { border-color:var(--ok)!important; background:var(--okb)!important; }
+  .m-chap-nhan { border-color:var(--acc)!important; background:var(--accb)!important; }
+  .m-duoi-chuan { border-color:var(--sub)!important; background:var(--subb)!important; }
+  .m-nguy-hiem { border-color:var(--bad)!important; background:var(--badb)!important; }
+  .lbl { font-size:.75rem; font-weight:800; text-transform:uppercase; letter-spacing:.03em; }
+  .lbl.m-toi-uu { color:var(--ok); background:none!important; } .lbl.m-chap-nhan { color:var(--acc); background:none!important; }
+  .lbl.m-duoi-chuan { color:var(--sub); background:none!important; } .lbl.m-nguy-hiem { color:var(--bad); background:none!important; }
+  .fb { border-radius:7px; padding:10px 12px; margin-top:10px; border:1px solid var(--bd); }
+  .warn { background:var(--subb); border:1px solid #f59e0b; color:#78350f; border-radius:7px; padding:8px 12px; font-size:.86rem; margin-bottom:12px; }
+  .timeline { list-style:none; padding:0; margin:0; font-size:.85rem; }
+  .timeline li { padding:4px 0; border-bottom:1px dashed #e2e8f0; }
+  .end { border-left:6px solid; }
+  .end.tot { border-color:var(--ok); } .end.trung-binh { border-color:#d97706; } .end.xau { border-color:var(--bad); }
+  #lb { position:fixed; inset:0; background:rgba(0,0,0,.85); display:none; align-items:center; justify-content:center; z-index:50; cursor:zoom-out; flex-direction:column; }
+  #lb img { max-width:94vw; max-height:84vh; }
+  #lb p { color:#fff; max-width:800px; text-align:center; }
+  h2 { font-size:1.05rem; margin:0 0 8px; color:var(--ac); }
+  .step-tag { font-size:.75rem; color:var(--mu); text-transform:uppercase; font-weight:700; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Giả lập lâm sàng Da liễu</h1>
+    <small>Ra quyết định từng bước, bệnh nhân thay đổi theo lựa chọn của bạn</small>
+  </div>
+  <button class="btn ghost" id="homeBtn" style="display:none;background:#fff">← Danh sách ca</button>
+</header>
+<main id="app"><p class="muted">Đang tải…</p></main>
+<div id="lb"><img alt="Hình ảnh lâm sàng phóng to"><p></p></div>
+
+<script>
+(() => {
+  'use strict';
+  const BASE = './cases/';
+  const TT = { 'on-dinh': 'Ổn định', 'cai-thien': 'Cải thiện', 'nang-len': 'Nặng lên', 'nguy-kich': 'Nguy kịch', 'khoi': 'Khỏi / ổn định lâu dài' };
+  const MUC = { 'toi-uu': 'Tối ưu', 'chap-nhan': 'Chấp nhận được', 'duoi-chuan': 'Dưới chuẩn', 'nguy-hiem': 'Nguy hiểm' };
+  const TD = { 'nhap': 'Bản nháp', 'cho-tham-dinh': 'Chờ thẩm định', 'can-sua': 'Cần sửa', 'da-tham-dinh': 'Đã thẩm định', 'ngung': 'Ngừng dùng' };
+  const LOAI = { 'chan-doan': 'Chẩn đoán', 'can-lam-sang': 'Cận lâm sàng', 'xu-tri': 'Xử trí', 'theo-doi': 'Theo dõi', 'tu-van': 'Tư vấn' };
+  const KT = { 'tot': 'Kết cục tốt', 'trung-binh': 'Kết cục trung bình', 'xau': 'Kết cục xấu' };
+  const STORE = 'gia-lap-lam-sang-v1';
+  const app = document.getElementById('app');
+  const homeBtn = document.getElementById('homeBtn');
+  let INDEX = null; let CASES = [];
+  let S = null; // phiên chơi hiện tại
+
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+  const load = () => { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch (e) { return {}; } };
+  const save = d => { try { localStorage.setItem(STORE, JSON.stringify(d)); } catch (e) {} };
+  const shuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+  const groupName = id => ((INDEX.chuyen_de || []).find(g => g.id === id) || {}).ten || id;
+
+  function maxScore(c) {
+    const memo = {};
+    const best = id => {
+      const st = c.buoc.find(s => s.id === id);
+      if (!st) return 0;
+      if (id in memo) return memo[id];
+      memo[id] = 0;
+      memo[id] = Math.max(...st.lua_chon.map(o => (o.diem || 0) + best(o.tiep)));
+      return memo[id];
+    };
+    return best(c.buoc_dau);
+  }
+
+  function srcText(s) {
+    const parts = [s.tac_gia, `<i>${esc(s.ten)}</i>`];
+    if (s.lan_xuat_ban) parts.push(`ấn bản ${esc(s.lan_xuat_ban)}`);
+    if (s.nha_xuat_ban) parts.push(esc(s.nha_xuat_ban));
+    if (s.nam) parts.push(esc(s.nam));
+    if (s.ca_so) parts.push(`ca ${esc(s.ca_so)}`);
+    if (s.trang) parts.push(`tr. ${esc(s.trang)}`);
+    const how = { 'bien-soan-lai': 'biên soạn lại theo ý, không chép nguyên văn', 'trich-dan-ngan': 'có trích dẫn ngắn', 'nguyen-van-co-phep': 'dùng nguyên văn có phép' }[s.cach_dung] || '';
+    return `${parts.map((p, i) => i === 1 ? p : esc(p)).join(', ')}${s.url ? ` · <a href="${esc(s.url)}" target="_blank" rel="noopener">link</a>` : ''}${how ? ` <span class="muted">(${how})</span>` : ''}`;
+  }
+
+  // ---------- Danh sách ----------
+  function renderList() {
+    S = null; homeBtn.style.display = 'none';
+    const prog = load();
+    const groups = INDEX.chuyen_de || [];
+    app.innerHTML = `
+      <div class="warn">Nội dung phục vụ tự học cho nhân viên y tế. Ca chưa có nhãn <b>Đã thẩm định</b> chưa được bác sĩ chuyên khoa duyệt; không dùng thay hướng dẫn điều trị.</div>
+      <div class="filters">
+        <select id="fg"><option value="">Tất cả chuyên đề</option>${groups.map(g => `<option value="${esc(g.id)}">${esc(g.id)}: ${esc(g.ten)}</option>`).join('')}</select>
+        <select id="fs"><option value="">Mọi trạng thái thẩm định</option>${Object.entries(TD).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select>
+        <input id="fq" placeholder="Tìm theo tiêu đề, từ khóa…">
+      </div>
+      <p class="muted" id="cnt"></p>
+      <div class="grid" id="grid"></div>
+      <p class="muted" style="margin-top:18px">Nguồn tư liệu chính: ${esc(INDEX.nguon_chinh || '')}.</p>`;
+    const draw = () => {
+      const g = fg.value, st = fs.value, q = fq.value.trim().toLowerCase();
+      const list = CASES.filter(c => (!g || c.chuyen_de === g) && (!st || c.tham_dinh.trang_thai === st) &&
+        (!q || (c.tieu_de + ' ' + (c.tu_khoa || []).join(' ')).toLowerCase().includes(q)));
+      cnt.textContent = `${list.length} / ${CASES.length} ca`;
+      grid.innerHTML = list.map(c => {
+        const p = prog[c.id];
+        return `<div class="card case-item" data-id="${esc(c.id)}">
+          <span class="badge st-${esc(c.tham_dinh.trang_thai)}">${esc(TD[c.tham_dinh.trang_thai] || c.tham_dinh.trang_thai)}</span>
+          <span class="muted"> · ${esc(c.chuyen_de)} · Độ khó ${'●'.repeat(c.do_kho)}${'○'.repeat(3 - c.do_kho)}</span>
+          <h3>${esc(c.tieu_de)}</h3>
+          <div class="muted">${esc(c.benh_nhan.gioi === 'nam' ? 'Nam' : 'Nữ')}, ${esc(c.benh_nhan.tuoi)} · ${esc(c.benh_nhan.ly_do_kham)}</div>
+          <div class="muted" style="margin-top:6px">${c.buoc.length} bước · ~${esc(c.thoi_gian_phut || 5)} phút${p ? ` · Điểm cao nhất: <b>${p.best}/${p.max}</b>` : ''}</div>
+        </div>`;
+      }).join('') || '<p class="muted">Không có ca phù hợp.</p>';
+      grid.querySelectorAll('.case-item').forEach(el => el.onclick = () => start(el.dataset.id));
+    };
+    const fg = document.getElementById('fg'), fs = document.getElementById('fs'), fq = document.getElementById('fq');
+    const cnt = document.getElementById('cnt'), grid = document.getElementById('grid');
+    [fg, fs].forEach(x => x.onchange = draw); fq.oninput = draw;
+    draw();
+  }
+
+  // ---------- Một ca ----------
+  function start(id) {
+    const c = CASES.find(x => x.id === id);
+    const init = c.trang_thai_ban_dau;
+    S = { c, step: c.buoc_dau, state: { tinh_trang: init.tinh_trang, ghi_chu: init.ghi_chu || '', chi_so: Object.assign({}, init.chi_so) },
+      score: 0, max: maxScore(c), path: [], visited: new Set([c.buoc_dau]), chosen: null, order: null, changed: false };
+    homeBtn.style.display = '';
+    renderCase();
+    window.scrollTo(0, 0);
+  }
+
+  function applyEffect(e) {
+    if (!e) return false;
+    let ch = false;
+    if (e.tinh_trang && e.tinh_trang !== S.state.tinh_trang) { S.state.tinh_trang = e.tinh_trang; ch = true; }
+    if (e.ghi_chu) { S.state.ghi_chu = e.ghi_chu; ch = true; }
+    if (e.chi_so) { Object.assign(S.state.chi_so, e.chi_so); ch = true; }
+    return ch;
+  }
+
+  function revealed(fromStep) { return !fromStep || S.visited.has(fromStep) || S.step === null; }
+
+  function recordHtml() {
+    const c = S.c;
+    const imgs = c.hinh_anh || [];
+    const lab = c.can_lam_sang && revealed(c.can_lam_sang.hien_tu_buoc) ? c.can_lam_sang : null;
+    return `<div class="card">
+      <h2>Hồ sơ bệnh nhân</h2>
+      <p><b>${esc(c.benh_nhan.gioi === 'nam' ? 'Nam' : 'Nữ')}, ${esc(c.benh_nhan.tuoi)}.</b> Lý do khám: ${esc(c.benh_nhan.ly_do_kham)}.</p>
+      <p><b>Bệnh sử.</b> ${esc(c.benh_su)}</p>
+      <p><b>Khám.</b> ${esc(c.kham)}</p>
+      ${lab ? `<p><b>Cận lâm sàng.</b> ${esc(lab.ghi_chu || '')}</p><table class="kv"><tr>${lab.cot.map(h => `<th>${esc(h)}</th>`).join('')}</tr>${lab.dong.map(r => `<tr>${r.map(x => `<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</table>` : (c.can_lam_sang ? '<p class="muted">Cận lâm sàng sẽ có ở bước sau.</p>' : '')}
+      ${imgs.length ? `<div class="imgs" style="margin-top:10px">${imgs.map((im, i) => {
+        const cap = revealed(im.hien_mo_ta_tu_buoc) ? im.mo_ta : `Hình ${i + 1} (mô tả hiện sau khi bạn quyết định)`;
+        return `<figure><img src="${esc(im.file)}" alt="Hình lâm sàng ${i + 1}" data-cap="${esc(cap)}" loading="lazy"><figcaption>${esc(cap)}</figcaption></figure>`;
+      }).join('')}</div>` : ''}
+    </div>`;
+  }
+
+  function monitorHtml() {
+    const st = S.state;
+    return `<div class="card monitor ${esc(st.tinh_trang)} ${S.changed ? 'flash' : ''}">
+      <div class="muted">Tình trạng bệnh nhân</div>
+      <div class="tt ${esc(st.tinh_trang)}">${esc(TT[st.tinh_trang] || st.tinh_trang)}</div>
+      ${st.ghi_chu ? `<div style="margin:4px 0 8px">${esc(st.ghi_chu)}</div>` : ''}
+      <table class="kv">${Object.entries(st.chi_so).map(([k, v]) => `<tr><td>${esc(k)}</td><td><b>${esc(v)}</b></td></tr>`).join('')}</table>
+      <div class="muted" style="margin-top:8px">Điểm: <b>${S.score}</b> / tối đa ${S.max}</div>
+    </div>
+    ${S.path.length ? `<div class="card"><h2>Các quyết định</h2><ol class="timeline">${S.path.map(p => `<li><span class="lbl m-${esc(p.muc)}">${esc(MUC[p.muc])}</span> ${esc(p.noi_dung)}</li>`).join('')}</ol></div>` : ''}`;
+  }
+
+  function stepHtml() {
+    const c = S.c;
+    const st = c.buoc.find(s => s.id === S.step);
+    if (!S.order) S.order = shuffle(st.lua_chon.map(o => o.id));
+    const opts = S.order.map(id => st.lua_chon.find(o => o.id === id));
+    const done = S.chosen != null;
+    const chosen = done ? st.lua_chon.find(o => o.id === S.chosen) : null;
+    const srcs = (st.nguon_ref || []).map(r => c.nguon.find(s => s.id === r)).filter(Boolean);
+    return `<div class="card">
+      <div class="step-tag">Bước ${S.path.length + (done ? 0 : 1)} · ${esc(LOAI[st.loai] || st.loai)}</div>
+      <p>${esc(st.tinh_huong)}</p>
+      <p><b>${esc(st.cau_hoi)}</b></p>
+      <div id="opts">${opts.map((o, i) => {
+        let cls = '';
+        if (done && o.id === S.chosen) cls = 'm-' + o.muc;
+        else if (done && o.muc === 'toi-uu') cls = 'm-toi-uu';
+        return `<button class="opt ${cls}" data-id="${esc(o.id)}" ${done ? 'disabled' : ''}><span class="k">${'ABCDE'[i]}.</span>${esc(o.noi_dung)}${done && (o.id === S.chosen || o.muc === 'toi-uu') ? ` <span class="lbl m-${esc(o.muc)}">· ${esc(MUC[o.muc])}</span>` : ''}</button>`;
+      }).join('')}</div>
+      ${done ? `<div class="fb m-${esc(chosen.muc)}"><span class="lbl m-${esc(chosen.muc)}">${esc(MUC[chosen.muc])} (${chosen.diem > 0 ? '+' : ''}${chosen.diem} điểm)</span><div>${esc(chosen.phan_hoi)}</div></div>
+        <div class="fb"><b>Giải thích.</b> ${esc(st.giai_thich)}${srcs.length ? `<div class="muted" style="margin-top:6px">Nguồn: ${srcs.map(srcText).join('; ')}</div>` : ''}</div>
+        <div style="margin-top:12px"><button class="btn" id="nextBtn">Tiếp tục →</button></div>`
+      : `<button class="btn" id="okBtn" disabled>Xác nhận lựa chọn</button>`}
+    </div>`;
+  }
+
+  function reviewHtml() {
+    const td = S.c.tham_dinh;
+    const revs = td.nguoi_tham_dinh || [];
+    return `<div class="card"><h2>Biên soạn & thẩm định</h2>
+      <p><span class="badge st-${esc(td.trang_thai)}">${esc(TD[td.trang_thai] || td.trang_thai)}</span></p>
+      <p class="muted">Biên soạn: ${esc(td.nguoi_bien_soan.ten)} (${esc(td.nguoi_bien_soan.ngay)})</p>
+      ${revs.length ? `<ul>${revs.map(r => `<li>${esc(r.ten)}, ${esc(r.chuc_danh)} · ${esc(r.ngay)} · ${esc({ dat: 'Đạt', 'can-sua': 'Cần sửa', 'khong-dat': 'Không đạt' }[r.ket_luan] || r.ket_luan)}${r.nhan_xet ? `: ${esc(r.nhan_xet)}` : ''}</li>`).join('')}</ul>` : '<p class="muted">Chưa có người thẩm định.</p>'}
+    </div>`;
+  }
+
+  function renderCase() {
+    const c = S.c;
+    const unreviewed = c.tham_dinh.trang_thai !== 'da-tham-dinh';
+    const head = `<div class="card"><span class="badge st-${esc(c.tham_dinh.trang_thai)}">${esc(TD[c.tham_dinh.trang_thai])}</span>
+      <span class="muted"> · ${esc(c.chuyen_de)}: ${esc(groupName(c.chuyen_de))}</span><h2 style="margin-top:6px;font-size:1.2rem">${esc(c.tieu_de)}</h2></div>
+      ${unreviewed ? '<div class="warn">Ca này chưa được bác sĩ chuyên khoa thẩm định. Dùng để tham khảo cách ra quyết định, không dùng thay hướng dẫn điều trị.</div>' : ''}`;
+    let mainHtml;
+    if (S.step === null) mainHtml = endHtml();
+    else mainHtml = stepHtml() + recordHtml();
+    app.innerHTML = head + `<div class="layout"><div>${mainHtml}</div><div class="side">${monitorHtml()}</div></div>`;
+    S.changed = false;
+    bind();
+  }
+
+  function bind() {
+    app.querySelectorAll('.imgs img').forEach(img => img.onclick = () => openLb(img.src, img.dataset.cap));
+    const ok = document.getElementById('okBtn');
+    let pick = null;
+    app.querySelectorAll('.opt:not(:disabled)').forEach(b => b.onclick = () => {
+      app.querySelectorAll('.opt').forEach(x => x.classList.remove('sel'));
+      b.classList.add('sel'); pick = b.dataset.id; if (ok) ok.disabled = false;
+    });
+    if (ok) ok.onclick = () => {
+      if (!pick) return;
+      const st = S.c.buoc.find(s => s.id === S.step);
+      const o = st.lua_chon.find(x => x.id === pick);
+      S.chosen = pick; S.score += o.diem || 0;
+      S.path.push({ step: st.id, cau_hoi: st.cau_hoi, noi_dung: o.noi_dung, muc: o.muc, best: (st.lua_chon.find(x => x.muc === 'toi-uu') || {}).noi_dung });
+      S.changed = applyEffect(o.tac_dong);
+      renderCase();
+    };
+    const nx = document.getElementById('nextBtn');
+    if (nx) nx.onclick = () => {
+      const st = S.c.buoc.find(s => s.id === S.step);
+      const o = st.lua_chon.find(x => x.id === S.chosen);
+      const nextId = o.tiep;
+      S.chosen = null; S.order = null;
+      if (S.c.buoc.some(s => s.id === nextId)) { S.step = nextId; S.visited.add(nextId); }
+      else finish(nextId);
+      renderCase(); window.scrollTo(0, 0);
+    };
+    const again = document.getElementById('againBtn');
+    if (again) again.onclick = () => start(S.c.id);
+    const back = document.getElementById('backBtn');
+    if (back) back.onclick = renderList;
+  }
+
+  function finish(endId) {
+    const c = S.c;
+    let end;
+    if (endId === '@theo-diem') {
+      end = c.ket_thuc.filter(e => typeof e.diem_toi_thieu === 'number').sort((a, b) => b.diem_toi_thieu - a.diem_toi_thieu).find(e => S.score >= e.diem_toi_thieu)
+        || c.ket_thuc.find(e => e.loai === 'xau') || c.ket_thuc[c.ket_thuc.length - 1];
+    } else end = c.ket_thuc.find(e => e.id === endId);
+    S.end = end; S.step = null;
+    S.changed = applyEffect(end.trang_thai);
+    const prog = load();
+    const prev = prog[c.id];
+    prog[c.id] = { best: Math.max(S.score, prev ? prev.best : -99), max: S.max, last: S.score, at: new Date().toISOString().slice(0, 10) };
+    save(prog);
+  }
+
+  function endHtml() {
+    const c = S.c, e = S.end;
+    return `<div class="card end ${esc(e.loai)}">
+        <div class="step-tag">${esc(KT[e.loai] || e.loai)}</div>
+        <p>${esc(e.mo_ta)}</p>
+        <p>Điểm của bạn: <b>${S.score}</b> / ${S.max}. Chẩn đoán cuối: <b>${esc(c.chan_doan_cuoi)}</b>.</p>
+        <button class="btn" id="againBtn">Chơi lại ca này</button> <button class="btn ghost" id="backBtn">Chọn ca khác</button>
+      </div>
+      <div class="card"><h2>Xem lại quyết định</h2><ol>${S.path.map(p => `<li style="margin-bottom:8px"><div>${esc(p.cau_hoi)}</div>
+        <div>Bạn chọn: <span class="lbl m-${esc(p.muc)}">${esc(MUC[p.muc])}</span> ${esc(p.noi_dung)}</div>
+        ${p.muc !== 'toi-uu' ? `<div class="muted">Tối ưu: ${esc(p.best)}</div>` : ''}</li>`).join('')}</ol></div>
+      <div class="card"><h2>Điểm học tập</h2><ul>${c.diem_hoc_tap.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+      <div class="card"><h2>Nguồn</h2><ol>${c.nguon.map(s => `<li>${srcText(s)}</li>`).join('')}</ol>
+        <p class="muted">Ảnh và nội dung lâm sàng thuộc nguồn gốc ghi trên; phần diễn biến theo lựa chọn là tình huống giả lập.</p></div>
+      ${reviewHtml()}
+      ${recordHtml()}`;
+  }
+
+  const lb = document.getElementById('lb');
+  function openLb(src, cap) { lb.querySelector('img').src = src; lb.querySelector('p').textContent = cap || ''; lb.style.display = 'flex'; }
+  lb.onclick = () => { lb.style.display = 'none'; };
+  document.addEventListener('keydown', ev => { if (ev.key === 'Escape') lb.style.display = 'none'; });
+  homeBtn.onclick = renderList;
+
+  async function init() {
+    try {
+      INDEX = await (await fetch(BASE + 'index.json', { cache: 'no-cache' })).json();
+      const entries = (INDEX.ca || []).filter(e => e.cong_khai);
+      const res = await Promise.all(entries.map(e => fetch(BASE + e.file, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null)));
+      CASES = res.filter(Boolean).filter(c => c.tham_dinh && !['nhap', 'ngung'].includes(c.tham_dinh.trang_thai));
+      const want = new URLSearchParams(location.search).get('ca');
+      if (want && CASES.some(c => c.id === want)) start(want); else renderList();
+    } catch (err) {
+      app.innerHTML = `<div class="warn">Không tải được dữ liệu ca: ${esc(err.message)}</div>`;
+    }
+  }
+  init();
+})();
+</script>
+</body>
+</html>

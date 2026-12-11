@@ -263,6 +263,23 @@ const DERM_STUDY_BOOKS = [
       '200 câu hỏi trắc nghiệm cân bằng 4 đáp án (Chẩn đoán + Xử trí/Cơ chế) với mô tả bệnh sử, thăm khám và bảng cận lâm sàng đầy đủ',
       '2 chế độ Luyện tập chấm tức thì & Thi thử tính giờ (20/50/100/200 câu), lưu tiến độ tự động và Xuất/Nhập JSON'
     ]
+  },
+  {
+    slug: 'gia-lap-lam-sang',
+    group: 'specialized',
+    title: 'Giả lập lâm sàng Da liễu',
+    shortTitle: 'Giả lập lâm sàng',
+    subtitle: 'Điều trị bệnh nhân giả lập qua từng quyết định trắc nghiệm, tư liệu từ 100 Cases in Dermatology',
+    badge: 'Giả lập lâm sàng · Có thẩm định',
+    accent: '#7c2d12',
+    stats: 'Ca giả lập nhiều bước · Bệnh nhân thay đổi theo lựa chọn · Ghi nguồn & trạng thái thẩm định từng ca',
+    appUrl: '/apps/tu-hoc/gia-lap-lam-sang/index.html?v=1',
+    description: 'Mô hình giả lập lâm sàng: bạn khám, chọn xét nghiệm và điều trị qua từng bước trắc nghiệm có hình ảnh bệnh nhân; mỗi lựa chọn làm tình trạng bệnh nhân thay đổi và dẫn tới kết cục khác nhau. Mỗi ca ghi rõ nguồn trích và người thẩm định.',
+    highlights: [
+      'Ra quyết định từng bước: chẩn đoán, cận lâm sàng, xử trí, theo dõi biến chứng',
+      'Tình trạng bệnh nhân và kết cục thay đổi theo lựa chọn, có phản hồi và giải thích từng bước',
+      'Mỗi ca ghi nguồn trích dẫn, người biên soạn, người thẩm định và trạng thái duyệt'
+    ]
   }
 ];
 

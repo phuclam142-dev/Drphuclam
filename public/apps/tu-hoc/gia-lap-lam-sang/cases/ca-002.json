@@ -1,0 +1,355 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-002",
+  "tieu_de": "Bé gái cơ địa dị ứng ngứa nhiều, quấy khóc, bỏ học",
+  "chuyen_de": "G1",
+  "do_kho": 1,
+  "thoi_gian_phut": 7,
+  "tu_khoa": [
+    "chàm cơ địa",
+    "Staphylococcus aureus",
+    "chốc hóa",
+    "nhi khoa"
+  ],
+  "chan_doan_cuoi": "Đợt bùng phát chàm cơ địa bội nhiễm Staphylococcus aureus (chốc hóa)",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 2,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "5 tuổi",
+    "gioi": "nữ",
+    "ly_do_kham": "Ngứa ngày càng nặng 6 tuần, mất ngủ, nghỉ học nhiều"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nang-len",
+    "ghi_chu": "Trẻ cáu kỉnh, gãi liên tục, từ chối tắm và bôi thuốc vì đau rát.",
+    "chi_so": {
+      "Ngủ": "thức giấc nhiều lần mỗi đêm",
+      "Nghỉ học (tháng qua)": "hơn 10 ngày",
+      "Cân nặng": "bách phân vị 4"
+    }
+  },
+  "benh_su": "Bé gái 5 tuổi, bệnh nhân quen của phòng khám, được mẹ đưa đến vì ngứa nặng dần trong 6 tuần, nghỉ học hơn 10 ngày trong tháng qua. Đêm thức giấc nhiều lần, sáng ra ga giường lấm tấm máu; ban ngày uể oải, cáu gắt. Tiền sử dị ứng trứng, cá, đậu phộng; mới có viêm mũi kết mạc dị ứng theo mùa. Bố mẹ đều dị ứng lông thú, anh trai bị hen; em trai vừa bị nhà trẻ cho về vì chốc. Trẻ đang dùng chất làm mềm da (tắm và bôi lưu) cùng corticoid bôi nhiều mức độ, nhưng nay da đau rát đến mức trẻ không chịu tắm hay bôi thuốc.",
+  "kham": "Trẻ rất cáu kỉnh, gãi liên tục ngay khi cởi áo. Gầy: chiều cao bách phân vị 25, cân nặng bách phân vị 4. Hạch nhỏ, chắc, hơi đau ở cổ, nách, bẹn. Da đỏ nhẹ toàn thân, rất nhiều vết gãi ở tứ chi, cổ, thắt lưng, phủ vảy tiết máu và dịch rỉ vàng.",
+  "can_lam_sang": {
+    "ghi_chu": "Xét nghiệm máu (giá trị theo nguồn; khoảng tham chiếu theo tuổi do người thẩm định bổ sung):",
+    "cot": [
+      "Xét nghiệm",
+      "Kết quả"
+    ],
+    "dong": [
+      [
+        "Hemoglobin",
+        "11,2 g/dL"
+      ],
+      [
+        "MCV",
+        "87 fL"
+      ],
+      [
+        "Bạch cầu",
+        "13,7 × 10⁹/L"
+      ],
+      [
+        "Tiểu cầu",
+        "498 × 10⁹/L"
+      ],
+      [
+        "Albumin",
+        "38 g/L"
+      ],
+      [
+        "Ferritin",
+        "22 ng/mL"
+      ],
+      [
+        "Vitamin D",
+        "38 ng/mL"
+      ]
+    ],
+    "hien_tu_buoc": "b2"
+  },
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-002-1.jpg",
+      "mo_ta": "Nhiều vết gãi lan tỏa ở chi, phủ vảy tiết máu và dịch rỉ vàng.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bạn đã hỏi bệnh và khám xong. Mẹ trẻ hỏi vì sao lần này bôi thuốc quen dùng không còn hiệu quả.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Điều gì đang làm đợt bùng phát này nặng lên?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Chàm cơ địa bùng phát, bội nhiễm Staphylococcus aureus",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Vảy tiết vàng, rỉ dịch, hạch đau, bạch cầu tăng và em trai vừa bị chốc là bằng chứng của chốc hóa do tụ cầu.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Nhiễm HSV lan tỏa (chàm dạng herpes)",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Đáng nghĩ đến và phải loại trừ, nhưng ở đây không có tổn thương đơn dạng tròn đục lỗ hay sốt cao. Bạn lấy thêm phết PCR HSV: âm tính; cấy vi khuẩn mọc Staphylococcus aureus.",
+          "tac_dong": {
+            "ghi_chu": "Mất thêm thời gian chờ PCR."
+          },
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Viêm da tiếp xúc dị ứng với chất làm mềm da, ngưng toàn bộ thuốc bôi",
+          "muc": "nguy-hiem",
+          "diem": -1,
+          "phan_hoi": "Không phù hợp với vảy tiết vàng, hạch đau và bạch cầu tăng. Ngưng chất làm mềm da và corticoid khiến da khô, viêm và nhiễm trùng nặng hơn.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Sau 1 tuần không bôi thuốc: rỉ dịch lan rộng, trẻ sốt nhẹ.",
+            "chi_so": {
+              "Ngủ": "gần như không ngủ được"
+            }
+          },
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Vảy nến đỏ da toàn thân",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không có mảng giới hạn rõ phủ vảy bạc; bệnh cảnh cơ địa dị ứng và vảy tiết vàng không ủng hộ vảy nến.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Chàm cơ địa là bệnh chàm có tiền sử bản thân hoặc gia đình cơ địa dị ứng. Staphylococcus aureus là tác nhân thường gặp gây bùng phát nặng, biểu hiện bằng vảy tiết vàng, rỉ dịch và hạch đau.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "xu-tri",
+      "tinh_huong": "Kết quả xét nghiệm máu đã có (xem bảng cận lâm sàng). Em trai trẻ cũng vừa bị chốc.",
+      "hinh_anh": [],
+      "cau_hoi": "Bạn xử trí phần nhiễm khuẩn như thế nào?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Phết cấy vi khuẩn cho trẻ và người nhà, kháng sinh uống phủ tụ cầu 5–10 ngày, cân nhắc phác đồ tiệt trừ tụ cầu cho cả gia đình",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Nguồn sách dùng flucloxacillin là lựa chọn đầu, erythromycin hoặc co-amoxiclav là lựa chọn sau. Khi có từ 2 người trong nhà bị, nên tiệt trừ cho cả gia đình (dung dịch tắm sát khuẩn, mỡ kháng sinh bôi mũi). Chọn thuốc cụ thể theo hướng dẫn và kháng sinh đồ tại cơ sở.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Sau 5 ngày: hết rỉ dịch, vảy tiết khô."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chỉ bôi mỡ kháng sinh lên vùng rỉ dịch 2 lần/ngày trong 2 tuần, chưa cần cấy vi khuẩn hay xử trí người nhà",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Tổn thương lan rộng kèm hạch đau và bạch cầu tăng cần kháng sinh toàn thân. Bôi kháng sinh kéo dài trên diện rộng còn dễ chọn lọc vi khuẩn kháng thuốc.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Rỉ dịch giảm ít, vẫn mất ngủ."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Không dùng kháng sinh để tránh kháng thuốc; tăng chất làm mềm da và tắm nước muối loãng hằng ngày",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Bỏ qua nhiễm khuẩn đang hoạt động làm đợt bùng phát kéo dài và tăng nguy cơ nhiễm khuẩn lan rộng.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Trẻ sốt 38,8 °C, hạch bẹn sưng đau."
+          },
+          "tiep": "kt-xau"
+        }
+      ],
+      "giai_thich": "Xử trí chàm bội nhiễm tụ cầu gồm phết cấy làm kháng sinh đồ cho bệnh nhân và người sống cùng, kháng sinh toàn thân 5–10 ngày, và tiệt trừ tụ cầu cho cả gia đình khi nhiều người bị.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "xu-tri",
+      "tinh_huong": "Nhiễm khuẩn đã được kiểm soát nhưng da vẫn viêm đỏ, ngứa nhiều.",
+      "hinh_anh": [],
+      "cau_hoi": "Bạn điều trị phần viêm da thế nào?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Mỡ corticoid độ mạnh trung bình bôi đủ lượng 2–4 tuần rồi giảm bậc, duy trì chất làm mềm da",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Sau đó giảm dần sang chế phẩm yếu hơn hoặc thuốc ức chế calcineurin bôi để duy trì.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "chi_so": {
+              "Ngủ": "ngủ trọn đêm"
+            }
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chỉ dùng corticoid rất nhẹ vì lo tác dụng phụ ở trẻ em",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Đợt bùng phát trung bình đến nặng cần đủ độ mạnh. Dùng thuốc quá nhẹ làm kéo dài đợt viêm và tăng tổng lượng thuốc về lâu dài.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Cho corticoid uống để khống chế nhanh",
+          "muc": "duoi-chuan",
+          "diem": -1,
+          "phan_hoi": "Corticoid toàn thân không phải lựa chọn thường quy trong chàm cơ địa trẻ em và dễ gây bùng phát dội lại khi ngưng.",
+          "tac_dong": {
+            "ghi_chu": "Đỡ nhanh nhưng bùng phát lại sau khi ngưng thuốc."
+          },
+          "tiep": "b4"
+        }
+      ],
+      "giai_thich": "Bôi rộng rãi mỡ corticoid độ mạnh trung bình 2–4 tuần rồi giảm bậc, kết hợp chất làm mềm da.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b4",
+      "loai": "theo-doi",
+      "tinh_huong": "Xem lại bảng xét nghiệm: Hb 11,2 g/dL, MCV 87 fL, ferritin 22 ng/mL, vitamin D 38 ng/mL. Trẻ đang kiêng trứng và cá.",
+      "hinh_anh": [],
+      "cau_hoi": "Bạn làm gì thêm với các kết quả này?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Bổ sung sắt và vitamin D, tư vấn dinh dưỡng vì thiếu hụt có thể làm ngứa nặng hơn",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Thiếu sắt và thiếu vitamin D (thường do kiêng trứng và cá) là yếu tố có thể làm ngứa nặng thêm.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Không cần xử trí, các chỉ số chỉ lệch nhẹ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bỏ lỡ yếu tố góp phần có thể điều chỉnh được.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Cho trẻ ăn lại trứng và cá ngay để bù vi chất",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Trẻ có tiền sử dị ứng trứng, cá: tự ý cho ăn lại có thể gây phản ứng dị ứng. Việc đưa lại thức ăn cần chuyên khoa dị ứng hướng dẫn.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Trẻ nổi mày đay, phù môi sau bữa ăn có cá."
+          },
+          "tiep": "kt-xau"
+        }
+      ],
+      "giai_thich": "Tìm và điều chỉnh các yếu tố góp phần như thiếu sắt, thiếu vitamin D, đặc biệt ở trẻ phải kiêng nhiều thức ăn.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 6,
+      "mo_ta": "Sau 4 tuần trẻ ngủ trọn đêm, đi học đều, da kiểm soát tốt bằng phác đồ duy trì. Cả nhà không còn ai bị chốc.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Trẻ đỡ dần nhưng còn bùng phát lặp lại; một số yếu tố góp phần chưa được giải quyết.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Đợt bùng phát kéo dài với biến chứng, trẻ phải nhập viện. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Vảy tiết vàng, rỉ dịch, hạch đau trên nền chàm cơ địa gợi ý bội nhiễm Staphylococcus aureus.",
+    "Phết cấy cho bệnh nhân và người nhà; kháng sinh toàn thân 5–10 ngày; tiệt trừ tụ cầu cả gia đình khi nhiều người bị.",
+    "Điều trị viêm bằng corticoid bôi đủ mạnh 2–4 tuần rồi giảm bậc.",
+    "Tìm yếu tố góp phần: thiếu sắt, thiếu vitamin D ở trẻ kiêng nhiều thức ăn."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Bảng xét nghiệm trong bản dữ liệu cũ ghi khoảng tham chiếu người lớn; đã bỏ cột này. Bổ sung khoảng tham chiếu theo tuổi nếu cần.",
+      "Lựa chọn kháng sinh theo nguồn sách (Anh): xác nhận có cần ghi chú thuốc tương đương tại Việt Nam.",
+      "Các nhánh hệ quả và kết thúc xấu là phần giả lập do người biên soạn thêm.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Ca mẫu chứng minh khung, biên soạn lại từ ca 2."
+      }
+    ]
+  }
+}

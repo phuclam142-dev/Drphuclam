@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "tieu_de": "Giả lập lâm sàng Da liễu",
+  "nguon_chinh": "Biên soạn lại từ 100 Cases in Dermatology (Morris-Jones R, Powell A-M, Benton E)",
+  "chuyen_de": [
+    { "id": "G1", "ten": "Chàm, Viêm da & Mày đay – Phù mạch" },
+    { "id": "G2", "ten": "Vảy nến & Bệnh da ánh sáng – Porphyrin" },
+    { "id": "G3", "ten": "Phản ứng thuốc, Viêm mạch & Lichen phẳng" },
+    { "id": "G4", "ten": "Bệnh bọng nước tự miễn & Thai kỳ" },
+    { "id": "G5", "ten": "Mô liên kết, Tự miễn & Bệnh hệ thống" },
+    { "id": "G6", "ten": "Loét chi dưới, Bạch huyết & Mạch máu" },
+    { "id": "G7", "ten": "U da, U lympho da & Trứng cá" },
+    { "id": "G8", "ten": "Nhiễm trùng da (Vi khuẩn, Virus, Nấm, KST)" },
+    { "id": "G9", "ten": "Rụng tóc, Ghép tạng, Di truyền & Cận ung thư" }
+  ],
+  "ca": [
+    { "id": "ca-002", "file": "ca-002.json", "cong_khai": true },
+    { "id": "ca-003", "file": "ca-003.json", "cong_khai": true }
+  ]
+}

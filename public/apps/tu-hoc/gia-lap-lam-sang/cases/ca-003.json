@@ -1,0 +1,408 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-003",
+  "tieu_de": "Trẻ chàm cơ địa sốt, đau da dữ dội",
+  "chuyen_de": "G1",
+  "do_kho": 2,
+  "thoi_gian_phut": 8,
+  "tu_khoa": [
+    "chàm cơ địa",
+    "nhiễm HSV",
+    "cấp cứu da liễu",
+    "nhi khoa"
+  ],
+  "chan_doan_cuoi": "Chàm dạng herpes (eczema herpeticum, phát ban dạng thủy đậu Kaposi)",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 3,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "6 tuổi",
+    "gioi": "nam",
+    "ly_do_kham": "Bệnh da mạn tính nặng lên 5 ngày, mệt, ngủ lịm, đau da nhiều"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nang-len",
+    "ghi_chu": "Trẻ mệt, ngủ lịm, đau da 8/10.",
+    "chi_so": {
+      "Nhiệt độ": "38,5 °C",
+      "Đau (0–10)": 8,
+      "Diện tích tổn thương mới": "mặt dưới, ngực, cẳng tay"
+    }
+  },
+  "benh_su": "Bé trai 6 tuổi được đưa vào cấp cứu vì bệnh da cũ nặng lên trong 5 ngày, kèm mệt mỏi và ngủ lịm. Ngoài ngứa và mất ngủ, trẻ kêu đau rát da nhiều ở mặt, cổ, ngực và cẳng tay; các bước tăng thuốc bôi quen dùng không đỡ. Bệnh da có từ 4 tháng tuổi, những năm gần đây kiểm soát tốt bằng chất làm mềm da và corticoid bôi nhẹ đến trung bình. Tiền sử: dị ứng trứng (đã đỡ một phần), hen phế quản ổn định, thủy đậu lúc 4 tuổi, tiêm chủng đủ. Thuốc đang dùng: chất làm mềm da, tacrolimus 0,1% bôi 2 lần/ngày khi bùng phát, hydroxyzine buổi tối, salbutamol xịt khi cần.",
+  "kham": "Trẻ mệt, sốt 38,5 °C, hạch ngoại vi to lan tỏa. Mắt không đỏ, thị lực bình thường. Nền da viêm mạn tính lan tỏa: đỏ, khô, vết gãi, lichen hóa. Trên nền đó, ở mặt dưới, ngực và cẳng tay có rất nhiều tổn thương giống nhau, tròn, kích thước 2–3 mm, như được \"đục lỗ\", ở nhiều giai đoạn: mụn nước, mụn mủ, vết trợt; nhiều chỗ liên kết lại, phủ dịch tiết vàng hoặc vảy tiết máu.",
+  "can_lam_sang": null,
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-003-1.jpg",
+      "mo_ta": "Nhiều tổn thương tròn 2–3 mm dạng đục lỗ, một số liên kết, trợt và đóng vảy tiết trên nền chàm.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bạn vừa hỏi bệnh và khám xong. Mẹ trẻ hỏi có phải chàm \"bị nhiễm trùng\" như mấy lần trước không.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Chẩn đoán làm việc của bạn là gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Chàm dạng herpes: nhiễm HSV lan tỏa trên nền chàm cơ địa",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Tổn thương đơn dạng, tròn 2–3 mm kiểu đục lỗ, đau nhiều, kèm sốt và ngủ lịm trên nền chàm cơ địa là bệnh cảnh kinh điển của chàm dạng herpes.",
+          "tac_dong": {
+            "ghi_chu": "Bạn nhận ra đây là cấp cứu da liễu."
+          },
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chàm bội nhiễm tụ cầu (chốc hóa), cho kháng sinh uống và hẹn tái khám",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Chốc hóa có vảy tiết vàng nhưng không giải thích được phát ban đơn dạng đục lỗ, đau dữ dội và ngủ lịm. Bỏ sót nhiễm HSV lan tỏa làm chậm thuốc kháng virus.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Trẻ về nhà với kháng sinh uống.",
+            "chi_so": {
+              "Nhiệt độ": "39,4 °C",
+              "Đau (0–10)": 9,
+              "Diện tích tổn thương mới": "lan lên quanh mắt phải, cổ, thân mình"
+            }
+          },
+          "tiep": "b1x"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Đợt bùng phát chàm thông thường, tăng tacrolimus và corticoid bôi",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Tăng thuốc ức chế miễn dịch tại chỗ khi đang nhiễm HSV có thể làm virus lan rộng hơn. Sốt, ngủ lịm và tổn thương đục lỗ không phải đặc điểm của một đợt bùng phát thông thường.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Trẻ về nhà bôi thuốc mạnh hơn.",
+            "chi_so": {
+              "Nhiệt độ": "39,4 °C",
+              "Đau (0–10)": 9,
+              "Diện tích tổn thương mới": "lan lên quanh mắt phải, cổ, thân mình"
+            }
+          },
+          "tiep": "b1x"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Thủy đậu, cách ly và điều trị triệu chứng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Trẻ đã bị thủy đậu lúc 4 tuổi, và thủy đậu thường có tổn thương ở nhiều giai đoạn rải rác toàn thân chứ không tập trung thành đám đục lỗ trên vùng chàm. May là bạn vẫn lấy bệnh phẩm: PCR trả về HSV-1 dương tính, nên bạn chuyển hướng kịp.",
+          "tac_dong": {
+            "ghi_chu": "Chẩn đoán được sửa nhờ xét nghiệm."
+          },
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Chàm dạng herpes là nhiễm HSV lan rộng trên nền da hàng rào kém (thường là chàm cơ địa). Dấu hiệu gợi ý: tổn thương đơn dạng tròn nhỏ dạng đục lỗ, đau hơn ngứa, kèm sốt, mệt và hạch to; không đáp ứng với các bước tăng thuốc bôi quen thuộc.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b1x",
+      "loai": "xu-tri",
+      "tinh_huong": "24 giờ sau trẻ quay lại: sốt 39,4 °C, li bì hơn, tổn thương đục lỗ lan lên quanh mắt phải, cổ và thân mình. Mẹ rất lo lắng.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Lúc này bạn làm gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Nhận định lại là chàm dạng herpes, nhập viện ngay, lấy bệnh phẩm và bắt đầu aciclovir tĩnh mạch",
+          "muc": "toi-uu",
+          "diem": 1,
+          "phan_hoi": "Đúng hướng, dù đã chậm một ngày. Tổn thương quanh mắt làm tăng nguy cơ viêm giác mạc do herpes.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Trẻ nhập viện, đã bắt đầu kháng virus."
+          },
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Đổi sang kháng sinh phổ rộng đường uống, tiếp tục theo dõi ngoại trú",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Vẫn bỏ sót HSV. Trẻ có nguy cơ nhiễm virus lan tỏa, bội nhiễm và nhiễm khuẩn huyết.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich"
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Cho corticoid uống liều cao để kiểm soát đợt viêm",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Corticoid toàn thân không điều trị nhiễm HSV và có thể làm nhiễm trùng lan rộng hơn.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich"
+          },
+          "tiep": "kt-xau"
+        }
+      ],
+      "giai_thich": "Khi một ca chàm \"bùng phát\" không đáp ứng và trẻ toàn trạng xấu đi, phải nghĩ lại chẩn đoán, đặc biệt là nhiễm HSV.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Trẻ được đưa vào phòng thủ thuật. Bạn cần xác nhận chẩn đoán và tìm bội nhiễm, nhưng không muốn trì hoãn điều trị.",
+      "hinh_anh": [],
+      "cau_hoi": "Bạn chỉ định xét nghiệm nào và vào lúc nào?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Phết dịch mụn nước hoặc vết trợt làm PCR HSV, kèm cấy vi khuẩn và kháng sinh đồ; bắt đầu điều trị ngay không chờ kết quả",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. PCR (hoặc miễn dịch huỳnh quang, nuôi cấy virus) xác nhận HSV; cấy vi khuẩn phát hiện bội nhiễm tụ cầu hoặc liên cầu. Điều trị không chờ kết quả.",
+          "tac_dong": {
+            "ghi_chu": "Đã lấy bệnh phẩm. PCR sau đó: HSV-1 dương tính; cấy: Staphylococcus aureus nhạy methicillin."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Lấy bệnh phẩm PCR HSV rồi chờ có kết quả mới bắt đầu thuốc kháng virus",
+          "muc": "nguy-hiem",
+          "diem": -1,
+          "phan_hoi": "Xét nghiệm đúng nhưng chờ kết quả là sai: chàm dạng herpes lan rộng cần điều trị theo kinh nghiệm ngay.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Mất thêm gần một ngày chờ kết quả.",
+            "chi_so": {
+              "Nhiệt độ": "39,0 °C"
+            }
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Sinh thiết da làm mô bệnh học trước khi điều trị",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Sinh thiết không cần thiết khi phết dịch làm PCR đủ để xác nhận, và gây thêm đau cho trẻ.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Định lượng IgE toàn phần và test dị ứng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không giúp chẩn đoán hay xử trí đợt cấp này.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Xác nhận chẩn đoán bằng phết dịch mụn nước hoặc vết trợt làm PCR HSV, miễn dịch huỳnh quang hoặc nuôi cấy virus; đồng thời cấy vi khuẩn để phát hiện bội nhiễm.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "xu-tri",
+      "tinh_huong": "Trẻ vẫn sốt, đau nhiều, ăn uống kém.",
+      "hinh_anh": [],
+      "cau_hoi": "Kế hoạch điều trị của bạn là gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Điều trị nội trú: aciclovir tĩnh mạch, ngưng tacrolimus bôi, giảm đau, chăm sóc vết trợt bằng sát khuẩn tại chỗ, kháng sinh khi có bội nhiễm",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Đường tĩnh mạch được ưu tiên vì trẻ toàn trạng xấu và đường uống có thể hấp thu kém. Ngưng thuốc ức chế calcineurin bôi vì có thể làm HSV lan rộng.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Sau 48 giờ: hết sốt, tổn thương mới không xuất hiện thêm.",
+            "chi_so": {
+              "Nhiệt độ": "37,2 °C",
+              "Đau (0–10)": 4
+            }
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Aciclovir uống, ngưng tacrolimus, cho về và hẹn tái khám sau 48 giờ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Aciclovir uống có thể dùng cho thể khu trú ở trẻ khỏe. Trẻ này sốt, ngủ lịm, tổn thương lan rộng nên cần nhập viện và dùng đường tĩnh mạch.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Trẻ nôn một phần thuốc uống, sốt kéo dài, phải nhập viện lại.",
+            "chi_so": {
+              "Nhiệt độ": "39,0 °C",
+              "Đau (0–10)": 8
+            }
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Aciclovir bôi tại chỗ lên các vùng tổn thương, tiếp tục tacrolimus, hạ sốt và theo dõi ngoại trú",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Thuốc bôi không đủ cho nhiễm HSV lan tỏa có triệu chứng toàn thân, và tiếp tục tacrolimus làm bệnh nặng thêm.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich"
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Nhập viện, corticoid toàn thân liều cao để giảm viêm và hạ sốt, tiếp tục thuốc bôi cũ",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Corticoid toàn thân không phải điều trị của nhiễm HSV và có thể làm virus lan tràn.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich"
+          },
+          "tiep": "kt-xau"
+        }
+      ],
+      "giai_thich": "Chàm dạng herpes lan rộng là cấp cứu da liễu: nhập viện, aciclovir tĩnh mạch, sát khuẩn tại chỗ, giảm đau, kháng sinh khi có bội nhiễm và ngưng thuốc ức chế calcineurin bôi.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b4",
+      "loai": "theo-doi",
+      "tinh_huong": "Ngày thứ 2 nằm viện, điều dưỡng báo trẻ dụi mắt phải liên tục, chảy nước mắt và sợ ánh sáng. Mi mắt phải có vài tổn thương đục lỗ.",
+      "hinh_anh": [],
+      "cau_hoi": "Bước tiếp theo phù hợp nhất là gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Mời khám chuyên khoa mắt cấp để loại trừ viêm giác mạc do herpes",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Tổn thương vùng mặt quanh mắt kèm triệu chứng mắt cần được bác sĩ nhãn khoa đánh giá sớm.",
+          "tac_dong": {
+            "ghi_chu": "Bác sĩ mắt khám và theo dõi; không để lại tổn thương giác mạc."
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Nhỏ thuốc mắt kháng sinh và theo dõi thêm",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không đủ. Triệu chứng mắt ở trẻ có HSV vùng mặt cần được khám nhãn khoa, không chỉ điều trị kinh nghiệm.",
+          "tac_dong": {
+            "ghi_chu": "Viêm giác mạc được phát hiện muộn sau 3 ngày."
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Nhỏ mắt corticoid để giảm kích ứng",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Corticoid nhỏ mắt khi chưa loại trừ viêm giác mạc do herpes có thể làm tổn thương giác mạc nặng hơn.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Viêm giác mạc nặng lên."
+          },
+          "tiep": "kt-xau"
+        }
+      ],
+      "giai_thich": "Biến chứng cần cảnh giác của chàm dạng herpes: bội nhiễm vi khuẩn, nhiễm khuẩn huyết và viêm giác mạc do herpes.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 6,
+      "mo_ta": "Trẻ hết sốt sau 48 giờ, tổn thương khô dần, ra viện sau 1 tuần. Gia đình được hướng dẫn nhận biết sớm dấu hiệu nhiễm HSV ở lần sau.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Trẻ hồi phục nhưng thời gian nằm viện kéo dài do điều trị chậm hoặc chưa đủ mạnh lúc đầu.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Nhiễm HSV lan tràn, bội nhiễm vi khuẩn và nguy cơ tổn thương giác mạc. Trẻ phải chuyển hồi sức. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Tổn thương đơn dạng, tròn 2–3 mm kiểu đục lỗ, đau, kèm sốt trên nền chàm cơ địa: nghĩ ngay đến chàm dạng herpes.",
+    "Xác nhận bằng phết dịch làm PCR HSV và cấy vi khuẩn, nhưng không chờ kết quả mới điều trị.",
+    "Thể lan rộng hoặc toàn trạng xấu: nhập viện, aciclovir tĩnh mạch; ngưng thuốc ức chế calcineurin bôi.",
+    "Tổn thương quanh mắt hoặc triệu chứng mắt: khám nhãn khoa sớm để loại trừ viêm giác mạc do herpes."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả (b1x, kết thúc xấu, viêm giác mạc ngày 2) là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Liều aciclovir tĩnh mạch theo cân nặng chưa ghi: quyết định có thêm hay không.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Ca mẫu chứng minh khung, biên soạn lại từ ca 3."
+      }
+    ]
+  }
+}
