@@ -2,13 +2,16 @@
 import { Download, TriangleAlert } from 'lucide-react';
 
 export const DESKTOP_DOWNLOAD_URL =
+  'https://phuclam142-dev.github.io/drphuclam-assets/downloads/DichSachPDF-Windows.zip';
+export const DESKTOP_DOWNLOAD_URL_OTHER =
   'https://phuclam142-dev.github.io/drphuclam-assets/downloads/DichSachPDF-may-tinh.zip';
 
 /** Đang chạy bản trên máy tính (localhost) thì không cần cảnh báo */
 export const isDesktopBuild = () => ['localhost', '127.0.0.1'].includes(window.location.hostname);
 
-export function DesktopDownloadButton({ label = 'Tải bản cho máy tính (Windows / macOS)' }: { label?: string }) {
+export function DesktopDownloadButton({ label = 'Tải bản Windows — không cần cài đặt (46 MB)' }: { label?: string }) {
   return (
+    <span className="inline-flex flex-wrap items-center gap-2">
     <a
       href={DESKTOP_DOWNLOAD_URL}
       className="inline-flex items-center gap-1.5 rounded-lg bg-[#0D5C5C] dark:bg-[#2FA3A3] px-3 py-1.5 text-xs font-semibold text-white hover:opacity-90"
@@ -17,6 +20,10 @@ export function DesktopDownloadButton({ label = 'Tải bản cho máy tính (Win
       <Download className="w-3.5 h-3.5" />
       {label}
     </a>
+    <a href={DESKTOP_DOWNLOAD_URL_OTHER} className="text-xs underline underline-offset-2" download>
+      macOS / Linux (cần Node.js)
+    </a>
+    </span>
   );
 }
 
@@ -34,8 +41,8 @@ export function WebLimitNotice() {
           <strong className="font-semibold">Bản web có giới hạn:</strong> trang này chạy trên máy chủ miễn phí (bộ nhớ
           512 MB) và Google Dịch thường chặn các máy chủ dùng chung, nên sách dày (300+ trang, nhiều hình) có thể dịch
           chậm hoặc dừng giữa chừng; thư viện sách cũng có thể bị xóa khi máy chủ khởi động lại. Mong bạn thông cảm.
-          Nếu không dịch được, hãy tải <strong>bản chạy trên máy tính</strong> — miễn phí, dùng mạng và sức mạnh của
-          máy bạn nên dịch được sách dày và sách được lưu lại.
+          Nếu không dịch được, hãy tải <strong>bản chạy trên máy tính</strong> — miễn phí, giải nén rồi bấm đúp
+          DichSachPDF.exe là dùng được, không cần cài thêm gì; dịch được sách dày và sách được lưu lại trên máy.
         </p>
         <DesktopDownloadButton />
       </div>

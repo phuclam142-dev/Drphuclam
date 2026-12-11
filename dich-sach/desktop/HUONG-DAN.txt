@@ -7,16 +7,16 @@ Vì sao nên dùng bản này?
   Sách dày (300–500 trang, nhiều hình) có thể dịch chậm hoặc dừng giữa chừng.
 - Bản máy tính dùng sức mạnh và mạng của chính máy bạn: dịch được sách dày, sách lưu lại trên máy.
 
-Cài đặt (chỉ làm 1 lần)
-1. Cài Node.js bản LTS (22 trở lên), miễn phí: https://nodejs.org/
-2. Giải nén file zip này ra một thư mục (ví dụ Tài liệu\DichSach).
+Windows — không cần cài gì
+1. Tải "DichSachPDF-Windows.zip", bấm chuột phải > Extract All (Giải nén tất cả) ra một thư mục,
+   ví dụ Tài liệu\DichSachPDF. KHÔNG chạy trực tiếp bên trong file zip.
+2. Mở thư mục vừa giải nén, bấm đúp "DichSachPDF.exe".
+   Lần đầu Windows có thể hiện "Windows protected your PC": bấm "More info" > "Run anyway".
+3. Trình duyệt tự mở trang http://localhost:3311/ — dùng giống hệt bản web.
+4. Giữ cửa sổ đen mở trong lúc dịch. Đóng cửa sổ là tắt chương trình.
 
-Sử dụng
-- Windows: bấm đúp "Chay-Dich-Sach.bat".
-- macOS: bấm chuột phải "chay-dich-sach.command" > Open (lần đầu). Nếu báo không có quyền:
-  mở Terminal, gõ  chmod +x  rồi kéo file vào, Enter.
-- Trình duyệt sẽ tự mở trang http://localhost:3311/ — dùng giống hệt bản web.
-- Giữ cửa sổ đen mở trong lúc dịch. Đóng cửa sổ là tắt chương trình.
+macOS / Linux (bản nhỏ "DichSachPDF-may-tinh.zip")
+- Cài Node.js bản LTS (22 trở lên): https://nodejs.org/ rồi giải nén và chạy "chay-dich-sach.command".
 
 Dữ liệu
 - Sách đã dịch, bộ nhớ đệm và thuật ngữ bạn sửa được lưu trong thư mục app\data (không bị mất như bản web).

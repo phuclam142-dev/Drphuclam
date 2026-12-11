@@ -708,8 +708,36 @@ async function startServer() {
     });
   }
 
-  app.listen(PORT, HOST, () => {
+  // Bản chạy trên máy tính: tự mở trình duyệt khi sẵn sàng; nếu đã có một cửa sổ đang chạy thì chỉ mở lại trang
+  const isDesktop = process.env.DICHSACH_DESKTOP === '1';
+  const openBrowser = (url: string) => {
+    if (!isDesktop) return;
+    const cmd =
+      process.platform === 'win32'
+        ? `start "" "${url}"`
+        : process.platform === 'darwin'
+          ? `open "${url}"`
+          : `xdg-open "${url}"`;
+    import('node:child_process').then(({ exec }) => exec(cmd)).catch(() => {});
+  };
+  const server = app.listen(PORT, HOST, () => {
     console.log(`[DichSachPDF] Server ready at http://${HOST}:${PORT}`);
+    if (isDesktop) {
+      console.log('');
+      console.log(`  Đã sẵn sàng: http://localhost:${PORT}/  (trình duyệt sẽ tự mở)`);
+      console.log('  Giữ cửa sổ này mở trong lúc dịch. Đóng cửa sổ = tắt chương trình.');
+      openBrowser(`http://localhost:${PORT}/`);
+    }
+  });
+  server.on('error', (err: NodeJS.ErrnoException) => {
+    if (err.code === 'EADDRINUSE' && isDesktop) {
+      console.log(`Chương trình đã chạy sẵn — mở lại http://localhost:${PORT}/`);
+      openBrowser(`http://localhost:${PORT}/`);
+      setTimeout(() => process.exit(0), 1500);
+      return;
+    }
+    console.error('[DichSachPDF] Không mở được cổng:', err.message);
+    process.exit(1);
   });
 }
 
