@@ -5,9 +5,11 @@ const { createRateLimiter } = require('../middleware/security');
 const router = express.Router();
 const limiter = createRateLimiter({ windowMs: 10 * 60 * 1000, max: 30, message: 'Quá nhiều yêu cầu, thử lại sau ít phút.' });
 const MODEL_RE = /^[a-z0-9.\-]+$/i;
+// Một model duy nhất, thông minh nhất (Pro). Đổi bằng biến GEMINI_MODEL trên Render nếu cần.
+const DEFAULT_MODEL = 'gemini-pro-latest';
 
 router.get('/status', (req, res) => {
-  res.json({ server: Boolean(process.env.GEMINI_API_KEY), model: process.env.GEMINI_MODEL || 'gemini-flash-latest' });
+  res.json({ server: Boolean(process.env.GEMINI_API_KEY), model: process.env.GEMINI_MODEL || DEFAULT_MODEL });
 });
 
 router.post('/gemini', limiter, express.json({ limit: '8mb' }), async (req, res) => {
@@ -25,24 +27,21 @@ router.post('/gemini', limiter, express.json({ limit: '8mb' }), async (req, res)
       clean.push({ inline_data: { mime_type: p.inline_data.mime_type, data: p.inline_data.data } });
     else return res.status(400).json({ error: { message: 'Dữ liệu không hợp lệ' } });
   }
-  const model = process.env.GEMINI_MODEL || 'gemini-flash-latest';
+  const model = process.env.GEMINI_MODEL || DEFAULT_MODEL;
   if (!MODEL_RE.test(model)) return res.status(500).json({ error: { message: 'GEMINI_MODEL không hợp lệ' } });
   const body = { contents: [{ role: 'user', parts: clean }] };
   if (schema && typeof schema === 'object') body.generationConfig = { responseMimeType: 'application/json', responseSchema: schema };
 
   try {
-    // Model chính quá tải (503/429) thì thử lại, rồi chuyển sang model dự phòng
-    const fallbacks = (process.env.GEMINI_FALLBACK_MODELS || 'gemini-flash-lite-latest,gemini-2.5-flash')
-      .split(',').map(x => x.trim()).filter(x => MODEL_RE.test(x));
-    const models = [model, model, ...fallbacks];
+    // Chỉ dùng 1 model; quá tải (503/429) thì thử lại chính model đó vài lần
     let r;
-    for (let i = 0; i < models.length; i++) {
-      r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${models[i]}:generateContent`, {
+    for (let i = 0; i < 3; i++) {
+      r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
         method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify(body),
-        signal: AbortSignal.timeout(90000)
+        signal: AbortSignal.timeout(110000)
       });
-      if (r.ok || ![503, 429, 404].includes(r.status) || (r.status === 404 && i < 2)) break;
-      if (i === 0) await new Promise(ok => setTimeout(ok, 2000));
+      if (r.ok || ![503, 429].includes(r.status)) break;
+      await new Promise(ok => setTimeout(ok, 2500 * (i + 1)));
     }
     const j = await r.json().catch(() => ({}));
     res.status(r.status).json(j);

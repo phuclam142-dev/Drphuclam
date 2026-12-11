@@ -111,7 +111,7 @@ footer{font-size:12px;color:var(--mute);text-align:center;padding:20px}
     <p class="muted">Không bắt buộc nếu máy chủ đã cài khóa. Khóa riêng (nếu nhập) được ưu tiên dùng. Lấy khóa miễn phí tại aistudio.google.com → Get API key. Khóa chỉ lưu trong trình duyệt của máy này, không gửi về máy chủ web.</p>
     <input id="key" type="password" placeholder="AIza...">
     <h3>Model</h3>
-    <input id="model" placeholder="gemini-flash-latest">
+    <input id="model" placeholder="gemini-pro-latest">
     <div class="row" style="margin-top:10px"><button class="btn" id="saveKey">Lưu</button><button class="btn sec" id="testKey">Thử kết nối</button><button class="btn sec" id="delKey">Xóa khóa</button><span id="keyMsg" class="muted"></span></div>
     <div class="warn" style="margin-top:10px">Lưu ý dữ liệu: ở gói miễn phí, Google có thể dùng nội dung gửi lên (kể cả ảnh toa) để cải tiến sản phẩm. Nên che tên bệnh nhân trước khi chụp, hoặc bật thanh toán (gói trả phí) để dữ liệu không bị dùng. Kiểm tra lại điều khoản Gemini API về việc dùng trong y tế.</div>
   </div>
@@ -292,11 +292,11 @@ async function runCheck(list, box){
 $("#ttCopy").onclick = async () => { const t = expand(ttList).map(x=>x.name).join("\n"); try{ await navigator.clipboard.writeText(t); $("#ttCopy").textContent="Đã sao chép ✓"; }catch(e){ prompt("Sao chép danh sách:", t); } };
 
 // ---------- CÀI ĐẶT ----------
-$("#key").value = store.get("gemKey")||""; $("#model").value = store.get("gemModel")||"gemini-flash-latest";
+$("#key").value = store.get("gemKey")||""; $("#model").value = (store.get("gemModel")&&store.get("gemModel")!=="gemini-flash-latest"?store.get("gemModel"):"gemini-pro-latest");
 const getKey = () => store.get("gemKey")||"";
-const getModel = () => store.get("gemModel")||"gemini-flash-latest";
+const getModel = () => (store.get("gemModel")&&store.get("gemModel")!=="gemini-flash-latest"?store.get("gemModel"):"gemini-pro-latest");
 function refreshKeyWarn(){ $("#noKey").classList.toggle("hide", hasAI()); $("#btnRead").disabled = !hasAI() || !imgData; }
-$("#saveKey").onclick = () => { store.set("gemKey",$("#key").value.trim()); store.set("gemModel",$("#model").value.trim()||"gemini-flash-latest"); $("#keyMsg").textContent="Đã lưu."; refreshKeyWarn(); };
+$("#saveKey").onclick = () => { store.set("gemKey",$("#key").value.trim()); store.set("gemModel",$("#model").value.trim()||"gemini-pro-latest"); $("#keyMsg").textContent="Đã lưu."; refreshKeyWarn(); };
 $("#delKey").onclick = () => { store.del("gemKey"); $("#key").value=""; $("#keyMsg").textContent="Đã xóa."; refreshKeyWarn(); };
 $("#testKey").onclick = async () => { $("#keyMsg").textContent="Đang thử..."; try{ const t = await gemini([{text:"Trả lời đúng một từ: OK"}]); $("#keyMsg").textContent="Kết nối được ✓ ("+t.slice(0,20)+")"; }catch(e){ $("#keyMsg").textContent="Lỗi: "+e.message; } };
 
@@ -394,14 +394,13 @@ $("#btnEval").onclick = async () => {
   try{
     const ctx = { chan_doan:$("#dx").value, tuoi:$("#age").value, can_nang_kg:$("#wt").value, thai_ky:$("#preg").selectedOptions[0].text, gan_than:$("#organ").value, toa:rows,
       ket_qua_du_lieu_co_dinh: local.inter.map(x=>`${x.a.name} + ${x.b.name}: ${LV[x.level]}`) };
-    const prompt = "Bạn là dược sĩ lâm sàng hỗ trợ bác sĩ. Đánh giá toa thuốc sau (JSON). Kiểm tra: tương tác thuốc–thuốc, chống chỉ định theo chẩn đoán/tuổi/thai kỳ/gan thận, liều từng thuốc (theo tuổi, cân nặng), đường dùng, trùng nhóm, thời gian dùng, thuốc có hợp chẩn đoán không. Chỉ nêu vấn đề có cơ sở; với mỗi vấn đề ghi nguồn tham chiếu (nhãn thuốc FDA/EMA, Dược thư Quốc gia Việt Nam, hướng dẫn chuyên môn). Không bịa nguồn; nếu không chắc thì ghi 'cần kiểm chứng'. Nếu kết quả dữ liệu cố định khác nhận định của bạn, nói rõ. Trả lời tiếng Việt.\n\n" + JSON.stringify(ctx);
+    const prompt = "Bạn là dược sĩ lâm sàng hỗ trợ bác sĩ. Đánh giá toa thuốc sau (JSON). Kiểm tra: tương tác thuốc–thuốc, chống chỉ định theo chẩn đoán/tuổi/thai kỳ/gan thận, liều từng thuốc (theo tuổi, cân nặng), đường dùng, trùng nhóm, thời gian dùng, thuốc có hợp chẩn đoán không. Chỉ nêu tối đa 5 vấn đề quan trọng nhất, có cơ sở, không lặp lại các tương tác đã có trong ket_qua_du_lieu_co_dinh (trừ khi bạn không đồng ý); phần summary tối đa 2 câu; với mỗi vấn đề ghi nguồn tham chiếu (nhãn thuốc FDA/EMA, Dược thư Quốc gia Việt Nam, hướng dẫn chuyên môn). Không bịa nguồn; nếu không chắc thì ghi 'cần kiểm chứng'. Nếu kết quả dữ liệu cố định khác nhận định của bạn, nói rõ. Trả lời tiếng Việt.\n\n" + JSON.stringify(ctx);
     const r = parseJSON(await gemini([{text:prompt}], EVAL_SCHEMA));
     let a = `<div class="card"><h2>Lớp 2 — Nhận định của AI (Gemini)</h2><div class="warn">AI có thể sai. Đối chiếu với lớp 1 và nguồn chính thống trước khi quyết định.</div><p>${esc(r.summary)}</p>`;
-    (r.issues||[]).sort((x,y)=>y.severity-x.severity).forEach(i => {
+    (r.issues||[]).sort((x,y)=>y.severity-x.severity).slice(0,5).forEach(i => {
       const l = Math.min(4,Math.max(1,i.severity|0));
       a += `<div class="res l${l}"><span class="tag t${l}">${LV[l]}</span><b>${esc(i.type)}</b> — ${esc(i.drugs)}<div>${esc(i.detail)}</div>${i.recommendation?`<div><b>Đề xuất:</b> ${esc(i.recommendation)}</div>`:""}${i.reference?`<div class="src">Nguồn AI nêu: ${esc(i.reference)}</div>`:""}</div>`;
     });
-    if(r.per_drug?.length) a += `<h3>Liều từng thuốc</h3><table><tr><th>Thuốc</th><th>Liều</th><th>Ghi chú</th></tr>${r.per_drug.map(p=>`<tr><td>${esc(p.drug)}</td><td>${esc(p.dose_ok)}</td><td>${esc(p.note)}</td></tr>`).join("")}</table>`;
     a += `<p class="src">Model: ${esc(getModel())} · ${new Date().toLocaleString("vi-VN")}</p><button class="btn sec" onclick="window.print()">In / lưu PDF</button></div>`;
     $("#evalOut").innerHTML += a; $("#evalMsg").textContent = "";
   }catch(e){ $("#evalMsg").textContent = "Lỗi AI: "+e.message; }
