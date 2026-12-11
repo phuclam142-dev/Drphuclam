@@ -1,0 +1,30 @@
+// Kiểm tra data/app-thu-vi.json hợp lệ và hàm loadApps chuyển link Drive đúng.
+const assert = require('assert');
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const { loadApps, DATA_FILE } = require('../services/appThuVi');
+
+const raw = JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'));
+assert(Array.isArray(raw), 'data/app-thu-vi.json phải là một mảng [ ... ]');
+raw.forEach((a, i) => {
+  assert(a && String(a.ten || '').trim(), `App thứ ${i + 1} thiếu ô "ten"`);
+  if (a.link_drive) assert(/^https?:\/\//.test(a.link_drive), `App "${a.ten}": link_drive phải bắt đầu bằng https://`);
+});
+
+const tmp = path.join(os.tmpdir(), 'app-thu-vi-test.json');
+fs.writeFileSync(tmp, JSON.stringify([
+  { ten: 'A', link_drive: 'https://drive.google.com/file/d/abcdefghijklmnopqrstuvwxyz12/view?usp=sharing' },
+  { ten: 'B', link_drive: 'https://drive.google.com/drive/folders/abcdefghijklmnop' },
+  { ten: 'C', link_drive: 'javascript:alert(1)', anh: 'javascript:x' },
+  { mo_ta: 'thiếu tên' }
+]));
+const apps = loadApps(tmp);
+assert.strictEqual(apps.length, 3);
+assert.strictEqual(apps[0].downloadUrl, 'https://drive.google.com/uc?export=download&id=abcdefghijklmnopqrstuvwxyz12');
+assert.strictEqual(apps[0].viewUrl, 'https://drive.google.com/file/d/abcdefghijklmnopqrstuvwxyz12/view');
+assert.strictEqual(apps[1].downloadUrl, 'https://drive.google.com/drive/folders/abcdefghijklmnop');
+assert.strictEqual(apps[2].downloadUrl, '');
+assert.strictEqual(apps[2].anh, '');
+fs.unlinkSync(tmp);
+console.log(`✓ app-thu-vi: ${raw.length} app trong data/app-thu-vi.json hợp lệ`);

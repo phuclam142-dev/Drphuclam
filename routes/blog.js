@@ -6,6 +6,7 @@ const db = getDb();
 const { isSafeResourceUrl } = require('../middleware/security');
 const { extractDriveInfo } = require('../services/googleDrive');
 const { renderArticleMarkdown } = require('../services/markdownRenderer');
+const { loadApps } = require('../services/appThuVi');
 const router = express.Router();
 
 const DERM_STUDY_BOOKS = [
@@ -470,6 +471,7 @@ router.get('/sitemap.xml', asyncHandler(async (req, res) => {
     { loc: `${baseUrl}/gioi-thieu`, priority: '0.8' },
     { loc: `${baseUrl}/hoi-dap`, priority: '0.8' },
     { loc: `${baseUrl}/documents`, priority: '0.8' },
+    { loc: `${baseUrl}/app-thu-vi`, priority: '0.7' },
     { loc: `${baseUrl}/tu-hoc-noi-khoa`, priority: '0.8' },
     ...INTERNAL_MED_MODULES.map(m => ({ loc: `${baseUrl}/tu-hoc-noi-khoa/${m.slug}`, priority: '0.8' })),
     { loc: `${baseUrl}/tu-hoc-tham-my-noi-khoa`, priority: '0.8' },
@@ -679,6 +681,14 @@ router.get('/hoi-dap', asyncHandler(async (req, res) => {
     error: req.query.error || null
   });
 }));
+
+// Các app thú vị (Công cụ bổ trợ): dữ liệu ở data/app-thu-vi.json
+router.get('/app-thu-vi', (req, res) => {
+  res.render('blog/app-thu-vi', {
+    title: 'Các app thú vị',
+    apps: loadApps()
+  });
+});
 
 // Documents & Sharing page
 router.get('/documents', asyncHandler(async (req, res) => {

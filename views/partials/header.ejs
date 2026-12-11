@@ -98,7 +98,7 @@
           const catList = (typeof categories !== 'undefined') ? categories : [];
           const mediaActive = currentPath.startsWith('/category/') && currentPath !== '/category/guideline-da-lieu' || currentPath.startsWith('/post/');
           const studyActive = inPath('/tu-hoc-noi-khoa') || currentPath === '/acls-trainer' || inPath('/tu-hoc') || inPath('/tu-hoc-tham-my-noi-khoa');
-          const toolsActive = inPath('/toa-thuoc') || inPath('/dich-sach') || inPath('/documents') || currentPath === '/category/guideline-da-lieu' || currentPath === '/hoi-dap';
+          const toolsActive = inPath('/app-thu-vi') || inPath('/toa-thuoc') || inPath('/dich-sach') || inPath('/documents') || currentPath === '/category/guideline-da-lieu' || currentPath === '/hoi-dap';
         %>
         <li class="has-dropdown">
           <a href="/" class="<%= mediaActive ? 'active' : '' %>">Bài viết truyền thông ▾</a>
@@ -121,7 +121,8 @@
           <ul class="nav-dropdown">
             <li><a href="/documents" class="<%= inPath('/documents') ? 'active' : '' %>">Tài liệu</a></li>
             <li><a href="/category/guideline-da-lieu" class="<%= currentPath === '/category/guideline-da-lieu' ? 'active' : '' %>">Guideline Da liễu</a></li>
-            <li><a href="/toa-thuoc/" title="Đánh giá toa thuốc và tra tương tác thuốc">Toa thuốc</a></li>            <li><a href="/dich-sach/" title="Dịch sách PDF y khoa Anh – Việt, giữ nguyên bố cục">Dịch sách</a></li>            <li><a href="/hoi-dap" class="<%= currentPath === '/hoi-dap' ? 'active' : '' %>">Hỏi đáp</a></li>
+            <li><a href="/toa-thuoc/" title="Đánh giá toa thuốc và tra tương tác thuốc">Toa thuốc</a></li>            <li><a href="/dich-sach/" title="Dịch sách PDF y khoa Anh – Việt, giữ nguyên bố cục">Dịch sách</a></li>            <li><a href="/app-thu-vi" class="<%= inPath('/app-thu-vi') ? 'active' : '' %>" title="Các app do BS Lâm tự làm, tải về từ Google Drive">Các app thú vị</a></li>
+            <li><a href="/hoi-dap" class="<%= currentPath === '/hoi-dap' ? 'active' : '' %>">Hỏi đáp</a></li>
           </ul>
         </li>
         <li><a href="/gioi-thieu" class="<%= currentPath === '/gioi-thieu' ? 'active' : '' %>">Giới thiệu</a></li>

@@ -1,0 +1,63 @@
+<%- include('../partials/header') %>
+
+<div class="wrapper-page portal-main inner-page-main">
+  <div class="portal-grid">
+    <%- include('../partials/sidebar') %>
+
+    <main class="portal-content">
+      <div class="page-title" style="margin-bottom: 12px;">
+        <span><a href="/">Trang chủ</a> &rarr; Công cụ bổ trợ &rarr; Các app thú vị</span>
+      </div>
+
+      <div id="content-wrapper-box">
+        <h1 id="default-header">Các app thú vị</h1>
+        <p style="color: var(--text-light); font-size: 13px; margin-bottom: 14px;">
+          Các ứng dụng nhỏ do BS. Ngô Văn Phúc Lâm tự làm, chia sẻ miễn phí. Bấm “Tải về” để tải từ Google Drive.
+        </p>
+
+        <% if (apps.length > 0) { %>
+          <div class="app-grid">
+            <% apps.forEach(app => { %>
+              <div class="app-card<%= app.mau ? ' app-card-mau' : '' %>">
+                <div class="app-thumb">
+                  <% if (app.anh) { %>
+                    <img src="<%= app.anh %>" alt="<%= app.ten %>" loading="lazy" referrerpolicy="no-referrer">
+                  <% } else { %>
+                    <span><%= app.ten.charAt(0).toUpperCase() %></span>
+                  <% } %>
+                </div>
+                <div class="app-info">
+                  <h4>
+                    <%= app.ten %>
+                    <% if (app.mau) { %><span class="app-badge-mau">MẪU</span><% } %>
+                  </h4>
+                  <% if (app.moTa) { %><p><%= app.moTa %></p><% } %>
+                  <div class="doc-meta">
+                    <% if (app.nenTang) { %><span><%= app.nenTang %></span><% } %>
+                    <% if (app.phienBan) { %><span>Phiên bản <%= app.phienBan %></span><% } %>
+                  </div>
+                  <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">
+                    <% if (app.downloadUrl) { %>
+                      <a href="<%= app.downloadUrl %>" target="_blank" rel="noopener" class="btn btn-sm btn-primary">⬇ Tải về</a>
+                      <% if (app.viewUrl) { %>
+                        <a href="<%= app.viewUrl %>" target="_blank" rel="noopener" class="btn btn-sm btn-success">Xem trên Drive</a>
+                      <% } %>
+                    <% } else { %>
+                      <span class="btn btn-sm" style="opacity:.55;cursor:not-allowed;">Chưa có link tải</span>
+                    <% } %>
+                  </div>
+                </div>
+              </div>
+            <% }) %>
+          </div>
+        <% } else { %>
+          <div style="text-align:center; padding: 2.5rem; color: var(--text-muted);">
+            <p>Chưa có app nào được chia sẻ.</p>
+          </div>
+        <% } %>
+      </div>
+    </main>
+  </div>
+</div>
+
+<%- include('../partials/footer') %>
