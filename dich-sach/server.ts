@@ -73,19 +73,29 @@ function buildContentDisposition(filename: string, inline: boolean): string {
 }
 
 function seedDefaultGlossary() {
-  // Bộ thuật ngữ mặc định đi kèm mã nguồn: nạp lại mỗi khi CSDL trống (Render xoá ổ đĩa khi khởi động lại)
+  // Bộ thuật ngữ đi kèm mã nguồn: bộ của BS Lâm (glossary_en_vi_full.csv) + nguồn mở (glossary_external.csv).
+  // Nạp lại khi CSDL trống (Render xoá ổ đĩa khi khởi động lại) hoặc khi file thuật ngữ thay đổi.
   try {
-    const seedPath = path.resolve(process.cwd(), 'seed', 'glossary_en_vi_full.csv');
-    if (!fs.existsSync(seedPath)) return;
-    // Nạp khi chưa có, hoặc khi bản nạp cũ còn dòng chưa áp dụng (bản trước chỉ áp dụng dòng đã chốt)
-    const st = db
-      .prepare(
-        "SELECT COUNT(*) as c, SUM(CASE WHEN UPPER(curated) <> 'YES' THEN 1 ELSE 0 END) as notApplied FROM GlossaryTerms WHERE source = 'seed'"
-      )
-      .get() as { c: number; notApplied: number | null };
-    if (st.c > 0 && !st.notApplied) return;
-    const r = seedGlossaryFromCsv(fs.readFileSync(seedPath, 'utf8'));
-    console.log(`[DichSachPDF] Đã nạp ${r.seeded} thuật ngữ mặc định (áp dụng toàn bộ khi dịch).`);
+    const seedDir = path.resolve(process.cwd(), 'seed');
+    const files = [
+      { file: 'glossary_en_vi_full.csv', source: 'seed' },
+      { file: 'glossary_external.csv', source: 'external' },
+    ].filter((f) => fs.existsSync(path.join(seedDir, f.file)));
+    if (files.length === 0) return;
+    const version = files
+      .map((f) => {
+        const st = fs.statSync(path.join(seedDir, f.file));
+        return `${f.file}:${st.size}`;
+      })
+      .join('|');
+    const row = db.prepare("SELECT value FROM AppMeta WHERE key = 'seed_version'").get() as { value?: string } | undefined;
+    const seedCount = (db.prepare("SELECT COUNT(*) as c FROM GlossaryTerms WHERE source = 'seed'").get() as { c: number }).c;
+    if (row?.value === version && seedCount > 0) return;
+    for (const f of files) {
+      const r = seedGlossaryFromCsv(fs.readFileSync(path.join(seedDir, f.file), 'utf8'), f.source);
+      console.log(`[DichSachPDF] Đã nạp ${r.seeded} thuật ngữ từ ${f.file}.`);
+    }
+    db.prepare("INSERT INTO AppMeta (key, value) VALUES ('seed_version', ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value").run(version);
   } catch (err) {
     console.error('[DichSachPDF] Không nạp được bộ thuật ngữ mặc định:', err);
   }

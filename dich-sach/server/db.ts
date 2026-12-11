@@ -23,6 +23,11 @@ db.pragma('foreign_keys = ON');
 
 // Initialize schema
 db.exec(`
+  CREATE TABLE IF NOT EXISTS AppMeta (
+    key TEXT PRIMARY KEY,
+    value TEXT NOT NULL
+  );
+
   CREATE TABLE IF NOT EXISTS TranslationCache (
     hash TEXT PRIMARY KEY,
     source_text TEXT NOT NULL,

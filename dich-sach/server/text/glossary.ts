@@ -432,7 +432,15 @@ export function importGlossaryCsv(csvContent: string): {
  * Theo yêu cầu của BS Lâm: áp dụng TOÀN BỘ khi dịch (curated=YES cho mọi dòng).
  * Không ghi đè thuật ngữ người dùng đã tự thêm/sửa (source='manual').
  */
-export function seedGlossaryFromCsv(csvContent: string): { seeded: number; curated: number } {
+/**
+ * Nạp bộ thuật ngữ từ CSV vào CSDL.
+ * - source 'seed' (bộ của BS Lâm): ghi đè bản cũ, trừ thuật ngữ người dùng tự sửa (manual).
+ * - source khác (nguồn mở bên ngoài): chỉ thêm thuật ngữ CHƯA có, không ghi đè bộ của BS Lâm hay của người dùng.
+ */
+export function seedGlossaryFromCsv(
+  csvContent: string,
+  source = 'seed'
+): { seeded: number; curated: number } {
   const records = parseCsvRecords(csvContent);
   if (records.length < 2) return { seeded: 0, curated: 0 };
   const header = records[0].map((c) => c.replace(/^\uFEFF/, '').toLowerCase().trim());
@@ -440,17 +448,24 @@ export function seedGlossaryFromCsv(csvContent: string): { seeded: number; curat
   const viIdx = header.indexOf('vi') >= 0 ? header.indexOf('vi') : 1;
   const catIdx = header.indexOf('domain') >= 0 ? header.indexOf('domain') : header.indexOf('category');
 
-  const upsert = db.prepare(
-    `INSERT INTO GlossaryTerms (en, en_lower, vi, category, curated, source)
-     VALUES (?, ?, ?, ?, ?, 'seed')
-     ON CONFLICT(en_lower) DO UPDATE SET
-       en = excluded.en,
-       vi = excluded.vi,
-       category = excluded.category,
-       curated = excluded.curated,
-       source = 'seed'
-     WHERE GlossaryTerms.source <> 'manual'`
-  );
+  const upsert =
+    source === 'seed'
+      ? db.prepare(
+          `INSERT INTO GlossaryTerms (en, en_lower, vi, category, curated, source)
+           VALUES (?, ?, ?, ?, ?, 'seed')
+           ON CONFLICT(en_lower) DO UPDATE SET
+             en = excluded.en,
+             vi = excluded.vi,
+             category = excluded.category,
+             curated = excluded.curated,
+             source = 'seed'
+           WHERE GlossaryTerms.source <> 'manual'`
+        )
+      : db.prepare(
+          `INSERT INTO GlossaryTerms (en, en_lower, vi, category, curated, source)
+           VALUES (?, ?, ?, ?, ?, '${source.replace(/[^a-z0-9_-]/gi, '')}')
+           ON CONFLICT(en_lower) DO NOTHING`
+        );
 
   let seeded = 0;
   let curated = 0;
