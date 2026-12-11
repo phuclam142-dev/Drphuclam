@@ -499,6 +499,16 @@ async function initDb() {
     await upsert('seeded_samples', '1');
   }
 
+  // 2026-12: Trang chủ ưu tiên Da liễu, Thẩm mỹ nội khoa trước Nội khoa (chạy một lần)
+  const catOrderMigrated = await wrapper.prepare("SELECT value FROM settings WHERE key = 'cat_order_derm_first_v1'").get();
+  if (!catOrderMigrated) {
+    const order = [['da-lieu', 1], ['tham-my-noi-khoa', 2], ['noi-khoa', 3], ['tan-man-cuoc-song', 4]];
+    for (const [slug, so] of order) {
+      await wrapper.prepare('UPDATE categories SET sort_order = ? WHERE slug = ?').run(so, slug);
+    }
+    await upsert('cat_order_derm_first_v1', '1');
+  }
+
   const usUkMigrated = await wrapper.prepare("SELECT value FROM settings WHERE key = 'dr_lam_us_uk_v1'").get();
   if (!usUkMigrated) {
     const ensureSetting = async (key, value) => {
