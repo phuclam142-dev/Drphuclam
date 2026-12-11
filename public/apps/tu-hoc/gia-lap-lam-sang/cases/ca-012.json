@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-012",
+  "tieu_de": "Nam 25 tuổi mảng đỏ vảy dày ở hai đầu gối, móng rỗ",
+  "chuyen_de": "G2",
+  "do_kho": 1,
+  "thoi_gian_phut": 6,
+  "tu_khoa": [
+    "vảy nến",
+    "móng",
+    "viêm khớp vảy nến",
+    "Koebner"
+  ],
+  "chan_doan_cuoi": "Vảy nến thể mảng mạn tính kèm tổn thương móng, nghi viêm khớp vảy nến",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 12,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "25 tuổi",
+    "gioi": "nam",
+    "ly_do_kham": "Ban ở hai đầu gối nặng dần 3 năm"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "on-dinh",
+    "ghi_chu": "Đau khuỷu và gối gần đây.",
+    "chi_so": {
+      "Rượu": "35 đơn vị/tuần",
+      "Thuốc lá": "có hút"
+    }
+  },
+  "benh_su": "Nam 25 tuổi, ban ở hai đầu gối nặng dần 3 năm, đỡ về mùa hè. Trước đây hay có gàu; gần đây móng thay đổi, đã điều trị nấm móng không đỡ. Hút thuốc lá, uống khoảng 35 đơn vị rượu mỗi tuần. Gần đây đau khuỷu tay và đầu gối. Chị gái có ban tương tự ở hai khuỷu tay.",
+  "kham": "Hai đầu gối có mảng đỏ bờ rõ phủ vảy dày. Da đầu và ống tai ngoài có vảy mịn rải rác. Ba móng tay có rỗ móng và ly móng.",
+  "can_lam_sang": null,
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-012-1.jpg",
+      "mo_ta": "Mảng đỏ bờ rõ phủ vảy dày trắng bạc ở đầu gối.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    },
+    {
+      "id": "img2",
+      "file": "images/ca-012-2.jpg",
+      "mo_ta": "Móng rỗ, ly móng, tăng sừng dưới móng.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bạn khám da, da đầu, tai và móng.",
+      "hinh_anh": [
+        "img1",
+        "img2"
+      ],
+      "cau_hoi": "Chẩn đoán đầy đủ nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Vảy nến mảng mạn tính kèm tổn thương móng, nghi viêm khớp vảy nến",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Mảng bờ rõ vảy dày mặt duỗi, da đầu, móng rỗ, đau khớp, tiền sử gia đình.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Nấm da và nấm móng lan rộng, kháng với thuốc bôi đã dùng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Đã điều trị nấm móng không đỡ; mảng bờ rõ vảy dày ở mặt duỗi điển hình vảy nến.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Chàm mạn tính lichen hóa ở đầu gối",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Chàm thường ở mặt gấp, bờ không rõ; không giải thích rỗ móng.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Lichen phẳng kèm tổn thương móng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Lichen phẳng là sẩn tím phẳng, mặt gấp cổ tay; tổn thương móng khác (mỏng, chẻ dọc).",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Vảy nến mảng: mảng đỏ bờ rõ vảy bạc ở mặt duỗi, da đầu; móng rỗ, ly móng; 5–10% có viêm khớp vảy nến.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "tu-van",
+      "tinh_huong": "Bệnh nhân hỏi điều gì làm bệnh nặng thêm.",
+      "hinh_anh": [],
+      "cau_hoi": "Tư vấn yếu tố làm nặng phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Bỏ thuốc lá, giảm rượu; tránh chẹn beta, sang chấn da (Koebner); điều trị nhiễm liên cầu",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Đều là yếu tố khởi phát hoặc làm nặng vảy nến.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Kiêng hải sản và thịt bò là đủ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không phải yếu tố làm nặng được nêu trong nguồn.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Tránh ánh nắng hoàn toàn",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bệnh đỡ về mùa hè; ánh sáng còn là một phương pháp điều trị.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Uống rượu điều độ giúp giảm căng thẳng nên tốt cho bệnh",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Rượu làm nặng vảy nến; bệnh nhân đang uống 35 đơn vị/tuần.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Yếu tố làm nặng vảy nến: thuốc lá, rượu, căng thẳng, nhiễm liên cầu, sang chấn (Koebner), thuốc chẹn beta, NSAID.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "xu-tri",
+      "tinh_huong": "Bệnh nhân đau khớp ngày càng nhiều, cứng khớp buổi sáng.",
+      "hinh_anh": [],
+      "cau_hoi": "Kế hoạch điều trị phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Đánh giá và hội chẩn cơ xương khớp; cân nhắc thuốc toàn thân như methotrexate hoặc sinh học",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Viêm khớp vảy nến là chỉ định điều trị toàn thân.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Khớp đỡ đau, mảng da mỏng dần."
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chỉ bôi corticoid và vitamin D tại chỗ, bỏ qua đau khớp",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Thuốc bôi đủ cho da nhẹ nhưng không điều trị viêm khớp.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Khớp sưng đau tăng."
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Methotrexate nhưng vẫn uống rượu như cũ, không theo dõi gan",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Rượu nhiều cùng methotrexate làm tăng nguy cơ độc gan; cần giảm rượu và theo dõi.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Men gan tăng cao, phải ngưng thuốc."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Tiếp tục điều trị nấm móng thêm 6 tháng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Chẩn đoán đã là vảy nến móng.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Điều trị vảy nến: thuốc bôi (vitamin D, corticoid…), quang trị liệu, thuốc toàn thân (methotrexate, ciclosporin, acitretin, sinh học) khi nặng hoặc có viêm khớp.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 4,
+      "mo_ta": "Da và khớp được kiểm soát; bệnh nhân giảm rượu, bỏ thuốc lá.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Da đỡ nhưng khớp chưa được điều trị đúng mức.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Biến chứng do điều trị toàn thân không an toàn. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Mảng đỏ bờ rõ vảy dày mặt duỗi, móng rỗ: vảy nến.",
+    "Hỏi đau khớp: 5–10% có viêm khớp vảy nến.",
+    "Tư vấn bỏ thuốc lá, giảm rượu, tránh chẹn beta, sang chấn."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Chi tiết \"methotrexate và rượu gây độc gan\" là kiến thức chung, nguồn chỉ liệt kê methotrexate: xác nhận giữ nhánh này.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 12."
+      }
+    ]
+  }
+}

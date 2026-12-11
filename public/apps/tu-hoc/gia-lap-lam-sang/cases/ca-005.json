@@ -1,0 +1,272 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-005",
+  "tieu_de": "Nam 27 tuổi nổi mụn nước ngứa rát hai bàn tay",
+  "chuyen_de": "G1",
+  "do_kho": 2,
+  "thoi_gian_phut": 6,
+  "tu_khoa": [
+    "tổ đỉa",
+    "phản ứng id",
+    "nấm bàn chân",
+    "Trichophyton"
+  ],
+  "chan_doan_cuoi": "Chàm tổ đỉa ở bàn tay do phản ứng id với nấm bàn chân",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 5,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "27 tuổi",
+    "gioi": "nam",
+    "ly_do_kham": "Mụn nước ngứa rát hai bàn tay 3 ngày"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nang-len",
+    "ghi_chu": "Ngứa rát dữ dội, khó cầm chuột máy tính.",
+    "chi_so": {
+      "Thời gian": "3 ngày",
+      "Vị trí": "hai bàn tay, nhẹ hơn ở bàn chân"
+    }
+  },
+  "benh_su": "Nam 27 tuổi, thiết kế đồ họa, hay đạp xe và đá bóng. Ba ngày nay hai bàn tay ngứa rát dữ dội, nổi bọng nước; hai bàn chân có tổn thương tương tự nhưng nhẹ hơn. Lúc nhỏ bị hen, thỉnh thoảng sốt cỏ khô. Không dùng thuốc, không tiếp xúc hóa chất hay dị nguyên rõ.",
+  "kham": "Lòng hai bàn tay có nhiều mụn nước, hợp lại thành bọng căng, lan vào kẽ ngón và lên mu ngón, mu tay. Kẽ ngón chân 4–5 bên trái đỏ, trợt ẩm, nứt, bong da; mu bàn chân có mụn nước mủ hai bên không đối xứng, bên trái nặng hơn.",
+  "can_lam_sang": null,
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-005-1.jpg",
+      "mo_ta": "Mụn nước hợp lại thành bọng căng ở lòng bàn tay, lan vào kẽ ngón.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bạn đã khám cả bàn tay và bàn chân.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Giả thuyết nào giải thích toàn bộ bệnh cảnh?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Tổ đỉa bàn tay là phản ứng id với nấm bàn chân",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Tổ đỉa ở tay kèm nấm kẽ chân dạng viêm gợi ý phản ứng id.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Viêm da tiếp xúc kích ứng do công việc",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không có tiếp xúc hóa chất; và không giải thích tổn thương kẽ chân.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Nấm ở cả bàn tay và bàn chân cùng lúc",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Có thể nghĩ tới, nhưng mụn nước đối xứng ở tay giống tổ đỉa hơn; cần soi cấy để phân biệt.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Bệnh bọng nước tự miễn (pemphigoid)",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Pemphigoid hiếm ở người trẻ, thường lan rộng hơn và không kèm nấm kẽ chân.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Tổ đỉa: mụn nước sâu, ngứa rát ở lòng bàn tay, kẽ ngón. Luôn khám kẽ chân để tìm ổ nấm gây phản ứng id.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Bạn muốn xác nhận nấm và biết bàn tay có nấm hay không.",
+      "hinh_anh": [],
+      "cau_hoi": "Bạn làm gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Cạo vảy da kẽ chân và bàn tay để soi tươi, nuôi cấy nấm",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Kết quả: bàn chân mọc Trichophyton mentagrophytes; bàn tay âm tính.",
+          "tac_dong": {
+            "ghi_chu": "Chân: T. mentagrophytes (+). Tay: âm tính."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Test áp tìm dị nguyên tiếp xúc",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Có thể làm về sau nếu tái phát, nhưng không xác nhận nấm.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Sinh thiết bọng nước làm miễn dịch huỳnh quang",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không cần thiết khi bệnh cảnh gợi ý tổ đỉa và nấm.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Điều trị thử rồi tính, không cần xét nghiệm",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Thiếu bằng chứng nấm sẽ khó chọn thuốc toàn thân và theo dõi.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Soi, cấy vảy da xác nhận nấm da sợi ở chân; bàn tay âm tính củng cố chẩn đoán phản ứng id.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "xu-tri",
+      "tinh_huong": "Chân dương tính nấm, tay âm tính. Bệnh nhân rất khó chịu vì bọng nước ở tay.",
+      "hinh_anh": [],
+      "cau_hoi": "Kế hoạch điều trị phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Kháng nấm toàn thân cho nấm chân, giặt giày tất; corticoid bôi mạnh, ngâm thuốc tím loãng, chọc hút bọng lớn vô khuẩn",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Xử lý cả ổ nấm và viêm tại chỗ ở tay.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Sau 2 tuần tay khô, hết mụn nước mới."
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chỉ bôi corticoid rất mạnh cả bàn tay và bàn chân, không dùng kháng nấm",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Corticoid trên ổ nấm làm nấm lan rộng; tổ đỉa sẽ tái phát.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Nấm chân lan rộng, tay tái phát."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Chỉ dùng kem kháng nấm bôi lên hai bàn tay",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Tay không có nấm; ổ nấm chân dạng viêm cần điều trị toàn thân.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Kháng sinh uống vì nghĩ bọng nước bị nhiễm khuẩn",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không có bằng chứng nhiễm khuẩn; không xử lý nguyên nhân.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Điều trị phản ứng id: loại bỏ ổ nấm (itraconazole, terbinafine hoặc fluconazole; giặt giày, quần áo) và kiểm soát viêm ở tay (corticoid mạnh, ngâm thuốc tím loãng, chọc hút bọng lớn vô khuẩn).",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 4,
+      "mo_ta": "Hết nấm chân, tay khỏi; bệnh nhân biết giữ chân khô và giặt giày tất để phòng tái phát.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Tay đỡ một phần nhưng hay tái phát vì ổ nấm chưa được xử lý triệt để.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Nấm lan rộng và tổ đỉa bùng phát nặng. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nang-len"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Tổ đỉa ở tay: luôn khám kẽ chân tìm nấm.",
+    "Soi, cấy nấm cả chân và tay.",
+    "Điều trị cả ổ nấm (toàn thân) lẫn viêm ở tay (corticoid mạnh, ngâm thuốc tím loãng)."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Liều và thời gian thuốc kháng nấm toàn thân chưa ghi: quyết định có thêm hay không.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 5."
+      }
+    ]
+  }
+}

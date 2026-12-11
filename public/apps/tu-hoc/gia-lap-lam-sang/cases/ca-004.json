@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-004",
+  "tieu_de": "Nam 29 tuổi ban đỏ bong vảy ở mặt tái đi tái lại",
+  "chuyen_de": "G1",
+  "do_kho": 1,
+  "thoi_gian_phut": 5,
+  "tu_khoa": [
+    "viêm da tiết bã",
+    "Malassezia",
+    "mặt",
+    "da đầu"
+  ],
+  "chan_doan_cuoi": "Viêm da tiết bã",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 4,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "29 tuổi",
+    "gioi": "nam",
+    "ly_do_kham": "Ban ở mặt tái phát, ngứa 4 năm"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "on-dinh",
+    "ghi_chu": "Đang bùng phát, ảnh hưởng thẩm mỹ.",
+    "chi_so": {
+      "Thời gian bệnh": "4 năm",
+      "Yếu tố khởi phát": "căng thẳng thi cử, mùa đông"
+    }
+  },
+  "benh_su": "Nam 29 tuổi, ban ở mặt ngứa, tái đi tái lại 4 năm, nặng về mùa đông, đỡ về mùa hè. Đợt này bùng lên khi đang ôn thi căng thẳng. Anh tránh xà phòng vì rát mặt, gần đây đã bớt rượu bia. Không bệnh khác, không dùng thuốc.",
+  "kham": "Ngoài da mặt, cổ, giữa ngực và da đầu, khám toàn thân bình thường. Nếp mũi má lan ra hai má có mảng đỏ bờ không rõ, phủ vảy nhờn bám màu vàng nâu; lông mày, da đầu, gáy và giữa ngực có tổn thương tương tự.",
+  "can_lam_sang": null,
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-004-1.jpg",
+      "mo_ta": "Mảng đỏ bờ không rõ, vảy nhờn bám ở nếp mũi má lan ra má.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    },
+    {
+      "id": "img2",
+      "file": "images/ca-004-2.jpg",
+      "mo_ta": "Thể nhũ nhi: vảy nhờn bám da đầu (cứt trâu), hình minh họa thêm.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bạn khám xong vùng mặt, da đầu và ngực.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Chẩn đoán phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Viêm da tiết bã",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Mảng đỏ bờ không rõ, vảy nhờn vàng nâu ở các vùng nhiều tuyến bã, nặng khi lạnh và căng thẳng.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Trứng cá đỏ (rosacea)",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Rosacea có sẩn, mụn mủ, giãn mạch; không có vảy nhờn ở da đầu và giữa ngực.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Lupus ban đỏ dạng đĩa",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Lupus dạng đĩa có mảng bờ rõ, nút sừng nang lông, teo sẹo ở giữa.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Vảy nến vùng mặt",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Vảy nến có mảng bờ rõ, vảy khô trắng bạc, không phải vảy nhờn.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Viêm da tiết bã: mảng đỏ bờ không rõ, vảy nhờn vàng nâu, khu trú mặt, da đầu, giữa ngực; đỉnh mắc ở nam 25–40 tuổi.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "xu-tri",
+      "tinh_huong": "Anh muốn thuốc \"mạnh để hết nhanh\" vì sắp thi.",
+      "hinh_anh": [
+        "img1",
+        "img2"
+      ],
+      "cau_hoi": "Kế hoạch điều trị bạn chọn?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Dầu gội và kem kháng nấm ketoconazole, kèm thuốc ức chế calcineurin bôi",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Giảm nấm men Malassezia và kiểm soát viêm mà không lệ thuộc corticoid.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Sau 3 tuần da mặt sạch vảy, bớt đỏ."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Corticoid bôi mạnh lên mặt hằng ngày, dùng kéo dài để giữ",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Corticoid mạnh kéo dài trên mặt gây lệ thuộc, dội ngược và tác dụng phụ tại chỗ.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Đỡ nhanh rồi bùng lại nặng hơn khi ngưng thuốc."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Kháng sinh uống nhóm tetracycline vài tháng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Đây là điều trị của rosacea/trứng cá, không nhắm vào Malassezia.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Itraconazole uống đợt ngắn ngay từ đầu",
+          "muc": "chap-nhan",
+          "diem": 1,
+          "phan_hoi": "Có thể dùng cho thể nặng hoặc kháng trị; ca này nên bắt đầu bằng thuốc bôi.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Điều trị nhắm hai mục tiêu: giảm nấm men (ketoconazole, miconazole; itraconazole uống cho ca nặng) và dập viêm (thuốc ức chế calcineurin); hạn chế corticoid vì dội ngược.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "theo-doi",
+      "tinh_huong": "Một năm sau anh quay lại: bệnh nặng và lan rộng bất thường, không đáp ứng phác đồ cũ, kèm sụt cân.",
+      "hinh_anh": [],
+      "cau_hoi": "Bạn nghĩ tới điều gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Tìm bệnh nền liên quan thể nặng: tư vấn và xét nghiệm HIV",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Nguồn nêu viêm da tiết bã nặng, kháng trị liên quan nhiễm HIV và bệnh Parkinson.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chỉ đổi sang loại dầu gội khác và hẹn 6 tháng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bỏ lỡ dấu hiệu cảnh báo của thể nặng bất thường kèm sụt cân.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Cho corticoid uống liều cao để khống chế",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Không giải quyết nguyên nhân, có thể che lấp bệnh nền và gây hại nếu suy giảm miễn dịch.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich"
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Sinh thiết da rồi điều trị theo kết quả, chưa cần hỏi bệnh nền",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Sinh thiết có thể cần, nhưng không được bỏ qua tầm soát bệnh nền.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Viêm da tiết bã nặng hoặc kháng trị liên quan nhiễm HIV và bệnh Parkinson.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 4,
+      "mo_ta": "Bệnh được kiểm soát bằng thuốc kháng nấm và ức chế calcineurin; bệnh nhân biết cách duy trì và nhận dấu hiệu cần khám lại.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Bệnh tạm ổn nhưng tái phát nhiều do dùng corticoid hoặc chưa tìm bệnh nền.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Bệnh nền không được phát hiện và tình trạng nặng thêm. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Vảy nhờn vàng nâu, bờ không rõ ở vùng nhiều tuyến bã: viêm da tiết bã.",
+    "Điều trị: kháng nấm (ketoconazole) và ức chế calcineurin; tránh lệ thuộc corticoid.",
+    "Thể nặng, kháng trị: nghĩ tới HIV, Parkinson."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Bước 3 (tái khám sau 1 năm, sụt cân) là tình huống giả lập dựa trên ý \"thể kháng trị liên quan HIV, Parkinson\" của nguồn.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 4."
+      }
+    ]
+  }
+}

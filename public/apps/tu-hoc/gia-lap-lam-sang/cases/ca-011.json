@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-011",
+  "tieu_de": "Tài xế 51 tuổi sưng từng cơn và đau bụng, không nổi mề đay",
+  "chuyen_de": "G1",
+  "do_kho": 3,
+  "thoi_gian_phut": 8,
+  "tu_khoa": [
+    "phù mạch",
+    "C1-INH",
+    "bradykinin",
+    "u lympho"
+  ],
+  "chan_doan_cuoi": "Phù mạch mắc phải do thiếu chất ức chế C1-esterase, nghi do rối loạn tăng sinh lympho",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 11,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "51 tuổi",
+    "gioi": "nam",
+    "ly_do_kham": "Sưng từng cơn ở tay, chân, mặt, sinh dục 8 tuần, đau bụng từng cơn"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nang-len",
+    "ghi_chu": "Sưng quanh mắt trái, mệt, sụt cân.",
+    "chi_so": {
+      "Lần vào cấp cứu": "2 lần/3 tuần",
+      "Triệu chứng B": "sụt cân, đổ mồ hôi đêm"
+    }
+  },
+  "benh_su": "Nam 51 tuổi, tài xế xe tải, 8 tuần nay sưng từng cơn ở bàn tay, bàn chân, mặt, bộ phận sinh dục, kèm chướng và đau bụng từng cơn. Vào cấp cứu 2 lần trong 3 tuần: lần đầu sưng môi lưỡi, không khó thở, được cho kháng histamine và hydrocortisone tĩnh mạch; lần hai đau bụng dữ dội, nôn, theo dõi ngoại khoa 24 giờ rồi tự hết. Không có ban mề đay. Gần đây đổ mồ hôi đêm, sụt cân, mệt. Không dị ứng, không dùng thuốc (kể cả ức chế men chuyển, NSAID), gia đình không ai bị sưng.",
+  "kham": "Da bình thường ngoài sưng mô mềm quanh hốc mắt trái. Hạch nách hai bên và bẹn trái, mềm, không đau. Các phần khác bình thường.",
+  "can_lam_sang": {
+    "ghi_chu": "Xét nghiệm (khoảng tham chiếu theo tuổi/giới do người thẩm định bổ sung):",
+    "cot": [
+      "Xét nghiệm",
+      "Kết quả"
+    ],
+    "dong": [
+      [
+        "Hemoglobin / MCV",
+        "10,4 g/dL / 85 fL"
+      ],
+      [
+        "Bạch cầu / Tiểu cầu",
+        "5,6 / 132 × 10⁹/L"
+      ],
+      [
+        "Urê, điện giải, chức năng gan",
+        "Bình thường"
+      ],
+      [
+        "Bổ thể C3",
+        "53 mg/dL (giảm)"
+      ],
+      [
+        "Bổ thể C4",
+        "5 mg/dL (giảm)"
+      ]
+    ],
+    "hien_tu_buoc": "b2"
+  },
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-011-1.jpg",
+      "mo_ta": "Sưng mô mềm quanh hốc mắt trái, không có sẩn mề đay.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bạn ghi nhận sưng nhưng hoàn toàn không có mề đay.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Cơ chế bạn nghĩ tới nhiều nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Phù mạch qua trung gian bradykinin (thiếu C1-INH)",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Phù mạch đơn độc không mề đay, kèm đau bụng do phù thành ruột.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Phù mạch dị ứng qua histamine",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Phù mạch histamine thường kèm mề đay và đáp ứng kháng histamine.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Phù mạch do thuốc ức chế men chuyển",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Cùng cơ chế bradykinin, nhưng bệnh nhân không dùng thuốc này.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Phù mạch di truyền thiếu C1-INH",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Khởi phát ở 51 tuổi, không tiền sử gia đình: nghĩ thể mắc phải hơn.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Phù mạch không kèm mề đay gợi ý cơ chế bradykinin: thiếu C1-INH di truyền hoặc mắc phải, hoặc do ức chế men chuyển.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Kết quả ban đầu (xem bảng): thiếu máu, tiểu cầu hơi giảm, C3 và C4 đều giảm.",
+      "hinh_anh": [],
+      "cau_hoi": "Bước thăm dò quan trọng nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Định lượng C1-INH và tìm rối loạn tăng sinh lympho: LDH, β2-microglobulin, điện di protein, CT, sinh thiết hạch, tủy",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Sụt cân, mồ hôi đêm, hạch, giảm dòng máu gợi ý u lympho tế bào B nền.",
+          "tac_dong": {
+            "ghi_chu": "C1-INH giảm; đang chờ kết quả sinh thiết hạch."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Test lẩy da với bộ dị nguyên thức ăn và dị nguyên hô hấp thường gặp",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không phù hợp với cơ chế bradykinin.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Nội soi dạ dày và đại tràng tìm nguyên nhân các cơn đau bụng, nôn",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Đau bụng do phù thành ruột từng cơn; cần tìm nguyên nhân phù mạch trước.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Định lượng IgE toàn phần và tryptase để tìm phản ứng dị ứng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không giúp chẩn đoán phù mạch bradykinin.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Nghi thiếu C1-INH mắc phải: định lượng nồng độ/chức năng C1-INH và đánh giá huyết học toàn diện tìm bệnh lý nền.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "xu-tri",
+      "tinh_huong": "Trong lúc chờ chẩn đoán bệnh nền, bệnh nhân hỏi làm sao để không phải vào cấp cứu nữa.",
+      "hinh_anh": [],
+      "cau_hoi": "Hướng xử trí phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Điều trị bệnh nền khi có chẩn đoán; dự phòng cơn bằng androgen hoặc acid tranexamic; dặn dấu hiệu phù thanh quản",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Trọng tâm là bệnh nền; phù thanh quản có thể gây ngạt.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Không còn cơn nặng; được chuyển huyết học điều trị."
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Kháng histamine và corticoid khi có cơn, không cần gì thêm",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Phù mạch bradykinin đáp ứng kém với các thuốc này; nguy cơ phù thanh quản không được dự phòng.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Cơn sưng lưỡi, thanh quản phải đặt nội khí quản."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Kê bút tiêm adrenaline, xử trí như phản vệ dị ứng, không cần tìm bệnh nền",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không giải quyết cơ chế bradykinin và bệnh nền.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Chỉ theo dõi tại nhà, chờ cơn tự hết như lần trước, tái khám sau 3 tháng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bỏ qua nguy cơ phù thanh quản và bệnh nền nghiêm trọng.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Trọng tâm: tìm và điều trị bệnh nền (u lympho tế bào B, bệnh mô liên kết); dự phòng cơn bằng danazol/stanozolol hoặc acid tranexamic; cảnh giác phù thanh quản.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 4,
+      "mo_ta": "Bệnh nền được chẩn đoán và điều trị; các cơn phù mạch thưa dần và được dự phòng.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Kiểm soát cơn chưa tốt hoặc chẩn đoán bệnh nền bị chậm.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Cơn phù thanh quản đe dọa tính mạng do không nhận ra cơ chế bradykinin. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Phù mạch không mề đay: nghĩ cơ chế bradykinin.",
+    "Khởi phát trung niên, triệu chứng B, giảm C4/C3: thiếu C1-INH mắc phải, tìm u lympho.",
+    "Kháng histamine, corticoid ít hiệu quả; cảnh giác phù thanh quản."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Thuốc điều trị cắt cơn đặc hiệu (C1-INH cô đặc, icatibant) không có trong tư liệu nguồn nên không đưa vào; xác nhận có bổ sung hay không.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 11."
+      }
+    ]
+  }
+}

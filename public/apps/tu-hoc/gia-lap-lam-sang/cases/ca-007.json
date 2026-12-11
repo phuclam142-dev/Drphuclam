@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-007",
+  "tieu_de": "Tài xế 59 tuổi ngứa dai dẳng một vùng dưới rốn",
+  "chuyen_de": "G1",
+  "do_kho": 1,
+  "thoi_gian_phut": 5,
+  "tu_khoa": [
+    "viêm da tiếp xúc dị ứng",
+    "niken",
+    "test áp",
+    "DMG"
+  ],
+  "chan_doan_cuoi": "Viêm da tiếp xúc dị ứng do niken",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 7,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "59 tuổi",
+    "gioi": "nam",
+    "ly_do_kham": "Mảng ngứa dưới rốn 5 tháng"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "on-dinh",
+    "ghi_chu": "Ngứa liên tục 6 tuần nay từ khi trời ấm.",
+    "chi_so": {
+      "Thời gian": "5 tháng"
+    }
+  },
+  "benh_su": "Nam tài xế xe buýt 59 tuổi, mảng ngứa dưới rốn 5 tháng. Lúc đầu từng đợt rồi tự lặn; 6 tuần nay, khi trời ấm lên, tồn tại liên tục. Khỏe mạnh, không bệnh da trước đây, không dùng thuốc.",
+  "kham": "Đường giữa ngay dưới rốn có một vùng khu trú lichen hóa rõ, tăng sắc tố sau viêm, vết gãi và trợt; xung quanh lichen hóa nhẹ, tăng sắc tố và đỏ nhẹ lan tỏa hơn.",
+  "can_lam_sang": null,
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-007-1.jpg",
+      "mo_ta": "Vùng lichen hóa, tăng sắc tố, trợt ở đường giữa dưới rốn.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    },
+    {
+      "id": "img2",
+      "file": "images/ca-007-2.jpg",
+      "mo_ta": "Test áp dương tính đọc ngày 5 trên lưng (minh họa).",
+      "hien_mo_ta_tu_buoc": "b3",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Vị trí tổn thương rất khu trú.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Chẩn đoán có khả năng nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Viêm da tiếp xúc dị ứng, nghi niken từ khóa thắt lưng",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Vị trí khóa thắt lưng/đinh tán quần, nặng khi ra mồ hôi.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Vảy nến thể mảng khu trú ở bụng dưới",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Vảy nến hiếm khi ngứa dữ dội như vậy và có mảng bờ rõ vảy bạc.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Chàm cơ địa khởi phát ở người lớn tuổi",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Chàm cơ địa thường lan tỏa hơn, có tiền sử cơ địa.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Nấm da thân (lác) do mồ hôi vùng thắt lưng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Nấm có bờ hoạt động rõ, lành ở giữa, không lichen hóa khu trú như vậy.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Chàm mạn khu trú đúng vị trí tiếp xúc kim loại, nặng khi trời nóng (mồ hôi ăn mòn kim loại, tăng giải phóng niken) gợi ý dị ứng niken.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Bạn muốn xác nhận dị nguyên.",
+      "hinh_anh": [],
+      "cau_hoi": "Thăm dò phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Test áp: dán ngày 1, đọc ngày 3 và ngày 5; thử DMG trên khóa thắt lưng",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. DMG đổi màu hồng khi vật có niken.",
+          "tac_dong": {
+            "ghi_chu": "Test áp niken dương tính; khóa thắt lưng thử DMG đổi hồng."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Test lẩy da với bộ dị nguyên kim loại, đọc sau 15 phút",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Test lẩy da dùng cho dị ứng típ I tức thì, không phải viêm da tiếp xúc típ IV.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Định lượng IgE đặc hiệu với niken trong máu",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không phải thăm dò chuẩn cho dị ứng tiếp xúc.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Sinh thiết da để xác định chất gây dị ứng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Mô bệnh học không chỉ ra được dị nguyên.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Test áp là chuẩn cho viêm da tiếp xúc dị ứng; dimethylglyoxime (DMG) phát hiện nhanh niken trên đồ vật.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "tu-van",
+      "tinh_huong": "Test áp dương tính với niken.",
+      "hinh_anh": [
+        "img2"
+      ],
+      "cau_hoi": "Tư vấn và điều trị phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Bỏ nguồn niken, corticoid bôi tới khi khỏi, tránh niken lâu dài (đồng xu, dây đồng hồ, gọng kính…)",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Dị ứng niken kéo dài suốt đời.",
+          "tac_dong": {
+            "tinh_trang": "khoi",
+            "ghi_chu": "Đổi khóa thắt lưng, sau 3 tuần hết ngứa."
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Bôi corticoid mỗi khi ngứa, vẫn dùng khóa thắt lưng cũ vì chưa chắc là do nó",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không loại bỏ nguyên nhân, bệnh sẽ kéo dài.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Giải mẫn cảm với niken bằng cách tiếp xúc lượng nhỏ tăng dần để hết dị ứng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không phải hướng xử trí chuẩn được nêu trong nguồn.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Dán băng keo che mặt sau khóa thắt lưng, bôi corticoid",
+          "muc": "chap-nhan",
+          "diem": 1,
+          "phan_hoi": "Giảm tiếp xúc tạm thời, nhưng cần tư vấn tránh niken lâu dài từ mọi nguồn.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Xử trí: loại bỏ nguồn niken, corticoid bôi đến khi khỏi, tránh niken lâu dài. Crom, paladi, coban có thể dị ứng đồng thời.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 4,
+      "mo_ta": "Hết ngứa sau khi bỏ nguồn niken; bệnh nhân biết các đồ vật chứa niken cần tránh.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Bệnh đỡ nhưng tái phát vì vẫn tiếp xúc niken.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Chàm khu trú đúng vị trí kim loại, nặng khi đổ mồ hôi: nghĩ dị ứng niken.",
+    "Test áp đọc ngày 3 và ngày 5; DMG kiểm tra đồ vật.",
+    "Tránh niken lâu dài."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Bản dữ liệu cũ ghi thời điểm đọc test áp không nhất quán; ca này ghi \"đọc ngày 3 và ngày 5\": xác nhận với sách.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 7."
+      }
+    ]
+  }
+}

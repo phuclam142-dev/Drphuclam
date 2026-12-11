@@ -1,0 +1,302 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-008",
+  "tieu_de": "Bà 72 tuổi chân phải đỏ rỉ dịch khi loét sắp lành",
+  "chuyen_de": "G1",
+  "do_kho": 2,
+  "thoi_gian_phut": 7,
+  "tu_khoa": [
+    "viêm da tiếp xúc dị ứng",
+    "neomycin",
+    "loét tĩnh mạch",
+    "test áp"
+  ],
+  "chan_doan_cuoi": "Viêm da tiếp xúc dị ứng do thuốc bôi (neomycin)",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 8,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "72 tuổi",
+    "gioi": "nữ",
+    "ly_do_kham": "Ngứa cẳng chân phải nặng dần 4 tuần"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nang-len",
+    "ghi_chu": "Chân phải đỏ, rỉ dịch, ngứa nhiều.",
+    "chi_so": {
+      "Thời gian": "4 tuần"
+    }
+  },
+  "benh_su": "Bà 72 tuổi, thợ làm tóc nghỉ hưu, theo dõi ở phòng khám loét chân. Loét tĩnh mạch mắt cá trong chân phải lành dần trong 4 tháng nhờ băng ép ba lớp 2 lần/tuần. Phác đồ: rửa bằng dung dịch làm mềm chứa chlorhexidine, bôi paraffin toàn cẳng chân, bôi mỡ betamethasone–neomycin lên vùng tổn thương, đắp gạc chống dính. Bốn tuần nay ngứa cẳng chân phải tăng dần. Dùng bendroflumethiazide điều trị tăng huyết áp.",
+  "kham": "Vùng lớn nhưng bờ rõ ở mặt trước, sau và trong cẳng chân phải: đỏ đậm, phù, rỉ dịch, gợi ý mụn nước trên bề mặt. Không lan trên gối hay xuống bàn chân. Bắp chân không sưng đau, không hạch, mạch ngoại vi bình thường.",
+  "can_lam_sang": {
+    "ghi_chu": "Xét nghiệm (khoảng tham chiếu theo tuổi/giới do người thẩm định bổ sung):",
+    "cot": [
+      "Xét nghiệm",
+      "Kết quả"
+    ],
+    "dong": [
+      [
+        "Hemoglobin",
+        "12,8 g/dL"
+      ],
+      [
+        "Bạch cầu",
+        "4,5 × 10⁹/L"
+      ],
+      [
+        "CRP",
+        "4 mg/L"
+      ],
+      [
+        "Chức năng gan, thận, điện giải",
+        "Trong giới hạn"
+      ],
+      [
+        "Phết da (4 và 12 ngày trước)",
+        "Không mọc vi khuẩn"
+      ]
+    ],
+    "hien_tu_buoc": "b2"
+  },
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-008-1.jpg",
+      "mo_ta": "Đỏ đậm, phù, rỉ dịch bờ rõ ở cẳng chân phải.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Điều dưỡng lo viêm mô tế bào hoặc huyết khối tĩnh mạch sâu.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Nguyên nhân có khả năng nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Viêm da tiếp xúc dị ứng với thuốc bôi hoặc băng gạc",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Bờ rõ đúng vùng bôi thuốc/băng, có mụn nước rỉ dịch.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Viêm mô tế bào, nhập viện kháng sinh tĩnh mạch",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Bạch cầu, CRP bình thường và phết da âm tính hai lần không ủng hộ; tiếp tục thuốc bôi gây bệnh.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Một tuần kháng sinh, da càng rỉ dịch."
+          },
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Huyết khối tĩnh mạch sâu",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Huyết khối không gây mụn nước, rỉ dịch thượng bì; bắp chân không đau.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Chàm giãn tĩnh mạch bùng phát tự nhiên",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không giải thích được bờ rõ đúng vùng băng thuốc.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Viêm da bờ rõ theo vùng băng hoặc bôi thuốc: luôn nghĩ nguyên nhân ngoại sinh. Người loét tĩnh mạch rất dễ mẫn cảm neomycin, corticoid bôi, chất bảo quản.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "xu-tri",
+      "tinh_huong": "Xét nghiệm: bạch cầu 4,5 × 10⁹/L, CRP 4 mg/L, phết da hai lần không mọc vi khuẩn.",
+      "hinh_anh": [],
+      "cau_hoi": "Xử trí ngay?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Ngưng mỡ betamethasone–neomycin, đơn giản hóa thuốc bôi, hẹn test áp",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Bỏ nghi phạm và lên kế hoạch xác nhận.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Sau 10 ngày bớt rỉ dịch."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Tăng bôi mỡ betamethasone–neomycin ngày 2 lần",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Tăng tiếp xúc với dị nguyên nghi ngờ làm viêm da nặng thêm.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Viêm da lan rộng, rỉ dịch nhiều."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Ngưng băng ép cho da thoáng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bỏ băng ép làm loét tĩnh mạch dễ tái phát; vấn đề là thuốc bôi.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Thêm kem gentamicin thay cho neomycin",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Gentamicin cùng nhóm aminoglycoside, dễ phản ứng chéo.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Ngưng chất nghi ngờ, giữ băng ép, dùng thuốc bôi đơn giản, rồi test áp để xác nhận.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "tu-van",
+      "tinh_huong": "Test áp dương tính với neomycin, xuất hiện muộn (đọc ngày 4 trở đi).",
+      "hinh_anh": [],
+      "cau_hoi": "Tư vấn nào đúng nhất cho tương lai?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Tránh neomycin và các aminoglycoside khác, bacitracin, cả bôi lẫn toàn thân; lưu ý neomycin trong vắc-xin",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Phản ứng chéo trong nhóm aminoglycoside và với bacitracin.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chỉ cần tránh neomycin dạng bôi, các thuốc khác dùng bình thường",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bỏ qua phản ứng chéo với gentamicin, tobramycin, framycetin…",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Dị ứng sẽ hết sau vài năm, không cần ghi vào hồ sơ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Cần ghi dị ứng vào hồ sơ để tránh tái phơi nhiễm.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Đọc test áp ngày 2 âm tính là đủ loại trừ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Phản ứng với neomycin có thể xuất hiện muộn từ ngày 4.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Dị ứng neomycin phản ứng chéo với aminoglycoside khác và bacitracin; tránh cả bôi (da, mắt, tai) và toàn thân.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 4,
+      "mo_ta": "Da lành, loét không tái phát; dị ứng neomycin được ghi rõ trong hồ sơ.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Da đỡ chậm do còn tiếp xúc thuốc cùng nhóm hoặc gián đoạn băng ép.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Viêm da tiếp xúc lan rộng, loét có nguy cơ tái phát. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Viêm da bờ rõ theo vùng băng thuốc: nghĩ dị ứng tiếp xúc.",
+    "Bệnh nhân loét chân dễ mẫn cảm neomycin.",
+    "Test áp có thể dương tính muộn; tránh cả nhóm aminoglycoside và bacitracin."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 8."
+      }
+    ]
+  }
+}

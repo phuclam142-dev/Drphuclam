@@ -1,0 +1,389 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-001",
+  "tieu_de": "Trẻ 6 tháng ngứa nhiều, chiều cao chững lại",
+  "chuyen_de": "G1",
+  "do_kho": 2,
+  "thoi_gian_phut": 7,
+  "tu_khoa": [
+    "chàm cơ địa",
+    "dị ứng thức ăn",
+    "nhũ nhi",
+    "test lẩy da"
+  ],
+  "chan_doan_cuoi": "Chàm cơ địa kèm dị ứng thức ăn (đạm sữa bò, trứng, đậu nành, đậu phộng)",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 1,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "26 tuần tuổi",
+    "gioi": "nam",
+    "ly_do_kham": "Ban đỏ, khô, ngứa toàn thân 7 tuần, thức giấc đêm"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "nang-len",
+    "ghi_chu": "Trẻ ngứa nhiều, ngủ kém, chiều cao chững lại.",
+    "chi_so": {
+      "Chiều cao": "bách phân vị 9, đi ngang 8 tuần",
+      "Giấc ngủ": "thức giấc nhiều lần"
+    }
+  },
+  "benh_su": "Bé trai 26 tuần tuổi, ban đỏ khô ngứa lan tỏa 7 tuần dù mẹ bôi chất làm mềm da đều đặn và dùng chất làm mềm khi tắm. Trẻ thức giấc đêm ngày càng nhiều. Đang bú mẹ hoàn toàn, mẹ ăn uống không kiêng, đang băn khoăn chuyện ăn dặm. Có lần trẻ uống sữa công thức được 60 mL thì nôn và nổi ban; một lần khác nổi ban sau khi được bố hôn ngay lúc bố vừa ăn bánh mì kẹp trứng. Con đầu, sinh đủ tháng, tiêm chủng đủ. Mẹ từng hen phế quản lúc nhỏ; bố dị ứng hải sản có vỏ và hút thuốc lá. Nhà không nuôi thú.",
+  "kham": "Trẻ tỉnh, vui nhưng chà xát hai chân liên tục khi cởi đồ. Chiều cao không tăng trong 8 tuần, hiện ở bách phân vị 9. Da khô ráp toàn thân, đỏ nhẹ lan tỏa, nhiều mảng viêm nổi gồ bờ không rõ, nhiều vết gãi; không thấy dấu hiệu chốc hóa. Hạch ngoại vi nhỏ chắc lan tỏa. Các cơ quan khác bình thường.",
+  "can_lam_sang": {
+    "ghi_chu": "Test lẩy da với bộ dị nguyên thức ăn:",
+    "cot": [
+      "Dị nguyên",
+      "Sẩn phù",
+      "Diễn giải"
+    ],
+    "dong": [
+      [
+        "Chứng dương",
+        "5 mm",
+        "Test hoạt động tốt"
+      ],
+      [
+        "Chứng âm",
+        "0 mm",
+        "Âm tính"
+      ],
+      [
+        "Lòng trắng trứng",
+        "11 mm",
+        "Rất có khả năng dị ứng"
+      ],
+      [
+        "Lòng đỏ trứng",
+        "4 mm",
+        "Có thể dị ứng"
+      ],
+      [
+        "Đạm sữa bò",
+        "8 mm",
+        "Rất có khả năng dị ứng"
+      ],
+      [
+        "Đậu nành",
+        "7 mm",
+        "Rất có khả năng dị ứng"
+      ],
+      [
+        "Lúa mì",
+        "0 mm",
+        "Không dị ứng"
+      ],
+      [
+        "Cá hồi",
+        "2 mm",
+        "Không dị ứng"
+      ],
+      [
+        "Cá tuyết",
+        "1 mm",
+        "Không dị ứng"
+      ],
+      [
+        "Đậu phộng",
+        "9 mm",
+        "Rất có khả năng dị ứng"
+      ]
+    ],
+    "hien_tu_buoc": "b3"
+  },
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-001-1.jpg",
+      "mo_ta": "Da khô ráp, đỏ lan tỏa, mảng viêm bờ không rõ và nhiều vết gãi.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bạn vừa khám xong. Mẹ hỏi bé bị gì và có liên quan tới thức ăn không.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Chẩn đoán làm việc của bạn là gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Chàm cơ địa khởi phát sớm, nghi kèm dị ứng thức ăn",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Ban ngứa khô khởi phát sớm, cơ địa dị ứng gia đình và phản ứng sau sữa công thức, trứng gợi ý chàm cơ địa kèm dị ứng thức ăn.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Viêm da tiết bã nhũ nhi, chỉ cần chăm sóc da",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Viêm da tiết bã thường có vảy nhờn vàng, ít ngứa và không giải thích được phản ứng sau sữa công thức hay trứng.",
+          "tac_dong": {
+            "ghi_chu": "Bỏ lỡ yếu tố dị ứng thức ăn."
+          },
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Ghẻ ở nhũ nhi, điều trị cho cả gia đình",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không có đường hầm, mụn nước lòng bàn tay chân hay người nhà cùng ngứa.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Vảy nến thể đảo ngược ở trẻ nhỏ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Vảy nến đảo ngược khu trú nếp gấp với mảng bờ rõ, không phải ban lan tỏa bờ không rõ như ở đây.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Chàm cơ địa khởi phát sớm trong năm đầu đời liên quan chặt với dị ứng thức ăn đi kèm. Tiền sử phản ứng sau sữa công thức và tiếp xúc trứng là manh mối quan trọng.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Bạn muốn xác định trẻ dị ứng với thức ăn nào trước khi tư vấn chế độ ăn cho mẹ và kế hoạch ăn dặm.",
+      "hinh_anh": [],
+      "cau_hoi": "Bạn chọn thăm dò nào?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Test lẩy da với bộ dị nguyên thức ăn kèm chứng dương và chứng âm",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Kết quả (xem bảng cận lâm sàng): sẩn phù lớn với lòng trắng trứng 11 mm, đậu phộng 9 mm, đạm sữa bò 8 mm, đậu nành 7 mm; lúa mì và cá âm tính.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Sinh thiết da làm mô bệnh học để xác định nguyên nhân",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Mô bệnh học không xác định được dị nguyên thức ăn.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Cho trẻ ăn thử lần lượt trứng, sữa bò, đậu phộng tại nhà",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Trẻ đã có phản ứng (nôn, nổi ban); tự thử thức ăn tại nhà có thể gây phản ứng nặng.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Trẻ nổi mề đay toàn thân, nôn nhiều sau khi ăn thử trứng."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Chưa cần thăm dò, chỉ tăng chất làm mềm da",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bỏ qua bằng chứng dị ứng thức ăn đang ảnh hưởng tăng trưởng.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Test lẩy da với dị nguyên thức ăn giúp xác nhận các dị ứng nghi ngờ từ bệnh sử.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "tu-van",
+      "tinh_huong": "Kết quả test đã có. Mẹ muốn tiếp tục cho bú nhưng hỏi có cần kiêng gì, và nếu cai sữa thì dùng sữa gì.",
+      "hinh_anh": [],
+      "cau_hoi": "Tư vấn dinh dưỡng phù hợp nhất là gì?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Mẹ cân nhắc hạn chế sữa bò và trứng có chuyên gia dinh dưỡng hướng dẫn; nếu cai sữa dùng sữa công thức axit amin",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Không dùng sữa đậu nành vì trẻ dương tính 7 mm với đậu nành.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Ngứa giảm, trẻ ngủ tốt hơn."
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Ngưng bú mẹ, chuyển hẳn sang sữa công thức đậu nành vì ít gây dị ứng hơn sữa bò",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Trẻ dương tính rõ với đậu nành; đổi sang sữa đậu nành có thể gây phản ứng.",
+          "tac_dong": {
+            "tinh_trang": "nguy-kich",
+            "ghi_chu": "Trẻ nôn và nổi ban sau bình sữa đậu nành."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Mẹ ăn uống bình thường vì đạm thức ăn không qua sữa mẹ; chỉ tránh cho trẻ uống sữa công thức",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Đạm thức ăn có thể qua sữa mẹ với lượng nhỏ; nguồn cho rằng phơi nhiễm này có thể góp phần làm chậm tăng trưởng.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b4"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Mẹ tự kiêng toàn bộ thịt, cá, trứng, sữa và đậu, không cần gặp chuyên gia dinh dưỡng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Kiêng rộng không có hướng dẫn dễ gây thiếu hụt dinh dưỡng cho mẹ và trẻ.",
+          "tac_dong": {},
+          "tiep": "b4"
+        }
+      ],
+      "giai_thich": "Nếu tiếp tục bú mẹ, cân nhắc hạn chế đạm sữa bò và trứng dưới hướng dẫn dinh dưỡng; nếu cai sữa, sữa công thức axit amin là lựa chọn phù hợp.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b4",
+      "loai": "tu-van",
+      "tinh_huong": "Trước khi ra về, bố mẹ hỏi về tương lai của bé.",
+      "hinh_anh": [],
+      "cau_hoi": "Thông tin tiên lượng và dự phòng nào đúng nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Chàm sớm kèm dị ứng trứng làm tăng nguy cơ hen về sau; bố nên bỏ thuốc lá",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Theo nguồn, phối hợp này tăng nguy cơ hen khoảng 3 lần và khói thuốc làm nguy cơ tăng thêm.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Dị ứng đậu phộng thường hết nhanh hơn dị ứng trứng, sữa",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Ngược lại: dị ứng trứng và sữa bò thường hết khi lớn, dị ứng đậu phộng hay dai dẳng hơn.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Bệnh chàm sẽ hết hẳn sau ăn dặm, không cần theo dõi",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không có cơ sở; trẻ cần theo dõi chàm, tăng trưởng và dị ứng.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Hướng dẫn bôi thuốc theo kiểu tăng bậc khi bùng phát, giảm bậc khi ổn",
+          "muc": "chap-nhan",
+          "diem": 1,
+          "phan_hoi": "Đúng nhưng chưa trả lời câu hỏi tiên lượng và yếu tố khói thuốc.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Chàm trước 1 tuổi kèm dị ứng trứng tăng nguy cơ hen về sau; khói thuốc thụ động làm nặng thêm. Dị ứng trứng, sữa thường tự hết; dị ứng đậu phộng hay kéo dài.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 6,
+      "mo_ta": "Sau 2 tháng trẻ ngủ ngon, chiều cao tăng trở lại, chàm kiểm soát tốt; gia đình có kế hoạch ăn dặm an toàn.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Trẻ đỡ ngứa nhưng tăng trưởng còn chậm do chế độ ăn chưa được điều chỉnh đúng.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Trẻ bị phản ứng dị ứng cấp do tiếp xúc thức ăn đã dương tính, phải đi cấp cứu. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Chàm cơ địa khởi phát sớm thường đi kèm dị ứng thức ăn; hỏi kỹ phản ứng sau sữa công thức, trứng.",
+    "Test lẩy da xác nhận dị nguyên; không tự cho ăn thử tại nhà.",
+    "Trẻ dị ứng đạm sữa bò và đậu nành: nếu cai sữa mẹ, dùng sữa công thức axit amin.",
+    "Chàm sớm kèm dị ứng trứng làm tăng nguy cơ hen; tránh khói thuốc."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Câu tiên lượng \"tăng nguy cơ hen khoảng 3 lần\" lấy theo nguồn: xác nhận lại với sách.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 1."
+      }
+    ]
+  }
+}

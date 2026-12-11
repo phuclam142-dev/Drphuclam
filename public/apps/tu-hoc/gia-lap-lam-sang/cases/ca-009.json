@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-009",
+  "tieu_de": "Phụ nữ 26 tuổi nổi ban ngứa \"như đám mây\" 4 tháng",
+  "chuyen_de": "G1",
+  "do_kho": 2,
+  "thoi_gian_phut": 7,
+  "tu_khoa": [
+    "mày đay mạn tính",
+    "cường giáp",
+    "Graves",
+    "NSAID"
+  ],
+  "chan_doan_cuoi": "Mày đay mạn tính kèm nhiễm độc giáp (bệnh tuyến giáp tự miễn)",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 9,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "26 tuổi",
+    "gioi": "nữ",
+    "ly_do_kham": "Ban ngứa từng đám 4 tháng"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "on-dinh",
+    "ghi_chu": "Ngứa nhiều, căng thẳng công việc.",
+    "chi_so": {
+      "Mạch": "102 lần/phút",
+      "Huyết áp": "105/68 mmHg"
+    }
+  },
+  "benh_su": "Phụ nữ 26 tuổi, ban ngứa 4 tháng, tả là \"như đám mây\". Mỗi nốt kéo dài 8–12 giờ rồi lặn, hiếm khi sạch ban quá nửa ngày; chưa từng phù môi mắt. Nặng hơn quanh kỳ kinh, khi tập thể dục, tắm nước nóng; không liên quan tì đè hay lạnh. Cetirizine 10 mg (đang dùng cho viêm mũi dị ứng) giúp đỡ một phần. Thỉnh thoảng uống ibuprofen khi đau bụng kinh. Lúc nhỏ bị chàm. Mẹ dùng thyroxine. Gần đây áp lực công việc, hay khóc ở chỗ làm.",
+  "kham": "Nhiều mảng đỏ phù bờ rõ, quầng nhạt xung quanh, ở thân, tứ chi, mặt; kích thước khác nhau, hình thái giống nhau. Không có da vẽ nổi, không lichen hóa. Tổn thương khoanh dấu biến mất sau 2 giờ, nốt mới mọc gần đó, không để lại dấu vết. Mạch 102 lần/phút, huyết áp 105/68 mmHg. Trễ mi trên nhẹ hai bên, bướu giáp lan tỏa nhẵn, run tay nhẹ. Đi bộ nhanh 5 phút ban nặng và lan rộng rõ.",
+  "can_lam_sang": {
+    "ghi_chu": "Xét nghiệm ban đầu:",
+    "cot": [
+      "Xét nghiệm",
+      "Kết quả"
+    ],
+    "dong": [
+      [
+        "Công thức máu",
+        "Bình thường"
+      ],
+      [
+        "Urê, điện giải",
+        "Bình thường"
+      ],
+      [
+        "Chức năng gan",
+        "Bình thường"
+      ],
+      [
+        "Nước tiểu",
+        "Âm tính"
+      ]
+    ],
+    "hien_tu_buoc": "b2"
+  },
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-009-1.jpg",
+      "mo_ta": "Mảng đỏ phù bờ rõ có quầng nhạt, có vòng khoanh đánh dấu theo dõi.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bạn đã khám da và khám toàn thân.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Chẩn đoán đầy đủ nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Mày đay mạn tính kèm dấu hiệu nhiễm độc giáp",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Sẩn phù thoáng qua quá 6 tuần, kèm mạch nhanh, trễ mi, bướu giáp, run tay.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Viêm mạch mày đay",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Viêm mạch mày đay thường rát, tồn tại quá 24 giờ, để lại thâm hoặc bầm.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Mày đay mạn tính đơn thuần do căng thẳng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bỏ sót các dấu hiệu cường giáp rõ trên lâm sàng.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Mày đay do lạnh",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Ban không nặng khi lạnh; nặng khi nóng và gắng sức.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Mày đay quá 6 tuần là mạn tính; liên quan chặt với bệnh tự miễn, nhất là bệnh tuyến giáp tự miễn.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Công thức máu, chức năng gan thận, nước tiểu bình thường.",
+      "hinh_anh": [],
+      "cau_hoi": "Thăm dò tiếp theo phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Chức năng tuyến giáp, kháng thể kháng giáp, tốc độ máu lắng",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Xác nhận cường giáp tự miễn; nguồn nêu thêm xét nghiệm giải phóng histamine bạch cầu ái kiềm.",
+          "tac_dong": {
+            "ghi_chu": "Xét nghiệm xác nhận cường giáp tự miễn."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Bộ test dị ứng thức ăn mở rộng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Mày đay mạn tính hiếm khi do dị ứng thức ăn; không hướng tới bệnh nền đang có.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Sinh thiết da ngay",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Chỉ cần khi nghi viêm mạch mày đay (nốt quá 24 giờ, để lại dấu vết).",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Không cần thêm gì, chỉ điều trị kháng histamine",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bỏ lỡ bệnh tuyến giáp có thể điều trị và cải thiện mày đay.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Ở mày đay mạn tính có dấu hiệu cường giáp: làm chức năng tuyến giáp, kháng thể kháng giáp, tốc độ máu lắng.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "xu-tri",
+      "tinh_huong": "Kết quả xác nhận cường giáp tự miễn.",
+      "hinh_anh": [],
+      "cau_hoi": "Kế hoạch điều trị phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Phối hợp nội tiết điều trị cường giáp; kháng H1 không gây ngủ, có thể tăng liều; tránh ibuprofen",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Đưa tuyến giáp về bình giáp có thể làm hết hoặc giảm rõ mày đay.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Sau 2 tháng bình giáp, ban thưa hẳn."
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Corticoid uống kéo dài để cắt cơn mày đay",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Corticoid kéo dài không phù hợp cho mày đay mạn tính và có nhiều tác dụng phụ.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Bùng phát lại khi giảm liều."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Chỉ dùng cetirizine liều cũ, tiếp tục ibuprofen khi đau",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Liều chưa đủ, NSAID làm nặng mày đay, bệnh giáp chưa điều trị.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Kháng histamine thế hệ cũ gây ngủ, uống buổi sáng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Gây buồn ngủ ảnh hưởng công việc; ưu tiên thuốc không gây ngủ.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Nền tảng: điều trị bệnh nền (cường giáp: propranolol ngắn hạn, carbimazole theo nội tiết) và kháng H1 không gây ngủ (tăng liều, có thể thêm kháng H2 hoặc montelukast); tránh NSAID.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 4,
+      "mo_ta": "Tuyến giáp ổn định, mày đay giảm rõ; bệnh nhân biết tránh NSAID.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Mày đay đỡ một phần, còn tái phát do chưa xử lý đủ bệnh nền hoặc yếu tố làm nặng.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Bỏ sót bệnh tuyến giáp, mày đay kéo dài. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nang-len"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Mày đay quá 6 tuần là mạn tính; mỗi nốt dưới 24 giờ, không để dấu vết.",
+    "Khám toàn thân tìm bệnh tự miễn, nhất là tuyến giáp.",
+    "Kháng H1 không gây ngủ, tăng liều được; tránh NSAID."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Liều propranolol, carbimazole không ghi trong ca; xác nhận để như vậy.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 9."
+      }
+    ]
+  }
+}

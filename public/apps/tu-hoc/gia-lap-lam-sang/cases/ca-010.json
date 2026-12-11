@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-010",
+  "tieu_de": "Bé 16 tháng nổi ngày càng nhiều đốm nâu trên thân",
+  "chuyen_de": "G1",
+  "do_kho": 1,
+  "thoi_gian_phut": 5,
+  "tu_khoa": [
+    "mày đay sắc tố",
+    "dấu hiệu Darier",
+    "tryptase",
+    "nhi khoa"
+  ],
+  "chan_doan_cuoi": "Mày đay sắc tố (tăng dưỡng bào ở da)",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 10,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "16 tháng",
+    "gioi": "nam",
+    "ly_do_kham": "Nhiều đốm nâu trên da, nổi gồ sau tắm"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "on-dinh",
+    "ghi_chu": "Trẻ khỏe, mẹ lo lắng.",
+    "chi_so": {
+      "Số tổn thương": "hơn 40",
+      "Cân nặng": "bách phân vị 91"
+    }
+  },
+  "benh_su": "Bé trai 16 tháng, \"đốm nâu\" xuất hiện ngày càng nhiều, không có lúc sinh, phần lớn mọc thành đợt quanh sinh nhật 1 tuổi. Một đốm ở cẳng tay phải đã tự mất. Mẹ thấy vài đốm phồng hoặc nổi gồ sau khi tắm. Trẻ khỏe, ăn tốt, không tiêu chảy, nôn hay khò khè. Gia đình không ai bị tương tự.",
+  "kham": "Chiều cao, cân nặng bách phân vị 75 và 91. Hơn 40 dát nâu đỏ tròn bầu dục nhỏ, đơn dạng, chủ yếu ở thân trước, thân sau, cổ, vài cái ở tứ chi. Tim phổi, bụng bình thường, không hạch.",
+  "can_lam_sang": {
+    "ghi_chu": "Xét nghiệm (khoảng tham chiếu theo tuổi/giới do người thẩm định bổ sung):",
+    "cot": [
+      "Xét nghiệm",
+      "Kết quả"
+    ],
+    "dong": [
+      [
+        "Hemoglobin / MCV",
+        "12,9 g/dL / 92 fL"
+      ],
+      [
+        "Bạch cầu / Tiểu cầu",
+        "4,8 / 275 × 10⁹/L"
+      ],
+      [
+        "Phết máu ngoại vi",
+        "Hình thái bình thường"
+      ],
+      [
+        "Sinh hóa (điện giải, chức năng gan thận)",
+        "Bình thường"
+      ],
+      [
+        "Tryptase huyết thanh",
+        "5 (bình thường)"
+      ]
+    ],
+    "hien_tu_buoc": "b3"
+  },
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-010-1.jpg",
+      "mo_ta": "Dát nâu đỏ đơn dạng ở thân; một tổn thương dưới mũi ức đỏ, phù sau khi chà xát.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Bạn chà nhẹ một tổn thương dưới mũi ức: vài phút sau nó đỏ và phù lên.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Chẩn đoán và tên dấu hiệu vừa thấy?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Mày đay sắc tố; dấu hiệu Darier",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Chà xát làm dưỡng bào giải phóng histamine, tổn thương đỏ phù.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Bớt cà phê sữa; dấu hiệu Nikolsky",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bớt cà phê sữa không phù khi chà; Nikolsky là dấu hiệu của bệnh bọng nước.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Mày đay cấp; da vẽ nổi",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Mày đay không để lại dát nâu cố định; da vẽ nổi xảy ra trên da lành.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Nốt ruồi bẩm sinh nhiều nơi; dấu hiệu Koebner",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Nốt ruồi không phù khi chà; Koebner là tổn thương mới mọc trên vết sang chấn.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Mày đay sắc tố: tích tụ dưỡng bào ở da, đa số khởi phát trước 2 tuổi; dấu hiệu Darier dương tính.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Bố mẹ hỏi có cần làm xét nghiệm \"tủy\" không.",
+      "hinh_anh": [],
+      "cau_hoi": "Thăm dò phù hợp nhất ở trẻ khỏe này?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Công thức máu, phết máu, sinh hóa và tryptase huyết thanh",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Kết quả (xem bảng): tryptase 5, các chỉ số khác bình thường.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Sinh thiết tủy xương ngay",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Thủ thuật xâm lấn không có chỉ định khi trẻ không có triệu chứng toàn thân và tryptase bình thường.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Trẻ phải gây mê làm thủ thuật không cần thiết."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Không làm gì, chỉ hẹn tái khám",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Nên có tryptase và xét nghiệm cơ bản để đánh giá tổn thương hệ thống.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "CT ngực bụng tìm tổn thương nội tạng",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Phơi nhiễm tia không cần thiết khi trẻ khỏe, khám bụng bình thường.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "Ở trẻ khỏe, tryptase huyết thanh và xét nghiệm cơ bản giúp sàng lọc thể hệ thống; không cần sinh thiết tủy khi bình thường.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "tu-van",
+      "tinh_huong": "Tryptase bình thường, trẻ không có triệu chứng toàn thân.",
+      "hinh_anh": [],
+      "cau_hoi": "Tư vấn nào đúng nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Tiên lượng tốt, thường thoái lui trước dậy thì; tránh yếu tố làm dưỡng bào giải phóng hạt",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Tránh tắm quá nóng, chà xát mạnh, NSAID, opiate, thuốc cản quang; cảnh giác ong đốt.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Bệnh sẽ tiến triển thành ung thư máu, cần theo dõi tủy định kỳ",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không đúng; thể ở trẻ nhỏ hiếm khi có tổn thương hệ thống.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Dùng kháng histamine hằng ngày suốt đời",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Chỉ dùng khi có triệu chứng.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Không có gì cần tránh, dùng thuốc giảm đau nào cũng được",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "NSAID, opiate có thể gây giải phóng dưỡng bào; cần dặn tránh.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Trẻ đỏ bừng, nổi phù toàn thân sau khi dùng thuốc giảm đau."
+          },
+          "tiep": "kt-xau"
+        }
+      ],
+      "giai_thich": "Mày đay sắc tố ở trẻ nhỏ thường tự thoái lui (khoảng 10% tổn thương mỗi năm); tránh các yếu tố giải phóng hạt dưỡng bào; kháng H1 khi có triệu chứng.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 4,
+      "mo_ta": "Bố mẹ yên tâm, biết các yếu tố cần tránh; trẻ phát triển bình thường, tổn thương thưa dần theo năm.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Trẻ ổn nhưng phải làm thủ thuật hoặc thuốc không cần thiết.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Trẻ bị phản ứng do giải phóng dưỡng bào vì không được dặn tránh thuốc. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nguy-kich"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Dát nâu đỏ ở trẻ nhỏ, chà xát thấy phù đỏ (Darier): mày đay sắc tố.",
+    "Tryptase bình thường, không triệu chứng: không cần sinh thiết tủy.",
+    "Tránh nhiệt nóng đột ngột, chà xát, NSAID, opiate, thuốc cản quang."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Đơn vị tryptase trong bản cũ ghi \"ng/L\"; thường dùng µg/L (ng/mL). Xác nhận với sách.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 10."
+      }
+    ]
+  }
+}

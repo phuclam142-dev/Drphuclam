@@ -7,9 +7,9 @@ Dành cho Antigravity hoặc công cụ khác. Đọc trước `QUY-TAC-BIEN-SOA
 - Mục trong tab Tự học: `routes/blog.js` (slug `gia-lap-lam-sang`).
 - Validator: `node scripts/validate-gia-lap.js [ca-NNN] [--strict]`. Test: `npm test` (đã gồm validator).
 - Công cụ lấy tư liệu: `node scripts/gia-lap-tach-anh.js N` tách ảnh ca N ra `images/ca-NNN-k.jpg` và in bệnh sử, khám, cận lâm sàng, đáp án, giải thích từ app “100 Ca Da liễu” cũ (tiếng Việt). Đặt `SRC_100CA=<đường dẫn index.html>` nếu dùng file trên máy.
-- Xong: ca 2, ca 3 (đang `cho-tham-dinh`).
+- Xong: ca 1–12 (đang `cho-tham-dinh`). Tiếp tục từ ca 13.
 
-## Vòng lặp cho mỗi ca N (1 → 100, bỏ 2 và 3)
+## Vòng lặp cho mỗi ca N (13 → 100)
 1. `node scripts/gia-lap-tach-anh.js N` để có ảnh và tư liệu. Tư liệu này là bản tiếng Việt của sách; khi có thể, đối chiếu với sách gốc (PDF) để lấy **số trang, ấn bản, năm** và kiểm tra lại dữ kiện.
 2. Tạo `public/apps/tu-hoc/gia-lap-lam-sang/cases/ca-NNN.json` theo schema, `chuyen_de` lấy theo nhóm G1–G9 in ra ở bước 1.
    - Biên soạn lại bằng lời mới, không chép nguyên câu của bản cũ hay của sách.

@@ -1,0 +1,300 @@
+{
+  "schema_version": "1.0",
+  "id": "ca-006",
+  "tieu_de": "Bà 67 tuổi ngứa đỏ cẳng chân trước mổ giãn tĩnh mạch",
+  "chuyen_de": "G1",
+  "do_kho": 2,
+  "thoi_gian_phut": 6,
+  "tu_khoa": [
+    "chàm giãn tĩnh mạch",
+    "ABPI",
+    "băng ép",
+    "cẳng chân"
+  ],
+  "chan_doan_cuoi": "Chàm giãn tĩnh mạch (chàm ứ trệ)",
+  "nguon": [
+    {
+      "id": "src1",
+      "loai": "sach",
+      "tac_gia": "Morris-Jones R, Powell A-M, Benton E",
+      "ten": "100 Cases in Dermatology",
+      "lan_xuat_ban": null,
+      "nam": null,
+      "nha_xuat_ban": null,
+      "ca_so": 6,
+      "trang": null,
+      "cach_dung": "bien-soan-lai"
+    }
+  ],
+  "benh_nhan": {
+    "tuoi": "67 tuổi",
+    "gioi": "nữ",
+    "ly_do_kham": "Ngứa, đỏ da cẳng chân phải 3 tháng"
+  },
+  "trang_thai_ban_dau": {
+    "tinh_trang": "on-dinh",
+    "ghi_chu": "Ngứa nhiều, chuẩn bị mổ tĩnh mạch.",
+    "chi_so": {
+      "Thời gian": "3 tháng",
+      "Tiền sử": "loét tĩnh mạch đã lành"
+    }
+  },
+  "benh_su": "Bà 67 tuổi đang được khoa phẫu thuật mạch máu xem xét mổ giãn tĩnh mạch hai chân, từng bị loét tĩnh mạch đã lành. Ba tháng nay ngứa và đỏ da, nhất là cẳng chân phải, nên được chuyển khám da liễu.",
+  "kham": "Hai cẳng chân có tĩnh mạch giãn ngoằn ngoèo. Cẳng chân phải đỏ xỉn hợp mảng, có vài vết trợt nông và vết gãi; sờ da ấm, khô, thô ráp.",
+  "can_lam_sang": {
+    "ghi_chu": "Khảo sát mạch máu chi dưới:",
+    "cot": [
+      "Xét nghiệm",
+      "Kết quả"
+    ],
+    "dong": [
+      [
+        "ABPI lúc nghỉ",
+        "Phải 1,042; trái 1,078"
+      ],
+      [
+        "Doppler động mạch",
+        "Sóng ba pha hai bên"
+      ],
+      [
+        "Khảo sát tĩnh mạch",
+        "Trào ngược hiển đùi hai bên"
+      ]
+    ],
+    "hien_tu_buoc": "b3"
+  },
+  "hinh_anh": [
+    {
+      "id": "img1",
+      "file": "images/ca-006-1.jpg",
+      "mo_ta": "Đỏ xỉn hợp mảng ở cẳng chân phải, trợt nông và vết gãi.",
+      "hien_mo_ta_tu_buoc": "b2",
+      "nguon_ref": "src1",
+      "ban_quyen": "sach-goc-chua-xin-phep"
+    }
+  ],
+  "buoc_dau": "b1",
+  "buoc": [
+    {
+      "id": "b1",
+      "loai": "chan-doan",
+      "tinh_huong": "Phẫu thuật viên lo đây là viêm mô tế bào và muốn hoãn mổ.",
+      "hinh_anh": [
+        "img1"
+      ],
+      "cau_hoi": "Chẩn đoán của bạn?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Chàm giãn tĩnh mạch",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Khởi phát âm thầm, ngứa, da khô thô ráp trên nền suy tĩnh mạch.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Viêm mô tế bào, cho kháng sinh tĩnh mạch",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Viêm mô tế bào khởi phát cấp, đau, căng bóng, không ngứa; kháng sinh không cần thiết ở đây.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Dùng kháng sinh 1 tuần không đỡ, vẫn ngứa."
+          },
+          "tiep": "b2"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Viêm da tiếp xúc dị ứng với thuốc bôi",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Cần nghĩ tới ở chân băng bó lâu ngày, nhưng bệnh nhân hiện không bôi thuốc gì.",
+          "tac_dong": {},
+          "tiep": "b2"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Viêm mạch da",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không có ban xuất huyết sờ thấy hay loét hoại tử.",
+          "tac_dong": {},
+          "tiep": "b2"
+        }
+      ],
+      "giai_thich": "Chàm giãn tĩnh mạch khác viêm mô tế bào: diễn tiến âm thầm, ngứa, bề mặt khô thô ráp; có thể tăng sắc tố nâu do hemosiderin.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b2",
+      "loai": "can-lam-sang",
+      "tinh_huong": "Bạn muốn điều trị nền bằng băng ép.",
+      "hinh_anh": [],
+      "cau_hoi": "Cần thông tin gì trước khi băng ép?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Đo chỉ số áp lực cổ chân/cánh tay (ABPI) và Doppler",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Kết quả: ABPI phải 1,042, trái 1,078; sóng ba pha; trào ngược hiển đùi hai bên.",
+          "tac_dong": {
+            "ghi_chu": "ABPI phải 1,042 / trái 1,078."
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Băng ép ngay, không cần đánh giá động mạch",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Băng ép khi có bệnh động mạch có thể gây thiếu máu chi.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "b3"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Phết dịch vết trợt cấy vi khuẩn",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không có dấu hiệu nhiễm khuẩn; không trả lời câu hỏi an toàn khi băng ép.",
+          "tac_dong": {},
+          "tiep": "b3"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Định lượng D-dimer loại trừ huyết khối",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không có triệu chứng huyết khối; không thay được đánh giá động mạch.",
+          "tac_dong": {},
+          "tiep": "b3"
+        }
+      ],
+      "giai_thich": "ABPI > 0,8 cho phép băng ép hoặc mang vớ áp lực an toàn.",
+      "nguon_ref": [
+        "src1"
+      ]
+    },
+    {
+      "id": "b3",
+      "loai": "xu-tri",
+      "tinh_huong": "ABPI hai bên trên 1,0, sóng ba pha.",
+      "hinh_anh": [],
+      "cau_hoi": "Kế hoạch điều trị phù hợp nhất?",
+      "lua_chon": [
+        {
+          "id": "a",
+          "noi_dung": "Vớ áp lực hoặc băng ép, rửa bằng chất làm mềm sát khuẩn, bôi làm mềm và corticoid trung bình đến mạnh",
+          "muc": "toi-uu",
+          "diem": 2,
+          "phan_hoi": "Đúng. Phải giải quyết phù nề nền thì điều trị da mới hiệu quả.",
+          "tac_dong": {
+            "tinh_trang": "cai-thien",
+            "ghi_chu": "Sau 3 tuần hết ngứa, da bớt đỏ; đủ điều kiện mổ."
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "b",
+          "noi_dung": "Chỉ bôi corticoid độ mạnh trung bình lên vùng chàm, chưa cần băng ép hay vớ áp lực",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Không xử lý phù nề tĩnh mạch nền thì chàm dễ thất bại hoặc tái phát.",
+          "tac_dong": {
+            "tinh_trang": "nang-len"
+          },
+          "tiep": "@theo-diem"
+        },
+        {
+          "id": "c",
+          "noi_dung": "Bôi mỡ kháng sinh neomycin dưới băng kín cho mau lành",
+          "muc": "nguy-hiem",
+          "diem": -2,
+          "phan_hoi": "Chân ứ trệ băng kín rất dễ mẫn cảm neomycin, gây viêm da tiếp xúc dị ứng.",
+          "tac_dong": {
+            "tinh_trang": "nang-len",
+            "ghi_chu": "Hai tuần sau nổi đỏ, rỉ dịch đúng vùng bôi thuốc."
+          },
+          "tiep": "kt-xau"
+        },
+        {
+          "id": "d",
+          "noi_dung": "Hoãn mọi điều trị da cho tới sau phẫu thuật tĩnh mạch, chỉ dùng kem dưỡng khi ngứa",
+          "muc": "duoi-chuan",
+          "diem": 0,
+          "phan_hoi": "Bệnh nhân ngứa nhiều; điều trị trước mổ giúp da lành và giảm biến chứng.",
+          "tac_dong": {},
+          "tiep": "@theo-diem"
+        }
+      ],
+      "giai_thich": "Điều trị chàm giãn tĩnh mạch: băng ép (khi ABPI > 0,8), làm sạch bằng chất làm mềm sát khuẩn, làm mềm da và corticoid bôi.",
+      "nguon_ref": [
+        "src1"
+      ]
+    }
+  ],
+  "ket_thuc": [
+    {
+      "id": "kt-tot",
+      "loai": "tot",
+      "diem_toi_thieu": 4,
+      "mo_ta": "Da lành, bà được phẫu thuật đúng kế hoạch và tiếp tục mang vớ áp lực.",
+      "trang_thai": {
+        "tinh_trang": "khoi"
+      }
+    },
+    {
+      "id": "kt-tb",
+      "loai": "trung-binh",
+      "diem_toi_thieu": 0,
+      "mo_ta": "Da đỡ một phần nhưng còn tái phát do chưa xử lý phù nề nền hoặc có biến chứng thuốc bôi.",
+      "trang_thai": {
+        "tinh_trang": "cai-thien"
+      }
+    },
+    {
+      "id": "kt-xau",
+      "loai": "xau",
+      "diem_toi_thieu": null,
+      "mo_ta": "Điều trị sai hướng làm da nặng thêm và phải hoãn mổ. Hãy chơi lại và tìm điểm rẽ sai.",
+      "trang_thai": {
+        "tinh_trang": "nang-len"
+      }
+    }
+  ],
+  "diem_hoc_tap": [
+    "Chàm giãn tĩnh mạch: âm thầm, ngứa, khô thô ráp; khác viêm mô tế bào.",
+    "Đo ABPI trước băng ép; ABPI > 0,8 thì an toàn.",
+    "Không có băng ép, điều trị da dễ thất bại."
+  ],
+  "tham_dinh": {
+    "trang_thai": "cho-tham-dinh",
+    "nguoi_bien_soan": {
+      "ten": "Claude (AI)",
+      "vai_tro": "bien-soan",
+      "ngay": "2026-12-11"
+    },
+    "nguoi_tham_dinh": [],
+    "can_kiem_tra": [
+      "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
+      "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Tên thương mại chất làm mềm sát khuẩn trong nguồn đã bỏ; xác nhận cách ghi.",
+      "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
+    ],
+    "lich_su": [
+      {
+        "ngay": "2026-12-11",
+        "nguoi": "Claude (AI)",
+        "hanh_dong": "tao-moi",
+        "ghi_chu": "Biên soạn lại từ ca 6."
+      }
+    ]
+  }
+}
