@@ -47,6 +47,7 @@ export function TranslationStudio({
   const [clientRender, setClientRender] = useState(true);
   const browserRenderingRef = useRef<string | null>(null);
   const translateLoopRef = useRef<string | null>(null);
+  const extractRef = useRef<string | null>(null);
 
   const [activeJob, setActiveJob] = useState<TranslationJob | null>(null);
   const [startingJob, setStartingJob] = useState(false);
@@ -71,6 +72,7 @@ export function TranslationStudio({
       sseRef.current?.close();
       if (pollRef.current) window.clearInterval(pollRef.current);
       translateLoopRef.current = null;
+      extractRef.current = null;
     };
   }, []);
 
@@ -179,6 +181,14 @@ export function TranslationStudio({
     setUploading(true);
     try {
       const form = new FormData();
+      // Đếm số trang ngay trên trình duyệt để máy chủ không phải mở file PDF nặng
+      try {
+        const { countPdfPages } = await import('../lib/pdfPageCount.ts');
+        const n = await countPdfPages(file);
+        if (n > 0) form.append('pageCount', String(n));
+      } catch {
+        // máy chủ sẽ tự đếm
+      }
       form.append('file', file);
       const res = await fetch('api/books/upload', { method: 'POST', body: form });
       const data = await res.json();
@@ -229,6 +239,7 @@ export function TranslationStudio({
           bilingual,
           clientRender,
           clientTranslate: clientRender,
+          clientExtract: clientRender,
           useGlossary,
         }),
       });
@@ -238,6 +249,27 @@ export function TranslationStudio({
       }
       setActiveJob(data.job);
       trackJob(data.job.id, selectedBook.id);
+      if (data.job.clientExtract) {
+        // Trình duyệt tự tách chữ/bố cục và gửi lên máy chủ theo từng lô nhỏ
+        const jobId = data.job.id as string;
+        const pageNumbers = (data.job.pageNumbers ?? []) as number[];
+        extractRef.current = jobId;
+        import('../lib/browserExtract.ts')
+          .then(({ runBrowserExtract }) =>
+            runBrowserExtract(jobId, selectedBook.id, pageNumbers, () => extractRef.current !== jobId)
+          )
+          .catch((err) => {
+            setActiveJob((prev) =>
+              prev && prev.id === jobId
+                ? { ...prev, message: `Lỗi tách chữ trên trình duyệt: ${err instanceof Error ? err.message : 'lỗi'}` }
+                : prev
+            );
+            void fetch(`api/jobs/${encodeURIComponent(jobId)}/cancel`, { method: 'POST' });
+          })
+          .finally(() => {
+            if (extractRef.current === jobId) extractRef.current = null;
+          });
+      }
       if (data.job.clientTranslate) {
         // Trình duyệt tự gọi Google Dịch cho máy chủ (máy chủ hay bị Google chặn)
         const jobId = data.job.id as string;

@@ -1,4 +1,11 @@
-import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs';
+import type * as PdfjsTypes from 'pdfjs-dist/legacy/build/pdf.mjs';
+
+// pdf.js rất nặng (~100–200 MB khi nạp trên máy chủ) → chỉ nạp khi thật sự cần
+let pdfjsPromise: Promise<typeof PdfjsTypes> | null = null;
+function loadPdfjs(): Promise<typeof PdfjsTypes> {
+  pdfjsPromise ??= import('pdfjs-dist/legacy/build/pdf.mjs');
+  return pdfjsPromise;
+}
 import { cleanPdfEnglishText } from '../text/textFix.ts';
 
 export type BlockRole =
@@ -96,6 +103,7 @@ interface RawLine {
  * Mở tài liệu PDF với pdfjs-dist và lấy tổng số trang.
  */
 export async function getPdfPageCount(pdfBytes: Uint8Array): Promise<number> {
+  const pdfjsLib = await loadPdfjs();
   const loadingTask = pdfjsLib.getDocument({
     data: new Uint8Array(pdfBytes),
     useSystemFonts: true,
@@ -116,6 +124,7 @@ export async function extractPdfPages(
   pdfBytes: Uint8Array,
   pageNumbers: number[]
 ): Promise<ExtractedPage[]> {
+  const pdfjsLib = await loadPdfjs();
   const loadingTask = pdfjsLib.getDocument({
     data: new Uint8Array(pdfBytes),
     useSystemFonts: true,
@@ -126,9 +135,33 @@ export async function extractPdfPages(
   });
 
   const doc = await loadingTask.promise;
-  const results: ExtractedPage[] = [];
-
   try {
+    return await extractPagesFromDoc(doc, pageNumbers);
+  } finally {
+    await loadingTask.destroy();
+  }
+}
+
+/** Mở PDF một lần để tách nhiều lô trang (dùng cho trình duyệt, tránh chép lại cả file mỗi lô) */
+export async function openPdfForExtraction(pdfBytes: Uint8Array) {
+  const pdfjsLib = await loadPdfjs();
+  const loadingTask = pdfjsLib.getDocument({
+    data: pdfBytes,
+    useSystemFonts: true,
+    disableFontFace: true,
+    fontExtraProperties: true,
+    verbosity: 0,
+  });
+  const doc = await loadingTask.promise;
+  return { doc, destroy: () => loadingTask.destroy() };
+}
+
+type PdfDoc = Awaited<ReturnType<typeof PdfjsTypes.getDocument>['promise']>;
+
+/** Tách bố cục + chữ của các trang chỉ định từ một tài liệu đã mở */
+export async function extractPagesFromDoc(doc: PdfDoc, pageNumbers: number[]): Promise<ExtractedPage[]> {
+  const results: ExtractedPage[] = [];
+  {
     for (const pageNum of pageNumbers) {
       if (pageNum < 1 || pageNum > doc.numPages) continue;
       const page = await doc.getPage(pageNum);
@@ -179,9 +212,8 @@ export async function extractPdfPages(
       );
       pageData.imageRects = imageRects;
       results.push(pageData);
+      page.cleanup();
     }
-  } finally {
-    await loadingTask.destroy();
   }
 
   return results;
@@ -233,7 +265,7 @@ async function extractFilledRectangles(page: any): Promise<{ rects: FilledRect[]
   const images: LineRect[] = [];
   try {
     const opList = await page.getOperatorList();
-    const OPS = pdfjsLib.OPS;
+    const OPS = (await loadPdfjs()).OPS;
     let currentColor: RgbColor = { r: 1, g: 1, b: 1 };
     let currentCtm = [1, 0, 0, 1, 0, 0];
     const stateStack: Array<{ color: RgbColor; ctm: number[] }> = [];

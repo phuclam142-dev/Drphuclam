@@ -29,9 +29,9 @@ const PORT = Number(process.env.DICHSACH_PORT || process.env.PORT || 3000);
 const HOST = process.env.DICHSACH_HOST || '0.0.0.0';
 const isProduction = process.env.NODE_ENV === 'production';
 
-// Multer lưu tạm trong bộ nhớ có giới hạn dung lượng nghiêm ngặt
+// Multer ghi thẳng file tải lên xuống thư mục tạm (không giữ cả cuốn sách 50–100 MB trong RAM)
 const pdfUpload = multer({
-  storage: multer.memoryStorage(),
+  storage: multer.diskStorage({}),
   limits: { fileSize: 100 * 1024 * 1024 }, // tối đa 100MB cho sách y khoa dài
   fileFilter: (_req, file, cb) => {
     const ext = path.extname(file.originalname).toLowerCase();
@@ -116,25 +116,42 @@ async function startServer() {
 
   app.post('/api/books/upload', pdfUpload.single('file'), async (req, res) => {
     try {
-      if (!req.file || !req.file.buffer) {
+      if (!req.file || !req.file.path) {
         return res.status(400).json({ error: 'Vui lòng chọn một tệp PDF hợp lệ' });
       }
+      const tmpPath = req.file.path;
+      const cleanupTmp = () => { try { fs.unlinkSync(tmpPath); } catch { /* đã chuyển */ } };
 
-      // Kiểm tra magic header %PDF
-      const header = req.file.buffer.subarray(0, 5).toString('ascii');
-      if (!header.startsWith('%PDF')) {
+      // Kiểm tra magic header %PDF (chỉ đọc 5 byte đầu)
+      const head = Buffer.alloc(5);
+      const hfd = fs.openSync(tmpPath, 'r');
+      fs.readSync(hfd, head, 0, 5, 0);
+      fs.closeSync(hfd);
+      if (!head.toString('ascii').startsWith('%PDF')) {
+        cleanupTmp();
         return res.status(400).json({ error: 'Tệp tải lên không đúng chuẩn cấu trúc PDF' });
       }
 
-      const totalPages = await getPdfPageCount(new Uint8Array(req.file.buffer));
+      // Trình duyệt đã đếm số trang bằng pdf.js và gửi kèm → máy chủ khỏi mở file nặng.
+      // Không có thì mới tự đếm (nạp pdf.js tốn nhiều RAM).
+      let totalPages = Number(req.body?.pageCount);
+      if (!Number.isInteger(totalPages) || totalPages <= 0 || totalPages > 10000) {
+        totalPages = await getPdfPageCount(new Uint8Array(fs.readFileSync(tmpPath)));
+      }
       if (totalPages <= 0) {
+        cleanupTmp();
         return res.status(400).json({ error: 'Không đọc được trang nào từ tệp PDF này' });
       }
 
       const bookId = `book_${crypto.randomUUID().replace(/-/g, '').slice(0, 14)}`;
       const bookDir = getSafeBookDir(bookId);
       fs.mkdirSync(bookDir, { recursive: true });
-      fs.writeFileSync(path.join(bookDir, 'original.pdf'), req.file.buffer);
+      try {
+        fs.renameSync(tmpPath, path.join(bookDir, 'original.pdf'));
+      } catch {
+        fs.copyFileSync(tmpPath, path.join(bookDir, 'original.pdf'));
+        cleanupTmp();
+      }
 
       // Giải mã tên file UTF-8 an toàn từ multer latin1
       const decodedName = Buffer.from(req.file.originalname, 'latin1').toString('utf8');
@@ -256,7 +273,7 @@ async function startServer() {
 
   app.post('/api/translate', (req, res) => {
     try {
-      const { bookId, pageMode, customRange, bilingual, useGlossary, clientRender, clientTranslate } = req.body ?? {};
+      const { bookId, pageMode, customRange, bilingual, useGlossary, clientRender, clientTranslate, clientExtract } = req.body ?? {};
       if (typeof bookId !== 'string' || !bookId.trim()) {
         return res.status(400).json({ error: 'Thiếu mã sách PDF cần dịch' });
       }
@@ -271,6 +288,7 @@ async function startServer() {
         useGlossary: useGlossary !== false,
         clientRender: clientRender === true,
         clientTranslate: clientTranslate === true,
+        clientExtract: clientExtract === true,
       });
 
       res.json({ job });
@@ -341,6 +359,14 @@ async function startServer() {
     res.json({ ok });
   });
 
+  // ---- Trình duyệt gửi các trang đã tách chữ (chế độ máy chủ nhẹ) ----
+  app.post('/api/jobs/:jobId/pages', (req, res) => {
+    const pages = Array.isArray(req.body?.pages) ? req.body.pages : [];
+    const queued = jobManager.pushClientPages(req.params.jobId, pages, req.body?.done === true);
+    if (queued === null) return res.status(404).json({ error: 'Phiên dịch không nhận trang' });
+    res.json({ ok: true, queued });
+  });
+
   // ---- Dịch qua trình duyệt người dùng ----
   // Trình duyệt lấy các đoạn cần dịch (chờ tối đa 8 giây nếu chưa có); done=true khi hết bước dịch
   app.get('/api/jobs/:jobId/translate-queue', async (req, res) => {
@@ -379,29 +405,38 @@ async function startServer() {
   });
 
   const renderResultUpload = multer({
-    storage: multer.memoryStorage(),
-    limits: { fileSize: 400 * 1024 * 1024, files: 2 },
+    storage: multer.diskStorage({}), // ghi thẳng xuống đĩa, không giữ vài trăm MB trong RAM
+    limits: { fileSize: 600 * 1024 * 1024, files: 2 },
   }).fields([{ name: 'vi', maxCount: 1 }, { name: 'bilingual', maxCount: 1 }]);
+
+  const isPdfFile = (p: string) => {
+    const b = Buffer.alloc(5);
+    const fd = fs.openSync(p, 'r');
+    fs.readSync(fd, b, 0, 5, 0);
+    fs.closeSync(fd);
+    return b.toString('ascii') === '%PDF-';
+  };
 
   // Trình duyệt gửi PDF đã dựng xong
   app.post('/api/jobs/:jobId/render-result', renderResultUpload, (req, res) => {
+    const files = (req.files ?? {}) as Record<string, Express.Multer.File[]>;
+    const vi = files.vi?.[0];
+    const bi = files.bilingual?.[0];
+    const cleanup = () => [vi, bi].forEach((f) => { if (f) try { fs.unlinkSync(f.path); } catch { /* đã chuyển */ } });
     try {
-      const files = (req.files ?? {}) as Record<string, Express.Multer.File[]>;
-      const vi = files.vi?.[0];
-      if (!vi || vi.buffer.subarray(0, 5).toString() !== '%PDF-') {
+      if (!vi || !isPdfFile(vi.path)) {
+        cleanup();
         return res.status(400).json({ error: 'Thiếu file PDF bản dịch' });
       }
-      const bi = files.bilingual?.[0];
-      if (bi && bi.buffer.subarray(0, 5).toString() !== '%PDF-') {
+      if (bi && !isPdfFile(bi.path)) {
+        cleanup();
         return res.status(400).json({ error: 'File song ngữ không hợp lệ' });
       }
-      jobManager.acceptClientResult(
-        req.params.jobId,
-        new Uint8Array(vi.buffer),
-        bi ? new Uint8Array(bi.buffer) : null
-      );
+      jobManager.acceptClientResult(req.params.jobId, vi.path, bi ? bi.path : null);
+      cleanup();
       res.json({ ok: true, job: jobManager.getJob(req.params.jobId) });
     } catch (err) {
+      cleanup();
       res.status(400).json({ error: err instanceof Error ? err.message : 'Không lưu được kết quả' });
     }
   });

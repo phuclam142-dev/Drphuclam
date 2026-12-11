@@ -42,6 +42,8 @@ export interface TranslationJobState {
   hasBilingual: boolean;
   /** Đang dịch qua trình duyệt người dùng */
   clientTranslate: boolean;
+  /** Trình duyệt tự tách chữ */
+  clientExtract: boolean;
   message: string;
   startedAt: number;
   finishedAt: number | null;
@@ -58,6 +60,8 @@ export interface StartJobOptions {
   clientRender?: boolean;
   /** Gọi Google Dịch từ trình duyệt người dùng (máy chủ bị Google chặn/giới hạn) */
   clientTranslate?: boolean;
+  /** Trình duyệt tự tách chữ/bố cục bằng pdf.js và gửi lên (máy chủ không mở file PDF → không tràn RAM) */
+  clientExtract?: boolean;
 }
 
 export function parsePageRange(
@@ -116,6 +120,29 @@ class TranslationJobManager {
   private cancelledIds = new Set<string>();
   /** Phiên đã dịch xong, đang chờ trình duyệt dựng PDF */
   private awaiting = new Map<string, { bookDir: string; options: StartJobOptions }>();
+  /** Trang do trình duyệt tách sẵn, chờ dịch */
+  private pageQueues = new Map<
+    string,
+    { pages: ExtractedPage[]; done: boolean; lastPush: number; wake?: () => void }
+  >();
+
+  /** Trình duyệt gửi một lô trang đã tách; trả số trang đang chờ để trình duyệt tự điều tốc */
+  public pushClientPages(jobId: string, pages: ExtractedPage[], done: boolean): number | null {
+    const q = this.pageQueues.get(jobId);
+    if (!q) return null;
+    const job = this.jobs.get(jobId);
+    const allowed = new Set(job?.pageNumbers ?? []);
+    for (const p of pages) {
+      if (p && typeof p.pageNumber === 'number' && allowed.has(p.pageNumber) && Array.isArray(p.blocks) && p.blocks.length < 5000) {
+        q.pages.push(p);
+      }
+    }
+    q.done = q.done || done;
+    q.lastPush = Date.now();
+    q.wake?.();
+    return q.pages.length;
+  }
+
   /** Cầu nối dịch qua trình duyệt cho từng phiên */
   private remotes = new Map<string, RemoteTranslator>();
 
@@ -151,6 +178,8 @@ class TranslationJobManager {
     }
     this.cancelledIds.add(jobId);
     this.closeRemote(jobId);
+    this.pageQueues.get(jobId)?.wake?.();
+    this.pageQueues.delete(jobId);
     job.status = 'cancelled';
     job.message = 'Đã hủy tiến trình dịch theo yêu cầu.';
     job.finishedAt = Date.now();
@@ -188,6 +217,7 @@ class TranslationJobManager {
       providerCounts: { google: 0, edge: 0, cache: 0, glossary: 0, fallback: 0 },
       hasBilingual: options.bilingual,
       clientTranslate: Boolean(options.clientTranslate),
+      clientExtract: Boolean(options.clientExtract),
       message: 'Đang khởi tạo tiến trình trích xuất PDF…',
       startedAt: Date.now(),
       finishedAt: null,
@@ -200,7 +230,12 @@ class TranslationJobManager {
     this.emitUpdate(job);
 
     // Chạy bất đồng bộ không chặn HTTP request
-    void this.runJobPipeline(job, origPath, bookDir, options);
+    if (options.clientExtract) {
+      this.pageQueues.set(jobId, { pages: [], done: false, lastPush: Date.now() });
+      void this.runClientPagesPipeline(job, bookDir, options);
+    } else {
+      void this.runJobPipeline(job, origPath, bookDir, options);
+    }
     return job;
   }
 
@@ -334,6 +369,107 @@ class TranslationJobManager {
     }
   }
 
+  /**
+   * Chế độ nhẹ cho máy chủ: trình duyệt tách chữ và gửi từng lô trang; máy chủ dịch (kèm thuật ngữ, bộ đệm)
+   * và ghi kết quả từng trang xuống ổ đĩa ngay, không giữ cả cuốn sách trong RAM.
+   */
+  private async runClientPagesPipeline(job: TranslationJobState, bookDir: string, options: StartJobOptions) {
+    const q = this.pageQueues.get(job.id)!;
+    const outPath = path.join(bookDir, 'payloads.json');
+    let fd: number | null = null;
+    try {
+      job.status = 'extracting';
+      job.percent = 3;
+      job.message = `Trình duyệt của bạn đang tách chữ và bố cục (${job.pageNumbers.length} trang)…`;
+      this.emitUpdate(job);
+
+      fd = fs.openSync(outPath, 'w');
+      fs.writeSync(
+        fd,
+        `{"pageNumbers":${JSON.stringify(job.pageNumbers)},"bilingual":${options.bilingual ? 'true' : 'false'},"payloads":[`
+      );
+      let first = true;
+      let pagesDone = 0;
+      const total = job.pageNumbers.length;
+      const remote = this.remotes.get(job.id) ?? null;
+      const CONCURRENCY = remote ? 16 : 3;
+      const IDLE_LIMIT = 5 * 60_000;
+
+      while (true) {
+        if (this.isCancelled(job.id)) return;
+        if (q.pages.length === 0) {
+          if (q.done) break;
+          if (Date.now() - q.lastPush > IDLE_LIMIT) {
+            throw new Error('Trình duyệt ngừng gửi trang quá 5 phút (có thể đã đóng tab). Hãy mở lại và bấm dịch lại.');
+          }
+          await new Promise<void>((resolve) => {
+            const t = setTimeout(resolve, 5000);
+            q.wake = () => { clearTimeout(t); resolve(); };
+          });
+          q.wake = undefined;
+          continue;
+        }
+
+        const ep = q.pages.shift()!;
+        job.status = 'translating';
+        job.currentPage = ep.pageNumber;
+        const blocks = ep.blocks.filter((b) => {
+          if (!isOverlayableBlock(b, ep)) return false;
+          const src = b.role === 'toc' ? (b.tocTitle ?? b.text) : b.text;
+          return !shouldSkipTranslation(src);
+        });
+        job.totalBlocks += blocks.length;
+        const entries: TranslatedBlockEntry[] = new Array(blocks.length);
+
+        for (let bStart = 0; bStart < blocks.length; bStart += CONCURRENCY) {
+          if (this.isCancelled(job.id)) return;
+          const slice = blocks.slice(bStart, bStart + CONCURRENCY);
+          await Promise.all(
+            slice.map(async (blk, localIdx) => {
+              const sourceText = blk.role === 'toc' ? (blk.tocTitle ?? blk.text) : blk.text;
+              const res = await translationEngine.translateBlock(sourceText, options.useGlossary, remote?.translate);
+              entries[bStart + localIdx] = { block: blk, translatedText: res.text };
+              job.completedBlocks += 1;
+              job.activeProvider = res.provider;
+              job.providerCounts[res.provider] = (job.providerCounts[res.provider] ?? 0) + 1;
+            })
+          );
+        }
+
+        const payload: PageTranslationPayload = { pageNumber: ep.pageNumber, extracted: ep, entries: entries.filter(Boolean) };
+        fs.writeSync(fd, (first ? '' : ',') + JSON.stringify(payload));
+        first = false;
+        pagesDone += 1;
+        job.percent = Math.min(84, 4 + Math.round((pagesDone / total) * 80));
+        job.message = `Đang dịch trang ${ep.pageNumber} (${pagesDone}/${total}) — ${job.completedBlocks} khối`;
+        this.emitUpdate(job);
+      }
+
+      fs.writeSync(fd, ']}');
+      fs.closeSync(fd);
+      fd = null;
+      this.closeRemote(job.id);
+      this.pageQueues.delete(job.id);
+
+      this.awaiting.set(job.id, { bookDir, options });
+      job.status = 'awaiting_render';
+      job.percent = 85;
+      job.message = 'Đã dịch xong. Trình duyệt của bạn đang dựng sách PDF…';
+      this.emitUpdate(job);
+    } catch (err) {
+      if (fd !== null) { try { fs.closeSync(fd); } catch { /* ignore */ } }
+      this.closeRemote(job.id);
+      this.pageQueues.delete(job.id);
+      if (this.isCancelled(job.id)) return;
+      const msg = err instanceof Error ? err.message : 'Đã xảy ra lỗi khi dịch';
+      job.status = 'error';
+      job.error = msg;
+      job.message = msg;
+      job.finishedAt = Date.now();
+      this.emitUpdate(job);
+    }
+  }
+
   /** Dựng PDF trên máy chủ (cách cũ, dùng làm dự phòng) */
   private async renderOnServerFrom(
     job: TranslationJobState,
@@ -376,13 +512,18 @@ class TranslationJobManager {
     job: TranslationJobState,
     bookDir: string,
     options: StartJobOptions,
-    viBytes: Uint8Array,
-    bilingualBytes: Uint8Array | null
+    viBytes: Uint8Array | string,
+    bilingualBytes: Uint8Array | string | null
   ) {
-    fs.writeFileSync(path.join(bookDir, 'translated_vi.pdf'), viBytes);
+    // Dữ liệu là đường dẫn file tạm (trình duyệt gửi lên) thì chuyển file, không đọc vào RAM
+    const put = (target: string, src: Uint8Array | string) => {
+      if (typeof src !== 'string') return fs.writeFileSync(target, src);
+      try { fs.renameSync(src, target); } catch { fs.copyFileSync(src, target); }
+    };
+    put(path.join(bookDir, 'translated_vi.pdf'), viBytes);
     const bilingualPath = path.join(bookDir, 'bilingual.pdf');
     if (bilingualBytes) {
-      fs.writeFileSync(bilingualPath, bilingualBytes);
+      put(bilingualPath, bilingualBytes);
     } else if (fs.existsSync(bilingualPath)) {
       try { fs.unlinkSync(bilingualPath); } catch { /* ignore */ }
     }
@@ -437,7 +578,7 @@ class TranslationJobManager {
   }
 
   /** Trình duyệt gửi PDF đã dựng xong */
-  public acceptClientResult(jobId: string, viBytes: Uint8Array, bilingualBytes: Uint8Array | null) {
+  public acceptClientResult(jobId: string, viBytes: Uint8Array | string, bilingualBytes: Uint8Array | string | null) {
     const job = this.jobs.get(jobId);
     const w = this.awaiting.get(jobId);
     if (!job || !w || job.status !== 'awaiting_render') throw new Error('Phiên dịch không ở trạng thái chờ dựng PDF');

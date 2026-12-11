@@ -48,6 +48,7 @@ export interface TranslationJob {
   providerCounts: Record<TranslationProvider, number>;
   hasBilingual: boolean;
   clientTranslate?: boolean;
+  clientExtract?: boolean;
   message: string;
   startedAt: number;
   finishedAt: number | null;
