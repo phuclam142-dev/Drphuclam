@@ -389,6 +389,22 @@ const AESTHETIC_STUDY_MODULES = [
       '178 câu MCQ chuẩn Sau đại học cân bằng 4 đáp án & 55 ca Spot Test OSCE ẩn chú thích gốc',
       '97 Slide bài giảng 16:9, 29 câu Tự luận/Case kèm Rubric 10 điểm và 111 Flashcards thuật ngữ Anh–Việt'
     ]
+  },
+  {
+    slug: 'laser-da-lieu',
+    title: 'Nguyên lý & Lựa chọn Điều trị Laser trong Da liễu (Lee 2020) — Tự học',
+    shortTitle: 'Laser trong Da liễu (Lee 2020)',
+    subtitle: 'Principles and Choice of Laser Treatment in Dermatology (bản dịch DA LIỄU THẨM MỸ GROUP) · 12 chương · Chú trọng da châu Á',
+    badge: 'Thẩm mỹ nội khoa · Laser',
+    accent: '#b45309',
+    stats: '12 chương · 115 slide · 285 MCQ · 70 ca lâm sàng · 46 tự luận · 247 thuật ngữ · 161 hình',
+    appUrl: '/apps/tu-hoc/laser-da-lieu/index.html?v=1',
+    description: 'Ứng dụng tự học 12 chương về laser trong da liễu, chú trọng da châu Á: nguyên lý laser, tương tác laser–mô, quang nhiệt chọn lọc, tăng sắc tố sau viêm, da sẫm màu, laser mạch máu, sắc tố, triệt lông, trẻ hóa không xâm lấn, laser xâm lấn & vi điểm, sẹo và nám.',
+    highlights: [
+      'Tóm tắt có cấu trúc 12 chương, bảng thông số và lưu ý lâm sàng kèm 161 hình minh họa',
+      '285 câu MCQ cân bằng 4 đáp án & 70 ca lâm sàng chọn laser/thông số',
+      '115 slide, 46 câu tự luận kèm rubric 10 điểm và 247 flashcards Anh–Việt'
+    ]
   }
 ];
 
