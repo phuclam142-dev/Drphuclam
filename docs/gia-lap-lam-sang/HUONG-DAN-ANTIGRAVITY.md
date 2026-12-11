@@ -16,6 +16,7 @@ Dành cho Antigravity hoặc công cụ khác. Đọc trước `QUY-TAC-BIEN-SOA
    - Chỉ dùng dữ kiện có trong tư liệu. Thiếu dữ kiện cho một bước thì bỏ bước đó, **không bịa**.
    - Dựng 3–6 bước: chẩn đoán → cận lâm sàng (nếu nguồn có) → xử trí → theo dõi/tư vấn/biến chứng (nếu nguồn có).
    - Nhánh hệ quả và kết thúc xấu được phép dựng thêm, nhưng phải ghi vào `tham_dinh.can_kiem_tra`.
+   - **Dữ kiện cận lâm sàng** (mục 2b của quy tắc): xét nghiệm có sẵn lúc khám đưa vào `can_lam_sang` (hiện ngay); xét nghiệm người học chỉ định thì kết quả đưa vào `ket_qua_cls` của lựa chọn, ghi nguồn `sach`/`suy-luan`/`gia-lap`. Ưu tiên số liệu của sách; không có thì ghi định tính (`suy-luan`); chỉ dựng (`gia-lap`) khi bước cần mà sách không có, và ghi vào `can_kiem_tra`. Ca không có xét nghiệm nào phải ghi `ly_do_khong_cls`.
    - `tham_dinh.trang_thai = "cho-tham-dinh"`, `nguoi_bien_soan.ten = "Antigravity (AI)"`, `nguoi_tham_dinh = []`, thêm 1 dòng `lich_su`.
 3. Thêm `{ "id": "ca-NNN", "file": "ca-NNN.json", "cong_khai": true }` vào `cases/index.json` (giữ thứ tự số ca).
 4. `node scripts/validate-gia-lap.js ca-NNN` → sửa đến khi **0 lỗi**. Cảnh báo về số trang và bản quyền ảnh được phép còn lại; cảnh báo “đáp án dài gấp 2 lần” phải sửa.

@@ -23,4 +23,9 @@ assert.match(run(c => { c.hinh_anh[0].file = 'images/khong-ton-tai.jpg'; }), /kh
 assert.match(run(c => { c.buoc[0].lua_chon[1].diem = 2; }), /diem/);
 assert.match(run(c => { c.nguon[0].cach_dung = 'nguyen-van-co-phep'; }), /giay_phep/);
 assert.match(run(c => { c.tham_dinh.trang_thai = 'nhap'; }), /cong_khai/);
+assert.match(run(c => { delete c.buoc[2].lua_chon[0].ket_qua_cls; }), /bước cận lâm sàng phải cho kết quả/);
+assert.match(run(c => { c.buoc[2].lua_chon[0].ket_qua_cls = [['PCR', 'Dương tính', 'bia']]; }), /ket_qua_cls\[0\]/);
+assert.match(run(c => { c.buoc.forEach(s => s.lua_chon.forEach(o => { delete o.ket_qua_cls; })); c.buoc[2].loai = 'xu-tri'; }), /thiếu dữ kiện cận lâm sàng/);
+assert.match(run(c => { c.buoc[0].tinh_huong += ' (xem bảng)'; }), /xem bảng/);
+assert.match(run(c => { c.tham_dinh.can_kiem_tra = c.tham_dinh.can_kiem_tra.filter(x => !/giả lập/i.test(x)); }), /giả lập/);
 console.log('GIA_LAP_VALIDATOR_TESTS_PASSED');

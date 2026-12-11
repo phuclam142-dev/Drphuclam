@@ -128,7 +128,19 @@
           "tac_dong": {
             "ghi_chu": "Test áp niken dương tính; khóa thắt lưng thử DMG đổi hồng."
           },
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "Test áp (đọc ngày 3 và ngày 5)",
+              "Dương tính với niken sulfat",
+              "suy-luan"
+            ],
+            [
+              "Thử DMG trên khóa thắt lưng",
+              "Đổi màu hồng (có niken)",
+              "suy-luan"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -256,6 +268,7 @@
     "can_kiem_tra": [
       "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
       "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Kết quả test áp và DMG là suy ra từ chẩn đoán của sách (sách có ảnh test áp dương tính), không có số liệu cụ thể.",
       "Bản dữ liệu cũ ghi thời điểm đọc test áp không nhất quán; ca này ghi \"đọc ngày 3 và ngày 5\": xác nhận với sách.",
       "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
     ],

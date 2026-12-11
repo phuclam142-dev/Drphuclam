@@ -89,6 +89,8 @@
   const MUC = { 'toi-uu': 'Tối ưu', 'chap-nhan': 'Chấp nhận được', 'duoi-chuan': 'Dưới chuẩn', 'nguy-hiem': 'Nguy hiểm' };
   const TD = { 'nhap': 'Bản nháp', 'cho-tham-dinh': 'Chờ thẩm định', 'can-sua': 'Cần sửa', 'da-tham-dinh': 'Đã thẩm định', 'ngung': 'Ngừng dùng' };
   const LOAI = { 'chan-doan': 'Chẩn đoán', 'can-lam-sang': 'Cận lâm sàng', 'xu-tri': 'Xử trí', 'theo-doi': 'Theo dõi', 'tu-van': 'Tư vấn' };
+  const NG = { 'sach': ['Sách', '#15803d'], 'suy-luan': ['Suy từ sách', '#0369a1'], 'gia-lap': ['Giả lập', '#b45309'] };
+  const kqTable = rows => `<table class="kv"><tr><th>Xét nghiệm</th><th>Kết quả</th><th>Nguồn</th></tr>${rows.map(r => `<tr><td>${esc(r[0])}</td><td><b>${esc(r[1])}</b></td><td><span class="badge" style="background:#fff;border:1px solid ${(NG[r[2]] || ['', '#64748b'])[1]};color:${(NG[r[2]] || ['', '#64748b'])[1]}">${esc((NG[r[2]] || [r[2] || ''])[0])}</span></td></tr>`).join('')}</table>`;
   const KT = { 'tot': 'Kết cục tốt', 'trung-binh': 'Kết cục trung bình', 'xau': 'Kết cục xấu' };
   const STORE = 'gia-lap-lam-sang-v1';
   const app = document.getElementById('app');
@@ -169,7 +171,7 @@
     const c = CASES.find(x => x.id === id);
     const init = c.trang_thai_ban_dau;
     S = { c, step: c.buoc_dau, state: { tinh_trang: init.tinh_trang, ghi_chu: init.ghi_chu || '', chi_so: Object.assign({}, init.chi_so) },
-      score: 0, max: maxScore(c), path: [], visited: new Set([c.buoc_dau]), chosen: null, order: null, changed: false };
+      score: 0, max: maxScore(c), path: [], results: [], visited: new Set([c.buoc_dau]), chosen: null, order: null, changed: false };
     homeBtn.style.display = '';
     renderCase();
     window.scrollTo(0, 0);
@@ -195,7 +197,9 @@
       <p><b>${esc(c.benh_nhan.gioi === 'nam' ? 'Nam' : 'Nữ')}, ${esc(c.benh_nhan.tuoi)}.</b> Lý do khám: ${esc(c.benh_nhan.ly_do_kham)}.</p>
       <p><b>Bệnh sử.</b> ${esc(c.benh_su)}</p>
       <p><b>Khám.</b> ${esc(c.kham)}</p>
+      ${!c.can_lam_sang && c.ly_do_khong_cls ? `<p class="muted"><b>Cận lâm sàng.</b> ${esc(c.ly_do_khong_cls)}</p>` : ''}
       ${lab ? `<p><b>Cận lâm sàng.</b> ${esc(lab.ghi_chu || '')}</p><table class="kv"><tr>${lab.cot.map(h => `<th>${esc(h)}</th>`).join('')}</tr>${lab.dong.map(r => `<tr>${r.map(x => `<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</table>` : (c.can_lam_sang ? '<p class="muted">Cận lâm sàng sẽ có ở bước sau.</p>' : '')}
+      ${S.results.length ? `<p style="margin-top:10px"><b>Kết quả xét nghiệm bạn đã chỉ định.</b></p>${kqTable(S.results)}` : ''}
       ${imgs.length ? `<div class="imgs" style="margin-top:10px">${imgs.map((im, i) => {
         const cap = revealed(im.hien_mo_ta_tu_buoc) ? im.mo_ta : `Hình ${i + 1} (mô tả hiện sau khi bạn quyết định)`;
         return `<figure><img src="${esc(im.file)}" alt="Hình lâm sàng ${i + 1}" data-cap="${esc(cap)}" loading="lazy"><figcaption>${esc(cap)}</figcaption></figure>`;
@@ -234,6 +238,7 @@
         return `<button class="opt ${cls}" data-id="${esc(o.id)}" ${done ? 'disabled' : ''}><span class="k">${'ABCDE'[i]}.</span>${esc(o.noi_dung)}${done && (o.id === S.chosen || o.muc === 'toi-uu') ? ` <span class="lbl m-${esc(o.muc)}">· ${esc(MUC[o.muc])}</span>` : ''}</button>`;
       }).join('')}</div>
       ${done ? `<div class="fb m-${esc(chosen.muc)}"><span class="lbl m-${esc(chosen.muc)}">${esc(MUC[chosen.muc])} (${chosen.diem > 0 ? '+' : ''}${chosen.diem} điểm)</span><div>${esc(chosen.phan_hoi)}</div></div>
+        ${(chosen.ket_qua_cls || []).length ? `<div class="fb"><b>Kết quả xét nghiệm.</b>${kqTable(chosen.ket_qua_cls)}</div>` : ''}
         <div class="fb"><b>Giải thích.</b> ${esc(st.giai_thich)}${srcs.length ? `<div class="muted" style="margin-top:6px">Nguồn: ${srcs.map(srcText).join('; ')}</div>` : ''}</div>
         <div style="margin-top:12px"><button class="btn" id="nextBtn">Tiếp tục →</button></div>`
       : `<button class="btn" id="okBtn" disabled>Xác nhận lựa chọn</button>`}
@@ -278,6 +283,7 @@
       const o = st.lua_chon.find(x => x.id === pick);
       S.chosen = pick; S.score += o.diem || 0;
       S.path.push({ step: st.id, cau_hoi: st.cau_hoi, noi_dung: o.noi_dung, muc: o.muc, best: (st.lua_chon.find(x => x.muc === 'toi-uu') || {}).noi_dung });
+      (o.ket_qua_cls || []).forEach(r => S.results.push(r));
       S.changed = applyEffect(o.tac_dong);
       renderCase();
     };

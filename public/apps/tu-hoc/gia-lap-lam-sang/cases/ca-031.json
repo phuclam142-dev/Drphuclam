@@ -68,8 +68,7 @@
         "Điện giải, ure, glucose",
         "Trong giới hạn"
       ]
-    ],
-    "hien_tu_buoc": "b2"
+    ]
   },
   "hinh_anh": [
     {
@@ -150,7 +149,24 @@
           "tac_dong": {
             "ghi_chu": "DIF: IgG, C3 dọc màng đáy."
           },
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "Mô bệnh học",
+              "Bọng nước dưới thượng bì",
+              "suy-luan"
+            ],
+            [
+              "Miễn dịch huỳnh quang trực tiếp",
+              "IgG và C3 lắng đọng dọc màng đáy",
+              "suy-luan"
+            ],
+            [
+              "Miễn dịch huỳnh quang gián tiếp",
+              "Có kháng thể IgG lưu hành kháng màng đáy",
+              "suy-luan"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -307,7 +323,19 @@
           "diem": 2,
           "phan_hoi": "Đúng. Ngứa không ban ở thai phụ cần loại trừ ứ mật, bệnh có nguy cơ cho thai.",
           "tac_dong": {},
-          "tiep": "@theo-diem"
+          "tiep": "@theo-diem",
+          "ket_qua_cls": [
+            [
+              "Acid mật huyết thanh",
+              "Bình thường",
+              "gia-lap"
+            ],
+            [
+              "Men gan, bilirubin",
+              "Bình thường",
+              "gia-lap"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -391,6 +419,7 @@
     "can_kiem_tra": [
       "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
       "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Kết quả acid mật ở bước 5 là giả lập.",
       "Bước 5 (ngứa tuần 30, kiểm tra acid mật) là tình huống giả lập dựa trên ý phân biệt ứ mật thai kỳ của nguồn.",
       "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
     ],

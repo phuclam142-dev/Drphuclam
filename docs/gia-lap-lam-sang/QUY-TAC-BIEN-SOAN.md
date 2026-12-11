@@ -32,8 +32,30 @@ Kiểm định: `node scripts/validate-gia-lap.js` phải in `GIA_LAP_VALID` (0 
 - Mỗi lựa chọn có `phan_hoi` giải thích vì sao đúng/sai cho chính lựa chọn đó. Mỗi bước có `giai_thich` chung và `nguon_ref`.
 - **Trạng thái bệnh nhân** thay đổi qua `tac_dong` của lựa chọn: `tinh_trang` (`on-dinh`, `cai-thien`, `nang-len`, `nguy-kich`, `khoi`), `ghi_chu`, `chi_so` (gộp đè từng khóa). Lựa chọn `nguy-hiem` nên làm `tinh_trang` xấu đi.
 - **Rẽ nhánh** bằng `tiep`: id bước kế, id kết thúc, hoặc `"@theo-diem"` (chọn kết thúc có `diem_toi_thieu` cao nhất mà tổng điểm đạt). Có thể thêm bước hệ quả (ví dụ `b1x` trong ca-003) để người học thấy hậu quả và còn cơ hội sửa sai.
+- Bước hệ quả (vd. `b1x`): chỉ các lựa chọn sai trỏ tới nó; lựa chọn đúng đi thẳng bước kế. Điểm của bước hệ quả không tính vào điểm tối đa.
 - Không có vòng lặp; mọi bước đều tới được; đi toàn bộ lựa chọn tối ưu phải tới kết thúc `tot`.
 - Kết thúc: ít nhất 1 `tot`, nên có 1 `xau`. `diem_hoc_tap`: 2–5 ý.
+
+## 2b. Dữ kiện cận lâm sàng (bắt buộc, validator kiểm)
+
+Người học phải có đủ dữ kiện để ra quyết định. Hai chỗ chứa dữ kiện:
+
+1. **`can_lam_sang`**: các xét nghiệm đã có khi bệnh nhân tới khám (công thức máu, sinh hóa, vi sinh đã làm…). **Hiện ngay từ đầu**, không đặt `hien_tu_buoc`, trừ khi người học phải tự chỉ định xét nghiệm đó (khi ấy dùng cách 2).
+2. **`ket_qua_cls`** trên lựa chọn: kết quả hiện ra khi người học chọn chỉ định xét nghiệm (máu, sinh hóa, mô bệnh học, miễn dịch huỳnh quang, vi sinh, chẩn đoán hình ảnh). Mỗi dòng `[tên xét nghiệm, kết quả, nguồn]`, nguồn là:
+   - `sach`: số liệu hoặc kết quả có trong sách cho chính ca này;
+   - `suy-luan`: suy ra từ chẩn đoán/giải thích của sách, không có số liệu (ghi định tính: "tăng", "dương tính");
+   - `gia-lap`: người biên soạn dựng thêm. Có dòng `gia-lap` thì **bắt buộc** ghi một mục chứa chữ "giả lập" trong `tham_dinh.can_kiem_tra`.
+   Kết quả được cộng dồn vào hồ sơ bệnh nhân, có nhãn nguồn.
+
+Validator báo **lỗi** khi:
+- bước `loai: "can-lam-sang"` mà lựa chọn tối ưu không có `ket_qua_cls`;
+- ca không có `can_lam_sang`, không có `ket_qua_cls` nào và không ghi `ly_do_khong_cls` (vì sao ca không có xét nghiệm, ví dụ "Chẩn đoán lâm sàng; sách không nêu xét nghiệm");
+- một bước nhắc "xem bảng" khi bảng chưa hiện hoặc không tồn tại;
+- `ket_qua_cls` sai định dạng; có `gia-lap` mà `can_kiem_tra` không nhắc phần giả lập.
+
+Validator **cảnh báo** khi phản hồi nhắc tới kết quả (dương tính, âm tính, PCR, cấy…) mà không có `ket_qua_cls`: hãy đưa kết quả vào bảng thay vì chỉ để trong lời phản hồi.
+
+Khoảng tham chiếu: chỉ ghi khi đúng tuổi, giới. Sách hoặc bản dữ liệu cũ đôi khi dùng khoảng của nam trưởng thành cho trẻ em/phụ nữ: bỏ cột tham chiếu, ghi "(tăng)/(giảm)" khi chắc chắn, và nhắc người thẩm định bổ sung.
 
 ## 3. Quy trình thẩm định
 
@@ -66,13 +88,15 @@ File `cases/ca-NNN.json` (NNN = số ca trong sách, 3 chữ số). Ảnh `image
   "trang_thai_ban_dau": { "tinh_trang": "nang-len", "ghi_chu": "…", "chi_so": { "Nhiệt độ": "38,5 °C" } },
   "benh_su": "…", "kham": "…",
   "can_lam_sang": null | { "ghi_chu": "…", "cot": ["Xét nghiệm","Kết quả"], "dong": [["…","…"]], "hien_tu_buoc": "b2" },
+  "ly_do_khong_cls": "(chỉ khi ca không có xét nghiệm nào)",
   "hinh_anh": [{ "id": "img1", "file": "images/ca-003-1.jpg", "mo_ta": "…", "hien_mo_ta_tu_buoc": "b2",
                  "nguon_ref": "src1", "ban_quyen": "sach-goc-chua-xin-phep|co-phep-nxb|giay-phep-mo|tu-chup-co-dong-y" }],
   "buoc_dau": "b1",
   "buoc": [{ "id": "b1", "loai": "chan-doan|can-lam-sang|xu-tri|theo-doi|tu-van",
              "tinh_huong": "…", "hinh_anh": ["img1"], "cau_hoi": "…",
              "lua_chon": [{ "id": "a", "noi_dung": "…", "muc": "toi-uu", "diem": 2, "phan_hoi": "…",
-                            "tac_dong": { "tinh_trang": "…", "ghi_chu": "…", "chi_so": {} }, "tiep": "b2" }],
+                            "tac_dong": { "tinh_trang": "…", "ghi_chu": "…", "chi_so": {} }, "tiep": "b2",
+                            "ket_qua_cls": [["PCR HSV", "Dương tính", "sach|suy-luan|gia-lap"]] }],
              "giai_thich": "…", "nguon_ref": ["src1"] }],
   "ket_thuc": [{ "id": "kt-tot", "loai": "tot|trung-binh|xau", "diem_toi_thieu": 6, "mo_ta": "…",
                  "trang_thai": { "tinh_trang": "khoi" } }],

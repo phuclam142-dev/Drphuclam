@@ -42,7 +42,23 @@
   },
   "benh_su": "Nam 56 tuổi, gốc Albania, 2 năm nay có các tổn thương màu tím không đau, không ngứa. Đầu tiên ở bàn chân, 4 tháng sau ghép gan vì viêm gan B; vài tháng gần đây lan lên chân, tay, thân. Đang dùng prednisolone và tacrolimus.",
   "kham": "Dát tím bờ rõ ở vai, cẳng tay, mu tay, bắp chân phải, bàn chân trái; ở bàn chân trái và mặt trong cẳng chân là mảng chắc, thâm nhiễm. Miệng, sinh dục, da đầu, móng bình thường. HIV âm tính, CT ngực bình thường.",
-  "can_lam_sang": null,
+  "can_lam_sang": {
+    "ghi_chu": "Đã có trước khi khám:",
+    "cot": [
+      "Xét nghiệm",
+      "Kết quả"
+    ],
+    "dong": [
+      [
+        "HIV",
+        "Âm tính"
+      ],
+      [
+        "CT ngực",
+        "Bình thường"
+      ]
+    ]
+  },
   "hinh_anh": [
     {
       "id": "img1",
@@ -122,7 +138,19 @@
           "tac_dong": {
             "ghi_chu": "Sinh thiết: sarcoma Kaposi, HHV-8 dương tính."
           },
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "Sinh thiết da",
+              "Tăng sinh tế bào hình thoi, khe mạch chứa hồng cầu: sarcoma Kaposi",
+              "suy-luan"
+            ],
+            [
+              "Nhuộm HHV-8",
+              "Dương tính",
+              "suy-luan"
+            ]
+          ]
         },
         {
           "id": "b",

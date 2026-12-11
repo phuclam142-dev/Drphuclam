@@ -76,8 +76,7 @@
         "CD4",
         "229"
       ]
-    ],
-    "hien_tu_buoc": "b3"
+    ]
   },
   "hinh_anh": [
     {
@@ -202,8 +201,8 @@
     },
     {
       "id": "b3",
-      "loai": "can-lam-sang",
-      "tinh_huong": "Kết quả ban đầu (xem bảng). Ure, bicarbonate, glucose bình thường.",
+      "loai": "chan-doan",
+      "tinh_huong": "Đánh giá mức độ nặng dựa trên bảng cận lâm sàng. Ure, bicarbonate, glucose bình thường.",
       "hinh_anh": [],
       "cau_hoi": "Điểm SCORTEN của bệnh nhân là bao nhiêu?",
       "lua_chon": [

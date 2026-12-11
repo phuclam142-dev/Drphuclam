@@ -206,6 +206,44 @@ function validateCase(c, file, ctx) {
     if (!endObj || endObj.loai !== 'tot') E(`đi theo toàn bộ lựa chọn tối ưu (điểm ${score}) không tới kết thúc "tot"`);
   }
 
+  // Dữ kiện cận lâm sàng
+  const NGUON_KQ = ['sach', 'suy-luan', 'gia-lap'];
+  let nKq = 0; let hasGiaLap = false;
+  const stepIdx = {}; steps.forEach((s, i) => { stepIdx[s.id] = i; });
+  const revealIdx = c.can_lam_sang && c.can_lam_sang.hien_tu_buoc ? stepIdx[c.can_lam_sang.hien_tu_buoc] : -1;
+  if (c.can_lam_sang && c.can_lam_sang.hien_tu_buoc) {
+    if (revealIdx === undefined) E(`can_lam_sang.hien_tu_buoc "${c.can_lam_sang.hien_tu_buoc}" không phải id bước`);
+    else W('can_lam_sang bị ẩn tới bước sau: chỉ ẩn khi người học phải tự chỉ định; khi đó nên đưa vào ket_qua_cls của lựa chọn');
+  }
+  steps.forEach((s, i) => {
+    const texts = [s.tinh_huong, s.cau_hoi].concat((s.lua_chon || []).map(o => o.phan_hoi));
+    if (texts.some(t => /xem bảng/i.test(t || ''))) {
+      if (!c.can_lam_sang) E(`buoc ${s.id}: nhắc "xem bảng" nhưng ca không có can_lam_sang`);
+      else if (revealIdx > i) E(`buoc ${s.id}: nhắc "xem bảng" nhưng bảng chỉ hiện từ bước ${c.can_lam_sang.hien_tu_buoc}`);
+    }
+    (s.lua_chon || []).forEach(o => {
+      const ow = `buoc ${s.id}.lua_chon ${o.id}`;
+      if (o.ket_qua_cls !== undefined) {
+        if (!Array.isArray(o.ket_qua_cls) || !o.ket_qua_cls.length) E(`${ow}.ket_qua_cls phải là mảng không rỗng`);
+        else o.ket_qua_cls.forEach((r, k) => {
+          if (!Array.isArray(r) || r.length !== 3 || !isStr(r[0]) || !isStr(r[1]) || !NGUON_KQ.includes(r[2])) E(`${ow}.ket_qua_cls[${k}] phải là [tên, kết quả, ${NGUON_KQ.join('|')}]`);
+          else { nKq++; if (r[2] === 'gia-lap') hasGiaLap = true; }
+        });
+      } else if (/dương tính|âm tính|PCR|cấy|kết quả/i.test(((o.tac_dong || {}).ghi_chu || '') + ' ' + (o.phan_hoi || ''))) {
+        W(`${ow}: phản hồi nhắc tới kết quả xét nghiệm nhưng không có ket_qua_cls`);
+      }
+    });
+    if (s.loai === 'can-lam-sang') {
+      const best = (s.lua_chon || []).filter(o => o.muc === 'toi-uu');
+      if (best.some(o => !Array.isArray(o.ket_qua_cls) || !o.ket_qua_cls.length)) E(`buoc ${s.id}: bước cận lâm sàng phải cho kết quả (ket_qua_cls) ở lựa chọn tối ưu`);
+    }
+  });
+  if (!c.can_lam_sang && nKq === 0 && !isStr(c.ly_do_khong_cls)) E('thiếu dữ kiện cận lâm sàng: cần can_lam_sang, ket_qua_cls hoặc ly_do_khong_cls (vì sao không có)');
+  if (hasGiaLap) {
+    const ck = ((c.tham_dinh || {}).can_kiem_tra || []).join(' ');
+    if (!/giả lập/i.test(ck)) E('có kết quả "gia-lap" nhưng tham_dinh.can_kiem_tra chưa ghi mục nào về phần giả lập');
+  }
+
   if (!Array.isArray(c.diem_hoc_tap) || c.diem_hoc_tap.length < 2) E('diem_hoc_tap: cần ít nhất 2 điểm');
 
   // Thẩm định

@@ -118,7 +118,14 @@
           "tac_dong": {
             "ghi_chu": "Chẩn đoán được sửa nhờ xét nghiệm."
           },
-          "tiep": "b2"
+          "tiep": "b2",
+          "ket_qua_cls": [
+            [
+              "PCR từ dịch mụn nước",
+              "HSV-1 dương tính",
+              "suy-luan"
+            ]
+          ]
         }
       ],
       "giai_thich": "Chàm dạng herpes là nhiễm HSV lan rộng trên nền da hàng rào kém (thường là chàm cơ địa). Dấu hiệu gợi ý: tổn thương đơn dạng tròn nhỏ dạng đục lỗ, đau hơn ngứa, kèm sốt, mệt và hạch to; không đáp ứng với các bước tăng thuốc bôi quen thuộc.",
@@ -191,7 +198,19 @@
           "tac_dong": {
             "ghi_chu": "Đã lấy bệnh phẩm. PCR sau đó: HSV-1 dương tính; cấy: Staphylococcus aureus nhạy methicillin."
           },
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "PCR HSV từ dịch mụn nước",
+              "HSV-1 dương tính",
+              "suy-luan"
+            ],
+            [
+              "Cấy vi khuẩn, kháng sinh đồ",
+              "Staphylococcus aureus nhạy methicillin",
+              "gia-lap"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -206,7 +225,19 @@
               "Nhiệt độ": "39,0 °C"
             }
           },
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "PCR HSV từ dịch mụn nước",
+              "HSV-1 dương tính",
+              "suy-luan"
+            ],
+            [
+              "Cấy vi khuẩn, kháng sinh đồ",
+              "Staphylococcus aureus nhạy methicillin",
+              "gia-lap"
+            ]
+          ]
         },
         {
           "id": "c",
@@ -215,7 +246,14 @@
           "diem": 0,
           "phan_hoi": "Sinh thiết không cần thiết khi phết dịch làm PCR đủ để xác nhận, và gây thêm đau cho trẻ.",
           "tac_dong": {},
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "Sinh thiết da",
+              "Mụn nước trong thượng bì, tế bào nhiễm virus (phù hợp HSV)",
+              "suy-luan"
+            ]
+          ]
         },
         {
           "id": "d",
@@ -224,7 +262,14 @@
           "diem": 0,
           "phan_hoi": "Không giúp chẩn đoán hay xử trí đợt cấp này.",
           "tac_dong": {},
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "IgE toàn phần",
+              "Tăng (phù hợp cơ địa, không giúp chẩn đoán đợt cấp)",
+              "gia-lap"
+            ]
+          ]
         }
       ],
       "giai_thich": "Xác nhận chẩn đoán bằng phết dịch mụn nước hoặc vết trợt làm PCR HSV, miễn dịch huỳnh quang hoặc nuôi cấy virus; đồng thời cấy vi khuẩn để phát hiện bội nhiễm.",
@@ -393,6 +438,7 @@
     "can_kiem_tra": [
       "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
       "Các nhánh hệ quả (b1x, kết thúc xấu, viêm giác mạc ngày 2) là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Kết quả PCR suy ra từ chẩn đoán của sách; kết quả cấy vi khuẩn, IgE, sinh thiết là giả lập.",
       "Liều aciclovir tĩnh mạch theo cân nặng chưa ghi: quyết định có thêm hay không.",
       "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
     ],

@@ -68,8 +68,7 @@
         "Bổ thể C4",
         "5 mg/dL (giảm)"
       ]
-    ],
-    "hien_tu_buoc": "b2"
+    ]
   },
   "hinh_anh": [
     {
@@ -150,7 +149,19 @@
           "tac_dong": {
             "ghi_chu": "C1-INH giảm; đang chờ kết quả sinh thiết hạch."
           },
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "Nồng độ và chức năng C1-INH",
+              "Giảm",
+              "suy-luan"
+            ],
+            [
+              "Điện di protein, LDH, β2-microglobulin, CT, sinh thiết hạch",
+              "Đang chờ",
+              "gia-lap"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -288,6 +299,7 @@
     "can_kiem_tra": [
       "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
       "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Kết quả C1-INH giảm là suy ra từ chẩn đoán của sách; kết quả tìm u lympho chưa có trong sách.",
       "Thuốc điều trị cắt cơn đặc hiệu (C1-INH cô đặc, icatibant) không có trong tư liệu nguồn nên không đưa vào; xác nhận có bổ sung hay không.",
       "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
     ],

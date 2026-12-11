@@ -41,67 +41,7 @@
   },
   "benh_su": "Bé trai 26 tuần tuổi, ban đỏ khô ngứa lan tỏa 7 tuần dù mẹ bôi chất làm mềm da đều đặn và dùng chất làm mềm khi tắm. Trẻ thức giấc đêm ngày càng nhiều. Đang bú mẹ hoàn toàn, mẹ ăn uống không kiêng, đang băn khoăn chuyện ăn dặm. Có lần trẻ uống sữa công thức được 60 mL thì nôn và nổi ban; một lần khác nổi ban sau khi được bố hôn ngay lúc bố vừa ăn bánh mì kẹp trứng. Con đầu, sinh đủ tháng, tiêm chủng đủ. Mẹ từng hen phế quản lúc nhỏ; bố dị ứng hải sản có vỏ và hút thuốc lá. Nhà không nuôi thú.",
   "kham": "Trẻ tỉnh, vui nhưng chà xát hai chân liên tục khi cởi đồ. Chiều cao không tăng trong 8 tuần, hiện ở bách phân vị 9. Da khô ráp toàn thân, đỏ nhẹ lan tỏa, nhiều mảng viêm nổi gồ bờ không rõ, nhiều vết gãi; không thấy dấu hiệu chốc hóa. Hạch ngoại vi nhỏ chắc lan tỏa. Các cơ quan khác bình thường.",
-  "can_lam_sang": {
-    "ghi_chu": "Test lẩy da với bộ dị nguyên thức ăn:",
-    "cot": [
-      "Dị nguyên",
-      "Sẩn phù",
-      "Diễn giải"
-    ],
-    "dong": [
-      [
-        "Chứng dương",
-        "5 mm",
-        "Test hoạt động tốt"
-      ],
-      [
-        "Chứng âm",
-        "0 mm",
-        "Âm tính"
-      ],
-      [
-        "Lòng trắng trứng",
-        "11 mm",
-        "Rất có khả năng dị ứng"
-      ],
-      [
-        "Lòng đỏ trứng",
-        "4 mm",
-        "Có thể dị ứng"
-      ],
-      [
-        "Đạm sữa bò",
-        "8 mm",
-        "Rất có khả năng dị ứng"
-      ],
-      [
-        "Đậu nành",
-        "7 mm",
-        "Rất có khả năng dị ứng"
-      ],
-      [
-        "Lúa mì",
-        "0 mm",
-        "Không dị ứng"
-      ],
-      [
-        "Cá hồi",
-        "2 mm",
-        "Không dị ứng"
-      ],
-      [
-        "Cá tuyết",
-        "1 mm",
-        "Không dị ứng"
-      ],
-      [
-        "Đậu phộng",
-        "9 mm",
-        "Rất có khả năng dị ứng"
-      ]
-    ],
-    "hien_tu_buoc": "b3"
-  },
+  "can_lam_sang": null,
   "hinh_anh": [
     {
       "id": "img1",
@@ -179,9 +119,41 @@
           "noi_dung": "Test lẩy da với bộ dị nguyên thức ăn kèm chứng dương và chứng âm",
           "muc": "toi-uu",
           "diem": 2,
-          "phan_hoi": "Đúng. Kết quả (xem bảng cận lâm sàng): sẩn phù lớn với lòng trắng trứng 11 mm, đậu phộng 9 mm, đạm sữa bò 8 mm, đậu nành 7 mm; lúa mì và cá âm tính.",
+          "phan_hoi": "Đúng. Kết quả hiện trong khung bên dưới: sẩn phù lớn với lòng trắng trứng 11 mm, đậu phộng 9 mm, đạm sữa bò 8 mm, đậu nành 7 mm; lúa mì và cá âm tính.",
           "tac_dong": {},
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "Test lẩy da: chứng dương / chứng âm",
+              "5 mm / 0 mm",
+              "sach"
+            ],
+            [
+              "Lòng trắng trứng / lòng đỏ trứng",
+              "11 mm / 4 mm",
+              "sach"
+            ],
+            [
+              "Đạm sữa bò",
+              "8 mm",
+              "sach"
+            ],
+            [
+              "Đậu nành",
+              "7 mm",
+              "sach"
+            ],
+            [
+              "Đậu phộng",
+              "9 mm",
+              "sach"
+            ],
+            [
+              "Lúa mì / cá hồi / cá tuyết",
+              "0 / 2 / 1 mm (âm tính)",
+              "sach"
+            ]
+          ]
         },
         {
           "id": "b",

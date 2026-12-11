@@ -119,7 +119,24 @@
           "diem": 2,
           "phan_hoi": "Đúng. Nhiễm khuẩn tái phát và nhiễm khuẩn huyết là nguyên nhân tử vong chính ở GVHD.",
           "tac_dong": {},
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "Cấy máu",
+              "Âm tính",
+              "gia-lap"
+            ],
+            [
+              "X-quang ngực",
+              "Không thấy thâm nhiễm",
+              "gia-lap"
+            ],
+            [
+              "Công thức máu, chức năng gan thận",
+              "Chưa có trong sách",
+              "gia-lap"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -311,6 +328,7 @@
     "can_kiem_tra": [
       "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
       "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Sách không cho xét nghiệm của ca này; kết quả cấy máu và X-quang ở bước 2 là giả lập.",
       "Bước 4 (vật lý trị liệu) là kiến thức chung, nguồn không ghi: xác nhận.",
       "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
     ],

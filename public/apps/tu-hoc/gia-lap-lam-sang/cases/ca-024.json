@@ -80,8 +80,7 @@
         "INR",
         "2,44 (đang dùng chống đông)"
       ]
-    ],
-    "hien_tu_buoc": "b2"
+    ]
   },
   "hinh_anh": [
     {
@@ -209,7 +208,29 @@
           "diem": 2,
           "phan_hoi": "Đúng. Gan là cơ quan tổn thương hay gặp nhất, có thể dẫn tới suy gan.",
           "tac_dong": {},
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "AST / ALP / GGT",
+              "144 / 196 / 876 IU/L (tăng)",
+              "sach"
+            ],
+            [
+              "INR",
+              "2,44 (đang dùng chống đông)",
+              "sach"
+            ],
+            [
+              "Albumin",
+              "38 g/L",
+              "sach"
+            ],
+            [
+              "Chức năng thận, phổi",
+              "Sách không cho kết quả",
+              "gia-lap"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -406,6 +427,7 @@
     "can_kiem_tra": [
       "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
       "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Dòng \"chức năng thận, phổi\" ở bước 2 là giả lập: sách không cho kết quả.",
       "Liều corticoid (methylprednisolone 1 g/ngày × 3 ngày, prednisolone 40 mg/ngày) có trong nguồn nhưng không ghi vào lựa chọn: xác nhận có ghi hay không.",
       "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
     ],

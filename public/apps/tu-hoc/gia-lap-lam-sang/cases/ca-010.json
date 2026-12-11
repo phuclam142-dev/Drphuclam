@@ -41,36 +41,7 @@
   },
   "benh_su": "Bé trai 16 tháng, \"đốm nâu\" xuất hiện ngày càng nhiều, không có lúc sinh, phần lớn mọc thành đợt quanh sinh nhật 1 tuổi. Một đốm ở cẳng tay phải đã tự mất. Mẹ thấy vài đốm phồng hoặc nổi gồ sau khi tắm. Trẻ khỏe, ăn tốt, không tiêu chảy, nôn hay khò khè. Gia đình không ai bị tương tự.",
   "kham": "Chiều cao, cân nặng bách phân vị 75 và 91. Hơn 40 dát nâu đỏ tròn bầu dục nhỏ, đơn dạng, chủ yếu ở thân trước, thân sau, cổ, vài cái ở tứ chi. Tim phổi, bụng bình thường, không hạch.",
-  "can_lam_sang": {
-    "ghi_chu": "Xét nghiệm (khoảng tham chiếu theo tuổi/giới do người thẩm định bổ sung):",
-    "cot": [
-      "Xét nghiệm",
-      "Kết quả"
-    ],
-    "dong": [
-      [
-        "Hemoglobin / MCV",
-        "12,9 g/dL / 92 fL"
-      ],
-      [
-        "Bạch cầu / Tiểu cầu",
-        "4,8 / 275 × 10⁹/L"
-      ],
-      [
-        "Phết máu ngoại vi",
-        "Hình thái bình thường"
-      ],
-      [
-        "Sinh hóa (điện giải, chức năng gan thận)",
-        "Bình thường"
-      ],
-      [
-        "Tryptase huyết thanh",
-        "5 (bình thường)"
-      ]
-    ],
-    "hien_tu_buoc": "b3"
-  },
+  "can_lam_sang": null,
   "hinh_anh": [
     {
       "id": "img1",
@@ -146,9 +117,36 @@
           "noi_dung": "Công thức máu, phết máu, sinh hóa và tryptase huyết thanh",
           "muc": "toi-uu",
           "diem": 2,
-          "phan_hoi": "Đúng. Kết quả (xem bảng): tryptase 5, các chỉ số khác bình thường.",
+          "phan_hoi": "Đúng. Tryptase 5, các chỉ số khác bình thường (xem khung kết quả).",
           "tac_dong": {},
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "Hemoglobin / MCV",
+              "12,9 g/dL / 92 fL",
+              "sach"
+            ],
+            [
+              "Bạch cầu / tiểu cầu",
+              "4,8 / 275 × 10⁹/L",
+              "sach"
+            ],
+            [
+              "Phết máu ngoại vi",
+              "Hình thái bình thường",
+              "sach"
+            ],
+            [
+              "Điện giải, ure, creatinine, chức năng gan",
+              "Bình thường",
+              "sach"
+            ],
+            [
+              "Tryptase huyết thanh",
+              "5 (bình thường)",
+              "sach"
+            ]
+          ]
         },
         {
           "id": "b",

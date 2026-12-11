@@ -41,28 +41,7 @@
   },
   "benh_su": "Bà 67 tuổi đang được khoa phẫu thuật mạch máu xem xét mổ giãn tĩnh mạch hai chân, từng bị loét tĩnh mạch đã lành. Ba tháng nay ngứa và đỏ da, nhất là cẳng chân phải, nên được chuyển khám da liễu.",
   "kham": "Hai cẳng chân có tĩnh mạch giãn ngoằn ngoèo. Cẳng chân phải đỏ xỉn hợp mảng, có vài vết trợt nông và vết gãi; sờ da ấm, khô, thô ráp.",
-  "can_lam_sang": {
-    "ghi_chu": "Khảo sát mạch máu chi dưới:",
-    "cot": [
-      "Xét nghiệm",
-      "Kết quả"
-    ],
-    "dong": [
-      [
-        "ABPI lúc nghỉ",
-        "Phải 1,042; trái 1,078"
-      ],
-      [
-        "Doppler động mạch",
-        "Sóng ba pha hai bên"
-      ],
-      [
-        "Khảo sát tĩnh mạch",
-        "Trào ngược hiển đùi hai bên"
-      ]
-    ],
-    "hien_tu_buoc": "b3"
-  },
+  "can_lam_sang": null,
   "hinh_anh": [
     {
       "id": "img1",
@@ -145,7 +124,29 @@
           "tac_dong": {
             "ghi_chu": "ABPI phải 1,042 / trái 1,078."
           },
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "Huyết áp tâm thu cổ chân phải / trái / cánh tay",
+              "174 / 180 / 167 mmHg",
+              "sach"
+            ],
+            [
+              "ABPI lúc nghỉ",
+              "Phải 1,042; trái 1,078",
+              "sach"
+            ],
+            [
+              "Doppler động mạch",
+              "Sóng ba pha hai bên",
+              "sach"
+            ],
+            [
+              "Khảo sát tĩnh mạch",
+              "Trào ngược hiển–đùi hai bên",
+              "sach"
+            ]
+          ]
         },
         {
           "id": "b",

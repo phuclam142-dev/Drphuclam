@@ -41,7 +41,19 @@
   },
   "benh_su": "Bé gái 4 tuổi nhập viện vì vùng da đau rát ở nách, cổ, bẹn tiến triển trong 24 giờ: da đỏ trước rồi bong để lại mảng trợt nông rộng. Có chàm cơ địa. Mẹ từng bị nhọt tái phát ở chân 1 năm trước, nay đã khỏi.",
   "kham": "Trẻ mệt, đau, sốt 38,3 °C, giữ hai tay dang xa thân. Đỏ da và bong ở nách, bẹn, quanh cổ; chàm mức độ trung bình ở các nếp gấp chi. Niêm mạc bình thường.",
-  "can_lam_sang": null,
+  "can_lam_sang": {
+    "ghi_chu": "Xét nghiệm lúc nhập viện:",
+    "cot": [
+      "Xét nghiệm",
+      "Kết quả"
+    ],
+    "dong": [
+      [
+        "Công thức máu, sinh hóa",
+        "Bình thường"
+      ]
+    ]
+  },
   "hinh_anh": [
     {
       "id": "img1",
@@ -132,7 +144,19 @@
           "tac_dong": {
             "ghi_chu": "Cấy mọc S. aureus; sau đó mọc thêm Pseudomonas."
           },
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "Phết cấy nếp bẹn, nách",
+              "Staphylococcus aureus",
+              "suy-luan"
+            ],
+            [
+              "Cấy lần sau",
+              "Mọc thêm Pseudomonas",
+              "sach"
+            ]
+          ]
         },
         {
           "id": "b",

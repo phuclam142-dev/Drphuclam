@@ -79,8 +79,7 @@
         "CA 125",
         "26 U/mL"
       ]
-    ],
-    "hien_tu_buoc": "b2"
+    ]
   },
   "hinh_anh": [
     {
@@ -161,7 +160,14 @@
           "tac_dong": {
             "ghi_chu": "FNA hạch: ung thư biểu mô tuyến."
           },
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "Chọc hút kim nhỏ hạch thượng đòn trái",
+              "Tế bào ung thư biểu mô tuyến",
+              "sach"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -215,7 +221,19 @@
           "tac_dong": {
             "ghi_chu": "Ung thư dạ dày, di căn hạch."
           },
-          "tiep": "b4"
+          "tiep": "b4",
+          "ket_qua_cls": [
+            [
+              "Nội soi dạ dày + sinh thiết",
+              "Ung thư biểu mô tuyến dạ dày dạng polyp",
+              "sach"
+            ],
+            [
+              "CT ngực–bụng",
+              "Di căn hạch",
+              "sach"
+            ]
+          ]
         },
         {
           "id": "b",

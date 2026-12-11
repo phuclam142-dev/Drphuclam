@@ -128,7 +128,29 @@
           "diem": 2,
           "phan_hoi": "Đúng. MRI hữu ích phát hiện tổn thương cơ khu trú.",
           "tac_dong": {},
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "Creatine kinase, LDH",
+              "Tăng",
+              "suy-luan"
+            ],
+            [
+              "MRI cơ đùi",
+              "Phù cơ hai bên",
+              "gia-lap"
+            ],
+            [
+              "Điện cơ",
+              "Bệnh cơ",
+              "suy-luan"
+            ],
+            [
+              "ANA",
+              "Dương tính không đặc hiệu",
+              "suy-luan"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -181,7 +203,19 @@
           "tac_dong": {
             "ghi_chu": "Ung thư biểu mô phế quản được phát hiện."
           },
-          "tiep": "b4"
+          "tiep": "b4",
+          "ket_qua_cls": [
+            [
+              "CT ngực",
+              "Khối u phế quản",
+              "suy-luan"
+            ],
+            [
+              "Sinh thiết",
+              "Ung thư biểu mô phế quản",
+              "sach"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -375,6 +409,7 @@
     "can_kiem_tra": [
       "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
       "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Sách không cho số liệu CK, LDH, MRI của bệnh nhân này: kết quả ghi dạng định tính, MRI là giả lập.",
       "Bước 5 (khó nuốt tháng thứ 4) là tình huống giả lập: xác nhận nội dung.",
       "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
     ],

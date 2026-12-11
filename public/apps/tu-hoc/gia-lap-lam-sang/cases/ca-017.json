@@ -127,7 +127,14 @@
           "tac_dong": {
             "tinh_trang": "nang-len"
           },
-          "tiep": "b2"
+          "tiep": "b2",
+          "ket_qua_cls": [
+            [
+              "Nước tiểu soi đèn Wood",
+              "Huỳnh quang đỏ cam",
+              "suy-luan"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -173,7 +180,29 @@
           "tac_dong": {
             "ghi_chu": "Nước tiểu huỳnh quang đỏ cam; uroporphyrin tăng."
           },
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "Nước tiểu soi đèn Wood",
+              "Huỳnh quang đỏ cam",
+              "suy-luan"
+            ],
+            [
+              "Uroporphyrin nước tiểu",
+              "Tăng (uroporphyrin I)",
+              "suy-luan"
+            ],
+            [
+              "Porphyrin phân",
+              "Tăng isocoproporphyrin",
+              "suy-luan"
+            ],
+            [
+              "Sinh thiết da",
+              "Bọng nước dưới thượng bì",
+              "suy-luan"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -222,7 +251,19 @@
           "diem": 2,
           "phan_hoi": "Đúng. Loại bỏ yếu tố khởi phát là nền tảng; sắt liên quan cơ chế và điều trị.",
           "tac_dong": {},
-          "tiep": "b4"
+          "tiep": "b4",
+          "ket_qua_cls": [
+            [
+              "Anti-HCV",
+              "Chưa có kết quả trong sách",
+              "gia-lap"
+            ],
+            [
+              "Ferritin",
+              "Chưa có kết quả trong sách",
+              "gia-lap"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -363,6 +404,7 @@
     "can_kiem_tra": [
       "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
       "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Kết quả porphyrin là các dấu hiệu chẩn đoán sách mô tả cho PCT, không có số liệu riêng của bệnh nhân.",
       "Nhánh \"hydroxychloroquine liều cao gây tổn thương gan\" là kiến thức chung, nguồn chỉ ghi \"liều thấp\": xác nhận giữ nhánh này.",
       "Lựa chọn \"ly thượng bì bọng nước mắc phải\" và \"porphyrin hồng cầu\" là chẩn đoán phân biệt do người biên soạn thêm.",
       "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."

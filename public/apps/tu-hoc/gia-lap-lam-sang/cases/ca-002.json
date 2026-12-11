@@ -43,7 +43,7 @@
   "benh_su": "Bé gái 5 tuổi, bệnh nhân quen của phòng khám, được mẹ đưa đến vì ngứa nặng dần trong 6 tuần, nghỉ học hơn 10 ngày trong tháng qua. Đêm thức giấc nhiều lần, sáng ra ga giường lấm tấm máu; ban ngày uể oải, cáu gắt. Tiền sử dị ứng trứng, cá, đậu phộng; mới có viêm mũi kết mạc dị ứng theo mùa. Bố mẹ đều dị ứng lông thú, anh trai bị hen; em trai vừa bị nhà trẻ cho về vì chốc. Trẻ đang dùng chất làm mềm da (tắm và bôi lưu) cùng corticoid bôi nhiều mức độ, nhưng nay da đau rát đến mức trẻ không chịu tắm hay bôi thuốc.",
   "kham": "Trẻ rất cáu kỉnh, gãi liên tục ngay khi cởi áo. Gầy: chiều cao bách phân vị 25, cân nặng bách phân vị 4. Hạch nhỏ, chắc, hơi đau ở cổ, nách, bẹn. Da đỏ nhẹ toàn thân, rất nhiều vết gãi ở tứ chi, cổ, thắt lưng, phủ vảy tiết máu và dịch rỉ vàng.",
   "can_lam_sang": {
-    "ghi_chu": "Xét nghiệm máu (giá trị theo nguồn; khoảng tham chiếu theo tuổi do người thẩm định bổ sung):",
+    "ghi_chu": "Xét nghiệm máu lúc khám (giá trị theo nguồn; khoảng tham chiếu theo tuổi do người thẩm định bổ sung):",
     "cot": [
       "Xét nghiệm",
       "Kết quả"
@@ -77,8 +77,7 @@
         "Vitamin D",
         "38 ng/mL"
       ]
-    ],
-    "hien_tu_buoc": "b2"
+    ]
   },
   "hinh_anh": [
     {
@@ -119,7 +118,19 @@
           "tac_dong": {
             "ghi_chu": "Mất thêm thời gian chờ PCR."
           },
-          "tiep": "b2"
+          "tiep": "b2",
+          "ket_qua_cls": [
+            [
+              "PCR HSV từ vết trợt",
+              "Âm tính",
+              "gia-lap"
+            ],
+            [
+              "Cấy vi khuẩn",
+              "Staphylococcus aureus",
+              "gia-lap"
+            ]
+          ]
         },
         {
           "id": "c",
@@ -168,7 +179,19 @@
             "tinh_trang": "cai-thien",
             "ghi_chu": "Sau 5 ngày: hết rỉ dịch, vảy tiết khô."
           },
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "Phết cấy da trẻ",
+              "Staphylococcus aureus",
+              "gia-lap"
+            ],
+            [
+              "Phết mũi người nhà",
+              "Chờ kết quả",
+              "gia-lap"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -339,6 +362,7 @@
     "can_kiem_tra": [
       "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
       "Bảng xét nghiệm trong bản dữ liệu cũ ghi khoảng tham chiếu người lớn; đã bỏ cột này. Bổ sung khoảng tham chiếu theo tuổi nếu cần.",
+      "Kết quả phết cấy và PCR HSV là giả lập (sách không cho kết quả vi sinh của ca này).",
       "Lựa chọn kháng sinh theo nguồn sách (Anh): xác nhận có cần ghi chú thuốc tương đương tại Việt Nam.",
       "Các nhánh hệ quả và kết thúc xấu là phần giả lập do người biên soạn thêm.",
       "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."

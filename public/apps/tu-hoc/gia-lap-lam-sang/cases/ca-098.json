@@ -71,8 +71,7 @@
         "Albumin",
         "38 g/L"
       ]
-    ],
-    "hien_tu_buoc": "b2"
+    ]
   },
   "hinh_anh": [
     {
@@ -153,7 +152,24 @@
           "tac_dong": {
             "ghi_chu": "Paraprotein (+), tủy có dòng tương bào; Congo đỏ (+)."
           },
-          "tiep": "b3"
+          "tiep": "b3",
+          "ket_qua_cls": [
+            [
+              "Điện di protein máu, nước tiểu",
+              "Có paraprotein (chuỗi nhẹ)",
+              "suy-luan"
+            ],
+            [
+              "Tủy đồ / sinh thiết tủy",
+              "Dòng tương bào",
+              "suy-luan"
+            ],
+            [
+              "Sinh thiết lưỡi nhuộm Congo đỏ",
+              "Lắng đọng amyloid",
+              "suy-luan"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -204,7 +220,14 @@
           "tac_dong": {
             "ghi_chu": "Siêu âm tim: dày thành thất nhẹ."
           },
-          "tiep": "b4"
+          "tiep": "b4",
+          "ket_qua_cls": [
+            [
+              "Siêu âm tim",
+              "Dày thành thất nhẹ",
+              "gia-lap"
+            ]
+          ]
         },
         {
           "id": "b",
@@ -392,6 +415,7 @@
     "can_kiem_tra": [
       "Đối chiếu số trang, lần xuất bản sách và ghi vào nguon.src1.",
       "Các nhánh hệ quả và kết thúc xấu là tình huống giả lập do người biên soạn thêm, không có trong sách: xác nhận tính hợp lý lâm sàng.",
+      "Kết quả điện di, tủy, Congo đỏ suy ra từ chẩn đoán của sách; siêu âm tim là giả lập.",
       "Bước 5 (triệu chứng suy tim) là tình huống giả lập.",
       "Phác đồ huyết học cụ thể không ghi trong ca.",
       "Ảnh lấy từ sách: cần xin phép nhà xuất bản hoặc thay ảnh có quyền sử dụng trước khi công khai rộng."
