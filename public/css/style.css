@@ -1840,3 +1840,21 @@ h1#default-header {
 }
 html, body { max-width: 100%; }
 body { overflow-x: clip; }
+
+/* ============ NAV DROPDOWNS ============ */
+.nav-links li.has-dropdown { position: relative; }
+.nav-links .nav-dropdown {
+  display: none; position: absolute; top: 44px; left: 0; min-width: 220px;
+  background: var(--teal); list-style: none; margin: 0; padding: 0; z-index: 70;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2); flex-direction: column;
+}
+.nav-links .nav-dropdown li { border: none; border-top: 1px solid var(--teal-divider); }
+.nav-links .nav-dropdown li:first-child { border-left: none; }
+.nav-links .nav-dropdown a { width: 100%; height: 40px; }
+.nav-links li.has-dropdown:hover > .nav-dropdown,
+.nav-links li.has-dropdown:focus-within > .nav-dropdown { display: flex; }
+@media (max-width: 980px) {
+  .nav-links li { flex-direction: column; }
+  .nav-links .nav-dropdown { display: flex; position: static; box-shadow: none; background: rgba(0,0,0,0.12); }
+  .nav-links .nav-dropdown a { padding-left: 26px; }
+}

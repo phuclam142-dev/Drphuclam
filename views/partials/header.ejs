@@ -93,19 +93,37 @@
     <div class="wrapper-page nav-inner">
       <ul class="nav-links" id="mainNavLinks">
         <li><a href="/" class="<%= currentPath === '/' ? 'active' : '' %>">Trang chủ</a></li>
-        <% if (typeof categories !== 'undefined' && categories.length > 0) { %>
-          <% categories.slice(0, 4).forEach(cat => { %>
-            <li><a href="/category/<%= cat.slug %>" class="<%= currentPath === '/category/' + cat.slug ? 'active' : '' %>"><%= cat.name %></a></li>
-          <% }) %>
-        <% } %>
-        <li><a href="/documents" class="<%= currentPath === '/documents' ? 'active' : '' %>">Tài liệu</a></li>
-        <li><a href="/tu-hoc-noi-khoa" class="<%= (currentPath === '/tu-hoc-noi-khoa' || currentPath.startsWith('/tu-hoc-noi-khoa/') || currentPath === '/acls-trainer') ? 'active' : '' %>">Tự học Nội khoa</a></li>
-        <li><a href="/tu-hoc" class="<%= (currentPath === '/tu-hoc' || currentPath.startsWith('/tu-hoc/')) ? 'active' : '' %>">Tự học Da liễu</a></li>
-        <li><a href="/category/guideline-da-lieu" class="<%= currentPath === '/category/guideline-da-lieu' ? 'active' : '' %>">Guideline Da liễu</a></li>
-        <li><a href="/tu-hoc-tham-my-noi-khoa" class="<%= (currentPath === '/tu-hoc-tham-my-noi-khoa' || currentPath.startsWith('/tu-hoc-tham-my-noi-khoa/')) ? 'active' : '' %>">Tự học Thẩm mỹ nội khoa</a></li>
-        <li><a href="/toa-thuoc/" title="Đánh giá toa thuốc và tra tương tác thuốc">Toa thuốc</a></li>
-        <li><a href="/dich-sach/" title="Dịch sách PDF y khoa Anh – Việt, giữ nguyên bố cục">Dịch sách</a></li>
-        <li><a href="/hoi-dap" class="<%= currentPath === '/hoi-dap' ? 'active' : '' %>">Hỏi đáp</a></li>
+        <%
+          const inPath = (p) => currentPath === p || currentPath.startsWith(p + '/');
+          const catList = (typeof categories !== 'undefined') ? categories : [];
+          const mediaActive = currentPath.startsWith('/category/') && currentPath !== '/category/guideline-da-lieu' || currentPath.startsWith('/post/');
+          const studyActive = inPath('/tu-hoc-noi-khoa') || currentPath === '/acls-trainer' || inPath('/tu-hoc') || inPath('/tu-hoc-tham-my-noi-khoa');
+          const toolsActive = inPath('/toa-thuoc') || inPath('/dich-sach') || inPath('/documents') || currentPath === '/category/guideline-da-lieu' || currentPath === '/hoi-dap';
+        %>
+        <li class="has-dropdown">
+          <a href="/" class="<%= mediaActive ? 'active' : '' %>">Bài viết truyền thông ▾</a>
+          <ul class="nav-dropdown">
+            <% catList.filter(c => c.slug !== 'guideline-da-lieu').forEach(cat => { %>
+              <li><a href="/category/<%= cat.slug %>" class="<%= currentPath === '/category/' + cat.slug ? 'active' : '' %>"><%= cat.name %></a></li>
+            <% }) %>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="/tu-hoc-noi-khoa" class="<%= studyActive ? 'active' : '' %>">Tự học ▾</a>
+          <ul class="nav-dropdown">
+            <li><a href="/tu-hoc-noi-khoa" class="<%= (inPath('/tu-hoc-noi-khoa') || currentPath === '/acls-trainer') ? 'active' : '' %>">Tự học Nội khoa</a></li>
+            <li><a href="/tu-hoc" class="<%= inPath('/tu-hoc') ? 'active' : '' %>">Tự học Da liễu</a></li>
+            <li><a href="/tu-hoc-tham-my-noi-khoa" class="<%= inPath('/tu-hoc-tham-my-noi-khoa') ? 'active' : '' %>">Tự học Thẩm mỹ nội khoa</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="/documents" class="<%= toolsActive ? 'active' : '' %>">Công cụ bổ trợ ▾</a>
+          <ul class="nav-dropdown">
+            <li><a href="/documents" class="<%= inPath('/documents') ? 'active' : '' %>">Tài liệu</a></li>
+            <li><a href="/category/guideline-da-lieu" class="<%= currentPath === '/category/guideline-da-lieu' ? 'active' : '' %>">Guideline Da liễu</a></li>
+            <li><a href="/toa-thuoc/" title="Đánh giá toa thuốc và tra tương tác thuốc">Toa thuốc</a></li>            <li><a href="/dich-sach/" title="Dịch sách PDF y khoa Anh – Việt, giữ nguyên bố cục">Dịch sách</a></li>            <li><a href="/hoi-dap" class="<%= currentPath === '/hoi-dap' ? 'active' : '' %>">Hỏi đáp</a></li>
+          </ul>
+        </li>
         <li><a href="/gioi-thieu" class="<%= currentPath === '/gioi-thieu' ? 'active' : '' %>">Giới thiệu</a></li>
       </ul>
 
