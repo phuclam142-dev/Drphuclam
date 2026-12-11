@@ -74,5 +74,5 @@ d:\web app\
 
 ## Dịch sách — cập nhật 11/12/2026
 - Chế độ mặc định "Dịch & dựng sách trên máy của tôi": trình duyệt tách chữ (src/lib/browserExtract.ts), gọi Google Dịch (src/lib/browserTranslate.ts), dựng PDF (src/lib/browserRender.ts). Máy chủ chỉ lo thuật ngữ/bộ đệm và ghi từng trang ra đĩa (jobManager.runClientPagesPipeline) — vì Render free 512 MB từng bị OOM (mã 137) và Google chặn IP máy chủ.
-- **Bản cho máy tính:** `bash dich-sach/desktop/build-desktop.sh` → zip, chép vào kho `drphuclam-assets/downloads/DichSachPDF-may-tinh.zip`. Build lại mỗi khi sửa app dịch. Cần Node.js 22+ trên máy người dùng (SQLite dùng node:sqlite khi không có better-sqlite3).
+- **Bản cho máy tính:** `bash dich-sach/desktop/build-desktop.sh` → 2 zip (Windows kèm Node.js + macOS/Linux), chép vào kho `drphuclam-assets/downloads/`; web tải qua link github.com/.../raw/main/downloads/ (không qua Pages vì Pages hay quá thời gian xuất bản). Build lại mỗi khi sửa app dịch. Cần Node.js 22+ trên máy người dùng (SQLite dùng node:sqlite khi không có better-sqlite3).
 - Thư viện sách của app dịch nằm trên ổ tạm của Render: mất khi deploy/khởi động lại.

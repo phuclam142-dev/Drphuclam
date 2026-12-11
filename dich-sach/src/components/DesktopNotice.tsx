@@ -2,9 +2,9 @@
 import { Download, TriangleAlert } from 'lucide-react';
 
 export const DESKTOP_DOWNLOAD_URL =
-  'https://phuclam142-dev.github.io/drphuclam-assets/downloads/DichSachPDF-Windows.zip';
+  'https://github.com/phuclam142-dev/drphuclam-assets/raw/main/downloads/DichSachPDF-Windows.zip';
 export const DESKTOP_DOWNLOAD_URL_OTHER =
-  'https://phuclam142-dev.github.io/drphuclam-assets/downloads/DichSachPDF-may-tinh.zip';
+  'https://github.com/phuclam142-dev/drphuclam-assets/raw/main/downloads/DichSachPDF-may-tinh.zip';
 
 /** Đang chạy bản trên máy tính (localhost) thì không cần cảnh báo */
 export const isDesktopBuild = () => ['localhost', '127.0.0.1'].includes(window.location.hostname);
