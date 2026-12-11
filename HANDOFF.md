@@ -71,3 +71,8 @@ d:\web app\
 - **Trang `/toa-thuoc/`**: đánh giá toa từ ảnh (Gemini, khóa ở biến `GEMINI_API_KEY` trên Render) + tra tương tác (quy tắc `public/toa-thuoc/rules.js`, DDInter tải phía server, nhãn FDA qua openFDA). Route: `routes/toaThuoc.js`.
 - Tối ưu: nén gzip, cache file tĩnh, ảnh WebP + lazy load, HSTS/COOP/Permissions-Policy, cookie Secure ở production, file tải lên > 4MB đi Google Drive khi đã kết nối.
 - Render tự deploy khi có commit mới trên main (Auto-Deploy, GitHub App Render đã cài).
+
+## Dịch sách — cập nhật 11/12/2026
+- Chế độ mặc định "Dịch & dựng sách trên máy của tôi": trình duyệt tách chữ (src/lib/browserExtract.ts), gọi Google Dịch (src/lib/browserTranslate.ts), dựng PDF (src/lib/browserRender.ts). Máy chủ chỉ lo thuật ngữ/bộ đệm và ghi từng trang ra đĩa (jobManager.runClientPagesPipeline) — vì Render free 512 MB từng bị OOM (mã 137) và Google chặn IP máy chủ.
+- **Bản cho máy tính:** `bash dich-sach/desktop/build-desktop.sh` → zip, chép vào kho `drphuclam-assets/downloads/DichSachPDF-may-tinh.zip`. Build lại mỗi khi sửa app dịch. Cần Node.js 22+ trên máy người dùng (SQLite dùng node:sqlite khi không có better-sqlite3).
+- Thư viện sách của app dịch nằm trên ổ tạm của Render: mất khi deploy/khởi động lại.
