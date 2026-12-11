@@ -227,7 +227,7 @@
     const done = S.chosen != null;
     const chosen = done ? st.lua_chon.find(o => o.id === S.chosen) : null;
     const srcs = (st.nguon_ref || []).map(r => c.nguon.find(s => s.id === r)).filter(Boolean);
-    return `<div class="card">
+    return `<div class="card" id="stepCard">
       <div class="step-tag">Bước ${S.path.length + (done ? 0 : 1)} · ${esc(LOAI[st.loai] || st.loai)}</div>
       <p>${esc(st.tinh_huong)}</p>
       <p><b>${esc(st.cau_hoi)}</b></p>
@@ -263,7 +263,7 @@
       ${unreviewed ? '<div class="warn">Ca này chưa được bác sĩ chuyên khoa thẩm định. Dùng để tham khảo cách ra quyết định, không dùng thay hướng dẫn điều trị.</div>' : ''}`;
     let mainHtml;
     if (S.step === null) mainHtml = endHtml();
-    else mainHtml = stepHtml() + recordHtml();
+    else mainHtml = recordHtml() + stepHtml();
     app.innerHTML = head + `<div class="layout"><div>${mainHtml}</div><div class="side">${monitorHtml()}</div></div>`;
     S.changed = false;
     bind();
@@ -286,6 +286,7 @@
       (o.ket_qua_cls || []).forEach(r => S.results.push(r));
       S.changed = applyEffect(o.tac_dong);
       renderCase();
+      const sc = document.getElementById('stepCard'); if (sc && sc.scrollIntoView) sc.scrollIntoView({ block: 'start' });
     };
     const nx = document.getElementById('nextBtn');
     if (nx) nx.onclick = () => {
