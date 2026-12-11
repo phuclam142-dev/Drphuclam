@@ -1,6 +1,7 @@
 # Hướng dẫn thêm app vào mục "Các app thú vị"
 
 Trang: `/app-thu-vi` (menu **Công cụ bổ trợ → Các app thú vị**).
+Hướng dẫn cho Antigravity: `HUONG-DAN-ANTIGRAVITY.md`.
 Dữ liệu nằm trong **một file duy nhất**: `data/app-thu-vi.json`.
 
 ## Thêm 1 app (3 bước)
