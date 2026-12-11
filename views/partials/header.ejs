@@ -140,3 +140,19 @@
       <button type="button" class="mobile-toggle" onclick="document.getElementById('mainNavLinks').classList.toggle('active')">☰</button>
     </div>
   </header>
+  <script>
+    (function () {
+      var items = document.querySelectorAll('#mainNavLinks li.has-dropdown');
+      items.forEach(function (li) {
+        li.children[0].addEventListener('click', function (e) {
+          e.preventDefault();
+          var wasOpen = li.classList.contains('open');
+          items.forEach(function (o) { o.classList.remove('open'); });
+          if (!wasOpen) li.classList.add('open');
+        });
+      });
+      document.addEventListener('click', function (e) {
+        if (!e.target.closest('#mainNavLinks')) items.forEach(function (o) { o.classList.remove('open'); });
+      });
+    })();
+  </script>
