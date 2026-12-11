@@ -1,4 +1,4 @@
-import Database from 'better-sqlite3';
+import { openDatabase } from './sqlite.ts';
 import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
@@ -15,7 +15,7 @@ if (!fs.existsSync(BOOKS_DIR)) {
 }
 
 const DB_PATH = path.join(DATA_DIR, 'dichsach.sqlite');
-export const db = new Database(DB_PATH);
+export const db = openDatabase(DB_PATH);
 
 db.pragma('journal_mode = WAL');
 db.pragma('synchronous = NORMAL');

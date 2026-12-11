@@ -1,3 +1,4 @@
+import { WebLimitNotice } from './components/DesktopNotice.tsx';
 import {
   BookMarked,
   BookOpen,
@@ -216,6 +217,7 @@ export default function App() {
               ).
             </p>
           </div>
+          <WebLimitNotice />
           {activeTab === 'studio' && (
             <TranslationStudio
               selectedBook={selectedBook}

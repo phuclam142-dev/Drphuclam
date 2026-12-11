@@ -1,3 +1,4 @@
+import { TranslateTroubleNotice } from './DesktopNotice.tsx';
 import {
   AlertCircle,
   BookOpen,
@@ -483,6 +484,17 @@ export function TranslationStudio({
                   )}
                 </div>
               </div>
+
+              {activeJob.status === 'error' && (
+                <TranslateTroubleNotice reason={activeJob.error ? `Chi tiết: ${activeJob.error}` : ''} />
+              )}
+              {activeJob.status === 'completed' &&
+                activeJob.completedBlocks > 0 &&
+                (activeJob.providerCounts?.fallback ?? 0) / activeJob.completedBlocks > 0.1 && (
+                  <TranslateTroubleNotice
+                    reason={`${activeJob.providerCounts.fallback}/${activeJob.completedBlocks} đoạn chưa dịch được qua Google nên còn lẫn tiếng Anh.`}
+                  />
+                )}
 
               {/* Thanh tiến độ */}
               <div className="w-full h-2.5 rounded-full bg-[#ECE8DF] dark:bg-[#22302E] overflow-hidden">

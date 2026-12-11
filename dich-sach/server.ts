@@ -3,7 +3,6 @@ import express from 'express';
 import fs from 'fs';
 import multer from 'multer';
 import path from 'path';
-import { createServer as createViteServer } from 'vite';
 import {
   clearTranslationCache,
   db,
@@ -684,6 +683,8 @@ async function startServer() {
   // 5. VITE MIDDLEWARE (DEV) HOẶC DIST STATIC (PROD)
   // =========================================================================
   if (!isProduction) {
+    // Chỉ nạp Vite khi phát triển (bản chạy trên máy tính người dùng không kèm Vite)
+    const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',

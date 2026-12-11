@@ -1,0 +1,25 @@
+DỊCH SÁCH PDF Y KHOA — BẢN CHẠY TRÊN MÁY TÍNH
+=============================================
+Của BS. Ngô Văn Phúc Lâm. Miễn phí, dùng cho mục đích học tập.
+
+Vì sao nên dùng bản này?
+- Bản trên web chạy trên máy chủ miễn phí, bộ nhớ nhỏ (512 MB) và Google Dịch hay chặn máy chủ dùng chung.
+  Sách dày (300–500 trang, nhiều hình) có thể dịch chậm hoặc dừng giữa chừng.
+- Bản máy tính dùng sức mạnh và mạng của chính máy bạn: dịch được sách dày, sách lưu lại trên máy.
+
+Cài đặt (chỉ làm 1 lần)
+1. Cài Node.js bản LTS (22 trở lên), miễn phí: https://nodejs.org/
+2. Giải nén file zip này ra một thư mục (ví dụ Tài liệu\DichSach).
+
+Sử dụng
+- Windows: bấm đúp "Chay-Dich-Sach.bat".
+- macOS: bấm chuột phải "chay-dich-sach.command" > Open (lần đầu). Nếu báo không có quyền:
+  mở Terminal, gõ  chmod +x  rồi kéo file vào, Enter.
+- Trình duyệt sẽ tự mở trang http://localhost:3311/ — dùng giống hệt bản web.
+- Giữ cửa sổ đen mở trong lúc dịch. Đóng cửa sổ là tắt chương trình.
+
+Dữ liệu
+- Sách đã dịch, bộ nhớ đệm và thuật ngữ bạn sửa được lưu trong thư mục app\data (không bị mất như bản web).
+- Không gửi sách của bạn đi đâu, ngoài việc gửi từng đoạn chữ tới Google Dịch để dịch.
+
+Lưu ý: chất lượng dịch dựa trên Google Dịch, nên đọc song song với bản gốc.
