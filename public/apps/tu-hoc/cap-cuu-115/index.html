@@ -5838,5 +5838,12 @@ window.__cc={S:S,M:M,ECGModel:ECGModel,drawStrip:drawStrip,setRhythm:function(r,
 syncPrefs();renderHome();requestAnimationFrame(frame);
 })();
 </script>
+<div id="disc" role="dialog" aria-modal="true" aria-labelledby="discT" style="position:fixed;inset:0;z-index:200;background:rgba(9,18,28,.86);display:flex;align-items:center;justify-content:center;padding:16px">
+<div style="background:#fff;color:#14202b;max-width:520px;width:100%;border-radius:14px;padding:26px 24px;border-top:5px solid #c62828;box-shadow:0 20px 60px rgba(0,0,0,.4)">
+<h2 id="discT" style="margin:0 0 12px;font-size:1.3rem">Trước khi vào game</h2>
+<p style="margin:0 0 20px;line-height:1.6;font-size:1rem">Đây là game chơi cho vui, dựa theo thông tin sách 100 ca lâm sàng tại cấp cứu. Tác giả không chịu trách nhiệm cho các xử trí lâm sàng tương tự.</p>
+<button id="discOk" type="button" style="width:100%;min-height:46px;border:0;border-radius:10px;background:#c62828;color:#fff;font-weight:700;font-size:1rem;cursor:pointer">Tôi đã hiểu – Vào game</button>
+</div></div>
+<script>{const d=document.getElementById('disc'),b=document.getElementById('discOk');b.focus();b.addEventListener('click',()=>d.remove());}</script>
 </body>
 </html>

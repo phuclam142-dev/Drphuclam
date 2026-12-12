@@ -343,7 +343,7 @@ const INTERNAL_MED_MODULES = [
     badge: 'Cấp cứu · Giả lập lâm sàng',
     accent: '#b91c1c',
     stats: '20 ca lâm sàng · Monitor ECG động · Dải ECG in giấy · Chấm điểm & sơ đồ cây',
-    appUrl: '/apps/tu-hoc/cap-cuu-115/index.html?v=1',
+    appUrl: '/apps/tu-hoc/cap-cuu-115/index.html?v=2',
     description: 'Giả lập lâm sàng 20 ca cấp cứu thường gặp (rối loạn đường huyết, rối loạn nhịp, ngừng tim, đột quỵ, hen, suy tim, COPD, đa chấn thương, phản vệ, ngộ độc thuốc tê, STEMI, sốc nhiễm khuẩn): chọn phác đồ ở từng bước, cây quyết định nhiều nhánh dẫn tới các kết cục khác nhau.',
     highlights: [
       'Monitor sinh hiệu và ECG động thay đổi theo từng quyết định; dải ECG in giấy để tập đọc',
