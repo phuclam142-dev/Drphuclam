@@ -16,11 +16,14 @@ const tmp = path.join(os.tmpdir(), 'app-thu-vi-test.json');
 fs.writeFileSync(tmp, JSON.stringify([
   { ten: 'A', link_drive: 'https://drive.google.com/file/d/abcdefghijklmnopqrstuvwxyz12/view?usp=sharing' },
   { ten: 'B', link_drive: 'https://drive.google.com/drive/folders/abcdefghijklmnop' },
-  { ten: 'C', link_drive: 'javascript:alert(1)', anh: 'javascript:x' },
+  { ten: 'C', link_drive: 'javascript:alert(1)', anh: 'javascript:x', link_mo: 'javascript:y' },
+  { ten: 'D', link_mo: '/apps/dermaspec/index.html' },
   { mo_ta: 'thiếu tên' }
 ]));
 const apps = loadApps(tmp);
-assert.strictEqual(apps.length, 3);
+assert.strictEqual(apps.length, 4);
+assert.strictEqual(apps[2].openUrl, '');
+assert.strictEqual(apps[3].openUrl, '/apps/dermaspec/index.html');
 assert.strictEqual(apps[0].downloadUrl, 'https://drive.google.com/uc?export=download&id=abcdefghijklmnopqrstuvwxyz12');
 assert.strictEqual(apps[0].viewUrl, 'https://drive.google.com/file/d/abcdefghijklmnopqrstuvwxyz12/view');
 assert.strictEqual(apps[1].downloadUrl, 'https://drive.google.com/drive/folders/abcdefghijklmnop');

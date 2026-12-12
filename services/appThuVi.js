@@ -22,6 +22,7 @@ function loadApps(file = DATA_FILE) {
       const link = String(a.link_drive || '').trim();
       const safeLink = link && isSafeResourceUrl(link) ? link : '';
       const drive = safeLink ? extractDriveInfo(safeLink) : { isDrive: false };
+      const mo = String(a.link_mo || '').trim();
       let anh = String(a.anh || '').trim();
       anh = anh && isSafeResourceUrl(anh) ? toDriveImageUrl(anh) : '';
       return {
@@ -31,6 +32,8 @@ function loadApps(file = DATA_FILE) {
         phienBan: String(a.phien_ban || '').trim(),
         anh,
         mau: a.mau === true,
+        // Link mở app chạy ngay trên web (vd /apps/dermaspec/index.html)
+        openUrl: mo && isSafeResourceUrl(mo) ? mo : '',
         // File Drive: tải thẳng; thư mục Drive hoặc link khác: mở link gốc.
         downloadUrl: drive.isDrive && !drive.docKind ? drive.downloadUrl : safeLink,
         viewUrl: drive.isDrive ? drive.viewUrl : ''

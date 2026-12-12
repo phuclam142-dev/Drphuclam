@@ -12,7 +12,7 @@
       <div id="content-wrapper-box">
         <h1 id="default-header">Các app thú vị</h1>
         <p style="color: var(--text-light); font-size: 13px; margin-bottom: 14px;">
-          Các ứng dụng nhỏ do BS. Ngô Văn Phúc Lâm tự làm, chia sẻ miễn phí. Bấm “Tải về” để tải từ Google Drive.
+          Các ứng dụng nhỏ do BS. Ngô Văn Phúc Lâm tự làm, chia sẻ miễn phí. Bấm “Mở app” để dùng ngay trên web, hoặc “Tải về” để tải từ Google Drive.
         </p>
 
         <% if (apps.length > 0) { %>
@@ -37,12 +37,15 @@
                     <% if (app.phienBan) { %><span>Phiên bản <%= app.phienBan %></span><% } %>
                   </div>
                   <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">
+                    <% if (app.openUrl) { %>
+                      <a href="<%= app.openUrl %>" target="_blank" rel="noopener" class="btn btn-sm btn-success">▶ Mở app</a>
+                    <% } %>
                     <% if (app.downloadUrl) { %>
                       <a href="<%= app.downloadUrl %>" target="_blank" rel="noopener" class="btn btn-sm btn-primary">⬇ Tải về</a>
                       <% if (app.viewUrl) { %>
                         <a href="<%= app.viewUrl %>" target="_blank" rel="noopener" class="btn btn-sm btn-success">Xem trên Drive</a>
                       <% } %>
-                    <% } else { %>
+                    <% } else if (!app.openUrl) { %>
                       <span class="btn btn-sm" style="opacity:.55;cursor:not-allowed;">Chưa có link tải</span>
                     <% } %>
                   </div>
