@@ -334,6 +334,22 @@ const INTERNAL_MED_MODULES = [
       '12 ca lâm sàng thực chiến tương tác có phản hồi và giải thích chi tiết',
       'Sổ tay tự suy ngẫm lâm sàng có thể lưu trên trình duyệt và xuất Markdown'
     ]
+  },
+  {
+    slug: 'cap-cuu-115',
+    title: 'Cấp cứu 115 — Giả lập lâm sàng cấp cứu',
+    shortTitle: 'Cấp cứu 115',
+    subtitle: '20 ca cấp cứu · cây quyết định nhiều nhánh · nhiều kết cục',
+    badge: 'Cấp cứu · Giả lập lâm sàng',
+    accent: '#b91c1c',
+    stats: '20 ca lâm sàng · Monitor ECG động · Dải ECG in giấy · Chấm điểm & sơ đồ cây',
+    appUrl: '/apps/tu-hoc/cap-cuu-115/index.html?v=1',
+    description: 'Giả lập lâm sàng 20 ca cấp cứu thường gặp (rối loạn đường huyết, rối loạn nhịp, ngừng tim, đột quỵ, hen, suy tim, COPD, đa chấn thương, phản vệ, ngộ độc thuốc tê, STEMI, sốc nhiễm khuẩn): chọn phác đồ ở từng bước, cây quyết định nhiều nhánh dẫn tới các kết cục khác nhau.',
+    highlights: [
+      'Monitor sinh hiệu và ECG động thay đổi theo từng quyết định; dải ECG in giấy để tập đọc',
+      'Phản hồi từng lựa chọn kèm liều thuốc và hướng dẫn (AHA, ESC, ADA, GINA, GOLD, ATLS, SSC, Thông tư 51/2017)',
+      'Chấm điểm, checklist hành động then chốt, sơ đồ cây toàn ca và chế độ thi ẩn phản hồi'
+    ]
   }
 ];
 
@@ -797,7 +813,7 @@ router.get('/acls-trainer', (req, res) => {
 router.get('/tu-hoc-noi-khoa', (req, res) => {
   res.render('blog/tu-hoc-noi-khoa', {
     title: 'Trung tâm Tự học Nội khoa',
-    metaDescription: 'Không gian tự học Nội khoa tương tác dành cho bác sĩ và nhân viên y tế: Thực hành Hồi sinh tim phổi nâng cao (ACLS 2025–2026) và các chuyên đề Nội khoa chuyên sâu.',
+    metaDescription: 'Không gian tự học Nội khoa tương tác dành cho bác sĩ và nhân viên y tế: Thực hành Hồi sinh tim phổi nâng cao (ACLS 2025–2026), giả lập lâm sàng Cấp cứu 115 và các chuyên đề Nội khoa chuyên sâu.',
     modules: INTERNAL_MED_MODULES
   });
 });
