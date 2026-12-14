@@ -286,3 +286,83 @@ export async function mergeWebTranslatedPdfs(
     }
   }
 }
+
+export interface PyMuPdfExtractResult {
+  ok: boolean;
+  pageCount: number;
+  ms: number;
+}
+
+export interface PyMuPdfRenderResult {
+  ok: boolean;
+  outputPages: number;
+  renderedBlocks: number;
+  outputBytes: number;
+  ms: number;
+}
+
+export async function extractPdfLayoutWithPyMuPdf(
+  pdfPath: string,
+  layoutJsonPath: string,
+  onProgress?: (page: number, total: number, stage?: string) => void
+): Promise<PyMuPdfExtractResult> {
+  const status = await getPyMuPdfStatus();
+  if (!status.available) {
+    throw new Error(status.versionInfo || 'PyMuPDF không khả dụng.');
+  }
+  return runWorkerCommand<PyMuPdfExtractResult>(
+    status.pythonPath,
+    ['extract', '--pdf', pdfPath, '--layout', layoutJsonPath],
+    onProgress
+  );
+}
+
+export async function renderTranslatedWithPyMuPdf(
+  pdfPath: string,
+  layoutJsonPath: string,
+  translationsJsonPath: string,
+  outPdfPath: string,
+  outDocxPath?: string,
+  title?: string,
+  onProgress?: (page: number, total: number, stage?: string) => void
+): Promise<PyMuPdfRenderResult> {
+  const status = await getPyMuPdfStatus();
+  if (!status.available) {
+    throw new Error(status.versionInfo || 'PyMuPDF không khả dụng.');
+  }
+  const renderRes = await runWorkerCommand<PyMuPdfRenderResult>(
+    status.pythonPath,
+    [
+      'render',
+      '--pdf',
+      pdfPath,
+      '--layout',
+      layoutJsonPath,
+      '--translations',
+      translationsJsonPath,
+      '--out',
+      outPdfPath,
+    ],
+    onProgress
+  );
+
+  if (outDocxPath && outDocxPath.trim()) {
+    const args = [
+      'export_docx',
+      '--pdf',
+      pdfPath,
+      '--layout',
+      layoutJsonPath,
+      '--translations',
+      translationsJsonPath,
+      '--out',
+      outDocxPath.trim(),
+    ];
+    if (title && title.trim()) {
+      args.push('--title', title.trim());
+    }
+    await runWorkerCommand<Record<string, unknown>>(status.pythonPath, args, onProgress);
+  }
+
+  return renderRes;
+}

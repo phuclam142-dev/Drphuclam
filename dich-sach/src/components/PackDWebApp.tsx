@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type ChangeEvent, type DragEvent } from 'react';
 import {
   Archive,
+  Award,
   CheckCircle2,
   ChevronDown,
   ChevronUp,
@@ -12,8 +13,10 @@ import {
   RefreshCw,
   Scissors,
   Sparkles,
+  Square,
   Trash2,
   Upload,
+  Zap,
 } from 'lucide-react';
 import {
   buildPartsZipInBrowser,
@@ -21,6 +24,7 @@ import {
   splitPdfInBrowser,
   type BrowserSplitPart,
 } from '../lib/browserFallback';
+import { runWebQuickTranslate, type WebQuickTranslateResult } from '../lib/webQuickTranslate';
 
 interface SplitPartView {
   index: number;
@@ -72,11 +76,18 @@ interface PackDWebAppProps {
   maxUploadMb: number;
   sessionTtlMinutes: number;
   pymupdfAvailable: boolean;
+  localAutoAvailable: boolean;
   isLocalDesktop: boolean;
 }
 
+const OFFLINE_ZIP_URL = '../downloads/MedBook-PackD-MayTinh.zip';
+
 function formatMB(bytes: number): string {
   return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+}
+
+function nowTimeStr(): string {
+  return new Date().toTimeString().slice(0, 8);
 }
 
 function sortFilesNaturally(files: File[]): File[] {
@@ -100,27 +111,63 @@ export function PackDWebApp({
   maxUploadMb,
   sessionTtlMinutes,
   pymupdfAvailable,
+  localAutoAvailable,
   isLocalDesktop,
 }: PackDWebAppProps) {
-  const [selectedFile, setSelectedFile] = useState<File | null>(null);
+  const [translateStyle, setTranslateStyle] = useState<'type1' | 'type2'>(
+    localAutoAvailable ? 'type2' : 'type1'
+  );
+  const [autoSwitchedForDesktop, setAutoSwitchedForDesktop] = useState(false);
+
+  // Tự chuyển sang Kiểu 2 khi API /config trả về localAutoAvailable = true
+  useEffect(() => {
+    if (localAutoAvailable && !autoSwitchedForDesktop) {
+      setTranslateStyle('type2');
+      setAutoSwitchedForDesktop(true);
+    }
+  }, [localAutoAvailable, autoSwitchedForDesktop]);
+
+  // Chung
+  const [exportDocx, setExportDocx] = useState(true);
+  const [autoDownloadDone, setAutoDownloadDone] = useState(true);
+  const [errorMsg, setErrorMsg] = useState<string | null>(null);
+
+  // ==================== KIỂU 1: DỊCH NHANH TRÊN WEB ====================
+  const [t1Scope, setT1Scope] = useState<'all' | 'sample5' | 'custom'>('all');
+  const [t1CustomRange, setT1CustomRange] = useState('1-20');
+  const [t1Running, setT1Running] = useState(false);
+  const [t1Pct, setT1Pct] = useState(0);
+  const [t1Stage, setT1Stage] = useState('');
+  const [t1Result, setT1Result] = useState<WebQuickTranslateResult | null>(null);
+  const [t1Logs, setT1Logs] = useState<Array<{ ts: string; msg: string }>>([]);
+  const [t1ShowLogs, setT1ShowLogs] = useState(false);
+  const [t1Drag, setT1Drag] = useState(false);
+  const t1InputRef = useRef<HTMLInputElement | null>(null);
+  const t1AbortRef = useRef<AbortController | null>(null);
+
+  // ==================== KIỂU 2: CHẤT LƯỢNG CAO (AUTO DESKTOP HOẶC THỦ CÔNG WEB) ====================
+  const [localAutoDrag, setLocalAutoDrag] = useState(false);
+  const [localAutoBusy, setLocalAutoBusy] = useState(false);
+  const [showManualOnWeb, setShowManualOnWeb] = useState(false);
+
   const [session, setSession] = useState<SessionView | null>(null);
   const [browserParts, setBrowserParts] = useState<BrowserSplitPart[]>([]);
   const [sessionToken, setSessionToken] = useState<string>('');
   const [downloadedParts, setDownloadedParts] = useState<number[]>([]);
   const [translatedFiles, setTranslatedFiles] = useState<File[]>([]);
-  const [exportDocx, setExportDocx] = useState(true);
   const [busySplit, setBusySplit] = useState(false);
   const [busyMerge, setBusyMerge] = useState(false);
   const [busyDelete, setBusyDelete] = useState(false);
   const [dragSourceActive, setDragSourceActive] = useState(false);
   const [dragTransActive, setDragTransActive] = useState(false);
   const [showLogs, setShowLogs] = useState(false);
-  const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
+  const localAutoInputRef = useRef<HTMLInputElement | null>(null);
   const sourceInputRef = useRef<HTMLInputElement | null>(null);
   const translatedInputRef = useRef<HTMLInputElement | null>(null);
   const logBoxRef = useRef<HTMLDivElement | null>(null);
   const blobUrlsRef = useRef<string[]>([]);
+  const autoTriggeredDownloadSidRef = useRef<string | null>(null);
 
   const trackBlobUrl = useCallback((url?: string) => {
     if (url && url.startsWith('blob:')) blobUrlsRef.current.push(url);
@@ -128,23 +175,45 @@ export function PackDWebApp({
 
   const revokeAllBlobUrls = useCallback(() => {
     for (const u of blobUrlsRef.current) {
-      try { URL.revokeObjectURL(u); } catch {}
+      try {
+        URL.revokeObjectURL(u);
+      } catch {
+        // ignore
+      }
     }
     blobUrlsRef.current = [];
   }, []);
 
-  useEffect(() => () => revokeAllBlobUrls(), [revokeAllBlobUrls]);
+  useEffect(() => {
+    return () => {
+      t1AbortRef.current?.abort();
+      revokeAllBlobUrls();
+    };
+  }, [revokeAllBlobUrls]);
+
+  const triggerHiddenDownload = useCallback((href: string, fileName?: string) => {
+    const a = document.createElement('a');
+    a.href = href;
+    if (fileName) a.download = fileName;
+    a.rel = 'noopener noreferrer';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+  }, []);
 
   const authHeaders = (): HeadersInit =>
     sessionToken ? { 'X-Session-Token': sessionToken } : {};
 
-  const withToken = (url: string): string => {
-    if (!sessionToken) return url;
-    const sep = url.includes('?') ? '&' : '?';
-    return `${url}${sep}token=${encodeURIComponent(sessionToken)}`;
-  };
+  const withToken = useCallback(
+    (url: string): string => {
+      if (!sessionToken) return url;
+      const sep = url.includes('?') ? '&' : '?';
+      return `${url}${sep}token=${encodeURIComponent(sessionToken)}`;
+    },
+    [sessionToken]
+  );
 
-  // Poll session status while merging (server mode)
+  // Poll trạng thái phiên server khi đang chạy Kiểu 2 tự động hoặc đang ghép
   useEffect(() => {
     const sid = session?.sessionId;
     if (!sid || session.engine === 'browser' || session.mode !== 'merging') return;
@@ -159,32 +228,125 @@ export function PackDWebApp({
         const json = (await resp.json().catch(() => null)) as SessionView | null;
         if (!active) return;
         if (resp.ok && json?.sessionId) {
-          setSession(json);
+          setSession({ ...json, engine: 'server' });
           if (json.mode === 'merging') {
-            timer = window.setTimeout(poll, 1400);
+            timer = window.setTimeout(poll, 1300);
           }
         } else {
-          timer = window.setTimeout(poll, 2400);
+          timer = window.setTimeout(poll, 2200);
         }
       } catch {
-        if (active) {
-          timer = window.setTimeout(poll, 2400);
-        }
+        if (active) timer = window.setTimeout(poll, 2200);
       }
     };
 
-    timer = window.setTimeout(poll, 1100);
+    timer = window.setTimeout(poll, 1000);
     return () => {
       active = false;
       if (timer !== undefined) window.clearTimeout(timer);
     };
-  }, [session?.sessionId, session?.mode, sessionToken]);
+  }, [session?.sessionId, session?.engine, session?.mode, sessionToken]);
+
+  // Tự động kích hoạt tải file PDF khi server hoàn tất
+  useEffect(() => {
+    if (
+      autoDownloadDone &&
+      session?.mode === 'done' &&
+      session.mergeResult &&
+      autoTriggeredDownloadSidRef.current !== session.sessionId
+    ) {
+      autoTriggeredDownloadSidRef.current = session.sessionId;
+      const href =
+        session.engine === 'browser'
+          ? session.mergeResult.pdfBlobUrl || '#'
+          : withToken(`api/web-google/${encodeURIComponent(session.sessionId)}/download/pdf`);
+      if (href !== '#') {
+        triggerHiddenDownload(href, session.mergeResult.pdfDownloadName);
+      }
+    }
+  }, [autoDownloadDone, session, triggerHiddenDownload, withToken]);
 
   useEffect(() => {
     const el = logBoxRef.current;
     if (el) el.scrollTop = el.scrollHeight;
   }, [session?.logs?.length]);
 
+  // ==================== HANDLERS KIỂU 1 ====================
+  const startType1File = async (file: File) => {
+    setErrorMsg(null);
+    if (!file.name.toLowerCase().endsWith('.pdf')) {
+      setErrorMsg('Công cụ chỉ hỗ trợ tệp định dạng .PDF.');
+      return;
+    }
+    setT1Result(null);
+    setT1Running(true);
+    setT1Pct(2);
+    setT1Stage('Đang khởi tạo...');
+    setT1Logs([]);
+    revokeAllBlobUrls();
+
+    const ctrl = new AbortController();
+    t1AbortRef.current = ctrl;
+    const pageRangeText =
+      t1Scope === 'sample5' ? '1-5' : t1Scope === 'custom' ? t1CustomRange : undefined;
+
+    try {
+      const res = await runWebQuickTranslate(file, {
+        pageRangeText,
+        exportDocx,
+        signal: ctrl.signal,
+        onProgress: (pct, stage) => {
+          setT1Pct(pct);
+          setT1Stage(stage);
+        },
+        onLog: (msg) => setT1Logs((prev) => [...prev.slice(-79), { ts: nowTimeStr(), msg }]),
+      });
+      trackBlobUrl(res.pdfBlobUrl);
+      trackBlobUrl(res.docxBlobUrl);
+      setT1Result(res);
+      if (autoDownloadDone) {
+        triggerHiddenDownload(res.pdfBlobUrl, res.pdfDownloadName);
+      }
+    } catch (err) {
+      if (err instanceof DOMException && err.name === 'AbortError') {
+        setErrorMsg('Đã dừng quá trình dịch.');
+      } else {
+        setErrorMsg(err instanceof Error ? err.message : 'Lỗi khi dịch nhanh PDF.');
+      }
+    } finally {
+      setT1Running(false);
+      t1AbortRef.current = null;
+    }
+  };
+
+  // ==================== HANDLERS KIỂU 2 (AUTO TRÊN MÁY TÍNH) ====================
+  const startLocalFullAuto = async (file: File) => {
+    setErrorMsg(null);
+    if (!file.name.toLowerCase().endsWith('.pdf')) {
+      setErrorMsg('Công cụ chỉ hỗ trợ tệp định dạng .PDF.');
+      return;
+    }
+    setLocalAutoBusy(true);
+    autoTriggeredDownloadSidRef.current = null;
+    try {
+      const fd = new FormData();
+      fd.append('file', file);
+      fd.append('exportDocx', exportDocx ? 'true' : 'false');
+      const resp = await fetch('api/local-auto/start', { method: 'POST', body: fd });
+      const json = await resp.json().catch(() => ({}));
+      if (!resp.ok || !json?.state) {
+        throw new Error(json?.error || 'Không thể bắt đầu quy trình tự động.');
+      }
+      setSession({ ...(json.state as SessionView), engine: 'server' });
+      setSessionToken(typeof json.sessionToken === 'string' ? json.sessionToken : '');
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : 'Lỗi khi chạy tự động.');
+    } finally {
+      setLocalAutoBusy(false);
+    }
+  };
+
+  // ==================== HANDLERS KIỂU 2 (THỦ CÔNG TRÊN WEB) ====================
   const splitFileNow = async (file: File) => {
     setErrorMsg(null);
     if (!file.name.toLowerCase().endsWith('.pdf')) {
@@ -195,10 +357,10 @@ export function PackDWebApp({
       setErrorMsg(`Tệp "${file.name}" vượt quá giới hạn ${maxUploadMb} MB của máy chủ.`);
       return;
     }
-    setSelectedFile(file);
     setBusySplit(true);
     revokeAllBlobUrls();
     setBrowserParts([]);
+    autoTriggeredDownloadSidRef.current = null;
     try {
       if (pymupdfAvailable) {
         const fd = new FormData();
@@ -234,8 +396,8 @@ export function PackDWebApp({
           })),
           logs: [
             {
-              ts: new Date().toTimeString().slice(0, 8),
-              msg: `Đã cắt trên trình duyệt thành ${res.parts.length} phần (${res.totalPages} trang) trong ${Math.max(1, Math.round(res.ms / 1000))} giây.`,
+              ts: nowTimeStr(),
+              msg: `Đã cắt thành ${res.parts.length} phần (${res.totalPages} trang).`,
             },
           ],
           expiresAt: Date.now() + 3600 * 1000,
@@ -249,30 +411,6 @@ export function PackDWebApp({
     } finally {
       setBusySplit(false);
     }
-  };
-
-  const handleSelectSourceFile = (e: ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0] ?? null;
-    e.target.value = '';
-    if (file) void splitFileNow(file);
-  };
-
-  const handleDropSourceFile = (e: DragEvent<HTMLDivElement>) => {
-    e.preventDefault();
-    setDragSourceActive(false);
-    if (busySplit || isMerging) return;
-    const file = e.dataTransfer.files?.[0] ?? null;
-    if (file) void splitFileNow(file);
-  };
-
-  const triggerHiddenDownload = (href: string, fileName?: string) => {
-    const a = document.createElement('a');
-    a.href = href;
-    if (fileName) a.download = fileName;
-    a.rel = 'noopener noreferrer';
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
   };
 
   const handleOneTouchDownloadAndOpenGoogle = async () => {
@@ -289,14 +427,7 @@ export function PackDWebApp({
         triggerHiddenDownload(url, `${session.sourceFileName.replace(/\.pdf$/i, '')}_Parts.zip`);
         setDownloadedParts(session.parts.map((p) => p.index));
       }
-      window.open(
-        'https://translate.google.com/?sl=en&tl=vi&op=docs',
-        '_blank',
-        'noopener,noreferrer'
-      );
-      return;
-    }
-    if (session.parts.length === 1) {
+    } else if (session.parts.length === 1) {
       const p = session.parts[0];
       triggerHiddenDownload(
         withToken(
@@ -311,32 +442,17 @@ export function PackDWebApp({
       );
       setDownloadedParts(session.parts.map((p) => p.index));
     }
-    window.open(
-      'https://translate.google.com/?sl=en&tl=vi&op=docs',
-      '_blank',
-      'noopener,noreferrer'
-    );
+    window.open('https://translate.google.com/?sl=en&tl=vi&op=docs', '_blank', 'noopener,noreferrer');
   };
 
   const startMergeNow = async (filesToMerge: File[]) => {
-    if (!session) {
-      setErrorMsg('Bạn cần chọn sách PDF ở Bước 1 trước.');
-      return;
-    }
-    if (filesToMerge.length === 0) {
-      setErrorMsg('Vui lòng chọn các file PDF đã tải về từ Google Dịch.');
-      return;
-    }
+    if (!session) return;
     const ordered = sortFilesNaturally(filesToMerge);
     setTranslatedFiles(ordered);
     setBusyMerge(true);
     setErrorMsg(null);
+    autoTriggeredDownloadSidRef.current = null;
     try {
-      for (const f of ordered) {
-        if (!f.name.toLowerCase().endsWith('.pdf')) {
-          throw new Error(`Tệp "${f.name}" không phải PDF. Hãy chọn đúng file PDF đã dịch từ Google Dịch.`);
-        }
-      }
       if (session.engine === 'browser') {
         setSession((prev) =>
           prev
@@ -344,8 +460,6 @@ export function PackDWebApp({
                 ...prev,
                 mode: 'merging',
                 exportDocx,
-                error: undefined,
-                mergeResult: undefined,
                 mergeProgress: { page: 0, total: ordered.length, stage: 'Đang ghép các phần PDF...' },
               }
             : prev
@@ -378,13 +492,6 @@ export function PackDWebApp({
                   docxDownloadName: res.docxDownloadName,
                   ms: res.ms,
                 },
-                logs: [
-                  ...prev.logs,
-                  {
-                    ts: new Date().toTimeString().slice(0, 8),
-                    msg: `Hoàn tất ghép ${res.totalPages} trang, lọc ${res.watermarksRemoved} watermark Google (${(res.ms / 1000).toFixed(1)}s).`,
-                  },
-                ],
               }
             : prev
         );
@@ -404,25 +511,10 @@ export function PackDWebApp({
         setSession({ ...(json.state as SessionView), engine: 'server' });
       }
     } catch (err) {
-      setErrorMsg(err instanceof Error ? err.message : 'Lỗi khi gửi các phần đã dịch.');
+      setErrorMsg(err instanceof Error ? err.message : 'Lỗi khi ghép sách.');
     } finally {
       setBusyMerge(false);
     }
-  };
-
-  const handleSelectTranslatedFiles = (e: ChangeEvent<HTMLInputElement>) => {
-    const list = Array.from(e.target.files ?? []);
-    e.target.value = '';
-    if (list.length === 0) return;
-    void startMergeNow(list);
-  };
-
-  const handleDropTranslatedFiles = (e: DragEvent<HTMLDivElement>) => {
-    e.preventDefault();
-    setDragTransActive(false);
-    if (!session || busyMerge || isMerging) return;
-    const list = Array.from(e.dataTransfer.files ?? []);
-    if (list.length > 0) void startMergeNow(list);
   };
 
   const handleDeleteSession = async (resetUi: boolean) => {
@@ -440,7 +532,6 @@ export function PackDWebApp({
         setBrowserParts([]);
         setSession(null);
         setSessionToken('');
-        setSelectedFile(null);
         setDownloadedParts([]);
         setTranslatedFiles([]);
         setErrorMsg(null);
@@ -450,22 +541,8 @@ export function PackDWebApp({
     }
   };
 
-  const handleStartNewBook = () => {
-    if (session && session.mode !== 'merging') {
-      void handleDeleteSession(true);
-      return;
-    }
-    setSession(null);
-    setSessionToken('');
-    setSelectedFile(null);
-    setDownloadedParts([]);
-    setTranslatedFiles([]);
-    setErrorMsg(null);
-  };
-
   const isMerging = session?.mode === 'merging';
   const isDone = session?.mode === 'done' && Boolean(session.mergeResult);
-  const currentStep = !session ? 1 : isDone || isMerging || downloadedParts.length > 0 ? 3 : 2;
   const mergePct =
     session?.mergeProgress && session.mergeProgress.total > 0
       ? Math.min(100, Math.round((session.mergeProgress.page / session.mergeProgress.total) * 100))
@@ -473,527 +550,314 @@ export function PackDWebApp({
 
   return (
     <div className="space-y-5">
-      {/* Compact 3-Step Visual Stepper */}
-      {!isLocalDesktop && (
-        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[#b7d6d9] bg-white px-4 py-2.5 text-xs shadow-xs">
-          <span className="text-slate-700">
-            Muốn dịch sách dày bằng PyMuPDF (dựng lại font sách chống chồng chữ &amp; xuất Word kèm ảnh) ngay trên máy tính?
-          </span>
-          <a
-            href="../downloads/MedBook-PackD-MayTinh.zip"
-            download="MedBook-PackD-MayTinh.zip"
-            className="inline-flex items-center gap-1.5 rounded-md bg-teal-clinical px-3 py-1.5 font-semibold text-white hover:bg-teal-clinical-dark"
-          >
-            <Download className="h-3.5 w-3.5" />
-            <span>Tải bản offline máy tính (.ZIP)</span>
-          </a>
-        </div>
-      )}
+      {/* Thanh chọn 2 Kiểu dịch */}
       <div className="rounded-xl border border-[#cde1e3] bg-white p-4 shadow-xs space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-teal-tint px-2.5 py-0.5 text-[11px] font-semibold text-teal-clinical">
               <Sparkles className="h-3 w-3 text-[#4aa37e]" />
-              <span>Dịch Sách PDF 1 Chạm · Miễn Phí (Google Dịch)</span>
+              <span>Dịch Sách PDF Miễn Phí · Không API Key</span>
             </span>
             <h1 className="mt-1 text-lg sm:text-xl font-bold text-slate-900">
-              Chọn sách → Dịch Google → Nhận lại bản PDF + Word giữ nguyên bố cục
+              Thả sách vào → Tự cắt, tự dịch Google &amp; tự ráp file PDF trả về
             </h1>
           </div>
-          {session && session.mode !== 'merging' && (
-            <button
-              type="button"
-              onClick={handleStartNewBook}
-              className="inline-flex items-center gap-1.5 rounded-md border border-[#b7d6d9] bg-white px-3 py-1.5 text-xs font-semibold text-teal-clinical hover:bg-teal-tint cursor-pointer"
+
+          {!isLocalDesktop && (
+            <a
+              href={OFFLINE_ZIP_URL}
+              download="MedBook-PackD-MayTinh.zip"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-[#23818b] px-3.5 py-2 text-xs font-bold text-white shadow-xs hover:bg-[#1f737c]"
             >
-              <RefreshCw className="h-3.5 w-3.5" />
-              <span>Dịch cuốn mới</span>
-            </button>
+              <Download className="h-3.5 w-3.5" />
+              <span>Tải Bản Máy Tính Tự Động (.ZIP)</span>
+            </a>
           )}
         </div>
 
-        <div className="grid grid-cols-3 gap-2 pt-1">
-          {[
-            { num: 1, title: 'Chọn sách PDF', sub: 'Tự cắt ≤ 6 MB' },
-            { num: 2, title: 'Dịch Google Web', sub: '1 chạm tải & mở' },
-            { num: 3, title: 'Nhận PDF + Word', sub: 'Tự ghép & chống đè chữ' },
-          ].map((st) => {
-            const completed = st.num < currentStep || isDone;
-            const active = st.num === currentStep && !isDone;
-            return (
-              <div
-                key={st.num}
-                className={`flex items-center gap-2 rounded-lg border px-2.5 py-2 text-xs transition ${
-                  completed
-                    ? 'border-[#61bb95] bg-[#eefaf4] text-[#1d6b4d]'
-                    : active
-                      ? 'border-teal-clinical bg-teal-tint text-teal-clinical-dark font-semibold'
-                      : 'border-slate-200 bg-slate-50 text-slate-500'
-                }`}
-              >
-                <span
-                  className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${
-                    completed
-                      ? 'bg-[#4aa37e] text-white'
-                      : active
-                        ? 'bg-teal-clinical text-white'
-                        : 'bg-slate-200 text-slate-600'
-                  }`}
-                >
-                  {completed ? '✓' : st.num}
-                </span>
-                <div className="min-w-0 leading-tight">
-                  <div className="truncate font-semibold">{st.title}</div>
-                  <div className="hidden sm:block truncate text-[10px] opacity-80">{st.sub}</div>
-                </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+          <button
+            type="button"
+            onClick={() => {
+              setTranslateStyle('type1');
+              setErrorMsg(null);
+            }}
+            className={`flex items-start gap-3 rounded-xl border p-3 text-left transition cursor-pointer ${
+              translateStyle === 'type1'
+                ? 'border-teal-clinical bg-teal-tint/60 shadow-2xs'
+                : 'border-slate-200 bg-slate-50 hover:bg-white'
+            }`}
+          >
+            <span
+              className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${
+                translateStyle === 'type1' ? 'bg-teal-clinical text-white' : 'bg-slate-200 text-slate-600'
+              }`}
+            >
+              <Zap className="h-4 w-4" />
+            </span>
+            <div className="min-w-0">
+              <div className="text-xs sm:text-sm font-bold text-slate-900">
+                Kiểu 1 · Dịch nhanh ngay trên Web
               </div>
-            );
-          })}
+              <div className="mt-0.5 text-[11px] text-slate-600 leading-snug">
+                1 chạm tự tách chữ, gửi cổng Google Dịch và tự dựng PDF + Word (chất lượng cơ bản, đọc nhanh).
+              </div>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => {
+              setTranslateStyle('type2');
+              setErrorMsg(null);
+            }}
+            className={`flex items-start gap-3 rounded-xl border p-3 text-left transition cursor-pointer ${
+              translateStyle === 'type2'
+                ? 'border-[#4aa37e] bg-[#eefaf4] shadow-2xs'
+                : 'border-slate-200 bg-slate-50 hover:bg-white'
+            }`}
+          >
+            <span
+              className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${
+                translateStyle === 'type2' ? 'bg-[#4aa37e] text-white' : 'bg-slate-200 text-slate-600'
+              }`}
+            >
+              <Award className="h-4 w-4" />
+            </span>
+            <div className="min-w-0">
+              <div className="text-xs sm:text-sm font-bold text-slate-900">
+                Kiểu 2 · Dịch chất lượng cao (Bản Máy Tính)
+              </div>
+              <div className="mt-0.5 text-[11px] text-slate-600 leading-snug">
+                {localAutoAvailable
+                  ? 'Đang bật tự động: máy tự cắt < 6 MB, tự mở Chrome/Edge qua Google Dịch Tài liệu, tự tải & tự gộp PDF!'
+                  : 'Tải về máy tính để máy tự mở Chrome/Edge đưa lên Google Dịch Tài liệu, tự tải & tự gộp PDF chuẩn đẹp.'}
+              </div>
+            </div>
+          </button>
+        </div>
+
+        {/* Tùy chọn chung */}
+        <div className="flex flex-wrap items-center gap-4 border-t border-slate-100 pt-2.5 text-xs text-slate-700">
+          <label className="inline-flex items-center gap-1.5 cursor-pointer select-none">
+            <input
+              type="checkbox"
+              checked={autoDownloadDone}
+              onChange={(e) => setAutoDownloadDone(e.target.checked)}
+              className="h-3.5 w-3.5 accent-[#23818b]"
+            />
+            <span>Tự động tải file PDF về máy ngay khi xong</span>
+          </label>
+          <label className="inline-flex items-center gap-1.5 cursor-pointer select-none">
+            <input
+              type="checkbox"
+              checked={exportDocx}
+              onChange={(e) => setExportDocx(e.target.checked)}
+              className="h-3.5 w-3.5 accent-[#23818b]"
+            />
+            <span>Xuất kèm file Word (.docx)</span>
+          </label>
         </div>
       </div>
 
       {errorMsg && (
-        <div
-          data-testid="packd-error-alert"
-          className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-xs font-medium text-red-700"
-        >
+        <div className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-xs font-medium text-red-700">
           {errorMsg}
         </div>
       )}
 
-      {/* STEP 1: 1-TOUCH SELECT / DROP -> AUTO SPLIT */}
-      <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
-        <div className="flex items-center justify-between gap-2">
-          <div className="flex items-center gap-2.5">
-            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-teal-clinical text-xs font-bold text-white">
-              1
-            </span>
+      {/* ==================== KIỂU 1: DỊCH NHANH TRÊN WEB ==================== */}
+      {translateStyle === 'type1' && (
+        <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
               <h2 className="text-sm sm:text-base font-bold text-slate-900">
-                Chạm chọn hoặc kéo thả sách PDF (Tự động cắt nhỏ ngay)
+                Kiểu 1 · Thả sách PDF vào — Tự tách, tự dịch Google &amp; trả ngay file PDF
               </h2>
               <p className="text-xs text-slate-500">
-                Google Dịch giới hạn ≤ 10 MB/file — công cụ tự chia ngay thành các phần ≤ 6 MB (tối đa {maxUploadMb} MB/sách).
+                Xử lý hoàn toàn trên trình duyệt của bạn, giữ nguyên hình ảnh/sơ đồ gốc.
               </p>
             </div>
-          </div>
-          {session && (
-            <span className="shrink-0 rounded-full bg-[#eefaf4] px-2.5 py-1 text-[11px] font-semibold text-[#1d6b4d]">
-              ✓ Đã cắt {session.parts.length} phần
-            </span>
-          )}
-        </div>
-
-        <input
-          ref={sourceInputRef}
-          data-testid="packd-source-input"
-          type="file"
-          accept=".pdf,application/pdf"
-          onChange={handleSelectSourceFile}
-          className="hidden"
-        />
-
-        <div
-          role="button"
-          tabIndex={0}
-          data-testid="packd-drop-source"
-          onClick={() => {
-            if (!busySplit && !isMerging) sourceInputRef.current?.click();
-          }}
-          onKeyDown={(e) => {
-            if ((e.key === 'Enter' || e.key === ' ') && !busySplit && !isMerging) {
-              e.preventDefault();
-              sourceInputRef.current?.click();
-            }
-          }}
-          onDragOver={(e) => {
-            e.preventDefault();
-            if (!busySplit && !isMerging) setDragSourceActive(true);
-          }}
-          onDragLeave={() => setDragSourceActive(false)}
-          onDrop={handleDropSourceFile}
-          className={`flex flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed px-4 py-6 text-center transition cursor-pointer ${
-            dragSourceActive
-              ? 'border-teal-clinical bg-teal-tint'
-              : session
-                ? 'border-[#77b1b7] bg-[#f4fbfb]'
-                : 'border-slate-300 bg-slate-50 hover:border-teal-clinical hover:bg-teal-tint/50'
-          } ${busySplit || isMerging ? 'opacity-65 pointer-events-none' : ''}`}
-        >
-          {busySplit ? (
-            <>
-              <Loader2 className="h-7 w-7 animate-spin text-teal-clinical" />
-              <div className="text-sm font-semibold text-teal-clinical">
-                Đang tải lên &amp; tự động cắt nhỏ "{selectedFile?.name}"...
-              </div>
-              <div className="text-xs text-slate-500">Vui lòng đợi vài giây, không cần bấm thêm nút nào.</div>
-            </>
-          ) : session ? (
-            <>
-              <Scissors className="h-6 w-6 text-teal-clinical" />
-              <div className="text-sm font-semibold text-slate-900">
-                {session.sourceFileName} ({session.totalPages} trang → {session.parts.length} phần)
-              </div>
-              <div className="text-xs text-teal-clinical font-medium">
-                Bấm vào đây hoặc thả file khác nếu muốn đổi cuốn sách
-              </div>
-            </>
-          ) : (
-            <>
-              <div className="flex h-11 w-11 items-center justify-center rounded-full bg-teal-tint text-teal-clinical">
-                <FileUp className="h-5 w-5" />
-              </div>
-              <div className="text-sm font-semibold text-slate-800">
-                Chạm để chọn file .PDF hoặc kéo thả sách vào đây
-              </div>
-              <div className="text-xs text-slate-500">
-                Chọn file xong hệ thống tự động tải lên và cắt ngay lập tức
-              </div>
-            </>
-          )}
-        </div>
-      </section>
-
-      {/* STEP 2: 1-TOUCH DOWNLOAD & OPEN GOOGLE TRANSLATE */}
-      {session && (
-        <section
-          data-testid="packd-step2-section"
-          className="rounded-xl border border-[#77b1b7] bg-white p-5 shadow-xs space-y-4"
-        >
-          <div className="flex items-center justify-between gap-2">
-            <div className="flex items-center gap-2.5">
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-teal-clinical text-xs font-bold text-white">
-                2
-              </span>
-              <div>
-                <h2 className="text-sm sm:text-base font-bold text-slate-900">
-                  1 Chạm tải file &amp; mở Google Dịch Tài liệu
-                </h2>
-                <p className="text-xs text-slate-500">
-                  Tải phần PDF đã cắt → kéo vào tab <strong>Google Dịch Tài liệu</strong> vừa mở → bấm <strong>Dịch</strong> → <strong>Tải bản dịch</strong>.
-                </p>
-              </div>
-            </div>
-            {downloadedParts.length >= session.parts.length && (
-              <span className="shrink-0 rounded-full bg-[#eefaf4] px-2.5 py-1 text-[11px] font-semibold text-[#1d6b4d]">
-                ✓ Đã tải đủ phần
-              </span>
+            {t1Running && (
+              <button
+                type="button"
+                onClick={() => t1AbortRef.current?.abort()}
+                className="inline-flex items-center gap-1.5 rounded-md border border-red-300 bg-white px-3 py-1.5 text-xs font-semibold text-red-700 hover:bg-red-50 cursor-pointer"
+              >
+                <Square className="h-3.5 w-3.5" />
+                <span>Dừng</span>
+              </button>
             )}
           </div>
 
-          <div className="flex flex-wrap items-center gap-2.5">
-            <button
-              type="button"
-              data-testid="packd-one-touch-google-btn"
-              onClick={() => void handleOneTouchDownloadAndOpenGoogle()}
-              className="inline-flex flex-1 sm:flex-none items-center justify-center gap-2 rounded-lg bg-teal-clinical px-5 py-3 text-sm font-bold text-white shadow-xs transition hover:bg-teal-clinical-dark cursor-pointer"
-            >
-              {session.parts.length === 1 ? (
-                <Download className="h-4 w-4" />
-              ) : (
-                <Archive className="h-4 w-4" />
-              )}
-              <span>
-                {session.parts.length === 1
-                  ? '1 Chạm · Tải file PDF & Mở Google Dịch'
-                  : `1 Chạm · Tải ZIP (${session.parts.length} phần) & Mở Google Dịch`}
-              </span>
-              <ExternalLink className="h-4 w-4 opacity-90" />
-            </button>
-
-            <a
-              href="https://translate.google.com/?sl=en&tl=vi&op=docs"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-testid="packd-open-google-btn"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-[#61bb95] bg-[#eefaf4] px-3.5 py-2.5 text-xs font-semibold text-[#1d6b4d] hover:bg-[#dff5ea]"
-            >
-              <ExternalLink className="h-3.5 w-3.5" />
-              <span>Chỉ mở Google Dịch</span>
-            </a>
-          </div>
-
-          {session.parts.length > 1 && (
-            <div className="space-y-1.5">
-              <div className="text-[11px] font-medium text-slate-600">
-                Hoặc chạm tải lẻ từng phần (nhớ giải nén nếu tải ZIP ở trên):
-              </div>
-              <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2 lg:grid-cols-3">
-                {session.parts.map((pt) => {
-                  const isDl = downloadedParts.includes(pt.index);
-                  return (
-                    <a
-                      key={pt.index}
-                      href={
-                        session.engine === 'browser'
-                          ? pt.blobUrl || '#'
-                          : withToken(
-                              `api/web-google/${encodeURIComponent(session.sessionId)}/part/${encodeURIComponent(
-                                pt.fileName
-                              )}`
-                            )
-                      }
-                      download={pt.fileName}
-                      onClick={() =>
-                        setDownloadedParts((prev) =>
-                          prev.includes(pt.index) ? prev : [...prev, pt.index]
-                        )
-                      }
-                      className={`flex items-center justify-between gap-2 rounded-md border px-2.5 py-2 text-xs transition ${
-                        isDl
-                          ? 'border-[#61bb95] bg-[#eefaf4] text-[#1d6b4d]'
-                          : 'border-slate-200 bg-slate-50 text-slate-700 hover:border-teal-clinical hover:bg-teal-tint/40'
-                      }`}
-                    >
-                      <span className="truncate font-medium">
-                        {isDl ? '✓ ' : ''}Phần {pt.index} (tr. {pt.startPage}–{pt.endPage})
-                      </span>
-                      <span className="inline-flex items-center gap-1 shrink-0 font-mono text-[10px] font-semibold text-teal-clinical">
-                        <Download className="h-3 w-3" />
-                        <span>{formatMB(pt.sizeBytes)}</span>
-                      </span>
-                    </a>
-                  );
-                })}
-              </div>
-            </div>
-          )}
-        </section>
-      )}
-
-      {/* STEP 3: 1-TOUCH UPLOAD TRANSLATED PDFs -> AUTO MERGE & EXPORT */}
-      {session && (
-        <section
-          data-testid="packd-step3-section"
-          className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-4"
-        >
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="flex items-center gap-2.5">
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-teal-clinical text-xs font-bold text-white">
-                3
-              </span>
-              <div>
-                <h2 className="text-sm sm:text-base font-bold text-slate-900">
-                  Thả bản đã dịch từ Google vào đây → Tự động ghép &amp; xuất PDF + Word
-                </h2>
-                <p className="text-xs text-slate-500">
-                  Hệ thống tự sắp xếp đúng thứ tự trang, gỡ watermark Google, dựng lại font sách chuẩn và tự co cỡ chữ tránh chồng chéo.
-                </p>
-              </div>
-            </div>
-
-            <label className="inline-flex items-center gap-2 rounded-md border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-700 cursor-pointer">
+          <div className="flex flex-wrap items-center gap-3 rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs">
+            <span className="font-semibold text-slate-700">Phạm vi dịch:</span>
+            <label className="inline-flex items-center gap-1.5 cursor-pointer">
               <input
-                type="checkbox"
-                checked={exportDocx}
-                disabled={isMerging || busyMerge}
-                onChange={(e) => setExportDocx(e.target.checked)}
-                className="h-3.5 w-3.5 rounded border-slate-300 text-teal-clinical"
+                type="radio"
+                name="t1-scope"
+                checked={t1Scope === 'all'}
+                disabled={t1Running}
+                onChange={() => setT1Scope('all')}
+                className="accent-[#23818b]"
               />
-              <span>Xuất kèm file Word (.docx)</span>
+              <span>Toàn bộ sách</span>
             </label>
+            <label className="inline-flex items-center gap-1.5 cursor-pointer">
+              <input
+                type="radio"
+                name="t1-scope"
+                checked={t1Scope === 'sample5'}
+                disabled={t1Running}
+                onChange={() => setT1Scope('sample5')}
+                className="accent-[#23818b]"
+              />
+              <span>Thử 5 trang đầu</span>
+            </label>
+            <label className="inline-flex items-center gap-1.5 cursor-pointer">
+              <input
+                type="radio"
+                name="t1-scope"
+                checked={t1Scope === 'custom'}
+                disabled={t1Running}
+                onChange={() => setT1Scope('custom')}
+                className="accent-[#23818b]"
+              />
+              <span>Tùy chọn:</span>
+            </label>
+            {t1Scope === 'custom' && (
+              <input
+                type="text"
+                value={t1CustomRange}
+                disabled={t1Running}
+                onChange={(e) => setT1CustomRange(e.target.value)}
+                placeholder="vd: 1-20, 25"
+                className="w-28 rounded border border-slate-300 bg-white px-2 py-1 text-xs"
+              />
+            )}
           </div>
 
           <input
-            ref={translatedInputRef}
-            data-testid="packd-translated-input"
+            ref={t1InputRef}
             type="file"
-            multiple
             accept=".pdf,application/pdf"
-            onChange={handleSelectTranslatedFiles}
+            onChange={(e: ChangeEvent<HTMLInputElement>) => {
+              const f = e.target.files?.[0];
+              e.target.value = '';
+              if (f) void startType1File(f);
+            }}
             className="hidden"
           />
 
           <div
             role="button"
             tabIndex={0}
-            data-testid="packd-drop-translated"
             onClick={() => {
-              if (!busyMerge && !isMerging) translatedInputRef.current?.click();
+              if (!t1Running) t1InputRef.current?.click();
             }}
             onKeyDown={(e) => {
-              if ((e.key === 'Enter' || e.key === ' ') && !busyMerge && !isMerging) {
+              if ((e.key === 'Enter' || e.key === ' ') && !t1Running) {
                 e.preventDefault();
-                translatedInputRef.current?.click();
+                t1InputRef.current?.click();
               }
             }}
-            onDragOver={(e) => {
+            onDragOver={(e: DragEvent<HTMLDivElement>) => {
               e.preventDefault();
-              if (!busyMerge && !isMerging) setDragTransActive(true);
+              if (!t1Running) setT1Drag(true);
             }}
-            onDragLeave={() => setDragTransActive(false)}
-            onDrop={handleDropTranslatedFiles}
-            className={`flex flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed px-4 py-6 text-center transition cursor-pointer ${
-              dragTransActive
-                ? 'border-[#4aa37e] bg-[#eefaf4]'
+            onDragLeave={() => setT1Drag(false)}
+            onDrop={(e: DragEvent<HTMLDivElement>) => {
+              e.preventDefault();
+              setT1Drag(false);
+              if (t1Running) return;
+              const f = e.dataTransfer.files?.[0];
+              if (f) void startType1File(f);
+            }}
+            className={`flex flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed px-4 py-8 text-center transition cursor-pointer ${
+              t1Drag
+                ? 'border-teal-clinical bg-teal-tint'
                 : 'border-slate-300 bg-slate-50 hover:border-teal-clinical hover:bg-teal-tint/40'
-            } ${busyMerge || isMerging ? 'opacity-65 pointer-events-none' : ''}`}
+            } ${t1Running ? 'opacity-65 pointer-events-none' : ''}`}
           >
-            {busyMerge || isMerging ? (
+            {t1Running ? (
               <>
-                <Loader2 className="h-7 w-7 animate-spin text-teal-clinical" />
-                <div className="text-sm font-semibold text-teal-clinical">
-                  {session.mergeProgress?.stage || 'Đang dựng lại sách & xuất file hoàn chỉnh...'}
+                <Loader2 className="h-8 w-8 animate-spin text-teal-clinical" />
+                <div className="text-sm font-bold text-teal-clinical">
+                  {t1Stage} ({t1Pct}%)
                 </div>
-                <div className="text-xs text-slate-500">
-                  {session.mergeProgress && session.mergeProgress.total > 0 && session.mergeProgress.page > 0
-                    ? `Trang ${session.mergeProgress.page}/${session.mergeProgress.total} (${mergePct}%)`
-                    : 'Đang xử lý...'}
+                <div className="mt-1 h-2.5 w-full max-w-md overflow-hidden rounded-full bg-white border border-[#cde1e3]">
+                  <div
+                    className="h-full rounded-full bg-teal-clinical transition-all duration-300"
+                    style={{ width: `${Math.max(4, t1Pct)}%` }}
+                  />
                 </div>
               </>
             ) : (
               <>
-                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#eefaf4] text-[#4aa37e]">
-                  <Upload className="h-5 w-5" />
+                <div className="flex h-12 w-12 items-center justify-center rounded-full bg-teal-tint text-teal-clinical">
+                  <FileUp className="h-6 w-6" />
                 </div>
-                <div className="text-sm font-semibold text-slate-800">
-                  Chạm để chọn (hoặc kéo thả) {session.parts.length > 1 ? `cả ${session.parts.length} file PDF` : 'file PDF'} đã dịch
+                <div className="text-sm font-bold text-slate-800">
+                  Chạm để chọn hoặc kéo thả sách .PDF vào đây
                 </div>
                 <div className="text-xs text-slate-500">
-                  Chọn xong hệ thống tự động ghép, dựng font chuẩn &amp; tạo Word ngay lập tức
+                  Thả vào là máy tự động dịch &amp; xuất file PDF ngay — không cần bấm thêm bước nào
                 </div>
               </>
             )}
           </div>
 
-          {translatedFiles.length > 0 && !isDone && !isMerging && (
-            <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs">
-              <span className="text-slate-700 truncate">
-                Đã chọn {translatedFiles.length} file: {translatedFiles.map((f) => f.name).join(', ')}
-              </span>
-              <button
-                type="button"
-                data-testid="packd-merge-btn"
-                disabled={busyMerge || isMerging}
-                onClick={() => void startMergeNow(translatedFiles)}
-                className="inline-flex items-center gap-1.5 rounded-md bg-teal-clinical px-3 py-1.5 text-xs font-semibold text-white hover:bg-teal-clinical-dark cursor-pointer"
-              >
-                <Sparkles className="h-3.5 w-3.5" />
-                <span>Ghép lại ngay</span>
-              </button>
-            </div>
-          )}
-
-          {/* Live 4-Stage Progress Bar */}
-          {(isMerging || session.mode === 'error') && (
-            <div className="rounded-lg border border-[#cde1e3] bg-teal-tint/40 p-3.5 space-y-2">
-              <div className="flex items-center justify-between gap-2 text-xs">
-                <span className="font-semibold text-teal-clinical-dark inline-flex items-center gap-1.5">
-                  {isMerging && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
-                  <span>
-                    {session.mergeProgress?.stage ||
-                      (session.mode === 'error' ? 'Có lỗi khi ghép sách' : 'Đang ghép sách...')}
-                  </span>
-                </span>
-                <span className="font-mono font-bold text-teal-clinical tabular-nums">
-                  {session.mergeProgress && session.mergeProgress.total > 0
-                    ? `${session.mergeProgress.page}/${session.mergeProgress.total} trang (${mergePct}%)`
-                    : ''}
-                </span>
-              </div>
-              {isMerging && (
-                <div className="h-2.5 w-full overflow-hidden rounded-full bg-white border border-[#cde1e3]">
-                  <div
-                    className="h-full rounded-full bg-teal-clinical transition-all duration-300"
-                    style={{ width: `${Math.max(4, mergePct)}%` }}
-                  />
-                </div>
-              )}
-              {session.error && (
-                <div className="text-xs font-medium text-red-700">{session.error}</div>
-              )}
-            </div>
-          )}
-
-          {/* Completion Card */}
-          {isDone && session.mergeResult && (
-            <div
-              data-testid="packd-done-box"
-              className="rounded-xl border border-[#61bb95] bg-[#eefaf4] p-4 space-y-3"
-            >
+          {t1Result && (
+            <div className="rounded-xl border border-[#61bb95] bg-[#eefaf4] p-4 space-y-3">
               <div className="flex items-start gap-2.5">
                 <CheckCircle2 className="h-5 w-5 text-[#2d8a64] shrink-0 mt-0.5" />
-                <div className="space-y-0.5 text-xs">
+                <div className="text-xs">
                   <div className="text-sm font-bold text-[#154d37]">
-                    Sách đã dịch xong ({session.mergeResult.totalPages} trang · {(session.mergeResult.ms / 1000).toFixed(1)}s)
+                    Đã dịch xong {t1Result.translatedPages}/{t1Result.totalPages} trang ({t1Result.translatedBlocks} đoạn) trong{' '}
+                    {(t1Result.ms / 1000).toFixed(1)}s!
                   </div>
                   <div className="text-[#1f6b4d]">
-                    {typeof session.mergeResult.restyledPages === 'number'
-                      ? `Đã dựng lại bằng font sách chuẩn (chống chồng chữ) cho ${session.mergeResult.restyledPages}/${session.mergeResult.totalPages} trang.`
-                      : `Đã gỡ ${session.mergeResult.watermarksRemoved} dấu watermark Google.`}
+                    File PDF kết quả đã sẵn sàng (tự tải về nếu bạn bật tự động tải).
                   </div>
                 </div>
               </div>
 
               <div className="flex flex-wrap items-center gap-2.5">
                 <a
-                  data-testid="packd-download-pdf"
-                  href={
-                    session.engine === 'browser'
-                      ? session.mergeResult.pdfBlobUrl || '#'
-                      : withToken(
-                          `api/web-google/${encodeURIComponent(session.sessionId)}/download/pdf`
-                        )
-                  }
-                  download={session.mergeResult.pdfDownloadName}
+                  href={t1Result.pdfBlobUrl}
+                  download={t1Result.pdfDownloadName}
                   className="inline-flex items-center gap-1.5 rounded-lg bg-[#23818b] px-4 py-2.5 text-xs font-bold text-white shadow-xs hover:bg-[#1f737c]"
                 >
                   <Download className="h-4 w-4" />
-                  <span>Tải Sách PDF ({session.mergeResult.pdfDownloadName})</span>
+                  <span>Tải Sách PDF ({t1Result.pdfDownloadName})</span>
                 </a>
-
-                {(session.mergeResult.docxFile || session.mergeResult.docxBlobUrl) && (
+                {t1Result.docxBlobUrl && (
                   <a
-                    data-testid="packd-download-docx"
-                    href={
-                      session.engine === 'browser'
-                        ? session.mergeResult.docxBlobUrl || '#'
-                        : withToken(
-                            `api/web-google/${encodeURIComponent(session.sessionId)}/download/docx`
-                          )
-                    }
-                    download={session.mergeResult.docxDownloadName}
+                    href={t1Result.docxBlobUrl}
+                    download={t1Result.docxDownloadName}
                     className="inline-flex items-center gap-1.5 rounded-lg border border-[#4aa37e] bg-white px-4 py-2.5 text-xs font-bold text-[#1d6b4d] hover:bg-[#dff5ea]"
                   >
                     <FileText className="h-4 w-4" />
                     <span>Tải File Word (.docx)</span>
                   </a>
                 )}
-
-                <button
-                  type="button"
-                  disabled={busyDelete}
-                  onClick={() => void handleDeleteSession(true)}
-                  className="ml-auto inline-flex items-center gap-1 rounded-md border border-slate-300 bg-white px-3 py-2 text-[11px] font-medium text-slate-600 hover:bg-red-50 hover:text-red-700 cursor-pointer"
-                >
-                  <Trash2 className="h-3.5 w-3.5" />
-                  <span>Xóa file tạm ngay</span>
-                </button>
-              </div>
-
-              <div className="text-[11px] text-[#287054]">
-                File tạm trên máy chủ sẽ tự động xóa sau {sessionTtlMinutes} phút để bảo vệ riêng tư tài liệu của bạn.
               </div>
             </div>
           )}
 
-          {/* Collapsible Execution Log */}
-          {session.logs.length > 0 && (
-            <div className="pt-1">
+          {t1Logs.length > 0 && (
+            <div>
               <button
                 type="button"
-                onClick={() => setShowLogs((v) => !v)}
+                onClick={() => setT1ShowLogs((v) => !v)}
                 className="inline-flex items-center gap-1 text-[11px] font-medium text-slate-500 hover:text-teal-clinical cursor-pointer"
               >
-                {showLogs ? <ChevronUp className="h-3.5 w-3.5" /> : <ChevronDown className="h-3.5 w-3.5" />}
-                <span>{showLogs ? 'Ẩn nhật ký xử lý' : `Xem nhật ký xử lý (${session.logs.length} dòng)`}</span>
+                {t1ShowLogs ? <ChevronUp className="h-3.5 w-3.5" /> : <ChevronDown className="h-3.5 w-3.5" />}
+                <span>{t1ShowLogs ? 'Ẩn nhật ký' : `Xem nhật ký (${t1Logs.length} dòng)`}</span>
               </button>
-              {showLogs && (
-                <div
-                  ref={logBoxRef}
-                  className="mt-2 max-h-40 overflow-y-auto rounded-lg bg-slate-950 p-3 font-mono text-[11px] leading-relaxed text-slate-100 space-y-1"
-                >
-                  {session.logs.map((entry, idx) => (
+              {t1ShowLogs && (
+                <div className="mt-2 max-h-40 overflow-y-auto rounded-lg bg-slate-950 p-3 font-mono text-[11px] leading-relaxed text-slate-100 space-y-1">
+                  {t1Logs.map((entry, idx) => (
                     <div key={`${entry.ts}-${idx}`}>
                       <span className="text-slate-400">[{entry.ts}]</span> <span>{entry.msg}</span>
                     </div>
@@ -1003,6 +867,417 @@ export function PackDWebApp({
             </div>
           )}
         </section>
+      )}
+
+      {/* ==================== KIỂU 2: CHẤT LƯỢNG CAO (GOOGLE DỊCH TÀI LIỆU) ==================== */}
+      {translateStyle === 'type2' && (
+        <div className="space-y-4">
+          {localAutoAvailable ? (
+            /* CHẠY TRÊN BẢN MÁY TÍNH: TỰ ĐỘNG 100% */
+            <section className="rounded-xl border border-[#61bb95] bg-white p-5 shadow-xs space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h2 className="text-sm sm:text-base font-bold text-slate-900">
+                    Kiểu 2 · Tự động 100% qua Google Dịch Tài liệu (Bản Máy Tính)
+                  </h2>
+                  <p className="text-xs text-slate-600">
+                    Thả file PDF vào → máy tự cắt &lt; 6 MB → tự mở Chrome/Edge đưa từng phần lên Google Dịch Tài liệu → tự tải về → tự gộp thành 1 file PDF hoàn chỉnh!
+                  </p>
+                </div>
+                {session && session.mode !== 'merging' && (
+                  <button
+                    type="button"
+                    onClick={() => void handleDeleteSession(true)}
+                    className="inline-flex items-center gap-1.5 rounded-md border border-[#b7d6d9] bg-white px-3 py-1.5 text-xs font-semibold text-teal-clinical hover:bg-teal-tint cursor-pointer"
+                  >
+                    <RefreshCw className="h-3.5 w-3.5" />
+                    <span>Dịch cuốn mới</span>
+                  </button>
+                )}
+              </div>
+
+              <input
+                ref={localAutoInputRef}
+                type="file"
+                accept=".pdf,application/pdf"
+                onChange={(e: ChangeEvent<HTMLInputElement>) => {
+                  const f = e.target.files?.[0];
+                  e.target.value = '';
+                  if (f) void startLocalFullAuto(f);
+                }}
+                className="hidden"
+              />
+
+              <div
+                role="button"
+                tabIndex={0}
+                onClick={() => {
+                  if (!localAutoBusy && !isMerging) localAutoInputRef.current?.click();
+                }}
+                onKeyDown={(e) => {
+                  if ((e.key === 'Enter' || e.key === ' ') && !localAutoBusy && !isMerging) {
+                    e.preventDefault();
+                    localAutoInputRef.current?.click();
+                  }
+                }}
+                onDragOver={(e: DragEvent<HTMLDivElement>) => {
+                  e.preventDefault();
+                  if (!localAutoBusy && !isMerging) setLocalAutoDrag(true);
+                }}
+                onDragLeave={() => setLocalAutoDrag(false)}
+                onDrop={(e: DragEvent<HTMLDivElement>) => {
+                  e.preventDefault();
+                  setLocalAutoDrag(false);
+                  if (localAutoBusy || isMerging) return;
+                  const f = e.dataTransfer.files?.[0];
+                  if (f) void startLocalFullAuto(f);
+                }}
+                className={`flex flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed px-4 py-8 text-center transition cursor-pointer ${
+                  localAutoDrag
+                    ? 'border-[#4aa37e] bg-[#eefaf4]'
+                    : 'border-[#77b1b7] bg-[#f7fbfb] hover:border-[#4aa37e] hover:bg-[#eefaf4]/60'
+                } ${localAutoBusy || isMerging ? 'opacity-65 pointer-events-none' : ''}`}
+              >
+                {localAutoBusy || isMerging ? (
+                  <>
+                    <Loader2 className="h-8 w-8 animate-spin text-[#2d8a64]" />
+                    <div className="text-sm font-bold text-[#154d37]">
+                      {session?.mergeProgress?.stage || 'Đang chạy quy trình tự động...'}
+                    </div>
+                    <div className="mt-1 h-2.5 w-full max-w-md overflow-hidden rounded-full bg-white border border-[#61bb95]">
+                      <div
+                        className="h-full rounded-full bg-[#4aa37e] transition-all duration-300"
+                        style={{ width: `${Math.max(4, mergePct)}%` }}
+                      />
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#eefaf4] text-[#2d8a64]">
+                      <Award className="h-6 w-6" />
+                    </div>
+                    <div className="text-sm font-bold text-slate-900">
+                      Thả sách PDF vào đây — Máy tự làm hết từ A đến Z!
+                    </div>
+                    <div className="text-xs text-slate-500">
+                      Tự mở Chrome/Edge dịch từng phần &lt; 6 MB qua Google Dịch Tài liệu rồi tự gộp lại cho bạn
+                    </div>
+                  </>
+                )}
+              </div>
+            </section>
+          ) : (
+            /* CHẠY TRÊN WEB: HƯỚNG DẪN TẢI BẢN MÁY TÍNH + TÙY CHỌN THỦ CÔNG */
+            <section className="rounded-xl border border-[#61bb95] bg-[#eefaf4] p-5 shadow-xs space-y-3">
+              <div className="flex flex-wrap items-start justify-between gap-3">
+                <div className="space-y-1.5 max-w-2xl">
+                  <h2 className="text-base font-bold text-[#154d37]">
+                    Kiểu 2 · Dịch chất lượng cao (Tự mở trình duyệt qua Google Dịch Tài liệu)
+                  </h2>
+                  <p className="text-xs text-[#1f6b4d] leading-relaxed">
+                    Vì trình duyệt web không cho phép trang web tự điều khiển tab <strong>translate.google.com</strong>, tính năng tự cắt &lt; 6 MB → tự mở Chrome/Edge tải lên Google Dịch Tài liệu → tự tải về → tự gộp thành 1 file PDF hoàn chỉnh chỉ chạy trên <strong>Bản Máy Tính</strong>.
+                  </p>
+                </div>
+
+                <a
+                  href={OFFLINE_ZIP_URL}
+                  download="MedBook-PackD-MayTinh.zip"
+                  className="inline-flex items-center gap-2 rounded-lg bg-[#23818b] px-4 py-3 text-xs sm:text-sm font-bold text-white shadow-xs hover:bg-[#1f737c]"
+                >
+                  <Download className="h-4 w-4" />
+                  <span>Tải Bản Máy Tính Tự Động (.ZIP)</span>
+                </a>
+              </div>
+
+              <div className="rounded-lg border border-[#b9e2cf] bg-white/80 px-3.5 py-2.5 text-xs text-slate-700">
+                <strong>Cách dùng bản máy tính (2 bước):</strong> Giải nén file <code>MedBook-PackD-MayTinh.zip</code> → bấm đúp{' '}
+                <code>Chay-Goi-D-Windows.bat</code> (chỉ cần Node.js 20+, không cần cài thêm gì) → kéo thả sách vào là máy tự động làm hết!
+              </div>
+
+              <div>
+                <button
+                  type="button"
+                  onClick={() => setShowManualOnWeb((v) => !v)}
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#1f737c] hover:underline cursor-pointer"
+                >
+                  <Scissors className="h-3.5 w-3.5" />
+                  <span>
+                    {showManualOnWeb
+                      ? 'Ẩn chế độ cắt < 6 MB thủ công trên web'
+                      : 'Hoặc dùng chế độ cắt < 6 MB thủ công ngay trên web (cho điện thoại / iPad)'}
+                  </span>
+                </button>
+              </div>
+            </section>
+          )}
+
+          {/* CHẾ ĐỘ THỦ CÔNG 3 BƯỚC (HIỆN KHI BẤM MỞ TRÊN WEB) */}
+          {!localAutoAvailable && showManualOnWeb && (
+            <div className="space-y-4">
+              <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+                <div className="flex items-center gap-2.5">
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-teal-clinical text-xs font-bold text-white">
+                    1
+                  </span>
+                  <h3 className="text-sm font-bold text-slate-900">Chọn sách PDF để cắt &lt; 6 MB</h3>
+                </div>
+                <input
+                  ref={sourceInputRef}
+                  type="file"
+                  accept=".pdf,application/pdf"
+                  onChange={(e: ChangeEvent<HTMLInputElement>) => {
+                    const f = e.target.files?.[0];
+                    e.target.value = '';
+                    if (f) void splitFileNow(f);
+                  }}
+                  className="hidden"
+                />
+                <div
+                  role="button"
+                  tabIndex={0}
+                  onClick={() => {
+                    if (!busySplit && !isMerging) sourceInputRef.current?.click();
+                  }}
+                  onDragOver={(e) => {
+                    e.preventDefault();
+                    setDragSourceActive(true);
+                  }}
+                  onDragLeave={() => setDragSourceActive(false)}
+                  onDrop={(e) => {
+                    e.preventDefault();
+                    setDragSourceActive(false);
+                    const f = e.dataTransfer.files?.[0];
+                    if (f) void splitFileNow(f);
+                  }}
+                  className={`flex flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed px-4 py-6 text-center cursor-pointer ${
+                    dragSourceActive ? 'border-teal-clinical bg-teal-tint' : 'border-slate-300 bg-slate-50'
+                  }`}
+                >
+                  {busySplit ? (
+                    <Loader2 className="h-6 w-6 animate-spin text-teal-clinical" />
+                  ) : (
+                    <FileUp className="h-6 w-6 text-teal-clinical" />
+                  )}
+                  <div className="text-xs font-semibold text-slate-800">
+                    {busySplit ? 'Đang cắt file PDF...' : 'Chạm để chọn hoặc kéo thả sách .PDF'}
+                  </div>
+                </div>
+              </section>
+
+              {session && (
+                <section className="rounded-xl border border-[#77b1b7] bg-white p-5 shadow-xs space-y-3">
+                  <div className="flex items-center gap-2.5">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-teal-clinical text-xs font-bold text-white">
+                      2
+                    </span>
+                    <h3 className="text-sm font-bold text-slate-900">
+                      1 Chạm tải file &amp; mở Google Dịch Tài liệu
+                    </h3>
+                  </div>
+                  <div className="flex flex-wrap items-center gap-2.5">
+                    <button
+                      type="button"
+                      onClick={() => void handleOneTouchDownloadAndOpenGoogle()}
+                      className="inline-flex items-center gap-2 rounded-lg bg-teal-clinical px-4 py-2.5 text-xs font-bold text-white hover:bg-teal-clinical-dark cursor-pointer"
+                    >
+                      {session.parts.length === 1 ? <Download className="h-4 w-4" /> : <Archive className="h-4 w-4" />}
+                      <span>
+                        {session.parts.length === 1
+                          ? 'Tải file PDF & Mở Google Dịch'
+                          : `Tải ZIP (${session.parts.length} phần) & Mở Google Dịch`}
+                      </span>
+                      <ExternalLink className="h-3.5 w-3.5" />
+                    </button>
+                  </div>
+                  {session.parts.length > 1 && (
+                    <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-3">
+                      {session.parts.map((pt) => (
+                        <a
+                          key={pt.index}
+                          href={
+                            session.engine === 'browser'
+                              ? pt.blobUrl || '#'
+                              : withToken(
+                                  `api/web-google/${encodeURIComponent(session.sessionId)}/part/${encodeURIComponent(pt.fileName)}`
+                                )
+                          }
+                          download={pt.fileName}
+                          onClick={() =>
+                            setDownloadedParts((prev) =>
+                              prev.includes(pt.index) ? prev : [...prev, pt.index]
+                            )
+                          }
+                          className={`flex items-center justify-between gap-2 rounded border px-2.5 py-1.5 text-xs ${
+                            downloadedParts.includes(pt.index)
+                              ? 'border-[#61bb95] bg-[#eefaf4] text-[#1d6b4d]'
+                              : 'border-slate-200 bg-slate-50'
+                          }`}
+                        >
+                          <span className="truncate">
+                            Phần {pt.index} (tr. {pt.startPage}–{pt.endPage})
+                          </span>
+                          <span className="font-mono text-[10px] text-teal-clinical">{formatMB(pt.sizeBytes)}</span>
+                        </a>
+                      ))}
+                    </div>
+                  )}
+                </section>
+              )}
+
+              {session && (
+                <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+                  <div className="flex items-center gap-2.5">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-teal-clinical text-xs font-bold text-white">
+                      3
+                    </span>
+                    <h3 className="text-sm font-bold text-slate-900">
+                      Chọn các file PDF đã dịch từ Google Dịch để tự ghép
+                    </h3>
+                  </div>
+                  <input
+                    ref={translatedInputRef}
+                    type="file"
+                    multiple
+                    accept=".pdf,application/pdf"
+                    onChange={(e: ChangeEvent<HTMLInputElement>) => {
+                      const list = Array.from(e.target.files ?? []);
+                      e.target.value = '';
+                      if (list.length > 0) void startMergeNow(list);
+                    }}
+                    className="hidden"
+                  />
+                  <div
+                    role="button"
+                    tabIndex={0}
+                    onClick={() => {
+                      if (!busyMerge && !isMerging) translatedInputRef.current?.click();
+                    }}
+                    onDragOver={(e) => {
+                      e.preventDefault();
+                      setDragTransActive(true);
+                    }}
+                    onDragLeave={() => setDragTransActive(false)}
+                    onDrop={(e) => {
+                      e.preventDefault();
+                      setDragTransActive(false);
+                      const list = Array.from(e.dataTransfer.files ?? []);
+                      if (list.length > 0) void startMergeNow(list);
+                    }}
+                    className={`flex flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed px-4 py-6 text-center cursor-pointer ${
+                      dragTransActive ? 'border-[#4aa37e] bg-[#eefaf4]' : 'border-slate-300 bg-slate-50'
+                    }`}
+                  >
+                    <Upload className="h-6 w-6 text-[#4aa37e]" />
+                    <div className="text-xs font-semibold text-slate-800">
+                      {translatedFiles.length > 0
+                        ? `Đã chọn ${translatedFiles.length} file — Đang xử lý`
+                        : 'Chạm để chọn hoặc kéo thả các file PDF đã dịch'}
+                    </div>
+                  </div>
+                </section>
+              )}
+            </div>
+          )}
+
+          {/* KHUNG KẾT QUẢ / LỖI / NHẬT KÝ CHUNG CHO KIỂU 2 */}
+          {session && (session.mode === 'error' || isDone || session.logs.length > 0) && (
+            <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+              {session.mode === 'error' && session.error && (
+                <div className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-xs font-medium text-red-700">
+                  ⚠ {session.error}
+                </div>
+              )}
+
+              {isDone && session.mergeResult && (
+                <div className="rounded-xl border border-[#61bb95] bg-[#eefaf4] p-4 space-y-3">
+                  <div className="flex items-start gap-2.5">
+                    <CheckCircle2 className="h-5 w-5 text-[#2d8a64] shrink-0 mt-0.5" />
+                    <div className="space-y-0.5 text-xs">
+                      <div className="text-sm font-bold text-[#154d37]">
+                        Sách đã dịch xong ({session.mergeResult.totalPages} trang ·{' '}
+                        {(session.mergeResult.ms / 1000).toFixed(1)}s)
+                      </div>
+                      <div className="text-[#1f6b4d]">
+                        {typeof session.mergeResult.restyledPages === 'number' && session.mergeResult.restyledPages > 0
+                          ? `Đã dựng lại bằng font sách chuẩn (chống chồng chữ) cho ${session.mergeResult.restyledPages}/${session.mergeResult.totalPages} trang.`
+                          : 'Đã ghép hoàn chỉnh toàn bộ các phần đã dịch từ Google Dịch Tài liệu.'}
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-2.5">
+                    <a
+                      href={
+                        session.engine === 'browser'
+                          ? session.mergeResult.pdfBlobUrl || '#'
+                          : withToken(
+                              `api/web-google/${encodeURIComponent(session.sessionId)}/download/pdf`
+                            )
+                      }
+                      download={session.mergeResult.pdfDownloadName}
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-[#23818b] px-4 py-2.5 text-xs font-bold text-white shadow-xs hover:bg-[#1f737c]"
+                    >
+                      <Download className="h-4 w-4" />
+                      <span>Tải Sách PDF ({session.mergeResult.pdfDownloadName})</span>
+                    </a>
+
+                    {(session.mergeResult.docxFile || session.mergeResult.docxBlobUrl) && (
+                      <a
+                        href={
+                          session.engine === 'browser'
+                            ? session.mergeResult.docxBlobUrl || '#'
+                            : withToken(
+                                `api/web-google/${encodeURIComponent(session.sessionId)}/download/docx`
+                              )
+                        }
+                        download={session.mergeResult.docxDownloadName}
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-[#4aa37e] bg-white px-4 py-2.5 text-xs font-bold text-[#1d6b4d] hover:bg-[#dff5ea]"
+                      >
+                        <FileText className="h-4 w-4" />
+                        <span>Tải File Word (.docx)</span>
+                      </a>
+                    )}
+
+                    <button
+                      type="button"
+                      disabled={busyDelete}
+                      onClick={() => void handleDeleteSession(true)}
+                      className="ml-auto inline-flex items-center gap-1 rounded-md border border-slate-300 bg-white px-3 py-2 text-[11px] font-medium text-slate-600 hover:bg-red-50 hover:text-red-700 cursor-pointer"
+                    >
+                      <Trash2 className="h-3.5 w-3.5" />
+                      <span>Xóa file tạm ({sessionTtlMinutes}p tự xóa)</span>
+                    </button>
+                  </div>
+                </div>
+              )}
+
+              {session.logs.length > 0 && (
+                <div>
+                  <button
+                    type="button"
+                    onClick={() => setShowLogs((v) => !v)}
+                    className="inline-flex items-center gap-1 text-[11px] font-medium text-slate-500 hover:text-teal-clinical cursor-pointer"
+                  >
+                    {showLogs ? <ChevronUp className="h-3.5 w-3.5" /> : <ChevronDown className="h-3.5 w-3.5" />}
+                    <span>{showLogs ? 'Ẩn nhật ký xử lý' : `Xem nhật ký xử lý (${session.logs.length} dòng)`}</span>
+                  </button>
+                  {showLogs && (
+                    <div
+                      ref={logBoxRef}
+                      className="mt-2 max-h-40 overflow-y-auto rounded-lg bg-slate-950 p-3 font-mono text-[11px] leading-relaxed text-slate-100 space-y-1"
+                    >
+                      {session.logs.map((entry, idx) => (
+                        <div key={`${entry.ts}-${idx}`}>
+                          <span className="text-slate-400">[{entry.ts}]</span> <span>{entry.msg}</span>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
+            </section>
+          )}
+        </div>
       )}
     </div>
   );

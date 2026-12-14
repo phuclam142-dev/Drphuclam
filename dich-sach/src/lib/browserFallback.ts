@@ -244,7 +244,7 @@ async function extractCleanPageParagraphs(
   return { pagesText, watermarksRemoved, totalPages };
 }
 
-async function buildDocxBlob(title: string, pagesText: string[][]): Promise<Blob> {
+export async function buildDocxBlob(title: string, pagesText: string[][]): Promise<Blob> {
   const zip = new JSZip();
 
   zip.file(

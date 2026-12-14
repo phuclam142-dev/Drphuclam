@@ -8,6 +8,7 @@ interface AppConfigView {
   brand: string;
   blogHomeUrl?: string;
   pymupdfAvailable?: boolean;
+  localAutoAvailable?: boolean;
 }
 
 const DEFAULT_BLOG_URL = '../';
@@ -19,6 +20,7 @@ export default function App() {
     brand: 'BS. Ngô Văn Phúc Lâm',
     blogHomeUrl: DEFAULT_BLOG_URL,
     pymupdfAvailable: false,
+    localAutoAvailable: false,
   });
 
   const isEmbed =
@@ -106,6 +108,7 @@ export default function App() {
           maxUploadMb={config.maxUploadMb}
           sessionTtlMinutes={config.sessionTtlMinutes}
           pymupdfAvailable={Boolean(config.pymupdfAvailable)}
+          localAutoAvailable={Boolean(config.localAutoAvailable)}
           isLocalDesktop={isLocalDesktop}
         />
       </main>

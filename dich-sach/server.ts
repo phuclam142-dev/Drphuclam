@@ -11,6 +11,11 @@ import {
   splitPdfForWebGoogle,
   type WebGoogleSplitPart,
 } from './src/lib/pymupdfClient.ts';
+import {
+  mergePdfsWithNodePdfLib,
+  splitPdfWithNodePdfLib,
+} from './src/lib/nodePdfFallback.ts';
+import { autoTranslatePartsViaGoogleDocs } from './src/lib/googleDocsBrowserAuto.ts';
 
 dotenv.config();
 
@@ -249,6 +254,15 @@ function isSafeSingleSegment(val: string): boolean {
   return Boolean(val) && !val.includes('..') && !val.includes('/') && !val.includes('\\');
 }
 
+function isLocalHostRequest(req: Request): boolean {
+  if (req.headers['x-forwarded-for']) return false;
+  const host = String(req.hostname || req.headers.host || '').toLowerCase();
+  const ip = String(req.ip || req.socket.remoteAddress || '').toLowerCase();
+  const isLoopbackHost = host === 'localhost' || host.startsWith('localhost:') || host === '127.0.0.1' || host.startsWith('127.0.0.1:');
+  const isLoopbackIp = ip === '127.0.0.1' || ip === '::1' || ip === '::ffff:127.0.0.1';
+  return isLoopbackHost && isLoopbackIp;
+}
+
 function isBlockedSourceOrConfigPath(reqPath: string): boolean {
   const lower = reqPath.toLowerCase();
   if (
@@ -256,7 +270,6 @@ function isBlockedSourceOrConfigPath(reqPath: string): boolean {
     lower.startsWith('/scripts/') ||
     lower.startsWith('/sessions/') ||
     lower.startsWith('/dist-server/') ||
-    lower.startsWith('/fonts/') ||
     lower.startsWith('/node_modules/')
   ) {
     return true;
@@ -461,24 +474,22 @@ async function runMergeInBackground(
     const baseName = sanitizeOutputBaseName(st.sourceFileName);
     const outPdfPath = path.join(mergedDir, 'merged_vi.pdf');
     const outDocxPath = exportDocx ? path.join(mergedDir, 'merged_vi.docx') : undefined;
+    const py = await getPyMuPdfStatus();
 
-    const stats = await mergeWebTranslatedPdfs(
-      partPaths,
-      outPdfPath,
-      outDocxPath,
-      baseName,
-      st.sourcePdfPath,
-      (page, total, stage) => {
-        const label = (stage && stageLabels[stage]) || 'Đang dựng PDF bằng font sách';
-        const stageChanged = stage !== lastStageKey;
-        lastStageKey = stage;
-        st.mergeProgress = { page, total, stage: label };
-        st.updatedAt = Date.now();
-        if (stageChanged || page === total || page % 25 === 0) {
-          persistSession(st);
-        }
+    const progressCb = (page: number, total: number, stage?: string) => {
+      const label = (stage && stageLabels[stage]) || stage || 'Đang dựng PDF tiếng Việt';
+      const stageChanged = stage !== lastStageKey;
+      lastStageKey = stage;
+      st.mergeProgress = { page, total, stage: label };
+      st.updatedAt = Date.now();
+      if (stageChanged || page === total || page % 25 === 0) {
+        persistSession(st);
       }
-    );
+    };
+
+    const stats = py.available
+      ? await mergeWebTranslatedPdfs(partPaths, outPdfPath, outDocxPath, baseName, st.sourcePdfPath, progressCb)
+      : await mergePdfsWithNodePdfLib(partPaths, outPdfPath, baseName, progressCb);
 
     const hasDocx = Boolean(exportDocx && outDocxPath && fs.existsSync(outDocxPath));
     st.mode = 'done';
@@ -514,6 +525,106 @@ async function runMergeInBackground(
     st.error = msg;
     st.expiresAt = Date.now() + SESSION_TTL_MS;
     appendLog(st, `⚠ Lỗi ghép file: ${msg}`);
+    persistSession(st);
+  } finally {
+    activeMergesCount = Math.max(0, activeMergesCount - 1);
+  }
+}
+
+async function runLocalFullAutoPipeline(
+  st: WebSessionState,
+  exportDocx: boolean
+): Promise<void> {
+  if (activeMergesCount >= MAX_CONCURRENT_MERGES) {
+    st.mode = 'error';
+    st.error = 'Đang có tiến trình khác xử lý, vui lòng đợi xong rồi thử lại.';
+    persistSession(st);
+    return;
+  }
+
+  activeMergesCount += 1;
+  st.mode = 'merging';
+  st.exportDocx = exportDocx;
+  st.error = undefined;
+  st.mergeResult = undefined;
+  st.mergeProgress = { page: 0, total: 100, stage: 'Bước 1/3 · Đang cắt nhỏ sách PDF (< 6 MB)...' };
+  appendLog(st, `Bắt đầu quy trình tự động 100% cho "${st.sourceFileName}"...`);
+  persistSession(st);
+
+  try {
+    const py = await getPyMuPdfStatus();
+    const splitRes = py.available
+      ? await splitPdfForWebGoogle(st.sourcePdfPath, st.partsDir, 6, 180)
+      : await splitPdfWithNodePdfLib(st.sourcePdfPath, st.partsDir, 6, 180);
+
+    st.totalPages = splitRes.totalPages;
+    st.parts = splitRes.parts;
+    appendLog(st, `✂ Đã tự cắt ${splitRes.totalPages} trang thành ${splitRes.parts.length} phần < 6 MB.`);
+    persistSession(st);
+
+    const partPaths = splitRes.parts.map((p) => path.join(st.partsDir, p.fileName));
+    const translatedDir = path.join(st.sessionDir, 'translated');
+
+    st.mergeProgress = {
+      page: 10,
+      total: 100,
+      stage: `Bước 2/3 · Đang mở trình duyệt dịch 1/${partPaths.length} phần qua Google Dịch Tài liệu...`,
+    };
+    persistSession(st);
+
+    const translatedPaths = await autoTranslatePartsViaGoogleDocs(
+      partPaths,
+      translatedDir,
+      (partIdx, totalParts, msg) => {
+        const pct = 10 + Math.round(((partIdx - 0.3) / Math.max(1, totalParts)) * 65);
+        st.mergeProgress = { page: pct, total: 100, stage: `Bước 2/3 · ${msg}` };
+        appendLog(st, msg);
+        persistSession(st);
+      }
+    );
+
+    const mergedDir = path.join(st.sessionDir, 'merged');
+    fs.mkdirSync(mergedDir, { recursive: true });
+    const baseName = sanitizeOutputBaseName(st.sourceFileName);
+    const outPdfPath = path.join(mergedDir, 'merged_vi.pdf');
+    const outDocxPath = exportDocx && py.available ? path.join(mergedDir, 'merged_vi.docx') : undefined;
+
+    st.mergeProgress = { page: 80, total: 100, stage: 'Bước 3/3 · Đang tự gộp thành 1 file PDF hoàn chỉnh...' };
+    appendLog(st, `Đang gộp ${translatedPaths.length} phần đã dịch thành sách hoàn chỉnh...`);
+    persistSession(st);
+
+    const stats = py.available
+      ? await mergeWebTranslatedPdfs(translatedPaths, outPdfPath, outDocxPath, baseName, st.sourcePdfPath, (p, t, s) => {
+          const pct = 80 + Math.round((p / Math.max(1, t)) * 19);
+          st.mergeProgress = { page: pct, total: 100, stage: `Bước 3/3 · ${s || 'Đang dựng PDF'}` };
+        })
+      : await mergePdfsWithNodePdfLib(translatedPaths, outPdfPath, baseName);
+
+    const hasDocx = Boolean(outDocxPath && fs.existsSync(outDocxPath));
+    st.mode = 'done';
+    st.expiresAt = Date.now() + SESSION_TTL_MS;
+    st.mergeProgress = { page: 100, total: 100, stage: 'Hoàn tất' };
+    st.mergeResult = {
+      watermarksRemoved: stats.watermarksRemoved,
+      restyledPages: stats.restyledPages,
+      restyleMode: stats.restyleMode,
+      totalPages: stats.totalPages,
+      imageCount: stats.imageCount,
+      pdfFile: 'merged_vi.pdf',
+      ...(hasDocx ? { docxFile: 'merged_vi.docx' } : {}),
+      pdfDownloadName: `${baseName} VN.pdf`,
+      ...(hasDocx ? { docxDownloadName: `${baseName} VN.docx` } : {}),
+      ms: stats.ms,
+    };
+    appendLog(st, `✅ Hoàn tất toàn bộ ${stats.totalPages} trang! Đã sẵn sàng tải file PDF về máy.`);
+    persistSession(st);
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : 'Lỗi trong quy trình tự động.';
+    st.mode = 'error';
+    st.mergeProgress = undefined;
+    st.error = msg;
+    st.expiresAt = Date.now() + SESSION_TTL_MS;
+    appendLog(st, `⚠ Lỗi: ${msg}`);
     persistSession(st);
   } finally {
     activeMergesCount = Math.max(0, activeMergesCount - 1);
@@ -596,7 +707,7 @@ async function startServer() {
     });
   });
 
-  app.get('/api/config', async (_req, res) => {
+  app.get('/api/config', async (req, res) => {
     const py = await getPyMuPdfStatus();
     res.json({
       maxUploadMb: MAX_UPLOAD_MB,
@@ -604,7 +715,76 @@ async function startServer() {
       brand: BRAND_NAME,
       blogHomeUrl: BLOG_HOME_URL,
       pymupdfAvailable: py.available,
+      localAutoAvailable: isLocalHostRequest(req),
     });
+  });
+
+  // Kiểu 2 (Chỉ chạy trên máy tính cục bộ): Tự cắt < 6MB -> Tự mở trình duyệt Google Dịch Tài liệu -> Tự tải về -> Tự gộp PDF
+  app.post('/api/local-auto/start', upload.single('file'), async (req, res) => {
+    const tempUploadPath = req.file?.path;
+    try {
+      if (!isLocalHostRequest(req)) {
+        res.status(403).json({
+          error: 'Chế độ tự mở trình duyệt Google Dịch chỉ chạy trên Bản Máy Tính (localhost). Hãy tải bản offline về máy để sử dụng.',
+        });
+        return;
+      }
+      if (!tempUploadPath || !fs.existsSync(tempUploadPath)) {
+        res.status(400).json({ error: 'Vui lòng chọn tệp PDF.' });
+        return;
+      }
+      const sourceFileName = req.file?.originalname || 'book.pdf';
+      if (!sourceFileName.toLowerCase().endsWith('.pdf') || !hasValidPdfHeader(tempUploadPath)) {
+        res.status(400).json({ error: 'Chỉ hỗ trợ tệp định dạng .PDF hợp lệ.' });
+        return;
+      }
+
+      const sessionId = crypto.randomUUID();
+      const ownerToken = crypto.randomBytes(24).toString('hex');
+      const sessionDir = path.join(SESSIONS_ROOT, sessionId);
+      const partsDir = path.join(sessionDir, 'parts');
+      fs.mkdirSync(partsDir, { recursive: true });
+
+      const sourcePath = path.join(sessionDir, 'source.pdf');
+      try {
+        fs.renameSync(tempUploadPath, sourcePath);
+      } catch {
+        fs.copyFileSync(tempUploadPath, sourcePath);
+        fs.unlinkSync(tempUploadPath);
+      }
+
+      const now = Date.now();
+      const exportDocx = String(req.body?.exportDocx ?? 'true') !== 'false';
+      const st: WebSessionState = {
+        sessionId,
+        ownerToken,
+        sessionDir,
+        partsDir,
+        sourceFileName,
+        sourcePdfPath: sourcePath,
+        totalPages: 0,
+        mode: 'merging',
+        exportDocx,
+        parts: [],
+        mergeProgress: { page: 2, total: 100, stage: 'Đang chuẩn bị tự động...' },
+        logs: [],
+        createdAt: now,
+        updatedAt: now,
+        expiresAt: now + SESSION_TTL_MS,
+      };
+      sessionsCache.set(sessionId, st);
+      persistSession(st);
+
+      grantSessionOwnershipCookie(req, res, sessionId, ownerToken);
+      void runLocalFullAutoPipeline(st, exportDocx);
+      res.json({ ok: true, sessionToken: ownerToken, state: toPublicView(st) });
+    } catch (err) {
+      res.status(500).json({ error: err instanceof Error ? err.message : 'Không thể bắt đầu quy trình tự động.' });
+    } finally {
+      if (tempUploadPath && fs.existsSync(tempUploadPath)) {
+        try { fs.unlinkSync(tempUploadPath); } catch {}
+      }
+    }
   });
 
   // Ownership guard for per-session routes (supports HttpOnly cookie OR iframe header/query token)
@@ -672,7 +852,10 @@ async function startServer() {
 
       const maxMb = Math.min(9, Math.max(2, Number(req.body?.maxMb) || 6));
       const maxPages = Math.min(250, Math.max(10, Number(req.body?.maxPages) || 180));
-      const splitRes = await splitPdfForWebGoogle(sourcePath, partsDir, maxMb, maxPages);
+      const py = await getPyMuPdfStatus();
+      const splitRes = py.available
+        ? await splitPdfForWebGoogle(sourcePath, partsDir, maxMb, maxPages)
+        : await splitPdfWithNodePdfLib(sourcePath, partsDir, maxMb, maxPages);
 
       const now = Date.now();
       const st: WebSessionState = {
@@ -928,6 +1111,12 @@ async function startServer() {
     const msg = err instanceof Error ? err.message : 'Lỗi máy chủ nội bộ.';
     res.status(500).json({ error: msg });
   });
+
+  // Serve fonts for browser-side Type 1 PDF rendering
+  const fontsDir = path.resolve(process.cwd(), 'fonts');
+  if (fs.existsSync(fontsDir)) {
+    app.use('/fonts', express.static(fontsDir, { maxAge: '7d' }));
+  }
 
   // Serve frontend (static dist in production, Vite middleware in dev)
   if (isProd && fs.existsSync(path.join(distDir, 'index.html'))) {
