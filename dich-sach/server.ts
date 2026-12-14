@@ -1,716 +1,955 @@
-import crypto from 'crypto';
-import express from 'express';
-import fs from 'fs';
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
+import dotenv from 'dotenv';
+import express, { type NextFunction, type Request, type Response } from 'express';
+import JSZip from 'jszip';
 import multer from 'multer';
-import path from 'path';
 import {
-  clearTranslationCache,
-  db,
-  deleteBookRecord,
-  getBookById,
-  getCacheStats,
-  getSafeBookDir,
-  listBooks,
-  upsertBook,
-} from './server/db.ts';
-import { getPdfPageCount } from './server/pdf/pdfExtractor.ts';
-import { generateSampleMedicalBookPdf } from './server/pdf/sampleBookGenerator.ts';
-import {
-  glossaryEngine,
-  importGlossaryCsv,
-  importTermFixesCsv,
-  seedGlossaryFromCsv,
-} from './server/text/glossary.ts';
-import { jobManager } from './server/translate/jobManager.ts';
-import { translationEngine } from './server/translate/translateEngine.ts';
-import { createPackDRouter } from './server/packd/packDRoutes.ts';
+  getPyMuPdfStatus,
+  mergeWebTranslatedPdfs,
+  splitPdfForWebGoogle,
+  type WebGoogleSplitPart,
+} from './src/lib/pymupdfClient.ts';
 
-const PORT = Number(process.env.DICHSACH_PORT || process.env.PORT || 3000);
+dotenv.config();
+
+type PackDMode = 'idle' | 'merging' | 'done' | 'error';
+
+interface PackDMergeProgress {
+  page: number;
+  total: number;
+  stage: string;
+}
+
+interface PackDMergeResult {
+  watermarksRemoved: number;
+  restyledPages?: number;
+  restyleMode?: string;
+  totalPages: number;
+  imageCount: number;
+  pdfFile: string;
+  docxFile?: string;
+  pdfDownloadName: string;
+  docxDownloadName?: string;
+  ms: number;
+}
+
+interface WebSessionState {
+  sessionId: string;
+  ownerToken: string;
+  sessionDir: string;
+  partsDir: string;
+  sourceFileName: string;
+  sourcePdfPath: string;
+  totalPages: number;
+  mode: PackDMode;
+  exportDocx: boolean;
+  parts: WebGoogleSplitPart[];
+  mergeProgress?: PackDMergeProgress;
+  mergeResult?: PackDMergeResult;
+  error?: string;
+  logs: Array<{ ts: string; msg: string }>;
+  createdAt: number;
+  updatedAt: number;
+  expiresAt: number;
+}
+
+const PORT = Number(process.env.DICHSACH_PORT || process.env.PORT || 3311);
 const HOST = process.env.DICHSACH_HOST || '0.0.0.0';
-const isProduction = process.env.NODE_ENV === 'production';
+const MAX_UPLOAD_MB = Math.min(300, Math.max(10, Number(process.env.MAX_UPLOAD_MB) || 120));
+const MAX_CONCURRENT_MERGES = Math.min(8, Math.max(1, Number(process.env.MAX_CONCURRENT_MERGES) || 2));
+const SESSION_TTL_MINUTES = Math.min(1440, Math.max(10, Number(process.env.SESSION_TTL_MINUTES) || 60));
+const SESSION_TTL_MS = SESSION_TTL_MINUTES * 60 * 1000;
+const ALLOW_IFRAME_ORIGIN = (
+  process.env.ALLOW_IFRAME_ORIGIN || 'https://bs-ngo-van-phuc-lam-blog-0crb.onrender.com'
+).trim();
+const BLOG_HOME_URL = (
+  process.env.BLOG_HOME_URL || 'https://bs-ngo-van-phuc-lam-blog-0crb.onrender.com/'
+).trim();
+const BRAND_NAME = 'BS. Ngô Văn Phúc Lâm';
 
-// Multer ghi thẳng file tải lên xuống thư mục tạm (không giữ cả cuốn sách 50–100 MB trong RAM)
-const pdfUpload = multer({
-  storage: multer.diskStorage({}),
-  limits: { fileSize: 100 * 1024 * 1024 }, // tối đa 100MB cho sách y khoa dài
-  fileFilter: (_req, file, cb) => {
-    const ext = path.extname(file.originalname).toLowerCase();
-    if (ext === '.pdf' || file.mimetype === 'application/pdf') {
-      cb(null, true);
-    } else {
-      cb(new Error('Chỉ chấp nhận tệp định dạng PDF (.pdf)'));
-    }
-  },
-});
+const OWNER_COOKIE_NAME = 'medbook_owned_sessions';
+const OWNER_COOKIE_TTL_SEC = 7 * 24 * 60 * 60;
 
-const csvUpload = multer({
-  storage: multer.memoryStorage(),
-  limits: { fileSize: 25 * 1024 * 1024 }, // tối đa 25MB cho glossary 16.422+ dòng
-  fileFilter: (_req, file, cb) => {
-    const ext = path.extname(file.originalname).toLowerCase();
-    if (ext === '.csv' || file.mimetype === 'text/csv' || file.mimetype === 'text/plain') {
-      cb(null, true);
-    } else {
-      cb(new Error('Chỉ chấp nhận tệp CSV (.csv)'));
-    }
-  },
-});
+const SESSIONS_ROOT = path.resolve(process.cwd(), 'sessions');
+const UPLOADS_TMP_ROOT = path.join(SESSIONS_ROOT, '_tmp_uploads');
+fs.mkdirSync(UPLOADS_TMP_ROOT, { recursive: true });
 
-function sanitizeDisplayTitle(filename: string): string {
-  const base = path.basename(filename, path.extname(filename));
-  const cleaned = base.replace(/[^\p{L}\p{N}\s._\-()]/gu, ' ').replace(/\s+/g, ' ').trim();
-  return cleaned || 'Sach_Y_Khoa';
+const SESSION_SECRET =
+  (process.env.SESSION_SECRET || '').trim() || crypto.randomBytes(32).toString('hex');
+
+function nowTimeStr(): string {
+  return new Date().toTimeString().slice(0, 8);
 }
 
-function buildContentDisposition(filename: string, inline: boolean): string {
-  const safeAscii = filename
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/[^a-zA-Z0-9._-]/g, '_')
-    .slice(0, 120);
-  const encodedUtf8 = encodeURIComponent(filename.replace(/[\r\n"/\\]/g, '_'));
-  const type = inline ? 'inline' : 'attachment';
-  return `${type}; filename="${safeAscii || 'document.pdf'}"; filename*=UTF-8''${encodedUtf8}`;
+function isHttpsRequest(req: Request): boolean {
+  const xfProto = String(req.headers['x-forwarded-proto'] || '').toLowerCase();
+  return req.secure || xfProto === 'https';
 }
 
-function seedDefaultGlossary() {
-  // Bộ thuật ngữ đi kèm mã nguồn: bộ của BS Lâm (glossary_en_vi_full.csv) + nguồn mở (glossary_external.csv).
-  // Nạp lại khi CSDL trống (Render xoá ổ đĩa khi khởi động lại) hoặc khi file thuật ngữ thay đổi.
+function getClientIp(req: Request): string {
+  const xf = String(req.headers['x-forwarded-for'] || '')
+    .split(',')[0]
+    .trim();
+  return xf || req.ip || req.socket.remoteAddress || 'unknown';
+}
+
+function parseCookies(req: Request): Record<string, string> {
+  const header = req.headers.cookie;
+  const out: Record<string, string> = {};
+  if (!header) return out;
+  for (const part of header.split(';')) {
+    const idx = part.indexOf('=');
+    if (idx <= 0) continue;
+    const key = part.slice(0, idx).trim();
+    const val = part.slice(idx + 1).trim();
+    if (!key) continue;
+    try {
+      out[key] = decodeURIComponent(val);
+    } catch {
+      out[key] = val;
+    }
+  }
+  return out;
+}
+
+function signPayload(payloadB64: string): string {
+  return crypto.createHmac('sha256', SESSION_SECRET).update(payloadB64).digest('base64url');
+}
+
+function safeEqualStrings(a: string, b: string): boolean {
+  const ba = Buffer.from(a, 'utf8');
+  const bb = Buffer.from(b, 'utf8');
+  if (ba.length !== bb.length) return false;
+  return crypto.timingSafeEqual(ba, bb);
+}
+
+function createSignedCookieValue(obj: unknown): string {
+  const payloadB64 = Buffer.from(JSON.stringify(obj), 'utf8').toString('base64url');
+  return `${payloadB64}.${signPayload(payloadB64)}`;
+}
+
+function verifySignedCookieValue<T>(raw: string | undefined): T | null {
+  if (!raw) return null;
+  const dot = raw.indexOf('.');
+  if (dot <= 0) return null;
+  const payloadB64 = raw.slice(0, dot);
+  const sig = raw.slice(dot + 1);
+  const expected = signPayload(payloadB64);
+  if (!safeEqualStrings(sig, expected)) return null;
   try {
-    const seedDir = path.resolve(process.cwd(), 'seed');
-    const files = [
-      { file: 'glossary_en_vi_full.csv', source: 'seed' },
-      { file: 'glossary_external.csv', source: 'external' },
-    ].filter((f) => fs.existsSync(path.join(seedDir, f.file)));
-    if (files.length === 0) return;
-    const version = files
-      .map((f) => {
-        const st = fs.statSync(path.join(seedDir, f.file));
-        return `${f.file}:${st.size}`;
-      })
-      .join('|');
-    const row = db.prepare("SELECT value FROM AppMeta WHERE key = 'seed_version'").get() as { value?: string } | undefined;
-    const seedCount = (db.prepare("SELECT COUNT(*) as c FROM GlossaryTerms WHERE source = 'seed'").get() as { c: number }).c;
-    if (row?.value === version && seedCount > 0) return;
-    for (const f of files) {
-      const r = seedGlossaryFromCsv(fs.readFileSync(path.join(seedDir, f.file), 'utf8'), f.source);
-      console.log(`[DichSachPDF] Đã nạp ${r.seeded} thuật ngữ từ ${f.file}.`);
+    return JSON.parse(Buffer.from(payloadB64, 'base64url').toString('utf8')) as T;
+  } catch {
+    return null;
+  }
+}
+
+function serializeCookie(
+  name: string,
+  value: string,
+  opts: { maxAgeSec: number; httpOnly: boolean; secure: boolean; sameSite: 'Lax' | 'Strict' | 'None' }
+): string {
+  const parts = [
+    `${name}=${encodeURIComponent(value)}`,
+    'Path=/',
+    `Max-Age=${Math.max(0, Math.floor(opts.maxAgeSec))}`,
+    `SameSite=${opts.sameSite}`,
+  ];
+  if (opts.httpOnly) parts.push('HttpOnly');
+  if (opts.secure) parts.push('Secure');
+  return parts.join('; ');
+}
+
+function appendSetCookie(res: Response, cookieStr: string): void {
+  const prev = res.getHeader('Set-Cookie');
+  if (!prev) {
+    res.setHeader('Set-Cookie', cookieStr);
+  } else if (Array.isArray(prev)) {
+    res.setHeader('Set-Cookie', [...prev.map(String), cookieStr]);
+  } else {
+    res.setHeader('Set-Cookie', [String(prev), cookieStr]);
+  }
+}
+
+function readOwnedSessionsMap(req: Request): Record<string, string> {
+  const cookies = parseCookies(req);
+  const parsed = verifySignedCookieValue<{ m?: Record<string, string> }>(cookies[OWNER_COOKIE_NAME]);
+  if (!parsed || !parsed.m || typeof parsed.m !== 'object') return {};
+  return parsed.m;
+}
+
+function grantSessionOwnershipCookie(
+  req: Request,
+  res: Response,
+  sessionId: string,
+  ownerToken: string
+): void {
+  const current = readOwnedSessionsMap(req);
+  const keys = Object.keys(current).filter((k) => k !== sessionId);
+  const trimmed: Record<string, string> = {};
+  for (const k of keys.slice(-9)) {
+    trimmed[k] = current[k];
+  }
+  trimmed[sessionId] = ownerToken;
+  const signed = createSignedCookieValue({ m: trimmed });
+  const httpsReq = isHttpsRequest(req);
+  const useCrossSiteCookie = Boolean(ALLOW_IFRAME_ORIGIN && httpsReq);
+  appendSetCookie(
+    res,
+    serializeCookie(OWNER_COOKIE_NAME, signed, {
+      maxAgeSec: OWNER_COOKIE_TTL_SEC,
+      httpOnly: true,
+      sameSite: useCrossSiteCookie ? 'None' : 'Lax',
+      secure: httpsReq,
+    })
+  );
+}
+
+class RateLimiter {
+  private readonly hits = new Map<string, number[]>();
+
+  check(key: string, maxHits: number, windowMs: number): { ok: true } | { ok: false; retryAfterSec: number } {
+    const now = Date.now();
+    const cutoff = now - windowMs;
+    const prev = (this.hits.get(key) || []).filter((ts) => ts > cutoff);
+    if (prev.length >= maxHits) {
+      const oldest = prev[0] || now;
+      const retryAfterSec = Math.max(1, Math.ceil((oldest + windowMs - now) / 1000));
+      this.hits.set(key, prev);
+      return { ok: false, retryAfterSec };
     }
-    db.prepare("INSERT INTO AppMeta (key, value) VALUES ('seed_version', ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value").run(version);
+    prev.push(now);
+    this.hits.set(key, prev);
+    return { ok: true };
+  }
+
+  prune(maxWindowMs: number): void {
+    const cutoff = Date.now() - maxWindowMs;
+    for (const [k, arr] of this.hits.entries()) {
+      const kept = arr.filter((ts) => ts > cutoff);
+      if (kept.length === 0) {
+        this.hits.delete(k);
+      } else {
+        this.hits.set(k, kept);
+      }
+    }
+  }
+}
+
+const rateLimiter = new RateLimiter();
+const sessionsCache = new Map<string, WebSessionState>();
+let activeMergesCount = 0;
+
+function isValidUuid(id: string): boolean {
+  return /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id);
+}
+
+function isSafeSingleSegment(val: string): boolean {
+  return Boolean(val) && !val.includes('..') && !val.includes('/') && !val.includes('\\');
+}
+
+function isBlockedSourceOrConfigPath(reqPath: string): boolean {
+  const lower = reqPath.toLowerCase();
+  if (
+    lower.startsWith('/src/') ||
+    lower.startsWith('/scripts/') ||
+    lower.startsWith('/sessions/') ||
+    lower.startsWith('/dist-server/') ||
+    lower.startsWith('/fonts/') ||
+    lower.startsWith('/node_modules/')
+  ) {
+    return true;
+  }
+  const exactBlocked = new Set([
+    '/.env',
+    '/.env.example',
+    '/package.json',
+    '/package-lock.json',
+    '/tsconfig.json',
+    '/vite.config.ts',
+    '/server.ts',
+    '/dockerfile',
+    '/docker-compose.yml',
+    '/render.yaml',
+    '/requirements.txt',
+    '/readme_deploy.md',
+  ]);
+  if (exactBlocked.has(lower)) return true;
+  return /\.(?:ts|tsx|py|pyc|map|env|yml|yaml|lock)$/i.test(lower);
+}
+
+function hasValidPdfHeader(filePath: string): boolean {
+  try {
+    const fd = fs.openSync(filePath, 'r');
+    try {
+      const buf = Buffer.alloc(5);
+      const read = fs.readSync(fd, buf, 0, 5, 0);
+      return read === 5 && buf.toString('ascii') === '%PDF-';
+    } finally {
+      fs.closeSync(fd);
+    }
+  } catch {
+    return false;
+  }
+}
+
+function sanitizeOutputBaseName(sourceFileName: string): string {
+  const base = path
+    .basename(sourceFileName, path.extname(sourceFileName))
+    .replace(/[<>:"/\\|?*\u0000-\u001f]+/g, '_')
+    .trim();
+  return base || 'MedBook_Translated';
+}
+
+function buildContentDisposition(fileName: string): string {
+  const asciiFallback =
+    fileName
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^\x20-\x7E]+/g, '_')
+      .replace(/["\\]/g, '_') || 'download';
+  const encoded = encodeURIComponent(fileName).replace(
+    /['()*]/g,
+    (c) => `%${c.charCodeAt(0).toString(16).toUpperCase()}`
+  );
+  return `attachment; filename="${asciiFallback}"; filename*=UTF-8''${encoded}`;
+}
+
+function persistSession(st: WebSessionState): void {
+  try {
+    const file = path.join(st.sessionDir, 'session-state.json');
+    const tmp = `${file}.tmp`;
+    fs.writeFileSync(tmp, JSON.stringify(st, null, 2), 'utf8');
+    fs.renameSync(tmp, file);
+  } catch {
+    // Non-fatal persistence error
+  }
+}
+
+function appendLog(st: WebSessionState, msg: string): void {
+  st.logs.push({ ts: nowTimeStr(), msg });
+  if (st.logs.length > 80) st.logs = st.logs.slice(-80);
+  st.updatedAt = Date.now();
+}
+
+function loadSession(sessionId: string): WebSessionState | null {
+  const cached = sessionsCache.get(sessionId);
+  if (cached) return cached;
+
+  const statePath = path.join(SESSIONS_ROOT, sessionId, 'session-state.json');
+  if (!fs.existsSync(statePath)) return null;
+  try {
+    const loaded = JSON.parse(fs.readFileSync(statePath, 'utf8')) as WebSessionState;
+    if (loaded.mode === 'merging') {
+      loaded.mode = 'error';
+      loaded.error = 'Tiến trình ghép trước đó bị ngắt do server khởi động lại. Bạn có thể bấm ghép lại.';
+    }
+    sessionsCache.set(sessionId, loaded);
+    return loaded;
+  } catch {
+    return null;
+  }
+}
+
+function toPublicView(st: WebSessionState) {
+  return {
+    sessionId: st.sessionId,
+    sourceFileName: st.sourceFileName,
+    totalPages: st.totalPages,
+    mode: st.mode,
+    exportDocx: st.exportDocx,
+    parts: st.parts,
+    mergeProgress: st.mergeProgress,
+    mergeResult: st.mergeResult,
+    error: st.error,
+    logs: st.logs,
+    updatedAt: st.updatedAt,
+    expiresAt: st.expiresAt,
+  };
+}
+
+function cleanupExpiredSessions(): number {
+  let removed = 0;
+  const now = Date.now();
+  if (!fs.existsSync(SESSIONS_ROOT)) return 0;
+
+  try {
+    for (const ent of fs.readdirSync(SESSIONS_ROOT, { withFileTypes: true })) {
+      if (!ent.isDirectory() || ent.name === '_tmp_uploads') continue;
+      const sid = ent.name;
+      const dir = path.join(SESSIONS_ROOT, sid);
+      const st = loadSession(sid);
+      if (st) {
+        if (st.mode === 'merging') continue;
+        if (now > st.expiresAt) {
+          sessionsCache.delete(sid);
+          try {
+            fs.rmSync(dir, { recursive: true, force: true });
+            removed += 1;
+          } catch {
+            // Ignore cleanup failure
+          }
+        }
+      } else {
+        try {
+          const stat = fs.statSync(dir);
+          if (now - stat.mtimeMs > SESSION_TTL_MS) {
+            fs.rmSync(dir, { recursive: true, force: true });
+            removed += 1;
+          }
+        } catch {
+          // Ignore
+        }
+      }
+    }
+  } catch {
+    // Ignore scan failure
+  }
+  return removed;
+}
+
+function sortPartFilesSmart(files: Express.Multer.File[]): Express.Multer.File[] {
+  const extractPartOrder = (name: string): number => {
+    const m1 = /part[_\-\s]*(\d+)/i.exec(name);
+    if (m1) return Number(m1[1]);
+    const m2 = /p(\d+)[_\-]/i.exec(name);
+    if (m2) return Number(m2[1]);
+    const m3 = /(\d+)/.exec(name);
+    return m3 ? Number(m3[1]) : Number.MAX_SAFE_INTEGER;
+  };
+  return [...files].sort((a, b) => {
+    const oa = extractPartOrder(a.originalname);
+    const ob = extractPartOrder(b.originalname);
+    if (oa !== ob) return oa - ob;
+    return a.originalname.localeCompare(b.originalname);
+  });
+}
+
+async function runMergeInBackground(
+  st: WebSessionState,
+  partPaths: string[],
+  exportDocx: boolean
+): Promise<void> {
+  activeMergesCount += 1;
+  st.mode = 'merging';
+  st.exportDocx = exportDocx;
+  st.error = undefined;
+  st.mergeResult = undefined;
+  st.mergeProgress = {
+    page: 0,
+    total: st.totalPages,
+    stage: 'Bước 1/4 · Phân tích bố cục sách gốc',
+  };
+  appendLog(
+    st,
+    `🧹 Bắt đầu gỡ watermark Google & dựng lại font sách (${partPaths.length} phần${exportDocx ? ' + xuất Word' : ''})...`
+  );
+  persistSession(st);
+
+  const stageLabels: Record<string, string> = {
+    extract: 'Bước 1/4 · Phân tích bố cục sách gốc',
+    map: 'Bước 2/4 · Ghép câu dịch vào bố cục',
+    render: 'Bước 3/4 · Dựng PDF bằng font sách',
+    docx: 'Bước 4/4 · Xuất file Word (.docx)',
+  };
+  let lastStageKey: string | undefined;
+
+  try {
+    const mergedDir = path.join(st.sessionDir, 'merged');
+    fs.mkdirSync(mergedDir, { recursive: true });
+    const baseName = sanitizeOutputBaseName(st.sourceFileName);
+    const outPdfPath = path.join(mergedDir, 'merged_vi.pdf');
+    const outDocxPath = exportDocx ? path.join(mergedDir, 'merged_vi.docx') : undefined;
+
+    const stats = await mergeWebTranslatedPdfs(
+      partPaths,
+      outPdfPath,
+      outDocxPath,
+      baseName,
+      st.sourcePdfPath,
+      (page, total, stage) => {
+        const label = (stage && stageLabels[stage]) || 'Đang dựng PDF bằng font sách';
+        const stageChanged = stage !== lastStageKey;
+        lastStageKey = stage;
+        st.mergeProgress = { page, total, stage: label };
+        st.updatedAt = Date.now();
+        if (stageChanged || page === total || page % 25 === 0) {
+          persistSession(st);
+        }
+      }
+    );
+
+    const hasDocx = Boolean(exportDocx && outDocxPath && fs.existsSync(outDocxPath));
+    st.mode = 'done';
+    st.expiresAt = Date.now() + SESSION_TTL_MS;
+    st.mergeProgress = {
+      page: stats.totalPages,
+      total: stats.totalPages,
+      stage: 'Hoàn tất',
+    };
+    st.mergeResult = {
+      watermarksRemoved: stats.watermarksRemoved,
+      restyledPages: stats.restyledPages,
+      restyleMode: stats.restyleMode,
+      totalPages: stats.totalPages,
+      imageCount: stats.imageCount,
+      pdfFile: 'merged_vi.pdf',
+      ...(hasDocx ? { docxFile: 'merged_vi.docx' } : {}),
+      pdfDownloadName: `${baseName} VN.pdf`,
+      ...(hasDocx ? { docxDownloadName: `${baseName} VN.docx` } : {}),
+      ms: stats.ms,
+    };
+    appendLog(
+      st,
+      stats.restyleMode === 'book_fonts' && stats.restyledPages
+        ? `✅ Hoàn tất ${stats.totalPages} trang · Dựng lại bằng font sách chuẩn cho ${stats.restyledPages} trang (${Math.round(stats.ms / 1000)}s).`
+        : `✅ Hoàn tất ghép ${stats.totalPages} trang · Đã gỡ ${stats.watermarksRemoved} watermark (${Math.round(stats.ms / 1000)}s).`
+    );
+    persistSession(st);
   } catch (err) {
-    console.error('[DichSachPDF] Không nạp được bộ thuật ngữ mặc định:', err);
+    const msg = err instanceof Error ? err.message : 'Lỗi khi ghép file.';
+    st.mode = 'error';
+    st.mergeProgress = undefined;
+    st.error = msg;
+    st.expiresAt = Date.now() + SESSION_TTL_MS;
+    appendLog(st, `⚠ Lỗi ghép file: ${msg}`);
+    persistSession(st);
+  } finally {
+    activeMergesCount = Math.max(0, activeMergesCount - 1);
   }
 }
 
 async function startServer() {
-  seedDefaultGlossary();
   const app = express();
-  app.use('/api/web-google', createPackDRouter());
-  app.use(express.json({ limit: '2mb' }));
+  app.disable('x-powered-by');
+  app.set('trust proxy', 1);
 
-  // =========================================================================
-  // 1. SÁCH PDF & TẢI LÊN / TẠO SÁCH MẪU
-  // =========================================================================
+  const distDir = path.resolve(process.cwd(), 'dist');
+  const isProd = process.env.NODE_ENV === 'production' || fs.existsSync(path.join(distDir, 'index.html'));
 
-  app.get('/api/books', (_req, res) => {
-    const books = listBooks().map((b) => {
-      const dir = getSafeBookDir(b.id);
-      return {
-        ...b,
-        hasOriginal: fs.existsSync(path.join(dir, 'original.pdf')),
-        hasTranslatedVi: fs.existsSync(path.join(dir, 'translated_vi.pdf')),
-        hasBilingualFile: fs.existsSync(path.join(dir, 'bilingual.pdf')),
-      };
-    });
-    res.json({ books });
+  // Security headers & direct source-path blocker (in production, block any request to source/config paths)
+  app.use((req, res, next) => {
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('Referrer-Policy', 'no-referrer');
+    res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
+    if (ALLOW_IFRAME_ORIGIN) {
+      res.setHeader(
+        'Content-Security-Policy',
+        `frame-ancestors 'self' ${ALLOW_IFRAME_ORIGIN}`
+      );
+    } else {
+      res.setHeader('X-Frame-Options', 'SAMEORIGIN');
+      res.setHeader('Content-Security-Policy', "frame-ancestors 'self'");
+    }
+
+    if (isProd && isBlockedSourceOrConfigPath(req.path)) {
+      res.status(404).end();
+      return;
+    }
+    next();
   });
 
-  app.post('/api/books/upload', pdfUpload.single('file'), async (req, res) => {
-    try {
-      if (!req.file || !req.file.path) {
-        return res.status(400).json({ error: 'Vui lòng chọn một tệp PDF hợp lệ' });
-      }
-      const tmpPath = req.file.path;
-      const cleanupTmp = () => { try { fs.unlinkSync(tmpPath); } catch { /* đã chuyển */ } };
+  app.use(express.json({ limit: '1mb' }));
 
-      // Kiểm tra magic header %PDF (chỉ đọc 5 byte đầu)
-      const head = Buffer.alloc(5);
-      const hfd = fs.openSync(tmpPath, 'r');
-      fs.readSync(hfd, head, 0, 5, 0);
-      fs.closeSync(hfd);
-      if (!head.toString('ascii').startsWith('%PDF')) {
-        cleanupTmp();
-        return res.status(400).json({ error: 'Tệp tải lên không đúng chuẩn cấu trúc PDF' });
-      }
+  const upload = multer({
+    dest: UPLOADS_TMP_ROOT,
+    limits: { fileSize: MAX_UPLOAD_MB * 1024 * 1024 },
+  });
 
-      // Trình duyệt đã đếm số trang bằng pdf.js và gửi kèm → máy chủ khỏi mở file nặng.
-      // Không có thì mới tự đếm (nạp pdf.js tốn nhiều RAM).
-      let totalPages = Number(req.body?.pageCount);
-      if (!Number.isInteger(totalPages) || totalPages <= 0 || totalPages > 10000) {
-        totalPages = await getPdfPageCount(new Uint8Array(fs.readFileSync(tmpPath)));
-      }
-      if (totalPages <= 0) {
-        cleanupTmp();
-        return res.status(400).json({ error: 'Không đọc được trang nào từ tệp PDF này' });
-      }
+  cleanupExpiredSessions();
+  setInterval(() => {
+    cleanupExpiredSessions();
+    rateLimiter.prune(15 * 60 * 1000);
+  }, 5 * 60 * 1000).unref();
 
-      const bookId = `book_${crypto.randomUUID().replace(/-/g, '').slice(0, 14)}`;
-      const bookDir = getSafeBookDir(bookId);
-      fs.mkdirSync(bookDir, { recursive: true });
-      try {
-        fs.renameSync(tmpPath, path.join(bookDir, 'original.pdf'));
-      } catch {
-        fs.copyFileSync(tmpPath, path.join(bookDir, 'original.pdf'));
-        cleanupTmp();
-      }
-
-      // Giải mã tên file UTF-8 an toàn từ multer latin1
-      const decodedName = Buffer.from(req.file.originalname, 'latin1').toString('utf8');
-      const title = sanitizeDisplayTitle(decodedName);
-
-      upsertBook({
-        id: bookId,
-        title,
-        original_filename: decodedName,
-        total_pages: totalPages,
-        translated_pages: 0,
-        page_range: 'all',
-        has_bilingual: 0,
-        is_sample: 0,
-        status: 'uploaded',
-        provider_summary: '',
+  // General API rate limit
+  app.use('/api', (req, res, next) => {
+    if (req.path === '/health' || req.path === '/config') {
+      next();
+      return;
+    }
+    const ip = getClientIp(req);
+    const lim = rateLimiter.check(`api:${ip}`, 180, 60 * 1000);
+    if (!lim.ok) {
+      res.status(429).json({
+        error: `Bạn thao tác quá nhanh. Vui lòng thử lại sau ${lim.retryAfterSec} giây.`,
       });
+      return;
+    }
+    next();
+  });
 
-      const created = getBookById(bookId);
-      res.json({ book: created });
+  // Public healthcheck & config (no password gate)
+  app.get('/api/health', async (_req, res) => {
+    const py = await getPyMuPdfStatus();
+    res.json({
+      ok: py.available,
+      pythonAvailable: py.available,
+      versionInfo: py.versionInfo,
+      ocrEnabled: false,
+      readOnlyProtected: true,
+      maxUploadMb: MAX_UPLOAD_MB,
+      sessionTtlMinutes: SESSION_TTL_MINUTES,
+      brand: BRAND_NAME,
+      blogHomeUrl: BLOG_HOME_URL,
+    });
+  });
+
+  app.get('/api/config', async (_req, res) => {
+    const py = await getPyMuPdfStatus();
+    res.json({
+      maxUploadMb: MAX_UPLOAD_MB,
+      sessionTtlMinutes: SESSION_TTL_MINUTES,
+      brand: BRAND_NAME,
+      blogHomeUrl: BLOG_HOME_URL,
+      pymupdfAvailable: py.available,
+    });
+  });
+
+  // Ownership guard for per-session routes (supports HttpOnly cookie OR iframe header/query token)
+  const requireSessionOwner = (req: Request, res: Response, next: NextFunction) => {
+    const { sessionId } = req.params;
+    if (!isValidUuid(sessionId)) {
+      res.status(400).json({ error: 'Mã phiên không hợp lệ.' });
+      return;
+    }
+    const st = loadSession(sessionId);
+    if (!st) {
+      res.status(404).json({ error: 'Phiên này không tồn tại hoặc đã tự động xóa do hết hạn.' });
+      return;
+    }
+    const owned = readOwnedSessionsMap(req);
+    const cookieToken = owned[sessionId];
+    const headerRaw = req.headers['x-session-token'];
+    const headerToken = Array.isArray(headerRaw) ? headerRaw[0] : headerRaw;
+    const queryToken = typeof req.query.token === 'string' ? req.query.token : undefined;
+    const supplied = cookieToken || headerToken || queryToken || '';
+    if (!supplied || !safeEqualStrings(supplied.trim(), st.ownerToken)) {
+      res.status(403).json({ error: 'Bạn không có quyền truy cập phiên của người dùng khác.' });
+      return;
+    }
+    next();
+  };
+
+  // Step 1: Split PDF <= 6 MB (open for all visitors, isolated per browser cookie)
+  app.post('/api/web-google/split', upload.single('file'), async (req, res) => {
+    const tempUploadPath = req.file?.path;
+    try {
+      const ip = getClientIp(req);
+      const lim = rateLimiter.check(`heavy:${ip}`, 15, 15 * 60 * 1000);
+      if (!lim.ok) {
+        res.status(429).json({
+          error: `Quá giới hạn số lần cắt/ghép liên tiếp. Vui lòng thử lại sau ${lim.retryAfterSec} giây.`,
+        });
+        return;
+      }
+
+      if (!tempUploadPath || !fs.existsSync(tempUploadPath)) {
+        res.status(400).json({ error: 'Vui lòng chọn tệp PDF để tải lên.' });
+        return;
+      }
+
+      const sourceFileName = req.file?.originalname || 'book.pdf';
+      if (!sourceFileName.toLowerCase().endsWith('.pdf') || !hasValidPdfHeader(tempUploadPath)) {
+        res.status(400).json({ error: 'Chỉ hỗ trợ tệp định dạng .PDF hợp lệ.' });
+        return;
+      }
+
+      const sessionId = crypto.randomUUID();
+      const ownerToken = crypto.randomBytes(24).toString('hex');
+      const sessionDir = path.join(SESSIONS_ROOT, sessionId);
+      const partsDir = path.join(sessionDir, 'parts');
+      fs.mkdirSync(partsDir, { recursive: true });
+
+      const sourcePath = path.join(sessionDir, 'source.pdf');
+      try {
+        fs.renameSync(tempUploadPath, sourcePath);
+      } catch {
+        fs.copyFileSync(tempUploadPath, sourcePath);
+        fs.unlinkSync(tempUploadPath);
+      }
+
+      const maxMb = Math.min(9, Math.max(2, Number(req.body?.maxMb) || 6));
+      const maxPages = Math.min(250, Math.max(10, Number(req.body?.maxPages) || 180));
+      const splitRes = await splitPdfForWebGoogle(sourcePath, partsDir, maxMb, maxPages);
+
+      const now = Date.now();
+      const st: WebSessionState = {
+        sessionId,
+        ownerToken,
+        sessionDir,
+        partsDir,
+        sourceFileName,
+        sourcePdfPath: sourcePath,
+        totalPages: splitRes.totalPages,
+        mode: 'idle',
+        exportDocx: true,
+        parts: splitRes.parts,
+        logs: [
+          {
+            ts: nowTimeStr(),
+            msg: `✂ Đã cắt "${sourceFileName}" (${splitRes.totalPages} trang) thành ${splitRes.parts.length} phần ≤ ${maxMb} MB.`,
+          },
+        ],
+        createdAt: now,
+        updatedAt: now,
+        expiresAt: now + SESSION_TTL_MS,
+      };
+      sessionsCache.set(sessionId, st);
+      persistSession(st);
+
+      grantSessionOwnershipCookie(req, res, sessionId, ownerToken);
+      res.json({ ok: true, sessionToken: ownerToken, state: toPublicView(st) });
     } catch (err) {
-      const msg = err instanceof Error ? err.message : 'Lỗi khi xử lý tệp PDF tải lên';
-      res.status(400).json({ error: msg });
+      const msg = err instanceof Error ? err.message : 'Không thể cắt tệp PDF.';
+      res.status(500).json({ error: msg });
+    } finally {
+      if (tempUploadPath && fs.existsSync(tempUploadPath)) {
+        try {
+          fs.unlinkSync(tempUploadPath);
+        } catch {
+          // Ignore cleanup
+        }
+      }
     }
   });
 
-  // Tạo sách y khoa mẫu 3 trang dùng thử ngay
-  app.post('/api/books/sample', async (_req, res) => {
+  // Download 1 split part
+  app.get('/api/web-google/:sessionId/part/:fileName', requireSessionOwner, (req, res) => {
+    const { sessionId, fileName } = req.params;
+    if (!isSafeSingleSegment(fileName) || !fileName.toLowerCase().endsWith('.pdf')) {
+      res.status(400).json({ error: 'Tên tệp phần không hợp lệ.' });
+      return;
+    }
+    const st = loadSession(sessionId);
+    const target = path.join(SESSIONS_ROOT, sessionId, 'parts', fileName);
+    if (!st || !fs.existsSync(target)) {
+      res.status(404).json({ error: 'Không tìm thấy tệp phần này.' });
+      return;
+    }
+    res.setHeader('Content-Disposition', buildContentDisposition(fileName));
+    res.setHeader('Content-Type', 'application/pdf');
+    res.sendFile(target);
+  });
+
+  // Download all split parts as ZIP
+  app.get('/api/web-google/:sessionId/parts-zip', requireSessionOwner, async (req, res) => {
+    const { sessionId } = req.params;
+    const st = loadSession(sessionId);
+    if (!st || !fs.existsSync(st.partsDir)) {
+      res.status(404).json({ error: 'Không tìm thấy thư mục các phần đã cắt.' });
+      return;
+    }
     try {
-      const pdfBytes = await generateSampleMedicalBookPdf();
-      const bookId = `sample_${crypto.randomUUID().replace(/-/g, '').slice(0, 10)}`;
-      const bookDir = getSafeBookDir(bookId);
-      fs.mkdirSync(bookDir, { recursive: true });
-      fs.writeFileSync(path.join(bookDir, 'original.pdf'), pdfBytes);
-
-      const title = 'Clinical_Medicine_Sample_3Pages';
-      upsertBook({
-        id: bookId,
-        title: 'Sách Y khoa mẫu — Clinical Medicine (3 trang)',
-        original_filename: `${title}.pdf`,
-        total_pages: 3,
-        translated_pages: 0,
-        page_range: 'Toàn bộ (3 trang)',
-        has_bilingual: 0,
-        is_sample: 1,
-        status: 'uploaded',
-        provider_summary: '',
-      });
-
-      const created = getBookById(bookId);
-      res.json({ book: created });
+      const zip = new JSZip();
+      for (const p of st.parts) {
+        const full = path.join(st.partsDir, p.fileName);
+        if (fs.existsSync(full)) {
+          zip.file(p.fileName, fs.readFileSync(full));
+        }
+      }
+      const zipBuf = await zip.generateAsync({ type: 'nodebuffer', compression: 'STORE' });
+      const zipName = `${sanitizeOutputBaseName(st.sourceFileName)}_parts.zip`;
+      res.setHeader('Content-Disposition', buildContentDisposition(zipName));
+      res.setHeader('Content-Type', 'application/zip');
+      res.send(zipBuf);
     } catch (err) {
-      const msg = err instanceof Error ? err.message : 'Không thể tạo sách mẫu';
+      const msg = err instanceof Error ? err.message : 'Không thể nén ZIP các phần.';
       res.status(500).json({ error: msg });
     }
   });
 
-  // Xem trước hoặc tải xuống tệp PDF (variant: original | vi | bilingual)
-  app.get('/api/books/:bookId/file/:variant', (req, res) => {
-    try {
-      const { bookId, variant } = req.params;
-      const download = req.query.download === '1';
-      const book = getBookById(bookId);
-      if (!book) {
-        return res.status(404).json({ error: 'Không tìm thấy sách' });
+  // Step 3: Upload translated parts & merge in background
+  app.post(
+    '/api/web-google/:sessionId/merge',
+    requireSessionOwner,
+    upload.array('files', 40),
+    (req, res) => {
+      const { sessionId } = req.params;
+      const uploadedFiles = (req.files as Express.Multer.File[] | undefined) ?? [];
+      const cleanupUploaded = () => {
+        for (const f of uploadedFiles) {
+          try {
+            if (fs.existsSync(f.path)) fs.unlinkSync(f.path);
+          } catch {
+            // Ignore
+          }
+        }
+      };
+
+      const st = loadSession(sessionId);
+      if (!st) {
+        cleanupUploaded();
+        res.status(404).json({ error: 'Không tìm thấy phiên làm việc.' });
+        return;
       }
 
-      const bookDir = getSafeBookDir(bookId);
-      const baseSlug = sanitizeDisplayTitle(book.original_filename || book.title).replace(/\s+/g, '_');
-
-      let fileNameOnDisk = '';
-      let exportFileName = '';
-      if (variant === 'original') {
-        fileNameOnDisk = 'original.pdf';
-        exportFileName = `${baseSlug}_EN.pdf`;
-      } else if (variant === 'vi') {
-        fileNameOnDisk = 'translated_vi.pdf';
-        exportFileName = `${baseSlug}_VI.pdf`;
-      } else if (variant === 'bilingual') {
-        fileNameOnDisk = 'bilingual.pdf';
-        exportFileName = `${baseSlug}_SongNgu.pdf`;
-      } else {
-        return res.status(400).json({ error: 'Loại tệp không hợp lệ' });
+      const ip = getClientIp(req);
+      const lim = rateLimiter.check(`heavy:${ip}`, 15, 15 * 60 * 1000);
+      if (!lim.ok) {
+        cleanupUploaded();
+        res.status(429).json({
+          error: `Quá giới hạn số lần ghép liên tiếp. Vui lòng thử lại sau ${lim.retryAfterSec} giây.`,
+        });
+        return;
       }
 
-      const fullPath = path.resolve(bookDir, fileNameOnDisk);
-      if (!fullPath.startsWith(bookDir + path.sep) || !fs.existsSync(fullPath)) {
-        return res.status(404).json({ error: 'Tệp PDF chưa được tạo hoặc không tồn tại' });
+      if (st.mode === 'merging') {
+        cleanupUploaded();
+        res.json({ ok: true, state: toPublicView(st) });
+        return;
       }
 
-      res.setHeader('Content-Type', 'application/pdf');
-      res.setHeader('Content-Disposition', buildContentDisposition(exportFileName, !download));
-      res.setHeader('Cache-Control', 'no-store');
-      fs.createReadStream(fullPath).pipe(res);
-    } catch (err) {
-      const msg = err instanceof Error ? err.message : 'Lỗi đọc tệp PDF';
-      res.status(400).json({ error: msg });
-    }
-  });
-
-  app.delete('/api/books/:bookId', (req, res) => {
-    try {
-      const { bookId } = req.params;
-      const bookDir = getSafeBookDir(bookId);
-      if (fs.existsSync(bookDir)) {
-        fs.rmSync(bookDir, { recursive: true, force: true });
+      if (activeMergesCount >= MAX_CONCURRENT_MERGES) {
+        cleanupUploaded();
+        res.status(503).json({
+          error: 'Server đang xử lý tối đa số cuốn cùng lúc. Vui lòng bấm lại sau ít phút.',
+        });
+        return;
       }
-      deleteBookRecord(bookId);
-      res.json({ ok: true });
-    } catch (err) {
-      const msg = err instanceof Error ? err.message : 'Không thể xóa sách';
-      res.status(400).json({ error: msg });
-    }
-  });
 
-  // =========================================================================
-  // 2. TIẾN TRÌNH DỊCH & SSE LIVE STREAM
-  // =========================================================================
-
-  app.post('/api/translate', (req, res) => {
-    try {
-      const { bookId, pageMode, customRange, bilingual, useGlossary, clientRender, clientTranslate, clientExtract } = req.body ?? {};
-      if (typeof bookId !== 'string' || !bookId.trim()) {
-        return res.status(400).json({ error: 'Thiếu mã sách PDF cần dịch' });
+      if (uploadedFiles.length === 0) {
+        res.status(400).json({ error: 'Vui lòng chọn ít nhất 1 tệp PDF đã dịch từ Google Dịch.' });
+        return;
       }
-      const normalizedMode =
-        pageMode === 'sample3' || pageMode === 'all' || pageMode === 'custom' ? pageMode : 'all';
 
-      const job = jobManager.startJob({
-        bookId: bookId.trim(),
-        pageMode: normalizedMode,
-        customRange: typeof customRange === 'string' ? customRange : undefined,
-        bilingual: Boolean(bilingual),
-        useGlossary: useGlossary !== false,
-        clientRender: clientRender === true,
-        clientTranslate: clientTranslate === true,
-        clientExtract: clientExtract === true,
-      });
-
-      res.json({ job });
-    } catch (err) {
-      const msg = err instanceof Error ? err.message : 'Không thể bắt đầu dịch';
-      res.status(400).json({ error: msg });
-    }
-  });
-
-  app.get('/api/jobs/:jobId', (req, res) => {
-    const job = jobManager.getJob(req.params.jobId);
-    if (!job) {
-      return res.status(404).json({ error: 'Không tìm thấy tiến trình dịch' });
-    }
-    res.json({ job });
-  });
-
-  app.get('/api/jobs/:jobId/events', (req, res) => {
-    const jobId = req.params.jobId;
-    const job = jobManager.getJob(jobId);
-    if (!job) {
-      return res.status(404).json({ error: 'Không tìm thấy tiến trình dịch' });
-    }
-
-    res.setHeader('Content-Type', 'text/event-stream');
-    res.setHeader('Cache-Control', 'no-cache, no-transform');
-    res.setHeader('Connection', 'keep-alive');
-    res.flushHeaders?.();
-
-    const send = (payload: unknown) => {
-      res.write(`data: ${JSON.stringify(payload)}\n\n`);
-    };
-
-    // Gửi trạng thái hiện tại ngay lập tức
-    send(job);
-
-    if (job.status === 'completed' || job.status === 'error' || job.status === 'cancelled') {
-      return res.end();
-    }
-
-    const listener = (updated: typeof job) => {
-      send(updated);
-      if (
-        updated.status === 'completed' ||
-        updated.status === 'error' ||
-        updated.status === 'cancelled'
-      ) {
-        cleanup();
-        res.end();
+      for (const f of uploadedFiles) {
+        if (!hasValidPdfHeader(f.path)) {
+          cleanupUploaded();
+          res.status(400).json({ error: `Tệp "${f.originalname}" không phải PDF hợp lệ.` });
+          return;
+        }
       }
-    };
 
-    const heartbeat = setInterval(() => {
-      res.write(': ping\n\n');
-    }, 15_000);
+      const sorted = sortPartFilesSmart(uploadedFiles);
+      const translatedDir = path.join(st.sessionDir, 'translated');
+      fs.rmSync(translatedDir, { recursive: true, force: true });
+      fs.mkdirSync(translatedDir, { recursive: true });
 
-    const cleanup = () => {
-      clearInterval(heartbeat);
-      jobManager.events.off(`job:${jobId}`, listener);
-    };
-
-    jobManager.events.on(`job:${jobId}`, listener);
-    req.on('close', cleanup);
-  });
-
-  app.post('/api/jobs/:jobId/cancel', (req, res) => {
-    const ok = jobManager.cancelJob(req.params.jobId);
-    res.json({ ok });
-  });
-
-  // ---- Trình duyệt gửi các trang đã tách chữ (chế độ máy chủ nhẹ) ----
-  app.post('/api/jobs/:jobId/pages', (req, res) => {
-    const pages = Array.isArray(req.body?.pages) ? req.body.pages : [];
-    const queued = jobManager.pushClientPages(req.params.jobId, pages, req.body?.done === true);
-    if (queued === null) return res.status(404).json({ error: 'Phiên dịch không nhận trang' });
-    res.json({ ok: true, queued });
-  });
-
-  // ---- Dịch qua trình duyệt người dùng ----
-  // Trình duyệt lấy các đoạn cần dịch (chờ tối đa 8 giây nếu chưa có); done=true khi hết bước dịch
-  app.get('/api/jobs/:jobId/translate-queue', async (req, res) => {
-    const max = Math.min(40, Math.max(1, Number(req.query.max) || 20));
-    const items = await jobManager.takeRemoteWork(req.params.jobId, max, 8000);
-    res.setHeader('Cache-Control', 'no-store');
-    if (items === null) return res.json({ done: true, items: [] });
-    res.json({ done: false, items });
-  });
-
-  app.post('/api/jobs/:jobId/translate-results', (req, res) => {
-    const results = Array.isArray(req.body?.results) ? req.body.results : [];
-    jobManager.resolveRemoteWork(
-      req.params.jobId,
-      results
-        .filter((r: unknown) => r && typeof (r as { id?: unknown }).id === 'number')
-        .map((r: { id: number; text?: unknown; error?: unknown }) => ({
-          id: r.id,
-          text: typeof r.text === 'string' ? r.text : undefined,
-          error: typeof r.error === 'string' ? r.error : undefined,
-        }))
-    );
-    res.json({ ok: true });
-  });
-
-  // ---- Dựng PDF trên trình duyệt người dùng ----
-  // Font tiếng Việt cho trình duyệt (tải 1 lần, trình duyệt lưu đệm)
-  app.use('/fonts', express.static(path.resolve(process.cwd(), 'fonts'), { maxAge: '30d', immutable: true }));
-
-  // Kết quả dịch (vị trí khối chữ + bản dịch) để trình duyệt dựng PDF
-  app.get('/api/jobs/:jobId/payloads', (req, res) => {
-    const p = jobManager.getPayloadsPath(req.params.jobId);
-    if (!p) return res.status(404).json({ error: 'Không có dữ liệu chờ dựng PDF cho phiên này' });
-    res.setHeader('Cache-Control', 'no-store');
-    res.type('application/json').sendFile(p);
-  });
-
-  const renderResultUpload = multer({
-    storage: multer.diskStorage({}), // ghi thẳng xuống đĩa, không giữ vài trăm MB trong RAM
-    limits: { fileSize: 600 * 1024 * 1024, files: 2 },
-  }).fields([{ name: 'vi', maxCount: 1 }, { name: 'bilingual', maxCount: 1 }]);
-
-  const isPdfFile = (p: string) => {
-    const b = Buffer.alloc(5);
-    const fd = fs.openSync(p, 'r');
-    fs.readSync(fd, b, 0, 5, 0);
-    fs.closeSync(fd);
-    return b.toString('ascii') === '%PDF-';
-  };
-
-  // Trình duyệt gửi PDF đã dựng xong
-  app.post('/api/jobs/:jobId/render-result', renderResultUpload, (req, res) => {
-    const files = (req.files ?? {}) as Record<string, Express.Multer.File[]>;
-    const vi = files.vi?.[0];
-    const bi = files.bilingual?.[0];
-    const cleanup = () => [vi, bi].forEach((f) => { if (f) try { fs.unlinkSync(f.path); } catch { /* đã chuyển */ } });
-    try {
-      if (!vi || !isPdfFile(vi.path)) {
-        cleanup();
-        return res.status(400).json({ error: 'Thiếu file PDF bản dịch' });
+      const savedPartPaths: string[] = [];
+      for (let i = 0; i < sorted.length; i++) {
+        const f = sorted[i];
+        const dst = path.join(translatedDir, `tr_${String(i + 1).padStart(3, '0')}.pdf`);
+        try {
+          fs.renameSync(f.path, dst);
+        } catch {
+          fs.copyFileSync(f.path, dst);
+          fs.unlinkSync(f.path);
+        }
+        savedPartPaths.push(dst);
       }
-      if (bi && !isPdfFile(bi.path)) {
-        cleanup();
-        return res.status(400).json({ error: 'File song ngữ không hợp lệ' });
-      }
-      jobManager.acceptClientResult(req.params.jobId, vi.path, bi ? bi.path : null);
-      cleanup();
-      res.json({ ok: true, job: jobManager.getJob(req.params.jobId) });
-    } catch (err) {
-      cleanup();
-      res.status(400).json({ error: err instanceof Error ? err.message : 'Không lưu được kết quả' });
+
+      const exportDocx = String(req.body?.exportDocx ?? 'true') !== 'false';
+      st.expiresAt = Date.now() + SESSION_TTL_MS;
+      void runMergeInBackground(st, savedPartPaths, exportDocx);
+      res.json({ ok: true, state: toPublicView(st) });
     }
+  );
+
+  // Live status poll
+  app.get('/api/web-google/:sessionId/status', requireSessionOwner, (req, res) => {
+    const st = loadSession(req.params.sessionId);
+    if (!st) {
+      res.status(404).json({ error: 'Phiên không tồn tại.' });
+      return;
+    }
+    res.json(toPublicView(st));
   });
 
-  // Trình duyệt không dựng được: chuyển sang dựng trên máy chủ (cách cũ)
-  app.post('/api/jobs/:jobId/render-on-server', (req, res) => {
-    const job = jobManager.getJob(req.params.jobId);
-    if (!job || job.status !== 'awaiting_render') {
-      return res.status(400).json({ error: 'Phiên dịch không ở trạng thái chờ dựng PDF' });
+  // Direct browser download for final PDF or DOCX
+  app.get('/api/web-google/:sessionId/download/:kind', requireSessionOwner, (req, res) => {
+    const { sessionId, kind } = req.params;
+    const st = loadSession(sessionId);
+    if (!st || st.mode !== 'done' || !st.mergeResult) {
+      res.status(404).json({ error: 'Tệp kết quả chưa sẵn sàng hoặc đã hết hạn.' });
+      return;
     }
-    void jobManager.renderOnServer(req.params.jobId);
-    res.json({ ok: true });
-  });
 
-  // =========================================================================
-  // 3. BỘ THUẬT NGỮ Y KHOA (GLOSSARY) & HẬU KIỂM (TERM FIXES)
-  // =========================================================================
+    let filePath = '';
+    let downloadName = '';
+    let contentType = 'application/octet-stream';
 
-  app.get('/api/glossary', (req, res) => {
-    const q = typeof req.query.q === 'string' ? req.query.q.trim() : '';
-    const page = Math.max(1, Number(req.query.page) || 1);
-    const limit = Math.min(100, Math.max(10, Number(req.query.limit) || 30));
-    const offset = (page - 1) * limit;
-
-    let total = 0;
-    let items: unknown[] = [];
-
-    if (q) {
-      const like = `%${q}%`;
-      total = (
-        db
-          .prepare(
-            'SELECT COUNT(*) as c FROM GlossaryTerms WHERE en LIKE ? OR vi LIKE ? OR category LIKE ?'
-          )
-          .get(like, like, like) as { c: number }
-      ).c;
-      items = db
-        .prepare(
-          `SELECT id, en, vi, category, curated, source
-           FROM GlossaryTerms
-           WHERE en LIKE ? OR vi LIKE ? OR category LIKE ?
-           ORDER BY id DESC
-           LIMIT ? OFFSET ?`
-        )
-        .all(like, like, like, limit, offset);
+    if (kind === 'pdf') {
+      filePath = path.join(st.sessionDir, 'merged', st.mergeResult.pdfFile);
+      downloadName = st.mergeResult.pdfDownloadName;
+      contentType = 'application/pdf';
+    } else if (kind === 'docx' && st.mergeResult.docxFile) {
+      filePath = path.join(st.sessionDir, 'merged', st.mergeResult.docxFile);
+      downloadName = st.mergeResult.docxDownloadName || 'MedBook_VN.docx';
+      contentType = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
     } else {
-      total = (db.prepare('SELECT COUNT(*) as c FROM GlossaryTerms').get() as { c: number }).c;
-      items = db
-        .prepare(
-          `SELECT id, en, vi, category, curated, source
-           FROM GlossaryTerms
-           ORDER BY id DESC
-           LIMIT ? OFFSET ?`
-        )
-        .all(limit, offset);
+      res.status(404).json({ error: 'Định dạng tải xuống không tồn tại.' });
+      return;
     }
 
-    res.json({
-      items,
-      total,
-      indexedCuratedCount: glossaryEngine.getIndexedTermCount(),
-      page,
-      limit,
-    });
+    if (!fs.existsSync(filePath)) {
+      res.status(404).json({ error: 'Không tìm thấy tệp trên máy chủ.' });
+      return;
+    }
+
+    res.setHeader('Content-Disposition', buildContentDisposition(downloadName));
+    res.setHeader('Content-Type', contentType);
+    res.sendFile(filePath);
   });
 
-  app.post('/api/glossary', (req, res) => {
-    const en = typeof req.body?.en === 'string' ? req.body.en.trim() : '';
-    const vi = typeof req.body?.vi === 'string' ? req.body.vi.trim() : '';
-    const category =
-      typeof req.body?.category === 'string' && req.body.category.trim()
-        ? req.body.category.trim()
-        : 'Thủ công';
-
-    if (!en || !vi) {
-      return res.status(400).json({ error: 'Vui lòng nhập đầy đủ thuật ngữ tiếng Anh và tiếng Việt' });
+  // Delete session temporary files on request
+  app.delete('/api/web-google/:sessionId', requireSessionOwner, (req, res) => {
+    const { sessionId } = req.params;
+    const st = loadSession(sessionId);
+    if (st?.mode === 'merging') {
+      res.status(409).json({ error: 'Không thể xóa khi tiến trình đang ghép.' });
+      return;
     }
-
-    db.prepare(
-      `INSERT INTO GlossaryTerms (en, en_lower, vi, category, curated, source)
-       VALUES (?, ?, ?, ?, 'YES', 'manual')
-       ON CONFLICT(en_lower) DO UPDATE SET
-         en = excluded.en,
-         vi = excluded.vi,
-         category = excluded.category,
-         curated = 'YES',
-         source = 'manual'`
-    ).run(en, en.toLowerCase(), vi, category);
-
-    glossaryEngine.reload();
-    res.json({ ok: true, indexedCuratedCount: glossaryEngine.getIndexedTermCount() });
-  });
-
-  app.delete('/api/glossary/:id', (req, res) => {
-    const id = Number(req.params.id);
-    if (!Number.isInteger(id) || id <= 0) {
-      return res.status(400).json({ error: 'ID thuật ngữ không hợp lệ' });
+    sessionsCache.delete(sessionId);
+    const dir = path.join(SESSIONS_ROOT, sessionId);
+    if (fs.existsSync(dir)) {
+      fs.rmSync(dir, { recursive: true, force: true });
     }
-    db.prepare('DELETE FROM GlossaryTerms WHERE id = ?').run(id);
-    glossaryEngine.reload();
-    res.json({ ok: true, indexedCuratedCount: glossaryEngine.getIndexedTermCount() });
-  });
-
-  app.post('/api/glossary/upload', csvUpload.single('file'), (req, res) => {
-    try {
-      if (!req.file || !req.file.buffer) {
-        return res.status(400).json({ error: 'Vui lòng chọn tệp CSV thuật ngữ (glossary_en_vi_full.csv)' });
-      }
-      const csvText = req.file.buffer.toString('utf8');
-      const result = importGlossaryCsv(csvText);
-      res.json({
-        ...result,
-        indexedCuratedCount: glossaryEngine.getIndexedTermCount(),
-      });
-    } catch (err) {
-      const msg = err instanceof Error ? err.message : 'Lỗi đọc tệp CSV thuật ngữ';
-      res.status(400).json({ error: msg });
-    }
-  });
-
-  app.get('/api/term-fixes', (req, res) => {
-    const q = typeof req.query.q === 'string' ? req.query.q.trim() : '';
-    let items: unknown[] = [];
-    if (q) {
-      const like = `%${q}%`;
-      items = db
-        .prepare(
-          `SELECT id, wrong, right, note, source
-           FROM TermFixes
-           WHERE wrong LIKE ? OR right LIKE ? OR note LIKE ?
-           ORDER BY id DESC`
-        )
-        .all(like, like, like);
-    } else {
-      items = db
-        .prepare('SELECT id, wrong, right, note, source FROM TermFixes ORDER BY id DESC')
-        .all();
-    }
-    res.json({ items, total: items.length });
-  });
-
-  app.post('/api/term-fixes', (req, res) => {
-    const wrong = typeof req.body?.wrong === 'string' ? req.body.wrong.trim() : '';
-    const right = typeof req.body?.right === 'string' ? req.body.right.trim() : '';
-    const note = typeof req.body?.note === 'string' ? req.body.note.trim() : '';
-
-    if (!wrong || !right) {
-      return res.status(400).json({ error: 'Vui lòng nhập cụm từ dịch sai và cụm từ chuẩn' });
-    }
-
-    db.prepare(
-      `INSERT INTO TermFixes (wrong, wrong_lower, right, note, source)
-       VALUES (?, ?, ?, ?, 'manual')
-       ON CONFLICT(wrong_lower) DO UPDATE SET
-         wrong = excluded.wrong,
-         right = excluded.right,
-         note = excluded.note,
-         source = 'manual'`
-    ).run(wrong, wrong.toLowerCase(), right, note);
-
-    glossaryEngine.reload();
     res.json({ ok: true });
   });
 
-  app.delete('/api/term-fixes/:id', (req, res) => {
-    const id = Number(req.params.id);
-    if (!Number.isInteger(id) || id <= 0) {
-      return res.status(400).json({ error: 'ID quy tắc không hợp lệ' });
+  // Multer & fallback API error handler
+  app.use((err: unknown, req: Request, res: Response, next: NextFunction) => {
+    if (!req.path.startsWith('/api/')) {
+      next(err);
+      return;
     }
-    db.prepare('DELETE FROM TermFixes WHERE id = ?').run(id);
-    glossaryEngine.reload();
-    res.json({ ok: true });
-  });
-
-  app.post('/api/term-fixes/upload', csvUpload.single('file'), (req, res) => {
-    try {
-      if (!req.file || !req.file.buffer) {
-        return res.status(400).json({ error: 'Vui lòng chọn tệp CSV hậu kiểm (term_fixes.csv)' });
-      }
-      const csvText = req.file.buffer.toString('utf8');
-      const result = importTermFixesCsv(csvText);
-      res.json(result);
-    } catch (err) {
-      const msg = err instanceof Error ? err.message : 'Lỗi đọc tệp term_fixes.csv';
-      res.status(400).json({ error: msg });
-    }
-  });
-
-  // =========================================================================
-  // 4. HỆ THỐNG: SQLITE CACHE & TRẠNG THÁI NGUỒN DỊCH MIỄN PHÍ
-  // =========================================================================
-
-  app.get('/api/system/stats', (_req, res) => {
-    const cache = getCacheStats();
-    const providers = translationEngine.getStatus();
-    const glossaryCount = glossaryEngine.getIndexedTermCount();
-    const termFixesCount = (
-      db.prepare('SELECT COUNT(*) as c FROM TermFixes').get() as { c: number }
-    ).c;
-    const booksCount = (
-      db.prepare('SELECT COUNT(*) as c FROM Books').get() as { c: number }
-    ).c;
-
-    res.json({
-      cache,
-      providers,
-      glossaryCount,
-      termFixesCount,
-      booksCount,
-    });
-  });
-
-  app.delete('/api/system/cache', (_req, res) => {
-    const deleted = clearTranslationCache();
-    res.json({ ok: true, deleted });
-  });
-
-  app.post('/api/system/providers/reset', (_req, res) => {
-    translationEngine.resetCircuits();
-    res.json({ ok: true, providers: translationEngine.getStatus() });
-  });
-
-  // Kiểm thử nhanh 1 đoạn văn bản qua toàn bộ pipeline TextFix + Glossary + Free Translate
-  app.post('/api/system/test-text', async (req, res) => {
-    const text = typeof req.body?.text === 'string' ? req.body.text.trim() : '';
-    if (!text) {
-      return res.status(400).json({ error: 'Vui lòng nhập đoạn văn bản tiếng Anh cần thử' });
-    }
-    const result = await translationEngine.translateBlock(text, true);
-    res.json(result);
-  });
-
-  // Xử lý lỗi upload từ Multer gọn gàng bằng JSON
-  app.use((err: unknown, _req: express.Request, res: express.Response, next: express.NextFunction) => {
     if (err instanceof multer.MulterError) {
-      return res.status(400).json({ error: `Lỗi tải tệp lên: ${err.message}` });
+      if (err.code === 'LIMIT_FILE_SIZE') {
+        res.status(413).json({
+          error: `Tệp tải lên vượt quá giới hạn tối đa ${MAX_UPLOAD_MB} MB.`,
+        });
+        return;
+      }
+      res.status(400).json({ error: `Lỗi tải tệp: ${err.message}` });
+      return;
     }
-    if (err instanceof Error) {
-      return res.status(400).json({ error: err.message });
-    }
-    next(err);
+    const msg = err instanceof Error ? err.message : 'Lỗi máy chủ nội bộ.';
+    res.status(500).json({ error: msg });
   });
 
-  // =========================================================================
-  // 5. VITE MIDDLEWARE (DEV) HOẶC DIST STATIC (PROD)
-  // =========================================================================
-  if (!isProduction) {
-    // Chỉ nạp Vite khi phát triển (bản chạy trên máy tính người dùng không kèm Vite)
+  // Serve frontend (static dist in production, Vite middleware in dev)
+  if (isProd && fs.existsSync(path.join(distDir, 'index.html'))) {
+    app.use(express.static(distDir, { index: 'index.html' }));
+    app.get('*', (_req, res) => {
+      res.sendFile(path.join(distDir, 'index.html'));
+    });
+  } else {
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',
     });
     app.use(vite.middlewares);
-  } else {
-    const distPath = path.resolve(process.cwd(), 'dist');
-    app.use(express.static(distPath));
-    app.get(/^(?!\/api\/).*/, (_req, res) => {
-      res.sendFile(path.join(distPath, 'index.html'));
-    });
   }
 
-  // Bản chạy trên máy tính: tự mở trình duyệt khi sẵn sàng; nếu đã có một cửa sổ đang chạy thì chỉ mở lại trang
+  const pyStatus = await getPyMuPdfStatus();
+  console.log(
+    `[PyMuPDF Web Pack D] ${pyStatus.available ? `Active (${pyStatus.pythonPath} · ${pyStatus.versionInfo})` : `Unavailable: ${pyStatus.versionInfo}`}`
+  );
+  console.log('[Access] Open public usage (no password) · Source files read-only locked');
+
   const isDesktop = process.env.DICHSACH_DESKTOP === '1';
   const openBrowser = (url: string) => {
     if (!isDesktop) return;
@@ -722,28 +961,25 @@ async function startServer() {
           : `xdg-open "${url}"`;
     import('node:child_process').then(({ exec }) => exec(cmd)).catch(() => {});
   };
+
   const server = app.listen(PORT, HOST, () => {
     console.log(`[DichSachPDF] Server ready at http://${HOST}:${PORT}`);
+    console.log(`MedBook Pack D Web (${BRAND_NAME}) listening on http://${HOST}:${PORT}`);
     if (isDesktop) {
-      console.log('');
-      console.log(`  Đã sẵn sàng: http://localhost:${PORT}/  (trình duyệt sẽ tự mở)`);
-      console.log('  Giữ cửa sổ này mở trong lúc dịch. Đóng cửa sổ = tắt chương trình.');
       openBrowser(`http://localhost:${PORT}/`);
     }
   });
   server.on('error', (err: NodeJS.ErrnoException) => {
     if (err.code === 'EADDRINUSE' && isDesktop) {
-      console.log(`Chương trình đã chạy sẵn — mở lại http://localhost:${PORT}/`);
       openBrowser(`http://localhost:${PORT}/`);
-      setTimeout(() => process.exit(0), 1500);
+      setTimeout(() => process.exit(0), 1200);
       return;
     }
     console.error('[DichSachPDF] Không mở được cổng:', err.message);
     process.exit(1);
   });
+  server.requestTimeout = 30 * 60 * 1000;
+  server.headersTimeout = 60 * 1000;
 }
 
-startServer().catch((err) => {
-  console.error('[DichSachPDF] Failed to start server:', err);
-  process.exit(1);
-});
+void startServer();

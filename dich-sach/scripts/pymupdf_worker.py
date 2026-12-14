@@ -624,13 +624,44 @@ _OCR_ENGINE_CACHE: Any = None
 
 
 def _get_ocr_engine():
-    # Lightweight web package: OCR disabled to keep RAM & server image minimal.
-    return None
+    global _OCR_ENGINE_CACHE
+    if _OCR_ENGINE_CACHE is False:
+        return None
+    if _OCR_ENGINE_CACHE is not None:
+        return _OCR_ENGINE_CACHE
+    try:
+        from rapidocr_onnxruntime import RapidOCR
+
+        _OCR_ENGINE_CACHE = RapidOCR()
+        return _OCR_ENGINE_CACHE
+    except Exception:
+        _OCR_ENGINE_CACHE = False
+        return None
 
 
 def _detect_page_is_scanned(page: fitz.Page, raw_blocks: list[dict[str, Any]]) -> bool:
-    del page, raw_blocks
-    return False
+    prect = page.rect
+    page_area = max(1.0, prect.width * prect.height)
+    latin_total = 0
+    for b in raw_blocks:
+        t = str(b.get("original") or "")
+        latin_total += sum(1 for ch in t if ("A" <= ch <= "Z") or ("a" <= ch <= "z"))
+    if latin_total >= 25:
+        return False
+
+    has_large_img = False
+    img_infos = page.get_image_info(xrefs=False)
+    for im in img_infos:
+        ib = im.get("bbox")
+        if not ib or len(ib) != 4:
+            continue
+        ir = fitz.Rect(ib) & prect
+        if (ir.width * ir.height) / page_area >= 0.35:
+            has_large_img = True
+            break
+    if has_large_img:
+        return True
+    return latin_total < 10 and len(page.get_images()) >= 1
 
 
 def _ocr_page_to_raw_blocks(

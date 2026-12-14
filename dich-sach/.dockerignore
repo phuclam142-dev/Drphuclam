@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-server
+sessions
+.env
+.git
+.venv
+__pycache__
+*.log

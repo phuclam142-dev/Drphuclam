@@ -2,37 +2,8 @@ import JSZip from 'jszip';
 import { PDFDocument } from 'pdf-lib';
 import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs';
 import workerUrl from 'pdfjs-dist/legacy/build/pdf.worker.min.mjs?url';
-import { FONT_FILES, setFontProvider } from '../../server/pdf/fontRegistry.ts';
-import {
-  extractPagesFromDoc,
-  isOverlayableBlock,
-  openPdfForExtraction,
-  type ExtractedPage,
-} from '../../server/pdf/pdfExtractor.ts';
-import {
-  renderTranslatedPdf,
-  type PageTranslationPayload,
-  type TranslatedBlockEntry,
-} from '../../server/pdf/pdfOverlayRenderer.ts';
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = workerUrl;
-
-const fontCache = new Map<string, Promise<Uint8Array>>();
-function ensureBrowserFontProvider(): void {
-  setFontProvider((family, style) => {
-    const file = FONT_FILES[family][style];
-    if (!fontCache.has(file)) {
-      fontCache.set(
-        file,
-        fetch(`fonts/${file}`).then(async (r) => {
-          if (!r.ok) throw new Error(`Không tải được font ${file}`);
-          return new Uint8Array(await r.arrayBuffer());
-        })
-      );
-    }
-    return fontCache.get(file)!;
-  });
-}
 
 export interface BrowserSplitPart {
   index: number;
@@ -62,7 +33,10 @@ export interface BrowserMergeResult {
 }
 
 function sanitizeBaseName(name: string): string {
-  const base = name.replace(/\.pdf$/i, '').replace(/[<>:"/\\|?*\u0000-\u001f]+/g, '_').trim();
+  const base = name
+    .replace(/\.pdf$/i, '')
+    .replace(/[<>:"/\\|?*\u0000-\u001f]+/g, '_')
+    .trim();
   return base || 'MedBook_Translated';
 }
 
@@ -79,7 +53,7 @@ function sortPartFilesSmart(files: File[]): File[] {
     const oa = extractPartOrder(a.name);
     const ob = extractPartOrder(b.name);
     if (oa !== ob) return oa - ob;
-    return a.name.localeCompare(b.name);
+    return a.name.localeCompare(b.name, undefined, { numeric: true });
   });
 }
 
@@ -95,8 +69,7 @@ async function buildSubPdf(srcDoc: PDFDocument, startIdx: number, endIdx: number
 export async function splitPdfInBrowser(
   file: File,
   maxMb = 6,
-  maxPages = 180,
-  onLog?: (msg: string) => void
+  maxPages = 180
 ): Promise<BrowserSplitResult> {
   const t0 = performance.now();
   const maxBytes = Math.floor(maxMb * 1024 * 1024);
@@ -116,7 +89,7 @@ export async function splitPdfInBrowser(
 
   while (cursor < totalPages) {
     const estBySize = Math.max(1, Math.floor((maxBytes * 0.88) / avgBytesPerPage));
-    let count = Math.min(totalPages - cursor, maxPages, estBySize);
+    const count = Math.min(totalPages - cursor, maxPages, estBySize);
     let endIdx = cursor + count - 1;
     let outBytes = await buildSubPdf(srcDoc, cursor, endIdx);
 
@@ -143,10 +116,6 @@ export async function splitPdfInBrowser(
       blobUrl,
       bytes: outBytes,
     });
-
-    onLog?.(
-      `Đã tạo phần ${partIdx}: trang ${startPage}–${endPage} (${(outBytes.byteLength / (1024 * 1024)).toFixed(2)} MB)`
-    );
 
     cursor = endIdx + 1;
     partIdx += 1;
@@ -247,7 +216,6 @@ async function extractCleanPageParagraphs(
         cleaned.push(ln);
       }
 
-      // Gộp các dòng ngắn liên tiếp thành đoạn văn mạch lạc cho Word
       const paragraphs: string[] = [];
       let buf = '';
       for (const ln of cleaned) {
@@ -326,7 +294,7 @@ async function buildDocxBlob(title: string, pagesText: string[][]): Promise<Blob
 
   const bodyParts: string[] = [];
   bodyParts.push(
-    `<w:p><w:pPr><w:spacing w:after="200"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="32"/><w:color w:val="0F5E6E"/></w:rPr><w:t xml:space="preserve">${escapeXml(title)}</w:t></w:r></w:p>`
+    `<w:p><w:pPr><w:spacing w:after="200"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="32"/><w:color w:val="23818B"/></w:rPr><w:t xml:space="preserve">${escapeXml(title)}</w:t></w:r></w:p>`
   );
   bodyParts.push(
     `<w:p><w:pPr><w:spacing w:after="240"/></w:pPr><w:r><w:rPr><w:i/><w:sz w:val="19"/><w:color w:val="64748B"/></w:rPr><w:t xml:space="preserve">Bản dịch tiếng Việt · MedBook Translate (BS. Ngô Văn Phúc Lâm)</w:t></w:r></w:p>`
@@ -334,12 +302,10 @@ async function buildDocxBlob(title: string, pagesText: string[][]): Promise<Blob
 
   pagesText.forEach((paras, pageIdx) => {
     bodyParts.push(
-      `<w:p><w:pPr><w:spacing w:before="120" w:after="80"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="18"/><w:color w:val="0F5E6E"/></w:rPr><w:t xml:space="preserve">— Trang ${pageIdx + 1} —</w:t></w:r></w:p>`
+      `<w:p><w:pPr><w:spacing w:before="120" w:after="80"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="18"/><w:color w:val="23818B"/></w:rPr><w:t xml:space="preserve">— Trang ${pageIdx + 1} —</w:t></w:r></w:p>`
     );
     for (const p of paras) {
-      bodyParts.push(
-        `<w:p><w:r><w:t xml:space="preserve">${escapeXml(p)}</w:t></w:r></w:p>`
-      );
+      bodyParts.push(`<w:p><w:r><w:t xml:space="preserve">${escapeXml(p)}</w:t></w:r></w:p>`);
     }
     if (pageIdx < pagesText.length - 1) {
       bodyParts.push(`<w:p><w:r><w:br w:type="page"/></w:r></w:p>`);
@@ -366,13 +332,12 @@ async function buildDocxBlob(title: string, pagesText: string[][]): Promise<Blob
   });
 }
 
-export async function mergeAndBuildInBrowser(
+export async function mergeTranslatedInBrowser(
   files: File[],
   opts: {
     baseName: string;
     exportDocx: boolean;
     onProgress?: (page: number, total: number, stage: string) => void;
-    onLog?: (msg: string) => void;
   }
 ): Promise<BrowserMergeResult> {
   const t0 = performance.now();
@@ -380,8 +345,6 @@ export async function mergeAndBuildInBrowser(
   const mergedDoc = await PDFDocument.create();
   const cleanTitle = sanitizeBaseName(opts.baseName);
   mergedDoc.setTitle(`${cleanTitle} (VN)`);
-
-  opts.onLog?.(`Bắt đầu ghép ${sorted.length} phần PDF trên trình duyệt...`);
 
   for (let i = 0; i < sorted.length; i++) {
     const f = sorted[i];
@@ -404,277 +367,17 @@ export async function mergeAndBuildInBrowser(
   let docxDownloadName: string | undefined;
 
   if (opts.exportDocx) {
-    opts.onLog?.('Đang trích xuất nội dung tiếng Việt để tạo bản Word (.docx)...');
     const extracted = await extractCleanPageParagraphs(mergedCopy, opts.onProgress);
     watermarksRemoved = extracted.watermarksRemoved;
     const docxBlob = await buildDocxBlob(cleanTitle, extracted.pagesText);
     docxBlobUrl = URL.createObjectURL(docxBlob);
     docxDownloadName = `${cleanTitle}_VN.docx`;
-    opts.onLog?.(`Đã tạo bản Word (.docx), lọc ${watermarksRemoved} dòng watermark Google.`);
   }
 
   const ms = Math.round(performance.now() - t0);
-  opts.onLog?.(`Hoàn tất ghép ${totalPages} trang trong ${Math.max(1, Math.round(ms / 1000))} giây.`);
-
   return {
     totalPages,
     watermarksRemoved,
-    pdfBlobUrl,
-    pdfDownloadName,
-    docxBlobUrl,
-    docxDownloadName,
-    ms,
-  };
-}
-
-export interface OneClickTranslateOptions {
-  pageRangeText?: string;
-  exportDocx: boolean;
-  signal?: AbortSignal;
-  onProgress?: (percent: number, stage: string, done?: number, total?: number) => void;
-  onLog?: (msg: string) => void;
-}
-
-export interface OneClickTranslateResult {
-  totalPages: number;
-  translatedPages: number;
-  translatedBlocks: number;
-  pdfBlobUrl: string;
-  pdfDownloadName: string;
-  docxBlobUrl?: string;
-  docxDownloadName?: string;
-  ms: number;
-}
-
-function parsePageRangeList(rangeText: string | undefined, totalPages: number): number[] {
-  const raw = (rangeText || '').trim();
-  if (!raw) {
-    return Array.from({ length: totalPages }, (_, i) => i + 1);
-  }
-  const set = new Set<number>();
-  for (const part of raw.split(/[,;]+/)) {
-    const seg = part.trim();
-    if (!seg) continue;
-    const m = /^(\d+)\s*[-–]\s*(\d+)$/.exec(seg);
-    if (m) {
-      const a = Math.max(1, Math.min(totalPages, Number(m[1])));
-      const b = Math.max(1, Math.min(totalPages, Number(m[2])));
-      const lo = Math.min(a, b);
-      const hi = Math.max(a, b);
-      for (let p = lo; p <= hi; p++) set.add(p);
-    } else if (/^\d+$/.test(seg)) {
-      const p = Number(seg);
-      if (p >= 1 && p <= totalPages) set.add(p);
-    }
-  }
-  const out = Array.from(set).sort((a, b) => a - b);
-  if (out.length === 0) {
-    throw new Error(`Phạm vi trang "${raw}" không hợp lệ (sách có ${totalPages} trang).`);
-  }
-  return out;
-}
-
-function splitLongTextForGoogle(text: string, maxLen = 1750): string[] {
-  if (text.length <= maxLen) return [text];
-  const chunks: string[] = [];
-  let rest = text;
-  while (rest.length > maxLen) {
-    let cut = rest.lastIndexOf('. ', maxLen);
-    if (cut < maxLen * 0.4) cut = rest.lastIndexOf(' ', maxLen);
-    if (cut < maxLen * 0.3) cut = maxLen;
-    else cut += 1;
-    chunks.push(rest.slice(0, cut).trim());
-    rest = rest.slice(cut).trim();
-  }
-  if (rest) chunks.push(rest);
-  return chunks;
-}
-
-async function googleTranslateSingle(chunk: string, signal?: AbortSignal): Promise<string> {
-  const url = `https://translate.googleapis.com/translate_a/single?${new URLSearchParams({
-    client: 'gtx',
-    sl: 'en',
-    tl: 'vi',
-    dt: 't',
-    q: chunk,
-  })}`;
-
-  for (let attempt = 0; attempt < 4; attempt++) {
-    if (signal?.aborted) throw new DOMException('Đã hủy', 'AbortError');
-    const r = await fetch(url, { signal });
-    if (r.ok) {
-      const data = (await r.json()) as unknown[];
-      if (!Array.isArray(data) || !Array.isArray(data[0])) {
-        throw new Error('Phản hồi Google Dịch không hợp lệ.');
-      }
-      return (data[0] as unknown[])
-        .map((seg) => (Array.isArray(seg) && typeof seg[0] === 'string' ? seg[0] : ''))
-        .join('');
-    }
-    if (r.status === 429 || r.status === 403 || r.status >= 500) {
-      const waitMs = 1200 * Math.pow(2, attempt);
-      await new Promise((res) => setTimeout(res, waitMs));
-      continue;
-    }
-    throw new Error(`Google Dịch trả về lỗi HTTP ${r.status}`);
-  }
-  throw new Error('Google Dịch tạm giới hạn tốc độ, vui lòng thử lại sau ít phút.');
-}
-
-async function googleTranslateText(text: string, signal?: AbortSignal): Promise<string> {
-  const clean = text.trim();
-  if (!clean) return text;
-  const parts = splitLongTextForGoogle(clean);
-  const translated: string[] = [];
-  for (const p of parts) {
-    translated.push(await googleTranslateSingle(p, signal));
-  }
-  return translated.join(' ');
-}
-
-export async function translateOneClickInBrowser(
-  file: File,
-  opts: OneClickTranslateOptions
-): Promise<OneClickTranslateResult> {
-  const t0 = performance.now();
-  ensureBrowserFontProvider();
-
-  const cleanTitle = sanitizeBaseName(file.name);
-  opts.onProgress?.(2, 'Đang đọc tệp PDF trên trình duyệt...');
-  opts.onLog?.(`Bắt đầu dịch tự động 1 chạm cho "${file.name}"...`);
-
-  const srcBytes = new Uint8Array(await file.arrayBuffer());
-  const { doc, destroy } = await openPdfForExtraction(srcBytes);
-  const totalPages = doc.numPages;
-
-  let extractedPages: ExtractedPage[] = [];
-  try {
-    const pageNumbers = parsePageRangeList(opts.pageRangeText, totalPages);
-    opts.onLog?.(`Sách có ${totalPages} trang — sẽ xử lý ${pageNumbers.length} trang.`);
-
-    // Giai đoạn 1: Tách bố cục từng lô 10 trang
-    for (let i = 0; i < pageNumbers.length; i += 10) {
-      if (opts.signal?.aborted) throw new DOMException('Đã hủy', 'AbortError');
-      const batch = pageNumbers.slice(i, i + 10);
-      const pct = 5 + Math.round((i / pageNumbers.length) * 15);
-      opts.onProgress?.(
-        pct,
-        `Đang phân tích bố cục trang ${batch[0]}–${batch[batch.length - 1]}/${pageNumbers.length}...`,
-        i,
-        pageNumbers.length
-      );
-      const res = await extractPagesFromDoc(doc, batch);
-      extractedPages = extractedPages.concat(res);
-    }
-  } finally {
-    await destroy();
-  }
-
-  // Giai đoạn 2: Gom khối chữ cần dịch và gọi Google Dịch song song (có cache chống dịch trùng)
-  interface PendingEntry {
-    pageIdx: number;
-    blockIdx: number;
-    text: string;
-  }
-  const pending: PendingEntry[] = [];
-  const translatedMatrix: Map<number, string>[] = extractedPages.map(() => new Map());
-
-  extractedPages.forEach((page, pIdx) => {
-    page.blocks.forEach((b, bIdx) => {
-      const txt = b.text.trim();
-      if (txt && isOverlayableBlock(b, page)) {
-        pending.push({ pageIdx: pIdx, blockIdx: bIdx, text: txt });
-      }
-    });
-  });
-
-  opts.onLog?.(`Đã tách ${pending.length} khối văn bản từ ${extractedPages.length} trang. Đang dịch qua Google Dịch...`);
-
-  const uniqueTexts = Array.from(new Set(pending.map((item) => item.text)));
-  const cache = new Map<string, string>();
-  let nextIdx = 0;
-  let doneUnique = 0;
-  const totalUnique = Math.max(1, uniqueTexts.length);
-
-  await Promise.all(
-    Array.from({ length: 4 }, async () => {
-      while (nextIdx < uniqueTexts.length) {
-        if (opts.signal?.aborted) throw new DOMException('Đã hủy', 'AbortError');
-        const idx = nextIdx++;
-        const srcText = uniqueTexts[idx];
-        try {
-          const vi = await googleTranslateText(srcText, opts.signal);
-          cache.set(srcText, vi);
-        } catch (err) {
-          if (err instanceof DOMException && err.name === 'AbortError') throw err;
-          cache.set(srcText, srcText);
-        }
-        doneUnique += 1;
-        if (doneUnique === uniqueTexts.length || doneUnique % 10 === 0) {
-          const pct = 20 + Math.round((doneUnique / totalUnique) * 58);
-          opts.onProgress?.(
-            pct,
-            `Đang dịch tự động qua Google Dịch (${doneUnique}/${totalUnique} đoạn)...`,
-            doneUnique,
-            totalUnique
-          );
-        }
-      }
-    })
-  );
-
-  for (const item of pending) {
-    translatedMatrix[item.pageIdx].set(item.blockIdx, cache.get(item.text) ?? item.text);
-  }
-
-  // Giai đoạn 3: Dựng PDF giữ nguyên hình ảnh & bố cục 2 cột
-  opts.onProgress?.(78, 'Đang dựng lại file PDF tiếng Việt giữ nguyên bố cục...');
-  opts.onLog?.('Đang dựng lại file PDF tiếng Việt (font NotoSans/NotoSerif, giữ nguyên hình vẽ)...');
-
-  const payloads: PageTranslationPayload[] = extractedPages.map((page, pIdx) => {
-    const entries: TranslatedBlockEntry[] = [];
-    page.blocks.forEach((block, bIdx) => {
-      const tr = translatedMatrix[pIdx].get(bIdx);
-      if (tr !== undefined) {
-        entries.push({ block, translatedText: tr });
-      }
-    });
-    return {
-      pageNumber: page.pageNumber,
-      extracted: page,
-      entries,
-    };
-  });
-
-  const pdfBytes = await renderTranslatedPdf(srcBytes, payloads, false, (done, total) => {
-    const pct = 78 + Math.round((done / Math.max(1, total)) * 14);
-    opts.onProgress?.(pct, `Đang dựng trang PDF ${done}/${total}...`, done, total);
-  });
-
-  const pdfCopy = new Uint8Array(pdfBytes);
-  const pdfBlobUrl = URL.createObjectURL(new Blob([pdfCopy], { type: 'application/pdf' }));
-  const pdfDownloadName = `${cleanTitle}_VN.pdf`;
-
-  let docxBlobUrl: string | undefined;
-  let docxDownloadName: string | undefined;
-  if (opts.exportDocx) {
-    opts.onProgress?.(94, 'Đang đóng gói bản Word (.docx)...');
-    const pagesText = payloads.map((pl) => pl.entries.map((e) => e.translatedText));
-    const docxBlob = await buildDocxBlob(cleanTitle, pagesText);
-    docxBlobUrl = URL.createObjectURL(docxBlob);
-    docxDownloadName = `${cleanTitle}_VN.docx`;
-  }
-
-  const ms = Math.round(performance.now() - t0);
-  opts.onProgress?.(100, 'Hoàn tất!', extractedPages.length, extractedPages.length);
-  opts.onLog?.(
-    `Hoàn tất dịch ${extractedPages.length} trang (${pending.length} đoạn) trong ${Math.max(1, Math.round(ms / 1000))} giây!`
-  );
-
-  return {
-    totalPages,
-    translatedPages: extractedPages.length,
-    translatedBlocks: pending.length,
     pdfBlobUrl,
     pdfDownloadName,
     docxBlobUrl,

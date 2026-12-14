@@ -55,6 +55,7 @@ function start() {
       NODE_ENV: 'production',
       DICHSACH_PORT: String(PORT),
       DICHSACH_HOST: '127.0.0.1',
+      BLOG_HOME_URL: '../',
       PORT: '', // không dùng cổng của web chính
     },
     stdio: ['ignore', 'pipe', 'pipe'],

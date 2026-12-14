@@ -1,0 +1,18 @@
+services:
+  medbook-packd:
+    build: .
+    container_name: medbook-packd-web
+    ports:
+      - "${PORT:-3000}:3000"
+    env_file:
+      - .env
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - MEDBOOK_PYTHON=/opt/venv/bin/python
+    read_only: true
+    tmpfs:
+      - /tmp
+    volumes:
+      - ./sessions:/app/sessions
+    restart: unless-stopped

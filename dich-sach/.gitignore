@@ -1,10 +1,9 @@
 node_modules/
-build/
 dist/
-coverage/
-.DS_Store
+dist-server/
+sessions/
+.env
 *.log
-.env*
-!.env.example
-data/
-desktop/out/
+__pycache__/
+*.pyc
+.venv/
