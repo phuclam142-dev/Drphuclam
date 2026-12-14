@@ -199,4 +199,98 @@ assert(/Line of Therapy/.test(elsMap['detail-root'].innerHTML), 'Da liễu #L20 
   assert(!/Line of Therapy|1st-line|2nd-line|3rd-line/.test(htmlOut), `${h}: không được hiển thị 1st-line/2nd-line/3rd-line ở phần Nội khoa`);
 });
 
-console.log(`✓ ToaMẫu hợp nhất v4.0: ${seed.length} phác đồ (${dermCount} Da liễu Lebwohl + ${noiCount} Nội khoa [39 BYT + ${cmdtCount} CMDT 2026]) hợp lệ và chạy sạch.`);
+// v5.0 Clinical reorganization, HTN urgency/emergency, dosing fixes, and exclClasses assertions
+const pI10 = seed.find(p => p.id === 'I10');
+assert.ok(pI10, 'I10 exists');
+assert.ok(pI10.medications[0].name.includes('Captopril 25 mg'), 'I10 priority #1 is Captopril 25 mg');
+assert.ok(pI10.notes.includes('cơ quan đích'), 'I10 notes mention target organ evaluation');
+
+const pHtnUrg = seed.find(p => p.id === 'tang-huyet-ap-khan-cap');
+assert.ok(pHtnUrg, 'tang-huyet-ap-khan-cap exists');
+assert.ok(pHtnUrg.medications[0].name.includes('Captopril 25 mg'), 'tang-huyet-ap-khan-cap #1 is Captopril 25 mg');
+
+const pHtnEmerg = seed.find(p => p.id === 'con-tang-huyet-ap-cap-cuu');
+assert.ok(pHtnEmerg, 'con-tang-huyet-ap-cap-cuu exists');
+assert.strictEqual(pHtnEmerg.medications[0].name, 'Nicardipine', 'con-tang-huyet-ap-cap-cuu #1 is Nicardipine');
+assert.ok(pHtnEmerg.notes.includes('cơ quan đích'), 'con-tang-huyet-ap-cap-cuu emphasizes target organ evaluation');
+
+const medText = (m) => `${m.dosage || ''} ${m.quantity || ''} ${m.usage || ''}`;
+
+const pPsvt = seed.find(p => p.id === 'con-nhip-nhanh-tren-that-kich-phat-psvt');
+assert.ok(pPsvt.medications.some(m => m.name.includes('Verapamil') && medText(m).includes('5 mcg/kg/min')), 'PSVT Verapamil fixed to 5 mcg/kg/min');
+
+const pAo = seed.find(p => p.id === 'boc-tach-dong-mach-chu-cap-tinh');
+assert.ok(pAo.medications.some(m => m.name.includes('Esmolol') && medText(m).includes('0.05–0.2')), 'Aortic dissection Esmolol fixed to 0.05–0.2 mg/kg/phút');
+
+const pNa = seed.find(p => p.id === 'tang-natri-mau-cap-tinh');
+assert.ok(pNa.medications.some(m => m.name.includes('5% dextrose in water (D5W)')), 'Hypernatremia D5W fixed');
+
+const pK = seed.find(p => p.id === 'tang-kali-mau-cap-cuu');
+assert.ok(pK.medications.some(m => m.name.includes('Calcium chloride 10%') && medText(m).includes('5–10 mL')), 'Hyperkalemia CaCl2 10% 5–10 mL fixed');
+
+const pIbs = seed.find(p => p.id === 'ibs-pain-bloating-general');
+assert.ok(pIbs.medications.some(m => m.name.includes('Hyoscyamine') && medText(m).includes('0.375 mg')), 'IBS Hyoscyamine 0.375 mg fixed');
+
+const pClust = seed.find(p => p.id === 'cluster-headache-symptomatic');
+assert.ok(pClust.medications.some(m => m.name.includes('Lidocaine') && medText(m).includes('1 mL')), 'Cluster headache Lidocaine 1 mL fixed');
+
+const pAscvd = seed.find(p => p.id === 'benh-tim-mach-xo-vua-nguy-co-rat-cao');
+assert.ok(pAscvd.medications.some(m => medText(m).includes('[1.4 mmol/L]')) || (pAscvd.notes || '').includes('[1.4 mmol/L]'), 'ASCVD 55 mg/dL [1.4 mmol/L] fixed');
+
+const pPerPar = seed.find(p => p.id === 'periodic-paralysis');
+assert.ok(pPerPar.stageOrder.includes('Liệt định kỳ hạ kali máu') && pPerPar.stageOrder.includes('Liệt định kỳ tăng kali máu'), 'periodic-paralysis split into hypo/hyperkalemic');
+
+const pMening = seed.find(p => p.id === 'viem-mang-nao-mu');
+assert.ok(pMening.medications.some(m => m.name.includes('Dexamethasone')), 'viem-mang-nao-mu includes Dexamethasone');
+
+const pDka = seed.find(p => p.id === 'dka-insulin-therapy');
+assert.ok(pDka.medications[0].name.includes('Dịch đẳng trương'), 'DKA has Isotonic fluids #1');
+
+const pAmyloid = seed.find(p => p.id === 'benh-co-tim-han-che-amyloidosis');
+assert.ok(!pAmyloid.medications.some(m => m.name.includes('Digoxin')), 'Digoxin removed from cardiac amyloidosis');
+
+// exclClasses checks
+const perAml = pI10.medications.find(m => m.name.includes('Perindopril/Amlodipin'));
+assert.ok(perAml && perAml.exclClasses.includes('raas') && perAml.exclClasses.includes('ccb'), 'Perindopril/Amlodipin has raas + ccb exclClasses');
+
+const pI48 = seed.find(p => p.id === 'I48');
+const apix = pI48.medications.find(m => m.name.includes('Apixaban'));
+const warf = pI48.medications.find(m => m.name.includes('Warfarin'));
+assert.ok(apix.exclClasses.includes('anticoag_oral') && warf.exclClasses.includes('anticoag_oral'), 'I48 Apixaban & Warfarin share anticoag_oral');
+
+const pStemi = seed.find(p => p.id === 'nhoi-mau-co-tim-cap-stemi-cap-cuu');
+const asp = pStemi.medications.find(m => m.name.includes('Aspirin'));
+const tica = pStemi.medications.find(m => m.name.includes('Ticagrelor'));
+assert.ok(!(asp.exclClasses || []).includes('p2y12') && (tica.exclClasses || []).includes('p2y12'), 'Aspirin does not exclude P2Y12');
+
+// VM render test for exclClasses coloring & non-overlapping initial selection
+['#I10', '#I48', '#migraine-acute-treatment'].forEach((hashId) => {
+  const m2 = {};
+  const id2 = id => id === 'toamau-seed-data' ? { textContent: JSON.stringify(seed) } : (m2[id] || (m2[id] = Object.assign({}, noopEl)));
+  vm.runInNewContext(uiCode, {
+    document: { getElementById: id2, createElement: () => Object.assign({}, noopEl), body: noopEl, documentElement: { cloneNode: () => ({ querySelector: () => noopEl, outerHTML: '' }) } },
+    window: { addEventListener: () => {}, print: () => {} },
+    localStorage: { getItem: () => null, setItem: () => {} },
+    location: { hash: hashId },
+    history: { replaceState: () => {} },
+    navigator: {},
+    addEventListener: () => {},
+    setTimeout, clearTimeout
+  });
+  const detailHtml = m2['detail-root'] ? m2['detail-root'].innerHTML : '';
+  assert.ok(detailHtml.includes('excl-c'), `${hashId} renders excl-c color class`);
+  const tpl = seed.find(p => '#' + p.id === hashId);
+  const checkedMatches = [...detailHtml.matchAll(/data-med-idx="(\d+)"[^>]*checked/g)];
+  assert.ok(checkedMatches.length > 0, `${hashId} has initial checked meds`);
+  const seenExcl = new Set();
+  for (const m of checkedMatches) {
+    const idx = Number(m[1]);
+    const ecs = (tpl.medications[idx] && tpl.medications[idx].exclClasses) || [];
+    for (const ec of ecs) {
+      assert.ok(!seenExcl.has(ec), `${hashId} initial selection must not double-select exclClass ${ec}`);
+      seenExcl.add(ec);
+    }
+  }
+});
+
+console.log(`✓ ToaMẫu hợp nhất v5.0: ${seed.length} phác đồ (${dermCount} Da liễu Lebwohl + ${noiCount} Nội khoa [39 BYT + ${cmdtCount} CMDT 2026]) hợp lệ, phân luồng ưu tiên & khóa chọn trùng nhóm sạch.`);
