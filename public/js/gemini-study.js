@@ -5,6 +5,10 @@
  */
 (function () {
   if (window.__bslamGeminiLoaded) return;
+  var pathname = location.pathname || '';
+  var isStudyApp = /^\/apps\/(tu-hoc\/|acls-trainer\.html)/.test(pathname);
+  var isStudyViewer = /^\/(tu-hoc|tu-hoc-noi-khoa|tu-hoc-tham-my-noi-khoa|acls-trainer)(\/|$)/.test(pathname);
+  if (!isStudyApp && !isStudyViewer) return;
   window.__bslamGeminiLoaded = true;
 
   // Trang xem sách (/tu-hoc/..., /tu-hoc-noi-khoa/..., ...) nhúng app sách qua iframe:
@@ -289,8 +293,7 @@
     return w;
   }
 
-  // App Tự học (/apps/...): gắn cạnh tiêu đề bài học. Trang blog: chỉ gắn ở trang bài viết / trang xem bài học.
-  var isStudyApp = location.pathname.indexOf('/apps/') === 0;
+  // App Tự học (/apps/tu-hoc/..., /apps/acls-trainer.html): gắn cạnh tiêu đề bài học. Trang xem sách: chỉ gắn khi có iframe Tự học.
 
   function visible(el) {
     return !!(el && (el.offsetWidth || el.offsetHeight || el.getClientRects().length));
@@ -299,10 +302,9 @@
   // Trả về [phần tử, cách gắn]. App Tự học: luôn đặt ở thanh trên cùng của sách (không đổi khi chuyển chương/tab).
   function findTarget() {
     if (!isStudyApp) {
-      // Trang bài viết, hoặc trang xem sách (đầu trang, cạnh tên sách). Trang danh sách mục Tự học: không hiện.
-      var h = bookFrame
-        ? document.querySelector('.wrapper-page h1')
-        : document.querySelector('#content-wrapper-box h1#default-header');
+      // Chỉ gắn ở trang xem sách Tự học có iframe (trang danh sách hoặc trang khác không hiện).
+      if (!bookFrame) return null;
+      var h = document.querySelector('.wrapper-page h1');
       return h ? [h, 'append'] : null;
     }
     var act = document.querySelector('header .top-actions, .topbar .top-actions');

@@ -1,4 +1,4 @@
-export type WorkspaceTab = 'studio' | 'reader' | 'glossary';
+export type WorkspaceTab = 'packd' | 'studio' | 'reader' | 'glossary';
 
 export type PageMode = 'sample3' | 'all' | 'custom';
 

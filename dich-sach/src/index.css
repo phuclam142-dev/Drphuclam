@@ -11,8 +11,12 @@
   --color-surface: #FFFFFF;
   --color-surface-dark: #161F1E;
   --color-teal-clinical: #0D5C5C;
+  --color-teal-clinical-dark: #0A4A4A;
   --color-teal-clinical-hover: #0A4A4A;
   --color-teal-bright: #2FA3A3;
+  --color-teal-tint: #EEF6F7;
+  --color-ink: #172121;
+  --color-ink-muted: #475569;
   --color-amber-warm: #B86B28;
   --color-amber-warm-hover: #9C581E;
 }

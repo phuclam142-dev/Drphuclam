@@ -116,7 +116,18 @@ function proxy(req, res) {
   }
 
   const headers = { ...req.headers, host: `127.0.0.1:${PORT}` };
-  delete headers.cookie; // app dịch sách không cần cookie đăng nhập của web chính
+  // Chỉ chuyển tiếp cookie medbook_owned_sessions cho Gói D, lọc bỏ hoàn toàn connect.sid / cookie của web chính
+  if (headers.cookie) {
+    const packdCookies = headers.cookie
+      .split(';')
+      .map(c => c.trim())
+      .filter(c => c.startsWith('medbook_owned_sessions='));
+    if (packdCookies.length > 0) {
+      headers.cookie = packdCookies.join('; ');
+    } else {
+      delete headers.cookie;
+    }
+  }
   headers['x-forwarded-prefix'] = MOUNT;
 
   const upstream = http.request(

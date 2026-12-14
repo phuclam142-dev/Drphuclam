@@ -23,6 +23,7 @@ import {
 } from './server/text/glossary.ts';
 import { jobManager } from './server/translate/jobManager.ts';
 import { translationEngine } from './server/translate/translateEngine.ts';
+import { createPackDRouter } from './server/packd/packDRoutes.ts';
 
 const PORT = Number(process.env.DICHSACH_PORT || process.env.PORT || 3000);
 const HOST = process.env.DICHSACH_HOST || '0.0.0.0';
@@ -104,6 +105,7 @@ function seedDefaultGlossary() {
 async function startServer() {
   seedDefaultGlossary();
   const app = express();
+  app.use('/api/web-google', createPackDRouter());
   app.use(express.json({ limit: '2mb' }));
 
   // =========================================================================

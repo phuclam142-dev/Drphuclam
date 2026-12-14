@@ -6,23 +6,26 @@ import {
   FileUp,
   Library,
   Moon,
+  Scissors,
   Sun,
 } from 'lucide-react';
 import { useCallback, useEffect, useState } from 'react';
 import { GlossarySystemView } from './components/GlossarySystemView';
+import { PackDWebApp } from './components/PackDWebApp';
 import type { PdfVariant } from './components/PdfCanvasViewer';
 import { ReaderLibraryView } from './components/ReaderLibraryView';
 import { TranslationStudio } from './components/TranslationStudio';
 import type { BookItem, WorkspaceTab } from './types';
 
 const TAB_META: Record<WorkspaceTab, { label: string; breadcrumb: string }> = {
-  studio: { label: 'Dịch sách', breadcrumb: 'Dịch Sách PDF / Studio dịch thuật' },
+  packd: { label: 'Google Dịch · Gói D', breadcrumb: 'Dịch Sách PDF / Google Dịch · Gói D (Cải tiến)' },
+  studio: { label: 'Dịch trực tiếp (Studio)', breadcrumb: 'Dịch Sách PDF / Studio dịch thuật' },
   reader: { label: 'Xem trước & Thư viện', breadcrumb: 'Dịch Sách PDF / Xem trước & Thư viện' },
   glossary: { label: 'Thuật ngữ & Hệ thống', breadcrumb: 'Dịch Sách PDF / Thuật ngữ & Hệ thống' },
 };
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState<WorkspaceTab>('studio');
+  const [activeTab, setActiveTab] = useState<WorkspaceTab>('packd');
   const [books, setBooks] = useState<BookItem[]>([]);
   const [selectedBookId, setSelectedBookId] = useState<string | null>(null);
   const [previewVariant, setPreviewVariant] = useState<PdfVariant>('vi');
@@ -98,8 +101,9 @@ export default function App() {
     }
   };
 
-  const navItems: Array<{ id: WorkspaceTab; label: string; icon: typeof FileUp; count?: number }> = [
-    { id: 'studio', label: 'Dịch sách (Studio)', icon: FileUp },
+  const navItems: Array<{ id: WorkspaceTab; label: string; icon: typeof FileUp; count?: number; badge?: string }> = [
+    { id: 'packd', label: 'Google Dịch · Gói D', icon: Scissors, badge: 'Mới' },
+    { id: 'studio', label: 'Dịch trực tiếp (Studio)', icon: FileUp },
     { id: 'reader', label: 'Xem trước & Thư viện', icon: Library, count: books.length },
     { id: 'glossary', label: 'Thuật ngữ & Hệ thống', icon: BookMarked },
   ];
@@ -121,7 +125,7 @@ export default function App() {
             </span>
           </div>
           <p className="mt-2 text-xs text-[#5C6B6B] dark:text-[#8EA09E] leading-relaxed">
-            Ấn bản Y khoa · Giữ nguyên bố cục 2 cột, hình vẽ & mục lục
+            Ấn bản Y khoa v2.0 · Cải tiến Gói D Google Dịch &amp; Studio 13.000+ thuật ngữ
           </p>
           <a
             href="../"
@@ -150,6 +154,15 @@ export default function App() {
                   <Icon className="w-4 h-4 shrink-0" />
                   <span>{item.label}</span>
                 </span>
+                {item.badge && (
+                  <span
+                    className={`rounded-full px-1.5 py-0.5 text-[10px] font-semibold ${
+                      active ? 'bg-white/20 text-white' : 'bg-[#0D5C5C]/15 text-[#0D5C5C] dark:text-[#5CD0D0]'
+                    }`}
+                  >
+                    {item.badge}
+                  </span>
+                )}
                 {typeof item.count === 'number' && item.count > 0 && (
                   <span
                     className={`text-xs font-mono tabular-nums ${
@@ -218,6 +231,8 @@ export default function App() {
             </p>
           </div>
           <WebLimitNotice />
+          {activeTab === 'packd' && <PackDWebApp />}
+
           {activeTab === 'studio' && (
             <TranslationStudio
               selectedBook={selectedBook}
