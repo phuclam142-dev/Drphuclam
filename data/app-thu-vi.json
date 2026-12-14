@@ -1,9 +1,9 @@
 [
   {
-    "ten": "Xử trí bệnh thường gặp – Nội tổng quát & Da liễu (theo ICD-10)",
-    "mo_ta": "Công cụ hỗ trợ bác sĩ phòng khám ngoại trú: 50 bệnh thường gặp (tim mạch, nội tiết, hô hấp, tiêu hóa, thận – tiết niệu, cơ xương khớp, thần kinh – tâm thần, da liễu). Chọn mã ICD → chẩn đoán & cận lâm sàng → thang điểm lâm sàng tương tác (CHA₂DS₂-VA, CURB-65, Centor, FIB-4/APRI) → phân độ → y lệnh mẫu chuẩn hóa → kiểm tra tương tác thuốc & trùng nhóm thời gian thực → in toa A5 chuẩn Thông tư 26/2025/TT-BYT (hỗ trợ cấp thuốc mạn tối đa 90 ngày). Tự tính kép eGFR (CKD-EPI 2021), CrCl (Cockcroft–Gault), BMI châu Á, liều theo cân nặng và cảnh báo theo thận, gan, tim mạch, thai kỳ, cho con bú, người cao tuổi và dị ứng. Nguồn: Bộ Y tế (QĐ 4416/2023, QĐ 1740/2026, QĐ 2131/2026, QĐ 2147/2026, QĐ 3848/2026) và guideline quốc tế (ESC 2024–2026, ADA 2026, GOLD/GINA 2026, AAD/EuroGuiDerm 2024–2025). Dữ liệu bệnh nhân chỉ nằm trên máy, không gửi đi.",
+    "ten": "ToaMẫu Lâm Sàng — Da liễu (Lebwohl 6th Ed) & Nội tổng quát (298 phác đồ)",
+    "mo_ta": "Ứng dụng toa thuốc mẫu hợp nhất dành cho bác sĩ ngoại trú: 298 phác đồ điều trị chuẩn hóa (259 phác đồ Da liễu từ Lebwohl's Treatment of Skin Disease 6th Ed + 39 phác đồ Nội tổng quát theo Bộ Y tế 2023–2026 & guideline ESC, ADA, GOLD, GINA, ACR, ACG, IDSA, KDIGO). Giữ nguyên cấu trúc đơn thuốc phân bậc 1st-line / 2nd-line / 3rd-line, mức bằng chứng A–E, xét nghiệm Specific Investigations, cảnh báo – chống chỉ định, tích chọn thuốc linh hoạt, sao chép/in toa, thêm/sửa toa cá nhân, nhập/xuất JSON và lưu bản HTML chạy 100% offline.",
     "nen_tang": "Trình duyệt (máy tính, điện thoại)",
-    "phien_ban": "2.0",
+    "phien_ban": "3.0",
     "anh": "/images/apps/xu-tri-noi-tong-quat.webp",
     "link_mo": "/apps/xu-tri-noi-tong-quat/index.html",
     "link_drive": ""
@@ -15,6 +15,24 @@
     "phien_ban": "1.0",
     "anh": "/images/apps/dermaspec.webp",
     "link_mo": "/apps/dermaspec/index.html",
+    "link_drive": ""
+  },
+  {
+    "ten": "Đánh giá toa thuốc & Tra tương tác thuốc",
+    "mo_ta": "Công cụ hỗ trợ nhân viên y tế đọc ảnh toa thuốc bằng AI (Gemini), kiểm tra liều dùng – chống chỉ định theo tuổi, cân nặng, thai kỳ, chức năng gan/thận và tra cứu tương tác thuốc từ nhãn thuốc FDA (openFDA), bộ quy tắc lâm sàng (ưu tiên da liễu) và DDInter 2.0. Hỗ trợ nhập thuốc thủ công và tra chéo nhanh sang Medscape, Drugs.com, DDInter 2.0. Kết quả chỉ mang tính tham khảo, không thay thế quyết định lâm sàng.",
+    "nen_tang": "Trình duyệt (máy tính, điện thoại)",
+    "phien_ban": "1.0",
+    "anh": "",
+    "link_mo": "/toa-thuoc/",
+    "link_drive": ""
+  },
+  {
+    "ten": "Dịch sách PDF Y khoa — Giữ nguyên bố cục & Song ngữ",
+    "mo_ta": "Ứng dụng dịch sách PDF tiếng Anh y khoa sang tiếng Việt bằng AI, giữ nguyên hình ảnh, bảng biểu, bố cục 2 cột, mục lục và hỗ trợ xuất bản song ngữ. Chạy trực tiếp trên trình duyệt, phù hợp đọc và học tài liệu chuyên ngành.",
+    "nen_tang": "Trình duyệt (máy tính, điện thoại)",
+    "phien_ban": "1.0",
+    "anh": "",
+    "link_mo": "/dich-sach/",
     "link_drive": ""
   }
 ]
