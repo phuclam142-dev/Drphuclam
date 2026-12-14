@@ -489,7 +489,7 @@ async function runMergeInBackground(
 
     const stats = py.available
       ? await mergeWebTranslatedPdfs(partPaths, outPdfPath, outDocxPath, baseName, st.sourcePdfPath, progressCb)
-      : await mergePdfsWithNodePdfLib(partPaths, outPdfPath, baseName, progressCb);
+      : await mergePdfsWithNodePdfLib(partPaths, outPdfPath, baseName, st.sourcePdfPath, progressCb);
 
     const hasDocx = Boolean(exportDocx && outDocxPath && fs.existsSync(outDocxPath));
     st.mode = 'done';
@@ -547,19 +547,19 @@ async function runLocalFullAutoPipeline(
   st.exportDocx = exportDocx;
   st.error = undefined;
   st.mergeResult = undefined;
-  st.mergeProgress = { page: 0, total: 100, stage: 'Bước 1/3 · Đang cắt nhỏ sách PDF (< 6 MB)...' };
+  st.mergeProgress = { page: 0, total: 100, stage: 'Bước 1/3 · Đang cắt nhỏ sách PDF (bỏ ảnh, ≤ 4.5 MB)...' };
   appendLog(st, `Bắt đầu quy trình tự động 100% cho "${st.sourceFileName}"...`);
   persistSession(st);
 
   try {
     const py = await getPyMuPdfStatus();
     const splitRes = py.available
-      ? await splitPdfForWebGoogle(st.sourcePdfPath, st.partsDir, 6, 180)
-      : await splitPdfWithNodePdfLib(st.sourcePdfPath, st.partsDir, 6, 180);
+      ? await splitPdfForWebGoogle(st.sourcePdfPath, st.partsDir, 4.5, 150)
+      : await splitPdfWithNodePdfLib(st.sourcePdfPath, st.partsDir, 4.5, 150);
 
     st.totalPages = splitRes.totalPages;
     st.parts = splitRes.parts;
-    appendLog(st, `✂ Đã tự cắt ${splitRes.totalPages} trang thành ${splitRes.parts.length} phần < 6 MB.`);
+    appendLog(st, `✂ Đã tự cắt ${splitRes.totalPages} trang thành ${splitRes.parts.length} phần ≤ 4.5 MB (không chứa ảnh).`);
     persistSession(st);
 
     const partPaths = splitRes.parts.map((p) => path.join(st.partsDir, p.fileName));
@@ -598,7 +598,10 @@ async function runLocalFullAutoPipeline(
           const pct = 80 + Math.round((p / Math.max(1, t)) * 19);
           st.mergeProgress = { page: pct, total: 100, stage: `Bước 3/3 · ${s || 'Đang dựng PDF'}` };
         })
-      : await mergePdfsWithNodePdfLib(translatedPaths, outPdfPath, baseName);
+      : await mergePdfsWithNodePdfLib(translatedPaths, outPdfPath, baseName, st.sourcePdfPath, (p, t, s) => {
+          const pct = 80 + Math.round((p / Math.max(1, t)) * 19);
+          st.mergeProgress = { page: pct, total: 100, stage: `Bước 3/3 · ${s || 'Đang dựng PDF'}` };
+        });
 
     const hasDocx = Boolean(outDocxPath && fs.existsSync(outDocxPath));
     st.mode = 'done';
@@ -850,8 +853,8 @@ async function startServer() {
         fs.unlinkSync(tempUploadPath);
       }
 
-      const maxMb = Math.min(9, Math.max(2, Number(req.body?.maxMb) || 6));
-      const maxPages = Math.min(250, Math.max(10, Number(req.body?.maxPages) || 180));
+      const maxMb = Math.min(9, Math.max(2, Number(req.body?.maxMb) || 4.5));
+      const maxPages = Math.min(250, Math.max(10, Number(req.body?.maxPages) || 150));
       const py = await getPyMuPdfStatus();
       const splitRes = py.available
         ? await splitPdfForWebGoogle(sourcePath, partsDir, maxMb, maxPages)

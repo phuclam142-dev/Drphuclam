@@ -18,6 +18,7 @@ export interface WebGoogleSplitPart {
   endPage: number;
   pageCount: number;
   sizeBytes: number;
+  hasText?: boolean;
 }
 
 export interface PyMuPdfSplitForWebResult {
@@ -58,11 +59,35 @@ function getPythonCandidates(): string[] {
   const dockerVenv = '/opt/venv/bin/python';
   const localVenvWin = path.resolve(process.cwd(), '.venv', 'Scripts', 'python.exe');
   const parentVenvWin = path.resolve(process.cwd(), '..', '.venv', 'Scripts', 'python.exe');
+  const publicVenvWin = 'C:\\Users\\Public\\project_dich_sach\\.venv\\Scripts\\python.exe';
+  const dVenvWin = 'D:\\project dịch sách\\.venv\\Scripts\\python.exe';
   const localVenvPosix = path.resolve(process.cwd(), '.venv', 'bin', 'python');
   const parentVenvPosix = path.resolve(process.cwd(), '..', '.venv', 'bin', 'python');
 
-  for (const p of [dockerVenv, localVenvWin, parentVenvWin, localVenvPosix, parentVenvPosix]) {
+  for (const p of [
+    dockerVenv,
+    localVenvWin,
+    parentVenvWin,
+    publicVenvWin,
+    dVenvWin,
+    localVenvPosix,
+    parentVenvPosix,
+  ]) {
     if (fs.existsSync(p)) candidates.push(p);
+  }
+  const localAppData = process.env.LOCALAPPDATA;
+  if (localAppData) {
+    const pyDir = path.join(localAppData, 'Programs', 'Python');
+    try {
+      if (fs.existsSync(pyDir)) {
+        for (const ent of fs.readdirSync(pyDir)) {
+          const exe = path.join(pyDir, ent, 'python.exe');
+          if (fs.existsSync(exe)) candidates.push(exe);
+        }
+      }
+    } catch {
+      // ignore
+    }
   }
   candidates.push('python3', 'python');
   return Array.from(new Set(candidates));
@@ -219,8 +244,8 @@ function runWorkerCommand<T>(
 export async function splitPdfForWebGoogle(
   pdfPath: string,
   outDir: string,
-  maxMb = 6,
-  maxPages = 180
+  maxMb = 4.5,
+  maxPages = 150
 ): Promise<PyMuPdfSplitForWebResult> {
   const status = await getPyMuPdfStatus();
   if (!status.available) {

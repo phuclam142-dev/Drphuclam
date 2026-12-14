@@ -1,7 +1,14 @@
+import fontkit from '@pdf-lib/fontkit';
 import JSZip from 'jszip';
 import { PDFDocument } from 'pdf-lib';
 import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs';
 import workerUrl from 'pdfjs-dist/legacy/build/pdf.worker.min.mjs?url';
+import {
+  drawTranslatedBlockOnPage,
+  extractPageTextBlocksFromItems,
+  stripImagesInPdfDoc,
+  type FontBundle,
+} from './pdfLayoutHelper';
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = workerUrl;
 
@@ -63,13 +70,14 @@ async function buildSubPdf(srcDoc: PDFDocument, startIdx: number, endIdx: number
   for (let i = startIdx; i <= endIdx; i++) indices.push(i);
   const copied = await sub.copyPages(srcDoc, indices);
   for (const p of copied) sub.addPage(p);
-  return sub.save();
+  stripImagesInPdfDoc(sub);
+  return sub.save({ useObjectStreams: true });
 }
 
 export async function splitPdfInBrowser(
   file: File,
-  maxMb = 6,
-  maxPages = 180
+  maxMb = 4.5,
+  maxPages = 150
 ): Promise<BrowserSplitResult> {
   const t0 = performance.now();
   const maxBytes = Math.floor(maxMb * 1024 * 1024);
@@ -81,21 +89,19 @@ export async function splitPdfInBrowser(
   }
 
   const baseName = sanitizeBaseName(file.name);
-  const avgBytesPerPage = Math.max(1024, srcBytes.byteLength / totalPages);
   const parts: BrowserSplitPart[] = [];
 
   let cursor = 0;
   let partIdx = 1;
 
   while (cursor < totalPages) {
-    const estBySize = Math.max(1, Math.floor((maxBytes * 0.88) / avgBytesPerPage));
-    const count = Math.min(totalPages - cursor, maxPages, estBySize);
+    const count = Math.min(totalPages - cursor, maxPages);
     let endIdx = cursor + count - 1;
     let outBytes = await buildSubPdf(srcDoc, cursor, endIdx);
 
     while (outBytes.byteLength > maxBytes && endIdx > cursor) {
       const ratio = maxBytes / outBytes.byteLength;
-      const nextCount = Math.max(1, Math.floor((endIdx - cursor + 1) * ratio * 0.9));
+      const nextCount = Math.max(1, Math.floor((endIdx - cursor + 1) * ratio * 0.85));
       endIdx = Math.min(endIdx - 1, cursor + nextCount - 1);
       outBytes = await buildSubPdf(srcDoc, cursor, endIdx);
     }
@@ -332,18 +338,172 @@ export async function buildDocxBlob(title: string, pagesText: string[][]): Promi
   });
 }
 
+const browserFontCache = new Map<string, Promise<Uint8Array>>();
+function fetchFontBytesBrowser(fileName: string): Promise<Uint8Array> {
+  if (!browserFontCache.has(fileName)) {
+    browserFontCache.set(
+      fileName,
+      fetch(`fonts/${fileName}`).then(async (r) => {
+        if (!r.ok) throw new Error(`Không tải được font ${fileName}`);
+        return new Uint8Array(await r.arrayBuffer());
+      })
+    );
+  }
+  return browserFontCache.get(fileName)!;
+}
+
+async function embedBrowserFonts(doc: PDFDocument): Promise<FontBundle> {
+  doc.registerFontkit(fontkit);
+  const [sr, sb, si, sbi, ar, ab, ai, abi] = await Promise.all([
+    fetchFontBytesBrowser('NotoSerif-Regular.ttf'),
+    fetchFontBytesBrowser('NotoSerif-Bold.ttf'),
+    fetchFontBytesBrowser('NotoSerif-Italic.ttf'),
+    fetchFontBytesBrowser('NotoSerif-BoldItalic.ttf'),
+    fetchFontBytesBrowser('NotoSans-Regular.ttf'),
+    fetchFontBytesBrowser('NotoSans-Bold.ttf'),
+    fetchFontBytesBrowser('NotoSans-Italic.ttf'),
+    fetchFontBytesBrowser('NotoSans-BoldItalic.ttf'),
+  ]);
+  return {
+    serifReg: await doc.embedFont(sr, { subset: false }),
+    serifBold: await doc.embedFont(sb, { subset: false }),
+    serifItalic: await doc.embedFont(si, { subset: false }),
+    serifBoldItalic: await doc.embedFont(sbi, { subset: false }),
+    sansReg: await doc.embedFont(ar, { subset: false }),
+    sansBold: await doc.embedFont(ab, { subset: false }),
+    sansItalic: await doc.embedFont(ai, { subset: false }),
+    sansBoldItalic: await doc.embedFont(abi, { subset: false }),
+  };
+}
+
 export async function mergeTranslatedInBrowser(
   files: File[],
   opts: {
     baseName: string;
     exportDocx: boolean;
+    sourceFile?: File | null;
     onProgress?: (page: number, total: number, stage: string) => void;
   }
 ): Promise<BrowserMergeResult> {
   const t0 = performance.now();
   const sorted = sortPartFilesSmart(files);
-  const mergedDoc = await PDFDocument.create();
   const cleanTitle = sanitizeBaseName(opts.baseName);
+
+  // Nếu có sách gốc: giữ 100% ảnh gốc & ghép chữ dịch bằng 8 font NotoSerif/NotoSans
+  if (opts.sourceFile) {
+    const trPagesAll: Array<{ width: number; height: number; lines: Array<{ x0: number; y0: number; x1: number; y1: number; text: string }> }> = [];
+    for (let i = 0; i < sorted.length; i++) {
+      opts.onProgress?.(i + 1, sorted.length, `Đang đọc bản dịch phần ${i + 1}/${sorted.length}...`);
+      const pBytes = new Uint8Array(await sorted[i].arrayBuffer());
+      const task = pdfjsLib.getDocument({ data: pBytes.slice() });
+      const pDoc = await task.promise;
+      try {
+        for (let p = 1; p <= pDoc.numPages; p++) {
+          const pg = await pDoc.getPage(p);
+          const vp = pg.getViewport({ scale: 1 });
+          const tc = await pg.getTextContent();
+          const blocks = extractPageTextBlocksFromItems(
+            tc.items as Array<{ str?: string; transform?: number[]; width?: number; height?: number; fontName?: string }>,
+            (tc.styles || {}) as Record<string, { fontFamily?: string }>,
+            vp.width
+          ).filter((b) => !isGoogleWatermarkLine(b.text));
+          trPagesAll.push({
+            width: vp.width,
+            height: vp.height,
+            lines: blocks.map((b) => ({ x0: b.x0, y0: b.y0, x1: b.x1, y1: b.y1, text: b.text })),
+          });
+        }
+      } finally {
+        await task.destroy();
+      }
+    }
+
+    const srcBytes = new Uint8Array(await opts.sourceFile.arrayBuffer());
+    const srcTask = pdfjsLib.getDocument({ data: srcBytes.slice() });
+    const srcPdfJs = await srcTask.promise;
+
+    if (srcPdfJs.numPages === trPagesAll.length && srcPdfJs.numPages > 0) {
+      const outDoc = await PDFDocument.load(srcBytes, { ignoreEncryption: true });
+      outDoc.setTitle(`${cleanTitle} (VN)`);
+      const bundle = await embedBrowserFonts(outDoc);
+      const pdfPages = outDoc.getPages();
+      let restyled = 0;
+
+      try {
+        for (let pno = 1; pno <= srcPdfJs.numPages; pno++) {
+          opts.onProgress?.(pno, srcPdfJs.numPages, `Đang dựng trang ${pno}/${srcPdfJs.numPages} (giữ ảnh gốc + font sách)...`);
+          const sp = await srcPdfJs.getPage(pno);
+          const vp = sp.getViewport({ scale: 1 });
+          const tc = await sp.getTextContent();
+          const srcBlocks = extractPageTextBlocksFromItems(
+            tc.items as Array<{ str?: string; transform?: number[]; width?: number; height?: number; fontName?: string }>,
+            (tc.styles || {}) as Record<string, { fontFamily?: string }>,
+            vp.width
+          );
+          const trPage = trPagesAll[pno - 1];
+          const sx = vp.width / Math.max(1, trPage.width);
+          const sy = vp.height / Math.max(1, trPage.height);
+
+          if (srcBlocks.length > 0 && trPage.lines.length > 0) {
+            const page = pdfPages[pno - 1];
+            const assigned: string[][] = srcBlocks.map(() => []);
+            for (const tl of trPage.lines) {
+              const cx = ((tl.x0 + tl.x1) / 2) * sx;
+              const cy = ((tl.y0 + tl.y1) / 2) * sy;
+              let bestIdx = -1;
+              let bestDist = Infinity;
+              for (let bi = 0; bi < srcBlocks.length; bi++) {
+                const sb = srcBlocks[bi];
+                const inside = cx >= sb.x0 - 10 && cx <= sb.x1 + 10 && cy >= sb.y0 - 10 && cy <= sb.y1 + 10;
+                const dist = Math.hypot(cx - (sb.x0 + sb.x1) / 2, cy - (sb.y0 + sb.y1) / 2);
+                if (inside && dist < bestDist) {
+                  bestDist = dist;
+                  bestIdx = bi;
+                }
+              }
+              if (bestIdx >= 0) assigned[bestIdx].push(tl.text);
+            }
+            for (let bi = 0; bi < srcBlocks.length; bi++) {
+              const trText = assigned[bi].join(' ').trim();
+              if (trText) drawTranslatedBlockOnPage(page, srcBlocks[bi], trText, bundle);
+            }
+            restyled += 1;
+          }
+        }
+      } finally {
+        await srcTask.destroy();
+      }
+
+      const mergedBytes = new Uint8Array(await outDoc.save({ useObjectStreams: true }));
+      const pdfBlobUrl = URL.createObjectURL(new Blob([mergedBytes], { type: 'application/pdf' }));
+      const pdfDownloadName = `${cleanTitle}_VN.pdf`;
+
+      let watermarksRemoved = restyled;
+      let docxBlobUrl: string | undefined;
+      let docxDownloadName: string | undefined;
+      if (opts.exportDocx) {
+        const extracted = await extractCleanPageParagraphs(mergedBytes, opts.onProgress);
+        watermarksRemoved = Math.max(restyled, extracted.watermarksRemoved);
+        const docxBlob = await buildDocxBlob(cleanTitle, extracted.pagesText);
+        docxBlobUrl = URL.createObjectURL(docxBlob);
+        docxDownloadName = `${cleanTitle}_VN.docx`;
+      }
+
+      return {
+        totalPages: srcPdfJs.numPages,
+        watermarksRemoved,
+        pdfBlobUrl,
+        pdfDownloadName,
+        docxBlobUrl,
+        docxDownloadName,
+        ms: Math.round(performance.now() - t0),
+      };
+    } else {
+      await srcTask.destroy();
+    }
+  }
+
+  const mergedDoc = await PDFDocument.create();
   mergedDoc.setTitle(`${cleanTitle} (VN)`);
 
   for (let i = 0; i < sorted.length; i++) {

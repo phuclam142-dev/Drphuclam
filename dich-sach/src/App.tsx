@@ -95,8 +95,8 @@ export default function App() {
                 <BookOpen className="h-3.5 w-3.5 text-[#61bb95]" />
                 <span>Dịch sách PDF qua Google Dịch · Giữ nguyên bố cục, hình ảnh &amp; chống chồng chữ</span>
               </span>
-              <span className="hidden md:inline text-white/75">
-                Tự xóa file tạm sau {config.sessionTtlMinutes} phút
+              <span className="inline-flex items-center gap-1 rounded-full bg-[#61bb95]/25 px-2.5 py-0.5 text-[11px] font-semibold text-[#b8f3da]">
+                Bs.Phúc Lâm chúc bạn vui vẻ.
               </span>
             </div>
           </div>
@@ -123,7 +123,8 @@ export default function App() {
             >
               BS. Ngô Văn Phúc Lâm
             </a>{' '}
-            · Chuyên khoa Nội khoa · Da liễu · Thẩm mỹ nội khoa
+            · Chuyên khoa Nội khoa · Da liễu · Thẩm mỹ nội khoa ·{' '}
+            <span className="font-semibold text-[#1c5e66]">Bs.Phúc Lâm chúc bạn vui vẻ.</span>
           </div>
         </footer>
       )}

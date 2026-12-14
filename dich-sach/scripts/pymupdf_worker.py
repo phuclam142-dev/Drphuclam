@@ -924,8 +924,27 @@ def resolve_font_objects() -> dict[tuple[str, bool, bool], fitz.Font]:
 
     font_map: dict[tuple[str, bool, bool], fitz.Font] = {}
 
-    # 1. Windows Segoe UI + Times New Roman
-    if (win_fonts / "segoeui.ttf").exists() and (win_fonts / "times.ttf").exists():
+    # 1. Bundled NotoSans / NotoSerif (primary book typography for Vietnamese diacritics)
+    for d in candidates_dirs[1:]:
+        if (d / "NotoSans-Regular.ttf").exists():
+            font_map = pick_from_dir(
+                d,
+                {
+                    ("sans", False, False): "NotoSans-Regular.ttf",
+                    ("sans", True, False): "NotoSans-Bold.ttf",
+                    ("sans", False, True): "NotoSans-Italic.ttf",
+                    ("sans", True, True): "NotoSans-BoldItalic.ttf",
+                    ("serif", False, False): "NotoSerif-Regular.ttf",
+                    ("serif", True, False): "NotoSerif-Bold.ttf",
+                    ("serif", False, True): "NotoSerif-Italic.ttf",
+                    ("serif", True, True): "NotoSerif-BoldItalic.ttf",
+                },
+            )
+            if font_map:
+                break
+
+    # 2. Windows Segoe UI + Times New Roman (fallback if bundled fonts missing)
+    if ("sans", False, False) not in font_map and (win_fonts / "segoeui.ttf").exists() and (win_fonts / "times.ttf").exists():
         font_map = pick_from_dir(
             win_fonts,
             {
@@ -939,26 +958,6 @@ def resolve_font_objects() -> dict[tuple[str, bool, bool], fitz.Font]:
                 ("serif", True, True): "timesbi.ttf",
             },
         )
-
-    # 2. Bundled NotoSans / NotoSerif
-    if ("sans", False, False) not in font_map:
-        for d in candidates_dirs[1:]:
-            if (d / "NotoSans-Regular.ttf").exists():
-                font_map = pick_from_dir(
-                    d,
-                    {
-                        ("sans", False, False): "NotoSans-Regular.ttf",
-                        ("sans", True, False): "NotoSans-Bold.ttf",
-                        ("sans", False, True): "NotoSans-Italic.ttf",
-                        ("sans", True, True): "NotoSans-BoldItalic.ttf",
-                        ("serif", False, False): "NotoSerif-Regular.ttf",
-                        ("serif", True, False): "NotoSerif-Bold.ttf",
-                        ("serif", False, True): "NotoSerif-Italic.ttf",
-                        ("serif", True, True): "NotoSerif-BoldItalic.ttf",
-                    },
-                )
-                if font_map:
-                    break
 
     # 3. Fallback DejaVuSans in public/fonts
     if ("sans", False, False) not in font_map:
@@ -1292,7 +1291,7 @@ def _fit_text_in_rect(
     if fits_ok:
         return est_fs, default_lh, True, pred_y1
 
-    tight_lh = 1.08 if default_lh is not None else 1.04
+    tight_lh = 1.14 if default_lh is not None else 1.10
     est_fs2, fits_ok2, pred_y12 = _estimate_fit_fontsize_fast(
         safe_r,
         tr_text,
@@ -1560,7 +1559,7 @@ def _render_pdf_from_layout(
                             min(orig_fsize, best_fsize),
                             orig_len,
                             align_code,
-                            1.02,
+                            1.08,
                             min_fs=2.2,
                             word_cache=wc,
                         )
@@ -2128,13 +2127,37 @@ def cmd_export_docx(
     )
 
 
-def cmd_split_for_web(pdf_path: Path, out_dir: Path, max_mb: float = 6.0, max_pages: int = 180) -> None:
+def _strip_all_images_in_doc(doc: fitz.Document) -> int:
+    """Replaces all embedded /Image XObjects with a 1x1 white DeviceGray pixel to strip images while preserving text & coordinates."""
+    stripped = 0
+    for xref in range(1, doc.xref_length()):
+        try:
+            st = doc.xref_get_key(xref, "Subtype")
+            if st and st[1] == "/Image":
+                doc.xref_set_key(xref, "Width", "1")
+                doc.xref_set_key(xref, "Height", "1")
+                doc.xref_set_key(xref, "ColorSpace", "/DeviceGray")
+                doc.xref_set_key(xref, "BitsPerComponent", "8")
+                doc.xref_set_key(xref, "Filter", "null")
+                doc.xref_set_key(xref, "DecodeParms", "null")
+                doc.xref_set_key(xref, "SMask", "null")
+                doc.xref_set_key(xref, "Mask", "null")
+                doc.update_stream(xref, b"\xff")
+                stripped += 1
+        except Exception:
+            pass
+    return stripped
+
+
+def cmd_split_for_web(pdf_path: Path, out_dir: Path, max_mb: float = 4.5, max_pages: int = 150) -> None:
     t0 = time.time()
     doc = fitz.open(str(pdf_path))
     total_pages = len(doc)
     out_dir.mkdir(parents=True, exist_ok=True)
     max_bytes = max(512 * 1024, int(max_mb * 1024 * 1024))
     max_pg = max(1, int(max_pages))
+
+    _strip_all_images_in_doc(doc)
 
     parts: list[dict[str, Any]] = []
     start = 0
@@ -2146,13 +2169,18 @@ def cmd_split_for_web(pdf_path: Path, out_dir: Path, max_mb: float = 6.0, max_pa
         while True:
             sub = fitz.open()
             sub.insert_pdf(doc, from_page=start, to_page=end)
-            raw_bytes = sub.tobytes(garbage=2, deflate=True)
+            raw_bytes = sub.tobytes(garbage=4, deflate=True)
             sub.close()
             if len(raw_bytes) <= max_bytes or end <= start:
                 break
             span = end - start + 1
             next_span = max(1, span // 2)
             end = start + next_span - 1
+
+        latin_chars = 0
+        for pno in range(start, end + 1):
+            txt = doc[pno].get_text("text")
+            latin_chars += sum(1 for ch in txt if ("A" <= ch <= "Z") or ("a" <= ch <= "z"))
 
         fname = f"part_{part_idx:02d}_p{start + 1:03d}-{end + 1:03d}.pdf"
         part_path = out_dir / fname
@@ -2165,6 +2193,7 @@ def cmd_split_for_web(pdf_path: Path, out_dir: Path, max_mb: float = 6.0, max_pa
                 "endPage": end + 1,
                 "pageCount": end - start + 1,
                 "sizeBytes": len(raw_bytes),
+                "hasText": latin_chars >= 10,
             }
         )
         start = end + 1
@@ -2377,14 +2406,10 @@ def cmd_merge_web_translated(
                 trans_blocks = [b for b in pblocks if b.get("translate")]
                 tr_page = merged[pno - 1]
                 if trans_blocks:
-                    mapped_p, ratio = _map_google_page_to_source_blocks(tr_page, src_rects[pno - 1], pblocks)
-                    if ratio >= 0.55:
+                    mapped_p, _ratio = _map_google_page_to_source_blocks(tr_page, src_rects[pno - 1], pblocks)
+                    if mapped_p:
                         translations_map.update(mapped_p)
                         restyled_pages += 1
-                    else:
-                        fallback_pages.add(pno)
-                else:
-                    fallback_pages.add(pno)
                 if pno % 25 == 0 or pno == total_pages:
                     print(f"PROGRESS {pno}/{total_pages}", flush=True)
 
@@ -2394,8 +2419,8 @@ def cmd_merge_web_translated(
                 layout,
                 translations_map,
                 out_pdf_path,
-                fallback_tr_doc=merged,
-                fallback_pages=fallback_pages,
+                fallback_tr_doc=None,
+                fallback_pages=set(),
                 emit_progress=True,
             )
 
@@ -2613,8 +2638,8 @@ def main() -> None:
     p_split = sub.add_parser("split_for_web")
     p_split.add_argument("--pdf", required=True)
     p_split.add_argument("--out-dir", required=True)
-    p_split.add_argument("--max-mb", type=float, default=6.0)
-    p_split.add_argument("--max-pages", type=int, default=180)
+    p_split.add_argument("--max-mb", type=float, default=4.5)
+    p_split.add_argument("--max-pages", type=int, default=150)
 
     p_merge = sub.add_parser("merge_web_translated")
     p_merge.add_argument("--parts-json", required=True)

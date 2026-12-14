@@ -2,6 +2,34 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { chromium, type Browser, type Page } from 'playwright-core';
 
+async function pdfHasTranslatableText(filePath: string): Promise<boolean> {
+  try {
+    const pdfjsLib = await import('pdfjs-dist/legacy/build/pdf.mjs');
+    const bytes = new Uint8Array(fs.readFileSync(filePath));
+    const loadingTask = pdfjsLib.getDocument({ data: bytes, disableWorker: true } as Parameters<
+      typeof pdfjsLib.getDocument
+    >[0]);
+    const doc = await loadingTask.promise;
+    try {
+      let latinCount = 0;
+      for (let p = 1; p <= doc.numPages; p++) {
+        const page = await doc.getPage(p);
+        const tc = await page.getTextContent();
+        for (const it of tc.items as Array<{ str?: string }>) {
+          const m = (it.str || '').match(/[A-Za-z]/g);
+          if (m) latinCount += m.length;
+          if (latinCount >= 10) return true;
+        }
+      }
+      return false;
+    } finally {
+      await loadingTask.destroy();
+    }
+  } catch {
+    return true;
+  }
+}
+
 function isPdfFile(filePath: string): boolean {
   try {
     const fd = fs.openSync(filePath, 'r');
@@ -69,16 +97,38 @@ export async function autoTranslatePartsViaGoogleDocs(
   onProgress: (partIdx: number, totalParts: number, msg: string) => void
 ): Promise<string[]> {
   fs.mkdirSync(outTranslatedDir, { recursive: true });
-  const browser = await launchLocalBrowser();
   const translatedPaths: string[] = [];
 
+  const needsTranslate: boolean[] = [];
+  for (const p of partPaths) {
+    needsTranslate.push(await pdfHasTranslatableText(p));
+  }
+
+  let browser: Browser | null = null;
   try {
-    const context = await browser.newContext({ acceptDownloads: true });
-    const page = await context.newPage();
+    let page: Page | null = null;
+    if (needsTranslate.some(Boolean)) {
+      browser = await launchLocalBrowser();
+      const context = await browser.newContext({ acceptDownloads: true });
+      page = await context.newPage();
+    }
 
     for (let i = 0; i < partPaths.length; i++) {
       const partPath = partPaths[i];
       const idxLabel = `${i + 1}/${partPaths.length}`;
+      const destPath = path.join(outTranslatedDir, `tr_${String(i + 1).padStart(3, '0')}.pdf`);
+
+      if (!needsTranslate[i] || !page) {
+        onProgress(
+          i + 1,
+          partPaths.length,
+          `Phần ${idxLabel} không có chữ tiếng Anh (chỉ có ảnh/trang trống), bỏ qua Google Dịch...`
+        );
+        fs.copyFileSync(partPath, destPath);
+        translatedPaths.push(destPath);
+        continue;
+      }
+
       onProgress(i + 1, partPaths.length, `Đang mở Google Dịch Tài liệu cho phần ${idxLabel}...`);
 
       await page.goto('https://translate.google.com/?sl=en&tl=vi&op=docs', {
@@ -119,7 +169,6 @@ export async function autoTranslatePartsViaGoogleDocs(
         downloadBtn.click(),
       ]);
 
-      const destPath = path.join(outTranslatedDir, `tr_${String(i + 1).padStart(3, '0')}.pdf`);
       await download.saveAs(destPath);
 
       if (!isPdfFile(destPath)) {
@@ -131,6 +180,6 @@ export async function autoTranslatePartsViaGoogleDocs(
 
     return translatedPaths;
   } finally {
-    await browser.close().catch(() => {});
+    if (browser) await browser.close().catch(() => {});
   }
 }

@@ -152,6 +152,7 @@ export function PackDWebApp({
 
   const [session, setSession] = useState<SessionView | null>(null);
   const [browserParts, setBrowserParts] = useState<BrowserSplitPart[]>([]);
+  const [manualSourceFile, setManualSourceFile] = useState<File | null>(null);
   const [sessionToken, setSessionToken] = useState<string>('');
   const [downloadedParts, setDownloadedParts] = useState<number[]>([]);
   const [translatedFiles, setTranslatedFiles] = useState<File[]>([]);
@@ -358,6 +359,7 @@ export function PackDWebApp({
       return;
     }
     setBusySplit(true);
+    setManualSourceFile(file);
     revokeAllBlobUrls();
     setBrowserParts([]);
     autoTriggeredDownloadSidRef.current = null;
@@ -365,8 +367,8 @@ export function PackDWebApp({
       if (pymupdfAvailable) {
         const fd = new FormData();
         fd.append('file', file);
-        fd.append('maxMb', '6');
-        fd.append('maxPages', '180');
+        fd.append('maxMb', '4.5');
+        fd.append('maxPages', '150');
         const resp = await fetch('api/web-google/split', { method: 'POST', body: fd });
         const json = await resp.json().catch(() => ({}));
         if (!resp.ok || !json?.state) {
@@ -375,7 +377,7 @@ export function PackDWebApp({
         setSession({ ...(json.state as SessionView), engine: 'server' });
         setSessionToken(typeof json.sessionToken === 'string' ? json.sessionToken : '');
       } else {
-        const res = await splitPdfInBrowser(file, 6, 180);
+        const res = await splitPdfInBrowser(file, 4.5, 150);
         for (const p of res.parts) trackBlobUrl(p.blobUrl);
         setBrowserParts(res.parts);
         setSession({
@@ -467,6 +469,7 @@ export function PackDWebApp({
         const res = await mergeTranslatedInBrowser(ordered, {
           baseName: session.sourceFileName,
           exportDocx,
+          sourceFile: manualSourceFile,
           onProgress: (page, total, stage) => {
             setSession((prev) =>
               prev ? { ...prev, mergeProgress: { page, total, stage } } : prev
@@ -554,10 +557,15 @@ export function PackDWebApp({
       <div className="rounded-xl border border-[#cde1e3] bg-white p-4 shadow-xs space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-teal-tint px-2.5 py-0.5 text-[11px] font-semibold text-teal-clinical">
-              <Sparkles className="h-3 w-3 text-[#4aa37e]" />
-              <span>Dịch Sách PDF Miễn Phí · Không API Key</span>
-            </span>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-teal-tint px-2.5 py-0.5 text-[11px] font-semibold text-teal-clinical">
+                <Sparkles className="h-3 w-3 text-[#4aa37e]" />
+                <span>Dịch Sách PDF Miễn Phí · Không API Key</span>
+              </span>
+              <span className="inline-flex items-center rounded-full bg-[#eefaf4] border border-[#b8e2cc] px-2.5 py-0.5 text-[11px] font-bold text-[#1b6750]">
+                Bs.Phúc Lâm chúc bạn vui vẻ.
+              </span>
+            </div>
             <h1 className="mt-1 text-lg sm:text-xl font-bold text-slate-900">
               Thả sách vào → Tự cắt, tự dịch Google &amp; tự ráp file PDF trả về
             </h1>
@@ -630,7 +638,7 @@ export function PackDWebApp({
               </div>
               <div className="mt-0.5 text-[11px] text-slate-600 leading-snug">
                 {localAutoAvailable
-                  ? 'Đang bật tự động: máy tự cắt < 6 MB, tự mở Chrome/Edge qua Google Dịch Tài liệu, tự tải & tự gộp PDF!'
+                  ? 'Đang bật tự động: máy tự cắt ≤ 4.5 MB (bỏ ảnh), tự mở Chrome/Edge qua Google Dịch Tài liệu, tự tải & tự gộp PDF!'
                   : 'Tải về máy tính để máy tự mở Chrome/Edge đưa lên Google Dịch Tài liệu, tự tải & tự gộp PDF chuẩn đẹp.'}
               </div>
             </div>
