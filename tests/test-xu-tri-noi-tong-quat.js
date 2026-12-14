@@ -13,11 +13,13 @@ const start = html.indexOf('>', idx) + 1;
 const end = html.indexOf('</script>', start);
 const seed = JSON.parse(html.slice(start, end));
 
-assert.strictEqual(seed.length, 298, `Phải có đúng 298 phác đồ (259 Da liễu + 39 Nội), hiện có ${seed.length}`);
+assert.strictEqual(seed.length, 1119, `Phải có đúng 1119 phác đồ (259 Da liễu + 860 Nội), hiện có ${seed.length}`);
 const dermCount = seed.filter(x => x.domain === 'da-lieu').length;
 const noiCount = seed.filter(x => x.domain === 'noi').length;
+const cmdtCount = seed.filter(x => /^CMDT 2026/i.test(x.source || '')).length;
 assert.strictEqual(dermCount, 259, `Phải có 259 phác đồ Da liễu, hiện có ${dermCount}`);
-assert.strictEqual(noiCount, 39, `Phải có 39 phác đồ Nội tổng quát, hiện có ${noiCount}`);
+assert.strictEqual(noiCount, 860, `Phải có 860 phác đồ Nội khoa (39 BYT + 821 CMDT), hiện có ${noiCount}`);
+assert.strictEqual(cmdtCount, 821, `Phải có 821 phác đồ CMDT 2026, hiện có ${cmdtCount}`);
 
 // 2. Kiểm tra schema từng phác đồ chuẩn ToaMẫu
 const ids = new Set();
@@ -31,6 +33,7 @@ seed.forEach((t, i) => {
     assert(['1st', '2nd', '3rd'].includes(m.line), `${t.id} thuốc #${mi}: line không hợp lệ (${m.line})`);
   });
   assert(t.notes && t.warnings && t.source, `${t.id}: thiếu notes / warnings / source`);
+  assert.notStrictEqual(t.evidenceLevel, 'N/A', `${t.id}: không được giữ evidenceLevel = 'N/A'`);
 });
 
 // 3. Kiểm tra các bệnh Nội tổng quát & Da liễu trọng tâm
@@ -48,6 +51,48 @@ assert(ad.medications.some(m => m.line === '3rd' && /ciclosporin/i.test(m.name))
 const oa = seed.find(x => x.id === 'M17');
 assert(oa.medications.some(m => /celecoxib/i.test(m.name)), 'M17 phải có Celecoxib');
 assert(oa.medications.some(m => /tramadol/i.test(m.name) && m.line === '3rd'), 'M17 phải có Tramadol ở 3rd-line');
+
+// Kiểm tra các mục CMDT 2026 tiêu biểu & xử lý trùng ID
+['hen-phe-quan-kiem-soat-dai-han', 'sarcoidosis-cmdt', 'cutaneous-larva-migrans-cmdt', 'onchocerciasis-cmdt'].forEach(id => {
+  const item = seed.find(x => x.id === id);
+  assert(item, `Thiếu phác đồ CMDT 2026: ${id}`);
+  assert.strictEqual(item.domain, 'noi', `${id} phải thuộc domain 'noi'`);
+});
+
+// Kiểm tra cập nhật Sốt xuất huyết Dengue (A97) theo QĐ 3848/QĐ-BYT (08/12/2026)
+const dengue = seed.find(x => x.id === 'A97');
+assert(/3848\/QĐ-BYT/.test(dengue.source), 'A97 phải trích nguồn QĐ 3848/QĐ-BYT');
+assert(dengue.medications.some(m => m.line === '1st' && /Paracetamol/i.test(m.name) && /4 g\/ngày/.test(m.usage)), 'A97 phải có Paracetamol 1st-line tối đa 4 g/ngày');
+assert(dengue.medications.some(m => m.line === '2nd' && /6 mL\/kg\/giờ/.test(m.usage)), 'A97 phải có phác đồ truyền dịch cảnh báo người lớn 6 mL/kg/giờ ở 2nd-line');
+assert(dengue.medications.some(m => m.line === '3rd' && /15 mL\/kg\/giờ/.test(m.usage)), 'A97 phải có phác đồ chống sốc người lớn 15 mL/kg/giờ ở 3rd-line');
+assert(dengue.medications.some(m => m.line === '3rd' && /Dexamethason/i.test(m.name) && /HLH/.test(m.usage)), 'A97 phải có phác đồ Dexamethason / HLH ở 3rd-line');
+
+// Kiểm tra chống lặp thuốc trong 39 phác đồ Nội BYT
+const normName = s => String(s || '')
+  .toLowerCase()
+  .normalize('NFD')
+  .replace(/[\u0300-\u036f]/g, '')
+  .replace(/đ/g, 'd')
+  .replace(/\s*\((vien|goi|but|but tiem|ong hit|binh xit|chai rua mui|rua mui|vien ngam)[^)]*\)\s*/gi, ' ')
+  .replace(/\s+/g, ' ')
+  .trim();
+seed.filter(x => x.domain === 'noi' && !/^CMDT 2026/i.test(x.source || '')).forEach(t => {
+  const seen = new Set();
+  t.medications.forEach(m => {
+    const k = normName(m.name) + '||' + String(m.dosage || '').trim().toLowerCase();
+    assert(!seen.has(k), `${t.id}: bị lặp thuốc "${m.name}" (${m.dosage})`);
+    seen.add(k);
+  });
+});
+const i20 = seed.find(x => x.id === 'I20');
+['Aspirin', 'Atorvastatin', 'Bisoprolol', 'Nitroglycerin'].forEach(drug => {
+  const cnt = i20.medications.filter(m => new RegExp('^' + drug, 'i').test(m.name)).length;
+  assert.strictEqual(cnt, 1, `I20: ${drug} phải xuất hiện đúng 1 lần, hiện có ${cnt}`);
+});
+const j45 = seed.find(x => x.id === 'J45');
+assert(j45.medications.filter(m => /Budesonid\/formoterol/i.test(m.name)).every(m => m.dosage === 'Hít / Xịt đường thở'), 'J45 Budesonid/formoterol phải dùng đường Hít / Xịt đường thở');
+const j44 = seed.find(x => x.id === 'J44');
+assert(j44.medications.filter(m => /Salbutamol/i.test(m.name)).every(m => m.dosage === 'Hít / Xịt đường thở'), 'J44 Salbutamol phải dùng đường Hít / Xịt đường thở');
 
 // 4. Chạy thử toàn bộ <script> giao diện trong Node vm để chắc chắn không lỗi cú pháp & runtime
 const scriptStart = html.lastIndexOf('<script>');
@@ -77,4 +122,4 @@ const ctx = {
 };
 vm.runInNewContext(uiCode, ctx);
 
-console.log(`✓ ToaMẫu hợp nhất v3.0: ${seed.length} phác đồ (${dermCount} Da liễu Lebwohl + ${noiCount} Nội tổng quát) hợp lệ và chạy sạch.`);
+console.log(`✓ ToaMẫu hợp nhất v4.0: ${seed.length} phác đồ (${dermCount} Da liễu Lebwohl + ${noiCount} Nội khoa [39 BYT + ${cmdtCount} CMDT 2026]) hợp lệ và chạy sạch.`);

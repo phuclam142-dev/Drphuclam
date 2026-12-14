@@ -1,9 +1,9 @@
 [
   {
-    "ten": "ToaMẫu Lâm Sàng — Da liễu (Lebwohl 6th Ed) & Nội tổng quát (298 phác đồ)",
-    "mo_ta": "Ứng dụng toa thuốc mẫu hợp nhất dành cho bác sĩ ngoại trú: 298 phác đồ điều trị chuẩn hóa (259 phác đồ Da liễu từ Lebwohl's Treatment of Skin Disease 6th Ed + 39 phác đồ Nội tổng quát theo Bộ Y tế 2023–2026 & guideline ESC, ADA, GOLD, GINA, ACR, ACG, IDSA, KDIGO). Giữ nguyên cấu trúc đơn thuốc phân bậc 1st-line / 2nd-line / 3rd-line, mức bằng chứng A–E, xét nghiệm Specific Investigations, cảnh báo – chống chỉ định, tích chọn thuốc linh hoạt, sao chép/in toa, thêm/sửa toa cá nhân, nhập/xuất JSON và lưu bản HTML chạy 100% offline.",
+    "ten": "ToaMẫu Lâm Sàng — Da liễu (Lebwohl 6th Ed) & Nội khoa (BYT & CMDT 2026 · 1.119 phác đồ)",
+    "mo_ta": "Ứng dụng toa thuốc mẫu hợp nhất dành cho bác sĩ lâm sàng: 1.119 phác đồ điều trị chuẩn hóa (259 phác đồ Da liễu từ Lebwohl's Treatment of Skin Disease 6th Ed + 860 phác đồ Nội khoa gồm 39 phác đồ ngoại trú theo Bộ Y tế/Hội chuyên khoa & 821 phác đồ Nội khoa chuyên sâu từ CMDT 2026). Hỗ trợ phân bậc 1st-line / 2nd-line / 3rd-line, thuốc cắt cơn / dự phòng / bổ trợ, mức bằng chứng, xét nghiệm Specific Investigations, cảnh báo – chống chỉ định, tích chọn thuốc linh hoạt, sao chép/in toa, thêm/sửa toa cá nhân, nhập/xuất JSON và lưu bản HTML chạy 100% offline.",
     "nen_tang": "Trình duyệt (máy tính, điện thoại)",
-    "phien_ban": "3.0",
+    "phien_ban": "4.0",
     "anh": "/images/apps/xu-tri-noi-tong-quat.webp",
     "link_mo": "/apps/xu-tri-noi-tong-quat/index.html",
     "link_drive": ""
@@ -27,10 +27,10 @@
     "link_drive": ""
   },
   {
-    "ten": "Dịch sách PDF Y khoa — Giữ nguyên bố cục & Song ngữ",
-    "mo_ta": "Ứng dụng dịch sách PDF tiếng Anh y khoa sang tiếng Việt bằng AI, giữ nguyên hình ảnh, bảng biểu, bố cục 2 cột, mục lục và hỗ trợ xuất bản song ngữ. Chạy trực tiếp trên trình duyệt, phù hợp đọc và học tài liệu chuyên ngành.",
+    "ten": "Dịch sách PDF Y khoa — Phiên bản cải tiến (Gói D & Studio)",
+    "mo_ta": "Ứng dụng dịch sách PDF tiếng Anh y khoa sang tiếng Việt gồm 2 chế độ: (1) Gói D cải tiến — tự động cắt sách PDF lớn thành từng phần ≤ 6 MB / ≤ 180 trang để dịch miễn phí qua Google Dịch Tài liệu giữ nguyên bố cục, sau đó ghép lại thành 1 file PDF hoàn chỉnh kèm xuất bản Word (.docx) chỉnh sửa được; (2) Studio dịch trực tiếp với 13.000+ thuật ngữ y khoa và xuất bản song ngữ.",
     "nen_tang": "Trình duyệt (máy tính, điện thoại)",
-    "phien_ban": "1.0",
+    "phien_ban": "2.0 (Cải tiến)",
     "anh": "",
     "link_mo": "/dich-sach/",
     "link_drive": ""
