@@ -429,12 +429,11 @@
   <div class="app-shell">
     <header class="topbar">
       <div class="brand-group">
-        <a href="#top" class="brand" id="brand-link">ToaMẫu Offline</a>
+        <a href="#top" class="brand" id="brand-link">ToaMẫu Lâm Sàng</a>
         <span class="brand-meta" id="header-meta">Da liễu (Lebwohl 259) &amp; Nội khoa (860) · Tổng 1.119 phác đồ</span>
       </div>
       <div class="top-actions">
         <input type="file" id="import-input" accept="application/json,.json" hidden />
-        <button type="button" class="btn btn-teal-soft" id="btn-save-offline" title="Lưu lại file HTML ngoại tuyến kèm các chỉnh sửa mới nhất">Lưu bản HTML</button>
         <button type="button" class="btn" id="btn-export-json">Xuất JSON</button>
         <button type="button" class="btn" id="btn-import-json">Nhập JSON</button>
         <button type="button" class="btn btn-primary" id="btn-add-new">+ Thêm toa</button>
@@ -1753,27 +1752,6 @@
         } catch { showToast('Tệp JSON không hợp lệ.'); }
       };
       r.readAsText(file, 'utf-8');
-    });
-    document.getElementById('btn-save-offline').addEventListener('click', () => {
-      const all = getTemplates();
-      const safe = JSON.stringify(all).replace(/</g,'\\u003c').replace(/>/g,'\\u003e').replace(/&/g,'\\u0026');
-      const cloneDoc = document.documentElement.cloneNode(true);
-      const dataEl = cloneDoc.querySelector('#toamau-seed-data');
-      if (dataEl) dataEl.textContent = safe;
-      const toastEl = cloneDoc.querySelector('#toast');
-      if (toastEl) toastEl.hidden = true;
-      ['#eval-out', '#tt-out', '#rx-body'].forEach(sel => {
-        const el = cloneDoc.querySelector(sel);
-        if (el) el.innerHTML = '';
-      });
-      const prevEl = cloneDoc.querySelector('#rx-prev');
-      if (prevEl) { prevEl.removeAttribute('src'); prevEl.hidden = true; }
-      ['#rx-dx', '#rx-age', '#rx-wt', '#rx-organ'].forEach(sel => {
-        const el = cloneDoc.querySelector(sel);
-        if (el) el.setAttribute('value', '');
-      });
-      downloadFile('<!doctype html>\n' + cloneDoc.outerHTML, 'ToaMau-DaLieu-NoiTongQuat-Offline-' + new Date().toISOString().slice(0,10) + '.html', 'text/html;charset=utf-8');
-      showToast('Đã lưu lại ứng dụng ngoại tuyến (.html) kèm ' + all.length + ' phác đồ mới nhất.');
     });
 
     // ---------- ĐÁNH GIÁ TOA THUỐC & TRA TƯƠNG TÁC (HỢP NHẤT) ----------

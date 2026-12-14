@@ -11,6 +11,7 @@ assert(/Current Medical Diagnosis/i.test(html) && /chuyên môn y khoa/i.test(ht
   assert(html.includes(marker), `Thiếu thành phần hợp nhất ${marker} trong index.html`);
 });
 assert(!html.includes('src="rules.js"'), 'index.html không được phụ thuộc file ngoài rules.js');
+assert(!html.includes('btn-save-offline') && !html.includes('Lưu bản HTML'), 'Đã bỏ chức năng lưu bản HTML ngoại tuyến');
 assert(!fs.existsSync(path.join(__dirname, '..', 'public', 'toa-thuoc')), 'Thư mục app độc lập public/toa-thuoc phải đã được xóa');
 
 // 1. Kiểm tra dữ liệu nhúng #toamau-seed-data
