@@ -183,7 +183,39 @@ const ctx = {
   setTimeout, clearTimeout
 };
 vm.runInNewContext(uiCode, ctx);
-assert(/Line of Therapy/.test(elsMap['detail-root'].innerHTML), 'Da liễu #L20 phải giữ nguyên Line of Therapy');
+assert(elsMap['detail-root'].innerHTML.includes('stage-grid') && elsMap['detail-root'].innerHTML.includes('med-group-row'), 'Da liễu #L20 phải hiển thị phân độ bệnh (.stage-grid & .med-group-row)');
+assert(/\(Lebwohl\)/.test(elsMap['detail-root'].innerHTML) && /1st-line/.test(elsMap['detail-root'].innerHTML), 'Da liễu #L20 phải giữ nhãn 1st/2nd/3rd-line (Lebwohl) bên cạnh thuốc');
+
+// Kiểm tra toàn bộ 259 phác đồ Da liễu đã phân theo mức độ & giữ nhãn Lebwohl + sửa các lỗi liều/thuốc lỗi thời
+seed.filter(x => x.domain === 'da-lieu').forEach(t => {
+  assert.strictEqual(t.groupType, 'stage', `${t.id}: Da liễu phải có groupType = 'stage'`);
+  assert(Array.isArray(t.stageOrder) && t.stageOrder.length >= 1, `${t.id}: Da liễu thiếu stageOrder`);
+  t.medications.forEach((m, mi) => {
+    assert(Array.isArray(m.groups) && m.groups.length >= 1, `${t.id} thuốc #${mi}: thiếu groups`);
+    assert(['1st', '2nd', '3rd'].includes(m.line), `${t.id} thuốc #${mi}: phải giữ line Lebwohl`);
+  });
+});
+
+assert(seed.find(x => x.id === 'hidradenitis-suppurativa').medications.some(m => /Clindamycin 1%/i.test(m.name)), 'HS phải sửa Clindamycin 0,1% thành 1%');
+const ak = seed.find(x => x.id === 'actinic-keratosis');
+assert(!ak.medications.some(m => /Ingenol mebutate/i.test(m.name)) && ak.medications.some(m => /Tirbanibulin/i.test(m.name)), 'AK phải bỏ Ingenol mebutate và có Tirbanibulin');
+const pn = seed.find(x => x.id === 'prurigo-nodularis');
+assert(pn.medications.some(m => /Dupilumab/i.test(m.name)) && pn.medications.some(m => /Nemolizumab/i.test(m.name)) && pn.medications.some(m => /10–20 mg\/mL/.test(m.usage)), 'Prurigo nodularis phải có Dupilumab, Nemolizumab và TAC 10–20 mg/mL');
+const gono = seed.find(x => x.id === 'gonorrhea');
+assert(gono.medications.some(m => /Ceftriaxone 500 mg/i.test(m.name)) && gono.medications.some(m => /Cefixime 800 mg/i.test(m.name)), 'Gonorrhea phải cập nhật Ceftriaxone 500 mg & Cefixime 800 mg');
+assert(seed.find(x => x.id === 'syphilis').medications.some(m => /Procaine penicillin.*2,4 triệu/i.test(m.name)), 'Syphilis phải sửa Procaine PCN 2,4 triệu IU');
+assert(seed.find(x => x.id === 'morphea').medications.some(m => /1000 mg\/ngày/.test(m.usage + ' ' + m.quantity)), 'Morphea phải sửa Methylprednisolone xung 1000 mg/ngày');
+assert(seed.find(x => x.id === 'hereditary-angioedema').medications.some(m => /Berotralstat 150 mg/i.test(m.name + ' ' + m.usage)), 'HAE phải sửa Berotralstat 150 mg');
+assert(seed.find(x => x.id === 'pyoderma-gangrenosum').medications.some(m => /Minocycline/i.test(m.name) && /100 mg/.test(m.usage) && !/200 mg x 2/i.test(m.usage)), 'PG phải sửa Minocycline 100 mg x 2');
+assert(!seed.find(x => x.id === 'dermatitis-herpetiformis').medications.some(m => /5–7 mg\/kg/.test(m.usage)), 'DH không được còn Ciclosporin 5–7 mg/kg');
+assert(seed.find(x => x.id === 'subacute-cutaneous-lupus-erythematosus').medications.some(m => /Hydroxychloroquine/i.test(m.name) && /cân nặng thực tế/.test(m.usage)), 'SCLE HCQ phải dùng cân nặng thực tế');
+const aa = seed.find(x => x.id === 'alopecia-areata');
+assert(aa.medications.some(m => /Baricitinib/i.test(m.name)) && aa.medications.some(m => /Ritlecitinib/i.test(m.name)), 'AA phải có Baricitinib & Ritlecitinib');
+assert(seed.find(x => x.id === 'vitiligo').medications.some(m => /Ruxolitinib 1,5%/i.test(m.name)), 'Vitiligo phải có Ruxolitinib 1,5%');
+assert(seed.find(x => x.id === 'hemangiomas').medications.some(m => /Propranolol/i.test(m.name) && /2–3 mg\/kg\/ngày/.test(m.usage)), 'Hemangiomas phải ghi rõ Propranolol 2–3 mg/kg/ngày');
+assert(seed.find(x => x.id === 'squamous-cell-carcinoma').medications.some(m => /Cemiplimab/i.test(m.name) && /350 mg/.test(m.usage)), 'cSCC phải cập nhật Cemiplimab 350 mg');
+const preg = seed.find(x => x.id === 'pregnancy-dermatoses');
+assert(preg.stageOrder.length === 4 && preg.stageOrder.some(s => /AEP/.test(s)) && preg.stageOrder.some(s => /PEP/.test(s)) && preg.stageOrder.some(s => /PG/.test(s)) && preg.stageOrder.some(s => /ICP/.test(s)), 'Pregnancy dermatoses phải tách đủ 4 thể AEP/PEP/PG/ICP');
 
 // Kiểm tra render Nội khoa (#I20 và #migraine-acute-treatment) trong VM
 ['#I20', '#migraine-acute-treatment'].forEach(h => {
@@ -268,8 +300,8 @@ const asp = pStemi.medications.find(m => m.name.includes('Aspirin'));
 const tica = pStemi.medications.find(m => m.name.includes('Ticagrelor'));
 assert.ok(!(asp.exclClasses || []).includes('p2y12') && (tica.exclClasses || []).includes('p2y12'), 'Aspirin does not exclude P2Y12');
 
-// VM render test for exclClasses coloring & non-overlapping initial selection
-['#I10', '#I48', '#migraine-acute-treatment'].forEach((hashId) => {
+// VM render test for exclClasses coloring & non-overlapping initial selection (Nội khoa + Da liễu)
+['#I10', '#I48', '#migraine-acute-treatment', '#L20', '#acne-vulgaris', '#psoriasis', '#urticaria', '#syphilis', '#alopecia-areata'].forEach((hashId) => {
   const m2 = {};
   const id2 = id => id === 'toamau-seed-data' ? { textContent: JSON.stringify(seed) } : (m2[id] || (m2[id] = Object.assign({}, noopEl)));
   vm.runInNewContext(uiCode, {
@@ -283,9 +315,12 @@ assert.ok(!(asp.exclClasses || []).includes('p2y12') && (tica.exclClasses || [])
     setTimeout, clearTimeout
   });
   const detailHtml = m2['detail-root'] ? m2['detail-root'].innerHTML : '';
-  assert.ok(detailHtml.includes('excl-c'), `${hashId} renders excl-c color class`);
+  const tpl = seed.find(p => '#' + p.id === hashId || String(p.icdCode || '').startsWith(hashId.slice(1)));
+  assert.ok(detailHtml.includes('stage-grid') || tpl.stageOrder.length < 2, `${hashId} uses stage UI`);
   assert.ok(detailHtml.includes('rx-check-bar') && detailHtml.includes('btn-eval-rx') && detailHtml.includes('btn-send-review'), `${hashId} renders prescription review action bar`);
-  const tpl = seed.find(p => '#' + p.id === hashId);
+  if (tpl.domain === 'da-lieu') {
+    assert.ok(detailHtml.includes('(Lebwohl)'), `${hashId} preserves Lebwohl 1st/2nd/3rd-line badge`);
+  }
   const checkedMatches = [...detailHtml.matchAll(/data-med-idx="(\d+)"[^>]*checked/g)];
   assert.ok(checkedMatches.length > 0, `${hashId} has initial checked meds`);
   const seenExcl = new Set();
