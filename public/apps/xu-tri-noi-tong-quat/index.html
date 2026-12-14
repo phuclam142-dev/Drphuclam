@@ -49,6 +49,16 @@
       gap: 12px;
       flex-shrink: 0;
     }
+    .disclaimer-bar {
+      background: #fffbeb;
+      border-bottom: 1px solid #fde68a;
+      color: #78350f;
+      padding: 8px 20px;
+      font-size: 12.5px;
+      line-height: 1.45;
+      flex-shrink: 0;
+    }
+    .disclaimer-bar strong { color: #92400e; }
     .brand-group { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
     .brand { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; color: var(--text); text-decoration: none; white-space: nowrap; }
     .brand-meta { font-size: 12px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -254,7 +264,7 @@
       .field-grid { grid-template-columns: 1fr; }
     }
     @media print {
-      .topbar, .sidebar, .sheet-actions, .line-selector-wrap, .mobile-back, input[type=checkbox] { display: none !important; }
+      .topbar, .disclaimer-bar, .sidebar, .sheet-actions, .line-selector-wrap, .mobile-back, input[type=checkbox] { display: none !important; }
       .app-shell, .workspace, .detail-pane { display: block; height: auto; overflow: visible; padding: 0; }
       .sheet { border: none; max-width: none; }
       table.med-table tr.unchecked { display: none !important; }
@@ -276,6 +286,10 @@
         <button type="button" class="btn btn-primary" id="btn-add-new">+ Thêm toa</button>
       </div>
     </header>
+
+    <div class="disclaimer-bar" role="note">
+      <strong>Lưu ý y khoa:</strong> Đây là ứng dụng dựa theo sách <em>Current Medical Diagnosis &amp; Treatment 2026</em> (cùng Lebwohl 6th Ed &amp; hướng dẫn Bộ Y tế). Thông tin chỉ mang tính chất tham khảo; trong phác đồ có thể có nhiều thuốc cùng nhóm hoặc trùng thuốc — yêu cầu người dùng phải có chuyên môn y khoa để cân nhắc và lựa chọn phù hợp.
+    </div>
 
     <div class="workspace">
       <aside class="sidebar" id="sidebar" aria-label="Danh sách phác đồ">

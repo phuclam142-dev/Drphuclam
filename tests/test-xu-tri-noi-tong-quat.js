@@ -5,6 +5,8 @@ const vm = require('vm');
 
 const file = path.join(__dirname, '..', 'public', 'apps', 'xu-tri-noi-tong-quat', 'index.html');
 const html = fs.readFileSync(file, 'utf8');
+assert(html.includes('class="disclaimer-bar"'), 'Thiếu thanh ghi chú .disclaimer-bar ở đầu trang');
+assert(/Current Medical Diagnosis/i.test(html) && /chuyên môn y khoa/i.test(html), 'Thiếu nội dung cảnh báo CMDT 2026 & chuyên môn y khoa');
 
 // 1. Kiểm tra dữ liệu nhúng #toamau-seed-data
 const idx = html.indexOf('id="toamau-seed-data"');
