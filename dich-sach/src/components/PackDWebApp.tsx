@@ -75,6 +75,8 @@ interface PackDConfig {
   pymupdfInfo?: string;
 }
 
+const PACKD_DOWNLOAD_URL = '../downloads/MedBook-PackD-MayTinh.zip';
+
 function formatMB(bytes: number): string {
   return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
 }
@@ -427,6 +429,14 @@ export function PackDWebApp() {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
+            <a
+              href={PACKD_DOWNLOAD_URL}
+              download="MedBook-PackD-MayTinh.zip"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-[#0D5C5C] px-3 py-1.5 text-xs font-semibold text-white hover:bg-[#0A4A4A] transition-colors"
+            >
+              <Download className="h-3.5 w-3.5" />
+              <span>Tải bản Gói D chạy riêng (.ZIP)</span>
+            </a>
             {config.pymupdfAvailable ? (
               <div className="inline-flex rounded-lg border border-[#CBD5E1] dark:border-[#2D3E3D] bg-white dark:bg-[#161F1E] p-0.5 text-xs">
                 <button
@@ -461,6 +471,9 @@ export function PackDWebApp() {
               </span>
             )}
           </div>
+        </div>
+        <div className="text-xs text-[#475569] dark:text-[#A9B9B7]">
+          Kèm kịch bản chạy 1 chạm cho Windows / macOS / Linux · Hỗ trợ đầy đủ PyMuPDF dựng lại font sách chuẩn &amp; xuất Word kèm ảnh, không giới hạn dung lượng.
         </div>
       </section>
 
@@ -573,6 +586,9 @@ export function PackDWebApp() {
             </div>
           </div>
         )}
+        <div className="text-xs text-[#475569] dark:text-[#A9B9B7]">
+          Kèm kịch bản chạy 1 chạm cho Windows / macOS / Linux · Hỗ trợ đầy đủ PyMuPDF dựng lại font sách chuẩn &amp; xuất Word kèm ảnh, không giới hạn dung lượng.
+        </div>
       </section>
 
       {/* BƯỚC 2: DỊCH QUA GOOGLE DỊCH */}
@@ -599,6 +615,9 @@ export function PackDWebApp() {
             <ExternalLink className="h-4 w-4" />
             <span>Mở Google Dịch Tài liệu (Anh → Việt) ↗</span>
           </a>
+        </div>
+        <div className="text-xs text-[#475569] dark:text-[#A9B9B7]">
+          Kèm kịch bản chạy 1 chạm cho Windows / macOS / Linux · Hỗ trợ đầy đủ PyMuPDF dựng lại font sách chuẩn &amp; xuất Word kèm ảnh, không giới hạn dung lượng.
         </div>
       </section>
 
@@ -772,6 +791,9 @@ export function PackDWebApp() {
             </div>
           </div>
         )}
+        <div className="text-xs text-[#475569] dark:text-[#A9B9B7]">
+          Kèm kịch bản chạy 1 chạm cho Windows / macOS / Linux · Hỗ trợ đầy đủ PyMuPDF dựng lại font sách chuẩn &amp; xuất Word kèm ảnh, không giới hạn dung lượng.
+        </div>
       </section>
     </div>
   );
