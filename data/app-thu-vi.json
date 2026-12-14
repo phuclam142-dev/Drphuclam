@@ -1,9 +1,9 @@
 [
   {
-    "ten": "ToaMẫu Lâm Sàng — Da liễu (Lebwohl 6th Ed) & Nội khoa (BYT & CMDT 2026 · 1.119 phác đồ)",
-    "mo_ta": "Ứng dụng toa thuốc mẫu hợp nhất dành cho bác sĩ lâm sàng: 1.119 phác đồ điều trị chuẩn hóa (259 phác đồ Da liễu từ Lebwohl's Treatment of Skin Disease 6th Ed phân bậc 1st/2nd/3rd-line + 860 phác đồ Nội khoa gồm 39 phác đồ Bộ Y tế/Hội chuyên khoa & 821 phác đồ CMDT 2026 sắp xếp theo phân độ bệnh và nhóm thuốc điều trị). Hỗ trợ mức bằng chứng, xét nghiệm Specific Investigations, cảnh báo – chống chỉ định, tích chọn thuốc linh hoạt, sao chép/in toa, thêm/sửa toa cá nhân, nhập/xuất JSON và lưu bản HTML chạy 100% offline.",
+    "ten": "ToaMẫu Lâm Sàng & Đánh giá toa thuốc — Da liễu & Nội khoa (1.119 phác đồ)",
+    "mo_ta": "Ứng dụng toa thuốc mẫu hợp nhất dành cho bác sĩ lâm sàng: 1.119 phác đồ điều trị chuẩn hóa (259 phác đồ Da liễu Lebwohl 6th Ed + 860 phác đồ Nội khoa gồm 39 phác đồ Bộ Y tế/Hội chuyên khoa & 821 phác đồ CMDT 2026). Tích hợp sẵn bước kiểm tra tương tác thuốc (bộ quy tắc lâm sàng offline, DDInter 2.0, nhãn thuốc FDA openFDA), cảnh báo trùng nhóm & thai kỳ, đọc ảnh toa thuốc và đánh giá toa toàn diện bằng AI (Gemini) theo tuổi, cân nặng, thai kỳ, chức năng gan/thận. Hỗ trợ sao chép/in toa, xuất/nhập JSON và lưu bản HTML chạy 100% offline.",
     "nen_tang": "Trình duyệt (máy tính, điện thoại)",
-    "phien_ban": "4.0",
+    "phien_ban": "6.0",
     "anh": "/images/apps/xu-tri-noi-tong-quat.webp",
     "link_mo": "/apps/xu-tri-noi-tong-quat/index.html",
     "link_drive": ""
@@ -15,15 +15,6 @@
     "phien_ban": "1.1",
     "anh": "/images/apps/dermaspec.webp",
     "link_mo": "/apps/dermaspec/index.html",
-    "link_drive": ""
-  },
-  {
-    "ten": "Đánh giá toa thuốc & Tra tương tác thuốc",
-    "mo_ta": "Công cụ hỗ trợ nhân viên y tế đọc ảnh toa thuốc bằng AI (Gemini), kiểm tra liều dùng – chống chỉ định theo tuổi, cân nặng, thai kỳ, chức năng gan/thận và tra cứu tương tác thuốc từ nhãn thuốc FDA (openFDA), bộ quy tắc lâm sàng (ưu tiên da liễu) và DDInter 2.0. Hỗ trợ nhập thuốc thủ công và tra chéo nhanh sang Medscape, Drugs.com, DDInter 2.0. Kết quả chỉ mang tính tham khảo, không thay thế quyết định lâm sàng.",
-    "nen_tang": "Trình duyệt (máy tính, điện thoại)",
-    "phien_ban": "1.0",
-    "anh": "",
-    "link_mo": "/toa-thuoc/",
     "link_drive": ""
   },
   {

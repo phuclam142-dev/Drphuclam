@@ -1,4 +1,4 @@
-// Proxy Gemini cho trang /toa-thuoc/ — khóa API nằm ở biến môi trường GEMINI_API_KEY (Render), không lộ ra trình duyệt.
+// Proxy Gemini & tra cứu DDInter cho ToaMẫu Lâm Sàng (/apps/xu-tri-noi-tong-quat/index.html) — khóa API nằm ở biến môi trường GEMINI_API_KEY (Render), không lộ ra trình duyệt.
 const express = require('express');
 const { createRateLimiter } = require('../middleware/security');
 

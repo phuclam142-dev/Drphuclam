@@ -7,6 +7,11 @@ const file = path.join(__dirname, '..', 'public', 'apps', 'xu-tri-noi-tong-quat'
 const html = fs.readFileSync(file, 'utf8');
 assert(html.includes('class="disclaimer-bar"'), 'Thiếu thanh ghi chú .disclaimer-bar ở đầu trang');
 assert(/Current Medical Diagnosis/i.test(html) && /chuyên môn y khoa/i.test(html), 'Thiếu nội dung cảnh báo CMDT 2026 & chuyên môn y khoa');
+['id="mode-nav"', 'id="view-review"', 'id="view-interact"', 'id="view-settings"', 'id="rxTable"', 'id="tt-chips"'].forEach(marker => {
+  assert(html.includes(marker), `Thiếu thành phần hợp nhất ${marker} trong index.html`);
+});
+assert(!html.includes('src="rules.js"'), 'index.html không được phụ thuộc file ngoài rules.js');
+assert(!fs.existsSync(path.join(__dirname, '..', 'public', 'toa-thuoc')), 'Thư mục app độc lập public/toa-thuoc phải đã được xóa');
 
 // 1. Kiểm tra dữ liệu nhúng #toamau-seed-data
 const idx = html.indexOf('id="toamau-seed-data"');
@@ -279,6 +284,7 @@ assert.ok(!(asp.exclClasses || []).includes('p2y12') && (tica.exclClasses || [])
   });
   const detailHtml = m2['detail-root'] ? m2['detail-root'].innerHTML : '';
   assert.ok(detailHtml.includes('excl-c'), `${hashId} renders excl-c color class`);
+  assert.ok(detailHtml.includes('rx-check-bar') && detailHtml.includes('btn-eval-rx') && detailHtml.includes('btn-send-review'), `${hashId} renders prescription review action bar`);
   const tpl = seed.find(p => '#' + p.id === hashId);
   const checkedMatches = [...detailHtml.matchAll(/data-med-idx="(\d+)"[^>]*checked/g)];
   assert.ok(checkedMatches.length > 0, `${hashId} has initial checked meds`);
@@ -293,4 +299,23 @@ assert.ok(!(asp.exclClasses || []).includes('p2y12') && (tica.exclClasses || [])
   }
 });
 
-console.log(`✓ ToaMẫu hợp nhất v5.0: ${seed.length} phác đồ (${dermCount} Da liễu Lebwohl + ${noiCount} Nội khoa [39 BYT + ${cmdtCount} CMDT 2026]) hợp lệ, phân luồng ưu tiên & khóa chọn trùng nhóm sạch.`);
+// Kiểm tra tích hợp Đánh giá toa & Tra tương tác qua window.__toamauApi trong VM
+assert.ok(ctx.window.__toamauApi, 'window.__toamauApi phải được expose');
+const api = ctx.window.__toamauApi;
+assert.strictEqual(api.extractActiveIngredients('Captopril 25 mg (viên)'), 'captopril');
+assert.strictEqual(api.extractActiveIngredients('Perindopril/Amlodipin 5/5 mg'), 'perindopril + amlodipine');
+assert.strictEqual(api.extractActiveIngredients('Paracetamol 500 mg (viên)'), 'acetaminophen');
+assert.strictEqual(api.extractActiveIngredients('Prednisolone 5 mg (hoặc Methylprednisolone 16 mg)'), 'prednisolone');
+
+const ix1 = api.checkInteractions(['Isotretinoin 20 mg', 'Doxycycline 100 mg']);
+assert.ok(ix1.inter.some(x => x.level === 4), 'Isotretinoin + Doxycycline phải bắt được mức 4 (Chống chỉ định)');
+const ix2 = api.checkInteractions(['Nitroglycerin 0,5 mg', 'Sildenafil 50 mg']);
+assert.ok(ix2.inter.some(x => x.level === 4), 'Nitroglycerin + Sildenafil phải bắt được mức 4 (Chống chỉ định)');
+const ix3 = api.checkInteractions(['Clarithromycin 500 mg', 'Simvastatin 20 mg']);
+assert.ok(ix3.inter.some(x => x.level === 4), 'Clarithromycin + Simvastatin phải bắt được mức 4');
+const ix4 = api.checkInteractions(['Ibuprofen 400 mg', 'Diclofenac 50 mg']);
+assert.ok(ix4.dups.some(d => /NSAID/i.test(d.group)), 'Ibuprofen + Diclofenac phải bắt được trùng nhóm NSAID');
+const ix5 = api.checkInteractions(['Methotrexate 2,5 mg', 'Co-trimoxazole']);
+assert.ok(ix5.inter.some(x => x.level === 3), 'Methotrexate + Co-trimoxazole phải bắt được mức 3 (Nặng)');
+
+console.log(`✓ ToaMẫu hợp nhất v6.0: ${seed.length} phác đồ (${dermCount} Da liễu Lebwohl + ${noiCount} Nội khoa [39 BYT + ${cmdtCount} CMDT 2026]) + Đánh giá toa & Tra tương tác sạch.`);

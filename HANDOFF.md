@@ -68,7 +68,7 @@ d:\web app\
 
 ## Cập nhật 10/12/2026
 - **Nhạc (`public/music/*.mp3`) và sách Tự học (`public/apps/tu-hoc/`) đã chuyển sang kho riêng `phuclam142-dev/drphuclam-assets`** (GitHub Pages: https://phuclam142-dev.github.io/drphuclam-assets). `services/assetProxy.js` phục vụ chúng dưới địa chỉ cũ (`/music/...`, `/apps/tu-hoc/...`): file nào còn trong `public/` thì dùng tại chỗ, thiếu thì lấy từ kho assets. Thêm sách/nhạc mới: đẩy vào kho assets (nhạc thì thêm dòng vào `music/tracks.json`).
-- **Trang `/toa-thuoc/`**: đánh giá toa từ ảnh (Gemini, khóa ở biến `GEMINI_API_KEY` trên Render) + tra tương tác (quy tắc `public/toa-thuoc/rules.js`, DDInter tải phía server, nhãn FDA qua openFDA). Route: `routes/toaThuoc.js`.
+- **Đánh giá toa thuốc & Tra tương tác**: đã gộp vào **ToaMẫu Lâm Sàng** (`/apps/xu-tri-noi-tong-quat/index.html`, thay thế trang `/toa-thuoc/` trước đây); giữ backend API `/api/toa-thuoc` (`routes/toaThuoc.js`, Gemini với `GEMINI_API_KEY` trên Render + DDInter 2.0 + openFDA).
 - Tối ưu: nén gzip, cache file tĩnh, ảnh WebP + lazy load, HSTS/COOP/Permissions-Policy, cookie Secure ở production, file tải lên > 4MB đi Google Drive khi đã kết nối.
 - Render tự deploy khi có commit mới trên main (Auto-Deploy, GitHub App Render đã cài).
 

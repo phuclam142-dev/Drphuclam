@@ -30,4 +30,7 @@ assert.strictEqual(apps[1].downloadUrl, 'https://drive.google.com/drive/folders/
 assert.strictEqual(apps[2].downloadUrl, '');
 assert.strictEqual(apps[2].anh, '');
 fs.unlinkSync(tmp);
+
+assert(!raw.some(a => a.link_mo === '/toa-thuoc/'), 'data/app-thu-vi.json không được còn app /toa-thuoc/ đã gộp');
+assert(raw.some(a => a.link_mo === '/apps/xu-tri-noi-tong-quat/index.html'), 'data/app-thu-vi.json phải có ToaMẫu Lâm Sàng');
 console.log(`✓ app-thu-vi: ${raw.length} app trong data/app-thu-vi.json hợp lệ`);
