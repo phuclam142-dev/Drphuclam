@@ -113,6 +113,39 @@ assert(mig.medications.some(m => m.groups.includes('Nhóm Triptan')), 'migraine-
 const ast = seed.find(x => x.id === 'hen-phe-quan-kiem-soat-dai-han');
 assert(ast.medications.some(m => m.groups.includes('Hít kiểm soát nền (ICS / ICS-LABA)')), 'hen-phe-quan-kiem-soat-dai-han phải có nhóm Hít kiểm soát nền');
 
+// Kiểm tra an toàn lâm sàng: THA khẩn cấp/cấp cứu, cơn bão giáp, nhiễm khuẩn huyết, thai kỳ, đường dùng hít/xịt
+seed.filter(x => x.domain === 'noi').forEach(t => {
+  t.medications.forEach(m => {
+    if (/(respimat|xịt|hít|khí dung|mdi|dpi|bình xịt|ống hít)/i.test(m.name)) {
+      assert.notStrictEqual(m.dosage.trim(), 'Uống', `${t.id}: "${m.name}" không được ghi đường dùng là Uống`);
+    }
+  });
+});
+assert(i10.stageOrder.includes('THA nặng không triệu chứng (Khẩn cấp – không tổn thương cơ quan đích)'), 'I10 phải tách riêng phân độ THA khẩn cấp');
+assert(i10.stageOrder.includes('THA Cấp cứu (có tổn thương cơ quan đích cấp – ICU / Truyền TM)'), 'I10 phải tách riêng phân độ THA Cấp cứu');
+['Nicardipin', 'Labetalol', 'Esmolol', 'Nitroglycerin'].forEach(ivDrug => {
+  assert(i10.medications.some(m => new RegExp(ivDrug, 'i').test(m.name) && /tĩnh mạch|TM/i.test(m.dosage)), `I10 THA Cấp cứu phải có ${ivDrug} đường tĩnh mạch`);
+});
+const cc = seed.find(x => x.id === 'con-tang-huyet-ap-cap-cuu');
+assert.strictEqual(cc.icdCode, 'I16.1', 'con-tang-huyet-ap-cap-cuu phải mang mã I16.1');
+const ccNtg = cc.medications.find(m => /^Nitroglycerin/i.test(m.name));
+assert(/5–200 mcg\/phút/.test(ccNtg.quantity) && /200 mcg\/phút/.test(ccNtg.usage) && !/mcg\/kg\/min/i.test(ccNtg.usage), 'Nitroglycerin trong con-tang-huyet-ap-cap-cuu phải dùng liều 5–200 mcg/phút');
+const kc = seed.find(x => x.id === 'tang-huyet-ap-khan-cap');
+assert.strictEqual(kc.icdCode, 'I16.0', 'tang-huyet-ap-khan-cap phải mang mã I16.0');
+assert(kc.medications.some(m => /Amlodipine/i.test(m.name)), 'tang-huyet-ap-khan-cap phải ưu tiên thuốc uống tác dụng dài');
+assert(!kc.medications.some(m => /mỗi giờ đến tối đa 0\.8 mg/i.test(m.usage)), 'tang-huyet-ap-khan-cap không được giữ phác đồ nạp Clonidine mỗi giờ');
+const e05 = seed.find(x => x.id === 'E05');
+['Propylthiouracil', 'Lugol', 'Hydrocortison'].forEach(d => {
+  assert(e05.medications.some(m => new RegExp(d, 'i').test(m.name)), `E05 cơn bão giáp phải có ${d}`);
+});
+const n39 = seed.find(x => x.id === 'N39.0');
+assert(n39.medications.some(m => m.groups.includes('Nặng / nhiễm khuẩn huyết') && /tĩnh mạch/i.test(m.dosage)), 'N39.0 nhiễm khuẩn huyết phải dùng đường tĩnh mạch');
+const j18 = seed.find(x => x.id === 'J18');
+assert(j18.medications.some(m => /Azithromycin/i.test(m.name) && m.groups.includes('CURB-65 ≥3')), 'J18 CURB-65 ≥3 phải có phối hợp Azithromycin');
+const b18 = seed.find(x => x.id === 'B18.1');
+const pregMeds = b18.medications.filter(m => m.groups.includes('Phụ nữ có thai'));
+assert(pregMeds.length === 1 && /TDF|Tenofovir disoproxil/i.test(pregMeds[0].name) && !/^Entecavir/i.test(pregMeds[0].name), 'B18.1 phụ nữ có thai chỉ dùng TDF, không chứa Entecavir');
+
 // 4. Chạy thử toàn bộ <script> giao diện trong Node vm để chắc chắn không lỗi cú pháp & runtime
 const scriptStart = html.lastIndexOf('<script>');
 const scriptEnd = html.lastIndexOf('</script>');
