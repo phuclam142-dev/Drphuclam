@@ -96,6 +96,23 @@ assert(j45.medications.filter(m => /Budesonid\/formoterol/i.test(m.name)).every(
 const j44 = seed.find(x => x.id === 'J44');
 assert(j44.medications.filter(m => /Salbutamol/i.test(m.name)).every(m => m.dosage === 'Hít / Xịt đường thở'), 'J44 Salbutamol phải dùng đường Hít / Xịt đường thở');
 
+// Kiểm tra sắp xếp thuốc Nội khoa theo phân độ / nhóm thuốc (không còn kiểu 1st/2nd/3rd-line)
+seed.filter(x => x.domain === 'noi').forEach(t => {
+  assert(['stage', 'class'].includes(t.groupType), `${t.id}: thiếu groupType hợp lệ`);
+  t.medications.forEach((m, mi) => {
+    assert(Array.isArray(m.groups) && m.groups.length >= 1, `${t.id} thuốc #${mi}: thiếu mảng groups`);
+  });
+});
+assert(i20.stageOrder[0].startsWith('CCS I–II') && i20.stageOrder[1].startsWith('CCS II–III') && i20.stageOrder[2].startsWith('CCS IV'), 'I20 phải sắp xếp theo thứ tự CCS I–II -> CCS II–III -> CCS IV');
+const i10 = seed.find(x => x.id === 'I10');
+assert(i10.stageOrder.findIndex(s => /Độ 1 – nguy cơ thấp/i.test(s)) < i10.stageOrder.findIndex(s => /Độ 1 nguy cơ cao.*Độ 2/i.test(s)), 'I10: Độ 1 thấp phải trước Độ 2');
+assert(i10.stageOrder.findIndex(s => /Độ 1 nguy cơ cao.*Độ 2/i.test(s)) < i10.stageOrder.findIndex(s => /^Độ 3$/i.test(s)), 'I10: Độ 2 phải trước Độ 3');
+assert(i10.stageOrder.findIndex(s => /^Độ 3$/i.test(s)) < i10.stageOrder.findIndex(s => /Cấp cứu/i.test(s)), 'I10: Độ 3 phải trước THA Cấp cứu');
+const mig = seed.find(x => x.id === 'migraine-acute-treatment');
+assert(mig.medications.some(m => m.groups.includes('Nhóm Triptan')), 'migraine-acute-treatment phải có Nhóm Triptan');
+const ast = seed.find(x => x.id === 'hen-phe-quan-kiem-soat-dai-han');
+assert(ast.medications.some(m => m.groups.includes('Hít kiểm soát nền (ICS / ICS-LABA)')), 'hen-phe-quan-kiem-soat-dai-han phải có nhóm Hít kiểm soát nền');
+
 // 4. Chạy thử toàn bộ <script> giao diện trong Node vm để chắc chắn không lỗi cú pháp & runtime
 const scriptStart = html.lastIndexOf('<script>');
 const scriptEnd = html.lastIndexOf('</script>');
@@ -106,7 +123,12 @@ const noopEl = {
   addEventListener: () => {}, querySelector: () => noopEl, querySelectorAll: () => [],
   appendChild: () => {}, focus: () => {}, select: () => {}
 };
-const elById = id => id === 'toamau-seed-data' ? { textContent: JSON.stringify(seed) } : Object.assign({}, noopEl);
+const elsMap = {};
+const elById = id => {
+  if (id === 'toamau-seed-data') return { textContent: JSON.stringify(seed) };
+  if (!elsMap[id]) elsMap[id] = Object.assign({}, noopEl);
+  return elsMap[id];
+};
 const ctx = {
   document: {
     getElementById: elById,
@@ -123,5 +145,25 @@ const ctx = {
   setTimeout, clearTimeout
 };
 vm.runInNewContext(uiCode, ctx);
+assert(/Line of Therapy/.test(elsMap['detail-root'].innerHTML), 'Da liễu #L20 phải giữ nguyên Line of Therapy');
+
+// Kiểm tra render Nội khoa (#I20 và #migraine-acute-treatment) trong VM
+['#I20', '#migraine-acute-treatment'].forEach(h => {
+  const m2 = {};
+  const id2 = id => id === 'toamau-seed-data' ? { textContent: JSON.stringify(seed) } : (m2[id] || (m2[id] = Object.assign({}, noopEl)));
+  vm.runInNewContext(uiCode, {
+    document: { getElementById: id2, createElement: () => Object.assign({}, noopEl), body: noopEl, documentElement: { cloneNode: () => ({ querySelector: () => noopEl, outerHTML: '' }) } },
+    window: { addEventListener: () => {}, print: () => {} },
+    localStorage: { getItem: () => null, setItem: () => {} },
+    location: { hash: h },
+    history: { replaceState: () => {} },
+    navigator: {},
+    addEventListener: () => {},
+    setTimeout, clearTimeout
+  });
+  const htmlOut = m2['detail-root'].innerHTML;
+  assert(htmlOut.includes('stage-grid') && htmlOut.includes('med-group-row'), `${h}: phải hiển thị phân độ / nhóm thuốc (.stage-grid & .med-group-row)`);
+  assert(!/Line of Therapy|1st-line|2nd-line|3rd-line/.test(htmlOut), `${h}: không được hiển thị 1st-line/2nd-line/3rd-line ở phần Nội khoa`);
+});
 
 console.log(`✓ ToaMẫu hợp nhất v4.0: ${seed.length} phác đồ (${dermCount} Da liễu Lebwohl + ${noiCount} Nội khoa [39 BYT + ${cmdtCount} CMDT 2026]) hợp lệ và chạy sạch.`);
