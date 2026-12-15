@@ -410,6 +410,8 @@
     .rx-check-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
     .rx-img-prev { max-width: 100%; max-height: 300px; border-radius: 8px; margin-top: 10px; border: 1px solid var(--border); }
     .spin { display: inline-block; width: 13px; height: 13px; border: 2px solid var(--teal); border-top-color: transparent; border-radius: 50%; animation: toamauSpin 0.9s linear infinite; vertical-align: -2px; }
+    .secret-input { -webkit-text-security: disc; }
+    input[type="search"].search-input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
     @keyframes toamauSpin { to { transform: rotate(360deg); } }
     @media (max-width: 640px) {
       #rxTable thead { display: none; }
@@ -455,7 +457,7 @@
       <aside class="sidebar" id="sidebar" aria-label="Danh sách phác đồ">
         <div class="sidebar-controls">
           <div class="search-wrap">
-            <input id="search-input" class="search-input" type="text" placeholder="Tìm bệnh (Việt/Anh), ICD-10, thuốc... (phím /)" autocomplete="off" />
+            <input id="search-input" name="toamau-disease-filter" class="search-input" type="search" placeholder="Tìm bệnh (Việt/Anh), ICD-10, thuốc... (phím /)" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" data-form-type="other" />
             <button type="button" id="search-clear" class="search-clear" hidden aria-label="Xóa tìm kiếm">×</button>
           </div>
           <div class="ev-row">
@@ -606,8 +608,8 @@
           <p id="srv-stat" class="ix-warn"></p>
           <p class="ix-muted">Không bắt buộc nếu máy chủ đã cài khóa. Khóa riêng (nếu nhập) được ưu tiên dùng và chỉ lưu trong trình duyệt của máy này, không gửi về máy chủ web. Lấy khóa miễn phí tại aistudio.google.com → Get API key.</p>
           <div class="ix-grid2" style="margin-top:10px;">
-            <label class="ix-field">Khóa Gemini API<input id="gem-key" type="password" placeholder="AIza..." /></label>
-            <label class="ix-field">Model<input id="gem-model" placeholder="gemini-pro-latest" /></label>
+            <label class="ix-field">Khóa Gemini API<input id="gem-key" type="text" class="secret-input" placeholder="AIza..." autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" /></label>
+            <label class="ix-field">Model<input id="gem-model" placeholder="gemini-pro-latest" autocomplete="off" /></label>
           </div>
           <div class="ix-row" style="margin-top:12px;">
             <button type="button" class="btn btn-primary" id="btn-save-key">Lưu</button>
@@ -1594,7 +1596,14 @@
         saveOverrides();
         state.selectedId = getTemplates()[0]?.id || null;
         state.selectedLine = 'all'; state.checked = new Set(); state.selectionInitialized = false;
+        els.search.value = '';
+    window.addEventListener('pageshow', () => {
+      if (!state.query && els.search.value) {
+        els.search.value = '';
         renderAll();
+      }
+    });
+    renderAll();
         showToast('Đã xóa toa "' + tpl.diseaseName + '".');
       });
     }
@@ -1693,7 +1702,14 @@
       saveOverrides();
       state.selectedId = id; state.selectedLine = 'all'; state.checked = new Set(); state.selectionInitialized = false; state.mobileDetail = true;
       closeModal();
-      renderAll();
+      els.search.value = '';
+    window.addEventListener('pageshow', () => {
+      if (!state.query && els.search.value) {
+        els.search.value = '';
+        renderAll();
+      }
+    });
+    renderAll();
       showToast('Đã lưu toa "' + record.diseaseName + '".');
     });
 
@@ -1704,14 +1720,28 @@
       if (!btn) return;
       state.domain = btn.getAttribute('data-domain');
       state.group = 'Tất cả';
-      renderAll();
+      els.search.value = '';
+    window.addEventListener('pageshow', () => {
+      if (!state.query && els.search.value) {
+        els.search.value = '';
+        renderAll();
+      }
+    });
+    renderAll();
     });
     els.group.addEventListener('change', () => { state.group = els.group.value; renderList(); renderFilters(); });
     els.evGroup.addEventListener('click', e => {
       const btn = e.target.closest('[data-ev]');
       if (!btn) return;
       state.evidence = btn.getAttribute('data-ev');
-      renderAll();
+      els.search.value = '';
+    window.addEventListener('pageshow', () => {
+      if (!state.query && els.search.value) {
+        els.search.value = '';
+        renderAll();
+      }
+    });
+    renderAll();
     });
     els.resetBtn.addEventListener('click', () => { state.query=''; els.search.value=''; state.domain='all'; state.group='Tất cả'; state.evidence='Tất cả'; renderAll(); });
     els.list.addEventListener('click', e => {
@@ -1723,7 +1753,14 @@
       state.selectionInitialized = false;
       state.mobileDetail = true;
       try { history.replaceState(null, '', '#' + encodeURIComponent(state.selectedId)); } catch {}
-      renderAll();
+      els.search.value = '';
+    window.addEventListener('pageshow', () => {
+      if (!state.query && els.search.value) {
+        els.search.value = '';
+        renderAll();
+      }
+    });
+    renderAll();
     });
     document.getElementById('btn-mobile-back').addEventListener('click', () => { state.mobileDetail = false; renderAll(); });
     document.getElementById('brand-link').addEventListener('click', e => { e.preventDefault(); state.mobileDetail = false; renderAll(); });
@@ -1747,7 +1784,14 @@
           overrides.seedVersion = SEED_VERSION;
           saveOverrides();
           state.selectedId = arr[0]?.id || null; state.selectedLine = 'all'; state.checked = new Set(); state.selectionInitialized = false;
-          renderAll();
+          els.search.value = '';
+    window.addEventListener('pageshow', () => {
+      if (!state.query && els.search.value) {
+        els.search.value = '';
+        renderAll();
+      }
+    });
+    renderAll();
           showToast('Đã nhập ' + arr.length + ' phác đồ từ JSON.');
         } catch { showToast('Tệp JSON không hợp lệ.'); }
       };
@@ -2368,7 +2412,14 @@
         state.selectionInitialized = false;
         state.mobileDetail = true;
         switchView('toamau');
+        els.search.value = '';
+    window.addEventListener('pageshow', () => {
+      if (!state.query && els.search.value) {
+        els.search.value = '';
         renderAll();
+      }
+    });
+    renderAll();
       }
     });
     window.addEventListener('keydown', e => {
@@ -2377,6 +2428,13 @@
       } else if (e.key === 'Escape') { closeModal(); }
     });
 
+    els.search.value = '';
+    window.addEventListener('pageshow', () => {
+      if (!state.query && els.search.value) {
+        els.search.value = '';
+        renderAll();
+      }
+    });
     renderAll();
   })();
   </script>
