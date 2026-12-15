@@ -193,7 +193,8 @@ async function getCalibrationHints(specialty, bodySites = [], primaryLesions = [
 }
 
 const MODEL_RE = /^[a-z0-9.\-]+$/i;
-const DEFAULT_MODEL = 'gemini-pro-latest';
+const DEFAULT_MODEL = 'gemini-2.5-flash';
+const FALLBACK_MODELS = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash'];
 const DAILY_LIMIT = Math.max(1, Number(process.env.DERMASPEC_DAILY_LIMIT) || 30);
 
 const SKIN_IDS = [
@@ -347,11 +348,20 @@ function resolveGeminiAuth(req, res) {
   return { apiKey: serverKey, isUserKey: false };
 }
 
-async function callGemini({ apiKey, systemInstruction, contents, schema, temperature = 0.2 }) {
-  const model = String(process.env.GEMINI_MODEL || DEFAULT_MODEL).trim();
-  if (!MODEL_RE.test(model)) {
-    throw Object.assign(new Error('GEMINI_MODEL không hợp lệ'), { status: 500 });
+function buildModelChain() {
+  const envModel = String(process.env.GEMINI_MODEL || '').trim();
+  const list = [];
+  if (envModel && envModel !== 'gemini-pro-latest' && MODEL_RE.test(envModel)) {
+    list.push(envModel);
   }
+  for (const m of FALLBACK_MODELS) {
+    if (!list.includes(m)) list.push(m);
+  }
+  return list;
+}
+
+async function callGemini({ apiKey, systemInstruction, contents, schema, temperature = 0.2 }) {
+  const models = buildModelChain();
   const baseUrl = String(process.env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com').replace(/\/+$/, '');
   const body = {
     contents,
@@ -365,33 +375,38 @@ async function callGemini({ apiKey, systemInstruction, contents, schema, tempera
     body.generationConfig.responseSchema = schema;
   }
 
-  let r;
-  for (let i = 0; i < 3; i++) {
-    r = await fetch(`${baseUrl}/v1beta/models/${model}:generateContent`, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'x-goog-api-key': apiKey
-      },
-      body: JSON.stringify(body),
-      signal: AbortSignal.timeout(110000)
-    });
-    if (r.ok || ![503, 429].includes(r.status)) break;
-    await new Promise(ok => setTimeout(ok, 2000 * (i + 1)));
+  let lastRes = null;
+  let lastJson = {};
+  let sawBusy = false;
+
+  for (let round = 0; round < 2; round++) {
+    for (const model of models) {
+      lastRes = await fetch(`${baseUrl}/v1beta/models/${model}:generateContent`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'x-goog-api-key': apiKey
+        },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(110000)
+      });
+      lastJson = await lastRes.json().catch(() => ({}));
+      if (lastRes.ok) {
+        const parts = lastJson?.candidates?.[0]?.content?.parts || [];
+        const text = parts.filter(p => !p.thought).map(p => p.text || '').join('').trim();
+        if (text) return text;
+        const reason = lastJson?.candidates?.[0]?.finishReason || lastJson?.promptFeedback?.blockReason || 'không rõ';
+        throw Object.assign(new Error(`AI không trả nội dung (${reason})`), { status: 502 });
+      }
+      if (lastRes.status === 503) sawBusy = true;
+      if (![429, 404, 503].includes(lastRes.status)) break;
+    }
+    if (!sawBusy || lastRes?.status !== 503) break;
+    await new Promise(ok => setTimeout(ok, 1500));
   }
 
-  const j = await r.json().catch(() => ({}));
-  if (!r.ok) {
-    const msg = j?.error?.message || `Gemini trả về mã HTTP ${r.status}`;
-    throw Object.assign(new Error(msg), { status: r.status });
-  }
-  const parts = j?.candidates?.[0]?.content?.parts || [];
-  const text = parts.filter(p => !p.thought).map(p => p.text || '').join('').trim();
-  if (!text) {
-    const reason = j?.candidates?.[0]?.finishReason || j?.promptFeedback?.blockReason || 'không rõ';
-    throw Object.assign(new Error(`AI không trả nội dung (${reason})`), { status: 502 });
-  }
-  return text;
+  const msg = lastJson?.error?.message || `Gemini trả về mã HTTP ${lastRes?.status || 502}`;
+  throw Object.assign(new Error(msg), { status: lastRes?.status || 502 });
 }
 
 function parseJsonResponse(text) {
@@ -627,7 +642,7 @@ router.get('/health', (req, res) => {
     ok: true,
     statelessPrivacyMode: true,
     aiAvailable: Boolean(process.env.GEMINI_API_KEY),
-    model: process.env.GEMINI_MODEL || DEFAULT_MODEL,
+    model: buildModelChain()[0],
     dailyLimitPerIp: DAILY_LIMIT,
     remainingToday: getRemainingQuota(req)
   });

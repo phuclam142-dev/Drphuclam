@@ -85,6 +85,34 @@ const V2_ENGINE_HELPER = `
   window.__dsV2EngineReady=true;
   window.__dsGetUserGeminiKey=function(){try{return localStorage.getItem("dermaspec_user_gemini_key")||""}catch{return""}};
   window.__dsSetUserGeminiKey=function(k){try{k?localStorage.setItem("dermaspec_user_gemini_key",String(k).trim()):localStorage.removeItem("dermaspec_user_gemini_key")}catch{}};
+  window.__dsOpenGeminiSideTab=function(){
+    const ctx=(typeof window.__dermaspecGetStudyContext==="function"&&window.__dermaspecGetStudyContext())||"";
+    const prompt=[
+      "=== CA BỆNH DERMASPEC VN — NHỜ GEMINI PHÂN TÍCH & HỌC CÙNG ===",
+      "Hãy đọc ảnh sang thương tôi dán kèm (nếu có) và dữ liệu lâm sàng bên dưới:",
+      "1) Mô tả chi tiết sang thương nguyên phát, thứ phát, bờ giới hạn, màu sắc, phân bố.",
+      "2) Đưa ra 3–4 chẩn đoán sơ bộ/phân biệt (kèm % tự tin) và xét nghiệm cần làm (KOH, Wood, Dermoscopy, sinh thiết...).",
+      "3) Đối chiếu với kết quả của App DermaSpec (nếu có) rồi MỜI TÔI CÙNG PHÂN TÍCH CẢ 2 qua từng câu hỏi ngắn.",
+      "",
+      ctx
+    ].filter(Boolean).join("\\n");
+    try{
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(prompt).catch(()=>{})}
+      else{
+        const ta=document.createElement("textarea");ta.value=prompt;ta.style.position="fixed";ta.style.opacity="0";
+        document.body.appendChild(ta);ta.select();try{document.execCommand("copy")}catch{}ta.remove();
+      }
+    }catch{}
+    const url="https://gemini.google.com/app";
+    const isMob=/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
+    if(isMob){window.open(url,"_blank","noopener");return true;}
+    const sw=window.screen.availWidth||1440,sh=window.screen.availHeight||900;
+    const w=Math.max(420,Math.min(560,Math.round(sw*0.36)));
+    const left=(window.screen.availLeft||0)+sw-w;
+    const win=window.open(url,"bslamGeminiSide","popup=yes,width="+w+",height="+sh+",left="+left+",top=0");
+    if(!win)window.open(url,"_blank","noopener");
+    return true;
+  };
   window.__dsCopyFirstImage=async function(imgs){
     if(!imgs||!imgs.length)throw new Error("Chưa có ảnh sang thương.");
     const item=imgs[0];
@@ -613,6 +641,7 @@ const QUICK_ACTION_BAR = `
     (0,L.jsx)("button",{type:"button",disabled:U,onClick:()=>void runBothAnalyses(),className:"ds-v2-btn ds-v2-btn-both",children:U?"⏳ Đang phân tích...":"⚡ Phân tích Cả 2 (App + Gemini)"}),
     ((!a&&Tn.aiAvailable)||Boolean(dsUserKey))&&(0,L.jsx)("button",{type:"button",disabled:U||(!dsUserKey&&Tn.remainingToday<=0),onClick:()=>void _u(),className:"ds-v2-btn ds-v2-btn-ai",children:"✨ Chỉ Gemini Thị giác"}),
     (0,L.jsx)("button",{type:"button",disabled:U,onClick:()=>void Tl(),className:"ds-v2-btn ds-v2-btn-off",children:"🔬 Chỉ App Ngoại tuyến (76 bệnh)"}),
+    (0,L.jsx)("button",{type:"button",onClick:()=>{window.__dsOpenGeminiSideTab();r("Đã chép ca bệnh vào bộ nhớ tạm & mở Gemini ở tab phụ — bấm Ctrl+V (và dán ảnh nếu có) vào ô chat Gemini!");},className:"ds-v2-btn ds-v2-btn-ghost",title:"Tự chép dữ liệu ca bệnh và mở Gemini ở cửa sổ bên cạnh",children:"↗ Mở Gemini tab phụ"}),
     dsAiRes&&dsAiRes.goiYSangThuongTuAnh&&(0,L.jsx)("button",{type:"button",onClick:()=>applyAiSuggestions(dsAiRes),className:"ds-v2-btn ds-v2-btn-ghost",children:"🪄 Điền sang thương AI đọc vào phiếu"})
   ]})
 ]})})
@@ -695,7 +724,10 @@ const CO_LEARN_PANEL = `
       (0,L.jsxs)("div",{className:"flex flex-wrap items-center gap-2",children:[
         (0,L.jsx)("button",{type:"button",disabled:dsCoLoading,onClick:()=>void submitCoLearnReview(),className:"ds-v2-btn ds-v2-btn-both",children:dsCoLoading?"⏳ Gemini đang chấm & phản biện...":"🎓 Nhờ Gemini Học cùng chấm & phản biện bài phân tích của tôi"})
       ]}),
-      dsCoErr&&(0,L.jsx)("p",{className:"text-xs text-red-700 bg-red-50 border border-red-200 rounded-md px-3 py-2",children:dsCoErr}),
+      dsCoErr&&(0,L.jsxs)("div",{className:"text-xs text-red-700 bg-red-50 border border-red-200 rounded-md px-3 py-2 flex flex-wrap items-center justify-between gap-2",children:[
+        (0,L.jsx)("span",{children:dsCoErr}),
+        (0,L.jsx)("button",{type:"button",onClick:()=>{window.__dsOpenGeminiSideTab();r("Đã chép ca bệnh & mở Gemini ở tab phụ — bấm Ctrl+V vào ô chat Gemini!");},className:"ds-v2-btn ds-v2-btn-ghost",children:"↗ Mở Gemini tab phụ"})
+      ]}),
       dsCoReview&&(0,L.jsxs)("div",{className:"bg-blue-50/60 border border-blue-200 rounded-lg p-3.5 space-y-2 text-xs",children:[
         (0,L.jsxs)("div",{className:"flex flex-wrap items-center justify-between gap-2",children:[
           (0,L.jsx)("span",{className:"font-bold text-blue-950",children:"📊 Đánh giá tư duy lâm sàng: "+dsCoReview.diemTuDuyLamSang+"/100 ("+dsCoReview.xepLoai+")"}),

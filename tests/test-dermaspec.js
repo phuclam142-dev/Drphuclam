@@ -19,6 +19,7 @@ async function run() {
   assert(html.includes('dermaspec-gemini-study-slot'), 'Thiếu khe gắn nút Mời Gemini học cùng');
   assert(html.includes('__dermaspecGetStudyContext'), 'Thiếu hàm __dermaspecGetStudyContext');
   assert(html.includes('__dsComputeLearningBoost'), 'Thiếu hàm __dsComputeLearningBoost');
+  assert(html.includes('__dsOpenGeminiSideTab'), 'Thiếu hàm __dsOpenGeminiSideTab');
   assert(!html.includes('split(/s+/)'), 'Không được để regex split(/s+/) bị mất backslash');
   assert(html.includes('/api/dermaspec/feedback'), 'Thiếu kết nối /api/dermaspec/feedback');
   assert(html.includes('/api/dermaspec/learning-memory'), 'Thiếu kết nối /api/dermaspec/learning-memory');
@@ -124,11 +125,17 @@ async function run() {
 
   // --- Phần 3: Kiểm tra E2E HTTP routes/dermaspec.js với mock Gemini server ---
   let lastMockReq = null;
+  let failPrimaryModel429 = false;
   const mockGemini = http.createServer((req, res) => {
     let raw = '';
     req.on('data', c => { raw += c; });
     req.on('end', () => {
       lastMockReq = { url: req.url, headers: req.headers, body: JSON.parse(raw || '{}') };
+      if (failPrimaryModel429 && req.url.includes('/models/gemini-2.5-flash:')) {
+        res.writeHead(429, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ error: { message: 'Quota exceeded, limit: 0, model: gemini-2.5-flash' } }));
+        return;
+      }
       const txt = JSON.stringify(lastMockReq.body);
       let payload;
       if (txt.includes('BÀI TỰ PHÂN TÍCH & ĐỐI CHIẾU CẢ 2')) {
@@ -408,7 +415,8 @@ async function run() {
     assert(Array.isArray(j.cases) && j.cases.length >= 1);
     assert.strictEqual(j.cases[0].confirmedDiseaseId, 'nam-da-than');
 
-    // 10. Gọi lại /api/dermatology/analyze -> Gemini nhận được kinh nghiệm đã xác nhận (Few-Shot Calibration)
+    // 10. Gọi lại /api/dermatology/analyze -> Gemini nhận được kinh nghiệm đã xác nhận (Few-Shot Calibration) + tự động fallback model khi 429
+    failPrimaryModel429 = true;
     r = await fetch(`${base}/dermatology/analyze`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -417,7 +425,9 @@ async function run() {
         intake: { bodySites: ['Cẳng tay phải'], primaryLesions: ['Mảng hình khuyên bờ gờ cao'] }
       })
     });
+    failPrimaryModel429 = false;
     assert.strictEqual(r.status, 200);
+    assert(lastMockReq.url.includes('gemini-2.5-flash-lite'), 'Phải tự động fallback sang gemini-2.5-flash-lite khi model chính trả 429');
     assert(
       JSON.stringify(lastMockReq.body).includes('KINH NGHIỆM LÂM SÀNG ĐÃ ĐƯỢC BÁC SĨ XÁC NHẬN'),
       'Prompt gửi Gemini phải chứa kinh nghiệm lâm sàng đã được xác nhận'
