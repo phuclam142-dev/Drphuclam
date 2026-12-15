@@ -258,7 +258,7 @@ const V2_ENGINE_HELPER = `
       if(/vảy/.test(text))sec["Vảy cám mịn / da khô bong vảy"]=18;
       if(/loét|trợt/.test(text))sec["Vết loét tái phát khó lành"]=20;
       const siteKws=sites.slice(0,5).map(s=>({kw:s.toLowerCase().split(",")[0].trim(),weight:20})).filter(x=>x.kw.length>=2);
-      const nameWords=d.tenBenh.toLowerCase().replace(/[()–-]/g," ").split(/\s+/).filter(w=>w.length>=3).slice(0,4);
+      const nameWords=d.tenBenh.toLowerCase().replace(/[()–-]/g," ").split(/\\s+/).filter(w=>w.length>=3).slice(0,4);
       const textKws=nameWords.map(w=>({kw:w,weight:18,reason:"Từ khóa lâm sàng khớp "+d.tenBenh}));
       let vis=[48,34,16,14,12,12,34,18,12];
       if(d.soDoHinhThaiId==="vesicle")vis=[58,28,14,16,12,48,38,10,10];
@@ -290,12 +290,18 @@ html = replaceExact(
   'insert-v2-helper'
 );
 
-// Tự động điền sang thương từ điểm ảnh trong bk() khi người dùng chưa tích ô nào
+// Tự động điền sang thương từ điểm ảnh trong bk() khi người dùng chưa tích ô nào (tránh TDZ: xử lý i sau khi let i=... đã khởi tạo)
 html = replaceExact(
   html,
   'e.length===0&&e.push({tenSangThuong:`Ch\\u01B0a t\\xEDch ch\\u1ECDn sang th\\u01B0\\u01A1ng nguy\\xEAn ph\\xE1t (tham chi\\u1EBFu ${t.tenBenh})`',
-  'if(e.length===0&&a&&a.analyzedCount>0){let _inf=window.__dsInferLesionsFromPixels(a);e=_inf.primary;if(i.length===0)i=_inf.secondary;}e.length===0&&e.push({tenSangThuong:`Ch\\u01B0a t\\xEDch ch\\u1ECDn sang th\\u01B0\\u01A1ng nguy\\xEAn ph\\xE1t (tham chi\\u1EBFu ${t.tenBenh})`',
-  'bk-infer-pixels'
+  'if(e.length===0&&a&&a.analyzedCount>0){let _inf=window.__dsInferLesionsFromPixels(a);if(_inf.primary.length)e=_inf.primary;}e.length===0&&e.push({tenSangThuong:`Ch\\u01B0a t\\xEDch ch\\u1ECDn sang th\\u01B0\\u01A1ng nguy\\xEAn ph\\xE1t (tham chi\\u1EBFu ${t.tenBenh})`',
+  'bk-infer-primary'
+);
+html = replaceExact(
+  html,
+  'return{primary:e,secondary:i}}async function wb(',
+  'if(i.length===0&&a&&a.analyzedCount>0){let _inf2=window.__dsInferLesionsFromPixels(a);if(_inf2.secondary.length)i=_inf2.secondary;}return{primary:e,secondary:i}}async function wb(',
+  'bk-infer-secondary'
 );
 
 // Nâng trọng số ảnh & cho phép độ tự tin hợp lý khi chỉ tải ảnh ở wb()

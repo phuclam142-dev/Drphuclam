@@ -19,8 +19,77 @@ async function run() {
   assert(html.includes('dermaspec-gemini-study-slot'), 'Thiếu khe gắn nút Mời Gemini học cùng');
   assert(html.includes('__dermaspecGetStudyContext'), 'Thiếu hàm __dermaspecGetStudyContext');
   assert(html.includes('__dsComputeLearningBoost'), 'Thiếu hàm __dsComputeLearningBoost');
+  assert(!html.includes('split(/s+/)'), 'Không được để regex split(/s+/) bị mất backslash');
   assert(html.includes('/api/dermaspec/feedback'), 'Thiếu kết nối /api/dermaspec/feedback');
   assert(html.includes('/api/dermaspec/learning-memory'), 'Thiếu kết nối /api/dermaspec/learning-memory');
+
+  // --- Phần 1b: Chạy thật bk() và wb() trong sandbox vm (bắt lỗi TDZ/runtime Ngoại tuyến) ---
+  const iDn = html.indexOf('var Dn=[{id:"vay-nen-mang"');
+  const iJxg = html.indexOf('u-hat-vang-tre-em-jxg', iDn);
+  const iDnEnd = html.indexOf('];', iJxg) + 2;
+  const iDollarY = html.indexOf('function $y(');
+  const iKl = html.indexOf('async function kl(');
+  const iFk = html.indexOf('function fk(');
+  const iPk = html.indexOf('var pk=[');
+  const iYk = html.indexOf('function yk(');
+  const iWbEnd = html.indexOf('var L=un(Nn(),1)', iYk);
+  const iHd = html.indexOf('function hd(){', iWbEnd);
+  const iKk = html.indexOf('async function kk(', iHd);
+
+  const storage = {};
+  const sandbox = {
+    window: null,
+    localStorage: {
+      getItem: k => (k in storage ? storage[k] : null),
+      setItem: (k, v) => { storage[k] = String(v); },
+      removeItem: k => { delete storage[k]; }
+    },
+    kl: async imgs => (imgs && imgs.length ? {
+      analyzedCount: imgs.length, usedRoiCount: 1,
+      erythemaIndex: 62, scaleRoughnessIndex: 55, whiteDepigmentationRatio: 12,
+      yellowCrustRatio: 8, annularRingScore: 48, specularVesicleScore: 6,
+      borderContrastScore: 58, darkPigmentRatio: 14, hypopigmentationContrast: 10,
+      summaryNotes: ['Đo ảnh giả lập thành công.']
+    } : null)
+  };
+  sandbox.window = sandbox;
+  vm.createContext(sandbox);
+  const iPkOnlyEnd = html.indexOf('function yk(', iPk);
+  const cleanEngine = [
+    html.slice(iDn, iDnEnd),
+    html.slice(iDollarY, iKl),
+    html.slice(iFk, iPk),
+    html.slice(iPk, iPkOnlyEnd),
+    html.slice(iYk, iWbEnd),
+    html.slice(iHd, iKk)
+  ].join('\n');
+  vm.runInContext(cleanEngine, sandbox);
+
+  // Test 1b-1: Chỉ có ảnh, chưa tích sang thương & chưa chọn vị trí (trường hợp từng bị TDZ ReferenceError)
+  const imgOnlyRes = await sandbox.wb([{ dataUrl: 'data:image/jpeg;base64,AA==' }], sandbox.hd());
+  assert(imgOnlyRes && Array.isArray(imgOnlyRes.chanDoanSoBo) && imgOnlyRes.chanDoanSoBo.length === 4, 'wb() ảnh-only phải trả 4 chẩn đoán');
+  assert(imgOnlyRes.sangThuongNguyenPhat.length >= 1, 'bk() phải tự suy luận sang thương nguyên phát từ ảnh');
+  assert(imgOnlyRes.sangThuongThuPhat.length >= 1, 'bk() phải tự suy luận sang thương thứ phát từ ảnh');
+  assert(imgOnlyRes.huongDieuTri && Array.isArray(imgOnlyRes.huongDieuTri.dieuTriTaiCho), 'phacDoBoYTe phải được chuẩn hóa cho cả 76 bệnh');
+
+  // Test 1b-2: Dạy 1 ca vào localStorage -> wb() cộng điểm học hỏi
+  sandbox.window.__dsAddLearnedCase({
+    confirmedDiseaseId: 'nam-da-than',
+    confirmedDiseaseName: 'Nấm da thân',
+    bodySites: ['Cẳng tay phải'],
+    primaryLesions: ['Mảng hình khuyên bờ gờ cao'],
+    pixelVector: [62, 55, 12, 8, 48, 6, 58, 14, 10],
+    clinicalPearl: 'Soi KOH dương tính'
+  });
+  const intake2 = sandbox.hd();
+  intake2.bodySites = ['Cẳng tay phải'];
+  intake2.primaryLesions = ['Mảng hình khuyên bờ gờ cao'];
+  const learnedRes = await sandbox.wb([{ dataUrl: 'data:image/jpeg;base64,AA==' }], intake2);
+  assert.strictEqual(learnedRes.chanDoanSoBo[0].maTuDienKhuyenNghi, 'nam-da-than');
+  assert(
+    learnedRes.chanDoanSoBo[0].luanDiemUngHo.some(x => x.includes('Học từ 1 ca đã xác nhận')),
+    'wb() phải ghi nhận luận điểm học từ ca đã xác nhận'
+  );
   assert(!html.includes('function rd(){let[n,t]=(0,Rn.useState)("assess"),a=!0,'), 'Không được gán cứng a=!0 trong rd()');
   assert(html.includes('window.location.protocol==="file:"'), 'Thiếu kiểm tra protocol file: động');
 
