@@ -356,6 +356,26 @@ async function initDb() {
       key TEXT PRIMARY KEY,
       value TEXT NOT NULL
     );
+
+    CREATE TABLE IF NOT EXISTS dermaspec_feedback (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      specialty TEXT NOT NULL DEFAULT 'da-lieu',
+      confirmed_disease_id TEXT DEFAULT '',
+      confirmed_disease_name TEXT NOT NULL,
+      confirmation_basis TEXT DEFAULT '',
+      app_top_id TEXT DEFAULT '',
+      app_top_name TEXT DEFAULT '',
+      ai_top_id TEXT DEFAULT '',
+      ai_top_name TEXT DEFAULT '',
+      body_sites_json TEXT DEFAULT '[]',
+      primary_lesions_json TEXT DEFAULT '[]',
+      secondary_lesions_json TEXT DEFAULT '[]',
+      symptoms_json TEXT DEFAULT '[]',
+      distribution_json TEXT DEFAULT '[]',
+      pixel_vector_json TEXT DEFAULT 'null',
+      clinical_pearl TEXT DEFAULT '',
+      created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+    );
   `);
 
   const safeAlter = async (sql) => { try { await wrapper.exec(sql); } catch (e) { /* already exists */ } };

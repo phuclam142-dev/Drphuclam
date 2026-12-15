@@ -73,6 +73,9 @@ async function startServer() {
   // Đánh giá toa thuốc: proxy Gemini (tự đặt giới hạn body 8mb nên mount trước express.json)
   app.use('/api/toa-thuoc', require('./routes/toaThuoc'));
 
+  // DermaSpec VN: phân tích sang thương bằng Gemini Vision & Học cùng Gemini (giới hạn body 12mb, mount trước express.json)
+  app.use('/api', require('./routes/dermaspec'));
+
   app.use(express.json());
   app.use(express.urlencoded({ extended: true }));
 

@@ -6,7 +6,8 @@
 (function () {
   if (window.__bslamGeminiLoaded) return;
   var pathname = location.pathname || '';
-  var isStudyApp = /^\/apps\/(tu-hoc\/|acls-trainer\.html)/.test(pathname);
+  var isDermaSpec = /^\/apps\/dermaspec(\/|$)/.test(pathname);
+  var isStudyApp = /^\/apps\/(tu-hoc\/|acls-trainer\.html|dermaspec(\/|$))/.test(pathname);
   var isStudyViewer = /^\/(tu-hoc|tu-hoc-noi-khoa|tu-hoc-tham-my-noi-khoa|acls-trainer)(\/|$)/.test(pathname);
   if (!isStudyApp && !isStudyViewer) return;
   window.__bslamGeminiLoaded = true;
@@ -81,6 +82,36 @@
     }
   ];
 
+  var DERMASPEC_MODES = [
+    {
+      title: '🔬 Học cùng & Nhờ tôi phân tích Cả 2 (Sang thương + App & Gemini)',
+      desc: 'Đối chiếu kết quả của App với Gemini và mời bạn phân tích từng bước',
+      task: 'Hãy đóng vai Giảng viên Da liễu đồng hành cùng tôi trên ca DermaSpec VN này: (1) Đọc độc lập sang thương cơ bản (nguyên phát, thứ phát, bờ, màu sắc, phân bố) từ dữ liệu/ảnh đính kèm, (2) Đặt kết quả đó cạnh phân tích của App DermaSpec & AI Thị giác (nếu có), (3) MỜI TÔI CÙNG PHÂN TÍCH CẢ 2 qua từng câu hỏi Socratic ngắn trước khi chốt chẩn đoán cuối cùng.'
+    },
+    {
+      title: '👁️ Tập đọc Sang thương cơ bản (Socratic — Không lộ đáp án ngay)',
+      desc: 'Hỏi từng bước nguyên phát, thứ phát, bờ, màu sắc trước khi nhận xét',
+      task: 'Hãy đóng vai Giảng viên Da liễu (Socratic Tutor) hướng dẫn tôi tập đọc sang thương: KHÔNG vội đưa ra chẩn đoán cuối cùng; hãy hỏi tôi lần lượt từng bước về sang thương nguyên phát, sang thương thứ phát, bờ giới hạn, màu sắc, phân bố và 3 chẩn đoán phân biệt rồi mới nhận xét chi tiết.'
+    },
+    {
+      title: '⚖️ Biện luận Chẩn đoán phân biệt & Cận lâm sàng (KOH / Wood / Dermoscopy / Sinh thiết)',
+      desc: 'Phân tích lý do loại trừ và chọn xét nghiệm khẳng định tối ưu',
+      task: 'Dựa trên ca lâm sàng DermaSpec đang mở, hãy biện luận chi tiết chẩn đoán phân biệt giữa các bệnh hàng đầu (nêu rõ đặc điểm hình thái & vị trí giải phẫu giúp phân định), đồng thời chỉ định đúng cận lâm sàng khẳng định (soi tươi KOH, đèn Wood, soi da Dermoscopy/Trichoscopy/Onychoscopy, Tzanck hay sinh thiết da).'
+    },
+    {
+      title: '💊 Đối chiếu Phác đồ Bộ Y tế / Bolognia & Chọn dạng bào chế thuốc bôi',
+      desc: 'Thuốc bôi theo giai đoạn cấp/mạn, liều toàn thân và cảnh báo corticoid',
+      task: 'Hãy đối chiếu phác đồ điều trị chuẩn (QĐ 75/QĐ-BYT, QĐ 5185–5186/QĐ-BYT, Bolognia) cho ca bệnh này: phân tích lựa chọn dạng bào chế thuốc bôi phù hợp giai đoạn (dung dịch/hồ/kem/mỡ), chỉ định thuốc toàn thân nếu cần, và lưu ý cảnh báo nếu bệnh nhân đã tự bôi corticoid.'
+    },
+    {
+      title: '✍️ Chấm bài tự phân tích ca lâm sàng theo Rubric 10 điểm',
+      desc: 'Nhận xét phần mô tả sang thương, chẩn đoán & xử trí của bạn',
+      task: 'Hãy đọc phần tự phân tích sang thương, chẩn đoán và đối chiếu cả 2 hệ thống của tôi trong ngữ cảnh ca bệnh bên dưới, sau đó chấm điểm theo thang Rubric 10 điểm: nêu rõ các chi tiết hình thái tôi đọc đúng, các điểm bỏ sót/cần chỉnh và gợi ý lập luận chuẩn.'
+    }
+  ];
+
+  var ACTIVE_MODES = isDermaSpec ? DERMASPEC_MODES : MODES;
+
   function textWithoutButton(el) {
     var clone = el.cloneNode(true);
     var w = clone.querySelectorAll('.bslam-gemini-wrap');
@@ -93,6 +124,25 @@
   }
 
   function buildLessonPrompt(modeTask) {
+    if (isDermaSpec && typeof window.__dermaspecGetStudyContext === 'function') {
+      try {
+        var ctx = String(window.__dermaspecGetStudyContext() || '').trim();
+        if (ctx) {
+          return [
+            '=== NGỮ CẢNH CA BỆNH DERMASPEC VN (WEBSITE BS. NGÔ VĂN PHÚC LÂM) ===',
+            '• Đường dẫn: ' + window.location.href,
+            '',
+            '=== YÊU CẦU HỖ TRỢ HỌC TẬP ===',
+            modeTask,
+            '',
+            '💡 Lưu ý: Nếu bạn có tải ảnh sang thương lên DermaSpec, hãy bấm nút "Chép ảnh sang thương" trên thanh công cụ rồi dán (Ctrl+V) vào khung chat Gemini để Gemini nhìn trực tiếp ảnh cùng dữ kiện dưới đây.',
+            '',
+            ctx
+          ].join('\n');
+        }
+      } catch (e) { /* fallback về đọc DOM */ }
+    }
+
     var doc = frameDoc() || document;
     var bookTitleEl = bookFrame && document.querySelector('.wrapper-page h1');
     var titleEl = doc.querySelector('main h1, main h2, h1, .lesson-title, .chapter-title, h2');
@@ -238,7 +288,7 @@
     var menu = document.createElement('div');
     menu.className = 'bslam-gemini-menu';
 
-    MODES.forEach(function (m) {
+    ACTIVE_MODES.forEach(function (m) {
       var item = document.createElement('button');
       item.type = 'button';
       item.className = 'bslam-gemini-item';
@@ -306,6 +356,10 @@
       if (!bookFrame) return null;
       var h = document.querySelector('.wrapper-page h1');
       return h ? [h, 'append'] : null;
+    }
+    if (isDermaSpec) {
+      var dsSlot = document.getElementById('dermaspec-gemini-study-slot');
+      if (visible(dsSlot)) return [dsSlot, 'append'];
     }
     var act = document.querySelector('header .top-actions, .topbar .top-actions');
     if (visible(act)) return [act, 'prepend'];

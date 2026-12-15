@@ -13,7 +13,7 @@
     "validate:gia-lap": "node scripts/validate-gia-lap.js",
     "backup": "node scripts/pull-backup-from-turso.js",
     "backup:force": "node scripts/pull-backup-from-turso.js --force",
-    "test": "node tests/test-app-thu-vi.js && node tests/test-xu-tri-noi-tong-quat.js && node scripts/validate-gia-lap.js && node tests/test-gia-lap.js && node tests/verify.js && node tests/test-turso.js && node tests/test-gdrive-security.js"
+    "test": "node tests/test-app-thu-vi.js && node tests/test-xu-tri-noi-tong-quat.js && node tests/test-dermaspec.js && node scripts/validate-gia-lap.js && node tests/test-gia-lap.js && node tests/verify.js && node tests/test-turso.js && node tests/test-gdrive-security.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
