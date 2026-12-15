@@ -91,6 +91,113 @@ async function handleConsentOrVerifyIfNeeded(
   }
 }
 
+async function gotoWithRetry(page: Page, url: string): Promise<void> {
+  let lastErr: unknown;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      await page.goto(url, { waitUntil: 'load', timeout: 60000 });
+      await page.waitForLoadState('networkidle', { timeout: 8000 }).catch(() => {});
+      return;
+    } catch (err) {
+      lastErr = err;
+      if (attempt < 3) {
+        await page.waitForTimeout(2000);
+      }
+    }
+  }
+  throw lastErr instanceof Error ? lastErr : new Error(String(lastErr));
+}
+
+async function ensureDocumentsTabActive(page: Page): Promise<void> {
+  const pdfInput = page
+    .locator('input[type="file"][accept*="pdf"], input[type="file"][accept*=".pdf"]')
+    .first();
+  const docsTab = page
+    .locator('button[jsname="qDeCrf"]:visible')
+    .or(page.locator('button:visible').filter({ hasText: /^\s*(Tài liệu|Documents)\s*$/i }))
+    .first();
+
+  if (await docsTab.count()) {
+    const selected = await docsTab.getAttribute('aria-selected').catch(() => null);
+    if (selected === 'false' || !(await pdfInput.count())) {
+      await docsTab.click().catch(() => {});
+      await page.waitForTimeout(800);
+    }
+  }
+}
+
+async function uploadPdfAndAwaitTranslateButton(
+  page: Page,
+  partPath: string,
+  idxLabel: string,
+  onProgress: (msg: string) => void
+) {
+  const translateBtn = page
+    .locator('button[jsname="vSSGHe"]:visible')
+    .or(page.locator('button:visible').filter({ hasText: /^\s*(Dịch|Translate)\s*$/i }))
+    .first();
+
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    if (attempt === 3) {
+      onProgress(`Đang tải lại trang Google Dịch Tài liệu cho phần ${idxLabel} (lần ${attempt}/3)...`);
+      await gotoWithRetry(page, 'https://translate.google.com/?sl=en&tl=vi&op=docs');
+      await handleConsentOrVerifyIfNeeded(page, onProgress);
+      await page.waitForTimeout(2000);
+    }
+
+    await ensureDocumentsTabActive(page);
+    await handleConsentOrVerifyIfNeeded(page, onProgress);
+
+    const pdfInput = page
+      .locator('input[type="file"][accept*="pdf"], input[type="file"][accept*=".pdf"]')
+      .first();
+    const fallbackInput = page.locator('input[type="file"]').first();
+    const targetInput = (await pdfInput.count()) ? pdfInput : fallbackInput;
+
+    await targetInput.waitFor({ state: 'attached', timeout: 30000 });
+
+    if (attempt === 1) {
+      // Đợi JS của Google Translate (Wiz) gắn xong sự kiện change vào input[type=file]
+      await page.waitForTimeout(1200);
+      await targetInput.setInputFiles(partPath);
+    } else if (attempt === 2) {
+      const browseBtn = page
+        .locator('label:visible, button:visible')
+        .filter({ hasText: /Tìm tệp trên máy tính|Browse your files/i })
+        .first();
+      if (await browseBtn.count()) {
+        try {
+          const [chooser] = await Promise.all([
+            page.waitForEvent('filechooser', { timeout: 6000 }),
+            browseBtn.click(),
+          ]);
+          await chooser.setFiles(partPath);
+        } catch {
+          await targetInput.setInputFiles(partPath);
+        }
+      } else {
+        await targetInput.setInputFiles(partPath);
+      }
+    } else {
+      await targetInput.setInputFiles(partPath);
+    }
+
+    try {
+      await translateBtn.waitFor({ state: 'visible', timeout: 10000 });
+      return translateBtn;
+    } catch {
+      await handleConsentOrVerifyIfNeeded(page, onProgress);
+      if (await translateBtn.isVisible().catch(() => false)) {
+        return translateBtn;
+      }
+    }
+  }
+
+  throw new Error(
+    `Google Dịch Tài liệu chưa nhận tệp phần ${idxLabel} để hiện nút "Dịch" (có thể do mạng chậm hoặc Google đang giới hạn phiên). Vui lòng thử lại.`
+  );
+}
+
 export async function autoTranslatePartsViaGoogleDocs(
   partPaths: string[],
   outTranslatedDir: string,
@@ -131,37 +238,26 @@ export async function autoTranslatePartsViaGoogleDocs(
 
       onProgress(i + 1, partPaths.length, `Đang mở Google Dịch Tài liệu cho phần ${idxLabel}...`);
 
-      await page.goto('https://translate.google.com/?sl=en&tl=vi&op=docs', {
-        waitUntil: 'domcontentloaded',
-        timeout: 60000,
-      });
+      await gotoWithRetry(page, 'https://translate.google.com/?sl=en&tl=vi&op=docs');
       await handleConsentOrVerifyIfNeeded(page, (msg) => onProgress(i + 1, partPaths.length, msg));
 
-      const fileInput = page.locator('input[type="file"]').first();
-      await fileInput.waitFor({ state: 'attached', timeout: 30000 });
-      await fileInput.setInputFiles(partPath);
-      await page.waitForTimeout(800);
-
-      // Bấm nút Dịch
-      let translateBtn = page.locator('button[jsname="vSSGHe"]:visible').first();
-      if (!(await translateBtn.count())) {
-        translateBtn = page.locator('button:visible').filter({ hasText: /^(Dịch|Translate)$/i }).first();
-      }
-      await translateBtn.waitFor({ state: 'visible', timeout: 30000 });
+      const translateBtn = await uploadPdfAndAwaitTranslateButton(page, partPath, idxLabel, (msg) =>
+        onProgress(i + 1, partPaths.length, msg)
+      );
       onProgress(i + 1, partPaths.length, `Google Dịch đang xử lý phần ${idxLabel}...`);
       await translateBtn.click();
+      await handleConsentOrVerifyIfNeeded(page, (msg) => onProgress(i + 1, partPaths.length, msg));
 
       // Đợi nút Tải bản dịch
-      let downloadBtn = page.locator('button[jsname="hRZeKc"]:visible, a[jsname="hRZeKc"]:visible').first();
-      try {
-        await downloadBtn.waitFor({ state: 'visible', timeout: 180000 });
-      } catch {
-        downloadBtn = page
-          .locator('button:visible, a:visible')
-          .filter({ hasText: /Tải bản dịch|Download translation/i })
-          .first();
-        await downloadBtn.waitFor({ state: 'visible', timeout: 30000 });
-      }
+      const downloadBtn = page
+        .locator('button[jsname="hRZeKc"]:visible, a[jsname="hRZeKc"]:visible')
+        .or(
+          page
+            .locator('button:visible, a:visible')
+            .filter({ hasText: /Tải bản dịch|Download translation/i })
+        )
+        .first();
+      await downloadBtn.waitFor({ state: 'visible', timeout: 180000 });
 
       onProgress(i + 1, partPaths.length, `Đang tải bản dịch phần ${idxLabel} về máy...`);
       const [download] = await Promise.all([
