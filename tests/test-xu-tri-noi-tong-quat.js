@@ -7,7 +7,7 @@ const file = path.join(__dirname, '..', 'public', 'apps', 'xu-tri-noi-tong-quat'
 const html = fs.readFileSync(file, 'utf8');
 assert(html.includes('class="disclaimer-bar"'), 'Thiếu thanh ghi chú .disclaimer-bar ở đầu trang');
 assert(/Current Medical Diagnosis/i.test(html) && /chuyên môn y khoa/i.test(html), 'Thiếu nội dung cảnh báo CMDT 2026 & chuyên môn y khoa');
-['id="mode-nav"', 'id="view-icd10"', 'id="icd-search-input"', 'id="view-review"', 'id="view-interact"', 'id="view-settings"', 'id="rxTable"', 'id="tt-chips"'].forEach(marker => {
+['id="mode-nav"', 'id="view-icd10"', 'id="icd-search-input"', 'id="view-review"', 'id="view-interact"', 'id="view-settings"', 'id="rxTable"', 'id="tt-chips"', 'id="img-lightbox"'].forEach(marker => {
   assert(html.includes(marker), `Thiếu thành phần hợp nhất ${marker} trong index.html`);
 });
 assert(!html.includes('src="rules.js"'), 'index.html không được phụ thuộc file ngoài rules.js');
@@ -217,6 +217,19 @@ seed.filter(x => x.domain === 'da-lieu').forEach(t => {
   });
 });
 
+// Kiểm tra ảnh lâm sàng Da liễu & file tồn tại trên ổ đĩa
+const dermTemplates = seed.filter(x => x.domain === 'da-lieu');
+const dermWithImage = dermTemplates.filter(x => typeof x.image === 'string' && x.image.startsWith('images/'));
+assert(dermWithImage.length >= 230, `Da liễu phải có >= 230 bệnh gắn ảnh (hiện có ${dermWithImage.length}/${dermTemplates.length})`);
+dermWithImage.forEach(t => {
+  const imgFile = path.join(__dirname, '..', 'public', 'apps', 'xu-tri-noi-tong-quat', t.image);
+  assert(fs.existsSync(imgFile), `Thiếu file ảnh ${t.image} cho bệnh ${t.id}`);
+});
+['acne-vulgaris', 'atopic-dermatitis', 'psoriasis', 'urticaria', 'herpes-zoster', 'syphilis', 'alopecia-areata', 'vitiligo'].forEach(id => {
+  const t = seed.find(x => x.id === id);
+  assert(t && t.image, `Bệnh da liễu phổ biến ${id} phải có trường image`);
+});
+
 assert(seed.find(x => x.id === 'hidradenitis-suppurativa').medications.some(m => /Clindamycin 1%/i.test(m.name)), 'HS phải sửa Clindamycin 0,1% thành 1%');
 const ak = seed.find(x => x.id === 'actinic-keratosis');
 assert(!ak.medications.some(m => /Ingenol mebutate/i.test(m.name)) && ak.medications.some(m => /Tirbanibulin/i.test(m.name)), 'AK phải bỏ Ingenol mebutate và có Tirbanibulin');
@@ -344,6 +357,9 @@ assert.ok(!(asp.exclClasses || []).includes('p2y12') && (tica.exclClasses || [])
   }
   if (tpl.domain === 'da-lieu') {
     assert.ok(detailHtml.includes('(Lebwohl)'), `${hashId} preserves Lebwohl 1st/2nd/3rd-line badge`);
+    if (tpl.image) {
+      assert.ok(detailHtml.includes('derm-thumb-btn') && detailHtml.includes('btn-zoom-derm-img'), `${hashId} renders top-right clinical image thumbnail with zoom button`);
+    }
   }
   const checkedMatches = [...detailHtml.matchAll(/data-med-idx="(\d+)"[^>]*checked/g)];
   assert.ok(checkedMatches.length > 0, `${hashId} has initial checked meds`);
