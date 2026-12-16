@@ -7,7 +7,7 @@ const file = path.join(__dirname, '..', 'public', 'apps', 'xu-tri-noi-tong-quat'
 const html = fs.readFileSync(file, 'utf8');
 assert(html.includes('class="disclaimer-bar"'), 'Thiếu thanh ghi chú .disclaimer-bar ở đầu trang');
 assert(/Current Medical Diagnosis/i.test(html) && /chuyên môn y khoa/i.test(html), 'Thiếu nội dung cảnh báo CMDT 2026 & chuyên môn y khoa');
-['id="mode-nav"', 'id="view-icd10"', 'id="icd-search-input"', 'id="view-review"', 'id="view-interact"', 'id="view-settings"', 'id="rxTable"', 'id="tt-chips"', 'id="img-lightbox"'].forEach(marker => {
+['id="mode-nav"', 'id="view-icd10"', 'id="icd-search-input"', 'id="view-review"', 'id="view-interact"', 'id="view-settings"', 'id="rxTable"', 'id="tt-chips"', 'id="img-lightbox"', 'id="drug-info-popover"', 'id="toamau-pharmacology-data"'].forEach(marker => {
   assert(html.includes(marker), `Thiếu thành phần hợp nhất ${marker} trong index.html`);
 });
 assert(!html.includes('src="rules.js"'), 'index.html không được phụ thuộc file ngoài rules.js');
@@ -180,10 +180,13 @@ const noopEl = {
   addEventListener: () => {}, querySelector: () => noopEl, querySelectorAll: () => [],
   appendChild: () => {}, focus: () => {}, select: () => {}
 };
+const pharmRawMatch = html.match(/<script id="toamau-pharmacology-data" type="application\/json">([\s\S]*?)<\/script>/);
+const pharmRaw = pharmRawMatch ? pharmRawMatch[1] : '{"classes":{},"drugs":{},"matchers":[]}';
 const elsMap = {};
 const elById = id => {
   if (id === 'toamau-seed-data') return { textContent: JSON.stringify(seed) };
   if (id === 'toamau-icd10-data') return { textContent: JSON.stringify(icdData) };
+  if (id === 'toamau-pharmacology-data') return { textContent: pharmRaw };
   if (!elsMap[id]) elsMap[id] = Object.assign({}, noopEl);
   return elsMap[id];
 };
@@ -254,7 +257,7 @@ assert(preg.stageOrder.length === 4 && preg.stageOrder.some(s => /AEP/.test(s)) 
 // Kiểm tra render Nội khoa (#I20 và #migraine-acute-treatment) trong VM
 ['#I20', '#migraine-acute-treatment'].forEach(h => {
   const m2 = {};
-  const id2 = id => id === 'toamau-seed-data' ? { textContent: JSON.stringify(seed) } : (id === 'toamau-icd10-data' ? { textContent: JSON.stringify(icdData) } : (m2[id] || (m2[id] = Object.assign({}, noopEl))));
+  const id2 = id => id === 'toamau-seed-data' ? { textContent: JSON.stringify(seed) } : (id === 'toamau-icd10-data' ? { textContent: JSON.stringify(icdData) } : (id === 'toamau-pharmacology-data' ? { textContent: pharmRaw } : (m2[id] || (m2[id] = Object.assign({}, noopEl)))));
   vm.runInNewContext(uiCode, {
     document: { getElementById: id2, createElement: () => Object.assign({}, noopEl), body: noopEl, documentElement: { cloneNode: () => ({ querySelector: () => noopEl, outerHTML: '' }) } },
     window: { addEventListener: () => {}, print: () => {} },
@@ -337,7 +340,7 @@ assert.ok(!(asp.exclClasses || []).includes('p2y12') && (tica.exclClasses || [])
 // VM render test for exclClasses coloring & non-overlapping initial selection (Nội khoa + Da liễu)
 ['#I10', '#I48', '#migraine-acute-treatment', '#L20', '#acne-vulgaris', '#psoriasis', '#urticaria', '#syphilis', '#alopecia-areata'].forEach((hashId) => {
   const m2 = {};
-  const id2 = id => id === 'toamau-seed-data' ? { textContent: JSON.stringify(seed) } : (id === 'toamau-icd10-data' ? { textContent: JSON.stringify(icdData) } : (m2[id] || (m2[id] = Object.assign({}, noopEl))));
+  const id2 = id => id === 'toamau-seed-data' ? { textContent: JSON.stringify(seed) } : (id === 'toamau-icd10-data' ? { textContent: JSON.stringify(icdData) } : (id === 'toamau-pharmacology-data' ? { textContent: pharmRaw } : (m2[id] || (m2[id] = Object.assign({}, noopEl)))));
   vm.runInNewContext(uiCode, {
     document: { getElementById: id2, createElement: () => Object.assign({}, noopEl), body: noopEl, documentElement: { cloneNode: () => ({ querySelector: () => noopEl, outerHTML: '' }) } },
     window: { addEventListener: () => {}, print: () => {} },
@@ -351,6 +354,7 @@ assert.ok(!(asp.exclClasses || []).includes('p2y12') && (tica.exclClasses || [])
   const detailHtml = m2['detail-root'] ? m2['detail-root'].innerHTML : '';
   const tpl = seed.find(p => '#' + p.id === hashId || String(p.icdCode || '').startsWith(hashId.slice(1)));
   assert.ok(detailHtml.includes('stage-grid') || tpl.stageOrder.length < 2, `${hashId} uses stage UI`);
+  assert.ok(detailHtml.includes('med-name-btn') && detailHtml.includes('data-drug-info-idx'), `${hashId} renders clickable drug name button for pharmacology popover`);
   assert.ok(detailHtml.includes('rx-check-bar') && detailHtml.includes('btn-eval-rx') && detailHtml.includes('btn-send-review'), `${hashId} renders prescription review action bar`);
   if (hashId === '#I10' || hashId === '#L20') {
     assert.ok(detailHtml.includes('icd-ref-box'), `${hashId} renders ICD-10 reference cross-link (.icd-ref-box)`);
@@ -392,5 +396,32 @@ const ix4 = api.checkInteractions(['Ibuprofen 400 mg', 'Diclofenac 50 mg']);
 assert.ok(ix4.dups.some(d => /NSAID/i.test(d.group)), 'Ibuprofen + Diclofenac phải bắt được trùng nhóm NSAID');
 const ix5 = api.checkInteractions(['Methotrexate 2,5 mg', 'Co-trimoxazole']);
 assert.ok(ix5.inter.some(x => x.level === 3), 'Methotrexate + Co-trimoxazole phải bắt được mức 3 (Nặng)');
+
+// Kiểm tra dữ liệu & API Dược lý cơ bản khi bấm vào thuốc
+const pharmMatch = html.match(/<script id="toamau-pharmacology-data" type="application\/json">([\s\S]*?)<\/script>/);
+assert.ok(pharmMatch, 'Thiếu #toamau-pharmacology-data');
+const pharmData = JSON.parse(pharmMatch[1]);
+assert.ok(Object.keys(pharmData.classes || {}).length >= 45, 'Pharmacology classes phải >= 45');
+assert.ok(Object.keys(pharmData.drugs || {}).length >= 120, 'Pharmacology drugs phải >= 120');
+assert.strictEqual(typeof api.getDrugPharmacology, 'function', 'window.__toamauApi.getDrugPharmacology phải tồn tại');
+[
+  ['Captopril 25 mg (viên)', 'Uống'],
+  ['Doxycycline 100 mg', 'Uống'],
+  ['Isotretinoin 20 mg', 'Uống'],
+  ['Methotrexate 2,5 mg', 'Uống'],
+  ['Atorvastatin 20 mg', 'Uống'],
+  ['Metformin 500 mg', 'Uống'],
+  ['Amoxicillin/Clavulanate 875/125 mg', 'Uống'],
+  ['Tacrolimus 0.1% ointment', 'Bôi'],
+  ['Paracetamol 500 mg (viên)', 'Uống']
+].forEach(([name, route]) => {
+  const res = api.getDrugPharmacology(name, route);
+  assert.ok(res && Array.isArray(res.items) && res.items.length >= 1, `${name}: phải trả về items`);
+  res.items.forEach(it => {
+    assert.ok(it.found, `${name} (${it.inn}): phải khớp được dữ liệu dược lý offline`);
+    assert.ok(it.moa && it.adme && it.adme.abs && it.adme.dist && it.adme.metab && it.adme.elim && it.organs, `${name}: thiếu MOA/ADME/organs`);
+  });
+});
+assert.ok(api.getDrugPharmacology('Isotretinoin 20 mg', 'Uống').items[0].localInteractions.length > 0, 'Isotretinoin phải tự kéo tương tác từ LOCAL_RULES');
 
 console.log(`✓ ToaMẫu hợp nhất v6.0: ${seed.length} phác đồ (${dermCount} Da liễu Lebwohl + ${noiCount} Nội khoa [39 BYT + ${cmdtCount} CMDT 2026]) + Đánh giá toa & Tra tương tác sạch.`);
