@@ -420,8 +420,19 @@ assert.strictEqual(typeof api.getDrugPharmacology, 'function', 'window.__toamauA
   res.items.forEach(it => {
     assert.ok(it.found, `${name} (${it.inn}): phải khớp được dữ liệu dược lý offline`);
     assert.ok(it.moa && it.adme && it.adme.abs && it.adme.dist && it.adme.metab && it.adme.elim && it.organs, `${name}: thiếu MOA/ADME/organs`);
+    assert.ok(/Dược thư|FDA|DailyMed|AAD|CMDT/i.test(it.source || ''), `${name}: phải ghi rõ nguồn y khoa uy tín`);
   });
 });
 assert.ok(api.getDrugPharmacology('Isotretinoin 20 mg', 'Uống').items[0].localInteractions.length > 0, 'Isotretinoin phải tự kéo tương tác từ LOCAL_RULES');
+
+// Kiểm tra phân nhóm chính xác, không phân nhóm bừa & không bịa khi thiếu thuốc
+assert.strictEqual(api.getDrugPharmacology('Famotidine 20 mg', 'Uống').items[0].classKey, 'h2ra', 'Famotidine phải vào nhóm h2ra');
+assert.strictEqual(api.getDrugPharmacology('Sumatriptan 50 mg', 'Uống').items[0].classKey, 'triptan', 'Sumatriptan phải vào nhóm triptan');
+assert.strictEqual(api.getDrugPharmacology('Loop diuretics', 'Uống').items[0].classKey, 'diuretic_loop', 'Loop diuretics phải vào nhóm diuretic_loop');
+assert.strictEqual(api.getDrugPharmacology('Estradiol 1 mg', 'Uống').items[0].classKey, 'hormone_sex', 'Estradiol phải vào nhóm hormone_sex');
+const fakePharm = api.getDrugPharmacology('UnknownFakeDrugXYZ 50 mg', 'Uống').items[0];
+assert.strictEqual(fakePharm.found, false, 'Thuốc không có trong dữ liệu không được khớp bừa');
+assert.strictEqual(fakePharm.moa, '', 'Thuốc không có trong dữ liệu không được bịa cơ chế tác động');
+assert.ok(fs.statSync(path.join(__dirname, '..', 'public', 'apps', 'xu-tri-noi-tong-quat', 'images', 'urticaria.jpg')).size > 10000, 'urticaria.jpg phải tồn tại và > 10 KB');
 
 console.log(`✓ ToaMẫu hợp nhất v6.0: ${seed.length} phác đồ (${dermCount} Da liễu Lebwohl + ${noiCount} Nội khoa [39 BYT + ${cmdtCount} CMDT 2026]) + Đánh giá toa & Tra tương tác sạch.`);
