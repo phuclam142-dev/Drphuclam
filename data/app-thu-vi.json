@@ -1,9 +1,9 @@
 [
   {
-    "ten": "ToaMẫu Lâm Sàng & Đánh giá toa thuốc — Da liễu & Nội khoa (1.119 phác đồ)",
-    "mo_ta": "Ứng dụng toa thuốc mẫu hợp nhất dành cho bác sĩ lâm sàng: 1.119 phác đồ điều trị chuẩn hóa (259 phác đồ Da liễu Lebwohl 6th Ed + cập nhật guideline AAD/EADV/CDC/BYT sắp xếp theo mức độ bệnh, giữ nguyên nhãn 1st/2nd/3rd-line Lebwohl bên cạnh từng thuốc + 860 phác đồ Nội khoa gồm 39 phác đồ Bộ Y tế/Hội chuyên khoa & 821 phác đồ CMDT 2026). Khóa chọn trùng nhóm thuốc, tích hợp sẵn bước kiểm tra tương tác thuốc (quy tắc lâm sàng offline, DDInter 2.0, nhãn thuốc FDA openFDA), đọc ảnh toa thuốc và đánh giá toa toàn diện bằng AI (Gemini) theo tuổi, cân nặng, thai kỳ, gan/thận.",
+    "ten": "ToaMẫu Lâm Sàng & Phác đồ ICD-10 — Da liễu & Nội khoa (1.119 toa mẫu + 440 phác đồ ICD-10)",
+    "mo_ta": "Ứng dụng toa thuốc mẫu & phác đồ lâm sàng hợp nhất dành cho bác sĩ: 1.119 toa thuốc mẫu chuẩn hóa (259 Da liễu Lebwohl + guideline AAD/EADV/CDC/BYT và 860 Nội khoa BYT + CMDT 2026) liên kết trực tiếp với 440 phác đồ chẩn đoán – xử trí theo ICD-10 (cập nhật 12/2026, đối chiếu BYT QĐ 4416/2023). Khóa chọn trùng nhóm thuốc, tích hợp sẵn kiểm tra tương tác thuốc (quy tắc lâm sàng, DDInter 2.0, nhãn FDA openFDA), đọc ảnh toa thuốc và đánh giá toa toàn diện bằng AI (Gemini).",
     "nen_tang": "Trình duyệt (máy tính, điện thoại)",
-    "phien_ban": "7.0",
+    "phien_ban": "8.0",
     "anh": "/images/apps/xu-tri-noi-tong-quat.webp",
     "link_mo": "/apps/xu-tri-noi-tong-quat/index.html",
     "link_drive": ""

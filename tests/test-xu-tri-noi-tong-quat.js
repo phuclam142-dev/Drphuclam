@@ -7,7 +7,7 @@ const file = path.join(__dirname, '..', 'public', 'apps', 'xu-tri-noi-tong-quat'
 const html = fs.readFileSync(file, 'utf8');
 assert(html.includes('class="disclaimer-bar"'), 'Thiếu thanh ghi chú .disclaimer-bar ở đầu trang');
 assert(/Current Medical Diagnosis/i.test(html) && /chuyên môn y khoa/i.test(html), 'Thiếu nội dung cảnh báo CMDT 2026 & chuyên môn y khoa');
-['id="mode-nav"', 'id="view-review"', 'id="view-interact"', 'id="view-settings"', 'id="rxTable"', 'id="tt-chips"'].forEach(marker => {
+['id="mode-nav"', 'id="view-icd10"', 'id="icd-search-input"', 'id="view-review"', 'id="view-interact"', 'id="view-settings"', 'id="rxTable"', 'id="tt-chips"'].forEach(marker => {
   assert(html.includes(marker), `Thiếu thành phần hợp nhất ${marker} trong index.html`);
 });
 assert(!html.includes('src="rules.js"'), 'index.html không được phụ thuộc file ngoài rules.js');
@@ -30,6 +30,22 @@ const cmdtCount = seed.filter(x => /^CMDT 2026/i.test(x.source || '')).length;
 assert.strictEqual(dermCount, 259, `Phải có 259 phác đồ Da liễu, hiện có ${dermCount}`);
 assert.strictEqual(noiCount, 860, `Phải có 860 phác đồ Nội khoa (39 BYT + 821 CMDT), hiện có ${noiCount}`);
 assert.strictEqual(cmdtCount, 821, `Phải có 821 phác đồ CMDT 2026, hiện có ${cmdtCount}`);
+
+// 1b. Kiểm tra dữ liệu nhúng #toamau-icd10-data (440 mục phác đồ theo ICD-10)
+const icdIdx = html.indexOf('id="toamau-icd10-data"');
+assert(icdIdx >= 0, 'Thiếu thẻ #toamau-icd10-data');
+const icdStart = html.indexOf('>', icdIdx) + 1;
+const icdEnd = html.indexOf('</script>', icdStart);
+const icdData = JSON.parse(html.slice(icdStart, icdEnd));
+assert.strictEqual(icdData.length, 440, `Phải có đúng 440 mục ICD-10, hiện có ${icdData.length}`);
+const icdChapters = new Set(icdData.map(x => x.chapter).filter(Boolean));
+assert(icdChapters.size >= 12, `Phải có đủ ≥12 chương ICD-10, hiện có ${icdChapters.size}`);
+const byt4416Count = icdData.filter(x => x.hasByt4416).length;
+assert(byt4416Count >= 70, `Phải có ≥70 mục tích hợp BYT QĐ 4416, hiện có ${byt4416Count}`);
+['L01', 'L20', 'I10', 'I21', 'A50-A53'].forEach(code => {
+  const item = icdData.find(x => x.code === code);
+  assert(item && Array.isArray(item.body) && item.body.length > 0, `Mục ICD-10 ${code} phải tồn tại và có nội dung`);
+});
 
 // 2. Kiểm tra schema từng phác đồ chuẩn ToaMẫu
 const ids = new Set();
@@ -167,6 +183,7 @@ const noopEl = {
 const elsMap = {};
 const elById = id => {
   if (id === 'toamau-seed-data') return { textContent: JSON.stringify(seed) };
+  if (id === 'toamau-icd10-data') return { textContent: JSON.stringify(icdData) };
   if (!elsMap[id]) elsMap[id] = Object.assign({}, noopEl);
   return elsMap[id];
 };
@@ -188,6 +205,7 @@ const ctx = {
 vm.runInNewContext(uiCode, ctx);
 assert(elsMap['detail-root'].innerHTML.includes('stage-grid') && elsMap['detail-root'].innerHTML.includes('med-group-row'), 'Da liễu #L20 phải hiển thị phân độ bệnh (.stage-grid & .med-group-row)');
 assert(/\(Lebwohl\)/.test(elsMap['detail-root'].innerHTML) && /1st-line/.test(elsMap['detail-root'].innerHTML), 'Da liễu #L20 phải giữ nhãn 1st/2nd/3rd-line (Lebwohl) bên cạnh thuốc');
+assert(elsMap['detail-root'].innerHTML.includes('icd-ref-box'), 'Da liễu #L20 phải hiển thị hộp liên kết phác đồ ICD-10 (.icd-ref-box)');
 
 // Kiểm tra toàn bộ 259 phác đồ Da liễu đã phân theo mức độ & giữ nhãn Lebwohl + sửa các lỗi liều/thuốc lỗi thời
 seed.filter(x => x.domain === 'da-lieu').forEach(t => {
@@ -223,7 +241,7 @@ assert(preg.stageOrder.length === 4 && preg.stageOrder.some(s => /AEP/.test(s)) 
 // Kiểm tra render Nội khoa (#I20 và #migraine-acute-treatment) trong VM
 ['#I20', '#migraine-acute-treatment'].forEach(h => {
   const m2 = {};
-  const id2 = id => id === 'toamau-seed-data' ? { textContent: JSON.stringify(seed) } : (m2[id] || (m2[id] = Object.assign({}, noopEl)));
+  const id2 = id => id === 'toamau-seed-data' ? { textContent: JSON.stringify(seed) } : (id === 'toamau-icd10-data' ? { textContent: JSON.stringify(icdData) } : (m2[id] || (m2[id] = Object.assign({}, noopEl))));
   vm.runInNewContext(uiCode, {
     document: { getElementById: id2, createElement: () => Object.assign({}, noopEl), body: noopEl, documentElement: { cloneNode: () => ({ querySelector: () => noopEl, outerHTML: '' }) } },
     window: { addEventListener: () => {}, print: () => {} },
@@ -306,7 +324,7 @@ assert.ok(!(asp.exclClasses || []).includes('p2y12') && (tica.exclClasses || [])
 // VM render test for exclClasses coloring & non-overlapping initial selection (Nội khoa + Da liễu)
 ['#I10', '#I48', '#migraine-acute-treatment', '#L20', '#acne-vulgaris', '#psoriasis', '#urticaria', '#syphilis', '#alopecia-areata'].forEach((hashId) => {
   const m2 = {};
-  const id2 = id => id === 'toamau-seed-data' ? { textContent: JSON.stringify(seed) } : (m2[id] || (m2[id] = Object.assign({}, noopEl)));
+  const id2 = id => id === 'toamau-seed-data' ? { textContent: JSON.stringify(seed) } : (id === 'toamau-icd10-data' ? { textContent: JSON.stringify(icdData) } : (m2[id] || (m2[id] = Object.assign({}, noopEl))));
   vm.runInNewContext(uiCode, {
     document: { getElementById: id2, createElement: () => Object.assign({}, noopEl), body: noopEl, documentElement: { cloneNode: () => ({ querySelector: () => noopEl, outerHTML: '' }) } },
     window: { addEventListener: () => {}, print: () => {} },
@@ -321,6 +339,9 @@ assert.ok(!(asp.exclClasses || []).includes('p2y12') && (tica.exclClasses || [])
   const tpl = seed.find(p => '#' + p.id === hashId || String(p.icdCode || '').startsWith(hashId.slice(1)));
   assert.ok(detailHtml.includes('stage-grid') || tpl.stageOrder.length < 2, `${hashId} uses stage UI`);
   assert.ok(detailHtml.includes('rx-check-bar') && detailHtml.includes('btn-eval-rx') && detailHtml.includes('btn-send-review'), `${hashId} renders prescription review action bar`);
+  if (hashId === '#I10' || hashId === '#L20') {
+    assert.ok(detailHtml.includes('icd-ref-box'), `${hashId} renders ICD-10 reference cross-link (.icd-ref-box)`);
+  }
   if (tpl.domain === 'da-lieu') {
     assert.ok(detailHtml.includes('(Lebwohl)'), `${hashId} preserves Lebwohl 1st/2nd/3rd-line badge`);
   }
