@@ -76,6 +76,9 @@ async function startServer() {
   // DermaSpec VN: phân tích sang thương bằng Gemini Vision & Học cùng Gemini (giới hạn body 12mb, mount trước express.json)
   app.use('/api', require('./routes/dermaspec'));
 
+  // ClinicSpeak MD: luyện giao tiếp tiếng Anh phòng khám (roleplay, gợi ý, đánh giá, tạo ca, TTS)
+  app.use('/api/clinicspeak', require('./routes/clinicspeak'));
+
   app.use(express.json());
   app.use(express.urlencoded({ extended: true }));
 

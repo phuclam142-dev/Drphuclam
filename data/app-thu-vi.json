@@ -18,21 +18,21 @@
     "link_drive": ""
   },
   {
+    "ten": "ClinicSpeak MD — Luyện Giao tiếp Tiếng Anh Phòng khám (Da liễu & Nội khoa)",
+    "mo_ta": "Ứng dụng luyện phản xạ giao tiếp tiếng Anh lâm sàng với bệnh nhân nước ngoài dành cho bác sĩ Việt Nam: 34 kịch bản khám ngoại trú thực tế (26 ca Da liễu & Thẩm mỹ nội khoa, Nội tổng quát, Phân loại Cấp cứu) cùng công cụ tự tạo ca bệnh theo yêu cầu. Hỗ trợ hội thoại nhập vai bằng giọng nói (Mic nhận diện tiếng Anh & giọng đọc AI tự nhiên 5 chất giọng) hoặc văn bản, theo dõi đủ 5 bước khám, gợi ý câu nói khi bí từ, chấm điểm & nâng cấp từng câu thoại song ngữ Anh–Việt sau mỗi ca. Kèm sổ tay 40 hội thoại mẫu, 64 mẫu câu phòng khám, từ điển giải thích thuật ngữ y khoa dễ hiểu (Jargon → Layman) và thẻ ôn nhanh Quick Drill. Chạy mượt cả chế độ AI Online (khóa máy chủ hoặc khóa Gemini cá nhân) lẫn chế độ Ngoại tuyến 100% (0 API).",
+    "nen_tang": "Trình duyệt (máy tính, điện thoại — hỗ trợ Mic & Giọng đọc)",
+    "phien_ban": "2.1",
+    "anh": "/images/apps/clinicspeak.svg",
+    "link_mo": "/apps/clinicspeak/index.html",
+    "link_drive": ""
+  },
+  {
     "ten": "Dịch sách PDF Y khoa — MedBook Gói D (Tự động 2 kiểu)",
     "mo_ta": "Thả sách PDF vào để tự cắt, tự dịch miễn phí qua Google Dịch (không cần API key) và tự ráp thành 1 file PDF hoàn chỉnh + Word (.docx). Gồm 2 kiểu: Kiểu 1 dịch nhanh 1 chạm ngay trên web; Kiểu 2 (Bản tải về máy tính) tự mở Chrome/Edge đưa từng phần < 6 MB lên Google Dịch Tài liệu, tự tải về và tự gộp chuẩn đẹp.",
     "nen_tang": "Trình duyệt & Bản tải về máy tính (Windows/macOS/Linux)",
     "phien_ban": "3.0",
     "anh": "",
     "link_mo": "/dich-sach/",
-    "link_drive": ""
-  },
-  {
-    "ten": "ClinicSpeak MD — Luyện Tiếng Anh Giao Tiếp Y Khoa (Offline)",
-    "mo_ta": "Phòng khám nhập vai tiếng Anh y khoa 100% Offline (0 API): 34 ca lâm sàng Da liễu, Nội tổng quát & Cấp cứu, 4 tính cách bệnh nhân, 40 hội thoại mẫu, 64 Quick Drill, 48 thuật ngữ bình dân, giọng đọc US/UK/AU & chấm điểm tự động.",
-    "nen_tang": "Trình duyệt (máy tính, điện thoại)",
-    "phien_ban": "2.0",
-    "anh": "",
-    "link_mo": "/apps/clinicspeak-md/index.html",
     "link_drive": ""
   }
 ]
