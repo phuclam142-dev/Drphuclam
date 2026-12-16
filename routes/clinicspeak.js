@@ -1,5 +1,5 @@
 // Proxy Gemini & TTS cho ClinicSpeak MD (/apps/clinicspeak/index.html)
-// Khóa API nằm ở biến môi trường GEMINI_API_KEY (hoặc khóa cá nhân do người dùng gửi qua header x-gemini-api-key).
+// Chế độ BYOK (Bring Your Own Key): KHÔNG sử dụng GEMINI_API_KEY của máy chủ; người dùng tự gắn khóa Gemini cá nhân qua header x-gemini-api-key.
 const express = require('express');
 const { createRateLimiter } = require('../middleware/security');
 const { getDb } = require('../db/database');
@@ -16,37 +16,8 @@ const DEFAULT_TEXT_MODELS = ['gemini-2.5-flash-lite', 'gemini-2.5-flash', 'gemin
 const DEFAULT_TTS_MODELS = ['gemini-2.5-flash-preview-tts', 'gemini-2.5-pro-preview-tts'];
 const ALLOWED_VOICES = new Set(['Kore', 'Zephyr', 'Charon', 'Puck', 'Fenrir']);
 const VALID_STAGE_IDS = ['greeting', 'history', 'exam', 'diagnosis', 'treatment'];
-const DAILY_LIMIT = Math.max(1, Number(process.env.CLINICSPEAK_DAILY_LIMIT) || 80);
-
 const MAX_SERVER_TTS_CACHE = 80;
 const ttsCache = new Map();
-
-// Bộ đếm hạn mức theo ngày trên từng IP (reset mỗi ngày UTC+7)
-const dailyUsage = new Map();
-function todayKey() {
-  const d = new Date(Date.now() + 7 * 3600 * 1000);
-  return d.toISOString().slice(0, 10);
-}
-function getClientIp(req) {
-  const fwd = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
-  return fwd || req.ip || req.socket?.remoteAddress || 'unknown';
-}
-function getRemainingQuota(req) {
-  const day = todayKey();
-  const key = `${day}:${getClientIp(req)}`;
-  for (const k of dailyUsage.keys()) {
-    if (!k.startsWith(day + ':')) dailyUsage.delete(k);
-  }
-  const used = dailyUsage.get(key) || 0;
-  return Math.max(0, DAILY_LIMIT - used);
-}
-function consumeQuota(req) {
-  const day = todayKey();
-  const key = `${day}:${getClientIp(req)}`;
-  const used = (dailyUsage.get(key) || 0) + 1;
-  dailyUsage.set(key, used);
-  return Math.max(0, DAILY_LIMIT - used);
-}
 
 function setNoCacheHeaders(res) {
   res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, private');
@@ -84,23 +55,14 @@ async function checkMaintenanceMode(req, res) {
 }
 
 function resolveGeminiAuth(req, res) {
-  const userKey = String(req.get('x-gemini-api-key') || '').trim();
-  if (userKey && userKey !== 'MY_GEMINI_API_KEY') return { apiKey: userKey, isUserKey: true };
-  const serverKey = String(process.env.GEMINI_API_KEY || '').trim();
-  if (!serverKey || serverKey === 'MY_GEMINI_API_KEY') {
-    res.status(503).json({
-      error: 'Máy chủ chưa cài GEMINI_API_KEY. Bạn có thể nhập khóa cá nhân ở nút API Key hoặc chuyển sang chế độ Offline (0 API).'
+  const userKey = String(req.get('x-gemini-api-key') || '').trim().replace(/^["']+|["']+$/g, '');
+  if (!userKey || userKey === 'MY_GEMINI_API_KEY' || userKey.length < 20) {
+    res.status(401).json({
+      error: 'Chế độ AI Online cần gắn Gemini API Key cá nhân. Bấm nút "Gắn API Key · Hướng dẫn" ở góc trên để lấy khóa miễn phí trong 30 giây, hoặc chuyển sang chế độ Offline (0 API).'
     });
     return null;
   }
-  if (getRemainingQuota(req) <= 0) {
-    res.status(429).json({
-      error: `Đã hết ${DAILY_LIMIT} lượt AI miễn phí hôm nay trên IP này. Bạn có thể nhập khóa cá nhân ở nút API Key hoặc chuyển sang chế độ Offline (0 API).`,
-      quota: { limit: DAILY_LIMIT, remaining: 0 }
-    });
-    return null;
-  }
-  return { apiKey: serverKey, isUserKey: false };
+  return { apiKey: userKey, isUserKey: true };
 }
 
 function buildTextModelChain() {
@@ -254,18 +216,70 @@ function parseJsonResponse(text) {
   return JSON.parse(cleaned);
 }
 
-// 0. Healthcheck
-router.get('/health', (req, res) => {
+// 0. Healthcheck (BYOK-only: không dùng GEMINI_API_KEY máy chủ)
+router.get('/health', (_req, res) => {
   setNoCacheHeaders(res);
-  const serverKey = String(process.env.GEMINI_API_KEY || '').trim();
-  const hasServerKey = Boolean(serverKey && serverKey !== 'MY_GEMINI_API_KEY');
   res.json({
     ok: true,
-    hasApiKey: hasServerKey,
+    hasApiKey: false,
+    byokOnly: true,
     model: buildTextModelChain()[0],
-    ttsModel: buildTtsModelChain()[0],
-    dailyLimitPerIp: DAILY_LIMIT,
-    remainingToday: getRemainingQuota(req)
+    ttsModel: buildTtsModelChain()[0]
+  });
+});
+
+// 0b. Kiểm tra tính hợp lệ của Gemini API Key cá nhân người dùng nhập
+router.post('/verify-key', limiter, express.json({ limit: '32kb' }), async (req, res) => {
+  setNoCacheHeaders(res);
+  if (!checkSameOrigin(req, res)) return;
+  if (!(await checkMaintenanceMode(req, res))) return;
+
+  const auth = resolveGeminiAuth(req, res);
+  if (!auth) return;
+
+  const models = buildTextModelChain();
+  const baseUrl = String(process.env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com').replace(/\/+$/, '');
+  const body = {
+    contents: [{ role: 'user', parts: [{ text: 'Reply OK' }] }],
+    generationConfig: { maxOutputTokens: 8, temperature: 0 }
+  };
+
+  let lastRes = null;
+  let lastJson = {};
+  for (const model of models) {
+    try {
+      lastRes = await fetch(`${baseUrl}/v1beta/models/${model}:generateContent`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'x-goog-api-key': auth.apiKey
+        },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(20000)
+      });
+      lastJson = await lastRes.json().catch(() => ({}));
+      if (lastRes.ok) {
+        return res.json({ ok: true, valid: true, model });
+      }
+      if (![429, 404, 503].includes(lastRes.status)) break;
+    } catch (err) {
+      return res.status(502).json({
+        ok: false,
+        error: err.message || 'Không kết nối được tới Google Gemini để kiểm tra khóa.'
+      });
+    }
+  }
+
+  const status = lastRes?.status || 502;
+  if ([400, 401, 403].includes(status)) {
+    return res.status(400).json({
+      ok: false,
+      error: 'Khóa Gemini API không hợp lệ hoặc đã bị thu hồi. Vui lòng kiểm tra lại mã AIzaSy... từ Google AI Studio.'
+    });
+  }
+  return res.status(status).json({
+    ok: false,
+    error: lastJson?.error?.message || `Không kiểm tra được khóa lúc này (HTTP ${status}).`
   });
 });
 
@@ -343,7 +357,6 @@ STRICT ROLEPLAY RULES:
 
     const parsed = parseJsonResponse(rawText);
     const safeStages = (parsed.coveredStageIds || []).filter(id => VALID_STAGE_IDS.includes(id));
-    if (!auth.isUserKey) consumeQuota(req);
 
     res.json({
       reply: parsed.reply,
@@ -417,7 +430,6 @@ Provide exactly 3 natural, patient-friendly English sentences the Vietnamese doc
     });
 
     const parsed = parseJsonResponse(rawText);
-    if (!auth.isUserKey) consumeQuota(req);
     res.json({ hints: (parsed.hints || []).slice(0, 3) });
   } catch (err) {
     res.status(err.status || 502).json({
@@ -529,7 +541,6 @@ Produce an honest, constructive coaching report:
     });
 
     const report = parseJsonResponse(rawText);
-    if (!auth.isUserKey) consumeQuota(req);
     res.json({ report });
   } catch (err) {
     res.status(err.status || 502).json({
@@ -619,7 +630,6 @@ Create a realistic patient name matching the nationality, an authentic opening l
 
     const generated = parseJsonResponse(rawText);
     const difficulty = generated.difficulty === 'Advanced' || generated.difficulty === 'Challenging' ? generated.difficulty : 'Intermediate';
-    if (!auth.isUserKey) consumeQuota(req);
 
     res.json({
       scenario: {
@@ -656,6 +666,9 @@ router.post('/tts', limiter, express.json({ limit: '256kb' }), async (req, res) 
   if (!checkSameOrigin(req, res)) return;
   if (!(await checkMaintenanceMode(req, res))) return;
 
+  const auth = resolveGeminiAuth(req, res);
+  if (!auth) return;
+
   try {
     const { text, voiceName, genderHint } = req.body || {};
     const cleaned = typeof text === 'string' ? text.trim() : '';
@@ -678,9 +691,6 @@ router.post('/tts', limiter, express.json({ limit: '256kb' }), async (req, res) 
       return res.send(cachedWav);
     }
 
-    const auth = resolveGeminiAuth(req, res);
-    if (!auth) return;
-
     const wavBuffer = await callGeminiTts({
       apiKey: auth.apiKey,
       text: cleaned,
@@ -692,7 +702,6 @@ router.post('/tts', limiter, express.json({ limit: '256kb' }), async (req, res) 
       if (oldestKey) ttsCache.delete(oldestKey);
     }
     ttsCache.set(cacheKey, wavBuffer);
-    if (!auth.isUserKey) consumeQuota(req);
 
     res.setHeader('Content-Type', 'audio/wav');
     res.setHeader('Cache-Control', 'private, max-age=3600');

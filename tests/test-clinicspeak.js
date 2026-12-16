@@ -1,6 +1,6 @@
-// Kiểm thử ClinicSpeak MD:
-// 1. Kiểm tra bundle public/apps/clinicspeak/ + icon public/images/apps/clinicspeak.svg + data/app-thu-vi.json
-// 2. Kiểm tra E2E HTTP cho 6 endpoint trong routes/clinicspeak.js với mock Gemini HTTP server cục bộ (không gọi mạng ngoài)
+// Kiểm thử ClinicSpeak MD (BYOK-only):
+// 1. Kiểm tra bundle public/apps/clinicspeak/ + hướng dẫn API Key + icon + data/app-thu-vi.json
+// 2. Kiểm tra E2E HTTP cho routes/clinicspeak.js: KHÔNG dùng GEMINI_API_KEY máy chủ, bắt buộc x-gemini-api-key cá nhân, /verify-key, 6 endpoints + WAV cache
 const assert = require('assert');
 const fs = require('fs');
 const http = require('http');
@@ -29,9 +29,11 @@ async function run() {
   assert(cssFiles.length >= 1, 'Thiếu CSS bundle trong public/apps/clinicspeak/assets/');
 
   const jsBundle = jsFiles.map(f => fs.readFileSync(path.join(assetsDir, f), 'utf8')).join('\n');
-  assert(jsBundle.includes('/api/clinicspeak/health'), 'Thiếu endpoint /api/clinicspeak/health trong bundle');
+  assert(jsBundle.includes('/api/clinicspeak/verify-key'), 'Thiếu endpoint /api/clinicspeak/verify-key trong bundle');
   assert(jsBundle.includes('/api/clinicspeak/chat'), 'Thiếu endpoint /api/clinicspeak/chat trong bundle');
   assert(jsBundle.includes('/api/clinicspeak/tts'), 'Thiếu endpoint /api/clinicspeak/tts trong bundle');
+  assert(jsBundle.includes('aistudio.google.com/apikey'), 'Thiếu link hướng dẫn lấy key Google AI Studio trong bundle');
+  assert(!jsBundle.includes('id:"clinicspeak-api-key",name:"clinicspeak_byok_token",type:"password"'), 'Không được dùng type="password" cho ô API Key');
   assert(jsBundle.includes('Jargon'), 'Thiếu mục Jargon trong PhrasebookView');
 
   const apps = loadApps();
@@ -39,18 +41,19 @@ async function run() {
   assert(csApp, 'data/app-thu-vi.json phải có ClinicSpeak MD trỏ tới /apps/clinicspeak/index.html');
   assert.strictEqual(csApp.anh, '/images/apps/clinicspeak.svg');
 
-  // --- Phần 2: Kiểm thử E2E routes/clinicspeak.js với mock Gemini server ---
+  // --- Phần 2: Kiểm thử E2E routes/clinicspeak.js (BYOK-only) với mock Gemini server ---
   let geminiCallCount = 0;
+  let lastSeenGoogKey = '';
   const mockGemini = http.createServer((req, res) => {
     let raw = '';
     req.on('data', chunk => { raw += chunk; });
     req.on('end', () => {
       geminiCallCount++;
+      lastSeenGoogKey = String(req.headers['x-goog-api-key'] || '');
       const url = req.url || '';
       res.setHeader('Content-Type', 'application/json');
 
       if (url.includes('tts')) {
-        // Giả lập raw 16-bit PCM 24kHz không có header RIFF để kiểm tra wrapPcm16ToWav
         const pcm = Buffer.alloc(480, 1);
         return res.end(JSON.stringify({
           candidates: [{
@@ -69,7 +72,9 @@ async function run() {
       const body = JSON.parse(raw || '{}');
       const promptText = JSON.stringify(body);
       let payload;
-      if (promptText.includes('Respond as the patient')) {
+      if (promptText.includes('Reply OK')) {
+        payload = { ok: true };
+      } else if (promptText.includes('Respond as the patient')) {
         payload = {
           reply: 'It started about a week ago and itches more at night.',
           viSummary: 'Nó bắt đầu khoảng 1 tuần trước và ngứa nhiều hơn vào ban đêm.',
@@ -139,7 +144,8 @@ async function run() {
 
   const prevKey = process.env.GEMINI_API_KEY;
   const prevBase = process.env.GEMINI_API_BASE;
-  process.env.GEMINI_API_KEY = 'test-clinicspeak-key';
+  // Đặt sẵn GEMINI_API_KEY máy chủ để chứng minh ClinicSpeak MD KHÔNG bao giờ dùng key máy chủ
+  process.env.GEMINI_API_KEY = 'doctor-private-server-key-should-never-be-used';
   process.env.GEMINI_API_BASE = `http://127.0.0.1:${mockPort}`;
 
   const app = express();
@@ -149,14 +155,16 @@ async function run() {
   });
   const port = srv.address().port;
   const baseUrl = `http://127.0.0.1:${port}/api/clinicspeak`;
+  const visitorKey = 'AIzaSyVisitorOwnPersonalKey1234567890';
 
   try {
-    // 1. Health
+    // 1. Health luôn báo hasApiKey=false, byokOnly=true
     const hRes = await fetch(`${baseUrl}/health`);
     assert.strictEqual(hRes.status, 200);
     const hJson = await hRes.json();
     assert.strictEqual(hJson.ok, true);
-    assert.strictEqual(hJson.hasApiKey, true);
+    assert.strictEqual(hJson.hasApiKey, false);
+    assert.strictEqual(hJson.byokOnly, true);
 
     const sampleScenario = {
       id: 's1',
@@ -200,41 +208,68 @@ async function run() {
       { id: '2', role: 'doctor', text: 'Good morning! What brings you in today?', timestamp: '10:01' }
     ];
 
-    // 2. Chat
-    const cRes = await fetch(`${baseUrl}/chat`, {
+    // 2. Không gửi x-gemini-api-key -> bị từ chối 401 (không dùng key máy chủ)
+    const noKeyChat = await fetch(`${baseUrl}/chat`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ scenario: sampleScenario, persona: samplePersona, messages: sampleMessages })
+    });
+    assert.strictEqual(noKeyChat.status, 401, 'Gọi /chat không có x-gemini-api-key phải trả 401');
+
+    const noKeyTts = await fetch(`${baseUrl}/tts`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: 'Hello', voiceName: 'Kore' })
+    });
+    assert.strictEqual(noKeyTts.status, 401, 'Gọi /tts không có x-gemini-api-key phải trả 401');
+
+    // 3. Verify-key với khóa cá nhân của người dùng
+    const vRes = await fetch(`${baseUrl}/verify-key`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-gemini-api-key': visitorKey },
+      body: JSON.stringify({})
+    });
+    assert.strictEqual(vRes.status, 200);
+    const vJson = await vRes.json();
+    assert.strictEqual(vJson.ok, true);
+    assert.strictEqual(lastSeenGoogKey, visitorKey);
+
+    // 4. Chat với khóa cá nhân
+    const cRes = await fetch(`${baseUrl}/chat`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-gemini-api-key': visitorKey },
       body: JSON.stringify({ scenario: sampleScenario, persona: samplePersona, messages: sampleMessages })
     });
     assert.strictEqual(cRes.status, 200);
     const cJson = await cRes.json();
     assert(cJson.reply.length > 5);
     assert(Array.isArray(cJson.coveredStageIds));
+    assert.strictEqual(lastSeenGoogKey, visitorKey);
 
-    // 3. Hint
+    // 5. Hint với khóa cá nhân
     const hiRes = await fetch(`${baseUrl}/hint`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/json', 'x-gemini-api-key': visitorKey },
       body: JSON.stringify({ scenario: sampleScenario, persona: samplePersona, messages: sampleMessages, coveredStages: ['greeting'] })
     });
     assert.strictEqual(hiRes.status, 200);
     const hiJson = await hiRes.json();
     assert.strictEqual(hiJson.hints.length, 3);
 
-    // 4. Evaluate
+    // 6. Evaluate với khóa cá nhân
     const eRes = await fetch(`${baseUrl}/evaluate`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/json', 'x-gemini-api-key': visitorKey },
       body: JSON.stringify({ scenario: sampleScenario, persona: samplePersona, messages: sampleMessages })
     });
     assert.strictEqual(eRes.status, 200);
     const eJson = await eRes.json();
     assert.strictEqual(eJson.report.overallScore, 86);
 
-    // 5. Custom case
+    // 7. Custom case với khóa cá nhân
     const ccRes = await fetch(`${baseUrl}/custom-case`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/json', 'x-gemini-api-key': visitorKey },
       body: JSON.stringify({
         specialty: 'dermatology',
         chiefComplaint: 'Itchy rash',
@@ -247,11 +282,11 @@ async function run() {
     const ccJson = await ccRes.json();
     assert.strictEqual(ccJson.scenario.isCustom, true);
 
-    // 6. TTS (raw PCM -> WAV header + cache check)
+    // 8. TTS (raw PCM -> WAV header + cache check) với khóa cá nhân
     const beforeTtsCalls = geminiCallCount;
     const tRes1 = await fetch(`${baseUrl}/tts`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/json', 'x-gemini-api-key': visitorKey },
       body: JSON.stringify({ text: 'Good morning, how can I help?', voiceName: 'Kore' })
     });
     assert.strictEqual(tRes1.status, 200);
@@ -263,13 +298,13 @@ async function run() {
 
     const tRes2 = await fetch(`${baseUrl}/tts`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/json', 'x-gemini-api-key': visitorKey },
       body: JSON.stringify({ text: 'Good morning, how can I help?', voiceName: 'Kore' })
     });
     assert.strictEqual(tRes2.status, 200);
     assert.strictEqual(geminiCallCount, beforeTtsCalls + 1, 'Yêu cầu TTS trùng lặp phải đọc từ cache');
 
-    console.log('✓ clinicspeak: bundle, app-thu-vi và 6 API endpoint + WAV cache đều đạt');
+    console.log('✓ clinicspeak: BYOK-only (khóa máy chủ tắt), /verify-key, hướng dẫn lấy key, 6 API endpoint + WAV cache đều đạt');
   } finally {
     srv.close();
     mockGemini.close();
