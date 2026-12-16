@@ -1,5 +1,6 @@
-// Proxy Gemini & TTS cho ClinicSpeak MD (/apps/clinicspeak/index.html)
-// Chế độ BYOK (Bring Your Own Key): KHÔNG sử dụng GEMINI_API_KEY của máy chủ; người dùng tự gắn khóa Gemini cá nhân qua header x-gemini-api-key.
+// Proxy Multi-AI & TTS cho ClinicSpeak MD (/apps/clinicspeak/index.html)
+// Chế độ BYOK (Bring Your Own Key): KHÔNG sử dụng GEMINI_API_KEY của máy chủ;
+// người dùng tự gắn khóa cá nhân (Google Gemini, DeepSeek, Groq, OpenAI, OpenRouter) qua header.
 const express = require('express');
 const { createRateLimiter } = require('../middleware/security');
 const { getDb } = require('../db/database');
@@ -11,13 +12,21 @@ const limiter = createRateLimiter({
   message: 'Bạn thao tác quá nhanh, vui lòng thử lại sau ít phút.'
 });
 
-const MODEL_RE = /^[a-z0-9.\-]+$/i;
-const DEFAULT_TEXT_MODELS = ['gemini-2.5-flash-lite', 'gemini-2.5-flash', 'gemini-2.0-flash'];
-const DEFAULT_TTS_MODELS = ['gemini-2.5-flash-preview-tts', 'gemini-2.5-pro-preview-tts'];
+const MODEL_RE = /^[a-z0-9._\/:\-]+$/i;
+const DEFAULT_TEXT_MODELS = ['gemini-3.8-flash', 'gemini-3.5-flash-lite', 'gemini-2.5-flash', 'gemini-2.5-flash-lite'];
+const DEFAULT_TTS_MODELS = ['gemini-3.8-flash-lite-tts', 'gemini-2.5-flash-preview-tts'];
 const ALLOWED_VOICES = new Set(['Kore', 'Zephyr', 'Charon', 'Puck', 'Fenrir']);
 const VALID_STAGE_IDS = ['greeting', 'history', 'exam', 'diagnosis', 'treatment'];
 const MAX_SERVER_TTS_CACHE = 80;
 const ttsCache = new Map();
+
+const PROVIDERS = {
+  gemini: { type: 'gemini', label: 'Google Gemini', defaultModel: 'gemini-3.8-flash' },
+  deepseek: { type: 'openai', label: 'DeepSeek', baseUrl: 'https://api.deepseek.com', defaultModel: 'deepseek-chat' },
+  groq: { type: 'openai', label: 'Groq', baseUrl: 'https://api.groq.com/openai/v1', defaultModel: 'llama-3.3-70b-versatile' },
+  openai: { type: 'openai', label: 'OpenAI', baseUrl: 'https://api.openai.com/v1', defaultModel: 'gpt-4o-mini' },
+  openrouter: { type: 'openai', label: 'OpenRouter', baseUrl: 'https://openrouter.ai/api/v1', defaultModel: 'deepseek/deepseek-chat' }
+};
 
 function setNoCacheHeaders(res) {
   res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, private');
@@ -54,21 +63,32 @@ async function checkMaintenanceMode(req, res) {
   return true;
 }
 
-function resolveGeminiAuth(req, res) {
-  const userKey = String(req.get('x-gemini-api-key') || '').trim().replace(/^["']+|["']+$/g, '');
-  if (!userKey || userKey === 'MY_GEMINI_API_KEY' || userKey.length < 20) {
+function resolveAiAuth(req, res) {
+  const provider = String(req.get('x-ai-provider') || 'gemini').trim().toLowerCase();
+  if (!Object.prototype.hasOwnProperty.call(PROVIDERS, provider)) {
+    res.status(400).json({ error: `Nhà cung cấp AI "${provider}" không được hỗ trợ.` });
+    return null;
+  }
+
+  const rawKey = req.get('x-ai-api-key') || req.get('x-gemini-api-key') || '';
+  const apiKey = String(rawKey).trim().replace(/^["']+|["']+$/g, '');
+  if (!apiKey || apiKey === 'MY_GEMINI_API_KEY' || apiKey.length < 12) {
     res.status(401).json({
-      error: 'Chế độ AI Online cần gắn Gemini API Key cá nhân. Bấm nút "Gắn API Key · Hướng dẫn" ở góc trên để lấy khóa miễn phí trong 30 giây, hoặc chuyển sang chế độ Offline (0 API).'
+      error: 'Chế độ AI Online cần gắn API Key cá nhân (Gemini, DeepSeek, Groq, OpenAI hoặc OpenRouter). Bấm nút "Gắn API Key · Hướng dẫn" để cài đặt hoặc chuyển sang Offline (0 API).'
     });
     return null;
   }
-  return { apiKey: userKey, isUserKey: true };
+
+  const requestedModel = String(req.get('x-ai-model') || '').trim();
+  const model = requestedModel && MODEL_RE.test(requestedModel) ? requestedModel : '';
+  return { provider, apiKey, model };
 }
 
-function buildTextModelChain() {
+function buildGeminiTextChain(preferredModel) {
   const envModel = String(process.env.CLINICSPEAK_MODEL || '').trim();
   const list = [];
-  if (envModel && MODEL_RE.test(envModel)) list.push(envModel);
+  if (preferredModel && MODEL_RE.test(preferredModel)) list.push(preferredModel);
+  if (envModel && MODEL_RE.test(envModel) && !list.includes(envModel)) list.push(envModel);
   for (const m of DEFAULT_TEXT_MODELS) {
     if (!list.includes(m)) list.push(m);
   }
@@ -85,11 +105,37 @@ function buildTtsModelChain() {
   return list;
 }
 
-async function callGeminiJson({ apiKey, systemInstruction, contents, schema, temperature = 0.25 }) {
-  const models = buildTextModelChain();
+async function discoverLatestGeminiFlash(baseUrl, apiKey) {
+  try {
+    const r = await fetch(`${baseUrl}/v1beta/models`, {
+      headers: { 'x-goog-api-key': apiKey },
+      signal: AbortSignal.timeout(15000)
+    });
+    if (!r.ok) return null;
+    const j = await r.json().catch(() => ({}));
+    const models = Array.isArray(j.models) ? j.models : [];
+    const candidates = models
+      .filter(m =>
+        Array.isArray(m.supportedGenerationMethods) &&
+        m.supportedGenerationMethods.includes('generateContent') &&
+        /gemini/i.test(m.name || '') &&
+        /flash/i.test(m.name || '') &&
+        !/tts|image|audio|vision|robotics/i.test(m.name || '')
+      )
+      .map(m => String(m.name).replace(/^models\//, ''));
+    // Ưu tiên bản mới nhất (số phiên bản lớn nhất ở cuối danh sách hoặc xếp giảm dần)
+    candidates.sort().reverse();
+    return candidates[0] || null;
+  } catch {
+    return null;
+  }
+}
+
+async function callGeminiText({ apiKey, preferredModel, systemInstruction, userText, schema, temperature = 0.25 }) {
+  const models = buildGeminiTextChain(preferredModel);
   const baseUrl = String(process.env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com').replace(/\/+$/, '');
   const body = {
-    contents,
+    contents: [{ role: 'user', parts: [{ text: userText }] }],
     generationConfig: { temperature }
   };
   if (systemInstruction) {
@@ -103,9 +149,11 @@ async function callGeminiJson({ apiKey, systemInstruction, contents, schema, tem
   let lastRes = null;
   let lastJson = {};
   let sawBusy = false;
+  let usedModel = models[0];
 
   for (let round = 0; round < 2; round++) {
     for (const model of models) {
+      usedModel = model;
       lastRes = await fetch(`${baseUrl}/v1beta/models/${model}:generateContent`, {
         method: 'POST',
         headers: {
@@ -119,9 +167,9 @@ async function callGeminiJson({ apiKey, systemInstruction, contents, schema, tem
       if (lastRes.ok) {
         const parts = lastJson?.candidates?.[0]?.content?.parts || [];
         const text = parts.filter(p => !p.thought).map(p => p.text || '').join('').trim();
-        if (text) return text;
+        if (text) return { text, model: usedModel };
         const reason = lastJson?.candidates?.[0]?.finishReason || lastJson?.promptFeedback?.blockReason || 'không rõ';
-        throw Object.assign(new Error(`AI không trả nội dung (${reason})`), { status: 502 });
+        throw Object.assign(new Error(`Gemini không trả nội dung (${reason})`), { status: 502 });
       }
       if (lastRes.status === 503) sawBusy = true;
       if (![429, 404, 503].includes(lastRes.status)) break;
@@ -130,8 +178,120 @@ async function callGeminiJson({ apiKey, systemInstruction, contents, schema, tem
     await new Promise(ok => setTimeout(ok, 1200));
   }
 
+  // Nếu các model cứng đều 404 (hết hạn), tự dò model Flash mới nhất còn hoạt động trên API key
+  if (lastRes?.status === 404) {
+    const discovered = await discoverLatestGeminiFlash(baseUrl, apiKey);
+    if (discovered && !models.includes(discovered)) {
+      const r2 = await fetch(`${baseUrl}/v1beta/models/${discovered}:generateContent`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'x-goog-api-key': apiKey
+        },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(90000)
+      });
+      const j2 = await r2.json().catch(() => ({}));
+      if (r2.ok) {
+        const parts = j2?.candidates?.[0]?.content?.parts || [];
+        const text = parts.filter(p => !p.thought).map(p => p.text || '').join('').trim();
+        if (text) return { text, model: discovered };
+      }
+    }
+  }
+
   const msg = lastJson?.error?.message || `Gemini trả về mã HTTP ${lastRes?.status || 502}`;
   throw Object.assign(new Error(msg), { status: lastRes?.status || 502 });
+}
+
+async function callOpenAiCompat({ provider, apiKey, preferredModel, systemInstruction, userText, schemaHint, temperature = 0.25 }) {
+  const cfg = PROVIDERS[provider];
+  const baseUrl = String(process.env.OPENAI_COMPAT_API_BASE || cfg.baseUrl).replace(/\/+$/, '');
+  const model = preferredModel || cfg.defaultModel;
+
+  const sysPrompt = [
+    systemInstruction || '',
+    schemaHint ? `\nIMPORTANT: Return ONLY a valid JSON object matching this structure (no markdown code fences):\n${schemaHint}` : ''
+  ].filter(Boolean).join('\n');
+
+  const headers = {
+    'Content-Type': 'application/json',
+    Authorization: `Bearer ${apiKey}`
+  };
+  if (provider === 'openrouter') {
+    headers['HTTP-Referer'] = 'https://drphuclam.onrender.com';
+    headers['X-Title'] = 'ClinicSpeak MD';
+  }
+
+  const payload = {
+    model,
+    temperature,
+    messages: [
+      ...(sysPrompt ? [{ role: 'system', content: sysPrompt }] : []),
+      { role: 'user', content: userText }
+    ],
+    response_format: { type: 'json_object' }
+  };
+
+  let res = await fetch(`${baseUrl}/chat/completions`, {
+    method: 'POST',
+    headers,
+    body: JSON.stringify(payload),
+    signal: AbortSignal.timeout(90000)
+  });
+
+  // Một số model không hỗ trợ response_format: json_object -> thử lại bỏ trường này
+  if (res.status === 400) {
+    const errJson = await res.clone().json().catch(() => ({}));
+    const errMsg = String(errJson?.error?.message || '');
+    if (/response_format|json_object/i.test(errMsg)) {
+      delete payload.response_format;
+      res = await fetch(`${baseUrl}/chat/completions`, {
+        method: 'POST',
+        headers,
+        body: JSON.stringify(payload),
+        signal: AbortSignal.timeout(90000)
+      });
+    }
+  }
+
+  const json = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    const rawMsg = json?.error?.message || json?.message || `${cfg.label} trả về mã HTTP ${res.status}`;
+    if (res.status === 401 || res.status === 403) {
+      throw Object.assign(new Error(`API Key ${cfg.label} không hợp lệ hoặc đã hết hạn (${rawMsg}).`), { status: res.status });
+    }
+    throw Object.assign(new Error(`${cfg.label}: ${rawMsg}`), { status: res.status });
+  }
+
+  const content = json?.choices?.[0]?.message?.content;
+  const text = typeof content === 'string' ? content.trim() : '';
+  if (!text) {
+    throw Object.assign(new Error(`${cfg.label} không trả về nội dung.`), { status: 502 });
+  }
+  return { text, model: json?.model || model };
+}
+
+async function callAiJson({ provider, apiKey, model, systemInstruction, userText, schema, schemaHint, temperature = 0.25 }) {
+  if (provider === 'gemini') {
+    return callGeminiText({
+      apiKey,
+      preferredModel: model,
+      systemInstruction,
+      userText,
+      schema,
+      temperature
+    });
+  }
+  return callOpenAiCompat({
+    provider,
+    apiKey,
+    preferredModel: model,
+    systemInstruction,
+    userText,
+    schemaHint,
+    temperature
+  });
 }
 
 function wrapPcm16ToWav(pcmBuffer, sampleRate = 24000, numChannels = 1, bitsPerSample = 16) {
@@ -213,7 +373,16 @@ function parseJsonResponse(text) {
     .replace(/^```(?:json)?\s*/i, '')
     .replace(/\s*```$/i, '')
     .trim();
-  return JSON.parse(cleaned);
+  try {
+    return JSON.parse(cleaned);
+  } catch {
+    const start = cleaned.indexOf('{');
+    const end = cleaned.lastIndexOf('}');
+    if (start !== -1 && end > start) {
+      return JSON.parse(cleaned.slice(start, end + 1));
+    }
+    throw new Error('AI trả về định dạng không phải JSON hợp lệ.');
+  }
 }
 
 // 0. Healthcheck (BYOK-only: không dùng GEMINI_API_KEY máy chủ)
@@ -223,64 +392,51 @@ router.get('/health', (_req, res) => {
     ok: true,
     hasApiKey: false,
     byokOnly: true,
-    model: buildTextModelChain()[0],
-    ttsModel: buildTtsModelChain()[0]
+    providers: Object.keys(PROVIDERS),
+    model: DEFAULT_TEXT_MODELS[0],
+    ttsModel: DEFAULT_TTS_MODELS[0]
   });
 });
 
-// 0b. Kiểm tra tính hợp lệ của Gemini API Key cá nhân người dùng nhập
+// 0b. Kiểm tra tính hợp lệ của API Key cá nhân (hỗ trợ Gemini, DeepSeek, Groq, OpenAI, OpenRouter)
 router.post('/verify-key', limiter, express.json({ limit: '32kb' }), async (req, res) => {
   setNoCacheHeaders(res);
   if (!checkSameOrigin(req, res)) return;
   if (!(await checkMaintenanceMode(req, res))) return;
 
-  const auth = resolveGeminiAuth(req, res);
+  const auth = resolveAiAuth(req, res);
   if (!auth) return;
 
-  const models = buildTextModelChain();
-  const baseUrl = String(process.env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com').replace(/\/+$/, '');
-  const body = {
-    contents: [{ role: 'user', parts: [{ text: 'Reply OK' }] }],
-    generationConfig: { maxOutputTokens: 8, temperature: 0 }
-  };
-
-  let lastRes = null;
-  let lastJson = {};
-  for (const model of models) {
-    try {
-      lastRes = await fetch(`${baseUrl}/v1beta/models/${model}:generateContent`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'x-goog-api-key': auth.apiKey
-        },
-        body: JSON.stringify(body),
-        signal: AbortSignal.timeout(20000)
-      });
-      lastJson = await lastRes.json().catch(() => ({}));
-      if (lastRes.ok) {
-        return res.json({ ok: true, valid: true, model });
-      }
-      if (![429, 404, 503].includes(lastRes.status)) break;
-    } catch (err) {
-      return res.status(502).json({
+  try {
+    const result = await callAiJson({
+      provider: auth.provider,
+      apiKey: auth.apiKey,
+      model: auth.model,
+      systemInstruction: 'You are a health check responder. Reply with JSON {"ok": true}.',
+      userText: 'Reply with JSON {"ok": true}',
+      schema: {
+        type: 'OBJECT',
+        properties: { ok: { type: 'BOOLEAN' } },
+        required: ['ok']
+      },
+      schemaHint: '{"ok": true}',
+      temperature: 0
+    });
+    res.json({ ok: true, valid: true, provider: auth.provider, model: result.model });
+  } catch (err) {
+    const status = err.status || 502;
+    const providerLabel = PROVIDERS[auth.provider]?.label || auth.provider;
+    if ([400, 401, 403].includes(status)) {
+      return res.status(400).json({
         ok: false,
-        error: err.message || 'Không kết nối được tới Google Gemini để kiểm tra khóa.'
+        error: `Khóa ${providerLabel} không hợp lệ hoặc đã bị thu hồi. (${err.message})`
       });
     }
-  }
-
-  const status = lastRes?.status || 502;
-  if ([400, 401, 403].includes(status)) {
-    return res.status(400).json({
+    res.status(status).json({
       ok: false,
-      error: 'Khóa Gemini API không hợp lệ hoặc đã bị thu hồi. Vui lòng kiểm tra lại mã AIzaSy... từ Google AI Studio.'
+      error: err.message || `Không kiểm tra được khóa ${providerLabel} lúc này.`
     });
   }
-  return res.status(status).json({
-    ok: false,
-    error: lastJson?.error?.message || `Không kiểm tra được khóa lúc này (HTTP ${status}).`
-  });
 });
 
 // 1. Interactive AI Patient Roleplay Turn
@@ -289,7 +445,7 @@ router.post('/chat', limiter, express.json({ limit: '1mb' }), async (req, res) =
   if (!checkSameOrigin(req, res)) return;
   if (!(await checkMaintenanceMode(req, res))) return;
 
-  const auth = resolveGeminiAuth(req, res);
+  const auth = resolveAiAuth(req, res);
   if (!auth) return;
 
   try {
@@ -331,15 +487,12 @@ STRICT ROLEPLAY RULES:
    - "treatment" (explained prescription, dosage, skincare/lifestyle, side effects, safety-netting, or follow-up)
 6. Provide a brief 1-sentence Vietnamese translation/summary of your patient reply in "viSummary" to support bilingual learners.`;
 
-    const rawText = await callGeminiJson({
+    const { text: rawText } = await callAiJson({
+      provider: auth.provider,
       apiKey: auth.apiKey,
+      model: auth.model,
       systemInstruction,
-      contents: [{
-        role: 'user',
-        parts: [{
-          text: `Conversation transcript so far:\n${transcriptText}\n\nRespond as the patient (${scenario.patientName}) to the doctor's latest message.`
-        }]
-      }],
+      userText: `Conversation transcript so far:\n${transcriptText}\n\nRespond as the patient (${scenario.patientName}) to the doctor's latest message.`,
       schema: {
         type: 'OBJECT',
         properties: {
@@ -352,7 +505,8 @@ STRICT ROLEPLAY RULES:
           }
         },
         required: ['reply', 'viSummary', 'coveredStageIds']
-      }
+      },
+      schemaHint: '{"reply": "string (1-4 sentences)", "viSummary": "string (Vietnamese)", "coveredStageIds": ["greeting"|"history"|"exam"|"diagnosis"|"treatment"]}'
     });
 
     const parsed = parseJsonResponse(rawText);
@@ -376,7 +530,7 @@ router.post('/hint', limiter, express.json({ limit: '1mb' }), async (req, res) =
   if (!checkSameOrigin(req, res)) return;
   if (!(await checkMaintenanceMode(req, res))) return;
 
-  const auth = resolveGeminiAuth(req, res);
+  const auth = resolveAiAuth(req, res);
   if (!auth) return;
 
   try {
@@ -392,13 +546,12 @@ router.post('/hint', limiter, express.json({ limit: '1mb' }), async (req, res) =
 
     const missingStages = VALID_STAGE_IDS.filter(id => !(coveredStages || []).includes(id));
 
-    const rawText = await callGeminiJson({
+    const { text: rawText } = await callAiJson({
+      provider: auth.provider,
       apiKey: auth.apiKey,
+      model: auth.model,
       systemInstruction: 'You are a clinical English communication coach for Vietnamese doctors. Return exactly 3 practical, empathetic, natural spoken doctor phrases with accurate Vietnamese meanings and a brief Vietnamese coaching tip.',
-      contents: [{
-        role: 'user',
-        parts: [{
-          text: `Case: ${scenario.title} (${scenario.specialtyLabel})
+      userText: `Case: ${scenario.title} (${scenario.specialtyLabel})
 Patient Persona: ${persona.name}
 Clinical focus points: ${(scenario.clinicalFocus || []).join('; ')}
 Remaining uncovered consultation stages: ${missingStages.join(', ') || 'closing / safety-netting'}
@@ -406,9 +559,7 @@ Remaining uncovered consultation stages: ${missingStages.join(', ') || 'closing 
 Recent dialogue:
 ${transcriptText}
 
-Provide exactly 3 natural, patient-friendly English sentences the Vietnamese doctor could say right now to move the consultation forward smoothly. Avoid heavy medical jargon and match the patient's emotional tone.`
-        }]
-      }],
+Provide exactly 3 natural, patient-friendly English sentences the Vietnamese doctor could say right now to move the consultation forward smoothly. Avoid heavy medical jargon and match the patient's emotional tone.`,
       schema: {
         type: 'OBJECT',
         properties: {
@@ -426,7 +577,8 @@ Provide exactly 3 natural, patient-friendly English sentences the Vietnamese doc
           }
         },
         required: ['hints']
-      }
+      },
+      schemaHint: '{"hints": [{"en": "string", "vi": "string", "clinicalTip": "string"}]}'
     });
 
     const parsed = parseJsonResponse(rawText);
@@ -444,7 +596,7 @@ router.post('/evaluate', limiter, express.json({ limit: '1mb' }), async (req, re
   if (!checkSameOrigin(req, res)) return;
   if (!(await checkMaintenanceMode(req, res))) return;
 
-  const auth = resolveGeminiAuth(req, res);
+  const auth = resolveAiAuth(req, res);
   if (!auth) return;
 
   try {
@@ -464,13 +616,12 @@ router.post('/evaluate', limiter, express.json({ limit: '1mb' }), async (req, re
       .map((m, idx) => `[Turn ${idx + 1}] ${m.role === 'doctor' ? 'Doctor' : 'Patient'}: ${m.text}`)
       .join('\n');
 
-    const rawText = await callGeminiJson({
+    const { text: rawText } = await callAiJson({
+      provider: auth.provider,
       apiKey: auth.apiKey,
+      model: auth.model,
       systemInstruction: 'You are a senior UK/US clinical communication examiner coaching Vietnamese doctors in spoken clinic English. Be warm, concrete, clinically rigorous, and write all Vietnamese explanations in natural, professional Vietnamese medical prose.',
-      contents: [{
-        role: 'user',
-        parts: [{
-          text: `Evaluate this outpatient English consultation performed by a Vietnamese doctor.
+      userText: `Evaluate this outpatient English consultation performed by a Vietnamese doctor.
 
 SCENARIO: ${scenario.title} (${scenario.specialtyLabel}, ${scenario.difficulty})
 PATIENT PERSONA: ${persona.name} (${persona.description})
@@ -488,9 +639,7 @@ ${transcriptText}
 Produce an honest, constructive coaching report:
 - Score honestly from 0 to 100 based on what the doctor actually covered (do not inflate scores if the consultation was very short or skipped key safety checks).
 - Pick 3 to 5 specific sentences from the doctor's actual turns (or all doctor turns if fewer than 3) for the Line-by-Line Upgrade Table. Quote the doctor's exact wording in "whatYouSaid", give a more natural native-level clinical phrasing in "moreNatural", and explain clearly in Vietnamese in "whyBetterVi".
-- Identify any missed clinical or communication points (e.g., drug allergies, pregnancy/breastfeeding check, prior OTC meds, explaining diagnosis without jargon, safety-netting red flags, follow-up) with actionable English + Vietnamese suggested phrases.`
-        }]
-      }],
+- Identify any missed clinical or communication points (e.g., drug allergies, pregnancy/breastfeeding check, prior OTC meds, explaining diagnosis without jargon, safety-netting red flags, follow-up) with actionable English + Vietnamese suggested phrases.`,
       schema: {
         type: 'OBJECT',
         properties: {
@@ -537,7 +686,8 @@ Produce an honest, constructive coaching report:
           }
         },
         required: ['overallScore', 'subScores', 'summaryEn', 'summaryVi', 'strengthsEn', 'strengthsVi', 'lineUpgrades', 'missedPoints']
-      }
+      },
+      schemaHint: '{"overallScore": 0-100, "subScores": {"clinicalStructure": 0-100, "bedsideManner": 0-100, "laymanClarity": 0-100, "englishFluency": 0-100}, "summaryEn": "string", "summaryVi": "string", "strengthsEn": ["string"], "strengthsVi": ["string"], "lineUpgrades": [{"whatYouSaid": "string", "moreNatural": "string", "whyBetterVi": "string", "phase": "Opening|Symptoms & History|Physical Exam|Prescriptions & Skincare|Safety-Netting & Closing"}], "missedPoints": [{"pointEn": "string", "pointVi": "string", "suggestedPhraseEn": "string", "suggestedPhraseVi": "string"}]}'
     });
 
     const report = parseJsonResponse(rawText);
@@ -555,7 +705,7 @@ router.post('/custom-case', limiter, express.json({ limit: '1mb' }), async (req,
   if (!checkSameOrigin(req, res)) return;
   if (!(await checkMaintenanceMode(req, res))) return;
 
-  const auth = resolveGeminiAuth(req, res);
+  const auth = resolveAiAuth(req, res);
   if (!auth) return;
 
   try {
@@ -581,22 +731,19 @@ router.post('/custom-case', limiter, express.json({ limit: '1mb' }), async (req,
     };
     const spec = specialtyMap[input.specialty] || specialtyMap.outpatient;
 
-    const rawText = await callGeminiJson({
+    const { text: rawText } = await callAiJson({
+      provider: auth.provider,
       apiKey: auth.apiKey,
+      model: auth.model,
       systemInstruction: 'You design realistic, clinically accurate outpatient OSCE roleplay cases for Vietnamese physicians practicing English communication.',
-      contents: [{
-        role: 'user',
-        parts: [{
-          text: `Build a realistic outpatient clinic roleplay case for a Vietnamese doctor practicing English with a foreign patient:
+      userText: `Build a realistic outpatient clinic roleplay case for a Vietnamese doctor practicing English with a foreign patient:
 - Specialty: ${spec.en}
 - Chief Complaint: ${String(input.chiefComplaint).trim()}
 - Patient Age: ${age}
 - Patient Nationality: ${String(input.patientNationality).trim()}
 - Specific Communication Challenge: ${String(input.communicationChallenge).trim()}
 
-Create a realistic patient name matching the nationality, an authentic opening line (2-3 sentences), 3 clinical communication focus items (EN + VI), and hidden history details that the doctor will need to uncover by asking good questions.`
-        }]
-      }],
+Create a realistic patient name matching the nationality, an authentic opening line (2-3 sentences), 3 clinical communication focus items (EN + VI), and hidden history details that the doctor will need to uncover by asking good questions.`,
       schema: {
         type: 'OBJECT',
         properties: {
@@ -625,7 +772,8 @@ Create a realistic patient name matching the nationality, an authentic opening l
           }
         },
         required: ['title', 'titleVi', 'difficulty', 'chiefComplaintVi', 'patientName', 'patientGender', 'openingLine', 'openingLineVi', 'clinicalFocus', 'clinicalFocusVi', 'hiddenHistory']
-      }
+      },
+      schemaHint: '{"title": "string", "titleVi": "string", "difficulty": "Intermediate|Advanced|Challenging", "chiefComplaintVi": "string", "patientName": "string", "patientGender": "Male|Female", "openingLine": "string", "openingLineVi": "string", "clinicalFocus": ["3 strings"], "clinicalFocusVi": ["3 strings"], "hiddenHistory": {"duration": "string", "priorSelfMedication": "string", "allergies": "string", "pregnancyOrMedications": "string", "triggersAndContext": "string", "redFlagsStatus": "string", "patientConcern": "string"}}'
     });
 
     const generated = parseJsonResponse(rawText);
@@ -661,13 +809,19 @@ Create a realistic patient name matching the nationality, an authentic opening l
   }
 });
 
-// 5. Natural Neural English TTS -> audio/wav
+// 5. Natural Neural English TTS -> audio/wav (chỉ hỗ trợ Google Gemini; provider khác dùng giọng trình duyệt)
 router.post('/tts', limiter, express.json({ limit: '256kb' }), async (req, res) => {
   if (!checkSameOrigin(req, res)) return;
   if (!(await checkMaintenanceMode(req, res))) return;
 
-  const auth = resolveGeminiAuth(req, res);
+  const auth = resolveAiAuth(req, res);
   if (!auth) return;
+
+  if (auth.provider !== 'gemini') {
+    return res.status(400).json({
+      error: 'Giọng đọc AI Neural chỉ hỗ trợ với Google Gemini; các nhà cung cấp khác dùng giọng đọc trình duyệt cục bộ.'
+    });
+  }
 
   try {
     const { text, voiceName, genderHint } = req.body || {};

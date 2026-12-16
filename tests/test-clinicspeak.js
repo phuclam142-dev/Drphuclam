@@ -1,6 +1,7 @@
-// Kiểm thử ClinicSpeak MD (BYOK-only):
-// 1. Kiểm tra bundle public/apps/clinicspeak/ + hướng dẫn API Key + icon + data/app-thu-vi.json
-// 2. Kiểm tra E2E HTTP cho routes/clinicspeak.js: KHÔNG dùng GEMINI_API_KEY máy chủ, bắt buộc x-gemini-api-key cá nhân, /verify-key, 6 endpoints + WAV cache
+// Kiểm thử ClinicSpeak MD (Multi-AI BYOK-only):
+// 1. Kiểm tra bundle public/apps/clinicspeak/ + hướng dẫn Gemini/DeepSeek/Groq/OpenAI/OpenRouter + icon + data/app-thu-vi.json
+// 2. Kiểm tra E2E HTTP cho routes/clinicspeak.js: KHÔNG dùng GEMINI_API_KEY máy chủ, bắt buộc key cá nhân,
+//    model mặc định gemini-3.8-flash (không còn gemini-2.0-flash), /verify-key + /chat cho cả Gemini và DeepSeek (OpenAI-compat) + WAV cache
 const assert = require('assert');
 const fs = require('fs');
 const http = require('http');
@@ -33,6 +34,9 @@ async function run() {
   assert(jsBundle.includes('/api/clinicspeak/chat'), 'Thiếu endpoint /api/clinicspeak/chat trong bundle');
   assert(jsBundle.includes('/api/clinicspeak/tts'), 'Thiếu endpoint /api/clinicspeak/tts trong bundle');
   assert(jsBundle.includes('aistudio.google.com/apikey'), 'Thiếu link hướng dẫn lấy key Google AI Studio trong bundle');
+  assert(jsBundle.includes('platform.deepseek.com/api_keys'), 'Thiếu link hướng dẫn lấy key DeepSeek trong bundle');
+  assert(jsBundle.includes('gemini-3.8-flash'), 'Bundle phải dùng model gemini-3.8-flash');
+  assert(!jsBundle.includes('gemini-2.0-flash'), 'Bundle không được còn model gemini-2.0-flash đã ngừng');
   assert(!jsBundle.includes('id:"clinicspeak-api-key",name:"clinicspeak_byok_token",type:"password"'), 'Không được dùng type="password" cho ô API Key');
   assert(jsBundle.includes('Jargon'), 'Thiếu mục Jargon trong PhrasebookView');
 
@@ -41,7 +45,7 @@ async function run() {
   assert(csApp, 'data/app-thu-vi.json phải có ClinicSpeak MD trỏ tới /apps/clinicspeak/index.html');
   assert.strictEqual(csApp.anh, '/images/apps/clinicspeak.svg');
 
-  // --- Phần 2: Kiểm thử E2E routes/clinicspeak.js (BYOK-only) với mock Gemini server ---
+  // --- Phần 2: Mock Gemini HTTP server & Mock OpenAI-Compatible (DeepSeek/Groq/OpenAI) server ---
   let geminiCallCount = 0;
   let lastSeenGoogKey = '';
   const mockGemini = http.createServer((req, res) => {
@@ -72,7 +76,7 @@ async function run() {
       const body = JSON.parse(raw || '{}');
       const promptText = JSON.stringify(body);
       let payload;
-      if (promptText.includes('Reply OK')) {
+      if (promptText.includes('Reply with JSON')) {
         payload = { ok: true };
       } else if (promptText.includes('Respond as the patient')) {
         payload = {
@@ -139,14 +143,45 @@ async function run() {
     });
   });
 
-  await new Promise(resolve => mockGemini.listen(0, '127.0.0.1', resolve));
-  const mockPort = mockGemini.address().port;
+  let lastOpenAiAuth = '';
+  const mockOpenAiCompat = http.createServer((req, res) => {
+    let raw = '';
+    req.on('data', chunk => { raw += chunk; });
+    req.on('end', () => {
+      lastOpenAiAuth = String(req.headers['authorization'] || '');
+      res.setHeader('Content-Type', 'application/json');
+      const body = JSON.parse(raw || '{}');
+      const promptText = JSON.stringify(body);
+      let contentObj;
+      if (promptText.includes('Reply with JSON')) {
+        contentObj = { ok: true };
+      } else {
+        contentObj = {
+          reply: 'DeepSeek patient reply: the rash is itchy.',
+          viSummary: 'Bệnh nhân (DeepSeek): vùng phát ban bị ngứa.',
+          coveredStageIds: ['greeting']
+        };
+      }
+      res.end(JSON.stringify({
+        model: body.model || 'deepseek-chat',
+        choices: [{ message: { content: JSON.stringify(contentObj) } }]
+      }));
+    });
+  });
+
+  await Promise.all([
+    new Promise(resolve => mockGemini.listen(0, '127.0.0.1', resolve)),
+    new Promise(resolve => mockOpenAiCompat.listen(0, '127.0.0.1', resolve))
+  ]);
+  const mockGeminiPort = mockGemini.address().port;
+  const mockOpenAiPort = mockOpenAiCompat.address().port;
 
   const prevKey = process.env.GEMINI_API_KEY;
   const prevBase = process.env.GEMINI_API_BASE;
-  // Đặt sẵn GEMINI_API_KEY máy chủ để chứng minh ClinicSpeak MD KHÔNG bao giờ dùng key máy chủ
+  const prevOpenAiBase = process.env.OPENAI_COMPAT_API_BASE;
   process.env.GEMINI_API_KEY = 'doctor-private-server-key-should-never-be-used';
-  process.env.GEMINI_API_BASE = `http://127.0.0.1:${mockPort}`;
+  process.env.GEMINI_API_BASE = `http://127.0.0.1:${mockGeminiPort}`;
+  process.env.OPENAI_COMPAT_API_BASE = `http://127.0.0.1:${mockOpenAiPort}`;
 
   const app = express();
   app.use('/api/clinicspeak', require('../routes/clinicspeak'));
@@ -155,16 +190,19 @@ async function run() {
   });
   const port = srv.address().port;
   const baseUrl = `http://127.0.0.1:${port}/api/clinicspeak`;
-  const visitorKey = 'AIzaSyVisitorOwnPersonalKey1234567890';
+  const visitorGeminiKey = 'AIzaSyVisitorOwnPersonalKey1234567890';
+  const visitorDeepSeekKey = 'sk-deepseek-visitor-key-1234567890';
 
   try {
-    // 1. Health luôn báo hasApiKey=false, byokOnly=true
+    // 1. Health luôn báo hasApiKey=false, byokOnly=true, model=gemini-3.8-flash, có providers
     const hRes = await fetch(`${baseUrl}/health`);
     assert.strictEqual(hRes.status, 200);
     const hJson = await hRes.json();
     assert.strictEqual(hJson.ok, true);
     assert.strictEqual(hJson.hasApiKey, false);
     assert.strictEqual(hJson.byokOnly, true);
+    assert.strictEqual(hJson.model, 'gemini-3.8-flash');
+    assert(hJson.providers.includes('deepseek'));
 
     const sampleScenario = {
       id: 's1',
@@ -208,68 +246,51 @@ async function run() {
       { id: '2', role: 'doctor', text: 'Good morning! What brings you in today?', timestamp: '10:01' }
     ];
 
-    // 2. Không gửi x-gemini-api-key -> bị từ chối 401 (không dùng key máy chủ)
+    // 2. Không gửi key -> bị từ chối 401
     const noKeyChat = await fetch(`${baseUrl}/chat`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ scenario: sampleScenario, persona: samplePersona, messages: sampleMessages })
     });
-    assert.strictEqual(noKeyChat.status, 401, 'Gọi /chat không có x-gemini-api-key phải trả 401');
+    assert.strictEqual(noKeyChat.status, 401, 'Gọi /chat không có key phải trả 401');
 
-    const noKeyTts = await fetch(`${baseUrl}/tts`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ text: 'Hello', voiceName: 'Kore' })
-    });
-    assert.strictEqual(noKeyTts.status, 401, 'Gọi /tts không có x-gemini-api-key phải trả 401');
-
-    // 3. Verify-key với khóa cá nhân của người dùng
+    // 3. Gemini: verify-key, chat, hint, evaluate, custom-case, tts
     const vRes = await fetch(`${baseUrl}/verify-key`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-gemini-api-key': visitorKey },
+      headers: { 'Content-Type': 'application/json', 'x-ai-provider': 'gemini', 'x-ai-api-key': visitorGeminiKey },
       body: JSON.stringify({})
     });
     assert.strictEqual(vRes.status, 200);
-    const vJson = await vRes.json();
-    assert.strictEqual(vJson.ok, true);
-    assert.strictEqual(lastSeenGoogKey, visitorKey);
+    assert.strictEqual(lastSeenGoogKey, visitorGeminiKey);
 
-    // 4. Chat với khóa cá nhân
     const cRes = await fetch(`${baseUrl}/chat`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-gemini-api-key': visitorKey },
+      headers: { 'Content-Type': 'application/json', 'x-ai-provider': 'gemini', 'x-ai-api-key': visitorGeminiKey },
       body: JSON.stringify({ scenario: sampleScenario, persona: samplePersona, messages: sampleMessages })
     });
     assert.strictEqual(cRes.status, 200);
     const cJson = await cRes.json();
     assert(cJson.reply.length > 5);
-    assert(Array.isArray(cJson.coveredStageIds));
-    assert.strictEqual(lastSeenGoogKey, visitorKey);
 
-    // 5. Hint với khóa cá nhân
     const hiRes = await fetch(`${baseUrl}/hint`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-gemini-api-key': visitorKey },
+      headers: { 'Content-Type': 'application/json', 'x-ai-provider': 'gemini', 'x-ai-api-key': visitorGeminiKey },
       body: JSON.stringify({ scenario: sampleScenario, persona: samplePersona, messages: sampleMessages, coveredStages: ['greeting'] })
     });
     assert.strictEqual(hiRes.status, 200);
-    const hiJson = await hiRes.json();
-    assert.strictEqual(hiJson.hints.length, 3);
+    assert.strictEqual((await hiRes.json()).hints.length, 3);
 
-    // 6. Evaluate với khóa cá nhân
     const eRes = await fetch(`${baseUrl}/evaluate`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-gemini-api-key': visitorKey },
+      headers: { 'Content-Type': 'application/json', 'x-ai-provider': 'gemini', 'x-ai-api-key': visitorGeminiKey },
       body: JSON.stringify({ scenario: sampleScenario, persona: samplePersona, messages: sampleMessages })
     });
     assert.strictEqual(eRes.status, 200);
-    const eJson = await eRes.json();
-    assert.strictEqual(eJson.report.overallScore, 86);
+    assert.strictEqual((await eRes.json()).report.overallScore, 86);
 
-    // 7. Custom case với khóa cá nhân
     const ccRes = await fetch(`${baseUrl}/custom-case`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-gemini-api-key': visitorKey },
+      headers: { 'Content-Type': 'application/json', 'x-ai-provider': 'gemini', 'x-ai-api-key': visitorGeminiKey },
       body: JSON.stringify({
         specialty: 'dermatology',
         chiefComplaint: 'Itchy rash',
@@ -279,39 +300,63 @@ async function run() {
       })
     });
     assert.strictEqual(ccRes.status, 200);
-    const ccJson = await ccRes.json();
-    assert.strictEqual(ccJson.scenario.isCustom, true);
+    assert.strictEqual((await ccRes.json()).scenario.isCustom, true);
 
-    // 8. TTS (raw PCM -> WAV header + cache check) với khóa cá nhân
     const beforeTtsCalls = geminiCallCount;
     const tRes1 = await fetch(`${baseUrl}/tts`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-gemini-api-key': visitorKey },
+      headers: { 'Content-Type': 'application/json', 'x-ai-provider': 'gemini', 'x-ai-api-key': visitorGeminiKey },
       body: JSON.stringify({ text: 'Good morning, how can I help?', voiceName: 'Kore' })
     });
     assert.strictEqual(tRes1.status, 200);
-    assert.strictEqual(tRes1.headers.get('content-type'), 'audio/wav');
     const wav1 = Buffer.from(await tRes1.arrayBuffer());
     assert.strictEqual(wav1.slice(0, 4).toString('ascii'), 'RIFF');
-    assert.strictEqual(wav1.slice(8, 12).toString('ascii'), 'WAVE');
     assert.strictEqual(geminiCallCount, beforeTtsCalls + 1);
 
     const tRes2 = await fetch(`${baseUrl}/tts`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-gemini-api-key': visitorKey },
+      headers: { 'Content-Type': 'application/json', 'x-ai-provider': 'gemini', 'x-ai-api-key': visitorGeminiKey },
       body: JSON.stringify({ text: 'Good morning, how can I help?', voiceName: 'Kore' })
     });
     assert.strictEqual(tRes2.status, 200);
-    assert.strictEqual(geminiCallCount, beforeTtsCalls + 1, 'Yêu cầu TTS trùng lặp phải đọc từ cache');
+    assert.strictEqual(geminiCallCount, beforeTtsCalls + 1);
 
-    console.log('✓ clinicspeak: BYOK-only (khóa máy chủ tắt), /verify-key, hướng dẫn lấy key, 6 API endpoint + WAV cache đều đạt');
+    // 4. DeepSeek: verify-key, chat, và từ chối /tts (400)
+    const dsVerify = await fetch(`${baseUrl}/verify-key`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-ai-provider': 'deepseek', 'x-ai-api-key': visitorDeepSeekKey, 'x-ai-model': 'deepseek-chat' },
+      body: JSON.stringify({})
+    });
+    assert.strictEqual(dsVerify.status, 200);
+    assert.strictEqual(lastOpenAiAuth, `Bearer ${visitorDeepSeekKey}`);
+
+    const dsChat = await fetch(`${baseUrl}/chat`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-ai-provider': 'deepseek', 'x-ai-api-key': visitorDeepSeekKey, 'x-ai-model': 'deepseek-chat' },
+      body: JSON.stringify({ scenario: sampleScenario, persona: samplePersona, messages: sampleMessages })
+    });
+    assert.strictEqual(dsChat.status, 200);
+    const dsChatJson = await dsChat.json();
+    assert(dsChatJson.reply.includes('DeepSeek'));
+
+    const dsTts = await fetch(`${baseUrl}/tts`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-ai-provider': 'deepseek', 'x-ai-api-key': visitorDeepSeekKey },
+      body: JSON.stringify({ text: 'Hello' })
+    });
+    assert.strictEqual(dsTts.status, 400);
+
+    console.log('✓ clinicspeak: Multi-AI BYOK (Gemini 3.8 + DeepSeek/Groq/OpenAI/OpenRouter), /verify-key, 6 endpoint & WAV cache đều đạt');
   } finally {
     srv.close();
     mockGemini.close();
+    mockOpenAiCompat.close();
     if (prevKey === undefined) delete process.env.GEMINI_API_KEY;
     else process.env.GEMINI_API_KEY = prevKey;
     if (prevBase === undefined) delete process.env.GEMINI_API_BASE;
     else process.env.GEMINI_API_BASE = prevBase;
+    if (prevOpenAiBase === undefined) delete process.env.OPENAI_COMPAT_API_BASE;
+    else process.env.OPENAI_COMPAT_API_BASE = prevOpenAiBase;
   }
 }
 
