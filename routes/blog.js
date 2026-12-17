@@ -282,6 +282,23 @@ const DERM_STUDY_BOOKS = [
       'Tình trạng bệnh nhân và kết cục thay đổi theo lựa chọn, có phản hồi và giải thích từng bước',
       'Mỗi ca ghi nguồn trích dẫn, người biên soạn, người thẩm định và trạng thái duyệt'
     ]
+  },
+  {
+    slug: 'sti-clinic-pro',
+    group: 'specialized',
+    title: 'STI Clinic Pro — Mô phỏng Phòng khám Da liễu & Hoa liễu',
+    shortTitle: 'STI Clinic Pro',
+    subtitle: 'Mô phỏng phòng khám STI chuẩn thực chứng CDC 2024, WHO 2026 & Bộ Y tế VN (35 Ca · 10 Hội chứng)',
+    badge: 'Mô phỏng STI · CDC/WHO/BYT',
+    accent: '#115e59',
+    stats: '35 ca lâm sàng · 10 nhóm hội chứng STI · Khai thác bệnh sử, xét nghiệm & kê đơn chuẩn CDC 2024 / WHO 2026 / BYT',
+    appUrl: '/apps/tu-hoc/sti-clinic-pro/index.html?v=1',
+    description: 'Ứng dụng mô phỏng phòng khám Da liễu – Hoa liễu tương tác gồm 35 ca lâm sàng phủ đủ 10 nhóm hội chứng STI (Lậu & biến chứng, NGU & viêm cổ tử cung, đau bìu cấp, phổ Giang mai, Giang mai bẩm sinh, loét sinh dục GUD, tiết dịch âm đạo, PID & HPV, ký sinh trùng/tiêu hóa STI, dự phòng & cấp cứu) theo hướng dẫn CDC 2024, WHO 2026 và Bộ Y tế Việt Nam.',
+    highlights: [
+      '35 tình huống lâm sàng thực tế chia thành 10 nhóm hội chứng STI từ thường gặp đến biến chứng & cấp cứu',
+      'Thực hành trọn quy trình phòng khám: hỏi bệnh, thăm khám, chỉ định xét nghiệm, chẩn đoán & kê phác đồ',
+      'Đối chiếu chuẩn thực chứng CDC 2024, WHO 2026 & Bộ Y tế VN, chạy độc lập mượt mà trên máy tính và di động'
+    ]
   }
 ];
 

@@ -339,11 +339,11 @@ async function run() {
     // 12. Dermatology self-study hub & 3 foundation textbook apps (Bolognia, Rook, Fitzpatrick)
     r = await req(readerJar, '/tu-hoc');
     assert.strictEqual(r.status, 200);
-    for (const expected of ['/tu-hoc/gia-lap-lam-sang', 'Học Bolognia', 'Học Rook', 'Học Fitzpatrick', 'Bệnh Lý Móng', 'Tóc &amp; Da Đầu', 'Nhiễm Trùng Da', 'Dermatology Diaries']) {
+    for (const expected of ['/tu-hoc/gia-lap-lam-sang', '/tu-hoc/sti-clinic-pro', 'STI Clinic Pro', 'Học Bolognia', 'Học Rook', 'Học Fitzpatrick', 'Bệnh Lý Móng', 'Tóc &amp; Da Đầu', 'Nhiễm Trùng Da', 'Dermatology Diaries']) {
       assert(r.text.includes(expected), `/tu-hoc should list ${expected}`);
     }
 
-    for (const slugItem of ['bolognia', 'rook', 'fitzpatrick', 'gia-lap-lam-sang']) {
+    for (const slugItem of ['bolognia', 'rook', 'fitzpatrick', 'gia-lap-lam-sang', 'sti-clinic-pro']) {
       r = await req(readerJar, `/tu-hoc/${slugItem}`);
       assert.strictEqual(r.status, 200, `/tu-hoc/${slugItem} returned ${r.status}`);
       assert(r.text.includes(`/apps/tu-hoc/${slugItem}/index.html`), `/tu-hoc/${slugItem} should embed its app iframe`);
@@ -363,7 +363,8 @@ async function run() {
       '/apps/tu-hoc/fitzpatrick/data/lessons.json',
       '/apps/tu-hoc/gia-lap-lam-sang/index.html',
       '/apps/tu-hoc/gia-lap-lam-sang/cases/index.json',
-      '/apps/tu-hoc/gia-lap-lam-sang/cases/ca-003.json'
+      '/apps/tu-hoc/gia-lap-lam-sang/cases/ca-003.json',
+      '/apps/tu-hoc/sti-clinic-pro/index.html'
     ]) {
       // Sách Tự học đã chuyển sang kho drphuclam-assets (GitHub Pages); chỉ kiểm khi có bản tại chỗ
       // hoặc khi đặt TEST_REMOTE_ASSETS=1 (cần mạng tới github.io)
@@ -381,7 +382,7 @@ async function run() {
 
     r = await req(readerJar, '/sitemap.xml');
     assert.strictEqual(r.status, 200);
-    for (const slugItem of ['bolognia', 'rook', 'fitzpatrick']) {
+    for (const slugItem of ['bolognia', 'rook', 'fitzpatrick', 'sti-clinic-pro']) {
       assert(r.text.includes(`/tu-hoc/${slugItem}`), `sitemap.xml should include /tu-hoc/${slugItem}`);
     }
 
