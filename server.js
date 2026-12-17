@@ -98,10 +98,25 @@ async function startServer() {
       }
     }
   }));
-  // Sách Tự học và nhạc không còn trong kho chính thì lấy từ kho drphuclam-assets (GitHub Pages)
+  // Sách Tự học, nhạc và thư viện Guideline không còn trong kho chính thì lấy từ kho drphuclam-assets
   const { assetProxy } = require('./services/assetProxy');
   app.use('/apps/tu-hoc', assetProxy('/apps/tu-hoc'));
   app.use('/music', express.static(path.join(__dirname, 'public', 'music'), { maxAge: '7d' }), assetProxy('/music'));
+  app.use('/guidelines', (req, res, next) => {
+    if (req.path.toLowerCase().endsWith('.pdf')) {
+      res.setHeader('Content-Type', 'application/pdf');
+      res.setHeader('X-Content-Type-Options', 'nosniff');
+      const base = path.basename(req.path);
+      const asciiBase = base.replace(/[^\x20-\x7E]/g, '_');
+      if (req.query.download === '1') {
+        res.setHeader('x-no-compression', '1');
+        res.setHeader('Content-Disposition', `attachment; filename="${asciiBase}"; filename*=UTF-8''${encodeURIComponent(base)}`);
+      } else {
+        res.setHeader('Content-Disposition', `inline; filename="${asciiBase}"`);
+      }
+    }
+    next();
+  }, express.static(path.join(__dirname, 'public', 'guidelines'), { maxAge: '7d' }), assetProxy('/guidelines', { preferRaw: true }));
 
   app.use(express.static(path.join(__dirname, 'public'), {
     setHeaders: (res, filePath) => {

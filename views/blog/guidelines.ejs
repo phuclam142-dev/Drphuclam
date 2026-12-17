@@ -1,0 +1,168 @@
+<%- include('../partials/header') %>
+
+<div class="wrapper-page portal-main inner-page-main">
+  <div class="portal-grid">
+    <%- include('../partials/sidebar') %>
+
+    <main class="portal-content">
+      <div class="page-title" style="margin-bottom: 12px;">
+        <span><a href="/">Trang chủ</a> &rarr; Công cụ bổ trợ &rarr; Guideline mới</span>
+      </div>
+
+      <div id="content-wrapper-box">
+        <h1 id="default-header"><%= category ? category.name : 'Guideline mới' %></h1>
+        <p style="color: var(--text-light); font-size: 13px; margin-bottom: 10px;">
+          <%= (category && category.description) ? category.description : 'Thư viện phác đồ Bộ Y tế Việt Nam & bản dịch tiếng Việt các Guideline quốc tế mới nhất.' %>
+        </p>
+
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:8px 12px;background:#f4fafb;border:1px solid #d5eaed;border-radius:4px;font-size:12.5px;color:#1c3f44;margin-bottom:14px;">
+          <strong><%= counts.total %> tài liệu PDF tiếng Việt</strong>
+          <span>·</span>
+          <span><strong><%= counts.intl %></strong> Guideline quốc tế (Bản dịch TV)</span>
+          <span>·</span>
+          <span><strong><%= counts.byt %></strong> Phác đồ Bộ Y tế VN</span>
+          <span>·</span>
+          <span><strong><%= specialties.length %></strong> chuyên ngành</span>
+        </div>
+
+        <!-- Tabs chuyên ngành -->
+        <div class="filter-tabs" style="margin-bottom: 10px;">
+          <a href="/category/guideline-moi<%= currentSource !== 'all' ? '?source=' + encodeURIComponent(currentSource) : '' %>"
+             class="<%= currentSpecialty === 'all' ? 'active' : '' %>">
+            Tất cả (<%= counts.total %>)
+          </a>
+          <% specialties.forEach(sp => { %>
+            <a href="/category/guideline-moi?specialty=<%= encodeURIComponent(sp.id) %><%= currentSource !== 'all' ? '&source=' + encodeURIComponent(currentSource) : '' %>"
+               class="<%= currentSpecialty === sp.id ? 'active' : '' %>">
+              <%= sp.name %> (<%= sp.count %>)
+            </a>
+          <% }) %>
+        </div>
+
+        <!-- Bộ lọc nguồn + tìm kiếm nhanh trên trang -->
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:16px;">
+          <div class="filter-tabs" style="margin-bottom:0;">
+            <a href="/category/guideline-moi<%= currentSpecialty !== 'all' ? '?specialty=' + encodeURIComponent(currentSpecialty) : '' %>"
+               class="<%= currentSource === 'all' ? 'active' : '' %>">Mọi nguồn</a>
+            <a href="/category/guideline-moi?<%= currentSpecialty !== 'all' ? 'specialty=' + encodeURIComponent(currentSpecialty) + '&' : '' %>source=intl"
+               class="<%= currentSource === 'intl' ? 'active' : '' %>">Quốc tế · Bản dịch TV (<%= counts.intl %>)</a>
+            <a href="/category/guideline-moi?<%= currentSpecialty !== 'all' ? 'specialty=' + encodeURIComponent(currentSpecialty) + '&' : '' %>source=byt"
+               class="<%= currentSource === 'byt' ? 'active' : '' %>">Bộ Y tế VN (<%= counts.byt %>)</a>
+          </div>
+          <input type="search" id="guidelineQuickSearch" placeholder="Tìm nhanh tên bệnh, hiệp hội, QĐ-BYT, năm..."
+                 style="padding:6px 10px;border:1px solid #cfdce0;border-radius:3px;font-size:13px;min-width:250px;flex:1;max-width:340px;">
+        </div>
+
+        <!-- Danh sách Guideline PDF Tiếng Việt nhóm theo chuyên ngành -->
+        <% if (groupedSpecialties.length > 0) { %>
+          <div id="guidelineGroupsContainer">
+            <% groupedSpecialties.forEach(group => { %>
+              <section class="guideline-specialty-group" style="margin-bottom: 22px;">
+                <div class="page-title" style="margin-bottom: 10px;">
+                  <span><%= group.specialty.name %> (<span class="group-visible-count"><%= group.items.length %></span> tài liệu)</span>
+                </div>
+                <div class="docs-grid">
+                  <% group.items.forEach(item => { %>
+                    <article class="doc-card guideline-card"
+                             data-search="<%= (item.title + ' ' + item.org + ' ' + item.year + ' ' + item.specialtyName + ' ' + item.description + ' ' + item.fileName).toLowerCase() %>">
+                      <div class="doc-icon <%= item.sourceType === 'byt' ? 'pdf' : 'doc' %>"
+                           style="font-size: 10px; font-weight: 700; flex-shrink: 0;">
+                        <%= item.sourceType === 'byt' ? 'BYT' : 'PDF' %>
+                      </div>
+                      <div class="doc-info" style="min-width:0;flex:1;">
+                        <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:4px;">
+                          <span style="font-size:10.5px;font-weight:700;padding:1px 7px;border-radius:2px;background:<%= item.sourceType === 'byt' ? '#fef2f2' : '#e6f4f1' %>;color:<%= item.sourceType === 'byt' ? '#b91c1c' : '#0f766e' %>;border:1px solid <%= item.sourceType === 'byt' ? '#fecaca' : '#b7e4dc' %>;">
+                            <%= item.sourceType === 'byt' ? 'BỘ Y TẾ VN' : 'QUỐC TẾ · BẢN DỊCH TV' %>
+                          </span>
+                          <span style="font-size:11px;color:var(--text-muted);font-weight:600;"><%= item.year %></span>
+                        </div>
+                        <h4 style="margin-bottom:4px;"><%= item.title %></h4>
+                        <% if (item.description) { %>
+                          <p style="margin-bottom:6px;"><%= item.description %></p>
+                        <% } %>
+                        <div class="doc-meta" style="margin-bottom:8px;">
+                          <span><%= item.org %></span>
+                          <span><%= item.sizeMb.toFixed(2) %> MB</span>
+                        </div>
+                        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                          <a href="/guideline-moi/xem/<%= item.slug %>" class="btn btn-sm btn-success">👁 Xem trực tiếp</a>
+                          <a href="<%= item.pdfPath %>?download=1" class="btn btn-sm btn-primary">⬇ Tải PDF</a>
+                          <% if (item.sourceUrl) { %>
+                            <a href="<%= item.sourceUrl %>" target="_blank" rel="noopener" class="btn btn-sm btn-outline">Nguồn gốc ↗</a>
+                          <% } %>
+                        </div>
+                      </div>
+                    </article>
+                  <% }) %>
+                </div>
+              </section>
+            <% }) %>
+          </div>
+          <p id="guidelineNoMatch" style="display:none;text-align:center;color:var(--text-muted);padding:1.5rem 0;">
+            Không tìm thấy guideline phù hợp với từ khóa vừa nhập.
+          </p>
+        <% } else { %>
+          <p style="color: var(--text-muted); padding: 1.5rem 0; text-align: center;">Không có tài liệu nào khớp bộ lọc đã chọn.</p>
+        <% } %>
+
+        <!-- Bài viết tóm tắt chuyên môn trong chuyên mục Guideline mới -->
+        <% if (posts && posts.length > 0) { %>
+          <section style="margin-top: 24px; padding-top: 16px; border-top: 2px solid var(--border);">
+            <div class="page-title" style="margin-bottom: 12px;">
+              <span>Bài viết tóm tắt &amp; Điểm nhấn Guideline (<%= posts.length %>)</span>
+            </div>
+            <% posts.forEach(post => { %>
+              <article class="category-detail">
+                <a href="/post/<%= post.slug %>">
+                  <img loading="lazy" decoding="async" src="<%= post.cover_image || '/images/cover-dermatology.webp' %>" alt="<%= post.title %>" class="category-detail-thumb">
+                </a>
+                <div class="category-detail-body">
+                  <h2>
+                    <% if (post.is_pinned) { %><span class="badge-pin">Ghim</span><% } %>
+                    <a href="/post/<%= post.slug %>"><%= post.title %></a>
+                  </h2>
+                  <div class="category-detail-meta">
+                    Cập nhật: <%= post.published_at ? new Date(post.published_at).toLocaleDateString('vi-VN') : '' %> · Lượt xem: <span class="icon-view"><%= post.view_count || 0 %></span> · Bình luận: <%= post.comment_count || 0 %>
+                  </div>
+                  <% if (post.excerpt) { %><p><%= post.excerpt %></p><% } %>
+                  <a href="/post/<%= post.slug %>" class="read-more-link">► Xem tóm tắt chi tiết</a>
+                </div>
+              </article>
+            <% }) %>
+          </section>
+        <% } %>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script>
+(function () {
+  var input = document.getElementById('guidelineQuickSearch');
+  if (!input) return;
+  var groups = document.querySelectorAll('.guideline-specialty-group');
+  var emptyMsg = document.getElementById('guidelineNoMatch');
+
+  input.addEventListener('input', function () {
+    var q = (input.value || '').trim().toLowerCase();
+    var totalVisible = 0;
+    groups.forEach(function (group) {
+      var cards = group.querySelectorAll('.guideline-card');
+      var visibleInGroup = 0;
+      cards.forEach(function (card) {
+        var text = card.getAttribute('data-search') || '';
+        var show = !q || text.indexOf(q) !== -1;
+        card.style.display = show ? '' : 'none';
+        if (show) visibleInGroup += 1;
+      });
+      var countEl = group.querySelector('.group-visible-count');
+      if (countEl) countEl.textContent = String(visibleInGroup);
+      group.style.display = visibleInGroup > 0 ? '' : 'none';
+      totalVisible += visibleInGroup;
+    });
+    if (emptyMsg) emptyMsg.style.display = totalVisible === 0 ? 'block' : 'none';
+  });
+})();
+</script>
+
+<%- include('../partials/footer') %>

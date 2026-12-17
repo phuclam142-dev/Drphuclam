@@ -529,6 +529,22 @@ async function initDb() {
     await upsert('cat_order_derm_first_v1', '1');
   }
 
+  // 2026-12: Đổi tên chuyên mục "Guideline Da liễu" -> "Guideline mới" (chạy một lần)
+  const guidelineMigrated = await wrapper.prepare("SELECT value FROM settings WHERE key = 'guideline_moi_v1'").get();
+  if (!guidelineMigrated) {
+    const newDesc = 'Thư viện phác đồ Bộ Y tế Việt Nam & bản dịch tiếng Việt các Guideline quốc tế mới nhất (Da liễu, Tim mạch, Thận, Tiêu hóa, Thần kinh, Hô hấp, Miễn dịch – Dị ứng) kèm các bài tóm tắt lâm sàng.';
+    const oldCat = await wrapper.prepare("SELECT id FROM categories WHERE slug = 'guideline-da-lieu'").get();
+    const newCat = await wrapper.prepare("SELECT id FROM categories WHERE slug = 'guideline-moi'").get();
+    if (oldCat && !newCat) {
+      await wrapper.prepare("UPDATE categories SET name = ?, slug = ?, description = ? WHERE id = ?")
+        .run('Guideline mới', 'guideline-moi', newDesc, oldCat.id);
+    } else if (!newCat) {
+      await wrapper.prepare("INSERT INTO categories (name, slug, description, color, sort_order) VALUES (?, ?, ?, ?, ?)")
+        .run('Guideline mới', 'guideline-moi', newDesc, '#0d7377', 10);
+    }
+    await upsert('guideline_moi_v1', '1');
+  }
+
   const usUkMigrated = await wrapper.prepare("SELECT value FROM settings WHERE key = 'dr_lam_us_uk_v1'").get();
   if (!usUkMigrated) {
     const ensureSetting = async (key, value) => {

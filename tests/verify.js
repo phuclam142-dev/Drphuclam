@@ -359,6 +359,37 @@ async function run() {
       assert(r.text.includes(`/tu-hoc/${slugItem}`), `sitemap.xml should include /tu-hoc/${slugItem}`);
     }
 
+    // 13. Guideline mới (43 Vietnamese guidelines + renamed category + redirect)
+    r = await req(readerJar, '/');
+    assert(r.text.includes('Guideline mới'), 'Header nav should show Guideline mới');
+    assert(!r.text.includes('Guideline Da liễu'), 'Header nav must not show old Guideline Da liễu');
+
+    r = await req(readerJar, '/category/guideline-da-lieu');
+    assert.strictEqual(r.status, 301, 'Old guideline-da-lieu URL should 301 redirect');
+    assert.strictEqual(r.headers.get('location'), '/category/guideline-moi');
+
+    r = await req(readerJar, '/category/guideline-moi');
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('43 tài liệu PDF tiếng Việt'), 'Guideline mới page should show 43 PDF count');
+    assert(r.text.includes('Viêm da cơ địa'), 'Guideline mới page should list dermatology guideline');
+
+    r = await req(readerJar, '/category/guideline-moi?specialty=da-lieu');
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('Da liễu (<span class="group-visible-count">5</span> tài liệu)'), 'Filtered da-lieu tab should show 5 items');
+    assert(!r.text.includes('Tim mạch (<span class="group-visible-count">'), 'Filtered da-lieu tab should not show Tim mạch group');
+
+    r = await req(readerJar, '/guideline-moi/xem/euroguiderm-2025-viem-da-co-dia');
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('/guidelines/01_Da_Lieu/2025_EuroGuiDerm_Atopic_Eczema_Living_Update-VN.pdf'), 'Viewer should embed PDF iframe');
+
+    if (fs.existsSync(path.join(__dirname, '..', 'public', 'guidelines', '01_Da_Lieu', '2025_EuroGuiDerm_Atopic_Eczema_Living_Update-VN.pdf'))) {
+      const pdfHead = await fetch(`${BASE}/guidelines/01_Da_Lieu/2025_EuroGuiDerm_Atopic_Eczema_Living_Update-VN.pdf?download=1`);
+      assert.strictEqual(pdfHead.status, 200);
+      assert(pdfHead.headers.get('content-type').includes('application/pdf'));
+      assert((pdfHead.headers.get('content-disposition') || '').includes('attachment'));
+      await pdfHead.body?.cancel();
+    }
+
     console.log('ALL_TESTS_PASSED');
   } catch (err) {
     console.error('TEST_FAILED:', err);

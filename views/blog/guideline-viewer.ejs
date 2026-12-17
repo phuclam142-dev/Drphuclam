@@ -1,0 +1,60 @@
+<%- include('../partials/header') %>
+
+<div class="wrapper-page portal-main inner-page-main">
+  <div class="portal-grid">
+    <%- include('../partials/sidebar') %>
+
+    <main class="portal-content">
+      <div class="page-title" style="margin-bottom: 12px;">
+        <span>
+          <a href="/">Trang chủ</a> &rarr; Công cụ bổ trợ &rarr;
+          <a href="/category/guideline-moi">Guideline mới</a> &rarr;
+          <a href="/category/guideline-moi?specialty=<%= encodeURIComponent(item.specialty) %>"><%= item.specialtyName %></a>
+        </span>
+      </div>
+
+      <div id="content-wrapper-box">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
+          <div style="min-width:0;flex:1;">
+            <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:6px;">
+              <span style="font-size:11px;font-weight:700;padding:2px 8px;border-radius:2px;background:<%= item.sourceType === 'byt' ? '#fef2f2' : '#e6f4f1' %>;color:<%= item.sourceType === 'byt' ? '#b91c1c' : '#0f766e' %>;border:1px solid <%= item.sourceType === 'byt' ? '#fecaca' : '#b7e4dc' %>;">
+                <%= item.sourceType === 'byt' ? 'BỘ Y TẾ VIỆT NAM' : 'GUIDELINE QUỐC TẾ · BẢN DỊCH TIẾNG VIỆT' %>
+              </span>
+              <span style="font-size:12px;color:var(--text-muted);font-weight:600;"><%= item.specialtyName %> · <%= item.org %> · <%= item.year %> · <%= item.sizeMb.toFixed(2) %> MB</span>
+            </div>
+            <h1 id="default-header" style="margin-bottom:4px;"><%= item.title %></h1>
+            <% if (item.description) { %>
+              <p style="font-size:13px;color:var(--text-light);margin:0;"><%= item.description %></p>
+            <% } %>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-sm" onclick="toggleReadingWide(this)">📖 Đọc toàn màn hình</button>
+            <a href="<%= item.pdfPath %>" target="_blank" rel="noopener" class="btn btn-outline btn-sm">↗ Mở tab mới</a>
+            <a href="<%= item.pdfPath %>?download=1" class="btn btn-primary btn-sm">⬇ Tải PDF</a>
+            <% if (item.sourceUrl) { %>
+              <a href="<%= item.sourceUrl %>" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Nguồn gốc ↗</a>
+            <% } %>
+            <a href="/category/guideline-moi?specialty=<%= encodeURIComponent(item.specialty) %>" class="btn btn-outline btn-sm">← Guideline mới</a>
+          </div>
+        </div>
+
+        <div class="doc-viewer-frame">
+          <iframe src="<%= item.pdfPath %>" title="<%= item.title %>"></iframe>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script>
+function toggleReadingWide(btn) {
+  const grid = document.querySelector('.portal-grid');
+  if (!grid) return;
+  const isWide = grid.classList.toggle('reading-wide');
+  if (btn) {
+    btn.textContent = isWide ? '◧ Hiện thanh bên' : '📖 Đọc toàn màn hình';
+  }
+}
+</script>
+
+<%- include('../partials/footer') %>

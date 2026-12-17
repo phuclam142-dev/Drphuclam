@@ -7,6 +7,7 @@ const { isSafeResourceUrl } = require('../middleware/security');
 const { extractDriveInfo } = require('../services/googleDrive');
 const { renderArticleMarkdown } = require('../services/markdownRenderer');
 const { loadApps } = require('../services/appThuVi');
+const { loadGuidelines, findGuidelineBySlug } = require('../services/guidelines');
 const router = express.Router();
 
 const DERM_STUDY_BOOKS = [
@@ -509,7 +510,8 @@ router.get('/sitemap.xml', asyncHandler(async (req, res) => {
     { loc: `${baseUrl}/tu-hoc-tham-my-noi-khoa`, priority: '0.8' },
     ...AESTHETIC_STUDY_MODULES.map(m => ({ loc: `${baseUrl}/tu-hoc-tham-my-noi-khoa/${m.slug}`, priority: '0.8' })),
     { loc: `${baseUrl}/tu-hoc`, priority: '0.8' },
-    ...DERM_STUDY_BOOKS.map(b => ({ loc: `${baseUrl}/tu-hoc/${b.slug}`, priority: '0.8' }))
+    ...DERM_STUDY_BOOKS.map(b => ({ loc: `${baseUrl}/tu-hoc/${b.slug}`, priority: '0.8' })),
+    ...loadGuidelines().items.map(g => ({ loc: `${baseUrl}/guideline-moi/xem/${g.slug}`, priority: '0.7' }))
   ];
   cats.forEach(c => urls.push({ loc: `${baseUrl}/category/${c.slug}`, priority: '0.7' }));
   posts.forEach(p => {
@@ -576,6 +578,78 @@ router.get('/', asyncHandler(async (req, res) => {
     categorySections,
     uncategorizedPosts,
     latestDocuments
+  });
+}));
+
+// Redirect cũ & trang thư viện Guideline mới (43 PDF tiếng Việt + bài tóm tắt)
+router.get('/category/guideline-da-lieu', (req, res) => {
+  const qsIdx = req.originalUrl.indexOf('?');
+  const qs = qsIdx >= 0 ? req.originalUrl.slice(qsIdx) : '';
+  res.redirect(301, '/category/guideline-moi' + qs);
+});
+
+router.get('/guideline-moi', (req, res) => {
+  const qsIdx = req.originalUrl.indexOf('?');
+  const qs = qsIdx >= 0 ? req.originalUrl.slice(qsIdx) : '';
+  res.redirect(301, '/category/guideline-moi' + qs);
+});
+
+router.get('/guideline-moi/xem/:slug', (req, res) => {
+  const item = findGuidelineBySlug(req.params.slug);
+  if (!item) {
+    return res.status(404).render('error', { title: 'Không tìm thấy', message: 'Tài liệu Guideline không tồn tại.' });
+  }
+  res.render('blog/guideline-viewer', {
+    title: `${item.title} — Guideline mới`,
+    metaDescription: item.description || `${item.title} (${item.org}, ${item.year})`,
+    item
+  });
+});
+
+router.get('/category/guideline-moi', asyncHandler(async (req, res) => {
+  const category = await db.prepare('SELECT * FROM categories WHERE slug = ?').get('guideline-moi')
+    || { name: 'Guideline mới', slug: 'guideline-moi', description: 'Thư viện phác đồ Bộ Y tế Việt Nam & bản dịch tiếng Việt các Guideline quốc tế mới nhất.' };
+
+  const lib = loadGuidelines();
+  const validSpecialties = new Set(lib.specialties.map(s => s.id));
+  const currentSpecialty = validSpecialties.has(req.query.specialty) ? req.query.specialty : 'all';
+  const currentSource = (req.query.source === 'intl' || req.query.source === 'byt') ? req.query.source : 'all';
+
+  const groupedSpecialties = lib.specialties
+    .filter(sp => currentSpecialty === 'all' || sp.id === currentSpecialty)
+    .map(sp => {
+      const items = lib.items.filter(it =>
+        it.specialty === sp.id &&
+        (currentSource === 'all' || it.sourceType === currentSource)
+      );
+      return { specialty: sp, items };
+    })
+    .filter(g => g.items.length > 0);
+
+  let posts = [];
+  if (category.id) {
+    posts = await db.prepare(`
+      SELECT p.*, c.name as category_name, c.slug as category_slug, c.color as category_color,
+             u.display_name as author_name,
+             (SELECT COUNT(*) FROM comments WHERE post_id = p.id AND status = 'approved') as comment_count
+      FROM posts p
+      LEFT JOIN categories c ON p.category_id = c.id
+      LEFT JOIN users u ON p.author_id = u.id
+      WHERE p.status = 'published' AND p.category_id = ?
+      ORDER BY p.is_pinned DESC, p.published_at DESC
+    `).all(category.id);
+  }
+
+  res.render('blog/guidelines', {
+    title: category.name,
+    metaDescription: category.description || res.locals.settings.blog_description,
+    category,
+    posts,
+    specialties: lib.specialties,
+    counts: lib.counts,
+    groupedSpecialties,
+    currentSpecialty,
+    currentSource
   });
 }));
 

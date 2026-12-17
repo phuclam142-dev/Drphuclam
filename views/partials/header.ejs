@@ -96,14 +96,15 @@
         <%
           const inPath = (p) => currentPath === p || currentPath.startsWith(p + '/');
           const catList = (typeof categories !== 'undefined') ? categories : [];
-          const mediaActive = currentPath.startsWith('/category/') && currentPath !== '/category/guideline-da-lieu' || currentPath.startsWith('/post/');
+          const isGuidelinePath = inPath('/category/guideline-moi') || inPath('/guideline-moi');
+          const mediaActive = (currentPath.startsWith('/category/') && !isGuidelinePath) || currentPath.startsWith('/post/');
           const studyActive = inPath('/tu-hoc-noi-khoa') || currentPath === '/acls-trainer' || inPath('/tu-hoc') || inPath('/tu-hoc-tham-my-noi-khoa');
-          const toolsActive = inPath('/app-thu-vi') || inPath('/documents') || currentPath === '/category/guideline-da-lieu' || currentPath === '/hoi-dap';
+          const toolsActive = inPath('/app-thu-vi') || inPath('/documents') || isGuidelinePath || currentPath === '/hoi-dap';
         %>
         <li class="has-dropdown">
           <a href="/" class="<%= mediaActive ? 'active' : '' %>">Bài viết truyền thông ▾</a>
           <ul class="nav-dropdown">
-            <% catList.filter(c => c.slug !== 'guideline-da-lieu').forEach(cat => { %>
+            <% catList.filter(c => c.slug !== 'guideline-moi' && c.slug !== 'guideline-da-lieu').forEach(cat => { %>
               <li><a href="/category/<%= cat.slug %>" class="<%= currentPath === '/category/' + cat.slug ? 'active' : '' %>"><%= cat.name %></a></li>
             <% }) %>
           </ul>
@@ -121,7 +122,7 @@
           <a href="/documents" class="<%= toolsActive ? 'active' : '' %>">Công cụ bổ trợ ▾</a>
           <ul class="nav-dropdown">
             <li><a href="/documents" class="<%= inPath('/documents') ? 'active' : '' %>">Tài liệu</a></li>
-            <li><a href="/category/guideline-da-lieu" class="<%= currentPath === '/category/guideline-da-lieu' ? 'active' : '' %>">Guideline Da liễu</a></li>
+            <li><a href="/category/guideline-moi" class="<%= isGuidelinePath ? 'active' : '' %>">Guideline mới</a></li>
             <li><a href="/app-thu-vi" class="<%= inPath('/app-thu-vi') ? 'active' : '' %>" title="Các app do BS Lâm tự làm, dùng ngay trên web hoặc tải về">Các app thú vị</a></li>
             <li><a href="/hoi-dap" class="<%= currentPath === '/hoi-dap' ? 'active' : '' %>">Hỏi đáp</a></li>
           </ul>
