@@ -6,6 +6,7 @@ const path = require('path');
  * Loads KEY=VALUE pairs from .env (or ENV_FILE) without overriding existing process.env vars.
  */
 function loadEnvFile(customPath) {
+  if (process.env.SKIP_DOTENV === '1') return;
   const envPath = customPath
     ? path.resolve(customPath)
     : (process.env.ENV_FILE ? path.resolve(process.env.ENV_FILE) : path.join(__dirname, '..', '.env'));

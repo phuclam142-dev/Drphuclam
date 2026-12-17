@@ -9,7 +9,7 @@
         <span>
           <a href="/">Trang chủ</a> &rarr; Công cụ bổ trợ &rarr;
           <a href="/category/guideline-moi">Guideline mới</a> &rarr;
-          <a href="/category/guideline-moi?specialty=<%= encodeURIComponent(item.specialty) %>"><%= item.specialtyName %></a>
+          <a href="/category/guideline-moi?specialty=<%= encodeURIComponent(item.specialty) %>" rel="nofollow"><%= item.specialtyName %></a>
         </span>
       </div>
 
@@ -30,11 +30,11 @@
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button type="button" class="btn btn-outline btn-sm" onclick="toggleReadingWide(this)">📖 Đọc toàn màn hình</button>
             <a href="<%= item.pdfPath %>" target="_blank" rel="noopener" class="btn btn-outline btn-sm">↗ Mở tab mới</a>
-            <a href="<%= item.pdfPath %>?download=1" class="btn btn-primary btn-sm">⬇ Tải PDF</a>
+            <a href="<%= item.pdfPath %>?download=1" rel="nofollow" class="btn btn-primary btn-sm">⬇ Tải PDF</a>
             <% if (item.sourceUrl) { %>
               <a href="<%= item.sourceUrl %>" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Nguồn gốc ↗</a>
             <% } %>
-            <a href="/category/guideline-moi?specialty=<%= encodeURIComponent(item.specialty) %>" class="btn btn-outline btn-sm">← Guideline mới</a>
+            <a href="/category/guideline-moi?specialty=<%= encodeURIComponent(item.specialty) %>" rel="nofollow" class="btn btn-outline btn-sm">← Guideline mới</a>
           </div>
         </div>
 

@@ -37,10 +37,10 @@
 
           <% if (totalPages > 1) { %>
             <div class="pagination">
-              <% if (page > 1) { %><a href="/category/<%= category.slug %>?page=<%= page - 1 %>">« Trước</a><% } %>
+              <% if (page > 1) { %><a href="/category/<%= category.slug %><%= page - 1 > 1 ? '?page=' + (page - 1) : '' %>">« Trước</a><% } %>
               <% for (let i = 1; i <= totalPages; i++) { %>
                 <% if (i === page) { %><span class="active"><%= i %></span>
-                <% } else { %><a href="/category/<%= category.slug %>?page=<%= i %>"><%= i %></a><% } %>
+                <% } else { %><a href="/category/<%= category.slug %><%= i > 1 ? '?page=' + i : '' %>"><%= i %></a><% } %>
               <% } %>
               <% if (page < totalPages) { %><a href="/category/<%= category.slug %>?page=<%= page + 1 %>">Sau »</a><% } %>
             </div>

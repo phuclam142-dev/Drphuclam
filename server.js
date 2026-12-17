@@ -118,6 +118,17 @@ async function startServer() {
     next();
   }, express.static(path.join(__dirname, 'public', 'guidelines'), { maxAge: '7d' }), assetProxy('/guidelines', { preferRaw: true }));
 
+  const preserveQs = (req) => {
+    const idx = req.originalUrl.indexOf('?');
+    return idx >= 0 ? req.originalUrl.slice(idx) : '';
+  };
+  app.use('/toa-thuoc', (req, res) => {
+    res.redirect(301, '/apps/xu-tri-noi-tong-quat/index.html' + preserveQs(req));
+  });
+  app.use('/apps/clinicspeak-md', (req, res) => {
+    res.redirect(301, '/apps/clinicspeak/index.html' + preserveQs(req));
+  });
+
   app.use(express.static(path.join(__dirname, 'public'), {
     setHeaders: (res, filePath) => {
       const ext = path.extname(filePath).toLowerCase();
@@ -204,7 +215,9 @@ async function startServer() {
   app.use((req, res) => {
     res.status(404).render('error', {
       title: 'Không tìm thấy trang',
-      message: 'Trang bạn tìm kiếm không tồn tại.'
+      message: 'Trang bạn tìm kiếm không tồn tại.',
+      metaRobots: 'noindex, nofollow',
+      canonicalUrl: ''
     });
   });
 
@@ -214,12 +227,16 @@ async function startServer() {
     if (err && err.code === 'LIMIT_FILE_SIZE') {
       return res.status(400).render('error', {
         title: 'File quá lớn',
-        message: 'Dung lượng file vượt quá giới hạn cho phép.'
+        message: 'Dung lượng file vượt quá giới hạn cho phép.',
+        metaRobots: 'noindex, nofollow',
+        canonicalUrl: ''
       });
     }
     res.status(500).render('error', {
       title: 'Lỗi hệ thống',
-      message: 'Đã có lỗi xảy ra. Vui lòng thử lại sau.'
+      message: 'Đã có lỗi xảy ra. Vui lòng thử lại sau.',
+      metaRobots: 'noindex, nofollow',
+      canonicalUrl: ''
     });
   });
 

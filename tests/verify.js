@@ -63,6 +63,8 @@ async function run() {
       DB_PATH: TEMP_DB,
       UPLOAD_DIR: TEMP_UPLOAD_DIR,
       SESSION_SECRET: 'test-secret',
+      FORCE_LOCAL_DB: '1',
+      SKIP_DOTENV: '1',
       TURSO_DATABASE_URL: '',
       TURSO_AUTH_TOKEN: ''
     },
@@ -279,6 +281,30 @@ async function run() {
     r = await req(readerJar, '/search?q=huyet');
     assert.strictEqual(r.status, 200);
     assert(r.text.includes('noindex, follow'), 'Search page should have noindex, follow');
+    assert(!r.text.includes('<link rel="canonical"'), 'Search page must not emit canonical tag');
+
+    r = await req(readerJar, '/does-not-exist-404');
+    assert.strictEqual(r.status, 404);
+    assert(r.text.includes('noindex, nofollow'), '404 page should have noindex, nofollow');
+    assert(!r.text.includes('<link rel="canonical"'), '404 page must not emit canonical tag');
+
+    r = await req(readerJar, '/favicon.ico');
+    assert.strictEqual(r.status, 200, 'favicon.ico should return 200');
+    r = await req(readerJar, '/favicon.svg');
+    assert.strictEqual(r.status, 200, 'favicon.svg should return 200');
+
+    const legacyRedirects = [
+      ['/toa-thuoc/', '/apps/xu-tri-noi-tong-quat/index.html'],
+      ['/apps/clinicspeak-md/index.html', '/apps/clinicspeak/index.html'],
+      ['/post/ung-dung-hoc-va-thuc-chien-acls-2025-2026', '/post/hoi-sinh-tim-phoi-nang-cao-acls-cap-nhat-2025-2026'],
+      ['/post/bai-viet-co-nhung-google-drive-1796349113948', '/documents'],
+      ['/category/noi-khoa?page=1', '/category/noi-khoa']
+    ];
+    for (const [fromPath, toPath] of legacyRedirects) {
+      r = await req(readerJar, fromPath);
+      assert.strictEqual(r.status, 301, `${fromPath} should 301 redirect`);
+      assert.strictEqual(r.headers.get('location'), toPath, `${fromPath} should redirect to ${toPath}`);
+    }
 
     r = await req(readerJar, '/hoi-dap');
     assert.strictEqual(r.status, 200);

@@ -28,11 +28,13 @@
         <!-- Tabs chuyên ngành -->
         <div class="filter-tabs" style="margin-bottom: 10px;">
           <a href="/category/guideline-moi<%= currentSource !== 'all' ? '?source=' + encodeURIComponent(currentSource) : '' %>"
+             <%= currentSource !== 'all' ? 'rel="nofollow"' : '' %>
              class="<%= currentSpecialty === 'all' ? 'active' : '' %>">
             Tất cả (<%= counts.total %>)
           </a>
           <% specialties.forEach(sp => { %>
             <a href="/category/guideline-moi?specialty=<%= encodeURIComponent(sp.id) %><%= currentSource !== 'all' ? '&source=' + encodeURIComponent(currentSource) : '' %>"
+               rel="nofollow"
                class="<%= currentSpecialty === sp.id ? 'active' : '' %>">
               <%= sp.name %> (<%= sp.count %>)
             </a>
@@ -43,10 +45,13 @@
         <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:16px;">
           <div class="filter-tabs" style="margin-bottom:0;">
             <a href="/category/guideline-moi<%= currentSpecialty !== 'all' ? '?specialty=' + encodeURIComponent(currentSpecialty) : '' %>"
+               <%= currentSpecialty !== 'all' ? 'rel="nofollow"' : '' %>
                class="<%= currentSource === 'all' ? 'active' : '' %>">Mọi nguồn</a>
             <a href="/category/guideline-moi?<%= currentSpecialty !== 'all' ? 'specialty=' + encodeURIComponent(currentSpecialty) + '&' : '' %>source=intl"
+               rel="nofollow"
                class="<%= currentSource === 'intl' ? 'active' : '' %>">Quốc tế · Bản dịch TV (<%= counts.intl %>)</a>
             <a href="/category/guideline-moi?<%= currentSpecialty !== 'all' ? 'specialty=' + encodeURIComponent(currentSpecialty) + '&' : '' %>source=byt"
+               rel="nofollow"
                class="<%= currentSource === 'byt' ? 'active' : '' %>">Bộ Y tế VN (<%= counts.byt %>)</a>
           </div>
           <input type="search" id="guidelineQuickSearch" placeholder="Tìm nhanh tên bệnh, hiệp hội, QĐ-BYT, năm..."
@@ -86,7 +91,7 @@
                         </div>
                         <div style="display:flex;gap:6px;flex-wrap:wrap;">
                           <a href="/guideline-moi/xem/<%= item.slug %>" class="btn btn-sm btn-success">👁 Xem trực tiếp</a>
-                          <a href="<%= item.pdfPath %>?download=1" class="btn btn-sm btn-primary">⬇ Tải PDF</a>
+                          <a href="<%= item.pdfPath %>?download=1" rel="nofollow" class="btn btn-sm btn-primary">⬇ Tải PDF</a>
                           <% if (item.sourceUrl) { %>
                             <a href="<%= item.sourceUrl %>" target="_blank" rel="noopener" class="btn btn-sm btn-outline">Nguồn gốc ↗</a>
                           <% } %>

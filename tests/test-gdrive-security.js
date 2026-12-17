@@ -114,6 +114,8 @@ async function run() {
     env: {
       ...process.env,
       // Never touch production Turso Cloud from tests (empty string blocks .env loading)
+      FORCE_LOCAL_DB: '1',
+      SKIP_DOTENV: '1',
       TURSO_DATABASE_URL: '',
       TURSO_AUTH_TOKEN: '',
       PORT: String(TEST_PORT),

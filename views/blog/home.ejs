@@ -177,7 +177,7 @@
                   <% if (doc.file_type === 'gdrive') { %>
                     <a href="/documents/<%= doc.id %>/view" class="btn btn-sm btn-primary">Xem »</a>
                   <% } else { %>
-                    <a href="/documents/<%= doc.id %>/download" <%= isLink ? 'target="_blank" rel="noopener"' : '' %> class="btn btn-sm btn-primary">
+                    <a href="/documents/<%= doc.id %>/download" rel="<%= isLink ? 'noopener nofollow' : 'nofollow' %>" <%= isLink ? 'target="_blank"' : '' %> class="btn btn-sm btn-primary">
                       <%= isLink ? 'Mở »' : 'Tải về' %>
                     </a>
                   <% } %>

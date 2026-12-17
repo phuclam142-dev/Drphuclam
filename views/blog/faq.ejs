@@ -54,7 +54,7 @@
         <div class="filter-tabs">
           <a href="/hoi-dap" class="<%= currentSpecialty === 'all' ? 'active' : '' %>">Tất cả</a>
           <% specialties.forEach(s => { %>
-            <a href="/hoi-dap?specialty=<%= encodeURIComponent(s.specialty) %>" class="<%= currentSpecialty === s.specialty ? 'active' : '' %>"><%= s.specialty %></a>
+            <a href="/hoi-dap?specialty=<%= encodeURIComponent(s.specialty) %>" rel="nofollow" class="<%= currentSpecialty === s.specialty ? 'active' : '' %>"><%= s.specialty %></a>
           <% }) %>
         </div>
 

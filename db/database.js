@@ -235,8 +235,9 @@ let wrapper;
 async function initDb() {
   if (wrapper) return wrapper;
 
-  const tursoUrl = (process.env.TURSO_DATABASE_URL || '').trim();
-  const tursoToken = (process.env.TURSO_AUTH_TOKEN || '').trim();
+  const forceLocal = process.env.FORCE_LOCAL_DB === '1' || Boolean((process.env.DB_PATH || '').trim());
+  const tursoUrl = forceLocal ? '' : (process.env.TURSO_DATABASE_URL || '').trim();
+  const tursoToken = forceLocal ? '' : (process.env.TURSO_AUTH_TOKEN || '').trim();
 
   if (tursoUrl && tursoToken) {
     console.log('☁️  Connecting to Turso Cloud SQLite...');

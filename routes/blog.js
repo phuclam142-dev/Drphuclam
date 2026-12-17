@@ -477,7 +477,8 @@ router.use(asyncHandler(async (req, res, next) => {
   res.locals.allowSocialSharing = settings.allow_social_sharing !== '0';
   res.locals.ogImage = toAbsoluteUrl(res.locals.baseUrl || '', '/images/banner.jpg');
   res.locals.ogType = 'website';
-  res.locals.canonicalUrl = (res.locals.baseUrl || '') + req.path;
+  const cleanPath = req.path.length > 1 ? req.path.replace(/\/+$/, '') : req.path;
+  res.locals.canonicalUrl = (res.locals.baseUrl || '') + cleanPath;
   next();
 }));
 
@@ -489,7 +490,7 @@ router.get('/robots.txt', (req, res) => {
   if (settings.site_maintenance_mode === '1') {
     return res.send('User-agent: *\nDisallow: /\n');
   }
-  res.send(`User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /auth\nSitemap: ${res.locals.baseUrl}/sitemap.xml\n`);
+  res.send(`User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /auth\nDisallow: /api/\nSitemap: ${res.locals.baseUrl}/sitemap.xml\n`);
 });
 
 router.get('/sitemap.xml', asyncHandler(async (req, res) => {
@@ -594,6 +595,16 @@ router.get('/guideline-moi', (req, res) => {
   res.redirect(301, '/category/guideline-moi' + qs);
 });
 
+router.get('/guideline-da-lieu', (req, res) => {
+  const qsIdx = req.originalUrl.indexOf('?');
+  const qs = qsIdx >= 0 ? req.originalUrl.slice(qsIdx) : '';
+  res.redirect(301, '/category/guideline-moi' + qs);
+});
+
+router.get('/category/kien-thuc-y-khoa', (req, res) => res.redirect(301, '/category/noi-khoa'));
+router.get('/category/suc-khoe-cong-dong', (req, res) => res.redirect(301, '/category/noi-khoa'));
+router.get('/category/ca-lam-sang', (req, res) => res.redirect(301, '/tu-hoc/gia-lap-lam-sang'));
+
 router.get('/guideline-moi/xem/:slug', (req, res) => {
   const item = findGuidelineBySlug(req.params.slug);
   if (!item) {
@@ -658,12 +669,25 @@ router.get('/category/:slug', asyncHandler(async (req, res) => {
   const category = await db.prepare('SELECT * FROM categories WHERE slug = ?').get(req.params.slug);
   if (!category) return res.status(404).render('error', { title: 'Không tìm thấy', message: 'Danh mục không tồn tại.' });
 
+  if (req.query.page === '1') {
+    return res.redirect(301, `/category/${encodeURIComponent(category.slug)}`);
+  }
+
   const perPage = parseInt(res.locals.settings.posts_per_page) || 10;
   const page = Math.max(1, parseInt(req.query.page) || 1);
   const offset = (page - 1) * perPage;
 
   const totalPosts = (await db.prepare("SELECT COUNT(*) as count FROM posts WHERE status = 'published' AND category_id = ?").get(category.id)).count;
   const totalPages = Math.ceil(totalPosts / perPage);
+
+  if (page > 1 && (totalPages === 0 || page > totalPages)) {
+    return res.status(404).render('error', {
+      title: 'Không tìm thấy',
+      message: 'Trang danh mục không tồn tại.',
+      metaRobots: 'noindex, nofollow',
+      canonicalUrl: ''
+    });
+  }
 
   const posts = await db.prepare(`
     SELECT p.*, c.name as category_name, c.slug as category_slug, c.color as category_color,
@@ -677,15 +701,27 @@ router.get('/category/:slug', asyncHandler(async (req, res) => {
     LIMIT ? OFFSET ?
   `).all(category.id, perPage, offset);
 
+  const canonicalUrl = page > 1
+    ? `${res.locals.baseUrl}/category/${category.slug}?page=${page}`
+    : `${res.locals.baseUrl}/category/${category.slug}`;
+
   res.render('blog/category', {
-    title: category.name,
+    title: page > 1 ? `${category.name} — Trang ${page}` : category.name,
     metaDescription: category.description || res.locals.settings.blog_description,
+    canonicalUrl,
     category,
     posts,
     page,
     totalPages
   });
 }));
+
+const LEGACY_POST_REDIRECTS = {
+  'ung-dung-hoc-va-thuc-chien-acls-2025-2026': '/post/hoi-sinh-tim-phoi-nang-cao-acls-cap-nhat-2025-2026',
+  'nhung-dem-truc-binh-yen-va-ly-ca-phe-sang': '/category/tan-man-cuoc-song',
+  'lang-nghe-benh-nhan-truoc-khi-dat-but-ke-don': '/post/chao-mung-den-voi-website-bs-lam',
+  'bai-viet-co-nhung-google-drive': '/documents'
+};
 
 // Single post page
 router.get('/post/:slug', asyncHandler(async (req, res) => {
@@ -698,7 +734,16 @@ router.get('/post/:slug', asyncHandler(async (req, res) => {
     WHERE p.slug = ? AND p.status = 'published'
   `).get(req.params.slug);
 
-  if (!post) return res.status(404).render('error', { title: 'Không tìm thấy', message: 'Bài viết không tồn tại.' });
+  if (!post) {
+    const slugParam = String(req.params.slug || '');
+    if (LEGACY_POST_REDIRECTS[slugParam]) {
+      return res.redirect(301, LEGACY_POST_REDIRECTS[slugParam]);
+    }
+    if (/^bai-viet-co-nhung-google-drive-\d+$/.test(slugParam)) {
+      return res.redirect(301, '/documents');
+    }
+    return res.status(404).render('error', { title: 'Không tìm thấy', message: 'Bài viết không tồn tại.' });
+  }
 
   await db.prepare('UPDATE posts SET view_count = view_count + 1 WHERE id = ?').run(post.id);
   post.view_count = (post.view_count || 0) + 1;
@@ -967,7 +1012,7 @@ router.get('/search', asyncHandler(async (req, res) => {
     `).all(`%${q}%`, `%${q}%`, `%${q}%`);
   }
 
-  res.render('blog/search', { title: 'Tìm kiếm', metaRobots: 'noindex, follow', posts, query: q });
+  res.render('blog/search', { title: 'Tìm kiếm', metaRobots: 'noindex, follow', canonicalUrl: '', posts, query: q });
 }));
 
 module.exports = router;
