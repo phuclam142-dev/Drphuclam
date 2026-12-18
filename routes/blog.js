@@ -292,7 +292,7 @@ const DERM_STUDY_BOOKS = [
     badge: 'Mô phỏng STI · CDC/WHO/BYT',
     accent: '#115e59',
     stats: '35 ca lâm sàng · 10 nhóm hội chứng STI · Khai thác bệnh sử, xét nghiệm & kê đơn chuẩn CDC 2024 / WHO 2026 / BYT',
-    appUrl: '/apps/tu-hoc/sti-clinic-pro/index.html?v=1',
+    appUrl: '/apps/tu-hoc/sti-clinic-pro/index.html?v=2',
     description: 'Ứng dụng mô phỏng phòng khám Da liễu – Hoa liễu tương tác gồm 35 ca lâm sàng phủ đủ 10 nhóm hội chứng STI (Lậu & biến chứng, NGU & viêm cổ tử cung, đau bìu cấp, phổ Giang mai, Giang mai bẩm sinh, loét sinh dục GUD, tiết dịch âm đạo, PID & HPV, ký sinh trùng/tiêu hóa STI, dự phòng & cấp cứu) theo hướng dẫn CDC 2024, WHO 2026 và Bộ Y tế Việt Nam.',
     highlights: [
       '35 tình huống lâm sàng thực tế chia thành 10 nhóm hội chứng STI từ thường gặp đến biến chứng & cấp cứu',

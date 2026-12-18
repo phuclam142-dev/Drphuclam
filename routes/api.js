@@ -4,8 +4,15 @@ const fs = require('fs');
 const path = require('path');
 const { getDb } = require('../db/database');
 const db = getDb();
-const { publicSubmissionLimiter } = require('../middleware/security');
+const { publicSubmissionLimiter, createRateLimiter } = require('../middleware/security');
+const { normalizeViTtsText, synthesizeViTts } = require('../services/viTts');
 const router = express.Router();
+
+const ttsLimiter = createRateLimiter({
+  windowMs: 60 * 1000,
+  max: 60,
+  message: 'Quá nhiều yêu cầu đọc giọng nói. Vui lòng thử lại sau.'
+});
 
 const AUDIO_EXTS = new Set(['.mp3', '.m4a', '.ogg', '.wav']);
 const collator = new Intl.Collator('vi', { numeric: true, sensitivity: 'base' });
@@ -156,6 +163,23 @@ router.post('/questions', publicSubmissionLimiter, asyncHandler(async (req, res)
     return res.json({ success: true, message: 'Câu hỏi đã được gửi tới bác sĩ.' });
   }
   res.redirect('/hoi-dap?sent=1');
+}));
+
+router.get('/tts/vi', ttsLimiter, asyncHandler(async (req, res) => {
+  const cleanText = normalizeViTtsText(String(req.query.text || ''));
+  if (!cleanText) {
+    return res.status(400).json({ error: 'Thiếu nội dung cần đọc.' });
+  }
+  try {
+    const mp3Buffer = await synthesizeViTts(cleanText);
+    res.setHeader('Content-Type', 'audio/mpeg');
+    res.setHeader('Cache-Control', 'public, max-age=86400');
+    res.setHeader('x-no-compression', '1');
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    return res.send(mp3Buffer);
+  } catch (err) {
+    return res.status(502).json({ error: 'Không thể tạo giọng đọc tiếng Việt lúc này.' });
+  }
 }));
 
 module.exports = router;
