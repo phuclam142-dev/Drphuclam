@@ -573,7 +573,7 @@ router.use(asyncHandler(async (req, res, next) => {
   res.locals.recentPosts = layout.recentPosts;
   res.locals.popularPosts = layout.popularPosts;
   res.locals.allowComments = settings.allow_comments !== '0';
-  res.locals.allowQuestions = settings.allow_questions !== '0';
+  res.locals.allowQuestions = true; // Reopened by BS. Lam on 2026-12-24
   res.locals.allowSocialSharing = settings.allow_social_sharing !== '0';
   res.locals.ogImage = toAbsoluteUrl(res.locals.baseUrl || '', '/images/banner.jpg');
   res.locals.ogType = 'website';
@@ -895,7 +895,7 @@ router.get('/post/:slug', asyncHandler(async (req, res) => {
         SELECT p.id, p.title, p.slug, p.excerpt, p.cover_image, p.published_at, p.view_count,
                c.name as category_name, c.color as category_color
         FROM posts p LEFT JOIN categories c ON p.category_id = c.id
-        WHERE p.status = 'published' AND p.id != ?
+        WHERE p.status = 'published' AND ${NOT_PLACEHOLDER_GDRIVE_P_SQL} AND p.id != ?
         ORDER BY p.published_at DESC LIMIT 6
       `,
       args: [post.id]
@@ -907,7 +907,7 @@ router.get('/post/:slug', asyncHandler(async (req, res) => {
         SELECT p.id, p.title, p.slug, p.excerpt, p.cover_image, p.published_at, p.view_count,
                c.name as category_name, c.color as category_color
         FROM posts p LEFT JOIN categories c ON p.category_id = c.id
-        WHERE p.status = 'published' AND p.id != ? AND p.category_id = ?
+        WHERE p.status = 'published' AND ${NOT_PLACEHOLDER_GDRIVE_P_SQL} AND p.id != ? AND p.category_id = ?
         ORDER BY p.published_at DESC LIMIT 6
       `,
       args: [post.id, post.category_id]

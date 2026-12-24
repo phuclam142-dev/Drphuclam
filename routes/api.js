@@ -131,15 +131,7 @@ router.post('/comments', publicSubmissionLimiter, asyncHandler(async (req, res) 
 
 // Submit patient question / inquiry (public, goes to doctor's admin inbox)
 router.post('/questions', publicSubmissionLimiter, asyncHandler(async (req, res) => {
-  const allowQuestions = (res.locals.settings && res.locals.settings.allow_questions !== undefined)
-    ? res.locals.settings.allow_questions
-    : await getFlag('allow_questions', '1');
-  if (allowQuestions === '0') {
-    if (isJsonRequest(req)) {
-      return res.status(403).json({ error: 'Hộp thư gửi câu hỏi hiện đang được bác sĩ tạm tắt.' });
-    }
-    return res.redirect('/hoi-dap?error=disabled');
-  }
+  // Q&A reopened by BS. Lam on 2026-12-24; submissions remain pending/private until reviewed.
 
   // Honeypot anti-bot trap
   if (req.body.website_url && String(req.body.website_url).trim() !== '') {
