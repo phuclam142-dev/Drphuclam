@@ -221,7 +221,18 @@ async function startServer() {
       });
       res.locals.settings = settings;
       const host = req.get('host');
-      res.locals.baseUrl = (settings.public_base_url || (host ? `${req.protocol}://${host}` : `http://localhost:${PORT}`)).replace(/\/+$/, '');
+      const requestBaseUrl = host ? `${req.protocol}://${host}` : `http://localhost:${PORT}`;
+      let configuredBaseUrl = String(settings.public_base_url || '').trim().replace(/\/+$/, '');
+      try {
+        const configuredHost = configuredBaseUrl ? new URL(configuredBaseUrl).hostname : '';
+        // Địa chỉ Render cũ còn lưu trong DB không được ghi đè canonical/sitemap của host đang chạy.
+        if (configuredHost === 'bs-ngo-van-phuc-lam-blog-0crb.onrender.com' && host !== configuredHost) {
+          configuredBaseUrl = '';
+        }
+      } catch (e) {
+        configuredBaseUrl = '';
+      }
+      res.locals.baseUrl = configuredBaseUrl || requestBaseUrl;
 
       const isMaintenance = settings.site_maintenance_mode === '1';
       const isBypassRoute = req.path === '/health' || req.path.startsWith('/auth') || req.path.startsWith('/admin');
