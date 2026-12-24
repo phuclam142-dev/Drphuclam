@@ -668,6 +668,61 @@ async function initDb() {
     await upsert('reopen_questions_2026_12_v1', '1');
   }
 
+  // 2026-12: Đăng bài "Chăm sóc da 1 tháng trước Tết" (chạy 1 lần, bác sĩ đã duyệt đăng;
+  // bài và ảnh thật nằm trong content/posts, ảnh được nạp vào media_files để web tự phục vụ)
+  const tetPostMigrated = await wrapper.prepare("SELECT value FROM settings WHERE key = 'publish_cham_soc_da_tet_2026_12_v1'").get();
+  if (!tetPostMigrated) {
+    try {
+      const tetSlug = 'cham-soc-da-1-thang-truoc-tet';
+      const existingTetPost = await wrapper.prepare('SELECT id FROM posts WHERE slug = ?').get(tetSlug);
+      if (!existingTetPost) {
+        const author = await wrapper.prepare('SELECT id FROM users ORDER BY id ASC LIMIT 1').get();
+        if (!author) throw new Error('Chưa có tài khoản tác giả để đăng bài Tết');
+        let category = await wrapper.prepare("SELECT id FROM categories WHERE slug = 'da-lieu'").get();
+        if (!category) {
+          await wrapper.prepare("INSERT INTO categories (name, slug, description, color, sort_order) VALUES (?, ?, ?, ?, ?)")
+            .run('Da liễu', 'da-lieu', 'Bệnh lý da liễu thường gặp, chăm sóc và phục hồi hàng rào bảo vệ da', '#059669', 1);
+          category = await wrapper.prepare("SELECT id FROM categories WHERE slug = 'da-lieu'").get();
+        }
+        const tetImages = require('../content/posts/cham-soc-da-tet-images.json');
+        for (const img of tetImages) {
+          await wrapper.prepare(`
+            INSERT OR REPLACE INTO media_files (path, mime_type, original_name, size, data_base64)
+            VALUES (?, ?, ?, ?, ?)
+          `).run(img.path, img.mime_type, img.original_name, img.size, img.data_base64);
+        }
+        const tetContent = fs.readFileSync(
+          path.join(__dirname, '..', 'content', 'posts', 'cham-soc-da-1-thang-truoc-tet.md'), 'utf8'
+        );
+        const nowIso = new Date().toISOString();
+        await wrapper.prepare(`
+          INSERT INTO posts (title, slug, content, excerpt, key_takeaways, medical_references, cover_image, category_id, status, published_at, reviewed_at, author_id)
+          VALUES (?, ?, ?, ?, ?, '', ?, ?, 'published', ?, ?, ?)
+        `).run(
+          'Chăm sóc da 1 tháng trước Tết: da đẹp hơn mà không cần tốn quá nhiều tiền',
+          tetSlug,
+          tetContent,
+          'Còn một tháng trước Tết, da đẹp hơn không cần tốn nhiều tiền: chỉ cần sữa rửa mặt dịu nhẹ, dưỡng ẩm và chống nắng mỗi ngày, thêm tối đa một hoạt chất phù hợp; meso nhẹ hoặc laser Q-switched Nd:YAG chỉ là phần bổ trợ tại cơ sở uy tín.',
+          [
+            'Chỉ cần 3 sản phẩm nền: sữa rửa mặt dịu nhẹ, dưỡng ẩm và kem chống nắng phổ rộng SPF 30 trở lên dùng mỗi sáng.',
+            'Thêm tối đa một hoạt chất phù hợp; không bắt đầu retinoid mạnh, peel mạnh hay thử nhiều sản phẩm mới sát Tết.',
+            'Tuần cuối trước Tết giữ da yên ổn: dưỡng ẩm, chống nắng, ngủ đủ, không làm thủ thuật xâm lấn.',
+            'Meso nhẹ hoặc laser Q-switched Nd:YAG chỉ là bổ trợ sau thăm khám tại cơ sở uy tín, không thay thế chăm sóc tại nhà.'
+          ].join('\n'),
+          '/uploads/images/cham-soc-da-truoc-tet/01-bia-cham-soc-da-tai-nha.jpg',
+          category.id,
+          nowIso,
+          nowIso,
+          author.id
+        );
+      }
+      await upsert('publish_cham_soc_da_tet_2026_12_v1', '1');
+    } catch (err) {
+      // Không chặn khởi động web; lần khởi động sau sẽ thử lại vì chưa ghi dấu migration.
+      console.error('[INIT] Chưa đăng được bài chăm sóc da trước Tết:', err.message);
+    }
+  }
+
   if (!wrapper.isCloud) {
     wrapper.flushSync();
     if (!global.__dbFlushHooked) {
