@@ -752,6 +752,9 @@ router.post('/settings/password', asyncHandler(async (req, res) => {
 
   const hash = bcrypt.hashSync(String(new_password), 10);
   await db.prepare('UPDATE users SET password = ? WHERE id = ?').run(hash, req.session.user.id);
+  if (req.sessionID) {
+    await db.prepare('DELETE FROM sessions WHERE sid != ?').run(req.sessionID).catch(() => {});
+  }
   res.redirect('/admin/settings?success=password_changed');
 }));
 

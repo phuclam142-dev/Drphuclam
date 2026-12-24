@@ -272,6 +272,12 @@ async function run() {
 
   const dermaspecRouter = require('../routes/dermaspec');
   const app = express();
+  app.use((req, _res, next) => {
+    if (req.headers['x-test-admin'] === '1') {
+      req.session = { user: { id: 1, username: 'admin' } };
+    }
+    next();
+  });
   app.use('/api', dermaspecRouter);
 
   const apiServer = await new Promise(resolve => {
@@ -291,7 +297,7 @@ async function run() {
     assert.strictEqual(j.dailyLimitPerIp, 10);
     assert.strictEqual(j.remainingToday, 10);
 
-    // 2. Chặn Origin lạ (403)
+    // 2. Chặn Origin lạ & cross-site (403)
     r = await fetch(`${base}/dermatology/analyze`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Origin: 'https://evil.example.com' },
@@ -299,10 +305,17 @@ async function run() {
     });
     assert.strictEqual(r.status, 403);
 
-    // 3. POST /api/dermatology/analyze chỉ với 1 ảnh + ROI
     r = await fetch(`${base}/dermatology/analyze`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/json', 'Sec-Fetch-Site': 'cross-site' },
+      body: JSON.stringify({ images: [{ dataUrl: TINY_IMG }] })
+    });
+    assert.strictEqual(r.status, 403);
+
+    // 3. POST /api/dermatology/analyze chỉ với 1 ảnh + ROI (kèm thử giả X-Forwarded-For không vượt được quota)
+    r = await fetch(`${base}/dermatology/analyze`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-Forwarded-For': '9.9.9.9' },
       body: JSON.stringify({
         images: [{ dataUrl: TINY_IMG, lesionRoi: { x: 0.1, y: 0.2, width: 0.5, height: 0.5 } }],
         intake: {}
@@ -370,24 +383,33 @@ async function run() {
     assert(j.reply.includes('nấm da thân'));
     assert.strictEqual(j.quota.remaining, 6);
 
-    // 8. POST /api/dermaspec/feedback — kiểm tra validation (400), Origin lạ (403), và lưu thành công
+    // 8. POST /api/dermaspec/feedback — chặn khách chưa đăng nhập (403 localOnly), validation (400), Origin lạ (403), và admin lưu thành công
     r = await fetch(`${base}/dermaspec/feedback`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ confirmedDiseaseName: 'Nấm da thân' })
+    });
+    assert.strictEqual(r.status, 403);
+    j = await r.json();
+    assert.strictEqual(j.localOnly, true);
+
+    r = await fetch(`${base}/dermaspec/feedback`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-test-admin': '1' },
       body: JSON.stringify({ confirmedDiseaseName: '' })
     });
     assert.strictEqual(r.status, 400);
 
     r = await fetch(`${base}/dermaspec/feedback`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Origin: 'https://evil.example.com' },
+      headers: { 'Content-Type': 'application/json', Origin: 'https://evil.example.com', 'x-test-admin': '1' },
       body: JSON.stringify({ confirmedDiseaseName: 'Nấm da thân' })
     });
     assert.strictEqual(r.status, 403);
 
     r = await fetch(`${base}/dermaspec/feedback`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: { 'Content-Type': 'application/json', 'x-test-admin': '1' },
       body: JSON.stringify({
         specialty: 'da-lieu',
         confirmedDiseaseId: 'nam-da-than',

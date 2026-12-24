@@ -33,10 +33,11 @@ Phù hợp khi muốn web online liên tục 24/7 kể cả lúc tắt máy tín
 
 ---
 
-## Tài khoản quản trị mặc định & Bảo mật
+## Tài khoản quản trị & Bảo mật
 - Đường dẫn quản trị: `/admin` (đã ẩn khỏi chân trang công khai để tránh dò tìm).
-- Tài khoản mặc định: `admin` / `admin123` (hãy đổi mật khẩu tối thiểu 8 ký tự trong **Quản trị → Cài đặt**).
-- Có sẵn **Cầu dao Kiểm soát Nhanh** trong `/admin`: Tạm khóa toàn bộ website 1 chạm, Bật/Tắt nhận bình luận và Hỏi đáp, khóa IP tạm thời nếu nhập sai mật khẩu 5 lần liên tiếp.
+- Khi khởi tạo database hoàn toàn mới: đặt biến môi trường `ADMIN_INIT_PASSWORD` để chọn mật khẩu ban đầu cho tài khoản `admin`. Nếu không đặt biến này, hệ thống sẽ tự sinh một mật khẩu ngẫu nhiên và in một lần trong log khởi động — hãy đăng nhập và đổi mật khẩu tối thiểu 8 ký tự trong **Quản trị → Cài đặt**.
+- Không lưu mật khẩu, `.env`, token, hay `db/blog.db` trong kho mã nguồn công khai.
+- Có sẵn **Cầu dao Kiểm soát Nhanh** trong `/admin`: Tạm khóa toàn bộ website 1 chạm, Bật/Tắt nhận bình luận và Hỏi đáp, khóa tạm thời nếu nhập sai mật khẩu liên tiếp, chống đốt hạn mức Gemini API và tự động hủy phiên cũ khi đổi mật khẩu.
 
 ## Kết nối Google Drive (15GB miễn phí)
 - **Cách đơn giản nhất:** Dán trực tiếp link chia sẻ Google Drive / Docs / Slides vào mục **Tài liệu** hoặc nút **☁️ Chèn Drive** khi viết bài — web tự động nhúng khung xem trực tiếp.

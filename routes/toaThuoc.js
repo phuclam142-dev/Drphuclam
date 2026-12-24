@@ -1,9 +1,13 @@
 // Proxy Gemini & tra cứu DDInter cho ToaMẫu Lâm Sàng (/apps/xu-tri-noi-tong-quat/index.html) — khóa API nằm ở biến môi trường GEMINI_API_KEY (Render), không lộ ra trình duyệt.
 const express = require('express');
-const { createRateLimiter } = require('../middleware/security');
+const { createRateLimiter, checkSameOriginApi, createDailyQuota } = require('../middleware/security');
 
 const router = express.Router();
 const limiter = createRateLimiter({ windowMs: 10 * 60 * 1000, max: 30, message: 'Quá nhiều yêu cầu, thử lại sau ít phút.' });
+const dailyQuota = createDailyQuota({
+  perIpLimit: Math.max(1, Number(process.env.TOA_THUOC_DAILY_LIMIT) || 40),
+  globalLimit: Math.max(1, Number(process.env.TOA_THUOC_GLOBAL_DAILY_LIMIT) || 200)
+});
 const MODEL_RE = /^[a-z0-9.\-]+$/i;
 // Một model duy nhất, thông minh nhất (Pro). Đổi bằng biến GEMINI_MODEL trên Render nếu cần.
 const DEFAULT_MODEL = 'gemini-pro-latest';
@@ -15,8 +19,14 @@ router.get('/status', (req, res) => {
 router.post('/gemini', limiter, express.json({ limit: '8mb' }), async (req, res) => {
   const key = process.env.GEMINI_API_KEY;
   if (!key) return res.status(503).json({ error: { message: 'Máy chủ chưa cài GEMINI_API_KEY' } });
-  const origin = req.get('origin');
-  if (origin && new URL(origin).host !== req.get('host')) return res.status(403).json({ error: { message: 'Forbidden' } });
+  if (!checkSameOriginApi(req, res)) return;
+  const q = dailyQuota.getRemaining(req);
+  if (q.globalRemaining <= 0) {
+    return res.status(429).json({ error: { message: 'Hệ thống đã chạm hạn mức gọi AI trong ngày. Vui lòng quay lại vào ngày mai.' } });
+  }
+  if (q.ipRemaining <= 0) {
+    return res.status(429).json({ error: { message: `Bạn đã dùng hết ${q.perIpLimit} lượt AI miễn phí hôm nay trên IP này. Vui lòng thử lại vào ngày mai.` } });
+  }
 
   const { parts, schema } = req.body || {};
   if (!Array.isArray(parts) || !parts.length || parts.length > 4) return res.status(400).json({ error: { message: 'Dữ liệu không hợp lệ' } });
@@ -33,6 +43,7 @@ router.post('/gemini', limiter, express.json({ limit: '8mb' }), async (req, res)
   if (schema && typeof schema === 'object') body.generationConfig = { responseMimeType: 'application/json', responseSchema: schema };
 
   try {
+    dailyQuota.consume(req);
     // Chỉ dùng 1 model; quá tải (503/429) thì thử lại chính model đó vài lần
     let r;
     for (let i = 0; i < 3; i++) {

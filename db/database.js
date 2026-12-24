@@ -1,4 +1,5 @@
 const initSqlJs = require('sql.js');
+const crypto = require('crypto');
 const path = require('path');
 const fs = require('fs');
 const bcrypt = require('bcryptjs');
@@ -420,7 +421,12 @@ async function initDb() {
   // Seed initial user & settings if DB is brand new
   const userCount = await wrapper.prepare('SELECT COUNT(*) as count FROM users').get();
   if (userCount.count === 0) {
-    const hash = bcrypt.hashSync('admin123', 10);
+    const envInitPass = String(process.env.ADMIN_INIT_PASSWORD || '').trim();
+    const initPass = envInitPass || crypto.randomBytes(12).toString('base64url');
+    const hash = bcrypt.hashSync(initPass, 10);
+    if (!envInitPass) {
+      console.log('[INIT] Đã tạo tài khoản admin với mật khẩu ngẫu nhiên ban đầu (hãy đổi trong /admin/settings):', initPass);
+    }
     await wrapper.prepare('INSERT INTO users (username, password, display_name, bio, avatar) VALUES (?, ?, ?, ?, ?)')
       .run(
         'admin',

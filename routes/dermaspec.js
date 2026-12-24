@@ -2,7 +2,7 @@
 // Khóa API nằm ở biến môi trường GEMINI_API_KEY (hoặc khóa cá nhân do người dùng gửi qua header x-gemini-api-key).
 // Xử lý hoàn toàn trên RAM, không lưu ảnh sang thương hay dữ liệu lâm sàng xuống đĩa.
 const express = require('express');
-const { createRateLimiter } = require('../middleware/security');
+const { createRateLimiter, checkSameOriginApi, createDailyQuota } = require('../middleware/security');
 const { getDb } = require('../db/database');
 
 const router = express.Router();
@@ -180,14 +180,18 @@ async function getCalibrationHints(specialty, bodySites = [], primaryLesions = [
     return { c, sc };
   }).sort((a, b) => b.sc - a.sc).slice(0, 4);
 
+  const cleanOneLine = s => String(s || '').replace(/[\r\n\t]+/g, ' ').trim();
   const lines = scored.map(({ c }) => {
-    const misNote = c.aiTopName && c.aiTopName !== c.confirmedDiseaseName
-      ? ` (AI từng đoán nhầm "${c.aiTopName}")`
+    const confName = cleanOneLine(c.confirmedDiseaseName);
+    const aiName = cleanOneLine(c.aiTopName);
+    const pearl = cleanOneLine(c.clinicalPearl);
+    const misNote = aiName && aiName !== confName
+      ? ` (AI từng đoán nhầm "${aiName}")`
       : '';
-    const siteTxt = c.bodySites.length ? ` tại [${c.bodySites.join(', ')}]` : '';
-    const primTxt = c.primaryLesions.length ? `, sang thương [${c.primaryLesions.join(', ')}]` : '';
-    const pearlTxt = c.clinicalPearl ? ` — Lưu ý: ${c.clinicalPearl}` : '';
-    return `  • Chẩn đoán xác nhận: "${c.confirmedDiseaseName}"${c.confirmedDiseaseId ? ` (${c.confirmedDiseaseId})` : ''}${siteTxt}${primTxt}${misNote}${pearlTxt}`;
+    const siteTxt = c.bodySites.length ? ` tại [${c.bodySites.map(cleanOneLine).join(', ')}]` : '';
+    const primTxt = c.primaryLesions.length ? `, sang thương [${c.primaryLesions.map(cleanOneLine).join(', ')}]` : '';
+    const pearlTxt = pearl ? ` — Lưu ý: ${pearl}` : '';
+    return `  • Chẩn đoán xác nhận: "${confName}"${c.confirmedDiseaseId ? ` (${cleanOneLine(c.confirmedDiseaseId)})` : ''}${siteTxt}${primTxt}${misNote}${pearlTxt}`;
   });
   return `KINH NGHIỆM LÂM SÀNG ĐÃ ĐƯỢC BÁC SĨ XÁC NHẬN TRÊN HỆ THỐNG (tham khảo để tránh lặp lại nhầm lẫn cũ):\n${lines.join('\n')}`;
 }
@@ -196,6 +200,7 @@ const MODEL_RE = /^[a-z0-9.\-]+$/i;
 const DEFAULT_MODEL = 'gemini-2.5-flash';
 const FALLBACK_MODELS = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash'];
 const DAILY_LIMIT = Math.max(1, Number(process.env.DERMASPEC_DAILY_LIMIT) || 30);
+const GLOBAL_DAILY_LIMIT = Math.max(DAILY_LIMIT, Number(process.env.DERMASPEC_GLOBAL_DAILY_LIMIT) || 300);
 
 const SKIN_IDS = [
   'vay-nen-mang', 'viem-da-co-dia', 'nam-da-than', 'zona-than-kinh', 'me-day',
@@ -238,32 +243,13 @@ const NAIL_IDS = [
   'ly-mong-onycholysis', 'ranh-ngang-beau-onychomadesis', 'mong-thia-va-mong-gion'
 ];
 
-// Bộ đếm hạn mức theo ngày trên từng IP (reset mỗi ngày UTC+7)
-const dailyUsage = new Map();
-function todayKey() {
-  const d = new Date(Date.now() + 7 * 3600 * 1000);
-  return d.toISOString().slice(0, 10);
-}
-function getClientIp(req) {
-  const fwd = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
-  return fwd || req.ip || req.socket?.remoteAddress || 'unknown';
-}
+// Bộ đếm hạn mức theo ngày trên từng IP & tổng toàn server (reset mỗi ngày UTC+7, dùng req.ip chuẩn Express)
+const dailyQuota = createDailyQuota({ perIpLimit: DAILY_LIMIT, globalLimit: GLOBAL_DAILY_LIMIT });
 function getRemainingQuota(req) {
-  const day = todayKey();
-  const key = `${day}:${getClientIp(req)}`;
-  // Dọn các ngày cũ để không phình RAM
-  for (const k of dailyUsage.keys()) {
-    if (!k.startsWith(day + ':')) dailyUsage.delete(k);
-  }
-  const used = dailyUsage.get(key) || 0;
-  return Math.max(0, DAILY_LIMIT - used);
+  return dailyQuota.getRemaining(req).remaining;
 }
 function consumeQuota(req) {
-  const day = todayKey();
-  const key = `${day}:${getClientIp(req)}`;
-  const used = (dailyUsage.get(key) || 0) + 1;
-  dailyUsage.set(key, used);
-  return Math.max(0, DAILY_LIMIT - used);
+  return dailyQuota.consume(req).remaining;
 }
 
 function setNoCacheHeaders(res) {
@@ -272,18 +258,7 @@ function setNoCacheHeaders(res) {
 }
 
 function checkSameOrigin(req, res) {
-  const origin = req.get('origin');
-  if (!origin) return true;
-  try {
-    if (new URL(origin).host !== req.get('host')) {
-      res.status(403).json({ error: 'Forbidden origin' });
-      return false;
-    }
-  } catch {
-    res.status(403).json({ error: 'Invalid origin' });
-    return false;
-  }
-  return true;
+  return checkSameOriginApi(req, res);
 }
 
 async function checkMaintenanceMode(req, res) {
@@ -338,7 +313,15 @@ function resolveGeminiAuth(req, res) {
     });
     return null;
   }
-  if (getRemainingQuota(req) <= 0) {
+  const q = dailyQuota.getRemaining(req);
+  if (q.globalRemaining <= 0) {
+    res.status(429).json({
+      error: 'Hệ thống đã chạm hạn mức AI miễn phí toàn máy chủ hôm nay. Bạn có thể nhập Khóa Gemini cá nhân ở nút 🔑 Khóa AI hoặc dùng Phân tích Ngoại tuyến.',
+      quota: { limit: DAILY_LIMIT, remaining: 0 }
+    });
+    return null;
+  }
+  if (q.ipRemaining <= 0) {
     res.status(429).json({
       error: `Đã hết ${DAILY_LIMIT} lượt AI miễn phí hôm nay trên IP này. Bạn có thể nhập Khóa Gemini cá nhân ở nút 🔑 Khóa AI hoặc dùng Phân tích Ngoại tuyến.`,
       quota: { limit: DAILY_LIMIT, remaining: 0 }
@@ -957,6 +940,12 @@ router.post('/dermaspec/feedback', feedbackLimiter, express.json({ limit: '100kb
   setNoCacheHeaders(res);
   if (!checkSameOrigin(req, res)) return;
   if (!(await checkMaintenanceMode(req, res))) return;
+  if (!(req.session && req.session.user)) {
+    return res.status(403).json({
+      error: 'Chỉ bác sĩ quản trị đã đăng nhập mới được lưu vào bộ nhớ học hỏi chung trên máy chủ. Dữ liệu vẫn được lưu cục bộ trên trình duyệt của bạn.',
+      localOnly: true
+    });
+  }
 
   try {
     const b = req.body || {};

@@ -24,8 +24,9 @@ router.get('/login', (req, res) => {
   });
 });
 
-router.post('/login', verifyCsrf, asyncHandler(async (req, res) => {
-  const lock = checkLoginLock(req.ip);
+router.post('/login', verifyCsrf, asyncHandler(async (req, res, next) => {
+  const cleanUsername = String(req.body.username || '').trim();
+  const lock = checkLoginLock(req.ip, cleanUsername);
   if (lock.locked) {
     return res.status(429).render('auth/login', {
       title: 'Đăng nhập',
@@ -34,14 +35,14 @@ router.post('/login', verifyCsrf, asyncHandler(async (req, res) => {
     });
   }
 
-  const { username, password } = req.body;
-  const user = await db.prepare('SELECT * FROM users WHERE username = ?').get(String(username || '').trim());
+  const { password } = req.body;
+  const user = await db.prepare('SELECT * FROM users WHERE username = ?').get(cleanUsername);
 
   if (!user || !bcrypt.compareSync(String(password || ''), user.password)) {
-    recordFailedLogin(req.ip);
-    const nextLock = checkLoginLock(req.ip);
+    recordFailedLogin(req.ip, cleanUsername);
+    const nextLock = checkLoginLock(req.ip, cleanUsername);
     const msg = nextLock.locked
-      ? `Bạn đã nhập sai 5 lần liên tiếp. Tài khoản tạm khóa ${nextLock.minutesLeft} phút.`
+      ? `Bạn đã nhập sai quá nhiều lần liên tiếp. Tài khoản tạm khóa ${nextLock.minutesLeft} phút.`
       : 'Tên đăng nhập hoặc mật khẩu không đúng';
     return res.status(nextLock.locked ? 429 : 401).render('auth/login', {
       title: 'Đăng nhập',
@@ -50,19 +51,24 @@ router.post('/login', verifyCsrf, asyncHandler(async (req, res) => {
     });
   }
 
-  clearFailedLogins(req.ip);
-  req.session.csrfToken = crypto.randomBytes(24).toString('hex');
-  req.session.user = {
-    id: user.id,
-    username: user.username,
-    display_name: user.display_name
-  };
-
+  clearFailedLogins(req.ip, cleanUsername);
   const returnTo = (req.session.returnTo && req.session.returnTo.startsWith('/admin'))
     ? req.session.returnTo
     : '/admin';
-  delete req.session.returnTo;
-  req.session.save(() => res.redirect(returnTo));
+
+  req.session.regenerate(err => {
+    if (err) return next(err);
+    req.session.csrfToken = crypto.randomBytes(24).toString('hex');
+    req.session.user = {
+      id: user.id,
+      username: user.username,
+      display_name: user.display_name
+    };
+    req.session.save(saveErr => {
+      if (saveErr) return next(saveErr);
+      res.redirect(returnTo);
+    });
+  });
 }));
 
 router.post('/logout', verifyCsrf, (req, res) => {

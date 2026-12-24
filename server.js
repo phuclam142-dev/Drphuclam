@@ -33,6 +33,7 @@ async function startServer() {
   const apiRoutes = require('./routes/api');
 
   const app = express();
+  app.disable('x-powered-by');
   const PORT = process.env.PORT || 3000;
 
   app.locals.uploadRoot = UPLOAD_ROOT;
@@ -44,9 +45,19 @@ async function startServer() {
   app.set('view engine', 'ejs');
   app.set('views', path.join(__dirname, 'views'));
 
+  let sessionSecret = process.env.SESSION_SECRET;
+  if (!sessionSecret) {
+    if (process.env.NODE_ENV === 'production') {
+      sessionSecret = crypto.randomBytes(32).toString('hex');
+      console.warn('[WARN] Thiếu SESSION_SECRET trên production; đã sinh khóa tạm runtime (nên cấu hình cố định trên Render).');
+    } else {
+      sessionSecret = 'doctor-blog-local-dev-secret';
+    }
+  }
+
   const sessionMiddleware = session({
     store: new SqliteSessionStore(db),
-    secret: process.env.SESSION_SECRET || 'doctor-blog-secret-key-change-in-production',
+    secret: sessionSecret,
     resave: false,
     saveUninitialized: false,
     cookie: {
@@ -80,13 +91,13 @@ async function startServer() {
   app.use('/api/toa-thuoc', require('./routes/toaThuoc'));
 
   // DermaSpec VN: phân tích sang thương bằng Gemini Vision & Học cùng Gemini (giới hạn body 12mb, mount trước express.json)
-  app.use('/api', require('./routes/dermaspec'));
+  app.use('/api', sessionMiddleware, require('./routes/dermaspec'));
 
   // ClinicSpeak MD: luyện giao tiếp tiếng Anh phòng khám (roleplay, gợi ý, đánh giá, tạo ca, TTS)
   app.use('/api/clinicspeak', require('./routes/clinicspeak'));
 
-  app.use(express.json());
-  app.use(express.urlencoded({ extended: true }));
+  app.use(express.json({ limit: '512kb' }));
+  app.use(express.urlencoded({ extended: true, limit: '1mb' }));
 
   // Serve uploaded files safely (supports isolated UPLOAD_DIR and prevents active scripts)
   app.use('/uploads', express.static(UPLOAD_ROOT, {

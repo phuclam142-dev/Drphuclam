@@ -63,6 +63,7 @@ async function run() {
       DB_PATH: TEMP_DB,
       UPLOAD_DIR: TEMP_UPLOAD_DIR,
       SESSION_SECRET: 'test-secret',
+      ADMIN_INIT_PASSWORD: 'test-admin-pass-123',
       FORCE_LOCAL_DB: '1',
       SKIP_DOTENV: '1',
       TURSO_DATABASE_URL: '',
@@ -104,7 +105,7 @@ async function run() {
     r = await req(jar, '/auth/login', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams({ _csrf: csrf, username: 'admin', password: 'admin123' }).toString()
+      body: new URLSearchParams({ _csrf: csrf, username: 'admin', password: 'test-admin-pass-123' }).toString()
     });
     assert.strictEqual(r.status, 302);
     assert.strictEqual(r.headers.get('location'), '/admin');

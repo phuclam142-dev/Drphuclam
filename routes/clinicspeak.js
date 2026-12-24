@@ -2,7 +2,7 @@
 // Chế độ BYOK (Bring Your Own Key): KHÔNG sử dụng GEMINI_API_KEY của máy chủ;
 // người dùng tự gắn khóa cá nhân (Google Gemini, DeepSeek, Groq, OpenAI, OpenRouter) qua header.
 const express = require('express');
-const { createRateLimiter } = require('../middleware/security');
+const { createRateLimiter, checkSameOriginApi } = require('../middleware/security');
 const { getDb } = require('../db/database');
 
 const router = express.Router();
@@ -34,18 +34,7 @@ function setNoCacheHeaders(res) {
 }
 
 function checkSameOrigin(req, res) {
-  const origin = req.get('origin');
-  if (!origin) return true;
-  try {
-    if (new URL(origin).host !== req.get('host')) {
-      res.status(403).json({ error: 'Forbidden origin' });
-      return false;
-    }
-  } catch {
-    res.status(403).json({ error: 'Invalid origin' });
-    return false;
-  }
-  return true;
+  return checkSameOriginApi(req, res);
 }
 
 async function checkMaintenanceMode(req, res) {

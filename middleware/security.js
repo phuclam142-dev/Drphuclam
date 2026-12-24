@@ -100,43 +100,170 @@ function createRateLimiter({ windowMs, max, message }) {
 
 const LOGIN_WINDOW_MS = 15 * 60 * 1000;
 const MAX_FAILED_LOGINS = 5;
+const MAX_FAILED_LOGINS_USER = 8;
 const failedLogins = new Map();
+const failedLoginsByUser = new Map();
 const loginCleanup = setInterval(() => {
   const now = Date.now();
   for (const [ip, entry] of failedLogins.entries()) {
     if (now > entry.resetAt) failedLogins.delete(ip);
   }
+  for (const [user, entry] of failedLoginsByUser.entries()) {
+    if (now > entry.resetAt) failedLoginsByUser.delete(user);
+  }
 }, LOGIN_WINDOW_MS);
 loginCleanup.unref();
 
-function checkLoginLock(ip) {
-  const key = ip || 'unknown';
-  const entry = failedLogins.get(key);
+function normalizeUsername(username) {
+  return String(username || '').trim().toLowerCase().slice(0, 100);
+}
+
+function checkMapLock(map, key, limit) {
+  const entry = map.get(key);
   if (!entry) return { locked: false };
   if (Date.now() > entry.resetAt) {
-    failedLogins.delete(key);
+    map.delete(key);
     return { locked: false };
   }
-  if (entry.count >= MAX_FAILED_LOGINS) {
+  if (entry.count >= limit) {
     const minutesLeft = Math.max(1, Math.ceil((entry.resetAt - Date.now()) / 60000));
     return { locked: true, minutesLeft };
   }
   return { locked: false };
 }
 
-function recordFailedLogin(ip) {
-  const key = ip || 'unknown';
+function recordMapFailure(map, key) {
   const now = Date.now();
-  let entry = failedLogins.get(key);
+  let entry = map.get(key);
   if (!entry || now > entry.resetAt) {
     entry = { count: 0, resetAt: now + LOGIN_WINDOW_MS };
-    failedLogins.set(key, entry);
+    map.set(key, entry);
   }
   entry.count += 1;
 }
 
-function clearFailedLogins(ip) {
+function checkLoginLock(ip, username) {
+  const ipLock = checkMapLock(failedLogins, ip || 'unknown', MAX_FAILED_LOGINS);
+  if (ipLock.locked) return ipLock;
+  const userKey = normalizeUsername(username);
+  if (userKey) {
+    const userLock = checkMapLock(failedLoginsByUser, userKey, MAX_FAILED_LOGINS_USER);
+    if (userLock.locked) return userLock;
+  }
+  return { locked: false };
+}
+
+function recordFailedLogin(ip, username) {
+  recordMapFailure(failedLogins, ip || 'unknown');
+  const userKey = normalizeUsername(username);
+  if (userKey) {
+    recordMapFailure(failedLoginsByUser, userKey);
+  }
+}
+
+function clearFailedLogins(ip, username) {
   failedLogins.delete(ip || 'unknown');
+  const userKey = normalizeUsername(username);
+  if (userKey) {
+    failedLoginsByUser.delete(userKey);
+  }
+}
+
+function hostMatches(rawUrl, expectedHost) {
+  if (!rawUrl || !expectedHost) return false;
+  try {
+    return new URL(rawUrl).host === expectedHost;
+  } catch (e) {
+    return false;
+  }
+}
+
+function checkSameOriginApi(req, res, { requireHeaderInProd = true } = {}) {
+  const expectedHost = req.get('host');
+  const origin = req.get('origin');
+  if (origin) {
+    if (!hostMatches(origin, expectedHost)) {
+      res.status(403).json({ error: 'Forbidden origin' });
+      return false;
+    }
+    return true;
+  }
+
+  const referer = req.get('referer');
+  if (referer) {
+    if (!hostMatches(referer, expectedHost)) {
+      res.status(403).json({ error: 'Forbidden referer' });
+      return false;
+    }
+    return true;
+  }
+
+  const secFetchSite = String(req.get('sec-fetch-site') || '').trim().toLowerCase();
+  if (secFetchSite) {
+    if (secFetchSite !== 'same-origin' && secFetchSite !== 'same-site') {
+      res.status(403).json({ error: 'Forbidden cross-site request' });
+      return false;
+    }
+    return true;
+  }
+
+  if (requireHeaderInProd && process.env.NODE_ENV === 'production') {
+    res.status(403).json({ error: 'Yêu cầu phải được gửi từ trang web chính thức.' });
+    return false;
+  }
+  return true;
+}
+
+function createDailyQuota({ perIpLimit, globalLimit }) {
+  const ipUsage = new Map();
+  const globalUsage = new Map();
+
+  function todayKey() {
+    const d = new Date(Date.now() + 7 * 3600 * 1000);
+    return d.toISOString().slice(0, 10);
+  }
+
+  function pruneOld(day) {
+    const prefix = day + ':';
+    for (const k of ipUsage.keys()) {
+      if (!k.startsWith(prefix)) ipUsage.delete(k);
+    }
+    for (const k of globalUsage.keys()) {
+      if (k !== day) globalUsage.delete(k);
+    }
+  }
+
+  function getClientIp(req) {
+    return req.ip || req.socket?.remoteAddress || 'unknown';
+  }
+
+  function getRemaining(req) {
+    const day = todayKey();
+    pruneOld(day);
+    const ipKey = `${day}:${getClientIp(req)}`;
+    const ipUsed = ipUsage.get(ipKey) || 0;
+    const globalUsed = globalUsage.get(day) || 0;
+    const ipRemaining = Math.max(0, perIpLimit - ipUsed);
+    const globalRemaining = Math.max(0, globalLimit - globalUsed);
+    return {
+      ipRemaining,
+      globalRemaining,
+      remaining: Math.min(ipRemaining, globalRemaining),
+      perIpLimit,
+      globalLimit
+    };
+  }
+
+  function consume(req) {
+    const day = todayKey();
+    pruneOld(day);
+    const ipKey = `${day}:${getClientIp(req)}`;
+    ipUsage.set(ipKey, (ipUsage.get(ipKey) || 0) + 1);
+    globalUsage.set(day, (globalUsage.get(day) || 0) + 1);
+    return getRemaining(req);
+  }
+
+  return { getRemaining, consume };
 }
 
 const publicSubmissionLimiter = createRateLimiter({
@@ -161,9 +288,10 @@ function isSafeResourceUrl(rawUrl) {
 function sanitizeArticleHtml(html) {
   if (!html || typeof html !== 'string') return '';
   return html
-    .replace(/<(script|object|embed|iframe|form)[^>]*>[\s\S]*?<\/\1>/gi, '')
-    .replace(/<(script|object|embed|iframe|form)[^>]*\/?>/gi, '')
+    .replace(/<(script|object|embed|iframe|form|svg|math|style|base|meta|link)[^>]*>[\s\S]*?<\/\1>/gi, '')
+    .replace(/<(script|object|embed|iframe|form|svg|math|style|base|meta|link)[^>]*\/?>/gi, '')
     .replace(/\son[a-z]+\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, '')
+    .replace(/\ssrcdoc\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, '')
     .replace(/(href|src)\s*=\s*(["'])\s*(?:javascript:|vbscript:|data:text\/html)[\s\S]*?\2/gi, '$1=$2#$2');
 }
 
@@ -175,6 +303,8 @@ module.exports = {
   checkLoginLock,
   recordFailedLogin,
   clearFailedLogins,
+  checkSameOriginApi,
+  createDailyQuota,
   publicSubmissionLimiter,
   isSafeResourceUrl,
   sanitizeArticleHtml

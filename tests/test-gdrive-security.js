@@ -122,6 +122,7 @@ async function run() {
       DB_PATH: TEMP_DB,
       UPLOAD_DIR: TEMP_UPLOAD_DIR,
       SESSION_SECRET: 'test-sec-secret',
+      ADMIN_INIT_PASSWORD: 'test-admin-pass-123',
       GOOGLE_CLIENT_ID: 'mock-client-id',
       GOOGLE_CLIENT_SECRET: 'mock-client-secret',
       GOOGLE_REFRESH_TOKEN: 'mock-refresh-tok',
@@ -142,6 +143,7 @@ async function run() {
     const guestJar = new CookieJar();
     let r = await req(guestJar, '/');
     assert.strictEqual(r.status, 200);
+    assert(!r.headers.get('x-powered-by'), 'X-Powered-By header must be disabled');
     assert(!r.text.includes('href="/admin"'), 'Public footer must not expose /admin link');
     assert(r.text.includes('property="og:title"'), 'Should include Open Graph title');
     assert(r.text.includes('property="og:image"'), 'Should include Open Graph image');
@@ -157,13 +159,15 @@ async function run() {
     // 2. Post page has Facebook share button & Drive embed works
     const adminJar = new CookieJar();
     r = await req(adminJar, '/auth/login');
+    const preLoginSid = adminJar.cookies['connect.sid'];
     let csrf = extractCsrf(r.text);
     r = await req(adminJar, '/auth/login', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams({ _csrf: csrf, username: 'admin', password: 'admin123' }).toString()
+      body: new URLSearchParams({ _csrf: csrf, username: 'admin', password: 'test-admin-pass-123' }).toString()
     });
     assert.strictEqual(r.status, 302);
+    assert(preLoginSid && adminJar.cookies['connect.sid'] && adminJar.cookies['connect.sid'] !== preLoginSid, 'Session ID must regenerate after login');
 
     // CSRF protection blocks forged POST without _csrf
     r = await req(adminJar, '/admin/categories', {
@@ -183,7 +187,7 @@ async function run() {
     const postForm = new FormData();
     postForm.append('title', 'Bài viết có nhúng Google Drive');
     postForm.append('excerpt', 'Tóm tắt chia sẻ Facebook.');
-    postForm.append('content', 'Nội dung an toàn.\n\n[gdrive:1AbCdEfGhIjKlMnOpQrStUvWxYz]\n\n<script>alert(1)</script>\n\n[Bad](javascript:alert(1))');
+    postForm.append('content', 'Nội dung an toàn.\n\n[gdrive:1AbCdEfGhIjKlMnOpQrStUvWxYz]\n\n<script>alert(1)</script>\n\n<svg onload="alert(1)"></svg>\n\n[Bad](javascript:alert(1))');
     postForm.append('status', 'published');
     r = await req(adminJar, `/admin/posts?_csrf=${encodeURIComponent(csrf)}`, { method: 'POST', body: postForm });
     assert.strictEqual(r.status, 302);
@@ -198,6 +202,7 @@ async function run() {
     assert(r.text.includes('https://drive.google.com/file/d/1AbCdEfGhIjKlMnOpQrStUvWxYz/preview'));
     assert(!r.text.includes('sharer.php?u='), 'Social share buttons must be OFF by default');
     assert(!r.text.includes('<script>alert(1)</script>'), 'XSS script tag must be stripped');
+    assert(!r.text.includes('<svg onload="alert(1)"></svg>'), 'XSS svg tag must be stripped');
     assert(!r.text.includes('javascript:alert(1)'), 'javascript: URL must be stripped');
 
     // Enable social sharing via quick-control and verify share bar appears
@@ -302,6 +307,37 @@ async function run() {
       body: JSON.stringify({ post_id: 1, author_name: 'Test', content: 'Blocked' })
     });
     assert.strictEqual(r.status, 403);
+
+    // 5b. Password change invalidates other active admin sessions (run before IP lockout test)
+    const secondAdminJar = new CookieJar();
+    let r2 = await req(secondAdminJar, '/auth/login');
+    const csrf2 = extractCsrf(r2.text);
+    r2 = await req(secondAdminJar, '/auth/login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ _csrf: csrf2, username: 'admin', password: 'test-admin-pass-123' }).toString()
+    });
+    assert.strictEqual(r2.status, 302);
+    const secondCheckBefore = await req(secondAdminJar, '/admin');
+    assert.strictEqual(secondCheckBefore.status, 200);
+
+    const settingsForPw = await req(adminJar, '/admin/settings');
+    csrf = extractCsrf(settingsForPw.text);
+    r = await req(adminJar, '/admin/settings/password', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        _csrf: csrf,
+        current_password: 'test-admin-pass-123',
+        new_password: 'new-strong-password-456'
+      }).toString()
+    });
+    assert.strictEqual(r.status, 302);
+    assert(r.headers.get('location').includes('success=password_changed'));
+
+    const secondCheckAfter = await req(secondAdminJar, '/admin');
+    assert.strictEqual(secondCheckAfter.status, 302, 'Other admin session must be invalidated after password change');
+    assert(secondCheckAfter.headers.get('location').includes('/auth/login'));
 
     // 6. Brute-force login lockout after 5 failed attempts
     const attackerJar = new CookieJar();
