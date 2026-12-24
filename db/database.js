@@ -86,6 +86,14 @@ class LocalSqlJsWrapper {
     this._scheduleSave();
   }
 
+  async batch(statements) {
+    const out = [];
+    for (const s of statements) {
+      out.push(await this.prepare(s.sql).all(...(s.args || [])));
+    }
+    return out;
+  }
+
   async pragma(str) {
     try {
       this._db.exec(`PRAGMA ${str}`);
@@ -223,6 +231,14 @@ class TursoHttpWrapper {
     if (stmts.length > 0) {
       await this._pipeline(stmts);
     }
+  }
+
+  async batch(statements) {
+    if (!statements || statements.length === 0) return [];
+    const results = await this._pipeline(
+      statements.map(s => ({ sql: s.sql, args: s.args || [] }))
+    );
+    return results.map(r => r.rows);
   }
 
   async pragma() {
@@ -390,8 +406,13 @@ async function initDb() {
     CREATE INDEX IF NOT EXISTS idx_posts_status ON posts(status);
     CREATE INDEX IF NOT EXISTS idx_posts_slug ON posts(slug);
     CREATE INDEX IF NOT EXISTS idx_posts_category ON posts(category_id);
+    CREATE INDEX IF NOT EXISTS idx_posts_status_pub ON posts(status, published_at DESC);
+    CREATE INDEX IF NOT EXISTS idx_posts_status_cat_pin_pub ON posts(status, category_id, is_pinned DESC, published_at DESC);
+    CREATE INDEX IF NOT EXISTS idx_posts_status_views ON posts(status, view_count DESC, published_at DESC);
     CREATE INDEX IF NOT EXISTS idx_comments_post ON comments(post_id);
     CREATE INDEX IF NOT EXISTS idx_comments_status ON comments(status);
+    CREATE INDEX IF NOT EXISTS idx_comments_post_status ON comments(post_id, status);
+    CREATE INDEX IF NOT EXISTS idx_documents_created ON documents(created_at DESC);
   `);
 
   const upsert = (key, value) => wrapper.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(key, value);

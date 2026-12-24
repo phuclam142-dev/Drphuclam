@@ -30,6 +30,8 @@ const ADMIN_ONLY = [
 
 let child = null;
 let ready = false;
+let hasBeenRequested = false;
+let hooksRegistered = false;
 
 function isAvailable() {
   return (
@@ -41,9 +43,10 @@ function isAvailable() {
 }
 
 function start() {
+  if (child) return true;
   if (!isAvailable()) {
     console.log('📚 App dịch sách: chưa cài/đã tắt (chạy "npm run build:dich-sach" để bật).');
-    return;
+    return false;
   }
   const tsxCli = path.join(APP_DIR, 'node_modules', 'tsx', 'dist', 'cli.mjs');
   // Giới hạn heap để V8 tự dọn rác sớm thay vì bị hệ điều hành giết (Render free 512MB dùng chung với web chính)
@@ -69,21 +72,35 @@ function start() {
   child.on('exit', code => {
     ready = false;
     child = null;
-    console.error(`[dich-sach] tiến trình dừng (mã ${code}), khởi động lại sau 5 giây…`);
-    setTimeout(start, 5000).unref();
+    if (hasBeenRequested) {
+      console.error(`[dich-sach] tiến trình dừng (mã ${code}), khởi động lại sau 5 giây…`);
+      setTimeout(start, 5000).unref();
+    } else {
+      console.error(`[dich-sach] tiến trình dừng (mã ${code}).`);
+    }
   });
-  const stop = () => {
-    if (child) child.kill();
-  };
-  process.once('exit', stop);
-  process.once('SIGTERM', () => {
-    stop();
-    process.exit(0);
-  });
-  process.once('SIGINT', () => {
-    stop();
-    process.exit(0);
-  });
+  if (!hooksRegistered) {
+    hooksRegistered = true;
+    const stop = () => {
+      if (child) child.kill();
+    };
+    process.once('exit', stop);
+    process.once('SIGTERM', () => {
+      stop();
+      process.exit(0);
+    });
+    process.once('SIGINT', () => {
+      stop();
+      process.exit(0);
+    });
+  }
+  return true;
+}
+
+function ensureStarted() {
+  hasBeenRequested = true;
+  if (child) return true;
+  return start();
 }
 
 function unavailablePage(res, status, message) {
@@ -107,6 +124,14 @@ function proxy(req, res) {
     return res.redirect(301, MOUNT + '/' + req.originalUrl.slice(MOUNT.length));
   }
   if (!child) {
+    if (isAvailable()) {
+      ensureStarted();
+      return unavailablePage(
+        res,
+        503,
+        'Ứng dụng dịch sách đang khởi động, trang sẽ tự tải lại sau ít giây.'
+      );
+    }
     return unavailablePage(res, 503, 'Ứng dụng dịch sách hiện chưa được bật trên máy chủ này.');
   }
 
@@ -158,4 +183,4 @@ function proxy(req, res) {
   req.pipe(upstream);
 }
 
-module.exports = { start, proxy, MOUNT };
+module.exports = { start, ensureStarted, proxy, MOUNT, isAvailable };

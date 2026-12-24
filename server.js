@@ -1,5 +1,6 @@
 require('./db/loadEnv');
 const express = require('express');
+const crypto = require('crypto');
 const session = require('express-session');
 const compression = require('compression');
 const path = require('path');
@@ -21,6 +22,7 @@ const { initDb } = require('./db/database');
 const SqliteSessionStore = require('./db/sessionStore');
 const { securityHeaders, ensureCsrfToken } = require('./middleware/security');
 const dichSachApp = require('./services/dichSachApp');
+const siteCache = require('./services/siteCache');
 
 async function startServer() {
   const db = await initDb();
@@ -58,8 +60,12 @@ async function startServer() {
   // Security headers & body parsers
   app.use(securityHeaders);
 
-  // App Dịch sách PDF Y khoa tại /dich-sach/ (đặt trước body parser để không làm hỏng luồng upload PDF)
-  dichSachApp.start();
+  // Healthcheck for Render / Koyeb (placed before session & DB settings middleware)
+  app.get('/health', (req, res) => {
+    res.json({ ok: true, mode: db.isCloud ? 'turso-cloud' : 'local-sqlite' });
+  });
+
+  // App Dịch sách PDF Y khoa tại /dich-sach/ (lazy-start khi có người truy cập; đặt trước body parser để giữ nguyên luồng upload PDF)
   app.use(dichSachApp.MOUNT, sessionMiddleware, dichSachApp.proxy);
 
   // Gzip (mounted after dich-sach proxy so proxied streams are untouched)
@@ -84,9 +90,11 @@ async function startServer() {
 
   // Serve uploaded files safely (supports isolated UPLOAD_DIR and prevents active scripts)
   app.use('/uploads', express.static(UPLOAD_ROOT, {
+    maxAge: '7d',
     setHeaders: res => {
       res.setHeader('X-Content-Type-Options', 'nosniff');
       res.setHeader('Content-Security-Policy', "default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'unsafe-inline'");
+      res.setHeader('Cache-Control', 'public, max-age=604800');
     }
   }));
 
@@ -142,16 +150,38 @@ async function startServer() {
     }
   }));
 
-  // Fallback for uploaded images/files stored in Turso media_files (survives cloud container restarts)
+  // Fallback for uploaded images/files stored in Turso media_files (caches to disk for subsequent static hits)
   app.get('/uploads/*', async (req, res, next) => {
     try {
       const row = await db.prepare('SELECT mime_type, data_base64 FROM media_files WHERE path = ?').get(req.path);
       if (!row) return next();
       const buf = Buffer.from(row.data_base64, 'base64');
+      const etag = 'W/"' + buf.length + '-' + crypto.createHash('sha1').update(buf).digest('hex').slice(0, 16) + '"';
       res.set('Content-Type', row.mime_type || 'application/octet-stream');
       res.set('X-Content-Type-Options', 'nosniff');
       res.set('Content-Security-Policy', "default-src 'none'; img-src 'self' data:; media-src 'self'");
-      res.set('Cache-Control', 'public, max-age=86400');
+      res.set('Cache-Control', 'public, max-age=604800');
+      res.set('ETag', etag);
+
+      // Persist asynchronously to UPLOAD_ROOT so express.static serves future requests immediately
+      if (buf.length <= 6 * 1024 * 1024) {
+        const rel = req.path.replace(/^\/uploads\/?/, '');
+        const dest = path.resolve(UPLOAD_ROOT, rel);
+        const rootPrefix = path.resolve(UPLOAD_ROOT) + path.sep;
+        if (rel && dest.startsWith(rootPrefix)) {
+          const tmpPath = dest + '.tmp-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6);
+          fs.promises.mkdir(path.dirname(dest), { recursive: true })
+            .then(() => fs.promises.writeFile(tmpPath, buf))
+            .then(() => fs.promises.rename(tmpPath, dest))
+            .catch(() => {
+              fs.promises.unlink(tmpPath).catch(() => {});
+            });
+        }
+      }
+
+      if (req.headers['if-none-match'] === etag) {
+        return res.status(304).end();
+      }
       res.send(buf);
     } catch (err) {
       next(err);
@@ -169,17 +199,15 @@ async function startServer() {
     next();
   });
 
-  // Healthcheck for Render / Koyeb
-  app.get('/health', (req, res) => {
-    res.json({ ok: true, mode: db.isCloud ? 'turso-cloud' : 'local-sqlite' });
-  });
-
-  // Load settings for maintenance mode & baseUrl
+  // Load settings for maintenance mode & baseUrl (cached 60s, invalidated on admin writes)
   app.use(async (req, res, next) => {
     try {
-      const rows = await db.prepare('SELECT * FROM settings').all();
-      const settings = {};
-      rows.forEach(r => { settings[r.key] = r.value; });
+      const settings = await siteCache.getOrLoad('settings', 60000, async () => {
+        const rows = await db.prepare('SELECT * FROM settings').all();
+        const obj = {};
+        rows.forEach(r => { obj[r.key] = r.value; });
+        return obj;
+      });
       res.locals.settings = settings;
       const host = req.get('host');
       res.locals.baseUrl = (settings.public_base_url || (host ? `${req.protocol}://${host}` : `http://localhost:${PORT}`)).replace(/\/+$/, '');

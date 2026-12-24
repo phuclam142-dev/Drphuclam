@@ -8,7 +8,10 @@ const { extractDriveInfo } = require('../services/googleDrive');
 const { renderArticleMarkdown } = require('../services/markdownRenderer');
 const { loadApps } = require('../services/appThuVi');
 const { loadGuidelines, findGuidelineBySlug } = require('../services/guidelines');
+const siteCache = require('../services/siteCache');
 const router = express.Router();
+
+const POST_LIST_COLS = 'p.id, p.title, p.slug, p.excerpt, p.cover_image, p.category_id, p.is_pinned, p.view_count, p.published_at, p.created_at, p.updated_at, p.author_id';
 
 const DERM_STUDY_BOOKS = [
   {
@@ -460,35 +463,53 @@ async function getAuthor() {
   return db.prepare('SELECT display_name, bio, avatar FROM users LIMIT 1').get();
 }
 
-// Shared layout data for all public blog pages
+// Shared layout data for all public blog pages (batched & cached 60s)
 router.use(asyncHandler(async (req, res, next) => {
-  if (req.path === '/robots.txt' || req.path === '/sitemap.xml') {
+  if (
+    req.path === '/robots.txt' ||
+    req.path === '/sitemap.xml' ||
+    /^\/documents\/\d+\/download$/.test(req.path)
+  ) {
     return next();
   }
   const settings = res.locals.settings || {};
-  const [author, categories, recentPosts, popularPosts] = await Promise.all([
-    getAuthor(),
-    db.prepare(`
-      SELECT c.*, COUNT(p.id) as post_count 
-      FROM categories c LEFT JOIN posts p ON c.id = p.category_id AND p.status = 'published'
-      GROUP BY c.id ORDER BY c.sort_order, c.id
-    `).all(),
-    db.prepare(`
-      SELECT id, title, slug, cover_image, published_at, view_count
-      FROM posts WHERE status = 'published'
-      ORDER BY published_at DESC LIMIT 8
-    `).all(),
-    db.prepare(`
-      SELECT id, title, slug, cover_image, published_at, view_count
-      FROM posts WHERE status = 'published'
-      ORDER BY view_count DESC, published_at DESC LIMIT 8
-    `).all()
-  ]);
+  const layout = await siteCache.getOrLoad('layout', 60000, async () => {
+    const [authorRows, categories, recentPosts, popularPosts] = await db.batch([
+      { sql: 'SELECT display_name, bio, avatar FROM users LIMIT 1' },
+      {
+        sql: `
+          SELECT c.*, COUNT(p.id) as post_count 
+          FROM categories c LEFT JOIN posts p ON c.id = p.category_id AND p.status = 'published'
+          GROUP BY c.id ORDER BY c.sort_order, c.id
+        `
+      },
+      {
+        sql: `
+          SELECT id, title, slug, cover_image, published_at, view_count
+          FROM posts WHERE status = 'published'
+          ORDER BY published_at DESC LIMIT 8
+        `
+      },
+      {
+        sql: `
+          SELECT id, title, slug, cover_image, published_at, view_count
+          FROM posts WHERE status = 'published'
+          ORDER BY view_count DESC, published_at DESC LIMIT 8
+        `
+      }
+    ]);
+    return {
+      author: authorRows[0] || null,
+      categories,
+      recentPosts,
+      popularPosts
+    };
+  });
 
-  res.locals.author = author;
-  res.locals.categories = categories;
-  res.locals.recentPosts = recentPosts;
-  res.locals.popularPosts = popularPosts;
+  res.locals.author = layout.author;
+  res.locals.categories = layout.categories;
+  res.locals.recentPosts = layout.recentPosts;
+  res.locals.popularPosts = layout.popularPosts;
   res.locals.allowComments = settings.allow_comments !== '0';
   res.locals.allowQuestions = settings.allow_questions !== '0';
   res.locals.allowSocialSharing = settings.allow_social_sharing !== '0';
@@ -512,90 +533,117 @@ router.get('/robots.txt', (req, res) => {
 
 router.get('/sitemap.xml', asyncHandler(async (req, res) => {
   const baseUrl = res.locals.baseUrl || '';
-  const [posts, cats] = await Promise.all([
-    db.prepare("SELECT slug, updated_at, published_at FROM posts WHERE status = 'published' ORDER BY published_at DESC").all(),
-    db.prepare('SELECT slug FROM categories').all()
-  ]);
+  const xml = await siteCache.getOrLoad('sitemap:' + baseUrl, 300000, async () => {
+    const [posts, cats] = await db.batch([
+      { sql: "SELECT slug, updated_at, published_at FROM posts WHERE status = 'published' ORDER BY published_at DESC" },
+      { sql: 'SELECT slug FROM categories' }
+    ]);
 
-  const urls = [
-    { loc: `${baseUrl}/`, priority: '1.0' },
-    { loc: `${baseUrl}/gioi-thieu`, priority: '0.8' },
-    { loc: `${baseUrl}/hoi-dap`, priority: '0.8' },
-    { loc: `${baseUrl}/documents`, priority: '0.8' },
-    { loc: `${baseUrl}/app-thu-vi`, priority: '0.7' },
-    { loc: `${baseUrl}/tu-hoc-noi-khoa`, priority: '0.8' },
-    ...INTERNAL_MED_MODULES.map(m => ({ loc: `${baseUrl}/tu-hoc-noi-khoa/${m.slug}`, priority: '0.8' })),
-    { loc: `${baseUrl}/tu-hoc-tham-my-noi-khoa`, priority: '0.8' },
-    ...AESTHETIC_STUDY_MODULES.map(m => ({ loc: `${baseUrl}/tu-hoc-tham-my-noi-khoa/${m.slug}`, priority: '0.8' })),
-    { loc: `${baseUrl}/tu-hoc`, priority: '0.8' },
-    ...DERM_STUDY_BOOKS.map(b => ({ loc: `${baseUrl}/tu-hoc/${b.slug}`, priority: '0.8' })),
-    ...loadGuidelines().items.map(g => ({ loc: `${baseUrl}/guideline-moi/xem/${g.slug}`, priority: '0.7' }))
-  ];
-  cats.forEach(c => urls.push({ loc: `${baseUrl}/category/${c.slug}`, priority: '0.7' }));
-  posts.forEach(p => {
-    const rawDate = String(p.updated_at || p.published_at || '').slice(0, 10);
-    const lastmod = /^\d{4}-\d{2}-\d{2}$/.test(rawDate) ? rawDate : '';
-    urls.push({
-      loc: `${baseUrl}/post/${p.slug}`,
-      lastmod,
-      priority: '0.9'
+    const urls = [
+      { loc: `${baseUrl}/`, priority: '1.0' },
+      { loc: `${baseUrl}/gioi-thieu`, priority: '0.8' },
+      { loc: `${baseUrl}/hoi-dap`, priority: '0.8' },
+      { loc: `${baseUrl}/documents`, priority: '0.8' },
+      { loc: `${baseUrl}/app-thu-vi`, priority: '0.7' },
+      { loc: `${baseUrl}/tu-hoc-noi-khoa`, priority: '0.8' },
+      ...INTERNAL_MED_MODULES.map(m => ({ loc: `${baseUrl}/tu-hoc-noi-khoa/${m.slug}`, priority: '0.8' })),
+      { loc: `${baseUrl}/tu-hoc-tham-my-noi-khoa`, priority: '0.8' },
+      ...AESTHETIC_STUDY_MODULES.map(m => ({ loc: `${baseUrl}/tu-hoc-tham-my-noi-khoa/${m.slug}`, priority: '0.8' })),
+      { loc: `${baseUrl}/tu-hoc`, priority: '0.8' },
+      ...DERM_STUDY_BOOKS.map(b => ({ loc: `${baseUrl}/tu-hoc/${b.slug}`, priority: '0.8' })),
+      ...loadGuidelines().items.map(g => ({ loc: `${baseUrl}/guideline-moi/xem/${g.slug}`, priority: '0.7' }))
+    ];
+    cats.forEach(c => urls.push({ loc: `${baseUrl}/category/${c.slug}`, priority: '0.7' }));
+    posts.forEach(p => {
+      const rawDate = String(p.updated_at || p.published_at || '').slice(0, 10);
+      const lastmod = /^\d{4}-\d{2}-\d{2}$/.test(rawDate) ? rawDate : '';
+      urls.push({
+        loc: `${baseUrl}/post/${p.slug}`,
+        lastmod,
+        priority: '0.9'
+      });
     });
-  });
 
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-    urls.map(u => `  <url><loc>${u.loc.replace(/&/g, '&amp;')}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}<priority>${u.priority}</priority></url>`).join('\n') +
-    `\n</urlset>`;
+    return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+      urls.map(u => `  <url><loc>${u.loc.replace(/&/g, '&amp;')}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}<priority>${u.priority}</priority></url>`).join('\n') +
+      `\n</urlset>`;
+  });
   res.setHeader('Cache-Control', 'public, max-age=3600');
   res.type('application/xml').send(xml);
 }));
 
-// Home page
+// Home page (single batched query & cached 60s, no N+1 or SELECT p.*)
 router.get('/', asyncHandler(async (req, res) => {
   const { settings, categories } = res.locals;
 
-  const pinnedPosts = await db.prepare(`
-    SELECT p.*, c.name as category_name, c.slug as category_slug, c.color as category_color,
-           u.display_name as author_name,
-           (SELECT COUNT(*) FROM comments WHERE post_id = p.id AND status = 'approved') as comment_count
-    FROM posts p 
-    LEFT JOIN categories c ON p.category_id = c.id 
-    LEFT JOIN users u ON p.author_id = u.id
-    WHERE p.status = 'published' AND p.is_pinned = 1
-    ORDER BY p.published_at DESC LIMIT 3
-  `).all();
+  const homeData = await siteCache.getOrLoad('home', 60000, async () => {
+    const [pinnedPosts, rankedCatPosts, uncategorizedPosts, latestDocuments] = await db.batch([
+      {
+        sql: `
+          SELECT ${POST_LIST_COLS}, c.name as category_name, c.slug as category_slug, c.color as category_color,
+                 u.display_name as author_name
+          FROM posts p
+          LEFT JOIN categories c ON p.category_id = c.id
+          LEFT JOIN users u ON p.author_id = u.id
+          WHERE p.status = 'published' AND p.is_pinned = 1
+          ORDER BY p.published_at DESC LIMIT 3
+        `
+      },
+      {
+        sql: `
+          SELECT * FROM (
+            SELECT p.id, p.title, p.slug, p.excerpt, p.cover_image, p.category_id, p.is_pinned, p.view_count, p.published_at,
+                   u.display_name as author_name,
+                   ROW_NUMBER() OVER (PARTITION BY p.category_id ORDER BY p.is_pinned DESC, p.published_at DESC) as rn
+            FROM posts p
+            LEFT JOIN users u ON p.author_id = u.id
+            WHERE p.status = 'published' AND p.category_id IS NOT NULL
+          ) ranked WHERE rn <= 5 ORDER BY is_pinned DESC, published_at DESC
+        `
+      },
+      {
+        sql: `
+          SELECT p.id, p.title, p.slug, p.excerpt, p.cover_image, p.category_id, p.is_pinned, p.view_count, p.published_at,
+                 u.display_name as author_name
+          FROM posts p
+          LEFT JOIN users u ON p.author_id = u.id
+          WHERE p.status = 'published' AND p.category_id IS NULL
+          ORDER BY p.published_at DESC LIMIT 5
+        `
+      },
+      {
+        sql: `
+          SELECT id, title, description, file_path, file_name, file_size, file_type, external_url, category, download_count, created_at
+          FROM documents ORDER BY created_at DESC LIMIT 6
+        `
+      }
+    ]);
 
-  const categorySections = (await Promise.all(categories.map(async cat => {
-    const catPosts = await db.prepare(`
-      SELECT p.*, u.display_name as author_name,
-             (SELECT COUNT(*) FROM comments WHERE post_id = p.id AND status = 'approved') as comment_count
-      FROM posts p
-      LEFT JOIN users u ON p.author_id = u.id
-      WHERE p.status = 'published' AND p.category_id = ?
-      ORDER BY p.is_pinned DESC, p.published_at DESC LIMIT 5
-    `).all(cat.id);
-    return { category: cat, posts: catPosts };
-  }))).filter(sec => sec.posts.length > 0);
+    const byCat = new Map();
+    for (const row of rankedCatPosts) {
+      if (!byCat.has(row.category_id)) byCat.set(row.category_id, []);
+      byCat.get(row.category_id).push(row);
+    }
 
-  const uncategorizedPosts = await db.prepare(`
-    SELECT p.*, u.display_name as author_name,
-           (SELECT COUNT(*) FROM comments WHERE post_id = p.id AND status = 'approved') as comment_count
-    FROM posts p
-    LEFT JOIN users u ON p.author_id = u.id
-    WHERE p.status = 'published' AND p.category_id IS NULL
-    ORDER BY p.published_at DESC LIMIT 5
-  `).all();
+    return {
+      pinnedPosts,
+      byCat,
+      uncategorizedPosts,
+      latestDocuments
+    };
+  });
 
-  const latestDocuments = await db.prepare(`
-    SELECT * FROM documents ORDER BY created_at DESC LIMIT 6
-  `).all();
+  const categorySections = categories
+    .map(cat => ({ category: cat, posts: homeData.byCat.get(cat.id) || [] }))
+    .filter(sec => sec.posts.length > 0);
 
   res.render('blog/home', {
     title: settings.blog_name || 'BS. Ngô Văn Phúc Lâm',
     isHomePage: true,
-    pinnedPosts,
+    pinnedPosts: homeData.pinnedPosts,
     categorySections,
-    uncategorizedPosts,
-    latestDocuments
+    uncategorizedPosts: homeData.uncategorizedPosts,
+    latestDocuments: homeData.latestDocuments
   });
 }));
 
@@ -657,11 +705,11 @@ router.get('/category/guideline-moi', asyncHandler(async (req, res) => {
   let posts = [];
   if (category.id) {
     posts = await db.prepare(`
-      SELECT p.*, c.name as category_name, c.slug as category_slug, c.color as category_color,
+      SELECT ${POST_LIST_COLS}, c.name as category_name, c.slug as category_slug, c.color as category_color,
              u.display_name as author_name,
              (SELECT COUNT(*) FROM comments WHERE post_id = p.id AND status = 'approved') as comment_count
-      FROM posts p
-      LEFT JOIN categories c ON p.category_id = c.id
+      FROM posts p 
+      LEFT JOIN categories c ON p.category_id = c.id 
       LEFT JOIN users u ON p.author_id = u.id
       WHERE p.status = 'published' AND p.category_id = ?
       ORDER BY p.is_pinned DESC, p.published_at DESC
@@ -694,7 +742,28 @@ router.get('/category/:slug', asyncHandler(async (req, res) => {
   const page = Math.max(1, parseInt(req.query.page) || 1);
   const offset = (page - 1) * perPage;
 
-  const totalPosts = (await db.prepare("SELECT COUNT(*) as count FROM posts WHERE status = 'published' AND category_id = ?").get(category.id)).count;
+  const [countRows, posts] = await db.batch([
+    {
+      sql: "SELECT COUNT(*) as count FROM posts WHERE status = 'published' AND category_id = ?",
+      args: [category.id]
+    },
+    {
+      sql: `
+        SELECT ${POST_LIST_COLS}, c.name as category_name, c.slug as category_slug, c.color as category_color,
+               u.display_name as author_name,
+               (SELECT COUNT(*) FROM comments WHERE post_id = p.id AND status = 'approved') as comment_count
+        FROM posts p 
+        LEFT JOIN categories c ON p.category_id = c.id 
+        LEFT JOIN users u ON p.author_id = u.id
+        WHERE p.status = 'published' AND p.category_id = ?
+        ORDER BY p.is_pinned DESC, p.published_at DESC
+        LIMIT ? OFFSET ?
+      `,
+      args: [category.id, perPage, offset]
+    }
+  ]);
+
+  const totalPosts = countRows[0] ? countRows[0].count : 0;
   const totalPages = Math.ceil(totalPosts / perPage);
 
   if (page > 1 && (totalPages === 0 || page > totalPages)) {
@@ -705,18 +774,6 @@ router.get('/category/:slug', asyncHandler(async (req, res) => {
       canonicalUrl: ''
     });
   }
-
-  const posts = await db.prepare(`
-    SELECT p.*, c.name as category_name, c.slug as category_slug, c.color as category_color,
-           u.display_name as author_name,
-           (SELECT COUNT(*) FROM comments WHERE post_id = p.id AND status = 'approved') as comment_count
-    FROM posts p 
-    LEFT JOIN categories c ON p.category_id = c.id 
-    LEFT JOIN users u ON p.author_id = u.id
-    WHERE p.status = 'published' AND p.category_id = ?
-    ORDER BY p.is_pinned DESC, p.published_at DESC
-    LIMIT ? OFFSET ?
-  `).all(category.id, perPage, offset);
 
   const canonicalUrl = page > 1
     ? `${res.locals.baseUrl}/category/${category.slug}?page=${page}`
@@ -762,30 +819,44 @@ router.get('/post/:slug', asyncHandler(async (req, res) => {
     return res.status(404).render('error', { title: 'Không tìm thấy', message: 'Bài viết không tồn tại.' });
   }
 
-  await db.prepare('UPDATE posts SET view_count = view_count + 1 WHERE id = ?').run(post.id);
+  // Fire-and-forget view count increment so rendering is never blocked by a DB write
+  db.prepare('UPDATE posts SET view_count = view_count + 1 WHERE id = ?').run(post.id).catch(() => {});
   post.view_count = (post.view_count || 0) + 1;
 
-  const comments = await db.prepare(`
-    SELECT * FROM comments WHERE post_id = ? AND status = 'approved' ORDER BY created_at DESC
-  `).all(post.id);
-
-  let relatedPosts = [];
+  const batchQueries = [
+    {
+      sql: "SELECT * FROM comments WHERE post_id = ? AND status = 'approved' ORDER BY created_at DESC",
+      args: [post.id]
+    },
+    {
+      sql: `
+        SELECT p.id, p.title, p.slug, p.excerpt, p.cover_image, p.published_at, p.view_count,
+               c.name as category_name, c.color as category_color
+        FROM posts p LEFT JOIN categories c ON p.category_id = c.id
+        WHERE p.status = 'published' AND p.id != ?
+        ORDER BY p.published_at DESC LIMIT 6
+      `,
+      args: [post.id]
+    }
+  ];
   if (post.category_id) {
-    relatedPosts = await db.prepare(`
-      SELECT p.*, c.name as category_name, c.color as category_color
-      FROM posts p LEFT JOIN categories c ON p.category_id = c.id
-      WHERE p.status = 'published' AND p.id != ? AND p.category_id = ?
-      ORDER BY p.published_at DESC LIMIT 6
-    `).all(post.id, post.category_id);
+    batchQueries.push({
+      sql: `
+        SELECT p.id, p.title, p.slug, p.excerpt, p.cover_image, p.published_at, p.view_count,
+               c.name as category_name, c.color as category_color
+        FROM posts p LEFT JOIN categories c ON p.category_id = c.id
+        WHERE p.status = 'published' AND p.id != ? AND p.category_id = ?
+        ORDER BY p.published_at DESC LIMIT 6
+      `,
+      args: [post.id, post.category_id]
+    });
   }
-  if (relatedPosts.length === 0) {
-    relatedPosts = await db.prepare(`
-      SELECT p.*, c.name as category_name, c.color as category_color
-      FROM posts p LEFT JOIN categories c ON p.category_id = c.id
-      WHERE p.status = 'published' AND p.id != ?
-      ORDER BY p.published_at DESC LIMIT 6
-    `).all(post.id);
-  }
+
+  const batchResults = await db.batch(batchQueries);
+  const comments = batchResults[0];
+  const fallbackRelated = batchResults[1];
+  const categoryRelated = batchResults[2] || [];
+  const relatedPosts = categoryRelated.length > 0 ? categoryRelated : fallbackRelated;
 
   const { html: rawHtml, toc } = renderArticleMarkdown(post.content, { withToc: true });
 
@@ -1018,7 +1089,7 @@ router.get('/search', asyncHandler(async (req, res) => {
   let posts = [];
   if (q.trim()) {
     posts = await db.prepare(`
-      SELECT p.*, c.name as category_name, c.slug as category_slug, c.color as category_color,
+      SELECT ${POST_LIST_COLS}, c.name as category_name, c.slug as category_slug, c.color as category_color,
              u.display_name as author_name,
              (SELECT COUNT(*) FROM comments WHERE post_id = p.id AND status = 'approved') as comment_count
       FROM posts p 

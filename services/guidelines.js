@@ -2,8 +2,20 @@ const fs = require('fs');
 const path = require('path');
 
 const DATA_FILE = path.join(__dirname, '..', 'data', 'guidelines.json');
+const guidelinesCache = new Map();
 
 function loadGuidelines(file = DATA_FILE) {
+  let mtimeMs = -1;
+  try {
+    mtimeMs = fs.statSync(file).mtimeMs;
+    const cached = guidelinesCache.get(file);
+    if (cached && cached.mtimeMs === mtimeMs) {
+      return cached.data;
+    }
+  } catch (e) {
+    guidelinesCache.delete(file);
+  }
+
   let raw;
   try {
     raw = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -27,7 +39,7 @@ function loadGuidelines(file = DATA_FILE) {
     }
   }
 
-  return {
+  const data = {
     updatedAt: raw.updatedAt || '',
     specialties: specialties.map(sp => ({
       ...sp,
@@ -41,6 +53,11 @@ function loadGuidelines(file = DATA_FILE) {
       bySpecialty
     }
   };
+
+  if (mtimeMs >= 0) {
+    guidelinesCache.set(file, { mtimeMs, data });
+  }
+  return data;
 }
 
 function findGuidelineBySlug(slug, file = DATA_FILE) {

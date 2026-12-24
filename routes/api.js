@@ -6,6 +6,7 @@ const { getDb } = require('../db/database');
 const db = getDb();
 const { publicSubmissionLimiter, createRateLimiter } = require('../middleware/security');
 const { normalizeViTtsText, synthesizeViTts } = require('../services/viTts');
+const siteCache = require('../services/siteCache');
 const router = express.Router();
 
 const ttsLimiter = createRateLimiter({
@@ -77,7 +78,9 @@ async function getFlag(key, defaultVal = '1') {
 
 // Submit comment (public, requires moderation unless logged-in doctor)
 router.post('/comments', publicSubmissionLimiter, asyncHandler(async (req, res) => {
-  const allowComments = await getFlag('allow_comments', '1');
+  const allowComments = (res.locals.settings && res.locals.settings.allow_comments !== undefined)
+    ? res.locals.settings.allow_comments
+    : await getFlag('allow_comments', '1');
   if (allowComments === '0') {
     return res.status(403).json({ error: 'Chức năng bình luận hiện đang được bác sĩ tạm tắt.' });
   }
@@ -110,6 +113,9 @@ router.post('/comments', publicSubmissionLimiter, asyncHandler(async (req, res) 
     INSERT INTO comments (post_id, author_name, author_email, content, status, is_author)
     VALUES (?, ?, ?, ?, ?, ?)
   `).run(post_id, cleanName, cleanEmail, cleanContent, status, isAuthor);
+  if (isLoggedInAuthor) {
+    siteCache.invalidateContent();
+  }
 
   if (isJsonRequest(req)) {
     return res.json({
@@ -125,7 +131,9 @@ router.post('/comments', publicSubmissionLimiter, asyncHandler(async (req, res) 
 
 // Submit patient question / inquiry (public, goes to doctor's admin inbox)
 router.post('/questions', publicSubmissionLimiter, asyncHandler(async (req, res) => {
-  const allowQuestions = await getFlag('allow_questions', '1');
+  const allowQuestions = (res.locals.settings && res.locals.settings.allow_questions !== undefined)
+    ? res.locals.settings.allow_questions
+    : await getFlag('allow_questions', '1');
   if (allowQuestions === '0') {
     if (isJsonRequest(req)) {
       return res.status(403).json({ error: 'Hộp thư gửi câu hỏi hiện đang được bác sĩ tạm tắt.' });

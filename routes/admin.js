@@ -15,6 +15,7 @@ const {
   isSafeResourceUrl
 } = require('../middleware/security');
 const { renderArticleMarkdown } = require('../services/markdownRenderer');
+const siteCache = require('../services/siteCache');
 const {
   extractDriveInfo,
   toDriveImageUrl,
@@ -186,6 +187,7 @@ router.post('/settings/quick-control', asyncHandler(async (req, res) => {
   if (req.body.maintenance_message !== undefined) {
     await upsert('maintenance_message', String(req.body.maintenance_message).trim() || 'Cổng thông tin hiện đang tạm ngưng phục vụ. Vui lòng quay lại sau.');
   }
+  siteCache.invalidateSettings();
 
   const returnTo = req.body.return_to === 'settings' ? '/admin/settings?success=control_saved' : '/admin?saved=control';
   res.redirect(returnTo);
@@ -273,6 +275,7 @@ router.post('/posts', uploadImage.single('cover_image'), asyncHandler(async (req
     INSERT INTO posts (title, slug, content, excerpt, key_takeaways, medical_references, cover_image, category_id, status, published_at, reviewed_at, author_id)
     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
   `).run(title, slug, content, excerpt || '', key_takeaways || '', medical_references || '', coverImage, category_id || null, postStatus, publishedAt, reviewedAt, req.session.user.id);
+  siteCache.invalidateContent();
 
   res.redirect('/admin/posts');
 }));
@@ -311,6 +314,7 @@ router.post('/posts/:id', uploadImage.single('cover_image'), asyncHandler(async 
     UPDATE posts SET title=?, content=?, excerpt=?, key_takeaways=?, medical_references=?, cover_image=?, category_id=?, status=?, published_at=?, reviewed_at=?, updated_at=CURRENT_TIMESTAMP
     WHERE id=?
   `).run(title, content, excerpt || '', key_takeaways || '', medical_references || '', coverImage, category_id || null, postStatus, publishedAt, reviewedAt, req.params.id);
+  siteCache.invalidateContent();
 
   res.redirect('/admin/posts');
 }));
@@ -321,6 +325,7 @@ router.post('/posts/:id/delete', asyncHandler(async (req, res) => {
     await cleanupOldUploadedFile(req, post.cover_image);
   }
   await db.prepare('DELETE FROM posts WHERE id = ?').run(req.params.id);
+  siteCache.invalidateContent();
   res.redirect('/admin/posts');
 }));
 
@@ -328,6 +333,7 @@ router.post('/posts/:id/pin', asyncHandler(async (req, res) => {
   const post = await db.prepare('SELECT is_pinned FROM posts WHERE id = ?').get(req.params.id);
   if (post) {
     await db.prepare('UPDATE posts SET is_pinned = ? WHERE id = ?').run(post.is_pinned ? 0 : 1, req.params.id);
+    siteCache.invalidateContent();
   }
   res.redirect('/admin/posts');
 }));
@@ -364,16 +370,19 @@ router.get('/comments', asyncHandler(async (req, res) => {
 
 router.post('/comments/:id/approve', asyncHandler(async (req, res) => {
   await db.prepare("UPDATE comments SET status = 'approved' WHERE id = ?").run(req.params.id);
+  siteCache.invalidateContent();
   res.redirect(safeAdminReferer(req, '/admin/comments'));
 }));
 
 router.post('/comments/:id/reject', asyncHandler(async (req, res) => {
   await db.prepare("UPDATE comments SET status = 'rejected' WHERE id = ?").run(req.params.id);
+  siteCache.invalidateContent();
   res.redirect(safeAdminReferer(req, '/admin/comments'));
 }));
 
 router.post('/comments/:id/delete', asyncHandler(async (req, res) => {
   await db.prepare('DELETE FROM comments WHERE id = ?').run(req.params.id);
+  siteCache.invalidateContent();
   res.redirect(safeAdminReferer(req, '/admin/comments'));
 }));
 
@@ -490,6 +499,7 @@ router.post('/documents', uploadDoc.single('file'), asyncHandler(async (req, res
     );
   }
 
+  siteCache.invalidateDocuments();
   res.redirect('/admin/documents');
 }));
 
@@ -504,6 +514,7 @@ router.post('/documents/:id/delete', asyncHandler(async (req, res) => {
       if (info.isDrive) await deleteFileFromDrive(db, info.fileId);
     }
     await db.prepare('DELETE FROM documents WHERE id = ?').run(req.params.id);
+    siteCache.invalidateDocuments();
   }
   res.redirect('/admin/documents');
 }));
@@ -528,11 +539,13 @@ router.post('/categories', asyncHandler(async (req, res) => {
 
   await db.prepare('INSERT INTO categories (name, slug, description, color) VALUES (?, ?, ?, ?)')
     .run(name, slug, description || '', color || '#2563eb');
+  siteCache.invalidateContent();
   res.redirect('/admin/categories');
 }));
 
 router.post('/categories/:id/delete', asyncHandler(async (req, res) => {
   await db.prepare('DELETE FROM categories WHERE id = ?').run(req.params.id);
+  siteCache.invalidateContent();
   res.redirect('/admin/categories');
 }));
 
@@ -667,6 +680,7 @@ router.post('/settings', asyncHandler(async (req, res) => {
   if (google_site_verification !== undefined) await upsert('google_site_verification', extractGscToken(google_site_verification));
   if (facebook_page_url !== undefined) await upsert('facebook_page_url', sanitizeHttpUrl(facebook_page_url));
   if (zalo_url !== undefined) await upsert('zalo_url', sanitizeHttpUrl(zalo_url));
+  siteCache.invalidateSettings();
   res.redirect('/admin/settings?success=settings_saved');
 }));
 
@@ -679,6 +693,7 @@ router.post('/settings/gdrive', asyncHandler(async (req, res) => {
   if (req.body.gdrive_refresh_token !== undefined && String(req.body.gdrive_refresh_token).trim() !== '') {
     await upsert('gdrive_refresh_token', String(req.body.gdrive_refresh_token).trim());
   }
+  siteCache.invalidateSettings();
   res.redirect('/admin/settings?success=gdrive_saved');
 }));
 
@@ -713,12 +728,14 @@ router.get('/gdrive/callback', asyncHandler(async (req, res) => {
   if (tokens.refresh_token) {
     await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)')
       .run('gdrive_refresh_token', tokens.refresh_token);
+    siteCache.invalidateSettings();
   }
   res.redirect('/admin/settings?success=gdrive_connected');
 }));
 
 router.post('/gdrive/disconnect', asyncHandler(async (req, res) => {
   await db.prepare("DELETE FROM settings WHERE key = 'gdrive_refresh_token'").run();
+  siteCache.invalidateSettings();
   res.redirect('/admin/settings?success=gdrive_disconnected');
 }));
 
@@ -773,6 +790,7 @@ router.post('/settings/profile', uploadImage.single('avatar'), asyncHandler(asyn
   }
 
   req.session.user.display_name = display_name;
+  siteCache.invalidateContent();
   res.redirect('/admin/settings?success=profile_saved');
 }));
 

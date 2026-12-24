@@ -63,11 +63,16 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css?v=20261211b">
+  <% if (onHome) { %>
+    <link rel="stylesheet" href="/css/seasonal.css?v=20261224">
+    <script src="/js/seasonal-home.js?v=20261224" defer></script>
+  <% } %>
   <script type="application/ld+json"><%- JSON.stringify(physicianSchema).replace(/<\//g, '<\\/') %></script>
   <% if (websiteSchema) { %><script type="application/ld+json"><%- JSON.stringify(websiteSchema).replace(/<\//g, '<\\/') %></script><% } %>
-  <script src="/js/snow-effect.js" defer></script>
+  <script src="/js/snow-effect.js?v=20261224" defer></script>
 </head>
 <body>
   <% if (typeof maintenanceBanner !== 'undefined' && maintenanceBanner) { %>
