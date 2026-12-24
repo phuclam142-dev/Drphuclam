@@ -161,26 +161,24 @@
   }
 </style>
 
-<div class="wrapper-page">
+<div class="wrapper-page" data-catalog-root>
   <div class="tuhoc-hero">
     <h1>Trung tâm Tự học Da liễu Chuyên sâu</h1>
-    <p>Bộ <%= books.length %> ứng dụng tự học tương tác chuẩn Y khoa gồm <strong>Bộ 3 Đại giáo trình Bệnh học Da liễu nền tảng (Bolognia · Rook · Fitzpatrick)</strong> và <strong>4 Giáo trình Chuyên đề &amp; Ca lâm sàng</strong>. Tiến độ học, lịch ôn lặp lại ngắt quãng và sổ tay được tự động lưu trên trình duyệt của bạn.</p>
+    <p>Bộ <%= books.length %> ứng dụng tự học tương tác chuẩn Y khoa gồm <strong>Bộ 3 Đại giáo trình nền tảng (Bolognia · Rook · Fitzpatrick)</strong>, <strong>nhóm Luyện ca &amp; Giả lập</strong> và <strong>Chuyên đề sâu</strong>. Tiến độ học và sổ tay tự động lưu trên trình duyệt của bạn.</p>
     <p style="margin:0 0 14px;padding:8px 12px;background:rgba(255,255,255,.14);border-left:3px solid #fbbf24;border-radius:4px;font-size:.88rem;font-style:italic;">Đây là bản rút gọn để dễ học, để tìm bản chính gốc dịch tiếng Việt vui lòng liên hệ với BS Lâm.</p>
     <div class="tuhoc-pills">
-      <span class="tuhoc-pill"><%= books.length %> Giáo trình &amp; Chuyên khảo Kinh điển</span>
-      <span class="tuhoc-pill">Bộ 3 Đại giáo trình: Bolognia · Rook · Fitzpatrick (537 chương)</span>
-      <span class="tuhoc-pill">4 Chuyên đề sâu &amp; 100 Ca lâm sàng</span>
-      <span class="tuhoc-pill">6.842 MCQ</span>
-      <span class="tuhoc-pill">6.641 Điểm cốt yếu &amp; 961 Flashcards</span>
-      <span class="tuhoc-pill">1.299 Câu nhìn hình &amp; Spot Test OSCE</span>
-      <span class="tuhoc-pill">Lặp lại ngắt quãng (Spaced Repetition)</span>
+      <span class="tuhoc-pill"><%= books.length %> Giáo trình &amp; Chuyên khảo</span>
+      <span class="tuhoc-pill">3 Đại giáo trình (537 chương)</span>
+      <span class="tuhoc-pill">Luyện ca &amp; Giả lập lâm sàng</span>
+      <span class="tuhoc-pill">Lặp lại ngắt quãng (SRS)</span>
     </div>
   </div>
 
-  <div style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px"><input id="studySearch" type="search" placeholder="Tìm sách, chuyên đề, bệnh, từ khóa..." style="flex:1;min-width:240px;padding:11px 13px;border:1px solid #cbd5e1;border-radius:7px"><select id="studyFilter" style="padding:11px;border:1px solid #cbd5e1;border-radius:7px"><option value="">Tất cả nhóm</option><option value="core">Đại giáo trình</option><option value="specialized">Chuyên đề/ca lâm sàng</option></select></div><p id="studyEmpty" hidden>Không tìm thấy nội dung phù hợp.</p>
   <%
-    const coreBooks = books.filter(b => b.group === 'core');
-    const specializedBooks = books.filter(b => b.group !== 'core');
+    const LEVEL_LABELS = { 'co-ban': 'Cơ bản', 'sau-dai-hoc': 'Sau đại học', 'chuyen-sau': 'Chuyên sâu' };
+    const coreBooks = books.filter(b => b.needGroup === 'nen-tang' || b.group === 'core');
+    const caseBooks = books.filter(b => b.needGroup === 'luyen-ca');
+    const specializedBooks = books.filter(b => b.group !== 'core' && b.needGroup !== 'nen-tang' && b.needGroup !== 'luyen-ca');
   %>
 
   <% const simBook = books.find(b => b.slug === 'gia-lap-lam-sang'); %>
@@ -191,59 +189,81 @@
     </a>
   <% } %>
 
-  <% if (coreBooks.length > 0) { %>
-    <div class="tuhoc-section-title">
-      <h2>Bộ 3 Đại Giáo Trình Bệnh Học Da Liễu Nền Tảng (Bolognia · Rook · Fitzpatrick)</h2>
-      <span><%= coreBooks.length %> đại giáo trình · 537 chương · Lặp lại ngắt quãng</span>
+  <div class="catalog-toolbar" aria-label="Tìm kiếm và lọc giáo trình Da liễu">
+    <div class="catalog-search-row">
+      <input type="search" class="catalog-search-input" data-catalog-search placeholder="Tìm nhanh sách, chủ đề, từ khóa Việt/Anh (vd: Bolognia, nấm, móng, STI, pediatric...)" aria-label="Tìm kiếm sách tự học Da liễu">
+      <span class="catalog-count" data-catalog-count><%= books.length %>/<%= books.length %> mục</span>
     </div>
-    <div class="tuhoc-grid">
-      <% coreBooks.forEach(book => { %>
-        <article class="tuhoc-card" data-group="core" data-search="<%= (book.title+' '+book.shortTitle+' '+book.badge+' '+book.subtitle+' '+book.description).toLowerCase() %>" style="border-top: 4px solid <%= book.accent %>;">
-          <span class="tuhoc-badge" style="background: <%= book.accent %>;"><%= book.badge %></span>
-          <h2><%= book.shortTitle %></h2>
-          <div class="tuhoc-subtitle"><%= book.subtitle %></div>
-          <div class="tuhoc-stats"><%= book.stats %></div>
-          <p class="tuhoc-desc"><%= book.description %></p>
-          <ul class="tuhoc-list">
-            <% book.highlights.forEach(h => { %>
-              <li><%= h %></li>
-            <% }) %>
-          </ul>
-          <div class="tuhoc-actions">
-            <a href="/tu-hoc/<%= book.slug %>" class="tuhoc-btn-primary" style="background: <%= book.accent %>;">Vào học ngay →</a>
-            <a href="<%= book.appUrl %>" target="_blank" rel="noopener nofollow" class="tuhoc-btn-secondary">Toàn màn hình ↗</a>
-          </div>
-        </article>
-      <% }) %>
+    <div class="catalog-filter-row" role="group" aria-label="Lọc theo chủ đề">
+      <span class="catalog-filter-label">Nhóm:</span>
+      <button type="button" class="catalog-chip active" data-filter-topic="all" aria-pressed="true">Tất cả</button>
+      <button type="button" class="catalog-chip" data-filter-topic="nen-tang" aria-pressed="false">Học nền tảng</button>
+      <button type="button" class="catalog-chip" data-filter-topic="ca-lam-sang" aria-pressed="false">Luyện ca &amp; Giả lập</button>
+      <button type="button" class="catalog-chip" data-filter-topic="mong-toc" aria-pressed="false">Móng / Tóc</button>
+      <button type="button" class="catalog-chip" data-filter-topic="sti-nhiem-trung" aria-pressed="false">STI &amp; Nhiễm trùng</button>
+      <button type="button" class="catalog-chip" data-filter-topic="sac-to-nhi" aria-pressed="false">Sắc tố &amp; Nhi</button>
     </div>
-  <% } %>
+    <div class="catalog-filter-row" role="group" aria-label="Lọc theo mức độ">
+      <span class="catalog-filter-label">Mức độ:</span>
+      <button type="button" class="catalog-chip active" data-filter-level="all" aria-pressed="true">Tất cả</button>
+      <button type="button" class="catalog-chip" data-filter-level="co-ban" aria-pressed="false">Cơ bản</button>
+      <button type="button" class="catalog-chip" data-filter-level="sau-dai-hoc" aria-pressed="false">Sau đại học</button>
+      <button type="button" class="catalog-chip" data-filter-level="chuyen-sau" aria-pressed="false">Chuyên sâu</button>
+    </div>
+  </div>
 
-  <% if (specializedBooks.length > 0) { %>
-    <div class="tuhoc-section-title">
-      <h2>Giáo Trình Chuyên Đề Sâu &amp; Thực Hành Ca Lâm Sàng</h2>
-      <span><%= specializedBooks.length %> chuyên đề · Slide · Spot Test OSCE · Tự luận Rubric</span>
-    </div>
-    <div class="tuhoc-grid">
-      <% specializedBooks.forEach(book => { %>
-        <article class="tuhoc-card" data-group="specialized" data-search="<%= (book.title+' '+book.shortTitle+' '+book.badge+' '+book.subtitle+' '+book.description).toLowerCase() %>" style="border-top: 4px solid <%= book.accent %>;">
-          <span class="tuhoc-badge" style="background: <%= book.accent %>;"><%= book.badge %></span>
-          <h2><%= book.shortTitle %></h2>
-          <div class="tuhoc-subtitle"><%= book.subtitle %></div>
-          <div class="tuhoc-stats"><%= book.stats %></div>
-          <p class="tuhoc-desc"><%= book.description %></p>
-          <ul class="tuhoc-list">
-            <% book.highlights.forEach(h => { %>
-              <li><%= h %></li>
-            <% }) %>
-          </ul>
-          <div class="tuhoc-actions">
-            <a href="/tu-hoc/<%= book.slug %>" class="tuhoc-btn-primary" style="background: <%= book.accent %>;">Vào học ngay →</a>
-            <a href="<%= book.appUrl %>" target="_blank" rel="noopener nofollow" class="tuhoc-btn-secondary">Toàn màn hình ↗</a>
-          </div>
-        </article>
-      <% }) %>
-    </div>
-  <% } %>
+  <%
+    const sections = [
+      { id: 'sec-nen-tang', title: 'Học nền tảng — Bộ 3 Đại Giáo Trình Da Liễu (Bolognia · Rook · Fitzpatrick)', sub: coreBooks.length + ' đại giáo trình · 537 chương', list: coreBooks },
+      { id: 'sec-luyen-ca', title: 'Luyện ca & Giả lập lâm sàng', sub: caseBooks.length + ' ứng dụng thực hành ca bệnh', list: caseBooks },
+      { id: 'sec-chuyen-de', title: 'Chuyên đề sâu & Tra cứu', sub: specializedBooks.length + ' chuyên đề Móng, Tóc, Nhiễm trùng, Nhi, Sắc tố, STD', list: specializedBooks }
+    ];
+  %>
+
+  <% sections.forEach(sec => { if (!sec.list.length) return; %>
+    <section data-catalog-section data-section-heading="<%= sec.id %>">
+      <div class="tuhoc-section-title" id="<%= sec.id %>">
+        <h2><%= sec.title %></h2>
+        <span><%= sec.sub %></span>
+      </div>
+      <div class="tuhoc-grid">
+        <% sec.list.forEach(book => {
+          const topicList = [book.topic].concat(book.extraTopics || []).filter(Boolean).join(' ');
+          const levelKey = book.level || 'sau-dai-hoc';
+          const levelText = LEVEL_LABELS[levelKey] || 'Sau đại học';
+        %>
+          <article class="tuhoc-card" style="border-top: 4px solid <%= book.accent %>;" data-catalog-item data-topics="<%= topicList %>" data-level="<%= levelKey %>" data-search="<%= (book.keywords || '') + ' ' + book.title + ' ' + book.subtitle %>">
+            <span class="tuhoc-badge" style="background: <%= book.accent %>;"><%= book.badge %></span>
+            <h2><%= book.shortTitle %></h2>
+            <div class="tuhoc-subtitle"><%= book.subtitle %></div>
+            <div class="catalog-meta-tags">
+              <span class="catalog-tag catalog-tag-audience">Bác sĩ / Người học</span>
+              <span class="catalog-tag catalog-tag-level"><%= levelText %></span>
+            </div>
+            <div class="tuhoc-stats"><%= book.stats %></div>
+            <ul class="tuhoc-list">
+              <% book.highlights.slice(0, 3).forEach(h => { %>
+                <li><%= h %></li>
+              <% }) %>
+            </ul>
+            <details class="catalog-more">
+              <summary>Xem mô tả chi tiết</summary>
+              <p><%= book.description %></p>
+            </details>
+            <div class="tuhoc-actions">
+              <a href="/tu-hoc/<%= book.slug %>" class="tuhoc-btn-primary" style="background: <%= book.accent %>;">Vào học ngay →</a>
+              <a href="<%= book.appUrl %>" target="_blank" rel="noopener nofollow" class="tuhoc-btn-secondary">Toàn màn hình ↗</a>
+            </div>
+          </article>
+        <% }) %>
+      </div>
+    </section>
+  <% }) %>
+
+  <div class="catalog-empty-state" data-catalog-empty hidden>
+    <p>Không tìm thấy giáo trình hoặc chuyên đề phù hợp với từ khóa/bộ lọc hiện tại.</p>
+    <button type="button" class="catalog-chip active" data-catalog-reset>Đặt lại bộ lọc</button>
+  </div>
 
   <div class="tuhoc-footer-note">
     <div>💡 <strong>Mẹo sử dụng:</strong> Trên điện thoại hoặc iPad, bạn có thể bấm <em>Toàn màn hình ↗</em> để có không gian đọc sách, xem ảnh lâm sàng và làm bài thi thử rộng rãi nhất.</div>
@@ -254,6 +274,7 @@
   </div>
 </div>
 
+<script src="/js/catalog-filter.js" defer></script>
 <div class="wrapper-page" style="margin-bottom:24px;"><div id="focusMusicDock"></div></div>
-<script>(function(){var q=document.getElementById('studySearch'),f=document.getElementById('studyFilter'),e=document.getElementById('studyEmpty');function run(){var n=0;document.querySelectorAll('.tuhoc-card').forEach(function(c){var ok=(!q.value||c.dataset.search.includes(q.value.toLowerCase()))&&(!f.value||c.dataset.group===f.value);c.style.display=ok?'':'none';if(ok)n++});e.hidden=n>0}q.addEventListener('input',run);f.addEventListener('change',run)})();</script><script src="/js/focus-music-player.js" defer></script>
+<script src="/js/focus-music-player.js" defer></script>
 <%- include('../partials/footer') %>

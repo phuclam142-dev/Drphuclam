@@ -52,9 +52,21 @@
           <strong>Chính sách biên tập &amp; minh bạch thông tin:</strong> Toàn bộ bài viết chuyên môn trên trang đều do <%= author ? author.display_name : 'BS. Ngô Văn Phúc Lâm' %> trực tiếp biên soạn, rà soát định kỳ và dẫn nguồn từ các hướng dẫn thực hành y khoa uy tín (AHA, ESC, AAD, BAD, NHS, Bộ Y tế).
         </div>
 
+        <div class="care-card care-card-advice" style="margin-top: 14px;">
+          <strong>Liên hệ trao đổi &amp; hợp tác chuyên môn:</strong>
+          <div style="margin-top: 6px; display: flex; align-items: center; flex-wrap: wrap; gap: 10px;">
+            <a href="mailto:phuclam142@gmail.com?subject=Li%C3%AAn%20h%E1%BB%87%20BS.%20Ng%C3%B4%20V%C4%83n%20Ph%C3%BAc%20L%C3%A2m" class="btn btn-sm btn-primary">✉ Email: phuclam142@gmail.com</a>
+            <% if (typeof settings !== 'undefined' && settings.facebook_page_url) { %>
+              <a href="<%= settings.facebook_page_url %>" target="_blank" rel="noopener" class="btn btn-sm btn-outline">Facebook Fanpage</a>
+            <% } %>
+          </div>
+          <p style="margin: 8px 0 0; font-size: 12.5px; color: #991b1b;">
+            <strong>Lưu ý cấp cứu:</strong> Không dùng email cho tình huống cấp cứu. Khi có dấu hiệu nguy hiểm (đau ngực, khó thở, yếu liệt đột ngột, sốc phản vệ...), vui lòng gọi <strong>115</strong> hoặc đến cơ sở y tế gần nhất ngay lập tức.
+          </p>
+        </div>
+
         <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px;">
           <a href="/hoi-dap" class="btn btn-primary">Gửi câu hỏi cho bác sĩ »</a>
-          <a href="mailto:phuclam142@gmail.com?subject=Liên%20hệ%20BS.%20Ngô%20Văn%20Phúc%20Lâm" class="btn btn-outline">Liên hệ qua email</a>
           <a href="/documents" class="btn btn-outline">Xem Kho Tài liệu (<%= totalDocs %>)</a>
         </div>
       </div>
