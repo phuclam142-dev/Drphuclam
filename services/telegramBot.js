@@ -19,6 +19,7 @@ function getPaymentHelpers() {
 const MAX_TG_PDF_BYTES = 20 * 1024 * 1024; // Bot API getFile limit
 const MAX_TG_UPLOAD_BYTES = 48 * 1024 * 1024; // Bot API sendDocument limit
 const aiDailyUsage = new Map();
+const alertedStuckOrders = new Set();
 
 function escapeTgHtml(text) {
   return String(text ?? '')
@@ -741,19 +742,37 @@ async function handleUpdate(db, update, opts = {}) {
     await upsertUser(db, cq.from, chatId);
     const data = String(cq.data || '');
 
-    // Admin 1-tap payment confirmation buttons
-    if (data.startsWith('adm_paid_book:') || data.startsWith('adm_paid_app:')) {
+    // Admin 1-tap payment confirmation & retry buttons
+    if (data.startsWith('adm_paid_book:') || data.startsWith('adm_paid_app:') || data.startsWith('adm_retry_book:')) {
       if (!cfg.adminChatId || String(chatId) !== String(cfg.adminChatId)) {
-        await answerCallbackQuery(cfg, cq.id, '⛔ Chỉ Admin mới có quyền duyệt đơn.', sendOpts);
+        await answerCallbackQuery(cfg, cq.id, '⛔ Chỉ Admin mới có quyền thực hiện thao tác này.', sendOpts);
         return;
       }
-      await answerCallbackQuery(cfg, cq.id, 'Đang xác nhận đơn...', sendOpts);
+      await answerCallbackQuery(cfg, cq.id, 'Đang xử lý...', sendOpts);
       const pay = getPaymentHelpers();
       if (data.startsWith('adm_paid_book:')) {
         const code = data.slice('adm_paid_book:'.length).trim().toUpperCase();
         const updated = await pay.markBookOrderPaid(db, code, 'TELEGRAM_ADMIN', baseUrl);
         if (!updated) return sendMessage(cfg, chatId, `Không tìm thấy đơn dịch sách <code>${escapeTgHtml(code)}</code>.`, sendOpts);
         return sendMessage(cfg, chatId, `✅ Đã xác nhận thu tiền đơn dịch sách <code>${escapeTgHtml(code)}</code> — đã đưa vào hàng đợi máy tính bàn!`, sendOpts);
+      }
+      if (data.startsWith('adm_retry_book:')) {
+        const code = data.slice('adm_retry_book:'.length).trim().toUpperCase();
+        const existing = await db.prepare('SELECT id FROM book_translation_orders WHERE order_code = ?').get(code);
+        if (!existing) return sendMessage(cfg, chatId, `Không tìm thấy đơn dịch sách <code>${escapeTgHtml(code)}</code>.`, sendOpts);
+        await db.prepare(`
+          UPDATE book_translation_orders
+          SET status = 'paid_queued',
+              progress_pct = 0,
+              progress_stage = 'Admin đặt chạy lại từ Telegram',
+              error_message = '',
+              updated_at = CURRENT_TIMESTAMP
+          WHERE id = ?
+        `).run(existing.id);
+        alertedStuckOrders.delete(`${code}:paid_queued`);
+        alertedStuckOrders.delete(`${code}:downloading`);
+        alertedStuckOrders.delete(`${code}:translating`);
+        return sendMessage(cfg, chatId, `↻ Đã đưa đơn dịch sách <code>${escapeTgHtml(code)}</code> về hàng đợi cho máy tính bàn chạy lại!`, sendOpts);
       }
       const code = data.slice('adm_paid_app:'.length).trim().toUpperCase();
       const updated = await pay.markAppOrderPaid(db, code, 'TELEGRAM_ADMIN', baseUrl);
@@ -961,21 +980,186 @@ async function notifyAdminNewAppOrder(db, order, baseUrl, sourceLabel = 'Website
   } catch { /* never break order flow */ }
 }
 
+async function notifyAdminPaymentIssue(db, payload, baseUrl) {
+  try {
+    const cfg = await getTelegramConfig(db);
+    if (!cfg.botToken || !cfg.adminChatId) return;
+    const pay = getPaymentHelpers();
+    const root = normalizeBaseUrl(baseUrl, cfg);
+    const reason = String((payload && payload.reason) || 'unknown');
+    const amount = Number((payload && payload.amount) || 0);
+    const expected = Number((payload && payload.expectedAmount) || 0);
+    const code = String((payload && payload.orderCode) || '').toUpperCase();
+    const content = String((payload && payload.content) || '').slice(0, 200);
+    const ref = String((payload && payload.referenceCode) || '').slice(0, 80);
+
+    const reasonText = {
+      no_order_code: 'Khách chuyển tiền nhưng KHÔNG ghi mã đơn (DSxxxxxx / APxxxxxx)',
+      order_not_found: 'Mã đơn trong nội dung chuyển khoản KHÔNG tồn tại',
+      amount_too_low: `Khách chuyển THIẾU TIỀN (cần ${pay.formatVnd(expected)}, nhận ${pay.formatVnd(amount)})`
+    }[reason] || `Chưa tự động xử lý được giao dịch (${escapeTgHtml(reason)})`;
+
+    const lines = [
+      `⚠️ <b>CẢNH BÁO: Có khách chuyển tiền nhưng đơn CHƯA tự chạy!</b>`,
+      `• Nguyên nhân: ${escapeTgHtml(reasonText)}`,
+      code ? `• Mã đơn: <code>${escapeTgHtml(code)}</code>` : '',
+      `• Số tiền nhận: <b>${pay.formatVnd(amount)}</b>`,
+      content ? `• Nội dung CK: <code>${escapeTgHtml(content)}</code>` : '',
+      ref ? `• Mã tham chiếu NH: <code>${escapeTgHtml(ref)}</code>` : ''
+    ].filter(Boolean);
+
+    const row = [{ text: '📋 Mở /admin/orders', url: `${root}/admin/orders` }];
+    if (reason === 'amount_too_low' && code.startsWith('DS')) {
+      row.unshift({ text: '✅ Vẫn duyệt đơn sách', callback_data: `adm_paid_book:${code}` });
+    } else if (reason === 'amount_too_low' && code.startsWith('AP')) {
+      row.unshift({ text: '✅ Vẫn duyệt mở app', callback_data: `adm_paid_app:${code}` });
+    }
+
+    await sendMessage(cfg, cfg.adminChatId, lines.join('\n'), {
+      reply_markup: { inline_keyboard: [row] }
+    });
+  } catch { /* never break webhook */ }
+}
+
+async function notifyBookOrderFailed(db, order, errorMessage, baseUrl) {
+  try {
+    if (!order) return;
+    const cfg = await getTelegramConfig(db);
+    if (!cfg.botToken) return;
+    const root = normalizeBaseUrl(baseUrl, cfg);
+    const errText = String(errorMessage || 'Lỗi xử lý trên máy tính bàn').slice(0, 400);
+
+    if (cfg.adminChatId) {
+      await sendMessage(cfg, cfg.adminChatId,
+        [
+          `🚨 <b>CẢNH BÁO: Đơn dịch sách đã thu tiền gặp LỖI khi thực hiện!</b>`,
+          `• Mã đơn: <code>${escapeTgHtml(order.order_code)}</code>`,
+          `• File: ${escapeTgHtml(order.original_filename || '')}`,
+          `• Lỗi: ${escapeTgHtml(errText)}`
+        ].join('\n'),
+        {
+          reply_markup: {
+            inline_keyboard: [
+              [
+                { text: '↻ Cho máy bàn chạy lại', callback_data: `adm_retry_book:${order.order_code}` },
+                { text: '📋 Quản lý đơn', url: `${root}/admin/orders` }
+              ]
+            ]
+          }
+        }
+      );
+    }
+
+    if (order.telegram_chat_id) {
+      await sendMessage(cfg, order.telegram_chat_id,
+        `⚠️ Đơn dịch sách <code>${escapeTgHtml(order.order_code)}</code> đang tạm gặp sự cố kỹ thuật. Bác sĩ đã nhận được cảnh báo và sẽ xử lý lại giúp bạn sớm nhất!`
+      );
+    }
+  } catch { /* never break worker route */ }
+}
+
+async function notifyAdminWorkerOfflineForPaidOrder(db, order, baseUrl, cfgOverride) {
+  try {
+    if (!order) return;
+    const cfg = cfgOverride || await getTelegramConfig(db);
+    if (!cfg.botToken || !cfg.adminChatId) return;
+    const pay = getPaymentHelpers();
+    const root = normalizeBaseUrl(baseUrl, cfg);
+    await sendMessage(cfg, cfg.adminChatId,
+      [
+        `⚠️ <b>CẢNH BÁO: Khách ĐÃ CHUYỂN TIỀN nhưng máy tính bàn đang OFFLINE!</b>`,
+        `• Mã đơn: <code>${escapeTgHtml(order.order_code)}</code>`,
+        `• File: ${escapeTgHtml(order.original_filename || '')} (${order.page_count || 0} tr.)`,
+        `• Số tiền: <b>${pay.formatVnd(order.amount_vnd)}</b>`,
+        `👉 Hãy bật máy tính bàn & chạy <code>start-book-worker.bat</code> để đơn tự động được dịch ngay.`
+      ].join('\n'),
+      { reply_markup: { inline_keyboard: [[{ text: '📋 Mở /admin/orders', url: `${root}/admin/orders` }]] } }
+    );
+  } catch { /* ignore */ }
+}
+
+async function notifyAdminStuckBookOrder(db, order, minutesStuck, baseUrl) {
+  try {
+    if (!order) return;
+    const cfg = await getTelegramConfig(db);
+    if (!cfg.botToken || !cfg.adminChatId) return;
+    const root = normalizeBaseUrl(baseUrl, cfg);
+    await sendMessage(cfg, cfg.adminChatId,
+      [
+        `⏰ <b>CẢNH BÁO: Đơn đã thanh toán bị TREO ~${Math.round(minutesStuck)} phút!</b>`,
+        `• Mã đơn: <code>${escapeTgHtml(order.order_code)}</code>`,
+        `• File: ${escapeTgHtml(order.original_filename || '')}`,
+        `• Trạng thái hiện tại: <b>${escapeTgHtml(order.status)}</b> (${order.progress_pct || 0}%)`,
+        order.progress_stage ? `• Bước: ${escapeTgHtml(order.progress_stage)}` : ''
+      ].filter(Boolean).join('\n'),
+      {
+        reply_markup: {
+          inline_keyboard: [
+            [
+              { text: '↻ Cho máy bàn chạy lại', callback_data: `adm_retry_book:${order.order_code}` },
+              { text: '📋 Quản lý đơn', url: `${root}/admin/orders` }
+            ]
+          ]
+        }
+      }
+    );
+  } catch { /* ignore */ }
+}
+
+async function checkStuckPaidOrders(db, baseUrl = '') {
+  try {
+    const cfg = await getTelegramConfig(db);
+    if (!cfg.botToken || !cfg.adminChatId) return 0;
+    const rows = await db.prepare(`
+      SELECT * FROM book_translation_orders
+      WHERE status IN ('paid_queued', 'downloading', 'translating')
+      ORDER BY id ASC LIMIT 50
+    `).all();
+    const now = Date.now();
+    let alerted = 0;
+    for (const o of rows || []) {
+      const refTimeStr = o.status === 'paid_queued' ? (o.paid_at || o.updated_at || o.created_at) : (o.updated_at || o.started_at || o.created_at);
+      if (!refTimeStr) continue;
+      const iso = String(refTimeStr).includes('T') ? String(refTimeStr) : String(refTimeStr).replace(' ', 'T') + 'Z';
+      const ts = Date.parse(iso);
+      if (!Number.isFinite(ts)) continue;
+      const minutes = (now - ts) / 60000;
+      const threshold = o.status === 'paid_queued' ? 15 : 45;
+      if (minutes >= threshold) {
+        const key = `${o.order_code}:${o.status}`;
+        if (!alertedStuckOrders.has(key)) {
+          alertedStuckOrders.add(key);
+          await notifyAdminStuckBookOrder(db, o, minutes, baseUrl);
+          alerted += 1;
+        }
+      }
+    }
+    return alerted;
+  } catch {
+    return 0;
+  }
+}
+
 async function notifyBookOrderPaid(db, order, baseUrl) {
   try {
     if (!order) return;
     const cfg = await getTelegramConfig(db);
     if (!cfg.botToken) return;
     const pay = getPaymentHelpers();
+    const workerOnline = await getWorkerOnlineState(db);
     if (order.telegram_chat_id) {
       await sendMessage(cfg, order.telegram_chat_id,
-        `✅ <b>Đã nhận thanh toán đơn ${escapeTgHtml(order.order_code)}</b> (${pay.formatVnd(order.amount_vnd)})!\nMáy tính bàn đang nhận sách và tiến hành dịch — bot sẽ gửi file PDF tiếng Việt lại ngay khi hoàn tất.`
+        `✅ <b>Đã nhận thanh toán đơn ${escapeTgHtml(order.order_code)}</b> (${pay.formatVnd(order.amount_vnd)})!\n${workerOnline ? 'Máy tính bàn đang nhận sách và tiến hành dịch — bot sẽ gửi file PDF tiếng Việt lại ngay khi hoàn tất.' : 'Đơn đã được xếp vào hàng đợi an toàn và sẽ tự chạy ngay khi máy tính bàn trực tuyến.'}`
       );
     }
     if (cfg.adminChatId) {
-      await sendMessage(cfg, cfg.adminChatId,
-        `💰 <b>Đơn dịch sách mới đã thanh toán</b>\n• Mã: <code>${escapeTgHtml(order.order_code)}</code>\n• File: ${escapeTgHtml(order.original_filename)} (${order.page_count} tr.)\n• Tiền: <b>${pay.formatVnd(order.amount_vnd)}</b>`
-      );
+      if (!workerOnline) {
+        await notifyAdminWorkerOfflineForPaidOrder(db, order, baseUrl, cfg);
+      } else {
+        await sendMessage(cfg, cfg.adminChatId,
+          `💰 <b>Đơn dịch sách mới đã thanh toán</b>\n• Mã: <code>${escapeTgHtml(order.order_code)}</code>\n• File: ${escapeTgHtml(order.original_filename)} (${order.page_count} tr.)\n• Tiền: <b>${pay.formatVnd(order.amount_vnd)}</b>\n• Máy dịch bàn: 🟢 Đang trực tuyến`
+        );
+      }
     }
   } catch { /* never break payment flow */ }
 }
@@ -1056,6 +1240,11 @@ module.exports = {
   handleUpdate,
   notifyAdminNewBookOrder,
   notifyAdminNewAppOrder,
+  notifyAdminPaymentIssue,
+  notifyBookOrderFailed,
+  notifyAdminWorkerOfflineForPaidOrder,
+  notifyAdminStuckBookOrder,
+  checkStuckPaidOrders,
   notifyBookOrderPaid,
   notifyBookOrderCompleted,
   notifyAppOrderPaid,

@@ -306,6 +306,15 @@ async function startServer() {
     console.log(`\n🩺 Doctor Blog (${db.isCloud ? 'Turso Cloud' : 'Local SQLite'}) is running at http://localhost:${PORT}`);
     console.log(`📝 Admin panel: http://localhost:${PORT}/admin\n`);
   });
+
+  // Giám sát đơn đã thanh toán bị treo quá hạn và báo Admin qua Telegram (mỗi 5 phút)
+  const stuckMonitor = setInterval(() => {
+    try {
+      const tg = require('./services/telegramBot');
+      tg.checkStuckPaidOrders(db).catch(() => {});
+    } catch { /* ignore */ }
+  }, 5 * 60 * 1000);
+  if (stuckMonitor.unref) stuckMonitor.unref();
 }
 
 startServer().catch(err => {

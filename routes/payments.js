@@ -173,6 +173,20 @@ function createPaymentsRouter(sessionMiddleware) {
     const referenceCode = body.referenceCode || body.transactionId || body.id || '';
 
     const result = await processIncomingTransfer(db, { amount, content, referenceCode });
+    if (!result.paid && !result.alreadyPaid) {
+      const reqBaseUrl = req.get('host') ? `${req.protocol}://${req.get('host')}` : '';
+      setImmediate(() => {
+        try {
+          const tg = require('../services/telegramBot');
+          tg.notifyAdminPaymentIssue(db, {
+            amount,
+            content,
+            referenceCode,
+            ...result
+          }, reqBaseUrl).catch(() => {});
+        } catch { /* ignore */ }
+      });
+    }
     res.json({ ok: true, ...result });
   }));
 

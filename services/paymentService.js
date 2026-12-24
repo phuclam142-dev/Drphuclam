@@ -217,7 +217,7 @@ async function processIncomingTransfer(db, { amount, content, referenceCode }) {
         await markBookOrderPaid(db, code, ref);
         return { matched: true, kind: 'book', orderCode: code, paid: true };
       }
-      return { matched: true, kind: 'book', orderCode: code, paid: false, reason: 'amount_too_low' };
+      return { matched: true, kind: 'book', orderCode: code, paid: false, reason: 'amount_too_low', expectedAmount: Number(order.amount_vnd) };
     }
 
     if (code.startsWith('AP')) {
@@ -230,7 +230,7 @@ async function processIncomingTransfer(db, { amount, content, referenceCode }) {
         await markAppOrderPaid(db, code, ref);
         return { matched: true, kind: 'app', orderCode: code, paid: true };
       }
-      return { matched: true, kind: 'app', orderCode: code, paid: false, reason: 'amount_too_low' };
+      return { matched: true, kind: 'app', orderCode: code, paid: false, reason: 'amount_too_low', expectedAmount: Number(order.amount_vnd) };
     }
   }
 

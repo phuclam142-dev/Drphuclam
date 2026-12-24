@@ -457,6 +457,18 @@ function createDichSachOrdersRouter(sessionMiddleware) {
         return Readable.fromWeb(driveRes.body).on('error', () => res.destroy()).pipe(res);
       }
     }
+    const reqBaseUrl = req.get('host') ? `${req.protocol}://${req.get('host')}` : '';
+    setImmediate(() => {
+      try {
+        const tg = require('../services/telegramBot');
+        tg.notifyBookOrderFailed(
+          db,
+          order,
+          'Không tìm thấy file PDF gốc trên máy chủ hoặc Google Drive (cần liên hệ khách gửi lại hoặc bật Google Drive OAuth).',
+          reqBaseUrl
+        ).catch(() => {});
+      } catch { /* ignore */ }
+    });
     return res.status(404).json({ error: 'Source PDF not found on server or Drive' });
   }));
 
@@ -572,6 +584,14 @@ function createDichSachOrdersRouter(sessionMiddleware) {
           updated_at = CURRENT_TIMESTAMP
       WHERE id = ?
     `).run(msg, order.id);
+    const failedOrder = await db.prepare('SELECT * FROM book_translation_orders WHERE id = ?').get(order.id);
+    const reqBaseUrl = req.get('host') ? `${req.protocol}://${req.get('host')}` : '';
+    setImmediate(() => {
+      try {
+        const tg = require('../services/telegramBot');
+        tg.notifyBookOrderFailed(db, failedOrder, msg, reqBaseUrl).catch(() => {});
+      } catch { /* ignore */ }
+    });
     res.json({ ok: true });
   }));
 

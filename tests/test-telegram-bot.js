@@ -352,6 +352,56 @@ async function run() {
     const nowPaid = await (await fetch(`${BASE}/api/paywall/orders/${webApp.orderCode}`)).json();
     assert.strictEqual(nowPaid.paid, true, 'Admin bấm duyệt trên Telegram phải mở khóa ngay!');
 
+    // 10. Payment issue & failure alerts (no code, underpaid, worker offline, worker fail + 1-tap retry)
+    mock.calls.length = 0;
+    await fetch(`${BASE}/api/payments/webhook`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Apikey ${WEBHOOK_TOKEN}` },
+      body: JSON.stringify({ transferType: 'in', transferAmount: 10000, content: 'CHUYEN TIEN DICH SACH KHONG GHI MA' })
+    });
+    await waitForCall(mock.calls, c => c.method === 'sendMessage' && String(c.body.chat_id) === ADMIN_CHAT_ID && c.body.text.includes('KHÔNG ghi mã đơn'));
+
+    mock.calls.length = 0;
+    await fetch(`${BASE}/api/payments/webhook`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Apikey ${WEBHOOK_TOKEN}` },
+      body: JSON.stringify({ transferType: 'in', transferAmount: 5000, content: `CK ${webBook.orderCode}` })
+    });
+    const underpaidAlert = await waitForCall(mock.calls, c => c.method === 'sendMessage' && String(c.body.chat_id) === ADMIN_CHAT_ID && c.body.text.includes('THIẾU TIỀN') && c.body.text.includes(webBook.orderCode));
+    assert(underpaidAlert.body.text.includes('10.000đ') && underpaidAlert.body.text.includes('5.000đ'));
+
+    // Pay full when worker is offline -> admin receives offline warning
+    mock.calls.length = 0;
+    await fetch(`${BASE}/api/payments/webhook`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Apikey ${WEBHOOK_TOKEN}` },
+      body: JSON.stringify({ transferType: 'in', transferAmount: 10000, content: `CK ${webBook.orderCode}` })
+    });
+    await waitForCall(mock.calls, c => c.method === 'sendMessage' && String(c.body.chat_id) === ADMIN_CHAT_ID && c.body.text.includes('OFFLINE') && c.body.text.includes(webBook.orderCode));
+
+    // Worker fails -> admin gets failure alert with 1-tap retry button -> retry moves order back to paid_queued
+    mock.calls.length = 0;
+    await fetch(`${BASE}/api/worker/book-orders/${webBook.orderCode}/fail`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${WORKER_KEY}` },
+      body: JSON.stringify({ errorMessage: 'Chrome crashed during translation' })
+    });
+    const failAlert = await waitForCall(mock.calls, c => c.method === 'sendMessage' && String(c.body.chat_id) === ADMIN_CHAT_ID && c.body.text.includes('LỖI khi thực hiện') && c.body.text.includes(webBook.orderCode));
+    assert(JSON.stringify(failAlert.body.reply_markup || {}).includes(`adm_retry_book:${webBook.orderCode}`));
+
+    await sendTgWebhook({
+      update_id: 22,
+      callback_query: {
+        id: 'cq-retry-1',
+        from: { id: Number(ADMIN_CHAT_ID), first_name: 'BS Lam' },
+        message: { chat: { id: Number(ADMIN_CHAT_ID) } },
+        data: `adm_retry_book:${webBook.orderCode}`
+      }
+    });
+    await waitForCall(mock.calls, c => c.method === 'sendMessage' && String(c.body.chat_id) === ADMIN_CHAT_ID && c.body.text.includes('về hàng đợi'));
+    const retried = await (await fetch(`${BASE}/api/dich-sach/orders/${webBook.orderCode}?token=${webBook.accessToken}`)).json();
+    assert.strictEqual(retried.status, 'paid_queued');
+
     console.log('TELEGRAM_BOT_TESTS_PASSED');
   } catch (err) {
     console.error('TELEGRAM_BOT_TEST_FAILED:', err);
