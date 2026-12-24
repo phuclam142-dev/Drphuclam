@@ -16,6 +16,12 @@ const ttsLimiter = createRateLimiter({
   message: 'Quá nhiều yêu cầu đọc giọng nói. Vui lòng thử lại sau.'
 });
 
+const musePendingCountLimiter = createRateLimiter({
+  windowMs: 60 * 1000,
+  max: 120,
+  message: 'Quá nhiều yêu cầu kiểm tra hộp thư. Vui lòng thử lại sau.'
+});
+
 const AUDIO_EXTS = new Set(['.mp3', '.m4a', '.ogg', '.wav']);
 const collator = new Intl.Collator('vi', { numeric: true, sensitivity: 'base' });
 const asyncHandler = fn => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
@@ -184,6 +190,14 @@ router.post('/questions', publicSubmissionLimiter, asyncHandler(async (req, res)
 
 
 // Muse Q&A workflow: Muse drafts, BS. Lam approves in chat, Muse sends email, then marks sent.
+// Public wake signal only: expose a count, never question content, IDs, names, or emails.
+router.get('/muse/questions/pending-count', musePendingCountLimiter, asyncHandler(async (req, res) => {
+  const row = await db.prepare(`SELECT COUNT(*) AS count FROM questions
+    WHERE status = 'pending' AND (draft_answer IS NULL OR draft_answer = '')`).get();
+  res.setHeader('Cache-Control', 'no-store');
+  res.json({ count: Number(row && row.count ? row.count : 0) });
+}));
+
 router.get('/muse/questions/pending', requireMuseQaToken, asyncHandler(async (req, res) => {
   const questions = await db.prepare(`SELECT id, sender_name, sender_contact, specialty, question, created_at
     FROM questions WHERE status = 'pending' AND (draft_answer IS NULL OR draft_answer = '')
