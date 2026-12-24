@@ -302,6 +302,56 @@ async function run() {
     r = await req(new CookieJar(), '/');
     assert(r.text.includes('https://t.me/BsLamTestBot'));
 
+    // 9. New order alerts from Website + Admin 1-tap approval via Telegram
+    mock.calls.length = 0;
+    const webBookForm = new FormData();
+    webBookForm.append('file', new Blob([SAMPLE_PDF_BUF], { type: 'application/pdf' }), 'Web_Order_Book.pdf');
+    webBookForm.append('customer_name', 'BS Web');
+    webBookForm.append('customer_contact', 'web@example.com');
+    r = await fetch(`${BASE}/api/dich-sach/orders`, { method: 'POST', body: webBookForm });
+    assert.strictEqual(r.status, 201);
+    const webBook = await r.json();
+    const bookAlert = await waitForCall(mock.calls, c => c.method === 'sendMessage' && String(c.body.chat_id) === ADMIN_CHAT_ID && c.body.text.includes(webBook.orderCode) && c.body.text.includes('Đơn dịch sách mới vừa đặt'));
+    assert(JSON.stringify(bookAlert.body.reply_markup || {}).includes(`adm_paid_book:${webBook.orderCode}`));
+
+    mock.calls.length = 0;
+    r = await fetch(`${BASE}/api/paywall/orders`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ app_slug: 'baltazar-hampton-ecg', customer_contact: 'app-web@example.com' })
+    });
+    assert.strictEqual(r.status, 201);
+    const webApp = await r.json();
+    const appAlert = await waitForCall(mock.calls, c => c.method === 'sendMessage' && String(c.body.chat_id) === ADMIN_CHAT_ID && c.body.text.includes(webApp.orderCode) && c.body.text.includes('Đơn mở khóa App mới vừa đặt'));
+    assert(JSON.stringify(appAlert.body.reply_markup || {}).includes(`adm_paid_app:${webApp.orderCode}`));
+
+    // Non-admin clicking approve must be rejected
+    await sendTgWebhook({
+      update_id: 20,
+      callback_query: {
+        id: 'cq-fake-adm',
+        from: { id: USER_CHAT_ID, first_name: 'Nam' },
+        message: { chat: { id: USER_CHAT_ID } },
+        data: `adm_paid_app:${webApp.orderCode}`
+      }
+    });
+    const stillUnpaid = await (await fetch(`${BASE}/api/paywall/orders/${webApp.orderCode}`)).json();
+    assert.strictEqual(stillUnpaid.paid, false, 'Người dùng thường không được duyệt đơn!');
+
+    // Real admin clicking approve marks order paid immediately
+    await sendTgWebhook({
+      update_id: 21,
+      callback_query: {
+        id: 'cq-real-adm',
+        from: { id: Number(ADMIN_CHAT_ID), first_name: 'BS Lam' },
+        message: { chat: { id: Number(ADMIN_CHAT_ID) } },
+        data: `adm_paid_app:${webApp.orderCode}`
+      }
+    });
+    await waitForCall(mock.calls, c => c.method === 'sendMessage' && String(c.body.chat_id) === ADMIN_CHAT_ID && c.body.text.includes(`Đã duyệt mở khóa đơn app`) && c.body.text.includes(webApp.orderCode));
+    const nowPaid = await (await fetch(`${BASE}/api/paywall/orders/${webApp.orderCode}`)).json();
+    assert.strictEqual(nowPaid.paid, true, 'Admin bấm duyệt trên Telegram phải mở khóa ngay!');
+
     console.log('TELEGRAM_BOT_TESTS_PASSED');
   } catch (err) {
     console.error('TELEGRAM_BOT_TEST_FAILED:', err);

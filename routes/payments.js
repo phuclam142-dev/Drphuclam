@@ -67,6 +67,20 @@ function createPaymentsRouter(sessionMiddleware) {
       transferCode: orderCode
     });
 
+    const reqBaseUrl = req.get('host') ? `${req.protocol}://${req.get('host')}` : '';
+    setImmediate(() => {
+      try {
+        const tg = require('../services/telegramBot');
+        tg.notifyAdminNewAppOrder(db, {
+          order_code: orderCode,
+          app_slug: app.slug,
+          app_title: app.title,
+          amount_vnd: amountVnd,
+          customer_contact: customerContact
+        }, reqBaseUrl, 'Website').catch(() => {});
+      } catch { /* ignore */ }
+    });
+
     res.status(201).json({
       orderCode,
       unlockKey: orderCode,

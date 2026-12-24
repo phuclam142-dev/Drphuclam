@@ -467,6 +467,13 @@ async function handleBuyApp(db, cfg, chatId, from, slug, baseUrl) {
     VALUES (?, ?, ?, ?, ?, ?, 'pending_payment', ?)
   `).run(orderCode, orderCode, app.slug, app.title, amountVnd, contact, String(chatId));
 
+  notifyAdminNewAppOrder(db, {
+    order_code: orderCode,
+    app_title: app.title,
+    amount_vnd: amountVnd,
+    customer_contact: contact
+  }, baseUrl, 'Telegram', cfg).catch(() => {});
+
   const qrUrl = pay.buildVietQrUrl({
     bankCode: pCfg.bankCode,
     accountNo: pCfg.accountNo,
@@ -593,6 +600,15 @@ async function handleIncomingPdfDocument(db, cfg, msg, { baseUrl, uploadRoot, fe
       status, progress_pct, progress_stage, source_path, source_drive_id, telegram_chat_id
     ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'pending_payment', 0, 'Chờ thanh toán VietQR', ?, ?, ?)
   `).run(orderCode, accessToken, senderName, senderContact, origName, buf.length, pageCount, amountVnd, sourceDest, sourceDriveId, String(chatId));
+
+  notifyAdminNewBookOrder(db, {
+    order_code: orderCode,
+    original_filename: origName,
+    page_count: pageCount,
+    amount_vnd: amountVnd,
+    customer_name: senderName,
+    customer_contact: senderContact
+  }, baseUrl, 'Telegram', cfg).catch(() => {});
 
   const qrUrl = pay.buildVietQrUrl({
     bankCode: pCfg.bankCode,
@@ -723,8 +739,29 @@ async function handleUpdate(db, update, opts = {}) {
     const chatId = cq.message && cq.message.chat && cq.message.chat.id;
     if (!chatId) return;
     await upsertUser(db, cq.from, chatId);
-    await answerCallbackQuery(cfg, cq.id, '', sendOpts);
     const data = String(cq.data || '');
+
+    // Admin 1-tap payment confirmation buttons
+    if (data.startsWith('adm_paid_book:') || data.startsWith('adm_paid_app:')) {
+      if (!cfg.adminChatId || String(chatId) !== String(cfg.adminChatId)) {
+        await answerCallbackQuery(cfg, cq.id, '⛔ Chỉ Admin mới có quyền duyệt đơn.', sendOpts);
+        return;
+      }
+      await answerCallbackQuery(cfg, cq.id, 'Đang xác nhận đơn...', sendOpts);
+      const pay = getPaymentHelpers();
+      if (data.startsWith('adm_paid_book:')) {
+        const code = data.slice('adm_paid_book:'.length).trim().toUpperCase();
+        const updated = await pay.markBookOrderPaid(db, code, 'TELEGRAM_ADMIN', baseUrl);
+        if (!updated) return sendMessage(cfg, chatId, `Không tìm thấy đơn dịch sách <code>${escapeTgHtml(code)}</code>.`, sendOpts);
+        return sendMessage(cfg, chatId, `✅ Đã xác nhận thu tiền đơn dịch sách <code>${escapeTgHtml(code)}</code> — đã đưa vào hàng đợi máy tính bàn!`, sendOpts);
+      }
+      const code = data.slice('adm_paid_app:'.length).trim().toUpperCase();
+      const updated = await pay.markAppOrderPaid(db, code, 'TELEGRAM_ADMIN', baseUrl);
+      if (!updated) return sendMessage(cfg, chatId, `Không tìm thấy đơn app <code>${escapeTgHtml(code)}</code>.`, sendOpts);
+      return sendMessage(cfg, chatId, `✅ Đã duyệt mở khóa đơn app <code>${escapeTgHtml(code)}</code> (${escapeTgHtml(updated.app_title)})!`, sendOpts);
+    }
+
+    await answerCallbackQuery(cfg, cq.id, '', sendOpts);
 
     if (data === 'menu:home') {
       await setUserState(db, chatId, '');
@@ -868,6 +905,62 @@ async function saveQuestionFromTelegram(db, cfg, chatId, from, questionText, sen
 
 // ==================== PROACTIVE NOTIFICATIONS ====================
 
+async function notifyAdminNewBookOrder(db, order, baseUrl, sourceLabel = 'Website', cfgOverride) {
+  try {
+    if (!order) return;
+    const cfg = cfgOverride || await getTelegramConfig(db);
+    if (!cfg.botToken || !cfg.adminChatId) return;
+    const pay = getPaymentHelpers();
+    const root = normalizeBaseUrl(baseUrl, cfg);
+    const lines = [
+      `🛎 <b>Đơn dịch sách mới vừa đặt (${escapeTgHtml(sourceLabel)})</b>`,
+      `• Mã đơn: <code>${escapeTgHtml(order.order_code)}</code>`,
+      `• File: ${escapeTgHtml(order.original_filename || '')} (${order.page_count || 0} trang)`,
+      `• Số tiền: <b>${pay.formatVnd(order.amount_vnd)}</b>`,
+      (order.customer_name || order.customer_contact)
+        ? `• Khách: ${escapeTgHtml([order.customer_name, order.customer_contact].filter(Boolean).join(' · '))}`
+        : ''
+    ].filter(Boolean);
+    await sendMessage(cfg, cfg.adminChatId, lines.join('\n'), {
+      reply_markup: {
+        inline_keyboard: [
+          [
+            { text: '✅ Xác nhận đã thu tiền', callback_data: `adm_paid_book:${order.order_code}` },
+            { text: '📋 Quản lý đơn', url: `${root}/admin/orders` }
+          ]
+        ]
+      }
+    });
+  } catch { /* never break order flow */ }
+}
+
+async function notifyAdminNewAppOrder(db, order, baseUrl, sourceLabel = 'Website', cfgOverride) {
+  try {
+    if (!order) return;
+    const cfg = cfgOverride || await getTelegramConfig(db);
+    if (!cfg.botToken || !cfg.adminChatId) return;
+    const pay = getPaymentHelpers();
+    const root = normalizeBaseUrl(baseUrl, cfg);
+    const lines = [
+      `🛎 <b>Đơn mở khóa App mới vừa đặt (${escapeTgHtml(sourceLabel)})</b>`,
+      `• Mã đơn: <code>${escapeTgHtml(order.order_code)}</code>`,
+      `• App: ${escapeTgHtml(order.app_title || order.app_slug || '')}`,
+      `• Số tiền: <b>${pay.formatVnd(order.amount_vnd)}</b>`,
+      order.customer_contact ? `• Khách: ${escapeTgHtml(order.customer_contact)}` : ''
+    ].filter(Boolean);
+    await sendMessage(cfg, cfg.adminChatId, lines.join('\n'), {
+      reply_markup: {
+        inline_keyboard: [
+          [
+            { text: '✅ Xác nhận đã thu tiền', callback_data: `adm_paid_app:${order.order_code}` },
+            { text: '📋 Quản lý đơn', url: `${root}/admin/orders` }
+          ]
+        ]
+      }
+    });
+  } catch { /* never break order flow */ }
+}
+
 async function notifyBookOrderPaid(db, order, baseUrl) {
   try {
     if (!order) return;
@@ -961,6 +1054,8 @@ module.exports = {
   sendDocumentBuffer,
   registerWebhookAndCommands,
   handleUpdate,
+  notifyAdminNewBookOrder,
+  notifyAdminNewAppOrder,
   notifyBookOrderPaid,
   notifyBookOrderCompleted,
   notifyAppOrderPaid,
