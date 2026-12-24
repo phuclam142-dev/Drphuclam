@@ -50,3 +50,7 @@ Phù hợp khi muốn web online liên tục 24/7 kể cả lúc tắt máy tín
 - Font tiếng Việt Noto Serif / Noto Sans (SIL OFL) đi kèm trong `dich-sach/fonts/`, nhúng nguyên bộ để không mất chữ.
 - Thao tác xoá sách, xoá thuật ngữ, nhập CSV hàng loạt, xoá cache chỉ dành cho bác sĩ đã đăng nhập `/admin`. Khách vẫn thêm/sửa được thuật ngữ.
 - Lưu ý: dữ liệu của app dịch (sách đã dịch, thuật ngữ thêm mới, cache) nằm trong `dich-sach/data/` trên ổ đĩa máy chủ; trên Render gói miễn phí ổ đĩa bị xoá mỗi lần khởi động lại.
+
+
+## Quy trình hỏi đáp Muse
+Đặt biến môi trường `MUSE_QA_TOKEN` (chuỗi ngẫu nhiên dài) trên Render và kết nối cùng token vào Muse. Muse kiểm tra câu hỏi pending qua API bảo mật, soạn bản nháp, gửi BS. Lâm duyệt trong Muse; sau khi duyệt mới gửi email cho khách và đánh dấu đã trả lời. Không đưa token vào GitHub.
