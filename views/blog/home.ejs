@@ -73,7 +73,7 @@
             <a href="/category/<%= sec.category.slug %>" class="view-all-link">Xem tất cả »</a>
           </div>
           <div class="category-block-body">
-            <div class="category-split">
+            <div class="category-split<%= sidePosts.length === 0 ? ' category-split-single' : '' %>">
               <div class="hot-news">
                 <a href="/post/<%= leadPost.slug %>">
                   <img loading="lazy" decoding="async" src="<%= leadPost.cover_image || '/images/cover-internal-med.webp' %>" alt="<%= leadPost.title %>" class="hot-news-thumb">
@@ -85,8 +85,8 @@
                 <% if (leadPost.excerpt) { %><p><%= leadPost.excerpt %></p><% } %>
               </div>
 
-              <ul class="item-news-list">
-                <% if (sidePosts.length > 0) { %>
+              <% if (sidePosts.length > 0) { %>
+                <ul class="item-news-list">
                   <% sidePosts.forEach(p => { %>
                     <li>
                       <a href="/post/<%= p.slug %>">
@@ -101,14 +101,8 @@
                       </div>
                     </li>
                   <% }) %>
-                <% } else { %>
-                  <li>
-                    <div class="item-news-text">
-                      <p style="color: var(--text-muted);">Đang cập nhật thêm bài viết trong chuyên mục <%= sec.category.name %>.</p>
-                    </div>
-                  </li>
-                <% } %>
-              </ul>
+                </ul>
+              <% } %>
             </div>
           </div>
         </section>

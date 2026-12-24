@@ -149,7 +149,13 @@ router.post('/questions', publicSubmissionLimiter, asyncHandler(async (req, res)
     return res.redirect('/hoi-dap?sent=1');
   }
 
-  const { sender_name, sender_contact, specialty, question } = req.body;
+  const { sender_name, sender_contact, specialty, question, require_consent, privacy_consent } = req.body;
+  if (String(require_consent || '') === '1' && !privacy_consent) {
+    if (isJsonRequest(req)) {
+      return res.status(400).json({ error: 'Vui lòng tích đồng ý chính sách riêng tư và giới hạn hỏi đáp trước khi gửi.' });
+    }
+    return res.redirect('/hoi-dap?error=consent');
+  }
   const cleanName = String(sender_name || '').trim().slice(0, 100);
   const cleanContact = String(sender_contact || '').trim().slice(0, 150);
   const cleanSpec = String(specialty || 'Nội khoa').trim().slice(0, 60);

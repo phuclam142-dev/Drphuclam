@@ -486,17 +486,24 @@ router.post('/documents', uploadDoc.single('file'), asyncHandler(async (req, res
       return res.redirect('/admin/documents?error=invalid_url');
     }
     const driveInfo = extractDriveInfo(cleanUrl);
-    await db.prepare(`
-      INSERT INTO documents (title, description, file_path, file_name, file_size, file_type, external_url, category, author_id)
-      VALUES (?, ?, '', '', 0, ?, ?, ?, ?)
-    `).run(
-      title || cleanUrl,
-      description || '',
-      driveInfo.isDrive ? 'gdrive' : 'link',
-      cleanUrl,
-      category || 'general',
-      req.session.user.id
-    );
+    const docTitle = (title || cleanUrl).trim();
+    const existingDoc = await db.prepare('SELECT id FROM documents WHERE LOWER(TRIM(title)) = LOWER(TRIM(?)) AND TRIM(external_url) = TRIM(?)').get(docTitle, cleanUrl);
+    if (existingDoc) {
+      await db.prepare('UPDATE documents SET description = ?, category = ?, file_type = ? WHERE id = ?')
+        .run(description || '', category || 'general', driveInfo.isDrive ? 'gdrive' : 'link', existingDoc.id);
+    } else {
+      await db.prepare(`
+        INSERT INTO documents (title, description, file_path, file_name, file_size, file_type, external_url, category, author_id)
+        VALUES (?, ?, '', '', 0, ?, ?, ?, ?)
+      `).run(
+        docTitle,
+        description || '',
+        driveInfo.isDrive ? 'gdrive' : 'link',
+        cleanUrl,
+        category || 'general',
+        req.session.user.id
+      );
+    }
   }
 
   siteCache.invalidateDocuments();

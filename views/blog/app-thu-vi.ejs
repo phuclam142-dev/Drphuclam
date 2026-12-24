@@ -9,16 +9,50 @@
         <span><a href="/">Trang chủ</a> &rarr; Công cụ bổ trợ &rarr; Các app thú vị</span>
       </div>
 
-      <div id="content-wrapper-box">
+      <div id="content-wrapper-box" data-catalog-root>
         <h1 id="default-header">Các app thú vị</h1>
         <p style="color: var(--text-light); font-size: 13px; margin-bottom: 14px;">
           Các ứng dụng nhỏ do BS. Ngô Văn Phúc Lâm tự làm, chia sẻ miễn phí. Bấm “Mở app” để dùng ngay trên web, hoặc “Tải về” để tải từ Google Drive.
         </p>
 
-        <% if (apps.length > 0) { %>
-          <div class="app-grid">
-            <% apps.forEach(app => { %>
-              <div class="app-card<%= app.mau ? ' app-card-mau' : '' %>">
+        <% if (apps.length > 0) {
+          const APP_LEVEL_LABELS = { 'co-ban': 'Cơ bản', 'sau-dai-hoc': 'Sau đại học', 'chuyen-sau': 'Chuyên sâu' };
+        %>
+          <div class="catalog-toolbar" aria-label="Tìm kiếm và lọc ứng dụng">
+            <div class="catalog-search-row">
+              <input type="search" class="catalog-search-input" data-catalog-search placeholder="Tìm nhanh app theo tên, chuyên khoa, từ khóa Việt/Anh (vd: toa mẫu, DermaSpec, MomCare, STI...)" aria-label="Tìm kiếm ứng dụng">
+              <span class="catalog-count" data-catalog-count><%= apps.length %>/<%= apps.length %> mục</span>
+            </div>
+            <div class="catalog-filter-row" role="group" aria-label="Lọc theo đối tượng và chuyên khoa">
+              <span class="catalog-filter-label">Nhóm:</span>
+              <button type="button" class="catalog-chip active" data-filter-topic="all" aria-pressed="true">Tất cả</button>
+              <button type="button" class="catalog-chip" data-filter-topic="nguoi-benh" aria-pressed="false">Người bệnh</button>
+              <button type="button" class="catalog-chip" data-filter-topic="bac-si" aria-pressed="false">Bác sĩ / Người học</button>
+              <button type="button" class="catalog-chip" data-filter-topic="da-lieu" aria-pressed="false">Da liễu</button>
+              <button type="button" class="catalog-chip" data-filter-topic="noi-khoa" aria-pressed="false">Nội khoa</button>
+              <button type="button" class="catalog-chip" data-filter-topic="sti" aria-pressed="false">STI</button>
+              <button type="button" class="catalog-chip" data-filter-topic="mong-toc" aria-pressed="false">Móng / Tóc</button>
+              <button type="button" class="catalog-chip" data-filter-topic="cong-cu" aria-pressed="false">App công cụ</button>
+            </div>
+            <div class="catalog-filter-row" role="group" aria-label="Lọc theo mức độ">
+              <span class="catalog-filter-label">Mức độ:</span>
+              <button type="button" class="catalog-chip active" data-filter-level="all" aria-pressed="true">Tất cả</button>
+              <button type="button" class="catalog-chip" data-filter-level="co-ban" aria-pressed="false">Cơ bản</button>
+              <button type="button" class="catalog-chip" data-filter-level="sau-dai-hoc" aria-pressed="false">Sau đại học</button>
+              <button type="button" class="catalog-chip" data-filter-level="chuyen-sau" aria-pressed="false">Chuyên sâu</button>
+            </div>
+          </div>
+
+          <div class="app-grid" data-catalog-section>
+            <% apps.forEach(app => {
+              const isPatient = app.doiTuong === 'nguoi-benh';
+              const topicsArr = [app.doiTuong || ''].concat(app.chuyenKhoa || []).filter(Boolean);
+              const levelKey = app.mucDo || 'co-ban';
+              const levelText = APP_LEVEL_LABELS[levelKey] || 'Cơ bản';
+              const shortDesc = app.moTa && app.moTa.length > 180 ? app.moTa.slice(0, 180).replace(/\s+\S*$/, '') + '…' : app.moTa;
+              const hasMore = app.moTa && app.moTa.length > 180;
+            %>
+              <div class="app-card<%= app.mau ? ' app-card-mau' : '' %>" data-catalog-item data-topics="<%= topicsArr.join(' ') %>" data-level="<%= levelKey %>" data-search="<%= (app.tuKhoa || '') + ' ' + app.ten + ' ' + app.nenTang %>">
                 <div class="app-thumb">
                   <% if (app.anh) { %>
                     <img src="<%= app.anh %>" alt="<%= app.ten %>" loading="lazy" referrerpolicy="no-referrer">
@@ -31,7 +65,17 @@
                     <%= app.ten %>
                     <% if (app.mau) { %><span class="app-badge-mau">MẪU</span><% } %>
                   </h4>
-                  <% if (app.moTa) { %><p><%= app.moTa %></p><% } %>
+                  <div class="catalog-meta-tags">
+                    <span class="catalog-tag <%= isPatient ? 'catalog-tag-patient' : 'catalog-tag-audience' %>"><%= isPatient ? 'Người bệnh' : 'Bác sĩ / Người học' %></span>
+                    <span class="catalog-tag catalog-tag-level"><%= levelText %></span>
+                  </div>
+                  <% if (shortDesc) { %><p><%= shortDesc %></p><% } %>
+                  <% if (hasMore) { %>
+                    <details class="catalog-more">
+                      <summary>Xem mô tả chi tiết</summary>
+                      <p><%= app.moTa %></p>
+                    </details>
+                  <% } %>
                   <div class="doc-meta">
                     <% if (app.nenTang) { %><span><%= app.nenTang %></span><% } %>
                     <% if (app.phienBan) { %><span>Phiên bản <%= app.phienBan %></span><% } %>
@@ -64,6 +108,11 @@
               </div>
             <% }) %>
           </div>
+
+          <div class="catalog-empty-state" data-catalog-empty hidden>
+            <p>Không tìm thấy ứng dụng phù hợp với từ khóa/bộ lọc hiện tại.</p>
+            <button type="button" class="catalog-chip active" data-catalog-reset>Đặt lại bộ lọc</button>
+          </div>
         <% } else { %>
           <div style="text-align:center; padding: 2.5rem; color: var(--text-muted);">
             <p>Chưa có app nào được chia sẻ.</p>
@@ -74,4 +123,5 @@
   </div>
 </div>
 
+<script src="/js/catalog-filter.js" defer></script>
 <%- include('../partials/footer') %>

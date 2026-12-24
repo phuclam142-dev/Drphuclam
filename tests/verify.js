@@ -153,10 +153,14 @@ async function run() {
     r = await req(readerJar, '/gioi-thieu');
     assert.strictEqual(r.status, 200);
     assert(r.text.includes('Chính sách biên tập'));
+    assert(r.text.includes('mailto:phuclam142@gmail.com'), 'About page must show email contact link');
+    assert(r.text.includes('115'), 'About page must show emergency 115 notice');
 
     r = await req(readerJar, '/hoi-dap');
     assert.strictEqual(r.status, 200);
     assert(r.text.includes('Hỏi đáp Y khoa'));
+    assert(r.text.includes('name="privacy_consent"'), 'FAQ form must include privacy_consent checkbox');
+    assert(r.text.includes('giáo dục sức khỏe'), 'FAQ must clearly state educational disclaimer');
 
     r = await req(readerJar, '/search?q=huy%E1%BA%BFt+%C3%A1p');
     assert.strictEqual(r.status, 200);
@@ -194,7 +198,19 @@ async function run() {
     r = await req(readerJar, `/post/${slug}`);
     assert(r.text.includes('Bài viết rất hữu ích, cảm ơn bác sĩ!'), 'Approved comment must appear');
 
-    // 8. Reader question flow
+    // 8. Reader question flow (require_consent enforcement + normal submission)
+    const missingConsent = await req(readerJar, '/api/questions', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        sender_name: 'Trần Văn C',
+        specialty: 'Da liễu',
+        question: 'Thiếu đồng ý?',
+        require_consent: '1'
+      })
+    });
+    assert.strictEqual(missingConsent.status, 400, 'Question with require_consent=1 must reject missing privacy_consent');
+
     await req(readerJar, '/api/questions', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -234,9 +250,35 @@ async function run() {
     linkForm.append('external_url', 'https://example.com/esc-guideline');
     await req(jar, `/admin/documents?_csrf=${encodeURIComponent(csrf)}`, { method: 'POST', body: linkForm });
 
+    const linkForm2 = new FormData();
+    linkForm2.append('title', 'Hướng dẫn ESC Tăng huyết áp');
+    linkForm2.append('category', 'medical');
+    linkForm2.append('external_url', 'https://example.com/esc-guideline');
+    await req(jar, `/admin/documents?_csrf=${encodeURIComponent(csrf)}`, { method: 'POST', body: linkForm2 });
+
     r = await req(readerJar, '/documents');
     assert(r.text.includes('Tài liệu hướng dẫn thử nghiệm'));
     assert(r.text.includes('Hướng dẫn ESC Tăng huyết áp'));
+    const escMatches = r.text.match(/Hướng dẫn ESC Tăng huyết áp/g) || [];
+    assert.strictEqual(escMatches.length, 1, 'Duplicate external document must not appear twice on /documents');
+
+    // Placeholder [gdrive:...] only post must be excluded from / and /sitemap.xml
+    const newPostPage2 = await req(jar, '/admin/posts/new');
+    csrf = extractCsrf(newPostPage2.text);
+    const placeholderForm = new FormData();
+    placeholderForm.append('title', 'Bài nhúng Drive rỗng');
+    placeholderForm.append('content', '[gdrive:1AbCdEfGhIjKlMnOpQrStUvWxYz]');
+    placeholderForm.append('status', 'published');
+    await req(jar, `/admin/posts?_csrf=${encodeURIComponent(csrf)}`, { method: 'POST', body: placeholderForm });
+
+    r = await req(readerJar, '/');
+    assert(!r.text.includes('Bài nhúng Drive rỗng'), 'Placeholder gdrive-only post must not appear on homepage');
+    assert(r.text.includes('mailto:phuclam142@gmail.com'), 'Homepage sidebar/footer must include email contact link');
+    assert(r.text.includes('115'), 'Homepage must include emergency 115 notice');
+    assert(!r.text.includes('Đang cập nhật thêm bài viết trong chuyên mục'), 'Homepage must not show empty category placeholder');
+
+    r = await req(readerJar, '/sitemap.xml');
+    assert(!r.text.includes('bai-nhung-drive-rong'), 'Placeholder gdrive-only post must not appear in sitemap.xml');
 
     // 10. Admin live preview (Care Card + Drive embed) & 1-click JSON/SQLite backup
     const previewRes = await req(jar, '/admin/preview', {
@@ -417,6 +459,15 @@ async function run() {
       assert((pdfHead.headers.get('content-disposition') || '').includes('attachment'));
       await pdfHead.body?.cancel();
     }
+
+    for (const catalogUrl of ['/tu-hoc', '/tu-hoc-noi-khoa', '/tu-hoc-tham-my-noi-khoa', '/app-thu-vi']) {
+      r = await req(readerJar, catalogUrl);
+      assert.strictEqual(r.status, 200, `${catalogUrl} returned ${r.status}`);
+      assert(r.text.includes('data-catalog-search'), `${catalogUrl} must include instant search input`);
+      assert(r.text.includes('/js/catalog-filter.js'), `${catalogUrl} must load /js/catalog-filter.js`);
+    }
+    r = await req(readerJar, '/js/catalog-filter.js');
+    assert.strictEqual(r.status, 200, '/js/catalog-filter.js must return 200');
 
     console.log('ALL_TESTS_PASSED');
   } catch (err) {

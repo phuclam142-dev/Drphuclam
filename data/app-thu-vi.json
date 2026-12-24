@@ -6,7 +6,11 @@
     "phien_ban": "8.2",
     "anh": "/images/apps/xu-tri-noi-tong-quat.webp",
     "link_mo": "/apps/xu-tri-noi-tong-quat/index.html",
-    "link_drive": ""
+    "link_drive": "",
+    "doi_tuong": "bac-si",
+    "chuyen_khoa": ["da-lieu", "noi-khoa", "cong-cu"],
+    "muc_do": "sau-dai-hoc",
+    "tu_khoa": "toa mau icd-10 phac do tuong tac thuoc prescription drug interaction"
   },
   {
     "ten": "DermaSpec VN — Phân tích Sang thương & Học cùng Gemini (Da liễu, STI, Tóc & Móng)",
@@ -15,7 +19,11 @@
     "phien_ban": "2.1",
     "anh": "/images/apps/dermaspec.webp",
     "link_mo": "/apps/dermaspec/index.html",
-    "link_drive": ""
+    "link_drive": "",
+    "doi_tuong": "bac-si",
+    "chuyen_khoa": ["da-lieu", "sti", "mong-toc", "cong-cu"],
+    "muc_do": "sau-dai-hoc",
+    "tu_khoa": "dermaspec sang thuong da lieu toc mong sti gemini vision dermatology"
   },
   {
     "ten": "ClinicSpeak MD — Luyện Giao tiếp Tiếng Anh Phòng khám (Da liễu & Nội khoa)",
@@ -24,7 +32,11 @@
     "phien_ban": "2.1",
     "anh": "/images/apps/clinicspeak.svg",
     "link_mo": "/apps/clinicspeak/index.html",
-    "link_drive": ""
+    "link_drive": "",
+    "doi_tuong": "bac-si",
+    "chuyen_khoa": ["da-lieu", "noi-khoa", "cong-cu"],
+    "muc_do": "co-ban",
+    "tu_khoa": "clinicspeak tieng anh phong kham roleplay english communication"
   },
   {
     "ten": "Dịch sách PDF Y khoa — MedBook Gói D (Tự động 2 kiểu)",
@@ -33,7 +45,11 @@
     "phien_ban": "3.0",
     "anh": "",
     "link_mo": "/dich-sach/",
-    "link_drive": ""
+    "link_drive": "",
+    "doi_tuong": "bac-si",
+    "chuyen_khoa": ["cong-cu"],
+    "muc_do": "co-ban",
+    "tu_khoa": "dich sach pdf y khoa google translate medbook"
   },
   {
     "ten": "MomCare — Theo dõi Khám thai & Mốc Thai kỳ (42 tuần)",
@@ -45,6 +61,10 @@
     "link_android": "/apps/momcare/index.html#/install?os=android",
     "link_ios": "/apps/momcare/index.html#/install?os=ios",
     "luu_y": "⚠️ Thông tin trong ứng dụng chỉ mang tính tham khảo và có thể không chính xác. Tác giả không chịu trách nhiệm về bất kỳ quyết định hay hậu quả nào phát sinh từ việc sử dụng thông tin này. Hãy luôn hỏi ý kiến bác sĩ sản khoa.",
-    "link_drive": ""
+    "link_drive": "",
+    "doi_tuong": "nguoi-benh",
+    "chuyen_khoa": ["nguoi-benh", "cong-cu"],
+    "muc_do": "co-ban",
+    "tu_khoa": "momcare kham thai mang thai san khoa thai ky pregnancy pwa"
   }
 ]

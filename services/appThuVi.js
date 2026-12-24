@@ -35,6 +35,10 @@ function loadApps(file = DATA_FILE) {
         anh,
         mau: a.mau === true,
         luuY: String(a.luu_y || '').trim(),
+        doiTuong: String(a.doi_tuong || '').trim(),
+        chuyenKhoa: Array.isArray(a.chuyen_khoa) ? a.chuyen_khoa.map(s => String(s || '').trim()).filter(Boolean) : [],
+        mucDo: String(a.muc_do || '').trim(),
+        tuKhoa: String(a.tu_khoa || '').trim(),
         // Link mở app chạy ngay trên web (vd /apps/dermaspec/index.html)
         openUrl: mo && isSafeResourceUrl(mo) ? mo : '',
         // Link hướng dẫn cài PWA trên Android (Chrome) / iOS (Safari)

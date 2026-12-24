@@ -166,7 +166,7 @@
   }
 </style>
 
-<div class="wrapper-page">
+<div class="wrapper-page" data-catalog-root>
   <div class="tuhoc-tm-hero">
     <h1>Trung tâm Tự học Thẩm mỹ nội khoa</h1>
     <p>Không gian tự học Thẩm mỹ nội khoa dựa trên bằng chứng y khoa dành cho bác sĩ: hệ thống hóa giải phẫu vùng mặt theo lớp, cơ chế tác dụng, chỉ định an toàn và xử trí biến chứng trong thực hành lâm sàng.</p>
@@ -174,31 +174,61 @@
     <div class="tuhoc-tm-pills">
       <span class="tuhoc-tm-pill">Giải phẫu thẩm mỹ</span>
       <span class="tuhoc-tm-pill">Botulinum Toxin &amp; HA</span>
-      <span class="tuhoc-tm-pill">Biostimulators &amp; Mesotherapy</span>
+      <span class="tuhoc-tm-pill">Laser &amp; Thiết bị năng lượng</span>
       <span class="tuhoc-tm-pill">An toàn &amp; Xử trí biến chứng</span>
     </div>
   </div>
 
-  <% if (modules && modules.length > 0) { %>
-    <div class="tuhoc-tm-grid">
-      <% modules.forEach(mod => { %>
-        <article class="tuhoc-tm-card" style="border-top: 4px solid <%= mod.accent %>;">
+  <% if (modules && modules.length > 0) {
+    const TM_LEVEL_LABELS = { 'co-ban': 'Cơ bản', 'sau-dai-hoc': 'Sau đại học', 'chuyen-sau': 'Chuyên sâu' };
+  %>
+    <div class="catalog-toolbar" aria-label="Tìm kiếm và lọc chuyên đề Thẩm mỹ nội khoa">
+      <div class="catalog-search-row">
+        <input type="search" class="catalog-search-input" data-catalog-search placeholder="Tìm nhanh chuyên đề (vd: Botox, filler, Cotofana, laser, da châu Á...)" aria-label="Tìm kiếm chuyên đề Thẩm mỹ nội khoa">
+        <span class="catalog-count" data-catalog-count><%= modules.length %>/<%= modules.length %> mục</span>
+      </div>
+      <div class="catalog-filter-row" role="group" aria-label="Lọc theo mức độ">
+        <span class="catalog-filter-label">Mức độ:</span>
+        <button type="button" class="catalog-chip active" data-filter-level="all" aria-pressed="true">Tất cả</button>
+        <button type="button" class="catalog-chip" data-filter-level="sau-dai-hoc" aria-pressed="false">Sau đại học</button>
+        <button type="button" class="catalog-chip" data-filter-level="chuyen-sau" aria-pressed="false">Chuyên sâu</button>
+      </div>
+    </div>
+
+    <div class="tuhoc-tm-grid" data-catalog-section>
+      <% modules.forEach(mod => {
+        const levelKey = mod.level || 'sau-dai-hoc';
+        const levelText = TM_LEVEL_LABELS[levelKey] || 'Sau đại học';
+      %>
+        <article class="tuhoc-tm-card" style="border-top: 4px solid <%= mod.accent %>;" data-catalog-item data-topics="tham-my" data-level="<%= levelKey %>" data-search="<%= (mod.keywords || '') + ' ' + mod.title + ' ' + mod.subtitle %>">
           <span class="tuhoc-tm-badge" style="background: <%= mod.accent %>;"><%= mod.badge %></span>
           <h2><%= mod.shortTitle %></h2>
           <div class="tuhoc-tm-subtitle"><%= mod.subtitle %></div>
+          <div class="catalog-meta-tags">
+            <span class="catalog-tag catalog-tag-audience">Bác sĩ / Người học</span>
+            <span class="catalog-tag catalog-tag-level"><%= levelText %></span>
+          </div>
           <div class="tuhoc-tm-stats"><%= mod.stats %></div>
-          <p class="tuhoc-tm-desc"><%= mod.description %></p>
           <ul class="tuhoc-tm-list">
-            <% mod.highlights.forEach(h => { %>
+            <% mod.highlights.slice(0, 3).forEach(h => { %>
               <li><%= h %></li>
             <% }) %>
           </ul>
+          <details class="catalog-more">
+            <summary>Xem mô tả chi tiết</summary>
+            <p><%= mod.description %></p>
+          </details>
           <div class="tuhoc-tm-actions">
             <a href="/tu-hoc-tham-my-noi-khoa/<%= mod.slug %>" class="tuhoc-tm-btn-primary" style="background: <%= mod.accent %>;">Vào học ngay →</a>
             <a href="<%= mod.appUrl %>" target="_blank" rel="noopener nofollow" class="tuhoc-tm-btn-secondary">Toàn màn hình ↗</a>
           </div>
         </article>
       <% }) %>
+    </div>
+
+    <div class="catalog-empty-state" data-catalog-empty hidden>
+      <p>Không tìm thấy chuyên đề phù hợp.</p>
+      <button type="button" class="catalog-chip active" data-catalog-reset>Đặt lại bộ lọc</button>
     </div>
   <% } else { %>
     <div class="tuhoc-tm-empty">
@@ -220,6 +250,7 @@
   </div>
 </div>
 
+<script src="/js/catalog-filter.js" defer></script>
 <div class="wrapper-page" style="margin-bottom:24px;"><div id="focusMusicDock"></div></div>
 <script src="/js/focus-music-player.js" defer></script>
 <%- include('../partials/footer') %>

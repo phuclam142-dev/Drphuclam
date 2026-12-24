@@ -141,7 +141,7 @@
   }
 </style>
 
-<div class="wrapper-page">
+<div class="wrapper-page" data-catalog-root>
   <div class="tuhoc-nk-hero">
     <h1>Trung tâm Tự học Nội khoa</h1>
     <p>Không gian tự học và thực hành Nội khoa tương tác dành cho bác sĩ và nhân viên y tế. Các chuyên đề được thiết kế theo hướng tiếp cận lâm sàng thực chiến, tích hợp lưu đồ xử trí, ca bệnh mô phỏng và sổ tay tự suy ngẫm.</p>
@@ -150,31 +150,66 @@
       <span class="tuhoc-nk-pill">Đại giáo trình Harrison 2025 (20 phần)</span>
       <span class="tuhoc-nk-pill">NCKH Academy (10 tuần)</span>
       <span class="tuhoc-nk-pill">Cấp cứu – Hồi sức (ACLS 2025–2026)</span>
-      <span class="tuhoc-nk-pill">12 Ca lâm sàng thực chiến</span>
-      <span class="tuhoc-nk-pill">Sổ tay tự suy ngẫm</span>
-      <span class="tuhoc-nk-pill">Lưu tiến độ trên trình duyệt</span>
+      <span class="tuhoc-nk-pill">Giả lập Cấp cứu 115</span>
     </div>
   </div>
 
-  <div class="tuhoc-nk-grid">
-    <% modules.forEach(mod => { %>
-      <article class="tuhoc-nk-card" style="border-top: 4px solid <%= mod.accent %>;">
+  <% const NK_LEVEL_LABELS = { 'co-ban': 'Cơ bản', 'sau-dai-hoc': 'Sau đại học', 'chuyen-sau': 'Chuyên sâu' }; %>
+
+  <div class="catalog-toolbar" aria-label="Tìm kiếm và lọc chuyên đề Nội khoa">
+    <div class="catalog-search-row">
+      <input type="search" class="catalog-search-input" data-catalog-search placeholder="Tìm nhanh chuyên đề (vd: Harrison, NCKH, ACLS, cấp cứu 115, ECG...)" aria-label="Tìm kiếm chuyên đề Nội khoa">
+      <span class="catalog-count" data-catalog-count><%= modules.length %>/<%= modules.length %> mục</span>
+    </div>
+    <div class="catalog-filter-row" role="group" aria-label="Lọc theo chủ đề">
+      <span class="catalog-filter-label">Nhóm:</span>
+      <button type="button" class="catalog-chip active" data-filter-topic="all" aria-pressed="true">Tất cả</button>
+      <button type="button" class="catalog-chip" data-filter-topic="noi-khoa" aria-pressed="false">Nội khoa</button>
+      <button type="button" class="catalog-chip" data-filter-topic="cap-cuu" aria-pressed="false">Cấp cứu &amp; Giả lập</button>
+      <button type="button" class="catalog-chip" data-filter-topic="nckh" aria-pressed="false">NCKH</button>
+    </div>
+    <div class="catalog-filter-row" role="group" aria-label="Lọc theo mức độ">
+      <span class="catalog-filter-label">Mức độ:</span>
+      <button type="button" class="catalog-chip active" data-filter-level="all" aria-pressed="true">Tất cả</button>
+      <button type="button" class="catalog-chip" data-filter-level="co-ban" aria-pressed="false">Cơ bản</button>
+      <button type="button" class="catalog-chip" data-filter-level="sau-dai-hoc" aria-pressed="false">Sau đại học</button>
+    </div>
+  </div>
+
+  <div class="tuhoc-nk-grid" data-catalog-section>
+    <% modules.forEach(mod => {
+      const levelKey = mod.level || 'sau-dai-hoc';
+      const levelText = NK_LEVEL_LABELS[levelKey] || 'Sau đại học';
+    %>
+      <article class="tuhoc-nk-card" style="border-top: 4px solid <%= mod.accent %>;" data-catalog-item data-topics="<%= mod.topic || 'noi-khoa' %>" data-level="<%= levelKey %>" data-search="<%= (mod.keywords || '') + ' ' + mod.title + ' ' + mod.subtitle %>">
         <span class="tuhoc-nk-badge" style="background: <%= mod.accent %>;"><%= mod.badge %></span>
         <h2><%= mod.shortTitle %></h2>
         <div class="tuhoc-nk-subtitle"><%= mod.subtitle %></div>
+        <div class="catalog-meta-tags">
+          <span class="catalog-tag catalog-tag-audience">Bác sĩ / Người học</span>
+          <span class="catalog-tag catalog-tag-level"><%= levelText %></span>
+        </div>
         <div class="tuhoc-nk-stats"><%= mod.stats %></div>
-        <p class="tuhoc-nk-desc"><%= mod.description %></p>
         <ul class="tuhoc-nk-list">
-          <% mod.highlights.forEach(h => { %>
+          <% mod.highlights.slice(0, 3).forEach(h => { %>
             <li><%= h %></li>
           <% }) %>
         </ul>
+        <details class="catalog-more">
+          <summary>Xem mô tả chi tiết</summary>
+          <p><%= mod.description %></p>
+        </details>
         <div class="tuhoc-nk-actions">
           <a href="/tu-hoc-noi-khoa/<%= mod.slug %>" class="tuhoc-nk-btn-primary" style="background: <%= mod.accent %>;">Vào học ngay →</a>
           <a href="<%= mod.appUrl %>" target="_blank" rel="noopener nofollow" class="tuhoc-nk-btn-secondary">Toàn màn hình ↗</a>
         </div>
       </article>
     <% }) %>
+  </div>
+
+  <div class="catalog-empty-state" data-catalog-empty hidden>
+    <p>Không tìm thấy chuyên đề phù hợp.</p>
+    <button type="button" class="catalog-chip active" data-catalog-reset>Đặt lại bộ lọc</button>
   </div>
 
   <div class="tuhoc-nk-footer-note">
@@ -186,6 +221,7 @@
   </div>
 </div>
 
+<script src="/js/catalog-filter.js" defer></script>
 <div class="wrapper-page" style="margin-bottom:24px;"><div id="focusMusicDock"></div></div>
 <script src="/js/focus-music-player.js" defer></script>
 <%- include('../partials/footer') %>

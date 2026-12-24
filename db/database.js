@@ -624,6 +624,46 @@ async function initDb() {
   await ensureDefaultSetting('allow_questions', '1');
   await ensureDefaultSetting('allow_social_sharing', '0');
 
+  // 2026-12: Ẩn bài test nhúng Google Drive cũ (chuyển draft, không xóa cứng)
+  const hideGdriveTestMigrated = await wrapper.prepare("SELECT value FROM settings WHERE key = 'hide_test_gdrive_posts_2026_12_v1'").get();
+  if (!hideGdriveTestMigrated) {
+    await wrapper.prepare(`
+      UPDATE posts SET status = 'draft', is_pinned = 0
+      WHERE slug = 'bai-viet-co-nhung-google-drive' OR slug LIKE 'bai-viet-co-nhung-google-drive-%'
+    `).run();
+    await upsert('hide_test_gdrive_posts_2026_12_v1', '1');
+  }
+
+  // 2026-12: Gộp tài liệu trùng lặp (giữ bản lượt tải cao nhất / id nhỏ nhất, cộng dồn download_count)
+  const dedupDocsMigrated = await wrapper.prepare("SELECT value FROM settings WHERE key = 'dedup_documents_2026_12_v1'").get();
+  if (!dedupDocsMigrated) {
+    const allDocs = await wrapper.prepare('SELECT id, title, file_path, external_url, download_count FROM documents ORDER BY id ASC').all();
+    const groups = new Map();
+    for (const d of allDocs) {
+      const key = `${String(d.title || '').trim().toLowerCase()}||${String(d.file_path || '').trim()}||${String(d.external_url || '').trim()}`;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(d);
+    }
+    for (const list of groups.values()) {
+      if (list.length <= 1) continue;
+      list.sort((a, b) => (b.download_count || 0) - (a.download_count || 0) || (a.id - b.id));
+      const keeper = list[0];
+      const totalDownloads = list.reduce((sum, item) => sum + (Number(item.download_count) || 0), 0);
+      await wrapper.prepare('UPDATE documents SET download_count = ? WHERE id = ?').run(totalDownloads, keeper.id);
+      for (let i = 1; i < list.length; i++) {
+        await wrapper.prepare('DELETE FROM documents WHERE id = ?').run(list[i].id);
+      }
+    }
+    await upsert('dedup_documents_2026_12_v1', '1');
+  }
+
+  // 2026-12: Mở lại hộp thư Hỏi đáp công khai (chạy 1 lần; bác sĩ vẫn tắt/mở tự do trong /admin)
+  const reopenQuestionsMigrated = await wrapper.prepare("SELECT value FROM settings WHERE key = 'reopen_questions_2026_12_v1'").get();
+  if (!reopenQuestionsMigrated) {
+    await upsert('allow_questions', '1');
+    await upsert('reopen_questions_2026_12_v1', '1');
+  }
+
   if (!wrapper.isCloud) {
     wrapper.flushSync();
     if (!global.__dbFlushHooked) {

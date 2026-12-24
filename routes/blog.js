@@ -445,6 +445,68 @@ const AESTHETIC_STUDY_MODULES = [
   }
 ];
 
+const NOT_PLACEHOLDER_GDRIVE_SQL = "NOT (TRIM(REPLACE(REPLACE(COALESCE(content, ''), char(13), ''), char(10), '')) LIKE '[gdrive:%]' AND LENGTH(TRIM(REPLACE(REPLACE(COALESCE(content, ''), char(13), ''), char(10), ''))) <= 120)";
+const NOT_PLACEHOLDER_GDRIVE_P_SQL = "NOT (TRIM(REPLACE(REPLACE(COALESCE(p.content, ''), char(13), ''), char(10), '')) LIKE '[gdrive:%]' AND LENGTH(TRIM(REPLACE(REPLACE(COALESCE(p.content, ''), char(13), ''), char(10), ''))) <= 120)";
+
+function isPlaceholderGdriveContent(content) {
+  const s = String(content || '').replace(/\r|\n/g, '').trim();
+  return /^\[gdrive:[a-zA-Z0-9_-]{10,80}\]$/i.test(s);
+}
+
+function dedupeDocuments(rows) {
+  const seen = new Map();
+  for (const r of (rows || [])) {
+    const key = `${String(r.title || '').trim().toLowerCase()}||${String(r.file_path || '').trim()}||${String(r.external_url || '').trim()}`;
+    if (!seen.has(key)) {
+      seen.set(key, r);
+    } else {
+      const prev = seen.get(key);
+      if ((Number(r.download_count) || 0) > (Number(prev.download_count) || 0)) {
+        seen.set(key, r);
+      }
+    }
+  }
+  return [...seen.values()];
+}
+
+const DERM_CATALOG_META = {
+  'bolognia': { needGroup: 'nen-tang', topic: 'nen-tang', audience: 'bac-si', level: 'sau-dai-hoc', keywords: 'bolognia dermatology dai giao trinh nen tang da lieu srs mcq hinh anh' },
+  'rook': { needGroup: 'nen-tang', topic: 'nen-tang', audience: 'bac-si', level: 'sau-dai-hoc', keywords: 'rook textbook dermatology 2024 dai giao trinh nen tang da lieu ban dich' },
+  'fitzpatrick': { needGroup: 'nen-tang', topic: 'nen-tang', audience: 'bac-si', level: 'sau-dai-hoc', keywords: 'fitzpatrick dermatology 9e dai giao trinh nen tang da lieu srs mcq' },
+  'gia-lap-lam-sang': { needGroup: 'luyen-ca', topic: 'ca-lam-sang', audience: 'bac-si', level: 'sau-dai-hoc', keywords: 'gia lap lam sang clinical simulation ca benh tham dinh 100 cases dermatology' },
+  'sti-clinic-pro': { needGroup: 'luyen-ca', topic: 'ca-lam-sang', extraTopics: ['sti-nhiem-trung'], audience: 'bac-si', level: 'sau-dai-hoc', keywords: 'sti clinic pro hoa lieu phong kham giang mai lau chlamydia hpv cdc who byt' },
+  '100-ca-lam-sang-da-lieu': { needGroup: 'luyen-ca', topic: 'ca-lam-sang', audience: 'bac-si', level: 'co-ban', keywords: '100 ca lam sang da lieu morris jones cases in dermatology trac nghiem mcq' },
+  'dermatology-diaries': { needGroup: 'luyen-ca', topic: 'ca-lam-sang', audience: 'bac-si', level: 'co-ban', keywords: 'dermatology diaries 100 ca lam sang jeong hinh anh spot test osce' },
+  'benh-ly-mong': { needGroup: 'chuyen-de', topic: 'mong-toc', audience: 'bac-si', level: 'chuyen-sau', keywords: 'benh ly mong baran nail disorders onychomycosis sinh thiet phau thuat mong' },
+  'nail-disorders-singal': { needGroup: 'chuyen-de', topic: 'mong-toc', audience: 'bac-si', level: 'chuyen-sau', keywords: 'nail disorders singal benh ly mong toan dien onychoscopy vay nen lichen' },
+  'phau-thuat-mong-richert': { needGroup: 'chuyen-de', topic: 'mong-toc', audience: 'bac-si', level: 'chuyen-sau', keywords: 'phau thuat mong nail surgery richert haneke ngoai khoa mong vo cam' },
+  'benh-ly-mong-nhi-khoa-baran': { needGroup: 'chuyen-de', topic: 'mong-toc', extraTopics: ['sac-to-nhi'], audience: 'bac-si', level: 'chuyen-sau', keywords: 'benh ly mong nhi khoa pediatric nail disorders baran tre em melanonychia' },
+  'benh-ly-toc-da-dau': { needGroup: 'chuyen-de', topic: 'mong-toc', audience: 'bac-si', level: 'chuyen-sau', keywords: 'benh ly toc da dau hair scalp dawber rung toc trichology nam toc' },
+  'nhiem-trung-da': { needGroup: 'chuyen-de', topic: 'sti-nhiem-trung', audience: 'bac-si', level: 'sau-dai-hoc', keywords: 'nhiem trung da skin infections hall vi khuan nam virus ky sinh trung sti' },
+  'da-lieu-std-sardana': { needGroup: 'chuyen-de', topic: 'sti-nhiem-trung', audience: 'bac-si', level: 'sau-dai-hoc', keywords: 'da lieu std sardana sexually transmitted diseases hiv sti nam phong lao da' },
+  'harper-da-lieu-nhi': { needGroup: 'chuyen-de', topic: 'sac-to-nhi', audience: 'bac-si', level: 'chuyen-sau', keywords: 'harper da lieu nhi khoa pediatric dermatology so sinh viem da co dia u mau' },
+  'tang-sac-to-rigopoulos': { needGroup: 'chuyen-de', topic: 'sac-to-nhi', audience: 'bac-si', level: 'chuyen-sau', keywords: 'tang sac to da hyperpigmentation rigopoulos ram ma nam melanin wood laser' },
+  'giam-sac-to-nicolaidou': { needGroup: 'chuyen-de', topic: 'sac-to-nhi', audience: 'bac-si', level: 'chuyen-sau', keywords: 'giam sac to da hypopigmentation nicolaidou bach bien vitiligo bach tang phong' }
+};
+
+const INTERNAL_CATALOG_META = {
+  'harrison': { topic: 'noi-khoa', audience: 'bac-si', level: 'sau-dai-hoc', keywords: 'harrison internal medicine 2025 noi khoa dai giao trinh srs mcq' },
+  'nckh': { topic: 'nckh', audience: 'bac-si', level: 'co-ban', keywords: 'nckh academy nghien cuu khoa hoc pico finer jamovi imrad strobe' },
+  'acls': { topic: 'cap-cuu', audience: 'bac-si', level: 'co-ban', keywords: 'acls 2025 2026 hoi sinh tim phoi cap cuu aha erc ilcor 5h 5t' },
+  'cap-cuu-115': { topic: 'cap-cuu', audience: 'bac-si', level: 'sau-dai-hoc', keywords: 'cap cuu 115 emergency medicine ecg stemi soc phan ve dot quy gia lap' }
+};
+
+const AESTHETIC_CATALOG_META = {
+  'botulinum-toxin-benedetto': { topic: 'tham-my', audience: 'bac-si', level: 'sau-dai-hoc', keywords: 'botulinum toxin botox benedetto giai phau co gia lap tiem ona abo inco' },
+  'chat-lam-day-filler': { topic: 'tham-my', audience: 'bac-si', level: 'sau-dai-hoc', keywords: 'dermal fillers chat lam day ha tiem filler giai phau vung mat bien chung' },
+  'dieu-chinh-filler-chao-cotofana': { topic: 'tham-my', audience: 'bac-si', level: 'chuyen-sau', keywords: 'adapting dermal fillers chao cotofana 2022 phan lop da chau a bien chung' },
+  'laser-da-lieu': { topic: 'tham-my', audience: 'bac-si', level: 'chuyen-sau', keywords: 'laser dermatology lee 2020 da chau a pih nam seo quang nhiet chon loc' }
+};
+
+for (const b of DERM_STUDY_BOOKS) Object.assign(b, DERM_CATALOG_META[b.slug] || { needGroup: 'chuyen-de', topic: 'nen-tang', audience: 'bac-si', level: 'sau-dai-hoc', keywords: '' });
+for (const m of INTERNAL_MED_MODULES) Object.assign(m, INTERNAL_CATALOG_META[m.slug] || { topic: 'noi-khoa', audience: 'bac-si', level: 'sau-dai-hoc', keywords: '' });
+for (const m of AESTHETIC_STUDY_MODULES) Object.assign(m, AESTHETIC_CATALOG_META[m.slug] || { topic: 'tham-my', audience: 'bac-si', level: 'sau-dai-hoc', keywords: '' });
+
 const asyncHandler = fn => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
 
 function resolveUploadFilePath(req, urlPath) {
@@ -479,21 +541,21 @@ router.use(asyncHandler(async (req, res, next) => {
       {
         sql: `
           SELECT c.*, COUNT(p.id) as post_count 
-          FROM categories c LEFT JOIN posts p ON c.id = p.category_id AND p.status = 'published'
+          FROM categories c LEFT JOIN posts p ON c.id = p.category_id AND p.status = 'published' AND ${NOT_PLACEHOLDER_GDRIVE_P_SQL}
           GROUP BY c.id ORDER BY c.sort_order, c.id
         `
       },
       {
         sql: `
           SELECT id, title, slug, cover_image, published_at, view_count
-          FROM posts WHERE status = 'published'
+          FROM posts WHERE status = 'published' AND ${NOT_PLACEHOLDER_GDRIVE_SQL}
           ORDER BY published_at DESC LIMIT 8
         `
       },
       {
         sql: `
           SELECT id, title, slug, cover_image, published_at, view_count
-          FROM posts WHERE status = 'published'
+          FROM posts WHERE status = 'published' AND ${NOT_PLACEHOLDER_GDRIVE_SQL}
           ORDER BY view_count DESC, published_at DESC LIMIT 8
         `
       }
@@ -535,7 +597,7 @@ router.get('/sitemap.xml', asyncHandler(async (req, res) => {
   const baseUrl = res.locals.baseUrl || '';
   const xml = await siteCache.getOrLoad('sitemap:' + baseUrl, 300000, async () => {
     const [posts, cats] = await db.batch([
-      { sql: "SELECT slug, updated_at, published_at FROM posts WHERE status = 'published' ORDER BY published_at DESC" },
+      { sql: `SELECT slug, updated_at, published_at FROM posts WHERE status = 'published' AND ${NOT_PLACEHOLDER_GDRIVE_SQL} ORDER BY published_at DESC` },
       { sql: 'SELECT slug FROM categories' }
     ]);
 
@@ -585,7 +647,7 @@ router.get('/', asyncHandler(async (req, res) => {
           FROM posts p
           LEFT JOIN categories c ON p.category_id = c.id
           LEFT JOIN users u ON p.author_id = u.id
-          WHERE p.status = 'published' AND p.is_pinned = 1
+          WHERE p.status = 'published' AND p.is_pinned = 1 AND ${NOT_PLACEHOLDER_GDRIVE_P_SQL}
           ORDER BY p.published_at DESC LIMIT 3
         `
       },
@@ -597,7 +659,7 @@ router.get('/', asyncHandler(async (req, res) => {
                    ROW_NUMBER() OVER (PARTITION BY p.category_id ORDER BY p.is_pinned DESC, p.published_at DESC) as rn
             FROM posts p
             LEFT JOIN users u ON p.author_id = u.id
-            WHERE p.status = 'published' AND p.category_id IS NOT NULL
+            WHERE p.status = 'published' AND p.category_id IS NOT NULL AND ${NOT_PLACEHOLDER_GDRIVE_P_SQL}
           ) ranked WHERE rn <= 5 ORDER BY is_pinned DESC, published_at DESC
         `
       },
@@ -607,14 +669,14 @@ router.get('/', asyncHandler(async (req, res) => {
                  u.display_name as author_name
           FROM posts p
           LEFT JOIN users u ON p.author_id = u.id
-          WHERE p.status = 'published' AND p.category_id IS NULL
+          WHERE p.status = 'published' AND p.category_id IS NULL AND ${NOT_PLACEHOLDER_GDRIVE_P_SQL}
           ORDER BY p.published_at DESC LIMIT 5
         `
       },
       {
         sql: `
           SELECT id, title, description, file_path, file_name, file_size, file_type, external_url, category, download_count, created_at
-          FROM documents ORDER BY created_at DESC LIMIT 6
+          FROM documents ORDER BY created_at DESC, id ASC LIMIT 24
         `
       }
     ]);
@@ -629,7 +691,7 @@ router.get('/', asyncHandler(async (req, res) => {
       pinnedPosts,
       byCat,
       uncategorizedPosts,
-      latestDocuments
+      latestDocuments: dedupeDocuments(latestDocuments).slice(0, 6)
     };
   });
 
@@ -711,7 +773,7 @@ router.get('/category/guideline-moi', asyncHandler(async (req, res) => {
       FROM posts p 
       LEFT JOIN categories c ON p.category_id = c.id 
       LEFT JOIN users u ON p.author_id = u.id
-      WHERE p.status = 'published' AND p.category_id = ?
+      WHERE p.status = 'published' AND p.category_id = ? AND ${NOT_PLACEHOLDER_GDRIVE_P_SQL}
       ORDER BY p.is_pinned DESC, p.published_at DESC
     `).all(category.id);
   }
@@ -744,7 +806,7 @@ router.get('/category/:slug', asyncHandler(async (req, res) => {
 
   const [countRows, posts] = await db.batch([
     {
-      sql: "SELECT COUNT(*) as count FROM posts WHERE status = 'published' AND category_id = ?",
+      sql: `SELECT COUNT(*) as count FROM posts WHERE status = 'published' AND category_id = ? AND ${NOT_PLACEHOLDER_GDRIVE_SQL}`,
       args: [category.id]
     },
     {
@@ -755,7 +817,7 @@ router.get('/category/:slug', asyncHandler(async (req, res) => {
         FROM posts p 
         LEFT JOIN categories c ON p.category_id = c.id 
         LEFT JOIN users u ON p.author_id = u.id
-        WHERE p.status = 'published' AND p.category_id = ?
+        WHERE p.status = 'published' AND p.category_id = ? AND ${NOT_PLACEHOLDER_GDRIVE_P_SQL}
         ORDER BY p.is_pinned DESC, p.published_at DESC
         LIMIT ? OFFSET ?
       `,
@@ -808,12 +870,12 @@ router.get('/post/:slug', asyncHandler(async (req, res) => {
     WHERE p.slug = ? AND p.status = 'published'
   `).get(req.params.slug);
 
-  if (!post) {
+  if (!post || isPlaceholderGdriveContent(post.content)) {
     const slugParam = String(req.params.slug || '');
     if (LEGACY_POST_REDIRECTS[slugParam]) {
       return res.redirect(301, LEGACY_POST_REDIRECTS[slugParam]);
     }
-    if (/^bai-viet-co-nhung-google-drive-\d+$/.test(slugParam)) {
+    if (/^bai-viet-co-nhung-google-drive-\d+$/.test(slugParam) || (post && isPlaceholderGdriveContent(post.content))) {
       return res.redirect(301, '/documents');
     }
     return res.status(404).render('error', { title: 'Không tìm thấy', message: 'Bài viết không tồn tại.' });
@@ -940,7 +1002,7 @@ router.get('/documents', asyncHandler(async (req, res) => {
     documents = await db.prepare('SELECT * FROM documents ORDER BY created_at DESC, id DESC').all();
   }
 
-  documents = documents.map(d => {
+  documents = dedupeDocuments(documents).map(d => {
     const drive = d.external_url ? extractDriveInfo(d.external_url) : { isDrive: false };
     return { ...d, drive };
   });
@@ -1095,7 +1157,7 @@ router.get('/search', asyncHandler(async (req, res) => {
       FROM posts p 
       LEFT JOIN categories c ON p.category_id = c.id 
       LEFT JOIN users u ON p.author_id = u.id
-      WHERE p.status = 'published' AND (p.title LIKE ? OR p.content LIKE ? OR p.excerpt LIKE ?)
+      WHERE p.status = 'published' AND ${NOT_PLACEHOLDER_GDRIVE_P_SQL} AND (p.title LIKE ? OR p.content LIKE ? OR p.excerpt LIKE ?)
       ORDER BY p.published_at DESC
     `).all(`%${q}%`, `%${q}%`, `%${q}%`);
   }
