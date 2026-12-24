@@ -1,4 +1,5 @@
 const express = require('express');
+const crypto = require('crypto');
 const { remoteTracks } = require('../services/assetProxy');
 const fs = require('fs');
 const path = require('path');
@@ -66,6 +67,16 @@ router.get('/focus-music', asyncHandler(async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   res.json({ tracks });
 }));
+
+function requireMuseQaToken(req, res, next) {
+  const expected = process.env.MUSE_QA_TOKEN || '';
+  const given = String(req.headers.authorization || '').replace(/^Bearer\s+/i, '');
+  if (!expected) return res.status(503).json({ error: 'Muse Q&A chưa được cấu hình.' });
+  const a = Buffer.from(given); const b = Buffer.from(expected);
+  if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) return res.status(401).json({ error: 'Không có quyền.' });
+  res.setHeader('Cache-Control', 'no-store');
+  next();
+}
 
 function isJsonRequest(req) {
   return (req.headers['content-type'] || '').includes('application/json');
@@ -153,9 +164,9 @@ router.post('/questions', publicSubmissionLimiter, asyncHandler(async (req, res)
   const cleanSpec = String(specialty || 'Nội khoa').trim().slice(0, 60);
   const cleanQuestion = String(question || '').trim().slice(0, 3000);
 
-  if (!cleanName || !cleanQuestion) {
+  if (!cleanName || !cleanQuestion || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cleanContact)) {
     if (isJsonRequest(req)) {
-      return res.status(400).json({ error: 'Vui lòng nhập tên và nội dung câu hỏi.' });
+      return res.status(400).json({ error: 'Vui lòng nhập tên, email hợp lệ và nội dung câu hỏi.' });
     }
     return res.redirect('/hoi-dap?error=missing');
   }
@@ -169,6 +180,38 @@ router.post('/questions', publicSubmissionLimiter, asyncHandler(async (req, res)
     return res.json({ success: true, message: 'Câu hỏi đã được gửi tới bác sĩ.' });
   }
   res.redirect('/hoi-dap?sent=1');
+}));
+
+
+// Muse Q&A workflow: Muse drafts, BS. Lam approves in chat, Muse sends email, then marks sent.
+router.get('/muse/questions/pending', requireMuseQaToken, asyncHandler(async (req, res) => {
+  const questions = await db.prepare(`SELECT id, sender_name, sender_contact, specialty, question, created_at
+    FROM questions WHERE status = 'pending' AND (draft_answer IS NULL OR draft_answer = '')
+    ORDER BY created_at ASC LIMIT 20`).all();
+  res.json({ questions });
+}));
+
+router.post('/muse/questions/:id/draft', requireMuseQaToken, asyncHandler(async (req, res) => {
+  const draft = String(req.body.draft_answer || '').trim().slice(0, 12000);
+  if (!draft) return res.status(400).json({ error: 'Thiếu bản nháp.' });
+  const q = await db.prepare('SELECT id, status FROM questions WHERE id = ?').get(req.params.id);
+  if (!q) return res.status(404).json({ error: 'Không tìm thấy câu hỏi.' });
+  if (q.status !== 'pending') return res.status(409).json({ error: 'Câu hỏi không còn chờ xử lý.' });
+  await db.prepare(`UPDATE questions SET draft_answer = ?, draft_created_at = CURRENT_TIMESTAMP WHERE id = ?`).run(draft, req.params.id);
+  res.json({ success: true, id: Number(req.params.id), status: 'awaiting_doctor_approval' });
+}));
+
+router.post('/muse/questions/:id/mark-sent', requireMuseQaToken, asyncHandler(async (req, res) => {
+  const answer = String(req.body.answer || '').trim().slice(0, 12000);
+  const isPublic = req.body.is_public ? 1 : 0;
+  if (!answer) return res.status(400).json({ error: 'Thiếu câu trả lời đã duyệt.' });
+  const q = await db.prepare('SELECT id, status, sent_at FROM questions WHERE id = ?').get(req.params.id);
+  if (!q) return res.status(404).json({ error: 'Không tìm thấy câu hỏi.' });
+  if (q.sent_at) return res.json({ success: true, id: Number(req.params.id), already_sent: true });
+  await db.prepare(`UPDATE questions SET answer = ?, is_public = ?, status = 'answered',
+    answered_at = CURRENT_TIMESTAMP, approved_at = CURRENT_TIMESTAMP, sent_at = CURRENT_TIMESTAMP WHERE id = ?`)
+    .run(answer, isPublic, req.params.id);
+  res.json({ success: true, id: Number(req.params.id), status: 'answered' });
 }));
 
 router.get('/tts/vi', ttsLimiter, asyncHandler(async (req, res) => {

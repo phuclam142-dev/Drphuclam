@@ -402,6 +402,10 @@ async function initDb() {
   await safeAlter("ALTER TABLE posts ADD COLUMN key_takeaways TEXT DEFAULT ''");
   await safeAlter("ALTER TABLE posts ADD COLUMN medical_references TEXT DEFAULT ''");
   await safeAlter("ALTER TABLE posts ADD COLUMN reviewed_at DATETIME");
+  await safeAlter("ALTER TABLE questions ADD COLUMN draft_answer TEXT DEFAULT ''");
+  await safeAlter("ALTER TABLE questions ADD COLUMN draft_created_at DATETIME");
+  await safeAlter("ALTER TABLE questions ADD COLUMN approved_at DATETIME");
+  await safeAlter("ALTER TABLE questions ADD COLUMN sent_at DATETIME");
 
   await wrapper.exec(`
     CREATE INDEX IF NOT EXISTS idx_posts_status ON posts(status);

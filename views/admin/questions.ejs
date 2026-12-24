@@ -25,13 +25,14 @@
         <small style="color: var(--text-muted);"><%= q.specialty %> · <%= new Date(q.created_at).toLocaleDateString('vi-VN') %></small>
       </div>
 
+      <% if (q.draft_answer && q.status === 'pending') { %><p style="color:var(--accent);font-size:.85rem;">Bản nháp Muse đã soạn, đang chờ bác sĩ duyệt trong Muse.</p><% } %>
       <p style="font-weight: 600; margin-bottom: 0.75rem; color: var(--text);">Câu hỏi: <%= q.question %></p>
 
       <form method="POST" action="/admin/questions/<%= q.id %>/answer">
         <input type="hidden" name="_csrf" value="<%= csrfToken %>">
         <div class="form-group">
           <label>Câu trả lời của bác sĩ</label>
-          <textarea name="answer" rows="3" required placeholder="Nhập giải đáp chuyên môn..."><%= q.answer || '' %></textarea>
+          <textarea name="answer" rows="3" required placeholder="Nhập giải đáp chuyên môn..."><%= q.answer || q.draft_answer || '' %></textarea>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem;">
           <label style="display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.875rem; cursor: pointer;">
