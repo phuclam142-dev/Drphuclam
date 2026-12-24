@@ -27,6 +27,11 @@ const {
   markAppOrderPaid
 } = require('../services/paymentService');
 const { getWorkerStatus } = require('./dichSachOrders');
+const {
+  getTelegramConfig,
+  registerWebhookAndCommands,
+  sendMessage: sendTgMessage
+} = require('../services/telegramBot');
 const siteCache = require('../services/siteCache');
 const {
   extractDriveInfo,
@@ -962,6 +967,79 @@ router.post('/orders/app/create-key', asyncHandler(async (req, res) => {
 router.post('/orders/app/:id/delete', asyncHandler(async (req, res) => {
   await db.prepare('DELETE FROM app_orders WHERE id = ?').run(req.params.id);
   res.redirect('/admin/orders?success=app_deleted');
+}));
+
+// === BOT TELEGRAM PHỤC VỤ BẠN ĐỌC ===
+
+router.get('/telegram', asyncHandler(async (req, res) => {
+  const tgCfg = await getTelegramConfig(db);
+  const totalUsersRow = await db.prepare('SELECT COUNT(*) as c FROM telegram_users').get().catch(() => ({ c: 0 }));
+  const recentUsers = await db.prepare('SELECT * FROM telegram_users ORDER BY last_seen_at DESC LIMIT 20').all().catch(() => []);
+  const host = req.get('host');
+  const webhookUrl = `${tgCfg.publicBaseUrl || (req.protocol + '://' + host)}/api/telegram/webhook`;
+
+  res.render('admin/telegram', {
+    title: 'Bot Telegram',
+    tgCfg,
+    webhookUrl,
+    totalUsers: (totalUsersRow && totalUsersRow.c) || 0,
+    recentUsers,
+    success: req.query.success || null,
+    error: req.query.error || null,
+    detail: req.query.detail || ''
+  });
+}));
+
+router.post('/telegram/settings', asyncHandler(async (req, res) => {
+  const upsert = (k, v) => db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(k, String(v ?? '').trim());
+  const newToken = String(req.body.telegram_bot_token || '').trim();
+  if (newToken) {
+    await upsert('telegram_bot_token', newToken);
+  }
+  const newSecret = String(req.body.telegram_webhook_secret || '').trim();
+  if (newSecret) {
+    await upsert('telegram_webhook_secret', newSecret);
+  }
+  await upsert('telegram_admin_chat_id', req.body.telegram_admin_chat_id || '');
+  await upsert('telegram_bot_username', String(req.body.telegram_bot_username || '').replace(/^@/, ''));
+  await upsert('telegram_ai_enabled', req.body.telegram_ai_enabled ? '1' : '0');
+  siteCache.invalidateSettings();
+  res.redirect('/admin/telegram?success=saved');
+}));
+
+router.post('/telegram/gen-secret', asyncHandler(async (req, res) => {
+  const secret = crypto.randomBytes(24).toString('base64url');
+  await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run('telegram_webhook_secret', secret);
+  siteCache.invalidateSettings();
+  res.redirect('/admin/telegram?success=secret_generated');
+}));
+
+router.post('/telegram/sync-webhook', asyncHandler(async (req, res) => {
+  const tgCfg = await getTelegramConfig(db);
+  const host = req.get('host');
+  const webhookUrl = `${tgCfg.publicBaseUrl || (req.protocol + '://' + host)}/api/telegram/webhook`;
+  try {
+    const result = await registerWebhookAndCommands(db, webhookUrl);
+    if (!result.webhook || !result.webhook.ok) {
+      const desc = (result.webhook && result.webhook.description) || 'Lỗi không xác định';
+      return res.redirect(`/admin/telegram?error=webhook_failed&detail=${encodeURIComponent(desc)}`);
+    }
+    return res.redirect('/admin/telegram?success=webhook_synced');
+  } catch (err) {
+    return res.redirect(`/admin/telegram?error=webhook_failed&detail=${encodeURIComponent(err.message)}`);
+  }
+}));
+
+router.post('/telegram/test-admin', asyncHandler(async (req, res) => {
+  const tgCfg = await getTelegramConfig(db);
+  if (!tgCfg.botToken || !tgCfg.adminChatId) {
+    return res.redirect('/admin/telegram?error=missing_admin_chat');
+  }
+  const r = await sendTgMessage(tgCfg, tgCfg.adminChatId, '✅ <b>Kết nối Bot Telegram thành công!</b> Bạn sẽ nhận thông báo đơn hàng & câu hỏi mới tại đây.');
+  if (!r || !r.ok) {
+    return res.redirect(`/admin/telegram?error=test_failed&detail=${encodeURIComponent((r && r.description) || 'Gửi thất bại')}`);
+  }
+  return res.redirect('/admin/telegram?success=test_sent');
 }));
 
 module.exports = router;

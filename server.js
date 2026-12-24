@@ -266,6 +266,7 @@ async function startServer() {
   });
 
   // Routes
+  app.use('/api/telegram', require('./routes/telegram'));
   app.use('/api', createPaymentsRouter(sessionMiddleware));
   app.use('/', blogRoutes);
   app.use('/auth', authRoutes);

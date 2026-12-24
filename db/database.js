@@ -444,6 +444,16 @@ async function initDb() {
       active_order_code TEXT DEFAULT '',
       last_seen_at INTEGER NOT NULL
     );
+
+    CREATE TABLE IF NOT EXISTS telegram_users (
+      chat_id TEXT PRIMARY KEY,
+      username TEXT DEFAULT '',
+      first_name TEXT DEFAULT '',
+      state TEXT DEFAULT '',
+      state_meta TEXT DEFAULT '',
+      last_seen_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+      created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+    );
   `);
 
   const safeAlter = async (sql) => { try { await wrapper.exec(sql); } catch (e) { /* already exists */ } };
@@ -456,6 +466,8 @@ async function initDb() {
   await safeAlter("ALTER TABLE questions ADD COLUMN draft_created_at DATETIME");
   await safeAlter("ALTER TABLE questions ADD COLUMN approved_at DATETIME");
   await safeAlter("ALTER TABLE questions ADD COLUMN sent_at DATETIME");
+  await safeAlter("ALTER TABLE book_translation_orders ADD COLUMN telegram_chat_id TEXT DEFAULT ''");
+  await safeAlter("ALTER TABLE app_orders ADD COLUMN telegram_chat_id TEXT DEFAULT ''");
 
   await wrapper.exec(`
     CREATE INDEX IF NOT EXISTS idx_posts_status ON posts(status);

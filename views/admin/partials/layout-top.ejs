@@ -38,6 +38,7 @@
             <span class="nav-badge"><%= pendingOrdersCount %></span>
           <% } %>
         </a></li>
+        <li><a href="/admin/telegram" class="<%= currentPath.startsWith('/admin/telegram') ? 'active' : '' %>">🤖 Bot Telegram</a></li>
         <li><a href="/admin/categories" class="<%= currentPath.startsWith('/admin/categories') ? 'active' : '' %>">📂 Danh mục</a></li>
         <li class="nav-divider"></li>
         <li><a href="/admin/settings" class="<%= currentPath.startsWith('/admin/settings') ? 'active' : '' %>">⚙️ Cài đặt</a></li>

@@ -492,9 +492,10 @@ function createDichSachOrdersRouter(sessionMiddleware) {
     const resultDest = path.join(orderDir, 'result.pdf');
     fs.renameSync(req.file.path, resultDest);
 
-    const resultFilename = sanitizeDownloadFilename(
-      (req.body && req.body.resultFilename) || order.original_filename
-    );
+    const rawResultName = String((req.body && req.body.resultFilename) || '').trim();
+    const resultFilename = rawResultName
+      ? sanitizeDownloadFilename(rawResultName, /\.pdf$/i.test(rawResultName) ? '.pdf' : ' - VN.pdf')
+      : sanitizeDownloadFilename(order.original_filename);
 
     let resultDriveId = '';
     if (await isDriveDirectUploadReady(db)) {
@@ -529,6 +530,15 @@ function createDichSachOrdersRouter(sessionMiddleware) {
     if (order.source_path && fs.existsSync(order.source_path)) {
       try { fs.unlinkSync(order.source_path); } catch { /* ignore */ }
     }
+
+    const completedOrder = await db.prepare('SELECT * FROM book_translation_orders WHERE id = ?').get(order.id);
+    const reqBaseUrl = req.get('host') ? `${req.protocol}://${req.get('host')}` : '';
+    setImmediate(() => {
+      try {
+        const tg = require('../services/telegramBot');
+        tg.notifyBookOrderCompleted(db, completedOrder, reqBaseUrl).catch(() => {});
+      } catch { /* ignore */ }
+    });
 
     res.json({ ok: true, orderCode: code, resultFilename });
   }));

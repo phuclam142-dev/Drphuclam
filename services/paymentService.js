@@ -143,7 +143,7 @@ function appendUnlockCookie(req, res, slug) {
   }
 }
 
-async function markBookOrderPaid(db, orderCode, paymentRef = '') {
+async function markBookOrderPaid(db, orderCode, paymentRef = '', baseUrl = '') {
   const code = String(orderCode || '').trim().toUpperCase();
   const order = await db.prepare('SELECT * FROM book_translation_orders WHERE order_code = ?').get(code);
   if (!order) return null;
@@ -157,12 +157,19 @@ async function markBookOrderPaid(db, orderCode, paymentRef = '') {
           updated_at = CURRENT_TIMESTAMP
       WHERE id = ?
     `).run(String(paymentRef || ''), order.id);
-    return db.prepare('SELECT * FROM book_translation_orders WHERE id = ?').get(order.id);
+    const updated = await db.prepare('SELECT * FROM book_translation_orders WHERE id = ?').get(order.id);
+    setImmediate(() => {
+      try {
+        const tg = require('./telegramBot');
+        tg.notifyBookOrderPaid(db, updated, baseUrl).catch(() => {});
+      } catch { /* ignore */ }
+    });
+    return updated;
   }
   return order;
 }
 
-async function markAppOrderPaid(db, orderCode, paymentRef = '') {
+async function markAppOrderPaid(db, orderCode, paymentRef = '', baseUrl = '') {
   const code = String(orderCode || '').trim().toUpperCase();
   const order = await db.prepare('SELECT * FROM app_orders WHERE order_code = ?').get(code);
   if (!order) return null;
@@ -174,7 +181,14 @@ async function markAppOrderPaid(db, orderCode, paymentRef = '') {
           paid_at = CURRENT_TIMESTAMP
       WHERE id = ?
     `).run(String(paymentRef || ''), order.id);
-    return db.prepare('SELECT * FROM app_orders WHERE id = ?').get(order.id);
+    const updated = await db.prepare('SELECT * FROM app_orders WHERE id = ?').get(order.id);
+    setImmediate(() => {
+      try {
+        const tg = require('./telegramBot');
+        tg.notifyAppOrderPaid(db, updated, baseUrl).catch(() => {});
+      } catch { /* ignore */ }
+    });
+    return updated;
   }
   return order;
 }

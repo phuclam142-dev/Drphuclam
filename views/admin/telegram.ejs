@@ -1,0 +1,111 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1>🤖 Bot Telegram Phục Vụ Bạn Đọc</h1>
+</div>
+
+<% if (success === 'saved') { %>
+  <div class="alert alert-success">Đã lưu cấu hình Bot Telegram!</div>
+<% } else if (success === 'secret_generated') { %>
+  <div class="alert alert-success">Đã tạo Webhook Secret mới. Hãy bấm "Đồng bộ Webhook &amp; Menu lệnh" để cập nhật lên Telegram.</div>
+<% } else if (success === 'webhook_synced') { %>
+  <div class="alert alert-success">Đã đồng bộ Webhook và 8 lệnh tiếng Việt lên Telegram thành công!</div>
+<% } else if (success === 'test_sent') { %>
+  <div class="alert alert-success">Đã gửi tin nhắn thử tới Telegram Admin Chat ID!</div>
+<% } else if (error === 'missing_admin_chat') { %>
+  <div class="alert alert-danger">Vui lòng điền đủ Bot Token và Admin Chat ID trước khi gửi tin thử.</div>
+<% } else if (error === 'webhook_failed' || error === 'test_failed') { %>
+  <div class="alert alert-danger">Thao tác thất bại: <%= detail || 'Vui lòng kiểm tra lại Bot Token / Secret / HTTPS.' %></div>
+<% } %>
+
+<div class="admin-card" style="border-left: 4px solid #0284c7; margin-bottom: 1.5rem;">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+    <h2 style="margin:0;padding:0;border:none;">⚙️ Cấu hình Bot Telegram</h2>
+    <span class="status-badge <%= tgCfg.botToken && tgCfg.webhookSecret ? 'approved' : 'pending' %>">
+      <%= tgCfg.botToken && tgCfg.webhookSecret ? '✓ Đã cấu hình sẵn sàng' : 'Chưa điền đủ Token / Secret' %>
+    </span>
+  </div>
+  <p style="font-size:0.86rem;color:var(--text-muted);margin:0 0 12px;">
+    Webhook URL: <code><%= webhookUrl %></code><br>
+    Hướng dẫn nhanh: mở <code>@BotFather</code> trên Telegram → <code>/newbot</code> → dán Token vào ô bên dưới → tạo Secret → bấm <strong>Đồng bộ Webhook &amp; Menu lệnh</strong>.
+  </p>
+
+  <form method="POST" action="/admin/telegram/settings">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <div class="admin-form-grid">
+      <div class="form-group">
+        <label>Telegram Bot Token <%= tgCfg.botToken ? '(đã lưu — để trống nếu giữ nguyên)' : '' %></label>
+        <input type="password" name="telegram_bot_token" placeholder="<%= tgCfg.botToken ? '•••••••• (đã lưu)' : '123456:ABC-DEF...' %>">
+      </div>
+      <div class="form-group">
+        <label>Username bot (không kèm @ — để hiện nút trên website)</label>
+        <input type="text" name="telegram_bot_username" value="<%= tgCfg.botUsername %>" placeholder="BsLamYKhoaBot">
+      </div>
+    </div>
+    <div class="admin-form-grid">
+      <div class="form-group">
+        <label>Webhook Secret Token <%= tgCfg.webhookSecret ? '(đã lưu)' : '' %></label>
+        <input type="text" name="telegram_webhook_secret" value="<%= tgCfg.webhookSecret %>" placeholder="Nhấn nút tạo ngẫu nhiên bên dưới">
+      </div>
+      <div class="form-group">
+        <label>Admin Chat ID (để nhận báo đơn hàng &amp; câu hỏi mới)</label>
+        <input type="text" name="telegram_admin_chat_id" value="<%= tgCfg.adminChatId %>" placeholder="VD: 123456789 (lấy từ @userinfobot)">
+      </div>
+    </div>
+    <div class="form-group">
+      <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+        <input type="checkbox" name="telegram_ai_enabled" value="1" style="width:auto;" <%= tgCfg.aiEnabled ? 'checked' : '' %>>
+        <span>Bật trả lời AI ngắn gọn (Gemini) khi bạn đọc đặt câu hỏi không khớp bài viết/Guideline</span>
+      </label>
+    </div>
+    <button type="submit" class="btn btn-primary">💾 Lưu cấu hình Bot</button>
+  </form>
+
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
+    <form method="POST" action="/admin/telegram/gen-secret" style="margin:0;">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <button type="submit" class="btn">🔑 Tạo Secret ngẫu nhiên</button>
+    </form>
+    <form method="POST" action="/admin/telegram/sync-webhook" style="margin:0;">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <button type="submit" class="btn btn-primary">🔄 Đồng bộ Webhook &amp; Menu lệnh</button>
+    </form>
+    <form method="POST" action="/admin/telegram/test-admin" style="margin:0;">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <button type="submit" class="btn">📩 Gửi tin thử tới Admin</button>
+    </form>
+  </div>
+</div>
+
+<div class="admin-card">
+  <h2>👥 Bạn đọc đã dùng Bot (<%= totalUsers %>)</h2>
+  <div style="overflow-x:auto;">
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th>Chat ID</th>
+          <th>Tên</th>
+          <th>Username</th>
+          <th>Trạng thái</th>
+          <th>Hoạt động gần nhất</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% if (!recentUsers.length) { %>
+          <tr><td colspan="5" style="text-align:center;color:var(--text-muted);">Chưa có bạn đọc nào tương tác với bot.</td></tr>
+        <% } %>
+        <% recentUsers.forEach(u => { %>
+          <tr>
+            <td><code><%= u.chat_id %></code></td>
+            <td><%= u.first_name || '' %></td>
+            <td><%= u.username ? '@' + u.username : '—' %></td>
+            <td><%= u.state || '—' %></td>
+            <td><%= u.last_seen_at || '' %></td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<%- include('partials/layout-bottom') %>

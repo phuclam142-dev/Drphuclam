@@ -182,6 +182,13 @@ router.post('/questions', publicSubmissionLimiter, asyncHandler(async (req, res)
     VALUES (?, ?, ?, ?, 'pending', 0)
   `).run(cleanName, cleanContact, cleanSpec, cleanQuestion);
 
+  setImmediate(() => {
+    try {
+      const tg = require('../services/telegramBot');
+      tg.notifyAdminNewQuestion(db, { senderName: cleanName, specialty: cleanSpec, question: cleanQuestion }).catch(() => {});
+    } catch { /* ignore */ }
+  });
+
   if (isJsonRequest(req)) {
     return res.json({ success: true, message: 'Câu hỏi đã được gửi tới bác sĩ.' });
   }
