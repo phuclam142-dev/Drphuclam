@@ -539,7 +539,11 @@
       </div>
 
       <div class="card">
-        <h2>4. Thẻ tương tác Tầm soát 5H – 5T (Bấm từng thẻ để xem xử trí)</h2>
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+          <h2 style="margin:0;border:none;padding:0;">4. Thẻ tương tác Tầm soát 5H – 5T (Bấm từng thẻ để xem xử trí)</h2>
+          <button type="button" class="btn btn-outline" id="ht-recall-toggle" style="padding:5px 11px;font-size:0.8rem;" onclick="toggleHtRecallMode()">🧠 Chế độ Tự gợi nhớ (Active Recall)</button>
+        </div>
+        <p id="ht-recall-hint" style="display:none;margin:0 0 10px;font-size:0.84rem;color:#0f766e;background:#f0fdfa;padding:7px 10px;border-radius:6px;border-left:3px solid #0d7377;">Tự nghĩ gợi ý chẩn đoán &amp; xử trí trong đầu trước khi bấm mở từng thẻ, sau đó chấm mức nhớ (SM-2) bên trong thẻ.</p>
         <div class="ht-grid" id="ht-grid"></div>
       </div>
 
@@ -594,10 +598,11 @@
     <section id="part2" class="tab-panel">
       <div class="case-layout">
         <aside class="case-sidebar">
-          <div style="font-weight:700;color:var(--primary);margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;">
+          <div style="font-weight:700;color:var(--primary);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;">
             <span>Danh sách 12 Ca lâm sàng</span>
             <button class="btn btn-secondary" style="padding:4px 8px;font-size:0.75rem;" onclick="resetAllProgress()">Làm lại tất cả</button>
           </div>
+          <button type="button" class="btn" id="smart-session-btn" style="width:100%;margin-bottom:8px;padding:7px 10px;font-size:0.8rem;background:#0d7377;" onclick="startSmartSession()">🧠 Phiên học thông minh (Trộn chủ đề)</button>
           <div id="case-list"></div>
         </aside>
 
@@ -638,15 +643,21 @@
           </div>
 
           <div class="scenario-box" id="scenario-text"></div>
+          <div id="nl-schema-banner"></div>
+          <div id="nl-retry-banner"></div>
           <div class="question-text" id="question-text"></div>
+          <div id="nl-conf-slot"></div>
           <div class="options-list" id="options-list"></div>
 
           <div class="feedback-box" id="feedback-box">
             <div id="feedback-title" style="font-weight:700;margin-bottom:6px;"></div>
+            <div id="nl-hyper-slot"></div>
             <div id="feedback-detail" style="font-size:0.92rem;"></div>
+            <div id="nl-feedback-srs"></div>
             <div class="btn-row">
               <button class="btn" id="next-step-btn" onclick="nextStep()">Bước tiếp theo →</button>
               <button class="btn btn-outline" onclick="sendLessonToReflection()">+ Lưu bài học vào Phần 3 (Tự suy ngẫm)</button>
+              <button class="btn btn-secondary" type="button" onclick="if(window.__aclsNeuro)window.__aclsNeuro.openEndSessionModal()">🌙 Chốt phiên &amp; NSDR 10p</button>
             </div>
           </div>
         </div>
@@ -700,6 +711,7 @@
       </div>
     </section>
   </main>
+  <script src="/js/neuro-learning.js"></script>
   <script>
     // ==================== DATA: 5H - 5T ====================
     const HT_DATA = [
@@ -1551,20 +1563,109 @@
     });
 
     // ==================== RENDER PART 1: 5H-5T ====================
+    let htRecallMode = false;
+    const HT_PRIMING = {
+      "Sốc được / Kháng trị": "Ưu tiên sốc sớm → ép tim liên tục → Adrenaline sau sốc 2 → Amiodarone/Lidocaine sau sốc 3.",
+      "Không sốc được": "Adrenaline 1 mg IV/IO sớm nhất có thể + rà nhanh 5H–5T bằng POCUS.",
+      "Rối loạn nhịp có mạch": "Áp dụng CASH trước: có dấu hiệu không ổn định thì xử trí cấp cứu ngay (sốc đồng bộ / Atropine-TCP).",
+      "Post-ROSC": "Giữ SpO₂ 94–98%, EtCO₂ 35–45, MAP ≥ 65, ECG 12 chuyển đạo sớm."
+    };
+    let selectedConfidence = "medium";
+    let lastHyperByKey = {};
+    let smartOrder = null;
+    let neuro = null;
+
+    function initNeuro() {
+      if (!window.NeuroLearn) return;
+      neuro = window.NeuroLearn.create({
+        appId: "acls-2025",
+        appTitle: "Thực hành ACLS 2025–2026",
+        focusHideSelectors: ["header", ".case-sidebar"],
+        onStartSmartSession: startSmartSession,
+        onSelectDueItem: function (itemId) {
+          const id = String(itemId || "");
+          if (id.startsWith("ht_")) {
+            document.querySelector('[data-tab="part1"]').click();
+            return;
+          }
+          const m = id.match(/^(.+)_(\d+)$/);
+          if (m) {
+            const cIdx = CASES.findIndex(c => c.id === m[1]);
+            if (cIdx >= 0) {
+              document.querySelector('[data-tab="part2"]').click();
+              currentCaseIdx = cIdx;
+              currentStepIdx = Math.min(parseInt(m[2], 10) || 0, CASES[cIdx].steps.length - 1);
+              renderCaseList();
+              renderCurrentStep();
+              return;
+            }
+          }
+          const cIdx2 = CASES.findIndex(c => c.id === id);
+          if (cIdx2 >= 0) {
+            document.querySelector('[data-tab="part2"]').click();
+            selectCase(cIdx2);
+          }
+        }
+      });
+      window.__aclsNeuro = neuro;
+    }
+
+    function toggleHtRecallMode() {
+      htRecallMode = !htRecallMode;
+      const btn = document.getElementById("ht-recall-toggle");
+      const hint = document.getElementById("ht-recall-hint");
+      if (btn) btn.textContent = htRecallMode ? "✓ Đang bật Tự gợi nhớ (bấm để tắt)" : "🧠 Chế độ Tự gợi nhớ (Active Recall)";
+      if (hint) hint.style.display = htRecallMode ? "block" : "none";
+      renderHT();
+    }
+
     function renderHT() {
       const grid = document.getElementById("ht-grid");
-      grid.innerHTML = HT_DATA.map((item, idx) => `
-        <div class="ht-card" onclick="this.classList.toggle('open')">
+      grid.innerHTML = HT_DATA.map((item) => {
+        const srsId = "ht_" + item.code;
+        const badge = neuro ? neuro.badgeHtml(srsId) : "";
+        const srsBar = neuro ? neuro.renderSrsRatingHtml(srsId, "Gợi nhớ " + item.code + ":") : "";
+        return `
+        <div class="ht-card" data-ht-id="${srsId}" onclick="if(event.target.closest('.nl-srs-bar'))return;this.classList.toggle('open')">
           <div class="ht-head">
-            <span>${item.code}: ${item.name}</span>
+            <span>${item.code}: ${htRecallMode ? "<em>(Tự nhớ tên &amp; xử trí rồi bấm mở)</em>" : item.name}</span>
             <span style="font-size:0.8rem;color:var(--accent);">▼</span>
           </div>
+          <div style="margin-top:4px;">${badge}</div>
           <div class="ht-body">
+            ${htRecallMode ? `<div><strong>Nguyên nhân:</strong> ${item.name}</div>` : ""}
             <div><strong>Gợi ý / POCUS:</strong> ${item.hint}</div>
             <div style="margin-top:4px;"><strong>Xử trí:</strong> ${item.action}</div>
+            ${srsBar}
           </div>
         </div>
-      `).join("");
+      `;
+      }).join("");
+      if (neuro) {
+        grid.querySelectorAll(".ht-card").forEach(cardEl => {
+          const srsId = cardEl.getAttribute("data-ht-id");
+          const item = HT_DATA.find(x => "ht_" + x.code === srsId);
+          neuro.bindSrsRatingBar(cardEl, srsId, { title: "5H-5T: " + (item ? item.name : srsId), group: "5H-5T" }, () => {
+            renderHT();
+          });
+        });
+      }
+    }
+
+    function startSmartSession() {
+      if (!window.NeuroLearn) return;
+      const ordered = window.NeuroLearn.prioritizeItems("acls-2025", CASES, {
+        getId: c => c.id,
+        getGroup: c => c.domain,
+        interleave: true
+      });
+      smartOrder = ordered.map(c => c.id);
+      if (ordered.length > 0) {
+        const idx = CASES.findIndex(c => c.id === ordered[0].id);
+        document.querySelector('[data-tab="part2"]').click();
+        if (idx >= 0) selectCase(idx);
+      }
+      if (neuro) neuro.startTimer();
     }
 
     // ==================== RENDER PART 2: CASE SIMULATOR ====================
@@ -1582,13 +1683,18 @@
 
     function renderCaseList() {
       const list = document.getElementById("case-list");
-      list.innerHTML = CASES.map((c, idx) => {
+      const items = smartOrder
+        ? smartOrder.map(id => CASES.findIndex(c => c.id === id)).filter(i => i >= 0)
+        : CASES.map((_, i) => i);
+      list.innerHTML = items.map((idx) => {
+        const c = CASES[idx];
         const done = isCaseCompleted(c);
         const cls = ["case-item", idx === currentCaseIdx ? "active" : "", done ? "done" : ""].filter(Boolean).join(" ");
         const cScore = c.steps.filter((_, sIdx) => state.answers[`${c.id}_${sIdx}`]?.correct).length;
+        const badge = neuro ? neuro.badgeHtml(c.id) : "";
         return `
           <button class="${cls}" onclick="selectCase(${idx})">
-            <span>${c.title}</span>
+            <span style="text-align:left;">${c.title}${badge}</span>
             <span class="badge ${done ? "badge-green" : "badge-blue"}">${done ? `${cScore}/${c.steps.length}` : `${c.steps.length} bước`}</span>
           </button>
         `;
@@ -1632,6 +1738,33 @@
       document.getElementById("scenario-text").textContent = step.scenario;
       document.getElementById("question-text").textContent = `Quyết định ${currentStepIdx + 1}/${c.steps.length}: ${step.question}`;
 
+      // Neuro Schema Priming & Retry Queue Banner
+      const schemaEl = document.getElementById("nl-schema-banner");
+      if (schemaEl) {
+        const tip = HT_PRIMING[c.domain] || `Chủ đề ${c.domain}: liên kết sinh lý bệnh và ưu tiên can thiệp đe dọa tính mạng trước.`;
+        schemaEl.innerHTML = `<div class="nl-schema-inline"><b>Gắn khung (${c.domain}):</b> ${tip}</div>`;
+      }
+      const retryEl = document.getElementById("nl-retry-banner");
+      if (retryEl) {
+        if (neuro && neuro.getRetryCount() > 0 && !saved) {
+          const pending = neuro.peekRetries()[0];
+          retryEl.innerHTML = `<div class="nl-retry-banner"><span>🔁 Có <b>${neuro.getRetryCount()}</b> câu làm sai đang chờ hỏi lại trong phiên.</span><button type="button" class="nl-btn pri" onclick="jumpToRetryItem()">Ôn lại ngay: ${pending.title}</button></div>`;
+        } else {
+          retryEl.innerHTML = "";
+        }
+      }
+
+      // Confidence Bar (before answering)
+      const confSlot = document.getElementById("nl-conf-slot");
+      if (confSlot) {
+        if (!saved && neuro) {
+          confSlot.innerHTML = neuro.renderConfidenceHtml(selectedConfidence);
+          neuro.bindConfidenceBar(confSlot, v => { selectedConfidence = v; });
+        } else {
+          confSlot.innerHTML = "";
+        }
+      }
+
       // Options
       const keys = ["A", "B", "C", "D"];
       const optList = document.getElementById("options-list");
@@ -1654,13 +1787,28 @@
       const fbTitle = document.getElementById("feedback-title");
       const fbDetail = document.getElementById("feedback-detail");
       const nextBtn = document.getElementById("next-step-btn");
+      const hyperSlot = document.getElementById("nl-hyper-slot");
+      const srsSlot = document.getElementById("nl-feedback-srs");
 
       if (saved) {
         fb.className = "feedback-box show " + (saved.correct ? "is-correct" : "is-wrong");
         fbTitle.textContent = saved.correct
           ? `✓ Chính xác (Đáp án ${keys[step.correct]})`
           : `✕ Chưa tối ưu — Đáp án đúng là ${keys[step.correct]}`;
+        if (hyperSlot) {
+          hyperSlot.innerHTML = (!saved.correct && lastHyperByKey[key] && neuro) ? neuro.showHypercorrectionHtml() : "";
+        }
         fbDetail.textContent = step.explanation;
+        if (srsSlot && neuro) {
+          srsSlot.innerHTML = neuro.renderSrsRatingHtml(key, "Đánh giá mức nhớ bước này (SM-2):");
+          neuro.bindSrsRatingBar(srsSlot, key, { title: `${c.title} — Bước ${currentStepIdx + 1}`, group: c.domain }, () => {
+            if (isCaseCompleted(c)) {
+              const allOk = c.steps.every((_, i) => state.answers[`${c.id}_${i}`]?.correct);
+              window.NeuroLearn.srsRate("acls-2025", c.id, allOk ? 3 : 2, { title: c.title, group: c.domain });
+            }
+            renderCaseList();
+          });
+        }
         if (currentStepIdx < c.steps.length - 1) {
           nextBtn.textContent = "Bước tiếp theo →";
         } else if (currentCaseIdx < CASES.length - 1) {
@@ -1670,13 +1818,31 @@
         }
       } else {
         fb.className = "feedback-box";
+        if (hyperSlot) hyperSlot.innerHTML = "";
+        if (srsSlot) srsSlot.innerHTML = "";
       }
 
       updateHeaderProgress();
     }
 
+    function jumpToRetryItem() {
+      if (!neuro) return;
+      const item = neuro.peekRetries()[0];
+      if (!item) return;
+      const pulled = neuro.popDueRetry() || item;
+      const target = pulled.caseIdx !== undefined ? pulled : item;
+      delete state.answers[`${CASES[target.caseIdx].id}_${target.stepIdx}`];
+      saveState();
+      currentCaseIdx = target.caseIdx;
+      currentStepIdx = target.stepIdx;
+      selectedConfidence = "medium";
+      renderCaseList();
+      renderCurrentStep();
+    }
+
     function jumpToStep(sIdx) {
       currentStepIdx = sIdx;
+      selectedConfidence = "medium";
       renderCurrentStep();
     }
 
@@ -1684,20 +1850,69 @@
       const c = CASES[currentCaseIdx];
       const step = c.steps[currentStepIdx];
       const key = `${c.id}_${currentStepIdx}`;
+      const isCorrect = oIdx === step.correct;
       state.answers[key] = {
         selected: oIdx,
-        correct: oIdx === step.correct
+        correct: isCorrect,
+        confidence: selectedConfidence
       };
       saveState();
+      if (neuro) {
+        const res = neuro.recordAnswer({
+          id: key,
+          title: `${c.title} — Bước ${currentStepIdx + 1}`,
+          group: c.domain,
+          correct: isCorrect,
+          confidence: selectedConfidence,
+          errorNote: step.explanation.slice(0, 180),
+          retryPayload: isCorrect ? null : { key: key, caseIdx: currentCaseIdx, stepIdx: currentStepIdx, title: `${c.title} (B${currentStepIdx + 1})` },
+          retryDelay: 2
+        });
+        if (res && res.hypercorrection) lastHyperByKey[key] = true;
+        if (isCaseCompleted(c)) {
+          const allOk = c.steps.every((_, i) => state.answers[`${c.id}_${i}`]?.correct);
+          window.NeuroLearn.recordAttempt("acls-2025", {
+            id: c.id,
+            title: c.title,
+            group: c.domain,
+            correct: allOk,
+            confidence: selectedConfidence,
+            autoSrs: true
+          });
+        }
+      }
       renderCaseList();
       renderCurrentStep();
     }
 
     function nextStep() {
       const c = CASES[currentCaseIdx];
+      if (neuro) {
+        const dueRetry = neuro.popDueRetry();
+        if (dueRetry && dueRetry.caseIdx !== undefined) {
+          delete state.answers[`${CASES[dueRetry.caseIdx].id}_${dueRetry.stepIdx}`];
+          saveState();
+          currentCaseIdx = dueRetry.caseIdx;
+          currentStepIdx = dueRetry.stepIdx;
+          selectedConfidence = "medium";
+          renderCaseList();
+          renderCurrentStep();
+          return;
+        }
+        neuro.maybeMicroBreak();
+      }
+      selectedConfidence = "medium";
       if (currentStepIdx < c.steps.length - 1) {
         currentStepIdx++;
         renderCurrentStep();
+      } else if (smartOrder) {
+        const curPos = smartOrder.indexOf(c.id);
+        if (curPos >= 0 && curPos < smartOrder.length - 1) {
+          const nextIdx = CASES.findIndex(x => x.id === smartOrder[curPos + 1]);
+          if (nextIdx >= 0) { selectCase(nextIdx); return; }
+        }
+        if (neuro) neuro.openEndSessionModal();
+        else document.querySelector('[data-tab="part3"]').click();
       } else if (currentCaseIdx < CASES.length - 1) {
         selectCase(currentCaseIdx + 1);
       } else {
@@ -1875,6 +2090,7 @@
     }
 
     // ==================== BOOT ====================
+    initNeuro();
     renderHT();
     renderCaseList();
     renderCurrentStep();
