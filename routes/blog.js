@@ -323,6 +323,22 @@ const INTERNAL_MED_MODULES = [
     ]
   },
   {
+    slug: 'baltazar-hampton-ecg',
+    title: 'Baltazar & Hampton ECG — Giáo trình Đầy đủ, 150 Ca ECG & Công cụ tính',
+    shortTitle: 'Tự học ECG (Baltazar & Hampton)',
+    subtitle: '26 chương + Phụ lục sách gốc Baltazar · 150 ca ECG Hampton · 22 ca lâm sàng',
+    badge: 'Tim mạch · Điện tâm đồ',
+    accent: '#0284c7',
+    stats: '27 bài (151 tiểu mục chi tiết) · 110 bài tập · 22 ca Baltazar · 150 ca ECG Hampton · 257 hình · 4 công cụ tính',
+    appUrl: '/apps/tu-hoc/baltazar-hampton-ecg/index.html?v=1',
+    description: 'Ứng dụng tự học Điện tâm đồ toàn diện từ giáo trình Basic and Bedside Electrocardiography (Romulo F. Baltazar) và bộ 150 ca ECG Hampton: 27 bài chi tiết kèm bảng so sánh tiêu chuẩn & ngọc lâm sàng tại giường, 110 bài tập cuối chương, 22 ca lâm sàng Baltazar, 150 ca ECG Hampton có phóng to lưới 1mm và 4 công cụ tính ECG.',
+    highlights: [
+      '27 bài giáo trình Baltazar (151 tiểu mục chi tiết + bảng tiêu chuẩn định lượng + ngọc lâm sàng) & 110 câu thực hành',
+      '150 ca ECG Hampton (lọc độ khó, nhóm bệnh, trạng thái đã làm; chế độ Trắc nghiệm & Tự đọc đối chiếu; zoom 100%–250%)',
+      '22 ca lâm sàng Baltazar + 4 công cụ tính ECG (Tần số tim đồng bộ, QTc 4 công thức theo giới, Trục điện tim có SVG, LVH)'
+    ]
+  },
+  {
     slug: 'nckh',
     title: 'NCKH Academy — Tự học Nghiên cứu Khoa học Y – Dược – Sinh học',
     shortTitle: 'NCKH Academy',
@@ -491,6 +507,7 @@ const DERM_CATALOG_META = {
 
 const INTERNAL_CATALOG_META = {
   'harrison': { topic: 'noi-khoa', audience: 'bac-si', level: 'sau-dai-hoc', keywords: 'harrison internal medicine 2025 noi khoa dai giao trinh srs mcq' },
+  'baltazar-hampton-ecg': { topic: 'noi-khoa', audience: 'bac-si', level: 'sau-dai-hoc', keywords: 'baltazar hampton ecg dien tam do tim mach 150 ca stemi loan nhip block qtc truc dien tim lvh' },
   'nckh': { topic: 'nckh', audience: 'bac-si', level: 'co-ban', keywords: 'nckh academy nghien cuu khoa hoc pico finer jamovi imrad strobe' },
   'acls': { topic: 'cap-cuu', audience: 'bac-si', level: 'co-ban', keywords: 'acls 2025 2026 hoi sinh tim phoi cap cuu aha erc ilcor 5h 5t' },
   'cap-cuu-115': { topic: 'cap-cuu', audience: 'bac-si', level: 'sau-dai-hoc', keywords: 'cap cuu 115 emergency medicine ecg stemi soc phan ve dot quy gia lap' }

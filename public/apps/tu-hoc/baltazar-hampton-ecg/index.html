@@ -1,0 +1,1520 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Baltazar &amp; Hampton ECG — Giáo trình, 150 Ca ECG &amp; Công cụ tính</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-2: #f1f5f9;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --text-subtle: #64748b;
+    --accent: #0284c7;
+    --accent-bg: #e0f2fe;
+    --accent-text: #0369a1;
+    --ok: #047857;
+    --ok-bg: #ecfdf5;
+    --ok-border: #6ee7b7;
+    --err: #be123c;
+    --err-bg: #fff1f2;
+    --err-border: #fda4af;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --warn-border: #fcd34d;
+  }
+  html.dark {
+    --bg: #020617;
+    --surface: #0f172a;
+    --surface-2: #1e293b;
+    --border: #1e293b;
+    --text: #f8fafc;
+    --text-muted: #cbd5e1;
+    --text-subtle: #94a3b8;
+    --accent: #38bdf8;
+    --accent-bg: #0c4a6e;
+    --accent-text: #7dd3fc;
+    --ok: #34d399;
+    --ok-bg: #064e3b;
+    --ok-border: #059669;
+    --err: #fb7185;
+    --err-bg: #4c0519;
+    --err-border: #be123c;
+    --warn: #fbbf24;
+    --warn-bg: #451a03;
+    --warn-border: #b45309;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+  header.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar-inner {
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 0 16px;
+    min-height: 54px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .brand { font-weight: 700; font-size: 15px; letter-spacing: -0.02em; white-space: nowrap; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 4px; }
+  .tab-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 12px;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+  }
+  .tab-btn:hover { color: var(--text); }
+  .tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+  .header-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 11px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .btn:hover { opacity: 0.9; }
+  .btn-primary {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+  }
+  .btn-ok {
+    background: var(--ok-bg);
+    color: var(--ok);
+    border-color: var(--ok-border);
+  }
+  .btn-danger {
+    background: var(--err-bg);
+    color: var(--err);
+    border-color: var(--err-border);
+  }
+  .container {
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 18px 16px 48px;
+  }
+  .layout {
+    display: grid;
+    grid-template-columns: 310px minmax(0, 1fr);
+    gap: 18px;
+    align-items: start;
+  }
+  .mobile-sidebar-toggle { display: none; width: 100%; margin-bottom: 10px; justify-content: space-between; }
+  @media (max-width: 960px) {
+    .layout { grid-template-columns: 1fr; }
+    .mobile-sidebar-toggle { display: inline-flex; }
+    .sidebar.collapsed-mobile { display: none; }
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+  }
+  .sidebar {
+    position: sticky;
+    top: 68px;
+    max-height: calc(100vh - 86px);
+    overflow-y: auto;
+  }
+  @media (max-width: 960px) {
+    .sidebar { position: static; max-height: 380px; }
+  }
+  .section-title {
+    margin: 0 0 10px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent-text);
+  }
+  .part-heading {
+    margin: 14px 0 6px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-subtle);
+  }
+  .nav-item {
+    width: 100%;
+    text-align: left;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--text-muted);
+    padding: 7px 9px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 13px;
+    display: flex;
+    gap: 7px;
+    align-items: baseline;
+    margin-bottom: 2px;
+  }
+  .nav-item:hover { background: var(--surface-2); color: var(--text); }
+  .nav-item.active {
+    background: var(--accent-bg);
+    color: var(--accent-text);
+    font-weight: 600;
+  }
+  .nav-item .read-dot {
+    margin-left: auto;
+    color: var(--ok);
+    font-weight: 700;
+    font-size: 12px;
+  }
+  .progress-bar {
+    height: 6px;
+    background: var(--surface-2);
+    border-radius: 999px;
+    overflow: hidden;
+    margin: 6px 0 12px;
+  }
+  .progress-fill {
+    height: 100%;
+    background: var(--ok);
+    transition: width 0.2s ease;
+  }
+  h1 { margin: 0 0 6px; font-size: 22px; line-height: 1.3; }
+  h2 { margin: 0 0 10px; font-size: 17px; line-height: 1.35; }
+  h3 { margin: 14px 0 8px; font-size: 15px; }
+  p { margin: 0 0 10px; }
+  ul.clean { margin: 0; padding-left: 18px; }
+  ul.clean li { margin-bottom: 6px; font-size: 14px; }
+  .meta-line {
+    font-size: 12px;
+    color: var(--text-subtle);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  .ecg-frame {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 8px;
+    margin: 10px 0;
+    text-align: center;
+  }
+  .ecg-frame img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    cursor: zoom-in;
+    border-radius: 4px;
+  }
+  .cxr-frame {
+    background: #020617;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px;
+    margin: 10px 0;
+    text-align: center;
+  }
+  .cxr-frame img {
+    max-width: 100%;
+    max-height: 360px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    cursor: zoom-in;
+  }
+  .caption { font-size: 12px; color: var(--text-subtle); margin-top: 6px; text-align: left; }
+  .block {
+    border-top: 1px solid var(--border);
+    padding-top: 16px;
+    margin-top: 16px;
+  }
+  .step-card {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+  }
+  .step-card strong { display: block; font-size: 13px; margin-bottom: 3px; }
+  .step-card span { font-size: 13px; color: var(--text-muted); }
+  .option-btn {
+    width: 100%;
+    text-align: left;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13.5px;
+    cursor: pointer;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .option-btn:hover { background: var(--surface-2); }
+  .option-btn.correct { background: var(--ok-bg); border-color: var(--ok-border); color: var(--ok); font-weight: 600; }
+  .option-btn.wrong { background: var(--err-bg); border-color: var(--err-border); color: var(--err); font-weight: 600; }
+  .explain-box {
+    margin-top: 12px;
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    font-size: 13.5px;
+  }
+  .case-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 5px;
+    margin-top: 10px;
+  }
+  .case-cell {
+    padding: 6px 2px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-muted);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+  }
+  .case-cell.active { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+  .case-cell.done-ok { background: var(--ok-bg); color: var(--ok); border-color: var(--ok-border); }
+  .case-cell.done-err { background: var(--err-bg); color: var(--err); border-color: var(--err-border); }
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+    align-items: center;
+  }
+  input[type="text"], input[type="number"], select {
+    padding: 7px 10px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+  }
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 8px;
+  }
+  table.clinical {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-top: 4px;
+  }
+  .anchor-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 8px 0 12px;
+  }
+  .anchor-chip {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text-muted);
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .anchor-chip:hover {
+    background: var(--accent-bg);
+    color: var(--accent-text);
+    border-color: var(--accent);
+  }
+  .detail-section-card {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 13px 15px;
+    margin-bottom: 12px;
+  }
+  .detail-section-card h3 {
+    margin: 0 0 8px;
+    font-size: 15px;
+    color: var(--accent-text);
+  }
+  .pearl-box {
+    margin-top: 10px;
+    padding: 9px 12px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface);
+    border-radius: 0 6px 6px 0;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  table.clinical th, table.clinical td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  table.clinical th { background: var(--surface-2); font-weight: 700; }
+  .calc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+  }
+  .field { margin-bottom: 10px; }
+  .field label { display: block; font-size: 12px; font-weight: 600; color: var(--text-muted); margin-bottom: 4px; }
+  .field input, .field select { width: 100%; }
+  .result-box {
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: 8px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    font-size: 13px;
+    line-height: 1.65;
+  }
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: rgba(2, 6, 23, 0.92);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox-inner {
+    background: var(--surface);
+    border-radius: 10px;
+    max-width: 96vw;
+    max-height: 94vh;
+    width: 1240px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 14px;
+  }
+  .lightbox-stage {
+    flex: 1;
+    overflow: auto;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: #ffffff;
+    padding: 6px;
+    text-align: center;
+  }
+  .lightbox-stage img {
+    display: block;
+    margin: 0 auto;
+    height: auto;
+    transform-origin: top left;
+    transition: width 0.15s ease;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .loading-box {
+    max-width: 480px;
+    margin: 60px auto;
+    text-align: center;
+    padding: 28px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+  }
+  .spinner {
+    width: 34px;
+    height: 34px;
+    border: 3px solid var(--border);
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    margin: 0 auto 14px;
+    animation: spin 0.8s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .axis-svg-wrap {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+  }
+  @media print {
+    header.topbar, .sidebar, .no-print, .mobile-sidebar-toggle { display: none !important; }
+    .layout { display: block; }
+    .card { border: none; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">Baltazar &amp; Hampton ECG</div>
+    <nav class="tabs" id="mainTabs">
+      <button class="tab-btn active" data-tab="curriculum">Giáo trình Baltazar (27 bài)</button>
+      <button class="tab-btn" data-tab="hampton">150 Ca ECG Hampton</button>
+      <button class="tab-btn" data-tab="quiz">22 Ca Lâm sàng Baltazar</button>
+      <button class="tab-btn" data-tab="calculators">4 Công cụ tính ECG</button>
+    </nav>
+    <div class="header-actions">
+      <button class="btn" id="printAllBtn" title="Mở chế độ đọc toàn bộ để in hoặc tìm Ctrl+F">Đọc toàn bộ / In</button>
+      <button class="btn" id="themeBtn">Chế độ Tối</button>
+      <button class="btn btn-danger" id="resetProgressBtn" title="Xóa toàn bộ đáp án và tiến độ đã lưu">Đặt lại</button>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="appRoot">
+  <div class="loading-box">
+    <div class="spinner"></div>
+    <strong>Đang tải dữ liệu Giáo trình &amp; 150 Ca ECG...</strong>
+    <p style="font-size:13px;color:var(--text-muted);margin-top:6px">Vui lòng chờ trong giây lát.</p>
+  </div>
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Phóng to hình ECG">
+  <div class="lightbox-inner">
+    <div class="toolbar-row" style="margin-bottom:8px">
+      <strong id="lbTitle" style="font-size:14px"></strong>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+        <button class="btn" data-zoom="100">100%</button>
+        <button class="btn" data-zoom="150">150%</button>
+        <button class="btn" data-zoom="200">200%</button>
+        <button class="btn" data-zoom="250">250%</button>
+        <button class="btn" id="lbClose">Đóng (Esc)</button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lbStage">
+      <img id="lbImg" alt="Phóng to hình ECG" title="Nhấn vào ảnh để phóng to 200% / thu về 100%" />
+    </div>
+    <p class="caption" id="lbCaption"></p>
+  </div>
+</div>
+
+<script>
+(function() {
+  const STORAGE_KEY = 'baltazar_ecg_state_v2';
+  const LEGACY_KEY = 'baltazar_offline_state_v1';
+
+  let DATA = null;
+  let lbZoom = 100;
+  let isComposing = false;
+  let mobileSidebarOpen = false;
+
+  const state = {
+    tab: 'curriculum',
+    chapterNumber: 1,
+    chapterQuery: '',
+    readChapters: {},
+    hamptonId: 1,
+    hamptonDiff: 'all',
+    hamptonCat: 'all',
+    hamptonStatus: 'all',
+    hamptonQuery: '',
+    hamptonMode: 'quiz',
+    hamptonAnswers: {},
+    hamptonRevealed: {},
+    quizIndex: 0,
+    quizAnswers: {},
+    chExAnswers: {},
+    printAllMode: false,
+    dark: false
+  };
+
+  function loadState() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+      if (saved && typeof saved === 'object') {
+        if (saved.tab) state.tab = saved.tab;
+        if (saved.chapterNumber) state.chapterNumber = saved.chapterNumber;
+        if (saved.hamptonId) state.hamptonId = saved.hamptonId;
+        if (typeof saved.quizIndex === 'number') state.quizIndex = saved.quizIndex;
+        if (saved.readChapters) state.readChapters = saved.readChapters;
+        if (saved.hamptonAnswers) state.hamptonAnswers = saved.hamptonAnswers;
+        if (saved.quizAnswers) state.quizAnswers = saved.quizAnswers;
+        if (saved.chExAnswers) state.chExAnswers = saved.chExAnswers;
+        if (typeof saved.dark === 'boolean') state.dark = saved.dark;
+      } else {
+        const legacy = JSON.parse(localStorage.getItem(LEGACY_KEY) || 'null');
+        if (legacy && typeof legacy === 'object') {
+          if (legacy.hamptonAnswers) state.hamptonAnswers = legacy.hamptonAnswers;
+          if (legacy.quizAnswers) state.quizAnswers = legacy.quizAnswers;
+          if (legacy.chExAnswers) state.chExAnswers = legacy.chExAnswers;
+        }
+      }
+    } catch (e) {}
+  }
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        tab: state.tab,
+        chapterNumber: state.chapterNumber,
+        hamptonId: state.hamptonId,
+        quizIndex: state.quizIndex,
+        readChapters: state.readChapters,
+        hamptonAnswers: state.hamptonAnswers,
+        quizAnswers: state.quizAnswers,
+        chExAnswers: state.chExAnswers,
+        dark: state.dark
+      }));
+    } catch (e) {}
+  }
+
+  function applyHash() {
+    const h = (window.location.hash || '').replace(/^#/, '');
+    if (!h) return;
+    if (h === 'calc') {
+      state.tab = 'calculators';
+    } else if (h.startsWith('ch-')) {
+      const n = parseInt(h.slice(3), 10);
+      if (n >= 1) { state.tab = 'curriculum'; state.chapterNumber = n; }
+    } else if (h.startsWith('hampton-')) {
+      const n = parseInt(h.slice(8), 10);
+      if (n >= 1 && n <= 150) { state.tab = 'hampton'; state.hamptonId = n; }
+    } else if (h.startsWith('quiz-')) {
+      const n = parseInt(h.slice(5), 10);
+      if (n >= 1) { state.tab = 'quiz'; state.quizIndex = n - 1; }
+    }
+  }
+
+  function syncHash() {
+    let target = '';
+    if (state.tab === 'curriculum') target = '#ch-' + state.chapterNumber;
+    else if (state.tab === 'hampton') target = '#hampton-' + state.hamptonId;
+    else if (state.tab === 'quiz') target = '#quiz-' + (state.quizIndex + 1);
+    else if (state.tab === 'calculators') target = '#calc';
+    if (target && window.location.hash !== target) {
+      history.replaceState(null, '', target);
+    }
+  }
+
+  function esc(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function normVi(str) {
+    return String(str || '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/đ/g, 'd')
+      .replace(/Đ/g, 'D')
+      .toLowerCase();
+  }
+
+  function diffStars(d) {
+    return d === 1 ? '★ Cơ bản' : d === 2 ? '★★ Trung bình' : '★★★ Nâng cao';
+  }
+
+  const root = document.getElementById('appRoot');
+  const lightbox = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  const lbTitle = document.getElementById('lbTitle');
+  const lbCaption = document.getElementById('lbCaption');
+  const themeBtn = document.getElementById('themeBtn');
+
+  function applyTheme() {
+    document.documentElement.classList.toggle('dark', state.dark);
+    themeBtn.textContent = state.dark ? 'Chế độ Sáng' : 'Chế độ Tối';
+  }
+
+  function setLbZoom(pct) {
+    lbZoom = Math.max(100, Math.min(300, pct));
+    lbImg.style.width = lbZoom + '%';
+    lbImg.style.maxWidth = lbZoom === 100 ? '100%' : 'none';
+    document.querySelectorAll('[data-zoom]').forEach(function(b) {
+      b.classList.toggle('btn-primary', Number(b.getAttribute('data-zoom')) === lbZoom);
+    });
+  }
+
+  function openLightbox(src, title, caption) {
+    lbImg.src = src || '';
+    lbTitle.textContent = title || '';
+    lbCaption.textContent = caption || '';
+    setLbZoom(100);
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  document.getElementById('lbClose').addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', function(e) { if (e.target === lightbox) closeLightbox(); });
+  lbImg.addEventListener('click', function() { setLbZoom(lbZoom === 100 ? 200 : 100); });
+  document.querySelectorAll('[data-zoom]').forEach(function(b) {
+    b.addEventListener('click', function() { setLbZoom(Number(b.getAttribute('data-zoom'))); });
+  });
+
+  themeBtn.addEventListener('click', function() {
+    state.dark = !state.dark;
+    applyTheme();
+    saveState();
+  });
+
+  document.getElementById('resetProgressBtn').addEventListener('click', function() {
+    if (!confirm('Xóa toàn bộ đáp án đã làm và danh sách bài đã học?')) return;
+    state.readChapters = {};
+    state.hamptonAnswers = {};
+    state.hamptonRevealed = {};
+    state.quizAnswers = {};
+    state.chExAnswers = {};
+    saveState();
+    render();
+  });
+
+  document.getElementById('printAllBtn').addEventListener('click', function() {
+    if (!DATA) return;
+    state.printAllMode = !state.printAllMode;
+    this.textContent = state.printAllMode ? 'Quay lại chế độ tương tác' : 'Đọc toàn bộ / In';
+    render();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  function updateTabButtons() {
+    document.querySelectorAll('#mainTabs .tab-btn').forEach(function(b) {
+      b.classList.toggle('active', b.getAttribute('data-tab') === state.tab);
+    });
+  }
+
+  document.querySelectorAll('#mainTabs .tab-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      if (!DATA) return;
+      state.printAllMode = false;
+      document.getElementById('printAllBtn').textContent = 'Đọc toàn bộ / In';
+      state.tab = btn.getAttribute('data-tab');
+      mobileSidebarOpen = false;
+      updateTabButtons();
+      saveState();
+      syncHash();
+      render();
+      window.scrollTo({ top: 0 });
+    });
+  });
+
+  function renderChapterBody(ch, interactive) {
+    const exList = DATA.chapterExercises.filter(function(e) { return e.chapterNumber === ch.chapterNumber; });
+    const isRead = Boolean(state.readChapters[ch.chapterNumber]);
+    let html = '<div class="toolbar-row" style="margin-bottom:6px">' +
+      '<div class="meta-line" style="margin:0"><span class="mono" style="font-weight:700;color:var(--accent-text)">' + esc(ch.code) + '</span><span>·</span><span>' + esc(ch.titleEn) + '</span>' +
+      (ch.pdfPageRange ? '<span>·</span><span class="mono">Sách gốc: ' + esc(ch.pdfPageRange) + '</span>' : '') + '</div>' +
+      (interactive ? '<button class="btn ' + (isRead ? 'btn-ok' : '') + '" data-toggle-read="' + ch.chapterNumber + '">' + (isRead ? '✓ Đã học' : 'Đánh dấu đã học') + '</button>' : '') +
+      '</div>';
+    html += '<h1>' + esc(ch.titleVi) + '</h1>';
+    html += '<p style="color:var(--text-muted)">' + esc(ch.summary) + '</p>';
+
+    if (ch.keyThresholds && ch.keyThresholds.length) {
+      html += '<div class="block"><div class="section-title">Ngưỡng số &amp; Tiêu chuẩn trọng tâm</div><ul class="clean">' +
+        ch.keyThresholds.map(function(t) { return '<li class="mono">' + esc(t) + '</li>'; }).join('') +
+        '</ul></div>';
+    }
+
+    if (ch.bookFigures && ch.bookFigures.length) {
+      html += '<div class="block"><div class="section-title">Hình ECG gốc trong sách Baltazar (' + ch.bookFigures.length + ' hình)</div>';
+      ch.bookFigures.forEach(function(fig) {
+        html += '<div class="ecg-frame">' +
+          '<img loading="lazy" decoding="async" src="' + esc(fig.src) + '" data-zoom-src="' + esc(fig.src) + '" data-zoom-title="' + esc(fig.figureRef + ' — ' + fig.titleVi) + '" data-zoom-caption="' + esc(fig.captionVi) + '" alt="' + esc(fig.titleVi) + '" />' +
+          '<div class="caption"><strong>' + esc(fig.figureRef) + ' · ' + esc(fig.titleVi) + ':</strong> ' + esc(fig.captionVi) + '</div>' +
+          '</div>';
+      });
+      html += '</div>';
+    }
+
+    html += '<div class="block"><div class="section-title">1. Tiêu chuẩn ECG (ECG Findings)</div><ul class="clean">' +
+      ch.ecgFindings.map(function(x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
+
+    html += '<div class="block"><div class="section-title">2. Cơ chế Điện sinh lý (Mechanism)</div><ul class="clean">' +
+      ch.mechanism.map(function(x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
+    if (ch.mechanismSteps && ch.mechanismSteps.length) {
+      html += '<div style="margin-top:10px">' + ch.mechanismSteps.map(function(st, i) {
+        return '<div class="step-card"><strong>Bước ' + (i + 1) + ': ' + esc(st.title) + '</strong><span>' + esc(st.detail) + '</span></div>';
+      }).join('') + '</div>';
+    }
+    html += '</div>';
+
+    html += '<div class="block"><div class="section-title">3. Lâm sàng tại giường (Bedside Correlation)</div><ul class="clean">' +
+      ch.bedsideCorrelation.map(function(x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
+
+    html += '<div class="block"><div class="section-title">4. Bẫy lâm sàng thường gặp (Common Mistakes)</div><ul class="clean">' +
+      ch.commonMistakes.map(function(x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
+
+    html += '<div class="block"><div class="section-title">5. Xử trí &amp; Tiên lượng</div><ul class="clean">' +
+      ch.treatmentPrognosis.map(function(x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
+
+    if (ch.detailedSections && ch.detailedSections.length) {
+      html += '<div class="block"><div class="section-title">6. Nội dung chi tiết theo sách gốc Baltazar (' + ch.detailedSections.length + ' tiểu mục)</div>';
+      if (interactive) {
+        html += '<div class="anchor-chips">' + ch.detailedSections.map(function(sec, si) {
+          return '<button class="anchor-chip" data-scroll-to="ch' + ch.chapterNumber + '-sec' + si + '">' + (si + 1) + '. ' + esc(sec.heading) + '</button>';
+        }).join('') + '</div>';
+      }
+      ch.detailedSections.forEach(function(sec, si) {
+        html += '<div class="detail-section-card" id="ch' + ch.chapterNumber + '-sec' + si + '"><h3>' + (si + 1) + '. ' + esc(sec.heading) + '</h3>';
+        if (sec.content && sec.content.length) {
+          html += '<ul class="clean">' + sec.content.map(function(p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul>';
+        }
+        if (sec.table && Array.isArray(sec.table.headers) && Array.isArray(sec.table.rows) && sec.table.rows.length) {
+          html += '<div class="table-wrap"><table class="clinical"><thead><tr>' +
+            sec.table.headers.map(function(hd) { return '<th>' + esc(hd) + '</th>'; }).join('') +
+            '</tr></thead><tbody>' +
+            sec.table.rows.map(function(row) {
+              return '<tr>' + row.map(function(cell) { return '<td>' + esc(cell) + '</td>'; }).join('') + '</tr>';
+            }).join('') +
+            '</tbody></table></div>';
+        }
+        if (sec.clinicalPearl) {
+          html += '<div class="pearl-box"><strong>Ngọc lâm sàng tại giường:</strong> ' + esc(sec.clinicalPearl) + '</div>';
+        }
+        html += '</div>';
+      });
+      html += '</div>';
+    }
+
+    if (ch.pacemakerIndications && ch.pacemakerIndications.length) {
+      html += '<div class="block"><div class="section-title">Khuyến cáo đặt máy tạo nhịp (ACC/AHA)</div><table class="clinical"><thead><tr><th style="width:100px">Phân loại</th><th>Chỉ định lâm sàng</th></tr></thead><tbody>' +
+        ch.pacemakerIndications.map(function(p) { return '<tr><td class="mono"><strong>' + esc(p.classLevel) + '</strong></td><td>' + esc(p.text) + '</td></tr>'; }).join('') +
+        '</tbody></table></div>';
+    }
+
+    if (ch.emergencyDrugs && ch.emergencyDrugs.length) {
+      html += '<div class="block"><div class="section-title">Phụ lục Thuốc tiêm Cấp cứu Tim mạch</div><table class="clinical"><thead><tr><th>Thuốc</th><th>Liều dùng</th><th>Chỉ định</th><th>Lưu ý &amp; Chống chỉ định</th></tr></thead><tbody>' +
+        ch.emergencyDrugs.map(function(d) {
+          return '<tr><td><strong>' + esc(d.drug) + '</strong></td><td class="mono">' + esc(d.dose) + '</td><td>' + esc(d.indication) + '</td><td>' + esc(d.precaution) + '</td></tr>';
+        }).join('') +
+        '</tbody></table></div>';
+    }
+
+    if (exList.length) {
+      html += '<div class="block"><div class="section-title">Bài tập thực hành cuối chương (' + exList.length + ' câu)</div>';
+      exList.forEach(function(ex, idx) {
+        const chosen = state.chExAnswers[ex.id];
+        html += '<div class="step-card" style="margin-bottom:12px"><div class="toolbar-row" style="margin-bottom:4px"><strong>Câu ' + (idx + 1) + ': ' + esc(ex.prompt) + '</strong>' +
+          (interactive && chosen !== undefined ? '<button class="btn" data-reset-chex="' + esc(ex.id) + '">Làm lại</button>' : '') + '</div>';
+        if (ex.bedsideClue) html += '<div style="font-size:12px;color:var(--accent-text);margin:4px 0 8px">Gợi ý tại giường: ' + esc(ex.bedsideClue) + '</div>';
+        if (ex.figureSrc) {
+          html += '<div class="ecg-frame"><img loading="lazy" decoding="async" src="' + esc(ex.figureSrc) + '" data-zoom-src="' + esc(ex.figureSrc) + '" data-zoom-title="' + esc(ex.figureRef || 'Hình ECG bài tập') + '" alt="ECG bài tập" /></div>';
+        }
+        if (interactive) {
+          ex.options.forEach(function(opt, oi) {
+            let cls = 'option-btn';
+            if (chosen !== undefined) {
+              if (oi === ex.correctIndex) cls += ' correct';
+              else if (oi === chosen) cls += ' wrong';
+            }
+            html += '<button class="' + cls + '" data-chex="' + esc(ex.id) + '" data-opt="' + oi + '"><span class="mono">' + String.fromCharCode(65 + oi) + '.</span><span>' + esc(opt) + '</span></button>';
+          });
+          if (chosen !== undefined) {
+            html += '<div class="explain-box"><strong>Đáp án đúng: ' + String.fromCharCode(65 + ex.correctIndex) + '.</strong> ' + esc(ex.explanation) + '<br><span style="color:var(--accent-text)"><strong>Cơ chế ghi nhớ:</strong> ' + esc(ex.mechanismTakeaway) + '</span></div>';
+          }
+        } else {
+          html += '<ul class="clean" style="margin-top:6px">' + ex.options.map(function(opt, oi) {
+            return '<li>' + (oi === ex.correctIndex ? '<strong>[ĐÚNG] ' : '') + String.fromCharCode(65 + oi) + '. ' + esc(opt) + (oi === ex.correctIndex ? '</strong>' : '') + '</li>';
+          }).join('') + '</ul>';
+          html += '<div class="explain-box"><strong>Giải thích:</strong> ' + esc(ex.explanation) + ' · <em>' + esc(ex.mechanismTakeaway) + '</em></div>';
+        }
+        html += '</div>';
+      });
+      html += '</div>';
+    }
+    return html;
+  }
+
+  function renderCurriculumListHtml(activeCh) {
+    const q = normVi(state.chapterQuery.trim());
+    let html = '';
+    DATA.parts.forEach(function(part) {
+      const chs = DATA.chapters.filter(function(c) {
+        if (c.partId !== part.id) return false;
+        if (!q) return true;
+        const detailTxt = (c.detailedSections || []).map(function(s) {
+          return (s.heading || '') + ' ' + (s.content || []).join(' ');
+        }).join(' ');
+        const hay = normVi(c.code + ' ' + c.titleVi + ' ' + c.titleEn + ' ' + c.summary + ' ' + detailTxt);
+        return hay.includes(q);
+      });
+      if (!chs.length) return;
+      html += '<div class="part-heading">' + esc(part.label) + ' · ' + esc(part.title) + ' (' + esc(part.chapterRange) + ')</div>';
+      chs.forEach(function(ch) {
+        const readMark = state.readChapters[ch.chapterNumber] ? '<span class="read-dot">✓</span>' : '';
+        html += '<button class="nav-item' + (ch.chapterNumber === activeCh.chapterNumber ? ' active' : '') + '" data-ch="' + ch.chapterNumber + '"><span class="mono" style="min-width:46px">' + esc(ch.code) + '</span><span>' + esc(ch.titleVi) + '</span>' + readMark + '</button>';
+      });
+    });
+    return html || '<p style="font-size:13px;color:var(--text-subtle)">Không có chương phù hợp.</p>';
+  }
+
+  function renderCurriculum() {
+    const activeCh = DATA.chapters.find(function(c) { return c.chapterNumber === state.chapterNumber; }) || DATA.chapters[0];
+    state.chapterNumber = activeCh.chapterNumber;
+    const readCount = Object.keys(state.readChapters).filter(function(k) { return state.readChapters[k]; }).length;
+    const pct = Math.round((readCount / DATA.chapters.length) * 100);
+
+    const toggleBtn = '<button class="btn mobile-sidebar-toggle" id="toggleSidebarBtn"><span>Mục lục 27 bài (' + readCount + '/' + DATA.chapters.length + ' đã học)</span><span>' + (mobileSidebarOpen ? 'Ẩn ▲' : 'Mở ▼') + '</span></button>';
+
+    const sidebar = '<aside class="card sidebar' + (mobileSidebarOpen ? '' : ' collapsed-mobile') + '">' +
+      '<div class="section-title">Mục lục 26 Chương + Phụ lục</div>' +
+      '<div class="meta-line" style="margin-bottom:4px"><span>Tiến độ: <strong>' + readCount + ' / ' + DATA.chapters.length + '</strong> (' + pct + '%)</span></div>' +
+      '<div class="progress-bar"><div class="progress-fill" style="width:' + pct + '%"></div></div>' +
+      '<input type="text" id="chSearchInput" placeholder="Tìm nhanh chương..." value="' + esc(state.chapterQuery) + '" style="width:100%;margin-bottom:8px" />' +
+      '<div id="curriculumSidebarList">' + renderCurriculumListHtml(activeCh) + '</div>' +
+      '</aside>';
+
+    const prevCh = DATA.chapters.find(function(c) { return c.chapterNumber === activeCh.chapterNumber - 1; });
+    const nextCh = DATA.chapters.find(function(c) { return c.chapterNumber === activeCh.chapterNumber + 1; });
+    let navFoot = '<div class="toolbar-row block">';
+    navFoot += prevCh ? '<button class="btn" data-ch="' + prevCh.chapterNumber + '">← ' + esc(prevCh.code) + ': ' + esc(prevCh.titleVi) + '</button>' : '<span></span>';
+    navFoot += nextCh ? '<button class="btn btn-primary" data-ch="' + nextCh.chapterNumber + '">' + esc(nextCh.code) + ': ' + esc(nextCh.titleVi) + ' →</button>' : '<span></span>';
+    navFoot += '</div>';
+
+    root.innerHTML = toggleBtn + '<div class="layout">' + sidebar + '<article class="card" id="curriculumMain">' + renderChapterBody(activeCh, true) + navFoot + '</article></div>';
+    bindCurriculumSearch();
+  }
+
+  function bindCurriculumSearch() {
+    const inp = document.getElementById('chSearchInput');
+    if (!inp) return;
+    inp.addEventListener('compositionstart', function() { isComposing = true; });
+    inp.addEventListener('compositionend', function() {
+      isComposing = false;
+      state.chapterQuery = inp.value;
+      updateCurriculumList();
+    });
+    inp.addEventListener('input', function() {
+      if (isComposing) return;
+      state.chapterQuery = inp.value;
+      updateCurriculumList();
+    });
+  }
+
+  function updateCurriculumList() {
+    const list = document.getElementById('curriculumSidebarList');
+    if (!list) return;
+    const activeCh = DATA.chapters.find(function(c) { return c.chapterNumber === state.chapterNumber; }) || DATA.chapters[0];
+    list.innerHTML = renderCurriculumListHtml(activeCh);
+  }
+
+  function getFilteredHampton() {
+    const q = normVi(state.hamptonQuery.trim());
+    return DATA.hampton150.filter(function(c) {
+      if (state.hamptonDiff !== 'all' && String(c.difficulty) !== state.hamptonDiff) return false;
+      if (state.hamptonCat !== 'all' && c.category !== state.hamptonCat) return false;
+      const ans = state.hamptonAnswers[c.id];
+      if (state.hamptonStatus === 'unanswered' && ans) return false;
+      if (state.hamptonStatus === 'correct' && (!ans || !ans.correct)) return false;
+      if (state.hamptonStatus === 'wrong' && (!ans || ans.correct)) return false;
+      if (q) {
+        const hay = normVi('#' + c.id + ' ecg ' + c.id + ' ' + c.promptVi + ' ' + c.summaryVi + ' ' + c.summaryEn + ' ' + c.category);
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function buildHamptonBodyHtml() {
+    const filtered = getFilteredHampton();
+    let current = filtered.find(function(c) { return c.id === state.hamptonId; }) || filtered[0] || null;
+    if (current) state.hamptonId = current.id;
+
+    const doneCount = Object.keys(state.hamptonAnswers).length;
+    const okCount = Object.values(state.hamptonAnswers).filter(function(a) { return a.correct; }).length;
+
+    const statsEl = document.getElementById('hFilterStats');
+    if (statsEl) {
+      statsEl.innerHTML = '<span>Hiển thị <strong>' + filtered.length + '</strong> / 150 ca</span><span>·</span><span>Đã làm: <strong>' + doneCount + '</strong> (Đúng: ' + okCount + ')</span>';
+    }
+
+    const toggleBtn = '<button class="btn mobile-sidebar-toggle" id="toggleSidebarBtn"><span>Bảng chọn nhanh 150 ca ECG (' + filtered.length + ' ca)</span><span>' + (mobileSidebarOpen ? 'Ẩn ▲' : 'Mở ▼') + '</span></button>';
+
+    const sidebar = '<aside class="card sidebar' + (mobileSidebarOpen ? '' : ' collapsed-mobile') + '"><div class="section-title">Chọn nhanh ca ECG (1–150)</div><div class="case-grid">' +
+      filtered.map(function(c) {
+        const ans = state.hamptonAnswers[c.id];
+        let cls = 'case-cell mono';
+        if (current && c.id === current.id) cls += ' active';
+        else if (ans) cls += ans.correct ? ' done-ok' : ' done-err';
+        return '<button class="' + cls + '" data-hid="' + c.id + '">' + c.id + '</button>';
+      }).join('') +
+      '</div></aside>';
+
+    let main = '<article class="card">';
+    if (!current) {
+      main += '<p>Không tìm thấy ca ECG khớp bộ lọc.</p>';
+    } else {
+      const idxInList = filtered.findIndex(function(c) { return c.id === current.id; });
+      const prevC = filtered[(idxInList - 1 + filtered.length) % filtered.length];
+      const nextC = filtered[(idxInList + 1) % filtered.length];
+      const ans = state.hamptonAnswers[current.id];
+      const showExplain = Boolean(ans) || Boolean(state.hamptonRevealed[current.id]);
+
+      main += '<div class="toolbar-row"><div class="meta-line" style="margin:0">' +
+        '<span class="mono" style="font-weight:700;color:var(--accent-text)">ECG #' + current.id + ' / 150</span>' +
+        '<span>·</span><span style="color:var(--warn);font-weight:600">' + diffStars(current.difficulty) + '</span>' +
+        '<span>·</span><span>' + esc(current.category) + '</span></div>' +
+        '<div style="display:flex;gap:6px;flex-wrap:wrap">' +
+          (ans ? '<button class="btn" id="hResetCaseBtn">Làm lại ca này</button>' : '') +
+          '<button class="btn" data-hid="' + prevC.id + '">← Ca #' + prevC.id + '</button>' +
+          '<button class="btn btn-primary" data-hid="' + nextC.id + '">Ca #' + nextC.id + ' →</button>' +
+        '</div></div>';
+
+      main += '<h2>' + esc(current.promptVi) + '</h2>';
+      main += '<div class="ecg-frame">' +
+        '<img decoding="async" src="' + esc(current.ecgSrc) + '" data-zoom-src="' + esc(current.ecgSrc) + '" data-zoom-title="Hampton 150 ECG · Ca #' + current.id + '" data-zoom-caption="' + esc(current.promptVi) + '" alt="ECG Hampton ca ' + current.id + '" />' +
+        '<div class="caption">Nhấn vào hình ECG để phóng to toàn màn hình &amp; đọc lưới 1mm (phím ← / → chuyển ca).</div></div>';
+
+      if (current.cxrSrc) {
+        main += '<div class="cxr-frame">' +
+          '<img decoding="async" src="' + esc(current.cxrSrc) + '" data-zoom-src="' + esc(current.cxrSrc) + '" data-zoom-title="X-quang / Chụp mạch kèm theo · Ca #' + current.id + '" data-zoom-caption="' + esc(current.promptVi) + '" alt="Phim kèm theo ca ' + current.id + '" />' +
+          '<div class="caption" style="color:#cbd5e1">Phim X-quang ngực / chụp mạch kèm theo (nhấn để phóng to).</div></div>';
+      }
+
+      if (state.hamptonMode === 'quiz') {
+        main += '<div class="block"><div class="section-title">Chọn chẩn đoán phù hợp nhất</div>';
+        current.options.forEach(function(opt, oi) {
+          let cls = 'option-btn';
+          if (ans) {
+            if (oi === current.correctIndex) cls += ' correct';
+            else if (oi === ans.selectedIndex) cls += ' wrong';
+          }
+          main += '<button class="' + cls + '" data-hopt="' + oi + '"><span class="mono">' + String.fromCharCode(65 + oi) + '.</span><span>' + esc(opt) + '</span></button>';
+        });
+        main += '</div>';
+      } else {
+        main += '<div class="block"><button class="btn btn-primary" id="hRevealBtn">' +
+          (showExplain ? 'Ẩn đáp án &amp; diễn giải' : 'Hiện đáp án &amp; diễn giải chi tiết') + '</button></div>';
+      }
+
+      if (showExplain) {
+        main += '<div class="explain-box">' +
+          '<div style="font-weight:700;font-size:15px;margin-bottom:4px;color:var(--ok)">Kết luận: ' + esc(current.summaryVi) + '</div>' +
+          '<div style="font-size:12px;color:var(--text-subtle);margin-bottom:10px"><em>' + esc(current.summaryEn) + '</em></div>' +
+          '<h3>1. Phân tích sóng ECG (The ECG shows)</h3><ul class="clean">' +
+            current.ecgShowsVi.map(function(s) { return '<li>' + esc(s) + '</li>'; }).join('') +
+          '</ul>' +
+          '<h3>2. Diễn giải lâm sàng (Clinical interpretation)</h3><p>' + esc(current.clinicalInterpretationVi) + '</p>' +
+          '<h3>3. Hướng xử trí (What to do)</h3><p style="margin-bottom:0">' + esc(current.whatToDoVi) + '</p>' +
+          '</div>';
+      }
+    }
+    main += '</article>';
+
+    if (current && filtered.length > 1) {
+      const nextIdx = (filtered.findIndex(function(c) { return c.id === current.id; }) + 1) % filtered.length;
+      const preloadImg = new Image();
+      preloadImg.src = filtered[nextIdx].ecgSrc;
+    }
+
+    return toggleBtn + '<div class="layout">' + sidebar + main + '</div>';
+  }
+
+  function renderHampton() {
+    const categories = Array.from(new Set(DATA.hampton150.map(function(c) { return c.category; })));
+    const filterHtml = '<div class="card" style="margin-bottom:16px"><div class="filters">' +
+      '<input type="text" id="hSearch" placeholder="Tìm ca #1–#150, STEMI, WPW, rung nhi..." value="' + esc(state.hamptonQuery) + '" style="flex:1;min-width:200px" />' +
+      '<select id="hDiff">' +
+        '<option value="all"' + (state.hamptonDiff === 'all' ? ' selected' : '') + '>Mọi độ khó (150 ca)</option>' +
+        '<option value="1"' + (state.hamptonDiff === '1' ? ' selected' : '') + '>★ Cơ bản</option>' +
+        '<option value="2"' + (state.hamptonDiff === '2' ? ' selected' : '') + '>★★ Trung bình</option>' +
+        '<option value="3"' + (state.hamptonDiff === '3' ? ' selected' : '') + '>★★★ Nâng cao</option>' +
+      '</select>' +
+      '<select id="hCat"><option value="all">Mọi nhóm bệnh</option>' +
+        categories.map(function(cat) {
+          return '<option value="' + esc(cat) + '"' + (state.hamptonCat === cat ? ' selected' : '') + '>' + esc(cat) + '</option>';
+        }).join('') +
+      '</select>' +
+      '<select id="hStatus">' +
+        '<option value="all"' + (state.hamptonStatus === 'all' ? ' selected' : '') + '>Mọi trạng thái</option>' +
+        '<option value="unanswered"' + (state.hamptonStatus === 'unanswered' ? ' selected' : '') + '>Chưa làm</option>' +
+        '<option value="correct"' + (state.hamptonStatus === 'correct' ? ' selected' : '') + '>Làm đúng</option>' +
+        '<option value="wrong"' + (state.hamptonStatus === 'wrong' ? ' selected' : '') + '>Làm sai</option>' +
+      '</select>' +
+      '<button class="btn' + (state.hamptonMode === 'quiz' ? ' btn-primary' : '') + '" data-hmode="quiz">Trắc nghiệm</button>' +
+      '<button class="btn' + (state.hamptonMode === 'self' ? ' btn-primary' : '') + '" data-hmode="self">Tự đọc &amp; Đối chiếu</button>' +
+      '</div><div class="meta-line" id="hFilterStats" style="margin:0"></div></div>';
+
+    root.innerHTML = filterHtml + '<div id="hamptonResults"></div>';
+    updateHamptonResults();
+    bindHamptonFilters();
+  }
+
+  function updateHamptonResults() {
+    const container = document.getElementById('hamptonResults');
+    if (!container) return;
+    container.innerHTML = buildHamptonBodyHtml();
+  }
+
+  function bindHamptonFilters() {
+    const hSearch = document.getElementById('hSearch');
+    if (hSearch) {
+      hSearch.addEventListener('compositionstart', function() { isComposing = true; });
+      hSearch.addEventListener('compositionend', function() {
+        isComposing = false;
+        state.hamptonQuery = hSearch.value;
+        updateHamptonResults();
+      });
+      hSearch.addEventListener('input', function() {
+        if (isComposing) return;
+        state.hamptonQuery = hSearch.value;
+        updateHamptonResults();
+      });
+    }
+    const hDiff = document.getElementById('hDiff');
+    if (hDiff) hDiff.addEventListener('change', function() { state.hamptonDiff = hDiff.value; updateHamptonResults(); });
+    const hCat = document.getElementById('hCat');
+    if (hCat) hCat.addEventListener('change', function() { state.hamptonCat = hCat.value; updateHamptonResults(); });
+    const hStatus = document.getElementById('hStatus');
+    if (hStatus) hStatus.addEventListener('change', function() { state.hamptonStatus = hStatus.value; updateHamptonResults(); });
+  }
+
+  function renderQuiz() {
+    if (state.quizIndex < 0 || state.quizIndex >= DATA.quizBank.length) state.quizIndex = 0;
+    const q = DATA.quizBank[state.quizIndex] || DATA.quizBank[0];
+    const chosen = state.quizAnswers[q.id];
+    const doneCount = Object.keys(state.quizAnswers).length;
+    const okCount = Object.values(state.quizAnswers).filter(function(a) { return a.correct; }).length;
+
+    const toggleBtn = '<button class="btn mobile-sidebar-toggle" id="toggleSidebarBtn"><span>22 Ca Lâm sàng Baltazar (' + doneCount + '/22 · Đúng ' + okCount + ')</span><span>' + (mobileSidebarOpen ? 'Ẩn ▲' : 'Mở ▼') + '</span></button>';
+
+    let sidebar = '<aside class="card sidebar' + (mobileSidebarOpen ? '' : ' collapsed-mobile') + '"><div class="section-title">22 Ca Lâm sàng Baltazar</div>' +
+      '<div class="meta-line"><span>Đã làm: <strong>' + doneCount + '/22</strong> · Đúng: <strong>' + okCount + '</strong></span></div>';
+    DATA.quizBank.forEach(function(item, idx) {
+      const a = state.quizAnswers[item.id];
+      const mark = a ? (a.correct ? ' ✓' : ' ✗') : '';
+      sidebar += '<button class="nav-item' + (idx === state.quizIndex ? ' active' : '') + '" data-qidx="' + idx + '"><span class="mono">#' + (idx + 1) + '</span><span>' + esc(item.category) + mark + '</span></button>';
+    });
+    sidebar += '</aside>';
+
+    let main = '<article class="card">' +
+      '<div class="toolbar-row"><div class="meta-line" style="margin:0"><span class="mono" style="font-weight:700;color:var(--accent-text)">Ca #' + (state.quizIndex + 1) + ' / ' + DATA.quizBank.length + '</span><span>·</span><span>' + esc(q.category) + '</span><span>·</span><span>Chương ' + q.chapterNumber + '</span></div>' +
+      '<div style="display:flex;gap:6px;flex-wrap:wrap">' +
+        (chosen ? '<button class="btn" id="qResetCaseBtn">Làm lại ca này</button>' : '') +
+        '<button class="btn" data-qidx="' + ((state.quizIndex - 1 + DATA.quizBank.length) % DATA.quizBank.length) + '">← Trước</button>' +
+        '<button class="btn btn-primary" data-qidx="' + ((state.quizIndex + 1) % DATA.quizBank.length) + '">Tiếp →</button>' +
+      '</div></div>' +
+      '<h2>' + esc(q.stem) + '</h2>';
+
+    if (q.bedsideClue) main += '<p style="font-size:13px;color:var(--accent-text)"><strong>Gợi ý lâm sàng tại giường:</strong> ' + esc(q.bedsideClue) + '</p>';
+    if (q.bookFigureSrc) {
+      main += '<div class="ecg-frame"><img decoding="async" src="' + esc(q.bookFigureSrc) + '" data-zoom-src="' + esc(q.bookFigureSrc) + '" data-zoom-title="' + esc(q.bookFigureRef || 'Baltazar ECG') + '" alt="Hình ECG Baltazar" />' +
+        '<div class="caption">' + esc(q.bookFigureRef || '') + ' (nhấn để phóng to)</div></div>';
+    }
+    main += '<div class="block">';
+    q.options.forEach(function(opt, oi) {
+      let cls = 'option-btn';
+      if (chosen !== undefined) {
+        if (oi === q.correctIndex) cls += ' correct';
+        else if (oi === chosen.selectedIndex) cls += ' wrong';
+      }
+      main += '<button class="' + cls + '" data-qopt="' + oi + '"><span class="mono">' + String.fromCharCode(65 + oi) + '.</span><span>' + esc(opt) + '</span></button>';
+    });
+    if (chosen !== undefined) {
+      main += '<div class="explain-box"><strong>Đáp án đúng: ' + String.fromCharCode(65 + q.correctIndex) + '.</strong> ' + esc(q.explanation) +
+        '<br><br><strong style="color:var(--accent-text)">Ngọc lâm sàng Baltazar:</strong> ' + esc(q.baltazarPearl) + '</div>';
+    }
+    main += '</div></article>';
+    root.innerHTML = toggleBtn + '<div class="layout">' + sidebar + main + '</div>';
+  }
+
+  function renderAxisSvg(deg, valid) {
+    const cx = 90, cy = 90, r = 64;
+    const rad = (deg * Math.PI) / 180;
+    const x2 = cx + r * Math.cos(rad);
+    const y2 = cy + r * Math.sin(rad);
+    return '<svg width="180" height="180" viewBox="0 0 180 180" aria-label="Biểu đồ trục điện tim">' +
+      '<circle cx="90" cy="90" r="68" fill="none" stroke="var(--border)" stroke-width="1.5" />' +
+      '<path d="M 90 90 L 148.9 56 A 68 68 0 0 1 90 158 Z" fill="var(--ok-bg)" opacity="0.7" />' +
+      '<line x1="16" y1="90" x2="164" y2="90" stroke="var(--border)" stroke-dasharray="3,3" />' +
+      '<line x1="90" y1="16" x2="90" y2="164" stroke="var(--border)" stroke-dasharray="3,3" />' +
+      '<text x="166" y="94" font-size="10" fill="var(--text-subtle)">I (0°)</text>' +
+      '<text x="76" y="176" font-size="10" fill="var(--text-subtle)">aVF (+90°)</text>' +
+      '<text x="75" y="12" font-size="10" fill="var(--text-subtle)">-90°</text>' +
+      '<text x="2" y="94" font-size="10" fill="var(--text-subtle)">±180°</text>' +
+      (valid ? '<line x1="90" y1="90" x2="' + x2.toFixed(1) + '" y2="' + y2.toFixed(1) + '" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" />' +
+        '<circle cx="' + x2.toFixed(1) + '" cy="' + y2.toFixed(1) + '" r="4.5" fill="var(--accent)" />' : '') +
+      '<circle cx="90" cy="90" r="3" fill="var(--text)" />' +
+      '</svg>';
+  }
+
+  function renderCalculators() {
+    root.innerHTML = '<div class="calc-grid">' +
+      '<section class="card"><div class="section-title">1. Tần số tim (Heart Rate)</div>' +
+        '<div class="field"><label>Số ô lớn (5 mm = 200 ms) giữa 2 đỉnh R–R</label><input type="number" step="0.1" min="0.2" id="cRRBoxes" value="4" /></div>' +
+        '<div class="field"><label>Hoặc khoảng R–R (ms)</label><input type="number" min="100" id="cRRMs" value="800" /></div>' +
+        '<div class="result-box mono" id="cHRRes"></div></section>' +
+      '<section class="card"><div class="section-title">2. Hiệu chỉnh QTc (4 công thức)</div>' +
+        '<div class="field"><label>Giới tính</label><select id="cQTSex"><option value="male">Nam (ngưỡng ≤ 450 ms)</option><option value="female">Nữ (ngưỡng ≤ 460 ms)</option></select></div>' +
+        '<div class="field"><label>Khoảng QT đo được (ms)</label><input type="number" min="150" max="900" id="cQT" value="400" /></div>' +
+        '<div class="field"><label>Tần số tim (lần/phút)</label><input type="number" min="20" max="260" id="cQTHR" value="75" /></div>' +
+        '<div class="result-box mono" id="cQTRes"></div></section>' +
+      '<section class="card"><div class="section-title">3. Trục điện tim (Lead I &amp; aVF)</div>' +
+        '<div class="field"><label>Biên độ thực QRS ở chuyển đạo I (mm, ví dụ +6 hoặc -3)</label><input type="number" step="0.5" id="cLeadI" value="6" /></div>' +
+        '<div class="field"><label>Biên độ thực QRS ở chuyển đạo aVF (mm)</label><input type="number" step="0.5" id="cLeadAVF" value="5" /></div>' +
+        '<div class="result-box mono" id="cAxisRes"></div>' +
+        '<div class="axis-svg-wrap" id="cAxisSvg"></div></section>' +
+      '<section class="card"><div class="section-title">4. Tiêu chuẩn Phì đại thất trái (LVH)</div>' +
+        '<div class="field"><label>Giới tính</label><select id="cSex"><option value="male">Nam</option><option value="female">Nữ</option></select></div>' +
+        '<div class="field"><label>S ở V1 (mm)</label><input type="number" min="0" id="cSV1" value="14" /></div>' +
+        '<div class="field"><label>R ở V5 hoặc V6 (mm)</label><input type="number" min="0" id="cRV56" value="22" /></div>' +
+        '<div class="field"><label>R ở aVL (mm)</label><input type="number" min="0" id="cRaVL" value="10" /></div>' +
+        '<div class="field"><label>S ở V3 (mm)</label><input type="number" min="0" id="cSV3" value="16" /></div>' +
+        '<div class="result-box mono" id="cLVHRes"></div></section>' +
+      '</div>';
+
+    const boxesEl = document.getElementById('cRRBoxes');
+    const msEl = document.getElementById('cRRMs');
+
+    function calcHR(source) {
+      if (source === 'boxes') {
+        const b = parseFloat(boxesEl.value);
+        if (b > 0) msEl.value = Math.round(b * 200);
+      } else if (source === 'ms') {
+        const m = parseFloat(msEl.value);
+        if (m > 0) boxesEl.value = (m / 200).toFixed(2).replace(/\.?0+$/, '');
+      }
+      const boxes = parseFloat(boxesEl.value);
+      const ms = parseFloat(msEl.value);
+      if (!(boxes > 0) || !(ms > 0)) {
+        document.getElementById('cHRRes').innerHTML = '<span style="color:var(--err)">Vui lòng nhập giá trị > 0.</span>';
+        return;
+      }
+      const hr = Math.round(60000 / ms);
+      const cls = hr < 60 ? 'Nhịp chậm (&lt; 60 bpm)' : hr > 100 ? 'Nhịp nhanh (&gt; 100 bpm)' : 'Nhịp xoang bình thường (60–100 bpm)';
+      document.getElementById('cHRRes').innerHTML =
+        'Tần số tim: <strong style="font-size:15px">' + hr + ' bpm</strong><br>' +
+        'Theo ô lớn (300 / R-R): ' + Math.round(300 / boxes) + ' bpm<br>' +
+        '<span style="color:var(--accent-text)">' + cls + '</span>';
+    }
+
+    function calcQTc() {
+      const sex = document.getElementById('cQTSex').value;
+      const qt = parseFloat(document.getElementById('cQT').value);
+      const hr = parseFloat(document.getElementById('cQTHR').value);
+      if (!(qt > 0) || !(hr >= 20 && hr <= 260)) {
+        document.getElementById('cQTRes').innerHTML = '<span style="color:var(--err)">Nhập QT &gt; 0 ms và HR trong khoảng 20–260 bpm.</span>';
+        return;
+      }
+      const rrSec = 60 / hr;
+      const baz = Math.round(qt / Math.sqrt(rrSec));
+      const fri = Math.round(qt / Math.cbrt(rrSec));
+      const hod = Math.round(qt + 1.75 * (hr - 60));
+      const fra = Math.round(qt + 154 * (1 - rrSec));
+      const cut = sex === 'male' ? 450 : 460;
+      const refVal = (hr < 60 || hr > 100) ? fri : baz;
+      let status = '<span style="color:var(--ok)">Trong giới hạn bình thường (≤ ' + cut + ' ms)</span>';
+      if (refVal >= 500) status = '<strong style="color:var(--err)">NGUY CƠ CAO XOẮN ĐỈNH (≥ 500 ms)</strong>';
+      else if (refVal > cut) status = '<strong style="color:var(--warn)">QTc kéo dài (&gt; ' + cut + ' ms)</strong>';
+      const hrNote = (hr < 60 || hr > 100)
+        ? '<br><span style="color:var(--warn)">Lưu ý: HR ngoài 60–100 bpm, Bazett dễ sai lệch → ưu tiên Fridericia/Framingham.</span>'
+        : '';
+      document.getElementById('cQTRes').innerHTML =
+        'Bazett: <strong>' + baz + ' ms</strong><br>Fridericia: <strong>' + fri + ' ms</strong><br>Hodges: <strong>' + hod + ' ms</strong><br>Framingham: <strong>' + fra + ' ms</strong><br>' + status + hrNote;
+    }
+
+    function calcAxis() {
+      const li = parseFloat(document.getElementById('cLeadI').value);
+      const avf = parseFloat(document.getElementById('cLeadAVF').value);
+      if (isNaN(li) || isNaN(avf)) {
+        document.getElementById('cAxisRes').innerHTML = '<span style="color:var(--err)">Vui lòng nhập số hợp lệ.</span>';
+        document.getElementById('cAxisSvg').innerHTML = renderAxisSvg(0, false);
+        return;
+      }
+      if (li === 0 && avf === 0) {
+        document.getElementById('cAxisRes').innerHTML = 'Góc trục: <strong>Không xác định</strong> (I = 0, aVF = 0)';
+        document.getElementById('cAxisSvg').innerHTML = renderAxisSvg(0, false);
+        return;
+      }
+      const deg = Math.round(Math.atan2(avf, li) * 180 / Math.PI);
+      let zone = 'Trục trung gian (-30° đến +90°)';
+      if (deg < -30 && deg >= -90) zone = 'Trục lệch trái (LAD: -30° đến -90°)';
+      else if (deg > 90 && deg <= 180) zone = 'Trục lệch phải (RAD: +90° đến +180°)';
+      else if (deg < -90) zone = 'Trục vô định / Tây Bắc (-90° đến -180°)';
+      document.getElementById('cAxisRes').innerHTML = 'Góc trục điện tim: <strong>' + (deg > 0 ? '+' : '') + deg + '°</strong><br>' + zone;
+      document.getElementById('cAxisSvg').innerHTML = renderAxisSvg(deg, true);
+    }
+
+    function calcLVH() {
+      const sex = document.getElementById('cSex').value;
+      const sv1 = Math.max(0, parseFloat(document.getElementById('cSV1').value) || 0);
+      const rv56 = Math.max(0, parseFloat(document.getElementById('cRV56').value) || 0);
+      const ravl = Math.max(0, parseFloat(document.getElementById('cRaVL').value) || 0);
+      const sv3 = Math.max(0, parseFloat(document.getElementById('cSV3').value) || 0);
+      const sokolow = sv1 + rv56;
+      const cornell = ravl + sv3;
+      const cornellCut = sex === 'male' ? 28 : 20;
+      document.getElementById('cLVHRes').innerHTML =
+        'Sokolow-Lyon (S V1 + R V5/6): <strong>' + sokolow + ' mm</strong> → ' + (sokolow >= 35 ? '<strong style="color:var(--err)">DƯƠNG TÍNH (≥35 mm)</strong>' : 'Âm tính') + '<br>' +
+        'Cornell (R aVL + S V3): <strong>' + cornell + ' mm</strong> → ' + (cornell > cornellCut ? '<strong style="color:var(--err)">DƯƠNG TÍNH (&gt;' + cornellCut + ' mm)</strong>' : 'Âm tính') + '<br>' +
+        'R ở aVL đơn độc: <strong>' + ravl + ' mm</strong> → ' + (ravl >= 11 ? '<strong style="color:var(--err)">DƯƠNG TÍNH (≥11 mm)</strong>' : 'Âm tính');
+    }
+
+    boxesEl.addEventListener('input', function() { calcHR('boxes'); });
+    msEl.addEventListener('input', function() { calcHR('ms'); });
+    ['cQTSex', 'cQT', 'cQTHR'].forEach(function(id) { document.getElementById(id).addEventListener('input', calcQTc); });
+    ['cLeadI', 'cLeadAVF'].forEach(function(id) { document.getElementById(id).addEventListener('input', calcAxis); });
+    ['cSex', 'cSV1', 'cRV56', 'cRaVL', 'cSV3'].forEach(function(id) { document.getElementById(id).addEventListener('input', calcLVH); });
+
+    calcHR('boxes');
+    calcQTc();
+    calcAxis();
+    calcLVH();
+  }
+
+  function renderPrintAll() {
+    let html = '<div class="card" style="margin-bottom:20px"><div class="toolbar-row"><div><h1>Toàn bộ nội dung Baltazar &amp; 150 Ca ECG Hampton</h1><p style="margin:0;color:var(--text-muted)">26 Chương + Phụ lục · 22 Ca lâm sàng Baltazar · 150 Ca ECG Hampton kèm đáp án &amp; diễn giải chi tiết.</p></div><button class="btn btn-primary no-print" onclick="window.print()">In / Lưu PDF</button></div></div>';
+
+    html += '<h1 style="margin:24px 0 12px">PHẦN A — GIÁO TRÌNH BALTAZAR (26 CHƯƠNG + PHỤ LỤC)</h1>';
+    DATA.chapters.forEach(function(ch) {
+      html += '<article class="card" style="margin-bottom:18px">' + renderChapterBody(ch, false) + '</article>';
+    });
+
+    html += '<h1 style="margin:28px 0 12px">PHẦN B — 22 CA LÂM SÀNG BALTAZAR</h1>';
+    DATA.quizBank.forEach(function(q, idx) {
+      html += '<article class="card" style="margin-bottom:14px"><div class="meta-line"><strong class="mono">Ca Baltazar #' + (idx + 1) + '</strong><span>·</span><span>' + esc(q.category) + '</span><span>·</span><span>Ch ' + q.chapterNumber + '</span></div>' +
+        '<h2>' + esc(q.stem) + '</h2>' +
+        (q.bookFigureSrc ? '<div class="ecg-frame"><img loading="lazy" decoding="async" src="' + esc(q.bookFigureSrc) + '" data-zoom-src="' + esc(q.bookFigureSrc) + '" alt="Baltazar ECG" /></div>' : '') +
+        '<div class="explain-box"><strong>Đáp án đúng: ' + esc(q.options[q.correctIndex]) + '</strong><br>' + esc(q.explanation) + '<br><em>' + esc(q.baltazarPearl) + '</em></div></article>';
+    });
+
+    html += '<h1 style="margin:28px 0 12px">PHẦN C — 150 CA ECG HAMPTON (ĐẦY ĐỦ HÌNH &amp; DIỄN GIẢI)</h1>';
+    DATA.hampton150.forEach(function(c) {
+      html += '<article class="card" style="margin-bottom:16px"><div class="meta-line"><strong class="mono">ECG #' + c.id + ' / 150</strong><span>·</span><span>' + diffStars(c.difficulty) + '</span><span>·</span><span>' + esc(c.category) + '</span></div>' +
+        '<h2>' + esc(c.promptVi) + '</h2>' +
+        '<div class="ecg-frame"><img loading="lazy" decoding="async" src="' + esc(c.ecgSrc) + '" data-zoom-src="' + esc(c.ecgSrc) + '" data-zoom-title="Hampton ECG #' + c.id + '" alt="ECG ' + c.id + '" /></div>' +
+        (c.cxrSrc ? '<div class="cxr-frame"><img loading="lazy" decoding="async" src="' + esc(c.cxrSrc) + '" data-zoom-src="' + esc(c.cxrSrc) + '" alt="CXR ' + c.id + '" /></div>' : '') +
+        '<div class="explain-box"><strong>Kết luận: ' + esc(c.summaryVi) + '</strong> <em>(' + esc(c.summaryEn) + ')</em>' +
+        '<h3>Phân tích sóng ECG</h3><ul class="clean">' + c.ecgShowsVi.map(function(s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul>' +
+        '<h3>Diễn giải lâm sàng</h3><p>' + esc(c.clinicalInterpretationVi) + '</p>' +
+        '<h3>Hướng xử trí</h3><p style="margin:0">' + esc(c.whatToDoVi) + '</p></div></article>';
+    });
+
+    root.innerHTML = html;
+  }
+
+  function render() {
+    if (!DATA) return;
+    if (state.printAllMode) {
+      renderPrintAll();
+      return;
+    }
+    if (state.tab === 'curriculum') renderCurriculum();
+    else if (state.tab === 'hampton') renderHampton();
+    else if (state.tab === 'quiz') renderQuiz();
+    else if (state.tab === 'calculators') renderCalculators();
+  }
+
+  root.addEventListener('click', function(e) {
+    if (e.target.closest('#toggleSidebarBtn')) {
+      mobileSidebarOpen = !mobileSidebarOpen;
+      const sb = root.querySelector('.sidebar');
+      if (sb) sb.classList.toggle('collapsed-mobile', !mobileSidebarOpen);
+      const btn = document.getElementById('toggleSidebarBtn');
+      if (btn && btn.lastElementChild) btn.lastElementChild.textContent = mobileSidebarOpen ? 'Ẩn ▲' : 'Mở ▼';
+      return;
+    }
+    const img = e.target.closest('img[data-zoom-src]');
+    if (img) {
+      openLightbox(img.getAttribute('data-zoom-src'), img.getAttribute('data-zoom-title'), img.getAttribute('data-zoom-caption'));
+      return;
+    }
+    const toggleRead = e.target.closest('[data-toggle-read]');
+    if (toggleRead) {
+      const chNo = Number(toggleRead.getAttribute('data-toggle-read'));
+      state.readChapters[chNo] = !state.readChapters[chNo];
+      saveState();
+      renderCurriculum();
+      return;
+    }
+    const scrollBtn = e.target.closest('[data-scroll-to]');
+    if (scrollBtn) {
+      const targetEl = document.getElementById(scrollBtn.getAttribute('data-scroll-to'));
+      if (targetEl) targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
+    const chBtn = e.target.closest('[data-ch]');
+    if (chBtn) {
+      state.chapterNumber = Number(chBtn.getAttribute('data-ch'));
+      mobileSidebarOpen = false;
+      saveState();
+      syncHash();
+      renderCurriculum();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    const chexBtn = e.target.closest('[data-chex]');
+    if (chexBtn) {
+      state.chExAnswers[chexBtn.getAttribute('data-chex')] = Number(chexBtn.getAttribute('data-opt'));
+      saveState();
+      renderCurriculum();
+      return;
+    }
+    const resetChex = e.target.closest('[data-reset-chex]');
+    if (resetChex) {
+      delete state.chExAnswers[resetChex.getAttribute('data-reset-chex')];
+      saveState();
+      renderCurriculum();
+      return;
+    }
+    const hidBtn = e.target.closest('[data-hid]');
+    if (hidBtn) {
+      state.hamptonId = Number(hidBtn.getAttribute('data-hid'));
+      mobileSidebarOpen = false;
+      saveState();
+      syncHash();
+      updateHamptonResults();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    const hmodeBtn = e.target.closest('[data-hmode]');
+    if (hmodeBtn) {
+      state.hamptonMode = hmodeBtn.getAttribute('data-hmode');
+      document.querySelectorAll('[data-hmode]').forEach(function(b) {
+        b.classList.toggle('btn-primary', b.getAttribute('data-hmode') === state.hamptonMode);
+      });
+      updateHamptonResults();
+      return;
+    }
+    const hoptBtn = e.target.closest('[data-hopt]');
+    if (hoptBtn) {
+      const c = DATA.hampton150.find(function(x) { return x.id === state.hamptonId; });
+      if (c) {
+        const oi = Number(hoptBtn.getAttribute('data-hopt'));
+        state.hamptonAnswers[c.id] = { selectedIndex: oi, correct: oi === c.correctIndex };
+        saveState();
+        updateHamptonResults();
+      }
+      return;
+    }
+    if (e.target.closest('#hResetCaseBtn')) {
+      delete state.hamptonAnswers[state.hamptonId];
+      delete state.hamptonRevealed[state.hamptonId];
+      saveState();
+      updateHamptonResults();
+      return;
+    }
+    if (e.target.closest('#hRevealBtn')) {
+      state.hamptonRevealed[state.hamptonId] = !state.hamptonRevealed[state.hamptonId];
+      updateHamptonResults();
+      return;
+    }
+    const qidxBtn = e.target.closest('[data-qidx]');
+    if (qidxBtn) {
+      state.quizIndex = Number(qidxBtn.getAttribute('data-qidx'));
+      mobileSidebarOpen = false;
+      saveState();
+      syncHash();
+      renderQuiz();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    const qoptBtn = e.target.closest('[data-qopt]');
+    if (qoptBtn) {
+      const q = DATA.quizBank[state.quizIndex];
+      const oi = Number(qoptBtn.getAttribute('data-qopt'));
+      state.quizAnswers[q.id] = { selectedIndex: oi, correct: oi === q.correctIndex };
+      saveState();
+      renderQuiz();
+      return;
+    }
+    if (e.target.closest('#qResetCaseBtn')) {
+      const q = DATA.quizBank[state.quizIndex];
+      delete state.quizAnswers[q.id];
+      saveState();
+      renderQuiz();
+      return;
+    }
+  });
+
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && lightbox.classList.contains('open')) {
+      closeLightbox();
+      return;
+    }
+    if (!DATA || lightbox.classList.contains('open') || state.printAllMode) return;
+    const tag = (document.activeElement && document.activeElement.tagName) || '';
+    if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return;
+
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      const delta = e.key === 'ArrowRight' ? 1 : -1;
+      if (state.tab === 'hampton') {
+        const filtered = getFilteredHampton();
+        if (!filtered.length) return;
+        const idx = filtered.findIndex(function(c) { return c.id === state.hamptonId; });
+        const nextIdx = (idx + delta + filtered.length) % filtered.length;
+        state.hamptonId = filtered[nextIdx].id;
+        saveState();
+        syncHash();
+        updateHamptonResults();
+      } else if (state.tab === 'quiz') {
+        state.quizIndex = (state.quizIndex + delta + DATA.quizBank.length) % DATA.quizBank.length;
+        saveState();
+        syncHash();
+        renderQuiz();
+      }
+    }
+  });
+
+  async function init() {
+    loadState();
+    applyHash();
+    applyTheme();
+    updateTabButtons();
+    try {
+      const res = await fetch('./data/ecg-data.json');
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      DATA = await res.json();
+      render();
+    } catch (err) {
+      root.innerHTML = '<div class="loading-box"><strong style="color:var(--err)">Không thể tải dữ liệu ECG</strong>' +
+        '<p style="font-size:13px;color:var(--text-muted);margin:8px 0 14px">' + esc(err.message) + '</p>' +
+        '<button class="btn btn-primary" onclick="location.reload()">Thử lại</button></div>';
+    }
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>

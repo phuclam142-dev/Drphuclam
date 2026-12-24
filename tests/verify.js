@@ -428,6 +428,32 @@ async function run() {
     for (const slugItem of ['bolognia', 'rook', 'fitzpatrick', 'sti-clinic-pro']) {
       assert(r.text.includes(`/tu-hoc/${slugItem}`), `sitemap.xml should include /tu-hoc/${slugItem}`);
     }
+    assert(r.text.includes('/tu-hoc-noi-khoa/baltazar-hampton-ecg'), 'sitemap.xml should include /tu-hoc-noi-khoa/baltazar-hampton-ecg');
+
+    // 12b. Internal medicine self-study: Baltazar & Hampton ECG
+    r = await req(readerJar, '/tu-hoc-noi-khoa');
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('/tu-hoc-noi-khoa/baltazar-hampton-ecg'), '/tu-hoc-noi-khoa should list baltazar-hampton-ecg');
+    assert(r.text.includes('Tự học ECG (Baltazar &amp; Hampton)'), '/tu-hoc-noi-khoa should show Baltazar & Hampton ECG title');
+
+    r = await req(readerJar, '/tu-hoc-noi-khoa/baltazar-hampton-ecg');
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('/apps/tu-hoc/baltazar-hampton-ecg/index.html'), '/tu-hoc-noi-khoa/baltazar-hampton-ecg should embed its app iframe');
+
+    r = await req(readerJar, '/apps/tu-hoc/baltazar-hampton-ecg/index.html');
+    assert.strictEqual(r.status, 200);
+    assert(r.text.includes('./data/ecg-data.json'), 'ECG app should load external ecg-data.json');
+
+    r = await req(readerJar, '/apps/tu-hoc/baltazar-hampton-ecg/data/ecg-data.json');
+    assert.strictEqual(r.status, 200);
+    const ecgData = JSON.parse(r.text);
+    assert.strictEqual(ecgData.chapters.length, 27, 'ecg-data.json should have 27 chapters');
+    assert(ecgData.chapters.every(c => Array.isArray(c.detailedSections) && c.detailedSections.length >= 4), 'Every chapter should have detailedSections');
+    assert.strictEqual(ecgData.hampton150.length, 150, 'ecg-data.json should have 150 Hampton cases');
+    assert.strictEqual(ecgData.quizBank.length, 22, 'ecg-data.json should have 22 Baltazar quiz cases');
+
+    r = await req(readerJar, '/apps/tu-hoc/baltazar-hampton-ecg/assets/hampton-150/ecg_001.jpg');
+    assert.strictEqual(r.status, 200, 'ECG sample image should be served with 200');
 
     // 13. Guideline mới (43 Vietnamese guidelines + renamed category + redirect)
     r = await req(readerJar, '/');
