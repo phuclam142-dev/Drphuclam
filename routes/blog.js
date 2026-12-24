@@ -542,6 +542,17 @@ async function getAuthor() {
   return db.prepare('SELECT display_name, bio, avatar FROM users LIMIT 1').get();
 }
 
+// Chuẩn hóa URL công khai: bỏ dấu gạch chéo cuối (trừ trang chủ) bằng redirect 301.
+router.use((req, res, next) => {
+  if ((req.method === 'GET' || req.method === 'HEAD') && req.path.length > 1 && req.path.endsWith('/')) {
+    const cleanPath = req.path.replace(/\/+$/, '') || '/';
+    const qsIndex = req.originalUrl.indexOf('?');
+    const query = qsIndex >= 0 ? req.originalUrl.slice(qsIndex) : '';
+    return res.redirect(301, cleanPath + query);
+  }
+  next();
+});
+
 // Shared layout data for all public blog pages (batched & cached 60s)
 router.use(asyncHandler(async (req, res, next) => {
   if (
@@ -643,8 +654,9 @@ router.get('/sitemap.xml', asyncHandler(async (req, res) => {
       });
     });
 
+    const uniqueUrls = [...new Map(urls.map(u => [u.loc, u])).values()];
     return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-      urls.map(u => `  <url><loc>${u.loc.replace(/&/g, '&amp;')}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}<priority>${u.priority}</priority></url>`).join('\n') +
+      uniqueUrls.map(u => `  <url><loc>${u.loc.replace(/&/g, '&amp;')}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}<priority>${u.priority}</priority></url>`).join('\n') +
       `\n</urlset>`;
   });
   res.setHeader('Cache-Control', 'public, max-age=3600');
@@ -975,6 +987,7 @@ router.get('/gioi-thieu', asyncHandler(async (req, res) => {
   const totalDocs = (await db.prepare('SELECT COUNT(*) as c FROM documents').get()).c;
   res.render('blog/about', {
     title: 'Giới thiệu Bác sĩ',
+    metaDescription: 'Giới thiệu BS. Ngô Văn Phúc Lâm, bác sĩ chuyên khoa Da liễu với nền tảng Nội khoa, cùng định hướng chia sẻ kiến thức y khoa và thẩm mỹ nội khoa.',
     totalPosts,
     totalDocs
   });
@@ -992,6 +1005,7 @@ router.get('/hoi-dap', asyncHandler(async (req, res) => {
   const specialties = await db.prepare("SELECT DISTINCT specialty FROM questions WHERE is_public = 1 AND status = 'answered'").all();
   res.render('blog/faq', {
     title: 'Hỏi đáp Y khoa',
+    metaDescription: 'Đặt câu hỏi Da liễu, Nội khoa và thẩm mỹ nội khoa cho BS. Ngô Văn Phúc Lâm; câu trả lời được bác sĩ duyệt trước khi gửi, không thay thế khám trực tiếp hay cấp cứu.',
     faqs,
     specialties,
     currentSpecialty: specialty,
@@ -1004,6 +1018,7 @@ router.get('/hoi-dap', asyncHandler(async (req, res) => {
 router.get('/app-thu-vi', (req, res) => {
   res.render('blog/app-thu-vi', {
     title: 'Các app thú vị',
+    metaDescription: 'Các ứng dụng và công cụ trực tuyến do BS. Ngô Văn Phúc Lâm phát triển phục vụ học tập, tra cứu và hỗ trợ thực hành y khoa.',
     apps: loadApps()
   });
 });
@@ -1028,6 +1043,7 @@ router.get('/documents', asyncHandler(async (req, res) => {
 
   res.render('blog/documents', {
     title: 'Tài liệu & Chia sẻ',
+    metaDescription: 'Kho tài liệu chuyên môn Nội khoa, Da liễu, thẩm mỹ nội khoa, bài giảng và liên kết hữu ích do BS. Ngô Văn Phúc Lâm chia sẻ.',
     documents,
     docCategories,
     currentCategory: category

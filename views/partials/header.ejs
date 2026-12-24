@@ -146,7 +146,7 @@
         </div>
       <% } %>
 
-      <button type="button" class="mobile-toggle" onclick="document.getElementById('mainNavLinks').classList.toggle('active')">☰</button>
+      <button type="button" class="mobile-toggle" aria-label="Mở hoặc đóng menu điều hướng" aria-controls="mainNavLinks" aria-expanded="false" onclick="var nav=document.getElementById('mainNavLinks'); var open=nav.classList.toggle('active'); this.setAttribute('aria-expanded', open ? 'true' : 'false');">☰</button>
     </div>
   </header>
   <script>
