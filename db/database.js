@@ -394,6 +394,56 @@ async function initDb() {
       clinical_pearl TEXT DEFAULT '',
       created_at DATETIME DEFAULT CURRENT_TIMESTAMP
     );
+
+    CREATE TABLE IF NOT EXISTS book_translation_orders (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      order_code TEXT UNIQUE NOT NULL,
+      access_token TEXT NOT NULL,
+      customer_name TEXT DEFAULT '',
+      customer_contact TEXT DEFAULT '',
+      original_filename TEXT NOT NULL,
+      file_size INTEGER DEFAULT 0,
+      page_count INTEGER NOT NULL,
+      amount_vnd INTEGER NOT NULL,
+      status TEXT DEFAULT 'pending_payment',
+      progress_pct INTEGER DEFAULT 0,
+      progress_stage TEXT DEFAULT '',
+      source_path TEXT DEFAULT '',
+      source_drive_id TEXT DEFAULT '',
+      result_path TEXT DEFAULT '',
+      result_drive_id TEXT DEFAULT '',
+      result_filename TEXT DEFAULT '',
+      payment_ref TEXT DEFAULT '',
+      error_message TEXT DEFAULT '',
+      worker_id TEXT DEFAULT '',
+      paid_at DATETIME,
+      started_at DATETIME,
+      completed_at DATETIME,
+      created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+      updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
+    );
+
+    CREATE TABLE IF NOT EXISTS app_orders (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      order_code TEXT UNIQUE NOT NULL,
+      unlock_key TEXT UNIQUE NOT NULL,
+      app_slug TEXT NOT NULL,
+      app_title TEXT NOT NULL,
+      amount_vnd INTEGER NOT NULL,
+      customer_contact TEXT DEFAULT '',
+      status TEXT DEFAULT 'pending_payment',
+      payment_ref TEXT DEFAULT '',
+      paid_at DATETIME,
+      created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+    );
+
+    CREATE TABLE IF NOT EXISTS worker_heartbeats (
+      worker_id TEXT PRIMARY KEY,
+      hostname TEXT DEFAULT '',
+      engine TEXT DEFAULT '',
+      active_order_code TEXT DEFAULT '',
+      last_seen_at INTEGER NOT NULL
+    );
   `);
 
   const safeAlter = async (sql) => { try { await wrapper.exec(sql); } catch (e) { /* already exists */ } };
@@ -418,6 +468,8 @@ async function initDb() {
     CREATE INDEX IF NOT EXISTS idx_comments_status ON comments(status);
     CREATE INDEX IF NOT EXISTS idx_comments_post_status ON comments(post_id, status);
     CREATE INDEX IF NOT EXISTS idx_documents_created ON documents(created_at DESC);
+    CREATE INDEX IF NOT EXISTS idx_book_orders_status ON book_translation_orders(status, created_at);
+    CREATE INDEX IF NOT EXISTS idx_app_orders_status ON app_orders(status, created_at);
   `);
 
   const upsert = (key, value) => wrapper.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(key, value);

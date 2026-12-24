@@ -161,7 +161,7 @@ async function getAccessToken(cfg) {
 
 const RESUMABLE_THRESHOLD = 5 * 1024 * 1024;
 
-async function uploadFileToDrive(db, { localFilePath, fileName, mimeType }) {
+async function uploadFileToDrive(db, { localFilePath, fileName, mimeType, isPublic = true }) {
   const cfg = await getDriveConfig(db);
   if (!cfg.clientId || !cfg.clientSecret || !cfg.refreshToken) {
     throw new Error('Google Drive OAuth chưa được cấu hình đầy đủ.');
@@ -236,18 +236,20 @@ async function uploadFileToDrive(db, { localFilePath, fileName, mimeType }) {
   }
 
   // Share only this uploaded file publicly as reader (scoped strictly to drive.file)
-  const permRes = await fetch(`${cfg.apiBase}/drive/v3/files/${fileId}/permissions`, {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${accessToken}`,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify({ role: 'reader', type: 'anyone' })
-  });
+  if (isPublic !== false) {
+    const permRes = await fetch(`${cfg.apiBase}/drive/v3/files/${fileId}/permissions`, {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${accessToken}`,
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({ role: 'reader', type: 'anyone' })
+    });
 
-  if (!permRes.ok) {
-    const text = await permRes.text();
-    throw new Error(`Google Drive permission update failed (${permRes.status}): ${text}`);
+    if (!permRes.ok) {
+      const text = await permRes.text();
+      throw new Error(`Google Drive permission update failed (${permRes.status}): ${text}`);
+    }
   }
 
   return {
@@ -279,6 +281,25 @@ async function deleteFileFromDrive(db, fileId) {
   }
 }
 
+async function downloadFileFromDrive(db, fileId) {
+  if (!fileId || !DRIVE_ID_REGEX.test(fileId)) {
+    throw new Error('Google Drive fileId không hợp lệ.');
+  }
+  const cfg = await getDriveConfig(db);
+  if (!cfg.clientId || !cfg.clientSecret || !cfg.refreshToken) {
+    throw new Error('Google Drive OAuth chưa được cấu hình đầy đủ.');
+  }
+  const accessToken = await getAccessToken(cfg);
+  const res = await fetch(`${cfg.apiBase}/drive/v3/files/${encodeURIComponent(fileId)}?alt=media`, {
+    headers: { Authorization: `Bearer ${accessToken}` }
+  });
+  if (!res.ok) {
+    const text = await res.text().catch(() => '');
+    throw new Error(`Google Drive download failed (${res.status}): ${text}`);
+  }
+  return res;
+}
+
 module.exports = {
   extractDriveInfo,
   toDriveImageUrl,
@@ -288,5 +309,6 @@ module.exports = {
   exchangeCodeForTokens,
   getAccessToken,
   uploadFileToDrive,
+  downloadFileFromDrive,
   deleteFileFromDrive
 };

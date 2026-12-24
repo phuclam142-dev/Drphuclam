@@ -15,6 +15,18 @@ const {
   isSafeResourceUrl
 } = require('../middleware/security');
 const { renderArticleMarkdown } = require('../services/markdownRenderer');
+const {
+  getAllLearningApps,
+  getAppBySlug
+} = require('../services/appCatalog');
+const {
+  getPaymentConfig,
+  generateOrderCode,
+  formatVnd,
+  markBookOrderPaid,
+  markAppOrderPaid
+} = require('../services/paymentService');
+const { getWorkerStatus } = require('./dichSachOrders');
 const siteCache = require('../services/siteCache');
 const {
   extractDriveInfo,
@@ -133,6 +145,13 @@ router.use(verifyCsrf);
 router.use(asyncHandler(async (req, res, next) => {
   res.locals.pendingCommentsCount = (await db.prepare("SELECT COUNT(*) as c FROM comments WHERE status = 'pending'").get()).c;
   res.locals.pendingQuestionsCount = (await db.prepare("SELECT COUNT(*) as c FROM questions WHERE status = 'pending'").get()).c;
+  try {
+    const pb = (await db.prepare("SELECT COUNT(*) as c FROM book_translation_orders WHERE status = 'pending_payment'").get()).c;
+    const pa = (await db.prepare("SELECT COUNT(*) as c FROM app_orders WHERE status = 'pending_payment'").get()).c;
+    res.locals.pendingOrdersCount = pb + pa;
+  } catch {
+    res.locals.pendingOrdersCount = 0;
+  }
   next();
 }));
 
@@ -205,13 +224,13 @@ router.get('/posts', asyncHandler(async (req, res) => {
       SELECT p.*, c.name as category_name 
       FROM posts p LEFT JOIN categories c ON p.category_id = c.id
       WHERE p.status = ?
-      ORDER BY p.created_at DESC
+      ORDER BY p.created_at DESC, p.id DESC
     `).all(status);
   } else {
     posts = await db.prepare(`
       SELECT p.*, c.name as category_name 
       FROM posts p LEFT JOIN categories c ON p.category_id = c.id
-      ORDER BY p.created_at DESC
+      ORDER BY p.created_at DESC, p.id DESC
     `).all();
   }
 
@@ -824,6 +843,125 @@ router.post('/upload-image', uploadImage.single('image'), asyncHandler(async (re
   const urlPath = '/uploads/images/' + req.file.filename;
   await persistMediaIfCloud(req.file, urlPath);
   res.json({ url: urlPath });
+}));
+
+// === ĐƠN HÀNG DỊCH SÁCH PDF & MỞ KHÓA APP HỌC ===
+
+router.get('/orders', asyncHandler(async (req, res) => {
+  const payCfg = await getPaymentConfig(db);
+  const worker = await getWorkerStatus(db);
+  const bookOrders = await db.prepare('SELECT * FROM book_translation_orders ORDER BY id DESC LIMIT 100').all();
+  const appOrders = await db.prepare('SELECT * FROM app_orders ORDER BY id DESC LIMIT 100').all();
+  const apps = getAllLearningApps();
+  const host = req.get('host');
+  const webhookUrl = `${req.protocol}://${host}/api/payments/webhook`;
+
+  res.render('admin/orders', {
+    title: 'Đơn hàng & Thu phí',
+    payCfg,
+    worker,
+    bookOrders,
+    appOrders,
+    apps,
+    webhookUrl,
+    formatVnd,
+    success: req.query.success || null,
+    createdKey: req.query.key || '',
+    error: req.query.error || null
+  });
+}));
+
+router.post('/orders/settings', asyncHandler(async (req, res) => {
+  const upsert = (k, v) => db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(k, String(v ?? '').trim());
+  await upsert('payment_bank_code', String(req.body.payment_bank_code || '').toUpperCase());
+  await upsert('payment_account_no', req.body.payment_account_no || '');
+  await upsert('payment_account_name', req.body.payment_account_name || '');
+  if (req.body.payment_webhook_token !== undefined) {
+    await upsert('payment_webhook_token', req.body.payment_webhook_token);
+  }
+  if (req.body.book_worker_api_key !== undefined) {
+    await upsert('book_worker_api_key', req.body.book_worker_api_key);
+  }
+  await upsert('paywall_enabled', req.body.paywall_enabled ? '1' : '0');
+  const bookPrice = Math.max(1000, parseInt(req.body.book_price_per_500, 10) || 10000);
+  const appStd = Math.max(1000, parseInt(req.body.app_price_standard, 10) || 10000);
+  const appTxt = Math.max(1000, parseInt(req.body.app_price_textbook, 10) || 30000);
+  await upsert('book_price_per_500', String(bookPrice));
+  await upsert('app_price_standard', String(appStd));
+  await upsert('app_price_textbook', String(appTxt));
+  siteCache.invalidateSettings();
+  res.redirect('/admin/orders?success=settings_saved');
+}));
+
+router.post('/orders/settings/gen-keys', asyncHandler(async (req, res) => {
+  const kind = req.body.kind === 'webhook' ? 'webhook' : 'worker';
+  const key = crypto.randomBytes(24).toString('base64url');
+  const settingKey = kind === 'webhook' ? 'payment_webhook_token' : 'book_worker_api_key';
+  await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(settingKey, key);
+  siteCache.invalidateSettings();
+  res.redirect('/admin/orders?success=key_generated');
+}));
+
+router.post('/orders/book/:id/mark-paid', asyncHandler(async (req, res) => {
+  const row = await db.prepare('SELECT order_code FROM book_translation_orders WHERE id = ?').get(req.params.id);
+  if (row) await markBookOrderPaid(db, row.order_code, 'ADMIN_MANUAL');
+  res.redirect('/admin/orders?success=book_paid');
+}));
+
+router.post('/orders/book/:id/retry', asyncHandler(async (req, res) => {
+  await db.prepare(`
+    UPDATE book_translation_orders
+    SET status = 'paid_queued',
+        progress_pct = 0,
+        progress_stage = 'Admin đặt chạy lại · Chờ máy tính bàn nhận đơn',
+        error_message = '',
+        updated_at = CURRENT_TIMESTAMP
+    WHERE id = ?
+  `).run(req.params.id);
+  res.redirect('/admin/orders?success=book_retried');
+}));
+
+router.post('/orders/book/:id/delete', asyncHandler(async (req, res) => {
+  await db.prepare('DELETE FROM book_translation_orders WHERE id = ?').run(req.params.id);
+  res.redirect('/admin/orders?success=book_deleted');
+}));
+
+router.post('/orders/app/:id/mark-paid', asyncHandler(async (req, res) => {
+  const row = await db.prepare('SELECT order_code FROM app_orders WHERE id = ?').get(req.params.id);
+  if (row) await markAppOrderPaid(db, row.order_code, 'ADMIN_MANUAL');
+  res.redirect('/admin/orders?success=app_paid');
+}));
+
+router.post('/orders/app/create-key', asyncHandler(async (req, res) => {
+  const rawSlug = String(req.body.app_slug || '').trim();
+  const note = String(req.body.customer_contact || 'Mã quà tặng Admin').trim().slice(0, 150);
+  let appSlug = 'all-apps';
+  let appTitle = 'Tất cả 26 App học';
+  if (rawSlug && rawSlug !== 'all-apps') {
+    const app = getAppBySlug(rawSlug);
+    if (!app) return res.redirect('/admin/orders?error=invalid_app');
+    appSlug = app.slug;
+    appTitle = app.title;
+  }
+
+  let code = generateOrderCode('AP');
+  for (let i = 0; i < 6; i++) {
+    const exists = await db.prepare('SELECT id FROM app_orders WHERE order_code = ? OR unlock_key = ?').get(code, code);
+    if (!exists) break;
+    code = generateOrderCode('AP');
+  }
+
+  await db.prepare(`
+    INSERT INTO app_orders (order_code, unlock_key, app_slug, app_title, amount_vnd, customer_contact, status, payment_ref, paid_at)
+    VALUES (?, ?, ?, ?, 0, ?, 'paid', 'ADMIN_GIFT', CURRENT_TIMESTAMP)
+  `).run(code, code, appSlug, appTitle, note);
+
+  res.redirect(`/admin/orders?success=key_created&key=${encodeURIComponent(code)}`);
+}));
+
+router.post('/orders/app/:id/delete', asyncHandler(async (req, res) => {
+  await db.prepare('DELETE FROM app_orders WHERE id = ?').run(req.params.id);
+  res.redirect('/admin/orders?success=app_deleted');
 }));
 
 module.exports = router;

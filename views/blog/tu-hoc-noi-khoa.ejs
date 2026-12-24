@@ -188,6 +188,9 @@
         <div class="catalog-meta-tags">
           <span class="catalog-tag catalog-tag-audience">Bác sĩ / Người học</span>
           <span class="catalog-tag catalog-tag-level"><%= levelText %></span>
+          <% if (mod.priceFormatted) { %>
+            <span class="catalog-tag" style="background:<%= mod.isTextbook ? '#fef3c7' : '#dcfce7' %>;color:<%= mod.isTextbook ? '#92400e' : '#166534' %>;font-weight:700;"><%= mod.isTextbook ? 'Đại giáo trình · ' : '' %>Free <%= mod.freeChapters || 3 %> chương · Trọn bộ <%= mod.priceFormatted %></span>
+          <% } %>
         </div>
         <div class="tuhoc-nk-stats"><%= mod.stats %></div>
         <ul class="tuhoc-nk-list">

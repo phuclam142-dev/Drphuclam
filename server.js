@@ -22,6 +22,9 @@ const { initDb } = require('./db/database');
 const SqliteSessionStore = require('./db/sessionStore');
 const { securityHeaders, ensureCsrfToken } = require('./middleware/security');
 const dichSachApp = require('./services/dichSachApp');
+const { createDichSachOrdersRouter } = require('./routes/dichSachOrders');
+const { createPaymentsRouter } = require('./routes/payments');
+const { createAppPaywallMiddleware } = require('./services/appPaywall');
 const siteCache = require('./services/siteCache');
 
 async function startServer() {
@@ -76,8 +79,12 @@ async function startServer() {
     res.json({ ok: true, mode: db.isCloud ? 'turso-cloud' : 'local-sqlite' });
   });
 
-  // App Dịch sách PDF Y khoa tại /dich-sach/ (lazy-start khi có người truy cập; đặt trước body parser để giữ nguyên luồng upload PDF)
-  app.use(dichSachApp.MOUNT, sessionMiddleware, dichSachApp.proxy);
+  // Dịch sách PDF thu phí (10.000đ / 500 trang) qua máy tính bàn — đặt trước express.json() để stream upload PDF nguyên vẹn
+  if (process.env.DICHSACH_LEGACY_PROXY === '1') {
+    app.use(dichSachApp.MOUNT, sessionMiddleware, dichSachApp.proxy);
+  } else {
+    app.use('/', createDichSachOrdersRouter(sessionMiddleware));
+  }
 
   // Gzip (mounted after dich-sach proxy so proxied streams are untouched)
   app.use(compression({
@@ -108,6 +115,9 @@ async function startServer() {
       res.setHeader('Cache-Control', 'public, max-age=604800');
     }
   }));
+
+  // Paywall App học: miễn phí 3 chương đầu, khóa từ chương 4 (10k/app, 30k/đại giáo trình; Admin mở toàn bộ)
+  app.use(createAppPaywallMiddleware(db, sessionMiddleware));
 
   app.use('/apps/tu-hoc', express.static(path.join(__dirname, 'public', 'apps', 'tu-hoc'), {
     maxAge: '1d',
@@ -256,6 +266,7 @@ async function startServer() {
   });
 
   // Routes
+  app.use('/api', createPaymentsRouter(sessionMiddleware));
   app.use('/', blogRoutes);
   app.use('/auth', authRoutes);
   app.use('/admin', adminRoutes);

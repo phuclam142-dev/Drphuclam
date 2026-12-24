@@ -1,0 +1,223 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1>💰 Đơn hàng &amp; Cấu hình Thu phí</h1>
+</div>
+
+<% if (success === 'settings_saved') { %>
+  <div class="alert alert-success">Đã lưu cấu hình thu phí, VietQR và máy tính bàn dịch sách.</div>
+<% } else if (success === 'key_generated') { %>
+  <div class="alert alert-success">Đã tạo khóa ngẫu nhiên mới. Hãy sao chép và cập nhật vào SePay hoặc file cấu hình máy tính bàn.</div>
+<% } else if (success === 'book_paid') { %>
+  <div class="alert alert-success">Đã xác nhận thanh toán! Đơn đã được đưa vào hàng đợi cho máy tính bàn tải về dịch.</div>
+<% } else if (success === 'book_retried') { %>
+  <div class="alert alert-success">Đã đưa đơn sách trở lại hàng đợi dịch.</div>
+<% } else if (success === 'app_paid') { %>
+  <div class="alert alert-success">Đã duyệt mở khóa app học! Khách sẽ tự mở khóa sau vài giây.</div>
+<% } else if (success === 'key_created') { %>
+  <div class="alert alert-success">Đã tạo mã mở khóa thủ công: <strong style="font-size:1.1rem;"><%= createdKey %></strong></div>
+<% } else if (error === 'invalid_app') { %>
+  <div class="alert alert-danger">Ứng dụng đã chọn không hợp lệ.</div>
+<% } %>
+
+<div class="admin-card" style="border-left: 4px solid var(--teal); margin-bottom: 1.5rem;">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+    <h2 style="margin:0;padding:0;border:none;">🏦 Cấu hình VietQR, Webhook Tự động &amp; Máy dịch bàn</h2>
+    <span class="status-badge <%= worker.online ? 'approved' : 'pending' %>">
+      <%= worker.online ? '🟢 Máy dịch bàn ONLINE' : '🟡 Máy dịch bàn OFFLINE' %>
+    </span>
+  </div>
+  <p style="font-size:0.86rem;color:var(--text-muted);margin:0 0 12px;">
+    URL Webhook cho SePay / PayOS: <code><%= webhookUrl %></code> · Header: <code>Authorization: Apikey &lt;WEBHOOK_TOKEN&gt;</code><br>
+    Chạy máy tính bàn tự nhận đơn dịch sách: mở file <code>start-book-worker.bat</code> (đặt <code>workerApiKey</code> khớp với khóa bên dưới).
+  </p>
+
+  <form method="POST" action="/admin/orders/settings">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <div class="admin-form-grid">
+      <div class="form-group">
+        <label>Mã ngân hàng VietQR (VD: MB, VCB, TCB, ACB, BIDV, TPB)</label>
+        <input type="text" name="payment_bank_code" value="<%= payCfg.bankCode %>" placeholder="MB">
+      </div>
+      <div class="form-group">
+        <label>Số tài khoản nhận tiền</label>
+        <input type="text" name="payment_account_no" value="<%= payCfg.accountNo %>" placeholder="0123456789">
+      </div>
+      <div class="form-group">
+        <label>Tên chủ tài khoản</label>
+        <input type="text" name="payment_account_name" value="<%= payCfg.accountName %>" placeholder="NGO VAN PHUC LAM">
+      </div>
+    </div>
+
+    <div class="admin-form-grid">
+      <div class="form-group">
+        <label>Giá dịch sách / mỗi 500 trang (VNĐ)</label>
+        <input type="number" name="book_price_per_500" min="1000" step="1000" value="<%= payCfg.bookPricePer500 %>">
+      </div>
+      <div class="form-group">
+        <label>Giá mỗi app học (VNĐ)</label>
+        <input type="number" name="app_price_standard" min="1000" step="1000" value="<%= payCfg.appPriceStandard %>">
+      </div>
+      <div class="form-group">
+        <label>Giá đại giáo trình (VNĐ)</label>
+        <input type="number" name="app_price_textbook" min="1000" step="1000" value="<%= payCfg.appPriceTextbook %>">
+      </div>
+    </div>
+
+    <div class="admin-form-grid">
+      <div class="form-group">
+        <label>Webhook Token (SePay / ngân hàng)</label>
+        <input type="text" name="payment_webhook_token" value="<%= payCfg.webhookToken %>" placeholder="Nhấn nút tạo ngẫu nhiên bên dưới">
+      </div>
+      <div class="form-group">
+        <label>Worker API Key (dán vào scripts/book-worker.config.json)</label>
+        <input type="text" name="book_worker_api_key" value="<%= payCfg.workerApiKey %>" placeholder="Nhấn nút tạo ngẫu nhiên bên dưới">
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+        <input type="checkbox" name="paywall_enabled" value="1" style="width:auto;" <%= payCfg.paywallEnabled ? 'checked' : '' %>>
+        <span>Bật khóa thu phí từ chương 4 trở đi trên các app học (Miễn phí 3 chương đầu)</span>
+      </label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">💾 Lưu cấu hình thu phí</button>
+  </form>
+
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
+    <form method="POST" action="/admin/orders/settings/gen-keys" style="margin:0;">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <input type="hidden" name="kind" value="webhook">
+      <button type="submit" class="btn">🔑 Tạo Webhook Token mới</button>
+    </form>
+    <form method="POST" action="/admin/orders/settings/gen-keys" style="margin:0;">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <input type="hidden" name="kind" value="worker">
+      <button type="submit" class="btn">🖥 Tạo Worker API Key mới</button>
+    </form>
+  </div>
+</div>
+
+<div class="admin-card" style="margin-bottom: 1.5rem;">
+  <h2>📚 Đơn dịch sách PDF (<%= bookOrders.length %>)</h2>
+  <div style="overflow-x:auto;">
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th>Mã đơn</th>
+          <th>Tên sách</th>
+          <th>Trang / Phí</th>
+          <th>Trạng thái &amp; Tiến độ</th>
+          <th>Khách</th>
+          <th>Thao tác</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% if (!bookOrders.length) { %>
+          <tr><td colspan="6" style="text-align:center;color:var(--text-muted);">Chưa có đơn dịch sách nào.</td></tr>
+        <% } %>
+        <% bookOrders.forEach(o => { %>
+          <tr>
+            <td><strong><%= o.order_code %></strong></td>
+            <td>
+              <div><%= o.original_filename %></div>
+              <% if (o.error_message) { %><div style="color:#b91c1c;font-size:0.78rem;"><%= o.error_message %></div><% } %>
+            </td>
+            <td><%= o.page_count %> tr.<br><strong><%= formatVnd(o.amount_vnd) %></strong></td>
+            <td>
+              <span class="status-badge <%= o.status === 'completed' ? 'approved' : (o.status === 'failed' ? 'danger' : 'pending') %>"><%= o.status %></span>
+              <div style="font-size:0.78rem;color:var(--text-muted);"><%= o.progress_pct %>% — <%= o.progress_stage || '' %></div>
+            </td>
+            <td style="font-size:0.82rem;"><%= o.customer_name || '' %><br><%= o.customer_contact || '' %></td>
+            <td style="white-space:nowrap;">
+              <% if (o.status === 'pending_payment') { %>
+                <form method="POST" action="/admin/orders/book/<%= o.id %>/mark-paid" style="display:inline;">
+                  <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                  <button type="submit" class="btn btn-primary" style="padding:4px 8px;font-size:0.78rem;">✓ Đã thu</button>
+                </form>
+              <% } %>
+              <% if (o.status === 'failed' || o.status === 'downloading' || o.status === 'translating') { %>
+                <form method="POST" action="/admin/orders/book/<%= o.id %>/retry" style="display:inline;">
+                  <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                  <button type="submit" class="btn" style="padding:4px 8px;font-size:0.78rem;">↻ Chạy lại</button>
+                </form>
+              <% } %>
+              <% if (o.status === 'completed') { %>
+                <a class="btn" style="padding:4px 8px;font-size:0.78rem;" href="/api/dich-sach/orders/<%= encodeURIComponent(o.order_code) %>/download">⬇ Tải file</a>
+              <% } %>
+              <form method="POST" action="/admin/orders/book/<%= o.id %>/delete" style="display:inline;" onsubmit="return confirm('Xóa đơn này?');">
+                <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                <button type="submit" class="btn btn-danger" style="padding:4px 8px;font-size:0.78rem;">Xóa</button>
+              </form>
+            </td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="admin-card">
+  <h2>🔓 Đơn mở khóa App học (<%= appOrders.length %>)</h2>
+  <form method="POST" action="/admin/orders/app/create-key" style="display:flex;flex-wrap:wrap;gap:8px;align-items:end;background:#f8fafc;padding:12px;border-radius:8px;margin-bottom:14px;">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <div style="flex:1;min-width:220px;">
+      <label style="display:block;font-size:0.8rem;font-weight:600;margin-bottom:4px;">Tạo mã mở khóa thủ công / tặng đồng nghiệp</label>
+      <select name="app_slug" style="width:100%;padding:7px 9px;border:1px solid #cbd5e1;border-radius:6px;">
+        <option value="all-apps">⭐ Tất cả 26 App học (all-apps)</option>
+        <% apps.forEach(a => { %>
+          <option value="<%= a.slug %>"><%= a.title %> (<%= a.tier === 'textbook' ? 'Đại giáo trình' : 'App học' %>)</option>
+        <% }) %>
+      </select>
+    </div>
+    <div style="flex:1;min-width:180px;">
+      <label style="display:block;font-size:0.8rem;font-weight:600;margin-bottom:4px;">Ghi chú / Người nhận</label>
+      <input type="text" name="customer_contact" placeholder="VD: Tặng BS An" style="width:100%;padding:7px 9px;border:1px solid #cbd5e1;border-radius:6px;">
+    </div>
+    <button type="submit" class="btn btn-primary">+ Tạo mã mở khóa</button>
+  </form>
+
+  <div style="overflow-x:auto;">
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th>Mã mở khóa</th>
+          <th>Ứng dụng</th>
+          <th>Số tiền</th>
+          <th>Trạng thái</th>
+          <th>Liên hệ / Ghi chú</th>
+          <th>Thao tác</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% if (!appOrders.length) { %>
+          <tr><td colspan="6" style="text-align:center;color:var(--text-muted);">Chưa có đơn mở khóa app nào.</td></tr>
+        <% } %>
+        <% appOrders.forEach(o => { %>
+          <tr>
+            <td><strong><%= o.unlock_key %></strong></td>
+            <td><%= o.app_title %> <span style="font-size:0.78rem;color:var(--text-muted);">(<%= o.app_slug %>)</span></td>
+            <td><%= o.amount_vnd > 0 ? formatVnd(o.amount_vnd) : 'Miễn phí / Tặng' %></td>
+            <td><span class="status-badge <%= o.status === 'paid' ? 'approved' : 'pending' %>"><%= o.status %></span></td>
+            <td style="font-size:0.82rem;"><%= o.customer_contact || '' %></td>
+            <td style="white-space:nowrap;">
+              <% if (o.status === 'pending_payment') { %>
+                <form method="POST" action="/admin/orders/app/<%= o.id %>/mark-paid" style="display:inline;">
+                  <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                  <button type="submit" class="btn btn-primary" style="padding:4px 8px;font-size:0.78rem;">✓ Duyệt mở</button>
+                </form>
+              <% } %>
+              <form method="POST" action="/admin/orders/app/<%= o.id %>/delete" style="display:inline;" onsubmit="return confirm('Xóa đơn/mã này?');">
+                <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                <button type="submit" class="btn btn-danger" style="padding:4px 8px;font-size:0.78rem;">Xóa</button>
+              </form>
+            </td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<%- include('partials/layout-bottom') %>

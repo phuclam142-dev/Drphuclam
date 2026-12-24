@@ -1,0 +1,385 @@
+<%- include('../partials/header') %>
+
+<style>
+  .ds-hero {
+    background: linear-gradient(135deg, #0f2942 0%, #0d7377 100%);
+    color: #fff;
+    border-radius: 12px;
+    padding: 26px 28px;
+    margin: 20px 0;
+    box-shadow: 0 8px 24px rgba(15, 41, 66, 0.14);
+  }
+  .ds-hero h1 { margin: 0 0 8px; font-size: 1.65rem; color: #fff; }
+  .ds-hero p { margin: 0 0 14px; color: #e2e8f0; max-width: 820px; line-height: 1.55; }
+  .ds-badges { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .ds-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 5px 12px; border-radius: 999px; font-size: 0.82rem; font-weight: 700;
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28); color: #fff;
+  }
+  .ds-badge-online { background: #065f46; border-color: #34d399; color: #d1fae5; }
+  .ds-badge-offline { background: #78350f; border-color: #fbbf24; color: #fef3c7; }
+  .ds-grid {
+    display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 20px; align-items: start;
+    margin-bottom: 28px;
+  }
+  @media (max-width: 860px) { .ds-grid { grid-template-columns: 1fr; } }
+  .ds-card {
+    background: #fff; border: 1px solid #d8e2e7; border-radius: 12px; padding: 22px;
+    box-shadow: 0 2px 12px rgba(15, 41, 66, 0.05); margin-bottom: 18px;
+  }
+  .ds-card h2 { margin: 0 0 12px; font-size: 1.15rem; color: #0f2942; }
+  .ds-dropzone {
+    border: 2px dashed #0d7377; background: #f0fdfa; border-radius: 10px; padding: 28px 18px;
+    text-align: center; cursor: pointer; transition: all 0.15s; margin-bottom: 14px;
+  }
+  .ds-dropzone.drag { background: #ccfbf1; border-color: #0f4c81; }
+  .ds-dropzone input { display: none; }
+  .ds-field { margin-bottom: 12px; }
+  .ds-field label { display: block; font-size: 0.85rem; font-weight: 600; color: #334155; margin-bottom: 4px; }
+  .ds-field input {
+    width: 100%; padding: 9px 12px; border: 1px solid #cbd5e1; border-radius: 7px; font: inherit;
+    box-sizing: border-box;
+  }
+  .ds-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    width: 100%; padding: 12px 18px; border: 0; border-radius: 8px; font: inherit; font-weight: 700;
+    cursor: pointer; background: #0d7377; color: #fff; font-size: 0.96rem; text-decoration: none;
+    box-sizing: border-box;
+  }
+  .ds-btn:hover:not(:disabled) { background: #0f4c81; }
+  .ds-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+  .ds-btn-outline {
+    background: #fff; color: #0f4c81; border: 1px solid #0f4c81; margin-top: 8px;
+  }
+  .ds-btn-outline:hover { background: #f0f9ff; }
+  .ds-price-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; margin-top: 8px; }
+  .ds-price-table th, .ds-price-table td {
+    padding: 8px 10px; border-bottom: 1px solid #e2e8f0; text-align: left;
+  }
+  .ds-price-table th { color: #475569; font-weight: 700; background: #f8fafc; }
+  .ds-steps { padding-left: 20px; margin: 8px 0 0; color: #334155; font-size: 0.9rem; line-height: 1.6; }
+  .ds-status-box {
+    border: 1px solid #cbd5e1; background: #f8fafc; border-radius: 10px; padding: 16px; margin-top: 12px;
+  }
+  .ds-progress-bar {
+    height: 12px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin: 10px 0 6px;
+  }
+  .ds-progress-fill {
+    height: 100%; background: linear-gradient(90deg, #0d7377, #0284c7); transition: width 0.3s ease;
+  }
+  .ds-qr-wrap { text-align: center; background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; margin: 12px 0; }
+  .ds-qr-wrap img { max-width: 240px; width: 100%; border-radius: 6px; }
+  .ds-err { background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; padding: 10px 12px; border-radius: 8px; font-size: 0.88rem; margin-top: 10px; }
+  .ds-ok { background: #ecfdf5; border: 1px solid #6ee7b7; color: #065f46; padding: 12px 14px; border-radius: 8px; font-size: 0.92rem; margin-top: 10px; }
+  .ds-recent-item {
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    padding: 8px 10px; border: 1px solid #e2e8f0; border-radius: 7px; margin-top: 6px; font-size: 0.84rem;
+    background: #f8fafc;
+  }
+</style>
+
+<div class="wrapper-page">
+  <div class="ds-hero">
+    <h1>Dịch sách PDF y khoa — Giữ nguyên bố cục</h1>
+    <p>Tải trực tiếp sách PDF lên website. Hệ thống tự động đếm trang tính phí (<strong><%= pricePer500Formatted %> / mỗi 500 trang</strong>), chuyển thẳng về máy tính bàn để dịch tốc độ cao giữ nguyên hình ảnh – bảng biểu và gửi file hoàn chỉnh lại cho bạn ngay lập tức.</p>
+    <div class="ds-badges">
+      <span class="ds-badge">💰 <%= pricePer500Formatted %> / mỗi 500 trang</span>
+      <span class="ds-badge">⚡ Không giới hạn RAM web</span>
+      <% if (worker.online) { %>
+        <span class="ds-badge ds-badge-online">🟢 Máy dịch đang trực tuyến — nhận đơn ngay</span>
+      <% } else { %>
+        <span class="ds-badge ds-badge-offline">🟡 Máy dịch tạm nghỉ — đơn đã thanh toán sẽ tự chạy khi bật lại</span>
+      <% } %>
+    </div>
+  </div>
+
+  <div class="ds-grid">
+    <div>
+      <div class="ds-card">
+        <h2>1. Tải sách PDF lên &amp; Tạo mã thanh toán</h2>
+        <form id="dsUploadForm">
+          <label class="ds-dropzone" id="dsDropzone" for="dsFileInput">
+            <input type="file" id="dsFileInput" name="file" accept="application/pdf,.pdf" required>
+            <div style="font-size:2rem;margin-bottom:6px;">📄</div>
+            <div id="dsFileLabel" style="font-weight:700;color:#0f2942;">Bấm để chọn file PDF hoặc kéo thả vào đây</div>
+            <div style="font-size:0.83rem;color:#64748b;margin-top:4px;">Hỗ trợ sách PDF dung lượng tối đa 150 MB</div>
+          </label>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+            <div class="ds-field">
+              <label for="dsName">Họ tên (tùy chọn)</label>
+              <input type="text" id="dsName" name="customer_name" placeholder="BS. Nguyễn Văn A">
+            </div>
+            <div class="ds-field">
+              <label for="dsContact">Email hoặc Zalo (tùy chọn)</label>
+              <input type="text" id="dsContact" name="customer_contact" placeholder="Để hỗ trợ khi cần">
+            </div>
+          </div>
+
+          <% if (isAdmin) { %>
+            <label style="display:flex;align-items:center;gap:8px;font-size:0.86rem;color:#0f4c81;margin-bottom:12px;cursor:pointer;">
+              <input type="checkbox" id="dsAdminTest" name="admin_free_test" value="1">
+              <span>Chế độ Admin: đưa thẳng vào hàng đợi máy tính bàn (không cần quét QR)</span>
+            </label>
+          <% } %>
+
+          <button type="submit" class="ds-btn" id="dsSubmitBtn">Tải sách lên &amp; Tính phí tự động →</button>
+          <div id="dsUploadError" class="ds-err" hidden></div>
+        </form>
+      </div>
+
+      <div class="ds-card" id="dsOrderPanel" hidden>
+        <h2>2. Theo dõi đơn hàng &amp; Nhận file tự động</h2>
+        <div id="dsOrderBody"></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="ds-card">
+        <h2>Bảng giá đơn giản</h2>
+        <table class="ds-price-table">
+          <thead>
+            <tr><th>Độ dài sách (số trang)</th><th>Mức phí</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1 – 500 trang</td><td><strong><%= pricePer500Formatted %></strong></td></tr>
+            <tr><td>501 – 1.000 trang</td><td><strong><%= (pricePer500 * 2).toLocaleString('vi-VN') %>đ</strong></td></tr>
+            <tr><td>1.001 – 1.500 trang</td><td><strong><%= (pricePer500 * 3).toLocaleString('vi-VN') %>đ</strong></td></tr>
+            <tr><td>Trên 1.500 trang</td><td>Cứ thêm 500 trang +<%= pricePer500Formatted %></td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:0.82rem;color:#64748b;margin:10px 0 0;">* Đã ngừng bản dịch miễn phí trực tiếp trên trình duyệt để đảm bảo tốc độ và chất lượng bố cục cho mọi cuốn sách lớn.</p>
+      </div>
+
+      <div class="ds-card">
+        <h2>Quy trình tự động 100%</h2>
+        <ol class="ds-steps">
+          <li>Bạn tải file PDF gốc lên website.</li>
+          <li>Hệ thống tự đếm số trang, tạo mã đơn <strong>DSxxxxxx</strong> và mã <strong>VietQR</strong>.</li>
+          <li>Ngay sau khi thanh toán, máy tính bàn tự tải sách về và tiến hành dịch.</li>
+          <li>Bạn xem tiến độ % trực tiếp tại trang này; vừa dịch xong, trình duyệt sẽ <strong>tự động tải file kết quả về máy</strong>.</li>
+        </ol>
+      </div>
+
+      <div class="ds-card">
+        <h2>Tra cứu đơn đã tạo</h2>
+        <form id="dsLookupForm" style="display:flex;flex-direction:column;gap:8px;">
+          <input type="text" id="dsLookupCode" placeholder="Mã đơn (vd: DS8K3P2M)" value="<%= prefillCode %>" style="padding:8px 10px;border:1px solid #cbd5e1;border-radius:7px;font:inherit;">
+          <input type="text" id="dsLookupToken" placeholder="Mã bảo mật đơn (token)" value="<%= prefillToken %>" style="padding:8px 10px;border:1px solid #cbd5e1;border-radius:7px;font:inherit;">
+          <button type="submit" class="ds-btn ds-btn-outline" style="margin-top:0;">Xem trạng thái đơn</button>
+        </form>
+        <div id="dsRecentList" style="margin-top:12px;"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+  const RECENT_KEY = 'bsl_dich_sach_orders_v1';
+  const dropzone = document.getElementById('dsDropzone');
+  const fileInput = document.getElementById('dsFileInput');
+  const fileLabel = document.getElementById('dsFileLabel');
+  const form = document.getElementById('dsUploadForm');
+  const submitBtn = document.getElementById('dsSubmitBtn');
+  const errBox = document.getElementById('dsUploadError');
+  const orderPanel = document.getElementById('dsOrderPanel');
+  const orderBody = document.getElementById('dsOrderBody');
+  const lookupForm = document.getElementById('dsLookupForm');
+  const recentList = document.getElementById('dsRecentList');
+
+  let pollTimer = null;
+  let activeOrder = null;
+  let autoDownloaded = new Set();
+
+  function esc(s) {
+    return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  function loadRecent() {
+    try {
+      const arr = JSON.parse(localStorage.getItem(RECENT_KEY) || '[]');
+      return Array.isArray(arr) ? arr : [];
+    } catch { return []; }
+  }
+
+  function saveRecent(entry) {
+    const arr = loadRecent().filter(x => x.orderCode !== entry.orderCode);
+    arr.unshift(entry);
+    try { localStorage.setItem(RECENT_KEY, JSON.stringify(arr.slice(0, 8))); } catch {}
+    renderRecent();
+  }
+
+  function renderRecent() {
+    const arr = loadRecent();
+    if (!arr.length) { recentList.innerHTML = ''; return; }
+    recentList.innerHTML = '<div style="font-size:0.8rem;font-weight:700;color:#475569;margin-bottom:4px;">Đơn gần đây trên máy này:</div>' +
+      arr.map(x => `<div class="ds-recent-item">
+        <div><strong>${esc(x.orderCode)}</strong><div style="color:#64748b;font-size:0.78rem;">${esc(x.originalFilename || '')}</div></div>
+        <button type="button" data-open="${esc(x.orderCode)}" data-token="${esc(x.accessToken)}" style="padding:4px 10px;border:1px solid #0d7377;border-radius:6px;background:#fff;color:#0d7377;font-weight:600;cursor:pointer;">Mở</button>
+      </div>`).join('');
+    recentList.querySelectorAll('button[data-open]').forEach(btn => {
+      btn.addEventListener('click', () => startTracking(btn.dataset.open, btn.dataset.token));
+    });
+  }
+
+  fileInput.addEventListener('change', () => {
+    const f = fileInput.files && fileInput.files[0];
+    fileLabel.textContent = f ? `${f.name} (${(f.size / (1024 * 1024)).toFixed(2)} MB)` : 'Bấm để chọn file PDF hoặc kéo thả vào đây';
+  });
+  ['dragenter', 'dragover'].forEach(ev => dropzone.addEventListener(ev, e => { e.preventDefault(); dropzone.classList.add('drag'); }));
+  ['dragleave', 'drop'].forEach(ev => dropzone.addEventListener(ev, e => { e.preventDefault(); dropzone.classList.remove('drag'); }));
+  dropzone.addEventListener('drop', e => {
+    if (e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]) {
+      fileInput.files = e.dataTransfer.files;
+      fileInput.dispatchEvent(new Event('change'));
+    }
+  });
+
+  function renderOrder(d) {
+    orderPanel.hidden = false;
+    const statusMap = {
+      pending_payment: '⏳ Chờ thanh toán',
+      paid_queued: '📥 Đã thanh toán · Chờ máy tính bàn nhận đơn',
+      downloading: '⬇ Máy tính bàn đang tải sách gốc',
+      translating: '⚙️ Đang dịch trên máy tính bàn',
+      completed: '✅ Đã dịch xong — Sẵn sàng tải về!',
+      failed: '⚠️ Có sự cố khi xử lý',
+      cancelled: '❌ Đã hủy'
+    };
+
+    let html = `<div class="ds-status-box">
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:center;">
+        <div><strong>Mã đơn: ${esc(d.orderCode)}</strong> · ${esc(d.originalFilename)}</div>
+        <span style="font-weight:700;color:#0f4c81;">${esc(statusMap[d.status] || d.status)}</span>
+      </div>
+      <div style="font-size:0.88rem;color:#475569;margin-top:4px;">Số trang: <strong>${esc(d.pageCount)}</strong> · Phí dịch: <strong>${esc(d.amountFormatted)}</strong></div>`;
+
+    if (d.status === 'pending_payment') {
+      html += `<div style="margin-top:12px;">`;
+      if (d.qrUrl) {
+        html += `<div class="ds-qr-wrap">
+          <img src="${esc(d.qrUrl)}" alt="Mã VietQR thanh toán">
+          <div style="font-size:0.86rem;color:#334155;margin-top:6px;">
+            Ngân hàng: <strong>${esc(d.bankInfo.bankCode)}</strong> · STK: <strong>${esc(d.bankInfo.accountNo)}</strong><br>
+            Chủ TK: <strong>${esc(d.bankInfo.accountName || '')}</strong><br>
+            Nội dung CK bắt buộc: <strong style="color:#b91c1c;">${esc(d.bankInfo.transferContent)}</strong>
+          </div>
+        </div>`;
+      } else {
+        html += `<div class="ds-err">Quản trị viên chưa cấu hình thông tin ngân hàng VietQR. Vui lòng chụp mã đơn <strong>${esc(d.orderCode)}</strong> gửi bác sĩ để xác nhận thanh toán.</div>`;
+      }
+      html += `<div style="font-size:0.83rem;color:#475569;">Trang này tự kiểm tra mỗi 4 giây — vừa nhận tiền là tự đẩy thẳng về máy tính bàn để dịch ngay.</div></div>`;
+    } else if (d.status === 'paid_queued' || d.status === 'downloading' || d.status === 'translating') {
+      html += `<div class="ds-progress-bar"><div class="ds-progress-fill" style="width:${Math.max(4, Number(d.progressPct || 0))}%;"></div></div>
+        <div style="font-size:0.86rem;color:#334155;"><strong>${Number(d.progressPct || 0)}%</strong> — ${esc(d.progressStage || 'Đang xử lý...')}</div>`;
+      if (!d.workerOnline && d.status === 'paid_queued') {
+        html += `<div style="font-size:0.82rem;color:#92400e;margin-top:6px;">Máy tính bàn hiện đang tạm nghỉ; đơn của bạn đã lưu an toàn và sẽ tự chạy ngay khi máy bật lên.</div>`;
+      }
+    } else if (d.status === 'completed' && d.downloadUrl) {
+      html += `<div class="ds-ok"><strong>🎉 Sách đã dịch xong!</strong> File PDF đã sẵn sàng tải về máy của bạn.</div>
+        <a class="ds-btn" style="margin-top:10px;background:#047857;" href="${esc(d.downloadUrl)}">⬇ Tải ngay: ${esc(d.resultFilename || 'Sach VN.pdf')}</a>`;
+      if (!autoDownloaded.has(d.orderCode)) {
+        autoDownloaded.add(d.orderCode);
+        setTimeout(() => {
+          const a = document.createElement('a');
+          a.href = d.downloadUrl;
+          a.download = d.resultFilename || '';
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+        }, 400);
+      }
+    } else if (d.status === 'failed') {
+      html += `<div class="ds-err">${esc(d.errorMessage || 'Gặp lỗi khi dịch trên máy tính bàn.')} — Bác sĩ đã ghi nhận mã đơn <strong>${esc(d.orderCode)}</strong> để xử lý lại.</div>`;
+    }
+
+    html += `</div>`;
+    orderBody.innerHTML = html;
+  }
+
+  async function pollOnce() {
+    if (!activeOrder) return;
+    try {
+      const r = await fetch(`/api/dich-sach/orders/${encodeURIComponent(activeOrder.code)}?token=${encodeURIComponent(activeOrder.token)}`, { cache: 'no-store' });
+      const data = await r.json();
+      if (!r.ok) {
+        orderPanel.hidden = false;
+        orderBody.innerHTML = `<div class="ds-err">${esc(data.error || 'Không tra cứu được đơn hàng.')}</div>`;
+        clearInterval(pollTimer);
+        pollTimer = null;
+        return;
+      }
+      renderOrder(data);
+      if (data.status === 'completed' || data.status === 'cancelled') {
+        clearInterval(pollTimer);
+        pollTimer = null;
+      }
+    } catch { /* retry next tick */ }
+  }
+
+  function startTracking(code, token) {
+    if (!code) return;
+    activeOrder = { code: code.toUpperCase(), token: token || '' };
+    if (pollTimer) clearInterval(pollTimer);
+    pollOnce();
+    pollTimer = setInterval(pollOnce, 4000);
+  }
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    errBox.hidden = true;
+    const f = fileInput.files && fileInput.files[0];
+    if (!f) {
+      errBox.textContent = 'Vui lòng chọn file sách PDF.';
+      errBox.hidden = false;
+      return;
+    }
+    submitBtn.disabled = true;
+    submitBtn.textContent = '⏳ Đang tải sách lên & đếm trang...';
+    try {
+      const fd = new FormData(form);
+      const r = await fetch('/api/dich-sach/orders', { method: 'POST', body: fd });
+      const data = await r.json();
+      if (!r.ok) {
+        errBox.textContent = data.error || 'Không tạo được đơn dịch sách.';
+        errBox.hidden = false;
+      } else {
+        saveRecent({
+          orderCode: data.orderCode,
+          accessToken: data.accessToken,
+          originalFilename: data.originalFilename
+        });
+        document.getElementById('dsLookupCode').value = data.orderCode;
+        document.getElementById('dsLookupToken').value = data.accessToken;
+        if (history.replaceState) history.replaceState(null, '', data.trackUrl);
+        startTracking(data.orderCode, data.accessToken);
+      }
+    } catch {
+      errBox.textContent = 'Lỗi kết nối khi tải sách lên. Vui lòng thử lại.';
+      errBox.hidden = false;
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Tải sách lên & Tính phí tự động →';
+    }
+  });
+
+  lookupForm.addEventListener('submit', e => {
+    e.preventDefault();
+    const c = document.getElementById('dsLookupCode').value.trim().toUpperCase();
+    const t = document.getElementById('dsLookupToken').value.trim();
+    if (c) startTracking(c, t);
+  });
+
+  renderRecent();
+  const initCode = '<%= prefillCode %>';
+  const initToken = '<%= prefillToken %>';
+  if (initCode) {
+    startTracking(initCode, initToken);
+  }
+})();
+</script>
+
+<%- include('../partials/footer') %>

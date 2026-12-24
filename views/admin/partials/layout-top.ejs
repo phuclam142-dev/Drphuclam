@@ -32,6 +32,12 @@
           <% } %>
         </a></li>
         <li><a href="/admin/documents" class="<%= currentPath.startsWith('/admin/documents') ? 'active' : '' %>">📚 Tài liệu</a></li>
+        <li><a href="/admin/orders" class="<%= currentPath.startsWith('/admin/orders') ? 'active' : '' %>">
+          💰 Đơn hàng &amp; Thu phí
+          <% if (typeof pendingOrdersCount !== 'undefined' && pendingOrdersCount > 0) { %>
+            <span class="nav-badge"><%= pendingOrdersCount %></span>
+          <% } %>
+        </a></li>
         <li><a href="/admin/categories" class="<%= currentPath.startsWith('/admin/categories') ? 'active' : '' %>">📂 Danh mục</a></li>
         <li class="nav-divider"></li>
         <li><a href="/admin/settings" class="<%= currentPath.startsWith('/admin/settings') ? 'active' : '' %>">⚙️ Cài đặt</a></li>

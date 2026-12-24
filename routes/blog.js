@@ -8,6 +8,8 @@ const { extractDriveInfo } = require('../services/googleDrive');
 const { renderArticleMarkdown } = require('../services/markdownRenderer');
 const { loadApps } = require('../services/appThuVi');
 const { loadGuidelines, findGuidelineBySlug } = require('../services/guidelines');
+const { getAppBySlug, getEffectivePriceVnd } = require('../services/appCatalog');
+const { formatVnd } = require('../services/paymentService');
 const siteCache = require('../services/siteCache');
 const router = express.Router();
 
@@ -1111,17 +1113,32 @@ router.get('/acls-trainer', (req, res) => {
   res.redirect(301, '/tu-hoc-noi-khoa/acls');
 });
 
+function attachPricingMeta(list, settings) {
+  return (list || []).map(item => {
+    const app = getAppBySlug(item.slug);
+    const priceVnd = getEffectivePriceVnd(app, settings);
+    return {
+      ...item,
+      priceVnd,
+      priceFormatted: formatVnd(priceVnd),
+      isTextbook: Boolean(app && app.tier === 'textbook'),
+      freeChapters: (app && app.freeChapters) || 3
+    };
+  });
+}
+
 // Public Internal Medicine self-study hub & viewer pages
 router.get('/tu-hoc-noi-khoa', (req, res) => {
   res.render('blog/tu-hoc-noi-khoa', {
     title: 'Trung tâm Tự học Nội khoa',
     metaDescription: 'Không gian tự học Nội khoa tương tác dành cho bác sĩ và nhân viên y tế: Thực hành Hồi sinh tim phổi nâng cao (ACLS 2025–2026), giả lập lâm sàng Cấp cứu 115 và các chuyên đề Nội khoa chuyên sâu.',
-    modules: INTERNAL_MED_MODULES
+    modules: attachPricingMeta(INTERNAL_MED_MODULES, res.locals.settings)
   });
 });
 
 router.get('/tu-hoc-noi-khoa/:slug', (req, res) => {
-  const mod = INTERNAL_MED_MODULES.find(m => m.slug === req.params.slug);
+  const mods = attachPricingMeta(INTERNAL_MED_MODULES, res.locals.settings);
+  const mod = mods.find(m => m.slug === req.params.slug);
   if (!mod) {
     return res.status(404).render('error', { title: 'Không tìm thấy', message: 'Chuyên đề tự học Nội khoa không tồn tại.' });
   }
@@ -1129,7 +1146,7 @@ router.get('/tu-hoc-noi-khoa/:slug', (req, res) => {
     title: mod.title,
     metaDescription: mod.description,
     mod,
-    modules: INTERNAL_MED_MODULES
+    modules: mods
   });
 });
 
@@ -1138,12 +1155,13 @@ router.get('/tu-hoc-tham-my-noi-khoa', (req, res) => {
   res.render('blog/tu-hoc-tham-my-noi-khoa', {
     title: 'Trung tâm Tự học Thẩm mỹ nội khoa',
     metaDescription: 'Không gian tự học Thẩm mỹ nội khoa tương tác dành cho bác sĩ: giải phẫu vùng mặt, botulinum toxin, chất làm đầy HA, biostimulators, mesotherapy, peel hóa học và thiết bị năng lượng.',
-    modules: AESTHETIC_STUDY_MODULES
+    modules: attachPricingMeta(AESTHETIC_STUDY_MODULES, res.locals.settings)
   });
 });
 
 router.get('/tu-hoc-tham-my-noi-khoa/:slug', (req, res) => {
-  const mod = AESTHETIC_STUDY_MODULES.find(m => m.slug === req.params.slug);
+  const mods = attachPricingMeta(AESTHETIC_STUDY_MODULES, res.locals.settings);
+  const mod = mods.find(m => m.slug === req.params.slug);
   if (!mod) {
     return res.status(404).render('error', { title: 'Không tìm thấy', message: 'Chuyên đề tự học Thẩm mỹ nội khoa không tồn tại.' });
   }
@@ -1151,7 +1169,7 @@ router.get('/tu-hoc-tham-my-noi-khoa/:slug', (req, res) => {
     title: mod.title,
     metaDescription: mod.description,
     mod,
-    modules: AESTHETIC_STUDY_MODULES
+    modules: mods
   });
 });
 
@@ -1160,12 +1178,13 @@ router.get('/tu-hoc', (req, res) => {
   res.render('blog/tu-hoc', {
     title: 'Trung tâm Tự học Da liễu',
     metaDescription: 'Bộ 7 ứng dụng tự học Bệnh học Da liễu tương tác (Bolognia, Rook, Fitzpatrick, Baran, Dawber, Hall, Dermatology Diaries): Điểm cốt yếu lặp lại ngắt quãng, MCQ, câu hỏi nhìn hình, Spot Test OSCE, Slide và Flashcards.',
-    books: DERM_STUDY_BOOKS
+    books: attachPricingMeta(DERM_STUDY_BOOKS, res.locals.settings)
   });
 });
 
 router.get('/tu-hoc/:slug', (req, res) => {
-  const book = DERM_STUDY_BOOKS.find(b => b.slug === req.params.slug);
+  const books = attachPricingMeta(DERM_STUDY_BOOKS, res.locals.settings);
+  const book = books.find(b => b.slug === req.params.slug);
   if (!book) {
     return res.status(404).render('error', { title: 'Không tìm thấy', message: 'Ứng dụng tự học không tồn tại.' });
   }
@@ -1173,7 +1192,7 @@ router.get('/tu-hoc/:slug', (req, res) => {
     title: book.title,
     metaDescription: book.description,
     book,
-    books: DERM_STUDY_BOOKS
+    books
   });
 });
 
