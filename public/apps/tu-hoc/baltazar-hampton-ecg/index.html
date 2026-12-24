@@ -530,6 +530,7 @@
   </div>
 </div>
 
+<script src="/js/neuro-learning.js"></script>
 <script>
 (function() {
   const STORAGE_KEY = 'baltazar_ecg_state_v2';
@@ -539,6 +540,67 @@
   let lbZoom = 100;
   let isComposing = false;
   let mobileSidebarOpen = false;
+  let ecgNeuro = null;
+  let nlConf = 'medium';
+  let nlLastHyper = {};
+  let smartHamptonOrder = null;
+  let smartQuizOrder = null;
+
+  function initEcgNeuro() {
+    if (!window.NeuroLearn) return;
+    ecgNeuro = window.NeuroLearn.create({
+      appId: 'baltazar-hampton-ecg',
+      appTitle: 'Baltazar & Hampton ECG',
+      focusHideSelectors: ['header.topbar', '.sidebar'],
+      onStartSmartSession: startSmartHampton,
+      onSelectDueItem: function(itemId) {
+        const s = String(itemId || '');
+        if (s.startsWith('h_')) {
+          state.tab = 'hampton';
+          state.hamptonId = parseInt(s.slice(2), 10) || 1;
+          saveState(); syncHash(); updateTabButtons(); render();
+        } else if (s.startsWith('q_') && DATA && DATA.quizBank) {
+          const qid = s.slice(2);
+          const idx = DATA.quizBank.findIndex(function(x) { return String(x.id) === qid; });
+          if (idx >= 0) {
+            state.tab = 'quiz'; state.quizIndex = idx;
+            saveState(); syncHash(); updateTabButtons(); render();
+          }
+        }
+      }
+    });
+  }
+
+  function startSmartHampton() {
+    if (!window.NeuroLearn || !DATA) return;
+    const ordered = window.NeuroLearn.prioritizeItems('baltazar-hampton-ecg', DATA.hampton150, {
+      getId: function(c) { return 'h_' + c.id; },
+      getGroup: function(c) { return c.category; },
+      interleave: true
+    });
+    smartHamptonOrder = ordered.map(function(c) { return c.id; });
+    if (ordered.length) {
+      state.tab = 'hampton';
+      state.hamptonId = ordered[0].id;
+      saveState(); syncHash(); updateTabButtons(); render();
+    }
+    if (ecgNeuro) ecgNeuro.startTimer();
+  }
+
+  function startSmartQuiz() {
+    if (!window.NeuroLearn || !DATA) return;
+    const ordered = window.NeuroLearn.prioritizeItems('baltazar-hampton-ecg', DATA.quizBank, {
+      getId: function(q) { return 'q_' + q.id; },
+      getGroup: function(q) { return q.category; },
+      interleave: true
+    });
+    smartQuizOrder = ordered.map(function(q) { return String(q.id); });
+    if (ordered.length) {
+      const idx = DATA.quizBank.findIndex(function(x) { return String(x.id) === String(ordered[0].id); });
+      if (idx >= 0) { state.quizIndex = idx; saveState(); syncHash(); renderQuiz(); }
+    }
+    if (ecgNeuro) ecgNeuro.startTimer();
+  }
 
   const state = {
     tab: 'curriculum',
@@ -1013,6 +1075,14 @@
 
       if (state.hamptonMode === 'quiz') {
         main += '<div class="block"><div class="section-title">Chọn chẩn đoán phù hợp nhất</div>';
+        if (!ans && ecgNeuro) {
+          main += '<div id="nlHConfSlot">' + ecgNeuro.renderConfidenceHtml(nlConf) + '</div>';
+          if (ecgNeuro.getRetryCount() > 0) {
+            const rp = ecgNeuro.peekRetries()[0];
+            main += '<div class="nl-retry-banner"><span>🔁 Có <b>' + ecgNeuro.getRetryCount() + '</b> ca sai đang chờ hỏi lại.</span>' +
+              (rp && rp.hid ? '<button type="button" class="nl-btn pri" data-hretry="1">Ôn lại ngay: Ca #' + rp.hid + '</button>' : '') + '</div>';
+          }
+        }
         current.options.forEach(function(opt, oi) {
           let cls = 'option-btn';
           if (ans) {
@@ -1023,12 +1093,15 @@
         });
         main += '</div>';
       } else {
-        main += '<div class="block"><button class="btn btn-primary" id="hRevealBtn">' +
+        main += '<div class="block">' +
+          (!showExplain && ecgNeuro ? '<div id="nlHConfSlot">' + ecgNeuro.renderConfidenceHtml(nlConf) + '</div>' : '') +
+          '<button class="btn btn-primary" id="hRevealBtn">' +
           (showExplain ? 'Ẩn đáp án &amp; diễn giải' : 'Hiện đáp án &amp; diễn giải chi tiết') + '</button></div>';
       }
 
       if (showExplain) {
-        main += '<div class="explain-box">' +
+        main += (ans && !ans.correct && nlLastHyper['h_' + current.id] && ecgNeuro ? ecgNeuro.showHypercorrectionHtml() : '') +
+          '<div class="explain-box">' +
           '<div style="font-weight:700;font-size:15px;margin-bottom:4px;color:var(--ok)">Kết luận: ' + esc(current.summaryVi) + '</div>' +
           '<div style="font-size:12px;color:var(--text-subtle);margin-bottom:10px"><em>' + esc(current.summaryEn) + '</em></div>' +
           '<h3>1. Phân tích sóng ECG (The ECG shows)</h3><ul class="clean">' +
@@ -1036,7 +1109,9 @@
           '</ul>' +
           '<h3>2. Diễn giải lâm sàng (Clinical interpretation)</h3><p>' + esc(current.clinicalInterpretationVi) + '</p>' +
           '<h3>3. Hướng xử trí (What to do)</h3><p style="margin-bottom:0">' + esc(current.whatToDoVi) + '</p>' +
-          '</div>';
+          '</div>' +
+          (ecgNeuro ? '<div id="nlHSrsSlot">' + ecgNeuro.renderSrsRatingHtml('h_' + current.id, 'Đánh giá mức nhớ ca ECG #' + current.id + ' (SM-2):') + '</div>' +
+            '<div style="margin-top:8px"><button type="button" class="btn" id="nlENsdrBtn">🌙 Chốt phiên &amp; NSDR 10p</button></div>' : '');
       }
     }
     main += '</article>';
@@ -1073,6 +1148,7 @@
       '</select>' +
       '<button class="btn' + (state.hamptonMode === 'quiz' ? ' btn-primary' : '') + '" data-hmode="quiz">Trắc nghiệm</button>' +
       '<button class="btn' + (state.hamptonMode === 'self' ? ' btn-primary' : '') + '" data-hmode="self">Tự đọc &amp; Đối chiếu</button>' +
+      '<button type="button" class="btn btn-ok" id="nlSmartHamptonBtn">⚡ Phiên thông minh (Trộn nhóm)</button>' +
       '</div><div class="meta-line" id="hFilterStats" style="margin:0"></div></div>';
 
     root.innerHTML = filterHtml + '<div id="hamptonResults"></div>';
@@ -1084,6 +1160,13 @@
     const container = document.getElementById('hamptonResults');
     if (!container) return;
     container.innerHTML = buildHamptonBodyHtml();
+    if (ecgNeuro) {
+      const confSlot = document.getElementById('nlHConfSlot');
+      if (confSlot) ecgNeuro.bindConfidenceBar(confSlot, function(v) { nlConf = v; });
+      const srsSlot = document.getElementById('nlHSrsSlot');
+      const cur = DATA.hampton150.find(function(x) { return x.id === state.hamptonId; });
+      if (srsSlot && cur) ecgNeuro.bindSrsRatingBar(srsSlot, 'h_' + cur.id, { title: 'Hampton ECG #' + cur.id, group: cur.category });
+    }
   }
 
   function bindHamptonFilters() {
@@ -1130,6 +1213,7 @@
     let main = '<article class="card">' +
       '<div class="toolbar-row"><div class="meta-line" style="margin:0"><span class="mono" style="font-weight:700;color:var(--accent-text)">Ca #' + (state.quizIndex + 1) + ' / ' + DATA.quizBank.length + '</span><span>·</span><span>' + esc(q.category) + '</span><span>·</span><span>Chương ' + q.chapterNumber + '</span></div>' +
       '<div style="display:flex;gap:6px;flex-wrap:wrap">' +
+        '<button type="button" class="btn btn-ok" id="nlSmartQuizBtn">⚡ Trộn ca đến hạn</button>' +
         (chosen ? '<button class="btn" id="qResetCaseBtn">Làm lại ca này</button>' : '') +
         '<button class="btn" data-qidx="' + ((state.quizIndex - 1 + DATA.quizBank.length) % DATA.quizBank.length) + '">← Trước</button>' +
         '<button class="btn btn-primary" data-qidx="' + ((state.quizIndex + 1) % DATA.quizBank.length) + '">Tiếp →</button>' +
@@ -1142,6 +1226,9 @@
         '<div class="caption">' + esc(q.bookFigureRef || '') + ' (nhấn để phóng to)</div></div>';
     }
     main += '<div class="block">';
+    if (chosen === undefined && ecgNeuro) {
+      main += '<div id="nlQConfSlot">' + ecgNeuro.renderConfidenceHtml(nlConf) + '</div>';
+    }
     q.options.forEach(function(opt, oi) {
       let cls = 'option-btn';
       if (chosen !== undefined) {
@@ -1151,11 +1238,20 @@
       main += '<button class="' + cls + '" data-qopt="' + oi + '"><span class="mono">' + String.fromCharCode(65 + oi) + '.</span><span>' + esc(opt) + '</span></button>';
     });
     if (chosen !== undefined) {
-      main += '<div class="explain-box"><strong>Đáp án đúng: ' + String.fromCharCode(65 + q.correctIndex) + '.</strong> ' + esc(q.explanation) +
-        '<br><br><strong style="color:var(--accent-text)">Ngọc lâm sàng Baltazar:</strong> ' + esc(q.baltazarPearl) + '</div>';
+      main += (!chosen.correct && nlLastHyper['q_' + q.id] && ecgNeuro ? ecgNeuro.showHypercorrectionHtml() : '') +
+        '<div class="explain-box"><strong>Đáp án đúng: ' + String.fromCharCode(65 + q.correctIndex) + '.</strong> ' + esc(q.explanation) +
+        '<br><br><strong style="color:var(--accent-text)">Ngọc lâm sàng Baltazar:</strong> ' + esc(q.baltazarPearl) + '</div>' +
+        (ecgNeuro ? '<div id="nlQSrsSlot">' + ecgNeuro.renderSrsRatingHtml('q_' + q.id, 'Đánh giá mức nhớ ca Baltazar #' + (state.quizIndex + 1) + ' (SM-2):') + '</div>' +
+          '<div style="margin-top:8px"><button type="button" class="btn" id="nlENsdrBtn">🌙 Chốt phiên &amp; NSDR 10p</button></div>' : '');
     }
     main += '</div></article>';
     root.innerHTML = toggleBtn + '<div class="layout">' + sidebar + main + '</div>';
+    if (ecgNeuro) {
+      const qc = document.getElementById('nlQConfSlot');
+      if (qc) ecgNeuro.bindConfidenceBar(qc, function(v) { nlConf = v; });
+      const qs = document.getElementById('nlQSrsSlot');
+      if (qs) ecgNeuro.bindSrsRatingBar(qs, 'q_' + q.id, { title: 'Baltazar #' + (state.quizIndex + 1), group: q.category });
+    }
   }
 
   function renderAxisSvg(deg, valid) {
@@ -1385,8 +1481,19 @@
     }
     const chexBtn = e.target.closest('[data-chex]');
     if (chexBtn) {
-      state.chExAnswers[chexBtn.getAttribute('data-chex')] = Number(chexBtn.getAttribute('data-opt'));
+      const exKey = chexBtn.getAttribute('data-chex');
+      const optIdx = Number(chexBtn.getAttribute('data-opt'));
+      state.chExAnswers[exKey] = optIdx;
       saveState();
+      if (ecgNeuro && DATA) {
+        const ch = DATA.chapters.find(function(x) { return x.chapterNumber === state.chapterNumber; });
+        const parts = exKey.split('-');
+        const exIdx = Number(parts[parts.length - 1]);
+        const ex = ch && ch.exercises && ch.exercises[exIdx];
+        if (ex && typeof ex.correctIndex === 'number') {
+          ecgNeuro.recordAnswer({ id: 'ch_' + exKey, title: 'Ch.' + state.chapterNumber + ' Bài ' + (exIdx + 1), group: 'Chương ' + state.chapterNumber, correct: optIdx === ex.correctIndex, confidence: 'medium', autoSrs: true });
+        }
+      }
       renderCurriculum();
       return;
     }
@@ -1397,9 +1504,36 @@
       renderCurriculum();
       return;
     }
+    if (e.target.closest('#nlSmartHamptonBtn')) { startSmartHampton(); return; }
+    if (e.target.closest('#nlSmartQuizBtn')) { startSmartQuiz(); return; }
+    if (e.target.closest('#nlENsdrBtn')) { if (ecgNeuro) ecgNeuro.openEndSessionModal(); return; }
+    if (e.target.closest('[data-hretry]')) {
+      if (ecgNeuro) {
+        const rp = ecgNeuro.popDueRetry() || ecgNeuro.peekRetries()[0];
+        if (rp && rp.hid) {
+          delete state.hamptonAnswers[rp.hid];
+          state.hamptonId = rp.hid;
+          nlConf = 'medium';
+          saveState(); syncHash(); updateHamptonResults();
+        }
+      }
+      return;
+    }
     const hidBtn = e.target.closest('[data-hid]');
     if (hidBtn) {
-      state.hamptonId = Number(hidBtn.getAttribute('data-hid'));
+      if (ecgNeuro) {
+        const dueR = ecgNeuro.popDueRetry();
+        if (dueR && dueR.hid) {
+          delete state.hamptonAnswers[dueR.hid];
+          state.hamptonId = dueR.hid;
+        } else {
+          state.hamptonId = Number(hidBtn.getAttribute('data-hid'));
+        }
+        ecgNeuro.maybeMicroBreak();
+      } else {
+        state.hamptonId = Number(hidBtn.getAttribute('data-hid'));
+      }
+      nlConf = 'medium';
       mobileSidebarOpen = false;
       saveState();
       syncHash();
@@ -1421,7 +1555,21 @@
       const c = DATA.hampton150.find(function(x) { return x.id === state.hamptonId; });
       if (c) {
         const oi = Number(hoptBtn.getAttribute('data-hopt'));
-        state.hamptonAnswers[c.id] = { selectedIndex: oi, correct: oi === c.correctIndex };
+        const isOk = oi === c.correctIndex;
+        state.hamptonAnswers[c.id] = { selectedIndex: oi, correct: isOk };
+        if (ecgNeuro) {
+          const res = ecgNeuro.recordAnswer({
+            id: 'h_' + c.id,
+            title: 'Hampton ECG #' + c.id,
+            group: c.category,
+            correct: isOk,
+            confidence: nlConf || 'medium',
+            errorNote: c.summaryVi || '',
+            retryPayload: isOk ? null : { key: 'h_' + c.id, hid: c.id },
+            retryDelay: 2
+          });
+          if (res && res.hypercorrection) nlLastHyper['h_' + c.id] = true;
+        }
         saveState();
         updateHamptonResults();
       }
@@ -1442,6 +1590,8 @@
     const qidxBtn = e.target.closest('[data-qidx]');
     if (qidxBtn) {
       state.quizIndex = Number(qidxBtn.getAttribute('data-qidx'));
+      nlConf = 'medium';
+      if (ecgNeuro) ecgNeuro.maybeMicroBreak();
       mobileSidebarOpen = false;
       saveState();
       syncHash();
@@ -1453,7 +1603,19 @@
     if (qoptBtn) {
       const q = DATA.quizBank[state.quizIndex];
       const oi = Number(qoptBtn.getAttribute('data-qopt'));
-      state.quizAnswers[q.id] = { selectedIndex: oi, correct: oi === q.correctIndex };
+      const isOk = oi === q.correctIndex;
+      state.quizAnswers[q.id] = { selectedIndex: oi, correct: isOk };
+      if (ecgNeuro) {
+        const res = ecgNeuro.recordAnswer({
+          id: 'q_' + q.id,
+          title: 'Baltazar #' + (state.quizIndex + 1) + ' (' + q.category + ')',
+          group: q.category,
+          correct: isOk,
+          confidence: nlConf || 'medium',
+          errorNote: q.baltazarPearl || ''
+        });
+        if (res && res.hypercorrection) nlLastHyper['q_' + q.id] = true;
+      }
       saveState();
       renderQuiz();
       return;
@@ -1497,6 +1659,7 @@
   });
 
   async function init() {
+    initEcgNeuro();
     loadState();
     applyHash();
     applyTheme();

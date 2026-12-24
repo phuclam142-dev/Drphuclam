@@ -81,6 +81,7 @@
 <main id="app"><p class="muted">Đang tải…</p></main>
 <div id="lb"><img alt="Hình ảnh lâm sàng phóng to"><p></p></div>
 
+<script src="/js/neuro-learning.js"></script>
 <script>
 (() => {
   'use strict';
@@ -97,6 +98,32 @@
   const homeBtn = document.getElementById('homeBtn');
   let INDEX = null; let CASES = [];
   let S = null; // phiên chơi hiện tại
+  let neuro = null;
+  let retryState = null; // { idx, picked, done }
+
+  function initNeuro() {
+    if (!window.NeuroLearn) return;
+    neuro = window.NeuroLearn.create({
+      appId: 'gia-lap-lam-sang',
+      appTitle: 'Giả lập lâm sàng Da liễu',
+      focusHideSelectors: ['header'],
+      onStartSmartSession: startSmart,
+      onSelectDueItem: id => { if (CASES.some(x => x.id === id)) start(id); }
+    });
+  }
+
+  function startSmart() {
+    if (!window.NeuroLearn || !CASES.length) return;
+    const ordered = window.NeuroLearn.prioritizeItems('gia-lap-lam-sang', CASES, {
+      getId: c => c.id,
+      getGroup: c => c.chuyen_de,
+      interleave: true
+    });
+    if (ordered.length) {
+      if (neuro) neuro.startTimer();
+      start(ordered[0].id);
+    }
+  }
 
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
   const load = () => { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch (e) { return {}; } };
@@ -130,11 +157,16 @@
 
   // ---------- Danh sách ----------
   function renderList() {
-    S = null; homeBtn.style.display = 'none';
+    S = null; retryState = null; homeBtn.style.display = 'none';
     const prog = load();
     const groups = INDEX.chuyen_de || [];
+    const m = window.NeuroLearn ? window.NeuroLearn.getMetrics('gia-lap-lam-sang', CASES.map(c => c.id)) : null;
     app.innerHTML = `
       <div class="warn">Nội dung phục vụ tự học cho nhân viên y tế. Ca chưa có nhãn <b>Đã thẩm định</b> chưa được bác sĩ chuyên khoa duyệt; không dùng thay hướng dẫn điều trị.</div>
+      ${m ? `<div class="card" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-left:4px solid #0d7377;">
+        <div style="font-size:.88rem;">🧠 <b>Neuro-Learning:</b> <b>${m.dueCount}</b> ca đến hạn · <b>${m.leeches.length}</b> điểm mù (Leech) · Nhớ bền: <b>${m.retentionPct === null ? '—' : m.retentionPct + '%'}</b></div>
+        <button class="btn" id="smartBtn">⚡ Phiên học thông minh (Trộn chuyên đề)</button>
+      </div>` : ''}
       <div class="filters">
         <select id="fg"><option value="">Tất cả chuyên đề</option>${groups.map(g => `<option value="${esc(g.id)}">${esc(g.id)}: ${esc(g.ten)}</option>`).join('')}</select>
         <select id="fs"><option value="">Mọi trạng thái thẩm định</option>${Object.entries(TD).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select>
@@ -143,15 +175,21 @@
       <p class="muted" id="cnt"></p>
       <div class="grid" id="grid"></div>
       <p class="muted" style="margin-top:18px">Nguồn tư liệu chính: ${esc(INDEX.nguon_chinh || '')}.</p>`;
+    const sb = document.getElementById('smartBtn');
+    if (sb) sb.onclick = startSmart;
     const draw = () => {
       const g = fg.value, st = fs.value, q = fq.value.trim().toLowerCase();
-      const list = CASES.filter(c => (!g || c.chuyen_de === g) && (!st || c.tham_dinh.trang_thai === st) &&
+      let list = CASES.filter(c => (!g || c.chuyen_de === g) && (!st || c.tham_dinh.trang_thai === st) &&
         (!q || (c.tieu_de + ' ' + (c.tu_khoa || []).join(' ')).toLowerCase().includes(q)));
+      if (window.NeuroLearn && !q && !g && !st) {
+        list = window.NeuroLearn.prioritizeItems('gia-lap-lam-sang', list, { getId: c => c.id, getGroup: c => c.chuyen_de, interleave: true });
+      }
       cnt.textContent = `${list.length} / ${CASES.length} ca`;
       grid.innerHTML = list.map(c => {
         const p = prog[c.id];
+        const srsBadge = neuro ? neuro.badgeHtml(c.id) : '';
         return `<div class="card case-item" data-id="${esc(c.id)}">
-          <span class="badge st-${esc(c.tham_dinh.trang_thai)}">${esc(TD[c.tham_dinh.trang_thai] || c.tham_dinh.trang_thai)}</span>
+          <span class="badge st-${esc(c.tham_dinh.trang_thai)}">${esc(TD[c.tham_dinh.trang_thai] || c.tham_dinh.trang_thai)}</span>${srsBadge}
           <span class="muted"> · ${esc(c.chuyen_de)} · Độ khó ${'●'.repeat(c.do_kho)}${'○'.repeat(3 - c.do_kho)}</span>
           <h3>${esc(c.tieu_de)}</h3>
           <div class="muted">${esc(c.benh_nhan.gioi === 'nam' ? 'Nam' : 'Nữ')}, ${esc(c.benh_nhan.tuoi)} · ${esc(c.benh_nhan.ly_do_kham)}</div>
@@ -170,8 +208,10 @@
   function start(id) {
     const c = CASES.find(x => x.id === id);
     const init = c.trang_thai_ban_dau;
+    retryState = null;
     S = { c, step: c.buoc_dau, state: { tinh_trang: init.tinh_trang, ghi_chu: init.ghi_chu || '', chi_so: Object.assign({}, init.chi_so) },
-      score: 0, max: maxScore(c), path: [], results: [], visited: new Set([c.buoc_dau]), chosen: null, order: null, changed: false };
+      score: 0, max: maxScore(c), path: [], results: [], visited: new Set([c.buoc_dau]), chosen: null, order: null, changed: false,
+      conf: 'medium', lastHyper: false, wrongSteps: [] };
     homeBtn.style.display = '';
     renderCase();
     window.scrollTo(0, 0);
@@ -229,6 +269,7 @@
     const srcs = (st.nguon_ref || []).map(r => c.nguon.find(s => s.id === r)).filter(Boolean);
     return `<div class="card" id="stepCard">
       <div class="step-tag">Bước ${S.path.length + (done ? 0 : 1)} · ${esc(LOAI[st.loai] || st.loai)}</div>
+      <div class="nl-schema-inline"><b>Gắn khung (${esc(groupName(c.chuyen_de))}):</b> Tự biện luận sang thương → xét nghiệm khẳng định → xử trí đúng mức độ nặng.</div>
       <p>${esc(st.tinh_huong)}</p>
       <p><b>${esc(st.cau_hoi)}</b></p>
       <div id="opts">${opts.map((o, i) => {
@@ -237,11 +278,12 @@
         else if (done && o.muc === 'toi-uu') cls = 'm-toi-uu';
         return `<button class="opt ${cls}" data-id="${esc(o.id)}" ${done ? 'disabled' : ''}><span class="k">${'ABCDE'[i]}.</span>${esc(o.noi_dung)}${done && (o.id === S.chosen || o.muc === 'toi-uu') ? ` <span class="lbl m-${esc(o.muc)}">· ${esc(MUC[o.muc])}</span>` : ''}</button>`;
       }).join('')}</div>
-      ${done ? `<div class="fb m-${esc(chosen.muc)}"><span class="lbl m-${esc(chosen.muc)}">${esc(MUC[chosen.muc])} (${chosen.diem > 0 ? '+' : ''}${chosen.diem} điểm)</span><div>${esc(chosen.phan_hoi)}</div></div>
+      ${done ? `${S.lastHyper && neuro ? neuro.showHypercorrectionHtml() : ''}
+        <div class="fb m-${esc(chosen.muc)}"><span class="lbl m-${esc(chosen.muc)}">${esc(MUC[chosen.muc])} (${chosen.diem > 0 ? '+' : ''}${chosen.diem} điểm)</span><div>${esc(chosen.phan_hoi)}</div></div>
         ${(chosen.ket_qua_cls || []).length ? `<div class="fb"><b>Kết quả xét nghiệm.</b>${kqTable(chosen.ket_qua_cls)}</div>` : ''}
         <div class="fb"><b>Giải thích.</b> ${esc(st.giai_thich)}${srcs.length ? `<div class="muted" style="margin-top:6px">Nguồn: ${srcs.map(srcText).join('; ')}</div>` : ''}</div>
         <div style="margin-top:12px"><button class="btn" id="nextBtn">Tiếp tục →</button></div>`
-      : `<button class="btn" id="okBtn" disabled>Xác nhận lựa chọn</button>`}
+      : `${neuro ? `<div id="nlConfSlot">${neuro.renderConfidenceHtml(S.conf)}</div>` : ''}<button class="btn" id="okBtn" disabled>Xác nhận lựa chọn</button>`}
     </div>`;
   }
 
@@ -272,6 +314,8 @@
   function bind() {
     app.querySelectorAll('.imgs img').forEach(img => img.onclick = () => openLb(img.src, img.dataset.cap));
     const ok = document.getElementById('okBtn');
+    const confSlot = document.getElementById('nlConfSlot');
+    if (confSlot && neuro) neuro.bindConfidenceBar(confSlot, v => { S.conf = v; });
     let pick = null;
     app.querySelectorAll('.opt:not(:disabled)').forEach(b => b.onclick = () => {
       app.querySelectorAll('.opt').forEach(x => x.classList.remove('sel'));
@@ -281,7 +325,21 @@
       if (!pick) return;
       const st = S.c.buoc.find(s => s.id === S.step);
       const o = st.lua_chon.find(x => x.id === pick);
+      const isOk = (o.muc === 'toi-uu' || o.muc === 'chap-nhan');
       S.chosen = pick; S.score += o.diem || 0;
+      S.lastHyper = false;
+      if (neuro) {
+        const res = neuro.recordAnswer({
+          id: `${S.c.id}_${st.id}`,
+          title: `${S.c.tieu_de} (${LOAI[st.loai] || st.loai})`,
+          group: S.c.chuyen_de,
+          correct: isOk,
+          confidence: S.conf || 'medium',
+          errorNote: o.phan_hoi || st.giai_thich.slice(0, 160)
+        });
+        if (res && res.hypercorrection) S.lastHyper = true;
+      }
+      if (!isOk && !S.wrongSteps.includes(st.id)) S.wrongSteps.push(st.id);
       S.path.push({ step: st.id, cau_hoi: st.cau_hoi, noi_dung: o.noi_dung, muc: o.muc, best: (st.lua_chon.find(x => x.muc === 'toi-uu') || {}).noi_dung });
       (o.ket_qua_cls || []).forEach(r => S.results.push(r));
       S.changed = applyEffect(o.tac_dong);
@@ -293,11 +351,43 @@
       const st = S.c.buoc.find(s => s.id === S.step);
       const o = st.lua_chon.find(x => x.id === S.chosen);
       const nextId = o.tiep;
-      S.chosen = null; S.order = null;
+      S.chosen = null; S.order = null; S.conf = 'medium'; S.lastHyper = false;
+      if (neuro) neuro.maybeMicroBreak();
       if (S.c.buoc.some(s => s.id === nextId)) { S.step = nextId; S.visited.add(nextId); }
       else finish(nextId);
       renderCase(); window.scrollTo(0, 0);
     };
+    const endSrs = document.getElementById('nlEndSrs');
+    if (endSrs && neuro) neuro.bindSrsRatingBar(endSrs, S.c.id, { title: S.c.tieu_de, group: S.c.chuyen_de }, () => {});
+    const nsdrBtn = document.getElementById('nlNsdrBtn');
+    if (nsdrBtn && neuro) nsdrBtn.onclick = () => neuro.openEndSessionModal();
+    const retryBtn = document.getElementById('retryWrongBtn');
+    if (retryBtn) retryBtn.onclick = () => { retryState = { idx: 0, picked: null, done: false }; renderCase(); };
+    if (retryState && S.step === null) {
+      const rOpts = app.querySelectorAll('.retry-opt');
+      const rOk = document.getElementById('retryOkBtn');
+      const rNext = document.getElementById('retryNextBtn');
+      rOpts.forEach(b => b.onclick = () => {
+        if (retryState.done) return;
+        rOpts.forEach(x => x.classList.remove('sel'));
+        b.classList.add('sel'); retryState.picked = b.dataset.id; if (rOk) rOk.disabled = false;
+      });
+      if (rOk) rOk.onclick = () => {
+        if (!retryState.picked) return;
+        retryState.done = true; renderCase();
+      };
+      if (rNext) rNext.onclick = () => {
+        const stId = S.wrongSteps[retryState.idx];
+        const st = S.c.buoc.find(s => s.id === stId);
+        const o = st.lua_chon.find(x => x.id === retryState.picked);
+        const passed = o && (o.muc === 'toi-uu' || o.muc === 'chap-nhan');
+        if (passed) S.wrongSteps.splice(retryState.idx, 1);
+        else retryState.idx = (retryState.idx + 1) % Math.max(1, S.wrongSteps.length);
+        if (!S.wrongSteps.length) retryState = null;
+        else retryState = { idx: retryState.idx % S.wrongSteps.length, picked: null, done: false };
+        renderCase();
+      };
+    }
     const again = document.getElementById('againBtn');
     if (again) again.onclick = () => start(S.c.id);
     const back = document.getElementById('backBtn');
@@ -317,6 +407,35 @@
     const prev = prog[c.id];
     prog[c.id] = { best: Math.max(S.score, prev ? prev.best : -99), max: S.max, last: S.score, at: new Date().toISOString().slice(0, 10) };
     save(prog);
+    if (neuro) {
+      window.NeuroLearn.recordAttempt('gia-lap-lam-sang', {
+        id: c.id,
+        title: c.tieu_de,
+        group: c.chuyen_de,
+        correct: S.wrongSteps.length === 0,
+        confidence: 'medium',
+        autoSrs: false
+      });
+    }
+  }
+
+  function retryBoxHtml() {
+    if (!retryState || !S.wrongSteps.length) return '';
+    const stId = S.wrongSteps[retryState.idx];
+    const st = S.c.buoc.find(s => s.id === stId);
+    if (!st) return '';
+    const pickedOpt = retryState.done ? st.lua_chon.find(x => x.id === retryState.picked) : null;
+    const passed = pickedOpt && (pickedOpt.muc === 'toi-uu' || pickedOpt.muc === 'chap-nhan');
+    return `<div class="card" style="border:2px solid #2563eb;background:#eff6ff;">
+      <div class="step-tag" style="color:#1d4ed8;">🔁 Tự kiểm tra lại bước sai (${S.wrongSteps.length} bước còn lại)</div>
+      <p><b>${esc(st.cau_hoi)}</b></p>
+      <div>${st.lua_chon.map((o, i) => {
+        let cls = 'opt retry-opt';
+        if (retryState.done && o.id === retryState.picked) cls += ' m-' + o.muc;
+        return `<button class="${cls}" data-id="${esc(o.id)}" ${retryState.done ? 'disabled' : ''}><span class="k">${'ABCDE'[i]}.</span>${esc(o.noi_dung)}</button>`;
+      }).join('')}</div>
+      ${retryState.done ? `<div class="fb m-${esc(pickedOpt.muc)}"><b>${passed ? '✓ Chính xác! Đã sửa mạch nhớ.' : '✕ Chưa đúng — sẽ hỏi lại bước này.'}</b><div>${esc(pickedOpt.phan_hoi)}</div></div><div style="margin-top:10px;"><button class="btn" id="retryNextBtn">${passed && S.wrongSteps.length === 1 ? 'Hoàn tất ôn lỗi ✓' : 'Bước tiếp →'}</button></div>` : `<button class="btn" id="retryOkBtn" disabled>Kiểm tra lại</button>`}
+    </div>`;
   }
 
   function endHtml() {
@@ -325,8 +444,15 @@
         <div class="step-tag">${esc(KT[e.loai] || e.loai)}</div>
         <p>${esc(e.mo_ta)}</p>
         <p>Điểm của bạn: <b>${S.score}</b> / ${S.max}. Chẩn đoán cuối: <b>${esc(c.chan_doan_cuoi)}</b>.</p>
-        <button class="btn" id="againBtn">Chơi lại ca này</button> <button class="btn ghost" id="backBtn">Chọn ca khác</button>
+        ${neuro ? `<div id="nlEndSrs">${neuro.renderSrsRatingHtml(c.id, 'Đánh giá mức nhớ ca này để lên lịch ôn ngắt quãng (SM-2):')}</div>` : ''}
+        <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;">
+          ${S.wrongSteps.length ? `<button class="btn" id="retryWrongBtn" style="background:#2563eb;">🔁 Tự kiểm tra lại ${S.wrongSteps.length} bước sai ngay</button>` : ''}
+          <button class="btn" id="againBtn">Chơi lại ca này</button>
+          <button class="btn ghost" id="backBtn">Chọn ca khác</button>
+          ${neuro ? `<button class="btn ghost" id="nlNsdrBtn">🌙 Chốt phiên &amp; NSDR 10p</button>` : ''}
+        </div>
       </div>
+      ${retryBoxHtml()}
       <div class="card"><h2>Xem lại quyết định</h2><ol>${S.path.map(p => `<li style="margin-bottom:8px"><div>${esc(p.cau_hoi)}</div>
         <div>Bạn chọn: <span class="lbl m-${esc(p.muc)}">${esc(MUC[p.muc])}</span> ${esc(p.noi_dung)}</div>
         ${p.muc !== 'toi-uu' ? `<div class="muted">Tối ưu: ${esc(p.best)}</div>` : ''}</li>`).join('')}</ol></div>
@@ -344,6 +470,7 @@
   homeBtn.onclick = renderList;
 
   async function init() {
+    initNeuro();
     try {
       INDEX = await (await fetch(BASE + 'index.json', { cache: 'no-cache' })).json();
       const entries = (INDEX.ca || []).filter(e => e.cong_khai);

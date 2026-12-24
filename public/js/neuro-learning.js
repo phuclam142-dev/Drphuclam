@@ -456,7 +456,8 @@
     'cap-cuu-115': 'Liên kết nhanh: ABCDE ổn định sinh hiệu trước → Loại trừ nguyên nhân đe dọa tính mạng ngay → Phác đồ chuẩn.',
     'sti-clinic-pro': 'Liên kết nhanh: Hội chứng lâm sàng (loét/tiết dịch/sùi/bìu) → Tác nhân đồng nhiễm → Xét nghiệm & phác đồ cặp bạn tình.',
     'dermaspec': 'Liên kết nhanh: Nguyên phát → Thứ phát → Bờ & màu sắc → Phân bố → Cận lâm sàng (KOH / Wood / Dermoscopy / Sinh thiết).',
-    'clinicspeak': 'Liên kết nhanh: Mở đầu đồng cảm → Bệnh sử ngắn gọn → Dị ứng/thuốc → Giải thích đời thường (Layman) → Dặn dấu hiệu đỏ.'
+    'clinicspeak': 'Liên kết nhanh: Mở đầu đồng cảm → Bệnh sử ngắn gọn → Dị ứng/thuốc → Giải thích đời thường (Layman) → Dặn dấu hiệu đỏ.',
+    'baltazar-hampton-ecg': 'Liên kết nhanh: Tần số → Nhịp → Trục → PR/QRS/QT → ST-T & Phì đại → Đối chiếu lâm sàng.'
   };
 
   function injectStyles() {

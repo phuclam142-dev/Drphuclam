@@ -24802,6 +24802,7 @@ CASES.push({
 });
 
 </script>
+<script src="/js/neuro-learning.js"></script>
 <script>
 (function(){
 'use strict';
@@ -25100,8 +25101,26 @@ function maxScore(c){
 }
 
 /* ================= trạng thái ================= */
-var S={view:'home',filter:'all',c:null,nodeId:null,score:0,clock:0,hist:[],crits:{},answered:null,opts:[],finished:false,max:0,prefs:{exam:false,teacher:false},tree:null};
+var S={view:'home',filter:'all',c:null,nodeId:null,score:0,clock:0,hist:[],crits:{},answered:null,opts:[],finished:false,max:0,prefs:{exam:false,teacher:false},tree:null,conf:'medium',lastHyper:false,wrongNodes:[],retry:null};
 var PK='cc115_prefs_v1',GK='cc115_progress_v1';
+var ccNeuro=null;
+function initCcNeuro(){
+  if(!window.NeuroLearn)return;
+  ccNeuro=window.NeuroLearn.create({
+    appId:'cap-cuu-115',
+    appTitle:'Cấp cứu 115 — 111 Ca lâm sàng',
+    focusHideSelectors:['header'],
+    suppressMicroBreak:function(){return !!S.exam},
+    onStartSmartSession:startSmartCase,
+    onSelectDueItem:function(id){if(CASES.some(function(x){return x.id===id}))startCase(id)}
+  });
+}
+function startSmartCase(){
+  if(!window.NeuroLearn||!CASES.length)return;
+  var pool=CASES.filter(function(c){return S.filter==='all'||c.group===S.filter});
+  var ordered=window.NeuroLearn.prioritizeItems('cap-cuu-115',pool,{getId:function(c){return c.id},getGroup:function(c){return c.group},interleave:true});
+  if(ordered.length){if(ccNeuro)ccNeuro.startTimer();startCase(ordered[0].id)}
+}
 (function(){var p=store('get',PK);if(p){S.prefs.exam=!!p.exam;S.prefs.teacher=!!p.teacher}})();
 function prog(){return store('get',GK)||{}}
 function savePref(){store('set',PK,S.prefs)}
@@ -25120,14 +25139,17 @@ function renderHome(){
   groups.forEach(function(gp){bar.appendChild(h('button',{class:'chip','aria-pressed':S.filter===gp,onclick:function(){S.filter=gp;renderHome()}},gp))});
   bar.appendChild(h('span',{class:'sp'}));
   bar.appendChild(h('span',{class:'kbd'},'Đã làm '+done+'/'+cs.length));
+  bar.appendChild(h('button',{class:'btn',onclick:startSmartCase},'⚡ Phiên thông minh'));
   bar.appendChild(h('button',{class:'btn red',onclick:function(){
     var pool=list.filter(function(c){return !P[c.id]});if(!pool.length)pool=list;if(pool.length)startCase(pool[Math.floor(Math.random()*pool.length)].id)}},'Ca ngẫu nhiên'));
   var grid=h('div',{class:'grid'});
   list.forEach(function(c){
     var p=P[c.id];
+    var bInfo=ccNeuro?ccNeuro.getBadge(c.id):null;
+    var srsSpan=bInfo?h('span',{class:'nl-srs-pill '+bInfo.cls},bInfo.label):null;
     var st=p?h('div',{class:'st'},h('span',null,'Cao nhất: ',h('b',null,Math.round(p.best)+'%')),h('span',null,(OUT[p.outcome]||{label:''}).label)):h('div',{class:'st'},h('span',null,'Chưa làm'),h('span',null,''));
     grid.appendChild(h('div',{class:'card',role:'button',tabindex:'0',onclick:function(){startCase(c.id)},onkeydown:function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();startCase(c.id)}}},
-      h('div',{class:'top'},h('span',null,'Ca '+(c.order||'')+(S.prefs.teacher?' · '+c.id:'')),h('span',{class:'tag'},c.group||'')),
+      h('div',{class:'top'},h('span',null,'Ca '+(c.order||'')+(S.prefs.teacher?' · '+c.id:''),srsSpan),h('span',{class:'tag'},c.group||'')),
       h('div',{class:'cv'},c.cover),
       S.prefs.teacher?h('div',{class:'kbd'},'Chẩn đoán: '+c.title):null,
       h('div',{class:'top'},h('span',{class:'dots',title:'Độ khó '+c.difficulty+'/3'},dots(c.difficulty||1)),h('span',null,c.patient?c.patient.sex+', '+c.patient.age+' tuổi':'')),st));
@@ -25141,6 +25163,7 @@ var body=null;
 function startCase(id){
   var c=CASES.filter(function(x){return x.id===id})[0];if(!c)return;
   S.c=c;S.view='case';S.score=0;S.clock=0;S.hist=[];S.crits={};S.answered=null;S.finished=false;S.max=maxScore(c);S.exam=S.prefs.exam;
+  S.conf='medium';S.lastHyper=false;S.wrongNodes=[];S.retry=null;
   var app=$('app');app.textContent='';closeOverlay();
   if(!M.root)buildMonitor();
   var now=performance.now()/1000;
@@ -25189,6 +25212,13 @@ function nodeContent(n){
 function renderNode(n){
   body.textContent='';
   var pan=h('div',{class:'panel'},nodeContent(n));
+  if(!S.exam&&ccNeuro){
+    S.conf='medium';
+    var sp=h('div',{class:'nl-schema-inline'});
+    sp.innerHTML='<b>Gắn khung ('+(S.c.group||'Cấp cứu')+'):</b> ABCDE ổn định sinh hiệu trước → loại trừ nguyên nhân nguy kịch ngay → chọn phác đồ chuẩn.';
+    pan.appendChild(sp);
+    pan.appendChild(ccNeuro.renderConfidenceBar(S.conf,function(v){S.conf=v}));
+  }
   var ob=h('div',{class:'opts',role:'group','aria-label':'Lựa chọn xử trí'});
   S.opts.forEach(function(o,i){ob.appendChild(h('button',{class:'opt',onclick:function(){choose(i)}},h('span',{class:'k'},i+1),h('span',null,o.text)))});
   pan.appendChild(ob);pan.appendChild(h('div',{class:'kbd',style:'margin-top:8px'},'Phím 1–'+S.opts.length+' để chọn · Enter để tiếp tục'));
@@ -25199,6 +25229,20 @@ function choose(i){
   S.answered=o;var q=Q[o.quality]?o.quality:'acceptable';
   S.score+=Q[q].pts;S.clock+=(+o.dt||0);
   var crs=o.crit?[].concat(o.crit):[];crs.forEach(function(k){S.crits[k]=1});
+  var isOk=(q==='best'||q==='acceptable');
+  S.lastHyper=false;
+  if(!isOk&&S.wrongNodes.indexOf(S.nodeId)<0)S.wrongNodes.push(S.nodeId);
+  if(ccNeuro&&!S.exam){
+    var nr=ccNeuro.recordAnswer({
+      id:S.c.id+'_'+S.nodeId,
+      title:(S.c.title||S.c.id)+' — '+(S.c.nodes[S.nodeId].title||S.nodeId),
+      group:S.c.group||'Cấp cứu',
+      correct:isOk,
+      confidence:S.conf||'medium',
+      errorNote:o.feedback||''
+    });
+    if(nr&&nr.hypercorrection)S.lastHyper=true;
+  }
   S.hist.push({from:S.nodeId,to:o.next,title:S.c.nodes[S.nodeId].title,text:o.text,q:q,fb:o.feedback,dt:o.dt||0});
   updChips();
   if(S.exam){gotoNode(o.next);window.scrollTo({top:0});return}
@@ -25207,9 +25251,10 @@ function choose(i){
   var pts=Q[q].pts;
   var fb=h('div',{class:'fb q-'+q},h('div',{class:'qt'},Q[q].label+' ('+(pts>0?'+':'')+pts+' điểm)'),h('div',null,o.feedback||''),
     h('div',{class:'ct'},h('button',{class:'btn pri',id:'btnNext',onclick:next},'Tiếp tục ↵'),h('span',{class:'kbd'},o.dt?'+'+o.dt+' phút':'')));
+  if(S.lastHyper&&ccNeuro){var hb=h('div');hb.innerHTML=ccNeuro.showHypercorrectionHtml();fb.insertBefore(hb,fb.childNodes[1]||null)}
   body.firstChild.appendChild(fb);fb.scrollIntoView({block:'nearest',behavior:'smooth'});
 }
-function next(){if(!S.answered)return;var o=S.answered;gotoNode(o.next);window.scrollTo({top:0,behavior:'smooth'})}
+function next(){if(!S.answered)return;var o=S.answered;if(ccNeuro&&!S.exam)ccNeuro.maybeMicroBreak();gotoNode(o.next);window.scrollTo({top:0,behavior:'smooth'})}
 
 function finishCase(n){
   var c=S.c,pct=S.max>0?clamp(S.score/S.max,0,1)*100:0,P=prog(),old=P[c.id];
@@ -25229,7 +25274,49 @@ function finishCase(n){
   body.appendChild(h('div',{class:'panel'},h('h3',null,'Lịch sử lựa chọn'),hl));
   function lst(t,a){if(a&&a.length)body.appendChild(h('div',{class:'panel'},h('h3',null,t),h('ul',{class:'tl'},a.map(function(x){return h('li',null,x)}))))}
   lst('Điểm học then chốt',c.teaching);lst('Sai lầm hay gặp',c.pitfalls);lst('Tài liệu tham khảo',c.references);
-  body.appendChild(h('div',{class:'acts'},h('button',{class:'btn pri',onclick:function(){startCase(c.id)}},'Làm lại'),h('button',{class:'btn',onclick:function(){openTree()}},'Xem sơ đồ cây'),h('button',{class:'btn',onclick:renderHome},'Danh sách ca')));
+  function openCcRetry(){
+    if(!S.wrongNodes.length)return;
+    var old=document.getElementById('nlCcRetryBox');if(old)old.remove();
+    var idx=0,box=h('div',{id:'nlCcRetryBox',class:'panel',style:'border:2px solid #2563eb;background:#eff6ff'});
+    function drawRetry(){
+      box.textContent='';
+      if(!S.wrongNodes.length){box.appendChild(h('div',{class:'nl-schema-inline'},'✓ Đã sửa xong toàn bộ bước xử trí sai trong ca này!'));return}
+      var nid=S.wrongNodes[idx%S.wrongNodes.length],nd=S.c.nodes[nid];
+      if(!nd||!nd.options){S.wrongNodes.splice(idx%S.wrongNodes.length,1);drawRetry();return}
+      box.appendChild(h('h3',{style:'color:#1d4ed8'},'🔁 Tự kiểm tra lại bước sai ('+S.wrongNodes.length+' bước còn lại)'));
+      box.appendChild(h('div',{style:'font-weight:700;margin-bottom:4px'},nd.title||''));
+      box.appendChild(h('p',{style:'margin:0 0 8px'},nd.text||''));
+      var optsWrap=h('div',{class:'opts'}),fbWrap=h('div');
+      nd.options.forEach(function(op){
+        optsWrap.appendChild(h('button',{class:'opt',onclick:function(){
+          var qq=Q[op.quality]?op.quality:'acceptable',ok=(qq==='best'||qq==='acceptable');
+          fbWrap.textContent='';
+          fbWrap.appendChild(h('div',{class:'fb q-'+qq},h('div',{class:'qt'},(ok?'✓ Đúng — đã củng cố mạch nhớ! ':'✕ Chưa tối ưu — sẽ hỏi lại. ')+Q[qq].label),h('div',null,op.feedback||''),
+            h('div',{class:'ct'},h('button',{class:'btn pri',onclick:function(){
+              if(ok)S.wrongNodes.splice(idx%S.wrongNodes.length,1);else idx=(idx+1)%S.wrongNodes.length;
+              drawRetry();
+            }},ok&&S.wrongNodes.length===1?'Hoàn tất ✓':'Bước tiếp →'))));
+        }},op.text));
+      });
+      box.appendChild(optsWrap);box.appendChild(fbWrap);
+    }
+    drawRetry();
+    var target=body.querySelector('.acts');
+    if(target)body.insertBefore(box,target);else body.appendChild(box);
+    box.scrollIntoView({block:'nearest',behavior:'smooth'});
+  }
+  if(ccNeuro){
+    window.NeuroLearn.recordAttempt('cap-cuu-115',{id:c.id,title:c.title||c.id,group:c.group||'Cấp cứu',correct:S.wrongNodes.length===0,confidence:'medium',autoSrs:false});
+    var srsPanel=h('div',{class:'panel'},ccNeuro.renderSrsRatingBar(c.id,{title:c.title||c.id,group:c.group||'Cấp cứu',label:'Đánh giá mức nhớ ca cấp cứu này (SM-2):'}));
+    body.appendChild(srsPanel);
+  }
+  var acts=h('div',{class:'acts'},
+    S.wrongNodes.length?h('button',{class:'btn',style:'background:#2563eb;color:#fff;border-color:#2563eb',onclick:openCcRetry},'🔁 Ôn lại '+S.wrongNodes.length+' bước sai (Active Recall)'):null,
+    h('button',{class:'btn pri',onclick:function(){startCase(c.id)}},'Làm lại'),
+    h('button',{class:'btn',onclick:function(){openTree()}},'Xem sơ đồ cây'),
+    ccNeuro?h('button',{class:'btn',onclick:function(){ccNeuro.openEndSessionModal()}},'🌙 Chốt phiên & NSDR 10p'):null,
+    h('button',{class:'btn',onclick:renderHome},'Danh sách ca'));
+  body.appendChild(acts);
 }
 
 /* ================= sơ đồ cây ================= */
@@ -25364,7 +25451,7 @@ $('tgTeach').addEventListener('click',function(){S.prefs.teacher=!S.prefs.teache
 $('ttl').addEventListener('click',function(){if(S.view!=='home')renderHome()});
 window.addEventListener('resize',function(){if(M.ecg){M.ecg.last=null;M.pl.last=null}});
 window.__cc={S:S,M:M,ECGModel:ECGModel,drawStrip:drawStrip,setRhythm:function(r,hr){setRhythm(r,performance.now()/1000);if(hr!=null)M.T.hr=hr},choose:choose,openTree:openTree,maxScore:maxScore};
-syncPrefs();renderHome();requestAnimationFrame(frame);
+syncPrefs();initCcNeuro();renderHome();requestAnimationFrame(frame);
 })();
 </script>
 <div id="disc" role="dialog" aria-modal="true" aria-labelledby="discT" style="position:fixed;inset:0;z-index:200;background:rgba(9,18,28,.86);display:flex;align-items:center;justify-content:center;padding:16px">

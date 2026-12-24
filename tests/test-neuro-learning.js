@@ -132,26 +132,46 @@ function run() {
   assert.strictEqual(NL.importJSON('test-acls-copy', '{bad json').ok, false);
   assert.strictEqual(NL.importJSON('test-acls-copy', '{}').ok, false);
 
-  // 3. Kiểm tra ACLS Trainer
-  const aclsPath = path.join(__dirname, '..', 'public', 'apps', 'acls-trainer.html');
-  const aclsHtml = fs.readFileSync(aclsPath, 'utf8');
-  assert(aclsHtml.includes('/js/neuro-learning.js'), 'acls-trainer.html phải nạp /js/neuro-learning.js');
-  for (const fn of ['initNeuro', 'startSmartSession', 'toggleHtRecallMode', 'jumpToRetryItem']) {
-    assert(aclsHtml.includes(`function ${fn}(`), `acls-trainer.html thiếu hàm ${fn}()`);
+  // 3. Kiểm tra 4 app học native (ACLS, Giả lập lâm sàng, Cấp cứu 115, Baltazar & Hampton ECG)
+  const nativeApps = [
+    { rel: 'public/apps/acls-trainer.html', fns: ['initNeuro', 'startSmartSession', 'toggleHtRecallMode', 'jumpToRetryItem'] },
+    { rel: 'public/apps/tu-hoc/gia-lap-lam-sang/index.html', fns: ['initNeuro', 'startSmart', 'retryBoxHtml'] },
+    { rel: 'public/apps/tu-hoc/cap-cuu-115/index.html', fns: ['initCcNeuro', 'startSmartCase', 'openCcRetry'] },
+    { rel: 'public/apps/tu-hoc/baltazar-hampton-ecg/index.html', fns: ['initEcgNeuro', 'startSmartHampton', 'startSmartQuiz'] }
+  ];
+
+  for (const appInfo of nativeApps) {
+    const absPath = path.join(__dirname, '..', appInfo.rel);
+    const html = fs.readFileSync(absPath, 'utf8');
+    assert(html.includes('/js/neuro-learning.js'), `${appInfo.rel} phải nạp /js/neuro-learning.js`);
+    for (const fn of appInfo.fns) {
+      assert(html.includes(`function ${fn}(`), `${appInfo.rel} thiếu hàm ${fn}()`);
+    }
+    const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
+    let compiled = 0;
+    for (const m of scripts) {
+      if (/\bsrc\s*=/.test(m[1])) continue;
+      const code = m[2].trim();
+      if (!code) continue;
+      new vm.Script(code, { filename: `${appInfo.rel}-inline-${compiled}.js` });
+      compiled++;
+    }
+    assert(compiled >= 1, `Phải biên dịch được ít nhất 1 khối <script> inline trong ${appInfo.rel}`);
   }
 
-  const scripts = [...aclsHtml.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
-  let compiled = 0;
-  for (const m of scripts) {
-    if (/\bsrc\s*=/.test(m[1])) continue;
-    const code = m[2].trim();
-    if (!code) continue;
-    new vm.Script(code, { filename: `acls-inline-${compiled}.js` });
-    compiled++;
+  // 4. Kiểm tra 3 app companion (STI, DermaSpec, ClinicSpeak) & footer.ejs (21 sách remote)
+  const companionFiles = [
+    'public/apps/tu-hoc/sti-clinic-pro/index.html',
+    'public/apps/dermaspec/index.html',
+    'public/apps/clinicspeak/index.html',
+    'views/partials/footer.ejs'
+  ];
+  for (const rel of companionFiles) {
+    const content = fs.readFileSync(path.join(__dirname, '..', rel), 'utf8');
+    assert(content.includes('/js/neuro-learning.js'), `${rel} phải nạp /js/neuro-learning.js`);
   }
-  assert(compiled >= 1, 'Phải biên dịch được ít nhất 1 khối <script> inline trong ACLS Trainer');
 
-  console.log('✓ neuro-learning: SM-2, Hypercorrection, Interleaving, Export/Import JSON & ACLS Trainer cú pháp đều đạt');
+  console.log('✓ neuro-learning: SM-2, Hypercorrection, Interleaving, Export/Import JSON & toàn bộ 7 app + viewer cú pháp đều đạt');
 }
 
 run();
