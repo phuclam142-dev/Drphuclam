@@ -23,6 +23,8 @@ function loadApps(file = DATA_FILE) {
       const safeLink = link && isSafeResourceUrl(link) ? link : '';
       const drive = safeLink ? extractDriveInfo(safeLink) : { isDrive: false };
       const mo = String(a.link_mo || '').trim();
+      const android = String(a.link_android || '').trim();
+      const ios = String(a.link_ios || '').trim();
       let anh = String(a.anh || '').trim();
       anh = anh && isSafeResourceUrl(anh) ? toDriveImageUrl(anh) : '';
       return {
@@ -32,8 +34,12 @@ function loadApps(file = DATA_FILE) {
         phienBan: String(a.phien_ban || '').trim(),
         anh,
         mau: a.mau === true,
+        luuY: String(a.luu_y || '').trim(),
         // Link mở app chạy ngay trên web (vd /apps/dermaspec/index.html)
         openUrl: mo && isSafeResourceUrl(mo) ? mo : '',
+        // Link hướng dẫn cài PWA trên Android (Chrome) / iOS (Safari)
+        androidUrl: android && isSafeResourceUrl(android) ? android : '',
+        iosUrl: ios && isSafeResourceUrl(ios) ? ios : '',
         // File Drive: tải thẳng; thư mục Drive hoặc link khác: mở link gốc.
         downloadUrl: drive.isDrive && !drive.docKind ? drive.downloadUrl : safeLink,
         viewUrl: drive.isDrive ? drive.viewUrl : ''

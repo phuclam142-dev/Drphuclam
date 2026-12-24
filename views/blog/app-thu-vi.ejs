@@ -36,16 +36,27 @@
                     <% if (app.nenTang) { %><span><%= app.nenTang %></span><% } %>
                     <% if (app.phienBan) { %><span>Phiên bản <%= app.phienBan %></span><% } %>
                   </div>
+                  <% if (app.luuY) { %>
+                    <div style="margin-top:8px;padding:8px 10px;background:#fff8e1;border-left:4px solid #f59e0b;border-radius:4px;color:#78350f;font-size:12.5px;line-height:1.45;">
+                      <%= app.luuY %>
+                    </div>
+                  <% } %>
                   <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">
                     <% if (app.openUrl) { %>
                       <a href="<%= app.openUrl %>" target="_blank" rel="noopener" class="btn btn-sm btn-success">▶ Mở app</a>
+                    <% } %>
+                    <% if (app.androidUrl) { %>
+                      <a href="<%= app.androidUrl %>" target="_blank" rel="noopener" class="btn btn-sm btn-primary">🤖 Tải/Cài Android (Chrome)</a>
+                    <% } %>
+                    <% if (app.iosUrl) { %>
+                      <a href="<%= app.iosUrl %>" target="_blank" rel="noopener" class="btn btn-sm btn-outline">🍎 Tải/Cài iOS (Safari)</a>
                     <% } %>
                     <% if (app.downloadUrl) { %>
                       <a href="<%= app.downloadUrl %>" target="_blank" rel="noopener" class="btn btn-sm btn-primary">⬇ Tải về</a>
                       <% if (app.viewUrl) { %>
                         <a href="<%= app.viewUrl %>" target="_blank" rel="noopener" class="btn btn-sm btn-success">Xem trên Drive</a>
                       <% } %>
-                    <% } else if (!app.openUrl) { %>
+                    <% } else if (!app.openUrl && !app.androidUrl && !app.iosUrl) { %>
                       <span class="btn btn-sm" style="opacity:.55;cursor:not-allowed;">Chưa có link tải</span>
                     <% } %>
                   </div>
