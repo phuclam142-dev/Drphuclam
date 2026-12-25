@@ -73,12 +73,16 @@
         <label>Worker API Key (dán vào scripts/book-worker.config.json)</label>
         <input type="text" name="book_worker_api_key" value="<%= payCfg.workerApiKey %>" placeholder="Nhấn nút tạo ngẫu nhiên bên dưới">
       </div>
+      <div class="form-group">
+        <label>🔑 Pass Admin (nhập vào app học / dịch sách để mở khóa toàn bộ)</label>
+        <input type="text" name="paywall_admin_pass" value="<%= payCfg.adminPass %>" placeholder="VD: BSLAM-XXXX hoặc tự đặt mật khẩu riêng">
+      </div>
     </div>
 
     <div class="form-group">
       <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
         <input type="checkbox" name="paywall_enabled" value="1" style="width:auto;" <%= payCfg.paywallEnabled ? 'checked' : '' %>>
-        <span>Bật khóa thu phí từ chương 4 trở đi trên các app học (Miễn phí 3 chương đầu)</span>
+        <span>Bật khóa thu phí sau 50% nội dung trên các app học (Miễn phí 50% đầu)</span>
       </label>
     </div>
 
@@ -95,6 +99,11 @@
       <input type="hidden" name="_csrf" value="<%= csrfToken %>">
       <input type="hidden" name="kind" value="worker">
       <button type="submit" class="btn">🖥 Tạo Worker API Key mới</button>
+    </form>
+    <form method="POST" action="/admin/orders/settings/gen-keys" style="margin:0;">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <input type="hidden" name="kind" value="admin_pass">
+      <button type="submit" class="btn">🔐 Tạo Pass Admin ngẫu nhiên</button>
     </form>
   </div>
 </div>

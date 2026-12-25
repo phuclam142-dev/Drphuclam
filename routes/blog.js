@@ -1122,7 +1122,7 @@ function attachPricingMeta(list, settings) {
       priceVnd,
       priceFormatted: formatVnd(priceVnd),
       isTextbook: Boolean(app && app.tier === 'textbook'),
-      freeChapters: (app && app.freeChapters) || 3
+      freePercent: (app && app.freePercent) || 50
     };
   });
 }

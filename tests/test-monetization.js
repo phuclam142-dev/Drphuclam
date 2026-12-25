@@ -77,7 +77,7 @@ async function runUnitChecks() {
   assert.strictEqual(allApps.length, 26, 'Phải đủ 26 app học');
   assert.strictEqual(allApps.filter(a => a.tier === 'textbook' && a.defaultPriceVnd === 30000).length, 5, 'Phải có 5 đại giáo trình 30.000đ');
   assert.strictEqual(allApps.filter(a => a.tier === 'standard' && a.defaultPriceVnd === 10000).length, 21, 'Phải có 21 app học 10.000đ');
-  assert(allApps.every(a => a.freeChapters === 3), 'Mọi app đều free 3 chương đầu');
+  assert(allApps.every(a => a.freePercent === 50 && a.totalUnits > 0), 'Mọi app đều free 50% nội dung và có totalUnits > 0');
 
   const botoxResolved = resolveAppFromRequestPath('/apps/tu-hoc/botulinum-toxin/data/book_content.js');
   assert.strictEqual(botoxResolved.app.slug, 'botulinum-toxin-benedetto');
@@ -90,10 +90,10 @@ async function runUnitChecks() {
     { number: 3, title: 'Ch 3', sections: [{ id: 's3', blocks: [{ text: 'Full 3' }] }] },
     { number: 4, title: 'Ch 4', sections: [{ id: 's4', blocks: [{ text: 'SECRET_4' }] }] }
   ]) + ';';
-  const filteredJs = filterBookJsFile('book_content.js', sampleBookJs, { freeChapters: 3 }, 10000);
-  assert(filteredJs.includes('Full 1') && filteredJs.includes('Full 3'), 'Phải giữ 3 chương đầu');
-  assert(!filteredJs.includes('SECRET_4'), 'Chương 4 phải bị ẩn nội dung');
-  assert(filteredJs.includes('_locked'), 'Chương 4 phải gắn cờ _locked');
+  const filteredJs = filterBookJsFile('book_content.js', sampleBookJs, { totalUnits: 4, freePercent: 50 }, 10000);
+  assert(filteredJs.includes('Full 1') && filteredJs.includes('Full 2'), 'Phải giữ 50% đầu (chương 1-2)');
+  assert(!filteredJs.includes('Full 3') && !filteredJs.includes('SECRET_4'), '50% sau (chương 3-4) phải bị ẩn nội dung');
+  assert(filteredJs.includes('_locked'), 'Chương khóa phải gắn cờ _locked');
 }
 
 async function run() {
@@ -101,6 +101,7 @@ async function run() {
 
   const WEBHOOK_TOKEN = 'test-webhook-secret-xyz';
   const WORKER_KEY = 'test-worker-secret-abc';
+  const ADMIN_PASS = 'BSLAM-TestPass-2026';
 
   const child = spawn(process.execPath, ['server.js'], {
     cwd: PROJECT_DIR,
@@ -119,7 +120,8 @@ async function run() {
       PAYMENT_ACCOUNT_NO: '0123456789',
       PAYMENT_ACCOUNT_NAME: 'NGO VAN PHUC LAM',
       SEPAY_WEBHOOK_TOKEN: WEBHOOK_TOKEN,
-      WORKER_API_KEY: WORKER_KEY
+      WORKER_API_KEY: WORKER_KEY,
+      PAYWALL_ADMIN_PASS: ADMIN_PASS
     },
     stdio: ['ignore', 'pipe', 'pipe']
   });
@@ -231,7 +233,7 @@ async function run() {
     assert((dlRes.headers.get('content-type') || '').includes('application/pdf'));
     await dlRes.body?.cancel();
 
-    // 8. Paywall gating on learning apps (guest sees only first 3 chapters)
+    // 8. Paywall gating on learning apps (guest sees first 50% of content free)
     r = await req(guest, '/apps/tu-hoc/baltazar-hampton-ecg/index.html');
     assert.strictEqual(r.status, 200);
     assert(r.text.includes('window.__BSL_PAYWALL__'), 'Phải chèn cấu hình paywall vào HTML app');
@@ -241,20 +243,23 @@ async function run() {
     assert.strictEqual(r.status, 200);
     assert(r.text.includes('window.__BSL_PAYWALL__'), 'ACLS trainer phải chèn paywall');
 
-    r = await req(guest, '/apps/tu-hoc/gia-lap-lam-sang/cases/ca-003.json');
-    assert.strictEqual(r.status, 200, 'Ca 1-3 phải miễn phí');
-    r = await req(guest, '/apps/tu-hoc/gia-lap-lam-sang/cases/ca-004.json');
-    assert.strictEqual(r.status, 402, 'Ca 4 trở đi phải trả HTTP 402');
+    r = await req(guest, '/apps/tu-hoc/gia-lap-lam-sang/cases/ca-011.json');
+    assert.strictEqual(r.status, 200, '50% ca đầu (ca-011 là ca thứ 11/22) phải miễn phí');
+    r = await req(guest, '/apps/tu-hoc/gia-lap-lam-sang/cases/ca-012.json');
+    assert.strictEqual(r.status, 402, '50% ca sau (ca-012 là ca thứ 12/22) phải trả HTTP 402');
+    r = await req(guest, '/apps/tu-hoc/gia-lap-lam-sang/cases/ca-099.json');
+    assert.strictEqual(r.status, 402, 'Ca cuối (ca-099) phải trả HTTP 402');
 
     r = await req(guest, '/apps/tu-hoc/baltazar-hampton-ecg/data/ecg-data.json');
     assert.strictEqual(r.status, 200);
     const lockedEcg = JSON.parse(r.text);
     assert.strictEqual(lockedEcg.chapters.length, 27, 'Giữ nguyên cấu trúc 27 chương');
-    assert(!lockedEcg.chapters[2]._locked, 'Chương 3 phải mở miễn phí');
-    assert.strictEqual(lockedEcg.chapters[3]._locked, true, 'Chương 4 phải bị khóa');
-    assert(lockedEcg.chapters[3].detailedSections.length >= 4, 'Giữ stub >= 4 section cho test verify.js');
+    assert(!lockedEcg.chapters[13]._locked, '50% đầu (chương 14/27) phải mở miễn phí');
+    assert.strictEqual(lockedEcg.chapters[14]._locked, true, 'Chương 15/27 phải bị khóa');
+    assert(lockedEcg.chapters[14].detailedSections.length >= 4, 'Giữ stub >= 4 section cho test verify.js');
     assert.strictEqual(lockedEcg.hampton150.length, 150);
-    assert.strictEqual(lockedEcg.hampton150[3]._locked, true);
+    assert(!lockedEcg.hampton150[74]._locked, 'Ca Hampton 75/150 phải mở miễn phí');
+    assert.strictEqual(lockedEcg.hampton150[75]._locked, true, 'Ca Hampton 76/150 phải bị khóa');
 
     // 9. App purchase -> webhook -> cookie unlock -> full data unlocked
     r = await req(guest, '/api/paywall/orders', {
@@ -281,7 +286,7 @@ async function run() {
 
     r = await req(guest, '/apps/tu-hoc/baltazar-hampton-ecg/data/ecg-data.json');
     const unlockedEcg = JSON.parse(r.text);
-    assert(!unlockedEcg.chapters[3]._locked, 'Sau khi thanh toán chương 4 phải mở khóa toàn bộ');
+    assert(!unlockedEcg.chapters[14]._locked, 'Sau khi thanh toán chương 15 phải mở khóa toàn bộ');
 
     // 10. Redeem unlock key on a second device
     r = await req(device2, '/api/paywall/redeem', {
@@ -291,7 +296,35 @@ async function run() {
     });
     assert.strictEqual(r.status, 200);
     r = await req(device2, '/apps/tu-hoc/baltazar-hampton-ecg/data/ecg-data.json');
-    assert(!JSON.parse(r.text).chapters[3]._locked, 'Thiết bị thứ 2 nhập mã phải mở khóa được');
+    assert(!JSON.parse(r.text).chapters[14]._locked, 'Thiết bị thứ 2 nhập mã phải mở khóa được');
+
+    // 10b. Admin Pass unlocks ALL apps on a brand-new device without /admin login + bypasses QR on /dich-sach/
+    const device3 = new CookieJar();
+    r = await req(device3, '/api/paywall/redeem', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ code: 'WRONG-PASS' })
+    });
+    assert.strictEqual(r.status, 404, 'Pass Admin sai phải bị từ chối');
+
+    r = await req(device3, '/api/paywall/redeem', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ code: ADMIN_PASS })
+    });
+    assert.strictEqual(r.status, 200);
+    assert.strictEqual(JSON.parse(r.text).isAdminPass, true);
+    r = await req(device3, '/apps/tu-hoc/baltazar-hampton-ecg/data/ecg-data.json');
+    assert(!JSON.parse(r.text).chapters[14]._locked, 'Pass Admin phải mở khóa ECG');
+    r = await req(device3, '/apps/tu-hoc/gia-lap-lam-sang/cases/ca-099.json');
+    assert.strictEqual(r.status, 200, 'Pass Admin phải mở khóa cả ca-099 Giả lập');
+
+    const passBookForm = new FormData();
+    passBookForm.append('file', new Blob([pdfBuf], { type: 'application/pdf' }), 'AdminPass_Book.pdf');
+    passBookForm.append('admin_pass', ADMIN_PASS);
+    r = await req(device3, '/api/dich-sach/orders', { method: 'POST', body: passBookForm });
+    assert.strictEqual(r.status, 201);
+    assert.strictEqual(JSON.parse(r.text).status, 'paid_queued', 'Pass Admin trên /dich-sach/ phải đưa thẳng vào hàng đợi');
 
     // 11. Admin bypasses paywall & accesses /admin/orders
     r = await req(admin, '/auth/login');
@@ -304,7 +337,7 @@ async function run() {
     assert.strictEqual(r.status, 302);
 
     r = await req(admin, '/apps/tu-hoc/baltazar-hampton-ecg/data/ecg-data.json');
-    assert(!JSON.parse(r.text).chapters[3]._locked, 'Admin đăng nhập phải vượt paywall');
+    assert(!JSON.parse(r.text).chapters[14]._locked, 'Admin đăng nhập phải vượt paywall');
 
     r = await req(admin, '/admin/orders');
     assert.strictEqual(r.status, 200);
@@ -327,7 +360,7 @@ async function run() {
     for (const url of ['/tu-hoc', '/tu-hoc-noi-khoa', '/tu-hoc-tham-my-noi-khoa']) {
       r = await req(guest, url);
       assert.strictEqual(r.status, 200);
-      assert(r.text.includes('Free 3 chương'), `${url} phải hiển thị nhãn Free 3 chương`);
+      assert(r.text.includes('Free 50%'), `${url} phải hiển thị nhãn Free 50%`);
     }
 
     console.log('MONETIZATION_TESTS_PASSED');

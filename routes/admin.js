@@ -887,6 +887,9 @@ router.post('/orders/settings', asyncHandler(async (req, res) => {
   if (req.body.book_worker_api_key !== undefined) {
     await upsert('book_worker_api_key', req.body.book_worker_api_key);
   }
+  if (req.body.paywall_admin_pass !== undefined) {
+    await upsert('paywall_admin_pass', req.body.paywall_admin_pass);
+  }
   await upsert('paywall_enabled', req.body.paywall_enabled ? '1' : '0');
   const bookPrice = Math.max(1000, parseInt(req.body.book_price_per_500, 10) || 10000);
   const appStd = Math.max(1000, parseInt(req.body.app_price_standard, 10) || 10000);
@@ -899,9 +902,15 @@ router.post('/orders/settings', asyncHandler(async (req, res) => {
 }));
 
 router.post('/orders/settings/gen-keys', asyncHandler(async (req, res) => {
-  const kind = req.body.kind === 'webhook' ? 'webhook' : 'worker';
-  const key = crypto.randomBytes(24).toString('base64url');
-  const settingKey = kind === 'webhook' ? 'payment_webhook_token' : 'book_worker_api_key';
+  const kind = req.body.kind;
+  let settingKey = 'book_worker_api_key';
+  let key = crypto.randomBytes(24).toString('base64url');
+  if (kind === 'webhook') {
+    settingKey = 'payment_webhook_token';
+  } else if (kind === 'admin_pass') {
+    settingKey = 'paywall_admin_pass';
+    key = 'BSLAM-' + crypto.randomBytes(4).toString('hex').toUpperCase();
+  }
   await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(settingKey, key);
   siteCache.invalidateSettings();
   res.redirect('/admin/orders?success=key_generated');

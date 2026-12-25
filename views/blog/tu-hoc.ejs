@@ -240,7 +240,7 @@
               <span class="catalog-tag catalog-tag-audience">Bác sĩ / Người học</span>
               <span class="catalog-tag catalog-tag-level"><%= levelText %></span>
               <% if (book.priceFormatted) { %>
-                <span class="catalog-tag" style="background:<%= book.isTextbook ? '#fef3c7' : '#dcfce7' %>;color:<%= book.isTextbook ? '#92400e' : '#166534' %>;font-weight:700;"><%= book.isTextbook ? 'Đại giáo trình · ' : '' %>Free <%= book.freeChapters || 3 %> chương · Trọn bộ <%= book.priceFormatted %></span>
+                <span class="catalog-tag" style="background:<%= book.isTextbook ? '#fef3c7' : '#dcfce7' %>;color:<%= book.isTextbook ? '#92400e' : '#166534' %>;font-weight:700;"><%= book.isTextbook ? 'Đại giáo trình · ' : '' %>Free <%= book.freePercent || 50 %>% · Trọn bộ <%= book.priceFormatted %></span>
               <% } %>
             </div>
             <div class="tuhoc-stats"><%= book.stats %></div>

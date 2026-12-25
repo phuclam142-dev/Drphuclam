@@ -10,6 +10,7 @@ const { createRateLimiter } = require('../middleware/security');
 const { hasValidPdfHeader, countPdfPages, calculateBookPriceVnd } = require('../services/pdfPageCount');
 const {
   safeEqual,
+  isValidAdminPass,
   generateOrderCode,
   formatVnd,
   getPaymentConfig,
@@ -220,12 +221,14 @@ function createDichSachOrdersRouter(sessionMiddleware) {
       }
     }
 
+    const hasValidPass = isValidAdminPass(cfg, req.body && req.body.admin_pass);
     const isAdminFreeTest = Boolean(
-      req.session && req.session.user && req.body && String(req.body.admin_free_test || '') === '1'
+      (req.session && req.session.user && req.body && String(req.body.admin_free_test || '') === '1') ||
+      hasValidPass
     );
     const initialStatus = isAdminFreeTest ? 'paid_queued' : 'pending_payment';
     const initialStage = isAdminFreeTest
-      ? 'Đơn test Admin · Chờ máy tính bàn nhận dịch'
+      ? (hasValidPass ? 'Pass Admin · Đưa thẳng vào hàng đợi máy tính bàn' : 'Đơn test Admin · Chờ máy tính bàn nhận dịch')
       : 'Chờ thanh toán VietQR';
 
     await db.prepare(`

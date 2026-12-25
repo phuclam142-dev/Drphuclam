@@ -37,7 +37,7 @@ async function getPaymentConfig(db) {
   if (db) {
     try {
       const rows = await db.prepare(
-        "SELECT key, value FROM settings WHERE key IN ('payment_bank_code','payment_account_no','payment_account_name','payment_webhook_token','book_worker_api_key','paywall_enabled','book_price_per_500','app_price_standard','app_price_textbook')"
+        "SELECT key, value FROM settings WHERE key IN ('payment_bank_code','payment_account_no','payment_account_name','payment_webhook_token','book_worker_api_key','paywall_enabled','paywall_admin_pass','book_price_per_500','app_price_standard','app_price_textbook')"
       ).all();
       for (const r of rows || []) map[r.key] = r.value;
     } catch { /* ignore */ }
@@ -55,6 +55,7 @@ async function getPaymentConfig(db) {
     webhookToken: String(map.payment_webhook_token || process.env.SEPAY_WEBHOOK_TOKEN || '').trim(),
     workerApiKey: String(map.book_worker_api_key || process.env.WORKER_API_KEY || '').trim(),
     paywallEnabled: map.paywall_enabled !== '0',
+    adminPass: String(map.paywall_admin_pass || process.env.PAYWALL_ADMIN_PASS || '').trim(),
     bookPricePer500: parseIntOr(map.book_price_per_500, 10000),
     appPriceStandard: parseIntOr(map.app_price_standard, 10000),
     appPriceTextbook: parseIntOr(map.app_price_textbook, 30000)
@@ -237,9 +238,17 @@ async function processIncomingTransfer(db, { amount, content, referenceCode }) {
   return { matched: false, reason: 'order_not_found', candidates };
 }
 
+function isValidAdminPass(cfg, providedPass) {
+  const expected = String((cfg && cfg.adminPass) || '').trim();
+  const given = String(providedPass || '').trim();
+  if (!expected || !given) return false;
+  return safeEqual(given, expected);
+}
+
 module.exports = {
   UNLOCK_COOKIE_NAME,
   safeEqual,
+  isValidAdminPass,
   generateOrderCode,
   formatVnd,
   getPaymentConfig,

@@ -356,7 +356,7 @@ async function handleAppsMenu(db, cfg, chatId) {
   const pCfg = await getPaymentHelpers().getPaymentConfig(db);
   const text = [
     '🎓 <b>Hệ thống 26 App Tự học Y khoa</b>',
-    `• Miễn phí <b>3 chương/ca đầu</b> mọi app.`,
+    `• Miễn phí <b>50% nội dung đầu</b> mọi app.`,
     `• App học thường: <b>${pay.formatVnd(pCfg.appPriceStandard)}</b> / app.`,
     `• 5 Đại giáo trình: <b>${pay.formatVnd(pCfg.appPriceTextbook)}</b> / bộ.`,
     '',
@@ -428,7 +428,7 @@ async function handleAppInfo(db, cfg, chatId, slug, baseUrl) {
   const text = [
     `🎓 <b>${escapeTgHtml(app.title)}</b>`,
     app.tier === 'textbook' ? 'Loại: <b>Đại giáo trình</b>' : 'Loại: <b>App học tương tác</b>',
-    `🎁 Dùng thử miễn phí: <b>${app.freeChapters || 3} chương đầu</b>`,
+    `🎁 Dùng thử miễn phí: <b>50% nội dung đầu</b>`,
     `💰 Mở khóa trọn bộ: <b>${pay.formatVnd(price)}</b> (thanh toán 1 lần, nhận mã dùng trên nhiều thiết bị)`
   ].join('\n');
 

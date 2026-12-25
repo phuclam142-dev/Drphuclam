@@ -122,6 +122,13 @@
               <input type="checkbox" id="dsAdminTest" name="admin_free_test" value="1">
               <span>Chế độ Admin: đưa thẳng vào hàng đợi máy tính bàn (không cần quét QR)</span>
             </label>
+          <% } else { %>
+            <details style="margin-bottom:12px;font-size:0.86rem;color:#475569;">
+              <summary style="cursor:pointer;font-weight:600;color:#0f4c81;">🔑 Dành cho Bác sĩ (nhập Pass Admin để dịch trực tiếp không cần QR)</summary>
+              <div class="ds-field" style="margin-top:8px;margin-bottom:0;">
+                <input type="password" id="dsAdminPass" name="admin_pass" placeholder="Nhập Pass Admin..." autocomplete="off">
+              </div>
+            </details>
           <% } %>
 
           <button type="submit" class="ds-btn" id="dsSubmitBtn">Tải sách lên &amp; Tính phí tự động →</button>

@@ -5,6 +5,7 @@ const { createRateLimiter } = require('../middleware/security');
 const { getAppBySlug, getEffectivePriceVnd } = require('../services/appCatalog');
 const {
   safeEqual,
+  isValidAdminPass,
   generateOrderCode,
   formatVnd,
   getPaymentConfig,
@@ -121,14 +122,26 @@ function createPaymentsRouter(sessionMiddleware) {
   }));
 
   router.post('/paywall/redeem', sessionMiddleware, orderLimiter, asyncHandler(async (req, res) => {
-    const code = String((req.body && req.body.code) || '').trim().toUpperCase();
-    if (!code) {
-      return res.status(400).json({ error: 'Vui lòng nhập mã mở khóa.' });
+    const rawCode = String((req.body && req.body.code) || '').trim();
+    if (!rawCode) {
+      return res.status(400).json({ error: 'Vui lòng nhập mã mở khóa hoặc Pass Admin.' });
     }
 
+    const cfg = await getPaymentConfig(db);
+    if (isValidAdminPass(cfg, rawCode)) {
+      appendUnlockCookie(req, res, 'all-apps');
+      return res.json({
+        success: true,
+        appSlug: 'all-apps',
+        appTitle: 'Toàn bộ 26 App học (Pass Admin)',
+        isAdminPass: true
+      });
+    }
+
+    const code = rawCode.toUpperCase();
     const order = await db.prepare("SELECT * FROM app_orders WHERE unlock_key = ? AND status = 'paid'").get(code);
     if (!order) {
-      return res.status(404).json({ error: 'Mã mở khóa không tồn tại hoặc chưa được thanh toán.' });
+      return res.status(404).json({ error: 'Mã mở khóa hoặc Pass Admin không hợp lệ.' });
     }
 
     appendUnlockCookie(req, res, order.app_slug);

@@ -1,13 +1,14 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { resolveAppFromRequestPath, getEffectivePriceVnd } = require('./appCatalog');
+const { resolveAppFromRequestPath, getEffectivePriceVnd, getFreeUnitCount } = require('./appCatalog');
 const { getPaymentConfig, getUnlockedSlugsFromReq, formatVnd } = require('./paymentService');
 const { ASSETS_BASE } = require('./assetProxy');
 
 const PUBLIC_DIR = path.join(__dirname, '..', 'public');
 const FILTERED_CACHE = new Map();
 const FILTERED_CACHE_TTL_MS = 10 * 60 * 1000;
+let giaLapIndexCache = { mtimeMs: -1, files: [] };
 
 function cacheGet(key) {
   const hit = FILTERED_CACHE.get(key);
@@ -25,6 +26,27 @@ function cacheSet(key, value) {
     if (firstKey) FILTERED_CACHE.delete(firstKey);
   }
   FILTERED_CACHE.set(key, { value, expiresAt: Date.now() + FILTERED_CACHE_TTL_MS });
+}
+
+function getGiaLapFreeFilesSet() {
+  const idxPath = path.join(PUBLIC_DIR, 'apps', 'tu-hoc', 'gia-lap-lam-sang', 'cases', 'index.json');
+  try {
+    const st = fs.statSync(idxPath);
+    if (st.mtimeMs !== giaLapIndexCache.mtimeMs) {
+      const parsed = JSON.parse(fs.readFileSync(idxPath, 'utf8'));
+      const list = Array.isArray(parsed.ca) ? parsed.ca : [];
+      giaLapIndexCache = {
+        mtimeMs: st.mtimeMs,
+        files: list.map(c => String(c.file || (c.id + '.json')).toLowerCase())
+      };
+    }
+  } catch {
+    return null;
+  }
+  const total = giaLapIndexCache.files.length;
+  if (!total) return null;
+  const freeN = getFreeUnitCount(total);
+  return new Set(giaLapIndexCache.files.slice(0, freeN));
 }
 
 async function readLocalOrRemoteText(publicRelPath) {
@@ -46,13 +68,13 @@ async function readLocalOrRemoteText(publicRelPath) {
 
 function filterEcgDataJson(rawText, app, priceVnd) {
   const data = JSON.parse(rawText);
-  const freeN = app.freeChapters || 3;
   const priceText = formatVnd(priceVnd);
-  const lockMsg = `Bạn đang dùng thử miễn phí ${freeN} bài đầu. Mở khóa trọn bộ chỉ với ${priceText} để học toàn bộ giáo trình, 150 ca ECG Hampton và ngân hàng ca lâm sàng Baltazar.`;
+  const chFreeN = Array.isArray(data.chapters) ? getFreeUnitCount(data.chapters.length) : getFreeUnitCount(app);
+  const lockMsg = `Bạn đang dùng thử miễn phí 50% nội dung (${chFreeN} bài đầu). Mở khóa trọn bộ chỉ với ${priceText} để học toàn bộ giáo trình, 150 ca ECG Hampton và ngân hàng ca lâm sàng Baltazar.`;
 
   if (Array.isArray(data.chapters)) {
     data.chapters = data.chapters.map((ch, idx) => {
-      if (idx < freeN) return ch;
+      if (idx < chFreeN) return ch;
       return {
         ...ch,
         _locked: true,
@@ -67,25 +89,27 @@ function filterEcgDataJson(rawText, app, priceVnd) {
         bookFigures: [],
         detailedSections: [
           { heading: '🔒 Nội dung cần mở khóa', content: lockMsg, clinicalPearl: '' },
-          { heading: 'Miễn phí 3 bài đầu', content: 'Bạn có thể đọc và thực hành đầy đủ 3 bài đầu tiên trước khi quyết định mở khóa.', clinicalPearl: '' },
+          { heading: 'Miễn phí 50% nội dung đầu', content: `Bạn có thể đọc và thực hành đầy đủ ${chFreeN}/${data.chapters.length} bài đầu tiên trước khi quyết định mở khóa.`, clinicalPearl: '' },
           { heading: `Giá mở khóa trọn bộ: ${priceText}`, content: 'Thanh toán qua mã VietQR ngay trong ứng dụng, mở khóa tự động sau vài giây.', clinicalPearl: '' },
-          { heading: 'Dùng lại trên nhiều thiết bị', content: 'Sau khi thanh toán bạn sẽ nhận một mã mở khóa để dùng lại trên điện thoại, máy tính bảng và máy tính.', clinicalPearl: '' }
+          { heading: 'Dùng lại trên nhiều thiết bị / Pass Admin', content: 'Sau khi thanh toán bạn sẽ nhận mã mở khóa dùng lại trên điện thoại, máy tính bảng và máy tính.', clinicalPearl: '' }
         ]
       };
     });
   }
 
   if (Array.isArray(data.chapterExercises)) {
+    const exFreeN = getFreeUnitCount(data.chapterExercises.length);
     data.chapterExercises = data.chapterExercises.filter((ex, idx) => {
       const chNum = Number(ex && (ex.chapterNumber || ex.chapter || ex.ch));
-      if (Number.isFinite(chNum) && chNum > 0) return chNum <= freeN;
-      return idx < freeN;
+      if (Number.isFinite(chNum) && chNum > 0) return chNum <= chFreeN;
+      return idx < exFreeN;
     });
   }
 
   if (Array.isArray(data.hampton150)) {
+    const hFreeN = getFreeUnitCount(data.hampton150.length);
     data.hampton150 = data.hampton150.map((item, idx) => {
-      if (idx < freeN) return item;
+      if (idx < hFreeN) return item;
       return {
         id: item.id,
         difficulty: item.difficulty,
@@ -106,8 +130,9 @@ function filterEcgDataJson(rawText, app, priceVnd) {
   }
 
   if (Array.isArray(data.quizBank)) {
+    const qFreeN = getFreeUnitCount(data.quizBank.length);
     data.quizBank = data.quizBank.map((item, idx) => {
-      if (idx < freeN) return item;
+      if (idx < qFreeN) return item;
       return {
         id: item.id,
         chapterNumber: item.chapterNumber,
@@ -132,12 +157,12 @@ function filterEcgDataJson(rawText, app, priceVnd) {
 
 function filterFitzpatrickLessonsJson(rawText, app, priceVnd) {
   const data = JSON.parse(rawText);
-  const freeN = app.freeChapters || 3;
   const priceText = formatVnd(priceVnd);
   if (Array.isArray(data)) {
+    const freeN = getFreeUnitCount(data.length);
     return JSON.stringify(data.map((ch, idx) => {
       if (idx < freeN) return ch;
-      const keep = { _locked: true, lockedMessage: `Miễn phí ${freeN} chương đầu · Mở khóa trọn bộ với ${priceText}` };
+      const keep = { _locked: true, lockedMessage: `Miễn phí 50% nội dung đầu (${freeN}/${data.length} chương) · Mở khóa trọn bộ với ${priceText}` };
       for (const k of ['id', 'ch', 'num', 'number', 'part', 'partTitle', 'title', 'en', 'vi', 'pages', 'slug']) {
         if (ch && ch[k] !== undefined) keep[k] = ch[k];
       }
@@ -174,12 +199,12 @@ function getItemChapterNumber(item) {
 }
 
 function filterBookJsFile(fileName, rawJs, app, priceVnd) {
-  const freeN = app.freeChapters || 3;
   const priceText = formatVnd(priceVnd);
 
   if (fileName === 'book_content.js') {
     const parsed = extractAssignedJson(rawJs, 'BOOK_CHAPTERS');
     if (!parsed || !Array.isArray(parsed.data)) return rawJs;
+    const freeN = getFreeUnitCount(parsed.data.length);
     const filtered = parsed.data.map((ch, idx) => {
       if (idx < freeN) return ch;
       return {
@@ -192,7 +217,7 @@ function filterBookJsFile(fileName, rawJs, app, priceVnd) {
           title: 'Nội dung cần mở khóa',
           blocks: [{
             type: 'callout',
-            text: `Bạn đang dùng thử miễn phí ${freeN} chương đầu. Mở khóa trọn bộ chỉ với ${priceText} để đọc toàn bộ sách, slide, MCQ, Spot Test và Flashcards.`
+            text: `Bạn đang dùng thử miễn phí 50% nội dung đầu (${freeN}/${parsed.data.length} chương). Mở khóa trọn bộ chỉ với ${priceText} để đọc toàn bộ sách, slide, MCQ, Spot Test và Flashcards.`
           }]
         }]
       };
@@ -211,17 +236,19 @@ function filterBookJsFile(fileName, rawJs, app, priceVnd) {
   if (!varName) return rawJs;
   const parsed = extractAssignedJson(rawJs, varName);
   if (!parsed || !Array.isArray(parsed.data)) return rawJs;
+  const chFreeLimit = getFreeUnitCount(app);
+  const arrFreeLimit = getFreeUnitCount(parsed.data.length);
   const filtered = parsed.data.filter((item, idx) => {
     const chNum = getItemChapterNumber(item);
-    if (Number.isFinite(chNum)) return chNum <= freeN;
-    return idx < Math.min(freeN * 2, 6);
+    if (Number.isFinite(chNum)) return chNum <= chFreeLimit;
+    return idx < arrFreeLimit;
   });
   return parsed.prefix + JSON.stringify(filtered) + parsed.suffix;
 }
 
 function injectPaywallGate(html, config) {
   const safeJson = JSON.stringify(config).replace(/</g, '\\u003c');
-  const snippet = `\n<script>window.__BSL_PAYWALL__=${safeJson};</script>\n<script src="/js/app-paywall-gate.js?v=1"></script>\n`;
+  const snippet = `\n<script>window.__BSL_PAYWALL__=${safeJson};</script>\n<script src="/js/app-paywall-gate.js?v=2"></script>\n`;
   if (/<\/body>/i.test(html)) {
     return html.replace(/<\/body>/i, snippet + '</body>');
   }
@@ -258,6 +285,7 @@ function createAppPaywallMiddleware(db, sessionMiddleware) {
         const isAdmin = Boolean(req.session && req.session.user);
         const unlockedSlugs = getUnlockedSlugsFromReq(req);
         const unlocked = !payCfg.paywallEnabled || isAdmin || unlockedSlugs.has(app.slug) || unlockedSlugs.has('all-apps');
+        const freeUnits = getFreeUnitCount(app);
 
         if (isHtmlEntry) {
           const relPath = isExactHtml ? '/apps/acls-trainer.html' : `/apps/tu-hoc/${app.folder}/index.html`;
@@ -269,7 +297,9 @@ function createAppPaywallMiddleware(db, sessionMiddleware) {
             tier: app.tier,
             priceVnd,
             priceFormatted: formatVnd(priceVnd),
-            freeChapters: app.freeChapters || 3,
+            freePercent: app.freePercent || 50,
+            totalUnits: app.totalUnits || 0,
+            freeUnits,
             gateType: app.gateType,
             unlocked,
             isAdmin,
@@ -287,13 +317,14 @@ function createAppPaywallMiddleware(db, sessionMiddleware) {
 
         if (app.gateType === 'chapter-files') {
           const m = subPath.match(/^\/(lessons|figs|imgp|text)\/c(\d+)\.(json|txt)$/i);
-          if (m && Number(m[2]) > (app.freeChapters || 3)) {
+          if (m && Number(m[2]) > freeUnits) {
             const payload = {
               _locked: true,
               slug: app.slug,
               chapter: Number(m[2]),
+              freeUnits,
               priceVnd,
-              message: `Bạn đang dùng thử miễn phí ${app.freeChapters} chương đầu. Mở khóa trọn bộ ${app.title} chỉ với ${formatVnd(priceVnd)}.`
+              message: `Bạn đang dùng thử miễn phí 50% nội dung (${freeUnits} chương đầu). Mở khóa trọn bộ ${app.title} chỉ với ${formatVnd(priceVnd)}.`
             };
             if (m[3].toLowerCase() === 'txt') {
               return res.status(402).type('text/plain; charset=utf-8').send(`🔒 ${payload.message}`);
@@ -304,21 +335,27 @@ function createAppPaywallMiddleware(db, sessionMiddleware) {
         }
 
         if (app.gateType === 'gia-lap-cases') {
-          const m = subPath.match(/^\/cases\/ca-(\d+)\.json$/i);
-          if (m && Number(m[1]) > (app.freeChapters || 3)) {
-            return res.status(402).json({
-              _locked: true,
-              slug: app.slug,
-              caseNumber: Number(m[1]),
-              priceVnd,
-              message: `Miễn phí ${app.freeChapters} ca đầu. Mở khóa trọn bộ chỉ với ${formatVnd(priceVnd)}.`
-            });
+          const m = subPath.match(/^\/cases\/(ca-(\d+)\.json)$/i);
+          if (m) {
+            const freeSet = getGiaLapFreeFilesSet();
+            const isLocked = freeSet
+              ? !freeSet.has(m[1].toLowerCase())
+              : Number(m[2]) > freeUnits;
+            if (isLocked) {
+              return res.status(402).json({
+                _locked: true,
+                slug: app.slug,
+                caseNumber: Number(m[2]),
+                priceVnd,
+                message: `Miễn phí 50% số ca đầu. Mở khóa trọn bộ chỉ với ${formatVnd(priceVnd)}.`
+              });
+            }
           }
           return next();
         }
 
         const relDataPath = `/apps/tu-hoc/${app.folder}${subPath}`;
-        const cacheKey = `${app.slug}:${subPath}:${priceVnd}`;
+        const cacheKey = `${app.slug}:p50:${subPath}:${priceVnd}`;
         let filteredText = cacheGet(cacheKey);
 
         if (!filteredText) {

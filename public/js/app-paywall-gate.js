@@ -84,11 +84,11 @@
       '    <button type="button" id="bsl-pw-x" style="border:0;background:#f1f5f9;width:30px;height:30px;border-radius:50%;cursor:pointer;font-size:16px;">×</button>',
       '  </div>',
       '  <div style="margin-top:8px;font-size:12.5px;color:#0f4c81;background:#f0f9ff;border:1px solid #bae6fd;border-radius:8px;padding:7px 10px;">',
-      '    🎁 Bạn đang dùng thử miễn phí <strong>' + esc(cfg.freeChapters) + ' chương đầu</strong>. Thanh toán 1 lần để mở khóa toàn bộ & nhận mã dùng lại trên nhiều thiết bị.',
+      '    🎁 Bạn đang dùng thử miễn phí <strong>50% nội dung đầu</strong>' + (cfg.freeUnits && cfg.totalUnits ? ' (' + esc(cfg.freeUnits) + '/' + esc(cfg.totalUnits) + ' bài)' : '') + '. Thanh toán 1 lần để mở khóa toàn bộ & nhận mã dùng lại trên nhiều thiết bị.',
       '  </div>',
       '  <div id="bsl-pw-tabs">',
       '    <button type="button" id="bsl-pw-tab-buy" class="active">Quét VietQR (' + esc(cfg.priceFormatted) + ')</button>',
-      '    <button type="button" id="bsl-pw-tab-key">Đã mua? Nhập mã</button>',
+      '    <button type="button" id="bsl-pw-tab-key">Nhập mã / Pass Admin</button>',
       '  </div>',
       '  <div id="bsl-pw-pane-buy">',
       '    <label style="font-size:12.5px;color:#334155;font-weight:600;">Email hoặc Zalo (tùy chọn — để hỗ trợ khi quên mã):</label>',
@@ -97,8 +97,8 @@
       '    <div id="bsl-pw-buy-result"></div>',
       '  </div>',
       '  <div id="bsl-pw-pane-key" style="display:none;">',
-      '    <label style="font-size:12.5px;color:#334155;font-weight:600;">Nhập mã mở khóa (dạng APxxxxxx):</label>',
-      '    <input type="text" class="bsl-pw-input" id="bsl-pw-code" placeholder="VD: AP8K3P2M" style="text-transform:uppercase;">',
+      '    <label style="font-size:12.5px;color:#334155;font-weight:600;">Nhập mã mở khóa (APxxxxxx) hoặc Pass Admin:</label>',
+      '    <input type="text" class="bsl-pw-input" id="bsl-pw-code" placeholder="VD: AP8K3P2M hoặc Pass Admin" autocomplete="off">',
       '    <button type="button" class="bsl-pw-primary" id="bsl-pw-redeem">Kích hoạt mở khóa</button>',
       '    <div id="bsl-pw-key-result"></div>',
       '  </div>',
@@ -180,9 +180,9 @@
     const redeemBtn = modalEl.querySelector('#bsl-pw-redeem');
     const keyResult = modalEl.querySelector('#bsl-pw-key-result');
     redeemBtn.addEventListener('click', async function () {
-      const code = modalEl.querySelector('#bsl-pw-code').value.trim().toUpperCase();
+      const code = modalEl.querySelector('#bsl-pw-code').value.trim();
       if (!code) {
-        keyResult.innerHTML = '<div class="bsl-pw-msg bsl-pw-err">Vui lòng nhập mã mở khóa.</div>';
+        keyResult.innerHTML = '<div class="bsl-pw-msg bsl-pw-err">Vui lòng nhập mã mở khóa hoặc Pass Admin.</div>';
         return;
       }
       redeemBtn.disabled = true;
@@ -224,9 +224,9 @@
     const bar = document.createElement('div');
     bar.id = 'bsl-pw-bar';
     bar.innerHTML = [
-      '<span>🎁 Free ' + esc(cfg.freeChapters) + ' chương đầu · Trọn bộ ' + esc(cfg.priceFormatted) + '</span>',
+      '<span>🎁 Free 50% nội dung · Trọn bộ ' + esc(cfg.priceFormatted) + '</span>',
       '<button type="button" class="bsl-pw-buy">🔓 Mở khóa</button>',
-      '<button type="button" class="bsl-pw-key">🔑 Nhập mã</button>',
+      '<button type="button" class="bsl-pw-key">🔑 Nhập mã / Pass</button>',
       '<button type="button" class="bsl-pw-close" title="Thu gọn">×</button>'
     ].join('');
     bar.querySelector('.bsl-pw-buy').addEventListener('click', function () { openModal('buy'); });
@@ -258,20 +258,20 @@
 
   function isDomItemBeyondFreeLimit(target) {
     if (cfg.gateType !== 'client-dom') return false;
-    const freeN = cfg.freeChapters || 3;
     const card = target.closest('.ch-item, .case-item, .card, .lesson-item, .week-item, nav button, aside button, aside a');
     if (!card || card.closest('#bsl-pw-bar') || card.closest('#bsl-pw-modal')) return false;
     const text = (card.textContent || '').trim();
     const numMatch = text.match(/^(?:Chương|Bài|Tuần|Ca|Phần|Case|Chapter|Week)\s*(\d+)\b/i);
-    if (numMatch && Number(numMatch[1]) > freeN) return true;
+    if (numMatch && cfg.freeUnits && Number(numMatch[1]) > Number(cfg.freeUnits)) return true;
     const parent = card.parentElement;
     if (parent && (parent.classList.contains('grid') || /list|nav|side|menu/i.test(parent.className || ''))) {
       const siblings = Array.prototype.filter.call(parent.children, function (el) {
         return el.tagName === card.tagName && el.matches('.ch-item, .case-item, .card, .lesson-item, .week-item, button, a');
       });
-      if (siblings.length > freeN) {
+      const dynFreeN = Math.max(1, Math.ceil(siblings.length * 0.5));
+      if (siblings.length > dynFreeN) {
         const idx = siblings.indexOf(card);
-        if (idx >= freeN) return true;
+        if (idx >= dynFreeN) return true;
       }
     }
     return false;
